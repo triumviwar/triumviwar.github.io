@@ -587,7 +587,10 @@ func add_progress(delta: float) -> void:
 	hp = minf(hp + max_hp * 0.9 * step, max_hp)
 	if progress >= 1.0:
 		built = true
-		hp = maxf(hp, max_hp * 0.95)
+		# Damage taken while it was going up stays (owner 2026-11-28): no lift to 95% at completion; only a rounding
+		# crumb is put right on an unhurt site.
+		if hp > max_hp - 0.5:
+			hp = max_hp
 		game.on_building_complete(self)
 	_update_sprite()
 

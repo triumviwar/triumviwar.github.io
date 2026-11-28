@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.256", "items": [
+		"A building attacked while it was going up keeps that damage when it finishes: it used to jump to at least 95% health the moment it was done.",
+	]},
 	{"v": "0.38.255", "items": [
 		"CAMPAIGN, ACT 3 BEGINS: \"Brazil After the Fires\" (e01_brazil, after the second crossing). General Ruggieri's army has to give up the colony's interior: hold the ford long enough for the outposts' people to come in, then march the families down the road to the port with the enemy at your heels, and hold the harbour fort until the last boats sail. Two versions by the fire you put out first at the crossing: beaten by the machines, you retreat down the Amazon to Óbidos with the swarm behind you; beaten by the swarm, you go down the Serra to the southern coast with the machines behind you. New piece: THE DRUMMER (his drum sets the families' pace on the road). Solo (either side), co-op and versus; EASY to BRUTAL. All its text is a placeholder.",
 	]},
