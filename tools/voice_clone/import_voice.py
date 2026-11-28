@@ -5,6 +5,7 @@
 
 brood__<key>.wav  -> assets/voice/announcer/brood/<key>.ogg   (the Brood announcer)
 <folder>__<id>.wav -> campaign/voice/<folder>/<id>.ogg         (a mission line)
+u__<kind>__<line>.wav -> assets/voice/<kind>/<line>.ogg (upt__ / ues__: voice_pt / voice_es; a unit's line)
 Each is trimmed of leading/trailing silence and written as Ogg Vorbis (mono, 44.1 kHz) with ffmpeg."""
 import os, subprocess, sys, tempfile, zipfile
 
@@ -26,6 +27,10 @@ def target(name):
     if "__" not in name:
         return None
     head, key = name.split("__", 1)
+    if head in ("u", "upt", "ues") and "__" in key:          # a unit's line (lines_units*.txt)
+        kind, line = key.split("__", 1)
+        folder = {"u": "voice", "upt": "voice_pt", "ues": "voice_es"}[head]
+        return os.path.join(ROOT, "assets", folder, kind, line + ".ogg")
     if head == "brood":
         return os.path.join(ROOT, "assets", "voice", "announcer", "brood", key + ".ogg")
     return os.path.join(ROOT, "campaign", "voice", head, key + ".ogg")

@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.257", "items": [
+		"The Mounted Missionary now answers with the Missionary's voice (it was silent). Ready for the next voices: the lines for the Dragoon, Officer, Mortar, Powder Wagon, Messenger, Balloon and the band are written; the Fifer and Piper will share the band's voice.",
+	]},
 	{"v": "0.38.256", "items": [
 		"A building attacked while it was going up keeps that damage when it finishes: it used to jump to at least 95% health the moment it was done.",
 	]},

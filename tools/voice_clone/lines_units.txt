@@ -1,0 +1,72 @@
+# The Crown units with no voice yet (docs/elevenlabs_batch_3.md). name | text; run with English.
+# import: python3 tools/voice_clone/import_voice.py <folder>  (u__<kind>__<line>.wav)
+
+[ref refs/u_dragoon_ref.wav]
+u__dragoon__select_1 | Dragoons, sir!
+u__dragoon__select_2 | Saddled and loaded.
+u__dragoon__select_3 | Where do we ride?
+u__dragoon__move_1 | Off we go!
+u__dragoon__move_2 | At the gallop!
+u__dragoon__move_3 | We'll be there first.
+u__dragoon__attack_1 | Dismount and fire!
+u__dragoon__attack_2 | Give them a volley!
+
+[ref refs/u_officer_ref.wav]
+u__dismounted__select_1 | Your orders, sir?
+u__dismounted__select_2 | Officer present.
+u__dismounted__select_3 | The men are ready.
+u__dismounted__move_1 | Very good.
+u__dismounted__move_2 | Follow me, lads.
+u__dismounted__move_3 | At once, sir.
+u__dismounted__attack_1 | Forward, for the King!
+u__dismounted__attack_2 | Steady... at them!
+
+[ref refs/u_mortar_ref.wav]
+u__mortar__select_1 | Eh? Mortar's ready.
+u__mortar__select_2 | Shells aplenty, sir.
+u__mortar__select_3 | Speak up, sir!
+u__mortar__move_1 | Heave, lads, heave.
+u__mortar__move_2 | She's heavy, mind.
+u__mortar__move_3 | Aye, we're coming.
+u__mortar__attack_1 | Over the wall she goes!
+u__mortar__attack_2 | Cover your ears!
+
+[ref refs/u_wagon_ref.wav]
+u__powder_wagon__select_1 | Careful with the powder!
+u__powder_wagon__select_2 | Wagon's full, sir.
+u__powder_wagon__select_3 | No fires near me!
+u__powder_wagon__move_1 | Gently, now.
+u__powder_wagon__move_2 | Mind the bumps!
+u__powder_wagon__move_3 | I'm going, I'm going.
+u__powder_wagon__attack_1 | I'm no soldier, sir!
+u__powder_wagon__attack_2 | Keep them off the wagon!
+
+[ref refs/u_messenger_ref.wav]
+u__messenger__select_1 | Message, sir?
+u__messenger__select_2 | Fastest in the regiment!
+u__messenger__select_3 | Ready to run!
+u__messenger__move_1 | Running!
+u__messenger__move_2 | Back in a flash!
+u__messenger__move_3 | On my way, sir!
+u__messenger__attack_1 | Me? Fight?
+u__messenger__attack_2 | I'll try, sir!
+
+[ref refs/u_balloon_ref.wav]
+u__balloon__select_1 | I can see for miles!
+u__balloon__select_2 | Balloon aloft, sir!
+u__balloon__select_3 | Hold the rope steady!
+u__balloon__move_1 | Let the wind take us!
+u__balloon__move_2 | Drifting that way!
+u__balloon__move_3 | Up and over!
+u__balloon__attack_1 | Enemy below!
+u__balloon__attack_2 | There they are, I see them!
+
+[ref refs/u_band_ref.wav]
+u__band__select_1 | The band is ready!
+u__band__select_2 | Shall we play, sir?
+u__band__select_3 | Drums tuned!
+u__band__move_1 | Quick march!
+u__band__move_2 | Step lively, lads!
+u__band__move_3 | Keep the beat!
+u__band__attack_1 | Play them into battle!
+u__band__attack_2 | Louder, louder!

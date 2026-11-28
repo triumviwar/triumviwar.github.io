@@ -1,0 +1,72 @@
+# The Crown units with no voice yet (docs/elevenlabs_batch_3.md). name | text; run with --lang pt.
+# import: python3 tools/voice_clone/import_voice.py <folder>  (upt__<kind>__<line>.wav)
+
+[ref refs/u_dragoon_ref.wav]
+upt__dragoon__select_1 | Dragões, senhor!
+upt__dragoon__select_2 | Selados e carregados.
+upt__dragoon__select_3 | Para onde cavalgamos?
+upt__dragoon__move_1 | Lá vamos nós!
+upt__dragoon__move_2 | A galope!
+upt__dragoon__move_3 | Chegamos primeiro.
+upt__dragoon__attack_1 | Desmontar e fogo!
+upt__dragoon__attack_2 | Uma descarga neles!
+
+[ref refs/u_officer_ref.wav]
+upt__dismounted__select_1 | Suas ordens, senhor?
+upt__dismounted__select_2 | Oficial presente.
+upt__dismounted__select_3 | Os homens estão prontos.
+upt__dismounted__move_1 | Muito bem.
+upt__dismounted__move_2 | Sigam-me, rapazes.
+upt__dismounted__move_3 | Imediatamente, senhor.
+upt__dismounted__attack_1 | Avante, pelo Rei!
+upt__dismounted__attack_2 | Firmes... contra eles!
+
+[ref refs/u_mortar_ref.wav]
+upt__mortar__select_1 | Hã? O morteiro está pronto.
+upt__mortar__select_2 | Granadas de sobra, senhor.
+upt__mortar__select_3 | Fale mais alto, senhor!
+upt__mortar__move_1 | Força, rapazes, força.
+upt__mortar__move_2 | Ela é pesada, cuidado.
+upt__mortar__move_3 | Sim, estamos a ir.
+upt__mortar__attack_1 | Lá vai por cima do muro!
+upt__mortar__attack_2 | Tapem os ouvidos!
+
+[ref refs/u_wagon_ref.wav]
+upt__powder_wagon__select_1 | Cuidado com a pólvora!
+upt__powder_wagon__select_2 | A carroça está cheia, senhor.
+upt__powder_wagon__select_3 | Nada de fogo perto de mim!
+upt__powder_wagon__move_1 | Devagar, agora.
+upt__powder_wagon__move_2 | Cuidado com os buracos!
+upt__powder_wagon__move_3 | Já vou, já vou.
+upt__powder_wagon__attack_1 | Eu não sou soldado, senhor!
+upt__powder_wagon__attack_2 | Afastem-nos da carroça!
+
+[ref refs/u_messenger_ref.wav]
+upt__messenger__select_1 | Mensagem, senhor?
+upt__messenger__select_2 | O mais rápido do regimento!
+upt__messenger__select_3 | Pronto para correr!
+upt__messenger__move_1 | A correr!
+upt__messenger__move_2 | Volto num instante!
+upt__messenger__move_3 | A caminho, senhor!
+upt__messenger__attack_1 | Eu? Lutar?
+upt__messenger__attack_2 | Vou tentar, senhor!
+
+[ref refs/u_balloon_ref.wav]
+upt__balloon__select_1 | Vejo a quilómetros!
+upt__balloon__select_2 | Balão no ar, senhor!
+upt__balloon__select_3 | Segurem bem a corda!
+upt__balloon__move_1 | Que o vento nos leve!
+upt__balloon__move_2 | A derivar para lá!
+upt__balloon__move_3 | Para cima e por cima!
+upt__balloon__attack_1 | Inimigo lá em baixo!
+upt__balloon__attack_2 | Ali estão, estou a vê-los!
+
+[ref refs/u_band_ref.wav]
+upt__band__select_1 | A banda está pronta!
+upt__band__select_2 | Tocamos, senhor?
+upt__band__select_3 | Tambores afinados!
+upt__band__move_1 | Marcha rápida!
+upt__band__move_2 | Passo vivo, rapazes!
+upt__band__move_3 | Mantenham o compasso!
+upt__band__attack_1 | Toquem para a batalha!
+upt__band__attack_2 | Mais alto, mais alto!

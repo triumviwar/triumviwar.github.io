@@ -1,0 +1,72 @@
+# The Crown units with no voice yet (docs/elevenlabs_batch_3.md). name | text; run with --lang es.
+# import: python3 tools/voice_clone/import_voice.py <folder>  (ues__<kind>__<line>.wav)
+
+[ref refs/u_dragoon_ref.wav]
+ues__dragoon__select_1 | ¡Dragones, señor!
+ues__dragoon__select_2 | Ensillados y cargados.
+ues__dragoon__select_3 | ¿Adónde cabalgamos?
+ues__dragoon__move_1 | ¡Allá vamos!
+ues__dragoon__move_2 | ¡Al galope!
+ues__dragoon__move_3 | Llegaremos primero.
+ues__dragoon__attack_1 | ¡Pie a tierra y fuego!
+ues__dragoon__attack_2 | ¡Una descarga sobre ellos!
+
+[ref refs/u_officer_ref.wav]
+ues__dismounted__select_1 | ¿Sus órdenes, señor?
+ues__dismounted__select_2 | Oficial presente.
+ues__dismounted__select_3 | Los hombres están listos.
+ues__dismounted__move_1 | Muy bien.
+ues__dismounted__move_2 | Seguidme, muchachos.
+ues__dismounted__move_3 | Enseguida, señor.
+ues__dismounted__attack_1 | ¡Adelante, por el Rey!
+ues__dismounted__attack_2 | ¡Firmes... a por ellos!
+
+[ref refs/u_mortar_ref.wav]
+ues__mortar__select_1 | ¿Eh? El mortero está listo.
+ues__mortar__select_2 | Granadas de sobra, señor.
+ues__mortar__select_3 | ¡Más alto, señor!
+ues__mortar__move_1 | Empujad, muchachos, empujad.
+ues__mortar__move_2 | Pesa lo suyo, ojo.
+ues__mortar__move_3 | Sí, ya vamos.
+ues__mortar__attack_1 | ¡Allá va, por encima del muro!
+ues__mortar__attack_2 | ¡Tapaos los oídos!
+
+[ref refs/u_wagon_ref.wav]
+ues__powder_wagon__select_1 | ¡Cuidado con la pólvora!
+ues__powder_wagon__select_2 | El carro está lleno, señor.
+ues__powder_wagon__select_3 | ¡Nada de fuego cerca de mí!
+ues__powder_wagon__move_1 | Despacio, ahora.
+ues__powder_wagon__move_2 | ¡Ojo con los baches!
+ues__powder_wagon__move_3 | Ya voy, ya voy.
+ues__powder_wagon__attack_1 | ¡Yo no soy soldado, señor!
+ues__powder_wagon__attack_2 | ¡Que no se acerquen al carro!
+
+[ref refs/u_messenger_ref.wav]
+ues__messenger__select_1 | ¿Un mensaje, señor?
+ues__messenger__select_2 | ¡El más rápido del regimiento!
+ues__messenger__select_3 | ¡Listo para correr!
+ues__messenger__move_1 | ¡Corriendo!
+ues__messenger__move_2 | ¡Vuelvo en un momento!
+ues__messenger__move_3 | ¡En camino, señor!
+ues__messenger__attack_1 | ¿Yo? ¿Luchar?
+ues__messenger__attack_2 | ¡Lo intentaré, señor!
+
+[ref refs/u_balloon_ref.wav]
+ues__balloon__select_1 | ¡Veo a leguas!
+ues__balloon__select_2 | ¡Globo en el aire, señor!
+ues__balloon__select_3 | ¡Sujetad bien la cuerda!
+ues__balloon__move_1 | ¡Que nos lleve el viento!
+ues__balloon__move_2 | ¡Derivando hacia allá!
+ues__balloon__move_3 | ¡Arriba y por encima!
+ues__balloon__attack_1 | ¡Enemigo abajo!
+ues__balloon__attack_2 | ¡Ahí están, los veo!
+
+[ref refs/u_band_ref.wav]
+ues__band__select_1 | ¡La banda está lista!
+ues__band__select_2 | ¿Tocamos, señor?
+ues__band__select_3 | ¡Tambores afinados!
+ues__band__move_1 | ¡Paso ligero!
+ues__band__move_2 | ¡Paso vivo, muchachos!
+ues__band__move_3 | ¡Mantened el compás!
+ues__band__attack_1 | ¡Tocad hacia la batalla!
+ues__band__attack_2 | ¡Más fuerte, más fuerte!
