@@ -1558,9 +1558,9 @@ func die() -> void:
 	selected = false
 	if turret:
 		turret.head.visible = false      # (the ruin has the head lying in its rubble)
-	if team == game.human and built and not game.over:
+	if game.hears(team) and built and not game.over:
 		Sfx.announce(d["faction"], "building_lost", 6.0)
-	elif team == game.human and not built and not ghost and not game.over and hp <= 0.0:
+	elif game.hears(team) and not built and not ghost and not game.over and hp <= 0.0:
 		Sfx.announce(d["faction"], "site_lost", 6.0)     # (destroyed, not cancelled)
 	for i in queue.size():
 		game.refund(team, queue[i], kit_at(i), self)

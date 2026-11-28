@@ -17,7 +17,7 @@ VOICES = {
     "king": ("king_ref.wav", 0.0, 0.4),  # pitch 0: -1.5 muffled him (owner 2026-11-18)
     "hollweg": ("refs/hollweg_ref.wav", 0.0, 0.5),
     "lindqvist": ("refs/lindqvist_ref.wav", 0.0, 0.5),
-    "valadares": ("refs/explorer_ref.wav", 0.0, 0.5),
+    "valadares": ("refs/valadares_ref.wav", 0.0, 0.5),      # his own ElevenLabs voice (2026-11-28)
     "fairleigh": ("refs/fairleigh_ref.wav", 0.0, 0.45),
     "ruggieri": ("refs/ruggieri_ref.wav", 0.0, 0.7),
     "varenne": ("refs/varenne_ref.wav", 0.0, 0.7),
@@ -72,13 +72,14 @@ VOICES = {
 # A second reference, the same voice shouting (docs/chatterbox_todo.md: Chatterbox copies the reference's delivery):
 # used for that voice's shout and angry lines (not urgent: a quiet plea would come out shouted). Owner 2026-11-28: Tomasz and Valadares sounded too calm.
 ANGRY_REFS = {"tomasz": "refs/tomasz_angry_ref.wav", "tomasz_grown": "refs/tomasz_angry_ref.wav",
-              # Valadares: made with Chatterbox alone, as the first line of the big run (--all): see SEED
-              "valadares": "out_all/valadares_angry_seed.wav"}
-ANGRY_LATER = {"valadares"}     # its reference is made in the same run, so it need not exist yet
+              "valadares": "refs/valadares_angry_ref.wav"}      # his ElevenLabs shouting take (2026-11-28)
+ANGRY_LATER = set()     # (Valadares' angry reference used to be made by Chatterbox in the run: SEED, no longer used)
 SEED = ("valadares_angry_seed", "refs/explorer_ref.wav", 1.4, 0.3,
         "Torches! Into the forest, all of you! Now! You fools, I warned you, I warned every one of you, and you "
         "would not listen! Get the women to the canoes! Move!")
 ANGRY_TAGS = ("shout", "angry")
+# Voices whose reference changed: --all records every one of their lines again (Valadares had the explorer's voice).
+REVOICE = {"valadares"}
 ORDER = ["ferrer", "lindqvist", "king", "hollweg", "valadares", "fairleigh", "ruggieri", "varenne", "jakob",
          "delorme", "benedito", "brother", "colonel", "machine", "captain", "pieter", "sergeant", "cardinal",
          "tomasz", "cardinal_dean", "printer", "weaver", "commissary", "guide", "teles", "joaquim", "volunteer", "assembly",
@@ -170,7 +171,7 @@ def mission_lines(redo_emotion=False, angry_only=False, all_mode=False):
                 continue
             if all_mode:
                 have = os.path.exists(os.path.join(ROOT, "campaign", "voice", folder, lid + ".ogg"))
-                if have and (M.get("id"), lid) not in again and ref_for("%s__%s" % (folder, lid), who) == VOICES[who][0]:
+                if have and who not in REVOICE and (M.get("id"), lid) not in again and ref_for("%s__%s" % (folder, lid), who) == VOICES[who][0]:
                     continue
             elif angry_only:
                 if ref_for("%s__%s" % (folder, lid), who) == VOICES[who][0]:
@@ -200,7 +201,7 @@ def main():
                  "[ref refs/lindqvist_ref.wav]", "[pitch 0]", "[exaggeration 0.5]"]
         rows += ["%s | %s" % r for r in ann]
     total += len(ann)
-    if allm:
+    if allm and False:      # (the Valadares seed: replaced by his ElevenLabs takes)
         rows[0] = ("# THE ONE RUN (owner 2026-11-28): every line not yet recorded, every line the writing passes changed, "
                    "and every shout / angry line of a voice with an angry reference.\n# run.bat --lines lines_all.txt --out out_all "
                    "(then send out_all back). Its first line makes Valadares' angry reference.")

@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.258", "items": [
+		"The Brood computer now wraps the bodies near its home after a fight: grubs go from nearest the bodies, straight to them, as soon as no armed enemy stands within 9 tiles (before, any enemy near the Brood Mother stopped all of it, and a grub sent from a far Rootmaw often gave up). Watching computers play: you now hear only the news of the player you follow or look through (built, trained, researched, buildings lost); with all vision, none. Before, you always heard Player 1's. Valadares now speaks with his own voice.",
+	]},
 	{"v": "0.38.257", "items": [
 		"The Mounted Missionary now answers with the Missionary's voice (it was silent). Ready for the next voices: the lines for the Dragoon, Officer, Mortar, Powder Wagon, Messenger, Balloon and the band are written; the Fifer and Piper will share the band's voice.",
 	]},

@@ -4161,9 +4161,9 @@ func on_building_complete(b: Building) -> void:
 	_recount_supply(b.team)
 	if mlog and clock > 1.0 and not Defs.BUILDINGS[b.kind].get("line", false):
 		mlog.add("%s finished a %s%s" % [mlog.who(b.team), b.d["name"], " (expansion)" if b.kind == faction_hall(b.team) else ""])
-	if b.team == human and clock > 1.0 and Defs.BUILDINGS[b.kind].get("line", false):
+	if hears(b.team) and clock > 1.0 and Defs.BUILDINGS[b.kind].get("line", false):
 		Sfx.play_any(["%s/placed" % Sfx.SHORT.get(b.d["faction"], "crown")], b.center(), -6.0)   # a wall piece: just a soft knock
-	elif b.team == human and clock > 1.0:
+	elif hears(b.team) and clock > 1.0:
 		if hud and hud.has_method("note_alert"):
 			hud.note_alert(b.center(), "built", "%s finished." % b.d["name"])
 		Sfx.play_f_once("built", b.d["faction"], 4.0)
@@ -4538,7 +4538,7 @@ func research_done(b: Building, key: String) -> void:
 			if u.team == b.team and not u.dead:
 				apply_drills(u)
 	# (only unlocked: the soldiers in the field are refitted one by one, REFIT)
-	if b.team == human:
+	if hears(b.team):
 		var what := ("%s unlocked." % Defs.UNITS[info["unlocks"]]["name"]) if info.has("unlocks") else String(info["about"])
 		notify("%s researched: %s" % [info["name"], what], true)
 		if hud and hud.has_method("note_alert"):
@@ -4950,7 +4950,7 @@ func spawn_trained(b: Building, k: String, kit: Dictionary = {}) -> void:
 	if mlog and not _first_of.has("%d:%s" % [b.team, k]):
 		_first_of["%d:%s" % [b.team, k]] = true
 		mlog.add("%s got its first %s" % [mlog.who(b.team), Defs.train_name(Defs.train_key(k, bool(kit.get("armour", false))))])
-	if b.team == human:
+	if hears(b.team):
 		if not Sfx.recruit(b.kind, b.d["faction"]):
 			Sfx.play_f_once("ready", b.d["faction"], 6.0, -3.0)
 		Sfx.voice(k, "select")
@@ -9692,6 +9692,12 @@ func fog_team() -> int:
 	return view_team if demo else human
 
 
+## Whose own news you hear (built, trained, researched, lost): yours; watching computers, the player you follow or
+## look through (none with all vision). Owner 2026-11-28: following P2 you heard P1's announcer and recruits.
+func hears(t: int) -> bool:
+	return (view_team >= 0 and t == view_team) if demo else t == human
+
+
 ## No fog drawn at all (the sandbox's FOG: OFF, or watching with all vision).
 func sees_all() -> bool:
 	return reveal or fog_team() < 0
@@ -11944,7 +11950,7 @@ func steal_horse(h: Unit, by: Entity) -> void:
 	if mlog:
 		mlog.add("%s stole a horse from %s" % [mlog.who(by.team), mlog.who(was)])
 	tell(was, "A horse was stolen!")
-	if was == human:
+	if hears(was):
 		Sfx.announce("crown", "horse_stolen", 8.0)
 	if by.team == human:
 		float_text(h.position + Vector2(0, -34), "horse taken", Color(0.85, 1.0, 0.7))

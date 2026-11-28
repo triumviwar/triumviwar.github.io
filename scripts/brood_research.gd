@@ -370,7 +370,7 @@ static func done(g: Game, t: int, key: String) -> void:
 		if u.team == t and not u.dead:
 			g.apply_drills(u)
 	var msg := Loc.t("%s researched: %s") % [Loc.t(String(info["name"])), Loc.t(String(info["about"]))]
-	if t == g.human:
+	if g.hears(t):
 		g.notify(msg, true)
 		Sfx.announce(g.faction_of(t), "research_done", 3.0, "")
 	elif not g.demo:

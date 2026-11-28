@@ -2858,13 +2858,41 @@ func _nb_feed_raptors(q: Unit) -> bool:
 	return float(spare) * float(Game.sacrifice_value("raptor")) < short
 
 
+const HARVEST_NEAR := true
+
+
+func _armed_foe_near(p: Vector2, r: float) -> bool:
+	for u in game.units_near(p, r):
+		if game.hostile(u.team, team) and not u.dead and not u.off_field and u.has_attack():
+			return true
+	return false
+
+
 func _nb_essence(q: Unit) -> void:
 	var want := _nb_spoils_want(q)
 	var have := _spoils()
 	var grubs := _nb_mine("grub")
 	var bodies := game.corpses.filter(func(c) -> bool: return is_instance_valid(c) and c.position.distance_to(_qp(q)) < 22.0 * Defs.TILE)
 	var harvesting := grubs.filter(func(u: Unit) -> bool: return u.order == "harvest")
-	if not bodies.is_empty() and _nb_threat(q) == Vector2.INF:
+	if HARVEST_NEAR and not OS.get_cmdline_user_args().has("nbharvest:off"):
+		# (owner 2026-11-28: "if the body is close by there is no reason not to harvest". A fight at home left bodies
+		# that were never wrapped: an enemy anywhere within 13 tiles of her stopped all of it, and a grub sent from a far
+		# Rootmaw looked for bodies only round itself (HARVEST range 10) and gave up. Now: any body with no armed enemy
+		# within 9 tiles is fair, the grubs nearest the bodies go, and each is sent to its body.)
+		var safe := bodies.filter(func(c) -> bool: return not _armed_foe_near(c.position, 9.0 * Defs.TILE))
+		var free := grubs.filter(func(u: Unit) -> bool: return u.order == "gather" and u.carrying == 0 and u != _scout)
+		for c in safe:
+			if harvesting.size() >= mini(6, 2 + safe.size() / 3) or free.is_empty():
+				break
+			var best: Unit = null
+			for u in free:
+				if best == null or u.position.distance_squared_to(c.position) < best.position.distance_squared_to(c.position):
+					best = u
+			best.cmd_harvest()
+			best.harvest_home = c.position
+			free.erase(best)
+			harvesting.append(best)
+	elif not bodies.is_empty() and _nb_threat(q) == Vector2.INF:
 		for u in grubs:
 			if harvesting.size() >= mini(5, 2 + bodies.size() / 4):        # (bodies pay double since 0.22.4 and each harvest feeds her veterancy)
 				break

@@ -52,3 +52,7 @@ captain, the d07 master = brother, the townsman = tiago, the Barra's sergeant = 
 Jakob old, Matthias = jakob higher, Sergeant Hollins = volunteer lower. Valadares' angry reference is made by
 Chatterbox itself as the first line of lines_all.txt (out_all/valadares_angry_seed.wav; keep it here as
 refs/valadares_angry_ref.wav if it sounds right).
+valadares       Valadares (2026-11-28, the owner's ElevenLabs takes "s50_sim75_v4"; originals in art/audio_src/voices_valadares/):
+          valadares_ref.wav = the 09:10:31 take (calm, 20 s), valadares_angry_ref.wav = the 09:10:57 "_1" take (the loudest of
+          the three shouted takes). Picked by loudness, not by ear: swap in another take from that folder if one sounds better.
+          (explorer_ref.wav is no longer his voice; the Chatterbox "valadares_angry_seed" is not made any more.)
