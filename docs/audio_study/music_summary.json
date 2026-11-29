@@ -1,0 +1,110 @@
+{
+ "ticked | battle": {
+  "n": 17,
+  "lufs_median": -13.0,
+  "lufs_min": -14.1,
+  "lufs_max": -12.9,
+  "lra_median": 8.8,
+  "quiet_p10_median": -19.2,
+  "sub_median": 0.188
+ },
+ "ticked | calm": {
+  "n": 10,
+  "lufs_median": -12.9,
+  "lufs_min": -15.7,
+  "lufs_max": -12.8,
+  "lra_median": 9.0,
+  "quiet_p10_median": -19.5,
+  "sub_median": 0.021
+ },
+ "ticked | menu": {
+  "n": 6,
+  "lufs_median": -13.6,
+  "lufs_min": -14.5,
+  "lufs_max": -12.9,
+  "lra_median": 9.5,
+  "quiet_p10_median": -20.4,
+  "sub_median": 0.15
+ },
+ "ticked | open": {
+  "n": 8,
+  "lufs_median": -12.9,
+  "lufs_min": -16.8,
+  "lufs_max": -12.9,
+  "lra_median": 14.3,
+  "quiet_p10_median": -26.0,
+  "sub_median": 0.109
+ },
+ "ticked | other": {
+  "n": 6,
+  "lufs_median": -13.3,
+  "lufs_min": -16.0,
+  "lufs_max": -12.8,
+  "lra_median": 7.1,
+  "quiet_p10_median": -18.6,
+  "sub_median": 0.12
+ },
+ "ticked | skirmish": {
+  "n": 7,
+  "lufs_median": -14.5,
+  "lufs_min": -15.6,
+  "lufs_max": -12.9,
+  "lra_median": 10.5,
+  "quiet_p10_median": -20.8,
+  "sub_median": 0.14
+ },
+ "ticked | sting": {
+  "n": 8,
+  "lufs_median": -13.0,
+  "lufs_min": -15.9,
+  "lufs_max": -12.8,
+  "lra_median": 3.2,
+  "quiet_p10_median": -14.9,
+  "sub_median": 0.086
+ },
+ "not ticked | battle": {
+  "n": 17,
+  "lufs_median": -12.9,
+  "lufs_min": -13.4,
+  "lufs_max": -12.9,
+  "lra_median": 8.7,
+  "quiet_p10_median": -19.4,
+  "sub_median": 0.213
+ },
+ "not ticked | calm": {
+  "n": 20,
+  "lufs_median": -12.9,
+  "lufs_min": -14.1,
+  "lufs_max": -12.8,
+  "lra_median": 8.9,
+  "quiet_p10_median": -18.9,
+  "sub_median": 0.01
+ },
+ "not ticked | menu": {
+  "n": 8,
+  "lufs_median": -12.9,
+  "lufs_min": -13.0,
+  "lufs_max": -12.9,
+  "lra_median": 8.7,
+  "quiet_p10_median": -18.4,
+  "sub_median": 0.127
+ },
+ "not ticked | open": {
+  "n": 3,
+  "lufs_median": -12.9,
+  "lufs_min": -13.0,
+  "lufs_max": -12.9,
+  "lra_median": 8.7,
+  "quiet_p10_median": -18.8,
+  "sub_median": 0.062
+ },
+ "not ticked | skirmish": {
+  "n": 8,
+  "lufs_median": -13.0,
+  "lufs_min": -13.0,
+  "lufs_max": -12.9,
+  "lra_median": 8.7,
+  "quiet_p10_median": -18.8,
+  "sub_median": 0.139
+ }
+}

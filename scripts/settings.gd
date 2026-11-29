@@ -15,6 +15,10 @@ static var build_grid := true         # show the planning grid while placing a b
 static var show_apm := true           # SHOW APM: the APM counter beside the match clock (ui-hud-pass; the end screen keeps it)
 static var area_marks := true         # area attacks lay their shape on the ground where they strike (GroundMarks)
 static var powder_smoke := -1         # black powder smoke (PowderSmoke): -1 = not chosen (THICK for now), 0 off, 1 light, 2 full, 3 thick
+## AUDIO MIX (job audio-study, docs/audio_study.md): 1 = the study's mix (the missing voice levels, the softened
+## harshest sounds, a limiter on the sound bus, the fight hushed under campaign dialogue, the announcer never cut by its
+## next line, alerts kept under a crowded fight); 0 = the game as it sounded before, to compare (Sfx.new_mix).
+static var audio_mix := 1
 static var expansion_spots := true    # the best expansion spots tinted on the ground (ExpansionSpots; Crown and Clockwork)
 static var rootmaw_spots := true      # the best Rootmaw spots on a Brood player's swamp (RootmawSpots, brood-rootmaw-spots)
 static var health_bars := 0           # BARS: 0 = ONLY WHEN NOT FULL (the default: health when hurt, charge and powder when not full), 1 = ALWAYS (every bar)
@@ -71,6 +75,7 @@ static func load_all() -> void:
 		area_marks = _bool(cfg, "ui", "area_marks", true)
 		powder_smoke = clampi(_int(cfg, "ui", "powder_smoke", -1), -1, 3)
 		expansion_spots = _bool(cfg, "ui", "expansion_spots", true)
+		audio_mix = clampi(int(_float(cfg, "ui", "audio_mix", 1.0)), 0, 1)
 		rootmaw_spots = _bool(cfg, "ui", "rootmaw_spots", true)
 		charge_bars = _bool(cfg, "ui", "charge_bars", true)
 		health_bars = clampi(_int(cfg, "ui", "health_bars", 0), 0, 1)
@@ -138,6 +143,7 @@ static func save_all() -> void:
 	cfg.set_value("ui", "area_marks", area_marks)
 	cfg.set_value("ui", "powder_smoke", powder_smoke)
 	cfg.set_value("ui", "expansion_spots", expansion_spots)
+	cfg.set_value("ui", "audio_mix", audio_mix)
 	cfg.set_value("ui", "rootmaw_spots", rootmaw_spots)
 	cfg.set_value("ui", "charge_bars", charge_bars)
 	cfg.set_value("ui", "health_bars", health_bars)
@@ -230,6 +236,7 @@ static func reset() -> void:
 	area_marks = true
 	powder_smoke = -1
 	expansion_spots = true
+	audio_mix = 1
 	rootmaw_spots = true
 	charge_bars = true
 	health_bars = 0

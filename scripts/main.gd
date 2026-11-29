@@ -1514,6 +1514,13 @@ func settings_rows(tab: String) -> Array:
 			rows.append(_tag(_volume_row("SOUND", "sound"), "sound"))
 			rows.append(_tag(_volume_row("AMBIENCE", "ambience"), "ambience"))
 			rows.append(_hint("The speaker beside a bar mutes it."))
+			# AUDIO MIX (job audio-study, docs/audio_study.md): the study's clearer mix, or the game as it sounded before
+			rows.append(_tag(_choice_row("AUDIO MIX", ["AS BEFORE", "CLEARER"][Settings.audio_mix], func() -> void:
+				Settings.audio_mix = 1 - Settings.audio_mix
+				Settings.save_all()
+				Sfx.apply_mix()
+				show_settings()), "audio_mix"))
+			rows.append(_hint("CLEARER: the harshest sounds softened, every voice at the same level, the fight a little quieter while a voice, the announcer or a story line speaks, nearby fighting heard before fighting off to the side, and a guard against crackle when many sounds play at once. AS BEFORE: the game as it sounded until now, to compare."))
 			# the spectator's narrator (0.27.0): the AI STORY read out loud while watching computers or a replay
 			rows.append(_tag(_toggle_row("SPECTATOR NARRATOR", func() -> bool: return Settings.narrator, func() -> void:
 				Settings.narrator = not Settings.narrator

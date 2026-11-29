@@ -1,0 +1,262 @@
+{
+ "name": "clock_spam",
+ "secs": 61.5,
+ "rebuild_corr": 0.962,
+ "rebuild_level_db": -0.3,
+ "lufs": -11.8,
+ "short_term_max": -9.9,
+ "short_term_median": -15.8,
+ "lra": 19.3,
+ "true_peak_db": 0.6000000238418579,
+ "full_scale_samples": 192,
+ "rebuild_over_0dB_samples": 201,
+ "stems": {
+  "ambience": -54.0,
+  "announcer and alerts": -15.7,
+  "fight effects": -12.3,
+  "interface": -22.9,
+  "music": -31.6,
+  "unit voices": -17.1
+ },
+ "at_once": {
+  "median": 2,
+  "p95": 11,
+  "most": 17
+ },
+ "top_sounds": [
+  [
+   "assets/audio_orig/audio/combat/clock_soldier_attack",
+   "fight effects",
+   32.1
+  ],
+  [
+   "combat/clock_soldier_death",
+   "fight effects",
+   20.6
+  ],
+  [
+   "combat/springer_attack",
+   "fight effects",
+   10.3
+  ],
+  [
+   "combat/springer_death",
+   "fight effects",
+   7.0
+  ],
+  [
+   "combat/winder_death",
+   "fight effects",
+   5.3
+  ],
+  [
+   "assets/voice/announcer/clock/under_attack",
+   "announcer and alerts",
+   3.5
+  ],
+  [
+   "clock/alert",
+   "announcer and alerts",
+   3.4
+  ],
+  [
+   "assets/voice/clock_soldier/attack",
+   "unit voices",
+   3.1
+  ],
+  [
+   "assets/voice/announcer/clock/base_attack",
+   "announcer and alerts",
+   2.3
+  ],
+  [
+   "assets/voice/winder/select",
+   "unit voices",
+   2.3
+  ],
+  [
+   "select/clocktower",
+   "interface",
+   2.1
+  ],
+  [
+   "assets/voice/winder/move",
+   "unit voices",
+   1.9
+  ]
+ ],
+ "masking": {
+  "unit voices": {
+   "n": 10,
+   "snr_median": 0.3,
+   "hard_to_hear_share": 0.63,
+   "fight_snr_median": 1.0,
+   "fight_hard_share": 0.57,
+   "worst": [
+    {
+     "line": "assets/voice/winder/select_3.wav",
+     "kind": "unit voices",
+     "t": 8.0,
+     "snr_median": -10.2,
+     "under3_share": 1.0,
+     "fight_snr_median": -6.4,
+     "fight_under3_share": 0.83
+    },
+    {
+     "line": "assets/voice/winder/move_3.wav",
+     "kind": "unit voices",
+     "t": 18.0,
+     "snr_median": -6.9,
+     "under3_share": 1.0,
+     "fight_snr_median": -6.2,
+     "fight_under3_share": 1.0
+    },
+    {
+     "line": "assets/voice/clock_soldier/attack_1.wav",
+     "kind": "unit voices",
+     "t": 5.5,
+     "snr_median": -1.0,
+     "under3_share": 0.83,
+     "fight_snr_median": -1.0,
+     "fight_under3_share": 0.83
+    }
+   ]
+  },
+  "announcer and alerts": {
+   "n": 8,
+   "snr_median": -2.4,
+   "hard_to_hear_share": 0.67,
+   "fight_snr_median": 9.5,
+   "fight_hard_share": 0.33,
+   "worst": [
+    {
+     "line": "assets/voice/announcer/clock/base_attack.ogg",
+     "kind": "announcer and alerts",
+     "t": 8.0,
+     "snr_median": -9.7,
+     "under3_share": 1.0,
+     "fight_snr_median": -4.7,
+     "fight_under3_share": 1.0
+    },
+    {
+     "line": "assets/voice/announcer/clock/base_attack.ogg",
+     "kind": "announcer and alerts",
+     "t": 38.0,
+     "snr_median": -8.3,
+     "under3_share": 0.8,
+     "fight_snr_median": 18.1,
+     "fight_under3_share": 0.0
+    },
+    {
+     "line": "assets/voice/announcer/clock/under_attack.ogg",
+     "kind": "announcer and alerts",
+     "t": 23.0,
+     "snr_median": -6.1,
+     "under3_share": 0.7,
+     "fight_snr_median": 0.9,
+     "fight_under3_share": 0.7
+    }
+   ]
+  }
+ },
+ "music_st_median": -34.0,
+ "effects_over_music_median_db": 27.9,
+ "tries": {
+  "played": 402,
+  "busy": 1,
+  "gap": 1169,
+  "cap": 38,
+  "far": 59,
+  "fog": 163
+ },
+ "lost_top": [
+  [
+   "combat/clock_soldier_death",
+   "cap",
+   9
+  ],
+  [
+   "combat/clock_soldier_attack",
+   "cap",
+   9
+  ],
+  [
+   "combat/springer_attack",
+   "cap",
+   8
+  ],
+  [
+   "combat/springer_death",
+   "cap",
+   4
+  ],
+  [
+   "combat/springer_jump",
+   "cap",
+   2
+  ],
+  [
+   "work/winder_repair",
+   "cap",
+   2
+  ],
+  [
+   "work/cog_press_stamp",
+   "cap",
+   2
+  ],
+  [
+   "voice/clock_soldier",
+   "busy",
+   1
+  ],
+  [
+   "combat/springer_crouch",
+   "cap",
+   1
+  ],
+  [
+   "work/winder_crank",
+   "cap",
+   1
+  ]
+ ],
+ "lost_by_tier": {
+  "2:busy": 1,
+  "1:cap": 38
+ },
+ "most_played": [
+  [
+   "combat/clock_soldier_attack",
+   162
+  ],
+  [
+   "combat/springer_attack",
+   101
+  ],
+  [
+   "combat/clock_soldier_death",
+   51
+  ],
+  [
+   "combat/springer_death",
+   17
+  ],
+  [
+   "combat/winder_death",
+   10
+  ],
+  [
+   "work/winder_repair",
+   9
+  ],
+  [
+   "combat/springer_crouch",
+   7
+  ],
+  [
+   "combat/springer_jump",
+   6
+  ]
+ ]
+}

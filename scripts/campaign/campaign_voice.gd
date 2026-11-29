@@ -37,6 +37,7 @@ static func play(owner: Node, m: Dictionary, lid: String) -> float:
 	owner.add_child(pl)
 	pl.play()
 	pl.finished.connect(pl.queue_free)
+	Sfx.hold_for_line(st.get_length())     # (the fight's din sits lower while the line is spoken: docs/audio_study.md)
 	return st.get_length()
 
 

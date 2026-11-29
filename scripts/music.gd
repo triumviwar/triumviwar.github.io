@@ -91,6 +91,7 @@ var _a: AudioStreamPlayer
 var _b: AudioStreamPlayer
 var _sting: AudioStreamPlayer
 var _amb: AudioStreamPlayer
+var amb_path := ""        # (the landscape loop's file: tools/audio/mix_play.gd names what sounds)
 var _current := ""
 var _faction := ""
 var _enemies: Array = []
@@ -657,6 +658,7 @@ func ambience(biome: String) -> void:
 	if s is AudioStreamOggVorbis:
 		s = (s as AudioStreamOggVorbis).duplicate()
 		(s as AudioStreamOggVorbis).loop = true
+	amb_path = path
 	_amb.stream = s
 	_amb.volume_db = _amb_db()
 	_amb.play()

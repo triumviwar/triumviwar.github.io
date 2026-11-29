@@ -14,6 +14,7 @@ import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dsp import *  # noqa: E402,F401,F403
+import soften  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 OUT = os.path.join(ROOT, "assets", "audio")
@@ -1500,7 +1501,9 @@ def build(filters):
                 x = x / (np.max(np.abs(x)) + 1e-9) * 10 ** (peak / 20)
                 write_wav(os.path.join(OUT, name + ".wav"), x)
             else:
-                write_wav(os.path.join(OUT, name + ".wav"), finish(x, peak))
+                # (the harshest few softened, the old one kept in assets/audio_orig/: soften.py, docs/audio_study.md)
+                x = soften.apply(name, finish(x, peak), SR, write_wav)
+                write_wav(os.path.join(OUT, name + ".wav"), x)
             made.append(name)
             print("ok", name, flush=True)
     return made

@@ -9,6 +9,7 @@ extends Node
 ## the folders (see AUDIO_PROMPTS.md) replace the built-in synth sounds by themselves.
 
 const SHORT := {"crown": "crown", "brood": "brood", "clockwork": "clock"}
+const ORIG := "res://assets/audio_orig/"     # (the harshest sounds before the audio study softened them: AUDIO MIX OLD)
 static var me: Sfx
 static var hush := false     # (a replay jumping to another time: the pictures in between make no sound)
 var camera: Camera2D
@@ -41,6 +42,116 @@ static var play_us := 0
 ## Tools: the shared player per name as before 0.35.15 (to measure the old way), and a clock in ms (-1 = real time).
 static var legacy := false
 static var test_clock := -1
+## Tools (audio-study, tools/audio/mix_play.gd): every try to play a fight sound and what became of it
+## ([ms, name, outcome, db, tier]; outcome "played", "gap", "cap", "far", "fog", "pool", "quiet"), off unless a tool sets trace_on.
+static var trace_on := false
+static var trace: Array = []
+
+
+static func _tr(name: String, why: String, db := 0.0, tier := 1) -> void:
+	if trace_on:
+		trace.append([_now(), name, why, snappedf(db, 0.1), tier])
+
+
+## THE AUDIO STUDY'S MIX (docs/audio_study.md; Settings > SOUND > AUDIO MIX, on by default): the voice files the level
+## table lacked levelled (SoundMix.ADDED), the harshest sounds softened (their old files under assets/audio_orig/), a
+## limiter on the master bus so a pile of sounds never clips, the fight hushed while a campaign line is spoken, and an
+## announcer line no longer cut off by the next one (the next waits for it). OFF: everything as it was before.
+static func new_mix() -> bool:
+	return Settings.audio_mix == 1
+
+
+const LIMITER := "audio_study_limiter"
+
+
+## The master bus's limiter on or off with the AUDIO MIX setting (and the stream cache cleared: the files differ).
+static func apply_mix() -> void:
+	var bus := AudioServer.get_bus_index("Master")
+	var at := -1
+	for i in AudioServer.get_bus_effect_count(bus):
+		if AudioServer.get_bus_effect(bus, i).resource_name == LIMITER:
+			at = i
+	if AudioServer.get_bus_index(FIGHT_BUS) < 0:
+		AudioServer.add_bus()
+		AudioServer.set_bus_name(AudioServer.bus_count - 1, FIGHT_BUS)
+	AudioServer.set_bus_send(AudioServer.get_bus_index(FIGHT_BUS), "SFX" if AudioServer.get_bus_index("SFX") >= 0 else "Master")
+	AudioServer.set_bus_volume_db(AudioServer.get_bus_index(FIGHT_BUS), 0.0)
+	if me:
+		me.fight_db = 0.0
+	if new_mix() and at < 0:
+		var lim := AudioEffectHardLimiter.new()
+		lim.resource_name = LIMITER
+		lim.ceiling_db = -1.0          # (true peaks of the old mix reached 0 dBFS in a big fight: the study)
+		lim.pre_gain_db = 0.0
+		lim.release = 0.12
+		AudioServer.add_bus_effect(bus, lim)
+	elif not new_mix() and at >= 0:
+		AudioServer.remove_bus_effect(bus, at)
+	if me:
+		me._streams.clear()
+
+
+func _bus_for(tier: int) -> StringName:
+	if tier == 1 and new_mix() and AudioServer.get_bus_index(FIGHT_BUS) >= 0:
+		return FIGHT_BUS
+	return "SFX" if AudioServer.get_bus_index("SFX") >= 0 else "Master"
+
+
+## Where the Fight bus's duck is heading now (dB).
+func duck_target() -> float:
+	var now := _now()
+	var t := 0.0
+	if now < _speak_until:
+		t = -VOICE_DUCK
+	if now < _line_until:
+		t = minf(t, LINE_DUCK)
+	return t
+
+
+func _process(delta: float) -> void:
+	var b := AudioServer.get_bus_index(FIGHT_BUS)
+	if b >= 0 and AudioServer.get_bus_index("SFX") >= 0 and AudioServer.get_bus_send(b) != &"SFX":
+		AudioServer.set_bus_send(b, "SFX")         # (the SFX bus is made by Music, maybe after this node)
+	if not new_mix():
+		return
+	var to := duck_target()
+	if fight_db > to:
+		fight_db = maxf(to, fight_db - DUCK_DOWN * delta)
+	elif fight_db < to:
+		fight_db = minf(to, fight_db + DUCK_UP * delta)
+	if b >= 0:
+		AudioServer.set_bus_volume_db(b, fight_db)
+
+
+## A campaign dialogue line is being spoken for `secs`: the fight's own din (tier 1) sits lower until it ends.
+static func hold_for_line(secs: float) -> void:
+	if me == null or not new_mix() or secs <= 0.0:
+		return
+	me._line_until = maxi(me._line_until, _now() + int(secs * 1000.0) + 250)
+
+
+var _line_until := 0
+## THE FIGHT BUS (the study's mix): every fight sound (tier 1) plays on a bus of its own, "Fight", sent to SFX, and that
+## bus is turned down while something that must be understood speaks: a unit's voice, a call, the announcer (VOICE_DUCK)
+## or a campaign line (LINE_DUCK). Turning the bus down hushes the shots already ringing too, which a level set on each
+## new sound (the old mix: 5 dB on sounds starting under a voice) cannot. It goes down in about a tenth of a second and
+## comes back over about a second, so nothing pumps.
+const FIGHT_BUS := "Fight"
+const LINE_DUCK := -9.0        # dB on the Fight bus under a campaign line
+const VOICE_DUCK := 7.0        # dB off the Fight bus while a voice, a call or the announcer speaks
+const DUCK_DOWN := 80.0        # dB a second the bus goes down by
+const DUCK_UP := 9.0           # dB a second it comes back
+var fight_db := 0.0            # the Fight bus's duck now (dB, 0 = none)
+var _speak_until := 0          # something that must be understood speaks until then (a voice, a call, the announcer,
+                               # the alarm; not a click or a building's pick)
+
+
+static func _speaking(ms: int) -> void:
+	if me:
+		me._speak_until = maxi(me._speak_until, _now() + ms)
+const NEAR_PX := 450.0         # screen px from the middle: a fight sound nearer than this is "the fight you look at"
+const CROWD_DB := 1.5          # dB softer a new copy of a fight sound comes in for each copy of it still ringing
+const FAR_CAP := 4             # of the 6 fight sounds an instant may start, the ones further off get at most 4
 
 
 func _ready() -> void:
@@ -48,6 +159,8 @@ func _ready() -> void:
 	_voice = _new_player(1)
 	_announcer = _new_player(1)
 	_announcer.process_mode = Node.PROCESS_MODE_ALWAYS     # ("Game paused." is said while paused)
+	_announcer.finished.connect(_announcer_free)
+	apply_mix()
 
 
 func _new_player(poly: int) -> AudioStreamPlayer:
@@ -80,6 +193,8 @@ static func english_only(name: String) -> bool:
 func _find(name: String) -> Array:
 	# spoken lines: assets/voice_<lang>/... (pt, es) first, the English assets/voice/... as the fallback
 	var key := name if Loc.lang == "en" or not name.begins_with("voice/") or english_only(name) else Loc.lang + ":" + name
+	if not new_mix():
+		key = "old:" + key
 	if _streams.has(key):
 		return _streams[key]
 	var out: Array = []
@@ -95,6 +210,11 @@ func _find(name: String) -> Array:
 					out.append(load("%s_%d%s" % [base, i, ext]))
 		if not out.is_empty():
 			break
+	if not new_mix():
+		for i in out.size():
+			var op: String = ORIG + (out[i] as AudioStream).resource_path.trim_prefix("res://assets/")
+			if ResourceLoader.exists(op):
+				out[i] = load(op)
 	_streams[key] = out
 	return out
 
@@ -121,7 +241,7 @@ static func play_f(base: String, faction: String, pos := Vector2.INF) -> void:
 static func play_f_once(base: String, faction: String, gap: float, vol := 0.0) -> void:
 	if me == null:
 		return
-	var now := Time.get_ticks_msec() / 1000.0
+	var now := _now() / 1000.0
 	if now - float(me._said.get("sfx:" + base, -999.0)) < gap:
 		return
 	me._said["sfx:" + base] = now
@@ -193,7 +313,24 @@ static func gain(st: AudioStream) -> float:
 			var k: String = "res://assets/voice/" + rest.get_basename() + ext
 			if SoundMix.GAIN.has(k):
 				return float(SoundMix.GAIN[k])
-	return float(SoundMix.GAIN.get(path, 0.0))
+	if path.begins_with(ORIG):        # (an old, unsoftened file: the level of the file it stands for)
+		path = "res://assets/" + path.substr(ORIG.length())
+	if not new_mix():
+		return float(SoundMix.GAIN.get(path, 0.0))
+	var g := float(SoundMix.GAIN[path]) if SoundMix.GAIN.has(path) else float(SoundMix.ADDED.get(path, 0.0))
+	for k in TRIM:
+		if path.begins_with(k):
+			g += float(TRIM[k])
+	return g
+
+
+## The study's mix: whole groups set apart from the rest by ear-weighted loudness (docs/audio_study.md). The Brood's
+## announcer (the scientist) sat 4 dB over the Crown's and the Clockwork's announcers (median +15.6 dB over the music
+## against +11.7 and +11.2): the level table measures plain loudness, and his voice is bright, which the ear hears louder.
+## The attack alarm (ui/alert_all, 3 s long) was the loudest thing heard in a small or a big fight (28-43% of all the
+## sound but the music, in the study's recordings) and the main thing that drowned the unit voices answering the player:
+## 3 dB lower it is still as loud as any other sound of the game.
+const TRIM := {"res://assets/voice/announcer/brood/": -4.0, "res://assets/audio/ui/alert_all.wav": -3.0}
 
 
 ## 3: the announcer and the interface; 2: unit voices, bugle, horse and recruit calls; 1: the rest.
@@ -211,13 +348,24 @@ static func play(name: String, pos := Vector2.INF, vol := 0.0) -> void:
 	if me == null or hush:
 		return
 	if not heard(name, pos):
+		_tr(name, "fog")
 		return
 	var list := me._find(name)
 	if list.is_empty():
 		return
 	var t_us := Time.get_ticks_usec()
 	var now := _now()
+	var nm := new_mix()
+	var has_d: bool = pos != Vector2.INF and me.camera != null and is_instance_valid(me.camera)
+	var dist := pos.distance_to(me.camera.get_screen_center_position()) * me.camera.zoom.x if has_d else 0.0
+	var d_db := -2.0 - dist / 110.0 if has_d else 0.0
+	if nm and dist > 1100.0:
+		# (the study's mix: a sound too far off to be heard is dropped first, so it no longer takes one of the instant's
+		# few places nor starts its own gap, which kept a near copy of it silent; the old mix counted it, then dropped it)
+		_tr(name, "far", d_db)
+		return
 	if now - int(me._last.get(name, 0)) < int(GAP.get(name, 40)):
+		_tr(name, "gap", d_db)
 		return   # don't stack dozens of identical sounds (a swarm's bites) on top of each other
 	# PRIORITIES (so a big fight is not a wall of noise, as in StarCraft II): voices, the
 	# announcer, bugle and horse calls (tier 2/3) always sound and hush the fight for a moment;
@@ -225,33 +373,46 @@ static func play(name: String, pos := Vector2.INF, vol := 0.0) -> void:
 	# while something more important speaks.
 	var tier := _tier(name)
 	me._starts = me._starts.filter(func(t: int) -> bool: return now - t < 250)
-	if tier == 1 and me._starts.size() >= 6:
+	# (the study's mix: a fight sound off the middle of the screen gets only FAR_CAP of the instant's places, so the two
+	# last ones are kept for the fight the player looks at)
+	var cap := FAR_CAP if nm and tier == 1 and has_d and dist > NEAR_PX else 6
+	if tier == 1 and me._starts.size() >= cap:
+		_tr(name, "cap", d_db)
 		return
 	me._last[name] = now
 	me._starts.append(now)
 	var db := vol
-	if tier == 1 and now < me._duck_until:
-		db -= 5.0
-	elif tier >= 2:
+	if tier == 1 and now < me._duck_until and not nm:
+		db -= 5.0          # (the old mix: a fight sound starting while a voice speaks; the study's mix ducks the Fight bus)
+	if tier >= 2:
 		me._duck_until = now + (1800 if tier == 3 else 1200)
-	if pos != Vector2.INF and me.camera and is_instance_valid(me.camera):
-		var dist := pos.distance_to(me.camera.get_screen_center_position()) * me.camera.zoom.x
+		if name.begins_with("voice/") or name.begins_with("horse/") or name.ends_with("alert") or name.ends_with("alert_all"):
+			_speaking(1800 if tier == 3 else 1200)
+	if has_d:
 		if dist > 1100.0:
+			_tr(name, "far", d_db)
 			return
-		db += -2.0 - dist / 110.0
+		db += d_db
 	var st: AudioStream = list[randi() % list.size()]
 	var j := float(JITTER.get(name, 0.07))
 	var pitch := randf_range(1.0 - j, 1.0 + j)
 	db += gain(st)
+	if nm and tier == 1 and not legacy:
+		# (the study's mix: copies of one sound already ringing make a crowd; each new copy comes in CROWD_DB softer per
+		# copy still sounding (at most 3), so 160 Clock Soldier blows a minute are a clatter, not a wall)
+		db -= CROWD_DB * mini(me._live_copies(name, now), 3)
 	var p: AudioStreamPlayer = me._legacy_player(name, now) if legacy else me._take(name, db, tier, now)
 	if p == null:
+		_tr(name, "pool", db, tier)
 		n_dropped += 1
 		play_us += Time.get_ticks_usec() - t_us
 		return
 	p.stream = prep(st)
 	p.volume_db = db
 	p.pitch_scale = pitch
+	p.bus = me._bus_for(tier)
 	p.play()
+	_tr(name, "played", db, tier)
 	n_started += 1
 	if not legacy:
 		var i := me._pool.find(p)
@@ -270,6 +431,15 @@ static func play(name: String, pos := Vector2.INF, vol := 0.0) -> void:
 		me._legacy_end[name] = [now + len_ms2]
 	play_us += Time.get_ticks_usec() - t_us
 	MatchLog.sound(name)
+
+
+## How many copies of this sound are still ringing (more than a third of the way from their end).
+func _live_copies(name: String, now: int) -> int:
+	var k := 0
+	for x in _pinfo:
+		if x[0] == name and int(x[2]) > now and float(now - int(x[1])) < 0.66 * float(int(x[2]) - int(x[1])):
+			k += 1
+	return k
 
 
 ## Tools: every pool voice free again (tests that run faster than real time clear the limits between steps).
@@ -416,6 +586,7 @@ static func voice(kind: String, what: String) -> void:
 		if randf() < float(x[1]):
 			play(x[0], Vector2.INF, -4.0)
 	if me._voice.playing:
+		_tr("voice/%s/%s" % [kind, what], "busy", 0.0, 2)
 		return
 	var list := me._find("voice/%s/%s" % [kind, what])
 	if list.is_empty() and VOICE_AS.has(kind):
@@ -426,9 +597,11 @@ static func voice(kind: String, what: String) -> void:
 		return
 	me._duck_until = _now() + 1200
 	var vs: AudioStream = list[randi() % list.size()]
+	_speaking(maxi(1200, int(vs.get_length() * 1000.0)))
 	me._voice.stream = prep(vs)
 	me._voice.volume_db = gain(vs)
 	me._voice.play()
+	_tr("voice/%s/%s" % [kind, what], "played", gain(vs), 2)
 	MatchLog.sound("voice/%s/%s" % [kind, what])
 
 
@@ -437,7 +610,7 @@ static func voice(kind: String, what: String) -> void:
 static func announce(faction: String, line: String, gap := 4.0, fallback := "") -> void:
 	if me == null:
 		return
-	var now := Time.get_ticks_msec() / 1000.0
+	var now := _now() / 1000.0
 	if now - float(me._said.get(line, -999.0)) < gap:
 		return
 	me._said[line] = now
@@ -450,10 +623,38 @@ static func announce(faction: String, line: String, gap := 4.0, fallback := "") 
 	if fallback != "":
 		play_f(fallback, faction)
 	var an: AudioStream = list[randi() % list.size()]
-	me._announcer.stream = prep(an)
-	me._announcer.volume_db = gain(an)
-	me._announcer.play()
-	MatchLog.sound("announcer/%s/%s" % [s, line])
+	if me._announcer.playing and new_mix() and not URGENT.has(line):
+		# (the line saying something now would cut the one still speaking: it waits for it, the newest one only)
+		_tr("voice/announcer/%s/%s" % [s, line], "queued", gain(an), 3)
+		me._pending = [an, _now(), "announcer/%s/%s" % [s, line]]
+		return
+	_tr("voice/announcer/%s/%s" % [s, line], "cut_line" if me._announcer.playing else "played", gain(an), 3)
+	me._say(an, "announcer/%s/%s" % [s, line])
+
+
+## Lines said at once even over another (the end of the match, the pause): everything else waits its turn.
+const URGENT := ["victory", "defeat", "paused", "resumed"]
+const PENDING_MS := 4000        # a waiting line older than this is dropped (its news is stale)
+var _pending: Array = []
+
+
+func _say(an: AudioStream, label: String) -> void:
+	_announcer.stream = prep(an)
+	_announcer.volume_db = gain(an)
+	_announcer.play()
+	if new_mix():          # (the study's mix: the fight sits lower while the announcer speaks, as under a unit's voice)
+		_speaking(int(an.get_length() * 1000.0) + 200)
+	MatchLog.sound(label)
+
+
+func _announcer_free() -> void:
+	if _pending.is_empty():
+		return
+	var p := _pending
+	_pending = []
+	if _now() - int(p[1]) <= PENDING_MS:
+		_tr("voice/" + String(p[2]), "played", gain(p[0]), 3)
+		_say(p[0], String(p[2]))
 
 
 ## An enemy AI commander's taunt.

@@ -29,6 +29,8 @@ import os
 import subprocess
 import sys
 import numpy as np
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import soften
 
 SR = 44100
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
@@ -394,6 +396,7 @@ def main(only=None):
         if only and not any(o in name for o in only):
             continue
         x = build(layers)
+        x = soften.apply(name, x, SR, save)        # (the harshest few, docs/audio_study.md; the old one kept in assets/audio_orig/)
         save(path_of(name), x)
         print("%-40s %.2f s" % (name, len(x) / SR))
 

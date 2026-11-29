@@ -1,0 +1,167 @@
+{
+ "name": "band",
+ "secs": 61.5,
+ "rebuild_corr": 0.956,
+ "rebuild_level_db": -0.1,
+ "lufs": -18.8,
+ "short_term_max": -15.2,
+ "short_term_median": -19.8,
+ "lra": 6.5,
+ "true_peak_db": -0.5,
+ "full_scale_samples": 0,
+ "rebuild_over_0dB_samples": 1,
+ "stems": {
+  "ambience": -54.0,
+  "band": -24.3,
+  "fight effects": -17.7,
+  "interface": -26.0,
+  "music": -41.8,
+  "unit voices": -19.0
+ },
+ "at_once": {
+  "median": 1,
+  "p95": 7,
+  "most": 11
+ },
+ "top_sounds": [
+  [
+   "assets/voice/musketeer/attack",
+   "unit voices",
+   22.6
+  ],
+  [
+   "assets/voice/musketeer/select",
+   "unit voices",
+   19.9
+  ],
+  [
+   "assets/voice/musketeer/move",
+   "unit voices",
+   15.0
+  ],
+  [
+   "band/band_scotland",
+   "band",
+   12.8
+  ],
+  [
+   "combat/musketeer_attack",
+   "fight effects",
+   12.6
+  ],
+  [
+   "combat/crown_death",
+   "fight effects",
+   7.3
+  ],
+  [
+   "select/town_hall",
+   "interface",
+   4.3
+  ],
+  [
+   "band/band_pipecalls",
+   "band",
+   3.6
+  ],
+  [
+   "band/band_lament",
+   "band",
+   2.0
+  ]
+ ],
+ "masking": {
+  "unit voices": {
+   "n": 25,
+   "snr_median": -9.4,
+   "hard_to_hear_share": 0.89,
+   "fight_snr_median": -8.8,
+   "fight_hard_share": 0.87,
+   "worst": [
+    {
+     "line": "assets/voice/musketeer/select_2.wav",
+     "kind": "unit voices",
+     "t": 23.0,
+     "snr_median": -13.8,
+     "under3_share": 1.0,
+     "fight_snr_median": -13.8,
+     "fight_under3_share": 1.0
+    },
+    {
+     "line": "assets/voice/musketeer/select_1.wav",
+     "kind": "unit voices",
+     "t": 38.0,
+     "snr_median": -13.7,
+     "under3_share": 1.0,
+     "fight_snr_median": -11.6,
+     "fight_under3_share": 1.0
+    },
+    {
+     "line": "assets/voice/musketeer/attack_2.wav",
+     "kind": "unit voices",
+     "t": 43.0,
+     "snr_median": -12.0,
+     "under3_share": 1.0,
+     "fight_snr_median": -12.0,
+     "fight_under3_share": 1.0
+    }
+   ]
+  }
+ },
+ "music_st_median": -42.9,
+ "effects_over_music_median_db": 26.3,
+ "tries": {
+  "played": 105,
+  "busy": 1,
+  "gap": 148,
+  "pool": 3,
+  "far": 2,
+  "fog": 1
+ },
+ "lost_top": [
+  [
+   "combat/musketeer_attack",
+   "pool",
+   3
+  ],
+  [
+   "voice/musketeer",
+   "busy",
+   1
+  ]
+ ],
+ "lost_by_tier": {
+  "2:busy": 1,
+  "1:pool": 3
+ },
+ "most_played": [
+  [
+   "combat/musketeer_attack",
+   43
+  ],
+  [
+   "combat/crown_death",
+   30
+  ],
+  [
+   "voice/musketeer/attack",
+   9
+  ],
+  [
+   "voice/musketeer/move",
+   8
+  ],
+  [
+   "voice/musketeer/select",
+   8
+  ],
+  [
+   "select/town_hall",
+   6
+  ],
+  [
+   "ui/click",
+   1
+  ]
+ ]
+}

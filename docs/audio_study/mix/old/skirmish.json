@@ -1,0 +1,214 @@
+{
+ "name": "skirmish",
+ "secs": 61.5,
+ "rebuild_corr": 0.981,
+ "rebuild_level_db": -0.0,
+ "lufs": -16.4,
+ "short_term_max": -11.6,
+ "short_term_median": -19.6,
+ "lra": 8.7,
+ "true_peak_db": 0.0,
+ "full_scale_samples": 6,
+ "rebuild_over_0dB_samples": 6,
+ "stems": {
+  "ambience": -54.0,
+  "announcer and alerts": -17.3,
+  "fight effects": -18.0,
+  "interface": -17.0,
+  "music": -28.7,
+  "unit voices": -19.0
+ },
+ "at_once": {
+  "median": 1,
+  "p95": 9,
+  "most": 13
+ },
+ "top_sounds": [
+  [
+   "ui/alert_all",
+   "interface",
+   42.9
+  ],
+  [
+   "assets/voice/musketeer/select",
+   "unit voices",
+   13.5
+  ],
+  [
+   "assets/voice/musketeer/attack",
+   "unit voices",
+   9.1
+  ],
+  [
+   "assets/voice/musketeer/move",
+   "unit voices",
+   8.7
+  ],
+  [
+   "assets/voice/announcer/crown/under_attack",
+   "announcer and alerts",
+   6.3
+  ],
+  [
+   "assets/voice/announcer/crown/base_attack",
+   "announcer and alerts",
+   3.9
+  ],
+  [
+   "combat/musketeer_attack",
+   "fight effects",
+   3.1
+  ],
+  [
+   "assets/voice/cannon/attack",
+   "unit voices",
+   3.0
+  ],
+  [
+   "select/town_hall",
+   "interface",
+   2.6
+  ],
+  [
+   "combat/raptor_death",
+   "fight effects",
+   2.5
+  ],
+  [
+   "assets/voice/crown_army/select",
+   "unit voices",
+   1.7
+  ],
+  [
+   "combat/spitter_death",
+   "fight effects",
+   0.9
+  ]
+ ],
+ "masking": {
+  "unit voices": {
+   "n": 24,
+   "snr_median": 6.1,
+   "hard_to_hear_share": 0.44,
+   "fight_snr_median": 10.6,
+   "fight_hard_share": 0.22,
+   "worst": [
+    {
+     "line": "assets/voice/musketeer/move_1.wav",
+     "kind": "unit voices",
+     "t": 10.5,
+     "snr_median": -19.5,
+     "under3_share": 1.0,
+     "fight_snr_median": -19.5,
+     "fight_under3_share": 1.0
+    },
+    {
+     "line": "assets/voice/musketeer/select_1.wav",
+     "kind": "unit voices",
+     "t": 8.0,
+     "snr_median": -13.4,
+     "under3_share": 1.0,
+     "fight_snr_median": -10.0,
+     "fight_under3_share": 1.0
+    },
+    {
+     "line": "assets/voice/musketeer/move_1.wav",
+     "kind": "unit voices",
+     "t": 48.0,
+     "snr_median": -11.4,
+     "under3_share": 1.0,
+     "fight_snr_median": 0.4,
+     "fight_under3_share": 0.62
+    }
+   ]
+  },
+  "announcer and alerts": {
+   "n": 5,
+   "snr_median": 14.3,
+   "hard_to_hear_share": 0.1,
+   "fight_snr_median": 33.9,
+   "fight_hard_share": 0.08,
+   "worst": [
+    {
+     "line": "assets/voice/announcer/crown/base_attack.ogg",
+     "kind": "announcer and alerts",
+     "t": 8.0,
+     "snr_median": 5.5,
+     "under3_share": 0.42,
+     "fight_snr_median": 7.0,
+     "fight_under3_share": 0.42
+    },
+    {
+     "line": "assets/voice/announcer/crown/base_attack.ogg",
+     "kind": "announcer and alerts",
+     "t": 38.0,
+     "snr_median": 10.7,
+     "under3_share": 0.08,
+     "fight_snr_median": 33.9,
+     "fight_under3_share": 0.0
+    },
+    {
+     "line": "assets/voice/announcer/crown/under_attack.ogg",
+     "kind": "announcer and alerts",
+     "t": 19.1,
+     "snr_median": 14.3,
+     "under3_share": 0.0,
+     "fight_snr_median": 52.3,
+     "fight_under3_share": 0.0
+    }
+   ]
+  }
+ },
+ "music_st_median": -32.7,
+ "effects_over_music_median_db": 16.1,
+ "tries": {
+  "played": 95,
+  "gap": 40,
+  "busy": 1,
+  "far": 2
+ },
+ "lost_top": [
+  [
+   "voice/musketeer",
+   "busy",
+   1
+  ]
+ ],
+ "lost_by_tier": {
+  "2:busy": 1
+ },
+ "most_played": [
+  [
+   "combat/musketeer_attack",
+   15
+  ],
+  [
+   "combat/raptor_death",
+   11
+  ],
+  [
+   "voice/musketeer/select",
+   8
+  ],
+  [
+   "combat/raptor_attack",
+   7
+  ],
+  [
+   "voice/musketeer/move",
+   7
+  ],
+  [
+   "select/town_hall",
+   6
+  ],
+  [
+   "combat/pikeman_attack",
+   6
+  ],
+  [
+   "voice/musketeer/attack",
+   6
+  ]
+ ]
+}

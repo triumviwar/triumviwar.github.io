@@ -1,0 +1,240 @@
+{
+ "name": "dialogue",
+ "secs": 61.5,
+ "rebuild_corr": 0.979,
+ "rebuild_level_db": -0.1,
+ "lufs": -15.9,
+ "short_term_max": -11.2,
+ "short_term_median": -20.8,
+ "lra": 18.5,
+ "true_peak_db": -0.8999999761581421,
+ "full_scale_samples": 0,
+ "rebuild_over_0dB_samples": 4,
+ "stems": {
+  "ambience": -54.0,
+  "dialogue": -16.0,
+  "fight effects": -13.5,
+  "music": -31.3,
+  "unit voices": -20.7
+ },
+ "at_once": {
+  "median": 0,
+  "p95": 11,
+  "most": 14
+ },
+ "top_sounds": [
+  [
+   "campaign/voice/p01/t_smoke",
+   "dialogue",
+   20.5
+  ],
+  [
+   "campaign/voice/p01/f_canister_load",
+   "dialogue",
+   17.2
+  ],
+  [
+   "campaign/voice/p01/p1_rugg",
+   "dialogue",
+   10.9
+  ],
+  [
+   "combat/spitter_hit",
+   "fight effects",
+   8.1
+  ],
+  [
+   "combat/raptor_death",
+   "fight effects",
+   7.4
+  ],
+  [
+   "combat/musketeer_attack",
+   "fight effects",
+   7.2
+  ],
+  [
+   "combat/pikeman_attack",
+   "fight effects",
+   5.6
+  ],
+  [
+   "campaign/voice/p01/f_fire",
+   "dialogue",
+   4.7
+  ],
+  [
+   "combat/crown_death",
+   "fight effects",
+   4.1
+  ],
+  [
+   "combat/spitter_death",
+   "fight effects",
+   4.0
+  ],
+  [
+   "combat/spitter_attack",
+   "fight effects",
+   3.2
+  ],
+  [
+   "assets/voice/crown_army/select",
+   "unit voices",
+   2.9
+  ]
+ ],
+ "masking": {
+  "unit voices": {
+   "n": 1,
+   "snr_median": 18.0,
+   "hard_to_hear_share": 0.06,
+   "fight_snr_median": 18.0,
+   "fight_hard_share": 0.06,
+   "worst": [
+    {
+     "line": "assets/voice/crown_army/select_2.wav",
+     "kind": "unit voices",
+     "t": 1.0,
+     "snr_median": 18.0,
+     "under3_share": 0.06,
+     "fight_snr_median": 18.0,
+     "fight_under3_share": 0.06
+    }
+   ]
+  },
+  "dialogue": {
+   "n": 5,
+   "snr_median": 24.3,
+   "hard_to_hear_share": 0.04,
+   "fight_snr_median": 24.3,
+   "fight_hard_share": 0.04,
+   "worst": [
+    {
+     "line": "campaign/voice/p01/f_fire.ogg",
+     "kind": "dialogue",
+     "t": 6.0,
+     "snr_median": 11.7,
+     "under3_share": 0.2,
+     "fight_snr_median": 11.7,
+     "fight_under3_share": 0.2
+    },
+    {
+     "line": "campaign/voice/p01/f_fire.ogg",
+     "kind": "dialogue",
+     "t": 54.0,
+     "snr_median": 13.9,
+     "under3_share": 0.0,
+     "fight_snr_median": 13.9,
+     "fight_under3_share": 0.0
+    },
+    {
+     "line": "campaign/voice/p01/f_canister_load.ogg",
+     "kind": "dialogue",
+     "t": 42.0,
+     "snr_median": 24.3,
+     "under3_share": 0.0,
+     "fight_snr_median": 24.3,
+     "fight_under3_share": 0.0
+    }
+   ]
+  }
+ },
+ "music_st_median": -34.7,
+ "effects_over_music_median_db": 25.8,
+ "tries": {
+  "played": 126,
+  "gap": 240,
+  "cap": 48,
+  "far": 2
+ },
+ "lost_top": [
+  [
+   "combat/musketeer_attack",
+   "cap",
+   16
+  ],
+  [
+   "combat/spitter_attack",
+   "cap",
+   9
+  ],
+  [
+   "combat/raptor_attack",
+   "cap",
+   9
+  ],
+  [
+   "combat/raptor_death",
+   "cap",
+   4
+  ],
+  [
+   "combat/spitter_hit",
+   "cap",
+   3
+  ],
+  [
+   "combat/crown_death",
+   "cap",
+   2
+  ],
+  [
+   "combat/spitter_death",
+   "cap",
+   2
+  ],
+  [
+   "combat/cannon_attack",
+   "cap",
+   1
+  ],
+  [
+   "combat/pikeman_attack",
+   "cap",
+   1
+  ],
+  [
+   "combat/cannon_hit",
+   "cap",
+   1
+  ]
+ ],
+ "lost_by_tier": {
+  "1:cap": 48
+ },
+ "most_played": [
+  [
+   "combat/musketeer_attack",
+   31
+  ],
+  [
+   "combat/spitter_hit",
+   22
+  ],
+  [
+   "combat/raptor_death",
+   17
+  ],
+  [
+   "combat/spitter_attack",
+   15
+  ],
+  [
+   "combat/pikeman_attack",
+   10
+  ],
+  [
+   "combat/raptor_attack",
+   9
+  ],
+  [
+   "combat/crown_death",
+   8
+  ],
+  [
+   "combat/spitter_death",
+   8
+  ]
+ ]
+}

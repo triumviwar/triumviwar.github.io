@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.265", "items": [
+		"THE AUDIO STUDY: Settings > SOUND > AUDIO MIX, CLEARER by default (AS BEFORE plays the game as it sounded until now, to compare). The harshest sounds are softened (the Hatchlings, Skywings and Ticking Owls, the Spitter's spit, the Brood's growth sounds, the Clockwork's brightest clangs); the voices that had no level (Dragoon, dismounted riders, Mortar, Messenger, Powder Wagon, Pikeman, the band) now speak as loud as the rest; the fight sits a little lower while a unit, the announcer or a campaign line speaks; an announcer line waits for the one before instead of cutting it off; fighting in the middle of the screen is heard before fighting off to the side; and a limiter stops the crackle when many sounds play at once. The study and its plan: docs/audio_study.md.",
+	]},
 	{"v": "0.38.263", "items": [
 		"The Brood computer stutters far less: the searches it runs to choose where its creatures grow and root (a Sire's nest, Mound Turtles, Rootmaws) are 3 to 10 times quicker, so its thinks no longer freeze the game for 30 to 80 milliseconds. It makes exactly the same choices as before, checked move by move on whole games (docs/brood_ai_perf.md).",
 	]},

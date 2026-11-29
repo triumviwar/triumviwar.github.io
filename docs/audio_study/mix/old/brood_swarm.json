@@ -1,0 +1,264 @@
+{
+ "name": "brood_swarm",
+ "secs": 61.5,
+ "rebuild_corr": 0.959,
+ "rebuild_level_db": -0.1,
+ "lufs": -13.2,
+ "short_term_max": -9.7,
+ "short_term_median": -20.4,
+ "lra": 21.4,
+ "true_peak_db": 0.6000000238418579,
+ "full_scale_samples": 316,
+ "rebuild_over_0dB_samples": 307,
+ "stems": {
+  "ambience": -54.0,
+  "announcer and alerts": -15.7,
+  "fight effects": -13.5,
+  "interface": -15.7,
+  "music": -28.7,
+  "unit voices": -16.8
+ },
+ "at_once": {
+  "median": 0,
+  "p95": 13,
+  "most": 16
+ },
+ "top_sounds": [
+  [
+   "ui/alert_all",
+   "interface",
+   38.9
+  ],
+  [
+   "assets/voice/announcer/brood/under_attack",
+   "announcer and alerts",
+   14.1
+  ],
+  [
+   "assets/voice/announcer/brood/base_attack",
+   "announcer and alerts",
+   13.0
+  ],
+  [
+   "assets/audio_orig/audio/combat/spitter_attack",
+   "fight effects",
+   4.4
+  ],
+  [
+   "combat/musketeer_attack",
+   "fight effects",
+   4.3
+  ],
+  [
+   "combat/raptor_death",
+   "fight effects",
+   4.0
+  ],
+  [
+   "combat/spitter_hit",
+   "fight effects",
+   3.9
+  ],
+  [
+   "combat/spitter_death",
+   "fight effects",
+   3.8
+  ],
+  [
+   "combat/crown_death",
+   "fight effects",
+   2.6
+  ],
+  [
+   "assets/voice/raptor/attack",
+   "unit voices",
+   2.2
+  ],
+  [
+   "assets/voice/raptor/move",
+   "unit voices",
+   2.1
+  ],
+  [
+   "combat/pikeman_attack",
+   "fight effects",
+   2.0
+  ]
+ ],
+ "masking": {
+  "unit voices": {
+   "n": 8,
+   "snr_median": 1.1,
+   "hard_to_hear_share": 0.51,
+   "fight_snr_median": 1.8,
+   "fight_hard_share": 0.51,
+   "worst": [
+    {
+     "line": "assets/voice/raptor/attack_1.wav",
+     "kind": "unit voices",
+     "t": 13.0,
+     "snr_median": -1.9,
+     "under3_share": 0.75,
+     "fight_snr_median": -1.8,
+     "fight_under3_share": 0.75
+    },
+    {
+     "line": "assets/voice/spitter/select_3.wav",
+     "kind": "unit voices",
+     "t": 15.5,
+     "snr_median": 0.1,
+     "under3_share": 1.0,
+     "fight_snr_median": 0.2,
+     "fight_under3_share": 1.0
+    },
+    {
+     "line": "assets/voice/raptor/move_1.wav",
+     "kind": "unit voices",
+     "t": 10.5,
+     "snr_median": 0.5,
+     "under3_share": 0.83,
+     "fight_snr_median": 0.5,
+     "fight_under3_share": 0.83
+    }
+   ]
+  },
+  "announcer and alerts": {
+   "n": 5,
+   "snr_median": 5.2,
+   "hard_to_hear_share": 0.46,
+   "fight_snr_median": 6.1,
+   "fight_hard_share": 0.45,
+   "worst": [
+    {
+     "line": "assets/voice/announcer/brood/under_attack.ogg",
+     "kind": "announcer and alerts",
+     "t": 15.7,
+     "snr_median": -9.8,
+     "under3_share": 1.0,
+     "fight_snr_median": -9.4,
+     "fight_under3_share": 1.0
+    },
+    {
+     "line": "assets/voice/announcer/brood/base_attack.ogg",
+     "kind": "announcer and alerts",
+     "t": 8.0,
+     "snr_median": -3.3,
+     "under3_share": 0.93,
+     "fight_snr_median": -2.9,
+     "fight_under3_share": 0.86
+    },
+    {
+     "line": "assets/voice/announcer/brood/base_attack.ogg",
+     "kind": "announcer and alerts",
+     "t": 38.0,
+     "snr_median": 5.2,
+     "under3_share": 0.29,
+     "fight_snr_median": 6.1,
+     "fight_under3_share": 0.29
+    }
+   ]
+  }
+ },
+ "music_st_median": -32.1,
+ "effects_over_music_median_db": 19.4,
+ "tries": {
+  "played": 213,
+  "busy": 1,
+  "far": 98,
+  "gap": 422,
+  "cap": 217,
+  "fog": 11,
+  "pool": 1
+ },
+ "lost_top": [
+  [
+   "combat/musketeer_attack",
+   "cap",
+   80
+  ],
+  [
+   "combat/pikeman_attack",
+   "cap",
+   38
+  ],
+  [
+   "combat/raptor_death",
+   "cap",
+   27
+  ],
+  [
+   "combat/spitter_attack",
+   "cap",
+   22
+  ],
+  [
+   "combat/raptor_attack",
+   "cap",
+   18
+  ],
+  [
+   "combat/spitter_hit",
+   "cap",
+   9
+  ],
+  [
+   "combat/crown_death",
+   "cap",
+   6
+  ],
+  [
+   "combat/spitter_death",
+   "cap",
+   6
+  ],
+  [
+   "work/grub_deliver",
+   "cap",
+   5
+  ],
+  [
+   "brood/grub_take",
+   "cap",
+   3
+  ]
+ ],
+ "lost_by_tier": {
+  "2:busy": 1,
+  "1:cap": 217,
+  "1:pool": 1
+ },
+ "most_played": [
+  [
+   "combat/spitter_hit",
+   36
+  ],
+  [
+   "combat/musketeer_attack",
+   35
+  ],
+  [
+   "combat/spitter_attack",
+   30
+  ],
+  [
+   "combat/raptor_death",
+   21
+  ],
+  [
+   "combat/raptor_attack",
+   20
+  ],
+  [
+   "combat/pikeman_attack",
+   20
+  ],
+  [
+   "combat/crown_death",
+   15
+  ],
+  [
+   "combat/spitter_death",
+   13
+  ]
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "name": "clock_spam",
+ "secs": 61.5,
+ "rebuild_corr": 0.963,
+ "rebuild_level_db": 0.3,
+ "lufs": -15.9,
+ "short_term_max": -13.2,
+ "short_term_median": -18.3,
+ "lra": 20.4,
+ "true_peak_db": -0.699999988079071,
+ "full_scale_samples": 0,
+ "rebuild_over_0dB_samples": 102,
+ "stems": {
+  "ambience": -54.0,
+  "announcer and alerts": -15.7,
+  "fight effects": -16.6,
+  "interface": -22.8,
+  "music": -32.9,
+  "unit voices": -17.3
+ },
+ "at_once": {
+  "median": 2,
+  "p95": 12,
+  "most": 16
+ },
+ "top_sounds": [
+  [
+   "combat/clock_soldier_attack",
+   "fight effects",
+   17.5
+  ],
+  [
+   "combat/clock_soldier_death",
+   "fight effects",
+   15.1
+  ],
+  [
+   "combat/springer_attack",
+   "fight effects",
+   9.8
+  ],
+  [
+   "combat/springer_death",
+   "fight effects",
+   7.3
+  ],
+  [
+   "assets/voice/announcer/clock/under_attack",
+   "announcer and alerts",
+   6.3
+  ],
+  [
+   "clock/alert",
+   "announcer and alerts",
+   6.0
+  ],
+  [
+   "assets/voice/winder/attack",
+   "unit voices",
+   5.8
+  ],
+  [
+   "assets/voice/clock_soldier/attack",
+   "unit voices",
+   5.5
+  ],
+  [
+   "combat/winder_death",
+   "fight effects",
+   4.8
+  ],
+  [
+   "assets/voice/winder/select",
+   "unit voices",
+   4.5
+  ],
+  [
+   "assets/voice/announcer/clock/base_attack",
+   "announcer and alerts",
+   4.1
+  ],
+  [
+   "select/clocktower",
+   "interface",
+   3.9
+  ]
+ ],
+ "masking": {
+  "unit voices": {
+   "n": 12,
+   "snr_median": 5.8,
+   "hard_to_hear_share": 0.21,
+   "fight_snr_median": 6.7,
+   "fight_hard_share": 0.05,
+   "worst": [
+    {
+     "line": "assets/voice/winder/select_2.wav",
+     "kind": "unit voices",
+     "t": 8.0,
+     "snr_median": -1.8,
+     "under3_share": 0.6,
+     "fight_snr_median": 6.8,
+     "fight_under3_share": 0.0
+    },
+    {
+     "line": "assets/voice/winder/select_2.wav",
+     "kind": "unit voices",
+     "t": 23.0,
+     "snr_median": 1.6,
+     "under3_share": 0.6,
+     "fight_snr_median": 12.6,
+     "fight_under3_share": 0.0
+    },
+    {
+     "line": "assets/voice/winder/move_1.wav",
+     "kind": "unit voices",
+     "t": 18.0,
+     "snr_median": 1.7,
+     "under3_share": 0.75,
+     "fight_snr_median": 4.5,
+     "fight_under3_share": 0.25
+    }
+   ]
+  },
+  "announcer and alerts": {
+   "n": 8,
+   "snr_median": -0.2,
+   "hard_to_hear_share": 0.69,
+   "fight_snr_median": 17.5,
+   "fight_hard_share": 0.17,
+   "worst": [
+    {
+     "line": "assets/voice/announcer/clock/base_attack.ogg",
+     "kind": "announcer and alerts",
+     "t": 8.0,
+     "snr_median": -9.9,
+     "under3_share": 1.0,
+     "fight_snr_median": 0.4,
+     "fight_under3_share": 0.9
+    },
+    {
+     "line": "assets/voice/announcer/clock/base_attack.ogg",
+     "kind": "announcer and alerts",
+     "t": 38.0,
+     "snr_median": -8.1,
+     "under3_share": 0.8,
+     "fight_snr_median": 20.7,
+     "fight_under3_share": 0.0
+    },
+    {
+     "line": "assets/voice/announcer/clock/under_attack.ogg",
+     "kind": "announcer and alerts",
+     "t": 23.0,
+     "snr_median": -4.5,
+     "under3_share": 0.8,
+     "fight_snr_median": 8.1,
+     "fight_under3_share": 0.1
+    }
+   ]
+  }
+ },
+ "music_st_median": -36.3,
+ "effects_over_music_median_db": 24.2,
+ "tries": {
+  "played": 406,
+  "busy": 1,
+  "gap": 1128,
+  "cap": 22,
+  "far": 110,
+  "fog": 161
+ },
+ "lost_top": [
+  [
+   "combat/clock_soldier_death",
+   "cap",
+   6
+  ],
+  [
+   "combat/springer_attack",
+   "cap",
+   5
+  ],
+  [
+   "combat/springer_death",
+   "cap",
+   5
+  ],
+  [
+   "combat/springer_jump",
+   "cap",
+   2
+  ],
+  [
+   "work/winder_repair",
+   "cap",
+   2
+  ],
+  [
+   "voice/clock_soldier",
+   "busy",
+   1
+  ],
+  [
+   "combat/springer_crouch",
+   "cap",
+   1
+  ],
+  [
+   "combat/clock_soldier_attack",
+   "cap",
+   1
+  ]
+ ],
+ "lost_by_tier": {
+  "2:busy": 1,
+  "1:cap": 22
+ },
+ "most_played": [
+  [
+   "combat/clock_soldier_attack",
+   163
+  ],
+  [
+   "combat/springer_attack",
+   102
+  ],
+  [
+   "combat/clock_soldier_death",
+   54
+  ],
+  [
+   "combat/springer_death",
+   16
+  ],
+  [
+   "combat/winder_death",
+   10
+  ],
+  [
+   "work/winder_repair",
+   9
+  ],
+  [
+   "combat/springer_crouch",
+   7
+  ],
+  [
+   "combat/springer_jump",
+   6
+  ]
+ ]
+}
