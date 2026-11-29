@@ -31,6 +31,11 @@ const RAID_K := 2.0              # the squad sent is worth this many times the r
 const RAID_MIN_N := 2            # ... and at least this many men
 const RAID_LEASH := 520.0        # a squad man this far from our nearest building comes back
 const REPOST_AFTER := 7.0        # a hand that ran goes to a safe post after this long (AI.FLEE_MAX is 60)
+const HOT_R := 650.0             # a post this near a raider seen lately is no safe post ...
+const HOT_T := 25.0              # ... for this long
+const REPOST_GAP := 30.0         # a hand is sent to a new post at most once in this long
+const POST_R := 520.0            # the squad stands at our work site this near the raid (else at the raid)
+const GUARD_MAX := 4             # guards a hall is given in a game at most (the dead are replaced up to this)
 const GUARD_RAIDS := 2           # a hall raided this many times (at least RAID_GAP apart) keeps a guard
 const RAID_GAP := 40.0
 const GUARD_N := 2
@@ -65,6 +70,8 @@ var _team_ok := true
 var squad: Dictionary = {}       # Unit -> {"spot": Vector2, "t0": float}: the men sent to a small raid
 var guards: Dictionary = {}      # Unit -> hall (Building): the hall guards
 var _raids_at: Dictionary = {}   # hall -> [clock of each raid seen near it]
+var _given: Dictionary = {}      # hall -> guards given so far
+var _seen: Array = []            # [position, clock] of the raids at home lately (the hands keep away)
 var _small_t := -1.0             # (cache) the clock _small was worked out
 var _small := false
 var raid_peak := 0.0             # the biggest raid at home lately (worth), and when
@@ -180,6 +187,7 @@ func defend(army: Array, spots: Array) -> bool:
 	raided_t = game.clock
 	stats["small_raids"] += 1
 	_note_hall_raids(spots)
+	_note_seen(spots)
 	# the squad men: dead or too far are let go; the rest follow their raid
 	var asses: Array = []
 	for sp in spots:
@@ -198,8 +206,10 @@ func defend(army: Array, spots: Array) -> bool:
 			_release(u)
 			continue
 		e["spot"] = a["spot"]
-		if u.order == "idle" or (u.order == "move" and u.target == null):
-			u.cmd_move(a["spot"] + Vector2(randf_range(-30, 30), randf_range(-30, 30)), true)
+		# (it stands at the work site the raid came for: no chase of riders round the base)
+		var post: Vector2 = e["post"]
+		if u.order == "idle" and u.target == null and u.position.distance_to(post) > 120.0:
+			u.cmd_move(post + Vector2(randf_range(-30, 30), randf_range(-30, 30)), true)
 	for a in asses:
 		var spot: Vector2 = a["spot"]
 		var need: float = maxf(float(a["value"]) * RAID_K, 1.0)
@@ -224,11 +234,12 @@ func defend(army: Array, spots: Array) -> bool:
 					return xr
 			return x.position.distance_to(spot) < y.position.distance_to(spot))
 		var sent := 0
+		var post := _work_post(spot)
 		for u in pool:
 			if got >= need and n >= RAID_MIN_N:
 				break
-			squad[u] = {"spot": spot, "t0": game.clock}
-			u.cmd_move(spot + Vector2(randf_range(-30, 30), randf_range(-30, 30)), true)
+			squad[u] = {"spot": spot, "t0": game.clock, "post": post}
+			u.cmd_move(post + Vector2(randf_range(-30, 30), randf_range(-30, 30)), true)
 			got += ai._unit_value(u)
 			n += 1
 			sent += 1
@@ -236,6 +247,36 @@ func defend(army: Array, spots: Array) -> bool:
 			stats["squads_sent"] += 1
 			_say("raid", "meets a raid worth %d at its workers with %d soldiers worth %d; the rest of its army plays on" % [int(a["value"]), n, int(got)], 30.0)
 	return true
+
+
+## Our work site (a Farm, Mill or hall) nearest the raid, between it and the raid: where the squad stands.
+func _work_post(spot: Vector2) -> Vector2:
+	var best: Building = null
+	var bd := POST_R
+	for b in game.buildings:
+		if b.team != team or b.dead or not b.built or b.crew_max() == 0:
+			continue
+		var d: float = b.center().distance_to(spot)
+		if d < bd:
+			bd = d
+			best = b
+	if best == null:
+		return spot
+	return best.center().lerp(spot, 0.35)
+
+
+func _note_seen(spots: Array) -> void:
+	for sp in spots:
+		_seen.append([sp, game.clock])
+	while not _seen.is_empty() and game.clock - float(_seen[0][1]) > HOT_T:
+		_seen.pop_front()
+
+
+func _hot(p: Vector2) -> bool:
+	for e in _seen:
+		if game.clock - float(e[1]) <= HOT_T and (e[0] as Vector2).distance_to(p) < HOT_R:
+			return true
+	return false
 
 
 func has(u: Unit) -> bool:
@@ -291,11 +332,14 @@ func repost(fled: Dictionary) -> void:
 		var e: Dictionary = fled[w]
 		if game.clock - float(e["since"]) < REPOST_AFTER or w.order == "build":
 			continue
+		if game.clock - float(w.get_meta("ahcr_rp", -999.0)) < REPOST_GAP:
+			continue
 		var site := _safe_post(w)
 		if site == null:
 			continue
 		fled.erase(w)
 		w.set_meta("guard", false)
+		w.set_meta("ahcr_rp", game.clock)
 		w.cmd_gather(site)
 		stats["reposted"] += 1
 
@@ -308,7 +352,7 @@ func _safe_post(w: Unit) -> Building:
 			continue
 		if b.crew.size() >= b.crew_max():
 			continue
-		if ai._unsafe(b.center(), w.position):
+		if ai._unsafe(b.center(), w.position) or _hot(b.center()):
 			continue
 		var d: float = b.center().distance_to(w.position)
 		if d < bd:
@@ -344,13 +388,14 @@ func guard_tick(army: Array) -> void:
 		if (_raids_at[h] as Array).size() < GUARD_RAIDS:
 			continue
 		var have := guards.values().filter(func(x) -> bool: return x == h).size()
-		if have >= GUARD_N:
+		if have >= GUARD_N or int(_given.get(h, 0)) >= GUARD_MAX:
 			_post_guards(h)
 			continue
 		var pool: Array = army.filter(func(u: Unit) -> bool: return u.kind == "musketeer" and not squad.has(u) and not guards.has(u) and not ai._wave_set.has(u))
 		pool.sort_custom(func(x: Unit, y: Unit) -> bool: return x.position.distance_to(h.center()) < y.position.distance_to(h.center()))
-		for u in pool.slice(0, GUARD_N - have):
+		for u in pool.slice(0, mini(GUARD_N - have, GUARD_MAX - int(_given.get(h, 0)))):
 			guards[u] = h
+			_given[h] = int(_given.get(h, 0)) + 1
 			stats["guards_set"] += 1
 			_say("guard%d" % h.get_instance_id(), "keeps %d Musketeers by a Town Hall raided %d times" % [GUARD_N, (_raids_at[h] as Array).size()], 9999.0)
 		_post_guards(h)
