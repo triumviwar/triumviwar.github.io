@@ -8,7 +8,7 @@ extends Node
 ##   "vanilla"  your faction's music; in a full battle, now and then (ENEMY_CHANCE) a battle piece of an enemy faction
 ##   "faction"  only your faction's music
 ##   "all"      everything, shuffled
-##   "picked"   only the pieces ticked in the music player
+## In every mode only the pieces ticked in the music player play (THE TICKS below).
 ## Also owns the Music / SFX buses and the on/off settings (saved in user://settings.cfg).
 
 const FACTION_KEY := {"crown": "crown", "brood": "brood", "clockwork": "clock"}
@@ -18,9 +18,18 @@ const BASE_TITLES := {
 	"brood_peace": "The Warm Swamp", "brood_battle": "Hunger",
 	"clock_peace": "Winding the Spring", "clock_battle": "Brass and Steam",
 }
-const MODES := ["vanilla", "faction", "all", "picked"]
+const MODES := ["vanilla", "faction", "all"]
 const MODE_NAMES := {"vanilla": "YOUR FACTION + A LITTLE OF THE ENEMY", "faction": "YOUR FACTION ONLY",
-	"all": "EVERYTHING, SHUFFLED", "picked": "ONLY THE TICKED PIECES"}
+	"all": "EVERYTHING, SHUFFLED"}
+## THE TICKS (owner 2026-11-29): every match piece and overture has a tick in the music player and only ticked pieces
+## play, in every mode and at the main menu (a pool with nothing ticked falls back to all of it). Nothing is deleted.
+## The default ticks: every ElevenLabs piece (FEATURED) and the best generated ones (BEST: the 11 that scored 11 of 14
+## in docs/music_study_classical.md, and two Clockwork battle pieces at 10 so its battles have more than two).
+## A piece added later starts ticked. TICKS_V: the version of the default; a settings file older than it gets it once.
+const BEST := ["brood_battle_3", "brood_battle_6", "brood_battle_9", "brood_battle_11", "brood_battle_13",
+	"brood_peace_6", "clock_battle_7", "clock_peace_5", "crown_battle_4", "crown_peace_8", "menu_5",
+	"clock_battle_3", "clock_battle_5"]
+const TICKS_V := 2
 const ENEMY_CHANCE := 0.2
 const HEAT_HIGH := 14.0   # a fight this hot gets the full battle pieces; a milder one a skirmish piece
 ## Pieces with a job of their own, whatever their name says: "open" starts a match (with the calm
@@ -37,8 +46,10 @@ const ROLES := {"crown_battle_6": "open", "crown_battle_7": "skirmish", "crown_b
 	"clock_battle_14": "open", "clock_battle_15": "skirmish",
 	"brood_battle_14": "open", "brood_battle_15": "skirmish",
 	# the second batch (2026-11-22)
-	"crown_battle_15": "open", "crown_battle_16": "skirmish"}
-const OPEN_CALM := ["crown_peace", "crown_peace_4", "clock_peace", "brood_peace_4"]
+	"crown_battle_15": "open", "crown_battle_16": "skirmish",
+	# the third batch (2026-11-28, docs/elevenlabs_batch_3.md)
+	"clock_battle_18": "open", "clock_battle_19": "skirmish", "brood_battle_18": "open", "brood_battle_19": "skirmish"}
+const OPEN_CALM := ["crown_peace", "crown_peace_4", "clock_peace", "brood_peace_4", "brood_peace_10"]
 ## FEATURED pieces (the owner's ElevenLabs Music, job music-elevenlabs) are picked WEIGHT times as often as a
 ## generated piece and come back sooner: a featured piece is kept out only while it is among the last FEATURED_GAP
 ## pieces of its pool (a generated one waits until most of the pool has played). The old pieces stay in rotation.
@@ -47,7 +58,10 @@ const FEATURED := ["crown_battle_12", "crown_battle_13", "crown_battle_14", "cro
 	"clock_battle_14", "clock_battle_15", "clock_battle_16", "clock_peace_8",
 	"brood_battle_14", "brood_battle_15", "brood_battle_16", "brood_peace_8", "menu_11",
 	"menu_12", "menu_13", "crown_battle_15", "crown_battle_16", "crown_battle_17", "crown_battle_18",
-	"clock_battle_17", "brood_battle_17"]
+	"clock_battle_17", "brood_battle_17",
+	"crown_peace_11", "clock_battle_18", "clock_battle_19", "clock_peace_9", "brood_battle_18", "brood_battle_19",
+	"brood_peace_9",
+	"brood_peace_10", "brood_battle_20", "clock_battle_20", "clock_battle_21", "menu_14", "menu_15", "crown_battle_19"]
 const WEIGHT := 3.0
 const FEATURED_GAP := 2
 const MENU_FIRST := "menu_11"
@@ -72,7 +86,7 @@ var music_vol := 0.5           # the sliders (0 to 1): music sat too loud over t
 var sound_vol := 1.0
 var amb_vol := 1.0
 var mode := "vanilla"
-var off_list: Array = []  # pieces left out in "picked" mode
+var off_list: Array = []  # pieces unticked in the music player (THE TICKS)
 var _a: AudioStreamPlayer
 var _b: AudioStreamPlayer
 var _sting: AudioStreamPlayer
@@ -119,10 +133,16 @@ func _ready() -> void:
 		sound_vol = clampf(Settings._float(cfg, "audio", "sound_vol", 1.0), 0.0, 1.0)
 		amb_vol = clampf(Settings._float(cfg, "audio", "amb_vol", 1.0), 0.0, 1.0)
 		mode = Settings._str(cfg, "audio", "music_mode", "vanilla")
+		if mode == "picked":
+			mode = "all"          # (the old "only the ticked pieces": the ticks now count in every mode)
 		if not MODES.has(mode):
 			mode = "vanilla"
 		var off: Variant = cfg.get_value("audio", "music_off", [])
 		off_list = off if off is Array else []
+		if int(Settings._float(cfg, "audio", "music_ticks_v", 0.0)) < TICKS_V:
+			tick_default()
+	else:
+		tick_default()
 	_apply()
 
 
@@ -229,6 +249,35 @@ func is_enabled(track: String) -> bool:
 	return not off_list.has(track)
 
 
+## Every piece the ticks cover: the factions' match pieces and the overtures (not the campaign's own pieces).
+static func tickable() -> Array:
+	var out: Array = []
+	for stem in titles():
+		var s: String = stem
+		if s == "menu" or s.begins_with("menu_") or s.contains("_peace") or s.contains("_battle"):
+			out.append(s)
+	return out
+
+
+static func recommended(stem: String) -> bool:
+	return FEATURED.has(stem) or BEST.has(stem)
+
+
+## The ticks: "default" (ElevenLabs + the best), "all" or "none".
+func tick_default(which := "default") -> void:
+	off_list.clear()
+	for s in tickable():
+		if which == "none" or (which == "default" and not recommended(s)):
+			off_list.append(s)
+	_save()
+
+
+## Only the ticked pieces of a pool; all of it when none is ticked.
+func _ticked(list: Array) -> Array:
+	var on := list.filter(func(s: String) -> bool: return is_enabled(s))
+	return on if not on.is_empty() else list
+
+
 func _save() -> void:
 	var cfg := ConfigFile.new()
 	cfg.load("user://settings.cfg")     # keep the other sections
@@ -240,6 +289,7 @@ func _save() -> void:
 	cfg.set_value("audio", "amb_vol", amb_vol)
 	cfg.set_value("audio", "music_mode", mode)
 	cfg.set_value("audio", "music_off", off_list)
+	cfg.set_value("audio", "music_ticks_v", TICKS_V)
 	cfg.save("user://settings.cfg")
 
 
@@ -312,10 +362,10 @@ static func campaign_pieces() -> Array:
 
 ## The next overture: a shuffled round of all of them, never the one that just played.
 func _next_menu() -> String:
-	var all := menu_pieces()
+	var all := _ticked(menu_pieces())
 	if all.is_empty():
 		return ""
-	if _last_menu == "" and all.has(MENU_FIRST):
+	if _last_menu == "" and all.has(MENU_FIRST) and is_enabled(MENU_FIRST):
 		_last_menu = MENU_FIRST            # the first overture of the session
 		return MENU_FIRST
 	_menu_bag = _menu_bag.filter(func(m: String) -> bool: return all.has(m))
@@ -338,23 +388,19 @@ func _next_menu() -> String:
 
 
 func _pool(mood: String) -> Array:
-	var own := pieces(_faction, mood)
+	var own := _ticked(pieces(_faction, mood))
 	match mode:
 		"faction":
 			return own
-		"all", "picked":
+		"all":
 			var all: Array = []
 			for f in FACTION_KEY.values():
 				all += pieces(f, mood)
-			if mode == "picked":
-				all = all.filter(func(s: String) -> bool: return is_enabled(s))
-				if all.is_empty():
-					all = own
-			return all
+			return _ticked(all)
 	# vanilla: ours; the enemy's only now and then in a FULL battle, when the armies clash (brood-tune, the owner
 	# 2026-10-30: a Brood player heard too much Crown music; it was ENEMY_CHANCE in every mood, calm and openings too)
 	if mood == "battle" and not _enemies.is_empty() and randf() < ENEMY_CHANCE:
-		var theirs := pieces(_enemies[randi() % _enemies.size()], mood)
+		var theirs := _ticked(pieces(_enemies[randi() % _enemies.size()], mood))
 		if not theirs.is_empty():
 			return theirs
 	return own

@@ -26,9 +26,10 @@ func _initialize() -> void:
 		count[p] = int(count.get(p, 0)) + 1
 	check(not twice, "the menu never plays the same overture twice in a row")
 	var others: Array = Music.menu_pieces().filter(func(s: String) -> bool: return s != Music.MENU_FIRST)
+	var plain: Array = others.filter(func(s: String) -> bool: return not Music.FEATURED.has(s))
 	var avg := 0.0
-	for s in others:
-		avg += float(count.get(s, 0)) / others.size()
+	for s in plain:
+		avg += float(count.get(s, 0)) / plain.size()
 	var r := float(count.get(Music.MENU_FIRST, 0)) / maxf(avg, 1.0)
 	check(r > 2.0 and r < 4.0, "Crown of Ashes about %dx as often at the menu (%.2f)" % [int(Music.WEIGHT), r])
 	check(others.all(func(s: String) -> bool: return count.get(s, 0) > 0), "every other overture still plays")

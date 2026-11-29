@@ -1803,6 +1803,24 @@ func show_music() -> void:
 	top.add_child(mb)
 	var now := Music.me.now_playing()
 	v.add_child(UiStyle.text((Loc.t("Now playing: ") + now) if now != "" else Loc.t("Tap a piece to listen."), 16, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT))
+	# THE TICKS (owner 2026-11-29): only ticked pieces play; three quick choices
+	var tk := HBoxContainer.new()
+	tk.add_theme_constant_override("separation", 10)
+	v.add_child(tk)
+	tk.add_child(UiStyle.text("PLAY ONLY THE TICKED PIECES:", 15, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT, true))
+	for c in [["RECOMMENDED", "default"], ["ALL", "all"], ["NONE", "none"]]:
+		var which: String = c[1]
+		var b := Button.new()
+		b.text = c[0]
+		b.custom_minimum_size = Vector2(150, 40)
+		b.add_theme_font_size_override("font_size", 15)
+		b.tooltip_text = {"default": "Every ElevenLabs piece and the best of the rest", "all": "Every piece",
+			"none": "Untick everything, then tick the pieces you want"}[which]
+		b.pressed.connect(func() -> void:
+			Music.me.tick_default(which)
+			Sfx.play_any(["ui/click", "click"])
+			show_music())
+		tk.add_child(b)
 	v.add_child(_player_bar())
 	var scroll := ScrollContainer.new()
 	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -1911,7 +1929,7 @@ func _track_row(stem: String, title: String, mood: String) -> Control:
 		Music.me.preview(stem)
 		show_music())
 	h.add_child(play)
-	if Music.me.mode == "picked" and mood != "menu":
+	if Music.tickable().has(stem):
 		var tick := Button.new()
 		var on := Music.me.is_enabled(stem)
 		tick.text = "√" if on else ""

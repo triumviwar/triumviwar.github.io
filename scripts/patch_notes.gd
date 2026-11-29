@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.259", "items": [
+		"THE MUSIC PLAYER'S TICKS: every piece has a tick and only ticked pieces play, in every mode and at the main menu; RECOMMENDED (the default: every ElevenLabs piece and the best of the rest), ALL and NONE. Nothing was removed. 14 new ElevenLabs pieces: a second calm, opening and skirmish piece for each faction, and remakes of seven weaker pieces (Swamp Awakening, Flooded Forest Warpath, March of Iron Kings, Forge March, Three Thrones Overture, Eve of War, Cavalry in the Saddle). 333 new voice lines: Valadares in his new voice, the rider, Brother Tiago, Captain Sobral, Judge Fonseca and Citizen Morel in their final voices, and the Dragoon, Officer, Mortar, Powder Wagon, Messenger and Band now speak.",
+	]},
 	{"v": "0.38.258", "items": [
 		"The Brood computer now wraps the bodies near its home after a fight: grubs go from nearest the bodies, straight to them, as soon as no armed enemy stands within 9 tiles (before, any enemy near the Brood Mother stopped all of it, and a grub sent from a far Rootmaw often gave up). Watching computers play: you now hear only the news of the player you follow or look through (built, trained, researched, buildings lost); with all vision, none. Before, you always heard Player 1's. Valadares now speaks with his own voice.",
 	]},

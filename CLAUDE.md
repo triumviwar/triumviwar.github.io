@@ -26,6 +26,11 @@
 
 ## Current work
 
+- VOICES ENGLISH ONLY (owner 2026-11-29 02:52): "I will not touch on voice translation, only text": record and import only the
+  English voice lines (no Chatterbox --lang pt/es runs, ignore upt__/ues__ files); pt/es stay as translated TEXT.
+- MUSIC TICKS (owner 2026-11-29 02:25): no piece is deleted; the music player ticks pieces (only ticked ones play, every
+  mode and the menu); default RECOMMENDED = every ElevenLabs piece (Music.FEATURED) + Music.BEST; ALL / NONE buttons.
+  New ElevenLabs pieces go in FEATURED. 7 remakes of the weakest generated pieces added beside them (old ones unticked).
 - ACT 3 STEPS 2 AND 4 MERGED 2026-11-28: act3-warmap 0.38.254 (docs/war_map_act3.md, tools/sim_war_clock.gd): after d10 +
   d11 the war map opens Act 3 on THE WORLD, views THE AMERICAS / AFRICA / THE INDIES / THE SOUTHERN SEAS / EUROPE (drawn in
   code, painting slots), pins e01-e20, 12 colonies, THE CLOCK (WarMapData.clock, campaign/warmap.json "clock": the year
