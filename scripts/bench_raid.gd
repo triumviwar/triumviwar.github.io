@@ -185,12 +185,14 @@ func home_dist(p: Vector2) -> float:
 ## Gold the computer's own look must leave alone: the next raider's price while the squad is short and a building could
 ## train it now (BenchHuman hides it during the look, like the computer's own kept gold). The Brood keeps none.
 func reserve() -> int:
-	if game.clock < TRAIN_FROM or _short() <= _free_raiders():
+	if (game.clock < TRAIN_FROM and not (fac == "crown" and game.clock >= BARRACKS_AT - 15.0)) or _short() <= _free_raiders():
 		return 0
 	match fac:
 		"crown":
+			if ai._mine("barracks").is_empty():
+				return int(Defs.BUILDINGS["barracks"]["cost"]) if game.clock >= BARRACKS_AT - 15.0 and not ai._busy_building("barracks") else 0
 			if ai._mine("horse_breeder").is_empty():
-				return int(Defs.BUILDINGS["horse_breeder"]["cost"]) if not ai._mine("barracks").is_empty() and not ai._busy_building("horse_breeder") else 0
+				return int(Defs.BUILDINGS["horse_breeder"]["cost"]) if not ai._busy_building("horse_breeder") else 0
 			for b in ai._mine("barracks"):
 				if b.built and (b.queue as Array).is_empty():
 					return 140
@@ -202,11 +204,12 @@ func reserve() -> int:
 
 
 func _train() -> void:
+	if fac == "crown" and game.clock >= BARRACKS_AT:
+		_breeder()
 	if game.clock < TRAIN_FROM or _short() <= _free_raiders():
 		return
 	match fac:
 		"crown":
-			_breeder()
 			for b in ai._mine("barracks"):
 				if not b.built or (b.queue as Array).size() >= 1:
 					continue
@@ -246,11 +249,21 @@ func _train() -> void:
 
 ## The Crown: the Horse Breeder right after the first Barracks (the owner's raid opening), laid by the computer's own
 ## builder.
+## (A Crown computer that opens with its economy lays its Barracks at ~3:00: the owner's raid comes from an early Barracks,
+## so the harass player lays one from BARRACKS_AT itself.)
+const BARRACKS_AT := 50.0
+
+
 func _breeder() -> void:
+	var bar := ai._mine("barracks")
+	if bar.is_empty():
+		if game.clock >= BARRACKS_AT and not ai._busy_building("barracks") and ai._gold() >= int(Defs.BUILDINGS["barracks"]["cost"]):
+			ai._construct("barracks")
+			_say("lays an early Barracks for the raid")
+		return
 	if not ai._mine("horse_breeder").is_empty() or ai._busy_building("horse_breeder"):
 		return
-	var bar := ai._mine("barracks")
-	if bar.is_empty() or ai._gold() < int(Defs.BUILDINGS["horse_breeder"]["cost"]):
+	if ai._gold() < int(Defs.BUILDINGS["horse_breeder"]["cost"]):
 		return
 	ai._construct("horse_breeder")
 	_say("lays a Horse Breeder for the raid")
