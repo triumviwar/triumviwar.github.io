@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.279": ["El Raptor ahora ataca, salta y muere mirando a todos lados (arte nueva del ataque al sureste, noreste y norte, del salto en cuatro direcciones y de la muerte en cuatro)."],
 	"0.38.278": ["Arte: el Rootmaw muerde hacia delante en todas las direcciones (noreste, norte y sur redibujados; el mordisco al sur tan grande como las vistas de lado); el caballo pastando te mira en la vista sur y gira tres cuartos en el sureste; el Raptor ataca de frente (sur)."],
 	"0.38.277": ["Logros: Nueve Tronos ya tiene nueve tronos, los verdes todos verdes; el abanderado de Dos Contra Uno viste el púrpura de la Corona."],
 	"0.38.276": ["Logros: las 29 medallas ya están pintadas (las otras 21 se suman a las 8 primeras)."],

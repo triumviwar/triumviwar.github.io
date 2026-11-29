@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.279", "items": [
+		"The Raptor now attacks, leaps and dies facing every way (new art for south-east, north-east and north attacks, the leap in four facings, the death in four).",
+	]},
 	{"v": "0.38.278", "items": [
 		"Art: the Rootmaw bites forward in every facing (north-east, north and south redrawn; the south bite as big as the side views); the grazing horse faces you in the south view and turns three-quarters in the south-east; the Raptor slashes facing you (south).",
 	]},
