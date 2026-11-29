@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"The Brood computer (Normal and harder) gathers before it fights: a wave waits at its staging point up to a minute for a big group still on its way there (it used to go after 25 s, so the army arrived in pieces), and fresh creatures join a wave that is fighting only as a group worth a third of it, not in a trickle into a full line. Built and left off after measuring (ai-harass-brood, docs/ai_harass_brood.md): a flexible opening, a raid answer sized to the raid and a raid of its own on the enemy's workers.",
+	]},
 	{"v": "0.38.262", "items": [
 		"Settings > DISPLAY > MAIN MENU PICTURE: keep the battle painting, pick any campaign picture you have already seen in a mission (the ones you haven't seen stay black until you play the campaign), or RANDOM, a new one each time the game starts.",
 	]},

@@ -17,8 +17,9 @@ extends RefCounted
 ## The hooks are small lines in scripts/ai_brood_new.gd and scripts/ai_optimal.gd; everything else is here.
 
 const NAMES := ["open", "raid", "gather", "hitback"]
-## (the defaults: set from the measurements in docs/ai_harass_brood.md)
-const DEFAULT_ON := {"open": false, "raid": false, "gather": false, "hitback": false}
+## (the defaults, from the measurements in docs/ai_harass_brood.md: only GATHER moved its games the right way against both
+## the harass player and the computers; the other three are built and left off, `ahbr<name>:on` plays them)
+const DEFAULT_ON := {"open": false, "raid": false, "gather": true, "hitback": false}
 static var ARGS := OS.get_cmdline_user_args()
 static var ONLY_TEAM := _arg_i("ahbrteam:", -1)
 
@@ -144,8 +145,11 @@ static func raid_squad(ai, q: Unit, avail: Array, group: Array, e: float, at: Ve
 static func _note_raid(ai, at: Vector2, e: float, short: bool) -> void:
 	var st := _st(ai)
 	var g: Game = ai.game
+	if g.clock - float(st.get("raid_t", -999.0)) > WARRIORS_FOR:
+		st["raid_max"] = 0.0
 	st["raid_t"] = g.clock
 	st["raid_v"] = e
+	st["raid_max"] = maxf(float(st.get("raid_max", 0.0)), minf(e, RAID_CAP))
 	if short:
 		st["short_t"] = g.clock
 	# the site: the rooted Rootmaw or turtle nearest the raid
@@ -170,9 +174,27 @@ static func _note_raid(ai, at: Vector2, e: float, short: bool) -> void:
 		hits[site] = h
 
 
-## (_nb_lay) a raid it could not answer in full lately: warriors first (the grubs' curve waits a moment).
+## (_nb_lay) WARRIORS FIRST while raided: a raid in the last WARRIORS_FOR s and its warriors at home worth less than
+## SQUAD_K times the biggest raid of those seconds (the Balanced Brood had its first Raptor at 5:05 in a traced game
+## while the harass player's Raptors raided its Rootmaws from 3:20: the eggs went to grubs, her growth's savings kept).
+## The Mother lays warriors before grubs and her growth's savings wait (as against riders).
+const WARRIORS_FOR := 60.0
+
+
 static func warriors_first(ai) -> bool:
-	return on(ai, "raid") and ai.game.clock - float(_st(ai).get("short_t", -999.0)) < SHORT_FOR
+	if not on(ai, "raid"):
+		return false
+	var st := _st(ai)
+	var g: Game = ai.game
+	if g.clock - float(st.get("raid_t", -999.0)) > WARRIORS_FOR:
+		return false
+	if g.clock - float(st.get("short_t", -999.0)) < SHORT_FOR:
+		return true
+	var home := 0.0
+	for u in ai._nb_army_units():
+		if not ai._wave.has(u) and u.kind != "hatchlings" and not has(ai, u):
+			home += float(Game.unit_value(u))
+	return home < float(st.get("raid_max", 0.0)) * SQUAD_K
 
 
 ## (stage 1, after the grubs' answer to riders) the grubs right at a raider that is not a rider (Raptors, Clock

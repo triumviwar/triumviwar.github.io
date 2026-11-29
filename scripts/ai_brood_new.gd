@@ -2951,8 +2951,7 @@ func _nb_lay(q: Unit) -> void:
 	# grubs on the plan's curve ("drone": grubs a minute, from the 5 it starts with) come before warriors, unless the enemy
 	# is at the Mother or a rush is on; above the curve only with food to spare
 	var curve := 5.0 + game.clock / 60.0 * float(plan.get("drone", 4.0))
-	var danger := _nb_threat(q) != Vector2.INF or _rush_short() or ((_alarm_on() or _under_armed()) and grubs >= 16) \
-			or AHB.warriors_first(self)          # (ai-harass-brood "raid": a raid it could not answer: warriors first)
+	var danger := _nb_threat(q) != Vector2.INF or _rush_short() or ((_alarm_on() or _under_armed()) and grubs >= 16)
 	var rider_short := _rider_short() and BroodNew.father_near(game, team, BroodNew.FATHER)
 	# (brood-anti-riders: with no Tyrant Sire yet no Raptor can be laid: grubs meanwhile, his lure's food kept; holding the
 	# eggs from the read at 1:38 to his hatching at 2:25 cost the Economy games 4-5 grubs at 3:00)
@@ -2960,6 +2959,9 @@ func _nb_lay(q: Unit) -> void:
 			and _value_of(_nb_army_units().filter(func(u: Unit) -> bool: return not _wave.has(u))) >= maxf(_foe_near_home * 1.3, 150.0):
 		danger = false          # (brood-anti-riders: only riders (or Officers) by the Mother and warriors enough: the grubs go
 		                        # on; a lone rider hovering there laid Raptors for minutes on 11 grubs, Hollowfen seed 7)
+	if AHB.warriors_first(self) and BroodNew.father_near(game, team, BroodNew.FATHER):
+		danger = true           # (ai-harass-brood "raid": raided and short of warriors at home: warriors first, her growth waits)
+		keep = mini(keep, _morph_keep)
 	if rider_short:
 		danger = true           # (brood-anti-riders: Raptors until its army at home beats the riders it expects)
 		keep = mini(keep, _morph_keep)          # (her growth waits; the Sire's lure does not)
