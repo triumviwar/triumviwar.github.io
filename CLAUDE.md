@@ -6,6 +6,8 @@
 - **Art:** legs and tools drawn in code are tracked in `docs/art_style_inconsistency.md` (the owner wants them redrawn by ChatGPT later for one uniform style); add every new code-drawn edit there.
 - **Web build:** `tools/web/build_web.sh` (CI uses it): a code pack, an art pack (`assets/`, cached by the browser across updates) and the music downloaded on demand; see `docs/web_load.md`. Keep runtime files out of `docs/` and `art/`.
 - THE NAME (owner, 2026-11-13): **Triumviwar** (config/name "Triumviwar"; the subtitle "Is All Lost?" was DROPPED by the owner at 20:32, "a bit too much"). ADDRESS (owner, 2026-11-13): organization triumviwar, repository triumviwar.github.io, site https://triumviwar.github.io/ (was holdfastrts/Holdfast); downloads Triumviwar.apk / Triumviwar_windows.zip; UpdateCheck tries the new site, then the old one. Match logs (playtest reports pasted by the user) start with `Triumviwar vX.Y.Z match log` (older ones: `Working Title for RTS v...`, `Holdfast v...`; GameName.is_log_header accepts all). Holdfast is taken by another game: never use it as the name. The shown name comes from project.godot `application/config/name` (scripts/game_name.gd); the user folder stays `Pocket RTS`.
+- **AT RELEASE: set DevTools.STILL_VIEWER false** (scripts/dev_tools.gd; owner 2026-11-29: players must not browse every
+  still). It hides Settings > OTHER > STILLS VIEWER; the players' own picture report flag stays (docs/still_review.md).
 - **Design:** read `docs/design_principles.md` (fairness, anti-snowball, meaningful base building)
   before balance, economy, AI or building changes; the owner wants these followed.
 
