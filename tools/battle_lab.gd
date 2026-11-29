@@ -288,6 +288,8 @@ func price(t: int, k: String) -> float:
 	if fac[t] == "brood":
 		return (float(d["cost"]) + float(d.get("cost2", 0))) / maxf(1.0, float(d.get("spawn", 1)))
 	if fac[t] == "clockwork":
+		if k == Defs.SERPENT_KIND and args.has("serpgears"):
+			return _serp_price()                 # (serpent-study: a grown Serpent, its gears at their own prices)
 		var q: Array = g.unit_price(t, k)          # (cogs and Tension, one for one)
 		return (float(q[0]) + float(q[1])) / maxf(1.0, float(d.get("spawn", 1)))
 	var p: Array = g.unit_price(t, k)
@@ -465,6 +467,11 @@ func _add(k: String, team: int, p: Vector2, lv: int, list: Array, kit: Dictionar
 	u.auto_work = false
 	if not kit.is_empty():
 		u.set_kit(kit)
+	if k == Defs.SERPENT_KIND and args.has("serpgears"):
+		u.serp["g"] = _serp_gears()
+		BrassSerpent.apply(u)
+		u.hp = u.max_hp
+		BrassSerpent.reset_trail(u)
 	_orig[u] = [k, price(team, k)]
 	list.append(u)
 	return u
@@ -697,8 +704,19 @@ func _fight(cc: String, bc: String, size: int, ground: String, sd: int) -> Dicti
 	var wind_low := [{}, {}]        # ... under a quarter
 	var shot_n := 0
 	var next_shot := 0.0
+	var serp := {}                  # (serpent-study) the Brass Serpents' trace: SerpTrace below
+	for t in 2:
+		if fac[t] == "clockwork":
+			for u in lists[t]:
+				if u.kind == Defs.SERPENT_KIND:
+					serp[u] = {"t": t, "g0": BrassSerpent.gears(u).size(), "life": -1.0, "first": -1.0, "n": 0, "idle": 0,
+						"gap": 0.0, "gap_n": 0, "riders": 0, "slowed": 0, "gears_end": 0, "dmg": 0.0, "bites": 0}
+	if not serp.is_empty() and args.has("serpcmd"):
+		_serp_cmd(serp, lists)
 	while not g.over:
 		await _wait(0.5)
+		if not serp.is_empty():
+			_serp_trace(serp, lists, contact, t0)
 		var cf := _fighters(cl)
 		var bf := _fighters(bl)
 		for u in _alive(cl):
@@ -838,6 +856,8 @@ func _fight(cc: String, bc: String, size: int, ground: String, sd: int) -> Dicti
 	_orig.clear()
 	if args.has("wind"):
 		r["wind0"] = float(args["wind"])
+	if not serp.is_empty():
+		r["serp"] = _serp_sum(serp, contact, t0)
 	r["map"] = map
 	r["wall_s"] = snappedf((Time.get_ticks_msec() - wall0) / 1000.0, 0.1)
 	r["ver"] = String(ProjectSettings.get_setting("application/config/version", ""))
@@ -1072,6 +1092,7 @@ func _cw_keep(a: AI, list: Array, goal: Vector2, foes: Array) -> int:
 	for u in _alive(list):
 		if u.is_air() and u.order == "idle" and u.target == null:
 			u.cmd_move(goal, true)
+	_serp_drive(a.team, list, foes)
 	return n
 
 
@@ -1165,6 +1186,8 @@ func _shoot(file: String, at: Vector2, size: int) -> void:
 	var cam: Camera2D = g.camera
 	cam.position = at
 	var z := 1.0 if size < 1000 else (0.8 if size < 2500 else 0.6)
+	if args.has("shotz"):
+		z = float(args["shotz"])          # (serpent-study: a wider picture, the Serpents left behind in it)
 	cam.zoom = Vector2(z, z)
 	cam.reset_smoothing()
 	for i in 3:
@@ -1173,3 +1196,223 @@ func _shoot(file: String, at: Vector2, size: int) -> void:
 	if img:
 		img.save_jpg(shots.path_join(file), 0.72)
 	print("SHOT " + file)
+
+
+# ------------------------------------------------------------------ (serpent-study) the Brass Serpents' trace
+
+## Every half second, each Serpent of a Clockwork side: alive or not, its first target after contact, idle with nothing
+## to bite, how far it stands behind its side's other fighters (from the enemy), own units riding its body, enemies slowed
+## on it, its bites (metas from BrassSerpent._dealt). A measuring addition: docs/serpent_study.md.
+func _serp_trace(serp: Dictionary, lists: Array, contact: float, t0: float) -> void:
+	for u in serp.keys():
+		var r: Dictionary = serp[u]
+		if not is_instance_valid(u):
+			continue
+		if u.dead:
+			if float(r["life"]) < 0.0:
+				r["life"] = g.clock - (contact if contact >= 0.0 else t0)
+			continue
+		r["dmg"] = float(u.get_meta("serp_dmg", 0.0))
+		r["bites"] = int(u.get_meta("serp_bites", 0))
+		r["gears_end"] = BrassSerpent.gears(u).size()
+		if contact < 0.0:
+			continue
+		r["n"] = int(r["n"]) + 1
+		var tg = u.target
+		if tg != null and is_instance_valid(tg) and not tg.dead:
+			if float(r["first"]) < 0.0:
+				r["first"] = g.clock - contact
+		elif u.order == "idle":
+			r["idle"] = int(r["idle"]) + 1
+		var foes := _fighters(lists[1 - int(r["t"])])
+		var mates := _fighters(lists[int(r["t"])]).filter(func(o: Unit) -> bool: return o.kind != Defs.SERPENT_KIND and not o.is_air())
+		if not foes.is_empty():
+			var fc := _centre(foes, u.position)
+			if not mates.is_empty():
+				var md := 0.0
+				for o in mates:
+					md += o.position.distance_to(fc)
+				md /= mates.size()
+				r["gap"] = float(r["gap"]) + (u.position.distance_to(fc) - md)
+				r["gap_n"] = int(r["gap_n"]) + 1
+		var on_me := 0
+		var slowed := 0
+		var segs := BrassSerpent.segments(u)
+		for o in g.units_near(u.position, BrassSerpent.body_len(u) + 40.0):
+			if o == u or o.dead or o.is_air():
+				continue
+			for sg in segs:
+				if o.position.distance_to(sg[0]) <= float(sg[1]) + 4.0:
+					if o.team == u.team and not o.is_worker():
+						on_me += 1
+					elif o.team != u.team:
+						slowed += 1
+					break
+		r["riders"] = int(r["riders"]) + on_me
+		r["slowed"] = int(r["slowed"]) + slowed
+
+
+func _serp_sum(serp: Dictionary, contact: float, t0: float) -> Dictionary:
+	var out := {"n": serp.size(), "g0": 0, "dead": 0, "life": 0.0, "never": 0, "first": 0.0, "idle": 0.0, "gap": 0.0,
+		"riders": 0.0, "slowed": 0.0, "gears_end": 0, "dmg": 0.0, "bites": 0}
+	var nf := 0
+	var nn := 0
+	var ng := 0
+	for u in serp:
+		var r: Dictionary = serp[u]
+		out["g0"] = int(r["g0"])
+		out["dmg"] += float(r["dmg"])
+		out["bites"] += int(r["bites"])
+		out["gears_end"] += int(r["gears_end"])
+		if float(r["life"]) >= 0.0:
+			out["dead"] += 1
+			out["life"] += float(r["life"])
+		if float(r["first"]) < 0.0:
+			out["never"] += 1
+		else:
+			out["first"] += float(r["first"])
+			nf += 1
+		if int(r["n"]) > 0:
+			out["idle"] += float(r["idle"]) / float(r["n"])
+			out["riders"] += float(r["riders"]) / float(r["n"])
+			out["slowed"] += float(r["slowed"]) / float(r["n"])
+			nn += 1
+		if int(r["gap_n"]) > 0:
+			out["gap"] += float(r["gap"]) / float(r["gap_n"])
+			ng += 1
+	out["life"] = snappedf(out["life"] / maxf(1.0, out["dead"]), 0.5)
+	out["first"] = snappedf(out["first"] / maxf(1.0, nf), 0.5)
+	out["idle"] = snappedf(out["idle"] / maxf(1.0, nn), 0.01)
+	out["riders"] = snappedf(out["riders"] / maxf(1.0, nn), 0.01)
+	out["slowed"] = snappedf(out["slowed"] / maxf(1.0, nn), 0.01)
+	out["gap"] = snappedf(out["gap"] / maxf(1.0, ng), 1.0)
+	out["dmg"] = snappedf(out["dmg"], 1.0)
+	return out
+
+
+# ------------------------------------------------------------------ (serpent-study) Serpents deployed by hand
+## `serpgears:16s` / `6s4b` / `6s10b`: every Serpent placed with these gears (counted at their prices: the head 75 cogs +
+## 25 Tension, a small gear 15, a big one 35 + 10 Tension). `serphydra:2|3`: the Serpents placed are linked by twos or
+## threes into Hydras before the fight (each Hydra keeps its value: the parts'). `serpcmd:<how>` drives them by hand
+## instead of the push (which never orders them: ai_cw_push.gd _front_kind has no Serpent):
+##   amove   every half second a Serpent with nothing to bite attack-moves at the enemy's fighters' middle (a player's
+##           plain "go")
+##   shoot   as amove, but it goes for the nearest enemy that SHOOTS (musket, spit, gun), the line's backs
+##   screen  it walks 70 px ahead of its own side's other fighters toward the enemy and stays there (a moving wall);
+##           at 120 px from an enemy it bites
+##   ride    as screen, and its side's Clock Soldiers walk on its body (wound and carried as they march)
+func _serp_gears() -> Array:
+	var spec := String(args.get("serpgears", "6s"))
+	var out: Array = []
+	var num := ""
+	for ch in spec:
+		if ch >= "0" and ch <= "9":
+			num += ch
+		else:
+			for i in int(num):
+				out.append("b" if ch == "b" else "s")
+			num = ""
+	return out
+
+
+func _serp_price() -> float:
+	var v := float(Defs.SERPENT["head_cost"]) + float(Defs.UNITS[Defs.SERPENT_KIND]["tension"])
+	for gg in _serp_gears():
+		var d: Dictionary = Defs.UNITS[Defs.SERPENT_GEAR_B if gg == "b" else Defs.SERPENT_GEAR_S]
+		v += float(d["cost"]) + float(d.get("tension", 0))
+	return v
+
+
+var _serp_how := ""
+
+
+func _serp_cmd(serp: Dictionary, lists: Array) -> void:
+	_serp_how = String(args.get("serpcmd", ""))
+	var hn := int(args.get("serphydra", "0"))
+	if hn >= 2:
+		for t in 2:
+			var ss: Array = lists[t].filter(func(o: Unit) -> bool: return is_instance_valid(o) and o.kind == Defs.SERPENT_KIND)
+			var i := 0
+			while i + 1 < ss.size():
+				var h: Unit = ss[i]
+				var n := 1
+				while n < hn and i + n < ss.size():
+					var o: Unit = ss[i + n]
+					var ov: float = float(_orig[h][1]) + float(_orig[o][1])
+					BrassSerpent.join(h, o)
+					_orig[h] = [Defs.SERPENT_KIND, ov]
+					_orig.erase(o)
+					lists[t].erase(o)
+					serp.erase(o)
+					n += 1
+				i += n
+	for u in serp:
+		u.set_meta("lab_serp", true)
+
+
+## (called every half second from _keep's Clockwork part, after the push has given its orders)
+func _serp_drive(t: int, list: Array, foes: Array) -> void:
+	if _serp_how == "":
+		return
+	var ff := _fighters(foes).filter(func(o: Unit) -> bool: return not o.is_air())
+	if ff.is_empty():
+		return
+	var fc := _centre(ff, Vector2.ZERO)
+	var mates := _fighters(list).filter(func(o: Unit) -> bool: return o.kind != Defs.SERPENT_KIND and not o.is_air() and o.kind != "winder")
+	var mc := _centre(mates, Vector2.INF) if not mates.is_empty() else Vector2.INF
+	for u in _alive(list):
+		if u.kind != Defs.SERPENT_KIND:
+			continue
+		var near: Unit = null
+		var nd := INF
+		for o in ff:
+			var dd: float = o.position.distance_to(u.position)
+			if dd < nd:
+				nd = dd
+				near = o
+		match _serp_how:
+			"amove":
+				if u.target == null or not is_instance_valid(u.target) or u.target.dead:
+					if u.order != "amove" or g.clock - float(u.get_meta("lab_o", -9.0)) > 2.0:
+						u.cmd_move(fc, true)
+						u.set_meta("lab_o", g.clock)
+			"shoot":
+				var best: Unit = null
+				var bd := INF
+				for o in ff:
+					if float(o.d.get("range", 0)) < 60.0:
+						continue
+					var dd: float = o.position.distance_to(u.position)
+					if dd < bd:
+						bd = dd
+						best = o
+				if best == null:
+					best = near
+				if u.target != best and g.clock - float(u.get_meta("lab_o", -9.0)) > 1.0:
+					u.cmd_attack(best)
+					u.set_meta("lab_o", g.clock)
+			"screen", "ride":
+				if nd < 120.0 or mc == Vector2.INF:
+					if u.target == null or not is_instance_valid(u.target) or u.target.dead:
+						u.cmd_attack(near)
+					continue
+				var spot: Vector2 = mc + (fc - mc).normalized() * 70.0
+				if u.position.distance_to(spot) > 30.0 and g.clock - float(u.get_meta("lab_o", -9.0)) > 1.0:
+					u.cmd_move(spot, true)
+					u.set_meta("lab_o", g.clock)
+	if _serp_how == "ride":
+		var ss: Array = _alive(list).filter(func(o: Unit) -> bool: return o.kind == Defs.SERPENT_KIND)
+		if ss.is_empty():
+			return
+		var k := 0
+		for u in mates:
+			if u.kind != "clock_soldier" or (u.target != null and is_instance_valid(u.target) and not u.target.dead and u.position.distance_to(u.target.position) < 60.0):
+				continue
+			var s0: Unit = ss[k % ss.size()]
+			k += 1
+			var segs := BrassSerpent.segments(s0)
+			if segs.is_empty():
+				continue
+			var spot: Vector2 = segs[(k * 3) % segs.size()][0]
+			if u.position.distance_to(spot) > 14.0:
+				u.cmd_move(spot, false)
