@@ -465,7 +465,10 @@ func _run_down(us: Array) -> bool:
 ## Workers its raiders were after that are now dead.
 func _count_kills(s: Dictionary) -> void:
 	for u in (s["e"] as Dictionary).keys():
-		if not (u is Unit):
+		if typeof(u) != TYPE_OBJECT:
+			continue                # (the squad's own notes: "re_t")
+		if not is_instance_valid(u):
+			s["e"].erase(u)         # (a raider gone: its notes go too)
 			continue
 		var e: Dictionary = s["e"][u]
 		var p = e.get("prey")
