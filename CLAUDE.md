@@ -26,6 +26,13 @@
 
 ## Current work
 
+- JOBS STARTED 2026-11-29 03:45 (cloud, each its own branch, merge on "DONE: <job>:"): brood-ai-perf (Brood computer
+  faster, same decisions); bench-harass (a practice player in the owner's style: early rider raids at workers, BenchHuman
+  strength "harass", docs/bench_harass.md); then at 06:30 ai-harass-crown / ai-harass-clockwork / ai-harass-brood (each
+  merges bench-harass; fixes behind switches ah<cr|cw|br><name>: flexible opening, raid response, gather before
+  fighting, hit back; kept only if measured to help); map-pool-remake (Act 3 biomes savanna/monsoon/mangrove/ice in,
+  every skirmish map redressed with the same ids, ~6 new maps, fairness checked); audio-study (every sound measured for
+  loudness and harshness, the mix in real games, the cacophony avoider, the music; a ranked plan, safe wins built).
 - VOICES ENGLISH ONLY (owner 2026-11-29 02:52): "I will not touch on voice translation, only text": record and import only the
   English voice lines (no Chatterbox --lang pt/es runs, ignore upt__/ues__ files); pt/es stay as translated TEXT.
 - MUSIC TICKS (owner 2026-11-29 02:25): no piece is deleted; the music player ticks pieces (only ticked ones play, every
