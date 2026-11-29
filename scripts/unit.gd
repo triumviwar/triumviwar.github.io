@@ -3795,7 +3795,7 @@ func _tick_unit(delta: float) -> void:
 		BrassSerpent.tick(self, delta)      # (its body follows, what stands on it: scripts/brass_serpent.gd)
 	if serp_slow_t > 0.0:
 		serp_slow_t -= delta
-		speed *= float(Defs.SERPENT["enemy_slow"])      # (crossing an enemy Brass Serpent's body)
+		speed *= BrassSerpent.Study.v("enemy_slow")      # (crossing an enemy Brass Serpent's body; serpent-study: serpbal:3 slows more)
 	if kind == "horse" or _k_mounted or (harnessed and _k_harness):     # (horse_working())
 		_horse_upkeep(delta)
 	if not team_horses.is_empty():

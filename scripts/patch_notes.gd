@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.274", "items": [
+		"THE BRASS SERPENT STUDY (docs/serpent_study.md): why the Serpent loses. The Clockwork computer's army never took its Serpents along (they stood at home all game), and even sent in well a new Serpent is about half as strong as Clock Soldiers of the same price; grown with small gears it matches them. Nothing changes in your games: the computer's fixes and four balance versions are switches for the owner to choose from.",
+	]},
 	{"v": "0.38.273", "items": [
 		"THE ICONS TAKE THE TEAM COLOUR: the pictures of units and buildings (your selection and an enemy's, the train and build buttons, the production queues, the spectator's panels, the campaign's NEW cards) show their owner's colour where they were always red (the Musketeer's coat, the Raptor's crest, the Barracks' banner); roofs, open mouths, fire and the red of the STOP sign stay as painted, and colour-blind help repaints them too. Where nobody owns the thing (the SANDBOX's lists) its picture takes the faction's colour, and a skirmish player left on FITS MAP now plays in his faction's own colour (Crown purple, Clockwork red, Brood green) when nobody else has it.",
 	]},

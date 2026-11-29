@@ -1,0 +1,149 @@
+8:10 MADE t0 serpent #1469231142068 gears 6
+8:10 t0 #1469231142068 g6(b0) h1 hp230/230 amove tgt - pushn home 305 foe 386 dmg 0 bites 0
+8:15 t0 #1469231142068 g6(b0) h1 hp230/230 amove tgt - pushn home 320 foe 273 dmg 0 bites 0
+8:20 t0 #1469231142068 g6(b0) h1 hp230/230 amove tgt springer pushn home 223 foe 44 dmg 10 bites 1
+8:20 MADE t1 serpent #1499849560794 gears 6
+8:20 t1 #1499849560794 g6(b0) h1 hp230/230 amove tgt - pushn home 213 foe - dmg 0 bites 0
+8:25 t0 #1469231142068 g3(b0) h1 hp133/155 amove tgt clock_soldier pushn home 209 foe 26 dmg 41 bites 4
+8:25 t1 #1499849560794 g6(b0) h1 hp230/230 amove tgt - pushn home 254 foe - dmg 0 bites 0
+8:30 t1 #1499849560794 g6(b0) h1 hp230/230 amove tgt - pushn home 264 foe - dmg 0 bites 0
+8:30 DIED t0 #1469231142068 life 20s gears max 6 dmg 41
+8:35 t1 #1499849560794 g6(b0) h1 hp230/230 amove tgt - pushn home 81 foe - dmg 0 bites 0
+8:40 t1 #1499849560794 g6(b0) h1 hp230/230 idle tgt - pushn home 155 foe - dmg 0 bites 0
+8:45 t1 #1499849560794 g6(b0) h1 hp230/230 idle tgt - pushn home 155 foe - dmg 0 bites 0
+8:50 t1 #1499849560794 g6(b0) h1 hp230/230 idle tgt - pushn home 183 foe - dmg 0 bites 0
+8:50 MADE t1 serpent #1543604540799 gears 6
+8:50 t1 #1543604540799 g6(b0) h1 hp230/230 amove tgt - pushn home 208 foe - dmg 0 bites 0
+8:55 t1 #1499849560794 g6(b0) h1 hp230/230 idle tgt - pushn home 168 foe - dmg 0 bites 0
+8:55 t1 #1543604540799 g6(b0) h1 hp230/230 amove tgt - pushn home 247 foe - dmg 0 bites 0
+8:55 MADE t0 serpent #1560817964454 gears 7
+8:55 t0 #1560817964454 g7(b0) h1 hp255/255 move tgt - pushn home 122 foe 337 dmg 0 bites 0
+9:00 t1 #1499849560794 g6(b0) h1 hp230/230 idle tgt - pushn home 168 foe - dmg 0 bites 0
+9:00 t1 #1543604540799 g6(b0) h1 hp230/230 amove tgt - pushn home 210 foe - dmg 0 bites 0
+9:00 t0 #1560817964454 g7(b0) h1 hp255/255 amove tgt clock_soldier pushn home 338 foe 151 dmg 0 bites 0
+9:05 t1 #1499849560794 g6(b0) h1 hp230/230 idle tgt - pushn home 168 foe - dmg 0 bites 0
+9:05 t1 #1543604540799 g6(b0) h1 hp230/230 amove tgt - pushn home 95 foe - dmg 0 bites 0
+9:05 t0 #1560817964454 g7(b0) h1 hp249/255 move tgt - pushn home 246 foe 55 dmg 12 bites 1
+9:10 t1 #1499849560794 g6(b0) h1 hp230/230 idle tgt - pushn home 172 foe - dmg 0 bites 0
+9:10 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 187 foe - dmg 0 bites 0
+9:10 t0 #1560817964454 g7(b0) h1 hp239/255 amove tgt springer pushn home 287 foe 24 dmg 24 bites 2
+9:15 t1 #1499849560794 g6(b0) h1 hp230/230 idle tgt - pushn home 172 foe - dmg 0 bites 0
+9:15 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 187 foe - dmg 0 bites 0
+9:15 t0 #1560817964454 g2(b0) h1 hp129/130 amove tgt clock_soldier pushn home 111 foe 40 dmg 24 bites 2
+9:20 t1 #1499849560794 g6(b0) h1 hp230/230 idle tgt - pushn home 172 foe - dmg 0 bites 0
+9:20 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 187 foe - dmg 0 bites 0
+9:20 DIED t0 #1560817964454 life 25s gears max 7 dmg 24
+9:25 t1 #1499849560794 g6(b0) h1 hp230/230 idle tgt - pushn home 163 foe - dmg 0 bites 0
+9:25 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 191 foe - dmg 0 bites 0
+9:30 t1 #1499849560794 g6(b0) h1 hp230/230 idle tgt - pushn home 163 foe - dmg 0 bites 0
+9:30 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 191 foe - dmg 0 bites 0
+9:35 t1 #1499849560794 g6(b0) h1 hp230/230 idle tgt - pushn home 163 foe - dmg 0 bites 0
+9:35 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 191 foe - dmg 0 bites 0
+9:40 t1 #1499849560794 g6(b0) h1 hp230/230 idle tgt - pushn home 163 foe - dmg 0 bites 0
+9:40 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 191 foe - dmg 0 bites 0
+9:45 t1 #1499849560794 g6(b0) h1 hp230/230 amove tgt - pushn home 113 foe - dmg 0 bites 0
+9:45 t1 #1543604540799 g6(b0) h1 hp230/230 amove tgt - pushn home 135 foe - dmg 0 bites 0
+9:50 t1 #1499849560794 g6(b0) h1 hp230/230 idle tgt - pushn home 220 foe - dmg 0 bites 0
+9:50 t1 #1543604540799 g6(b0) h1 hp230/230 amove tgt - pushn home 246 foe - dmg 0 bites 0
+9:50 MADE t0 serpent #1646817973864 gears 6
+9:50 t0 #1646817973864 g6(b0) h1 hp230/230 move tgt - pushn home 73 foe 222 dmg 0 bites 0
+9:55 t1 #1499849560794 g7(b0) h1 hp255/255 idle tgt - pushn home 220 foe - dmg 0 bites 0
+9:55 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 235 foe - dmg 0 bites 0
+9:55 t0 #1646817973864 g6(b0) h1 hp230/230 move tgt - pushn home 355 foe 118 dmg 0 bites 0
+10:00 t1 #1499849560794 g7(b0) h1 hp255/255 idle tgt - pushn home 220 foe - dmg 0 bites 0
+10:00 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 235 foe - dmg 0 bites 0
+10:00 t0 #1646817973864 g5(b0) h1 hp192/205 move tgt - pushn home 284 foe 31 dmg 0 bites 0
+10:00 t1 Heavy Works store 1 gears
+10:05 t1 #1499849560794 g7(b0) h1 hp255/255 idle tgt - pushn home 220 foe - dmg 0 bites 0
+10:05 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 235 foe - dmg 0 bites 0
+10:05 DIED t0 #1646817973864 life 15s gears max 6 dmg 0
+10:10 t1 #1499849560794 g8(b0) h1 hp280/280 idle tgt - pushn home 220 foe - dmg 0 bites 0
+10:10 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 235 foe - dmg 0 bites 0
+10:15 t1 #1499849560794 g8(b0) h1 hp280/280 amove tgt - pushn home 256 foe - dmg 0 bites 0
+10:15 t1 #1543604540799 g6(b0) h1 hp230/230 amove tgt - pushn home 259 foe - dmg 0 bites 0
+10:20 t1 #1499849560794 g8(b0) h1 hp280/280 idle tgt - pushn home 325 foe - dmg 0 bites 0
+10:20 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 351 foe - dmg 0 bites 0
+10:25 t1 #1499849560794 g9(b0) h1 hp305/305 idle tgt - pushn home 321 foe - dmg 0 bites 0
+10:25 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 329 foe - dmg 0 bites 0
+10:25 MADE t0 serpent #1716493751816 gears 6
+10:25 t0 #1716493751816 g6(b0) h1 hp230/230 amove tgt springer pushn home 226 foe 228 dmg 0 bites 0
+10:30 t1 #1499849560794 g9(b0) h1 hp305/305 idle tgt - pushn home 317 foe - dmg 0 bites 0
+10:30 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 324 foe - dmg 0 bites 0
+10:30 t0 #1716493751816 g6(b0) h1 hp227/230 amove tgt springer pushn home 351 foe 47 dmg 21 bites 2
+10:35 t1 #1499849560794 g9(b0) h1 hp305/305 idle tgt - pushn home 314 foe - dmg 0 bites 0
+10:35 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 331 foe - dmg 0 bites 0
+10:35 t0 #1716493751816 g3(b0) h1 hp137/155 amove tgt clock_soldier pushn home 318 foe 17 dmg 48 bites 5
+10:40 t1 #1499849560794 g9(b0) h1 hp305/305 idle tgt - pushn home 320 foe - dmg 0 bites 0
+10:40 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 335 foe - dmg 0 bites 0
+10:40 DIED t0 #1716493751816 life 15s gears max 6 dmg 48
+10:45 t1 #1499849560794 g10(b0) h1 hp330/330 idle tgt - pushn home 320 foe - dmg 0 bites 0
+10:45 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 335 foe - dmg 0 bites 0
+10:50 t1 #1499849560794 g10(b0) h1 hp330/330 idle tgt - pushn home 327 foe - dmg 0 bites 0
+10:50 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 346 foe - dmg 0 bites 0
+10:55 t1 #1499849560794 g10(b0) h1 hp330/330 idle tgt - pushn home 338 foe - dmg 0 bites 0
+10:55 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 346 foe - dmg 0 bites 0
+11:00 t1 #1499849560794 g11(b0) h1 hp355/355 idle tgt - pushn home 342 foe - dmg 0 bites 0
+11:00 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 346 foe - dmg 0 bites 0
+11:00 t1 Heavy Works store 2 gears
+11:05 t1 #1499849560794 g11(b0) h1 hp355/355 idle tgt - pushn home 342 foe - dmg 0 bites 0
+11:05 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 346 foe - dmg 0 bites 0
+11:10 t1 #1499849560794 g11(b0) h1 hp355/355 idle tgt - pushn home 341 foe - dmg 0 bites 0
+11:10 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 327 foe - dmg 0 bites 0
+11:15 t1 #1499849560794 g11(b0) h1 hp355/355 idle tgt - pushn home 319 foe - dmg 0 bites 0
+11:15 t1 #1543604540799 g6(b0) h1 hp230/230 move tgt - pushn home 313 foe - dmg 0 bites 0
+11:20 t1 #1499849560794 g11(b0) h1 hp355/355 idle tgt - pushn home 319 foe - dmg 0 bites 0
+11:20 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 306 foe - dmg 0 bites 0
+11:25 t1 #1499849560794 g12(b0) h1 hp380/380 amove tgt - pushn home 365 foe - dmg 0 bites 0
+11:25 t1 #1543604540799 g6(b0) h1 hp230/230 move tgt - pushn home 336 foe - dmg 0 bites 0
+11:30 t1 #1499849560794 g12(b0) h1 hp380/380 amove tgt - pushn home 511 foe - dmg 0 bites 0
+11:30 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 304 foe - dmg 0 bites 0
+11:35 t1 #1499849560794 g12(b0) h1 hp380/380 amove tgt - pushn home 745 foe - dmg 0 bites 0
+11:35 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 304 foe - dmg 0 bites 0
+11:40 t1 #1499849560794 g12(b0) h1 hp380/380 amove tgt - pushn home 974 foe - dmg 0 bites 0
+11:40 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 323 foe - dmg 0 bites 0
+11:45 t1 #1499849560794 g12(b0) h1 hp380/380 amove tgt - pushn home 1164 foe - dmg 0 bites 0
+11:45 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 323 foe - dmg 0 bites 0
+11:50 t1 #1499849560794 g12(b0) h1 hp380/380 amove tgt - pushn home 1381 foe - dmg 0 bites 0
+11:50 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 323 foe - dmg 0 bites 0
+11:55 t1 #1499849560794 g12(b0) h1 hp380/380 amove tgt cog_press pushn home 1622 foe - dmg 0 bites 0
+11:55 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 341 foe - dmg 0 bites 0
+12:00 t1 #1499849560794 g12(b0) h1 hp380/380 attack tgt clocktower pushY home 1726 foe - dmg 0 bites 0
+12:00 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 341 foe - dmg 0 bites 0
+12:00 t1 Heavy Works store 2 gears
+12:05 t1 #1499849560794 g12(b0) h1 hp380/380 attack tgt clocktower pushY home 1809 foe - dmg 16 bites 1
+12:05 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 341 foe - dmg 0 bites 0
+12:10 t1 #1499849560794 g13(b0) h1 hp405/405 attack tgt cog_press pushY home 1790 foe - dmg 16 bites 1
+12:10 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 322 foe - dmg 0 bites 0
+12:15 t1 #1499849560794 g13(b0) h1 hp405/405 attack tgt cog_press pushY home 1813 foe - dmg 54 bites 3
+12:15 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 321 foe - dmg 0 bites 0
+12:20 t1 #1499849560794 g13(b0) h1 hp405/405 attack tgt cog_press pushY home 1813 foe - dmg 92 bites 5
+12:20 t1 #1543604540799 g6(b0) h1 hp230/230 amove tgt - pushn home 164 foe - dmg 0 bites 0
+12:25 t1 #1499849560794 g13(b0) h1 hp405/405 attack tgt cog_press pushY home 1813 foe - dmg 129 bites 7
+12:25 t1 #1543604540799 g6(b0) h1 hp230/230 amove tgt - pushn home 186 foe - dmg 0 bites 0
+12:30 t1 #1499849560794 g13(b0) h1 hp405/405 attack tgt heavy_works pushY home 1733 foe - dmg 148 bites 8
+12:30 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 328 foe - dmg 0 bites 0
+12:35 t1 #1499849560794 g13(b0) h1 hp405/405 attack tgt heavy_works pushY home 1833 foe - dmg 148 bites 8
+12:35 t1 #1543604540799 g6(b0) h1 hp230/230 move tgt - pushn home 287 foe - dmg 0 bites 0
+12:40 t1 #1499849560794 g13(b0) h1 hp405/405 attack tgt heavy_works pushY home 1870 foe - dmg 148 bites 8
+12:40 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 325 foe - dmg 0 bites 0
+12:45 t1 #1499849560794 g13(b0) h1 hp405/405 attack tgt heavy_works pushY home 1862 foe - dmg 167 bites 9
+12:45 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 327 foe - dmg 0 bites 0
+12:50 t1 #1499849560794 g14(b0) h1 hp430/430 attack tgt heavy_works pushY home 1863 foe - dmg 205 bites 11
+12:50 t1 #1543604540799 g6(b0) h1 hp230/230 move tgt - pushn home 332 foe - dmg 0 bites 0
+12:55 t1 #1499849560794 g14(b0) h1 hp430/430 attack tgt heavy_works pushY home 1863 foe - dmg 245 bites 13
+12:55 t1 #1543604540799 g6(b0) h1 hp230/230 move tgt - pushn home 348 foe - dmg 0 bites 0
+13:00 t1 #1499849560794 g14(b0) h1 hp430/430 attack tgt heavy_works pushY home 1863 foe - dmg 286 bites 15
+13:00 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 329 foe - dmg 0 bites 0
+13:00 t1 Heavy Works store 2 gears
+13:05 t1 #1499849560794 g14(b0) h1 hp430/430 attack tgt heavy_works pushY home 1863 foe - dmg 346 bites 18
+13:05 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 329 foe - dmg 0 bites 0
+13:10 t1 #1499849560794 g14(b0) h1 hp430/430 attack tgt heavy_works pushY home 1863 foe - dmg 387 bites 20
+13:10 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 329 foe - dmg 0 bites 0
+13:15 t1 #1499849560794 g14(b0) h1 hp430/430 attack tgt heavy_works pushY home 1863 foe - dmg 427 bites 22
+13:15 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 329 foe - dmg 0 bites 0
+13:20 t1 #1499849560794 g14(b0) h1 hp430/430 attack tgt winder pushY home 1890 foe - dmg 447 bites 23
+13:20 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 329 foe - dmg 0 bites 0
+13:25 t1 #1499849560794 g14(b0) h1 hp430/430 attack tgt winder pushY home 1875 foe - dmg 447 bites 23
+13:25 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 329 foe - dmg 0 bites 0
+13:27 t1 #1499849560794 g14(b0) h1 hp430/430 idle tgt - pushY home 1854 foe - dmg 447 bites 23
+13:27 t1 #1543604540799 g6(b0) h1 hp230/230 idle tgt - pushn home 329 foe - dmg 0 bites 0

@@ -27,6 +27,7 @@ extends RefCounted
 ## Nothing here uses random numbers.
 
 const S := Defs.SERPENT
+const Study := preload("res://scripts/serpent_study.gd")      # (serpent-study: the `serpbal:<n>` balance versions, all off)
 const KIND := Defs.SERPENT_KIND
 const GEAR_S := Defs.SERPENT_GEAR_S
 const GEAR_B := Defs.SERPENT_GEAR_B
@@ -80,13 +81,13 @@ static func room(u: Unit) -> int:
 static func stats_for(g: Array, h: int) -> Dictionary:
 	h = maxi(1, h)
 	var w := 0.0
-	var hp := float(S["head_hp"]) * h
+	var hp := Study.v("head_hp") * h
 	var ns := 0
 	var nb := 0
 	for s in g:
 		var inf := info(String(s))
 		w += float(inf["weight"])
-		hp += float(inf["hp"])
+		hp += Study.v("hp_b") if String(s) == "b" else Study.v("hp_s")
 		if String(s) == "b":
 			nb += 1
 		else:
@@ -94,9 +95,9 @@ static func stats_for(g: Array, h: int) -> Dictionary:
 	var wph := w / float(h)
 	return {
 		"hp": hp,
-		"damage": float(S["bite_base"]) + float(S["bite_per_w"]) * wph,
-		"cooldown": float(S["cd_base"]) + float(S["cd_per_w"]) * wph,
-		"speed": clampf(float(S["speed_max"]) - float(S["speed_per_w"]) * w, float(S["speed_min"]), float(S["speed_max"])),
+		"damage": Study.v("bite_base") + Study.v("bite_per_w") * wph,
+		"cooldown": Study.v("cd_base") + Study.v("cd_per_w") * wph,
+		"speed": clampf(Study.v("speed_max") - Study.v("speed_per_w") * w, float(S["speed_min"]), Study.v("speed_max")),
 		"supply": h + int(ceil(float(S["supply_small"]) * ns + float(S["supply_big"]) * nb - 0.001)),
 		"weight": w,
 	}
@@ -368,7 +369,9 @@ static func cone(game: Game, from: Vector2, dir: Vector2, reach: float, cos_cone
 ## Its blow (Unit._strike): the first head bites the target; a Hydra's other heads each bite an enemy beside their own head
 ## (another one if there is one in reach, else the same).
 static func bite(u: Unit, e: Entity, dmg: float) -> void:
+	var h0 := e.hp
 	e.take_damage(dmg, u, Entity.BLOW_MELEE)
+	_dealt(u, h0 - e.hp)
 	u.game.spawn_effect("hit", e.center() + Vector2(0, -2), 0.7)
 	Sfx.play_any(["combat/serpent_bite", "combat/clock_soldier_attack", "clash"], u.position, -2.0)
 	var hp := head_points(u)
@@ -390,9 +393,18 @@ static func bite(u: Unit, e: Entity, dmg: float) -> void:
 		if pick == null or not is_instance_valid(pick) or pick.dead:
 			continue
 		bitten.append(pick)
+		var h1 := pick.hp
 		pick.take_damage(dmg, u, Entity.BLOW_MELEE)
+		_dealt(u, h1 - pick.hp)
 		u.game.spawn_effect("hit", pick.center() + Vector2(0, -2), 0.7)
 	u.set_meta("serp_bite", u.game.clock)
+
+
+## (serpent-study, docs/serpent_study.md) the damage its bites really did and how many bites, kept on the unit for the
+## study's traces (metas serp_dmg, serp_bites; nothing reads them in a game).
+static func _dealt(u: Unit, d: float) -> void:
+	u.set_meta("serp_dmg", float(u.get_meta("serp_dmg", 0.0)) + maxf(0.0, d))
+	u.set_meta("serp_bites", int(u.get_meta("serp_bites", 0)) + 1)
 
 
 # ------------------------------------------------------------------ hurt: the tail breaks
@@ -405,11 +417,12 @@ static func after_hit(u: Unit) -> void:
 	var lost := 0
 	while not g.is_empty():
 		var tail := String(g[g.size() - 1])
-		if u.hp > u.max_hp - float(info(tail)["hp"]) + 0.001:
+		var ghp := Study.v("hp_b") if tail == "b" else Study.v("hp_s")
+		if u.hp > u.max_hp - ghp + 0.001:
 			break
 		var at: Vector2 = segments(u)[g.size() - 1][0]
 		g.pop_back()
-		u.max_hp -= float(info(tail)["hp"])
+		u.max_hp -= ghp
 		drop_wreck(u.game, u.team, tail, at)
 		lost += 1
 	if lost > 0:
@@ -496,6 +509,8 @@ static func _scan(u: Unit) -> void:
 			continue
 		if u.game.hostile(o.team, u.team):
 			o.serp_slow_t = SCAN + 0.15
+			if Study.v("grind") > 0.0:
+				o.take_damage(Study.v("grind") * SCAN, u, Entity.BLOW_MELEE)     # (serpbal:3, a study switch: its gears grind)
 		elif turn and o.team == u.team and String(o.d.get("faction", "")) == "clockwork" and GearTurn.carriable(o):
 			riders.append([o, k])
 	u.set_meta("serp_riders", riders)
@@ -579,7 +594,7 @@ static func can_grow(u: Unit, size: String) -> String:
 ## Put a gear on its tail (its stats follow; the new gear comes whole: max and hp both grow).
 static func add_gear(u: Unit, size: String) -> void:
 	gears(u).append(size)
-	var add := float(info(size)["hp"])
+	var add := Study.v("hp_b") if size == "b" else Study.v("hp_s")
 	var hp0 := u.hp
 	apply(u)
 	u.hp = minf(hp0 + add, u.max_hp)
@@ -1350,7 +1365,7 @@ const AI_HYDRA_AT := 720.0        # s into the match before it links Hydras
 
 
 static func ai_on(ai) -> bool:
-	return Defs.gear_mode and ai.opt != null and not OS.get_cmdline_user_args().has("serpent:off")
+	return Defs.gear_mode and ai.opt != null and not OS.get_cmdline_user_args().has("serpent:off") and not Study.none_on(ai.team)
 
 
 ## OPTIMAL's Serpents (AIClockwork._produce): a few by matchup from a Heavy Works with a Mainspring, gears built into the
@@ -1363,7 +1378,8 @@ static func ai_produce(ai) -> bool:
 	var t: int = ai.team
 	var foe: int = ai._foe()
 	var want := int(AI_WANT.get(game.faction_of(foe) if foe >= 0 else "crown", 1))
-	want = AILessons.cw_serpents(ai, want)      # (ai-lessons kccomp / kbcomp: the Serpent loses to nearly everything)
+	if not Study.keep_on(t):
+		want = AILessons.cw_serpents(ai, want)      # (ai-lessons kccomp / kbcomp: the Serpent loses to nearly everything)
 	var mine: Array = all(game).filter(func(o: Unit) -> bool: return o.team == t)
 	var works: Array = game.buildings.filter(func(b: Building) -> bool: return b.team == t and b.kind == Defs.CW_HEAVY and b.built and not b.dead)
 	if works.is_empty():

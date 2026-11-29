@@ -20,6 +20,7 @@ extends RefCounted
 ## No cheating: it sees what its side sees (Game.is_visible_to) and knows where the enemy started (every computer does).
 
 const CwBrood := preload("res://scripts/ai_cw_brood.gd")      # (clockwork-v-brood-coach-2)
+const SerpentStudy := preload("res://scripts/serpent_study.gd")      # (serpent-study)
 const HCw := preload("res://scripts/ai_harass_clockwork.gd")    # (ai-harass-clockwork)
 const STEP := 200.0             # px the anchor walks at a time
 const FRONT_AT := 140.0         # the front is "at" the anchor within this
@@ -140,6 +141,8 @@ func _phase(p: String) -> void:
 # ------------------------------------------------------------------ who goes
 
 func _front_kind(u: Unit) -> bool:
+	if u._k_serp:
+		return SerpentStudy.front_ok(u, team)    # (serpent-study: the Brass Serpent was in no list here, so no push took it)
 	return u.kind == "clock_soldier" or u.kind == Defs.PENDULUM or u.kind == Defs.SPRINGER or u.kind == Defs.NETTER
 
 
