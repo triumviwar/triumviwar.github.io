@@ -67,6 +67,9 @@ var guards: Dictionary = {}      # Unit -> hall (Building): the hall guards
 var _raids_at: Dictionary = {}   # hall -> [clock of each raid seen near it]
 var _small_t := -1.0             # (cache) the clock _small was worked out
 var _small := false
+var raid_peak := 0.0             # the biggest raid at home lately (worth), and when
+var raid_peak_t := -100.0
+const PEAK_FOR := 90.0
 var raided_t := -100.0           # the last time workers were raided (an armed enemy near them)
 var _gather_t := -1.0            # the clock a wave first stood ready
 var extra_used := false
@@ -156,6 +159,9 @@ func small_raid(army: Array, spots: Array) -> bool:
 	var raid := _raid_value(spots)
 	if raid <= 0.0:
 		return false
+	if raid >= raid_peak or game.clock - raid_peak_t > PEAK_FOR:
+		raid_peak = raid
+		raid_peak_t = game.clock
 	var home := _home_value(army)
 	if raid > RAID_MAX or raid > home * RAID_SHARE:
 		return false
@@ -248,6 +254,20 @@ func _release_all() -> void:
 	for u in squad.keys():
 		_release(u)
 	squad.clear()
+
+
+## (AICrown._army_first) a "rush" read that is only raiders its army can meet twice over does not hold the labourers
+## back till 6 Musketeers stand (AI._army_first, the first 7 minutes).
+func raid_only() -> bool:
+	if not on("raid") or raid_peak <= 0.0 or game.clock - raid_peak_t > PEAK_FOR:
+		return false
+	var mine := 0.0
+	for u in game.army(team):
+		mine += ai._unit_value(u)
+	if mine >= raid_peak * RAID_K and mine >= 200.0:
+		stats["labs_kept"] = int(stats.get("labs_kept", 0)) + 1
+		return true
+	return false
 
 
 ## (AICrown._raided / _posts_threat) a small raid answered by its squad keeps the economy going.

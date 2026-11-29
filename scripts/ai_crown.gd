@@ -2923,6 +2923,13 @@ func _threat_minor(army: Array, spots: Array) -> bool:
 	return super(army, spots)
 
 
+## (ai-harass-crown "raid") raiders its army can meet are no rush that holds the labourers back.
+func _army_first() -> bool:
+	if not super():
+		return false
+	return not (ahc != null and ahc.raid_only())
+
+
 ## (ai-harass-crown "raid") the hands that ran go to a safe post soon.
 func _fled_back() -> void:
 	super()
