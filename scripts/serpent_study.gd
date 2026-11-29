@@ -76,19 +76,25 @@ const BAL := {
 	4: {"bite_base": 6.0, "bite_per_w": 1.6},
 }
 static var _bal := -1
+static var _bal_team := -1      # (serpent-balance) `serpbal:<n>:t<side>`: the version for that side only (a mirror's)
 
 
-static func bal() -> int:
+static func bal(team := -1) -> int:
 	if _bal < 0:
 		_bal = 0
 		for a in OS.get_cmdline_user_args():
 			if a.begins_with("serpbal:"):
-				_bal = int(a.substr(8))
+				var p := a.substr(8).split(":")
+				_bal = int(p[0])
+				if p.size() > 1 and p[1].begins_with("t"):
+					_bal_team = int(p[1].substr(1))
+	if _bal_team >= 0 and team != _bal_team:
+		return 0
 	return _bal
 
 
-static func v(key: String) -> float:
-	var b := bal()
+static func v(key: String, team := -1) -> float:
+	var b := bal(team)
 	if b > 0 and BAL.has(b) and (BAL[b] as Dictionary).has(key):
 		return float(BAL[b][key])
 	match key:

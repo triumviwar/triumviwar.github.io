@@ -78,16 +78,16 @@ static func room(u: Unit) -> int:
 # ------------------------------------------------------------------ stats
 
 ## Its numbers for these gears and heads: hp, bite damage, bite cooldown, speed, supply, weight.
-static func stats_for(g: Array, h: int) -> Dictionary:
+static func stats_for(g: Array, h: int, team := -1) -> Dictionary:
 	h = maxi(1, h)
 	var w := 0.0
-	var hp := Study.v("head_hp") * h
+	var hp := Study.v("head_hp", team) * h
 	var ns := 0
 	var nb := 0
 	for s in g:
 		var inf := info(String(s))
 		w += float(inf["weight"])
-		hp += Study.v("hp_b") if String(s) == "b" else Study.v("hp_s")
+		hp += Study.v("hp_b", team) if String(s) == "b" else Study.v("hp_s", team)
 		if String(s) == "b":
 			nb += 1
 		else:
@@ -95,9 +95,9 @@ static func stats_for(g: Array, h: int) -> Dictionary:
 	var wph := w / float(h)
 	return {
 		"hp": hp,
-		"damage": Study.v("bite_base") + Study.v("bite_per_w") * wph,
-		"cooldown": Study.v("cd_base") + Study.v("cd_per_w") * wph,
-		"speed": clampf(Study.v("speed_max") - Study.v("speed_per_w") * w, float(S["speed_min"]), Study.v("speed_max")),
+		"damage": Study.v("bite_base", team) + Study.v("bite_per_w", team) * wph,
+		"cooldown": Study.v("cd_base", team) + Study.v("cd_per_w", team) * wph,
+		"speed": clampf(Study.v("speed_max", team) - Study.v("speed_per_w", team) * w, float(S["speed_min"]), Study.v("speed_max", team)),
 		"supply": h + int(ceil(float(S["supply_small"]) * ns + float(S["supply_big"]) * nb - 0.001)),
 		"weight": w,
 	}
@@ -105,7 +105,7 @@ static func stats_for(g: Array, h: int) -> Dictionary:
 
 ## Its stats from its gears, now (its own copy of the Defs entry; the hp kept, at most its new full health).
 static func apply(u: Unit) -> void:
-	var st := stats_for(gears(u), heads(u))
+	var st := stats_for(gears(u), heads(u), u.team)
 	var nd: Dictionary = (Defs.UNITS[KIND] as Dictionary).duplicate()
 	nd["hp"] = st["hp"]
 	nd["damage"] = st["damage"]
@@ -417,7 +417,7 @@ static func after_hit(u: Unit) -> void:
 	var lost := 0
 	while not g.is_empty():
 		var tail := String(g[g.size() - 1])
-		var ghp := Study.v("hp_b") if tail == "b" else Study.v("hp_s")
+		var ghp := Study.v("hp_b", u.team) if tail == "b" else Study.v("hp_s", u.team)
 		if u.hp > u.max_hp - ghp + 0.001:
 			break
 		var at: Vector2 = segments(u)[g.size() - 1][0]
@@ -509,8 +509,8 @@ static func _scan(u: Unit) -> void:
 			continue
 		if u.game.hostile(o.team, u.team):
 			o.serp_slow_t = SCAN + 0.15
-			if Study.v("grind") > 0.0:
-				o.take_damage(Study.v("grind") * SCAN, u, Entity.BLOW_MELEE)     # (serpbal:3, a study switch: its gears grind)
+			if Study.v("grind", u.team) > 0.0:
+				o.take_damage(Study.v("grind", u.team) * SCAN, u, Entity.BLOW_MELEE)     # (serpbal:3, a study switch: its gears grind)
 		elif turn and o.team == u.team and String(o.d.get("faction", "")) == "clockwork" and GearTurn.carriable(o):
 			riders.append([o, k])
 	u.set_meta("serp_riders", riders)
@@ -594,7 +594,7 @@ static func can_grow(u: Unit, size: String) -> String:
 ## Put a gear on its tail (its stats follow; the new gear comes whole: max and hp both grow).
 static func add_gear(u: Unit, size: String) -> void:
 	gears(u).append(size)
-	var add := Study.v("hp_b") if size == "b" else Study.v("hp_s")
+	var add := Study.v("hp_b", u.team) if size == "b" else Study.v("hp_s", u.team)
 	var hp0 := u.hp
 	apply(u)
 	u.hp = minf(hp0 + add, u.max_hp)
