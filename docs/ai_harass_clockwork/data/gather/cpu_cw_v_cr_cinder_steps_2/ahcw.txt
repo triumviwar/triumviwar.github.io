@@ -1,0 +1,16 @@
+[01:11] P2 Crown's plan: optimal: reads NORMAL [a standard opening]: picks Siege push (a siege to break its defences)
+[02:14] P1 Clockwork's Clockwork: optimal: reads UNKNOWN [no read yet]: picks Economy (an economic race)
+[02:30] P2 Crown's plan: optimal: reads GREEDY [no army and no production at its base]: keeps Siege push (it switched once this stage already; Timing attack waits)
+[03:45] P1 Clockwork's Clockwork: optimal: reads GREEDY [a second base and little army]: keeps Economy (it switched once this stage already; Springer timing waits)
+[04:51] P2 Crown's plan: optimal: reads AGGRESSIVE [a big early army]: keeps Siege push (what it plays already answers it)
+[05:09] P1 Clockwork holds its push: 420 of 560 of its army has gathered, it waits for the rest
+[05:43] P1 Clockwork's Clockwork: army: the whole army defends the base (9 units, 630, with its Winders) against a raid worth 300 at (23, 54)
+[05:59] P1 Clockwork's Clockwork: push: push 1 goes out: 7 units, 8 supply, 595 value { "clock_soldier": 6, "netter": 1 }
+[07:53] P1 Clockwork holds its push: 720 of 915 of its army has gathered, it waits for the rest
+[08:38] P1 Clockwork's Clockwork: push: push 2 goes out: 19 units, 26 supply, 1785 value { "springer": 4, "clock_soldier": 13, "netter": 1, "ballista": 1 }
+[08:42] P1 Clockwork's Clockwork: army: the whole army defends the base (1 units, 70, with its Winders) against a raid worth 120 at (21, 55)
+[09:01] P1 Clockwork's Clockwork: optimal: reads GREEDY [a second base and little army]: keeps Economy (too late to punish: out-expand it)
+[09:28] P2 Crown's plan: optimal: reads NORMAL [a standard opening]: keeps Siege push (what it plays already answers it)
+[10:17] P1 Clockwork's Clockwork: optimal: reads NORMAL [a standard opening]: keeps Economy (what it plays already answers it)
+[10:44] P1 Clockwork's Clockwork: army: the whole army defends the base (7 units, 650, with its Winders) against a raid worth 300 at (43, 33)
+[11:48] P1 Clockwork's Clockwork: army: the whole army defends the base (11 units, 910, with its Winders) against a raid worth 300 at (40, 35)

@@ -113,7 +113,8 @@ def row(r, cs):
     sc, o = score(r, cs)
     m8 = bh.at_min(r, cs, 8) or {}
     return {"score": sc, "o": o, "inc8": m8.get("income", float("nan")), "wrk8": m8.get("workers", float("nan")),
-            "wlost8": workers_lost(r, cs), "halls_lost": halls_lost(r, cs)}
+            "wlost8": workers_lost(r, cs), "halls_lost": halls_lost(r, cs),
+            "wkill": sum(1 for d in r.get("deaths", []) if d[2] == 1 - cs and d[1] in WORKERS and d[4] == cs)}
 
 
 def paired(a, b):
@@ -157,14 +158,20 @@ def avg(xs):
 def report(arms):
     lines = ["# AI harass, the Clockwork: tables\n",
              "Read from the Clockwork computer's side. Score: won 2, led 1 (10% ahead at the bell, income + 2 x army), even 0, "
-             "trailed -1, lost -2. Workers lost = its workers killed by 8:00; halls lost = Clocktowers lost over the game. "
-             "Paired = against the base arm on the same tags (same map, seed and sides): better / worse games, the mean "
+             "trailed -1, lost -2. Workers lost = its workers killed by 8:00; halls lost = Clocktowers lost over the game; enemy "
+             "workers killed = by the Clockwork, over the whole game. "
+             "Paired = against the base arms (base and base2: the mean of their scores on a tag) on the same tags (same map, seed and sides): better / worse games, the mean "
              "change of the score, its t, and a two-sided sign test.\n"]
     for which, title in (("harass", "Against the harass practice player (to 15:00)"), ("cpu", "Against the Hard OPTIMAL computers (to 20:00)")):
         lines += ["## " + title + "\n",
-                  "| arm | games | W-w-=-l-L | won or led | mean score | income 8:00 | workers 8:00 | workers lost by 8:00 | halls lost | paired v base (better/worse, mean, t, sign p) |",
-                  "|---|---|---|---|---|---|---|---|---|---|"]
+                  "| arm | games | W-w-=-l-L | won or led | mean score | income 8:00 | workers 8:00 | workers lost by 8:00 | halls lost | enemy workers killed | paired v base (better/worse, mean, t, sign p) |",
+                  "|---|---|---|---|---|---|---|---|---|---|---|"]
         base = arm_rows("base", which)
+        b2 = arm_rows("base2", which)
+        bs = {}             # tag -> the mean score of the base arms (base, base2) on that tag
+        for k in set(base) | set(b2):
+            xs = [d[k][0]["score"] for d in (base, b2) if k in d]
+            bs[k] = sum(xs) / len(xs)
         for name in arms:
             rows = arm_rows(name, which)
             if not rows:
@@ -172,13 +179,13 @@ def report(arms):
             rs = [v[0] for v in rows.values()]
             c = {k: sum(1 for x in rs if x["o"] == k) for k in "Ww=lL"}
             pr = ""
-            if name != "base":
-                n, b, w, m, t = paired({k: v[0]["score"] for k, v in base.items()}, {k: v[0]["score"] for k, v in rows.items()})
+            if name not in ("base", "base2"):
+                n, b, w, m, t = paired(bs, {k: v[0]["score"] for k, v in rows.items()})
                 pr = "%d/%d, %+.2f, t %.1f, p %.2f" % (b, w, m, t, sign_p(b, w)) if n else ""
-            lines.append("| %s | %d | %d-%d-%d-%d-%d | %d | %+.2f | %.0f | %.1f | %.1f | %.2f | %s |" % (
+            lines.append("| %s | %d | %d-%d-%d-%d-%d | %d | %+.2f | %.0f | %.1f | %.1f | %.2f | %.1f | %s |" % (
                 name, len(rs), c["W"], c["w"], c["="], c["l"], c["L"], c["W"] + c["w"], avg([x["score"] for x in rs]),
                 avg([x["inc8"] for x in rs]), avg([x["wrk8"] for x in rs]), avg([x["wlost8"] for x in rs]),
-                avg([x["halls_lost"] for x in rs]), pr))
+                avg([x["halls_lost"] for x in rs]), avg([x["wkill"] for x in rs]), pr))
         # by enemy faction
         lines += ["", "By enemy faction (mean score / income at 8:00):", "",
                   "| arm | " + " | ".join(FACS) + " |", "|---|" + "---|" * len(FACS)]
@@ -207,9 +214,11 @@ if __name__ == "__main__":
         sys.exit(1)
     if sys.argv[1] == "report":
         names = [a for a in sys.argv[2:] if not a.startswith("--")] or sorted(os.listdir(DATA))
-        if "base" in names:
-            names.remove("base")
-        report(["base"] + names)
+        for b in ("base2", "base"):
+            if b in names:
+                names.remove(b)
+            names.insert(0, b)
+        report(names)
         sys.exit(0)
     if sys.argv[1] == "seed-base":
         dst = os.path.join(DATA, "base")
