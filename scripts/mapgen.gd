@@ -11,14 +11,14 @@ class_name MapGen
 ## name, layout, biome (or "a+b" for a map that mixes two biomes)
 const MAPS := {
 	"greenhold": ["Greenhold", "crossroads", "grass"],
-	"highmoor": ["Highmoor", "highlands", "autumn"],
+	"highmoor": ["Highmoor", "highlands", "highlands+autumn"],
 	"dune_sea": ["Dune Sea", "crossroads", "desert"],
 	"frostfang": ["Frostfang", "highlands", "snow"],
-	"twin_fords": ["Twin Fords", "rivers", "grass"],
-	"ashfall": ["Ashfall", "highlands", "volcanic"],
-	"mirewood": ["Mirewood", "rivers", "marsh"],
-	"border_march": ["Border March", "rivers", "snow+grass"],
-	"red_coast": ["Red Coast", "highlands", "desert+marsh"],
+	"twin_fords": ["Twin Fords", "rivers", "monsoon"],
+	"ashfall": ["Ashfall", "highlands", "volcanic+ashland"],
+	"mirewood": ["Mirewood", "rivers", "marsh+varzea"],
+	"border_march": ["Border March", "rivers", "snow+highlands"],
+	"red_coast": ["Red Coast", "highlands", "savanna+mangrove"],
 }
 
 ## Tile sets per biome (names of assets/terrain/<set>_<n>.png): "low" ground (several sets
@@ -165,6 +165,40 @@ const BIOMES := {
 		"tree_art": ["caatinga_tree", "mandacaru", "mandacaru"], "bush_art": ["caatinga_bush", "xique_xique"],
 		"scatter": ["caatinga_bush", "xique_xique", "sertao_stones", "ox_skull", "branches", "mandacaru"],
 		"kits": ["vaqueiro", "camp"]},
+	# --- Act 3's world (tools/import_act3_terrain.py, the owner's pictures; TerrainAct3;
+	# docs/act3_terrain_art.md). "plateau": the ground sets of the high ground (else its "low").
+	# SAVANNA: Africa's dry season (gold grass, red laterite roads, granite kopjes, acacia, baobab)
+	"savanna": {"low": ["sav_grass", "sav_grass", "sav_grass", "sav_earth"], "patches": true, "base": "sav_earth",
+		"high": "sav_rock", "plateau": ["sav_grass", "sav_grass", "sav_rock", "sav_grass"],
+		"face": "sav_face", "ramp": "desert_ramp", "water": "water", "ford": "shingle",
+		"trees": 0.5, "tint": Color(1.1, 0.95, 0.75), "amb": "desert",
+		"tree_art": ["acacia", "acacia", "baobab"], "bush_art": ["savanna_grass", "thorns"],
+		"scatter": ["savanna_grass", "savanna_grass", "savanna_grass", "stones", "branches", "antlers", "termite_mound", "savanna_boulder"],
+		"kits": ["kraal", "camp", "market"]},
+	# MONSOON: India and the Indies in the rains (deep green grass, wet red earth, rice paddies, palms)
+	"monsoon": {"low": ["mon_grass", "mon_grass", "mon_grass", "mon_earth"], "patches": true, "base": "mon_earth",
+		"high": "mon_earth", "plateau": ["mon_grass", "mon_grass", "mon_earth"],
+		"face": "mon_face", "ramp": "grass_ramp", "water": "deep", "ford": "mon_paddy",
+		"trees": 0.8, "tint": Color(0.85, 1.05, 0.85), "amb": "marsh",
+		"tree_art": ["coconut_palm", "banyan", "coconut_palm"], "bush_art": ["banana_plant", "shrub_b"],
+		"scatter": ["banana_plant", "grass_tall", "grass_reed", "flowers_wild", "shrub_b", "log_moss"],
+		"kits": ["palm_village", "shrine", "market"]},
+	# MANGROVE: tidal mud of the southern seas (grey-brown mud, sand bars, brackish channels, stilt roots)
+	"mangrove": {"low": ["mgv_mud", "mgv_mud", "mgv_sand"], "patches": true, "base": "mgv_sand",
+		"high": "mgv_sand", "plateau": ["mgv_sand", "mgv_mud", "mgv_sand"],
+		"face": "mgv_face", "ramp": "beach_ramp", "water": "mgv_water", "ford": "mgv_sand",
+		"trees": 0.85, "tint": Color(0.85, 0.95, 0.8), "amb": "marsh",
+		"tree_art": ["mangrove_tree", "mangrove_tree", "coconut_palm"], "bush_art": ["nipa_palm", "mangrove_roots"],
+		"scatter": ["mangrove_roots", "mangrove_roots", "nipa_palm", "driftwood", "grass_reed", "reeds"],
+		"kits": ["fishers", "wreck"]},
+	# ICE: the far south (wind-packed snow, blue glacier ice, dark rock, a black polar sea)
+	"ice": {"low": ["polar_snow", "polar_snow", "polar_snow", "polar_ice"], "patches": true, "base": "polar_rock",
+		"high": "polar_rock", "plateau": ["polar_snow", "polar_rock", "polar_snow"],
+		"face": "polar_face", "ramp": "snow_rock_ramp", "water": "polar_sea", "ford": "glacier",
+		"trees": 0.15, "tint": Color(0.8, 0.9, 1.1), "amb": "snow",
+		"tree_art": ["ice_spire", "ice_spire", "ice_boulder"], "bush_art": ["snow_drift", "ice_boulder"],
+		"scatter": ["snow_drift", "snow_drift", "stones", "ice_boulder", "driftwood", "sticks"],
+		"kits": ["polar_camp", "snowcamp"]},
 }
 
 
@@ -412,6 +446,7 @@ func generate(map_id: String) -> Array:
 	_thin_sites(g.base_sites)
 	_clear_footprints(g.base_sites)
 	_open_ways(g.base_sites)
+	_dress(map_id)
 	g.height = height
 	g.ramp = ramp
 	return [m[1], m[2]]
@@ -691,16 +726,16 @@ func apply_custom(data: Dictionary) -> void:
 		g.expansions.append(best)
 
 
-## Every decoration: the first atlas's (PropData) and Act 2's (TerrainAct2).
+## Every decoration: the first atlas's (PropData), Act 2's (TerrainAct2) and Act 3's (TerrainAct3).
 static func has_prop(name: String) -> bool:
-	return PropData.PROPS.has(name) or TerrainAct2.PROPS.has(name)
+	return PropData.PROPS.has(name) or TerrainAct2.PROPS.has(name) or TerrainAct3.PROPS.has(name)
 
 
 ## [width px, height px, cells its foot blocks] of a decoration ([] if there is none).
 static func prop_info(name: String) -> Array:
 	if PropData.PROPS.has(name):
 		return PropData.PROPS[name]
-	return TerrainAct2.PROPS.get(name, [])
+	return TerrainAct2.PROPS.get(name, TerrainAct3.PROPS.get(name, []))
 
 
 ## How many cells wide a decoration's foot blocks (0: walked through).
@@ -711,12 +746,12 @@ static func prop_cells(name: String) -> int:
 
 ## A decoration's group in the map editor's palette.
 static func prop_kind(name: String) -> String:
-	return String(PropData.KIND.get(name, TerrainAct2.KIND.get(name, "stores")))
+	return String(PropData.KIND.get(name, TerrainAct2.KIND.get(name, TerrainAct3.KIND.get(name, "stores"))))
 
 
 ## Every decoration's name, the first atlas's first.
 static func prop_names() -> Array:
-	return PropData.PROPS.keys() + TerrainAct2.PROPS.keys()
+	return PropData.PROPS.keys() + TerrainAct2.PROPS.keys() + TerrainAct3.PROPS.keys()
 
 
 ## The cells a decoration's foot blocks when it stands at `c` (none for one walked through).
@@ -1518,6 +1553,7 @@ func _named(map_id: String) -> Array:
 	_clear_mains(mains)
 	_thin_sites(sites)
 	_open_ways(sites)
+	_dress(map_id)
 	g.height = height
 	g.ramp = ramp
 	return [String(m.get("layout", "named")), String(m["biome"])]
@@ -1939,6 +1975,15 @@ const KITS := {
 		["highland_boulder", -3, -1], ["mist_wisp", 2, 3], ["cold_tussock", -1, 3]],
 	"vaqueiro": [["campfire", 0, 0], ["cart_b", 3, 0], ["ox_skull", -2, 1], ["mandacaru", -3, -2], ["caatinga_bush", 2, 2],
 		["xique_xique", -1, 2], ["sacks", 1, -1], ["fence", 4, 2]],
+	# (Act 3's world, docs/act3_terrain_art.md)
+	"kraal": [["baobab", 0, 0], ["campfire", 3, 1], ["tent_white", 4, -2], ["savanna_grass", -2, 2], ["termite_mound", -4, -1],
+		["crate_b", 2, 3], ["savanna_boulder", 6, 2], ["fence", -1, 4], ["fence_b", 1, 4], ["sacks", 4, 3]],
+	"palm_village": [["cottage", 0, 0], ["coconut_palm", 4, -1], ["banana_plant", -3, 1], ["well", 2, 3], ["coconut_palm", -4, -2],
+		["banana_plant", 4, 2], ["sacks", -1, 3], ["cart_b", -4, 3], ["cross_wood", 1, -3]],
+	"fishers": [["boat", 0, 0], ["drying_rack", 3, -1], ["nipa_palm", -2, 1], ["mangrove_roots", 2, 2], ["driftwood", -3, -1],
+		["barrel_e", 1, -2], ["crate_e", -1, 3], ["nipa_palm", 4, 2]],
+	"polar_camp": [["tent_white", 0, 0], ["campfire", 2, 1], ["snow_drift", -2, 1], ["ice_spire", 4, -2], ["crate_a", -2, 3],
+		["barrel_a", 3, 2], ["sticks", 1, 3], ["snow_drift", 5, 2], ["ice_boulder", -4, -1]],
 	"forge": [["forge", 0, 0], ["oven", 3, 0], ["cannonballs", -2, 1], ["barrel_tall", 1, 2], ["crate_d", -1, 3], ["chest", 3, 2]],
 }
 
@@ -2003,6 +2048,62 @@ func _put(name: String, c: Vector2i, drng: RandomNumberGenerator) -> bool:
 		if c == _twin(c):
 			break
 	return true
+
+
+## THE DRESSING (map-pool-remake, docs/map_pool_remake.md): each built-in map's own extra decorations, laid last
+## with their own dice (from the map's id), WALK-THROUGH ONLY (no decoration here blocks a cell; a name that would
+## is skipped), so a map's ground, its paths, its hall spots and every study made on it stay exactly as they were.
+## [how many (1 = as many as the normal scatter), [decorations...]]
+const DRESS := {
+	"greenhold": [0.5, ["flowers", "grass_flowers", "flowers_yellow", "grass_a", "shrub", "stump", "flowers_pink"]],
+	"highmoor": [0.6, ["grass_d", "stones", "rocks_moss", "shrub_dark", "flowers_pink", "grass_c"]],
+	"dune_sea": [0.4, ["stones", "branches", "antlers", "sticks", "thorns", "grass_c"]],
+	"frostfang": [0.4, ["snow_drift", "stones", "sticks", "branches", "snow_drift"]],
+	"twin_fords": [0.6, ["banana_plant", "grass_tall", "flowers_wild", "grass_reed", "shrub_b"]],
+	"ashfall": [0.4, ["branches", "antlers", "stones", "sticks", "log_branch"]],
+	"mirewood": [0.6, ["reeds", "grass_reed", "log_moss", "mushroom", "stump_moss", "aninga", "floating_grass"]],
+	"border_march": [0.5, ["stones", "sticks", "grass_d", "snow_drift", "cross_wood"]],
+	"red_coast": [0.5, ["savanna_grass", "driftwood", "mangrove_roots", "stones", "branches"]],
+	"ashford_crossing": [0.5, ["flowers_pink", "grass_flowers", "stones", "rocks_moss", "grass_d", "bush_lilac"]],
+	"kestrel_rise": [0.6, ["savanna_grass", "grass_c", "stones", "sheaf", "flowers_yellow"]],
+	"thornwood_maze": [0.5, ["cold_tussock", "stump", "log_moss", "mushroom", "grass_a", "sticks"]],
+	"redrock_canyon": [0.5, ["savanna_grass", "stones", "branches", "antlers", "thorns"]],
+	"saltmarsh_isles": [0.6, ["driftwood", "mangrove_roots", "nipa_palm", "grass_reed", "stones"]],
+	"glimmerdeep": [0.5, ["mushroom", "mushroom_red", "log_moss", "stump_moss", "rocks_moss"]],
+	"frostmere": [0.5, ["snow_drift", "stones", "sticks", "driftwood"]],
+	"cinder_steps": [0.4, ["branches", "stones", "sticks", "antlers"]],
+	"hollowfen": [0.5, ["reeds", "grass_reed", "log_moss", "grass_tall", "mushroom"]],
+	"amberfall_vale": [0.6, ["flowers_yellow", "stump", "log_branch", "mushroom_red", "shrub_berry", "sheaf"]],
+	"twin_crowns": [0.5, ["flowers", "flowers_pink", "stones", "rocks_moss", "cross_stone", "bush_lilac"]],
+	"jade_wilds": [0.6, ["banana_plant", "grass_tall", "flowers_wild", "mushroom_red", "log_moss"]],
+	"shattered_coast": [0.5, ["driftwood", "stones", "grass_reed", "anchor", "rocks_moss"]],
+	"ember_reach": [0.4, ["branches", "antlers", "stones", "sticks"]],
+	"whitecap_pass": [0.5, ["snow_drift", "stones", "sticks", "branches"]],
+	"kingsfield": [0.6, ["flowers", "sheaf", "haybales", "grass_flowers", "fence", "flowers_yellow", "stump"]],
+	"pinewall_marches": [0.5, ["cold_tussock", "stump", "log_moss", "mushroom", "nest", "grass_a"]],
+	"sundered_realm": [0.5, ["stones", "flowers", "branches", "rocks_moss", "cross_stone", "grass_d"]],
+	"cornerhold": [0.6, ["flowers", "grass_flowers", "flowers_pink", "sheaf", "shrub", "stump"]],
+	"baobab_kraal": [0.8, ["savanna_grass", "savanna_grass", "stones", "branches", "antlers", "thorns"]],
+	"glacier_gate": [0.6, ["snow_drift", "snow_drift", "stones", "driftwood", "sticks"]],
+	"mangrove_reach": [0.7, ["mangrove_roots", "nipa_palm", "driftwood", "grass_reed", "reeds"]],
+	"malabar_rains": [0.7, ["banana_plant", "grass_tall", "flowers_wild", "grass_reed", "cross_wood"]],
+	"kongo_highveld": [0.6, ["savanna_grass", "savanna_grass", "stones", "branches", "banana_plant", "antlers"]],
+}
+
+
+func _dress(map_id: String) -> void:
+	if not DRESS.has(map_id):
+		return
+	var d: Array = DRESS[map_id]
+	var names: Array = (d[1] as Array).filter(func(nm: String) -> bool: return has_prop(nm) and prop_cells(nm) == 0)
+	if names.is_empty():
+		return
+	var drng := RandomNumberGenerator.new()
+	drng.seed = hash("dress:" + map_id)
+	var n := int(W * H / 55.0 * float(d[0]))
+	for k in n:
+		var c := Vector2i(drng.randi_range(1, W - 2), drng.randi_range(1, H - 2))
+		_put(String(names[drng.randi() % names.size()]), c, drng)
 
 
 ## Decorate the map: the listed groups ([x, y, kit] on side A), a couple of the biome's

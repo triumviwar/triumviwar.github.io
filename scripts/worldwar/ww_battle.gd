@@ -9,11 +9,11 @@ extends RefCounted
 const HOLDER_GOLD := 300
 ## The skirmish maps for each kind of land (1v1 maps; the first that exists is used, by the battle's own dice).
 const MAPS := {
-	"temperate": ["greenhold", "twin_fords", "ashford_crossing", "amberfall_vale", "highmoor", "kestrel_rise"],
-	"cold": ["frostfang", "frostmere", "border_march", "thornwood_maze"],
-	"desert": ["dune_sea", "redrock_canyon", "red_coast"],
-	"jungle": ["mirewood", "hollowfen", "glimmerdeep"],
-	"wet": ["mirewood", "hollowfen", "saltmarsh_isles", "twin_fords"],
+	"temperate": ["greenhold", "twin_fords", "ashford_crossing", "amberfall_vale", "highmoor", "kestrel_rise", "cornerhold"],
+	"cold": ["frostfang", "frostmere", "border_march", "thornwood_maze", "glacier_gate"],
+	"desert": ["dune_sea", "redrock_canyon", "red_coast", "baobab_kraal"],
+	"jungle": ["mirewood", "hollowfen", "glimmerdeep", "mangrove_reach"],
+	"wet": ["mirewood", "hollowfen", "saltmarsh_isles", "twin_fords", "mangrove_reach"],
 }
 
 var war: WWWar

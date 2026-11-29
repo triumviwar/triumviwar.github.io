@@ -217,11 +217,11 @@ static func _paint(g: Game) -> Image:
 				set_name = b["face"] if face else b["high"]
 				shade = 1.0 if face else 0.72
 				if not face:
-					var rim: Array = b["low"]
+					var rim: Array = b.get("plateau", b["low"])
 					set_name = rim[int(g._value_noise(x + 500, y, 4.0) * rim.size() * 0.999)] if b.get("patches", false) else rim[rnd % rim.size()]
 					shade = 1.07
 			elif g.height[i] == 1:
-				var low_h: Array = b["low"]
+				var low_h: Array = b.get("plateau", b["low"])
 				var hi := rnd % low_h.size()
 				if b.get("patches", false):
 					hi = int(g._value_noise(x + 500, y, 4.0) * low_h.size() * 0.999)

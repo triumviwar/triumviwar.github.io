@@ -15,7 +15,7 @@ var started := false
 
 const ALL := ["greenhold", "highmoor", "dune_sea", "frostfang", "twin_fords", "ashfall", "mirewood", "border_march", "red_coast",
 	"ashford_crossing", "kestrel_rise", "thornwood_maze", "redrock_canyon", "saltmarsh_isles", "glimmerdeep", "frostmere",
-	"cinder_steps", "hollowfen", "amberfall_vale"]
+	"cinder_steps", "hollowfen", "amberfall_vale", "cornerhold", "baobab_kraal", "glacier_gate", "mangrove_reach"]
 
 
 func _initialize() -> void:

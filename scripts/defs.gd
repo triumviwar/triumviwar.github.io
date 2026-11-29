@@ -2383,6 +2383,8 @@ const BIOME_AVOID := {
 	"steppe": ["Yellow", "Orange"], "coast": ["Teal", "Yellow"], "oldkingdom": ["Green"], "bog": ["Green"],
 	"glowwood": ["Teal", "Blue"], "fall": ["Orange", "Yellow", "Red"], "badlands": ["Yellow"],
 	"varzea": ["Green", "Orange"], "highlands": ["Green", "Yellow"], "sertao": ["Orange", "Red", "Yellow"],
+	"savanna": ["Yellow", "Orange", "Red"], "monsoon": ["Green", "Red"], "mangrove": ["Green", "Teal"],
+	"ice": ["Blue", "Teal"],
 }
 
 

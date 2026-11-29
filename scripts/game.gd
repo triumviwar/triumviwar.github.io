@@ -1296,7 +1296,7 @@ func _good(set_name: String) -> Array:
 		var base := set_name
 		if set_name == "grass_calm" or set_name == "grass_mid":
 			base = "grass"
-		var good: Array = TerrainData.GOOD.get(base, TerrainData2.GOOD.get(base, TerrainAct2.GOOD.get(base, [0])))
+		var good: Array = TerrainData.GOOD.get(base, TerrainData2.GOOD.get(base, TerrainAct2.GOOD.get(base, TerrainAct3.GOOD.get(base, [0]))))
 		if MORE_VARIANTS.has(base):
 			good = good + MORE_VARIANTS[base]
 		good = OWN_VARIANTS.get(base, good)
@@ -1312,7 +1312,7 @@ func _tile_key(set_name: String, rnd: int) -> String:
 ## The second atlas's ground sets are 64 x 64 pictures, each laid over 2 x 2 cells (the
 ## art's own scale: at one cell a tile its detail repeats too tightly).
 static func _is_macro(set_name: String) -> bool:
-	return (TerrainData2.COUNTS.has(set_name) or TerrainAct2.COUNTS.has(set_name)) \
+	return (TerrainData2.COUNTS.has(set_name) or TerrainAct2.COUNTS.has(set_name) or TerrainAct3.COUNTS.has(set_name)) \
 		and not set_name.ends_with("_face") and not set_name.ends_with("_top")
 
 
@@ -1796,7 +1796,7 @@ func _render_ground() -> void:
 				if set_name == b["high"]:
 					# the rim of a plateau in a biome whose high-ground patches are bold
 					# (boulders, strata...): its own ground, darker, not blocks of them
-					var rim: Array = b["low"]
+					var rim: Array = b.get("plateau", b["low"])
 					set_name = rim[int(_value_noise(x + 500, y, 4.0) * rim.size() * 0.999)] if b.get("patches", false) else rim[rnd % rim.size()]
 					# lit like the plateau; its outer edge is darkened smoothly (_shade_rims; a
 					# darker picture per cell drew a staircase of dark squares)
@@ -1812,7 +1812,7 @@ func _render_ground() -> void:
 					shade = 1.0
 					lay = 40
 				else:
-					var low_h: Array = b["low"]
+					var low_h: Array = b.get("plateau", b["low"])
 					var hi := rnd % low_h.size()
 					if b.get("patches", false):
 						hi = int(_value_noise(x + 500, y, 4.0) * low_h.size() * 0.999)
