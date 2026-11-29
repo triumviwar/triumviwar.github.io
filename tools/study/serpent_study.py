@@ -47,6 +47,9 @@ ARMS = {
     "bal2_16s": ("Se", "serpcmd:amove serpgears:16s serpbal:2", "full Serpents by hand, balance 2 (TOUGH)"),
     "bal3_6s": ("Se", "serpcmd:amove serpbal:3", "new Serpents by hand, balance 3 (GRINDER)"),
     "bal3_16s": ("Se", "serpcmd:amove serpgears:16s serpbal:3", "full Serpents by hand, balance 3 (GRINDER)"),
+    "bal4_6s": ("Se", "serpcmd:amove serpbal:4", "new Serpents by hand, balance 4 (A LITTLE MORE BITE)"),
+    "bal4_16s": ("Se", "serpcmd:amove serpgears:16s serpbal:4", "full Serpents by hand, balance 4 (A LITTLE MORE BITE)"),
+    "bal2_KSe": ("KSe", "serpfront:on serpbal:2", "Clock Soldiers + new Serpents, serpfront:on, balance 2"),
     "bal1_KSe": ("KSe", "serpfront:on serpbal:1", "Clock Soldiers + new Serpents, serpfront:on, balance 1"),
     "bal3_KSe": ("KSe", "serpfront:on serpbal:3", "Clock Soldiers + new Serpents, serpfront:on, balance 3"),
 }
@@ -82,12 +85,19 @@ def rows(arm):
     return [json.loads(l) for l in open(f) if l.strip()]
 
 
+def adj(r):
+    """side A's share counting the health lost by the living too (a Serpent that lost gears but lives has paid for them)"""
+    cl = r["c_lost"] + max(0.0, r["c_left"] - r["c_left_hp"])
+    bl = r["b_lost"] + max(0.0, r["b_left"] - r["b_left_hp"])
+    return bl / max(1.0, bl + cl)
+
+
 def report(md=None):
     lines = []
     def P(s=""):
         lines.append(s)
-    P("| arm | what | fights | share v Crown | v Brood | v Clockwork | all | early / mid / late | Serpent: damage a Serpent, life (s), bites, never bit |")
-    P("|---|---|---|---|---|---|---|---|---|")
+    P("| arm | what | fights | share v Crown | v Brood | v Clockwork | all | all, seed 0 only | all, health counted | early / mid / late | Serpent: damage a Serpent, life (s), bites, never bit |")
+    P("|---|---|---|---|---|---|---|---|---|---|---|")
     for arm in ARMS:
         rs = rows(arm)
         if not rs:
@@ -106,7 +116,7 @@ def report(md=None):
         else:
             ss = "-"
         P(f"| {arm} | {ARMS[arm][2]} | {len(rs)} | {m(lambda r: r['fb'] == 'crown')} | {m(lambda r: r['fb'] == 'brood')} | "
-          f"{m(lambda r: r['fb'] == 'clockwork')} | {m(lambda r: True)} | {sz} | {ss} |")
+          f"{m(lambda r: r['fb'] == 'clockwork')} | {m(lambda r: True)} | {m(lambda r: r['seed'] == 0)} | {100 * st.mean(adj(r) for r in rs):.0f} | {sz} | {ss} |")
     P()
     P("By enemy army (the Clockwork's share, all sizes):")
     P()
@@ -125,7 +135,10 @@ def report(md=None):
     txt = "\n".join(lines) + "\n"
     if md:
         open(md, "w").write(txt)
-    print(txt)
+    try:
+        print(txt)
+    except BrokenPipeError:
+        pass
 
 
 if __name__ == "__main__":

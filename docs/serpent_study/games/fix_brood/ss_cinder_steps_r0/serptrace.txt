@@ -1,0 +1,127 @@
+7:30 MADE t1 serpent #1191970870720 gears 6
+7:30 t1 #1191970870720 g6(b0) h1 hp230/230 amove tgt - pushn home 273 foe - dmg 0 bites 0
+7:35 t1 #1191970870720 g6(b0) h1 hp230/230 idle tgt - pushn home 150 foe - dmg 0 bites 0
+7:40 t1 #1191970870720 g6(b0) h1 hp230/230 idle tgt - pushn home 164 foe - dmg 0 bites 0
+7:45 t1 #1191970870720 g6(b0) h1 hp230/230 idle tgt - pushn home 150 foe - dmg 0 bites 0
+7:50 t1 #1191970870720 g7(b1) h1 hp285/285 idle tgt - pushn home 166 foe - dmg 0 bites 0
+7:55 t1 #1191970870720 g7(b1) h1 hp285/285 idle tgt - pushn home 173 foe - dmg 0 bites 0
+8:00 t1 #1191970870720 g8(b2) h1 hp340/340 idle tgt - pushn home 195 foe - dmg 0 bites 0
+8:05 t1 #1191970870720 g8(b2) h1 hp340/340 idle tgt - pushn home 188 foe - dmg 0 bites 0
+8:10 t1 #1191970870720 g8(b2) h1 hp340/340 idle tgt - pushn home 171 foe - dmg 0 bites 0
+8:15 t1 #1191970870720 g8(b2) h1 hp340/340 move tgt - pushn home 144 foe - dmg 0 bites 0
+8:20 t1 #1191970870720 g8(b2) h1 hp340/340 idle tgt - pushn home 174 foe - dmg 0 bites 0
+8:25 t1 #1191970870720 g8(b2) h1 hp340/340 idle tgt - pushn home 166 foe - dmg 0 bites 0
+8:30 t1 #1191970870720 g8(b2) h1 hp340/340 idle tgt - pushn home 162 foe - dmg 0 bites 0
+8:35 t1 #1191970870720 g8(b2) h1 hp340/340 idle tgt - pushn home 158 foe - dmg 0 bites 0
+8:40 t1 #1191970870720 g8(b2) h1 hp340/340 idle tgt - pushn home 154 foe - dmg 0 bites 0
+8:45 t1 #1191970870720 g8(b2) h1 hp340/340 idle tgt - pushn home 154 foe - dmg 0 bites 0
+8:50 t1 #1191970870720 g8(b2) h1 hp340/340 idle tgt - pushn home 157 foe - dmg 0 bites 0
+8:55 t1 #1191970870720 g8(b2) h1 hp340/340 idle tgt - pushn home 157 foe - dmg 0 bites 0
+9:00 t1 #1191970870720 g8(b2) h1 hp340/340 move tgt - pushn home 195 foe - dmg 0 bites 0
+9:05 t1 #1191970870720 g8(b2) h1 hp340/340 amove tgt - pushY home 178 foe 467 dmg 0 bites 0
+9:10 t1 #1191970870720 g8(b2) h1 hp340/340 amove tgt raptor pushY home 438 foe 57 dmg 0 bites 0
+9:15 t1 #1191970870720 g8(b2) h1 hp340/340 amove tgt raptor pushY home 491 foe 51 dmg 8 bites 1
+9:20 t1 #1191970870720 g8(b2) h1 hp340/340 amove tgt spitter pushY home 521 foe 85 dmg 15 bites 2
+9:25 t1 #1191970870720 g8(b2) h1 hp340/340 amove tgt - pushY home 761 foe 331 dmg 32 bites 3
+9:30 t1 #1191970870720 g8(b2) h1 hp340/340 amove tgt mound_turtle pushY home 1004 foe 110 dmg 32 bites 3
+9:35 t1 #1191970870720 g8(b2) h1 hp340/340 amove tgt mound_turtle pushY home 1071 foe 28 dmg 60 bites 6
+9:40 t1 #1191970870720 g8(b2) h1 hp340/340 amove tgt mound_turtle pushY home 1064 foe 70 dmg 78 bites 8
+9:45 t1 #1191970870720 g8(b2) h1 hp340/340 amove tgt mound_turtle pushY home 1068 foe 85 dmg 106 bites 11
+9:50 t1 #1191970870720 g8(b2) h1 hp340/340 amove tgt mound_turtle pushY home 1084 foe 90 dmg 124 bites 13
+9:55 t1 #1191970870720 g8(b2) h1 hp340/340 amove tgt mound_turtle pushY home 1106 foe 94 dmg 151 bites 16
+10:00 t1 #1191970870720 g8(b2) h1 hp340/340 amove tgt spitter pushY home 1363 foe 45 dmg 169 bites 17
+10:00 t1 Heavy Works store 1 gears
+10:05 t1 #1191970870720 g5(b0) h1 hp184/205 amove tgt brute pushY home 1398 foe 69 dmg 215 bites 20
+10:10 t1 #1191970870720 g1(b0) h1 hp92/105 amove tgt brute pushY home 1451 foe 31 dmg 240 bites 23
+10:15 DIED t1 #1191970870720 life 165s gears max 8 dmg 240
+10:55 MADE t1 serpent #1585480472723 gears 6
+10:55 t1 #1585480472723 g6(b0) h1 hp230/230 amove tgt - pushn home 117 foe - dmg 0 bites 0
+11:00 t1 #1585480472723 g6(b0) h1 hp230/230 amove tgt - pushn home 476 foe 663 dmg 0 bites 0
+11:05 t1 #1585480472723 g6(b0) h1 hp230/230 amove tgt - pushn home 660 foe 666 dmg 0 bites 0
+11:10 t1 #1585480472723 g6(b0) h1 hp230/230 amove tgt - pushY home 1000 foe 420 dmg 0 bites 0
+11:15 t1 #1585480472723 g6(b0) h1 hp230/230 amove tgt - pushY home 1314 foe 429 dmg 0 bites 0
+11:20 t1 #1585480472723 g6(b0) h1 hp230/230 amove tgt - pushY home 1366 foe 378 dmg 0 bites 0
+11:25 t1 #1585480472723 g6(b0) h1 hp230/230 amove tgt - pushY home 1514 foe 305 dmg 0 bites 0
+11:30 t1 #1585480472723 g6(b0) h1 hp230/230 amove tgt spitter pushY home 1660 foe 133 dmg 0 bites 0
+11:35 t1 #1585480472723 g6(b0) h1 hp211/230 amove tgt mound_turtle pushY home 1884 foe 63 dmg 4 bites 1
+11:40 t1 #1585480472723 g1(b0) h1 hp84/105 amove tgt raptor pushY home 1900 foe 16 dmg 17 bites 4
+11:45 DIED t1 #1585480472723 life 50s gears max 6 dmg 17
+12:00 t1 Heavy Works store 1 gears
+13:00 t1 Heavy Works store 1 gears
+13:25 MADE t1 serpent #1911612775237 gears 6
+13:25 t1 #1911612775237 g6(b0) h1 hp230/230 amove tgt - pushn home 251 foe - dmg 0 bites 0
+13:30 t1 #1911612775237 g7(b1) h1 hp285/285 amove tgt - pushn home 250 foe - dmg 0 bites 0
+13:35 t1 #1911612775237 g7(b1) h1 hp285/285 amove tgt - pushn home 136 foe - dmg 0 bites 0
+13:40 t1 #1911612775237 g7(b1) h1 hp285/285 amove tgt - pushn home 210 foe 663 dmg 0 bites 0
+13:45 t1 #1911612775237 g7(b1) h1 hp285/285 move tgt - pushn home 151 foe - dmg 0 bites 0
+13:50 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 186 foe - dmg 0 bites 0
+13:55 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 195 foe - dmg 0 bites 0
+14:00 t1 #1911612775237 g7(b1) h1 hp285/285 move tgt - pushn home 193 foe - dmg 0 bites 0
+14:05 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 179 foe - dmg 0 bites 0
+14:10 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 180 foe - dmg 0 bites 0
+14:15 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 177 foe - dmg 0 bites 0
+14:20 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 180 foe - dmg 0 bites 0
+14:25 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 307 foe 553 dmg 0 bites 0
+14:30 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 314 foe 560 dmg 0 bites 0
+14:35 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 314 foe 560 dmg 0 bites 0
+14:40 t1 #1911612775237 g7(b1) h1 hp285/285 amove tgt - pushn home 225 foe 623 dmg 0 bites 0
+14:45 t1 #1911612775237 g7(b1) h1 hp285/285 amove tgt - pushn home 347 foe - dmg 0 bites 0
+14:50 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 314 foe - dmg 0 bites 0
+14:55 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 322 foe - dmg 0 bites 0
+15:00 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 306 foe - dmg 0 bites 0
+15:05 t1 #1911612775237 g7(b1) h1 hp285/285 move tgt - pushn home 306 foe - dmg 0 bites 0
+15:10 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 329 foe - dmg 0 bites 0
+15:15 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 315 foe - dmg 0 bites 0
+15:20 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 307 foe 657 dmg 0 bites 0
+15:25 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 301 foe 637 dmg 0 bites 0
+15:30 t1 #1911612775237 g7(b1) h1 hp285/285 move tgt - pushn home 319 foe 613 dmg 0 bites 0
+15:35 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 313 foe 651 dmg 0 bites 0
+15:40 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 317 foe 653 dmg 0 bites 0
+15:45 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 312 foe 646 dmg 0 bites 0
+15:50 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 304 foe 656 dmg 0 bites 0
+15:55 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 300 foe 662 dmg 0 bites 0
+16:00 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 292 foe 665 dmg 0 bites 0
+16:00 t1 Heavy Works store 2 gears
+16:05 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 327 foe 632 dmg 0 bites 0
+16:10 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 330 foe 633 dmg 0 bites 0
+16:15 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 324 foe 647 dmg 0 bites 0
+16:20 t1 #1911612775237 g7(b1) h1 hp285/285 idle tgt - pushn home 323 foe 484 dmg 0 bites 0
+16:25 t1 #1911612775237 g7(b1) h1 hp285/285 amove tgt raptor pushn home 405 foe 67 dmg 0 bites 0
+16:30 t1 #1911612775237 g4(b0) h1 hp166/180 amove tgt spitter pushn home 565 foe 14 dmg 20 bites 3
+16:35 t1 #1911612775237 g3(b0) h1 hp124/155 amove tgt - pushn home 533 foe 113 dmg 51 bites 8
+16:40 t1 #1911612775237 g3(b0) h1 hp124/155 amove tgt mist_toad pushn home 516 foe 98 dmg 51 bites 8
+16:45 t1 #1911612775237 g3(b0) h1 hp124/155 amove tgt - pushn home 460 foe 157 dmg 60 bites 9
+16:50 t1 #1911612775237 g3(b0) h1 hp124/155 amove tgt brute pushn home 471 foe 50 dmg 72 bites 11
+16:55 t1 #1911612775237 g3(b0) h1 hp124/155 amove tgt mist_toad pushn home 505 foe 22 dmg 96 bites 14
+17:00 t1 #1911612775237 g3(b0) h1 hp124/155 amove tgt spitter pushn home 556 foe 124 dmg 112 bites 16
+17:00 t1 Heavy Works store 1 gears
+17:05 t1 #1911612775237 g2(b0) h1 hp116/130 amove tgt spitter pushn home 754 foe 19 dmg 128 bites 18
+17:10 t1 #1911612775237 g1(b0) h1 hp96/105 amove tgt rootmaw pushn home 774 foe 90 dmg 146 bites 21
+17:15 t1 #1911612775237 g1(b0) h1 hp105/105 amove tgt spitter pushn home 987 foe 22 dmg 157 bites 23
+17:20 t1 #1911612775237 g1(b0) h1 hp105/105 amove tgt mound_turtle pushn home 982 foe 56 dmg 178 bites 28
+17:25 t1 #1911612775237 g1(b0) h1 hp105/105 amove tgt mound_turtle pushn home 969 foe 42 dmg 182 bites 32
+17:30 t1 #1911612775237 g1(b0) h1 hp105/105 move tgt - pushY home 775 foe 93 dmg 184 bites 34
+17:35 t1 #1911612775237 g1(b0) h1 hp90/105 amove tgt - pushY home 768 foe 257 dmg 184 bites 34
+17:40 t1 #1911612775237 g1(b0) h1 hp105/105 amove tgt mound_turtle pushY home 937 foe 62 dmg 187 bites 37
+17:45 t1 #1911612775237 g1(b0) h1 hp105/105 amove tgt spitter pushY home 973 foe 52 dmg 190 bites 40
+17:50 t1 #1911612775237 g1(b0) h1 hp90/105 amove tgt rootmaw pushY home 1186 foe 90 dmg 203 bites 43
+17:55 t1 #1911612775237 g1(b0) h1 hp90/105 amove tgt mound_turtle pushY home 1387 foe 108 dmg 209 bites 44
+18:00 t1 #1911612775237 g1(b0) h1 hp105/105 amove tgt mound_turtle pushY home 1406 foe 47 dmg 213 bites 48
+18:05 t1 #1911612775237 g1(b0) h1 hp105/105 amove tgt mound_turtle pushY home 1416 foe 47 dmg 217 bites 52
+18:10 t1 #1911612775237 g1(b0) h1 hp105/105 amove tgt mound_turtle pushY home 1463 foe 70 dmg 220 bites 55
+18:15 t1 #1911612775237 g1(b0) h1 hp105/105 amove tgt mound_turtle pushY home 1494 foe 64 dmg 224 bites 59
+18:20 t1 #1911612775237 g1(b0) h1 hp105/105 amove tgt mound_turtle pushY home 1507 foe 55 dmg 228 bites 63
+18:25 t1 #1911612775237 g1(b0) h1 hp105/105 amove tgt rootmaw pushY home 1815 foe 87 dmg 228 bites 63
+18:30 t1 #1911612775237 g1(b0) h1 hp105/105 amove tgt rootmaw pushY home 1877 foe 274 dmg 251 bites 67
+18:35 t1 #1911612775237 g1(b0) h1 hp105/105 amove tgt mist_toad pushY home 1728 foe 85 dmg 251 bites 67
+18:40 t1 #1911612775237 g1(b0) h1 hp82/105 amove tgt mound_turtle pushY home 1840 foe 55 dmg 260 bites 71
+18:45 t1 #1911612775237 g0(b0) h1 hp54/80 amove tgt mound_turtle pushY home 1873 foe 61 dmg 264 bites 75
+18:50 t1 #1911612775237 g0(b0) h1 hp52/80 amove tgt mound_turtle pushY home 1872 foe 46 dmg 268 bites 79
+18:55 t1 #1911612775237 g0(b0) h1 hp80/80 amove tgt mound_turtle pushY home 1846 foe 38 dmg 272 bites 83
+19:00 t1 #1911612775237 g0(b0) h1 hp80/80 amove tgt mound_turtle pushY home 1610 foe 61 dmg 276 bites 87
+19:00 t1 Heavy Works store 2 gears
+19:05 t1 #1911612775237 g0(b0) h1 hp80/80 amove tgt mound_turtle pushY home 1592 foe 65 dmg 279 bites 91
+19:10 t1 #1911612775237 g0(b0) h1 hp80/80 amove tgt brood_mother pushY home 1565 foe 105 dmg 293 bites 95
+19:15 t1 #1911612775237 g0(b0) h1 hp80/80 amove tgt brood_mother pushY home 1413 foe 62 dmg 306 bites 99
+19:20 t1 #1911612775237 g0(b0) h1 hp55/80 amove tgt brood_mother pushY home 1351 foe 79 dmg 319 bites 103
+19:25 DIED t1 #1911612775237 life 360s gears max 7 dmg 319

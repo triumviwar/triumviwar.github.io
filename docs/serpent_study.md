@@ -1,0 +1,244 @@
+# The Brass Serpent study
+
+Job serpent-study, 29 November 2026. The owner: "Make a brass snake study so we discover why is it weak? Maybe it's not
+being correctly deployed and used?"
+
+No default number changed. Every change in the game is a switch, and every switch is off unless this page says it is on.
+The full lab tables are in docs/serpent_study/tables.md, the numbers behind them in docs/serpent_study/data/ (one line a
+fight) and docs/serpent_study/games/ (one folder a real game, with the Serpent trace). Pictures are in
+docs/shots/serpent_study/.
+
+## The answer, in short
+
+It is both. The owner's guess is right, and it is the bigger half.
+
+1. **The computer never sends its Serpents anywhere.** The Clockwork computer's army goes out as "the push"
+   (scripts/ai_cw_push.gd). The push takes Clock Soldiers, Pendulums, Springers and Netters as its front, Ballistas and
+   the Great Winder behind them. The Brass Serpent is in neither list. So in a real game no push ever took a Serpent: they
+   stood at home, fed with gears, and only fought what walked into the base. In the battle lab it was the same: the lab
+   hands the army to the push, the push gave the Serpents no order, and they stood where they were put while the rest
+   marched off. Every "the Serpent loses to everything" number so far was measured on Serpents that were left behind.
+2. **Even used well, a new Serpent is weak for its price.** Sent at the enemy by hand, a new Serpent (6 small gears)
+   gets about half of what the same money in Clock Soldiers gets. Its bite is about half a Clock Soldier line's for the
+   same cogs, and its health only a little more.
+3. **Small gears help; big gears and Hydras mostly don't.** A Serpent grown to 16 small gears, sent in well, does about
+   as well as Clock Soldiers. Big gears make it slow and add little bite. A three-headed Hydra is very good against
+   the Clockwork's own Pendulums, and poor against the Crown and the Brood.
+
+So: the computer's handling is the first fault (fixed here behind a switch), and the numbers are the second (four
+balance versions measured, none turned on: the owner decides).
+
+## What the Serpent is for
+
+The Brass Serpent is the Clockwork unit made of gears, built at the Heavy Works (docs/brass_serpent.md). New, with 6
+small gears, it is meant to be a quick biter for about two Clock Soldiers' price. Fed more gears it is meant to grow
+into a slow wall of brass that tanks for the army: its body winds up the Clockwork units standing on it, and slows the
+enemies that cross it. Several Serpents can link into a Hydra with a head each.
+
+## How it was measured
+
+- **The battle lab** (tools/battle_lab.gd, the battle matrix's lab): two armies of equal value fight in the open, each
+  side its own Hard computer, the retreat taken away. The score is the Clockwork's share of the value killed: 50 is an
+  even trade, 100 means it killed everything and lost nothing. The Clockwork side was the Serpents (85% of the value,
+  Winders 15%), or Clock Soldiers and Serpents (45% and 40%, Winders 15%). The enemies were ten armies: the Crown's
+  Musketeers, its usual wave (Musketeers, Cannons, Horsemen), Musketeers and Horsemen, Horsemen alone; the Brood's
+  Raptors, Raptors and Spitters, Brutes, Venom Challengers; the Clockwork's Clock Soldiers and Pendulums. Three sizes
+  (600 early, 1,500 mid, 4,000 late). 30 to 60 fights a way of using it, 840 fights in all.
+- New in the lab for this study: every Serpent is traced each half second (when it first bites, how long it stands idle,
+  how far it stands behind its own side, the units on its body, the enemies slowed, its bites and the damage they really
+  did). The lab can also grow the Serpents before the fight (`serpgears:16s`, `6s4b`, `6s10b`, counted at their
+  gears' prices), link them into Hydras (`serphydra:3`), and drive them by hand (`serpcmd:amove`, `shoot`, `screen`).
+- A second score, "health counted", also counts the health lost by the units still alive: a Serpent that lost most of
+  its gears but lives has paid for them too. It moves the numbers a little and changes no conclusion.
+- **Real games** (tools/serpent_trace.gd, tools/study/serpent_games.py): Hard OPTIMAL Clockwork against a Hard OPTIMAL
+  enemy to 20:00 on the six parity maps, 10 games a block, the same 10 pairings in every block of a matchup. Every
+  Serpent traced every 5 seconds: its gears and heads, its order and target, whether the push has it, how far it is from
+  home and from the nearest enemy, and its damage.
+
+## 1. How it is used today
+
+### In real games
+
+The Clockwork computer builds Serpents only on its OPTIMAL plan: two against the Clockwork, one against the Brood (after
+its Pendulums), and none against the Crown since ai-lessons (kccomp) dropped them there.
+
+GAMES_TODAY
+
+### In the lab
+
+The lab hands the Clockwork army to the computer's push. The push walks its front (the Clock Soldiers) toward the enemy
+and gives the Serpents no order at all.
+
+- Clock Soldiers and Serpents together: the Serpents stood **idle 67% of the fight**, first bit something **14 seconds**
+  after the armies met, and stood on average **556 pixels further from the enemy** than their own Clock Soldiers. The
+  Clock Soldiers fought alone, half the army's value, and lost; then the enemy walked over to the Serpents.
+- Serpents alone: they stood where they were put and waited for the enemy to come to them (the Crown's Musketeers come
+  to them and shoot them from out of reach). Each Serpent did 36 damage in its whole life, about a sixth of its own
+  health.
+- The share the Clockwork got: **3** for Serpents alone and **4** with Clock Soldiers. Clock Soldiers alone, on the same
+  fights, get **19**; Pendulums **39**.
+
+Pictures: today_serpents_left_behind.jpg and today_serpents_left_behind_2.jpg (the three Serpents at the top stand far
+back while the Clock Soldiers fight the Musketeers below).
+
+## 2. Deployed well by hand
+
+The same fights, the Serpents now sent in as a player would. Numbers are the Clockwork's share (50 = even). Clock
+Soldiers and Pendulums are there to compare.
+
+| How the Serpents were made and used | v the Crown | v the Brood | v the Clockwork | all | early / mid / late |
+|---|---|---|---|---|---|
+| today: new Serpents, left by the push | 1 | 3 | 7 | **3** | 3 / 4 / 3 |
+| today: Clock Soldiers and new Serpents | 3 | 4 | 5 | **4** | 3 / 5 / 4 |
+| new Serpents (6 small gears), sent at the enemy | 12 | 7 | 13 | **10** | 8 / 12 / 11 |
+| full Serpents (16 small gears), sent at the enemy | 16 | 14 | 23 | **17** | 19 / 17 / 13 |
+| full big Serpents (6 small, 10 big gears) | 8 | 11 | 19 | **11** | 13 / 10 / 10 |
+| Hydras of three heads (48 small gears) | 9 | 9 | 47 | **17** | 20 / 14 / 16 |
+| full Serpents sent at the enemy's shooters | 9 | 5 | 13 | **8** | 11 / 7 / 7 |
+| Clock Soldiers with new Serpents sent in beside them | 6 | 10 | 16 | **9** | 5 / 12 / 12 |
+| Clock Soldiers with full Serpents walking ahead as a wall | 10 | 7 | 14 | **10** | 8 / 11 / 10 |
+| for comparison: Clock Soldiers alone | 16 | 18 | 27 | **19** | 20 / 22 / 16 |
+| for comparison: Pendulums | 26 | 37 | 69 | **39** | 38 / 46 / 33 |
+
+What this says:
+
+- **Using it well triples its result** (3 to 10 for new Serpents). That is the "not deployed" half.
+- **A new Serpent, used well, still gets only half of Clock Soldiers' share** (10 against 19). That is the "numbers" half.
+- **Small gears pay.** Grown to 16 small gears it reaches Clock Soldiers (17 against 19): each small gear adds 25 health
+  for 15 cogs, cheaper health than anything else the Clockwork has.
+- **Big gears do not.** 6 small and 10 big gears (640 in value, 14 supply, speed 30) does worse than 16 small (340 in
+  value, 9 supply, speed 45): 11 against 17. A big gear costs three times a small one in cogs and Tension and gives about
+  twice the health, adds little bite, and makes it crawl.
+- **The Hydra is a Pendulum killer.** Three heads on 48 gears get 69 against Pendulums and 47 against the Clockwork, but
+  only 9 against the Crown and the Brood. Its many heads bite slow, armoured Pendulums all at once; quick Musketeers,
+  Horsemen and Raptors simply keep away from the long body or swarm the heads.
+- **Sending them at the shooters** (the Musketeers behind, the Spitters) does worse than sending them at the nearest
+  enemy: on the way they pass the enemy's front and are hit by everything.
+- **Walking ahead of the Clock Soldiers as a wall** does no better than plain attacking. In fights of 20 to 40 seconds
+  the body's tricks hardly matter: on average only 0.3 to 0.6 of its own units stood on its body at any moment (the
+  winding), and about one enemy at a time was slowed by crossing it.
+- **What hurts it most:** the Crown's Musketeers and Horsemen (it is a melee unit a little faster than a Musketeer, and
+  the Crown computer steps back as it shoots; Horsemen ride round it), and the Brood's Venom Challengers (0 to 15 in
+  every way it was tried). Every Clockwork army loses to those in the lab; the Serpent only loses more.
+
+Pictures: hand_full_serpents_as_a_wall.jpg and hand_full_serpents_as_a_wall_fight.jpg; hand_hydras_v_raptors.jpg and
+hand_hydras_v_raptors_fight.jpg (three Hydras of 48 gears facing Raptors).
+
+### Why a new one is weak: the numbers per cog
+
+Its health and bite come from its gears (Defs.SERPENT). Counting a bite's whole cycle (the aim of a quarter second
+and the wait between bites), and the value as cogs plus Tension:
+
+| | health | damage a second | value | supply | speed |
+|---|---|---|---|---|---|
+| new Serpent, 6 small gears | 230 | 9.3 | 190 | 4 | 77 |
+| full, 16 small gears | 480 | 12.6 | 340 | 9 | 45 |
+| full, 6 small and 10 big | 780 | 14.4 | 640 | 14 | 30 |
+| the same value in Clock Soldiers as a new Serpent (2.7 of them) | 204 | 17.7 | 190 | 2.7 | 68 |
+| the same value in Clock Soldiers as a full small one (4.9 of them) | 364 | 31.8 | 340 | 4.9 | 68 |
+
+The bite hardly grows with the gears: each gear makes the bite a little bigger, and the wait between bites a little
+longer by about the same share. So 10 more small gears give 250 more health but only 3 more damage a second. A Serpent
+is mostly health; it has about half the bite of Clock Soldiers of the same price, and it bites one enemy at a time. The
+health is cheaper than Clock Soldiers' (that is why the full small Serpent catches up), but it all sits in one body:
+the enemy's area weapons (canister, round shot, shells, a Pendulum's swing) hit several gears at once and do up to 50%
+more (Defs.SERPENT "split").
+
+## 3. The computer's handling: what was changed (switches)
+
+All in scripts/serpent_study.gd. A switch is `serp<name>:on` or `:off`, or `serp<name>:t<n>` for side n only (a mirror's
+fixed side against the old one).
+
+- **`serpfront`: the push takes its Serpents as front units.** One line in AIClockwork's push (`_front_kind`): a
+  Serpent now marches in the front line and attack-moves into fights with the rest. In the lab (Clock Soldiers and new
+  Serpents): the Serpents now first bite **0.8 seconds** after contact (was 14), stand **44 pixels ahead** of their
+  Clock Soldiers (were 556 behind), are idle 1% of the time (was 67%); the share goes from **4 to 10** (health counted
+  12 to 19). With full Serpents (16 small gears) in the same line it does worse (7): their speed of 45 holds the whole
+  line back or leaves them behind it.
+- **`serpgrow`: with serpfront, the push takes a Serpent only once it has 12 gears.** Until then it stays at home,
+  where the computer already feeds it gears. Made after the first real games: there, a new Serpent sent out with the
+  push died in 20 to 70 seconds doing little, and the computer bought another.
+- **`serpkeep`: the computer keeps making its Serpents against the Crown** though ai-lessons' kccomp dropped them (to
+  measure Serpents used well there, with the rest of kccomp's army kept).
+
+GAMES_FIX
+
+## 4. The numbers: four balance versions (switches, all off)
+
+`serpbal:<n>`, a match switch, changes the Serpent's numbers for that match only (scripts/serpent_study.gd BAL; the
+stats come through BrassSerpent.stats_for, the gears breaking off, the body's slow). Measured in the lab with the
+Serpents sent in by hand.
+
+| Version | What changes | new (6 small) | full (16 small) | Clock Soldiers and new Serpents, pushed |
+|---|---|---|---|---|
+| today | bite 4 + 1.3 a gear, health 80 + 25 a small gear + 55 a big one, wait 0.6 + 0.07 a gear | 10 | 17 | 10 |
+| 1, BITE | bite 8 + 2.0 a gear | 25 | 40 | |
+| 2, TOUGH | health 100 + 35 a small gear + 75 a big one, wait 0.6 + 0.035 a gear | 18 | 32 | 13 |
+| 3, GRINDER | as 1, and an enemy on its body takes 6 a second and walks at 60% (was 75%) | | 43 | |
+| 4, A LITTLE MORE BITE | bite 6 + 1.6 a gear | 16 | 24 | |
+| for comparison | Clock Soldiers 19, Pendulums 39 | | | |
+
+- **1 (BITE)** makes a new Serpent better than Clock Soldiers (25 against 19) and a full one as good as Pendulums (40).
+  Strong: the full Serpent becomes the Clockwork's best ground unit against the Crown's usual wave (70).
+- **2 (TOUGH)** brings a new Serpent to Clock Soldiers' level (18) and makes growing it pay (32): the design's own
+  idea, a quick biter that grows into a tank, now worth its cogs. The bite per second grows with the gears, since the
+  wait between bites grows half as fast.
+- **3 (GRINDER)** is the strongest (43) and adds a new rule (damage on the body). Not recommended: the body would need
+  to be shown as dangerous ground, and it is the most to learn.
+- **4 (A LITTLE MORE BITE)** is the softest: a new Serpent near Clock Soldiers (16), a full one a little better (24).
+
+## Recommendation
+
+RECOMMENDATION
+
+## Claude's choices for the owner to confirm
+
+1. The lab's Serpent army is 85% Serpents and 15% Winders, as the battle matrix's "Se"; with Clock Soldiers 45% and 40%
+   ("KSe"). The real-game blocks are 10 games each.
+2. Grown Serpents in the lab are counted at their gears' prices (a small gear 15 cogs, a big one 35 cogs and 10
+   Tension, one for one), not at the time it takes to grow them.
+3. "Sent in by hand" (`serpcmd:amove`): every half second a Serpent with nothing to bite is attack-moved at the middle
+   of the enemy's fighters. A player could do better (pull a hurt one back to be mended, pick the moment): this is a
+   plain good use, not the best.
+4. The riding test (Clock Soldiers walking on the Serpents' bodies, `serpcmd:ride`) was written but not run: in
+   fights of 20 to 40 seconds the winding cannot matter, and only half a unit stood on a body at a time in the other
+   tests.
+5. The balance versions change only the Serpent's stats, never its price, so they work in real games too. A cheaper
+   Serpent would be the same idea seen from the other side.
+6. In the mirror blocks only "our" side gets the switches (`:t<n>`), so the fixed computer plays the old one.
+7. GROW_AT, the gears a Serpent must have before the push takes it with serpgrow, is 12 (a guess between new, 6, and
+   full, 16).
+8. serpkeep and the measuring metas (the Serpent's bites and damage, kept on the unit for the traces) change nothing
+   in a game.
+
+## Still to make (stand-ins today)
+
+Four sounds (the Serpent plays others' sounds instead; tools/audio/make_clockwork_sounds.py has the owner's clockwork
+recordings):
+
+1. `combat/serpent_bite`, the bite (today the Clock Soldier's blow).
+2. `combat/serpent_gear_break`, a gear breaking off its tail (today the Clock Soldier's death).
+3. `combat/serpent_gear_on`, a gear going on (today the ratchet).
+4. `combat/serpent_link`, two Serpents linking into a Hydra (today the Winder's crank).
+
+Four command icons (stand-ins drawn by tools/serpent/make_icons.py, assets/icons/clockwork/):
+
+1. COLLECT GEARS (ab_serpent_collect.png).
+2. GROW (ab_serpent_grow.png).
+3. LINK (ab_serpent_link.png).
+4. UNLINK (ab_serpent_unlink.png).
+
+## Tests
+
+TESTS
+
+## Files
+
+- scripts/serpent_study.gd: the switches (serpfront, serpgrow, serpkeep) and the balance versions (serpbal).
+- scripts/ai_cw_push.gd `_front_kind`, scripts/brass_serpent.gd (stats through SerpentStudy.v, the bite's damage
+  counted for the traces, serpkeep), scripts/unit.gd (the body's slow through SerpentStudy.v).
+- tools/battle_lab.gd: the Serpent trace in every fight's row ("serp"), `serpgears`, `serphydra`, `serpcmd`, and
+  `shotz` (the camera's zoom for pictures).
+- tools/serpent_trace.gd: qa_match with the Serpent trace (serptrace.txt, serp.json).
+- tools/study/serpent_study.py: the lab arms (`run ARM`, `report --md docs/serpent_study/tables.md`).
+- tools/study/serpent_games.py: the real-game blocks (`run BLOCK OPP --extra ...`, `report BLOCK ...`).

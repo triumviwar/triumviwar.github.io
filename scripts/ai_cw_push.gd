@@ -141,7 +141,7 @@ func _phase(p: String) -> void:
 
 func _front_kind(u: Unit) -> bool:
 	if u._k_serp:
-		return SerpentStudy.front_on(team)       # (serpent-study: the Brass Serpent was in no list here, so no push took it)
+		return SerpentStudy.front_ok(u, team)    # (serpent-study: the Brass Serpent was in no list here, so no push took it)
 	return u.kind == "clock_soldier" or u.kind == Defs.PENDULUM or u.kind == Defs.SPRINGER or u.kind == Defs.NETTER
 
 
