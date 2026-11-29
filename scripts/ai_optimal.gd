@@ -40,6 +40,7 @@ const GREEDY_CLOCK := {"timing": 3.0, "economy": 1.0, "balloon": 1.0}
 const BALLOON_V_CLOCK := 2.0
 const CwBrood := preload("res://scripts/ai_cw_brood.gd")      # (clockwork-v-brood-coach-2)
 const C1kB := preload("res://scripts/ai_crown_1k_brood.gd")    # (crown-1000-brood)
+const AHB := preload("res://scripts/ai_harass_brood.gd")       # (ai-harass-brood)
 static var BALLOON_SHARE_OFF := OS.get_cmdline_user_args().has("blshare:off")
 
 
@@ -373,6 +374,8 @@ func tick() -> void:
 	# piled up while it waited, 308 gold at 1:55 against a walled Crown in the coached games)
 	var due := game.clock >= DECIDE_BY or (unknown_t >= 0.0 and game.clock >= unknown_t + UNKNOWN_WAIT)
 	if picks.is_empty() and due and current == opening_plan:
+		if AHB.skip_blind_pick(self):
+			return          # (ai-harass-brood "open": the Brood waits for a real read)
 		var c := choose("NORMAL") if stage_of(game.clock) == "opening" else []
 		if c.is_empty():
 			c = ["balanced", "a normal game"]
@@ -404,6 +407,7 @@ func _go(plan: String, why: String, read: String, saw: String) -> void:
 	switched[st] = true
 	current = plan
 	picks.append([snappedf(game.clock, 0.1), st, read, plan, why])
+	AHB.picked(self)
 	say("reads %s [%s]: picks %s (%s)" % [read, saw, plan_name(plan), why])
 
 
