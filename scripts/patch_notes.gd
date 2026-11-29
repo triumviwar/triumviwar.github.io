@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.280", "items": [
+		"The Brute now walks, charges, attacks and dies facing every way (new art in four facings for each; before, only the side view existed).",
+	]},
 	{"v": "0.38.279", "items": [
 		"The Raptor now attacks, leaps and dies facing every way (new art for south-east, north-east and north attacks, the leap in four facings, the death in four).",
 	]},
