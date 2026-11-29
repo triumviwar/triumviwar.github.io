@@ -1,0 +1,8 @@
+[02:10] P1 Clockwork's Clockwork: optimal: reads NORMAL [a standard opening]: picks Pendulums (the Pendulums answer its swarm)
+[03:00] P2 Brood's Brood: optimal: reads UNKNOWN [no read yet]: picks Timing attack (a timing attack)
+[03:51] P2 Brood's Brood: optimal: reads NORMAL [a standard opening]: keeps Timing attack (what it plays already answers it)
+[07:01] P1 Clockwork's Clockwork: optimal: reads NORMAL [a standard opening]: keeps Pendulums (what it plays already answers it)
+[09:34] P1 Clockwork's Clockwork: push: push 1 goes out: 39 units, 67 supply, 4655 value { "clock_soldier": 24, "pendulum": 5, "netter": 3, "ballista": 1, "springer": 5, "great_winder": 1 }
+[10:21] P1 Clockwork's Clockwork: army: the whole army defends the base (5 units, 575, with its Winders) against a raid worth 1211 at (37, 33)
+[10:26] P1 Clockwork's Clockwork: optimal: reads NORMAL [a standard opening]: keeps Pendulums (what it plays already answers it)
+[10:57] P1 Clockwork's Clockwork: army: the whole army defends the base (7 units, 614, with its Winders) against a raid worth 3662 at (36, 24)

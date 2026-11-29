@@ -46,7 +46,7 @@ static func on(ai, name: String) -> bool:
 		return false
 	if _args.has("ahcw%s:off" % name):
 		return false
-	if _args.has("ahcw%s:on" % name) or _args.has("ahcw:on"):
+	if _args.has("ahcw%s:on" % name) or _args.has("ahcw%s:v1" % name) or _args.has("ahcw:on"):
 		return true
 	return bool(DEFAULT.get(name, false))
 
@@ -231,6 +231,10 @@ const HB_N := 3                 # the most units sent (AIHarass.MAX_UNITS)
 const HB_GAP := 70.0            # s between two hit-backs
 const HB_WIND := 0.8
 const HB_KINDS := ["clock_soldier", "springer"]
+const HB_FROM2 := 300.0         # (v2) s: not before this
+const HB_SPARE := 2.5           # (v2) the army at home worth this many times the enemies at our buildings
+const HB_MIN_HOME := 700.0      # (v2) ... and at least this much
+static var HB_V1 := OS.get_cmdline_user_args().has("ahcwhitback:v1")     # (the first version, measured: see the doc)
 
 
 static func _hit_back(ai, s: State) -> void:
@@ -241,22 +245,34 @@ static func _hit_back(ai, s: State) -> void:
 	if not s.hb_units.is_empty():
 		return
 	var why := ""
+	var door := 0.0
+	for b in g.buildings:
+		if b.team != ai.team or b.dead:
+			continue
+		for o in g.units_near(b.center(), 330.0):
+			if g.hostile(o.team, ai.team) and not o.dead and not o.off_field and ai._armed(o) and ai._sighted(o):
+				door += ai._unit_value(o)
+		if door >= HB_DOOR:
+			break
 	if g.clock - s.raided_t < HB_RAID_T:
 		why = "raided at home"
-	else:
-		var door := 0.0
-		for b in g.buildings:
-			if b.team != ai.team or b.dead:
-				continue
-			for o in g.units_near(b.center(), 330.0):
-				if g.hostile(o.team, ai.team) and not o.dead and not o.off_field and ai._armed(o) and ai._sighted(o):
-					door += ai._unit_value(o)
-			if door >= HB_DOOR:
-				break
-		if door >= HB_DOOR:
-			why = "the enemy is at our door"
+	elif door >= HB_DOOR:
+		why = "the enemy is at our door"
 	if why == "":
 		return
+	if not HB_V1 and g.clock < HB_FROM2:
+		return
+	var home_v := 0.0
+	if not HB_V1:
+		# (v2: only what it can spare: the army at home worth HB_SPARE times what is at our buildings, and not behind the
+		# enemy army it reckons. v1 sent them whatever: against the harass player it lost more than it took)
+		for u in g.army(ai.team):
+			if ai._armed(u) and not u.is_air() and not (ai.push != null and ai.push.has(u)) and not ai.hz().has(u):
+				home_v += ai._unit_value(u)
+		if home_v < HB_SPARE * door or home_v < HB_MIN_HOME:
+			return
+		if ai.army_g != null and home_v < ai.army_g.reckon():
+			return
 	var gp: Vector2 = ai.army_g.gather_pt if ai.army_g != null else Vector2.INF
 	var cands: Array = []
 	for u in g.army(ai.team):

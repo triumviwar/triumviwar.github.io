@@ -1,0 +1,19 @@
+[02:59] P1 Clockwork's Clockwork: optimal: reads GREEDY [a second base and little army]: keeps Balanced (steady waves punish the greed)
+[03:00] P2 Clockwork's Clockwork: optimal: reads UNKNOWN [no read yet]: keeps Balanced (a normal game)
+[03:00] P2 Clockwork's Clockwork: optimal: reads GREEDY [no army and no production at its base]: keeps Balanced (steady waves punish the greed)
+[05:04] P1 Clockwork's Clockwork: push: push 1 goes out: 11 units, 11 supply, 770 value { "clock_soldier": 11 }
+[05:10] P2 Clockwork's Clockwork: push: push 1 goes out: 12 units, 12 supply, 840 value { "clock_soldier": 12 }
+[06:27] P2 Clockwork's Clockwork: army: the whole army defends the base (2 units, 200, with its Winders) against a raid worth 420 at (73, 68)
+[06:34] P2 Clockwork's Clockwork: optimal: reads NORMAL [a standard opening]: keeps Balanced (what it plays already answers it)
+[06:51] P2 Clockwork's Clockwork: push: push 2 goes out: 14 units, 21 supply, 1465 value { "clock_soldier": 7, "netter": 2, "springer": 5 }
+[07:09] P1 Clockwork's Clockwork: optimal: reads NORMAL [a standard opening]: keeps Balanced (what it plays already answers it)
+[07:24] P1 Clockwork's Clockwork: push: push 2 goes out: 14 units, 24 supply, 1670 value { "clock_soldier": 6, "netter": 2, "springer": 4, "ballista": 2 }
+[07:35] P1 Clockwork's Clockwork: army: the whole army defends the base (1 units, 70, with its Winders) against a raid worth 913 at (51, 20)
+[08:17] P2 Clockwork's Clockwork: army: the whole army defends the base (4 units, 470, with its Winders) against a raid worth 300 at (65, 69)
+[10:03] P2 Clockwork's Clockwork: army: the whole army defends the base (14 units, 1540, with its Winders) against a raid worth 210 at (83, 64)
+[10:30] P2 Clockwork's Clockwork: optimal: reads NORMAL [a standard opening]: keeps Balanced (what it plays already answers it)
+[11:01] P1 Clockwork's Clockwork: army: the whole army defends the base (3 units, 400, with its Winders) against a raid worth 2165 at (46, 40)
+[11:47] P1 Clockwork's Clockwork: optimal: reads NORMAL [a standard opening]: keeps Balanced (what it plays already answers it)
+[12:34] P1 Clockwork's Clockwork: army: the whole army defends the base (1 units, 100, with its Winders) against a raid worth 3630 at (35, 20)
+[13:58] P2 Clockwork's Clockwork: optimal: reads DEFENSIVE [turrets or rooted defenders]: keeps Balanced (what it plays already answers it)
+[15:14] P2 Clockwork's Clockwork: optimal: reads NORMAL [a standard opening]: keeps Balanced (what it plays already answers it)
