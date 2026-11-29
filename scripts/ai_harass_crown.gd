@@ -9,8 +9,8 @@ extends RefCounted
 ## changed), each with its switch (`-- ahcr<name>:on/off`; `-- ahcr:off` all off; `-- ahcrteam:<n>` only that team, for
 ## the study's mirror games):
 ##  1. open   THE FLEXIBLE OPENING: no blind lean to the Horseman rush before the scout's read (the common opening until
-##            then), and one extra pick of the plan when the read turns sharply (GREEDY/NORMAL -> AGGRESSIVE: raiders at
-##            the workers) after the stage's switch is used.
+##            then). `openx`: one extra pick of the plan when the read turns sharply (GREEDY/NORMAL -> AGGRESSIVE: raiders
+##            at the workers) after the stage's switch is used (measured with open; left off: see the doc).
 ##  2. raid   THE RAID ANSWER SIZED TO THE RAID: a raid (fast units, or RAID_FEW armed units at most) worth at most
 ##            RAID_SHARE of the army at home and RAID_MAX is a small raid: a squad worth RAID_K times it goes to it (the nearest men, riders first against riders), the rest
 ##            of the army plays on (waves, the post); the economy keeps going (labourers trained, the free-post rules on);
@@ -22,8 +22,8 @@ extends RefCounted
 ##            army reckoned at most WEAK_SHARE of ours) sends the wave now.
 ## DEFAULTS: see ON (what was measured to help stays on; docs/ai_harass_crown.md has the numbers).
 
-const NAMES := ["open", "raid", "gather", "hit"]
-const ON := {"open": true, "raid": true, "gather": false, "hit": false}
+const NAMES := ["open", "openx", "raid", "gather", "hit"]
+const ON := {"open": true, "openx": false, "raid": true, "gather": false, "hit": false}
 
 const RAID_SHARE := 0.45         # a raid worth at most this share of the army at home ...
 const RAID_MAX := 650.0          # ... and at most this much is a small raid
@@ -125,7 +125,7 @@ func lean_blocked() -> bool:
 ## (ai_optimal._go) the stage's switch is used; a sharp change of read earns one more.
 func extra_switch(read: String) -> bool:
 	var prev := last_read
-	if not on("open") or extra_used:
+	if not on("openx") or extra_used:
 		return false
 	if read == "AGGRESSIVE" and prev in ["GREEDY", "NORMAL", "DEFENSIVE", ""]:
 		extra_used = true
