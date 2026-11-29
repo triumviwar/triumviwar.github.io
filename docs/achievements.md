@@ -149,7 +149,10 @@ These count in skirmish, online and world war battles (not campaign missions), a
 9. The World Is Ours (24) is one achievement that needs all three factions (the plan allowed one each or one for all
    three; one keeps the list at 29). Hot-seat wars don't count.
 10. Any command-line switch turns achievements off (they are how the tools change the rules).
-11. Steam names are ACH_ and the id in capitals (below); they must be made the same in Steamworks.
+11. Online, the feats inside a match (16-23) and the campaign's achievements count on the HOST's game only: a
+    guest's game only shows what the host sends, so its own counts are not whole. A guest's online win still counts
+    for Three Banners.
+12. Steam names are ACH_ and the id in capitals (below); they must be made the same in Steamworks.
 
 ## Steam
 

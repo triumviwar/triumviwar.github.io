@@ -610,6 +610,7 @@ static func match_end(g, winner: int) -> void:
 	s["dry"] = bool(tr["dry"]) or int(g.stats[me].get("dry_out", 0)) > 0
 	s["lost_peers"] = g.net != null and g.net.get("lost_peers") is Dictionary and not (g.net.lost_peers as Dictionary).is_empty()
 	s["live"] = real_game(g)
+	s["puppet"] = g.puppet          # (an online guest only shows the host's match: its own counts are not whole)
 	g.remove_meta("ach")
 	_set_prog("live", {})
 	record_match(s)
@@ -676,7 +677,7 @@ static func judge_match(s: Dictionary) -> Dictionary:
 			u.append("greed")
 	if kind == "online" and all_people and not bool(s.get("lost_peers", false)):
 		out["banner"] = fac
-	if kind in ["skirmish", "online", "ww"]:
+	if kind in ["skirmish", "online", "ww"] and not bool(s.get("puppet", false)):
 		var tough := all_hard or all_people
 		if int(s.get("canister", 0)) >= 40:
 			u.append("canister")
@@ -710,7 +711,7 @@ static func campaign_ids() -> Array:
 
 ## CampaignMenu.mission_end, once the result is recorded.
 static func mission_end(g, run, won: bool) -> void:
-	if not real_game(g) or run == null or bool(run.data.get("tutorial", false)):
+	if not real_game(g) or g.puppet or run == null or bool(run.data.get("tutorial", false)):
 		return
 	var tr := _tr(g)
 	var cmax: Dictionary = tr.get("cmax", {}) if not tr.is_empty() else {}

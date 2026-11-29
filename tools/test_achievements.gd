@@ -120,6 +120,8 @@ func _run() -> void:
 	check(Achievements.judge_match(onb)["banner"] == "", "Three Banners: not with a computer against you")
 	check(Achievements.judge_match(with(on, "lost_peers", true))["banner"] == "", "Three Banners: not after a player dropped")
 	check(Achievements.judge_match(b)["banner"] == "", "Three Banners: not offline")
+	var gst := with(with(on, "puppet", true), "dry", false)
+	check(Achievements.judge_match(gst)["banner"] == "crown" and not got(gst).has("dry_powder"), "an online guest: its win counts for Three Banners, not for the feats (its counts are the host's)")
 
 	# ---- recording: refused when not live, counted, saved and loaded
 	check(Achievements.record_match(with(with(b, "canister", 50), "live", false)).is_empty(), "a match that isn't real (demo, replay...) records nothing")

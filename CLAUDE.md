@@ -34,7 +34,7 @@
   Game (unit died, building lost, trained, tick, out of powder), BroodNew._hatch, Unit wind, GreatWinder.take,
   MarchingBand.solo, AI._resign, WWWar (home/home_lost/fell_by, check_win), TournamentPage._champion, StillGallery.mark.
   Only real games (no demo, replay, editor, sandbox, spectator, cmdline switch). Page OFFLINE > ACHIEVEMENTS and
-  Settings > OTHER. Tests tools/test_achievements.gd; pictures tools/shot_achievements.gd. 11 Claude's choices.
+  Settings > OTHER. Tests tools/test_achievements.gd; pictures tools/shot_achievements.gd. 12 Claude's choices.
 - JOBS STARTED 2026-11-29 03:45 (cloud, each its own branch, merge on "DONE: <job>:"): brood-ai-perf (Brood computer
   faster, same decisions); bench-harass (a practice player in the owner's style: early rider raids at workers, BenchHuman
   strength "harass", docs/bench_harass.md); then at 06:30 ai-harass-crown / ai-harass-clockwork / ai-harass-brood (each
