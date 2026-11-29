@@ -554,6 +554,7 @@ static func solo(u: Unit, ins := "") -> String:
 	u.band["se"] = g.clock + solo_time(u)
 	u.band["cd"] = g.clock + float(B["cooldown"])
 	g.set_meta("band_pass", -1.0)       # (the solo reaches the ring at once)
+	Achievements.solo(u)      # (PLAY THEM HOME)
 	u.queue_redraw()
 	if g.mlog:
 		g.mlog.add("%s's %s: solo%s" % [g.mlog.who(u.team), String(B[ins_of(u)]["who"]), " (band)" if in_band(u) else ""])

@@ -3166,6 +3166,7 @@ var _dry_ms := -99999
 
 
 func out_of_powder(u: Unit) -> void:
+	Achievements.dry(self, u)      # (DRY POWDER: a musket man of the player stands empty)
 	if u.team != human or demo:
 		return
 	var now := Time.get_ticks_msec()
@@ -3991,6 +3992,7 @@ func on_unit_died(u: Unit) -> void:
 	var hitter = u.last_hitter
 	if is_instance_valid(hitter) and hitter is Unit and not hitter.dead and hostile(hitter.team, u.team):
 		(hitter as Unit).kills += 1
+	Achievements.unit_died(self, u, u.last_hitter)      # (achievements: canister, the Hydra, the Queen, the band...)
 	# (the fallen lie for the Brood's grubs to harvest)
 	if brood_in_match() and not u.is_air():
 		corpses.append(u)
@@ -4160,6 +4162,8 @@ func on_building_died(b: Building) -> void:
 	if fog_mem and not demo and not allied(b.team, human):
 		fog_mem.add_ruin(b)           # (its ruin shows only while seen: FogMemory)
 	var k := _killer(b)
+	if hostile(b.team, b.last_hit_team):
+		Achievements.building_lost(self, b)      # (NOT A STONE LOST: one the enemy brought down, not one pulled down)
 	if mlog and (b.built or k >= 0):
 		mlog.add("%s lost a %s%s%s" % [mlog.who(b.team), b.d["name"], "" if b.built else " (unfinished)", (" to " + mlog.who(k) + (" (" + b.last_hit_by + ")" if b.last_hit_by != "" else "")) if k >= 0 else ""])
 	if k >= 0 and b.built:
@@ -4986,6 +4990,7 @@ func spawn_trained(b: Building, k: String, kit: Dictionary = {}) -> void:
 		var u := _add_unit(sk, b.team, spawn_at + Vector2(randf_range(-6, 6), randf_range(-6, 6)))
 		if Defs.AMMO.has(sk):
 			arm_recruit(u, b)        # (crown-ammo: the powder in the bank buys his shots as he comes out)
+		Achievements.trained(self, u)
 		if sk != k:
 			u.set_kit(kit)
 			u.horse_rid = rid
@@ -10092,6 +10097,8 @@ func _tick_game(delta: float) -> void:
 	if puppet:
 		return NetPuppet.tick_game(self, delta)
 	clock += delta
+	if has_meta("ach"):
+		Achievements.tick(self, delta)      # (achievements: the gun line's fights, kept counts: scripts/achievements.gd)
 	alert_t = maxf(alert_t - delta, 0.0)
 	_body_bar_t -= delta
 	if _body_bar_t <= 0.0 and body_bars:

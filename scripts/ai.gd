@@ -857,6 +857,7 @@ func _resign(reply: bool) -> void:
 	resigned = true
 	game.resigned.append(team)
 	game.end_note = "ai_resigned"
+	Achievements.resigned(game, self)      # (SURRENDER ACCEPTED)
 	if reply:
 		game.chat.post(team, "gg wp")
 	if game.mlog:

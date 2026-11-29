@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.271", "items": [
+		"ACHIEVEMENTS: 29 hard ones, no freebies (OFFLINE > ACHIEVEMENTS, or Settings > OTHER): in the campaign (every mission on HARD in Ironman, the mirror missions, the Thirteenth Hour with every townsman out, Varenne taken before the boat, walking softly past the nest...), against the HARD computer (all nine matchups against OPTIMAL, two against one, not a building lost, the Brood Mother killed before 9:00, a surrender before 10:00...), feats inside a match (40 canister kills, ten fights with the guns set, a three-headed Hydra, a Tyrant Sire's 50 kills...), the World War, tournaments and online, and two hidden ones. Each has its badge, its rule and your progress; a banner and a chime when you earn one. They are kept apart from your saves and the campaign (a new campaign never takes them away) and count only in real games against the computer or people: not when watching computers, in replays, the editor or the sandbox. The Steam version will show them on Steam too.",
+	]},
 	{"v": "0.38.270", "items": [
 		"The Brood computer (Normal and harder) gathers before it fights: a wave waits at its staging point up to a minute for a big group still on its way there (it used to go after 25 s, so the army arrived in pieces), and fresh creatures join a wave that is fighting only as a group worth a third of it, not in a trickle into a full line. Built and left off after measuring (ai-harass-brood, docs/ai_harass_brood.md): a flexible opening, a raid answer sized to the raid and a raid of its own on the enemy's workers.",
 	]},

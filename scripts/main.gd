@@ -151,6 +151,7 @@ func _ready() -> void:
 	if not OS.has_feature("web"):
 		Settings.apply_window()       # (the desktop program starts full screen if it was left so; a browser needs a click)
 	_load_lobby()
+	Achievements.push_to_steam()      # (the Steam build: unlocks made offline are told to Steam now)
 	if OS.has_feature("web"):
 		# F11 is the browser's: stop the engine swallowing it (it then did nothing in the game tab).
 		JavaScriptBridge.eval("""
@@ -366,7 +367,7 @@ func show_crash(report: String) -> void:
 ## The grid's slot ids by group, in reading order (a slot with no button this time takes no cell).
 const MENU_GROUPS := {
 	"": ["g_offline", "g_online", "replays", "editor", "settings", "exit", "continue"],
-	"offline": ["tutorial", "campaign", "skirmish", "worldwar", "back"],
+	"offline": ["tutorial", "campaign", "skirmish", "worldwar", "achievements", "back"],
 	"online": ["online", "tournament", "back"],
 }
 ## The group shown ("" = the top level; "offline", "online").
@@ -550,6 +551,7 @@ const MENU_TIPS := {
 	"worldwar": "A war over the whole world map, season by season: march your armies over 60 regions, build, and fight every battle yourself or let it be resolved.",
 	"tournament": "Run a whole tournament: brackets, best-of series, map bans, faction rules. Online by code, offline with results by hand, or all computer players.",
 	"exit": "Quit the game. It asks first.",
+	"achievements": "The 29 achievements: hard feats in the campaign, against the computer, in the world war and online, with your progress.",
 }
 
 
@@ -601,6 +603,8 @@ func _menu_button(id: String, save: Dictionary, pc: bool) -> Button:
 			b.set_meta("fs", 15 if pc else 17)
 		"settings":
 			b = _button("SETTINGS", func() -> void: show_settings())
+		"achievements":
+			b = _button("ACHIEVEMENTS", func() -> void: show_achievements())
 		"worldwar":
 			b = _button("WORLD WAR", func() -> void: WWPage.show_setup(self))      # (the world war mode: scripts/worldwar/)
 		"tournament":
@@ -652,7 +656,7 @@ func menu_open(id: String) -> Button:
 ## menu is up and `what` names a button of another group, that group is opened (true). Labels in English or shown.
 const MENU_LABELS := {"tutorial": "TUTORIAL", "campaign": "CAMPAIGN", "skirmish": "SKIRMISH", "worldwar": "WORLD WAR",
 	"online": "PLAY ONLINE", "tournament": "TOURNAMENTS", "replays": "REPLAYS", "editor": "EDITOR", "settings": "SETTINGS",
-	"exit": "EXIT", "continue": "CONTINUE"}
+	"exit": "EXIT", "continue": "CONTINUE", "achievements": "ACHIEVEMENTS"}
 
 func menu_reveal(what: String) -> bool:
 	if not on_menu():
@@ -1560,6 +1564,7 @@ func settings_rows(tab: String) -> Array:
 				rows.append(_hint(Loc.t("Version %s") % version))
 				return rows
 			rows.append(_tag(_choice_row("PATCH NOTES", "OPEN", func() -> void: show_patch_notes()), "patch_notes"))
+			rows.append(_tag(_choice_row("ACHIEVEMENTS", Loc.t("%d OF %d") % [Achievements.earned_count(), Achievements.LIST.size()], func() -> void: show_achievements(true)), "achievements"))
 			rows.append(_tag(_choice_row("ANIMATION VIEWER", "OPEN", func() -> void: show_anim_viewer()), "anim_viewer"))
 			rows.append(_tag(_choice_row("RESET SETTINGS", "PRESS AGAIN TO RESET" if _reset_armed else "RESET", func() -> void:
 				if _reset_armed:
@@ -1779,6 +1784,104 @@ func show_patch_notes(from_menu := false) -> void:
 			show_settings())
 	_set_back(back)
 	v.add_child(back)
+
+
+## ACHIEVEMENTS (owner 2026-11-29; scripts/achievements.gd, docs/achievements.md): every one with its badge, name, rule,
+## progress and the date earned; a hidden one not earned yet shows "???". from_settings: BACK goes to Settings > OTHER.
+func show_achievements(from_settings := false) -> void:
+	var root := _page()
+	var pc := Settings.pc()
+	var m := MarginContainer.new()
+	m.name = "AchievementsPage"
+	m.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	for side in ["left", "right"]:
+		m.add_theme_constant_override("margin_" + side, 40 if pc else 16)
+	for side in ["top", "bottom"]:
+		m.add_theme_constant_override("margin_" + side, 18 if pc else 8)
+	root.add_child(m)
+	var p := PanelContainer.new()
+	m.add_child(p)
+	var v := VBoxContainer.new()
+	v.add_theme_constant_override("separation", 10)
+	p.add_child(v)
+	var top := HBoxContainer.new()
+	top.add_theme_constant_override("separation", 12)
+	v.add_child(top)
+	var t := UiStyle.heading("ACHIEVEMENTS", 32, UiStyle.TRIM)
+	t.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
+	t.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	top.add_child(t)
+	var cnt := UiStyle.text(Loc.t("%d of %d earned") % [Achievements.earned_count(), Achievements.LIST.size()], 16, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_RIGHT, true)
+	cnt.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+	cnt.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	top.add_child(cnt)
+	var back := _button("BACK", func() -> void:
+		if from_settings:
+			show_settings("OTHER")
+		else:
+			show_menu())
+	back.custom_minimum_size = Vector2(150, 46 if pc else 56)
+	_set_back(back)
+	top.add_child(back)
+	var scroll := ScrollContainer.new()
+	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	v.add_child(scroll)
+	var list := VBoxContainer.new()
+	list.name = "AchievementList"
+	list.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	list.add_theme_constant_override("separation", 6)
+	scroll.add_child(list)
+	var badge_px := 64.0 if pc else 72.0
+	for e in Achievements.LIST:
+		var id: String = e["id"]
+		var got := Achievements.unlocked(id)
+		var secret := bool(e.get("hidden", false)) and not got
+		var row := PanelContainer.new()
+		row.name = "Ach_" + id
+		var sb := StyleBoxFlat.new()
+		sb.bg_color = Color(0.16, 0.12, 0.07, 0.85) if got else Color(0.08, 0.07, 0.06, 0.75)
+		sb.border_color = UiStyle.TRIM if got else Color(0.35, 0.3, 0.22, 0.6)
+		sb.set_border_width_all(1)
+		sb.set_corner_radius_all(6)
+		sb.set_content_margin_all(6)
+		row.add_theme_stylebox_override("panel", sb)
+		list.add_child(row)
+		var h := HBoxContainer.new()
+		h.add_theme_constant_override("separation", 12)
+		row.add_child(h)
+		var badge := AchBadge.new()
+		badge.id = id
+		badge.secret = secret
+		badge.custom_minimum_size = Vector2(badge_px, badge_px)
+		badge.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+		h.add_child(badge)
+		var tv := VBoxContainer.new()
+		tv.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		tv.add_theme_constant_override("separation", 2)
+		h.add_child(tv)
+		var nm := UiStyle.text("???" if secret else Loc.t(String(e["name"])), 20 if pc else 22, UiStyle.TRIM if got else UiStyle.TEXT, HORIZONTAL_ALIGNMENT_LEFT, true)
+		nm.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+		tv.add_child(nm)
+		var tx := UiStyle.text(Loc.t("A hidden achievement: it shows itself when you earn it.") if secret else Loc.t(String(e["text"])), 15 if pc else 17, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT)
+		tx.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+		tx.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		tx.custom_minimum_size.x = 200
+		tv.add_child(tx)
+		var side_t := ""
+		if got:
+			var dt := Time.get_datetime_dict_from_unix_time(Achievements.earned_at(id))
+			side_t = Loc.t("EARNED %04d-%02d-%02d") % [int(dt["year"]), int(dt["month"]), int(dt["day"])]
+		elif not secret:
+			var pr: Array = Achievements.progress(id)
+			if not pr.is_empty():
+				side_t = Loc.t("%d of %d") % [int(pr[0]), int(pr[1])]
+		if side_t != "":
+			var st := UiStyle.text(side_t, 15 if pc else 17, UiStyle.TRIM if got else UiStyle.TEXT, HORIZONTAL_ALIGNMENT_RIGHT, true)
+			st.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+			st.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+			st.custom_minimum_size.x = 110 if pc else 120
+			h.add_child(st)
 
 
 ## MAIN MENU PICTURE (owner 2026-11-29; StillGallery): DEFAULT (the battle painting), RANDOM (the default or any
@@ -3518,6 +3621,10 @@ func start(cfg: Dictionary = {}) -> void:
 			ReplayRecorder.start(game, last_cfg, human, game.puppet, ReplayRecorder.rate_for(Settings.replay_mode(), online_host), game.net_watch)
 	if not tour_game.is_empty() and not watching:
 		TournamentPage.watch_game(self)       # (a tournament's game: its time limit, the quick mode: docs/tournament.md)
+	if not watching:
+		# ACHIEVEMENTS (scripts/achievements.gd): who plays, and the match's counts (none in a demo, replay, sandbox...)
+		var akind := "mission" if game.mission else ("ww" if ww_battle != null else ("online" if cfg.has("net") else "skirmish"))
+		Achievements.match_started(game, cfg, slots, akind)
 
 
 ## QUIT from the match menu: a campaign mission goes back to its storyline's hub (where its card offers CONTINUE), any
@@ -3616,6 +3723,7 @@ func _to_menu() -> void:
 func _on_end(winner: int) -> void:
 	if game == null:
 		return  # (the match already let go, e.g. a test that ends a mission after tearing its game down)
+	Achievements.match_end(game, winner)      # (a campaign mission's are judged at its end: CampaignMenu.mission_end)
 	var won := game.demo or (winner >= 0 and game.allied(winner, game.human))
 	Music.me.match_ended(won, game.faction_of(maxi(winner, 0) if game.demo else game.human))
 	if not game.demo:

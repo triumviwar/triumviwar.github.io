@@ -1,0 +1,265 @@
+# ACHIEVEMENTS (scripts/achievements.gd, the page Main.show_achievements, docs/achievements.md)
+
+> ACHIEVEMENTS
+pt CONQUISTAS
+es LOGROS
+
+> ACHIEVEMENT EARNED
+pt CONQUISTA OBTIDA
+es LOGRO CONSEGUIDO
+
+> %d of %d earned
+pt %d de %d obtidas
+es %d de %d conseguidos
+
+> %d of %d
+pt %d de %d
+es %d de %d
+
+> %d OF %d
+pt %d DE %d
+es %d DE %d
+
+> EARNED %04d-%02d-%02d
+pt OBTIDA %04d-%02d-%02d
+es CONSEGUIDO %04d-%02d-%02d
+
+> A hidden achievement: it shows itself when you earn it.
+pt Uma conquista secreta: ela se mostra quando você a obtém.
+es Un logro secreto: se muestra cuando lo consigues.
+
+> The 29 achievements: hard feats in the campaign, against the computer, in the world war and online, with your progress.
+pt As 29 conquistas: feitos difíceis na campanha, contra o computador, na guerra mundial e online, com o seu progresso.
+es Los 29 logros: hazañas difíciles en la campaña, contra el ordenador, en la guerra mundial y en línea, con tu progreso.
+
+> The Iron Crown
+pt A Coroa de Ferro
+es La Corona de Hierro
+
+> Finish every mission of the campaign on HARD in IRONMAN.
+pt Termine todas as missões da campanha no DIFÍCIL em IRONMAN.
+es Termina todas las misiones de la campaña en DIFÍCIL en IRONMAN.
+
+> Every Road Taken
+pt Todos os Caminhos Percorridos
+es Todos los Caminos Recorridos
+
+> See all the campaign's pictures. They hang on different choices, versions and sides.
+pt Veja todas as imagens da campanha. Elas dependem de escolhas, versões e lados diferentes.
+es Mira todas las imágenes de la campaña. Dependen de distintas elecciones, versiones y bandos.
+
+> Between Two Fires, Twice
+pt Entre Dois Fogos, Duas Vezes
+es Entre Dos Fuegos, Dos Veces
+
+> Win the Siege of Concórdia and the Jungle Front in both their FRESH and GROWN versions.
+pt Vença o Cerco de Concórdia e a Frente da Selva nas duas versões, NOVA e CRESCIDA.
+es Gana el Asedio de Concórdia y el Frente de la Selva en sus dos versiones, NUEVA y CRECIDA.
+
+> That Is Not How It Went
+pt Não Foi Assim Que Aconteceu
+es No Fue Así Como Pasó
+
+> Win a mirror mission the King says never happened (the Fürth Line as the Machine, the Specimens as the creatures), on HARD.
+pt Vença no DIFÍCIL uma missão espelho que o Rei diz que nunca aconteceu (a Linha de Fürth como a Máquina, os Espécimes como as criaturas).
+es Gana en DIFÍCIL una misión espejo que el Rey dice que nunca ocurrió (la Línea de Fürth como la Máquina, los Especímenes como las criaturas).
+
+> Not One Left Behind
+pt Nenhum Deixado Para Trás
+es Ni Uno Atrás
+
+> In the Thirteenth Hour, bring every townsman out of Nuremberg and Jakob's drawings with them, on HARD.
+pt Na Décima Terceira Hora, tire de Nuremberg todos os habitantes e os desenhos de Jakob com eles, no DIFÍCIL.
+es En la Decimotercera Hora, saca de Núremberg a todos los vecinos y los dibujos de Jakob con ellos, en DIFÍCIL.
+
+> Thirty Seconds at the Quay
+pt Trinta Segundos no Cais
+es Treinta Segundos en el Muelle
+
+> In Paris, take Varenne before he reaches the boat, without burning Notre-Dame, on HARD.
+pt Em Paris, prenda Varenne antes que ele chegue ao barco, sem queimar Notre-Dame, no DIFÍCIL.
+es En París, captura a Varenne antes de que llegue al barco, sin quemar Notre-Dame, en DIFÍCIL.
+
+> No Stone Thrown
+pt Nenhuma Pedra Atirada
+es Ni Una Piedra Lanzada
+
+> In the City of Gears, hold the night without striking a single townsman and with the valley's temper never past half.
+pt Na Cidade das Engrenagens, aguente a noite sem ferir um só habitante e com a ira do vale nunca além da metade.
+es En la Ciudad de los Engranajes, aguanta la noche sin golpear a un solo vecino y con la ira del valle nunca por encima de la mitad.
+
+> Walk Softly
+pt Pisar de Mansinho
+es Pisar con Cuidado
+
+> In the Specimens, cage every young creature and take the eggs without waking the nest once.
+pt Nos Espécimes, enjaule todas as criaturas jovens e leve os ovos sem acordar o ninho nenhuma vez.
+es En los Especímenes, enjaula a todas las criaturas jóvenes y llévate los huevos sin despertar el nido ni una vez.
+
+> Rome Holds
+pt Roma Resiste
+es Roma Resiste
+
+> Win the last mission by HOLDING ROME on HARD.
+pt Vença a última missão MANTENDO ROMA, no DIFÍCIL.
+es Gana la última misión DEFENDIENDO ROMA, en DIFÍCIL.
+
+> Nine Thrones
+pt Nove Tronos
+es Nueve Tronos
+
+> Beat the HARD OPTIMAL computer with every faction against every faction: all nine matchups.
+pt Vença o computador DIFÍCIL ÓTIMO com cada facção contra cada facção: os nove confrontos.
+es Vence al ordenador DIFÍCIL ÓPTIMO con cada facción contra cada facción: los nueve enfrentamientos.
+
+> Two Against One
+pt Dois Contra Um
+es Dos Contra Uno
+
+> Win a 1 v 2 against two HARD computers.
+pt Vença um 1 contra 2 contra dois computadores DIFÍCEIS.
+es Gana un 1 contra 2 contra dos ordenadores DIFÍCILES.
+
+> Not a Stone Lost
+pt Nem Uma Pedra Perdida
+es Ni Una Piedra Perdida
+
+> Beat the HARD computer without losing a single building.
+pt Vença o computador DIFÍCIL sem perder um só edifício.
+es Vence al ordenador DIFÍCIL sin perder un solo edificio.
+
+> Kill the Queen
+pt Mate a Rainha
+es Mata a la Reina
+
+> Beat a HARD Brood computer by killing its Brood Mother before 9:00.
+pt Vença um computador DIFÍCIL da Ninhada matando a sua Mãe da Ninhada antes das 9:00.
+es Vence a un ordenador DIFÍCIL de la Camada matando a su Madre de la Camada antes de las 9:00.
+
+> Surrender Accepted
+pt Rendição Aceita
+es Rendición Aceptada
+
+> Make a HARD computer say gg and leave before 10:00.
+pt Faça um computador DIFÍCIL dizer gg e sair antes das 10:00.
+es Haz que un ordenador DIFÍCIL diga gg y se vaya antes de las 10:00.
+
+> Greed Is Good
+pt A Ganância É Boa
+es La Codicia Es Buena
+
+> Beat the HARD computer with four halls up before your first army unit is trained.
+pt Vença o computador DIFÍCIL com quatro prefeituras de pé antes de treinar a sua primeira unidade do exército.
+es Vence al ordenador DIFÍCIL con cuatro ayuntamientos en pie antes de entrenar tu primera unidad del ejército.
+
+> Canister!
+pt Metralha!
+es ¡Metralla!
+
+> Kill 40 enemies with canister shot in one match.
+pt Mate 40 inimigos com metralha numa só partida.
+es Mata a 40 enemigos con metralla en una sola partida.
+
+> The Gun Line
+pt A Linha de Canhões
+es La Línea de Cañones
+
+> Set your guns before contact in ten separate fights in one match.
+pt Assente os seus canhões antes do contato em dez combates diferentes numa só partida.
+es Emplaza tus cañones antes del contacto en diez combates distintos en una sola partida.
+
+> Play Them Home
+pt Toquem Até Em Casa
+es Tocad Hasta Casa
+
+> Win with a full band (Drummer, Fifer, Piper) that never lost a man, playing a solo in the last fight.
+pt Vença com uma banda completa (Tambor, Pifeiro, Gaiteiro) que nunca perdeu um homem, tocando um solo no último combate.
+es Gana con una banda completa (Tambor, Pifanero, Gaitero) que nunca perdió a un hombre, tocando un solo en el último combate.
+
+> The Hydra
+pt A Hidra
+es La Hidra
+
+> Link a three-headed Brass Serpent and kill 30 enemies with it in one match.
+pt Una uma Serpente de Latão de três cabeças e mate 30 inimigos com ela numa só partida.
+es Une una Serpiente de Latón de tres cabezas y mata a 30 enemigos con ella en una sola partida.
+
+> Never Run Down
+pt Nunca Sem Corda
+es Nunca Sin Cuerda
+
+> Win as the Clockwork without a single unit running out of wind.
+pt Vença como o Mecanismo sem que uma só unidade fique sem corda.
+es Gana como el Mecanismo sin que una sola unidad se quede sin cuerda.
+
+> The Old Man of the Forest
+pt O Velho da Floresta
+es El Viejo del Bosque
+
+> As the Brood, have your Tyrant Sire kill 50 enemies in one match and live.
+pt Como a Ninhada, faça o seu Sire Tirano matar 50 inimigos numa só partida e sobreviver.
+es Como la Camada, haz que tu Señor Tirano mate a 50 enemigos en una sola partida y sobreviva.
+
+> Nothing Wasted
+pt Nada Desperdiçado
+es Nada Desperdiciado
+
+> As the Clockwork, sweep 3,000 cogs of wrecks with Great Winders in one match.
+pt Como o Mecanismo, recolha 3.000 engrenagens de destroços com Grandes Enroladores numa só partida.
+es Como el Mecanismo, recoge 3.000 engranajes de restos con Grandes Dadores de Cuerda en una sola partida.
+
+> Dry Powder
+pt Pólvora Seca
+es Pólvora Seca
+
+> As the Crown, win without a single musket man ever standing empty of powder.
+pt Como a Coroa, vença sem que um só homem de mosquete fique alguma vez sem pólvora.
+es Como la Corona, gana sin que un solo hombre de mosquete se quede nunca sin pólvora.
+
+> The World Is Ours
+pt O Mundo É Nosso
+es El Mundo Es Nuestro
+
+> Win a three-side World War on HARD by taking both enemy capitals, once with each faction.
+pt Vença uma Guerra Mundial de três lados no DIFÍCIL tomando as duas capitais inimigas, uma vez com cada facção.
+es Gana una Guerra Mundial de tres bandos en DIFÍCIL tomando las dos capitales enemigas, una vez con cada facción.
+
+> Not One Capital
+pt Nem Uma Capital
+es Ni Una Capital
+
+> Win a three-side World War on HARD without ever losing a region you started with.
+pt Vença uma Guerra Mundial de três lados no DIFÍCIL sem nunca perder uma região com que começou.
+es Gana una Guerra Mundial de tres bandos en DIFÍCIL sin perder nunca una región con la que empezaste.
+
+> From the Losers' Bracket
+pt Da Chave dos Perdedores
+es Desde el Cuadro de Perdedores
+
+> Win a double-elimination tournament of 8 or more human players after losing a match on the way.
+pt Vença um torneio de eliminação dupla com 8 ou mais jogadores humanos depois de perder uma partida pelo caminho.
+es Gana un torneo de eliminación doble de 8 o más jugadores humanos después de perder una partida por el camino.
+
+> Three Banners
+pt Três Estandartes
+es Tres Estandartes
+
+> Win online against human players with all three factions, five wins each.
+pt Vença online contra jogadores humanos com as três facções, cinco vitórias cada.
+es Gana en línea contra jugadores humanos con las tres facciones, cinco victorias cada una.
+
+> The Last Stroke
+pt A Última Badalada
+es La Última Campanada
+
+> In the Thirteenth Hour, still be holding the west gate with Hollweg alive when the countdown reaches its very last second.
+pt Na Décima Terceira Hora, ainda esteja segurando a porta oeste com Hollweg vivo quando a contagem chegar ao seu último segundo.
+es En la Decimotercera Hora, sigue defendiendo la puerta oeste con Hollweg vivo cuando la cuenta atrás llegue a su último segundo.
+
+> The King's Pipe
+pt O Cachimbo do Rei
+es La Pipa del Rey
+
+> Hear every one of the King's corrections: win every mission's mistaken version, the side the King says it did not go that way.
+pt Ouça todas as correções do Rei: vença a versão errada de cada missão, o lado de que o Rei diz que não foi assim.
+es Escucha todas las correcciones del Rey: gana la versión equivocada de cada misión, el bando del que el Rey dice que no fue así.

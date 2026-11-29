@@ -614,6 +614,7 @@ func _part_menus() -> void:
 	await crawl("device", func() -> void: main.show_device(), 1)
 	await crawl("patch_notes", func() -> void: main.show_patch_notes(true), 1)
 	await crawl("music", func() -> void: main.show_music(), 1)
+	await crawl("achievements", func() -> void: main.show_achievements(), 1)
 	await crawl("layout", func() -> void: main.show_layout(), 1)
 	await crawl("anim_viewer", func() -> void: main.show_anim_viewer(), 1)
 	await crawl("logs", func() -> void: main.show_logs(), 1)

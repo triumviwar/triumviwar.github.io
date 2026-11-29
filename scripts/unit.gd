@@ -3911,6 +3911,8 @@ func _tick_unit(delta: float) -> void:
 			if braced:
 				drain *= float(Defs.BRACE["drain"])
 			wind = maxf(0.0, wind - drain * delta)
+		if wind <= 0.0 and not _k_worker and team == game.human and game.has_meta("ach"):
+			Achievements.run_down(self)      # (NEVER RUN DOWN: one of the player's units ran out of wind)
 		if kind == "thresher":
 			# the saws spin up while it keeps cutting, and down a second after it stops
 			_spin_idle += delta

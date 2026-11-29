@@ -1036,6 +1036,7 @@ static func _hatch(g: Game, e: Unit) -> void:
 	for i in n:
 		var off := Vector2.from_angle(TAU * i / maxf(1.0, n) + float(e.serial)) * (6.0 if n > 1 else 0.0)
 		var u := g._add_unit(k, t, at + off)
+		Achievements.trained(g, u)
 		u.facing = Vector2.DOWN
 		young.append(u)
 		if e.net_id != 0:
