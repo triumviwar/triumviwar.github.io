@@ -410,6 +410,11 @@ const BASE_UNITS := {
 		"walk_se": 6,
 	}},
 	"brute": {"cell": Vector2i(120, 67), "anchor": Vector2(60, 65), "frames": {
+		"attack_s": 5,
+		"walk_ne": 5,
+		"walk_se": 5,
+		"walk_n": 5,
+		"walk_s": 5,
 		"attack_e": 5,
 		"charge_e": 5,
 		"death_e": 4,
