@@ -151,7 +151,7 @@ func _heavy(u: Unit) -> bool:
 func _home_army() -> Array:
 	var out: Array = []
 	for u in game.army(team):
-		if u.is_air() or u.powered_down() or units.has(u):
+		if u.is_air() or u.powered_down() or units.has(u) or ai.bench_raider(u):
 			continue
 		if not (_front_kind(u) or _heavy(u) or u.kind == Defs.GREAT_WINDER_KIND):
 			continue
