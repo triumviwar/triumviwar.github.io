@@ -415,7 +415,7 @@ func _save_load() -> void:
 	await wait(4.0)
 	# (a save keeps no attack order: he loads standing, idle; what carries over is his side, heading and charge clock)
 	var was := [c.rb_side, snappedf(c.rb_last, 0.01), snappedf(c.run_t, 0.01), c.rb_head.snapped(Vector2(0.001, 0.001))]
-	SaveGame.save(g, {"map": "random", "seed": 4242})
+	SaveGame.save(g, {"map": "random", "seed": 4242, "slots": []})
 	SaveGame.restore(g, SaveGame.peek())
 	await physics_frame
 	var cs: Array = g.units.filter(func(u: Unit) -> bool: return u.team == 0 and u.kind == "cuirassier" and not u.dead)

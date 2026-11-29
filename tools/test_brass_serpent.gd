@@ -433,7 +433,7 @@ func _save(g: Game) -> void:
 	if _works:
 		_works.serp_gears = [3, 2]
 	g.demo = false
-	SaveGame.save(g, {"map": "ashford_crossing", "seed": 4242})
+	SaveGame.save(g, {"map": "ashford_crossing", "seed": 4242, "slots": []})
 	g.demo = true
 	var sd := SaveGame.peek()
 	var g3 := U.make(root, ["clockwork", "crown"], "", false)
@@ -509,7 +509,8 @@ func _computer() -> void:
 	seed(91)
 	_main.start({"map": "greenhold", "seed": 91, "slots": [
 		{"who": "hard", "faction": "clockwork", "colour": 0, "side": 0, "strategy": "optimal"},
-		{"who": "hard", "faction": "crown", "colour": 1, "side": 1, "strategy": "balanced"}]})
+		{"who": "hard", "faction": "brood", "colour": 1, "side": 1, "strategy": "balanced"}]})
+	# (against the Brood: since ai-lessons' kccomp, 0.38.222-ish, the Clockwork builds no Serpent against the Crown)
 	while _main.game == null:
 		await process_frame
 	var g: Game = _main.game
@@ -557,7 +558,7 @@ func _computer() -> void:
 		g.players[0]["gold"] = maxi(int(g.players[0]["gold"]), 3000)
 		g.players[0]["tension"] = maxf(float(g.players[0]["tension"]), 600.0)
 		return _umine(g, K).size() >= 2, 300.0)
-	check("OPTIMAL makes two Brass Serpents against the Crown", _umine(g, K).size() >= 2, "%d after %.0f s" % [_umine(g, K).size(), waited])
+	check("OPTIMAL makes two Brass Serpents against the Brood", _umine(g, K).size() >= 2, "%d after %.0f s" % [_umine(g, K).size(), waited])
 	var grew := await _await(g, func() -> bool:
 		g.players[0]["gold"] = maxi(int(g.players[0]["gold"]), 3000)
 		g.players[0]["tension"] = maxf(float(g.players[0]["tension"]), 600.0)

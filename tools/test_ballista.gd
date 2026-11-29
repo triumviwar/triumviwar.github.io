@@ -197,7 +197,7 @@ func _run() -> void:
 	b.cooldown = 3.3
 	b.loaded = false
 	g.demo = false
-	SaveGame.save(g, {"map": "ashford_crossing", "seed": 4242})
+	SaveGame.save(g, {"map": "ashford_crossing", "seed": 4242, "slots": []})
 	g.demo = true
 	var sd := SaveGame.peek()
 	var g3 := U.make(root, ["clockwork", "crown"], "", false)

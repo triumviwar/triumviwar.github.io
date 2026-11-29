@@ -269,7 +269,7 @@ func _save_load() -> void:
 	b.cmd_hold()
 	var c := unit("dismounted", at(320, 300))
 	c.pistol = true
-	SaveGame.save(g, {"map": "random", "seed": 4242})
+	SaveGame.save(g, {"map": "random", "seed": 4242, "slots": []})
 	var d := SaveGame.peek()
 	SaveGame.restore(g, d)
 	await physics_frame

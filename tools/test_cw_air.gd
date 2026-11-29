@@ -159,7 +159,7 @@ func _run() -> void:
 	check("halfway it is still a Swift", sw.kind == Defs.CUCKOO and sw.owl_t > 0.0)
 	# (a save keeps the morph under way; a demo game is never saved, so not one for the moment)
 	g.demo = false
-	SaveGame.save(g, {"map": "ashford_crossing", "seed": 4242})
+	SaveGame.save(g, {"map": "ashford_crossing", "seed": 4242, "slots": []})
 	g.demo = true
 	var sd := SaveGame.peek()
 	var g3 := U.make(root, ["clockwork", "crown"], "", false)

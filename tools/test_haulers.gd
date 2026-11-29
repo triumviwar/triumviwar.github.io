@@ -438,7 +438,7 @@ func _gun() -> void:
 func _save_load() -> void:
 	await _clear_horses()
 	var n: int = haulers().size()
-	SaveGame.save(g, {"map": "random", "seed": 4242})
+	SaveGame.save(g, {"map": "random", "seed": 4242, "slots": []})
 	var d := SaveGame.peek()
 	SaveGame.restore(g, d)
 	await physics_frame

@@ -338,7 +338,7 @@ func _save(g: Game) -> void:
 	gw.auto_sweep = false
 	gw.auto_repair = true
 	g.demo = false
-	SaveGame.save(g, {"map": "ashford_crossing", "seed": 4242})
+	SaveGame.save(g, {"map": "ashford_crossing", "seed": 4242, "slots": []})
 	g.demo = true
 	var sd := SaveGame.peek()
 	var g3 := U.make(root, ["clockwork", "crown"], "", false)

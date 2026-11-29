@@ -304,7 +304,7 @@ func _run() -> void:
 		hs.horse_miles = 210.0
 		hs.apply_horse_vet()
 	var nl := n_loose()
-	SaveGame.save(g, {"map": "random", "seed": 4242})
+	SaveGame.save(g, {"map": "random", "seed": 4242, "slots": []})
 	var sd := SaveGame.peek()
 	SaveGame.restore(g, sd)
 	await wait(0.5)

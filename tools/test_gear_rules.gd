@@ -223,7 +223,7 @@ func _run() -> void:
 	var q0 := hw.queue.duplicate()
 	g.set_gear_pick(0, Defs.GEAR_PRESS, true)          # (GEAR PICK: the last pick is kept in the save)
 	g.demo = false          # (a demo game is never saved)
-	SaveGame.save(g, {"map": "ashford_crossing", "seed": 4242})
+	SaveGame.save(g, {"map": "ashford_crossing", "seed": 4242, "slots": []})
 	var d := SaveGame.peek()
 	var g2 := U.make(root, ["clockwork", "crown"], "", false)
 	await process_frame

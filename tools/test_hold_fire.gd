@@ -318,7 +318,7 @@ func _save_load() -> void:
 	var b := unit("mortar", at(260, 300))
 	b.set_hold_fire(true)
 	var c := unit("cannon", at(320, 300))
-	SaveGame.save(g, {"map": "random", "seed": 4242})
+	SaveGame.save(g, {"map": "random", "seed": 4242, "slots": []})
 	var d := SaveGame.peek()
 	SaveGame.restore(g, d)
 	await physics_frame

@@ -176,7 +176,7 @@ func _run() -> void:
 	var k3: PowderKeg = g.drop_keg(me, spot + Vector2(0, 120), 17.0)
 	k3.hp = 21.0
 	var want: int = g.kegs.filter(func(k: PowderKeg) -> bool: return not k.dead).size()
-	SaveGame.save(g, {"map": "greenhold", "seed": 5})
+	SaveGame.save(g, {"map": "greenhold", "seed": 5, "slots": []})
 	var sd: Dictionary = SaveGame.peek()
 	SaveGame.restore(g, sd)
 	await wait(0.3)

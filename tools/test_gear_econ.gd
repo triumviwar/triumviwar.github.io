@@ -241,7 +241,7 @@ func _run() -> void:
 		g.players[0]["tension"] = 321.0
 		var drv := int(net.drive_of.get(works, -1))
 		g.demo = false              # (a demo match is never saved)
-		SaveGame.save(g, {"map": g.map_id, "seed": 4242})
+		SaveGame.save(g, {"map": g.map_id, "seed": 4242, "slots": []})
 		g.demo = true
 		var d := SaveGame.peek()
 		var g2 := U.make(root, ["clockwork", "crown"], g.map_id, false)

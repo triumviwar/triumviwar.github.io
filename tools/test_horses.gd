@@ -700,7 +700,7 @@ func _save_load() -> void:
 	nr.cmd_hold()
 	await wait(0.5)
 	check(m.order == "mount", "a Musketeer on his way to mount")
-	SaveGame.save(g, {"map": "random", "seed": 4242})
+	SaveGame.save(g, {"map": "random", "seed": 4242, "slots": []})
 	var d := SaveGame.peek()
 	check(not d.is_empty(), "saved")
 	SaveGame.restore(g, d)

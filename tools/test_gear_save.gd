@@ -38,7 +38,7 @@ func _run() -> void:
 	var works := U.put(g, 0, "assembly_works", tower.cell, false)
 	U.step(g, 1.0)
 	# ---- the save
-	SaveGame.save(g, {"map": "ashford_crossing", "seed": 4242})
+	SaveGame.save(g, {"map": "ashford_crossing", "seed": 4242, "slots": []})
 	var d := SaveGame.peek()
 	var g2 := U.make(root, ["clockwork", "crown"], "", false)
 	await process_frame

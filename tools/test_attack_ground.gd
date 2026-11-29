@@ -324,7 +324,7 @@ func _run() -> void:
 	var s_spot := ms.position + Vector2(0, -250)
 	g.bombard_order([ms], s_spot)
 	await wait(4.0)
-	SaveGame.save(g, {"map": "hollowfen", "seed": 4242})
+	SaveGame.save(g, {"map": "hollowfen", "seed": 4242, "slots": []})
 	var d := SaveGame.peek()
 	var rows: Array = Array(d.get("units", [])).filter(func(ud) -> bool: return ud is Dictionary and ud.has("bomb"))
 	check(rows.size() == 1 and Vector2(float(rows[0]["bomb"][0]), float(rows[0]["bomb"][1])).distance_to(s_spot) < 1.0, "the save keeps the spot (%d units with one)" % rows.size())

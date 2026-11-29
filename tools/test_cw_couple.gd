@@ -241,7 +241,7 @@ func _run() -> void:
 	# ---- 10. saved and loaded
 	g.set_selection([])
 	g.demo = false
-	SaveGame.save(g, {"map": "ashford_crossing", "seed": 1})
+	SaveGame.save(g, {"map": "ashford_crossing", "seed": 1, "slots": []})
 	g.demo = true
 	var rows_ok := false
 	for u in g.units:

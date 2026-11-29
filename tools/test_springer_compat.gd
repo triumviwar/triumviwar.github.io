@@ -76,7 +76,7 @@ func _run() -> void:
 	g._first_of["0:" + Defs.SPRINGER] = true
 	U.step(g, 0.5)
 	# ---- an old save
-	SaveGame.save(g, {"map": "ashford_crossing", "seed": 4242})
+	SaveGame.save(g, {"map": "ashford_crossing", "seed": 4242, "slots": []})
 	var d: Dictionary = _old(SaveGame.peek())
 	var saved_old := (d["units"] as Array).any(func(ud) -> bool: return String(ud["k"]) == OLD)
 	check("the old save carries \"jack\"", saved_old)
