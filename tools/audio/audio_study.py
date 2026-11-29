@@ -41,11 +41,20 @@ def load(p):
     return x[:, :2]
 
 
-def gains(path=None):
+def gains(path=None, trim=False):
+    """Each file's level in the game: scripts/sound_mix.gd (GAIN, then ADDED), and with trim the study's mix's group trims
+    (Sfx.TRIM in scripts/sfx.gd)."""
     g = {}
     txt = open(path or os.path.join(ROOT, "scripts/sound_mix.gd")).read()
     for m in re.finditer(r'"(res://[^"]+)":\s*(-?[\d.]+)', txt):
-        g[m.group(1)] = float(m.group(2))
+        g.setdefault(m.group(1), float(m.group(2)))
+    if trim:
+        sfx = open(os.path.join(ROOT, "scripts/sfx.gd")).read()
+        t = re.search(r"const TRIM := \{(.*?)\}", sfx, re.S).group(1)
+        for k, v in re.findall(r'"(res://[^"]+)":\s*(-?[\d.]+)', t):
+            for f in list(g):
+                if f.startswith(k):
+                    g[f] += float(v)
     return g
 
 
@@ -241,10 +250,11 @@ def main():
     ap.add_argument("--only", default="")
     ap.add_argument("--tag", default="")
     ap.add_argument("--no-charts", action="store_true")
+    ap.add_argument("--trim", action="store_true", help="the study's mix: Sfx.TRIM on top of the table")
     a = ap.parse_args()
     global FAC
     FAC = factions()
-    G = gains()
+    G = gains(trim=a.trim)
     files = []
     for pat in ["assets/audio/**/*", "assets/voice/**/*", "campaign/voice/**/*", "campaign/sounds/**/*"]:
         files += [f for f in glob.glob(os.path.join(ROOT, pat), recursive=True) if f.endswith((".wav", ".ogg", ".mp3"))]

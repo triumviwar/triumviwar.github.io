@@ -530,6 +530,11 @@ func _process(delta: float) -> void:
 		any = true
 		var env := env_db(pl)
 		p.volume_db = nv + env
+		# (the study's mix, docs/audio_study.md: the band plays on the Fight bus, so it steps back under a unit's voice,
+		# the announcer and a campaign line like the fighting does; a band near the camera drowned the voices)
+		var want_bus: StringName = Sfx.FIGHT_BUS if Sfx.new_mix() and AudioServer.get_bus_index(Sfx.FIGHT_BUS) >= 0 else &"SFX"
+		if p.bus != want_bus and AudioServer.get_bus_index(want_bus) >= 0:
+			p.bus = want_bus
 		if ph >= end_of(pl) - 0.02:
 			if p.playing:
 				p.stop()             # (the pause between two tunes: the next starts when the playlist moves on)

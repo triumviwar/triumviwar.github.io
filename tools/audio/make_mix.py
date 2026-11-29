@@ -34,7 +34,7 @@ files = [f for f in glob.glob(os.path.join(ROOT, "assets/audio/**/*.*"), recursi
          + glob.glob(os.path.join(ROOT, "assets/voice/**/*.*"), recursive=True)
          if f.endswith((".wav", ".ogg")) and "/ambience/" not in f]
 MISSING = "--missing" in sys.argv
-SKIP = ("/ui/chat", "/campaign/", "/band/", "/work/winder_")   # (the chat tick, the story sounds, the band (BandSound
+SKIP = ("/ui/chat", "/campaign/", "/audio/band/", "/work/winder_")   # (the chat tick, the story sounds, the band (BandSound
 # levels its own) and the Winder's work loops, quiet on purpose under the fight, keep the level they have)
 out = os.path.join(ROOT, "scripts/sound_mix.gd")
 have = set()

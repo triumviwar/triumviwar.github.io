@@ -798,4 +798,12 @@ const ADDED := {
 	"res://assets/voice/powder_wagon/select_1.ogg": -3.7,
 	"res://assets/voice/powder_wagon/select_2.ogg": -4.7,
 	"res://assets/voice/powder_wagon/select_3.ogg": -4.3,
+	"res://assets/voice/band/attack_1.ogg": -1.1,
+	"res://assets/voice/band/attack_2.ogg": -4.0,
+	"res://assets/voice/band/move_1.ogg": -6.3,
+	"res://assets/voice/band/move_2.ogg": -2.3,
+	"res://assets/voice/band/move_3.ogg": -0.0,
+	"res://assets/voice/band/select_1.ogg": -2.7,
+	"res://assets/voice/band/select_2.ogg": -2.1,
+	"res://assets/voice/band/select_3.ogg": -3.0,
 }

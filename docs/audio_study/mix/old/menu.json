@@ -1,0 +1,29 @@
+{
+ "name": "menu",
+ "secs": 61.0,
+ "rebuild_corr": 1.0,
+ "rebuild_level_db": 0.0,
+ "lufs": -30.3,
+ "short_term_max": -26.2,
+ "short_term_median": -31.0,
+ "lra": 8.4,
+ "true_peak_db": -15.699999809265137,
+ "full_scale_samples": 0,
+ "rebuild_over_0dB_samples": 0,
+ "stems": {
+  "music": -30.3
+ },
+ "at_once": {
+  "median": 0,
+  "p95": 0,
+  "most": 0
+ },
+ "top_sounds": [],
+ "masking": {},
+ "music_st_median": -31.0,
+ "effects_over_music_median_db": null,
+ "tries": {},
+ "lost_top": [],
+ "lost_by_tier": {},
+ "most_played": []
+}

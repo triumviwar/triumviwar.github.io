@@ -1,0 +1,264 @@
+{
+ "name": "big_battle",
+ "secs": 61.5,
+ "rebuild_corr": 0.97,
+ "rebuild_level_db": -0.3,
+ "lufs": -15.0,
+ "short_term_max": -10.5,
+ "short_term_median": -19.2,
+ "lra": 10.5,
+ "true_peak_db": 0.4000000059604645,
+ "full_scale_samples": 31,
+ "rebuild_over_0dB_samples": 17,
+ "stems": {
+  "ambience": -54.0,
+  "announcer and alerts": -17.2,
+  "fight effects": -14.4,
+  "interface": -17.5,
+  "music": -27.5,
+  "unit voices": -19.2
+ },
+ "at_once": {
+  "median": 1,
+  "p95": 15,
+  "most": 19
+ },
+ "top_sounds": [
+  [
+   "ui/alert_all",
+   "interface",
+   28.6
+  ],
+  [
+   "assets/voice/musketeer/attack",
+   "unit voices",
+   10.3
+  ],
+  [
+   "combat/musketeer_attack",
+   "fight effects",
+   7.6
+  ],
+  [
+   "assets/voice/musketeer/select",
+   "unit voices",
+   7.3
+  ],
+  [
+   "assets/voice/musketeer/move",
+   "unit voices",
+   6.1
+  ],
+  [
+   "combat/clock_soldier_death",
+   "fight effects",
+   6.1
+  ],
+  [
+   "combat/pikeman_attack",
+   "fight effects",
+   4.4
+  ],
+  [
+   "assets/voice/cannon/select",
+   "unit voices",
+   4.0
+  ],
+  [
+   "assets/voice/announcer/crown/under_attack",
+   "announcer and alerts",
+   3.6
+  ],
+  [
+   "assets/voice/announcer/crown/base_attack",
+   "announcer and alerts",
+   3.3
+  ],
+  [
+   "combat/crown_death",
+   "fight effects",
+   2.5
+  ],
+  [
+   "combat/clock_soldier_attack",
+   "fight effects",
+   2.4
+  ]
+ ],
+ "masking": {
+  "unit voices": {
+   "n": 24,
+   "snr_median": -1.5,
+   "hard_to_hear_share": 0.71,
+   "fight_snr_median": 2.1,
+   "fight_hard_share": 0.57,
+   "worst": [
+    {
+     "line": "assets/voice/cannon/select_3.wav",
+     "kind": "unit voices",
+     "t": 23.0,
+     "snr_median": -20.1,
+     "under3_share": 1.0,
+     "fight_snr_median": 3.0,
+     "fight_under3_share": 0.57
+    },
+    {
+     "line": "assets/voice/musketeer/attack_1.wav",
+     "kind": "unit voices",
+     "t": 13.0,
+     "snr_median": -19.8,
+     "under3_share": 1.0,
+     "fight_snr_median": -19.8,
+     "fight_under3_share": 1.0
+    },
+    {
+     "line": "assets/voice/musketeer/move_2.wav",
+     "kind": "unit voices",
+     "t": 18.0,
+     "snr_median": -19.8,
+     "under3_share": 1.0,
+     "fight_snr_median": -10.0,
+     "fight_under3_share": 1.0
+    }
+   ]
+  },
+  "announcer and alerts": {
+   "n": 6,
+   "snr_median": 8.1,
+   "hard_to_hear_share": 0.33,
+   "fight_snr_median": 11.3,
+   "fight_hard_share": 0.26,
+   "worst": [
+    {
+     "line": "assets/audio/ui/error.wav",
+     "kind": "announcer and alerts",
+     "t": 17.8,
+     "snr_median": -23.8,
+     "under3_share": 1.0,
+     "fight_snr_median": -20.4,
+     "fight_under3_share": 1.0
+    },
+    {
+     "line": "assets/voice/announcer/crown/base_attack.ogg",
+     "kind": "announcer and alerts",
+     "t": 8.0,
+     "snr_median": 2.7,
+     "under3_share": 0.5,
+     "fight_snr_median": 4.5,
+     "fight_under3_share": 0.42
+    },
+    {
+     "line": "assets/voice/announcer/crown/no_powder.ogg",
+     "kind": "announcer and alerts",
+     "t": 17.8,
+     "snr_median": 4.4,
+     "under3_share": 0.38,
+     "fight_snr_median": 6.6,
+     "fight_under3_share": 0.15
+    }
+   ]
+  }
+ },
+ "music_st_median": -27.1,
+ "effects_over_music_median_db": 13.5,
+ "tries": {
+  "played": 253,
+  "gap": 442,
+  "busy": 1,
+  "fog": 86,
+  "pool": 2,
+  "cap": 151,
+  "far": 2
+ },
+ "lost_top": [
+  [
+   "combat/springer_attack",
+   "cap",
+   35
+  ],
+  [
+   "combat/musketeer_attack",
+   "cap",
+   30
+  ],
+  [
+   "combat/clock_soldier_attack",
+   "cap",
+   27
+  ],
+  [
+   "combat/clock_soldier_death",
+   "cap",
+   21
+  ],
+  [
+   "combat/pikeman_attack",
+   "cap",
+   16
+  ],
+  [
+   "combat/crown_death",
+   "cap",
+   13
+  ],
+  [
+   "combat/cannon_hit",
+   "cap",
+   3
+  ],
+  [
+   "work/winder_repair",
+   "cap",
+   3
+  ],
+  [
+   "combat/musketeer_attack",
+   "pool",
+   2
+  ],
+  [
+   "combat/cannon_attack",
+   "cap",
+   2
+  ]
+ ],
+ "lost_by_tier": {
+  "2:busy": 1,
+  "1:pool": 2,
+  "1:cap": 151
+ },
+ "most_played": [
+  [
+   "combat/musketeer_attack",
+   57
+  ],
+  [
+   "combat/springer_attack",
+   33
+  ],
+  [
+   "combat/pikeman_attack",
+   29
+  ],
+  [
+   "combat/clock_soldier_death",
+   23
+  ],
+  [
+   "combat/clock_soldier_attack",
+   23
+  ],
+  [
+   "combat/crown_death",
+   17
+  ],
+  [
+   "combat/springer_death",
+   9
+  ],
+  [
+   "voice/musketeer/attack",
+   8
+  ]
+ ]
+}

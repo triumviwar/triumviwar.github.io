@@ -22,13 +22,13 @@ assets/audio/band/band_yankee.ogg,band,crown,False,137.085,-17.6,-11.2,-1.3,-1.6
 assets/audio/band/drums_calls.ogg,band,crown,False,35.875,-17.9,-13.1,-1.0,-1.0,0,13.2,46.5,262,0.33,0.579,0.069,0.014,0.006,0.001,0.017,0.101,0.0,-13.1,13.7,45.6
 assets/audio/band/drums_cornwallis.ogg,band,crown,False,115.656,-17.2,-10.7,-1.1,-1.2,0,10.8,37.2,216,0.302,0.628,0.057,0.008,0.003,0.001,0.009,0.111,0.0,-10.7,16.1,44.0
 assets/audio/band/drums_generations.ogg,band,crown,False,103.133,-17.2,-11.8,-1.3,-1.3,0,12.2,45.6,262,0.311,0.593,0.076,0.013,0.006,0.001,0.016,0.113,0.0,-11.8,15.0,46.0
-assets/audio/band/fife_hornpipe.ogg,band,clockwork,False,150.01,-17.0,-7.4,-2.0,-5.5,0,11.5,22.6,1791,0.0,0.0,0.661,0.332,0.006,0.001,0.335,0.05,0.0,-7.4,19.4,58.6
+assets/audio/band/fife_hornpipe.ogg,band,crown,False,150.01,-17.0,-7.4,-2.0,-5.5,0,11.5,22.6,1791,0.0,0.0,0.661,0.332,0.006,0.001,0.335,0.05,0.0,-7.4,19.4,58.6
 assets/audio/band/fife_lowlands.ogg,band,crown,False,32.192,-17.0,-9.9,-8.3,-8.3,0,6.4,15.9,1497,0.0,0.0,0.985,0.013,0.002,0.0,0.014,0.022,0.0,-9.9,16.9,29.9
 assets/audio/band/fife_trenton.ogg,band,crown,False,60.452,-17.0,-10.2,-4.1,-4.1,0,11.5,17.9,1953,0.0,0.0,0.544,0.45,0.005,0.001,0.453,0.05,0.0,-10.2,16.6,65.1
-assets/audio/band/pipes_garryowen.ogg,band,clockwork,False,34.173,-20.0,-17.5,-11.4,-11.2,0,12.1,10.6,2179,0.0,0.024,0.634,0.251,0.086,0.006,0.294,0.091,0.0,-17.5,9.3,47.0
-assets/audio/band/pipes_grenadiers.ogg,band,clockwork,False,39.6,-20.0,-16.8,-11.9,-11.8,0,10.2,9.8,2353,0.0,0.027,0.655,0.192,0.119,0.007,0.252,0.055,0.0,-16.8,10.0,43.1
-assets/audio/band/pipes_minstrel.ogg,band,clockwork,False,56.657,-20.0,-15.8,-10.7,-10.6,0,10.7,6.7,2221,0.0,0.036,0.536,0.344,0.079,0.005,0.384,0.071,0.0,-15.8,11.0,55.3
-assets/audio/band/pipes_scotland.ogg,band,clockwork,False,241.6,-19.7,-14.5,-9.1,-9.0,0,11.2,14.8,2232,0.0,0.027,0.447,0.474,0.05,0.002,0.5,0.103,0.0,-14.5,12.3,69.3
+assets/audio/band/pipes_garryowen.ogg,band,crown,False,34.173,-20.0,-17.5,-11.4,-11.2,0,12.1,10.6,2179,0.0,0.024,0.634,0.251,0.086,0.006,0.294,0.091,0.0,-17.5,9.3,47.0
+assets/audio/band/pipes_grenadiers.ogg,band,crown,False,39.6,-20.0,-16.8,-11.9,-11.8,0,10.2,9.8,2353,0.0,0.027,0.655,0.192,0.119,0.007,0.252,0.055,0.0,-16.8,10.0,43.1
+assets/audio/band/pipes_minstrel.ogg,band,crown,False,56.657,-20.0,-15.8,-10.7,-10.6,0,10.7,6.7,2221,0.0,0.036,0.536,0.344,0.079,0.005,0.384,0.071,0.0,-15.8,11.0,55.3
+assets/audio/band/pipes_scotland.ogg,band,crown,False,241.6,-19.7,-14.5,-9.1,-9.0,0,11.2,14.8,2232,0.0,0.027,0.447,0.474,0.05,0.002,0.5,0.103,0.0,-14.5,12.3,69.3
 assets/audio/bite.wav,fight: attacks and hits,brood,True,0.32,-19.6,-19.6,-1.8,-1.7,0,21.4,15.4,1701,0.002,0.375,0.338,0.179,0.097,0.01,0.227,0.013,4.9,-14.7,12.1,45.3
 assets/audio/bolt.wav,fight: attacks and hits,clockwork,True,0.47,-18.7,-18.7,-1.0,-1.0,0,22.6,11.5,1379,0.0,0.356,0.412,0.182,0.045,0.006,0.204,0.039,4.3,-14.4,12.4,42.7
 assets/audio/boom.wav,fight: attacks and hits,shared,True,1.0,-18.5,-13.8,-0.3,-0.3,0,16.0,12.1,858,0.123,0.255,0.5,0.067,0.032,0.003,0.083,0.09,-2.7,-16.5,10.3,33.5
@@ -63,7 +63,7 @@ assets/audio/brood/no_res.wav,alerts and refusals,brood,True,0.796,-11.5,-10.7,-
 assets/audio/brood/no_supply.wav,alerts and refusals,brood,True,0.6,-10.7,-9.4,-1.0,-0.8,0,14.4,19.8,4542,0.0,0.0,0.051,0.583,0.354,0.011,0.76,0.206,-2.9,-12.3,14.5,83.7
 assets/audio/brood/placed.wav,"buildings, production, Brood growth",brood,True,0.6,-17.5,-14.9,-1.0,-0.9,0,15.7,28.0,356,0.274,0.335,0.374,0.011,0.003,0.003,0.012,0.021,-2.1,-17.0,9.8,32.4
 assets/audio/brood/ready.wav,"buildings, production, Brood growth",brood,True,0.35,-9.5,-9.5,-1.0,-0.8,0,12.4,20.9,3535,0.004,0.002,0.569,0.059,0.334,0.032,0.226,0.126,-5.1,-14.6,12.2,52.8
-assets/audio/brood/research.wav,"buildings, production, Brood growth",brood,True,0.943,-17.2,-12.8,-1.0,0.7,0,17.9,56.9,5827,0.004,0.0,0.063,0.479,0.354,0.1,0.656,0.642,0.5,-12.3,14.5,100.0
+assets/audio/brood/research.wav,"buildings, production, Brood growth",brood,True,0.943,-18.4,-13.8,-2.4,-0.0,0,17.5,54.8,6568,0.014,0.001,0.094,0.315,0.436,0.139,0.533,0.64,0.5,-13.3,13.5,95.0
 assets/audio/brood/root_1.wav,"buildings, production, Brood growth",brood,True,0.718,-17.3,-15.3,-3.1,-3.0,0,15.5,25.3,1696,0.323,0.052,0.288,0.249,0.08,0.005,0.29,0.514,0.1,-15.2,11.6,68.8
 assets/audio/brood/root_2.wav,"buildings, production, Brood growth",brood,True,0.731,-15.4,-14.3,-3.1,-3.1,0,13.3,33.9,684,0.361,0.333,0.202,0.075,0.021,0.006,0.086,0.251,-2.1,-16.4,10.4,51.7
 assets/audio/brood/select_building.wav,building picks,brood,True,0.6,-10.9,-10.6,-1.0,-1.0,0,12.7,19.4,1114,0.025,0.292,0.584,0.065,0.019,0.015,0.075,0.105,-4.5,-15.1,11.7,39.4
@@ -96,7 +96,7 @@ assets/audio/clock/no_supply.wav,alerts and refusals,clockwork,True,0.7,-8.5,-7.
 assets/audio/clock/placed.wav,"buildings, production, Brood growth",clockwork,True,0.416,-13.7,-13.7,-1.0,-0.9,0,14.8,7.9,280,0.001,0.753,0.241,0.005,0.0,0.001,0.005,0.057,-3.4,-17.1,9.7,24.2
 assets/audio/clock/ready.wav,"buildings, production, Brood growth",clockwork,True,0.664,-17.3,-15.3,-3.1,-3.0,0,16.9,30.4,3145,0.03,0.053,0.463,0.301,0.053,0.1,0.327,0.196,1.3,-14.0,12.8,68.1
 assets/audio/clock/research.wav,"buildings, production, Brood growth",clockwork,True,2.1,-14.5,-10.8,-3.1,-3.1,0,10.5,33.5,782,0.012,0.027,0.948,0.009,0.0,0.0,0.009,0.039,-4.3,-15.1,11.7,38.6
-assets/audio/clock/select_building.wav,building picks,clockwork,True,0.534,-20.3,-20.1,-1.0,-1.0,0,24.7,33.2,4755,0.191,0.0,0.009,0.546,0.117,0.136,0.605,0.55,7.8,-12.3,14.5,96.6
+assets/audio/clock/select_building.wav,building picks,clockwork,True,0.534,-21.3,-21.1,-1.9,-1.8,0,23.4,27.4,3702,0.507,0.001,0.012,0.24,0.103,0.136,0.291,0.547,7.8,-13.3,13.5,70.5
 assets/audio/collapse.wav,deaths and collapses,shared,True,1.6,-20.1,-14.3,-1.9,-1.9,0,12.0,27.4,229,0.802,0.106,0.062,0.011,0.012,0.002,0.017,0.274,-4.9,-19.2,7.6,39.8
 assets/audio/combat/arrow_whoosh.wav,fight: attacks and hits,shared,True,0.272,-13.1,-13.1,-1.0,-1.0,0,16.4,8.9,3570,0.0,0.0,0.028,0.887,0.053,0.031,0.914,0.154,-0.4,-13.5,13.3,76.6
 assets/audio/combat/ballista_attack_1.wav,fight: attacks and hits,clockwork,True,0.868,-12.1,-10.8,-3.1,-3.1,0,10.9,39.9,1181,0.002,0.188,0.616,0.16,0.034,0.001,0.176,0.179,-4.3,-15.1,11.7,60.4
@@ -356,12 +356,12 @@ assets/audio/select/town_hall.wav,building picks,crown,True,2.8,-24.2,-20.2,-5.9
 assets/audio/select/town_hall_1.wav,building picks,crown,True,2.8,-18.9,-15.3,-6.1,-6.0,0,13.2,15.5,1370,0.001,0.038,0.833,0.104,0.022,0.002,0.115,0.129,-2.5,-17.8,9.0,37.2
 assets/audio/select/wall.wav,building picks,crown,True,0.174,-21.6,-21.6,-2.0,-2.0,0,19.8,56.9,1279,0.001,0.006,0.751,0.228,0.013,0.002,0.234,0.426,3.8,-17.8,9.0,67.9
 assets/audio/steam.wav,other effects,shared,True,0.9,-17.3,-13.0,-1.9,-1.9,0,15.9,27.1,3725,0.128,0.048,0.207,0.231,0.382,0.001,0.422,0.157,-1.0,-14.0,12.8,71.9
-assets/audio/ui/alert_all.wav,interface,shared,True,3.0,-12.3,-10.1,-1.4,-1.4,0,10.0,27.6,159,0.291,0.646,0.063,0.0,0.0,0.0,0.0,0.264,-3.0,-13.1,13.7,45.1
+assets/audio/ui/alert_all.wav,interface,shared,True,3.0,-12.3,-10.1,-1.4,-1.4,0,10.0,27.6,159,0.291,0.646,0.063,0.0,0.0,0.0,0.0,0.264,-6.0,-16.1,10.7,43.1
 assets/audio/ui/back.wav,interface,shared,True,0.141,-24.1,-24.1,-6.0,-6.0,0,16.2,27.0,581,0.002,0.004,0.968,0.026,0.0,0.0,0.026,0.252,4.3,-19.8,7.0,38.4
 assets/audio/ui/chat.wav,interface,shared,False,0.06,-24.5,-24.5,-6.7,-6.7,0,14.0,0.8,1603,0.0,0.0,0.862,0.138,0.0,0.0,0.138,0.0,0.0,-24.5,2.3,20.2
 assets/audio/ui/click.wav,interface,shared,True,0.06,-26.4,-26.4,-6.0,-5.9,0,15.6,3.4,947,0.0,0.0,0.931,0.068,0.0,0.0,0.068,0.0,3.6,-22.8,4.0,17.6
 assets/audio/ui/error.wav,alerts and refusals,shared,True,0.23,-21.1,-21.1,-6.0,-6.0,0,14.4,37.9,173,0.124,0.768,0.107,0.0,0.0,0.0,0.0,0.489,2.4,-18.7,8.1,47.9
-assets/audio/ui/group_set.wav,interface,shared,True,0.225,-21.2,-21.2,-6.0,-5.2,0,18.4,31.9,2968,0.0,0.0,0.054,0.852,0.065,0.029,0.885,0.243,6.5,-14.7,12.1,91.4
+assets/audio/ui/group_set.wav,interface,shared,True,0.225,-22.2,-22.2,-6.4,-5.6,0,18.9,30.7,3172,0.0,0.0,0.076,0.805,0.077,0.042,0.843,0.246,6.5,-15.7,11.1,89.5
 assets/audio/ui/hover.wav,interface,shared,True,0.07,-31.2,-31.2,-14.0,-14.0,0,15.9,17.8,6138,0.0,0.0,0.007,0.371,0.563,0.059,0.652,0.0,12.0,-19.2,7.6,67.0
 assets/audio/ui/minimap_ping.wav,interface,shared,True,0.45,-14.0,-14.0,-6.0,-5.8,0,13.5,8.3,2764,0.0,0.0,0.753,0.145,0.095,0.007,0.193,0.0,0.4,-13.6,13.2,39.5
 assets/audio/ui/open_panel.wav,interface,shared,True,0.3,-17.0,-17.0,-6.0,-5.8,0,15.7,14.3,4436,0.0,0.0,0.186,0.454,0.333,0.027,0.62,0.21,3.8,-13.2,13.6,81.2
@@ -401,27 +401,27 @@ assets/audio/work/winder_repair_2.wav,work,clockwork,False,0.695,-20.1,-19.5,-3.
 assets/audio/work/winder_wind_1.wav,work,clockwork,False,1.0,-20.2,-17.9,-3.1,-2.5,0,21.0,51.0,6662,0.0,0.0,0.019,0.154,0.663,0.164,0.485,0.475,0.0,-17.9,8.9,86.5
 assets/audio/work/winder_wind_2.wav,work,clockwork,False,0.77,-18.6,-17.9,-3.1,-2.9,0,21.1,35.7,6845,0.0,0.0,0.008,0.155,0.658,0.179,0.484,0.175,0.0,-17.9,8.9,76.8
 assets/audio/zap.wav,fight: attacks and hits,shared,True,0.45,-18.7,-18.7,-1.9,-1.9,0,21.6,15.2,3752,0.005,0.277,0.155,0.186,0.334,0.042,0.353,0.122,4.3,-14.4,12.4,59.3
-assets/voice/announcer/brood/ally_attack.ogg,announcer,brood,True,2.486,-13.0,-10.8,-0.9,-0.9,0,12.3,24.6,570,0.003,0.188,0.792,0.018,0.0,0.0,0.018,0.333,0.0,-10.8,16.0,47.9
-assets/voice/announcer/brood/bad_place.ogg,announcer,brood,True,1.898,-13.8,-10.4,-1.0,-1.0,0,11.8,28.4,481,0.004,0.168,0.807,0.021,0.0,0.0,0.021,0.335,-0.3,-10.7,16.1,50.1
-assets/voice/announcer/brood/base_attack.ogg,announcer,brood,True,2.442,-14.4,-11.3,-1.1,-1.1,0,12.6,30.1,506,0.005,0.303,0.66,0.031,0.0,0.0,0.031,0.235,-0.3,-11.6,15.2,47.4
-assets/voice/announcer/brood/building_done.ogg,announcer,brood,True,1.568,-17.1,-13.0,-1.3,-1.3,0,14.6,32.1,601,0.007,0.266,0.705,0.022,0.0,0.0,0.022,0.32,-0.3,-13.3,13.5,51.4
-assets/voice/announcer/brood/building_lost.ogg,announcer,brood,True,3.018,-14.4,-8.3,-0.9,-0.9,0,9.7,27.4,467,0.003,0.164,0.822,0.011,0.0,0.0,0.011,0.223,-0.3,-8.6,18.2,44.1
-assets/voice/announcer/brood/defeat.ogg,announcer,brood,True,3.178,-13.6,-10.5,-1.3,-1.3,0,11.9,25.0,492,0.002,0.215,0.751,0.031,0.001,0.0,0.031,0.189,-0.2,-10.7,16.1,42.9
-assets/voice/announcer/brood/depleted.ogg,announcer,brood,True,1.98,-17.0,-13.9,-1.1,-1.1,0,15.2,29.8,486,0.003,0.262,0.699,0.034,0.001,0.0,0.035,0.198,-0.2,-14.1,12.7,46.0
-assets/voice/announcer/brood/expansion.ogg,announcer,brood,True,3.868,-14.1,-10.4,-1.4,-1.4,0,11.1,31.8,469,0.007,0.304,0.664,0.025,0.0,0.0,0.025,0.266,-0.3,-10.7,16.1,49.2
-assets/voice/announcer/brood/mother_attack.ogg,announcer,brood,True,3.087,-15.9,-11.1,-0.9,-0.9,0,12.6,30.4,526,0.007,0.318,0.661,0.014,0.0,0.0,0.014,0.177,-0.3,-11.4,15.4,43.8
-assets/voice/announcer/brood/no_gold.ogg,announcer,brood,True,2.493,-12.9,-10.2,-1.2,-1.2,0,11.1,30.1,401,0.003,0.275,0.707,0.015,0.0,0.0,0.015,0.136,-0.3,-10.5,16.3,42.0
-assets/voice/announcer/brood/no_res2.ogg,announcer,brood,True,3.34,-14.3,-10.1,-1.2,-1.2,0,11.1,28.4,480,0.004,0.243,0.732,0.021,0.0,0.0,0.021,0.216,-0.3,-10.4,16.4,45.0
-assets/voice/announcer/brood/no_supply.ogg,announcer,brood,True,1.936,-11.7,-9.0,-1.1,-1.1,0,10.1,32.1,395,0.001,0.238,0.746,0.016,0.0,0.0,0.016,0.216,-0.2,-9.2,17.6,46.5
-assets/voice/announcer/brood/paused.ogg,announcer,brood,True,2.128,-15.6,-13.6,-1.0,-1.0,0,14.7,26.9,492,0.005,0.246,0.714,0.034,0.001,0.0,0.034,0.224,-0.2,-13.8,13.0,45.6
-assets/voice/announcer/brood/research_done.ogg,announcer,brood,True,2.245,-14.4,-10.3,-0.9,-0.9,0,11.9,33.4,587,0.006,0.287,0.669,0.036,0.001,0.0,0.037,0.321,-0.1,-10.4,16.4,53.2
-assets/voice/announcer/brood/resumed.ogg,announcer,brood,True,3.104,-13.5,-10.3,-0.3,-0.3,0,12.3,28.6,464,0.008,0.317,0.632,0.043,0.001,0.0,0.044,0.289,-0.2,-10.5,16.3,50.0
-assets/voice/announcer/brood/sire_lost.ogg,announcer,brood,True,2.495,-14.7,-11.4,-1.3,-1.3,0,12.4,27.8,551,0.004,0.171,0.807,0.017,0.001,0.0,0.017,0.334,0.0,-11.4,15.4,49.5
-assets/voice/announcer/brood/site_lost.ogg,announcer,brood,True,1.887,-14.7,-11.9,-1.2,-1.2,0,12.9,28.8,432,0.004,0.229,0.752,0.014,0.0,0.0,0.014,0.336,-0.3,-12.2,14.6,49.9
-assets/voice/announcer/brood/under_attack.ogg,announcer,brood,True,2.664,-15.9,-12.8,-1.1,-1.1,0,13.8,30.3,394,0.006,0.375,0.605,0.014,0.0,0.0,0.014,0.349,-0.3,-13.1,13.7,51.2
-assets/voice/announcer/brood/unit_ready.ogg,announcer,brood,True,1.767,-16.2,-11.9,-1.0,-1.0,0,13.4,29.1,555,0.007,0.267,0.696,0.028,0.001,0.0,0.029,0.209,-0.3,-12.2,14.6,45.7
-assets/voice/announcer/brood/victory.ogg,announcer,brood,True,3.157,-16.4,-13.1,-1.0,-0.9,0,14.3,34.0,519,0.003,0.281,0.681,0.034,0.001,0.0,0.035,0.181,-0.3,-13.4,13.4,47.4
-assets/voice/announcer/brood/workers_attack.ogg,announcer,brood,True,1.887,-14.9,-10.9,-0.9,-0.9,0,12.3,29.5,479,0.001,0.25,0.739,0.01,0.0,0.0,0.01,0.3,-0.3,-11.2,15.6,48.4
+assets/voice/announcer/brood/ally_attack.ogg,announcer,brood,True,2.486,-13.0,-10.8,-0.9,-0.9,0,12.3,24.6,570,0.003,0.188,0.792,0.018,0.0,0.0,0.018,0.333,-4.0,-14.8,12.0,47.9
+assets/voice/announcer/brood/bad_place.ogg,announcer,brood,True,1.898,-13.8,-10.4,-1.0,-1.0,0,11.8,28.4,481,0.004,0.168,0.807,0.021,0.0,0.0,0.021,0.335,-4.3,-14.7,12.1,50.1
+assets/voice/announcer/brood/base_attack.ogg,announcer,brood,True,2.442,-14.4,-11.3,-1.1,-1.1,0,12.6,30.1,506,0.005,0.303,0.66,0.031,0.0,0.0,0.031,0.235,-4.3,-15.6,11.2,46.2
+assets/voice/announcer/brood/building_done.ogg,announcer,brood,True,1.568,-17.1,-13.0,-1.3,-1.3,0,14.6,32.1,601,0.007,0.266,0.705,0.022,0.0,0.0,0.022,0.32,-4.3,-17.3,9.5,47.5
+assets/voice/announcer/brood/building_lost.ogg,announcer,brood,True,3.018,-14.4,-8.3,-0.9,-0.9,0,9.7,27.4,467,0.003,0.164,0.822,0.011,0.0,0.0,0.011,0.223,-4.3,-12.6,14.2,44.1
+assets/voice/announcer/brood/defeat.ogg,announcer,brood,True,3.178,-13.6,-10.5,-1.3,-1.3,0,11.9,25.0,492,0.002,0.215,0.751,0.031,0.001,0.0,0.031,0.189,-4.2,-14.7,12.1,42.9
+assets/voice/announcer/brood/depleted.ogg,announcer,brood,True,1.98,-17.0,-13.9,-1.1,-1.1,0,15.2,29.8,486,0.003,0.262,0.699,0.034,0.001,0.0,0.035,0.198,-4.2,-18.1,8.7,40.9
+assets/voice/announcer/brood/expansion.ogg,announcer,brood,True,3.868,-14.1,-10.4,-1.4,-1.4,0,11.1,31.8,469,0.007,0.304,0.664,0.025,0.0,0.0,0.025,0.266,-4.3,-14.7,12.1,49.2
+assets/voice/announcer/brood/mother_attack.ogg,announcer,brood,True,3.087,-15.9,-11.1,-0.9,-0.9,0,12.6,30.4,526,0.007,0.318,0.661,0.014,0.0,0.0,0.014,0.177,-4.3,-15.4,11.4,42.9
+assets/voice/announcer/brood/no_gold.ogg,announcer,brood,True,2.493,-12.9,-10.2,-1.2,-1.2,0,11.1,30.1,401,0.003,0.275,0.707,0.015,0.0,0.0,0.015,0.136,-4.3,-14.5,12.3,42.0
+assets/voice/announcer/brood/no_res2.ogg,announcer,brood,True,3.34,-14.3,-10.1,-1.2,-1.2,0,11.1,28.4,480,0.004,0.243,0.732,0.021,0.0,0.0,0.021,0.216,-4.3,-14.4,12.4,45.0
+assets/voice/announcer/brood/no_supply.ogg,announcer,brood,True,1.936,-11.7,-9.0,-1.1,-1.1,0,10.1,32.1,395,0.001,0.238,0.746,0.016,0.0,0.0,0.016,0.216,-4.2,-13.2,13.6,46.5
+assets/voice/announcer/brood/paused.ogg,announcer,brood,True,2.128,-15.6,-13.6,-1.0,-1.0,0,14.7,26.9,492,0.005,0.246,0.714,0.034,0.001,0.0,0.034,0.224,-4.2,-17.8,9.0,40.9
+assets/voice/announcer/brood/research_done.ogg,announcer,brood,True,2.245,-14.4,-10.3,-0.9,-0.9,0,11.9,33.4,587,0.006,0.287,0.669,0.036,0.001,0.0,0.037,0.321,-4.1,-14.4,12.4,53.2
+assets/voice/announcer/brood/resumed.ogg,announcer,brood,True,3.104,-13.5,-10.3,-0.3,-0.3,0,12.3,28.6,464,0.008,0.317,0.632,0.043,0.001,0.0,0.044,0.289,-4.2,-14.5,12.3,50.0
+assets/voice/announcer/brood/sire_lost.ogg,announcer,brood,True,2.495,-14.7,-11.4,-1.3,-1.3,0,12.4,27.8,551,0.004,0.171,0.807,0.017,0.001,0.0,0.017,0.334,-4.0,-15.4,11.4,48.6
+assets/voice/announcer/brood/site_lost.ogg,announcer,brood,True,1.887,-14.7,-11.9,-1.2,-1.2,0,12.9,28.8,432,0.004,0.229,0.752,0.014,0.0,0.0,0.014,0.336,-4.3,-16.2,10.6,47.7
+assets/voice/announcer/brood/under_attack.ogg,announcer,brood,True,2.664,-15.9,-12.8,-1.1,-1.1,0,13.8,30.3,394,0.006,0.375,0.605,0.014,0.0,0.0,0.014,0.349,-4.3,-17.1,9.7,47.6
+assets/voice/announcer/brood/unit_ready.ogg,announcer,brood,True,1.767,-16.2,-11.9,-1.0,-1.0,0,13.4,29.1,555,0.007,0.267,0.696,0.028,0.001,0.0,0.029,0.209,-4.3,-16.2,10.6,43.5
+assets/voice/announcer/brood/victory.ogg,announcer,brood,True,3.157,-16.4,-13.1,-1.0,-0.9,0,14.3,34.0,519,0.003,0.281,0.681,0.034,0.001,0.0,0.035,0.181,-4.3,-17.4,9.4,43.3
+assets/voice/announcer/brood/workers_attack.ogg,announcer,brood,True,1.887,-14.9,-10.9,-0.9,-0.9,0,12.3,29.5,479,0.001,0.25,0.739,0.01,0.0,0.0,0.01,0.3,-4.3,-15.2,11.6,47.7
 assets/voice/announcer/clock/ally_attack.ogg,announcer,clockwork,True,1.561,-17.1,-13.8,-3.1,-3.1,0,13.4,36.1,699,0.0,0.09,0.869,0.033,0.008,0.0,0.037,0.276,-2.4,-16.2,10.6,50.5
 assets/voice/announcer/clock/bad_place.ogg,announcer,clockwork,True,1.2,-19.4,-18.1,-3.3,-3.2,0,17.8,36.2,780,0.0,0.103,0.843,0.041,0.013,0.0,0.048,0.315,2.7,-15.4,11.4,54.3
 assets/voice/announcer/clock/base_attack.ogg,announcer,clockwork,True,1.389,-19.4,-15.7,-3.1,-3.0,0,15.2,40.5,753,0.0,0.059,0.89,0.041,0.01,0.0,0.046,0.278,-0.7,-16.4,10.4,52.9
@@ -470,14 +470,14 @@ assets/voice/ballista/move_3.wav,unit voices,clockwork,True,0.66,-20.2,-18.8,-3.
 assets/voice/ballista/select_1.wav,unit voices,clockwork,True,0.684,-15.7,-15.2,-3.1,-3.1,0,14.9,29.1,813,0.003,0.098,0.862,0.03,0.006,0.0,0.033,0.344,-0.7,-15.9,10.9,50.0
 assets/voice/ballista/select_2.wav,unit voices,clockwork,True,0.473,-16.8,-16.4,-3.1,-3.1,0,16.4,33.0,1025,0.007,0.059,0.851,0.082,0.001,0.0,0.083,0.49,1.1,-15.3,11.5,56.9
 assets/voice/ballista/select_3.wav,unit voices,clockwork,True,0.707,-14.9,-14.2,-3.1,-3.1,0,16.8,27.8,3232,0.004,0.029,0.243,0.665,0.053,0.006,0.692,0.204,1.9,-12.3,14.5,87.6
-assets/voice/band/attack_1.ogg,unit voices,crown,False,1.178,-17.7,-14.6,-1.6,-1.6,0,16.3,16.4,968,0.0,0.081,0.805,0.106,0.007,0.0,0.11,0.04,0.0,-14.6,12.2,38.2
-assets/voice/band/attack_2.ogg,unit voices,crown,False,1.836,-14.4,-11.1,-0.7,-0.7,0,13.4,23.7,958,0.0,0.026,0.945,0.028,0.0,0.0,0.028,0.035,0.0,-11.1,15.7,35.5
-assets/voice/band/move_1.ogg,unit voices,crown,False,0.789,-13.1,-9.7,-1.2,-1.2,0,11.2,24.1,812,0.0,0.054,0.877,0.059,0.01,0.0,0.065,0.064,0.0,-9.7,17.1,39.7
-assets/voice/band/move_2.ogg,unit voices,crown,False,1.9,-17.0,-13.7,-1.2,-1.2,0,15.3,22.7,1039,0.0,0.022,0.915,0.047,0.016,0.0,0.055,0.041,0.0,-13.7,13.1,37.2
-assets/voice/band/move_3.ogg,unit voices,crown,False,1.103,-17.3,-15.2,-1.7,-1.7,0,17.5,34.5,1493,0.011,0.08,0.496,0.399,0.013,0.001,0.406,0.028,0.0,-15.2,11.6,68.3
-assets/voice/band/select_1.ogg,unit voices,crown,False,2.071,-15.9,-13.8,-1.7,-1.6,0,14.9,22.2,871,0.0,0.105,0.848,0.045,0.002,0.0,0.046,0.034,0.0,-13.8,13.0,36.0
-assets/voice/band/select_2.ogg,unit voices,crown,False,2.245,-16.6,-14.0,-1.6,-1.5,0,15.6,19.4,977,0.001,0.022,0.911,0.057,0.009,0.0,0.062,0.082,0.0,-14.0,12.8,37.9
-assets/voice/band/select_3.ogg,unit voices,crown,False,1.379,-16.7,-13.1,-1.1,-1.1,0,14.8,33.9,1119,0.0,0.101,0.798,0.056,0.044,0.001,0.078,0.073,0.0,-13.1,13.7,45.9
+assets/voice/band/attack_1.ogg,unit voices,crown,True,1.178,-17.7,-14.6,-1.6,-1.6,0,16.3,16.4,968,0.0,0.081,0.805,0.106,0.007,0.0,0.11,0.04,-1.1,-15.7,11.1,36.8
+assets/voice/band/attack_2.ogg,unit voices,crown,True,1.836,-14.4,-11.1,-0.7,-0.7,0,13.4,23.7,958,0.0,0.026,0.945,0.028,0.0,0.0,0.028,0.035,-4.0,-15.1,11.7,35.0
+assets/voice/band/move_1.ogg,unit voices,crown,True,0.789,-13.1,-9.7,-1.2,-1.2,0,11.2,24.1,812,0.0,0.054,0.877,0.059,0.01,0.0,0.065,0.064,-6.3,-16.0,10.8,37.8
+assets/voice/band/move_2.ogg,unit voices,crown,True,1.9,-17.0,-13.7,-1.2,-1.2,0,15.3,22.7,1039,0.0,0.022,0.915,0.047,0.016,0.0,0.055,0.041,-2.3,-16.0,10.8,35.4
+assets/voice/band/move_3.ogg,unit voices,crown,True,1.103,-17.3,-15.2,-1.7,-1.7,0,17.5,34.5,1493,0.011,0.08,0.496,0.399,0.013,0.001,0.406,0.028,-0.0,-15.2,11.6,68.3
+assets/voice/band/select_1.ogg,unit voices,crown,True,2.071,-15.9,-13.8,-1.7,-1.6,0,14.9,22.2,871,0.0,0.105,0.848,0.045,0.002,0.0,0.046,0.034,-2.7,-16.5,10.3,33.4
+assets/voice/band/select_2.ogg,unit voices,crown,True,2.245,-16.6,-14.0,-1.6,-1.5,0,15.6,19.4,977,0.001,0.022,0.911,0.057,0.009,0.0,0.062,0.082,-2.1,-16.1,10.7,35.8
+assets/voice/band/select_3.ogg,unit voices,crown,True,1.379,-16.7,-13.1,-1.1,-1.1,0,14.8,33.9,1119,0.0,0.101,0.798,0.056,0.044,0.001,0.078,0.073,-3.0,-16.1,10.7,43.9
 assets/voice/bolt/attack_1.wav,unit voices,clockwork,True,0.62,-17.5,-16.2,-3.0,-3.0,0,16.0,38.9,698,0.0,0.158,0.773,0.055,0.014,0.0,0.062,0.297,1.0,-15.2,11.6,56.2
 assets/voice/bolt/attack_2.wav,unit voices,clockwork,True,0.839,-14.7,-13.9,-3.0,-3.0,0,13.5,28.3,634,0.0,0.091,0.873,0.032,0.004,0.0,0.034,0.2,-1.4,-15.3,11.5,44.5
 assets/voice/bolt/move_1.wav,unit voices,clockwork,True,0.603,-17.3,-15.9,-3.0,-3.0,0,15.6,33.7,603,0.0,0.174,0.789,0.035,0.002,0.0,0.036,0.222,-0.0,-15.9,10.9,47.3
