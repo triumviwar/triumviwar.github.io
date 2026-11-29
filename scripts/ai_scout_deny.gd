@@ -44,6 +44,7 @@ const COOL := 20.0              # (s) a scout that got away is left alone this l
 var ai = null                   # AI or AIBroodNew
 var game: Game = null
 var hunts := {}                 # prey Unit -> {"by": [Unit], "t0", "seen", "workers": bool, "name", "fac"}
+var ver := 0                    # (ai-perf-all: counted up whenever hunts or a hunt's hunters change: AI._tick_key)
 var hunters := {}               # our Unit -> {"prey": Unit, "back": Vector2, "worker": bool}
 var cool := {}                  # prey Unit -> clock until which it is left alone
 var said: Array = []            # [clock, text] (tests and the study read it)
@@ -285,6 +286,7 @@ func _start(o: Unit) -> void:
 		return
 	var fac := String(game.faction_of(o.team)).capitalize()
 	var name := String(Defs.UNITS[o.kind]["name"]) if Defs.UNITS.has(o.kind) else o.kind
+	ver += 1
 	hunts[o] = {"by": by, "t0": game.clock, "seen": game.clock, "workers": workers, "name": name, "fac": fac}
 	for u in by:
 		hunters[u] = {"prey": o, "back": u.position, "worker": workers}
@@ -325,6 +327,8 @@ func _names(list: Array) -> String:
 func _follow(o: Unit) -> void:
 	var h: Dictionary = hunts[o]
 	var by: Array = (h["by"] as Array).filter(func(u) -> bool: return is_instance_valid(u) and not u.dead and hunters.has(u))
+	if by.size() != (h["by"] as Array).size():
+		ver += 1
 	h["by"] = by
 	if not is_instance_valid(o) or o.dead:
 		n["killed"] += 1
@@ -376,6 +380,7 @@ func _guarded(o: Unit, by: Array) -> bool:
 
 func _end(o, _why: String) -> void:
 	var h: Dictionary = hunts.get(o, {})
+	ver += 1
 	hunts.erase(o)
 	for u in h.get("by", []):
 		if not is_instance_valid(u) or u.dead or not hunters.has(u):
@@ -409,6 +414,7 @@ func release(u: Unit) -> void:
 	var o = hunters[u]["prey"]
 	hunters.erase(u)
 	if hunts.has(o):
+		ver += 1
 		(hunts[o]["by"] as Array).erase(u)
 
 

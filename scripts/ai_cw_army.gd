@@ -556,18 +556,36 @@ func _build_spots(gp: Vector2, bands: Array) -> void:
 				cand.append([w.distance_to(gp) - (90.0 if plate else 0.0), {"p": w, "fp": fpw, "field": plate}])
 	cand.sort_custom(func(a: Array, b: Array) -> bool: return float(a[0]) < float(b[0]))
 	bcand.sort_custom(func(a: Array, b: Array) -> bool: return float(a[0]) < float(b[0]))
+	# (ai-perf-all: the spots taken so far looked over in a plain loop, not a test through a Callable for each pair: the
+	# same spots; this ran on every change of the gear field, ~14 ms)
+	var taken := PackedVector2Array()
 	for e in cand:
 		var s: Dictionary = e[1]
-		if _spots.any(func(o: Dictionary) -> bool: return (o["p"] as Vector2).distance_to(s["p"]) < SPOT_GAP * 0.85):
+		var sp: Vector2 = s["p"]
+		var close := false
+		for o in taken:
+			if o.distance_to(sp) < SPOT_GAP * 0.85:
+				close = true
+				break
+		if close:
 			continue
 		_spots.append(s)
+		taken.append(sp)
 		if _spots.size() >= 90:
 			break
+	taken.clear()
 	for e in bcand:
 		var s: Dictionary = e[1]
-		if _bspots.any(func(o: Dictionary) -> bool: return (o["p"] as Vector2).distance_to(s["p"]) < 40.0):
+		var sp: Vector2 = s["p"]
+		var close := false
+		for o in taken:
+			if o.distance_to(sp) < 40.0:
+				close = true
+				break
+		if close:
 			continue
 		_bspots.append(s)
+		taken.append(sp)
 		if _bspots.size() >= 12:
 			break
 

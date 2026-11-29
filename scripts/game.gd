@@ -503,6 +503,9 @@ func _connected(a: Vector2i, b: Vector2i) -> bool:
 ## Every footprint _mark changed, in order (CrownSites keeps what it measured of the ground and drops only what lay
 ## near a change: its hall pick was a 586 ms frame for the Crown computer in 0.30.4).
 var solid_log: Array = []
+## (ai-perf-all, docs/ai_perf_all.md) Counted up whenever a unit or a building joins or leaves the lists, or dies: the
+## computers' memos within one tick of theirs (AI._threat, AI._mine) are kept only while it stays the same.
+var ent_ver := 0
 
 
 ## solid: 0 open, 1 terrain, 2 building, 3 gate, 4 wall (paths run through gates; only
@@ -670,6 +673,7 @@ func _remove_quietly(b: Building) -> void:
 	else:
 		_mark(b.cell, b.size, 0)
 		gate_team.erase(idx(b.cell))
+	ent_ver += 1
 	selection.erase(b)
 	buildings.erase(b)
 	b.dead = true
@@ -3466,6 +3470,7 @@ func _add_unit(k: String, t: int, pos: Vector2) -> Unit:
 		HubGrow.on_unit(self, u)      # (the campaign hub's upgrades for this line: scripts/campaign/hub_grow.gd)
 	world.add_child(u)
 	units.append(u)
+	ent_ver += 1
 	if Defs.cw_roster:
 		CwUnits.on_created(self, u)
 	return u
@@ -3483,6 +3488,7 @@ func _add_building(k: String, t: int, c: Vector2i, complete: bool, ghost := fals
 		b.vertical = new_gate_facing(t, c, _gate_plan)     # (a saved game sets its own after)
 	world.add_child(b)
 	buildings.append(b)
+	ent_ver += 1
 	if k == "town_hall" or k == "clocktower":
 		_take_scar(b)
 	if b.ghost:
@@ -3768,6 +3774,7 @@ func remove_ghost(b: Building) -> void:
 	if b.dead:
 		return
 	_reserve_ghost(b, false)
+	ent_ver += 1
 	b.dead = true
 	b.selected = false
 	selection.erase(b)
@@ -3963,6 +3970,7 @@ var death_log = null
 
 
 func on_unit_died(u: Unit) -> void:
+	ent_ver += 1
 	units.erase(u)
 	selection.erase(u)
 	for g in groups:
@@ -4054,6 +4062,7 @@ func find_body(m: Unit, r: float) -> Unit:
 
 ## A soldier raised by a Missionary is back in the army.
 func on_unit_revived(u: Unit) -> void:
+	ent_ver += 1
 	if not units.has(u):
 		units.append(u)
 	stats[u.team]["revived"] = int(stats[u.team].get("revived", 0)) + 1     # (older saves: no count)
@@ -4127,6 +4136,7 @@ func _killer(e: Entity) -> int:
 
 
 func on_building_died(b: Building) -> void:
+	ent_ver += 1
 	var line: bool = Defs.BUILDINGS[b.kind].get("line", false)
 	if b.ghost:
 		_reserve_ghost(b, false)
@@ -5734,6 +5744,7 @@ func consume_unit(u: Unit) -> void:
 	u._leave_mine()
 	if u._k_nb and BroodRoot.has_fp(u):
 		BroodRoot.footprint_off(self, u)      # (a rooted Brood creature taken off the map: its ground is free again)
+	ent_ver += 1
 	units.erase(u)
 	selection.erase(u)
 	for g in groups:

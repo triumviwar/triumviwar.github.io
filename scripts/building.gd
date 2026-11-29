@@ -1567,6 +1567,8 @@ func die() -> void:
 		return
 	var was_site := not built
 	dead = true
+	if game:
+		game.ent_ver += 1        # (ai-perf-all: the computers' memos, Game.ent_ver)
 	selected = false
 	if turret:
 		turret.head.visible = false      # (the ruin has the head lying in its rubble)

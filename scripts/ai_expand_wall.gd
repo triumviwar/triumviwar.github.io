@@ -571,7 +571,34 @@ const DIRS4 := [Vector2i(1, 0), Vector2i(-1, 0), Vector2i(0, 1), Vector2i(0, -1)
 ## {"d": steps per map cell (-1 = not reached), "order": the cells (map indices) in the order they were reached,
 ## "walk": 1 where the enemy walks (_foe_walk)}. "order" is empty when no enemy start is known.
 ## (0.28.1, perf-stutter: worked in packed arrays; it was a Dictionary of the whole map, 15 ms each new hall.)
+## (ai-perf-all, docs/ai_perf_all.md) THE WALKS KEPT: the enemy's walk (_foe_reach), the main's zone (main_zone) and our
+## walks (_walk_steps_from) read only the map (solid, the cliffs, the levels and ramps that never change, and whose
+## gates are whose). Each is kept with the map as it was and given again only while the map and the gates are the very
+## same: the same answer. A walled hall's plan asked for them every time (a hall with no plan, every NO_PLAN_RETRY s).
+var _kept_solid := PackedByteArray()
+var _kept_gates := {}
+var _kept := {}
+
+
+func _kept_get(key):
+	if game.solid != _kept_solid or game.gate_team != _kept_gates:
+		_kept.clear()
+		_kept_solid = game.solid.duplicate()
+		_kept_gates = game.gate_team.duplicate()
+		return null
+	return _kept.get(key)
+
+
 func _foe_reach() -> Dictionary:
+	var got = _kept_get("foe")
+	if got != null:
+		return got
+	got = _foe_reach_walk()
+	_kept["foe"] = got
+	return got
+
+
+func _foe_reach_walk() -> Dictionary:
 	var W: int = game.W
 	var H: int = game.H
 	var n_cells := W * H
@@ -873,6 +900,15 @@ const RAMP_CLEAR := 4           # tiles below the main's ramp kept inside the ex
 ## The main's plateau (its level, walked from round the main hall, under buildings too) and its RAMP ZONE: the ramps
 ## leading off that plateau and the walkable ground below them within RAMP_CLEAR tiles. {plateau, zone, ramp, foot}
 func main_zone() -> Dictionary:
+	var got = _kept_get("zone")
+	if got != null:
+		return got
+	got = _main_zone_walk()
+	_kept["zone"] = got
+	return got
+
+
+func _main_zone_walk() -> Dictionary:
 	var out := {"plateau": {}, "zone": {}, "ramp": {}, "foot": {}}
 	if game.starts.size() <= ai.team:
 		return out
@@ -1398,6 +1434,17 @@ func _walk_steps(from: Vector2i) -> PackedInt32Array:
 ## _walk_steps from any of these cells (those walkable): steps per map cell, -1 where not reached. Walls and buildings
 ## block, our own gates don't; cells the plan has not built on yet are open.
 func _walk_steps_from(seeds: Array) -> PackedInt32Array:
+	var key := ["walk", seeds.duplicate()]
+	var got = _kept_get(key)
+	if got != null:
+		return got
+	got = _walk_steps_seeds(seeds)
+	if _kept.size() < 64:
+		_kept[key] = got
+	return got
+
+
+func _walk_steps_seeds(seeds: Array) -> PackedInt32Array:
 	var W: int = game.W
 	var H: int = game.H
 	var n_cells := W * H

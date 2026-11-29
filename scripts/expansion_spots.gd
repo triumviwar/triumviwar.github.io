@@ -176,7 +176,9 @@ func _process(delta: float) -> void:
 	if p != _placing or _t <= 0.0:
 		_t = CHECK
 		_placing = p
+		var _p0 := Time.get_ticks_usec()
 		refresh()
+		Prof.add("expansion marks", _p0)      # (ai-perf-all: the marks' work named in the slow-frame lines)
 
 
 ## Work out which spots show now; redraw only if that changed (or the placing look did).
@@ -564,6 +566,17 @@ static func _open(g: Game, c: Vector2i) -> bool:
 
 static func _foot_d(g: Game, d: PackedFloat32Array, c: Vector2i) -> float:
 	var best := INF
+	# (ai-perf-all: a footprint wholly on the map is read row by row, without asking each cell whether it is on it: the
+	# same smallest step, at about half the cost; the hall searches ask it thousands of times)
+	var W := Game.W
+	if c.x >= 0 and c.y >= 0 and c.x + MapGen.HALL.x <= W and c.y + MapGen.HALL.y <= Game.H:
+		for y in MapGen.HALL.y:
+			var i := (c.y + y) * W + c.x
+			for x in MapGen.HALL.x:
+				var v := d[i + x]
+				if v < best:
+					best = v
+		return best
 	for y in MapGen.HALL.y:
 		for x in MapGen.HALL.x:
 			var cc := c + Vector2i(x, y)

@@ -1,0 +1,114 @@
+class_name AiProbe
+## A measuring probe for every computer's thinking (ai-perf-all, docs/ai_perf_all.md; the Brood's own is
+## tools/brood_probe). tools/ai_probe/probe.sh copies this to scripts/ai_probe.gd and puts a timing wrapper round the
+## functions of the computers' scripts. With `aiprobe` among the user args:
+##  - every computer tick (AI._physics_process: one stage of a think, the riders' and the scout hunters' every-tick work)
+##    over SLOW ms prints a line "AITHINK clock team faction stage ms | part ms/calls, ..." (inclusive times);
+##  - at the end (perf_bench calls report()) "AIPROBE faction part ticks over8 p99 worst total_ms" for every part:
+##    "tick" (the whole computer tick), "s0".."s4" (the think's five stages), "idle" (a tick with no stage) and every
+##    wrapped function (its time inside one computer tick).
+## Off, it costs one bool test a call. Never committed into scripts/.
+
+static var on := OS.get_cmdline_user_args().has("aiprobe") or OS.get_cmdline_user_args().has("aiprobe:all")
+static var all := OS.get_cmdline_user_args().has("aiprobe:all")
+const SLOW := 8.0
+static var stage := -1
+static var _acc := {}
+static var _cnt := {}
+static var _stats := {}          # faction -> part -> PackedFloat32Array of ms (one entry per tick the part ran in)
+static var _depth := 0
+
+
+static func t0() -> int:
+	if not on:
+		return 0
+	_depth += 1
+	return Time.get_ticks_usec()
+
+
+static func add(k: String, t: int) -> void:
+	if not on:
+		return
+	_depth -= 1
+	_acc[k] = int(_acc.get(k, 0)) + Time.get_ticks_usec() - t
+	_cnt[k] = int(_cnt.get(k, 0)) + 1
+
+
+## A computer tick begins: what the wrapped functions did outside any computer tick goes to "outside".
+static func begin() -> void:
+	if not on:
+		return
+	stage = -1
+	if not _acc.is_empty():
+		_put("outside", _acc, _cnt)
+		_acc = {}
+		_cnt = {}
+
+
+static func _put(fac: String, acc: Dictionary, cnt: Dictionary) -> void:
+	var d: Dictionary = _stats.get(fac, {})
+	_stats[fac] = d
+	for k in acc:
+		if not d.has(k):
+			d[k] = PackedFloat32Array()
+		var a: PackedFloat32Array = d[k]
+		a.append(int(acc[k]) / 1000.0)
+		d[k] = a
+		var ck := "#" + String(k)
+		d[ck] = PackedFloat32Array([float(d.get(ck, PackedFloat32Array([0.0]))[0]) + float(cnt.get(k, 0))])
+
+
+static func tick(g, ai, t: int) -> void:
+	if not on:
+		return
+	var ms := (Time.get_ticks_usec() - t) / 1000.0
+	var fac := String(g.factions[ai.team]) if g != null and ai.team < g.factions.size() else "?"
+	var sk := "s%d" % stage if stage >= 0 else "idle"
+	_acc["tick"] = int(ms * 1000.0)
+	_acc[sk] = int(ms * 1000.0)
+	_put(fac, _acc, _cnt)
+	if ms >= SLOW or all:
+		var ks: Array = _acc.keys().filter(func(k) -> bool: return k != "tick" and k != sk)
+		ks.sort_custom(func(a, b) -> bool: return int(_acc[a]) > int(_acc[b]))
+		var bits: Array = []
+		for k in ks.slice(0, 14):
+			if int(_acc[k]) >= 300:
+				bits.append("%s %.1f/%d" % [k, int(_acc[k]) / 1000.0, int(_cnt.get(k, 0))])
+		print("AITHINK %.2f t%d %s %s %.1f ms | %s" % [g.clock, ai.team, fac, sk, ms, ", ".join(bits)])
+	_acc = {}
+	_cnt = {}
+	if not _at12 and g.clock >= 720.0:
+		_at12 = true
+		report("AIPROBE12")       # (a 20-minute game's first 12 minutes: the same as a 12-minute game of the same seed)
+
+
+static var _at12 := false
+
+
+static func _pct(a: PackedFloat32Array, q: float) -> float:
+	if a.is_empty():
+		return 0.0
+	var s := a.duplicate()
+	s.sort()
+	return s[mini(s.size() - 1, int(round(q * (s.size() - 1))))]
+
+
+static func report(tag := "AIPROBE") -> void:
+	if not on:
+		return
+	for fac in _stats:
+		var d: Dictionary = _stats[fac]
+		for k in d:
+			if String(k).begins_with("#"):
+				continue
+			var a: PackedFloat32Array = d[k]
+			var over := 0
+			var tot := 0.0
+			var worst := 0.0
+			for x in a:
+				tot += x
+				worst = maxf(worst, x)
+				if x > SLOW:
+					over += 1
+			var calls := int(float(d.get("#" + String(k), PackedFloat32Array([0.0]))[0]))
+			print("%s %s %s %d %d %.2f %.2f %.1f %d" % [tag, fac, k, a.size(), over, _pct(a, 0.99), worst, tot, calls])

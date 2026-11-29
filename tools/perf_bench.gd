@@ -87,7 +87,7 @@ const MED_ZONES := ["units", "buildings", "game", "game/fog", "ai", "hud", "hud 
 ## The parts (Prof keys) in the CSV; "a/b" is part of "a" (game/fog is inside game).
 const ZONES := ["units", "ai", "game", "game/fog", "game/fog/units", "game/fog/buildings", "game/fog/copy", "game/fog/picture", "game/fog/shown",
 	"game/paths", "game/pathfinder", "game/path smoothing", "game/unit grid", "game/refit",
-	"game/econ", "game/line net", "game/gears", "game/zones", "game/swamp", "game/end+ghosts", "game/stats", "silhouettes", "silhouettes/scan", "replay/record", "replay/key", "replay/write", "powder smoke",
+	"game/econ", "expansion marks", "game/line net", "game/gears", "game/zones", "game/swamp", "game/end+ghosts", "game/stats", "silhouettes", "silhouettes/scan", "replay/record", "replay/key", "replay/write", "powder smoke",
 	"buildings", "effects", "projectiles", "unit draw", "building draw", "hud", "hud draw", "overlay draw", "autosave", "autosave/begin", "autosave/step", "autosave/final", "autosave/log",
 	"hud/top", "hud/minimap", "hud/map view", "hud/groups", "hud/selection", "hud/command card", "hud/card build", "hud/glow", "hud/rest", "hud/chat", "hud/tooltip", "hud/pause", "hud/look", "hud/hover", "hud/tip check",
 	"ai/workers", "ai/econ", "ai/build", "ai/produce", "ai/raid", "ai/army", "ai/horses", "ai/loose", "ai/abil", "ai/micro", "ai/gg", "ai/brood", "ai/brood/rootmaws", "ai/brood/morphs", "ai/brood/lay", "ai/brood/army", "ai/brood/research", "ai/brood/mature", "ai/brood/alarm", "ai/brood/essence", "ai/brood/maw_guard", "ai/brood/observe"]
@@ -212,6 +212,7 @@ func _start() -> void:
 	var g: Game = main.game
 	if not sound:
 		g.path_budget_us = 1 << 40
+		CrownSites.warm_cells = 96      # (ai-perf-all: the Crown's work ahead by a fixed share, not the wall clock)
 		if Music.me:
 			Music.me._faction = ""         # (no music in the match: its pieces end by the wall clock)
 	if spectate:
@@ -552,6 +553,8 @@ func _count_nodes(g: Game) -> Dictionary:
 
 
 func _save() -> void:
+	if FileAccess.file_exists("res://scripts/ai_probe.gd"):
+		load("res://scripts/ai_probe.gd").report()      # (ai-perf-all: the computers' probe, tools/ai_probe)
 	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path("res://docs/perf/%s" % out_name).get_base_dir())
 	var all := _ticks_all.duplicate()
 	all.sort()

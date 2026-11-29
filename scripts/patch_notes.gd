@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.268", "items": [
+		"The Crown and Clockwork computers stutter far less in long, big games: the Clockwork's search for its next Clocktower (and the gold expansion marks a Clockwork player sees) is 3 to 5 times quicker, the Crown's ramp wall and walled halls are planned about twice as fast, the Heavy Works and Escapement spots 2 to 4 times, and the small questions a computer asks hundreds of times a second (its own buildings, the nearest danger, the enemy) are worked out once a think. They make exactly the same choices as before, checked move by move on whole games (docs/ai_perf_all.md).",
+	]},
 	{"v": "0.38.267", "items": [
 		"Riders lead horses too: a Horseman, Dragoon or any mounted man can take one spare horse by the reins (right-click the horse, or LEAD when a free horse is near), for example a horse whose rider fell, and bring it home. Men on foot still lead up to three.",
 	]},

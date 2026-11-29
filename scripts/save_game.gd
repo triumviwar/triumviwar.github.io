@@ -479,10 +479,12 @@ static func restore(game: Game, d: Dictionary) -> void:
 	for u in game.units.duplicate():
 		u.queue_free()
 	game.units.clear()
+	game.ent_ver += 1
 	for b in game.buildings.duplicate():
 		game._mark(b.cell, b.size, 0)
 		b.queue_free()
 	game.buildings.clear()
+	game.ent_ver += 1
 	for c in game.crates.duplicate():
 		c.queue_free()
 	game.crates.clear()
