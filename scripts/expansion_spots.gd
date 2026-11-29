@@ -176,7 +176,9 @@ func _process(delta: float) -> void:
 	if p != _placing or _t <= 0.0:
 		_t = CHECK
 		_placing = p
+		var _p0 := Time.get_ticks_usec()
 		refresh()
+		Prof.add("expansion marks", _p0)      # (ai-perf-all: the marks' work named in the slow-frame lines)
 
 
 ## Work out which spots show now; redraw only if that changed (or the placing look did).
