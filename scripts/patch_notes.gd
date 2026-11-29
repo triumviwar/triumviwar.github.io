@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.276", "items": [
+		"Achievements: all 29 badges are now painted (the other 21 joined the first 8).",
+	]},
 	{"v": "0.38.275", "items": [
 		"Achievements: the first 8 painted badges are in (the campaign ones: The Iron Crown, Every Road Taken, Between Two Fires, That Is Not How It Went, Not One Left Behind, Thirty Seconds at the Quay, No Stone Thrown, Walk Softly). The other 21 keep their stand-in badge for now.",
 	]},
