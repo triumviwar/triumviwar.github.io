@@ -118,7 +118,40 @@ draw the new 1v1 maps for their kind of land.
   walk-through decorations and lays out; an editor map in each new land: PASS.
 - The map editor opens your own maps and the examples (not the built-in ones); its LAND list has the four lands.
 
-STUDY_TABLE
+## The computer study
+
+`tools/study/map_pool_study.py` (data docs/map_pool_remake/data/, every game in docs/map_pool_remake/tables.md): Hard
+OPTIMAL v Hard OPTIMAL to 15:00 with tools/qa_match.gd, on the six new maps and the two whose layout changed. On every
+map all nine ordered pairings (so each cross pairing from both spots) and three more mirror games (six mirrors a map);
+on the 2v2 and 3v3 maps two team games more (mixed factions). 100 games, none failed or hung.
+
+| map | games | decided | spot A won / led | spot B won / led | even | mean end (min) | halls lost a player | stuck units a game |
+|---|---|---|---|---|---|---|---|---|
+| thornwood_maze | 12 | 2 | 1 / 3 | 1 / 4 | 3 | 14.3 | 0.62 | 0.1 |
+| redrock_canyon | 12 | 4 | 1 / 2 | 3 / 4 | 2 | 14.2 | 0.79 | 0.2 |
+| cornerhold | 12 | 1 | 0 / 4 | 1 / 4 | 3 | 14.7 | 0.67 | 0.1 |
+| baobab_kraal | 12 | 3 | 1 / 2 | 2 / 4 | 3 | 13.8 | 0.83 | 0.1 |
+| glacier_gate | 12 | 3 | 2 / 5 | 1 / 3 | 1 | 14.3 | 0.79 | 0.6 |
+| mangrove_reach | 12 | 6 | 3 / 4 | 3 / 2 | 0 | 14.2 | 1.08 | 0.1 |
+| malabar_rains | 14 | 1 | 1 / 7 | 0 / 5 | 1 | 14.8 | 0.59 | 0.0 |
+| kongo_highveld | 14 | 1 | 0 / 5 | 1 / 5 | 3 | 14.9 | 0.31 | 0.5 |
+
+"Won" = the game was decided; "led" = 10% ahead at 15:00 by income + 2 x army (the tournaments' lead rule); "even" = neither.
+
+- SPOT EDGES: none beyond the noise. All eight maps together: spot A won or led 34, spot B 41, 16 even. The largest single
+  map gap is Redrock Canyon's 3 v 7 of 12 (a sign test gives p of about 0.34), then Baobab Kraal 3 v 6 and Malabar Rains
+  8 v 5. With 12 games a map only a big edge would show; none did, so no map was changed after the study. Worth watching
+  in later win-rate studies: Redrock's spot B.
+- LENGTH: as on the old maps these computers seldom finish by 15:00: 21 of 100 decided (mean end 13.8-14.9 minutes);
+  Mangrove Reach is the most decisive (6 of 12: its fords make the armies meet), the team maps the least (1 of 14 each).
+- HALLS LOST: 0.3 to 1.1 a player, the most on Mangrove Reach (open naturals by the channel), the least on Kongo
+  Highveld (3v3, 15 minutes is short there).
+- STUCK UNITS (a unit that moved under 8 px in 30 s with one order): 0 to 0.6 a game. Glacier Gate's 7 were one crowd of
+  Brood creatures fighting round the spot-B natural's hall in one game, two Ticking Owls hovering at their goal and one
+  Ballista beside an ice-spire clump; Kongo Highveld's are crowds fighting in the river fords. None is a trap in the ground.
+- tools/study/map_mirror_check.gd (a Brood mirror set up on each 1v1 map, every cell within 30 tiles of each start
+  compared): 0 differing cells on Thornwood Maze, Redrock Canyon, Cornerhold, Baobab Kraal, Glacier Gate, Mangrove Reach,
+  Kestrel Rise, Saltmarsh Isles and Frostmere.
 
 ## Pictures
 
