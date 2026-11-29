@@ -338,6 +338,7 @@ static func take(u: Unit, w: Unit) -> int:
 	var n: int = int(u.game.players[u.team]["gold"]) - before
 	u.set_meta("gw_swept", int(u.get_meta("gw_swept", 0)) + 1)
 	u.set_meta("gw_cogs", int(u.get_meta("gw_cogs", 0)) + n)
+	Achievements.swept(u, n)      # (NOTHING WASTED)
 	u.game.sweep_body(w)
 	if u.visible and u.game.view_rect.has_point(u.position):
 		Sfx.play_any(["combat/great_winder_sweep", "work/winder_crank"], u.position, -4.0)

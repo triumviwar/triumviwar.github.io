@@ -519,6 +519,7 @@ static func mission_end(main: Node, game: Game, winner: int, rp_path: String) ->
 	var mine := run.my_side()
 	var nxt := Campaign.record(mid, run.mode, win_side, mine, run.flags)
 	var won := win_side != "" and win_side == mine
+	Achievements.mission_end(game, run, won)      # (the campaign's achievements: scripts/achievements.gd)
 	# the mission's ENDING for the side that won (its stills and lines: StillShow), then this screen
 	var ending := run.pages_now(Campaign.show_pages(m, "ending", win_side))      # (lines with an "if" said only when it holds)
 	# (act3-engine0: the campaign's last mission, "credits": true: THE CREDITS roll after its ending, before this screen)

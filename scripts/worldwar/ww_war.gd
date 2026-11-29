@@ -40,6 +40,12 @@ static func make(setup: Dictionary) -> WWWar:
 		for rid in WWRules.START[f] + extra:
 			w.d["regions"][rid]["owner"] = f
 			w.d["regions"][rid]["unrest"] = 0.0
+		# (achievements: the regions each side started with, and whether it ever lost one: NOT ONE CAPITAL)
+		if not w.d.has("home"):
+			w.d["home"] = {}
+			w.d["home_lost"] = {}
+			w.d["fell_by"] = {}
+		w.d["home"][f] = (WWRules.START[f] + extra).duplicate()
 		var a := w.new_army(f, WWRules.CAPITAL[f], WWRules.START_ARMY[f].duplicate())
 		if w.d["heroes_on"]:
 			for h in WWRules.HEROES.get(f, []):
@@ -822,6 +828,8 @@ func _beaten(a: Dictionary, share: float, at: String, foe: String) -> void:
 func _take(rid: String, f: String) -> void:
 	var old := owner(rid)
 	var reg: Dictionary = d["regions"][rid]
+	if old != "" and old != f:
+		_home_lost(old, rid)
 	if f == "brood" and WWRules.biome(rid) == "cold":
 		reg["owner"] = ""
 		reg["build"] = ""
@@ -836,9 +844,17 @@ func _take(rid: String, f: String) -> void:
 		_fall(old, f)
 
 
+## (achievements) a side lost a region it started the war with.
+func _home_lost(f: String, rid: String) -> void:
+	if d.has("home") and (d["home"].get(f, []) as Array).has(rid):
+		d["home_lost"][f] = true
+
+
 ## A side's capital is taken: it is out of the war; its lands become free, its armies scatter.
 func _fall(f: String, by: String) -> void:
 	d["factions"][f]["out"] = true
+	if d.has("fell_by"):
+		d["fell_by"][f] = by          # (achievements: who took its capital, THE WORLD IS OURS)
 	if f == "brood":
 		log_line(["The Queen is dead: %s took %s and the Brood is broken.", fname(by), rname(capital(f))])
 	else:
@@ -1079,6 +1095,7 @@ func begin_turn() -> Array:
 		if float(reg["unrest"]) > numf("REBEL_FROM") and armies_at(rid, f).is_empty():
 			var chance := (float(reg["unrest"]) - numf("REBEL_FROM")) / numf("REBEL_DIV")
 			if rng.randf() < chance:
+				_home_lost(f, rid)
 				reg["owner"] = ""
 				reg["build"] = ""
 				reg["unrest"] = 0.0
@@ -1155,5 +1172,6 @@ func check_win() -> String:
 				best = f
 		d["winner"] = best
 	if String(d["winner"]) != "":
+		Achievements.ww_over(self)      # (once: the war is over; scripts/achievements.gd)
 		log_line(["The war is over: %s wins." if String(d["winner"]) != "none" else "The war is over: no one is left.", fname(String(d["winner"]))])
 	return String(d["winner"])

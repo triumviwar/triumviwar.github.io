@@ -1978,6 +1978,7 @@ func _champion() -> void:
 	v.add_theme_constant_override("separation", 8)
 	o.add_child(v)
 	var ch := int(t.d["champion"])
+	Achievements.tour_over(t, me)      # (FROM THE LOSERS' BRACKET: scripts/achievements.gd)
 	var p := t.player(ch)
 	tro.faction = String(p.get("faction", "crown"))
 	var h := UiStyle.heading(Loc.t("CHAMPION"), 44, UiStyle.TRIM)

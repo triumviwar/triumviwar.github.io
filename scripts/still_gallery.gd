@@ -50,6 +50,7 @@ static func mark(path: String) -> void:
 		return
 	_seen[path] = true
 	_save()
+	Achievements.check_stills()      # (EVERY ROAD TAKEN)
 
 
 static func seen(path: String) -> bool:
