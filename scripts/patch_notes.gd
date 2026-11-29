@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"THE AUDIO STUDY: Settings > SOUND > AUDIO MIX, CLEARER by default (AS BEFORE plays the game as it sounded until now, to compare). The harshest sounds are softened (the Hatchlings, Skywings and Ticking Owls, the Spitter's spit, the Brood's growth sounds, the Clockwork's brightest clangs); the voices that had no level (Dragoon, dismounted riders, Mortar, Messenger, Powder Wagon, Pikeman, the band) now speak as loud as the rest; the fight sits a little lower while a unit, the announcer or a campaign line speaks; an announcer line waits for the one before instead of cutting it off; fighting in the middle of the screen is heard before fighting off to the side; and a limiter stops the crackle when many sounds play at once. The study and its plan: docs/audio_study.md.",
+	]},
 	{"v": "0.38.262", "items": [
 		"Settings > DISPLAY > MAIN MENU PICTURE: keep the battle painting, pick any campaign picture you have already seen in a mission (the ones you haven't seen stay black until you play the campaign), or RANDOM, a new one each time the game starts.",
 	]},

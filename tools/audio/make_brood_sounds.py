@@ -42,6 +42,8 @@ import os
 import subprocess
 import sys
 import numpy as np
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import soften
 from scipy.signal import butter, sosfilt
 
 SR = 44100
@@ -529,6 +531,7 @@ def main(only=None):
             continue
         assert name not in ("bite", "hatch"), "the old bite and hatch are read as layers, never written"
         x = build(layers)
+        x = soften.apply(name, x, SR, save)        # (the harshest few, docs/audio_study.md; the old one kept in assets/audio_orig/)
         save(path_of(name), x)
         print("%-44s %.2f s" % (name, len(x) / SR))
 
