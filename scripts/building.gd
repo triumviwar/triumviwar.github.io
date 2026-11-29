@@ -28,6 +28,9 @@ var auto_train := ""             # keep training this unit (right-click / long p
 var _auto_t := 0.0
 var rally := Vector2.INF
 var rally_target: Entity = null
+## QUEUED FOLLOWS (owner 2026-11-29): Shift + right-click on more of our units after a rally on one: when the one
+## followed dies the rally moves to the next alive; new units follow the first and have the rest Shift-queued.
+var rally_follow: Array = []
 var worker_rally := Vector2.INF  # Hive: workers and army have separate rally points
 var worker_rally_target: Entity = null
 var seeded := true               # Brood: a grub has turned into the site; Clockwork: the crate has landed (or a Winder started it)
@@ -1111,6 +1114,15 @@ func _tick_building(delta: float) -> void:
 				queue_redraw()
 		else:
 			rally_target = null
+			while not rally_follow.is_empty():        # (the next queued one takes over)
+				var nx = rally_follow.pop_front()
+				if is_instance_valid(nx) and nx is Unit and not nx.dead:
+					rally_target = nx
+					rally = nx.position
+					queue_redraw()
+					break
+	if selected and not rally_follow.is_empty():
+		queue_redraw()                         # (the queued follows' dashes move with them)
 	if dead:
 		rubble_t += delta
 		if rubble_t > 25.0:
@@ -1767,6 +1779,12 @@ func _draw_building() -> void:
 		if rally != Vector2.INF and (team == game.human or game.spectating()):
 			draw_dashed_line(Vector2(0, -r.size.y * 0.5), rally - global_position, Color(0.4, 1, 0.4, 0.6), 2.0, 8.0)
 			draw_circle(rally - global_position, 4, Color(0.4, 1, 0.4, 0.9))
+			var prev := rally
+			for nx in rally_follow:              # (QUEUED FOLLOWS: fainter dashes on to the next in line)
+				if is_instance_valid(nx) and not nx.dead:
+					draw_dashed_line(prev - global_position, nx.position - global_position, Color(0.4, 1, 0.4, 0.35), 2.0, 6.0)
+					draw_circle(nx.position - global_position, 3, Color(0.4, 1, 0.4, 0.6))
+					prev = nx.position
 		if worker_rally != Vector2.INF and (team == game.human or game.spectating()):
 			draw_dashed_line(Vector2(0, -r.size.y * 0.5), worker_rally - global_position, Color(1, 0.85, 0.3, 0.6), 2.0, 6.0)
 			draw_circle(worker_rally - global_position, 4, Color(1, 0.85, 0.3, 0.9))

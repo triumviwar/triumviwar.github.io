@@ -3004,7 +3004,7 @@ func cmd_build(site: Building) -> void:
 ## The orders that end by themselves: Shift-queued orders wait behind them. Behind anything
 ## else (idle, hold, working at a post...) a queued order starts at once.
 ## (BOMBARD never ends by itself: with orders queued behind it, it hands over after Defs.BOMBARD.queued shots.)
-const QUEUE_BUSY := ["move", "amove", "attack", "build", "repair", "d_amove", "d_attack", "lead", "mount", "dismount", "bombard", "nb_root", "nb_morph", "join", "reload"]
+const QUEUE_BUSY := ["move", "amove", "attack", "build", "repair", "d_amove", "d_attack", "lead", "mount", "dismount", "bombard", "nb_root", "nb_morph", "join", "reload", "follow"]
 
 
 ## Give an order ({"o": move/amove/attack/build/repair/gather/wall, "p", "e", "pieces"}): a
@@ -4165,7 +4165,8 @@ func _tick_unit(delta: float) -> void:
 		"follow":
 			var fe = order_target
 			if fe == null or not is_instance_valid(fe) or fe.dead or (fe as Unit).aboard != null:
-				cmd_stop()
+				if not _next_order():     # (QUEUED FOLLOWS, owner 2026-11-29: the one he followed is gone: on to the next)
+					cmd_stop()
 			elif position.distance_to(fe.position) > radius + fe.radius + (float(Defs.MARCHING_BAND["gap"]) if _k_band else 26.0):
 				want = _walk_to(fe.position, delta)
 			else:

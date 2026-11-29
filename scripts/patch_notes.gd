@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.261", "items": [
+		"SHIFT-QUEUED FOLLOWS: right-click one of ours to follow it, then Shift + right-click another: when the first dies they follow the second (and so on). The same for a rally on our units: Shift + right-click more of them; when the one followed dies the rally passes to the next, and new units follow the first with the rest queued behind it (faint dashes show the line).",
+	]},
 	{"v": "0.38.260", "items": [
 		"THE GRAZING HORSE is no longer bigger than the same horse standing or walking: its grazing pictures were drawn about a third too large (most when it grazes side-on).",
 	]},

@@ -5039,6 +5039,9 @@ func spawn_trained(b: Building, k: String, kit: Dictionary = {}) -> void:
 			continue
 		if is_instance_valid(b.rally_target) and b.rally_target is Unit and not b.rally_target.dead:
 			u.cmd_follow(b.rally_target)
+			for nx in b.rally_follow:           # (QUEUED FOLLOWS: the next ones in line, Shift-queued behind it)
+				if is_instance_valid(nx) and nx is Unit and not nx.dead:
+					u.give({"o": "follow", "e": nx}, true)
 		elif b.rally != Vector2.INF:
 			u.cmd_move(b.rally + Vector2(randf_range(-20, 20), randf_range(-20, 20)), true)
 
@@ -11007,10 +11010,18 @@ func command_all(list: Array, what: String) -> void:
 
 ## which: "auto" (a Hive sends workers to a tapped mine, the army anywhere else),
 ## "army" or "worker".
-func set_rally(b: Building, p: Vector2, which := "auto") -> void:
+func set_rally(b: Building, p: Vector2, which := "auto", queued := false) -> void:
 	p = on_map(p)
-	if net_forward(self, "set_rally", [b, p, which]): return
+	if net_forward(self, "set_rally", [b, p, which, queued]): return
 	var e := entity_at(p)
+	# QUEUED FOLLOWS (owner 2026-11-29): Shift on another of our units while the rally follows one: it is next in line
+	if queued and which != "worker" and e is Unit and e.team == b.team and not e.dead and e.kind != "horse" \
+			and is_instance_valid(b.rally_target) and b.rally_target is Unit and not b.rally_target.dead:
+		if e != b.rally_target and not b.rally_follow.has(e) and b.rally_follow.size() < 8:
+			b.rally_follow.append(e)
+		return
+	if which != "worker":
+		b.rally_follow.clear()
 	if b.dual_rally():
 		var site: bool = e is Building and e.team == b.team and Defs.crew_cap(e.d) > 0
 		if which == "auto":

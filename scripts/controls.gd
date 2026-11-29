@@ -503,7 +503,7 @@ func _right_click(screen: Vector2, queued := false) -> void:
 	var rb := game.rally_buildings()
 	if not rb.is_empty():
 		for sb in rb:
-			game.set_rally(sb, p)
+			game.set_rally(sb, p, "auto", queued)
 	else:
 		game.smart_command(game.selected_units(), p, false, queued)
 
@@ -943,7 +943,7 @@ func _tap(screen: Vector2, is_mouse: bool, shift := false, world := Vector2.INF)
 			return
 		"rally", "rally_army", "rally_worker":
 			for sb in game.rally_buildings():
-				game.set_rally(sb, p, {"rally": "auto", "rally_army": "army", "rally_worker": "worker"}[mode])
+				game.set_rally(sb, p, {"rally": "auto", "rally_army": "army", "rally_worker": "worker"}[mode], _queued(Input.is_key_pressed(KEY_SHIFT)))
 			cancel_mode()
 			return
 	var e := game.entity_at(raw)       # (a tap past the edge picks nothing)

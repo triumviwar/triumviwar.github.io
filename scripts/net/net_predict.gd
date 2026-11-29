@@ -347,6 +347,8 @@ func _ops(who: Object, fn: String, args: Array) -> Array:
 			var p: Vector2 = g.on_map(args[1])
 			var which := String(args[2]) if args.size() > 2 else "auto"
 			var e := g.entity_at(p)
+			if args.size() > 3 and bool(args[3]) and e is Unit and is_instance_valid(b.rally_target) and b.rally_target is Unit:
+				return ops          # (a queued follow: the rally itself does not move; the host keeps the list)
 			if b.dual_rally():
 				var site: bool = e is Building and e.team == b.team and Defs.crew_cap(e.d) > 0
 				if which == "auto":
