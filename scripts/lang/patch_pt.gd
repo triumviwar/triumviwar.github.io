@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.263": ["O computador da Ninhada trava muito menos: as buscas que faz para escolher onde suas criaturas crescem e se enraízam (o ninho de um Sire, Tartarugas-Montículo, Rootmaws) estão de 3 a 10 vezes mais rápidas, então seus pensamentos não congelam mais o jogo por 30 a 80 milissegundos. Faz exatamente as mesmas escolhas de antes, conferido lance a lance em partidas inteiras (docs/brood_ai_perf.md)."],
 	"0.38.262": ["Configurações > TELA > IMAGEM DO MENU PRINCIPAL: mantenha a pintura da batalha, escolha qualquer imagem da campanha que você já viu numa missão (as que ainda não viu ficam pretas até você jogar a campanha) ou ALEATÓRIA, uma nova cada vez que o jogo abre."],
 	"0.38.261": ["SEGUIR EM FILA COM SHIFT: clique direito num dos nossos para segui-lo, depois Shift + clique direito em outro: quando o primeiro morre, seguem o segundo (e assim por diante). O mesmo para o ponto de reunião nas nossas unidades: Shift + clique direito em mais delas; quando a seguida morre, o ponto passa para a próxima, e as unidades novas seguem a primeira com as outras na fila (tracejado fraco mostra a fila)."],
 	"0.38.260": ["O CAVALO PASTANDO não é mais maior que o mesmo cavalo parado ou andando: as imagens dele pastando estavam cerca de um terço grandes demais (mais ainda quando pasta de lado)."],

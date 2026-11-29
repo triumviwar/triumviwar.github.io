@@ -1681,6 +1681,7 @@ func _nb_morphs(q: Unit) -> void:
 
 func _nb_morphs_go(q: Unit) -> void:
 	_morph_keep = 0
+	_exp_once_t = -1.0
 	var walking := 0
 	for u in game.units:
 		if u.team == team and not u.dead and u.kind == "grub" and u.order == "nb_morph":
@@ -1711,10 +1712,10 @@ func _nb_morphs_go(q: Unit) -> void:
 				spot = fp[0]
 	elif _nb_next_father(q) != "":
 		k = _nb_next_father(q)
-	elif _maw_expand_due(q) and _nb_expand_spot(q) != null:
+	elif _maw_expand_due(q) and _expand_once(q) != null:
 		# (brood-rootmaw-coach: new ground before its Rootmaws need it, on the best safe site; _maw_expand_due)
 		k = BroodNew.TURTLE
-		spot = _nb_expand_spot(q)
+		spot = _expand_once(q)
 	elif supply_rate_on and _nb_father_due(q) != "":
 		k = _nb_father_due(q)          # (fix 1: due but its food short: saved for (_morph_keep). Before, the supply blocks
 		                               # let the food pile up to his price; with no blocks the eggs took every 50 and the Air
@@ -1793,6 +1794,19 @@ func _nb_morphs_go(q: Unit) -> void:
 			_fresh = null
 			_fresh_t = -99.0
 			say("a grub goes to root a Mound Turtle on new ground, %d tiles out" % int(near_to.distance_to(_qp(q)) / Defs.TILE))
+
+
+## _nb_expand_spot once a morph think (brood-ai-perf: it was asked twice in a row, the test and the spot, the same answer
+## each time: nothing moves in between, the think is a memo round).
+var _exp_once = null
+var _exp_once_t := -1.0
+
+
+func _expand_once(q: Unit):
+	if _exp_once_t != game.clock:
+		_exp_once_t = game.clock
+		_exp_once = _nb_expand_spot(q)
+	return _exp_once
 
 
 ## Room for one more Rootmaw (0.24.7: its 8-tile circles leave 2 or 3 round her and one round each turtle; with none
@@ -2247,6 +2261,12 @@ func _nb_supply_turtle_spot_go(q: Unit, me: Unit):
 		for ring in [5.0, 7.0, 9.0, 11.0, 13.0, 15.0, 17.0]:
 			for i in 16:
 				var pr: Vector2 = cpos + Vector2.from_angle(TAU * i / 16.0 + ring * 0.37) * ring * Defs.TILE
+				# (brood-ai-perf: a spot snaps to its cell's feet, under half a tile from pr each way (BroodRoot.snap), so
+				# its score is at least pr's distance less that: one that can't beat the best so far is passed over
+				# before the snap and the grid's tests, as `s >= bs` below would: round the other turtles of a grown
+				# base, 1,000 spots worked out for none)
+				if bs < INF and pr.distance_to(qk) - SNAP_SLACK >= bs:
+					continue
 				var p_k: Vector2 = BroodRoot.snap(BroodNew.TURTLE, pr)
 				var c: Vector2i = game.sym_rect(team, game.cell_of(p_k), Vector2i.ONE)
 				if not _nb_on_map(p_k) or not game._walkable(c):
@@ -2262,19 +2282,22 @@ func _nb_supply_turtle_spot_go(q: Unit, me: Unit):
 
 
 var _sup_s := 0.0
+const SNAP_SLACK := 2.0 * Defs.TILE          # (more than a snap moves a spot: half a tile each way, 0.71 of a tile)
 
 
 ## The first spot of `cands` ([score, order, point in the first-start frame]) in score order (the order breaking ties)
 ## that scores under `under` and passes the supply turtle's checks (_nb_supply_turtle_spot_go); its score in _sup_s.
 func _supply_first(cands: Array, me: Unit, under: float):
-	cands.sort_custom(func(a: Array, b: Array) -> bool: return float(a[0]) < float(b[0]) or (float(a[0]) == float(b[0]) and int(a[1]) < int(b[1])))
+	# (brood-ai-perf: Array.sort orders [score, order, point] by score then order, as the comparison written out did, in
+	# a fifth of the time; and the footprint checks before the look for enemies near: the same first good spot)
+	cands.sort()
 	for e in cands:
 		if float(e[0]) >= under:
 			break
 		var p: Vector2 = BroodRoot.sym_snap(game, team, BroodNew.TURTLE, e[2])
-		if _spot_bad(p) or _foe_near(p, 10.0 * Defs.TILE):
+		if _spot_bad(p):
 			continue
-		if BroodRoot.place_problem(game, team, BroodNew.TURTLE, p, me, true) != "":
+		if BroodRoot.place_problem(game, team, BroodNew.TURTLE, p, me, true) != "" or _foe_near(p, 10.0 * Defs.TILE):
 			continue
 		var ok := true
 		for o in BroodRoot._bt_mine:
@@ -2316,7 +2339,7 @@ func _nb_father_spot_go(q: Unit, me: Unit, k: String):
 			if not _nb_on_map(p_k) or not game._walkable(c) or game.region_of(c) != home:
 				continue
 			ring.append([p_k.distance_to(from), ring.size(), p])
-		ring.sort_custom(func(a: Array, b: Array) -> bool: return float(a[0]) < float(b[0]) or (float(a[0]) == float(b[0]) and int(a[1]) < int(b[1])))
+		ring.sort()          # ([distance, order, spot]: by distance, then the ring's order; brood-ai-perf)
 		for e in ring:
 			var p: Vector2 = e[2]
 			if BroodRoot.place_problem(game, team, k, p, me, true) != "" or BroodRoot.rect_for(k, p).intersects(mg) or _spot_bad(p):
@@ -2527,6 +2550,7 @@ func _nb_find_spot_go(q: Unit, m: Unit):
 	var from: Vector2 = BroodRoot.feet_k(game, team, m) if m != null else qk
 	var best = null
 	var bs := INF
+	var mfs: Vector2i = BroodRoot.fp(BroodNew.MAW)[0]
 	for ci in centres.size():
 		var cpos: Vector2 = centres[ci][0]
 		var h := int(game.height[game.idx(game.cell_of(cpos))])
@@ -2534,17 +2558,20 @@ func _nb_find_spot_go(q: Unit, m: Unit):
 		for ring in centres[ci][1]:
 			for i in 16:
 				var pr: Vector2 = (centres[ci][2] as Vector2) + Vector2.from_angle(TAU * i / 16.0 + ring * 0.13) * ring * Defs.TILE
-				var p_k: Vector2 = BroodRoot.snap(BroodNew.MAW, pr)
-				var p: Vector2 = BroodRoot.sym_snap(game, team, BroodNew.MAW, pr)
+				# (brood-ai-perf: BroodRoot.snap and sym_snap written out on the one cell pr snaps to: the same feet)
+				var cfr := BroodRoot.cell_for(BroodNew.MAW, pr)
+				var p_k: Vector2 = BroodRoot.feet_at(BroodNew.MAW, cfr)
+				var p: Vector2 = BroodRoot.feet_at(BroodNew.MAW, game.sym_rect(team, cfr, mfs))
 				var c: Vector2i = game.sym_rect(team, game.cell_of(p_k), Vector2i.ONE)
 				if not _nb_on_map(p_k) or not game._walkable(c) or game.region_of(c) != home:
 					continue
 				# (the ROOT checks: its footprint, on its side's swamp, its circle clear of the others' and of their plans)
 				# (or where the swamp is spreading to, 1 tile a second: it will be there when the grub is)
-				var soon := not BroodNew.maw_on_swamp(game, team, p) and BroodNew.swamp_coming(game, team, BroodRoot.rect_for(BroodNew.MAW, p).get_center())
+				var on := BroodNew.maw_on_swamp(game, team, p)
+				var soon := not on and BroodNew.swamp_coming(game, team, BroodRoot.rect_for(BroodNew.MAW, p).get_center())
 				# (quick no's first: off the swamp and not coming, or in another Rootmaw's circle, are place_problem's own
 				# no's, so the answer is the same; it only skips the footprint walk for them)
-				if not soon and not BroodNew.maw_on_swamp(game, team, p):
+				if not soon and not on:
 					continue
 				if _maw_circle_taken(p, m):
 					continue
@@ -3185,6 +3212,8 @@ func _nb_mature(q: Unit) -> void:
 		return
 	var each := MATURE_EACH * (2 if _nb_rich() else 1)          # (rich and egg-bound: food that no egg can take)
 	var n := 0
+	var used := -1
+	var keep := -1.0
 	for yk in Defs.NB["mature"]:
 		var mk := String(Defs.NB["mature"][yk])
 		if BroodNew.stage(q) < BroodNew.unit_stage(mk):
@@ -3199,9 +3228,21 @@ func _nb_mature(q: Unit) -> void:
 					or u.position.distance_to(_qp(q)) > 22.0 * Defs.TILE:
 				continue
 			var p := BroodMature.price(game, team, u.kind)
-			if _food() - int(p[0]) < MATURE_KEEP + _morph_keep or _spoils() - float(p[1]) < _nb_spoils_keep(q) or BroodMature.problem(u) != "":
+			if _food() - int(p[0]) < MATURE_KEEP + _morph_keep:
+				continue
+			# (brood-ai-perf: the spoils kept and the supply used worked out once, and again after each start (it spends):
+			# 60 young at the supply cap asked them 60 times, counting the units each time, 9-15 ms a think)
+			if keep < 0.0:
+				keep = _nb_spoils_keep(q)
+			if _spoils() - float(p[1]) < keep:
+				continue
+			if used < 0:
+				used = game.supply_used(team)
+			if BroodMature.problem(u, used) != "":
 				continue
 			BroodMature.start(u)
+			used = -1
+			keep = -1.0
 			n += 1
 			grown += 1
 

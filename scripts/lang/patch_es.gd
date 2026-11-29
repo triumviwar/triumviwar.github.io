@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.263": ["El ordenador de la Camada se traba mucho menos: las búsquedas que hace para elegir dónde crecen y echan raíces sus criaturas (el nido de un Sire, Tortugas Montículo, Rootmaws) son de 3 a 10 veces más rápidas, así que sus pensamientos ya no congelan el juego de 30 a 80 milisegundos. Toma exactamente las mismas decisiones que antes, comprobado jugada a jugada en partidas enteras (docs/brood_ai_perf.md)."],
 	"0.38.262": ["Ajustes > PANTALLA > IMAGEN DEL MENÚ PRINCIPAL: deja la pintura de la batalla, elige cualquier imagen de la campaña que ya viste en una misión (las que no viste siguen negras hasta que juegues la campaña) o ALEATORIA, una nueva cada vez que empieza el juego."],
 	"0.38.261": ["SEGUIR EN COLA CON SHIFT: clic derecho en uno de los nuestros para seguirlo, luego Shift + clic derecho en otro: cuando el primero muere siguen al segundo (y así). Lo mismo para el punto de reunión en nuestras unidades: Shift + clic derecho en más; cuando el seguido muere el punto pasa al siguiente, y las unidades nuevas siguen al primero con los demás en cola (un trazo tenue muestra la fila)."],
 	"0.38.260": ["EL CABALLO PASTANDO ya no es más grande que el mismo caballo quieto o caminando: sus imágenes pastando estaban dibujadas cerca de un tercio más grandes (sobre todo de lado)."],

@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.263", "items": [
+		"The Brood computer stutters far less: the searches it runs to choose where its creatures grow and root (a Sire's nest, Mound Turtles, Rootmaws) are 3 to 10 times quicker, so its thinks no longer freeze the game for 30 to 80 milliseconds. It makes exactly the same choices as before, checked move by move on whole games (docs/brood_ai_perf.md).",
+	]},
 	{"v": "0.38.262", "items": [
 		"Settings > DISPLAY > MAIN MENU PICTURE: keep the battle painting, pick any campaign picture you have already seen in a mission (the ones you haven't seen stay black until you play the campaign), or RANDOM, a new one each time the game starts.",
 	]},

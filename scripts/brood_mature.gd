@@ -49,7 +49,9 @@ static func more_supply(k: String) -> int:
 
 
 ## "" when unit u can start maturing now, else why not.
-static func problem(u: Unit) -> String:
+## `used`: side's supply_used if the caller has it (brood-ai-perf: the computer asks this of every young creature it has,
+## and the count walks every unit; -1 = count it here).
+static func problem(u: Unit, used := -1) -> String:
 	if u == null or u.dead:
 		return "Nothing to mature."
 	var m := mature_of(u.kind)
@@ -76,7 +78,7 @@ static func problem(u: Unit) -> String:
 	if float(g.players[u.team]["res2"]) < float(p[1]):
 		return "Not enough %s." % String(res[1]).to_lower()
 	var more := more_supply(u.kind)
-	if more > 0 and g.supply_used(u.team) + more > int(g.players[u.team]["cap"]):
+	if more > 0 and (used if used >= 0 else g.supply_used(u.team)) + more > int(g.players[u.team]["cap"]):
 		if int(g.players[u.team]["cap"]) >= g.max_supply(u.team):
 			return "Supply is maxed out."
 		return "Need more supply: root more Mound Turtles."

@@ -101,8 +101,8 @@ func done() -> void:
 func _main_nodes() -> int:
 	BroodLayout._sync(g)
 	var n := 0
-	for i in BroodLayout._comp.size():
-		if BroodLayout._comp[i] == BroodLayout._main:
+	for i in BroodLayout._inmain.size():
+		if BroodLayout._inmain[i] == 1:
 			n += 1
 	return n
 
@@ -117,8 +117,7 @@ func _rule() -> void:
 	var bad_ok := 0
 	var bad_no := 0
 	var base := _main_nodes()
-	_base_comp = BroodLayout._comp.duplicate()
-	_base_main = BroodLayout._main
+	_base_in = BroodLayout._inmain.duplicate()
 	var walkers: Array = g.units.filter(func(u: Unit) -> bool: return BroodLayout.walker(u, bt))
 	var mr := BroodLayout.main_region(g)
 	for y in range(2, Game.H - 4, 1):
@@ -186,14 +185,13 @@ func _open_round(c: Vector2i) -> bool:
 	return true
 
 
-var _base_comp := PackedInt32Array()
-var _base_main := -1
+var _base_in := PackedByteArray()          # (brood-ai-perf: 1 for a block of the open map, BroodLayout._inmain)
 
 
 func _was_main(nc: Vector2i) -> bool:
-	if _base_comp.is_empty():
+	if _base_in.is_empty():
 		return false
-	return _base_comp[g.idx(nc)] == _base_main
+	return _base_in[g.idx(nc)] == 1
 
 
 # ------------------------------------------------------------------ opening
