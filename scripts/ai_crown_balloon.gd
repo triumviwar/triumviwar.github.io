@@ -266,9 +266,22 @@ func aa_at(p: Vector2, extra := 0.0) -> float:
 ## Anti-air along a flight (sampled every 3 tiles).
 func aa_line(a: Vector2, b: Vector2) -> float:
 	var n := maxi(1, int(a.distance_to(b) / (3.0 * Defs.TILE)))
+	# (ai-perf-all, docs/ai_perf_all.md: where each anti-air unit is and how far it reaches, once for the whole line, not
+	# again at every point of it: the same sums, in the same order, as aa_at point by point; a balloon's route asked
+	# for a hundred lines of a dozen points, 1,300 looks over the whole list, 48 ms)
+	var ps: Array = []
+	for k in aa:
+		var e: Array = aa[k]
+		var pos: Vector2 = k.position if (k is Unit and is_instance_valid(k) and game.side_sees(team, k.position)) else e[0]
+		ps.append([pos, float(e[3]) + AA_MARGIN + 0.0, float(e[2])])
 	var v := 0.0
 	for i in n + 1:
-		v += aa_at(a.lerp(b, float(i) / float(n)))
+		var p := a.lerp(b, float(i) / float(n))
+		var w := 0.0
+		for q in ps:
+			if (q[0] as Vector2).distance_to(p) < float(q[1]):
+				w += float(q[2])
+		v += w
 	return v
 
 
