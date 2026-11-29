@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.281": ["El Sapo de la Niebla ahora lanza la lengua, suelta la niebla y muere mirando a todos lados (arte nueva en cuatro direcciones). Las nuevas animaciones del Raptor y del Bruto de las dos últimas versiones ahora se cargan en el juego (faltaban los archivos de importación)."],
 	"0.38.280": ["El Bruto ahora camina, embiste, ataca y muere mirando a todos lados (arte nueva en cuatro direcciones para cada una; antes solo existía la vista de lado)."],
 	"0.38.279": ["El Raptor ahora ataca, salta y muere mirando a todos lados (arte nueva del ataque al sureste, noreste y norte, del salto en cuatro direcciones y de la muerte en cuatro)."],
 	"0.38.278": ["Arte: el Rootmaw muerde hacia delante en todas las direcciones (noreste, norte y sur redibujados; el mordisco al sur tan grande como las vistas de lado); el caballo pastando te mira en la vista sur y gira tres cuartos en el sureste; el Raptor ataca de frente (sur)."],

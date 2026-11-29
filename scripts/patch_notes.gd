@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.281", "items": [
+		"The Mist Toad now lashes its tongue, breathes its fog and dies facing every way (new art in four facings). The new Raptor and Brute strips of the last two versions now load in the game (their import files were missing).",
+	]},
 	{"v": "0.38.280", "items": [
 		"The Brute now walks, charges, attacks and dies facing every way (new art in four facings for each; before, only the side view existed).",
 	]},

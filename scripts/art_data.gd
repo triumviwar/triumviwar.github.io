@@ -362,6 +362,7 @@ const BASE_UNITS := {
 		"harvest_se": 5,
 	}},
 	"raptor": {"cell": Vector2i(58, 30), "anchor": Vector2(29, 28), "frames": {
+		"idle_ne": 1,
 		"death_n": 5,
 		"death_ne": 5,
 		"death_se": 5,
@@ -1008,6 +1009,15 @@ const BASE_UNITS := {
 		"windup_se": 3,
 	}},
 	"mist_toad": {"cell": Vector2i(100, 82), "anchor": Vector2(50, 79), "frames": {
+		"death_s": 5,
+		"fog_n": 6,
+		"tongue_n": 6,
+		"fog_s": 6,
+		"death_ne": 5,
+		"death_se": 5,
+		"tongue_s": 6,
+		"fog_ne": 6,
+		"fog_se": 6,
 		"tongue_ne": 6,
 		"tongue_se": 6,
 		"death_e": 13,
