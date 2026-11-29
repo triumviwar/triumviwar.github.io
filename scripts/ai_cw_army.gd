@@ -27,6 +27,7 @@ extends RefCounted
 ## No unit numbers change. `-- cwarmy:off` plays the old army code (the "before" columns of the report).
 
 const CwBrood := preload("res://scripts/ai_cw_brood.gd")      # (clockwork-v-brood-coach-2)
+const HCw := preload("res://scripts/ai_harass_clockwork.gd")    # (ai-harass-clockwork)
 const WkB := preload("res://scripts/ai_wr1000_clockwork_brood.gd")      # (wr1000-clockwork-brood)
 const LOOK_FRESH := 75.0        # s: a report this old or newer is fresh
 const EDGE := 1.25              # the army goes out only worth this many times the reckoning
@@ -64,6 +65,8 @@ static var raid_size_mode := "off" if OS.get_cmdline_user_args().has("cwraidsize
 
 
 func sized_on() -> bool:
+	if raid_size_mode != "off" and HCw.raid_on(ai):
+		return true         # (ai-harass-clockwork `ahcwraid`: against every faction)
 	if raid_size_mode == "crown":
 		var f := _foe()
 		return f >= 0 and game.faction_of(f) == "crown"

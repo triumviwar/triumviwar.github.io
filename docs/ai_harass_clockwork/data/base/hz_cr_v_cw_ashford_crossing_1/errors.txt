@@ -1,0 +1,4 @@
+82 error lines
+   42  SCRIPT ERROR: Trying to cast a freed object.  at: <anonymous lambda> (res://scripts/ai_crown_layout.gd:65)
+   21  SCRIPT ERROR: Trying to assign invalid previously freed instance.  at: _start (res://scripts/ai_crown_layout.gd:375)
+   19  SCRIPT ERROR: Trying to assign invalid previously freed instance.  at: reserved (res://scripts/ai_expand_wall.gd:458)
