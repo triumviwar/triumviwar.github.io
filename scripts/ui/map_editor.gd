@@ -41,7 +41,8 @@ const MIXES := ["diag", "patch", "middle"]
 const MIX_NAMES := {"diag": "DIAGONAL", "patch": "PATCHES", "middle": "MIDDLE"}
 const BIOME_LIST := ["grass", "autumn", "desert", "snow", "marsh", "volcanic", "heath", "jungle", "canyon", "tundra",
 	"ashland", "pinewood", "steppe", "coast", "oldkingdom", "bog", "glowwood", "fall", "badlands",
-	"varzea", "highlands", "sertao"]                      # (the last three: Act 2's Brazil, docs/act2_terrain_art.md)
+	"varzea", "highlands", "sertao",                      # (Act 2's Brazil, docs/act2_terrain_art.md)
+	"savanna", "monsoon", "mangrove", "ice"]              # (Act 3's world, docs/act3_terrain_art.md)
 ## Biome names shown in capitals where plain to_upper() would read wrong.
 const BIOME_TITLES := {"oldkingdom": "OLD KINGDOM", "varzea": "VÁRZEA", "sertao": "SERTÃO"}
 const KIND_ORDER := ["trees", "rocks", "plants", "ruins", "buildings", "camp", "farm", "stores"]
@@ -524,7 +525,7 @@ static func biome_title(b: String) -> String:
 func _swatch(b: String) -> Texture2D:
 	var low: Array = MapGen.BIOMES[b]["low"]
 	var set_name: String = low[0]
-	var good: Array = TerrainData.GOOD.get(set_name, TerrainData2.GOOD.get(set_name, TerrainAct2.GOOD.get(set_name, [0])))
+	var good: Array = TerrainData.GOOD.get(set_name, TerrainData2.GOOD.get(set_name, TerrainAct2.GOOD.get(set_name, TerrainAct3.GOOD.get(set_name, [0]))))
 	var path := "res://assets/terrain/%s_%d.png" % [set_name, good[0]]
 	if not ResourceLoader.exists(path):
 		return null
