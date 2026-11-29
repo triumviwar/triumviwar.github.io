@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.277": ["Conquistas: Nove Tronos agora tem nove tronos, os verdes todos verdes; o porta-estandarte de Dois Contra Um veste o roxo da Coroa."],
 	"0.38.276": ["Conquistas: todas as 29 medalhas agora são pintadas (as outras 21 se juntaram às 8 primeiras)."],
 	"0.38.275": ["Conquistas: as 8 primeiras medalhas pintadas chegaram (as da campanha: A Coroa de Ferro, Todos os Caminhos, Entre Dois Fogos, Não Foi Assim, Ninguém Fica Para Trás, Trinta Segundos no Cais, Nenhuma Pedra Atirada, Pise Leve). As outras 21 ficam com a medalha provisória por enquanto."],
 	"0.38.274": ["O ESTUDO DA SERPENTE DE LATÃO (docs/serpent_study.md): por que a Serpente perde. O exército do computador do Mecanismo nunca levava suas Serpentes junto (elas ficavam em casa o jogo todo), e mesmo bem usada uma Serpente nova tem cerca de metade da força de Soldados-Relógio do mesmo preço; crescida com engrenagens pequenas, ela se iguala a eles. Nada muda nas suas partidas: as correções do computador e quatro versões de equilíbrio são chaves para o dono escolher."],

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.277": ["Logros: Nueve Tronos ya tiene nueve tronos, los verdes todos verdes; el abanderado de Dos Contra Uno viste el púrpura de la Corona."],
 	"0.38.276": ["Logros: las 29 medallas ya están pintadas (las otras 21 se suman a las 8 primeras)."],
 	"0.38.275": ["Logros: llegan las 8 primeras medallas pintadas (las de la campaña: La Corona de Hierro, Todos los Caminos, Entre Dos Fuegos, No Fue Así, Nadie Se Queda Atrás, Treinta Segundos en el Muelle, Ninguna Piedra Arrojada, Pisa Suave). Las otras 21 mantienen la medalla provisional por ahora."],
 	"0.38.274": ["EL ESTUDIO DE LA SERPIENTE DE LATÓN (docs/serpent_study.md): por qué pierde la Serpiente. El ejército del ordenador del Mecanismo nunca llevaba consigo sus Serpientes (se quedaban en casa toda la partida), e incluso bien usada una Serpiente nueva tiene cerca de la mitad de la fuerza de Soldados Reloj del mismo precio; crecida con engranajes pequeños, los iguala. Nada cambia en tus partidas: los arreglos del ordenador y cuatro versiones de equilibrio son interruptores para que el dueño elija."],

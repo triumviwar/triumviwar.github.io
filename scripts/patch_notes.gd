@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.277", "items": [
+		"Achievements: Nine Thrones now has nine thrones, all green ones green; Two Against One's standard bearer wears Crown purple.",
+	]},
 	{"v": "0.38.276", "items": [
 		"Achievements: all 29 badges are now painted (the other 21 joined the first 8).",
 	]},
