@@ -652,6 +652,98 @@ e01__a_op | General! The batteries are coming in. The machines are out of the ga
 e01__a_fought | The valley stood with you once against the machines, General. It walks with you now.
 e01__a_parley | Most of the valley stayed in their houses. They did not believe the machines would come down. A few of us came.
 
+# ---- tiago (7 lines)
+[ref refs/tiago_ref.wav]
+[pitch 0.0]
+# calm
+[exaggeration 0.5]
+[cfg 0.3]
+d05__ti_bell | They are out in the fields, Father. In this rain they will not hear it.
+d05__ti_w1 | Those are not jaguars, Father.
+d05__ti_in | Everyone from the fields is in the churchyard, Father. The children too.
+# urgent
+[exaggeration 0.7]
+[cfg 0.4]
+d05__ti_hamlet | My sister's family is there. They will have gone into the chapel.
+# grief
+[exaggeration 0.6]
+[cfg 0.2]
+d05__ti_found | They hid in the chapel all night. They prayed the whole time, my sister says.
+# calm
+[exaggeration 0.5]
+[cfg 0.3]
+d05__ti_back | They are in, Father. All we could find.
+d05__ti_choose | They ask you to choose, Father. They will do what you say.
+
+# ---- rider (6 lines)
+[ref refs/rider_ref.wav]
+[pitch 0.0]
+# urgent
+[exaggeration 0.7]
+[cfg 0.4]
+d09__ms_1 | From the Amazon frontier, General. The swarm is on the rivers.
+# calm
+[exaggeration 0.7]
+[cfg 0.3]
+d09__ms_left | It fed all season on the Tapajós. It is bigger than last year.
+d09__ms_burned | On the Tapajós it starved where the fields were burned. Everywhere else it fed.
+d09__ms_barra_held | Valadares holds the Barra. He asks for guns before the floods.
+d09__ms_barra_burned | Valadares holds the bluff at the Barra. The lower town is ash.
+d09__ms_lure | He says the lure worked once. Now the swarm comes to the smell of it.
+
+# ---- officer (11 lines)
+[ref refs/officer_ref.wav]
+[pitch 0.0]
+# calm
+[exaggeration 0.5]
+[cfg 0.3]
+d05__c_arrive | Captain Sobral, of the river fort. Your canoe reached us yesterday. We rode all night.
+d05__c_small | The Governor's purse is thin since Minas. I could bring only a few.
+d05__c_charge | My horsemen are drilled for the charge, if the fort gives them the time. A charge breaks the small ones like reeds.
+# shout
+[exaggeration 0.95]
+[cfg 0.3]
+d05__c_hatch | Shoot those birds down! They are not birds.
+# calm
+[exaggeration 0.5]
+[cfg 0.3]
+d05__c_sire | And that Sire beside her. My men call him the Lindqvist Sire. They say he came out of the doctor's cages.
+d05__c_cannot | We cannot hold this, Father. Not with these men. The fort can.
+d05__c_burn | Burn the fields and the granary, Father. Leave them nothing to eat.
+# shout
+[exaggeration 0.95]
+[cfg 0.3]
+d05__c_mother_dead | The big one in the flood is down! They come slower now.
+# urgent
+[exaggeration 0.7]
+[cfg 0.4]
+d10__c_gate | Senhor! Something moving in the trees west of the gate. We cannot see what.
+# shout
+[exaggeration 0.95]
+[cfg 0.3]
+d10__c_gate2 | At the gate again, Senhor! Canister!
+d10__c_last | We hold the gate, Senhor! Mind the island!
+
+# ---- officer_old (2 lines)
+[ref refs/officer_ref.wav]
+[pitch -0.8]
+# grief
+[exaggeration 0.6]
+[cfg 0.2]
+d09__c_arrive | General! Thank God. They came the same week, from both sides. We have not slept.
+# calm
+[exaggeration 0.5]
+[cfg 0.3]
+d09__c_relieved | The fort is yours, General. Its barracks, its foundry, its powder.
+
+# ---- townsman (1 lines)
+[ref refs/tiago_ref.wav]
+[pitch -1.5]
+# calm
+[exaggeration 0.5]
+[cfg 0.3]
+d01__w_hint | Father! The house with the shutters always closed: men go in at night and nobody comes out. I have marked it for you.
+
 # ---- tomasz_grown (1 lines)
 [ref refs/tomasz_ref.wav]
 [pitch -1.0]

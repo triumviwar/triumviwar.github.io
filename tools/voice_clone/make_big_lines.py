@@ -54,6 +54,13 @@ VOICES = {
     "fonseca": ("refs/fonseca_ref.wav", 0.0, 0.5),
     "morel": ("refs/morel_ref.wav", 0.0, 0.4),
     "rider": ("refs/rider_ref.wav", 0.0, 0.7),
+    "heir": ("refs/heir_ref.wav", 0.0, 0.45),           # Act 3 (2026-11-29): the young heir
+    "amaral": ("refs/amaral_ref.wav", 0.0, 0.5),       # Captain Rui Amaral, the sea captain
+    "kongo_king": ("refs/kongo_king_ref.wav", 0.0, 0.4),
+    "ethiopian_commander": ("refs/ethiopian_commander_ref.wav", 0.0, 0.45),
+    "nagasaki_clockmaker": ("refs/nagasaki_clockmaker_ref.wav", 0.0, 0.4),
+    "viceroy": ("refs/viceroy_ref.wav", 0.0, 0.4),     # the Viceroy of Goa
+    "governor": ("refs/governor_ref.wav", 0.0, 0.5),   # the governor of the southern colony
     "officer": ("refs/officer_ref.wav", 0.0, 0.5),       # Captain Sobral (d05), the captain of Obidos (d10)
     # Act 2 voices made from others (the owner's credits ran out 2026-11-28; pitch in semitones)
     "officer_old": ("refs/officer_ref.wav", -0.8, 0.5),  # Major Teixeira (d09)
@@ -79,7 +86,7 @@ SEED = ("valadares_angry_seed", "refs/explorer_ref.wav", 1.4, 0.3,
         "would not listen! Get the women to the canoes! Move!")
 ANGRY_TAGS = ("shout", "angry")
 # Voices whose reference changed: --all records every one of their lines again (Valadares had the explorer's voice).
-REVOICE = {"valadares"}
+REVOICE = {"valadares", "rider", "tiago", "officer", "officer_old", "townsman"}  # 2026-11-29: paid-account voices for the last four
 ORDER = ["ferrer", "lindqvist", "king", "hollweg", "valadares", "fairleigh", "ruggieri", "varenne", "jakob",
          "delorme", "benedito", "brother", "colonel", "machine", "captain", "pieter", "sergeant", "cardinal",
          "tomasz", "cardinal_dean", "printer", "weaver", "commissary", "guide", "teles", "joaquim", "volunteer", "assembly",

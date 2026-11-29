@@ -56,3 +56,14 @@ valadares       Valadares (2026-11-28, the owner's ElevenLabs takes "s50_sim75_v
           valadares_ref.wav = the 09:10:31 take (calm, 20 s), valadares_angry_ref.wav = the 09:10:57 "_1" take (the loudest of
           the three shouted takes). Picked by loudness, not by ear: swap in another take from that folder if one sounds better.
           (explorer_ref.wav is no longer his voice; the Chatterbox "valadares_angry_seed" is not made any more.)
+Designed 2026-11-28 in the owner's PAID ElevenLabs account (so the game may use them commercially); the first rider,
+tiago and officer were made in a free account and are replaced. Originals in art/audio_src/voices_batch3/:
+heir                The young heir (Act 3): Italian prince of about twenty, clear light baritone, unsure but steady.
+amaral              Captain Rui Amaral: Portuguese sea captain in his fifties, weathered, warm, humorous.
+kongo_king          The King of Kongo: older African Catholic king, grave and warm, deep and slow.
+ethiopian_commander An Ethiopian commander in his forties: proud, disciplined, firm and low.
+nagasaki_clockmaker The clockmaker of Nagasaki: old Japanese craftsman, gentle, exact, slightly hoarse.
+viceroy             The Viceroy of Goa: Portuguese nobleman in his sixties, tired, courtly.
+governor            The southern colony's governor: stiff British officer in his fifties, clipped and formal.
+rider               (redone) a young breathless dragoon.  tiago (redone) Brother Tiago, a young Brazilian catechist.
+officer             (redone) Captain Sobral, a tired Portuguese-Brazilian dragoon captain.
