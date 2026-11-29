@@ -864,6 +864,11 @@ func _resign(reply: bool) -> void:
 			b.take_damage(99999, null)
 
 
+## (bench-harass) one of the harass player's raiders (BenchRaid): the army, waves and errands leave it be.
+func bench_raider(u: Unit) -> bool:
+	return bench != null and bench.raid != null and bench.raid.has(u)
+
+
 ## (ai-opponent-review) THE BENCHMARK PLAYER'S LOOK (BenchHuman.tick): one place a look, all its parts at once. At home:
 ## workers, economy, building, research and production (and the horses); at the army: the scout, the raids' riders and
 ## the army. Abilities only for the average and good player; never the Hard computer's micro.
@@ -5362,6 +5367,8 @@ func scout_from_army() -> Unit:
 
 
 func _on_errand(u: Unit) -> bool:
+	if bench_raider(u):
+		return true             # (bench-harass: the harass player's raid squad, scripts/bench_raid.gd)
 	if u.order in ["courier", "overload", "board", "unload", "heal", "revive", "refit", "restock"]:
 		return true
 	if am.rearming.has(u):
