@@ -40,6 +40,7 @@ var macro = null                # (econ-coach-clockwork: scripts/ai_cw_macro.gd;
 
 const CwArmy := preload("res://scripts/ai_cw_army.gd")
 const CwBrood := preload("res://scripts/ai_cw_brood.gd")      # (clockwork-v-brood-coach-2, docs/clockwork_v_brood_coach_2.md)
+const HCw := preload("res://scripts/ai_harass_clockwork.gd")    # (ai-harass-clockwork, docs/ai_harass_clockwork.md)
 var army_g = null
 var harass_on := not OS.get_cmdline_user_args().has("cwharass:off")      # (clockwork-ai-v2: `-- cwharass:off` as 0.33.11)
 var mic: AICwMicro = null      # (clockwork-micro: the machines' own fight, scripts/ai_cw_micro.gd)
@@ -756,6 +757,7 @@ func _army_one() -> void:
 	# AIHarass.MAX_UNITS at once; the rest walk home with a plain move (ai_cw_army.FAR_PLAIN). The qa study's test_ai_harass
 	# [clock]: a lone Clock Soldier was attack-moved home and stood hitting a ROOTED Mound Turtle for 40 s.
 	var harass_ := hz()
+	HCw.tick(self)          # (ai-harass-clockwork: raids counted at each hall, the turret, the hit back)
 	if harass_on:
 		harass_.adopt_strays(army.filter(func(u: Unit) -> bool: return not army_g.defenders.has(u) and army_g.phase != "defend"))
 	harass_.tick()
@@ -774,6 +776,8 @@ func _army_gate(home: Array) -> bool:
 		return false          # (ai-fixes-a: with `cwraidsize` the push goes without the group, ai_cw_push._home_army)
 	if _sw() and swm().hold_attack():
 		return false
+	if HCw.gather_wait(self, home):
+		return false          # (ai-harass-clockwork `ahcwgather`: part of the army is still on its way)
 	return army_g.may_launch(home)
 
 

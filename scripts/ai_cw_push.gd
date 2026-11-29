@@ -20,6 +20,7 @@ extends RefCounted
 ## No cheating: it sees what its side sees (Game.is_visible_to) and knows where the enemy started (every computer does).
 
 const CwBrood := preload("res://scripts/ai_cw_brood.gd")      # (clockwork-v-brood-coach-2)
+const HCw := preload("res://scripts/ai_harass_clockwork.gd")    # (ai-harass-clockwork)
 const STEP := 200.0             # px the anchor walks at a time
 const FRONT_AT := 140.0         # the front is "at" the anchor within this
 const BACK_BAL := 120.0         # px the Ballistas stand behind the anchor
@@ -299,6 +300,7 @@ func _join() -> void:
 		else:
 			_order(u, anchor, true, 80.0)
 	var home := _home_army().filter(func(u: Unit) -> bool: return not joining.has(u))
+	home = HCw.joiners(ai, self, home)      # (ai-harass-clockwork `ahcwgather`: a real group, from the gathering point)
 	if home.is_empty() or ai._army_supply(home) < JOIN_SUPPLY:
 		return
 	if ai._threat() != Vector2.INF:

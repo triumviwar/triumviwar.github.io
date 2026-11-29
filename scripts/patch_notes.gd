@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.269", "items": [
+		"The Clockwork computer against raids (Normal and up): it no longer commits to an expensive build (Owls, Pendulums, the Heavy Works push) before its scout has read anything, and when raiders show up after it picked one it turns back to its balanced play once more; a small raid is met by a group its size against every faction (it was the Crown only) and a Clocktower raided twice gets one Ratchet Turret; its push waits until the army has gathered, and fresh units join a push as a group instead of a few at a time.",
+	]},
 	{"v": "0.38.268", "items": [
 		"The Crown and Clockwork computers stutter far less in long, big games: the Clockwork's search for its next Clocktower (and the gold expansion marks a Clockwork player sees) is 3 to 5 times quicker, the Crown's ramp wall and walled halls are planned about twice as fast, the Heavy Works and Escapement spots 2 to 4 times, and the small questions a computer asks hundreds of times a second (its own buildings, the nearest danger, the enemy) are worked out once a think. They make exactly the same choices as before, checked move by move on whole games (docs/ai_perf_all.md).",
 	]},

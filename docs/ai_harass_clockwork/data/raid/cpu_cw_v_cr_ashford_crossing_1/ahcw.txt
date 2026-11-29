@@ -1,0 +1,19 @@
+[01:28] P1 Crown's plan: optimal: reads NORMAL [a standard opening]: picks Timing attack (a timing attack)
+[02:43] P1 Crown's plan: optimal: reads GREEDY [no army and no production at its base]: keeps Timing attack (it switched once this stage already; Siege push waits)
+[03:00] P2 Clockwork's Clockwork: optimal: reads UNKNOWN [no read yet]: picks Heavy Works push (a siege to break its defences)
+[06:43] P2 Clockwork's Clockwork: push: push 1 goes out: 14 units, 21 supply, 1420 value { "clock_soldier": 11, "ballista": 2, "great_winder": 1 }
+[06:54] P1 Crown's plan: optimal: reads NORMAL [a standard opening]: keeps Timing attack (what it plays already answers it)
+[08:12] P2 Clockwork's Clockwork: push: push 2 goes out: 16 units, 29 supply, 2000 value { "ballista": 3, "great_winder": 1, "pendulum": 1, "clock_soldier": 10, "netter": 1 }
+[09:34] P1 Crown's plan: optimal: reads NORMAL [a standard opening]: keeps Timing attack (what it plays already answers it)
+[11:09] P2 Clockwork lays a Ratchet Turret by a hall raided 2 times
+[11:34] P2 Clockwork's Clockwork: army: the whole army defends the base (49 units, 4507, with its Winders) against a raid worth 892 at (70, 67)
+[12:40] P2 Clockwork's Clockwork: army: the whole army defends the base (46 units, 4140, with its Winders) against a raid worth 538 at (70, 67)
+[14:00] P2 Clockwork's Clockwork: army: the whole army defends the base (26 units, 2576, with its Winders) against a raid worth 794 at (67, 69)
+[14:07] P2 Clockwork lays a Ratchet Turret by a hall raided 2 times
+[15:31] P2 Clockwork's Clockwork: army: the whole army defends the base (1 units, 70, with its Winders) against a raid worth 981 at (71, 65)
+[15:52] P2 Clockwork's Clockwork: army: the whole army defends the base (2 units, 200, with its Winders) against a raid worth 180 at (98, 54)
+[16:50] P2 Clockwork's Clockwork: army: the whole army defends the base (11 units, 880, with its Winders) against a raid worth 300 at (97, 48)
+[17:09] P1 Crown's plan: optimal: reads DEFENSIVE [turrets or rooted defenders]: picks Siege push (a siege to break its defences)
+[17:57] P2 Clockwork's Clockwork: army: the whole army defends the base (32 units, 3335, with its Winders) against a raid worth 735 at (68, 69)
+[18:51] P2 Clockwork's Clockwork: army: the whole army defends the base (35 units, 3449, with its Winders) against a raid worth 647 at (66, 71)
+[19:53] P2 Clockwork's Clockwork: army: the whole army defends the base (59 units, 5498, with its Winders) against a raid worth 525 at (67, 69)

@@ -40,6 +40,7 @@ const GREEDY_CLOCK := {"timing": 3.0, "economy": 1.0, "balloon": 1.0}
 const BALLOON_V_CLOCK := 2.0
 const CwBrood := preload("res://scripts/ai_cw_brood.gd")      # (clockwork-v-brood-coach-2)
 const C1kB := preload("res://scripts/ai_crown_1k_brood.gd")    # (crown-1000-brood)
+const HCw := preload("res://scripts/ai_harass_clockwork.gd")    # (ai-harass-clockwork `ahcwflex`)
 static var BALLOON_SHARE_OFF := OS.get_cmdline_user_args().has("blshare:off")
 
 
@@ -374,6 +375,9 @@ func tick() -> void:
 	var due := game.clock >= DECIDE_BY or (unknown_t >= 0.0 and game.clock >= unknown_t + UNKNOWN_WAIT)
 	if picks.is_empty() and due and current == opening_plan:
 		var c := choose("NORMAL") if stage_of(game.clock) == "opening" else []
+		var hb: Array = HCw.blind_pick(self)
+		if not hb.is_empty():
+			c = hb              # (ai-harass-clockwork `ahcwflex`: no real read, no expensive build: the safe opening)
 		if c.is_empty():
 			c = ["balanced", "a normal game"]
 		_go(String(c[0]), String(c[1]), "UNKNOWN", "no read yet")
@@ -391,7 +395,9 @@ func _go(plan: String, why: String, read: String, saw: String) -> void:
 		return
 	# (survival: a rush read while it plays a greedy build or its own early rush, which has no wall gate and no line yet)
 	var survival := read == "AGGRESSIVE" and current in ["economy", "rush", "cs_rush"] and plan in ["balanced"] and not survival_used
-	if switched.has(st) and not survival:
+	var flexed: bool = switched.has(st) and not survival and HCw.extra_switch(self, read, plan)
+	# (ai-harass-clockwork `ahcwflex`: the read changed sharply: one switch more, back to Balanced)
+	if switched.has(st) and not survival and not flexed:
 		if not _held_said.has(st):
 			_held_said[st] = true
 			say("reads %s [%s]: keeps %s (it switched once this stage already; %s waits)" % [read, saw, plan_name(current), plan_name(plan)])
