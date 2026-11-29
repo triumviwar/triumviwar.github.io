@@ -115,3 +115,4 @@ static func low_stripes(ci: CanvasItem, fill: Rect2, f: float, a := 1.0) -> void
 ## (a setting changed)
 static func changed() -> void:
 	_cache.clear()
+	TeamIcon.changed()

@@ -2575,7 +2575,7 @@ func _faction_icon(f: String) -> Texture2D:
 	var p := "res://assets/icons/faction_%s.png" % Defs.base_faction(f)
 	if ResourceLoader.exists(p):
 		return load(p)
-	return load("res://assets/icons/%s.png" % Defs.FACTIONS[f].get("card", Defs.FACTIONS[f]["hall"]))
+	return TeamIcon.of_faction(load("res://assets/icons/%s.png" % Defs.FACTIONS[f].get("card", Defs.FACTIONS[f]["hall"])), f)      # (no owner: the faction's colour)
 
 
 func _colour_taken(c: int, except: int) -> bool:
@@ -3781,6 +3781,17 @@ func _resolve_colours(cfg: Dictionary) -> void:
 	if MapGen.MAPS.has(mid) or MapData.NAMED.has(mid):
 		for biome in MapGen.biome_of(mid).split("+"):
 			avoid += Defs.BIOME_AVOID.get(biome, [])
+	# THE FACTION'S OWN COLOUR FIRST (icons-team-colour, docs/qa_ui_review.md proposal 15): a slot left on its default
+	# ("Fits map") with a faction picked takes that faction's colour (Crown purple, Clockwork red, Brood green) while
+	# nobody has it; a mirror's second player, or a colour already taken, falls to the old pick below.
+	for sl in slots:
+		var f := String(sl.get("faction", "random"))
+		if int(sl["colour"]) != Defs.COLOUR_FITS_MAP or f == "random" or not Defs.FACTIONS.has(Defs.base_faction(f)):
+			continue
+		var own: int = TeamIcon.FACTION_SLOT.get(Defs.base_faction(f), -1)
+		if own >= 0 and not used.has(own):
+			sl["colour"] = own
+			used[own] = true
 	for sl in slots:
 		var c := int(sl["colour"])
 		if c >= 0:
