@@ -1365,7 +1365,7 @@ const AI_HYDRA_AT := 720.0        # s into the match before it links Hydras
 
 
 static func ai_on(ai) -> bool:
-	return Defs.gear_mode and ai.opt != null and not OS.get_cmdline_user_args().has("serpent:off")
+	return Defs.gear_mode and ai.opt != null and not OS.get_cmdline_user_args().has("serpent:off") and not Study.none_on(ai.team)
 
 
 ## OPTIMAL's Serpents (AIClockwork._produce): a few by matchup from a Heavy Works with a Mainspring, gears built into the

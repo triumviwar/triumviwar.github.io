@@ -62,7 +62,20 @@ enemies that cross it. Several Serpents can link into a Hydra with a head each.
 The Clockwork computer builds Serpents only on its OPTIMAL plan: two against the Clockwork, one against the Brood (after
 its Pendulums), and none against the Crown since ai-lessons (kccomp) dropped them there.
 
-GAMES_TODAY
+Traced in 20 games (10 against the Brood, 10 Clockwork mirrors; blocks base_brood and base_mirror):
+
+- **No push ever took a Serpent.** In 0% of the looks was a Serpent part of the computer's push. They spent 75 to 80%
+  of the game standing idle near home, and only 5% of it near a fight.
+- **They fought only what came to the base, one at a time.** A Serpent did 35 damage in its life against the Brood and
+  31 in the mirror, against 190 cogs and Tension spent on it (about 12 to 14 damage for every 100 spent on Serpents and
+  their gears).
+- **The computer kept buying new ones.** It wants one Serpent against the Brood and two against the Clockwork; each one
+  killed at home was bought again, new, with 6 gears: 15 Serpents in 10 games against the Brood, 29 in the mirror (of the
+  mirror's that died, half lived 20 seconds or less, made at a base under attack).
+- **The gears went into Serpents that never left home.** In the first mirror game traced (docs/serpent_study/games is
+  the data; the first trace was a trial run) one side grew a Hydra of three heads and 34 gears, 1,125 health, by 15:45.
+  It did no damage at all in the whole game: it stood idle at home 107 of its 157 looks. Seven Hydras were made in the
+  ten mirror games; none went out.
 
 ### In the lab
 
@@ -161,7 +174,51 @@ fixed side against the old one).
 - **`serpkeep`: the computer keeps making its Serpents against the Crown** though ai-lessons' kccomp dropped them (to
   measure Serpents used well there, with the rest of kccomp's army kept).
 
-GAMES_FIX
+### The switches in real games
+
+Ten games a block, the same ten pairings as the block they are compared with (the first line of each matchup). "g" is
+the log of the two sides' score at 20:00 (income earned plus twice the army; a beaten side's counted a quarter), so +0.3
+means about a third ahead. "Better" and "worse" count the games against the same pairing in the first block.
+
+Against the Brood:
+
+| Block | won / led / behind / lost | g | paired v today | Serpents made | damage a Serpent | in the push | near a fight |
+|---|---|---|---|---|---|---|---|
+| today | 3 / 2 / 2 / 3 | +0.14 | | 15 | 35 | 0% | 5% |
+| serpfront | 3 / 1 / 2 / 4 | -0.14 | -0.28 (t -0.6), 3 better, 6 worse | 24 | 81 | 33% | 31% |
+| serpfront + serpgrow | GROW_BROOD_ROW |
+| no Serpents at all (serpnone) | 2 / 1 / 4 / 3 | -0.27 | -0.40 (t -1.1), 3 better, 4 worse | 0 | | | |
+| serpfront + balance 2 | BAL2_BROOD_ROW |
+
+The Clockwork mirror ("our" side switched, the other side as today):
+
+| Block | won / led / behind / lost | g | paired v today | Serpents made | damage a Serpent | in the push | near a fight |
+|---|---|---|---|---|---|---|---|
+| today | 6 / 0 / 0 / 3 (1 even) | +0.75 | | 29 | 31 | 0% | 5% |
+| serpfront | 4 / 1 / 0 / 5 | -0.17 | -0.92 (t -0.8), 4 better, 5 worse | 38 | 265 | 76% | 28% |
+| serpfront + serpgrow | 2 / 1 / 1 / 5 (1 even) | -0.71 | -1.46 (t -1.7), 4 better, 6 worse | 52 | 89 | 8% | 18% |
+| no Serpents at all (serpnone) | 5 / 0 / 2 / 3 | +0.32 | -0.43 (t -0.4), 4 better, 5 worse | 0 | | | |
+
+(In the mirror "today" our side won 6 of 10 with nothing switched: the mirror's pairings lean one way, and one game
+swings g by 2 or 3 either way. Only the paired differences mean anything there, and none is beyond the noise.)
+
+What the games say:
+
+- **serpfront does what it should.** The Serpents now go out with the army (33% of the looks against the Brood, 76% in
+  the mirror) and do 2 to 9 times the damage (35 to 81 a Serpent against the Brood, 31 to 265 in the mirror; for every
+  100 spent on them, 14 to 39 and 12 to 138).
+- **But the games are not better.** Against the Brood 6 of 9 pairings were worse, in the mirror 5 of 9; both within the
+  noise. Sent out, a new Serpent dies sooner (median life 80 s against 160 against the Brood, 40 s in the mirror) and the
+  computer buys another: 24 against 15, 38 against 29. At its price a new Serpent trades badly, and trading more of
+  them does not win games.
+- **serpgrow** keeps them home until they have 12 gears, so few go out (2% and 8% of the looks): against the Brood it is
+  about today's game (+0.23, t 0.5); in the mirror it was the worst block (-1.46, t -1.7, still within the noise: the
+  mirror's games swing widely), with many more Serpents bought (52).
+- **Making none at all** (serpnone) is no better either (-0.40 and -0.43, within the noise). The computer makes only
+  one or two Serpents: whatever it does with them, they are too few to change a game.
+- Against the Crown the computer makes no Serpent since ai-lessons (kccomp), and the lab says Serpents used well still
+  lose there (the Crown's Musketeers and Horsemen keep away from a melee unit): no real games were run against the Crown
+  (see Claude's choices).
 
 ## 4. The numbers: four balance versions (switches, all off)
 
@@ -208,7 +265,12 @@ RECOMMENDATION
 6. In the mirror blocks only "our" side gets the switches (`:t<n>`), so the fixed computer plays the old one.
 7. GROW_AT, the gears a Serpent must have before the push takes it with serpgrow, is 12 (a guess between new, 6, and
    full, 16).
-8. serpkeep and the measuring metas (the Serpent's bites and damage, kept on the unit for the traces) change nothing
+8. No real games were run against the Crown. The computer makes no Serpent there today (ai-lessons' kccomp), so
+   "today" there has none; testing Serpents used well against the Crown in games (`serpkeep:on serpfront:on`) was
+   planned and dropped for machine time (two cores, about 11 minutes a game): the lab already shows Serpents used well
+   losing to the Crown's armies (12 for new ones, 16 for full ones, against Clock Soldiers' 16). The switches are there
+   to run it.
+9. serpkeep and the measuring metas (the Serpent's bites and damage, kept on the unit for the traces) change nothing
    in a game.
 
 ## Still to make (stand-ins today)

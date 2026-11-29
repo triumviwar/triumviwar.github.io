@@ -8,6 +8,7 @@ extends RefCounted
 ##   serpgrow    with serpfront: the push takes a Serpent only once it has GROW_AT (12) gears; a new one stays home and
 ##               takes gears first (a new Serpent sent out died in 20-70 s doing little; grown ones fight as well as
 ##               Clock Soldiers in the lab)
+##   serpnone    the computer makes no Serpent at all (`serpent:off` for one side only: a mirror's)
 ##   serpkeep    the computer keeps making its Serpents against the Crown though ai-lessons' kccomp (the Clockwork's army
 ##               v the Crown) drops them: to measure Serpents used well there, the rest of kccomp's army kept
 ## Switches: `serp<name>:off` / `serp<name>:on`.
@@ -56,6 +57,11 @@ static func front_ok(u: Unit, team := -1) -> bool:
 	if _sw("grow", team) and BrassSerpent.gears(u).size() < GROW_AT:
 		return false
 	return true
+
+
+## (serpnone) the computer makes no Serpent (as `serpent:off`, but for one side: `serpnone:t<n>`)
+static func none_on(team := -1) -> bool:
+	return _sw("none", team)
 
 
 static func keep_on(team := -1) -> bool:
