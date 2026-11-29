@@ -8551,6 +8551,16 @@ func can_lead() -> bool:
 	return Defs.LEADERS.has(kind) and aboard == null and not dead and not off_field
 
 
+## Can he take a horse by the reins at all: a man who leads (can_lead), or a rider (one spare horse at his side).
+func can_rein() -> bool:
+	return can_lead() or (is_mounted() and aboard == null and not dead and not off_field)
+
+
+## How many horses he can lead: a man on foot (or a Messenger) HORSES.lead_max, a rider HORSES.rider_lead.
+func lead_max() -> int:
+	return int(Defs.HORSES["lead_max"]) if Defs.LEADERS.has(kind) else int(Defs.HORSES["rider_lead"])
+
+
 ## Can this man get on a horse (Defs.MOUNTS)?
 func can_mount() -> bool:
 	return Defs.MOUNTS.has(kind) and aboard == null and not dead and not off_field
@@ -8595,9 +8605,9 @@ func nearest_free_horse(tiles: float, skip: Array = []) -> Unit:
 
 ## Walk over to a horse and take it by the reins (it then follows him).
 func cmd_lead(h) -> bool:
-	if not can_lead() or not horse_free_for(h, self) or (h as Unit).leader == self:
+	if not can_rein() or not horse_free_for(h, self) or (h as Unit).leader == self:
 		return false
-	if led.size() >= int(Defs.HORSES["lead_max"]):
+	if led.size() >= lead_max():
 		return false
 	_reset_work()
 	order = "lead"
@@ -8621,7 +8631,7 @@ func _lead_run(delta: float) -> Vector2:
 		if not _next_order():
 			cmd_stop()
 		return Vector2.ZERO
-	if not horse_free_for(h, self) or led.size() >= int(Defs.HORSES["lead_max"]):
+	if not horse_free_for(h, self) or led.size() >= lead_max():
 		if not _next_order():
 			cmd_stop()
 		return Vector2.ZERO

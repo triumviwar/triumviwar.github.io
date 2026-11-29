@@ -10744,7 +10744,7 @@ func _smart_choice(us: Array, p: Vector2, force_move: bool) -> Array:
 		if site:
 			e = site
 	if e != null and (e.team == us[0].team or loose_horse(e)):
-		if e is Unit and e.kind == "horse" and us.any(func(u: Unit) -> bool: return u.can_mount() or u.can_lead()):
+		if e is Unit and e.kind == "horse" and us.any(func(u: Unit) -> bool: return u.can_mount() or u.can_rein()):
 			return [Color(0.9, 0.8, 0.5), "other"]
 		if e is Unit and Defs.HARNESSED.has(e.kind) and e.team_room() and us.any(func(u: Unit) -> bool: return not u.led.is_empty()):
 			return [Color(0.9, 0.8, 0.5), "other"]
@@ -11985,7 +11985,7 @@ func _horse_command(us: Array, e, p: Vector2, queued: bool) -> bool:
 		return false
 	if e is Unit and e.kind == "horse":
 		var mounts: Array = us.filter(func(u: Unit) -> bool: return u.can_mount() and not u.is_worker() and Unit.horse_free_for(e, u))
-		var leaders: Array = us.filter(func(u: Unit) -> bool: return u.can_lead() and (u.is_worker() or mounts.is_empty()) and u.lead_count() < int(Defs.HORSES["lead_max"]) and Unit.horse_free_for(e, u))
+		var leaders: Array = us.filter(func(u: Unit) -> bool: return u.can_rein() and (u.is_worker() or mounts.is_empty()) and u.lead_count() < u.lead_max() and Unit.horse_free_for(e, u))
 		var who: Array = mounts if not mounts.is_empty() else leaders
 		if who.is_empty():
 			return false
@@ -12024,10 +12024,10 @@ func lead_order(list: Array) -> int:
 	var taken: Array = []
 	var n := 0
 	for u in list:
-		if not (u is Unit) or not u.can_lead():
+		if not (u is Unit) or not u.can_rein():
 			continue
 		var first := true
-		while u.lead_count() < int(Defs.HORSES["lead_max"]):
+		while u.lead_count() < u.lead_max():
 			var h: Unit = u.nearest_free_horse(float(Defs.HORSES["fetch"]), taken + u.led)
 			if h == null:
 				break

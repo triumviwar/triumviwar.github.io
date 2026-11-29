@@ -4757,10 +4757,10 @@ func _shift_queueable(list: Array) -> void:
 ## Horse commands for the men (LEAD, RELEASE, MOUNT, DISMOUNT) and for guns and wagons
 ## (RELEASE HORSE, HARNESS) in the selection.
 func _horse_buttons(list: Array, units: Array) -> void:
-	var leaders := units.filter(func(u: Unit) -> bool: return u.can_lead())
-	var near := _free_horse_near(leaders.filter(func(u: Unit) -> bool: return u.lead_count() < int(Defs.HORSES["lead_max"])), true) if not leaders.is_empty() else false
-	if not near and not leaders.is_empty() and leaders.all(func(u: Unit) -> bool: return u.kind == "winder" and u.led.is_empty()):
-		leaders = []          # (a Winder's card: LEAD only when a loose horse is near; it was always there, greyed: playtest 2026-11-21)
+	var leaders := units.filter(func(u: Unit) -> bool: return u.can_rein())
+	var near := _free_horse_near(leaders.filter(func(u: Unit) -> bool: return u.lead_count() < u.lead_max()), true) if not leaders.is_empty() else false
+	if not near and not leaders.is_empty() and leaders.all(func(u: Unit) -> bool: return (u.kind == "winder" or not Defs.LEADERS.has(u.kind)) and u.led.is_empty()):
+		leaders = []          # (a Winder's or a rider's card: LEAD only when a free horse is near; it was always there, greyed: playtest 2026-11-21)
 	if not leaders.is_empty():
 		list.append(["horse_lead", "LEAD", func() -> void:
 			var n := game.lead_order(game.selected_units())

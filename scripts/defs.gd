@@ -1856,7 +1856,7 @@ const LIGHT_ART := {"cuirassier": "horseman"}
 ## the same chance. A raised rider walks back to his own loose horse within `bolt_back` tiles.
 ## (Tests override the two chances with Unit.bolt_force: Defs are read-only.)
 const HORSES := {"wander": 34.0,
-	"at_building": 2.0, "lead_max": 3, "guard": 2.0, "steal": 26.0, "mount": 1.5, "dismount": 1.0,
+	"at_building": 2.0, "lead_max": 3, "rider_lead": 1, "guard": 2.0, "steal": 26.0, "mount": 1.5, "dismount": 1.0,
 	"quick": 0.8, "dragoon_reload": 1.3, "scan": 0.5, "fetch": 8,
 	"team_max": 4, "team_speed": 0.12, "team_hit": 0.3, "near_breeder": 4.0,
 	"bolt_ranged": 0.4, "bolt_melee": 0.25, "bolt_hp": 0.2, "bolt_tiles": [5.0, 7.0], "bolt_speed": 1.4,
@@ -1868,6 +1868,9 @@ const NEUTRAL_CLOTH := Color(0.86, 0.85, 0.80)
 const MOUNTS := {"labourer": "messenger", "musketeer": "dragoon", "dismounted": "cuirassier", "missionary": "mounted_missionary"}
 const FOOT := {"messenger": "labourer", "dragoon": "musketeer", "cuirassier": "dismounted", "mounted_missionary": "missionary"}
 ## Men who can lead horses by the reins (and the Clockwork's Winders).
+## (owner 2026-11-29: "We should be able to leash horses and conduct them with mounted units") a man on a horse
+## (Horseman, Dragoon, mounted Missionary...) takes one spare horse by the reins too: Unit.can_rein / lead_max,
+## HORSES.rider_lead. Only by the player's orders: the computer's haulers keep to LEADERS (Unit.can_lead).
 const LEADERS := ["labourer", "musketeer", "dismounted", "messenger", "winder", "gun_crewman"]
 ## Units drawn by a horse: without one (RELEASE HORSE) they stand where they are.
 const HARNESSED := ["cannon", "mortar", "powder_wagon"]
