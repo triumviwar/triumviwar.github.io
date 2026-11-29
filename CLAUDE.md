@@ -26,6 +26,15 @@
 
 ## Current work
 
+- ACHIEVEMENTS (owner 2026-11-29 "Keep all 29 achievements"; job achievements, branch achievements,
+  docs/achievements.md): scripts/achievements.gd Achievements (the list, the rules as pure judge_* functions, the file
+  user://achievements.json apart from saves/campaign, Steam setAchievement/storeStats + push at start, the banner),
+  scripts/ui/ach_badge.gd AchBadge (stand-in medal in code, the owner's art/achievements/<id>.png via
+  tools/import_achievements.py, black and white when locked); hooks in Main.start/_on_end, CampaignMenu.mission_end,
+  Game (unit died, building lost, trained, tick, out of powder), BroodNew._hatch, Unit wind, GreatWinder.take,
+  MarchingBand.solo, AI._resign, WWWar (home/home_lost/fell_by, check_win), TournamentPage._champion, StillGallery.mark.
+  Only real games (no demo, replay, editor, sandbox, spectator, cmdline switch). Page OFFLINE > ACHIEVEMENTS and
+  Settings > OTHER. Tests tools/test_achievements.gd; pictures tools/shot_achievements.gd. 11 Claude's choices.
 - JOBS STARTED 2026-11-29 03:45 (cloud, each its own branch, merge on "DONE: <job>:"): brood-ai-perf (Brood computer
   faster, same decisions); bench-harass (a practice player in the owner's style: early rider raids at workers, BenchHuman
   strength "harass", docs/bench_harass.md); then at 06:30 ai-harass-crown / ai-harass-clockwork / ai-harass-brood (each
