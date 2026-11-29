@@ -109,6 +109,7 @@ class Portrait extends Control:
 		who_name = nm
 		colour = col
 		tex = load(path) if path != "" and ResourceLoader.exists(path) else null
+		tex = TeamIcon.tinted(tex, col)        # (a NEW card's unit or building icon in its side's colour: icons-team-colour)
 		queue_redraw()
 
 	func _draw() -> void:

@@ -3946,7 +3946,7 @@ func _draw_panel(font: Font) -> void:
 	var sel: Array = game.selection.filter(func(e: Entity) -> bool: return is_instance_valid(e) and not e.dead)
 	if sel.size() == 1:
 		var e: Entity = sel[0]
-		var icon := _unit_icon(e)
+		var icon := _owned_icon(e)
 		var pr := Rect2(r.position + Vector2(10, 10), Vector2(68, 68))
 		_portrait_one = {"rect": pr, "e": e}        # (its tooltip: the full text and the stats, _portrait_tip)
 		UiStyle.draw_button(_ci, pr.grow(2), false, false)
@@ -4369,7 +4369,7 @@ func _draw_panel(font: Font) -> void:
 			for i in ps.size():
 				if not is_instance_valid(ps[i]):
 					continue
-				var pic := _icon(ps[i].kind)
+				var pic := team_icon(ps[i].kind, e.team)
 				var pqr := Rect2(_pass_icon_x(r, ps.size(), i), r.position.y + 6, 22, 22)
 				UiStyle.draw_button(_ci, pqr.grow(1), false, false)
 				if pic:
@@ -4402,7 +4402,7 @@ func _draw_panel(font: Font) -> void:
 			var q: Array = shq[0]
 			var pend: Array = shq[1]
 			for i in q.size():
-				var ic := _icon(_research_icon(String(q[i]).substr(1)) if Building.is_research(q[i]) else (_queue_icon(e as Building, i) if i < (e as Building).queue.size() else String(q[i])))
+				var ic := team_icon(_research_icon(String(q[i]).substr(1)) if Building.is_research(q[i]) else (_queue_icon(e as Building, i) if i < (e as Building).queue.size() else String(q[i])), e.team)
 				var qr := Rect2(r.end.x - 44 - (q.size() - 1 - i) * 40, r.position.y + 8, 36, 36)
 				var waiting: bool = i < pend.size() and bool(pend[i])
 				if e.team == game.human and not game.spectating():
@@ -4729,6 +4729,16 @@ func _unit_icon(e: Entity) -> Texture2D:
 	return icon
 
 
+## _unit_icon in its owner's team colour (icons-team-colour: the portraits' painted team red, TeamIcon).
+func _owned_icon(e: Entity) -> Texture2D:
+	return TeamIcon.tinted(_unit_icon(e), game.team_colour(e.team) if e.team >= 0 else Color.RED)
+
+
+## Icon `name` painted in side t's team colour (a kind's portrait; other icons as they are).
+func team_icon(name: String, t: int) -> Texture2D:
+	return TeamIcon.tinted(_icon(name), game.team_colour(t) if t >= 0 else Color.RED)
+
+
 ## The instant buttons of a unit card that wait their turn when Shift is held: each man
 ## gets the button as an order behind his move or attack, and runs it when he gets there
 ## (the button works on the selection, so it runs with just that man selected).
@@ -4903,7 +4913,7 @@ func _draw_sel_icons(sel: Array, r: Rect2, per_row: int) -> void:
 		_portraits.append({"rect": ir, "e": e, "it": it})
 		if Settings.pc() and ir.has_point(_mouse()):
 			_ci.draw_rect(ir.grow(2), UiStyle.TRIM_DIM, false, 1.0)
-		var ic := _unit_icon(e)
+		var ic := _owned_icon(e)
 		if it.has("type"):
 			_ci.draw_rect(ir.grow(1), Color(0, 0, 0, 0.45))
 			if ic:
@@ -5371,6 +5381,14 @@ func _all_buttons() -> Array:
 	return _buttons_extra + extra + _card_buttons
 
 
+## Whose colour the card's train/build buttons take: the selection's owner (a spectator looking at a side), else ours.
+func _card_team() -> int:
+	for e in game.selection:
+		if is_instance_valid(e) and (e as Entity).team >= 0:
+			return (e as Entity).team
+	return game.human
+
+
 func _draw_card(font: Font) -> void:
 	if game.over and not game.map_view:
 		return
@@ -5381,7 +5399,7 @@ func _draw_card(font: Font) -> void:
 		var it: Array = bt["item"]
 		var br: Rect2 = bt["rect"]
 		var enabled: bool = it[3]
-		var ic := _icon(String(LURE_ICON.get(it[0], it[0])))     # (a Sire's button: his lure)
+		var ic := team_icon(String(LURE_ICON.get(it[0], it[0])), _card_team())     # (a Sire's button: his lure; a kind in its owner's colour)
 		var hov := br.has_point(hover)
 		var on := String(it[1]).begins_with("> ")
 		var pushed := _card_flash != "" and String(it[1]).trim_prefix("> ").trim_prefix("~ ") == _card_flash

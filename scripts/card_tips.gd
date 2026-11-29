@@ -73,12 +73,12 @@ static func chips(g: Game, e: Entity) -> Array:
 			out.append({"icon": "", "pic": pic("egg"), "text": "%d/%d" % [int(q.nb.get("eggs", 0)), BroodNew.eggs_max(q)], "title": "Eggs",
 				"col": Color(0.85, 1.0, 0.55) if int(q.nb.get("eggs", 0)) > 0 else Color(1.0, 0.55, 0.45),
 				"tipf": func() -> Dictionary: return EggTip.tip(g, q)})
-			out.append({"icon": "", "pic": pic("grub"), "text": "%d" % mother_grubs(g, q.team)[0], "title": "Grubs bringing food",
+			out.append({"icon": "", "pic": TeamIcon.tinted(pic("grub"), g.team_colour(q.team)), "text": "%d" % mother_grubs(g, q.team)[0], "title": "Grubs bringing food",
 				"tipf": func() -> Dictionary: return mother_food_tip(g, q)})
 		elif BroodNew.is_source(u) and (u.kind == BroodNew.PILE or BroodNew.rooted(u)):
 			var L := WorkerLabels.layout(g, u)
 			if not L.is_empty() and String(L["count"]) != "":
-				out.append({"icon": "", "pic": pic("grub"), "text": String(L["count"]), "title": "Grubs", "col": L["col"], "crew_of": u,
+				out.append({"icon": "", "pic": TeamIcon.tinted(pic("grub"), g.team_colour(u.team if u.team >= 0 else g.human)), "text": String(L["count"]), "title": "Grubs", "col": L["col"], "crew_of": u,
 					"tipf": func() -> Dictionary: return WorkerLabels.tip(g, u)})
 			out.append({"icon": "", "pic": res_pic("food"), "dot": FOOD, "text": "%d" % int(float(u.nb.get("food", 0.0))), "title": "Food",
 				"tipf": func() -> Dictionary: return WorkerLabels.tip(g, u)})
@@ -99,14 +99,14 @@ static func chips(g: Game, e: Entity) -> Array:
 		var L2 := WorkerLabels.layout(g, b)
 		if not L2.is_empty() and String(L2["count"]) != "":
 			var ttl := String(WorkerLabels.WORDS.get(b.kind, "HAULERS" if b.haul_cap() > 0 else "WORKERS")).capitalize()
-			out.append({"icon": "", "pic": pic(worker), "text": String(L2["count"]), "title": ttl, "col": L2["col"], "crew_of": b,
+			out.append({"icon": "", "pic": TeamIcon.tinted(pic(worker), g.team_colour(b.team)), "text": String(L2["count"]), "title": ttl, "col": L2["col"], "crew_of": b,
 				"tipf": func() -> Dictionary: return WorkerLabels.tip(g, b)})
 	elif b.kind == "horse_breeder":
 		var hall := home_hall(g, b)
 		if hall != null:
 			var L3 := WorkerLabels.layout(g, hall)
 			if not L3.is_empty():
-				out.append({"icon": "", "pic": pic("labourer"), "text": String(L3["count"]), "title": "Haulers", "col": L3["col"], "crew_of": hall,
+				out.append({"icon": "", "pic": TeamIcon.tinted(pic("labourer"), g.team_colour(b.team)), "text": String(L3["count"]), "title": "Haulers", "col": L3["col"], "crew_of": hall,
 					"tipf": func() -> Dictionary: return WorkerLabels.tip(g, hall) if is_instance_valid(hall) and not hall.dead else {}})
 	var res := {"farm": ["Soil", SOIL, "soil"], "powder_mill": ["Saltpetre", SALT, "saltpetre"], Defs.GEAR_PRESS: ["Brass", BRASS, "brass"],
 		"mainspring": ["Spring life", SPRING, "tension"]}

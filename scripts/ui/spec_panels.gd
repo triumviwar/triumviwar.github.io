@@ -461,7 +461,7 @@ func _draw_prod(br: Rect2) -> void:
 			hud._ci.draw_rect(r, Color(0, 0, 0, 0.35))
 			if it.size() > 4:
 				(_hits["prod"] as Array).append([r, {"panel": "prod", "t": t, "key": String(it[4]), "e": it[3], "f": float(it[1])}])
-			var ic: Texture2D = hud._icon(String(it[0]))
+			var ic: Texture2D = hud.team_icon(String(it[0]), t)       # (in the side's own colour: icons-team-colour)
 			if ic:
 				hud._ci.draw_texture_rect(ic, r, false, Color.WHITE if float(it[1]) >= 0.0 else Color(1, 1, 1, 0.55))
 			if float(it[1]) >= 0.0:
@@ -606,7 +606,7 @@ func _draw_army(br: Rect2) -> void:
 				hud._ci.draw_rect(Rect2(r.position.x - SEP * 0.5 - 2, r.position.y + 4, 1, ICON - 8), Color(1, 1, 1, 0.25))
 			last_k = String(e[4])
 			(_hits["army"] as Array).append([r, {"panel": "army", "t": t, "key": String(e[2][0]), "bld": bool(e[3]), "it": e[2]}])
-			_icon_count(r, e[2], bool(e[3]))
+			_icon_count(r, e[2], bool(e[3]), t)
 		y += (0.0 if fl.is_empty() else float(fl.back()[1]) + ICON_ROW) + 6.0
 		shown += 1
 	if shown < teams.size():
@@ -614,9 +614,9 @@ func _draw_army(br: Rect2) -> void:
 
 
 ## An icon with its count; a building kind going up: dimmer, with the bar of the furthest along.
-func _icon_count(r: Rect2, it: Array, bld: bool) -> void:
+func _icon_count(r: Rect2, it: Array, bld: bool, t := -1) -> void:
 	hud._ci.draw_rect(r, Color(0, 0, 0, 0.35))
-	var ic: Texture2D = hud._icon(String(it[0]))
+	var ic: Texture2D = hud.team_icon(String(it[0]), t)       # (in the side's own colour: icons-team-colour)
 	var done: int = int(it[1])
 	var going: int = int(it[2]) if bld else 0
 	if ic:

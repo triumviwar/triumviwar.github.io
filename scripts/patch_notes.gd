@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.273", "items": [
+		"THE ICONS TAKE THE TEAM COLOUR: the pictures of units and buildings (your selection and an enemy's, the train and build buttons, the production queues, the spectator's panels, the campaign's NEW cards) show their owner's colour where they were always red (the Musketeer's coat, the Raptor's crest, the Barracks' banner); roofs, open mouths, fire and the red of the STOP sign stay as painted, and colour-blind help repaints them too. Where nobody owns the thing (the SANDBOX's lists) its picture takes the faction's colour, and a skirmish player left on FITS MAP now plays in his faction's own colour (Crown purple, Clockwork red, Brood green) when nobody else has it.",
+	]},
 	{"v": "0.38.272", "items": [
 		"REPORT A PROBLEM IN A PICTURE: every painting of the campaign (a mission's opening and ending, a line's picture, a briefing, a debrief) has a small flag at its top right. Press it and the show waits while you mark what looks wrong: draw a box, an oval or a free outline round it, pick the kind of problem (an extra or missing limb, hands, a face, a weapon, a uniform or colour, something from the wrong age, lettering, a creature's body, the scale) and write what it should be instead. SAVE REPORT keeps it on your device, COPY REPORT copies it to post on our Discord with the saved picture: nothing is sent by itself. Settings > DISPLAY > SHOW PICTURE REPORT BUTTON hides the flag.",
 	]},

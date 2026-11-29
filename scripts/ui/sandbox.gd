@@ -121,7 +121,7 @@ func _build() -> void:
 		var b := Button.new()
 		b.custom_minimum_size = Vector2(0, 60)
 		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		b.icon = load("res://assets/icons/%s.png" % k) if ResourceLoader.exists("res://assets/icons/%s.png" % k) else null
+		b.icon = TeamIcon.of_faction(load("res://assets/icons/%s.png" % k), _tab) if ResourceLoader.exists("res://assets/icons/%s.png" % k) else null     # (no owner yet: the faction's colour)
 		b.add_theme_constant_override("icon_max_width", 52)
 		b.alignment = HORIZONTAL_ALIGNMENT_LEFT
 		b.text = "  " + (Defs.UNITS[k]["name"] if Defs.UNITS.has(k) else Defs.BUILDINGS[k]["name"])
