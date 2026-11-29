@@ -63,8 +63,8 @@ The rules for every one:
 
 ## Hidden (secret until earned)
 
-28. **The Thirteenth Hour.** Stop the Perpetual before it strikes in the prologue (it cannot be done; the
-    achievement is for holding it to the very last second of the countdown).
+28. **The Last Stroke.** In the Thirteenth Hour, still be holding the west gate with Hollweg alive when the
+    countdown reaches its very last second.
 29. **The King's Pipe.** Finish the campaign with every one of the King's corrections heard: play every narrator's
     mistaken version.
 
