@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.283", "items": [
+		"The Spitter really walks now (new east and north-east walks with a proper stride), the Tyrant Challenger runs properly toward the south-east, the Venom Challenger has a new north-east walk, and the Brute and Mist Toad got their own north-east stance.",
+	]},
 	{"v": "0.38.282", "items": [
 		"The Drummer, Fifer and Piper now march facing every way (new art for south, east, north-east and north; before, every view showed the south-east one). The Mound Turtle bites when it fights uprooted (new attack in five facings), the Missionary and the Mist Toad die facing north, and the Raptor has its own north-east stance.",
 	]},

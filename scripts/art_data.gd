@@ -412,6 +412,7 @@ const BASE_UNITS := {
 		"walk_se": 6,
 	}},
 	"brute": {"cell": Vector2i(120, 67), "anchor": Vector2(60, 65), "frames": {
+		"idle_ne": 1,
 		"death_s": 4,
 		"charge_s": 5,
 		"death_ne": 4,
@@ -1010,6 +1011,7 @@ const BASE_UNITS := {
 		"windup_se": 3,
 	}},
 	"mist_toad": {"cell": Vector2i(100, 82), "anchor": Vector2(50, 79), "frames": {
+		"idle_ne": 1,
 		"death_n": 5,
 		"death_s": 5,
 		"fog_n": 6,
