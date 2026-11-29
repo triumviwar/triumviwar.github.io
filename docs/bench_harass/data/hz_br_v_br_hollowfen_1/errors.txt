@@ -1,0 +1,2 @@
+330 error lines
+  330  SCRIPT ERROR: Left operand of 'is' is a previously freed instance.  at: BenchRaid._count_kills (res://scripts/bench_raid.gd:468)

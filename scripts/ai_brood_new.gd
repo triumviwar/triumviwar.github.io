@@ -3288,7 +3288,7 @@ func _nb_research(q: Unit) -> void:
 
 func _nb_army_units() -> Array:
 	return game.units.filter(func(u: Unit) -> bool: return u.team == team and not u.dead and not u.is_worker() \
-		and not BroodNew.is_nb(u.kind) and u.kind != "horse")
+		and not BroodNew.is_nb(u.kind) and u.kind != "horse" and not bench_raider(u))
 
 
 func _army_supply_now() -> int:
