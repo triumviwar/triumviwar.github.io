@@ -212,6 +212,7 @@ func _start() -> void:
 	var g: Game = main.game
 	if not sound:
 		g.path_budget_us = 1 << 40
+		CrownSites.warm_cells = 96      # (ai-perf-all: the Crown's work ahead by a fixed share, not the wall clock)
 		if Music.me:
 			Music.me._faction = ""         # (no music in the match: its pieces end by the wall clock)
 	if spectate:
@@ -552,6 +553,8 @@ func _count_nodes(g: Game) -> Dictionary:
 
 
 func _save() -> void:
+	if FileAccess.file_exists("res://scripts/ai_probe.gd"):
+		load("res://scripts/ai_probe.gd").report()      # (ai-perf-all: the computers' probe, tools/ai_probe)
 	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path("res://docs/perf/%s" % out_name).get_base_dir())
 	var all := _ticks_all.duplicate()
 	all.sort()

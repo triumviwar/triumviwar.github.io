@@ -537,6 +537,7 @@ static func apply(s: NetSession, m: Dictionary) -> void:
 
 
 static func _unit_gone(g: Game, u: Unit) -> void:
+	g.ent_ver += 1
 	g.units.erase(u)
 	g.selection.erase(u)
 	u.queue_free()
@@ -553,6 +554,7 @@ static func _building_gone(g: Game, b: Building, died: bool) -> void:
 		g.on_building_died(b)
 	else:
 		g._mark(b.cell, b.size, 0)
+		g.ent_ver += 1
 		g.buildings.erase(b)
 		g.selection.erase(b)
 	b.queue_free()

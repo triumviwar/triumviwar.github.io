@@ -7031,6 +7031,8 @@ func die() -> void:
 	if dead:
 		return
 	dead = true
+	if game:
+		game.ent_ver += 1        # (ai-perf-all: the computers' memos, Game.ent_ver)
 	selected = false
 	velocity = Vector2.ZERO
 	if not jump.is_empty():

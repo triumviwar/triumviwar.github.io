@@ -149,6 +149,8 @@ func take_damage(amount: float, _from: Entity, blow := "") -> void:
 
 func die() -> void:
 	dead = true
+	if game:
+		game.ent_ver += 1        # (ai-perf-all: the computers' memos, Game.ent_ver)
 
 
 func _process_acid(delta: float) -> void:

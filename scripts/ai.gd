@@ -631,6 +631,7 @@ func _rush_pool(candidates: Array) -> Array:
 
 func _physics_process(delta: float) -> void:
 	var _p0 := Time.get_ticks_usec()
+	_in_tick = true
 	if game and game.mlog:
 		game.mlog.ai_team = team         # (what it writes now is its own decision: the AI STORY, scripts/ai_story.gd)
 	if bench != null:
@@ -639,6 +640,7 @@ func _physics_process(delta: float) -> void:
 		_tick_ai(delta)
 	if game and game.mlog:
 		game.mlog.ai_team = -1
+	_in_tick = false
 	Prof.add("ai", _p0)
 
 
@@ -903,12 +905,44 @@ func _lv(v: Array) -> Variant:
 
 
 func _mine(kind: String) -> Array:
+	# (ai-perf-all: within one tick of its own, the computer's buildings of a kind are listed once while no unit or
+	# building came or went (Game.ent_ver): asked ~550 times a second in a late game, each a walk over every building)
+	if _in_tick:
+		if _memo_ver != game.ent_ver:
+			_memo_ver = game.ent_ver
+			_mine_memo.clear()
+		var m = _mine_memo.get(kind)
+		if m == null:
+			m = _mine_list(kind)
+			_mine_memo[kind] = m
+		return (m as Array).duplicate()
+	return _mine_list(kind)
+
+
+func _mine_list(kind: String) -> Array:
 	# (a plain loop: the same buildings in the same order as a filter with a lambda, cheaper)
 	var out: Array = []
 	for b in game.buildings:
 		if b.team == team and b.kind == kind and not b.dead:
 			out.append(b)
 	return out
+
+
+## (ai-perf-all, docs/ai_perf_all.md) THE MEMOS OF ONE TICK. While the computer's own tick runs (_physics_process) nothing
+## else moves: no unit walks, no fog changes, no blow lands; what changes, it changes by joining or leaving the lists or
+## dying (Game.ent_ver), or by the scout hunters' list (AIScoutDeny.ver). So a few answers asked many times in a tick are
+## worked out once while those stay the same: the same answers. Outside its tick (tests, tools) nothing is kept.
+var _in_tick := false
+var _memo_ver := -1
+var _mine_memo := {}
+var _thr_key: Array = []
+var _thr_val := Vector2.INF
+var _thrs_key: Array = []
+var _thrs_val: Array = []
+
+
+func _tick_key() -> Array:
+	return [Engine.get_physics_frames(), game.ent_ver, sd.ver if sd != null else -1]
 
 
 func _f() -> Dictionary:
@@ -1126,10 +1160,11 @@ func _tier2(t: float) -> void:
 				if c.x < 0:
 					c = GearEcon.room_spot(game, team, Defs.CW_TECH, [sp])
 				# (round the Mainspring every way: one cramped game never placed its Escapement, 0.14.72 Hollowfen)
+				var rm := {}            # (ai-perf-all: each cell's checks once for every angle, GearNet.ring_spot)
 				for deg in [90.0, 270.0, 0.0, 180.0, 45.0, 135.0, 225.0, 315.0]:
 					if c.x >= 0:
 						break
-					c = GearNet.ring_spot(game, team, Defs.CW_TECH, sp, _sdeg(deg), true)
+					c = GearNet.ring_spot(game, team, Defs.CW_TECH, sp, _sdeg(deg), true, rm)
 				if c.x >= 0:
 					_construct(Defs.CW_TECH, c)
 					return
@@ -1445,10 +1480,11 @@ func _heavy_spot() -> Vector2i:
 	for sp in _mine("mainspring"):
 		if sp.built and not sp.dead:
 			var c := GearEcon.room_spot(game, team, Defs.CW_HEAVY, [sp])
+			var rm := {}                # (ai-perf-all: each cell's checks once for every angle, GearNet.ring_spot)
 			for deg in [90.0, 270.0, 0.0, 180.0, 45.0, 135.0, 225.0, 315.0]:
 				if c.x >= 0:
 					break
-				c = GearNet.ring_spot(game, team, Defs.CW_HEAVY, sp, _sdeg(deg), true)
+				c = GearNet.ring_spot(game, team, Defs.CW_HEAVY, sp, _sdeg(deg), true, rm)
 			if c.x >= 0:
 				return c
 	return _heavy_spot_fed() if sw_on else Vector2i(-1, -1)
@@ -1683,16 +1719,18 @@ func _jw_find(works: Array) -> Dictionary:
 		if sp.built:
 			var c2 := GearEcon.room_spot(game, team, _works(), [sp])
 			if c2.x < 0:
+				var rm := {}            # (ai-perf-all: each cell's checks once for every angle)
 				for deg in [90.0, 270.0, 0.0, 180.0]:
-					c2 = GearNet.ring_spot(game, team, _works(), sp, _sdeg(deg), true)
+					c2 = GearNet.ring_spot(game, team, _works(), sp, _sdeg(deg), true, rm)
 					if c2.x >= 0:
 						break
 			if c2.x >= 0:
 				return {"kind": _works(), "cell": c2}
 	for w in works:
 		if may_spring and w.built and game.gear_net.spring_for(w) == null:
+			var rm := {}                # (ai-perf-all: each cell's checks once for every angle)
 			for deg in [90.0, 270.0, 0.0, 180.0]:
-				var c3 := GearNet.ring_spot(game, team, "mainspring", w, _sdeg(deg), true)
+				var c3 := GearNet.ring_spot(game, team, "mainspring", w, _sdeg(deg), true, rm)
 				if c3.x >= 0:
 					return {"kind": "mainspring", "cell": c3}
 	return {}
@@ -4084,31 +4122,78 @@ func _sv(d: Vector2i) -> Vector2i:
 
 ## Flood fill over the walkable cells (8 ways, no corner cutting, a gate counts as open when `gates_open`) from
 ## the ramp's cells: the high-ground cells it reaches. Used to prove a plan seals the ramp.
+## (ai-perf-all, docs/ai_perf_all.md: the same flood, the same cells in the same order, but whether a cell is open is
+## worked out once for the 53x53 box round the main it may reach, in a byte grid, instead of a test through a Callable
+## up to ten times a cell: the Crown's first think spent 85 ms here, 17 floods)
 func cw_reach(ramp_cells: Array, blocked: Dictionary, gates: Array, gates_open: bool) -> Dictionary:
 	var home := Vector2(game.starts[team]) + Vector2(2.5, 2.0)
+	var hx := int(home.x)
+	var hy := int(home.y)
+	const R := 26
+	const S := 2 * R + 1
+	var x0 := hx - R
+	var y0 := hy - R
+	var ramp_set := {}
+	for rc in ramp_cells:
+		ramp_set[rc] = true
+	var gate_set := {}
+	if not gates_open:
+		for gc in gates:
+			gate_set[gc] = true
+	var W := game.W
+	var H := game.H
+	var solid: PackedByteArray = game.solid
+	var ramp: PackedByteArray = game.ramp
+	# 1 = open, 0 = not; 2 = seen (an open cell already reached)
+	var op := PackedByteArray()
+	op.resize(S * S)
+	for wy in S:
+		var y := y0 + wy
+		if y < 0 or y >= H:
+			continue
+		for wx in S:
+			var x := x0 + wx
+			if x < 0 or x >= W:
+				continue
+			var i := y * W + x
+			if solid[i] != 0:
+				continue
+			var n := Vector2i(x, y)
+			if blocked.has(n) or gate_set.has(n):
+				continue
+			if ramp[i] != 1 or ramp_set.has(n):
+				op[wy * S + wx] = 1
 	var seen := {}
 	var todo: Array = []
 	for rc in ramp_cells:
 		seen[rc] = true
 		todo.append(rc)
-	var open := func(n: Vector2i) -> bool:
-		if not game.in_map(n) or absi(n.x - int(home.x)) > 26 or absi(n.y - int(home.y)) > 26:
-			return false
-		if not game.is_free(n) or blocked.has(n) or (not gates_open and gates.has(n)):
-			return false
-		return game.ramp[game.idx(n)] != 1 or ramp_cells.has(n)
+		var rx: int = rc.x - x0
+		var ry: int = rc.y - y0
+		if rx >= 0 and ry >= 0 and rx < S and ry < S and op[ry * S + rx] == 1:
+			op[ry * S + rx] = 2
 	while not todo.is_empty():
 		var c: Vector2i = todo.pop_back()
+		var cx := c.x - x0
+		var cy := c.y - y0
 		for dy in range(-1, 2):
 			for dx in range(-1, 2):
 				if dx == 0 and dy == 0:
 					continue
-				var n: Vector2i = c + Vector2i(dx, dy)
-				if seen.has(n) or not open.call(n):
-					continue
+				var nx := cx + dx
+				var ny := cy + dy
+				if nx < 0 or ny < 0 or nx >= S or ny >= S or op[ny * S + nx] != 1:
+					continue        # (seen already, or not open)
 				# (no cutting a corner: both cells beside a diagonal step are open too)
-				if dx != 0 and dy != 0 and not (open.call(c + Vector2i(dx, 0)) and open.call(c + Vector2i(0, dy))):
-					continue
+				if dx != 0 and dy != 0:
+					var ax := cx + dx
+					var by := cy + dy
+					if ax < 0 or ax >= S or cy < 0 or cy >= S or op[cy * S + ax] == 0:
+						continue
+					if cx < 0 or cx >= S or by < 0 or by >= S or op[by * S + cx] == 0:
+						continue
+				op[ny * S + nx] = 2
+				var n := Vector2i(x0 + nx, y0 + ny)
 				seen[n] = true
 				todo.append(n)
 	return seen
@@ -7555,6 +7640,17 @@ func _threat_minor(army: Array, spots: Array) -> bool:
 
 
 func _threats() -> Array:
+	if _in_tick:
+		var k := _tick_key()
+		if k == _thrs_key:
+			return _thrs_val.duplicate()
+		_thrs_val = _threats_list()
+		_thrs_key = k
+		return _thrs_val.duplicate()
+	return _threats_list()
+
+
+func _threats_list() -> Array:
 	var out: Array = []
 	for b in game.buildings:
 		if b.team != team or b.dead:
@@ -7568,6 +7664,17 @@ func _threats() -> Array:
 
 
 func _threat() -> Vector2:
+	if _in_tick:
+		var k := _tick_key()
+		if k == _thr_key:
+			return _thr_val
+		_thr_val = _threat_at()
+		_thr_key = k
+		return _thr_val
+	return _threat_at()
+
+
+func _threat_at() -> Vector2:
 	for b in game.buildings:
 		if b.team != team or b.dead:
 			continue
@@ -7602,6 +7709,8 @@ func _foe() -> int:
 	var foes := game.enemies_of(team)
 	if foes.is_empty():
 		return -1
+	if foes.size() == 1:
+		return foes[0]          # (ai-perf-all: the only foe, whatever the rules below would weigh; it was asked 60,000 times a game)
 	if game.mission != null and foes.has(game.mission.ai_foe(team)):
 		return game.mission.ai_foe(team)          # (a campaign mission names the computer's foe: the rival pack v the Sire's)
 	if difficulty >= 3 and not game.demo and foes.has(game.human):

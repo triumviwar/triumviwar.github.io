@@ -315,6 +315,7 @@ static func unit_dies(u: Unit) -> void:
 	u.dead = true
 	u.selected = false
 	u.velocity = Vector2.ZERO
+	g.ent_ver += 1
 	g.units.erase(u)
 	g.selection.erase(u)
 	for grp in g.groups:

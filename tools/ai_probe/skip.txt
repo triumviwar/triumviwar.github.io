@@ -1,0 +1,25 @@
+# the hot little helpers (tens of thousands of calls a game, a microsecond each): not wrapped, so the probe costs little
+_f
+_crown
+_clock
+is_scout
+_open
+_foe_is
+_is_gun
+_armed
+has
+on
+want
+_lap
+doctrine
+vb
+_screen_has
+base_dist
+_placing_hall
+_cell
+_stat
+_land
+_on_errand
+mirror
+_unit_value
+_sighted

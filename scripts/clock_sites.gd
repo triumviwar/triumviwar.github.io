@@ -106,7 +106,11 @@ static func ring_fit(g: Game, c: Vector2i, start := 0.0, rings: Array = []) -> A
 				if gc.distance_to(q[0]) - r - float(q[1]) < -over:
 					bad = true
 					break
-			if bad or not _foot_ok(g, c2, size, lv):
+			if bad:
+				continue
+			if _box_rec:
+				_box_read = _box_read.merge(Rect2i(c2 - Vector2i.ONE, size + Vector2i(2, 2))) if _box_read.has_area() else Rect2i(c2 - Vector2i.ONE, size + Vector2i(2, 2))
+			if not _foot_ok(g, c2, size, lv):
 				continue
 			if not GearNet.joint_ok(g, gc, r, tc, tr_r, lv):
 				continue
@@ -117,6 +121,175 @@ static func ring_fit(g: Game, c: Vector2i, start := 0.0, rings: Array = []) -> A
 		if found:
 			a += 18.0           # (the next ring building cannot be nearer than this round the tower: skip ahead)
 	return [cells.size(), cells]
+
+
+## ai-perf-all (docs/ai_perf_all.md): THE ANSWERS KEPT BETWEEN PICKS. A ring's packing (ring_fit) and the room beyond
+## it (outer_room) read only the map's cells (`solid`; the levels, ramps and cliffs never change in a match) and, for
+## the ring, the rings of the buildings near it. Each answer is kept with the box of cells it read and those cells as
+## they were, and given again only while every one of them is the same (and, for the ring, the same rings near it): the
+## very answer working it out again would give. A Clocktower's spot search measured ~100 rings and rooms in 100-150 ms.
+static var _box_rec := false
+static var _box_read := Rect2i()
+static var _memo := {}              # [kind, cell] -> [answer, box, its cells, rings near]
+static var _memo_game := 0
+const MEMO_MAX := 3000
+
+
+static func _box_cells(g: Game, box: Rect2i) -> PackedByteArray:
+	var out := PackedByteArray()
+	var x0 := clampi(box.position.x, 0, Game.W)
+	var x1 := clampi(box.end.x, 0, Game.W)
+	if x1 <= x0:
+		return out
+	for y in range(maxi(box.position.y, 0), mini(box.end.y, Game.H)):
+		out.append_array(g.solid.slice(y * Game.W + x0, y * Game.W + x1))
+	return out
+
+
+static func _memo_get(g: Game, key: Array, near: Array):
+	if _memo_game != g.get_instance_id():
+		_memo.clear()
+		_memo_game = g.get_instance_id()
+		return null
+	var e = _memo.get(key)
+	if e == null or e[3] != near or _box_cells(g, e[1]) != e[2]:
+		return null
+	return e[0]
+
+
+static func _memo_put(g: Game, key: Array, ans, box: Rect2i, near: Array) -> void:
+	if _memo.size() >= MEMO_MAX:
+		_memo.clear()
+	_memo[key] = [ans, box, _box_cells(g, box), near]
+
+
+## ring_fit, kept (above). `rings`: as ring_fit's; only those near enough to matter are compared (a ring farther than a
+## packed ring building can reach from the tower can never strike one off).
+static func ring_fit_kept(g: Game, c: Vector2i, start: float, rings: Array) -> Array:
+	var T := float(Defs.TILE)
+	var tr := tower_ring(c)
+	var tc: Vector2 = tr[0]
+	var r := GearNet.ring_r(RING_KIND, Defs.BUILDINGS[RING_KIND]["size"], false)
+	var reach := float(tr[1]) + 2.0 * r + 4.0 * T
+	var near: Array = []
+	for q in rings:
+		if tc.distance_to(q[0]) < reach + float(q[1]):
+			near.append(q)
+	var key := [0, c, start]
+	var got = _memo_get(g, key, near)
+	if got != null:
+		return got
+	_box_rec = true
+	_box_read = Rect2i()
+	var ans := ring_fit(g, c, start, rings)
+	_box_rec = false
+	_memo_put(g, key, ans, _box_read, near)
+	return ans
+
+
+## outer_room, kept (above): its box is the square it looks over.
+static func outer_room_kept(g: Game, c: Vector2i) -> float:
+	var key := [1, c]
+	var got = _memo_get(g, key, [])
+	if got != null:
+		return got
+	var ans := outer_room(g, c)
+	_memo_put(g, key, ans, _outer_box(g, c), [])
+	return ans
+
+
+static func _outer_box(_g: Game, c: Vector2i) -> Rect2i:
+	var T := float(Defs.TILE)
+	var tr := tower_ring(c)
+	var tc: Vector2 = tr[0]
+	var r0: float = float(tr[1]) + 2.0 * GearNet.ring_r(RING_KIND, Defs.BUILDINGS[RING_KIND]["size"], false)
+	var r1 := r0 + 4.0 * T
+	var mid := Vector2(tc.x, tc.y * GearNet.FY) / T
+	var reach := int(ceil(r1 / T)) + 1
+	var m := Vector2i(int(floor(mid.x)), int(floor(mid.y)))
+	return Rect2i(m - Vector2i(reach, reach), Vector2i(2 * reach + 1, 2 * reach + 1))
+
+
+## ai-perf-all: CrownSites.ground_ok for every cell of a box at once (cells lo..hi, footprint `size`), by running sums of
+## the box: a cell is fit when no cell of its footprint and the ring round it is solid, a cliff or a ramp, and every cell
+## of the footprint is on the level of its corner and not by a ramp (the levels and their squares add up to the corner's
+## times the cells: then none differs): the same yes or no as ground_ok, cell by cell
+## (ground_ok was 2,000 calls of 25 microseconds in a Clocktower's spot search). Returns the sums; _ground_at reads them.
+static func _ground_box(g: Game, lo: Vector2i, hi: Vector2i, size: Vector2i) -> Dictionary:
+	var W := Game.W
+	var x0 := maxi(lo.x - 1, 0)
+	var y0 := maxi(lo.y - 1, 0)
+	var x1 := mini(hi.x + size.x, W - 1)          # (inclusive)
+	var y1 := mini(hi.y + size.y, Game.H - 1)
+	var bw := x1 - x0 + 1
+	var bh := y1 - y0 + 1
+	if bw <= 0 or bh <= 0:
+		return {}
+	g._near_ramp(Vector2i(x0, y0))          # (its grid made, if it is not yet)
+	var nr: PackedByteArray = g._near_ramp_grid
+	var solid: PackedByteArray = g.solid
+	var cliff: PackedByteArray = g.cliff
+	var ramp: PackedByteArray = g.ramp
+	var height: PackedByteArray = g.height
+	var sw := bw + 1
+	var n := sw * (bh + 1)
+	# bad: solid, cliff or ramp; near: by a ramp; hs / hq: the level and its square (all of a footprint on level lv
+	# exactly when they add up to lv and lv squared a cell: no spread)
+	var bad := PackedInt32Array()
+	bad.resize(n)
+	var near := PackedInt32Array()
+	near.resize(n)
+	var hs := PackedInt32Array()
+	hs.resize(n)
+	var hq := PackedInt32Array()
+	hq.resize(n)
+	for yy in bh:
+		var row := (y0 + yy) * W + x0
+		var o := (yy + 1) * sw + 1
+		var up := yy * sw + 1
+		var rb := 0
+		var rn := 0
+		var rs := 0
+		var rq := 0
+		for xx in bw:
+			var i := row + xx
+			if solid[i] != 0 or cliff[i] != 0 or ramp[i] != 0:
+				rb += 1
+			if nr[i] == 1:
+				rn += 1
+			var hv := int(height[i])
+			rs += hv
+			rq += hv * hv
+			bad[o + xx] = rb + bad[up + xx]
+			near[o + xx] = rn + near[up + xx]
+			hs[o + xx] = rs + hs[up + xx]
+			hq[o + xx] = rq + hq[up + xx]
+	return {"x0": x0, "y0": y0, "sw": sw, "bad": bad, "near": near, "hs": hs, "hq": hq, "size": size}
+
+
+## The sum over cells x0..x1-1, y0..y1-1 (map cells, inside the box).
+static func _box_sum(gb: Dictionary, a: PackedInt32Array, x0: int, y0: int, x1: int, y1: int) -> int:
+	var sw: int = gb["sw"]
+	var ax := x0 - int(gb["x0"])
+	var ay := y0 - int(gb["y0"])
+	var bx := x1 - int(gb["x0"])
+	var by := y1 - int(gb["y0"])
+	return a[by * sw + bx] - a[ay * sw + bx] - a[by * sw + ax] + a[ay * sw + ax]
+
+
+## CrownSites.ground_ok(g, c, gb.size), from _ground_box's sums (c inside the box it was made for).
+static func _ground_at(g: Game, gb: Dictionary, c: Vector2i) -> bool:
+	var size: Vector2i = gb["size"]
+	if c.x < 1 or c.y < 1 or c.x + size.x >= Game.W or c.y + size.y >= Game.H:
+		return false
+	if _box_sum(gb, gb["bad"], c.x - 1, c.y - 1, c.x + size.x + 1, c.y + size.y + 1) != 0:
+		return false
+	if _box_sum(gb, gb["near"], c.x, c.y, c.x + size.x, c.y + size.y) != 0:
+		return false
+	var lv := int(g.height[g.idx(c)])
+	var area := size.x * size.y
+	return _box_sum(gb, gb["hs"], c.x, c.y, c.x + size.x, c.y + size.y) == lv * area \
+		and _box_sum(gb, gb["hq"], c.x, c.y, c.x + size.x, c.y + size.y) == lv * lv * area
 
 
 ## The share (0..1) of the band beyond the first ring (where the second ring's buildings go) that is open ground of the
@@ -185,6 +358,13 @@ static func pick(g: Game, t: int, halls: Array, n := 2, steps: Array = [], avoid
 	var hs: Array = halls.duplicate()
 	var spacing := float(Defs.HALL_SPACING)
 	var hsize := MapGen.HALL
+	# (ai-perf-all, docs/ai_perf_all.md: what a cell's tests give does not change while the pick runs (it changes nothing
+	# on the map), so each is worked out once for all its rounds: the ground, the walks, the caller's check, the ring and
+	# the room beyond it. The same answers as asking again each round; the second round of the marks' pick was as dear as
+	# the first, and the two together made a 300 ms frame)
+	var walk_of := {}           # cell -> [own, foe] (own INF: the ground is not fit, or no walk)
+	var check_of := {}
+	var fit_of := {}            # cell -> [ring_fit, outer_room]
 	for k in n:
 		# cheap pass: every legal cell in the band round our halls, scored without its ring
 		var cheap: Array = []
@@ -196,6 +376,7 @@ static func pick(g: Game, t: int, halls: Array, n := 2, steps: Array = [], avoid
 			hi = Vector2i(maxi(hi.x, int(hv.x + spacing + SLACK + 3.0)), maxi(hi.y, int(hv.y + spacing + SLACK + 3.0)))
 		lo = Vector2i(maxi(lo.x, 1), maxi(lo.y, 1))
 		hi = Vector2i(mini(hi.x, Game.W - hsize.x - 1), mini(hi.y, Game.H - hsize.y - 1))
+		var gb := _ground_box(g, lo, hi, hsize) if hi.x >= lo.x and hi.y >= lo.y else {}
 		for y in range(lo.y, hi.y + 1, GRID):
 			for x in range(lo.x, hi.x + 1, GRID):
 				var c := Vector2i(x, y)
@@ -205,14 +386,24 @@ static func pick(g: Game, t: int, halls: Array, n := 2, steps: Array = [], avoid
 					near = minf(near, cm.distance_to(h))
 				if near < spacing or near > spacing + SLACK:
 					continue
-				if avoid.has(c) or not CrownSites.ground_ok(g, c, hsize):
+				if avoid.has(c):
 					continue
-				var own := ExpansionSpots._foot_d(g, steps[0], c)
+				var wf = walk_of.get(c)
+				if wf == null:
+					if not _ground_at(g, gb, c):
+						wf = [INF, INF]
+					else:
+						var own0 := ExpansionSpots._foot_d(g, steps[0], c)
+						var foe0 := INF
+						if own0 != INF:
+							for fd in steps[1]:
+								foe0 = minf(foe0, ExpansionSpots._foot_d(g, fd, c))
+						wf = [own0, foe0]
+					walk_of[c] = wf
+				var own: float = wf[0]
 				if own == INF:
 					continue
-				var foe := INF
-				for fd in steps[1]:
-					foe = minf(foe, ExpansionSpots._foot_d(g, fd, c))
+				var foe: float = wf[1]
 				if foe < INF and foe <= own:
 					continue            # (nearer the enemy by land: never)
 				var safe := clampf((foe - own) if foe < INF else 60.0, -40.0, 40.0)
@@ -235,11 +426,18 @@ static func pick(g: Game, t: int, halls: Array, n := 2, steps: Array = [], avoid
 			if float(e[0]) >= bs:
 				break           # (the ring can only add: nothing below beats the best already found)
 			var c: Vector2i = e[1]
-			if check.is_valid() and not bool(check.call(c)):
-				continue
-			var fit: Array = ring_fit(g, c, _start(c), rings)
+			if check.is_valid():
+				if not check_of.has(c):
+					check_of[c] = bool(check.call(c))
+				if not check_of[c]:
+					continue
+			var fo = fit_of.get(c)
+			if fo == null:
+				fo = [ring_fit_kept(g, c, _start(c), rings), outer_room_kept(g, c)]
+				fit_of[c] = fo
+			var fit: Array = fo[0]
 			var slots := int(fit[0])
-			var outer := outer_room(g, c)
+			var outer: float = fo[1]
 			var sc := float(e[0]) + W_SHORT * maxf(0.0, float(RING_NEED - slots)) - W_SLOT * float(clampi(slots - RING_NEED, 0, SLOTS_CAP - RING_NEED)) \
 				+ W_OUTER * (1.0 - outer)
 			if sc < bs - 0.0001 or (absf(sc - bs) <= 0.0001 and _tie(c, best["c"])):

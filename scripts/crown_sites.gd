@@ -256,6 +256,13 @@ static func pick(g: Game, t: int, halls: Array, n := 2, steps: Array = [], avoid
 ## walk, the old natural's side, then the 2nd/3rd candidates' rooms and walks, best cheap score first, until `budget_us`
 ## is spent; each big piece is a tick of its own. Then CrownSites.pick finds them measured (a pick works out anything
 ## still missing itself, so the picks are the same either way). True when everything is measured.
+## (ai-perf-all, docs/ai_perf_all.md) The work ahead goes by the wall clock (budget_us), so what is measured ahead, and
+## so what a pick finds kept, follows the machine's speed: a quicker or busier computer may pick another spot. warm_cells
+## > 0 (tools/perf_bench.gd sets it, as it lifts the path queue's time limit) spends a fixed share instead: that many
+## ring cells, a room per 25: the same match on any machine, at any speed. 0 in a real match: as before.
+static var warm_cells := 0
+
+
 static func warm(g: Game, t: int, field: Dictionary, steps: Array, budget_us: int) -> bool:
 	if g.starts.size() <= t:
 		return true
@@ -280,22 +287,25 @@ static func warm(g: Game, t: int, field: Dictionary, steps: Array, budget_us: in
 	if not field.has("near"):
 		var ring := _ring(g, t, field)
 		var at := int(field.get("ring_at", 0)) if field.has("ring_at") else 0
+		var at0 := at
 		while at < ring.size():
 			_cell(g, t, field, ring[at])
 			at += 1
-			if at % 16 == 0 and Time.get_ticks_usec() - t0 > budget_us:
+			if at % 16 == 0 and (at - at0 >= warm_cells if warm_cells > 0 else Time.get_ticks_usec() - t0 > budget_us):
 				field["ring_at"] = at
 				return false
 		field.erase("ring_at")
 		_near_list(g, t, field)
 		return false
 	var room: PackedFloat64Array = field["room"]
+	var rooms := 0
 	for e in field["near"]:
 		var c: Vector2i = e[1]
 		_stat(g, field, steps, c)
 		if room[g.idx(c)] < 0.0:
 			_room_at(g, field, c)
-			if Time.get_ticks_usec() - t0 > budget_us:
+			rooms += 1
+			if (rooms >= maxi(1, warm_cells / 25) if warm_cells > 0 else Time.get_ticks_usec() - t0 > budget_us):
 				return false
 	field["warmed"] = g.solid_log.size()
 	return true

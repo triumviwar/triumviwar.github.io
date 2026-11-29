@@ -672,7 +672,10 @@ static func turret_problem(game: Game, t: int, c: Vector2i) -> String:
 ## 0 = right, clockwise) from it: placeable, its ring links, the pitch-circle gap as small as possible (a direct mesh) and
 ## the angle close. (-1, -1) when none. The Lab's showcase and the computer's Escapement (by its Mainspring) use it;
 ## `unseen`: the computer's placement rules (placement_problem's `ai`: the Lab's setup, the computer).
-static func ring_spot(game: Game, t: int, kind: String, around: Building, deg: float, unseen := false) -> Vector2i:
+## memo (ai-perf-all, docs/ai_perf_all.md): a Dictionary kept by a caller that asks round the same building for the same
+## kind at several angles in one go, with nothing placed in between: each cell's rule checks (the level, the placing
+## rules, the margin) are asked once for all the angles. The same spot as without it.
+static func ring_spot(game: Game, t: int, kind: String, around: Building, deg: float, unseen := false, memo = null) -> Vector2i:
 	var size: Vector2i = Defs.BUILDINGS[kind]["size"]
 	var hc := b_c(around)
 	var hr := b_r(around)
@@ -696,10 +699,18 @@ static func ring_spot(game: Game, t: int, kind: String, around: Building, deg: f
 			var score := absf(gap) + (0.0 if absf(gap) <= float(Defs.GEAR["mesh_tol"]) else 12.0) + da * 60.0
 			if score >= bs:
 				continue
-			if not level_ok(game, kind, c, big, around):
-				continue          # (THE LEVEL RULE: on around's level, meeting it there)
-			if game.placement_problem(t, kind, c, unseen) != "" or not game.margin_free(c, size):
-				continue
+			if memo != null:
+				var ok = memo.get(c)
+				if ok == null:
+					ok = level_ok(game, kind, c, big, around) and game.placement_problem(t, kind, c, unseen) == "" and game.margin_free(c, size)
+					memo[c] = ok
+				if not ok:
+					continue
+			else:
+				if not level_ok(game, kind, c, big, around):
+					continue          # (THE LEVEL RULE: on around's level, meeting it there)
+				if game.placement_problem(t, kind, c, unseen) != "" or not game.margin_free(c, size):
+					continue
 			best = c
 			bs = score
 	return best
