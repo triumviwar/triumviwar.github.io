@@ -23,6 +23,10 @@ const STRENGTHS := {
 	"novice": {"period": 1.5, "army": 0.25, "notice": 6.0, "forget": 0.35, "lapse": 0.35, "cap": 24, "abil": false, "deny": false},
 	"average": {"period": 1.0, "army": 0.30, "notice": 3.0, "forget": 0.15, "lapse": 0.15, "cap": 36, "abil": true, "deny": false},
 	"good": {"period": 0.6, "army": 0.35, "notice": 1.2, "forget": 0.05, "lapse": 0.05, "cap": 48, "abil": true, "deny": true},
+	# (bench-harass, docs/bench_harass.md) THE HARASS PLAYER, the owner's style: the good player with a higher APM, plus the
+	# raids (scripts/bench_raid.gd BenchRaid: an early squad of the fastest units at the workers, hit and run, always one
+	# alive, a second from 6:00) and a main army that only goes out as one, clearly bigger than what it has seen
+	"harass": {"period": 0.45, "army": 0.4, "notice": 1.0, "forget": 0.04, "lapse": 0.04, "cap": 50, "abil": true, "deny": true, "raid": true},
 }
 
 var strength := "average"
@@ -32,6 +36,7 @@ var _t := 0.0
 var _chk := 0.0
 var _seen_at := -1.0           # when the current attack on the base was first there (-1 = none)
 var looks := {"macro": 0, "army": 0, "forgot": 0, "lapsed": 0}
+var raid: BenchRaid = null       # (bench-harass: the harass player's raids, made on its first tick)
 
 
 static func valid(s: String) -> bool:
@@ -49,6 +54,10 @@ func tick(ai: AI, delta: float) -> void:
 	var g := ai.game
 	if g == null or g.over:
 		return
+	if bool(p.get("raid", false)):
+		if raid == null:
+			raid = BenchRaid.new(ai)
+		raid.tick(delta)
 	_chk -= delta
 	if _chk <= 0.0:
 		_chk = 0.5
@@ -81,7 +90,10 @@ func tick(ai: AI, delta: float) -> void:
 		ai.opt.tick()
 	if bool(p["deny"]):
 		ai.sdn().tick()
+	var kept := mini(raid.reserve(), int(g.players[ai.team]["gold"])) if raid != null else 0
+	g.players[ai.team]["gold"] -= kept        # (bench-harass: the next raider's gold is not the build's)
 	ai.bench_look(army_look)
+	g.players[ai.team]["gold"] += kept
 
 
 ## An enemy army (not a lone worker) at one of its buildings or rooted creatures: what makes a player look home.
@@ -108,4 +120,7 @@ func _attack_at(ai: AI) -> bool:
 
 
 func summary() -> Dictionary:
-	return {"strength": strength, "looks": looks}
+	var out := {"strength": strength, "looks": looks}
+	if raid != null:
+		out["raid"] = raid.summary()
+	return out
