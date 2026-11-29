@@ -362,6 +362,7 @@ const BASE_UNITS := {
 		"harvest_se": 5,
 	}},
 	"raptor": {"cell": Vector2i(58, 30), "anchor": Vector2(29, 28), "frames": {
+		"attack_s": 5,
 		"walk_n": 6,
 		"walk_ne": 6,
 		"walk_se": 6,

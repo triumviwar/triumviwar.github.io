@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.278", "items": [
+		"Art: the Rootmaw bites forward in every facing (north-east, north and south redrawn; the south bite as big as the side views); the grazing horse faces you in the south view and turns three-quarters in the south-east; the Raptor slashes facing you (south).",
+	]},
 	{"v": "0.38.277", "items": [
 		"Achievements: Nine Thrones now has nine thrones, all green ones green; Two Against One's standard bearer wears Crown purple.",
 	]},
