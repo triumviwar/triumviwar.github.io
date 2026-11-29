@@ -151,6 +151,7 @@ const BASE_UNITS := {
 		"walk_se": 4,
 	}},
 	"missionary": {"cell": Vector2i(48, 40), "anchor": Vector2(24, 38), "frames": {
+		"death_n": 4,
 		"bandage_e": 1,
 		"bandage_n": 1,
 		"bandage_s": 1,
@@ -1009,6 +1010,7 @@ const BASE_UNITS := {
 		"windup_se": 3,
 	}},
 	"mist_toad": {"cell": Vector2i(100, 82), "anchor": Vector2(50, 79), "frames": {
+		"death_n": 5,
 		"death_s": 5,
 		"fog_n": 6,
 		"tongue_n": 6,
@@ -1128,6 +1130,11 @@ const BASE_UNITS := {
 		"idle_s": 4,
 	}},
 	"mound_turtle": {"cell": Vector2i(94, 65), "anchor": Vector2(47, 63), "frames": {
+		"attack_ne": 5,
+		"attack_n": 5,
+		"attack_s": 5,
+		"attack_se": 5,
+		"attack_e": 5,
 		"death_se": 5,
 		"idle_e": 1,
 		"idle_n": 1,

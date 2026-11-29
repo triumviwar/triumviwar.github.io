@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.282", "items": [
+		"The Drummer, Fifer and Piper now march facing every way (new art for south, east, north-east and north; before, every view showed the south-east one). The Mound Turtle bites when it fights uprooted (new attack in five facings), the Missionary and the Mist Toad die facing north, and the Raptor has its own north-east stance.",
+	]},
 	{"v": "0.38.281", "items": [
 		"The Mist Toad now lashes its tongue, breathes its fog and dies facing every way (new art in four facings). The new Raptor and Brute strips of the last two versions now load in the game (their import files were missing).",
 	]},

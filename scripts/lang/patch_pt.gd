@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.282": ["O Tambor, o Pífano e o Gaiteiro agora marcham virados para todos os lados (arte nova para sul, leste, nordeste e norte; antes todas as vistas mostravam a de sudeste). A Tartaruga-Montículo morde quando luta desenraizada (ataque novo em cinco direções), o Missionário e o Sapo da Névoa morrem virados para o norte, e o Raptor tem a sua própria pose a nordeste."],
 	"0.38.281": ["O Sapo da Névoa agora lança a língua, solta a névoa e morre virado para todos os lados (arte nova em quatro direções). As novas animações do Raptor e do Brute das duas últimas versões agora carregam no jogo (faltavam os arquivos de importação)."],
 	"0.38.280": ["O Brute agora anda, investe, ataca e morre virado para todos os lados (arte nova em quatro direções para cada; antes só existia a vista de lado)."],
 	"0.38.279": ["O Raptor agora ataca, salta e morre virado para todos os lados (arte nova do ataque a sudeste, nordeste e norte, do salto em quatro direções e da morte em quatro)."],
