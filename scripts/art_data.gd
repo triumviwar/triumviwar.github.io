@@ -329,7 +329,7 @@ const BASE_UNITS := {
 		"walk_s": 6,
 		"attack_e": 3,
 		"carry_cocoon_e": 5,
-		"carry_cocoon_n": 6,
+		"carry_cocoon_n": 5,
 		"carry_cocoon_ne": 5,
 		"carry_cocoon_s": 5,
 		"carry_cocoon_se": 5,

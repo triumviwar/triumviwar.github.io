@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.284", "items": [
+		"Redrawn art: the grub carrying its cocoon (four views), spinning it (three views) and dying with it (one view) now match its walking body; the Tyrant Challenger walks away from you with a real gait.",
+	]},
 	{"v": "0.38.283", "items": [
 		"The Spitter really walks now (new east and north-east walks with a proper stride), the Tyrant Challenger runs properly toward the south-east, the Venom Challenger has a new north-east walk, and the Brute and Mist Toad got their own north-east stance.",
 	]},

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.284": ["Arte redibujada: la larva cargando su capullo (cuatro vistas), tejiéndolo (tres vistas) y muriendo con él (una vista) ahora coinciden con su cuerpo al caminar; el Tyrant Challenger camina de espaldas con un paso de verdad."],
 	"0.38.283": ["El Escupidor ahora camina de verdad (nuevas caminatas al este y noreste, con zancada), el Retador Tirano corre bien hacia el sureste, el Retador Venenoso tiene una nueva caminata al noreste, y el Bruto y el Sapo de la Niebla tienen su propia pose al noreste."],
 	"0.38.282": ["El Tambor, el Pífano y el Gaitero ahora marchan mirando a todos lados (arte nueva para sur, este, noreste y norte; antes todas las vistas mostraban la del sureste). La Tortuga Montículo muerde cuando lucha desenraizada (ataque nuevo en cinco direcciones), el Misionero y el Sapo de la Niebla mueren mirando al norte, y el Raptor tiene su propia pose al noreste."],
 	"0.38.281": ["El Sapo de la Niebla ahora lanza la lengua, suelta la niebla y muere mirando a todos lados (arte nueva en cuatro direcciones). Las nuevas animaciones del Raptor y del Bruto de las dos últimas versiones ahora se cargan en el juego (faltaban los archivos de importación)."],
