@@ -249,7 +249,11 @@ func _run() -> void:
 	wreck.die()
 	wreck._rest_in_peace()
 	_free_sfx()
-	await run(6.0)
+	# (it mends the patient first and rolls slowly: up to 16 s, measured 2026-11-29 at 6 to 11 s)
+	for _i in 16:
+		await run(1.0)
+		if g.bodies_swept > swept0:
+			break
 	check(g.bodies_swept > swept0, "the Great Winder swept a wreck (into %d cogs)" % int(gwu.get_meta("gw_cogs", 0)))
 	# ---- deaths, one kind at a time (near the camera: a sound far off screen is not played)
 	g.camera.position = at
