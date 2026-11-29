@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """AI HARASS CROWN (ai-harass-crown, docs/ai_harass_crown.md): the Crown computer's fixes (scripts/ai_harass_crown.gd, switches
 ahcr<name>:on/off) measured against the harass practice player (docs/bench_harass.md) and against the Hard OPTIMAL computers.
-    python3 tools/study/ai_harass_crown.py run ARM [--set hz|cc|all] [--n 8] [--jobs 2] [--sw "ahcr:off ..."] [--root FROZEN]
+    python3 tools/study/ai_harass_crown.py run ARM [--set hz|cc|all] [--n 8] [--jobs 2] [--sw "ahcr:off ..."] [--root FROZEN] [--only TAGPREFIX]
     python3 tools/study/ai_harass_crown.py report ARM [ARM2 ...]       (a table a set, ARM2.. paired against the first)
     python3 tools/study/ai_harass_crown.py list
   hz: the harass player (Crown, Clockwork, Brood; Balanced) v the Crown's Hard OPTIMAL computer, to 15:00, N games an enemy
@@ -217,6 +217,9 @@ if __name__ == "__main__":
     if "--root" in sys.argv:
         qm.RUN_ROOT = os.path.abspath(arg("--root", qm.ROOT))      # (a frozen copy: tools/study/freeze_copy.sh)
     gl = [g for g in games(n) if st == "all" or g[6] == st]
+    pre = arg("--only", "")
+    if pre:
+        gl = [g for g in gl if g[0].startswith(pre)]      # (a tag prefix: e.g. cc_cr_v_br for the Brood computer only)
     # (the 20:00 games first: they take longest)
     gl.sort(key=lambda g: -g[5])
     print("%d games, arm %s, switches %s" % (len(gl), arm, sw), flush=True)

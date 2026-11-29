@@ -11,8 +11,8 @@ extends RefCounted
 ##  1. open   THE FLEXIBLE OPENING: no blind lean to the Horseman rush before the scout's read (the common opening until
 ##            then), and one extra pick of the plan when the read turns sharply (GREEDY/NORMAL -> AGGRESSIVE: raiders at
 ##            the workers) after the stage's switch is used.
-##  2. raid   THE RAID ANSWER SIZED TO THE RAID: a raid worth at most RAID_SHARE of the army at home and RAID_MAX is a
-##            small raid: a squad worth RAID_K times it goes to it (the nearest men, riders first against riders), the rest
+##  2. raid   THE RAID ANSWER SIZED TO THE RAID: a raid (fast units, or RAID_FEW armed units at most) worth at most
+##            RAID_SHARE of the army at home and RAID_MAX is a small raid: a squad worth RAID_K times it goes to it (the nearest men, riders first against riders), the rest
 ##            of the army plays on (waves, the post); the economy keeps going (labourers trained, the free-post rules on);
 ##            the hands that ran go to a safe post after REPOST_AFTER s instead of waiting; a hall raided GUARD_RAIDS times
 ##            keeps GUARD_N Musketeers by it.
@@ -27,6 +27,8 @@ const ON := {"open": true, "raid": true, "gather": false, "hit": false}
 
 const RAID_SHARE := 0.45         # a raid worth at most this share of the army at home ...
 const RAID_MAX := 650.0          # ... and at most this much is a small raid
+const RAID_FAST := 85.0         # a raid: fast units (riders, Raptors) ...
+const RAID_FEW := 4              # ... or this few armed units
 const RAID_K := 2.0              # the squad sent is worth this many times the raid
 const RAID_MIN_N := 2            # ... and at least this many men
 const RAID_LEASH := 520.0        # a squad man this far from our nearest building comes back
@@ -163,9 +165,18 @@ func small_raid(army: Array, spots: Array) -> bool:
 		return _small
 	_small_t = game.clock
 	_small = false
-	var raid := _raid_value(spots)
+	var raid := 0.0
+	var n := 0
+	var fast := true
+	for sp in spots:
+		var a: Dictionary = ai._assess(sp)
+		raid += float(a["value"])
+		n += int(a["count"])
+		fast = fast and float(a["speed"]) >= RAID_FAST
 	if raid <= 0.0:
 		return false
+	if not fast and n > RAID_FEW:
+		return false            # (a force of slow soldiers is no raid: the shared defence and its line meet it)
 	if raid >= raid_peak or game.clock - raid_peak_t > PEAK_FOR:
 		raid_peak = raid
 		raid_peak_t = game.clock
