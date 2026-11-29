@@ -10,7 +10,9 @@ docs/shots/serpent_study/.
 
 ## The answer, in short
 
-It is both. The owner's guess is right, and it is the bigger half.
+It is both. In the battle lab, using it well triples its result (the owner's guess is right); even used well, a new
+Serpent gets only half of what Clock Soldiers of the same price get (its numbers). In real games the computer makes so
+few Serpents (one or two) that neither shows in the results.
 
 1. **The computer never sends its Serpents anywhere.** The Clockwork computer's army goes out as "the push"
    (scripts/ai_cw_push.gd). The push takes Clock Soldiers, Pendulums, Springers and Netters as its front, Ballistas and
@@ -43,7 +45,7 @@ enemies that cross it. Several Serpents can link into a Hydra with a head each.
   Winders 15%), or Clock Soldiers and Serpents (45% and 40%, Winders 15%). The enemies were ten armies: the Crown's
   Musketeers, its usual wave (Musketeers, Cannons, Horsemen), Musketeers and Horsemen, Horsemen alone; the Brood's
   Raptors, Raptors and Spitters, Brutes, Venom Challengers; the Clockwork's Clock Soldiers and Pendulums. Three sizes
-  (600 early, 1,500 mid, 4,000 late). 30 to 60 fights a way of using it, 840 fights in all.
+  (600 early, 1,500 mid, 4,000 late). 30 to 60 fights a way of using it, 750 fights in all.
 - New in the lab for this study: every Serpent is traced each half second (when it first bites, how long it stands idle,
   how far it stands behind its own side, the units on its body, the enemies slowed, its bites and the damage they really
   did). The lab can also grow the Serpents before the fight (`serpgears:16s`, `6s4b`, `6s10b`, counted at their
@@ -51,7 +53,7 @@ enemies that cross it. Several Serpents can link into a Hydra with a head each.
 - A second score, "health counted", also counts the health lost by the units still alive: a Serpent that lost most of
   its gears but lives has paid for them too. It moves the numbers a little and changes no conclusion.
 - **Real games** (tools/serpent_trace.gd, tools/study/serpent_games.py): Hard OPTIMAL Clockwork against a Hard OPTIMAL
-  enemy to 20:00 on the six parity maps, 10 games a block, the same 10 pairings in every block of a matchup. Every
+  enemy to 20:00 on the six parity maps, 10 games a block, 90 games in all, the same 10 pairings in every block of a matchup. Every
   Serpent traced every 5 seconds: its gears and heads, its order and target, whether the push has it, how far it is from
   home and from the nearest enemy, and its damage.
 
@@ -124,7 +126,7 @@ What this says:
   twice the health, adds little bite, and makes it crawl.
 - **The Hydra is a Pendulum killer.** Three heads on 48 gears get 69 against Pendulums and 47 against the Clockwork, but
   only 9 against the Crown and the Brood. Its many heads bite slow, armoured Pendulums all at once; quick Musketeers,
-  Horsemen and Raptors simply keep away from the long body or swarm the heads.
+  Horsemen and Raptors do not stand still to be bitten.
 - **Sending them at the shooters** (the Musketeers behind, the Spitters) does worse than sending them at the nearest
   enemy: on the way they pass the enemy's front and are hit by everything.
 - **Walking ahead of the Clock Soldiers as a wall** does no better than plain attacking. In fights of 20 to 40 seconds
@@ -171,6 +173,8 @@ fixed side against the old one).
 - **`serpgrow`: with serpfront, the push takes a Serpent only once it has 12 gears.** Until then it stays at home,
   where the computer already feeds it gears. Made after the first real games: there, a new Serpent sent out with the
   push died in 20 to 70 seconds doing little, and the computer bought another.
+- **`serpnone`: the computer makes no Serpent at all** (as the old `serpent:off`, but it can be given to one side
+  only, for the mirror).
 - **`serpkeep`: the computer keeps making its Serpents against the Crown** though ai-lessons' kccomp dropped them (to
   measure Serpents used well there, with the rest of kccomp's army kept).
 
@@ -186,9 +190,9 @@ Against the Brood:
 |---|---|---|---|---|---|---|---|
 | today | 3 / 2 / 2 / 3 | +0.14 | | 15 | 35 | 0% | 5% |
 | serpfront | 3 / 1 / 2 / 4 | -0.14 | -0.28 (t -0.6), 3 better, 6 worse | 24 | 81 | 33% | 31% |
-| serpfront + serpgrow | GROW_BROOD_ROW |
+| serpfront + serpgrow | 5 / 1 / 3 / 1 | +0.80 | +0.67 (t 1.1), 6 better, 4 worse | 12 | 49 | 2% | 6% |
 | no Serpents at all (serpnone) | 2 / 1 / 4 / 3 | -0.27 | -0.40 (t -1.1), 3 better, 4 worse | 0 | | | |
-| serpfront + balance 2 | BAL2_BROOD_ROW |
+| serpfront + balance 2 (TOUGH) | 2 / 1 / 1 / 6 | -0.68 | -0.82 (t -1.4), 3 better, 6 worse | 23 | 109 | 40% | 33% |
 
 The Clockwork mirror ("our" side switched, the other side as today):
 
@@ -211,9 +215,12 @@ What the games say:
   noise. Sent out, a new Serpent dies sooner (median life 80 s against 160 against the Brood, 40 s in the mirror) and the
   computer buys another: 24 against 15, 38 against 29. At its price a new Serpent trades badly, and trading more of
   them does not win games.
-- **serpgrow** keeps them home until they have 12 gears, so few go out (2% and 8% of the looks): against the Brood it is
-  about today's game (+0.23, t 0.5); in the mirror it was the worst block (-1.46, t -1.7, still within the noise: the
-  mirror's games swing widely), with many more Serpents bought (52).
+- **serpgrow** keeps them home until they have 12 gears, so few go out (2% and 8% of the looks): against the Brood it
+  was the best block (+0.67, t 1.1, 6 better and 4 worse); in the mirror the worst (-1.46, t -1.7), with many more
+  Serpents bought (52). Both within the noise, and pulling opposite ways.
+- **serpfront with balance 2** (the Serpents tougher, sent out with the army) against the Brood: the Serpents did the
+  most damage of any block (109 each), and the games were the worst (-0.82, t -1.4, 6 of 9 worse), also within the
+  noise.
 - **Making none at all** (serpnone) is no better either (-0.40 and -0.43, within the noise). The computer makes only
   one or two Serpents: whatever it does with them, they are too few to change a game.
 - Against the Crown the computer makes no Serpent since ai-lessons (kccomp), and the lab says Serpents used well still
@@ -246,7 +253,31 @@ Serpents sent in by hand.
 
 ## Recommendation
 
-RECOMMENDATION
+**Leave every switch off for now. Nothing changed by default.** No change to the computer's handling measured better in
+real games, and the balance is the owner's call.
+
+1. **The "loses to everything" verdict was unfair to the Serpent.** The battle matrix measured Serpents that nobody
+   moved. Used as a player would use them, new Serpents get 10 instead of 3, and Serpents grown with small gears get
+   17, as good as Clock Soldiers (19).
+2. **The computer's fault is real but changes little.** Its push forgets the Serpent; `serpfront` fixes that and the
+   Serpents then fight and do 2 to 9 times the damage. But the computer makes only one or two, and with today's numbers a
+   new one trades worse than Clock Soldiers, so sending them in made no measurable difference to the games (nor did
+   keeping them home to grow, nor making none). With today's numbers I would not turn it on by itself.
+3. **The numbers are what makes it weak.** A new Serpent has about half the bite of Clock Soldiers of the same price,
+   and each gear adds health but almost no bite per second. If the owner wants the Serpent to matter, **balance 2
+   (TOUGH)** is my pick: a new Serpent as good as Clock Soldiers for its price, growing it worth the cogs (32, between
+   Clock Soldiers and Pendulums), the design's idea kept (fast and light when new, a tough wall when grown). **Balance 4**
+   is the soft option (16 new, 24 full). Balance 1 makes a full Serpent as strong as Pendulums; balance 3 adds a new
+   rule.
+4. **If a balance version is chosen, turn `serpfront` and `serpgrow` on with it, and measure again with more games.**
+   The one real-game block of balance 2 (against the Brood, Serpents pushed) was worse, within the noise: ten games a
+   block cannot see a change smaller than about half a "g". A study of 30 games a block, all three matchups, would be the
+   next step.
+5. **Small gears, not big ones.** Whatever the numbers, the computer should buy small gears: big ones cost three times
+   as much for twice the health and make the Serpent crawl (11 against 17 in the lab). Today it switches to big gears once
+   it has 80 Tension. (Not built: a one-line change in BrassSerpent.ai_produce, for the owner to decide with the balance.)
+6. **The Hydra** is worth keeping as the late answer to Pendulums (69 against them, the best of anything measured at
+   today's numbers; Pendulums get 48 against Pendulums), not as a general army.
 
 ## Claude's choices for the owner to confirm
 
@@ -292,13 +323,27 @@ Four command icons (stand-ins drawn by tools/serpent/make_icons.py, assets/icons
 
 ## Tests
 
-TESTS
+The Clockwork AI tests were run with the branch's code (every switch off, so the computer plays as on main), first two at
+a time beside the lab and the games, then the failing ones alone, and those again on main's code (the three changed game
+scripts put back to main's for the run):
+
+- Pass: test_cw_tier2, test_cw_written_openings (alone), test_cw_tier3_ai, test_clockwork_eco, test_clockwork_home,
+  test_clockwork_owls, test_ai_optimal, test_econ_limit_local, test_clockwork_army, test_cw_army.
+- Fail the same way on main's code (run alone, both): test_cw_ai ("the roster is on (Settings)"),
+  test_clockwork_builds_b ("the push goes out by 9:00: never"), and test_brass_serpent's four: "a save keeps the
+  Serpent's gears and heads" and "the Heavy Works' gear store" (the save comes back empty: SaveGame.restore stops on a
+  save without its clock), "OPTIMAL makes two Brass Serpents against the Crown" and "it builds gears and they reach a
+  Serpent" (ai-lessons' kccomp makes no Serpent against the Crown; the test was not brought up to date with it).
+  All its other 63 checks pass.
+- Known: test_clock_ai_swarm ("the first Pendulum is out by 9:00", flaky in CLAUDE.md), test_cw_heavy (fails on main,
+  CLAUDE.md).
+- test_cw_written_openings timed out (25 minutes) beside the games; run alone it passes (listed above).
 
 ## Files
 
-- scripts/serpent_study.gd: the switches (serpfront, serpgrow, serpkeep) and the balance versions (serpbal).
+- scripts/serpent_study.gd: the switches (serpfront, serpgrow, serpnone, serpkeep) and the balance versions (serpbal).
 - scripts/ai_cw_push.gd `_front_kind`, scripts/brass_serpent.gd (stats through SerpentStudy.v, the bite's damage
-  counted for the traces, serpkeep), scripts/unit.gd (the body's slow through SerpentStudy.v).
+  counted for the traces, serpkeep and serpnone in its computer part), scripts/unit.gd (the body's slow through SerpentStudy.v).
 - tools/battle_lab.gd: the Serpent trace in every fight's row ("serp"), `serpgears`, `serphydra`, `serpcmd`, and
   `shotz` (the camera's zoom for pictures).
 - tools/serpent_trace.gd: qa_match with the Serpent trace (serptrace.txt, serp.json).

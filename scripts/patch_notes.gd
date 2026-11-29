@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"THE BRASS SERPENT STUDY (docs/serpent_study.md): why the Serpent loses. The Clockwork computer's army never took its Serpents along (they stood at home all game), and even sent in well a new Serpent is about half as strong as Clock Soldiers of the same price; grown with small gears it matches them. Nothing changes in your games: the computer's fixes and four balance versions are switches for the owner to choose from.",
+	]},
 	{"v": "0.38.266", "items": [
 		"THE MAP POOL REMADE: four new lands from Act 3 for skirmish and the map editor, painted: SAVANNA (gold grass, red laterite, granite kopjes, acacia and baobab, termite mounds), MONSOON (wet green grass, red mud, rice-paddy fords, coconut palms, banyans and banana plants), MANGROVE (tidal mud, sand bars, brackish channels, stilt-rooted mangroves and nipa palms) and ICE (wind-packed snow, blue glacier ice, dark rock, a black polar sea, ice spires). Six new maps: Cornerhold (1v1, the main's ramp runs down into a walled corner with the natural), Baobab Kraal (1v1, savanna kopjes), Glacier Gate (1v1, an ice wall with two gates), Mangrove Reach (1v1, tidal channels), Malabar Rains (2v2, monsoon rivers) and Kongo Highveld (3v3, savanna and a green river valley). Every other map keeps its name and its fair halves but is dressed anew; several wear the new lands (Red Coast is now savanna and mangrove, Twin Fords monsoon, Frostmere and Whitecap Pass ice, Saltmarsh Isles mangrove, and Jade Wilds gains a palm village). Thornwood Maze is rebuilt as a real maze of rock and pine with its natural behind the main's own gap, and Redrock Canyon's corner base no longer has four ways in. The six maps the computer studies are played on keep their ground exactly: they only gain walk-through decorations.",
 	]},

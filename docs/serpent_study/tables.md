@@ -47,3 +47,20 @@ By enemy army (the Clockwork's share, all sizes):
 | bal4_6s | 10 | 25 | 17 | 15 | 11 | 18 | 19 | 5 | 31 | 11 |
 | bal4_16s | 15 | 33 | 27 | 13 | 12 | 20 | 20 | 13 | 34 | 51 |
 | bal2_KSe | 4 | 21 | 8 | 14 | 9 | 18 | 9 | 2 | 29 | 12 |
+
+## Real games (tools/study/serpent_games.py report)
+
+Against the Brood:
+
+- base_brood [brood] 10 games: won 3 led 2 even 0 behind 2 lost 3; g +0.14; serpents made 15, damage 527 (35 a serpent), in the push 0% of looks, idle 75%, near a fight 5%, median life 160 s, biggest 16 gears / 1 heads
+- fix_brood [brood serpfront:on] 10 games: won 3 led 1 even 0 behind 2 lost 4; g -0.14; serpents made 24, damage 1943 (81 a serpent), in the push 33% of looks, idle 37%, near a fight 31%, median life 80 s, biggest 8 gears / 1 heads; v the first block: paired g -0.28 (t -0.6), better 3 worse 6
+- grow_brood [brood serpfront:on serpgrow:on] 10 games: won 5 led 1 even 0 behind 3 lost 1; g +0.80; serpents made 12, damage 586 (49 a serpent), in the push 2% of looks, idle 73%, near a fight 6%, median life 245 s, biggest 13 gears / 1 heads; v the first block: paired g +0.67 (t 1.1), better 6 worse 4
+- off_brood [brood serpnone:on] 10 games: won 2 led 1 even 0 behind 4 lost 3; g -0.27; serpents made 0, damage 0 (0 a serpent), in the push 0% of looks, idle 0%, near a fight 0%, median life 0 s, biggest 0 gears / 1 heads; v the first block: paired g -0.40 (t -1.1), better 3 worse 4
+- bal2_brood [brood serpfront:on serpbal:2] 10 games: won 2 led 1 even 0 behind 1 lost 6; g -0.68; serpents made 23, damage 2505 (109 a serpent), in the push 40% of looks, idle 37%, near a fight 33%, median life 60 s, biggest 9 gears / 1 heads; v the first block: paired g -0.82 (t -1.4), better 3 worse 6
+
+The Clockwork mirror:
+
+- base_mirror [clockwork] 10 games: won 6 led 0 even 1 behind 0 lost 3; g +0.75; serpents made 29, damage 893 (31 a serpent), in the push 0% of looks, idle 77%, near a fight 5%, median life 20 s, biggest 26 gears / 3 heads
+- fix_mirror [clockwork serpfront:t{me}] 10 games: won 4 led 1 even 0 behind 0 lost 5; g -0.17; serpents made 38, damage 10068 (265 a serpent), in the push 76% of looks, idle 5%, near a fight 28%, median life 40 s, biggest 10 gears / 1 heads; v the first block: paired g -0.92 (t -0.8), better 4 worse 5
+- grow_mirror [clockwork serpfront:t{me} serpgrow:t{me}] 10 games: won 2 led 1 even 1 behind 1 lost 5; g -0.71; serpents made 52, damage 4643 (89 a serpent), in the push 8% of looks, idle 53%, near a fight 18%, median life 50 s, biggest 17 gears / 2 heads; v the first block: paired g -1.46 (t -1.7), better 4 worse 6
+- off_mirror [clockwork serpnone:t{me}] 10 games: won 5 led 0 even 0 behind 2 lost 3; g +0.32; serpents made 0, damage 0 (0 a serpent), in the push 0% of looks, idle 0%, near a fight 0%, median life 0 s, biggest 0 gears / 1 heads; v the first block: paired g -0.43 (t -0.4), better 4 worse 5
