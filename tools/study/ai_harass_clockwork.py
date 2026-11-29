@@ -70,7 +70,7 @@ def run_one(g, out, data, sw):
     spec = ",".join("/".join(str(x) for x in s) for s in slots)
     end = H_END if tag.startswith("hz_") else C_END
     r = qm.run_one((tag, m, seed, []), out, end, data, ["slots:" + spec, "ahcwteam:%d" % _cs] + sw)
-    lg = os.path.join(out, tag, "log.txt")
+    lg = os.path.join(qm.LOG_DIR, tag + ".log") if qm.LOG_DIR else ""
     if os.path.exists(lg) and os.path.isdir(os.path.join(data, tag)):
         with open(lg, errors="replace") as f, open(os.path.join(data, tag, "ahcw.txt"), "w") as o:
             for l in f:
@@ -236,6 +236,7 @@ if __name__ == "__main__":
         sys.exit(0)
     out = os.path.abspath(sys.argv[2])
     data = os.path.join(DATA, name)
+    qm.LOG_DIR = os.path.join(out, "_logs", name)       # (outside the repo; ahcw.txt keeps the fixes' own lines)
     print("%d games, arm %s %s" % (len(gl), name, sw), flush=True)
     with ThreadPoolExecutor(int(arg("--jobs", "2"))) as ex:
         for t in ex.map(lambda g: run_one(g, out, data, sw), gl):
