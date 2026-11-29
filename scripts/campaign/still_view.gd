@@ -18,6 +18,7 @@ static func make(st: Dictionary, col: Color, caption := true) -> StillView:
 	var img := String(st.get("image", ""))
 	if img != "" and ResourceLoader.exists(img):
 		v._tex = load(img)
+		StillGallery.mark(img)        # (the player has seen it: it may be the main menu's picture now)
 	v.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	return v
 

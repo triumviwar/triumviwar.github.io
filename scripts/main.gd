@@ -811,6 +811,8 @@ func _layout_menu() -> void:
 ## Where the cross of the painting is on a screen of size `vs` (the backdrop covers the screen, centred: MenuBackdrop
 ## _draw), with a margin round it.
 static func menu_keepout(vs: Vector2) -> Rect2:
+	if not StillGallery.is_default():
+		return Rect2(-9999, -9999, 0, 0)      # (a campaign still has no cross to keep clear of)
 	var sc := maxf(vs.x / MENU_PAINT.x, vs.y / MENU_PAINT.y)
 	var off := (vs - MENU_PAINT * sc) * 0.5
 	return Rect2(off + MENU_CROSS.position * sc, MENU_CROSS.size * sc).grow(6.0)
@@ -1451,6 +1453,9 @@ func settings_rows(tab: String) -> Array:
 				Settings.save_all()
 				show_settings()), "ui_size"))
 			_access_rows(rows)           # (ACCESSIBILITY: colour-blind help, text size; ui-access-phone)
+			# MAIN MENU PICTURE (owner 2026-11-29): the battle painting, a still seen in the campaign, or random
+			rows.append(_tag(_choice_row("MAIN MENU PICTURE", StillGallery.label(), func() -> void:
+				show_menu_pictures()), "menu_picture"))
 			var mm := _row("MINIMAP SOLIDITY")
 			var mms := HSlider.new()
 			UiStyle.touch_slider(mms)
@@ -1767,6 +1772,109 @@ func show_patch_notes(from_menu := false) -> void:
 			show_settings())
 	_set_back(back)
 	v.add_child(back)
+
+
+## MAIN MENU PICTURE (owner 2026-11-29; StillGallery): DEFAULT (the battle painting), RANDOM (the default or any
+## seen still, a new pick each time the game starts), and every campaign still: the ones seen in the campaign can be
+## picked, the rest are black with PLAY THE CAMPAIGN.
+func show_menu_pictures() -> void:
+	var root := _page()
+	var m := MarginContainer.new()
+	m.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	for side in ["left", "right"]:
+		m.add_theme_constant_override("margin_" + side, 40)
+	for side in ["top", "bottom"]:
+		m.add_theme_constant_override("margin_" + side, 18)
+	root.add_child(m)
+	var p := PanelContainer.new()
+	m.add_child(p)
+	var v := VBoxContainer.new()
+	v.add_theme_constant_override("separation", 10)
+	p.add_child(v)
+	var top := HBoxContainer.new()
+	top.add_theme_constant_override("separation", 12)
+	v.add_child(top)
+	var t := UiStyle.heading("MAIN MENU PICTURE", 32, UiStyle.TRIM)
+	t.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
+	t.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	top.add_child(t)
+	var all := StillGallery.all()
+	top.add_child(UiStyle.text(Loc.t("%d of %d campaign pictures seen") % [StillGallery.seen_count(), all.size()], 15, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_RIGHT, true))
+	var back := _button("BACK", func() -> void: show_settings("DISPLAY"))
+	back.custom_minimum_size = Vector2(150, 46)
+	_set_back(back)
+	top.add_child(back)
+	v.add_child(UiStyle.text("Pick the picture behind the main menu. Pictures from the campaign open as you see them in its missions.", 15, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT))
+	var scroll := ScrollContainer.new()
+	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	v.add_child(scroll)
+	var grid := HFlowContainer.new()
+	grid.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	grid.add_theme_constant_override("h_separation", 10)
+	grid.add_theme_constant_override("v_separation", 10)
+	scroll.add_child(grid)
+	var cell := Vector2(256, 144) if Settings.pc() else Vector2(220, 124)
+	var entries: Array = [["", StillGallery.DEFAULT, "DEFAULT"], [StillGallery.RANDOM, "", "RANDOM"]]
+	for sp in all:
+		entries.append([sp, sp, String(sp).get_file().get_basename().to_upper()])
+	for e in entries:
+		var key: String = e[0]
+		var pic: String = e[1]
+		var open: bool = key == "" or key == StillGallery.RANDOM or StillGallery.seen(key)
+		var b := Button.new()
+		b.custom_minimum_size = cell + Vector2(0, 26)
+		b.clip_contents = true
+		b.focus_mode = Control.FOCUS_NONE
+		var chosen := Settings.menu_picture == key or (key == "" and Settings.menu_picture != StillGallery.RANDOM and not StillGallery.seen(Settings.menu_picture))
+		if chosen:
+			UiStyle.chosen(b)
+		var box := VBoxContainer.new()
+		box.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		box.offset_left = 4
+		box.offset_top = 4
+		box.offset_right = -4
+		box.offset_bottom = -4
+		box.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		b.add_child(box)
+		var pane := Control.new()
+		pane.custom_minimum_size = cell - Vector2(8, 8)
+		pane.size_flags_vertical = Control.SIZE_EXPAND_FILL
+		pane.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		box.add_child(pane)
+		if open and pic != "" and ResourceLoader.exists(pic):
+			var tr := TextureRect.new()
+			tr.texture = load(pic)
+			tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+			tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+			tr.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+			tr.mouse_filter = Control.MOUSE_FILTER_IGNORE
+			pane.add_child(tr)
+		else:
+			var blk := ColorRect.new()
+			blk.color = Color(0.02, 0.02, 0.02) if not open else Color(0.12, 0.1, 0.08)
+			blk.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+			blk.mouse_filter = Control.MOUSE_FILTER_IGNORE
+			pane.add_child(blk)
+			var lt := UiStyle.text("PLAY THE CAMPAIGN" if not open else "A NEW ONE EACH TIME THE GAME STARTS", 15, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_CENTER)
+			lt.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+			lt.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+			lt.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+			lt.mouse_filter = Control.MOUSE_FILTER_IGNORE
+			pane.add_child(lt)
+		var cap := UiStyle.text(String(e[2]) if open or key == "" else "?", 14, UiStyle.TRIM if chosen else UiStyle.MUTED, HORIZONTAL_ALIGNMENT_CENTER)
+		cap.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		box.add_child(cap)
+		if open:
+			b.pressed.connect(func() -> void:
+				Settings.menu_picture = key
+				Settings.save_all()
+				Sfx.play_any(["ui/click", "click"])
+				show_menu_pictures())
+		else:
+			b.disabled = true
+			b.tooltip_text = "Play the campaign to see this picture."
+		grid.add_child(b)
 
 
 func show_music() -> void:
@@ -2840,7 +2948,7 @@ class MenuBackdrop extends Control:
 	var _glow: GradientTexture2D
 
 	func _ready() -> void:
-		var bp := "res://assets/menu/battle.jpg"
+		var bp := StillGallery.current()      # (the battle painting, or the player's pick: Settings > MAIN MENU PICTURE)
 		_battle = load(bp) if ResourceLoader.exists(bp) else null
 		for r in REALMS:
 			var p := "res://assets/menu/%s.png" % r

@@ -23,6 +23,7 @@ static var charge_bars := true        # SHOW CHARGE BARS: a thin charge bar over
 static var gear_turn := true          # TURNING GEARS (experiment, on for now): a Clockwork ring's band carries units round (GearTurn); from the next match
 static var mini_alpha := 0.6          # how solid the minimap is drawn (0.2 to 1)
 const OVERLAY_DEFAULT := 0.6
+static var menu_picture := ""   # MAIN MENU PICTURE (StillGallery): "" the battle painting, "random", or a seen still
 static var overlay_alpha := OVERLAY_DEFAULT   # OVERLAY OPACITY (docs/overlay_alpha.md): how solid the bars, chevrons and marks over units and buildings are (0.3 to 1; selected and hovered: full)
 static var relay_url := "wss://pocketrts-relay.salgarellius-rts.workers.dev"   # online: the relay (tools/relay/README.md)
 static var ladder_url := ""           # RANKED: the ladder service (tools/ladder/ladder.mjs); "" = not set up (docs/online_ranked.md)
@@ -77,6 +78,7 @@ static func load_all() -> void:
 		gear_turn = _bool(cfg, "ui", "gear_turn", true)
 		mini_alpha = clampf(_float(cfg, "input", "mini_alpha", 0.6), 0.2, 1.0)
 		overlay_alpha = clampf(_float(cfg, "ui", "overlay_alpha", OVERLAY_DEFAULT), 0.3, 1.0)
+		menu_picture = _str(cfg, "ui", "menu_picture", "")
 		relay_url = _str(cfg, "online", "relay_url", relay_url)
 		if relay_url.contains("YOURNAME") or relay_url.strip_edges() == "":
 			relay_url = "wss://pocketrts-relay.salgarellius-rts.workers.dev"     # (an old placeholder saved earlier)
@@ -143,6 +145,7 @@ static func save_all() -> void:
 	cfg.set_value("ui", "gear_turn", gear_turn)
 	cfg.set_value("input", "mini_alpha", mini_alpha)
 	cfg.set_value("ui", "overlay_alpha", overlay_alpha)
+	cfg.set_value("ui", "menu_picture", menu_picture)
 	cfg.set_value("online", "relay_url", relay_url)
 	cfg.set_value("online", "ladder_url", ladder_url)
 	cfg.set_value("online", "ranked_dev_id", ranked_dev_id)
@@ -234,6 +237,7 @@ static func reset() -> void:
 	gear_turn = true
 	mini_alpha = 0.6
 	overlay_alpha = OVERLAY_DEFAULT
+	menu_picture = ""
 	cw_lab = false
 	replays_keep = 30
 	replay_rec = ""
