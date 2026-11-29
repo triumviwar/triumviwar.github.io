@@ -93,6 +93,26 @@ static func maws_of(g: Game, t: int, skip: Unit = null) -> Array:
 ## A Rootmaw on several swamps belongs to the one with the most room left (then the nearest middle); one on none
 ## belongs to none. Worked out in the order of g.units (the same on every machine).
 static func assign(g: Game, t: int, skip: Unit = null) -> Dictionary:
+	# (brood-ai-perf: kept through a memo round, BroodRoot.memo_begin .. memo_end: nothing moves meanwhile, and a look at
+	# the marks asked it again for every swamp's candidates, 0.6 ms each in a grown base. Read only)
+	if BroodRoot._pp_memo != null:
+		if not is_same(_asg_round, BroodRoot._pp_memo):
+			_asg_round = BroodRoot._pp_memo
+			_asg = {}
+		var key := [g.get_instance_id(), t, skip.get_instance_id() if skip != null else 0]
+		var got = _asg.get(key)
+		if got == null:
+			got = _assign(g, t, skip)
+			_asg[key] = got
+		return got
+	return _assign(g, t, skip)
+
+
+static var _asg_round = null
+static var _asg := {}
+
+
+static func _assign(g: Game, t: int, skip: Unit = null) -> Dictionary:
 	var out := {}
 	var srcs := sources(g, t)
 	for s in srcs:
@@ -136,24 +156,35 @@ static func label(g: Game, u: Unit) -> String:
 
 static var _ac_key: Array = []
 static var _ac := {}
+static var _as: Array = []          # (the sources with their anchor and reach, for _ac_key)
 
 
 ## Why a Rootmaw of side t can't root with its feet at p for the count ("" = it can): every swamp under it is full.
 ## Off every source's swamp it says nothing (the swamp rule says why). `me`: the one rooting (it does not count itself).
 static func room_problem(g: Game, t: int, p: Vector2, me: Unit = null) -> String:
 	var a: Dictionary
+	var srcs: Array
 	if BroodRoot.in_batch(g, t):
-		# (a search batch: nothing changes meanwhile, the count is worked out once per batch and `me`)
+		# (a search batch: nothing changes meanwhile, the count is worked out once per batch and `me`; brood-ai-perf: the
+		# sources and each one's anchor and reach too, asked for every spot of a swamp's square, 270 times in one look)
 		var key := [BroodRoot._bt_n, me.get_instance_id() if me != null else 0]
 		if _ac_key != key:
 			_ac_key = key
 			_ac = assign(g, t, me)
+			_as = []
+			for s in sources(g, t):
+				_as.append([s, BroodRoot.anchor(g, s) / Defs.TILE, BroodNew.swamp_full(s)])
 		a = _ac
+		srcs = _as
 	else:
 		a = assign(g, t, me)
+		srcs = []
+		for s in sources(g, t):
+			srcs.append([s, BroodRoot.anchor(g, s) / Defs.TILE, BroodNew.swamp_full(s)])
 	var full: Unit = null
-	for s in sources(g, t):
-		if not covers(g, s, p):
+	for e0 in srcs:
+		var s: Unit = e0[0]
+		if not _covers_at(e0[1], e0[2], p):
 			continue
 		var e: Array = a[s.get_instance_id()]
 		if int(e[0]) < int(e[1]):
@@ -176,7 +207,8 @@ static func room_problem(g: Game, t: int, p: Vector2, me: Unit = null) -> String
 ## source's own level and region, and a short walk to it. When the full number can't fit, as many as fit.
 ## n < 0: the source's room (cap less the Rootmaws it has). Mirror-fair: the spots are looked for in side t's first-start
 ## frame (Game.sym_*) and snapped back, as the computer's spot finders do.
-static func fit(g: Game, src: Unit, n := -1, skip: Unit = null) -> Array:
+## `fixed`: _fixed(g, src.team, skip) if the caller has it already (brood-ai-perf: _spots_for has, for every swamp).
+static func fit(g: Game, src: Unit, n := -1, skip: Unit = null, fixed_in = null) -> Array:
 	var t := src.team
 	if n < 0:
 		var c := count_at(g, src)
@@ -184,7 +216,7 @@ static func fit(g: Game, src: Unit, n := -1, skip: Unit = null) -> Array:
 	if n <= 0:
 		return []
 	var cands := candidates(g, src, skip)
-	var fixed := _fixed(g, t, skip)
+	var fixed: Array = fixed_in if fixed_in != null else _fixed(g, t, skip)
 	# (the candidates are legal for a player's ROOT; the lanes rule the computer keeps too (BroodLayout, through
 	# place_problem with ai = true) is the slow part, so it is asked only of the spots a pick lands on: one that fails it
 	# is struck off and the pick made again)
@@ -244,15 +276,79 @@ static func candidates(g: Game, src: Unit, skip: Unit = null, ai := false) -> Ar
 	for o in g.units:
 		if o != skip and not o.dead and o.kind == BroodNew.MAW and o.tesla_mode != "packed":
 			open_maws.append(o.position)
+	# (brood-ai-perf: the square's spots worked out from its first cell: ck + (dx, dy) tiles snaps to the cell c0 + (dx, dy),
+	# carried to side t's frame (Game.sym_rect) and its feet (BroodRoot.feet_at): the same sums as sym_snap for each, and
+	# covers() asked of that cell; 2.5 ms a swamp before, most of it these calls for the hundreds of cells that fail. A
+	# cell's spot is its own (the mirror is one to one), so `seen` only ever met a spot once)
+	var fpm: Array = BroodRoot.fp(BroodNew.MAW)
+	var f0: Vector2i = fpm[0]
+	var f1: Vector2 = fpm[1]
+	var c0 := BroodRoot.cell_for(BroodNew.MAW, ck)
+	var flip := g._flip_of(t)
+	var GW := Game.W
+	var GH := Game.H
+	var r2 := full * full
+	# (brood-ai-perf: BroodRoot.place_problem's rules for a player's ROOT of a Rootmaw off the swamp rule (its footprint,
+	# the plans, the Rootmaw circles, the count) asked here with what they look at worked out once for the square: each
+	# cell's footprint test once (_cell_code), the plans' rects and planned Rootmaws once. The same yes and no)
+	var lv_sums := {}
+	var codes := PackedInt32Array()          # (each cell's _cell_code once asked, -1 not yet; made with the first spot)
+	var plan_rects: Array = []
+	var plan_maws := PackedVector2Array()
+	for o in BroodRoot._bt_plans:
+		if o == skip or o.dead or o.team != t:
+			continue
+		var pl := BroodRoot.plan_of(o)
+		if pl.is_empty():
+			continue
+		plan_rects.append(BroodRoot.rect_for(String(pl[0]), pl[1], BroodRoot.scale_of(o) if o.kind == String(pl[0]) else 1.0))
+	for o in BroodRoot._bt_maws:
+		if o == skip or o.dead or o.team != t:
+			continue
+		var pl2 := BroodRoot.plan_of(o)
+		if not pl2.is_empty() and String(pl2[0]) == BroodNew.MAW:
+			plan_maws.append(pl2[1] as Vector2)
+	var rooms: Array = []          # (worked out with the first spot that gets that far)
+	# (brood-ai-perf: only the open Rootmaws that could be within a circle of some spot of the square, nearest first: in a
+	# grown base each cell tried every one of them. The box of the square's spots, a pixel to spare)
+	var pa: Vector2 = Vector2.INF
+	var pb: Vector2 = -Vector2.INF
+	for cn in [Vector2i(-ri, -ri), Vector2i(ri, ri)]:
+		var cc0: Vector2i = c0 + (cn as Vector2i)
+		var fcn := Vector2i(GW - cc0.x - f0.x if flip.x == 1 else cc0.x, GH - cc0.y - f0.y if flip.y == 1 else cc0.y)
+		var pn: Vector2 = (Vector2(fcn) + Vector2(f0) * 0.5) * T - f1
+		pa = pa.min(pn)
+		pb = pb.max(pn)
+	var sq := Rect2(pa, pb - pa)
+	var near_maws: Array = []
+	for q in open_maws:
+		var cl := q.clamp(sq.position, sq.end)
+		if cl.distance_to(q) < rr + 1.0:
+			near_maws.append(q)
+	var mid_sq := sq.get_center()
+	near_maws.sort_custom(func(a: Vector2, b: Vector2) -> bool: return a.distance_squared_to(mid_sq) < b.distance_squared_to(mid_sq))
+	open_maws = PackedVector2Array(near_maws)
+	var near_r := PackedByteArray()          # (each cell's Game._near_ramp, asked once: 0 not yet, 1 no, 2 yes)
+	var passed := 0
 	for dy in range(-ri, ri + 1):
 		for dx in range(-ri, ri + 1):
-			var pr: Vector2 = ck + Vector2(dx, dy) * T
-			var p := BroodRoot.sym_snap(g, t, BroodNew.MAW, pr)
+			var cx := c0.x + dx
+			var cy := c0.y + dy
+			var fc0 := Vector2i(GW - cx - f0.x if flip.x == 1 else cx, GH - cy - f0.y if flip.y == 1 else cy)
+			# (covers(): _covers_at on the footprint's two middle cells)
+			var mx := float(fc0.x + f0.x / 2) + 0.5 - ca.x
+			var ym := fc0.y + f0.y / 2 - 1
+			var dyc := (float(ym) + 0.5 - ca.y) * 1.15
+			if not (mx * mx + dyc * dyc <= r2):
+				dyc = (float(ym + 1) + 0.5 - ca.y) * 1.15
+				if not (mx * mx + dyc * dyc <= r2):
+					continue
+			var p: Vector2 = (Vector2(fc0) + Vector2(f0) * 0.5) * T - f1
+			if not inner.has_point(p):
+				continue
 			if seen.has(p):
 				continue
 			seen[p] = true
-			if not _covers_at(ca, full, p) or not inner.has_point(p):
-				continue
 			var near := false
 			for q in open_maws:
 				if q.distance_to(p) < rr:
@@ -260,24 +356,53 @@ static func candidates(g: Game, src: Unit, skip: Unit = null, ai := false) -> Ar
 					break
 			if near:
 				continue
-			if BroodRoot.place_problem(g, t, BroodNew.MAW, p, skip, ai, 1.0, false) != "":
-				continue
-			if not ai and _by_ramp(g, p, fs):
-				continue          # (keep the ramps clear, as the computer does: quick; the lanes are asked in fit())
+			if ai:
+				if BroodRoot.place_problem(g, t, BroodNew.MAW, p, skip, ai, 1.0, false) != "":
+					continue
+			else:
+				if codes.is_empty():
+					codes.resize(GW * GH)
+					codes.fill(-1)
+					var asg := assign(g, t, skip)
+					for so in sources(g, t):
+						var e: Array = asg[so.get_instance_id()]
+						rooms.append([BroodRoot.anchor(g, so) / Defs.TILE, BroodNew.swamp_full(so), int(e[0]) < int(e[1])])
+				if not _root_ok(g, t, fc0, f0, p, skip, codes, plan_rects, plan_maws, rr, rooms):
+					continue
+			if not ai:
+				if near_r.is_empty():
+					near_r.resize(GW * GH)
+				var by_ramp := false          # (_by_ramp on the footprint's cells, fc0)
+				for yy in fs.y:
+					for xx in fs.x:
+						var i2 := g.idx(fc0 + Vector2i(xx, yy))
+						if near_r[i2] == 0:
+							near_r[i2] = 2 if g._near_ramp(fc0 + Vector2i(xx, yy)) else 1
+						if near_r[i2] == 2:
+							by_ramp = true
+				if by_ramp:
+					continue          # (keep the ramps clear, as the computer does: quick; the lanes are asked in fit())
 			# (everything measured from the footprints, not the feet: the feet hang below a footprint's middle, so a
 			# mirrored start would score its twin spot differently)
 			var fc := BroodRoot.cell_for(BroodNew.MAW, p)
 			var lv := int(g.height[g.idx(fc)])
 			# open ground round it: the cells within 2 tiles of its footprint walkable and on its level (grubs come and
-			# go on its flanks)
+			# go on its flanks) (brood-ai-perf: past the first SUMS_AFTER spots, counted from the square's running sums of
+			# such cells, _level_sums: the box round it less the footprint's own box, the same cells as one by one)
+			passed += 1
 			var room := 0
-			for ex in range(-2, fs.x + 2):
-				for ey in range(-2, fs.y + 2):
-					if ex >= 0 and ex < fs.x and ey >= 0 and ey < fs.y:
-						continue
-					var c2 := fc + Vector2i(ex, ey)
-					if g.in_map(c2) and g._walkable(c2) and int(g.height[g.idx(c2)]) == lv:
-						room += 1
+			if passed <= SUMS_AFTER:
+				for ex in range(-2, fs.x + 2):
+					for ey in range(-2, fs.y + 2):
+						if ex >= 0 and ex < fs.x and ey >= 0 and ey < fs.y:
+							continue
+						var c2 := fc + Vector2i(ex, ey)
+						if g.in_map(c2) and g._walkable(c2) and int(g.height[g.idx(c2)]) == lv:
+							room += 1
+			else:
+				if lv_sums.is_empty():
+					lv_sums = _level_sums(g, Rect2i(c0 - Vector2i(ri + 4, ri + 4), Vector2i(2 * ri + 9, 2 * ri + 9) + f0), flip)
+				room = _box_count(lv_sums, lv, Rect2i(fc - Vector2i(2, 2), fs + Vector2i(4, 4))) - _box_count(lv_sums, lv, Rect2i(fc, fs))
 			var d := BroodRoot.rect_for(BroodNew.MAW, p).get_center().distance_to(mid) / T
 			var s := float(room) * 1.0 - d * 0.35
 			if lv != h:
@@ -289,6 +414,138 @@ static func candidates(g: Game, src: Unit, skip: Unit = null, ai := false) -> Ar
 	BroodRoot.batch_end()
 	out.sort_custom(func(a: Array, b: Array) -> bool: return float(a[1]) > float(b[1]))
 	return out
+
+
+## (brood-ai-perf) BroodRoot.place_problem(g, t, MAW, p, skip, false, 1.0, false) == "" for a spot whose footprint's top-left
+## cell is fc, in a search batch, with the plans and planned Rootmaws of side t (not skip's) and the open Rootmaws' circle
+## (asked before this by candidates()) given: the footprint's cells each as _cell_code has it, then the plans, the
+## planned Rootmaws' circles, the count (room_problem; `rooms`: each swamp source's anchor in tiles, reach, room left).
+## A COPY of BroodRoot's placing rules for this one case: change a rule there, change it here too (tools/bench_brood_spots.gd
+## dump: and a perf_bench trace: of the two versions must stay the same; docs/brood_ai_perf.md).
+static func _root_ok(g: Game, t: int, fc: Vector2i, f0: Vector2i, p: Vector2, skip: Unit, codes: PackedInt32Array, plan_rects: Array, plan_maws: PackedVector2Array, rr: float, rooms: Array) -> bool:
+	var GW := Game.W
+	var GH := Game.H
+	var h := -1
+	for y in f0.y:
+		var cy := fc.y + y
+		for x in f0.x:
+			var cx := fc.x + x
+			if cx < 0 or cy < 0 or cx >= GW or cy >= GH:          # (Game.in_map)
+				return false
+			var i := cy * GW + cx
+			var v := codes[i]
+			if v < 0:
+				v = _cell_code(g, t, Vector2i(cx, cy), i, skip)
+				codes[i] = v
+			if v == 0:
+				return false
+			if v == 1:
+				continue          # (skip's own cell: as place_problem, no more checks on it)
+			if h < 0:
+				h = v
+			elif v != h:
+				return false
+	var r := Rect2(Vector2(fc) * Defs.TILE, Vector2(f0) * Defs.TILE)
+	for pr in plan_rects:
+		if (pr as Rect2).intersects(r):
+			return false
+	for q in plan_maws:
+		if q.distance_to(p) < rr:
+			return false
+	# (room_problem: "" off every swamp, or on one with room left; its sources and counts worked out once, `rooms`;
+	# covers() as _covers_at on the footprint's two middle cells, the footprint being fc)
+	var on_any := false
+	var mxc := float(fc.x + f0.x / 2) + 0.5
+	var ym := fc.y + f0.y / 2 - 1
+	for e in rooms:
+		var a: Vector2 = e[0]
+		var rad: float = e[1]
+		var mx := mxc - a.x
+		var dy := (float(ym) + 0.5 - a.y) * 1.15
+		var cov := mx * mx + dy * dy <= rad * rad
+		if not cov:
+			dy = (float(ym + 1) + 0.5 - a.y) * 1.15
+			cov = mx * mx + dy * dy <= rad * rad
+		if cov:
+			if e[2]:
+				return true
+			on_any = true
+	return not on_any
+
+
+## A cell under a Rootmaw's footprint as BroodRoot._place_problem tests it (player's ROOT, no ramp allowed): 0 a no, 1
+## skip's own cell (passes, no more checks), else its height + 2.
+static func _cell_code(g: Game, t: int, cc: Vector2i, i: int, skip: Unit) -> int:
+	if g.cliff[i] != 0:
+		return 0
+	var v := int(g.solid[i])
+	if v == 1:
+		return 0
+	if v != 0:
+		if skip != null and BroodRoot.has_fp(skip) and (skip.nb.get("fpc", []) as Array).has(i):
+			return 1
+		return 0
+	if g.side_ghost_at(t, cc) != null:
+		return 0
+	if g.ramp[i] == 1:
+		return 0
+	return int(g.height[i]) + 2
+
+
+## (brood-ai-perf) For each level in a box of cells: the running sums of its walkable cells on that level, {"box": the box,
+## level: PackedInt32Array ((w+1) x (h+1), the cells above and left of each corner)}. The box is the candidates' square
+## in side t's frame carried to side t's own (`flip`, Game.sym_rect), with room for the rings round its spots.
+const SUMS_AFTER := 4          # (brood-ai-perf: spots counted one by one before the running sums pay for themselves)
+
+
+static func _level_sums(g: Game, box_k: Rect2i, flip: Vector2i) -> Dictionary:
+	var x0 := Game.W - box_k.end.x if flip.x == 1 else box_k.position.x
+	var y0 := Game.H - box_k.end.y if flip.y == 1 else box_k.position.y
+	var box := Rect2i(x0, y0, box_k.size.x, box_k.size.y)
+	var w := box.size.x
+	var h := box.size.y
+	var lv := PackedInt32Array()
+	lv.resize(w * h)
+	var levels := {}
+	var GW := Game.W
+	var GH := Game.H
+	for y in h:
+		var cy := box.position.y + y
+		for x in w:
+			var cx := box.position.x + x
+			var v := -1
+			if cx >= 0 and cy >= 0 and cx < GW and cy < GH:          # (Game.in_map and _walkable, written out)
+				var i := cy * GW + cx
+				if (g.solid[i] == 0 or g.solid[i] == 5) and g.cliff[i] == 0:
+					v = int(g.height[i])
+					levels[v] = true
+			lv[y * w + x] = v
+	var out := {"box": box}
+	for l in levels:
+		var sum := PackedInt32Array()
+		sum.resize((w + 1) * (h + 1))
+		for y in h:
+			var row := 0
+			for x in w:
+				if lv[y * w + x] == l:
+					row += 1
+				sum[(y + 1) * (w + 1) + x + 1] = sum[y * (w + 1) + x + 1] + row
+		out[l] = sum
+	return out
+
+
+## How many cells of rect r are walkable on level l (by _level_sums; r inside its box).
+static func _box_count(sums: Dictionary, l: int, r: Rect2i) -> int:
+	var sum = sums.get(l)
+	if sum == null:
+		return 0
+	var box: Rect2i = sums["box"]
+	var w := box.size.x + 1
+	var x0 := r.position.x - box.position.x
+	var y0 := r.position.y - box.position.y
+	var x1 := x0 + r.size.x
+	var y1 := y0 + r.size.y
+	return sum[y1 * w + x1] - sum[y0 * w + x1] - sum[y1 * w + x0] + sum[y0 * w + x0]
 
 
 static func _by_ramp(g: Game, p: Vector2, fs: Vector2i) -> bool:
@@ -309,32 +566,103 @@ static func pick(cands: Array, n: int, fixed: Array) -> Array:
 		if fixed.all(func(f: Vector2) -> bool: return f.distance_to(c[0]) >= apart):
 			ok.append(c)
 	var best := {"n": 0, "s": -INF, "set": []}
-	_dfs(ok, 0, [], 0.0, n, apart, best)
+	var sorted := true
+	for i in range(1, ok.size()):
+		if float(ok[i][1]) > float(ok[i - 1][1]):
+			sorted = false
+			break
+	# (brood-ai-perf: the spots in square bins a quarter of `apart` wide, each with its spots' box and their numbers in
+	# order: the next spot that fits beside the chosen ones is looked for bin by bin, _first_fit)
+	var bins := {}
+	var bw := apart * 0.25
+	for i in ok.size():
+		var q: Vector2 = ok[i][0]
+		var bk := Vector2i(floori(q.x / bw), floori(q.y / bw))
+		var b = bins.get(bk)
+		if b == null:
+			bins[bk] = [Rect2(q, Vector2.ZERO), PackedInt32Array([i])]
+		else:
+			b[0] = (b[0] as Rect2).expand(q)
+			var ix: PackedInt32Array = b[1]          # (a packed array is a value: changed, then put back)
+			ix.append(i)
+			b[1] = ix
+	_dfs(ok, 0, [], 0.0, n, apart, best, sorted, bins.values())
 	var out: Array = []
 	for i in best["set"]:
 		out.append(ok[i][0])
 	return out
 
 
-static func _dfs(ok: Array, from: int, cur: Array, s: float, n: int, apart: float, best: Dictionary) -> void:
+static func _dfs(ok: Array, from: int, cur: Array, s: float, n: int, apart: float, best: Dictionary, sorted: bool, bins: Array) -> void:
 	if cur.size() > int(best["n"]) or (cur.size() == int(best["n"]) and s > float(best["s"])):
 		best["n"] = cur.size()
 		best["s"] = s
 		best["set"] = cur.duplicate()
 	if cur.size() >= n:
 		return
-	for i in range(from, ok.size()):
-		var p: Vector2 = ok[i][0]
-		var fits := true
-		for j in cur:
-			if (ok[j][0] as Vector2).distance_to(p) < apart:
-				fits = false
+	# (brood-ai-perf: the spots that fit beside the chosen ones, in order, as the loop over every spot met them; and
+	# since the candidates come best first (candidates() sorts them, the filters keep the order), once a full set is
+	# found a branch whose best possible full set (this spot and the next best after it) can't beat its total is no
+	# better, nor any later one: the same pick without trying every pair of a fresh turtle's 240 spots, 10 ms)
+	var i := _first_fit(ok, from, cur, apart, bins)
+	while i >= 0:
+		if sorted and int(best["n"]) >= n:
+			var bound := s + float(ok[i][1])
+			for k2 in range(i + 1, mini(i + n - cur.size(), ok.size())):
+				bound += float(ok[k2][1])
+			if bound <= float(best["s"]):
 				break
-		if not fits:
-			continue
 		cur.append(i)
-		_dfs(ok, i + 1, cur, s + float(ok[i][1]), n, apart, best)
+		_dfs(ok, i + 1, cur, s + float(ok[i][1]), n, apart, best, sorted, bins)
 		cur.pop_back()
+		i = _first_fit(ok, i + 1, cur, apart, bins)
+
+
+## The first spot from `from` on that is `apart` or more from every chosen one (-1 none): a bin whose box is that far
+## from them all gives its first such spot at once, a bin within it of one of them none, the rest are looked through.
+## (A box's nearest and farthest points measured as the spots are: no spot in it is nearer or farther.)
+static func _first_fit(ok: Array, from: int, cur: Array, apart: float, bins: Array) -> int:
+	if from >= ok.size():
+		return -1
+	if cur.is_empty():
+		return from
+	var got := ok.size()
+	for b in bins:
+		var idx: PackedInt32Array = b[1]
+		if idx[idx.size() - 1] < from or idx[0] >= got:
+			continue
+		var rect: Rect2 = b[0]
+		var state := 2          # 2 every spot in it fits, 1 some may, 0 none does
+		for c in cur:
+			var q: Vector2 = ok[c][0]
+			var fx := maxf(absf(q.x - rect.position.x), absf(rect.end.x - q.x))
+			var fy := maxf(absf(q.y - rect.position.y), absf(rect.end.y - q.y))
+			if Vector2(fx, fy).length() < apart:
+				state = 0
+				break
+			if (q - q.clamp(rect.position, rect.end)).length() < apart:
+				state = 1
+		if state == 0:
+			continue
+		var k := idx.bsearch(from)
+		if state == 2:
+			if k < idx.size():
+				got = mini(got, idx[k])
+			continue
+		for kk in range(k, idx.size()):
+			var j := idx[kk]
+			if j >= got:
+				break
+			var p: Vector2 = ok[j][0]
+			var fits := true
+			for c in cur:
+				if (ok[c][0] as Vector2).distance_to(p) < apart:
+					fits = false
+					break
+			if fits:
+				got = j
+				break
+	return got if got < ok.size() else -1
 
 
 # ------------------------------------------------------------------ the marks
@@ -410,7 +738,7 @@ static func _fit_kept(g: Game, src: Unit, n: int, fixed: Array) -> Array:
 		return e[1]
 	if _sc.size() > 64:
 		_sc.clear()
-	var got := fit(g, src, n)
+	var got := fit(g, src, n, null, fixed)
 	_sc[ck] = [key, got]
 	return got
 

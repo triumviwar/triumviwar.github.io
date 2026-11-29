@@ -1,0 +1,50 @@
+class_name NbProbe
+## A measuring probe for the Brood computer's spot searches (brood-ai-perf): with `nbprobe` among the user args every
+## think of ai/brood/morphs and ai/brood/father over SLOW ms prints a line "NBTHINK" with its parts (inclusive times
+## and call counts), and every place a creature is sent to grow or root prints "NBDEC" (to compare runs: the same
+## decisions before and after a change). Off, it costs one bool test a call.
+
+static var on := OS.get_cmdline_user_args().has("nbprobe") or OS.get_cmdline_user_args().has("nbprobe:all")
+static var all := OS.get_cmdline_user_args().has("nbprobe:all")    # every think, not only the slow ones
+const SLOW := 8.0
+static var _acc := {}
+static var _cnt := {}
+
+
+static func t0() -> int:
+	return Time.get_ticks_usec() if on else 0
+
+
+static func add(k: String, t: int) -> void:
+	if not on:
+		return
+	_acc[k] = int(_acc.get(k, 0)) + Time.get_ticks_usec() - t
+	_cnt[k] = int(_cnt.get(k, 0)) + 1
+
+
+static func n(k: String) -> void:
+	if on:
+		_cnt[k] = int(_cnt.get(k, 0)) + 1
+
+
+static func think(g, team: int, part: String, t: int) -> void:
+	if not on:
+		return
+	var ms := (Time.get_ticks_usec() - t) / 1000.0
+	if ms >= SLOW or all:
+		var bits: Array = []
+		var ks: Array = _cnt.keys()
+		ks.sort()
+		for k in ks:
+			if _acc.has(k):
+				bits.append("%s %.1f/%d" % [k, int(_acc[k]) / 1000.0, int(_cnt[k])])
+			else:
+				bits.append("%s x%d" % [k, int(_cnt[k])])
+		print("NBTHINK %.2f t%d %s %.1f ms | %s" % [g.clock, team, part, ms, ", ".join(bits)])
+	_acc = {}
+	_cnt = {}
+
+
+static func dec(g, team: int, what: String, p) -> void:
+	if on:
+		print("NBDEC %.2f t%d %s %s" % [g.clock, team, what, str(p)])

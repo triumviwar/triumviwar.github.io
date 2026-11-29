@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"The Brood computer stutters far less: the searches it runs to choose where its creatures grow and root (a Sire's nest, Mound Turtles, Rootmaws) are 3 to 10 times quicker, so its thinks no longer freeze the game for 30 to 80 milliseconds. It makes exactly the same choices as before, checked move by move on whole games (docs/brood_ai_perf.md).",
+	]},
 	{"v": "0.38.261", "items": [
 		"SHIFT-QUEUED FOLLOWS: right-click one of ours to follow it, then Shift + right-click another: when the first dies they follow the second (and so on). The same for a rally on our units: Shift + right-click more of them; when the one followed dies the rally passes to the next, and new units follow the first with the rest queued behind it (faint dashes show the line).",
 	]},

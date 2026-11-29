@@ -31,8 +31,10 @@ static var _g: Game = null
 static var _ver := -1
 static var _free := PackedByteArray()      # 1: a free cell (free_i)
 static var _open := PackedByteArray()       # 1: the 2x2 block of cells with this top-left cell is all free
-static var _comp := PackedInt32Array()      # its piece of ground (4-way through open blocks), -1 not open
-static var _main := -1                      # the biggest piece: the open map
+static var _inmain := PackedByteArray()     # 1: the block is in the biggest piece of open ground (4-way through open blocks): the open map
+static var _solid := PackedByteArray()      # the grid as it was at the last _sync
+static var _ones := PackedByteArray()
+static var _zeros := PackedByteArray()
 static var _rver := -1
 static var _rg: Game = null
 static var _rmain := -1                     # the biggest walkable area of Game's own regions (1-wide)
@@ -46,54 +48,166 @@ static func free_i(g: Game, i: int) -> bool:
 
 static func _sync(g: Game) -> void:
 	var ver := g.solid_log.size()
-	if _g == g and _ver == ver and _comp.size() == Game.W * Game.H:
-		return
-	_g = g
-	_ver = ver
 	var W := Game.W
 	var H := Game.H
 	var n := W * H
-	_free.resize(n)
-	for i in n:
-		var v := int(g.solid[i])
-		_free[i] = 1 if v == 0 or v == 3 or v == 5 else 0
-	_open.resize(n)
-	_open.fill(0)
-	for y in H - 1:
-		for x in W - 1:
-			var i := y * W + x
-			if _free[i] == 1 and _free[i + 1] == 1 and _free[i + W] == 1 and _free[i + W + 1] == 1:
-				_open[i] = 1
-	_comp.resize(n)
-	_comp.fill(-1)
-	var stack := PackedInt32Array()
-	stack.resize(n)
+	if _g == g and _ver == ver and _inmain.size() == n:
+		return
+	# (brood-ai-perf: the whole map was read again and its pieces flooded block by block each time the grid changed, 9 ms
+	# in GDScript, and the Brood computer's spot searches ran into it several times a minute. Now only the cells the log
+	# names are read again (a copy of the grid says if anything else changed: then all of it, as before), and the pieces
+	# come from the rows' runs of open blocks: the same open blocks, the same biggest piece)
+	var full := _g != g or _free.size() != n or _solid.size() != n or ver < _ver
+	if not full:
+		for r in g.solid_log.slice(_ver, ver):
+			var rc := (r as Rect2i).intersection(Rect2i(0, 0, W, H))
+			for y in range(rc.position.y, rc.end.y):
+				for x in range(rc.position.x, rc.end.x):
+					var i := y * W + x
+					var v := int(g.solid[i])
+					_solid[i] = v
+					_free[i] = 1 if v == 0 or v == 3 or v == 5 else 0
+			for y in range(maxi(rc.position.y - 1, 0), mini(rc.end.y, H - 1)):
+				for x in range(maxi(rc.position.x - 1, 0), mini(rc.end.x, W - 1)):
+					var i := y * W + x
+					_open[i] = 1 if _free[i] == 1 and _free[i + 1] == 1 and _free[i + W] == 1 and _free[i + W + 1] == 1 else 0
+		if _solid != g.solid:
+			full = true          # (a change the log did not name)
+	if full:
+		_solid = g.solid.duplicate()
+		_free.resize(n)
+		for i in n:
+			var v := int(_solid[i])
+			_free[i] = 1 if v == 0 or v == 3 or v == 5 else 0
+		_open.resize(n)
+		_open.fill(0)
+		for y in H - 1:
+			for x in W - 1:
+				var i := y * W + x
+				if _free[i] == 1 and _free[i + 1] == 1 and _free[i + W] == 1 and _free[i + W + 1] == 1:
+					_open[i] = 1
+	_g = g
+	_ver = ver
+	_pieces(W, H)
+
+
+## The pieces of open ground (4-way through open blocks) from each row's runs of open blocks, and the biggest: the most
+## blocks, of equal ones the one whose first block comes first row by row (the order the block-by-block flood numbered
+## them in). _inmain: 1 for the biggest piece's blocks.
+static func _pieces(W: int, H: int) -> void:
+	var n := W * H
+	var rr := _runs(_open, W, H)
+	var rs: PackedInt32Array = rr[0]
+	var re: PackedInt32Array = rr[1]
+	var root: PackedInt32Array = rr[2]
+	# (the root of a piece is its earliest run: the union keeps the lower number, and runs are numbered in scan order)
+	var cnt := {}
+	for m in rs.size():
+		cnt[root[m]] = int(cnt.get(root[m], 0)) + re[m] - rs[m]
 	var best := -1
 	var best_n := 0
-	var id := 0
-	for s in n:
-		if _open[s] == 0 or _comp[s] >= 0:
-			continue
-		var top := 1
-		stack[0] = s
-		_comp[s] = id
-		var cnt := 0
-		while top > 0:
-			top -= 1
-			var c := stack[top]
-			cnt += 1
-			var x := c % W
-			for j in [c - 1 if x > 0 else -1, c + 1 if x < W - 2 else -1, c - W, c + W]:
-				if j < 0 or j >= n or _open[j] == 0 or _comp[j] >= 0:
-					continue
-				_comp[j] = id
-				stack[top] = j
-				top += 1
-		if cnt > best_n:
-			best_n = cnt
-			best = id
-		id += 1
-	_main = best
+	for rt in cnt:
+		if int(cnt[rt]) > best_n or (int(cnt[rt]) == best_n and rt < best):
+			best_n = int(cnt[rt])
+			best = rt
+	_inmain = PackedByteArray()
+	if best < 0:
+		_inmain.resize(n)
+		_inmain.fill(1)          # (no open block at all: as the flood's numbers had it, every block "in" a piece -1)
+		return
+	if _ones.size() < n:
+		_ones.resize(n)
+		_ones.fill(1)
+		_zeros.resize(n)
+		_zeros.fill(0)
+	var at := 0
+	for m in rs.size():
+		if root[m] == best:
+			if rs[m] > at:
+				_inmain.append_array(_zeros.slice(0, rs[m] - at))
+			_inmain.append_array(_ones.slice(0, re[m] - rs[m]))
+			at = re[m]
+	if at < n:
+		_inmain.append_array(_zeros.slice(0, n - at))
+
+
+## The pieces of a grid of blocks (1 open), ww a row, 4-way: [each run's first block, the block after its last, its piece
+## (the number of the piece's first run: runs are numbered row by row, left to right), each row's first run (wh + 1)].
+static func _runs(grid: PackedByteArray, ww: int, wh: int) -> Array:
+	var rs := PackedInt32Array()
+	var re := PackedInt32Array()
+	var up := PackedInt32Array()
+	var row0 := PackedInt32Array()
+	row0.resize(wh + 1)
+	for y in wh:
+		row0[y] = rs.size()
+		var r := grid.slice(y * ww, y * ww + ww)
+		var x := 0
+		while x < ww:
+			var a := r.find(1, x)
+			if a < 0:
+				break
+			var b := r.find(0, a)
+			if b < 0:
+				b = ww
+			rs.append(y * ww + a)
+			re.append(y * ww + b)
+			up.append(up.size())
+			x = b
+		if y > 0:
+			var k := row0[y - 1]
+			var k1 := row0[y]
+			for m in range(row0[y], rs.size()):
+				var a2 := rs[m] - ww
+				var b2 := re[m] - ww
+				while k < k1 and re[k] <= a2:
+					k += 1
+				var kk := k
+				while kk < k1 and rs[kk] < b2:
+					var ra := _find(up, m)
+					var rb := _find(up, kk)
+					if ra != rb:
+						if ra < rb:
+							up[rb] = ra
+						else:
+							up[ra] = rb
+					kk += 1
+	row0[wh] = rs.size()
+	var root := PackedInt32Array()
+	root.resize(rs.size())
+	for m in rs.size():
+		root[m] = _find(up, m)
+	return [rs, re, root, row0]
+
+
+## The piece (_runs) of open block j, -1 for a shut one.
+static func _root_at(rr: Array, j: int, ww: int) -> int:
+	var rs: PackedInt32Array = rr[0]
+	var re: PackedInt32Array = rr[1]
+	var row0: PackedInt32Array = rr[3]
+	var y := j / ww
+	var lo := row0[y]
+	var hi := row0[y + 1] - 1
+	while lo <= hi:
+		var mid := (lo + hi) / 2
+		if re[mid] <= j:
+			lo = mid + 1
+		elif rs[mid] > j:
+			hi = mid - 1
+		else:
+			return (rr[2] as PackedInt32Array)[mid]
+	return -1
+
+
+static func _find(up: PackedInt32Array, m: int) -> int:
+	var r := m
+	while up[r] != r:
+		r = up[r]
+	while up[m] != r:          # (path compression)
+		var nx := up[m]
+		up[m] = r
+		m = nx
+	return r
 
 
 ## Game's biggest walkable area (its regions: 1-wide, 4-way): where a unit has a way out to the rest of the map.
@@ -182,6 +296,16 @@ static func _check(g: Game, t: int, k: String, p: Vector2, me: Unit, sc: float, 
 	var foot := Rect2i(c, sz)
 	var plan := _plan_cells(g, t, me)
 	var mine := _mine(me)
+	if _lc_g != g or _lc.size() > LC_MAX:
+		_lc.clear()
+		_lc_g = g
+	# (brood-ai-perf: kept answers first, by the grid's version and the plans and its own cells, as cheap to ask as can
+	# be (only a spot the quick yes below turned down was ever kept); on the whole map that is the key; in a window, on
+	# a miss, by what the window holds (the grid changed somewhere else since), further down)
+	var vkey: Array = [_ver, whole, c, sz, plan.keys(), mine.keys()]
+	var got = _lc.get(vkey)
+	if got != null:
+		return _verdict(g, t, me, foot, sz, whole, got)
 	# the quick yes: free ground two cells wide all round it, so every lane round it stays
 	var ring := Rect2i(c - Vector2i(RING, RING), sz + Vector2i(RING, RING) * 2)
 	var all_free := true
@@ -200,7 +324,13 @@ static func _check(g: Game, t: int, k: String, p: Vector2, me: Unit, sc: float, 
 			break
 	if all_free:
 		return ""
-	# the window (block coordinates, inclusive), or the whole map
+	# (brood-ai-perf: the pieces of ground this footprint would cut off depend only on the free cells under the window
+	# and, round the window, which blocks are the open map; on the whole map on the grid (the same while g.solid_log
+	# is), the plans' cells and its own cells. Kept by those (_lc), so the same spot asked again (a Sire with no nest
+	# asked the same 20 spots every think, 12 ms) is only the units' count, _verdict)
+	# the window (block coordinates, inclusive), or the whole map; and the free cells under it (the grid's, its own cells
+	# free, the plans' shut), cw a row
+	var mkey: Array
 	var x0 := 0
 	var y0 := 0
 	var x1 := W - 2
@@ -210,30 +340,74 @@ static func _check(g: Game, t: int, k: String, p: Vector2, me: Unit, sc: float, 
 		y0 = maxi(0, c.y - MARGIN)
 		x1 = mini(W - 2, c.x + sz.x - 1 + MARGIN)
 		y1 = mini(H - 2, c.y + sz.y - 1 + MARGIN)
+	var cw := W if whole else x1 - x0 + 2
+	var cells: PackedByteArray
+	if whole:
+		cells = _free.duplicate()
+	else:
+		cells = PackedByteArray()
+		for y in range(y0, y1 + 2):
+			cells.append_array(_free.slice(y * W + x0, y * W + x1 + 2))
+	var ch := cells.size() / cw
+	var changed := PackedInt32Array()          # (the cells changed, in the window's numbering)
+	for pass_i in 2:
+		var src: Dictionary = mine if pass_i == 0 else plan
+		var v := 1 if pass_i == 0 else 0
+		for i0 in src:
+			var cx := int(i0) % W - x0
+			var cy := int(i0) / W - y0
+			if cx < 0 or cy < 0 or cx >= cw or cy >= ch:
+				continue
+			cells[cy * cw + cx] = v
+			changed.append(cy * cw + cx)
+	if whole:
+		mkey = vkey
+	else:
+		# (round the window: which blocks are the open map, where its ways out are looked for)
+		var edge := PackedByteArray()
+		if y0 > 0:
+			edge.append_array(_inmain.slice((y0 - 1) * W + x0, (y0 - 1) * W + x1 + 1))
+		if y1 < H - 2:
+			edge.append_array(_inmain.slice((y1 + 1) * W + x0, (y1 + 1) * W + x1 + 1))
+		for y in range(y0, y1 + 1):
+			edge.append(_inmain[y * W + x0 - 1] if x0 > 0 else 2)
+			edge.append(_inmain[y * W + x1 + 1] if x1 < W - 2 else 2)
+		mkey = [c, sz, cells, edge]
+	got = _lc.get(mkey) if not whole else null
+	if got == null:
+		got = _cut_off(c, sz, foot, cells, cw, changed, x0, y0, x1, y1, whole)
+		_lc[mkey] = got
+	_lc[vkey] = got
+	return _verdict(g, t, me, foot, sz, whole, got)
+
+
+## The pieces of open ground a footprint `foot` would cut off from the open map (_check's sums): [x0, y0, ww, wh, piece
+## of each window block (-1 none), [blocks of each piece, in the scan order]], or [] for none.
+static func _cut_off(c: Vector2i, sz: Vector2i, foot: Rect2i, cells: PackedByteArray, cw: int, changed: PackedInt32Array, x0: int, y0: int, x1: int, y1: int, whole: bool) -> Array:
+	var W := Game.W
+	var H := Game.H
 	var ww := x1 - x0 + 1
 	var wh := y1 - y0 + 1
 	var n := ww * wh
 	var ob := PackedByteArray()          # open before
-	var oa := PackedByteArray()          # open after
-	ob.resize(n)
-	oa.resize(n)
-	var fr := _free.duplicate()          # (free cells: the grid's, its own cells free, the plans' shut)
-	for i in mine:
-		fr[int(i)] = 1
-	for i in plan:
-		fr[int(i)] = 0
+	var oa: PackedByteArray              # open after
+	# (brood-ai-perf: the blocks open before are the grid's own open blocks (_open, the same test on _free) but for the
+	# blocks with a cell of its own or of a plan in them, tested again on the window's cells; the blocks open after are
+	# those, less the blocks touching the footprint. The same as testing every block, without a loop over all of them)
 	for ly in wh:
-		var y := y0 + ly
-		for lx in ww:
-			var x := x0 + lx
-			var i := y * W + x
-			if fr[i] == 0 or fr[i + 1] == 0 or fr[i + W] == 0 or fr[i + W + 1] == 0:
-				continue
-			var j := ly * ww + lx
-			ob[j] = 1
-			# (a block touching the footprint is shut after)
-			if not (x + 1 >= foot.position.x and x <= foot.end.x - 1 and y + 1 >= foot.position.y and y <= foot.end.y - 1):
-				oa[j] = 1
+		var st := (y0 + ly) * W + x0
+		ob.append_array(_open.slice(st, st + ww))
+	for i0 in changed:
+		var cx := i0 % cw
+		var cy := i0 / cw
+		for by in range(maxi(cy - 1, 0), mini(cy, wh - 1) + 1):
+			for bx in range(maxi(cx - 1, 0), mini(cx, ww - 1) + 1):
+				var i := by * cw + bx
+				ob[by * ww + bx] = 0 if cells[i] == 0 or cells[i + 1] == 0 or cells[i + cw] == 0 or cells[i + cw + 1] == 0 else 1
+	oa = ob.duplicate()
+	for by in range(maxi(foot.position.y - 1, y0), mini(foot.end.y - 1, y1) + 1):
+		for bx in range(maxi(foot.position.x - 1, x0), mini(foot.end.x - 1, x1) + 1):
+			oa[(by - y0) * ww + (bx - x0)] = 0          # (a block touching the footprint is shut after)
 	# where the ways out are: a window's edge block with an open block of the open map just outside it; on the whole
 	# map, the open map's blocks far from the spot (the biggest piece, before)
 	var seeds_b := PackedInt32Array()
@@ -244,7 +418,7 @@ static func _check(g: Game, t: int, k: String, p: Vector2, me: Unit, sc: float, 
 		for ly in wh:
 			for lx in ww:
 				var j := ly * ww + lx
-				if ob[j] == 1 and oa[j] == 1 and _comp[ly * W + lx] == _main and not far.has_point(Vector2i(lx, ly)):
+				if ob[j] == 1 and oa[j] == 1 and _inmain[ly * W + lx] == 1 and not far.has_point(Vector2i(lx, ly)):
 					seeds_b.append(j)
 					seeds_a.append(j)
 					got = true
@@ -252,7 +426,7 @@ static func _check(g: Game, t: int, k: String, p: Vector2, me: Unit, sc: float, 
 			if got:
 				break
 		if not got:
-			return ""          # (no open map away from it to speak of)
+			return []          # (no open map away from it to speak of)
 	else:
 		for ly in wh:
 			for lx in ww:
@@ -268,27 +442,67 @@ static func _check(g: Game, t: int, k: String, p: Vector2, me: Unit, sc: float, 
 					var ox: int = x + dv.x
 					var oy: int = y + dv.y
 					if ox < x0 or oy < y0 or ox > x1 or oy > y1:
-						if ox >= 0 and oy >= 0 and ox <= W - 2 and oy <= H - 2 and _comp[oy * W + ox] == _main:
+						if ox >= 0 and oy >= 0 and ox <= W - 2 and oy <= H - 2 and _inmain[oy * W + ox] == 1:
 							outside = true
 							break
 				if outside:
 					seeds_b.append(j)
 					if oa[j] == 1:
 						seeds_a.append(j)
-	var rb := _flood(ob, ww, wh, seeds_b)
-	var ra := _flood(oa, ww, wh, seeds_a)
-	# the ground that had a way out and lost it (still open: not under the footprint)
-	var lost := PackedByteArray()
-	lost.resize(n)
-	var any := false
-	for j in n:
-		if rb[j] == 1 and oa[j] == 1 and ra[j] == 0:
-			lost[j] = 1
-			any = true
-	if not any:
+	# the ground that had a way out and lost it (still open: not under the footprint), in pieces (4-way), in the order
+	# the scan comes on them. (brood-ai-perf: from the pieces of open ground before and after (_runs: each row's runs of
+	# open blocks joined to the runs they touch above), not two floods block by block: a block had a way out before if
+	# its piece before holds a way-out block (seeds_b), and has one after the same way; ground that lost it is a whole
+	# piece after (the pieces after lie inside the pieces before), so the pieces lost are those)
+	var rb_ := _runs(ob, ww, wh)
+	var ra_ := _runs(oa, ww, wh)
+	var out_b := {}
+	for sj in seeds_b:
+		out_b[_root_at(rb_, sj, ww)] = true
+	var out_a := {}
+	for sj in seeds_a:
+		out_a[_root_at(ra_, sj, ww)] = true
+	var rs: PackedInt32Array = ra_[0]
+	var re: PackedInt32Array = ra_[1]
+	var root: PackedInt32Array = ra_[2]
+	var pid := PackedInt32Array()
+	var pieces: Array = []
+	var piece_of := {}          # a lost piece's root run -> its number
+	for m in rs.size():
+		var rt := root[m]
+		if out_a.has(rt):
+			continue
+		var id = piece_of.get(rt)
+		if id == null:
+			if rt != m or not out_b.has(_root_at(rb_, rs[m], ww)):
+				continue          # (its first run is the root: not lost there, not lost at all)
+			id = pieces.size()
+			piece_of[rt] = id
+			pieces.append(0)
+			if pid.is_empty():
+				pid.resize(n)
+				pid.fill(-1)
+		pieces[id] = int(pieces[id]) + re[m] - rs[m]
+		for jj in range(rs[m], re[m]):
+			pid[jj] = id
+	if pieces.is_empty():
+		return []
+	return [x0, y0, ww, wh, pid, pieces]
+
+
+## The answer from the cut-off pieces (_cut_off): its own units in a piece (a grub, a warrior: the creature rooting
+## itself is a footprint after), else a piece too big; a piece in the scan order decides, as before.
+static func _verdict(g: Game, t: int, me: Unit, foot: Rect2i, sz: Vector2i, whole: bool, got: Array) -> String:
+	if got.is_empty():
 		return ""
-	# its own units in it (a grub, a warrior: the creature rooting itself is a footprint after)
-	var who := {}
+	var x0: int = got[0]
+	var y0: int = got[1]
+	var ww: int = got[2]
+	var wh: int = got[3]
+	var pid: PackedInt32Array = got[4]
+	var pieces: Array = got[5]
+	var units := PackedInt32Array()
+	units.resize(pieces.size())
 	for u in g.units_near(Vector2(foot.get_center()) * T, (MARGIN + maxi(sz.x, sz.y)) * T * 1.5) if not whole else g.units:
 		if u == me or u.dead or u.team != t or u.is_air() or u._k_still or BroodRoot.has_fp(u) or u.off_field:
 			continue
@@ -297,73 +511,22 @@ static func _check(g: Game, t: int, k: String, p: Vector2, me: Unit, sc: float, 
 			var bc: Vector2i = uc + d - Vector2i(x0, y0)
 			if bc.x < 0 or bc.y < 0 or bc.x >= ww or bc.y >= wh:
 				continue
-			var j := bc.y * ww + bc.x
-			if lost[j] == 1:
-				who[j] = int(who.get(j, 0)) + 1
+			var id := pid[bc.y * ww + bc.x]
+			if id >= 0:
+				units[id] += 1
 				break
-	# each cut-off piece: too big, or with its own side in it
-	var seen := PackedByteArray()
-	seen.resize(n)
-	var stack := PackedInt32Array()
-	for s in n:
-		if lost[s] == 0 or seen[s] == 1:
-			continue
-		seen[s] = 1
-		stack.clear()
-		stack.append(s)
-		var cnt := 0
-		var units := 0
-		while not stack.is_empty():
-			var j: int = stack[stack.size() - 1]
-			stack.remove_at(stack.size() - 1)
-			cnt += 1
-			units += int(who.get(j, 0))
-			var lx := j % ww
-			for jj in [j - 1 if lx > 0 else -1, j + 1 if lx < ww - 1 else -1, j - ww, j + ww]:
-				if jj < 0 or jj >= n or lost[jj] == 0 or seen[jj] == 1:
-					continue
-				seen[jj] = 1
-				stack.append(jj)
-		if units > 0:
-			return "It would shut %d of its own in." % units
-		if cnt > TINY:
+	for i in pieces.size():
+		if units[i] > 0:
+			return "It would shut %d of its own in." % units[i]
+		if int(pieces[i]) > TINY:
 			return "It would close a pocket (keep a way out two tiles wide)."
 	return ""
 
 
-static func _flood(open: PackedByteArray, ww: int, wh: int, seeds: PackedInt32Array) -> PackedByteArray:
-	var n := ww * wh
-	var r := PackedByteArray()
-	r.resize(n)
-	var stack := PackedInt32Array()
-	stack.resize(n)
-	var top := 0
-	for s in seeds:
-		if open[s] == 1 and r[s] == 0:
-			r[s] = 1
-			stack[top] = s
-			top += 1
-	while top > 0:
-		top -= 1
-		var j := stack[top]
-		var lx := j % ww
-		if lx > 0 and open[j - 1] == 1 and r[j - 1] == 0:
-			r[j - 1] = 1
-			stack[top] = j - 1
-			top += 1
-		if lx < ww - 1 and open[j + 1] == 1 and r[j + 1] == 0:
-			r[j + 1] = 1
-			stack[top] = j + 1
-			top += 1
-		if j - ww >= 0 and open[j - ww] == 1 and r[j - ww] == 0:
-			r[j - ww] = 1
-			stack[top] = j - ww
-			top += 1
-		if j + ww < n and open[j + ww] == 1 and r[j + ww] == 0:
-			r[j + ww] = 1
-			stack[top] = j + ww
-			top += 1
-	return r
+## (brood-ai-perf) _cut_off's answers, by what they depend on (_check).
+const LC_MAX := 3000
+static var _lc := {}
+static var _lc_g: Game = null
 
 
 # ------------------------------------------------------------------ the swamp a source holds
