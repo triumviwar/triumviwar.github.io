@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.260", "items": [
+		"THE GRAZING HORSE is no longer bigger than the same horse standing or walking: its grazing pictures were drawn about a third too large (most when it grazes side-on).",
+	]},
 	{"v": "0.38.259", "items": [
 		"THE MUSIC PLAYER'S TICKS: every piece has a tick and only ticked pieces play, in every mode and at the main menu; RECOMMENDED (the default: every ElevenLabs piece and the best of the rest), ALL and NONE. Nothing was removed. 14 new ElevenLabs pieces: a second calm, opening and skirmish piece for each faction, and remakes of seven weaker pieces (Swamp Awakening, Flooded Forest Warpath, March of Iron Kings, Forge March, Three Thrones Overture, Eve of War, Cavalry in the Saddle). 333 new voice lines: Valadares in his new voice, the rider, Brother Tiago, Captain Sobral, Judge Fonseca and Citizen Morel in their final voices, and the Dragoon, Officer, Mortar, Powder Wagon, Messenger and Band now speak.",
 	]},
