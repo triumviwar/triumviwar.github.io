@@ -424,11 +424,11 @@ func _go(plan: String, why: String, read: String, saw: String) -> void:
 ## it counts as the opening's pick.
 func lean_now() -> String:
 	if ai.difficulty < 1 or OS.get_cmdline_user_args().has("optlean:off"):
-		return ""
-	if fac == "crown" and ai.has_method("hc") and ai.hc().lean_blocked():
-		return ""                # (ai-harass-crown "open": no blind lean, the common opening until the scout's read)                # (optlean:off: the tests and studies of the common opening, tools/test_ai_wall_vs_rush.gd)
+		return ""                # (optlean:off: the tests and studies of the common opening, tools/test_ai_wall_vs_rush.gd)
 	var f: int = ai._foe()
 	var d: float = Vector2(game.starts[team]).distance_to(Vector2(game.starts[f])) if f >= 0 else 999.0
+	if fac == "crown" and _lean_chance(foe(), d) > 0.0 and ai.has_method("hc") and ai.hc().lean_blocked():
+		return ""                # (ai-harass-crown "open": no blind lean, the common opening until the scout's read)
 	if _rng.randf() < _lean_chance(foe(), d):
 		AICrownRules.fire(ai, "optlean_rush")
 		lean = "rush"

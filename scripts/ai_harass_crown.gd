@@ -23,7 +23,7 @@ extends RefCounted
 ## DEFAULTS: see ON (what was measured to help stays on; docs/ai_harass_crown.md has the numbers).
 
 const NAMES := ["open", "raid", "gather", "hit"]
-const ON := {"open": false, "raid": false, "gather": false, "hit": false}
+const ON := {"open": true, "raid": true, "gather": false, "hit": false}
 
 const RAID_SHARE := 0.45         # a raid worth at most this share of the army at home ...
 const RAID_MAX := 650.0          # ... and at most this much is a small raid
