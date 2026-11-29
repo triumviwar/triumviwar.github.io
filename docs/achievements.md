@@ -175,6 +175,10 @@ ACH_OLD_MAN, ACH_WASTED, ACH_DRY_POWDER, ACH_WORLD_OURS, ACH_NO_CAPITAL, ACH_LOS
 - xvfb-run -a -s "-screen 0 1920x1080x24" godot --script res://tools/shot_achievements.gd -- --resolution 1280x720
   makes the pictures in docs/shots/achievements/.
 - To see the page by hand: OFFLINE, ACHIEVEMENTS.
+- The click sweep (tools/qa/click_sweep.sh --quick) now also walks the ACHIEVEMENTS page. Its run on this branch:
+  every part, about 3,000 presses, no ERROR, DEAD, STUCK or OFFSCREEN, no script error; the flags left (long music
+  titles cut, a few covered or no-op buttons, the device page's missing BACK) were there before.
+- The boot check (godot --headless --path . --quit-after 120) shows no script error.
 
 ## The badges
 
