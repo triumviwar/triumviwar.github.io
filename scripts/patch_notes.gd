@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"THE MAP POOL REMADE: four new lands from Act 3 for skirmish and the map editor, painted: SAVANNA (gold grass, red laterite, granite kopjes, acacia and baobab, termite mounds), MONSOON (wet green grass, red mud, rice-paddy fords, coconut palms, banyans and banana plants), MANGROVE (tidal mud, sand bars, brackish channels, stilt-rooted mangroves and nipa palms) and ICE (wind-packed snow, blue glacier ice, dark rock, a black polar sea, ice spires). Six new maps: Cornerhold (1v1, the main's ramp runs down into a walled corner with the natural), Baobab Kraal (1v1, savanna kopjes), Glacier Gate (1v1, an ice wall with two gates), Mangrove Reach (1v1, tidal channels), Malabar Rains (2v2, monsoon rivers) and Kongo Highveld (3v3, savanna and a green river valley). Every other map keeps its name and its fair halves but is dressed anew; several wear the new lands (Red Coast is now savanna and mangrove, Twin Fords monsoon, Frostmere and Whitecap Pass ice, Saltmarsh Isles mangrove, and Jade Wilds gains a palm village). Thornwood Maze is rebuilt as a real maze of rock and pine with its natural behind the main's own gap, and Redrock Canyon's corner base no longer has four ways in. The six maps the computer studies are played on keep their ground exactly: they only gain walk-through decorations.",
+	]},
 	{"v": "0.38.262", "items": [
 		"Settings > DISPLAY > MAIN MENU PICTURE: keep the battle painting, pick any campaign picture you have already seen in a mission (the ones you haven't seen stay black until you play the campaign), or RANDOM, a new one each time the game starts.",
 	]},

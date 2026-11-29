@@ -206,7 +206,7 @@ const NAMED := {
 			["forest", 121, 10.5, 8, 4, 0.55],
 		],
 		"woods": 52, "sites": [[39.5, 86.5, "ruins"], [97, 10.5, "village"]]},
-	"jade_wilds": {"name": "Jade Wilds", "size": [158, 158], "mode": "2v2", "biome": "jungle+monsoon", "mix": "patch", "water": "deep", "ford": "rapids", "seed": 2202,
+	"jade_wilds": {"name": "Jade Wilds", "size": [158, 158], "mode": "2v2", "biome": "jungle", "seed": 2202,
 		"about": "Thick jungle and a winding river with five fords.",
 		"bases": [{"hall": [8, 8], "hill": [10, 10, 15, 13], "ramp": [12, 26], "nat": [6, 30]},
 			{"hall": [59, 8], "hill": [60.5, 10, 15, 13], "ramp": [61, 26], "nat": [65, 30]}],

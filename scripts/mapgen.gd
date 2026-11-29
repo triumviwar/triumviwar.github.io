@@ -169,14 +169,14 @@ const BIOMES := {
 	# docs/act3_terrain_art.md). "plateau": the ground sets of the high ground (else its "low").
 	# SAVANNA: Africa's dry season (gold grass, red laterite roads, granite kopjes, acacia, baobab)
 	"savanna": {"low": ["sav_grass", "sav_grass", "sav_grass", "sav_earth"], "patches": true, "base": "sav_earth",
-		"high": "sav_rock", "plateau": ["sav_grass", "sav_rock", "sav_grass"],
+		"high": "sav_rock", "plateau": ["sav_grass", "sav_grass", "sav_rock", "sav_grass"],
 		"face": "sav_face", "ramp": "desert_ramp", "water": "water", "ford": "shingle",
 		"trees": 0.5, "tint": Color(1.1, 0.95, 0.75), "amb": "desert",
 		"tree_art": ["acacia", "acacia", "baobab"], "bush_art": ["savanna_grass", "thorns"],
 		"scatter": ["savanna_grass", "savanna_grass", "savanna_grass", "stones", "branches", "antlers", "termite_mound", "savanna_boulder"],
 		"kits": ["kraal", "camp", "market"]},
 	# MONSOON: India and the Indies in the rains (deep green grass, wet red earth, rice paddies, palms)
-	"monsoon": {"low": ["mon_grass", "mon_grass", "mon_earth"], "patches": true, "base": "mon_earth",
+	"monsoon": {"low": ["mon_grass", "mon_grass", "mon_grass", "mon_earth"], "patches": true, "base": "mon_earth",
 		"high": "mon_earth", "plateau": ["mon_grass", "mon_grass", "mon_earth"],
 		"face": "mon_face", "ramp": "grass_ramp", "water": "deep", "ford": "mon_paddy",
 		"trees": 0.8, "tint": Color(0.85, 1.05, 0.85), "amb": "marsh",

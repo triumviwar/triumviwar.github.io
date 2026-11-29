@@ -33,12 +33,13 @@ PROPS_DIR = act2.PROPS_DIR
 SRC = os.path.join(ROOT, "art", "redraws", "act3_terrain")
 DATA = os.path.join(ROOT, "scripts", "terrain_act3.gd")
 
-# ground set -> [variants, how much its colours are calmed (0 = as painted), brightness]
+# ground set -> [variants, how much its colours are calmed (0 = as painted), brightness, (blur px: softens a busy
+# picture so units read on it), (a colour and how far toward it: the mangrove's water made cooler so it reads as water)]
 GROUND = {
-    "sav_grass": [6, 0.30, 0.92], "sav_earth": [6, 0.32, 0.88], "sav_rock": [6, 0.15, 0.95],
+    "sav_grass": [6, 0.30, 0.92], "sav_earth": [6, 0.45, 0.84], "sav_rock": [6, 0.15, 0.95],
     "mon_grass": [6, 0.30, 0.90], "mon_earth": [6, 0.30, 0.86], "mon_paddy": [6, 0.15, 0.95],
-    "mgv_mud": [6, 0.10, 0.98], "mgv_sand": [6, 0.10, 0.95], "mgv_water": [6, 0.05, 1.0],
-    "polar_snow": [6, 0.0, 0.94], "polar_ice": [6, 0.25, 0.92], "polar_rock": [6, 0.0, 1.05], "polar_sea": [6, 0.0, 1.0],
+    "mgv_mud": [6, 0.25, 0.98, 0.8], "mgv_sand": [6, 0.20, 0.95, 0.7], "mgv_water": [6, 0.0, 0.85, 0.0, (52, 88, 92), 0.35],
+    "polar_snow": [6, 0.0, 0.94], "polar_ice": [6, 0.45, 0.9], "polar_rock": [6, 0.0, 1.05], "polar_sea": [6, 0.0, 1.0],
 }
 # the game's set name -> the picture it comes from (the older atlases already have "ice" and "savanna" sets,
 # so Act 3's take their own names)
@@ -76,7 +77,7 @@ def calm(a, k, bright):
     return (a * (1 - k) + grey * k) * bright
 
 
-def ground(set_name, n, k, bright):
+def ground(set_name, n, k, bright, blur=0.0, tint=None, share=0.0):
     im = load(set_name)
     if im is None:
         return False
@@ -86,6 +87,13 @@ def ground(set_name, n, k, bright):
                   (im.width - side) // 2 + side, (im.height - side) // 2 + side))
     a = np.asarray(im.resize((128, 128), Image.LANCZOS), dtype=float)
     a = calm(imp2.even_light(a), k, bright)
+    if tint is not None:
+        a = a * (1 - share) + np.array(tint, dtype=float) * share
+    if blur > 0:
+        from PIL import ImageFilter
+        # (the picture wraps: blurred as a 3 x 3 tiling so its edges stay seamless)
+        big = Image.fromarray(np.clip(np.tile(a, (3, 3, 1)), 0, 255).astype(np.uint8))
+        a = np.asarray(big.filter(ImageFilter.GaussianBlur(blur)), dtype=float)[128:256, 128:256]
     for v in range(n):
         x, y = CUTS[v % len(CUTS)]
         t = np.roll(np.roll(a, -y, 0), -x, 1)[:64, :64]
@@ -224,8 +232,8 @@ def main():
             print(("HAVE   " if load(w) is not None else "absent ") + w)
         return
     done = []
-    for s, (n, k, b) in GROUND.items():
-        if ground(s, n, k, b):
+    for s, v in GROUND.items():
+        if ground(s, *v):
             done.append(s)
     for e in EDGES:
         if strip(e):
