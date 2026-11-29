@@ -675,6 +675,31 @@ d05__ti_found | They hid in the chapel all night. They prayed the whole time, my
 d05__ti_back | They are in, Father. All we could find.
 d05__ti_choose | They ask you to choose, Father. They will do what you say.
 
+# ---- fonseca (5 lines)
+[ref refs/fonseca_ref.wav]
+[pitch 0.0]
+# calm
+[exaggeration 0.5]
+[cfg 0.3]
+d03__f_land | Doctor Lindqvist. I carry an order of the Holy See and of His Majesty. You know its contents.
+d03__f_dinner | Dinner? Well. The search can spare its magistrate for an hour. Sergeant, your men with me.
+d03__f_dinner_end | A fine table, Doctor. Now. Back to work, men.
+d03__f_dawn | We found what we found, Doctor. It will all be in my report, and in Rome.
+d03__f_c_dinner | The Doctor asks me to dine. I will go, Valadares. Somebody must watch the man himself.
+
+# ---- morel (6 lines)
+[ref refs/morel_ref.wav]
+[pitch 0.0]
+# calm
+[exaggeration 0.4]
+[cfg 0.3]
+d04__m_1 | No lord and no bishop. Good. Then let the valley learn it too, Meister, and quickly.
+d04__m_parley | Your priests have told you to fear us. Ask yourself who profits by your fear, Captain.
+d04__m_fear | Let the machines teach them, Meister. One lesson tonight saves a hundred later.
+d07__m_vote | Labour spared is a man set free. I vote with the motion, and so should the Meister.
+d07__m_2 | Machines that choose their own work. Is that not what the Assembly fought for?
+d07__m_brake | Pull it and you kill the city we built. Leave it. We beat them in the streets.
+
 # ---- rider (6 lines)
 [ref refs/rider_ref.wav]
 [pitch 0.0]

@@ -51,15 +51,15 @@ upt__messenger__move_3 | A caminho, senhor!
 upt__messenger__attack_1 | Eu? Lutar?
 upt__messenger__attack_2 | Vou tentar, senhor!
 
-[ref refs/u_balloon_ref.wav]
-upt__balloon__select_1 | Vejo a quilómetros!
-upt__balloon__select_2 | Balão no ar, senhor!
-upt__balloon__select_3 | Segurem bem a corda!
-upt__balloon__move_1 | Que o vento nos leve!
-upt__balloon__move_2 | A derivar para lá!
-upt__balloon__move_3 | Para cima e por cima!
-upt__balloon__attack_1 | Inimigo lá em baixo!
-upt__balloon__attack_2 | Ali estão, estou a vê-los!
+# (balloon: no voice yet) [ref refs/u_balloon_ref.wav]
+# (balloon: no voice yet) upt__balloon__select_1 | Vejo a quilómetros!
+# (balloon: no voice yet) upt__balloon__select_2 | Balão no ar, senhor!
+# (balloon: no voice yet) upt__balloon__select_3 | Segurem bem a corda!
+# (balloon: no voice yet) upt__balloon__move_1 | Que o vento nos leve!
+# (balloon: no voice yet) upt__balloon__move_2 | A derivar para lá!
+# (balloon: no voice yet) upt__balloon__move_3 | Para cima e por cima!
+# (balloon: no voice yet) upt__balloon__attack_1 | Inimigo lá em baixo!
+# (balloon: no voice yet) upt__balloon__attack_2 | Ali estão, estou a vê-los!
 
 [ref refs/u_band_ref.wav]
 upt__band__select_1 | A banda está pronta!

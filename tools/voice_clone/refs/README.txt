@@ -67,3 +67,6 @@ viceroy             The Viceroy of Goa: Portuguese nobleman in his sixties, tire
 governor            The southern colony's governor: stiff British officer in his fifties, clipped and formal.
 rider               (redone) a young breathless dragoon.  tiago (redone) Brother Tiago, a young Brazilian catechist.
 officer             (redone) Captain Sobral, a tired Portuguese-Brazilian dragoon captain.
+fonseca, morel      (redone 2026-11-28 in the paid account) Judge Fonseca; Citizen Morel.
+u_dragoon u_officer u_mortar u_wagon u_messenger u_band: the Crown units' voices (lines_units*.txt). The balloon
+                    observer's voice is not made yet: its lines are commented out until refs/u_balloon_ref.wav exists.

@@ -51,15 +51,15 @@ u__messenger__move_3 | On my way, sir!
 u__messenger__attack_1 | Me? Fight?
 u__messenger__attack_2 | I'll try, sir!
 
-[ref refs/u_balloon_ref.wav]
-u__balloon__select_1 | I can see for miles!
-u__balloon__select_2 | Balloon aloft, sir!
-u__balloon__select_3 | Hold the rope steady!
-u__balloon__move_1 | Let the wind take us!
-u__balloon__move_2 | Drifting that way!
-u__balloon__move_3 | Up and over!
-u__balloon__attack_1 | Enemy below!
-u__balloon__attack_2 | There they are, I see them!
+# (balloon: no voice yet) [ref refs/u_balloon_ref.wav]
+# (balloon: no voice yet) u__balloon__select_1 | I can see for miles!
+# (balloon: no voice yet) u__balloon__select_2 | Balloon aloft, sir!
+# (balloon: no voice yet) u__balloon__select_3 | Hold the rope steady!
+# (balloon: no voice yet) u__balloon__move_1 | Let the wind take us!
+# (balloon: no voice yet) u__balloon__move_2 | Drifting that way!
+# (balloon: no voice yet) u__balloon__move_3 | Up and over!
+# (balloon: no voice yet) u__balloon__attack_1 | Enemy below!
+# (balloon: no voice yet) u__balloon__attack_2 | There they are, I see them!
 
 [ref refs/u_band_ref.wav]
 u__band__select_1 | The band is ready!

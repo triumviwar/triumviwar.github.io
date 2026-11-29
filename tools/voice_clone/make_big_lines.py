@@ -86,7 +86,7 @@ SEED = ("valadares_angry_seed", "refs/explorer_ref.wav", 1.4, 0.3,
         "would not listen! Get the women to the canoes! Move!")
 ANGRY_TAGS = ("shout", "angry")
 # Voices whose reference changed: --all records every one of their lines again (Valadares had the explorer's voice).
-REVOICE = {"valadares", "rider", "tiago", "officer", "officer_old", "townsman"}  # 2026-11-29: paid-account voices for the last four
+REVOICE = {"valadares", "rider", "tiago", "officer", "officer_old", "townsman", "fonseca", "morel"}  # 2026-11-29: paid-account voices for the last four
 ORDER = ["ferrer", "lindqvist", "king", "hollweg", "valadares", "fairleigh", "ruggieri", "varenne", "jakob",
          "delorme", "benedito", "brother", "colonel", "machine", "captain", "pieter", "sergeant", "cardinal",
          "tomasz", "cardinal_dean", "printer", "weaver", "commissary", "guide", "teles", "joaquim", "volunteer", "assembly",

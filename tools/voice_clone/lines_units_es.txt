@@ -51,15 +51,15 @@ ues__messenger__move_3 | ¡En camino, señor!
 ues__messenger__attack_1 | ¿Yo? ¿Luchar?
 ues__messenger__attack_2 | ¡Lo intentaré, señor!
 
-[ref refs/u_balloon_ref.wav]
-ues__balloon__select_1 | ¡Veo a leguas!
-ues__balloon__select_2 | ¡Globo en el aire, señor!
-ues__balloon__select_3 | ¡Sujetad bien la cuerda!
-ues__balloon__move_1 | ¡Que nos lleve el viento!
-ues__balloon__move_2 | ¡Derivando hacia allá!
-ues__balloon__move_3 | ¡Arriba y por encima!
-ues__balloon__attack_1 | ¡Enemigo abajo!
-ues__balloon__attack_2 | ¡Ahí están, los veo!
+# (balloon: no voice yet) [ref refs/u_balloon_ref.wav]
+# (balloon: no voice yet) ues__balloon__select_1 | ¡Veo a leguas!
+# (balloon: no voice yet) ues__balloon__select_2 | ¡Globo en el aire, señor!
+# (balloon: no voice yet) ues__balloon__select_3 | ¡Sujetad bien la cuerda!
+# (balloon: no voice yet) ues__balloon__move_1 | ¡Que nos lleve el viento!
+# (balloon: no voice yet) ues__balloon__move_2 | ¡Derivando hacia allá!
+# (balloon: no voice yet) ues__balloon__move_3 | ¡Arriba y por encima!
+# (balloon: no voice yet) ues__balloon__attack_1 | ¡Enemigo abajo!
+# (balloon: no voice yet) ues__balloon__attack_2 | ¡Ahí están, los veo!
 
 [ref refs/u_band_ref.wav]
 ues__band__select_1 | ¡La banda está lista!
