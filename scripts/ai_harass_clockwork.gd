@@ -16,8 +16,12 @@ extends RefCounted
 ##             join a push out only as a real group (a quarter of the push or more) from the gathering point.
 ##  - `hitback` HIT BACK (ai_clockwork.gd): raided at home (or the enemy army at our door) from 4:00, up to three wound
 ##             Clock Soldiers or Springers go for the enemy's workers with the computer's own harass steering (AIHarass).
+##             v2 (the default form): only from 5:00 and only what it can spare (the army at home worth 2.5 times the
+##             enemies at our buildings, 700 at least, and not behind the enemy army it reckons); `ahcwhitback:v1` the first.
+## MEASURED (12 games an arm v the harass player to 15:00, 12 v the Hard OPTIMAL computers to 20:00, two base runs): flex,
+## raid and gather each a little better on both sets, none beyond the noise: ON. Hit back worse in both forms: OFF.
 
-const DEFAULT := {"flex": false, "raid": false, "gather": false, "hitback": false}
+const DEFAULT := {"flex": true, "raid": true, "gather": true, "hitback": false}
 
 static var _args := OS.get_cmdline_user_args()
 static var _team_only := _team_arg()

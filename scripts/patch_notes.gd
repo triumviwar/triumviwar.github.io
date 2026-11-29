@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"The Clockwork computer against raids (Normal and up): it no longer commits to an expensive build (Owls, Pendulums, the Heavy Works push) before its scout has read anything, and when raiders show up after it picked one it turns back to its balanced play once more; a small raid is met by a group its size against every faction (it was the Crown only) and a Clocktower raided twice gets one Ratchet Turret; its push waits until the army has gathered, and fresh units join a push as a group instead of a few at a time.",
+	]},
 	{"v": "0.38.262", "items": [
 		"Settings > DISPLAY > MAIN MENU PICTURE: keep the battle painting, pick any campaign picture you have already seen in a mission (the ones you haven't seen stay black until you play the campaign), or RANDOM, a new one each time the game starts.",
 	]},
