@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.275", "items": [
+		"Achievements: the first 8 painted badges are in (the campaign ones: The Iron Crown, Every Road Taken, Between Two Fires, That Is Not How It Went, Not One Left Behind, Thirty Seconds at the Quay, No Stone Thrown, Walk Softly). The other 21 keep their stand-in badge for now.",
+	]},
 	{"v": "0.38.274", "items": [
 		"THE BRASS SERPENT STUDY (docs/serpent_study.md): why the Serpent loses. The Clockwork computer's army never took its Serpents along (they stood at home all game), and even sent in well a new Serpent is about half as strong as Clock Soldiers of the same price; grown with small gears it matches them. Nothing changes in your games: the computer's fixes and four balance versions are switches for the owner to choose from.",
 	]},
