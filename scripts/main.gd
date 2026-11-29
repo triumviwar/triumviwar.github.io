@@ -1460,6 +1460,10 @@ func settings_rows(tab: String) -> Array:
 			# MAIN MENU PICTURE (owner 2026-11-29): the battle painting, a still seen in the campaign, or random
 			rows.append(_tag(_choice_row("MAIN MENU PICTURE", StillGallery.label(), func() -> void:
 				show_menu_pictures()), "menu_picture"))
+			rows.append(_tag(_toggle_row("SHOW PICTURE REPORT BUTTON", func() -> bool: return Settings.still_report_btn, func() -> void:
+				Settings.still_report_btn = not Settings.still_report_btn
+				Settings.save_all()), "still_report_btn"))
+			rows.append(_hint("A small flag on the campaign's paintings: report something that looks wrong in the picture in front of you. Your report stays on this device; nothing is sent by itself."))
 			var mm := _row("MINIMAP SOLIDITY")
 			var mms := HSlider.new()
 			UiStyle.touch_slider(mms)
@@ -1566,6 +1570,8 @@ func settings_rows(tab: String) -> Array:
 			rows.append(_tag(_choice_row("PATCH NOTES", "OPEN", func() -> void: show_patch_notes()), "patch_notes"))
 			rows.append(_tag(_choice_row("ACHIEVEMENTS", Loc.t("%d OF %d") % [Achievements.earned_count(), Achievements.LIST.size()], func() -> void: show_achievements(true)), "achievements"))
 			rows.append(_tag(_choice_row("ANIMATION VIEWER", "OPEN", func() -> void: show_anim_viewer()), "anim_viewer"))
+			if DevTools.still_viewer():        # (still-review: the designer's tool; off at release, DevTools)
+				rows.append(_tag(_choice_row("STILLS VIEWER", "OPEN", func() -> void: show_still_viewer()), "still_viewer"))
 			rows.append(_tag(_choice_row("RESET SETTINGS", "PRESS AGAIN TO RESET" if _reset_armed else "RESET", func() -> void:
 				if _reset_armed:
 					_reset_armed = false
@@ -1690,6 +1696,18 @@ func show_anim_viewer() -> AnimViewer:
 	if av.back_button != null:
 		_set_back(av.back_button)       # (qa-click-sweep: Esc did nothing; the phone's back asked to quit the game)
 	return av
+
+
+## THE STILLS VIEWER (still-review, docs/still_review.md): every campaign still to mark (designer only; DevTools).
+func show_still_viewer() -> StillViewer:
+	if not DevTools.still_viewer():
+		return null
+	var root := _page()
+	var sv := StillViewer.new()
+	sv.back_pressed.connect(func() -> void: show_settings())
+	root.add_child(sv)
+	_set_back(sv.back_button)
+	return sv
 
 
 ## Interface layout profiles and hotkeys.

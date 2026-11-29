@@ -1,0 +1,185 @@
+# The still review (job still-review, docs/still_review.md): the STILLS VIEWER, the STILL MARKER, the report flag
+
+> STILLS VIEWER
+pt VISUALIZADOR DE IMAGENS
+es VISOR DE IMÁGENES
+
+> SHOW PICTURE REPORT BUTTON
+pt MOSTRAR BOTÃO DE RELATAR IMAGEM
+es MOSTRAR BOTÓN DE INFORMAR IMAGEN
+
+> A small flag on the campaign's paintings: report something that looks wrong in the picture in front of you. Your report stays on this device; nothing is sent by itself.
+pt Uma pequena bandeira nas pinturas da campanha: relate algo que pareça errado na imagem à sua frente. O seu relatório fica neste aparelho; nada é enviado sozinho.
+es Una pequeña bandera en las pinturas de la campaña: informa de algo que parezca mal en la imagen que tienes delante. Tu informe se queda en este dispositivo; nada se envía solo.
+
+> Report a problem in this picture
+pt Relatar um problema nesta imagem
+es Informar de un problema en esta imagen
+
+> Draw round what looks wrong in this picture, pick what kind of problem it is and write what it should be instead. Nothing is sent by itself: you copy the report and post it yourself.
+pt Desenhe em volta do que parece errado nesta imagem, escolha o tipo de problema e escreva como deveria ser. Nada é enviado sozinho: você copia o relatório e o publica.
+es Dibuja alrededor de lo que parece mal en esta imagen, elige qué tipo de problema es y escribe cómo debería ser. Nada se envía solo: copias el informe y lo publicas tú.
+
+> ‹ PREVIOUS
+pt ‹ ANTERIOR
+es ‹ ANTERIOR
+
+> NEXT ›
+pt PRÓXIMA ›
+es SIGUIENTE ›
+
+> DRAW A MARK
+pt DESENHAR UMA MARCA
+es DIBUJAR UNA MARCA
+
+> OVAL
+pt OVAL
+es ÓVALO
+
+> LASSO
+pt LAÇO
+es LAZO
+
+> MARKS
+pt MARCAS
+es MARCAS
+
+> EXTRA OR MISSING LIMB
+pt MEMBRO A MAIS OU A MENOS
+es MIEMBRO DE MÁS O DE MENOS
+
+> WRONG HANDS OR FINGERS
+pt MÃOS OU DEDOS ERRADOS
+es MANOS O DEDOS MAL
+
+> FACE
+pt ROSTO
+es CARA
+
+> EXTRA OR MISSING WEAPON
+pt ARMA A MAIS OU A MENOS
+es ARMA DE MÁS O DE MENOS
+
+> WRONG UNIFORM OR COLOUR
+pt UNIFORME OU COR ERRADA
+es UNIFORME O COLOR EQUIVOCADO
+
+> WRONG ERA OR OBJECT
+pt ÉPOCA OU OBJETO ERRADO
+es ÉPOCA U OBJETO EQUIVOCADO
+
+> TEXT OR LETTERING
+pt TEXTO OU LETRAS
+es TEXTO O LETRAS
+
+> CREATURE ANATOMY
+pt ANATOMIA DA CRIATURA
+es ANATOMÍA DE LA CRIATURA
+
+> PERSPECTIVE OR SCALE
+pt PERSPECTIVA OU ESCALA
+es PERSPECTIVA O ESCALA
+
+> WHAT IT SHOULD BE INSTEAD
+pt COMO DEVERIA SER
+es CÓMO DEBERÍA SER
+
+> For example: two hands on the musket, not three
+pt Por exemplo: duas mãos no mosquete, não três
+es Por ejemplo: dos manos en el mosquete, no tres
+
+> What should it be instead?
+pt Como deveria ser?
+es ¿Cómo debería ser?
+
+> DELETE THIS MARK
+pt APAGAR ESTA MARCA
+es BORRAR ESTA MARCA
+
+> SAVE REPORT
+pt SALVAR RELATÓRIO
+es GUARDAR INFORME
+
+> OPEN THE DISCORD
+pt ABRIR O DISCORD
+es ABRIR EL DISCORD
+
+> EXPORT ALL REPORTS
+pt EXPORTAR TODOS OS RELATÓRIOS
+es EXPORTAR TODOS LOS INFORMES
+
+> Keys: B box, O oval, L lasso, M move, F fit, Delete removes the chosen mark, Esc closes.
+pt Teclas: B caixa, O oval, L laço, M mover, F ajustar, Delete apaga a marca escolhida, Esc fecha.
+es Teclas: B caja, O óvalo, L lazo, M mover, F ajustar, Supr borra la marca elegida, Esc cierra.
+
+> Nothing marked: nothing kept.
+pt Nada marcado: nada guardado.
+es Nada marcado: nada guardado.
+
+> Saved: %s
+pt Salvo: %s
+es Guardado: %s
+
+> Thank you! Your report is kept on this device. Press COPY REPORT, then post it on our Discord with the saved picture.
+pt Obrigado! O seu relatório fica guardado neste aparelho. Toque em COPIAR RELATÓRIO e publique-o no nosso Discord com a imagem salva.
+es ¡Gracias! Tu informe queda guardado en este dispositivo. Pulsa COPIAR INFORME y publícalo en nuestro Discord con la imagen guardada.
+
+> The report is copied: paste it where you like.
+pt O relatório foi copiado: cole-o onde quiser.
+es El informe está copiado: pégalo donde quieras.
+
+> Thank you! Paste the report on our Discord with the saved picture.
+pt Obrigado! Cole o relatório no nosso Discord com a imagem salva.
+es ¡Gracias! Pega el informe en nuestro Discord con la imagen guardada.
+
+> %d reports exported to %s (the text of them all is copied too).
+pt %d relatórios exportados para %s (o texto de todos também foi copiado).
+es %d informes exportados a %s (el texto de todos también está copiado).
+
+> No marks yet: pick BOX, OVAL or LASSO and draw round a problem on the picture.
+pt Nenhuma marca ainda: escolha CAIXA, OVAL ou LAÇO e desenhe em volta de um problema na imagem.
+es Aún no hay marcas: elige CAJA, ÓVALO o LAZO y dibuja alrededor de un problema en la imagen.
+
+> MARK %d
+pt MARCA %d
+es MARCA %d
+
+> REVIEWED ✓
+pt REVISADA ✓
+es REVISADA ✓
+
+> MARK AS REVIEWED
+pt MARCAR COMO REVISADA
+es MARCAR COMO REVISADA
+
+> This picture is not in the game.
+pt Esta imagem não está no jogo.
+es Esta imagen no está en el juego.
+
+> The stills viewer is switched off in this build.
+pt O visualizador de imagens está desligado nesta versão.
+es El visor de imágenes está desactivado en esta versión.
+
+> EXPORT ALL
+pt EXPORTAR TUDO
+es EXPORTAR TODO
+
+> For the designer only (removed at release). Open a still to mark what the painter got wrong: draw round it, pick the kind of problem and write what you want instead. EXPORT ALL gathers every report for Claude.
+pt Só para o designer (removido no lançamento). Abra uma imagem para marcar o que o pintor errou: desenhe em volta, escolha o tipo de problema e escreva o que quer no lugar. EXPORTAR TUDO reúne todos os relatórios para o Claude.
+es Solo para el diseñador (se quita al lanzar). Abre una imagen para marcar lo que el pintor hizo mal: dibuja alrededor, elige el tipo de problema y escribe lo que quieres en su lugar. EXPORTAR TODO reúne todos los informes para Claude.
+
+> UNMARKED
+pt SEM MARCAS
+es SIN MARCAS
+
+> REVIEWED
+pt REVISADAS
+es REVISADAS
+
+> %d stills · %d marked · %d reviewed
+pt %d imagens · %d marcadas · %d revisadas
+es %d imágenes · %d marcadas · %d revisadas
+
+> No still fits this filter.
+pt Nenhuma imagem com este filtro.
+es Ninguna imagen con este filtro.

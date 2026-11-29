@@ -8,6 +8,7 @@ var still: Dictionary = {}           # {"caption", "image"?}
 var colour := Color(0.75, 0.2, 0.2)  # the side's colour (its banner on the placeholder)
 var show_caption := true
 var _tex: Texture2D = null
+var _path := ""
 
 
 static func make(st: Dictionary, col: Color, caption := true) -> StillView:
@@ -18,6 +19,7 @@ static func make(st: Dictionary, col: Color, caption := true) -> StillView:
 	var img := String(st.get("image", ""))
 	if img != "" and ResourceLoader.exists(img):
 		v._tex = load(img)
+		v._path = img
 		StillGallery.mark(img)        # (the player has seen it: it may be the main menu's picture now)
 	v.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	return v
@@ -25,6 +27,19 @@ static func make(st: Dictionary, col: Color, caption := true) -> StillView:
 
 func _ready() -> void:
 	resized.connect(queue_redraw)
+	if _tex:
+		StillReportIcon.attach(self, _path)     # (still-review: the player's REPORT A PROBLEM flag, top right)
+
+
+## Where the painting itself is drawn in the view (the whole picture at its own shape, centred).
+func picture_rect() -> Rect2:
+	if _tex == null:
+		return Rect2(Vector2.ZERO, size)
+	var ts := _tex.get_size()
+	if ts.x <= 0.0 or ts.y <= 0.0:
+		return Rect2(Vector2.ZERO, size)
+	var fit := minf(size.x / ts.x, size.y / ts.y)
+	return Rect2((size - ts * fit) * 0.5, ts * fit)
 
 
 func _draw() -> void:

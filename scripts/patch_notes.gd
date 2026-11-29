@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.272", "items": [
+		"REPORT A PROBLEM IN A PICTURE: every painting of the campaign (a mission's opening and ending, a line's picture, a briefing, a debrief) has a small flag at its top right. Press it and the show waits while you mark what looks wrong: draw a box, an oval or a free outline round it, pick the kind of problem (an extra or missing limb, hands, a face, a weapon, a uniform or colour, something from the wrong age, lettering, a creature's body, the scale) and write what it should be instead. SAVE REPORT keeps it on your device, COPY REPORT copies it to post on our Discord with the saved picture: nothing is sent by itself. Settings > DISPLAY > SHOW PICTURE REPORT BUTTON hides the flag.",
+	]},
 	{"v": "0.38.271", "items": [
 		"ACHIEVEMENTS: 29 hard ones, no freebies (OFFLINE > ACHIEVEMENTS, or Settings > OTHER): in the campaign (every mission on HARD in Ironman, the mirror missions, the Thirteenth Hour with every townsman out, Varenne taken before the boat, walking softly past the nest...), against the HARD computer (all nine matchups against OPTIMAL, two against one, not a building lost, the Brood Mother killed before 9:00, a surrender before 10:00...), feats inside a match (40 canister kills, ten fights with the guns set, a three-headed Hydra, a Tyrant Sire's 50 kills...), the World War, tournaments and online, and two hidden ones. Each has its badge, its rule and your progress; a banner and a chime when you earn one. They are kept apart from your saves and the campaign (a new campaign never takes them away) and count only in real games against the computer or people: not when watching computers, in replays, the editor or the sandbox. The Steam version will show them on Steam too.",
 	]},
