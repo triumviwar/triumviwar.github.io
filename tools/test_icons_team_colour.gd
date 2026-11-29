@@ -261,5 +261,6 @@ func _run() -> void:
 	Settings.device = dev
 	Settings.cb_mode = cb0
 	ColourAccess.changed()
+	TeamIcon.changed()
 	print("DONE  %d failed" % fails)
 	quit(1 if fails > 0 else 0)

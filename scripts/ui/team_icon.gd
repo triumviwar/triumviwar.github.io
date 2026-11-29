@@ -116,3 +116,4 @@ static func recolour(img: Image, mask: PackedByteArray, col: Color) -> void:
 ## to keep it small.
 static func changed() -> void:
 	_cache.clear()
+	_masks.clear()
