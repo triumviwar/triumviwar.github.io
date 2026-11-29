@@ -149,10 +149,15 @@ func _raid_value(spots: Array) -> float:
 	return v
 
 
+## The army at home: the men not in a wave, the squads already out at raids counted too (else sending a squad made the
+## same raid look big on the next think and the answer flipped back to the whole army).
 func _home_value(army: Array) -> float:
 	var v := 0.0
 	for u in army:
-		if not ai._wave_set.has(u):
+		if not ai._wave_set.has(u) and not squad.has(u):
+			v += ai._unit_value(u)
+	for u in squad:
+		if is_instance_valid(u) and not u.dead:
 			v += ai._unit_value(u)
 	return v
 
