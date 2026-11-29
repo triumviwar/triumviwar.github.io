@@ -184,6 +184,9 @@ func _crown_counters() -> Dictionary:
 			for k in ["floor_trained", "floor_held_t", "floor_built", "floor_looks", "line_short_t", "counters", "hold_waits", "held_t"]:
 				if k in vb:
 					d["vb_" + k] = vb.get(k)
+		var hcx = a.get("ahc")
+		if hcx != null:
+			d["ahcr"] = hcx.summary()      # (ai-harass-crown: what its fixes did, scripts/ai_harass_crown.gd)
 		var sk = a.get("stk")
 		if sk != null:
 			d["stack"] = sk.counters()     # (crown-build-stack: helpers sent, build times)

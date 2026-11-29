@@ -976,6 +976,8 @@ var _bo_lab_keep_last := -1.0
 ## An ARMED enemy at our buildings (the free-posts rules step aside for it); an enemy worker scouting the base is not one
 ## (the owner's game: a Winder scout at the Farms held the labourers' gold back at 1:15-2:00 and 4:15-5:15).
 func _posts_threat() -> bool:
+	if ahc != null and ahc.economy_on():
+		return false            # (ai-harass-crown "raid")
 	if posts_scout_off:
 		return _threat() != Vector2.INF
 	for b in game.buildings:
@@ -1034,6 +1036,8 @@ var _raided_v := false
 
 
 func _raided() -> bool:
+	if ahc != null and ahc.economy_on():
+		return false            # (ai-harass-crown "raid": a small raid met by its squad keeps the economy going)
 	if game.clock - _raided_t < 1.0:
 		return _raided_v
 	_raided_t = game.clock
@@ -1043,6 +1047,8 @@ func _raided() -> bool:
 			if not o.dead and game.hostile(o.team, team) and not o.is_worker() and o.armed() and not o.off_field \
 					and game.is_visible_to(team, o.position):
 				_raided_v = true
+				if ahc != null:
+					ahc.note_raided()
 				return true
 	return false
 
@@ -1750,6 +1756,8 @@ const CR_EDGE_BROOD := 1.5
 
 
 func _wave_worth(ready: Array) -> bool:
+	if hc().gather_wait(ready):
+		return false              # (ai-harass-crown "gather": the wave waits at the rally for its men)
 	if siege != null:
 		return false              # (the siege plan: its push goes, AICrownSiege._maybe_go)
 	if dfn != null and dfn.wave_waits(ready):
@@ -2718,6 +2726,8 @@ func dragoon_plan() -> bool:
 
 
 func _on_errand(u: Unit) -> bool:
+	if ahc != null and ahc.has(u):
+		return true           # (ai-harass-crown "raid": the squad sent to a small raid and the hall guards)
 	if dr != null and dr.has(u):
 		return true
 	if siege != null and siege.has(u):
@@ -2885,7 +2895,46 @@ func _army() -> void:
 	if mirror() != null:
 		cm.press()              # (crown-mirror-coach: the side ahead presses, AICrownMirror.press)
 		AIWr1000CrownMirror.army_tick(self)     # (wr1000-crown-mirror: its mirror experiments on the wave)
+	hc().army_tick()            # (ai-harass-crown: the squads, the hall guards, hitting back)
 	super()
+
+
+## (ai-harass-crown, scripts/ai_harass_crown.gd) the Crown computer against harass: its fixes, each with a switch.
+var ahc: AIHarassCrown = null
+
+
+func hc() -> AIHarassCrown:
+	if ahc == null:
+		ahc = AIHarassCrown.new(self)
+	return ahc
+
+
+## (ai-harass-crown "raid") a small raid is met by a squad its size (AIHarassCrown.defend), else the shared answer.
+func _defend(army: Array, threat: Vector2, spots: Array) -> void:
+	if hc().defend(army, spots):
+		return
+	super(army, threat, spots)
+
+
+## (ai-harass-crown "raid") ... and the rest of the army plays on.
+func _threat_minor(army: Array, spots: Array) -> bool:
+	if hc().small_raid(army, spots):
+		return true
+	return super(army, spots)
+
+
+## (ai-harass-crown "raid") raiders its army can meet are no rush that holds the labourers back.
+func _army_first() -> bool:
+	if not super():
+		return false
+	return not (ahc != null and ahc.raid_only())
+
+
+## (ai-harass-crown "raid") the hands that ran go to a safe post soon.
+func _fled_back() -> void:
+	super()
+	if ahc != null:
+		ahc.repost(_fled)
 
 
 

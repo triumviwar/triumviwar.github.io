@@ -249,7 +249,13 @@ func _run() -> void:
 		await _until(90.0)
 		labs_90 = g.workers(0).size()
 	print("   Crown OPTIMAL v a Brood: Barracks %d s, Farm 2 %d s, labourers at 1:30 %d, pick %s" % [int(t_bar), int(t_farm), labs_90, str(pk)])
-	check(t_bar > 0.0 and t_farm > 0.0 and t_bar <= t_farm, "the common opening: the Barracks, then the second Farm (%d s, %d s)" % [int(t_bar), int(t_farm)])
+	# (ai-harass-crown "open": with no blind lean the common opening is played from the start, with the Crown coach's FARM
+	# FIRST (the owner 2026-11-16: the second Farm right after the Gate, then the Barracks); before, the lean skipped it here
+	# and the case was set back to the common opening after the order was laid)
+	if AICrownCoach.farm_first() and AIHarassCrown.sw("open"):
+		check(t_bar > 0.0 and t_farm > 0.0 and t_farm <= t_bar, "the common opening: the second Farm, then the Barracks (farm first; %d s, %d s)" % [int(t_farm), int(t_bar)])
+	else:
+		check(t_bar > 0.0 and t_farm > 0.0 and t_bar <= t_farm, "the common opening: the Barracks, then the second Farm (%d s, %d s)" % [int(t_bar), int(t_farm)])
 	check(not mill_before, "no Powder Mill before the scout's read")
 	check(labs_90 >= 9, "the labourers keep coming while it waits for the read (%d at 1:30)" % labs_90)
 	check(not _log_has("Optimal waited") and not _log_has("OPTIMAL's pick: Optimal waited"), "the pick never waits with the gold in the bank")

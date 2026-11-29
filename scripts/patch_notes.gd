@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.285", "items": [
+		"THE CROWN COMPUTER AGAINST RAIDS (Normal and up; no unit, price or rule changed): a few riders, Raptors or Clock Soldiers at its labourers are met by a squad worth twice the raid, standing at the raided Farm, while the rest of its army plays on; its labourers keep being trained and run back to a safe Farm soon instead of waiting a minute at a hall; a Town Hall raided twice keeps two Musketeers by it. Against the Brood it no longer leans to the Horseman rush before its scout has seen anything: it plays the common opening and picks from what it sees.",
+	]},
 	{"v": "0.38.284", "items": [
 		"Redrawn art: the grub carrying its cocoon (four views), spinning it (three views) and dying with it (one view) now match its walking body; the Tyrant Challenger walks away from you with a real gait.",
 	]},

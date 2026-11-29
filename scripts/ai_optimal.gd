@@ -365,8 +365,20 @@ func on_read(verdict: String, saw: String) -> void:
 	var c := choose(read)
 	if c.is_empty():
 		say("reads %s [%s]: keeps %s (%s)" % [read, saw, plan_name(current), "what it plays already answers it"])
+		_hc_note(read)
 		return
 	_go(String(c[0]), String(c[1]), read, saw)
+	_hc_note(read)
+
+
+## (ai-harass-crown "open") the Crown computer keeps its last read: a sharp turn of it earns one more pick (_go)
+func _hc_note(read: String) -> void:
+	if fac == "crown" and ai.has_method("hc"):
+		ai.hc().note_read(read)
+
+
+func _hc_extra(read: String) -> bool:
+	return fac == "crown" and ai.has_method("hc") and ai.hc().extra_switch(read)
 
 
 ## No read by DECIDE_BY: a normal game for the matchup (once).
@@ -398,7 +410,7 @@ func _go(plan: String, why: String, read: String, saw: String) -> void:
 		return
 	# (survival: a rush read while it plays a greedy build or its own early rush, which has no wall gate and no line yet)
 	var survival := read == "AGGRESSIVE" and current in ["economy", "rush", "cs_rush"] and plan in ["balanced"] and not survival_used
-	var flexed: bool = switched.has(st) and not survival and HCw.extra_switch(self, read, plan)
+	var flexed: bool = switched.has(st) and not survival and (HCw.extra_switch(self, read, plan) or _hc_extra(read))
 	# (ai-harass-clockwork `ahcwflex`: the read changed sharply: one switch more, back to Balanced)
 	if switched.has(st) and not survival and not flexed:
 		if not _held_said.has(st):
@@ -425,6 +437,8 @@ func lean_now() -> String:
 		return ""                # (optlean:off: the tests and studies of the common opening, tools/test_ai_wall_vs_rush.gd)
 	var f: int = ai._foe()
 	var d: float = Vector2(game.starts[team]).distance_to(Vector2(game.starts[f])) if f >= 0 else 999.0
+	if fac == "crown" and _lean_chance(foe(), d) > 0.0 and ai.has_method("hc") and ai.hc().lean_blocked():
+		return ""                # (ai-harass-crown "open": no blind lean, the common opening until the scout's read)
 	if _rng.randf() < _lean_chance(foe(), d):
 		AICrownRules.fire(ai, "optlean_rush")
 		lean = "rush"

@@ -1,0 +1,2 @@
+19 error lines
+   19  SCRIPT ERROR: Invalid type in function '_release' in base 'RefCounted (AIHarassCrown)'. The Object-derived class of argument 1 (previously freed) is not a subclass of the expected argument class.  at: AIHarassCrown._release_all (res://scripts/ai_harass_crown.gd:312)
