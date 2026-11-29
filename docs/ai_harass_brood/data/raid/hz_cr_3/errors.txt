@@ -1,0 +1,2 @@
+588 error lines
+  588  SCRIPT ERROR: Trying to cast a freed object.  at: <anonymous lambda> (res://scripts/ai_crown_layout.gd:65)

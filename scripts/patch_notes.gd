@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.270", "items": [
+		"The Brood computer (Normal and harder) gathers before it fights: a wave waits at its staging point up to a minute for a big group still on its way there (it used to go after 25 s, so the army arrived in pieces), and fresh creatures join a wave that is fighting only as a group worth a third of it, not in a trickle into a full line. Built and left off after measuring (ai-harass-brood, docs/ai_harass_brood.md): a flexible opening, a raid answer sized to the raid and a raid of its own on the enemy's workers.",
+	]},
 	{"v": "0.38.269", "items": [
 		"The Clockwork computer against raids (Normal and up): it no longer commits to an expensive build (Owls, Pendulums, the Heavy Works push) before its scout has read anything, and when raiders show up after it picked one it turns back to its balanced play once more; a small raid is met by a group its size against every faction (it was the Crown only) and a Clocktower raided twice gets one Ratchet Turret; its push waits until the army has gathered, and fresh units join a push as a group instead of a few at a time.",
 	]},

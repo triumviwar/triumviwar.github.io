@@ -36,6 +36,8 @@ var note: Array = []             # [clock, text] of what it decided (tests and t
 var held: Array = []             # creatures it leaves alone (a coach's hand orders: tools/play_brood_3.gd)
 var bmic_off := false            # (brood-micro: this computer without the fight micro: the bench's mirror)
 var wbm := {}                    # (wr1000-brood-mirror: its own state, scripts/ai_wr1000_brood_mirror.gd)
+var ahbr := {}                   # (ai-harass-brood: its own state, scripts/ai_harass_brood.gd)
+const AHB := preload("res://scripts/ai_harass_brood.gd")
 
 ## THE PROFILES (docs/brood_ai.md has the timelines; docs/ai_build_timelines.md the table). Times in game seconds.
 ##  sire_g / sire_t   the Tyrant Sire's lure goes down with this many grubs, or at this time (and 2 Rootmaws)
@@ -234,6 +236,7 @@ func _nb_think_stage(i: int) -> void:
 			if bench == null:
 				_lap_nb("scout_deny", sdn().tick)      # (the benchmark player hunts scouts by its own rule: BenchHuman)       # (scout-deny: an enemy scout in its land is hunted down, scripts/ai_scout_deny.gd)
 			_lap_nb("observe", _nb_observe.bind(q))
+			AHB.sharp_turn(self)          # (ai-harass-brood "open": one extra switch when the read turns sharply)
 			if int(q.nb.get("eggs", 0)) <= EGG_LOW and float(q.nb.get("grow_t", 0.0)) <= 0.0:
 				_egg_low_t = game.clock          # (her clutch run down: eggs hold the Brood back, _nb_grow_time)
 			_lap_nb("root_watch", _nb_root_watch)
@@ -247,6 +250,7 @@ func _nb_think_stage(i: int) -> void:
 			_lap_nb("turtles", _nb_turtles.bind(q))
 			_lap_nb("unstick", _nb_unstick.bind(q))
 			_lap_nb("grubs_vs_riders", _nb_grubs_vs_riders.bind(q))
+			AHB.grubs_vs_raiders(self, q)          # (ai-harass-brood "raid": grubs right at a raider run to cover)
 			if _eco():
 				_lap_nb("alarm", _nb_alarm.bind(q))
 		2:
@@ -2982,6 +2986,9 @@ func _nb_lay(q: Unit) -> void:
 			and _value_of(_nb_army_units().filter(func(u: Unit) -> bool: return not _wave.has(u))) >= maxf(_foe_near_home * 1.3, 150.0):
 		danger = false          # (brood-anti-riders: only riders (or Officers) by the Mother and warriors enough: the grubs go
 		                        # on; a lone rider hovering there laid Raptors for minutes on 11 grubs, Hollowfen seed 7)
+	if AHB.warriors_first(self) and BroodNew.father_near(game, team, BroodNew.FATHER):
+		danger = true           # (ai-harass-brood "raid": raided and short of warriors at home: warriors first, her growth waits)
+		keep = mini(keep, _morph_keep)
 	if rider_short:
 		danger = true           # (brood-anti-riders: Raptors until its army at home beats the riders it expects)
 		keep = mini(keep, _morph_keep)          # (her growth waits; the Sire's lure does not)
@@ -3641,6 +3648,8 @@ func _nb_army(q: Unit) -> void:
 	if _bvc():
 		AIBroodVCw.raid_tick(self, q, army)          # (brood-v-clockwork-army: the Raptors raid the Winders, not the line)
 		army = army.filter(func(u: Unit) -> bool: return not AIBroodVCw.raid_has(self, u))
+	army = AHB.pickets(self, q, army)          # (ai-harass-brood "raid": the pickets at sites raided twice)
+	army = AHB.hitback_tick(self, q, army)     # (ai-harass-brood "hitback": the pack raiding the enemy's workers)
 	# a wave out is called home when the attack at the Mother is big and the creatures at home can't hold it
 	if _attacking and _nb_threat(q) != Vector2.INF and _nb_sires_needed(q):
 		var home_v := _value_of(army.filter(func(u: Unit) -> bool: return not _wave.has(u)))
@@ -3678,13 +3687,14 @@ func _nb_army(q: Unit) -> void:
 	var wbm_go := wbm_say > 0
 	var banked := (capped0 and _food() >= 1500 and sup >= 12) or wbm_go
 	capped0 = capped0 or wbm_go
-	if peaceful or game.clock < _retreat_until or (not banked and (game.clock < float(plan["wave_t"]) or _rush_on() or _alarm_on() \
+	var punish := not banked and AHB.punish_now(self, army)          # (ai-harass-brood "hitback": a weak army scouted)
+	if peaceful or game.clock < _retreat_until or (not banked and ((game.clock < float(plan["wave_t"]) and not punish) or _rush_on() or _alarm_on() \
 			or _rider_short())):
 		return
 	var by_build: bool = bb != null and bb.decides() and not banked
 	if by_build and not bb.may_go(q, army, sup):
 		return
-	if sup < _attack_at and not banked and not by_build:
+	if sup < _attack_at and not banked and not by_build and not punish:
 		return
 	# not into a hopeless fight: its army's value against the biggest enemy army it has seen lately (fading; 0.6 of it is
 	# enough: round 3's best game, g20, traded 11,020 for 4,345 with Pack Hunt Raptors against a bigger Clockwork army), unless
@@ -3725,7 +3735,7 @@ func _nb_army(q: Unit) -> void:
 			near += int(u.d["supply"])
 	if _gather_t < 0.0:
 		_gather_t = game.clock
-	if near * 10 < sup * 7 and game.clock - _gather_t < 25.0 and not wbm_go:
+	if near * 10 < sup * 7 and game.clock - _gather_t < AHB.gather_wait(self, army, home) and not wbm_go:      # (ai-harass-brood "gather")
 		return
 	_gather_t = -1.0
 	var goal := _nb_wave_goal(q)
@@ -4240,7 +4250,7 @@ func _nb_join_fresh(army: Array) -> void:
 	var fs := 0
 	for u in fresh:
 		fs += int(u.d["supply"])
-	if fs >= 6 and not _def_on():
+	if fs >= 6 and not _def_on() and AHB.fresh_ok(self, fresh):          # (ai-harass-brood "gather": no trickle into a fight)
 		if _foe_is("brood"):
 			# (brood-v-brood-coach, round 5: on Highmoor seed 2 a wave of 23 supply that left at 6:30 was still "attacking"
 			# at 15:00, 70 to 90 Raptors fed in by groups into the enemy Mother, her Sires and a turtle on her ramp: its
@@ -4516,8 +4526,10 @@ func _nb_defend(q: Unit, army: Array) -> bool:
 		return true
 	# a new squad: the nearest until the fight is won on paper
 	avail.sort_custom(func(a, b) -> bool: return (a as Unit).position.distance_to(at) < (b as Unit).position.distance_to(at))
-	var squad: Array = []
-	if e <= SMALL_HARASS:
+	var squad: Array = AHB.raid_squad(self, q, avail, group, e, at, at_mother)      # (ai-harass-brood "raid": twice the raid)
+	if not squad.is_empty():
+		pass
+	elif e <= SMALL_HARASS:
 		for u in avail:
 			squad.append(u)
 			if squad.size() >= 2 and _fight_wins(squad, group):

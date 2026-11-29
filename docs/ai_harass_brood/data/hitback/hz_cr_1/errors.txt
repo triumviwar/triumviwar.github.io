@@ -1,0 +1,3 @@
+1063 error lines
+ 1062  SCRIPT ERROR: Trying to assign invalid previously freed instance.  at: slot_for (res://scripts/ai_expand_wall.gd:339)
+    1  SCRIPT ERROR: Trying to assign invalid previously freed instance.  at: reserved (res://scripts/ai_expand_wall.gd:458)
