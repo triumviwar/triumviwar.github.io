@@ -38,7 +38,7 @@ DATA = os.path.join(ROOT, "scripts", "terrain_act3.gd")
 GROUND = {
     "sav_grass": [6, 0.30, 0.92], "sav_earth": [6, 0.45, 0.84], "sav_rock": [6, 0.15, 0.95],
     "mon_grass": [6, 0.30, 0.90], "mon_earth": [6, 0.30, 0.86], "mon_paddy": [6, 0.15, 0.95],
-    "mgv_mud": [6, 0.25, 0.98, 0.8], "mgv_sand": [6, 0.20, 0.95, 0.7], "mgv_water": [6, 0.0, 0.85, 0.0, (52, 88, 92), 0.35],
+    "mgv_mud": [6, 0.25, 0.98, 0.8], "mgv_sand": [6, 0.20, 0.95, 0.7], "mgv_water": [6, 0.0, 0.8, 0.0, (40, 82, 96), 0.5],
     "polar_snow": [6, 0.0, 0.94], "polar_ice": [6, 0.45, 0.9], "polar_rock": [6, 0.0, 1.05], "polar_sea": [6, 0.0, 1.0],
 }
 # the game's set name -> the picture it comes from (the older atlases already have "ice" and "savanna" sets,

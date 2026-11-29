@@ -56,7 +56,7 @@ const COLOURS := {
 	"mon_paddy": Color(0.387, 0.424, 0.308),
 	"mgv_mud": Color(0.378, 0.329, 0.262),
 	"mgv_sand": Color(0.501, 0.451, 0.370),
-	"mgv_water": Color(0.262, 0.323, 0.226),
+	"mgv_water": Color(0.216, 0.307, 0.259),
 	"polar_snow": Color(0.774, 0.828, 0.895),
 	"polar_ice": Color(0.564, 0.704, 0.742),
 	"polar_rock": Color(0.346, 0.323, 0.340),

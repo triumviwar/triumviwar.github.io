@@ -44,7 +44,7 @@ def one(src, mid):
 
 
 def main():
-    a = [x for x in sys.argv[1:] if not x.startswith("--")]
+    a = [x for i, x in enumerate(sys.argv) if i > 0 and not x.startswith("--") and sys.argv[i - 1] != "--sheet"]
     src, dst = a[0], a[1]
     ids = a[2:] or sorted(f[:-5] for f in os.listdir(src) if f.endswith(".json"))
     sheet_name = sys.argv[sys.argv.index("--sheet") + 1] if "--sheet" in sys.argv else None
