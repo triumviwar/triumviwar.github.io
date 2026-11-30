@@ -1,0 +1,370 @@
+# THE TOURNAMENT ROOM (job tournament-room, scripts/tournament/tournament_room.gd, docs/tournament_room.md).
+# Seat = vaga / plaza; seed = cabeça de chave / cabeza de serie; bracket = chave / cuadro.
+
+> ENTRANTS
+pt PARTICIPANTES
+es PARTICIPANTES
+
+> open seat
+pt vaga aberta
+es plaza abierta
+
+> Computers %d
+pt Computadores %d
+es Máquinas %d
+
+> Teams of people have joined: remove them first, or keep the type.
+pt Equipes de pessoas já entraram: tire-as primeiro, ou mantenha o tipo.
+es Ya se han unido equipos de personas: quítalos primero o mantén el tipo.
+
+> SETTING UP
+pt EM PREPARAÇÃO
+es EN PREPARACIÓN
+
+> The organiser is setting the tournament up. You see the room as it is; your own name and faction you can change.
+pt O organizador está preparando o torneio. Você vê a sala como ela está; seu próprio nome e facção você pode mudar.
+es El organizador está preparando el torneo. Ves la sala tal como está; tu propio nombre y facción sí puedes cambiarlos.
+
+> Set the relay address on the ONLINE page first: until then nobody can join.
+pt Defina o endereço do relay na página ONLINE primeiro: até lá ninguém pode entrar.
+es Configura primero la dirección del relé en la página EN LÍNEA: hasta entonces nadie puede unirse.
+
+> The seats: who plays, open seats waiting for players, computers, closed seats. Move them up and down (or drag them) to change the seeding.
+pt As vagas: quem joga, vagas abertas à espera de jogadores, computadores, vagas fechadas. Mova-as para cima e para baixo (ou arraste-as) para mudar as cabeças de chave.
+es Las plazas: quién juega, plazas abiertas que esperan jugadores, máquinas, plazas cerradas. Muévelas arriba y abajo (o arrástralas) para cambiar las cabezas de serie.
+
+> How the tournament is played: kind, type, format, series, factions, seeding, check-in, time limit. The bracket follows every change.
+pt Como o torneio é jogado: modo, tipo, formato, série, facções, cabeças de chave, check-in, limite de tempo. A chave acompanha cada mudança.
+es Cómo se juega el torneo: modo, tipo, formato, serie, facciones, cabezas de serie, registro, límite de tiempo. El cuadro sigue cada cambio.
+
+> The map pool and how each game's map is chosen.
+pt O conjunto de mapas e como o mapa de cada partida é escolhido.
+es El conjunto de mapas y cómo se elige el mapa de cada partida.
+
+> The bracket as it will be drawn, redrawn on every change.
+pt A chave como será sorteada, redesenhada a cada mudança.
+es El cuadro tal como se sorteará, redibujado con cada cambio.
+
+> The bracket as it will be drawn if you start now. Open seats show as 'open seat'; once every seat is filled it is exactly the bracket START draws.
+pt A chave como será sorteada se você começar agora. As vagas abertas aparecem como 'vaga aberta'; quando todas estiverem ocupadas, é exatamente a chave que COMEÇAR sorteia.
+es El cuadro tal como se sorteará si empiezas ahora. Las plazas abiertas aparecen como 'plaza abierta'; cuando todas estén ocupadas, es exactamente el cuadro que EMPEZAR sortea.
+
+> Swiss: round 1 is shown. Each later round pairs players with the same score, so it is drawn when the round before is over.
+pt Suíço: a rodada 1 é mostrada. Cada rodada seguinte junta jogadores com a mesma pontuação, então é sorteada quando a anterior termina.
+es Suizo: se muestra la ronda 1. Cada ronda siguiente empareja a jugadores con la misma puntuación, así que se sortea cuando acaba la anterior.
+
+> The group stage is shown. The playoffs are drawn from the groups' tables when every group is over.
+pt A fase de grupos é mostrada. Os playoffs são sorteados a partir das tabelas dos grupos quando todos os grupos terminam.
+es Se muestra la fase de grupos. Los playoffs se sortean a partir de las clasificaciones de los grupos cuando todos han terminado.
+
+> Random seeding: SHUFFLE (on ENTRANTS) draws again.
+pt Cabeças de chave aleatórias: EMBARALHAR (em PARTICIPANTES) sorteia de novo.
+es Cabezas de serie al azar: BARAJAR (en PARTICIPANTES) vuelve a sortear.
+
+> Drawn teams: the teams are drawn when you start; these are an example.
+pt Equipes sorteadas: as equipes são sorteadas quando você começa; estas são um exemplo.
+es Equipos sorteados: los equipos se sortean al empezar; estos son un ejemplo.
+
+> %d people
+pt %d pessoas
+es %d personas
+
+> 1 person
+pt 1 pessoa
+es 1 persona
+
+> %d computers
+pt %d computadores
+es %d máquinas
+
+> 1 computer
+pt 1 computador
+es 1 máquina
+
+> %d open
+pt %d abertas
+es %d abiertas
+
+> %d closed
+pt %d fechadas
+es %d cerradas
+
+> %d seats
+pt %d vagas
+es %d plazas
+
+> %d rounds
+pt %d rodadas
+es %d rondas
+
+> %d matches
+pt %d confrontos
+es %d enfrentamientos
+
+> SEATS
+pt VAGAS
+es PLAZAS
+
+> Make it %d seats.
+pt Deixar com %d vagas.
+es Dejarlo en %d plazas.
+
+> No open seat: add a seat first.
+pt Nenhuma vaga aberta: adicione uma vaga primeiro.
+es No hay plaza abierta: añade una plaza primero.
+
+> FILL WITH COMPUTERS
+pt PREENCHER COM COMPUTADORES
+es LLENAR CON MÁQUINAS
+
+> REMOVE THE COMPUTERS
+pt TIRAR OS COMPUTADORES
+es QUITAR LAS MÁQUINAS
+
+> SHUFFLE
+pt EMBARALHAR
+es BARAJAR
+
+> Open seats wait for players: they join from TOURNAMENTS > JOIN with the code %s.
+pt As vagas abertas esperam jogadores: eles entram por TORNEIOS > ENTRAR com o código %s.
+es Las plazas abiertas esperan jugadores: se unen desde TORNEOS > UNIRSE con el código %s.
+
+> Keep this page open (or the game running) while they join: your game is the tournament's desk.
+pt Mantenha esta página aberta (ou o jogo rodando) enquanto eles entram: seu jogo é a mesa do torneio.
+es Mantén esta página abierta (o el juego en marcha) mientras se unen: tu juego es la mesa del torneo.
+
+> Type a person's name in an open seat, or put a computer there. A person plays on this device or by your side; you enter the results.
+pt Digite o nome de uma pessoa numa vaga aberta, ou coloque um computador nela. Uma pessoa joga neste aparelho ou ao seu lado; você registra os resultados.
+es Escribe el nombre de una persona en una plaza abierta, o pon una máquina en ella. Una persona juega en este dispositivo o a tu lado; tú anotas los resultados.
+
+> Put computers in the seats (FILL WITH COMPUTERS fills them all), then start and watch or play every game quickly.
+pt Coloque computadores nas vagas (PREENCHER COM COMPUTADORES preenche todas), depois comece e assista ou jogue cada partida rapidamente.
+es Pon máquinas en las plazas (LLENAR CON MÁQUINAS las llena todas), luego empieza y mira o juega cada partida rápido.
+
+> A person against a computer plays the game on their own device; the computers' own games are played by the organiser.
+pt Uma pessoa contra um computador joga a partida no próprio aparelho; as partidas só entre computadores são jogadas pelo organizador.
+es Una persona contra una máquina juega la partida en su propio dispositivo; las partidas solo entre máquinas las juega el organizador.
+
+> Drawn teams: every seat is one player; the teams of %d are drawn when the tournament starts.
+pt Equipes sorteadas: cada vaga é um jogador; as equipes de %d são sorteadas quando o torneio começa.
+es Equipos sorteados: cada plaza es un jugador; los equipos de %d se sortean cuando empieza el torneo.
+
+> Seeding by hand: the first seat filled is seed 1. Use the arrows or drag a seat to move it.
+pt Cabeças de chave à mão: a primeira vaga ocupada é a cabeça de chave 1. Use as setas ou arraste uma vaga para movê-la.
+es Cabezas de serie a mano: la primera plaza ocupada es la cabeza de serie 1. Usa las flechas o arrastra una plaza para moverla.
+
+> Seeding by rating: the highest rating is seed 1. A computer's rating comes from its level; type a person's.
+pt Cabeças de chave por pontuação: a pontuação mais alta é a cabeça de chave 1. A de um computador vem do nível dele; digite a de uma pessoa.
+es Cabezas de serie por puntuación: la puntuación más alta es la cabeza de serie 1. La de una máquina viene de su nivel; escribe la de una persona.
+
+> The seat's number. With seeding by hand the filled seats in order are the seeds (seed 1 the first). Drag the seat to move it.
+pt O número da vaga. Com cabeças de chave à mão, as vagas ocupadas em ordem são as cabeças de chave (a primeira é a 1). Arraste a vaga para movê-la.
+es El número de la plaza. Con cabezas de serie a mano, las plazas ocupadas en orden son las cabezas de serie (la primera es la 1). Arrastra la plaza para moverla.
+
+> Closed
+pt Fechada
+es Cerrada
+
+> Open: waiting for a player
+pt Aberta: esperando um jogador
+es Abierta: esperando a un jugador
+
+> Open
+pt Aberta
+es Abierta
+
+> A person's name (a team's name in a team tournament), then ADD or Enter.
+pt O nome de uma pessoa (o nome de uma equipe num torneio de equipes), depois ADICIONAR ou Enter.
+es El nombre de una persona (el de un equipo en un torneo por equipos), luego AÑADIR o Intro.
+
+> Organiser
+pt Organizador
+es Organizador
+
+> Organiser's team
+pt Equipe do organizador
+es Equipo del organizador
+
+> The name shown in the bracket. Type and press Enter.
+pt O nome mostrado na chave. Digite e pressione Enter.
+es El nombre que se ve en el cuadro. Escríbelo y pulsa Intro.
+
+> (you)
+pt (você)
+es (tú)
+
+> This entrant's rating for seeding by rating (the highest is seed 1).
+pt A pontuação deste participante para as cabeças de chave por pontuação (a mais alta é a 1).
+es La puntuación de este participante para las cabezas de serie por puntuación (la más alta es la 1).
+
+> RATING
+pt PONTUAÇÃO
+es PUNTUACIÓN
+
+> rating %d
+pt pontuação %d
+es puntuación %d
+
+> KICK
+pt EXPULSAR
+es EXPULSAR
+
+> This player's name. Type and press Enter.
+pt O nome deste jogador. Digite e pressione Enter.
+es El nombre de este jugador. Escríbelo y pulsa Intro.
+
+> %d more to join: players type the team's name, %s, when they join.
+pt Faltam %d: os jogadores digitam o nome da equipe, %s, ao entrar.
+es Faltan %d: los jugadores escriben el nombre del equipo, %s, al unirse.
+
+> %d more players needed.
+pt Faltam %d jogadores.
+es Faltan %d jugadores.
+
+> The faction played (Random: a faction by the match's dice). In a team tournament, or with factions locked for the whole tournament, it is kept in every game.
+pt A facção jogada (Aleatória: uma facção pelos dados do confronto). Num torneio de equipes, ou com facções travadas pelo torneio todo, ela é mantida em todas as partidas.
+es La facción jugada (Aleatoria: una facción por los dados del enfrentamiento). En un torneo por equipos, o con facciones fijas para todo el torneo, se mantiene en todas las partidas.
+
+> The computer's plan: how it plays (its build and strategy).
+pt O plano do computador: como ele joga (sua construção e estratégia).
+es El plan de la máquina: cómo juega (su construcción y estrategia).
+
+> The computer's level, Easy to Brutal.
+pt O nível do computador, de Fácil a Brutal.
+es El nivel de la máquina, de Fácil a Brutal.
+
+> SWISS ROUNDS
+pt RODADAS DO SUÍÇO
+es RONDAS DEL SUIZO
+
+> As many as it takes
+pt Quantas forem precisas
+es Las que hagan falta
+
+> 3 rounds
+pt 3 rodadas
+es 3 rondas
+
+> 4 rounds
+pt 4 rodadas
+es 4 rondas
+
+> 5 rounds
+pt 5 rodadas
+es 5 rondas
+
+> 6 rounds
+pt 6 rodadas
+es 6 rondas
+
+> 7 rounds
+pt 7 rodadas
+es 7 rondas
+
+> By hand (the seats' order)
+pt À mão (a ordem das vagas)
+es A mano (el orden de las plazas)
+
+> By rating (highest first)
+pt Por pontuação (a mais alta primeiro)
+es Por puntuación (la más alta primero)
+
+> No map in the pool fits this tournament.
+pt Nenhum mapa do conjunto serve para este torneio.
+es Ningún mapa del conjunto sirve para este torneo.
+
+> How many seats the tournament has. Open seats wait for players (online) or for you to fill them; a seat with someone in it is never taken away.
+pt Quantas vagas o torneio tem. As vagas abertas esperam jogadores (online) ou que você as preencha; uma vaga ocupada nunca é retirada.
+es Cuántas plazas tiene el torneo. Las plazas abiertas esperan jugadores (en línea) o a que las llenes; una plaza ocupada nunca se quita.
+
+> Put a computer player in the first open seat. Change its faction, plan and level in its seat.
+pt Coloca um jogador do computador na primeira vaga aberta. Mude a facção, o plano e o nível dele na própria vaga.
+es Pone una máquina en la primera plaza abierta. Cambia su facción, plan y nivel en su plaza.
+
+> Put a computer player in this seat.
+pt Coloca um jogador do computador nesta vaga.
+es Pone una máquina en esta plaza.
+
+> Close this seat: nobody can take it, and it is left out of the bracket.
+pt Fecha esta vaga: ninguém pode ocupá-la, e ela fica fora da chave.
+es Cierra esta plaza: nadie puede ocuparla y queda fuera del cuadro.
+
+> Open this seat again: a player can take it.
+pt Abre esta vaga de novo: um jogador pode ocupá-la.
+es Vuelve a abrir esta plaza: un jugador puede ocuparla.
+
+> Move up one seat (a better seed).
+pt Sobe uma vaga (uma cabeça de chave melhor).
+es Sube una plaza (una cabeza de serie mejor).
+
+> Move down one seat (a worse seed).
+pt Desce uma vaga (uma cabeça de chave pior).
+es Baja una plaza (una cabeza de serie peor).
+
+> Take this player out of the tournament. The seat opens again.
+pt Tira este jogador do torneio. A vaga abre de novo.
+es Saca a este jugador del torneo. La plaza vuelve a abrirse.
+
+> Take this entrant out. The seat opens again.
+pt Tira este participante. A vaga abre de novo.
+es Saca a este participante. La plaza vuelve a abrirse.
+
+> Open a new tournament's room at once: its seats, its rules, its maps and its bracket side by side. Change anything in place, add computers, then start it.
+pt Abre na hora a sala de um novo torneio: as vagas, as regras, os mapas e a chave lado a lado. Mude o que quiser ali mesmo, adicione computadores e depois comece.
+es Abre al momento la sala de un torneo nuevo: sus plazas, reglas, mapas y cuadro uno al lado del otro. Cambia lo que quieras ahí mismo, añade máquinas y luego empieza.
+
+> Put a computer player in every open seat (their factions and plans mixed). Change any of them in its seat.
+pt Coloca um jogador do computador em cada vaga aberta (facções e planos misturados). Mude qualquer um na própria vaga.
+es Pone una máquina en cada plaza abierta (facciones y planes mezclados). Cambia cualquiera en su plaza.
+
+> Take every computer player out. Their seats open again.
+pt Tira todos os jogadores do computador. As vagas deles abrem de novo.
+es Saca a todas las máquinas. Sus plazas vuelven a abrirse.
+
+> Put a team of computer players in the first open seat.
+pt Coloca uma equipe de jogadores do computador na primeira vaga aberta.
+es Pone un equipo de máquinas en la primera plaza abierta.
+
+> Draw the random seeding again: the bracket beside shows the new draw.
+pt Sorteia de novo as cabeças de chave: a chave ao lado mostra o novo sorteio.
+es Vuelve a sortear las cabezas de serie: el cuadro de al lado muestra el nuevo sorteo.
+
+> PLAY IT HERE
+pt JOGAR AQUI
+es JUGAR AQUÍ
+
+> Play this game on this device: the person against the computer. The result goes into the bracket by itself.
+pt Jogue esta partida neste aparelho: a pessoa contra o computador. O resultado entra na chave sozinho.
+es Juega esta partida en este dispositivo: la persona contra la máquina. El resultado entra solo en el cuadro.
+
+> The seats: who plays, open seats, computers, closed seats.
+pt As vagas: quem joga, vagas abertas, computadores, vagas fechadas.
+es Las plazas: quién juega, plazas abiertas, máquinas, plazas cerradas.
+
+> How many rounds a Swiss tournament plays. 'As many as it takes' is enough rounds to halve the field down to one (4 for 16 players).
+pt Quantas rodadas um torneio suíço joga. 'Quantas forem precisas' são rodadas suficientes para reduzir o campo pela metade até sobrar um (4 para 16 jogadores).
+es Cuántas rondas juega un torneo suizo. 'Las que hagan falta' son las rondas suficientes para dividir el grupo por la mitad hasta quedar uno (4 para 16 jugadores).
+
+> By hand: the seats' order is the seeding (the first filled seat is seed 1). Move a seat with its arrows, or drag it.
+pt À mão: a ordem das vagas são as cabeças de chave (a primeira vaga ocupada é a 1). Mova uma vaga com as setas, ou arraste-a.
+es A mano: el orden de las plazas son las cabezas de serie (la primera plaza ocupada es la 1). Mueve una plaza con sus flechas o arrástrala.
+
+> By rating: the highest rating is seed 1. A computer's rating comes from its level (Easy 1000, Normal 1300, Hard 1600, Brutal 1900); type each person's in their seat (1500 until then).
+pt Por pontuação: a pontuação mais alta é a cabeça de chave 1. A de um computador vem do nível (Fácil 1000, Normal 1300, Difícil 1600, Brutal 1900); digite a de cada pessoa na vaga dela (1500 até lá).
+es Por puntuación: la más alta es la cabeza de serie 1. La de una máquina viene de su nivel (Fácil 1000, Normal 1300, Difícil 1600, Brutal 1900); escribe la de cada persona en su plaza (1500 hasta entonces).
+
+> A person against the computer: the game is played on this device and its result goes into the bracket by itself.
+pt Uma pessoa contra o computador: a partida é jogada neste aparelho e o resultado entra na chave sozinho.
+es Una persona contra la máquina: la partida se juega en este dispositivo y su resultado entra solo en el cuadro.
+
+> A person against the computer: that person plays it on their own device.
+pt Uma pessoa contra o computador: essa pessoa joga no próprio aparelho.
+es Una persona contra la máquina: esa persona la juega en su propio dispositivo.
+
+> %s hosts the room %s: you join it from here, in your own seat (wait until the host is in it).
+pt %s abre a sala %s: você entra daqui, na sua própria vaga (espere até o anfitrião estar nela).
+es %s abre la sala %s: tú entras desde aquí, en tu propia plaza (espera a que el anfitrión esté en ella).
+
+> No clear leader at the time limit: play the game again.
+pt Nenhum líder claro no limite de tempo: jogue a partida de novo.
+es Ningún líder claro en el límite de tiempo: vuelve a jugar la partida.

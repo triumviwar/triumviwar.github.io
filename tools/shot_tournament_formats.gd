@@ -97,7 +97,11 @@ func _run() -> void:
 	TournamentPage.show_home(main)
 	await process_frame
 	_press("Tour_Make")
+	# (since the room, job tournament-room: TYPE is on the room's RULES, the pool on its MAPS)
+	var made_id := String((_find("TournamentPage") as TournamentPage).t.d["id"])
+	_press("Tour_Room_rules")
 	await _snap("01_make_type")
+	_press("Tour_Room_maps")
 	var pool_head: Control = _find("Tour_PoolPl_all")
 	await process_frame
 	if pool_head:
@@ -124,8 +128,10 @@ func _run() -> void:
 	await _snap("05_pool_search")
 	TournamentPage.pool_search = ""
 	# a 2v2: the 2-player maps greyed
+	_press("Tour_Room_rules")
 	_set_type(2)
 	await process_frame
+	_press("Tour_Room_maps")
 	_press("Tour_PoolPl_2")
 	await process_frame
 	await process_frame
@@ -133,6 +139,7 @@ func _run() -> void:
 	await _snap("06_pool_2v2_greyed")
 	_press("Tour_PoolPl_all")
 	TournamentPage.pool_players = "all"
+	DirAccess.remove_absolute(ProjectSettings.globalize_path("user://tournaments/%s.json" % made_id))
 	# a 2v2 all computer tournament, half played
 	var t := _keep(Tournament.make("Pairs Cup", {"mode": "computer", "format": "double", "bo": 1, "bo_final": 3, "team_size": 2,
 		"maps": ["greenhold", "dune_sea", "frostfang"]}))
@@ -170,7 +177,7 @@ func _run() -> void:
 	o.save()
 	TournamentPage.show_tournament(main, String(o.d["id"]))
 	await process_frame
-	_press("Tour_Tab_players")
+	_press("Tour_Room_entrants")      # (a sign-up is the room: job tournament-room)
 	await process_frame
 	await _snap("11_2v2_online_signup")
 	var dk0 = main.get("tour_desk")
@@ -185,7 +192,7 @@ func _run() -> void:
 	dr.save()
 	TournamentPage.show_tournament(main, String(dr.d["id"]))
 	await process_frame
-	_press("Tour_Tab_players")
+	_press("Tour_Room_entrants")      # (a sign-up is the room: job tournament-room)
 	await process_frame
 	await _snap("12_drawn_signup")
 	dr.start()

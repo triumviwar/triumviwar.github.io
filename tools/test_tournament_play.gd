@@ -4,7 +4,10 @@ extends SceneTree
 ## game a real match, played one after another at QUICK_SPEED with the picture covered, ended at the time limit by the
 ## lead rule (or played again), its result and replay put on the bracket by the game itself, until the champion.
 ## Then the same for a 2v2 TEAM tournament (job tournament-formats): two computer teams of two, four slots a game, the
-## lead rule by team. `only:1` / `only:2` runs one of them.
+## lead rule by team. Then (job tournament-room, docs/tournament_room.md) THE ROOM pressed like a player: MAKE A
+## TOURNAMENT, all computer, a format and the size changed in place (the bracket redrawn), FILL WITH COMPUTERS, START, PLAY
+## EVERY GAME QUICKLY to the champion (`only:3`); and a person against a computer in an offline tournament, PLAY IT HERE, the
+## game's own result in the bracket (`only:4`). `only:1` / `only:2` runs one of the first two.
 ##   godot --headless --script res://tools/test_tournament_play.gd [-- limit:40 only:2]
 var main
 var fails := 0
@@ -41,6 +44,10 @@ func _run() -> void:
 	for ts in [1, 2]:
 		if only == 0 or only == ts:
 			await _run_one(ts)
+	if only == 0 or only == 3:
+		await _run_room()
+	if only == 0 or only == 4:
+		await _run_local()
 	print("tournament play: %d checks, %d failed" % [checks, fails])
 	quit(1 if fails > 0 else 0)
 
@@ -106,3 +113,126 @@ func _run_one(ts: int) -> void:
 	DirAccess.remove_absolute(ProjectSettings.globalize_path("user://tournaments/%s.json" % tid))
 	TournamentPage.show_home(main)
 	await process_frame
+
+
+# ================================================================== the room (job tournament-room)
+
+func _btn(nm: String) -> BaseButton:
+	return main.ui_layer.find_child(nm, true, false) as BaseButton
+
+
+func _choose(nm: String, i: int) -> bool:
+	var o := main.ui_layer.find_child(nm, true, false) as OptionButton
+	if o == null:
+		return false
+	o.select(i)
+	o.item_selected.emit(i)
+	return true
+
+
+func _summary() -> String:
+	var l := main.ui_layer.find_child("Tour_RoomSummary", true, false) as Label
+	return l.text if l else ""
+
+
+func _run_room() -> void:
+	print("---- the room")
+	TournamentPage.show_home(main)
+	await process_frame
+	var mk := _btn("Tour_Make")
+	ok(mk != null, "room: MAKE A TOURNAMENT on the page")
+	mk.pressed.emit()
+	await process_frame
+	var p: TournamentPage = main.ui_layer.find_child("TournamentPage", true, false)
+	ok(p != null and p.t != null and p.t.d["state"] == "signup" and p.t.has_seats(), "room: the room opens at once")
+	ok(main.ui_layer.find_child("Tour_RoomBracket", true, false) != null, "room: the bracket is there from the start")
+	ok(_summary().contains("7"), "room: 8 seats, single elimination: 7 matches (%s)" % _summary())
+	var tid2 := String(p.t.d["id"])
+	_btn("Tour_Room_rules").pressed.emit()
+	await process_frame
+	ok(_choose("Tour_Rule_mode", 2), "room: KIND changed in place (all computer)")
+	await process_frame
+	ok(p.t.d["mode"] == "computer", "room: the tournament is all computer now")
+	ok(_choose("Tour_Rule_format", 1), "room: FORMAT changed in place")
+	await process_frame
+	ok(p.t.d["format"] == "double" and _summary().contains(Loc.t(Tournament.FORMAT_NAME["double"])), "room: the bracket follows (%s)" % _summary())
+	_choose("Tour_Rule_bo", 0)
+	_choose("Tour_Rule_bo_final", 0)
+	_btn("Tour_Room_entrants").pressed.emit()
+	await process_frame
+	_btn("Tour_RoomSize4").pressed.emit()
+	await process_frame
+	ok((p.t.d["seats"] as Array).size() == 4, "room: 4 seats now")
+	_btn("Tour_FillComputers").pressed.emit()
+	await process_frame
+	ok(p.t.seat_count("open") == 0 and p.t.players().size() == 4, "room: FILL WITH COMPUTERS fills the 4")
+	p.t.d["time_limit"] = limit
+	p.t.d["maps"] = ["greenhold"]
+	p._save()
+	var st := _btn("Tour_Start")
+	ok(st != null and not st.disabled, "room: START is ready")
+	st.pressed.emit()
+	await process_frame
+	ok(p.t.d["state"] == "running" and main.ui_layer.find_child("Tour_Bracket", true, false) != null, "room: started, on the tournament's page")
+	var b := _btn("Tour_PlayAll")
+	ok(b != null, "room: PLAY EVERY GAME QUICKLY")
+	if b == null:
+		return
+	b.pressed.emit()
+	var t0 := Time.get_ticks_msec()
+	while Time.get_ticks_msec() - t0 < 1200000:
+		await process_frame
+		var cur := Tournament.load_from("user://tournaments/%s.json" % tid2)
+		if cur and cur.done() and main.game == null:
+			break
+	var fin := Tournament.load_from("user://tournaments/%s.json" % tid2)
+	ok(fin != null and fin.done(), "room: the room's tournament ran to its champion (%s)" % (fin.pname(int(fin.d["champion"])) if fin else "?"))
+	for g in (fin.all_games() if fin else []):
+		if String(g["replay"]) != "":
+			ReplayFile.delete(ReplayFile.DIR + "/" + String(g["replay"]))
+	DirAccess.remove_absolute(ProjectSettings.globalize_path("user://tournaments/%s.json" % tid2))
+	TournamentPage.show_home(main)
+	await process_frame
+
+
+## A person against a computer (offline): PLAY IT HERE plays it on this device; the time limit ends it; the result goes
+## into the bracket by itself.
+func _run_local() -> void:
+	print("---- a person against a computer")
+	var t := TournamentRoom.make_new(false)
+	t.d.merge({"bo": 1, "bo_final": 1, "time_limit": limit, "map_rule": "random", "maps": ["greenhold"], "seeding": "manual", "factions": "event"}, true)
+	t.set_size(2)
+	var ana := TournamentRoom.add_person(t, "Ana", "crown")
+	TournamentRoom.add_computer(t, -1, "brood", "optimal", "easy")
+	ok(t.start(), "local: a person v a computer starts")
+	t.save()
+	var tid3 := String(t.d["id"])
+	TournamentPage.show_tournament(main, tid3)
+	await process_frame
+	var p: TournamentPage = main.ui_layer.find_child("TournamentPage", true, false)
+	p._open_match(int(p.t.ready_matches()[0]["id"]))
+	await process_frame
+	var ph := _btn("Tour_PlayHere")
+	ok(ph != null, "local: the match card offers PLAY IT HERE")
+	if ph == null:
+		return
+	ph.pressed.emit()
+	await process_frame
+	ok(main.game != null and main.game.human >= 0 and main.game.n_players() == 2, "local: a game with the person in it and the computer")
+	Engine.time_scale = 4.0
+	var t0 := Time.get_ticks_msec()
+	while Time.get_ticks_msec() - t0 < 600000:
+		await process_frame
+		var cur := Tournament.load_from("user://tournaments/%s.json" % tid3)
+		if cur and not cur.all_games().is_empty() and main.game == null:
+			break
+	Engine.time_scale = 1.0
+	var fin := Tournament.load_from("user://tournaments/%s.json" % tid3)
+	var games := fin.all_games() if fin else []
+	ok(games.size() >= 1, "local: the game's own result is in the bracket (%d)" % games.size())
+	ok(fin != null and (fin.done() or games.size() >= 1), "local: %s" % ("champion " + fin.pname(int(fin.d["champion"])) if fin and fin.done() else "played again at the bell"))
+	ok(main.ui_layer.find_child("TournamentPage", true, false) != null, "local: back on the tournament's page")
+	for g in games:
+		if String(g["replay"]) != "":
+			ReplayFile.delete(ReplayFile.DIR + "/" + String(g["replay"]))
+	DirAccess.remove_absolute(ProjectSettings.globalize_path("user://tournaments/%s.json" % tid3))

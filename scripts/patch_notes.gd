@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"TOURNAMENT ROOM: MAKE A TOURNAMENT now opens the tournament at once as a room, like a friendly online room: 8 seats, single elimination, best of 3 and the usual map pool to start, and the bracket drawn beside the settings from the first moment. Change anything in place before you start (name, kind, type, format, series, the final, factions, seeding, check-in, time limit, Swiss rounds, groups, the map pool) and the bracket redraws at once. Each seat is open (online it waits for a player who joins with the code), a person, a computer (its faction, plan and level chosen in its seat) or closed; ADD A COMPUTER, FILL WITH COMPUTERS, move seats up and down or drag them, SHUFFLE the random draw, or seed by rating. Computers can now play in online and offline tournaments too: a person against the computer plays the game on their own device (PLAY IT HERE) and the result goes in by itself; the computers' own games are played by the organiser. Players who joined see the room and the bracket as it changes, and change their own name and faction there. A tournament saved before it started opens in its room.",
+	]},
 	{"v": "0.38.285", "items": [
 		"THE CROWN COMPUTER AGAINST RAIDS (Normal and up; no unit, price or rule changed): a few riders, Raptors or Clock Soldiers at its labourers are met by a squad worth twice the raid, standing at the raided Farm, while the rest of its army plays on; its labourers keep being trained and run back to a safe Farm soon instead of waiting a minute at a hall; a Town Hall raided twice keeps two Musketeers by it. Against the Brood it no longer leans to the Horseman rush before its scout has seen anything: it plays the common opening and picks from what it sees.",
 	]},

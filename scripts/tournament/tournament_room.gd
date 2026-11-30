@@ -372,7 +372,7 @@ func draw() -> void:
 	if pc or section == "bracket":
 		var right := VBoxContainer.new()
 		right.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		right.size_flags_stretch_ratio = 1.15
+		right.size_flags_stretch_ratio = 1.0
 		right.add_theme_constant_override("separation", 6)
 		body.add_child(right)
 		_bracket(right)
@@ -409,6 +409,10 @@ func _bracket(v: VBoxContainer) -> void:
 	_bv.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	holder.add_child(_bv)
 	_bv.set_tournament(pt, _my_pid(pt))
+	# (every redraw is a new view: fitted to its panel whenever the panel's size changes)
+	holder.resized.connect(func() -> void:
+		if is_instance_valid(_bv) and holder.size.x > 100 and holder.size.y > 100:
+			_bv.fit())
 	_bv.tooltip_text = Loc.t("The bracket as it will be drawn if you start now. Open seats show as 'open seat'; once every seat is filled it is exactly the bracket START draws.")
 	var zr := HBoxContainer.new()
 	zr.add_theme_constant_override("separation", 6)
@@ -426,7 +430,7 @@ func _bracket(v: VBoxContainer) -> void:
 			note = Loc.t("Swiss: round 1 is shown. Each later round pairs players with the same score, so it is drawn when the round before is over.")
 		"groups":
 			note = Loc.t("The group stage is shown. The playoffs are drawn from the groups' tables when every group is over.")
-	if String(t.d["seeding"]) == "random":
+	if String(t.d["seeding"]) == "random" and org():
 		note += ("  " if note != "" else "") + Loc.t("Random seeding: SHUFFLE (on ENTRANTS) draws again.")
 	if t.team_size() > 1 and String(t.d.get("team_rule", "fixed")) == "drawn":
 		note += ("  " if note != "" else "") + Loc.t("Drawn teams: the teams are drawn when you start; these are an example.")
@@ -486,7 +490,9 @@ func _entrants(v: VBoxContainer) -> void:
 	var ts := t.team_size()
 	var fixed := ts > 1 and String(t.d.get("team_rule", "fixed")) == "fixed"
 	var title := Loc.t("TEAMS") if fixed else Loc.t("PLAYERS")
-	v.add_child(UiStyle.heading("%s  (%d / %d)" % [title, t.seat_count("player"), (t.d.get("seats", []) as Array).size()], 22, UiStyle.TRIM))
+	var hl0 := UiStyle.heading("%s  (%d / %d)" % [title, t.seat_count("player"), (t.d.get("seats", []) as Array).size()], 22, UiStyle.TRIM)
+	hl0.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
+	v.add_child(hl0)
 	if org():
 		# the size and the buttons for every seat
 		var r := HFlowContainer.new()
@@ -558,7 +564,9 @@ func _entrants(v: VBoxContainer) -> void:
 	var hint := ""
 	match String(t.d["mode"]):
 		"online":
-			hint = Loc.t("Open seats wait for players: they join from TOURNAMENTS > JOIN with the code %s. Keep this page open (or the game running) while they join: your game is the tournament's desk.") % String(t.d["id"])
+			hint = Loc.t("Open seats wait for players: they join from TOURNAMENTS > JOIN with the code %s.") % String(t.d["id"])
+			if org():
+				hint += "  " + Loc.t("Keep this page open (or the game running) while they join: your game is the tournament's desk.")
 		"offline":
 			hint = Loc.t("Type a person's name in an open seat, or put a computer there. A person plays on this device or by your side; you enter the results.")
 		"computer":
@@ -607,12 +615,9 @@ func _seat_row(s: Dictionary) -> Control:
 	h.add_theme_constant_override("h_separation", 6)
 	h.add_theme_constant_override("v_separation", 4)
 	v.add_child(h)
-	var seed_txt := str(i + 1)
-	if s["state"] == "player":
-		seed_txt = "%d" % int(t.player(int(s["pid"])).get("seed", i + 1))
-	var nl := UiStyle.text(seed_txt, p._fs(18), UiStyle.TRIM, HORIZONTAL_ALIGNMENT_CENTER, true)
+	var nl := UiStyle.text(str(i + 1), p._fs(18), UiStyle.TRIM, HORIZONTAL_ALIGNMENT_CENTER, true)
 	nl.custom_minimum_size = Vector2(34, 46)
-	nl.tooltip_text = Loc.t("The seed (filled seats in order: seed 1 is the first). Drag the seat to move it.") if org() else ""
+	nl.tooltip_text = Loc.t("The seat's number. With seeding by hand the filled seats in order are the seeds (seed 1 the first). Drag the seat to move it.") if org() else ""
 	nl.mouse_filter = Control.MOUSE_FILTER_PASS
 	h.add_child(nl)
 	match String(s["state"]):
@@ -628,7 +633,18 @@ func _seat_row(s: Dictionary) -> Control:
 				h.add_child(ob)
 		"player":
 			_filled_seat(v, h, int(s["pid"]), i)
+	_compact(row)
 	return row
+
+
+## A seat's controls smaller than the page's (a room of 16 seats should fit a screen or two).
+func _compact(n: Node) -> void:
+	for c in n.get_children():
+		if c is Button or c is LineEdit or c is SpinBox:
+			var cc := c as Control
+			cc.custom_minimum_size = Vector2(cc.custom_minimum_size.x * 0.82, 40 if p._pc() else 50)
+			cc.add_theme_font_size_override("font_size", p._fs(15) if not (c is Button and (c as Button).text in ["▲", "▼"]) else p._fs(22))
+		_compact(c)
 
 
 func _open_seat(h: HFlowContainer, i: int) -> void:
@@ -656,8 +672,6 @@ func _open_seat(h: HFlowContainer, i: int) -> void:
 		var ab := p._btn("ADD", add, 90)
 		ab.name = "Tour_SeatAdd%d" % i
 		h.add_child(ab)
-	if t.d["mode"] == "online" and int(t.d.get("org_pid", -1)) < 0:
-		h.add_child(p._btn("ADD MYSELF", func() -> void: _add_myself(i), 170))
 	var cb := p._btn("COMPUTER", func() -> void:
 		add_computer(t, i)
 		changed(false), 150)
@@ -734,15 +748,26 @@ func _filled_seat(v: VBoxContainer, h: HFlowContainer, pid: int, i: int) -> void
 		nl.custom_minimum_size = Vector2(190, 0)
 		nl.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
 		h.add_child(nl)
+	# a second line: a computer's plan and level, a rating, check-in
+	var h2 := HFlowContainer.new()
+	h2.add_theme_constant_override("h_separation", 6)
+	h2.add_theme_constant_override("v_separation", 4)
+	var pad0 := Control.new()
+	pad0.custom_minimum_size = Vector2(34, 0)
+	h2.add_child(pad0)
+	v.add_child(h2)
+	(func() -> void:
+		if is_instance_valid(h2):
+			h2.visible = h2.get_child_count() > 1).call_deferred()
 	if not team:
-		_who_controls(h, q, q, -1, i, mine)
+		_who_controls(h, h2, q, q, -1, i, mine)
 	if t.d["checkin"] and t.is_human(q):
 		var ck := bool(q.get("checked", false))
 		var cl := p._label(Loc.t("checked in") if ck else Loc.t("not checked in"), 14, UiStyle.GOOD if ck else UiStyle.MUTED, false)
 		cl.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
-		h.add_child(cl)
+		h2.add_child(cl)
 		if org() and not team:
-			h.add_child(p._btn("CHECK IN" if not ck else "UNDO", func() -> void:
+			h2.add_child(p._btn("CHECK IN" if not ck else "UNDO", func() -> void:
 				t.check_in(pid, not ck)
 				changed(false), 130))
 	if String(t.d["seeding"]) == "rating":
@@ -758,9 +783,12 @@ func _filled_seat(v: VBoxContainer, h: HFlowContainer, pid: int, i: int) -> void
 			rs.value_changed.connect(func(x: float) -> void:
 				q["rating"] = int(x)
 				changed())
-			h.add_child(rs)
+			var rl := p._label("RATING", 14, UiStyle.MUTED, false)
+			rl.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+			h2.add_child(rl)
+			h2.add_child(rs)
 		else:
-			h.add_child(p._label(Loc.t("rating %d") % t.rating_of(q), 14, UiStyle.MUTED, false))
+			h2.add_child(p._label(Loc.t("rating %d") % t.rating_of(q), 14, UiStyle.MUTED, false))
 	if org():
 		var up := p._btn("▲", func() -> void:
 			t.seat_swap(i, i - 1)
@@ -794,7 +822,7 @@ func _filled_seat(v: VBoxContainer, h: HFlowContainer, pid: int, i: int) -> void
 			mh.add_theme_constant_override("v_separation", 4)
 			v.add_child(mh)
 			var pad := Control.new()
-			pad.custom_minimum_size = Vector2(40, 0)
+			pad.custom_minimum_size = Vector2(20, 0)
 			mh.add_child(pad)
 			var mb: Dictionary = mbs[k]
 			var my_mb := mine and k == p.mi
@@ -803,7 +831,7 @@ func _filled_seat(v: VBoxContainer, h: HFlowContainer, pid: int, i: int) -> void
 				var me2 := LineEdit.new()
 				me2.text = String(mb["name"])
 				me2.max_length = 24
-				me2.custom_minimum_size = Vector2(170, 44)
+				me2.custom_minimum_size = Vector2(160, 44)
 				me2.tooltip_text = Loc.t("This player's name. Type and press Enter.")
 				var mc := func(_x = null) -> void:
 					var s2 := me2.text.strip_edges()
@@ -824,7 +852,7 @@ func _filled_seat(v: VBoxContainer, h: HFlowContainer, pid: int, i: int) -> void
 				ml.custom_minimum_size = Vector2(170, 0)
 				ml.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
 				mh.add_child(ml)
-			_who_controls(mh, q, mb, k, i, my_mb)
+			_who_controls(mh, mh, q, mb, k, i, my_mb)
 		var missing := t.team_size() - mbs.size()
 		if missing > 0:
 			var ms := p._label(Loc.t("%d more to join: players type the team's name, %s, when they join.") % [missing, String(q["name"])] if online
@@ -834,7 +862,7 @@ func _filled_seat(v: VBoxContainer, h: HFlowContainer, pid: int, i: int) -> void
 
 
 ## Faction (and for a computer its plan and level) of one entrant or team member, changed in place where allowed.
-func _who_controls(h: HFlowContainer, q: Dictionary, mb: Dictionary, k: int, seat: int, mine: bool) -> void:
+func _who_controls(h: HFlowContainer, h2: HFlowContainer, q: Dictionary, mb: Dictionary, k: int, seat: int, mine: bool) -> void:
 	var cpu := is_cpu(mb)
 	var online: bool = t.d["mode"] == "online"
 	var can: bool = (org() and (cpu or not online or mine)) or (mine and not org())
@@ -863,9 +891,10 @@ func _who_controls(h: HFlowContainer, q: Dictionary, mb: Dictionary, k: int, sea
 		pl.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
 		h.add_child(pl)
 		return
+	h = h2
 	var plan := OptionButton.new()
 	plan.name = "Tour_SeatPlan%d_%d" % [seat, k]
-	plan.custom_minimum_size = Vector2(190, 44)
+	plan.custom_minimum_size = Vector2(175, 44)
 	var fac := String(mb.get("faction", "random"))
 	var plans: Array = AI.strategies_for(fac) if fac in Tournament.FACTIONS else ["optimal", "balanced"]
 	for s in plans:
@@ -883,7 +912,7 @@ func _who_controls(h: HFlowContainer, q: Dictionary, mb: Dictionary, k: int, sea
 	h.add_child(plan)
 	var lv := OptionButton.new()
 	lv.name = "Tour_SeatLevel%d_%d" % [seat, k]
-	lv.custom_minimum_size = Vector2(130, 44)
+	lv.custom_minimum_size = Vector2(118, 44)
 	for l in LEVELS:
 		lv.add_item(Loc.t(l.capitalize()))
 	lv.select(maxi(0, LEVELS.find(String(mb.get("who", "hard")))))
