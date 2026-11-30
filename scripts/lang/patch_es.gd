@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.289": ["Arte redibujada: el mordisco, el salto y la muerte del Raptor en las diagonales sureste y noreste, ahora del mismo tamaño que la vista de lado."],
 	"0.38.288": ["Arte redibujada: el Raptor corriendo hacia el sureste y el noreste ahora tiene el mismo tamaño que en sus otras vistas (en las diagonales era mucho más pequeño)."],
 	"0.38.287": ["Las partidas solo de computadoras que miras ahora terminan bien: la computadora que pierde dice gg y se va, como contra un jugador (las herramientas de estudio no cambian). Arte redibujada: la larva con su capullo ahora tiene todas las vistas (cargándolo, tejiéndolo, quieta, muriendo) sobre su cuerpo al caminar."],
 	"0.38.286": ["Móviles: toda lista con desplazamiento ahora sigue tu dedo: arrastra en cualquier parte de la lista, no solo en la barra, y desliza con un toque rápido. Arrastrar nunca pulsa el botón donde empezó."],
