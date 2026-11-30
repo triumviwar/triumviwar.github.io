@@ -281,6 +281,9 @@ static func touch_slider(sl: Slider) -> void:
 ## keyboard: a tap grabs the focus and opens the phone's keyboard (Android), or, in a phone's browser, the
 ## browser's own text prompt (`title` is its question). With a mouse (emulated touches too) it is a normal box.
 static func touch_text(le: LineEdit, title := "") -> void:
+	if le.has_meta("_touch_text"):
+		return
+	le.set_meta("_touch_text", true)
 	le.focus_mode = Control.FOCUS_ALL
 	le.mouse_filter = Control.MOUSE_FILTER_STOP
 	le.virtual_keyboard_enabled = true
@@ -298,5 +301,6 @@ static func touch_text(le: LineEdit, title := "") -> void:
 				le.text = t
 				le.caret_column = t.length()
 				le.text_changed.emit(t)
+				le.text_submitted.emit(t)        # the prompt's OK is the box's Enter (boxes that act on Enter)
 		elif DisplayServer.has_feature(DisplayServer.FEATURE_VIRTUAL_KEYBOARD):
 			DisplayServer.virtual_keyboard_show(le.text, le.get_global_rect(), DisplayServer.KEYBOARD_TYPE_DEFAULT, le.max_length if le.max_length > 0 else -1))

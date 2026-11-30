@@ -32,6 +32,7 @@ extends SceneTree
 ##             word, English the pt/es tables lack)
 ##   SLOW      a press whose page took over SLOW_MS to come up (the wall clock under xvfb: slow software GL; relative)
 ##   STALE     (match) the card shown does not belong to the selection
+##   TOUCH     (size=phone) a finger on a drop-down's choice did not pick it (the sweep presses with touches on a phone)
 ## At the end "SWEEP-SUMMARY <tag> {...}" and a JSON of every row in <out>/sweep_<tag>.json (not kept in git).
 ## Pictures: one small JPG per new screen, <out>/<tag>_<part>_<n>_<screen>.jpg ("shots=flags": only screens that
 ## raised a flag; the wrapper keeps every screen only for en/pc).
@@ -402,19 +403,30 @@ func _click(b: BaseButton) -> bool:
 		b.pressed.connect(cb, CONNECT_ONE_SHOT)
 	if b is OptionButton:
 		(b as OptionButton).get_popup().about_to_popup.connect(cb, CONNECT_ONE_SHOT)
-	var mv := InputEventMouseMotion.new()
-	mv.position = at
-	mv.global_position = at
-	root.push_input(mv, true)
-	for down in [true, false]:
-		var ev := InputEventMouseButton.new()
-		ev.button_index = MOUSE_BUTTON_LEFT
-		ev.pressed = down
-		ev.position = at
-		ev.global_position = at
-		root.push_input(ev, true)
-		if is_instance_valid(b) and not hit[0]:
-			await process_frame
+	if size != "pc":
+		# a phone: a real finger (a touch, the project turns no touch into a click), as a phone sends it
+		for down in [true, false]:
+			var te := InputEventScreenTouch.new()
+			te.index = 0
+			te.pressed = down
+			te.position = at
+			root.push_input(te, true)
+			if is_instance_valid(b) and not hit[0]:
+				await process_frame
+	else:
+		var mv := InputEventMouseMotion.new()
+		mv.position = at
+		mv.global_position = at
+		root.push_input(mv, true)
+		for down in [true, false]:
+			var ev := InputEventMouseButton.new()
+			ev.button_index = MOUSE_BUTTON_LEFT
+			ev.pressed = down
+			ev.position = at
+			ev.global_position = at
+			root.push_input(ev, true)
+			if is_instance_valid(b) and not hit[0]:
+				await process_frame
 	if not is_instance_valid(b):
 		return hit[0]
 	if not hit[0]:
@@ -441,8 +453,24 @@ func _press(b: BaseButton, t: int) -> bool:
 		else:
 			b.pressed.emit()
 	if b is OptionButton and t >= 0 and is_instance_valid(b):
-		var pop := (b as OptionButton).get_popup()
-		pop.index_pressed.emit(t)
+		var ob := b as OptionButton
+		var pop := ob.get_popup()
+		if size != "pc" and pop.visible and pop.item_count > 0:
+			# a phone: a finger on the choice in the open list (scripts/ui/touch_widgets.gd)
+			await create_timer(0.45).timeout
+			var at := Vector2(pop.position) + Vector2(pop.size.x * 0.5, (t + 0.5) * pop.size.y / pop.item_count)
+			for down in [true, false]:
+				var te := InputEventScreenTouch.new()
+				te.index = 0
+				te.pressed = down
+				te.position = at
+				root.push_input(te, true)
+				await process_frame
+			await _frames(2)
+			if is_instance_valid(ob) and ob.selected != t:
+				flag("TOUCH", "", _label(ob), "a finger on choice %d of the drop-down did not pick it" % t)
+		if is_instance_valid(ob) and ob.selected != t:
+			pop.index_pressed.emit(t)
 		pop.hide()
 	return reached
 
