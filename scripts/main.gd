@@ -3477,6 +3477,9 @@ func start(cfg: Dictionary = {}) -> void:
 		human = -1                 # (a replay is watched: every side as the computers' matches are)
 	game = Game.new()
 	game.demo = human < 0
+	# (study tools run as their own SceneTree script: their computers never give up; a person watching from the
+	#  menu sees the loser say gg and leave, the owner 2026-11-30)
+	game.watched = game.demo and not watching and Engine.get_main_loop().get_script() == null
 	game.human = maxi(human, 0) if not watching else maxi(int(_replay_data["header"].get("me", 0)), 0)
 	game.difficulty = top
 	game.factions = facs

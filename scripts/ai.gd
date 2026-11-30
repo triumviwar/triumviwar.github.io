@@ -805,8 +805,11 @@ func gg_view(dt := 0.0) -> Dictionary:
 ## Does the computer talk to this player at all (a computer against the player, in a real match; never in a campaign
 ## mission or lesson, whose sides are written)?
 func _gg_talks() -> bool:
-	return not peaceful and not game.demo and game.chat != null and not game.eliminated[team] and game.hostile(team, game.human) \
-		and game.mission == null
+	if peaceful or game.chat == null or game.eliminated[team] or game.mission != null:
+		return false
+	if game.demo:
+		return game.watched          # computers only: only while a person watches (never in the study tools)
+	return game.hostile(team, game.human)
 
 
 func _gg_tick() -> void:

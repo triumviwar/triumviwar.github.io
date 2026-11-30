@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.287", "items": [
+		"Computer-only games you watch now end properly: the losing computer says gg and leaves, as it does against a player (study tools unchanged). Redrawn art: the grub with its cocoon now has every view (carrying, spinning, standing, dying) on its walking body.",
+	]},
 	{"v": "0.38.286", "items": [
 		"Phones: every scrolling list now follows your thumb: drag anywhere in the list, not only the scroll bar, and flick to glide. A drag never presses the button it started on.",
 	]},

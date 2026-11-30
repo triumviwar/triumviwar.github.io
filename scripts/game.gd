@@ -103,6 +103,7 @@ var _swamp_t := 0.0
 var _notify_t := 0
 var difficulty := 1
 var demo := false                        # AI controls both sides
+var watched := false                     # a computers-only match a person is watching (not a study tool): they may give up
 var dedicated := false                   # a dedicated match host (tools/server/match_server.gd): no player here, every side a guest (demo too)
 var start_edge_layout := true            # the starting economy buildings hug the edge of the main (false: the old "behind the hall" spot; tests compare)
 var edit_mode := false                   # the map editor: just the ground, no players
