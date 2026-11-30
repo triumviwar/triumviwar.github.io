@@ -140,6 +140,8 @@ func _cav_tick() -> void:
 		gn = AICrownGuns.new(self)
 	if gn != null:
 		gn.tick()             # (crown-guns-coach: the count of its fights and guns, scripts/ai_crown_guns.gd)
+	if on and difficulty >= 1:
+		CFF.walk_cover(self)  # (crown-field-fixes 4: no gun walks limbered in front of faster biters)
 	if cav == null and on and difficulty >= 1:
 		cav = AICavMicro.new(self)
 	if cav != null:

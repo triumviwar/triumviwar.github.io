@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.999": ["Nenhum Mosqueteiro, Guarda, Oficial, Cavaleiro ou Dragão fica mais congelado no tiro (o mosquete erguido e uma barra cinza vazia sobre ele): quando o inimigo que ele mirava sai do alcance no meio do tiro, ele termina o tiro e descansa. O computador da Coroa contra a Ninhada: seus canhões não fogem mais atrelados de Raptores que não conseguem despistar: montam onde estão e atiram, e os Mosqueteiros perto deles voltam para lutar ao lado; um avanço de cerco que recua vai para o seu posto em casa atrás do portão, não rampa acima; e os canhões em casa ficam atrás do muro em vez de sair pelo portão com a defesa. Nenhuma unidade, preço ou regra mudou."],
 	"0.38.289": ["Arte redesenhada: a mordida, o salto e a morte do Raptor nas diagonais sudeste e nordeste, agora do mesmo tamanho da vista de lado."],
 	"0.38.288": ["Arte redesenhada: o Raptor correndo para sudeste e nordeste agora tem o mesmo tamanho das outras vistas (nas diagonais era bem menor)."],
 	"0.38.287": ["Partidas só de computadores que você assiste agora terminam direito: o computador perdedor diz gg e sai, como faz contra um jogador (as ferramentas de estudo não mudam). Arte redesenhada: a larva com o casulo agora tem todas as vistas (carregando, tecendo, parada, morrendo) no corpo dela andando."],

@@ -363,6 +363,9 @@ func runs_on_spring() -> bool:
 	return d.get("spring", false)
 static var _sky_ground := {}
 # Crown powder logistics
+const CFF := preload("res://scripts/crown_field.gd")     # (crown-field-fixes: docs/crown_field_fixes.md)
+var cyc_t := -99.0               # (crown-field-fixes) the clock _attack_cycle last ran (an aim or shot left hanging: CrownField)
+var _cff_fire := false          # (crown-field-fixes) a firearm man: Musketeer / Guardsman, Dragoon, Officer, Cuirassier
 var fired_t := -99.0             # the clock of its last shot (crown-guns-coach: guns firing at contact; read only)
 var powder := 0.0               # Musketeer / Cannon: shots carried; Powder Wagon: shots in store
 var _pmax := 0.0                # how many it can hold (0: it doesn't use personal powder)
@@ -1280,6 +1283,7 @@ func _kind_flags() -> void:
 	_k_musket = kind == "musketeer"
 	_k_pistol = (Defs.PISTOL["kinds"] as Array).has(kind)
 	_k_ammo = Defs.AMMO.has(kind)
+	_cff_fire = _k_ammo
 	_k_ride = (Defs.RIDE_BY["kinds"] as Array).has(kind)
 
 
@@ -3977,6 +3981,8 @@ func _tick_unit(delta: float) -> void:
 	if target and not _valid_target(target):
 		target = null
 		phase = ""
+	if phase != "" and _cff_fire:
+		CFF.orphan_blow(self)      # (crown-field-fixes 1: a shot left hanging when the target was let go)
 	if order == "idle" and not queue.is_empty():
 		_next_order()
 	if auto_harvest and _ah_busy():
@@ -5241,6 +5247,7 @@ func _engage_path(e: Entity, delta: float) -> Vector2:
 
 
 func _attack_cycle(e: Entity, delta: float) -> void:
+	cyc_t = game.clock            # (crown-field-fixes: the blow is being carried on: CrownField.orphan_blow)
 	if kind == "thresher" and stun_t <= 0.0:
 		# in reach and cutting: the saws spin up
 		spin = minf(1.0, spin + delta / float(Defs.THRESHER["time"]))

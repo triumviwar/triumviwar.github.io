@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.999": ["Ningún Mosquetero, Guardia, Oficial, Jinete o Dragón se queda congelado en su disparo (el mosquete en alto y una barra gris vacía sobre él): cuando el enemigo al que apuntaba sale de su alcance a mitad del disparo, lo termina y descansa. El ordenador de la Corona contra la Nidada: sus cañones ya no huyen enganchados de Raptores a los que no pueden dejar atrás: se emplazan donde están y disparan, y los Mosqueteros cercanos vuelven para luchar a su lado; un avance de asedio que se retira va a su puesto en casa tras su puerta, no rampa arriba; y los cañones en casa se quedan tras el muro en vez de salir por la puerta con la defensa. Ninguna unidad, precio ni regla cambió."],
 	"0.38.289": ["Arte redibujada: el mordisco, el salto y la muerte del Raptor en las diagonales sureste y noreste, ahora del mismo tamaño que la vista de lado."],
 	"0.38.288": ["Arte redibujada: el Raptor corriendo hacia el sureste y el noreste ahora tiene el mismo tamaño que en sus otras vistas (en las diagonales era mucho más pequeño)."],
 	"0.38.287": ["Las partidas solo de computadoras que miras ahora terminan bien: la computadora que pierde dice gg y se va, como contra un jugador (las herramientas de estudio no cambian). Arte redibujada: la larva con su capullo ahora tiene todas las vistas (cargándolo, tejiéndolo, quieta, muriendo) sobre su cuerpo al caminar."],
