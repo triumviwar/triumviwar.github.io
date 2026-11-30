@@ -7,6 +7,8 @@ This page says what the tool does, how to use it, how it works inside, how it is
 and the choices Claude made that the owner may want to change.
 
 TYPES (2v2, 3v3, 4v4 teams, fixed or drawn) and the organised MAP POOL picker came later: `docs/tournament_formats.md`.
+THE ROOM (MAKE A TOURNAMENT opens the tournament at once as a room: seats, rules, maps and the live bracket; computers in
+any tournament) came later still: `docs/tournament_room.md`. Steps 2-3 of "How to run one" below are now done in the room.
 
 ## In one paragraph
 

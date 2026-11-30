@@ -1,6 +1,7 @@
 class_name TournamentPage
 extends Control
-## TOURNAMENTS, THE PAGES (docs/tournament.md): the list of tournaments (made here or joined), MAKE ONE (its rules),
+## TOURNAMENTS, THE PAGES (docs/tournament.md): the list of tournaments (made here or joined), MAKE ONE (its ROOM until
+## it starts: TournamentRoom, docs/tournament_room.md),
 ## and a tournament's own page: BRACKET (drawn, BracketView), STANDINGS, SCHEDULE, PLAYERS, RULES; a match's card
 ## (its games, maps, factions, replays, bans and picks, PLAY YOUR MATCH, WATCH, the organiser's tools); the
 ## champion's screen. Three kinds of tournament (Tournament.MODES): ONLINE (players join by code through the relay, the
@@ -34,7 +35,7 @@ var _room_dirty := false
 var _pool_changed := Callable()
 static var last_tab := "bracket"
 static var toast := ""
-## The map picker's filters (MAKE A TOURNAMENT), kept while the page is open again.
+## The map picker's filters (the room's MAPS), kept while the page is open again.
 static var pool_players := "all"
 static var pool_source := "all"
 static var pool_search := ""
@@ -403,76 +404,6 @@ func make_room() -> void:
 	_open(tt, "organiser")
 
 
-## THE OLD FORM (before the room): kept only for the tools that still walk it; the menu opens the room instead.
-
-
-func _create() -> void:
-	_clear()
-	var hd := _head("MAKE A TOURNAMENT", func() -> void: _home())
-	var v := _scroll()
-	var f := {"name": "My tournament", "mode": "online", "format": "double", "bo": 3, "bo_final": 3, "maps": Tournament.DEFAULT_MAPS.duplicate(),
-		"map_rule": "veto", "loser_picks": true, "factions": "series", "seeding": "random", "checkin": false, "groups": 2, "advance": 2,
-		"swiss_rounds": 0, "time_limit": 0, "level": "hard", "team_size": 1, "team_rule": "fixed"}
-	if not _form.is_empty() and _form.has("team_size"):
-		f = _form          # (back from the map picker's filters: the form as it was)
-	_form = f
-	var nm := LineEdit.new()
-	nm.text = Loc.t(String(f["name"]))
-	nm.max_length = 40
-	nm.custom_minimum_size = Vector2(360, 50)
-	nm.text_changed.connect(func(s: String) -> void: f["name"] = s)
-	v.add_child(_row("NAME", nm))
-	v.add_child(_row("KIND", _choice(Tournament.MODES.map(func(x) -> String: return Tournament.MODE_NAME[x]), Tournament.MODES, f, "mode",
-		func() -> void: _refill_pool())))
-	var ty := _choice(Tournament.TEAM_SIZES.map(func(x) -> String: return Tournament.TYPE_NAME[x]), Tournament.TEAM_SIZES, f, "team_size",
-		func() -> void:
-			_refill_pool()
-			if _team_row:
-				_team_row.visible = int(f["team_size"]) > 1)
-	ty.name = "Tour_Type"
-	v.add_child(_row("TYPE", ty))
-	_team_row = _row("TEAMS", _choice(Tournament.TEAM_RULES.map(func(x) -> String: return Tournament.TEAM_RULE_NAME[x]), Tournament.TEAM_RULES, f, "team_rule"))
-	_team_row.visible = int(f["team_size"]) > 1
-	v.add_child(_team_row)
-	v.add_child(_row("FORMAT", _choice(Tournament.FORMATS.map(func(x) -> String: return Tournament.FORMAT_NAME[x]), Tournament.FORMATS, f, "format")))
-	v.add_child(_row("SERIES", _choice(["Best of 1", "Best of 3", "Best of 5", "Best of 7"], [1, 3, 5, 7], f, "bo")))
-	v.add_child(_row("THE FINAL", _choice(["Best of 1", "Best of 3", "Best of 5", "Best of 7"], [1, 3, 5, 7], f, "bo_final")))
-	v.add_child(_row("MAPS", _choice(Tournament.MAP_RULES.map(func(x) -> String: return Tournament.MAP_RULE_NAME[x]), Tournament.MAP_RULES, f, "map_rule")))
-	v.add_child(_row("NEXT MAP", _choice(["The loser of a game picks the next map", "Random"], [true, false], f, "loser_picks")))
-	v.add_child(_row("FACTIONS", _choice(Tournament.FACTION_RULES.map(func(x) -> String: return Tournament.FACTION_RULE_NAME[x]), Tournament.FACTION_RULES, f, "factions")))
-	v.add_child(_row("SEEDING", _choice(["Random", "By hand (the players' list order)"], ["random", "manual"], f, "seeding")))
-	v.add_child(_row("CHECK-IN", _choice(["No", "Yes: only those who check in play"], [false, true], f, "checkin")))
-	v.add_child(_row("TIME LIMIT", _choice(["None", "15 minutes", "20 minutes", "30 minutes"], [0, 900, 1200, 1800], f, "time_limit")))
-	v.add_child(_row("GROUPS", _choice(["2 groups", "4 groups", "8 groups"], [2, 4, 8], f, "groups")))
-	v.add_child(_row("OUT OF EACH GROUP", _choice(["Top 2", "Top 1", "Top 4"], [2, 1, 4], f, "advance")))
-	v.add_child(_label("The time limit: at the bell, the side clearly ahead (its income earned plus twice its army, at least 10% more than the other's) wins the game; with no clear leader the game is played again (at most twice, then the higher score wins). Groups apply only to 'Groups, then playoffs'.", 14, UiStyle.MUTED))
-	v.add_child(_label("Teams: a team's score at the time limit is its players' added together. In a team tournament every player keeps the faction it joined with.", 14, UiStyle.MUTED))
-	# the map pool (job tournament-formats: grouped by players, filtered by where the map comes from, searched, cards)
-	v.add_child(UiStyle.heading(Loc.t("MAP POOL"), 22, UiStyle.TRIM))
-	_pool_box = VBoxContainer.new()
-	_pool_box.add_theme_constant_override("separation", 8)
-	v.add_child(_pool_box)
-	_refill_pool()
-	var go := _btn("MAKE IT", func() -> void:
-		var opts := f.duplicate(true)
-		var nm2 := String(opts["name"]).strip_edges()
-		opts.erase("name")
-		# (only the maps that hold the type's players go into the pool)
-		opts["maps"] = (opts["maps"] as Array).filter(func(x) -> bool: return _pool_ok(String(x), opts))
-		if (opts["maps"] as Array).is_empty():
-			opts["maps"] = _pool_ids().filter(func(x) -> bool: return _pool_ok(String(x), opts)).slice(0, 6)
-		var tt := Tournament.make(nm2 if nm2 != "" else "Tournament", opts)
-		_form = {}
-		tt.save()
-		_open(tt, "organiser"), 240)
-	go.name = "Tour_MakeIt"
-	UiStyle.primary(go)
-	# (beside BACK at the top, outside the scrolling form: always in sight, the owner 2026-11-28)
-	go.custom_minimum_size.x = 170
-	hd.add_child(go)
-	hd.move_child(go, hd.get_child_count() - 2)
-
-
 func _row(title: String, c: Control) -> Control:
 	var h := HBoxContainer.new()
 	h.add_theme_constant_override("separation", 10)
@@ -541,7 +472,6 @@ static func _choice_tip(k: String, v: Variant) -> String:
 # ------------------------------------------------------------------ the map pool picker (job tournament-formats)
 
 var _pool_box: VBoxContainer
-var _team_row: Control
 const POOL_PLAYERS := [["all", "ALL"], ["2", "2 PLAYERS"], ["4", "4 PLAYERS"], ["more", "6-8 PLAYERS"]]
 const POOL_SOURCES := [["all", "ALL"], ["named", "BUILT-IN"], ["classic", "CLASSIC"], ["custom", "YOUR MAPS"]]
 
