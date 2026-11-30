@@ -4265,6 +4265,9 @@ func _tick_unit(delta: float) -> void:
 	# looked at; it's drawn afresh when it comes into view)
 	if not visible or not game.view_rect.has_point(position):
 		_draw_key = Vector4i(-1, -1, -1, -1)
+	elif not selected and _draw_key.x != -1 and ((_hash_i + Engine.get_physics_frames()) & 1) == 1:
+		pass        # (perf-late-game: on screen, half the units look at their bars on one tick, half on the next: zoomed far out
+		            # every unit is on screen, and the look is about a twentieth of a unit's tick; a bar follows 1/30 s later)
 	else:
 		var extra := 0
 		if topter_bat != "":

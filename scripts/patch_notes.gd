@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"Big late games stutter far less (docs/perf_late_game.md). WHEN THE GAME IS BUSY (Settings > GAMEPLAY), SLOW DOWN by default: when a huge battle is more than your computer can work out in real time, the game now runs a little slower and the picture keeps coming, instead of freezing for a quarter of a second at a time while it caught up (a frame used to run up to 8 of the game's ticks; now at most 2, or 1 while the computer is overwhelmed). KEEP UP plays it as before. Also lighter: units hacking at a walled base, the mouse's look under the cursor and its tooltips, the silhouettes of hidden units (half as often zoomed far out; none to look for when you watch with nothing selected), and the HUD's own looks in a big game. The matches play out exactly the same.",
+	]},
 	{"v": "0.38.289", "items": [
 		"Redrawn art: the Raptor's bite, leap and death on the south-east and north-east diagonals, now the same size as its side view.",
 	]},

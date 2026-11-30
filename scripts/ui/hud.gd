@@ -284,7 +284,9 @@ func _tick_hud(delta: float) -> void:
 	_redraw_t -= delta
 	_full_t -= delta
 	if _redraw_t <= 0.0:
-		_redraw_t = 0.05
+		# (perf-late-game: with a big late game on the map, 10 looks a second instead of 20: a click, a key or a touch is
+		# still answered at once, and a moving mouse still moves the highlights every frame)
+		_redraw_t = 0.05 if game.units.size() < BIG_GAME else 0.1
 		_moved = false
 		if not size.is_equal_approx(get_viewport_rect().size / ui_scale) or ui_scale != _want_scale():
 			_fit()
@@ -5966,6 +5968,7 @@ var _tip_built_ms := 0
 
 
 const HOVER_KEEP_MS := 200
+const BIG_GAME := 160              # (perf-late-game) units on the map from which the HUD looks 10 times a second, not 20
 var _ha_key := Vector4(INF, 0, 0, 0)
 var _ha_ms := 0
 var _ha_c := {}
