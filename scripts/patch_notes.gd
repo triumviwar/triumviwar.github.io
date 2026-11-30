@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.296", "items": [
+		"Clockwork building portraits now sit in a dark frame like every other portrait, the whole building shown (none cut off at the edges).",
+	]},
 	{"v": "0.38.295", "items": [
 		"New painted icons for the Brass Serpent's LINK, UNLINK, COLLECT GEARS and GROW.",
 	]},
