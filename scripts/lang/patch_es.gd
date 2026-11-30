@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.295": ["Nuevos iconos pintados para UNIR, SEPARAR, RECOGER ENGRANAJES y CRECER de la Serpiente de Latón."],
 	"0.38.294": ["Arte redibujada: el molino de los mapas ahora es un molino de poste de verdad con cuatro aspas iguales, y el tronco muerto es un árbol caído."],
 	"0.38.293": ["Corrección de arte: los barcos del mapa de guerra tienen jarcias oscuras en lugar de un halo rosa."],
 	"0.38.292": ["Corrección de arte: el tirador del Globo ya no pierde el mosquete en el primer cuadro mirando al sur."],
