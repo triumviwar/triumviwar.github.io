@@ -72,6 +72,46 @@ var spike_ms := 100.0            # spike:N prints every frame slower than N ms w
 var sound := false               # sounds and music as in a real match (and the path queue's time limit)
 var save_state := ""             # savestate:FILE writes the match as a save (SaveGame.capture) at the end (qa-perf: render_bench.gd loads it)
 var spectate := false            # spectate: watch computers (no "you"; the spectator panels open)
+var linger := 0.0                # linger:s keeps the program running s seconds after the report (tools/gd_script_profiler.py
+                                 # gets its totals a little late; perf-late-game)
+var _done := false
+## slow:K and render:MS (perf-late-game): stand in for a slower computer in a real-time run (no --fixed-fps): after the
+## game's ticks of a frame the program waits (K - 1) times as long as they took, and every frame waits MS more for the
+## drawing a graphics card would do. "PERF pace" lines give each minute's frames a second, game ticks a frame and how
+## fast the game clock went against the wall clock (100% = real time).
+var slow_k := 1.0
+var render_ms := 0.0
+var _slow_t0 := 0
+var _pace_wall0 := 0
+
+
+## (slow:K) the tick's own time stretched: a node at the start of every tick and one at its end that waits (K - 1) times as
+## long as the tick took, so the game's ticks themselves are slower (as on a slower computer: TickPace sees them so)
+class SlowStart extends Node:
+	var bench
+
+	func _ready() -> void:
+		process_physics_priority = -999000
+
+	func _physics_process(_d: float) -> void:
+		bench._slow_t0 = Time.get_ticks_usec()
+
+
+class SlowEnd extends Node:
+	var bench
+
+	func _ready() -> void:
+		process_physics_priority = 999000
+
+	func _physics_process(_d: float) -> void:
+		if bench.started:
+			OS.delay_usec(int((Time.get_ticks_usec() - bench._slow_t0) * (bench.slow_k - 1.0)))
+var _pace_clock0 := 0.0
+var _pace_frames := 0
+var _pace_ticks := 0
+var _pace_most := 0
+var cam_zoom := 0.0               # zoom:Z holds the camera at that zoom (0.55 = the farthest out; perf-late-game: the owner
+                                 # watches zoomed out, where every unit is on screen)
 var resume := ""                 # resume:FILE starts from a save written by savestate:FILE (perf-late-brood: a late game in
                                  # seconds; minutes: is still the game clock to stop at). Its map, sides, plans and seed come
                                  # from the save; the computers' own memories start afresh, as when a player continues a match.
@@ -171,6 +211,16 @@ func _start() -> void:
 			save_state = a.substr(10)
 		elif a.begins_with("resume:"):
 			resume = a.substr(7)
+		elif a.begins_with("cap:"):
+			Settings.steps_cap_force = -2 if a.substr(4) == "auto" else int(a.substr(4))
+		elif a.begins_with("slow:"):
+			slow_k = float(a.substr(5))
+		elif a.begins_with("render:"):
+			render_ms = float(a.substr(7))
+		elif a.begins_with("zoom:"):
+			cam_zoom = float(a.substr(5))
+		elif a.begins_with("linger:"):
+			linger = float(a.substr(7))
 		elif a == "kinds":
 			Prof.by_kind = true       # (each minute: the units' and buildings' ticks by kind and order)
 		elif a.begins_with("log:"):
@@ -210,6 +260,13 @@ func _start() -> void:
 	else:
 		main.start({"map": map, "slots": slots, "seed": match_seed})
 	var g: Game = main.game
+	if slow_k > 1.0:
+		var ss := SlowStart.new()
+		ss.bench = self
+		root.add_child(ss)
+		var se := SlowEnd.new()
+		se.bench = self
+		root.add_child(se)
 	if not sound:
 		g.path_budget_us = 1 << 40
 		CrownSites.warm_cells = 96      # (ai-perf-all: the Crown's work ahead by a fixed share, not the wall clock)
@@ -261,7 +318,16 @@ func _physics_process(_delta: float) -> bool:
 
 
 func _process(delta: float) -> bool:
+	if _done:
+		linger -= delta
+		return linger <= 0.0
 	var now := Time.get_ticks_usec()
+	if render_ms > 0.0:
+		OS.delay_usec(int(render_ms * 1000.0))
+	if started:
+		_pace_frames += 1
+		_pace_ticks += _tick_n
+		_pace_most = maxi(_pace_most, _tick_n)
 	if _tick_n > 0:
 		if started and main.game != null and not paused:
 			var tk := (now - _tick_t0) / 1000.0 / _tick_n
@@ -327,6 +393,10 @@ func _process(delta: float) -> bool:
 			lf.close()
 		if _trace != null:
 			_trace.close()
+		if linger > 0.0:
+			print("PERF lingering %.0f s" % linger)
+			_done = true
+			return false
 		return true
 	return false
 
@@ -415,6 +485,8 @@ func _player(g: Game, delta: float) -> void:
 
 ## The camera on player 1's army: where it fights, else its middle.
 func _aim_camera(g: Game) -> void:
+	if cam_zoom > 0.0:
+		g.camera.zoom = Vector2(cam_zoom, cam_zoom)
 	var c := Vector2.ZERO
 	var n := 0
 	for u in g.units:
@@ -430,6 +502,17 @@ func _aim_camera(g: Game) -> void:
 
 
 func _minute_row(g: Game) -> void:
+	var wall := Time.get_ticks_usec()
+	if _pace_wall0 > 0 and wall > _pace_wall0 and _pace_frames > 0:
+		var ws := (wall - _pace_wall0) / 1000000.0
+		print("PERF pace min %d | %.1f fps | %.2f game ticks a frame (most %d) | the game at %.0f%% of real time | %d steps cap" % [
+			int(g.clock / 60.0), _pace_frames / ws, float(_pace_ticks) / _pace_frames, _pace_most,
+			100.0 * (g.clock - _pace_clock0) / ws, Engine.max_physics_steps_per_frame])
+	_pace_wall0 = wall
+	_pace_clock0 = g.clock
+	_pace_frames = 0
+	_pace_ticks = 0
+	_pace_most = 0
 	if _frames.is_empty():
 		return
 	var arr := _frames.duplicate()

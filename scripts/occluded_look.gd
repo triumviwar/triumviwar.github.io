@@ -24,6 +24,7 @@ const FILL := 0.42               # the fill's opacity; the rim is drawn at RIM
 const RIM := 0.95
 const COVER := 0.3               # share of the unit's opaque pixels the coverer's opaque pixels must lie over
 const SAMPLES := Vector2i(6, 8)  # the grid over the unit's frame where both masks are looked up
+const FAR_ZOOM := 0.8           # (perf-late-game) the camera zoomed out farther than this: SCAN half as often
 const MAX_SIL := 64              # silhouettes drawn at most (the pool)
 const SHADER := """
 shader_type canvas_item;
@@ -75,7 +76,8 @@ func _process(delta: float) -> void:
 	var pt := Time.get_ticks_usec()
 	_t -= delta
 	if _t <= 0.0:
-		_t = SCAN
+		# (perf-late-game: zoomed far out, where the units are small and every unit and building is in view, half as often)
+		_t = SCAN * (2.0 if game != null and game.camera != null and game.camera.zoom.x < FAR_ZOOM else 1.0)
 		scan()
 		Prof.add("silhouettes/scan", pt)
 	_follow()
@@ -118,6 +120,8 @@ func scan() -> void:
 		return
 	var vr: Rect2 = game.view_rect.grow(64.0)
 	var me: int = game.human
+	if me < 0 and not game.selection.any(func(e) -> bool: return e is Unit):
+		return                    # (perf-late-game: watching with no unit selected nobody is looked at: nothing to find)
 	var cov := _coverers(vr)
 	if cov.is_empty():
 		return

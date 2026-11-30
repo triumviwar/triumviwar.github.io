@@ -12,6 +12,14 @@ static var ui_size := 0               # 0 = automatic, else a percentage (100-20
 static var grid_keys := false         # computer: command card keys by position (QWER / ASDF / ZXCV) instead of by name
 static var tooltips := true           # hover tooltips (computer) and the "?" help button (phone)
 static var build_grid := true         # show the planning grid while placing a building
+## WHEN THE GAME IS BUSY (perf-late-game, docs/perf_late_game.md): true = SLOW DOWN (a frame runs at most a couple of the
+## game's ticks: when a big late game is more than the computer can work out in real time, the game goes a little slower
+## and the picture stays smooth); false = KEEP UP (the engine's own rule: up to 8 ticks in one frame, so the clock keeps
+## pace but the picture comes in jerks of a quarter second or more: the owner's 4 fps at 12:00 on Frostfang).
+static var busy_slow := true
+## (tools: -1 = by the setting; -2 = by the setting's rule, headless too; 0 = the engine's 8; N = at most N ticks a frame,
+## headless too: tools/perf_bench.gd cap:N, cap:auto)
+static var steps_cap_force := -1
 static var show_apm := true           # SHOW APM: the APM counter beside the match clock (ui-hud-pass; the end screen keeps it)
 static var area_marks := true         # area attacks lay their shape on the ground where they strike (GroundMarks)
 static var powder_smoke := -1         # black powder smoke (PowderSmoke): -1 = not chosen (THICK for now), 0 off, 1 light, 2 full, 3 thick
@@ -73,6 +81,7 @@ static func load_all() -> void:
 		tooltips = _bool(cfg, "input", "tooltips", true)
 		build_grid = _bool(cfg, "input", "build_grid", true)
 		show_apm = _bool(cfg, "ui", "show_apm", true)
+		busy_slow = _bool(cfg, "game", "busy_slow", true)
 		area_marks = _bool(cfg, "ui", "area_marks", true)
 		powder_smoke = clampi(_int(cfg, "ui", "powder_smoke", -1), -1, 3)
 		expansion_spots = _bool(cfg, "ui", "expansion_spots", true)
@@ -142,6 +151,7 @@ static func save_all() -> void:
 	cfg.set_value("input", "tooltips", tooltips)
 	cfg.set_value("input", "build_grid", build_grid)
 	cfg.set_value("ui", "show_apm", show_apm)
+	cfg.set_value("game", "busy_slow", busy_slow)
 	cfg.set_value("ui", "area_marks", area_marks)
 	cfg.set_value("ui", "powder_smoke", powder_smoke)
 	cfg.set_value("ui", "expansion_spots", expansion_spots)
@@ -236,6 +246,7 @@ static func reset() -> void:
 	tooltips = true
 	build_grid = true
 	show_apm = true
+	busy_slow = true
 	area_marks = true
 	powder_smoke = -1
 	expansion_spots = true
@@ -290,6 +301,19 @@ static func apply_window() -> void:
 
 static func pc() -> bool:
 	return device == "pc"
+
+
+## How many of the game's ticks one frame may run (Engine.max_physics_steps_per_frame), given how long the last frame and
+## the game's ticks in it took (ms): TickPace (scripts/tick_pace.gd) asks every frame and says why.
+static func steps_cap(frame_ms := 0.0, tick_ms := 0.0) -> int:
+	if steps_cap_force > 0:
+		return steps_cap_force
+	if steps_cap_force == 0 or (steps_cap_force == -1 and (not busy_slow or DisplayServer.get_name() == "headless")):
+		return 8              # (the engine's own rule)
+	var base := clampi(ceili(2.0 * Engine.time_scale * float(Engine.physics_ticks_per_second) / 30.0 - 0.001), 2, 8)
+	if frame_ms > TickPace.SLOW_MS and tick_ms > frame_ms * TickPace.TICK_SHARE:
+		return maxi(1, base / 2)
+	return base
 
 
 ## On a computer the mouse is a mouse; on a phone touches stay touches (and a mouse,

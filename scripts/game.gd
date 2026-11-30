@@ -878,14 +878,47 @@ func place_line(t: int, k: String, a: Vector2i, b: Vector2i, builders: Array, qu
 func blocking_wall(u: Unit) -> Building:
 	var best: Building = null
 	var bd := 70.0
-	for b in buildings:
-		if b.dead or b.ghost or not (b.kind == "wall" or b.kind == "gate") or not hostile(b.team, u.team):
+	# (perf-late-game: every melee unit asks this twice a second, and a walled base has dozens of pieces: the walls and gates
+	# are listed once a tick with their footprints, in the buildings' order, and the distance (Entity.edge_distance, written
+	# out) comes first, so most pieces are passed over at once: the same piece as before)
+	_bw_refresh()
+	var p := u.position
+	var ut := u.team
+	for i in _bw_list.size():
+		var r: Rect2 = _bw_rect[i]
+		var dd: float = p.clamp(r.position, r.end).distance_to(p)
+		if dd >= bd:
 			continue
-		var dd: float = b.edge_distance(u.position)
-		if dd < bd and u.can_hit(b):
+		var b: Building = _bw_list[i]
+		if b.dead or b.ghost or not hostile(b.team, ut):
+			continue
+		if u.can_hit(b):
 			bd = dd
 			best = b
 	return best
+
+
+var _bw_list: Array = []         # (blocking_wall: the walls and gates, in the buildings' order)
+var _bw_rect: Array = []         # (... and their footprints)
+var _bw_pf := -1
+var _bw_n := -1
+var _bw_last: Object = null
+
+
+func _bw_refresh() -> void:
+	var pf := Engine.get_physics_frames()
+	var last: Object = buildings[-1] if not buildings.is_empty() else null
+	if pf == _bw_pf and buildings.size() == _bw_n and last == _bw_last:
+		return
+	_bw_pf = pf
+	_bw_n = buildings.size()
+	_bw_last = last
+	_bw_list.clear()
+	_bw_rect.clear()
+	for b in buildings:
+		if is_instance_valid(b) and (b.kind == "wall" or b.kind == "gate"):
+			_bw_list.append(b)
+			_bw_rect.append(b.rect())
 
 
 ## A labourer that finishes a piece picks up the next unfinished piece of fortification
@@ -953,6 +986,7 @@ func _mir_grid(f: Vector2i) -> Array:
 
 ## Every change to the pathfinder's grid goes through here (to its mirrored copies too).
 func astar_set(c: Vector2i, solid_: bool, siege := false) -> void:
+	astar_ver += 1
 	(astar_siege if siege else astar).set_point_solid(c, solid_)
 	for f in _mir_grids:
 		(_mir_grids[f][1 if siege else 0] as AStarGrid2D).set_point_solid(_mir_c(c, f), solid_)
@@ -971,7 +1005,17 @@ func grid_path(t: int, from_c: Vector2i, to_c: Vector2i, partial: bool, siege :=
 	return pts
 
 
+## (perf-late-game) Counts every change to the pathfinder's grids (astar_set; a new map): Unit._walk_reaches_point keeps its
+## answers while it stays the same, within one tick.
+var astar_ver := 0
+## Unit._walk_reaches_point's answers this tick: [team, from, to] -> bool (with astar_ver and the tick they were taken on).
+var walk_memo := {}
+var walk_memo_ver := -1
+var walk_memo_pf := -1
+
+
 func _setup_astar() -> void:
+	astar_ver += 1
 	_mir_grids = {}
 	_setup_rails()
 	astar.region = Rect2i(0, 0, W, H)
@@ -7092,8 +7136,12 @@ func entity_at(p: Vector2, _any := true) -> Entity:
 		# a flyer is picked on its body, drawn high over its shadow (Unit.center: a Swift's 34 px up, a balloon's 32), as
 		# well as on its shadow (playtest-skirmish-clockwork, 2026-11-21: a click on a Swift's body picked the Winder
 		# under it, or nothing)
+		# (perf-late-game: the x test first, before the body's height is worked out: most units fail it)
+		var ux: float = u.position.x
+		if absf(ux - p.x) >= 26.5:
+			continue
 		var fy: float = u.center().y if u._air_k and not u.dead else u.position.y - 12.0
-		if absf(u.position.x - p.x) >= 26.5 or (absf(u.position.y - 12.0 - p.y) >= 26.5 and absf(fy - p.y) >= 26.5):
+		if absf(u.position.y - 12.0 - p.y) >= 26.5 and absf(fy - p.y) >= 26.5:
 			continue
 		if u.dead or not shown_to_commander(u):
 			continue
@@ -7147,12 +7195,13 @@ func entity_at(p: Vector2, _any := true) -> Entity:
 	# other way round (playtest 2026-11-21)
 	var best_b: Building = null
 	for b in buildings:
-		if hidden_ghost(b, who) or not shown_to_commander(b):
-			continue                  # (both tests below need it on show to whoever gave the order)
+		# (perf-late-game: under the click first, the cheap test; then whether it is on show: the same pick)
 		var hit: bool = b.rect().grow(6).has_point(p + Vector2(0, 10))
 		if not hit and b.sprite and b.sprite.texture:
 			hit = b.sprite_rect().grow(-6).has_point(p)
-		if hit and (best_b == null or b.rect().end.y > best_b.rect().end.y):
+		if not hit or hidden_ghost(b, who) or not shown_to_commander(b):
+			continue                  # (both tests above need it on show to whoever gave the order)
+		if best_b == null or b.rect().end.y > best_b.rect().end.y:
 			best_b = b
 	return best_b
 

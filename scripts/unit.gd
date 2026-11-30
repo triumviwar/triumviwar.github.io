@@ -4558,9 +4558,26 @@ func _walk_reaches_point(p: Vector2) -> bool:
 		b = game.nearest_free(b, 3)
 	if a.x < 0 or b.x < 0:
 		return false
+	# (perf-late-game: a crowd at a wall asks this for the same cells many times a tick; the answer for a side, from a cell to
+	# a cell, is kept while the pathfinder's grid stays as it is, within the tick. Shutting and opening the gates below
+	# puts the grid back as it was, so they don't count as a change)
+	var pa: Vector2i = game.path_cell(a)
+	var pb: Vector2i = game.path_cell(b)
+	var pf := Engine.get_physics_frames()
+	if game.walk_memo_pf != pf or game.walk_memo_ver != game.astar_ver:
+		game.walk_memo.clear()
+		game.walk_memo_pf = pf
+		game.walk_memo_ver = game.astar_ver
+	var key := Vector4i(pa.x, pa.y, pb.x * 4096 + pb.y, (team + 1) * 2 + (1 if is_air() else 0))
+	var got = game.walk_memo.get(key)
+	if got != null:
+		return got
+	var v0: int = game.astar_ver
 	var shut := _shut_gates()
-	var ok: bool = not game.astar.get_id_path(game.path_cell(a), game.path_cell(b)).is_empty()
+	var ok: bool = not game.astar.get_id_path(pa, pb).is_empty()
 	_open_gates(shut)
+	game.astar_ver = v0
+	game.walk_memo[key] = ok
 	return ok
 
 

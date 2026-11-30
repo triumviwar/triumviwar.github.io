@@ -5965,6 +5965,19 @@ var _tip_id := ""
 var _tip_built_ms := 0
 
 
+const HOVER_KEEP_MS := 200
+var _ha_key := Vector4(INF, 0, 0, 0)
+var _ha_ms := 0
+var _ha_c := {}
+
+
+func _ha_live() -> bool:
+	for k in ["e", "lab", "egg", "spr"]:
+		if _ha_c.has(k) and not is_instance_valid(_ha_c[k]):
+			return false
+	return true
+
+
 func _update_tip() -> void:
 	var now := Time.get_ticks_msec()
 	if not Settings.tooltips or paused or menu_open or game.over or countdown > 0.0:
@@ -5983,7 +5996,14 @@ func _update_tip() -> void:
 			c = {"id": "card:" + String(b["item"][1]), "delay": TIP_CARD_DELAY, "item": b["item"]}
 			break
 	if c.is_empty() and not Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT) and controls.box_rect().size == Vector2.ZERO:
-		c = _hover_at(m)
+		# (perf-late-game: what is under a mouse that stays put, with the camera still, is looked up again 5 times a second,
+		# not 20: in a crowded late game one look went through every unit, label and building, 1-2 ms on a slow computer)
+		var ck := Vector4(m.x, m.y, game.camera.position.x + game.camera.position.y * 7.0, game.camera.zoom.x)
+		if ck != _ha_key or now - _ha_ms >= HOVER_KEEP_MS or not _ha_live():
+			_ha_key = ck
+			_ha_ms = now
+			_ha_c = _hover_at(m)
+		c = _ha_c
 	var id: String = c.get("id", "")
 	if id != _hover_id:
 		_hover_id = id
