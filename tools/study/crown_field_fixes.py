@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import qa_matches as qm
 
-ARMS = {"base": [], "base2": [], "fin": [], "off": ["cffgate:off"], "on": []}
+ARMS = {"base": [], "base2": [], "fin": [], "finp": ["cffphase:off"], "off": ["cffgate:off"], "on": []}
 DATA = os.path.join(qm.ROOT, "docs/crown_field_fixes/data")
 OUT = "/home/claude/runs/cff"
 MAPS = ["frostfang", "greenhold", "dune_sea", "frostfang", "ashford_crossing", "hollowfen", "frostfang", "cinder_steps"]

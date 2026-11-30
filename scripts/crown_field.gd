@@ -19,7 +19,7 @@ static var orphans := 0         # (tests, the study) blows ended here
 
 ## (Unit._tick_unit, a firearm man with a blow under way) the blow ends if nothing carries it on.
 static func orphan_blow(u: Unit) -> void:
-	if not phase_on or u.order == "bombard":
+	if not phase_on or u.order == "bombard" or (u.phase != "aim" and u.phase != "strike"):
 		return              # (BOMBARD / ATTACK GROUND aims at a spot with no target: its own cycle)
 	var t = u.target
 	var gone: bool = t == null or not is_instance_valid(t)
