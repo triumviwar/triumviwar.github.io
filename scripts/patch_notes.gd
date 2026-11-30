@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.292", "items": [
+		"Art fix: the Balloon's gunner no longer loses his musket in the first frame when facing south.",
+	]},
 	{"v": "0.38.291", "items": [
 		"Redrawn art: the Powder Wagon driving north-east now heads up and to the right (it used the picture heading down-right).",
 	]},
