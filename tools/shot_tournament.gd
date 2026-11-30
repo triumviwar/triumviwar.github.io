@@ -93,7 +93,10 @@ func _run() -> void:
 		tmb.pressed.emit()
 	await _snap("02_home")
 	_press("Tour_Make")
-	await _snap("03_make")
+	await _snap("03_make")          # (the room since job tournament-room: docs/tournament_room.md)
+	var pg0 := _page()
+	if pg0 and pg0.t:
+		made.append(String(pg0.t.d["id"]))
 	# an ALL COMPUTER double elimination of 16, half played
 	var t := _keep(Tournament.make("The Winter Cup", {"mode": "computer", "format": "double", "bo": 3, "bo_final": 5, "time_limit": 1200}))
 	_field(t, 16)
@@ -155,7 +158,7 @@ func _run() -> void:
 			o.check_in(int(pl["id"]))
 	o.save()
 	TournamentPage.show_tournament(main, String(o.d["id"]))
-	_press("Tour_Tab_players")
+	_press("Tour_Room_entrants")      # (a sign-up is the room: job tournament-room)
 	await _snap("14_online_signup")
 	var dk0 = main.get("tour_desk")
 	if dk0:

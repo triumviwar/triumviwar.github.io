@@ -277,8 +277,8 @@ func _box(m: Dictionary, r: Rect2) -> void:
 			col = UiStyle.GOOD
 		elif lost:
 			col = Color(0.95, 0.9, 0.78, 0.4)
-		elif pid < 0:
-			col = Color(0.95, 0.9, 0.78, 0.35)
+		elif pid < 0 or p.get("open", false):
+			col = Color(0.95, 0.9, 0.78, 0.35)      # (the room's preview: an open seat's stand-in, job tournament-room)
 		var nm := t.pname(pid)
 		if pid >= 0 and int(p.get("seed", 0)) > 0:
 			nm = "%d  %s" % [int(p["seed"]), nm]

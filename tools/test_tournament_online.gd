@@ -8,6 +8,10 @@ extends SceneTree
 ## Then a 2v2 TEAM tournament (job tournament-formats): four players join two teams by name, a fifth is refused by a
 ## full team, the start, a match's room for four (the host sets it from the bracket, each guest takes its own seat),
 ## a team-mate's report and the other team's agreeing.
+## Then THE ROOM (job tournament-room, docs/tournament_room.md): players joining land in the open seats in order (a
+## closed seat skipped, a full room refusing), a joiner changes its own faction from the room, the organiser changes a
+## rule and the joiners' next look sees it; a 2v2 of people against computers: the match's room is hosted by a person
+## (side b's first) with the computers seated in it.
 ##   tools/test_online.sh tournament     (or: node tools/relay/local_relay.mjs 8799 & godot --headless --script
 ##   res://tools/test_tournament_online.gd -- relay:ws://127.0.0.1:8799)
 
@@ -187,6 +191,7 @@ func _run() -> void:
 		x.dispose()
 	await create_timer(0.5).timeout
 	await _teams()
+	await _room()
 	print("tournament online: %d checks, %d failed" % [checks, fails])
 	print("ALL OK" if fails == 0 else "SOME FAILED")
 	await create_timer(0.5).timeout
@@ -262,6 +267,89 @@ func _teams() -> void:
 	host.dispose()
 	for g in guests:
 		g.dispose()
+	await create_timer(0.5).timeout
+
+
+## THE ROOM online (job tournament-room).
+func _room() -> void:
+	t = TournamentRoom.make_new(true)
+	t.d["id"] = "TROOM"
+	t.d["seeding"] = "manual"
+	t.set_size(4)
+	TournamentRoom.add_computer(t, 0, "crown", "optimal", "hard")
+	t.seat_set(2, false)
+	desk = TournamentNet.new()
+	root.add_child(desk)
+	desk.open_desk(relay, t)
+	ok(await _wait(func() -> bool: return desk.link != null and desk.link.connected), "room: the desk opens")
+	var ps: Array = []
+	for e in [["Ana", "crown"], ["Bo", "brood"], ["Cy", "clockwork"]]:
+		var p := TournamentNet.new()
+		root.add_child(p)
+		ps.append(p)
+		await _call(p, {"t": "tj", "name": e[0], "fac": e[1]})
+	ok(ps[0].me >= 0 and int(t.d["seats"][1]) == ps[0].me and int(t.d["seats"][3]) == ps[1].me, "room: joiners sit in the open seats in order, the closed one skipped")
+	ok(ps[2].me < 0 and String(ps[2].status).contains("full"), "room: a full room refuses (%s)" % ps[2].status)
+	ok(ps[0].t != null and ps[0].t.d.has("seats") and (ps[0].t.d["seats"] as Array).size() == 4, "room: a joiner's copy carries the seats (the room it sees)")
+	var r: Array = await _call(ps[1], {"t": "tu", "fac": "clockwork"})
+	ok(r[0] and t.player(ps[1].me)["faction"] == "clockwork", "room: a joiner changes its own faction from the room")
+	r = await _call(ps[0], {"t": "tu", "name": "bo"})
+	ok(String(r[1]).contains("taken") and t.player(ps[0].me)["name"] == "Ana", "room: a name already taken is refused")
+	t.d["format"] = "robin"
+	t._touch()
+	r = await _call(ps[0], {"t": "tj"})
+	ok(ps[0].t.d["format"] == "robin", "room: the organiser's change reaches the joiners' next look")
+	ok(t.start() and t.d["matches"].size() == 3, "room: started as a round robin of three")
+	var mpp: Dictionary = {}
+	for m in t.d["matches"]:
+		if t.people_in(m) == 2:
+			mpp = m
+	ok(not mpp.is_empty(), "room: the two people's match is played in a room; the others against the computer on their devices")
+	desk.close_desk()
+	await create_timer(0.3).timeout
+	# a 2v2: computers (side a) against two people: a person hosts the match's room, the computers sit in it
+	t = TournamentRoom.make_new(true)
+	t.d["id"] = "TROO2"
+	t.d.merge({"team_size": 2, "maps": ["greenhold"], "seeding": "manual", "bo": 1, "bo_final": 1, "map_rule": "random"}, true)
+	t.set_size(2)
+	TournamentRoom.add_computer(t, 0)
+	desk = TournamentNet.new()
+	root.add_child(desk)
+	desk.open_desk(relay, t)
+	await _wait(func() -> bool: return desk.link != null and desk.link.connected)
+	var tp: Array = []
+	for e in [["Eva", "crown"], ["Fe", "brood"]]:
+		var p := TournamentNet.new()
+		root.add_child(p)
+		tp.append(p)
+		await _call(p, {"t": "tj", "name": e[0], "fac": e[1], "team": "People"})
+	ok(t.start(), "room 2v2: computers v people starts (%s)" % t.start_problem())
+	var m2: Dictionary = t.ready_matches()[0]
+	var gs := t.room_slots(m2)
+	ok(String(gs[0]["who"]) == "human" and String(gs[0]["name"]) == "Eva", "room 2v2: a person in slot 0 (%s)" % String(gs[0]["name"]))
+	var host := NetLobby.new()
+	root.add_child(host)
+	host.tour = {"tid": "TROO2", "mid": int(m2["id"]), "gi": 0}
+	host.host(relay, t.room_code(m2))
+	host.tour_setup(String(t.next_game(m2)["map"]), gs)
+	await _wait(func() -> bool: return host.online, 15.0)
+	var seat := -1
+	for i in gs.size():
+		if String(gs[i]["name"]) == "Fe":
+			seat = i
+	var g := NetLobby.new()
+	root.add_child(g)
+	g.tour_seat = seat
+	g.join(relay, t.room_code(m2))
+	ok(await _wait(func() -> bool: return host.all_seated() and g._got_lobby, 25.0), "room 2v2: the other person sits in the room")
+	var cfg: Dictionary = host.make_cfg()
+	var cpus: Array = (cfg["slots"] as Array).filter(func(x) -> bool: return not (String(x["who"]) in ["you", "remote"]))
+	ok((cfg["slots"] as Array).size() == 4 and cpus.size() == 2, "room 2v2: four slots, the two computers in the room (%s)" % str((cfg["slots"] as Array).map(func(x) -> String: return String(x["who"]))))
+	r = await _call(tp[0], {"t": "tr", "mid": int(m2["id"]), "win": t.side_of(m2, tp[0].me), "info": {"game": 0}})
+	ok(t.done() and int(t.d["champion"]) == tp[0].me, "room 2v2: a person's win over the computers is taken at once (%s)" % r[1])
+	desk.close_desk()
+	host.dispose()
+	g.dispose()
 	await create_timer(0.5).timeout
 
 

@@ -34,6 +34,7 @@ func _initialize() -> void:
 	_teams_slots_and_maps()
 	_teams_reports()
 	_custom_fair_spots()
+	_room()
 	print("tournament: %d checks, %d failed" % [checks, fails])
 	quit(1 if fails > 0 else 0)
 
@@ -591,3 +592,156 @@ func _custom_fair_spots() -> void:
 	ok(int(d2["teams"][o2[0]]) != int(d2["teams"][o2[1]]), "a 1v1 on a 2v2 map: one start of each team")
 	var o3 := MapGen.fair_spot_order(MapGen.custom_teams(d2), d2["starts"], [0, 0, 1, 1])
 	ok(o3 == MapGen.custom_spot_order(MapGen.custom_teams(d2), [0, 0, 1, 1]), "a 2v2 on a 2v2 map: as before")
+
+
+# ================================================================== the room (job tournament-room, docs/tournament_room.md)
+
+## A tournament's matches by its players' names (to compare two brackets made different ways).
+func _shape(t: Tournament) -> Array:
+	return (t.d["matches"] as Array).map(func(m) -> String: return "%s/%d/%s-%s" % [m["stage"], int(m["round"]), t.pname(int(m["a"])), t.pname(int(m["b"]))])
+
+
+func _room() -> void:
+	# the defaults: 8 open seats, single elimination, best of 3, the default pool
+	var r := TournamentRoom.make_new(false)
+	ok(r.has_seats() and (r.d["seats"] as Array).size() == 8 and r.seat_count("open") == 8, "room: 8 open seats at first")
+	ok(r.d["format"] == "single" and int(r.d["bo"]) == 3 and int(r.d["bo_final"]) == 3 and r.d["mode"] == "offline", "room: single elimination, best of 3, offline without a relay")
+	ok((r.d["maps"] as Array) == Tournament.DEFAULT_MAPS, "room: the default map pool")
+	ok(TournamentRoom.make_new(true).d["mode"] == "online", "room: online when a relay is set")
+	# the bracket is there before anyone is in
+	var pv: Array = TournamentRoom.preview(r)
+	ok(pv[0] != null and (pv[0].d["matches"] as Array).size() == 7, "room: an empty room already shows a bracket of 8 (7 matches)")
+	ok(r.d["state"] == "signup" and (r.d["matches"] as Array).is_empty(), "room: the preview leaves the tournament itself untouched")
+	ok((pv[0] as Tournament).players().all(func(q) -> bool: return q.get("open", false)), "room: open seats are stand-ins in the preview")
+	# computers
+	var c0 := TournamentRoom.add_computer(r)
+	ok(c0 >= 0 and int(r.d["seats"][0]) == c0 and r.player(c0)["who"] == "hard", "room: a computer takes the first open seat")
+	ok(TournamentRoom.fill_computers(r) == 7 and r.seat_count("open") == 0, "room: FILL WITH COMPUTERS fills the 7 left")
+	ok(r.add_player("Late", "crown", "human") == Tournament.WAIT, "room: a full room takes nobody more")
+	var facs := {}
+	for q in r.players():
+		facs[q["faction"]] = true
+	ok(facs.size() == 3, "room: a filled room mixes the three factions")
+	pv = TournamentRoom.preview(r)
+	var c := Tournament.from_dict(r.d)
+	c.start()
+	ok(_shape(pv[0]) == _shape(c), "room: with every seat filled the preview IS the bracket START draws")
+	# the size: more seats, fewer (never below the filled ones), a closed seat
+	ok(r.set_size(16) == 16 and (TournamentRoom.preview(r)[0].d["matches"] as Array).size() == 15, "room: 16 seats redraw a bracket of 15 matches")
+	ok(r.set_size(4) == 8, "room: the size can't go below the 8 already in")
+	r.set_size(10)
+	ok(r.seat_set(9, false) and r.seat_count("closed") == 1, "room: a seat closed")
+	ok(TournamentRoom.preview(r)[0].players().size() == 9, "room: a closed seat is left out of the bracket")
+	ok(not r.seat_set(0, false), "room: a filled seat can't be closed")
+	# seeding by the seats' order
+	r.d["seeding"] = "manual"
+	var first := int(r.d["seats"][0])
+	r.seat_swap(0, 1)
+	ok(int(r.player(first)["seed"]) == 2, "room: moving a seat down changes its seed")
+	r.seat_move(1, 7)
+	ok(int(r.d["seats"][7]) == first and int(r.player(first)["seed"]) == 8, "room: a drag moves a seat (the others shift)")
+	var pm: Tournament = TournamentRoom.preview(r)[0]
+	ok(pm.player(int(r.d["seats"][0]))["seed"] == 1, "room: by hand, the first seat is seed 1 in the bracket")
+	# formats redraw
+	r.set_size(8)
+	r.seat_set(9, true)
+	for e in [["robin", 28], ["double", 15], ["swiss", 4], ["single", 7]]:
+		r.d["format"] = e[0]
+		var pf: Tournament = TournamentRoom.preview(r)[0]
+		ok(pf != null and (pf.d["matches"] as Array).size() == int(e[1]), "room: %s redraws (%d matches, %d)" % [e[0], int(e[1]), (pf.d["matches"] as Array).size() if pf else -1])
+	r.d["format"] = "groups"
+	r.d["groups"] = 8
+	ok(TournamentRoom.preview(r)[0] == null and String(TournamentRoom.preview(r)[1]) != "", "room: a format that can't be drawn says why")
+	r.d["groups"] = 2
+	ok((TournamentRoom.preview(r)[0].d["matches"] as Array).size() == 12, "room: 2 groups of 4 (12 group matches)")
+	# seeding by rating: a computer's level, then a typed rating
+	var rt := TournamentRoom.make_new(false)
+	rt.d["seeding"] = "rating"
+	var easy := TournamentRoom.add_computer(rt, -1, "crown", "optimal", "easy")
+	var brutal := TournamentRoom.add_computer(rt, -1, "brood", "optimal", "brutal")
+	var you := TournamentRoom.add_person(rt, "Ana", "crown")
+	rt.set_size(3)
+	var pr: Tournament = TournamentRoom.preview(rt)[0]
+	ok(int(pr.player(brutal)["seed"]) == 1 and int(pr.player(you)["seed"]) == 2 and int(pr.player(easy)["seed"]) == 3, "room: by rating, Brutal 1900 > a person 1500 > Easy 1000")
+	rt.player(you)["rating"] = 2500
+	ok(int(TournamentRoom.preview(rt)[0].player(you)["seed"]) == 1, "room: a typed rating moves the person to seed 1")
+	# the room makes the same tournaments the old form did (same settings, same players, same dice)
+	for fmt in Tournament.FORMATS:
+		var opts := {"mode": "offline", "format": fmt, "bo": 3, "bo_final": 5, "map_rule": "pick", "loser_picks": false, "factions": "once",
+			"seeding": "random", "checkin": false, "groups": 2, "advance": 2, "swiss_rounds": 0, "time_limit": 1200, "team_size": 1,
+			"team_rule": "fixed", "seed": 4242, "maps": ["greenhold", "frostfang", "dune_sea"]}
+		var old := Tournament.make("Same", opts)
+		var room := TournamentRoom.make_new(false)
+		for k in opts:
+			room.d[k] = opts[k]
+		room.set_size(7)
+		for i in 7:
+			old.add_player("P%d" % i, Tournament.FACTIONS[i % 3], "human")
+			TournamentRoom.add_person(room, "P%d" % i, Tournament.FACTIONS[i % 3])
+		old.start()
+		room.start()
+		ok(_shape(old) == _shape(room) and room.d["state"] == "running", "room: %s, the same tournament as the old form" % fmt)
+	# the type changes with entrants in: computers follow
+	var tt := TournamentRoom.make_new(false)
+	TournamentRoom.fill_computers(tt)
+	tt.d["team_size"] = 2
+	ok(TournamentRoom.retype(tt, 1, "fixed") == "" and tt.players().all(func(q) -> bool: return (q.get("members", []) as Array).size() == 2), "room: 1v1 -> 2v2 makes every computer a team of two")
+	tt.d["maps"] = TournamentRoom.fit_maps(tt, MapGen.all_ids())
+	ok(TournamentRoom.preview(tt)[0] != null, "room: the 2v2 bracket draws")
+	tt.d["team_rule"] = "drawn"
+	TournamentRoom.retype(tt, 2, "fixed")
+	ok(tt.players().size() == 16 and (tt.d["seats"] as Array).size() == 16 and tt.players().all(func(q) -> bool: return not q.has("members")), "room: fixed -> drawn: each member its own seat (16)")
+	tt.d["team_size"] = 1
+	tt.d["team_rule"] = "fixed"
+	TournamentRoom.retype(tt, 2, "drawn")
+	ok(tt.players().size() == 16 and TournamentRoom.preview(tt)[0] != null, "room: back to 1v1 with 16 computers")
+	# a person against a computer: the person's word is enough
+	var mx := TournamentRoom.make_new(false)
+	mx.d["bo"] = 1
+	mx.d["bo_final"] = 1
+	var ana := TournamentRoom.add_person(mx, "Ana", "crown")
+	var cpu := TournamentRoom.add_computer(mx)
+	mx.set_size(2)
+	mx.d["seeding"] = "manual"
+	mx.start()
+	var m0: Dictionary = mx.ready_matches()[0]
+	ok(mx.people_in(m0) == 1, "room: a person v a computer match has one person")
+	var sa := mx.side_of(m0, ana)
+	ok(mx.player_report(int(m0["id"]), ana, sa) == "taken" and mx.done() and int(mx.d["champion"]) == ana, "room: a person's win over a computer is taken at once")
+	# an online room's slots: a person in slot 0 even when side a is a computer
+	var on := TournamentRoom.make_new(true)
+	on.d["team_size"] = 2
+	on.d["maps"] = TournamentRoom.fit_maps(on, MapGen.all_ids())
+	on.set_size(2)
+	TournamentRoom.add_computer(on, 0)
+	var tm := on.join_team("People", "Bea", "brood")
+	on.join_team("People", "Cid", "crown")
+	on.d["seeding"] = "manual"
+	ok(on.start(), "room: an online 2v2, computers v people, starts")
+	var mo: Dictionary = on.ready_matches()[0]
+	var rs := on.room_slots(mo)
+	ok(String(rs[0]["who"]) == "human" and rs.size() == 4 and int(rs[0]["colour"]) == 0, "room: an online match room has a person in slot 0 (%s)" % String(rs[0]["name"]))
+	ok(on.people_in(mo) == 2, "room: two people in that match: played in a room")
+	# the desk: a joiner takes the first open seat; a full room says so; a player changes its own faction
+	var dk := TournamentNet.new()
+	var od := TournamentRoom.make_new(true)
+	od.set_size(3)
+	od.seat_set(0, false)
+	dk.t = od
+	ok(dk.handle({"t": "tj", "name": "Dora", "fac": "crown"}) == "ok joined" and int(od.d["seats"][1]) >= 0, "room desk: a joiner sits in the first open seat (after a closed one)")
+	var dkey := String(od.player(int(od.d["seats"][1]))["key"])
+	ok(dk.handle({"t": "tu", "key": dkey, "fac": "brood", "name": "Dora B"}) == "ok" and od.player(int(od.d["seats"][1]))["faction"] == "brood"
+		and od.player(int(od.d["seats"][1]))["name"] == "Dora B", "room desk: a player changes its own faction and name")
+	dk.handle({"t": "tj", "name": "Eli", "fac": "crown"})
+	ok(dk.handle({"t": "tj", "name": "Fay", "fac": "crown"}) == "The tournament is full.", "room desk: a full room refuses with a plain reason")
+	ok(dk.handle({"t": "tu", "key": "nope", "fac": "brood"}) != "ok", "room desk: a stranger can't change anything")
+	dk.free()
+	# an old saved sign-up (no seats) still works and gets seats in its seed order
+	var old2 := Tournament.make("Old", {"format": "single", "seeding": "manual"})
+	for i in 3:
+		old2.add_player("O%d" % i, "crown", "human")
+	old2.move_seed(int(old2.players()[2]["id"]), -2)
+	ok(not old2.d.has("seats"), "room: a tournament made in code has no seats (as before)")
+	old2.make_seats(8)
+	ok((old2.d["seats"] as Array).size() == 8 and old2.pname(int(old2.d["seats"][0])) == "O2", "room: an old sign-up gets seats in its seed order")
+	ok(old2.start() and old2.players().size() == 3, "room: and starts with its three players")

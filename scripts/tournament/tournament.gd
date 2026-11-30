@@ -50,6 +50,17 @@ const DEFAULT_MAPS := ["greenhold", "dune_sea", "frostfang", "ashford_crossing",
 ## on the same map with new dice (at most REPLAYS times, then the higher score wins).
 const LEAD_K := 1.1
 const REPLAYS := 2
+## THE ROOM (job tournament-room, docs/tournament_room.md): before the start a tournament is a room of SEATS, like a
+## friendly room's slots. d["seats"] holds one value a seat: a player (or team) id, SEAT_OPEN (waits for someone) or
+## SEAT_CLOSED. The seats' order is the seeding order (seed 1 the first filled seat). A tournament without "seats" (made
+## in code, or saved before the room) works exactly as before. After the start the seats are no longer looked at.
+const SEAT_OPEN := -1
+const SEAT_CLOSED := -3
+const SEEDINGS := ["random", "manual", "rating"]
+## Seeding by rating: a person's rating is typed by the organiser (DEFAULT_RATING until then); a computer's comes from its
+## level.
+const LEVEL_RATING := {"easy": 1000, "normal": 1300, "hard": 1600, "brutal": 1900}
+const DEFAULT_RATING := 1500
 
 var d: Dictionary = {}
 
@@ -176,14 +187,27 @@ func _touch(what := "") -> void:
 
 # ================================================================== players
 
-func add_player(name: String, faction := "random", who := "human", plan := "") -> int:
+func add_player(name: String, faction := "random", who := "human", plan := "", seat := -1) -> int:
 	if d["state"] != "signup" or players().size() >= MAX_PLAYERS:
 		return WAIT
+	# (the room: a newcomer takes the seat asked for if it is open, else the first open seat; none open = full)
+	var si := -1
+	if has_seats():
+		var ss: Array = d["seats"]
+		if seat >= 0 and seat < ss.size() and int(ss[seat]) == SEAT_OPEN:
+			si = seat
+		else:
+			si = ss.find(SEAT_OPEN)
+		if si < 0:
+			return WAIT
 	var pid := int(d["next_pid"])
 	d["next_pid"] = pid + 1
 	var p := {"id": pid, "name": name.strip_edges().substr(0, 24), "faction": faction, "who": who, "plan": plan,
 		"seed": players().size() + 1, "checked": who != "human", "dropped": false, "key": _key()}
 	d["players"].append(p)
+	if si >= 0:
+		d["seats"][si] = pid
+		_seat_seeds()
 	_touch("%s joined" % p["name"])
 	return pid
 
@@ -219,7 +243,12 @@ func remove_player(pid: int) -> void:
 	if d["state"] != "signup":
 		return
 	d["players"] = players().filter(func(p) -> bool: return int(p["id"]) != pid)
+	if has_seats():
+		var i := (d["seats"] as Array).find(pid)
+		if i >= 0:
+			d["seats"][i] = SEAT_OPEN
 	_reseed()
+	_touch()
 
 
 func check_in(pid: int, on := true) -> void:
@@ -231,6 +260,11 @@ func check_in(pid: int, on := true) -> void:
 
 ## Manual seeding: move a player up or down the list (seed 1 is the top).
 func move_seed(pid: int, delta: int) -> void:
+	if has_seats():
+		var si := (d["seats"] as Array).find(pid)
+		if si >= 0:
+			seat_swap(si, si + delta)
+		return
 	var ps := _by_seed()
 	var i := -1
 	for k in ps.size():
@@ -254,6 +288,9 @@ func _by_seed() -> Array:
 
 
 func _reseed() -> void:
+	if has_seats():
+		_seat_seeds()
+		return
 	var ps := _by_seed()
 	for k in ps.size():
 		ps[k]["seed"] = k + 1
@@ -263,6 +300,156 @@ func rng_for(salt: String) -> RandomNumberGenerator:
 	var r := RandomNumberGenerator.new()
 	r.seed = hash(str(d["seed"]) + ":" + salt)
 	return r
+
+
+# ================================================================== the room's seats (job tournament-room)
+
+## Does the tournament keep seats (a room not yet started)?
+func has_seats() -> bool:
+	return d.has("seats") and d["state"] == "signup"
+
+
+## Give a tournament seats: its entrants in seed order, then open seats up to `size` (an old sign-up opened in the room).
+func make_seats(size := 0) -> void:
+	var ss: Array = []
+	for p in _by_seed():
+		ss.append(int(p["id"]))
+	while ss.size() < size:
+		ss.append(SEAT_OPEN)
+	if ss.size() < 2:
+		ss.append(SEAT_OPEN)
+	d["seats"] = ss
+	_seat_seeds()
+
+
+## The seats: [{"i", "state": "player"/"open"/"closed", "pid"}].
+func seat_list() -> Array:
+	var out: Array = []
+	if not d.has("seats"):
+		return out
+	for i in (d["seats"] as Array).size():
+		var v := int(d["seats"][i])
+		out.append({"i": i, "pid": v, "state": "player" if v >= 0 else ("closed" if v == SEAT_CLOSED else "open")})
+	return out
+
+
+func seat_count(state: String) -> int:
+	return seat_list().filter(func(x) -> bool: return x["state"] == state).size()
+
+
+## The room's size: open seats are added at the end, or empty seats taken away (from the end first). A filled seat is
+## never taken away: the size can't go below the entrants already in. Returns the size now.
+func set_size(n: int) -> int:
+	if not has_seats():
+		return players().size()
+	n = clampi(n, 2, MAX_PLAYERS)
+	var ss: Array = d["seats"]
+	while ss.size() < n:
+		ss.append(SEAT_OPEN)
+	var i := ss.size() - 1
+	while ss.size() > n and i >= 0:
+		if int(ss[i]) < 0:
+			ss.remove_at(i)
+		i -= 1
+	_seat_seeds()
+	_touch()
+	return ss.size()
+
+
+## Open or close an empty seat.
+func seat_set(i: int, open: bool) -> bool:
+	if not has_seats() or i < 0 or i >= (d["seats"] as Array).size() or int(d["seats"][i]) >= 0:
+		return false
+	d["seats"][i] = SEAT_OPEN if open else SEAT_CLOSED
+	_touch()
+	return true
+
+
+## Swap two seats (whatever is in them): moving a player up, down, or dragging it onto another seat.
+func seat_swap(i: int, j: int) -> bool:
+	var ss: Array = d.get("seats", [])
+	if not has_seats() or i == j or i < 0 or j < 0 or i >= ss.size() or j >= ss.size():
+		return false
+	var tmp = ss[i]
+	ss[i] = ss[j]
+	ss[j] = tmp
+	_seat_seeds()
+	_touch()
+	return true
+
+
+## Move a seat to another place, the others shifting (a drag onto a seat puts it there).
+func seat_move(i: int, j: int) -> bool:
+	var ss: Array = d.get("seats", [])
+	if not has_seats() or i == j or i < 0 or j < 0 or i >= ss.size() or j >= ss.size():
+		return false
+	var v = ss[i]
+	ss.remove_at(i)
+	ss.insert(j, v)
+	_seat_seeds()
+	_touch()
+	return true
+
+
+## The filled seats in order are the seeds 1, 2, 3...
+func _seat_seeds() -> void:
+	var k := 0
+	for v in d["seats"]:
+		if int(v) >= 0:
+			var p := player(int(v))
+			if not p.is_empty():
+				k += 1
+				p["seed"] = k
+	# (an entrant somehow without a seat keeps a seed after the others)
+	for p in players():
+		if not (d["seats"] as Array).has(int(p["id"])):
+			k += 1
+			p["seed"] = k
+
+
+## The rating used by "seeding by rating": the typed one, else a computer's level's, else DEFAULT_RATING. A team: its
+## members' average.
+func rating_of(p: Dictionary) -> int:
+	if p.has("rating"):
+		return int(p["rating"])
+	var mbs := members(p)
+	var sum := 0
+	for mb in mbs:
+		sum += int(mb["rating"]) if mb.has("rating") else int(LEVEL_RATING.get(String(mb.get("who", "human")), DEFAULT_RATING))
+	return sum / maxi(1, mbs.size())
+
+
+## The slots of a match's room (online) when computers play in it: game_slots with a person first (slot 0 hosts the
+## room). Side b goes first when side a has no person; inside the side a person comes first. The colours follow.
+func room_slots(m: Dictionary) -> Array:
+	var gs := game_slots(m, false)
+	if gs.is_empty() or String(gs[0]["who"]) == "human":
+		return gs
+	if not gs.filter(func(x) -> bool: return String(x["s"]) == "a").any(func(x) -> bool: return String(x["who"]) == "human"):
+		gs = game_slots(m, true)
+	var first := -1
+	for i in gs.size():
+		if String(gs[i]["who"]) == "human" and String(gs[i]["s"]) == String(gs[0]["s"]):
+			first = i
+			break
+	if first > 0:
+		var x = gs[first]
+		gs.remove_at(first)
+		gs.insert(0, x)
+	for i in gs.size():
+		gs[i]["colour"] = i
+	return gs
+
+
+## How many people (not computers) play a match's game.
+func people_in(m: Dictionary) -> int:
+	var n := 0
+	for s in ["a", "b"]:
+		if int(m[s]) >= 0:
+			for mb in members(player(int(m[s]))):
+				if String(mb.get("who", "human")) == "human":
+					n += 1
+	return n
 
 
 # ================================================================== teams (job tournament-formats)
@@ -488,7 +675,11 @@ func start_problem() -> String:
 
 
 func _entrants() -> Array:
-	return players().filter(func(p) -> bool: return not p["dropped"] and (not d["checkin"] or p["checked"]))
+	var ps: Array = players()
+	if has_seats():
+		ps = ps.duplicate()
+		ps.sort_custom(func(a, b) -> bool: return int(a["seed"]) < int(b["seed"]))
+	return ps.filter(func(p) -> bool: return not p["dropped"] and (not d["checkin"] or p["checked"]))
 
 
 func start() -> bool:
@@ -510,6 +701,15 @@ func start() -> bool:
 			var tmp = ps[i]
 			ps[i] = ps[j]
 			ps[j] = tmp
+	elif d["seeding"] == "rating":
+		# the highest rating is seed 1 (a tie keeps the seats' order)
+		var order := {}
+		for k in ps.size():
+			order[int(ps[k]["id"])] = k
+		ps.sort_custom(func(a, b) -> bool:
+			var ra := rating_of(a)
+			var rb := rating_of(b)
+			return ra > rb if ra != rb else int(order[int(a["id"])]) < int(order[int(b["id"])]))
 	else:
 		ps.sort_custom(func(a, b) -> bool: return int(a["seed"]) < int(b["seed"]))
 	for k in ps.size():
@@ -1409,7 +1609,9 @@ func player_report(mid: int, pid: int, win: String, info := {}) -> String:
 		return "taken"      # (that game is already in)
 	m["reports"][side] = {"win": win, "info": info}
 	var other := "b" if side == "a" else "a"
-	if win != side:
+	# (the room lets computers into any tournament: a computer can't report nor dispute, so a person's word against
+	# a computer side is taken: job tournament-room)
+	if win != side or not is_human(player(int(m[other]))):
 		report_game(mid, win, info)      # the loser says they lost: that is enough
 		return "taken"
 	if (m["reports"] as Dictionary).has(other):

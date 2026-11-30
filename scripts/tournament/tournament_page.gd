@@ -1,6 +1,7 @@
 class_name TournamentPage
 extends Control
-## TOURNAMENTS, THE PAGES (docs/tournament.md): the list of tournaments (made here or joined), MAKE ONE (its rules),
+## TOURNAMENTS, THE PAGES (docs/tournament.md): the list of tournaments (made here or joined), MAKE ONE (its ROOM until
+## it starts: TournamentRoom, docs/tournament_room.md),
 ## and a tournament's own page: BRACKET (drawn, BracketView), STANDINGS, SCHEDULE, PLAYERS, RULES; a match's card
 ## (its games, maps, factions, replays, bans and picks, PLAY YOUR MATCH, WATCH, the organiser's tools); the
 ## champion's screen. Three kinds of tournament (Tournament.MODES): ONLINE (players join by code through the relay, the
@@ -27,9 +28,14 @@ var _bv: BracketView
 var _status: Label
 var _poll := POLL
 var _overlay: Control
+## THE ROOM (job tournament-room, docs/tournament_room.md): a tournament not yet started is drawn as its room.
+var _room: TournamentRoom
+var _room_dirty := false
+## The map pool picker's hook in the room: called whenever the pool is redrawn (a map put in or taken out).
+var _pool_changed := Callable()
 static var last_tab := "bracket"
 static var toast := ""
-## The map picker's filters (MAKE A TOURNAMENT), kept while the page is open again.
+## The map picker's filters (the room's MAPS), kept while the page is open again.
 static var pool_players := "all"
 static var pool_source := "all"
 static var pool_search := ""
@@ -112,7 +118,7 @@ func _btn(txt: String, cb: Callable, w := 0.0) -> Button:
 ## what the thing does and what follows from it, never cut short to lose what a player needs to know.
 const BTN_TIPS := {
 	"BACK": "Go back one page. Nothing you made is lost: tournaments are saved on this device.",
-	"MAKE A TOURNAMENT": "Set up a new tournament: who plays (online, offline or computers), the format, the series length, the maps and the faction rules.",
+	"MAKE A TOURNAMENT": "Open a new tournament's room at once: its seats, its rules, its maps and its bracket side by side. Change anything in place, add computers, then start it.",
 	"MAKE IT": "Make the tournament with the settings below. You can still add players, change the order and start it afterwards.",
 	"JOIN": "Join an online tournament with the code the organiser gave you, under your name and faction (and your team's name in a team tournament).",
 	"WATCH": "Follow it as a spectator: see the bracket and the results, and watch the games being played. You don't take a place.",
@@ -153,6 +159,12 @@ const BTN_TIPS := {
 	"I WON THIS GAME": "Report that you won this game (when it was played outside the tournament's own room). Your opponent can dispute it.",
 	"I LOST THIS GAME": "Report that you lost this game. A loser's word is enough: the result goes in at once.",
 	"ACCEPT THE REPORT": "Agree with the result the players sent and put it in.",
+	"FILL WITH COMPUTERS": "Put a computer player in every open seat (their factions and plans mixed). Change any of them in its seat.",
+	"REMOVE THE COMPUTERS": "Take every computer player out. Their seats open again.",
+	"ADD A COMPUTER TEAM": "Put a team of computer players in the first open seat.",
+	"SHUFFLE": "Draw the random seeding again: the bracket beside shows the new draw.",
+	"PLAY IT HERE": "Play this game on this device: the person against the computer. The result goes into the bracket by itself.",
+	"ENTRANTS": "The seats: who plays, open seats, computers, closed seats.",
 }
 
 ## Each setting of the MAKE A TOURNAMENT form: what it decides.
@@ -172,6 +184,7 @@ const ROW_TIPS := {
 	"TIME LIMIT": "How long a game may last. At the bell the side clearly ahead wins (income earned plus twice its army, at least 10% more).",
 	"GROUPS": "How many groups, for 'Groups, then playoffs' only.",
 	"OUT OF EACH GROUP": "How many players of each group go on to the playoffs, for 'Groups, then playoffs' only.",
+	"SWISS ROUNDS": "How many rounds a Swiss tournament plays. 'As many as it takes' is enough rounds to halve the field down to one (4 for 16 players).",
 }
 
 ## Each choice in the form's lists (the value's own words).
@@ -196,7 +209,8 @@ const CHOICE_TIPS := {
 	"loser_true": "The loser of each game picks the next game's map from the pool.",
 	"loser_false": "Every later game's map is drawn at random from the pool.",
 	"seed_random": "Random: the first round is drawn by chance.",
-	"seed_manual": "By hand: the players list's order is the seeding (the first is seed 1). Change it with the arrows on the PLAYERS tab.",
+	"seed_manual": "By hand: the seats' order is the seeding (the first filled seat is seed 1). Move a seat with its arrows, or drag it.",
+	"seed_rating": "By rating: the highest rating is seed 1. A computer's rating comes from its level (Easy 1000, Normal 1300, Hard 1600, Brutal 1900); type each person's in their seat (1500 until then).",
 	"check_false": "No check-in: everyone signed up is drawn into the bracket.",
 	"check_true": "Check-in: only those who press CHECK IN before the start are drawn in. Good for online tournaments where some don't turn up.",
 }
@@ -255,7 +269,7 @@ func _home() -> void:
 	row.add_theme_constant_override("h_separation", 10)
 	row.add_theme_constant_override("v_separation", 8)
 	v.add_child(row)
-	var mk := _btn("MAKE A TOURNAMENT", func() -> void: _create(), 280)
+	var mk := _btn("MAKE A TOURNAMENT", func() -> void: make_room(), 280)
 	mk.name = "Tour_Make"
 	UiStyle.primary(mk)
 	row.add_child(mk)
@@ -381,71 +395,13 @@ func _list_row(tt: Tournament, open: Callable, del: Callable) -> Control:
 var _form := {}
 
 
-func _create() -> void:
-	_clear()
-	var hd := _head("MAKE A TOURNAMENT", func() -> void: _home())
-	var v := _scroll()
-	var f := {"name": "My tournament", "mode": "online", "format": "double", "bo": 3, "bo_final": 3, "maps": Tournament.DEFAULT_MAPS.duplicate(),
-		"map_rule": "veto", "loser_picks": true, "factions": "series", "seeding": "random", "checkin": false, "groups": 2, "advance": 2,
-		"swiss_rounds": 0, "time_limit": 0, "level": "hard", "team_size": 1, "team_rule": "fixed"}
-	if not _form.is_empty() and _form.has("team_size"):
-		f = _form          # (back from the map picker's filters: the form as it was)
-	_form = f
-	var nm := LineEdit.new()
-	nm.text = Loc.t(String(f["name"]))
-	nm.max_length = 40
-	nm.custom_minimum_size = Vector2(360, 50)
-	nm.text_changed.connect(func(s: String) -> void: f["name"] = s)
-	v.add_child(_row("NAME", nm))
-	v.add_child(_row("KIND", _choice(Tournament.MODES.map(func(x) -> String: return Tournament.MODE_NAME[x]), Tournament.MODES, f, "mode",
-		func() -> void: _refill_pool())))
-	var ty := _choice(Tournament.TEAM_SIZES.map(func(x) -> String: return Tournament.TYPE_NAME[x]), Tournament.TEAM_SIZES, f, "team_size",
-		func() -> void:
-			_refill_pool()
-			if _team_row:
-				_team_row.visible = int(f["team_size"]) > 1)
-	ty.name = "Tour_Type"
-	v.add_child(_row("TYPE", ty))
-	_team_row = _row("TEAMS", _choice(Tournament.TEAM_RULES.map(func(x) -> String: return Tournament.TEAM_RULE_NAME[x]), Tournament.TEAM_RULES, f, "team_rule"))
-	_team_row.visible = int(f["team_size"]) > 1
-	v.add_child(_team_row)
-	v.add_child(_row("FORMAT", _choice(Tournament.FORMATS.map(func(x) -> String: return Tournament.FORMAT_NAME[x]), Tournament.FORMATS, f, "format")))
-	v.add_child(_row("SERIES", _choice(["Best of 1", "Best of 3", "Best of 5", "Best of 7"], [1, 3, 5, 7], f, "bo")))
-	v.add_child(_row("THE FINAL", _choice(["Best of 1", "Best of 3", "Best of 5", "Best of 7"], [1, 3, 5, 7], f, "bo_final")))
-	v.add_child(_row("MAPS", _choice(Tournament.MAP_RULES.map(func(x) -> String: return Tournament.MAP_RULE_NAME[x]), Tournament.MAP_RULES, f, "map_rule")))
-	v.add_child(_row("NEXT MAP", _choice(["The loser of a game picks the next map", "Random"], [true, false], f, "loser_picks")))
-	v.add_child(_row("FACTIONS", _choice(Tournament.FACTION_RULES.map(func(x) -> String: return Tournament.FACTION_RULE_NAME[x]), Tournament.FACTION_RULES, f, "factions")))
-	v.add_child(_row("SEEDING", _choice(["Random", "By hand (the players' list order)"], ["random", "manual"], f, "seeding")))
-	v.add_child(_row("CHECK-IN", _choice(["No", "Yes: only those who check in play"], [false, true], f, "checkin")))
-	v.add_child(_row("TIME LIMIT", _choice(["None", "15 minutes", "20 minutes", "30 minutes"], [0, 900, 1200, 1800], f, "time_limit")))
-	v.add_child(_row("GROUPS", _choice(["2 groups", "4 groups", "8 groups"], [2, 4, 8], f, "groups")))
-	v.add_child(_row("OUT OF EACH GROUP", _choice(["Top 2", "Top 1", "Top 4"], [2, 1, 4], f, "advance")))
-	v.add_child(_label("The time limit: at the bell, the side clearly ahead (its income earned plus twice its army, at least 10% more than the other's) wins the game; with no clear leader the game is played again (at most twice, then the higher score wins). Groups apply only to 'Groups, then playoffs'.", 14, UiStyle.MUTED))
-	v.add_child(_label("Teams: a team's score at the time limit is its players' added together. In a team tournament every player keeps the faction it joined with.", 14, UiStyle.MUTED))
-	# the map pool (job tournament-formats: grouped by players, filtered by where the map comes from, searched, cards)
-	v.add_child(UiStyle.heading(Loc.t("MAP POOL"), 22, UiStyle.TRIM))
-	_pool_box = VBoxContainer.new()
-	_pool_box.add_theme_constant_override("separation", 8)
-	v.add_child(_pool_box)
-	_refill_pool()
-	var go := _btn("MAKE IT", func() -> void:
-		var opts := f.duplicate(true)
-		var nm2 := String(opts["name"]).strip_edges()
-		opts.erase("name")
-		# (only the maps that hold the type's players go into the pool)
-		opts["maps"] = (opts["maps"] as Array).filter(func(x) -> bool: return _pool_ok(String(x), opts))
-		if (opts["maps"] as Array).is_empty():
-			opts["maps"] = _pool_ids().filter(func(x) -> bool: return _pool_ok(String(x), opts)).slice(0, 6)
-		var tt := Tournament.make(nm2 if nm2 != "" else "Tournament", opts)
-		_form = {}
-		tt.save()
-		_open(tt, "organiser"), 240)
-	go.name = "Tour_MakeIt"
-	UiStyle.primary(go)
-	# (beside BACK at the top, outside the scrolling form: always in sight, the owner 2026-11-28)
-	go.custom_minimum_size.x = 170
-	hd.add_child(go)
-	hd.move_child(go, hd.get_child_count() - 2)
+## MAKE A TOURNAMENT (job tournament-room): a tournament made at once with the room's defaults and opened as its room:
+## every setting, the seats and the bracket in one place, changed in place until START (docs/tournament_room.md).
+func make_room() -> void:
+	var tt := TournamentRoom.make_new(_relay_set())
+	tt.save()
+	TournamentRoom.section = "entrants"
+	_open(tt, "organiser")
 
 
 func _row(title: String, c: Control) -> Control:
@@ -496,7 +452,7 @@ func _choice(labels: Array, values: Array, f: Dictionary, k: String, then := Cal
 ## The form's keys and their rows (for the lists' tooltips).
 const ROW_KEY := {"mode": "KIND", "team_size": "TYPE", "team_rule": "TEAMS", "format": "FORMAT", "bo": "SERIES",
 	"bo_final": "THE FINAL", "map_rule": "MAPS", "loser_picks": "NEXT MAP", "factions": "FACTIONS", "seeding": "SEEDING",
-	"checkin": "CHECK-IN", "time_limit": "TIME LIMIT", "groups": "GROUPS", "advance": "OUT OF EACH GROUP"}
+	"checkin": "CHECK-IN", "time_limit": "TIME LIMIT", "groups": "GROUPS", "advance": "OUT OF EACH GROUP", "swiss_rounds": "SWISS ROUNDS"}
 
 
 ## A choice's tooltip ("" none): by its value, or for the yes/no and two-way lists by key and value.
@@ -516,7 +472,6 @@ static func _choice_tip(k: String, v: Variant) -> String:
 # ------------------------------------------------------------------ the map pool picker (job tournament-formats)
 
 var _pool_box: VBoxContainer
-var _team_row: Control
 const POOL_PLAYERS := [["all", "ALL"], ["2", "2 PLAYERS"], ["4", "4 PLAYERS"], ["more", "6-8 PLAYERS"]]
 const POOL_SOURCES := [["all", "ALL"], ["named", "BUILT-IN"], ["classic", "CLASSIC"], ["custom", "YOUR MAPS"]]
 
@@ -567,6 +522,8 @@ func map_picture(id: String, ts: int) -> Control:
 func _refill_pool() -> void:
 	if _pool_box == null or not is_instance_valid(_pool_box):
 		return
+	if _pool_changed.is_valid():
+		_pool_changed.call()
 	for c in _pool_box.get_children():
 		c.queue_free()
 	var f := _form
@@ -823,6 +780,8 @@ func _process(delta: float) -> void:
 		if _poll <= 0.0:
 			_poll = POLL
 			_call({"t": "tj"}, false)
+	if _room_dirty and not _typing() and not is_instance_valid(_overlay):
+		_draw_tour()
 	if _status and is_instance_valid(_status):
 		var s := ""
 		if dk:
@@ -835,7 +794,20 @@ func _process(delta: float) -> void:
 
 func _on_desk() -> void:
 	if is_inside_tree() and not is_instance_valid(_overlay):
-		_draw_tour()
+		_soft_redraw()
+
+
+## Redraw now, unless a text box of the page is being typed in (the room's names): then once it is left.
+func _soft_redraw() -> void:
+	if _typing():
+		_room_dirty = true
+		return
+	_draw_tour()
+
+
+func _typing() -> bool:
+	var f := get_viewport().gui_get_focus_owner() if is_inside_tree() else null
+	return f != null and (f is LineEdit or f is SpinBox or f.get_parent() is SpinBox) and is_ancestor_of(f)
 
 
 func _save() -> void:
@@ -878,7 +850,7 @@ func _call(msg: Dictionary, redraw := true) -> void:
 				if why != "" and not why.begins_with("ok") and why != "taken":
 					toast = why
 				if not is_instance_valid(_overlay):
-					_draw_tour()
+					_soft_redraw()
 		elif redraw:
 			toast = why
 			_draw_tour(), CONNECT_ONE_SHOT)
@@ -889,6 +861,15 @@ func _draw_tour() -> void:
 	if t == null:
 		_home()
 		return
+	_room_dirty = false
+	if t.d["state"] == "signup":
+		# before the start: the ROOM (job tournament-room)
+		if _room == null:
+			_room = TournamentRoom.open(self)
+		_room.draw()
+		return
+	_room = null
+	_pool_changed = Callable()
 	_clear()
 	_head(String(t.d["name"]), func() -> void: _home())
 	# the line under the title: format, code, state
@@ -977,7 +958,7 @@ func _tab_bracket() -> void:
 		var zb := _btn(String(z[0]), func() -> void: _bv.zoom_by(float(z[1])), 52)
 		zr.add_child(zb)
 	zr.add_child(_btn("FIT", func() -> void: _bv.fit(), 80))
-	if t.d["mode"] == "computer" and role == "organiser" and not t.done():
+	if role == "organiser" and not t.done() and (t.d["mode"] == "computer" or t.ready_matches().any(func(x) -> bool: return t.people_in(x) == 0)):
 		var ar := HFlowContainer.new()
 		ar.add_theme_constant_override("h_separation", 8)
 		_box.add_child(ar)
@@ -1572,7 +1553,37 @@ func _open_match(mid: int) -> void:
 	acts.add_theme_constant_override("h_separation", 8)
 	acts.add_theme_constant_override("v_separation", 8)
 	v.add_child(acts)
-	match String(t.d["mode"]):
+	var people := t.people_in(m)
+	var kind := String(t.d["mode"])
+	if people == 0:
+		kind = "computer"
+	elif people == 1:
+		kind = "local"
+	elif kind == "computer":
+		kind = "offline"
+	match kind:
+		"local":
+			# one person against computers (job tournament-room): played on that person's device
+			var mine_here: bool = (org and t.d["mode"] != "online") or my_side != ""
+			if mine_here:
+				var lp := _btn("PLAY IT HERE", func() -> void: _play_local(mid), 260)
+				lp.name = "Tour_PlayHere"
+				UiStyle.primary(lp)
+				acts.add_child(lp)
+				v.add_child(_label("A person against the computer: the game is played on this device and its result goes into the bracket by itself.", 15, UiStyle.MUTED))
+			else:
+				v.add_child(_label("A person against the computer: that person plays it on their own device.", 15, UiStyle.MUTED))
+			if org and t.d["mode"] != "online":
+				for s in ["a", "b"]:
+					var wb2 := _btn(Loc.t("%s WON THIS GAME") % t.pname(int(m[s])).to_upper(), func() -> void:
+						t.report_game(mid, s, {"how": "played"})
+						_save()
+						_after_change(mid), 300)
+					wb2.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+					acts.add_child(wb2)
+			elif my_side != "":
+				acts.add_child(_btn("I WON THIS GAME", func() -> void: _call_then_match({"t": "tr", "mid": mid, "win": my_side, "info": {"game": int(ng["game"]), "how": "played"}}, mid), 230))
+				acts.add_child(_btn("I LOST THIS GAME", func() -> void: _call_then_match({"t": "tr", "mid": mid, "win": "b" if my_side == "a" else "a", "info": {"game": int(ng["game"]), "how": "played"}}, mid), 230))
 		"computer":
 			if org:
 				var w := _btn("WATCH THIS GAME", func() -> void: _play_computer(mid, false, false), 260)
@@ -1598,9 +1609,10 @@ func _open_match(mid: int) -> void:
 				UiStyle.primary(p)
 				p.disabled = not _relay_set()
 				acts.add_child(p)
-				var hosting := my_side == "a" and mi == 0
+				var rs := t.room_slots(m)
+				var hosting := String(rs[0]["s"]) == my_side and int(rs[0]["mi"]) == mi
 				if t.team_size() > 1:
-					v.add_child(_label(("You host the room %s: your team-mates and the other team join it from here." if hosting else "%s's first player hosts the room %s: you join it from here, in your own seat (wait until the host is in it).") % ([room] if hosting else [t.members(t.player(int(m["a"])))[0]["name"], room]), 15, UiStyle.MUTED))
+					v.add_child(_label(("You host the room %s: your team-mates and the other team join it from here." if hosting else "%s hosts the room %s: you join it from here, in your own seat (wait until the host is in it).") % ([room] if hosting else [String(rs[0]["name"]), room]), 15, UiStyle.MUTED))
 				else:
 					v.add_child(_label(("You host the room %s: your opponent joins it from here." if my_side == "a" else "Your opponent hosts the room %s: you join it from here (wait until they are in it).") % room, 15, UiStyle.MUTED))
 				# a report by hand, if the game's own report went missing
@@ -1720,9 +1732,29 @@ func _play_computer(mid: int, quick: bool, chain: bool) -> void:
 	main.start({"map": String(ng["map"]), "seed": int(ng["seed"]), "slots": slots})
 
 
+## PLAY IT HERE (job tournament-room): one person against computers, on this device. The person's slot is "you"; the
+## result goes into the bracket (the organiser's) or to the desk (a player who joined by code) by itself.
+func _play_local(mid: int) -> void:
+	t.computer_turns()
+	var m := t.get_match(mid)
+	var ng := t.next_game(m)
+	var gi: int = ng["game"]
+	var gs := t.game_slots(m, false)
+	var slots: Array = gs.map(func(x: Dictionary) -> Dictionary:
+		return {"who": "you" if String(x["who"]) == "human" else String(x["who"]), "faction": String(x["faction"]),
+			"strategy": String(x["strategy"]), "side": int(x["side"]), "colour": int(x["colour"])})
+	main.set("tour_game", {"tid": String(t.d["id"]), "mid": mid, "gi": gi, "kind": "local", "swap": false, "n": t.team_size(),
+		"sides": gs.map(func(x: Dictionary) -> String: return String(x["s"])), "limit": int(t.d.get("time_limit", 0)),
+		"replays": int(m.get("replays", 0)), "role": role, "me": me, "key": key, "relay": Settings.relay_url,
+		"map": String(ng["map"]), "fa": String(ng["fa"]), "fb": String(ng["fb"])})
+	_save()
+	main.start({"map": String(ng["map"]), "seed": int(ng["seed"]), "slots": slots})
+
+
 func _computer_next(quick: bool, chain: bool) -> void:
 	t.computer_turns()
-	var r := t.ready_matches()
+	# (only the games between computers: job tournament-room lets people and computers share a tournament)
+	var r := t.ready_matches().filter(func(x) -> bool: return t.people_in(x) == 0)
 	if r.is_empty():
 		return
 	_play_computer(int(r[0]["id"]), quick, chain)
@@ -1740,15 +1772,16 @@ func _play_online(mid: int, side: String) -> void:
 	l.tour = {"tid": String(t.d["id"]), "mid": mid, "gi": int(ng["game"])}
 	main.set("tour_game", {"tid": String(t.d["id"]), "mid": mid, "gi": int(ng["game"]), "kind": "online", "side": side,
 		"limit": int(t.d.get("time_limit", 0)), "me": me, "key": key, "role": role, "relay": Settings.relay_url, "n": t.team_size()})
-	# online the start spots are not swapped (the host is always slot 0, side a's first player)
-	var gs := t.game_slots(m, false)
+	# online the start spots are not swapped (the host is always slot 0, side a's first player; with computers in the
+	# match, the first person: Tournament.room_slots, job tournament-room)
+	var gs := t.room_slots(m)
 	var seat := 0
 	for i in gs.size():
 		if String(gs[i]["s"]) == side and int(gs[i]["mi"]) == mi:
 			seat = i
-	if seat == 0 and side == "a":
+	if seat == 0:
 		l.host(Settings.relay_url, code)
-		if t.team_size() > 1:
+		if t.team_size() > 1 or side != "a":
 			l.tour_setup(String(ng["map"]), gs)
 		else:
 			l.set_map(String(ng["map"]))
@@ -1816,6 +1849,8 @@ static func game_over(m: Node, g: Game, winner: int, rp_path: String) -> void:
 			var path := "user://tournaments/%s.json" % tid
 			var t := Tournament.load_from(path)
 			var dk: TournamentNet = m.get("tour_desk")
+			if dk and is_instance_valid(dk) and dk.t and String(dk.t.d["id"]) == tid:
+				t = dk.t          # (an online tournament: the desk's copy is the live one: job tournament-room)
 			if t:
 				var mt := t.get_match(int(tg["mid"]))
 				if not mt.is_empty() and mt["state"] != "done" and (mt["games"] as Array).size() == int(tg["gi"]):
@@ -1838,6 +1873,39 @@ static func game_over(m: Node, g: Game, winner: int, rp_path: String) -> void:
 			if bool(tg.get("chain", false)) and t and not t.done():
 				m.call_deferred("_tour_next_quick", tid)
 				return
+		"local":
+			# one person against computers on this device (job tournament-room)
+			var sides: Array = tg.get("sides", [])
+			var w_side3 := ""
+			if winner >= 0:
+				for i in sides.size():
+					if i < g.n_players() and g.sides[i] == g.sides[winner]:
+						w_side3 = String(sides[i])
+						break
+			else:
+				w_side3 = String(tg.get("verdict", ""))
+			var info3 := {"game": int(tg["gi"]), "map": String(tg.get("map", "")), "fa": String(tg.get("fa", "")), "fb": String(tg.get("fb", "")),
+				"len": len_s, "replay": rp, "how": "time" if bool(tg.get("timed", false)) else "played"}
+			if String(tg.get("role", "")) == "organiser":
+				var t3 := Tournament.load_from("user://tournaments/%s.json" % tid)
+				var dk3: TournamentNet = m.get("tour_desk")
+				if dk3 and is_instance_valid(dk3) and dk3.t and String(dk3.t.d["id"]) == tid:
+					t3 = dk3.t
+				if t3:
+					var mt3 := t3.get_match(int(tg["mid"]))
+					if not mt3.is_empty() and mt3["state"] != "done" and (mt3["games"] as Array).size() == int(tg["gi"]):
+						if bool(tg.get("again", false)):
+							t3.replay_game(int(mt3["id"]))
+							note = "No clear leader at the time limit: the game is played again."
+						elif w_side3 != "":
+							t3.report_game(int(mt3["id"]), w_side3, info3)
+						t3.computer_turns()
+						t3.save()
+			elif bool(tg.get("again", false)):
+				note = "No clear leader at the time limit: play the game again."
+			elif w_side3 != "":
+				_report_later(m, tid, {"t": "tr", "mid": int(tg["mid"]), "win": w_side3, "info": info3}, tg)
+				note = "Your result was sent to the organiser."
 		"online":
 			var won := winner >= 0 and g.allied(winner, g.human)
 			var side := String(tg["side"])
