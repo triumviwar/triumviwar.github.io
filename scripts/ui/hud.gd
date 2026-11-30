@@ -5856,6 +5856,19 @@ func _hover_at(p: Vector2) -> Dictionary:
 			return {"id": "spec:%s:%d:%s" % [sh["panel"], int(sh["t"]), String(sh["key"])], "delay": TIP_CARD_DELAY, "spec": sh}
 	if _hud_has(p):
 		return {}
+	# (perf-late-game: what is under a mouse that stays put in the world, with the camera still, is looked up again 5 times
+	# a second, not 20: in a crowded late game one look went through every unit, label and building, 1-2 ms on a slow
+	# computer. The interface's own parts above are looked at every time: they change with a click)
+	var now := Time.get_ticks_msec()
+	var ck := Vector4(p.x, p.y, game.camera.position.x + game.camera.position.y * 7.0, game.camera.zoom.x)
+	if ck != _ha_key or now - _ha_ms >= HOVER_KEEP_MS or not _ha_live():
+		_ha_key = ck
+		_ha_ms = now
+		_ha_c = _hover_world(p)
+	return _ha_c
+
+
+func _hover_world(p: Vector2) -> Dictionary:
 	var wp: Vector2 = controls.to_world(p * ui_scale)
 	var le := WorkerLabels.at(game, wp)
 	if le:
@@ -5999,14 +6012,7 @@ func _update_tip() -> void:
 			c = {"id": "card:" + String(b["item"][1]), "delay": TIP_CARD_DELAY, "item": b["item"]}
 			break
 	if c.is_empty() and not Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT) and controls.box_rect().size == Vector2.ZERO:
-		# (perf-late-game: what is under a mouse that stays put, with the camera still, is looked up again 5 times a second,
-		# not 20: in a crowded late game one look went through every unit, label and building, 1-2 ms on a slow computer)
-		var ck := Vector4(m.x, m.y, game.camera.position.x + game.camera.position.y * 7.0, game.camera.zoom.x)
-		if ck != _ha_key or now - _ha_ms >= HOVER_KEEP_MS or not _ha_live():
-			_ha_key = ck
-			_ha_ms = now
-			_ha_c = _hover_at(m)
-		c = _ha_c
+		c = _hover_at(m)
 	var id: String = c.get("id", "")
 	if id != _hover_id:
 		_hover_id = id

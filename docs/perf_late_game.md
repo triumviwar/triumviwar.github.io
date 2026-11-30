@@ -151,7 +151,9 @@ At the normal zoom (1.5):
    the rest of that tick, while the pathfinder's map stays the same.
 4. What is under the mouse (Game.entity_at): the cheap test first, so most units are passed over without working out how
    high their body is drawn, and buildings are tested for the click before anything else. The same pick.
-5. Tooltips (the HUD's tooltip check): a mouse that stays put, with the camera still, looks again 5 times a second, not 20.
+5. Tooltips (the HUD's tooltip check): what lies under a mouse that stays put over the map, with the camera still, is
+   looked up again 5 times a second, not 20. The interface's own buttons and panels under the mouse are still looked at
+   every time.
 6. The interface's own looks (the counters, the panels, the command card's timed rebuild): 10 times a second, not 20,
    once there are 160 units on the map. A click, a key or a touch is still answered at once, and a moving mouse still
    moves the highlights every picture.
@@ -168,13 +170,21 @@ At the normal zoom (1.5):
 - tools/stress_swarm.gd trace:FILE, before and after: melee (200 Raptors a side), grubs (600 units) and muskets: all three
   identical.
 - One thing found on the way, not changed: the camera's zoom changes how a match plays out. The same save played zoomed in
-  and zoomed out ended with different armies. Some of the effects drawn only on screen take a random number from the
-  game's own stream, so what is on screen shifts the dice. That is older than this job. It does not matter for a player,
+  and zoomed out ended with different armies. Most likely some effects drawn only on screen take a random number from the
+  game's own stream (an overloaded Clockwork unit's sparks do), so what is on screen shifts the dice. That is older than
+  this job and was not chased down here. It does not matter for a player,
   but a study must keep the zoom the same to compare two versions.
 
 ## Tests
 
-TESTS
+- New: tools/test_tick_pace.gd, the rule for ticks a picture (11 checks): PASS.
+- The game boots with no SCRIPT ERROR.
+- Pass: test_settings_tabs (the new row in GAMEPLAY), test_hud_pass, test_worker_labels, test_egg_tooltips,
+  test_flyer_pick, test_mount_select, test_cursor_sets, test_wall_stuck, test_wall_diag, test_sire_reach,
+  test_ai_expand_wall.
+- RESULTS3
+- Fail the same way before and after (run on origin/main too): test_settings_tabs "achievements expected" (2 checks),
+  test_fog_ghosts (3 Brood checks), test_brood_controls ("a grub behind a Crown Town Hall too").
 
 ## What is left
 
