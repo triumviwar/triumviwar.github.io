@@ -68,6 +68,19 @@ static func keep_on(team := -1) -> bool:
 	return _sw("keep", team)
 
 
+## (serpent-balance, `serpfeed`) the computer FEEDS its Serpents: in the first games of the balance study almost no Serpent
+## ever reached serpgrow's 12 gears (the Heavy Works built a gear only when its queue was empty and 400 cogs were spare,
+## so Pendulums and Ballistas in its queue held the gears back for good). With serpfeed: a gear is queued behind one
+## other job, with FEED_CAP cogs spare, small gears only (the study: big ones cost three times as much for twice the
+## health and make it crawl), up to FEED_STORE in store.
+const FEED_CAP := 120
+const FEED_STORE := 3
+
+
+static func feed_on(team := -1) -> bool:
+	return _sw("feed", team)
+
+
 ## A Defs.SERPENT number, or its `serpbal:<n>` version.
 const BAL := {
 	1: {"bite_base": 8.0, "bite_per_w": 2.0},

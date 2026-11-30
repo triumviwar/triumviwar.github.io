@@ -26,10 +26,10 @@ MUS = {"brood": "brood", "crown": "crown", "mirror": "clockwork",
        # the harass practice player (docs/bench_harass.md) of each faction against our Clockwork
        "hz_crown": "crown", "hz_brood": "brood", "hz_clockwork": "clockwork"}
 BASE = {"A": [], "B": ["front", "grow"], "C": ["front", "grow"], "D": ["front", "grow"],
-        "E": ["front", "grow"], "F": ["front", "grow"]}
-BAL = {"A": 0, "B": 0, "C": 2, "D": 4, "E": 5, "F": 6}
+        "E": ["front", "grow", "feed"], "F": ["front", "grow"]}
+BAL = {"A": 0, "B": 0, "C": 2, "D": 4, "E": 2, "F": 6}
 NAME = {"A": "today (all off)", "B": "serpfront + serpgrow (handling only)", "C": "TOUGH + serpfront + serpgrow",
-        "D": "A LITTLE MORE BITE + serpfront + serpgrow", "E": "in-between E", "F": "in-between F"}
+        "D": "A LITTLE MORE BITE + serpfront + serpgrow", "E": "TOUGH + serpfront + serpgrow + serpfeed (the computer feeds them gears)", "F": "in-between F"}
 
 
 def game(i):

@@ -1402,12 +1402,13 @@ static func ai_produce(ai) -> bool:
 	var in_store := 0
 	for w in works:
 		in_store += stored(w) + (w.queue as Array).filter(func(k) -> bool: return is_item(String(k))).size()
-	if room_n > in_store and in_store < 2:
+	var feed := Study.feed_on(t)      # (serpent-balance `serpfeed`: gears behind one other job, less spare, small only)
+	if room_n > in_store and in_store < (Study.FEED_STORE if feed else 2):
 		for w in works:
-			if (w.queue as Array).size() >= 1:
+			if (w.queue as Array).size() >= (2 if feed else 1):
 				continue
-			var k := GEAR_B if game.tension(t) > 80.0 else GEAR_S
-			if game.players[t]["gold"] >= int(Defs.UNITS[k]["cost"]) + AI_GEAR_CAP and game.can_train(w, k) == "" and item_problem(w, k) == "":
+			var k := GEAR_B if game.tension(t) > 80.0 and not feed else GEAR_S
+			if game.players[t]["gold"] >= int(Defs.UNITS[k]["cost"]) + (Study.FEED_CAP if feed else AI_GEAR_CAP) and game.can_train(w, k) == "" and item_problem(w, k) == "":
 				game.train(w, k)
 				spent = true
 				break
