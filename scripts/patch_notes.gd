@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.298", "items": [
+		"A palisade running north to south now stays a narrow column of stakes while being built, damaged or destroyed (it used to turn into a wide fence seen from the front).",
+	]},
 	{"v": "0.38.297", "items": [
 		"The Powder Wagon has its own north-east unloading and death pictures (they were copies of the side view).",
 	]},
