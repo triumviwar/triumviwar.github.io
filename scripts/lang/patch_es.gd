@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.286": ["Móviles: toda lista con desplazamiento ahora sigue tu dedo: arrastra en cualquier parte de la lista, no solo en la barra, y desliza con un toque rápido. Arrastrar nunca pulsa el botón donde empezó."],
 	"0.38.285": ["EL ORDENADOR DE LA CORONA CONTRA LAS INCURSIONES (Normal y más; ninguna unidad, precio ni regla cambió): unos pocos jinetes, Raptores o Soldados Reloj junto a sus trabajadores se encuentran con un escuadrón que vale el doble de la incursión, plantado en la Granja atacada, mientras el resto de su ejército sigue su juego; sus trabajadores se siguen entrenando y vuelven pronto a una Granja segura en vez de esperar un minuto junto a un Ayuntamiento; un Ayuntamiento atacado dos veces guarda dos Mosqueteros a su lado. Contra la Nidada ya no se inclina por la carga de Jinetes antes de que su explorador haya visto nada: juega la apertura común y elige por lo que ve."],
 	"0.38.284": ["Arte redibujada: la larva cargando su capullo (cuatro vistas), tejiéndolo (tres vistas) y muriendo con él (una vista) ahora coinciden con su cuerpo al caminar; el Tyrant Challenger camina de espaldas con un paso de verdad."],
 	"0.38.283": ["El Escupidor ahora camina de verdad (nuevas caminatas al este y noreste, con zancada), el Retador Tirano corre bien hacia el sureste, el Retador Venenoso tiene una nueva caminata al noreste, y el Bruto y el Sapo de la Niebla tienen su propia pose al noreste."],

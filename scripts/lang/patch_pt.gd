@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.286": ["Celulares: toda lista com rolagem agora segue o seu dedo: arraste em qualquer lugar da lista, não só na barra, e dê um peteleco para deslizar. Arrastar nunca aperta o botão onde começou."],
 	"0.38.285": ["O COMPUTADOR DA COROA CONTRA INCURSÕES (Normal e acima; nenhuma unidade, preço ou regra mudou): alguns cavaleiros, Raptores ou Soldados-Relógio junto aos seus trabalhadores são recebidos por um esquadrão que vale o dobro da incursão, parado na Fazenda atacada, enquanto o resto do exército segue o seu jogo; os trabalhadores continuam a ser treinados e voltam logo a uma Fazenda segura em vez de esperar um minuto junto a uma Prefeitura; uma Prefeitura atacada duas vezes mantém dois Mosqueteiros junto a ela. Contra a Ninhada já não se inclina à investida de Cavaleiros antes de o batedor ver alguma coisa: joga a abertura comum e escolhe pelo que vê."],
 	"0.38.284": ["Arte redesenhada: a larva carregando o casulo (quatro vistas), tecendo-o (três vistas) e morrendo com ele (uma vista) agora combinam com o corpo dela andando; o Tyrant Challenger anda de costas com um passo de verdade."],
 	"0.38.283": ["O Cuspidor agora anda de verdade (novas caminhadas a leste e nordeste, com passada), o Desafiante Tirano corre direito para sudeste, o Desafiante Venenoso tem uma nova caminhada a nordeste, e o Brute e o Sapo da Névoa ganharam a sua pose a nordeste."],
