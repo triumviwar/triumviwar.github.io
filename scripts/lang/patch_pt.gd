@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.297": ["A Carroça de Pólvora tem as suas próprias imagens de descarregar e de morrer a nordeste (eram cópias da vista de lado)."],
 	"0.38.296": ["Os retratos dos prédios do Mecanismo agora ficam num quadro escuro como todos os outros, com o prédio inteiro (nenhum cortado nas bordas)."],
 	"0.38.295": ["Novos ícones pintados para LIGAR, SOLTAR, RECOLHER ENGRENAGENS e CRESCER da Serpente de Latão."],
 	"0.38.294": ["Arte redesenhada: o moinho dos mapas agora é um moinho de poste de verdade com quatro velas iguais, e o tronco morto é uma árvore caída."],

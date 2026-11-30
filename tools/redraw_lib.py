@@ -156,6 +156,8 @@ def col_boxes(fg, y0, y1, xspan, n):
     """n column boxes (x0, x1) over xspan = (a, b): the figures' columns in the band y0..y1 (their
     centres, boxes meeting halfway); a band whose gaps don't give n runs falls back to equal slices."""
     a, b = xspan
+    if n == 1:
+        return [(a, b)]
     cs = runs(fg[y0:y1, a:b].sum(0) > 0, 3, 6)
     if len(cs) == n:
         mid = [(r[0] + r[1]) / 2.0 + a for r in cs]
