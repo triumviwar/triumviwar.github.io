@@ -432,6 +432,14 @@ Background: one flat solid dark navy colour, exactly #001630 (RGB 0, 22, 48), ev
 
 **Import:** tools/import_redraw_mounted.py (only walk_s, 6 frames, art 'dragoon'). This replaces the older prompt 21_dragoon_walk_south of docs/animation_redraw_prompts_2.md, which was never imported. Then contact-sheet it with `python3 tools/audit/contact_sheets.py /tmp/check --only <unit>` and look at every frame, bump the version and add a patch note (CLAUDE.md).
 
+0.38.289-0.38.294 (Claude in the owner's Chrome, 2026-11-30): the Raptor's run, bite, leap and death on the SE and NE
+diagonals redrawn at the side view's size (they were about half as wide); 60 the Mortar's deploy N redrawn from behind
+(M115, SA_K 0.75 to its walk); 88 the Powder Wagon's walk and idle NE redrawn (the covered wagon heading up-right; E stays
+three-quarter: a side view does not fit its 60 px cell; unload/death NE are still the E copies); 69 the Balloon gunner's
+south frame 0 takes the SE frame (the musket was missing); 37 the war map ships' pink rigging halo made dark rope (only
+the half-transparent fringe); 94 and 93 the windmill and dead-trunk props redrawn (a post mill with four matching sails;
+a fallen trunk). The grub's cocoon strips (14) are all redrawn on its walking body (0.38.284-0.38.287).
+
 ## The MEDIUM findings (visible if you look, or on a rarer animation or facing)
 
 ### Brood

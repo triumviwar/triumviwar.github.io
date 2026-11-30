@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.294": ["Arte redesenhada: o moinho dos mapas agora é um moinho de poste de verdade com quatro velas iguais, e o tronco morto é uma árvore caída."],
 	"0.38.293": ["Correção de arte: os navios do mapa de guerra têm cordame escuro em vez de um contorno rosa."],
 	"0.38.292": ["Correção de arte: o atirador do Balão não perde mais o mosquete no primeiro quadro virado para o sul."],
 	"0.38.291": ["Arte redesenhada: a Carroça de Pólvora indo para nordeste agora segue para cima e para a direita (usava a imagem indo para baixo e para a direita)."],
