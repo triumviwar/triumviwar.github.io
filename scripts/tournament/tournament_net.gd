@@ -169,15 +169,43 @@ func handle(m: Dictionary) -> String:
 					return "Type your team's name (the same for everyone in the team)."
 				var jt := t.join_team(tn, nm, fac, "human")
 				if jt.is_empty():
+					if t.has_seats() and t.seat_count("open") == 0 and not t.players().any(func(q) -> bool: return String(q["name"]).to_lower() == tn.to_lower()):
+						return "The tournament is full."
 					return "That team is full, or its name is taken."
 				_last_pid = int(jt[0])
 				_last_mi = int(jt[1])
 				_last_key = String(jt[2])
 				return "ok joined"
 			var np := t.add_player(nm, fac, "human")
+			if np == Tournament.WAIT:
+				return "The tournament is full."      # (the room: no open seat left)
 			_last_pid = np
 			_last_key = String(t.player(np)["key"])
 			return "ok joined"
+		"tu":
+			# THE ROOM (job tournament-room): before the start a player changes its own name or faction
+			if not known:
+				return "You are not in this tournament."
+			if t.d["state"] != "signup":
+				return "The tournament has already started."
+			var ent := t.player(pid)
+			var mb: Dictionary = ent["members"][mix] if ent.has("members") else ent
+			if m.has("name"):
+				var nn := String(m["name"]).strip_edges().substr(0, 24)
+				if nn != "" and nn.to_lower() != String(mb["name"]).to_lower():
+					for q in t.players():
+						for x in t.members(q):
+							if String(x["name"]).to_lower() == nn.to_lower():
+								return "That name is taken in this tournament."
+					mb["name"] = nn
+			if m.has("fac"):
+				var nf := String(m["fac"])
+				if nf in Tournament.FACTIONS or nf == "random":
+					mb["faction"] = nf
+			if ent.has("members"):
+				t._team_fields(ent)
+			t._touch()
+			return "ok"
 		"tci":
 			if not known:
 				return "You are not in this tournament."
