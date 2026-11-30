@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.290", "items": [
+		"Redrawn art: the Mortar team setting up seen from behind (the horse unhitched and led aside, the mortar set down), so every facing of its set-up is now drawn the same way.",
+	]},
 	{"v": "0.38.289", "items": [
 		"Redrawn art: the Raptor's bite, leap and death on the south-east and north-east diagonals, now the same size as its side view.",
 	]},
