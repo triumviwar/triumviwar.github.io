@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.299": ["La Caldera parece la misma máquina al construirse y cuando está dañada (un tambor tumbado con una chimenea)."],
 	"0.38.298": ["Una empalizada de norte a sur ahora sigue siendo una columna estrecha de estacas al construirse, dañarse o destruirse (antes se volvía una valla ancha vista de frente)."],
 	"0.38.297": ["El Carro de Pólvora tiene sus propias imágenes de descargar y de morir al noreste (eran copias de la vista lateral)."],
 	"0.38.296": ["Los retratos de los edificios del Mecanismo ahora están en un marco oscuro como todos los demás, con el edificio entero (ninguno cortado en los bordes)."],
