@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.293": ["Correção de arte: os navios do mapa de guerra têm cordame escuro em vez de um contorno rosa."],
 	"0.38.292": ["Correção de arte: o atirador do Balão não perde mais o mosquete no primeiro quadro virado para o sul."],
 	"0.38.291": ["Arte redesenhada: a Carroça de Pólvora indo para nordeste agora segue para cima e para a direita (usava a imagem indo para baixo e para a direita)."],
 	"0.38.290": ["Arte redesenhada: a equipe do Morteiro montando vista de trás (o cavalo desatrelado e levado de lado, o morteiro posto no chão), agora todas as direções da montagem são desenhadas do mesmo jeito."],

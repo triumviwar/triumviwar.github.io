@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.293", "items": [
+		"Art fix: the ships on the war map have dark rope rigging instead of a hot pink halo.",
+	]},
 	{"v": "0.38.292", "items": [
 		"Art fix: the Balloon's gunner no longer loses his musket in the first frame when facing south.",
 	]},
