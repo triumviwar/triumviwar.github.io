@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.288": ["Arte redibujada: el Raptor corriendo hacia el sureste y el noreste ahora tiene el mismo tamaño que en sus otras vistas (en las diagonales era mucho más pequeño)."],
 	"0.38.287": ["Las partidas solo de computadoras que miras ahora terminan bien: la computadora que pierde dice gg y se va, como contra un jugador (las herramientas de estudio no cambian). Arte redibujada: la larva con su capullo ahora tiene todas las vistas (cargándolo, tejiéndolo, quieta, muriendo) sobre su cuerpo al caminar."],
 	"0.38.286": ["Móviles: toda lista con desplazamiento ahora sigue tu dedo: arrastra en cualquier parte de la lista, no solo en la barra, y desliza con un toque rápido. Arrastrar nunca pulsa el botón donde empezó."],
 	"0.38.285": ["EL ORDENADOR DE LA CORONA CONTRA LAS INCURSIONES (Normal y más; ninguna unidad, precio ni regla cambió): unos pocos jinetes, Raptores o Soldados Reloj junto a sus trabajadores se encuentran con un escuadrón que vale el doble de la incursión, plantado en la Granja atacada, mientras el resto de su ejército sigue su juego; sus trabajadores se siguen entrenando y vuelven pronto a una Granja segura en vez de esperar un minuto junto a un Ayuntamiento; un Ayuntamiento atacado dos veces guarda dos Mosqueteros a su lado. Contra la Nidada ya no se inclina por la carga de Jinetes antes de que su explorador haya visto nada: juega la apertura común y elige por lo que ve."],

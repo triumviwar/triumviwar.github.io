@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.288", "items": [
+		"Redrawn art: the Raptor running south-east and north-east is now the same size as in its other views (it was much smaller on the diagonals).",
+	]},
 	{"v": "0.38.287", "items": [
 		"Computer-only games you watch now end properly: the losing computer says gg and leaves, as it does against a player (study tools unchanged). Redrawn art: the grub with its cocoon now has every view (carrying, spinning, standing, dying) on its walking body.",
 	]},
