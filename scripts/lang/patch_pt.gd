@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.291": ["Arte redesenhada: a Carroça de Pólvora indo para nordeste agora segue para cima e para a direita (usava a imagem indo para baixo e para a direita)."],
 	"0.38.290": ["Arte redesenhada: a equipe do Morteiro montando vista de trás (o cavalo desatrelado e levado de lado, o morteiro posto no chão), agora todas as direções da montagem são desenhadas do mesmo jeito."],
 	"0.38.289": ["Arte redesenhada: a mordida, o salto e a morte do Raptor nas diagonais sudeste e nordeste, agora do mesmo tamanho da vista de lado."],
 	"0.38.288": ["Arte redesenhada: o Raptor correndo para sudeste e nordeste agora tem o mesmo tamanho das outras vistas (nas diagonais era bem menor)."],
