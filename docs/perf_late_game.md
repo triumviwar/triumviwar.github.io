@@ -20,8 +20,8 @@ SIEGE PUSH against a Hard Brood on SPITTER TIMING, watched on his desktop comput
   freeze is about a quarter of what it was.
 - It is a setting: Settings > GAMEPLAY > WHEN THE GAME IS BUSY. SLOW DOWN is the new default. KEEP UP plays as before.
 - The work itself is also a little lighter: units hacking at walls, the look under the mouse, the tooltips, the
-  silhouettes of hidden units, and the interface's own checks. Together about 4 to 5 percent of the game's work in a
-  late battle, and the interface's share is about a third smaller.
+  silhouettes of hidden units, and the interface's own checks. Together about 5 percent of the processor time in a late
+  battle, and the interface's share is about a third smaller.
 - The matches play out exactly the same, unit for unit. That was checked on a whole 11-minute match, on the late battle,
   and on three of the big stress battles.
 - What it does not do: it does not make a 300-unit battle run at full speed and 30 pictures a second on his computer. The
@@ -112,9 +112,9 @@ Zoomed all the way out (zoom 0.55):
 
 | | before | after |
 |---|---|---|
-| processor time for the minute | 52.4 s | 50.2 s |
-| units, ms a picture | 7.42 | 7.20 |
-| the game's tick, ms (average) | 23.2 | 22.7 |
+| processor time for the minute | 52.4 s | 49.8 s |
+| units, ms a picture | 7.42 | 7.14 |
+| the game's tick, ms (average) | 23.2 | 22.6 |
 | the interface (HUD), ms a picture | 0.50 | 0.36 |
 | its looks (hud/look), ms a picture | 0.33 | 0.19 |
 | the tooltip check, ms a picture | 0.13 | 0.06 |
@@ -182,7 +182,9 @@ At the normal zoom (1.5):
 - Pass: test_settings_tabs (the new row in GAMEPLAY), test_hud_pass, test_worker_labels, test_egg_tooltips,
   test_flyer_pick, test_mount_select, test_cursor_sets, test_wall_stuck, test_wall_diag, test_sire_reach,
   test_ai_expand_wall.
-- RESULTS3
+- test_pathing (9 checks), test_limber_gate, test_ai_wall_vs_rush ("Barracks and Powder Mill by 75 s", 2 checks): run
+  with --fixed-fps 30 as they ask. test_limber_gate passes; test_pathing's 9 failing lines are word for word the same on
+  origin/main; test_ai_wall_vs_rush's failure is a known one on main (CLAUDE.md, perf_late_brood).
 - Fail the same way before and after (run on origin/main too): test_settings_tabs "achievements expected" (2 checks),
   test_fog_ghosts (3 Brood checks), test_brood_controls ("a grub behind a Crown Town Hall too").
 
