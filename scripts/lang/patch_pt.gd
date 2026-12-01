@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.308": ["O Desafiante da Tempestade tem um retrato novo (cabeça, crista e asa enchendo o quadro; o antigo era pequeno, com um canto vazio)."],
 	"0.38.307": ["O Oficial a pé agora recarrega a pistola em todas as direções (morde o cartucho, despeja, soca, guarda a vareta); antes ficava parado entre os tiros."],
 	"0.38.306": ["Novos ícones pintados para DAR CORDA do Enrolador (uma chave girando nas costas de um Soldado-Relógio; era uma cópia de CONSERTAR) e para a pesquisa CORRENTE LONGA."],
 	"0.38.305": ["A Balista de Mola se desfaz virada para onde estava: mortes próprias para norte, nordeste, leste e sul (todas usavam a imagem do sudeste)."],

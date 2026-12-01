@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.308": ["El Retador de la Tormenta tiene un retrato nuevo (cabeza, cresta y ala llenando el marco; el antiguo era pequeño, con una esquina vacía)."],
 	"0.38.307": ["El Oficial a pie ahora recarga la pistola en todas las direcciones (muerde el cartucho, vierte, ataca, guarda la baqueta); antes se quedaba quieto entre disparos."],
 	"0.38.306": ["Nuevos iconos pintados para DAR CUERDA del Dador de cuerda (una llave girando en la espalda de un Soldado-Reloj; era una copia de REMENDAR) y para la investigación CADENA LARGA."],
 	"0.38.305": ["La Balista de Resorte se rompe mirando hacia donde miraba: muertes propias al norte, noreste, este y sur (todas usaban la imagen del sureste)."],
