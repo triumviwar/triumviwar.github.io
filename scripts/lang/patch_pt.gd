@@ -6,7 +6,7 @@ extends RefCounted
 const N := {
 	"0.38.306": ["Novos ícones pintados para DAR CORDA do Enrolador (uma chave girando nas costas de um Soldado-Relógio; era uma cópia de CONSERTAR) e para a pesquisa CORRENTE LONGA."],
 	"0.38.305": ["A Balista de Mola se desfaz virada para onde estava: mortes próprias para norte, nordeste, leste e sul (todas usavam a imagem do sudeste)."],
-	"0.38.304": ["A Coruja de Corda voando para o nordeste não vira mais para leste num quadro do bater de asas (asas para cima, no mesmo ângulo do resto)."],
+	"0.38.304": ["A Coruja Tique-Taque voando para o nordeste não vira mais para leste num quadro do bater de asas (asas para cima, no mesmo ângulo do resto)."],
 	"0.38.303": ["Arte nova: o botão REUNIR da Ninhada (um raptor e uma marca de cheiro, sem o totem de caveira), o galope do Couraceiro para o nordeste (usava a vista de costas) e a manta da sela do Cavaleiro fica na cor do time enquanto ele monta."],
 	"0.38.302": ["O aviso de nova versão volta a aparecer quando o jogo abre (a resposta do site podia chegar depois de o menu ser redesenhado e se perdia). Agora tem os links: Windows, Android, Jogar na web, Notas da versão. No navegador oferece recarregar a página quando uma cópia antiga está aberta."],
 	"0.38.301": ["Celulares: os menus de escolha (os da sala do torneio e todos os outros) agora aceitam um toque numa opção, as caixas de número mudam com as setas, e toda caixa de texto abre o teclado."],
