@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.303", "items": [
+		"New art: the Brood's RALLY button (a raptor and a scent mark, no more skull totem), the Cuirassier's own gallop toward the north-east (it played the straight rear view), and the Horseman's saddle cloth stays in the team colour while he mounts.",
+	]},
 	{"v": "0.38.302", "items": [
 		"The new-version box comes up again when the game opens (the answer from the site could arrive after the menu was redrawn and was lost). It now has the links: Windows, Android, Play on the web, Patch notes. In the browser it offers to reload the page when an old copy is showing.",
 	]},
