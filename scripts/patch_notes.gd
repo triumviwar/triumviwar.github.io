@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.304", "items": [
+		"The Ticking Owl flying north-east no longer turns east for one frame of its flap (wings up, same angle as the rest).",
+	]},
 	{"v": "0.38.303", "items": [
 		"New art: the Brood's RALLY button (a raptor and a scent mark, no more skull totem), the Cuirassier's own gallop toward the north-east (it played the straight rear view), and the Horseman's saddle cloth stays in the team colour while he mounts.",
 	]},
