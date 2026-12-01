@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.305", "items": [
+		"The Spring Ballista breaks apart facing the way it faced: its own deaths facing north, north-east, east and south (all used the south-east picture).",
+	]},
 	{"v": "0.38.304", "items": [
 		"The Ticking Owl flying north-east no longer turns east for one frame of its flap (wings up, same angle as the rest).",
 	]},
