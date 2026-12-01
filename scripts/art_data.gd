@@ -614,6 +614,11 @@ const BASE_UNITS := {
 		"walk_se": 6,
 	}},
 	"dismounted": {"cell": Vector2i(90, 36), "anchor": Vector2(45, 34), "frames": {
+		"reload_n": 4,
+		"reload_ne": 4,
+		"reload_e": 4,
+		"reload_se": 4,
+		"reload_s": 4,
 		"aim_e": 1,
 		"aim_n": 1,
 		"aim_ne": 1,

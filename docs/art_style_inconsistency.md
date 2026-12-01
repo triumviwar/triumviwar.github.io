@@ -650,7 +650,7 @@ tools/import_hub_nuremberg.py / import_hub_station.py (tools/hub_key.py). CODE o
 
 | what | where | how | notes |
 | --- | --- | --- | --- |
-| The dismounted Officer's reload | scripts/unit.gd `_anim_name` (`_anim_or("reload", "idle")`) | no strip: he stands on his idle frames between pistol shots | draw dismounted/reload_* (art_redraw_queue.md item 63) |
+| The dismounted Officer's reload | scripts/unit.gd `_anim_name` (`_anim_or("reload", "idle")`) | DONE 0.38.307: dismounted/reload_s/se/e/ne/n (4 frames each, ChatGPT in the owner's Chrome; the prompt that got past the filter: a museum reenactment drill, art/redraws/officer_reload_*_chatgpt.png) | |
 | The uprooted Mound Turtle's attack | scripts/brood_new.gd `anim` (`has_strip(fr, "attack")`) | no strip: it fights on its walk/idle frames | draw mound_turtle/attack_se (art_redraw_queue.md item 64) |
 
 ## The veterancy chevrons (0.36.x; scripts/vet_chevrons.gd, docs/vet_chevrons.md)
@@ -711,14 +711,14 @@ joint (E/SE/S), wrecks and card icons are the owner's pictures (tools/serpent/im
   lines, no ground, no shadow." Then the same request for the LEFT arm (mirror of the motion on the other arm).
 
 ## WIND UP command icon (stand-in, 0.38.18, winder-escort; docs/winder_escort.md)
-- `assets/icons/clockwork/ab_wind_up.png`: a plain copy of the Great Winder's MEND icon (`ab_mend.png`, the brass wind-up
+- DONE 0.38.306 (painted, art/redraws/clockwork_wind_up_long_chain_icons_chatgpt.png). Was: `assets/icons/clockwork/ab_wind_up.png`: a plain copy of the Great Winder's MEND icon (`ab_mend.png`, the brass wind-up
   key), so the two buttons look the same today. To redraw: the brass wind-up key turning in the back of a small Clock
   Soldier seen from behind, a curved arrow round the key, the same frame, field and size (64x64) as the Clockwork command
   icons.
 - No new strips: an escorting Winder plays his walk, his walk-wind (code-built, see the Winder's walk-wind above) and his
   standing wind.
 ## LONG CHAIN research icon (code, 0.38.19; docs/escapement_research.md)
-- Placeholder command icon drawn in code (CwArt._ability_glyph "research_long_chain": a diamond chain net with brass
+- DONE 0.38.306: assets/icons/clockwork/research_long_chain.png painted. Was: placeholder command icon drawn in code (CwArt._ability_glyph "research_long_chain": a diamond chain net with brass
   weights at its corners over a long spark-coloured arrow on the dark Clockwork tile) until
   `assets/icons/clockwork/research_long_chain.png` is painted (it drops in with no code: the HUD takes the file first).
   Prompt idea for ChatGPT: "64x64 game command icon in the style of the other Clockwork research icons (research_high_leap,

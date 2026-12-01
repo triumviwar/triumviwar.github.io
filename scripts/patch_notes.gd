@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.307", "items": [
+		"The Officer on foot now reloads his pistol in every direction (bite the cartridge, pour, ram, put the ramrod back); he used to stand still between shots.",
+	]},
 	{"v": "0.38.306", "items": [
 		"New painted icons for the Winder's WIND UP (a key turning in a Clock Soldier's back; it was a copy of MEND) and the LONG CHAIN research.",
 	]},
