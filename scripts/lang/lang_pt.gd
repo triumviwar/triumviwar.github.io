@@ -2510,6 +2510,8 @@ const T := {
 	"DOWNLOAD": "BAIXAR",
 	"LATER": "DEPOIS",
 	"Version %s is out (you have %s). Download it and install it over this app to update.": "A versão %s saiu (você tem a %s). Baixe-a e instale por cima deste app para atualizar.",
+	"Version %s is out (you have %s). Reload the page to play it.": "A versão %s saiu (você tem a %s). Recarregue a página para jogá-la.",
+	"RELOAD THE PAGE": "RECARREGAR A PÁGINA",
 	"GAMEPLAY": "JOGO",
 	"DISPLAY": "TELA",
 	"EXPERIMENTAL": "EXPERIMENTAL",

@@ -2,8 +2,9 @@ class_name UpdateCheck
 extends Node
 ## THE NEW-VERSION NOTICE (the owner, 2026-10-31): the Windows program and the Android app look, once a run, at the
 ## version the site serves (version.json, written by the site's build, .github/workflows/web.yml); if it is newer than
-## this copy, the main menu shows a box: a new version is out, with DOWNLOAD (the site's file for this system) and
-## LATER. The web build never asks (the page is always the newest).
+## this copy, the main menu shows a box: a new version is out, with the links (WINDOWS, ANDROID, PLAY ON THE WEB),
+## PATCH NOTES and LATER (owner 2026-12-01: "a new version is out, with the links"). The web build asks too (a browser
+## can keep an old copy of the page): its box has RELOAD THE PAGE (the site's root, which clears the old copies).
 
 ## The site moved (owner 2026-11-13: the organization and repository renamed to triumviwar / triumviwar.github.io):
 ## the new address first, the old one if the new one does not answer (before the rename, or while GitHub moves it).
@@ -20,7 +21,9 @@ static var _req: HTTPRequest
 
 ## Is this a build that can be told to update (the Windows program or the Android app)?
 static func wanted() -> bool:
-	return not OS.has_feature("web") and not OS.has_feature("editor") and FILES.has(OS.get_name())
+	if OS.has_feature("editor"):
+		return false
+	return OS.has_feature("web") or FILES.has(OS.get_name())
 
 
 ## Ask the site once a run; `done` is called when the answer is in (it may never come: no network).

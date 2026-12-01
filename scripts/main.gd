@@ -455,12 +455,13 @@ func show_menu() -> void:
 	# top-right: the flags, small
 	# A NEW VERSION (the Windows program and the Android app; scripts/update_check.gd): asked once a run, the box comes
 	# up when the answer is in
+	# (the answer may come after this page was rebuilt (a resize, the language, a group opened): it goes on the main
+	# menu shown THEN, else it waits for the next time the menu is shown)
+	_main_page = root
 	if UpdateCheck.show_box(version):
 		_update_box(root)
 	else:
-		UpdateCheck.ask(self, func() -> void:
-			if UpdateCheck.show_box(version) and is_instance_valid(root) and root.is_inside_tree() and game == null:
-				_update_box(root))
+		UpdateCheck.ask(self, update_answer)
 	var flags := _flag_row(Vector2(30, 20) if pc else Vector2(40, 27), show_menu)
 	flags.alignment = BoxContainer.ALIGNMENT_END
 	flags.add_theme_constant_override("separation", 4)
@@ -3011,13 +3012,30 @@ func _studio_box(root: Control) -> void:
 
 
 ## The new-version box over the main menu: what's out, DOWNLOAD (opens the site's file in the browser) and LATER.
+var _main_page: Control = null     # the main menu page now on screen (the new-version box goes on it)
+
+
+## The site's answer is in: the box on the main menu if it is the page on screen now (else the next show_menu shows it).
+func update_answer() -> void:
+	if UpdateCheck.show_box(version) and game == null and is_instance_valid(_main_page) and _main_page == menu \
+			and _main_page.is_inside_tree() and _main_page.get_node_or_null("UpdateBox") == null:
+		_update_box(_main_page)
+
+
 func _update_box(root: Control) -> void:
-	var c := CenterContainer.new()
+	# a dim layer: the box is in front of the menu (a tap on the menu behind does nothing until it is closed)
+	var c := ColorRect.new()
+	c.name = "UpdateBox"
+	c.color = Color(0, 0, 0, 0.55)
 	c.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	root.add_child(c)
+	c.move_to_front.call_deferred()        # (over the flags and the corner, added after it)
+	var cc := CenterContainer.new()
+	cc.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	c.add_child(cc)
 	var p := PanelContainer.new()
 	p.custom_minimum_size = Vector2(440, 0)
-	c.add_child(p)
+	cc.add_child(p)
 	var v := VBoxContainer.new()
 	v.add_theme_constant_override("separation", 12)
 	p.add_child(v)
@@ -3025,6 +3043,8 @@ func _update_box(root: Control) -> void:
 	h.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	v.add_child(h)
 	var msg := "Version %s is out (you have %s). Download it and install it over this app to update." if OS.get_name() == "Android" else "Version %s is out (you have %s). Download it and replace this copy to update."
+	if OS.has_feature("web"):
+		msg = "Version %s is out (you have %s). Reload the page to play it."
 	var t := UiStyle.text(Loc.t(msg) % [UpdateCheck.latest, version], 18, UiStyle.TEXT, HORIZONTAL_ALIGNMENT_CENTER)
 	t.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	t.custom_minimum_size = Vector2(400, 0)
@@ -3033,16 +3053,44 @@ func _update_box(root: Control) -> void:
 	row.alignment = BoxContainer.ALIGNMENT_CENTER
 	row.add_theme_constant_override("separation", 12)
 	v.add_child(row)
-	var dl := _button("DOWNLOAD", func() -> void:
-		OS.shell_open(UpdateCheck.download_url()))
-	UiStyle.primary(dl)
-	dl.custom_minimum_size = Vector2(180, 50)
-	row.add_child(dl)
+	# the links (owner 2026-12-01: "a new version is out, with the links"): this system's file first and lit
+	for opt in [["WINDOWS", "Windows"], ["ANDROID", "Android"]]:
+		var sys: String = opt[1]
+		var b := _button(opt[0], func() -> void: OS.shell_open(UpdateCheck.file_url(sys)))
+		b.custom_minimum_size = Vector2(150, 50)
+		if OS.get_name() == sys:
+			UiStyle.primary(b)
+			row.add_child(b)
+			row.move_child(b, 0)
+		else:
+			row.add_child(b)
+	var web: Button
+	if OS.has_feature("web"):
+		# in the browser the page itself is the old copy: the site's root clears the old copies and opens the newest
+		web = _button("RELOAD THE PAGE", func() -> void:
+			JavaScriptBridge.eval("location.href = %s;" % JSON.stringify(UpdateCheck.from_site + "?t=%d" % Time.get_unix_time_from_system())))
+		UiStyle.primary(web)
+	else:
+		web = _button("PLAY ON THE WEB", func() -> void: OS.shell_open(UpdateCheck.from_site))
+	web.custom_minimum_size = Vector2(190, 50)
+	row.add_child(web)
+	if OS.has_feature("web"):
+		row.move_child(web, 0)
+	var row2 := HBoxContainer.new()
+	row2.alignment = BoxContainer.ALIGNMENT_CENTER
+	row2.add_theme_constant_override("separation", 12)
+	v.add_child(row2)
+	var notes := _button("PATCH NOTES", func() -> void:
+		UpdateCheck.dismissed = true
+		show_patch_notes(true))
+	notes.custom_minimum_size = Vector2(170, 46)
+	row2.add_child(notes)
 	var later := _button("LATER", func() -> void:
 		UpdateCheck.dismissed = true
 		c.queue_free())
-	later.custom_minimum_size = Vector2(140, 50)
-	row.add_child(later)
+	later.custom_minimum_size = Vector2(140, 46)
+	row2.add_child(later)
+	p.custom_minimum_size = Vector2(560, 0)
 
 
 ## The three flags in the top-right corner of a menu page.

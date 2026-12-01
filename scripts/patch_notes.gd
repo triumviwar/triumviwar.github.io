@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.302", "items": [
+		"The new-version box comes up again when the game opens (the answer from the site could arrive after the menu was redrawn and was lost). It now has the links: Windows, Android, Play on the web, Patch notes. In the browser it offers to reload the page when an old copy is showing.",
+	]},
 	{"v": "0.38.301", "items": [
 		"Phones: drop-down menus (the tournament room's and every other) now take a tap on a choice, number boxes step with their arrows, and every text box opens the keyboard.",
 	]},
