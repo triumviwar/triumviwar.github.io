@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.306": ["Nuevos iconos pintados para DAR CUERDA del Enrollador (una llave girando en la espalda de un Soldado-Reloj; era una copia de REPARAR) y para la investigación CADENA LARGA."],
 	"0.38.305": ["La Ballesta de Resorte se rompe mirando hacia donde miraba: muertes propias al norte, noreste, este y sur (todas usaban la imagen del sureste)."],
 	"0.38.304": ["El Búho de Cuerda volando al noreste ya no gira al este en un cuadro del aleteo (alas arriba, en el mismo ángulo que el resto)."],
 	"0.38.303": ["Arte nueva: el botón REUNIR de la Nidada (un raptor y una marca de olor, sin el tótem de calavera), el galope propio del Coracero hacia el noreste (usaba la vista de espaldas) y la manta de la silla del Jinete queda en el color del equipo mientras monta."],

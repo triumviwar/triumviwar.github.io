@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.306": ["Novos ícones pintados para DAR CORDA do Corda-Dor (uma chave girando nas costas de um Soldado-Relógio; era uma cópia de CONSERTAR) e para a pesquisa CORRENTE LONGA."],
 	"0.38.305": ["A Balista de Mola se desfaz virada para onde estava: mortes próprias para norte, nordeste, leste e sul (todas usavam a imagem do sudeste)."],
 	"0.38.304": ["A Coruja de Corda voando para o nordeste não vira mais para leste num quadro do bater de asas (asas para cima, no mesmo ângulo do resto)."],
 	"0.38.303": ["Arte nova: o botão REUNIR da Ninhada (um raptor e uma marca de cheiro, sem o totem de caveira), o galope do Couraceiro para o nordeste (usava a vista de costas) e a manta da sela do Cavaleiro fica na cor do time enquanto ele monta."],

@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.306", "items": [
+		"New painted icons for the Winder's WIND UP (a key turning in a Clock Soldier's back; it was a copy of MEND) and the LONG CHAIN research.",
+	]},
 	{"v": "0.38.305", "items": [
 		"The Spring Ballista breaks apart facing the way it faced: its own deaths facing north, north-east, east and south (all used the south-east picture).",
 	]},
