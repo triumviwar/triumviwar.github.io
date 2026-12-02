@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.322": ["A Mola Real é construída pelo seu caixote em etapas pintadas: os braços de latão erguem a mola enrolada até o anel da base, levantam o barril em volta dela com a escotilha e depois assentam o topo em cúpula e a tampa de dar corda."],
 	"0.38.321": ["A Prensa de Engrenagens é construída pelo seu caixote em etapas pintadas: os braços de latão erguem as colunas vermelhas e de ferro, penduram a cabeça da prensa e depois aparafusam a travessa."],
 	"0.38.320": ["O Regulador é construído pelo seu caixote em etapas pintadas: os braços de latão colocam o painel de trás da caixa, encaixam o pêndulo e depois baixam o topo em cúpula."],
 	"0.38.319": ["A Torre do Relógio é construída pelo seu caixote em etapas pintadas: os braços de latão assentam a base de pedra, erguem a armação e seguram o mostrador do relógio, depois levantam a agulha da torre até o lugar (a terceira etapa fica até terminar)."],

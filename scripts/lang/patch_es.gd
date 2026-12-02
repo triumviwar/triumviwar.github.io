@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.322": ["El Muelle Real lo construye su cajón en etapas pintadas: los brazos de latón suben el muelle enrollado a su anillo de base, levantan el barril a su alrededor con el ojo de buey y luego colocan la tapa en cúpula y el tapón de dar cuerda."],
 	"0.38.321": ["La Prensa de Engranajes la construye su cajón en etapas pintadas: los brazos de latón levantan las columnas rojas y de hierro, cuelgan el cabezal de la prensa y luego atornillan el travesaño."],
 	"0.38.320": ["El Regulador lo construye su cajón en etapas pintadas: los brazos de latón colocan el panel trasero de la caja, meten el péndulo y luego bajan la tapa en cúpula."],
 	"0.38.319": ["La Torre del Reloj la construye su cajón en etapas pintadas: los brazos de latón asientan la base de piedra, levantan el armazón y sostienen la esfera del reloj, luego suben la aguja de la torre a su sitio (la tercera etapa se queda hasta terminar)."],
