@@ -10,13 +10,20 @@
 //   seen <report id>                  mark a report as looked at
 //   player <steamid64>                rating, matches (with their replays), reports, bans, appeals
 //   appeals                           what banned players wrote (POST /appeal)
-//   season new "<name>"               start a new season (ratings carry over halfway to 1500)
+//   season new "<name>" [--ends YYYY-MM-DD]   start a new season (ratings carry over halfway to 1500)
+//   season ends YYYY-MM-DD            set when the current season is planned to end (shown in the game)
+//   player-reports [--all]            what players reported about each other (REPORT A PLAYER), newest first
+//   player-seen <id>                  mark a player's report as looked at
+//   backup [<file>]                   a consistent copy of the database now (default: <data>/backups/ladder-manual-<time>.db)
+//   check                             the database's own check, its schema version and counts
+// The database: --db <file>, else LADDER_DB, else <LADDER_DATA>/ladder.db (the same settings as the ladder: config.mjs;
+// --env-file ladder.env reads them from the server's settings file).
 import path from "node:path";
-import { fileURLToPath } from "node:url";
+import fs from "node:fs";
 import { openStore, now } from "./store.mjs";
+import { loadConfig } from "./config.mjs";
 import { steamConfig, steamReady, steamGameBan, steamGameUnban } from "./steam.mjs";
 
-const HERE = path.dirname(fileURLToPath(import.meta.url));
 const argv = process.argv.slice(2);
 const flag = (k) => argv.includes("--" + k);
 const opt = (k, d) => { const i = argv.indexOf("--" + k); return i >= 0 && i + 1 < argv.length ? argv[i + 1] : d; };
@@ -25,7 +32,8 @@ for (let i = 0; i < argv.length; i++) {
   if (argv[i].startsWith("--")) { if (!["steam", "all", "delay"].includes(argv[i].slice(2))) i++; continue; }
   words.push(argv[i]);
 }
-const store = openStore(opt("db", process.env.LADDER_DB || path.join(HERE, "data", "ladder.db")));
+const CFG = loadConfig(argv);
+const store = openStore(CFG.db);
 const when = (t) => (t ? new Date(t * 1000).toISOString().slice(0, 16).replace("T", " ") : "for good");
 const isSid = (s) => /^7656119\d{10}$/.test(String(s));
 const die = (m) => { console.error(m); process.exit(1); };
@@ -36,6 +44,7 @@ switch (cmd) {
     if (!isSid(a1)) die("ban <steamid64> --reason ...");
     const reason = opt("reason", ""); if (!reason) die("a ban needs --reason");
     const days = Number(opt("days", 0));
+    if (!Number.isFinite(days) || days < 0) die("--days must be a number of days");
     const b = store.ban(a1, reason, opt("evidence", ""), days, process.env.USER || "admin", flag("steam"));
     console.log(`banned ${a1} ${days > 0 ? "until " + when(b.until) : "for good"}: ${reason}`);
     if (flag("steam")) {
@@ -74,17 +83,41 @@ switch (cmd) {
       console.log(`  ${m.id} ${when(m.created)} ${m.state} ${m.outcome || ""}${m.outcome === "win" ? (m.winner === seat ? " (won)" : " (lost)") : ""} ${m.map} ${Math.round(m.length || 0)}s ${d ? (d > 0 ? "+" : "") + Math.round(d) : ""} replay ${m.replay || "-"}`);
     }
     for (const x of store.reportsOf(a1)) console.log(`  report #${x.id}${x.flagged ? " flagged" : ""} ${x.match}: impossible ${x.impossible}, foreign ${x.foreign_units}, flood ${x.flood}  ${x.detail}`);
+    for (const x of store.playerReportsAgainst(a1)) console.log(`  reported by ${x.by_sid} in ${x.match} (${when(x.created)}): ${x.reason} ${x.text || ""}`);
     for (const b of store.bans(true).filter((b) => b.sid === a1)) console.log(`  ban ${when(b.created)} -> ${b.until ? when(b.until) : "for good"}${b.lifted ? " lifted" : ""}: ${b.reason} [${b.evidence}]`);
     break;
   }
   case "appeals":
     for (const x of store.appeals()) console.log(`#${x.id} ${x.sid} ${when(x.created)} ${x.state}: ${x.text}`);
     break;
-  case "season":
-    if (a1 !== "new" || !a2) die('season new "<name>"');
-    console.log("new season:", store.newSeason(a2).name);
+  case "season": {
+    const day = (s) => { const t = Date.parse(String(s) + "T00:00:00Z"); if (!Number.isFinite(t)) die("a date is YYYY-MM-DD"); return Math.floor(t / 1000); };
+    if (a1 === "new" && a2) {
+      const s = store.newSeason(a2, opt("ends", "") ? day(opt("ends", "")) : null);
+      console.log(`new season: ${s.name}${s.ends ? ", ends " + when(s.ends) : ""}`);
+    } else if (a1 === "ends" && a2) console.log(`${store.setSeasonEnd(day(a2)).name} ends ${when(day(a2))}`);
+    else die('season new "<name>" [--ends YYYY-MM-DD]  |  season ends YYYY-MM-DD');
     break;
+  }
+  case "player-reports":
+    for (const r of store.playerReports(flag("all")))
+      console.log(`#${r.id} ${when(r.created)} ${r.by_sid} reported ${r.sid} in ${r.match}: ${r.reason}${r.text ? ' "' + r.text + '"' : ""}${r.seen ? " (seen)" : ""}`);
+    break;
+  case "player-seen": store.markPlayerReportSeen(Number(a1)); console.log("ok"); break;
+  case "backup": {
+    const f = a1 || path.join(CFG.backups, `ladder-manual-${new Date().toISOString().slice(0, 16).replace(/[-:]/g, "").replace("T", "-")}.db`);
+    fs.mkdirSync(path.dirname(path.resolve(f)), { recursive: true });
+    store.backup(path.resolve(f));
+    console.log(`backed up to ${path.resolve(f)} (${fs.statSync(path.resolve(f)).size} bytes)`);
+    break;
+  }
+  case "check": {
+    const ok = store.check();
+    console.log(`database ${CFG.db}: ${ok ? "OK" : "DAMAGED (restore the newest backup: docs/ranked_ladder.md)"}`, JSON.stringify(store.stats()));
+    if (!ok) process.exit(1);
+    break;
+  }
   default:
-    console.log("commands: ban, unban, bans, reports, seen, player, appeals, season new (see the top of tools/ladder/admin.mjs)");
+    console.log("commands: ban, unban, bans, reports, seen, player, player-reports, player-seen, appeals, season new, season ends, backup, check (see the top of tools/ladder/admin.mjs)");
 }
 void now;
