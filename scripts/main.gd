@@ -3487,6 +3487,11 @@ func start(cfg: Dictionary = {}) -> void:
 	if not cfg.has("gear_turn") and not watching and not cfg.has("resume"):
 		cfg["gear_turn"] = Settings.gear_turn
 	Defs.gear_turn = bool(cfg.get("gear_turn", false))
+	# GEAR LINKS (docs/clockwork_gear_links.md): the match's own rule, kept in its setup like the turning gears (a setup from
+	# before it existed: off; `-- gearlinks:off` turns it off for a study)
+	if not cfg.has("gear_links") and not watching and not cfg.has("resume"):
+		cfg["gear_links"] = not OS.get_cmdline_user_args().has("gearlinks:off")
+	Defs.gear_links = bool(cfg.get("gear_links", false))
 	# (THE GROUND SYSTEM and NO FARM/PRESS LIMIT, experiments until 0.38.11, were reverted by the owner 2026-11-15: an old
 	# setup's "ground" / "ground_nocap" is ignored, a saved match or replay with them plays the original economy;
 	# docs/eco_revert_prologue.md)

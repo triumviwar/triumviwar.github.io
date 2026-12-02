@@ -443,7 +443,7 @@ func _late_hi(from: int) -> void:
 
 func _guest_cfg(cfg: Dictionary, team: int) -> Dictionary:
 	var c := {"map": cfg["map"], "seed": cfg["seed"], "slots": []}
-	for k in ["gear_turn"]:
+	for k in ["gear_turn", "gear_links"]:
 		if cfg.has(k):
 			c[k] = cfg[k]
 	if cfg.has("campaign"):

@@ -27,6 +27,7 @@ func _initialize() -> void:
 
 
 func _run() -> void:
+	Defs.gear_links = false          # (the level rule for the rings alone: CLIFF SHAFTS link two levels on purpose, tools/test_gear_links.gd)
 	var g := U.make(root)
 	await process_frame
 	await process_frame

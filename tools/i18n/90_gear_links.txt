@@ -1,0 +1,45 @@
+# GEAR LINKS (owner, 2026-12-02; docs/clockwork_gear_links.md): LINKED CLOCKTOWERS and CLIFF SHAFTS.
+
+> LINKS BY SHAFT
+pt LIGA POR EIXO
+es ENLAZA POR EJE
+
+> SHAFT LINKS
+pt EIXO LIGA
+es EJE ENLAZA
+
+> SHAFT WAITS
+pt EIXO ESPERA
+es EJE ESPERA
+
+> LINK BROKEN
+pt LIGAÇÃO PARTIDA
+es ENLACE ROTO
+
+> LINKED +%d%%
+pt LIGADA +%d%%
+es ENLAZADO +%d%%
+
+> JOINS %d TOWERS +%d%%
+pt JUNTA %d TORRES +%d%%
+es UNE %d TORRES +%d%%
+
+> +%d%% · %d TOWERS LINKED
+pt +%d%% · %d TORRES LIGADAS
+es +%d%% · %d TORRES ENLAZADAS
+
+> 1 TOWER: LINK ANOTHER FOR +%d%%
+pt 1 TORRE: LIGUE OUTRA PARA +%d%%
+es 1 TORRE: ENLAZA OTRA PARA +%d%%
+
+> LINKED +%d%%: %d Clocktowers in its gear network
+pt LIGADA +%d%%: %d Torres do Relógio na sua rede de engrenagens
+es ENLAZADO +%d%%: %d Torres del Reloj en su red de engranajes
+
+> LINKED CLOCKTOWERS: %d Clocktowers in one gear network: everything in it works %d%% faster (at most %d%%).
+pt TORRES LIGADAS: %d Torres do Relógio numa só rede de engrenagens: tudo nela trabalha %d%% mais rápido (no máximo %d%%).
+es TORRES ENLAZADAS: %d Torres del Reloj en una sola red de engranajes: todo en ella trabaja un %d%% más rápido (como mucho un %d%%).
+
+> LINKED CLOCKTOWERS: link this gear network to another Clocktower's (a chain of rings, or a shaft down a cliff) and everything in it works %d%% faster.
+pt TORRES LIGADAS: ligue esta rede de engrenagens à de outra Torre do Relógio (uma corrente de anéis, ou um eixo descendo um penhasco) e tudo nela trabalha %d%% mais rápido.
+es TORRES ENLAZADAS: enlaza esta red de engranajes con la de otra Torre del Reloj (una cadena de anillos, o un eje bajando un acantilado) y todo en ella trabaja un %d%% más rápido.
