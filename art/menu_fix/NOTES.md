@@ -12,7 +12,7 @@ winding key cut from the round-2 ChatGPT repaint (tools/menu_fix_backs.py); thos
 ## Every unit on the menu (owner 2026-12-02: "the brass serpent and the crown band to the main menu still, all units should be there")
 
 Two crop repaints, blended in by tools/menu_fix_composite.py like the others (save ChatGPT's answer as
-art/menu_fix/<name>_fixed.png, then run the script AND THEN `python3 tools/art/brood_green.py --only assets/menu/battle.jpg --from-file`: the script rebuilds from battle_full.png, which still has the Brood's red spines). The crops are cut from the CURRENT painting (assets/menu/battle.jpg).
+art/menu_fix/<name>_fixed.png, then `python3 tools/menu_fix_composite.py --onto <name>`: it lays the repaint onto the painting as shipped. Never run the script without --onto now: a full rebuild from battle_full.png loses the later passes, the Brood's green spines among them). The crops are cut from the CURRENT painting (assets/menu/battle.jpg).
 
 ### g1_band: the Crown's marching band (box 60,420 to 560,760)
 Attach: art/menu_fix/g1_band_crop.png, docs/redraw_refs/menu_all_units/crown_band_ref.png

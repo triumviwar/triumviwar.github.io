@@ -2,7 +2,7 @@
 Each art/menu_fix/<name>_fixed.png is the repaint of the crop boxes.json[<name>] of art/menu_fix/battle_full.png (the
 original). It is scaled to the box, colour-matched to the original crop (per-channel mean/std on the outer ring, so the
 light stays the painting's), and laid in with a feathered edge (FEATHER px fading to the original) so no seam shows.
-boxes.json "_erase_lines": [x0, y0, x1, y1, width] strokes inpainted afterwards (a stray sword). Writes assets/menu/battle.jpg.  python3 tools/menu_fix_composite.py [--preview DIR]"""
+--onto a,b lays only those onto the current battle.jpg (use it for new crops). boxes.json "_erase_lines": [x0, y0, x1, y1, width] strokes inpainted afterwards (a stray sword). Writes assets/menu/battle.jpg.  python3 tools/menu_fix_composite.py [--preview DIR]"""
 import json
 import os
 import sys
@@ -15,11 +15,20 @@ FEATHER = 28
 
 
 def main():
-    base = Image.open(os.path.join(D, "battle_full.png")).convert("RGB")
-    out = np.asarray(base).astype(float)
     boxes = json.load(open(os.path.join(D, "boxes.json")))
-    used = []
     erase = boxes.pop("_erase_lines", [])
+    if "--onto" in sys.argv:
+        # lay only the named repaints onto the CURRENT painting (assets/menu/battle.jpg): the rebuild from
+        # battle_full.png no longer gives back the painting as shipped (later passes such as the Brood's green
+        # spines changed it), so new crops are added this way: python3 tools/menu_fix_composite.py --onto g1_band
+        names = sys.argv[sys.argv.index("--onto") + 1].split(",")
+        base = Image.open("assets/menu/battle.jpg").convert("RGB")
+        boxes = {n: boxes[n] for n in names}
+        erase = []
+    else:
+        base = Image.open(os.path.join(D, "battle_full.png")).convert("RGB")
+    out = np.asarray(base).astype(float)
+    used = []
     for name, b in boxes.items():
         p = os.path.join(D, name + "_fixed.png")
         if not os.path.exists(p):
