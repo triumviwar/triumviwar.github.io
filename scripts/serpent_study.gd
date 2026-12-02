@@ -68,6 +68,19 @@ static func keep_on(team := -1) -> bool:
 	return _sw("keep", team)
 
 
+## (serpent-balance, `serpfeed`) the computer FEEDS its Serpents: in the first games of the balance study almost no Serpent
+## ever reached serpgrow's 12 gears (the Heavy Works built a gear only when its queue was empty and 400 cogs were spare,
+## so Pendulums and Ballistas in its queue held the gears back for good). With serpfeed: a gear is queued behind one
+## other job, with FEED_CAP cogs spare, small gears only (the study: big ones cost three times as much for twice the
+## health and make it crawl), up to FEED_STORE in store.
+const FEED_CAP := 120
+const FEED_STORE := 3
+
+
+static func feed_on(team := -1) -> bool:
+	return _sw("feed", team)
+
+
 ## A Defs.SERPENT number, or its `serpbal:<n>` version.
 const BAL := {
 	1: {"bite_base": 8.0, "bite_per_w": 2.0},
@@ -76,19 +89,25 @@ const BAL := {
 	4: {"bite_base": 6.0, "bite_per_w": 1.6},
 }
 static var _bal := -1
+static var _bal_team := -1      # (serpent-balance) `serpbal:<n>:t<side>`: the version for that side only (a mirror's)
 
 
-static func bal() -> int:
+static func bal(team := -1) -> int:
 	if _bal < 0:
 		_bal = 0
 		for a in OS.get_cmdline_user_args():
 			if a.begins_with("serpbal:"):
-				_bal = int(a.substr(8))
+				var p := a.substr(8).split(":")
+				_bal = int(p[0])
+				if p.size() > 1 and p[1].begins_with("t"):
+					_bal_team = int(p[1].substr(1))
+	if _bal_team >= 0 and team != _bal_team:
+		return 0
 	return _bal
 
 
-static func v(key: String) -> float:
-	var b := bal()
+static func v(key: String, team := -1) -> float:
+	var b := bal(team)
 	if b > 0 and BAL.has(b) and (BAL[b] as Dictionary).has(key):
 		return float(BAL[b][key])
 	match key:
