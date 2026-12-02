@@ -262,9 +262,23 @@ func _lay_pieces(p: Dictionary) -> void:
 		# stood, test_ai_expand_wall)
 		keep = ai._first_econ_cost() if _farm_first() else 0
 	var foe: Vector2 = p["foe"]
-	todo.sort_custom(func(a, b) -> bool: return Vector2(a[1]).distance_to(foe) < Vector2(b[1]).distance_to(foe))
-	# gates first (the way out), then the cells nearest the enemy
-	todo.sort_custom(func(a, b) -> bool: return a[0] == "gate" and b[0] != "gate")
+	if fair:
+		# gates first (the way out), then the cells nearest the enemy, ties in our start's reading order (one sort: two
+		# unstable sorts left the order of equals to the map's frame)
+		todo.sort_custom(func(a, b) -> bool:
+			var ga: bool = a[0] == "gate"
+			var gb: bool = b[0] == "gate"
+			if ga != gb:
+				return ga
+			var da := Vector2(a[1]).distance_to(foe)
+			var db := Vector2(b[1]).distance_to(foe)
+			if absf(da - db) > 0.0001:
+				return da < db
+			return _cn_less(a[1], b[1]))
+	else:
+		todo.sort_custom(func(a, b) -> bool: return Vector2(a[1]).distance_to(foe) < Vector2(b[1]).distance_to(foe))
+		# gates first (the way out), then the cells nearest the enemy
+		todo.sort_custom(func(a, b) -> bool: return a[0] == "gate" and b[0] != "gate")
 	var made: Array = []
 	for e in todo:
 		var cost := int(Defs.BUILDINGS[e[0]]["cost"])
@@ -567,6 +581,34 @@ func _near_ramp(c: Vector2i) -> bool:
 const DIRS4 := [Vector2i(1, 0), Vector2i(-1, 0), Vector2i(0, 1), Vector2i(0, -1)]
 
 
+## THE WALL ON A MIRRORED START (crown-spot-study, docs/crown_spot_study.md): the plan's boxes, its "the enemy's home",
+## and every tie (the gate cell, the gate's second cell, the economy's spots, the building slots, the laying order) were
+## taken in the map's own frame, so the wall round a hall on spot B was not the mirror of its twin's on spot A (a cell off,
+## another gate, other slots; on Ashford Crossing's natural even another radius, 13 tiles against 16). Now each is taken in
+## our start's frame (Game.sym_*; spot A's frame for the first start, which plans as it did) and carried back.
+## `-- fairwall:off` plans the old way.
+static var fair := not OS.get_cmdline_user_args().has("fairwall:off")
+
+
+## A cell (a footprint's top-left with `size`) in our start's frame.
+func _cn(c: Vector2i, size := Vector2i.ONE) -> Vector2i:
+	return game.sym_rect(ai.team, c, size) if fair else c
+
+
+## a before b in reading order (rows, then columns) of our start's frame.
+func _cn_less(a: Vector2i, b: Vector2i, size := Vector2i.ONE) -> bool:
+	var x := _cn(a, size)
+	var y := _cn(b, size)
+	return x.y < y.y or (x.y == y.y and x.x < y.x)
+
+
+## DIRS4 as our start's frame turns them (the order ties are met in).
+func _dirs4() -> Array:
+	if not fair:
+		return DIRS4
+	return DIRS4.map(func(d: Vector2i) -> Vector2i: return game.sym_off(ai.team, d))
+
+
 ## Every cell an enemy reaches from its main by land (4 ways), the whole map, with its steps from there:
 ## {"d": steps per map cell (-1 = not reached), "order": the cells (map indices) in the order they were reached,
 ## "walk": 1 where the enemy walks (_foe_walk)}. "order" is empty when no enemy start is known.
@@ -622,13 +664,14 @@ func _foe_reach_walk() -> Dictionary:
 		if not game.hostile(o, ai.team) or game.starts.size() <= o:
 			continue
 		var s: Vector2i = game.starts[o]
+		if fair:
+			s = game.sym_rect(o, s, MapGen.HALL)      # (the box round its hall as its own start's frame lays it)
 		for y in range(s.y - 4, s.y + 9):
-			if y < 0 or y >= H:
-				continue
 			for x in range(s.x - 4, s.x + 10):
-				if x < 0 or x >= W:
+				var sc: Vector2i = game.sym_rect(o, Vector2i(x, y), Vector2i.ONE) if fair else Vector2i(x, y)
+				if sc.x < 0 or sc.x >= W or sc.y < 0 or sc.y >= H:
 					continue
-				var i := y * W + x
+				var i: int = sc.y * W + sc.x
 				if d[i] < 0 and walk[i] == 1:
 					d[i] = 0
 					q.append(i)
@@ -913,11 +956,17 @@ func _main_zone_walk() -> Dictionary:
 	if game.starts.size() <= ai.team:
 		return out
 	var home: Vector2i = game.starts[ai.team] + Vector2i(2, 2)
+	if fair:
+		home = game.sym_rect(ai.team, game.sym_rect(ai.team, game.starts[ai.team], MapGen.HALL) + Vector2i(2, 2), Vector2i.ONE)
+	var hn := _cn(home)
 	var h0 := int(game.height[game.idx(home)])
 	var plateau := {}
 	var q: Array = []
 	var ground := func(c: Vector2i) -> bool:
-		if not game.in_map(c) or absi(c.x - home.x) > 30 or absi(c.y - home.y) > 30:
+		if not game.in_map(c):
+			return false
+		var cn := _cn(c)
+		if absi(cn.x - hn.x) > 30 or absi(cn.y - hn.y) > 30:
 			return false
 		var i: int = game.idx(c)
 		return game.solid[i] != 1 and game.cliff[i] == 0 and game.ramp[i] == 0 and int(game.height[i]) == h0
@@ -975,7 +1024,11 @@ func _main_zone_walk() -> Dictionary:
 
 func _is_foe_home(c: Vector2i) -> bool:
 	for o in game.n_players():
-		if game.hostile(o, ai.team) and game.starts.size() > o and Vector2(c).distance_to(Vector2(game.starts[o])) < 8.0:
+		if not game.hostile(o, ai.team) or game.starts.size() <= o:
+			continue
+		var cc: Vector2i = game.sym_rect(o, c, Vector2i.ONE) if fair else c        # (in its own start's frame: the first start's measure)
+		var so: Vector2i = game.sym_rect(o, game.starts[o], MapGen.HALL) if fair else game.starts[o]
+		if Vector2(cc).distance_to(Vector2(so)) < 8.0:
 			return true
 	return false
 
@@ -1079,7 +1132,12 @@ func plan_for(cell: Vector2i, h: Building = null) -> Dictionary:
 	var nf := 0
 	for o in game.n_players():
 		if game.hostile(o, ai.team) and game.starts.size() > o:
-			foe_at += Vector2(game.starts[o])
+			if fair:
+				# (its start's corner as our start's frame reads it, carried back)
+				var so := Vector2(game.sym_rect(ai.team, game.starts[o], MapGen.HALL))
+				foe_at += game.sym_pt(ai.team, so * Defs.TILE) / Defs.TILE
+			else:
+				foe_at += Vector2(game.starts[o])
 			nf += 1
 	p["foe"] = foe_at / maxf(1.0, float(nf))
 	if ex.is_empty():
@@ -1204,7 +1262,7 @@ func plan_for(cell: Vector2i, h: Building = null) -> Dictionary:
 				if not placeable[id]:
 					continue
 				var sc := float(cov) * 10.0 - float(co[2]) - float(sz.x * sz.y) * 0.5
-				if sc > pick_score:
+				if sc > pick_score or (fair and sc == pick_score and String(pick["kind"]) == kind and _cn_less(co[0], pick["cell"], sz)):
 					pick_score = sc
 					pick = {"cell": co[0], "size": sz, "kind": kind, "cov": cov}
 		rnd += 1
@@ -1275,7 +1333,14 @@ func _pack_cells(cell: Vector2i, hsize: Vector2i, inside_cells: PackedInt32Array
 		var half := Vector2(size) * 0.5
 		for i in keys.size():
 			key[i] = (Vector2(keys[i]) + half).distance_squared_to(hc)
-		order.sort_custom(func(a: int, b: int) -> bool: return key[a] < key[b])
+		if fair:
+			# (ties in our start's reading order of the footprint: the inside's order is the flood's, the map's frame)
+			order.sort_custom(func(a: int, b: int) -> bool:
+				if key[a] != key[b]:
+					return key[a] < key[b]
+				return _cn_less(keys[a], keys[b], size))
+		else:
+			order.sort_custom(func(a: int, b: int) -> bool: return key[a] < key[b])
 		for oi in order:
 			var tl: Vector2i = keys[oi]
 			if (Vector2(tl) + half).distance_to(hc) > float(Defs.ECON_RANGE) - 0.5:
@@ -1333,13 +1398,15 @@ func _gate_by_ramp(ex: Array, ex_set: Dictionary, foot: Dictionary, foe: Diction
 			continue
 		var f: float = float(fd[game.idx(c)]) if not fd.is_empty() and fd[game.idx(c)] >= 0 else 1e6
 		var sc: float = f * 10.0 + float(v - best_r)
-		if sc < bs or (sc == bs and (c.x < best.x or (c.x == best.x and c.y < best.y))):
+		var cn := _cn(c)
+		var bn := _cn(best)
+		if sc < bs or (sc == bs and (cn.x < bn.x or (cn.x == bn.x and cn.y < bn.y))):
 			bs = sc
 			best = c
 	var out: Array = [best]
 	var nb := Vector2i(-1, -1)
 	var nd := 1 << 30
-	for dd in DIRS4:
+	for dd in _dirs4():
 		var n: Vector2i = best + dd
 		if ex_set.has(n) and rd[game.idx(n)] >= 0 and rd[game.idx(n)] < nd:
 			nd = rd[game.idx(n)]
@@ -1372,7 +1439,7 @@ func _gate_cells(ex: Array, ex_set: Dictionary, cell: Vector2i, hsize: Vector2i,
 	var d: Dictionary = foe if not foe.is_empty() else {}
 	if foe.is_empty():
 		# (our own steps, only where they are asked: the ways-in cells and the cells beside them)
-		var wd := _walk_steps(Vector2i(main_at))
+		var wd := _walk_steps(Vector2i(main_at)) if not fair else _walk_steps_from(_box11(Vector2i(game.sym_pt(ai.team, main_at * Defs.TILE) / Defs.TILE)))
 		for c in ex:
 			for n in [c, c + DIRS4[0], c + DIRS4[1], c + DIRS4[2], c + DIRS4[3]]:
 				if game.in_map(n) and wd[game.idx(n)] >= 0:
@@ -1383,13 +1450,13 @@ func _gate_cells(ex: Array, ex_set: Dictionary, cell: Vector2i, hsize: Vector2i,
 		var v: float = float(d.get(c, INF))
 		if v == INF:
 			v = 100000.0 + Vector2(c).distance_to(main_at)
-		if v < bd:
+		if v < bd or (fair and v == bd and _cn_less(c, best)):
 			bd = v
 			best = c
 	var out: Array = [best]
 	var nb := Vector2i(-1, -1)
 	var nd := INF
-	for dd in DIRS4:
+	for dd in _dirs4():
 		var n: Vector2i = best + dd
 		if ex_set.has(n) and float(d.get(n, 1e9)) < nd:
 			nd = float(d.get(n, 1e9))
@@ -1419,6 +1486,15 @@ func _walk_dist(from: Vector2i) -> Dictionary:
 				d[n] = float(d[c]) + 1.0
 				q.append(n)
 	return d
+
+
+## (fair) the 11 x 11 seed box round a cell of our start's frame (from.x - 5 .. + 5), carried back.
+func _box11(from: Vector2i) -> Array:
+	var seeds: Array = []
+	for y in range(from.y - 5, from.y + 6):
+		for x in range(from.x - 5, from.x + 6):
+			seeds.append(game.sym_rect(ai.team, Vector2i(x, y), Vector2i.ONE))
+	return seeds
 
 
 ## _walk_dist as map arrays: steps per map cell, -1 where not reached. (0.28.1: the Dictionary of the whole map took
