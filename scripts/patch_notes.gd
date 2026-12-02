@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.319", "items": [
+		"The Clocktower is built by its crate in painted stages: the brass arms set the stone base, raise the frame and hold the clock face up, then lift the spire into place (the third stage stays until it finishes).",
+	]},
 	{"v": "0.38.318", "items": [
 		"CLOCKWORK BASES WANT TO CONNECT (docs/clockwork_gear_links.md). LINKED CLOCKTOWERS: every Clocktower joined into one gear network makes everything in it work 5% faster (cogs, Tension, training, research; at most 10%, at 3 Clocktowers); the rings of a linked network turn faster, the placing ghost says LINKED +5% or JOINS 2 TOWERS +5%, the card and the GEAR VIEW say it. CLIFF SHAFTS: a Clockwork building at a cliff edge shows an upright shaft with two gears in its ghost, reaching the ground below (or above); it is built, free, as soon as a Clockwork building of yours stands on the other level within reach of its bottom gear, and joins the two networks; you may now build on the other level where your ring reaches a waiting shaft's gear. Lose either end and it breaks (LINK BROKEN). The computer links its Clocktowers too. Stand-in art.",
 	]},

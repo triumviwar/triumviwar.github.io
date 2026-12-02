@@ -55,6 +55,8 @@ static func apply(b: Building, state: String) -> bool:
 		_drop_arms(b)
 		return false
 	var n := stage_of(b.progress)
+	if n == 4 and CwBuildBoxData.PAINTED.has(b.kind):
+		n = 3   # painted stages: the third (nearly whole, the arms on the last piece) stays to the end, not the old scaffold
 	if n < 4:
 		var t := Game.tex(stage_path(b.kind, n))
 		if t:

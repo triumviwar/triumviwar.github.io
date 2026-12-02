@@ -68,10 +68,12 @@ func _run() -> void:
 		for p in [0.05, 0.4, 0.7, 0.9]:
 			_at(b, p)
 			seen.append(_path(b))
-		check("%s: stages 1, 2, 3, then the construction sprite" % k,
-			seen == [CwBuildBox.stage_path(k, 1), CwBuildBox.stage_path(k, 2), CwBuildBox.stage_path(k, 3), con], str(seen))
-		check("%s: drawn whole on the construction sprite's anchor" % k,
-			not b.sprite.region_enabled and b.sprite.offset == Building.body_offset(k, con_tex))
+		# a painted kind keeps its third stage to the end; a stand-in ends on the construction sprite
+		var last: String = CwBuildBox.stage_path(k, 3) if CwBuildBoxData.PAINTED.has(k) else con
+		check("%s: stages 1, 2, 3, then %s" % [k, "stage 3 again" if last != con else "the construction sprite"],
+			seen == [CwBuildBox.stage_path(k, 1), CwBuildBox.stage_path(k, 2), CwBuildBox.stage_path(k, 3), last], str(seen))
+		check("%s: drawn whole, feet on the construction sprite's ground line" % k,
+			not b.sprite.region_enabled and b.sprite.offset == Building.body_offset(k, b.sprite.texture))
 		check("%s: the crate's arms are up while it builds" % k, b.get_node_or_null("CwBuildArms") != null)
 		_at(b, 0.4)
 	# ---- a save and load mid-build keeps the stage

@@ -61,13 +61,13 @@ def main():
     s = CW / float(max(c.width for c in crops))
     out = os.path.join(ROOT, "assets", "buildings", "build_box")
     os.makedirs(out, exist_ok=True)
+    crops = [c.resize((max(1, round(c.width * s)), max(1, round(c.height * s))), Image.LANCZOS) for c in crops]
+    # a stage taller than the construction sprite grows its canvas upward (the sprite is anchored by its feet:
+    # Building.body_offset), so nothing is cut
+    TH = max([CH] + [c.height for c in crops])
     for i, c in enumerate(crops):
-        c = c.resize((max(1, round(c.width * s)), max(1, round(c.height * s))), Image.LANCZOS)
-        if c.height > CH:
-            print("stage %d is taller than the construction sprite: its top is cut (%d > %d)" % (i + 1, c.height, CH))
-            c = c.crop((0, c.height - CH, c.width, c.height))
-        canvas = Image.new("RGBA", (CW, CH), (0, 0, 0, 0))
-        canvas.alpha_composite(c, ((CW - c.width) // 2, CH - c.height))
+        canvas = Image.new("RGBA", (CW, TH), (0, 0, 0, 0))
+        canvas.alpha_composite(c, ((CW - c.width) // 2, TH - c.height))
         canvas.save(os.path.join(out, "%s_%d.png" % (a.kind, i + 1)))
     print("wrote", a.kind, "stages 1-%d" % len(crops))
     if not a.no_arms:
