@@ -198,6 +198,16 @@ win-rate studies.
 - Everything else the earlier spot studies fixed stays as it was (the starts, the pathfinder, the Brood's sums, the
   computers' anchor).
 
+## Tests
+
+On this branch: test_start_layout (every map, faction and player count: PASS), test_expansion_spots, test_ai_expand_wall,
+test_ai_expand, test_ai_scout, test_ai_scout_defence, test_ai_scout_sentry, test_ai_scout_threat, test_scout_deny,
+test_crown_hold, test_crown_gate, test_crown_farms, test_crown_build_order, test_crown_lost_hall, test_ai_optimal: all
+pass. test_ai_wall_vs_rush fails its "Barracks and Powder Mill are laid by 75 s (58 s, 100 s)" check, the same with
+`fairscout:off fairwall:off` (a known failure, listed in CLAUDE.md). The game boots to the menu and plays a match with no
+script error. The measuring tools: `tools/study/crown_spot_trace.gd` (prints "TRACE DONE: 0 stage(s) differ" on the six
+parity maps with the fix, 29 with `fairwall:off`), `tools/study/crown_build_trace.gd`, `tools/study/crown_spot_study.py`.
+
 ## Claude's choices (for the owner to confirm)
 
 1. **Both fixes on by default** (`fairscout`, `fairwall`): they only move tie-breaks and searches into the start's own
