@@ -57,8 +57,8 @@ func _crop(name: String, centre: Vector2, half: Vector2) -> void:
 	for i in 20:
 		await process_frame
 	var img: Image = root.get_viewport().get_texture().get_image()
-	var vp: Vector2 = root.get_viewport().get_visible_rect().size
-	var sp: Vector2 = g.get_viewport().get_canvas_transform() * centre
+	var vp := Vector2(img.get_size())
+	var sp := vp * 0.5          # (the camera is on `centre`: the screen's middle)
 	var r := Rect2i(Vector2i(sp - half), Vector2i(half * 2.0)).intersection(Rect2i(Vector2i.ZERO, Vector2i(vp)))
 	var c := img.get_region(r)
 	c.save_png("%s.png" % name)
