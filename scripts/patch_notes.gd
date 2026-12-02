@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.331", "items": [
+		"The Spitter walking north-east is a low raptor heading up and to the right, like the Raptor, instead of standing upright like a man.",
+	]},
 	{"v": "0.38.330", "items": [
 		"The Great Winder's north-east view is now a real painting instead of a patchwork: driving away to the top right, its hopper bowl and riveted back plate nearest, a bolted hatch on the side drum and the long winding arm reaching out.",
 	]},
