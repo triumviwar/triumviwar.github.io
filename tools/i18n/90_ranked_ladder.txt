@@ -1,0 +1,201 @@
+# Ranked for the release (docs/ranked_ladder.md): reconnect, regions with ping, seasons, my matches, report a player
+
+> Ranked 1v1 on our servers: the match runs on a server, not on either player's device, so neither side can see through the fog or fake a result. Your rating moves with every match (the first 5 are placement matches). If your connection drops, the game joins your match again by itself.
+pt Ranqueada 1v1 nos nossos servidores: a partida roda num servidor, não no aparelho de nenhum dos jogadores, então nenhum lado consegue ver através da névoa nem falsificar um resultado. A sua pontuação muda a cada partida (as 5 primeiras são de classificação). Se a sua conexão cair, o jogo volta sozinho para a sua partida.
+es Clasificatoria 1v1 en nuestros servidores: la partida corre en un servidor, no en el dispositivo de ninguno de los jugadores, así que ningún lado puede ver a través de la niebla ni falsear un resultado. Tu puntuación cambia con cada partida (las 5 primeras son de clasificación). Si se cae tu conexión, el juego vuelve solo a tu partida.
+
+> MY MATCHES
+pt MINHAS PARTIDAS
+es MIS PARTIDAS
+
+> SEASONS
+pt TEMPORADAS
+es TEMPORADAS
+
+> YOUR RANKED MATCH IS STILL GOING
+pt A SUA PARTIDA RANQUEADA AINDA ESTÁ ROLANDO
+es TU PARTIDA CLASIFICATORIA SIGUE EN CURSO
+
+> REJOIN THE MATCH
+pt VOLTAR PARA A PARTIDA
+es VOLVER A LA PARTIDA
+
+> That match is over.
+pt Essa partida já acabou.
+es Esa partida ya terminó.
+
+> AUTO
+pt AUTO
+es AUTO
+
+> %d ms
+pt %d ms
+es %d ms
+
+> OCEANIA
+pt OCEANIA
+es OCEANÍA
+
+> After 30 s, also meet players from other regions
+pt Depois de 30 s, enfrentar também jogadores de outras regiões
+es Tras 30 s, enfrentarse también a jugadores de otras regiones
+
+> Too many requests: wait a little and try again.
+pt Pedidos demais: espere um pouco e tente de novo.
+es Demasiadas peticiones: espera un poco y vuelve a intentarlo.
+
+> You play %s in %s. A match is found for a rating close to yours; the longer the wait, the wider the search.
+pt Você joga de %s em %s. A partida é com uma pontuação perto da sua; quanto mais longa a espera, mais ampla a busca.
+es Juegas con %s en %s. La partida se busca con una puntuación cercana a la tuya; cuanto más larga la espera, más amplia la búsqueda.
+
+> ‹ OLDER
+pt ‹ ANTERIOR
+es ‹ ANTERIOR
+
+> NEWER ›
+pt SEGUINTE ›
+es SIGUIENTE ›
+
+> (ended)
+pt (encerrada)
+es (terminada)
+
+> A season lasts a few months. When a new one starts, your rating comes halfway back to 1500 and you play again from there; the old leaderboards stay.
+pt Uma temporada dura alguns meses. Quando começa uma nova, a sua pontuação volta metade do caminho até 1500 e você joga de novo a partir daí; as classificações antigas ficam.
+es Una temporada dura unos meses. Cuando empieza una nueva, tu puntuación vuelve la mitad del camino hacia 1500 y juegas de nuevo desde ahí; las clasificaciones antiguas se quedan.
+
+> NOW
+pt AGORA
+es AHORA
+
+> ends %s
+pt termina em %s
+es termina el %s
+
+> You did not play this season.
+pt Você não jogou nesta temporada.
+es No jugaste esta temporada.
+
+> Rating %d · %d matches, %d won, %d lost
+pt Pontuação %d · %d partidas, %d vitórias, %d derrotas
+es Puntuación %d · %d partidas, %d ganadas, %d perdidas
+
+> #%d
+pt #%d
+es #%d
+
+> in placement
+pt em classificação
+es en clasificación
+
+> No ranked matches yet.
+pt Nenhuma partida ranqueada ainda.
+es Todavía no hay partidas clasificatorias.
+
+> v
+pt x
+es contra
+
+> (forfeit)
+pt (abandono)
+es (abandono)
+
+> REPORT
+pt DENUNCIAR
+es DENUNCIAR
+
+> REPORT A PLAYER
+pt DENUNCIAR UM JOGADOR
+es DENUNCIAR A UN JUGADOR
+
+> REPORT YOUR OPPONENT IN THIS MATCH
+pt DENUNCIAR O SEU ADVERSÁRIO NESTA PARTIDA
+es DENUNCIAR A TU RIVAL EN ESTA PARTIDA
+
+> CHEATING
+pt TRAPAÇA
+es TRAMPAS
+
+> ABUSE IN CHAT
+pt OFENSAS NO CHAT
+es INSULTOS EN EL CHAT
+
+> DID NOT PLAY
+pt NÃO JOGOU
+es NO JUGÓ
+
+> SMURF ACCOUNT
+pt CONTA SMURF
+es CUENTA SMURF
+
+> What happened? (optional)
+pt O que aconteceu? (opcional)
+es ¿Qué pasó? (opcional)
+
+> SEND THE REPORT
+pt ENVIAR A DENÚNCIA
+es ENVIAR LA DENUNCIA
+
+> Thank you: a person will look at the match's replay.
+pt Obrigado: uma pessoa vai olhar o replay da partida.
+es Gracias: una persona mirará la repetición de la partida.
+
+> (the other player left and did not come back: a forfeit)
+pt (o outro jogador saiu e não voltou: abandono)
+es (el otro jugador se fue y no volvió: abandono)
+
+> (you left and did not come back in time: a forfeit)
+pt (você saiu e não voltou a tempo: abandono)
+es (te fuiste y no volviste a tiempo: abandono)
+
+> Connection lost: getting back into the match (%d s)...
+pt Conexão perdida: voltando para a partida (%d s)...
+es Conexión perdida: volviendo a la partida (%d s)...
+
+> Could not get back into the match: it counts as a loss. MENU > QUIT TO MENU to leave.
+pt Não foi possível voltar para a partida: conta como derrota. MENU > SAIR PARA O MENU para sair.
+es No se pudo volver a la partida: cuenta como derrota. MENÚ > SALIR AL MENÚ para salir.
+
+> The match is over: the server no longer holds a seat for you. MENU > QUIT TO MENU to leave.
+pt A partida acabou: o servidor não guarda mais um lugar para você. MENU > SAIR PARA O MENU para sair.
+es La partida terminó: el servidor ya no te guarda un sitio. MENÚ > SALIR AL MENÚ para salir.
+
+> You are back: the match goes on once your game has loaded.
+pt Você voltou: a partida continua assim que o seu jogo terminar de carregar.
+es Has vuelto: la partida sigue en cuanto tu juego termine de cargar.
+
+> %s lost the connection: waiting %d s for them to come back.
+pt %s perdeu a conexão: esperando %d s pela volta.
+es %s perdió la conexión: esperando %d s a que vuelva.
+
+> The match waits for the player who lost the connection.
+pt A partida espera pelo jogador que perdeu a conexão.
+es La partida espera al jugador que perdió la conexión.
+
+> you are already in a match
+pt você já está numa partida
+es ya estás en una partida
+
+> you already reported that match
+pt você já denunciou essa partida
+es ya denunciaste esa partida
+
+> you did not play that match
+pt você não jogou essa partida
+es no jugaste esa partida
+
+> that match is too old to report
+pt essa partida é antiga demais para denunciar
+es esa partida es demasiado antigua para denunciarla
+
+> The ranked server is restarting for an update: try again in a few minutes.
+pt O servidor ranqueado está reiniciando para uma atualização: tente de novo em alguns minutos.
+es El servidor clasificatorio se está reiniciando por una actualización: inténtalo de nuevo en unos minutos.
+
+> Loading...
+pt Carregando...
+es Cargando...
+
+> AFRICA
+pt ÁFRICA
+es ÁFRICA

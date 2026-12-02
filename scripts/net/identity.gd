@@ -11,6 +11,64 @@ extends RefCounted
 ## Every Steam call is guarded: a build without GodotSteam runs exactly as before.
 
 const IDENTITY := "triumviwar-ladder"      # must match the ladder's STEAM_IDENTITY
+## THE STEAM BUILD (docs/ranked_ladder.md "Once Steam confirms"): the game's App ID. 0 = take it from steam_appid.txt
+## (next to the game while testing) or from Steam itself (a copy started by Steam always knows it).
+const APP_ID := 0
+
+static var _booted := false
+static var boot_note := ""                  # why Steam could not start ("" when it did, or when there is no GodotSteam)
+static var _ticket_handle := 0              # the last Web API ticket (cancelled once the ladder has read it)
+
+
+## At the game's start (Main._ready): start Steam when this build carries GodotSteam, and keep its callbacks running
+## (Steam answers a ticket request through them). Without GodotSteam: nothing happens.
+static func boot(host: Node) -> void:
+	if _booted:
+		return
+	_booted = true
+	var st := steam()
+	if st == null:
+		return
+	var r = null
+	if st.has_method("steamInitEx"):
+		var n := _arg_count(st, "steamInitEx")
+		r = st.callv("steamInitEx", [false, APP_ID].slice(0, mini(n, 2)))
+	elif st.has_method("steamInit"):
+		r = st.call("steamInit")
+	var ok: bool = (r is Dictionary and int(r.get("status", 1)) == 0) or r == true
+	if not ok:
+		boot_note = String(r.get("verbal", "Steam did not start")) if r is Dictionary else "Steam did not start"
+		print("[steam] ", boot_note)
+		return
+	if st.has_method("run_callbacks"):
+		var pump := SteamPump.new()
+		pump.name = "SteamPump"
+		pump.process_mode = Node.PROCESS_MODE_ALWAYS
+		host.add_child(pump)
+	print("[steam] signed in as ", display_name())
+
+
+static func _arg_count(o: Object, method: String) -> int:
+	for m in o.get_method_list():
+		if String(m.get("name", "")) == method:
+			return (m.get("args", []) as Array).size()
+	return 0
+
+
+## The ladder has read our ticket (signed in, or refused it): Steam can let it go.
+static func done_with_ticket() -> void:
+	var st := steam()
+	if _ticket_handle != 0 and st != null and st.has_method("cancelAuthTicket"):
+		st.call("cancelAuthTicket", _ticket_handle)
+	_ticket_handle = 0
+
+
+## Steam's callbacks, once a frame (GodotSteam asks the game to run them: its signals come from here).
+class SteamPump extends Node:
+	func _process(_delta: float) -> void:
+		var st := Identity.steam()
+		if st != null:
+			st.call("run_callbacks")
 
 
 static func steam() -> Object:
@@ -69,10 +127,11 @@ static func login_body(done: Callable) -> void:
 				done.call({"error": "this GodotSteam has no Web API tickets (needs GodotSteam 4.x for Steamworks 1.57+)"})
 				return
 			var answered := [false]
-			var cb := func(_handle, result, _size, buffer) -> void:
+			var cb := func(handle, result, _size, buffer) -> void:
 				if answered[0]:
 					return
 				answered[0] = true
+				_ticket_handle = int(handle)
 				if int(result) != 1:          # (k_EResultOK)
 					done.call({"error": "Steam gave no ticket (result %d)" % int(result)})
 					return

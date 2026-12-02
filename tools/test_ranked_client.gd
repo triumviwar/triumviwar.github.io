@@ -8,6 +8,10 @@ extends SceneTree
 ## give a move order listing an enemy unit with its own (the enemy is stripped), and flood 70 orders in one second (the
 ## extra ones dropped): the match host must log all three against this SteamID. surrender_at:<s>: give up at that game
 ## time (the other player wins). Both walk their units to the middle of the map so the sides meet (the fog check).
+## drop_at:<s>: the connection drops at that game time (the link is closed); RankedRejoin must bring this player back
+## into the match (docs/ranked_ladder.md "Reconnect"). leave_at:<s>: leaves for good at that time (no rejoin): the match
+## host waits its grace time, then this player forfeits. expect_wait: the other player's drop must pause this game
+## (the match waits for them, with the banner).
 var main: Node
 var args := {}
 var t := 0.0
@@ -21,6 +25,9 @@ var _poll_t := 0.0
 var _cheated := false
 var _walked := false
 var _end_t := 0.0
+var _drop_t := -1.0
+var _saw_wait := false
+var _left := false
 
 
 func check(name: String, ok: bool, extra := "") -> void:
@@ -82,6 +89,11 @@ func _process(delta: float) -> bool:
 				t = 0.0
 		"playing":
 			_play(delta)
+		"left":
+			_end_t += delta
+			if _end_t > 2.0:
+				step = "result"
+				_poll_t = 2.0
 		"result":
 			_poll_t -= delta
 			if _poll_t <= 0.0 and not _busy:
@@ -95,6 +107,8 @@ func _process(delta: float) -> bool:
 						if want != "":
 							check("ladder_result_" + want, String(d.get("result", "")) == want, "got %s" % d.get("result"))
 						check("rating_changed", int(d.get("delta", 0)) != 0 and d.get("rating") != null, "delta %s, rating %s" % [d.get("delta"), d.get("rating")])
+						if args.has("expect_forfeit"):
+							check("forfeit_recorded", bool(d.get("forfeit", false)), str(d))
 						check("result_text_shown", RankedMenu.result_text(d) != "", RankedMenu.result_text(d).replace("\n", " | "))
 						_finish())
 	return false
@@ -114,6 +128,7 @@ func _join(d: Dictionary) -> void:
 			_finish())
 	l.start_now.connect(func(cfg: Dictionary) -> void:
 		main.ranked_match = match_id
+		RankedRejoin.watch(main, match_id)
 		main.start(cfg))
 	l.join(String(d["relay"]), String(d["room"]))
 	step = "joining"
@@ -124,13 +139,38 @@ func _mine() -> Array:
 
 
 func _play(delta: float) -> void:
+	if main.game != null and main.game != g and is_instance_valid(main.game):
+		# (a rejoin: Main started the match again from the host's new start)
+		g = main.game
+		check("rejoined_after_drop", _drop_t >= 0.0, "back in the match %.1f s after the drop" % (t - _drop_t))
 	if g == null or g.net == null:
 		return
 	var s: NetSession = g.net
+	if s.drop_team >= 0 and s.drop_team != g.human and not _saw_wait:
+		_saw_wait = true
+		check("match_waits_for_the_dropped_player", s.paused(), s.pause_text())
+	if args.has("drop_at") and g.clock >= float(args["drop_at"]):
+		args.erase("drop_at")
+		_drop_t = t
+		print("%s DROPS its connection at %.0f s" % [String(args.get("role", "")).to_upper(), g.clock])
+		s.link.close("test drop")
+		return
+	if args.has("leave_at") and g.clock >= float(args["leave_at"]):
+		args.erase("leave_at")
+		print("%s LEAVES for good at %.0f s" % [String(args.get("role", "")).to_upper(), g.clock])
+		var rj2 := main.get_node_or_null("RankedRejoin")
+		if rj2:
+			rj2.queue_free()
+		s.link.close("test leave")
+		step = "left"
+		_end_t = 0.0
+		return
 	if g.over:
 		_end_t += delta
 		if _end_t > 3.0:
 			check("match_ended", true, "winner %d, me %d, at %.0f s" % [g.winner, g.human, g.clock])
+			if args.has("expect_wait"):
+				check("saw_the_wait", _saw_wait)
 			step = "result"
 			_poll_t = 2.0
 		return

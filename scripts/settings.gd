@@ -39,7 +39,12 @@ static var still_report_btn := true   # SHOW PICTURE REPORT BUTTON (still-review
 static var menu_picture := ""   # MAIN MENU PICTURE (StillGallery): "" the battle painting, "random", or a seen still
 static var overlay_alpha := OVERLAY_DEFAULT   # OVERLAY OPACITY (docs/overlay_alpha.md): how solid the bars, chevrons and marks over units and buildings are (0.3 to 1; selected and hovered: full)
 static var relay_url := "wss://pocketrts-relay.salgarellius-rts.workers.dev"   # online: the relay (tools/relay/README.md)
-static var ladder_url := ""           # RANKED: the ladder service (tools/ladder/ladder.mjs); "" = not set up (docs/online_ranked.md)
+## RANKED: the ladder the release build signs in to. AT RELEASE put the real address here (docs/ranked_ladder.md,
+## "Once Steam confirms"), e.g. "https://ladder.triumviwar.com"; "" = not set up (the RANKED page asks for one).
+const LADDER_DEFAULT := ""
+static var ladder_url := LADDER_DEFAULT  # RANKED: the ladder service (tools/ladder/ladder.mjs) (docs/online_ranked.md)
+static var ranked_region := "auto"      # RANKED: the region queued in ("auto": the one with the lowest ping)
+static var ranked_wide := true          # RANKED: after 30 s, also meet players of other regions
 static var ranked_dev_id := ""        # RANKED with the DEV sign-in (a test server only): a made-up SteamID64, kept
 static var ranked_faction := "random" # RANKED: the faction last queued with
 static var language := "en"           # "en", "pt" or "es" (Loc)
@@ -99,6 +104,10 @@ static func load_all() -> void:
 		if relay_url.contains("YOURNAME") or relay_url.strip_edges() == "":
 			relay_url = "wss://pocketrts-relay.salgarellius-rts.workers.dev"     # (an old placeholder saved earlier)
 		ladder_url = _str(cfg, "online", "ladder_url", ladder_url)
+		if ladder_url.strip_edges() == "":
+			ladder_url = LADDER_DEFAULT        # (an empty address saved by an older build: the release's own)
+		ranked_region = _str(cfg, "online", "ranked_region", "auto")
+		ranked_wide = bool(cfg.get_value("online", "ranked_wide", true))
 		ranked_dev_id = _str(cfg, "online", "ranked_dev_id", "")
 		ranked_faction = _str(cfg, "online", "ranked_faction", "random")
 		language = _str(cfg, "ui", "language", "en")
@@ -167,6 +176,8 @@ static func save_all() -> void:
 	cfg.set_value("ui", "still_report_btn", still_report_btn)
 	cfg.set_value("online", "relay_url", relay_url)
 	cfg.set_value("online", "ladder_url", ladder_url)
+	cfg.set_value("online", "ranked_region", ranked_region)
+	cfg.set_value("online", "ranked_wide", ranked_wide)
 	cfg.set_value("online", "ranked_dev_id", ranked_dev_id)
 	cfg.set_value("online", "ranked_faction", ranked_faction)
 	cfg.set_value("ui", "language", language)

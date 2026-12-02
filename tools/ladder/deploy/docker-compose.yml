@@ -1,0 +1,58 @@
+# The ranked server on one machine (docs/ranked_ladder.md, "Putting it on a server"):
+#   ladder  the ladder service, which starts a headless match host for every match (tools/ladder/ladder.mjs)
+#   relay   the WebSocket relay the players and the match hosts meet in (tools/relay/local_relay.mjs)
+#   caddy   the front door: https:// and wss:// with free certificates (Let's Encrypt), made and renewed by itself
+# Settings: ladder.env next to this file (copy ladder.env.example). Start / update:  docker compose up -d --build
+# A stop (docker compose down, an update) lets the matches in play finish first: up to stop_grace_period.
+name: triumviwar-ranked
+
+services:
+  ladder:
+    build:
+      context: ../../..
+      dockerfile: tools/ladder/deploy/Dockerfile
+    image: triumviwar-ranked:latest
+    env_file: ladder.env
+    environment:
+      LADDER_RELAY: ws://relay:8799        # (the match hosts reach the relay inside, without going out and back)
+      LADDER_TRUST_PROXY: "1"              # (Caddy says who the player is: the rate limits count per player address)
+    volumes:
+      - ladder-data:/data                  # database, backups, results, replays: kept across updates
+    depends_on:
+      - relay
+    restart: unless-stopped
+    stop_grace_period: 30m
+    logging:
+      driver: json-file
+      options: { max-size: "20m", max-file: "5" }
+
+  relay:
+    image: triumviwar-ranked:latest
+    build:
+      context: ../../..
+      dockerfile: tools/ladder/deploy/Dockerfile
+    command: ["node", "tools/relay/local_relay.mjs", "8799"]
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options: { max-size: "20m", max-file: "3" }
+
+  caddy:
+    image: caddy:2
+    env_file: ladder.env                   # (LADDER_DOMAIN, RELAY_DOMAIN, CERT_EMAIL)
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - ladder
+      - relay
+    restart: unless-stopped
+
+volumes:
+  ladder-data:
+  caddy-data:
+  caddy-config:

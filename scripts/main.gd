@@ -152,6 +152,7 @@ func _ready() -> void:
 	if not OS.has_feature("web"):
 		Settings.apply_window()       # (the desktop program starts full screen if it was left so; a browser needs a click)
 	_load_lobby()
+	Identity.boot(self)               # (the Steam build: Steam starts here; without GodotSteam nothing happens)
 	Achievements.push_to_steam()      # (the Steam build: unlocks made offline are told to Steam now)
 	if OS.has_feature("web"):
 		# F11 is the browser's: stop the engine swallowing it (it then did nothing in the game tab).

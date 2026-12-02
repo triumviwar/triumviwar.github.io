@@ -14,7 +14,11 @@ let fails = 0;
 const check = (name, ok, extra = "") => { console.log(`CHECK ${name} ${ok ? "OK" : "FAIL"} ${extra}`); if (!ok) fails++; };
 const wait = (s) => new Promise((ok) => setTimeout(ok, s * 1000));
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "ladder-http-"));
-const PORT = 8890 + Math.floor(Math.random() * 90);
+// a free port (a ladder left over from a broken run must not answer for this one)
+const net = await import("node:net");
+const free = (p) => new Promise((ok) => { const s = net.createServer().once("error", () => ok(false)).listen(p, "0.0.0.0", () => s.close(() => ok(true))); });
+let PORT = 8890 + Math.floor(Math.random() * 80);
+while (!(await free(PORT) && await free(PORT + 1) && await free(PORT + 2) && await free(PORT + 3))) PORT += 4;
 const L = `http://127.0.0.1:${PORT}`;
 const fake = path.join(HERE, "fake_match_host.mjs");
 fs.chmodSync(fake, 0o755);
@@ -26,6 +30,9 @@ const lad = spawn(process.execPath, [path.join(HERE, "ladder.mjs"), "--dev", "--
   { env, stdio: ["ignore", logf, logf] });
 let exited = null;
 lad.on("exit", (c) => { exited = c; });
+process.on("exit", () => { try { lad.kill("SIGKILL"); } catch { /* gone */ } });
+process.on("uncaughtException", (e) => { console.log("CHECK crashed FAIL " + String(e.stack || e).split("\n")[0]); process.exit(1); });
+process.on("unhandledRejection", (e) => { console.log("CHECK crashed FAIL " + String(e && e.stack || e).split("\n")[0]); process.exit(1); });
 
 async function api(method, p, body, token, raw) {
   const h = { "Content-Type": "application/json" };
@@ -114,6 +121,7 @@ const codes = [];
 for (let i = 0; i < 14; i++) codes.push((await fetch(`http://127.0.0.1:${PORT + 1}/login`, { method: "POST", body: JSON.stringify({ provider: "dev", id: A }) })).status);
 check("login_rate_limited", codes.slice(0, 10).every((c) => c === 200) && codes.slice(10).every((c) => c === 429), codes.join(","));
 lad2.kill("SIGKILL");
+process.on("exit", () => { try { lad2.kill("SIGKILL"); } catch { /* gone */ } });
 
 // a public server's settings: no Steam and no DEV sign-in, or DEV next to a Steam key: it refuses to start
 const noSteam = spawnSync(process.execPath, [path.join(HERE, "ladder.mjs"), "--port", String(PORT + 2), "--godot", fake], { env: { ...env, LADDER_DATA: tmp + "/3" }, encoding: "utf8", timeout: 20000 });

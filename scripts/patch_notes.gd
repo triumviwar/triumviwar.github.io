@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"RANKED, ready for the release (docs/ranked_ladder.md): a dropped connection no longer loses the match: the game joins your ranked match again by itself, and the match waits (paused, with a banner saying so) up to a minute for a player who lost the connection; whoever does not come back in time forfeits. A match still going after the game was closed shows REJOIN THE MATCH on the RANKED page. The page also picks your region by its ping (AUTO, or choose one; meet other regions after 30 s if you like), and has SEASONS (each with your record and its leaderboard), MY MATCHES and REPORT A PLAYER (also on the battle report). The ranked server itself was made ready to run for real: Steam sign-in checked with Steam, settings in one file, limits on how fast anyone may ask, checks on everything sent to it, a database that upgrades itself, daily backups, health checks, and a Docker setup with a step-by-step guide to put it on a server.",
+	]},
 	{"v": "0.38.310", "items": [
 		"Big late games stutter far less (docs/perf_late_game.md). WHEN THE GAME IS BUSY (Settings > GAMEPLAY), SLOW DOWN by default: when a huge battle is more than your computer can work out in real time, the game now runs a little slower and the picture keeps coming, instead of freezing for a quarter of a second at a time while it caught up (a frame used to run up to 8 of the game's ticks; now at most 2, or 1 while the computer is overwhelmed). KEEP UP plays it as before. Also lighter: units hacking at a walled base, the mouse's look under the cursor and its tooltips, the silhouettes of hidden units (half as often zoomed far out; none to look for when you watch with nothing selected), and the HUD's own looks in a big game. The matches play out exactly the same.",
 	]},

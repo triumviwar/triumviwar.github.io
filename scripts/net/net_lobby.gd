@@ -11,6 +11,7 @@ signal start_now(cfg: Dictionary)        # guest: the host started: hand cfg to 
 signal failed(why: String)               # could not connect / refused / the host left
 signal pinged                            # a new round trip to the other player(s) was measured (ping_ms)
 signal spec_pinged                       # the spectators' round trips changed (their rows only)
+signal rejoined(seat: int)               # host, ranked: a player who dropped out took their seat back (docs/ranked_ladder.md)
 
 const MODES := ["1v1", "coop"]
 const MODE_LABEL := {"1v1": "1 VS 1", "coop": "2 VS COMPUTER (CO-OP)", "custom": "CUSTOM TEAMS"}
@@ -76,6 +77,7 @@ var spectating := false                   # guest: this machine watches (my_slot
 var my_spec := -1                         # guest, spectating: my number
 var spec_talk := false                    # host's choice: spectators may talk to the players (off: spectators only)
 var late_cfg := {}                        # host: the start for a spectator who joins once the match is under way
+var begun_cfg := {}                       # host: the match's whole setup (a ranked player who rejoins gets its own start from it)
 var _spec_next := 1
 
 
@@ -397,6 +399,7 @@ func begin(game: Game, cfg: Dictionary) -> void:
 			var gc := _guest_cfg(cfg, int(peers[pr]))
 			link.send({"t": "start", "cfg": gc, "team": int(peers[pr]), "same": same_delay}, int(pr))
 		late_cfg = _guest_cfg(cfg, -1)
+		begun_cfg = cfg
 		var s := NetSession.attach(game, link, true, 0, peers, same_delay)
 		s.lobby = self
 		s.spec_talk = spec_talk
@@ -719,11 +722,33 @@ func _ranked_hi(from: int, tk: String) -> void:
 	if seat < 0 or seat >= slots.size() or String(ranked.get("seats", {}).get(String(t["sid"]), "")) != str(seat):
 		link.send({"t": "refuse", "m": "This ranked match refused you: not one of its players."}, from)
 		return
+	if started:
+		_ranked_rejoin(from, seat)
+		return
 	slots[seat]["peer"] = from         # (the same player again from a new connection: the newer one sits)
 	seated_ids[seat] = String(t["sid"])
 	status = "Player %d is in." % (seat + 1)
 	changed.emit()
 	_send_lobby()
+
+
+## Host, ranked, the match under way: the player of `seat` (its ticket proved it) comes back on a new connection after
+## theirs dropped: the session gives them their side again (NetSession.rejoin: a fresh picture of everything they can
+## see) and they get their own start; the match waits (paused) until their game has loaded (docs/ranked_ladder.md).
+func _ranked_rejoin(from: int, seat: int) -> void:
+	var s: NetSession = null
+	if get_parent() and get_parent().get("game") is Game and get_parent().game.net:
+		s = get_parent().game.net
+	if s == null or not s.is_host or s.game.over:
+		link.send({"t": "refuse", "m": "This match is already over."}, from)
+		return
+	if s.peer_team.has(from) and int(s.peer_team[from]) == seat and not s.lost_peers.has(from) and not s.rejoining.has(from):
+		return                            # (its start is on its way; a "hi" said twice)
+	slots[seat]["peer"] = from
+	s.rejoin(from, seat)
+	link.send({"t": "start", "cfg": _guest_cfg(begun_cfg, seat), "team": seat, "same": same_delay}, from)
+	print("[ranked] seat %d rejoined the match on relay id %d" % [seat, from])
+	rejoined.emit(seat)
 
 
 ## Guest: choose my faction ("spectator": leave my seat and watch; a faction while watching: take a free seat back).

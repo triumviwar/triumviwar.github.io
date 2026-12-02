@@ -1,0 +1,17 @@
+# The front door (docker-compose.yml): Caddy fetches and renews the certificates by itself.
+# The two names come from ladder.env (LADDER_DOMAIN, RELAY_DOMAIN); both must point at this machine (DNS A records).
+{
+	email {$CERT_EMAIL}
+}
+
+{$LADDER_DOMAIN} {
+	# the match hosts' own pages are never reachable from outside (they are signed anyway)
+	@internal path /internal/*
+	respond @internal 404
+	reverse_proxy ladder:8790
+	encode gzip
+}
+
+{$RELAY_DOMAIN} {
+	reverse_proxy relay:8799
+}
