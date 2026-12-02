@@ -7,3 +7,30 @@ r3_musket_gpt.png, only the flintlock. Firing line: r3_musket_line_gpt.png, the 
 Spitter: round-2 ChatGPT repaint with its red spines turned green. Right side: the original walkers and springers; the
 soldiers the owner marked yellow show their backs: each clock face covered by the body's red (inpainted) and a painted
 winding key cut from the round-2 ChatGPT repaint (tools/menu_fix_backs.py); those he marked blue keep their clocks.
+
+
+## Every unit on the menu (owner 2026-12-02: "the brass serpent and the crown band to the main menu still, all units should be there")
+
+Two crop repaints, blended in by tools/menu_fix_composite.py like the others (save ChatGPT's answer as
+art/menu_fix/<name>_fixed.png, then run the script AND THEN `python3 tools/art/brood_green.py --only assets/menu/battle.jpg --from-file`: the script rebuilds from battle_full.png, which still has the Brood's red spines). The crops are cut from the CURRENT painting (assets/menu/battle.jpg).
+
+### g1_band: the Crown's marching band (box 60,420 to 560,760)
+Attach: art/menu_fix/g1_band_crop.png, docs/redraw_refs/menu_all_units/crown_band_ref.png
+
+> Repaint the first picture exactly as it is (same oil-painting style, same light, same smoke, same people in the same
+> places, same size and framing), but add the Crown's marching band in the gunsmoke behind the musket line, in the
+> middle of the picture: a drummer with a white-and-gold side drum, a fifer playing a wooden fife and a bagpiper with
+> his pipes and drones, marching in a row, in the Crown's PURPLE coats with gold trim, white breeches, black tricorne
+> hats with a white plume. The second picture shows the three musicians (it shows them in red: paint them PURPLE like
+> the soldiers). They are a little smaller than the musketeers in front, half veiled by the smoke. Change nothing
+> else. No text.
+
+### g2_serpent: the Brass Serpent (box 860,560 to 1400,900)
+Attach: art/menu_fix/g2_serpent_crop.png, docs/redraw_refs/menu_all_units/brass_serpent_ref.png
+
+> Repaint the first picture exactly as it is (same oil-painting style, same light, same people, cannon and clockwork
+> soldiers in the same places, same size and framing), but add the Clockwork's Brass Serpent: a long mechanical snake
+> made of red-enamelled brass segments joined by gears, a clock face on its head, iron teeth, as in the second
+> picture. It slithers out from under the stone bridge's arch along the muddy stream, its body curving through the
+> mud toward the purple-coated gunner, jaws open. It is about as long as the cannon and as thick as a soldier's
+> chest. Change nothing else. No text.
