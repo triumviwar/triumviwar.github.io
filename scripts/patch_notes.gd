@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"THE BRASS SERPENT IS STRONGER (docs/serpent_buff.md): more health (the head 100, was 80; a small gear 35, was 25; a big gear 75, was 55), a harder bite (6 + 1.6 a gear's weight, was 4 + 1.3) that also comes faster as it grows (the wait between bites grows half as much), and less supply for its gears (a quarter of a supply a small gear, a half a big one). A new Serpent: 310 health, 3 supply (was 230 and 4); a full one of 16 small gears: 660 health, 5 supply (was 480 and 9). The Clockwork computer now takes its Serpents along when it attacks and feeds them gears (still none against the Crown).",
+	]},
 	{"v": "0.38.310", "items": [
 		"Big late games stutter far less (docs/perf_late_game.md). WHEN THE GAME IS BUSY (Settings > GAMEPLAY), SLOW DOWN by default: when a huge battle is more than your computer can work out in real time, the game now runs a little slower and the picture keeps coming, instead of freezing for a quarter of a second at a time while it caught up (a frame used to run up to 8 of the game's ticks; now at most 2, or 1 while the computer is overwhelmed). KEEP UP plays it as before. Also lighter: units hacking at a walled base, the mouse's look under the cursor and its tooltips, the silhouettes of hidden units (half as often zoomed far out; none to look for when you watch with nothing selected), and the HUD's own looks in a big game. The matches play out exactly the same.",
 	]},

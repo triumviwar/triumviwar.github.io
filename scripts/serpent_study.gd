@@ -25,11 +25,11 @@ extends RefCounted
 ##               weight (4 + 1.3), the wait between bites 0.6 + 0.035 a weight (0.07), supply a quarter a small gear (a
 ##               half) and a half a big one (one). `serpbuff:off` = the old numbers (OLD below), `serpbuff:t<n>` = one side.
 ##   serpcoach   the Clockwork computer uses them: the push takes its Serpents (front), it feeds them gears (feed) and it
-##               makes them against the Crown again (keep: the buffed Serpent is its best ground unit there for the cogs in
-##               the battle lab). `serpcoach:off` = the computer as before; `serpfront:off`, `serpfeed:off`, `serpkeep:off`
-##               turn one part off.
+##               queues a Serpent behind one other Heavy Works job (BrassSerpent.ai_produce). Against the Crown it still
+##               makes none (ai-lessons' kccomp): measured again with the buff, making them there cost halls (`serpkeep:on`
+##               makes them). `serpcoach:off` = the computer as before; `serpfront:off`, `serpfeed:off` turn one part off.
 const DEFAULT := {"front": false, "buff": true, "coach": true}
-const COACHED := ["front", "feed", "keep"]
+const COACHED := ["front", "feed"]
 static var _cache := {}
 
 ## The Serpent's numbers before serpent-buff (`serpbuff:off`, and the base of the old study versions serpbal:1-4).
