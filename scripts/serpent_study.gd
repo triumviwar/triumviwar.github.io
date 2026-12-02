@@ -12,15 +12,37 @@ extends RefCounted
 ##   serpkeep    the computer keeps making its Serpents against the Crown though ai-lessons' kccomp (the Clockwork's army
 ##               v the Crown) drops them: to measure Serpents used well there, the rest of kccomp's army kept
 ## Switches: `serp<name>:off` / `serp<name>:on`.
-## BALANCE VERSIONS (`serpbal:<n>`, measuring switches only: the default numbers stay Defs.SERPENT; the owner decides):
+## BALANCE VERSIONS (`serpbal:<n>`, measuring switches only; 1-4 are built on the OLD numbers, 5-7 were serpent-buff's
+## candidates, 6 became the default):
 ##   1 BITE      the bite grows with the gears faster than the wait between bites: bite 8 + 2.0 a gear (was 4 + 1.3)
 ##   2 TOUGH     more health a gear and quicker bites when grown: head 100 (80), small 35 (25), big 75 (55), the wait
 ##               0.6 + 0.035 a gear (0.07)
 ##   3 GRINDER   1, and the body grinds: an enemy on it takes 6 a second and walks at 60% (75%)
 ##   4 A LITTLE MORE BITE   bite 6 + 1.6 a gear (between today and 1)
 
-const DEFAULT := {"front": false}
+## THE SERPENT BUFF (job serpent-buff, docs/serpent_buff.md; the owner 2026-12-02: "Buff the serpent."), ON by default:
+##   serpbuff    the new numbers (Defs.SERPENT): head 100 (80), small gear 35 (25), big gear 75 (55), bite 6 + 1.6 a
+##               weight (4 + 1.3), the wait between bites 0.6 + 0.035 a weight (0.07), supply a quarter a small gear (a
+##               half) and a half a big one (one). `serpbuff:off` = the old numbers (OLD below), `serpbuff:t<n>` = one side.
+##   serpcoach   the Clockwork computer uses them: the push takes its Serpents (front), it feeds them gears (feed) and it
+##               makes them against the Crown again (keep: the buffed Serpent is its best ground unit there for the cogs in
+##               the battle lab). `serpcoach:off` = the computer as before; `serpfront:off`, `serpfeed:off`, `serpkeep:off`
+##               turn one part off.
+const DEFAULT := {"front": false, "buff": true, "coach": true}
+const COACHED := ["front", "feed", "keep"]
 static var _cache := {}
+
+## The Serpent's numbers before serpent-buff (`serpbuff:off`, and the base of the old study versions serpbal:1-4).
+const OLD := {"head_hp": 80.0, "hp_s": 25.0, "hp_b": 55.0, "bite_base": 4.0, "bite_per_w": 1.3, "cd_per_w": 0.07,
+	"supply_small": 0.5, "supply_big": 1.0}
+
+
+static func buff_on(team := -1) -> bool:
+	return _sw("buff", team)
+
+
+static func coach_on(team := -1) -> bool:
+	return _sw("coach", team)
 
 
 ## `serp<name>:on` / `:off`, or `serp<name>:t<n>` (on for side n only: a mirror's fixed side against the old one).
@@ -29,6 +51,8 @@ static func _sw(name: String, team := -1) -> bool:
 	if _cache.has(key):
 		return _cache[key]
 	var on: bool = DEFAULT.get(name, false)
+	if name in COACHED:
+		on = coach_on(team)      # (serpent-buff: the coached parts are on with serpcoach)
 	var args := OS.get_cmdline_user_args()
 	if args.has("serp%s:on" % name):
 		on = true
@@ -87,6 +111,14 @@ const BAL := {
 	2: {"head_hp": 100.0, "hp_s": 35.0, "hp_b": 75.0, "cd_per_w": 0.035},
 	3: {"bite_base": 8.0, "bite_per_w": 2.0, "grind": 6.0, "enemy_slow": 0.6},
 	4: {"bite_base": 6.0, "bite_per_w": 1.6},
+	# (serpent-buff, docs/serpent_buff.md: candidates for the owner's "Buff the serpent")
+	5: {"head_hp": 100.0, "hp_s": 35.0, "hp_b": 75.0, "cd_per_w": 0.035, "supply_small": 0.25, "supply_big": 0.5},
+	6: {"head_hp": 100.0, "hp_s": 35.0, "hp_b": 75.0, "cd_per_w": 0.035, "supply_small": 0.25, "supply_big": 0.5,
+		"bite_base": 6.0, "bite_per_w": 1.6},
+	7: {"head_hp": 100.0, "hp_s": 35.0, "hp_b": 75.0, "cd_per_w": 0.035, "supply_small": 0.25, "supply_big": 0.5,
+		"bite_base": 6.0, "bite_per_w": 1.6, "grind": 4.0, "enemy_slow": 0.6},
+	8: {"head_hp": 100.0, "hp_s": 35.0, "hp_b": 75.0, "cd_per_w": 0.035, "supply_small": 0.25, "supply_big": 0.5,
+		"bite_base": 4.0, "bite_per_w": 1.3, "grind": 4.0, "enemy_slow": 0.6},
 }
 static var _bal := -1
 static var _bal_team := -1      # (serpent-balance) `serpbal:<n>:t<side>`: the version for that side only (a mirror's)
@@ -110,6 +142,8 @@ static func v(key: String, team := -1) -> float:
 	var b := bal(team)
 	if b > 0 and BAL.has(b) and (BAL[b] as Dictionary).has(key):
 		return float(BAL[b][key])
+	if ((b >= 1 and b <= 4) or (b == 0 and not buff_on(team))) and OLD.has(key):
+		return float(OLD[key])      # (the old numbers: serpbuff:off, and the old study versions built on them)
 	match key:
 		"hp_s":
 			return float(Defs.SERPENT["small"]["hp"])

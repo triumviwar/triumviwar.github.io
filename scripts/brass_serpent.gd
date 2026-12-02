@@ -98,7 +98,7 @@ static func stats_for(g: Array, h: int, team := -1) -> Dictionary:
 		"damage": Study.v("bite_base", team) + Study.v("bite_per_w", team) * wph,
 		"cooldown": Study.v("cd_base", team) + Study.v("cd_per_w", team) * wph,
 		"speed": clampf(Study.v("speed_max", team) - Study.v("speed_per_w", team) * w, float(S["speed_min"]), Study.v("speed_max", team)),
-		"supply": h + int(ceil(float(S["supply_small"]) * ns + float(S["supply_big"]) * nb - 0.001)),
+		"supply": h + int(ceil(Study.v("supply_small", team) * ns + Study.v("supply_big", team) * nb - 0.001)),
 		"weight": w,
 	}
 

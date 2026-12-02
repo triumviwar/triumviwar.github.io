@@ -810,11 +810,12 @@ const SERPENT_KIND := "brass_serpent"
 const SERPENT_GEAR_S := "serpent_gear_s"
 const SERPENT_GEAR_B := "serpent_gear_b"
 const SERPENT := {
-	"head_hp": 80.0, "head_cost": 75, "start": ["s", "s", "s", "s", "s", "s"], "max_per_head": 16, "max_heads": 3, "store": 10,
-	"small": {"hp": 25.0, "weight": 1.0, "r": 9.0}, "big": {"hp": 55.0, "weight": 2.2, "r": 13.0},
-	"bite_base": 4.0, "bite_per_w": 1.3, "cd_base": 0.6, "cd_per_w": 0.07,
+	"head_hp": 100.0, "head_cost": 75, "start": ["s", "s", "s", "s", "s", "s"], "max_per_head": 16, "max_heads": 3, "store": 10,
+	"small": {"hp": 35.0, "weight": 1.0, "r": 9.0}, "big": {"hp": 75.0, "weight": 2.2, "r": 13.0},
+	"bite_base": 6.0, "bite_per_w": 1.6, "cd_base": 0.6, "cd_per_w": 0.035,
 	"speed_max": 96.0, "speed_per_w": 3.2, "speed_min": 30.0,
-	"supply_small": 0.5, "supply_big": 1.0,
+	"supply_small": 0.25, "supply_big": 0.5,   # (serpent-buff 2026-12-02: health, bite and supply buffed, was head 80, gears
+	                                           # 25 / 55, bite 4 + 1.3, wait 0.07 a weight, supply 0.5 / 1; `serpbuff:off` the old)
 	"head_r": 12.0, "gap": 0.85,               # (the head's radius; each gear overlaps the next: centres (r1 + r2) x gap apart)
 	"carry": 0.8, "enemy_slow": 0.75,          # (riders carried at 0.8 of its pace; enemies crossing it at 75% of their speed)
 	"reach": 40.0,                             # (px from its edge: collecting at a Heavy Works, a Winder handing a gear over, linking)
@@ -1216,14 +1217,14 @@ const UNITS := {
 	# THE BRASS SERPENT (gear mode; Defs.SERPENT, scripts/brass_serpent.gd, docs/brass_serpent.md), the owner's unit
 	# (2026-11-14): the numbers here are those of a new one with its 6 small gears (Defs.SERPENT "start"); every Serpent keeps
 	# its own copy of this entry, its hp, bite, bite rate, speed and supply worked out from its gears (BrassSerpent.apply).
-	# Its price: 75 cogs + 25 Tension for the head and 15 a small gear. Guesses (design_principles 1, 2): a fast, light biter
-	# when small (230 hp, 11.8 a bite every 1.02 s, speed 77, 4 supply: two Clock Soldiers' cogs for a little more health and
-	# about their bite), a slow wall of brass when big (6 small + 10 big: 780 hp, 40 a bite every 2.6 s, speed 30, 14 supply); a
-	# long body is a big target for round shot, shells and canister (Defs.SERPENT "split"); "armored".
+	# Its price: 75 cogs + 25 Tension for the head and 15 a small gear. Since serpent-buff (2026-12-02, docs/serpent_buff.md):
+	# a fast biter when small (310 hp, 15.6 a bite every 0.81 s, speed 77, 3 supply; was 230 hp, 11.8 every 1.02 s, 4 supply),
+	# a slow wall of brass when big (6 small + 10 big: 1,060 hp, 51 a bite every 1.6 s, speed 30, 8 supply; was 780, 40 every
+	# 2.6 s, 14); a long body is a big target for round shot, shells and canister (Defs.SERPENT "split"); "armored".
 	"brass_serpent": {
 		"tags": ["armored"],
-		"name": "Brass Serpent", "hp": 230, "armor": 1, "speed": 77, "cost": 165, "tension": 25, "time": 30.0, "supply": 4,
-		"sight": 8, "range": 24, "damage": 12, "cooldown": 1.0, "aim": 0.25, "radius": 12, "from": "heavy_works",
+		"name": "Brass Serpent", "hp": 310, "armor": 1, "speed": 77, "cost": 165, "tension": 25, "time": 30.0, "supply": 3,
+		"sight": 8, "range": 24, "damage": 16, "cooldown": 0.8, "aim": 0.25, "radius": 12, "from": "heavy_works",
 		"requires": "escapement", "ground_only": true, "faction": "clockwork",
 		"about": "A long serpent of linked brass gears with a biting head. Its gears are its body: few or small gears make it fast, with quick, light bites and little health; many or big gears make it tougher and its bites heavier, but slower. Damage breaks gears off its tail (shorter, faster, weaker; the broken gear lies as a wreck a Great Winder can sweep). The Heavy Works builds gears: COLLECT GEARS sends it back to pick them up, GROW has a Winder carry one out to it. Your Clockwork units standing on its body wind up as on the gear field; enemies crossing it are slowed. LINK two or more Serpents into a HYDRA (a head each, the gears pooled); UNLINK splits it. Made at the Heavy Works (once an Escapement works). Costs Tension.",
 	},
@@ -1231,14 +1232,14 @@ const UNITS := {
 	# broken off a Serpent lies as a wreck of this kind (the Great Winder's SWEEP gives back its share of the cogs).
 	"serpent_gear_s": {
 		"tags": ["armored"], "item": true,
-		"name": "Small Gear", "hp": 25, "armor": 0, "speed": 0, "cost": 15, "tension": 0, "time": 6.0, "supply": 0,
+		"name": "Small Gear", "hp": 35, "armor": 0, "speed": 0, "cost": 15, "tension": 0, "time": 6.0, "supply": 0,
 		"sight": 1, "range": 0, "damage": 0, "cooldown": 1.0, "radius": 9, "from": "heavy_works",
 		"requires": "escapement", "no_attack": true, "ground_only": true, "faction": "clockwork",
 		"about": "A small brass gear for a Brass Serpent: +25 health, and it keeps the Serpent quick. Stored at the Heavy Works until a Serpent collects it or a Winder carries it out.",
 	},
 	"serpent_gear_b": {
 		"tags": ["armored"], "item": true,
-		"name": "Big Gear", "hp": 55, "armor": 0, "speed": 0, "cost": 35, "tension": 10, "time": 10.0, "supply": 0,
+		"name": "Big Gear", "hp": 75, "armor": 0, "speed": 0, "cost": 35, "tension": 10, "time": 10.0, "supply": 0,
 		"sight": 1, "range": 0, "damage": 0, "cooldown": 1.0, "radius": 13, "from": "heavy_works",
 		"requires": "escapement", "no_attack": true, "ground_only": true, "faction": "clockwork",
 		"about": "A big brass gear for a Brass Serpent: +55 health and heavier bites, but the Serpent gets slower. Stored at the Heavy Works until a Serpent collects it or a Winder carries it out. Costs Tension.",
