@@ -231,6 +231,21 @@ static func draw_shaft(ci: CanvasItem, rim: Vector2, far: Vector2, state: String
 			_gear(ci, b.lerp(a, 0.1) + Vector2(6, 4), rs * 0.8, n, rot + 0.6, Color(0.4, 0.3, 0.2, 0.75))      # (the fallen gear)
 			return
 	var rod := body if state != "rising" else Color(0.7, 0.6, 0.45, 0.55 * tint.a)
+	if _has_art():
+		# the painted parts (tools/clockwork/import_link_parts.py): the bottom gear, the shaft, the top gear
+		var mod := Color(1, 1, 1, tint.a)
+		if state == "rising":
+			mod = Color(0.8, 0.75, 0.65, 0.6 * tint.a)
+		elif state == "ghost":
+			mod = Color(tint.r, tint.g, tint.b, 0.75 * tint.a)
+		_gear_tex(ci, b, rs, -rot, mod)
+		_shaft_tex(ci, a, b, rs * 0.42, mod)
+		if state == "rising":
+			var perp3 := (b - a).orthogonal().normalized() * 11.0
+			for sgn in [-1.0, 1.0]:
+				ci.draw_line(a + perp3 * sgn, b + perp3 * sgn, Color(0.55, 0.4, 0.25, 0.75), 2.0, true)
+		_gear_tex(ci, a, rs * 0.62, rot, mod)
+		return
 	# the bottom gear first (on the far ground), then the shaft, then the top gear biting the rim
 	_gear(ci, b, rs, n, -rot, rod if state != "ghost" else Color(tint.r, tint.g, tint.b, 0.75))
 	ci.draw_line(a, b, Color(DARK.r, DARK.g, DARK.b, 0.75 * tint.a), 10.0, true)
@@ -302,3 +317,45 @@ static func _dashed_line(ci: CanvasItem, a: Vector2, b: Vector2, col: Color) -> 
 	while s < L:
 		ci.draw_line(a + d * s, a + d * minf(s + 6.0, L), col, 2.0, true)
 		s += 11.0
+
+
+## THE PAINTED PARTS (ChatGPT, tools/clockwork/import_link_parts.py): four frames of the flat gear (a quarter tooth
+## apart: a turning loop) and the brass shaft lying flat. Missing files keep the code drawing above.
+const ART_DIR := "res://assets/gear/"
+static var _art_ok := -1
+static var _gear_frames: Array = []
+static var _shaft_tex_r: Texture2D = null
+
+
+static func _has_art() -> bool:
+	if _art_ok == -1:
+		_art_ok = 0
+		if ResourceLoader.exists(ART_DIR + "link_shaft.png") and ResourceLoader.exists(ART_DIR + "link_gear_0.png"):
+			for i in 4:
+				var t: Texture2D = load(ART_DIR + "link_gear_%d.png" % i)
+				if t:
+					_gear_frames.append(t)
+			_shaft_tex_r = load(ART_DIR + "link_shaft.png")
+			_art_ok = 1 if _gear_frames.size() == 4 and _shaft_tex_r != null else 0
+	return _art_ok == 1
+
+
+## A painted gear lying flat at world point c, radius r (the code gear's), turned by rot (a frame per quarter tooth).
+static func _gear_tex(ci: CanvasItem, c: Vector2, r: float, rot: float, mod: Color) -> void:
+	var quarter := TAU / 12.0 / 4.0   # the painted gear has twelve teeth
+	var t: Texture2D = _gear_frames[posmod(int(floor(rot / quarter)), 4)]
+	var w := r * 2.25
+	var h := w * float(t.get_height()) / float(t.get_width())
+	ci.draw_texture_rect(t, Rect2(c - Vector2(w, h) * 0.5, Vector2(w, h)), false, mod)
+
+
+## The painted shaft from a to b, thickness th (drawn along the line, then the transform put back).
+static func _shaft_tex(ci: CanvasItem, a: Vector2, b: Vector2, th: float, mod: Color) -> void:
+	var L := a.distance_to(b)
+	if L < 4.0:
+		return
+	var h := maxf(th, L * float(_shaft_tex_r.get_height()) / float(_shaft_tex_r.get_width()))
+	h = minf(h, th * 1.6)
+	ci.draw_set_transform(a, (b - a).angle())
+	ci.draw_texture_rect(_shaft_tex_r, Rect2(0, -h * 0.5, L, h), false, mod)
+	ci.draw_set_transform(Vector2.ZERO)

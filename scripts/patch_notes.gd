@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.328", "items": [
+		"Cliff shafts are painted: a brass gear with twelve teeth turns at the top and at the foot of the cliff, joined by a polished brass shaft with iron collars and bearing blocks (half built it shows faded in its scaffold).",
+	]},
 	{"v": "0.38.327", "items": [
 		"The Clock Aviary is built by its crate in painted stages: the brass arms put up its wooden walls and the birds' balcony, hold the clock face in place, then set the pitched red roof. Every Clockwork building with a ChatGPT prompt now has painted build stages.",
 	]},
