@@ -184,7 +184,7 @@ def report():
                 continue
             sm = cm.summ(rows)
             ha = {k: (med([x["halls_at"][k][0] for x in rows]), med([x["halls_at"][k][1] for x in rows])) for k in (3, 4, 5)}
-            if s == "mirror":
+            if s in ("mirror", "mirrorsw"):
                 spot = "%d / %d (%.2f)" % (sm["a"], sm["b"], sign_p(sm["a"], sm["b"]))
                 hall = " | ".join("%s / %s" % (f(ha[k][0]), f(ha[k][1])) for k in (3, 4, 5))
             else:
