@@ -45,7 +45,8 @@ confirms the account.
 **In a match**: when the other player's connection drops, the match pauses and the banner says "Purple lost the
 connection: waiting 52 s for them to come back." Nobody can resume it meanwhile. When your own connection drops, your
 screen says "Connection lost: getting back into the match (70 s)..." and the game reconnects by itself; the match goes
-on with a 3-2-1 once your game has loaded again.
+on with a 3-2-1 once your game has loaded again. Leaving on purpose (MENU > QUIT TO MENU) is giving up at once (a
+surrender), so the other player does not sit through the wait.
 
 ## Reconnect: how it works
 
@@ -342,13 +343,20 @@ The first real test:
   the real thing on one computer: relay, ladder, the match hosts it starts and four headless players.
   Match 1: Alice cheats (refused, stripped, flood dropped, all logged and flagged) and wins; **Bruno's connection drops
   at 35 s, the match waits (Alice sees the banner), he is back in about 1.5 s** and surrenders at 80 s; ratings move,
-  replay stored, no fog leak (2,682 pictures checked, 0 leaks). Match 2: **Dora leaves for good at 25 s; after the
+  replay stored, no fog leak (2,688 pictures checked, 0 leaks). Match 2: **Dora leaves for good at 25 s; after the
   grace time the match is her forfeit**, Edda's win, both results marked forfeit. Bans refused at sign-in and queue.
 - `tools/test_online.sh` and `tools/test_online.sh coop` (friendly online, unchanged behaviour: a player who leaves is
   still replaced by a computer there).
 
-Last run (this branch, 0.38.311 + this job, this cloud machine): `test_ranked.sh` RANKED ALL OK; `test_online.sh`
-HOST and GUEST ALL OK; `coop` as on main (see the job's last commit message for the exact results).
+Last run (this branch, 0.38.311 + this job, this cloud machine): `test_ranked.sh` RANKED ALL OK (Bruno back 1.4 s after
+his drop; Dora's forfeit 40 s after she left, the test's grace); `test_ladder.mjs` 52 OK; `test_ladder_http.mjs` 39 OK;
+`tools/test_ranked_menu.gd` (the RANKED page's screens with made-up answers: home with REJOIN and AUTO region, searching,
+found, an old season's leaderboard, SEASONS, MY MATCHES, the report box, the result panel, a forfeit's text) RANKED MENU
+ALL OK; `test_online.sh` HOST and GUEST ALL OK; `test_online.sh coop` all OK but `guest_ground_attack_hits_body`, which
+fails the same way on main (docs/online_ranked.md); `test_online.sh spectators` and `tournament` ALL OK;
+`test_net_fog.gd`, `test_online_fix.gd`, `test_ladder_ticket.gd`, `test_i18n.gd` pass. The game starts with no script
+error (with and without the DEV switch). (Godot 4.7 aborts as it quits after any headless run on this machine, on main
+too: not from this job.)
 
 ## What is not done, honestly
 
@@ -397,4 +405,6 @@ HOST and GUEST ALL OK; `coop` as on main (see the job's last commit message for 
    command line still works by hand.
 9. **The LADDER ADDRESS box hides** in a build that carries its own address (`Settings.LADDER_DEFAULT`), except with
    the DEV switch.
-10. **Caddy** for https/wss (automatic certificates, three lines of settings) rather than nginx + certbot.
+10. **Quitting a ranked match on purpose surrenders at once** (Main._to_menu) rather than counting as a dropped
+    connection that the opponent waits a minute for.
+11. **Caddy** for https/wss (automatic certificates, three lines of settings) rather than nginx + certbot.
