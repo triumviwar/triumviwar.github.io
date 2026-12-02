@@ -21,6 +21,7 @@ var next_min := 60.0
 var next_s5 := 5.0
 var next_s10 := 10.0
 var next_s1 := 1.0
+var cff = null              # (crown-field-fixes: frozen firearm men and the Crown's guns lost, tools/cff_watch.gd)
 var afb = null              # (ai-fixes-b: the wheels' stuck time and the Crown's fights at its halls below, tools/afb_watch.gd)
 var minutes: Array = []
 var events: Array = []
@@ -117,6 +118,9 @@ func _process(delta: float) -> bool:
 		if afb == null:
 			afb = load("res://tools/afb_watch.gd").new(g, self, n)
 		afb.tick()
+		if cff == null:
+			cff = load("res://tools/cff_watch.gd").new(g, self, n)
+		cff.tick()
 	if g.clock >= next_s5:
 		next_s5 += 5.0
 		_every5()
@@ -765,6 +769,7 @@ func _finish() -> void:
 		"brood_micro": AIBroodMicro.counts.duplicate(true),      # (brood-micro: its parts' counters, a side each)
 		"bench": _bench_report(),
 		"afb": afb.report() if afb != null else {},
+		"cff": cff.report() if cff != null else {},
 		"slots": slots, "end": int(round(g.clock)), "over": g.over,
 		"winner": g.winner if g.over else -1, "winner_side": (g.sides[g.winner] if g.over and g.winner >= 0 else -1),
 		"minutes": minutes, "final": endl, "events": events, "reads": reads, "riders_seen": _riders_count(), "tech_at": _tech_at,

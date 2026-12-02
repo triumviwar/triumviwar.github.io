@@ -807,6 +807,8 @@ func place(units: Array) -> Array:
 
 
 func _post(u: Unit, spot: Vector2, face := Vector2.INF, edge := false) -> void:
+	if ai.CFF.standing(u):
+		return                  # (crown-field-fixes: a gun standing to fight faster biters is not walked to its post)
 	spot = game.site_keepout(ai.team, spot, u.radius)      # (crown-hold: a post on a site waiting to start stands beside it)
 	if ai.get("gn") != null and ai.gn.post_gun(u, spot):
 		return                  # (crown-guns-coach: a gun at its post stands set up, not limbered on HOLD)

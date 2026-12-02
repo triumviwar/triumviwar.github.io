@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.309": ["Nenhum Mosqueteiro, Guarda, Oficial, Cavaleiro ou Dragão fica mais congelado no tiro (o mosquete erguido e uma barra cinza vazia sobre ele): quando o inimigo que ele mirava sai do alcance no meio do tiro, ele termina o tiro e descansa. O computador da Coroa contra a Ninhada: seus canhões não fogem mais atrelados de Raptores que não conseguem despistar: montam onde estão e atiram, e os Mosqueteiros perto deles voltam para lutar ao lado; um avanço de cerco que recua vai para o seu posto em casa atrás do portão, não rampa acima; e os canhões em casa ficam atrás do muro em vez de sair pelo portão com a defesa. Nenhuma unidade, preço ou regra mudou."],
 	"0.38.308": ["O Desafiante da Tempestade tem um retrato novo (cabeça, crista e asa enchendo o quadro; o antigo era pequeno, com um canto vazio)."],
 	"0.38.307": ["O Oficial a pé agora recarrega a pistola em todas as direções (morde o cartucho, despeja, soca, guarda a vareta); antes ficava parado entre os tiros."],
 	"0.38.306": ["Novos ícones pintados para DAR CORDA do Enrolador (uma chave girando nas costas de um Soldado-Relógio; era uma cópia de CONSERTAR) e para a pesquisa CORRENTE LONGA."],

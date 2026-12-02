@@ -371,6 +371,7 @@ var _rush_joined := 0.0         # (clock-ai-swarm) the value of the units that j
 var _rush_why := ""
 var _raid_block := 0.0          # no raiding party forms before this
 var _raid_peak := 0             # the biggest the party has been since it formed
+const CFF := preload("res://scripts/crown_field.gd")     # (crown-field-fixes: docs/crown_field_fixes.md)
 var _wave_set: Dictionary = {}  # Unit -> true: the units sent in the wave out (the rest wait at home)
 
 
@@ -7589,6 +7590,8 @@ func _defend(army: Array, threat: Vector2, spots: Array) -> void:
 				continue
 			if a["air_only"] and not _hits_air(u):
 				continue
+			if CFF.keeps_gun(self, u, spot):
+				continue      # (crown-field-fixes 3: a gun at home stays at its post behind the wall)
 			if lone and float(u.d.get("speed", 60)) < float(a["speed"]) * 0.85 and not (a["air_only"] and float(u.d.get("range", 0)) >= 130.0):
 				continue     # only men who can catch it (or shoot a flyer from where they stand)
 			pool.append(u)

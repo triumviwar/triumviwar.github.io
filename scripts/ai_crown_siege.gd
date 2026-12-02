@@ -129,6 +129,8 @@ var log: Array = []             # [clock, text] (the coach and the tests read it
 var _kill_base := 0
 var _loss_base := 0
 const TRAIL_STEP := 40.0
+const CFF := preload("res://scripts/crown_field.gd")     # (crown-field-fixes: the guns falling back, docs/crown_field_fixes.md)
+const CFF_BACK_MAX := 120.0     # (s) a push falling back is over this long after, guns standing or not
 
 
 func _init(a) -> void:
@@ -789,7 +791,7 @@ func _retreat(why: String) -> void:
 	_back_t = game.clock
 	cur["why"] = why
 	say("falls back: %s" % why)
-	var home: Vector2 = ai._front()
+	var home: Vector2 = CFF.retreat_to(self)      # (crown-field-fixes: to its home post, behind its natural's gate)
 	for u in men:
 		var p: Vector2 = home + Vector2(randf_range(-60, 60), randf_range(-60, 60))
 		u.cmd_move(p)          # (guns limber and go: the line walks back with them, not fighting on)
@@ -799,7 +801,9 @@ func _retreat(why: String) -> void:
 
 
 func _back(mid: Vector2) -> void:
-	var home: Vector2 = ai._front()
+	var home: Vector2 = CFF.retreat_to(self)
+	if CFF.cover_tick(self) and game.clock - _back_t < CFF_BACK_MAX:
+		return                  # (crown-field-fixes: a gun stands and fights the faster enemy on it; the push not over)
 	var far := men.keys().filter(func(u: Unit) -> bool: return u.position.distance_to(home) > 300.0)
 	if far.is_empty() or game.clock - _back_t > 60.0:
 		_end(String(cur.get("why", "back home")))

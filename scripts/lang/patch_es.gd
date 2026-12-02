@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.309": ["Ningún Mosquetero, Guardia, Oficial, Jinete o Dragón se queda congelado en su disparo (el mosquete en alto y una barra gris vacía sobre él): cuando el enemigo al que apuntaba sale de su alcance a mitad del disparo, lo termina y descansa. El ordenador de la Corona contra la Nidada: sus cañones ya no huyen enganchados de Raptores a los que no pueden dejar atrás: se emplazan donde están y disparan, y los Mosqueteros cercanos vuelven para luchar a su lado; un avance de asedio que se retira va a su puesto en casa tras su puerta, no rampa arriba; y los cañones en casa se quedan tras el muro en vez de salir por la puerta con la defensa. Ninguna unidad, precio ni regla cambió."],
 	"0.38.308": ["El Retador de la Tormenta tiene un retrato nuevo (cabeza, cresta y ala llenando el marco; el antiguo era pequeño, con una esquina vacía)."],
 	"0.38.307": ["El Oficial a pie ahora recarga la pistola en todas las direcciones (muerde el cartucho, vierte, ataca, guarda la baqueta); antes se quedaba quieto entre disparos."],
 	"0.38.306": ["Nuevos iconos pintados para DAR CUERDA del Dador de cuerda (una llave girando en la espalda de un Soldado-Reloj; era una copia de REMENDAR) y para la investigación CADENA LARGA."],
