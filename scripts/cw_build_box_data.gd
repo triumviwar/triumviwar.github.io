@@ -3,7 +3,7 @@ class_name CwBuildBoxData
 ## PAINTED is written by tools/clockwork/import_build_box.py: the kinds whose stage files came from a real painted sheet
 ## with the crate's brass arms painted in (the code then draws only sparks and steam, not its own arms).
 
-const PAINTED := ["clocktower"]
+const PAINTED := ["clocktower", "regulator"]
 
 ## What each building's arms lift into place, its particular detail: [part, colour key]. Parts drawn in code
 ## (CwBuildArms._part): gear, face (a clock face), piston, coil, girder, roof, bob (a pendulum bob), barrel, plate.

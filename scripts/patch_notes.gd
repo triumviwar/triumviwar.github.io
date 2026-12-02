@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.320", "items": [
+		"The Regulator is built by its crate in painted stages: the brass arms set the case's back panel, swing the pendulum in, then lower the domed top.",
+	]},
 	{"v": "0.38.319", "items": [
 		"The Clocktower is built by its crate in painted stages: the brass arms set the stone base, raise the frame and hold the clock face up, then lift the spire into place (the third stage stays until it finishes).",
 	]},
