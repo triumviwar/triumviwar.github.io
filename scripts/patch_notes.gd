@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"THE COMPUTER PLAYS BOTH START SPOTS THE SAME WAY (nothing a player uses changed, no number changed): the computers' scout walked its loop round the enemy hall the same way on the screen from either start, so from the second start of a map it saw the enemy a few seconds later (12 s on Greenhold), and the Crown computer's palisade round each new Town Hall took its gate, its building slots and sometimes the size of its ring from the map's own direction, so the two starts walled different rings. Both now work from the computer's own start, so the second start does the mirror image of the first. The Crown mirror's old lean toward the second start was mostly a fluke of the test games: each player's plan was drawn by its own dice and the same few games were played again in every test; played both ways round, the two starts are even (docs/crown_spot_study.md).",
+	]},
 	{"v": "0.38.310", "items": [
 		"Big late games stutter far less (docs/perf_late_game.md). WHEN THE GAME IS BUSY (Settings > GAMEPLAY), SLOW DOWN by default: when a huge battle is more than your computer can work out in real time, the game now runs a little slower and the picture keeps coming, instead of freezing for a quarter of a second at a time while it caught up (a frame used to run up to 8 of the game's ticks; now at most 2, or 1 while the computer is overwhelmed). KEEP UP plays it as before. Also lighter: units hacking at a walled base, the mouse's look under the cursor and its tooltips, the silhouettes of hidden units (half as often zoomed far out; none to look for when you watch with nothing selected), and the HUD's own looks in a big game. The matches play out exactly the same.",
 	]},
