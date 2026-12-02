@@ -273,12 +273,12 @@ func _route(home: Vector2) -> Array:
 		_nat_i = 1
 	pts.append(st + toward * 3.0)
 	for off in [Vector2(-9, -8), Vector2(9, -8), Vector2(9, 8), Vector2(-9, 8)]:
-		pts.append(st + off)
+		pts.append(st + _dir(off))
 	var out: Array = []
 	var nat := _nat_i
 	_nat_i = -1
 	for k in pts.size():
-		var c := _free_near(Vector2i((pts[k] as Vector2).round()))
+		var c := _free_near(_cell_at(pts[k] as Vector2, true))
 		if c.x >= 0:
 			if k == nat:
 				_nat_i = out.size()
@@ -291,13 +291,38 @@ var _nat_tried := false
 
 
 func _free_near(c: Vector2i) -> Vector2i:
+	# (crown-spot-study: the search runs in our start's frame, so a mirrored start takes the mirrored cell on a tie)
+	var t := ai.team if fair else -1
+	var c0 := game.sym_rect(t, c, Vector2i.ONE) if fair else c
 	for r in range(0, 6):
-		for y in range(c.y - r, c.y + r + 1):
-			for x in range(c.x - r, c.x + r + 1):
-				var m := Vector2i(x, y)
+		for y in range(c0.y - r, c0.y + r + 1):
+			for x in range(c0.x - r, c0.x + r + 1):
+				var m := game.sym_rect(t, Vector2i(x, y), Vector2i.ONE) if fair else Vector2i(x, y)
 				if game.in_map(m) and game.solid[game.idx(m)] == 0:
 					return m
 	return Vector2i(-1, -1)
+
+
+## THE SCOUT ON A MIRRORED START (crown-spot-study, docs/crown_spot_study.md): its points (the loop round the enemy's hall,
+## the stand-off and sentry rings, the ramp it watches) were rounded, searched and ordered in the map's own frame, so the
+## scout from spot B did not walk the mirror of the scout from spot A (in a Crown mirror it read the enemy 12 s later on
+## Greenhold and the opening changed). Now worked in our start's frame (Game.sym_*: spot A's frame, the first start) and
+## carried back: the first start does what it did. `-- fairscout:off` plays the old way.
+static var fair := not OS.get_cmdline_user_args().has("fairscout:off")
+
+
+## The cell a point (tiles) falls in, rounded (`round`) or cut, in our start's frame.
+func _cell_at(p: Vector2, round_ := false) -> Vector2i:
+	if not fair:
+		return Vector2i(p.round()) if round_ else Vector2i(p)
+	var t := ai.team
+	var q := game.sym_pt(t, p * Defs.TILE) / Defs.TILE
+	return game.sym_rect(t, Vector2i(q.round()) if round_ else Vector2i(q.floor()), Vector2i.ONE)
+
+
+## A direction given on the screen (an offset round a hall, a ring's angle) as our start's frame turns it.
+func _dir(d: Vector2) -> Vector2:
+	return game.sym_dir(ai.team, d) if fair else d
 
 
 func _follow() -> void:
@@ -779,7 +804,7 @@ func _run_from_workers(me: Unit, thr: Array) -> Vector2:
 	var dir := (away * 1.0 + home * 0.6).normalized()
 	if dir == Vector2.ZERO:
 		dir = home
-	var cc := _free_near(Vector2i((me.position + dir * RUN_FROM) / Defs.TILE))
+	var cc := _free_near(_cell_at((me.position + dir * RUN_FROM) / Defs.TILE))
 	return (Vector2(cc) + Vector2(0.5, 0.5)) * Defs.TILE if cc.x >= 0 else me.position + dir * RUN_FROM
 
 
@@ -823,7 +848,7 @@ func _standoff_point(thr: Array) -> Vector2:
 		var st := Vector2(game.starts[_foe])
 		var h0 := int(game.height[game.idx(Vector2i(st + Vector2(2.5, 2.0)))])
 		for k in 16:
-			var c := _free_near(Vector2i((_ramp_pt + Vector2.from_angle(TAU * k / 16.0) * ring) / Defs.TILE))
+			var c := _free_near(_cell_at((_ramp_pt + _dir(Vector2.from_angle(TAU * k / 16.0)) * ring) / Defs.TILE))
 			if c.x < 0:
 				continue
 			var p := (Vector2(c) + Vector2(0.5, 0.5)) * Defs.TILE
@@ -843,7 +868,7 @@ func _standoff_point(thr: Array) -> Vector2:
 		var away := (unit.position - from).normalized()
 		if away == Vector2.ZERO:
 			away = (home - unit.position).normalized()
-		var c := _free_near(Vector2i((from + away * (need + 40.0)) / Defs.TILE))
+		var c := _free_near(_cell_at((from + away * (need + 40.0)) / Defs.TILE))
 		best = (Vector2(c) + Vector2(0.5, 0.5)) * Defs.TILE if c.x >= 0 else home
 	return best
 
@@ -853,9 +878,11 @@ func _find_ramp(home: Vector2) -> Vector2:
 	var st := Vector2i(Vector2(game.starts[_foe]) + Vector2(2.5, 2.0))
 	var best := Vector2.INF
 	var bd := INF
+	if fair:
+		st = Vector2i(game.sym_pt(ai.team, game.start_mid(_foe)) / Defs.TILE)      # (its hall's middle, in our start's frame)
 	for y in range(st.y - 30, st.y + 31):
 		for x in range(st.x - 30, st.x + 31):
-			var c := Vector2i(x, y)
+			var c := game.sym_rect(ai.team, Vector2i(x, y), Vector2i.ONE) if fair else Vector2i(x, y)
 			if game.in_map(c) and game.ramp[game.idx(c)] == 1:
 				var p := (Vector2(c) + Vector2(0.5, 0.5)) * Defs.TILE
 				if p.distance_to(home) < bd:
@@ -1435,7 +1462,7 @@ func _sentry_peek() -> bool:
 	_peek_hp = sentry.hp
 	sentry_peeks += 1
 	var st := (Vector2(game.starts[_foe]) + Vector2(2.5, 2.0)) * Defs.TILE
-	var c := _free_near(Vector2i((_ramp_pt + (st - _ramp_pt).normalized() * SENTRY_PEEK_IN * Defs.TILE) / Defs.TILE))
+	var c := _free_near(_cell_at((_ramp_pt + (st - _ramp_pt).normalized() * SENTRY_PEEK_IN * Defs.TILE) / Defs.TILE))
 	sentry.cmd_move((Vector2(c) + Vector2(0.5, 0.5)) * Defs.TILE if c.x >= 0 else _ramp_pt)
 	if sentry_peeks == 1:
 		_say("the sentry peeks up the walled ramp now and then (it backs off at once when it sees the guard)")
@@ -1499,7 +1526,7 @@ func _sentry_spot(u: Unit, thr: Array) -> Vector2:
 	var safest := Vector2.INF
 	var safe_d := -INF
 	for k in 16:
-		var c := _free_near(Vector2i((_ramp_pt + Vector2.from_angle(TAU * k / 16.0) * ring) / Defs.TILE))
+		var c := _free_near(_cell_at((_ramp_pt + _dir(Vector2.from_angle(TAU * k / 16.0)) * ring) / Defs.TILE))
 		if c.x < 0:
 			continue
 		var p := (Vector2(c) + Vector2(0.5, 0.5)) * Defs.TILE
