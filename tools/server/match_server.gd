@@ -4,9 +4,13 @@ extends SceneTree
 ## replay as evidence and reports the result (and each player's refused-order counts) to the ladder service.
 ##
 ##   godot --headless --path <project> --script res://tools/server/match_server.gd -- \
-##       relay:ws://127.0.0.1:8799 room:R7K2Q9XW match:m_123 secret:<shared secret> \
+##       relay:ws://127.0.0.1:8799 room:R7K2Q9XW match:m_123 \
 ##       ladder:http://127.0.0.1:8790 map:hollowfen seed:12345 f0:crown f1:brood sid0:7656... sid1:7656... \
-##       [out:<dir for result + replay>] [maxsecs:3600] [noshow:90] [fogaudit]
+##       [out:<dir for result + replay>] [maxsecs:3600] [noshow:90] [grace:60] [fogaudit] [secret:<shared secret>]
+## The shared secret comes in the environment (MATCH_SECRET; the ladder sets it) so other users of the machine can't
+## read it in the process list; secret:... on the command line still works by hand.
+## grace:<s>: a player whose connection drops has that long to come back (the match waits, paused); 0 = a player who
+## leaves forfeits at once (docs/ranked_ladder.md "Reconnect").
 ## The ladder service (tools/ladder/ladder.mjs) starts it for every match it makes; it can be run by hand for tests.
 ## It joins the relay as the room's HOST: an outbound connection, so a match host needs no open port, no certificate and
 ## works behind any NAT; the relay already carries wss:// to browsers and phones (why not our own WebSocket: see the doc).
@@ -39,6 +43,8 @@ func _initialize() -> void:
 			args[a.substr(0, i)] = a.substr(i + 1)
 		else:
 			args[a] = "1"
+	if not args.has("secret") and OS.get_environment("MATCH_SECRET") != "":
+		args["secret"] = OS.get_environment("MATCH_SECRET")
 	for k in ["relay", "room", "match", "secret", "sid0", "sid1"]:
 		if not args.has(k):
 			printerr("match_server: missing %s:..." % k)
@@ -91,6 +97,9 @@ func _open_room() -> void:
 	lobby.same_delay = false        # (no player here: no host's orders to hold back)
 	lobby.host(String(args["relay"]), String(args["room"]))
 	lobby.link.opened.connect(func(_id: int) -> void: _post("/internal/ready", {"match": String(args["match"])}, null))
+	lobby.rejoined.connect(func(seat: int) -> void:
+		print("[server] seat %d is back after a dropped connection" % seat)
+		_post("/internal/rejoined", {"match": String(args["match"]), "seat": seat}, null))
 	lobby.map = String(args.get("map", "random_1v1"))
 	lobby.slots = [
 		{"who": "remote", "faction": String(args.get("f0", "random")), "colour": 0, "side": 0, "peer": -1},
@@ -127,6 +136,8 @@ func _start() -> void:
 	if g.hud:
 		g.hud.start_countdown(3.0)    # (the 3-2-1 here too, held until both guests have loaded: NetSession "go")
 		g.hud.count_hold = true
+	s.rejoin_grace = float(args.get("grace", "0"))
+	s.dropped_out.connect(_on_dropped)
 	s.link.notice.connect(_on_notice)
 	g.ended.connect(_on_ended)
 	phase = "playing"
@@ -136,14 +147,28 @@ func _start() -> void:
 	print("[server] match started: %s, %s v %s, seed %d" % [g.map_id, g.faction_of(0), g.faction_of(1), int(cfg["seed"])])
 
 
-## A guest who leaves a ranked match loses it (the prototype has no reconnect: docs/online_ranked.md).
+## A guest who leaves a ranked match: with a grace time the session waits for them (paused) and _on_dropped makes it a
+## forfeit if they don't come back; without one (grace:0) they forfeit at once.
 func _on_notice(d: Dictionary) -> void:
 	if String(d.get("t", "")) != "leave" or g == null or g.over:
+		return
+	if g.net.rejoin_grace > 0.0:
+		var tm: int = g.net.peer_team.get(int(d.get("id", -1)), -1)
+		if tm >= 0:
+			print("[server] seat %d dropped out: waiting %d s for them to come back" % [tm, int(g.net.rejoin_grace)])
 		return
 	var team: int = g.net.peer_team.get(int(d.get("id", -1)), -1)
 	if team < 0:
 		return
 	print("[server] seat %d left: it forfeits" % team)
+	_forfeit = team
+	g.player_surrender(team)
+
+
+func _on_dropped(team: int) -> void:
+	if g == null or g.over:
+		return
+	print("[server] seat %d did not come back: it forfeits" % team)
 	_forfeit = team
 	g.player_surrender(team)
 
@@ -165,7 +190,7 @@ func _on_ended(winner: int) -> void:
 	phase = "ending"
 	_end_t = 0.0
 	var outcome := "draw" if winner < 0 else "win"
-	result = {"outcome": outcome, "winner_seat": winner if winner >= 0 else -1, "end_note": g.end_note,
+	result = {"outcome": outcome, "winner_seat": winner if winner >= 0 else -1, "end_note": "forfeit" if _forfeit >= 0 else g.end_note,
 		"forfeit_seat": _forfeit}
 	print("[server] match over: %s %s (%s)" % [outcome, winner, g.end_note])
 

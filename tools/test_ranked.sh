@@ -6,6 +6,10 @@
 # surrenders and the other wins, both ratings move, the replay is stored, a banned SteamID is refused at sign-in and at
 # the queue, the cheating player's orders for units it does not own are refused / stripped and its flood dropped, and
 # logged against its SteamID; no picture ever gave a player an enemy its side could not see (keyframes included).
+# RECONNECT (docs/ranked_ladder.md): in the first match Bruno's connection drops at DROP_AT s; the match waits (paused,
+# Alice sees the banner) and his game joins again by itself (RankedRejoin, GET /rejoin); he then surrenders. A second
+# match: Dora leaves for good at LEAVE_AT s; after the grace time (LADDER_GRACE) the match counts as her forfeit.
+# Also runs the ladder's own tests, with and without HTTP (node tools/ladder/test_ladder.mjs, test_ladder_http.mjs).
 cd "$(dirname "$0")/.." || exit 1
 GODOT=${GODOT:-godot}
 RPORT=${RPORT:-8811}
@@ -15,9 +19,13 @@ mkdir -p "$OUT"
 export LADDER_SECRET="test-secret-$(date +%s)-0123456789"
 export LADDER_MAPS=${LADDER_MAPS:-hollowfen}
 export LADDER_SERVER_ARGS="fogaudit maxsecs:400"
+export LADDER_GRACE=${LADDER_GRACE:-40}
+export NODE_NO_WARNINGS=1
 A=76561190000000101
 B=76561190000000202
 C=76561190000000303
+E=76561190000000505
+D=76561190000000606
 FAIL=0
 ok() { echo "CHECK SCRIPT $1 OK $2"; }
 bad() { echo "CHECK SCRIPT $1 FAIL $2"; FAIL=1; }
@@ -25,6 +33,8 @@ bad() { echo "CHECK SCRIPT $1 FAIL $2"; FAIL=1; }
 # the ladder's own tests and the tickets across the two languages
 node tools/ladder/test_ladder.mjs 2>/dev/null | grep "CHECK\|LADDER" | tee "$OUT/unit.log"
 grep -q "LADDER ALL OK" "$OUT/unit.log" || FAIL=1
+node tools/ladder/test_ladder_http.mjs 2>/dev/null | grep "CHECK\|LADDER" | tee "$OUT/http.log"
+grep -q "LADDER HTTP ALL OK" "$OUT/http.log" || FAIL=1
 TK=$(cd tools/ladder && node -e 'import("./tickets.mjs").then(m=>console.log(m.makeTicket("s3cret-s3cret-s3cret","m_t","76561190000000009",1)))')
 "$GODOT" --headless --script res://tools/test_ladder_ticket.gd -- secret:s3cret-s3cret-s3cret ticket:$TK 2>&1 | grep "CHECK\|TICKET" | tee "$OUT/ticket.log"
 grep -q "TICKET ALL OK" "$OUT/ticket.log" || FAIL=1
@@ -53,16 +63,16 @@ CODE=$(curl -s -o /dev/null -w "%{http_code}" -X POST $L/login -d '{"provider":"
 
 # the match: Alice (crown) cheats and wins, Bruno (brood) plays fair and surrenders
 "$GODOT" --headless --script res://tools/test_ranked_client.gd -- ranked_dev ladder:$L dev_sid:$A dev_name:Alice \
-	faction:crown role:a cheat expect:win > "$OUT/a.log" 2>&1 &
+	faction:crown role:a cheat expect:win expect_wait > "$OUT/a.log" 2>&1 &
 PA=$!
 sleep 1
 "$GODOT" --headless --script res://tools/test_ranked_client.gd -- ranked_dev ladder:$L dev_sid:$B dev_name:Bruno \
-	faction:brood role:b surrender_at:${SURRENDER_AT:-80} expect:loss > "$OUT/b.log" 2>&1 &
+	faction:brood role:b drop_at:${DROP_AT:-35} surrender_at:${SURRENDER_AT:-80} expect:loss > "$OUT/b.log" 2>&1 &
 PB=$!
 wait $PA
 wait $PB
 sleep 2
-MATCH=$(sed -n 's/.*\[ladder\] match \(m_[a-z0-9]*\):.*/\1/p' "$OUT/ladder.log" | head -1)
+MATCH=$(sed -n 's/.*INFO  *match \(m_[a-z0-9]*\): .*/\1/p' "$OUT/ladder.log" | head -1)
 [ -n "$MATCH" ] && ok match_made "$MATCH" || bad match_made "no match in the ladder's log"
 [ -f "$OUT/$MATCH.hfr" ] && ok replay_stored "$(ls -la "$OUT/$MATCH.hfr" | awk '{print $5}') bytes" || bad replay_stored "no $OUT/$MATCH.hfr"
 if [ -f "$OUT/$MATCH.json" ]; then
@@ -89,8 +99,32 @@ grep -q "flagged\|impossible" "$OUT/player_a.txt" && ok report_filed_for_cheater
 node tools/ladder/admin.mjs --db "$OUT/ladder.db" player $B > "$OUT/player_b.txt" 2>&1
 grep -q "games 1" "$OUT/player_a.txt" && grep -q "games 1" "$OUT/player_b.txt" && ok ratings_updated "$(grep rating "$OUT/player_a.txt" | head -1) / $(grep rating "$OUT/player_b.txt" | head -1)" || bad ratings_updated "$(head -3 "$OUT/player_a.txt")"
 
+grep -q "came back after a dropped connection" "$OUT/ladder.log" && ok rejoin_noted_by_the_ladder "" || bad rejoin_noted_by_the_ladder "no rejoin in the ladder's log"
+
+# the second match: Dora leaves for good, Edda waits for her, then wins by forfeit
+"$GODOT" --headless --script res://tools/test_ranked_client.gd -- ranked_dev ladder:$L dev_sid:$E dev_name:Edda \
+	faction:clockwork role:e expect:win expect_wait > "$OUT/e.log" 2>&1 &
+PE=$!
+sleep 1
+"$GODOT" --headless --script res://tools/test_ranked_client.gd -- ranked_dev ladder:$L dev_sid:$D dev_name:Dora \
+	faction:crown role:d leave_at:${LEAVE_AT:-25} expect:loss expect_forfeit > "$OUT/d.log" 2>&1 &
+PD=$!
+wait $PE
+wait $PD
+MATCH2=$(sed -n 's/.*INFO  *match \(m_[a-z0-9]*\): .*/\1/p' "$OUT/ladder.log" | sed -n 2p)
+if [ -f "$OUT/$MATCH2.json" ]; then
+	node -e '
+const r = JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"));
+const ok = r.outcome === "win" && r.end_note === "forfeit" && r.forfeit_seat >= 0 && r.winner_seat !== r.forfeit_seat;
+console.log(`CHECK SCRIPT left_for_good_is_a_forfeit ${ok ? "OK" : "FAIL"} ${r.outcome} seat ${r.winner_seat}, forfeit seat ${r.forfeit_seat} (${r.end_note}) at ${r.length}s`);
+' "$OUT/$MATCH2.json" | tee -a "$OUT/checks.log"
+	grep -q FAIL "$OUT/checks.log" && FAIL=1
+else
+	bad left_for_good_is_a_forfeit "no $OUT/$MATCH2.json"
+fi
+
 kill $LADDER $RELAY 2>/dev/null
-grep -h "CHECK\|RESULT\|ALL OK\|SOME FAILED\|TIMEOUT\|SCRIPT ERROR" "$OUT/a.log" "$OUT/b.log"
+grep -h "CHECK\|RESULT\|ALL OK\|SOME FAILED\|TIMEOUT\|SCRIPT ERROR" "$OUT/a.log" "$OUT/b.log" "$OUT/e.log" "$OUT/d.log"
 grep -h "\[match\|REPORT" "$OUT/ladder.log" | head -20
 echo "(full logs in $OUT)"
-if [ $FAIL = 0 ] && ! grep -q "SOME FAILED\|TIMEOUT\|SCRIPT ERROR\|CHECK.*FAIL" "$OUT/a.log" "$OUT/b.log" "$OUT/ladder.log"; then echo "RANKED ALL OK"; else echo "RANKED SOME FAILED"; exit 1; fi
+if [ $FAIL = 0 ] && ! grep -q "SOME FAILED\|TIMEOUT\|SCRIPT ERROR\|CHECK.*FAIL" "$OUT/a.log" "$OUT/b.log" "$OUT/e.log" "$OUT/d.log" "$OUT/ladder.log"; then echo "RANKED ALL OK"; else echo "RANKED SOME FAILED"; exit 1; fi

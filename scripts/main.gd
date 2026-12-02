@@ -152,6 +152,7 @@ func _ready() -> void:
 	if not OS.has_feature("web"):
 		Settings.apply_window()       # (the desktop program starts full screen if it was left so; a browser needs a click)
 	_load_lobby()
+	Identity.boot(self)               # (the Steam build: Steam starts here; without GodotSteam nothing happens)
 	Achievements.push_to_steam()      # (the Steam build: unlocks made offline are told to Steam now)
 	if OS.has_feature("web"):
 		# F11 is the browser's: stop the engine swallowing it (it then did nothing in the game tab).
@@ -3764,6 +3765,12 @@ func mission_load(kind: String, mid := "") -> void:
 func _to_menu() -> void:
 	get_tree().paused = false
 	Engine.time_scale = 1.0
+	if ranked_match != "" and game and game.net and not game.net.is_host and not game.over and game.net.link and game.net.link.is_open():
+		# RANKED: leaving on purpose is giving up now (the match server would otherwise wait a minute for a dropped
+		# connection, the opponent paused: docs/ranked_ladder.md)
+		game.player_surrender()
+		game.net.link.flush()
+		ranked_match = ""
 	if game and game.rec and not game.rec.done:
 		var rp_left := game.rec.finish(-1, true)      # (left before the end: the replay so far is kept)
 		if game.net and game.net.is_host and rp_left != "":

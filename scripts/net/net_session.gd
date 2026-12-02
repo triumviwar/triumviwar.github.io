@@ -13,6 +13,7 @@ extends Node
 
 signal lost(why: String)
 signal replay_got(path: String)   # guest: the host's whole replay has arrived (saved there)
+signal dropped_out(team: int)     # host, rejoin_grace: a player who dropped did not come back in time (ranked: a forfeit)
 
 const SNAP_EVERY := 0.1
 const SNAP_PAUSED := 0.5          # while paused nothing moves: a picture every half second is plenty
@@ -126,6 +127,13 @@ var pause_by := -1                # the team whose PAUSE holds the match (-1: no
 var away := false                 # the host's game is in the background (a hidden browser tab, the app put away)
 var pause_t := 0.0                # seconds this pause has lasted
 var pauses_left := {}             # team -> pauses it still has (the host counts; the guests hear it)
+# ---- a dropped player may come back (RANKED, docs/ranked_ladder.md): the match waits, paused, up to rejoin_grace s
+var rejoin_grace := 0.0           # host: 0 = off (friendly online: a computer plays on for whoever left)
+var drop_wait := {}               # host: team -> seconds it still has to come back
+var rejoining := {}               # host: relay id -> team, a player back whose game is still loading
+var drop_team := -1               # both: the team the match waits for (-1: none), for the banner
+var drop_secs := 0.0
+var _drop_ms := 0
 var hidden := false               # this machine's window / app is in the background
 var _hidden_ms := 0
 var _vis_cb = null                # (web) the page's visibilitychange listener: kept, or the browser drops it
@@ -247,13 +255,15 @@ func _process(delta: float) -> void:
 	_tick_ping(delta, now)
 	if paused():
 		pause_t += minf(delta, 0.5)          # (a long frame is a hidden window, not pause time)
-		if is_host and pause_by >= 0 and pause_t >= PAUSE_MAX:
+		if is_host and pause_by >= 0 and pause_t >= PAUSE_MAX and drop_wait.is_empty():
 			_host_pause(-1, false, -1)       # the pause ran out
 	if not is_host:
 		_tick_waiting(now)
 		_tick_camera(delta)
 		return
 	_tick_quiet(now)
+	if not drop_wait.is_empty():
+		_tick_drops(delta)
 	if rp_pos < rp_out.size():
 		_send_replay_part()
 	if not held.is_empty():
@@ -1117,6 +1127,82 @@ func set_hidden(on: bool) -> void:
 
 # ------------------------------------------------------------------ pause
 
+## Host, rejoin_grace: a player's connection went: the match waits for them (paused) instead of handing their side to a
+## computer; if they are not back within rejoin_grace s, dropped_out (the match host makes it a forfeit).
+func _dropped(pr: int) -> void:
+	var team: int = peer_team.get(pr, -1)
+	if team < 0 or game.over or lost_peers.has(pr):
+		return
+	lost_peers[pr] = true
+	rejoining.erase(pr)
+	if drop_wait.has(team):
+		return                            # (its new connection dropped while loading: the same wait goes on)
+	drop_wait[team] = rejoin_grace
+	_log("%s dropped out: waiting up to %d s for them to come back" % [_who(team), int(rejoin_grace)])
+	if game.mlog:
+		game.mlog.add("(online) %s's connection dropped: the match waits for them" % game.mlog.who(team))
+	_state(team, away, "drop", team, rejoin_grace)
+
+
+func _tick_drops(delta: float) -> void:
+	for team in drop_wait.keys():
+		drop_wait[team] = float(drop_wait[team]) - delta
+		if float(drop_wait[team]) > 0.0:
+			continue
+		drop_wait.erase(team)
+		_log("%s did not come back in time" % _who(int(team)))
+		if drop_wait.is_empty() and pause_by >= 0:
+			_state(-1, away, "timeout", int(team), pause_t)
+		dropped_out.emit(int(team))
+
+
+## Host: the player of `team` is back on relay id `pr` (NetLobby checked its ticket). Its side's picture starts afresh
+## (every row it may see sent whole), the old connection's counts move over, and the match goes on once its game has
+## loaded ("ready": _back_in).
+func rejoin(pr: int, team: int) -> void:
+	var old_aud := {}
+	for p in peer_team.keys():
+		if int(peer_team[p]) == team and int(p) != pr:
+			if audit.has(p):
+				old_aud = audit[p]
+				audit.erase(p)
+			peer_team.erase(p)
+			lost_peers.erase(p)
+			ready_peers.erase(p)
+			_heard.erase(p)
+			_quiet.erase(p)
+			acks.erase(p)
+	lost_peers.erase(pr)
+	ready_peers.erase(pr)
+	peer_team[pr] = team
+	_heard[pr] = Time.get_ticks_msec()
+	if not old_aud.is_empty() and not audit.has(pr):
+		audit[pr] = old_aud
+	rejoining[pr] = team
+	var sd := int(game.sides[team])
+	views = views.filter(func(v: NetView) -> bool: return v.spectator or int(v.sides[0]) != sd)
+	_views_n = -1
+	_eyes_n = -1
+	if not drop_wait.has(team):
+		drop_wait[team] = rejoin_grace       # (back before the host heard it leave: it still waits for the load)
+		_state(team, away, "drop", team, rejoin_grace)
+	_log("%s is back (relay id %d): sending their game" % [_who(team), pr])
+
+
+func _back_in(pr: int) -> void:
+	var team := int(rejoining[pr])
+	rejoining.erase(pr)
+	drop_wait.erase(team)
+	if go_given:
+		link.send({"t": "go"}, pr)
+	if game.mlog:
+		game.mlog.add("(online) %s came back" % game.mlog.who(team))
+	if drop_wait.is_empty() and pause_by == team:
+		_state(-1, away, "resume", team, pause_t)
+	else:
+		link.send({"t": "pause", "by": pause_by, "away": away, "ev": "", "who": -1, "secs": 0.0, "left": pauses_left}, pr)
+
+
 func paused() -> bool:
 	return pause_by >= 0 or away
 
@@ -1144,6 +1230,9 @@ func _host_pause(team: int, on: bool, peer: int) -> void:
 		_state(team, away, "pause", team, 0.0)
 	else:
 		if pause_by < 0:
+			return
+		if not drop_wait.is_empty() and team >= 0:
+			_say_to(peer, "The match waits for the player who lost the connection.")
 			return
 		_state(-1, away, "resume" if team >= 0 else "timeout", team, pause_t)
 
@@ -1180,6 +1269,12 @@ func _apply_state(by: int, aw: bool, ev: String, who: int, secs: float) -> void:
 	if not is_host and aw:
 		waiting = false
 	var name := game.team_name(who).capitalize() if who >= 0 else ""
+	if ev == "drop":
+		drop_team = who
+		drop_secs = secs
+		_drop_ms = Time.get_ticks_msec()
+	elif ev != "":
+		drop_team = -1
 	match ev:
 		"pause":
 			_log("paused by %s (%d pauses left)" % [_who(who), int(pauses_left.get(who, 0))])
@@ -1202,6 +1297,11 @@ func _apply_state(by: int, aw: bool, ev: String, who: int, secs: float) -> void:
 
 ## The banner while paused: "Paused by Pink" or "The host's game is in the background".
 func pause_text() -> String:
+	if drop_team >= 0:
+		var left := maxi(0, ceili(drop_secs - (Time.get_ticks_msec() - _drop_ms) / 1000.0))
+		if drop_team == game.human:
+			return Loc.t("You are back: the match goes on once your game has loaded.")
+		return Loc.t("%s lost the connection: waiting %d s for them to come back.") % [game.team_name(drop_team).capitalize(), left]
 	if away:
 		return "The host's game is in the background." if not is_host else "Your game was in the background."
 	if pause_by >= 0:
@@ -1223,6 +1323,8 @@ func _on_message(from: int, m: Dictionary) -> void:
 		"ready":
 			if is_host:
 				ready_peers[from] = true
+				if rejoining.has(from):
+					_back_in(from)
 				if spec_peers.has(from) and go_given:
 					# a spectator who joined the match under way: go at once, and the pause as it stands
 					link.send({"t": "go"}, from)
@@ -1444,6 +1546,9 @@ func _apply_pending() -> void:
 func _on_notice(d: Dictionary) -> void:
 	if String(d.get("t", "")) == "leave" and is_host and spec_peers.has(int(d.get("id", -1))):
 		drop_spectator(int(d.get("id", -1)))       # (a spectator went: the match goes on as it was)
+		return
+	if String(d.get("t", "")) == "leave" and is_host and rejoin_grace > 0.0:
+		_dropped(int(d.get("id", -1)))
 		return
 	if String(d.get("t", "")) == "leave" and is_host:
 		var team: int = peer_team.get(int(d.get("id", -1)), -1)

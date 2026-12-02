@@ -1,0 +1,12 @@
+# What the ranked server's image (tools/ladder/deploy/Dockerfile) leaves out: big folders it never reads.
+.git
+.godot
+art
+docs
+build
+android
+*.apk
+*.aab
+tools/ladder/data
+tools/ladder/deploy/ladder.env
+**/__pycache__

@@ -49,6 +49,7 @@ func login(done: Callable) -> void:
 			done.call(b)
 			return
 		call_api(HTTPClient.METHOD_POST, "/login", b, func(d: Dictionary) -> void:
+			Identity.done_with_ticket()       # (read by the ladder, or refused: Steam may let it go)
 			if d.has("token"):
 				token = String(d["token"])
 				me = d
@@ -62,8 +63,8 @@ func profile(done: Callable) -> void:
 		done.call(d))
 
 
-func queue(faction: String, region: String, done: Callable) -> void:
-	call_api(HTTPClient.METHOD_POST, "/queue", {"faction": faction, "region": region,
+func queue(faction: String, region: String, done: Callable, wide := true) -> void:
+	call_api(HTTPClient.METHOD_POST, "/queue", {"faction": faction, "region": region, "wide": wide,
 		"version": String(ProjectSettings.get_setting("application/config/version", "dev"))}, done)
 
 
@@ -79,5 +80,62 @@ func match_result(id: String, done: Callable) -> void:
 	call_api(HTTPClient.METHOD_GET, "/match/" + id, null, done)
 
 
-func leaderboard(faction: String, done: Callable) -> void:
-	call_api(HTTPClient.METHOD_GET, "/leaderboard" + ("?faction=" + faction if faction != "" else ""), null, done)
+func leaderboard(faction: String, done: Callable, season := 0) -> void:
+	var q: Array = []
+	if faction != "":
+		q.append("faction=" + faction)
+	if season > 0:
+		q.append("season=%d" % season)
+	call_api(HTTPClient.METHOD_GET, "/leaderboard" + ("?" + "&".join(q) if not q.is_empty() else ""), null, done)
+
+
+## The seasons, newest first, with this player's record in each ({"seasons": [{id, name, start, ends, current, you}]}).
+func seasons(done: Callable) -> void:
+	call_api(HTTPClient.METHOD_GET, "/seasons", null, done)
+
+
+## REJOIN: our match still being played -> {"state": "found", match, seat, ticket, relay, room} (a fresh ticket), or
+## {"state": "none"} (it is over, or never was).
+func rejoin(done: Callable) -> void:
+	call_api(HTTPClient.METHOD_GET, "/rejoin", null, done)
+
+
+## REPORT A PLAYER: the other player of one of our matches. reason: cheating, abuse, afk, smurf, other.
+func report(match_id: String, reason: String, text: String, done: Callable) -> void:
+	call_api(HTTPClient.METHOD_POST, "/report", {"match": match_id, "reason": reason, "text": text.left(500)}, done)
+
+
+## The regions this ladder takes ({"regions": [{id, label, ping}]}; ping: an address to time).
+func regions(done: Callable) -> void:
+	call_api(HTTPClient.METHOD_GET, "/regions", null, done)
+
+
+## How far away a region's server is: the quickest of `tries` small requests to its ping address, in msec (-1: no
+## answer). A whole request (with its connection) counts, so it reads a little higher than a game's ping: it is for
+## comparing the regions with each other.
+func ping_url(url: String, done: Callable, tries := 3) -> void:
+	if url == "":
+		done.call(-1)
+		return
+	var best := [-1]
+	var left := [tries]
+	var once := [Callable()]
+	once[0] = func() -> void:
+		var h := HTTPRequest.new()
+		h.timeout = 4.0
+		add_child(h)
+		var t0 := Time.get_ticks_msec()
+		h.request_completed.connect(func(res: int, code: int, _hd: PackedStringArray, _raw: PackedByteArray) -> void:
+			h.queue_free()
+			if res == HTTPRequest.RESULT_SUCCESS and code == 200:
+				var ms := Time.get_ticks_msec() - t0
+				best[0] = ms if best[0] < 0 else mini(best[0], ms)
+			left[0] -= 1
+			if left[0] > 0:
+				once[0].call()
+			else:
+				done.call(best[0]))
+		if h.request(url) != OK:
+			h.queue_free()
+			done.call(best[0])
+	once[0].call()

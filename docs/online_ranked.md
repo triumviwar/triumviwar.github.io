@@ -1,5 +1,10 @@
 # Ranked online play (prototype, 0.34.0)
 
+> **Since the job ranked-ladder (2026-12-02): `docs/ranked_ladder.md`** takes this prototype to release quality:
+> reconnect after a dropped connection, regions by ping, seasons, report a player, the ladder's settings, safety,
+> database upgrades, backups, health checks, a Docker setup with a step-by-step server guide, and the checklist for
+> when Steam confirms. This page still explains how ranked works and why; where they differ, ranked_ladder.md is current.
+
 The owner's decisions (2026-11-13 01:04): for RANKED play **our server runs every match** (both players are guests: no
 map hacks, no faked results); the ranked ladder is **Steam players only** at launch (the SteamID64 is the account;
 Android and web keep today's friendly online with room codes); **build a working prototype now**; **ban cheaters by
@@ -81,8 +86,9 @@ map:... seed:... f0:... f1:... sid0:... sid1:... out:... [maxsecs:3600] [noshow:
   `local_relay.mjs`). A direct WebSocket server can come later without changing the clients' protocol.
 - `game.dedicated` (with `demo`, no local player): messages for players go to the guests (`Game.tell`), no AI is run.
 - Ranked rules on the session: `strict` (below), `flood_max` 40 orders a second, the audit (below).
-- A player who leaves forfeits at once (the prototype has no reconnect). Nobody joins within 90 s: a no-show (no rating
-  change). A match host that dies without a result: the ladder aborts the match (no rating change).
+- A player whose connection drops has `grace` seconds (60) to come back while the match waits, paused; not back: a
+  forfeit (docs/ranked_ladder.md "Reconnect"; the prototype had a leave forfeit at once). Nobody joins within 90 s: a
+  no-show (no rating change). A match host that dies without a result: the ladder aborts the match (no rating change).
 - Brood surrender fixed on the way: `player_surrender` only destroyed buildings, and the Brood has none (it lives while
   its Mother does), so a Brood player could not give up; now the Mother falls too (all modes).
 
@@ -184,7 +190,7 @@ Not covered (be honest with players about it):
 - **Information already on the player's screen** (its own fog memory, sounds): fine by design.
 - **The small leaks listed in Fog**, the relay seeing the traffic (it is ours), denial of service against our servers,
   smurfing and account sharing, win trading between two accounts (watch for pairs that meet often).
-- **Reconnects**: a dropped connection is a loss in this prototype.
+- **Reconnects**: built since (docs/ranked_ladder.md): a dropped player has a minute to come back.
 
 ## Bans and appeals
 
@@ -312,7 +318,7 @@ Friendly online (room codes) and single player send nothing to our servers excep
 
 ## Open (the next steps)
 
-Reconnect after a dropped connection (a grace time, the host keeps the seat); a match host runner per machine (several
-machines); regions (a relay and hosts per region; the queue already carries a region); rate limits on the ladder's HTTP;
+(Reconnect, regions with ping and rate limits: done, docs/ranked_ladder.md.) A match host runner per machine (several
+machines);
 the small fog leaks above; per-faction ratings if wanted; a spectator/caster mode on the server; the ranked map pool
 (`LADDER_MAPS`, today all 1v1 maps); statistics over replays for automation.
