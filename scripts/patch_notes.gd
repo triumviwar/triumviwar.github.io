@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.316", "items": [
+		"For testing only (no change to the game): the Crown's research can be moved off the Armoury for a match (crownres:mill, crownres:trade or crownres:spread), to study spreading it over the Barracks, Foundry and Powder Mill (docs/crown_research_study.md).",
+	]},
 	{"v": "0.38.315", "items": [
 		"THE BRASS SERPENT IS STRONGER (docs/serpent_buff.md): more health (the head 100, was 80; a small gear 35, was 25; a big gear 75, was 55), a harder bite (6 + 1.6 a gear's weight, was 4 + 1.3) that also comes faster as it grows (the wait between bites grows half as much), and less supply for its gears (a quarter of a supply a small gear, a half a big one). A new Serpent: 310 health, 3 supply (was 230 and 4); a full one of 16 small gears: 660 health, 5 supply (was 480 and 9). The Clockwork computer now takes its Serpents along when it attacks and feeds them gears (still none against the Crown).",
 	]},

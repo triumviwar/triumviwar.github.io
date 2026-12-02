@@ -4425,7 +4425,7 @@ func can_train(b: Building, key: String) -> String:
 	var rs: String = u.get("research", "")
 	if rs != "" and not has_tech(b.team, rs):
 		var info: Dictionary = Defs.RESEARCH[rs]
-		return "Research %s at the %s first." % [info["name"], Defs.BUILDINGS[info["at"]]["name"]]
+		return "Research %s at the %s first." % [info["name"], Defs.BUILDINGS[Defs.research_at(rs)]["name"]]
 	# the tech step: the Brood's and the Clockwork's ranged units need their second economy building
 	var reqs: Array = u["requires"] if u.get("requires", "") is Array else ([u["requires"]] if u.get("requires", "") != "" else [])
 	for req in reqs:
@@ -4516,7 +4516,7 @@ func researching(t: int, key: String) -> bool:
 
 func research_problem(b: Building, key: String) -> String:
 	var info: Dictionary = Defs.RESEARCH[key]
-	if not b.built or b.kind != info["at"]:
+	if not b.built or b.kind != Defs.research_at(key):
 		return "Can't research that here."
 	if has_tech(b.team, key):
 		return "Already done."

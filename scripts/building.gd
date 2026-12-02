@@ -1696,7 +1696,7 @@ func has_work_bar() -> bool:
 		return true
 	if _researchers.is_empty():
 		for k in Defs.RESEARCH:
-			_researchers[String(Defs.RESEARCH[k].get("at", ""))] = true
+			_researchers[Defs.research_at(k)] = true
 	return _researchers.has(kind)
 
 

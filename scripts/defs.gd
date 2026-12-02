@@ -1811,6 +1811,37 @@ const RESEARCH := {
 		"time": 45.0, "stage": 1, "icon": "nbr_swamp_mending", "heal": 0.012, "heal_min": 1.0, "heal_max": 6.0, "calm": 4.0,
 		"about": "On your swamp, a creature not hit for 4 s mends faster: 1.2% of its health a second more (at least 1, at most 6), on top of the swamp's own 2."},
 }
+## THE CROWN'S RESEARCH SPREAD (crown-research-study, docs/crown_research_study.md; the owner 2026-12-02: "Spreading the
+## Crown's research over its other buildings: do a study"). A STUDY SWITCH, off by default: the match switch
+## `crownres:<layout>` moves some Crown research from the Armoury to another building, for that run of the game (every
+## Crown player). Read everywhere through research_at(key) instead of RESEARCH[key]["at"]. Nothing changes without it.
+##   mill   (LIGHT TOUCH): Prepared Charges at the Powder Mill (the owner's own example); the rest stays.
+##   trade  (BY TRADE): the cheap infantry kit at the Barracks (Socket Bayonet, Shot Pouch), the gunners' drills where the
+##          guns and the powder are (Prepared Charges at the Powder Mill, Gunner's Quadrant at the Foundry); Armour and the
+##          three musket locks stay at the Armoury (the Cavalry Charge is the Horse Breeder's already).
+##   spread (NO ARMOURY RESEARCH): bayonet, pouch and the three locks at the Barracks, Armour and the Quadrant at the
+##          Foundry, Prepared Charges at the Powder Mill; the Armoury keeps only the band and the refits.
+const RESEARCH_LAYOUTS := {
+	"mill": {"charges": "powder_mill"},
+	"trade": {"bayonet": "barracks", "pouch": "barracks", "charges": "powder_mill", "quadrant": "foundry"},
+	"spread": {"bayonet": "barracks", "pouch": "barracks", "matchlock": "barracks", "flintlock": "barracks",
+		"caplock": "barracks", "armour": "foundry", "quadrant": "foundry", "charges": "powder_mill"},
+}
+static var research_layout: Dictionary = _research_layout_arg()
+
+
+static func _research_layout_arg() -> Dictionary:
+	for a in OS.get_cmdline_user_args():
+		if a.begins_with("crownres:"):
+			return RESEARCH_LAYOUTS.get(a.substr(9), {})
+	return {}
+
+
+## Where a research is made: its RESEARCH "at", unless the study switch `crownres:<layout>` moved it.
+static func research_at(key: String) -> String:
+	return String(research_layout.get(key, RESEARCH[key].get("at", "")))
+
+
 ## The musket locks, in order.
 const LOCKS := ["matchlock", "flintlock", "caplock"]
 ## Light and armoured: a soldier of these kinds refitted with Armour (or trained armoured)

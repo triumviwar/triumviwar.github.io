@@ -554,7 +554,7 @@ static func restore(game: Game, d: Dictionary) -> void:
 		for qi in saved_q.size():
 			var x := String(saved_q[qi]) if String(saved_q[qi]).begins_with("@") else _kind(String(saved_q[qi]))
 			x = MarchingBand.OLD_QUEUE.get(x, x)       # (band-v2: the old Fifer / Piper research in a queue is the musician now)
-			if x.begins_with("@") and Defs.RESEARCH.has(x.substr(1)) and String(Defs.RESEARCH[x.substr(1)]["at"]) != bk:
+			if x.begins_with("@") and Defs.RESEARCH.has(x.substr(1)) and Defs.research_at(x.substr(1)) != bk:
 				# (a research queued where it is no longer made: SHIELD WALL at a Light Works, from before 0.38.19
 				# (escapement-research). Paid back in full, like a CANCEL; the player queues it again at the Escapement)
 				game.refund(int(bd["t"]), x)
