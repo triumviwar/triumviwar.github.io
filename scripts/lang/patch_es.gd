@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.330": ["La vista noreste del Gran Dador de Cuerda es ahora una pintura de verdad en lugar de un collage: alejándose hacia arriba a la derecha, con la tolva y la placa trasera remachada más cerca, una escotilla atornillada en el tambor lateral y el brazo largo de dar cuerda extendido."],
 	"0.38.329": ["Un eje de acantilado roto está pintado: el muñón de latón partido echa humo en su cojinete y su engranaje agrietado yace caído abajo. Un eje que aún espera un edificio en el otro nivel muestra allí una placa de encaje de hierro vacía."],
 	"0.38.328": ["Los ejes de acantilado están pintados: un engranaje de latón con doce dientes gira arriba y al pie del acantilado, unidos por un eje de latón pulido con collares de hierro y cojinetes (a medio construir se ve desvaído en su andamio)."],
 	"0.38.327": ["La Casa del Cuco la construye su cajón en etapas pintadas: los brazos de latón levantan las paredes de madera y el balcón de los pájaros, sostienen la esfera en su sitio y luego colocan el tejado rojo inclinado. Todo edificio del Mecanismo con un encargo para ChatGPT tiene ya etapas de construcción pintadas."],

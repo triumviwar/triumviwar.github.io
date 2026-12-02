@@ -1,4 +1,26 @@
 {
- "source": "derived",
+ "arm": {
+  "bow": [
+   800,
+   920,
+   846,
+   969
+  ],
+  "root": [
+   732,
+   972
+  ],
+  "tip": [
+   800,
+   944
+  ]
+ },
+ "box": [
+  196,
+  912,
+  395,
+  1098
+ ],
+ "source": "art/redraws/great_winder_ne_chatgpt.png",
  "y0": 846
 }
