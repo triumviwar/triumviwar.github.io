@@ -527,8 +527,8 @@ func inside_spot(kind: String, h: Building) -> Vector2i:
 		var tl: Vector2i = c
 		var mid := Vector2(tl) + Vector2(size) * 0.5
 		var d := mid.distance_to(hc)
-		if d >= bd or d > float(Defs.ECON_RANGE) - 0.5 or d < 4.0:
-			continue
+		if d > bd or (d == bd and not (fair and _cn_less(tl, best, size))) or d > float(Defs.ECON_RANGE) - 0.5 or d < 4.0:
+			continue        # (fair: of two as near, the first in our start's reading order)
 		var ok := true
 		for y in range(-1, size.y + 1):
 			for x in range(-1, size.x + 1):

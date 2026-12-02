@@ -105,6 +105,10 @@ func _init(a) -> void:
 	ai = a
 
 
+## (crown-spot-study, docs/crown_spot_study.md) the expansion wall's switch: `-- fairwall:off` also puts these back.
+static var FAIR := not OS.get_cmdline_user_args().has("fairwall:off")
+
+
 var game:
 	get:
 		return ai.game
@@ -214,7 +218,12 @@ func _main_cells() -> Array:
 	var home := Vector2(game.starts[ai.team]) + Vector2(2.5, 2.0)
 	var start: Vector2i = game.cell_of((_bc + _in * LINE_BACK) * T)
 	if not game.in_map(start) or int(game.height[game.idx(start)]) != _home_h or not game.passable(start, ai.team):
-		start = game.nearest_free(Vector2i(int(home.x), int(home.y) + 3), 6)
+		if FAIR:
+			# (crown-spot-study: "three below the hall" as our start's frame reads it; nearest_free looks round in that frame)
+			var hk: Vector2 = game.sym_pt(ai.team, home * T) / T
+			start = game.nearest_free(game.sym_rect(ai.team, Vector2i(int(hk.x), int(hk.y) + 3), Vector2i.ONE), 6, ai.team)
+		else:
+			start = game.nearest_free(Vector2i(int(home.x), int(home.y) + 3), 6)
 	if not game.in_map(start) or int(game.height[game.idx(start)]) != _home_h:
 		return out
 	var seen := {start: true}
@@ -1145,12 +1154,15 @@ func _loop() -> void:
 
 func _open_near(p: Vector2) -> Vector2:
 	var c0: Vector2i = game.cell_of(p)
+	var fair: bool = FAIR       # (crown-spot-study: round the cell in our start's reading order)
+	if fair:
+		c0 = game.sym_cell(ai.team, p)
 	for r in 5:
 		for dy in range(-r, r + 1):
 			for dx in range(-r, r + 1):
 				if maxi(absi(dx), absi(dy)) != r:
 					continue
-				var c := c0 + Vector2i(dx, dy)
+				var c: Vector2i = c0 + (game.sym_off(ai.team, Vector2i(dx, dy)) if fair else Vector2i(dx, dy))
 				if game.in_map(c) and game.open_cell(c) and game.in_open_map(c):
 					return game.cell_center(c)
 	return Vector2.INF
