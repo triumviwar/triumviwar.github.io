@@ -1390,7 +1390,9 @@ static func ai_produce(ai) -> bool:
 	var spent := false
 	if mine.size() + queued < want:
 		for w in works:
-			if (w.queue as Array).is_empty() and game.gear_net.spring_for(w) != null and game.can_train(w, KIND) == "":
+			# (serpent-buff, serpcoach: queued behind one other job, not only at an idle Heavy Works: its queue is nearly
+			# always busy with Pendulums and Ballistas, so the Serpents came late or never)
+			if (w.queue as Array).size() < (2 if Study.coach_on(t) else 1) and game.gear_net.spring_for(w) != null and game.can_train(w, KIND) == "":
 				if game.train(w, KIND) == "":
 					ai.note("OPTIMAL: a Brass Serpent from the Heavy Works (%s)" % game.faction_of(foe))
 					spent = true

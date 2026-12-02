@@ -523,6 +523,10 @@ func _computer() -> void:
 		if a.team != 0:
 			a.process_mode = Node.PROCESS_MODE_DISABLED      # (a passive Crown)
 	var ai = g.ais.filter(func(a) -> bool: return a.team == 0)[0]
+	# (serpent-buff: the coached push takes the Serpents out against the passive Brood's base and they die there; the gear
+	# checks below need them at home)
+	BrassSerpent.Study._cache["front/0"] = false
+	BrassSerpent.Study._cache["front/-1"] = false
 	check("the computer plays OPTIMAL", ai.opt != null and BrassSerpent.ai_on(ai))
 	var hall: Building = _bmine(g, "clocktower")[0]
 	g.players[0]["gold"] = 8000
@@ -557,8 +561,8 @@ func _computer() -> void:
 	var waited := await _await(g, func() -> bool:
 		g.players[0]["gold"] = maxi(int(g.players[0]["gold"]), 3000)
 		g.players[0]["tension"] = maxf(float(g.players[0]["tension"]), 600.0)
-		return _umine(g, K).size() >= 2, 300.0)
-	check("OPTIMAL makes two Brass Serpents against the Brood", _umine(g, K).size() >= 2, "%d after %.0f s" % [_umine(g, K).size(), waited])
+		return _umine(g, K).size() >= int(BrassSerpent.AI_WANT["brood"]), 300.0)
+	check("OPTIMAL makes its Brass Serpents against the Brood (AI_WANT)", _umine(g, K).size() >= int(BrassSerpent.AI_WANT["brood"]), "%d after %.0f s" % [_umine(g, K).size(), waited])
 	var grew := await _await(g, func() -> bool:
 		g.players[0]["gold"] = maxi(int(g.players[0]["gold"]), 3000)
 		g.players[0]["tension"] = maxf(float(g.players[0]["tension"]), 600.0)
