@@ -8,7 +8,7 @@ at the Powder Mill); the Cavalry Charge already moved to the Horse Breeder in 0.
 This is a STUDY. The game does not change: the layouts are behind a match switch that is off unless a tool starts a game
 with it. The owner decides.
 
-Short answer, for those who read only this line: RESULTS_SHORT
+Short answer, for those who read only this line: spreading by trade (bayonet and pouch at the Barracks, Prepared Charges at the Powder Mill, the Gunner's Quadrant at the Foundry, Armour and the locks stay at the Armoury) is the layout that fits the game, and in 42 paired computer games it changed nothing measurable in the results while it brought four upgrades 3 to 5 minutes sooner. Taking ALL research off the Armoury made the Crown clearly worse against the Brood (it ran out of powder). Recommended: BY TRADE if the owner wants the spread; nothing is changed until he says so.
 
 ## 1. How research works today, for every faction
 
@@ -172,15 +172,154 @@ choice (whether and when to build the Armoury), which today is a real decision.
 
 ## 4. The games
 
-RESULTS
+Hard OPTIMAL against Hard OPTIMAL to 20:00, on version 0.38.311, on the six parity maps. Each game was played once
+with today's layout and once with the new one, with the same seed, map and start spot (game i: seed 1127001 + i, the
+spot split fixed half and half, as in the Rootmaw 1.1 study), so each pair differs only by the layout. 18 pairs against
+the Brood (three layouts), 18 against the Clockwork, 6 in the mirror: 100 games. The computer's research rules were not
+touched: it buys each research where the layout puts it, by the same rules as today (so the numbers show the layout
+with today's computer, not a computer coached for it).
+
+How to read the tables: "won or led" = won, or 10% ahead at the bell (income earned + 2 x army). "mean g" is the
+Crown's score against the other's on a log scale: 0 is even, plus is the Crown ahead. "Paired" is the difference
+between the two layouts on the same games, with its t (under about 2 is within the noise).
+
+### Crown v Brood (18 paired games)
+
+| layout | Crown won | Crown led | even | other led | other won | Crown won or led | other won or led | mean g |
+|---|---|---|---|---|---|---|---|---|
+| today (Armoury) | 0 | 2 | 0 | 5 | 11 | 2 | 16 | -1.53 |
+| BY TRADE | 0 | 1 | 1 | 5 | 11 | 1 | 16 | -1.54 |
+| NO ARMOURY RESEARCH | 0 | 0 | 0 | 2 | 16 | 0 | 18 | -2.14 |
+
+Paired: BY TRADE minus today, mean g -0.01 (t -0.0), better for the Crown in 8, worse in 8.
+
+Paired: NO ARMOURY RESEARCH minus today, mean g -0.60 (t -2.7), better for the Crown in 4, worse in 9.
+
+Income earned and army, Crown / other:
+
+| layout | income 8:00 | 12:00 | 16:00 | army 8:00 | 12:00 | 16:00 |
+|---|---|---|---|---|---|---|
+| today (Armoury) | 6,713 / 6,561 | 12,964 / 15,990 | 18,405 / 24,653 | 1,255 / 931 | 1,593 / 2,707 | 989 / 3,169 |
+| BY TRADE | 6,608 / 6,457 | 12,781 / 15,196 | 17,503 / 22,780 | 1,187 / 1,021 | 1,648 / 1,989 | 1,184 / 3,299 |
+| NO ARMOURY RESEARCH | 6,650 / 6,504 | 12,869 / 15,954 | 16,226 / 25,186 | 1,141 / 1,043 | 1,674 / 2,123 | 129 / 3,712 |
+
+When the Crown's research landed (median of the games it landed in by 20:00, and in how many):
+
+| research | today (Armoury) | BY TRADE | NO ARMOURY RESEARCH |
+|---|---|---|---|
+| bayonet | 16:52 (4 of 18) | 7:30 (17 of 18) | 7:15 (17 of 18) |
+| matchlock | 15:42 (4 of 18) | 17:45 (5 of 18) | 7:05 (17 of 18) |
+| pouch | 18:40 (3 of 18) | 8:25 (17 of 18) | 9:45 (16 of 18) |
+| armour | 15:47 (2 of 18) | 17:55 (1 of 18) | 9:00 (11 of 18) |
+| flintlock | 16:25 (3 of 18) | 18:52 (4 of 18) | 9:35 (17 of 18) |
+| charges | 17:30 (1 of 18) | 9:32 (16 of 18) | 9:50 (5 of 18) |
+| caplock | 19:30 (1 of 18) | - (0 of 18) | 11:35 (9 of 18) |
+| quadrant | - (0 of 18) | 11:12 (14 of 18) | 12:10 (3 of 18) |
+| charge | 7:17 (16 of 18) | 7:22 (16 of 18) | 6:57 (16 of 18) |
+
+### Crown v Clockwork (18 paired games)
+
+| layout | Crown won | Crown led | even | other led | other won | Crown won or led | other won or led | mean g |
+|---|---|---|---|---|---|---|---|---|
+| today (Armoury) | 5 | 8 | 2 | 3 | 0 | 13 | 3 | +0.62 |
+| BY TRADE | 6 | 9 | 2 | 1 | 0 | 15 | 1 | +0.82 |
+
+Paired: BY TRADE minus today, mean g +0.21 (t 0.6), better for the Crown in 8, worse in 9.
+
+Income earned and army, Crown / other:
+
+| layout | income 8:00 | 12:00 | 16:00 | army 8:00 | 12:00 | 16:00 |
+|---|---|---|---|---|---|---|
+| today (Armoury) | 8,656 / 9,893 | 17,622 / 19,898 | 29,845 / 28,728 | 1,350 / 1,276 | 2,061 / 2,806 | 3,058 / 3,002 |
+| BY TRADE | 8,846 / 9,900 | 18,002 / 20,111 | 32,403 / 28,308 | 1,182 / 1,338 | 2,470 / 2,778 | 3,373 / 2,873 |
+
+When the Crown's research landed (median of the games it landed in by 20:00, and in how many):
+
+| research | today (Armoury) | BY TRADE |
+|---|---|---|
+| bayonet | 10:40 (18 of 18) | 7:17 (18 of 18) |
+| matchlock | 9:47 (18 of 18) | 10:20 (17 of 18) |
+| pouch | 12:40 (17 of 18) | 8:05 (18 of 18) |
+| armour | 9:57 (18 of 18) | 10:00 (17 of 18) |
+| flintlock | 11:17 (18 of 18) | 11:25 (17 of 18) |
+| charges | 12:10 (17 of 18) | 7:22 (18 of 18) |
+| caplock | 13:15 (18 of 18) | 12:45 (17 of 18) |
+| quadrant | 13:27 (16 of 18) | 8:12 (18 of 18) |
+| charge | 7:35 (17 of 18) | 8:05 (18 of 18) |
+
+### Crown mirror (both Crowns under the same rule) (6 paired games)
+
+| layout | decided by 20:00 | mean game end |
+|---|---|---|
+| today (Armoury) | 1 | 19:47 |
+| BY TRADE | 4 | 18:44 |
+
+When the Crown's research landed (median of the games it landed in by 20:00, and in how many):
+
+| research | today (Armoury) | BY TRADE |
+|---|---|---|
+| bayonet | 7:32 (12 of 12) | 6:32 (12 of 12) |
+| matchlock | 8:02 (12 of 12) | 8:10 (11 of 12) |
+| pouch | 9:37 (12 of 12) | 8:15 (12 of 12) |
+| armour | 8:52 (12 of 12) | 8:45 (11 of 12) |
+| flintlock | 10:20 (12 of 12) | 10:07 (10 of 12) |
+| charges | 13:02 (8 of 12) | 7:50 (6 of 12) |
+| caplock | 12:20 (9 of 12) | 12:25 (8 of 12) |
+| quadrant | 15:20 (3 of 12) | 9:52 (6 of 12) |
+| charge | 7:50 (12 of 12) | 8:07 (12 of 12) |
+
+### What the numbers say
+
+- BY TRADE brings the moved upgrades much sooner. Against the Clockwork: Prepared Charges 12:10 -> 7:22, the Quadrant
+  13:27 -> 8:12, the Bayonet 10:40 -> 7:17, the Pouch 12:40 -> 8:05. Against the Brood the bayonet, pouch, charges and
+  quadrant now land in 14 to 17 of 18 games (today 0 to 4 of 18). Armour and the locks stay where they were (they still
+  wait for the Armoury).
+- BY TRADE changes no result beyond the noise. Against the Clockwork the Crown won or led 15 of 18 (today 13), mean g
+  +0.21 (t 0.6), 8 games better and 9 worse. Against the Brood exactly even (g -0.01, 8 better, 8 worse). In the mirror
+  4 of 6 games were decided by 20:00 against 1 of 6 (too few games to mean much, but it leans the right way for the
+  mirror's long draws).
+- NO ARMOURY RESEARCH makes the Crown worse against the Brood: lost outright 16 of 18 (today 11), mean g -0.60 (t -2.7),
+  9 games worse and 4 better. That is beyond the noise.
+- Why: POWDER. Against the Brood the Crown computer is short of powder. Every research but the bayonet and the Charge
+  costs powder, the Armour refit costs 4 powder a Musketeer, and the better locks make the muskets burn powder faster
+  (the computer refits its idle soldiers whenever it has the gold). Its powder bank between
+  9:00 and 14:00 averaged 142 today, 75 by trade and 32 with no Armoury research. Against the Clockwork, where the Crown
+  is richer, the bank stayed at 157 by trade (187 today). Today's late Armoury works, by accident, as a brake that keeps
+  the powder for shots.
+- Not a fault of the layouts: in 7 of the 100 games the log shows SCRIPT ERRORs from code this job did not touch, in
+  both arms: AIHarassCrown._release_all (scripts/ai_harass_crown.gd:312, a freed unit passed to _release; 6 games) and
+  Ballista.line_shot (scripts/ballista.gd:338, a null target; 1 game). Worth a small fix in the jobs that own them.
 
 ## 5. Recommendation
 
-RECOMMENDATION
+1. If the owner wants the Crown's research spread: take BY TRADE (layout 2). It matches the other factions' pattern
+   (research on the thing it improves, and paid in production time where it blocks a queue), it keeps the Armoury as a
+   real building (armour and the gunsmith), it lets a scout read the Crown's plan from its buildings, and it measured
+   as harmless for the computer in every matchup while its upgrades came 3 to 5 minutes sooner.
+2. Do not take NO ARMOURY RESEARCH (layout 3): it costs the Armoury its reason to exist and measured clearly worse
+   against the Brood.
+3. LIGHT TOUCH (layout 1) is a part of layout 2 (only Prepared Charges moves); not measured on its own: if layout 2 is
+   harmless, so is it, but it does little.
+4. Whatever the layout, the measurements point at the real Crown question against the Brood: powder. With any layout
+   that brings research earlier, the Crown computer should hold back research and refits that cost powder while its
+   musket men are short of shots (a small rule in AI._research and AI._refit_army). That is computer coaching, not part
+   of this study; proposed as a follow-up.
+5. To adopt layout 2 for real: change the five "at" entries in Defs.RESEARCH (or keep the switch and turn it on by
+   default), the Barracks, Foundry, Powder Mill and Armoury "about" texts and their help lines (en/pt/es), the HOW TO
+   PLAY page, and the tutorial's Crown lesson if it names the Armoury for these. Old saves are safe: a research queued
+   at a building that no longer makes it is paid back on load (save_game.gd already does this).
 
 ## 6. Claude's choices (for the owner to confirm)
 
-CHOICES
+1. Prices and times unchanged in every layout: only the place moves, so the study measures the place.
+2. The Town Hall and the Church get no research (reasons in section 3).
+3. The switch is a rule of the match: it applies to every Crown player in the game, so in the mirror both Crowns use it.
+4. In BY TRADE the Gunner's Quadrant is at the Foundry while Prepared Charges (which it needs) is at the Powder Mill: a
+   chain across two buildings. It works (the game already lets a chain wait on research queued anywhere).
+5. The computer was not coached for the new layouts: it finds the research where the layout puts it, by today's rules.
+6. 18 pairs a matchup (6 in the mirror), not 30: the machine had 2 cores and about 6 hours. Small effects (under about
+   0.3 in g) cannot be seen with this many games.
+7. Layout 1 was not measured on its own (it is a part of layout 2).
 
 ## How to run it again
 
