@@ -61,6 +61,13 @@ var _band_grid := {}             # Vector2i (gear space / BAND_CELL) -> indices 
 var _band_box := Rect2()          # (gear space) round every band: band_at asks it first, every unit every tick
 const BAND_CELL := 256.0
 var view := false                # THE GEAR VIEW (the ` key, or GEAR VIEW on a Clockwork card): the whole network at a glance
+# GEAR LINKS (scripts/gear_links.gd, docs/clockwork_gear_links.md), rebuilt by solve:
+var shafts: Array = []           # [{"b": the building, "r": its receiver (null: none yet), "st": its site, "state": built|rising|port}]
+var shaft_of := {}               # Building -> its entry in `shafts`
+var towers_of := {}              # a gear network's id -> the Clocktowers in it (LINKED CLOCKTOWERS)
+var broken: Array = []           # [{"rim", "far" (gear space), "until" (_clock), "team"}]: shafts that just lost an end
+var _via_shaft := {}             # Building -> true: it hangs on its parent through a shaft (no ring mesh between them)
+var _built_pairs := {}           # "serial|serial" -> [rim, far, team]: the built shafts of the last solve
 
 
 func _ready() -> void:
@@ -329,7 +336,20 @@ func speed_mult(b: Building) -> float:
 	if Defs.TENSION_USERS.has(b.kind) and not spring_of.has(b):
 		return 0.0
 	# (its drive share, times its ring size's tempo: a small Light Works trains 15% faster, Defs.GEAR "tempo")
-	return GearEcon.work_mult(self, b) * tempo(b) if linked.has(b) else 0.0
+	return GearEcon.work_mult(self, b) * tempo(b) * (1.0 + link_bonus(b)) if linked.has(b) else 0.0
+
+
+## LINKED CLOCKTOWERS (GearLinks): the share faster a connected building works for the Clocktowers in its gear network
+## (0 with one; only the kinds drive speeds: GearEcon.uses_drive).
+func link_bonus(b: Building) -> float:
+	if not GearLinks.on() or not GearEcon.uses_drive(b.kind) or not net_of.has(b):
+		return 0.0
+	return GearLinks.bonus_for(int(towers_of.get(net_of[b], 0)))
+
+
+## The Clocktowers in b's gear network (0: not connected).
+func towers_with(b: Building) -> int:
+	return int(towers_of.get(net_of.get(b, -1), 0))
 
 
 ## A connected building's Mainspring (the nearest in its gear network), null when the network has none (or it is not
@@ -366,6 +386,10 @@ func solve() -> void:
 	drive_of = {}
 	bands = []
 	_band_grid = {}
+	shafts = []
+	shaft_of = {}
+	towers_of = {}
+	_via_shaft = {}
 	if not Defs.gear_mode or game == null:
 		return
 	var list: Array = []
@@ -381,10 +405,16 @@ func solve() -> void:
 	var slack := float(Defs.GEAR["slack"]) * T
 	var g0 := game
 	# (rings touch within the link gap, on the same ground level, meeting on it: THE LEVEL RULE)
-	var touch := func(a: int, j: int) -> bool:
+	var ring_touch := func(a: int, j: int) -> bool:
 		if (gp[a] as Vector2).distance_to(gp[j]) > float(rr[a]) + float(rr[j]) + slack:
 			return false
 		return int(lv[a]) == int(lv[j]) and joint_ok(g0, gp[a], rr[a], gp[j], rr[j], int(lv[a]))
+	# CLIFF SHAFTS (GearLinks): a built shaft meshes its building with its receiver on the other level
+	var extra := _solve_shafts(list)
+	var touch := func(a: int, j: int) -> bool:
+		if extra.has(a) and (extra[a] as Array).has(j):
+			return true
+		return ring_touch.call(a, j)
 	var q: Array = []
 	for i in list.size():
 		if list[i].kind == "clocktower":
@@ -409,6 +439,8 @@ func solve() -> void:
 						continue
 					linked[bj] = true
 					parent_of[bj] = list[a]
+					if not ring_touch.call(a, j):
+						_via_shaft[bj] = true
 					q.append(j)
 		if deferred.is_empty():
 			break
@@ -420,6 +452,8 @@ func solve() -> void:
 					break
 			linked[list[j]] = true
 			parent_of[list[j]] = list[par]
+			if not ring_touch.call(par, j):
+				_via_shaft[list[j]] = true
 			q.append(j)
 		deferred.clear()
 	# the Tension rule (TENSION FLOWS THROUGH THE NETWORK, 2026-10-31): each connected building's Mainspring is the
@@ -444,6 +478,10 @@ func solve() -> void:
 					net_of[list[j]] = nid
 					cq.append(j)
 		nid += 1
+	for k in q:          # (LINKED CLOCKTOWERS: the towers in each network)
+		if list[k].kind == "clocktower":
+			var nk: int = net_of[list[k]]
+			towers_of[nk] = int(towers_of.get(nk, 0)) + 1
 	var sq: Array = []              # (a search outwards from every Mainspring at once: the nearest one wins)
 	for k in q:
 		if list[k].kind == "mainspring":
@@ -479,7 +517,7 @@ func solve() -> void:
 		var b: Building = list[i]
 		order.append(b)
 		var p: Building = parent_of.get(b)
-		if p != null:
+		if p != null and not _via_shaft.has(b):
 			var others: Array = []
 			for k in q:
 				if k != i and list[k] != p:
@@ -494,6 +532,81 @@ func solve() -> void:
 		version += 1
 	_build_bands()
 	_dirty_view()
+
+
+## CLIFF SHAFTS (GearLinks), from solve: every finished building with a shaft site gets its entry in `shafts`: BUILT when a
+## finished building of its side on the other level reaches the far gear (the nearest; a pair shares one shaft), RISING when
+## only a construction site does, else a PORT (waiting). A shaft built at the last solve whose end is now lost is BROKEN for a
+## while. Returns the extra meshes, index -> [indices] in `list`, both ways.
+func _solve_shafts(list: Array) -> Dictionary:
+	var extra := {}
+	var pairs := {}
+	if not GearLinks.on():
+		_built_pairs = {}
+		return extra
+	var idx := {}
+	for i in list.size():
+		idx[list[i]] = i
+	for i in list.size():
+		var b: Building = list[i]
+		var st := GearLinks.site_of(b)
+		if st.is_empty():
+			continue
+		var recv: Building = null
+		var rd := INF
+		for j in list.size():
+			var o: Building = list[j]
+			if j == i or o.team != b.team or not GearLinks.reaches(game, st, o):
+				continue
+			var d := (st["far"] as Vector2).distance_to(b_c(o))
+			if d < rd:
+				rd = d
+				recv = o
+		var e := {"b": b, "r": recv, "st": st, "state": "port"}
+		if recv != null:
+			var key := "%d|%d" % [mini(b.serial, recv.serial), maxi(b.serial, recv.serial)]
+			if pairs.has(key):
+				continue          # (the pair already meshes through the other's shaft: one shaft between two buildings)
+			pairs[key] = [st["rim"], GearLinks.far_draw(st, recv), b.team]
+			e["state"] = "built"
+			var j: int = idx[recv]
+			if not extra.has(i):
+				extra[i] = []
+			if not extra.has(j):
+				extra[j] = []
+			(extra[i] as Array).append(j)
+			(extra[j] as Array).append(i)
+		else:
+			for o in game.buildings:
+				if is_instance_valid(o) and not o.dead and not o.built and not o.ghost and o.team == b.team and o != b \
+						and GearLinks.reaches(game, st, o):
+					e["state"] = "rising"
+					e["r"] = o
+					break
+		shafts.append(e)
+		shaft_of[b] = e
+	# a shaft built before and gone now, one of its ends lost: BROKEN (its stump drawn a while)
+	for key in _built_pairs:
+		if pairs.has(key):
+			continue
+		var v: Array = _built_pairs[key]
+		if not _both_alive(String(key)):
+			broken.append({"rim": v[0], "far": v[1], "team": v[2], "until": _clock + float(Defs.GEAR_LINK["broken_t"])})
+			if game.mlog:
+				game.mlog.add("%s a cliff shaft broke [gearlinks]" % game.mlog.who(int(v[2])))
+	_built_pairs = pairs
+	broken = broken.filter(func(x: Dictionary) -> bool: return float(x["until"]) > _clock)
+	return extra
+
+
+## Are both buildings of a shaft key ("serial|serial") still standing?
+func _both_alive(key: String) -> bool:
+	var parts := key.split("|")
+	var n := 0
+	for b in game.buildings:
+		if is_instance_valid(b) and not b.dead and (b.serial == int(parts[0]) or b.serial == int(parts[1])):
+			n += 1
+	return n >= 2
 
 
 func _same(a: Dictionary) -> bool:
@@ -779,14 +892,96 @@ func candidate(t: int, k: String, c: Vector2i, big := false) -> Dictionary:
 		var near := turret_overlaps(game, t, turret_mid(c))      # (THE TURRET CIRCLE: no two turrets' circles overlap)
 		if not near.is_empty():
 			return {"state": "turret", "with": near[0]}
+	var via := {}
+	if touch == null and GearLinks.on():
+		# CLIFF SHAFTS (GearLinks): its own shaft would reach a linked building on the other level, or its ring reaches the
+		# far gear of a linked building's waiting shaft: it links through the shaft
+		via = shaft_link(t, k, c, big)
+		if not via.is_empty():
+			touch = via["with"]
 	if touch == null:
 		return {"state": "far", "level": across}
 	var out := {"state": "ok", "with": touch}
+	if not via.is_empty():
+		out["shaft"] = via
+		if tension and net_spring == null:
+			net_spring = touch if touch.kind == "mainspring" else spring_for(touch)
 	if tension:
 		out["spring"] = spring if spring != null else net_spring
 		if spring != null and linked.has(spring):
 			out["with"] = spring        # (the ghost turns meshed with the Mainspring: that is the mesh that counts)
 	return out
+
+
+## CLIFF SHAFTS (GearLinks) for a building of kind k placed at cell c (team t): {"with": the linked building it would mesh
+## with through a shaft, "st": the shaft's site, "own": true when it is the new building's own shaft (else a waiting
+## shaft's)}; {} when none.
+func shaft_link(t: int, k: String, c: Vector2i, big := false) -> Dictionary:
+	if not GearLinks.on() or not Defs.BUILDINGS.has(k):
+		return {}
+	var st := GearLinks.site(game, k, c, big)
+	if not st.is_empty():
+		var best: Building = null
+		var bd := INF
+		for b in linked:
+			if not is_instance_valid(b) or b.dead or b.team != t or not GearLinks.reaches(game, st, b):
+				continue
+			var d := (st["far"] as Vector2).distance_to(b_c(b))
+			if d < bd:
+				bd = d
+				best = b
+		if best != null:
+			return {"with": best, "st": st, "own": true}
+	for e in shafts:
+		if not is_instance_valid(e["b"]):
+			continue          # (freed since the last solve)
+		var b2: Building = e["b"]
+		if b2.dead or b2.team != t or not linked.has(b2) or e["state"] == "built":
+			continue
+		if GearLinks.ring_reaches(game, e["st"], k, c, big):
+			return {"with": b2, "st": e["st"], "own": false}
+	return {}
+
+
+## The gear networks (net_of ids) a building of kind k at cell c (team t) would join: by its ring on its level and through
+## a cliff shaft. {id: true}.
+func nets_joined(t: int, k: String, c: Vector2i, big := false) -> Dictionary:
+	var out := {}
+	if not Defs.BUILDINGS.has(k):
+		return out
+	big = big or big_only(k)
+	var size: Vector2i = Defs.BUILDINGS[k]["size"]
+	var g := gpos(Vector2(c) * T + Vector2(size) * T * 0.5)
+	var r := ring_r(k, size, big)
+	var lv := foot_level(game, c, size)
+	var slack := float(Defs.GEAR["slack"]) * T
+	for b in linked:
+		if not is_instance_valid(b) or b.dead or b.team != t or not net_of.has(b):
+			continue
+		var gap := g.distance_to(b_c(b)) - r - b_r(b)
+		if gap <= slack and b_level(b) == lv and joint_ok(game, g, r, b_c(b), b_r(b), lv):
+			out[net_of[b]] = true
+	if GearLinks.on():
+		var st := GearLinks.site(game, k, c, big)
+		if not st.is_empty():
+			for b in linked:
+				if is_instance_valid(b) and not b.dead and b.team == t and net_of.has(b) and GearLinks.reaches(game, st, b):
+					out[net_of[b]] = true
+		for e in shafts:
+			if not is_instance_valid(e["b"]):
+				continue
+			var b2: Building = e["b"]
+			if b2.team == t and net_of.has(b2) and e["state"] != "built" and GearLinks.ring_reaches(game, e["st"], k, c, big):
+				out[net_of[b2]] = true
+	return out
+
+
+## The Clocktowers a building of kind k at cell c (team t) would have in its gear network (a Clocktower counts itself).
+func towers_joined(t: int, k: String, c: Vector2i, big := false) -> int:
+	var n := 1 if k == "clocktower" else 0
+	for id in nets_joined(t, k, c, big):
+		n += int(towers_of.get(id, 0))
+	return n
 
 
 ## "" when a Tension user placed at c would join a gear network with a Mainspring (or the kind needs none), else why it
@@ -853,11 +1048,19 @@ func _spin(delta: float) -> void:
 		var p: Building = parent_of.get(b)
 		var nb := b_n(b)
 		if p == null:
-			spin_w[b] = TAU * rate / float(nb)
-			ang[b] = fposmod(float(ang.get(b, 0.0)) + TAU * rate / float(nb) * delta, TAU)
+			# (a root: a Clocktower; a network of LINKED CLOCKTOWERS turns faster, as it works faster)
+			var w := TAU * rate / float(nb) * (1.0 + GearLinks.bonus_for(towers_with(b)))
+			spin_w[b] = w
+			ang[b] = fposmod(float(ang.get(b, 0.0)) + w * delta, TAU)
 			continue
 		var pa := float(ang.get(p, 0.0))
 		var np := b_n(p)
+		if _via_shaft.has(b):
+			# (through a CLIFF SHAFT: the ring bites the top gear, the bottom gear on the same shaft bites this ring; no
+			# rings meet, so it simply turns at its rim speed, the same way as its parent)
+			spin_w[b] = float(spin_w.get(p, 0.0)) * float(np) / float(nb)
+			ang[b] = fposmod(float(ang.get(b, 0.0)) + float(spin_w[b]) * delta, TAU)
+			continue
 		var idl: Dictionary = idler_of.get(b, {})
 		# (its turn rate, rad/s: the same rim speed as its parent's, the other way round when they mesh directly, the
 		# same way through an idler; mesh_phase's d/dpa is -np/nb)
@@ -900,6 +1103,8 @@ func _draw() -> void:
 		draw_ring(self, it[0], it[1], it[2], it[3], it[4], it[5], false, true)
 	var ctl = game.controls
 	var placing: String = ctl.place_kind if ctl and ctl.mode == "place" and Defs.BUILDINGS.has(ctl.place_kind) else ""
+	if GearLinks.on():
+		_draw_shafts(placing != "" and Defs.BUILDINGS[placing]["faction"] == "clockwork")
 	if view:
 		_draw_view()
 	if Defs.gear_turn and not bands.is_empty():
@@ -910,6 +1115,43 @@ func _draw() -> void:
 	# the placement ghost's ring, over the others so a clash reads
 	if placing != "" and Defs.BUILDINGS[placing]["faction"] == "clockwork":
 		draw_ghost(self, game.human, placing, ctl.ghost_cell, game.gear_big_for(game.human, placing))      # (at the size picked: GEAR PICK)
+	draw_set_transform(Vector2.ZERO)
+
+
+## CLIFF SHAFTS on the ground (GearLinks.draw_shaft): built ones turning, rising ones in scaffold, broken stumps, and the
+## controlled side's waiting shafts (PORTS: where a building on the other level would link) while a Clockwork building is
+## placed (`ports`) or in THE GEAR VIEW.
+func _draw_shafts(ports: bool) -> void:
+	var me := game.controlled_team()
+	var ft := game.fog_team()
+	var all := game.sees_all()
+	var vr := game.view_rect.grow(120.0)
+	for e in shafts:
+		if not is_instance_valid(e["b"]):
+			continue          # (freed since the last solve)
+		var b: Building = e["b"]
+		if b.dead:
+			continue
+		var st: Dictionary = e["st"]
+		var rim: Vector2 = st["rim"]
+		if not vr.has_point(Vector2(rim.x, rim.y * FY)):
+			continue
+		var mine := me < 0 or game.allied(me, b.team)
+		if not mine and not all and ft >= 0 and not b.visible:
+			continue
+		var rot := float(ang.get(b, 0.0)) * float(b_n(b)) / float(Defs.GEAR_LINK["teeth"])
+		match String(e["state"]):
+			"built":
+				GearLinks.draw_shaft(self, rim, GearLinks.far_draw(st, e["r"] if is_instance_valid(e["r"]) else null), "built", rot)
+			"rising":
+				GearLinks.draw_shaft(self, rim, st["far"], "rising", 0.0)
+			"port":
+				if mine and (ports or view) and linked.has(b):
+					GearLinks.draw_shaft(self, rim, st["far"], "port", rot)
+	for x in broken:
+		var rim2: Vector2 = x["rim"]
+		if vr.has_point(Vector2(rim2.x, rim2.y * FY)) and (me < 0 or game.allied(me, int(x["team"])) or all):
+			GearLinks.draw_shaft(self, rim2, x["far"], "broken", 0.0)
 	draw_set_transform(Vector2.ZERO)
 
 
@@ -1067,6 +1309,49 @@ func _draw_top() -> void:
 		if txt == "":
 			continue
 		_badge(font, b.global_position + Vector2(0, float(b.bar_slots()["badge"]) - 8.0), txt, col)      # (its row of the bar stack)
+	if GearLinks.on():
+		_draw_top_links(font, me)
+
+
+## GEAR LINKS over the buildings: LINK BROKEN over a shaft that just lost an end (the controlled side's), and in THE GEAR
+## VIEW each Clocktower's network bonus ("+10% · 2 TOWERS LINKED") or, alone, "1 TOWER: LINK ANOTHER FOR +10%".
+func _draw_top_links(font: Font, me: int) -> void:
+	for x in broken:
+		if me >= 0 and not game.allied(me, int(x["team"])):
+			continue
+		var rim: Vector2 = x["rim"]
+		var p := Vector2(rim.x, rim.y * FY - 26.0)
+		if game.view_rect.has_point(p):
+			_badge(font, p, "LINK BROKEN", Color(1.0, 0.45, 0.3))
+	if not view:
+		return
+	for b in game.buildings:
+		if not is_instance_valid(b) or b.dead or not b.built or b.kind != "clocktower" or not linked.has(b):
+			continue
+		if me >= 0 and not game.allied(me, b.team):
+			continue
+		if not game.view_rect.intersects(b.rect()):
+			continue
+		var n := towers_with(b)
+		var bon := GearLinks.bonus_for(n)
+		var txt: String
+		var col := Color(1.0, 0.86, 0.4)
+		if bon > 0.0:
+			txt = Loc.t("+%d%% · %d TOWERS LINKED") % [GearLinks.pct(bon), n]
+			col = Color(0.45, 1.0, 0.55)
+		else:
+			txt = Loc.t("1 TOWER: LINK ANOTHER FOR +%d%%") % GearLinks.pct(float(Defs.GEAR_LINK["step"]))
+		_badge_raw(font, b.global_position + Vector2(0, float(b.bar_slots()["badge"]) - 30.0), txt, col)
+
+
+## _badge with a text already translated (it holds numbers).
+func _badge_raw(font: Font, p: Vector2, txt: String, col: Color) -> void:
+	var sz := 12
+	var w := font.get_string_size(txt, HORIZONTAL_ALIGNMENT_LEFT, -1, sz).x
+	var r := Rect2(p + Vector2(-w * 0.5 - 6.0, -9.0), Vector2(w + 12.0, 17.0))
+	_top.draw_rect(r, Color(0.05, 0.05, 0.07, 0.85))
+	_top.draw_rect(r, col, false, 1.5)
+	_top.draw_string(font, r.position + Vector2(6.0, 13.0), txt, HORIZONTAL_ALIGNMENT_LEFT, -1, sz, col)
 
 
 ## THE SPRING MARK (owner, 2026-10-27): a little brass coil over a building fed by a Mainspring (through the gear network:
@@ -1143,7 +1428,7 @@ func draw_ghost(ci: CanvasItem, t: int, k: String, c: Vector2i, big := false) ->
 	var k_tint := 0.85 if st["state"] == "clash" else 0.55
 	var tint := Color(lerpf(1.0, col.r, k_tint), lerpf(1.0, col.g, k_tint), lerpf(1.0, col.b, k_tint), 0.8)
 	var rot := float(_clock) * 0.3
-	var p: Building = st.get("with") if st["state"] == "ok" else null
+	var p: Building = st.get("with") if st["state"] == "ok" and not st.has("shaft") else null      # (through a shaft: no ring mesh drawn)
 	if p != null and is_instance_valid(p):
 		var g := gpos(centre)
 		var others: Array = []
@@ -1161,6 +1446,32 @@ func draw_ghost(ci: CanvasItem, t: int, k: String, c: Vector2i, big := false) ->
 	ci.draw_set_transform(Vector2.ZERO)
 	draw_contacts(ci, t, k, c, big)
 	_draw_will_connect(ci, t, k, c, big)
+	_draw_ghost_shaft(ci, t, k, c, big, st)
+
+
+## CLIFF SHAFTS on the placing ghost (GearLinks): its own shaft site, drawn up/down the cliff: bright (green) when a
+## building of yours on the other level would receive it, waiting (amber, dashed far gear) when none does yet; and the
+## waiting shaft its ring would take, lit.
+func _draw_ghost_shaft(ci: CanvasItem, t: int, k: String, c: Vector2i, big: bool, cand: Dictionary) -> void:
+	if not GearLinks.on():
+		return
+	var st := GearLinks.site(game, k, c, big)
+	if not st.is_empty():
+		var recv: Building = null
+		for b in game.buildings:
+			if is_instance_valid(b) and not b.dead and not b.ghost and b.team == t and GearLinks.reaches(game, st, b):
+				recv = b
+				break
+		var col: Color = Defs.GEAR["col"]["ok"] if recv != null else Color(1.0, 0.75, 0.3)
+		if recv != null:
+			GearLinks.draw_shaft(ci, st["rim"], GearLinks.far_draw(st, recv), "ghost", float(_clock), col)
+		else:
+			GearLinks.draw_shaft(ci, st["rim"], st["far"], "ghost", float(_clock) * 0.5, Color(col.r, col.g, col.b, 0.55))
+			GearLinks.draw_shaft(ci, st["rim"], st["far"], "port", float(_clock) * 0.5, Color(1, 1, 1, 1))
+	var via: Dictionary = cand.get("shaft", {})
+	if not via.is_empty() and not bool(via.get("own", false)):
+		var st2: Dictionary = via["st"]
+		GearLinks.draw_shaft(ci, st2["rim"], st2["far"], "ghost", float(_clock), Defs.GEAR["col"]["ok"])
 
 
 ## WILL CONNECT (the owner's playtest, 2026-10-31: "the off building doesn't show that it's going to connect"): while a
@@ -1347,7 +1658,7 @@ func _draw_view() -> void:
 func view_colour(b: Building) -> Color:
 	if b.kind == "clocktower" or (b.kind == "mainspring" and linked.has(b)):
 		return Color(1.0, 0.97, 0.78, 0.7)          # (a driver: bright white gold)
-	var m := speed_mult(b) / maxf(tempo(b), 0.01)
+	var m := speed_mult(b) / maxf(tempo(b), 0.01) / (1.0 + link_bonus(b))
 	# (owner, 2026-11-01: 70% and stopped were both red; now each step its own colour, stopped alone is red)
 	if enforce and (not linked.has(b) or m <= 0.0):
 		return Color(1.0, 0.08, 0.12, 0.7)          # stopped: red
@@ -1453,10 +1764,40 @@ func ghost_text(t: int, k: String, c: Vector2i, big := false) -> Array:
 			label = "TENSION FED"
 	elif state == "ok" and st.get("spring") != null:
 		label = "TENSION FED"        # (a Light Works: its Springers may be made here)
+	if state == "ok" and st.has("shaft") and label == "LINKS":
+		label = "LINKS BY SHAFT"      # (CLIFF SHAFTS: across the cliff)
 	label = Loc.t(label)
 	if state == "ok" and not (Defs.TENSION_USERS.has(k) and st.get("spring") == null):
 		label += GearEcon.ghost_note(self, t, k, c, big)     # (its efficiency before it is placed; what a Mainspring feeds)
+	if GearLinks.on() and (state == "ok" or state == "tower"):
+		label += link_note(t, k, c, big)
 	return [label, col]
+
+
+## LINKED CLOCKTOWERS on the ghost: "  ·  LINKED +10%" in a network that has the bonus, "  ·  JOINS 2 TOWERS +10%" when
+## this building would join networks into a bigger bonus; and its own shaft: "  ·  SHAFT WAITS" (none to receive it yet).
+func link_note(t: int, k: String, c: Vector2i, big := false) -> String:
+	var out := ""
+	var nets := nets_joined(t, k, c, big)
+	var n := towers_joined(t, k, c, big)
+	var was := 0
+	for id in nets:
+		was = maxi(was, int(towers_of.get(id, 0)))
+	var bon := GearLinks.bonus_for(n)
+	if bon > 0.0:
+		if n > was and (nets.size() > 1 or k == "clocktower"):
+			out += "  ·  " + Loc.t("JOINS %d TOWERS +%d%%") % [n, GearLinks.pct(bon)]
+		else:
+			out += "  ·  " + Loc.t("LINKED +%d%%") % GearLinks.pct(bon)
+	var st := GearLinks.site(game, k, c, big)
+	if not st.is_empty():
+		var recv := false
+		for b in game.buildings:
+			if is_instance_valid(b) and not b.dead and not b.ghost and b.team == t and GearLinks.reaches(game, st, b):
+				recv = true
+				break
+		out += "  ·  " + (Loc.t("SHAFT LINKS") if recv else Loc.t("SHAFT WAITS"))
+	return out
 
 
 ## One toothed ring in gear space about the origin: n teeth, pitch radius r. `rot`: its angle (the caller of a node

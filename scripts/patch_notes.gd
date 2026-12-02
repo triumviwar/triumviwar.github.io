@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.318", "items": [
+		"CLOCKWORK BASES WANT TO CONNECT (docs/clockwork_gear_links.md). LINKED CLOCKTOWERS: every Clocktower joined into one gear network makes everything in it work 5% faster (cogs, Tension, training, research; at most 10%, at 3 Clocktowers); the rings of a linked network turn faster, the placing ghost says LINKED +5% or JOINS 2 TOWERS +5%, the card and the GEAR VIEW say it. CLIFF SHAFTS: a Clockwork building at a cliff edge shows an upright shaft with two gears in its ghost, reaching the ground below (or above); it is built, free, as soon as a Clockwork building of yours stands on the other level within reach of its bottom gear, and joins the two networks; you may now build on the other level where your ring reaches a waiting shaft's gear. Lose either end and it breaks (LINK BROKEN). The computer links its Clocktowers too. Stand-in art.",
+	]},
 	{"v": "0.38.317", "items": [
 		"THE COMPUTER PLAYS BOTH START SPOTS THE SAME WAY (nothing a player uses changed, no number changed): the computers' scout walked its loop round the enemy hall the same way on the screen from either start, so from the second start of a map it saw the enemy a few seconds later (12 s on Greenhold), and the Crown computer's palisade round each new Town Hall took its gate, its building slots and sometimes the size of its ring from the map's own direction, so the two starts walled different rings. Both now work from the computer's own start, so the second start does the mirror image of the first. The Crown mirror's old lean toward the second start was mostly a fluke of the test games: each player's plan was drawn by its own dice and the same few games were played again in every test; played both ways round, the two starts are even (docs/crown_spot_study.md).",
 	]},

@@ -195,7 +195,8 @@ static func efficiency(b: Building) -> Array:
 	if not uses_drive(b.kind) or not b.built or b.dead:
 		return []
 	var net: GearNet = b.game.gear_net
-	var work := net.speed_mult(b) / GearNet.tempo(b)       # (drive, or 0 when idle; the ring's tempo is not efficiency)
+	# (drive, or 0 when idle; the ring's tempo is not efficiency, nor is the LINKED CLOCKTOWERS bonus: card_text says it apart)
+	var work := net.speed_mult(b) / GearNet.tempo(b) / (1.0 + net.link_bonus(b))
 	match b.kind:
 		Defs.GEAR_PRESS:
 			var gp: Dictionary = Defs.GEAR["press"]
@@ -233,6 +234,8 @@ static func card_text(b: Building) -> String:
 			parts.append(Loc.t("drive %d%%: %s") % [int(round(drive_factor(steps) * 100.0)), ring_words(steps)])
 		elif steps >= 2:
 			parts.append(ring_words(steps))        # (no crew: its efficiency is its drive)
+	if net.link_bonus(b) > 0.0 and net.speed_mult(b) > 0.0:
+		parts.append(Loc.t("LINKED +%d%%: %d Clocktowers in its gear network") % [GearLinks.pct(net.link_bonus(b)), net.towers_with(b)])
 	if b.kind == Defs.GEAR_PRESS and float(e[3]) <= 0.0:
 		parts.append(Loc.t("brass spent"))
 	if b.kind == "mainspring" and b.fatigued():
@@ -259,6 +262,12 @@ static func card_info(b: Building) -> String:
 		var h: Building = b.game.soil_hall(b)
 		var life := Loc.t("Spring life %d / %d") % [int(ceil(h.soil)), int(h.reserve())] if h != null else ""
 		return life + "  ·  " + store
+	if b.kind == "clocktower" and GearLinks.on():
+		# LINKED CLOCKTOWERS: what its network gets from the towers in it
+		var n := net.towers_with(b)
+		if n > 1:
+			return Loc.t("LINKED CLOCKTOWERS: %d Clocktowers in one gear network: everything in it works %d%% faster (at most %d%%).") % [n, GearLinks.pct(GearLinks.bonus_for(n)), GearLinks.pct(float(Defs.GEAR_LINK["max"]))]
+		return Loc.t("LINKED CLOCKTOWERS: link this gear network to another Clocktower's (a chain of rings, or a shaft down a cliff) and everything in it works %d%% faster.") % GearLinks.pct(float(Defs.GEAR_LINK["step"]))
 	if b.kind == Defs.CW_TECH:
 		return ""
 	if Defs.TENSION_USERS.has(b.kind):

@@ -841,6 +841,23 @@ Drawn in code in scripts/tournament/tournament_page.gd (class Trophy) and script
   bowl, transparent background, about 512 x 512) would replace it.
 - The bracket's match boxes, lines and headings: plain panels (UI, not art; listed for completeness).
 
+## Cliff shafts and linked Clocktowers (code, job clockwork-gear-links; scripts/gear_links.gd, docs/clockwork_gear_links.md)
+
+All drawn IN CODE by GearLinks.draw_shaft (stand-ins; the ChatGPT prompts and references are in docs/clockwork_gear_links.md
+"The art to paint", references in docs/redraw_refs/gear_links/):
+- The CLIFF SHAFT, BUILT: a brass rod with a dark outline from the top gear (small, 9 teeth drawn at 0.62 size, lying on the
+  building's ring rim) to the bottom gear (9 teeth, lying flat on the other level's ground), collars along the rod sliding
+  as it turns; both gears turn with the network. Wanted: a painted upright shaft (rivets, a bearing block at each end, a
+  bevel gear on top biting the ring, a gear at the foot), in a few lengths, and a short turning loop.
+- RISING (the building at the other end still a site): the same rod pale and see-through with a scaffold of two poles and
+  cross braces. Wanted: a painted scaffold around a half-built shaft.
+- PORT (a waiting shaft, shown while placing or in the GEAR VIEW): the top gear dimmed and a dashed outline of the bottom gear
+  with a dashed line between. Wanted: a painted "socket" plate where the bottom gear will sit, or keep it code-drawn (UI).
+- GHOST: the rod and gears tinted green (a building there will receive it) or amber and half see-through (it would wait).
+- BROKEN: a short snapped stump with an orange break line and the bottom gear fallen on its side (LINK BROKEN over it for 12 s).
+  Wanted: a painted snapped shaft and a fallen gear.
+- The GEAR VIEW's network label over each Clocktower ("+10% · 2 TOWERS LINKED" / "1 TOWER: LINK ANOTHER FOR +10%") and the
+  LINK BROKEN badge: code-drawn boxes (UI).
 ## The Great Winder's north-east body (job great-winder-ne, 2026-12-02; docs/great_winder_ne.md)
 
 - The NE row of the Great Winder's direction sheet is a COLLAGE MADE IN CODE (tools/great_winder_guide/ne_row.py) from

@@ -386,6 +386,11 @@ static var gear_mode := true
 ## band of a turning Clockwork ring are carried round with it. Set per match from the setting (Settings.gear_turn) and kept
 ## in the match's setup (cfg "gear_turn"), so a continued match, an online guest and a replay agree.
 static var gear_turn := true
+## GEAR LINKS (owner 2026-12-02; scripts/gear_links.gd, docs/clockwork_gear_links.md): LINKED CLOCKTOWERS (every Clocktower
+## joined into one gear network makes everything in it work faster) and CLIFF SHAFTS (a Clockwork building at a cliff edge
+## sends a shaft with two gears down or up the cliff, built once a building stands on the other level to receive it). Set
+## per match and kept in its setup (cfg "gear_links"); `-- gearlinks:off` plays without them (the study's switch).
+static var gear_links := not OS.get_cmdline_user_args().has("gearlinks:off")
 ## (THE GROUND SYSTEM and NO FARM/PRESS LIMIT, the experiments of 0.35.0-0.38.11, were REVERTED by the owner 2026-11-15:
 ## the original economy is the only one, 2 Farms / 2 Cog Presses a hall on the hall's own soil / brass; docs/eco_revert_prologue.md)
 ## THE MARCHING BAND (the owner's idea 2026-10-30, a Crown unit since 0.33.0; INDIVIDUAL MUSICIANS since 0.37.0, the
@@ -435,6 +440,15 @@ const GEAR_TURN := {
 	"margin": 8.0,         # px past the band's edge (plus the unit's radius) where a step-off ends
 	"max_radius": 22.0,    # units this big or bigger are not carried (the Cannon, the Spring Ballista, the Great Winder: wheels and machines)
 	"dust": 0.22,          # s between dust puffs at a carried unit's feet (only where the player looks)
+}
+## GEAR LINKS (docs/clockwork_gear_links.md). Claude's guesses, the owner's to tune.
+const GEAR_LINK := {
+	"step": 0.05,          # every Clocktower beyond the first in one gear network: everything in it works this much faster
+	"max": 0.10,           # ... at most (3 Clocktowers linked). (+10% / +20% measured too: it turned the Clockwork v the
+	                       # Brood over, docs/clockwork_gear_links.md "The numbers"; the owner may raise it here)
+	"teeth": 9,            # a shaft gear's teeth (its pitch radius from Defs.GEAR "pitch", like every ring)
+	"reach": 1.75,         # tiles: past its ring's rim, the cliff must be crossed and the other level reached within this
+	"broken_t": 12.0,      # s a broken shaft's stump stays drawn (with LINK BROKEN over it)
 }
 const GEAR := {
 	# THE FIELD. Every Clockwork building has a ground gear ring: radius = half its footprint + `pad` (small / big

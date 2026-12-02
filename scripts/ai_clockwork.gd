@@ -35,6 +35,7 @@ var bte = null
 var eco_on := BuildsEco.on()
 ## (clockwork-army: the army as ONE army, scripts/ai_cw_army.gd, docs/clockwork_army.md; `-- cwarmy:off` plays the old)
 const CwLate := preload("res://scripts/ai_cw_late.gd")      # (clockwork-late-macro, docs/clockwork_late_macro.md)
+const CwLinks := preload("res://scripts/ai_cw_links.gd")    # (clockwork-gear-links, docs/clockwork_gear_links.md)
 const CwMacro := preload("res://scripts/ai_cw_macro.gd")
 var macro = null                # (econ-coach-clockwork: scripts/ai_cw_macro.gd; `-- cwmacro:off` plays as before)
 
@@ -520,6 +521,7 @@ func _supply() -> void:
 
 func _build_up() -> void:
 	_air_answer()
+	CwLinks.tick(self)          # (clockwork-gear-links: a Regulator to join two Clocktowers' gear networks, from 2:30)
 	WkB.more_works(self)        # (wr1000-clockwork-brood `wkbworks`: the second and third Light Works on time v the Brood)
 	if bo_on and written != "" and _common_due():
 		_common_over()          # (cw-written-openings: before any hand-over can end the common opening)
