@@ -41,7 +41,8 @@ def game(i):
 # (serpbuff:off serpcoach:off: it must replay arm A's games). In the mirror only "our" side has the buff and the coaching.
 NEW_ARMS = {"X": [], "Y": ["serpkeep:off"], "A2": ["serpbuff:off", "serpcoach:off"]}
 NAME.update({"X": "THE BUFF + the coaching (the new default)", "Y": "THE BUFF + the coaching, no Serpents v the Crown",
-             "A2": "today replayed on the new code (serpbuff:off serpcoach:off)"})
+             "A2": "today replayed on the new code (serpbuff:off serpcoach:off)",
+             "Xk": "THE BUFF + the coaching + Serpents v the Crown (serpkeep on; 5 games, then dropped)"})
 
 
 def setup(mu, arm, i):
@@ -144,6 +145,8 @@ def one(mu, arm, i):
     if not os.path.exists(f):
         return None
     g = json.load(open(f))
+    if g.get("skip"):
+        return None
     meta = json.load(open(os.path.join(d, "meta.json")))
     me = meta["me"]
     op = 1 - me
@@ -216,7 +219,7 @@ def mean(xs):
 def report(md=None, n=60):
     L = []
     P = L.append
-    arms = [a for a in "ABCDEF"] + ["A2", "X", "Y"]
+    arms = [a for a in "ABCDEF"] + ["A2", "X", "Xk", "Y"]
     for mu in ("crown", "brood", "mirror", "hz_crown", "hz_brood", "hz_clockwork"):
         rows = {a: [x for x in (one(mu, a, i) for i in range(n)) if x] for a in arms}
         rows = {a: v for a, v in rows.items() if v}

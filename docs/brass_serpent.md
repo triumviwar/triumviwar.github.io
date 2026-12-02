@@ -45,6 +45,9 @@ musket shots go to the head, which is the part that bites back.
 
 ## The numbers
 
+**Buffed on 2026-12-02 (job serpent-buff, docs/serpent_buff.md): more health, a harder and quicker bite, less supply. The
+table below is the first version; docs/serpent_buff.md has the new numbers.**
+
 These are Claude's first guesses, written down to be tuned (Defs.SERPENT).
 
 | gears | health | bite | one bite every | bites a second | speed | supply | price |
