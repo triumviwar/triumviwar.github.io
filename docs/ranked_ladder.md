@@ -337,7 +337,7 @@ The first real test:
   body, not an account number), the queue's refusals, a match made, the queue refused while in it, `live` on `/me`,
   REJOIN's fresh ticket (and none for others, none after the end), the secret not on the match host's command line,
   the result, the rejoin counted, reports, seasons, the leaderboard, an unsigned result refused, a stop that refuses new
-  matches and waits for the one in play, the sign-in rate limit, and a public server's settings refused. 43 checks.
+  matches and waits for the one in play, the sign-in rate limit, and a public server's settings refused. 39 checks.
 - `tools/test_ranked.sh` (about 5 minutes; Godot and Node): both tests above, the tickets across the two languages, then
   the real thing on one computer: relay, ladder, the match hosts it starts and four headless players.
   Match 1: Alice cheats (refused, stripped, flood dropped, all logged and flagged) and wins; **Bruno's connection drops
@@ -352,10 +352,11 @@ HOST and GUEST ALL OK; `coop` as on main (see the job's last commit message for 
 
 ## What is not done, honestly
 
-- **The Docker image was not built here**: this cloud machine has no Docker engine. The files were checked
-  (`docker compose config` reads them) and every command inside them was run by hand here (Godot download, import,
-  the ladder with these settings), but the first `docker compose up --build` on the server is the image's first build.
-  If it fails, its message says which step.
+- **The Docker image was not built here**: this cloud machine has no Docker engine. The compose file was checked
+  (`docker compose config` reads it), both Godot downloads the Dockerfile uses exist (x86 and ARM), and the steps inside
+  it (Godot headless, the game's import, the ladder with these settings, the relay) were run here without Docker on x86.
+  The first `docker compose up --build` on the server is the image's first build; if it fails, its message says which
+  step, and "Without Docker" below is the fallback.
 - **Steam was never called for real** (no App ID yet): sign-in, ownership and game bans are tested against answers in
   the documented shapes only.
 - **GodotSteam is not in the repository** (it is the Steam build's): `Identity.boot` and the ticket's release are

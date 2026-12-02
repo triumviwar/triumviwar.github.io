@@ -3765,6 +3765,12 @@ func mission_load(kind: String, mid := "") -> void:
 func _to_menu() -> void:
 	get_tree().paused = false
 	Engine.time_scale = 1.0
+	if ranked_match != "" and game and game.net and not game.net.is_host and not game.over and game.net.link and game.net.link.is_open():
+		# RANKED: leaving on purpose is giving up now (the match server would otherwise wait a minute for a dropped
+		# connection, the opponent paused: docs/ranked_ladder.md)
+		game.player_surrender()
+		game.net.link.flush()
+		ranked_match = ""
 	if game and game.rec and not game.rec.done:
 		var rp_left := game.rec.finish(-1, true)      # (left before the end: the replay so far is kept)
 		if game.net and game.net.is_host and rp_left != "":
