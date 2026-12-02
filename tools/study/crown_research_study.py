@@ -28,7 +28,7 @@ ARMS = {"default": [], "trade": ["crownres:trade"], "spread": ["crownres:spread"
 ARM_NAME = {"default": "today (Armoury)", "trade": "BY TRADE", "spread": "NO ARMOURY RESEARCH"}
 # the queue: (matchup, arms, games); the first games of every cell first, so a cut run is still paired and balanced
 PLAN = [("crown_brood", ["default", "trade", "spread"], 18), ("crown_clock", ["default", "trade"], 18),
-        ("crown_mirror", ["default", "trade"], 12)]
+        ("crown_mirror", ["default", "trade"], 6)]
 DATA = os.path.join(ROOT, "docs/crown_research_study/data")
 OUT = "/tmp/claude-0/crs_out"
 END = 1200
