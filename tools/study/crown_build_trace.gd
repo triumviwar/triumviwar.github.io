@@ -70,11 +70,13 @@ func _process(delta: float) -> bool:
 			if u.team == 1 and not u.dead:
 				u.hp = u.max_hp
 	for b in g.buildings:
-		if b.team != 0 or seen.has(b.get_instance_id()):
+		if (b.team != 0 and not (mirror and b.team == 1)) or seen.has(b.get_instance_id()):
 			continue
 		seen[b.get_instance_id()] = true
-		var c := g.sym_rect(0, Vector2i(b.cell), b.size)
-		print("B %7.2f %-14s %s" % [g.clock, b.kind, c])
+		var c := g.sym_rect(b.team, Vector2i(b.cell), b.size)
+		# (mirror: each side's buildings in its own start's frame, marked by the spot it stands on)
+		var sp := "A" if g._flip_of(b.team) == Vector2i.ZERO else "B"
+		print("B %7.2f %s %-14s %s" % [g.clock, sp if mirror else "", b.kind, c])
 	if g.clock >= next_inc:
 		next_inc += 10.0
 		var w := 0
