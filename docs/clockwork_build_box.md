@@ -285,3 +285,19 @@ finished: the built sprite, whole, the arms gone; a ghost not landed: the whole 
 7. **Nothing changes in the game's rules or numbers**: build times, hp while building, the crate, the Winder.
 8. **The shelved Line's buildings got stand-ins too** (cheap, the same script), no prompts.
 9. **A switch `buildbox:off`** (command line) brings back the old rise, as the other visual jobs have.
+
+## The existing Clockwork tests on this branch (2026-12-02)
+
+Run in the cloud container with `art/`, `assets/music`, `assets/voice*`, `campaign/voice` and `campaign/stills` kept out
+of the Godot import (the disk was full; local `.gdignore` files, not committed), so sounds and music fail to load there.
+
+- PASS: test_clockwork_build_box, test_clockwork_army, test_clockwork_builds_a, test_clockwork_eco, test_clockwork_home
+  (with "get_length on null" script errors from the missing music), test_clockwork_owls, test_gear_ai, test_gear_econ,
+  test_gear_graph, test_gear_levels, test_gear_mesh, test_gear_placement, test_gear_press, test_gear_rules,
+  test_gear_save, test_gear_turn_match, test_gear_unlinked, test_gear_winddown; test_gear_turn passed on its second run
+  (the first failed "STAYS on it", a run with `buildbox:off` failed "the same scene twice gives the same hash": flaky).
+- FAIL, not from this job: test_clockwork_sounds (the voice files were not imported here); test_clockwork_builds_b
+  ("the push goes out by 9:00": with `buildbox:off` the computer's first push was still not out at 9:42) and
+  test_clockwork_springer_timing ("the Springers leap up onto the enemy main by 7:00"): computer-timing checks; the build
+  box changes nothing the computer reads (it only swaps the site's picture and draws arms), and the comparison runs with
+  `buildbox:off` aborted in this container at ~10:00 game time, so they want a rerun on a machine with the full import.
