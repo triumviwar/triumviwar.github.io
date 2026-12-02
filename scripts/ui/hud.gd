@@ -1548,7 +1548,7 @@ func _crew_buttons(list: Array, b: Building) -> void:
 ## Does a building of this kind research anything?
 static func _has_research_at(kind: String) -> bool:
 	for rk in Defs.RESEARCH:
-		if String(Defs.RESEARCH[rk]["at"]) == kind:
+		if Defs.research_at(rk) == kind:
 			return true
 	return false
 
@@ -1559,7 +1559,7 @@ func _research_buttons(list: Array, b: Building, group: Array = []) -> void:
 		var rkk: String = rk
 		var info: Dictionary = Defs.RESEARCH[rk]
 		# done, or already in a queue (it shows there, with its progress): no button
-		if info["at"] != b.kind or _mission_hides(rk):
+		if Defs.research_at(rk) != b.kind or _mission_hides(rk):
 			continue
 		if not _full_card and (game.has_tech(game.human, rk) or game.researching(game.human, rk)):
 			continue
@@ -5623,7 +5623,7 @@ func _card_tip(it: Array) -> Dictionary:
 		t["body"] = _tip_for[lab][1]
 		if (_tip_for[lab] as Array).size() > 2:
 			t["stats"] = _tip_for[lab][2]
-	elif b and rk != "" and Defs.RESEARCH[rk]["at"] == b.kind:
+	elif b and rk != "" and Defs.research_at(rk) == b.kind:
 		var ri: Dictionary = Defs.RESEARCH[rk]
 		t["title"] = "Research: %s" % ri["name"]
 		t["stats"] = "%s  ·  %d s" % [_cost_text(int(ri["cost"]), int(ri.get("cost2", 0)) + Defs.tension_cost(ri)), int(ri["time"])]

@@ -3474,7 +3474,7 @@ func _research() -> void:
 			continue
 		if _gold() < int(info["cost"]) + _lv([150, 60, 20]) or _res2() < float(info.get("cost2", 0)) + 20.0:
 			continue
-		for b in _mine(info["at"]):
+		for b in _mine(Defs.research_at(key)):
 			if game.research_problem(b, key) == "":
 				game.start_research(b, key)
 				break
@@ -8958,7 +8958,7 @@ func _bank_spend() -> void:
 			continue
 		if _gold() < int(info["cost"]) + BANK_RESERVE or _res2() < float(info.get("cost2", 0)) + 20.0:
 			continue
-		for b in _mine(info["at"]):
+		for b in _mine(Defs.research_at(key)):
 			if game.research_problem(b, key) == "":
 				game.start_research(b, key)
 				bank_log.append([game.clock, key])
