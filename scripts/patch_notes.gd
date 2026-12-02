@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.332", "items": [
+		"The main menu painting now shows every unit: the Crown's marching band (drummer, fifer and piper) marches in the gunsmoke behind the musket line, and the Clockwork's Brass Serpent slithers out from under the stone bridge toward the Crown's gunner.",
+	]},
 	{"v": "0.38.331", "items": [
 		"The Spitter walking north-east is a low raptor heading up and to the right, like the Raptor, instead of standing upright like a man.",
 	]},
