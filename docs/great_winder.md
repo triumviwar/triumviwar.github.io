@@ -263,6 +263,9 @@ All cut from the owner's Clockwork recordings, in `tools/audio/make_clockwork_so
 - WALK has 12 frames, the 4 wheels turning. WIND is the key turning, 8 frames. SWEEP is the rollers turning, 8 frames.
   In WIND and SWEEP the wheels stand still.
 - IDLE and DEATH are made in code from its standing frame. They are listed in `docs/art_style_inconsistency.md`.
+- NORTH-EAST: the sheet's NE row showed the front (a second SE view). Since job great-winder-ne the NE body is a true
+  back-and-right view built by `tools/great_winder_guide/ne_row.py` from the E and N rows' paint; a ChatGPT repaint
+  can drop in later. See `docs/great_winder_ne.md`.
 - The portrait is round 13's, `assets/icons/great_winder.png`.
 - The MEND and SWEEP buttons are cut from the painted key and roller sheet.
 

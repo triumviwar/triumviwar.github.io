@@ -29,14 +29,30 @@ WIND and SWEEP stand on the same legs, planted, at the same body height (SWEEP's
 Out (GAME SCALE, GS game px per sheet px; one cell and anchor for all three, the anchor = the ground under the body):
 art/redraws/great_winder_walk.png (5 rows x 12; also great_winder_walk_4legs.gif and _6legs.gif on the same cell), great_winder_wind.png (5 x 12), great_winder_sweep.png (5 x 8), and a
 GIF of each at 3x (5 directions side by side).
-  python3 tools/great_winder_guide/anim.py            (python3 tools/great_winder_guide/anim.py parts DIR: the parts)"""
+  python3 tools/great_winder_guide/anim.py            (python3 tools/great_winder_guide/anim.py parts DIR: the parts)
+
+NE (job great-winder-ne, docs/great_winder_ne.md): the sheet's NE row was a second SE view; the row read here is the
+true NE (back and right side) from tools/great_winder_guide/ne_row.py (art/redraws/great_winder_ne.png), laid over
+the sheet when it loads; the NE entries of ROWS, ARM, BRUSH, THROW, HIPS and WHEEL_AT are set for it."""
 import math, os, sys
 import numpy as np
 from PIL import Image
 from scipy import ndimage as ndi
 
 NAVY = np.array([0, 22, 48])
-SHEET = np.array(Image.open('art/redraws/great_winder_dirs.png').convert('RGB')).astype(int)
+SHEET_PAINTED = np.array(Image.open('art/redraws/great_winder_dirs.png').convert('RGB')).astype(int)
+SHEET = SHEET_PAINTED.copy()
+# the NE row (job great-winder-ne, docs/great_winder_ne.md): ChatGPT painted it as a second SE (the clock face toward
+# us); tools/great_winder_guide/ne_row.py makes a true NE row (the back and the right side), derived from the E and N
+# rows or fitted from the owner's ChatGPT repaint, and it is laid over the sheet's own NE row here (the painting itself
+# is left as it was). NE_META: where the row is and, for a repaint, its measured arm and box (applied after ARM / ROWS)
+NE_PNG, NE_JSON = 'art/redraws/great_winder_ne.png', 'art/redraws/great_winder_ne.json'
+NE_META = {}
+if os.path.exists(NE_PNG) and os.path.exists(NE_JSON):
+    import json as _json
+    NE_META = _json.load(open(NE_JSON))
+    _band = np.array(Image.open(NE_PNG).convert('RGB')).astype(int)
+    SHEET[NE_META['y0']:NE_META['y0'] + _band.shape[0], :_band.shape[1]] = _band
 CONCEPT = np.array(Image.open('art/redraws/concepts/great_winder_v1a.png').convert('RGB')).astype(int)
 GS = 0.30             # game px per sheet px (the Netter is 0.238, the Pendulum 0.283: a big machine)
 DIRS = ['s', 'se', 'e', 'ne', 'n']
@@ -63,11 +79,9 @@ ROWS = [
                dict(role='rm', kind='full', ball=(293, 783, 18), box=(256, 764, 324, 843), foot=814),
                dict(role='rf', kind='ball', ball=(360, 815, 10), box=(348, 803, 374, 831))],
          far=[('lb', 0, 16, -9), ('lm', 1, 16, -9)]),
-    dict(box=(171, 899, 433, 1133),
-         legs=[dict(role='rb', kind='full', ball=(206, 1057, 16), box=(168, 1038, 230, 1107), foot=1080),
-               dict(role='rm', kind='full', ball=(298, 1080, 17), box=(258, 1060, 324, 1135), foot=1105),
-               dict(role='rf', kind='ball', ball=(338, 1108, 8), box=(328, 1096, 350, 1123))],
-         far=[('lb', 0, 24, -14), ('lm', 1, 24, -14)]),
+    # NE (great-winder-ne): the true NE row from ne_row.py has no painted legs (built on the wheels' body): its ground
+    # is given (rest: the hips stand this far above it), not measured from stubby soles
+    dict(box=(150, 880, 440, 1132), legs=[], far=[], rest=50.0),
     dict(box=(205, 1208, 417, 1439),
          legs=[dict(role='lb', kind='full', ball=(258, 1380, 17), box=(216, 1362, 282, 1443), sw=2.4),
                dict(role='rb', kind='full', ball=(380, 1381, 17), box=(350, 1362, 418, 1443), sw=2.4),
@@ -205,11 +219,16 @@ ARM = [
     dict(root=(683, 190), tip=(716, 276), width=26, bow=(690, 268, 751, 307), off=(356, 0), front=True),
     dict(root=(766, 414), tip=(890, 468), width=28, bow=(884, 452, 931, 506), off=(379, 0), front=False),
     dict(root=(752, 709), tip=(920, 726), width=30, bow=(916, 694, 956, 755), off=(384, 0), front=False),
-    dict(root=(768, 984), tip=(879, 951), width=28, bow=(876, 918, 920, 978), off=(384, 0), front=False),
+    dict(root=(758, 992), tip=(869, 959), width=28, bow=(866, 926, 910, 986), off=(384, 0), front=False),   # (NE: the
+    # sheet's arm moved by ne_row.ARM_SHIFT onto the true NE body's top; a ChatGPT repaint's own is measured, NE_META)
     dict(root=(688, 1290), tip=(688, 1213), width=24, bow=(663, 1183, 715, 1216), at=((302, 1264), (279, 1190)),
          front=False),
 ]
 
+if NE_META.get('arm'):          # (a ChatGPT repaint of the NE row: its arm as ne_row.py measured it)
+    ARM[3].update({k: tuple(v) for k, v in NE_META['arm'].items()})
+if NE_META.get('box'):
+    ROWS[3]['box'] = tuple(NE_META['box'])
 
 # ------------------------------------------------------------------ the painted key (WIND)
 
@@ -366,7 +385,8 @@ def _paste(dst, src, x, y):
 # view: its front runs up the screen as it turns, S and the 3/4 views) or 'end' (seen end-on, E: a disc turning in
 # place about its middle, hand-set: the circle through the bristles' outer edge); None: hidden (N)
 BRUSH = [((278, 224, 368, 282), 'tread'), ((336, 486, 440, 568), 'tread'), ((393, 748, 433, 812), 'end', (393.3, 784.5)),
-         ((358, 1040, 428, 1110), 'tread'), None]
+         ((376, 992, 424, 1084), 'end', (384.4, 1043.1), 0.74), None]
+# (NE, great-winder-ne: the E roller's end cap on the right flank, squashed with it to 3/4 wide: BRUSH[r][3])
 BRUSH_ZOOM = 2.0       # the bristle stripes (5 sheet px apart, 1.5 game px: too fine to see move) shown 2x coarser
 BRUSH_SPIN = 1.0       # the bristles we see go round by this many stripes over the 8 frames (end-on: 2 tufts)
 
@@ -407,17 +427,18 @@ def cut_brush(r, W, M, org):
     else:
         # end-on: a disc turning about its middle
         cx, cy = BRUSH[r][2][0] - x0, BRUSH[r][2][1] - y0
-        out.update(cx=cx, cy=cy)
+        sq = BRUSH[r][3] if len(BRUSH[r]) > 3 else 1.0       # (a disc seen at an angle: this wide of its height)
+        out.update(cx=cx, cy=cy, sq=sq)
         ys_, xs_ = np.nonzero(bristle)
-        out['R'] = float(np.percentile(np.hypot(xs_ - cx, ys_ - cy), 95))
+        out['R'] = float(np.percentile(np.hypot((xs_ - cx) / sq, ys_ - cy), 95))
         # the tufts' angular period round the disc (at two thirds of the radius)
         ys, xs = np.nonzero(bristle)
-        ang = np.degrees(np.arctan2(ys - cy, xs - cx))
+        ang = np.degrees(np.arctan2(ys - cy, (xs - cx) / sq))
         best = (0, 30.0)
         for P in np.arange(10.0, 50.0, 1.0):
             a = np.radians(ang + P)
-            rr = np.hypot(xs - cx, ys - cy)
-            sx = np.rint(cx + rr * np.cos(a)).astype(int)
+            rr = np.hypot((xs - cx) / sq, ys - cy)
+            sx = np.rint(cx + sq * rr * np.cos(a)).astype(int)
             sy = np.rint(cy + rr * np.sin(a)).astype(int)
             ok = (sx >= 0) & (sx < Wd) & (sy >= 0) & (sy < H)
             ok[ok] &= bristle[sy[ok], sx[ok]]
@@ -508,9 +529,15 @@ def cap_layer(b, i, n, size):
     big = img.resize((max(2, int(round(img.width * k))), max(2, int(round(img.height * k)))), Image.LANCZOS)
     c = (CAP['c'][0] * k, CAP['c'][1] * k)
     turned = big.rotate(-CAP_TURN * i / float(n), resample=Image.BICUBIC, center=c)
+    sq = b.get('sq', 1.0)
+    if sq != 1.0:                 # (NE: the cap on the flank seen at an angle, squashed after it turns)
+        nw = max(2, int(round(big.width * sq)))
+        turned, big = turned.resize((nw, big.height), Image.LANCZOS), big.resize((nw, big.height), Image.LANCZOS)
+        c = (c[0] * sq, c[1])
     a = np.array(turned)
     still = np.array(big)
-    hub = np.hypot(*(np.mgrid[0:a.shape[0], 0:a.shape[1]][::-1] - np.array(c)[:, None, None])) <= 0.36 * R
+    _yy, _xx = np.mgrid[0:a.shape[0], 0:a.shape[1]]
+    hub = np.hypot((_xx - c[0]) / sq, _yy - c[1]) <= 0.36 * R
     a[hub] = still[hub]
     a[..., 3] = np.where(a[..., 3] >= 128, 255, 0)
     a[a[..., 3] == 0] = 0
@@ -550,13 +577,13 @@ def roll_brush(b, i, n):
             sy_f[ok], sx_f[ok] = sy[ok], xs[ok]
             done |= ok
     else:
-        cx, cy, pitch = b['cx'], b['cy'], b['pitch']
+        cx, cy, pitch, sq = b['cx'], b['cy'], b['pitch'], b.get('sq', 1.0)
         turn = 2.0 * BRUSH_SPIN * pitch * i / float(n)        # deg the disc has turned (counterclockwise)
-        rr = np.hypot(xs - cx, ys - cy)
-        ang = np.degrees(np.arctan2(ys - cy, xs - cx))
+        rr = np.hypot((xs - cx) / sq, ys - cy)
+        ang = np.degrees(np.arctan2(ys - cy, (xs - cx) / sq))
         for k in (0, 1, -1, 2, -2, 3, -3):
             a = np.radians(ang + turn + k * pitch)
-            sx = np.rint(cx + rr * np.cos(a)).astype(int)
+            sx = np.rint(cx + sq * rr * np.cos(a)).astype(int)
             sy = np.rint(cy + rr * np.sin(a)).astype(int)
             ok = ~done & (sx >= 0) & (sx < Wd) & (sy >= 0) & (sy < H)
             ok[ok] &= m[sy[ok], sx[ok]]
@@ -574,7 +601,7 @@ def roll_brush(b, i, n):
 # great_winder_v1b.png: a cog and a brass-and-steel piece), and per row where they leave the brush and where the
 # hopper's mouth is (sheet px, column 1; N: the brush is hidden: they come up from behind the machine)
 SCRAPS = [((1219, 705, 1265, 738), 0.7), ((1273, 709, 1294, 726), 1.1)]     # (about twice their size in the concept: they must read)
-THROW = [((322, 236), (282, 112)), ((392, 516), (236, 378)), ((410, 770), (226, 658)), ((392, 1066), (240, 956)),
+THROW = [((322, 236), (282, 112)), ((392, 516), (236, 378)), ((410, 770), (226, 658)), ((392, 1040), (226, 978)),
          ((352, 1236), (296, 1270))]
 THROW_H = 46.0         # how far above the higher end the scraps' arc peaks (sheet px)
 
@@ -689,8 +716,11 @@ HIPS = [
     dict(near=[('rb', 205, 478, 'near'), ('rm', 274, 507, 'near'), ('rf', 316, 527, 'back')], far=(26, -16)),
     # E
     dict(near=[('rb', 197, 776, 'near'), ('rm', 293, 776, 'near'), ('rf', 356, 780, 'back')], far=(16, -9)),
-    # NE
-    dict(near=[('rb', 206, 1057, 'near'), ('rm', 298, 1080, 'near'), ('rf', 336, 1091, 'back')], far=(24, -14)),
+    # NE (great-winder-ne: the true NE row, we see its back and right side: the near (right) side runs from the rear
+    # corner up to the right, the far (left) side lies behind the back plate, up and to the left; ax: the unit's point
+    # under the middle of the machine, not of the near hips)
+    dict(near=[('rb', 290, 1062, 'near'), ('rm', 326, 1052, 'near'), ('rf', 361, 1043, 'back')], far=(-92, -28),
+         ax=300),
     # N: the back legs near; the middle and front legs behind them, outside
     dict(near=[('lb', 258, 1380, 'near'), ('rb', 380, 1380, 'near')],
          extra=[('lm', 222, 1362, 'far'), ('rm', 400, 1362, 'far'), ('lf', 236, 1346, 'far'), ('rf', 394, 1346, 'far')],
@@ -958,7 +988,7 @@ WHEEL_AT = {
              behind=[('rb', 240, 214, -24), ('lb', 390, 214, -24)]),
         dict(near=[('rb', 205, 478, 'near'), ('rf', 274, 507, 'near')], far=(26, -16)),
         dict(near=[('rb', 197, 776, 'near'), ('rf', 293, 776, 'near')], far=(16, -9)),
-        dict(near=[('rb', 206, 1057, 'near'), ('rf', 298, 1080, 'near')], far=(24, -14)),
+        dict(near=[('rb', 290, 1062, 'near'), ('rf', 361, 1043, 'near')], far=(-92, -28)),
         dict(near=[('lb', 230, 1380, 'near'), ('rb', 382, 1380, 'near')],
              behind=[('lf', 238, 1380, -22), ('rf', 374, 1380, -22)]),
     ],
@@ -967,13 +997,14 @@ WHEEL_AT = {
              behind=[('rm', 238, 214, -20), ('lm', 392, 214, -20), ('rb', 244, 214, -40), ('lb', 386, 214, -40)]),
         dict(near=[('rb', 196, 474, 'near'), ('rm', 252, 497, 'near'), ('rf', 306, 520, 'near')], far=(26, -16)),
         dict(near=[('rb', 190, 776, 'near'), ('rm', 262, 776, 'near'), ('rf', 334, 778, 'near')], far=(16, -9)),
-        dict(near=[('rb', 198, 1054, 'near'), ('rm', 254, 1069, 'near'), ('rf', 310, 1084, 'near')], far=(24, -14)),
+        dict(near=[('rb', 284, 1064, 'near'), ('rm', 330, 1052, 'near'), ('rf', 376, 1039, 'near')], far=(-92, -28)),
         dict(near=[('lb', 222, 1380, 'near'), ('rb', 390, 1380, 'near')],
              behind=[('lm', 228, 1380, -20), ('rm', 384, 1380, -20), ('lf', 234, 1380, -40), ('rf', 378, 1380, -40)]),
     ],
 }
-EDGE_ROLL = {0: 1.0, 4: -1.0}
-WHEEL_FIT = [1.0, 0.0, 5.0, 0.0, 1.0]   # hand nudges (sheet px, + = lower) so the near tips stand on the unit's ground line    # S: the tread rolls down (toward us), N: up (away)
+EDGE_ROLL = {0: 1.0, 4: -1.0}     # S: the tread rolls down (toward us), N: up (away)
+WHEEL_FIT = [1.0, 0.0, 5.0, 0.0, 1.0]   # hand nudges (sheet px, + = lower) so the near tips stand on the unit's ground line
+# (NE 0: great-winder-ne's hips are set on its own ground)
 
 
 def wheel_list(r):
@@ -1055,6 +1086,10 @@ def rest_heights():
     rest, drop = [], []
     M = solid(SHEET)
     for r in range(5):
+        if 'rest' in ROWS[r]:
+            rest.append(float(ROWS[r]['rest']))
+            drop.append(0.0)
+            continue
         hs = []
         for L in ROWS[r]['legs']:
             if L['kind'] != 'full':
@@ -1199,7 +1234,7 @@ def anchor(r):
     move with LEGS), on the ground (the lowest rest sole)"""
     x0, y0 = PARTS[r]['org']
     near = HIPS[r]['near']
-    return (float(np.mean([h[1] for h in near])) - x0, max(h[2] for h in near) - y0 + DROP[r] + REST[r] + 1.0)
+    return (float(HIPS[r].get('ax', np.mean([h[1] for h in near]))) - x0, max(h[2] for h in near) - y0 + DROP[r] + REST[r] + 1.0)
 
 
 def shrink(img, w, h):

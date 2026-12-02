@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"The Great Winder going north-east now shows its back and its right side (the hopper and the riveted back plate nearest, the side running away up to the right, the brushes at the far end). It used to show its front and clock face, like going south-east, so turning from north-east to north flipped it round.",
+	]},
 	{"v": "0.38.310", "items": [
 		"Big late games stutter far less (docs/perf_late_game.md). WHEN THE GAME IS BUSY (Settings > GAMEPLAY), SLOW DOWN by default: when a huge battle is more than your computer can work out in real time, the game now runs a little slower and the picture keeps coming, instead of freezing for a quarter of a second at a time while it caught up (a frame used to run up to 8 of the game's ticks; now at most 2, or 1 while the computer is overwhelmed). KEEP UP plays it as before. Also lighter: units hacking at a walled base, the mouse's look under the cursor and its tooltips, the silhouettes of hidden units (half as often zoomed far out; none to look for when you watch with nothing selected), and the HUD's own looks in a big game. The matches play out exactly the same.",
 	]},

@@ -840,3 +840,12 @@ Drawn in code in scripts/tournament/tournament_page.gd (class Trophy) and script
   faction colour, slow rays behind it. A painted trophy (oil style, gold cup with the three factions' seals on the
   bowl, transparent background, about 512 x 512) would replace it.
 - The bracket's match boxes, lines and headings: plain panels (UI, not art; listed for completeness).
+
+## The Great Winder's north-east body (job great-winder-ne, 2026-12-02; docs/great_winder_ne.md)
+
+- The NE row of the Great Winder's direction sheet is a COLLAGE MADE IN CODE (tools/great_winder_guide/ne_row.py) from
+  ChatGPT's own E and N rows: the E row's right side squashed to 3/4 and sheared up to the right, darkened to 84%; its
+  clock face covered by the N row's bolted plate scaled into the clock's brass ring; the N row's back plate squashed
+  and sheared the other way; the E row's hopper and top key laid on unsheared. No pixel is hand-drawn, but the joins
+  (the back corner, the slant) are code. A ChatGPT repaint drops in as art/redraws/great_winder_ne_chatgpt.png (the
+  prompt and references are in docs/great_winder_ne.md).
