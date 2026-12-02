@@ -28,6 +28,7 @@
 
 ## Current work
 
+- OWNER DECISIONS 2026-12-02 (on the state-of-development study, Claude Doc "Triumviwar: State of Development Study"): the far-Rootmaw food bonus STAYS 1.2 for now; BUFF the Brass Serpent (job serpent-buff); the Crown spot study (job crown-spot-study); a study of spreading the Crown's research over its buildings compared with the other factions (job crown-research-study); the Brood's open design choices and Claude's choices in the achievements, tournament and world war docs are CONFIRMED for now; the Great Winder's north-east view is worth doing before release (job great-winder-ne); RANKED ONLINE IS IN THE FIRST RELEASE, the ladder must be built (job ranked-ladder; the owner made a Steam developer account and is waiting for its confirmation). PLAN ITEM: the MAIN MENU PAINTING must show every unit, the Brass Serpent and the Crown's band musicians included (a ChatGPT repaint/composite job for later). Jobs started 07:35 UTC, each on its own branch; merge on "DONE: <job>:".
 - ACHIEVEMENTS (owner 2026-11-29 "Keep all 29 achievements"; job achievements, branch achievements,
   docs/achievements.md): scripts/achievements.gd Achievements (the list, the rules as pure judge_* functions, the file
   user://achievements.json apart from saves/campaign, Steam setAchievement/storeStats + push at start, the banner),
