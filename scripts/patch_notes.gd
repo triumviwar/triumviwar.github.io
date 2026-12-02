@@ -4,7 +4,7 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
-	{"v": "0.38.999", "items": [
+	{"v": "0.38.312", "items": [
 		"The Great Winder going north-east now shows its back and its right side (the hopper and the riveted back plate nearest, the side running away up to the right, the brushes at the far end). It used to show its front and clock face, like going south-east, so turning from north-east to north flipped it round.",
 	]},
 	{"v": "0.38.310", "items": [
