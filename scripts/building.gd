@@ -551,6 +551,8 @@ func _rise(state: String) -> void:
 	var t := sprite.texture
 	if t == null or kind == "farm":
 		return
+	if CwBuildBox.apply(self, state):      # (the build box's stages and arms: scripts/cw_build_box.gd)
+		return
 	var cut := 0
 	if d["faction"] == "clockwork" and state == "construction" and seeded and not dead:
 		cut = int(float(t.get_height()) * (1.0 - rise_frac()))

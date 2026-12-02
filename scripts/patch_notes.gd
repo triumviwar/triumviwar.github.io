@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.314", "items": [
+		"Clockwork buildings are built by their crate: once it unfolds, its jointed brass arms climb out and lift each building's own parts (the Clocktower's clock face, the Mainspring's coil, the Cog Press's piston...) up to the work line with sparks and steam, and the building goes up in stages, plates and frame first, then its lower half, then nearly whole; the arms fold back into the crate as it finishes (stand-in stages cut from the existing art until the painted ones arrive; docs/clockwork_build_box.md).",
+	]},
 	{"v": "0.38.313", "items": [
 		"RANKED, ready for the release (docs/ranked_ladder.md): a dropped connection no longer loses the match: the game joins your ranked match again by itself, and the match waits (paused, with a banner saying so) up to a minute for a player who lost the connection; whoever does not come back in time forfeits. A match still going after the game was closed shows REJOIN THE MATCH on the RANKED page. The page also picks your region by its ping (AUTO, or choose one; meet other regions after 30 s if you like), and has SEASONS (each with your record and its leaderboard), MY MATCHES and REPORT A PLAYER (also on the battle report). The ranked server itself was made ready to run for real: Steam sign-in checked with Steam, settings in one file, limits on how fast anyone may ask, checks on everything sent to it, a database that upgrades itself, daily backups, health checks, and a Docker setup with a step-by-step guide to put it on a server.",
 	]},
