@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.327": ["A Casa do Cuco é construída pelo seu caixote em etapas pintadas: os braços de latão levantam as paredes de madeira e a varanda dos pássaros, seguram o mostrador no lugar e depois assentam o telhado vermelho inclinado. Todo prédio do Mecanismo com um pedido para o ChatGPT agora tem etapas de construção pintadas."],
 	"0.38.326": ["A Oficina Pesada é construída pelo seu caixote em etapas pintadas: os braços de latão assentam o piso e os trilhos do pátio, erguem as pernas vermelhas do pórtico, passam a viga comprida de um lado ao outro e depois penduram a corrente do guincho."],
 	"0.38.325": ["O Escape é construído pelo seu caixote em etapas pintadas: os braços de latão erguem a roda de escape até a placa do chão, penduram a âncora sobre ela, depois fecham o armário e assentam o telhado e o mostrador."],
 	"0.38.324": ["A Torreta de Catraca é construída pelo seu caixote em etapas pintadas: os braços de latão assentam a base blindada, baixam o anel de catraca e a cabeça, depois enfiam o cano."],

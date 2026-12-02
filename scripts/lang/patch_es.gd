@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.327": ["La Casa del Cuco la construye su cajón en etapas pintadas: los brazos de latón levantan las paredes de madera y el balcón de los pájaros, sostienen la esfera en su sitio y luego colocan el tejado rojo inclinado. Todo edificio del Mecanismo con un encargo para ChatGPT tiene ya etapas de construcción pintadas."],
 	"0.38.326": ["El Taller Pesado lo construye su cajón en etapas pintadas: los brazos de latón colocan el suelo y los rieles del patio, levantan las patas rojas del pórtico, pasan la viga larga de lado a lado y luego cuelgan la cadena del polipasto."],
 	"0.38.325": ["El Escape lo construye su cajón en etapas pintadas: los brazos de latón suben la rueda de escape a la placa del suelo, cuelgan el áncora encima, luego cierran el armario y colocan el tejado y la esfera."],
 	"0.38.324": ["La Torreta de Trinquete la construye su cajón en etapas pintadas: los brazos de latón asientan la base blindada, bajan el anillo de trinquete y la cabeza, luego meten el cañón."],
