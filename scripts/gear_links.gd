@@ -217,11 +217,24 @@ static func draw_shaft(ci: CanvasItem, rim: Vector2, far: Vector2, state: String
 	var body := Color(BRASS.r * tint.r, BRASS.g * tint.g, BRASS.b * tint.b, tint.a)
 	match state:
 		"port":
+			if _has_art() and _socket_r != null:
+				# the painted empty socket waiting at the far end, the top gear on the rim
+				_flat_tex(ci, _socket_r, b, rs * 2.3, Color(1, 1, 1, 0.9 * tint.a))
+				_dashed_line(ci, a, b, Color(1.0, 0.85, 0.45, 0.4 * tint.a))
+				_gear_tex(ci, a, rs * 0.62, rot, Color(1, 1, 1, 0.8 * tint.a))
+				return
 			_dashed(ci, b, rs, Color(1.0, 0.85, 0.45, 0.55 * tint.a))
 			_dashed_line(ci, a, b, Color(1.0, 0.85, 0.45, 0.4 * tint.a))
 			_gear(ci, a, rs * 0.62, n, rot, Color(0.75, 0.6, 0.35, 0.75 * tint.a))
 			return
 		"broken":
+			if _has_art() and _stump_r != null and _fallen_r != null:
+				# the painted snapped stump standing on the rim, its gear fallen and cracked near the far end
+				_flat_tex(ci, _fallen_r, b.lerp(a, 0.1) + Vector2(6, 4), rs * 2.0, Color(0.85, 0.8, 0.75, 0.95))
+				var sw := rs * 0.95
+				var sh := sw * float(_stump_r.get_height()) / float(_stump_r.get_width())
+				ci.draw_texture_rect(_stump_r, Rect2(a - Vector2(sw * 0.5, sh * 0.85), Vector2(sw, sh)), false)
+				return
 			var mid := a.lerp(b, 0.35)
 			ci.draw_line(a, mid, Color(DARK.r, DARK.g, DARK.b, 0.8), 9.0, true)
 			ci.draw_line(a, mid, Color(0.5, 0.36, 0.2, 0.9), 5.0, true)
@@ -325,6 +338,9 @@ const ART_DIR := "res://assets/gear/"
 static var _art_ok := -1
 static var _gear_frames: Array = []
 static var _shaft_tex_r: Texture2D = null
+static var _stump_r: Texture2D = null       # the broken shaft (link_stump, link_gear_fallen) and the waiting socket
+static var _fallen_r: Texture2D = null
+static var _socket_r: Texture2D = null
 
 
 static func _has_art() -> bool:
@@ -336,6 +352,12 @@ static func _has_art() -> bool:
 				if t:
 					_gear_frames.append(t)
 			_shaft_tex_r = load(ART_DIR + "link_shaft.png")
+			for f in [["link_stump.png", "s"], ["link_gear_fallen.png", "f"], ["link_socket.png", "k"]]:
+				var t2: Texture2D = load(ART_DIR + String(f[0])) if ResourceLoader.exists(ART_DIR + String(f[0])) else null
+				match String(f[1]):
+					"s": _stump_r = t2
+					"f": _fallen_r = t2
+					"k": _socket_r = t2
 			_art_ok = 1 if _gear_frames.size() == 4 and _shaft_tex_r != null else 0
 	return _art_ok == 1
 
@@ -359,3 +381,9 @@ static func _shaft_tex(ci: CanvasItem, a: Vector2, b: Vector2, th: float, mod: C
 	ci.draw_set_transform(a, (b - a).angle())
 	ci.draw_texture_rect(_shaft_tex_r, Rect2(0, -h * 0.5, L, h), false, mod)
 	ci.draw_set_transform(Vector2.ZERO)
+
+
+## A painted part lying flat, centred on c, w wide (its own height by its picture).
+static func _flat_tex(ci: CanvasItem, t: Texture2D, c: Vector2, w: float, mod: Color) -> void:
+	var h := w * float(t.get_height()) / float(t.get_width())
+	ci.draw_texture_rect(t, Rect2(c - Vector2(w, h) * 0.5, Vector2(w, h)), false, mod)

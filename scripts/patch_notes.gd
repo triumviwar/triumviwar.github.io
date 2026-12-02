@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.329", "items": [
+		"A broken cliff shaft is painted: the snapped brass stump smokes in its bearing block and its cracked gear lies fallen below. A shaft still waiting for a building on the other level shows an empty iron socket plate there.",
+	]},
 	{"v": "0.38.328", "items": [
 		"Cliff shafts are painted: a brass gear with twelve teeth turns at the top and at the foot of the cliff, joined by a polished brass shaft with iron collars and bearing blocks (half built it shows faded in its scaffold).",
 	]},

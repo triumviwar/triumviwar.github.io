@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.329": ["Um eixo de penhasco quebrado está pintado: o toco de latão partido solta fumaça no seu mancal e a engrenagem rachada fica caída embaixo. Um eixo que ainda espera um prédio no outro nível mostra ali uma placa de encaixe de ferro vazia."],
 	"0.38.328": ["Os eixos de penhasco estão pintados: uma engrenagem de latão com doze dentes gira no alto e no pé do penhasco, ligadas por um eixo de latão polido com colares de ferro e mancais (meio construído, aparece desbotado no andaime)."],
 	"0.38.327": ["A Casa do Cuco é construída pelo seu caixote em etapas pintadas: os braços de latão levantam as paredes de madeira e a varanda dos pássaros, seguram o mostrador no lugar e depois assentam o telhado vermelho inclinado. Todo prédio do Mecanismo com um pedido para o ChatGPT agora tem etapas de construção pintadas."],
 	"0.38.326": ["A Oficina Pesada é construída pelo seu caixote em etapas pintadas: os braços de latão assentam o piso e os trilhos do pátio, erguem as pernas vermelhas do pórtico, passam a viga comprida de um lado ao outro e depois penduram a corrente do guincho."],

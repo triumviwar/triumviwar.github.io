@@ -146,7 +146,7 @@ What Claude recommends. Keep +5 and +10 as the default: a clear reward you can s
 
 ## 6. The art to paint
 
-PAINTED 2026-12-02 (0.38.328): the gear and the shaft as PARTS instead of prompt 1's fixed strip (the shaft's length changes with the cliff, so a fixed picture can't fit): one ChatGPT sheet of four turning frames of the flat gear and one shaft lying flat (art/redraws/gear_links/link_parts_chatgpt.png, cut by tools/clockwork/import_link_parts.py into assets/gear/link_gear_0..3.png and link_shaft.png). GearLinks.draw_shaft draws them for built, rising and ghost shafts; the waiting socket and the broken shaft keep the code drawing (prompts 3 and 4 still to paint).
+PAINTED 2026-12-02 (0.38.328): the gear and the shaft as PARTS instead of prompt 1's fixed strip (the shaft's length changes with the cliff, so a fixed picture can't fit): one ChatGPT sheet of four turning frames of the flat gear and one shaft lying flat (art/redraws/gear_links/link_parts_chatgpt.png, cut by tools/clockwork/import_link_parts.py into assets/gear/link_gear_0..3.png and link_shaft.png). GearLinks.draw_shaft draws them for built, rising and ghost shafts; the broken shaft (snapped stump in its bearing block with smoke and sparks, the cracked gear fallen beside it) and the waiting socket (an iron plate with a brass rim, four bolts and a square hole) are painted too (0.38.329: art/redraws/gear_links/link_broken_socket_chatgpt.png, tools/clockwork/import_link_broken.py -> link_stump, link_gear_fallen, link_socket).
 
 Stand-in art is drawn in code (GearLinks.draw_shaft), listed in docs/art_style_inconsistency.md, "Cliff shafts and linked Clocktowers". The reference pictures are in docs/redraw_refs/gear_links/:
 
