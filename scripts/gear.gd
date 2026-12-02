@@ -1428,7 +1428,7 @@ func draw_ghost(ci: CanvasItem, t: int, k: String, c: Vector2i, big := false) ->
 	var k_tint := 0.85 if st["state"] == "clash" else 0.55
 	var tint := Color(lerpf(1.0, col.r, k_tint), lerpf(1.0, col.g, k_tint), lerpf(1.0, col.b, k_tint), 0.8)
 	var rot := float(_clock) * 0.3
-	var p: Building = st.get("with") if st["state"] == "ok" else null
+	var p: Building = st.get("with") if st["state"] == "ok" and not st.has("shaft") else null      # (through a shaft: no ring mesh drawn)
 	if p != null and is_instance_valid(p):
 		var g := gpos(centre)
 		var others: Array = []

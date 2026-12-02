@@ -178,7 +178,20 @@ static func far_draw(st: Dictionary, recv: Building) -> Vector2:
 static func bonus_for(towers: int) -> float:
 	if not on() or towers <= 1:
 		return 0.0
-	return minf(float(Defs.GEAR_LINK["max"]), float(Defs.GEAR_LINK["step"]) * float(towers - 1))
+	var step := _step_arg if _step_arg >= 0.0 else float(Defs.GEAR_LINK["step"])
+	var most := step * 2.0 if _step_arg >= 0.0 else float(Defs.GEAR_LINK["max"])
+	return minf(most, step * float(towers - 1))
+
+
+## (the study's switch `-- gearlinkstep:0.05`: another step, the most twice it; -1: Defs.GEAR_LINK's)
+static var _step_arg := _parse_step()
+
+
+static func _parse_step() -> float:
+	for a in OS.get_cmdline_user_args():
+		if a.begins_with("gearlinkstep:"):
+			return float(a.trim_prefix("gearlinkstep:"))
+	return -1.0
 
 
 static func pct(b: float) -> int:

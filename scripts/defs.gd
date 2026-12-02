@@ -443,8 +443,9 @@ const GEAR_TURN := {
 }
 ## GEAR LINKS (docs/clockwork_gear_links.md). Claude's guesses, the owner's to tune.
 const GEAR_LINK := {
-	"step": 0.10,          # every Clocktower beyond the first in one gear network: everything in it works this much faster
-	"max": 0.20,           # ... at most (3 Clocktowers linked)
+	"step": 0.05,          # every Clocktower beyond the first in one gear network: everything in it works this much faster
+	"max": 0.10,           # ... at most (3 Clocktowers linked). (+10% / +20% measured too: it turned the Clockwork v the
+	                       # Brood over, docs/clockwork_gear_links.md "The numbers"; the owner may raise it here)
 	"teeth": 9,            # a shaft gear's teeth (its pitch radius from Defs.GEAR "pitch", like every ring)
 	"reach": 1.75,         # tiles: past its ring's rim, the cliff must be crossed and the other level reached within this
 	"broken_t": 12.0,      # s a broken shaft's stump stays drawn (with LINK BROKEN over it)

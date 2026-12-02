@@ -36,7 +36,7 @@ So the design is two rules, and the first one is meant to be read at a glance.
 
 ### Rule one: LINKED CLOCKTOWERS
 
-Every Clocktower joined into one gear network makes every building in that network work 10 percent faster. Two Clocktowers linked: plus 10 percent. Three: plus 20 percent, the most.
+Every Clocktower joined into one gear network makes every building in that network work 5 percent faster. Two Clocktowers linked: plus 5 percent. Three: plus 10 percent, the most. (Claude first built it at 10 and 20 percent; the games below showed that this turned the Clockwork against the Brood over, so the default is half. The two numbers are Defs.GEAR_LINK "step" and "max".)
 
 What gets faster: cogs from the Cog Presses, Tension from the Mainsprings, training at the Works and the Aviary, research at the Escapement. Not supply, not the turret, not building or repairing: the same kinds the drive already speeds.
 
@@ -44,7 +44,7 @@ What does not change: the brass in a hall's ground, and the spring life of a Clo
 
 The lore: a clock with two mainsprings geared together runs truer and stronger than two clocks side by side.
 
-How it shows. The ghost says LINKED +10% when it would sit in a linked network, and JOINS 2 TOWERS +10% when it would join two networks into one. The building's card says "LINKED +10%: 2 Clocktowers in its gear network". The Clocktower's card explains the rule, also when it stands alone ("link this network to another Clocktower's ... and everything in it works 10% faster"). THE GEAR VIEW writes the bonus over each Clocktower, "+10% · 2 TOWERS LINKED", or "1 TOWER: LINK ANOTHER FOR +10%". And a linked network's rings turn 10 percent faster, so you can see the base hum.
+How it shows. The ghost says LINKED +5% when it would sit in a linked network, and JOINS 2 TOWERS +5% when it would join two networks into one. The building's card says "LINKED +5%: 2 Clocktowers in its gear network". The Clocktower's card explains the rule, also when it stands alone ("link this network to another Clocktower's ... and everything in it works 5% faster"). THE GEAR VIEW writes the bonus over each Clocktower, "+5% · 2 TOWERS LINKED", or "1 TOWER: LINK ANOTHER FOR +5%". And a linked network's rings turn faster by the same share, so you can see the base hum.
 
 The efficiency percent on a card stays the drive and the crew, as before. The link bonus is said beside it, so the two are not mixed up.
 
@@ -56,7 +56,7 @@ The ghost shows it before you place the building. Green, with SHAFT LINKS in its
 
 When the building is finished, the shaft is built only if a building is there to receive it, as the owner asked. It is free and it is built at once. If a building appears later at the other end, the shaft is built the moment that building is finished. While the building at the other end is still a construction site, the shaft is shown rising, in scaffold, and links nothing yet.
 
-A built shaft meshes the two buildings. Their networks become one. So the main and the natural can finally be one network, and with two Clocktowers in it, the whole base works 10 percent faster.
+A built shaft meshes the two buildings. Their networks become one. So the main and the natural can finally be one network, and with two Clocktowers in it, the whole base works 5 percent faster.
 
 You may now place a building on the other level where its ring reaches a waiting shaft's bottom gear: it links through the shaft. The ghost says LINKS BY SHAFT. And a building whose own shaft would reach a linked building on the other level may be placed too, even if its ring touches nothing on its own level.
 
@@ -72,12 +72,67 @@ The switch `cwlinks:off` turns off the computer's linking alone.
 
 ## 4. The numbers
 
-NUMBERS_HERE
+How it was measured. Hard OPTIMAL against Hard OPTIMAL, to 20:00, on the parity maps, the same game list as the win-rate study of 2026-11-26 (game i is seed 1126001 + i). Games 0 to 2 put the Clockwork on spot A, games 6 and 7 on spot B; the mirror lost its game 2. The tool is tools/study/clockwork_gear_links.py, the data is in docs/clockwork_gear_links/data/. A game is "won" or "lost" when it ended before 20:00; else "led" or "trailed" when one side's income plus twice its army was 10 percent ahead at the bell. The paired g is the log of our score over theirs, the same game with the rule on minus off: above 0 is better for the Clockwork. The cogs a minute are over the two minutes before; at 16:00 they count only the games still going, so read them loosely.
+
+The arms. "off": the game as before (`gearlinks:off`). "on": the first design, +10 percent a Clocktower, at most +20 (`gearlinkstep:0.1`). "half": +5, at most +10, now the default. "zero": the cliff shafts and the computer's linking, with no bonus at all (`gearlinkstep:0`).
+
+The machine is slow (two cores; a Brood game to 20:00 takes half an hour), so these are few games: four or five a cell. Read them as a direction, not a verdict. 40 games in all; no script error in any of them.
+
+### crown_clock
+
+| arm | games | won | led | even | trailed | lost | won or led | cogs/min 8:00 | 12:00 | 16:00 | towers 12:00 | most linked 12:00 | 16:00 | shafts 16:00 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| off | 5 | 0 | 0 | 1 | 3 | 1 | 0 | 2132 | 2781 | 2002 | 4.0 | 2.4 | 3.0 | 0.0 |
+| on | 5 | 0 | 1 | 2 | 2 | 0 | 1 | 2132 | 2987 | 2440 | 4.2 | 3.8 | 4.6 | 4.2 |
+| half | 4 | 0 | 0 | 0 | 4 | 0 | 0 | 2132 | 2939 | 2208 | 4.0 | 4.0 | 4.2 | 4.8 |
+
+Paired (5 games): mean g on - off +0.57 (t 1.7), 4 better, 1 worse.
+
+Paired (4 games): mean g half - off -0.07 (t -1.0), 0 better, 1 worse.
+
+### clock_brood
+
+| arm | games | won | led | even | trailed | lost | won or led | cogs/min 8:00 | 12:00 | 16:00 | towers 12:00 | most linked 12:00 | 16:00 | shafts 16:00 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| off | 5 | 2 | 1 | 0 | 1 | 1 | 3 | 1613 | 2287 | 1832 | 3.8 | 1.4 | 2.7 | 0.0 |
+| on | 5 | 4 | 0 | 0 | 1 | 0 | 4 | 1709 | 2889 | 2704 | 4.0 | 4.0 | 5.0 | 5.0 |
+| half | 4 | 2 | 0 | 0 | 1 | 1 | 2 | 1635 | 2672 | 851 | 4.0 | 4.0 | 1.5 | 1.0 |
+| zero | 4 | 1 | 0 | 0 | 2 | 1 | 1 | 1645 | 2497 | 1950 | 4.0 | 4.0 | 4.0 | 4.3 |
+
+Paired (5 games): mean g on - off +1.69 (t 3.2), 5 better, 0 worse.
+
+Paired (4 games): mean g half - off +0.29 (t 0.2), 3 better, 1 worse.
+
+Paired (4 games): mean g zero - off -0.45 (t -0.6), 3 better, 1 worse.
+
+### clock_mirror
+
+| arm | games | won | led | even | trailed | lost | won or led | cogs/min 8:00 | 12:00 | 16:00 | towers 12:00 | most linked 12:00 | 16:00 | shafts 16:00 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| off | 4 | 1 | 2 | 0 | 0 | 1 | 3 | 1848 | 2407 | 2094 | 4.0 | 2.0 | 2.0 | 0.0 |
+| on | 4 | 1 | 0 | 0 | 0 | 3 | 1 | 2058 | 2009 | 1643 | 3.2 | 2.5 | 2.5 | 3.5 |
+
+Paired (4 games): mean g on - off -1.48 (t -1.8), 0 better, 3 worse.
+
+What it says, plainly.
+
+The computer links. With the rule on, by 12:00 it had about 4 Clocktowers, and on average 4 of them in one network (off: about 2). By 16:00 it had 4 or 5 shafts built. It joined its bases mostly ring to ring with Regulators, and through cliff shafts where a cliff lay between.
+
+The first design, +10 and +20, was too strong against the Brood: the Clockwork's income at 12:00 rose by about a quarter (2,287 to 2,889 cogs a minute), and it beat the Brood outright in 4 of 5 games against 2 of 5. All five games went better for it (g +1.69, t 3.2). Against the Crown it helped a little (g +0.57, t 1.7, 4 better and 1 worse); the Crown still won or led every game but one.
+
+The links alone are not what did it: with no bonus ("zero") the Clockwork did no better against the Brood than before (g -0.45, within the noise). The bonus did.
+
+At +5 and +10 ("half"), the default now, nothing moved beyond the noise: against the Brood g +0.29 (t 0.2), against the Crown g -0.07. The income at 12:00 was still up (2,672 against 2,287 against the Brood; 2,939 against 2,781 against the Crown), from the bonus and the links, but the results stayed where they were.
+
+The mirror: both sides have the rule, so it cannot favour either. Its four games leaned to spot B (side 0 lost 3 of 4 with the rule on, 1 of 4 off). That is the noise of four games and the spot, not the rule; worth a look in a bigger study.
+
+What Claude recommends. Keep +5 and +10 as the default: a clear reward you can see, and fair. If the owner wants the Clockwork stronger against the Crown, raise it in steps and measure the Brood each time: at +10 and +20 the Brood was beaten.
+
 
 ## 5. Claude's choices for the owner to check
 
 1. The bonus is per Clocktower, not per building. Per building would be a flat buff with no choice in it, since every building must link anyway. Per Clocktower makes the choice the owner asked for: join your bases or not.
-2. Plus 10 percent a Clocktower, at most plus 20 percent. Small on purpose: the Clockwork already wins its share against the Brood and loses to the Crown (docs/winrate_2026_11_26.md), and a big economic bonus that grows with halls is a snowball (design principle 2).
+2. Plus 5 percent a Clocktower, at most plus 10 percent. Claude built it at 10 and 20 first. Measured, that turned the Clockwork against the Brood over (section 4), and Clockwork against the Brood was about even before (docs/winrate_2026_11_26.md); a big economic bonus that grows with halls is also a snowball (design principle 2). At 5 and 10 the games showed no change beyond the noise against either faction. The owner may want more: the Crown still beats the Clockwork, and +10/+20 helped there.
 3. The bonus speeds the work, not the ground: brass and spring life are spent sooner, not increased.
 4. The shaft is free and part of its building. It cannot be targeted on its own: to break it, kill either end. A separate targetable shaft would need its own footprint on a cliff cell, where nothing may stand today.
 5. One shaft a building, the shortest crossing.
@@ -118,12 +173,15 @@ Each prompt below stands alone. Attach the pictures it names, at most three.
 
 ## 7. Tests and pictures
 
-- tools/test_gear_links.gd: a Clocktower at a cliff edge has a shaft site (its bottom gear on the low ground); with nothing below it waits; a Regulator below in reach links BY SHAFT and may be placed, where the old rule alone refused it; as a construction site the shaft is RISING and links nothing; finished, it is BUILT, the two levels are one network, no idler across the cliff, the lower ring turns; the Regulator killed breaks it (LINK BROKEN) and it waits again; a new building rebuilds it; two Clocktowers linked: a Cog Press works 10 percent faster (drive times tempo times 1.1), the card says LINKED +10%, the efficiency does not count it, the Clocktower's card explains it, supply and the Clocktower get no bonus, the linked Clocktower turns 10 percent faster, a ghost in the network says LINKED +10%; three Clocktowers +20 percent and no more; every shaft state draws; `gearlinks` off: no shafts, no bonus, the networks apart, the spot below refused again; from the low ground up the same.
+- tools/test_gear_links.gd: a Clocktower at a cliff edge has a shaft site (its bottom gear on the low ground); with nothing below it waits; a Regulator below in reach links BY SHAFT and may be placed, where the old rule alone refused it; as a construction site the shaft is RISING and links nothing; finished, it is BUILT, the two levels are one network, no idler across the cliff, the lower ring turns; the Regulator killed breaks it (LINK BROKEN) and it waits again; a new building rebuilds it; two Clocktowers linked: a Cog Press works faster by the step (drive times tempo times 1 plus the step), the card says LINKED +5%, the efficiency does not count it, the Clocktower's card explains it, supply and the Clocktower get no bonus, the linked Clocktower turns faster by the step, a ghost in the network says LINKED +5%; three Clocktowers twice the step, and no more than the most; every shaft state draws; `gearlinks` off: no shafts, no bonus, the networks apart, the spot below refused again; from the low ground up the same.
 - tools/test_gear_levels.gd now runs with the links off: it tests the level rule for rings alone.
 - Pictures in docs/shots/clockwork_gear_links/, filmed by tools/shot_gear_links.gd on Ashford Crossing: ghost_shaft_waits, ghost_shaft_links, ghost_below_takes_waiting_shaft, shaft_waiting_port, shaft_rising, shaft_built, shaft_built_close, link_broken, gear_view_two_towers_linked, card_linked_press.
 - The study: tools/study/clockwork_gear_links.py with tools/gear_links_trace.gd (every minute each Clockwork side's Clocktowers, networks, most linked, shafts, income), data in docs/clockwork_gear_links/data/.
 
-TESTS_HERE
+Run on the branch at the end (with the links on, the default):
+- Pass: test_gear_links (new; it also has the computer find where one Regulator joins two Clocktowers' networks, through a cliff shaft, in about 50 ms, and checks that the Regulator joins them), test_gear_levels, test_gear_graph, test_gear_mesh, test_gear_placement, test_gear_press, test_gear_rules, test_gear_save, test_gear_unlinked, test_gear_econ, test_gear_ai, test_gear_winddown, test_gear_turn, test_cw_tier2, test_cw_tier3_ai, test_clockwork_eco, test_clockwork_home, test_clockwork_owls (failed once on its Owl sortie, passed on the rerun: known flaky), test_cw_written_openings, test_econ_limit_local, test_ratchet_turret, test_winder_escort, test_i18n, test_files.
+- Fail the same with `gearlinks:off` (so not from this job): test_cw_ai ("the roster is on (Settings)"), test_brass_serpent (OPTIMAL makes no Brass Serpent against the Brood in 300 s; the serpent-buff job is on it). test_cw_heavy fails on main too (CLAUDE.md). The online checks of test_cw_tier3, test_great_winder and test_ballista fail here because this machine has no relay for the online loopback; nothing else in them failed.
+- The game boots with no SCRIPT ERROR.
 
 ## 8. Where it lives in the code
 

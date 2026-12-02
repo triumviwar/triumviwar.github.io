@@ -2,7 +2,8 @@
 """CLOCKWORK GEAR LINKS (job clockwork-gear-links, docs/clockwork_gear_links.md). A measuring tool: it changes no rule.
 Hard OPTIMAL v Hard OPTIMAL to 20:00 on the parity maps, the same game list as the win-rate study of 2026-11-26
 (game i = seed 1126001 + i, map PARITY_MAPS[i % 6], spot (i // 6) % 2: games 0-5 put the Clockwork on spot A, 6-11 on
-spot B, so every block of 12 splits the spots evenly). Arms: "off" (`-- gearlinks:off`: the game as before) and "on".
+spot B, so every block of 12 splits the spots evenly). Arms: "off" (`-- gearlinks:off`: the game as before), "on" (`-- gearlinkstep:0.1`: +10% a Clocktower, at most +20%, the first
+design), "half" (the default since: +5% a Clocktower, at most +10%), "zero" (`-- gearlinkstep:0`: shafts and the computer's linking, no bonus).
     python3 tools/study/clockwork_gear_links.py run ARM[,ARM] CELL[,CELL] [--games 0-2,6-8] [--jobs 2]
     python3 tools/study/clockwork_gear_links.py table [CELL ...]
 Cells: crown_clock (the Clockwork v the Crown), clock_brood (v the Brood), clock_mirror ("our" side = slot 0).
@@ -40,7 +41,7 @@ def run_one(cell, arm, i):
     d = os.path.join(TMP, arm, cell, tag)
     os.makedirs(d, exist_ok=True)
     spec = ",".join("%s/%s/%d" % s for s in slots)
-    extra = ["gearlinks:off"] if arm == "off" else []
+    extra = {"off": ["gearlinks:off"], "on": ["gearlinkstep:0.1"], "half": ["gearlinkstep:0.05"], "zero": ["gearlinkstep:0"]}.get(arm, [])
     cmd = ["timeout", "3600", "godot", "--headless", "--fixed-fps", "30", "--path", ROOT, "--script", "res://tools/gear_links_trace.gd",
            "--", "map:" + m, "seed:%d" % seed, "end:%d" % CUT, "out:" + d, "slots:" + spec] + extra
     errs = []
@@ -148,7 +149,7 @@ def cmd_table(argv):
     cells = argv or list(CELLS)
     out = []
     for cell in cells:
-        R = {arm: rows(cell, arm) for arm in ("off", "on")}
+        R = {arm: rows(cell, arm) for arm in ("off", "on", "half", "zero")}
         if not any(R.values()):
             continue
         out.append("\n### " + cell + "\n")
@@ -165,13 +166,14 @@ def cmd_table(argv):
                 tw(12, 0), tw(12, 2), tw(16, 2), tw(16, 3)))
         # paired by game: g (log of our score over theirs), on minus off
         off = {x["tag"]: x for x in R["off"]}
-        diffs = [x["g"] - off[x["tag"]]["g"] for x in R["on"] if x["tag"] in off]
-        if len(diffs) >= 2:
+        for arm in ("on", "half", "zero"):
+          diffs = [x["g"] - off[x["tag"]]["g"] for x in R[arm] if x["tag"] in off]
+          if len(diffs) >= 2:
             sd = st.stdev(diffs)
             t = (sum(diffs) / len(diffs)) / (sd / math.sqrt(len(diffs))) if sd > 0 else 0.0
             better = sum(1 for v in diffs if v > 0.05)
             worse = sum(1 for v in diffs if v < -0.05)
-            out.append("\nPaired (%d games): mean g on - off %+.2f (t %.1f), %d better, %d worse." % (len(diffs), sum(diffs) / len(diffs), t, better, worse))
+            out.append("\nPaired (%d games): mean g %s - off %+.2f (t %.1f), %d better, %d worse." % (len(diffs), arm, sum(diffs) / len(diffs), t, better, worse))
     print("\n".join(out))
 
 

@@ -4,12 +4,13 @@ extends SceneTree
 ##   waits (a PORT); a Regulator spot below in reach of the far gear may be placed (it links BY SHAFT, the ghost says so);
 ##   finished, the shaft is BUILT and the two rings are one network; a construction site below makes it RISING (no link yet);
 ##   the Regulator killed breaks it (LINK BROKEN, a stump drawn a while) and it waits again; the same from the low ground up;
-##   two Clocktowers joined by a shaft give everything in the network the LINKED CLOCKTOWERS bonus (+10%), the card says it,
-##   the efficiency does not count it, and the rings turn faster; three Clocktowers +20% (the most); `gearlinks` off: no shafts,
+##   two Clocktowers joined by a shaft give everything in the network the LINKED CLOCKTOWERS bonus (Defs.GEAR_LINK step, +5%), the card says it,
+##   the efficiency does not count it, and the rings turn faster; three Clocktowers twice that (the most); `gearlinks` off: no shafts,
 ##   no bonus, the old level rule. Drawing every state on a canvas raises no error.
 ##   godot --headless --fixed-fps 30 --script res://tools/test_gear_links.gd
 const U := preload("res://tools/gear_test_util.gd")
 const REG := "regulator"
+const Links := preload("res://scripts/ai_cw_links.gd")
 var fails := 0
 
 
@@ -89,7 +90,9 @@ func _run() -> void:
 		net.solve()
 		check("two Clocktowers in one network", net.towers_with(tw) == 2 and net.towers_with(tw2) == 2, "%d %d" % [net.towers_with(tw), net.towers_with(tw2)])
 		var after := net.speed_mult(press) if press else 0.0
-		check("the Cog Press works 10% faster (LINKED CLOCKTOWERS: drive x tempo x 1.1)", press != null and absf(after - GearEcon.work_mult(net, press) * GearNet.tempo(press) * 1.1) < 0.001, "%.3f -> %.3f" % [before, after])
+		var step := float(Defs.GEAR_LINK["step"])
+		var tag := "+%d%%" % GearLinks.pct(step)
+		check("the Cog Press works %s faster (LINKED CLOCKTOWERS: drive x tempo x (1 + step))" % tag, press != null and absf(after - GearEcon.work_mult(net, press) * GearNet.tempo(press) * (1.0 + step)) < 0.001, "%.3f -> %.3f" % [before, after])
 		check("its press rate rises with it", press != null and press.press_rate() >= 0.0)
 		var eff_on := float(GearEcon.efficiency(press)[0]) if press else -1.0
 		Defs.gear_links = false
@@ -98,19 +101,20 @@ func _run() -> void:
 		Defs.gear_links = true
 		net.solve()
 		check("the efficiency (drive x crew) does not count the bonus", absf(eff_on - eff_off) < 0.001, "%.3f %.3f" % [eff_on, eff_off])
-		check("the card says LINKED +10%", press != null and GearEcon.card_text(press).contains("+10%"), GearEcon.card_text(press) if press else "")
+		check("the card says LINKED %s" % tag, press != null and GearEcon.card_text(press).contains("LINKED " + tag), GearEcon.card_text(press) if press else "")
 		check("the Clocktower's card explains it", GearEcon.card_info(tw).contains("2 Clocktowers"), GearEcon.card_info(tw))
 		check("the Regulator (supply) gets no bonus", net.link_bonus(low2) == 0.0)
 		check("the Clocktower itself gets none (not driven)", net.link_bonus(tw) == 0.0)
 		U.step(g, 0.5)
 		var w1 := absf(float(net.spin_w.get(tw, 0.0)))
-		check("a linked network's Clocktower turns 10% faster", absf(w1 - TAU * float(Defs.GEAR["teeth_rate"]) / float(GearNet.b_n(tw)) * 1.1) < 0.0001, "%.4f" % w1)
+		check("a linked network's Clocktower turns %s faster" % tag, absf(w1 - TAU * float(Defs.GEAR["teeth_rate"]) / float(GearNet.b_n(tw)) * (1.0 + step)) < 0.0001, "%.4f" % w1)
 		# the ghost on the network says LINKED
 		var gc := U.linked_spot(g, 0, REG, tw.cell + Vector2i(-2, 2))
 		if gc.x >= 0:
-			check("a ghost in the network says LINKED +10%", String(net.ghost_text(0, REG, gc)[0]).contains("+10%"), String(net.ghost_text(0, REG, gc)[0]))
-		# a third Clocktower: +20%; the most
-		check("bonus: 3 towers +20%, 5 towers still +20% (the most)", is_equal_approx(GearLinks.bonus_for(3), 0.2) and is_equal_approx(GearLinks.bonus_for(5), 0.2))
+			check("a ghost in the network says LINKED %s" % tag, String(net.ghost_text(0, REG, gc)[0]).contains(tag), String(net.ghost_text(0, REG, gc)[0]))
+		# a third Clocktower: twice the step; the most
+		var most := float(Defs.GEAR_LINK["max"])
+		check("bonus: 3 towers %d%%, 5 towers still %d%% (the most)" % [GearLinks.pct(most), GearLinks.pct(most)], is_equal_approx(GearLinks.bonus_for(3), minf(most, step * 2.0)) and is_equal_approx(GearLinks.bonus_for(5), most))
 		# draw every state (no error)
 		var cv := Node2D.new()
 		root.add_child(cv)
@@ -134,6 +138,52 @@ func _run() -> void:
 		net.solve()
 		check("gearlinks off: the Regulator spot below is refused again (the level rule)", net.candidate(0, REG, cr)["state"] == "far")
 		Defs.gear_links = true
+		net.solve()
+	# ---------------------------------------------------------------- the computer joins two Clocktowers (AICwLinks)
+	var far_c: Vector2 = st["far"]
+	var fcell := g.cell_of(Vector2(far_c.x, far_c.y * Game.FIELD_Y))
+	var ts: Vector2i = Defs.BUILDINGS["clocktower"]["size"]
+	var tlow: Building = null
+	var tried := 0
+	for rad in range(5, 14):
+		if tlow != null or tried > 40:
+			break
+		for dy in range(-rad, rad + 1):
+			for dx in range(-rad, rad + 1):
+				if tlow != null or tried > 40 or (absi(dx) != rad and absi(dy) != rad):
+					continue
+				var c := fcell + Vector2i(dx, dy)
+				if not _ground(g, c, ts, 0, false) or GearLinks.ring_reaches(g, st, "clocktower", c):
+					continue
+				var gc := GearNet.gpos(Vector2(c) * Defs.TILE + Vector2(ts) * Defs.TILE * 0.5)
+				var clash := false
+				for o in g.buildings:
+					if not o.dead and GearNet.has_gear(o) and gc.distance_to(GearNet.b_c(o)) - GearNet.ring_r("clocktower", ts, false) - GearNet.b_r(o) < 0.0:
+						clash = true
+				if clash:
+					continue
+				tried += 1
+				var t := g._add_building("clocktower", 0, c, true)
+				net.solve()
+				if net.net_of.get(t, -1) != net.net_of.get(tw, -2):
+					tlow = t
+				else:
+					g._remove_quietly(t)
+					net.solve()
+	check("found a low Clocktower spot near the shaft's far gear, in a network of its own", tlow != null, str(tlow.cell if tlow else null))
+	if tlow != null:
+		var t0 := Time.get_ticks_usec()
+		var plan: Dictionary = Links.find(g, 0)
+		var ms := float(Time.get_ticks_usec() - t0) / 1000.0
+		check("the computer finds where a Regulator joins them (or steps toward it)", not plan.is_empty(), str(plan))
+		check("... in reasonable time (%.0f ms; it looks every 10 s)" % ms, ms < 1500.0)
+		if not plan.is_empty():
+			var reg := g._add_building(REG, 0, plan["cell"], true)
+			net.solve()
+			var joined: bool = net.net_of.get(tlow, -1) == net.net_of.get(tw, -2)
+			check("its Regulator %s" % ("joins the two networks" if plan["joins"] else "links to one and steps nearer"), joined if plan["joins"] else net.is_linked(reg), str(plan))
+			g._remove_quietly(reg)
+		g._remove_quietly(tlow)
 		net.solve()
 	# ---------------------------------------------------------------- low to high
 	var pr2 := _find(g, hall, 0)
