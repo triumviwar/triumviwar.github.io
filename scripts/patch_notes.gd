@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.324", "items": [
+		"The Ratchet Turret is built by its crate in painted stages: the brass arms set its armoured base, lower the ratchet ring and the head, then slide the barrel in.",
+	]},
 	{"v": "0.38.323", "items": [
 		"The Light Works is built by its crate in painted stages: the brass arms raise the red gantry, hang its hoist chain and fit a cog in the clock booth, then set the wind-up key on top.",
 	]},
