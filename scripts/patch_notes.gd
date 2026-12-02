@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.310", "items": [
+		"Big late games stutter far less (docs/perf_late_game.md). WHEN THE GAME IS BUSY (Settings > GAMEPLAY), SLOW DOWN by default: when a huge battle is more than your computer can work out in real time, the game now runs a little slower and the picture keeps coming, instead of freezing for a quarter of a second at a time while it caught up (a frame used to run up to 8 of the game's ticks; now at most 2, or 1 while the computer is overwhelmed). KEEP UP plays it as before. Also lighter: units hacking at a walled base, the mouse's look under the cursor and its tooltips, the silhouettes of hidden units (half as often zoomed far out; none to look for when you watch with nothing selected), and the HUD's own looks in a big game. The matches play out exactly the same.",
+	]},
 	{"v": "0.38.309", "items": [
 		"No Musketeer, Guardsman, Officer, Horseman or Dragoon stands frozen in his shot any more (the musket up and an empty grey bar over him): when the enemy he aimed at walks out of reach in the middle of the shot, he finishes it and stands easy. The Crown computer against the Brood: its guns no longer run limbered from Raptors they cannot outrun: they set up where they are and fire, and the Musketeers near them turn back to fight beside them; a siege push that falls back goes to its home post behind its gate, not up the main ramp; and the guns at home stay behind the wall instead of going out through the gate with the defence. No unit, price or rule changed.",
 	]},

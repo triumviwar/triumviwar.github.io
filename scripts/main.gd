@@ -138,6 +138,7 @@ func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	UiStyle.install()
 	add_child(Music.new())
+	add_child(TickPace.new())          # (WHEN THE GAME IS BUSY: how many ticks a frame may run; perf-late-game)
 	sfx = Sfx.new()
 	add_child(sfx)
 	var cursors := Cursors.new()       # the mouse cursor (computer only)
@@ -1411,6 +1412,10 @@ func settings_rows(tab: String) -> Array:
 			rows.append(_tag(_toggle_row("SHOW APM", func() -> bool: return Settings.show_apm, func() -> void:
 				Settings.show_apm = not Settings.show_apm
 				Settings.save_all()), "show_apm"))      # (the APM counter beside the match clock: ui-hud-pass)
+			rows.append(_tag(_toggle_row("WHEN THE GAME IS BUSY", func() -> bool: return Settings.busy_slow, func() -> void:
+				Settings.busy_slow = not Settings.busy_slow
+				Settings.save_all(), "SLOW DOWN", "KEEP UP"), "busy_slow"))      # (perf-late-game: Settings.steps_cap)
+			rows.append(_hint("SLOW DOWN: when a huge battle is more than your computer can work out in real time, the game runs a little slower and the picture stays smooth. KEEP UP: the clock keeps pace, but the picture comes in jerks."))
 			var keeps := [10, 20, 30, 50, 100]
 			rows.append(_tag(_choice_row("REPLAYS KEPT", Loc.t("NEWEST %d") % Settings.replays_keep, func() -> void:
 				var i := keeps.find(Settings.replays_keep)

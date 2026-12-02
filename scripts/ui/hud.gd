@@ -284,7 +284,9 @@ func _tick_hud(delta: float) -> void:
 	_redraw_t -= delta
 	_full_t -= delta
 	if _redraw_t <= 0.0:
-		_redraw_t = 0.05
+		# (perf-late-game: with a big late game on the map, 10 looks a second instead of 20: a click, a key or a touch is
+		# still answered at once, and a moving mouse still moves the highlights every frame)
+		_redraw_t = 0.05 if game.units.size() < BIG_GAME else 0.1
 		_moved = false
 		if not size.is_equal_approx(get_viewport_rect().size / ui_scale) or ui_scale != _want_scale():
 			_fit()
@@ -5854,6 +5856,19 @@ func _hover_at(p: Vector2) -> Dictionary:
 			return {"id": "spec:%s:%d:%s" % [sh["panel"], int(sh["t"]), String(sh["key"])], "delay": TIP_CARD_DELAY, "spec": sh}
 	if _hud_has(p):
 		return {}
+	# (perf-late-game: what is under a mouse that stays put in the world, with the camera still, is looked up again 5 times
+	# a second, not 20: in a crowded late game one look went through every unit, label and building, 1-2 ms on a slow
+	# computer. The interface's own parts above are looked at every time: they change with a click)
+	var now := Time.get_ticks_msec()
+	var ck := Vector4(p.x, p.y, game.camera.position.x + game.camera.position.y * 7.0, game.camera.zoom.x)
+	if ck != _ha_key or now - _ha_ms >= HOVER_KEEP_MS or not _ha_live():
+		_ha_key = ck
+		_ha_ms = now
+		_ha_c = _hover_world(p)
+	return _ha_c
+
+
+func _hover_world(p: Vector2) -> Dictionary:
 	var wp: Vector2 = controls.to_world(p * ui_scale)
 	var le := WorkerLabels.at(game, wp)
 	if le:
@@ -5963,6 +5978,20 @@ func _supply_split(t: int) -> Dictionary:
 const TIP_REBUILD_MS := 250
 var _tip_id := ""
 var _tip_built_ms := 0
+
+
+const HOVER_KEEP_MS := 200
+const BIG_GAME := 160              # (perf-late-game) units on the map from which the HUD looks 10 times a second, not 20
+var _ha_key := Vector4(INF, 0, 0, 0)
+var _ha_ms := 0
+var _ha_c := {}
+
+
+func _ha_live() -> bool:
+	for k in ["e", "lab", "egg", "spr"]:
+		if _ha_c.has(k) and not is_instance_valid(_ha_c[k]):
+			return false
+	return true
 
 
 func _update_tip() -> void:
