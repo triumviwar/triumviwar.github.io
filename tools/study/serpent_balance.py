@@ -36,7 +36,34 @@ def game(i):
     return i, MAPS[i % 6], 1129001 + i, ((i // 6) + (i % 6)) % 2
 
 
+# (serpent-buff, docs/serpent_buff.md) the buff and the coaching are ON by default since that job: arm X = the default code,
+# arm Y = X with the computer making no Serpents against the Crown (serpkeep:off), arm A2 = everything off on the new code
+# (serpbuff:off serpcoach:off: it must replay arm A's games). In the mirror only "our" side has the buff and the coaching.
+NEW_ARMS = {"X": [], "Y": ["serpkeep:off"], "A2": ["serpbuff:off", "serpcoach:off"]}
+NAME.update({"X": "THE BUFF + the coaching (the new default)", "Y": "THE BUFF + the coaching, no Serpents v the Crown",
+             "A2": "today replayed on the new code (serpbuff:off serpcoach:off)",
+             "Xk": "THE BUFF + the coaching + Serpents v the Crown (serpkeep on; 5 games, then dropped)"})
+
+
 def setup(mu, arm, i):
+    if arm in NEW_ARMS:
+        i, m, seed, spot = game(i)
+        opp = MUS[mu]
+        sw = list(NEW_ARMS[arm])
+        if mu == "mirror":
+            me = (i // 6) % 2
+            slots = [("clockwork", "optimal", 0), ("clockwork", "optimal", 1)]
+            ex = ["spotswap"] if spot == 1 else []
+            if arm == "A2":
+                sw = ["serpbuff:off", "serpcoach:off"]
+            else:
+                sw = ["serpbuff:t%d" % me, "serpcoach:t%d" % me] + [x for x in sw if x != "serpkeep:off"]
+            return m, seed, slots, me, ex + sw
+        me = spot
+        mine, foe = ("clockwork", "optimal"), (opp, "optimal")
+        s1, s2 = (mine, foe) if spot == 0 else (foe, mine)
+        slots = [tuple(s1[:2]) + (0,), tuple(s2[:2]) + (1,)]
+        return m, seed, slots, me, sw
     i, m, seed, spot = game(i)
     opp = MUS[mu]
     if mu == "mirror":
@@ -118,6 +145,8 @@ def one(mu, arm, i):
     if not os.path.exists(f):
         return None
     g = json.load(open(f))
+    if g.get("skip"):
+        return None
     meta = json.load(open(os.path.join(d, "meta.json")))
     me = meta["me"]
     op = 1 - me
@@ -190,7 +219,7 @@ def mean(xs):
 def report(md=None, n=60):
     L = []
     P = L.append
-    arms = [a for a in "ABCDEF"]
+    arms = [a for a in "ABCDEF"] + ["A2", "X", "Xk", "Y"]
     for mu in ("crown", "brood", "mirror", "hz_crown", "hz_brood", "hz_clockwork"):
         rows = {a: [x for x in (one(mu, a, i) for i in range(n)) if x] for a in arms}
         rows = {a: v for a, v in rows.items() if v}
@@ -248,7 +277,7 @@ def report(md=None, n=60):
 
 def status():
     for mu in MUS:
-        for a in "ABCDEF":
+        for a in list("ABCDEF") + ["A2", "X", "Y"]:
             dd = os.path.join(DATA, mu, a)
             if os.path.isdir(dd):
                 ws = []
@@ -272,6 +301,16 @@ LAB_ARMS = {
     "LCs": ("Se", "serpfront:on serpgrow:on serpgears:16s serpbal:2", "C: grown Serpents alone, TOUGH"),
     "LDs": ("Se", "serpfront:on serpgrow:on serpgears:16s serpbal:4", "D: grown Serpents alone, A LITTLE MORE BITE"),
     "LCn": ("KSe", "serpfront:on serpbal:2", "C without serpgrow: Clock Soldiers + NEW Serpents, pushed, TOUGH"),
+    # (serpent-buff, docs/serpent_buff.md: the buff candidates)
+    "LNs0": ("Se", "serpfront:on", "today: NEW Serpents alone (6 small gears), pushed"),
+    "LNs2": ("Se", "serpfront:on serpbal:2", "TOUGH: new Serpents alone, pushed"),
+    "LNs6": ("Se", "serpfront:on serpbal:6", "BODY + BITE (6): new Serpents alone, pushed"),
+    "LNs7": ("Se", "serpfront:on serpbal:8", "BODY + GRIND without the bite (8): new Serpents alone, pushed"),
+    "LNs7b": ("Se", "serpfront:on serpbal:7", "BODY + BITE + GRIND (7): new Serpents alone, pushed"),
+    "L6s": ("Se", "serpfront:on serpgrow:on serpgears:16s serpbal:6", "BODY + BITE (6): grown Serpents alone"),
+    "L7s": ("Se", "serpfront:on serpgrow:on serpgears:16s serpbal:7", "BODY + BITE + GRIND (7): grown Serpents alone"),
+    "LCn6": ("KSe", "serpfront:on serpbal:6", "BODY + BITE (6): Clock Soldiers + new Serpents, pushed"),
+    "LCn7": ("KSe", "serpfront:on serpbal:7", "BODY + BITE + GRIND (7): Clock Soldiers + new Serpents, pushed"),
     "LK": ("K", "", "for comparison: Clock Soldiers alone"),
     "LP": ("P", "", "for comparison: Pendulums + Winders"),
 }
