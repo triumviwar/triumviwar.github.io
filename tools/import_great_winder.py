@@ -18,7 +18,9 @@ Writes (the five views s se e ne n; the west views mirror the east ones in the g
                                             wheels come off and fall over, it goes dark (docs/art_style_inconsistency.md)
   assets/icons/clockwork/ab_mend.png        the MEND button: ChatGPT's painted key (great_winder_key_rollers_chatgpt.png)
   assets/icons/clockwork/ab_sweep.png       the SWEEP button: ChatGPT's painted brush roller (the same sheet)
-and prints the scripts/cw_art.gd SHEETS line. The portrait (assets/icons/great_winder.png) is round 13's: not touched.
+and prints the scripts/cw_art.gd SHEETS line. A strip whose pixels did not change is not rewritten. The NE view's body
+is the true north-east row made by tools/great_winder_guide/ne_row.py (docs/great_winder_ne.md); run that script after
+dropping in art/redraws/great_winder_ne_chatgpt.png (it re-runs this importer). The portrait (assets/icons/great_winder.png) is round 13's: not touched.
   python3 tools/import_great_winder.py"""
 import math
 import os
@@ -126,6 +128,16 @@ def death_groups(r, k):
     return A.cropped([(x, False) for x in layers])
 
 
+def save_if_changed(a, path):
+    """write the strip only when its pixels changed (great-winder-ne: a rebuild of one view leaves the others' files,
+    whose PNG bytes differ between runs, untouched)"""
+    if os.path.exists(path):
+        old = np.array(Image.open(path).convert('RGBA'))
+        if old.shape == a.shape and np.array_equal(old, a):
+            return
+    Image.fromarray(a, 'RGBA').save(path)
+
+
 def strips():
     cl = cell()
     CW, CH, AX, AY = cl
@@ -138,7 +150,7 @@ def strips():
         idle = [compose(r, idle_groups(r, 0), cl), compose(r, idle_groups(r, 1), cl)]
         death = [_dark(compose(r, death_groups(r, k), cl), 1.0 - 0.5 * k / float(DEATH - 1)) for k in range(DEATH)]
         for name, fr in (('walk', walk), ('wind', wind), ('sweep', sweep), ('idle', idle), ('death', death)):
-            Image.fromarray(np.concatenate(fr, 1), 'RGBA').save(DST + '%s_%s.png' % (name, v))
+            save_if_changed(np.concatenate(fr, 1), DST + '%s_%s.png' % (name, v))
         print(v, 'walk %d wind %d sweep %d idle %d death %d' % (len(walk), len(wind), len(sweep), len(idle), len(death)))
     print('cw_art.gd SHEETS: "great_winder": [%d, %d, %d, %d],' % cl)
     return cl
