@@ -3820,6 +3820,7 @@ const T := {
 	"Yes": "Sim",
 	"Nobody is out yet.": "Ninguém foi eliminado ainda.",
 	"TOURNAMENT MATCH: the map and the factions come from the bracket; the result goes to the organiser when the game ends.": "CONFRONTO DE TORNEIO: o mapa e as facções vêm da chave; o resultado vai para o organizador quando a partida acabar.",
+	"COPY LAST GAME'S LOG": "COPIAR O REGISTRO DO ÚLTIMO JOGO",
 	"STOP-WORK": "PARAGEM",
 	"THE MADE CALL": "O CHAMADO FEITO",
 	"COLD": "FRIO",

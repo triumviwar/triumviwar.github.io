@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.336": ["Torneios: todo jogo guarda o seu registro, mesmo um deixado antes do fim; a página do torneio tem COPIAR O REGISTRO DO ÚLTIMO JOGO."],
 	"0.38.335": ["Pintura do menu principal: a chave de corda grande no ombro de um soldado sumiu; só fica a chave pequena nas costas."],
 	"0.38.334": ["Pintura do menu principal: as correções da chave de corda e da espada feitas pelo dono, refinadas; a mudança na fumaça foi desfeita."],
 	"0.38.333": ["Correções na pintura do menu: a fumaça solta no meio agora vem de uma equipe de morteiro da Coroa atirando na encosta, com mosqueteiros subindo atrás; o soldado de corda que não tinha agora tem sua chave de corda; a espada que parava seca num escudo agora tem a ponta, soltando faíscas."],

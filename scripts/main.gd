@@ -3869,6 +3869,15 @@ func _tour_back(tid: String, note := "") -> void:
 	Engine.time_scale = 1.0
 	if game and game.rec and not game.rec.done:
 		game.rec.finish(-1, true)
+	if game and game.mlog:
+		# (a tournament's game keeps its match log like any other: one left before its end is closed and kept here
+		# (one that ended was kept by _on_end); the tournament page offers COPY LAST GAME'S LOG)
+		if not game.over:
+			game.mlog.add("(left the tournament game before its end)")
+			game._sample_stats()
+			game.mlog.finish(-1)
+			_save_log(game.mlog.text())
+		TournamentPage.last_log = game.mlog.text()
 	if game:
 		game.queue_free()
 		game = null

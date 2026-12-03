@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.336": ["Torneos: cada juego guarda su registro, incluso uno dejado antes del final; la página del torneo tiene COPIAR EL REGISTRO DEL ÚLTIMO JUEGO."],
 	"0.38.335": ["Pintura del menú principal: la llave de cuerda grande en el hombro de un soldado se quitó; solo queda la llave pequeña en la espalda."],
 	"0.38.334": ["Pintura del menú principal: las correcciones de la llave de cuerda y la espada hechas por el dueño, pulidas; el cambio en el humo se deshizo."],
 	"0.38.333": ["Correcciones en la pintura del menú: el humo suelto del centro sale ahora de un equipo de mortero de la Corona disparando en la ladera, con mosqueteros subiendo detrás; el soldado de cuerda que no la tenía tiene ya su llave de cuerda; la espada que se cortaba en seco en un escudo tiene ya su punta, sacando chispas."],

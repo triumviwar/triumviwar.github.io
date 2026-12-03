@@ -35,6 +35,8 @@ var _room_dirty := false
 var _pool_changed := Callable()
 static var last_tab := "bracket"
 static var toast := ""
+## The match log of the last tournament game played or watched here (Main._tour_back): COPY LAST GAME'S LOG.
+static var last_log := ""
 ## The map picker's filters (the room's MAPS), kept while the page is open again.
 static var pool_players := "all"
 static var pool_source := "all"
@@ -886,6 +888,9 @@ func _draw_tour() -> void:
 	if t.d["mode"] == "online":
 		var cp := _btn("COPY CODE", func() -> void: DisplayServer.clipboard_set(String(t.d["id"])), 150)
 		info.add_child(cp)
+	if last_log != "":
+		var cl := _btn("COPY LAST GAME'S LOG", func() -> void: DisplayServer.clipboard_set(last_log), 230)
+		info.add_child(cl)
 	_status = _label("", 14, UiStyle.MUTED)
 	_box.add_child(_status)
 	if toast != "":

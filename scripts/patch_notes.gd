@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.336", "items": [
+		"Tournaments: every game keeps its match log, even one left before its end; the tournament page has COPY LAST GAME'S LOG.",
+	]},
 	{"v": "0.38.335", "items": [
 		"Main menu painting: the big wind-up key on a soldier's shoulder is gone; only the small key on the back stays.",
 	]},
