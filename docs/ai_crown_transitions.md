@@ -395,7 +395,7 @@ at 4:18, Breeder 4:04 and first Horse 4:59).
 - **Crown soldiers slower than a rider are never harassers** (`AIHarass.adopt_strays`): found far from home, alone or
   not, they walk back to the post.
 
-Study switches: `-- econ:off`, `-- phantom:off`, `-- broodread:off`, `-- strays:off` (all four: plays as 0.27.0).
+Study switches: `-- econ:off`, `-- phantom:off`, `-- broodread:off`, `-- strays027:off` (all four: plays as 0.27.0; named `strays:off` until 2026-12-03, when ai-strays took that name).
 
 ### Before and after (Hard v Hard, headless, 12:00, `tools/study/study_game.gd`, Crown Economy v Brood Timing)
 

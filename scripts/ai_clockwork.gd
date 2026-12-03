@@ -650,6 +650,7 @@ func _stuck_hand_over() -> bool:
 
 
 func _army() -> void:
+	_tg("cw/hunt")
 	if hunt == null:
 		hunt = AIHunt.new(self)
 	if army_g != null and cw_hunt_on:
@@ -666,10 +667,13 @@ func _army() -> void:
 			push.gate = _army_gate
 	if bo_on or push != null:
 		_attack_at = 99999
+	_tg("cw/raid")
 	if raid != null:
 		raid.tick()
+	_tg("cw/bta")
 	if bta != null:
 		bta.tick()
+	_tg("cw/push")
 	if push != null:
 		push.tick()
 		_b_rewind()
@@ -677,8 +681,10 @@ func _army() -> void:
 			# (clockwork-ai-v2: the push out is the Clockwork's attack: the shared "attacking" flag says so, as the other
 			# computers' waves do; the qa study's tools saw no Clockwork attack at all)
 			_attacking = push.phase == "march" or push.phase == "fight" or push.phase == "siege"
+	_tg("cw/btc")
 	if btc != null:
 		btc.tick()
+	_tg("cw/army")
 	if army_g != null:
 		_army_one()
 		return
@@ -758,12 +764,14 @@ func _army_one() -> void:
 	# army (scripts/ai_harass.gd: the worker line, past rooted creatures, home when hurt, run down or outmatched), at most
 	# AIHarass.MAX_UNITS at once; the rest walk home with a plain move (ai_cw_army.FAR_PLAIN). The qa study's test_ai_harass
 	# [clock]: a lone Clock Soldier was attack-moved home and stood hitting a ROOTED Mound Turtle for 40 s.
+	_tg("cw/harass")
 	var harass_ := hz()
 	HCw.tick(self)          # (ai-harass-clockwork: raids counted at each hall, the turret, the hit back)
 	if harass_on:
 		harass_.adopt_strays(army.filter(func(u: Unit) -> bool: return not army_g.defenders.has(u) and army_g.phase != "defend"))
 	harass_.tick()
 	army = army.filter(func(u: Unit) -> bool: return not harass_.has(u))
+	_tg("cw/army")
 	army_g.tick(army)
 
 

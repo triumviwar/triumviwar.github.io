@@ -42,6 +42,7 @@ var _gw_cogs: Array = []        # (clockwork-ai-v2) per player: Great Winder id 
 var _idle_w: Array = []         # (clockwork-ai-v2) per player: [sum of idle workers over the 5 s looks, looks]
 
 
+var sw = null                         # (ai-strays) tools/stray_watch.gd
 var _riders_seen: Dictionary = {}     # (balance-raptor-horseman) every Horseman / Cuirassier seen in the saddle: id -> team
 var _roots_seen: Dictionary = {}     # (brood-spot-study) Rootmaw / Mound Turtle instance id -> true (its "root" event logged)
 var _tech_at: Dictionary = {}        # (keen-sabres-test) "team:research" -> the clock it was first seen done
@@ -121,6 +122,9 @@ func _process(delta: float) -> bool:
 		if cff == null:
 			cff = load("res://tools/cff_watch.gd").new(g, self, n)
 		cff.tick()
+		if sw == null:
+			sw = load("res://tools/stray_watch.gd").new(g, n)      # (ai-strays: the stray detector, result.json "strays")
+		sw.tick()
 	if g.clock >= next_s5:
 		next_s5 += 5.0
 		_every5()
@@ -772,6 +776,8 @@ func _finish() -> void:
 		"bench": _bench_report(),
 		"afb": afb.report() if afb != null else {},
 		"cff": cff.report() if cff != null else {},
+		"strays": sw.report() if sw != null else {},
+		"units_mgr": _units_mgr(),
 		"slots": slots, "end": int(round(g.clock)), "over": g.over,
 		"winner": g.winner if g.over else -1, "winner_side": (g.sides[g.winner] if g.over and g.winner >= 0 else -1),
 		"minutes": minutes, "final": endl, "events": events, "reads": reads, "riders_seen": _riders_count(), "tech_at": _tech_at,
@@ -782,6 +788,15 @@ func _finish() -> void:
 	r.store_string(JSON.stringify(res))
 	r.close()
 	print("done ", out)
+
+
+## (ai-strays) each computer's unit manager: how often it sent units home, ended jobs, answered intruders
+func _units_mgr() -> Dictionary:
+	var out := {}
+	for a in g.ais:
+		if a.units_mgr != null:
+			out[str(a.team)] = a.units_mgr.report()
+	return out
 
 
 ## (brood-mother-uproot) each Brood side's Mother and Rootmaws: times she got up with a swamp, Rootmaws that lost their

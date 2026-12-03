@@ -633,16 +633,38 @@ func _rush_pool(candidates: Array) -> Array:
 func _physics_process(delta: float) -> void:
 	var _p0 := Time.get_ticks_usec()
 	_in_tick = true
+	if game:
+		game.ai_src = "ai"
 	if game and game.mlog:
 		game.mlog.ai_team = team         # (what it writes now is its own decision: the AI STORY, scripts/ai_story.gd)
 	if bench != null:
 		bench.tick(self, delta)
 	else:
 		_tick_ai(delta)
+		if AIUnits.on_for(self) and game != null and not game.over:
+			um().tick()             # (ai-strays: THE UNIT MANAGER, every unit one job with an end: scripts/ai_units.gd)
 	if game and game.mlog:
 		game.mlog.ai_team = -1
 	_in_tick = false
+	if game:
+		game.ai_src = ""
 	Prof.add("ai", _p0)
+
+
+var units_mgr: AIUnits = null
+
+
+func um() -> AIUnits:
+	if units_mgr == null:
+		units_mgr = AIUnits.new(self)
+	return units_mgr
+
+
+## (ai-strays) names the computer part giving orders from here on (Game.ai_src, read by Unit.note_src): the stray detector
+## and the unit manager know who sent a unit where. A tag only.
+func _tg(part: String) -> void:
+	if game:
+		game.ai_src = part
 
 
 ## (brood-spot-study, docs/brood_spot_study.md) THE FIRST THINK'S PHASE, from the match seed: two computers on a mirrored
@@ -670,8 +692,11 @@ func _tick_ai(delta: float) -> void:
 		return
 	if not _phased:
 		_think = first_phase([2.2, 1.2, 0.7, 0.4][clampi(difficulty, 0, 3)])
+	_tg("tick_micro")
 	_cav_tick()                    # (crown-coach-cavalry: the riders' in and out, every tick: AICrown, scripts/ai_cav_micro.gd)
+	_tg("scout_deny")
 	sdn().tick()                   # (scout-deny: an enemy scout in our base is hunted down, every EVERY s: scripts/ai_scout_deny.gd)
+	_tg("think")
 	_think -= delta
 	if _stage < STAGES:
 		_think_stage(_stage)       # (a think goes on over the next ticks, a part each)
@@ -699,6 +724,7 @@ func _think_stage(i: int) -> void:
 	var pt := Time.get_ticks_usec()
 	match i:
 		0:
+			_tg("workers")
 			var rk0 := _hide_repair()       # (REPAIR FIRST: the menders' gold is not spent on labourers or buildings)
 			_cottage_wall()
 			pt = _lap("ai/workers/wall", pt)
@@ -708,10 +734,12 @@ func _think_stage(i: int) -> void:
 			if _clock() and Defs.line_mode:
 				LineAI.tick(self)           # the Clockwork Line (scripts/line_ai.gd; shelved unless Defs.line_mode)
 			pt = _lap("ai/workers", pt)
+			_tg("econ")
 			_econ_build()
 			game.players[team]["gold"] += rk0
 			_lap("ai/econ", pt)
 		1:
+			_tg("build")
 			var rk1 := _hide_repair()
 			_keep_tech()
 			_supply()
@@ -722,6 +750,7 @@ func _think_stage(i: int) -> void:
 			game.players[team]["gold"] += rk1 + ek1
 			_lap("ai/build", pt)
 		2:
+			_tg("produce")
 			var kept := _hide_kept()
 			var ek2 := _hide_econ(true)     # (... and before more soldiers, once the army has its minimum)
 			var bk2 := _band()              # (THE MARCHING BAND: its training and its musicians' research, the gold kept for them)
@@ -730,31 +759,40 @@ func _think_stage(i: int) -> void:
 				_produce()
 			game.players[team]["gold"] += ek2 + bk2
 			pt = _lap("ai/produce", pt)
+			_tg("crown_hold")
 			ch.tick()           # (the rider scouts are picked before the raid party forms)
 			if difficulty >= 1 and _crown() and not peaceful:
+				_tg("raid")
 				_raid()
 				_balloon_drop()
 			game.players[team]["gold"] += kept
 			_lap("ai/raid", pt)
 		3:
+			_tg("scout")
 			scout.tick()
+			_tg("transition")
 			tr.tick()
+			_tg("army")
 			_army()
 			_lap("ai/army", pt)
 		4:
 			if _crown():
+				_tg("horses")
 				var kept := _hide_kept()
 				_tend_wagon()
 				am.tick()
 				_horses()
 				game.players[team]["gold"] += kept
 			pt = _lap("ai/horses", pt)
+			_tg("loose_horses")
 			_loose_horses()
 			pt = _lap("ai/loose", pt)
 			if difficulty >= 1 and (bench == null or bench_flags.get("abil", false)):
+				_tg("abilities")
 				_abilities()
 			pt = _lap("ai/abil", pt)
 			if difficulty >= 2 and bench == null:
+				_tg("micro")
 				_micro()
 			_lap("ai/micro", pt)
 			_gg_tick()
@@ -5572,19 +5610,24 @@ func _late_ready(ready: Array) -> Array:
 
 
 func _army() -> void:
+	_tg("army/screen")
 	_screen_tick()          # (crown-rider-screen: the Crown's riders ahead of its wave's line and the picket at home)
 	var army: Array = game.army(team).filter(func(u: Unit) -> bool: return not _raiders.has(u) and not _on_errand(u) and u.kind != "powder_wagon" and u.kind != Defs.GREAT_WINDER_KIND and u.order != "sacrifice")      # (a Great Winder walks behind it: _great_winder_follow)
 	# (the harass, scripts/ai_harass.gd: a soldier out alone far from home hunts the workers, never stands at a turtle)
+	_tg("army/finish")
 	var fin_rest: Variant = _finish_take(army)      # (crown-finish: clearly ahead, the Crown's army goes for the kill, AICrownFinish;
 	if fin_rest != null:                            # before the harass, which would take its men far from home for strays)
 		army = fin_rest
 	var harass_ := hz()
+	_tg("army/harass")
 	harass_.adopt_strays(army)
 	harass_.tick()
 	army = army.filter(func(u: Unit) -> bool: return not harass_.has(u))
 	if _sw():
+		_tg("army/swarm")
 		swm().tick()                    # (clock-ai-swarm: the enemy army in sight, the swarm in it)
 	if _clock():
+		_tg("army/r5")
 		r5.tick(army)                   # (round 5: the guards by the Winders and the ramp post against riders)
 		army = army.filter(func(u: Unit) -> bool: return not r5.busy(u))
 	if r6_cr and r6_wave and _crown() and difficulty >= 1:
@@ -5597,6 +5640,7 @@ func _army() -> void:
 			if u.kind == "ornithopter" and not u.courier:
 				u.courier = true
 	# Defend: enemies near our buildings get everyone's attention.
+	_tg("army/defend")
 	var threat := _threat()
 	if threat != Vector2.INF:
 		# (sized response: only as many soldiers as the visible enemy needs, see _defend)
@@ -5618,6 +5662,7 @@ func _army() -> void:
 	elif not _det.is_empty():
 		_end_defence()
 	if fin_rest != null:
+		_tg("army/finish")
 		_finish_guard(army)      # (crown-finish: the finisher has the army; the guard waits at home)
 		return
 	# Clockwork: constructs running low on charge go back into a field first
@@ -5631,10 +5676,12 @@ func _army() -> void:
 						best = f
 				u.cmd_move(best.center() + Vector2(randf_range(-40, 40), randf_range(-40, 40)))
 		army = army.filter(func(u: Unit) -> bool: return u.wind >= 0.2 or u._in_field or u.runs_on_spring())   # (wind-ups fight on; the escort cranks them)
+	_tg("army/hunt")
 	if hunt == null:
 		hunt = AIHunt.new(self)
 	if hunt.tick(army):
 		return                  # (rules-fixes 3: the enemy has no army left, ours goes for its last buildings: ai_hunt.gd)
+	_tg("army/wave")
 	var sup := _army_supply(army)
 	# timing attack: nothing goes out before the timing; then everything does, wave after wave
 	if strategy == "timing" and game.clock >= float(_s("timing")) * (1.0 if difficulty >= 2 else 1.25) and _attack_at >= 999:
@@ -7455,6 +7502,8 @@ func _sighted(o: Unit) -> bool:
 
 
 func _home_dist(p: Vector2) -> float:
+	if AITerritory.on:
+		return AITerritory.of(game).home_dist(team, p)      # (ai-strays: the one territory map every computer reads)
 	var best := INF
 	for b in game.buildings:
 		if b.team == team and not b.dead and not b.ghost:

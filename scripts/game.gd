@@ -126,6 +126,7 @@ var mapgen: MapGen
 var astar := AStarGrid2D.new()
 var astar_siege := AStarGrid2D.new()     # walls and gates counted as open: the way to break in
 var units: Array = []
+var ai_src := ""                       # (ai-strays) the computer part giving orders right now (Unit.note_src), "" outside the computers
 var buildings: Array = []
 var crates: Array = []                   # Clockwork crates dropped on the way to their sites (Crate)
 var kegs: Array = []                     # powder kegs dropped by haulers who could not deliver them (PowderKeg)

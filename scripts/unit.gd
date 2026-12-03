@@ -36,6 +36,8 @@ var _d_aa := false               # d.get("anti_air")
 var m_pace := 1.0                # its speed times this (0: it can't move: Linnea caged, the fort's gun with no horse)
 var m_unarmed := false           # it doesn't attack (caged; Lindqvist carrying the egg crate)
 var order := "idle"            # idle, move, amove, attack, hold, gather, build
+var src := ""                  # (ai-strays) who gave its last order: a computer part ("ai/army", "brood/army"...), "unit" (its own logic), "" none yet
+var src_t := -1.0              # ... and when (game clock)
 var order_point := Vector2.ZERO
 var target: Entity = null      # who we're fighting
 var order_target: Entity = null  # explicit attack target / mine / construction site
@@ -2105,7 +2107,16 @@ func center() -> Vector2:
 
 # ------------------------------------------------------------------ orders
 
+## (ai-strays, docs/ai_strays.md) notes who gave this order: the computer part running now (Game.ai_src), else the unit's
+## own logic or a player ("unit"). A tag for the stray detector (tools/stray_watch.gd) and the unit manager; it decides nothing.
+func note_src() -> void:
+	if game != null:
+		src = game.ai_src if game.ai_src != "" else "unit"
+		src_t = game.clock
+
+
 func cmd_move(p: Vector2, attack_move := false) -> void:
+	note_src()
 	if Defs.cw_roster and _k_cw:
 		if CwUnits.order_follow(self, p, attack_move):
 			return
@@ -2141,6 +2152,7 @@ func cmd_move(p: Vector2, attack_move := false) -> void:
 
 
 func cmd_attack(e: Entity) -> void:
+	note_src()
 	if Defs.cw_roster and not CwUnits.target_ok(self, e):
 		return
 	if aboard:
@@ -2501,6 +2513,7 @@ func cmd_pack() -> void:
 ## Follow one of ours (a rally on a unit, as in StarCraft 2): keeps a couple of steps behind
 ## it wherever it goes; when it's gone he stops where he is.
 func cmd_follow(e: Unit) -> void:
+	note_src()
 	if aboard or e == self:
 		return
 	_reset_work()
@@ -2512,6 +2525,7 @@ func cmd_follow(e: Unit) -> void:
 ## ESCORT (Winders; the owner 2026-11-15, docs/winder_escort.md): follow the group from behind, winding and mending
 ## whoever in it (or round it) needs it most, out of melee, until given another order. `goal`: where the group was sent.
 func cmd_escort(group: Array, goal := Vector2.INF) -> void:
+	note_src()
 	if aboard or kind != "winder":
 		return
 	var g: Array = group.filter(func(o) -> bool: return o != null and is_instance_valid(o) and o is Unit and o != self and not o.dead and o.team == team)
@@ -2878,6 +2892,7 @@ func cmd_revive(body: Unit) -> void:
 
 
 func cmd_stop() -> void:
+	note_src()
 	if game.net_forward(self, "cmd_stop", []): return
 	_reset_work()
 	order = "idle"
@@ -2888,6 +2903,7 @@ func cmd_stop() -> void:
 
 
 func cmd_hold() -> void:
+	note_src()
 	if aboard:
 		return      # riding in a balloon
 	if kind == "dragoon":
@@ -2902,6 +2918,7 @@ func cmd_hold() -> void:
 
 ## Go and work at an economy structure (Farm, Powder Mill, Feeding Pit, Boiler).
 func cmd_gather(site: Entity) -> void:
+	note_src()
 	if game.net_forward(self, "cmd_gather", [site]): return
 	if aboard:
 		return      # riding in a balloon
@@ -2972,6 +2989,7 @@ func can_repair(e: Entity) -> bool:
 
 
 func cmd_repair(e: Entity) -> void:
+	note_src()
 	if aboard:
 		return      # riding in a balloon
 	if not can_repair(e):
@@ -2987,6 +3005,7 @@ func cmd_repair(e: Entity) -> void:
 
 
 func cmd_build(site: Building) -> void:
+	note_src()
 	if aboard:
 		return      # riding in a balloon
 	if not is_worker():
