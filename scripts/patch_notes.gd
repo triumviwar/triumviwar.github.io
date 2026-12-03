@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.340", "items": [
+		"Patch notes: the Brood's and Clockwork's unit names in Portuguese and Spanish now match the game's own.",
+	]},
 	{"v": "0.38.339", "items": [
 		"The Venom Sire's venom does 1.5 times its damage to flyers (30 a glob): a Swift falls to 3 globs instead of 5, and the acid already slows it below his pace.",
 	]},
