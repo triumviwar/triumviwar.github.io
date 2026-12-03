@@ -282,9 +282,33 @@ static func _brood(ai, st: Dictionary, free: int, floor_: int) -> void:
 			keep_sp = ai._nb_spoils_keep(q)
 			n += 1
 			st["units"] = int(st["units"]) + 1
+	# (still over with her clutch empty: what makes more eggs, her own and not a Sire's (a Sire researching fathers no
+	# eggs): her next stage (more eggs, laid faster) out of the plan's time, else a research of hers)
+	if int(q.nb.get("eggs", 0)) <= 0 and n == 0 and ai._nb_threat(q) == Vector2.INF and not BroodResearch.busy(q) \
+			and BroodNew.count_of(g, ai.team, BroodNew.FATHER) > 0:
+		var sts: Array = Defs.NB["stages"]
+		var stg := BroodNew.stage(q)
+		if stg < sts.size() - 1 and BroodNew.grow_problem(g, q) == "" and free - spent - int(sts[stg + 1]["cost"]) >= floor_ \
+				and ai._spoils() >= float(sts[stg + 1].get("cost2", 0)):
+			if BroodNew.grow(g, q) == "":
+				spent += int(sts[stg + 1]["cost"])
+				st["built"] = int(st["built"]) + 1
+				if g.mlog:
+					g.mlog.add("%s float: her clutch empty and food piling up: the Mother grows to stage %d" % [g.mlog.who(ai.team), stg + 2])
+		elif float(q.nb.get("grow_t", 0.0)) <= 0.0:
+			var best := ""
+			var bc := 1 << 30
+			for key in BroodResearch.keys_at(BroodNew.QUEEN):
+				var c := int(Defs.RESEARCH[key]["cost"])
+				if c < bc and BroodResearch.problem(g, q, key) == "" and free - spent - c >= floor_:
+					bc = c
+					best = key
+			if best != "" and BroodResearch.start(g, q, best) == "":
+				spent += bc
+				st["built"] = int(st["built"]) + 1
 	if spent > 0 and g.mlog and g.clock - float(st.get("said", -99.0)) > 30.0:
 		st["said"] = g.clock
-		g.mlog.add("%s float: %d food free over a level of %d: %d into eggs and maturing" % [g.mlog.who(ai.team), free, level(g.clock), spent])
+		g.mlog.add("%s float: %d food free over a level of %d: %d into eggs, maturing and her growth" % [g.mlog.who(ai.team), free, level(g.clock), spent])
 
 
 ## (the study tools, result.json "float_ai") what the rule did.

@@ -3392,8 +3392,11 @@ func _nb_sires_needed(q: Unit) -> bool:
 ## The staging point: a little out from the Mother toward the enemy, on her ground (the army gathers there and goes
 ## together).
 func _nb_stage_point(q: Unit) -> Vector2:
-	# (ai-float-posts: the staging point holds a while, AIPosts; a threat moves it at once)
-	return AIPosts.hold(self, "brood_stage", _nb_stage_raw(q), _attacking or _riders_on() or (_eco() and _alarm_on()))
+	# (ai-float-posts: the staging point holds a while, AIPosts; a new threat (riders, the alarm, a wave out) moves it at once)
+	var mode := "attack" if _attacking else ("riders" if _riders_on() else ("alarm" if _eco() and _alarm_on() else "quiet"))
+	var urgent: bool = mode != "quiet" and mode != String(get_meta("posts_mode", "quiet"))
+	set_meta("posts_mode", mode)
+	return AIPosts.hold(self, "brood_stage", _nb_stage_raw(q), urgent)
 
 
 func _nb_stage_raw(q: Unit) -> Vector2:
