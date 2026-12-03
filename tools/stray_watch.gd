@@ -147,12 +147,14 @@ func tick() -> void:
 				still_v += float(Game.unit_value(u))
 			# ignored: a ground enemy in reach, no target
 			var foe_in := false
+			var foe_k := ""
 			for f: Unit in foes:
 				if not f.is_air() and f.edge_distance(p) <= _reach(u):
 					foe_in = true
+					foe_k = f.kind
 					break
 			if foe_in and u.target == null and (u.order == "idle" or u.order == "hold" or u.order == "gather"):
-				_on(seen, "ignored", tm, u, now, "")
+				_on(seen, "ignored", tm, u, now, "%s %s%s" % [u.order, foe_k, " dry" if u.ammo_dry() else ""])      # (the text only)
 			if _still(u) and not at_home and not foe_in and _count_near(p, my_pos, ARMY_R) < ARMY_N:
 				_on(seen, "idle_open", tm, u, now, "")
 			if not _still(u) and not _near(p, home, FAR_R) and _count_near(p, my_pos, LONE_R) <= LONE_N:

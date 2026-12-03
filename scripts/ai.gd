@@ -641,12 +641,23 @@ func _physics_process(delta: float) -> void:
 		bench.tick(self, delta)
 	else:
 		_tick_ai(delta)
+		if AIUnits.on_for(self) and game != null and not game.over:
+			um().tick()             # (ai-strays: THE UNIT MANAGER, every unit one job with an end: scripts/ai_units.gd)
 	if game and game.mlog:
 		game.mlog.ai_team = -1
 	_in_tick = false
 	if game:
 		game.ai_src = ""
 	Prof.add("ai", _p0)
+
+
+var units_mgr: AIUnits = null
+
+
+func um() -> AIUnits:
+	if units_mgr == null:
+		units_mgr = AIUnits.new(self)
+	return units_mgr
 
 
 ## (ai-strays) names the computer part giving orders from here on (Game.ai_src, read by Unit.note_src): the stray detector

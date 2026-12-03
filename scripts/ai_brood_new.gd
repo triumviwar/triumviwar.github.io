@@ -4792,3 +4792,27 @@ func _maw_foes(m: Unit) -> Array:
 ## feet put a mirrored side's posts and rally points on the other side of her nest.
 func _qp(q: Unit) -> Vector2:
 	return BroodRoot.anchor(game, q)
+
+
+## (ai-strays, the unit manager's IDLE HANDS: scripts/ai_units.gd) an idle grub, standing with nothing to do and no
+## enemy near, goes to the nearest rooted Rootmaw with room in its crew (BroodNew.crew_max). False when every Rootmaw is
+## full (the grubs are too many for the Rootmaws: that is the economy's matter, not a stray's).
+func idle_worker_job(w: Unit) -> bool:
+	if w.kind != "grub" or w.order != "idle":
+		return false
+	var best: Unit = null
+	var bd := INF
+	for m in game.units:
+		if m.team != team or m.dead or m.kind != BroodNew.MAW or not BroodNew.rooted(m):
+			continue
+		if BroodNew.crew(game, m) >= BroodNew.crew_max(game, m):
+			continue
+		var d: float = m.position.distance_squared_to(w.position)
+		if d < bd:
+			bd = d
+			best = m
+	if best == null:
+		return false
+	w.auto_work = true
+	w.cmd_gather(best)
+	return true

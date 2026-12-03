@@ -427,6 +427,8 @@ func adopt_strays(army: Array) -> void:
 		# never a harasser: AIScoutDeny calls it home.)
 		if ai.sd != null and (ai.sd.has(u) or ai.sd.returning(u) or ai.sd.chasing_out(u)):
 			continue
+		if ai.units_mgr != null and ai.units_mgr.busy(u):
+			continue            # (ai-strays: on the unit manager's books: walking home, answering an intruder)
 		if float(u.d.get("speed", 0)) < 55.0 or ai._home_dist(u.position) < STRAY_FROM:
 			continue
 		# A LONE SLOW SOLDIER COMES HOME (the owner's playtest 2026-11-03, Greenhold: a Crown Musketeer that had chased

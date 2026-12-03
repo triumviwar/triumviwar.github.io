@@ -777,6 +777,7 @@ func _finish() -> void:
 		"afb": afb.report() if afb != null else {},
 		"cff": cff.report() if cff != null else {},
 		"strays": sw.report() if sw != null else {},
+		"units_mgr": _units_mgr(),
 		"slots": slots, "end": int(round(g.clock)), "over": g.over,
 		"winner": g.winner if g.over else -1, "winner_side": (g.sides[g.winner] if g.over and g.winner >= 0 else -1),
 		"minutes": minutes, "final": endl, "events": events, "reads": reads, "riders_seen": _riders_count(), "tech_at": _tech_at,
@@ -787,6 +788,15 @@ func _finish() -> void:
 	r.store_string(JSON.stringify(res))
 	r.close()
 	print("done ", out)
+
+
+## (ai-strays) each computer's unit manager: how often it sent units home, ended jobs, answered intruders
+func _units_mgr() -> Dictionary:
+	var out := {}
+	for a in g.ais:
+		if a.units_mgr != null:
+			out[str(a.team)] = a.units_mgr.report()
+	return out
 
 
 ## (brood-mother-uproot) each Brood side's Mother and Rootmaws: times she got up with a swamp, Rootmaws that lost their
