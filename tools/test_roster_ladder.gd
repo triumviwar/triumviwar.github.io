@@ -158,6 +158,10 @@ func _run() -> void:
 			if k != "venom_challenger":
 				want.append("new_" + k)
 		check("%s: a NEW card per new piece" % mid, _same(cards, want), "%s" % [cards])
+		if want.is_empty():
+			# (campaign-units-earlier: a rung with nothing new (e01's C10): no card, no speaker, nothing said)
+			check("%s: nothing new, no NEW speaker" % mid, not (m["speakers"] as Dictionary).has(spk))
+			continue
 		var side := String(m["speakers"].get(spk, {}).get("side", ""))
 		var to_side := side != ""
 		for k in cards:

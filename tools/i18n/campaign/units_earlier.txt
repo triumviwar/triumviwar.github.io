@@ -1,0 +1,10 @@
+# campaign-units-earlier (docs/campaign_units_earlier.md): texts patched into missions whose generators are older
+# than their JSON (p01_leaf: tools/campaign/patch_p01_units_earlier.py). EVERY LINE IS A PLACEHOLDER for the owner.
+
+> At sunrise a sergeant of the Governor's company stood on the manor's steps with his pipes, and played.
+pt Ao nascer do sol um sargento da companhia do Governador subiu aos degraus da casa grande com a sua gaita, e tocou.
+es Al salir el sol un sargento de la compañía del Gobernador se subió a los escalones de la casa grande con su gaita, y tocó.
+
+> Play, Ross. Let them hear on the hill that we are still here.
+pt Toca, Ross. Que ouçam no monte que ainda aqui estamos.
+es Toca, Ross. Que oigan en la colina que seguimos aquí.

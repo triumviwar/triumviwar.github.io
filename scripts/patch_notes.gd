@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.343", "items": [
+		"Campaign: every unit is met by the end of Act 2 (Act 3 brings only research). The Drummer comes in Between Two Fires (Tiago, an orphan of the sertão), the Fifer and the Piper join him at the Siege of Concórdia, the Great Winder in The Council of Gears, the Brass Serpent leads the city's great sortie at Concórdia, and the Storm Challenger flies over the river in Down the Rivers. Fairleigh's piper plays at dawn in the Prologue.",
+	]},
 	{"v": "0.38.342", "items": [
 		"The Brood computer finishes a won game: flyers it can't reach no longer pin a wave at its goal, idle creatures go for the enemy buildings next to them, and when it is clearly ahead the whole army, less a small guard, goes for the enemy's halls and production one after another. Against the Clockwork and another Brood; against the Crown it plays as before.",
 	]},

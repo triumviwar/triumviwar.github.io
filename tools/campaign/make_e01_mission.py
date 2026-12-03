@@ -14,7 +14,8 @@ TWO VERSIONS by d09 `first` (THE CROSSING'S CHOICE: no canon), each on its own m
   THE RIVER ROAD (`first` clockwork: the swarm was fought second): the swarm comes down the levee from upriver; the
     river towns' people go down the Amazon to Belém.
   THE ARMY OF BRAZIL (Crown, PURPLE, p1): RUGGIERI (a hero), the line, the riders, two guns, the Powder Wagon, the Virginia
-    Volunteers (p01 `families` save), Fort Constantine's men (d09 `fort` held); NEW (THE ROSTER LADDER's C10): THE DRUMMER.
+    Volunteers (p01 `families` save), Fort Constantine's men (d09 `fort` held); THE DRUMMER (Tiago: NEW in d09 since
+    campaign-units-earlier; C10 brings nothing new).
   THE MILITIA (Crown, BLUE: co-op p2, else scripted): the outposts' men; the Barra's garrison (river, d08 `barra` held) or
     the valley's militia (south, by d04 `colonists`).
   BRAZIL'S PEOPLE (Crown, YELLOW, scripted): three groups.
@@ -124,9 +125,9 @@ WAITS = {"river": ["g1", "g3"], "south": ["g1", "g2", "g3"]}
 KIT = {"lock": "matchlock", "bayonet": True}
 COL = {"team": "column", "at": "col_start", "fixed": True}
 units = [
-    # ---- the army of Brazil (the player): Ruggieri (a hero), the Drummer (NEW: C10), the line, the riders, the guns
+    # ---- the army of Brazil (the player): Ruggieri (a hero), the Drummer (Tiago, since d09: campaign-units-earlier), the line, the riders, the guns
     dict(COL, kind="dismounted", **{"as": "ruggieri_general", "count": 1, "tag": "ruggieri", "tags": ["leaders"]}),
-    dict(COL, kind="band", count=1, tag="drummer"),
+    dict(COL, kind="band", count=1, tag="drummer", **{"as": "tiago_drummer"}),     # (Tiago, since d09)
     dict(COL, kind="musketeer", count=8, tag="line", kit=KIT),
     dict(COL, kind="musketeer", count=4, tag="line", tags=["armoured"], kit=dict(KIT, armour=True)),
     dict(COL, kind="dragoon", count=3, tag="riders"),
@@ -322,7 +323,7 @@ M = {
     "buildings": buildings,
     "objectives": objectives,
     "triggers": [],
-    "heroes": ["ruggieri"],
+    "heroes": ["ruggieri", "drummer"],
     "speakers": {
         "king": {"name": T("The King", "O Rei", "El Rey"), "side": "column", "portrait": "res://campaign/hub/rome_king_face.png"},
         "ruggieri": {"name": T("General Ruggieri", "General Ruggieri", "General Ruggieri"), "side": "column"},
@@ -892,14 +893,13 @@ for t in TR_:
         fixed.append({"id": "if_%s__%d" % (t["id"], j), "when": {"all": [{"fired": t["id"]}, c]}, "do": [a]})
 M["triggers"] = fixed
 
-# THE ROSTER LADDER (docs/campaign_roster_ladder.md): the army of Brazil is bound to C10 (THE DRUMMER), the first of the
-# Crown line's Act 3 rungs (in any order: the others ride on "if_won"); the story's deny on top (a column on the road:
-# it trains only at the harbour's Barracks, builds nothing)
+# THE ROSTER LADDER (docs/campaign_roster_ladder.md): the army of Brazil is bound to C10, the first of the Crown line's Act 3
+# rungs (in any order: the others ride on "if_won"); the story's deny on top (a column on the road: it trains only at the
+# harbour's Barracks, builds nothing). campaign-units-earlier (owner 2026-12-03): THE DRUMMER is d09's now (C7): C10 brings
+# nothing new; the Drummer's lesson here is practice (Tiago, the boy who took up the drum at the São Francisco)
 import roster_ladder   # noqa: E402
 roster_ladder.apply(M, MID, story_deny={"column": ["town_hall", "cottage", "farm", "wall", "gate", "labourer", "messenger", "church",
                                                    "missionary", "powder_mill", "barracks", "horse_breeder", "foundry", "armoury"]})
-for k in ("band",):
-    T(M["lines"]["new_" + k]["text"], roster_ladder.CARDS_PT[k], roster_ladder.CARDS_ES[k])
 
 # ---------------------------------------------------------------- texts this mission brings elsewhere (their pt / es here):
 # the hubs' talks after e01 (campaign/campaign.json)

@@ -120,6 +120,7 @@
 					"charge",
 					"armour",
 					"powder_wagon",
+					"band",
 					"balloon"
 				],
 				"new": [
@@ -211,9 +212,9 @@
 					"hatchlings",
 					"stage3",
 					"brute",
-					"nb_clutch_raptor",
+					"storm_challenger",
+					"nb_updraft",
 					"nb_pack_hunt",
-					"nb_quick_roots",
 					"mist_toad",
 					"nb_fog",
 					"nb_miasma"

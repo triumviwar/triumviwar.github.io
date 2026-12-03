@@ -1,5 +1,9 @@
 # Act 2, "The Council of Gears": what was built (job d07-spring)
 
+> SINCE campaign-units-earlier (owner 2026-12-03; docs/campaign_units_earlier.md): K6 also brings THE GREAT WINDER (the
+> honest masters start with one; it sweeps the night's wrecks into cogs), and the brake has a drawing of a serpent of gears
+> pinned beside it (Hollweg: "I never drew this."). The balance below is from before; the new runs are in the new doc.
+
 Act 2 build step (docs/campaign_act2_plan.md "d07_spring"): the Clockmaker line's third mission of Act 2, after
 d04_concordia. Concórdia in 2777, four years after its founding: the free city of the guild on the southern highlands,
 spilled down off the mine's hill into the valley head. Meister Hollweg tells it; the King frames it. The night the city's

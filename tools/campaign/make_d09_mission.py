@@ -94,6 +94,9 @@ SIEGE_SECS = 240          # Part 2: at dusk what is left of both draws back anyw
 NIGHT_SECS = 125          # Part 3: the night to hold (the same on every difficulty: a longer night is no easier)
 JOIN = 6                  # tiles: one of the army this near a village's people: they join the column
 PEOPLE_PACE = 0.75        # the people walk carrying water and children (a Labourer's pace times this): a little under a Musketeer's
+                          # (campaign-units-earlier: that is their pace WITH THE DRUMMER beside them; alone SLOW_PACE)
+SLOW_PACE = 0.5           # the people alone, without the drum (NEW C7: THE DRUMMER keeps them at the army's pace)
+DRUM_TILES = 6            # the Drummer this near the column's people: they keep the army's pace (his ring is five tiles)
 GOLD, POWDER = 300, 160
 PAY_CHEST = 300           # at the fort: the army's pay chest (reinforcements before the night)
 FRIEND_EVERY = 10         # versus: the friend's side's supplies (food / cogs) this often
@@ -194,9 +197,9 @@ objectives = [
     {"id": "fort_clock", "side": "crown", "primary": False, "kind": "countdown", "clock": "fort",
      "text": T("The fort holds out for {clock:fort}.", "O forte aguenta {clock:fort}.", "El fuerte aguanta {clock:fort}.")},
     {"id": "people", "side": "crown", "primary": False, "kind": "manual",
-     "text": T("THE PEOPLE OF THE ROAD: the two villages' people join the column when your men reach them, and follow Father Tomasz. Keep him with the army. In the fort {in_fort} of {people_n}.",
-               "O POVO DA ESTRADA: o povo das duas aldeias junta-se à coluna quando os seus homens lá chegam, e segue o Padre Tomasz. Mantenha-o com o exército. No forte {in_fort} de {people_n}.",
-               "EL PUEBLO DEL CAMINO: la gente de las dos aldeas se une a la columna cuando llegan tus hombres, y sigue al Padre Tomasz. Mantenlo con el ejército. En el fuerte {in_fort} de {people_n}."),
+     "text": T("THE PEOPLE OF THE ROAD: the two villages' people join the column when your men reach them, and follow Father Tomasz. Keep him with the army, and the Drummer beside them: alone they walk slowly. In the fort {in_fort} of {people_n}.",
+               "O POVO DA ESTRADA: o povo das duas aldeias junta-se à coluna quando os seus homens lá chegam, e segue o Padre Tomasz. Mantenha-o com o exército, e o Tambor ao lado deles: sozinhos andam devagar. No forte {in_fort} de {people_n}.",
+               "EL PUEBLO DEL CAMINO: la gente de las dos aldeas se une a la columna cuando llegan tus hombres, y sigue al Padre Tomasz. Mantenlo con el ejército, y al Tambor junto a ellos: solos andan despacio. En el fuerte {in_fort} de {people_n}."),
      "phone": T("The villagers follow Father Tomasz: in the fort {in_fort} of {people_n}.", "Os aldeões seguem o Padre Tomasz: no forte {in_fort} de {people_n}.",
                 "Los aldeanos siguen al Padre Tomasz: en el fuerte {in_fort} de {people_n}.")},
     {"id": "owls", "side": "crown", "primary": False, "kind": "manual", "hidden": True,
@@ -282,19 +285,20 @@ M = {
          "control": {"solo": "script", "coop": "script", "versus": "p2"}},
     ],
     "areas": areas,
-    "counters": {k: {"start": 0} for k in ["people_n", "in_fort", "joined", "siege_left", "siege_c", "night_n"]},
+    "counters": {k: {"start": 0} for k in ["people_n", "in_fort", "joined", "siege_left", "siege_c", "night_n", "drum_on"]},
     "exits": [{"area": "fort_in", "tag": "people", "counter": "in_fort"}],
     "units": units,
     "buildings": buildings,
     "objectives": objectives,
     "triggers": [],
-    "heroes": ["ruggieri", "tomasz", "commander"],
+    "heroes": ["ruggieri", "tomasz", "commander", "drummer"],   # (Tiago, the boy with the drum: wounded, never killed)
     "speakers": {
         "king": {"name": T("The King", "O Rei", "El Rey"), "side": "crown", "portrait": "res://campaign/hub/rome_king_face.png"},
         "tomasz": {"name": T("Father Tomasz", "Padre Tomasz", "Padre Tomasz"), "side": "crown"},
         "ruggieri": {"name": T("General Ruggieri", "General Ruggieri", "General Ruggieri"), "side": "crown"},
         "commander": {"name": T("Major Teixeira", "Major Teixeira", "Mayor Teixeira"), "side": "crown"},
         "hollins": {"name": T("Sergeant Hollins", "Sargento Hollins", "Sargento Hollins"), "side": "crown"},
+        "tiago": {"name": T("Tiago", "Tiago", "Tiago"), "side": "crown"},
         "rider": {"name": T("The frontier's rider", "O cavaleiro da fronteira", "El jinete de la frontera"), "side": "crown"},
         "varenne": {"name": T("Etienne Varenne", "Etienne Varenne", "Etienne Varenne"), "side": "crown"},
         "prince": {"name": T("The Prince", "O Príncipe", "El Príncipe"), "side": "crown"},
@@ -379,6 +383,23 @@ line("n_v1", "narrator", "Riacho Seco, the first village. Its people come with y
 line("t_join", "tomasz", "Come with us, all of you. Bring water, leave the rest. The fort is a day's walk.",
      "Venham connosco, todos. Tragam água, deixem o resto. O forte fica a um dia de caminho.",
      "Venid con nosotros, todos. Traed agua, dejad lo demás. El fuerte está a un día de camino.", CR)
+# ---- THE DRUMMER (NEW C7, campaign-units-earlier): Tiago, an orphan of the sertão, takes up the army's drum
+line("n_tiago", "narrator", "A boy of the village has no one left. He walks up to the column and picks up the drum the army carried with no drummer to beat it.",
+     "Um rapaz da aldeia já não tem ninguém. Chega-se à coluna e pega no tambor que o exército levava sem tamborileiro.",
+     "Un muchacho de la aldea ya no tiene a nadie. Se acerca a la columna y coge el tambor que el ejército llevaba sin tamborilero.", CR)
+line("r_tiago", "ruggieri", "What is your name, boy? Tiago. Keep the people walking, Tiago. They will follow the noise.",
+     "Como te chamas, rapaz? Tiago. Mantém o povo a andar, Tiago. Eles seguem o barulho.",
+     "¿Cómo te llamas, muchacho? Tiago. Mantén a la gente andando, Tiago. Seguirán el ruido.", CR)
+line("n_drum", "narrator", "THE DRUMMER: the people walk slowly alone; beside Tiago and his drum they keep the army's pace. Keep him with them, out of the fighting.",
+     "O TAMBOR: o povo anda devagar sozinho; ao lado do Tiago e do seu tambor acompanha o passo do exército. Mantenha-o com eles, fora da luta.",
+     "EL TAMBOR: la gente anda despacio sola; junto a Tiago y su tambor lleva el paso del ejército. Mantenlo con ellos, fuera de la lucha.", CR)
+line("t_drum", "tiago", "Left, right. Left, right. Come on, all of you.", "Esquerda, direita. Esquerda, direita. Vamos, todos.",
+     "Izquierda, derecha. Izquierda, derecha. Vamos, todos.", CR)
+line("n_drum_away", "narrator", "The drum is too far away: the people fall back to a slow walk. Bring Tiago back beside them.",
+     "O tambor está longe demais: o povo volta a andar devagar. Traga o Tiago de volta para junto deles.",
+     "El tambor está demasiado lejos: la gente vuelve a andar despacio. Trae a Tiago de vuelta junto a ellos.", CR)
+line("n_drum_back", "narrator", "The drum is with them again: the people keep the army's pace.", "O tambor está outra vez com eles: o povo acompanha o passo do exército.",
+     "El tambor vuelve a estar con ellos: la gente lleva el paso del ejército.", CR)
 line("n_r1", "narrator", "Out of the scrub to the north: Raptors, going for the village.", "Do mato a norte: Raptores, a caminho da aldeia.",
      "Del matorral al norte: Raptores, camino de la aldea.", CR)
 line("n_v2", "narrator", "Lagoa Branca, the second village. Its people join the column too.", "Lagoa Branca, a segunda aldeia. O seu povo junta-se também à coluna.",
@@ -719,6 +740,23 @@ TR_ += [
     ]
 ] + [
     {"id": "village_ping2", "when": {"all": [{"fired": "join_folk_v1"}, {"not": {"fired": "join_folk_v2"}}, P1]}, "delay": 8, "do": [{"ping": {"area": "lagoa"}}]},
+    # THE DRUMMER (NEW C7, campaign-units-earlier): Tiago takes up the drum at the first village the column reaches; he walks
+    # with the people (beside Father Tomasz) by himself, and the player may move him. The people alone walk SLOW_PACE; with
+    # the drum within DRUM_TILES, PEOPLE_PACE (the old pace: the march as it was balanced)
+    {"id": "tiago", "when": {"all": [{"any": [{"fired": "join_folk_v1"}, {"fired": "join_folk_v2"}]}, LIVE]}, "delay": 2, "do": [
+        {"spawn": {"team": "army", "kind": "band", "as": "tiago_drummer", "count": 1, "near": "tomasz", "at": "riacho_in", "tag": "drummer", "fixed": True}},
+        {"say": ["n_tiago", "r_tiago"]}]},
+    {"id": "tiago_go", "when": {"fired": "tiago"}, "delay": 0.5, "do": [
+        {"order": {"tag": "drummer", "do": "follow", "leader": "tomasz", "within": 2}}, {"ping": {"tag": "drummer"}}]},
+    {"id": "tiago_say", "when": {"all": [{"fired": "tiago"}, LIVE]}, "delay": 9, "do": [{"say": ["n_drum", "t_drum"]}]},
+    {"id": "drum_on", "when": {"all": [{"fired": "tiago"}, LIVE, {"near": {"tag": "drummer", "to": "column", "within": DRUM_TILES}}]},
+     "every": 2, "do": [{"pace": {"tag": "column", "pace": PEOPLE_PACE}}, {"counter": {"name": "drum_on", "set": 1}}]},
+    {"id": "drum_off", "when": {"all": [{"fired": "tiago"}, LIVE, {"not": {"near": {"tag": "drummer", "to": "column", "within": DRUM_TILES}}}]},
+     "every": 2, "do": [{"pace": {"tag": "column", "pace": SLOW_PACE}}, {"counter": {"name": "drum_on", "set": 0}}]},
+    # (said once each: the drum taken away from the people, and brought back)
+    {"id": "drum_away", "when": {"all": [{"fired": "tiago_say"}, {"counter": {"name": "drum_on", "below": 1}}, {"count": {"tag": "column", "at_least": 1}}, P1, LIVE]},
+     "delay": 3, "do": [{"say": ["n_drum_away"]}, {"ping": {"tag": "drummer"}}]},
+    {"id": "drum_back", "when": {"all": [{"fired": "drum_away"}, {"counter": {"name": "drum_on", "at_least": 1}}, P1, LIVE]}, "do": [{"say": ["n_drum_back"]}]},
     # (the people who are not with the column hold in their village; those with it walk with Tomasz)
     # RAID 1: Raptors out of the scrub north of Riacho Seco, soon after the army reaches it (or at 1:00)
     c_wave("r1", {"all": [{"any": [{"fired": "join_folk_v1"}, {"time": 60}]}, P1, LIVE]}, "north_scrub", "riacho", 5, delay=6, line_ids=["n_r1"], fed=False),
@@ -914,7 +952,7 @@ sys.path.insert(0, HERE)
 import roster_ladder   # noqa: E402
 roster_ladder.apply(M, MID, story_deny={"army": ["town_hall", "cottage", "farm", "wall", "gate", "labourer", "messenger", "church", "missionary",
                                                  "powder_mill", "barracks", "horse_breeder", "foundry", "armoury"]})
-for k in ("armour", "powder_wagon"):
+for k in ("armour", "powder_wagon", "band"):
     lid = "new_" + k
     T(M["lines"][lid]["text"], roster_ladder.CARDS_PT[k], roster_ladder.CARDS_ES[k])
 
@@ -934,6 +972,8 @@ OTHER = [
     ("Major Teixeira, commanding Fort Constantine on the São Francisco.", "Major Teixeira, comandante do Forte Constantino no São Francisco.",
      "Mayor Teixeira, al mando del Fuerte Constantino en el São Francisco."),
     ("A villager of the sertão, from a village on the road.", "Um aldeão do sertão, de uma aldeia da estrada.", "Un aldeano del sertón, de una aldea del camino."),
+    ("Tiago, an orphan boy of the sertão: the army of Brazil gave him its drum.", "Tiago, um rapaz órfão do sertão: o exército do Brasil deu-lhe o seu tambor.",
+     "Tiago, un muchacho huérfano del sertón: el ejército de Brasil le dio su tambor."),
     # the King's study after d09 (campaign.json) and Ruggieri's dispatch
     ("You chose the swarm first, as Ruggieri did. Valadares had his guns before the floods.",
      "Escolheste o enxame primeiro, como Ruggieri. Valadares teve os seus canhões antes das cheias.",

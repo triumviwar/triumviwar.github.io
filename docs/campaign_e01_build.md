@@ -1,5 +1,8 @@
 # Act 3, "Brazil After the Fires": what was built (job e01-brazil)
 
+> SINCE campaign-units-earlier (owner 2026-12-03; docs/campaign_units_earlier.md): THE DRUMMER is NEW in d09 now; C10 brings
+> nothing new (no NEW card). The Drummer here is Tiago (a hero) and his lesson is practice of d09's.
+
 Act 3 build step 4 (docs/campaign_act3_plan.md "e01_brazil", THE AMERICAS theatre's opening; the owner's answers to the
 plan's 15 questions all as recommended). Brazil, 2781. At the São Francisco the player chose which fire to fight first
 (d09 `first`, the crossing's choice: no canon). The front fought SECOND has grown past holding. General Ruggieri cannot

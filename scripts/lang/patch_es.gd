@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.343": ["Campaña: todas las unidades aparecen antes del final del Acto 2 (el Acto 3 trae solo investigaciones). El Tamborilero llega en Entre Dos Fuegos (Tiago, un huérfano del sertón), el Pífano y el Gaitero se le unen en el Asedio de Concórdia, el Gran Enrollador en El Consejo de los Engranajes, la Serpiente de Latón encabeza la gran salida de la ciudad en Concórdia, y el Retador de la Tormenta vuela sobre el río en Río Abajo. El gaitero de Fairleigh toca al amanecer en el Prólogo."],
 	"0.38.342": ["La computadora de la Prole termina una partida ganada: los voladores que no alcanza ya no retienen a una oleada en su objetivo, las criaturas paradas van a por los edificios enemigos de al lado, y cuando va claramente por delante todo el ejército, menos una pequeña guardia, va a por los salones y la producción del enemigo uno tras otro. Contra el Relojero y otra Prole; contra la Corona juega como antes."],
 	"0.38.341": ["Guerra Mundial: el mapa es el mapa pintado de tu bando: el mapa del Rey si juegas la Corona, el mapa de latón con el Relojero, la carta del Naturalista con la Prole."],
 	"0.38.340": ["Notas del parche: los nombres de las unidades de la Prole y del Relojero en portugués y español ahora coinciden con los del juego."],

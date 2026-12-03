@@ -257,11 +257,14 @@ func _data() -> void:
 		check("still %s is in" % k, ResourceLoader.exists(String(m["stills"][k]["image"])))
 	var col: Dictionary = (m["teams"] as Array).filter(func(t): return String(t["id"]) == "column")[0]
 	check("THE ROSTER LADDER C9: PREPARED CHARGES and the QUADRANT, both NEW; no balloon (the jungle's rung)",
-		(col["roster"]["allow"] as Array).has("charges") and (col["roster"]["new"] as Array) == ["charges", "quadrant"]
+		(col["roster"]["allow"] as Array).has("charges") and (col["roster"]["new"] as Array) == ["charges", "quadrant", "band_fifer", "band_piper"]
 		and (col["roster"]["deny"] as Array).has("balloon"))
 	var city: Dictionary = (m["teams"] as Array).filter(func(t): return String(t["id"]) == "city")[0]
-	check("THE ROSTER LADDER K7: the city bound, SPRING BALLISTA and LONG CHAIN NEW", (city["roster"]["new"] as Array) == ["ballista", "long_chain"]
-		and (city["roster"]["allow"] as Array).has("owl_morph"))
+	check("THE ROSTER LADDER K7: the city bound, SPRING BALLISTA, LONG CHAIN and the BRASS SERPENT NEW", (city["roster"]["new"] as Array) == ["ballista", "long_chain", "brass_serpent"]
+		and (city["roster"]["allow"] as Array).has("owl_morph") and (city["roster"]["allow"] as Array).has("great_winder")
+		and (city["roster"]["allow"] as Array).has("serpent_gear_s"))
+	check("THE BAND (campaign-units-earlier): Tiago, Ross, the fifer by p01 `families`; heroes (wounded, never killed)", (m["heroes"] as Array).has("band")
+		and (m["units"] as Array).filter(func(u): return (u.get("tags", []) as Array).has("band")).size() == 4)
 	check("the NEW cards: the column's to the Crown, the city's to the city", String(m["lines"]["new_charges"]["to"]) == "crown"
 		and String(m["lines"]["new_ballista"]["to"]) == "city")
 	check("the column comes with C5-C7 researched", (col.get("techs", []) as Array) == ["matchlock", "bayonet", "charge", "armour"])
@@ -336,7 +339,11 @@ func _part1() -> void:
 	var g: Game = await _start()
 	var r := g.mission
 	_walk(g, 10.0)
-	check("the NEW cards for C9 are said (the city's K7 only to the city)", _said(r, "new_charges") and _said(r, "new_quadrant"))
+	check("the NEW cards for C9 are said (the city's K7 only to the city)", _said(r, "new_charges") and _said(r, "new_quadrant")
+		and _said(r, "new_band_fifer") and _said(r, "new_band_piper"))
+	var band: Array = r.tagged("band")
+	var kinds: Array = band.map(func(u): return u.kind)
+	check("THE BAND in the camp: a Drummer, a Fifer, a Piper", band.size() == 3 and kinds.has("band") and kinds.has("band_fifer") and kinds.has("band_piper"), str(kinds))
 	check("the lines and their lesson (SAY IT PLAINLY)", _said(r, "r_lines") and _said(r, "n_lines"))
 	check("the objectives: the park, the lines, nightfall's clock, the charges", r.obj.get("park", "") == "active" and r.obj.get("lines", "") == "active"
 		and r.obj.get("dusk", "") == "active" and r.obj.get("charges", "") == "active" and r.clocks.has("dusk"))
@@ -344,6 +351,9 @@ func _part1() -> void:
 	check("twelve earthworks to dig, all sites", sites.size() == 12 and sites.all(func(b): return not b.built), str(sites.size()))
 	_walk(g, 16.0)
 	check("Jakob marks the weak gates", _said(r, "j_weak") and r.obj.get("breach", "") == "active")
+	_walk(g, 22.0)
+	check("THE BAND told (SAY IT PLAINLY): stand the three together; the fifer is Ned Hollins (p01 families saved, the canon)", _said(r, "n_band") and _said(r, "ro_band")
+		and _said(r, "n_ned") and not _said(r, "n_orphan"))
 	_walk(g, 36.0)
 	check("Hollweg seen on his wall (the spring running)", _said(r, "f_hollweg") and _said(r, "j_hollweg"))
 	_walk(g, 45.0)
@@ -351,6 +361,7 @@ func _part1() -> void:
 		and r.tagged("probe1").all(func(u): return u.wind > 0.9))
 	_walk(g, 54.0)
 	check("Ruggieri asks for the charges", _said(r, "r_charges"))
+	check("THE BAND: a SOLO asked for when the machines reach the earthworks", _said(r, "n_solo") and _said(r, "ro_solo"))
 	_walk(g, 78.0)
 	check("GROWN: owls over the camp", r.tagged("owls_camp").size() == 2 and _said(r, "n_owls_camp"))
 	_dig(g, r)
@@ -457,6 +468,8 @@ func _grown() -> void:
 	var h0 := float(r.fired["hold_on"])
 	_walk(g, h0 + 10.0)
 	check("the first wave out of the gates at the camp", r.tagged("g1").size() >= 6)
+	check("THE BRASS SERPENT leads the great sortie (said plainly; Ferrer remembers the drawing)", r.tagged("serpent").size() == 1
+		and r.tagged("serpent")[0].kind == "brass_serpent" and _said(r, "n_serpent") and _said(r, "f_serpent"))
 	_kill(r.tagged("sortie"))
 	_walk(g, h0 + 46.0)
 	check("the diggers come up beside the siege park, with a mine", r.fired.has("dig_up") and _said(r, "n_up") and r.tagged("diggers").all(func(u): return not u.off_field)

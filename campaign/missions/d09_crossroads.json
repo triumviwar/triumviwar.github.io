@@ -105,11 +105,13 @@
 					"dragoon",
 					"charge",
 					"armour",
-					"powder_wagon"
+					"powder_wagon",
+					"band"
 				],
 				"new": [
 					"armour",
-					"powder_wagon"
+					"powder_wagon",
+					"band"
 				],
 				"deny": [
 					"town_hall",
@@ -467,6 +469,9 @@
 			"start": 0
 		},
 		"night_n": {
+			"start": 0
+		},
+		"drum_on": {
 			"start": 0
 		}
 	},
@@ -1584,7 +1589,7 @@
 			"side": "crown",
 			"primary": false,
 			"kind": "manual",
-			"text": "THE PEOPLE OF THE ROAD: the two villages' people join the column when your men reach them, and follow Father Tomasz. Keep him with the army. In the fort {in_fort} of {people_n}.",
+			"text": "THE PEOPLE OF THE ROAD: the two villages' people join the column when your men reach them, and follow Father Tomasz. Keep him with the army, and the Drummer beside them: alone they walk slowly. In the fort {in_fort} of {people_n}.",
 			"phone": "The villagers follow Father Tomasz: in the fort {in_fort} of {people_n}."
 		},
 		{
@@ -2250,6 +2255,309 @@
 					"ping": {
 						"area": "lagoa"
 					}
+				}
+			]
+		},
+		{
+			"id": "tiago",
+			"when": {
+				"all": [
+					{
+						"any": [
+							{
+								"fired": "join_folk_v1"
+							},
+							{
+								"fired": "join_folk_v2"
+							}
+						]
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "lost_mag"
+								},
+								{
+									"fired": "f_won"
+								}
+							]
+						}
+					}
+				]
+			},
+			"delay": 2,
+			"do": [
+				{
+					"spawn": {
+						"team": "army",
+						"kind": "band",
+						"as": "tiago_drummer",
+						"count": 1,
+						"near": "tomasz",
+						"at": "riacho_in",
+						"tag": "drummer",
+						"fixed": true
+					}
+				},
+				{
+					"say": [
+						"n_tiago",
+						"r_tiago"
+					]
+				}
+			]
+		},
+		{
+			"id": "tiago_go",
+			"when": {
+				"fired": "tiago"
+			},
+			"delay": 0.5,
+			"do": [
+				{
+					"order": {
+						"tag": "drummer",
+						"do": "follow",
+						"leader": "tomasz",
+						"within": 2
+					}
+				},
+				{
+					"ping": {
+						"tag": "drummer"
+					}
+				}
+			]
+		},
+		{
+			"id": "tiago_say",
+			"when": {
+				"all": [
+					{
+						"fired": "tiago"
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "lost_mag"
+								},
+								{
+									"fired": "f_won"
+								}
+							]
+						}
+					}
+				]
+			},
+			"delay": 9,
+			"do": [
+				{
+					"say": [
+						"n_drum",
+						"t_drum"
+					]
+				}
+			]
+		},
+		{
+			"id": "drum_on",
+			"when": {
+				"all": [
+					{
+						"fired": "tiago"
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "lost_mag"
+								},
+								{
+									"fired": "f_won"
+								}
+							]
+						}
+					},
+					{
+						"near": {
+							"tag": "drummer",
+							"to": "column",
+							"within": 6
+						}
+					}
+				]
+			},
+			"every": 2,
+			"do": [
+				{
+					"pace": {
+						"tag": "column",
+						"pace": 0.75
+					}
+				},
+				{
+					"counter": {
+						"name": "drum_on",
+						"set": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "drum_off",
+			"when": {
+				"all": [
+					{
+						"fired": "tiago"
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "lost_mag"
+								},
+								{
+									"fired": "f_won"
+								}
+							]
+						}
+					},
+					{
+						"not": {
+							"near": {
+								"tag": "drummer",
+								"to": "column",
+								"within": 6
+							}
+						}
+					}
+				]
+			},
+			"every": 2,
+			"do": [
+				{
+					"pace": {
+						"tag": "column",
+						"pace": 0.5
+					}
+				},
+				{
+					"counter": {
+						"name": "drum_on",
+						"set": 0
+					}
+				}
+			]
+		},
+		{
+			"id": "drum_away",
+			"when": {
+				"all": [
+					{
+						"fired": "tiago_say"
+					},
+					{
+						"counter": {
+							"name": "drum_on",
+							"below": 1
+						}
+					},
+					{
+						"count": {
+							"tag": "column",
+							"at_least": 1
+						}
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "lost_mag"
+								},
+								{
+									"fired": "f_won"
+								}
+							]
+						}
+					}
+				]
+			},
+			"delay": 3,
+			"do": [
+				{
+					"say": [
+						"n_drum_away"
+					]
+				},
+				{
+					"ping": {
+						"tag": "drummer"
+					}
+				}
+			]
+		},
+		{
+			"id": "drum_back",
+			"when": {
+				"all": [
+					{
+						"fired": "drum_away"
+					},
+					{
+						"counter": {
+							"name": "drum_on",
+							"at_least": 1
+						}
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "lost_mag"
+								},
+								{
+									"fired": "f_won"
+								}
+							]
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_drum_back"
+					]
 				}
 			]
 		},
@@ -6558,7 +6866,8 @@
 				{
 					"say": [
 						"new_armour",
-						"new_powder_wagon"
+						"new_powder_wagon",
+						"new_band"
 					]
 				}
 			]
@@ -6567,7 +6876,8 @@
 	"heroes": [
 		"ruggieri",
 		"tomasz",
-		"commander"
+		"commander",
+		"drummer"
 	],
 	"speakers": {
 		"king": {
@@ -6589,6 +6899,10 @@
 		},
 		"hollins": {
 			"name": "Sergeant Hollins",
+			"side": "crown"
+		},
+		"tiago": {
+			"name": "Tiago",
 			"side": "crown"
 		},
 		"rider": {
@@ -6716,6 +7030,36 @@
 			"text": "Come with us, all of you. Bring water, leave the rest. The fort is a day's walk.",
 			"to": "crown",
 			"until": "part2"
+		},
+		"n_tiago": {
+			"who": "narrator",
+			"text": "A boy of the village has no one left. He walks up to the column and picks up the drum the army carried with no drummer to beat it.",
+			"to": "crown"
+		},
+		"r_tiago": {
+			"who": "ruggieri",
+			"text": "What is your name, boy? Tiago. Keep the people walking, Tiago. They will follow the noise.",
+			"to": "crown"
+		},
+		"n_drum": {
+			"who": "narrator",
+			"text": "THE DRUMMER: the people walk slowly alone; beside Tiago and his drum they keep the army's pace. Keep him with them, out of the fighting.",
+			"to": "crown"
+		},
+		"t_drum": {
+			"who": "tiago",
+			"text": "Left, right. Left, right. Come on, all of you.",
+			"to": "crown"
+		},
+		"n_drum_away": {
+			"who": "narrator",
+			"text": "The drum is too far away: the people fall back to a slow walk. Bring Tiago back beside them.",
+			"to": "crown"
+		},
+		"n_drum_back": {
+			"who": "narrator",
+			"text": "The drum is with them again: the people keep the army's pace.",
+			"to": "crown"
 		},
 		"n_r1": {
 			"who": "narrator",
@@ -7088,6 +7432,12 @@
 			"to": "crown",
 			"text": "NEW: THE POWDER WAGON. There is no Mill on the road: the wagons carry the army's powder. Musketeers and guns within 3 tiles of one refill from it, so keep it just behind the line, and guard it: it blows up when it is destroyed. It fills again at a Barracks; the fort's Foundry builds more.",
 			"portrait": "res://assets/icons/powder_wagon.png"
+		},
+		"new_band": {
+			"who": "new",
+			"to": "crown",
+			"text": "NEW: THE DRUMMER. At the first village a boy, Tiago, takes up the army's drum: soldiers in his ring (five tiles) march a little faster, and his SOLO quickens them more for a few seconds. Here he does more: the road's people walk slowly alone, but beside the Drummer they keep the army's pace. Keep him with them, away from the fighting: he has no weapon.",
+			"portrait": "res://assets/icons/band.png"
 		}
 	},
 	"stills": {

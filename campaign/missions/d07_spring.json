@@ -78,11 +78,13 @@
 					"cuckoo",
 					"owl_morph",
 					"high_leap",
+					"great_winder",
 					"ticking_owl"
 				],
 				"new": [
 					"owl_morph",
-					"high_leap"
+					"high_leap",
+					"great_winder"
 				]
 			}
 		},
@@ -643,6 +645,17 @@
 					"c01_thirteenth.saved": "many"
 				}
 			}
+		},
+		{
+			"team": "guild",
+			"kind": "great_winder",
+			"count": 1,
+			"at": "camp",
+			"tag": "great_winder",
+			"tags": [
+				"ours"
+			],
+			"fixed": true
 		},
 		{
 			"team": "quarter",
@@ -2397,6 +2410,87 @@
 						"u_masters",
 						"h_hold"
 					]
+				}
+			]
+		},
+		{
+			"id": "gw_say",
+			"when": {
+				"all": [
+					{
+						"time": 20
+					},
+					{
+						"playing": "guild"
+					},
+					{
+						"count": {
+							"tag": "great_winder",
+							"at_least": 1
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"u_gw"
+					]
+				},
+				{
+					"ping": {
+						"tag": "great_winder"
+					}
+				}
+			]
+		},
+		{
+			"id": "sweep_say",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"playing": "guild"
+					},
+					{
+						"count": {
+							"tag": "great_winder",
+							"at_least": 1
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_end"
+								},
+								{
+									"fired": "lost_end"
+								},
+								{
+									"fired": "m_lost_end"
+								}
+							]
+						}
+					}
+				]
+			},
+			"delay": 45,
+			"do": [
+				{
+					"say": [
+						"n_sweep"
+					]
+				},
+				{
+					"ping": {
+						"tag": "great_winder"
+					}
 				}
 			]
 		},
@@ -6101,6 +6195,27 @@
 			]
 		},
 		{
+			"id": "drawing",
+			"when": {
+				"all": [
+					{
+						"fired": "at_brake"
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_drawing",
+						"h_drawing"
+					]
+				}
+			]
+		},
+		{
 			"id": "brake_mt",
 			"when": {
 				"all": [
@@ -6636,7 +6751,8 @@
 				{
 					"say": [
 						"new_owl_morph",
-						"new_high_leap"
+						"new_high_leap",
+						"new_great_winder"
 					]
 				}
 			]
@@ -6855,6 +6971,16 @@
 			"text": "Hold the council hall and our quarter. Whatever the city does tonight, the hall must not turn.",
 			"to": "guild"
 		},
+		"u_gw": {
+			"who": "ulrich",
+			"text": "The quarter's Great Winder is with us, Meister. Keep it behind the soldiers: it keeps them wound and mends the hurt ones.",
+			"to": "guild"
+		},
+		"n_sweep": {
+			"who": "narrator",
+			"text": "THE GREAT WINDER: the streets are full of brass wrecks now, the turned machines' and ours. Leave the Great Winder standing idle near them: it SWEEPS them into cogs for the Light Works.",
+			"to": "guild"
+		},
 		"u_leap": {
 			"who": "ulrich",
 			"text": "The great spring stands on the mine hill, and they will hold its stairs. Research HIGH LEAP at the Escapement now: by dawn the Springers must jump up that cliff.",
@@ -6957,6 +7083,16 @@
 		"n_brake": {
 			"who": "narrator",
 			"text": "Hollweg's hands on the great brake. The spring hums under it, and the floor shakes with it."
+		},
+		"n_drawing": {
+			"who": "narrator",
+			"text": "Pinned to the wall beside the brake: a drawing of a serpent made of linked gears, with a biting head. The ink is fresh.",
+			"to": "guild"
+		},
+		"h_drawing": {
+			"who": "hollweg",
+			"text": "I never drew this.",
+			"to": "guild"
 		},
 		"h_brake": {
 			"who": "hollweg",
@@ -7099,6 +7235,12 @@
 			"who": "new",
 			"to": "guild",
 			"text": "NEW: HIGH LEAP. Research it at the Escapement: your Springers can JUMP UP onto high ground too, a cliff included, wherever one of yours (an owl above it) sees the top."
+		},
+		"new_great_winder": {
+			"who": "new",
+			"to": "guild",
+			"text": "NEW: THE GREAT WINDER. Made at the Heavy Works: a big, slow winding machine with no weapon. Machines near it stay wound; it MENDS the hurt ones; standing idle it SWEEPS the brass wrecks near it into cogs, the turned machines' too. Tonight the streets fill with wrecks: keep it behind the fighting.",
+			"portrait": "res://assets/icons/great_winder.png"
 		}
 	},
 	"stills": {

@@ -237,9 +237,11 @@ func _data() -> void:
 	for k in m["stills"]:
 		check("still %s is in" % k, ResourceLoader.exists(String(m["stills"][k]["image"])))
 	var tm: Dictionary = (m["teams"] as Array).filter(func(t): return String(t["id"]) == "army")[0]
-	check("THE ROSTER LADDER C7: ARMOUR and the POWDER WAGON, both NEW", (tm["roster"]["allow"] as Array).has("armour")
-		and (tm["roster"]["allow"] as Array).has("powder_wagon") and (tm["roster"]["new"] as Array) == ["armour", "powder_wagon"]
+	check("THE ROSTER LADDER C7: ARMOUR, the POWDER WAGON and THE DRUMMER, all NEW", (tm["roster"]["allow"] as Array).has("armour")
+		and (tm["roster"]["allow"] as Array).has("powder_wagon") and (tm["roster"]["new"] as Array) == ["armour", "powder_wagon", "band"]
+		and (tm["roster"]["allow"] as Array).has("band") and not (tm["roster"]["allow"] as Array).has("band_fifer")
 		and not (tm["roster"]["allow"] as Array).has("balloon"))
+	check("THE DRUMMER (campaign-units-earlier): Tiago is a hero (wounded, never killed)", (m.get("heroes", []) as Array).has("drummer"))
 	check("the army comes with the C5 and C6 drills and Armour researched", (tm.get("techs", []) as Array) == ["matchlock", "bayonet", "charge", "armour"])
 	check("the needs: Rome, d05, d07, d08", m.get("needs", []) == ["a07_council", "d05_aldeia", "d07_spring", "d08_rivers"])
 	check("hubs-grow: d09 earns on the Crown line", (HubGrow.line("prologue")["earn"] as Array).has(MID))
@@ -314,7 +316,7 @@ func _part1() -> void:
 	var g: Game = await _start()
 	var r := g.mission
 	_walk(g, 10.0)
-	check("the NEW cards for C7 are said", _said(r, "new_armour") and _said(r, "new_powder_wagon"))
+	check("the NEW cards for C7 are said", _said(r, "new_armour") and _said(r, "new_powder_wagon") and _said(r, "new_band"))
 	check("the march and its lesson (SAY IT PLAINLY)", _said(r, "r_march") and _said(r, "n_road"))
 	check("the objectives: the march, the fort's clock, the people, the magazine", r.obj.get("march", "") == "active" and r.obj.get("fort_clock", "") == "active"
 		and r.obj.get("people", "") == "active" and r.obj.get("magazine", "") == "active" and r.clocks.has("fort"))
@@ -330,7 +332,23 @@ func _part1() -> void:
 	_walk(g, g.clock + 1.0)
 	check("the army reaches Riacho Seco: its people join the column (they follow Tomasz)", r.fired.has("join_folk_v1") and _said(r, "n_v1")
 		and r.tagged("column").size() == v1.size())
-	_walk(g, g.clock + 8.0)
+	_walk(g, g.clock + 3.0)
+	# THE DRUMMER (NEW C7, campaign-units-earlier): Tiago takes up the drum; beside the people they keep the army's pace
+	var drum: Array = r.tagged("drummer")
+	check("THE DRUMMER: Tiago takes up the drum at the first village (a Drummer of the army, said plainly)", drum.size() == 1 and drum[0].kind == "band"
+		and drum[0].team == r.team_index("army") and _said(r, "n_tiago") and _said(r, "r_tiago"))
+	if drum.size() == 1:
+		_put(g, drum, _mid(r, "riacho_in") + Vector2(0, 4 * Defs.TILE))
+		_walk(g, g.clock + 2.5)
+		check("... the drum beside the people: they keep the army's pace", r.tagged("column").all(func(u): return is_equal_approx(u.m_pace, 0.75)))
+		_put(g, drum, _mid(r, "road_start"))
+		_walk(g, g.clock + 9.0)
+		check("... the drum taken away: they fall back to a slow walk, and the player is told", r.tagged("column").all(func(u): return is_equal_approx(u.m_pace, 0.5))
+			and _said(r, "n_drum") and _said(r, "n_drum_away"))
+		_put(g, drum, _mid(r, "riacho_in") + Vector2(0, 4 * Defs.TILE))
+		_walk(g, g.clock + 2.5)
+		check("... brought back: the army's pace again", r.tagged("column").all(func(u): return is_equal_approx(u.m_pace, 0.75)) and _said(r, "n_drum_back"))
+	_walk(g, g.clock + 5.0)
 	check("RAID 1: Raptors out of the scrub at Riacho Seco", r.tagged("r1").size() >= 4 and _said(r, "n_r1"))
 	_kill(r.tagged("r1"))
 	_put(g, r.tagged("tomasz") + r.tagged("line").slice(0, 2), _mid(r, "lagoa_in") + Vector2(0, 5 * Defs.TILE))

@@ -228,9 +228,10 @@ func _data() -> void:
 	for k in m["stills"]:
 		check("still %s is in" % k, ResourceLoader.exists(String(m["stills"][k]["image"])))
 	var tm: Dictionary = (m["teams"] as Array).filter(func(t): return String(t["id"]) == "guild")[0]
-	check("THE ROSTER LADDER K6: TICKING OWL and HIGH LEAP, both NEW", (tm["roster"]["allow"] as Array).has("owl_morph")
+	check("THE ROSTER LADDER K6: TICKING OWL, HIGH LEAP and THE GREAT WINDER, all NEW", (tm["roster"]["allow"] as Array).has("owl_morph")
 		and (tm["roster"]["allow"] as Array).has("high_leap") and (tm["roster"]["allow"] as Array).has("ticking_owl")
-		and (tm["roster"]["new"] as Array) == ["owl_morph", "high_leap"] and not (tm["roster"]["allow"] as Array).has("ballista"))
+		and (tm["roster"]["new"] as Array) == ["owl_morph", "high_leap", "great_winder"] and not (tm["roster"]["allow"] as Array).has("ballista")
+		and not (tm["roster"]["allow"] as Array).has("brass_serpent"))
 	check("the honest masters carry K4's SHIELD WALL", (tm.get("techs", []) as Array) == ["shield_wall"])
 	check("hubs-grow: d07 earns on the Clockmaker line", (HubGrow.line("clockmaker")["earn"] as Array).has(MID))
 	var dash: Array = []
@@ -302,7 +303,8 @@ func _part1() -> void:
 	var r := g.mission
 	_walk(g, 9.0)
 	check("the vote (a mid-match show), then Part 1", r.fired.has("vote") and r.fired.has("part1") and r.shows.size() >= 1)
-	check("the NEW cards for K6 are said", _said(r, "new_owl_morph") and _said(r, "new_high_leap"))
+	check("the NEW cards for K6 are said", _said(r, "new_owl_morph") and _said(r, "new_high_leap") and _said(r, "new_great_winder"))
+	check("THE GREAT WINDER (NEW K6) with the honest masters", r.tagged("great_winder").size() == 1 and r.tagged("great_winder")[0].kind == "great_winder")
 	check("Matthias and Ulrich say what to do (SAY IT PLAINLY)", _said(r, "mt_1") and _said(r, "u_1"))
 	check("the objectives: the four doors, the hall, the quarter", r.obj.get("find", "") == "active" and r.obj.get("hall", "") == "active"
 		and r.obj.get("quarter", "") == "active")
@@ -417,6 +419,7 @@ func _part3() -> void:
 	_put(g, [hw], _mid(r, "brake"))
 	_walk(g, g.clock + 5.0)
 	check("Hollweg at the brake: the lines, Matthias asks for it", r.fired.has("at_brake") and _said(r, "h_brake") and _said(r, "mt_brake"))
+	check("THE BRASS SERPENT seen first: a drawing in the great spring's tower; Hollweg: I never drew this", _said(r, "n_drawing") and _said(r, "h_drawing"))
 	_walk(g, g.clock + 2.0)
 	check("THE GREAT SPRING: the choice is offered", String(r.choice_open.get("id", "")) == "spring")
 	_put(g, [hw], _mid(r, "camp"))

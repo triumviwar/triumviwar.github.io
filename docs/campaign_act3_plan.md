@@ -31,7 +31,11 @@ From CLAUDE.md and the campaign docs. Nothing here bends them.
   lines. The story is carried by the cast we have, and each theatre makes one of them deeper.
 - THE THREE RULES for every mission: SAY IT PLAINLY, NO WAITING (no idle stretch over about 45 seconds), CHECK THE FEEL.
 - THE ROSTER LADDER: each mission brings one or two new pieces. Act 3 finishes the ladders (C12, K9, B9). From the
-  third crossing on, every mission has the whole faction.
+  third crossing on, every mission has the whole faction. EVERY UNIT BY THE END OF ACT 2 (owner 2026-12-03, "all units
+  should be introduced as fast as possible"; job campaign-units-earlier, docs/campaign_units_earlier.md): ACT 3 BRINGS
+  ONLY RESEARCH. The Drummer is d09's, the Fifer and the Piper d11's, the Great Winder d07's, the Brass Serpent d11's (the
+  city), the Storm Challenger and Updraft d08's. e01, e03, e08 and e13 keep those units in their STORY but teach nothing
+  new; B8 (e05) takes d08's old research (Bigger Clutch, Quick Roots).
 - THE SEA: no naval play. Voyages and sea battles live in still paintings. Captain Rui Amaral (proposed) and his ship,
   the Nossa Senhora da Boa Viagem, carry the story across the oceans.
 - THE BALLOONIST: Father Inácio Lourenço (proposed) joined the army in d10 (flag `inacio` joined). Act 3 gives him his
@@ -372,13 +376,14 @@ can bring the colonists out to the coast. What Brazil costs.
   - THE CLOCKWORK FIRST (so the swarm was fought second): THE RIVER ROAD. The swarm comes down the rivers. The river
     towns' people go down the Amazon to Belém.
 - SIDES: THE ARMY OF BRAZIL (Crown, PURPLE, p1): Ruggieri (hero), lines, guns, the powder wagon, the Virginia
-  Volunteers (p01 `families` save), the valley's militia or the Barra's garrison (BLUE, co-op p2). NEW: THE DRUMMER (C10:
-  the march against the clock). THE GROWN DANGER (GREEN or RED; solo mirror or versus p2).
+  Volunteers (p01 `families` save), the valley's militia or the Barra's garrison (BLUE, co-op p2), and TIAGO with his drum
+  (the Drummer: NEW in d09 since campaign-units-earlier; here it is practice, C10 brings nothing new). THE GROWN DANGER
+  (GREEN or RED; solo mirror or versus p2).
 - MAP (campaign:brazil_retreat, two halves made from d10's and d11's maps with a road to the coast; Claude's choice 11:
   reuse, not a new world).
 - PART 1, THE FRONT BREAKS: hold a ford while the outposts fall back (no base; the wagon).
-- PART 2, THE COLUMN: the colonists walk to the coast in three groups; the drummer keeps their pace (C10's lesson: the
-  Drummer's speed ring); raids on the column.
+- PART 2, THE COLUMN: the colonists walk to the coast in three groups; the drummer keeps their pace (d09's lesson
+  practised: one drum, three groups now); raids on the column.
 - PART 3, THE SHIPS: hold the port's last bluff until the ships are loaded (a countdown 3:00).
 - READS: d09 `first`; d10 `jungle`, `island`, `reclaim`; d11 `siege`; d05 `fields` (left: São Rafael's people in the
   column, many); d08 `barra`, `nazare`; d04 `colonists`; d09 `sertao`; d07 `honest`.
@@ -410,17 +415,21 @@ tobacco country, the fort, Hollins Farm. Old Fairleigh brings Virginia's people 
 stops the Brood.
 
 - TELLER: Fairleigh, old. The King frames. Will Hollins' company by p01 `families` save.
-- SIDES: Virginia's militia and the Crown's garrison (PURPLE, p1), Hollins' company (BLUE, co-op p2 or scripted). NEW:
-  the FIFER and the PIPER (C11: the whole band; a band's SOLO at the decisive moment). THE SWARM (GREEN; mirror,
-  versus).
+- SIDES: Virginia's militia and the Crown's garrison (PURPLE, p1), Hollins' company (BLUE, co-op p2 or scripted), and
+  THE BAND (NEW in d11 since campaign-units-earlier; C11 brings nothing new): Tiago's drum, Sergeant Angus Ross's pipes
+  (Fairleigh's old piper, home at last), the fifer (Ned Hollins with p01 `families` saved, his own family's farm
+  burning again; else the orphan of the burnt farm). THE SWARM (GREEN; mirror, versus).
 - MAP (campaign:virginia_leaf grown: p01's map with snow coming in from the north edge; the road north).
 - PART 1, THE LEAF BURNS AGAIN: the swarm in the tobacco fields; bring the farms' people to the fort (Hollins Farm:
   with `families` saved, its sons are Hollins' men).
 - PART 2, THE ROAD NORTH: the column on the road, the swarm behind.
 - PART 3, THE LAST RIDE: at a river crossing, the swarm catches up. THE CHOICE:
-  - RIDE OUT: Fairleigh leads the last horsemen back down the road, the band playing behind him (the solo). He does not
-    come back. The column gets over the river (more people saved).
-  - RIDE WITH THEM: he stays with the column. The rearguard is the line and the band. Fewer get over. He lives.
+  - RIDE OUT: Fairleigh leads the last horsemen back down the road while THE BAND PLAYS GARRY OWEN (BandSound's
+    pipes_garryowen / the band's set: the band's solo). He does not come back. The column gets over the river (more
+    people saved), and on the far bank ROSS ALONE PLAYS THE MINSTREL BOY (pipes_minstrel, the slow air) as the last
+    of them cross. Marked for emotion.
+  - RIDE WITH THEM: he stays with the column. The rearguard is the line and THE BAND PLAYING AS THE REARGUARD HOLDS
+    (a band SOLO at the ford: the decisive moment). Fewer get over. He lives.
 - SETS: `fairleigh` rode_out / rode_with, `virginia` few / some / many (people over the river).
 - READS: p01 `families`; d09 `sertao` (Hollins a sergeant).
 - RULES: CHECK THE FEEL: the ride out is the act's most dramatic line: marked for emotion. NO WAITING: the choice has a
@@ -455,8 +464,9 @@ Valadares leads a river column to find where the swarm nests. Before he goes, FA
 
 - TELLERS: Part 1 Father Inácio (his own exploration: the worldwide plan's "THE BALLOONIST"); then Valadares.
 - SIDES: the river column (PURPLE, p1): Valadares (hero), Father Inácio and his balloon (hero, by d10 `inacio`; missing:
-  a balloon crew and no priest), Kongo paddlers (the ally). THE SWARM (GREEN; mirror, versus), bound to B8: STORM
-  CHALLENGER + UPDRAFT + BIGGER CLUTCH (Hatchlings): the sky in the global war.
+  a balloon crew and no priest), Kongo paddlers (the ally). THE SWARM (GREEN; mirror, versus), bound to B8: BIGGER
+  CLUTCH (Raptors and Hatchlings) + QUICK ROOTS (research only: campaign-units-earlier moved the Storm Challenger and
+  Updraft to d08); its Storm Challengers (d08's) are the sky in the global war.
 - MAP (campaign:congo_river: the great river with rapids, islands, the savanna to the south, the forest to the north).
 - PART 1, FROM THE AIR: the player flies the balloon (one unit, a short route); every nest spotted is MARKED on the map
   for Part 2; flyers come up after him (the sky's first fight). Get home before the wind turns (a timer).
@@ -515,8 +525,9 @@ priest who warned him, side by side. HOLLWEG GROWS: for the first time he fights
 
 - TELLER: Ferrer. The King frames (Ferrer's report).
 - SIDES: THE GUILD'S LAST HANDS (Clockwork, BLUE, p1): Hollweg (hero), Matthias, the honest masters (many with d07
-  `spring` stopped; few with running), Winders and Clock Soldiers. NEW: the GREAT WINDER (K8: the war's wrecks swept
-  and mended). The Viceroy's garrison (PURPLE, co-op p2). THE MACHINE (RED; mirror, versus).
+  `spring` stopped; few with running), Winders and Clock Soldiers, and their GREAT WINDER (NEW in d07 since
+  campaign-units-earlier: K8 brings nothing new; the Clockwork has no research left for Act 3 unless the owner adds
+  some). The Viceroy's garrison (PURPLE, co-op p2). THE MACHINE (RED; mirror, versus).
 - MAP (campaign:goa: the river Mandovi, the old city, the arsenal's yards, the churches; the city generator's new
   town: tiled roofs, churches, a harbour; a MONSOON sky).
 - PART 1: the arsenal's gates (the Machine inside, the garrison outside).
@@ -620,11 +631,18 @@ and came to his people in exile. He leads them, older, and not sure any more.
 The Machine has come for the gold, on a ship that got away from Manila. Hollweg goes inland with the guild's last
 hands. The Machine's masterpiece is turned against it.
 
-- TELLER: Hollweg. SIDES: the guild's last hands (BLUE, p1). NEW: the BRASS SERPENT and its gears (K9: the Machine's
-  masterpiece in the guild's hands). The colony's horsemen (PURPLE, co-op p2), and the exiles (by e12 pardon: ORANGE on
-  the Crown's side). THE MACHINE (RED; mirror, versus), with the exiles (by e12 canister: ORANGE on its side).
+- TELLER: Hollweg. SIDES: the guild's last hands (BLUE, p1). THE BRASS SERPENT, the guild's OWN at last (the unit is
+  d11's since campaign-units-earlier, the city's there; K9 brings nothing new: this is the story's payoff). Seen first as
+  a drawing in the great spring's tower (d07: Hollweg, "I never drew this"), met as the city's in d11's great sortie,
+  built here by the guild:
+  - with a04 `broken` KEPT (the canon) it is made from the honest broken automata of Fürth ("they finally do some
+    good"); MELTED: from the Machine's own wrecks off the creek, and smaller (fewer gears to start);
+  - with c01 `gate` PATTERN (Jakob's drawings saved) the guild's Serpents can LINK into a HYDRA; PEOPLE: they cannot
+    (nobody kept the drawing of the link: engine work, a small story refusal of the LINK button).
+  The colony's horsemen (PURPLE, co-op p2), and the exiles (by e12 pardon: ORANGE on the Crown's side). THE MACHINE (RED;
+  mirror, versus), with the exiles (by e12 canister: ORANGE on its side).
 - MAP (campaign:gold_fields: dry hills, the diggings, the creek, the Machine's new foundry).
-- PART 1: the diggers' camp under attack; the Serpent built from wrecks.
+- PART 1: the diggers' camp under attack; the Serpent built from wrecks (a04 `broken`: whose wrecks).
 - PART 2: the creek: the Serpent leads.
 - PART 3: the foundry: break it. The stop-work is not used (rung: the Machine knows it; kept: it is being kept).
 - SETS: `goldfields` held / lost. CHOICE: none.
@@ -748,8 +766,14 @@ The siege of Rome. The Machine from the north (the first Machine, Franconia's, c
 the south (the Pontine Marshes, where eggs landed at the coast hatched in the summer heat). They fight each other in the
 Campagna and both come at the walls.
 
-- SIDES: THE CROWN (PURPLE, p1: the heir; the old King in the Vatican; Cardinal Tomasz; the city's people). THE MACHINE
-  (RED) and THE BROOD (GREEN): three seats online, or scripted. THE RELIEF and THE FLEET by the ledger.
+- SIDES: THE CROWN (PURPLE, p1: the heir; the old King in the Vatican; Cardinal Tomasz; the city's people; THE BAND:
+  Tiago grown, Ross old, the fifer). THE MACHINE (RED) and THE BROOD (GREEN): three seats online, or scripted. THE
+  RELIEF and THE FLEET by the ledger.
+- THE BAND AT ROME (campaign-units-earlier): HOLD ROME: the band plays on the Aurelian walls (at the Porta Pia) through
+  the last stand; SAVE THE FLOCK: the band walks at the head of the people down the road to Ostia, the drum setting the
+  pace as at the São Francisco. With e03 RIDE OUT, Ross plays The Minstrel Boy again at the end.
+- THE MACHINE'S HYDRA (campaign-units-earlier): in HOLD ROME the Machine from the Alps brings a HYDRA of linked Brass
+  Serpents to the Porta del Popolo, the Serpent's last and worst shape.
 - MAP (campaign:rome_siege: a07's rome_council grown: the Aurelian walls and their gates (the Porta del Popolo north,
   the Porta Pia, San Sebastiano south), the Tiber and its bridges, the Borgo and Saint Peter's, the Castel
   Sant'Angelo, the road to Ostia and the sea, the Pontine Marshes at the south edge).
@@ -929,12 +953,12 @@ played; optional ones read as "not fought" (the clock decides).
 
 | step | mission | new | bound side | where it shows off |
 | --- | --- | --- | --- | --- |
-| C10 | e01_brazil | THE DRUMMER | the army of Brazil | Part 2: the column keeps the drum's pace |
-| C11 | e03_virginia | FIFER + PIPER (a full BAND) | Virginia's men | Part 3: the band's solo as Fairleigh rides (or as the line holds) |
+| C10 | e01_brazil | nothing new (the Drummer moved to d09: campaign-units-earlier) | the army of Brazil | Part 2: practice: the column keeps the drum's pace |
+| C11 | e03_virginia | nothing new (the Fifer and the Piper moved to d11) | Virginia's men | Part 3: the band plays Garry Owen as Fairleigh rides (Ross The Minstrel Boy after), or as the line holds |
 | C12 | e12_exiles | FLINTLOCK, CAPLOCK, SHOT POUCH + MOUNTED MISSIONARY | the colony's garrison | Part 2: the line at the stores' yard |
-| K8 | e08_arsenal | GREAT WINDER | the guild's last hands | Part 2: the wrecks swept and mended in the monsoon |
-| K9 | e13_gold | BRASS SERPENT (and its gears) | the guild's last hands | Part 1: the Serpent built from the camp's wrecks |
-| B8 | e05_river (the swarm: mirror and versus) | STORM CHALLENGER + UPDRAFT + BIGGER CLUTCH (Hatchlings) | the swarm | Part 1: the flyers against the balloon |
+| K8 | e08_arsenal | nothing new (the Great Winder moved to d07; the Clockwork has no research left) | the guild's last hands | Part 2: the wrecks swept and mended in the monsoon |
+| K9 | e13_gold | nothing new (the Brass Serpent moved to d11, the city's) | the guild's last hands | Part 1: the guild's own Serpent built from the camp's wrecks (the story) |
+| B8 | e05_river (the swarm: mirror and versus) | BIGGER CLUTCH (Raptors and Hatchlings) + QUICK ROOTS (moved from d08) | the swarm | Part 1: the flyers against the balloon; a Mother rooted again before the guns find her |
 | B9 | e11_spice (the swarm's seat) | BIGGER CLUTCH (Spitters), SLITHER, LONG SPIT, BATTERING HORNS, SWAMP MENDING | the swarm | Part 3: the winner's assault on the fort |
 
 From the crossing (e16) on, every side has the WHOLE faction (no ladder).

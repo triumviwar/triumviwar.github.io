@@ -250,6 +250,12 @@ func _play(g: Game, r: MissionRun) -> void:
 	if r.fired.has("spring_ask") and not _chose and String(r.choice_open.get("id", "")) == "spring":
 		_chose = true
 		r.choose("spring", "stopped" if stop else "running")
+	# THE GREAT WINDER (NEW K6, campaign-units-earlier): Part 2 it stands behind the hall's yard (it winds and mends the
+	# fighters there and, idle, sweeps the wrecks near it into cogs); else at the camp
+	for gw in men.filter(func(u): return u.kind == "great_winder"):
+		var spot := (_mid(r, "hall_yard") + Vector2(-3 * Defs.TILE, 0)) if (not p1 and not p3) else _mid(r, "camp")
+		if gw.position.distance_to(spot) > 3 * Defs.TILE:
+			_go(g, gw, spot)
 	# the fighters
 	var finds := ["n_press", "f_works", "m_press", "k_press"]
 	for i in fighters.size():
