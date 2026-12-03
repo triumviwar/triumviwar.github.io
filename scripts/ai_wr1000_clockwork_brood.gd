@@ -6,7 +6,8 @@ extends RefCounted
 ## merge beside it. Each change has its switch: `-- wkb<name>:on` / `:off`; `-- wkb:off` plays as before this job. The
 ## changes KEPT are on by default (KEPT); the rest were measured and left off (the doc says what each did).
 
-const KEPT: Array[String] = ["owls"]      # (owls: blocks 4 and 10, kept after block 10; it brings `springs`)
+const KEPT: Array[String] = ["owls", "sire"]      # (owls: blocks 4 and 10, kept after block 10; it brings `springs`;
+                                                   # sire: the owner 2026-12-03, on all the time in every matchup)
 
 static var _args: PackedStringArray = OS.get_cmdline_user_args()
 
@@ -187,8 +188,9 @@ static var _moved := {}            # turtle -> [clock it was moved, the ai]
 
 
 static func sire_room(ai, q: Unit, f: Unit, force := false) -> void:
-	if not force and (not on("sire") or not brood_v_cw(ai)):
-		return          # (ai-float-posts: AIFloat forces it in every matchup while food piles up and her eggs wait)
+	if not force and not on("sire"):
+		return          # (the owner, 2026-12-03: on all the time in every matchup, `wkbsire:off` for the old way; AIFloat
+		                # still forces it while food piles up and her eggs wait)
 	var g = ai.game
 	_release(ai)
 	var t0 = _no_nest.get(f)

@@ -20,7 +20,8 @@ ROOT = qm.ROOT
 DATA = os.path.join(ROOT, "docs/ai_float_posts/data")
 OUT = "/home/claude/work/afp_out"
 ARMS = {"old": ["float:off", "posts:off"], "new": [], "float": ["posts:off"], "posts": ["float:off"],
-        "pold": ["float:off", "posts:off"], "pnew": []}      # (pold / pnew: the plan games, `--set plans`)
+        "pold": ["float:off", "posts:off"], "pnew": [],
+        "sire": [], "sireoff": ["wkbsire:off"]}      # (sire / sireoff: the nest cure on all the time, the owner 2026-12-03)      # (pold / pnew: the plan games, `--set plans`)
 FAC = {"cr": "crown", "br": "brood", "cw": "clockwork"}
 
 
