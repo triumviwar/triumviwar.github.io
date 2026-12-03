@@ -42,3 +42,9 @@ Attach: art/menu_fix/g2_serpent_crop.png, docs/redraw_refs/menu_all_units/brass_
   line up), so only the KEY was laid in: one frame of the game's own painted key (art/redraws/wind_key/wind_key_chatgpt.png,
   saved as g4_key_sprite.png, 30 px, warmed) on the soldier's back at (1356, 586). g4_key_fixed.png is kept, not blended.
 - g5_sword: a blade cut off at a shield's edge -> its point striking the shield with sparks ("use" box: the blade only).
+
+## The owner's own fixes, polished (2026-12-03, replaces the three-circles pass)
+The owner disliked the g3/g4/g5 fixes; the painting went back to 0.38.332 (no mortar/smoke change, smoke left alone)
+and his own hand fixes (key on a Clock Soldier's back, the cut sword) were laid on, then ChatGPT polished each:
+h1_key (crop h1_key.png -> h1_key_fixed.png), h2_sword (h2_sword.png -> h2_sword_fixed.png); tight "use" boxes in
+boxes.json. g3_smoke and g5_sword were dropped from boxes.json.
