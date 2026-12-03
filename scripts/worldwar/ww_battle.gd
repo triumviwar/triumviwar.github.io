@@ -22,6 +22,12 @@ var me := ""                       # the player's side in this battle
 var slot_side := {}                # slot index -> "att" / "def"
 var brought := {}                  # "att" / "def" -> the units each side brought
 var done := false
+# ONLINE (WWNet, docs/ww_online.md): the war's room, this device's part ("" a hot-seat battle; "local" a person against a
+# computer on its own device; "host" / "guest" of an online match between two persons), the battle's id, its match code
+var net: WWNet = null
+var role := ""
+var bid := 0
+var _tries := 0
 
 
 static func map_for(biome: String, seed: int) -> String:
@@ -35,7 +41,8 @@ static func map_for(biome: String, seed: int) -> String:
 func make_cfg() -> Dictionary:
 	var af := String(battle["att_f"])
 	var df := String(battle["def_f"])
-	me = af if war.is_human(af) else df
+	if me == "":
+		me = af if war.is_human(af) else df
 	var foe := df if me == af else af
 	var lvl := war.who(foe)
 	if not ["easy", "normal", "hard"].has(lvl):
@@ -60,8 +67,9 @@ static func _colour(f: String) -> int:
 
 ## Start the battle (the war is saved first: a battle left by closing the game finds the war as it was).
 func begin(main: Node) -> void:
-	war.d["fighting"] = battle.duplicate(true)
-	war.save()
+	if net == null:
+		war.d["fighting"] = battle.duplicate(true)
+		war.save()
 	var cfg := make_cfg()
 	main.ww_battle = self
 	main.start(cfg)
@@ -111,6 +119,10 @@ func finish(g: Game, winner: int) -> Dictionary:
 	for t in 2:
 		by[slot_side[t]] = survivors(g, t)
 	var att_won := winner >= 0 and String(slot_side.get(winner, "")) == "att"
+	if net != null:
+		if role == "guest":
+			return {"text": Loc.t("The battle is over. The host carries the result onto the world map.")}
+		return net.report({"id": bid, "won": att_won, "au": by["att"], "du": by["def"]})
 	war.d.erase("fighting")
 	var res := war.apply_fought(battle, att_won, by["att"], by["def"])
 	war.save()
@@ -122,8 +134,74 @@ func leave() -> Dictionary:
 	if done:
 		return {}
 	done = true
+	if net != null:
+		return net.report({"id": bid, "left": true, "f": me})
 	war.d.erase("fighting")
 	var me_att := me == String(battle["att_f"])
 	var res := war.apply_result(battle, not me_att, 0.1, WWRules.LOSER_LOSS)
 	war.save()
 	return res
+
+
+# ------------------------------------------------------------------ online: a match between two persons (WWNet)
+
+## The online match of a battle between two persons: the side `me` hosts it (role "host": the room's code is the
+## battle's own, its seats locked to the two sides, it starts by itself when the other arrives; the armies are placed
+## here and reach the other device in the match's snapshots) or joins it (role "guest", trying again until the host's
+## room is open).
+func begin_match(main: Node) -> void:
+	var af := String(battle["att_f"])
+	var df := String(battle["def_f"])
+	var mh := String(battle.get("mhost", af))
+	var other := df if mh == af else af
+	brought["att"] = war.army(String(battle["att"]))["units"].duplicate()
+	var du := {}
+	for did in battle.get("defs", []):
+		for k in war.army(String(did)).get("units", {}):
+			du[k] = int(du.get(k, 0)) + int(war.army(String(did))["units"][k])
+	brought["def"] = du
+	# (the match host is slot 0: its own side; slot 1 the other)
+	slot_side = {0: "att" if mh == af else "def", 1: "def" if mh == af else "att"}
+	if role == "host":
+		var l := NetLobby.new()
+		main.add_child(l)
+		main.net_lobby = l
+		l.host(net.relay, String(battle["code"]))
+		l.map = map_for(war.biome_now(String(battle["region"])), int(battle.get("id", 0)) * 7919 + hash(String(battle["region"])))
+		l.mode = "1v1"
+		l.slots = [
+			{"who": "you", "faction": mh, "colour": _colour(mh), "side": 0, "peer": -1},
+			{"who": "remote", "faction": other, "colour": _colour(other), "side": 1, "peer": -1}]
+		l.tour_lock = true
+		l.changed.connect(func() -> void:
+			if not l.started and l.all_seated() and main.get("ww_battle") == null:
+				var cfg := l.make_cfg()
+				cfg["worldwar"] = true
+				main.ww_battle = self
+				main.start(cfg)
+				if main.game:
+					place_armies(main.game))
+	else:
+		_join(main)
+
+
+func _join(main: Node) -> void:
+	if done:
+		return
+	_tries += 1
+	var l := NetLobby.new()
+	main.add_child(l)
+	main.net_lobby = l
+	l.start_now.connect(func(cfg: Dictionary) -> void:
+		cfg["worldwar"] = true
+		main.ww_battle = self
+		main.start(cfg))
+	l.failed.connect(func(_why: String) -> void:
+		# (the other device's room may not be open yet: again in a moment, for about half a minute)
+		if l.started or done or _tries > 20:
+			return
+		if main.net_lobby == l:
+			main.net_lobby = null
+		l.dispose()
+		main.get_tree().create_timer(1.5, true, false, true).timeout.connect(func() -> void: _join(main)))
+	l.join(net.relay, String(battle["code"]))

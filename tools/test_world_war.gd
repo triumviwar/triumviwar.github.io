@@ -601,10 +601,10 @@ func _menu() -> void:
 
 ## Every text of the mode has its pt and es lines (the strings in Loc.t("...") and the buttons' and headings' words).
 func _texts() -> void:
-	var re := RegEx.create_from_string("(?:Loc\\.t\\(|_button\\(|heading\\(|UiStyle\\.text\\()\"((?:[^\"\\\\]|\\\\.)+)\"")
+	var re := RegEx.create_from_string("(?:Loc\\.t\\(|_button\\(|heading\\(|UiStyle\\.text\\(|_text\\()\"((?:[^\"\\\\]|\\\\.)+)\"")
 	var re2 := RegEx.create_from_string("\"(?:name|gift)\": \"((?:[^\"\\\\]|\\\\.)+)\"")
 	var keys := {}
-	for fn in ["ww_page.gd", "ww_war.gd", "ww_rules.gd", "ww_map.gd", "ww_battle.gd"]:
+	for fn in ["ww_page.gd", "ww_war.gd", "ww_rules.gd", "ww_map.gd", "ww_battle.gd", "ww_online.gd", "ww_net.gd"]:
 		var src := FileAccess.get_file_as_string("res://scripts/worldwar/" + fn)
 		for m in re.search_all(src):
 			keys[m.get_string(1).c_unescape()] = true
@@ -619,7 +619,7 @@ func _texts() -> void:
 					var k := m.get_string(1)
 					if k.contains(" ") and k.strip_edges() != "" and not k.begins_with("res:") and not k.begins_with("user:"):
 						keys[k.c_unescape()] = true
-	for k in WWPage.WHO_LABEL.values() + WWPage.WIN_LABEL.values() + WWPage.BIOME_WORDS.values() + WWRules.NAME.values() + WWRules.UNIT_NAME.values() + WWRules.SEASONS:
+	for k in WWOnline.WHO_LABEL.values() + WWPage.WHO_LABEL.values() + WWPage.WIN_LABEL.values() + WWPage.BIOME_WORDS.values() + WWRules.NAME.values() + WWRules.UNIT_NAME.values() + WWRules.SEASONS:
 		keys[k] = true
 	for it in WWPage.HELP:
 		keys[it[0]] = true

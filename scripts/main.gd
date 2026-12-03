@@ -365,7 +365,7 @@ func show_crash(report: String) -> void:
 ##   PLAY opens      CONTINUE (with a save, first)  TUTORIAL  CAMPAIGN ›  SKIRMISH (primary)  WORLD WAR ›  TOURNAMENTS / BACK
 ##   CAMPAIGN ›      PLAY ALONE (primary)  HOST WITH A FRIEND (the campaign in friend mode: CampaignMenu.friend)
 ##                   JOIN A FRIEND (the rooms page) / BACK (to PLAY)
-##   WORLD WAR ›     ON THIS DEVICE (primary; hot-seat too)  ONLINE (greyed "Coming soon" until WWNet exists) / BACK
+##   WORLD WAR ›     ON THIS DEVICE (primary; hot-seat too)  ONLINE (friends on other devices: WWOnline, WWNet) / BACK
 ##   MULTIPLAYER     RANKED (greyed, "Coming soon", until this device can sign in: Identity.available())  UNRANKED (the
 ##                   rooms page: host a room, join by code; links to the campaign together and online tournaments) / BACK
 ##   EXTRAS          REPLAYS  EDITOR  ACHIEVEMENTS / BACK
@@ -566,7 +566,7 @@ const MENU_TIPS := {
 	"g_ww": "A war over the whole world map, season by season: on this device (alone or taking turns), or online.",
 	"camp_host": "Pick a mission and host it online: your friend joins with the room code, on your side (co-op) or against you (versus).",
 	"camp_join": "Join a friend's campaign room with the code they give you.",
-	"ww_online": "The world war with friends on other devices. Coming soon.",
+	"ww_online": "The world war with friends on other devices: host a war and tell them its code, or join a friend's.",
 	"tutorial": "Learn to play step by step: the basics, then each faction (the Crown, the Clockwork, the Brood), then an easy practice game.",
 	"campaign": "The story told by the King: missions on three storylines, played alone, with a friend, or against a friend from the other side. Choices carry forward.",
 	"skirmish": "A single match on any map against the computer or with computer allies: up to four players, any factions, any level from EASY to BRUTAL.",
@@ -616,12 +616,7 @@ func _menu_button(id: String, save: Dictionary, pc: bool) -> Button:
 		"camp_join":
 			b = _button("JOIN A FRIEND", func() -> void: show_online())
 		"ww_online":
-			b = _button("ONLINE", func() -> void: pass)
-			if not ResourceLoader.exists("res://scripts/worldwar/ww_net.gd"):
-				b.text = Loc.t("ONLINE") + "\n" + Loc.t("Coming soon")
-				b.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
-				b.disabled = true
-				b.set_meta("fs", 17 if pc else 19)
+			b = _button("ONLINE", func() -> void: WWOnline.open_page(self))      # (the world war with friends: scripts/worldwar/ww_net.gd, docs/ww_online.md)
 		"tutorial":
 			b = _button("TUTORIAL", func() -> void: show_tutorial())
 		"campaign":
@@ -3956,6 +3951,9 @@ func _tour_next_quick(tid: String) -> void:
 ## THE WORLD WAR (scripts/worldwar/): a battle fought on the field is over (or left): back to the war's map with
 ## the result. No skirmish save is kept for it.
 var ww_battle: WWBattle = null
+## THE WORLD WAR ONLINE (scripts/worldwar/ww_net.gd, docs/ww_online.md): the war's room, kept here so it stays open
+## while one of its battles is played.
+var ww_net: WWNet = null
 
 
 func _ww_back(res: Dictionary) -> void:
@@ -3968,9 +3966,15 @@ func _ww_back(res: Dictionary) -> void:
 	if game:
 		game.queue_free()
 		game = null
+	if net_lobby:
+		net_lobby.dispose()          # (an online battle's match room: docs/ww_online.md)
+		net_lobby = null
 	SaveGame.clear()
 	Game._tex_cache.clear()
-	WWPage.show_war(self, b.war, String(res.get("text", "")))
+	var w := b.war
+	if ww_net and is_instance_valid(ww_net) and ww_net.war:
+		w = ww_net.war              # (online: the host's war, or a guest's newest copy of it)
+	WWPage.show_war(self, w, String(res.get("text", "")))
 
 
 ## The battle report over the finished match (a campaign mission's end screen opens it on request).

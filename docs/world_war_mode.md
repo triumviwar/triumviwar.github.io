@@ -268,13 +268,13 @@ first enemy, unrest grows with size). Wars between computers mostly end at the l
 14. THE REGIONS: 60, named in English with pt/es names; Nuremberg and Fürth are one region; Rome, Paris, Lisbon, Nuremberg,
     Constantinople, Egypt, Luanda, the Cape, Goa, Canton, Nagasaki, Virginia, New Spain, the Amazon, Rio are the key ones.
 15. A WAR ALWAYS HAS A LAST SEASON (48 by default; "none" can be chosen): computers' wars rarely end by conquest alone.
-16. NO ONLINE yet (hot-seat only): it would need the war's state shared between the friends' devices and a battle's
-    survivors agreed by both.
+16. NO ONLINE at first (hot-seat only). Since job ww-online: PLAY > WORLD WAR > ONLINE, docs/ww_online.md (the host's
+    game holds the war, guests send orders, FIGHT IT between two persons is an online match).
 17. The computers' wait between marches is 0.18 s (a three-side turn takes a few seconds); there is no "skip" button.
 18. The skirmish maps per land are hand-picked from the 1v1 maps (no jungle 1v1 map: the marsh and glow-wood maps stand in).
 
 ## What is left
-- ONLINE world wars (two devices, a battle fought online between two players).
+- ONLINE world wars: built (job ww-online, docs/ww_online.md).
 - Pictures made for the mode: the map is the code's; the painted world sheet could take its regions once it covers Asia.
 - More seasonal events with stills (a plague, the council in Rome, a fleet lost) and the campaign's people in them.
 - A battle between two players on one device (now decided at once).

@@ -1,0 +1,215 @@
+# THE WORLD WAR ONLINE (scripts/worldwar/ww_online.gd, ww_net.gd, docs/ww_online.md): the ONLINE page, the war's
+# room, the online war's hints and questions. Names as in 82_world_war.txt: the Brood = a Ninhada / la Nidada;
+# the Clockwork = o Mecanismo / el Mecanismo.
+
+> WORLD WAR ONLINE
+pt GUERRA MUNDIAL ONLINE
+es GUERRA MUNDIAL EN LÍNEA
+
+> Play one world war with friends on other devices, each of you a side. One of you hosts: the war is kept on the host's device and goes on when you meet again. The others join with the room's code. Turns go one side after another; you watch the others' marches on your own map.
+pt Joguem uma guerra mundial com amigos em outros aparelhos, cada um com um lado. Um de vocês cria a sala: a guerra fica guardada no aparelho de quem criou e continua quando vocês se encontrarem de novo. Os outros entram com o código da sala. Os turnos vão de um lado para o outro; você vê as marchas dos outros no seu próprio mapa.
+es Jugad una guerra mundial con amigos en otros dispositivos, cada uno con un bando. Uno de vosotros crea la sala: la guerra se guarda en el dispositivo del anfitrión y sigue cuando volváis a reuniros. Los demás entran con el código de la sala. Los turnos van de un bando a otro; ves las marchas de los demás en tu propio mapa.
+
+> Your name (your friends see it)
+pt Seu nome (seus amigos veem)
+es Tu nombre (lo ven tus amigos)
+
+> HOST A WAR
+pt CRIAR UMA GUERRA
+es CREAR UNA GUERRA
+
+> A PERSON
+pt UMA PESSOA
+es UNA PERSONA
+
+> a person
+pt uma pessoa
+es una persona
+
+> YOUR SIDE
+pt SEU LADO
+es TU BANDO
+
+> A PERSON is a friend's side (or yours): two or three people. The others are computers, played on the host's device.
+pt UMA PESSOA é o lado de um amigo (ou o seu): duas ou três pessoas. Os outros são computadores, jogados no aparelho de quem criou a sala.
+es UNA PERSONA es el bando de un amigo (o el tuyo): dos o tres personas. Los demás son máquinas, jugadas en el dispositivo del anfitrión.
+
+> HOST THIS WAR
+pt CRIAR ESTA GUERRA
+es CREAR ESTA GUERRA
+
+> An online war needs at least two people: make a second side A PERSON.
+pt Uma guerra online precisa de pelo menos duas pessoas: faça de um segundo lado UMA PESSOA.
+es Una guerra en línea necesita al menos dos personas: haz que un segundo bando sea UNA PERSONA.
+
+> JOIN A FRIEND'S WAR
+pt ENTRAR NA GUERRA DE UM AMIGO
+es UNIRSE A LA GUERRA DE UN AMIGO
+
+> Type the code your friend gave you.
+pt Digite o código que seu amigo deu.
+es Escribe el código que te dio tu amigo.
+
+> YOUR ONLINE WARS (you host them)
+pt SUAS GUERRAS ONLINE (você é o anfitrião)
+es TUS GUERRAS EN LÍNEA (eres el anfitrión)
+
+> HOST AGAIN
+pt CRIAR DE NOVO
+es CREAR DE NUEVO
+
+> THE WAR'S ROOM
+pt A SALA DA GUERRA
+es LA SALA DE LA GUERRA
+
+> ROOM CODE: %s
+pt CÓDIGO DA SALA: %s
+es CÓDIGO DE LA SALA: %s
+
+> A war hosted before: %s, season %d. Each friend sits at their old side by their name.
+pt Uma guerra criada antes: %s, estação %d. Cada amigo volta ao seu lado de antes pelo nome.
+es Una guerra creada antes: %s, estación %d. Cada amigo vuelve a su bando de antes por su nombre.
+
+> a friend
+pt um amigo
+es un amigo
+
+> %s (not here yet)
+pt %s (ainda não chegou)
+es %s (aún no ha llegado)
+
+> waiting for a player
+pt esperando um jogador
+es esperando a un jugador
+
+> TAKE THIS SIDE
+pt PEGAR ESTE LADO
+es TOMAR ESTE BANDO
+
+> GO ON WITH THE WAR
+pt CONTINUAR A GUERRA
+es SEGUIR CON LA GUERRA
+
+> Waiting for every person's side to have its player. Tell your friends the code.
+pt Esperando que cada lado de uma pessoa tenha o seu jogador. Diga o código aos seus amigos.
+es Esperando a que cada bando de una persona tenga su jugador. Di el código a tus amigos.
+
+> Not everyone is back yet. You may go on: an absent friend's side waits for them on its turn.
+pt Nem todos voltaram ainda. Você pode continuar: o lado de um amigo ausente espera por ele no seu turno.
+es Aún no han vuelto todos. Puedes seguir: el bando de un amigo ausente le espera en su turno.
+
+> The host starts the war. Keep this page open.
+pt Quem criou a sala começa a guerra. Deixe esta página aberta.
+es El anfitrión empieza la guerra. Deja esta página abierta.
+
+> Every person's side needs its player first.
+pt Cada lado de uma pessoa precisa do seu jogador antes.
+es Cada bando de una persona necesita antes a su jugador.
+
+> Opening the room...
+pt Abrindo a sala...
+es Abriendo la sala...
+
+> Joining the room...
+pt Entrando na sala...
+es Entrando en la sala...
+
+> Room %s is open. Tell your friends the code.
+pt A sala %s está aberta. Diga o código aos seus amigos.
+es La sala %s está abierta. Di el código a tus amigos.
+
+> %s left the room.
+pt %s saiu da sala.
+es %s salió de la sala.
+
+> %s joined.
+pt %s entrou.
+es %s entró.
+
+> In the room. The host starts the war.
+pt Na sala. Quem criou começa a guerra.
+es En la sala. El anfitrión empieza la guerra.
+
+> In the room. Pick a free side.
+pt Na sala. Escolha um lado livre.
+es En la sala. Elige un bando libre.
+
+> That side is taken.
+pt Esse lado já tem jogador.
+es Ese bando ya tiene jugador.
+
+> Wait: the host is in a battle.
+pt Espere: o anfitrião está numa batalha.
+es Espera: el anfitrión está en una batalla.
+
+> Not your turn now.
+pt Não é o seu turno agora.
+es Ahora no es tu turno.
+
+> %s is played by the computer from now on.
+pt %s passa a ser jogado pelo computador.
+es %s pasa a jugarlo la máquina.
+
+> The battle is over. The host carries the result onto the world map.
+pt A batalha acabou. O anfitrião leva o resultado para o mapa do mundo.
+es La batalla ha terminado. El anfitrión lleva el resultado al mapa del mundo.
+
+> The battle of %s is being fought (%s against %s). The war waits for its end.
+pt A batalha de %s está sendo travada (%s contra %s). A guerra espera o seu fim.
+es Se libra la batalla de %s (%s contra %s). La guerra espera a que termine.
+
+> the free militia
+pt a milícia livre
+es la milicia libre
+
+> Waiting for %s to answer the battle question.
+pt Esperando %s responder à pergunta da batalha.
+es Esperando a que %s responda a la pregunta de la batalla.
+
+> %s is playing their turn. Watch the map.
+pt %s está jogando o seu turno. Acompanhe no mapa.
+es %s está jugando su turno. Míralo en el mapa.
+
+> %s has left the room. Their side waits for them.
+pt %s saiu da sala. O lado dele espera por ele.
+es %s salió de la sala. Su bando le espera.
+
+> Leave the war? Your side waits for you: join the host's room again with its code to go on.
+pt Sair da guerra? O seu lado espera por você: entre de novo na sala do anfitrião com o código para continuar.
+es ¿Salir de la guerra? Tu bando te espera: vuelve a entrar en la sala del anfitrión con su código para seguir.
+
+> Save the war and close its room? Your friends go back to their menus; host it again later from ONLINE and they join with the new code.
+pt Salvar a guerra e fechar a sala? Seus amigos voltam para os menus; crie de novo depois em ONLINE e eles entram com o novo código.
+es ¿Guardar la guerra y cerrar su sala? Tus amigos vuelven a sus menús; créala de nuevo luego desde EN LÍNEA y entran con el nuevo código.
+
+> %s IS AWAY
+pt %s NÃO ESTÁ
+es %s NO ESTÁ
+
+> It is their turn, but they are not in the room. The war waits for them: tell them the room's code (%s) to come back.
+pt É o turno dele, mas ele não está na sala. A guerra espera por ele: passe o código da sala (%s) para ele voltar.
+es Es su turno, pero no está en la sala. La guerra le espera: dale el código de la sala (%s) para que vuelva.
+
+> Or the computer plays their side from now on (Normal).
+pt Ou o computador joga o lado dele daqui em diante (Normal).
+es O la máquina juega su bando a partir de ahora (Normal).
+
+> HAND TO THE COMPUTER
+pt PASSAR AO COMPUTADOR
+es DÁRSELO A LA MÁQUINA
+
+> To the battlefield: the battle of %s starts when both players are there.
+pt Para o campo de batalha: a batalha de %s começa quando os dois jogadores estiverem lá.
+es Al campo de batalla: la batalla de %s empieza cuando estén los dos jugadores.
+
+> THE WAR'S ROOM CLOSED
+pt A SALA DA GUERRA FECHOU
+es LA SALA DE LA GUERRA SE CERRÓ
+
+> The war is kept on the host's device. When the host opens its room again, join with the new code: you sit at your side again.
+pt A guerra fica guardada no aparelho do anfitrião. Quando ele abrir a sala de novo, entre com o novo código: você volta ao seu lado.
+es La guerra se guarda en el dispositivo del anfitrión. Cuando vuelva a abrir su sala, entra con el nuevo código: vuelves a tu bando.
+
+> The world war with friends on other devices: host a war and tell them its code, or join a friend's.
+pt A guerra mundial com amigos em outros aparelhos: crie uma guerra e passe o código, ou entre na de um amigo.
+es La guerra mundial con amigos en otros dispositivos: crea una guerra y diles su código, o únete a la de un amigo.
