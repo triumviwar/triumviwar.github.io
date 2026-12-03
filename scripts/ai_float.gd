@@ -105,10 +105,12 @@ static func tick(ai) -> void:
 	var made := _fill(ai, st, free, floor_)
 	free -= made
 	var prods := _producers(ai)
-	var busy: bool = not prods.is_empty() and prods.all(func(b) -> bool: return not (b.queue as Array).is_empty() or not b.built)
+	var basic: String = BASIC.get(g.faction_of(ai.team), "")
+	var mains: Array = prods.filter(func(b) -> bool: return b.kind == basic)      # (the soldiers' buildings the rule fills)
+	var busy: bool = not mains.is_empty() and mains.all(func(b) -> bool: return not (b.queue as Array).is_empty() or not b.built)
 	var grows: bool = hist.size() >= 2 and bank > int(hist[0][1]) and g.clock - float(hist[0][0]) >= GROW_T * 0.8
 	if busy and grows and free > floor_:
-		_more_producers(ai, st, prods)
+		_more_producers(ai, st, prods, free > 2 * lvl)
 	_supply_ahead(ai, st, prods.size())
 	if made > 0 and g.mlog and g.clock - float(st.get("said", -99.0)) > 30.0:
 		st["said"] = g.clock
@@ -176,8 +178,9 @@ static func _pick(ai, b, counts: Dictionary) -> String:
 		if g.faction_of(ai.team) == "crown" and int(u.get("range", 0)) > 0 and not u.get("needs_horse", false) and ai._res2() < 20.0:
 			continue          # (a musket man with no powder in the bank comes out with the bayonet only)
 		var price: Array = g.unit_price(ai.team, k)
-		if Defs.tension_cost(u) > 0 and g.tension(ai.team) < float(price[1]) + 20.0:
-			continue
+		if Defs.tension_cost(u) > 0:
+			continue          # (the Clockwork's Tension is its plan's own (Swifts and Owls, Springers, the heavy machines): the
+			                  # float is cogs, and the first measured round's Swifts from the Aviaries ate the Owl raids' Tension)
 		if int(price[1]) > 0 and Defs.tension_cost(u) <= 0 and g.faction_of(ai.team) != "clockwork" and ai._res2() < float(price[1]):
 			continue
 		var n := int(counts.get(k, 0))
@@ -190,23 +193,40 @@ static func _pick(ai, b, counts: Dictionary) -> String:
 	return best if bn > 0 else cheap
 
 
-## Step 2: another producer of its usual kind (the one it has most of) when every one is busy and the bank still grows.
-static func _more_producers(ai, st: Dictionary, prods: Array) -> void:
+## Step 2: another producer when every one is busy and the bank still grows: the faction's own soldiers' building (the
+## Crown's Barracks, the Clockwork's Light Works: what the float is spent on), or for the Clockwork short of Tension with
+## a Clocktower that has no Mainspring yet, a Mainspring (its cogs pile up because its plan waits on Tension: the owner's
+## replay, "waits on Tension with 1,093 cogs free").
+const BASIC := {"crown": "barracks", "clockwork": "movement_works"}
+
+
+static func _more_producers(ai, st: Dictionary, prods: Array, rich := false) -> void:
 	var g = ai.game
-	if g.clock - float(st["built_t"]) < BUILD_GAP:
+	# (rich: over twice the level, two may go up at once, one every BUILD_GAP / 2 s: one Light Works trains a Clock
+	# Soldier in 15 s, 280 cogs a minute, against an income of 1,000 and more)
+	if g.clock - float(st["built_t"]) < (BUILD_GAP * 0.5 if rich else BUILD_GAP):
 		return
-	var by := {}
+	var going := 0
 	for b in prods:
 		if not b.built:
-			return          # (one going up already)
-		by[b.kind] = int(by.get(b.kind, 0)) + 1
-	var kind := ""
+			going += 1
+	if going >= (2 if rich else 1):
+		return          # (one going up already; two when rich)
+	var fac: String = g.faction_of(ai.team)
+	if fac == "clockwork" and g.tension(ai.team) < 150.0 and g.econ_count(ai.team, "mainspring") < g.econ_limit(ai.team, "mainspring") \
+			and not ai._busy_building("mainspring"):
+		st["built_t"] = g.clock
+		ai._construct("mainspring")
+		st["built"] = int(st["built"]) + 1
+		if g.mlog:
+			g.mlog.add("%s float: cogs pile up while Tension is short: a Mainspring" % g.mlog.who(ai.team))
+		return
+	var kind: String = BASIC.get(fac, "")
 	var most := 0
-	for k in by:
-		if int(by[k]) > most:
-			most = int(by[k])
-			kind = k
-	if kind == "" or most >= int(PROD_CAP.get(kind, 6)):
+	for b in prods:
+		if b.kind == kind:
+			most += 1
+	if kind == "" or most == 0 or most >= int(PROD_CAP.get(kind, 6)):
 		return
 	if g.supply_used(ai.team) >= g.max_supply(ai.team) - 4:
 		return          # (at the real cap more production would stand idle)
