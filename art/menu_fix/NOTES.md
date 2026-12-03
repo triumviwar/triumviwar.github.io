@@ -48,3 +48,5 @@ The owner disliked the g3/g4/g5 fixes; the painting went back to 0.38.332 (no mo
 and his own hand fixes (key on a Clock Soldier's back, the cut sword) were laid on, then ChatGPT polished each:
 h1_key (crop h1_key.png -> h1_key_fixed.png), h2_sword (h2_sword.png -> h2_sword_fixed.png); tight "use" boxes in
 boxes.json. g3_smoke and g5_sword were dropped from boxes.json.
+- 2026-12-03 later: ChatGPT had also added a big key sticking out of the next soldier's shoulder (not wanted); h1_key's use
+  box is now only the red back with the owner's small key ([1332,603,1360,638]). Rebuilt from v0.38.332 + his edits.

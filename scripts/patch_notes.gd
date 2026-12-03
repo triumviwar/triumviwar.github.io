@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.335", "items": [
+		"Main menu painting: the big wind-up key on a soldier's shoulder is gone; only the small key on the back stays.",
+	]},
 	{"v": "0.38.334", "items": [
 		"Main menu painting: the owner's own wind-up key and sword fixes, polished; the smoke change was taken back.",
 	]},
