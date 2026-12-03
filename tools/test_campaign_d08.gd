@@ -224,8 +224,9 @@ func _data() -> void:
 	for k in m["stills"]:
 		check("still %s is in" % k, ResourceLoader.exists(String(m["stills"][k]["image"])))
 	var sw: Dictionary = (m["teams"] as Array).filter(func(t): return String(t["id"]) == "swarm")[0]
-	check("THE ROSTER LADDER B6: BIGGER CLUTCH, PACK HUNT, QUICK ROOTS on the swarm, all NEW",
-		(sw["roster"]["new"] as Array) == ["nb_clutch_raptor", "nb_pack_hunt", "nb_quick_roots"]
+	check("THE ROSTER LADDER B6 (campaign-units-earlier): THE STORM CHALLENGER, UPDRAFT, PACK HUNT on the swarm, all NEW",
+		(sw["roster"]["new"] as Array) == ["storm_challenger", "nb_updraft", "nb_pack_hunt"]
+		and not (sw["roster"]["allow"] as Array).has("nb_quick_roots") and not (sw["roster"]["allow"] as Array).has("nb_clutch_raptor")
 		and (sw["roster"]["allow"] as Array).has("stage3") and not (sw["roster"]["allow"] as Array).has("mist_toad"))
 	var ba: Dictionary = (m["teams"] as Array).filter(func(t): return String(t["id"]) == "barra")[0]
 	check("the Barra is not bound by the ladder (its story's deny only)", not (ba["roster"] as Dictionary).has("allow"))
@@ -345,7 +346,9 @@ func _part2() -> void:
 	_walk(g, p2 + 105.0 + 1.0)
 	check("wave 2: over both shallows, her two Raptors in it (she is rooted)", r.fired.has("wave_2") and r.tagged("w2s").size() >= 6
 		and r.tagged("w2m").size() >= 3, "%d %d" % [r.tagged("w2s").size(), r.tagged("w2m").size()])
-	_walk(g, p2 + 105.0 + 8.0)
+	_walk(g, p2 + 165.0 + 8.0)
+	check("wave 3: Storm Challengers fly straight over the river at the bluff (said plainly)", r.tagged("w3a").size() >= 1
+		and r.tagged("w3a").all(func(u): return u.kind == "storm_challenger") and _said(r, "n_storm"), str(r.tagged("w3a").size()))
 	check("... they cross (a route through the shallows)", r.fired.has("wave_2_go") and r.tagged("w2s").any(func(u): return u.order in ["amove", "move", "attack"]),
 		str(r.tagged("w2s").map(func(u): return u.order)))
 
@@ -430,10 +433,13 @@ func _mirror() -> void:
 	var r := g.mission
 	check("the swarm picked: its team is the player's, the Barra scripted", g.human == r.team_index("swarm"))
 	_walk(g, 4.0)
-	check("two forward Mothers, the Sires, grubs, raiders; the first rooted", r.tagged("fwd").size() == 2 and r.tagged("sires").size() == 2
+	check("two forward Mothers, the Sires (the Storm Sire too), grubs, raiders; the first rooted", r.tagged("fwd").size() == 2 and r.tagged("sires").size() == 3
 		and r.tagged("grubs").size() == 4 and r.tagged("raiders").size() == 8)
 	check("the swarm's objectives and the floods' clock; the Barra's hidden from it", r.obj.get("s_barra", "") == "active" and r.clocks.has("floods")
 		and r.obj.get("bluff", "") != "active")
+	_walk(g, 26.0)
+	check("THE STORM CHALLENGER (NEW B6): the Storm Sire, two Hatchlings to MATURE, said plainly", r.tagged("storm_sire").size() == 1
+		and r.tagged("young_flyers").size() == 2 and _said(r, "n_s_storm") and _said(r, "new_storm_challenger"))
 	_walk(g, 40.0)
 	check("the scripted Barra: the column goes up the trail, Nazaré's people walk to the canoes", r.fired.has("sb_column") and r.fired.has("self_g_chapel"))
 	var fm: Array = r.tagged("fwd_m")

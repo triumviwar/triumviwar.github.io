@@ -165,6 +165,9 @@ units = [
      "tags": ["fwd", "mothers"], "fixed": True, "if": SWARM},
     {"team": "swarm", "kind": "tyrannosaur", "count": 1, "at": "sire_spot", "tag": "sires", "fixed": True, "if": SWARM},
     {"team": "swarm", "kind": "dilophosaurus", "count": 1, "at": "venom_spot", "tag": "sires", "fixed": True, "if": SWARM},
+    # (campaign-units-earlier, NEW B6: THE STORM CHALLENGER and UPDRAFT: the Storm Sire rooted by her, two Hatchlings to MATURE)
+    {"team": "swarm", "kind": "pterodactyl", "count": 1, "at": "venom_spot", "tag": "sires", "tags": ["storm_sire"], "fixed": True, "if": SWARM},
+    {"team": "swarm", "kind": "hatchlings", "count": 2, "at": "fb_n", "tag": "young_flyers", "fixed": True, "if": SWARM},
     {"team": "swarm", "kind": "mound_turtle", "count": 1, "at": "turtle_spot", "tag": "turtles", "fixed": True, "if": SWARM},
     {"team": "swarm", "kind": "grub", "count": 4, "at": "fb_n", "tag": "grubs", "fixed": True, "if": SWARM},
     {"team": "swarm", "kind": "raptor", "count": 4, "at": "fb_n", "tag": "raiders", "fixed": True, "if": SWARM},
@@ -433,6 +436,12 @@ line("n_fwd_dead", "narrator", "A forward Mother is dead before she could root. 
 line("v_fwd_dead", "valadares", "Good. Back over the water before the next wave.", "Bom. De volta pela água antes da próxima vaga.",
      "Bien. De vuelta por el agua antes de la próxima oleada.", BA)
 line("n_wave", "narrator", "A wave is coming over the shallows.", "Uma vaga atravessa os baixios.", "Una oleada cruza los bajíos.", BA)
+# (campaign-units-earlier: the swarm's flyers over the river, the Storm Challengers: they need no shallows)
+line("n_storm", "narrator", "Flyers over the river, straight at the bluff: Storm Challengers, the grown young of the flying Sire. They need no shallows. Muskets up; the guns' canister reaches them too.",
+     "Voadores por cima do rio, direitos ao alto: Desafiantes da Tempestade, as crias crescidas do Sire voador. Não precisam de baixios. Mosquetes para cima; a metralha dos canhões também os alcança.",
+     "Voladores por encima del río, derechos al alto: Retadores de la Tormenta, las crías crecidas del Señor volador. No necesitan bajíos. Mosquetes arriba; la metralla de los cañones también los alcanza.", BA)
+line("v_storm", "valadares", "On the plateau the flyers were small. These have grown.", "No planalto os voadores eram pequenos. Estes cresceram.",
+     "En la meseta los voladores eran pequeños. Estos han crecido.", BA)
 line("s_quarter", "sergeant", "A house in the lower town is burning, Senhor!", "Está a arder uma casa na cidade baixa, Senhor!",
      "¡Arde una casa en la ciudad baja, señor!", BA)
 line("v_mend", "valadares", "Labourers to the palisade. Mend what they break.", "Trabalhadores para a paliçada. Consertem o que eles partem.",
@@ -494,6 +503,9 @@ line("n_s1", "narrator", "Your forward Mother is rooted across the rapids from N
 line("n_s2", "narrator", "Your second Mother waits on the far bank's middle. Walk her south and root her opposite the Barra.",
      "A sua segunda Mãe espera no meio da outra margem. Leve-a para sul e enraíze-a em frente da Barra.",
      "Tu segunda Madre espera en el medio de la otra orilla. Llévala al sur y enraízala frente a la Barra.", SW)
+line("n_s_storm", "narrator", "THE STORM CHALLENGER: the Storm Sire is rooted by your Mother. Pick a Hatchling and MATURE it: it moults into a Storm Challenger, a flyer that bites the ground too. It needs no shallows: it flies straight over the river at the guns. UPDRAFT, on the Storm Sire's card, makes every flyer faster.",
+     "O DESAFIANTE DA TEMPESTADE: o Sire da Tempestade está enraizado junto à sua Mãe. Escolha um Filhote e faça-o AMADURECER: muda de pele e vira um Desafiante da Tempestade, um voador que também morde em terra. Não precisa de baixios: voa direito por cima do rio até aos canhões. A CORRENTE ASCENDENTE, no painel do Sire da Tempestade, torna todos os voadores mais rápidos.",
+     "EL RETADOR DE LA TORMENTA: el Señor de la Tormenta está enraizado junto a tu Madre. Elige una Cría y hazla MADURAR: muda la piel en un Retador de la Tormenta, un volador que también muerde en tierra. No necesita bajíos: vuela derecho por encima del río hasta los cañones. La CORRIENTE ASCENDENTE, en el panel del Señor de la Tormenta, hace más rápidos a todos los voladores.", SW)
 line("n_s_canoes", "narrator", "Nazaré's people reach the canoes and are gone down the river.", "A gente de Nazaré chega às canoas e desce o rio.",
      "La gente de Nazaré llega a las canoas y baja por el río.", SW)
 line("n_s_root", "narrator", "A Mother roots opposite the Barra. Her swamp reaches the water.", "Uma Mãe enraíza em frente da Barra. O pântano dela chega à água.",
@@ -598,14 +610,16 @@ ROUTE = {
     "s": ["s_w", "ford_s", "s_e", "west_gate", "bluff_mid"],
     "m": ["mid_w", "ford_mid", "landing_mid", "trail_s", "north_gate", "bluff_mid"],
 }
-STAGE = {"s": "fb_s", "m": "fb_m"}
+STAGE = {"s": "fb_s", "m": "fb_m", "a": "fb_s"}    # ("a": the swarm's flyers, straight over the river at the bluff)
 WAVES = [
     [("raptor", 3, "s", None), ("raptor", 1, "s", NOT_BN_FEW), ("spitter", 1, "s", None)],
     [("raptor", 3, "m", None), ("raptor", 2, "s", None), ("spitter", 2, "s", NOT_BURNED_CLUTCH)],
-    [("raptor", 4, "s", None), ("raptor", 1, "s", NOT_BN_FEW), ("spitter", 2, "s", None), ("tyrant_challenger", 1, "s", None)],
-    [("raptor", 4, "m", None), ("venom_challenger", 1, "m", None), ("raptor", 3, "s", NOT_BURNED_CLUTCH), ("spitter", 2, "s", None)],
+    [("raptor", 4, "s", None), ("raptor", 1, "s", NOT_BN_FEW), ("spitter", 2, "s", None), ("tyrant_challenger", 1, "s", None),
+     ("storm_challenger", 1, "a", None)],
+    [("raptor", 4, "m", None), ("venom_challenger", 1, "m", None), ("raptor", 3, "s", NOT_BURNED_CLUTCH), ("spitter", 2, "s", None),
+     ("storm_challenger", 1, "a", NOT_BN_FEW)],
     [("raptor", 5, "s", None), ("raptor", 1, "s", NOT_BN_FEW), ("spitter", 3, "s", None), ("tyrant_challenger", 1, "s", None),
-     ("raptor", 3, "m", None)],
+     ("raptor", 3, "m", None), ("storm_challenger", 2, "a", None)],
 ]
 
 
@@ -628,6 +642,9 @@ def wave_triggers(i, at, rows):
     go = []
     for f in ("s", "m"):
         go.append({"order": {"tag": "w%d%s" % (i + 1, f), "do": "route", "route": ROUTE[f], "attack": True, "name": "w%d%s" % (i + 1, f)}})
+    if any(r[2] == "a" for r in rows):
+        # (the flyers: straight over the river at the bluff, no shallows)
+        go.append({"order": {"tag": "w%da" % (i + 1), "do": "attack", "to": "bluff_mid"}})
     go.append({"ping": {"area": "ford_s"}})
     if any(r[2] == "m" for r in rows):
         go.append({"ping": {"area": "ford_mid"}})
@@ -635,6 +652,7 @@ def wave_triggers(i, at, rows):
     # (stragglers that stand about: pushed on to the bluff)
     out.append({"id": wid + "_push", "when": {"all": [{"fired": wid + "_go"}, LIVE]}, "delay": 40, "every": 15, "times": 6, "do": [
         {"order": {"tag": "w%ds" % (i + 1), "do": "attack", "to": "bluff_mid", "idle": True}},
+        {"order": {"tag": "w%da" % (i + 1), "do": "attack", "to": "bluff_mid", "idle": True}},
         {"order": {"tag": "w%dm" % (i + 1), "do": "attack", "to": "bluff_mid", "idle": True}}]})
     return out
 
@@ -683,6 +701,11 @@ TR_ += [
     {"id": "intro_sealed", "when": {"all": [{"time": 12}, BARRA, WITHHELD]}, "do": [{"say": ["v_sealed"]}]},
     {"id": "intro_party", "when": {"all": [{"time": 34}, BARRA, PARTY_FEW, P1]}, "do": [{"say": ["b_party_few"]}]},
     {"id": "intro_s", "when": {"all": [{"time": 1.5}, SWARM]}, "do": [{"say": ["n_s1", "n_s2"]}, {"ping": {"area": "fb_s"}}, {"ping": {"area": "nazare"}}]},
+    # (campaign-units-earlier, NEW B6: THE STORM CHALLENGER said plainly once the NEW cards are read)
+    {"id": "storm_s", "when": {"all": [{"time": 24}, SWARM]}, "do": [{"say": ["n_s_storm"]}, {"ping": {"tag": "young_flyers"}}]},
+    # (the Barra: the first flyers over the river)
+    {"id": "storm_b", "when": {"all": [{"count": {"kind": "storm_challenger", "team": "swarm", "at_least": 1}}, SOLO_B, LIVE]}, "delay": 4, "do": [
+        {"say": ["n_storm", "v_storm"]}, {"ping": {"area": "bluff_mid"}}]},
     # ============================================================ PART 1: NAZARÉ
 ] + [
     t for g in ("g_chapel", "g_houses", "g_fields") for t in [
@@ -814,7 +837,9 @@ TR_ += [
         {"spawn": {"team": "swarm", "kind": "brute", "count": 1, "at": "fb_s", "tag": "great_b", "tags": ["great", "swarm_all"], "fixed": True}},
         {"spawn": {"team": "swarm", "kind": "tyrannosaur", "count": 1, "at": "fb_s", "tag": "great_b", "tags": ["great", "swarm_all"], "fixed": True,
                    "if": NOT_BURNED_CLUTCH}},
-        {"spawn": {"team": "swarm", "kind": "raptor", "count": 3, "at": "fb_s", "tag": "great_b", "tags": ["great", "swarm_all"], "if": BN_ALL}}]},
+        {"spawn": {"team": "swarm", "kind": "raptor", "count": 3, "at": "fb_s", "tag": "great_b", "tags": ["great", "swarm_all"], "if": BN_ALL}},
+        # (campaign-units-earlier: the Storm Challengers with it, over the water at the bluff when it goes)
+        {"spawn": {"team": "swarm", "kind": "storm_challenger", "count": 2, "at": "fb_s", "tag": "great_air", "tags": ["great", "swarm_all"]}}]},
     {"id": "great_count", "when": {"fired": "great"}, "delay": 0.5, "do": [{"counter": {"name": "great_n", "count": {"tag": "great"}}}]},
     {"id": "lure_set", "when": {"all": [{"fired": "great"}, {"flag": {"lure": "used"}}]}, "delay": 1, "do": [
         {"lure_post": {"tag": "far_lure", "at": "far_point", "pull": {"tag": "great_a", "within": LURE_R, "then": "drowned", "name": "drowned"}}},
@@ -824,7 +849,8 @@ TR_ += [
         {"say": ["n_drowned"]}, {"remove": {"tag": "great_a"}}, {"ping": {"area": "drowned"}}]},
     {"id": "great_go", "when": {"all": [{"fired": "great"}, LIVE]}, "delay": GREAT_GO, "do": [
         {"say": ["n_go", "s_great"]}, {"ping": {"area": "ford_s"}},
-        {"order": {"tag": "great_b", "do": "route", "route": ROUTE["s"], "attack": True, "name": "great_b"}}]},
+        {"order": {"tag": "great_b", "do": "route", "route": ROUTE["s"], "attack": True, "name": "great_b"}},
+        {"order": {"tag": "great_air", "do": "attack", "to": "bluff_mid"}}]},
     {"id": "great_go_a", "when": {"all": [{"fired": "great"}, {"flag": {"lure": "burned"}}, LIVE]}, "delay": GREAT_GO + 4, "do": [
         {"order": {"tag": "great_a", "do": "route", "route": ROUTE["s"], "attack": True, "name": "great_a"}}]},
     {"id": "great_push", "when": {"all": [{"fired": "great_go"}, LIVE]}, "delay": 45, "every": 12, "do": [
@@ -905,11 +931,12 @@ for t in TR_:
         fixed.append({"id": "if_%s__%d" % (t["id"], j), "when": {"all": [{"fired": t["id"]}, c]}, "do": [a]})
 M["triggers"] = fixed
 
-# THE ROSTER LADDER (docs/campaign_roster_ladder.md): the swarm is bound to B6 (BIGGER CLUTCH, PACK HUNT, QUICK ROOTS)
+# THE ROSTER LADDER (docs/campaign_roster_ladder.md): the swarm is bound to B6 (THE STORM CHALLENGER, UPDRAFT, PACK HUNT:
+# campaign-units-earlier; BIGGER CLUTCH and QUICK ROOTS moved to Act 3's B8)
 sys.path.insert(0, HERE)
 import roster_ladder   # noqa: E402
 roster_ladder.apply(M, MID)
-for k in ("nb_clutch_raptor", "nb_pack_hunt", "nb_quick_roots"):
+for k in ("storm_challenger", "nb_updraft", "nb_pack_hunt"):
     lid = "new_" + k
     T(M["lines"][lid]["text"], roster_ladder.CARDS_PT[k], roster_ladder.CARDS_ES[k])
 

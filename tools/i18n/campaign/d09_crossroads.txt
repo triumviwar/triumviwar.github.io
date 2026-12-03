@@ -52,9 +52,9 @@ es Marcha al oeste hasta el Fuerte Constantino. La pólvora va en los carros.
 pt O forte aguenta {clock:fort}.
 es El fuerte aguanta {clock:fort}.
 
-> THE PEOPLE OF THE ROAD: the two villages' people join the column when your men reach them, and follow Father Tomasz. Keep him with the army. In the fort {in_fort} of {people_n}.
-pt O POVO DA ESTRADA: o povo das duas aldeias junta-se à coluna quando os seus homens lá chegam, e segue o Padre Tomasz. Mantenha-o com o exército. No forte {in_fort} de {people_n}.
-es EL PUEBLO DEL CAMINO: la gente de las dos aldeas se une a la columna cuando llegan tus hombres, y sigue al Padre Tomasz. Mantenlo con el ejército. En el fuerte {in_fort} de {people_n}.
+> THE PEOPLE OF THE ROAD: the two villages' people join the column when your men reach them, and follow Father Tomasz. Keep him with the army, and the Drummer beside them: alone they walk slowly. In the fort {in_fort} of {people_n}.
+pt O POVO DA ESTRADA: o povo das duas aldeias junta-se à coluna quando os seus homens lá chegam, e segue o Padre Tomasz. Mantenha-o com o exército, e o Tambor ao lado deles: sozinhos andam devagar. No forte {in_fort} de {people_n}.
+es EL PUEBLO DEL CAMINO: la gente de las dos aldeas se une a la columna cuando llegan tus hombres, y sigue al Padre Tomasz. Mantenlo con el ejército, y al Tambor junto a ellos: solos andan despacio. En el fuerte {in_fort} de {people_n}.
 
 > The villagers follow Father Tomasz: in the fort {in_fort} of {people_n}.
 pt Os aldeões seguem o Padre Tomasz: no forte {in_fort} de {people_n}.
@@ -131,6 +131,10 @@ es Mayor Teixeira
 > Sergeant Hollins
 pt Sargento Hollins
 es Sargento Hollins
+
+> Tiago
+pt Tiago
+es Tiago
 
 > The frontier's rider
 pt O cavaleiro da fronteira
@@ -235,6 +239,30 @@ es Riacho Seco, la primera aldea. Su gente viene contigo cuando llegan tus hombr
 > Come with us, all of you. Bring water, leave the rest. The fort is a day's walk.
 pt Venham connosco, todos. Tragam água, deixem o resto. O forte fica a um dia de caminho.
 es Venid con nosotros, todos. Traed agua, dejad lo demás. El fuerte está a un día de camino.
+
+> A boy of the village has no one left. He walks up to the column and picks up the drum the army carried with no drummer to beat it.
+pt Um rapaz da aldeia já não tem ninguém. Chega-se à coluna e pega no tambor que o exército levava sem tamborileiro.
+es Un muchacho de la aldea ya no tiene a nadie. Se acerca a la columna y coge el tambor que el ejército llevaba sin tamborilero.
+
+> What is your name, boy? Tiago. Keep the people walking, Tiago. They will follow the noise.
+pt Como te chamas, rapaz? Tiago. Mantém o povo a andar, Tiago. Eles seguem o barulho.
+es ¿Cómo te llamas, muchacho? Tiago. Mantén a la gente andando, Tiago. Seguirán el ruido.
+
+> THE DRUMMER: the people walk slowly alone; beside Tiago and his drum they keep the army's pace. Keep him with them, out of the fighting.
+pt O TAMBOR: o povo anda devagar sozinho; ao lado do Tiago e do seu tambor acompanha o passo do exército. Mantenha-o com eles, fora da luta.
+es EL TAMBOR: la gente anda despacio sola; junto a Tiago y su tambor lleva el paso del ejército. Mantenlo con ellos, fuera de la lucha.
+
+> Left, right. Left, right. Come on, all of you.
+pt Esquerda, direita. Esquerda, direita. Vamos, todos.
+es Izquierda, derecha. Izquierda, derecha. Vamos, todos.
+
+> The drum is too far away: the people fall back to a slow walk. Bring Tiago back beside them.
+pt O tambor está longe demais: o povo volta a andar devagar. Traga o Tiago de volta para junto deles.
+es El tambor está demasiado lejos: la gente vuelve a andar despacio. Trae a Tiago de vuelta junto a ellos.
+
+> The drum is with them again: the people keep the army's pace.
+pt O tambor está outra vez com eles: o povo acompanha o passo do exército.
+es El tambor vuelve a estar con ellos: la gente lleva el paso del ejército.
 
 > Out of the scrub to the north: Raptors, going for the village.
 pt Do mato a norte: Raptores, a caminho da aldeia.
@@ -632,6 +660,10 @@ es NUEVO: LA ARMADURA. El ejército de Brasil la lleva: tus Guardias son Mosquet
 pt NOVO: A CARROÇA DE PÓLVORA. Não há Moinho na estrada: as carroças levam a pólvora do exército. Mosqueteiros e canhões a 3 casas de uma recarregam dela, por isso mantenha-a logo atrás da linha, e guarde-a: explode quando é destruída. Enche-se outra vez num Quartel; a Fundição do forte faz mais.
 es NUEVO: EL CARRO DE PÓLVORA. No hay Molino en el camino: los carros llevan la pólvora del ejército. Mosqueteros y cañones a 3 casillas de uno recargan de él, así que mantenlo justo detrás de la línea, y guárdalo: estalla cuando lo destruyen. Se llena otra vez en un Cuartel; la Fundición del fuerte hace más.
 
+> NEW: THE DRUMMER. At the first village a boy, Tiago, takes up the army's drum: soldiers in his ring (five tiles) march a little faster, and his SOLO quickens them more for a few seconds. Here he does more: the road's people walk slowly alone, but beside the Drummer they keep the army's pace. Keep him with them, away from the fighting: he has no weapon.
+pt NOVO: O TAMBOR. Na primeira aldeia um rapaz, Tiago, pega no tambor do exército: os soldados no seu círculo (cinco casas) marcham um pouco mais depressa, e o seu SOLO apressa-os mais durante uns segundos. Aqui faz mais: o povo da estrada caminha devagar sozinho, mas ao lado do Tambor acompanha o passo do exército. Mantenha-o com eles, longe da luta: não tem arma.
+es NUEVO: EL TAMBOR. En la primera aldea un muchacho, Tiago, toma el tambor del ejército: los soldados en su círculo (cinco casillas) marchan un poco más deprisa, y su SOLO los apresura más durante unos segundos. Aquí hace más: la gente del camino anda despacio sola, pero junto al Tambor lleva el paso del ejército. Mantenlo con ellos, lejos de la lucha: no tiene arma.
+
 > Matteo Ruggieri, General of the army of Brazil, the guns' man since Virginia.
 pt Matteo Ruggieri, General do exército do Brasil, homem dos canhões desde a Virgínia.
 es Matteo Ruggieri, General del ejército de Brasil, hombre de los cañones desde Virginia.
@@ -651,6 +683,10 @@ es Mayor Teixeira, al mando del Fuerte Constantino en el São Francisco.
 > A villager of the sertão, from a village on the road.
 pt Um aldeão do sertão, de uma aldeia da estrada.
 es Un aldeano del sertón, de una aldea del camino.
+
+> Tiago, an orphan boy of the sertão: the army of Brazil gave him its drum.
+pt Tiago, um rapaz órfão do sertão: o exército do Brasil deu-lhe o seu tambor.
+es Tiago, un muchacho huérfano del sertón: el ejército de Brasil le dio su tambor.
 
 > You chose the swarm first, as Ruggieri did. Valadares had his guns before the floods.
 pt Escolheste o enxame primeiro, como Ruggieri. Valadares teve os seus canhões antes das cheias.

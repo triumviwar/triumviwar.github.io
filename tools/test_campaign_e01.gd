@@ -242,10 +242,10 @@ func _data() -> void:
 	for k in m["stills"]:
 		check("still %s is in" % k, ResourceLoader.exists(String(m["stills"][k]["image"])))
 	var col: Dictionary = (m["teams"] as Array).filter(func(t): return String(t["id"]) == "column")[0]
-	check("THE ROSTER LADDER C10: THE DRUMMER NEW; the other Act 3 rungs on if_won (any order)", (col["roster"]["new"] as Array) == ["band"]
-		and (col["roster"]["allow"] as Array).has("band") and (col["roster"].get("if_won", {}) as Dictionary).has("e03_virginia")
-		and not (col["roster"]["allow"] as Array).has("band_fifer"))
-	check("the NEW card to the army only", String(m["lines"]["new_band"]["to"]) == "column")
+	check("THE ROSTER LADDER C10 (campaign-units-earlier): nothing NEW (the Drummer is d09's, the band d11's); the other Act 3 rungs on if_won (any order)",
+		(col["roster"]["new"] as Array).is_empty() and (col["roster"]["allow"] as Array).has("band") and (col["roster"]["allow"] as Array).has("band_fifer")
+		and (col["roster"].get("if_won", {}) as Dictionary).has("e12_exiles"))
+	check("no NEW card", not (m["lines"] as Dictionary).has("new_band") and not (m["speakers"] as Dictionary).has("new"))
 	check("the army comes with Act 2's science (C5-C9)", (col.get("techs", []) as Array) == ["matchlock", "bayonet", "charge", "armour", "charges", "quadrant"])
 	check("TWO VERSIONS with their labels; the southern road the default", (m["versions"]["labels"] as Dictionary).has("south")
 		and (m["versions"]["labels"] as Dictionary).has("river") and String(m["versions"]["default"]) == "south")
@@ -327,7 +327,7 @@ func _part1() -> void:
 	var g: Game = await _start()
 	var r := g.mission
 	_walk(g, 10.0)
-	check("the NEW card for C10 (the Drummer)", _said(r, "new_band"))
+	check("no NEW card for C10 (the Drummer came in d09)", not _said(r, "new_band"))
 	check("the first line says why (SAY IT PLAINLY) and the lesson", _said(r, "r_1") and _said(r, "n_lesson"))
 	check("the objectives: the people, the fort, the ford, the outposts; the front's clock", r.obj.get("people_live", "") == "active"
 		and r.obj.get("ford", "") == "active" and r.obj.get("outposts", "") == "active" and r.clocks.has("front"))

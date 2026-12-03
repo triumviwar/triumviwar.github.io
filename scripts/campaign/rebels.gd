@@ -147,6 +147,13 @@ const ROLES := {
 	"hollins_sergeant": {"kind": "musketeer", "art": "a_volunteer", "name": "Sergeant Hollins", "hp": 200, "about": "Will Hollins of the Virginia volunteers, a sergeant now."},
 	"fort_commander": {"kind": "dismounted", "name": "Major Teixeira", "hp": 320, "about": "Major Teixeira, commanding Fort Constantine on the São Francisco."},
 	"sertanejo": {"kind": "labourer", "art": "b_villager", "about": "A villager of the sertão, from a village on the road."},
+	# campaign-units-earlier (owner 2026-12-03: every unit by the end of Act 2): THE BAND. Tiago, the orphan of the sertão
+	# who takes up the army's drum in d09; d11's band at the siege camp: Sergeant Angus Ross (Fairleigh's old piper) and the
+	# fifer (Ned Hollins with p01 `families` saved, else an orphan of the burnt farm). The Drummer / Fifer / Piper's own art.
+	"tiago_drummer": {"kind": "band", "name": "Tiago", "about": "Tiago, an orphan boy of the sertão: the army of Brazil gave him its drum."},
+	"ross_piper": {"kind": "band_piper", "name": "Sergeant Ross", "hp": 160, "about": "Sergeant Angus Ross, Lord Fairleigh's old piper, from Virginia to the highlands of Brazil."},
+	"ned_fifer": {"kind": "band_fifer", "name": "Ned Hollins", "about": "Ned Hollins, the youngest of the Hollins boys of Virginia, the army's fifer now."},
+	"orphan_fifer": {"kind": "band_fifer", "name": "The fifer", "about": "An orphan of the burnt farm in Virginia, who grew up with the army and its fife."},
 	# Act 2's d10_jungle (Óbidos, 2780): THE BALLOONIST (docs/campaign_worldwide_plan.md "THE BALLOONIST": Father Inácio
 	# Lourenço, a Brazilian priest-aeronaut, proposed) in his own Observation Balloon; the swarm's forward Mothers rooted on
 	# the river (animals with no names but what the column calls them); the old mound on Lindqvist's island; the captain of

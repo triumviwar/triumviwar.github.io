@@ -109,14 +109,14 @@
 					"hatchlings",
 					"stage3",
 					"brute",
-					"nb_clutch_raptor",
-					"nb_pack_hunt",
-					"nb_quick_roots"
+					"storm_challenger",
+					"nb_updraft",
+					"nb_pack_hunt"
 				],
 				"new": [
-					"nb_clutch_raptor",
-					"nb_pack_hunt",
-					"nb_quick_roots"
+					"storm_challenger",
+					"nb_updraft",
+					"nb_pack_hunt"
 				]
 			}
 		}
@@ -831,6 +831,31 @@
 			"count": 1,
 			"at": "venom_spot",
 			"tag": "sires",
+			"fixed": true,
+			"if": {
+				"playing": "swarm"
+			}
+		},
+		{
+			"team": "swarm",
+			"kind": "pterodactyl",
+			"count": 1,
+			"at": "venom_spot",
+			"tag": "sires",
+			"tags": [
+				"storm_sire"
+			],
+			"fixed": true,
+			"if": {
+				"playing": "swarm"
+			}
+		},
+		{
+			"team": "swarm",
+			"kind": "hatchlings",
+			"count": 2,
+			"at": "fb_n",
+			"tag": "young_flyers",
 			"fixed": true,
 			"if": {
 				"playing": "swarm"
@@ -1956,6 +1981,83 @@
 				{
 					"ping": {
 						"area": "nazare"
+					}
+				}
+			]
+		},
+		{
+			"id": "storm_s",
+			"when": {
+				"all": [
+					{
+						"time": 24
+					},
+					{
+						"playing": "swarm"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_s_storm"
+					]
+				},
+				{
+					"ping": {
+						"tag": "young_flyers"
+					}
+				}
+			]
+		},
+		{
+			"id": "storm_b",
+			"when": {
+				"all": [
+					{
+						"count": {
+							"kind": "storm_challenger",
+							"team": "swarm",
+							"at_least": 1
+						}
+					},
+					{
+						"all": [
+							{
+								"playing": "barra"
+							},
+							{
+								"not": {
+									"playing": "swarm"
+								}
+							}
+						]
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "s_end"
+								}
+							]
+						}
+					}
+				]
+			},
+			"delay": 4,
+			"do": [
+				{
+					"say": [
+						"n_storm",
+						"v_storm"
+					]
+				},
+				{
+					"ping": {
+						"area": "bluff_mid"
 					}
 				}
 			]
@@ -3896,6 +3998,14 @@
 				},
 				{
 					"order": {
+						"tag": "w1a",
+						"do": "attack",
+						"to": "bluff_mid",
+						"idle": true
+					}
+				},
+				{
+					"order": {
 						"tag": "w1m",
 						"do": "attack",
 						"to": "bluff_mid",
@@ -4153,6 +4263,14 @@
 				},
 				{
 					"order": {
+						"tag": "w2a",
+						"do": "attack",
+						"to": "bluff_mid",
+						"idle": true
+					}
+				},
+				{
+					"order": {
 						"tag": "w2m",
 						"do": "attack",
 						"to": "bluff_mid",
@@ -4260,6 +4378,19 @@
 						"count": 1,
 						"at": "fb_s",
 						"tag": "w3s",
+						"tags": [
+							"waves",
+							"swarm_all"
+						]
+					}
+				},
+				{
+					"spawn": {
+						"team": "swarm",
+						"kind": "storm_challenger",
+						"count": 1,
+						"at": "fb_s",
+						"tag": "w3a",
 						"tags": [
 							"waves",
 							"swarm_all"
@@ -4377,6 +4508,13 @@
 					}
 				},
 				{
+					"order": {
+						"tag": "w3a",
+						"do": "attack",
+						"to": "bluff_mid"
+					}
+				},
+				{
 					"ping": {
 						"area": "ford_s"
 					}
@@ -4411,6 +4549,14 @@
 				{
 					"order": {
 						"tag": "w3s",
+						"do": "attack",
+						"to": "bluff_mid",
+						"idle": true
+					}
+				},
+				{
+					"order": {
+						"tag": "w3a",
 						"do": "attack",
 						"to": "bluff_mid",
 						"idle": true
@@ -4534,6 +4680,26 @@
 				{
 					"spawn": {
 						"team": "swarm",
+						"kind": "storm_challenger",
+						"count": 1,
+						"at": "fb_s",
+						"tag": "w4a",
+						"tags": [
+							"waves",
+							"swarm_all"
+						],
+						"if": {
+							"not": {
+								"past": {
+									"d06_queen.brood_n": "few"
+								}
+							}
+						}
+					}
+				},
+				{
+					"spawn": {
+						"team": "swarm",
 						"kind": "raptor",
 						"count": 2,
 						"near": "fwd_m",
@@ -4642,6 +4808,13 @@
 					}
 				},
 				{
+					"order": {
+						"tag": "w4a",
+						"do": "attack",
+						"to": "bluff_mid"
+					}
+				},
+				{
 					"ping": {
 						"area": "ford_s"
 					}
@@ -4681,6 +4854,14 @@
 				{
 					"order": {
 						"tag": "w4s",
+						"do": "attack",
+						"to": "bluff_mid",
+						"idle": true
+					}
+				},
+				{
+					"order": {
+						"tag": "w4a",
 						"do": "attack",
 						"to": "bluff_mid",
 						"idle": true
@@ -4817,6 +4998,19 @@
 				{
 					"spawn": {
 						"team": "swarm",
+						"kind": "storm_challenger",
+						"count": 2,
+						"at": "fb_s",
+						"tag": "w5a",
+						"tags": [
+							"waves",
+							"swarm_all"
+						]
+					}
+				},
+				{
+					"spawn": {
+						"team": "swarm",
 						"kind": "raptor",
 						"count": 2,
 						"near": "fwd_m",
@@ -4925,6 +5119,13 @@
 					}
 				},
 				{
+					"order": {
+						"tag": "w5a",
+						"do": "attack",
+						"to": "bluff_mid"
+					}
+				},
+				{
 					"ping": {
 						"area": "ford_s"
 					}
@@ -4964,6 +5165,14 @@
 				{
 					"order": {
 						"tag": "w5s",
+						"do": "attack",
+						"to": "bluff_mid",
+						"idle": true
+					}
+				},
+				{
+					"order": {
+						"tag": "w5a",
 						"do": "attack",
 						"to": "bluff_mid",
 						"idle": true
@@ -5365,6 +5574,19 @@
 							}
 						}
 					}
+				},
+				{
+					"spawn": {
+						"team": "swarm",
+						"kind": "storm_challenger",
+						"count": 2,
+						"at": "fb_s",
+						"tag": "great_air",
+						"tags": [
+							"great",
+							"swarm_all"
+						]
+					}
 				}
 			]
 		},
@@ -5521,6 +5743,13 @@
 						],
 						"attack": true,
 						"name": "great_b"
+					}
+				},
+				{
+					"order": {
+						"tag": "great_air",
+						"do": "attack",
+						"to": "bluff_mid"
 					}
 				}
 			]
@@ -6598,9 +6827,9 @@
 			"do": [
 				{
 					"say": [
-						"new_nb_clutch_raptor",
-						"new_nb_pack_hunt",
-						"new_nb_quick_roots"
+						"new_storm_challenger",
+						"new_nb_updraft",
+						"new_nb_pack_hunt"
 					]
 				}
 			]
@@ -6795,6 +7024,16 @@
 			"to": "barra",
 			"until": "part3"
 		},
+		"n_storm": {
+			"who": "narrator",
+			"text": "Flyers over the river, straight at the bluff: Storm Challengers, the grown young of the flying Sire. They need no shallows. Muskets up; the guns' canister reaches them too.",
+			"to": "barra"
+		},
+		"v_storm": {
+			"who": "valadares",
+			"text": "On the plateau the flyers were small. These have grown.",
+			"to": "barra"
+		},
 		"s_quarter": {
 			"who": "sergeant",
 			"text": "A house in the lower town is burning, Senhor!",
@@ -6912,6 +7151,11 @@
 			"text": "Your second Mother waits on the far bank's middle. Walk her south and root her opposite the Barra.",
 			"to": "swarm"
 		},
+		"n_s_storm": {
+			"who": "narrator",
+			"text": "THE STORM CHALLENGER: the Storm Sire is rooted by your Mother. Pick a Hatchling and MATURE it: it moults into a Storm Challenger, a flyer that bites the ground too. It needs no shallows: it flies straight over the river at the guns. UPDRAFT, on the Storm Sire's card, makes every flyer faster.",
+			"to": "swarm"
+		},
 		"n_s_canoes": {
 			"who": "narrator",
 			"text": "Nazaré's people reach the canoes and are gone down the river.",
@@ -6981,20 +7225,21 @@
 			"who": "narrator",
 			"text": "The church burned on the bluff. The swarm's ground crept over the Barra by the dry season."
 		},
-		"new_nb_clutch_raptor": {
+		"new_storm_challenger": {
 			"who": "new",
 			"to": "swarm",
-			"text": "NEW: BIGGER CLUTCH. Research it on the Tyrant Sire's card: Raptors hatch three to an egg instead of two (the egg costs more, each Raptor the same). More teeth at the shallows."
+			"text": "NEW: THE STORM CHALLENGER. MATURE a Hatchling and it moults into a young Storm Sire: a flyer that bites the ground as well as the air. It needs no shallows: it flies straight over the river at the guns. The Storm Sire rooted by a Mother fathers the Hatchlings.",
+			"portrait": "res://assets/icons/storm_challenger.png"
+		},
+		"new_nb_updraft": {
+			"who": "new",
+			"to": "swarm",
+			"text": "NEW: UPDRAFT. Research it on the Storm Sire's card: every flyer of the swarm, the Storm Challengers and the Hatchlings, flies faster. Over the water they are on the bluff before the guns can turn."
 		},
 		"new_nb_pack_hunt": {
 			"who": "new",
 			"to": "swarm",
 			"text": "NEW: PACK HUNT. Research it on the Tyrant Sire's card: Raptors, Tyrant Challengers and the Sire run faster; a Raptor then outruns a horse. Catch the people before the canoes."
-		},
-		"new_nb_quick_roots": {
-			"who": "new",
-			"to": "swarm",
-			"text": "NEW: QUICK ROOTS. Research it on a Mother's card: every creature roots and uproots in half the time. A forward Mother walks down the bank and is rooted again before the guns find her."
 		}
 	},
 	"stills": {

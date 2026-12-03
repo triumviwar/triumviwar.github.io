@@ -171,7 +171,7 @@ func _nearest_foe(g: Game, t: int, p: Vector2, reach: float) -> Entity:
 
 
 func _fight_or_go(g: Game, u: Unit, t: int, p: Vector2, reach := 7.0) -> void:
-	if u.kind == "powder_wagon" or u.kind == "missionary":
+	if u.kind == "powder_wagon" or u.kind == "missionary" or u.kind == "band":      # (the Drummer: never in the fight)
 		if u.position.distance_to(p) > 2.0 * Defs.TILE:
 			_go(g, u, p)
 		return
@@ -210,6 +210,8 @@ func _play(g: Game, r: MissionRun) -> void:
 			var goal := wp
 			if u.kind in ["cannon", "mortar", "powder_wagon", "missionary"]:
 				goal = slow
+			if u.kind == "band" and not r.tagged("tomasz").is_empty():
+				goal = r.tagged("tomasz")[0].position      # (THE DRUMMER walks beside the people: they follow Tomasz)
 			var off := Vector2(cos(i * 1.7), sin(i * 1.7)) * (1.5 + float(i % 3)) * Defs.TILE
 			_fight_or_go(g, u, at, goal + off, 8.0)
 			i += 1
@@ -228,7 +230,7 @@ func _play(g: Game, r: MissionRun) -> void:
 	var i := 0
 	for u in men:
 		var goal: Vector2 = night_gate if night_gate != Vector2.INF else (gate_n if i % 2 == 0 else gate_s)
-		if u.kind == "powder_wagon" or u.kind == "missionary":
+		if u.kind == "powder_wagon" or u.kind == "missionary" or u.kind == "band":      # (the Drummer: never in the fight)
 			goal = _mid(r, "fort_mid")
 		var off := Vector2(cos(i * 1.3), sin(i * 1.3)) * (1.0 + float(i % 3)) * Defs.TILE
 		_fight_or_go(g, u, at, goal + off, 9.0)

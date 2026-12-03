@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"EVERY UNIT BY THE END OF ACT 2 (the campaign; Act 3 now brings only research): THE DRUMMER comes in Between Two Fires (Tiago, an orphan of the sertão, takes up the army's drum: the road's people keep the army's pace only beside him); THE FIFER and THE PIPER join him at the Siege of Concórdia (the camp's band: play a SOLO when the machines reach the earthworks); THE GREAT WINDER comes with the honest masters in The Council of Gears (it sweeps the night's wrecks into cogs), where a drawing of a serpent of gears hangs by the great spring's brake; THE BRASS SERPENT is the city's at the Siege of Concórdia and leads its great sortie; THE STORM CHALLENGER and UPDRAFT come in Down the Rivers (flyers straight over the water at the Barra's bluff), where Bigger Clutch and Quick Roots move to Act 3. In the Prologue a piper plays at dawn.",
+	]},
 	{"v": "0.38.340", "items": [
 		"Patch notes: the Brood's and Clockwork's unit names in Portuguese and Spanish now match the game's own.",
 	]},

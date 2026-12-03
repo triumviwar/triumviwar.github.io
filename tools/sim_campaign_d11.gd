@@ -26,6 +26,7 @@ var _shot_n := 0
 var _shot_done := {}
 var _saved_progress := ""
 var _trained := 0
+var _solos := 0           # (campaign-units-earlier: the band's solos played)
 var fl := {
 	"c01_thirteenth": ["guild", {"jakob": "alive", "bells": "quiet", "saved": "some", "gate": "pattern"}],
 	"a04_visit": ["visit", {"broken": "kept", "stopworks": "found", "jakob": "alive"}],
@@ -111,6 +112,7 @@ func _run() -> void:
 				"charges" if g.has_tech(r.team_index("column"), "charges") else "-"])
 	var idle: Dictionary = r.longest_idle()
 	print("SIM end t=%d over=%s winner=%s flags=%s counters=%s objectives=%s" % [g.clock, g.over, r.winner_side, r.flags, r.counters, r.obj])
+	print("SIM band solos %d" % _solos)
 	print("SIM longest_idle %d s (from %d s)%s" % [int(idle.get("secs", 0.0)), int(idle.get("from", 0.0)), "" if float(idle.get("secs", 0.0)) < 45.0 else "  OVER 45 s"])
 	if _saved_progress != "":
 		var f := FileAccess.open(Campaign.PROGRESS, FileAccess.WRITE)
@@ -162,7 +164,7 @@ func _nearest_foe(g: Game, t: int, p: Vector2, reach: float) -> Entity:
 
 
 func _fight_or_go(g: Game, u: Unit, t: int, p: Vector2, reach := 7.0) -> void:
-	if u.kind == "powder_wagon" or u.kind == "missionary" or u.kind == "labourer":
+	if u.kind == "powder_wagon" or u.kind == "missionary" or u.kind == "labourer" or MarchingBand.is_musician(u):   # (the band: never in the fight)
 		if u.position.distance_to(p) > 2.0 * Defs.TILE:
 			_go(g, u, p)
 		return
@@ -218,6 +220,16 @@ func _play(g: Game, r: MissionRun) -> void:
 		var goal := bat_w if j % 3 != 0 else (bat_n if j % 2 == 0 else bat_s)
 		if u.kind == "missionary" or u.kind == "dismounted":
 			goal = _mid(r, "camp_mid")
+		elif MarchingBand.is_musician(u):
+			# THE BAND (campaign-units-earlier): together just behind the west battery (Part 3 behind the army), and a SOLO
+			# each when the city's machines come within 8 tiles
+			goal = (bat_w + Vector2(-3 * Defs.TILE, 0)) if not p3 else (_mid(r, "camp_mid") + Vector2(3 * Defs.TILE, 0))
+			if _nearest_foe(g, t, u.position, 8.0 * Defs.TILE) != null and MarchingBand.solo_problem(u) == "":
+				MarchingBand.solo(u)
+				_solos += 1
+			_fight_or_go(g, u, t, goal + Vector2(0, (j % 3) * 16 - 16), 0.0)
+			j += 1
+			continue
 		elif p3 and fresh and not r.fired.has("spring_down"):
 			goal = mouth + Vector2(4 * Defs.TILE, 2 * Defs.TILE)
 		elif p3 and not fresh:

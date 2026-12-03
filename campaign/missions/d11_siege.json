@@ -117,13 +117,18 @@
 					"charge",
 					"armour",
 					"powder_wagon",
+					"band",
 					"balloon",
 					"charges",
-					"quadrant"
+					"quadrant",
+					"band_fifer",
+					"band_piper"
 				],
 				"new": [
 					"charges",
-					"quadrant"
+					"quadrant",
+					"band_fifer",
+					"band_piper"
 				],
 				"deny": [
 					"town_hall",
@@ -219,13 +224,18 @@
 					"cuckoo",
 					"owl_morph",
 					"high_leap",
+					"great_winder",
 					"ticking_owl",
 					"ballista",
-					"long_chain"
+					"long_chain",
+					"brass_serpent",
+					"serpent_gear_s",
+					"serpent_gear_b"
 				],
 				"new": [
 					"ballista",
-					"long_chain"
+					"long_chain",
+					"brass_serpent"
 				],
 				"deny": [
 					"clocktower",
@@ -796,6 +806,66 @@
 			"kind": "powder_wagon",
 			"count": 1,
 			"tag": "wagons"
+		},
+		{
+			"team": "column",
+			"at": "camp_mid",
+			"fixed": true,
+			"kind": "band",
+			"as": "tiago_drummer",
+			"count": 1,
+			"tag": "drummer",
+			"tags": [
+				"band"
+			]
+		},
+		{
+			"team": "column",
+			"at": "camp_mid",
+			"fixed": true,
+			"kind": "band_piper",
+			"as": "ross_piper",
+			"count": 1,
+			"tag": "piper",
+			"tags": [
+				"band"
+			]
+		},
+		{
+			"team": "column",
+			"at": "camp_mid",
+			"fixed": true,
+			"kind": "band_fifer",
+			"as": "ned_fifer",
+			"count": 1,
+			"tag": "fifer",
+			"tags": [
+				"band"
+			],
+			"if": {
+				"not": {
+					"past": {
+						"p01_leaf.families": "leave"
+					}
+				}
+			}
+		},
+		{
+			"team": "column",
+			"at": "camp_mid",
+			"fixed": true,
+			"kind": "band_fifer",
+			"as": "orphan_fifer",
+			"count": 1,
+			"tag": "fifer",
+			"tags": [
+				"band"
+			],
+			"if": {
+				"past": {
+					"p01_leaf.families": "leave"
+				}
+			}
 		},
 		{
 			"team": "valley",
@@ -3151,6 +3221,202 @@
 				{
 					"ping": {
 						"tag": "c_armoury"
+					}
+				}
+			]
+		},
+		{
+			"id": "band_say",
+			"when": {
+				"all": [
+					{
+						"time": 20
+					},
+					{
+						"playing": "crown"
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_band",
+						"ro_band"
+					]
+				},
+				{
+					"ping": {
+						"tag": "band"
+					}
+				}
+			]
+		},
+		{
+			"id": "if_band_say__0",
+			"when": {
+				"all": [
+					{
+						"fired": "band_say"
+					},
+					{
+						"not": {
+							"past": {
+								"p01_leaf.families": "leave"
+							}
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_ned"
+					]
+				}
+			]
+		},
+		{
+			"id": "if_band_say__1",
+			"when": {
+				"all": [
+					{
+						"fired": "band_say"
+					},
+					{
+						"past": {
+							"p01_leaf.families": "leave"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_orphan"
+					]
+				}
+			]
+		},
+		{
+			"id": "band_post",
+			"when": {
+				"all": [
+					{
+						"time": 1.0
+					},
+					{
+						"not": {
+							"playing": "crown"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"order": {
+						"tag": "band",
+						"do": "move",
+						"to": "bat_w"
+					}
+				}
+			]
+		},
+		{
+			"id": "solo_say",
+			"when": {
+				"all": [
+					{
+						"fired": "probe1"
+					},
+					{
+						"playing": "crown"
+					},
+					{
+						"count": {
+							"tag": "band",
+							"at_least": 1
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "lost_park"
+								},
+								{
+									"fired": "c_won"
+								}
+							]
+						}
+					}
+				]
+			},
+			"delay": 8,
+			"do": [
+				{
+					"say": [
+						"n_solo",
+						"ro_solo"
+					]
+				},
+				{
+					"ping": {
+						"tag": "band"
+					}
+				}
+			]
+		},
+		{
+			"id": "solo_say3",
+			"when": {
+				"all": [
+					{
+						"fired": "s3"
+					},
+					{
+						"playing": "crown"
+					},
+					{
+						"count": {
+							"tag": "band",
+							"at_least": 1
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "lost_park"
+								},
+								{
+									"fired": "c_won"
+								}
+							]
+						}
+					}
+				]
+			},
+			"delay": 6,
+			"do": [
+				{
+					"say": [
+						"n_solo3"
+					]
+				},
+				{
+					"ping": {
+						"tag": "band"
 					}
 				}
 			]
@@ -6754,6 +7020,122 @@
 			"delay": 8
 		},
 		{
+			"id": "serpent",
+			"when": {
+				"all": [
+					{
+						"fired": "g1"
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "lost_park"
+								},
+								{
+									"fired": "c_won"
+								}
+							]
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"spawn": {
+						"team": "city",
+						"kind": "brass_serpent",
+						"count": 1,
+						"at": "north_in",
+						"tag": "serpent",
+						"tags": [
+							"sortie",
+							"c_all"
+						],
+						"fixed": true,
+						"order": {
+							"do": "attack",
+							"to": "camp_mid"
+						}
+					}
+				},
+				{
+					"wind": {
+						"team": "city",
+						"share": 1.0
+					}
+				},
+				{
+					"ping": {
+						"area": "north_out"
+					}
+				}
+			]
+		},
+		{
+			"id": "if_serpent__0",
+			"when": {
+				"all": [
+					{
+						"fired": "serpent"
+					},
+					{
+						"playing": "crown"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_serpent"
+					]
+				}
+			]
+		},
+		{
+			"id": "if_serpent__1",
+			"when": {
+				"all": [
+					{
+						"fired": "serpent"
+					},
+					{
+						"playing": "crown"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"f_serpent"
+					]
+				}
+			]
+		},
+		{
+			"id": "if_serpent__2",
+			"when": {
+				"all": [
+					{
+						"fired": "serpent"
+					},
+					{
+						"playing": "city"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"cn_serpent"
+					]
+				}
+			]
+		},
+		{
 			"id": "g2",
 			"when": {
 				"fired": "hold_on"
@@ -7572,7 +7954,9 @@
 				{
 					"say": [
 						"new_charges",
-						"new_quadrant"
+						"new_quadrant",
+						"new_band_fifer",
+						"new_band_piper"
 					]
 				}
 			]
@@ -7586,7 +7970,8 @@
 				{
 					"say": [
 						"new_ballista",
-						"new_long_chain"
+						"new_long_chain",
+						"new_brass_serpent"
 					]
 				}
 			]
@@ -7597,7 +7982,8 @@
 		"ruggieri",
 		"hollweg",
 		"matthias",
-		"arruda"
+		"arruda",
+		"band"
 	],
 	"speakers": {
 		"king": {
@@ -7623,6 +8009,10 @@
 		},
 		"matthias": {
 			"name": "Matthias",
+			"side": "crown"
+		},
+		"ross": {
+			"name": "Sergeant Ross",
 			"side": "crown"
 		},
 		"arruda": {
@@ -7802,6 +8192,62 @@
 			"text": "A convoy comes up the valley road with the army's pay: gold every half minute. The camp's Barracks trains Musketeers, its Foundry guns.",
 			"to": "crown",
 			"until": "part2"
+		},
+		"n_band": {
+			"who": "narrator",
+			"text": "THE BAND: the camp has a drum, a fife and the pipes. Stand the three together just behind the line: they are a BAND, and every soldier in their rings fights better. Keep them out of the fighting: they carry no weapon.",
+			"to": "crown",
+			"until": "part2"
+		},
+		"ro_band": {
+			"who": "ross",
+			"text": "These pipes played for Lord Fairleigh at the farm in Virginia. They will play under this wall.",
+			"to": "crown",
+			"until": "part2"
+		},
+		"n_ned": {
+			"who": "narrator",
+			"text": "The fifer is Ned Hollins, the youngest of the Hollins boys of Virginia. He was a child at the farm. He grew up with the army.",
+			"to": "crown",
+			"until": "part2"
+		},
+		"n_orphan": {
+			"who": "narrator",
+			"text": "The fifer is an orphan of the burnt farm in Virginia. He grew up with the army and its fife.",
+			"to": "crown",
+			"until": "part2"
+		},
+		"n_solo": {
+			"who": "narrator",
+			"text": "The machines are at the earthworks. Play a band SOLO now: on each musician's card, SOLO. The drum quickens, the fife loads faster, the pipes put weight behind the bayonet.",
+			"to": "crown",
+			"until": "part2"
+		},
+		"ro_solo": {
+			"who": "ross",
+			"text": "Pipes up, lads! Give them the bayonet!",
+			"to": "crown",
+			"until": "part2"
+		},
+		"n_solo3": {
+			"who": "narrator",
+			"text": "The heaviest sortie of the night. Every solo now.",
+			"to": "crown"
+		},
+		"n_serpent": {
+			"who": "narrator",
+			"text": "At the head of the great sortie: a serpent of brass gears as long as a wagon. Round shot and shells break gears off its tail: every gear lost makes it shorter and weaker.",
+			"to": "crown"
+		},
+		"f_serpent": {
+			"who": "ferrer",
+			"text": "Hollweg had found its drawing in his own tower, three years before, in a hand he did not know. Now the city had built it.",
+			"to": "crown"
+		},
+		"cn_serpent": {
+			"who": "cityn",
+			"text": "The Heavy Works sends out a BRASS SERPENT at the head of the sortie. It is yours: GROW it with gears from the Heavy Works.",
+			"to": "city"
 		},
 		"n_charges_done": {
 			"who": "narrator",
@@ -8005,7 +8451,7 @@
 		},
 		"cn_k7": {
 			"who": "cityn",
-			"text": "The arsenal's Heavy Works makes Spring Ballistas; its Escapement teaches the Netters the Long Chain. The plates under the streets keep everything wound.",
+			"text": "The arsenal's Heavy Works makes Spring Ballistas and the BRASS SERPENT; its Escapement teaches the Netters the Long Chain. The plates under the streets keep everything wound.",
 			"to": "city"
 		},
 		"cn_more": {
@@ -8092,6 +8538,18 @@
 			"to": "crown",
 			"text": "NEW: THE GUNNER'S QUADRANT. Research it at the Armoury after Prepared Charges: the guns are laid by the quadrant, and every Field Cannon and Mortar reaches a tile farther, from behind the earthworks to the gates."
 		},
+		"new_band_fifer": {
+			"who": "new",
+			"to": "crown",
+			"text": "NEW: THE FIFER. Soldiers in his ring load a little faster; his FIFE SOLO makes them load much faster for a few seconds. The camp's Armoury trains more.",
+			"portrait": "res://assets/icons/band_fifer.png"
+		},
+		"new_band_piper": {
+			"who": "new",
+			"to": "crown",
+			"text": "NEW: THE PIPER. Soldiers in his ring hit harder with the bayonet and the sword; his PIPES SOLO more for a few seconds. With a Drummer and a Fifer standing together they are a BAND: every ring stronger, every solo stronger. Play a SOLO when a sortie hits the earthworks.",
+			"portrait": "res://assets/icons/band_piper.png"
+		},
 		"new_ballista": {
 			"who": "new_clockwork",
 			"to": "city",
@@ -8102,6 +8560,12 @@
 			"who": "new_clockwork",
 			"to": "city",
 			"text": "NEW: LONG CHAIN. Research it at the arsenal's Escapement: every Netter throws its net much farther, from behind the Clock Soldiers onto the gunners."
+		},
+		"new_brass_serpent": {
+			"who": "new_clockwork",
+			"to": "city",
+			"text": "NEW: THE BRASS SERPENT. Made at the arsenal's Heavy Works: a serpent of linked gears with a biting head. Few gears make it fast and light; the Heavy Works builds more gears, and GROW sends one out to it: longer, tougher and slower. Damage breaks gears off its tail. LINK two Serpents and they are a HYDRA.",
+			"portrait": "res://assets/icons/brass_serpent.png"
 		}
 	},
 	"stills": {

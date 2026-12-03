@@ -704,17 +704,22 @@ Act 1's ladder doc already pencils C5-C9, K4-K7, B4-B7 into "Act 2, slot n". Pla
 | --- | --- | --- | --- | --- |
 | C5 | d01_minas | ARMOURY + MATCHLOCK + SOCKET BAYONET | the garrison | Part 2: the bayonet up the stairs on the night of the signal |
 | C6 | d05_aldeia | DRAGOON + CAVALRY CHARGE | the mission (the relief's dragoons trainable at the fort's Horse Breeder) | Part 2: the charge into the Raptors round the hamlet |
-| C7 | d09_crossroads | ARMOUR (Guardsmen, Cuirassiers) + POWDER WAGON | the army | Part 1: the march without a base |
+| C7 | d09_crossroads | ARMOUR (Guardsmen, Cuirassiers) + POWDER WAGON + THE DRUMMER (campaign-units-earlier) | the army | Part 1: the march without a base; Tiago's drum keeps the road's people at the army's pace |
 | C8 | d10_jungle | OBSERVATION BALLOON | the column | Part 1: spotting the forward Mothers under the fog |
-| C9 | d11_siege | PREPARED CHARGES + GUNNER'S QUADRANT | the column | Part 2: the plates of the sorties |
+| C9 | d11_siege | PREPARED CHARGES + GUNNER'S QUADRANT + FIFER + PIPER (campaign-units-earlier) | the column | Part 2: the plates of the sorties; the camp's band and its SOLO at the earthworks |
 | K4 | d02_exodus | RATCHET TURRET + SHIELD WALL | the guild | Part 3: the rearguard at the bridge (the turret only as the last stand: the owner's rule, static defence is not a build) |
 | K5 | d04_concordia | CLOCK AVIARY + SWIFT | the guild | Part 1: mapping the highlands |
-| K6 | d07_spring | TICKING OWL + HIGH LEAP | the honest masters | Part 2: the owls watch the quarters turn; Part 3: the leap onto the tower |
-| K7 | d11_siege (the city: mirror and versus) | SPRING BALLISTA + LONG CHAIN | the city | its walls against the siege lines |
+| K6 | d07_spring | TICKING OWL + HIGH LEAP + THE GREAT WINDER (campaign-units-earlier) | the honest masters | Part 2: the owls watch the quarters turn, the Great Winder sweeps the wrecks; Part 3: the leap onto the tower (and the Serpent's drawing by the brake) |
+| K7 | d11_siege (the city: mirror and versus) | SPRING BALLISTA + LONG CHAIN + THE BRASS SERPENT (campaign-units-earlier) | the city | its walls against the siege lines; GROWN: the Serpent leads the great sortie |
 | B4 | d03_fazenda | STORM SIRE + HATCHLINGS | the stock | Part 2: the Hatchlings watch the commission |
 | B5 (was B6) | d06_queen | GROW to stage 3 + BRUTE | the Brood | Part 2: the Queen; Part 3: the Brute through the palisade |
-| B6 (was B5) | d08_rivers (the swarm: mirror and versus) | BIGGER CLUTCH (Raptors), PACK HUNT, QUICK ROOTS | the swarm | the waves on the Barra |
+| B6 (was B5) | d08_rivers (the swarm: mirror and versus) | THE STORM CHALLENGER + UPDRAFT + PACK HUNT (campaign-units-earlier; BIGGER CLUTCH and QUICK ROOTS went to Act 3's B8) | the swarm | the waves on the Barra; flyers straight over the river at the bluff |
 | B7 | d10_jungle (the swarm: mirror and versus) | MIST TOAD + FOG BANK + MIASMA | the swarm | the fog on the river |
+
+EVERY UNIT BY THE END OF ACT 2 (owner 2026-12-03 09:28-09:29, "all units should be introduced as fast as possible"; job
+campaign-units-earlier, docs/campaign_units_earlier.md): the Drummer (was C10), the Fifer and the Piper (C11), the Great
+Winder (K8), the Brass Serpent (K9) and the Storm Challenger with Updraft (B8) are Act 2's now; Act 3 brings only
+research.
 
 Changes from the ladder doc (Claude's choices 13 and 14): B5 and B6 SWAP (the Queen IS stage 3: d06 must give it);
 C8 and C9 follow the diamond: each front keeps ITS rung (the balloon is the jungle's, the charges the siege's), and the ladder's order

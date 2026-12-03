@@ -145,6 +145,9 @@ units = [
     {"team": "guild", "kind": k, "count": n, "at": "camp", "tag": "army", "tags": ["ours"], "fixed": True} for k, n in ARMY
 ] + [
     {"team": "guild", "kind": "clock_soldier", "count": 1, "at": "camp", "tag": "army", "tags": ["ours"], "if": SAVED_MANY},
+    # (campaign-units-earlier, NEW K6: THE GREAT WINDER, the quarter's own, out of its Heavy Works: tonight's streets fill
+    # with wrecks, the turned machines' and ours, and it sweeps them into cogs)
+    {"team": "guild", "kind": "great_winder", "count": 1, "at": "camp", "tag": "great_winder", "tags": ["ours"], "fixed": True},
     # ---- the quarter's families (spared people) and the council (the hall, the secular voice, Ortlieb, the citizens)
     {"team": "quarter", "kind": "labourer", "as": "settler", "count": 4, "at": "families", "tag": "families"},
     {"team": "council", "kind": "missionary", "as": "varenne_exile", "count": 1, "at": "hall_door", "tag": "voice", "tags": ["varenne"], "if": SPARED},
@@ -440,6 +443,13 @@ line("u_masters", "ulrich", "Three honest masters live out in the quarters: Kess
 line("h_hold", "hollweg", "Hold the council hall and our quarter. Whatever the city does tonight, the hall must not turn.",
      "Segurem a sala do conselho e o nosso bairro. Faça a cidade o que fizer esta noite, a sala não pode virar.",
      "Sostened la sala del consejo y nuestro barrio. Haga lo que haga la ciudad esta noche, la sala no debe volverse.", GU)
+# ---- THE GREAT WINDER (NEW K6, campaign-units-earlier)
+line("u_gw", "ulrich", "The quarter's Great Winder is with us, Meister. Keep it behind the soldiers: it keeps them wound and mends the hurt ones.",
+     "O Grande Enrolador do bairro está connosco, Mestre. Mantenha-o atrás dos soldados: mantém-lhes a corda e conserta os feridos.",
+     "El Gran Dador de Cuerda del barrio está con nosotros, Maestro. Manténgalo detrás de los soldados: les mantiene la cuerda y remienda a los heridos.", GU)
+line("n_sweep", "narrator", "THE GREAT WINDER: the streets are full of brass wrecks now, the turned machines' and ours. Leave the Great Winder standing idle near them: it SWEEPS them into cogs for the Light Works.",
+     "O GRANDE ENROLADOR: as ruas estão agora cheias de destroços de latão, das máquinas viradas e nossos. Deixe o Grande Enrolador parado perto deles: VARRE-os e transforma-os em engrenagens para a Oficina Leve.",
+     "EL GRAN DADOR DE CUERDA: las calles están ahora llenas de restos de latón, de las máquinas vueltas y nuestros. Deja al Gran Dador de Cuerda quieto cerca de ellos: los BARRE y los convierte en engranajes para el Taller Ligero.", GU)
 line("u_leap", "ulrich", "The great spring stands on the mine hill, and they will hold its stairs. Research HIGH LEAP at the Escapement now: by dawn the Springers must jump up that cliff.",
      "A grande mola está no monte da mina, e vão segurar as escadas. Pesquise o PULO ALTO no Escape agora: ao amanhecer os Saltadores têm de saltar aquela falésia.",
      "El gran muelle está en el monte de la mina, y sostendrán sus escaleras. Investiga el SALTO ALTO en el Escape ahora: al amanecer los Saltadores deben saltar ese acantilado.", GU)
@@ -491,6 +501,11 @@ line("u_3", "ulrich", "Put an owl over the hilltop beside a stair. Then pick the
      "Pon un búho sobre la cima junto a una escalera. Luego elige a los Saltadores, pulsa SALTAR y haz clic en la cima: aterrizan detrás de la guardia de la escalera.", GU)
 line("n_brake", "narrator", "Hollweg's hands on the great brake. The spring hums under it, and the floor shakes with it.",
      "As mãos de Hollweg no grande travão. A mola zumbe por baixo, e o chão treme com ela.", "Las manos de Hollweg en el gran freno. El muelle zumba debajo, y el suelo tiembla con él.")
+# ---- THE BRASS SERPENT, seen first (campaign-units-earlier): a drawing in the great spring's tower; built later (d11, e13)
+line("n_drawing", "narrator", "Pinned to the wall beside the brake: a drawing of a serpent made of linked gears, with a biting head. The ink is fresh.",
+     "Pregado na parede ao lado do travão: um desenho de uma serpente feita de engrenagens unidas, com uma cabeça que morde. A tinta está fresca.",
+     "Clavado en la pared junto al freno: un dibujo de una serpiente hecha de engranajes unidos, con una cabeza que muerde. La tinta está fresca.", GU)
+line("h_drawing", "hollweg", "I never drew this.", "Eu nunca desenhei isto.", "Yo nunca dibujé esto.", GU)
 line("h_brake", "hollweg", "If I pull it, everything stops. Theirs, and ours. Every machine in Concórdia, for a season or for good.",
      "Se o puxar, tudo para. As deles, e as nossas. Todas as máquinas de Concórdia, por uma estação ou para sempre.",
      "Si lo tiro, todo se para. Las suyas, y las nuestras. Todas las máquinas de Concórdia, por una estación o para siempre.")
@@ -720,6 +735,9 @@ TR_ += [
       + [{"spare": {"tag": "masters", "on": True}}, {"ping": {"tag": "masters"}}]},
     {"id": "part2_say", "when": {"all": [{"fired": "part2"}, GUILD]}, "delay": 2, "do": [{"say": ["h_13", "mt_13", "n_turn", "u_turn"]}]},
     {"id": "part2_say2", "when": {"all": [{"fired": "part2"}, GUILD]}, "delay": 16, "do": [{"say": ["u_masters", "h_hold"]}]},
+    {"id": "gw_say", "when": {"all": [{"time": 20}, GUILD, {"count": {"tag": "great_winder", "at_least": 1}}]}, "do": [{"say": ["u_gw"]}, {"ping": {"tag": "great_winder"}}]},
+    {"id": "sweep_say", "when": {"all": [{"fired": "part2"}, GUILD, {"count": {"tag": "great_winder", "at_least": 1}}, LIVE]}, "delay": 45, "do": [
+        {"say": ["n_sweep"]}, {"ping": {"tag": "great_winder"}}]},
     {"id": "leap_ask", "when": {"all": [{"fired": "part2"}, GUILD]}, "delay": 30, "do": [
         {"say": ["u_leap"]}, {"objective": {"id": "leap", "set": "active"}}, {"ping": {"tag": "escapement"}}]},
     {"id": "leap_done", "when": {"all": [{"fired": "leap_ask"}, {"researched": {"team": "guild", "tech": "high_leap"}}]}, "do": [
@@ -859,6 +877,7 @@ TR_ += [
     {"id": "at_brake", "when": {"all": [{"fired": "part3"}, {"stay": {"tag": "hollweg", "area": "brake", "secs": BRAKE_SECS}}, LIVE]}, "do": [
         {"objective": {"id": "brake", "set": "done"}}, {"objective": {"id": "noon", "set": "done"}}, {"clock": {"name": "noon", "stop": True}},
         {"say": ["n_brake", "h_brake"]}]},
+    {"id": "drawing", "when": {"all": [{"fired": "at_brake"}, GUILD]}, "do": [{"say": ["n_drawing", "h_drawing"]}]},
     {"id": "brake_mt", "when": {"all": [{"fired": "at_brake"}, JAKOB_ALIVE]}, "do": [{"say": ["mt_brake"]}]},
     {"id": "brake_mt_l", "when": {"all": [{"fired": "at_brake"}, JAKOB_LOST]}, "do": [{"say": ["mt_brake_lost"]}]},
     {"id": "brake_v", "when": {"all": [{"fired": "at_brake"}, SPARED]}, "delay": 0.5, "do": [{"say": ["v_brake"]}]},
@@ -908,7 +927,7 @@ TR_ += [
 # THE ROSTER LADDER (docs/campaign_roster_ladder.md): the honest masters are bound to K6, the Ticking Owl and High Leap
 import roster_ladder   # noqa: E402
 roster_ladder.apply(M, MID)
-for k in ("owl_morph", "high_leap"):
+for k in ("owl_morph", "high_leap", "great_winder"):
     lid = "new_" + k
     T(M["lines"][lid]["text"], roster_ladder.CARDS_PT[k], roster_ladder.CARDS_ES[k])
 

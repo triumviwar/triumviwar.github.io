@@ -76,6 +76,8 @@ FOUGHT = past("d04_concordia.colonists", "fought")          # d04: the valley fo
 PARLEY = {"not": FOUGHT}                                    # d04 canon: the parley: a few come
 JUNGLE_HELD = past("d10_jungle.jungle", "held")
 JUNGLE_THIN = past("d10_jungle.jungle", "thin")
+FAMILIES = {"not": past("p01_leaf.families", "leave")}     # p01 canon (save): the Hollins family's youngest is the fifer
+NO_FAMILIES = past("p01_leaf.families", "leave")            # else the fifer is an orphan of the burnt farm
 FRESH = {"version": "fresh"}                                # d09 `first` = clockwork: the city fought first
 GROWN = {"version": "grown"}                                # d09 `first` = brood: the city grew a year
 CROWN = {"playing": "crown"}
@@ -138,6 +140,12 @@ units = [
     dict(COL, kind="cannon", count=3, tag="guns"),
     dict(COL, kind="mortar", count=2, tag="guns"),
     dict(COL, kind="powder_wagon", count=1, tag="wagons"),
+    # THE BAND (NEW C9: the FIFER and the PIPER, campaign-units-earlier; the Drummer since d09): Tiago came south with the
+    # column; Sergeant Ross, Fairleigh's old piper; the fifer, Ned Hollins (p01 `families` saved) or an orphan of the farm
+    dict(COL, kind="band", **{"as": "tiago_drummer", "count": 1, "tag": "drummer", "tags": ["band"]}),
+    dict(COL, kind="band_piper", **{"as": "ross_piper", "count": 1, "tag": "piper", "tags": ["band"]}),
+    dict(COL, kind="band_fifer", **{"as": "ned_fifer", "count": 1, "tag": "fifer", "tags": ["band"], "if": FAMILIES}),
+    dict(COL, kind="band_fifer", **{"as": "orphan_fifer", "count": 1, "tag": "fifer", "tags": ["band"], "if": NO_FAMILIES}),
     # ---- the valley (co-op p2): Captain Arruda and the militia (d04: fought = many, parley = a few)
     {"team": "valley", "kind": "cuirassier", "as": "arruda", "count": 1, "at": "valley_camp", "tag": "arruda", "fixed": True},
     {"team": "valley", "kind": "musketeer", "as": "valley_militia", "count": 7, "at": "valley_camp", "tag": "militia", "fixed": True, "if": FOUGHT},
@@ -363,7 +371,7 @@ M = {
     "buildings": buildings,
     "objectives": objectives,
     "triggers": [],
-    "heroes": ["ferrer", "ruggieri", "hollweg", "matthias", "arruda"],
+    "heroes": ["ferrer", "ruggieri", "hollweg", "matthias", "arruda", "band"],   # (the band: wounded, never killed)
     "speakers": {
         "king": {"name": T("The King", "O Rei", "El Rey"), "side": "crown", "portrait": "res://campaign/hub/rome_king_face.png"},
         "ferrer": {"name": T("Father Ferrer", "Padre Ferrer", "Padre Ferrer"), "side": "crown"},
@@ -371,6 +379,7 @@ M = {
         "ruggieri": {"name": T("General Ruggieri", "General Ruggieri", "General Ruggieri"), "side": "crown"},
         "hollweg": {"name": T("Meister Hollweg", "Mestre Hollweg", "Maestro Hollweg"), "side": "crown"},
         "matthias": {"name": T("Matthias", "Matthias", "Matthias"), "side": "crown"},
+        "ross": {"name": T("Sergeant Ross", "Sargento Ross", "Sargento Ross"), "side": "crown"},
         "arruda": {"name": T("Captain Arruda", "Capitão Arruda", "Capitán Arruda"), "side": "crown"},
         "narrator": {"name": T("The Siege Lines", "As Linhas de Cerco", "Las Líneas de Asedio"), "side": "crown"},
         "cityn": {"name": T("The City", "A Cidade", "La Ciudad"), "side": "city"},
@@ -475,6 +484,35 @@ line("n_lines_done", "narrator", "The lines are dug. Set the guns behind the ear
 line("n_pay", "narrator", "A convoy comes up the valley road with the army's pay: gold every half minute. The camp's Barracks trains Musketeers, its Foundry guns.",
      "Um comboio sobe a estrada do vale com o soldo do exército: ouro a cada meio minuto. O Quartel do acampamento treina Mosqueteiros, a sua Fundição canhões.",
      "Un convoy sube por el camino del valle con la paga del ejército: oro cada medio minuto. El Cuartel del campamento entrena Mosqueteros, su Fundición cañones.", CR)
+# ---- THE BAND (NEW C9, campaign-units-earlier: the Fifer and the Piper; Tiago's drum since d09)
+line("n_band", "narrator", "THE BAND: the camp has a drum, a fife and the pipes. Stand the three together just behind the line: they are a BAND, and every soldier in their rings fights better. Keep them out of the fighting: they carry no weapon.",
+     "A BANDA: o acampamento tem um tambor, um pífaro e a gaita. Ponha os três juntos logo atrás da linha: são uma BANDA, e cada soldado nos seus círculos luta melhor. Mantenha-os fora da luta: não levam arma.",
+     "LA BANDA: el campamento tiene un tambor, un pífano y la gaita. Pon a los tres juntos justo detrás de la línea: son una BANDA, y cada soldado en sus círculos lucha mejor. Mantenlos fuera de la lucha: no llevan arma.", CR)
+line("ro_band", "ross", "These pipes played for Lord Fairleigh at the farm in Virginia. They will play under this wall.",
+     "Esta gaita tocou para Lorde Fairleigh na fazenda da Virgínia. Vai tocar debaixo desta muralha.",
+     "Esta gaita tocó para Lord Fairleigh en la granja de Virginia. Tocará bajo esta muralla.", CR)
+line("n_ned", "narrator", "The fifer is Ned Hollins, the youngest of the Hollins boys of Virginia. He was a child at the farm. He grew up with the army.",
+     "O pifeiro é Ned Hollins, o mais novo dos rapazes Hollins da Virgínia. Era criança na fazenda. Cresceu com o exército.",
+     "El pifanero es Ned Hollins, el menor de los muchachos Hollins de Virginia. Era un niño en la granja. Creció con el ejército.", CR)
+line("n_orphan", "narrator", "The fifer is an orphan of the burnt farm in Virginia. He grew up with the army and its fife.",
+     "O pifeiro é um órfão da fazenda queimada da Virgínia. Cresceu com o exército e o seu pífaro.",
+     "El pifanero es un huérfano de la granja quemada de Virginia. Creció con el ejército y su pífano.", CR)
+line("n_solo", "narrator", "The machines are at the earthworks. Play a band SOLO now: on each musician's card, SOLO. The drum quickens, the fife loads faster, the pipes put weight behind the bayonet.",
+     "As máquinas estão nas trincheiras. Toque agora um SOLO da banda: no painel de cada músico, SOLO. O tambor apressa, o pífaro carrega mais depressa, a gaita dá peso à baioneta.",
+     "Las máquinas están en las trincheras. Toca ahora un SOLO de la banda: en el panel de cada músico, SOLO. El tambor apresura, el pífano carga más deprisa, la gaita da peso a la bayoneta.", CR)
+line("ro_solo", "ross", "Pipes up, lads! Give them the bayonet!", "Gaita no ar, rapazes! Deem-lhes a baioneta!", "¡Gaita arriba, muchachos! ¡Dadles la bayoneta!", CR)
+line("n_solo3", "narrator", "The heaviest sortie of the night. Every solo now.", "A surtida mais pesada da noite. Todos os solos agora.",
+     "La salida más pesada de la noche. Todos los solos ahora.", CR)
+# ---- THE BRASS SERPENT (NEW K7 for the city, campaign-units-earlier): GROWN, it leads the great sortie
+line("n_serpent", "narrator", "At the head of the great sortie: a serpent of brass gears as long as a wagon. Round shot and shells break gears off its tail: every gear lost makes it shorter and weaker.",
+     "À frente da grande surtida: uma serpente de engrenagens de latão tão comprida como uma carroça. A bala rasa e as granadas partem-lhe engrenagens da cauda: cada engrenagem perdida torna-a mais curta e mais fraca.",
+     "Al frente de la gran salida: una serpiente de engranajes de latón tan larga como un carro. La bala rasa y las granadas le rompen engranajes de la cola: cada engranaje perdido la hace más corta y más débil.", CR)
+line("f_serpent", "ferrer", "Hollweg had found its drawing in his own tower, three years before, in a hand he did not know. Now the city had built it.",
+     "Hollweg tinha encontrado o seu desenho na sua própria torre, três anos antes, numa letra que não conhecia. Agora a cidade construíra-o.",
+     "Hollweg había encontrado su dibujo en su propia torre, tres años antes, con una letra que no conocía. Ahora la ciudad lo había construido.", CR)
+line("cn_serpent", "cityn", "The Heavy Works sends out a BRASS SERPENT at the head of the sortie. It is yours: GROW it with gears from the Heavy Works.",
+     "A Oficina Pesada manda uma SERPENTE DE LATÃO à frente da surtida. É sua: faça-a CRESCER com engrenagens da Oficina Pesada.",
+     "El Taller Pesado envía una SERPIENTE DE LATÓN al frente de la salida. Es tuya: hazla CRECER con engranajes del Taller Pesado.", CI)
 line("n_charges_done", "narrator", "The guns have their prepared charges.", "Os canhões têm as suas cargas preparadas.", "Los cañones tienen sus cargas preparadas.", CR)
 # ---- part 2: the sorties
 line("n_night", "narrator", "Night. The city comes out of its gates. THE SORTIES: beat each one back at the batteries.",
@@ -572,9 +610,9 @@ line("f_hurt", "ferrer", "A scratch. I have been hurt by worse things than a mac
 line("cn_1", "cityn", "You are the city: its works, its gates, its machines on the wall. The Crown digs its lines on the plateau. Break the siege: blow the siege park's magazine in the camp, or bring down the old priest, Father Ferrer.",
      "Você é a cidade: as suas oficinas, os seus portões, as suas máquinas na muralha. A Coroa cava as suas linhas no planalto. Quebre o cerco: exploda o paiol do parque de cerco no acampamento, ou derrube o velho padre, o Padre Ferrer.",
      "Eres la ciudad: sus talleres, sus puertas, sus máquinas en la muralla. La Corona cava sus líneas en el altiplano. Rompe el asedio: vuela el polvorín del parque de asedio en el campamento, o derriba al viejo sacerdote, el Padre Ferrer.", CI)
-line("cn_k7", "cityn", "The arsenal's Heavy Works makes Spring Ballistas; its Escapement teaches the Netters the Long Chain. The plates under the streets keep everything wound.",
-     "A Oficina Pesada do arsenal faz Balestras de Mola; o seu Escape ensina aos Lança-Redes a Corrente Longa. As placas debaixo das ruas mantêm tudo com corda.",
-     "El Taller Pesado del arsenal hace Ballestas de Muelle; su Escape enseña a los Lanzarredes la Cadena Larga. Las placas bajo las calles lo mantienen todo con cuerda.", CI)
+line("cn_k7", "cityn", "The arsenal's Heavy Works makes Spring Ballistas and the BRASS SERPENT; its Escapement teaches the Netters the Long Chain. The plates under the streets keep everything wound.",
+     "A Oficina Pesada do arsenal faz Balestras de Mola e a SERPENTE DE LATÃO; o seu Escape ensina aos Lança-Redes a Corrente Longa. As placas debaixo das ruas mantêm tudo com corda.",
+     "El Taller Pesado del arsenal hace Ballestas de Muelle y la SERPIENTE DE LATÓN; su Escape enseña a los Lanzarredes la Cadena Larga. Las placas bajo las calles lo mantienen todo con cuerda.", CI)
 line("cn_more", "cityn", "More machines come out of the works: they are yours.", "Mais máquinas saem das oficinas: são suas.", "Más máquinas salen de los talleres: son tuyas.", CI)
 line("cn_mine", "cityn", "Something moves in the old galleries under the wall, toward the great spring.",
      "Algo se mexe nas galerias velhas debaixo da muralha, em direção à grande mola.", "Algo se mueve en las galerías viejas bajo la muralla, hacia el gran muelle.", CI)
@@ -618,7 +656,7 @@ line("k_end_c", "king", "That is not how it went. The siege held. Hear it again 
 
 # (a quick player is past the part a chatty line belongs to: those lines are dropped unseen once the next part begins)
 for lid in ["n_pay", "n_dusk", "j_weak", "n_weak", "f_hollweg", "j_hollweg", "h_prisoner", "f_prisoner", "a_hello", "a_hello_few", "n_probe", "r_probe",
-            "n_probe2", "n_probe3", "n_owls_camp", "r_charges", "n_lines_done"]:
+            "n_probe2", "n_probe3", "n_owls_camp", "r_charges", "n_lines_done", "n_band", "ro_band", "n_ned", "n_orphan", "n_solo", "ro_solo"]:
     L[lid]["until"] = "part2"
 for lid in ["f_night", "n_s1", "n_s2", "n_s3", "n_s3_grown", "f_log", "m_postern", "n_breach"]:
     L[lid]["until"] = "part3"
@@ -758,6 +796,14 @@ TR_ += [
         {"say": ["f_hollweg"]}, {"say": ["j_hollweg"], "if": JAKOB_ALIVE}, {"ping": {"area": "hollweg_post"}}, {"reveal": {"area": "hollweg_post", "side": "crown", "secs": 20}}]},
     {"id": "hollweg_here", "when": {"all": [{"time": 34}, SPRING_STOPPED, CROWN, P1]}, "do": [{"say": ["h_prisoner", "f_prisoner"]}]},
     {"id": "charges_say", "when": {"all": [{"time": 52}, CROWN, P1]}, "do": [{"say": ["r_charges"]}, {"ping": {"tag": "c_armoury"}}]},
+    # THE BAND (NEW C9): told at the start, the fifer by p01 `families`; a SOLO asked for when the machines reach the earthworks
+    {"id": "band_say", "when": {"all": [{"time": 20}, CROWN, P1]}, "do": [
+        {"say": ["n_band", "ro_band"]}, {"say": ["n_ned"], "if": FAMILIES}, {"say": ["n_orphan"], "if": NO_FAMILIES}, {"ping": {"tag": "band"}}]},
+    {"id": "band_post", "when": {"all": [{"time": 1.0}, NO_CROWN]}, "do": [{"order": {"tag": "band", "do": "move", "to": "bat_w"}}]},
+    {"id": "solo_say", "when": {"all": [{"fired": "probe1"}, CROWN, {"count": {"tag": "band", "at_least": 1}}, LIVE]}, "delay": 8, "do": [
+        {"say": ["n_solo", "ro_solo"]}, {"ping": {"tag": "band"}}]},
+    {"id": "solo_say3", "when": {"all": [{"fired": "s3"}, CROWN, {"count": {"tag": "band", "at_least": 1}}, LIVE]}, "delay": 6, "do": [
+        {"say": ["n_solo3"]}, {"ping": {"tag": "band"}}]},
     {"id": "charges_done", "when": {"researched": {"team": "column", "tech": "charges"}}, "do": [
         {"objective": {"id": "charges", "set": "done"}}, {"say": ["n_charges_done"]}]},
     # the scripted column (the city played): its pioneers keep to the camp, its army holds the lines
@@ -892,6 +938,12 @@ TR_ += [
         {"say": ["n_up"]}, {"ping": {"area": "park_near"}}, {"objective": {"id": "diggers", "set": "hidden"}}, {"clock": {"name": "diggers", "stop": True}},
         {"wind": {"team": "city", "share": 1.0}}, {"retag": {"tag": "diggers", "as": "sortie"}}]},
     sortie("g1", {"fired": "hold_on"}, ["north_gate", "west_gate"], 3, delay=8, to="camp_mid", extra=[("springer", 1, None)]),
+    # THE BRASS SERPENT leads the great sortie (GROWN; NEW K7 for the city's player: his to lead)
+    {"id": "serpent", "when": {"all": [{"fired": "g1"}, LIVE]}, "do": [
+        {"spawn": {"team": "city", "kind": "brass_serpent", "count": 1, "at": IN_OF["north_gate"], "tag": "serpent", "tags": ["sortie", "c_all"], "fixed": True,
+                   "order": {"do": "attack", "to": "camp_mid"}}},
+        {"wind": {"team": "city", "share": 1.0}}, {"ping": {"area": "north_out"}},
+        {"say": ["n_serpent"], "if": CROWN}, {"say": ["f_serpent"], "if": CROWN}, {"say": ["cn_serpent"], "if": CITY_P}]},
     sortie("g2", {"fired": "hold_on"}, ["south_gate"], 4, delay=55, to="camp_mid", extra=[("netter", 1, None), ("pendulum", 1, NORMAL_UP)], line_ids=["n_wave"]),
     sortie("g3", {"fired": "hold_on"}, ["north_gate", "west_gate", "south_gate"], 2, delay=100, to="camp_mid",
            extra=[("ballista", 1, None), ("pendulum", 1, NORMAL_UP), ("springer", 1, None)], line_ids=["n_wave_big"]),
@@ -948,12 +1000,23 @@ M["triggers"] = fixed
 import roster_ladder   # noqa: E402
 roster_ladder.apply(M, MID, story_deny={"column": ["town_hall", "farm", "church", "missionary", "balloon", "labourer", "messenger", "powder_mill"]})
 roster_ladder.apply(M, MID, story_deny={"city": ["clocktower", "cog_press", "mainspring"]}, faction="clockwork")
-for k in ("charges", "quadrant", "ballista", "long_chain"):
+for k in ("charges", "quadrant", "band_fifer", "band_piper", "ballista", "long_chain", "brass_serpent"):
     T(M["lines"]["new_" + k]["text"], roster_ladder.CARDS_PT[k], roster_ladder.CARDS_ES[k])
 
 # ---------------------------------------------------------------- texts this mission brings elsewhere (their pt / es here):
 # the new roles (scripts/campaign/rebels.gd), the hub talks after d11 (campaign/campaign.json), the war map's line
 OTHER = [
+    # (campaign-units-earlier: the band's roles in scripts/campaign/rebels.gd)
+    ("Tiago", "Tiago", "Tiago"),
+    ("Sergeant Ross", "Sargento Ross", "Sargento Ross"),
+    ("Ned Hollins", "Ned Hollins", "Ned Hollins"),
+    ("The fifer", "O pifeiro", "El pifanero"),
+    ("Sergeant Angus Ross, Lord Fairleigh's old piper, from Virginia to the highlands of Brazil.", "O Sargento Angus Ross, o velho gaiteiro de Lorde Fairleigh, da Virgínia ao planalto do Brasil.",
+     "El Sargento Angus Ross, el viejo gaitero de Lord Fairleigh, de Virginia al altiplano de Brasil."),
+    ("Ned Hollins, the youngest of the Hollins boys of Virginia, the army's fifer now.", "Ned Hollins, o mais novo dos rapazes Hollins da Virgínia, agora o pifeiro do exército.",
+     "Ned Hollins, el menor de los muchachos Hollins de Virginia, ahora el pifanero del ejército."),
+    ("An orphan of the burnt farm in Virginia, who grew up with the army and its fife.", "Um órfão da fazenda queimada da Virgínia, que cresceu com o exército e o seu pífaro.",
+     "Un huérfano de la granja quemada de Virginia, que creció con el ejército y su pífano."),
     ("Father Ferrer", "Padre Ferrer", "Padre Ferrer"),
     ("Jakob", "Jakob", "Jakob"),
     ("Meister Hollweg", "Mestre Hollweg", "Maestro Hollweg"),

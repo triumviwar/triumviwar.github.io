@@ -319,19 +319,16 @@
 					"charge",
 					"armour",
 					"powder_wagon",
+					"band",
 					"balloon",
 					"charges",
 					"quadrant",
-					"band"
+					"band_fifer",
+					"band_piper"
 				],
-				"new": [
-					"band"
-				],
+				"new": [],
 				"if_won": {
-					"e03_virginia": [
-						"band_fifer",
-						"band_piper"
-					],
+					"e03_virginia": [],
 					"e12_exiles": [
 						"flintlock",
 						"caplock",
@@ -675,7 +672,8 @@
 			"fixed": true,
 			"kind": "band",
 			"count": 1,
-			"tag": "drummer"
+			"tag": "drummer",
+			"as": "tiago_drummer"
 		},
 		{
 			"team": "column",
@@ -10694,23 +10692,11 @@
 					}
 				}
 			]
-		},
-		{
-			"id": "ladder_new",
-			"when": {
-				"time": 8
-			},
-			"do": [
-				{
-					"say": [
-						"new_band"
-					]
-				}
-			]
 		}
 	],
 	"heroes": [
-		"ruggieri"
+		"ruggieri",
+		"drummer"
 	],
 	"speakers": {
 		"king": {
@@ -10746,10 +10732,6 @@
 		"firen": {
 			"name": "The Road",
 			"side": "fire"
-		},
-		"new": {
-			"name": "NEW IN YOUR ARMY",
-			"side": "column"
 		}
 	},
 	"lines": {
@@ -11093,12 +11075,6 @@
 		"n_end_f": {
 			"who": "firen",
 			"text": "The ships sailed half empty, and the road to the sea stayed full."
-		},
-		"new_band": {
-			"who": "new",
-			"to": "column",
-			"text": "NEW: THE DRUMMER. The army's drum: soldiers in his ring (five tiles) march a little faster, and his SOLO quickens them more for a few seconds. Here he does more: a group of Brazil's people with the Drummer beside it keeps the army's pace. The Armoury trains more where there is one.",
-			"portrait": "res://assets/icons/band.png"
 		}
 	},
 	"stills": {

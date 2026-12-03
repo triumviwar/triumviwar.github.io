@@ -2778,6 +2778,28 @@
 					]
 				}
 			]
+		},
+		{
+			"id": "ross_dawn",
+			"when": {
+				"fired": "dawn"
+			},
+			"delay": 6,
+			"do": [
+				{
+					"sound": {
+						"name": "band/pipes_scotland",
+						"area": "manor",
+						"vol": -4.0
+					}
+				},
+				{
+					"say": [
+						"n_ross",
+						"f_ross"
+					]
+				}
+			]
 		}
 	],
 	"speakers": {
@@ -3044,6 +3066,16 @@
 		"t_band_near": {
 			"who": "tomasz",
 			"text": "The band is past the woods. They are almost at the farm!"
+		},
+		"n_ross": {
+			"who": "tomasz",
+			"text": "At sunrise a sergeant of the Governor's company stood on the manor's steps with his pipes, and played.",
+			"to": "crown"
+		},
+		"f_ross": {
+			"who": "fairleigh",
+			"text": "Play, Ross. Let them hear on the hill that we are still here.",
+			"to": "crown"
 		}
 	},
 	"stills": {
