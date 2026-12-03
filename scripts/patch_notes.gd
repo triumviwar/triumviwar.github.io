@@ -4,6 +4,10 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"The Brood computer hunts down a small enemy group loose on its ground (two Clock Soldiers chasing a grub by its turtle) with a squad of its nearest warriors, not its whole army, follows it for a few seconds when it steps out of sight, and goes home after. Not while an enemy army is on the move or attacking its home.",
+		"The Brood computer answers an air scout over its base: with nothing else that hits flyers, the Venom Sire (or the Storm Sire) gets up from his nest, shoots it while it stays in the base, and roots again after.",
+	]},
 	{"v": "0.38.336", "items": [
 		"Tournaments: every game keeps its match log, even one left before its end; the tournament page has COPY LAST GAME'S LOG.",
 	]},

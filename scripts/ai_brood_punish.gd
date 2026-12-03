@@ -41,6 +41,7 @@ const COOL := 15.0              # (s) a group that got away is left alone this l
 const EVERY := 0.5              # (s) looked at at most this often
 const PAUSE := 60.0             # (s) no new hunt this long after one ran into an army (its friends came)
 const MAX_SQUAD := 8            # never more creatures than this in a squad
+const FAST := 88.0              # a group mostly this quick (Raptors, riders) is not hunted: it is not caught
 
 var ai = null                   # AIBroodNew
 var game: Game = null
@@ -138,12 +139,16 @@ func _look(q: Unit, army: Array) -> void:
 			done[g] = true
 		var v := 0.0
 		var riders := 0.0
+		var fast := 0.0
 		for g in group:
 			v += float(Game.unit_value(g))
 			if AIBroodNew.is_rider(g):
 				riders += float(Game.unit_value(g))
-		if riders >= v * 0.5:
-			continue            # (riders: the Brood's own anti-rider doctrine, no chase: AIBroodNew._nb_defend_riders)
+			if float(g.d.get("speed", 0)) >= FAST:
+				fast += float(Game.unit_value(g))
+		if riders >= v * 0.5 or fast >= v * 0.5:
+			continue            # (riders: the Brood's own anti-rider doctrine, no chase: AIBroodNew._nb_defend_riders; and
+			                    # quick ones (Raptors) are not caught either: in the mirror 8 hunts of Raptors won none)
 		if v > MAX_V or group.size() > MAX_N or v > free_v * MAX_SHARE:
 			continue            # (no small group: the defence's, or the army's)
 		if not _loose(group):

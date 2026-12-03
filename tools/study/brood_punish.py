@@ -14,9 +14,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import qa_matches as qm
 
 DATA = os.path.join(qm.ROOT, "docs/brood_punish/data")
-ARMS = {"on": [], "off": ["bp:off"], "off_b": ["bp:off"], "on_b": []}     # (off_b: the same games off again, for the noise)
+ARMS = {"on": [], "off": ["bp:off"], "off_b": ["bp:off"], "on_b": [], "on_m": [], "on_mb": []}     # (off_b: the same games off again, for the noise)
 OLD = {"on_v1": [], "on_v2": [], "on_v3": [], "on_v3b": []}     # (earlier builds, data kept: v1 hunted the head of a push; v2 groups up to 600 / 22 Raptors; v3 (twice) still sent squads at the van of a push at ~8:00)
 END = 900
+CELL = ""           # (run ... --cell br: only that cell's games)
 CELLS = [("clockwork", 8), ("crown", 4), ("brood", 4)]
 
 
@@ -65,6 +66,8 @@ def run(arm, jobs=2, first=0):
     out = "/tmp/brood_punish_run/" + arm
     data = os.path.join(DATA, arm)
     gl = games()[: first or None]
+    if CELL:
+        gl = [g for g in gl if g[0].split("_")[2] == CELL]
     with ThreadPoolExecutor(jobs) as ex:
         for r in ex.map(lambda g: qm.run_one(g, out, END, data), gl):
             print(r, flush=True)
@@ -104,6 +107,7 @@ if __name__ == "__main__":
     if sys.argv[1] == "run":
         jobs = int(sys.argv[sys.argv.index("--jobs") + 1]) if "--jobs" in sys.argv else 2
         first = int(sys.argv[sys.argv.index("--first") + 1]) if "--first" in sys.argv else 0
+        CELL = sys.argv[sys.argv.index("--cell") + 1] if "--cell" in sys.argv else ""
         run(sys.argv[2], jobs, first)
     elif sys.argv[1] == "table":
         table(sys.argv[2] if len(sys.argv) > 2 else "on")
