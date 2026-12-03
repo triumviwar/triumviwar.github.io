@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"THE BROOD COMPUTER FINISHES A WON GAME (no number changed): a Brood far ahead no longer stands its whole army in one spot. In the owner's game its wave reached the Clockwork's second base, broke it, then stayed there three and a half minutes beside the last half-burnt buildings with Ticking Owls hovering overhead (its Raptors can't bite a flyer) while every new creature joined it on the same spot. Now flyers it can't hit no longer hold a wave at its goal, its idle creatures go for the enemy buildings beside them, and when the Brood is clearly ahead (its army two and a half times what it has seen of the enemy's, as many halls and as much income, or four times the enemy's army, or at its supply cap) the whole army but a small guard goes for the enemy's halls and production one after another until none is left (docs/brood_finish.md).",
+	]},
 	{"v": "0.38.336", "items": [
 		"Tournaments: every game keeps its match log, even one left before its end; the tournament page has COPY LAST GAME'S LOG.",
 	]},
