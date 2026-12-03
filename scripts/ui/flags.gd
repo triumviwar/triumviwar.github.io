@@ -1,6 +1,7 @@
 class_name FlagIcon
 extends Control
-## A national flag drawn in code (no image files): "en" the United States, "pt" Brazil, "es" Spain.
+## A national flag: "en" the United States, "pt" Brazil, "es" Spain. The painted flags (assets/ui/flags/<code>.png,
+## ChatGPT 2026-12-04, the art queue's item 7) when they are there, else drawn in code.
 ## Used by the language buttons on the main menu and in Settings. Proportions follow the real
 ## flags (US 19:10, Brazil 10:7, Spain 3:2), fitted into the control's rect and centred.
 
@@ -16,6 +17,17 @@ static func make(c: String, size: Vector2) -> FlagIcon:
 
 
 func _draw() -> void:
+	var p := "res://assets/ui/flags/%s.png" % code
+	if ResourceLoader.exists(p):
+		var tex: Texture2D = load(p)
+		var tr := float(tex.get_width()) / float(tex.get_height())
+		var tw := size.x
+		var th := tw / tr
+		if th > size.y:
+			th = size.y
+			tw = th * tr
+		draw_texture_rect(tex, Rect2((size - Vector2(tw, th)) * 0.5, Vector2(tw, th)), false)
+		return
 	var ratio := {"en": 1.9, "pt": 10.0 / 7.0, "es": 1.5}[code] as float
 	var w := size.x
 	var h := w / ratio
