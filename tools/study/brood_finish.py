@@ -180,6 +180,30 @@ if __name__ == "__main__":
                 print("| %s | %s | %d | %d | %d | %d | %d | %d | %d | %s | %s | %s | %s | %s | %s | %s | %d (%d) |" % (
                     mu, a, s["n"], s["W"], s["w"], s["="], s["l"], s["L"], s["decided"], mmss(s["end_med"]), f1(s["hl"]),
                     f1(s["fhl"]), f0(s["a12"]), f0(s["fa12"]), f0(s["a16"]), f0(s["fa16"]), s["fin_games"], s["fin_starts"]))
+        if "--pairs" in sys.argv:
+            # game by game (the same map, seed and spots), and what the finisher did where it started
+            order = {"W": 4, "w": 3, "=": 2, "l": 1, "L": 0}
+            print("\n| matchup | games in both | fin better | same | fin worse | fin arm: games it started | of those won outright | at the bell ahead | behind/beaten | its stops by reason | fin arm: beaten without a start |")
+            print("|---|---|---|---|---|---|---|---|---|---|---|")
+            for mu in OPP:
+                b, f = rows("base", mu), rows("fin", mu)
+                both = sorted(set(b) & set(f))
+                if not both:
+                    continue
+                better = sum(1 for t in both if order[f[t]["res"]] > order[b[t]["res"]])
+                worse = sum(1 for t in both if order[f[t]["res"]] < order[b[t]["res"]])
+                st_ = [x for x in f.values() if x["fin_starts"] > 0]
+                why = {}
+                for x in st_:
+                    for l in x["fin_lines"]:
+                        if "stops (" in l:
+                            k = l.split("stops (")[1].split(")")[0].split(":")[0]
+                            k = "lost" if k.startswith("lost") else ("outweighed" if "outweighs" in l else ("home" if "at home" in l else k))
+                            why[k] = why.get(k, 0) + 1
+                print("| %s | %d | %d | %d | %d | %d | %d | %d | %d | %s | %d |" % (mu, len(both), better, len(both) - better - worse, worse,
+                      len(st_), sum(1 for x in st_ if x["res"] == "W"), sum(1 for x in st_ if x["res"] == "w"),
+                      sum(1 for x in st_ if x["res"] in ("l", "L")), ", ".join("%s %d" % kv for kv in sorted(why.items())) or "-",
+                      sum(1 for x in f.values() if x["res"] == "L" and x["fin_starts"] == 0)))
         if "--games" in sys.argv:
             for mu in OPP:
                 for a in arms:
