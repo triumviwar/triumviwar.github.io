@@ -124,6 +124,9 @@ W/L won/lost outright, w/l ahead/behind by 10% at 15:00, = level.
 | **final (two runs)** | Crown | 8 | +0.64 | wwwwwww= | 7 | 0 | 5 (1) | 0 |
 | **final (two runs)** | Brood (mirror) | 8 | -0.02 | WLWLWLWL | 4 | 4 | 2 (0) | 0 |
 
+(The final v Clockwork / v Crown runs were played before the quick-group gate was added; it changes nothing against them:
+their quick fighters are riders, already left alone, or flyers, not hunted by this rule. The final mirror runs have it.)
+
 Final against off (pooled, Welch): v the Clockwork +0.29 (t 0.5), v the Crown -0.21 (t -0.8), the mirror -0.83 (t -1.1;
 in the mirror both sides play the rule, it fired twice in 8 games, and every game was won by the spot A side: a spot
 effect, not the rule). **No measurable harm, no measurable gain**: what the rule does is too small to move a 15-minute
