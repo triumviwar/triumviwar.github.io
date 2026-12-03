@@ -23,6 +23,36 @@ if [ "$1" = "tournament" ]; then
 	echo "(full log in $OUT)"
 	exit $RC
 fi
+if [ "$1" = "ww" ]; then
+	# THE WORLD WAR ONLINE (docs/ww_online.md): a host and a guest play one war through a local relay.
+	#   tools/test_online.sh ww [fight]   (fight: also an online FIGHT IT match between the two; SHOTS=<dir> pictures)
+	PORT=${PORT:-8797}
+	OUT=${TMPDIR:-/tmp}/triumviwar_ww_$$
+	mkdir -p "$OUT"
+	node tools/relay/local_relay.mjs $PORT > "$OUT/relay.log" 2>&1 &
+	RELAY=$!
+	sleep 1
+	if [ -n "$SHOTS" ]; then
+		mkdir -p "$SHOTS"
+		RUN="xvfb-run -a godot --resolution 1280x720 --script res://tools/test_ww_online.gd --"
+		EXTRA="shots:$SHOTS"
+	else
+		RUN="godot --headless --script res://tools/test_ww_online.gd --"
+		EXTRA=""
+	fi
+	$RUN role:host relay:ws://127.0.0.1:$PORT code:WTEST code2:WTST2 $EXTRA $2 > "$OUT/host.log" 2>&1 &
+	HOST=$!
+	sleep 4
+	$RUN role:guest relay:ws://127.0.0.1:$PORT code:WTEST code2:WTST2 $EXTRA $2 > "$OUT/guest.log" 2>&1 &
+	GUEST=$!
+	wait $GUEST
+	wait $HOST
+	kill $RELAY 2>/dev/null
+	grep -h "CHECK\|ALL OK\|SOME FAILED\|TIMEOUT\|SCRIPT ERROR" "$OUT/host.log" "$OUT/guest.log"
+	echo "(full logs in $OUT)"
+	! grep -q "SOME FAILED\|TIMEOUT\|SCRIPT ERROR\| FAIL " "$OUT/host.log" "$OUT/guest.log"
+	exit $?
+fi
 if [ "$1" = "spectators" ]; then
 	PORT=${PORT:-8798}
 	OUT=${TMPDIR:-/tmp}/triumviwar_spectators_$$

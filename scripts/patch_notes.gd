@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.347", "items": [
+		"WORLD WAR ONLINE (PLAY > WORLD WAR > ONLINE): play one world war with friends on other devices. One of you hosts the war and tells the others the room's code; each friend takes a side. The host's game keeps the war and applies everyone's turn; the others watch the marches on their own map. Battles: auto-resolve, or FIGHT IT: between two people an online match of the two armies, against a computer on the player's own device. The host saves the war and can host it again later: friends come back with the new code and sit at their side by their name; a friend who is away can be waited for, or their side goes to the computer.",
+	]},
 	{"v": "0.38.346", "items": [
 		"Replays now carry the match log: a COPY LOG button on the Replays page copies it, so a replay you send is the whole report. Older replays give the setup and the computers' own notes.",
 	]},

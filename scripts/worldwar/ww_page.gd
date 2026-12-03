@@ -34,6 +34,12 @@ var busy := false                  # a computer's turn under way (the player's b
 var _leave_wanted := false         # SAVE & LEAVE pressed while a computer moved: done after its move (qa-click-sweep)
 var _pending := {}                 # a battle waiting for the player's choice
 var _after_battle := Callable()
+var net: WWNet = null              # ONLINE (docs/ww_online.md): the war's room (null: a war on this device)
+var _note_to := ""                 # host: a guest's order being applied: its results go to that side as notes
+var _turn_key := ""                # guest: the season and turn last shown (a new one starts its turn on this screen)
+var _won_shown := false
+var _asked := false                # guest: the battle question now shown
+var _away_asked := ""              # host: the side whose absent player was asked about
 
 
 # ------------------------------------------------------------------ the setup page
@@ -199,10 +205,15 @@ static func show_war(m: Node, w: WWWar, note := "") -> WWPage:
 	p.war = w
 	p.name = "WorldWar"
 	p.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	var wn: Variant = m.get("ww_net")
+	if wn is WWNet and is_instance_valid(wn) and (wn as WWNet).started:
+		p.net = wn
+		p.net.page = p
 	root.add_child(p)
 	p._build()
-	# a battle the game was closed in the middle of: decided at once now
-	if w.d.has("fighting"):
+	# a battle the game was closed in the middle of: decided at once now (online the host decides that when it opens
+	# the war's room again: WWNet.host_resume)
+	if p.net == null and w.d.has("fighting"):
 		var b: Dictionary = w.d["fighting"]
 		w.d.erase("fighting")
 		if not w.army(String(b.get("att", ""))).is_empty():
@@ -210,6 +221,9 @@ static func show_war(m: Node, w: WWWar, note := "") -> WWPage:
 	p.refresh()
 	if note != "":
 		p._toast(note)
+	if p.net and not p.net.is_host:
+		p.state_arrived.call_deferred(w, note == "")
+		return p
 	p._start_turn.call_deferred(note == "")
 	return p
 
@@ -246,13 +260,13 @@ func _build() -> void:
 	var bh := 40 if pc else 50
 	for it in [["-", func() -> void: map.zoom_by(1.0 / 1.4)], ["+", func() -> void: map.zoom_by(1.4)],
 			["HELP", func() -> void: show_help(main, self)], ["LOG", func() -> void: _show_log()],
-			["SAVE & LEAVE", func() -> void: _leave()]]:
+			["LEAVE" if (net and not net.is_host) else "SAVE & LEAVE", func() -> void: _leave()]]:
 		var b: Button = main._button(String(it[0]), it[1])
 		b.custom_minimum_size = Vector2(44 if String(it[0]).length() == 1 else 0, bh)
 		b.add_theme_font_size_override("font_size", 15 if pc else 17)
 		b.name = "WW_" + String(it[0]).replace(" ", "").replace("&", "")
 		bar.add_child(b)
-		if String(it[0]) == "SAVE & LEAVE":
+		if String(it[0]) == "SAVE & LEAVE" or String(it[0]) == "LEAVE":
 			main._set_back(b)          # (Esc and the phone's back: an open panel closes first, then SAVE & LEAVE)
 	end_btn = main._button("END TURN", func() -> void: _end_turn())
 	end_btn.custom_minimum_size = Vector2(150 if pc else 170, bh)
@@ -324,13 +338,17 @@ func _update_free() -> void:
 func refresh() -> void:
 	var f := war.current()
 	map.set_skin_for(_skin_side(f))
+	if net:
+		net.mark()
 	top_season.text = WWRules.season_name(int(war.d["season"])) + "  " + (Loc.t("(season %d of %d)") % [int(war.d["season"]) + 1, int(war.d["seasons"])] if int(war.d["seasons"]) > 0 else "")
-	top_side.text = Loc.t("%s's turn") % Loc.t(WWRules.NAME[f])
+	top_side.text = Loc.t("%s's turn") % (net.who_text(f) if net and war.is_human(f) else Loc.t(WWRules.NAME[f]))
 	top_side.add_theme_color_override("font_color", WWRules.COLOUR[f].lightened(0.4))
+	if net and _mine() != "":
+		f = _mine()          # (online: the computer's money is no business of yours: your own side's line)
 	var inc := war.income(f)
 	top_gold.text = Loc.t("Gold %d  ·  income %d, upkeep %d a season  ·  lands %d, key regions %d") % [war.gold(f), int(inc[1]), war.upkeep(f), war.regions_of(f).size(), war.key_count(f)]
 	top_gold.tooltip_text = top_gold.text
-	end_btn.disabled = busy or not war.is_human(f) or String(war.d["winner"]) != ""
+	end_btn.disabled = busy or not _local(war.current()) or String(war.d["winner"]) != "" or war.d.has("ask") or war.d.has("fighting")
 	_update_hint()
 	map.queue_redraw()
 
@@ -339,6 +357,17 @@ func _update_hint() -> void:
 	var f := war.current()
 	if String(war.d["winner"]) != "":
 		hint.text = Loc.t("The war is over.")
+	elif net and war.d.has("fighting"):
+		var fb: Dictionary = war.d["fighting"]
+		hint.text = Loc.t("The battle of %s is being fought (%s against %s). The war waits for its end.") % [
+			Loc.t(String(WWRules.region(String(fb["region"]))["name"])), _side_words(String(fb["att_f"])), _side_words(String(fb["def_f"]))]
+	elif net and war.d.has("ask") and not _local(String(war.d["ask"].get("f", ""))):
+		hint.text = Loc.t("Waiting for %s to answer the battle question.") % net.who_text(String(war.d["ask"].get("f", "")))
+	elif net and war.is_human(f) and not _local(f):
+		if net.is_here(f):
+			hint.text = Loc.t("%s is playing their turn. Watch the map.") % net.who_text(f)
+		else:
+			hint.text = Loc.t("%s has left the room. Their side waits for them.") % net.who_text(f)
 	elif busy or not war.is_human(f):
 		hint.text = Loc.t("%s is moving...") % Loc.t(WWRules.NAME[f])
 	elif map.selected_army != "" and not map.targets.is_empty():
@@ -375,7 +404,7 @@ func _on_region(rid: String) -> void:
 	# a region of the side playing with an army of its own that can still march: pick that army too
 	var f := war.current()
 	var aid := ""
-	if war.is_human(f):
+	if _local(f):
 		for a in war.armies_at(rid, f):
 			if not bool(a["moved"]):
 				aid = String(a["id"])
@@ -388,7 +417,7 @@ func _select(aid: String, rid: String) -> void:
 	map.selected_region = rid
 	map.targets = []
 	var a := war.army(aid)
-	if not a.is_empty() and String(a["f"]) == war.current() and war.is_human(war.current()):
+	if not a.is_empty() and String(a["f"]) == war.current() and _local(war.current()) and not war.d.has("fighting"):
 		for m in war.moves_for(aid):
 			map.targets.append(String(m["to"]))
 	_fill_card(rid)
@@ -399,6 +428,10 @@ func _select(aid: String, rid: String) -> void:
 
 
 func _march(aid: String, to: String) -> void:
+	if net and not net.is_host:
+		net.send_order({"k": "move", "a": aid, "to": to})
+		_select("", to)
+		return
 	var res := war.move(aid, to)
 	match String(res.get("kind", "")):
 		"battle":
@@ -470,7 +503,7 @@ func _fill_card(rid: String) -> void:
 	# the armies here
 	for a in war.armies_at(rid):
 		card_box.add_child(_army_box(a, fs))
-	if not war.is_human(f) or busy or String(war.d["winner"]) != "":
+	if not _local(f) or busy or String(war.d["winner"]) != "" or war.d.has("fighting"):
 		return
 	if o == f:
 		# build
@@ -479,6 +512,8 @@ func _fill_card(rid: String) -> void:
 			for b in WWRules.BUILDINGS[f]:
 				card_box.add_child(_action(Loc.t("%s  (%d gold)") % [Loc.t(String(b["name"])), int(b["cost"])], _build_words(b),
 					war.build_problem(rid, String(b["id"])), func() -> void:
+						if _send({"k": "build", "r": rid, "b": String(b["id"])}):
+							return
 						war.build(rid, String(b["id"]))
 						_fill_card(rid)
 						refresh()))
@@ -492,6 +527,8 @@ func _fill_card(rid: String) -> void:
 					desc = Loc.t("%d %s, strength %d.") % [int(units[k]), Loc.t(WWRules.UNIT_NAME[k]), WWRules.regiment_cost(rg)]
 				card_box.add_child(_action(Loc.t("%s  (%d gold)") % [Loc.t(String(rg["name"])), WWRules.regiment_cost(rg)], desc,
 					war.recruit_problem(rid, String(rg["id"])), func() -> void:
+						if _send({"k": "recruit", "r": rid, "g": String(rg["id"])}):
+							return
 						war.recruit(rid, String(rg["id"]))
 						_select(map.selected_army, rid)))
 		else:
@@ -517,7 +554,7 @@ func _army_box(a: Dictionary, fs: int) -> Control:
 		body += "\n" + Loc.t("Led by %s.") % ", ".join(heroes)
 		for h in war.heroes_with(String(a["id"])):
 			body += "\n  " + Loc.t(String(WWRules.hero(h).get("gift", "")))
-	var mine := f == war.current() and war.is_human(f)
+	var mine := f == war.current() and _local(f) and not war.d.has("fighting")
 	if mine:
 		body += "\n" + (Loc.t("It has marched this season.") if bool(a["moved"]) else Loc.t("It can march: tap a glowing region."))
 	var l := UiStyle.text(body, fs, UiStyle.TEXT, HORIZONTAL_ALIGNMENT_LEFT)
@@ -532,6 +569,8 @@ func _army_box(a: Dictionary, fs: int) -> Control:
 			pick.add_theme_font_size_override("font_size", fs)
 			row.add_child(pick)
 		var sp: Button = main._button("SPLIT IN TWO", func() -> void:
+			if _send({"k": "split", "a": String(a["id"])}):
+				return
 			war.split(String(a["id"]))
 			_select(map.selected_army, String(a["at"])))
 		sp.add_theme_font_size_override("font_size", fs)
@@ -587,6 +626,17 @@ func _start_turn(banner := true) -> void:
 		_victory()
 		return
 	var f := war.current()
+	if net and not _local(f):
+		# online: another person's turn (they play it on their device), or a computer's (it runs on the host)
+		busy = false
+		refresh()
+		if net.is_host and not war.is_human(f):
+			busy = true
+			refresh()
+			_ai_next()
+		elif net.is_host:
+			seats_changed()
+		return
 	if war.is_human(f):
 		busy = false
 		refresh()
@@ -594,6 +644,8 @@ func _start_turn(banner := true) -> void:
 			return
 		var lines: Array = []
 		var humans := war.players().values().filter(func(x) -> bool: return String(x) == "you").size()
+		if net:
+			humans = 1
 		if humans > 1:
 			lines.append(Loc.t("Pass the device to the player of %s.") % Loc.t(WWRules.NAME[f]))
 		for e in war.d.get("report", []):
@@ -617,11 +669,15 @@ func _start_turn(banner := true) -> void:
 func _news() -> Array:
 	var f := war.current()
 	var seen := int(war.d.get("seen_" + f, 0))
+	if net and not net.is_host:
+		seen = net.seen_n          # (a guest's own count: the host's copy is not written by guests)
 	var out: Array = []
 	for e in war.d["log"]:
 		if int(e.get("n", 0)) > seen:
 			out.append(WWWar.line_text(e["line"]))
 	war.d["seen_" + f] = int(war.d.get("log_n", 0))
+	if net and not net.is_host:
+		net.seen_n = int(war.d.get("log_n", 0))
 	return out.slice(maxi(0, out.size() - 10))
 
 
@@ -630,6 +686,10 @@ func _ai_next() -> void:
 		_leave_wanted = false
 		busy = false
 		war.save()
+		if net:
+			net.close()
+			WWOnline.open_page(main)
+			return
 		show_setup(main)
 		return
 	if not is_inside_tree() or String(war.d["winner"]) != "":
@@ -650,6 +710,8 @@ func _ai_next() -> void:
 				return
 			if ["fought", "called_off", "retreated"].has(String(r.get("kind_move", ""))) and _involves_human(r.get("battle", {})):
 				_toast(String(r.get("text", "")))
+				if net:
+					net.note("", String(r.get("text", "")))
 			refresh()
 			_ai_later()
 		_:
@@ -670,6 +732,8 @@ func _end_turn() -> void:
 	if busy or overlay != null:
 		return
 	_select("", "")
+	if _send({"k": "end"}):
+		return
 	_next_side()
 
 
@@ -681,6 +745,14 @@ func _next_side() -> void:
 
 
 func _leave() -> void:
+	if net and not net.is_host:
+		if overlay != null and is_instance_valid(overlay) and _pending.is_empty():
+			_close_overlay()
+			return
+		main.ask("Leave the war? Your side waits for you: join the host's room again with its code to go on.", "LEAVE", func() -> void:
+			net.close()
+			WWOnline.open_page(main))
+		return
 	if not _pending.is_empty() and overlay != null and is_instance_valid(overlay):
 		return          # (the battle question must be answered: CALL IT OFF / RETREAT is the way out)
 	if overlay != null and is_instance_valid(overlay):
@@ -698,6 +770,11 @@ func _leave() -> void:
 			_toast(Loc.t("Leaving after this move..."))
 		return
 	war.save()
+	if net:
+		main.ask("Save the war and close its room? Your friends go back to their menus; host it again later from ONLINE and they join with the new code.", "SAVE & LEAVE", func() -> void:
+			net.close()
+			WWOnline.open_page(main))
+		return
 	show_setup(main)
 
 
@@ -709,6 +786,19 @@ func _leave() -> void:
 func _ask_battle(b: Dictionary, then: Callable) -> void:
 	_pending = b
 	_after_battle = then
+	if net and net.is_host:
+		var who := String(b["att_f"]) if war.is_human(String(b["att_f"])) else String(b["def_f"])
+		if not net.is_local(who):
+			# online: the question goes to that side's player; the war waits for the answer (WWPage.remote_order)
+			war.d["ask"] = {"b": b, "f": who}
+			refresh()
+			net.push_now()
+			return
+	_show_question(b)
+
+
+## The battle question on this screen (a guest's answer goes to the host as an order).
+func _show_question(b: Dictionary) -> void:
 	var s := war.strengths(b)
 	var att := war.army(String(b["att"]))
 	var to := String(b["region"])
@@ -727,43 +817,84 @@ func _ask_battle(b: Dictionary, then: Callable) -> void:
 			du[k] = int(du.get(k, 0)) + int(war.army(String(did))["units"][k])
 	lines.append(Loc.t("Defender: %s, and the region's guard %d (strength %d with its bonuses).") % [_units_words(du), int(s["guard"]), int(s["def"])])
 	var me := af if war.is_human(af) else df
+	if net and not net.is_host:
+		me = net.my_side
 	var chance := _chance(float(s["att"]), float(s["def"]))
 	if me == df:
 		chance = 100 - chance
 	lines.append(Loc.t("If it is decided at once, your side wins about %d times in 100.") % chance)
-	var fight := war.fight_offered(b)
+	var fight := _fight_ok(b)
 	if fight:
 		lines.append(Loc.t("FIGHT IT: play the battle yourself on a %s map with exactly these armies; the survivors go back to the world map.") % Loc.t(war.biome_now(to)))
 	var buttons: Array = []
 	if me == af:
 		lines.append(Loc.t("CALL IT OFF: your army turns back and stays in %s; nothing is lost, but its march this season is spent.") % Loc.t(String(WWRules.region(String(b["from"]))["name"])))
-		buttons.append(["CALL IT OFF", func() -> void: _way_out(war.call_off(_pending))])
+		buttons.append(["CALL IT OFF", func() -> void: _choose("call_off")])
 	else:
 		var why := war.retreat_problem(b)
 		if why == "":
 			lines.append(Loc.t("RETREAT: your army falls back to %s and loses %d%% of its men to the rear guard; %s is given up to %s.") % [
 				Loc.t(String(WWRules.region(war.retreat_to(b))["name"])), int(round(war.numf("RETREAT_LOSS") * 100)), rn, Loc.t(WWRules.NAME[af])])
-			buttons.append(["RETREAT", func() -> void: _way_out(war.retreat(_pending))])
+			buttons.append(["RETREAT", func() -> void: _choose("retreat")])
 		else:
 			lines.append(Loc.t(why))
-	buttons.append(["AUTO-RESOLVE", func() -> void:
-		var res := war.resolve(_pending)
-		_way_out(res)])
+	buttons.append(["AUTO-RESOLVE", func() -> void: _choose("resolve")])
 	if fight:
-		buttons.append(["FIGHT IT", func() -> void:
+		buttons.append(["FIGHT IT", func() -> void: _choose("fight")])
+	_banner(Loc.t("BATTLE OF %s") % rn.to_upper(), lines, Color(0.75, 0.3, 0.2), Callable(), buttons)
+
+
+## The battle question answered: CALL IT OFF, RETREAT, AUTO-RESOLVE or FIGHT IT (a guest's answer travels to the host).
+func _choose(c: String) -> void:
+	if net and not net.is_host:
+		net.send_order({"k": "answer", "c": c})
+		_pending = {}
+		return
+	match c:
+		"call_off":
+			_way_out(war.call_off(_pending))
+		"retreat":
+			if war.retreat_problem(_pending) == "":
+				_way_out(war.retreat(_pending))
+			else:
+				_way_out(war.resolve(_pending))
+		"fight":
+			if not _fight_ok(_pending):
+				_way_out(war.resolve(_pending))
+				return
+			var b := _pending
+			_pending = {}
+			if net:
+				_after_battle = Callable()
+				net.start_battle(b)          # (online: on the fighters' devices, docs/ww_online.md)
+				refresh()
+				return
 			var wb := WWBattle.new()
 			wb.war = war
-			wb.battle = _pending
-			_pending = {}
+			wb.battle = b
 			war.d["resume_ai"] = not war.is_human(war.current())
-			wb.begin(main)])
-	_banner(Loc.t("BATTLE OF %s") % rn.to_upper(), lines, Color(0.75, 0.3, 0.2), Callable(), buttons)
+			wb.begin(main)
+		_:
+			_way_out(war.resolve(_pending))
+
+
+## FIGHT IT is offered: one side a person's and the other a computer's; online also between two persons (on their own
+## devices: an online match).
+func _fight_ok(b: Dictionary) -> bool:
+	if war.fight_offered(b):
+		return true
+	return net != null and not (b.get("defs", []) as Array).is_empty() and war.is_human(String(b["att_f"])) and war.is_human(String(b["def_f"]))
 
 
 ## The battle question answered on the map (AUTO-RESOLVE, CALL IT OFF, RETREAT): the result, then the turn goes on.
 func _way_out(res: Dictionary) -> void:
 	_pending = {}
+	if net:
+		net.note("", String(res.get("text", "")))
+	var nt := _note_to
+	_note_to = ""
 	_toast(String(res.get("text", "")))
+	_note_to = nt
 	var cb := _after_battle
 	_after_battle = Callable()
 	refresh()
@@ -853,6 +984,9 @@ func _banner(title: String, lines: Array, col: Color, on_ok: Callable, buttons: 
 func _toast(text: String) -> void:
 	if text.strip_edges() == "":
 		return
+	if _note_to != "" and net:
+		net.note(_note_to, text)          # (a guest's order: its result is told on its own screen)
+		return
 	var l := UiStyle.text(text, 18 if Settings.pc() else 20, UiStyle.TEXT, HORIZONTAL_ALIGNMENT_CENTER, true)
 	l.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
 	l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
@@ -889,7 +1023,12 @@ func _victory() -> void:
 		lines.append(Loc.t("%s: %d regions, %d key regions%s.") % [Loc.t(WWRules.NAME[f]), war.regions_of(f).size(), war.key_count(f), "" if war.alive(f) else Loc.t(" (fallen)")])
 	var title := Loc.t("%s WINS THE WAR") % Loc.t(WWRules.NAME.get(wf, "No one")).to_upper() if wf != "none" else Loc.t("NO ONE WINS THE WAR")
 	_banner(title, lines, WWRules.COLOUR.get(wf, UiStyle.TRIM), Callable(),
-		[["LOOK AT THE MAP", func() -> void: pass], ["BACK TO THE WARS", func() -> void: show_setup(main)]])
+		[["LOOK AT THE MAP", func() -> void: pass], ["BACK TO THE WARS", func() -> void:
+			if net:
+				net.close()
+				WWOnline.open_page(main)
+				return
+			show_setup(main)]])
 
 
 # ------------------------------------------------------------------ help (plain words)
@@ -954,9 +1093,187 @@ static func show_help(m: Node, parent: Control) -> void:
 ## person plays (computers alone: the first side, so the map does not change every turn). Crown = the King's map,
 ## Clockwork = the brass map, Brood = the chart.
 func _skin_side(f: String) -> String:
+	if net and _mine() != "":
+		return _mine()          # (online: always your own side's map)
 	if war.is_human(f):
 		return f
 	for g in war.d["order"]:
 		if war.is_human(String(g)):
 			return String(g)
 	return String(war.d["order"][0])
+
+
+# ------------------------------------------------------------------ online (WWNet, docs/ww_online.md)
+
+## Is this side played on this screen? (a person's side; online only this device's own)
+func _local(f: String) -> bool:
+	if not war.is_human(f):
+		return false
+	return net == null or net.is_local(f)
+
+
+## This device's own side online ("" offline or none).
+func _mine() -> String:
+	if net == null:
+		return ""
+	return net.my_side
+
+
+func _side_words(f: String) -> String:
+	if f == "":
+		return Loc.t("the free militia")
+	if net and war.is_human(f):
+		return net.who_text(f)
+	return Loc.t(WWRules.NAME.get(f, f))
+
+
+func _key() -> String:
+	return "%d/%d" % [int(war.d["season"]), int(war.d["turn"])]
+
+
+## A guest: an order goes to the host instead of being applied here (true: sent).
+func _send(o: Dictionary) -> bool:
+	if net and not net.is_host:
+		net.send_order(o)
+		return true
+	return false
+
+
+## Host: a guest's order, applied with the same rules (and the same code) as on this screen. Its results go back to it.
+func remote_order(f: String, o: Dictionary) -> void:
+	var k := String(o.get("k", ""))
+	if String(war.d["winner"]) != "":
+		return
+	if k == "answer":
+		var ask: Dictionary = war.d.get("ask", {})
+		if ask.is_empty() or String(ask.get("f", "")) != f:
+			return
+		_pending = ask["b"]
+		war.d.erase("ask")
+		_note_to = f
+		_choose(String(o.get("c", "resolve")))
+		_note_to = ""
+		refresh()
+		net.push_now()
+		return
+	if f != war.current() or war.d.has("ask") or war.d.has("fighting") or busy:
+		net.note(f, "Not your turn now.")
+		return
+	_note_to = f
+	match k:
+		"move":
+			_march(String(o.get("a", "")), String(o.get("to", "")))
+		"build":
+			if not war.build(String(o.get("r", "")), String(o.get("b", ""))):
+				_toast(war.build_problem(String(o.get("r", "")), String(o.get("b", ""))))
+		"recruit":
+			if war.recruit(String(o.get("r", "")), String(o.get("g", ""))).is_empty():
+				_toast(war.recruit_problem(String(o.get("r", "")), String(o.get("g", ""))))
+		"split":
+			var a := war.army(String(o.get("a", "")))
+			if not a.is_empty() and String(a["f"]) == f:
+				war.split(String(a["id"]))
+		"end":
+			_note_to = ""
+			_select("", "")
+			_next_side()
+			net.push_now()
+			return
+	_note_to = ""
+	if map.selected_region != "":
+		_fill_card(map.selected_region)
+	refresh()
+	net.push_now()
+
+
+## A guest: the host sent the war again. The map and the card follow; a new turn starts here (the banner when it is
+## ours), the battle question when it is put to us, the end when the war is won.
+func state_arrived(w: WWWar, banner := true) -> void:
+	if not is_inside_tree():
+		return
+	war = w
+	map.war = w
+	if map.selected_army != "" and war.army(map.selected_army).is_empty():
+		map.selected_army = ""
+		map.targets = []
+	if map.selected_army != "":
+		_select(map.selected_army, map.selected_region)
+	elif card.visible and map.selected_region != "":
+		_fill_card(map.selected_region)
+	refresh()
+	if String(war.d["winner"]) != "":
+		if not _won_shown:
+			_won_shown = true
+			_victory()
+		return
+	var ask: Dictionary = war.d.get("ask", {})
+	if not ask.is_empty() and String(ask.get("f", "")) == net.my_side:
+		if not _asked:
+			_asked = true
+			_pending = ask["b"]
+			_show_question(ask["b"])
+		return
+	if _asked:
+		_asked = false
+		_pending = {}
+		if overlay != null and is_instance_valid(overlay):
+			_close_overlay()
+	var k := _key()
+	if k != _turn_key:
+		_turn_key = k
+		_start_turn(banner)
+
+
+## Host: a player came or went: the hint, and when it is the turn of a side whose player is gone, the question of
+## whether to wait or hand the side to the computer.
+func seats_changed() -> void:
+	if not is_inside_tree() or net == null:
+		return
+	refresh()
+	if not net.is_host:
+		return
+	var f := war.current()
+	if war.is_human(f) and not net.is_local(f) and not net.is_here(f) and String(war.d["winner"]) == "" and overlay == null and _away_asked != f + _key():
+		_away_asked = f + _key()
+		_banner(Loc.t("%s IS AWAY") % net.who_text(f).to_upper(), [
+			Loc.t("It is their turn, but they are not in the room. The war waits for them: tell them the room's code (%s) to come back.") % net.code,
+			Loc.t("Or the computer plays their side from now on (Normal).")], WWRules.COLOUR[f], Callable(),
+			[["HAND TO THE COMPUTER", func() -> void:
+				net.hand_to_computer(f)
+				_start_turn(false)], ["WAIT", func() -> void: pass]])
+
+
+## Online: a battle between two persons is being set up on this device (its match's room opens or is joined).
+func battle_waiting(fb: Dictionary, role: String) -> void:
+	if not is_inside_tree():
+		return
+	_toast(Loc.t("To the battlefield: the battle of %s starts when both players are there.") % Loc.t(String(WWRules.region(String(fb["region"]))["name"])) if role != "" else "")
+	refresh()
+
+
+## Host: a battle's result arrived (from a guest's device) or was applied here: the turn goes on.
+func battle_reported(res: Dictionary) -> void:
+	if not is_inside_tree():
+		return
+	_toast(String(res.get("text", "")))
+	refresh()
+	if war.check_win() != "":
+		_victory()
+		return
+	_start_turn(false)
+
+
+## Online: the room is gone (the host closed it, or the connection was lost): say so, then back to the ONLINE page.
+func room_lost(why: String) -> void:
+	if not is_inside_tree():
+		return
+	busy = false
+	var lines := [Loc.t(why)]
+	if net and not net.is_host:
+		lines.append(Loc.t("The war is kept on the host's device. When the host opens its room again, join with the new code: you sit at your side again."))
+	_banner(Loc.t("THE WAR'S ROOM CLOSED"), lines, UiStyle.TRIM, func() -> void:
+		if net and is_instance_valid(net):
+			if net.is_host and net.war:
+				net.war.save()
+			net.close()
+		WWOnline.open_page(main))
