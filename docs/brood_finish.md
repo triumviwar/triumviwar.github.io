@@ -68,7 +68,8 @@ And over all of it: nothing in the Brood's waves ever asks "am I winning by a mi
 
 ## What I built
 
-**1. The wave is no longer pinned at its goal** (`AIBroodNew._nb_wave_tick`, switch `bfinwave:off`):
+**1. The wave is no longer pinned at its goal** (`AIBroodNew._nb_wave_tick`, switch `bfinwave:off`; on where the
+finisher is on: against the Clockwork and in the mirror):
 
 - flyers no longer count in rule 2 (`ahead_ground`): Owls overhead never hold a wave at its goal (creatures that can
   hit a flyer still shoot it as they pass);
@@ -76,7 +77,9 @@ And over all of it: nothing in the Brood's waves ever asks "am I winning by a mi
   on a flyer they can't hit) go for the nearest of those buildings (`cmd_attack`), instead of standing on the point.
 
 **2. THE FINISHER** (`scripts/ai_brood_finish.gd`, AIBroodFinish; switch `bfin:off` turns the finisher and the wave fix
-off). The Brood computer only, Normal and up, skirmish only (not in story missions, not the benchmark player).
+off). The Brood computer only, Normal and up, skirmish only (not in story missions, not the benchmark player). By
+matchup: ON against the Clockwork (`bfinclock:off`) and in the mirror (`bfinmirror:off`); OFF against the Crown unless
+`bfincrown:on` (measured worse there, see the numbers). The wave fix goes with it: on where the finisher is on.
 It is the Crown's finisher (scripts/ai_crown_finish.gd) made for the Brood.
 
 **When it starts.** Every 4 seconds from 8:00 it asks: is the Brood clearly ahead?
@@ -122,7 +125,83 @@ riders' raid), all before 8:00 where the finisher has not started.
 
 ## The numbers
 
-NUMBERS_HERE
+Hard OPTIMAL Brood against Hard OPTIMAL computers, 20 games to 20:00 per matchup and arm, the same 20 map/seed/side
+games in every arm (`tools/study/brood_finish.py`, data `docs/brood_finish/data/<arm>/<matchup>/`): the 6 parity maps,
+start spots swapped every other game. Two games at a time on a 2-core machine, about 10 minutes a game: 160 games.
+
+Arms: **base** `bfin:off` (the game as before this job), **fin** the finisher and the wave fix on (in every matchup: the
+Crown matchup was measured with it on, before it was turned off there), **nowave** the finisher on, the wave fix off
+(`bfinwave:off`; the Clockwork only, to see what the wave fix does on its own).
+
+"Won outright" = the enemy beaten before 20:00; "at the bell" = the tournament's verdict at 20:00 (income earned + 2 x
+army, 10% ahead); in the mirror the columns are side 0's, and what counts is how many games were decided.
+
+| matchup | arm | won outright | won at the bell | even | behind at the bell | beaten | decided by 20:00 | median end of a decided game | games the finisher started (times) |
+|---|---|---|---|---|---|---|---|---|---|
+| Brood v Clockwork | base | 9 | 7 | 0 | 2 | 2 | 11 | 13:55 | - |
+| Brood v Clockwork | fin | **10** | 1 | 0 | 2 | 7 | **17** | 14:32 | 10 (10) |
+| Brood v Clockwork | nowave | **11** | 3 | 0 | 0 | 6 | **17** | 15:07 | 15 (17) |
+| Brood v Crown | base | **16** | 2 | 1 | 1 | 0 | 16 | 15:14 | - |
+| Brood v Crown | fin | 10 | 6 | 1 | 2 | 1 | 11 | 15:37 | 17 (34) |
+| Brood mirror | base | 8 | 3 | 3 | 1 | 5 | 13 | 14:18 | - |
+| Brood mirror | fin | 8 | 4 | 1 | 2 | 5 | 13 | 14:15 | 20 (33) |
+
+**What the finisher did in the games where it started.**
+
+| matchup | games it started | won outright | ahead at the bell | behind or beaten | its stops |
+|---|---|---|---|---|---|
+| Brood v Clockwork (fin + nowave) | 25 | **20** | 3 | 2 | no target left 12, the enemy at the body outweighed what was left 3, lost the army 6 (then started again) |
+| Brood v Crown (fin) | 17 | 10 | 6 | 1 | **lost the army 23 times**, no target left 5 |
+| Brood mirror (fin) | 20 | 8 | 4 | 8 | lost 12, outweighed 11, home 3 |
+
+**Against the Clockwork it does what the owner asked.** Every game where the Brood got clearly ahead and the finisher went
+in ended with the Clockwork beaten (20 of 25) or behind at the bell (3); typically "clearly ahead (cap): 4,800 of army
+against the 1,922 it reckons", then Clocktower after Light Works after Clocktower, 14-19 buildings, the Clockwork out
+by 14:00-16:00 (Dune Sea r0: 10:57 start, beaten 14:00; Ashford r0: 11:24 start, 14 buildings, beaten 14:46). Games
+decided by 20:00: 17 of 20 in both arms with the finisher, against 11 of 20 without. Brood wins at the bell (a won game
+not finished) 7 -> 1 and 3.
+
+The two bad starts (nowave Hollowfen r1 and Cinder Steps r2) were both the "cap" trigger reckoning the Clockwork's army
+at about half of what it met (2,375 reckoned, 4,795 met; 1,495 reckoned, 3,705 met): the finisher stopped at once
+("the enemy here outweighs what is left") with two thirds of its army, but those games were lost later.
+
+**But more defeats against the Clockwork: 7 and 6 against 2.** These are NOT the finisher's fights: in 11 of those 13
+defeats the finisher never started (the Brood was never ahead), and the wave fix left no trace in them. They are the
+games themselves: these matches do not play the same twice. The same map, seed and spots differ between the arms from the
+first minutes, long before anything of this job can act (the finisher not before 8:00; the wave fix only at a wave's
+goal). For every defeat without a start, the first line of the Brood's own log that differs from the base arm's same game:
+
+| arm | game | first difference with base | finisher | wave fix line |
+|---|---|---|---|---|
+| fin | Frostfang r0 | 2:50 | never started | none |
+| fin | Frostfang r1 | 3:58 | never started | none |
+| fin | Hollowfen r1 | 3:31 | never started | none |
+| fin | Cinder Steps r1 | 2:24 | never started | none |
+| fin | Dune Sea r2 | 2:48 | never started | none |
+| fin | Cinder Steps r2 | 5:58 | never started | none |
+| fin | Greenhold r3 | 3:02 | never started | none |
+| nowave | Cinder Steps r0 | 2:39 | never started | (off) |
+| nowave | Frostfang r1 | 3:58 | never started | (off) |
+| nowave | Cinder Steps r1 | 3:59 | never started | (off) |
+| nowave | Greenhold r3 | 3:02 | never started | (off) |
+
+The same seeds lose in every arm (Frostfang r1 and Hollowfen r1 were lost by base too, Cinder Steps r1/r2 ended behind in
+base): OPTIMAL's Raptor rush against a "greedy" read early, then the Clockwork's army out-earns it. With 20 games a cell
+the difference 2 v 7 is within chance (Fisher's exact test p = 0.13). I am fairly sure the finisher does not cause it,
+and not sure about the wave fix; nowave (no wave fix) had 6.
+
+**Against the Crown it was worse, so it is OFF there.** The Brood computer already finishes the Crown by its own waves
+(16 of 20 outright without the finisher). With it: 10 of 20 (p = 0.10), and its army ran into the Crown's lines and
+was lost 23 times ("lost: 3,920 of 8,760 is left"): what it has seen of the Crown's army is far less than the Crown
+keeps at home behind its guns, and the Crown kills about four times what it loses at equal value (docs/brood_micro.md).
+So against the Crown the finisher and the wave fix are off by default (`bfincrown:on` turns both on): that matchup plays
+exactly as before this job.
+
+**The mirror: no change.** 13 of 20 decided in both arms. Both Broods have the finisher, both start it (20 games, 33
+starts), and they meet each other's rooted Mothers and Sires: it lost or turned back 23 times. It neither helps nor hurts.
+
+**So, by default now:** on against the Clockwork (the owner's case) and in the mirror; off against the Crown.
+
 
 ## Claude's choices (for the owner)
 
@@ -136,8 +215,22 @@ NUMBERS_HERE
    everybody (both sides' income is on the screen for every player).
 5. **Halls counted as the Mother and the rooted Mound Turtles**, the same count the Crown's finisher makes of the Brood.
 6. **The wave fix rides on the same switch** (`bfin:off` turns both off; `bfinwave:off` only the wave fix): the "base" arm
-   below is the game exactly as before this job.
+   is the game exactly as before this job. It is on only where the finisher is (not against the Crown): measured on its
+   own (fin v nowave against the Clockwork) it made no clear difference (17 decided both; 10 v 11 won outright).
 7. **The written builds (Spitter timing, Brute siege) are let go** when the finisher starts: the build is told the wave
    ended ("finisher") and does not steer it again.
 8. **Flyers of the Brood's own go with the body** (Storm Challengers; Hatchlings only once enemy flyers were seen, as in
    its waves). The fathers (Sires) stay home: a Sire away from his nest fathers nothing.
+9. **OFF against the Crown** (the measurement): not retuned there (a stricter trigger, e.g. "crush" only or the Crown's
+   own army table as a floor, would need its own 40 games); the Brood already finishes the Crown.
+10. **The "cap" trigger kept at 1.5 times** the reckoned army. Its two bad starts against the Clockwork reckoned half the
+   army it met. PROPOSAL: against the Clockwork, reckon "cap" against the full table (`AIBroodVCw.table_at`) instead of
+   half of it; it would have held those two, and maybe some of the good ones (4,080 v 1,690 at 10:57 won): measure first.
+11. **The study's arms are 20 games a cell**, as asked; the games do not replay the same (the arms part between 2:24 and
+   5:58 in the same seed), so differences under about 5 games a cell are within chance.
+
+## Tools
+
+- `tools/brood_finish_replay.gd`: reads a MIXED replay's keyframes and AI STORY without playing it (the cause above).
+- `tools/test_brood_finish.gd`: the test.
+- `tools/study/brood_finish.py`: the study (`list`, `run ARM MATCHUP --jobs 2`, `report [ARM ...] [--games] [--pairs]`).
