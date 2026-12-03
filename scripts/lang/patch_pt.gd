@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.333": ["Correções na pintura do menu: a fumaça solta no meio agora vem de uma equipe de morteiro da Coroa atirando na encosta, com mosqueteiros subindo atrás; o soldado de corda que não tinha agora tem sua chave de corda; a espada que parava seca num escudo agora tem a ponta, soltando faíscas."],
 	"0.38.332": ["A pintura do menu principal agora mostra todas as unidades: a banda marcial da Coroa (tambor, pífaro e gaiteiro) marcha na fumaça da pólvora atrás da linha de mosquetes, e a Serpente de Latão do Mecanismo sai rastejando de baixo da ponte de pedra em direção ao artilheiro da Coroa."],
 	"0.38.331": ["O Cuspidor andando para nordeste é um raptor baixo indo para cima e para a direita, como o Raptor, em vez de ficar de pé como um homem."],
 	"0.38.330": ["A vista nordeste do Grande Enrolador agora é uma pintura de verdade em vez de uma colagem: indo embora para cima e para a direita, com o funil e a placa traseira rebitada mais perto, uma escotilha aparafusada no tambor lateral e o braço comprido de dar corda estendido."],

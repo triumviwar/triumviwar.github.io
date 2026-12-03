@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.333": ["Correcciones en la pintura del menú: el humo suelto del centro sale ahora de un equipo de mortero de la Corona disparando en la ladera, con mosqueteros subiendo detrás; el soldado de cuerda que no la tenía tiene ya su llave de cuerda; la espada que se cortaba en seco en un escudo tiene ya su punta, sacando chispas."],
 	"0.38.332": ["La pintura del menú principal muestra ya todas las unidades: la banda de la Corona (tambor, pífano y gaitero) marcha en el humo de la pólvora detrás de la línea de mosquetes, y la Serpiente de Latón del Mecanismo sale reptando de debajo del puente de piedra hacia el artillero de la Corona."],
 	"0.38.331": ["El Escupidor caminando al noreste es un raptor bajo que va hacia arriba a la derecha, como el Raptor, en lugar de estar erguido como un hombre."],
 	"0.38.330": ["La vista noreste del Gran Dador de Cuerda es ahora una pintura de verdad en lugar de un collage: alejándose hacia arriba a la derecha, con la tolva y la placa trasera remachada más cerca, una escotilla atornillada en el tambor lateral y el brazo largo de dar cuerda extendido."],

@@ -34,3 +34,11 @@ Attach: art/menu_fix/g2_serpent_crop.png, docs/redraw_refs/menu_all_units/brass_
 > picture. It slithers out from under the stone bridge's arch along the muddy stream, its body curving through the
 > mud toward the purple-coated gunner, jaws open. It is about as long as the cannon and as thick as a soldier's
 > chest. Change nothing else. No text.
+
+
+## The owner's three circles (2026-12-03)
+- g3_smoke: the smoke with no source in the middle -> a Crown mortar team firing (its blast is the smoke), musketeers moving up.
+- g4_key: a clockwork soldier with no wind-up key. ChatGPT's repaint of the crop ghosted when blended (its soldiers did not
+  line up), so only the KEY was laid in: one frame of the game's own painted key (art/redraws/wind_key/wind_key_chatgpt.png,
+  saved as g4_key_sprite.png, 30 px, warmed) on the soldier's back at (1356, 586). g4_key_fixed.png is kept, not blended.
+- g5_sword: a blade cut off at a shield's edge -> its point striking the shield with sparks ("use" box: the blade only).
