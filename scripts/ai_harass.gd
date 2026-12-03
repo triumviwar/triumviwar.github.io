@@ -422,6 +422,11 @@ func adopt_strays(army: Array) -> void:
 			continue
 		if ai._clock() and ai.r5.busy(u):
 			continue
+		# (clockwork-scout-chase, the owner 2026-12-03: two Clock Soldiers that had chased a grub scout out were adopted
+		# here and hunted it into the Brood's base. A hunter, a unit walking home from a hunt or one after a scout is
+		# never a harasser: AIScoutDeny calls it home.)
+		if ai.sd != null and (ai.sd.has(u) or ai.sd.returning(u) or ai.sd.chasing_out(u)):
+			continue
 		if float(u.d.get("speed", 0)) < 55.0 or ai._home_dist(u.position) < STRAY_FROM:
 			continue
 		# A LONE SLOW SOLDIER COMES HOME (the owner's playtest 2026-11-03, Greenhold: a Crown Musketeer that had chased

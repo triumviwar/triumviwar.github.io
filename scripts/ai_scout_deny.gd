@@ -17,8 +17,22 @@ extends RefCounted
 ## to its own anti-rider doctrine (no chase: AIBroodNew._nb_defend_riders).
 ##
 ## MEASURING SWITCH `scoutdeny:off`: plays as 0.38.61 (nobody is sent after a scout by this rule).
+##
+## NO CHASE INTO ENEMY GROUND (clockwork-scout-chase, the owner 2026-12-03, Hard Brood v Hard Clockwork on Hollowfen,
+## 0.38.330: two Clock Soldiers followed one grub scout from the Clockwork's base into the Brood's, "It's a mistake";
+## docs/clockwork_scout_chase.md). The leash let the grub go at 4:56, but the hunters were sent home on an ATTACK-MOVE: the
+## grub, still in sight, was picked up again by that attack-move (a unit's own target has no leash), the soldiers were
+## dragged 900 px out and AIHarass.adopt_strays took them as "out alone" harassers, whose prey was the same grub. Now:
+##  - hunters go home on a plain move and are WATCHED on the way (RETURN_T): back is back;
+##  - REIN IN: any army unit of ours that is not on a wave, a raid, the harass, an errand (is_free's list, a fight
+##    allowed) and whose target is a lone enemy scout past our base + LEASH is called home (the same rule for every
+##    computer: this tick runs for the Crown, the Clockwork and the Brood);
+##  - AIHarass.adopt_strays never takes a hunter, a unit walking back from a hunt, or a unit chasing a scout.
+## MEASURING SWITCH `scoutrein:off`: plays as 0.38.336 (the attack-move home, no rein-in, the harass may adopt them).
 
 static var on := not OS.get_cmdline_user_args().has("scoutdeny:off")
+static var rein_on := not OS.get_cmdline_user_args().has("scoutrein:off")
+const RETURN_T := 20.0          # (s) a hunter walking home is watched this long (no new chase, no harass adoption)
 
 const ZONE_R := 11.0            # (tiles) our base: this near one of our buildings, rooted creatures or the Mother
 const LEASH := 6.0              # (tiles) a chase goes on only this far past our base
@@ -47,9 +61,10 @@ var hunts := {}                 # prey Unit -> {"by": [Unit], "t0", "seen", "wor
 var ver := 0                    # (ai-perf-all: counted up whenever hunts or a hunt's hunters change: AI._tick_key)
 var hunters := {}               # our Unit -> {"prey": Unit, "back": Vector2, "worker": bool}
 var cool := {}                  # prey Unit -> clock until which it is left alone
+var back := {}                  # our Unit walking home from a hunt or a reined-in chase -> {"to": Vector2, "until": clock}
 var said: Array = []            # [clock, text] (tests and the study read it)
 ## counters for the study (tools/qa_match.gd writes them into result.json "scout_deny")
-var n := {"seen": 0, "sent": 0, "killed": 0, "escaped": 0, "workers_sent": 0, "workers_lost": 0, "hunters_lost": 0, "none_fit": 0}
+var n := {"seen": 0, "sent": 0, "killed": 0, "escaped": 0, "workers_sent": 0, "workers_lost": 0, "hunters_lost": 0, "none_fit": 0, "reined": 0, "recalled": 0}
 var kills: Array = []           # [clock, kind of the scout]
 var _next := 0.0
 var _seen_ids := {}             # prey instance id -> true (each scout counted once in "seen")
@@ -67,6 +82,11 @@ func active() -> bool:
 
 func has(u: Unit) -> bool:
 	return hunters.has(u)
+
+
+## Walking home from a hunt (or a chase reined in): not to be taken by the harass or sent out again yet.
+func returning(u: Unit) -> bool:
+	return rein_on and back.has(u) and float(back[u]["until"]) > game.clock
 
 
 ## Is this enemy being hunted now? (AI._threat leaves an UNARMED scout to the hunters: no army is held at home and no hands
@@ -98,6 +118,8 @@ func tick() -> void:
 		_start(o)
 	for o in hunts.keys():
 		_follow(o)
+	if rein_on:
+		_rein_in()
 
 
 func _tidy() -> void:
@@ -111,6 +133,9 @@ func _tidy() -> void:
 	for o in cool.keys():
 		if not is_instance_valid(o) or o.dead or float(cool[o]) <= game.clock:
 			cool.erase(o)
+	for u in back.keys():
+		if not is_instance_valid(u) or u.dead or float(back[u]["until"]) <= game.clock:
+			back.erase(u)
 
 
 ## Where our base is: our buildings, rooted creatures and the Mother.
@@ -213,6 +238,14 @@ func _lone(o: Unit, r := LONE_R) -> bool:
 
 ## May this unit of ours be sent? (not on a wave, in a defence, on an errand, rooted, held...)
 func is_free(u: Unit) -> bool:
+	if returning(u):
+		return false                # (just let a scout go: home first)
+	return _own_man(u, false)
+
+
+## Is this unit ours to order (not on a wave, a raid, the harass, an errand, rooted...)? fighting: a unit in a fight counts
+## too (the rein-in looks at units already chasing).
+func _own_man(u: Unit, fighting: bool) -> bool:
 	if hunters.has(u) or u.dead or u.off_field or u.aboard != null:
 		return false
 	if u.kind == "powder_wagon" or u.kind == Defs.GREAT_WINDER_KIND or u.kind == "cannon" or u.kind == "mortar" or u.kind == "balloon":
@@ -239,7 +272,7 @@ func is_free(u: Unit) -> bool:
 		return false
 	if "cav" in ai and ai.cav != null and ai.cav.has(u):
 		return false
-	if u.order == "attack" and u.target != null and is_instance_valid(u.target) and not u.target.dead:
+	if not fighting and u.order == "attack" and u.target != null and is_instance_valid(u.target) and not u.target.dead:
 		return false                # (in a fight already)
 	return true
 
@@ -391,6 +424,8 @@ func _end(o, _why: String) -> void:
 
 
 ## Back to where it was taken from: a soldier to its spot (the army's code takes it from there), a worker to work.
+## (clockwork-scout-chase: a PLAIN move, watched for RETURN_T s by _rein_in: the old attack-move picked the scout it had just
+## let go up again and followed it out of the base.)
 func _back(u: Unit, e: Dictionary) -> void:
 	if bool(e["worker"]):
 		u.set_meta("guard", false)
@@ -403,8 +438,79 @@ func _back(u: Unit, e: Dictionary) -> void:
 	if _brood():
 		var r: Vector2 = ai._rally if ai._rally != Vector2.INF else e["back"]
 		u.cmd_move(r)
+		if rein_on:
+			back[u] = {"to": r, "until": game.clock + RETURN_T}
 		return
-	u.cmd_move(e["back"], true)
+	if not rein_on:
+		u.cmd_move(e["back"], true)
+		return
+	u.cmd_move(e["back"])
+	back[u] = {"to": e["back"], "until": game.clock + RETURN_T}
+
+
+# ------------------------------------------------------------------ no chase into enemy ground
+
+## The lone enemy scout this unit is going after (its target, or what it was told to attack), or null.
+func _scout_target(u: Unit):
+	var t = null
+	if u.target != null and is_instance_valid(u.target) and u.target is Unit:
+		t = u.target
+	elif u.order == "attack" and u.order_target != null and is_instance_valid(u.order_target) and u.order_target is Unit:
+		t = u.order_target
+	if t == null or (t as Unit).dead or not game.hostile((t as Unit).team, ai.team):
+		return null
+	var o := t as Unit
+	if not is_scout(o) or not _lone(o):
+		return null                 # (an armed enemy with friends about is a fight, not a scout)
+	return o
+
+
+## Is this unit of ours after a scout that is past our base + LEASH? (AIHarass.adopt_strays never takes it.)
+func chasing_out(u: Unit) -> bool:
+	if not rein_on or _pts.is_empty():
+		return false
+	var o = _scout_target(u)
+	return o != null and base_dist((o as Unit).position) > LEASH * Defs.TILE
+
+
+## Every look: units walking home stay on their way; any other unit of ours (a free one: not a wave, a raid, the harass,
+## an errand) that is after a lone scout past our base + LEASH is called home. A scout is never followed into enemy ground.
+func _rein_in() -> void:
+	for u in back.keys():
+		if not is_instance_valid(u) or u.dead:
+			continue
+		var cu := u as Unit
+		var o = _scout_target(cu)
+		if base_dist(cu.position) <= 0.0 and o == null:
+			back.erase(u)           # (home and after no scout: the army's code has it)
+			continue
+		if o != null and base_dist((o as Unit).position) > 0.0:
+			cu.cmd_move(back[u]["to"])      # (its attack-move or the army's picked a scout outside our base up again)
+			n["recalled"] += 1
+	for u in game.army(ai.team):
+		if back.has(u) or u.is_worker() or not _own_man(u, true) or not chasing_out(u):
+			continue
+		var past := int(base_dist((_scout_target(u) as Unit).position) - LEASH * Defs.TILE)
+		var was: String = u.order
+		var to := _home_point(u.position)
+		u.cmd_move(to)
+		back[u] = {"to": to, "until": game.clock + RETURN_T}
+		n["reined"] += 1
+		_say("calls a %s back from chasing a scout out of its base (%s, %d px past the leash)" % [String(Defs.UNITS[u.kind]["name"]), was, past])
+
+
+## The nearest point of our base (a building, a rooted creature, the Mother), pulled in a few tiles toward it.
+func _home_point(from: Vector2) -> Vector2:
+	if _brood() and ai._rally != Vector2.INF:
+		return ai._rally
+	var best := from
+	var bd := INF
+	for q in _pts:
+		var dd := (q as Vector2).distance_squared_to(from)
+		if dd < bd:
+			bd = dd
+			best = q
+	return best + (from - best).limit_length(3.0 * Defs.TILE)
 
 
 ## Let everything go at once (the army needs its units: a wave, a big defence).

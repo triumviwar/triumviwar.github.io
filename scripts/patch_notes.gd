@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"The computer no longer chases an enemy scout across the map: soldiers sent after a scout come home when it gets away (they used to attack-move home, pick the same scout up again and follow it into the enemy's base), any soldier still after a scout past the edge of its base is called back, and such soldiers are never sent on to harass the workers. The same rule for the Crown, the Clockwork and the Brood.",
+	]},
 	{"v": "0.38.336", "items": [
 		"Tournaments: every game keeps its match log, even one left before its end; the tournament page has COPY LAST GAME'S LOG.",
 	]},
