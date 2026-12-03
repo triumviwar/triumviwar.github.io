@@ -12,7 +12,7 @@ extends RefCounted
 ## The icons, in the order of the owner's sheet (art/redraws/stat_icons_chatgpt.png), then his second sheet's
 ## (art/redraws/stat_icons_light_dps_chatgpt.png: bonus vs light, damage a second).
 const ICONS := ["melee", "ranged", "area", "range", "attack_speed", "armour", "health", "speed", "sight",
-	"vs_armoured", "vs_buildings", "hits_air", "supply", "no_attack", "vs_light", "dps"]
+	"vs_armoured", "vs_buildings", "hits_air", "supply", "no_attack", "vs_light", "dps", "vs_named", "vs_air"]
 const DIR := "res://assets/ui/stats/"
 ## The row's height on the card (the selection panel is this much taller than it was: Hud._layout).
 const ROW_H := 22.0
@@ -373,14 +373,14 @@ static func _bonuses(kind: String, d: Dictionary, dmg := 0.0, cycle := 0.0) -> A
 		out.append({"icon": "hits_air", "text": "%d%%" % pa, "title": "Against flyers",
 			"stats": Loc.t("%d%% of the blow against flyers") % pa, "body": ""})
 	if float(d.get("vs_air", 1.0)) > 1.0:
-		out.append({"icon": "hits_air", "text": "x%s" % _num(float(d["vs_air"])), "title": "Bonus vs flyers",
+		out.append({"icon": "vs_air", "text": "x%s" % _num(float(d["vs_air"])), "title": "Bonus vs flyers",
 			"stats": Loc.t("x%s damage against flyers") % _num(float(d["vs_air"])), "body": ""})
 	var bk: Dictionary = d.get("bonus", {})
 	if not bk.is_empty():
 		var parts: Array = []
 		for k in bk:
 			parts.append(Loc.t("x%s against %s") % [_num(float(bk[k])), Loc.t(String(Defs.UNITS[k]["name"])) if Defs.UNITS.has(k) else k])
-		out.append({"icon": "vs_armoured", "text": "x%s" % _num(float(bk.values().max())), "title": "Bonus damage",
+		out.append({"icon": "vs_named", "text": "x%s" % _num(float(bk.values().max())), "title": "Bonus damage",
 			"stats": ", ".join(parts), "body": ""})
 	return out
 

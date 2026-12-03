@@ -40,9 +40,12 @@ EXTRA = [("art/redraws/stat_icons_light_dps_chatgpt.png", ["vs_light", "dps"]),
          # the resource icons (top bar pills, card chips, costs) and the pistol mark (docs/art_redraw_queue.md 1-2)
          ("art/redraws/res_icons_crown_chatgpt.png", ["res_gold", "res_powder", "res_horses", "res_soil", "res_saltpetre"]),
          ("art/redraws/res_icons_brood_clockwork_chatgpt.png", ["res_food", "res_spoils", "res_cogs", "res_brass"]),
-         ("art/redraws/pistol_icons_chatgpt.png", ["pistol_loaded", "pistol_empty"])]
+         ("art/redraws/pistol_icons_chatgpt.png", ["pistol_loaded", "pistol_empty"]),
+         # (2026-12-04, the art queue's item 5) a named unit's bonus and the bonus against flyers, no longer borrowed
+         ("art/redraws/stat_icons_vs_named_air_chatgpt.png", ["vs_named", "vs_air"])]
 # sheets whose icons get small leftover bits of the frame (rivet corners) wiped: islands near the edge
-DESPECK = {"res_icons_crown_chatgpt.png", "res_icons_brood_clockwork_chatgpt.png", "pistol_icons_chatgpt.png"}
+DESPECK = {"res_icons_crown_chatgpt.png", "res_icons_brood_clockwork_chatgpt.png", "pistol_icons_chatgpt.png",
+           "stat_icons_vs_named_air_chatgpt.png"}
 INSET = 0.14        # the brass frame round each icon: cut away (its share of the frame's side), the picture kept
 OUT = "assets/ui/stats"
 SIZE = 64
