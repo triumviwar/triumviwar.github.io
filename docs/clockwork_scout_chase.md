@@ -54,7 +54,9 @@ In `scripts/ai_scout_deny.gd` (`AIScoutDeny`, every computer, Normal and up) and
    on a planned job (a wave, a raid, the harass, an errand, the rider screen, the scout: `is_free`'s list, a fight
    allowed) and whose target is a LONE enemy SCOUT (AIScoutDeny's own test: a worker, an unarmed unit, or a quick cheap
    soldier with no armed friend near) more than LEASH (6) tiles past its base is called home to the nearest point of its
-   base. Log line: "calls a Clock Soldier back from chasing a scout out of its base (amove, 9 px past the leash)".
+   base. Log line: "calls a Clock Soldier back from chasing a scout out of its base (amove, 9 px past the leash)". It
+   reins in only an ATTACK order, or an attack-move whose goal is home or a post by it (inside base + LEASH): an army
+   sent OUT on an attack-move is on the computer's business, and a scout it shoots on the way is no chase.
 3. **No harass for a chaser.** `AIHarass.adopt_strays` never takes a hunter, a unit walking home from a hunt, or a unit
    after a scout past the leash.
 
@@ -81,7 +83,7 @@ The last row reproduces the owner's fault in the test bed. The Crown sends no sc
 taken by its rider screen and picket, and the picket rider went at the grub itself and stayed within the leash.
 
 Other tests after the change: `tools/test_scout_deny.gd` ALL PASS; `tools/test_ai_harass.gd` all pass but `[raid] a Tyrant
-Sire comes: the riders ride home`, which fails the same with `scoutrein:off` (RAIDCHECK) and is listed as flaky in
+Sire comes: the riders ride home`, which fails the same with `scoutrein:off` (3031 -> 2999 px from home, against 3044 -> 2993 with the fix) and is listed as flaky in
 CLAUDE.md since 0.36.1.
 
 ## The owner's game again, with the fix
@@ -93,7 +95,28 @@ adoption follows a scout.
 
 ## Hard v Hard games before and after
 
-STUDYTABLE
+`tools/study/clockwork_scout_chase.py` (`run OUT`, `report OUT`): Hard v Hard OPTIMAL to 12:00 on Hollowfen, Greenhold and
+Dune Sea, two seeds (1203001, 1203002): Clockwork v Brood on both spots (`spotswap`) and Crown v Brood, each game with the
+fix ON and OFF (`scoutrein:off`): 36 games. "Won or led" = the winner, else the side 10% ahead on income + 2 x army at
+12:00 (the tournament's lead rule). Every game, both arms: `docs/clockwork_scout_chase/tables.md`.
+
+| | off (0.38.336) | on |
+|---|---|---|
+| a unit adopted by the harass "out alone" within 30 s of its side letting a scout go (the owner's fault) | **18** (in 10 of 18 games) | **0** |
+| units reined in (called home from a scout past the leash) | 0 | 14 (0-5 a game; all 4-23 px past the leash) |
+| script errors | 0 | 0 |
+| Clockwork v Brood, 12 games: Clockwork won or led / Brood / even | 6 / 4 / 2 | 7 / 3 / 2 |
+| ... Clockwork on spot B (`spotswap`), 6 games | 4 / 0 / 2 | 5 / 1 / 0 |
+| Crown v Brood, 6 games: Crown won or led / Brood / even | 0 / 3 / 3 | 2 / 2 / 2 |
+| paired games with the same result | 8 of 18 | |
+
+Nothing got worse. The results move within the noise (the same game twice agrees on its result about half the time in
+these studies: 8 of 18 here); the change is small by design, a pair of soldiers kept at home.
+
+**A first version was measured too and changed.** It reined in any unit whose target was a scout past the leash; in
+Crown v Brood on Greenhold (seed 1203002) it called 17 Musketeers of a Crown army marching out on an attack-move home at
+once, for one grub in their reach (32 rein-ins in its 18 games). The rule now leaves an attack-move aimed past the leash
+alone (choice 8); the rerun's rein-ins are all units just past the leash.
 
 ## Claude's choices (for the owner to confirm)
 
@@ -111,3 +134,5 @@ STUDYTABLE
    rally), not to where they were taken from; the army's own code takes them from there.
 6. **A unit walking home is watched 20 s** (`RETURN_T`), long enough to walk 6-10 tiles back; then it is the army's again.
 7. **No unit-level leash on the attack-move** was added (a player's units are unchanged): the rule is the computer's only.
+8. **An army sent out on an attack-move is not reined in**, even when it shoots at a scout on the way: only an ATTACK
+   order or an attack-move toward home or a post is a chase. (Its first version cut a Crown march short: see above.)
