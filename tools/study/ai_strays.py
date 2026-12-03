@@ -7,7 +7,7 @@ pairing of the three factions (the three cross pairings and the three mirrors), 
 Arms: "base" (the old behaviour, `strays:off`) and "on" (the unit manager and the territory map), the same seeds: paired.
 Every game writes result.json with "strays" (tools/stray_watch.gd: the stray detector).
     python3 tools/study/ai_strays.py list
-    python3 tools/study/ai_strays.py run ARM [--jobs 2] [--end 1200] [--only PAIR] [--rounds 1]
+    python3 tools/study/ai_strays.py run ARM [--jobs 2] [--end 1200] [--only PAIR] [--rounds 1] [--root FROZEN_COPY]
     python3 tools/study/ai_strays.py report [ARM ...]      (markdown: strays per side-game by kind and source, outcomes)
     python3 tools/study/ai_strays.py pair                  (base v on, paired: strays and outcomes)
 Data: docs/ai_strays/data/<arm>/<tag>/result.json (the run's raw output is deleted: the disk is small)."""
@@ -198,6 +198,8 @@ if __name__ == "__main__":
         end = int(a[a.index("--end") + 1]) if "--end" in a else CUT
         only = a[a.index("--only") + 1] if "--only" in a else ""
         rounds = int(a[a.index("--rounds") + 1]) if "--rounds" in a else 1
+        if "--root" in a:
+            qm.RUN_ROOT = a[a.index("--root") + 1]      # (a frozen copy, tools/study/freeze_copy.sh: later edits don't reach it)
         run(arm, jobs, end, only, rounds)
     elif a[0] == "report":
         report(a[1:] or ["base"])

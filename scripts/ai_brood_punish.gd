@@ -93,7 +93,9 @@ func tick(q: Unit, army: Array) -> Array:
 
 
 func _ground_points(q: Unit) -> Array:
-	var out: Array = []
+	if AITerritory.on:
+		return Array(AITerritory.of(game).points(ai.team))      # (ai-strays: the territory map's home points; the Mother's
+	var out: Array = []                                         # own 40 tiles still come first in ground_dist)
 	for u in game.units:
 		if u.team == ai.team and not u.dead and BroodNew.ROOTERS.has(u.kind) and u != q and BroodNew.rooted(u):
 			out.append(u.position)

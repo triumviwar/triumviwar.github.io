@@ -7491,6 +7491,8 @@ func _sighted(o: Unit) -> bool:
 
 
 func _home_dist(p: Vector2) -> float:
+	if AITerritory.on:
+		return AITerritory.of(game).home_dist(team, p)      # (ai-strays: the one territory map every computer reads)
 	var best := INF
 	for b in game.buildings:
 		if b.team == team and not b.dead and not b.ghost:

@@ -149,6 +149,8 @@ func _tidy() -> void:
 
 ## Where our base is: our buildings, rooted creatures and the Mother.
 func _base_points() -> Array:
+	if AITerritory.on:
+		return Array(AITerritory.of(game).points(ai.team, true))      # (ai-strays: the territory map's home points, sites too)
 	var out: Array = []
 	if _brood():
 		var q := BroodNew.queen(game, ai.team)
