@@ -19,11 +19,32 @@ qm.KEEP_GREP = "float"      # (the match log's spend-rule lines kept as DATA/<ta
 ROOT = qm.ROOT
 DATA = os.path.join(ROOT, "docs/ai_float_posts/data")
 OUT = "/home/claude/work/afp_out"
-ARMS = {"old": ["float:off", "posts:off"], "new": [], "float": ["posts:off"], "posts": ["float:off"]}
+ARMS = {"old": ["float:off", "posts:off"], "new": [], "float": ["posts:off"], "posts": ["float:off"],
+        "pold": ["float:off", "posts:off"], "pnew": []}      # (pold / pnew: the plan games, `--set plans`)
 FAC = {"cr": "crown", "br": "brood", "cw": "clockwork"}
 
 
-def games(pairs=None, maps=None):
+# (the owner's tournament game, 2026-12-03: written plans, not OPTIMAL) a plan matchup on each map, both spots:
+# `--set plans`
+PLAN_SETS = [("pl1", ("brood", "spitter"), ("clockwork", "owls")), ("pl2", ("clockwork", "springer"), ("crown", "optimal")),
+             ("pl3", ("crown", "siege"), ("brood", "optimal"))]
+
+
+def plan_games(maps):
+    out = []
+    for mi, m in enumerate(qm.PARITY_MAPS):
+        if maps and m not in maps:
+            continue
+        for pi, (name, a, b) in enumerate(PLAN_SETS):
+            for r in (0, 1):
+                s1, s2 = (b, a) if r else (a, b)
+                out.append(("%s_%s_r%d" % (name, m, r), m, 8800 + 10 * mi + 2 * pi + r, [(s1[0], s1[1], 0), (s2[0], s2[1], 1)]))
+    return out
+
+
+def games(pairs=None, maps=None, gset=""):
+    if gset == "plans":
+        return plan_games(maps)
     out = []
     for g in qm.parity():
         pr = g[0].split("_")[-2]
@@ -35,8 +56,8 @@ def games(pairs=None, maps=None):
     return out
 
 
-def run(arm, jobs, end, only, pairs, maps):
-    q = games(pairs, maps)
+def run(arm, jobs, end, only, pairs, maps, gset=""):
+    q = games(pairs, maps, gset)
     if only:
         q = [g for g in q if g[0] in only]
     data = os.path.join(DATA, arm)
@@ -73,7 +94,7 @@ def side_rows(tag, r):
         lost = r["over"] and r.get("winner_side", -1) >= 0 and r["winner_side"] != r["slots"][p][2]
         fl = r.get("float", [{}] * n)[p]
         po = r.get("posts", [{}] * n)[p]
-        out.append({"tag": tag, "p": p, "fac": fac, "foe": foe, "s500": fl.get("s500", 0), "s1000": fl.get("s1000", 0),
+        out.append({"tag": tag, "p": p, "fac": fac, "foe": foe, "s500": fl.get("s500", 0), "s1000": fl.get("s1000", 0), "s1000nc": fl.get("s1000nc", 0),
                     "slvl": fl.get("slvl", 0), "peak": fl.get("peak", 0), "posts": po.get("all", 0), "posts_d": po,
                     "inc8": at(480, "income"), "inc12": at(720, "income"), "inc_end": fin[p]["income"] if p in fin else 0,
                     "army8": at(480, "army"), "army12": at(720, "army"), "army_end": fin[p]["army"] if p in fin else 0,
@@ -121,27 +142,30 @@ def table(arms):
         line = "%-9s" % f
         for a in arms:
             rs = [x for (aa, k), v in by.items() if aa == a and k[0] == f for x in v]
-            line += " | %s n%d f1k %4.0f flv %4.0f pk %5.0f po %4.1f in12 %6.0f ar12 %5.0f" % (
-                a, len(rs), m([x["s1000"] for x in rs]), m([x["slvl"] for x in rs]), m([x["peak"] for x in rs]),
+            line += " | %s n%d f1k %4.0f nc %4.0f flv %4.0f pk %5.0f po %4.1f in12 %6.0f ar12 %5.0f" % (
+                a, len(rs), m([x["s1000"] for x in rs]), m([x["s1000nc"] for x in rs]), m([x["slvl"] for x in rs]), m([x["peak"] for x in rs]),
                 m([x["posts"] for x in rs]), m([x["inc12"] for x in rs]), m([x["army12"] for x in rs]))
         print(line)
     if len(arms) == 2:
         a0, a1 = arms
         print("\n## Paired outcome change (side 0's view of each cross game; mirrors: spot A's view): won 1 / led .5 / even 0")
-        for pr in sorted(set(t.split("_")[-2] for t in tags)):
+        pkey = lambda t: t.split("_")[0] if t.startswith("pl") else t.split("_")[-2]
+        firsts = {n: a[0] for (n, a, b) in PLAN_SETS}
+        firsts.update({p: FAC[p[:2]] for p in ["crbr", "crcw", "brcw", "crcr", "brbr", "cwcw"]})
+        for pr in sorted(set(pkey(t) for t in tags)):
             d = []
-            for t in [t for t in tags if t.split("_")[-2] == pr]:
+            for t in [t for t in tags if pkey(t) == pr]:
                 s0 = lead_score(side_rows(t, data[a0][t]), t)
                 s1 = lead_score(side_rows(t, data[a1][t]), t)
                 # (the pairing's first faction's view)
                 r0 = data[a0][t]
-                first = FAC[pr[:2]]
-                flip = r0["slots"][0][0] != first
+                first = firsts[pr]
+                flip = r0["slots"][0][0] != first if r0["slots"][0][0] != r0["slots"][1][0] else False
                 d.append((-1 if flip else 1) * (s1 - s0))
             mean = m(d)
             sd = st.stdev(d) if len(d) > 1 else 0.0
             tt = mean / (sd / math.sqrt(len(d))) if sd > 0 else 0.0
-            print("%s (%s's view): %d games, mean change %+.2f (t %.1f), better %d worse %d" % (pr, FAC[pr[:2]], len(d), mean, tt,
+            print("%s (%s's view): %d games, mean change %+.2f (t %.1f), better %d worse %d" % (pr, firsts[pr], len(d), mean, tt,
                   sum(1 for x in d if x > 0), sum(1 for x in d if x < 0)))
         print("\n## Post changes by key (sum over games)")
         for a in arms:
@@ -170,6 +194,7 @@ if __name__ == "__main__":
         return d
     if a[0] == "run":
         run(a[1], int(opt("--jobs", "2")), int(opt("--end", "900")), (opt("--only", "") or "").split(",") if opt("--only") else None,
-            opt("--pairs", "").split(",") if opt("--pairs") else None, opt("--maps", "").split(",") if opt("--maps") else None)
+            opt("--pairs", "").split(",") if opt("--pairs") else None, opt("--maps", "").split(",") if opt("--maps") else None,
+            opt("--set", ""))
     elif a[0] == "table":
         table(a[1:])
