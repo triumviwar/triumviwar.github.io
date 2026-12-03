@@ -892,6 +892,26 @@ Speakers: General Ruggieri 23, the King 8, Captain Arruda* 3, Sergeant Hollins* 
 | k_end2 | the King | And by then it was already in the ships' holds, on its way to the rest of the world. | grim, foreboding |
 | k_end_f | the King | That is not how it went. Ruggieri brought them to the ships. But I have kept this page. | stern, correcting |
 
+### campaign-units-earlier (2026-12-03: the band, the Great Winder, the Serpent's drawing, the Storm Challengers)
+
+New spoken lines added to built missions by the job campaign-units-earlier (docs/campaign_units_earlier.md). Line ids
+are the missions' (`campaign/voice/<mission voice>/<id>.ogg`). Voices to design: TIAGO (a boy of the sertão, about
+twelve, Brazilian Portuguese accent in English) and SERGEANT ANGUS ROSS (a Highland Scot, Fairleigh's piper: forties in
+p01, sixties in d11). The narrator lines can stay as text.
+
+| mission | id | speaker | text (placeholder) | feeling |
+| --- | --- | --- | --- | --- |
+| d09 | r_tiago | General Ruggieri | What is your name, boy? Tiago. Keep the people walking, Tiago. They will follow the noise. | gruff, then kind |
+| d09 | t_drum | Tiago* | Left, right. Left, right. Come on, all of you. | a boy being brave |
+| d11 | ro_band | Sergeant Ross* | These pipes played for Lord Fairleigh at the farm in Virginia. They will play under this wall. | quiet pride |
+| d11 | ro_solo | Sergeant Ross* | Pipes up, lads! Give them the bayonet! | a shout over guns |
+| d11 | f_serpent | Father Ferrer | Hollweg had found its drawing in his own tower, three years before, in a hand he did not know. Now the city had built it. | old, grave |
+| d07 | u_gw | Master Ulrich | The quarter's Great Winder is with us, Meister. Keep it behind the soldiers: it keeps them wound and mends the hurt ones. | practical |
+| d07 | h_drawing | Meister Hollweg | I never drew this. | shaken, very quiet (marked for emotion) |
+| d08 | v_storm | Valadares | On the plateau the flyers were small. These have grown. | dread held down |
+| p01 | n_ross | Father Tomasz (telling) | At sunrise a sergeant of the Governor's company stood on the manor's steps with his pipes, and played. | memory, warm |
+| p01 | f_ross | Lord Fairleigh | Play, Ross. Let them hear on the hill that we are still here. | tired, defiant |
+
 ## RE-RECORD (writing pass 2026-11-26)
 
 Act 1's lines rewritten in the writing pass (job writing-act1, docs/writing_pass_act1.md). The old recording still

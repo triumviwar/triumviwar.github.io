@@ -1,5 +1,10 @@
 # Act 2, "The Siege of Concórdia": what was built (job d11-siege)
 
+> SINCE campaign-units-earlier (owner 2026-12-03; docs/campaign_units_earlier.md): C9 also brings THE FIFER and THE PIPER
+> (the camp's band with Tiago's drum: Sergeant Ross, the fifer Ned Hollins or an orphan by p01 `families`; heroes; a SOLO
+> asked for when the first probe reaches the earthworks and at the third sortie). K7 (the city) also brings THE BRASS
+> SERPENT: GROWN, one leads the great sortie. The balance below is from before; the new runs are in the new doc.
+
 Act 2 build step 13, the second half (docs/campaign_act2_plan.md "d11_siege"): the crossing's branch against the
 machines. In 2780 the army's southern column climbs to the southern highlands and lays siege to the city of gears.
 Father Ferrer comes with it as Rome's witness, an old man now, and Jakob comes with him and listens to the city ticking.

@@ -5585,7 +5585,8 @@
 						"tags": [
 							"great",
 							"swarm_all"
-						]
+						],
+						"fixed": true
 					}
 				}
 			]

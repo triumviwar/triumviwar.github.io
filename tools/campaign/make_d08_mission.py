@@ -838,8 +838,9 @@ TR_ += [
         {"spawn": {"team": "swarm", "kind": "tyrannosaur", "count": 1, "at": "fb_s", "tag": "great_b", "tags": ["great", "swarm_all"], "fixed": True,
                    "if": NOT_BURNED_CLUTCH}},
         {"spawn": {"team": "swarm", "kind": "raptor", "count": 3, "at": "fb_s", "tag": "great_b", "tags": ["great", "swarm_all"], "if": BN_ALL}},
-        # (campaign-units-earlier: the Storm Challengers with it, over the water at the bluff when it goes)
-        {"spawn": {"team": "swarm", "kind": "storm_challenger", "count": 2, "at": "fb_s", "tag": "great_air", "tags": ["great", "swarm_all"]}}]},
+        # (campaign-units-earlier: the Storm Challengers with it, over the water at the bluff when it goes; two on every level:
+        # HARD's great wave with four was too much for the bluff in the sim)
+        {"spawn": {"team": "swarm", "kind": "storm_challenger", "count": 2, "at": "fb_s", "tag": "great_air", "tags": ["great", "swarm_all"], "fixed": True}}]},
     {"id": "great_count", "when": {"fired": "great"}, "delay": 0.5, "do": [{"counter": {"name": "great_n", "count": {"tag": "great"}}}]},
     {"id": "lure_set", "when": {"all": [{"fired": "great"}, {"flag": {"lure": "used"}}]}, "delay": 1, "do": [
         {"lure_post": {"tag": "far_lure", "at": "far_point", "pull": {"tag": "great_a", "within": LURE_R, "then": "drowned", "name": "drowned"}}},

@@ -1,5 +1,10 @@
 # Act 2, "Down the Rivers": what was built (job d08-rivers)
 
+> SINCE campaign-units-earlier (owner 2026-12-03; docs/campaign_units_earlier.md): B6 is THE STORM CHALLENGER + UPDRAFT +
+> PACK HUNT (Bigger Clutch and Quick Roots went to Act 3's B8). The swarm's player starts with a Storm Sire rooted by the
+> Mother and two Hatchlings to MATURE; the Barra's waves 3-5 and the great wave bring Storm Challengers straight over the
+> river at the bluff. The balance below is from before; the new runs are in the new doc.
+
 Act 2 step 11 (docs/campaign_act2_plan.md "d08_rivers"): the Naturalist line's third mission of Act 2, after d06_queen.
 The floods of 2778, three years after the Queen: the swarm comes down the Amazon's rivers, forward Mothers root on every
 bank and the towns empty. Valadares, the Crown's officer of the river frontier now, brings the people of Nazaré out and

@@ -1,5 +1,10 @@
 # Act 2, "Between Two Fires": what was built (job d09-crossroads)
 
+> SINCE campaign-units-earlier (owner 2026-12-03; docs/campaign_units_earlier.md): C7 also brings THE DRUMMER. Tiago, an
+> orphan of the sertão, takes up the army's drum at the first village the column reaches; the road's people walk at 0.5
+> of a Labourer's pace alone and at 0.75 (the old pace) with the drum within six tiles. He follows Father Tomasz by
+> himself; he is a hero (wounded, never killed). The balance below is from before; the new runs are in the new doc.
+
 Act 2 build step 12 (docs/campaign_act2_plan.md "d09_crossroads"): THE SECOND CROSSING. The dry season of 2780: the army
 of Brazil under General Ruggieri marches from Salvador's road through the sertão to Fort Constantine (proposed) at the
 crossroads of the São Francisco, and both fires find it: the swarm from the north-west, the city of gears' machines from
