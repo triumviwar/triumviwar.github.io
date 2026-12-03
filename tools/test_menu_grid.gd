@@ -123,9 +123,25 @@ func _run() -> void:
 	await process_frame
 	b = main.menu_buttons
 	_check("CONTINUE only with a save of this version (in PLAY)", b.has("continue") == want_cont, [b.has("continue"), want_cont])
-	_check("PLAY: its group", _on_group("play") and b.has("tutorial") and b.has("campaign") and b.has("skirmish") and b.has("worldwar") and b.has("tournament") and b.has("back"), b.keys())
+	_check("PLAY: its group", _on_group("play") and b.has("tutorial") and b.has("g_camp") and b.has("skirmish") and b.has("g_ww") and b.has("tournament") and b.has("back"), b.keys())
 	_check("PLAY: SKIRMISH text", b["skirmish"].text == "SKIRMISH", b["skirmish"].text)
-	_check("PLAY: CAMPAIGN enabled", not b["campaign"].disabled, "")
+	_check("PLAY: CAMPAIGN enabled", not b["g_camp"].disabled, "")
+	b["g_camp"].pressed.emit()
+	await process_frame
+	await process_frame
+	b = main.menu_buttons
+	_check("CAMPAIGN: alone, host, join", _on_group("camp") and b.has("campaign") and b.has("camp_host") and b.has("camp_join") and b.has("back"), b.keys())
+	b["back"].pressed.emit()
+	await process_frame
+	_check("CAMPAIGN's BACK -> PLAY", _on_group("play"), main.menu_group)
+	main.menu_buttons["g_ww"].pressed.emit()
+	await process_frame
+	b = main.menu_buttons
+	_check("WORLD WAR: this device, online", _on_group("ww") and b.has("worldwar") and b.has("ww_online"), b.keys())
+	main.menu_group = "play"
+	main.show_menu()
+	await process_frame
+	b = main.menu_buttons
 	_check("PLAY: Esc is its BACK", main._esc_button == b["back"], main._esc_button)
 	_grid_ok("play")
 	_esc()
@@ -152,7 +168,7 @@ func _run() -> void:
 	_check("the phone's back in a group -> the top level, no question", _on_group("") and not main.ask_open(), [main.menu_group, main.ask_open()])
 	# menu_open / menu_reveal (tests and playtest drivers)
 	var cb: Button = main.menu_open("campaign")
-	_check("menu_open opens the button's group", cb != null and cb.is_visible_in_tree() and main.menu_group == "play", main.menu_group)
+	_check("menu_open opens the button's group", cb != null and cb.is_visible_in_tree() and main.menu_group == "camp", main.menu_group)
 	_check("menu_reveal by label goes to the top level for SETTINGS", main.menu_reveal("SETTINGS") and main.menu_group == "", main.menu_group)
 	_check("menu_reveal by name: Menu_tournament", main.menu_reveal("Menu_tournament") and main.menu_group == "play", main.menu_group)
 	_check("menu_reveal: a shown button is left alone", not main.menu_reveal("TOURNAMENTS"), "")
@@ -221,7 +237,8 @@ func _run() -> void:
 	# every page's BACK comes back to the group it was opened from
 	await _back_to("play", "TUTORIAL", "tutorial")
 	await _back_to("play", "SKIRMISH", "skirmish")
-	await _back_to("play", "WORLD WAR", "worldwar")
+	await _back_to("ww", "WORLD WAR", "worldwar")
+	await _back_to("camp", "CAMPAIGN WITH A FRIEND", "camp_join")
 	await _back_to("multi", "UNRANKED", "online")
 	await _back_to("extras", "REPLAYS", "replays")
 	await _back_to("extras", "EDITOR", "editor")

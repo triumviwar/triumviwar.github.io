@@ -8,6 +8,8 @@ extends RefCounted
 static var pick := ""            # the mission chosen on the list
 static var line := ""            # the storyline whose hub is shown
 static var mode := "solo"
+## WITH A FRIEND (main menu PLAY > CAMPAIGN > HOST WITH A FRIEND, owner 2026-12-03): the pages lead to CO-OP / VERSUS.
+static var friend := false
 static var seat := "p1"          # versus: which side the host plays ("p1" / "p2")
 static var solo_pick := ""       # solo: the side picked on the briefing (the SOLO SIDE PICK; "" the mission's own)
 static var vs_pick := ""         # versus: the side the friend's seat (p2) leads when the mission has a "versus_pick" (a07)
@@ -147,6 +149,8 @@ static func war_table(main: Node) -> void:
 	if pick != "":
 		var m := Campaign.mission(pick)
 		var modes := Campaign.modes_of(m)
+		if friend and mode == "solo":
+			mode = "coop" if modes.has("coop") else ("versus" if modes.has("versus") else "solo")
 		if not modes.has(mode):
 			mode = "solo"
 		var my_side := Campaign.seat_side(m, mode, seat, vs_pick) if mode == "versus" else (Campaign.solo_side(m, solo_pick) if mode == "solo" else Campaign.seat_side(m, mode, "p1"))
@@ -728,6 +732,20 @@ static func show(main: Node) -> void:
 			UiStyle.chosen(b)
 		top.add_child(b)
 	box.add_child(_wrap(Loc.t(String(hub.get("about", sl.get("about", "")))), 15, UiStyle.MUTED))
+	if friend:
+		# (HOST WITH A FRIEND: said once at the top, with the way back to playing alone)
+		var fr := HBoxContainer.new()
+		fr.name = "FriendBanner"
+		fr.add_theme_constant_override("separation", 10)
+		var fl := _wrap(Loc.t("WITH A FRIEND: pick a mission, then host it as CO-OP or VERSUS. Your friend joins with the room code."), 16, UiStyle.TRIM)
+		fl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		fr.add_child(fl)
+		var alone: Button = main._button("PLAY ALONE INSTEAD", func() -> void:
+			friend = false
+			show(main))
+		alone.custom_minimum_size = Vector2(200, 42)
+		fr.add_child(alone)
+		box.add_child(fr)
 	HubRoomsUi.add_tabs(main, box, rv, p, redraw)
 	var body := HBoxContainer.new()
 	body.add_theme_constant_override("separation", 12)
@@ -1450,7 +1468,8 @@ static func _pin_card(main: Node, card: PanelContainer, mid: String, stt: Dictio
 			solo_pick = ""
 			briefing(main, mid))
 		go.name = "Card_Briefing"
-		UiStyle.primary(go)
+		if not friend or Campaign.modes_of(m).size() <= 1:
+			UiStyle.primary(go)
 		go.custom_minimum_size = Vector2(0, 56 if pc else 64)
 		bv.add_child(go)
 		if Campaign.modes_of(m).size() > 1:
@@ -1460,6 +1479,8 @@ static func _pin_card(main: Node, card: PanelContainer, mid: String, stt: Dictio
 				pick = mid
 				war_table(main))
 			wt.name = "Card_Modes"
+			if friend:
+				UiStyle.primary(wt)
 			wt.custom_minimum_size = Vector2(0, 50 if pc else 60)
 			bv.add_child(wt)
 	var cl: Button = main._button("CLOSE", func() -> void:

@@ -362,7 +362,10 @@ func show_crash(report: String) -> void:
 ## GROUPS (the owner 2026-12-03: "offline and online doesnt make sense, you can play tournaments offline and campaign
 ## online"; few buttons on the first page, everything at most two taps away; docs/menu_groups.md):
 ##   the top level   PLAY (primary)  MULTIPLAYER  EXTRAS  SETTINGS  EXIT (not on the web)
-##   PLAY opens      CONTINUE (with a save, first)  TUTORIAL  CAMPAIGN  SKIRMISH (primary)  WORLD WAR  TOURNAMENTS / BACK
+##   PLAY opens      CONTINUE (with a save, first)  TUTORIAL  CAMPAIGN ›  SKIRMISH (primary)  WORLD WAR ›  TOURNAMENTS / BACK
+##   CAMPAIGN ›      PLAY ALONE (primary)  HOST WITH A FRIEND (the campaign in friend mode: CampaignMenu.friend)
+##                   JOIN A FRIEND (the rooms page) / BACK (to PLAY)
+##   WORLD WAR ›     ON THIS DEVICE (primary; hot-seat too)  ONLINE (greyed "Coming soon" until WWNet exists) / BACK
 ##   MULTIPLAYER     RANKED (greyed, "Coming soon", until this device can sign in: Identity.available())  UNRANKED (the
 ##                   rooms page: host a room, join by code; links to the campaign together and online tournaments) / BACK
 ##   EXTRAS          REPLAYS  EDITOR  ACHIEVEMENTS / BACK
@@ -372,10 +375,16 @@ func show_crash(report: String) -> void:
 ## The grid's slot ids by group, in reading order (a slot with no button this time takes no cell).
 const MENU_GROUPS := {
 	"": ["g_play", "g_multi", "g_extras", "settings", "exit"],
-	"play": ["continue", "tutorial", "campaign", "skirmish", "worldwar", "tournament", "back"],
+	"play": ["continue", "tutorial", "g_camp", "skirmish", "g_ww", "tournament", "back"],
 	"multi": ["ranked", "online", "back"],
 	"extras": ["replays", "editor", "achievements", "back"],
+	# (the owner 10:56: "Play > campaign, the normal solo play but also a play online, same with world war")
+	"camp": ["campaign", "camp_host", "camp_join", "back"],
+	"ww": ["worldwar", "ww_online", "back"],
 }
+## A group's BACK goes to its parent; the button that opened a group takes the focus there (keyboard).
+const MENU_PARENT := {"play": "", "multi": "", "extras": "", "camp": "play", "ww": "play"}
+const MENU_OPENER := {"play": "g_play", "multi": "g_multi", "extras": "g_extras", "camp": "g_camp", "ww": "g_ww"}
 ## The group shown ("" = the top level; "play", "multi", "extras").
 var menu_group := ""
 ## THE CROSS in the menu painting (assets/menu/battle.jpg, 1672 x 941): the gold processional cross from its top to the
@@ -459,7 +468,7 @@ func show_menu() -> void:
 			if menu_buttons.has(fid):
 				first = menu_buttons[fid]
 				break
-		if menu_group == "" and menu_buttons.has(_menu_from):
+		if menu_buttons.has(_menu_from):
 			first = menu_buttons[_menu_from]
 		if first != null:
 			first.grab_focus.call_deferred()
@@ -552,7 +561,12 @@ const MENU_TIPS := {
 	"g_multi": "Play other people over the internet: ranked matches, or a friendly room you host or join by its code.",
 	"g_extras": "Your replays, the map editor and the achievements.",
 	"ranked": "Ranked matches on our servers, with a ladder and seasons. Coming soon.",
-	"back": "Back to the main menu's first page.",
+	"back": "Back a page.",
+	"g_camp": "The story told by the King: play it alone, or with a friend online (co-op or versus).",
+	"g_ww": "A war over the whole world map, season by season: on this device (alone or taking turns), or online.",
+	"camp_host": "Pick a mission and host it online: your friend joins with the room code, on your side (co-op) or against you (versus).",
+	"camp_join": "Join a friend's campaign room with the code they give you.",
+	"ww_online": "The world war with friends on other devices. Coming soon.",
 	"tutorial": "Learn to play step by step: the basics, then each faction (the Crown, the Clockwork, the Brood), then an easy practice game.",
 	"campaign": "The story told by the King: missions on three storylines, played alone, with a friend, or against a friend from the other side. Choices carry forward.",
 	"skirmish": "A single match on any map against the computer or with computer allies: up to four players, any factions, any level from EASY to BRUTAL.",
@@ -590,11 +604,31 @@ func _menu_button(id: String, save: Dictionary, pc: bool) -> Button:
 				b.disabled = true
 				b.set_meta("fs", 17 if pc else 19)
 		"back":
-			b = _button("BACK", func() -> void: _menu_enter(""))
+			b = _button("BACK", func() -> void: _menu_enter(String(MENU_PARENT.get(menu_group, ""))))
+		"g_camp":
+			b = _button("CAMPAIGN", func() -> void: _menu_enter("camp"))
+		"g_ww":
+			b = _button("WORLD WAR", func() -> void: _menu_enter("ww"))
+		"camp_host":
+			b = _button("HOST WITH A FRIEND", func() -> void:
+				CampaignMenu.friend = true
+				show_campaign())
+		"camp_join":
+			b = _button("JOIN A FRIEND", func() -> void: show_online())
+		"ww_online":
+			b = _button("ONLINE", func() -> void: pass)
+			if not ResourceLoader.exists("res://scripts/worldwar/ww_net.gd"):
+				b.text = Loc.t("ONLINE") + "\n" + Loc.t("Coming soon")
+				b.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+				b.disabled = true
+				b.set_meta("fs", 17 if pc else 19)
 		"tutorial":
 			b = _button("TUTORIAL", func() -> void: show_tutorial())
 		"campaign":
-			b = _button("CAMPAIGN", func() -> void: show_campaign())
+			b = _button("PLAY ALONE", func() -> void:
+				CampaignMenu.friend = false
+				show_campaign())
+			UiStyle.primary(b)
 		"skirmish":
 			b = _button("SKIRMISH", func() -> void: show_skirmish())
 			UiStyle.primary(b)
@@ -630,7 +664,8 @@ func _menu_button(id: String, save: Dictionary, pc: bool) -> Button:
 		"achievements":
 			b = _button("ACHIEVEMENTS", func() -> void: show_achievements())
 		"worldwar":
-			b = _button("WORLD WAR", func() -> void: WWPage.show_setup(self))      # (the world war mode: scripts/worldwar/)
+			b = _button("ON THIS DEVICE", func() -> void: WWPage.show_setup(self))      # (the world war mode: scripts/worldwar/)
+			UiStyle.primary(b)
 		"tournament":
 			b = _button("TOURNAMENTS", func() -> void: TournamentPage.show_home(self))      # (scripts/tournament/, docs/tournament.md)
 		"exit":
@@ -658,7 +693,7 @@ var _menu_from := ""
 ## Show a group of the main menu ("" = the top level).
 func _menu_enter(group: String) -> void:
 	_menu_kbd = _last_kbd
-	_menu_from = "g_" + menu_group if group == "" else ""
+	_menu_from = String(MENU_OPENER.get(menu_group, "")) if MENU_PARENT.has(menu_group) and group == MENU_PARENT[menu_group] else ""
 	menu_group = group
 	show_menu()
 
@@ -678,7 +713,7 @@ func menu_open(id: String) -> Button:
 
 ## The playtest drivers find the menu's buttons by node name ("Menu_campaign") or label ("CAMPAIGN"): when the main
 ## menu is up and `what` names a button of another group, that group is opened (true). Labels in English or shown.
-const MENU_LABELS := {"tutorial": "TUTORIAL", "campaign": "CAMPAIGN", "skirmish": "SKIRMISH", "worldwar": "WORLD WAR",
+const MENU_LABELS := {"tutorial": "TUTORIAL", "campaign": "PLAY ALONE", "skirmish": "SKIRMISH", "worldwar": "ON THIS DEVICE",
 	"online": "UNRANKED", "ranked": "RANKED", "tournament": "TOURNAMENTS", "replays": "REPLAYS", "editor": "EDITOR", "settings": "SETTINGS",
 	"exit": "EXIT", "continue": "CONTINUE", "achievements": "ACHIEVEMENTS"}
 

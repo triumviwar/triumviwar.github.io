@@ -28,10 +28,14 @@ func _snap(name: String) -> void:
 
 func _run() -> void:
 	await create_timer(0.5).timeout
-	for g in ["", "play", "multi", "extras"]:
+	for g in ["", "play", "multi", "extras", "camp", "ww"]:
 		main.menu_group = g
 		main.show_menu()
 		await _snap("menu_" + (g if g != "" else "top"))
 	main.show_online()
 	await _snap("unranked")
+	CampaignMenu.friend = true
+	main.show_campaign()
+	await _snap("campaign_friend")
+	CampaignMenu.friend = false
 	quit()

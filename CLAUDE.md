@@ -29,7 +29,8 @@
 ## Current work
 
 - MAIN MENU SCHEME (owner 2026-12-03 10:48 "build that button scheme"; docs/menu_groups.md): PLAY · MULTIPLAYER · EXTRAS
-  · SETTINGS · EXIT; PLAY = CONTINUE, TUTORIAL, CAMPAIGN, SKIRMISH, WORLD WAR, TOURNAMENTS; MULTIPLAYER = RANKED (greyed
+  · SETTINGS · EXIT; PLAY = CONTINUE, TUTORIAL, CAMPAIGN › (ALONE / HOST WITH A FRIEND / JOIN A FRIEND), SKIRMISH, WORLD WAR ›
+  (ON THIS DEVICE / ONLINE: job ww-online, branch ww-online), TOURNAMENTS; MULTIPLAYER = RANKED (greyed
   "Coming soon" until the ladder) + UNRANKED (rooms page); EXTRAS = REPLAYS, EDITOR, ACHIEVEMENTS. CHATGPT LATER: the
   Naturalist's world map as FIELD NOTES (Brood sketches in the margins), prompt in docs/chatgpt_later.md (owner 10:50).
 - HARD v HARD FAULTS (owner 2026-12-03 00:38, a tournament game Brood v Clockwork; screenshots + replay docs/shots/owner_2026_12_03/): the tournament match log is fixed (0.38.336: a game left early keeps its log, COPY LAST GAME'S LOG on the tournament page). Jobs started 00:45-00:48 UTC, each its own branch, merge on "DONE: <job>:": clockwork-scout-chase (2 Clock Soldiers chased one grub across the map), brood-punish (the Brood ignored those 2 soldiers and an air scout over its base; uproot the Venom Sire to shoot it), brood-finish (the Brood's army 4,765 v 970 gathered in one spot instead of finishing; a finisher like the Crown's).

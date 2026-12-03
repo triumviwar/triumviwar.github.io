@@ -4,7 +4,10 @@
 online"; few buttons on the first page, at most two taps to anything):**
 
 - First page: PLAY · MULTIPLAYER · EXTRAS · SETTINGS · EXIT (EXIT on phones too, not in a browser).
-- PLAY: CONTINUE (only with a save, first) · TUTORIAL · CAMPAIGN · SKIRMISH · WORLD WAR · TOURNAMENTS · BACK.
+- PLAY: CONTINUE (only with a save, first) · TUTORIAL · CAMPAIGN › · SKIRMISH · WORLD WAR › · TOURNAMENTS · BACK.
+- CAMPAIGN ›: PLAY ALONE · HOST WITH A FRIEND (the campaign in friend mode, CampaignMenu.friend: a banner, mission cards
+  lead to CO-OP / VERSUS) · JOIN A FRIEND (the rooms page) · BACK (to PLAY). (owner 10:56)
+- WORLD WAR ›: ON THIS DEVICE · ONLINE (greyed "Coming soon" until scripts/worldwar/ww_net.gd exists; job ww-online) · BACK.
 - MULTIPLAYER: RANKED (greyed, "Coming soon", until Identity.available()) · UNRANKED (the rooms page: host, join by code,
   watch; links CAMPAIGN WITH A FRIEND › and ONLINE TOURNAMENT ›) · BACK.
 - EXTRAS: REPLAYS · EDITOR · ACHIEVEMENTS · BACK.

@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.345", "items": [
+		"PLAY > CAMPAIGN now asks: play alone, host with a friend (pick a mission and host it as co-op or versus) or join a friend. PLAY > WORLD WAR: on this device, or online (coming soon).",
+	]},
 	{"v": "0.38.344", "items": [
 		"New main menu: PLAY, MULTIPLAYER, EXTRAS, SETTINGS and EXIT. PLAY holds Continue, the tutorial, the campaign, skirmish, the world war and tournaments; MULTIPLAYER holds RANKED (coming soon) and UNRANKED (host or join a room); EXTRAS holds replays, the editor and achievements. Wider menu buttons.",
 	]},
