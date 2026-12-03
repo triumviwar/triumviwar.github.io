@@ -374,7 +374,7 @@ func _gather_point() -> Vector2:
 	if best != _gather_hall:
 		_gather_hall = best
 		say("gathers in front of its Clocktower at %s" % _where(best.center()), "gpt", 30.0)
-	gather_pt = ai._rally_front(best)
+	gather_pt = AIPosts.hold(ai, "cw_rest", ai._rally_front(best))      # (ai-float-posts)
 	return gather_pt
 
 
@@ -466,6 +466,7 @@ func _gather_home() -> Vector2:
 	if pick == Vector2.INF:
 		return Vector2.INF
 	home_stats["picks"] = int(home_stats["picks"]) + 1
+	pick = AIPosts.hold(ai, "cw_rest", pick)          # (ai-float-posts: the rest spot holds a while; a hall gone moves it)
 	var moved := gather_pt == Vector2.INF or gather_pt.distance_to(pick) > 96.0
 	gather_pt = pick
 	_build_spots(pick, bands)

@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.349", "items": [
+		"The computers spend their money: when the bank piles up and nothing is being saved for, every idle production building trains, then another Barracks or Light Works goes up (a Mainspring first when the Clockwork is short of Tension), then supply. The Brood lays from its waiting eggs and makes room for its Sire's nest. Gathering spots no longer jump around: the Clockwork's Winder post and the Brood's staging point stay put unless a new threat comes.",
+	]},
 	{"v": "0.38.348", "items": [
 		"The computers keep track of their units: one shared map of whose ground is whose, and one manager that gives every unit one job with an end and sends it home afterwards. A unit left alone in the open goes home, a chase into enemy ground ends, a small enemy group standing on the computer's ground is met, and idle Brood grubs go back to a Rootmaw.",
 	]},

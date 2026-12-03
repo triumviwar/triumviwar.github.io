@@ -708,6 +708,7 @@ func _tick_ai(delta: float) -> void:
 	_think = _think_dt
 	if opt != null:
 		opt.tick()                # (OPTIMAL: no read by its time, a normal game for the matchup)
+	AIFloat.tick(self)            # (ai-float-posts: money left in the bank is spent, scripts/ai_float.gd; `float:off`)
 	_think_stage(0)
 	_stage = 1
 
@@ -5813,7 +5814,7 @@ func _army() -> void:
 		var hall: Array = _halls()
 		if hall.is_empty():
 			return
-		var front: Vector2 = ch.home_front(_rally_front(hall[0]))      # (crown-hold: behind the line at the natural's gate)
+		var front: Vector2 = AIPosts.hold(self, "home", ch.home_front(_rally_front(hall[0])))      # (crown-hold: behind the line at the natural's gate; ai-float-posts: it holds a while)
 		for u in ch.place(ready):       # (THE OWNER'S DOCTRINE: muskets and guns on HOLD at the ramp's top; the rest at the rally)
 			if u.order == "idle" and u.position.distance_to(front) > 160.0:
 				u.cmd_move(_home_spot(front), true)
@@ -5834,7 +5835,7 @@ func _finish_guard(list: Array) -> void:
 	var hall: Array = _halls()
 	if hall.is_empty():
 		return
-	var front: Vector2 = ch.home_front(_rally_front(hall[0]))
+	var front: Vector2 = AIPosts.hold(self, "home", ch.home_front(_rally_front(hall[0])))      # (ai-float-posts)
 	for u in list:
 		if u.order == "idle" and u.position.distance_to(front) > 160.0:
 			u.cmd_move(_home_spot(front), true)

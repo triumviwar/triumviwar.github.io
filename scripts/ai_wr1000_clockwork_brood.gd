@@ -186,9 +186,9 @@ static var _no_nest := {}          # father -> clock when he first found no nest
 static var _moved := {}            # turtle -> [clock it was moved, the ai]
 
 
-static func sire_room(ai, q: Unit, f: Unit) -> void:
-	if not on("sire") or not brood_v_cw(ai):
-		return
+static func sire_room(ai, q: Unit, f: Unit, force := false) -> void:
+	if not force and (not on("sire") or not brood_v_cw(ai)):
+		return          # (ai-float-posts: AIFloat forces it in every matchup while food piles up and her eggs wait)
 	var g = ai.game
 	_release(ai)
 	var t0 = _no_nest.get(f)

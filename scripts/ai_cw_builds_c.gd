@@ -949,8 +949,9 @@ func _pick_cranks() -> void:
 		cranks.append(u)
 
 
-func _pick_post() -> void:
+func _pick_post(urgent := false) -> void:
 	var home := _home()
+	var old_s := -INF               # (ai-float-posts: the old post's score now, for AIPosts.hold)
 	var fh := _foe_hall()
 	var flood: PackedByteArray = ai.raid._walkable() if ai.raid != null else PackedByteArray()
 	var hc: Vector2i = game.cell_of(fh)
@@ -1010,11 +1011,18 @@ func _pick_post() -> void:
 						sc -= 5.0 if absi(hx) <= 1 and absi(hy) <= 1 else 2.0
 			if _lost_at.has(Vector2i(int(p.x / 256.0), int(p.y / 256.0))):
 				sc -= 12.0
+			if post != Vector2.INF and p.distance_to(post) < 80.0:
+				old_s = maxf(old_s, sc)
 			if sc > bs:
 				bs = sc
 				best = p
 	if OS.get_cmdline_user_args().has("owldebug"):
 		print("ODBG post map %dx%d starts %s expansions %s ramps %s best %s" % [game.W, game.H, str(game.starts), str(game.expansions), str(ramps.slice(0, 4).map(func(v): return Vector2i(v / Defs.TILE))), str(Vector2i(best / Defs.TILE)) if best != Vector2.INF else "-"])
+	if best != Vector2.INF and post != Vector2.INF and best.distance_to(post) > 64.0:
+		# (ai-float-posts: a new post must be clearly better, the old one standing 45 s, unless it was found: AIPosts)
+		best = AIPosts.hold(ai, "crank", best, urgent, old_s if old_s > -INF else NAN, bs, false, 1.0)
+	elif best != Vector2.INF:
+		AIPosts.hold(ai, "crank", best, true, NAN, NAN, false)
 	if best != Vector2.INF and (post == Vector2.INF or best.distance_to(post) > 64.0):
 		post = best
 		_post_seen = false
@@ -1047,7 +1055,12 @@ func _crank_tick() -> void:
 	if danger and game.clock - _post_bad_t > 40.0:
 		_lost_at[Vector2i(int(post.x / 256.0), int(post.y / 256.0))] = true
 		var was := post
-		_pick_post()
+		if not AIPosts.may_move(ai, "crank"):
+			# (ai-float-posts: found again soon after the last move: home for 40 s, not straight to another far post)
+			_post_bad_t = game.clock
+			say("the crank post is found again: the Winders run home a while")
+			return
+		_pick_post(true)
 		if post.distance_to(was) < 300.0:
 			_post_bad_t = game.clock
 			say("the crank post is found: the Winders run home")

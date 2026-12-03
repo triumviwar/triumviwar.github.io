@@ -31,8 +31,14 @@
 - REPLAYS CARRY THE MATCH LOG (owner 2026-12-03 11:33 "the file has the match log?"; 0.38.346): ReplayFile.put_log puts
   MatchLog.text (zstd) in the footer of both recorders; ReplayFile.log_text(path) gives it back, or for an older replay the
   setup + the computers' own notes (events "ai") with times; Replays page COPY LOG (clipboard). tools/test_replay.gd checks
-  both. To read a replay the owner sends: ReplayFile.log_text on it. Job ai-float-posts (branch ai-float-posts, started
-  13:40): the computers' money left in the bank and gathering spots that flip-flop, for all three factions.
+  both. To read a replay the owner sends: ReplayFile.log_text on it. AI FLOAT + POSTS MERGED 0.38.349 (docs/ai_float_posts.md):
+  scripts/ai_float.gd AIFloat (one spend rule Normal/Hard, from 3:00, level 400 at 4:00 +50/min max 1,000: units from idle
+  producers to queue 2, then a Barracks / Light Works (Mainspring first when Tension short), then supply; Clockwork never
+  buys Tension units; Brood: eggs, maturing, growth, research, the Sire's nest cure (wkbsire, forced while food piles up)
+  and the Sire called home from a wave; `float:off`) and scripts/ai_posts.gd AIPosts (a spot stands 45 s, scored ones 25%
+  better, unsafe/gone moves at once; crank post 142 -> 30 changes, Brood staging 210 -> 123; `posts:off`); float counter in
+  qa_match result.json. Results unchanged beyond the noise; the Crown's income at 12:00 -7% (noise, watch). 12 Claude's
+  choices (7: the Sire's nest cure maybe on all the time).
 - MAIN MENU SCHEME (owner 2026-12-03 10:48 "build that button scheme"; docs/menu_groups.md): PLAY · MULTIPLAYER · EXTRAS
   · SETTINGS · EXIT; PLAY = CONTINUE, TUTORIAL, CAMPAIGN › (ALONE / HOST WITH A FRIEND / JOIN A FRIEND), SKIRMISH, WORLD WAR ›
   (ON THIS DEVICE / ONLINE: MERGED 0.38.347, docs/ww_online.md: WWNet / WWOnline, the host holds the war and applies
