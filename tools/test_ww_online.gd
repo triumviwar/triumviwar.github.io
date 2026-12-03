@@ -207,13 +207,15 @@ func _host(_delta: float) -> void:
 			if net.all_seated():
 				check("guest_back_by_name", int(net.seats["clockwork"]["peer"]) > 0)
 				check("start_again", net.start_war() == "")
+				if _page() == null:
+					WWPage.show_war(main, net.war)
 				check("resumed_same_season", int(net.war.d["season"]) == int(base["season"]))
 				_next()
 			elif step_t > 60:
 				check("guest_back_by_name", false)
 				_finish()
 		9:
-			if step_t < 3.0:
+			if step_t < 3.0 or _page() == null:
 				return
 			if not fight:
 				_next(20)
@@ -240,6 +242,7 @@ func _host(_delta: float) -> void:
 			base["fight_at"] = nb
 			base["cw_army"] = String(cw[0]["id"])
 			if w2.current() == "crown":
+				_page()._close_overlay()
 				_page()._end_turn()
 			net.push_now()
 			_next()
@@ -407,8 +410,11 @@ func _guest(_delta: float) -> void:
 		11:
 			if net.war.d.has("ask") and String(net.war.d["ask"]["f"]) == "clockwork" and not _fought:
 				_fought = true
+				base["ask_t"] = step_t
 				check("pvp_fight_offered", _page()._fight_ok(net.war.d["ask"]["b"]))
 				snap("pc_7_battle_question")
+			if _fought and base.has("ask_t") and step_t - float(base["ask_t"]) > 1.5:
+				base.erase("ask_t")
 				_page()._choose("fight")
 			if main.game != null and main.game.net != null and main.ww_battle != null:
 				check("pvp_match_joined", main.ww_battle.role == "guest")

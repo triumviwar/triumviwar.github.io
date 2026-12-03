@@ -115,7 +115,21 @@ devices.
 - Test: `tools/test_ww_online.gd`, run by `tools/test_online.sh ww` (a local relay, a host and a guest process;
   `tools/test_online.sh ww fight` also plays an online FIGHT IT match; `SHOTS=<dir>` takes pictures under xvfb).
   `tools/test_world_war.gd`'s text check now covers the two new files.
-- Pictures: `docs/shots/ww_online/`.
+- Pictures (`SHOTS=docs/shots/ww_online tools/test_online.sh ww fight`, computer 1280x720): `docs/shots/ww_online/`
+  `pc_1_online_page` (WORLD WAR ONLINE), `pc_2_room_host` (THE WAR'S ROOM, the host), `pc_4_room_guest` (the
+  guest's room), `pc_3_war_host` (the host's war page), `pc_5_guest_turn` (a guest watching the host's turn: the hint,
+  a battle's note), `pc_7_battle_question` (the battle question on a guest's screen, FIGHT IT between two persons),
+  `pc_6_battle_host` (the online match on the war's host, the armies placed).
+
+## Test results (on this branch)
+
+- `tools/test_online.sh ww`: ALL OK on both (host: seated by name, start, a guest's orders applied (march, a battle
+  decided at once, raise soldiers, end the turn), the Brood's computer turn on the host, the season turns, saved with
+  the seats, hosted again with a new code, the guest seated again by its name, the same season; guest: seated, the
+  war's page, the battle's result, the gold spent, its copy follows the host, rejoined).
+- `tools/test_online.sh ww fight`: ALL OK (also FIGHT IT between the two: the match hosted on the war's host, joined
+  by the guest, its end carried back onto the world map on both).
+- `tools/test_world_war.gd`: 0 failures. `tools/test_menu_grid.gd`: 0 fails.
 
 ## Claude's choices (for the owner)
 

@@ -152,13 +152,16 @@ func _draw_home() -> void:
 	var nr := HBoxContainer.new()
 	nr.add_theme_constant_override("separation", 10)
 	box.add_child(nr)
-	nr.add_child(_text("YOUR NAME", 17))
+	var nl := UiStyle.text(Loc.t("YOUR NAME"), 17 if Settings.pc() else 19, UiStyle.TEXT, HORIZONTAL_ALIGNMENT_LEFT)
+	nl.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	nr.add_child(nl)
 	var nm := LineEdit.new()
 	nm.name = "WWO_Name"
 	nm.max_length = 20
 	nm.text = WWNet.saved_name()
 	nm.placeholder_text = Loc.t("Your name (your friends see it)")
 	nm.custom_minimum_size = Vector2(300, 48)
+	nm.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	UiStyle.touch_text(nm, "Your name (your friends see it)")
 	nm.text_changed.connect(func(t: String) -> void: WWNet.save_name(t))
 	nr.add_child(nm)
@@ -252,6 +255,7 @@ func _draw_home() -> void:
 		_open_host(func(w: WWNet) -> void: w.host_new(main, Settings.relay_url, setup.duplicate(true), mine)))
 	host.name = "WWO_Host"
 	host.custom_minimum_size = Vector2(260, 54)
+	host.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
 	UiStyle.primary(host)
 	box.add_child(host)
 	# join
@@ -264,6 +268,7 @@ func _draw_home() -> void:
 	cd.max_length = 8
 	cd.placeholder_text = Loc.t("ROOM CODE")
 	cd.custom_minimum_size = Vector2(220, 52)
+	cd.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	UiStyle.touch_text(cd, "ROOM CODE")
 	jr.add_child(cd)
 	var join: Button = main._button("JOIN", func() -> void:
@@ -390,6 +395,7 @@ func _draw_room() -> void:
 				note.text = Loc.t(why))
 		go.name = "WWO_Start"
 		go.custom_minimum_size = Vector2(280, 56)
+		go.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
 		UiStyle.primary(go)
 		if not resumed and not net.all_seated():
 			note.text = Loc.t("Waiting for every person's side to have its player. Tell your friends the code.")
