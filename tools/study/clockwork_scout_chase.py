@@ -103,7 +103,7 @@ def report(out):
             if win < 0 and len(last) == 2:
                 a, b = score(last[0]), score(last[1])
                 lead = 0 if a > b * 1.1 else (1 if b > a * 1.1 else -1)
-            facs = [s.split("/")[0] if isinstance(s, str) else s.get("faction") for s in d.get("slots", [])]
+            facs = [str(s) for s in d.get("slots", [])]
             ad_, aa, rn = chase_stats(os.path.join(ad, tag, "chase.txt"))
             errs = 0
             ro = os.path.join(ad, tag, "run.out")
