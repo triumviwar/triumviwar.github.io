@@ -14,8 +14,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import qa_matches as qm
 
 DATA = os.path.join(qm.ROOT, "docs/brood_punish/data")
-ARMS = {"on": [], "off": ["bp:off"]}
-OLD = {"on_v1": []}     # (the first build: hunts began on the head of a push; data kept, not run again)
+ARMS = {"on": [], "off": ["bp:off"], "off_b": ["bp:off"], "on_b": []}     # (off_b: the same games off again, for the noise)
+OLD = {"on_v1": [], "on_v2": [], "on_v3": [], "on_v3b": []}     # (earlier builds, data kept: v1 hunted the head of a push; v2 groups up to 600 / 22 Raptors; v3 (twice) still sent squads at the van of a push at ~8:00)
 END = 900
 CELLS = [("clockwork", 8), ("crown", 4), ("brood", 4)]
 
@@ -72,7 +72,7 @@ def run(arm, jobs=2, first=0):
 
 def table(on="on"):
     rows = {}
-    for arm in ("off", on):
+    for arm in ("off", on):  # (compare off with off_b for the noise: table off_b)
         for g in games():
             r = one(os.path.join(DATA, arm, g[0]))
             if r:
