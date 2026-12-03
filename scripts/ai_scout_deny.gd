@@ -470,7 +470,14 @@ func chasing_out(u: Unit) -> bool:
 	if not rein_on or _pts.is_empty():
 		return false
 	var o = _scout_target(u)
-	return o != null and base_dist((o as Unit).position) > LEASH * Defs.TILE
+	if o == null or base_dist((o as Unit).position) <= LEASH * Defs.TILE:
+		return false
+	# (an army sent OUT on an attack-move, its goal past our leash, is on the computer's business: a scout it shoots on the
+	# way is no chase. Only an ATTACK order, or an attack-move whose goal is home or a post near it, is reined in. The study
+	# had 17 Crown Musketeers on the march called home at once for a grub in their reach.)
+	if u.order == "amove" and base_dist(u.order_point) > LEASH * Defs.TILE:
+		return false
+	return true
 
 
 ## Every look: units walking home stay on their way; any other unit of ours (a free one: not a wave, a raid, the harass,
