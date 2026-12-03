@@ -4,6 +4,10 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"The computers spend money left in the bank (Normal and Hard; Easy as before): once the money free of everything its plan saves for (a new hall, its build's next step, a big machine, the Brood Mother's growth) stays over a sensible level for the game time, it fills every idle production building's queue with more of the army it already fields, then builds another production building when all are busy and the bank still grows, and supply ahead. The Brood, whose army comes from the Mother's eggs, lays warriors from every egg and matures its young at home when the eggs run out. The Crown, the Clockwork and the Brood alike.",
+		"The computers' gathering spots hold: a new spot for the army at home, the Clockwork's resting spot on its gears and its crank post, the Crown's home rally or gate post, the Brood's staging point, must be clearly better and the old one must have stood 45 seconds, unless the old one is unsafe or gone. A crank post found by the enemy again soon after a move sends the Winders home for a while instead of across the map.",
+	]},
 	{"v": "0.38.346", "items": [
 		"Replays now carry the match log: a COPY LOG button on the Replays page copies it, so a replay you send is the whole report. Older replays give the setup and the computers' own notes.",
 	]},
