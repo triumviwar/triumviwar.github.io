@@ -760,6 +760,8 @@ func _finish() -> void:
 			e["trips"] = a.scout_log.duplicate()
 		if a.sd != null:
 			e["deny"] = a.sd.report()
+		if "bp" in a and a.bp != null:
+			e["punish"] = a.bp.report()          # (brood-punish: the hunts of small groups on its ground)
 		scouting[str(tm)] = e
 	var res := {"map": map, "seed": seed_, "scouting": scouting, "version": ProjectSettings.get_setting("application/config/version", ""),
 		"crown_ai": _crown_counters(),

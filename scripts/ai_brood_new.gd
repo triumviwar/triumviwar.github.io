@@ -36,6 +36,7 @@ var note: Array = []             # [clock, text] of what it decided (tests and t
 var held: Array = []             # creatures it leaves alone (a coach's hand orders: tools/play_brood_3.gd)
 var bmic_off := false            # (brood-micro: this computer without the fight micro: the bench's mirror)
 var wbm := {}                    # (wr1000-brood-mirror: its own state, scripts/ai_wr1000_brood_mirror.gd)
+var bp: AIBroodPunish = null     # (brood-punish: the hunt for a small enemy group on its ground, scripts/ai_brood_punish.gd)
 var ahbr := {}                   # (ai-harass-brood: its own state, scripts/ai_harass_brood.gd)
 const AHB := preload("res://scripts/ai_harass_brood.gd")
 
@@ -2679,7 +2680,7 @@ func _nb_father(q: Unit) -> void:
 
 
 func _nb_one_father(q: Unit, f: Unit) -> void:
-	if f in _wave or BroodRoot.in_cocoon(f) or _def.has(f):
+	if f in _wave or BroodRoot.in_cocoon(f) or _def.has(f) or (sd != null and sd.has(f)):
 		return          # (in the defence squad: _nb_defend gets him up and sends him; he roots again after)
 	var d := f.position.distance_to(_qp(q))
 	var reach := float(Defs.NB["father_r"]) * Defs.TILE
@@ -2938,7 +2939,7 @@ func _nb_essence(q: Unit) -> void:
 			or (int(plan["grubs0"]) > 0 and not _first_out):          # (a rush keeps every Raptor for its first wave)
 		return
 	var raptors := _nb_mine("raptor").filter(func(u: Unit) -> bool: return u.position.distance_to(_qp(q)) < 16.0 * Defs.TILE \
-		and u.target == null and u.order != "sacrifice" and not _wave.has(u) and u != _scout and not (sd != null and sd.has(u)))      # (at home, not fighting)
+		and u.target == null and u.order != "sacrifice" and not _wave.has(u) and u != _scout and not (sd != null and sd.has(u)) and not (bp != null and bp.has(u)))      # (at home, not fighting)
 	if raptors.size() <= maxi(2, int(plan["home_guard"])):
 		return
 	for u in raptors:
@@ -3645,6 +3646,9 @@ func _nb_army(q: Unit) -> void:
 		army.erase(_scout)
 	if sd != null and not sd.hunters.is_empty():
 		army = army.filter(func(u: Unit) -> bool: return not sd.has(u))      # (scout-deny: the hunters after a scout, not held or sent)
+	if bp == null:
+		bp = AIBroodPunish.new(self)
+	army = bp.tick(q, army)          # (brood-punish: a small enemy group on its ground is hunted down: scripts/ai_brood_punish.gd)
 	if _bvc():
 		AIBroodVCw.raid_tick(self, q, army)          # (brood-v-clockwork-army: the Raptors raid the Winders, not the line)
 		army = army.filter(func(u: Unit) -> bool: return not AIBroodVCw.raid_has(self, u))
@@ -4390,6 +4394,8 @@ func _nb_home_foes(q: Unit) -> Array:
 			continue
 		if u.kind == BroodNew.EGG or (u.is_air() and not anti_air) or not game.is_visible_to(team, u.position):
 			continue
+		if bp != null and bp.hunted(u):
+			continue            # (brood-punish: its hunting squad is on it)
 		if u.position.distance_to(_qp(q)) < HOME_R * Defs.TILE:
 			out.append(u)
 			continue

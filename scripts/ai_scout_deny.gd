@@ -19,6 +19,15 @@ extends RefCounted
 ## MEASURING SWITCH `scoutdeny:off`: plays as 0.38.61 (nobody is sent after a scout by this rule).
 
 static var on := not OS.get_cmdline_user_args().has("scoutdeny:off")
+## (brood-punish, docs/brood_punish.md) THE AIR SCOUT OVER THE BROOD: the owner's game 2026-12-03, 6:15-6:35, a Clockwork Swift
+## flew round the Brood Mother while her Venom Sire stood rooted beside her and nothing of the Brood went at it (Spitters and
+## Raptors can't hit flyers; the fathers were never hunters; and two Clock Soldiers by its ground made the Swift "part of
+## a raid"). Now a lone air scout is no part of a ground raid elsewhere, and when no free creature can hit it the Brood
+## gets up an anti-air FATHER (the Venom Sire, the Storm Sire) within FATHER_REACH of it: he shoots it while it stays in
+## the base (FATHER_T s at most, never past the base) and roots on his nest again after. Switch `bpair:off` (or `bp:off`).
+static var air_on := not (OS.get_cmdline_user_args().has("bpair:off") or OS.get_cmdline_user_args().has("bp:off"))
+const FATHER_REACH := 8.0       # (tiles) past his range: a father this near an air scout gets up for it
+const FATHER_T := 25.0          # (s) a father's chase at most (inside the base only)
 
 const ZONE_R := 11.0            # (tiles) our base: this near one of our buildings, rooted creatures or the Mother
 const LEASH := 6.0              # (tiles) a chase goes on only this far past our base
@@ -49,7 +58,7 @@ var hunters := {}               # our Unit -> {"prey": Unit, "back": Vector2, "w
 var cool := {}                  # prey Unit -> clock until which it is left alone
 var said: Array = []            # [clock, text] (tests and the study read it)
 ## counters for the study (tools/qa_match.gd writes them into result.json "scout_deny")
-var n := {"seen": 0, "sent": 0, "killed": 0, "escaped": 0, "workers_sent": 0, "workers_lost": 0, "hunters_lost": 0, "none_fit": 0}
+var n := {"seen": 0, "sent": 0, "killed": 0, "escaped": 0, "workers_sent": 0, "workers_lost": 0, "hunters_lost": 0, "none_fit": 0, "fathers_sent": 0}
 var kills: Array = []           # [clock, kind of the scout]
 var _next := 0.0
 var _seen_ids := {}             # prey instance id -> true (each scout counted once in "seen")
@@ -158,7 +167,7 @@ func _scouts() -> Array:
 			continue
 		if not _lone(o):
 			continue                    # (a worker or a Winder with fighters about is an attack's escort: the defence's)
-		if _armed(o):
+		if _armed(o) and not (air_on and _brood() and o.is_air()):
 			# (an armed scout only while no other enemy fighter is in our base or near it: the first Raptors of a wave
 			# coming in strung out are the wave's, not scouts; clockwork-home's test lost its army's focus to them)
 			if raid < 0:
@@ -271,6 +280,10 @@ func _start(o: Unit) -> void:
 	pool.sort_custom(func(a: Unit, b: Unit) -> bool: return a.position.distance_squared_to(o.position) < b.position.distance_squared_to(o.position))
 	var by: Array = pool.slice(0, want)
 	var workers := false
+	var fathers := false
+	if by.is_empty() and o.is_air() and air_on and _brood():
+		by = _fathers_for(o).slice(0, want)
+		fathers = not by.is_empty()
 	if by.is_empty() and not o.is_air() and game.clock < WORKERS_BY and (o.is_worker() or not _armed(o)):
 		# (no soldier can: early, the hands next to it go at a scout on foot)
 		var hands: Array = []
@@ -287,16 +300,40 @@ func _start(o: Unit) -> void:
 	var fac := String(game.faction_of(o.team)).capitalize()
 	var name := String(Defs.UNITS[o.kind]["name"]) if Defs.UNITS.has(o.kind) else o.kind
 	ver += 1
-	hunts[o] = {"by": by, "t0": game.clock, "seen": game.clock, "workers": workers, "name": name, "fac": fac}
+	hunts[o] = {"by": by, "t0": game.clock, "seen": game.clock, "workers": workers, "fathers": fathers, "name": name, "fac": fac}
 	for u in by:
-		hunters[u] = {"prey": o, "back": u.position, "worker": workers}
+		hunters[u] = {"prey": o, "back": u.position, "worker": workers, "father": fathers}
 		if workers:
 			u.set_meta("guard", true)
+		if fathers and u.tesla_mode == "deployed":
+			u.cmd_uproot(false)          # (up first: _follow sends him once he is up)
+			continue
 		u.cmd_attack(o)
 	n["sent"] += 1
 	if workers:
 		n["workers_sent"] += by.size()
+	if fathers:
+		n["fathers_sent"] = int(n.get("fathers_sent", 0)) + by.size()
 	_say("sends %d %s after the %s's scouting %s" % [by.size(), _names(by), fac, name])
+
+
+## (brood-punish `bpair`) The Brood's anti-air fathers near an air scout that may get up for it: not on a wave, in the
+## defence, cocooned or researching, within his range + FATHER_REACH tiles of it.
+func _fathers_for(o: Unit) -> Array:
+	var out: Array = []
+	for fk in BroodNew.FATHERS:
+		var f: Unit = BroodNew.father(game, ai.team, fk)
+		if f == null or f.dead or hunters.has(f) or not bool(f.d.get("anti_air", false)) or o.untouchable():          # (rooted, can_hit says no: he gets up first)
+			continue
+		if BroodRoot.in_cocoon(f) or BroodResearch.busy(f) or f.moult_t >= 0.0 or ai.held.has(f) or ai._def.has(f) or ai._wave.has(f):
+			continue
+		if f.tesla_mode == "packing" or f.tesla_mode == "deploying" or f.order == "nb_root":
+			continue
+		if f.position.distance_to(o.position) > float(f.d.get("range", 0)) + FATHER_REACH * Defs.TILE:
+			continue
+		out.append(f)
+	out.sort_custom(func(a: Unit, b: Unit) -> bool: return a.position.distance_squared_to(o.position) < b.position.distance_squared_to(o.position))
+	return out
 
 
 func _worker_free(w: Unit) -> bool:
@@ -346,9 +383,9 @@ func _follow(o: Unit) -> void:
 		why = "its hunters fell"
 	elif game.clock - float(h["seen"]) > LOST_T:
 		why = "out of sight"
-	elif base_dist(o.position) > (WORKER_LEASH if bool(h["workers"]) else LEASH) * Defs.TILE:
+	elif base_dist(o.position) > (WORKER_LEASH if bool(h["workers"]) or bool(h.get("fathers", false)) else LEASH) * Defs.TILE:
 		why = "away past the leash"
-	elif game.clock - float(h["t0"]) > (WORKER_T if bool(h["workers"]) else CHASE_T):
+	elif game.clock - float(h["t0"]) > (WORKER_T if bool(h["workers"]) else (FATHER_T if bool(h.get("fathers", false)) else CHASE_T)):
 		why = "the chase took too long"
 	elif _guarded(o, by):
 		why = "its friends are near"
@@ -360,6 +397,8 @@ func _follow(o: Unit) -> void:
 		return
 	for u in by:
 		var cu := u as Unit
+		if cu.tesla_mode == "packing":
+			continue                    # (a father getting up: sent once he is up)
 		if cu.order != "attack" or cu.order_target != o:
 			cu.cmd_attack(o)
 
@@ -392,6 +431,9 @@ func _end(o, _why: String) -> void:
 
 ## Back to where it was taken from: a soldier to its spot (the army's code takes it from there), a worker to work.
 func _back(u: Unit, e: Dictionary) -> void:
+	if bool(e.get("father", false)):
+		u.cmd_stop()                    # (back to his nest: AIBroodNew._nb_one_father roots him again)
+		return
 	if bool(e["worker"]):
 		u.set_meta("guard", false)
 		if _brood():
