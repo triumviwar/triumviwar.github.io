@@ -60,6 +60,9 @@ BRONZE = {
     # be taken for the Brood BUILD (a talon striking down on a split mound), SPIT drawn with the Bloater
     "brood_demolish_2": ("brood", ["demolish"]),
     "brood_spit_2": ("brood", ["ab_spit"]),
+    # (2026-12-04, the art queue's items 3-4) painted at last: GEAR VIEW (was a code glyph), MEND, SWEEP, CREW / BOARD
+    # and SCATTER COGS (were crops of the units' sprites set in the frame)
+    "abilities_clockwork_b": ("clockwork", ["ab_gear_view", "ab_mend", "ab_sweep", "ab_crew", "ab_scatter"]),
 }
 # Brood / Clockwork icons ChatGPT drew in the Crown's steel frame: the picture inside the steel frame's black
 # line (like the steel sheets), then set in the faction's frame like the bronze ones
