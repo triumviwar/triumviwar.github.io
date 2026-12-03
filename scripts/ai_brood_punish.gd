@@ -25,6 +25,8 @@ static var on := not (ARGS.has("bpunish:off") or ARGS.has("bp:off"))
 const GROUND_R := 40.0          # (tiles) its ground: this near the Mother ...
 const SITE_R := 16.0            # (tiles) ... or this near one of its rooted creatures
 const GROUP_R := 8.0            # (tiles) enemies this near each other are one group
+const LOOSE_R := 18.0           # (tiles) ... and a group is LOOSE (a walker, not the head of an army) with no other enemy
+                                # fighter seen this near it
 const MAX_V := 600.0            # a group worth at most this is small
 const MAX_SHARE := 0.5          # ... and worth at most this share of its free army
 const ODDS := 1.25              # the squad worth at least this many times the group ...
@@ -79,7 +81,7 @@ func tick(q: Unit, army: Array) -> Array:
 		if hunt.is_empty():
 			_look(q, army)
 		else:
-			_follow(q)
+			_follow(q, army)
 	if hunt.is_empty():
 		return army
 	return army.filter(func(u: Unit) -> bool: return not (hunt["by"] as Array).has(u))
@@ -114,8 +116,8 @@ func _look(q: Unit, army: Array) -> void:
 		if float(cool.get(o, -1.0)) > game.clock or ground_dist(q, o.position) > 0.0 or not game.is_visible_to(ai.team, o.position):
 			continue
 		seen.append(o)
-	if seen.is_empty():
-		return
+	if seen.is_empty() or ai._def_on():
+		return                  # (an attack at home is the defence's: no squad pulled off it)
 	var free := army.filter(func(u: Unit) -> bool: return _free(u))
 	var free_v := 0.0
 	for u in free:
@@ -138,6 +140,8 @@ func _look(q: Unit, army: Array) -> void:
 			continue            # (riders: the Brood's own anti-rider doctrine, no chase: AIBroodNew._nb_defend_riders)
 		if v > MAX_V or v > free_v * MAX_SHARE:
 			continue            # (no small group: the defence's, or the army's)
+		if not _loose(group):
+			continue            # (the head of a bigger push: the defence's)
 		var at := AIBroodNew._mid(group)
 		var pool := free.filter(func(u: Unit) -> bool: return group.any(func(g) -> bool: return u.can_hit(g)))
 		pool.sort_custom(func(a: Unit, b: Unit) -> bool: return a.position.distance_squared_to(at) < b.position.distance_squared_to(at))
@@ -156,6 +160,15 @@ func _look(q: Unit, army: Array) -> void:
 			continue
 		_send(group, squad, at, v)
 		return
+
+
+## No other enemy fighter seen within LOOSE_R tiles of the group (a walker, not an army's van).
+func _loose(group: Array) -> bool:
+	var at := AIBroodNew._mid(group)
+	for f in game.units_near(at, LOOSE_R * Defs.TILE):
+		if f.team >= 0 and game.hostile(f.team, ai.team) and _fighter(f) and not group.has(f) and game.is_visible_to(ai.team, f.position):
+			return false
+	return true
 
 
 ## The enemy fighters seen within GROUP_R of this one (and of those, a step out).
@@ -196,7 +209,7 @@ func _send(group: Array, squad: Array, at: Vector2, v: float) -> void:
 	_say("hunts the %s's %s on its ground with %s (worth %d against %d)" % [fac, _kinds(group), _kinds(squad), int(_value(squad)), int(v)])
 
 
-func _follow(q: Unit) -> void:
+func _follow(q: Unit, army: Array) -> void:
 	var by: Array = (hunt["by"] as Array).filter(func(u) -> bool: return is_instance_valid(u) and not u.dead)
 	n["lost"] += (hunt["by"] as Array).size() - by.size()
 	hunt["by"] = by
@@ -227,12 +240,16 @@ func _follow(q: Unit) -> void:
 		why = "away past the leash"
 	elif game.clock - float(hunt["t0"]) > CHASE_T:
 		why = "the chase took too long"
-	elif _outweighed(at, by):
+	elif not _strong_enough(by, foes, army):
 		why = "their friends came"
 	if why != "":
 		n["escaped"] += 1
 		for o in foes:
 			cool[o] = game.clock + COOL
+		if why == "their friends came":
+			for f in game.units_near(at, LOOSE_R * Defs.TILE):
+				if f.team >= 0 and game.hostile(f.team, ai.team) and _fighter(f):
+					cool[f] = game.clock + COOL * 2.0          # (an army about: not again at once)
 		_say("calls its hunters back (%s)" % why)
 		_end(q)
 		return
@@ -252,16 +269,25 @@ func _follow(q: Unit) -> void:
 			cu.cmd_move(at, true)
 
 
-## Enemy fighters near the group, more than the squad: no chase into an army.
-func _outweighed(at: Vector2, by: Array) -> bool:
-	var theirs := 0.0
-	for f in game.units_near(at, (GROUP_R + 4.0) * Defs.TILE):
-		if f.team >= 0 and game.hostile(f.team, ai.team) and _fighter(f) and game.is_visible_to(ai.team, f.position):
-			theirs += float(Game.unit_value(f))
-	var mine := 0.0
-	for u in by:
-		mine += float(Game.unit_value(u))
-	return theirs * ODDS > mine * 1.25
+## Does the squad still beat what it hunts (the rest of the group seen since joined it)? If not, the nearest free warriors
+## join it while that stays within SQUAD_SHARE of the free army; past that it is no small group: no chase into an army.
+func _strong_enough(by: Array, foes: Array, army: Array) -> bool:
+	if AIBroodNew._fight_wins(by, foes, MARGIN * 1.5):
+		return true
+	if _value(foes) > MAX_V or not ai._def.is_empty():
+		return false
+	var at: Vector2 = hunt["at"]
+	var free := army.filter(func(u: Unit) -> bool: return _free(u) and not by.has(u) and foes.any(func(g) -> bool: return u.can_hit(g)))
+	var cap := (_value(free) + _value(by)) * SQUAD_SHARE
+	free.sort_custom(func(a: Unit, b: Unit) -> bool: return a.position.distance_squared_to(at) < b.position.distance_squared_to(at))
+	for u in free:
+		if _value(by) + float(Game.unit_value(u)) > cap:
+			break
+		by.append(u)
+		(u as Unit).cmd_move(at, true)
+		if AIBroodNew._fight_wins(by, foes, MARGIN):
+			return true
+	return AIBroodNew._fight_wins(by, foes, MARGIN * 1.5)
 
 
 func _end(q: Unit) -> void:

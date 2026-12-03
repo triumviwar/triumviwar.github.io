@@ -15,6 +15,7 @@ import qa_matches as qm
 
 DATA = os.path.join(qm.ROOT, "docs/brood_punish/data")
 ARMS = {"on": [], "off": ["bp:off"]}
+OLD = {"on_v1": []}     # (the first build: hunts began on the head of a push; data kept, not run again)
 END = 900
 CELLS = [("clockwork", 8), ("crown", 4), ("brood", 4)]
 
@@ -69,9 +70,9 @@ def run(arm, jobs=2, first=0):
             print(r, flush=True)
 
 
-def table():
+def table(on="on"):
     rows = {}
-    for arm in ARMS:
+    for arm in ("off", on):
         for g in games():
             r = one(os.path.join(DATA, arm, g[0]))
             if r:
@@ -81,9 +82,9 @@ def table():
     diffs = {}
     for tag in sorted(rows):
         x = rows[tag]
-        if "on" not in x or "off" not in x:
+        if on not in x or "off" not in x:
             continue
-        o, n = x["off"], x["on"]
+        o, n = x["off"], x[on]
         print("| %s | %s | %s | %+.2f | %+.2f | %d (%d) | %d | %d / %d |" % (tag, o["res"], n["res"], o["g"], n["g"], n["hunts"], n["won"],
               n["fathers"], o["deny_kills"], n["deny_kills"]))
         diffs.setdefault(tag.split("_")[2], []).append(n["g"] - o["g"])
@@ -91,12 +92,12 @@ def table():
     print("| v | games | mean g on - off | better / worse | won or led off | on |")
     print("|---|---|---|---|---|---|")
     for foe, ds in diffs.items():
-        tags = [t for t in rows if t.split("_")[2] == foe and "on" in rows[t] and "off" in rows[t]]
+        tags = [t for t in rows if t.split("_")[2] == foe and on in rows[t] and "off" in rows[t]]
         wl = lambda arm: sum(1 for t in tags if rows[t][arm]["res"] in ("W", "w"))
         sd = st.stdev(ds) if len(ds) > 1 else 0.0
         t = (st.mean(ds) / (sd / math.sqrt(len(ds)))) if sd > 0 else 0.0
         print("| %s | %d | %+.2f (t %.1f) | %d / %d | %d | %d |" % (foe, len(ds), st.mean(ds), t, sum(1 for d in ds if d > 0.05),
-              sum(1 for d in ds if d < -0.05), wl("off"), wl("on")))
+              sum(1 for d in ds if d < -0.05), wl("off"), wl(on)))
 
 
 if __name__ == "__main__":
@@ -105,7 +106,7 @@ if __name__ == "__main__":
         first = int(sys.argv[sys.argv.index("--first") + 1]) if "--first" in sys.argv else 0
         run(sys.argv[2], jobs, first)
     elif sys.argv[1] == "table":
-        table()
+        table(sys.argv[2] if len(sys.argv) > 2 else "on")
     elif sys.argv[1] == "list":
         for g in games():
             print(g)
