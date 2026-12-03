@@ -17,6 +17,7 @@ extends RefCounted
 ## MEASURING SWITCH `float:off`: the old behaviour (the counters still run).
 
 static var on := not OS.get_cmdline_user_args().has("float:off")
+const WkB := preload("res://scripts/ai_wr1000_clockwork_brood.gd")
 const FLOAT_T := 12.0            # s the free money stands over the level before the rule acts
 const QUEUE := 2                 # a producer's queue is filled to this
 const BUILD_GAP := 45.0          # s between two new producers
@@ -77,6 +78,8 @@ static func tick(ai) -> void:
 	var g = ai.game
 	if g.mission != null:
 		return          # (campaign missions are tuned as they are)
+	if ai is AIBroodNew and on and not WkB._moved.is_empty():
+		WkB._release(ai)          # (a turtle moved for a Sire's nest is let go after its time: _sire_nest)
 	var st := _st(ai)
 	var bank := int(g.players[ai.team]["gold"])
 	var hist: Array = st["hist"]
@@ -238,6 +241,8 @@ static func _brood(ai, st: Dictionary, free: int, floor_: int) -> void:
 	if q == null:
 		return
 	var spent := 0
+	_sire_home(ai, st, q)
+	_sire_nest(ai, st, q)
 	for i in 4:
 		if int(q.nb.get("eggs", 0)) <= 0:
 			break
@@ -311,12 +316,73 @@ static func _brood(ai, st: Dictionary, free: int, floor_: int) -> void:
 		g.mlog.add("%s float: %d food free over a level of %d: %d into eggs, maturing and her growth" % [g.mlog.who(ai.team), free, level(g.clock), spent])
 
 
+## EGGS WAITING ON A FATHER (found in the measured games: Brood mirror, Hollowfen, 12:30-15:00: 20 of 20 eggs in her clutch,
+## 3,600 to 8,300 food, the supply at 100-140 of 200, and every egg refused "needs the Tyrant Sire rooted beside the Brood
+## Mother": he had gone out with a wave). With her clutch at least SIRE_EGGS full, room under the supply cap and no father
+## by her, a father out with the wave and not in a fight comes home (he roots by her by the computer's own rule,
+## AIBroodNew._nb_one_father); at most one call a SIRE_GAP s.
+const SIRE_EGGS := 6
+const SIRE_GAP := 60.0
+
+
+static func _sire_home(ai, st: Dictionary, q) -> void:
+	var g = ai.game
+	if int(q.nb.get("eggs", 0)) < SIRE_EGGS or g.supply_used(ai.team) >= g.max_supply(ai.team) - 6:
+		return
+	if g.clock - float(st.get("sire_t", -999.0)) < SIRE_GAP:
+		return
+	for fk in BroodNew.FATHERS:
+		if BroodNew.father_near(g, ai.team, fk):
+			return          # (a father by her: eggs of his line can be laid)
+	for fk in BroodNew.FATHERS:
+		var f = BroodNew.father(g, ai.team, fk)
+		if f == null or f.dead or not ai._wave.has(f):
+			continue
+		if f.target != null and is_instance_valid(f.target) and not f.target.dead and f.position.distance_to(f.target.position) < 320.0:
+			continue          # (in a fight: he finishes it)
+		ai._wave.erase(f)
+		f.cmd_move(q.position)
+		st["sire_t"] = g.clock
+		st["sires"] = int(st.get("sires", 0)) + 1
+		if g.mlog:
+			g.mlog.add("%s float: %d eggs wait for a father and %d food is banked: the %s leaves the wave to father them" % [
+				g.mlog.who(ai.team), int(q.nb.get("eggs", 0)), int(g.players[ai.team]["gold"]), f.d["name"]])
+		return
+
+
+## A FATHER WITH NO NEST (found in the measured games: Brood mirror and Brood v Crown, 8:00-12:30: the Tyrant Sire uprooted
+## and idle 7-10 tiles from the Mother for minutes, her clutch full, 2,000-8,700 food banked, every egg refused "needs the
+## Tyrant Sire rooted beside the Brood Mother"): every nest in his range was taken by the Mound Turtles rooted round her for
+## supply (the fault wr1000-clockwork-brood found against the Clockwork, its `wkbsire` left off). While the food piles up and
+## her eggs wait, its cure runs in every matchup: after WkB.SIRE_WAIT s with no nest, the supply turtle nearest his best ring
+## gets up and walks out a while, and he nests where it stood.
+static func _sire_nest(ai, st: Dictionary, q) -> void:
+	var g = ai.game
+	if int(q.nb.get("eggs", 0)) < SIRE_EGGS or g.clock - float(st.get("nest_t", -99.0)) < 4.0:
+		return
+	st["nest_t"] = g.clock          # (a nest search is dear: one look every 4 s)
+	for fk in BroodNew.FATHERS:
+		var f = BroodNew.father(g, ai.team, fk)
+		if f == null or f.dead or f.tesla_mode != "packed" or ai._wave.has(f) or ai._def.has(f) or f.target != null:
+			continue
+		if f.position.distance_to(q.position) > 14.0 * Defs.TILE or f.order == "nb_root" or BroodNew.father_near(g, ai.team, fk):
+			continue
+		if ai._nb_father_spot(q, f, f.kind) != null:
+			continue          # (a nest is there: the computer's own rule roots him)
+		var n0: int = WkB._moved.size()
+		WkB.sire_room(ai, q, f, true)
+		if WkB._moved.size() > n0:
+			st["nests"] = int(st.get("nests", 0)) + 1
+		return
+
+
 ## (the study tools, result.json "float_ai") what the rule did.
 static func report(ai) -> Dictionary:
 	if ai == null or not ai.has_meta("ai_float"):
 		return {}
 	var st: Dictionary = ai.get_meta("ai_float")
-	return {"acts": st["acts"], "units": st["units"], "built": st["built"], "supply": st["supply"], "first": int(st["first"])}
+	return {"acts": st["acts"], "units": st["units"], "built": st["built"], "supply": st["supply"], "first": int(st["first"]),
+		"sires": int(st.get("sires", 0)), "nests": int(st.get("nests", 0))}
 
 
 # ------------------------------------------------------------------ the FLOAT COUNTER (tools/qa_match.gd)
