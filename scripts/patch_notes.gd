@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.339", "items": [
+		"The Venom Sire's venom does 1.5 times its damage to flyers (30 a glob): a Swift falls to 3 globs instead of 5, and the acid already slows it below his pace.",
+	]},
 	{"v": "0.38.338", "items": [
 		"The Brood computer hunts down a small enemy group loose on its ground with a squad of its nearest warriors, not its whole army, and comes back after. It answers an air scout over its base: with nothing else that hits flyers, the Venom Sire (or the Storm Sire) gets up from his nest, shoots it while it stays in the base, and roots again after.",
 	]},

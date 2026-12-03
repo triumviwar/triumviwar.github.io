@@ -7511,6 +7511,8 @@ func _bolt_line(a: Vector2, b: Vector2) -> void:
 func acid_shot(u: Unit, e: Entity, dmg: float) -> void:
 	e = intercept(u, e)
 	var mouth := u.center() + u.facing * 14.0 + (Vector2(0, -8) if e.is_air() else Vector2.ZERO)
+	if e.is_air():
+		dmg *= float(u.d.get("vs_air", 1.0))     # (the Venom Sire: x1.5 on flyers, owner 2026-12-03)
 	e.take_damage(dmg, u, Entity.BLOW_RANGED)      # (a glob on one target: a shot)
 	e.acid_t = maxf(e.acid_t, float(u.d.get("acid", 3.0)))
 	Sfx.play_any(["combat/%s_attack" % u.kind, "combat/spitter_attack", "acid"], mouth)      # (each spitter its own hiss)
