@@ -1096,6 +1096,7 @@ func _econ_build() -> void:
 
 
 func _think_stage_crown(i: int) -> void:
+	_tg("crown/stage")
 	if i == 2 and mirror() != null:
 		cm.raid_answer()        # (crown-v-crown-coach: a raider at the labourers with no soldier to meet it: Musketeers first)
 		cm.siege_guns()         # (crown-mirror-coach: the side ahead brings guns for the walled hall, AICrownMirror.siege_guns)
@@ -1140,6 +1141,7 @@ func _think_stage_crown(i: int) -> void:
 		game.players[team]["gold"] -= lab_hold
 	match i:
 		0:
+			_tg("workers")
 			xw.tick()
 			_workers()          # (the shared hands: posts, safety, the Mill's share; it trains none in the opening)
 			game.players[team]["gold"] += held
@@ -1147,6 +1149,7 @@ func _think_stage_crown(i: int) -> void:
 			_bo_labs()
 			_lap("ai/workers", pt)
 		1:
+			_tg("build")
 			_keep_tech()
 			game.players[team]["gold"] += held
 			held = 0
@@ -1155,6 +1158,7 @@ func _think_stage_crown(i: int) -> void:
 			_tend_wall()        # (the ramp wall's crew kept at it, as the shared _build_up does)
 			_lap("ai/build", pt)
 		2:
+			_tg("produce")
 			if held > 0 and ca_behind() and not (stk != null and stk.hall_keeps()):
 				# (crown-build-stack: not the Town Hall step's gold while the main's Farms are full, AICrownStack.hall_keeps)
 				# (crown-coach-army: behind the clock, the next step's gold leaves a Musketeer's price for each idle Barracks:
@@ -1174,6 +1178,7 @@ func _think_stage_crown(i: int) -> void:
 			elif _gun_waiting() and _gun_can():
 				_first_gun()        # (the opening's army cap does not hold the first Field Cannon back: rc_after, 6:36)
 			pt = _lap("ai/produce", pt)
+			_tg("raid")
 			ch.tick()
 			if difficulty >= 1 and not peaceful:
 				_raid()
@@ -1181,11 +1186,15 @@ func _think_stage_crown(i: int) -> void:
 					bl.tick()           # (the balloon harass: scripts/ai_crown_balloon.gd)
 			_lap("ai/raid", pt)
 		3:
+			_tg("scout")
 			scout.tick()
+			_tg("transition")
 			tr.tick()
+			_tg("army")
 			_army()
 			_lap("ai/army", pt)
 		4:
+			_tg("horses")
 			_tend_wagon()
 			_horses()
 			_loose_horses()
@@ -2885,19 +2894,24 @@ func _late_ready(ready: Array) -> Array:
 
 
 func _army() -> void:
+	_tg("crown/siege")
 	if fin_active():
 		pass                    # (crown-finish: the finisher has the army; the siege push and the presses wait)
 	elif siege != null and not peaceful:
 		siege.tick()
 	elif siege == null and not peaceful and _foe_is("brood"):
 		preload("res://scripts/ai_crown_brood_fix.gd").press_tick(self)    # (crown-brood-fix "press": the other plans)
+	_tg("crown/defence")
 	defence().tick()        # (crown-coach-defence: the push seen coming)
 	if vb() != null:
 		vbr.track()             # (crown-coach-v-brood: the kills of the last minute, for the counter)
+	_tg("crown/mirror")
 	if mirror() != null:
 		cm.press()              # (crown-mirror-coach: the side ahead presses, AICrownMirror.press)
 		AIWr1000CrownMirror.army_tick(self)     # (wr1000-crown-mirror: its mirror experiments on the wave)
+	_tg("crown/harass")
 	hc().army_tick()            # (ai-harass-crown: the squads, the hall guards, hitting back)
+	_tg("army/screen")
 	super()
 
 

@@ -188,6 +188,7 @@ func say(s: String) -> void:
 func _tick_ai(delta: float) -> void:
 	if game == null or game.over:
 		return
+	_tg("brood/micro")
 	AIBroodMicro.tick(self, delta)          # (brood-micro: the creatures' fight micro, scripts/ai_brood_micro.gd)
 	if not _phased:
 		_nb_think = first_phase([1.6, 1.0, 0.6, 0.4][clampi(difficulty, 0, 3)])      # (brood-spot-study: AI.first_phase)
@@ -264,6 +265,7 @@ func _nb_think_stage(i: int) -> void:
 			_lap_nb("research", _nb_research.bind(q))
 			_lap_nb("army", _nb_army.bind(q))
 			if difficulty >= 1 and (bench == null or bench_flags.get("abil", false)):
+				_tg("brood/spells")
 				_spells()           # (the Mist Toads' FOG and TONGUE, as the old Brood's computer: AI._toad)
 	Prof.add("ai/brood", _pb)
 
@@ -271,6 +273,7 @@ func _nb_think_stage(i: int) -> void:
 ## One part of the think, timed for the match log's lag lines (ai/brood/<part>).
 func _lap_nb(part: String, f: Callable) -> void:
 	var t0 := Time.get_ticks_usec()
+	_tg("brood/" + part)
 	f.call()
 	Prof.add("ai/brood/" + part, t0)
 
@@ -3650,18 +3653,23 @@ func _nb_army(q: Unit) -> void:
 		army = army.filter(func(u: Unit) -> bool: return not sd.has(u))      # (scout-deny: the hunters after a scout, not held or sent)
 	if bp == null:
 		bp = AIBroodPunish.new(self)
+	_tg("brood/punish")
 	army = bp.tick(q, army)          # (brood-punish: a small enemy group on its ground is hunted down: scripts/ai_brood_punish.gd)
 	if bfin == null:
 		bfin = AIBroodFinishS.new(self)
 	if bfin.active:
 		army = army.filter(func(u: Unit) -> bool: return not bfin.men.has(u))      # (brood-finish: its army, nobody else's)
 	if _bvc():
+		_tg("brood/vcw_raid")
 		AIBroodVCw.raid_tick(self, q, army)          # (brood-v-clockwork-army: the Raptors raid the Winders, not the line)
 		army = army.filter(func(u: Unit) -> bool: return not AIBroodVCw.raid_has(self, u))
+	_tg("brood/pickets")
 	army = AHB.pickets(self, q, army)          # (ai-harass-brood "raid": the pickets at sites raided twice)
+	_tg("brood/hitback")
 	army = AHB.hitback_tick(self, q, army)     # (ai-harass-brood "hitback": the pack raiding the enemy's workers)
 	# THE FINISHER (brood-finish, scripts/ai_brood_finish.gd): clearly ahead, the whole army goes for the kill; the guard
 	# and whatever it does not take stay with the defence and the staging point, and no wave goes meanwhile
+	_tg("brood/finish")
 	var fin_rest = bfin.take(q, army)
 	if fin_rest != null:
 		army = fin_rest
@@ -3669,6 +3677,7 @@ func _nb_army(q: Unit) -> void:
 			_rally = _nb_stage_point(q)
 		_nb_hold_rest(army)
 		return
+	_tg("brood/defend")
 	# a wave out is called home when the attack at the Mother is big and the creatures at home can't hold it
 	if _attacking and _nb_threat(q) != Vector2.INF and _nb_sires_needed(q):
 		var home_v := _value_of(army.filter(func(u: Unit) -> bool: return not _wave.has(u)))
@@ -3682,10 +3691,12 @@ func _nb_army(q: Unit) -> void:
 			return
 		if not _attacking:
 			army = army.filter(func(u: Unit) -> bool: return not _def.has(u))      # (the rider squad guards: the rest plays on)
+	_tg("brood/hunt")
 	if hunt == null:
 		hunt = AIHunt.new(self)
 	if not _attacking and hunt.tick(army):
 		return                  # (rules-fixes 3: the enemy has no army left, ours goes for its last buildings: ai_hunt.gd)
+	_tg("brood/wave")
 	var sup := 0
 	for u in army:
 		if u.kind != "hatchlings" or seen_air > 0:
