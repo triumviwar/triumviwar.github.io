@@ -4394,7 +4394,8 @@
 						"tags": [
 							"waves",
 							"swarm_all"
-						]
+						],
+						"fixed": true
 					}
 				},
 				{
@@ -4688,6 +4689,7 @@
 							"waves",
 							"swarm_all"
 						],
+						"fixed": true,
 						"if": {
 							"not": {
 								"past": {
@@ -5005,7 +5007,8 @@
 						"tags": [
 							"waves",
 							"swarm_all"
-						]
+						],
+						"fixed": true
 					}
 				},
 				{

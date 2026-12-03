@@ -96,7 +96,7 @@ e01, e03, e08 and e13 keep those units in their STORY; they just do not teach th
 - d08: the swarm's player starts with the STORM SIRE rooted by the forward Mother and two HATCHLINGS to MATURE (a line
   says so at 0:24). On the Barra's side (the default), waves 3, 4 and 5 and the great wave bring Storm Challengers
   straight over the river at the bluff (wave 3: one; wave 4: one unless d06 `brood_n` few; wave 5: two; the great wave:
-  two on every level). The first ones are told plainly: muskets up, the guns' canister reaches them. Valadares: "On the
+  two; the same on every level). The first ones are told plainly: muskets up, the guns' canister reaches them. Valadares: "On the
   plateau the flyers were small. These have grown."
 
 ## What changed in the files
@@ -119,7 +119,44 @@ e01, e03, e08 and e13 keep those units in their STORY; they just do not teach th
 
 ## Tests (Godot 4.7 headless, this branch)
 
-SIMS_AND_TESTS
+Run one after another (they share the campaign's progress file), each sim in a user folder of its own:
+
+| test | result |
+| --- | --- |
+| tools/test_roster_ladder.gd | 0 failures (e01's empty rung checked: no card, no speaker) |
+| tools/test_campaign_d07.gd / d08 / d09 / d11 / e01 | 0 failures each (the new checks: the cards, Tiago and the drum's pace both ways, the band and its SOLO line, the fifer by p01, the Serpent at the head of the great sortie, the Great Winder, the serpent's drawing, the Storm Sire and the Hatchlings, the flyers in wave 3) |
+| tools/test_campaign_d04 / d05 / d06 / d10.gd | 0 failures |
+| tools/test_campaign.gd, test_campaign_save.gd (save and load of every mission), test_campaign_ironman.gd, test_campaign_heroes.gd, test_act3_engine0.gd (every order of the Act 3 rungs), test_war_map.gd | 0 failures |
+| tools/test_campaign_m1.gd (p01) | 3 failures, THE SAME 3 ON main (two voice-file checks, the canister pointer headless): not this job's |
+| no SCRIPT ERROR | every test's own "no script error in the whole run" check passes; the game boots (every test starts the main scene) |
+
+THE SIMS (the bot plays; NORMAL unless said; "idle" = the longest stretch with nothing new, THE THREE RULES' 45 s).
+"Before" is the mission's build doc (an older version of the game: the times also move with everything merged since);
+"after" is this branch, one run each.
+
+| mission, run | before | after |
+| --- | --- | --- |
+| d09 active first=clockwork | WON 4:58, people in the fort 16 of 16, idle 18 s | WON 5:00, 16 of 16, idle 18 s |
+| d09 active EASY first=brood | WON 4:56, 16, idle 27 s | WON 5:01, 16, idle 21 s |
+| d09 active HARD first=brood | WON 5:00, 16, idle 17 s | WON 4:56, 16, idle 11 s |
+| d09 lazy (does nothing) | LOST 9:03 (the magazine) | LOST 7:01 (the magazine; the people never join, so the drum plays no part) |
+| d11 FRESH EASY / NORMAL / HARD | WON 4:16 / 4:25 / 4:34; column 31 / 26 / 26 | WON 4:16 / 5:08 / 5:08; column 30 / 34 / 21 (the band counted); band solos 1 / 1 / 2; idle 29 / 29 / 18 s |
+| d11 GROWN EASY / NORMAL / HARD | WON 6:49 / 6:04 / 6:14; column 35 / 26 / 18; the park at 381 of 600 (NORMAL) | WON 6:49 / 6:04 / 6:18; column 37 / 30 / 16; the park at 381 (NORMAL and HARD); band solos 4 / 5 / 11; idle 29 / 18 / 20 s |
+| d07 active NORMAL / HARD | WON 6:40-7:15 / 6:29 | WON 6:41 / 6:21 (the Great Winder behind the hall's yard at night) |
+| d07 active EASY | WON 7:11 | one run LOST 7:21 (the push up the hill thin, the quarter fell), the next WON 7:03; main's d07 on the same sim WON 7:30: the bot's own spread, not the Great Winder |
+| d07 passive | LOST | LOST 6:57 |
+| d08 Barra NORMAL | WON 7:48, nazare all, barra burned (4 of 6), idle 14 s | WON 7:36, all, barra HELD (5), idle 14 s |
+| d08 Barra EASY | WON 7:29, burned (4) | WON 7:30, held (5) |
+| d08 Barra lure=used | WON 7:49, burned (4) | WON 7:46, burned (4) |
+| d08 Barra HARD | WON 8:12, burned (3) | flyers scaled with HARD: WON 8:19, burned (1), 5 men left; flyers fixed (the same on every level): two runs WON 9:17 (only the great wave's fixed) and 8:22 (all fixed), barra burned (2 and 1 houses left), 9-10 men left at dawn: TIGHTER THAN BEFORE (Claude's choice 9) |
+| d08 the swarm (solo pick) NORMAL | WON 7:58, nazare some (7) | WON 6:03, nazare some (5): the swarm's bot does not use the flyers; the scripted Barra still holds past 6 minutes (the mirror's old target was "not under 4") |
+| d08 Barra passive | LOST 7:02 | LOST 8:47 |
+| e01 careful, south, NORMAL | WON 5:40, 18 of 19 aboard | WON 5:42, 18 of 19 aboard, idle 21 s (Tiago as a hero changes nothing) |
+
+Every active run is under 45 s of nothing to do. The players' extra tools did not make any mission trivial: the d09 march
+keeps its pace (the drum gives back the old pace), d11's band adds a few men's worth (column a little bigger at NORMAL),
+d07's Great Winder is one machine more; only d08's flyers made the Barra's HARD night harder, which is why their numbers
+no longer grow with the level.
 
 ## Claude's choices, for the owner to confirm
 
@@ -141,8 +178,11 @@ SIMS_AND_TESTS
 7. THE FIFER BY p01 `families`: Ned Hollins (saved, the canon) or "the fifer", an orphan of the burnt farm (left).
 8. THE SERPENT LEADS ONLY THE GROWN SORTIE (the city finished); in FRESH (the city fought first) the city's player may
    build one but the scripted city does not (its Heavy Works had no time).
-9. THE STORM CHALLENGERS FLY STRAIGHT AT THE BLUFF (no route through the shallows): that is the point of a flyer here. The
-   great wave's two are "fixed" (two on every level): with four on HARD the bluff was nearly lost in the sim.
+9. THE STORM CHALLENGERS FLY STRAIGHT AT THE BLUFF (no route through the shallows): that is the point of a flyer here.
+   Their numbers are "fixed" (the same on every level; HARD's bigger waves are the ground's, as before): scaled up on
+   HARD the bluff was nearly lost in the sim. Even so HARD's night is tighter than before (the lower town burns down to
+   one or two houses, the Barra still holds at dawn). If the owner finds it too hard: one flyer fewer in wave 5 and the
+   great wave on HARD.
 10. ROSS'S DAWN TUNE IN p01 is the pipes' Scotland the Brave (assets/audio/band/pipes_scotland), played as a mission sound
     at the manor, 4 dB down.
 11. THE DRUMMER'S NEW CARD is rewritten for d09 (the people's pace beside the drum); the old e01 wording is gone with the

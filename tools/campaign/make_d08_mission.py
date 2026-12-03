@@ -628,6 +628,8 @@ def wave_triggers(i, at, rows):
     acts = [{"counter": {"name": "wave_n", "set": i + 1}}, {"say": ["n_wave"]}]
     for j, (k, n, f, c) in enumerate(rows):
         sp = {"team": "swarm", "kind": k, "count": n, "at": STAGE[f], "tag": "w%d%s" % (i + 1, f), "tags": ["waves", "swarm_all"]}
+        if f == "a":
+            sp["fixed"] = True      # (campaign-units-earlier: the flyers the same on every level; HARD's bigger waves are the ground's)
         if c:
             sp["if"] = c
         acts.append({"spawn": sp})
