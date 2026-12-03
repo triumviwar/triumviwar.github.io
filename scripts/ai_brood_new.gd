@@ -3886,7 +3886,7 @@ func _nb_wave_tick(q: Unit, army: Array) -> void:
 	# AT THE GOAL WITH NOTHING TO FIGHT (the owner's playtest 2026-11-03, Ashfall FFA: the Brood razed the Clockwork's
 	# main and its whole army, 160/160 supply and 4,000 food banked, stood on that spot for a minute while the
 	# Clockwork's new hall stood a few screens away): the wave goes on to the next target (_nb_next_goal)
-	var wave_fix := AIBroodFinishS.on("wave")
+	var wave_fix: bool = bfin != null and bfin.wave_on()
 	var ahead_pin := ahead_ground if wave_fix else ahead
 	if wave_fix and not _wave.is_empty() and mid.distance_to(_wave_target) < 7.0 * Defs.TILE and ahead_pin <= 0.0 and _foe_bld_near(mid, 9.0 * Defs.TILE):
 		# (brood-finish: the creatures on the attack-move point stood beside half-burnt buildings they never went for

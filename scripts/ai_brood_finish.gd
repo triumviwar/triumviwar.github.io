@@ -24,7 +24,7 @@ extends RefCounted
 ##   "crush": MIN_ARMY+ and CRUSH times the enemy's, halls or not;
 ##   "cap":   at the supply cap (CAP_SHORT short at most) with CAP_MIN+ and CAP_EDGE times it: the army never sits.
 ## Switches: `-- bfin:off` plays as before this job; parts `bfinedge:off`, `bfincrush:off`, `bfincap:off`, `bfinguard:off`;
-## by matchup `bfinclock:off`, `bfincrown:off`, `bfinmirror:off`; `bfinwave:off` leaves the wave's own move-on rule as it
+## by matchup `bfinclock:off`, `bfinmirror:off`, and against the Crown it is OFF unless `bfincrown:on`; `bfinwave:off` leaves the wave's own move-on rule as it
 ## was (AIBroodNew._nb_wave_tick: flyers it can't hit and buildings it isn't biting no longer pin it).
 
 const FROM := 480.0             # (s) not before 8:00: the openings, the timings and their own rules first
@@ -101,13 +101,26 @@ func allowed() -> bool:
 		return false
 	if ai._foe() < 0:
 		return false
+	return _matchup_on()
+
+
+## By matchup: on against the Clockwork and in the mirror; against the Crown OFF by default (measured: the Brood computer
+## already finishes the Crown by its own waves, and the finisher's army ran into the Crown's lines and was lost; 9 of 19
+## won outright against 15 of 19 without it, docs/brood_finish.md): `bfincrown:on` turns it on there.
+func _matchup_on() -> bool:
 	if ai._foe_is("clockwork"):
 		return on("clock")
 	if ai._foe_is("crown"):
-		return on("crown")
+		return on("crown") and _args.has("bfincrown:on")
 	if ai._foe_is("brood"):
 		return on("mirror")
 	return true
+
+
+## The wave's fix (AIBroodNew._nb_wave_tick: flyers it can't hit and buildings it isn't biting no longer pin a wave at its
+## goal): on where the finisher plays, `bfinwave:off` turns it off alone.
+func wave_on() -> bool:
+	return on("wave") and ai._foe() >= 0 and _matchup_on()
 
 
 static func value(list: Array) -> float:

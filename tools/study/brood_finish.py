@@ -21,7 +21,7 @@ MAPS = qm.PARITY_MAPS
 DATA = os.path.join(qm.ROOT, "docs/brood_finish/data")
 OPP = {"clock": "clockwork", "crown": "crown", "mirror": "brood"}
 SEED0 = {"clock": 41000, "crown": 42000, "mirror": 43000}
-ARMS = {"base": ["bfin:off"], "fin": []}
+ARMS = {"base": ["bfin:off"], "fin": [], "crownon": ["bfincrown:on"], "nowave": ["bfinwave:off"]}
 N = 20
 
 
