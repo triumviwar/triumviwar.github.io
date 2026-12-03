@@ -21,6 +21,7 @@ const FLOAT_T := 12.0            # s the free money stands over the level before
 const QUEUE := 2                 # a producer's queue is filled to this
 const BUILD_GAP := 45.0          # s between two new producers
 const GROW_T := 30.0             # s over which "the bank still grows" is judged
+const MATURE_N := 4             # the Brood: young matured a think at most while it floats
 const SUP_MARGIN := 6            # supply: a supply building goes up within this (plus 2 a producer) of the cap
 const PROD_CAP := {"barracks": 8, "foundry": 3, "movement_works": 8, "heavy_works": 2}
 ## Kinds never trained by this rule (a plan's own pieces: musicians, wagons, balloons, the big machines and their gears).
@@ -252,6 +253,38 @@ static func _brood(ai, st: Dictionary, free: int, floor_: int) -> void:
 		var paid := before - int(g.players[ai.team]["gold"])
 		spent += paid
 		st["units"] = int(st["units"]) + 1
+	# (egg-bound: no egg left, the food piles. The young at home MATURE (Defs.NB "mature": a Raptor to a Tyrant Challenger...),
+	# past the computer's own half-and-half cap (AIBroodNew._nb_mature): MATURE_N a think, the spoils it keeps kept)
+	var used: int = g.supply_used(ai.team)
+	var keep_sp: float = ai._nb_spoils_keep(q)
+	var n := 0
+	for yk in Defs.NB["mature"]:
+		var mk := String(Defs.NB["mature"][yk])
+		if BroodNew.stage(q) < BroodNew.unit_stage(mk):
+			continue
+		if yk == "hatchlings" and ai.seen_air > 0:
+			continue          # (against flyers the Hatchlings stay young: AIBroodNew._nb_mature keeps half)
+		for u in ai._nb_mine(String(yk)):
+			if n >= MATURE_N:
+				break
+			if u.moult_t >= 0.0 or (u.target != null and is_instance_valid(u.target)) or ai.in_wave(u) \
+					or u.position.distance_to(q.position) > 22.0 * Defs.TILE:
+				continue
+			var p: Array = BroodMature.price(g, ai.team, u.kind)
+			if free - spent - int(p[0]) < floor_ or ai._spoils() - float(p[1]) < keep_sp:
+				continue
+			if BroodMature.problem(u, used) != "":
+				continue
+			var before := int(g.players[ai.team]["gold"])
+			BroodMature.start(u)
+			spent += maxi(0, before - int(g.players[ai.team]["gold"]))
+			used = g.supply_used(ai.team)
+			keep_sp = ai._nb_spoils_keep(q)
+			n += 1
+			st["units"] = int(st["units"]) + 1
+	if spent > 0 and g.mlog and g.clock - float(st.get("said", -99.0)) > 30.0:
+		st["said"] = g.clock
+		g.mlog.add("%s float: %d food free over a level of %d: %d into eggs and maturing" % [g.mlog.who(ai.team), free, level(g.clock), spent])
 
 
 ## (the study tools, result.json "float_ai") what the rule did.
@@ -268,10 +301,11 @@ const COUNT_AT := [500, 1000, 2000]
 
 
 static func count_new() -> Dictionary:
-	return {"s500": 0.0, "s1000": 0.0, "s2000": 0.0, "slvl": 0.0, "peak": 0, "peak_t": 0}
+	return {"s500": 0.0, "s1000": 0.0, "s2000": 0.0, "slvl": 0.0, "s1000nc": 0.0, "peak": 0, "peak_t": 0}
 
 
-## Called every `dt` s: the seconds with the bank over 500 / 1,000 / 2,000 and over level(t) (from 3:00), and its peak.
+## Called every `dt` s: the seconds with the bank over 500 / 1,000 / 2,000, over level(t), over 1,000 while not at the
+## supply cap ("s1000nc": units could be made), from 3:00; and its peak.
 static func count_add(c: Dictionary, g, tm: int, dt: float) -> void:
 	if g.clock < 180.0:
 		return
@@ -281,6 +315,8 @@ static func count_add(c: Dictionary, g, tm: int, dt: float) -> void:
 			c["s%d" % x] = float(c["s%d" % x]) + dt
 	if bank > level(g.clock):
 		c["slvl"] = float(c["slvl"]) + dt
+	if bank > 1000 and g.supply_used(tm) < g.max_supply(tm) - 4:
+		c["s1000nc"] = float(c.get("s1000nc", 0.0)) + dt      # (over 1,000 and not at the supply cap: units could be made)
 	if bank > int(c["peak"]):
 		c["peak"] = bank
 		c["peak_t"] = int(g.clock)
