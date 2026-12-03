@@ -201,6 +201,7 @@ func _tick_ai(delta: float) -> void:
 	_nb_think = [1.6, 1.0, 0.6, 0.4][clampi(difficulty, 0, 3)]
 	if opt != null:
 		opt.tick()
+	AIFloat.tick(self)            # (ai-float-posts: food left in the bank is spent, scripts/ai_float.gd; `float:off`)
 	_nb_think_stage(0)
 	_nb_stage = 1
 
@@ -3391,6 +3392,11 @@ func _nb_sires_needed(q: Unit) -> bool:
 ## The staging point: a little out from the Mother toward the enemy, on her ground (the army gathers there and goes
 ## together).
 func _nb_stage_point(q: Unit) -> Vector2:
+	# (ai-float-posts: the staging point holds a while, AIPosts; a threat moves it at once)
+	return AIPosts.hold(self, "brood_stage", _nb_stage_raw(q), _attacking or _riders_on() or (_eco() and _alarm_on()))
+
+
+func _nb_stage_raw(q: Unit) -> Vector2:
 	var foe := _foe()
 	if _riders_on() and not _attacking:
 		# (brood-anti-riders: riders about: the army waits by the grubs, where the riders hunt, not out at the natural)

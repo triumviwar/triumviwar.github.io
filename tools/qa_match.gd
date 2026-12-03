@@ -40,6 +40,7 @@ var _enemy_in_since: Array = []
 var _arr: Array = []            # per victim: the first enemy arrival in its base (300+ army value within 500 px)
 var _gw_cogs: Array = []        # (clockwork-ai-v2) per player: Great Winder id -> cogs it swept (a dead one's kept)
 var _idle_w: Array = []         # (clockwork-ai-v2) per player: [sum of idle workers over the 5 s looks, looks]
+var _float: Array = []          # (ai-float-posts) per player: the FLOAT COUNTER, AIFloat.count_new / count_add
 
 
 var _riders_seen: Dictionary = {}     # (balance-raptor-horseman) every Horseman / Cuirassier seen in the saddle: id -> team
@@ -75,6 +76,7 @@ func _initialize() -> void:
 		_arr.append({})
 		_gw_cogs.append({})
 		_idle_w.append([0, 0])
+		_float.append(AIFloat.count_new())
 	DirAccess.make_dir_recursive_absolute(out)
 	Settings.load_all()
 	Settings.device = "pc"
@@ -510,6 +512,7 @@ func _every5() -> void:
 			_idle_w[tm][1] += 1
 		if g.faction_of(tm) == "crown":
 			_crown_why(tm)
+		AIFloat.count_add(_float[tm], g, tm, 5.0)      # (ai-float-posts: seconds with the bank over each level)
 		# halls lost (Crown / Clockwork halls; the Brood: its Queen and expansion count)
 		var seen: Dictionary = _halls_seen[tm]
 		var now := {}
@@ -770,6 +773,9 @@ func _finish() -> void:
 		"brood_linger": _linger_counters(),
 		"brood_micro": AIBroodMicro.counts.duplicate(true),      # (brood-micro: its parts' counters, a side each)
 		"bench": _bench_report(),
+		"float": _float,                                  # (ai-float-posts: the float counter, a side each)
+		"posts": range(n).map(func(tm: int) -> Dictionary: return AIPosts.report(_ai(tm))),      # (ai-float-posts: post changes)
+		"float_ai": range(n).map(func(tm: int) -> Dictionary: return AIFloat.report(_ai(tm))),   # (ai-float-posts: what the spend rule did)
 		"afb": afb.report() if afb != null else {},
 		"cff": cff.report() if cff != null else {},
 		"slots": slots, "end": int(round(g.clock)), "over": g.over,
