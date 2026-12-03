@@ -36,6 +36,7 @@ const ANSWER_K := 1.5
 const ANSWER_T := 45.0
 const ANSWER_R := 4.0            # (tiles) one of ours this near (or one with it as its target) is an answer already
 const IDLE_W := 12.0             # (s) an idle worker
+const MAX_JOB := 180.0          # (s) a job given with no time of its own ends at the latest after this
 const HOME_T := 60.0             # (s) the walk home ends at the latest after this (or arrived)
 const ARRIVED := 5.0             # (tiles)
 ## The parts whose orders send units far on purpose (their own risk, their own end): the sweep's chase rule leaves them.
@@ -72,12 +73,13 @@ static func on_for(a) -> bool:
 
 ## A part takes a unit for a job. `ends`: "until" (clock), "target" (an Entity: the job ends with it), "leash" (tiles past
 ## home: the job ends when the unit is that far out), "goal" (a point: the job ends when it is there and standing),
-## "release" (Callable(u) the part's own let-go). False if the unit is on another part's job (unless `steal`).
+## "release" (Callable(u) the part's own let-go), "holds" (Callable(u) -> bool: does the part still have it? when not, the
+## job is struck off quietly: the part moved it on itself). Every job ends after MAX_JOB s at the latest. False if the unit is on another part's job (unless `steal`).
 func take(u: Unit, part: String, ends := {}, steal := false) -> bool:
 	if jobs.has(u) and String(jobs[u]["part"]) != part and not steal:
 		n["refused"] += 1
 		return false
-	var j := {"part": part, "t0": game.clock}
+	var j := {"part": part, "t0": game.clock, "until": game.clock + MAX_JOB}
 	j.merge(ends, true)
 	jobs[u] = j
 	_out.erase(u)
@@ -92,6 +94,17 @@ func drop(u: Unit, part := "") -> void:
 	jobs.erase(u)
 	if is_instance_valid(u) and not u.dead and not _with_army(u) and not tm.at_home(ai.team, u.position):
 		_send_home(u, "%s let it go" % part)
+
+
+## The part is done with the unit and has sent it on its way itself: the job is struck off, nothing more.
+func forget(u: Unit, part := "") -> void:
+	if jobs.has(u) and (part == "" or String(jobs[u]["part"]) == part):
+		jobs.erase(u)
+
+
+## May `part` take this unit? (not while another part has it on the manager's books)
+func free_for(u: Unit, part: String) -> bool:
+	return not jobs.has(u) or String(jobs[u]["part"]) == part
 
 
 func job_of(u: Unit) -> String:
@@ -142,6 +155,9 @@ func _jobs_tick() -> void:
 			jobs.erase(u)
 			continue
 		var j: Dictionary = jobs[u]
+		if j.has("holds") and (j["holds"] as Callable).is_valid() and not bool((j["holds"] as Callable).call(u)):
+			jobs.erase(u)          # (the part gave the unit to another of its own: a wave, the defence; not ours to send)
+			continue
 		var why := ""
 		if j.has("until") and game.clock >= float(j["until"]):
 			why = "its time is up"

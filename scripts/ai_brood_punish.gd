@@ -208,6 +208,8 @@ func _free(u: Unit) -> bool:
 		return false
 	if ai.sd != null and ai.sd.has(u):
 		return false
+	if ai.units_mgr != null and not ai.units_mgr.free_for(u, "brood/punish"):
+		return false            # (ai-strays: on another part's job on the unit manager's books)
 	if ai.has_method("maw_fighting") and ai.maw_fighting(u):
 		return false
 	return true
@@ -218,6 +220,8 @@ func _send(group: Array, squad: Array, at: Vector2, v: float) -> void:
 	n["sent"] += 1
 	for u in squad:
 		(u as Unit).cmd_move(at, true)
+		if AIUnits.on_for(ai):
+			ai.um().take(u, "brood/punish", {"release": release, "holds": has})      # (ai-strays: the hunt's squad on the manager's books)
 	var fac := String(game.faction_of((group[0] as Unit).team)).capitalize()
 	_say("hunts the %s's %s on its ground with %s (worth %d against %d)" % [fac, _kinds(group), _kinds(squad), int(_value(squad)), int(v)])
 
@@ -311,6 +315,8 @@ func _end(q: Unit) -> void:
 	for u in hunt.get("by", []):
 		if is_instance_valid(u) and not u.dead:
 			(u as Unit).cmd_move(r)
+			if ai.units_mgr != null:
+				ai.units_mgr.forget(u, "brood/punish")
 	hunt = {}
 
 

@@ -251,6 +251,8 @@ func _lone(o: Unit, r := LONE_R) -> bool:
 func is_free(u: Unit) -> bool:
 	if returning(u):
 		return false                # (just let a scout go: home first)
+	if ai.units_mgr != null and not ai.units_mgr.free_for(u, "scout_deny"):
+		return false                # (ai-strays: on another part's job on the unit manager's books)
 	return _own_man(u, false)
 
 
@@ -338,6 +340,10 @@ func _start(o: Unit) -> void:
 	hunts[o] = {"by": by, "t0": game.clock, "seen": game.clock, "workers": workers, "fathers": fathers, "name": name, "fac": fac}
 	for u in by:
 		hunters[u] = {"prey": o, "back": u.position, "worker": workers, "father": fathers}
+		if AIUnits.on_for(ai) and not workers:
+			# (ai-strays: the hunt is a job on the unit manager's books: it ends with the scout, past the leash or after the
+			# chase's time at the latest, whoever forgets it; scripts/ai_units.gd)
+			ai.um().take(u, "scout_deny", {"target": o, "leash": LEASH, "until": game.clock + CHASE_T, "release": release, "holds": has})
 		if workers:
 			u.set_meta("guard", true)
 		if fathers and u.tesla_mode == "deployed":
@@ -461,6 +467,8 @@ func _end(o, _why: String) -> void:
 			continue
 		var e: Dictionary = hunters[u]
 		hunters.erase(u)
+		if ai.units_mgr != null:
+			ai.units_mgr.forget(u, "scout_deny")      # (ai-strays: the job is over; _back sends it home)
 		_back(u, e)
 
 
