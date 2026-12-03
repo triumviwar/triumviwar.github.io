@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.342", "items": [
+		"The Brood computer finishes a won game: flyers it can't reach no longer pin a wave at its goal, idle creatures go for the enemy buildings next to them, and when it is clearly ahead the whole army, less a small guard, goes for the enemy's halls and production one after another. Against the Clockwork and another Brood; against the Crown it plays as before.",
+	]},
 	{"v": "0.38.341", "items": [
 		"World War: the map is the painted map of your side: the King's map when you play the Crown, the brass map for the Clockwork, the Naturalist's chart for the Brood.",
 	]},

@@ -3638,6 +3638,8 @@ var _wave_t0 := 0.0
 var _wave_kills0 := 0
 var _retreat_until := 0.0
 var _gather_t := -1.0
+const AIBroodFinishS := preload("res://scripts/ai_brood_finish.gd")
+var bfin = null                  # (brood-finish: the finisher, scripts/ai_brood_finish.gd)
 
 
 func _nb_army(q: Unit) -> void:
@@ -3649,11 +3651,24 @@ func _nb_army(q: Unit) -> void:
 	if bp == null:
 		bp = AIBroodPunish.new(self)
 	army = bp.tick(q, army)          # (brood-punish: a small enemy group on its ground is hunted down: scripts/ai_brood_punish.gd)
+	if bfin == null:
+		bfin = AIBroodFinishS.new(self)
+	if bfin.active:
+		army = army.filter(func(u: Unit) -> bool: return not bfin.men.has(u))      # (brood-finish: its army, nobody else's)
 	if _bvc():
 		AIBroodVCw.raid_tick(self, q, army)          # (brood-v-clockwork-army: the Raptors raid the Winders, not the line)
 		army = army.filter(func(u: Unit) -> bool: return not AIBroodVCw.raid_has(self, u))
 	army = AHB.pickets(self, q, army)          # (ai-harass-brood "raid": the pickets at sites raided twice)
 	army = AHB.hitback_tick(self, q, army)     # (ai-harass-brood "hitback": the pack raiding the enemy's workers)
+	# THE FINISHER (brood-finish, scripts/ai_brood_finish.gd): clearly ahead, the whole army goes for the kill; the guard
+	# and whatever it does not take stay with the defence and the staging point, and no wave goes meanwhile
+	var fin_rest = bfin.take(q, army)
+	if fin_rest != null:
+		army = fin_rest
+		if not _nb_defend(q, army):
+			_rally = _nb_stage_point(q)
+		_nb_hold_rest(army)
+		return
 	# a wave out is called home when the attack at the Mother is big and the creatures at home can't hold it
 	if _attacking and _nb_threat(q) != Vector2.INF and _nb_sires_needed(q):
 		var home_v := _value_of(army.filter(func(u: Unit) -> bool: return not _wave.has(u)))
@@ -3793,6 +3808,7 @@ func _nb_wave_tick(q: Unit, army: Array) -> void:
 	_wave = _wave.filter(func(u) -> bool: return is_instance_valid(u) and not u.dead)
 	var left := _value_of(_wave)
 	var ahead := 0.0
+	var ahead_ground := 0.0          # (brood-finish: flyers left out: Owls overhead never pin a wave at its goal)
 	var mid := Vector2.ZERO
 	var riders_only := true
 	for u in _wave:
@@ -3802,6 +3818,8 @@ func _nb_wave_tick(q: Unit, army: Array) -> void:
 		for u in game.units_near(mid, 12.0 * Defs.TILE):
 			if game.hostile(u.team, team) and not u.dead and not u.off_field and u.has_attack() and not u.is_worker() and game.is_visible_to(team, u.position):
 				ahead += float(Game.unit_value(u))
+				if not u.is_air():
+					ahead_ground += float(Game.unit_value(u))
 				if not is_rider(u):
 					riders_only = false
 	var gained := int(game.stats[team]["value_killed"]) - _wave_kills0
@@ -3872,7 +3890,26 @@ func _nb_wave_tick(q: Unit, army: Array) -> void:
 	# AT THE GOAL WITH NOTHING TO FIGHT (the owner's playtest 2026-11-03, Ashfall FFA: the Brood razed the Clockwork's
 	# main and its whole army, 160/160 supply and 4,000 food banked, stood on that spot for a minute while the
 	# Clockwork's new hall stood a few screens away): the wave goes on to the next target (_nb_next_goal)
-	if not _wave.is_empty() and mid.distance_to(_wave_target) < 7.0 * Defs.TILE and ahead <= 0.0 and not _foe_bld_near(mid, 9.0 * Defs.TILE):
+	var wave_fix: bool = bfin != null and bfin.wave_on()
+	var ahead_pin := ahead_ground if wave_fix else ahead
+	if wave_fix and not _wave.is_empty() and mid.distance_to(_wave_target) < 7.0 * Defs.TILE and ahead_pin <= 0.0 and _foe_bld_near(mid, 9.0 * Defs.TILE):
+		# (brood-finish: the creatures on the attack-move point stood beside half-burnt buildings they never went for
+		# (docs/brood_finish.md): the idle ones go for the nearest enemy building the Brood knows near its middle)
+		var nb_b: Building = null
+		var nb_d := INF
+		for b in _foe_blds:
+			if is_instance_valid(b) and not b.dead and not b.ghost and not (b.kind in ["wall", "gate", "palisade"]):
+				var dd: float = (_foe_blds[b] as Vector2).distance_to(mid)
+				if dd < 9.0 * Defs.TILE and dd < nb_d:
+					nb_d = dd
+					nb_b = b
+		if nb_b != null:
+			for u in _wave:
+				if (u.target == null or u.target is Unit and (u.target as Unit).is_air() and not u.can_hit(u.target)) \
+						and u.order in ["idle", "hold", "move", "amove"] and u.can_hit(nb_b) \
+						and u.position.distance_to(mid) < 12.0 * Defs.TILE:
+					u.cmd_attack(nb_b)
+	if not _wave.is_empty() and mid.distance_to(_wave_target) < 7.0 * Defs.TILE and ahead_pin <= 0.0 and not _foe_bld_near(mid, 9.0 * Defs.TILE):
 		var nxt := _nb_next_goal(q, mid)
 		var wall := _nb_wall_piece(mid)
 		if wall != null and (_foe_blds[wall] as Vector2).distance_to(mid) < 12.0 * Defs.TILE and (_foe_blds[wall] as Vector2).distance_to(nxt) < 1.0:

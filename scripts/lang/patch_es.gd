@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.342": ["La computadora de la Prole termina una partida ganada: los voladores que no alcanza ya no retienen a una oleada en su objetivo, las criaturas paradas van a por los edificios enemigos de al lado, y cuando va claramente por delante todo el ejército, menos una pequeña guardia, va a por los salones y la producción del enemigo uno tras otro. Contra el Relojero y otra Prole; contra la Corona juega como antes."],
 	"0.38.341": ["Guerra Mundial: el mapa es el mapa pintado de tu bando: el mapa del Rey si juegas la Corona, el mapa de latón con el Relojero, la carta del Naturalista con la Prole."],
 	"0.38.340": ["Notas del parche: los nombres de las unidades de la Prole y del Relojero en portugués y español ahora coinciden con los del juego."],
 	"0.38.339": ["El veneno del Señor del Veneno hace 1,5 veces su daño a los voladores (30 por escupitajo): un Cuco cae con 3 en vez de 5, y el ácido ya lo frena por debajo de su paso."],

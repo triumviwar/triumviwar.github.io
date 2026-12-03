@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.342": ["O computador da Ninhada termina um jogo ganho: voadores que ele não alcança não prendem mais uma onda no seu alvo, criaturas paradas vão aos prédios inimigos ao lado, e quando está claramente à frente o exército todo, menos uma pequena guarda, vai aos salões e à produção do inimigo um após o outro. Contra o Relojoeiro e outra Ninhada; contra a Coroa joga como antes."],
 	"0.38.341": ["Guerra Mundial: o mapa é o mapa pintado do seu lado: o mapa do Rei quando você joga com a Coroa, o mapa de latão com o Relojoeiro, a carta do Naturalista com a Ninhada."],
 	"0.38.340": ["Notas de atualização: os nomes das unidades da Ninhada e do Relojoeiro em português e espanhol agora batem com os do jogo."],
 	"0.38.339": ["O veneno do Sire do Veneno causa 1,5 vez o dano contra voadores (30 por jato): um Cuco cai com 3 jatos em vez de 5, e o ácido já o deixa mais lento que ele."],
