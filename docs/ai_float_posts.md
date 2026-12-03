@@ -188,7 +188,17 @@ army there was bigger after.
 
 ## AI tests
 
-__TESTS__
+All 108 AI tests of the job's list were run on the new code (tools/test_ai*.gd, test_crown*, test_cw*, test_clockwork*,
+the Brood tests, test_scout_deny, test_clock_ai*): 94 passed. The 14 that did not were run again with `float:off posts:off`
+(the old behaviour):
+
+- 10 fail the same way with the switches off, so they are not from this job: test_ai_wall_vs_rush, test_brood_fix3,
+  test_brood_new_defence, test_clockwork_builds_a (its rush check), test_crown_dragoon_raid (its [plan] check, known),
+  test_cw_ai (the roster setting), test_cw_crate_build, test_cw_heavy, test_cw_militia, test_cw_tier3.
+- 4 are flaky: test_ai_brood (its stage-3 time, known), test_clockwork_owls and test_cw_army passed when run again on the
+  new code; test_ai_rush failed and passed both with and without the switches (known).
+
+test_scout_deny, test_brood_punish and test_brood_finish pass.
 
 ## Claude's choices (for the owner to confirm)
 
