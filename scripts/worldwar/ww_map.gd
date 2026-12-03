@@ -13,6 +13,11 @@ const SEA := Color(0.42, 0.55, 0.6, 0.28)
 const LAND := Color(0.93, 0.86, 0.66, 0.75)
 const INK := Color(0.22, 0.16, 0.1, 0.9)
 const STRIPE := 0.7                 # stripe spacing in map units (degrees)
+## THE PAINTED SHEETS (owner 2026-12-03: "the crown map if we are playing crown, the naturalist map if brood and the
+## brass map if clockwork"): the campaign war map's painted world (campaign/warmap.json "paintings" "world", the King's
+## painted_world.jpg; the Clockmaker's painted_brass_world.jpg; the Naturalist's painted_chart_world.jpg), the same
+## coasts and the same fit (WarMapData.painted_px), so the map works in the sheet's pixels.
+const SKIN_OF := {"crown": "", "clockwork": "brass_", "brood": "chart_"}
 
 var war: WWWar
 var selected_region := ""
@@ -33,13 +38,16 @@ var _zoom0 := 1.0
 var _t := 0.0
 var _fitted := false
 var _y := 1.3
+var skin := "-"                     # the painted sheet's prefix ("" the King's, "brass_", "chart_"); "-" = the drawn map
+var _paint := {}                    # the world painting's fit (empty: the drawn map)
+var _stripe := STRIPE
 
 
 func _ready() -> void:
 	clip_contents = true
 	mouse_filter = Control.MOUSE_FILTER_STOP
 	token_r = 13.0 if Settings.pc() else 17.0
-	if ResourceLoader.exists(PARCHMENT):
+	if skin == "-" and ResourceLoader.exists(PARCHMENT):
 		_ptex = load(PARCHMENT)
 	_build()
 	resized.connect(_fit)
@@ -47,7 +55,29 @@ func _ready() -> void:
 
 
 func to_map(lon: float, lat: float) -> Vector2:
+	if not _paint.is_empty():
+		return WarMapData.painted_px(_paint, lon, lat)
 	return Vector2(lon, -lat * _y)
+
+
+## The painted sheet for a side (SKIN_OF), or the drawn map when the sheet is missing; rebuilds the regions on it.
+func set_skin_for(faction: String) -> void:
+	var pre := String(SKIN_OF.get(faction, ""))
+	if pre == skin:
+		return
+	var pt: Dictionary = WarMapData.data().get("paintings", {}).get("world", {})
+	var f := String(pt.get("file", "")).replace("/painted_", "/painted_" + pre)
+	if pt.is_empty() or not ResourceLoader.exists(f):
+		return
+	skin = pre
+	_paint = pt
+	_ptex = load(f)
+	_stripe = STRIPE * float(_ptex.get_width()) / 335.0      # (0.7 degrees in the sheet's pixels)
+	_land.clear()
+	_regions.clear()
+	_build()
+	_fitted = false
+	_fit()
 
 
 func pt(a: Array) -> Vector2:
@@ -55,12 +85,14 @@ func pt(a: Array) -> Vector2:
 
 
 func world_rect() -> Rect2:
+	if not _paint.is_empty() and _ptex:
+		return Rect2(Vector2.ZERO, _ptex.get_size())
 	var b: Array = [-170, -56, 165, 72]
 	return Rect2(to_map(b[0], b[3]), Vector2.ZERO).expand(to_map(b[2], b[1]))
 
 
 func _build() -> void:
-	var f := FileAccess.open(WWRules.LAND, FileAccess.READ)
+	var f := FileAccess.open(WWRules.LAND, FileAccess.READ) if _paint.is_empty() else null      # (the painting has its own land)
 	var ld: Variant = JSON.parse_string(f.get_as_text()) if f else {}
 	for flat in (ld.get("land", []) if ld is Dictionary else []):
 		var pts := _ring(flat)
@@ -88,10 +120,10 @@ func _build() -> void:
 		# diagonal stripes (one pattern for every region, so neighbours line up)
 		for part in parts:
 			var p0: Vector2 = bx.position
-			var n := int((bx.size.x + bx.size.y) / STRIPE) + 2
-			var k0 := int(floor((p0.x + p0.y) / STRIPE)) - 1
+			var n := int((bx.size.x + bx.size.y) / _stripe) + 2
+			var k0 := int(floor((p0.x + p0.y) / _stripe)) - 1
 			for i in n:
-				var c := (k0 + i) * STRIPE
+				var c := (k0 + i) * _stripe
 				# the line x + y = c across the box
 				var a := Vector2(c - (bx.end.y), bx.end.y)
 				var b := Vector2(c - (bx.position.y - 1.0), bx.position.y - 1.0)
@@ -302,13 +334,17 @@ func _process(dt: float) -> void:
 func _draw() -> void:
 	var font := UiStyle.body_font()
 	var bold := UiStyle.bold_font()
-	draw_rect(Rect2(Vector2.ZERO, size), Color(0.8, 0.74, 0.6))
-	if _ptex:
+	var painted := not _paint.is_empty()
+	draw_rect(Rect2(Vector2.ZERO, size), Color(0.8, 0.74, 0.6) if not painted else Color(0.16, 0.13, 0.1))
+	if _ptex and not painted:
 		draw_texture_rect(_ptex, Rect2(Vector2.ZERO, size), false)
-	draw_rect(Rect2(Vector2.ZERO, size), SEA)
+	if not painted:
+		draw_rect(Rect2(Vector2.ZERO, size), SEA)
 	var xf := Transform2D(0.0, Vector2(zoom, zoom), 0.0, size * 0.5 - center * zoom)
 	var vis := Rect2(to_mapp(Vector2.ZERO), size / zoom)
 	draw_set_transform_matrix(xf)
+	if painted:
+		draw_texture_rect(_ptex, world_rect(), false)
 	for it in _land:
 		if (it[2] as Rect2).intersects(vis):
 			_poly(it[0], it[1], LAND)

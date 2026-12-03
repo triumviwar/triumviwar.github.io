@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.341": ["Guerra Mundial: el mapa es el mapa pintado de tu bando: el mapa del Rey si juegas la Corona, el mapa de latón con el Relojero, la carta del Naturalista con la Prole."],
 	"0.38.340": ["Notas del parche: los nombres de las unidades de la Prole y del Relojero en portugués y español ahora coinciden con los del juego."],
 	"0.38.339": ["El veneno del Señor del Veneno hace 1,5 veces su daño a los voladores (30 por escupitajo): un Cuco cae con 3 en vez de 5, y el ácido ya lo frena por debajo de su paso."],
 	"0.38.338": ["La computadora de la Prole caza a un pequeño grupo enemigo suelto en su territorio con un escuadrón de sus guerreros más cercanos, no con todo el ejército, y vuelve después. Responde a un explorador aéreo sobre su base: sin nada más que alcance a los voladores, el Señor del Veneno (o el Señor de la Tormenta) se levanta del nido, le dispara mientras sigue en la base y vuelve a enraizar después."],

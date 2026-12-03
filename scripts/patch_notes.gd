@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.341", "items": [
+		"World War: the map is the painted map of your side: the King's map when you play the Crown, the brass map for the Clockwork, the Naturalist's chart for the Brood.",
+	]},
 	{"v": "0.38.340", "items": [
 		"Patch notes: the Brood's and Clockwork's unit names in Portuguese and Spanish now match the game's own.",
 	]},

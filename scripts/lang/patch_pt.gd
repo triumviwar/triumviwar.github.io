@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.341": ["Guerra Mundial: o mapa é o mapa pintado do seu lado: o mapa do Rei quando você joga com a Coroa, o mapa de latão com o Relojoeiro, a carta do Naturalista com a Ninhada."],
 	"0.38.340": ["Notas de atualização: os nomes das unidades da Ninhada e do Relojoeiro em português e espanhol agora batem com os do jogo."],
 	"0.38.339": ["O veneno do Sire do Veneno causa 1,5 vez o dano contra voadores (30 por jato): um Cuco cai com 3 jatos em vez de 5, e o ácido já o deixa mais lento que ele."],
 	"0.38.338": ["O computador da Ninhada caça um pequeno grupo inimigo solto no seu território com um esquadrão dos guerreiros mais próximos, não com o exército todo, e volta depois. Ele responde a um batedor aéreo sobre a base: sem nada mais que acerte voadores, o Sire do Veneno (ou o Sire da Tempestade) se levanta do ninho, atira nele enquanto ele fica na base e se enraíza de novo depois."],

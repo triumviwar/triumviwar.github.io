@@ -323,6 +323,7 @@ func _update_free() -> void:
 
 func refresh() -> void:
 	var f := war.current()
+	map.set_skin_for(_skin_side(f))
 	top_season.text = WWRules.season_name(int(war.d["season"])) + "  " + (Loc.t("(season %d of %d)") % [int(war.d["season"]) + 1, int(war.d["seasons"])] if int(war.d["seasons"]) > 0 else "")
 	top_side.text = Loc.t("%s's turn") % Loc.t(WWRules.NAME[f])
 	top_side.add_theme_color_override("font_color", WWRules.COLOUR[f].lightened(0.4))
@@ -947,3 +948,15 @@ static func show_help(m: Node, parent: Control) -> void:
 		var l := UiStyle.text(Loc.t(String(it[1])), 16 if Settings.pc() else 18, UiStyle.TEXT, HORIZONTAL_ALIGNMENT_LEFT)
 		l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		body.add_child(l)
+
+
+## Whose painted map the war shows (owner 2026-12-03): the side playing now if a person plays it, else the first side a
+## person plays (computers alone: the first side, so the map does not change every turn). Crown = the King's map,
+## Clockwork = the brass map, Brood = the chart.
+func _skin_side(f: String) -> String:
+	if war.is_human(f):
+		return f
+	for g in war.d["order"]:
+		if war.is_human(String(g)):
+			return String(g)
+	return String(war.d["order"][0])
