@@ -436,7 +436,7 @@ func adopt_strays(army: Array) -> void:
 		# owner asked for on 2026-10-31 (docs/ai_harass.md): it harasses as before.
 		# STRAY MUSKETEERS (the owner's log 2026-11-03, v0.27.0 Red Coast 4:18: three Musketeers out together were each "not
 		# alone" and went on to harass as a group): the Crown's slow soldiers are never harassers, alone or not, safe or not.
-		var crown_slow: bool = ai._crown() and u.speed < LONE_FAST and not OS.get_cmdline_user_args().has("strays:off")      # (study switch: `-- strays:off` as 0.27.0)
+		var crown_slow: bool = ai._crown() and u.speed < LONE_FAST and not OS.get_cmdline_user_args().has("strays027:off")      # (study switch: `-- strays027:off` as 0.27.0; was `strays:off` until ai-strays took that name)
 		if crown_slow or (not ai._clock() and u.speed < LONE_FAST and _alone(u) and not _clearly_safe(u)):
 			if float(done.get(u, -1.0)) <= game.clock:
 				done[u] = game.clock + 30.0

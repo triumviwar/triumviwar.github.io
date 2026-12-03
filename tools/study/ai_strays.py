@@ -23,7 +23,7 @@ OUT = os.environ.get("STRAYS_OUT", "/tmp/ai_strays_runs")
 PAIRS = [("crown", "brood"), ("crown", "clockwork"), ("brood", "clockwork"),
          ("crown", "crown"), ("brood", "brood"), ("clockwork", "clockwork")]
 SH = {"crown": "cr", "brood": "br", "clockwork": "cw"}
-ARMS = {"base": ["strays:off"], "on": []}
+ARMS = {"base": ["strays:off"], "on": []}      # (the base arm is main's behaviour: until the manager exists the switch changes nothing)
 KINDS = ["idle_open", "lone_far", "ignored", "intruder", "waiting", "idle_worker"]
 CUT = 1200
 
