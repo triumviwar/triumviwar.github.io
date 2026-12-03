@@ -25,6 +25,24 @@ PAIRS = [("crown", "brood"), ("crown", "clockwork"), ("brood", "clockwork"),
 SH = {"crown": "cr", "brood": "br", "clockwork": "cw"}
 ARMS = {"base": ["strays:off"], "on": []}      # (the base arm is main's behaviour: until the manager exists the switch changes nothing)
 KINDS = ["idle_open", "lone_far", "ignored", "intruder", "waiting", "idle_worker"]
+# (the unit manager's lists, scripts/ai_units.gd: parts whose orders send units far / leave them standing far ON PURPOSE)
+FAR_PARTS = ["army/wave", "army/harass", "army/finish", "army/hunt", "raid", "scout", "crown_hold", "crown/siege",
+             "crown/mirror", "crown/harass", "cw/push", "cw/raid", "cw/bta", "cw/btc", "cw/harass", "cw/hunt", "brood/wave",
+             "brood/finish", "brood/hitback", "brood/vcw_raid", "brood/scout", "brood/hunt", "transition", "units/answer"]
+POST_PARTS = ["scout", "crown_hold", "brood/scout", "brood/pickets", "army/screen", "army/r5"]
+
+
+def _in(src, parts):
+    return any(src == p or src.startswith(p + "/") for p in parts)
+
+
+def orphan(row):
+    """The strays no part owns on purpose: standing out in the open (not a post), far on a small job (not a far errand),
+    standing by an enemy without fighting, an intruder left alone. Unit-seconds a side-game."""
+    s = row["src"]
+    o = sum(v for k, v in s.get("idle_open", {}).items() if not _in(k, POST_PARTS))
+    o += sum(v for k, v in s.get("lone_far", {}).items() if not _in(k, FAR_PARTS))
+    return o + row["secs"]["ignored"] + row["secs"]["intruder"]
 CUT = 1200
 
 
@@ -114,6 +132,9 @@ def report(arms):
             rs = [r for r in rows if (r["fac"], r["foe"]) == k]
             print("| %s v %s | %d | " % (k[0], k[1], len(rs)) + " | ".join("%.0f" % st.mean(r["secs"][x] for r in rs) for x in KINDS) + " |")
         print("| ALL | %d | " % len(rows) + " | ".join("%.0f" % st.mean(r["secs"][x] for r in rows) for x in KINDS) + " |")
+        print("\nOrphan strays (no part's purpose: idle_open off a post, lone_far off a far errand, ignored, intruder), the mean a side-game: "
+              + "; ".join("%s v %s %.0f" % (k[0], k[1], st.mean(orphan(r) for r in rows if (r["fac"], r["foe"]) == k)) for k in keys)
+              + "; ALL %.0f" % st.mean(orphan(r) for r in rows))
         print("\nWhich computer part gave the stray its last order (unit-seconds, all games):\n")
         for x in KINDS:
             tot = {}
@@ -166,6 +187,16 @@ def pair():
         wor = sum(1 for i in range(len(keys)) if vb[i] > va[i])
         ma, mb = st.mean(va), st.mean(vb)
         print("| %s | %.0f | %.0f | %s | %d / %d |" % (x, ma, mb, ("%+.0f%%" % (100 * (mb - ma) / ma)) if ma > 0 else "-", bet, wor))
+    va = [orphan(ra[k]) for k in keys]
+    vb = [orphan(rb[k]) for k in keys]
+    d = [vb[i] - va[i] for i in range(len(keys))]
+    t = st.mean(d) / (st.stdev(d) / math.sqrt(len(d))) if len(d) > 2 and st.stdev(d) > 0 else 0.0
+    print("| ORPHANS (no part's purpose) | %.0f | %.0f | %s | %d / %d |" % (st.mean(va), st.mean(vb), ("%+.0f%%" % (100 * (st.mean(vb) - st.mean(va)) / st.mean(va))) if st.mean(va) > 0 else "-",
+                                                                     sum(1 for x in d if x < 0), sum(1 for x in d if x > 0)))
+    print("\n(orphans paired t %.1f)" % t)
+    for gname in sorted(set(ra[k]["fac"] + " v " + ra[k]["foe"] for k in keys)):
+        ks = [k for k in keys if ra[k]["fac"] + " v " + ra[k]["foe"] == gname]
+        print("- orphans %s: %.0f -> %.0f" % (gname, st.mean(orphan(ra[k]) for k in ks), st.mean(orphan(rb[k]) for k in ks)))
     print("\nOutcomes per side, paired: g = ln(own score / foe score); d = on - base\n")
     print("| side | n | base g | on g | mean d | t | better / worse |")
     print("|---|---|---|---|---|---|---|")

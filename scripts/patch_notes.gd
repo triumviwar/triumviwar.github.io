@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"THE COMPUTER KEEPS TRACK OF ITS UNITS (no number changed): every computer now reads ONE territory map (its home: buildings, rooted creatures and the Mother; the enemy ground it has seen; the front; the open land), and a UNIT MANAGER gives each unit a job with an end: a unit standing alone out in the open goes home to the army, a small chase that runs into enemy ground is called back, a small enemy group left standing on its ground is met by a squad from home, and the scout-deny's hunters and the Brood's punish squads are jobs that end with their target, their leash or their time. The Brood, which has no buildings, now has a home for the shared rules too. Measured in 36 games of every pairing: the computers' real strays were already rare (about a unit-minute a game) and stay so; results unchanged (docs/ai_strays.md). The old behaviour: the match switch strays:off.",
+	]},
 	{"v": "0.38.345", "items": [
 		"PLAY > CAMPAIGN now asks: play alone, host with a friend (pick a mission and host it as co-op or versus) or join a friend. PLAY > WORLD WAR: on this device, or online (coming soon).",
 	]},
