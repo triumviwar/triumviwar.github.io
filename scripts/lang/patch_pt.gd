@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.337": ["O computador não persegue mais um batedor inimigo pelo mapa todo: os soldados enviados atrás de um batedor voltam para casa quando ele escapa, qualquer soldado que ainda o persiga além da borda da base é chamado de volta, e eles nunca seguem para atacar os trabalhadores. A mesma regra para a Coroa, o Relojoeiro e a Ninhada."],
 	"0.38.336": ["Torneios: todo jogo guarda o seu registro, mesmo um deixado antes do fim; a página do torneio tem COPIAR O REGISTRO DO ÚLTIMO JOGO."],
 	"0.38.335": ["Pintura do menu principal: a chave de corda grande no ombro de um soldado sumiu; só fica a chave pequena nas costas."],
 	"0.38.334": ["Pintura do menu principal: as correções da chave de corda e da espada feitas pelo dono, refinadas; a mudança na fumaça foi desfeita."],
