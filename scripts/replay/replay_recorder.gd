@@ -410,6 +410,7 @@ func finish(winner: int, left := false) -> String:
 		flush()
 		var footer := {"winner": winner, "len": snappedf(game.clock, 0.01), "note": game.end_note, "quit": int(game.end_quitter),
 			"left": left, "frames": n_frames}
+		ReplayFile.put_log(footer, game)      # (the match log rides along: a replay sent is the whole report, owner 2026-12-03)
 		var fb := var_to_bytes(footer)
 		ReplayFile.append(path, ReplayFile.T_FOOT, game.clock, game.clock, fb)
 		bytes_file += fb.size() + ReplayFile.REC_HEAD

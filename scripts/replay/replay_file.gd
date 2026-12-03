@@ -228,6 +228,59 @@ static func parse(bytes: PackedByteArray) -> Dictionary:
 	return out
 
 
+## THE MATCH LOG IN THE REPLAY (owner 2026-12-03 "the file has the match log?"): the footer carries the playtest log
+## (MatchLog.text) packed with zstd, so a replay someone sends is the whole report. A match left before its end gets the
+## log as it stood, with a line saying so.
+static func put_log(footer: Dictionary, game) -> void:
+	if game == null or not ("mlog" in game) or game.mlog == null:
+		return
+	var t := String(game.mlog.text())
+	if not t.contains("RESULT at "):
+		t += "\n(replay saved at %d:%02d, before the match's end)\n" % [int(game.clock) / 60, int(game.clock) % 60]
+	var raw := t.to_utf8_buffer()
+	footer["log_n"] = raw.size()
+	footer["log"] = raw.compress(FileAccess.COMPRESSION_ZSTD)
+
+
+## The match log of a replay: the one it carries, or (a replay from before 0.38.347) one written from what it kept:
+## the setup and every line the computers said about their play, with times.
+static func log_text(path: String) -> String:
+	var d := read(path)
+	if not bool(d.get("ok", false)):
+		return ""
+	var ft: Dictionary = d.get("footer", {})
+	if ft.has("log") and int(ft.get("log_n", 0)) > 0:
+		var b: PackedByteArray = ft["log"]
+		return b.decompress(int(ft["log_n"]), FileAccess.COMPRESSION_ZSTD).get_string_from_utf8()
+	var h: Dictionary = d.get("header", {})
+	var cfg: Dictionary = h.get("cfg", {})
+	var out := PackedStringArray()
+	out.append("%s v%s replay notes (this replay is older than the match log in replays: only the setup and the computers' own notes)" % [GameName.title(), String(h.get("game_version", "?"))])
+	out.append("Map: %s  seed %s" % [String(h.get("map_name", cfg.get("map", "?"))), str(cfg.get("seed", "?"))])
+	var names: Array = h.get("names", [])
+	var slots: Array = cfg.get("slots", [])
+	for i in slots.size():
+		var sl: Dictionary = slots[i]
+		out.append("P%d %s: %s, %s, plan %s" % [i + 1, String(names[i]) if i < names.size() else "", String(sl.get("faction", "")), String(sl.get("who", "")), String(sl.get("strategy", ""))])
+	out.append("Length %s s%s" % [str(ft.get("len", "?")), "  (left before the end)" if bool(ft.get("left", false)) else ""])
+	out.append("")
+	for e in d.get("events", []):
+		if not (e is Array) or (e as Array).size() < 4 or String(e[1]) != "ai":
+			continue
+		var txt := String(e[3])
+		var args: Array = ["P%d" % (int(e[2]) + 1)]
+		if (e as Array).size() > 4 and e[4] is Array:
+			args.append_array(e[4])
+		var n := txt.count("%s")
+		while args.size() < n:
+			args.append("?")
+		if n > 0:
+			txt = txt % args.slice(0, n)
+		var t := float(e[0])
+		out.append("%d:%02d P%d %s" % [int(t) / 60, int(t) % 60, int(e[2]) + 1, txt])
+	return "\n".join(out)
+
+
 static func read(path: String) -> Dictionary:
 	wait_io()
 	if not FileAccess.file_exists(path):

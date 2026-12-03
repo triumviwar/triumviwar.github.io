@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.346", "items": [
+		"Replays now carry the match log: a COPY LOG button on the Replays page copies it, so a replay you send is the whole report. Older replays give the setup and the computers' own notes.",
+	]},
 	{"v": "0.38.345", "items": [
 		"PLAY > CAMPAIGN now asks: play alone, host with a friend (pick a mission and host it as co-op or versus) or join a friend. PLAY > WORLD WAR: on this device, or online (coming soon).",
 	]},

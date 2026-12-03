@@ -209,6 +209,7 @@ func _play() -> bool:
 				check("mixed_commands", (rec as ReplayMixRecorder).n_cmds > 10, "%d commands recorded (the marching orders)" % (rec as ReplayMixRecorder).n_cmds)
 			rec_path = rec.finish(g.winner if g.over else -1)
 			check("replay_written", rec_path != "" and FileAccess.file_exists(rec_path), rec_path)
+			_log_check()
 			var msize := FileAccess.get_file_as_bytes(rec_path).size()
 			print("SIZE %.0f s of match: %d KB (%.1f KB a minute), %d units at the end" % [g.clock, msize / 1024, msize / 1024.0 / g.clock * 60.0, g.units.size()])
 			var mm := ReplayFile.read_meta(rec_path)
@@ -225,6 +226,7 @@ func _play() -> bool:
 			"%s: header %.1f a second, %.2f pictures a second taken" % [rec_mode, float(rec.header.get("rate", 0.0)), pics])
 		rec_path = rec.finish(g.winner if g.over else -1)
 		check("replay_written", rec_path != "" and FileAccess.file_exists(rec_path), rec_path)
+		_log_check()
 		var size := FileAccess.get_file_as_bytes(rec_path).size()
 		print("SIZE %.0f s of match: %d KB (%.1f KB a minute), %d units at the end" % [g.clock, size / 1024, size / 1024.0 / g.clock * 60.0, g.units.size()])
 		var m := ReplayFile.read_meta(rec_path)
@@ -237,6 +239,14 @@ func _play() -> bool:
 		main.start_replay(rec_path)
 		_wait = 0
 	return false
+
+
+## THE MATCH LOG IN THE REPLAY (0.38.347): the footer carries the log; COPY LOG gives it back whole.
+func _log_check() -> void:
+	var lt := ReplayFile.log_text(rec_path)
+	check("replay_has_log", lt.contains("match log") and lt.length() > 400, "%d characters, starts: %s" % [lt.length(), lt.substr(0, 60)])
+	var old := ReplayFile.log_text("res://docs/shots/owner_2026_12_03/replay_2026-12-03_00-14-37.hfr")
+	check("old_replay_notes", old.contains("Spitter timing") and old.contains("P2"), "%d characters from an older replay's notes" % old.length())
 
 
 # ------------------------------------------------------------------ playback

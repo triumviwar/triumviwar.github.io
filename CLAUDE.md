@@ -28,6 +28,11 @@
 
 ## Current work
 
+- REPLAYS CARRY THE MATCH LOG (owner 2026-12-03 11:33 "the file has the match log?"; 0.38.346): ReplayFile.put_log puts
+  MatchLog.text (zstd) in the footer of both recorders; ReplayFile.log_text(path) gives it back, or for an older replay the
+  setup + the computers' own notes (events "ai") with times; Replays page COPY LOG (clipboard). tools/test_replay.gd checks
+  both. To read a replay the owner sends: ReplayFile.log_text on it. Job ai-float-posts (branch ai-float-posts, started
+  13:40): the computers' money left in the bank and gathering spots that flip-flop, for all three factions.
 - MAIN MENU SCHEME (owner 2026-12-03 10:48 "build that button scheme"; docs/menu_groups.md): PLAY · MULTIPLAYER · EXTRAS
   · SETTINGS · EXIT; PLAY = CONTINUE, TUTORIAL, CAMPAIGN › (ALONE / HOST WITH A FRIEND / JOIN A FRIEND), SKIRMISH, WORLD WAR ›
   (ON THIS DEVICE / ONLINE: job ww-online, branch ww-online), TOURNAMENTS; MULTIPLAYER = RANKED (greyed

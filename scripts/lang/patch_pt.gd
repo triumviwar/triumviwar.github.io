@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.346": ["Os replays agora levam o log da partida: um botão COPIAR LOG na página de Replays copia o log, então um replay enviado é o relatório completo. Replays antigos dão a configuração e as notas dos próprios computadores."],
 	"0.38.345": ["JOGAR > CAMPANHA agora pergunta: jogar sozinho, criar com um amigo (escolha uma missão e crie como cooperativo ou versus) ou entrar com um amigo. JOGAR > GUERRA MUNDIAL: neste aparelho, ou online (em breve)."],
 	"0.38.344": ["Novo menu principal: JOGAR, MULTIJOGADOR, EXTRAS, CONFIGURAÇÕES e SAIR. JOGAR tem Continuar, o tutorial, a campanha, escaramuça, a guerra mundial e torneios; MULTIJOGADOR tem RANQUEADA (em breve) e SEM RANKING (criar ou entrar numa sala); EXTRAS tem replays, o editor e as conquistas. Botões do menu mais largos."],
 	"0.38.343": ["Campanha: todas as unidades aparecem até o fim do Ato 2 (o Ato 3 traz só pesquisas). O Tamborileiro chega em Entre Dois Fogos (Tiago, um órfão do sertão), o Pífaro e o Gaiteiro juntam-se a ele no Cerco de Concórdia, o Grande Enrolador em O Conselho das Engrenagens, a Serpente de Latão lidera a grande surtida da cidade em Concórdia, e o Desafiante da Tempestade voa sobre o rio em Rio Abaixo. O gaiteiro de Fairleigh toca ao amanhecer no Prólogo."],

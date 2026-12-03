@@ -181,6 +181,19 @@ func _row(m: Dictionary) -> Control:
 	if _confirm == path:
 		del.add_theme_color_override("font_color", UiStyle.BAD)
 	r2.add_child(del)
+	var r3 := HBoxContainer.new()
+	r3.add_theme_constant_override("separation", 6)
+	bw.add_child(r3)
+	var lg: Button = main._button("COPY LOG", func() -> void:
+		var t := ReplayFile.log_text(path)
+		if t == "":
+			say(Loc.t("This replay could not be read."), false)
+			return
+		DisplayServer.clipboard_set(t)
+		say(Loc.t("The match log is copied: paste it in a message.")))
+	lg.tooltip_text = Loc.t("Copy this match's log (what happened, minute by minute) to paste in a playtest report.")
+	lg.custom_minimum_size = Vector2(266, 40)
+	r3.add_child(lg)
 	return p
 
 

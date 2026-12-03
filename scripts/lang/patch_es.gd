@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.346": ["Las repeticiones ahora llevan el registro de la partida: un botón COPIAR REGISTRO en la página de Repeticiones lo copia, así que una repetición enviada es el informe completo. Las antiguas dan la configuración y las notas de los propios ordenadores."],
 	"0.38.345": ["JUGAR > CAMPAÑA ahora pregunta: jugar solo, crear con un amigo (elige una misión y créala como cooperativo o versus) o unirse a un amigo. JUGAR > GUERRA MUNDIAL: en este dispositivo, o en línea (próximamente)."],
 	"0.38.344": ["Nuevo menú principal: JUGAR, MULTIJUGADOR, EXTRAS, AJUSTES y SALIR. JUGAR tiene Continuar, el tutorial, la campaña, escaramuza, la guerra mundial y torneos; MULTIJUGADOR tiene CLASIFICATORIA (próximamente) y SIN CLASIFICAR (crear o unirse a una sala); EXTRAS tiene repeticiones, el editor y los logros. Botones del menú más anchos."],
 	"0.38.343": ["Campaña: todas las unidades aparecen antes del final del Acto 2 (el Acto 3 trae solo investigaciones). El Tamborilero llega en Entre Dos Fuegos (Tiago, un huérfano del sertón), el Pífano y el Gaitero se le unen en el Asedio de Concórdia, el Gran Enrollador en El Consejo de los Engranajes, la Serpiente de Latón encabeza la gran salida de la ciudad en Concórdia, y el Retador de la Tormenta vuela sobre el río en Río Abajo. El gaitero de Fairleigh toca al amanecer en el Prólogo."],
