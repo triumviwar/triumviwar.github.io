@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.344", "items": [
+		"New main menu: PLAY, MULTIPLAYER, EXTRAS, SETTINGS and EXIT. PLAY holds Continue, the tutorial, the campaign, skirmish, the world war and tournaments; MULTIPLAYER holds RANKED (coming soon) and UNRANKED (host or join a room); EXTRAS holds replays, the editor and achievements. Wider menu buttons.",
+	]},
 	{"v": "0.38.343", "items": [
 		"Campaign: every unit is met by the end of Act 2 (Act 3 brings only research). The Drummer comes in Between Two Fires (Tiago, an orphan of the sertão), the Fifer and the Piper join him at the Siege of Concórdia, the Great Winder in The Council of Gears, the Brass Serpent leads the city's great sortie at Concórdia, and the Storm Challenger flies over the river in Down the Rivers. Fairleigh's piper plays at dawn in the Prologue.",
 	]},

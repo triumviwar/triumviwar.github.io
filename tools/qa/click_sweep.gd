@@ -514,7 +514,7 @@ func _has_back() -> bool:
 
 
 func _is_top_menu() -> bool:
-	return main.menu_buttons.has("g_offline") and main.menu_group == ""
+	return main.menu_buttons.has("g_play") and main.menu_group == ""
 
 
 ## A page seen for the first time: its picture, the layout checks, a way back.
@@ -633,11 +633,14 @@ func _part_menus() -> void:
 	await crawl("menu", func() -> void:
 		main.menu_group = ""
 		main.show_menu(), 2)
-	await crawl("menu_offline", func() -> void:
-		main.menu_group = "offline"
+	await crawl("menu_play", func() -> void:
+		main.menu_group = "play"
 		main.show_menu(), 1)
-	await crawl("menu_online", func() -> void:
-		main.menu_group = "online"
+	await crawl("menu_multi", func() -> void:
+		main.menu_group = "multi"
+		main.show_menu(), 1)
+	await crawl("menu_extras", func() -> void:
+		main.menu_group = "extras"
 		main.show_menu(), 1)
 	await crawl("device", func() -> void: main.show_device(), 1)
 	await crawl("patch_notes", func() -> void: main.show_patch_notes(true), 1)

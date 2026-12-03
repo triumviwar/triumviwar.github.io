@@ -359,20 +359,24 @@ func show_crash(report: String) -> void:
 ## THE MAIN MENU (the owner's drawn layout, 2026-10-31): the painting covers the whole screen; the title on ONE line
 ## in a box at the top-left (x 0.5%..53%, y 0.5%..9.5% of the screen) and under it a grid of buttons, 4 to a row, in
 ## the painting's empty top-left sky.
-## GROUPS (menu-groups, the owner 2026-11-28: "too many buttons", they hid the CROSS in the painting; docs/menu_groups.md):
-##   the top level   OFFLINE (primary)  ONLINE  REPLAYS  EDITOR / SETTINGS  EXIT (not on the web)  CONTINUE (with a save)
-##   OFFLINE opens   TUTORIAL  CAMPAIGN  SKIRMISH (primary)  WORLD WAR / BACK
-##   ONLINE opens    PLAY ONLINE (the online rooms; RANKED is on that page)  TOURNAMENTS / BACK
+## GROUPS (the owner 2026-12-03: "offline and online doesnt make sense, you can play tournaments offline and campaign
+## online"; few buttons on the first page, everything at most two taps away; docs/menu_groups.md):
+##   the top level   PLAY (primary)  MULTIPLAYER  EXTRAS  SETTINGS  EXIT (not on the web)
+##   PLAY opens      CONTINUE (with a save, first)  TUTORIAL  CAMPAIGN  SKIRMISH (primary)  WORLD WAR  TOURNAMENTS / BACK
+##   MULTIPLAYER     RANKED (greyed, "Coming soon", until this device can sign in: Identity.available())  UNRANKED (the
+##                   rooms page: host a room, join by code; links to the campaign together and online tournaments) / BACK
+##   EXTRAS          REPLAYS  EDITOR  ACHIEVEMENTS / BACK
 ## A group's BACK, Esc, the phone's and the browser's back go up a level; a page opened from a group comes back to that
 ## group (menu_group), a match ends on the top level. HOW TO PLAY is on the TUTORIAL page, MATCH LOGS on REPLAYS.
 ## The grid never covers the cross: the cells over it (menu_keepout) are skipped and the buttons flow round it.
 ## The grid's slot ids by group, in reading order (a slot with no button this time takes no cell).
 const MENU_GROUPS := {
-	"": ["g_offline", "g_online", "replays", "editor", "settings", "exit", "continue"],
-	"offline": ["tutorial", "campaign", "skirmish", "worldwar", "achievements", "back"],
-	"online": ["online", "tournament", "back"],
+	"": ["g_play", "g_multi", "g_extras", "settings", "exit"],
+	"play": ["continue", "tutorial", "campaign", "skirmish", "worldwar", "tournament", "back"],
+	"multi": ["ranked", "online", "back"],
+	"extras": ["replays", "editor", "achievements", "back"],
 }
-## The group shown ("" = the top level; "offline", "online").
+## The group shown ("" = the top level; "play", "multi", "extras").
 var menu_group := ""
 ## THE CROSS in the menu painting (assets/menu/battle.jpg, 1672 x 941): the gold processional cross from its top to the
 ## bearer's hand, with its glow, in the picture's pixels (measured for menu-groups). No button may cover it.
@@ -380,8 +384,9 @@ const MENU_PAINT := Vector2(1672, 941)
 const MENU_CROSS := Rect2(150, 305, 140, 240)
 const MENU_COLS := 4
 ## Fractions of the screen (the owner's mock-up, 1455 x 819): button size, first column / row, the gaps.
-## (Four columns since the TUTORIAL: each button 8.2% wide instead of 10.5%, the grid as wide as before plus a little.)
-const MENU_BTN := Vector2(0.082, 0.085)
+## (Four columns since the TUTORIAL; 10.5% wide again since the scheme of 2026-12-03, so MULTIPLAYER, TOURNAMENTS and
+## ACHIEVEMENTS read at a proper size: fewer buttons a page, the grid still clear of the cross.)
+const MENU_BTN := Vector2(0.105, 0.085)
 const MENU_ORIGIN := Vector2(0.007, 0.115)
 const MENU_GAP := Vector2(0.008, 0.0225)
 const MENU_TITLE := Rect2(0.005, 0.005, 0.525, 0.09)
@@ -449,7 +454,11 @@ func show_menu() -> void:
 	if _menu_kbd:
 		# (opened with the keyboard: the first button has the focus, so the arrows and Enter go on working)
 		_menu_kbd = false
-		var first: Button = menu_buttons.get(MENU_GROUPS[menu_group][0])
+		var first: Button = null
+		for fid in MENU_GROUPS[menu_group]:       # (the first slot that has a button: CONTINUE is only there with a save)
+			if menu_buttons.has(fid):
+				first = menu_buttons[fid]
+				break
 		if menu_group == "" and menu_buttons.has(_menu_from):
 			first = menu_buttons[_menu_from]
 		if first != null:
@@ -539,13 +548,15 @@ func show_menu() -> void:
 
 ## The main menu's tooltips (the owner 2026-11-28: "make tooltips for everything in the main menu, the buttons").
 const MENU_TIPS := {
-	"g_offline": "Play on this device: the tutorial, the campaign, skirmish against the computer, and the world war.",
-	"g_online": "Play with other people over the internet: friendly rooms with friends, ranked matches, and tournaments.",
+	"g_play": "Every way to play: go on with your match, the tutorial, the campaign, skirmish, the world war and tournaments.",
+	"g_multi": "Play other people over the internet: ranked matches, or a friendly room you host or join by its code.",
+	"g_extras": "Your replays, the map editor and the achievements.",
+	"ranked": "Ranked matches on our servers, with a ladder and seasons. Coming soon.",
 	"back": "Back to the main menu's first page.",
 	"tutorial": "Learn to play step by step: the basics, then each faction (the Crown, the Clockwork, the Brood), then an easy practice game.",
 	"campaign": "The story told by the King: missions on three storylines, played alone, with a friend, or against a friend from the other side. Choices carry forward.",
 	"skirmish": "A single match on any map against the computer or with computer allies: up to four players, any factions, any level from EASY to BRUTAL.",
-	"online": "Play online: friendly rooms (make one and send its code, or join a friend's), co-op and versus, spectators, and ranked matches.",
+	"online": "Friendly rooms: host one and send its code, or join a friend's. Skirmish, co-op and versus, spectators.",
 	"help": "How the game works: the controls, the three factions and their economies, the units and buildings, and the keys.",
 	"replays": "Watch your recorded matches again, at any speed, from any side.",
 	"editor": "Make your own maps: the ground, the high ground and ramps, water, the start spots and the resources. Play them in skirmish.",
@@ -562,12 +573,22 @@ const MENU_TIPS := {
 func _menu_button(id: String, save: Dictionary, pc: bool) -> Button:
 	var b: Button
 	match id:
-		"g_offline":
-			b = _button("OFFLINE", func() -> void: _menu_enter("offline"))
+		"g_play":
+			b = _button("PLAY", func() -> void: _menu_enter("play"))
 			UiStyle.primary(b)
 			b.set_meta("fs", 24 if pc else 26)
-		"g_online":
-			b = _button("ONLINE", func() -> void: _menu_enter("online"))
+		"g_multi":
+			b = _button("MULTIPLAYER", func() -> void: _menu_enter("multi"))
+		"g_extras":
+			b = _button("EXTRAS", func() -> void: _menu_enter("extras"))
+		"ranked":
+			b = _button("RANKED", func() -> void: show_ranked())
+			if not Identity.available():
+				# (the ladder isn't live yet: greyed, with a small second line saying so)
+				b.text = Loc.t("RANKED") + "\n" + Loc.t("Coming soon")
+				b.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+				b.disabled = true
+				b.set_meta("fs", 17 if pc else 19)
 		"back":
 			b = _button("BACK", func() -> void: _menu_enter(""))
 		"tutorial":
@@ -579,7 +600,7 @@ func _menu_button(id: String, save: Dictionary, pc: bool) -> Button:
 			UiStyle.primary(b)
 			b.set_meta("fs", 24 if pc else 26)
 		"online":
-			b = _button("PLAY ONLINE", func() -> void: show_online())
+			b = _button("UNRANKED", func() -> void: show_online())
 		"help":
 			b = _button("HOW TO PLAY", func() -> void: show_help())
 		"replays":
@@ -643,7 +664,7 @@ func _menu_enter(group: String) -> void:
 
 
 ## The main menu's button `id` on screen, its group opened first (tests and playtest drivers: the buttons of
-## OFFLINE and ONLINE are a level down since menu-groups). Null when there is no such button this time.
+## PLAY, MULTIPLAYER and EXTRAS are a level down). Null when there is no such button this time.
 func menu_open(id: String) -> Button:
 	if menu_buttons.has(id) and is_instance_valid(menu_buttons[id]) and (menu_buttons[id] as Control).is_visible_in_tree():
 		return menu_buttons[id]
@@ -658,7 +679,7 @@ func menu_open(id: String) -> Button:
 ## The playtest drivers find the menu's buttons by node name ("Menu_campaign") or label ("CAMPAIGN"): when the main
 ## menu is up and `what` names a button of another group, that group is opened (true). Labels in English or shown.
 const MENU_LABELS := {"tutorial": "TUTORIAL", "campaign": "CAMPAIGN", "skirmish": "SKIRMISH", "worldwar": "WORLD WAR",
-	"online": "PLAY ONLINE", "tournament": "TOURNAMENTS", "replays": "REPLAYS", "editor": "EDITOR", "settings": "SETTINGS",
+	"online": "UNRANKED", "ranked": "RANKED", "tournament": "TOURNAMENTS", "replays": "REPLAYS", "editor": "EDITOR", "settings": "SETTINGS",
 	"exit": "EXIT", "continue": "CONTINUE", "achievements": "ACHIEVEMENTS"}
 
 func menu_reveal(what: String) -> bool:

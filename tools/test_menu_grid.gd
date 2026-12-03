@@ -99,17 +99,17 @@ func _run() -> void:
 	await process_frame
 	await process_frame
 	var b: Dictionary = main.menu_buttons
-	var top := ["g_offline", "g_online", "replays", "editor", "settings", "exit"]
+	var top := ["g_play", "g_multi", "g_extras", "settings", "exit"]
 	var miss := top.filter(func(id: String) -> bool: return not b.has(id))
-	_check("the top level's 6 fixed buttons", miss.is_empty(), miss)
-	_check("no grouped button on the top level", not (b.has("campaign") or b.has("skirmish") or b.has("tournament") or b.has("worldwar") or b.has("tutorial") or b.has("online")), b.keys())
-	_check("OFFLINE first, ONLINE beside it", b["g_offline"].text == "OFFLINE" and b["g_online"].text == "ONLINE" and absf(b["g_offline"].position.y - b["g_online"].position.y) < 1.0 and b["g_offline"].position.x < b["g_online"].position.x, [b["g_offline"].position, b["g_online"].position])
+	_check("the top level's 5 fixed buttons", miss.is_empty(), miss)
+	_check("no grouped button on the top level", not (b.has("campaign") or b.has("skirmish") or b.has("tournament") or b.has("worldwar") or b.has("tutorial") or b.has("online") or b.has("replays") or b.has("continue")), b.keys())
+	_check("PLAY first, MULTIPLAYER beside it", b["g_play"].text == "PLAY" and b["g_multi"].text == "MULTIPLAYER" and absf(b["g_play"].position.y - b["g_multi"].position.y) < 1.0 and b["g_play"].position.x < b["g_multi"].position.x, [b["g_play"].position, b["g_multi"].position])
 	_check("no Esc on the top level", main._esc_button == null, main._esc_button)
 	_grid_ok("top")
 	_check("title box", main._menu_title.position.x <= main._menu_grid.size.x * 0.01 and main._menu_title.size.x <= main._menu_grid.size.x * 0.53 + 1, Rect2(main._menu_title.position, main._menu_title.size))
 	var save: Dictionary = SaveGame.peek()
 	var want_cont: bool = not save.is_empty() and not SaveGame.old_brood(save) and save.get("version", "") == main.version
-	_check("CONTINUE only with a save of this version", b.has("continue") == want_cont, [b.has("continue"), want_cont])
+
 	var fake := {"version": main.version, "cfg": {"slots": [{"faction": "crown"}, {"faction": "clockwork"}]}, "clock": 754}
 	var c: Button = main._menu_button("continue", fake, true)
 	_check("CONTINUE with a save", c != null and c.text.begins_with("CONTINUE\n("), c.text if c else null)
@@ -117,49 +117,50 @@ func _run() -> void:
 	var old := fake.duplicate(true)
 	old["version"] = "0.0.1"
 	_check("no CONTINUE for another version's save", main._menu_button("continue", old, true) == null, "")
-	# OFFLINE
-	b["g_offline"].pressed.emit()
+	# PLAY
+	b["g_play"].pressed.emit()
 	await process_frame
 	await process_frame
 	b = main.menu_buttons
-	_check("OFFLINE: its group", _on_group("offline") and b.has("tutorial") and b.has("campaign") and b.has("skirmish") and b.has("worldwar") and b.has("back"), b.keys())
-	_check("OFFLINE: SKIRMISH text", b["skirmish"].text == "SKIRMISH", b["skirmish"].text)
-	_check("OFFLINE: TUTORIAL next to CAMPAIGN (same row)", absf(b["tutorial"].position.y - b["campaign"].position.y) < 1.0 and b["tutorial"].position.x < b["campaign"].position.x, [b["tutorial"].position, b["campaign"].position])
-	_check("OFFLINE: CAMPAIGN enabled", not b["campaign"].disabled, "")
-	_check("OFFLINE: Esc is its BACK", main._esc_button == b["back"], main._esc_button)
-	_grid_ok("offline")
+	_check("CONTINUE only with a save of this version (in PLAY)", b.has("continue") == want_cont, [b.has("continue"), want_cont])
+	_check("PLAY: its group", _on_group("play") and b.has("tutorial") and b.has("campaign") and b.has("skirmish") and b.has("worldwar") and b.has("tournament") and b.has("back"), b.keys())
+	_check("PLAY: SKIRMISH text", b["skirmish"].text == "SKIRMISH", b["skirmish"].text)
+	_check("PLAY: CAMPAIGN enabled", not b["campaign"].disabled, "")
+	_check("PLAY: Esc is its BACK", main._esc_button == b["back"], main._esc_button)
+	_grid_ok("play")
 	_esc()
 	await process_frame
 	await process_frame
-	_check("Esc in OFFLINE -> the top level", _on_group(""), main.menu_group)
-	# ONLINE
-	main.menu_buttons["g_online"].pressed.emit()
+	_check("Esc in PLAY -> the top level", _on_group(""), main.menu_group)
+	# MULTIPLAYER
+	main.menu_buttons["g_multi"].pressed.emit()
 	await process_frame
 	await process_frame
 	b = main.menu_buttons
-	_check("ONLINE: its group", _on_group("online") and b.has("online") and b.has("tournament") and b.has("back"), b.keys())
-	_check("ONLINE: PLAY ONLINE, TOURNAMENTS", b["online"].text.replace("\n", " ") == "PLAY ONLINE" and b["tournament"].text == "TOURNAMENTS", [b["online"].text, b["tournament"].text])
-	_grid_ok("online")
+	_check("MULTIPLAYER: its group", _on_group("multi") and b.has("ranked") and b.has("online") and b.has("back"), b.keys())
+	_check("MULTIPLAYER: UNRANKED", b["online"].text == "UNRANKED", b["online"].text)
+	_check("MULTIPLAYER: RANKED greyed with Coming soon until a sign-in", Identity.available() or (b["ranked"].disabled and b["ranked"].text.contains("Coming soon")), b["ranked"].text)
+	_grid_ok("multi")
 	b["back"].pressed.emit()
 	await process_frame
-	_check("ONLINE's BACK -> the top level", _on_group(""), main.menu_group)
+	_check("MULTIPLAYER's BACK -> the top level", _on_group(""), main.menu_group)
 	# the phone's back in a group: up a level, not the quit question
-	main.menu_buttons["g_online"].pressed.emit()
+	main.menu_buttons["g_multi"].pressed.emit()
 	await process_frame
 	main._notification(Node.NOTIFICATION_WM_GO_BACK_REQUEST)
 	await process_frame
 	_check("the phone's back in a group -> the top level, no question", _on_group("") and not main.ask_open(), [main.menu_group, main.ask_open()])
 	# menu_open / menu_reveal (tests and playtest drivers)
 	var cb: Button = main.menu_open("campaign")
-	_check("menu_open opens the button's group", cb != null and cb.is_visible_in_tree() and main.menu_group == "offline", main.menu_group)
+	_check("menu_open opens the button's group", cb != null and cb.is_visible_in_tree() and main.menu_group == "play", main.menu_group)
 	_check("menu_reveal by label goes to the top level for SETTINGS", main.menu_reveal("SETTINGS") and main.menu_group == "", main.menu_group)
-	_check("menu_reveal by name: Menu_tournament", main.menu_reveal("Menu_tournament") and main.menu_group == "online", main.menu_group)
+	_check("menu_reveal by name: Menu_tournament", main.menu_reveal("Menu_tournament") and main.menu_group == "play", main.menu_group)
 	_check("menu_reveal: a shown button is left alone", not main.menu_reveal("TOURNAMENTS"), "")
-	# the keyboard: Enter on OFFLINE focuses the first button there
+	# the keyboard: Enter on PLAY focuses the first button there
 	main.menu_group = ""
 	main.show_menu()
 	await process_frame
-	main.menu_buttons["g_offline"].grab_focus()
+	main.menu_buttons["g_play"].grab_focus()
 	await process_frame
 	var ev := InputEventAction.new()
 	ev.action = "ui_accept"
@@ -173,7 +174,8 @@ func _run() -> void:
 	await process_frame
 	await process_frame
 	var fo: Control = root.gui_get_focus_owner()
-	_check("Enter on OFFLINE: OFFLINE's first button has the focus", _on_group("offline") and fo != null and fo == main.menu_buttons.get("tutorial"), [main.menu_group, fo])
+	var first_id := "continue" if main.menu_buttons.has("continue") else "tutorial"
+	_check("Enter on PLAY: PLAY's first button has the focus", _on_group("play") and fo != null and fo == main.menu_buttons.get(first_id), [main.menu_group, fo])
 	# the cross at every screen size: no cell of any group over it
 	for vs in [Vector2(1280, 720), Vector2(1600, 720), Vector2(1707, 720), Vector2(1280, 960), Vector2(1280, 800), Vector2(1440, 720)]:
 		for pc in [true, false]:
@@ -217,12 +219,12 @@ func _run() -> void:
 		await process_frame
 		_check("logs BACK -> main menu", _on_menu(), "")
 	# every page's BACK comes back to the group it was opened from
-	await _back_to("offline", "TUTORIAL", "tutorial")
-	await _back_to("offline", "SKIRMISH", "skirmish")
-	await _back_to("offline", "WORLD WAR", "worldwar")
-	await _back_to("online", "PLAY ONLINE", "online")
-	await _back_to("", "REPLAYS", "replays")
-	await _back_to("", "EDITOR", "editor")
+	await _back_to("play", "TUTORIAL", "tutorial")
+	await _back_to("play", "SKIRMISH", "skirmish")
+	await _back_to("play", "WORLD WAR", "worldwar")
+	await _back_to("multi", "UNRANKED", "online")
+	await _back_to("extras", "REPLAYS", "replays")
+	await _back_to("extras", "EDITOR", "editor")
 	await _back_to("", "SETTINGS", "settings")
 	# HOW TO PLAY from the TUTORIAL page; its BACK goes to the TUTORIAL page
 	main.menu_open("tutorial").pressed.emit()

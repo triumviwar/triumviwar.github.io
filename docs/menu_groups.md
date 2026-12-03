@@ -1,3 +1,17 @@
+# The main menu's groups
+
+**Current scheme (owner 2026-12-03: "offline and online doesnt make sense, you can play tournaments offline and campaign
+online"; few buttons on the first page, at most two taps to anything):**
+
+- First page: PLAY · MULTIPLAYER · EXTRAS · SETTINGS · EXIT (EXIT on phones too, not in a browser).
+- PLAY: CONTINUE (only with a save, first) · TUTORIAL · CAMPAIGN · SKIRMISH · WORLD WAR · TOURNAMENTS · BACK.
+- MULTIPLAYER: RANKED (greyed, "Coming soon", until Identity.available()) · UNRANKED (the rooms page: host, join by code,
+  watch; links CAMPAIGN WITH A FRIEND › and ONLINE TOURNAMENT ›) · BACK.
+- EXTRAS: REPLAYS · EDITOR · ACHIEVEMENTS · BACK.
+- Buttons 10.5% of the screen wide again (fewer a page). Tests: tools/test_menu_grid.gd; pictures tools/shot_menu_scheme.gd.
+
+The OFFLINE / ONLINE scheme below is history.
+
 # The main menu in groups (job menu-groups, branch `menu-groups`)
 
 The owner, 2026-11-28: the main menu's buttons hid the cross in the painting, and there were too many of them (TUTORIAL,

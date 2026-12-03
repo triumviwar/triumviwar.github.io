@@ -35,7 +35,7 @@ func _draw() -> void:
 	for c in _box.get_children():
 		c.queue_free()
 	if _lobby() == null:
-		_box.add_child(UiStyle.heading("ONLINE", 42, UiStyle.TRIM))
+		_box.add_child(UiStyle.heading("UNRANKED", 42, UiStyle.TRIM))
 		_draw_entry()
 	else:
 		_draw_room()
@@ -149,11 +149,18 @@ func _draw_entry() -> void:
 	jrow.add_child(watch)
 	v.add_child(jrow)
 	v.add_child(code_hint)
-	if Identity.available():
-		# RANKED (docs/online_ranked.md): on our servers, Steam players only (or a test server's DEV sign-in)
-		var rk: Button = main._button("RANKED", func() -> void: main.show_ranked())
-		rk.custom_minimum_size = Vector2(0, 60)
-		v.add_child(rk)
+	# (RANKED has its own button on MULTIPLAYER since the menu scheme of 2026-12-03; the campaign together and the
+	# tournaments are hosted from their own pages: two links here so a player looking for them finds them)
+	var also := HBoxContainer.new()
+	also.add_theme_constant_override("separation", 10)
+	var camp: Button = main._button("CAMPAIGN WITH A FRIEND ›", func() -> void: main.show_campaign())
+	camp.tooltip_text = Loc.t("Co-op or versus: pick a mission, then CO-OP or VERSUS on its card.")
+	var tour: Button = main._button("ONLINE TOURNAMENT ›", func() -> void: TournamentPage.show_home(main))
+	for b: Button in [camp, tour]:
+		b.custom_minimum_size = Vector2(0, 52)
+		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		also.add_child(b)
+	v.add_child(also)
 	var back: Button = main._button("BACK", func() -> void: main.show_menu())
 	main._set_back(back)
 	back.custom_minimum_size = Vector2(240, 58)

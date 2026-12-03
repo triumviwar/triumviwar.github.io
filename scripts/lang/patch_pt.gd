@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.344": ["Novo menu principal: JOGAR, MULTIJOGADOR, EXTRAS, CONFIGURAÇÕES e SAIR. JOGAR tem Continuar, o tutorial, a campanha, escaramuça, a guerra mundial e torneios; MULTIJOGADOR tem RANQUEADA (em breve) e SEM RANKING (criar ou entrar numa sala); EXTRAS tem replays, o editor e as conquistas. Botões do menu mais largos."],
 	"0.38.343": ["Campanha: todas as unidades aparecem até o fim do Ato 2 (o Ato 3 traz só pesquisas). O Tamborileiro chega em Entre Dois Fogos (Tiago, um órfão do sertão), o Pífaro e o Gaiteiro juntam-se a ele no Cerco de Concórdia, o Grande Enrolador em O Conselho das Engrenagens, a Serpente de Latão lidera a grande surtida da cidade em Concórdia, e o Desafiante da Tempestade voa sobre o rio em Rio Abaixo. O gaiteiro de Fairleigh toca ao amanhecer no Prólogo."],
 	"0.38.342": ["O computador da Ninhada termina um jogo ganho: voadores que ele não alcança não prendem mais uma onda no seu alvo, criaturas paradas vão aos prédios inimigos ao lado, e quando está claramente à frente o exército todo, menos uma pequena guarda, vai aos salões e à produção do inimigo um após o outro. Contra o Relojoeiro e outra Ninhada; contra a Coroa joga como antes."],
 	"0.38.341": ["Guerra Mundial: o mapa é o mapa pintado do seu lado: o mapa do Rei quando você joga com a Coroa, o mapa de latão com o Relojoeiro, a carta do Naturalista com a Ninhada."],
