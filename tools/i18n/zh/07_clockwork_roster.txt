@@ -1,0 +1,358 @@
+# Simplified Chinese for tools/i18n/07_clockwork_roster.txt (see docs/more_languages.md)
+
+> Tin Militia
+zh 锡兵民团
+
+> Scrapper
+zh 拾荒者
+
+> Rail Rifleman
+zh 铁轨步枪兵
+
+> Work Car
+zh 工程车
+
+> Plate Wagon
+zh 装甲板车
+
+> Heavy Locomotive
+zh 重型机车
+
+> Carrier Car
+zh 载机车
+
+> Tesla Locomotive
+zh 特斯拉机车
+
+> Storm Engine
+zh 风暴引擎
+
+> Rail Yard
+zh 铁路场
+
+> Cheap tin spearmen, four to an order, that fight only within 7 tiles of the Line: orders to go farther are cut short at the edge of that ground, and near the Line they never run down. They climb into a Heavy Locomotive or a Storm Engine as its crew (aboard they stay wound and safe), and when they fall they feed a nearby Scrapper.
+zh 廉价的锡制长矛兵，每单四名，只在线路 7 格内作战：要求走得更远的命令会在该范围边缘截止，在线路附近他们永不停摆。他们可登上重型机车或风暴引擎担任乘员（在车上保持上弦且安全），阵亡时还能为附近的拾荒者提供材料。
+
+> A walking scrapheap with a cutting arm. Whenever anything dies near it, friend or foe, it salvages the wreck: up to 5 stacks of +10% damage and +4% speed, one stack lost every 4 s (a fallen Tin Militia counts double). It mends a little while it salvages. Strong where the dead pile up, nothing special in a quiet fight.
+zh 一堆会走的废铁，带一只切割臂。附近每有单位死亡，无论敌友，它都会回收残骸：最多 5 层，每层伤害 +10%、速度 +4%，每 4 秒失去一层（阵亡的锡兵民团算双倍）。回收时会少量自我修复。尸骸堆积处很强，平静的战斗中平平无奇。
+
+> Lightning rifle. Standing on or beside the Line (2 tiles) it reaches 30% farther and hits 30% harder, drawing on the pipe. He can ride a Troop Train (RIDE) and shoot from the carriage.
+zh 闪电步枪。站在线路上或旁边（2 格）时，借助管道，射程增加 30%，伤害增加 30%。他可以搭乘运兵列车（「搭乘」）并从车厢里射击。
+
+> A rail car with a crew of 3 Winders (4 at most) and the building crates: it replaces the Winder as the Line's builder. Pick it to BUILD (it runs along the Line to the site, crew go out and build), and the crew mend, wind and lay within 6 tiles of it, then walk back aboard. CREW OUT sends them all out, CREW IN calls them back. Lose the car and the crew are stranded, slow on their feet. Rail-bound.
+zh 一节载有 3 名上弦工（最多 4 名）和建筑箱子的轨道车：它取代上弦工成为线路的建造者。选中它「建造」（它沿线路驶向工地，乘员下车建造），乘员会在其 6 格内修理、上弦和铺设，然后走回车上。「乘员下车」让他们全部下车，「乘员上车」召回他们。失去这节车，乘员就会被困，步行很慢。限于轨道。
+
+> A moving gate: its body blocks the track across 3 tiles and enemy ground units cannot pass it (yours can). PLATES raises side shields for 6 s: wider block, and your units near it take only 40% of ranged hits. Weak to siege: cannons, mortars and heavy hitters do double damage to it. Rail-bound.
+zh 一道移动的闸门：车身横跨 3 格封住轨道，敌方地面单位无法通过（你的可以）。「装甲板」升起侧盾 6 秒：封锁范围更宽，附近你方单位受到的远程伤害仅为 40%。怕攻城：火炮、臼炮和重击单位对它造成双倍伤害。限于轨道。
+
+> Slow armoured train with a cannon turret: full damage on the rails. SET UP takes it off the rails (up to 6 tiles from the Line) as a ground battery, but then it needs Tin Militia aboard to stay steamed: with a full crew of 3 it fires at 60% power, with none it is helpless. BOARD sends the Tin Militia selected with it aboard; they stay wound and safe inside. PACK drives it back to the rails.
+zh 带炮塔的慢速装甲列车：在轨道上造成全额伤害。「架设」使其离开轨道（距线路最多 6 格），成为地面炮台，但此时需要锡兵民团在车上维持蒸汽：满员 3 人时以 60% 威力开火，无人时毫无战力。「登车」让与它一同选中的锡兵民团上车；他们在车内保持上弦且安全。「收拢」把它开回轨道。
+
+> A rail wagon with a landing deck for 2 Ornithopters (DOCK them on it). Landed flyers are healed, wound up and recharged. A landed Ornithopter can CARRY one small unit (a Winder) and DROP it elsewhere. One per team. Rail-bound.
+zh 一节带降落甲板的轨道车，可停 2 架扑翼机（让它们「停靠」）。落在上面的飞行单位会被治疗、上弦和充电。停靠的扑翼机可「运载」一个小型单位（上弦工）并在别处「放下」。每队一辆。限于轨道。
+
+> Zaps along the Line, flyers too. Its bolts jump to 2 more enemies and then along the pipe to enemies beside the Line; the more pressure under it, the harder it hits, and your constructs it passes are overcharged. Rail-bound.
+zh 沿线路放电，也能攻击飞行单位。其闪电会跳到另外 2 个敌人，再沿管道跳到线路旁的敌人；车下压力越大，伤害越高，它经过的你方构装体会进入过载。限于轨道。
+
+> Rail-bound zoning engine. THUNDER raises a big storm for 9 s up to 330 px away: it hurts and slows everything of the enemy inside. SET UP puts it off the rails (6 tiles from the Line), but then it needs Tin Militia aboard and storms at 60% damage and 70% size.
+zh 限于轨道的区域控制引擎。「雷霆」在最远 330 px 处掀起一场持续 9 秒的大风暴：伤害并减速其中所有敌方单位。「架设」使其离开轨道（距线路 6 格），但此时需要锡兵民团在车上，风暴伤害降为 60%，范围降为 70%。
+
+> Builds the rail vehicles: Work Cars, Plate Wagons, Heavy Locomotives, Carrier Cars, Tesla Locomotives and Storm Engines. They come out onto the Line beside it, so it must touch the Line (it runs at the Line's pressure). Needs an Assembly Works.
+zh 建造轨道载具：工程车、装甲板车、重型机车、载机车、特斯拉机车和风暴引擎。它们从旁边驶上线路，所以它必须接触线路（按线路的压力运转）。需要装配工坊。
+
+> CLOCKWORK LAB
+zh 发条实验室
+
+> One tap: you as the Clockwork on an open test map against a computer that never attacks, with plenty of ore, a Line, a Rail Yard and every new experimental unit and building unlocked. Spawn anything from the SANDBOX panel. For trying the experimental Clockwork roster.
+zh 一键进入：你作为发条，在开阔的测试地图上对抗一个从不进攻的电脑，矿石充足，有线路、铁路场，所有新的实验单位和建筑均已解锁。可从「沙盒」面板生成任何东西。用于试玩实验性的发条阵容。
+
+> CLOCKWORK LAB: open SANDBOX, tab CLOCK, to spawn the new units (rail vehicles land on the Line). The Rail Yard and Assembly Works train them too. The enemy never attacks.
+zh 发条实验室：打开「沙盒」的「发条」标签生成新单位（轨道载具会出现在线路上）。铁路场和装配工坊也能训练它们。敌人从不进攻。
+
+> Tap a finished piece of your Line.
+zh 点按你线路上已完成的一段。
+
+> There is a siding here already.
+zh 这里已经有一条侧线了。
+
+> A siding needs a straight piece with no joint.
+zh 侧线需要一段没有接头的直轨。
+
+> No free ground beside it for the side arm.
+zh 旁边没有空地可铺侧轨。
+
+> Too close to another siding (%d tiles apart at least).
+zh 离另一条侧线太近（至少相距 %d 格）。
+
+> Only %d %s per side.
+zh 每方只能有 %d 个%s。
+
+> It is set up already: PACK it first.
+zh 它已经架设好了：先「收拢」。
+
+> Too far from the Line (%d tiles at most).
+zh 离线路太远（最多 %d 格）。
+
+> No room to set up there.
+zh 那里没有空间架设。
+
+> The plates are up already.
+zh 装甲板已经升起。
+
+> The plates are cooling: %d s.
+zh 装甲板冷却中：%d 秒。
+
+> It must be landed on a Carrier Car.
+zh 它必须停靠在载机车上。
+
+> It carries one already.
+zh 它已经载着一个了。
+
+> No small unit beside the car.
+zh 车旁没有小型单位。
+
+> It carries nothing.
+zh 它没有载任何东西。
+
+> Recharging: %d s.
+zh 充能中：%d 秒。
+
+> Set up first (or pack onto the rails).
+zh 先架设（或收拢回轨道）。
+
+> No Tin Militia aboard: it cannot steam.
+zh 车上没有锡兵民团：无法产生蒸汽。
+
+> Aboard a machine: wound and safe.
+zh 在机器上：保持上弦且安全。
+
+> Holds ground within %d tiles of the Line.
+zh 坚守线路 %d 格内的区域。
+
+> Salvage x%d of %d: +%d%% damage, +%d%% speed, one stack lost every %d s.
+zh 回收 x%d/%d：伤害 +%d%%，速度 +%d%%，每 %d 秒失去一层。
+
+> Beside the Line: +%d%% range, +%d%% damage.
+zh 在线路旁：射程 +%d%%，伤害 +%d%%。
+
+> Too far from the Line for the bonus (+%d%% range, +%d%% damage).
+zh 离线路太远，无法获得加成（射程 +%d%%，伤害 +%d%%）。
+
+> Crew %d (%d aboard, %d out).
+zh 乘员 %d（车上 %d，车外 %d）。
+
+> Plates up for %d s: ranged hits on your units near it do %d%%.
+zh 装甲板升起 %d 秒：附近你方单位受到的远程伤害为 %d%%。
+
+> Plates cooling: %d s.
+zh 装甲板冷却中：%d 秒。
+
+> A gate across the track for enemy ground units.
+zh 对敌方地面单位封锁轨道的闸门。
+
+> On the rails. Crew %d/%d.
+zh 在轨道上。乘员 %d/%d。
+
+> SET UP. Crew %d/%d: power %d%%.
+zh 已架设。乘员 %d/%d：威力 %d%%。
+
+> Off the rails. Crew %d/%d: power %d%%.
+zh 离轨。乘员 %d/%d：威力 %d%%。
+
+> SET UP. Crew %d/%d: helpless without crew.
+zh 已架设。乘员 %d/%d：无乘员则毫无战力。
+
+> Off the rails. Crew %d/%d: helpless without crew.
+zh 离轨。乘员 %d/%d：无乘员则毫无战力。
+
+> Deck: %d of %d seats free.
+zh 甲板：%d/%d 个座位空闲。
+
+> Pressure under it: %d%%.
+zh 车下压力：%d%%。
+
+> Landed on a Carrier Car: healing, winding up, recharging.
+zh 停靠在载机车上：治疗、上弦、充电中。
+
+> Carrying a %s.
+zh 正在运载%s。
+
+> SIDING
+zh 侧线
+
+> CREW OUT
+zh 乘员下车
+
+> CREW IN
+zh 乘员上车
+
+> PLATES
+zh 装甲板
+
+> SET UP
+zh 架设
+
+> BOARD
+zh 登车
+
+> THUNDER
+zh 雷霆
+
+> DOCK
+zh 停靠
+
+> CARRY
+zh 运载
+
+> DROP
+zh 放下
+
+> Siding
+zh 侧线
+
+> Tap a straight piece of your Line to give it (or take away) a side arm where a vehicle waits for another to pass (%d ore; one every %d tiles).
+zh 点按线路的一段直轨，为它加上（或移除）一条侧轨，供载具等待会车（%d 矿石；每 %d 格一条）。
+
+> Tap a straight piece of the Line.
+zh 点按线路的一段直轨。
+
+> The crew come out and work within %d tiles of the car.
+zh 乘员下车，在车的 %d 格内工作。
+
+> They are out already.
+zh 他们已经下车了。
+
+> The crew walk back aboard.
+zh 乘员走回车上。
+
+> Side plates up for %d s.
+zh 侧装甲板升起 %d 秒。
+
+> Packing: back onto the rails.
+zh 收拢：回到轨道上。
+
+> Tap the ground (up to %d tiles from the Line) to set up. It needs Tin Militia aboard there.
+zh 点按地面（距线路最多 %d 格）进行架设。那里需要锡兵民团在车上。
+
+> %d Tin Militia climb aboard.
+zh %d 名锡兵民团登车。
+
+> Select Tin Militia with it first (they must be within their ground).
+zh 先与它一同选中锡兵民团（他们必须在自己的区域内）。
+
+> The crew climb out.
+zh 乘员下车。
+
+> Tap where the storm should break (up to %d px away).
+zh 点按风暴降临的位置（最远 %d px）。
+
+> The Carrier Car's deck is full.
+zh 载机车的甲板已满。
+
+> %d Ornithopter(s) fly to the deck.
+zh %d 架扑翼机飞往甲板。
+
+> Land on a Carrier Car first (DOCK).
+zh 先停靠到载机车上（停靠）。
+
+> A small unit climbs aboard.
+zh 一个小型单位登机。
+
+> Tap where to set it down.
+zh 点按放下的位置。
+
+> Crew out
+zh 乘员下车
+
+> Work Car: every Winder comes out and works (builds, mends, winds) near the car. Heavy Locomotive and Storm Engine: the Tin Militia aboard climb down.
+zh 工程车：所有上弦工下车，在车附近工作（建造、修理、上弦）。重型机车和风暴引擎：车上的锡兵民团下车。
+
+> Crew in
+zh 乘员上车
+
+> The Winders walk back aboard the car and wait there, safe.
+zh 上弦工走回车上，在那里安全等待。
+
+> Raise the plates
+zh 升起装甲板
+
+> Side plates go up for a few seconds: the gate widens and your units near the wagon take far less from ranged fire. Then they cool down.
+zh 侧装甲板升起几秒：闸门变宽，车旁你方单位受到的远程伤害大幅降低。之后需要冷却。
+
+> Set up off the rails
+zh 离轨架设
+
+> Drive off the Line (a few tiles at most) and set up on the ground. Without Tin Militia aboard it is helpless; with a full crew it works at reduced power.
+zh 驶离线路（最多几格）并在地面架设。车上没有锡兵民团时毫无战力；满员时以降低的威力运作。
+
+> Board
+zh 登车
+
+> The Tin Militia selected with the machine climb aboard as its crew. Aboard they are wound and safe.
+zh 与机器一同选中的锡兵民团登车成为乘员。在车上他们保持上弦且安全。
+
+> Thunder
+zh 雷霆
+
+> Raise a big thunderstorm at a spot in range: slow damage and slowed movement for the enemy inside. Then it recharges.
+zh 在射程内某处掀起一场大雷暴：对其中敌人造成缓慢伤害并减慢移动。之后需要充能。
+
+> Dock
+zh 停靠
+
+> The selected Ornithopters fly to the Carrier Car and land: they are healed, rewound and recharged there.
+zh 选中的扑翼机飞往载机车降落：在那里得到治疗、重新上弦和充电。
+
+> Carry
+zh 运载
+
+> A landed Ornithopter takes a small unit standing by the car aboard.
+zh 停靠的扑翼机把车旁站着的一个小型单位接上机。
+
+> Drop
+zh 放下
+
+> Fly to a spot and set the passenger down.
+zh 飞到某处，放下乘客。
+
+> COUPLE
+zh 挂接
+
+> UNCOUPLE
+zh 解挂
+
+> Couple
+zh 挂接
+
+> Uncouple
+zh 解挂
+
+> Hook the selected rail vehicles (and trains) into one train: the one with a Heavy Locomotive (else another locomotive) leads and waits, the others drive to its last car and hook on. Driving a vehicle into an idle one hooks it on too. A train moves as one at the speed of its slowest car and takes one order; each car keeps its job. A Heavy Locomotive shields the other cars.
+zh 把选中的轨道载具（和列车）挂成一列：有重型机车的（否则是另一辆机车）领头并等待，其他车开到其末节车厢挂上。把载具开向一辆空闲载具也会挂上。列车以最慢车厢的速度整体移动，只接受一条命令；每节车厢保留各自的工作。重型机车会掩护其他车厢。
+
+> Split the train in front of the car you tapped (the last car if you selected the whole train). The rear part becomes a train of its own. A car that dies splits the train too.
+zh 在你点按的车厢前方拆分列车（若选中整列则为末节车厢）。后半部分成为独立的列车。车厢被摧毁也会拆分列车。
+
+> Select two or more rail vehicles (or trains) to couple.
+zh 选中两辆或以上的轨道载具（或列车）进行挂接。
+
+> A train holds %d cars at most.
+zh 一列火车最多 %d 节车厢。
+
+> A vehicle could not reach the train to couple.
+zh 有载具无法到达列车进行挂接。
+
+> The selected vehicles drive to the last car and hook on.
+zh 选中的载具开到末节车厢挂上。
+
+> The train is split in front of the car you tapped (the last car if none).
+zh 列车已在你点按的车厢前方拆分（未点按则为末节车厢）。
+
+> No train selected.
+zh 未选中列车。
+
+> Train of %d, car %d (%s leads): it goes at the speed of its slowest car.
+zh %d 节列车，第 %d 节（%s 领头）：以最慢车厢的速度行进。
+
+> The Heavy Locomotive shields it: %d%% less damage.
+zh 重型机车为它提供掩护：伤害降低 %d%%。

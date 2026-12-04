@@ -105,9 +105,14 @@ func set_by_clicks() -> void:
 	await tap(row_button("narrator_rate"))     # -> 1.6
 	await wait(0.3)
 	await tab("GAMEPLAY")
-	# the Portuguese flag in the LANGUAGE row
+	# the LANGUAGE row's picker, then Português in its list
 	for b in buttons():
-		if b.tooltip_text == Loc.NATIVE["pt"]:
+		if b is LangPicker:
+			await tap(b)
+			break
+	await wait(0.3)
+	for b in buttons():
+		if String(b.name) == "Lang_pt":
 			await tap(b)
 			break
 	await wait(0.4)

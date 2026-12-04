@@ -1,0 +1,355 @@
+# Simplified Chinese for tools/i18n/campaign/d06_queen.txt (see docs/more_languages.md)
+
+> The fazenda's palisade
+zh 庄园的木栅
+
+> Linnea, your Mother, must live.
+zh 林奈娅，你的巢母，必须存活。
+
+> THE FLOOD: bring the young out of the two flooded pens up to the big pen: {in_pen} of {young_n} there. They obey only inside a keeper's green ring, so move them along with the keepers.
+zh 洪水：把幼兽从两个被淹的围栏带到大围栏：已到 {in_pen}/{young_n}。它们只在饲养员的绿色光圈内听从指挥，所以要和饲养员一起移动它们。
+
+> Young to the big pen: {in_pen} of {young_n}. Keep them in a keeper's green ring.
+zh 幼兽到大围栏：{in_pen}/{young_n}。让它们待在饲养员的绿色光圈内。
+
+> The water covers the paths in {clock:flood}.
+zh {clock:flood}后水会淹没小路。
+
+> THE MOTHERS FIGHT: kill the other two Mothers ({mothers_down} of 2 down). Your creatures obey only inside your Mother's ring: out of it, near another Mother, they go over to her. Take your Mother to the fight.
+zh 巢母之战：杀死另外两只巢母（已击倒 {mothers_down}/2）。你的生物只在你巢母的光圈内听从指挥：一旦离开，靠近其他巢母时就会投向她。带你的巢母去战斗。
+
+> Kill the other Mothers: {mothers_down} of 2. Fight inside your Mother's ring.
+zh 杀死其他巢母：{mothers_down}/2。在你巢母的光圈内战斗。
+
+> THE QUEEN: root your Mother in the big pen (ROOT on her card) and press GROW. She grows for a minute; lay eggs meanwhile.
+zh 巢后：让你的巢母在大围栏扎根（卡片上的扎根），然后按成长。她会成长一分钟；期间继续产卵。
+
+> THE FALL: lay BRUTES on the Queen's card (the Tyrant Sire rooted beside her) and break the palisade, then the big house.
+zh 陷落：在巢后的卡片上产下蛮兽（暴君父兽扎根在她身旁），攻破木栅，然后是大宅。
+
+> THE FLOOD: walk your keepers up to the big pen: the animals follow only inside a lure's ring ({in_pen} of {young_n} there).
+zh 洪水：带领饲养员走到大围栏：动物只在诱饵光圈内跟随（已到 {in_pen}/{young_n}）。
+
+> BURN THE PENS before the Queen grows: a keeper or Lindqvist stands 4 seconds in each of the big pen, the north pen and the east pen ({burned} of 3). Sleeping creatures wake 3 steps away: clear them with the guns first.
+zh 在巢后长成之前烧掉围栏：让一名饲养员或林德奎斯特在大围栏、北围栏和东围栏各站 4 秒（{burned}/3）。熟睡的生物在 3 步内会醒来：先用炮清理它们。
+
+> Burn the pens: {burned} of 3. A man stands 4 s in each.
+zh 烧掉围栏：{burned}/3。每处需一人站 4 s。
+
+> Then get Lindqvist to the canoes at the landing (Pieter too, with the stud book, if you can).
+zh 然后把林德奎斯特送到码头的独木舟上（如果可以，也带上拿着血统簿的彼得）。
+
+> The strongest Mother grows into a Queen in {clock:queen}. The Mothers are too big for muskets.
+zh 最强的巢母将在 {clock:queen}后长成巢后。巢母太大了，火枪对付不了。
+
+> The lower Amazon, the wet season 2775. The flood comes to Lindqvist's island; in the pens the Mothers fight, and the strongest grows into a Queen.
+zh 亚马孙下游，2775 年雨季。洪水漫上林德奎斯特的岛屿；围栏里巢母们相互厮杀，最强的那只长成了巢后。
+
+> The creatures on Lindqvist's island: one Mother, her Sires and the young of the stock.
+zh 林德奎斯特岛上的生物：一只巢母、她的父兽和种群中的幼兽。
+
+> The Fazenda
+zh 庄园
+
+> Lindqvist, Pieter and the keepers, with the lures, two swivel guns and the big house.
+zh 林德奎斯特、彼得和饲养员们，带着诱饵、两门回旋炮和大宅。
+
+> The Wild Mother
+zh 野生巢母
+
+> A wild Brood Mother and her pack, carried onto the island by the flood.
+zh 一只野生巢母和她的兽群，被洪水冲上了岛。
+
+> The East Pen
+zh 东围栏
+
+> Another of Lindqvist's breeding Mothers, fenced in the north-east pen, and the young round her.
+zh 林德奎斯特的另一只繁殖巢母，关在东北围栏里，周围是幼兽。
+
+> Three years after the commission the river rose higher than anyone on it could remember.
+zh 调查团来过三年后，河水涨到了河上谁都记不起的高度。
+
+> Lindqvist still tells that night as a breeding season that went wrong.
+zh 林德奎斯特至今仍把那一夜说成一个出了差错的繁殖季。
+
+> The wet season of 2775. The water came up into the cane, then into the low pens.
+zh 2775 年雨季。水先漫进甘蔗田，然后漫进低处的围栏。
+
+> I had two breeding Mothers on the island by then. I thought I was a rich man.
+zh 那时我岛上已有两只繁殖巢母。我以为自己发财了。
+
+> The first from the clutch we carried out of the station. I named her Linnea, after her dam. The second was bred from her.
+zh 第一只来自我们从研究站带出来的那窝卵。我按她母亲的名字给她取名林奈娅。第二只是她繁育出来的。
+
+> The first netted on the mountain. I named her Linnea, like the one at the station. The second bred from her.
+zh 第一只是在山上用网捕到的。我给她取名林奈娅，和研究站那只一样。第二只是她繁育出来的。
+
+> Lindqvist says he burned the pens that night. Listen to how much he burned.
+zh 林德奎斯特说那一夜他烧了围栏。听听他到底烧了多少。
+
+> The water was in the cane. Something was calling from the north shore. I sent for the torches.
+zh 水已经进了甘蔗田。北岸有什么东西在叫。我派人去拿火把。
+
+> The low pens are under water. Pieter, the keepers. Bring the stock up to the big pen. All of it.
+zh 低处的围栏淹了。彼得，叫上饲养员。把种群都带到大围栏去。全部。
+
+> Your creatures obey only inside a keeper's green ring. Select them and move them with the keepers, a little at a time.
+zh 你的生物只在饲养员的绿色光圈内听从指挥。选中它们，和饲养员一起一点一点地移动。
+
+> A deep sound comes over the water from the north-west shore. Every head in the pens turns toward it.
+zh 一声低沉的声音从西北岸越过水面传来。围栏里每颗脑袋都转向了那边。
+
+> Doctor, the ones outside the rings are walking toward it.
+zh 博士，光圈外的那些正朝那边走去。
+
+> A creature out of every ring walks toward the sound. Bring a keeper's ring back over it.
+zh 一只离开所有光圈的生物正朝声音走去。把饲养员的光圈重新罩住它。
+
+> They are all up in the big pen, Doctor. Wet, but all there.
+zh 它们都到大围栏了，博士。湿透了，但一只不少。
+
+> The water is on the paths, Doctor. We cannot wait for the rest.
+zh 水已经淹到小路了，博士。我们没法等其余的了。
+
+> The flood has carried a wild Mother onto the north-west shore, and a pack with her.
+zh 洪水把一只野生巢母冲上了西北岸，还有一群兽跟着她。
+
+> A big pack for a wild Mother. A pack off the Rio Negro, perhaps.
+zh 对野生巢母来说，这兽群可真大。也许是从内格罗河来的。
+
+> Leave the lures. Everyone to the house. Shut the gate.
+zh 扔下诱饵。所有人回宅子。关上大门。
+
+> The keepers are gone. Now your creatures follow only their own Mother: they obey inside her ring. Out of it, near another Mother, they go over to her.
+zh 饲养员们走了。现在你的生物只跟随自己的巢母：在她的光圈内听从指挥。一旦离开，靠近其他巢母时就会投向她。
+
+> Your Mother can fight. UPROOT her on her card and walk her to the fight; rooted, she only waits.
+zh 你的巢母可以战斗。在她的卡片上拔根，带她去战斗；扎根时，她只会等待。
+
+> In the north-east pen the other bred Mother breaks her fence. The young round her go with her.
+zh 东北围栏里，另一只繁殖巢母冲破了围栏。她周围的幼兽跟着她走了。
+
+> They are fighting each other, Doctor. Mother against Mother.
+zh 它们在自相残杀，博士。巢母对巢母。
+
+> Write it down, Pieter. Every hour of it. Nobody has ever seen this.
+zh 记下来，彼得。每一个钟头都记下来。从没有人见过这种事。
+
+> One of yours strayed out of your Mother's ring and has gone over to another Mother.
+zh 你的一只生物离开了巢母的光圈，投向了另一只巢母。
+
+> The wild Mother is down. Her pack wanders, and turns toward the strongest call left.
+zh 野生巢母倒下了。她的兽群四处游荡，转向剩下最强的呼唤。
+
+> The east pen's Mother is down. Her young wander, and turn toward the strongest call left.
+zh 东围栏的巢母倒下了。她的幼兽四处游荡，转向剩下最强的呼唤。
+
+> Loose creatures of the fallen Mothers come into your Mother's ring and stay.
+zh 倒下的巢母留下的散兽进入你巢母的光圈并留了下来。
+
+> One Mother is left on the island. Root her in the big pen and press GROW on her card.
+zh 岛上只剩一只巢母了。让她在大围栏扎根，然后按她卡片上的成长。
+
+> Close the shutters. Load the swivel guns. Pieter, bring the stud book down.
+zh 关上百叶窗。给回旋炮装弹。彼得，把血统簿拿下来。
+
+> Doctor, the big one in the middle is changing. She is getting bigger.
+zh 博士，中间那只大的在变。她在变大。
+
+> Keepers! To the big pen. Shoot her. Shoot her now, before it is done.
+zh 饲养员们！去大围栏。开枪打她。现在就打，趁还没完成。
+
+> She is growing. Lay eggs meanwhile, with the Sires rooted beside her.
+zh 她在成长。期间在父兽扎根在她身旁时产卵。
+
+> The flood.
+zh 洪水。
+
+> The pens.
+zh 围栏。
+
+> The Queen.
+zh 巢后。
+
+> Every animal on the island turned toward the big pen. I had no lure for that.
+zh 岛上每一只动物都转向了大围栏。我没有能对付这个的诱饵。
+
+> Every bred creature on the island turns to the Queen. Lay BRUTES on her card and break the palisade, then the big house.
+zh 岛上每一只繁育出的生物都转向了巢后。在她的卡片上产下蛮兽，攻破木栅，然后是大宅。
+
+> Pieter! The canoes. Leave everything.
+zh 彼得！独木舟。什么都别拿了。
+
+> The book, Doctor! The lure book is upstairs!
+zh 那本书，博士！诱饵手册还在楼上！
+
+> Leave it!
+zh 别管它！
+
+> The palisade is open.
+zh 木栅被攻破了。
+
+> A canoe goes down the river in the dark with two men in it.
+zh 一艘独木舟载着两个人，在黑暗中顺流而下。
+
+> A canoe goes down the river in the dark with one man in it.
+zh 一艘独木舟载着一个人，在黑暗中顺流而下。
+
+> The big house falls. The island belongs to the Queen.
+zh 大宅倒塌了。这座岛归巢后所有。
+
+> Your Mother is dead. Another will root in the big pen.
+zh 你的巢母死了。会有另一只在大围栏扎根。
+
+> Torches. We burn the pens before they settle it among themselves. Then the canoes.
+zh 火把。趁它们还没在彼此间分出胜负，烧掉围栏。然后去独木舟。
+
+> The guns first, Doctor. They are asleep in the straw, and they wake when you walk up to them.
+zh 先用炮，博士。它们在稻草里睡着，你走近时就会醒来。
+
+> A pen burns: straw, fences, the troughs.
+zh 一座围栏烧了起来：稻草、栅栏、食槽。
+
+> The big pen is burning. They will have to settle it somewhere else, and that takes time.
+zh 大围栏着火了。它们只能换个地方分胜负，那需要时间。
+
+> Enough. To the canoes, all of you.
+zh 够了。都去独木舟。
+
+> Doctor, the big one in the middle is changing. It is getting bigger.
+zh 博士，中间那只大的在变。它在变大。
+
+> Push off, Pieter. Keep to the middle of the channel.
+zh 撑开船，彼得。沿着河道中间走。
+
+> Too late. It is growing. Everything on the island is turning to it.
+zh 太迟了。它在成长。岛上的一切都在转向它。
+
+> I stood up in the canoe and looked back. The whole island was moving.
+zh 我在独木舟上站起来回头望。整座岛都在动。
+
+> Every animal I had bred was on that bank. Not one came to the lure.
+zh 我繁育的每一只动物都在那片岸上。没有一只回应诱饵。
+
+> Half my stock was on that bank. The rest lay dead in the pens.
+zh 我一半的种群在那片岸上。其余的都死在围栏里。
+
+> Few of mine were on that bank. The pens had killed most of them.
+zh 那片岸上我的兽很少。大部分都死在了围栏里。
+
+> He says the flood did it. He bred nothing. He kept animals that were made long ago to become exactly that.
+zh 他说是洪水所致。他什么也没繁育出来。他养着的动物，早在很久以前就被造出来，注定要变成那样。
+
+> The Church told him what they were. He still says they evolved.
+zh 教会告诉了他它们是什么。他至今仍说它们是演化来的。
+
+> We burned three pens and went down the river at first light. I have the stud book. I burned the rest.
+zh 我们烧了三座围栏，天一亮就顺流而下。血统簿在我手上。其余的我都烧了。
+
+> He told me he burned them. He burned three pens and ran for the canoes.
+zh 他跟我说他把它们都烧了。他烧了三座围栏，就跑向了独木舟。
+
+> My arm. Pieter, the torch.
+zh 我的胳膊。彼得，火把。
+
+> The keepers are Assembly men now, paid in sugar.
+zh 饲养员们如今都是议会的人了，拿糖作工钱。
+
+> Pieter is not on the island any more. Two keepers carry the lures on each side.
+zh 彼得已经不在岛上了。两名饲养员在两侧举着诱饵。
+
+> The Tyrant Sire beside her is the young Sire of the plateau's cages, grown.
+zh 她身旁的暴君父兽，就是高原笼子里那只小父兽，如今已经长大。
+
+> The island below Óbidos, the wet season 2775: the flood.
+zh 奥比杜斯下游的岛屿，2775 年雨季：洪水。
+
+> The Mothers in the pens.
+zh 围栏里的巢母们。
+
+> The Queen in the big pen.
+zh 大围栏里的巢后。
+
+> The canoes from the burning house.
+zh 逃离燃烧大宅的独木舟。
+
+> The lower Amazon, the wet season 2775. You are the creatures on Lindqvist's island: one Brood Mother, her two Sires and the young of the stock.
+zh 亚马孙下游，2775 年雨季。你是林德奎斯特岛上的生物：一只巢母、她的两只父兽和种群中的幼兽。
+
+> First the flood: walk the young up to the big pen inside the keepers' rings. Then the other Mothers come: kill them, keeping your creatures inside your own Mother's ring.
+zh 首先是洪水：在饲养员的光圈内把幼兽带到大围栏。然后其他巢母会来：杀死她们，同时让你的生物留在自己巢母的光圈内。
+
+> Then root her in the big pen and GROW her into the Queen, and break the fazenda.
+zh 然后让她在大围栏扎根，使她成长为巢后，并摧毁庄园。
+
+> The lower Amazon, the wet season 2775. You are Lindqvist's people on the island: Lindqvist, Pieter, the keepers and two swivel guns.
+zh 亚马孙下游，2775 年雨季。你是岛上林德奎斯特的人：林德奎斯特、彼得、饲养员们和两门回旋炮。
+
+> The Mothers in the pens are fighting. Burn three pens before the strongest grows into a Queen, then get Lindqvist to the canoes.
+zh 围栏里的巢母们在厮杀。在最强的那只长成巢后之前烧掉三座围栏，然后把林德奎斯特送上独木舟。
+
+> The fazenda fell in a night. Of the {bred_n} bred creatures on the island, {went} ended with the Queen.
+zh 庄园一夜之间陷落。岛上 {bred_n} 只繁育出的生物中，有 {went} 只最终归于巢后。
+
+> The lure book was left in the house.
+zh 诱饵手册被留在了宅子里。
+
+> The Canoes
+zh 独木舟
+
+> Lindqvist burned {burned} pens and went down the river.
+zh 林德奎斯特烧了 {burned} 座围栏，然后顺流而下。
+
+> Not on the island: the flood has drowned the ground.
+zh 不能在岛上：洪水已淹没了地面。
+
+> Not now: everything she has goes into growing. GROW her first.
+zh 现在不行：她的一切都投入到成长中了。先让她成长。
+
+> NEW: GROW TO THE THIRD STAGE. Rooted, the Mother grows once more: more eggs, faster laying, and the Brute's eggs. It takes a minute and she must stay rooted.
+zh 新研究：成长至第三阶段。扎根后，巢母会再成长一次：更多卵，产卵更快，还能产蛮兽的卵。需要一分钟，期间她必须保持扎根。
+
+> NEW: THE BRUTE. Laid by the Mother at her third stage with the Tyrant Sire rooted beside her: a huge horned beast that batters down palisades and gates.
+zh 新单位：蛮兽。由第三阶段的巢母在暴君父兽扎根于身旁时产下：一头巨大的长角野兽，能撞毁木栅和栅门。
+
+> A Brood Mother of Lindqvist's stock, three years grown, rooted in the big pen.
+zh 林德奎斯特种群中的一只巢母，已长了三年，扎根在大围栏里。
+
+> The east pen's Mother
+zh 东围栏的巢母
+
+> Another of Lindqvist's breeding Mothers, younger, fenced in the north-east pen.
+zh 林德奎斯特的另一只繁殖巢母，更年轻，关在东北围栏里。
+
+> The wild Mother
+zh 野生巢母
+
+> A wild Brood Mother carried onto the island by the flood.
+zh 一只被洪水冲上岛的野生巢母。
+
+> The Boat House at Óbidos
+zh 奥比杜斯的船屋
+
+> Lindqvist's refuge after the island: a boat house on the river at Óbidos, a few crates saved, the stud book if Pieter kept it.
+zh 林德奎斯特逃离岛屿后的避难处：奥比杜斯河边的一间船屋，几只抢救出来的箱子，若彼得保住了，还有那本血统簿。
+
+> A boat house on the river at Óbidos: wet crates, a lamp, the island's smoke far up the river.
+zh 奥比杜斯河边的一间船屋：湿透的箱子，一盏灯，远处河上游是岛上的浓烟。
+
+> The flood did it. Something in the water, something from the north shore. I bred them well.
+zh 是洪水干的。水里的什么东西，北岸来的什么东西。我把它们繁育得很好。
+
+> They fought in my pens, Mother against Mother. The one that won grew in a minute what should take a year.
+zh 它们在我的围栏里厮杀，巢母对巢母。赢的那只，一分钟就长成了本该花一年才长成的样子。
+
+> The lure book is still in the house. Whoever finds it can call them.
+zh 诱饵手册还在宅子里。谁找到它，谁就能召唤它们。
+
+> I burned three pens and the book went with me. Rome will say I burned too little.
+zh 我烧了三座围栏，那本书我带走了。罗马会说我烧得太少。
+
+> I am alone now. Pieter stayed on the island.
+zh 现在只剩我一个人了。彼得留在了岛上。
+
+> The stud book is wet through. I dried it page by page by the lamp.
+zh 血统簿湿透了。我在灯下一页一页地把它烘干。

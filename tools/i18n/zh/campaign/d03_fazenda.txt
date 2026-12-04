@@ -1,0 +1,430 @@
+# Simplified Chinese for tools/i18n/campaign/d03_fazenda.txt (see docs/more_languages.md)
+
+> The big house
+zh 大宅
+
+> The cane field
+zh 甘蔗田
+
+> Move the stock into the deep forest, north of the creek: {deep} of {young_n} there. A creature follows orders only within reach of a lure (the green rings round Lindqvist, Pieter and the keepers): walk a keeper ahead and the creatures with him.
+zh 把种群转移到小溪北边的密林里：已有{deep}/{young_n}。生物只有在诱饵范围内才听从命令（林德奎斯特、彼得和饲养员身边的绿色圆圈）：让饲养员先走，生物会跟着他。
+
+> Stock into the deep forest: {deep} of {young_n}. Keep them inside a lure's green ring.
+zh 种群转入密林：{deep}/{young_n}。让它们留在诱饵的绿圈里。
+
+> Root the young Mother in the nest clearing (marked, in the middle of the deep forest): select her and press ROOT there.
+zh 让年轻的巢母在巢穴空地（密林正中，已标出）扎根：选中她，在那里按「扎根」。
+
+> The commission's canoes land in {clock:boat}.
+zh 调查团的独木舟将在{clock:boat}后靠岸。
+
+> The Storm Sire has hatched. Root him beside the young Mother (within a few steps of her), then pick HATCHLINGS on her card: a clutch of little flyers to watch the commission from above.
+zh 风暴父兽孵出来了。让他在年轻巢母身边（几步之内）扎根，然后在她的卡片上选「幼翼龙」：一窝小飞兽，可从空中监视调查团。
+
+> Keep the stock hidden until dusk ({clock:dusk}): {found} of {young_n} found. A creature that keeps STILL is seen only up close; one that moves is seen as far as a soldier can see. Three quarters found and Rome's order is carried out.
+zh 把种群藏到黄昏（{clock:dusk}）：已被发现{found}/{young_n}。保持「静止」的生物只有近处才能看见；移动的生物在士兵视野内都会被看到。被发现四分之三，罗马的命令就会执行。
+
+> Hide the stock till dusk ({clock:dusk}): {found} of {young_n} found. Still = seen only up close.
+zh 把种群藏到黄昏（{clock:dusk}）：已被发现{found}/{young_n}。静止＝只在近处可见。
+
+> THE DINNER: walk Lindqvist to the big house's door and keep him there a moment. The magistrate and his party will dine with him for a while instead of searching.
+zh 晚宴：让林德奎斯特走到大宅门口，在那里停留片刻。法官一行会陪他用餐一段时间，而不去搜查。
+
+> A DECOY: stand a keeper (or Pieter) at the west point or the burnt chapel for a moment. He sets a lure post there, and the nearest search party goes to see what it is.
+zh 诱敌：让一名饲养员（或彼得）在西岬角或烧毁的小教堂站一会儿。他会在那里立一根诱饵桩，最近的搜查队会去看个究竟。
+
+> Keep the stock hidden through the night until the commission leaves at dawn ({clock:dawn}): {found} of {young_n} found.
+zh 整夜把种群藏好，直到调查团黎明离开（{clock:dawn}）：已被发现{found}/{young_n}。
+
+> A young one is up and going for the goats by the commission's camp. Get a lure RIGHT BESIDE it (3 steps: a keeper or Lindqvist) before it reaches them, then walk it back into the deep forest.
+zh 一只幼兽醒了，正朝调查团营地旁的山羊走去。在它到达之前，把诱饵带到它紧挨着的地方（3步内：饲养员或林德奎斯特），再把它领回密林。
+
+> Find the specimens and destroy them by Rome's order: {destroyed} destroyed, {half} needed ({found} found). Walk your parties through the forest: a sleeping creature is seen only from 3 steps, and it wakes and fights. Pale claw marks on the ground are fresh tracks.
+zh 按罗马的命令找到标本并消灭：已消灭{destroyed}，需要{half}（已发现{found}）。带你的搜查队穿过森林：沉睡的生物只在3步内可见，它会醒来反击。地上浅色的爪痕是新鲜的足迹。
+
+> Duarte Valadares must live.
+zh 杜阿尔特·瓦拉达雷斯必须活着。
+
+> The canoes leave at dawn: {clock:c_dawn}.
+zh 独木舟于黎明离开：{clock:c_dawn}。
+
+> The Island
+zh 岛
+
+> The lower Amazon, the dry season 2772. On a river island below Óbidos Lindqvist breeds the creatures Rome ordered destroyed. The Crown's commission comes up the river to search it.
+zh 亚马孙下游，2772年旱季。在奥比杜斯下游的一座河岛上，林德奎斯特繁育着罗马下令销毁的生物。王冠的调查团正溯河而上前来搜查。
+
+> The Stock
+zh 种群
+
+> Lindqvist's breeding stock on the island, and the people who keep it with the lures.
+zh 林德奎斯特岛上的繁育种群，以及用诱饵看管它们的人。
+
+> The Commission
+zh 调查团
+
+> The Crown's commission with Rome's order: Duarte Valadares, Desembargador Fonseca and their musketeers.
+zh 奉罗马之命的王冠调查团：杜阿尔特·瓦拉达雷斯、丰塞卡大法官及其火枪手。
+
+> Duarte Valadares
+zh 杜阿尔特·瓦拉达雷斯
+
+> Desembargador Fonseca
+zh 丰塞卡大法官
+
+> Lindqvist walked out of Rome with the animals the Council had ordered destroyed. He went home to his river.
+zh 林德奎斯特带着议会下令销毁的动物走出了罗马。他回到了他的河边。
+
+> Two years later I sent Valadares up that river with Rome's order in his satchel.
+zh 两年后，我派瓦拉达雷斯带着罗马的命令溯那条河而上。
+
+> An island below Óbidos. Sugar for the tax man, and behind the cane, the forest, and in the forest, my pens.
+zh 奥比杜斯下游的一座岛。甘蔗是给税吏看的，甘蔗后面是森林，森林里是我的围栏。
+
+> Rome called them abominations. I called them a new species, and I had bred every species I ever kept. I had the lures. They came to the lures.
+zh 罗马称它们为可憎之物。我称它们为一个新物种，而我养过的每一个物种都由我繁育。我有诱饵。它们会循着诱饵而来。
+
+> And among them a young Mother, out of the clutch we carried from the station. Linnea's get. Growing.
+zh 其中有一只年轻的巢母，出自我们从站里带出来的那窝卵。林奈娅的后代。正在长大。
+
+> And a young Mother we netted on the mountain. My breeding stock.
+zh 还有一只我们在山上网住的年轻巢母。我的繁育母兽。
+
+> Valadares wrote me a report from that island. It is the only honest account of it I have.
+zh 瓦拉达雷斯从那座岛上给我写了一份报告。那是我手头唯一诚实的记录。
+
+> We came up the river at first light. Sugar on the banks, a white house, a doctor at the landing with his hat in his hand.
+zh 我们在拂晓时溯河而上。岸上是甘蔗，一座白房子，一位医生手捧帽子站在码头上。
+
+> Pieter! A boat on the river, below the point. The Crown's flag. Get them out of the old pens. All of them. Into the forest, now.
+zh 彼得！河上有船，就在岬角下游。王冠的旗。把它们从旧围栏里赶出来。全部。进森林，快。
+
+> They follow the lures, Doctor, nothing else. The keepers go first, and the animals stay inside the ring. Out of it they wander.
+zh 它们只跟着诱饵走，博士，别的都不管。饲养员走在前面，动物待在圈里。出了圈它们就乱跑。
+
+> Over the creek by a ford, then up the paths to the clearings. The young Mother roots best in the nest clearing, in the middle.
+zh 从浅滩过小溪，再沿小路上到空地。年轻巢母最好在正中的巢穴空地扎根。
+
+> A creature out of every lure's reach goes its own way. Bring a keeper to it.
+zh 任何诱饵都够不着的生物会自己乱走。派个饲养员过去。
+
+> The young Mother settles in the nest clearing.
+zh 年轻的巢母在巢穴空地安顿下来。
+
+> The big egg. It is cracking. Pieter, the book. Write the hour.
+zh 那颗大卵。它在裂开。彼得，本子。记下时辰。
+
+> Wings. A Storm Sire. The first one ever bred by a man. Root him by her, and she will lay for him.
+zh 翅膀。一只风暴父兽。第一只由人繁育出来的。让他在她身边扎根，她就会为他产卵。
+
+> Hatchlings. They will sit in the canopy and watch the river for me. Nobody looks up at a bird.
+zh 幼翼龙。它们会蹲在树冠上替我盯着河面。没人会抬头看一只鸟。
+
+> They are all in the forest, Doctor. Quiet. I can hear the oars.
+zh 它们都进森林了，博士。安静。我听见桨声了。
+
+> The canoes are rounding the point, Doctor. Not long now.
+zh 独木舟正在绕过岬角，博士。快到了。
+
+> The commission lands: musketeers in purple, a magistrate in black, and a man with a map case who looks at the ground before he looks at the house.
+zh 调查团登岸：身着紫衣的火枪手，一位黑袍法官，还有一个背着地图筒的人，他先看地面，再看房子。
+
+> Doctor Lindqvist. I carry an order of the Holy See and of His Majesty. You know its contents.
+zh 林德奎斯特博士。我奉圣座与国王陛下之命而来。命令的内容你是知道的。
+
+> Sugar, Desembargador. Sugar and a few goats. Search what you like.
+zh 甘蔗，大法官。甘蔗和几只山羊。您随便搜。
+
+> I have seen what you keep, Doctor. On the mountain. I will know its prints.
+zh 我在山上见过你养的东西，博士。它的脚印我认得。
+
+> I do not know what I am looking for, Doctor. So I will look at everything.
+zh 我不知道自己要找什么，博士。所以我什么都要看。
+
+> Keep them still, Doctor. A soldier sees what moves. The rest is just forest to him.
+zh 让它们别动，博士。士兵只看得见会动的东西。其余的在他眼里不过是森林。
+
+> The Desembargador has come a long way. He will be hungry. I will ask him to dine.
+zh 大法官远道而来，想必饿了。我去请他用餐。
+
+> Dinner? Well. The search can spare its magistrate for an hour. Sergeant, your men with me.
+zh 用餐？好吧。搜查可以暂时少一位法官一小时。中士，你的人跟我来。
+
+> Go and eat, Desembargador. I am not hungry.
+zh 去吃吧，大法官。我不饿。
+
+> A fine table, Doctor. Now. Back to work, men.
+zh 好一桌菜，博士。好了。都回去干活。
+
+> A lure post at the west point, or at the old chapel, and they will go and look at it. Men always go and look.
+zh 在西岬角或旧教堂立一根诱饵桩，他们就会去看。人总会去看的。
+
+> A lure post set. A search party turns off its road to see what it is.
+zh 诱饵桩已立好。一支搜查队离开了原路，去看个究竟。
+
+> A search party is coming near a pen. Keep them still, or move them away under a lure.
+zh 一支搜查队正接近一处围栏。让它们别动，或者用诱饵把它们带走。
+
+> Found. They have seen one of the stock. Get it away under a lure before they shoot it.
+zh 被发现了。他们看见了一只。趁他们开枪前用诱饵把它带走。
+
+> The riders have crossed the creek at the west ford, Doctor. They are going up the paths now.
+zh 骑手已从西边浅滩渡过小溪，博士。他们正沿小路上来。
+
+> Everything on this island walks from the middle out. We look in the middle.
+zh 这岛上的一切都是从中间往外走的。我们就搜中间。
+
+> Fresh prints. Three toes, a dragged claw. This way.
+zh 新鲜的脚印。三趾，拖着一只爪。往这边。
+
+> There. You see it? Sugar and goats, the Doctor said.
+zh 那里。看见了吗？博士说只有甘蔗和山羊。
+
+> No. Not that one. Pieter, move them. Move the others.
+zh 不。别是那只。彼得，把它们挪走。把其他的挪走。
+
+> They have found half of them, Doctor. If they find many more, they will burn the pens and the house with them.
+zh 他们已经找到一半了，博士。要是再找到更多，他们会把围栏连同房子一起烧掉。
+
+> The light is going. They will not search the forest in the dark.
+zh 天快黑了。他们不会在黑暗里搜森林。
+
+> Night. The commission camps at the landing to leave at dawn. Fires, a guard, the goats penned by the boats.
+zh 夜。调查团在码头扎营，准备黎明离开。篝火、哨兵，山羊圈在船边。
+
+> Doctor! One of the young is up. It smells the goats. It is going for the camp!
+zh 博士！有一只幼兽醒了。它闻到了山羊。它朝营地去了！
+
+> A lure under its nose, right under it, or it will not turn. If it reaches those goats they will see everything.
+zh 把诱饵送到它鼻子底下，就在正底下，否则它不会回头。要是它冲到山羊那儿，他们就全看见了。
+
+> Got it. Easy now. Back to the forest, slowly.
+zh 抓住了。慢点。慢慢回森林去。
+
+> It is back in the forest, Doctor. It is lying down.
+zh 它回到森林了，博士。它趴下了。
+
+> The young one is among the goats. A sentry fires; the camp is up with torches; the forest is full of eyes.
+zh 幼兽闯进了羊群。一名哨兵开枪；营地举着火把起来了；森林里满是眼睛。
+
+> Torches! Into the forest, all of you! Now we know where they are.
+zh 火把！所有人，进森林！现在我们知道它们在哪儿了。
+
+> They have found nearly all of them, Doctor. They are bringing the pitch for the pens.
+zh 他们几乎全找到了，博士。他们正把沥青运去烧围栏。
+
+> Dawn. The commission walks down to its canoes.
+zh 黎明。调查团走向他们的独木舟。
+
+> We found what we found, Doctor. It will all be in my report, and in Rome.
+zh 我们找到了该找到的，博士。一切都会写进我的报告，送到罗马。
+
+> You did not breed them, Doctor. Nobody breeds a thing like that. Somebody made it, long ago, and it is still being made.
+zh 它们不是你繁育出来的，博士。没人能繁育出那样的东西。那是很久以前有人造出来的，而且至今还在被造出来。
+
+> Superstition. They evolved. Everything evolves.
+zh 迷信。它们是演化来的。万物皆演化。
+
+> Three parties, Desembargador: the west paths, the middle and the east. The riders take the fields. I follow the prints.
+zh 分三队，大法官：西边小路、中路和东路。骑手搜田地。我跟着脚印走。
+
+> They sleep in the clearings in the day. Walk close, and have your muskets ready: a sleeping one sees you at three steps.
+zh 它们白天在空地里睡觉。靠近时把火枪备好：沉睡的那些在三步内就会发现你。
+
+> Pale claw marks on the ground are fresh prints. They lead to the ones that walk.
+zh 地上浅色的爪痕是新鲜的脚印。顺着它们能找到在走动的那些。
+
+> The Doctor asks me to dine. I will go, Valadares. Somebody must watch the man himself.
+zh 博士请我用餐。我去，瓦拉达雷斯。总得有人盯着这个人本身。
+
+> Night. They will move in the dark: watch the camp and the goats.
+zh 夜。它们会在黑暗中行动：盯住营地和山羊。
+
+> Enough. Burn the pens. Write it down, Desembargador: we found them.
+zh 够了。烧掉围栏。记下来，大法官：我们找到它们了。
+
+> Dawn, and the canoes. We found too little. He will say we found nothing.
+zh 黎明了，独木舟也来了。我们找到的太少。他会说我们什么也没找到。
+
+> A specimen found. It wakes.
+zh 发现一只标本。它醒了。
+
+> They left at dawn. The Desembargador wrote his report. Valadares wrote another.
+zh 他们黎明时走了。大法官写了他的报告。瓦拉达雷斯写了另一份。
+
+> They found nothing. Nothing. I stood at the landing and waved my hat.
+zh 他们什么也没找到。什么也没有。我站在码头上挥着帽子。
+
+> They found some, and burned what they found. The rest lay in the forest and did not move.
+zh 他们找到了一些，把找到的都烧了。其余的躺在森林里一动不动。
+
+> They found most of them. I watched the pens burn from the house. I kept what was left.
+zh 他们找到了大部分。我在房子里看着围栏燃烧。剩下的我留住了。
+
+> And the Storm Sire flew over the canopy every evening after, and came back to the lure.
+zh 从那以后，风暴父兽每天傍晚都会飞过树冠，然后回到诱饵旁。
+
+> He tells it as if he won. Valadares found enough on that island to know what it was, and he wrote it down.
+zh 他讲得好像自己赢了。瓦拉达雷斯在那座岛上找到的东西足以让他明白那是什么，他也写了下来。
+
+> And Lindqvist still believes the thing evolved. The Church told him what it was. He did not listen then either.
+zh 而林德奎斯特至今仍相信那东西是演化来的。教会告诉过他那是什么。那时他也没听。
+
+> We burned the pens we found. The Doctor stood at the landing with his hat in his hand, and did not look at the smoke.
+zh 我们烧掉了找到的围栏。博士手捧帽子站在码头上，没有看那股烟。
+
+> Lindqvist told me Valadares came away with nothing. Valadares' report is on my desk. It runs to forty pages.
+zh 林德奎斯特对我说瓦拉达雷斯空手而归。瓦拉达雷斯的报告就在我桌上。足足四十页。
+
+> We left at dawn with half a report. I knew they were there. I could smell them.
+zh 我们黎明时带着半份报告离开。我知道它们在那里。我闻得到。
+
+> The commission has found the stock. By Rome's order the pens are burned.
+zh 调查团找到了种群。奉罗马之命，围栏被焚毁。
+
+> My leg. Pieter, the lures. Keep them together.
+zh 我的腿。彼得，诱饵。让它们待在一起。
+
+> Lindqvist's guards are Assembly men now, paid in sugar.
+zh 林德奎斯特的守卫如今是议会的人，用糖当工钱。
+
+> Pieter did not come back from the mountain. Two keepers carry the lures.
+zh 彼得没能从山上回来。由两名饲养员拿着诱饵。
+
+> An island below Óbidos, the dry season 2772: the fazenda.
+zh 奥比杜斯下游的一座岛，2772年旱季：庄园。
+
+> The pens in the forest, and the lure.
+zh 森林里的围栏，还有诱饵。
+
+> The Crown's commission lands.
+zh 王冠的调查团登岸了。
+
+> The Storm Sire over the canopy.
+zh 树冠上空的风暴父兽。
+
+> The lower Amazon, the dry season 2772. You are Lindqvist's breeding stock on his island, and the people who keep it with the lures.
+zh 亚马孙下游，2772年旱季。你是林德奎斯特岛上的繁育种群，以及用诱饵看管它们的人。
+
+> The creatures obey only near a lure. Walk them from the old pens into the deep forest before the Crown's commission lands, then keep them still and hidden until it leaves at dawn.
+zh 生物只在诱饵附近听令。在王冠调查团登岸前，把它们从旧围栏带进密林，然后让它们保持静止、藏好，直到调查团黎明离开。
+
+> Nothing bites while the commission is on the island. If it finds three quarters of the stock, Rome's order is carried out.
+zh 调查团在岛上时，任何生物都不咬人。若种群被发现四分之三，罗马的命令就会执行。
+
+> The lower Amazon, the dry season 2772. You are the Crown's commission: Duarte Valadares, Desembargador Fonseca and their musketeers, with Rome's order.
+zh 亚马孙下游，2772年旱季。你是王冠的调查团：杜阿尔特·瓦拉达雷斯、丰塞卡大法官及其火枪手，奉罗马之命而来。
+
+> Search the island. Find the specimens Lindqvist hides in the forest and destroy half of them before your canoes leave at dawn. Valadares must live.
+zh 搜查这座岛。找到林德奎斯特藏在森林里的标本，在你的独木舟黎明离开前消灭其中一半。瓦拉达雷斯必须活着。
+
+> The commission left at dawn. It found {found} of the {young_n} young; {unfound} were never found.
+zh 调查团黎明时离开了。{young_n}只幼兽中被找到{found}只；{unfound}只始终未被发现。
+
+> The Storm Sire hatched on the island.
+zh 风暴父兽在岛上孵化了。
+
+> The magistrate dined at the big house.
+zh 法官在大宅用了餐。
+
+> Found
+zh 已发现
+
+> The commission found {found} specimens and destroyed {destroyed} by Rome's order.
+zh 调查团找到了{found}只标本，并奉罗马之命消灭了{destroyed}只。
+
+> Not on the island: Lindqvist breeds only from his stock.
+zh 不在岛上：林德奎斯特只用自己的种群繁育。
+
+> NEW: THE STORM SIRE. A flying father: up, he flies and dives to bite; ROOTED beside the Mother he lands, and she lays the eggs of his line.
+zh 新：风暴父兽。会飞的父兽：起飞时他飞行并俯冲撕咬；在巢母身边「扎根」后他会落地，她便产下他这一系的卵。
+
+> NEW: THE HATCHLINGS. Pick them on the Mother's card while the Storm Sire is rooted by her: little flyers, two to an egg. They bite only flyers, but they see far over the forest.
+zh 新：幼翼龙。风暴父兽在巢母身边扎根时，在她的卡片上选取：小型飞行单位，一卵两只。它们只咬飞行单位，但能看清森林远处。
+
+> The young Mother
+zh 年轻的巢母
+
+> A young Brood Mother of Lindqvist's stock, not yet grown: his breeding animal.
+zh 林德奎斯特种群中一只尚未长成的年轻巢母：他的繁育母兽。
+
+> Keeper
+zh 饲养员
+
+> One of Lindqvist's keepers, a musket on his back and a brass lure on a chain.
+zh 林德奎斯特的一名饲养员，背着火枪，链子上挂着黄铜诱饵。
+
+> Assembly guard
+zh 议会守卫
+
+> A Free Assembly man hired to guard the fazenda after Paris: he asks no questions.
+zh 巴黎之后被雇来看守庄园的自由议会成员：他从不多问。
+
+> The commission's magistrate, a judge of the Relação, with Rome's order.
+zh 调查团的法官，高等法院的一名法官，持有罗马的命令。
+
+> Lindqvist's fazenda
+zh 林德奎斯特的庄园
+
+> The island
+zh 岛
+
+> Dry season 2772
+zh 2772年旱季
+
+> Lindqvist breeds the specimens on an island below Óbidos, against Rome's verdict.
+zh 林德奎斯特违抗罗马的裁决，在奥比杜斯下游的一座岛上繁育标本。
+
+> The commission searched the island and found nothing of what Lindqvist keeps.
+zh 调查团搜查了这座岛，没找到林德奎斯特所养的任何东西。
+
+> The commission found some of Lindqvist's stock and burned it; the rest was never found.
+zh 调查团找到并烧毁了林德奎斯特的部分种群；其余的始终未被发现。
+
+> The commission found most of Lindqvist's stock and burned the pens.
+zh 调查团找到了林德奎斯特的大部分种群，并烧毁了围栏。
+
+> Young never found on the island: %s.
+zh 岛上始终未被发现的幼兽：%s。
+
+> A Storm Sire hatched on the island: the first bred by a man.
+zh 一只风暴父兽在岛上孵化：第一只由人繁育的。
+
+> Valadares' commission destroyed half of Lindqvist's stock.
+zh 瓦拉达雷斯的调查团消灭了林德奎斯特一半的种群。
+
+> The Fazenda's Study
+zh 庄园书房
+
+> Lindqvist's study in the big house on the island: jars, the stud book, a window on the forest where the pens are.
+zh 林德奎斯特在岛上大宅里的书房：罐子、血统簿，窗外是围栏所在的森林。
+
+> The fazenda's study on the island below Óbidos: the stud book open on the desk, the forest dark in the window.
+zh 奥比杜斯下游岛上的庄园书房：血统簿摊在桌上，窗外的森林一片漆黑。
+
+> The commission has gone down the river. I wrote the Storm Sire's hatching hour in the book myself.
+zh 调查团已顺河而下。风暴父兽孵化的时辰，是我亲手写进本子的。
+
+> Rome calls it a monster. I call it a breed, the first of its line. Every breed needs patience and a good fence.
+zh 罗马称它为怪物。我称它为一个品种，这一系的头一个。每个品种都需要耐心和一道好篱笆。
+
+> Valadares said it was made, not born. A Crown man's superstition. Everything that lives was born.
+zh 瓦拉达雷斯说它是造出来的，不是生出来的。王冠中人的迷信。凡是活着的，都是生出来的。
+
+> They burned the pens they found. I count the ones that are left every morning. The stud book is thinner.
+zh 他们烧掉了找到的围栏。我每天早上清点剩下的。血统簿薄了。
+
+> Valadares found half of them and burned them. He wrote that he could smell the rest.
+zh 瓦拉达雷斯找到一半并烧掉了。他写道，他闻得到其余的。
+
+> The Storm Sire's hour is in the stud book in my hand. The Doctor checks it twice.
+zh 风暴父兽的时辰写在我手中的血统簿里。博士要核对两遍。
+
+> I paddled the commission down to Óbidos. The judge slept. Senhor Valadares did not.
+zh 我划船送调查团下到奥比杜斯。法官睡了。瓦拉达雷斯先生没睡。
+
+> The cages stand empty in the store. The animals are on the island now, in the forest.
+zh 笼子空空地立在仓库里。动物们如今在岛上，在森林里。
+
+> I searched his island for the Crown. I found enough to know, and not enough to end it.
+zh 我替王冠搜查了他的岛。我找到的足以让我明白，却不足以了结此事。

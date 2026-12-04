@@ -1,0 +1,130 @@
+# Simplified Chinese for tools/i18n/70_brass_serpent.txt (see docs/more_languages.md)
+
+> Brass Serpent
+zh 黄铜巨蛇
+
+> Small Gear
+zh 小齿轮
+
+> Big Gear
+zh 大齿轮
+
+> A long serpent of linked brass gears with a biting head. Its gears are its body: few or small gears make it fast, with quick, light bites and little health; many or big gears make it tougher and its bites heavier, but slower. Damage breaks gears off its tail (shorter, faster, weaker; the broken gear lies as a wreck a Great Winder can sweep). The Heavy Works builds gears: COLLECT GEARS sends it back to pick them up, GROW has a Winder carry one out to it. Your Clockwork units standing on its body wind up as on the gear field; enemies crossing it are slowed. LINK two or more Serpents into a HYDRA (a head each, the gears pooled); UNLINK splits it. Made at the Heavy Works (once an Escapement works). Costs Tension.
+zh 一条由相连的黄铜齿轮组成的长蛇，头部会撕咬。齿轮就是它的身体：齿轮少或小，它就快，撕咬迅速而轻，生命值低；齿轮多或大，它就更结实、撕咬更重，但更慢。受到伤害会让尾部齿轮脱落（变得更短、更快、更弱；脱落的齿轮作为残骸留在地上，巨型上弦机可以清扫）。重工坊制造齿轮：“收集齿轮”让它回去取，“成长”让一名上弦工把齿轮送到它那里。站在它身上的发条单位会像在齿轮场上一样上弦；穿过它身体的敌人会被减速。“连接”可把两条或更多巨蛇连成九头蛇（每条一个头，齿轮共用）；“断开”可将其拆分。在重工坊制造（擒纵器运转后）。消耗张力。
+
+> A small brass gear for a Brass Serpent: +25 health, and it keeps the Serpent quick. Stored at the Heavy Works until a Serpent collects it or a Winder carries it out.
+zh 供黄铜巨蛇使用的小黄铜齿轮：+25生命值，并让巨蛇保持敏捷。存放在重工坊，直到巨蛇来收集或上弦工送出。
+
+> A big brass gear for a Brass Serpent: +55 health and heavier bites, but the Serpent gets slower. Stored at the Heavy Works until a Serpent collects it or a Winder carries it out. Costs Tension.
+zh 供黄铜巨蛇使用的大黄铜齿轮：+55生命值，撕咬更重，但巨蛇会变慢。存放在重工坊，直到巨蛇来收集或上弦工送出。消耗张力。
+
+> Gear serpent: more gears, tougher bites but slower. LINK makes a HYDRA.
+zh 齿轮巨蛇：齿轮越多，撕咬越强，但越慢。“连接”可组成九头蛇。
+
+> A small gear for a Brass Serpent: health, and it stays quick.
+zh 供黄铜巨蛇使用的小齿轮：增加生命值，并保持敏捷。
+
+> A big gear for a Brass Serpent: more health and bite, but slower.
+zh 供黄铜巨蛇使用的大齿轮：更多生命值和撕咬力，但更慢。
+
+> Makes Pendulums, Ballistas, Great Winders, Serpents and their gears.
+zh 制造钟摆、弩炮、巨型上弦机、巨蛇及其齿轮。
+
+> The yard of the heavy machines: under its gantry crane it assembles Pendulums, Spring Ballistas, Great Winders and Brass Serpents (and builds the Serpents' gears into its store), and you can watch each one rise in the bay. It sits on a BIG gear only (slow and strong: the heavy torque), and everything it makes costs Tension, so it needs a Mainspring anywhere in its gear network (Tension flows through every meshed ring), else it stands idle (NEEDS MAINSPRING). Needs a working Escapement.
+zh 重型机械的工场：在龙门吊下组装钟摆、弹簧弩炮、巨型上弦机和黄铜巨蛇（并为巨蛇制造齿轮存入库中），你可以看着每台机器在工位上升起。它只能建在大齿轮上（慢而有力：重扭矩），而且它制造的一切都消耗张力，所以它的齿轮网络中必须有一座主发条（张力沿每个啮合的齿轮环流动），否则会停工（需要主发条）。需要一座运转中的擒纵器。
+
+> COLLECT
+zh 收集
+
+> LINK
+zh 连接
+
+> UNLINK
+zh 断开
+
+> Collect gears
+zh 收集齿轮
+
+> Grow
+zh 成长
+
+> Link into a Hydra
+zh 连接成九头蛇
+
+> Unlink
+zh 断开
+
+> The Serpent goes back to the nearest Heavy Works with gears in store and takes as many as fit (big ones first): more health and heavier bites, but slower. Right-click a Heavy Works to pick one.
+zh 巨蛇返回最近的、库中有齿轮的重工坊，尽量装满（先装大齿轮）：生命值更多、撕咬更重，但更慢。右键点击一座重工坊可指定。
+
+> The nearest free Winder fetches a gear from a Heavy Works' store and carries it out to the Serpent, wherever it is. (A Winder's right-click on a Serpent at full health does the same.)
+zh 最近的空闲上弦工从重工坊库中取出一个齿轮，送到巨蛇所在之处。（上弦工右键点击满生命值的巨蛇也有同样效果。）
+
+> The selected Serpents crawl together and join into one HYDRA: one body, a head each (at most %d), the gears pooled; every head bites on its own. Right-click one of your Serpents with others selected to link them to it.
+zh 选中的巨蛇爬到一起，合成一条九头蛇：一个身体，每条一个头（最多%d个），齿轮共用；每个头各自撕咬。选中其他巨蛇后右键点击你的一条巨蛇，可将它们连接到它身上。
+
+> The Hydra splits back into Serpents of one head each, its gears shared out between them.
+zh 九头蛇拆分回单头巨蛇，齿轮在它们之间分配。
+
+> %d small + %d big gears (of %d) · bites %d every %.1f s · speed %d
+zh %d小 + %d大齿轮（上限%d） · 撕咬%d，每%.1f秒 · 速度%d
+
+> HYDRA of %d heads: %d small + %d big gears (of %d) · each head bites %d every %.1f s · speed %d
+zh %d头九头蛇：%d小 + %d大齿轮（上限%d） · 每个头撕咬%d，每%.1f秒 · 速度%d
+
+> Gear store: %d small, %d big (of %d).
+zh 齿轮库存：%d小，%d大（上限%d）。
+
+> The gear store is full (%d gears).
+zh 齿轮库已满（%d个齿轮）。
+
+> It has all the gears it can carry (%d).
+zh 它已携带最多的齿轮（%d个）。
+
+> Not enough supply for another gear.
+zh 补给不足，无法再添齿轮。
+
+> No Heavy Works has gears in store.
+zh 没有重工坊存有齿轮。
+
+> No free Winder to carry a gear.
+zh 没有空闲的上弦工来运送齿轮。
+
+> Pick two or more Brass Serpents to link.
+zh 选中两条或更多黄铜巨蛇才能连接。
+
+> A Hydra has at most %d heads.
+zh 九头蛇最多%d个头。
+
+> HYDRA: %d heads
+zh 九头蛇：%d个头
+
+> -1 gear
+zh -1齿轮
+
+> -%d gears
+zh -%d齿轮
+
+> +1 gear
+zh +1齿轮
+
+> +%d gears
+zh +%d齿轮
+
+> no gears taken
+zh 未取得齿轮
+
+> +1 small gear
+zh +1小齿轮
+
+> +1 big gear
+zh +1大齿轮
+
+> %s builds a Brass Serpent at its Heavy Works.
+zh %s在重工坊建造了一条黄铜巨蛇。
+
+> %s's Winder carries a gear out to its Brass Serpent.
+zh %s的上弦工把一个齿轮送给它的黄铜巨蛇。
+
+> %s links two Brass Serpents into a Hydra!
+zh %s把两条黄铜巨蛇连成了九头蛇！

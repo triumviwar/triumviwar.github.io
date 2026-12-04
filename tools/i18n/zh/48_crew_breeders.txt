@@ -1,0 +1,37 @@
+# Simplified Chinese for tools/i18n/48_crew_breeders.txt (see docs/more_languages.md)
+
+> + WORKER
+zh + 工人
+
+> - WORKER
+zh - 工人
+
+> + Worker
+zh + 工人
+
+> - Worker
+zh - 工人
+
+> One more worker comes to work here: an idle one first, else the nearest one taken from the least important job (a Farm before a Powder Mill, haulers last).
+zh 多派一名工人到这里工作：优先空闲工人，否则从最不重要的岗位上调来最近的一名（农场先于火药磨坊，运马工最后）。
+
+> One of its workers leaves for another job with room (a different kind of post first).
+zh 这里的一名工人离开，去另一个有空位的岗位（优先不同类型的岗位）。
+
+> It takes no workers.
+zh 这里不需要工人。
+
+> It has all its workers.
+zh 工人已满。
+
+> Its ground is spent: work fresh land.
+zh 这里的地力已耗尽：去开垦新地。
+
+> No worker to spare: train more.
+zh 没有可调的工人：训练更多。
+
+> Nobody works here.
+zh 没有人在这里工作。
+
+> No other work with room for him.
+zh 没有其他有空位的岗位可去。

@@ -1,0 +1,16 @@
+# Simplified Chinese for tools/i18n/45_wall_drag.txt (see docs/more_languages.md)
+
+> Click where the wall starts (drag: straight or diagonal)
+zh 点击城墙起点（拖动：直线或斜线）
+
+> Click where it ends (Shift-click: a corner)
+zh 点击终点（Shift+点击：转角）
+
+> Shift-click: another corner; let go of Shift or click to lay it
+zh Shift+点击：再加一个转角；松开 Shift 或点击即可铺设
+
+> %d pieces: %d gold
+zh %d 段：%d 金币
+
+> 1 piece: %d gold
+zh 1 段：%d 金币

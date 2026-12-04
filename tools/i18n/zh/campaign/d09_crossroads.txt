@@ -1,0 +1,559 @@
+# Simplified Chinese for tools/i18n/campaign/d09_crossroads.txt (see docs/more_languages.md)
+
+> The army's quarters
+zh 军队营房
+
+> The fort's magazine
+zh 要塞弹药库
+
+> The fort's chapel
+zh 要塞礼拜堂
+
+> The fort's barracks
+zh 要塞兵营
+
+> The fort's armoury
+zh 要塞军械库
+
+> The fort's foundry
+zh 要塞铸炮厂
+
+> The fort's horse lines
+zh 要塞马厩
+
+> Fort Constantine's palisade
+zh 君士坦丁堡垒的木栅
+
+> Fort Constantine's magazine must stand.
+zh 君士坦丁堡垒的弹药库必须屹立不倒。
+
+> THE ROAD: march the army west along the road to Fort Constantine on the São Francisco. There is no Mill on the road: your powder is in the two wagons.
+zh 行军：率军沿大路向西，前往圣弗朗西斯科河畔的君士坦丁堡垒。路上没有火药磨坊：你的火药都在两辆车上。
+
+> March west to Fort Constantine. Your powder is in the wagons.
+zh 向西行军至君士坦丁堡垒。你的火药在车上。
+
+> The fort holds out for {clock:fort}.
+zh 要塞还能坚持 {clock:fort}。
+
+> THE PEOPLE OF THE ROAD: the two villages' people join the column when your men reach them, and follow Father Tomasz. Keep him with the army, and the Drummer beside them: alone they walk slowly. In the fort {in_fort} of {people_n}.
+zh 沿途百姓：你的士兵到达两个村庄后，村民会加入队伍并跟随托马什神父。让他留在军中，鼓手也要在他们身边：单独行动时他们走得很慢。已入要塞 {in_fort} / {people_n}。
+
+> The villagers follow Father Tomasz: in the fort {in_fort} of {people_n}.
+zh 村民跟随托马什神父：已入要塞 {in_fort} / {people_n}。
+
+> Shoot down the brass owls before they reach the powder wagons.
+zh 在黄铜猫头鹰飞到火药车之前把它们击落。
+
+> THE FORT: drive both off: the creatures at the north gate, the machines at the south gate. Split your guns. Round the fort: {siege_left}.
+zh 要塞：把两方都击退：北栅门是生物，南栅门是机器。分开你的炮。要塞周围：{siege_left}。
+
+> Drive both off the fort: north gate the creatures, south gate the machines ({siege_left} left).
+zh 把两方都从要塞击退：北栅门是生物，南栅门是机器（剩余 {siege_left}）。
+
+> Dusk in {clock:siege}.
+zh {clock:siege} 后入夜。
+
+> THE NIGHT: the fire you did not choose strikes the fort first. Hold it until dawn. The fort's Barracks and Foundry are yours: train what the pay chest allows.
+zh 夜晚：你没有选择的那团火最先袭击了要塞。坚守到黎明。要塞的兵营和铸炮厂归你使用：军饷箱允许多少就训练多少。
+
+> Hold the fort until dawn.
+zh 坚守要塞到黎明。
+
+> THE RAID: break Fort Constantine's magazine (in the fort's middle) before dawn. More of the swarm comes over the north ford as the day goes.
+zh 突袭：在黎明前摧毁君士坦丁堡垒的弹药库（位于要塞中央）。随着时间推移，会有更多兽群越过北边的渡口。
+
+> Break the fort's magazine before dawn.
+zh 在黎明前摧毁要塞的弹药库。
+
+> THE RAID: break Fort Constantine's magazine (in the fort's middle) before dawn. More machines come over the south ford as the day goes; they are wound for the road.
+zh 突袭：在黎明前摧毁君士坦丁堡垒的弹药库（位于要塞中央）。随着时间推移，会有更多机器越过南边的渡口；它们已为行军上紧了发条。
+
+> The sertão, the dry season 2780. The army of Brazil marches to the fort at the crossroads of the São Francisco, and both fires find it. The Crown chooses which to fight first.
+zh 腹地荒原，2780年旱季。巴西军团开往圣弗朗西斯科河十字路口的要塞，两团火都找上了它。王冠要选择先与哪一方作战。
+
+> The Army of Brazil
+zh 巴西军团
+
+> General Ruggieri, Father Tomasz and the Crown's army of Brazil on the road to the São Francisco; the fort's garrison.
+zh 鲁杰里将军、托马什神父和王冠的巴西军团正在前往圣弗朗西斯科河的路上；以及要塞的守军。
+
+> The creatures out of the north-west, far from their rivers: Raptors, Spitters, flyers.
+zh 来自西北、远离河流的生物：迅猛兽、喷吐兽、飞行单位。
+
+> The Machines
+zh 机器
+
+> The city's machines on the highlands' road from the south-west: Clock Soldiers, Springers, brass birds.
+zh 沿高地大路从西南而来的城市机器：发条兵、弹跳兵、黄铜鸟。
+
+> General Ruggieri
+zh 鲁杰里将军
+
+> Major Teixeira
+zh 特谢拉少校
+
+> Sergeant Hollins
+zh 霍林斯中士
+
+> Tiago
+zh 蒂亚戈
+
+> The frontier's rider
+zh 边境骑手
+
+> The Prince
+zh 王子
+
+> The Sertão
+zh 腹地荒原
+
+> The Fort
+zh 要塞
+
+> The Scrub
+zh 灌木丛
+
+> The Highlands' Road
+zh 高地大路
+
+> Ten years after Rome, Brazil had two fires in it, and one army.
+zh 罗马之后十年，巴西燃起了两团火，却只有一支军队。
+
+> Tomasz was the frontier's vicar general by then. He walked beside the guns, as he always had.
+zh 那时托马什已是边境的代理主教。他像往常一样走在炮旁。
+
+> The dry season of 2780. We marched out of Salvador into the sertão, where nothing is green until it rains.
+zh 2780年旱季。我们从萨尔瓦多出发进入腹地荒原，那里不下雨就没有一点绿色。
+
+> General Ruggieri had every gun in Brazil behind him, and no town, no mill, no farm between us and the river.
+zh 鲁杰里将军身后是巴西的全部火炮，而在我们和河流之间，没有城镇，没有磨坊，也没有农场。
+
+> The Virginia volunteers marched with us. Hollins was a sergeant now. He had been a boy at his father's farm the night the Governor came.
+zh 弗吉尼亚的志愿兵与我们同行。霍林斯如今是中士了。总督到来的那一夜，他还只是父亲农场上的一个男孩。
+
+> Our colours had been blessed at Notre-Dame. The men touched them before we left.
+zh 我们的军旗曾在巴黎圣母院受过祝福。出发前，士兵们都摸了摸它。
+
+> Word of Rome still ran ahead of me. The villages on the road came out to meet the priest.
+zh 罗马的消息仍然跑在我前面。沿路的村庄都出来迎接神父。
+
+> At the crossroads of the São Francisco stood the fort. From there the army could strike either way.
+zh 要塞就矗立在圣弗朗西斯科河的十字路口。军队从那里可以向任意一方出击。
+
+> Tomasz tells it from the road. Here it is from the scrub north of the river, where nobody kept count.
+zh 托马什是从大路上讲述的。下面是从河北岸的灌木丛里看到的，那里没有人计数。
+
+> The dry season. The swarm has come far from the rivers, after the herds. The road smells of horses and powder.
+zh 旱季。兽群追着牛群，远离了河流。大路上弥漫着马匹和火药的气味。
+
+> Tomasz tells it from the road. Here it is from the highlands' road, where the machines walk at night.
+zh 托马什是从大路上讲述的。下面是从高地大路上看到的，机器在那里夜行。
+
+> The dry season. The city's machines have come north along the highlands' road. Nobody in the city will say who sent them.
+zh 旱季。城里的机器沿高地大路北上而来。城里没有人肯说是谁派了它们。
+
+> Column of march. Guns in the middle, the wagons behind the guns. We reach the fort before it falls.
+zh 行军纵队。炮在中间，车跟在炮后。我们要在要塞陷落前赶到。
+
+> March the army west along the road to Fort Constantine on the São Francisco. Your men's powder is in the two wagons: there is no Mill on the road.
+zh 率军沿大路向西，前往圣弗朗西斯科河畔的君士坦丁堡垒。士兵的火药都在两辆火药车上：路上没有火药磨坊。
+
+> Musketeers and guns refill their shot from a powder wagon within 3 tiles. Keep the wagons just behind the line, and guard them: a wagon blows up when it is destroyed.
+zh 火枪手和炮可以从3格内的火药车补充弹药。让火药车紧跟在阵线后方并加以保护：火药车被摧毁时会爆炸。
+
+> Over the road, two kinds of flyers: brass birds from the south-west, small green flyers from the north-west. They go for each other, not for your men.
+zh 大路上空有两种飞行单位：来自西南的黄铜鸟，来自西北的绿色小飞兽。它们互相攻击，不会攻击你的士兵。
+
+> I had seen each of them before. Never both in one sky.
+zh 这两种我都分别见过。却从没在同一片天空里见过。
+
+> Let them fight. Keep marching.
+zh 让它们打吧。继续行军。
+
+> Riacho Seco, the first village. Its people come with you when your men reach them: they follow Father Tomasz.
+zh 里亚舒塞库，第一个村庄。你的士兵到达后，村民会跟你走：他们跟随托马什神父。
+
+> Come with us, all of you. Bring water, leave the rest. The fort is a day's walk.
+zh 所有人都跟我们走。带上水，其他的都留下。要塞有一天的路程。
+
+> A boy of the village has no one left. He walks up to the column and picks up the drum the army carried with no drummer to beat it.
+zh 村里有个男孩已经无依无靠。他走到队伍前，拿起了军队一直带着却没有鼓手敲的那面鼓。
+
+> What is your name, boy? Tiago. Keep the people walking, Tiago. They will follow the noise.
+zh 孩子，你叫什么名字？蒂亚戈。让大家一直走下去，蒂亚戈。他们会跟着鼓声走。
+
+> THE DRUMMER: the people walk slowly alone; beside Tiago and his drum they keep the army's pace. Keep him with them, out of the fighting.
+zh 鼓手：百姓单独行动时走得很慢；跟在蒂亚戈和他的鼓旁边，就能跟上军队的步伐。让他跟着百姓，远离战斗。
+
+> Left, right. Left, right. Come on, all of you.
+zh 左，右。左，右。大家跟上。
+
+> The drum is too far away: the people fall back to a slow walk. Bring Tiago back beside them.
+zh 鼓离得太远了：百姓又慢了下来。把蒂亚戈带回他们身边。
+
+> The drum is with them again: the people keep the army's pace.
+zh 鼓又回到他们身边了：百姓跟上了军队的步伐。
+
+> Out of the scrub to the north: Raptors, going for the village.
+zh 北边灌木丛里冲出来：迅猛兽，正扑向村庄。
+
+> Lagoa Branca, the second village. Its people join the column too.
+zh 拉戈阿布兰卡，第二个村庄。这里的村民也加入了队伍。
+
+> From the south, a column of machines out of the thorns: Clock Soldiers and Springers.
+zh 南边的荆棘丛里冒出一队机器：发条兵和弹跳兵。
+
+> Machines, Father? This far north?
+zh 机器，神父？跑到这么北边来了？
+
+> This far from anywhere, Sergeant.
+zh 跑到这么荒僻的地方来了，中士。
+
+> Two brass owls drop out of the sky on the powder wagons. Shoot them down before they reach them.
+zh 两只黄铜猫头鹰从空中俯冲向火药车。在它们扑到之前把它们打下来。
+
+> The wagons! Muskets up, at the owls!
+zh 火药车！举枪，打猫头鹰！
+
+> The owls are down.
+zh 猫头鹰被打下来了。
+
+> Raptors again, between you and the fort, with a big one among them.
+zh 又是迅猛兽，拦在你和要塞之间，其中还有一只大的。
+
+> The machines again, out of a dry wash to the south. Netters among them: their chains hold a man fast while the others strike.
+zh 又是机器，从南边一条干涸的河道里冒出来。其中有撒网兵：他们的锁链会牢牢缠住一个人，其他机器趁机攻击。
+
+> A powder wagon is lost. Keep the other one close.
+zh 一辆火药车没了。看好另一辆。
+
+> The fort's guns are firing. The siege has begun without you.
+zh 要塞的炮在开火。围攻已经开始了，没等你们。
+
+> The first of the road's people are inside the fort.
+zh 第一批沿途百姓已进入要塞。
+
+> Fort Constantine. Both of them are at it: the swarm at the north gate, the machines at the south gate.
+zh 君士坦丁堡垒。两方都在攻打：兽群在北栅门，机器在南栅门。
+
+> General! Thank God. They came the same week, from both sides. We have not slept.
+zh 将军！感谢上帝。它们同一周从两边打来。我们一直没合过眼。
+
+> Two sieges at one fort. The north gate is the beasts', the south gate the machines'. Split the guns.
+zh 一座要塞，两场围攻。北栅门是野兽的，南栅门是机器的。把炮分开。
+
+> Drive both off the fort. The fort's magazine, in its middle, must stand: if it goes up, the fort goes with it.
+zh 把两方都从要塞击退。要塞中央的弹药库必须保住：它一爆炸，要塞也就完了。
+
+> At the ford under the west wall the creatures and the machines meet, and tear at each other.
+zh 在西墙下的渡口，生物和机器撞在一起，互相撕咬。
+
+> God forgive me, I was glad to see them fight.
+zh 愿上帝宽恕我，看到它们自相残杀，我竟感到高兴。
+
+> More come over the fords, at both gates.
+zh 两道栅门都有更多敌人越过渡口而来。
+
+> The fort is relieved. What is left of both draws back over the river.
+zh 要塞解围了。两方的残部都退回了河对岸。
+
+> The fort is yours, General. Its barracks, its foundry, its powder.
+zh 要塞归您了，将军。它的兵营、铸炮厂和火药都归您。
+
+> At dusk both draw back over the river. They will be back.
+zh 黄昏时两方都退回了河对岸。它们还会回来的。
+
+> In the fort your wagons fill again at the Barracks. The Barracks trains armoured men, the Foundry guns and wagons: the army's pay chest came with you.
+zh 在要塞里，你的火药车可以在兵营重新装满。兵营训练重甲士兵，铸炮厂制造火炮和火药车：军饷箱随你一起到了。
+
+> That evening, in the commander's room: General Ruggieri, Father Tomasz, a map of Brazil on the table. Two riders come in within the hour.
+zh 那天傍晚，在指挥官的房间里：鲁杰里将军、托马什神父，桌上摊着一张巴西地图。一个小时内来了两名骑手。
+
+> From the Amazon frontier, General. The swarm is on the rivers.
+zh 从亚马孙边境来的，将军。兽群在河上。
+
+> It fed all season on the Tapajós. It is bigger than last year.
+zh 它整个季节都在塔帕若斯河一带觅食。比去年更大了。
+
+> On the Tapajós it starved where the fields were burned. Everywhere else it fed.
+zh 在塔帕若斯河，田地被烧掉的地方它饿着了。其他地方它都吃饱了。
+
+> Valadares holds the Barra. He asks for guns before the floods.
+zh 瓦拉达雷斯守着河口镇。他请求在洪水前送去火炮。
+
+> Valadares holds the bluff at the Barra. The lower town is ash.
+zh 瓦拉达雷斯守着河口镇的山崖。下城已成灰烬。
+
+> He says the lure worked once. Now the swarm comes to the smell of it.
+zh 他说诱饵奏效过一次。现在兽群闻着那股气味就会过来。
+
+> Etienne Varenne, for the free city of Concórdia. I come under a white flag.
+zh 艾蒂安·瓦雷讷，代表康科迪亚自由城。我打着白旗前来。
+
+> The city asks one thing: to be left to govern itself, as it has these seven years.
+zh 这座城市只求一件事：让它自己治理自己，就像这七年来一样。
+
+> Its machines are on my road and at my south gate.
+zh 它的机器就在我的路上，还在我的南栅门外。
+
+> Those are not the city's. The city has not sent anyone. I... do not know whose they are.
+zh 那些不是城市的。城市没有派过任何人。我……不知道它们是谁的。
+
+> Since Hollweg stopped the great spring, the city runs without him. It runs very well.
+zh 自从霍尔韦格停下大发条，城市就在没有他的情况下运转。运转得非常好。
+
+> Nobody comes from the south. At the ford's post a letter is nailed, unsigned: the free city asks to be left to govern itself.
+zh 南边没有人来。渡口的木桩上钉着一封信，没有署名：自由城请求让它自己治理自己。
+
+> Most of the honest masters stood with Hollweg that night in Concórdia. The ones who stayed are the city's now.
+zh 康科迪亚那一夜，大多数诚实的大师都站在霍尔韦格一边。留下来的那些，如今都属于这座城市了。
+
+> General, the people under the swarm cannot wait. The city can.
+zh 将军，兽群下的百姓等不起。城市等得起。
+
+> But the city grows while it waits, and machines do not sleep. I do not know which is worse.
+zh 可城市在等待中壮大，而机器从不睡觉。我不知道哪个更糟。
+
+> I have one army, Father. North up the rivers, or south to the highlands. I cannot march both ways.
+zh 我只有一支军队，神父。往北沿河而上，或者往南去高地。我不能两头都去。
+
+> Here I stop. I will tell you what we chose. First, tell me what you would choose.
+zh 我就讲到这里。我会告诉你我们选了什么。先告诉我你会怎么选。
+
+> Which fire first? The one you leave strikes the fort tonight, and grows while it waits.
+zh 先扑灭哪团火？你留下的那团今夜就会袭击要塞，并在等待中壮大。
+
+> The swarm. The people first.
+zh 兽群。百姓优先。
+
+> The city. Before it grows.
+zh 城市。趁它还没壮大。
+
+> The swarm first. So Ruggieri chose, before dawn, and so it was.
+zh 先打兽群。鲁杰里在天亮前这样选了，事情也就这样发生了。
+
+> The city first. So Ruggieri chose, before dawn, and so it was.
+zh 先打城市。鲁杰里在天亮前这样选了，事情也就这样发生了。
+
+> North, then. Up the rivers. Send word to Valadares.
+zh 那就往北。沿河而上。给瓦拉达雷斯送信。
+
+> South, then. To the highlands. Send word to Father Ferrer.
+zh 那就往南。去高地。给费雷尔神父送信。
+
+> The machines did not wait for morning. They come at the south gate in the dark. Hold the fort until dawn.
+zh 机器没有等到早晨。它们趁黑攻打南栅门。坚守要塞到黎明。
+
+> The swarm did not wait for morning. It comes at the north gate in the dark. Hold the fort until dawn.
+zh 兽群没有等到早晨。它趁黑攻打北栅门。坚守要塞到黎明。
+
+> Get the people into the chapel. All of them.
+zh 把百姓都带进礼拜堂。一个不落。
+
+> Another wave at the gate.
+zh 栅门又来了一波。
+
+> The last of them, and the biggest, before the light.
+zh 天亮前最后一波，也是最大的一波。
+
+> Dawn over the São Francisco. The fort stands.
+zh 圣弗朗西斯科河上的黎明。要塞屹立不倒。
+
+> Strike the tents. We march at noon.
+zh 拆帐篷。正午出发。
+
+> The magazine goes up. Fort Constantine burns.
+zh 弹药库爆炸了。君士坦丁堡垒陷入火海。
+
+> I am hit. Keep them walking, Sergeant.
+zh 我中弹了。让他们继续走，中士。
+
+> A scratch. Mind the guns, not me.
+zh 擦伤而已。看好炮，别管我。
+
+> You lead the swarm on the north bank: Raptors, Spitters, a Tyrant Challenger and Hatchlings. More come over the north ford as the day goes. Break the fort's magazine before dawn.
+zh 你率领北岸的兽群：迅猛兽、喷吐兽、一只暴君挑战兽和幼翼龙。随着时间推移，更多兽群会越过北边的渡口。在黎明前摧毁要塞的弹药库。
+
+> You lead the machines on the south bank: Clock Soldiers, Springers, a Netter and Swifts, wound for the road. More come over the south ford. Break the fort's magazine before dawn.
+zh 你率领南岸的机器：发条兵、弹跳兵、一名撒网兵和雨燕，都已为行军上紧了发条。更多机器会越过南边的渡口。在黎明前摧毁要塞的弹药库。
+
+> More of the swarm comes over the north ford: they are yours.
+zh 更多兽群越过北边的渡口：它们归你指挥。
+
+> More machines come over the south ford: they are yours.
+zh 更多机器越过南边的渡口：它们归你指挥。
+
+> The city's machines are on this land too. They go for anything that is not theirs.
+zh 城里的机器也在这片土地上。它们会攻击任何不属于它们的东西。
+
+> The swarm is on this land too. It goes for anything that moves.
+zh 兽群也在这片土地上。它会攻击任何会动的东西。
+
+> The magazine goes up. Nobody counts what is left.
+zh 弹药库爆炸了。没人清点还剩下什么。
+
+> Dawn. The fort still stands.
+zh 黎明。要塞仍然屹立。
+
+> We left the fort at noon, with the road's people behind its walls.
+zh 正午我们离开了要塞，沿途的百姓留在了它的城墙后面。
+
+> Most of them had come in. The fort's cook and I gave out bread at the gate until it was dark.
+zh 他们大多数都进来了。要塞的厨子和我在栅门口分发面包，一直到天黑。
+
+> Some of them had come in. I said the others' names at Mass.
+zh 他们有一部分进来了。我在弥撒中念了其余人的名字。
+
+> Few of them had come in. I wrote down the names of their villages in my breviary, to pray for them by name.
+zh 进来的人很少。我把他们村庄的名字写进了我的日课经，好按名字为他们祈祷。
+
+> We went north, up the rivers, to the swarm.
+zh 我们往北去了，沿河而上，去对付兽群。
+
+> We went south, to the highlands, to the city.
+zh 我们往南去了，去高地，去对付那座城市。
+
+> You chose, and the army marched.
+zh 你做了选择，军队出发了。
+
+> Up the rivers it went. The city waited in the highlands, and grew.
+zh 军队沿河而上。城市在高地上等待，并且壮大了。
+
+> South it went. The swarm waited on the rivers, and spread.
+zh 军队往南去了。兽群在河上等待，并且蔓延开来。
+
+> Ruggieri wrote to me after, to ask if he had chosen right. I told him the truth: I did not know either.
+zh 事后鲁杰里写信问我，他是否选对了。我告诉他实话：我也不知道。
+
+> That is not how it went. The fort stood. Hear it again from Tomasz.
+zh 事情不是这样发展的。要塞守住了。再听托马什讲一遍吧。
+
+> The army of Brazil in the sertão, the dry season 2780.
+zh 腹地荒原中的巴西军团，2780年旱季。
+
+> Two skies over the road.
+zh 大路上空的两片天空。
+
+> The council of war at Fort Constantine.
+zh 君士坦丁堡垒的军事会议。
+
+> The sertão, the dry season 2780. You are the army of Brazil: General Ruggieri, Father Tomasz, Musketeers and Guardsmen, Dragoons and Cuirassiers, two Field Cannons, a Mortar and two powder wagons.
+zh 腹地荒原，2780年旱季。你是巴西军团：鲁杰里将军、托马什神父、火枪手和近卫兵、龙骑兵和胸甲骑兵、两门野战炮、一门臼炮和两辆火药车。
+
+> March west to Fort Constantine on the São Francisco, bringing the road's villagers with you. There is no Mill on the road: keep the wagons with the line. At the fort both the swarm and the city's machines are waiting.
+zh 向西行军至圣弗朗西斯科河畔的君士坦丁堡垒，带上沿途村庄的百姓。路上没有火药磨坊：让火药车跟着阵线。兽群和城市的机器都在要塞等着。
+
+> Then the council of war: one army, two fires. You choose which the army fights first; the other waits, and grows.
+zh 然后是军事会议：一支军队，两团火。由你选择军队先与哪一方作战；另一方会等待并壮大。
+
+> The sertão, the dry season 2780. You are the swarm on the north bank of the São Francisco, far from its rivers.
+zh 腹地荒原，2780年旱季。你是圣弗朗西斯科河北岸的兽群，远离了它的河流。
+
+> Break the fort's magazine before dawn. The Crown's army is on the road; the city's machines come from the south and go for you too.
+zh 在黎明前摧毁要塞的弹药库。王冠的军队正在路上；城市的机器从南边而来，也会攻击你。
+
+> The sertão, the dry season 2780. You are the city's machines on the south bank of the São Francisco, wound for the road.
+zh 腹地荒原，2780年旱季。你是圣弗朗西斯科河南岸的城市机器，已为行军上紧了发条。
+
+> Break the fort's magazine before dawn. The Crown's army is on the road; the swarm comes from the north and goes for you too.
+zh 在黎明前摧毁要塞的弹药库。王冠的军队正在路上；兽群从北边而来，也会攻击你。
+
+> {in_fort} of the {people_n} people of the road reached the fort.
+zh 沿途{people_n}名百姓中有{in_fort}人到达了要塞。
+
+> The army went north first, up the rivers to the swarm. The city waits, and grows: its siege will be harder.
+zh 军队先往北，沿河而上对付兽群。城市在等待中壮大：它的围攻会更艰难。
+
+> The army went south first, to the city of gears. The swarm waits, and spreads: the jungle front will be harder.
+zh 军队先往南，去对付齿轮之城。兽群在等待中蔓延：丛林前线会更艰难。
+
+> Fort Constantine's magazine went up before dawn.
+zh 君士坦丁堡垒的弹药库在黎明前爆炸了。
+
+> WHICH FIRE FIRST
+zh 先扑灭哪团火
+
+> THE SWARM FIRST
+zh 先打兽群
+
+> The army goes north, up the rivers: the jungle front is fought first, while the swarm is fresh. The city waits and grows: its siege comes second, harder. Tonight the machines strike the fort.
+zh 军队往北沿河而上：趁兽群尚未壮大，先打丛林前线。城市在等待中壮大：它的围攻排在第二，更加艰难。今夜机器会袭击要塞。
+
+> THE CITY FIRST
+zh 先打城市
+
+> The army goes south, to the highlands: the siege of Concórdia is fought first, while the city is fresh. The swarm waits and spreads: the jungle front comes second, harder. Tonight the swarm strikes the fort.
+zh 军队往南去高地：趁城市尚未壮大，先打康科迪亚围城战。兽群在等待中蔓延：丛林前线排在第二，更加艰难。今夜兽群会袭击要塞。
+
+> NEW: ARMOUR. The army of Brazil wears it: your Guardsmen are Musketeers in breastplates, your Cuirassiers Horsemen in cuirasses. They take more before they fall and walk a little slower. The fort's Barracks trains them armoured; its Armoury refits a plain man.
+zh 新内容：盔甲。巴西军团身披盔甲：你的近卫兵是穿胸甲的火枪手，胸甲骑兵是披胸甲的骑手。他们更耐打，但走得稍慢。要塞的兵营直接训练披甲士兵；军械库可为普通士兵换装。
+
+> NEW: THE POWDER WAGON. There is no Mill on the road: the wagons carry the army's powder. Musketeers and guns within 3 tiles of one refill from it, so keep it just behind the line, and guard it: it blows up when it is destroyed. It fills again at a Barracks; the fort's Foundry builds more.
+zh 新内容：火药车。路上没有磨坊：全军的火药都由火药车运送。它周围 3 格内的火枪手和火炮可从中补充弹药，所以让它紧跟在战线后方，并保护好它：它被摧毁时会爆炸。它可在兵营重新装满；要塞的铸炮厂可以建造更多。
+
+> NEW: THE DRUMMER. At the first village a boy, Tiago, takes up the army's drum: soldiers in his ring (five tiles) march a little faster, and his SOLO quickens them more for a few seconds. Here he does more: the road's people walk slowly alone, but beside the Drummer they keep the army's pace. Keep him with them, away from the fighting: he has no weapon.
+zh 新内容：鼓手。在第一个村庄，一个名叫蒂亚戈的男孩接过了军中的鼓：他的光环内（五格）士兵行军稍快，他的独奏能在几秒内让他们更快。在这里他的作用更大：路上的百姓独自走得很慢，但跟在鼓手身边就能跟上军队的步伐。让他和百姓待在一起，远离战斗：他没有武器。
+
+> Matteo Ruggieri, General of the army of Brazil, the guns' man since Virginia.
+zh 马泰奥·鲁杰里，巴西军团将军，自弗吉尼亚起就是炮兵出身。
+
+> Father Tomasz, the frontier's vicar general, with the army of Brazil.
+zh 托马什神父，边疆总代理主教，随巴西军团出征。
+
+> Will Hollins of the Virginia volunteers, a sergeant now.
+zh 弗吉尼亚志愿兵的威尔·霍林斯，如今已是中士。
+
+> Major Teixeira, commanding Fort Constantine on the São Francisco.
+zh 特谢拉少校，圣弗朗西斯科河畔君士坦丁堡垒的指挥官。
+
+> A villager of the sertão, from a village on the road.
+zh 腹地荒原的村民，来自路边的一座村庄。
+
+> Tiago, an orphan boy of the sertão: the army of Brazil gave him its drum.
+zh 蒂亚戈，腹地荒原的孤儿：巴西军团把军鼓交给了他。
+
+> You chose the swarm first, as Ruggieri did. Valadares had his guns before the floods.
+zh 你和鲁杰里一样，选择先对付兽群。瓦拉达雷斯在洪水之前就有了他的火炮。
+
+> And the city of gears had a year it should not have had.
+zh 而那座齿轮之城，得到了本不该有的一年。
+
+> You chose the city first, as Ruggieri did. Father Ferrer had his siege lines by the spring.
+zh 你和鲁杰里一样，选择先对付那座城。费雷尔神父在春天前就筑好了围城工事。
+
+> And the swarm came down the rivers the whole year we were away.
+zh 而在我们离开的整整一年里，兽群顺着河流一路南下。
+
+> At the São Francisco a general asked me what to do, and I told him I did not know. He chose anyway. That is a general.
+zh 在圣弗朗西斯科河畔，一位将军问我该怎么办，我说我不知道。他还是做出了选择。这才是将军。
+
+> RUGGIERI'S DISPATCH
+zh 鲁杰里的急报
+
+> Ruggieri's dispatch
+zh 鲁杰里的急报
+
+> Fort Constantine, at the crossroads of the São Francisco. Relieved. Both enemies seen at its gates in the same week.
+zh 君士坦丁堡垒，位于圣弗朗西斯科河的十字路口。已解围。同一周内，两个敌人都曾兵临城下。
+
+> The army marches north at noon, up the rivers. The southern road is watched, not held.
+zh 大军正午北上，溯河而行。南路只派人监视，不再驻守。
+
+> The army marches south at noon, to the highlands. The rivers are watched, not held.
+zh 大军正午南下，前往高原。河流一线只派人监视，不再驻守。
+
+> The fort held, Highness. Two sieges in a week and a council in an evening. I chose, and I have not slept well since.
+zh 殿下，堡垒守住了。一周两场围城，一晚一次军议。我做了选择，此后再没睡过一个好觉。
+
+> Varenne went to the São Francisco under a white flag, for the city. He came back and did not speak at the council for a week.
+zh 瓦雷讷为了那座城，举着白旗去了圣弗朗西斯科河。他回来后，在议会上一周都没说话。
+
+> The Crown's army is at the crossroads. The masters say it will come here. I tell them the city has done nothing. They agree, all of them, at once.
+zh 王冠的军队已到十字路口。大师们说它会冲这里来。我告诉他们，这座城什么也没做过。他们全都立刻点头同意。
+
+> Ruggieri's rider came up the rivers with the word: the army is coming north. I have kept the Barra for this.
+zh 鲁杰里的骑手溯河而上带来消息：大军正向北进发。我守住河口镇，就是为了这一天。
+
+> Ruggieri's rider came up the rivers with the word: the army has gone south first. I am to hold the Barra a year more, with what I have.
+zh 鲁杰里的骑手溯河而上带来消息：大军先去了南方。我得用手头这点人马，再守河口镇一年。

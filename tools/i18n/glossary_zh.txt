@@ -1,0 +1,217 @@
+# Triumviwar: Simplified Chinese glossary (zh). Every translator (person or AI) keeps these names.
+# One line: English = 中文   (notes after a #). The game's own name stays "Triumviwar" in Latin letters.
+# Writing rules for zh:
+#  - plain, modern Simplified Chinese; the story texts (campaign, the King, the priests) a little formal, never archaic
+#  - full-width punctuation in sentences (，。：；！？「」), but keep in place exactly: %s %d %.1f %% and the
+#    order of the placeholders (the game fills them in order), "\n" line breaks, " · " separators, [tags], key letters
+#    (Q, W, Shift, Esc, F10...), numbers, "x2", file names and URLs
+#  - English shown in CAPITALS on buttons is plain Chinese (Chinese has no capitals); keep it short: a button
+#    label should not be longer than the English (most are 2-6 characters)
+#  - proper names below are fixed; a person's or place's name not listed: the usual Chinese transliteration
+#    (人名用间隔号「·」), and use it the same way everywhere
+
+# ---- the three sides
+The Crown = 王冠        # (the faction; "the Crown" in a sentence = 王冠 / 王冠一方)
+Crown = 王冠
+The Clockwork = 发条
+Clockwork = 发条
+The Brood = 巢群
+Brood = 巢群
+the King = 国王
+King Constantine IV = 君士坦丁四世国王
+
+# ---- resources and rules
+gold = 金币
+powder = 火药            # black powder; shots = 弹药
+saltpetre = 硝石
+soil = 地力              # a Farm's / Town Hall's soil pool
+supply = 补给            # the unit cap (SUPPLY BLOCK = 补给不足)
+cogs = 齿轮              # the Clockwork's money
+brass = 黄铜
+Tension = 张力
+wind / wound / wind up = 发条 / 上紧发条 / 上弦
+spring life = 弹簧寿命
+food = 食物
+spoils = 腐肉            # what the Brood takes from bodies
+swamp = 沼泽
+income = 收入
+army value = 军队价值
+
+# ---- the Crown: units
+Labourer = 劳工
+Musketeer = 火枪手
+Field Cannon = 野战炮
+Mortar = 臼炮
+Powder Wagon = 火药车
+Horseman = 骑手
+Horse = 马
+Messenger = 信使
+Dragoon = 龙骑兵
+Officer = 军官
+Guardsman = 近卫兵
+Cuirassier = 胸甲骑兵
+Armoured Dragoon = 重甲龙骑兵
+Armoured Officer = 重甲军官
+Observation Balloon = 观测气球
+Missionary = 传教士
+Mounted Missionary = 骑马传教士
+Pikeman = 长矛兵
+Drummer = 鼓手
+Fifer = 横笛手
+Piper = 风笛手
+band (Drummer + Fifer + Piper) = 军乐队
+Gun Crewman = 炮手
+Hauler = 运马工
+canister = 霰弹   round shot = 实心弹   shell = 榴弹
+# ---- the Crown: buildings
+Town Hall = 市政厅
+Cottage = 农舍
+Palisade = 木栅
+Gate = 栅门
+Barracks = 兵营
+Armoury = 军械库
+Foundry = 铸炮厂
+Farm = 农场
+Powder Mill = 火药磨坊
+Horse Breeder = 养马场
+Church = 教堂
+Nitre Beds = 硝田
+# ---- the Crown: research
+Armour = 盔甲
+Matchlock = 火绳枪
+Flintlock = 燧发枪
+Caplock = 击发枪
+Socket Bayonet = 套管刺刀
+Shot Pouch = 弹药袋
+Prepared Charges = 预制药包
+Gunner's Quadrant = 炮手象限仪
+Cavalry Charge = 骑兵冲锋
+ARM WITH POWDER = 配发火药
+UNLIMBER / LIMBER = 卸架 / 挂车
+
+# ---- the Clockwork: units
+Winder = 上弦工
+Clock Soldier = 发条兵
+Springer = 弹跳兵
+Netter = 撒网兵
+Pendulum = 钟摆
+Swift = 雨燕
+Ticking Owl = 滴答猫头鹰
+Spring Ballista = 弹簧弩炮
+Great Winder = 巨型上弦机
+Brass Serpent = 黄铜巨蛇
+Hydra (linked Serpents) = 九头蛇
+Tin Militia = 锡兵民团
+Wind-up Soldiers = 发条士兵
+# ---- the Clockwork: buildings
+Clocktower = 钟楼
+Cog Press = 齿轮压机
+Mainspring = 主发条
+Regulator = 调节器
+Escapement = 擒纵器
+Light Works = 轻工坊
+Heavy Works = 重工坊
+Clock Aviary = 发条鸟舍
+Ratchet Turret = 棘轮炮塔
+Small Gear / Big Gear = 小齿轮 / 大齿轮
+gear link / meshing = 齿轮联动 / 啮合
+# ---- the Clockwork: research
+High Leap = 高跃
+Shield Wall = 盾墙
+Long Chain = 长链
+
+# ---- the Brood
+Brood Mother = 巢母
+the Queen = 巢后
+Grub = 幼虫
+Egg = 卵
+Raptors / Raptor = 迅猛兽
+Spitters / Spitter = 喷吐兽
+Brute = 蛮兽
+Mist Toad = 雾蟾
+Mound Turtle = 丘龟
+Rootmaw = 根颚兽
+Sire = 父兽   (the fathers)
+Tyrant Sire = 暴君父兽
+Venom Sire = 毒液父兽
+Storm Sire = 风暴父兽
+Challenger = 挑战兽
+Tyrant Challenger = 暴君挑战兽
+Venom Challenger = 毒液挑战兽
+Storm Challenger = 风暴挑战兽
+Hatchlings = 幼翼龙   (the small wyverns)
+Food Pile = 食物堆
+# Brood research / abilities / commands
+Pack Hunt = 群猎
+Quick Roots = 速扎根
+Bigger Clutch = 大窝卵
+Swamp Mending = 沼泽修复
+Long Spit = 远喷
+Battering Horns = 撞角
+Updraft = 上升气流
+Fog Bank = 雾墙
+Miasma Cloud = 瘴气云
+TONGUE = 长舌
+Lure / Storm Lure = 诱饵 / 风暴诱饵
+GROW = 成长   MATURE = 成熟   ROOT = 扎根   UPROOT = 拔根   LAY = 产卵   HATCH = 孵化
+rooted / uprooted = 已扎根 / 已拔根
+# old Brood (removed, still in old texts)
+Spore Mother = 孢子母   Bloater = 胀囊兽   Skywing = 天翼兽   Burrow = 地穴
+
+# ---- commands and the HUD
+attack-move = 攻击移动   HOLD = 坚守   STOP = 停止   PATROL = 巡逻   RELOAD = 装弹
+rally point = 集结点   worker = 工人   hall = 主基地 (Town Hall / Clocktower / Brood Mother together)
+scout = 侦察   rush = 速攻   harass = 骚扰   expansion = 分基地   natural (expansion) = 门口分基地
+the computer / the AI = 电脑   Easy / Normal / Hard = 简单 / 普通 / 困难   OPTIMAL = 最优
+plan names: Balanced = 均衡   Economy = 经济   Rush = 速攻   Timing (attack) = 时机进攻
+Light / Armored / Massive (unit tags) = 轻型 / 重甲 / 巨型
+fog (of war) = 战争迷雾   flyer = 飞行单位   ground = 地面
+
+# ---- menus and modes
+PLAY = 开始游戏   CONTINUE = 继续   TUTORIAL = 教程   CAMPAIGN = 战役   SKIRMISH = 遭遇战
+WORLD WAR = 世界大战   TOURNAMENTS = 锦标赛   MULTIPLAYER = 多人游戏   RANKED = 排位赛   UNRANKED = 非排位赛
+EXTRAS = 更多   REPLAYS = 录像   EDITOR = 编辑器   ACHIEVEMENTS = 成就   SETTINGS = 设置   EXIT = 退出
+PATCH NOTES = 更新日志   BACK = 返回   LANGUAGE = 语言   co-op = 合作   versus = 对抗
+match log = 对局日志   spectator = 观战者   room = 房间   host = 主机 / 创建   join = 加入
+Ironman = 铁人模式   checkpoint = 检查点
+
+# ---- the story: people (fixed)
+Lord Edmund Fairleigh / Field Marshal Fairleigh = 埃德蒙·费尔利勋爵 / 费尔利元帅
+Tomasz Wierzbicki / Father Tomasz = 托马什·维日比茨基 / 托马什神父
+Matteo Ruggieri (Captain / Colonel / General) = 马泰奥·鲁杰里（上尉 / 上校 / 将军）
+Étienne Varenne = 艾蒂安·瓦雷讷
+Rouvière = 鲁维耶尔
+Meister Hollweg = 霍尔韦格大师
+Jakob = 雅各布
+Father Ferrer = 费雷尔神父
+Brother Anselm = 安塞姆修士     Padre Anselmo = 安塞尔莫神父
+Lindqvist = 林德奎斯特
+Valadares = 瓦拉达雷斯
+Linnea = 林奈娅   (the scientists' name for a Brood Mother: an animal, never a person)
+Pieter = 彼得
+Teles = 特莱斯    Joaquim = 若阿金    Benedito = 贝内迪托
+Father Inácio Lourenço = 伊纳西奥·洛伦索神父
+Tiago = 蒂亚戈    Ned Hollins = 内德·霍林斯    Sergeant Angus Ross = 安格斯·罗斯中士
+Colonel von Rauch = 冯·劳赫上校
+Rui Amaral = 鲁伊·阿马拉尔
+the Free Assembly = 自由议会
+the Perpetual (Hollweg's machine) = 永动机
+the stop-work = 止动器
+the Honest One = 诚实者
+the Machine = 机器
+the guild = 行会
+the Naturalist / the Clockmaker (storylines) = 博物学家 / 钟表匠
+the Academy = 学院
+the Church / the Inquisition = 教会 / 宗教裁判所
+the heir = 继承人
+the Post-Modern Age / the Apostasy = 后现代时代 / 大背教
+the ghost in the machine = 机器中的幽灵
+
+# ---- the story: places
+Rome = 罗马   Saint Peter's = 圣彼得大教堂   the Tiber = 台伯河
+Virginia = 弗吉尼亚   Lyon = 里昂   Paris = 巴黎   Nuremberg = 纽伦堡   Fürth = 菲尔特
+Concórdia = 康科迪亚   Rio Negro = 内格罗河   Barra do Rio Negro = 内格罗河口镇   Óbidos = 奥比杜斯
+Vila Rica = 维拉里卡   Minas Gerais = 米纳斯吉拉斯   São Rafael = 圣拉斐尔   São Francisco = 圣弗朗西斯科河
+the Amazon = 亚马孙   the sertão = 腹地荒原   Brazil = 巴西   Lisbon = 里斯本   Goa = 果阿   Kongo = 刚果
+Nagasaki = 长崎   Manila = 马尼拉   Ethiopia = 埃塞俄比亚   Potosí = 波托西
+the Americas / Africa / the Indies / the Southern Seas / Europe = 美洲 / 非洲 / 东印度 / 南方诸海 / 欧洲

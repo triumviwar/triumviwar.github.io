@@ -1,0 +1,526 @@
+# Simplified Chinese for tools/i18n/campaign/d11_siege.txt (see docs/more_languages.md)
+
+> The earthworks
+zh 土木工事
+
+> A gate of Concórdia
+zh 康科迪亚城门
+
+> The wall's scaffolding (unfinished)
+zh 城墙脚手架（未完工）
+
+> Concórdia's wall
+zh 康科迪亚城墙
+
+> The postern of the old quarter
+zh 老城区的暗门
+
+> The siege park's magazine
+zh 攻城营火药库
+
+> The camp's barracks
+zh 营地兵营
+
+> The camp's armoury
+zh 营地军械库
+
+> The siege train's foundry
+zh 攻城辎重队铸炮厂
+
+> The camp's horse lines
+zh 营地马厩
+
+> The column's tents
+zh 纵队帐篷
+
+> The arsenal's tower
+zh 兵工厂塔楼
+
+> The siege park's magazine (in the camp) must stand.
+zh 攻城营火药库（在营地内）必须屹立不倒。
+
+> THE LINES: your pioneers (the Labourers) dig the earthworks marked before the three gates. Select them and right-click a marked palisade. Then set the guns behind the earthworks.
+zh 围城工事：你的工兵（劳工）在三座城门前挖掘标出的土木工事。选中他们并右键点击标出的木栅。然后把火炮布置在工事后面。
+
+> Dig the marked earthworks with the pioneers; guns behind them.
+zh 用工兵挖掘标出的土木工事；火炮布置在其后。
+
+> The city comes out at nightfall: {clock:dusk}.
+zh 城中会在入夜时出击：{clock:dusk}。
+
+> At the camp's Armoury (north of the camp) research PREPARED CHARGES, then the GUNNER'S QUADRANT: your guns reload faster and reach farther.
+zh 在营地军械库（营地北面）研究预制药包，然后研究炮手象限仪：你的火炮装填更快、射程更远。
+
+> Armoury: research PREPARED CHARGES, then the QUADRANT.
+zh 军械库：研究预制药包，然后研究象限仪。
+
+> Keep Jakob alive: he hears the city's ticking. Nothing will bring him back if he falls.
+zh 保住雅各布：他能听见城市的滴答声。他一旦倒下，就再也回不来了。
+
+> Knock down a gate with the guns. The weak ones are marked (their stop-works were taken out).
+zh 用火炮轰倒一座城门。薄弱的城门已标出（它们的止动器被拆掉了）。
+
+> THE SORTIES: the city comes out of its gates at the batteries. Beat each sortie back and keep the guns. Sortie {sortie_n} of 3.
+zh 出击：城中会从城门冲向炮台。击退每次出击并保住火炮。第 {sortie_n} 次出击，共 3 次。
+
+> Beat back the sorties at the batteries ({sortie_n} of 3).
+zh 在炮台击退出击（{sortie_n}/3）。
+
+> Full day in {clock:dawn}.
+zh {clock:dawn} 后天光大亮。
+
+> THE MINE: bring at least two pioneers (Labourers) to the old mine's mouth in the north of the camp (pinged). They go down the galleries under the wall to the great spring's tower.
+zh 坑道：至少派两名工兵（劳工）到营地北面的旧矿井口（已标示）。他们会沿坑道下到城墙下方，直抵大发条塔。
+
+> Two pioneers to the old mine's mouth (north of the camp).
+zh 两名工兵前往旧矿井口（营地北面）。
+
+> The pioneers are under the ground. Hold the mine's mouth: they reach the spring in {clock:mine}.
+zh 工兵已进入地下。守住矿井口：他们将在 {clock:mine} 后抵达大发条。
+
+> THE GREAT SORTIE: the city comes out with everything. Hold the camp and the siege park until dusk.
+zh 总出击：城中倾巢而出。坚守营地和攻城营直到黄昏。
+
+> Hold the camp and the park until dusk.
+zh 坚守营地和攻城营直到黄昏。
+
+> Dusk in {clock:relief}.
+zh {clock:relief} 后黄昏。
+
+> The city's diggers come up by the siege park in {clock:diggers}, with a mine: have men there.
+zh 城中的挖掘者将在 {clock:diggers} 后在攻城营旁钻出，还带着地雷：派人守在那里。
+
+> BREAK THE SIEGE: blow the siege park's magazine (in the Crown's camp, west), or bring down Father Ferrer, the old priest. Before the Crown's work is done.
+zh 打破围城：炸毁攻城营火药库（在王冠营地，西面），或击倒老神父费雷尔。要在王冠完成攻城之前。
+
+> Blow the siege park's magazine or bring down Father Ferrer.
+zh 炸毁攻城营火药库或击倒费雷尔神父。
+
+> The southern highlands, 2780. The army's southern column lays siege to the city of gears. Father Ferrer comes with it as Rome's witness.
+zh 南方高原，2780 年。军队的南路纵队围攻齿轮之城。费雷尔神父作为罗马的见证人随军前来。
+
+> FRESH: the city fought first. Its wall is not finished and its army is out on the roads: a true siege.
+zh 新生：先打这座城。它的城墙尚未完工，军队还在外面的路上：一场真正的围城。
+
+> GROWN: the city waited a year. Its wall is finished, the bolt-throwers stand on it, owls fly over the camp.
+zh 成长：这座城等了一年。城墙已经完工，弩炮立于其上，猫头鹰在营地上空盘旋。
+
+> The Southern Column
+zh 南路纵队
+
+> Father Ferrer, Jakob, General Ruggieri's siege train and the army's southern column on the plateau before Concórdia; the valley's militia.
+zh 费雷尔神父、雅各布、鲁杰里将军的攻城辎重队，以及康科迪亚城前高原上的军队南路纵队；还有山谷的民兵。
+
+> The City
+zh 那座城
+
+> Concórdia: its wall, its works, its machines, and the great spring that drives them.
+zh 康科迪亚：它的城墙、工坊、机械，以及驱动这一切的大发条。
+
+> Sergeant Ross
+zh 罗斯中士
+
+> The Siege Lines
+zh 围城工事
+
+> Father Ferrer was old by then. Rome sent him to the highlands anyway, to see the city of gears with his own eyes.
+zh 那时费雷尔神父已经老了。罗马还是派他去了高原，亲眼去看那座齿轮之城。
+
+> His report is on my desk still. Ferrer never wrote down a thing he had not seen with his own eyes.
+zh 他的报告至今仍在我的案头。费雷尔从不记下任何他没亲眼见过的事。
+
+> Concórdia, 2780. The army's southern column came up onto the plateau in the dry winter. General Ruggieri had the guns. I had Rome's letter.
+zh 康科迪亚，2780 年。军队的南路纵队在干燥的冬季登上高原。鲁杰里将军带着火炮。我带着罗马的信。
+
+> We had come early. The city had not finished its wall, and its machines were out on the southern roads.
+zh 我们来得早。那座城的城墙还没完工，它的机械还在南方的路上。
+
+> We came a year late. The wall was finished, brass on timber, and the great bolt-throwers stood on it.
+zh 我们晚来了一年。城墙已经完工，木架包铜，巨大的弩炮就立在上面。
+
+> Jakob had come with me from Fürth, an old man now. He said he could hear the city ticking from the road.
+zh 雅各布从菲尔特一路随我而来，如今已是个老人。他说他在路上就能听见那座城的滴答声。
+
+> Jakob was not with me. I had his log of Nuremberg, and I read it every night by the lantern.
+zh 雅各布不在我身边。我带着他记录纽伦堡的日志，每晚在灯下读。
+
+> The jungle front had held. The army came south with the river towns safe behind it.
+zh 丛林战线守住了。大军南下时，身后的河边城镇安然无恙。
+
+> The jungle front was thin when the army left it. Nobody spoke of it on the road south.
+zh 大军离开时，丛林战线兵力单薄。南下的路上没人提起这件事。
+
+> Ferrer tells it from the lines. Here it is from inside the wall, where nobody wrote anything down.
+zh 费雷尔从围城工事讲述了这一切。这里是城墙之内的样子，那里没人留下任何记录。
+
+> The plateau is full of the Crown's tents. The city's works turn day and night. Nobody in the council says who gives the orders.
+zh 高原上满是王冠的帐篷。城中的工坊日夜运转。议会里没人说出是谁在发号施令。
+
+> Dig in, Father. Three batteries, one before each gate. Nobody walks up to that wall in daylight.
+zh 挖壕吧，神父。三座炮台，每座城门前一座。白天谁也别想走近那道城墙。
+
+> THE LINES: your pioneers (the Labourers) dig the marked earthworks before the three gates. Select them and right-click a marked palisade. Then bring the guns up behind the earthworks.
+zh 围城工事：你的工兵（劳工）在三座城门前挖掘标出的土木工事。选中他们并右键点击标出的木栅。然后把火炮推到工事后面。
+
+> The city's machines come out at nightfall. Get the lines dug before then.
+zh 城中的机械会在入夜时出击。在那之前挖好工事。
+
+> The north gate and the south gate, Father. Their stop-works are gone. I hear them run on, a beat too fast. They will break first.
+zh 北门和南门，神父。它们的止动器没了。我听见它们空转着，快了一拍。它们会先垮。
+
+> Jakob marked the two weak gates (pinged). Your guns knock them down sooner than the others.
+zh 雅各布标出了两座薄弱的城门（已标示）。你的火炮能比其他城门更快轰倒它们。
+
+> On the wall by the great spring stood an old man in a master's coat. He was watching our guns.
+zh 大发条旁的城墙上站着一位身穿大师外套的老人。他在看着我们的火炮。
+
+> It is the Meister. He does not see us, Father. He is listening to the city.
+zh 是大师。他没在看我们，神父。他在听这座城。
+
+> I asked to come, Father. I know the city's ways in. Let me show them, and then do with me what Rome asks.
+zh 是我请求随军来的，神父。我知道进城的路。让我指给你们，然后罗马要怎么处置我都行。
+
+> Stand by me and say what you see. That is all Rome asks of you today.
+zh 站在我身边，说出你看到的。今天罗马对你的要求就这些。
+
+> The valley is here, Father. We fought that city the day it was founded. We will fight it now.
+zh 山谷的人来了，神父。那座城建起的那天我们就和它打过。现在我们还要打。
+
+> A few of the valley came, Father. The rest gave their word to the city once, and keep it.
+zh 山谷里来了几个人，神父。其他人曾向那座城许过诺，如今仍守着诺言。
+
+> A few machines come out of the north gate at the diggers.
+zh 几台机械从北门冲向挖壕的人。
+
+> Muskets forward! Cover the diggers!
+zh 火枪手上前！掩护挖壕的人！
+
+> Machines out of the south gate.
+zh 机械从南门冲出。
+
+> Machines out of the west gate at the diggers.
+zh 机械从西门冲向挖壕的人。
+
+> Brass owls over the camp: the city sees everything you do. Muskets at them.
+zh 黄铜猫头鹰飞临营地上空：城中能看见你的一举一动。火枪对准它们。
+
+> Father, the Armoury. Prepared charges, the powder bagged ready, and the gunner's quadrant. My guns will fire faster and farther.
+zh 神父，军械库。预制药包，火药装袋备好；还有炮手象限仪。我的炮会打得更快、更远。
+
+> The lines are dug. Set the guns behind the earthworks: at nightfall the city comes out.
+zh 工事挖好了。把火炮布置在工事后面：入夜后城中就会出击。
+
+> A convoy comes up the valley road with the army's pay: gold every half minute. The camp's Barracks trains Musketeers, its Foundry guns.
+zh 一支车队沿山谷道路运来军饷：每半分钟一批金币。营地兵营训练火枪手，铸炮厂制造火炮。
+
+> THE BAND: the camp has a drum, a fife and the pipes. Stand the three together just behind the line: they are a BAND, and every soldier in their rings fights better. Keep them out of the fighting: they carry no weapon.
+zh 军乐队：营地里有一面鼓、一支横笛和风笛。让三人一起站在战线后方：他们组成军乐队，光环内的每个士兵都会战斗得更好。让他们远离战斗：他们不带武器。
+
+> These pipes played for Lord Fairleigh at the farm in Virginia. They will play under this wall.
+zh 这风笛曾在弗吉尼亚的农场为费尔利勋爵吹奏。它也会在这道城墙下奏响。
+
+> The fifer is Ned Hollins, the youngest of the Hollins boys of Virginia. He was a child at the farm. He grew up with the army.
+zh 横笛手是内德·霍林斯，弗吉尼亚霍林斯家最小的儿子。在农场时他还是个孩子。他是在军中长大的。
+
+> The fifer is an orphan of the burnt farm in Virginia. He grew up with the army and its fife.
+zh 横笛手是弗吉尼亚那座被烧毁农场的孤儿。他伴着军队和横笛长大。
+
+> The machines are at the earthworks. Play a band SOLO now: on each musician's card, SOLO. The drum quickens, the fife loads faster, the pipes put weight behind the bayonet.
+zh 机械已冲到工事前。现在让军乐队独奏：在每位乐手的卡片上点独奏。鼓声加快步伐，横笛加快装填，风笛让刺刀更有力。
+
+> Pipes up, lads! Give them the bayonet!
+zh 吹起风笛，小伙子们！让他们尝尝刺刀！
+
+> The heaviest sortie of the night. Every solo now.
+zh 今夜最猛烈的出击。现在全部独奏。
+
+> At the head of the great sortie: a serpent of brass gears as long as a wagon. Round shot and shells break gears off its tail: every gear lost makes it shorter and weaker.
+zh 总出击的最前方：一条有马车那么长的黄铜齿轮巨蛇。实心弹和榴弹能打掉它尾部的齿轮：每失去一个齿轮，它就变短变弱。
+
+> Hollweg had found its drawing in his own tower, three years before, in a hand he did not know. Now the city had built it.
+zh 三年前，霍尔韦格在自己的塔里发现了它的图纸，笔迹他并不认识。如今这座城把它造了出来。
+
+> The Heavy Works sends out a BRASS SERPENT at the head of the sortie. It is yours: GROW it with gears from the Heavy Works.
+zh 重工坊派出一条黄铜巨蛇作为出击先锋。它归你指挥：用重工坊的齿轮让它成长。
+
+> The guns have their prepared charges.
+zh 火炮已配上预制药包。
+
+> Night. The city comes out of its gates. THE SORTIES: beat each one back at the batteries.
+zh 入夜。城中从城门出击。出击：在炮台逐一击退。
+
+> We heard them before we saw them: the ticking under the wall, then the gates.
+zh 我们先听到声音，后看到它们：城墙下的滴答声，接着是城门。
+
+> Brass owls out of the dark, and machines with chains at the west gate.
+zh 黄铜猫头鹰从黑暗中飞出，西门还有带锁链的机械。
+
+> Dawn. Clock Soldiers out of the north and the south gates.
+zh 黎明。发条兵从北门和南门冲出。
+
+> The last sortie, the heaviest, out of the west gate: a Pendulum among them.
+zh 最后一次出击，也是最猛烈的一次，从西门而出：其中有一台钟摆。
+
+> Behind them, a bolt-thrower on its cog wheels. Its screw goes through one man into the next.
+zh 它们后面是一台装在齿轮上的弩炮。它的螺杆能穿过一个人再射中下一个。
+
+> I read the log again by the lantern. The west gate: its stop-work was taken out, as at Nuremberg. I marked it for the guns.
+zh 我在灯下又读了一遍日志。西门：它的止动器被拆掉了，和纽伦堡一样。我把它标给了炮手。
+
+> The postern by our old quarter is still ours, Father. It opens for you, and not for them.
+zh 我们老城区旁的暗门还在我们手里，神父。它为你们打开，不为它们。
+
+> A gate is down. The way into the city is open.
+zh 一座城门被攻破。进城的路打开了。
+
+> I'm hit, Father. It is nothing. I'll walk back.
+zh 我中弹了，神父。没事。我能走回去。
+
+> Jakob has fallen.
+zh 雅各布倒下了。
+
+> Jakob had followed me from Fürth across an ocean. I buried him on the plateau, facing the city.
+zh 雅各布从菲尔特一路随我漂洋过海。我把他葬在高原上，面朝那座城。
+
+> The sorties are beaten back. The city shuts its gates.
+zh 出击被击退了。城中关闭了城门。
+
+> The machines outside the wall stop waiting. They come at the camp: beat them back and the night is over.
+zh 城墙外的机械不再等待。它们冲向营地：击退它们，这一夜就过去了。
+
+> Full day. The city calls its machines back behind the wall.
+zh 天光大亮。城中把机械召回城墙之后。
+
+> THE MINE: bring at least two pioneers to the old mine's mouth in the north of the camp. They go down the old galleries, under the wall, to the great spring's tower.
+zh 坑道：至少派两名工兵到营地北面的旧矿井口。他们会沿老坑道下到城墙下方，直抵大发条塔。
+
+> The old adits, Father. I hear the spring down there, louder than up here. The galleries go right under its tower.
+zh 这些老平硐，神父。我听到大发条在下面响，比上面还响。坑道就从它的塔正下方穿过。
+
+> I set the spring over the old shaft myself. The galleries run under it. Send your men down.
+zh 当年是我亲手把大发条装在老矿井上方的。坑道从它下面穿过。派你的人下去吧。
+
+> Jakob's log had the mine's plan, copied at Fürth from the guild's own papers. The galleries ran under the spring.
+zh 雅各布的日志里有矿井的平面图，是在菲尔特从行会自己的文件里抄来的。坑道从大发条下面穿过。
+
+> Your pioneers have all fallen. Three more come up from the baggage at the camp.
+zh 你的工兵全部阵亡。营地的辎重队又派上来三名。
+
+> The city will not wait for you: its machines come out at the camp. Send the pioneers down the old mine.
+zh 城中不会等你：它的机械正冲向营地。派工兵下到老矿井。
+
+> The pioneers are under the ground. Hold the mine's mouth until they reach the spring.
+zh 工兵已进入地下。守住矿井口，直到他们抵达大发条。
+
+> The city knows. Here they come. Hold the mouth!
+zh 城里察觉了。它们来了。守住井口！
+
+> The great spring's tower falls into the old shaft. Every machine in Concórdia runs down where it stands.
+zh 大发条塔坍入老矿井。康科迪亚的每台机械都在原地停了下来。
+
+> The ticking stopped. For the first time in seven years the city was quiet.
+zh 滴答声停了。七年来，这座城第一次安静下来。
+
+> We did not go in. Rome's letter said to stop the city, and the city had stopped.
+zh 我们没有进城。罗马的信上说要让这座城停下，而它已经停了。
+
+> The pioneers come back up the gallery.
+zh 工兵沿坑道返回地面。
+
+> Father, under us. Picks, and a spring. They are in the old galleries, coming to the camp.
+zh 神父，在我们下面。镐声，还有发条声。它们在老坑道里，正朝营地过来。
+
+> In the night the sentries heard digging under the camp. The galleries were the city's now.
+zh 夜里哨兵听到营地下面有挖掘声。坑道如今归城中所有了。
+
+> The city's machines are digging from the old galleries toward the siege park (pinged). They come up beside it with a mine: have men there when they come up.
+zh 城中的机械正从老坑道向攻城营挖掘（已标示）。它们会带着地雷在旁边钻出来：它们钻出时那里要有人。
+
+> They come up beside the siege park!
+zh 它们在攻城营旁边钻出来了！
+
+> Another wave out of the gates.
+zh 又一波从城门冲出。
+
+> Out of every gate at once, with the bolt-throwers.
+zh 所有城门同时出击，还带着弩炮。
+
+> Dusk. The city's machines go back behind the wall. The siege holds the road, and nothing more.
+zh 黄昏。城中的机械退回城墙之后。围城守住了道路，仅此而已。
+
+> We held the road and they held the wall, and for a year nobody moved.
+zh 我们守着道路，它们守着城墙，整整一年谁也没动。
+
+> The siege park's magazine goes up. The column goes back down off the plateau.
+zh 攻城营火药库爆炸了。纵队撤下高原。
+
+> A scratch. I have been hurt by worse things than a machine.
+zh 擦伤而已。比机械更狠的东西我都挨过。
+
+> You are the city: its works, its gates, its machines on the wall. The Crown digs its lines on the plateau. Break the siege: blow the siege park's magazine in the camp, or bring down the old priest, Father Ferrer.
+zh 你是那座城：它的工坊、城门，以及城墙上的机械。王冠在高原上挖掘工事。打破围城：炸毁营地中的攻城营火药库，或击倒老神父费雷尔。
+
+> The arsenal's Heavy Works makes Spring Ballistas and the BRASS SERPENT; its Escapement teaches the Netters the Long Chain. The plates under the streets keep everything wound.
+zh 兵工厂的重工坊制造弹簧弩炮和黄铜巨蛇；擒纵器教撒网兵学会长链。街道下的铜板让一切保持上紧发条。
+
+> More machines come out of the works: they are yours.
+zh 更多机械从工坊里出来：它们归你指挥。
+
+> Something moves in the old galleries under the wall, toward the great spring.
+zh 城墙下的老坑道里有东西在移动，正朝大发条而去。
+
+> The siege park's magazine goes up. The Crown's column goes back down off the plateau.
+zh 攻城营火药库爆炸了。王冠的纵队撤下高原。
+
+> The old priest falls before the wall.
+zh 老神父倒在城墙前。
+
+> The great spring falls into the shaft. The city runs down.
+zh 大发条坠入矿井。整座城停了下来。
+
+> Dusk. The siege still holds the road.
+zh 黄昏。围城仍守着道路。
+
+> I wrote to Rome that the city was crippled, not taken. Its works still turned, slowly, without their great spring.
+zh 我写信给罗马，说这座城已经残废，但未被攻下。没了大发条，它的工坊仍在缓缓转动。
+
+> I wrote to Rome that the city stood whole behind its wall, and the Crown held only the road.
+zh 我写信给罗马，说这座城在城墙后完好无损，王冠只守住了道路。
+
+> Jakob walked the lines with me every night after. He said the city ticked like a sick man's heart.
+zh 此后每晚雅各布都陪我巡视工事。他说那座城的滴答声像病人的心跳。
+
+> I have Jakob's log on my desk. I have written his name at the end of it.
+zh 雅各布的日志就在我的案头。我在最后写上了他的名字。
+
+> Hollweg stood on his wall to the end. He never looked away from his city.
+zh 霍尔韦格一直站在他的城墙上直到最后。他的目光从未离开过他的城。
+
+> Hollweg asked to see the lines at the end. He stood there a long time, and then asked me to hear his confession.
+zh 最后霍尔韦格请求看看工事。他在那里站了很久，然后请我听他告解。
+
+> Ferrer's report came to Rome in the spring. I read it twice.
+zh 费雷尔的报告在春天送到罗马。我读了两遍。
+
+> The city of gears was crippled that year. When the next report came it was still turning, a little slower.
+zh 那一年齿轮之城残废了。下一份报告传来时，它仍在运转，只是慢了一点。
+
+> The city of gears stood whole behind its wall. We had let it have a year, and its works had not stopped turning once.
+zh 齿轮之城在城墙后完好无损。我们给了它一年时间，它的工坊一刻也没停过。
+
+> And all that year the swarm came down the rivers, while the army was in the south.
+zh 而那一整年，大军在南方时，兽群一路顺河而下。
+
+> The army went to both fires that year, the swarm first and then the city, and put out neither.
+zh 那一年大军两处火都去扑了，先是兽群，然后是那座城，结果一处也没扑灭。
+
+> That is not how it went. The siege held. Hear it again from Ferrer.
+zh 事情并非如此。围城守住了。再听费雷尔讲一遍。
+
+> The siege lines before Concórdia, 2780.
+zh 康科迪亚城前的围城工事，2780 年。
+
+> The sortie at dawn.
+zh 黎明的出击。
+
+> On the walls of Concórdia.
+zh 在康科迪亚的城墙上。
+
+> The southern highlands, 2780. You are the army's southern column before Concórdia: Father Ferrer, Jakob, General Ruggieri's siege train, Musketeers and Guardsmen, Cuirassiers and the pioneers who dig.
+zh 南方高原，2780 年。你是康科迪亚城前的军队南路纵队：费雷尔神父、雅各布、鲁杰里将军的攻城辎重队、火枪手和近卫兵、胸甲骑兵，以及挖掘工事的工兵。
+
+> Dig the siege lines before the three gates, beat back the city's sorties, and keep the siege park's magazine standing.
+zh 在三座城门前挖掘围城工事，击退城中的出击，保住攻城营火药库。
+
+> If the city was fought first, its wall is unfinished: the old mine runs under it. If it waited a year, hold the road against everything it has.
+zh 如果先打这座城，它的城墙尚未完工：老矿井就在其下。如果它等了一年，就要用道路抵挡它的一切攻势。
+
+> The southern highlands, 2780. You are Concórdia: its wall, its arsenal in the old Nuremberg quarter, its machines and the great spring on the mine hill.
+zh 南方高原，2780 年。你是康科迪亚：它的城墙、老纽伦堡区的兵工厂、它的机械，以及矿山上的大发条。
+
+> Break the siege: blow the siege park's magazine in the Crown's camp, or bring down Father Ferrer, before the Crown's work is done.
+zh 打破围城：在王冠完成攻城之前，炸毁王冠营地中的攻城营火药库，或击倒费雷尔神父。
+
+> The siege of Concórdia, 2780.
+zh 康科迪亚之围，2780 年。
+
+> The army holds the road, but the city stands whole behind its wall.
+zh 大军守住了道路，但那座城在城墙后完好无损。
+
+> Jakob is not with Father Ferrer.
+zh 雅各布不在费雷尔神父身边。
+
+> The siege of Concórdia was broken.
+zh 康科迪亚之围被打破了。
+
+> NEW: PREPARED CHARGES. Research it at the camp's Armoury (it needs the Foundry): the powder comes in ready-made bags, and every Field Cannon and Mortar reloads a fifth faster. Against plates that must be hit again and again, it is the guns' science.
+zh 新内容：预制药包。在营地军械库研究（需要铸炮厂）：火药装在现成的药包里，每门野战炮和臼炮装填快五分之一。对付需要反复轰击的铜板，这是炮兵的学问。
+
+> NEW: THE GUNNER'S QUADRANT. Research it at the Armoury after Prepared Charges: the guns are laid by the quadrant, and every Field Cannon and Mortar reaches a tile farther, from behind the earthworks to the gates.
+zh 新内容：炮手象限仪。在军械库研究完预制药包后研究：火炮用象限仪瞄准，每门野战炮和臼炮射程远一格，从工事后就能打到城门。
+
+> NEW: THE FIFER. Soldiers in his ring load a little faster; his FIFE SOLO makes them load much faster for a few seconds. The camp's Armoury trains more.
+zh 新内容：横笛手。他光环内的士兵装填稍快；他的横笛独奏能在几秒内让他们装填快得多。营地军械库可以训练更多。
+
+> NEW: THE PIPER. Soldiers in his ring hit harder with the bayonet and the sword; his PIPES SOLO more for a few seconds. With a Drummer and a Fifer standing together they are a BAND: every ring stronger, every solo stronger. Play a SOLO when a sortie hits the earthworks.
+zh 新内容：风笛手。他光环内的士兵用刺刀和刀剑打得更重；他的风笛独奏能在几秒内加强效果。与鼓手和横笛手站在一起就组成军乐队：每个光环都更强，每次独奏都更强。出击冲到工事前时就来一次独奏。
+
+> NEW: THE SPRING BALLISTA. Made at the arsenal's Heavy Works: a bolt thrower on cog wheels whose screw goes through its target into the men behind. Hard on guns and earthworks; it cannot shoot what is close or in the air.
+zh 新内容：弹簧弩炮。在兵工厂的重工坊制造：一台装在齿轮上的弩炮，螺杆能穿透目标射中后面的人。克制火炮和土木工事；无法射击近处或空中的目标。
+
+> NEW: LONG CHAIN. Research it at the arsenal's Escapement: every Netter throws its net much farther, from behind the Clock Soldiers onto the gunners.
+zh 新内容：长链。在兵工厂的擒纵器研究：每个撒网兵投网更远，能从发条兵身后罩住炮手。
+
+> NEW: THE BRASS SERPENT. Made at the arsenal's Heavy Works: a serpent of linked gears with a biting head. Few gears make it fast and light; the Heavy Works builds more gears, and GROW sends one out to it: longer, tougher and slower. Damage breaks gears off its tail. LINK two Serpents and they are a HYDRA.
+zh 新内容：黄铜巨蛇。在兵工厂的重工坊制造：一条由齿轮相连、带撕咬头部的巨蛇。齿轮少时它又快又轻；重工坊会制造更多齿轮，成长会给它送去一个：更长、更结实、更慢。伤害会打掉它尾部的齿轮。连接两条巨蛇，它们就成为九头蛇。
+
+> Ned Hollins
+zh 内德·霍林斯
+
+> The fifer
+zh 横笛手
+
+> Sergeant Angus Ross, Lord Fairleigh's old piper, from Virginia to the highlands of Brazil.
+zh 安格斯·罗斯中士，费尔利勋爵的老风笛手，从弗吉尼亚一路来到巴西高原。
+
+> Ned Hollins, the youngest of the Hollins boys of Virginia, the army's fifer now.
+zh 内德·霍林斯，弗吉尼亚霍林斯家最小的儿子，如今是军中的横笛手。
+
+> An orphan of the burnt farm in Virginia, who grew up with the army and its fife.
+zh 弗吉尼亚那座被烧毁农场的孤儿，伴着军队和横笛长大。
+
+> Father Ferrer, old now, sent by Rome to the siege of Concórdia as its witness.
+zh 费雷尔神父，如今已年迈，被罗马派往康科迪亚之围作为见证人。
+
+> Jakob, Hollweg's old journeyman: he hears the city's ticking.
+zh 雅各布，霍尔韦格的老学徒：他能听见那座城的滴答声。
+
+> A pioneer of the siege train: he digs the earthworks and the mines.
+zh 攻城辎重队的工兵：他挖掘土木工事和坑道。
+
+> Meister Hollweg, with the Crown's column: a prisoner who asked to come.
+zh 霍尔韦格大师，随王冠纵队同行：一名主动请求随军的囚犯。
+
+> Meister Hollweg on the wall of his city, by the great spring.
+zh 霍尔韦格大师，站在他的城墙上，大发条旁。
+
+> Ferrer blew the great spring from under its own hill. The city limps now. It does not stop.
+zh 费雷尔从大发条自己的山下把它炸毁了。这座城如今一瘸一拐。但它没有停下。
+
+> Ferrer held the road a whole year before that wall. The city stood whole behind it, and grew.
+zh 费雷尔在那道城墙前守了整整一年道路。城在墙后完好无损，还在壮大。
+
+> Concórdia, the siege. The great spring's tower blown from the old mine. The city crippled, not taken.
+zh 康科迪亚之围。大发条塔被从老矿井下方炸毁。城已残废，但未被攻下。
+
+> Concórdia, the siege. The great sortie held. The road is ours, the city still its own.
+zh 康科迪亚之围。总出击被挡住了。道路归我们，城仍归它自己。
+
+> They brought the Crown's guns up the plateau. I stood on the wall by the spring and listened. The city did not tick any faster. It was not afraid.
+zh 他们把王冠的大炮拉上了高原。我站在发条旁的城墙上听着。城市的滴答声没有变快。它并不害怕。
+
+> I went up with Father Ferrer to the siege of my own city. I showed them the old shaft. Then I asked him to hear my confession.
+zh 我随费雷尔神父上山，围攻我自己的城市。我领他们看了那条旧矿井。然后我请他听我告解。
+
+> The city broke the siege's batteries: not how it went.
+zh 城市摧毁了围城的炮台：事情并非如此。

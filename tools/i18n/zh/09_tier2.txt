@@ -1,0 +1,118 @@
+# Simplified Chinese for tools/i18n/09_tier2.txt (see docs/more_languages.md)
+
+> Escapement
+zh 擒纵器
+
+> The Clockwork's tech building: it unlocks the Springer and holds the Tension research (HIGH LEAP). It uses Tension, so its gear ring must mesh with a Mainspring's ring (right beside it; an idler between them counts), and it must stay linked to the gear field: else it stands idle (NEEDS MAINSPRING). Needs a Light Works.
+zh 发条的科技建筑：解锁弹跳兵，并提供张力研究（高跃）。它消耗张力，因此其齿圈必须与主发条的齿圈啮合（紧挨着放；中间隔一个惰轮也算），并且必须与齿轮场保持联动，否则会闲置（需要主发条）。需要轻工坊。
+
+> Springer
+zh 弹跳兵
+
+> A jack-in-the-box on a coil spring: it hops about and shoots spinning screws from its drill arm, at the ground and up at flyers. JUMP: a short crouch, then a leap of up to 5 tiles (10 s to wind the spring again); flat or down any time, UP onto high ground once HIGH LEAP is researched and you can see the spot. It cannot shoot in the air. Costs Tension. Made at the Light Works once an Escapement works.
+zh 装在螺旋弹簧上的玩偶匣：它四处蹦跳，用钻臂发射旋转螺钉，可打地面也可向上打飞行单位。跳跃：短暂下蹲，然后跃出最多 5 格（弹簧重新上紧需 10 秒）；平地或向下随时可跳，研究高跃后才能向上跳到看得见的高地。空中无法射击。消耗张力。擒纵器运作后在轻工坊制造。
+
+> High Leap
+zh 高跃
+
+> HIGH LEAP
+zh 高跃
+
+> A stiffer spring: every Springer can JUMP UP onto high ground too (only where you can see).
+zh 更硬的弹簧：每个弹跳兵也能向上跳到高地（仅限看得见的地方）。
+
+> Winds TENSION, the Clockwork's second resource: a little by itself, more for every Winder cranking it (up to 3). Must stay linked to the gear field. Tension pays for the Springer and the Escapement's research; a building that uses Tension (the Escapement) must mesh its ring with a Mainspring's.
+zh 为发条的第二种资源张力上弦：自身缓慢产出，每多一名上弦工摇动就更多（最多 3 名）。必须与齿轮场保持联动。张力用于弹跳兵和擒纵器的研究；消耗张力的建筑（擒纵器）必须让齿圈与主发条的齿圈啮合。
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring that meshes with the gear field. It pays for the strong things: the Springer and the Escapement's research. A building that uses Tension (the Escapement) must mesh its ring with a Mainspring's.
+zh 发条的第二种资源，由上弦工摇动与齿轮场啮合的主发条产生。它用来支付强大的东西：弹跳兵和擒纵器的研究。消耗张力的建筑（擒纵器）必须让齿圈与主发条的齿圈啮合。
+
+> NEEDS MAINSPRING
+zh 需要主发条
+
+> MESHES MAINSPRING
+zh 与主发条啮合
+
+> Its ring meshes with no Mainspring: it will stand idle. Place it right beside a Mainspring.
+zh 它的齿圈没有与任何主发条啮合：它将闲置。请紧挨着主发条放置。
+
+> Not enough Tension: it needs %d. Winders cranking a Mainspring wind more.
+zh 张力不足：需要 %d。上弦工摇动主发条可获得更多张力。
+
+> Needs an Escapement first.
+zh 需要先建擒纵器。
+
+> The Escapement stands idle: mesh its gear ring with a Mainspring's.
+zh 擒纵器闲置中：让它的齿圈与主发条的齿圈啮合。
+
+> The Escapement is unlinked: its gear ring must mesh with the gear field.
+zh 擒纵器未联动：它的齿圈必须与齿轮场啮合。
+
+> Only a Springer can JUMP.
+zh 只有弹跳兵能跳跃。
+
+> It is already jumping.
+zh 它已经在跳了。
+
+> The spring is still winding back: JUMP in %d s.
+zh 弹簧仍在回卷：%d 秒后可跳跃。
+
+> It has run down: wind it up first.
+zh 它的发条已松：先给它上弦。
+
+> Jumping UP onto high ground needs HIGH LEAP: research it at the Escapement.
+zh 向上跳到高地需要高跃：在擒纵器研究。
+
+> No room to land there.
+zh 那里没有落脚的空间。
+
+> A Springer can only jump up where you can see.
+zh 弹跳兵只能向上跳到看得见的地方。
+
+> Too close to jump.
+zh 距离太近，无法跳跃。
+
+> JUMP
+zh 跳跃
+
+> Jump
+zh 跳跃
+
+> Tap where: after a short crouch the Springer leaps up to %d tiles along an arc (each Springer selected, to its own spot of the group). Flat ground and down a cliff any time; %s Not onto water, cliffs or buildings. It cannot shoot in the air; the spring winds back in %d s.
+zh 点击目标点：短暂下蹲后，弹跳兵沿弧线跃出最多 %d 格（每个选中的弹跳兵各跳到队形中自己的位置）。平地和跳下悬崖随时可行；%s 不能落在水面、悬崖或建筑上。空中无法射击；弹簧需 %d 秒回卷。
+
+> UP onto high ground too, where you can see (HIGH LEAP).
+zh 也能向上跳到看得见的高地（高跃）。
+
+> UP onto high ground once HIGH LEAP is researched at the Escapement (and only where you can see).
+zh 在擒纵器研究高跃后也能向上跳到高地（仅限看得见的地方）。
+
+> Tap where to JUMP (up to 5 tiles; up a cliff only with HIGH LEAP, where you can see)
+zh 点击跳跃目标（最多 5 格；只有研究高跃后才能跳上看得见的悬崖）
+
+> Click where to JUMP (up to 5 tiles; up a cliff only with HIGH LEAP, where you can see)
+zh 单击跳跃目标（最多 5 格；只有研究高跃后才能跳上看得见的悬崖）
+
+> NEEDS MAINSPRING: its ring meshes with no Mainspring, so it stands idle (no research, no Springers). Build a Mainspring right beside it.
+zh 需要主发条：它的齿圈没有与任何主发条啮合，因此闲置（无法研究，无法制造弹跳兵）。在它旁边紧挨着建一座主发条。
+
+> Working: its ring meshes with a Mainspring. Springers can be made at the Light Works%s.
+zh 运作中：它的齿圈与主发条啮合。可在轻工坊制造弹跳兵%s。
+
+> ; HIGH LEAP can be researched here
+zh ；此处可研究高跃
+
+> In the air.
+zh 空中。
+
+> JUMP ready
+zh 可以跳跃
+
+> JUMP in %d s
+zh %d 秒后可跳跃
+
+> HIGH LEAP: it can jump up onto high ground it can see.
+zh 高跃：它能向上跳到看得见的高地。
+
+> Flat and down only (HIGH LEAP at the Escapement: up too).
+zh 只能平跳或向下跳（在擒纵器研究高跃后可向上）。

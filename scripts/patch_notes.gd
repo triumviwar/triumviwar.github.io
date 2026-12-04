@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.350", "items": [
+		"New language: Simplified Chinese (简体中文), the whole game: menus, the HUD, help, the campaign, the tutorial and these patch notes. The language buttons are now one box in the top-right corner of the main menu (and in Settings): it shows your language's flag; tap it for the list of every language. Chinese text uses the Noto Sans SC font.",
+	]},
 	{"v": "0.38.349", "items": [
 		"The computers spend their money: when the bank piles up and nothing is being saved for, every idle production building trains, then another Barracks or Light Works goes up (a Mainspring first when the Clockwork is short of Tension), then supply. The Brood lays from its waiting eggs and makes room for its Sire's nest. Gathering spots no longer jump around: the Clockwork's Winder post and the Brood's staging point stay put unless a new threat comes.",
 	]},
@@ -2940,12 +2943,7 @@ static func current() -> Dictionary:
 ## translations live in scripts/lang/patch_<code>.gd, built by tools/i18n_patch_build.py).
 static func items(entry: Dictionary) -> Array:
 	var en: Array = entry["items"]
-	var tr: Dictionary = {}
-	match Loc.lang:
-		"pt":
-			tr = PatchPt.N
-		"es":
-			tr = PatchEs.N
+	var tr: Dictionary = Loc.lang_const(Loc.lang, "patch", "N")
 	if not tr.has(entry["v"]):
 		return en
 	var out: Array = []

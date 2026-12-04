@@ -1,0 +1,46 @@
+# Simplified Chinese for tools/i18n/67_reload_command.txt (see docs/more_languages.md)
+
+> RELOAD
+zh 装弹
+
+> Reload
+zh 装弹
+
+> Each one below a full load walks to the nearest powder that can fill it now (a Powder Wagon, a keg, or a Mill, Barracks or Town Hall while the bank has powder), stays until full, then walks back to where it was. Shift: after its other orders.
+zh 每个弹药未满的单位会走到此刻能为其补给的最近火药处（火药车、火药桶，或在库存有火药时的磨坊、兵营、市政厅），装满后再走回原处。Shift：在其他命令之后执行。
+
+> No powder to reload from now.
+zh 现在没有可补充的火药。
+
+> Nearest powder: %s.
+zh 最近的火药：%s。
+
+> the Powder Mill
+zh 火药磨坊
+
+> the Barracks
+zh 兵营
+
+> the Town Hall
+zh 市政厅
+
+> the Powder Wagon
+zh 火药车
+
+> a powder keg
+zh 一个火药桶
+
+> Off to reload: they come back once full.
+zh 前去装弹：装满后返回。
+
+> No Powder Wagon, keg, or Mill, Barracks or Town Hall with powder to reload from.
+zh 没有可补充弹药的火药车、火药桶，或存有火药的磨坊、兵营、市政厅。
+
+> They are all full.
+zh 他们都已装满。
+
+> Couldn't reach the powder: stopped.
+zh 无法到达火药处：已停止。
+
+> No more powder to reload from: the bank and the wagons are empty.
+zh 没有更多火药可补充：库存和火药车都空了。

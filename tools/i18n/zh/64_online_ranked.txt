@@ -1,0 +1,112 @@
+# Simplified Chinese for tools/i18n/64_online_ranked.txt (see docs/more_languages.md)
+
+> RANKED
+zh 排位赛
+
+> LEADERBOARD
+zh 排行榜
+
+> Signing in...
+zh 正在登录……
+
+> SEARCHING FOR AN OPPONENT
+zh 正在寻找对手
+
+> MATCH FOUND
+zh 找到对局
+
+> MATCH FOUND: starting the match server...
+zh 找到对局：正在启动对局服务器……
+
+> Connecting to the match server...
+zh 正在连接对局服务器……
+
+> FIND A MATCH
+zh 寻找对局
+
+> LADDER ADDRESS
+zh 天梯地址
+
+> SIGN IN AGAIN
+zh 重新登录
+
+> EUROPE
+zh 欧洲
+
+> N. AMERICA
+zh 北美
+
+> S. AMERICA
+zh 南美
+
+> ASIA
+zh 亚洲
+
+> ALL
+zh 全部
+
+> Ranked 1v1 on our servers: the match runs on a server, not on either player's device, so neither side can see through the fog or fake a result. Your rating moves with every match (the first 5 are placement matches).
+zh 在我们的服务器上进行 1v1 排位赛：对局在服务器上运行，而非任一玩家的设备上，因此双方都无法透视战争迷雾或伪造结果。你的评分随每场对局变化（前 5 场为定级赛）。
+
+> You play %s. A match is found for a rating close to yours; the wider the wait, the wider the search.
+zh 你使用%s。系统会为你匹配评分相近的对手；等待越久，搜索范围越宽。
+
+> PLACEMENT: %d matches left
+zh 定级赛：还剩 %d 场
+
+> RATING %d
+zh 评分 %d
+
+> %d won, %d lost
+zh %d 胜，%d 负
+
+> Against %s (%s, rating %d)
+zh 对手：%s（%s，评分 %d）
+
+> You: placement, %d matches left
+zh 你：定级中，还剩 %d 场
+
+> You: #%s, rating %d
+zh 你：第 %s 名，评分 %d
+
+> Nobody has finished their placement matches yet.
+zh 还没有人完成定级赛。
+
+> RANKED: waiting for the server's result...
+zh 排位赛：正在等待服务器的结果……
+
+> RANKED: %s
+zh 排位赛：%s
+
+> NO RESULT
+zh 无结果
+
+> You are banned from ranked play %s: %s. To appeal: %s
+zh 你已被禁止参加排位赛，期限：%s。原因：%s。申诉：%s
+
+> for good
+zh 永久
+
+> until %s
+zh 至 %s
+
+> The match could not start: %s
+zh 对局无法开始：%s
+
+> Can't reach the ranked server.
+zh 无法连接排位赛服务器。
+
+> The ranked server said no (%d).
+zh 排位赛服务器拒绝了请求（%d）。
+
+> Something went wrong.
+zh 出错了。
+
+> Too many orders at once: some were dropped.
+zh 指令同时过多：部分已被丢弃。
+
+> This ranked match refused you: %s.
+zh 此排位对局拒绝了你：%s。
+
+> Player %d is in.
+zh 玩家 %d 已加入。

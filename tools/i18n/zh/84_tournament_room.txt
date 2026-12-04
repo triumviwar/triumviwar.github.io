@@ -1,0 +1,277 @@
+# Simplified Chinese for tools/i18n/84_tournament_room.txt (see docs/more_languages.md)
+
+> ENTRANTS
+zh 参赛者
+
+> open seat
+zh 空位
+
+> Computers %d
+zh 电脑 %d
+
+> Teams of people have joined: remove them first, or keep the type.
+zh 已有真人队伍加入：请先移除他们，或保持当前类型。
+
+> SETTING UP
+zh 正在设置
+
+> The organiser is setting the tournament up. You see the room as it is; your own name and faction you can change.
+zh 组织者正在设置锦标赛。你看到的是房间当前的状态；你可以更改自己的名字和阵营。
+
+> Set the relay address on the ONLINE page first: until then nobody can join.
+zh 请先在「在线」页面设置中继地址：在此之前无人能加入。
+
+> The seats: who plays, open seats waiting for players, computers, closed seats. Move them up and down (or drag them) to change the seeding.
+zh 座位：谁参赛、等待玩家的空位、电脑、已关闭的座位。上下移动（或拖动）即可调整种子排位。
+
+> How the tournament is played: kind, type, format, series, factions, seeding, check-in, time limit. The bracket follows every change.
+zh 锦标赛的进行方式：类型、队伍、赛制、系列赛、阵营、种子排位、签到、时间限制。对阵图随每次更改更新。
+
+> The map pool and how each game's map is chosen.
+zh 地图池以及每局地图的选择方式。
+
+> The bracket as it will be drawn, redrawn on every change.
+zh 将生成的对阵图，每次更改后重新绘制。
+
+> The bracket as it will be drawn if you start now. Open seats show as 'open seat'; once every seat is filled it is exactly the bracket START draws.
+zh 如果现在开始将生成的对阵图。空位显示为「空位」；所有座位填满后，即与「开始」生成的对阵图完全一致。
+
+> Swiss: round 1 is shown. Each later round pairs players with the same score, so it is drawn when the round before is over.
+zh 瑞士轮：显示第1轮。之后每轮将同分玩家配对，因此要等上一轮结束后才抽签。
+
+> The group stage is shown. The playoffs are drawn from the groups' tables when every group is over.
+zh 显示小组赛阶段。所有小组结束后，根据各组积分表生成淘汰赛。
+
+> Random seeding: SHUFFLE (on ENTRANTS) draws again.
+zh 随机种子排位：「参赛者」中的「打乱」会重新抽签。
+
+> Drawn teams: the teams are drawn when you start; these are an example.
+zh 抽签分队：开始时才会抽签分队；当前只是示例。
+
+> %d people
+zh %d名真人
+
+> 1 person
+zh 1名真人
+
+> %d computers
+zh %d台电脑
+
+> 1 computer
+zh 1台电脑
+
+> %d open
+zh %d个空位
+
+> %d closed
+zh %d个已关闭
+
+> %d seats
+zh %d个座位
+
+> %d rounds
+zh %d轮
+
+> %d matches
+zh %d场比赛
+
+> SEATS
+zh 座位
+
+> Make it %d seats.
+zh 设为%d个座位。
+
+> No open seat: add a seat first.
+zh 没有空位：请先添加座位。
+
+> FILL WITH COMPUTERS
+zh 用电脑填满
+
+> REMOVE THE COMPUTERS
+zh 移除电脑
+
+> SHUFFLE
+zh 打乱
+
+> Open seats wait for players: they join from TOURNAMENTS > JOIN with the code %s.
+zh 空位等待玩家加入：他们从「锦标赛 > 加入」输入代码%s加入。
+
+> Keep this page open (or the game running) while they join: your game is the tournament's desk.
+zh 玩家加入期间请保持此页面打开（或游戏运行）：你的游戏就是锦标赛的赛务台。
+
+> Type a person's name in an open seat, or put a computer there. A person plays on this device or by your side; you enter the results.
+zh 在空位中输入一个人的名字，或放入电脑。真人在本设备上或在你身边进行游戏；由你填写结果。
+
+> Put computers in the seats (FILL WITH COMPUTERS fills them all), then start and watch or play every game quickly.
+zh 在座位中放入电脑（「用电脑填满」会填满所有座位），然后开始，观看或快速完成每一局。
+
+> A person against a computer plays the game on their own device; the computers' own games are played by the organiser.
+zh 真人对电脑时，在其自己的设备上进行对局；电脑之间的对局由组织者进行。
+
+> Drawn teams: every seat is one player; the teams of %d are drawn when the tournament starts.
+zh 抽签分队：每个座位是一名玩家；锦标赛开始时抽签组成%d人队伍。
+
+> Seeding by hand: the first seat filled is seed 1. Use the arrows or drag a seat to move it.
+zh 手动种子排位：第一个填入的座位为1号种子。使用箭头或拖动座位来移动。
+
+> Seeding by rating: the highest rating is seed 1. A computer's rating comes from its level; type a person's.
+zh 按评分排位：评分最高者为1号种子。电脑的评分取决于其难度；真人的评分需手动输入。
+
+> The seat's number. With seeding by hand the filled seats in order are the seeds (seed 1 the first). Drag the seat to move it.
+zh 座位编号。手动种子排位时，已填座位的顺序即为种子顺序（第一个为1号种子）。拖动座位即可移动。
+
+> Closed
+zh 已关闭
+
+> Open: waiting for a player
+zh 空位：等待玩家
+
+> Open
+zh 空位
+
+> A person's name (a team's name in a team tournament), then ADD or Enter.
+zh 输入一个人的名字（团队锦标赛中为队名），然后点「添加」或按Enter。
+
+> Organiser
+zh 组织者
+
+> Organiser's team
+zh 组织者的队伍
+
+> The name shown in the bracket. Type and press Enter.
+zh 对阵图中显示的名字。输入后按Enter。
+
+> (you)
+zh （你）
+
+> This entrant's rating for seeding by rating (the highest is seed 1).
+zh 该参赛者用于按评分排位的评分（最高者为1号种子）。
+
+> RATING
+zh 评分
+
+> rating %d
+zh 评分%d
+
+> KICK
+zh 踢出
+
+> This player's name. Type and press Enter.
+zh 该玩家的名字。输入后按Enter。
+
+> %d more to join: players type the team's name, %s, when they join.
+zh 还需%d人加入：玩家加入时输入队名「%s」。
+
+> %d more players needed.
+zh 还需要%d名玩家。
+
+> The faction played (Random: a faction by the match's dice). In a team tournament, or with factions locked for the whole tournament, it is kept in every game.
+zh 使用的阵营（随机：由对局的骰子决定阵营）。在团队锦标赛中，或阵营在整个锦标赛中锁定时，每局都保持不变。
+
+> The computer's plan: how it plays (its build and strategy).
+zh 电脑的方案：它的打法（建造顺序和策略）。
+
+> The computer's level, Easy to Brutal.
+zh 电脑的难度，从简单到残酷。
+
+> SWISS ROUNDS
+zh 瑞士轮轮数
+
+> As many as it takes
+zh 按需决定
+
+> 3 rounds
+zh 3轮
+
+> 4 rounds
+zh 4轮
+
+> 5 rounds
+zh 5轮
+
+> 6 rounds
+zh 6轮
+
+> 7 rounds
+zh 7轮
+
+> By hand (the seats' order)
+zh 手动（按座位顺序）
+
+> By rating (highest first)
+zh 按评分（最高者优先）
+
+> No map in the pool fits this tournament.
+zh 地图池中没有适合本锦标赛的地图。
+
+> How many seats the tournament has. Open seats wait for players (online) or for you to fill them; a seat with someone in it is never taken away.
+zh 锦标赛的座位数。空位等待玩家加入（在线）或由你填入；有人的座位永远不会被移除。
+
+> Put a computer player in the first open seat. Change its faction, plan and level in its seat.
+zh 在第一个空位放入电脑玩家。可在其座位中更改阵营、方案和难度。
+
+> Put a computer player in this seat.
+zh 在此座位放入电脑玩家。
+
+> Close this seat: nobody can take it, and it is left out of the bracket.
+zh 关闭此座位：无人能占用，且不计入对阵图。
+
+> Open this seat again: a player can take it.
+zh 重新开放此座位：玩家可以占用。
+
+> Move up one seat (a better seed).
+zh 上移一个座位（更好的种子）。
+
+> Move down one seat (a worse seed).
+zh 下移一个座位（更差的种子）。
+
+> Take this player out of the tournament. The seat opens again.
+zh 将该玩家移出锦标赛。座位重新开放。
+
+> Take this entrant out. The seat opens again.
+zh 将该参赛者移出。座位重新开放。
+
+> Open a new tournament's room at once: its seats, its rules, its maps and its bracket side by side. Change anything in place, add computers, then start it.
+zh 立即打开新锦标赛的房间：座位、规则、地图和对阵图并列显示。可就地修改任何内容、添加电脑，然后开始。
+
+> Put a computer player in every open seat (their factions and plans mixed). Change any of them in its seat.
+zh 在每个空位放入电脑玩家（阵营和方案混合）。可在座位中更改任意一个。
+
+> Take every computer player out. Their seats open again.
+zh 移除所有电脑玩家。其座位重新开放。
+
+> Put a team of computer players in the first open seat.
+zh 在第一个空位放入一支电脑队伍。
+
+> Draw the random seeding again: the bracket beside shows the new draw.
+zh 重新抽取随机种子排位：旁边的对阵图会显示新的抽签结果。
+
+> PLAY IT HERE
+zh 在此进行
+
+> Play this game on this device: the person against the computer. The result goes into the bracket by itself.
+zh 在本设备上进行本局：真人对电脑。结果会自动计入对阵图。
+
+> The seats: who plays, open seats, computers, closed seats.
+zh 座位：谁参赛、空位、电脑、已关闭的座位。
+
+> How many rounds a Swiss tournament plays. 'As many as it takes' is enough rounds to halve the field down to one (4 for 16 players).
+zh 瑞士轮锦标赛的轮数。「按需决定」即足以将参赛者逐轮减半直至剩一人的轮数（16人为4轮）。
+
+> By hand: the seats' order is the seeding (the first filled seat is seed 1). Move a seat with its arrows, or drag it.
+zh 手动：座位顺序即种子排位（第一个填入的座位为1号种子）。用箭头或拖动来移动座位。
+
+> By rating: the highest rating is seed 1. A computer's rating comes from its level (Easy 1000, Normal 1300, Hard 1600, Brutal 1900); type each person's in their seat (1500 until then).
+zh 按评分：评分最高者为1号种子。电脑的评分取决于其难度（简单1000，普通1300，困难1600，残酷1900）；真人的评分在其座位中输入（未输入时为1500）。
+
+> A person against the computer: the game is played on this device and its result goes into the bracket by itself.
+zh 真人对电脑：对局在本设备上进行，结果自动计入对阵图。
+
+> A person against the computer: that person plays it on their own device.
+zh 真人对电脑：该玩家在自己的设备上进行。
+
+> %s hosts the room %s: you join it from here, in your own seat (wait until the host is in it).
+zh %s创建房间%s：你从这里加入，坐在自己的位置上（请等主机进入房间）。
+
+> No clear leader at the time limit: play the game again.
+zh 时间到时无明显领先者：重赛本局。

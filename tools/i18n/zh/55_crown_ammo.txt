@@ -1,0 +1,40 @@
+# Simplified Chinese for tools/i18n/55_crown_ammo.txt (see docs/more_languages.md)
+
+> ARM WITH POWDER
+zh 配发火药
+
+> Arm with powder (glowing = on)
+zh 配发火药（发光 = 开启）
+
+> On: Musketeers, Officers, Horsemen and Dragoons come out with the shots the powder in the bank pays for (1 powder a shot: 10 a Musketeer, 5 an Officer's pistol; less powder, fewer shots). Off: they come out with no shots and fight with bayonet or sabre until they refill at a Mill, Town Hall or Powder Wagon; the powder is kept for the guns, and this Barracks refills nobody.
+zh 开启：火枪手、军官、骑手和龙骑兵出营时携带库存火药所能支付的弹药（1 火药一发：火枪手 10 发，军官的手枪 5 发；火药少则弹药少）。关闭：他们出营时没有弹药，用刺刀或马刀作战，直到在磨坊、市政厅或火药车补充；火药留给火炮，此兵营不为任何人补充弹药。
+
+> Arm with powder off: recruits come out with no shots (bayonet or sabre); the powder is kept for the guns.
+zh 配发火药已关闭：新兵出营时没有弹药（用刺刀或马刀）；火药留给火炮。
+
+> Arm with powder on: recruits come out with the shots the bank pays for.
+zh 配发火药已开启：新兵出营时携带库存所能支付的弹药。
+
+> ammunition:
+zh 弹药：
+
+> no ammunition (ARM WITH POWDER off)
+zh 无弹药（配发火药已关闭）
+
+> no ammunition (no powder)
+zh 无弹药（没有火药）
+
+> %d of %d shots (%d powder)
+zh %d/%d 发弹药（%d 火药）
+
+> %d powder for %d shots
+zh %d 火药可装 %d 发
+
+> NO AMMO
+zh 无弹药
+
+> RELOADING
+zh 装弹中
+
+> reloads on foot or at a Mill, Barracks, Hall or Wagon
+zh 可原地装弹，或在磨坊、兵营、主基地或火药车装弹

@@ -1,0 +1,718 @@
+# Simplified Chinese for tools/i18n/82_world_war.txt (see docs/more_languages.md)
+
+> WORLD WAR
+zh 世界大战
+
+> The Crown, the Clockwork and the Brood fight for the whole world, region by region. One turn is a season: march your armies, raise new ones, build, and fight every battle on the field or let it be decided at once. Not the campaign's story: a war of your own.
+zh 王冠、发条和巢群逐个地区争夺整个世界。一回合为一季：调动军队、组建新军、建造，每场战斗可亲自上阵，也可立即判定结果。不是战役的故事：而是你自己的战争。
+
+> YOUR WARS
+zh 你的战争
+
+> %s, season %d
+zh %s，第%d季
+
+> won by %s
+zh %s获胜
+
+> CONTINUE
+zh 继续
+
+> A NEW WAR
+zh 新的战争
+
+> HOW TO WIN
+zh 胜利条件
+
+> THE LAST SEASON
+zh 最后一季
+
+> STORY HEROES
+zh 故事英雄
+
+> A war always ends at its last season: then the side holding the most land wins. Story heroes lead armies: Lord Fairleigh, Captain Ruggieri and Lieutenant Valadares for the Crown, Meister Hollweg for the Clockwork (+10% to the army each leads). The Brood has no heroes: its armies grow back in its swamps.
+zh 战争总在最后一季结束：届时占领土地最多的一方获胜。故事英雄可率领军队：王冠有费尔利勋爵、鲁杰里上尉和瓦拉达雷斯中尉，发条有霍尔韦格大师（各自率领的军队+10%）。巢群没有英雄：它的军队会在沼泽中重新长出。
+
+> START THE WAR
+zh 开始战争
+
+> At least two sides must be in the war.
+zh 至少需要两方参战。
+
+> NO LAST SEASON
+zh 无最后一季
+
+> %d SEASONS (%d YEARS)
+zh %d季（%d年）
+
+> END TURN
+zh 结束回合
+
+> (season %d of %d)
+zh （第%d季，共%d季）
+
+> %s's turn
+zh %s的回合
+
+> Gold %d  ·  income %d, upkeep %d a season  ·  lands %d, key regions %d
+zh 金币 %d  ·  每季收入%d，维持费%d  ·  领土%d，关键地区%d
+
+> The war is over.
+zh 战争结束了。
+
+> %s is moving...
+zh %s行动中……
+
+> Tap a glowing region to march there (a dotted line is a sea crossing). Tap the army again to let it go.
+zh 点击发光的地区向那里进军（虚线表示渡海）。再次点击军队可取消选择。
+
+> This army has marched this season. Pick another army, or END TURN.
+zh 这支军队本季已经进军。选择另一支军队，或结束回合。
+
+> Your armies are the discs with a gold ring. Tap one, then a glowing region to march. Tap a region of yours to build or raise soldiers. Then END TURN.
+zh 你的军队是带金环的圆盘。点击一支，再点击发光的地区即可进军。点击你的地区可建造或征兵。然后结束回合。
+
+> capital
+zh 首都
+
+> key region
+zh 关键地区
+
+> port
+zh 港口
+
+> Held by: %s
+zh 控制方：%s
+
+> Worth %d: %d gold a season to %s.
+zh 价值%d：每季%d金币，归%s。
+
+> Unrest %d of 100 (from 40 it may rise and break free).
+zh 动乱%d/100（达到40后可能起义并脱离控制）。
+
+> Building: %s.
+zh 建筑：%s。
+
+> none
+zh 无
+
+> Worth %d. Free land, held by its own militia (strength %d).
+zh 价值%d。无主之地，由当地民兵守卫（战力%d）。
+
+> BUILD (one a region)
+zh 建造（每地区一座）
+
+> %s  (%d gold)
+zh %s  （%d金币）
+
+> RAISE SOLDIERS
+zh 征兵
+
+> %d %s, strength %d.
+zh %d %s，战力%d。
+
+> Soldiers are raised at your capital and in regions with your %s.
+zh 可在你的首都和有你的%s的地区征兵。
+
+> %s's army: strength %d
+zh %s的军队：战力%d
+
+> Veterans: +%d%% strength.
+zh 老兵：战力+%d%%。
+
+> Led by %s.
+zh 由%s率领。
+
+> It has marched this season.
+zh 本季已进军。
+
+> It can march: tap a glowing region.
+zh 可以进军：点击发光的地区。
+
+> MARCH WITH THIS ARMY
+zh 率此军进军
+
+> SPLIT IN TWO
+zh 一分为二
+
+> Half of each kind of soldier forms a second army here.
+zh 每种士兵各分一半，在此组成第二支军队。
+
+> soldiers can be raised here
+zh 可在此征兵
+
+> +%d to its defence
+zh 防御+%d
+
+> -%d unrest a season
+zh 每季动乱-%d
+
+> +%d%% income
+zh 收入+%d%%
+
+> +10% more for each Trade Post next to it
+zh 每个相邻的贸易站再+10%
+
+> the land becomes wet: the Clockwork rusts in it
+zh 土地变得潮湿：发条在此会生锈
+
+> armies here get back 10% a season
+zh 此地军队每季恢复10%
+
+> Pass the device to the player of %s.
+zh 把设备交给%s的玩家。
+
+> New to this? Press HELP at the top at any time.
+zh 新手？随时按顶部的“帮助”。
+
+> %s: %s's turn
+zh %s：%s的回合
+
+> %s attacks %s, held by %s.
+zh %s进攻%s（由%s控制）。
+
+> Attacker: %s (strength %d with its bonuses).
+zh 进攻方：%s（含加成战力%d）。
+
+> Defender: %s, and the region's guard %d (strength %d with its bonuses).
+zh 防守方：%s，以及地区守军%d（含加成战力%d）。
+
+> If it is decided at once, your side wins about %d times in 100.
+zh 若立即判定，你方大约每100次能赢%d次。
+
+> FIGHT IT: play the battle yourself on a %s map with exactly these armies; the survivors go back to the world map.
+zh 亲自上阵：在%s地图上以这些军队亲自指挥战斗；幸存者返回世界地图。
+
+> BATTLE OF %s
+zh %s之战
+
+> no army
+zh 无军队
+
+> WHAT HAPPENED (newest first)
+zh 战况（最新在前）
+
+> %s: %d regions, %d key regions%s.
+zh %s：%d个地区，%d个关键地区%s。
+
+>  (fallen)
+zh （已陷落）
+
+> %s WINS THE WAR
+zh %s赢得战争
+
+> NO ONE WINS THE WAR
+zh 无人赢得战争
+
+> HOW THE WORLD WAR WORKS
+zh 世界大战玩法
+
+> The war begins: %s.
+zh 战争开始：%s。
+
+> A storm at sea: %s's army sailing to %s loses a fifth of its men.
+zh 海上风暴：%s开往%s的军队损失五分之一的兵力。
+
+> The Brood can't live in the cold: %s is laid waste and left free.
+zh 巢群无法在寒冷中生存：%s被摧毁，成为无主之地。
+
+> The Queen is dead: %s took %s and the Brood is broken.
+zh 巢后已死：%s攻占了%s，巢群溃散。
+
+> Income %d gold, upkeep of armies and far lands %d.
+zh 收入%d金币，军队和远地维持费%d。
+
+> The treasury is empty: unpaid soldiers desert (each army loses %d%%).
+zh 国库空了：欠饷的士兵开小差（每支军队损失%d%%）。
+
+> Rust: the army at %s loses %d%% of its men.
+zh 锈蚀：%s的军队损失%d%%的兵力。
+
+> The war is over: %s wins.
+zh 战争结束：%s获胜。
+
+> Horsemen
+zh 骑手
+
+> Field Cannons
+zh 野战炮
+
+> Clock Soldiers
+zh 发条兵
+
+> Springers
+zh 弹跳兵
+
+> Brutes
+zh 蛮兽
+
+> Fort
+zh 要塞
+
+> Market
+zh 市场
+
+> Works
+zh 工坊
+
+> Trade Post
+zh 贸易站
+
+> Nest
+zh 巢穴
+
+> Swamp
+zh 沼泽
+
+> Never falls back in disorder: loses only half as much when beaten.
+zh 从不溃退：战败时损失只有一半。
+
+> His guns: +15% more when attacking a region with a building or a capital.
+zh 他的火炮：进攻有建筑或首都的地区时再+15%。
+
+> Lieutenant Valadares
+zh 瓦拉达雷斯中尉
+
+> Knows the sea and the jungle: no storms, no jungle penalty, +10% in the jungle.
+zh 熟悉大海和丛林：不受风暴影响，无丛林惩罚，丛林中+10%。
+
+> His army never rusts, at sea or in the wet.
+zh 他的军队永不生锈，无论在海上还是潮湿之地。
+
+> EASY COMPUTER
+zh 简单电脑
+
+> NORMAL COMPUTER
+zh 普通电脑
+
+> HARD COMPUTER
+zh 困难电脑
+
+> NOT IN THIS WAR
+zh 未参战
+
+> TAKE THE ENEMY CAPITALS
+zh 攻占敌方首都
+
+> HOLD 8 OF THE 15 KEY REGIONS
+zh 控制15个关键地区中的8个
+
+> THE MOST LAND AT THE LAST SEASON
+zh 最后一季领土最多
+
+> Temperate land: good for everyone.
+zh 温带：适合所有阵营。
+
+> Cold land: the Brood can't live here (its armies lose 30% a season, more in winter) and can't hold it.
+zh 寒地：巢群无法在此生存（其军队每季损失30%，冬季更多），也无法占据此地。
+
+> Wet land: the Clockwork rusts here (its armies lose 10% a season); the Brood fights well here.
+zh 湿地：发条在此生锈（其军队每季损失10%）；巢群在此作战出色。
+
+> Jungle: the Brood's home ground; the Clockwork rusts here.
+zh 丛林：巢群的主场；发条在此生锈。
+
+> Desert: poor land for the Brood.
+zh 沙漠：对巢群而言是贫瘠之地。
+
+> WHAT THIS IS
+zh 这是什么
+
+> A war for the whole world. Each side holds regions; each turn is one season. On your turn you march your armies, raise soldiers and put up buildings, then press END TURN. The computers then play their turns quickly.
+zh 一场席卷全世界的战争。各方占据地区，每回合为一个季节。轮到你时，调动军队、招募士兵、修建建筑，然后按「结束回合」。之后电脑会快速完成它们的回合。
+
+> ARMIES
+zh 军队
+
+> An army is a disc on the map in its side's colour; the number is its strength (the worth of its soldiers in gold). A gold ring means it can still march this season. Tap it, then tap a glowing region next to it. A dotted line is a sea lane between two ports: armies may sail along it (one crossing in ten meets a storm and loses a fifth of its men).
+zh 军队是地图上带有阵营颜色的圆盘，数字代表其实力（士兵价值折合的金币）。金色圆环表示本季仍可行军。点击军队，再点击相邻的发光地区。虚线是两座港口之间的航线：军队可沿其航行（每十次渡海有一次遭遇风暴，损失五分之一兵力）。
+
+> BATTLES
+zh 战斗
+
+> Marching into a region held by another side, or by free militia, starts a battle. If both sides have armies and one is yours, you choose: FIGHT IT (play it yourself as a skirmish on a map of that kind of land, with exactly the armies on the world map, and the survivors are carried back) or AUTO-RESOLVE (decided at once: strength against strength, the defender's bonus, the land, a little luck). The loser falls back to a region of its own next door, or is lost. Winners become veterans: +10% strength a rank, up to three.
+zh 进军被其他阵营或自由民兵占据的地区会引发战斗。若双方都有军队且其中一方是你，由你选择：亲自作战（在该类地形的地图上以遭遇战形式亲自指挥，兵力与世界地图上的军队完全一致，幸存者会被带回）或自动结算（立即判定：比较双方实力、守方加成、地形以及些许运气）。败方撤退至相邻的己方地区，否则全军覆没。胜者成为老兵：每级实力+10%，最多三级。
+
+> DEFENCE
+zh 防御
+
+> A defender gets +20% (+35% at a capital), and the region's own guard: its worth x 250, a capital 1,500 more (less as the war goes on), and a Fort, Works or Nest adds 400. Capitals are hard to take. An army far from its capital fights a little weaker (its supply lines are long).
+zh 守方获得+20%加成（首都为+35%），并有该地区自身的守卫：其价值 x 250，首都另加1,500（随战争推进逐渐减少），要塞、工坊或巢穴再加400。首都难以攻取。远离首都的军队战斗力略弱（补给线过长）。
+
+> MONEY
+zh 资金
+
+> Each region pays gold every season (its worth x 50, less where your side lives badly). The more land you hold, the less each new region adds. Armies cost 8% of their worth a season to keep, and regions far from your capital cost more (a sea crossing counts as two steps).
+zh 每个地区每季提供金币（其价值 x 50，在本方难以生存的地方更少）。占据的土地越多，每个新地区带来的收益越少。军队每季维持费用为其价值的8%，远离首都的地区花费更高（一次渡海算作两步）。
+
+> UNREST
+zh 动乱
+
+> Regions far from your capital (or from your nearest Fort, Works or Nest), or in a climate your side hates, grow restless; a big empire is restless everywhere. Above 40 a region may rise and become free again. An army standing there, a Church, a Regulator or a Nest calm it.
+zh 远离首都（或最近的要塞、工坊、巢穴）的地区，或处于本方厌恶气候中的地区，会逐渐躁动；庞大的帝国处处不安。动乱超过40时，地区可能起义并重获自由。驻军、教堂、调节器或巢穴可平息动乱。
+
+> THE SIDES
+zh 各方阵营
+
+> THE CROWN (purple) holds Rome; it fights a little better in temperate land and dislikes the jungle and the desert; Churches calm its lands, Forts raise its soldiers. THE CLOCKWORK (red) holds Nuremberg; it fights a little better in temperate land and earns as well in the cold; it RUSTS in wet land and the jungle (10% a season, 5% at each sea crossing), and its Trade Posts earn more side by side. THE BROOD (green) is the creatures of its Queen in the Amazon; it CAN'T LIVE IN THE COLD (30% a season, and it can't hold cold land), it fights well in the jungle and the wetlands, its creatures hunt men well (+25% against the Crown, +5% against the Clockwork) but a tenth die in the ships' holds at each sea crossing, and its Swamps turn land wet.
+zh 王冠（紫色）据守罗马；在温带作战略强，不喜丛林与沙漠；教堂安抚其领地，要塞为其招募士兵。发条（红色）据守纽伦堡；在温带作战略强，在寒地收入不减；在湿地和丛林会生锈（每季10%，每次渡海5%），其贸易站相邻时收益更高。巢群（绿色）是巢后在亚马孙繁育的生物；无法在寒地生存（每季30%，且无法占据寒地），在丛林和湿地作战出色，其生物善于猎杀人类（对王冠+25%，对发条+5%），但每次渡海会有十分之一死在船舱中，其沼泽会让土地变湿。
+
+> WINNING
+zh 胜利
+
+> A side whose capital is taken is out of the war (for the Brood: the Queen is dead). The war ends when one side is left, or (by the setup) when a side holds 8 of the 15 key regions (the diamonds; capitals are stars), and always at the last season: then the most land wins.
+zh 首都被攻占的一方退出战争（巢群则为巢后死亡）。只剩一方时战争结束，或（视设置而定）某方控制15个关键地区（菱形；首都为星形）中的8个时结束；最后一季也必然结束：届时领土最多者获胜。
+
+> SAVING
+zh 保存
+
+> The war is saved at the end of every turn. SAVE & LEAVE goes back to your wars; CONTINUE there brings it back.
+zh 每回合结束时自动保存战争。「保存并离开」返回你的战争列表；在那里点「继续」即可回到战争。
+
+> Free lands
+zh 自由领地
+
+> Spring
+zh 春
+
+> Summer
+zh 夏
+
+> Winter
+zh 冬
+
+> %s is wounded and carried back to %s.
+zh %s负伤，被送回%s。
+
+> That army can't go there this turn.
+zh 那支军队本回合无法前往该处。
+
+> The army was lost at sea.
+zh 军队葬身海上。
+
+> The armies join.
+zh 军队会合。
+
+> %s wins at %s.
+zh %s在%s获胜。
+
+> %s holds %s against %s.
+zh %s守住了%s，击退%s。
+
+> %s's army falls back to %s.
+zh %s的军队撤退至%s。
+
+> %s's army has nowhere to fall back to and is lost.
+zh %s的军队无路可退，全军覆没。
+
+> %s has fallen: %s took %s.
+zh %s已陷落：%s攻占了%s。
+
+> %s wins the battle of %s.
+zh %s赢得了%s之战。
+
+> %s holds %s in the battle against %s.
+zh %s在与%s的战斗中守住了%s。
+
+> Not one of your buildings.
+zh 不是你的建筑。
+
+> You don't hold this region.
+zh 你不控制此地区。
+
+> This region already has a building.
+zh 此地区已有建筑。
+
+> Something was built here this season.
+zh 本季此处已建造过建筑。
+
+> No swamp grows here (too cold or too dry).
+zh 此处无法生成沼泽（太冷或太干）。
+
+> An enemy army stands here.
+zh 此处有敌军驻扎。
+
+> Not one of your regiments.
+zh 不是你的部队。
+
+> Armies are raised only at your capital and your %s.
+zh 军队只能在你的首都和你的%s招募。
+
+> Cold: the army at %s loses %d%% of its creatures.
+zh 寒冷：%s的军队损失了%d%%的生物。
+
+> %s is back and leads the army at %s.
+zh %s归来，率领%s的军队。
+
+> %s rises against %s and is free again.
+zh %s起义反抗%s，重获自由。
+
+> A plague year: every army in the jungle or the wetlands loses a tenth.
+zh 瘟疫之年：丛林和湿地中的每支军队损失十分之一。
+
+> A council meets in Rome: the Crown's lands grow calmer this season.
+zh 罗马召开会议：本季王冠的领地更加安定。
+
+> A council meets in Rome, but Rome is not the Crown's: nothing comes of it.
+zh 罗马召开会议，但罗马已不属于王冠：一无所获。
+
+> A season of storms: sea crossings meet storms three times as often.
+zh 风暴之季：渡海遭遇风暴的几率提高为三倍。
+
+> A good harvest: every side gets 100 gold.
+zh 丰收之年：每方获得100金币。
+
+> %s begins.
+zh %s开始。
+
+> The war is over: no one is left.
+zh 战争结束：无人幸存。
+
+> SAVE & LEAVE
+zh 保存并离开
+
+> AUTO-RESOLVE
+zh 自动结算
+
+> FIGHT IT
+zh 亲自作战
+
+> LOOK AT THE MAP
+zh 查看地图
+
+> BACK TO THE WARS
+zh 返回战争列表
+
+> Delete this war for good?
+zh 永久删除这场战争？
+
+> capital Rome; forts, churches, markets
+zh 首都罗马；要塞、教堂、市场
+
+> capital Nuremberg; works and trade posts; rusts in the wet
+zh 首都纽伦堡；工坊和贸易站；遇湿生锈
+
+> its Queen in the Amazon; nests and swamps; can't live in the cold
+zh 巢后位于亚马孙；巢穴和沼泽；无法在寒地生存
+
+> LOG
+zh 日志
+
+> temperate
+zh 温带
+
+> cold
+zh 寒地
+
+> wet
+zh 湿地
+
+> jungle
+zh 丛林
+
+> desert
+zh 沙漠
+
+> No one
+zh 无人
+
+> no one
+zh 无人
+
+> Naples
+zh 那不勒斯
+
+> Milan
+zh 米兰
+
+> Low Countries
+zh 低地国家
+
+> Rhineland
+zh 莱茵兰
+
+> Saxony
+zh 萨克森
+
+> Vienna
+zh 维也纳
+
+> Hungary
+zh 匈牙利
+
+> Poland
+zh 波兰
+
+> Muscovy
+zh 莫斯科大公国
+
+> Scandinavia
+zh 斯堪的纳维亚
+
+> London
+zh 伦敦
+
+> Scotland
+zh 苏格兰
+
+> Lisbon
+zh 里斯本
+
+> Castile
+zh 卡斯蒂利亚
+
+> Andalusia
+zh 安达卢西亚
+
+> Constantinople
+zh 君士坦丁堡
+
+> Morocco
+zh 摩洛哥
+
+> Egypt
+zh 埃及
+
+> Sahara
+zh 撒哈拉
+
+> Guinea
+zh 几内亚
+
+> Kongo
+zh 刚果
+
+> Luanda
+zh 罗安达
+
+> Ethiopia
+zh 埃塞俄比亚
+
+> Mozambique
+zh 莫桑比克
+
+> The Cape
+zh 好望角
+
+> Arabia
+zh 阿拉伯
+
+> Persia
+zh 波斯
+
+> Goa
+zh 果阿
+
+> Bengal
+zh 孟加拉
+
+> Malacca
+zh 马六甲
+
+> Canton
+zh 广州
+
+> Manila
+zh 马尼拉
+
+> Nagasaki
+zh 长崎
+
+> Siberia
+zh 西伯利亚
+
+> Tartary
+zh 鞑靼
+
+> New Holland
+zh 新荷兰
+
+> Quebec
+zh 魁北克
+
+> New England
+zh 新英格兰
+
+> Ohio
+zh 俄亥俄
+
+> Louisiana
+zh 路易斯安那
+
+> Great Plains
+zh 大平原
+
+> New Spain
+zh 新西班牙
+
+> California
+zh 加利福尼亚
+
+> Caribbean
+zh 加勒比
+
+> New Granada
+zh 新格拉纳达
+
+> Peru
+zh 秘鲁
+
+> The Amazon
+zh 亚马孙
+
+> Pará
+zh 帕拉
+
+> Bahia
+zh 巴伊亚
+
+> Minas Gerais
+zh 米纳斯吉拉斯
+
+> Rio de Janeiro
+zh 里约热内卢
+
+> Mato Grosso
+zh 马托格罗索
+
+> The Plate
+zh 拉普拉塔
+
+> Patagonia
+zh 巴塔哥尼亚
+
+> CALL IT OFF
+zh 取消进攻
+
+> RETREAT
+zh 撤退
+
+> CALL IT OFF: your army turns back and stays in %s; nothing is lost, but its march this season is spent.
+zh 取消进攻：你的军队折返并留在%s；毫无损失，但本季的行军已用掉。
+
+> RETREAT: your army falls back to %s and loses %d%% of its men to the rear guard; %s is given up to %s.
+zh 撤退：你的军队退往%s，并有%d%%的兵力留作后卫而损失；%s被让给%s。
+
+> %s calls off the attack on %s.
+zh %s取消了对%s的进攻。
+
+> %s's army retreats from %s to %s; %s takes %s.
+zh %s的军队从%s撤往%s；%s占领了%s。
+
+> There is no army here to take away.
+zh 此处没有可撤走的军队。
+
+> A capital is never given up: its army must stand and fight.
+zh 首都绝不放弃：其军队必须坚守作战。
+
+> NO WAY OUT: no region of your side next door is free of the enemy. Your army must fight.
+zh 无路可退：相邻地区中没有未被敌军占据的己方地区。你的军队必须作战。
+
+> A WAY OUT
+zh 退路
+
+> The battle question shows your odds. Attacking, CALL IT OFF turns your army back: it stays where it was and loses nothing, but its march this season is spent. Defending, RETREAT takes your army to the safest region of yours next door, losing a tenth of its men, and gives the region up. A capital is never given up, and with no free region of yours next door there is no way out. A march into a region with no army in it asks first only when you would probably lose. The computers retreat and call off too when it is hopeless.
+zh 战斗询问会显示你的胜算。进攻时，「取消进攻」让军队折返：留在原地，毫无损失，但本季行军已用掉。防守时，「撤退」让军队退往相邻最安全的己方地区，损失十分之一兵力，并放弃该地区。首都绝不放弃；若相邻没有未被占据的己方地区，便无路可退。进军无驻军的地区时，只有在你很可能失败时才会先询问。电脑在毫无希望时也会撤退或取消进攻。
+
+> %s attacks %s, held by its free militia.
+zh %s进攻%s，那里由自由民兵据守。

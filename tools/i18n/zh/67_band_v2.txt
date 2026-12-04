@@ -1,0 +1,88 @@
+# Simplified Chinese for tools/i18n/67_band_v2.txt (see docs/more_languages.md)
+
+> Unarmed musicians who march behind your soldiers. A new band is a Drummer; train a Fifer and a Piper at the Armoury and they walk over and join it (one of each a band). Each instrument always gives your soldiers within 5 tiles +5% (drums: speed, fife: reload, pipes: melee damage); its SOLO gives +30% for 8 s. Several bands may play, but their rings don't add up. Fragile: kill it and the music stops.
+zh 跟在士兵后面行进的无武装乐手。新组建的军乐队是一名鼓手；在军械库训练横笛手和风笛手，他们会走过去加入（每支军乐队每种各一人）。每种乐器始终为 5 格内的己方士兵提供 +5%（鼓：速度，横笛：装弹，风笛：近战伤害）；其独奏提供 +30%，持续 8 秒。可以有多支军乐队同时演奏，但其光环不会叠加。很脆弱：击杀它，音乐就会停止。
+
+> A Fifer walks to a Marching Band and joins it (+15 health to the band): the fife always gives soldiers in its ring +5% reload speed (muskets, pistols, cannons, mortars), and its FIFE SOLO +30% for 8 s. One Fifer a band. Right-click a band to send him to it.
+zh 横笛手会走到一支军乐队并加入（军乐队+15生命值）：横笛始终为范围内的士兵提供+5%装填速度（火枪、手枪、火炮、臼炮），横笛独奏+30%，持续8秒。每支军乐队限一名横笛手。右键点击一支军乐队可派他前往。
+
+> A Piper walks to a Marching Band and joins it (+15 health to the band): the bagpipes always give soldiers in its ring +5% melee damage (bayonets, sabres), and the PIPES SOLO +30% for 8 s. One Piper a band. Right-click a band to send him to it.
+zh 风笛手会走到一支军乐队并加入（军乐队+15生命值）：风笛始终为范围内的士兵提供+5%近战伤害（刺刀、马刀），风笛独奏+30%，持续8秒。每支军乐队限一名风笛手。右键点击一支军乐队可派他前往。
+
+> Marching Band: a Drummer (speed); train a Fifer (reload) and a Piper (melee damage) at the Armoury and they walk over and join it. Each instrument gives +5% within 5 tiles; its SOLO +30% for 8 s, one solo at a time. Unarmed and fragile.
+zh 军乐队：一名鼓手（速度）；在军械库训练横笛手（装填）和风笛手（近战伤害），他们会走过来加入。每种乐器在5格内提供+5%；其独奏+30%，持续8秒，同一时间只能有一个独奏。无武装，十分脆弱。
+
+> Fifer: walks to a Marching Band and joins it (one a band): +5% reload speed in its ring, FIFE SOLO +30%. Right-click a band to send him there.
+zh 横笛手：走到一支军乐队并加入（每队一名）：范围内+5%装填速度，横笛独奏+30%。右键点击一支军乐队可派他前往。
+
+> Piper: walks to a Marching Band and joins it (one a band): +5% melee damage in its ring, PIPES SOLO +30%. Right-click a band to send him there.
+zh 风笛手：走到一支军乐队并加入（每队一名）：范围内+5%近战伤害，风笛独奏+30%。右键点击一支军乐队可派他前往。
+
+> Walks to a Marching Band and joins it: the fife (reload).
+zh 走到一支军乐队并加入：横笛（装填）。
+
+> Walks to a Marching Band and joins it: the pipes (melee).
+zh 走到一支军乐队并加入：风笛（近战）。
+
+> No %s in the band yet. Train one at the Armoury (RECRUIT on the band's card).
+zh 军乐队里还没有%s。请在军械库训练一名（军乐队面板上的“招募”）。
+
+> That band has a %s already (or one on his way).
+zh 那支军乐队已经有%s了（或正有一名在路上）。
+
+> This band has its %s.
+zh 这支军乐队已有%s。
+
+> A %s is on his way to this band.
+zh 一名%s正在前往这支军乐队。
+
+> Build an Armoury: the %s is trained there.
+zh 建造军械库：%s在那里训练。
+
+> He walks to a band without a %s and joins it; none wants one now, so he waits at the rally point.
+zh 他会走到一支没有%s的军乐队并加入；目前没有军乐队需要，他在集结点等待。
+
+> He walks to the nearest band without a %s and joins it (%d want one).
+zh 他会走到最近的没有%s的军乐队并加入（%d支需要）。
+
+> Comes out as a Drummer. Train a Fifer and a Piper here too: they walk to a band and join it.
+zh 训练出来的是鼓手。这里也可训练横笛手和风笛手：他们会走到一支军乐队并加入。
+
+> Walking to a Marching Band to join it (%s).
+zh 正走向一支军乐队加入（%s）。
+
+> No band to join: every band has a %s. Waiting.
+zh 没有可加入的军乐队：每支都已有%s。等待中。
+
+> Off to join a Marching Band.
+zh 前去加入一支军乐队。
+
+> JOIN BAND
+zh 加入乐队
+
+> Join a band
+zh 加入一支军乐队
+
+> He walks to the nearest Marching Band of yours without his instrument and joins it (+15 health to the band, his instrument and its solo). Or right-click a band to send him to that one.
+zh 他会走到你最近的、缺少他这种乐器的军乐队并加入（军乐队+15生命值，并获得他的乐器及其独奏）。也可右键点击一支军乐队，派他去那支。
+
+> No band wants him: every band has one already, or you have none (train a Marching Band at the Armoury).
+zh 没有军乐队需要他：每支都已有一名，或你还没有军乐队（在军械库训练军乐队）。
+
+> RECRUIT FIFER
+zh 招募横笛手
+
+> RECRUIT PIPER
+zh 招募风笛手
+
+> Recruit a %s
+zh 招募一名%s
+
+> A %s is trained at your nearest Armoury (%s, %d s) and walks to THIS band to join it (+15 health to the band, +5%% %s in its ring and the %s SOLO). One %s a band.
+zh 一名%s在你最近的军械库训练（%s，%d秒），然后走到这支军乐队加入（军乐队+15生命值，范围内+5%% %s，以及%s独奏）。每支军乐队限一名%s。
+
+> %d gold, %d powder
+zh %d金币，%d火药
+
+> The Marching Band (Armoury, needs a Barracks): unarmed musicians who march behind your soldiers. A new band is a Drummer; train a Fifer and a Piper at the Armoury, one at a time: each walks to a band without one and joins it (RECRUIT on a band's card sends him to that band; right-click a band to send one there). Every instrument always gives your soldiers and guns within 5 tiles +5%: drums movement speed, fife reload (muskets, pistols, cannons, mortars; not a man out of shots), pipes melee damage. Its SOLO gives +30% for 8 s, then 45 s before that instrument may solo again; one solo at a time in a band. Several bands may play, but their rings don't add up. The ring changes colour in a solo, so the enemy sees it coming: kill the band and the music stops.
+zh 军乐队（军械库，需要兵营）：跟在士兵身后行进的无武装乐手。新组建的军乐队只有一名鼓手；在军械库逐一训练横笛手和风笛手：每人会走到缺少他的军乐队并加入（军乐队面板上的“招募”会派他去那支；右键点击一支军乐队可派人前往）。每种乐器始终为5格内的士兵和火炮提供+5%：鼓提升移动速度，横笛提升装填速度（火枪、手枪、火炮、臼炮；弹药耗尽者无效），风笛提升近战伤害。其独奏提供+30%，持续8秒，之后该乐器需45秒才能再次独奏；一支军乐队同时只能有一个独奏。可以有多支军乐队演奏，但范围效果不叠加。独奏时光圈会变色，敌人能看出来：消灭军乐队，音乐就停了。

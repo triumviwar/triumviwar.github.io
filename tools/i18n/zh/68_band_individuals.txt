@@ -1,0 +1,106 @@
+# Simplified Chinese for tools/i18n/68_band_individuals.txt (see docs/more_languages.md)
+
+> A Drummer: an unarmed musician. His drum always gives your soldiers within 5 tiles +5% movement speed, and his DRUM SOLO +30% for 8 s (then 45 s before he can solo again). With a Fifer and a Piper standing close (each within the others' rings) they make a BAND: +8% each, solos +40% for 10 s, but three men in one spot. Two drummers' rings don't add up.
+zh 鼓手：无武装的乐手。他的鼓始终为5格内的士兵提供+5%移动速度，鼓独奏+30%，持续8秒（之后需45秒才能再次独奏）。与横笛手和风笛手站在一起（各自在其他人的范围内）就组成军乐队：每项+8%，独奏+40%，持续10秒，但三人需聚在一处。两名鼓手的范围效果不叠加。
+
+> A Fifer: an unarmed musician. His fife always gives your soldiers within 5 tiles +5% reload speed (muskets, pistols, cannons, mortars), and his FIFE SOLO +30% for 8 s. With a Drummer and a Piper standing close they make a BAND: +8% each, solos +40% for 10 s. Alone beside a lone musician of another instrument he plays out of step: where their rings meet, only the stronger buff counts.
+zh 横笛手：无武装的乐手。他的横笛始终为5格内的士兵提供+5%装填速度（火枪、手枪、火炮、臼炮），横笛独奏+30%，持续8秒。与鼓手和风笛手站在一起就组成军乐队：每项+8%，独奏+40%，持续10秒。单独站在另一种乐器的单独乐手旁边时会不合拍：范围重叠处只计算较强的增益。
+
+> A Piper: an unarmed musician. His bagpipes always give your soldiers within 5 tiles +5% melee damage (bayonets, sabres), and his PIPES SOLO +30% for 8 s. With a Drummer and a Fifer standing close they make a BAND: +8% each, solos +40% for 10 s. Alone beside a lone musician of another instrument he plays out of step: where their rings meet, only the stronger buff counts.
+zh 风笛手：无武装的乐手。他的风笛始终为5格内的士兵提供+5%近战伤害（刺刀、马刀），风笛独奏+30%，持续8秒。与鼓手和横笛手站在一起就组成军乐队：每项+8%，独奏+40%，持续10秒。单独站在另一种乐器的单独乐手旁边时会不合拍：范围重叠处只计算较强的增益。
+
+> Drummer: +5% movement speed to soldiers within 5 tiles; DRUM SOLO +30% for 8 s. With a Fifer and a Piper close by: a BAND (+8%, solos +40%). Unarmed.
+zh 鼓手：5格内士兵+5%移动速度；鼓独奏+30%，持续8秒。与横笛手和风笛手靠近时组成军乐队（+8%，独奏+40%）。无武装。
+
+> Fifer: +5% reload speed to soldiers within 5 tiles; FIFE SOLO +30% for 8 s. With a Drummer and a Piper close by: a BAND (+8%, solos +40%). Unarmed.
+zh 横笛手：5格内士兵+5%装填速度；横笛独奏+30%，持续8秒。与鼓手和风笛手靠近时组成军乐队（+8%，独奏+40%）。无武装。
+
+> Piper: +5% melee damage to soldiers within 5 tiles; PIPES SOLO +30% for 8 s. With a Drummer and a Fifer close by: a BAND (+8%, solos +40%). Unarmed.
+zh 风笛手：5格内士兵+5%近战伤害；风笛独奏+30%，持续8秒。与鼓手和横笛手靠近时组成军乐队（+8%，独奏+40%）。无武装。
+
+> The drum: +5% speed nearby; with a Fifer and a Piper, a band.
+zh 鼓：附近+5%速度；与横笛手和风笛手组成军乐队。
+
+> The fife: +5% reload nearby; with a Drummer and a Piper, a band.
+zh 横笛：附近+5%装填；与鼓手和风笛手组成军乐队。
+
+> The pipes: +5% melee nearby; with a Drummer and a Fifer, a band.
+zh 风笛：附近+5%近战；与鼓手和横笛手组成军乐队。
+
+> The Marching Band (Armoury, needs a Barracks): three unarmed musicians, each trained on his own: the Drummer (movement speed), the Fifer (reload: muskets, pistols, cannons, mortars; not a man out of shots) and the Piper (melee damage). Each always gives your soldiers and guns within 5 tiles of him +5%, and his SOLO +30% for 8 s, then 45 s before he can solo again (a plain SOLO press: one musician; Ctrl: every selected one). The same instrument never adds up: under two drummers a soldier gets one drum. A Drummer, a Fifer and a Piper standing within each other's rings make a BAND: one gold ring round the three, +8% each and solos +40% for 10 s, one solo at a time, and they march side by side; SELECT BAND picks all three. Lone musicians of different instruments whose rings overlap play out of step: there only the stronger buff counts. Buffed soldiers show an icon and the percentage over their heads (Settings > BAND BUFF MARKS). Kill the musicians and the music stops.
+zh 军乐队（军械库，需要兵营）：三名无武装的乐手，各自单独训练：鼓手（移动速度）、横笛手（装填：火枪、手枪、火炮、臼炮；弹药耗尽者无效）和风笛手（近战伤害）。每人始终为身边5格内的士兵和火炮提供+5%，其独奏+30%，持续8秒，之后需45秒才能再次独奏（直接按独奏：一名乐手；Ctrl：所有选中的乐手）。同种乐器从不叠加：两名鼓手之下，士兵只得到一份鼓的效果。鼓手、横笛手和风笛手站在彼此范围内即组成军乐队：三人外围一道金色光圈，每项+8%，独奏+40%，持续10秒，同一时间只能有一个独奏，并且他们并排行进；“选择乐队”可同时选中三人。不同乐器的单独乐手范围重叠时会不合拍：那里只计算较强的增益。获得增益的士兵头顶显示图标和百分比（设置 > 军乐增益标记）。消灭乐手，音乐就停了。
+
+> BAND!
+zh 军乐队！
+
+> BAND
+zh 军乐队
+
+> out of step
+zh 不合拍
+
+> %s, band
+zh %s，军乐队
+
+> %s SOLO
+zh %s独奏
+
+> %s (out of step: not counted)
+zh %s（不合拍：不计入）
+
+> speed
+zh 速度
+
+> melee
+zh 近战
+
+> reload
+zh 装填
+
+> A musician on his own plays +%d%% %s in his ring. A Drummer, a Fifer and a Piper standing together make a BAND: stronger (+%d%%, solos +%d%%) but in one spot.
+zh 单独的乐手为范围内提供+%d%% %s。鼓手、横笛手和风笛手站在一起组成军乐队：效果更强（+%d%%，独奏+%d%%），但聚在一处。
+
+> Plays: %s
+zh 演奏：%s
+
+> In a BAND: +%d%% %s (solo +%d%%) · in step · %d tiles
+zh 军乐队中：+%d%% %s（独奏+%d%%） · 合拍 · %d格
+
+> Alone: +%d%% %s (solo +%d%%) · %d tiles
+zh 单独：+%d%% %s（独奏+%d%%） · %d格
+
+> OUT OF STEP with another musician: only the stronger buff counts where their rings meet
+zh 与另一名乐手不合拍：范围重叠处只计算较强的增益
+
+> SOLO: %d s
+zh 独奏：%d秒
+
+> solo again in %d s
+zh %d秒后可再次独奏
+
+> One %s plays his solo (Ctrl: every selected %s): %s +%d%% to your soldiers in his ring (%d tiles) for %d s; in a BAND +%d%% for %d s. Then %d s before he can solo again; one solo at a time in a band.
+zh 一名%s开始独奏（Ctrl：所有选中的%s）：%s+%d%%，作用于其范围（%d格）内你的士兵，持续%d秒；组成军乐队时+%d%%，持续%d秒。之后需%d秒才能再次独奏；一支军乐队同时只能有一个独奏。
+
+> Select the band
+zh 选择军乐队
+
+> Selects the whole band (its Drummer, Fifer and Piper) of each selected musician, so you can order the three as one. A band forms by itself when a Drummer, a Fifer and a Piper stand within each other's rings.
+zh 选中每名所选乐手所在的整支军乐队（其鼓手、横笛手和风笛手），以便把三人当作一个整体下令。鼓手、横笛手和风笛手站在彼此范围内时会自动组成军乐队。
+
+> Not in a band: stand a Drummer, a Fifer and a Piper together (each within the others' rings).
+zh 不在军乐队中：让鼓手、横笛手和风笛手站在一起（各自在其他人的范围内）。
+
+> SELECT BAND
+zh 选择乐队
+
+> BAND BUFF MARKS
+zh 军乐增益标记
+
+> SELECTED
+zh 已选中
+
+> The %s is playing his solo.
+zh %s正在独奏。
+
+> Band
+zh 军乐队

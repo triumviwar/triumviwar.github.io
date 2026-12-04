@@ -1,0 +1,151 @@
+# Simplified Chinese for tools/i18n/90_ranked_ladder.txt (see docs/more_languages.md)
+
+> Ranked 1v1 on our servers: the match runs on a server, not on either player's device, so neither side can see through the fog or fake a result. Your rating moves with every match (the first 5 are placement matches). If your connection drops, the game joins your match again by itself.
+zh 在我们服务器上进行的 1v1 排位赛：对局运行在服务器上，而非任一玩家的设备上，因此双方都无法看穿迷雾或伪造结果。每场对局都会改变你的积分（前 5 场为定级赛）。如果连接中断，游戏会自动重新加入你的对局。
+
+> MY MATCHES
+zh 我的对局
+
+> SEASONS
+zh 赛季
+
+> YOUR RANKED MATCH IS STILL GOING
+zh 你的排位赛仍在进行
+
+> REJOIN THE MATCH
+zh 重新加入
+
+> That match is over.
+zh 该对局已结束。
+
+> AUTO
+zh 自动
+
+> %d ms
+zh %d ms
+
+> OCEANIA
+zh 大洋洲
+
+> After 30 s, also meet players from other regions
+zh 30 秒后也匹配其他地区的玩家
+
+> Too many requests: wait a little and try again.
+zh 请求过多：请稍等后重试。
+
+> You play %s in %s. A match is found for a rating close to yours; the longer the wait, the wider the search.
+zh 你使用%s，在%s地区对战。系统会为你匹配积分相近的对手；等待越久，搜索范围越广。
+
+> ‹ OLDER
+zh ‹ 更早
+
+> NEWER ›
+zh 更新 ›
+
+> (ended)
+zh （已结束）
+
+> A season lasts a few months. When a new one starts, your rating comes halfway back to 1500 and you play again from there; the old leaderboards stay.
+zh 一个赛季持续几个月。新赛季开始时，你的积分会向 1500 回归一半，并从那里重新开始；旧排行榜保留。
+
+> NOW
+zh 当前
+
+> ends %s
+zh %s结束
+
+> You did not play this season.
+zh 你本赛季未参赛。
+
+> Rating %d · %d matches, %d won, %d lost
+zh 积分 %d · %d 场对局，%d 胜，%d 负
+
+> #%d
+zh #%d
+
+> in placement
+zh 定级中
+
+> No ranked matches yet.
+zh 尚无排位赛对局。
+
+> v
+zh v
+
+> (forfeit)
+zh （弃权）
+
+> REPORT
+zh 举报
+
+> REPORT A PLAYER
+zh 举报玩家
+
+> REPORT YOUR OPPONENT IN THIS MATCH
+zh 举报本场对手
+
+> CHEATING
+zh 作弊
+
+> ABUSE IN CHAT
+zh 聊天辱骂
+
+> DID NOT PLAY
+zh 消极比赛
+
+> SMURF ACCOUNT
+zh 小号
+
+> What happened? (optional)
+zh 发生了什么？（可选）
+
+> SEND THE REPORT
+zh 发送举报
+
+> Thank you: a person will look at the match's replay.
+zh 谢谢：会有专人查看这场对局的录像。
+
+> (the other player left and did not come back: a forfeit)
+zh （对方离开且未返回：判为弃权）
+
+> (you left and did not come back in time: a forfeit)
+zh （你离开且未及时返回：判为弃权）
+
+> Connection lost: getting back into the match (%d s)...
+zh 连接中断：正在重新进入对局（%d 秒）...
+
+> Could not get back into the match: it counts as a loss. MENU > QUIT TO MENU to leave.
+zh 无法重新进入对局：计为失败。按 菜单 > 退出到菜单 离开。
+
+> The match is over: the server no longer holds a seat for you. MENU > QUIT TO MENU to leave.
+zh 对局已结束：服务器不再为你保留席位。按 菜单 > 退出到菜单 离开。
+
+> You are back: the match goes on once your game has loaded.
+zh 你回来了：游戏加载完成后对局继续。
+
+> %s lost the connection: waiting %d s for them to come back.
+zh %s 断开了连接：等待 %d 秒让其返回。
+
+> The match waits for the player who lost the connection.
+zh 对局正在等待断线的玩家。
+
+> you are already in a match
+zh 你已在对局中
+
+> you already reported that match
+zh 你已举报过该对局
+
+> you did not play that match
+zh 你没有参加该对局
+
+> that match is too old to report
+zh 该对局太久远，无法举报
+
+> The ranked server is restarting for an update: try again in a few minutes.
+zh 排位服务器正在重启更新：请几分钟后再试。
+
+> Loading...
+zh 加载中...
+
+> AFRICA
+zh 非洲

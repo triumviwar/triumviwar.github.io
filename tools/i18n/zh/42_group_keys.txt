@@ -1,0 +1,7 @@
+# Simplified Chinese for tools/i18n/42_group_keys.txt (see docs/more_languages.md)
+
+> Select something to put in group %d.
+zh 请先选中要编入第 %d 组的对象。
+
+> Group %d: %d (taken out of the other groups).
+zh 第 %d 组：%d（已从其他组移出）。

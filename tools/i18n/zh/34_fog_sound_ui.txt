@@ -1,0 +1,52 @@
+# Simplified Chinese for tools/i18n/34_fog_sound_ui.txt (see docs/more_languages.md)
+
+> The Clockwork's money: everything is bought with cogs. Winders winding a Cog Press press them out of its Clocktower's brass; the Clocktower takes them in at once. A Clocktower's brass runs out, and spent brass pays nothing: build a new Clocktower by fresh brass.
+zh 发条的货币：一切都用齿轮购买。上弦工为齿轮压机上弦，从所属钟楼的黄铜中压制齿轮；钟楼会立即收取。钟楼的黄铜会耗尽，耗尽后不再产出：在新的黄铜旁建造新的钟楼。
+
+> Each Clocktower's SPRING LIFE runs down as its Mainspring winds: it winds less and less, and only %d%% once spent (the Mainspring is FATIGUED). A new Clocktower brings full strength back.
+zh 每座钟楼的弹簧寿命会随主发条上弦而减少：上弦越来越慢，耗尽后只有 %d%%（主发条疲劳）。新的钟楼可恢复全力。
+
+> Gold pays for everything. Labourers on Farms bring in the harvests from their Town Hall's soil. The soil runs out, and spent soil pays nothing: expand to a fresh Town Hall.
+zh 金币用于购买一切。在农场劳作的劳工从所属市政厅的地力中收获。地力会耗尽，耗尽后不再产出：扩张到新的市政厅。
+
+> Black powder: Musketeers, Field Cannons and Mortars cost it, and soldiers refill their shots from it. Labourers grind it at a Powder Mill from its Town Hall's saltpetre: the Mill grinds less as the saltpetre runs down, and only %d%% once it is spent (and only while worked). A new Town Hall brings full strength back.
+zh 黑火药：火枪手、野战炮和臼炮需要消耗它，士兵也用它补充弹药。劳工在火药磨坊用所属市政厅的硝石研磨火药：硝石越少研磨越慢，耗尽后只有 %d%%（且只在有人劳作时）。新的市政厅可恢复全力。
+
+> Food pays for everything. Grubs carry it from the Rootmaws (and food piles) to the Brood Mother: longer trips pay more. A Rootmaw's ground runs out, and spent ground pays nothing: root Rootmaws on fresh ground. Her swamp holds 3 Rootmaws, each rooted Mound Turtle's 2.
+zh 食物用于购买一切。幼虫把食物从根颚兽（和食物堆）运到巢母处：路程越远收益越多。根颚兽所在的地力会耗尽，耗尽后不再产出：在新的地面上让根颚兽扎根。巢母的沼泽可容纳 3 只根颚兽，每只扎根的丘龟的沼泽可容纳 2 只。
+
+> Spoils pay for the big creatures, the fathers and the Mother's growing. Grubs on HARVEST carry bodies (friend or foe) to the Brood Mother, and she devours the creatures offered up (SACRIFICE). Bodies never run out, but they rot after 2 minutes.
+zh 腐肉用于大型生物、父兽和巢母的成长。执行收割的幼虫把尸体（敌我皆可）运到巢母处，它还会吞食献祭的生物（献祭）。尸体不会耗尽，但 2 分钟后会腐烂。
+
+> Income: about %d a minute (over the last minute).
+zh 收入：约每分钟 %d（按最近一分钟计）。
+
+> %d of them lack it: one click sends ONE of them (Ctrl+click: all): he pays, walks to the nearest Barracks, Armoury or Powder Wagon and gets %s there (%d s). Another order calls it off, paid back.
+zh 其中 %d 人缺少它：单击派出其中一人（Ctrl+单击：全部）：他付费后走到最近的兵营、军械库或火药车领取%s（%d 秒）。下达其他命令即取消，费用退还。
+
+> One Swift of the selection (Ctrl+click: each one) is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs; CANCEL MORPH pays it back.
+zh 将选中的一只雨燕（Ctrl+单击：每一只）改造成滴答猫头鹰：一种笨重、缓慢的飞行单位，用利爪俯冲攻击单位并轰炸建筑（无法攻击飞行单位）。变形期间它悬停原地且无法战斗；取消变形可退款。
+
+> One Swift of the selection (Ctrl+click: each one) is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs. Needs TICKING OWL, researched at a Clock Aviary.
+zh 将选中的一只雨燕（Ctrl+单击：每一只）改造成滴答猫头鹰：一种笨重、缓慢的飞行单位，用利爪俯冲攻击单位并轰炸建筑（无法攻击飞行单位）。变形期间它悬停原地且无法战斗。需要在发条鸟舍研究滴答猫头鹰。
+
+> Workers: %d / %d on %d %s
+zh 工人：%d / %d，位于 %d 座%s
+
+> Grubs: %d / %d on %d Rootmaws and food piles
+zh 幼虫：%d / %d，位于 %d 处根颚兽和食物堆
+
+> Grubs harvesting: %d
+zh 收割中的幼虫：%d
+
+> Farms
+zh 农场
+
+> Powder Mills
+zh 火药磨坊
+
+> Cog Presses
+zh 齿轮压机
+
+> Mainsprings
+zh 主发条

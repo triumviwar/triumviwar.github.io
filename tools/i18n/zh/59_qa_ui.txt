@@ -1,0 +1,73 @@
+# Simplified Chinese for tools/i18n/59_qa_ui.txt (see docs/more_languages.md)
+
+> ONLINE RELAY ADDRESS
+zh 在线中继地址
+
+> < UNIT
+zh < 单位
+
+> UNIT >
+zh 单位 >
+
+> < FRAME
+zh < 帧
+
+> FRAME >
+zh 帧 >
+
+> CENTER
+zh 居中
+
+> COPY NAME
+zh 复制名称
+
+> POSE  (keys: Up / Down)
+zh 姿势  （按键：Up / Down）
+
+> < POSE
+zh < 姿势
+
+> POSE >
+zh 姿势 >
+
+> DIRECTION  (keys: Left / Right)
+zh 方向  （按键：Left / Right）
+
+> < DIR
+zh < 方向
+
+> DIR >
+zh 方向 >
+
+> FLAG FRAME
+zh 标记帧
+
+> CLEAR
+zh 清除
+
+> ALL UNITS
+zh 所有单位
+
+> NEEDS ART ONLY (!)
+zh 仅缺美术 (!)
+
+> ZOOM %.1fx
+zh 缩放 %.1fx
+
+> ONE VIEW
+zh 单一视角
+
+> ALL DIRECTIONS
+zh 所有方向
+
+> No frames flagged yet.
+zh 尚未标记任何帧。
+
+> note for the flagged frame
+zh 对所标记帧的备注
+
+> P%d
+zh P%d
+
+> My map %d
+zh 我的地图 %d

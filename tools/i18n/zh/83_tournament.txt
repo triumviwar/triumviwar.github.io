@@ -1,0 +1,646 @@
+# Simplified Chinese for tools/i18n/83_tournament.txt (see docs/more_languages.md)
+
+> TOURNAMENTS
+zh 锦标赛
+
+> Run a whole tournament inside the game: brackets, best-of series, map vetoes, faction rules, check-in, results reported by the games themselves, replays and spectators. Online, offline or between computer players.
+zh 在游戏内举办完整的锦标赛：对阵图、多局制系列赛、地图禁选、阵营规则、签到、由游戏自动上报的结果、录像和观战者。支持在线、离线或电脑玩家之间进行。
+
+> MAKE A TOURNAMENT
+zh 创建锦标赛
+
+> JOIN ONE
+zh 加入锦标赛
+
+> TOURNAMENT CODE
+zh 锦标赛代码
+
+> YOUR NAME
+zh 你的名字
+
+> Type the code the organiser gave you.
+zh 输入组织者给你的代码。
+
+> Type your name.
+zh 输入你的名字。
+
+> Set the relay address on the ONLINE page first.
+zh 请先在「在线」页面设置中继地址。
+
+> PASTE A TOURNAMENT FILE CODE (TOUR1:...)
+zh 粘贴锦标赛文件代码（TOUR1:...）
+
+> OPEN IT
+zh 打开
+
+> That is not a tournament code.
+zh 这不是锦标赛代码。
+
+> YOUR TOURNAMENTS
+zh 你的锦标赛
+
+> Delete this tournament?
+zh 删除这个锦标赛？
+
+> TOURNAMENTS YOU JOINED
+zh 你加入的锦标赛
+
+> sign-up open
+zh 报名中
+
+> under way
+zh 进行中
+
+> over
+zh 已结束
+
+> players
+zh 名玩家
+
+> champion: %s
+zh 冠军：%s
+
+> My tournament
+zh 我的锦标赛
+
+> NAME
+zh 名称
+
+> KIND
+zh 类型
+
+> FORMAT
+zh 赛制
+
+> SERIES
+zh 系列赛
+
+> Best of 1
+zh 一局定胜负
+
+> Best of 3
+zh 三局两胜
+
+> Best of 5
+zh 五局三胜
+
+> Best of 7
+zh 七局四胜
+
+> THE FINAL
+zh 决赛
+
+> MAPS
+zh 地图
+
+> NEXT MAP
+zh 下一张地图
+
+> The loser of a game picks the next map
+zh 每局的败者选择下一张地图
+
+> SEEDING
+zh 种子排位
+
+> By hand (the players' list order)
+zh 手动（按玩家列表顺序）
+
+> CHECK-IN
+zh 签到
+
+> Yes: only those who check in play
+zh 是：只有签到者参赛
+
+> TIME LIMIT
+zh 时间限制
+
+> 15 minutes
+zh 15分钟
+
+> 20 minutes
+zh 20分钟
+
+> 30 minutes
+zh 30分钟
+
+> 2 groups
+zh 2个小组
+
+> 4 groups
+zh 4个小组
+
+> 8 groups
+zh 8个小组
+
+> OUT OF EACH GROUP
+zh 每组晋级
+
+> Top 1
+zh 前1名
+
+> Top 2
+zh 前2名
+
+> Top 4
+zh 前4名
+
+> The time limit: at the bell, the side clearly ahead (its income earned plus twice its army, at least 10% more than the other's) wins the game; with no clear leader the game is played again (at most twice, then the higher score wins). Groups apply only to 'Groups, then playoffs'.
+zh 时间限制：时间到时，明显领先的一方（已赚收入加两倍军队价值，比对方至少高10%）赢得本局；若无明显领先者，本局重赛（最多两次，之后得分高者胜）。小组仅适用于「小组赛后接淘汰赛」。
+
+> MAP POOL
+zh 地图池
+
+> MAKE IT
+zh 创建
+
+> Tournament
+zh 锦标赛
+
+> Calling the desk...
+zh 正在呼叫赛务台...
+
+> Opening the desk...
+zh 正在开启赛务台...
+
+> The desk is open: players join with the code %s.
+zh 赛务台已开启：玩家使用代码%s加入。
+
+> The desk closed (%s). It opens again in a few seconds.
+zh 赛务台已关闭（%s）。几秒后将重新开启。
+
+> The desk is busy, waiting a moment...
+zh 赛务台繁忙，请稍候...
+
+> The desk is busy. Try again in a moment.
+zh 赛务台繁忙。请稍后再试。
+
+> The desk did not answer. Is the organiser's game open?
+zh 赛务台没有应答。组织者的游戏是否开着？
+
+> The tournament has already started.
+zh 锦标赛已经开始。
+
+> The tournament is full.
+zh 锦标赛已满员。
+
+> That name is taken in this tournament.
+zh 该名字在本锦标赛中已被使用。
+
+> You are not in this tournament.
+zh 你不在这个锦标赛中。
+
+> No such match.
+zh 没有这场比赛。
+
+> That is not your match.
+zh 这不是你的比赛。
+
+> Not your ban now, or not a map in the pool.
+zh 现在不是你禁图，或该地图不在地图池中。
+
+> Not your pick now.
+zh 现在不是你选图。
+
+> That faction can't be played now.
+zh 该阵营现在不可使用。
+
+> At least 2 players are needed.
+zh 至少需要2名玩家。
+
+> At least 2 players are needed (checked in).
+zh 至少需要2名（已签到的）玩家。
+
+> Each group needs at least 2 players.
+zh 每个小组至少需要2名玩家。
+
+> The map pool is empty.
+zh 地图池为空。
+
+> Best of %d
+zh %d局制
+
+> CODE %s
+zh 代码 %s
+
+> COPY CODE
+zh 复制代码
+
+> YOUR MATCH: against %s  ›
+zh 你的比赛：对阵%s  ›
+
+> BRACKET
+zh 对阵图
+
+> STANDINGS
+zh 积分榜
+
+> SCHEDULE
+zh 赛程
+
+> PLAYERS
+zh 玩家
+
+> RULES
+zh 规则
+
+> THE CHAMPION
+zh 冠军
+
+> The bracket is drawn when the organiser starts the tournament. Until then players join on the PLAYERS tab.
+zh 组织者开始锦标赛时才会抽签生成对阵图。在此之前，玩家可在「玩家」标签页加入。
+
+> FIT
+zh 适应
+
+> PLAY EVERY GAME QUICKLY
+zh 快速完成所有对局
+
+> WATCH THE NEXT GAME
+zh 观看下一局
+
+> Nothing played yet.
+zh 尚无对局。
+
+> GROUP
+zh 小组
+
+> THE FACTIONS' GAMES
+zh 各阵营战绩
+
+> won
+zh 胜
+
+> lost
+zh 负
+
+> WON
+zh 胜
+
+> LOST
+zh 负
+
+> GAMES
+zh 局数
+
+> DIFF
+zh 净胜
+
+> BUCHHOLZ
+zh 布赫霍尔茨分
+
+> FINAL PLACES
+zh 最终名次
+
+> KNOCKED OUT SO FAR
+zh 目前已淘汰
+
+> PLAY NOW
+zh 立即开始
+
+> WAITING FOR PLAYERS
+zh 等待玩家
+
+> PLAYED
+zh 已赛
+
+> a bye
+zh 轮空
+
+> DISPUTED
+zh 有争议
+
+> PLAYERS (%d of %d)
+zh 玩家（%d / %d）
+
+> Players join from TOURNAMENTS > JOIN with the code %s and their name. Keep this page open (or the game running) while they join: your game is the tournament's desk.
+zh 玩家从「锦标赛 > 加入」输入代码%s和名字加入。玩家加入期间请保持此页面打开（或游戏运行）：你的游戏就是锦标赛的赛务台。
+
+> person
+zh 真人
+
+> checked in
+zh 已签到
+
+> not checked in
+zh 未签到
+
+> left
+zh 已离开
+
+> CHECK IN
+zh 签到
+
+> Drop %s? Their matches still to play are lost by walkover.
+zh 移除%s？其尚未进行的比赛将判为弃权负。
+
+> START THE TOURNAMENT
+zh 开始锦标赛
+
+> LEAVE THE TOURNAMENT
+zh 退出锦标赛
+
+> ADD A PLAYER
+zh 添加玩家
+
+> ADD
+zh 添加
+
+> ADD MYSELF
+zh 添加自己
+
+> ADD A COMPUTER
+zh 添加电脑
+
+> FILL WITH A FIELD OF 16
+zh 填满16人
+
+> Format
+zh 赛制
+
+> Series
+zh 系列赛
+
+> the final best of %d
+zh 决赛%d局制
+
+> Maps
+zh 地图
+
+> the loser picks the next map
+zh 败者选择下一张地图
+
+> Map pool
+zh 地图池
+
+> Factions
+zh 阵营
+
+> Seeding
+zh 种子排位
+
+> By hand
+zh 手动
+
+> Check-in
+zh 签到
+
+> Time limit
+zh 时间限制
+
+> %d minutes
+zh %d分钟
+
+> KEEP IT SAFE
+zh 妥善保存
+
+> The tournament is saved on this device after every change. Its file code below holds all of it: paste it on TOURNAMENTS to open it again on another device (a new organiser), or keep it as a record.
+zh 每次改动后，锦标赛都会保存在本设备上。下方的文件代码包含全部内容：在「锦标赛」中粘贴即可在其他设备上重新打开（更换组织者），也可留作记录。
+
+> COPY THE FILE CODE
+zh 复制文件代码
+
+> WHAT HAPPENED
+zh 赛事记录
+
+> winner: %s
+zh 胜者：%s
+
+> DISPUTE: 
+zh 争议：
+
+> %s reported the game; waiting for the other player (or the organiser).
+zh %s已上报本局结果；等待另一名玩家（或组织者）确认。
+
+> Banned: %s
+zh 已禁：%s
+
+> at the time limit
+zh 时间到时判定
+
+> walkover
+zh 弃权胜
+
+> set by the organiser
+zh 由组织者判定
+
+> Game %d
+zh 第%d局
+
+> (replay on a player's device)
+zh （录像在玩家的设备上）
+
+> Waiting for the matches before it.
+zh 等待之前的比赛结束。
+
+> GAME %d
+zh 第%d局
+
+> %s bans a map.
+zh %s禁用一张地图。
+
+> %s picks the map.
+zh %s选择地图。
+
+> Map: %s
+zh 地图：%s
+
+> %s: choose your faction for this game.
+zh %s：选择你本局的阵营。
+
+> Waiting for %s to choose a faction (they see it on their own screen).
+zh 等待%s选择阵营（对方在自己的屏幕上选择）。
+
+> WATCH THIS GAME
+zh 观看本局
+
+> PLAY IT QUICKLY
+zh 快速完成本局
+
+> Play the game on your own devices (a skirmish or a friendly room), then enter who won.
+zh 在你们自己的设备上进行本局（遭遇战或友谊房间），然后填写胜者。
+
+> %s WON THIS GAME
+zh %s赢得本局
+
+> PLAY YOUR MATCH
+zh 进行你的比赛
+
+> You host the room %s: your opponent joins it from here.
+zh 你创建房间%s：对手从这里加入。
+
+> Your opponent hosts the room %s: you join it from here (wait until they are in it).
+zh 对手创建房间%s：你从这里加入（请等对方进入房间）。
+
+> I WON THIS GAME
+zh 我赢了本局
+
+> I LOST THIS GAME
+zh 我输了本局
+
+> ORGANISER
+zh 组织者
+
+> ACCEPT THE REPORT
+zh 接受上报
+
+> SET %d-%d
+zh 判定%d-%d
+
+> Set %s %d-%d %s?
+zh 判定 %s %d-%d %s？
+
+> SET
+zh 判定
+
+> A result can't be changed once a match after it has been played.
+zh 其后的比赛开始后，结果便无法更改。
+
+> WALKOVER TO %s
+zh %s不战而胜
+
+> No clear leader at the time limit: the game is played again.
+zh 时间到时无明显领先者：本局重赛。
+
+> Your result was sent to the organiser.
+zh 你的结果已发送给组织者。
+
+> The game was left before its end: no result was recorded.
+zh 本局未结束就已离开：未记录结果。
+
+> STOP AFTER THIS GAME
+zh 本局后停止
+
+> PLAYING A TOURNAMENT GAME QUICKLY
+zh 正在快速进行锦标赛对局
+
+> game time
+zh 游戏时间
+
+> CHAMPION
+zh 冠军
+
+> THE BRACKET
+zh 对阵图
+
+> UPPER BRACKET
+zh 胜者组
+
+> LOWER BRACKET
+zh 败者组
+
+> GRAND FINAL
+zh 总决赛
+
+> PLAYOFFS
+zh 淘汰赛
+
+> Round %d
+zh 第%d轮
+
+> The bracket is drawn when the tournament starts.
+zh 锦标赛开始时将抽签生成对阵图。
+
+> not needed
+zh 无需进行
+
+> Single elimination
+zh 单败淘汰
+
+> Double elimination
+zh 双败淘汰
+
+> Round robin
+zh 循环赛
+
+> Swiss
+zh 瑞士轮
+
+> Groups, then playoffs
+zh 小组赛后接淘汰赛
+
+> Free: pick before every game
+zh 自由：每局前选择
+
+> Locked for a series
+zh 整个系列赛锁定
+
+> Locked for the whole tournament
+zh 整个锦标赛锁定
+
+> Each faction once in a series
+zh 每个阵营在系列赛中只用一次
+
+> Random from the pool
+zh 从地图池随机
+
+> Each player bans one, then random
+zh 每名玩家禁一张，然后随机
+
+> Each player bans one, the higher seed picks game 1
+zh 每名玩家禁一张，种子高者选第1局
+
+> Online (players join by code)
+zh 在线（玩家通过代码加入）
+
+> Offline / LAN (results by hand)
+zh 离线 / 局域网（手动填写结果）
+
+> All computer players
+zh 全部为电脑玩家
+
+> Upper round %d
+zh 胜者组第%d轮
+
+> Upper final
+zh 胜者组决赛
+
+> Lower round %d
+zh 败者组第%d轮
+
+> Lower final
+zh 败者组决赛
+
+> Grand final
+zh 总决赛
+
+> Grand final (reset)
+zh 总决赛（重置）
+
+> Playoff round %d
+zh 淘汰赛第%d轮
+
+> Swiss round %d
+zh 瑞士轮第%d轮
+
+> Group %s, round %d
+zh %s组，第%d轮
+
+> Final
+zh 决赛
+
+> Semi-finals
+zh 半决赛
+
+> Quarter-finals
+zh 四分之一决赛
+
+> The organiser plays version %s: both need the same version.
+zh 组织者的版本为%s：双方必须使用相同版本。
+
+> No
+zh 否
+
+> None
+zh 无
+
+> Yes
+zh 是
+
+> Nobody is out yet.
+zh 还没有人被淘汰。
+
+> TOURNAMENT MATCH: the map and the factions come from the bracket; the result goes to the organiser when the game ends.
+zh 锦标赛比赛：地图和阵营由对阵图决定；对局结束后结果将发送给组织者。
+
+> COPY LAST GAME'S LOG
+zh 复制上一局日志

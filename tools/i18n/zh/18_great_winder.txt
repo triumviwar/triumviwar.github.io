@@ -1,0 +1,52 @@
+# Simplified Chinese for tools/i18n/18_great_winder.txt (see docs/more_languages.md)
+
+> Great Winder
+zh 巨型上弦机
+
+> The Clockwork's winding machine on cog wheels, big and slow, with no weapon. It keeps the army around it WOUND: every construct near it (the ring on the ground) slowly winds up, so they do not run down off the gear ground, and run-down ones wake again. MEND: with its key arm it mends hurt Clockwork units one at a time, faster than a Winder (it costs cogs, like a repair). SWEEP: standing idle, it rolls to the Clockwork WRECKS near it (yours, and the enemy's against the Clockwork), sweeps them up with its rollers and turns them into COGS for you (30% of the unit's cog price), then rolls back; it keeps away from wrecks with enemies near them. Both are automatic; press them to switch them off. Made at the Light Works once an Escapement works. Costs Tension.
+zh 发条一方的上弦机器，装在齿轮轮子上，体型巨大、行动缓慢，没有武器。它让周围的军队保持上紧发条：附近每个机械体（地上的圆环内）都会慢慢上弦，离开齿轮地面也不会停摆，已停摆的也会重新苏醒。修复：用钥匙臂逐个修复受伤的发条单位，比上弦工更快（像维修一样消耗齿轮）。清扫：闲置时它会滚向附近的发条残骸（你的，以及对抗发条时敌方的），用滚筒清扫起来并转化为你的齿轮（该单位齿轮价格的 30%），然后滚回原处；有敌人在旁的残骸它会避开。两者都是自动的；按下即可关闭。擒纵器运转后在轻工坊制造。消耗张力。
+
+> MEND
+zh 修复
+
+> SWEEP
+zh 清扫
+
+> Mend (automatic)
+zh 修复（自动）
+
+> Sweep (automatic)
+zh 清扫（自动）
+
+> On: standing about, the Great Winder mends the most hurt Clockwork unit near it with its key arm, one at a time, %d%% faster than a Winder (it costs cogs, like a repair), and winds it up. Right-click a hurt unit to send it there. Press to switch it off or on.
+zh 开启：闲置时，巨型上弦机用钥匙臂修复附近受伤最重的发条单位，一次一个，比上弦工快 %d%%（像维修一样消耗齿轮），并为其上弦。右键点击受伤单位可派它前往。按下切换开关。
+
+> On: standing idle, the Great Winder rolls to the Clockwork wrecks near it (yours, and the enemy's against the Clockwork), sweeps them up and turns them into cogs for you (%d%% of the unit's cog price), then rolls back. It skips a wreck with enemies near it, and never sweeps Crown or Brood bodies. Press to switch it off or on.
+zh 开启：闲置时，巨型上弦机滚向附近的发条残骸（你的，以及对抗发条时敌方的），将其清扫并转化为你的齿轮（该单位齿轮价格的 %d%%），然后滚回原处。有敌人在旁的残骸会跳过，也从不清扫王冠或巢群的尸体。按下切换开关。
+
+> Mending off.
+zh 修复已关闭。
+
+> Mending on: it mends the hurt Clockwork units near it.
+zh 修复已开启：修复附近受伤的发条单位。
+
+> Sweeping off.
+zh 清扫已关闭。
+
+> Sweeping on: it turns the Clockwork wrecks near it into cogs.
+zh 清扫已开启：将附近的发条残骸转化为齿轮。
+
+> Winds everything within %d tiles · mending.
+zh 为 %d 格内的一切上弦 · 修复中。
+
+> Winds everything within %d tiles · sweeping a wreck into cogs.
+zh 为 %d 格内的一切上弦 · 正将残骸清扫为齿轮。
+
+> Winds everything within %d tiles.
+zh 为 %d 格内的一切上弦。
+
+> Not enough cogs to mend.
+zh 齿轮不足，无法修复。
+
+> +%d cogs
+zh +%d 齿轮

@@ -1,0 +1,7 @@
+# Simplified Chinese for tools/i18n/60_rules_fixes.txt (see docs/more_languages.md)
+
+> A hit on a building: %s damage (%.1f a second).
+zh 对建筑的一击：%s 伤害（每秒 %.1f）。
+
+> Nothing left to fight with: train a worker or a soldier within a minute, or the battle is lost.
+zh 已无可战之力：一分钟内训练一名工人或士兵，否则战败。

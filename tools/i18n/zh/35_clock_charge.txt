@@ -1,0 +1,22 @@
+# Simplified Chinese for tools/i18n/35_clock_charge.txt (see docs/more_languages.md)
+
+> SHOW CHARGE BARS
+zh 显示发条条
+
+> Fully wound
+zh 发条已上满
+
+> Winding up: %d%%
+zh 上弦中：%d%%
+
+> RUN DOWN
+zh 发条耗尽
+
+> Charge %d%%
+zh 发条 %d%%
+
+> It runs down away from the gear field and shuts down when empty.
+zh 离开齿轮场后发条会逐渐松弛，耗尽时停机。
+
+> It is caught in a net: no spells until it is free.
+zh 它被网困住了：挣脱前无法施法。

@@ -1,0 +1,22 @@
+# Simplified Chinese for tools/i18n/80_ironman.txt (see docs/more_languages.md)
+
+> IRONMAN: ON
+zh 铁人模式：开
+
+> IRONMAN: OFF
+zh 铁人模式：关
+
+> IRONMAN
+zh 铁人模式
+
+> One save that goes on where you left it. No loading back, no checkpoints, choices stick.
+zh 只有一个存档，从你离开的地方继续。不能读档，没有检查点，选择不可更改。
+
+> Play this campaign in IRONMAN? Only where you left each mission is kept: no SAVE, no LOAD SAVE, no checkpoints, a finished mission is not played again. It can't be turned off.
+zh 以铁人模式进行这场战役？只保留每个任务你离开时的进度：不能保存，不能载入存档，没有检查点，完成的任务不能重玩。开启后无法关闭。
+
+> IRONMAN: this mission is played for good.
+zh 铁人模式：此任务已定局。
+
+> IRONMAN: this mission goes on from where you left it.
+zh 铁人模式：此任务将从你离开的地方继续。

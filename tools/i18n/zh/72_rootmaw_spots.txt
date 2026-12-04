@@ -1,0 +1,25 @@
+# Simplified Chinese for tools/i18n/72_rootmaw_spots.txt (see docs/more_languages.md)
+
+> ROOTMAWS %d/%d
+zh 根颚兽 %d/%d
+
+> Full: the Brood Mother's swamp holds %d Rootmaws (%d/%d). Root a Mound Turtle for more.
+zh 已满：巢母的沼泽可容纳%d只根颚兽（%d/%d）。让丘龟扎根以容纳更多。
+
+> Full: a Mound Turtle's swamp holds %d Rootmaws (%d/%d). Root another turtle for more.
+zh 已满：丘龟的沼泽可容纳%d只根颚兽（%d/%d）。再让一只丘龟扎根以容纳更多。
+
+> ROOTMAW SPOT
+zh 根颚兽位置
+
+> SHOW ROOTMAW SPOTS
+zh 显示根颚兽位置
+
+> Rootmaws on this swamp
+zh 此沼泽上的根颚兽
+
+> The Brood Mother's swamp holds %d Rootmaws, each rooted Mound Turtle's %d (their circles may not overlap). Gold marks on your swamp show where the missing ones fit best (Settings: SHOW ROOTMAW SPOTS).
+zh 巢母的沼泽可容纳%d只根颚兽，每只扎根的丘龟可容纳%d只（它们的圆圈不能重叠）。你沼泽上的金色标记显示缺少的根颚兽最适合扎根的位置（设置：显示根颚兽位置）。
+
+> Rootmaws rooted on this swamp, of the most it holds.
+zh 此沼泽上已扎根的根颚兽数量，以及最多可容纳数量。

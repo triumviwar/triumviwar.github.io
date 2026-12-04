@@ -1,0 +1,19 @@
+# Simplified Chinese for tools/i18n/77_playtest_tutorial_editor.txt (see docs/more_languages.md)
+
+> Not saved. Press BACK again to leave without saving.
+zh 未保存。再按一次“返回”将不保存直接离开。
+
+> Not saved. Press NEW again to start another map anyway.
+zh 未保存。再按一次“新建”仍将开始另一张地图。
+
+> Not saved. Press LOAD again to open another map anyway.
+zh 未保存。再按一次“载入”仍将打开另一张地图。
+
+> Press SURE? to delete "%s" for good.
+zh 按“确定？”永久删除“%s”。
+
+> There is already a map called "%s". Press again to replace it.
+zh 已有名为“%s”的地图。再按一次将其替换。
+
+> Start %d: team %s. Every start is on one team now: give one of them another team.
+zh 出生点%d：队伍%s。现在所有出生点都在同一队伍：请把其中一个分到别的队伍。

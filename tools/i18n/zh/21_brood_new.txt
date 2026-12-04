@@ -1,0 +1,97 @@
+# Simplified Chinese for tools/i18n/21_brood_new.txt (see docs/more_languages.md)
+
+> Brood Mother
+zh 巢母
+
+> Rootmaw
+zh 根颚兽
+
+> Egg
+zh 卵
+
+> Food Pile
+zh 食物堆
+
+> THE BROOD (NEW, EXPERIMENT)
+zh 巢群（新版，实验）
+
+> The Brood (new, experiment)
+zh 巢群（新版，实验）
+
+> HAUL
+zh 拖运
+
+> Root
+zh 扎根
+
+> Uproot
+zh 拔根
+
+> Haul
+zh 拖运
+
+> No Brood Mother.
+zh 没有巢母。
+
+> Not in the new Brood yet.
+zh 新版巢群尚无此项。
+
+> Needs the %s rooted beside the Brood Mother.
+zh 需要%s在巢母旁扎根。
+
+> Only one %s at a time.
+zh 同一时间只能有一个%s。
+
+> Need more supply: root more Mound Turtles.
+zh 补给不足：扎根更多丘龟。
+
+> Mound Turtle
+zh 丘龟
+
+> Needs the Brood Mother.
+zh 需要巢母。
+
+> Too close to another Rootmaw's ground: their circles may not overlap.
+zh 离另一只根颚兽的地盘太近：它们的圆圈不能重叠。
+
+> That Rootmaw must be rooted to be fed from.
+zh 该根颚兽必须扎根才能从中获取食物。
+
+> An egg wasn't fertilised in time: it hatches as a grub (paid back the difference).
+zh 一枚卵未能及时受精：孵化为幼虫（差价已退还）。
+
+> The heart of the new Brood: if she dies, you lose. Only she lays eggs, walking or rooted: every unit hatches from them. Grubs bring her the food. ROOT her for armour and less damage, swamp around her and faster healing; rooted she cannot attack. GROW her (rooted) for more eggs and faster laying; fathers near her and Mound Turtles on new ground make her lay faster too.
+zh 新版巢群的核心：她一死，你就输了。只有她能产卵，行走或扎根时皆可：所有单位都从卵中孵化。幼虫为她运来食物。让她扎根可获得护甲和减伤，周围生出沼泽并加快恢复；扎根时无法攻击。让她（扎根时）成长可获得更多卵、更快产卵；她身边的父兽以及在新地盘上扎根的丘龟也能加快她的产卵。
+
+> A swamp lizard that feeds the Brood. ROOT it on fresh ground on your swamp (3,000 food in a 8-tile circle; rooted circles may not overlap; the Brood Mother's swamp holds 3, a rooted Mound Turtle's 2): it drinks the ground and swells, and grubs carry the food from its flank to the Brood Mother (the farther from her, the richer: each trip pays more and it drinks faster). Rooted it has more armour. UPROOT spills its food as a pile (grubs still collect it; it rots); HAUL walks off with it, slow and fat (killed hauling, it bursts). It bites.
+zh 一种为巢群提供食物的沼泽蜥蜴。让它在你沼泽中的新地块上扎根（8 格圆圈内有 3,000 食物；扎根的圆圈不能重叠；巢母的沼泽可容纳 3 只，扎根丘龟的沼泽可容纳 2 只）：它吸食土地而膨胀，幼虫从它的侧腹把食物运给巢母（离她越远，收益越高：每趟报酬更多，吸食也更快）。扎根时护甲更高。拔根会把食物洒成一堆（幼虫仍可收集；会腐烂）；拖运则会带着食物走开，又慢又胖（拖运时被杀会爆开）。会咬人。
+
+> One of the Brood Mother's eggs. A warrior's egg waits for the father's breath (it turns red), then hatches.
+zh 巢母的一枚卵。战士之卵要等父兽的气息（会变红），然后孵化。
+
+> A huge swamp turtle, the Brood's expansion and its tank. ROOT it: it sinks into the mud, gives 12 supply and turns the ground round it to swamp (10 tiles), where Rootmaws can root, even far from home. Rooted on NEW GROUND (15 tiles or more from the Brood Mother and from other such turtles) it makes her lay 15% faster (up to 3). Rooted it is very hard to hurt and wide enough to close a ramp; it does not attack. Uprooted it walks slowly, gives no supply and no swamp. A weak bite.
+zh 一只巨大的沼泽龟，是巢群的分基地，也是它的坦克。让它扎根：它沉入泥中，提供 12 点补给，并把周围（10 格）的土地变为沼泽，根颚兽可在此扎根，哪怕远离家园。在新地盘上扎根（距巢母及其他此类丘龟 15 格以上）可使她产卵加快 15%（最多 3 只）。扎根时极难受伤，宽度足以堵住坡道；它不会攻击。拔根后行动缓慢，不提供补给和沼泽。咬击很弱。
+
+> Food spilled by a Rootmaw. Grubs carry it to the Brood Mother; it rots slowly.
+zh 根颚兽洒出的食物。幼虫会把它运给巢母；它会慢慢腐烂。
+
+> She is growing: no eggs meanwhile.
+zh 她正在成长：期间不产卵。
+
+> She must be rooted to grow.
+zh 她必须扎根才能成长。
+
+> She is fully grown.
+zh 她已完全长成。
+
+> She is growing.
+zh 她正在成长。
+
+> The Brood Mother got up: her growing stopped (paid back).
+zh 巢母起身了：成长中止（已退还）。
+
+> The Brood Mother has grown (stage %d): up to %d eggs, laying faster.
+zh 巢母已成长（阶段 %d）：最多 %d 枚卵，产卵更快。
+
+> GROW
+zh 成长

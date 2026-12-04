@@ -482,12 +482,13 @@ func show_menu() -> void:
 		_update_box(root)
 	else:
 		UpdateCheck.ask(self, update_answer)
-	var flags := _flag_row(Vector2(30, 20) if pc else Vector2(40, 27), show_menu)
-	flags.alignment = BoxContainer.ALIGNMENT_END
-	flags.add_theme_constant_override("separation", 4)
-	flags.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT)
+	# THE LANGUAGE PICKER (the owner, 2026-12-04): one drop-down box with the chosen language's flag
+	var flags := LangPicker.make(show_menu, Vector2(30, 20) if pc else Vector2(40, 27))
+	flags.name = "LangPicker"
+	flags.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT, Control.PRESET_MODE_MINSIZE)
 	flags.grow_horizontal = Control.GROW_DIRECTION_BEGIN
 	flags.offset_right = -14
+	flags.offset_left = -14 - flags.custom_minimum_size.x
 	flags.offset_top = 12
 	root.add_child(flags)
 	# bottom-right corner (the owner, 2026-10-31): "Version X" (a click opens the patch notes) and the AI credit;
@@ -589,6 +590,10 @@ func _menu_button(id: String, save: Dictionary, pc: bool) -> Button:
 	match id:
 		"g_play":
 			b = _button("PLAY", func() -> void: _menu_enter("play"))
+			# ("PLAY" alone is the music player's / replay's PLAY in the other languages (TOCAR, 播放): the menu's has its own
+			# key, more-languages)
+			if Loc.lang != "en":
+				b.text = Loc.t("PLAY THE GAME")
 			UiStyle.primary(b)
 			b.set_meta("fs", 24 if pc else 26)
 		"g_multi":
@@ -1443,7 +1448,7 @@ func settings_rows(tab: String) -> Array:
 	match tab:
 		"GAMEPLAY":
 			var lh := _row("LANGUAGE")
-			lh.add_child(_flag_row(Vector2(42, 28), redo))
+			lh.add_child(LangPicker.make(redo, Vector2(42, 28)))
 			rows.append(_tag(lh, "language"))
 			rows.append(_tag(_next_match(_choice_row("PLAYING ON", Loc.t("COMPUTER") if Settings.pc() else Loc.t("MOBILE"), func() -> void: show_device()), true), "device"))
 			if Settings.pc():
@@ -2966,32 +2971,6 @@ func _gap(h: float) -> Control:
 	return c
 
 
-## One flag button per language (US English, Brazilian Portuguese, Spain's Spanish): a click
-## switches the game language at once and runs `reload` to rebuild the open page.
-func _flag_button(code: String, sz: Vector2, reload: Callable) -> Button:
-	var b := Button.new()
-	b.custom_minimum_size = sz + Vector2(14, 14)
-	b.tooltip_text = Loc.NATIVE[code]
-	var fl := FlagIcon.make(code, sz)
-	fl.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT, Control.PRESET_MODE_MINSIZE, 7)
-	b.add_child(fl)
-	if Settings.language == code:
-		UiStyle.chosen(b)
-	b.pressed.connect(func() -> void:
-		Sfx.play_any(["ui/click", "click"])
-		Settings.set_language(code)
-		reload.call())
-	return b
-
-
-func _flag_row(sz: Vector2, reload: Callable) -> HBoxContainer:
-	var row := HBoxContainer.new()
-	row.add_theme_constant_override("separation", 8)
-	for c in Loc.LANGS:
-		row.add_child(_flag_button(c, sz, reload))
-	return row
-
-
 ## A left click or a tap (released) on a control.
 func _is_click(ev: InputEvent) -> bool:
 	if ev is InputEventMouseButton:
@@ -3150,11 +3129,14 @@ func _update_box(root: Control) -> void:
 	p.custom_minimum_size = Vector2(560, 0)
 
 
-## The three flags in the top-right corner of a menu page.
+## The language picker in the top-right corner of a menu page (the first-run device page).
 func _corner_flags(root: Control, reload: Callable) -> void:
-	var row := _flag_row(Vector2(66, 44), reload)
-	row.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT, Control.PRESET_MODE_MINSIZE, 14)
-	root.add_child(row)
+	var p := LangPicker.make(reload, Vector2(54, 36))
+	p.name = "LangPicker"
+	p.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT, Control.PRESET_MODE_MINSIZE, 14)
+	p.grow_horizontal = Control.GROW_DIRECTION_BEGIN
+	p.offset_left = -14 - p.custom_minimum_size.x
+	root.add_child(p)
 
 
 # ------------------------------------------------------------------ backdrop

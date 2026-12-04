@@ -1,0 +1,121 @@
+# Simplified Chinese for tools/i18n/25_sync_0_17.txt (see docs/more_languages.md)
+
+> Tyrant Sire
+zh 暴君父兽
+
+> A FATHER, open from the start: rooted on his nest beside the Brood Mother, he breathes on the eggs of his line (Raptors; Brutes from her stage 3) to fertilise them; an egg no father reaches in time hatches as a grub. Only one at a time. A terrible biter, but away from her no Raptors or Brutes are fathered.
+zh 一种父兽，开局即可使用：在巢母旁的巢中扎根，向自己一系的卵（迅猛兽；她到阶段 3 后还有蛮兽）吐息使其受精；没有父兽及时到达的卵会孵化为幼虫。同一时间只能有一只。撕咬极其凶猛，但离开她身边就无法让迅猛兽或蛮兽受精。
+
+> Pick where it roots (a ghost on the grid, as a building's): it walks there and roots on that spot. Rooted it is a building: armour and a quarter less damage, its footprint blocks the way, it takes no move orders (UPROOT gets it up). A Rootmaw roots only on your swamp, its 8-tile circle clear of another's (the Mother's swamp holds 3, a rooted turtle's 2); a Mound Turtle gives 12 supply and swamp and can close a ramp; a father (the Tyrant Sire, the Venom Sire, the Storm Sire, who lands) nests within %d tiles of the Mother. No rooted creature attacks.
+zh 选择扎根地点（网格上的虚影，如同建筑）：它走过去在该处扎根。扎根后它就是一座建筑：拥有护甲且伤害减少四分之一，占地会阻挡道路，不接受移动命令（拔根可让它起身）。根颚兽只能在你的沼泽上扎根，其 8 格圆圈不能与其他根颚兽重叠（巢母的沼泽容纳 3 只，扎根丘龟的沼泽容纳 2 只）；丘龟提供 12 补给和沼泽，并可堵住坡道；父兽（暴君父兽、毒液父兽、会降落的风暴父兽）在距巢母 %d 格内筑巢。扎根的生物都不会攻击。
+
+> THE NEW BROOD (an experiment: pick "The Brood (new, experiment)" in the skirmish setup) has no buildings, only creatures. The Brood Mother is its heart: kill her and that side is out. Only she lays eggs, walking or rooted. Grubs carry food to her from the Rootmaws, swamp lizards that root on fresh ground on your swamp and drink it (the farther from her, the more a trip pays). A grub's BUILD (B) turns it into a Rootmaw, a Mound Turtle (supply and swamp; rooted 15 tiles or more from her it makes her lay faster) or a FATHER, each the father of a line of warriors (the Tyrant Sire: Raptors, and Brutes once she reaches stage 3; the Venom Sire: Spitters, and Mist Toads at her stage 3; the Storm Sire, a flyer, from her stage 2: Skywings at stage 3): rooted beside her, each fertilises the eggs of his line in his nest. Rooted creatures are the new Brood's buildings: armour, a footprint on the ground, a rally point, and they do not attack; UPROOT gets one up. GROW her, rooted, for more eggs and faster laying. From her stage 2 a young warrior MATURES into a Challenger, a young Sire (MATURE on its card: a Raptor into a Tyrant Challenger, a Spitter into a Venom Challenger). The fallen (HARVEST) and the creatures offered up (SACRIFICE) go to her as spoils.
+zh 新版巢群（实验：在遭遇战设置中选择“巢群（新版，实验）”）没有建筑，只有生物。巢母是它的核心：杀死她，该方即出局。只有她能产卵，行走或扎根时皆可。幼虫从根颚兽那里为她运来食物，根颚兽是一种在你沼泽的新地块上扎根并吸食土地的沼泽蜥蜴（离她越远，每趟收益越高）。幼虫的建造（B）可把它变成根颚兽、丘龟（提供补给和沼泽；在距她 15 格以上处扎根可让她产卵更快）或父兽，每只父兽是一系战士之父（暴君父兽：迅猛兽，她到阶段 3 后还有蛮兽；毒液父兽：喷吐兽，她到阶段 3 后还有雾蟾；风暴父兽是飞行单位，她到阶段 2 后可用：阶段 3 时有天翼兽）：在她身旁扎根后，每只父兽都在自己巢中让自己一系的卵受精。扎根的生物就是新版巢群的建筑：有护甲，在地上有占地，有集结点，且不会攻击；拔根可让它起身。让扎根的她成长，可获得更多卵、更快产卵。从她的阶段 2 起，年轻战士可以成熟为挑战兽，即年轻的父兽（在其卡片上点成熟：迅猛兽变为暴君挑战兽，喷吐兽变为毒液挑战兽）。阵亡者（收割）和献上的生物（献祭）都会作为腐肉归她。
+
+> YELLOW
+zh 黄色
+
+> HUGE HORNED TANK. CHARGES IN, KNOCKS ENEMIES BACK AND BATTERS DOWN WALLS AND GATES.
+zh 长角巨型坦克。冲入敌阵，击退敌人，撞毁城墙和栅门。
+
+> HUGE HORNED TANK: CHARGES IN, KNOCKS ENEMIES BACK AND BATTERS DOWN WALLS AND GATES.
+zh 长角巨型坦克：冲入敌阵，击退敌人，撞毁城墙和栅门。
+
+> TYRANNOSAUR
+zh 暴龙
+
+> Venom Sire
+zh 毒液父兽
+
+> Storm Sire
+zh 风暴父兽
+
+> Needs the Brood Mother at stage %d.
+zh 需要巢母达到阶段 %d。
+
+> Unlocks: %s.
+zh 解锁：%s。
+
+> (a grub's BUILD)
+zh （幼虫的建造）
+
+> A FATHER, open from the start: rooted on his nest beside the Brood Mother, he fertilises the eggs of his line (Spitters from the start, Mist Toads from her stage 3). Uprooted he walks and SPITS venom from afar (on flyers too), a strong Spitter of his own. Only one at a time.
+zh 一种父兽，开局即可使用：在巢母旁的巢中扎根，让自己一系的卵受精（开局即有喷吐兽，她到阶段 3 后还有雾蟾）。拔根后他可以行走，并从远处喷吐毒液（也能打飞行单位），本身就是一只强大的喷吐兽。同一时间只能有一只。
+
+> A FLYING FATHER, unlocked when the Brood Mother reaches stage 2. Uprooted he flies and DIVES to bite, on the ground and in the air. ROOT: he lands on a nest beside her and fertilises the eggs of his line (Hatchlings, from her stage 2; they MATURE into Storm Challengers at her stage 3); landed he is a ground creature anything can hit. Only one at a time.
+zh 一种飞行父兽，巢母到阶段 2 时解锁。拔根后他会飞行并俯冲撕咬地面和空中的目标。扎根：他降落在她身旁的巢上，让自己一系的卵受精（幼翼龙，从她的阶段 2 起；她到阶段 3 时可成熟为风暴挑战兽）；降落后他是地面生物，任何单位都能攻击他。同一时间只能有一只。
+
+> Tyrant Challenger
+zh 暴君挑战兽
+
+> Venom Challenger
+zh 毒液挑战兽
+
+> MATURE
+zh 成熟
+
+> Mature
+zh 成熟
+
+> VENOM
+zh 毒液
+
+> A Raptor grown into a young Tyrant Sire: a medium all-round biter, tougher than a Raptor, lighter and faster than a Brute. Never laid: a Raptor MATURES into it (the Brood Mother at stage 2).
+zh 长成年轻暴君父兽的迅猛兽：中等的全能撕咬者，比迅猛兽更结实，比蛮兽更轻更快。不会被产出：由迅猛兽成熟而来（巢母处于阶段 2）。
+
+> A Spitter grown into a young Venom Sire: a heavier venom glob than a Spitter's, as far, that strips armour and splashes a little round its target; it reaches flyers too. Tougher and slower than a Spitter. Never laid: a Spitter MATURES into it (the Brood Mother at stage 2).
+zh 长成年轻毒液父兽的喷吐兽：毒液团比喷吐兽更重，射程相同，能削减护甲并在目标周围小范围溅射；也能打到飞行单位。比喷吐兽更结实、更慢。不会被产出：由喷吐兽成熟而来（巢母处于阶段 2）。
+
+> A matured Raptor, a young Tyrant Sire: a medium all-round biter between the Raptor and the Brute.
+zh 成熟的迅猛兽，即年轻的暴君父兽：介于迅猛兽和蛮兽之间的中等全能撕咬者。
+
+> A matured Spitter, a young Venom Sire: a heavier glob than a Spitter's, a little farther, with a small splash.
+zh 成熟的喷吐兽，即年轻的毒液父兽：毒液团比喷吐兽更重，射程稍远，带小范围溅射。
+
+> Each young unit selected grows into its mature form, one into one, as far as the food allows: it pays the mature form's price less its own share of its egg, moults %d s where it stands (it cannot move or fight), then it is the mature unit, its veterancy and wounds kept. Needs the Brood Mother at the mature form's stage.
+zh 每个选中的年轻单位在食物允许的范围内一对一长成成熟形态：支付成熟形态的价格减去它自身那份卵的价格，原地蜕皮 %d 秒（无法移动或战斗），之后成为成熟单位，保留老兵等级和伤势。需要巢母达到成熟形态所需的阶段。
+
+> %s into a %s: %s
+zh %s成熟为%s：%s
+
+> They are all moulting.
+zh 它们都在蜕皮。
+
+> MOULTING into a %s: %d s left (it cannot move or fight).
+zh 正蜕皮成为%s：剩余 %d 秒（无法移动或战斗）。
+
+> Nothing to mature.
+zh 没有可成熟的单位。
+
+> It has no mature form.
+zh 它没有成熟形态。
+
+> It is already moulting.
+zh 它已在蜕皮。
+
+> It is held fast.
+zh 它被牢牢困住了。
+
+> Nothing selected can mature.
+zh 选中的单位都无法成熟。
+
+> A %s has matured.
+zh 一只%s已经成熟。
+
+> (MATURE a %s)
+zh （成熟一只%s）
+
+> Its venom strips 2 armour for %.1f s; ground units only.
+zh 它的毒液在 %.1f 秒内削减 2 点护甲；仅限地面单位。
+
+> Its venom strips 2 armour for %.1f s.
+zh 它的毒液在 %.1f 秒内削减 2 点护甲。
+
+> Half the blow splashes on enemies within %.1f tiles of its target.
+zh 一半伤害溅射到目标 %.1f 格内的敌人身上。
+
+> In the new Brood it grows into a %s (the Brood Mother at stage %d).
+zh 在新版巢群中它会长成%s（巢母处于阶段 %d）。
+
+> Storm Challenger
+zh 风暴挑战兽

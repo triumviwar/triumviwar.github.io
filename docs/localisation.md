@@ -1,4 +1,4 @@
-# Localisation (English, Brazilian Portuguese, Spanish)
+# Localisation (English, Brazilian Portuguese, Spanish, Simplified Chinese; the list: scripts/lang/languages.gd)
 
 The game text is written in English in the code. **The English string is the key**: `Loc.t("Some text")`
 (scripts/loc.gd) returns it in the chosen language, or the English itself when there is no entry.
@@ -45,15 +45,17 @@ direct entry are split on newlines and on " · ", "  ", ": " and " + " and trans
 
 ## Adding a language
 
-1. `scripts/loc.gd`: add the code to `LANGS`, `LOCALE` (e.g. `"fr": "fr_FR"`) and `NATIVE` (its own name),
-   and a `match` case in `table()` for its table class.
-2. `tools/i18n_build.py`: add it to `LANGS` and give every block in `tools/i18n/*.txt` a `fr ...` line
-   (the build lists what is missing). Do the same in `tools/i18n_patch_build.py` and the patch notes.
-3. `scripts/loc_translation.gd` / `Loc.set_lang`: register a `LocTranslation` for the new locale.
-4. `scripts/ui/flags.gd`: draw a flag (code-drawn; note it in docs/art_style_inconsistency.md) and add it to
-   the flag rows in `scripts/main.gd` (`_flag_row`, `_corner_flags`).
-5. Voices: add the language's Kokoro voices to `make_voices.py` and its lines to `voice_lines.py`.
-6. Run `tools/test_i18n.gd`, take screenshots with `tools/shot_i18n.gd`, fix text that does not fit.
+Since 0.38.350 (more-languages; the full guide is docs/more_languages.md):
+
+1. One line in `scripts/lang/languages.gd` (`Languages.LIST`: code, its own name, flag, Godot locale). Loc, Settings,
+   the language picker (scripts/ui/lang_picker.gd) and the build tools all read that list.
+2. Its translations in their own folder `tools/i18n/<code>/` (same file names as the base files, blocks
+   `> English` / `<code> text`) and the patch notes in `tools/i18n/<code>/patch.txt` (`version#item ;; text`).
+   pt and es stay inside the base files. Run `python3 tools/i18n_build.py` and `python3 tools/i18n_patch_build.py`
+   (they write `scripts/lang/lang_<code>.gd` / `patch_<code>.gd`; a missing entry shows the English).
+3. A flag: the painted `assets/ui/flags/<code>.png`, else one drawn in `scripts/ui/flags.gd` (a grey plate otherwise).
+4. Chinese, Japanese or Korean: `python3 tools/make_cjk_font.py` rebuilds the font fallback for the characters used.
+5. Run `tools/test_i18n.gd`, take screenshots, fix text that does not fit.
 
 ## Not translated on purpose
 

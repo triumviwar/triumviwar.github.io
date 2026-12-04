@@ -1,0 +1,199 @@
+# Simplified Chinese for tools/i18n/39_card_text.txt (see docs/more_languages.md)
+
+> Builds, repairs, works Farms and Mills, and hauls. Weak in a fight.
+zh 建造、修理、在农场和磨坊劳作，以及运输。战斗力弱。
+
+> Line infantry: volleys at range, the bayonet up close. Hits flyers.
+zh 线列步兵：远距离齐射，近身拼刺刀。可攻击飞行单位。
+
+> Field gun: unlimber it to fire round shot or canister. Needs a horse.
+zh 野战炮：卸架后可发射实心弹或霰弹。需要马。
+
+> Siege mortar: deploy it to lob shells over walls, 5 to 11 tiles.
+zh 攻城臼炮：展开后可越过城墙抛射榴弹，射程 5 至 11 格。
+
+> Carries powder: soldiers near it refill. Blows up when destroyed.
+zh 运载火药：附近的士兵可补充弹药。被摧毁时会爆炸。
+
+> Fast horseman: one pistol shot, then the sabre. Reloads on foot.
+zh 快速骑手：先开一枪手枪，再挥马刀。下马装填。
+
+> Lead it, ride it or harness it to a gun or wagon. Can be stolen.
+zh 可牵引、骑乘，或套到火炮、火药车上。可能被偷走。
+
+> A Labourer on a horse: a fast, unarmed scout.
+zh 骑马的劳工：快速、不带武器的侦察兵。
+
+> A Musketeer on a horse: rides fast, dismounts to fire.
+zh 骑马的火枪手：快速骑行，下马射击。
+
+> A Horseman on foot: pistol and sabre. MOUNT a horse to ride.
+zh 步行的骑手：手枪和马刀。上马即可骑行。
+
+> Carries 4 men over anything; Musketeers aboard shoot farther.
+zh 可载 4 人越过任何地形；搭乘的火枪手射程更远。
+
+> Plays small buffs to your soldiers within 5 tiles. Unarmed.
+zh 为 5 格内的士兵提供小幅增益。不带武器。
+
+> Bandages the wounded and raises fallen soldiers. One per Church.
+zh 为伤员包扎并救起倒下的士兵。每座教堂一名。
+
+> A Missionary on a horse: fast and unarmed; gets off to heal.
+zh 骑马的传教士：快速且不带武器；下马治疗。
+
+> Carries food to the Brood Mother; BUILD turns it into a rooting creature.
+zh 为巢母运送食物；建造可将其变为扎根生物。
+
+> Fast, flimsy claws. Two hatch from each egg.
+zh 迅捷而脆弱的利爪。每枚卵孵出两只。
+
+> Spits acid at ground units: it burns and strips armour.
+zh 向地面单位喷吐酸液：灼烧并剥除护甲。
+
+> Huge horned tank: charges, knocks back and batters down walls.
+zh 巨大的有角坦克：冲锋、击退并撞毁城墙。
+
+> Cheap, fast little flyers that bite only flyers.
+zh 便宜、迅捷、只咬飞行单位的小型飞行单位。
+
+> Swamp caster: FOG, TONGUE and MIASMA. Weak in a fight.
+zh 沼泽施法者：雾墙、长舌和瘴气。战斗力弱。
+
+> Retired flyer: hunts flyers; LAND it to bite on the ground.
+zh 退役的飞行单位：猎杀飞行单位；降落后可撕咬地面。
+
+> The heart of the Brood: she lays every egg. If she dies, you lose.
+zh 巢群的核心：所有卵都由它产下。它死了，你就输了。
+
+> Roots on your swamp and drinks the ground; grubs carry its food.
+zh 在你的沼泽上扎根并汲取地力；幼虫运走它的食物。
+
+> Rooted: 12 supply, new swamp and a living wall. Uprooted it walks.
+zh 扎根：12 补给、新的沼泽和一道活墙。拔根后可行走。
+
+> A father: rooted by the Mother, he fathers Raptors and Brutes.
+zh 父兽：在巢母身边扎根，授精迅猛兽和蛮兽的卵。
+
+> A father: rooted by the Mother, he fathers Spitters and Mist Toads.
+zh 父兽：在巢母身边扎根，授精喷吐兽和雾蟾的卵。
+
+> A flying father: landed by the Mother, he fathers Hatchlings.
+zh 飞行父兽：在巢母身边降落，授精幼翼龙的卵。
+
+> A matured Raptor: a medium all-round biter.
+zh 成熟的迅猛兽：中型全能撕咬者。
+
+> A matured Spitter: heavier venom with a small splash; hits flyers.
+zh 成熟的喷吐兽：毒液更重，带小范围溅射；可攻击飞行单位。
+
+> A matured Hatchling: swoops to bite flyers and ground alike.
+zh 成熟的幼翼龙：俯冲撕咬飞行和地面目标。
+
+> One of the Mother's eggs: a warrior's waits for its father's breath.
+zh 巢母的一枚卵：战士的卵要等待父兽的气息。
+
+> Spilled food: grubs carry it to the Brood Mother. It rots slowly.
+zh 散落的食物：幼虫会把它运到巢母处。会慢慢腐烂。
+
+> The worker: winds Cog Presses and Mainsprings, builds and repairs.
+zh 工人：为齿轮压机和主发条上弦，建造并修理。
+
+> Front-line soldier: clock-hand sword and shield. Quick but light.
+zh 前线士兵：钟针剑与盾。敏捷但轻薄。
+
+> Shoots screws at ground and air; JUMPS up to 5 tiles.
+zh 向地面和空中发射螺钉；可跳跃至多 5 格。
+
+> Fast brass bird that hunts flyers; can MORPH TO OWL.
+zh 猎杀飞行单位的快速黄铜鸟；可变形为猫头鹰。
+
+> Swoops on units and bombs buildings. Cannot hit flyers.
+zh 俯冲攻击单位并轰炸建筑。无法攻击飞行单位。
+
+> Slow and tough: its blades cut every ground enemy in its arc.
+zh 缓慢而坚韧：刀刃横扫弧线内的所有地面敌人。
+
+> Nets one enemy for 4 s: it can't move or use abilities.
+zh 用网困住一名敌人 4 秒：无法移动或使用技能。
+
+> Bolt thrower: its screw goes through the target into those behind.
+zh 弩炮：螺钉穿透目标，击中后方敌人。
+
+> Winds and mends troops near it; turns wrecks into cogs; SCATTER COGS slows foes.
+zh 为附近部队上弦并修理；把残骸变为齿轮；撒齿轮可减速敌人。
+
+> Trains Labourers and haulers. Allows 2 Farms and 1 Powder Mill.
+zh 训练劳工和运马工。可建 2 座农场和 1 座火药磨坊。
+
+> Houses 8 more supply. The first unlocks the Barracks and palisade.
+zh 增加 8 点补给。第一座解锁兵营和木栅。
+
+> Wooden palisade: blocks the way. Lay it in a line.
+zh 木栅：阻挡通行。可连线铺设。
+
+> A palisade piece that opens for your side only.
+zh 一段只为己方打开的木栅。
+
+> Trains Musketeers, Horsemen, Officers and Dragoons. Refits soldiers.
+zh 训练火枪手、骑手、军官和龙骑兵。为士兵换装。
+
+> The Crown's research: armour, locks, bayonet, guns and the band.
+zh 王冠的研究：盔甲、枪机、刺刀、火炮和军乐队。
+
+> Casts cannons and mortars, rigs balloons, builds powder wagons.
+zh 铸造火炮和臼炮，装配气球，制造火药车。
+
+> Labourers grow gold here: a 380-gold harvest about every 40 s.
+zh 劳工在此种出金币：约每 40 秒收获 380 金币。
+
+> Labourers grind saltpetre into powder. Soldiers refill nearby.
+zh 劳工把硝石研磨成火药。附近的士兵可补充弹药。
+
+> Sells horses (40 gold) for cavalry, guns and wagons.
+zh 出售马匹（40 金币），用于骑兵、火炮和火药车。
+
+> Builds Winders and takes in cogs; its gear ring drives the field.
+zh 建造上弦工并接收齿轮；其齿轮环驱动齿轮场。
+
+> Makes Clock Soldiers; Springers and Netters with a Mainspring.
+zh 制造发条兵；有主发条时可制造弹跳兵和撒网兵。
+
+> Makes Pendulums, Spring Ballistas and Great Winders.
+zh 制造钟摆、弹簧弩炮和巨型上弦机。
+
+> The tech building: unlocks the Springer, researches HIGH LEAP.
+zh 科技建筑：解锁弹跳兵，研究高跃。
+
+> Makes Swifts and researches TICKING OWL.
+zh 制造雨燕，研究滴答猫头鹰。
+
+> 10 more supply for the machine.
+zh 为机器增加 10 点补给。
+
+> Static defence: fires screws at ground and air alike.
+zh 固定防御：向地面和空中发射螺钉。
+
+> Winders wind it for COGS from its Clocktower's brass.
+zh 上弦工为其上弦，用钟楼的黄铜产出齿轮。
+
+> Winders crank it for TENSION; it drives the rings that mesh with it.
+zh 上弦工转动它产出张力；它驱动与其啮合的齿轮环。
+
+> Armoured Musketeer: +1 armour, +20 health. Volleys and bayonet.
+zh 重甲火枪手：+1 护甲，+20 生命值。齐射与刺刀。
+
+> Armoured Horseman: +1 armour, +30 health. Pistol and sabre.
+zh 重甲骑手：+1 护甲，+30 生命值。手枪与马刀。
+
+> A Guardsman on a horse: rides fast, dismounts to fire.
+zh 骑马的近卫兵：快速骑行，下马射击。
+
+> A Cuirassier on foot: pistol and sabre. MOUNT a horse to ride.
+zh 步行的胸甲骑兵：手枪和马刀。上马即可骑行。
+
+> Costs %s
+zh 花费 %s
+
+> tension
+zh 张力

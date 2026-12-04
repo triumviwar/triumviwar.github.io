@@ -1,0 +1,37 @@
+# Simplified Chinese for tools/i18n/74_escapement_research.txt (see docs/more_languages.md)
+
+> Long Chain
+zh 长链
+
+> LONG CHAIN
+zh 长链
+
+> A longer chain and a stronger spring in the net cannon: every Netter throws its net 90 further (from 150 to 240), from well behind the line.
+zh 网炮换上更长的链条和更强的弹簧：每名撒网兵的抛网距离远90（从150到240），可在战线后方很远处出手。
+
+> Long Chain: +%.1f tiles.
+zh 长链：+%.1f格。
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or use abilities for 4 s (it can still attack what is in its reach); a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Its net reaches about as far as a Spitter spits; LONG CHAIN, researched at the Escapement, makes it reach further than a Musketeer shoots. Made at a Light Works whose gear network has a Mainspring, once an Escapement works. Costs Tension.
+zh 一个低矮的铁鼓，下有四条短腿，上面架着弹簧炮：它向一名敌人射出加重的链网，被网住的敌人4秒内不能移动或使用技能（仍可攻击射程内的目标）；被网住的飞行单位会在此期间落到地面，任何单位都能攻击它。它会自动选择射程内最危险且尚未被网住的敌人（右键点击可指定）。装填时间长，自身脆弱：让它待在战线后方。它的网约与喷吐兽的喷射距离相当；在擒纵器研究长链后，射程超过火枪手。在齿轮网络中有主发条的轻工坊制造，需擒纵器运转。消耗张力。
+
+> The Clockwork's tech building: it unlocks the Springer and holds the Tension research: HIGH LEAP (Springers jump up), SHIELD WALL (the Clock Soldiers' SHIELD FORWARD) and LONG CHAIN (the Netters' reach). It uses Tension, so it needs a Mainspring anywhere in its gear network (Tension flows through every meshed ring), and it must stay linked to the gear field: else it stands idle (NEEDS MAINSPRING). Needs a Light Works.
+zh 发条的科技建筑：解锁弹跳兵，并掌管张力研究：高跃（弹跳兵可跃上高处）、盾墙（发条兵的“举盾向前”）和长链（撒网兵的射程）。它消耗张力，所以它的齿轮网络中必须有一座主发条（张力沿每个啮合的齿轮环流动），并且必须保持与齿轮场相连：否则会停工（需要主发条）。需要轻工坊。
+
+> The Clockwork's barracks for the light machines: a long hall that assembles Clock Soldiers on a hanging line, and Springers and Netters once an Escapement works and its gear network has a Mainspring (they cost Tension). On its SMALL gear it trains 15% faster, on its BIG gear 15% slower. Must stay linked to the gear field.
+zh 发条轻型机械的兵营：一座长厅，在悬挂流水线上组装发条兵；擒纵器运转且齿轮网络中有主发条后，还能组装弹跳兵和撒网兵（消耗张力）。在小齿轮上训练快15%，在大齿轮上慢15%。必须保持与齿轮场相连。
+
+> The machine's plain front-line soldier: a clock-hand sword and a pocket-watch-cover shield. Quick on its feet but light. SHIELD FORWARD (once SHIELD WALL is researched at the Escapement) raises the shield in front: slower, but tougher, and much tougher against shots from the front. Made at the Light Works.
+zh 机器的普通前线士兵：一把表针剑和一面怀表盖盾牌。脚步敏捷但很轻。“举盾向前”（在擒纵器研究盾墙后）把盾牌举在前方：更慢，但更坚固，对正面射击的防御大幅提高。在轻工坊制造。
+
+> Research SHIELD WALL at an Escapement first.
+zh 请先在擒纵器研究盾墙。
+
+> (Needs SHIELD WALL at the Escapement.)
+zh （需要在擒纵器研究盾墙。）
+
+> ; HIGH LEAP, SHIELD WALL and LONG CHAIN are researched here
+zh ；高跃、盾墙和长链在此研究
+
+> %s researches Long Chain: its %s Netters throw their nets from further back.
+zh %s研究了长链：其%s名撒网兵从更远处抛网。

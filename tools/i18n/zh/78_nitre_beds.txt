@@ -1,0 +1,13 @@
+# Simplified Chinese for tools/i18n/78_nitre_beds.txt (see docs/more_languages.md)
+
+> Nitre Beds
+zh 硝田
+
+> A STUDY BUILDING (crown-powder-study, on only with the match switch powder:nitre). Beds of dung and earth that grow saltpetre: it turns gold into powder slowly by itself (3 gold a powder, 40 powder a minute), never as fast as a fresh Mill. It must stand by a Farm or a Horse Breeder and near a Town Hall; one per Town Hall. It rests while 400 powder are banked.
+zh 研究用建筑（crown-powder-study，仅在对局开关 powder:nitre 开启时有效）。用粪便和泥土铺成的苗床，会长出硝石：它会自动缓慢地把金币转化为火药（3金币换1火药，每分钟40火药），永远比不上新磨坊快。必须建在农场或养马场旁，并靠近市政厅；每座市政厅限一座。库存火药达到400时暂停。
+
+> Turns gold into powder slowly (3 gold a powder, 40 a minute). By a Farm or Horse Breeder; one per Town Hall.
+zh 缓慢地把金币转化为火药（3金币换1火药，每分钟40）。建在农场或养马场旁；每座市政厅限一座。
+
+> Turns gold into powder slowly. By a Farm or Horse Breeder.
+zh 缓慢地把金币转化为火药。建在农场或养马场旁。

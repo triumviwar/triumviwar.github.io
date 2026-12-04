@@ -1,0 +1,448 @@
+# Simplified Chinese for tools/i18n/campaign/d05_aldeia.txt (see docs/more_languages.md)
+
+> The church of São Rafael
+zh 圣拉斐尔教堂
+
+> The granary
+zh 粮仓
+
+> A house of the mission
+zh 传教村的一栋房屋
+
+> The mission's fields
+zh 传教村的田地
+
+> A house of Santa Luzia
+zh 圣卢西亚的一栋房屋
+
+> The chapel of Santa Luzia
+zh 圣卢西亚小礼拜堂
+
+> The river fort's barracks
+zh 河堡的兵营
+
+> The river fort's horse breeder
+zh 河堡的养马场
+
+> The river fort's palisade
+zh 河堡的木栅
+
+> The church of São Rafael must stand until the people leave it.
+zh 在村民撤离之前，圣拉斐尔教堂必须屹立不倒。
+
+> THE FIRST NIGHT: the people in the three fields can't hear the bell. Send a soldier or Father Tomasz to each field: its people run for the church when one of yours reaches them. In the churchyard: {sheltered} of {field_n}.
+zh 第一夜：三块田里的村民听不到钟声。派一名士兵或托马什神父去每块田：你的人一到，那里的村民就会跑向教堂。教堂墓园里：{sheltered}/{field_n}。
+
+> Fetch the people from the three fields: {sheltered} of {field_n} at the church.
+zh 把三块田里的村民接回来：{sheltered}/{field_n} 已到教堂。
+
+> Dawn in {clock:night}.
+zh {clock:night}后天亮。
+
+> THE HAMLET: ride out along the causeway (west) to Santa Luzia. Drive the Raptors off: its people come out of the chapel and follow your men back to the church ({hamlet_in} of {hamlet_n}).
+zh 小村：沿着堤道（西面）骑马前往圣卢西亚。赶走迅猛兽：村民会走出小礼拜堂，跟着你的人回到教堂（{hamlet_in}/{hamlet_n}）。
+
+> Santa Luzia (west, the causeway): drive the pack off, bring its people back ({hamlet_in} of {hamlet_n}).
+zh 圣卢西亚（西面，堤道）：赶走兽群，把村民带回来（{hamlet_in}/{hamlet_n}）。
+
+> The chapel at Santa Luzia holds for {clock:hamlet}.
+zh 圣卢西亚的小礼拜堂还能撑 {clock:hamlet}。
+
+> Drill the CAVALRY CHARGE at the river fort's Horse Breeder (far down the trail: select it on the map). A Horseman's first blow after a gallop then hits more than twice as hard on light creatures.
+zh 在河堡的养马场操练骑兵冲锋（沿小路走很远：在地图上选中它）。之后骑手疾驰后的第一击对轻型生物的伤害会超过两倍。
+
+> Shoot down the flyers over the village: where they circle, the pack follows ({hatch_left} left).
+zh 击落村子上空的飞行单位：它们在哪里盘旋，兽群就跟到哪里（剩余 {hatch_left}）。
+
+> THE ROAD TO THE FORT: the people follow Father Tomasz. Walk him down the trail to the river fort and keep the column covered: at the fort {at_fort} of {people_n}. The flood on both sides is the creatures' road, not yours.
+zh 通往要塞之路：村民跟着托马什神父。护送他沿小路走到河堡，并掩护整支队伍：已到要塞 {at_fort}/{people_n}。两侧的洪水是生物的路，不是你的。
+
+> The people follow Tomasz: walk him to the river fort. At the fort {at_fort} of {people_n}.
+zh 村民跟着托马什：护送他到河堡。已到要塞 {at_fort}/{people_n}。
+
+> The fort shuts its gate at dusk: {clock:column}.
+zh 要塞在黄昏关门：{clock:column}。
+
+> A forward Mother has rooted on the mud bank in the north flood. While she lives every wave is bigger. Kill her if you can spare the men.
+zh 一只前锋巢母已在北面洪水中的泥滩上扎根。只要她活着，每一波都会更大。如果人手够，就杀了她。
+
+> Your Mother must live.
+zh 你的巢母必须存活。
+
+> THE RAID: break the church of São Rafael, or catch more than half of the people before they reach the river fort: caught {dead_p} of {people_n} (more than {half} wins). Lay eggs on your Mother's card; the granary feeds whoever holds it.
+zh 袭击：摧毁圣拉斐尔教堂，或者在村民抵达河堡前抓住半数以上：已抓住 {dead_p}/{people_n}（超过 {half} 即胜）。在巢母的卡片上产卵；粮仓喂养占据它的一方。
+
+> Break the church, or catch more than {half} of {people_n} people ({dead_p} now).
+zh 摧毁教堂，或抓住超过 {half}/{people_n} 名村民（当前 {dead_p}）。
+
+> The Tapajós, the wet season 2776. The swarm comes out of the flooded forest at Father Tomasz's mission village. Bring the people to the river fort.
+zh 塔帕若斯河，2776 年雨季。兽潮从被淹的森林中涌向托马什神父的传教村。把村民带到河堡。
+
+> The Mission
+zh 传教村
+
+> Father Tomasz, Brother Tiago and the mission's militia at São Rafael; the river fort down the trail.
+zh 圣拉斐尔的托马什神父、蒂亚戈修士和传教村民兵；河堡在小路下游。
+
+> The Swarm
+zh 兽潮
+
+> The creatures out of the flooded forest: a forward Mother, her Sires, Raptors and flyers.
+zh 从被淹森林中出来的生物：一只前锋巢母、她的父兽、迅猛兽和飞行单位。
+
+> Brother Tiago
+zh 蒂亚戈修士
+
+> Captain Sobral
+zh 索布拉尔上尉
+
+> The Flood
+zh 洪水
+
+> After Minas, Tomasz asked for the hardest place in Brazil. They sent him up the Tapajós.
+zh 米纳斯之后，托马什请求去巴西最艰苦的地方。他们把他派到了塔帕若斯河上游。
+
+> In the wet season of 2776 he met the swarm, before any of us in Rome knew what it was.
+zh 2776 年雨季，他遇上了兽潮，那时我们罗马还没有一个人知道那是什么。
+
+> São Rafael. Thirty families, a church of timber, fields on the dry ground above the flood.
+zh 圣拉斐尔。三十户人家，一座木头教堂，田地在洪水之上的高地上。
+
+> Brother Tiago taught the catechism in his own tongue. I taught it in Portuguese, and the children laughed at my accent.
+zh 蒂亚戈修士用他自己的母语教授要理。我用葡萄牙语教，孩子们笑我的口音。
+
+> Word of Rome had come up the river before me. They trusted me before I had earned it.
+zh 罗马的消息比我先沿河而上。我还没赢得他们的信任，他们就已经信任我了。
+
+> I had left Minas uneasy. I thought the frontier would be quieter.
+zh 我离开米纳斯时心中不安。我以为边疆会安静些。
+
+> Ramos was somewhere in the south by then. I prayed for him on the boat.
+zh 那时拉莫斯已在南方某处。我在船上为他祈祷。
+
+> That year the river came up into the forest and did not go down.
+zh 那一年，河水涨进森林，再也没有退去。
+
+> Tomasz tells that night as a priest. Here it is from the flooded forest, where nobody was keeping count.
+zh 托马什以神父的身份讲述那一夜。这里讲的是被淹的森林里那一边，那里没有人在计数。
+
+> The wet season. The forest stands in the river. The pack is hungry, and the village smells of grain and smoke.
+zh 雨季。森林泡在河里。兽群饥肠辘辘，村子散发着粮食和炊烟的气味。
+
+> Tiago, the bell! Ring it!
+zh 蒂亚戈，敲钟！快敲！
+
+> They are out in the fields, Father. In this rain they will not hear it.
+zh 他们都在田里，神父。这么大的雨，他们听不见。
+
+> The people in the three fields can't hear the bell. Send a soldier or Father Tomasz to each field: its people run for the church when one of yours reaches them.
+zh 三块田里的村民听不到钟声。派一名士兵或托马什神父去每块田：你的人一到，那里的村民就会跑向教堂。
+
+> Your men wade the flooded forest at half pace. The creatures go through it as fast as on dry ground. Keep to the dry paths.
+zh 你的人在被淹的森林里涉水，速度减半。生物在里面却跟在干地上一样快。走干燥的小路。
+
+> To the church! All of you! Leave the baskets!
+zh 去教堂！所有人！扔下篮子！
+
+> Something comes out of the flood at the west field. Raptors.
+zh 有东西从西田的洪水里出来了。迅猛兽。
+
+> Those are not jaguars, Father.
+zh 那不是美洲豹，神父。
+
+> More come out of the flood at the north field.
+zh 北田的洪水里又出来了一些。
+
+> And at the river field, by the landing.
+zh 还有河田，就在码头边。
+
+> Everyone from the fields is in the churchyard, Father. The children too.
+zh 田里的人都到教堂墓园了，神父。孩子们也是。
+
+> They come up the bluff for the churchyard. Hold the line on the bluff.
+zh 它们冲上陡岸，扑向墓园。守住陡岸上的防线。
+
+> Kneel, all of you, and stay down. Let the men shoot over you.
+zh 大家都跪下，伏低别动。让男人们从你们头上开枪。
+
+> Dawn. I have never been so glad of a grey sky.
+zh 天亮了。我从没这么庆幸看到灰蒙蒙的天。
+
+> Dawn. Whoever was still out in the fields runs in now, if they can.
+zh 天亮了。还留在田里的人，能跑的都在往回跑。
+
+> Horses on the trail from the south: the relief from the river fort.
+zh 南边小路上有马蹄声：河堡的援军到了。
+
+> Captain Sobral, of the river fort. Your canoe reached us yesterday. We rode all night.
+zh 河堡的索布拉尔上尉。你们的独木舟昨天到了我们那儿。我们骑了一整夜。
+
+> The Governor's purse is thin since Minas. I could bring only a few.
+zh 自米纳斯之后，总督的钱袋就瘪了。我只能带来几个人。
+
+> Santa Luzia. The hamlet on the causeway. Nobody came in from there.
+zh 圣卢西亚。堤道上的小村。那边没有一个人过来。
+
+> My sister's family is there. They will have gone into the chapel.
+zh 我姐姐一家在那儿。他们应该躲进小礼拜堂了。
+
+> Ride out along the causeway (west) to Santa Luzia. Drive the Raptors off, and its people come out and follow your men back.
+zh 沿着堤道（西面）骑马前往圣卢西亚。赶走迅猛兽，村民就会出来，跟着你的人回来。
+
+> My horsemen are drilled for the charge, if the fort gives them the time. A charge breaks the small ones like reeds.
+zh 如果要塞能给他们时间，我的骑兵已经练过冲锋了。一次冲锋就能像折芦苇一样折断那些小东西。
+
+> Select the river fort's Horse Breeder (down the trail) and press CHARGE: the drill needs nobody there.
+zh 选中河堡的养马场（沿小路往下）并按下冲锋：操练不需要有人在场。
+
+> The Charge is drilled. Gallop your Horsemen into the light ones.
+zh 冲锋已操练完成。让你的骑手疾驰冲向那些轻型生物。
+
+> Small flyers circle over the village. Where they circle, the pack follows.
+zh 小飞行单位在村子上空盘旋。它们在哪里盘旋，兽群就跟到哪里。
+
+> Shoot those birds down! They are not birds.
+zh 把那些鸟打下来！那不是鸟。
+
+> The flyers are down. The pack comes on blind.
+zh 飞行单位被击落了。兽群成了瞎子。
+
+> The people of Santa Luzia come out of the chapel. They follow your men back along the causeway.
+zh 圣卢西亚的村民从小礼拜堂里出来了。他们跟着你的人沿堤道返回。
+
+> They hid in the chapel all night. They prayed the whole time, my sister says.
+zh 他们在小礼拜堂里躲了一整夜。我姐姐说，他们一直在祈祷。
+
+> The flyers still circle over you: more of the pack comes at the causeway out of the flood.
+zh 飞行单位仍在你们头顶盘旋：更多兽群从洪水里冲向堤道。
+
+> A few come up at the village while your riders are away.
+zh 趁你的骑手不在，有几只扑向了村子。
+
+> The chapel at Santa Luzia is broken. Nobody comes out.
+zh 圣卢西亚的小礼拜堂被攻破了。没有人出来。
+
+> They are in, Father. All we could find.
+zh 他们都进来了，神父。能找到的都在这儿了。
+
+> In the north flood a big one has rooted on the mud bank: a forward Mother. While she lives, every wave is bigger than the last.
+zh 北面的洪水里，一只大家伙在泥滩上扎了根：一只前锋巢母。只要她活着，每一波都会比上一波更大。
+
+> And that Sire beside her. My men call him the Lindqvist Sire. They say he came out of the doctor's cages.
+zh 还有她旁边那只父兽。我的人叫它「林德奎斯特父兽」。他们说它是从那位博士的笼子里出来的。
+
+> We cannot hold this, Father. Not with these men. The fort can.
+zh 我们守不住这里，神父。凭这些人不行。要塞可以。
+
+> Then we go. Everyone. The old ones in the middle.
+zh 那我们走。所有人。老人走在中间。
+
+> The people follow Father Tomasz. Walk him down the trail to the river fort, and keep the column covered.
+zh 村民跟着托马什神父。护送他沿小路走到河堡，并掩护好整支队伍。
+
+> Burn the fields and the granary, Father. Leave them nothing to eat.
+zh 烧掉田地和粮仓吧，神父。别给它们留下一口吃的。
+
+> That is the people's bread for the winter.
+zh 那是村民过冬的口粮。
+
+> They ask you to choose, Father. They will do what you say.
+zh 他们请您来定，神父。您怎么说，他们就怎么做。
+
+> Captain Sobral would burn the fields and the granary so the swarm finds nothing to eat. They are the people's bread for the winter.
+zh 索布拉尔上尉想烧掉田地和粮仓，让兽潮找不到吃的。那是村民过冬的口粮。
+
+> God forgive me. Burn them.
+zh 愿天主宽恕我。烧了吧。
+
+> No. It is their bread. We will hold them off with powder.
+zh 不。那是他们的口粮。我们用火药挡住它们。
+
+> The fields and the granary burn behind the column.
+zh 田地和粮仓在队伍身后燃烧。
+
+> Behind the column the swarm comes up into the fields and feeds. Its waves come bigger.
+zh 兽潮在队伍身后涌进田地进食。它们的攻势更大了。
+
+> They come out of the flood at the column.
+zh 它们从洪水里冲向队伍。
+
+> The big one in the flood is down! They come slower now.
+zh 洪水里那只大家伙倒下了！它们来得慢了。
+
+> The first of the people reach the river fort.
+zh 第一批村民抵达河堡。
+
+> I am hit. Keep them walking, Tiago.
+zh 我中弹了。让他们继续走，蒂亚戈。
+
+> Stay close to me. Do not look into the water.
+zh 紧跟着我。别往水里看。
+
+> Dusk. The river fort shuts its gate. Whoever is still on the trail is left to the flood.
+zh 黄昏。河堡关上了大门。还在小路上的人，只能留给洪水了。
+
+> The church of São Rafael falls with the people in its yard.
+zh 圣拉斐尔教堂倒塌了，村民就在它的院子里。
+
+> Nobody of São Rafael is left alive.
+zh 圣拉斐尔无一人生还。
+
+> Your Mother is rooted on the mud bank. Lay eggs on her card: Raptors by the Tyrant Sire, flyers by the Storm Sire.
+zh 你的巢母扎根在泥滩上。在她的卡片上产卵：暴君父兽带来迅猛兽，风暴父兽带来飞行单位。
+
+> The flood is your road: your creatures cross it at full pace, the men wade it slowly. The granary feeds whoever stands round it.
+zh 洪水是你的路：你的生物全速穿过，人类只能慢慢涉水。粮仓喂养站在它周围的一方。
+
+> Horses on the trail from the south: the men from the river fort.
+zh 南边小路上有马蹄声：河堡的人来了。
+
+> The people leave the bluff and go down the trail in a long line.
+zh 村民离开陡岸，排成长队走下小路。
+
+> The column breaks in the flood. Nobody counts what is left.
+zh 队伍在洪水中溃散。没人去数还剩多少。
+
+> The fort's gate shuts on the last of them.
+zh 要塞的大门在最后一批人身后关上了。
+
+> The Mother is dead. The pack scatters into the flood.
+zh 巢母死了。兽群四散逃入洪水。
+
+> We came through the fort's gate at dusk, and I counted them.
+zh 黄昏时我们进了要塞大门，我清点了人数。
+
+> Most of them were there. I counted twice to be sure.
+zh 大部分人都在。我数了两遍才敢确定。
+
+> Some of them were there. I named the others that night, on my knees.
+zh 有一部分人在。那天夜里，我跪着念出了其他人的名字。
+
+> Few of them were there. I have their names still.
+zh 在的人很少。他们的名字我至今还记得。
+
+> Behind us the smoke of the fields stood over the forest all night.
+zh 在我们身后，田地的浓烟整夜笼罩着森林。
+
+> Behind us the fields stood green in the rain. The swarm fed on them all season.
+zh 在我们身后，田地在雨中依旧青绿。兽潮整个雨季都在那里进食。
+
+> A priest, a catechist and a handful of dragoons brought a village through the flood.
+zh 一位神父、一位要理教员和一小队龙骑兵，带着一个村子穿过了洪水。
+
+> He would not burn the poor's bread. My soldiers paid for that bread on the Tapajós for years. I would have done the same.
+zh 他不肯烧掉穷人的口粮。为了那些口粮，我的士兵在塔帕若斯河付出了多年的代价。换作是我，也会这么做。
+
+> He burned the poor's bread to starve the swarm. He has confessed it every year since. It was a hard thing, and he chose it.
+zh 他烧掉了穷人的口粮来饿死兽潮。此后每年他都为此告解。那是件难事，而他选择了它。
+
+> That is not how it went. Tomasz brought them to the fort. Hear it again from him.
+zh 事情并非如此。托马什把他们带到了要塞。再听他讲一遍吧。
+
+> Rome, the present. The King tells it.
+zh 罗马，现在。国王讲述。
+
+> São Rafael, on the Tapajós, the wet season 2776.
+zh 圣拉斐尔，塔帕若斯河畔，2776 年雨季。
+
+> The bell in the night.
+zh 夜里的钟声。
+
+> The relief from the river fort.
+zh 河堡的援军。
+
+> The fields at dusk.
+zh 黄昏的田野。
+
+> The Tapajós, the wet season 2776. You are Tomasz's mission village of São Rafael: Father Tomasz, Brother Tiago and the mission's militia.
+zh 塔帕若斯河，2776 年雨季。你是托马什的传教村圣拉斐尔：托马什神父、蒂亚戈修士和传教村民兵。
+
+> Something hunts in the flooded forest round the village. First bring the people in from the fields to the church; then the relief rides up from the river fort, and the hamlet of Santa Luzia must be fetched.
+zh 有东西在村子周围被淹的森林里狩猎。先把田里的村民带回教堂；随后河堡的援军会骑马赶来，还必须把圣卢西亚小村的人接回来。
+
+> Then lead everyone down the trail to the river fort. Men wade the flood slowly; the creatures do not.
+zh 然后带领所有人沿小路前往河堡。人在洪水里涉水很慢；那些生物可不慢。
+
+> The Tapajós, the wet season 2776. You are the swarm in the flooded forest: a forward Mother rooted on a mud bank, her two Sires and a pack.
+zh 塔帕若斯河，2776 年雨季。你是被淹森林中的兽潮：一只扎根在泥滩上的前锋巢母、她的两只父兽和一群兽。
+
+> The village on the bluff has grain and people. Break its church, or catch more than half of its people before they reach the river fort down the trail.
+zh 陡岸上的村子有粮食和人。摧毁它的教堂，或在村民抵达小路下游的河堡前抓住半数以上。
+
+> The River Fort
+zh 河堡
+
+> {at_fort} of the {people_n} people of São Rafael reached the river fort.
+zh 圣拉斐尔的 {people_n} 名村民中，有 {at_fort} 人抵达河堡。
+
+> The fields and the granary were burned behind them.
+zh 田地和粮仓在他们身后被烧毁了。
+
+> The fields were left standing for their return. The swarm fed on them.
+zh 田地被保留下来，等他们回来。兽潮在那里进食。
+
+> The forward Mother on the mud bank was killed.
+zh 泥滩上的前锋巢母被杀死了。
+
+> Of the {people_n} people of São Rafael, {dead_p} never reached the fort.
+zh 圣拉斐尔的 {people_n} 名村民中，有 {dead_p} 人没能抵达要塞。
+
+> THE FIELDS
+zh 田地
+
+> BURN THEM
+zh 烧掉
+
+> The swarm finds nothing to eat here: its waves come no bigger. The people come home to ashes.
+zh 兽潮在这里找不到吃的：攻势不再增大。村民回来时只剩灰烬。
+
+> LEAVE THEM
+zh 留着
+
+> The people's bread for their return. The swarm will feed on it: its waves come bigger.
+zh 留给村民回来时的口粮。兽潮会以此为食：攻势会更大。
+
+> NEW: THE DRAGOON. A Musketeer on a horse: he rides fast down the trails and fires on foot. The relief brings four; the river fort's Barracks trains more beside its Horse Breeder.
+zh 新单位：龙骑兵。骑马的火枪手：他能沿小路快速奔驰，下马射击。援军带来四名；河堡的兵营可在养马场旁训练更多。
+
+> NEW: THE CAVALRY CHARGE. Drill it at a Horse Breeder: a Horseman's first blow after a gallop hits more than twice as hard on light creatures, and throws them back.
+zh 新研究：骑兵冲锋。在养马场操练：骑手疾驰后的第一击对轻型生物的伤害超过两倍，并将其击退。
+
+> The forward Mother
+zh 前锋巢母
+
+> Father Tomasz at his mission of São Rafael on the Tapajós.
+zh 托马什神父，在塔帕若斯河畔他的圣拉斐尔传教村。
+
+> The catechist of São Rafael, a son of the village: he teaches in his own tongue.
+zh 圣拉斐尔的要理教员，村子里的孩子：他用自己的母语教授要理。
+
+> A militiaman of the mission, armed by the Crown in 2773.
+zh 传教村的一名民兵，2773 年由王冠武装。
+
+> A villager of São Rafael.
+zh 圣拉斐尔的一名村民。
+
+> Captain Duarte Sobral, commanding the river fort on the Tapajós.
+zh 杜阿尔特·索布拉尔上尉，塔帕若斯河河堡的指挥官。
+
+> A Brood Mother rooted on a mud bank in the flooded forest.
+zh 一只扎根在被淹森林泥滩上的巢母。
+
+> Not in the flooded forest: nothing stands in the várzea's water.
+zh 不能在被淹的森林里：泛滥林地的水中立不住任何东西。
+
+> Tomasz wrote from the river fort. He brought them out of São Rafael, and asked me for nothing but a priest for the fort.
+zh 托马什从河堡写信来。他把他们带出了圣拉斐尔，只向我要了一位驻堡神父，别的什么也没要。
+
+> He left the fields standing. My soldiers paid for that bread for years. I would have done the same.
+zh 他保留了田地。为了那些口粮，我的士兵付出了多年的代价。换作是我，也会这么做。
+
+> He burned the fields behind them. He confesses it every year. It was hard, and it was his to choose.
+zh 他在他们身后烧掉了田地。他每年都为此告解。那很艰难，而那是他的选择。
+
+> On the Tapajós I learnt that the swarm does not hate anyone. It eats. That is worse.
+zh 在塔帕若斯河，我明白了：兽潮并不仇恨任何人。它只是吃。这更可怕。
+
+> Tiago still writes to me from the fort. He says the children have stopped looking into the water.
+zh 蒂亚戈至今仍从要塞给我写信。他说孩子们已经不再往水里看了。

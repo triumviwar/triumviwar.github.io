@@ -1,0 +1,22 @@
+# Simplified Chinese for tools/i18n/40_update_check.txt (see docs/more_languages.md)
+
+> A NEW VERSION IS OUT
+zh 有新版本
+
+> Version %s is out (you have %s). Download it and replace this copy to update.
+zh 版本 %s 已发布（你的是 %s）。下载并替换此副本即可更新。
+
+> DOWNLOAD
+zh 下载
+
+> LATER
+zh 稍后
+
+> Version %s is out (you have %s). Download it and install it over this app to update.
+zh 版本 %s 已发布（你的是 %s）。下载并覆盖安装此应用即可更新。
+
+> Version %s is out (you have %s). Reload the page to play it.
+zh 版本 %s 已发布（你的是 %s）。刷新页面即可游玩。
+
+> RELOAD THE PAGE
+zh 刷新页面

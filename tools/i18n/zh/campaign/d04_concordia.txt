@@ -1,0 +1,490 @@
+# Simplified Chinese for tools/i18n/campaign/d04_concordia.txt (see docs/more_languages.md)
+
+> A family's house
+zh 一户人家的房子
+
+> The valley's church
+zh 山谷的教堂
+
+> TURNING BACK
+zh 正在劝返
+
+> TURNED BACK!
+zh 已劝返！
+
+> Raise the Clocktower over the mine's old shaft: send your Winders to its site. Everything in the city runs from it.
+zh 在矿井的旧竖井上方建起钟楼：派上弦工去工地。城里的一切都靠它运转。
+
+> Raise the Clocktower: Winders to its site.
+zh 建起钟楼：上弦工去工地。
+
+> Build the Mainspring at its site beside the Escapement. It winds the Tension the Clock Aviary and its Swifts are made with.
+zh 在擒纵器旁的工地上建造主发条。它为发条鸟舍及其雨燕积蓄张力。
+
+> Build the Cog Press at its site north of the tower: it brings the cogs that pay for soldiers at the Light Works.
+zh 在塔北边的工地上建造齿轮压机：它产出齿轮，用来在轻工坊里制造士兵。
+
+> Build the CLOCK AVIARY at its site: the machines' birds fly from it.
+zh 在工地上建造发条鸟舍：机器之鸟从这里起飞。
+
+> Make two Swifts at the Clock Aviary: {swifts} of 2. Pick the Aviary and press SWIFT.
+zh 在发条鸟舍制造两只雨燕：{swifts}/2。选中鸟舍，按「雨燕」。
+
+> Map the three ways up to the plateau: {mapped} of 3. Fly a Swift over the cart road (west), the pine path (north-west) and the ranch track (south). The land stays dark, and whoever walks on it unseen, until a Swift has flown over it.
+zh 探明通往高原的三条路：{mapped}/3。让雨燕飞过马车路（西）、松林小径（西北）和牧场小道（南）。在雨燕飞过之前，那片土地一直是黑的，走在上面的人也看不见。
+
+> Map the three ways up: {mapped} of 3. Fly a Swift over each.
+zh 探明三条上山路：{mapped}/3。让雨燕各飞一遍。
+
+> The valley's captain rides up the cart road in {clock:captain}.
+zh 山谷的上尉将在{clock:captain}后沿马车路骑马上来。
+
+> The valley's captain waits on the cart road below the west ramp to talk. Walk Meister Hollweg down to him and keep him there a moment: the council's speaker goes with him.
+zh 山谷的上尉在西坡下的马车路上等着谈判。让霍尔韦格大师走下去见他，并在那里停留片刻：议会的发言人会与他同行。
+
+> The valley's men are on the plateau: drive them off. {raid_left} left.
+zh 山谷的人上了高原：把他们赶走。还剩{raid_left}人。
+
+> The first quarter must stand: {houses} of {houses_n} houses.
+zh 第一街区必须保住：{houses}/{houses_n}栋房屋。
+
+> Meister Hollweg must live. Hurt, he falls back to the tower.
+zh 霍尔韦格大师必须活着。受伤后他会退回塔里。
+
+> The valley's people come up the road with torches. Your machines will strike no man of the valley: TURN THEM BACK (stand fighters round one, none of the militia by him, a moment) and PUT OUT the fires (any of your men by a burning building). Turned back: {turned_back}.
+zh 山谷的人举着火把沿路上来。你的机器不得伤及山谷的任何人：劝返他们（让战斗单位围住一人，片刻内他身边没有民兵）并扑灭火（任何部下站在着火的建筑旁）。已劝返：{turned_back}。
+
+> Turn the torch-bearers back (fighters round one) and put out fires. Turned back: {turned_back}.
+zh 劝返举火把的人（用战斗单位围住）并扑灭火。已劝返：{turned_back}。
+
+> The valley's temper: {temper} of {temper_top}. Every fire raises it, a burnt house twice; at the top the militia rides at once.
+zh 山谷的怒气：{temper}/{temper_top}。每起火都会增加怒气，烧毁一栋房屋加倍；到顶时民兵立刻出动。
+
+> The crates of 2767 lie in the mine's deepest gallery (north-east, behind the spoil heaps). Bring Meister Hollweg there and keep him there a while: only he knows the seal.
+zh 2767年的箱子在矿井最深的坑道里（东北，矿渣堆后面）。把霍尔韦格大师带到那里并停留一会儿：只有他认得封印。
+
+> The valley's militia attacks at dawn, up all three ways. Hold the city until the attack breaks: {attack_left} of the attackers left.
+zh 山谷民兵将在黎明时沿三条路同时进攻。守住城市直到进攻溃散：还剩{attack_left}名进攻者。
+
+> Hold the city until the attack breaks: {attack_left} left.
+zh 守住城市直到进攻溃散：还剩{attack_left}。
+
+> The Clocktower must stand.
+zh 钟楼必须保住。
+
+> Burn the city's first quarter before it takes root: {houses} houses stand. Torches set them alight; muskets do the rest.
+zh 在城市扎下根之前烧掉第一街区：还剩{houses}栋房屋。火把点燃它们；剩下的交给火枪。
+
+> Or bring down the Clocktower, or Meister Hollweg himself.
+zh 或者摧毁钟楼，或者干掉霍尔韦格大师本人。
+
+> The southern highlands of Brazil, 2773. Over an old mine Meister Hollweg founds Concórdia, a city that governs itself. The valley below fears it from the first day.
+zh 巴西南部高地，2773年。霍尔韦格大师在一座旧矿上建起康科迪亚，一座自治的城市。山下的山谷从第一天起就畏惧它。
+
+> Meister Hollweg's guild and its families, founding a city on the southern highlands.
+zh 霍尔韦格大师的行会及其家眷，正在南部高地上建城。
+
+> The Valley
+zh 山谷
+
+> The colonists of the valley below: Captain Arruda's militia, the ranchers, the town and its priest.
+zh 山下山谷的殖民者：阿鲁达上尉的民兵、牧场主、镇子和镇上的神父。
+
+> Citizen Morel
+zh 莫雷尔公民
+
+> Captain Arruda
+zh 阿鲁达上尉
+
+> Padre Anselmo
+zh 安塞尔莫神父
+
+> He named it for concord. The valley named it otherwise.
+zh 他以「和谐」为它命名。山谷给它起了别的名字。
+
+> Two years after he left my Crown, Hollweg bought a dead mine at the bottom of the world, and built a city on it that answered to nobody.
+zh 离开我的王冠两年后，霍尔韦格在世界的尽头买下一座废矿，在上面建了一座不听命于任何人的城。
+
+> A city that governs itself. A council of masters, every voice a wheel, and the wheels in time. That was the plan.
+zh 一座自治的城市。一个由大师们组成的议会，每个声音都是一个齿轮，齿轮步调一致。这就是计划。
+
+> Rome had said those very words were a sin. I said them louder.
+zh 罗马说过，正是这些话本身就是罪。我却说得更响。
+
+> A ship from Lisbon brought us a man I never thought I would need: Etienne Varenne, the Assembly's orator, whom the King had spared and sent away.
+zh 一艘从里斯本来的船，给我们带来一个我从未想过会需要的人：艾蒂安·瓦雷讷，议会的演说家，国王饶了他一命，将他流放。
+
+> A ship from Lisbon brought us one of the Assembly's men, Citizen Morel. Varenne was dead. Morel had not forgiven anyone for it.
+zh 一艘从里斯本来的船，给我们带来一名议会成员，莫雷尔公民。瓦雷讷已经死了。莫雷尔没有原谅任何人。
+
+> The tower first. Over the old shaft, where the ground is sound. Everything else turns round it.
+zh 先建塔。建在旧竖井上方，那里地基结实。其他一切都围着它转。
+
+> The tower's site is marked by the shaft, Meister. Send the Winders; four hands raise it quickly.
+zh 塔的位置以竖井为记，大师。派上弦工去；四双手很快就能把它立起来。
+
+> And look how little we know of this place. Everything off the plateau is dark to us: anyone could walk up those roads and we would not see him.
+zh 再看看我们对这地方知道得多么少。高原之外的一切对我们都是黑的：谁都可能沿那些路走上来，而我们看不见他。
+
+> The tower stands. Now the spring, then the birds. I want this country mapped from the air, every road, before the first winter.
+zh 塔立起来了。接下来是发条，然后是鸟。我要在第一个冬天之前，从空中把这片土地的每条路都画进地图。
+
+> The tower's gears are turning, Meister. Keep the soldiers on the gear rings round our buildings: there they stay wound. Off the gears they run down in a minute or so.
+zh 塔的齿轮转起来了，大师。让士兵待在我们建筑周围的齿轮环上：在那里他们的发条保持上紧。离开齿轮，一分钟左右就会松掉。
+
+> The Aviary runs on Tension, Meister, and Tension comes from the Mainspring. Its site is by the Escapement.
+zh 鸟舍靠张力运转，大师，而张力来自主发条。它的工地在擒纵器旁边。
+
+> While the Aviary rises: the city has cogs for now, not for ever. The press north of the tower brings more, and the Light Works turns them into soldiers.
+zh 趁鸟舍建造的时候说一句：城里的齿轮眼下够用，但不会永远够用。塔北边的压机能产出更多，轻工坊再把它们变成士兵。
+
+> The spring is wound. Now the Aviary: its site is east of the tower. A Winder or two will raise it.
+zh 发条已上紧。现在是鸟舍：它的工地在塔的东边。一两名上弦工就能把它建起来。
+
+> The Aviary is up. Pick it and make Swifts. Little brass birds: they fight only other birds, but they see a long way.
+zh 鸟舍建好了。选中它，制造雨燕。小小的黄铜鸟：它们只和别的鸟交战，但看得很远。
+
+> Fly them down the three ways: the cart road west, the pine path north-west, the ranch track south. What a bird has seen, the guild knows.
+zh 让它们沿三条路飞下去：西边的马车路、西北的松林小径、南边的牧场小道。鸟看见的，行会就知道。
+
+> A way up is mapped.
+zh 一条上山路已探明。
+
+> There. The whole country under one eye. Ulrich, have it copied onto the council's table.
+zh 好了。整片土地尽收眼底。乌尔里希，把它誊到议会的桌上。
+
+> A city without a lord, Meister. I have heard this sermon before. I preached it, in Virginia and in Paris.
+zh 一座没有领主的城，大师。这番布道我听过。我还亲自讲过，在弗吉尼亚，在巴黎。
+
+> Yours was made of men, Varenne. Mine is made of wheels. Wheels keep time.
+zh 你的城是用人造的，瓦雷讷。我的是用齿轮造的。齿轮守时。
+
+> Paris burned keeping time. I watched it from a boat.
+zh 巴黎就是在守时中烧起来的。我在一条船上看着。
+
+> No lord and no bishop. Good. Then let the valley learn it too, Meister, and quickly.
+zh 没有领主，也没有主教。很好。那就让山谷也学学，大师，而且要快。
+
+> The valley can learn what it likes. We did not come here to teach.
+zh 山谷爱学什么就学什么。我们来这里不是为了教人。
+
+> Somewhere under us lie the two crates I sent from Nuremberg. They had lain on a quay in the jungle once, I learned later.
+zh 在我们脚下某处，埋着我从纽伦堡寄出的两只箱子。后来我才知道，它们曾在丛林里的一个码头上躺过。
+
+> No Heavy Works yet. I build it from memory, and memory is slow. The drawings are in Nuremberg, or in the Crown's hands.
+zh 还没有重工坊。我凭记忆建它，而记忆是慢的。图纸在纽伦堡，或者在王冠手里。
+
+> Meister, the valley has seen our tents and our machines for days, and no tower up. They will not wait for us to be ready.
+zh 大师，山谷已经看了我们的帐篷和机器好些天，却不见塔立起来。他们不会等我们准备好。
+
+> A rider from the valley, Meister. Their captain, coming up the cart road.
+zh 山谷来了一名骑手，大师。是他们的上尉，正沿马车路上来。
+
+> I am Bento Arruda, captain of the valley's militia. I will talk with the master of this place. Here, on the road. Not up there among those things.
+zh 我是本托·阿鲁达，山谷民兵的上尉。我要和这里的主人谈谈。就在这儿，路上。不去上面那些东西中间。
+
+> He wants to talk, Meister. Walk down to him: the council's speaker will go with you. We will keep the machines back.
+zh 他想谈谈，大师。走下去见他吧：议会的发言人会陪你去。我们会把机器留在后面。
+
+> My people say you raise the devil's own works up here. Clocks that walk. They say it was such things that ended the old world.
+zh 我的乡亲们说，你在这上面建的是魔鬼的作坊。会走路的钟。他们说，正是这样的东西终结了旧世界。
+
+> They are tools, Captain. I have ordered them never to raise a hand against a man of your valley. Not one.
+zh 它们是工具，上尉。我已下令，绝不准它们对你们山谷的人动一根手指。一个也不行。
+
+> Captain, I have stood where you stand, at the head of frightened men. Go home. Nobody here wants your land.
+zh 上尉，我也曾像你这样，站在一群受惊的人前面。回家吧。这里没人想要你们的土地。
+
+> Your priests have told you to fear us. Ask yourself who profits by your fear, Captain.
+zh 你们的神父叫你们怕我们。问问自己，上尉，是谁从你们的恐惧中得了好处。
+
+> I will take your word down the hill. I cannot promise they will believe it.
+zh 我会把你的话带下山去。我不能保证他们会信。
+
+> The captain rides home without a blow struck.
+zh 上尉没有动一下手，骑马回家了。
+
+> Nobody comes down to talk. So be it.
+zh 没人下来谈判。那就这样吧。
+
+> Riders on the cart road, Meister, and muskets! The valley does not mean to talk.
+zh 马车路上有骑手，大师，还有火枪！山谷不打算谈了。
+
+> I hear horses on the dark roads, Meister, and I cannot see them. The Swifts!
+zh 我听见黑暗的路上有马蹄声，大师，却看不见它们。雨燕！
+
+> They have gone back down. Let them. Mend what they broke.
+zh 他们退下去了。随他们去。把他们打坏的修好。
+
+> The sun is going down over the valley, Meister. There are lights on the road. Many lights.
+zh 太阳正在山谷那边落下，大师。路上有灯火。很多灯火。
+
+> Night. The people of the valley come up the cart road with torches and scythes. No soldiers: farmers, drovers, their wives.
+zh 夜。山谷的人举着火把和镰刀沿马车路上来。没有士兵：是农夫、赶牲口的人，还有他们的妻子。
+
+> Nobody strikes them. Do you hear me? Not one blow. I saw Rome burn. It will not start again here, and not by my machines.
+zh 谁都不许打他们。听见了吗？一下也不行。我见过罗马燃烧。那种事不会在这里重演，更不会由我的机器开始。
+
+> Then we stand in their way, Meister. Put fighters round a man with a torch and he will think better of it. Shields up: they throw stones.
+zh 那我们就挡住他们的路，大师。用战斗单位围住拿火把的人，他就会三思。举起盾牌：他们会扔石头。
+
+> A house is burning! Anyone, to the fire: a man of ours beside it puts it out.
+zh 一栋房子着火了！谁都行，快去救火：只要我们的人站在旁边就能扑灭。
+
+> More torches on the road.
+zh 路上又来了更多火把。
+
+> The last of them, and the angriest.
+zh 最后一批，也是最愤怒的一批。
+
+> Let the machines teach them, Meister. One lesson tonight saves a hundred later.
+zh 让机器教训教训他们，大师。今晚一次教训，能省下日后一百次。
+
+> No, Citizen. I have seen the end of that lesson.
+zh 不，公民。那种教训的结局我见过。
+
+> Hold, Meister. Hold. I have led crowds like this one. Leave them be and they go home to bed. Shoot one and you will have them for ten years.
+zh 住手，大师。住手。我带领过这样的人群。别管他们，他们就会回家睡觉。打死一个，你就要跟他们耗上十年。
+
+> The fires are seen from the valley, Meister. Every one makes them angrier.
+zh 山谷里看得见这些火，大师。每一处都让他们更加愤怒。
+
+> A priest comes up the road alone, in a black cassock, with a lantern.
+zh 一位神父独自沿路上来，身穿黑色长袍，提着一盏灯。
+
+> Enough! Is this how a Christian keeps the Sabbath, with a torch in his hand on a stranger's hill?
+zh 够了！基督徒就是这样守主日的吗，手持火把站在陌生人的山上？
+
+> Home, all of you. If these men are wrong, God and the Church will judge them, not your torches.
+zh 都回家去。若这些人错了，自有天主和教会审判他们，轮不到你们的火把。
+
+> The people of the valley lower their torches and go down the road behind their priest.
+zh 山谷的人放下火把，跟在他们的神父身后走下山路。
+
+> He sent them home with two sentences. My shields had been at it for an hour. I wrote down what he said.
+zh 他用两句话就把他们打发回家了。我的盾牌兵已经挡了一个钟头。我把他说的话记了下来。
+
+> The valley sees the plateau burning. The bells ring in the town, and the militia saddles at once.
+zh 山谷看见高原在燃烧。镇上钟声大作，民兵立刻备鞍。
+
+> They are coming with muskets now. Into the tower's field, all of you. We hold.
+zh 这回他们带着火枪来了。所有人，进塔的齿轮场。我们守住。
+
+> A house of the first quarter has burned down.
+zh 第一街区的一栋房屋被烧毁了。
+
+> Dawn over the highlands, grey and cold. No smoke rises from the valley's chimneys.
+zh 高地上的黎明，灰暗而寒冷。山谷的烟囱里没有一缕炊烟。
+
+> The crates. Before anything else today, I want to see the crates. Ulrich, the lantern.
+zh 箱子。今天在做任何事之前，我要先看看那些箱子。乌尔里希，提灯。
+
+> The deepest gallery is behind the spoil heaps, Meister, north-east. The seal will know your hand.
+zh 最深的坑道在矿渣堆后面，大师，东北方向。封印会认得您的手。
+
+> The crates of 2767 are opened. Inside, the guild's best work of Nuremberg, packed in straw, perfect.
+zh 2767年的箱子被打开了。里面是行会在纽伦堡最好的作品，裹在稻草里，完好无损。
+
+> Two soldiers of a pattern I do not remember drawing. A Winder. And plates, so many plates. My best work. It must have been.
+zh 两名士兵，那式样我不记得自己画过。一名上弦工。还有板子，那么多板子。我最好的作品。一定是的。
+
+> The plates are lying across the gallery floor, Meister. I did not see anyone lay them.
+zh 那些板子铺满了坑道的地面，大师。我没看见有人去铺。
+
+> They slid out of the straw. Leave them. They wind whatever stands on them: a gift.
+zh 它们是从稻草里滑出来的。别管它们。站在上面的东西都会被上紧发条：这是件礼物。
+
+> Jakob would have counted the teeth on those plates before he let them lie. But Jakob was in Fürth.
+zh 换作雅各布，他会先数清那些板子上的齿再让它们躺着。可雅各布在菲尔特。
+
+> Meister! The militia, up all three roads at once! Riders on the ranch track!
+zh 大师！民兵从三条路同时上来了！牧场小道上有骑手！
+
+> For the valley, and for God! Burn the tower!
+zh 为了山谷，为了天主！烧掉那座塔！
+
+> I gave them your word, clockmaker. After last night they would not hear it. Forgive me.
+zh 我把你的话带给了他们，钟表匠。昨夜之后，他们听不进去了。原谅我。
+
+> These are soldiers. Defend the city. Shields to the front, the Winders behind.
+zh 这些人是士兵。保卫城市。盾牌在前，上弦工在后。
+
+> More of them out of the pines, by the north-west path.
+zh 又有一批从松林里出来了，走的是西北小径。
+
+> Back! Back down the hill! Enough have died for one morning.
+zh 撤！撤下山去！一个早上死的人已经够多了。
+
+> The militia breaks and goes down the hill. The city stands.
+zh 民兵溃散，退下山去。城市保住了。
+
+> Count our dead, Ulrich. And theirs.
+zh 清点我们的死者，乌尔里希。还有他们的。
+
+> I am hit. Keep them off the tower, never mind me.
+zh 我中弹了。别管我，别让他们靠近塔。
+
+> The Clocktower has fallen. Without it the city is a camp of tents again.
+zh 钟楼倒了。没有它，这座城又成了一片帐篷营地。
+
+> Every house of the first quarter is ash. The families sleep in the tents, and some take the road to the coast.
+zh 第一街区的每栋房屋都成了灰烬。各家人睡在帐篷里，有些人踏上了去海岸的路。
+
+> There it is, on our hill: the thing the old world died of. Burn their houses before they take root, or bring the tower down.
+zh 看，就在我们的山上：让旧世界灭亡的那种东西。趁它们扎根前烧掉它们的房子，或者推倒那座塔。
+
+> The Barracks in the town and the Horse Breeder at the ranches are ours. The people will go up the road tonight whatever we do.
+zh 镇上的兵营和牧场的养马场归我们所有。不管我们做什么，今晚乡亲们都会上山。
+
+> By the first winter the city had a wall of timber, a council and a name. I sat at the head of the council table and called it concord.
+zh 到第一个冬天，这座城已有了木墙、议会和名字。我坐在议会长桌的首席，称之为和谐。
+
+> The valley's captain had taken my word down the hill, and for a while the valley kept to it.
+zh 山谷的上尉把我的话带下了山，有一阵子，山谷也守了这份约。
+
+> The valley never forgave us that dawn. Its people crossed themselves when our birds flew over.
+zh 山谷始终没有原谅我们那个黎明。我们的鸟飞过时，那里的人都在胸前画十字。
+
+> Varenne spoke for the city's people in the council. He was the only one of us who was afraid of it. I thought it was the habit of exile.
+zh 瓦雷讷在议会里代表城中百姓发言。我们当中只有他害怕这座城。我以为那是流亡留下的习惯。
+
+> Morel spoke for the city's people in the council, and wanted the valley taught. I would not have it. That much I had learned in Rome.
+zh 莫雷尔在议会里代表城中百姓发言，主张教训山谷。我不答应。这一点我在罗马学到了。
+
+> I kept my machines off the valley's people that year. It never crossed my mind that I might need to keep them off my own.
+zh 那一年，我让我的机器远离山谷的人。我从未想过，有一天我也得让它们远离我自己的人。
+
+> The plates in that gallery were not his best work. They were the Perpetual's. He had sent them ahead himself, six years before.
+zh 那坑道里的板子不是他最好的作品。那是永动机的。是他自己六年前提前寄过去的。
+
+> He had left the pattern in Nuremberg. He had already sent it ahead.
+zh 他把那个式样留在了纽伦堡。他早已把它提前寄走了。
+
+> A priest of the valley stopped a crowd that night with two sentences. Hollweg wrote them down. He told me, at my fire, that he understood them twenty years later.
+zh 那天夜里，山谷的一位神父用两句话拦住了一群人。霍尔韦格把那两句话记了下来。他在我的炉火旁告诉我，二十年后他才明白其中的意思。
+
+> The valley burned the city's first houses on its first night. That is not how it went. It stood, and grew.
+zh 山谷在第一夜就烧掉了城里最早的房屋。事情并非如此。那座城立住了，而且壮大了。
+
+> We burned it before it took root. The bishop wrote to thank us. I did not sleep well, all the same.
+zh 我们趁它扎根前烧掉了它。主教写信来致谢。可我还是没睡好。
+
+> The southern highlands, 2773. The old mine where the guild raises its tower.
+zh 南部高地，2773年。行会立塔的那座旧矿。
+
+> The valley's fear: the road at night.
+zh 山谷的恐惧：夜里的路。
+
+> The crates of 2767.
+zh 2767年的箱子。
+
+> Concórdia.
+zh 康科迪亚。
+
+> A ship from Lisbon, and a man the King had spared.
+zh 一艘从里斯本来的船，和一个国王饶恕过的人。
+
+> The southern highlands of Brazil, 2773. Meister Hollweg's guild has bought an old mine and means to build a city over it: Concórdia, governed by its own council.
+zh 巴西南部高地，2773年。霍尔韦格大师的行会买下了一座旧矿，打算在其上建一座城：康科迪亚，由自己的议会治理。
+
+> Raise the Clocktower, build the CLOCK AVIARY and fly its Swifts over the three ways up: off the plateau the land is dark until a bird has seen it.
+zh 建起钟楼，建造发条鸟舍，让雨燕飞过三条上山路：在鸟看过之前，高原以外的土地都是黑的。
+
+> The valley below fears the machines. Its people will come at night: turn them back without a blow. Then open the crates of 2767, and hold the city at dawn.
+zh 山下的山谷畏惧机器。那里的人会在夜里上来：不动一下手地劝返他们。然后打开2767年的箱子，在黎明守住城市。
+
+> The southern highlands, 2773. You lead the valley's militia under Captain Arruda. Strangers with walking machines have taken the old mine on the hill.
+zh 南部高地，2773年。你率领阿鲁达上尉麾下的山谷民兵。一群带着会走路的机器的陌生人占据了山上的旧矿。
+
+> Burn their first houses, bring down their tower, or bring down their master, before the city takes root.
+zh 在这座城扎根之前，烧掉他们最早的房屋，推倒他们的塔，或者干掉他们的主人。
+
+> The city stands. {houses} of {houses_n} houses of the first quarter stand; {turned_back} of the valley's people were turned back without a blow.
+zh 城市保住了。第一街区{houses_n}栋房屋中有{houses}栋完好；{turned_back}名山谷的人被不动一下手地劝返。
+
+> The crates of 2767 were opened in the mine.
+zh 2767年的箱子在矿里被打开了。
+
+> Burned before it took root
+zh 在扎根前被烧毁
+
+> The valley's militia drove the guild's city off the hill.
+zh 山谷民兵把行会的城赶下了山。
+
+> Concórdia's tower
+zh 康科迪亚之塔
+
+> Hollweg is drawing the Heavy Works again from memory: not yet.
+zh 霍尔韦格正凭记忆重新绘制重工坊：尚未完成。
+
+> NEW: THE CLOCK AVIARY. A tall clock with little doors: the machines' birds fly from it. It needs a working Escapement, and runs on Tension: a Mainspring in its gear field.
+zh 新：发条鸟舍。一座带小门的高钟：机器之鸟从这里飞出。它需要一座运转中的擒纵器，并靠张力运转：齿轮场中须有一座主发条。
+
+> NEW: THE SWIFT. A fast brass bird made at the Clock Aviary. It fights only other flyers, but it sees far: here the land off the plateau stays dark until a Swift has flown over it.
+zh 新：雨燕。在发条鸟舍制造的快速黄铜鸟。它只和其他飞行单位交战，但视野很远：在这里，高原以外的土地在雨燕飞过之前一直是黑的。
+
+> A settler of the guild: one of the families who came from Fürth.
+zh 行会的一名定居者：从菲尔特来的人家之一。
+
+> The Free Assembly's orator, spared at Paris and sent into exile: he came to Concórdia on a ship from Lisbon.
+zh 自由议会的演说家，在巴黎获赦后被流放：他乘一艘从里斯本来的船到了康科迪亚。
+
+> A man of the Free Assembly who came to Concórdia after Varenne's death: he wants the valley taught.
+zh 瓦雷讷死后来到康科迪亚的一名自由议会成员：他主张教训山谷。
+
+> Captain of the valley's militia, a cattleman of the highlands.
+zh 山谷民兵的上尉，高地上的一名养牛人。
+
+> A militiaman of the valley: a farmer with his musket.
+zh 山谷的一名民兵：一个扛着火枪的农夫。
+
+> A rancher of the valley on his working horse.
+zh 山谷的一名牧场主，骑着他干活的马。
+
+> A colonist of the valley: a farmer or a drover of the highlands.
+zh 山谷的一名殖民者：高地上的农夫或赶牲口的人。
+
+> A colonist of the valley with a torch and a fear of machines.
+zh 山谷的一名殖民者，手持火把，害怕机器。
+
+> The valley's parish priest.
+zh 山谷的教区神父。
+
+> A Clock Soldier from the crates of 2767, of a pattern nobody remembers building.
+zh 来自2767年箱子里的一名发条兵，式样无人记得造过。
+
+> Pattern of 2767
+zh 2767年式样
+
+> Concórdia's Council Hall
+zh 康科迪亚议会厅
+
+> The guild's free city on the southern highlands of Brazil. Hollweg sits at the head of its council.
+zh 行会在巴西南部高原上的自由城市。霍尔韦格担任议会之首。
+
+> Concórdia's council hall: the brass map on the council table, the guild's clock on the wall, the highlands through the windows.
+zh 康科迪亚的议事厅：议事桌上摊着黄铜地图，墙上挂着行会的钟，窗外是高原。
+
+> The council meets at noon, when the tower strikes. Every master has a voice, and every voice a wheel.
+zh 议会在正午钟楼报时之际开会。每位大师都有发言权，每个声音都是一只齿轮。
+
+> The plates in the gallery have reached the shaft. They wind the soldiers on them better than any Winder. A gift.
+zh 长廊里的地板已经铺到了竖井。站在上面的士兵，被它们上弦比任何上弦工都好。真是一份礼物。
+
+> The valley burned the first quarter. We sleep in tents again, and the families talk of the coast.
+zh 山谷里的人烧毁了第一片街区。我们又睡回了帐篷，各家都在谈论去海岸。
+
+> (The King: That is not how it went. The city stood, and grew.)
+zh （国王：事情并非如此。这座城市挺住了，而且还在壮大。）
+
+> The travelling clock stands in the council hall now. It keeps the highlands' time; nobody remembers setting it.
+zh 那座旅行钟如今立在议事厅里。它走的是高原的时间；谁也不记得是谁调的。
+
+> A plate from the gallery's floor lies on the trestle. Its teeth fit nothing in the guild's books.
+zh 一块从长廊地面取下的板子摆在支架上。它的齿与行会典籍里的任何东西都对不上。
+
+> Forty years a Winder, and I have never seen plates lay themselves. The Meister says a gift. I wind the soldiers by hand all the same.
+zh 当了四十年上弦工，我从没见过板子自己铺开。大师说这是礼物。可我还是手工给士兵上弦。
+
+> The Aviary's birds are out every morning. The valley crosses itself when they pass.
+zh 鸟舍里的鸟每天清晨都会飞出去。它们飞过时，山谷里的人都在胸前画十字。

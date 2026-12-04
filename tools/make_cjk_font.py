@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""Make the CJK fallback fonts assets/fonts/CJKFallback-Regular.otf and -Bold.otf (more-languages, 0.38.350).
+
+The game's own fonts (Cinzel, Alegreya Sans) have no Chinese, Japanese or Korean glyphs; UiStyle._with_cjk
+(scripts/ui/style.gd) adds these two files as a fallback to every game font. They are Noto Sans CJK SC (SIL Open
+Font License 1.1, assets/fonts/OFL.txt) cut down to the characters the game really shows: every CJK character in the
+generated translations of the CJK languages of the list (scripts/lang/lang_<code>.gd and patch_<code>.gd for zh, ja,
+ko when they exist) and in the scripts (the language list's own names), plus CJK punctuation and full-width forms.
+RERUN after the translations change (a character not in the subset shows as a box):
+    python3 tools/make_cjk_font.py        (then let Godot import: godot --headless --import)
+Source: the system's Noto Sans CJK (fonts-noto-cjk: /usr/share/fonts/opentype/noto/NotoSansCJK-*.ttc, face SC);
+NOTO_CJK_DIR=<dir> to point elsewhere. Needs fontTools (pyftsubset)."""
+import glob, os, subprocess, sys, tempfile
+from fontTools.ttLib import TTCollection
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = os.environ.get("NOTO_CJK_DIR", "/usr/share/fonts/opentype/noto")
+CJK_LANGS = ["zh", "ja", "ko"]
+FACE = "Noto Sans CJK SC"
+
+
+def is_cjk(cp):
+    return (0x2E80 <= cp <= 0x9FFF or 0xAC00 <= cp <= 0xD7AF or 0xF900 <= cp <= 0xFAFF or 0xFE30 <= cp <= 0xFE4F
+            or 0xFF00 <= cp <= 0xFFEF or 0x20000 <= cp <= 0x2FA1F or 0x1100 <= cp <= 0x11FF or 0x3130 <= cp <= 0x318F)
+
+
+def chars():
+    cs = set(range(0x3000, 0x3040)) | set(range(0xFF01, 0xFF5F)) | set(range(0xFF61, 0xFF66))   # punctuation, full-width forms
+    cs |= {0x2014, 0x2026, 0x2018, 0x2019, 0x201C, 0x201D, 0x00B7, 0x2022, 0x30FB}
+    files = []
+    for c in CJK_LANGS:
+        files += glob.glob(os.path.join(ROOT, "scripts", "lang", "*_%s.gd" % c))
+    files += [os.path.join(ROOT, "scripts", "lang", "languages.gd")]
+    for f in files:
+        for ch in open(f, encoding="utf-8").read():
+            if is_cjk(ord(ch)):
+                cs.add(ord(ch))
+    return cs, files
+
+
+def main():
+    cs, files = chars()
+    print("%d characters from %s" % (len(cs), ", ".join(os.path.relpath(f, ROOT) for f in files)))
+    with tempfile.TemporaryDirectory() as tmp:
+        uni = os.path.join(tmp, "u.txt")
+        open(uni, "w").write(",".join("U+%04X" % c for c in sorted(cs)))
+        for weight in ("Regular", "Bold"):
+            ttc = os.path.join(SRC, "NotoSansCJK-%s.ttc" % weight)
+            coll = TTCollection(ttc)
+            face = [f for f in coll.fonts if f["name"].getDebugName(1) == FACE]
+            if not face:
+                sys.exit("no %s in %s" % (FACE, ttc))
+            whole = os.path.join(tmp, "sc-%s.otf" % weight)
+            face[0].save(whole)
+            out = os.path.join(ROOT, "assets", "fonts", "CJKFallback-%s.otf" % weight)
+            subprocess.check_call(["pyftsubset", whole, "--unicodes-file=" + uni, "--output-file=" + out,
+                                   "--no-hinting", "--layout-features=vert,vrt2,locl,ccmp",
+                                   "--name-IDs=0,1,2,3,4,5,6,13,14", "--name-languages=*", "--drop-tables+=VORG,DSIG"])
+            print("%s: %.0f KB" % (os.path.relpath(out, ROOT), os.path.getsize(out) / 1024.0))
+
+
+if __name__ == "__main__":
+    main()

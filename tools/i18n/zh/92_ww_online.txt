@@ -1,0 +1,160 @@
+# Simplified Chinese for tools/i18n/92_ww_online.txt (see docs/more_languages.md)
+
+> WORLD WAR ONLINE
+zh 在线世界大战
+
+> Play one world war with friends on other devices, each of you a side. One of you hosts: the war is kept on the host's device and goes on when you meet again. The others join with the room's code. Turns go one side after another; you watch the others' marches on your own map.
+zh 与其他设备上的好友进行一场世界大战，每人一方。由一人创建：战争保存在主机的设备上，下次相聚时继续。其他人凭房间码加入。各方依次行动；你可以在自己的地图上观看他人的行军。
+
+> Your name (your friends see it)
+zh 你的名字（好友可见）
+
+> HOST A WAR
+zh 创建战争
+
+> A PERSON
+zh 玩家
+
+> a person
+zh 玩家
+
+> YOUR SIDE
+zh 你的一方
+
+> A PERSON is a friend's side (or yours): two or three people. The others are computers, played on the host's device.
+zh 「玩家」是好友（或你自己）操控的一方：两到三人。其余各方由电脑操控，在主机的设备上运行。
+
+> HOST THIS WAR
+zh 创建这场战争
+
+> An online war needs at least two people: make a second side A PERSON.
+zh 在线战争至少需要两名玩家：请将另一方设为「玩家」。
+
+> JOIN A FRIEND'S WAR
+zh 加入好友的战争
+
+> Type the code your friend gave you.
+zh 输入好友给你的房间码。
+
+> YOUR ONLINE WARS (you host them)
+zh 你的在线战争（由你创建）
+
+> HOST AGAIN
+zh 再次创建
+
+> THE WAR'S ROOM
+zh 战争房间
+
+> ROOM CODE: %s
+zh 房间码：%s
+
+> A war hosted before: %s, season %d. Each friend sits at their old side by their name.
+zh 之前创建的战争：%s，第 %d 季。每位好友按名字回到原来的一方。
+
+> a friend
+zh 一位好友
+
+> %s (not here yet)
+zh %s（尚未到场）
+
+> waiting for a player
+zh 等待玩家
+
+> TAKE THIS SIDE
+zh 选择此方
+
+> GO ON WITH THE WAR
+zh 继续战争
+
+> Waiting for every person's side to have its player. Tell your friends the code.
+zh 等待每个玩家方都有人就位。把房间码告诉你的好友。
+
+> Not everyone is back yet. You may go on: an absent friend's side waits for them on its turn.
+zh 还有人没回来。你可以继续：缺席好友的一方会在其回合等待。
+
+> The host starts the war. Keep this page open.
+zh 由主机开始战争。请保持此页面打开。
+
+> Every person's side needs its player first.
+zh 每个玩家方都需要先有人就位。
+
+> Opening the room...
+zh 正在开启房间...
+
+> Joining the room...
+zh 正在加入房间...
+
+> Room %s is open. Tell your friends the code.
+zh 房间 %s 已开启。把房间码告诉你的好友。
+
+> %s left the room.
+zh %s 离开了房间。
+
+> %s joined.
+zh %s 已加入。
+
+> In the room. The host starts the war.
+zh 已进入房间。由主机开始战争。
+
+> In the room. Pick a free side.
+zh 已进入房间。请选择一个空闲的一方。
+
+> That side is taken.
+zh 该方已被占用。
+
+> Wait: the host is in a battle.
+zh 请稍候：主机正在进行战斗。
+
+> Not your turn now.
+zh 现在不是你的回合。
+
+> %s is played by the computer from now on.
+zh 从现在起%s由电脑操控。
+
+> The battle is over. The host carries the result onto the world map.
+zh 战斗结束。主机将结果带回世界地图。
+
+> The battle of %s is being fought (%s against %s). The war waits for its end.
+zh %s之战正在进行（%s 对 %s）。战争等待其结束。
+
+> the free militia
+zh 自由民兵
+
+> Waiting for %s to answer the battle question.
+zh 等待%s回答战斗问题。
+
+> %s is playing their turn. Watch the map.
+zh %s正在进行其回合。请观看地图。
+
+> %s has left the room. Their side waits for them.
+zh %s已离开房间。其一方在等待其返回。
+
+> Leave the war? Your side waits for you: join the host's room again with its code to go on.
+zh 离开战争？你的一方会等你：用房间码再次加入主机的房间即可继续。
+
+> Save the war and close its room? Your friends go back to their menus; host it again later from ONLINE and they join with the new code.
+zh 保存战争并关闭房间？你的好友将返回各自的菜单；之后可从「在线」再次创建，他们凭新房间码加入。
+
+> %s IS AWAY
+zh %s 不在
+
+> It is their turn, but they are not in the room. The war waits for them: tell them the room's code (%s) to come back.
+zh 轮到其行动，但其不在房间中。战争在等待：告诉其房间码（%s）以便返回。
+
+> Or the computer plays their side from now on (Normal).
+zh 或者从现在起由电脑操控其一方（普通）。
+
+> HAND TO THE COMPUTER
+zh 交给电脑
+
+> To the battlefield: the battle of %s starts when both players are there.
+zh 前往战场：两名玩家都到场后，%s之战开始。
+
+> THE WAR'S ROOM CLOSED
+zh 战争房间已关闭
+
+> The war is kept on the host's device. When the host opens its room again, join with the new code: you sit at your side again.
+zh 战争保存在主机的设备上。主机再次开启房间时，凭新房间码加入：你会回到原来的一方。
+
+> The world war with friends on other devices: host a war and tell them its code, or join a friend's.
+zh 与其他设备上的好友进行世界大战：创建一场战争并告诉他们房间码，或加入好友的战争。

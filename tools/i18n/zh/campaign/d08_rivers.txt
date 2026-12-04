@@ -1,0 +1,415 @@
+# Simplified Chinese for tools/i18n/campaign/d08_rivers.txt (see docs/more_languages.md)
+
+> The Barra's Town Hall
+zh 河口镇市政厅
+
+> Our Lady of the Conception
+zh 圣母始胎堂
+
+> The lower town
+zh 下城
+
+> The Barra's palisade
+zh 河口镇的木栅
+
+> The church on the bluff must stand.
+zh 崖上的教堂必须屹立不倒。
+
+> The Barra's Town Hall must stand.
+zh 河口镇的市政厅必须屹立不倒。
+
+> NAZARÉ: take the column north up the bank trail to the village. Walk a man up to each group of its people (the chapel, the houses, the fields): they then go to Benedito's canoes on the beach by themselves. {out_n} of {vill_n} away.
+zh 纳扎雷：率领队伍沿河岸小道向北前往村庄。派一名士兵走到每一群村民那里（礼拜堂、房屋、田地）：他们随后会自行前往海滩上贝内迪托的独木舟。已撤离 {out_n} / {vill_n}。
+
+> Nazaré: a man to each group; they go to the canoes. {out_n} of {vill_n} away.
+zh 纳扎雷：派人到每一群村民处；他们会前往独木舟。已撤离 {out_n} / {vill_n}。
+
+> The forward Mother across the river roots in {clock:nazare}: then the creatures come over the rapids in numbers.
+zh 河对岸的前哨巢母将在 {clock:nazare} 后扎根：届时生物会成群越过急流。
+
+> THE BLUFF: bring the column home down the bank trail. The creatures come over the shallows in waves: hold the lower town by the river and the three gates of the bluff. Train Musketeers at the Barracks; your Labourers mend the palisade.
+zh 山崖：沿河岸小道带队伍回来。生物会一波波越过浅滩：守住河边的下城和山崖的三道栅门。在兵营训练火枪手；你的劳工负责修补木栅。
+
+> The bluff: hold the lower town and the three gates. Wave {wave_n} of 5.
+zh 山崖：守住下城和三道栅门。第 {wave_n} / 5 波。
+
+> THE FORWARD MOTHERS: two more walk down the far bank to root on it; every one rooted puts more creatures in every wave. Cross a shallows with the Dragoons and kill one while she walks ({fwd_killed} killed, {fwd_rooted} rooted).
+zh 前哨巢母：又有两只沿对岸走下来准备扎根；每扎根一只，每一波的生物都会更多。用龙骑兵渡过浅滩，趁她行走时杀死一只（已杀死 {fwd_killed}，已扎根 {fwd_rooted}）。
+
+> Kill a forward Mother before she roots: {fwd_killed} killed, {fwd_rooted} rooted.
+zh 在前哨巢母扎根前杀死她：已杀死 {fwd_killed}，已扎根 {fwd_rooted}。
+
+> THE GREAT WAVE: it comes over the Barra shallows in the dark. Break it, or hold the bluff until first light.
+zh 大潮：它在黑暗中越过河口浅滩而来。击溃它，或者守住山崖直到天亮。
+
+> First light in {clock:dawn}.
+zh {clock:dawn} 后天亮。
+
+> Hold the church and the Town Hall until the floods fall: {clock:floods}.
+zh 守住教堂和市政厅，直到洪水退去：{clock:floods}。
+
+> At least one of your forward Mothers must live.
+zh 你的前哨巢母至少要有一只存活。
+
+> NAZARÉ: the village across the rapids is emptying into Benedito's canoes. Cross the rapids with your Raptors and catch its people before they are away.
+zh 纳扎雷：急流对岸的村庄正在把人送上贝内迪托的独木舟。带你的迅猛兽渡过急流，在他们离开前抓住他们。
+
+> THE FAR BANK: walk your second Mother down the far bank and ROOT her in the clearing opposite the Barra (south-west of it, across the Barra shallows). Her swamp then reaches the river.
+zh 对岸：让你的第二只巢母沿对岸走下去，在河口镇对面的林中空地上将她「扎根」（位于其西南方，隔着河口浅滩）。她的沼泽随后会延伸到河边。
+
+> BREAK THE BARRA: kill the two guns on the bluff's river edge and break the church ({guns_left} guns left). Brutes break palisades; GROW a Mother to stage 3 for them.
+zh 攻破河口镇：消灭山崖临河边缘的两门炮，并摧毁教堂（剩余 {guns_left} 门炮）。蛮兽能攻破木栅；让一只巢母「成长」到第3阶段来产出它们。
+
+> Kill the two guns ({guns_left} left) and break the church.
+zh 消灭两门炮（剩余 {guns_left} 门）并摧毁教堂。
+
+> The floods fall in {clock:floods}: then the far bank dries and the Barra holds.
+zh 洪水将在 {clock:floods} 后退去：届时对岸干涸，河口镇得以守住。
+
+> The Rio Negro in the floods of 2778. The swarm comes down the rivers; Valadares brings Nazaré's people out and holds the Barra on its bluff.
+zh 2778年洪水中的内格罗河。兽群顺河而下；瓦拉达雷斯把纳扎雷的村民带出来，并守住山崖上的河口镇。
+
+> Valadares and the Barra do Rio Negro: the column, the garrison on the bluff, two guns, the church; Nazaré's people upriver.
+zh 瓦拉达雷斯与内格罗河口镇：队伍、山崖上的守军、两门炮、教堂；上游还有纳扎雷的村民。
+
+> The Brood coming down the rivers in the floods: forward Mothers rooting on the far bank, and what they lay.
+zh 洪水中顺河而下的巢群：在对岸扎根的前哨巢母，以及她们产下的东西。
+
+> The Barra's sergeant
+zh 河口镇的中士
+
+> Three years after the island, the floods came higher than the last. The swarm came down with them.
+zh 岛上那件事之后三年，洪水比上一次涨得更高。兽群也随之而来。
+
+> Valadares held the Barra that season. This is his report, as he wrote it.
+zh 那一季瓦拉达雷斯守住了河口镇。这是他的报告，一字未改。
+
+> He told me later he had seen the first of them on the plateau, years before. He knew them at once.
+zh 他后来告诉我，多年前他就在高原上见过它们中的第一批。他一眼就认了出来。
+
+> The Rio Negro, the floods of 2778. Every town above the Barra was empty by Lent.
+zh 内格罗河，2778年的洪水。到大斋期时，河口镇上游的每个城镇都已空无一人。
+
+> Nazaré was the last. Its people had nowhere to go but our canoes.
+zh 纳扎雷是最后一个。那里的人除了我们的独木舟，无处可去。
+
+> Valadares wrote this down as it happened. Here is how it would have gone if the bluff had fallen.
+zh 瓦拉达雷斯是边经历边记下这些的。下面是假如山崖陷落，事情本会如何发展。
+
+> The floods. Forward Mothers root on the far bank, and the ground creeps out from them toward the river.
+zh 洪水。前哨巢母在对岸扎根，地面从她们那里朝河边蔓延。
+
+> Column, with me. Up the bank trail to Nazaré, and quickly. Benedito has the canoes at the beach.
+zh 队伍，跟我来。沿河岸小道去纳扎雷，要快。贝内迪托的独木舟在海滩上。
+
+> Nazaré is north, up the bank trail. Its people are in three groups: by the chapel, in the houses, in the fields. Walk any of your men up to a group and it goes to the canoes by itself.
+zh 纳扎雷在北边，沿河岸小道上去。村民分成三群：礼拜堂旁、房屋里、田地里。派你的任意士兵走到一群人那里，他们就会自己去独木舟。
+
+> The Barra is yours as well: Labourers on the Farms, Musketeers from the Barracks. The waves will come here when Nazaré is out.
+zh 河口镇也归你指挥：劳工在农场干活，火枪手出自兵营。纳扎雷的人撤出后，敌潮就会冲向这里。
+
+> I drew their road down from the plateau myself. They will cross where the river is shallow: the rapids, the middle, the Barra.
+zh 它们从高原下来的路线是我亲手画的。它们会在河水浅的地方渡河：急流、中段、河口。
+
+> My map of the plateau is under seal in Rome. I will learn their road the hard way, as they come.
+zh 我的高原地图在罗马被封存了。我只能在它们到来时，用最艰难的方式摸清它们的路线。
+
+> Senhor, I am the last of the plateau's party still on the river. Let us not lose anyone else.
+zh 先生，我是高原探险队里最后一个还在这条河上的人。别再让任何人丧命了。
+
+> The people by the chapel take up their bundles and go down to the beach.
+zh 礼拜堂旁的村民拿起包袱，走向海滩。
+
+> The families in the houses come out and go down to the beach.
+zh 房屋里的人家走出来，走向海滩。
+
+> The people in the manioc fields leave their baskets and run for the beach.
+zh 木薯田里的人丢下篮子，朝海滩跑去。
+
+> The first are in the canoes, Senhor. I can take them all, if they get here.
+zh 第一批人上了独木舟，先生。只要他们能赶到，我能把所有人都载走。
+
+> Creatures come over the rapids from the far bank, after the people. Keep your men between them and the villagers.
+zh 生物从对岸越过急流，追赶村民。让你的士兵挡在它们和村民之间。
+
+> Across the river the forward Mother roots. Her ground creeps toward the water, and more come over the rapids.
+zh 河对岸，前哨巢母扎根了。她的地面向河水蔓延，更多生物越过急流而来。
+
+> I cannot wait much longer, Senhor! Whoever is not on the beach stays.
+zh 我等不了多久了，先生！谁不在海滩上，谁就留下。
+
+> We are away! Down to the Barra, Senhor. Do not stay up here.
+zh 我们出发了！去河口镇，先生。别留在这上面。
+
+> Some of Nazaré's people did not reach the beach. They went into the forest, and nobody saw them again.
+zh 纳扎雷有些人没能到达海滩。他们走进了森林，再也没人见过他们。
+
+> Back to the Barra, all of you. Down the trail. They will be at the shallows before us.
+zh 所有人，回河口镇。沿小道下去。它们会比我们先到浅滩。
+
+> Senhor Valadares! Creatures on the far bank, opposite the lower town. The guns are loaded.
+zh 瓦拉达雷斯先生！对岸有生物，就在下城对面。炮已经装填好了。
+
+> They come in waves, over the Barra shallows into the lower town and over the middle shallows down the bank trail. The guns on the bluff reach the shallows.
+zh 它们一波波地来，越过河口浅滩进入下城，越过中段浅滩沿河岸小道而下。山崖上的炮能打到浅滩。
+
+> A forward Mother walks down the far bank to root. Rooted, her ground creeps, and every wave grows by what she lays. Cross a shallows with the Dragoons and kill her on the way.
+zh 一只前哨巢母正沿对岸走下来准备扎根。一旦扎根，她的地面就会蔓延，她产下的东西会让每一波都更庞大。用龙骑兵渡过浅滩，在半路上杀死她。
+
+> Another forward Mother sets off down the far bank, toward the clearing opposite the Barra.
+zh 又一只前哨巢母出发沿对岸而下，朝河口镇对面的空地走去。
+
+> A forward Mother has rooted on the far bank. More will come in every wave now.
+zh 一只前哨巢母已在对岸扎根。从现在起每一波都会来得更多。
+
+> A forward Mother is dead before she could root. The waves stay smaller.
+zh 一只前哨巢母在扎根前就被杀死了。敌潮的规模不会增大。
+
+> Good. Back over the water before the next wave.
+zh 很好。在下一波到来前退回河这边。
+
+> A wave is coming over the shallows.
+zh 一波敌潮正越过浅滩而来。
+
+> Flyers over the river, straight at the bluff: Storm Challengers, the grown young of the flying Sire. They need no shallows. Muskets up; the guns' canister reaches them too.
+zh 河上有飞行单位，直扑山崖：风暴挑战兽，飞行父兽长大的幼崽。它们不需要浅滩。举起火枪；炮的霰弹也打得到它们。
+
+> On the plateau the flyers were small. These have grown.
+zh 在高原上，那些飞的还很小。这些已经长大了。
+
+> A house in the lower town is burning, Senhor!
+zh 下城有一座房子着火了，先生！
+
+> Labourers to the palisade. Mend what they break.
+zh 劳工去木栅那里。它们弄坏什么就修什么。
+
+> Dusk. On the far bank they are gathering, more than in any wave before.
+zh 黄昏。对岸它们正在集结，比之前任何一波都多。
+
+> Senhor. Your men brought this from the fazenda's ruins. The Doctor's lure book.
+zh 先生。您的人从庄园废墟里带回了这个。博士的诱饵手册。
+
+> Senhor. The Doctor left this at the Barra's warehouse for his passage downriver. His lure book.
+zh 先生。博士顺流而下前把这个留在了河口镇的仓库里。他的诱饵手册。
+
+> I know the old lure. A post on the far point, a jar on it, and they turn off their road into the flooded forest.
+zh 我知道那种老诱饵。在远处岬角立一根木桩，挂一个罐子，它们就会离开原路，转进被淹的森林。
+
+> Rome ordered every one of these books burned.
+zh 罗马下令把这种书全部烧掉。
+
+> No man should call them. Not even once. Into the fire with it.
+zh 谁都不该召唤它们。一次都不行。把它扔进火里。
+
+> The book burns. The whole wave will come over the Barra shallows: hold the lower town and the west gate.
+zh 书烧掉了。整波敌潮都会越过河口浅滩：守住下城和西栅门。
+
+> Once, for the town. Then it goes in the fire. Benedito, take two men and the canoe.
+zh 为了镇子，用一次。然后就烧掉。贝内迪托，带两个人和独木舟去。
+
+> Benedito sets the lure post on the far point. Part of the wave will turn off its road into the flooded forest.
+zh 贝内迪托在远处岬角立起了诱饵桩。一部分敌潮会离开原路，转进被淹的森林。
+
+> Rome ordered the books burned. This one too. We hold the Barra with what we have.
+zh 罗马下令烧掉这些书。这本也一样。我们靠手头的力量守住河口镇。
+
+> Night. The great wave comes down to the far bank.
+zh 夜晚。大潮涌到对岸。
+
+> The great wave goes into the water at the Barra shallows.
+zh 大潮在河口浅滩下了水。
+
+> Half the wave turns toward the far point, past it, into the flooded forest.
+zh 半数敌潮转向远处岬角，越过它，进入被淹的森林。
+
+> The water closes over their road. They do not come out of the flooded forest tonight.
+zh 河水淹没了它们的路。今夜它们不会从被淹的森林里出来了。
+
+> Here they come! Canister, at the shallows!
+zh 它们来了！霰弹，对准浅滩！
+
+> The great wave is broken. What is left of it goes back into the dark.
+zh 大潮被击溃了。残余的退回了黑暗中。
+
+> First light. The far bank is quiet; the swarm has gone back into the flooded forest.
+zh 天亮了。对岸一片寂静；兽群已退回被淹的森林。
+
+> The Barra stands. Ring the bell, sergeant. Then count the houses.
+zh 河口镇守住了。敲钟吧，中士。然后清点房屋。
+
+> I am hit. Keep the line, keep the line.
+zh 我中弹了。守住阵线，守住阵线。
+
+> The bluff is broken. The Barra is lost.
+zh 山崖被攻破了。河口镇失守了。
+
+> Your forward Mother is rooted across the rapids from Nazaré, your Sires by her. Lay eggs on her card; the grubs make Rootmaws on her swamp for food.
+zh 你的前哨巢母已在纳扎雷对面的急流旁扎根，你的父兽在她身边。在她的面板上产卵；幼虫会在她的沼泽上变成根颚兽以获取食物。
+
+> Your second Mother waits on the far bank's middle. Walk her south and root her opposite the Barra.
+zh 你的第二只巢母在对岸中段等待。让她向南走，在河口镇对面扎根。
+
+> THE STORM CHALLENGER: the Storm Sire is rooted by your Mother. Pick a Hatchling and MATURE it: it moults into a Storm Challenger, a flyer that bites the ground too. It needs no shallows: it flies straight over the river at the guns. UPDRAFT, on the Storm Sire's card, makes every flyer faster.
+zh 风暴挑战兽：风暴父兽已在你的巢母旁扎根。选中一只幼翼龙并让它「成熟」：它会蜕变为风暴挑战兽，一种也能攻击地面的飞行单位。它不需要浅滩：可以直接飞过河去攻击炮。风暴父兽面板上的「上升气流」能让所有飞行单位更快。
+
+> Nazaré's people reach the canoes and are gone down the river.
+zh 纳扎雷的村民到达独木舟，顺河而下离开了。
+
+> A Mother roots opposite the Barra. Her swamp reaches the water.
+zh 一只巢母在河口镇对面扎根。她的沼泽延伸到了水边。
+
+> Canoes come up from downriver: more men for the Barra.
+zh 独木舟从下游驶来：河口镇的援兵到了。
+
+> A gun on the bluff is silent.
+zh 山崖上的一门炮哑了。
+
+> The guns are silent and the church is down. The bluff is the swarm's.
+zh 炮都哑了，教堂也倒了。山崖归兽群所有。
+
+> The floods fall. The far bank dries, and the Barra still stands.
+zh 洪水退去。对岸干涸，河口镇依然屹立。
+
+> We held the bluff. Nazaré's people slept in the church, the canoes on the bank below.
+zh 我们守住了山崖。纳扎雷的村民睡在教堂里，独木舟停在下面的河岸边。
+
+> The lower town stood. Every roof.
+zh 下城保住了。一个屋顶都没少。
+
+> The lower town burned. We held only what stood on the bluff.
+zh 下城烧毁了。我们只守住了山崖上的东西。
+
+> I burned the book with my own hand, as Rome ordered.
+zh 我按罗马的命令，亲手烧掉了那本书。
+
+> I used the book once. Then I burned it. I have confessed it.
+zh 我用过那本书一次。然后把它烧了。我已经告解过了。
+
+> He held the river for me that year. He did it with muskets, and once, with Lindqvist's book.
+zh 那一年他为我守住了这条河。靠的是火枪，还有一次，靠的是林德奎斯特的书。
+
+> He held the river for me that year with muskets alone. He never once opened that book.
+zh 那一年他只凭火枪为我守住了这条河。那本书他一次都没打开过。
+
+> The swarm did not go back up the rivers. It stayed in the flooded forest, and came again with the next floods.
+zh 兽群没有沿河退回上游。它留在被淹的森林里，随下一次洪水再度来袭。
+
+> That is not how it went. Valadares held the bluff. But I have kept this page.
+zh 事情不是这样发展的。瓦拉达雷斯守住了山崖。但我留下了这一页。
+
+> The church burned on the bluff. The swarm's ground crept over the Barra by the dry season.
+zh 教堂在山崖上被烧毁。到了旱季，兽群的地面蔓延覆盖了河口镇。
+
+> The Barra do Rio Negro, where the black river meets the brown, the floods of 2778.
+zh 内格罗河口镇，黑水与黄水交汇之处，2778年的洪水。
+
+> Nazaré, the canoes.
+zh 纳扎雷，独木舟。
+
+> The lure book, by the fire.
+zh 火边的诱饵手册。
+
+> The bluff at first light.
+zh 天亮时的山崖。
+
+> The Rio Negro, the floods of 2778. You are Valadares and the Barra do Rio Negro: a column at the north gate, the garrison on the bluff, two guns and the town.
+zh 内格罗河，2778年的洪水。你是瓦拉达雷斯和内格罗河口镇：北栅门的一支队伍、山崖上的守军、两门炮以及城镇。
+
+> First take the column up the bank trail to Nazaré and send its people to Benedito's canoes. Then come home: the swarm crosses the shallows in waves.
+zh 先率领队伍沿河岸小道前往纳扎雷，把村民送上贝内迪托的独木舟。然后回来：兽群会一波波越过浅滩。
+
+> At dusk you will decide what to do with Lindqvist's lure book. The church and the Town Hall must stand.
+zh 黄昏时你要决定如何处置林德奎斯特的诱饵手册。教堂和市政厅必须屹立不倒。
+
+> The Rio Negro, the floods of 2778. You are the swarm: two forward Mothers on the far bank, their Sires, and what they lay.
+zh 内格罗河，2778年的洪水。你是兽群：对岸的两只前哨巢母、她们的父兽，以及她们产下的东西。
+
+> Catch Nazaré's people before the canoes take them, root a Mother opposite the Barra, and break the Barra: its two guns and its church, before the floods fall.
+zh 在独木舟载走纳扎雷的村民前抓住他们，在河口镇对面让一只巢母扎根，并在洪水退去前攻破河口镇：消灭它的两门炮，摧毁它的教堂。
+
+> The Barra Holds
+zh 河口镇守住了
+
+> Of Nazaré's {vill_n} people, {out_n} came down the river. {q_left} of the lower town's {q_n} houses stand.
+zh 纳扎雷的{vill_n}名村民中，有{out_n}人顺河而下。下城{q_n}座房屋中有{q_left}座仍在。
+
+> The lure book was used once, then burned.
+zh 诱饵手册被用了一次，随后烧毁。
+
+> The Bluff Falls
+zh 山崖陷落
+
+> The guns are silent and the church is down. Of Nazaré's {vill_n} people, {out_n} got away.
+zh 炮都哑了，教堂也倒了。纳扎雷的{vill_n}名村民中，有{out_n}人逃脱。
+
+> THE LURE BOOK
+zh 诱饵手册
+
+> BURN IT
+zh 烧掉它
+
+> Rome's order. The whole great wave comes over the Barra shallows tonight: the Barra holds by arms.
+zh 罗马的命令。今夜整波大潮都将越过河口浅滩：河口镇只能靠武力坚守。
+
+> USE IT ONCE
+zh 用一次
+
+> Benedito sets the old lure on the far point: half the great wave turns into the flooded forest. Then the book burns.
+zh 贝内迪托在远处岬角放下旧诱饵：半数大潮转入被淹的森林。随后书被烧掉。
+
+> NEW: THE STORM CHALLENGER. MATURE a Hatchling and it moults into a young Storm Sire: a flyer that bites the ground as well as the air. It needs no shallows: it flies straight over the river at the guns. The Storm Sire rooted by a Mother fathers the Hatchlings.
+zh 新：风暴挑战兽。让一只幼翼龙「成熟」，它会蜕变为年轻的风暴父兽：一种既能攻击空中也能攻击地面的飞行单位。它不需要浅滩：可以直接飞过河去攻击炮。在巢母旁扎根的风暴父兽是幼翼龙的父亲。
+
+> NEW: UPDRAFT. Research it on the Storm Sire's card: every flyer of the swarm, the Storm Challengers and the Hatchlings, flies faster. Over the water they are on the bluff before the guns can turn.
+zh 新：上升气流。在风暴父兽的面板上研究：兽群的每个飞行单位，包括风暴挑战兽和幼翼龙，都会飞得更快。越过水面时，它们能在炮转向之前扑上山崖。
+
+> NEW: PACK HUNT. Research it on the Tyrant Sire's card: Raptors, Tyrant Challengers and the Sire run faster; a Raptor then outruns a horse. Catch the people before the canoes.
+zh 新：群猎。在暴君父兽的面板上研究：迅猛兽、暴君挑战兽和父兽跑得更快；此后迅猛兽能跑过马。在独木舟出发前抓住村民。
+
+> A forward Mother
+zh 一只前哨巢母
+
+> A Brood Mother of the swarm, walking down the far bank to root on it.
+zh 兽群中的一只巢母，正沿对岸走下来准备扎根。
+
+> The sergeant of the Barra's garrison, twenty years on the Rio Negro.
+zh 河口镇守军的中士，在内格罗河待了二十年。
+
+> Valadares' Quarters at the Barra
+zh 瓦拉达雷斯在河口镇的住所
+
+> After the floods the Naturalist's chart is in a Crown hand: Valadares' quarters in the fort at the Barra, the swarm's spread inked in green.
+zh 洪水过后，博物学家的海图落入王冠之手：河口镇要塞中瓦拉达雷斯的住所，兽群的蔓延用绿墨标出。
+
+> Valadares' quarters in the fort at the Barra: the chart on the table, the river through the window.
+zh 河口镇要塞中瓦拉达雷斯的住所：海图在桌上，窗外是河。
+
+> VALADARES
+zh 瓦拉达雷斯
+
+> The floods are going down. Their ground does not.
+zh 洪水正在退去。它们的地面却没有。
+
+> Every forward Mother roots a little nearer each season. A mile a week, in the floods.
+zh 每一季，每只前哨巢母都扎根得更近一点。洪水期间，一周一英里。
+
+> I burned the book. I would burn it again. I do not sleep well.
+zh 我烧了那本书。我还会再烧一次。我睡得不好。
+
+> I used the book once. The confessor gave me a penance, and I have done it.
+zh 我用过那本书一次。告解神父给了我补赎，我已经完成了。
+
+> Nazaré's people are in the church. All of them. The vicar counts them at every Mass.
+zh 纳扎雷的村民都在教堂里。一个不少。每次弥撒，本堂神父都会清点他们。
+
+> Some of Nazaré never reached the beach. I write their names in the report, one by one.
+zh 纳扎雷有些人没能到达海滩。我把他们的名字一个一个写进报告里。
+
+> The lower town burned. We are rebuilding it on the bluff, inside the palisade.
+zh 下城烧毁了。我们正在山崖上的木栅内重建它。
+
+> Lindqvist is somewhere downriver. Rome wants him. So do I.
+zh 林德奎斯特在下游的某个地方。罗马要抓他。我也一样。
+
+> The bluff fell in that telling. In mine it stood, and I was on it.
+zh 那个版本里山崖陷落了。在我的版本里它屹立不倒，而我就在上面。

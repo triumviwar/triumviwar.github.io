@@ -1,0 +1,136 @@
+# Simplified Chinese for tools/i18n/33_marching_band.txt (see docs/more_languages.md)
+
+> MARCHING BAND (experiment)
+zh 军乐队（实验）
+
+> Marching Band
+zh 军乐队
+
+> The bandmaster, unarmed, and the musicians you add to him (a drummer, a piper, a fifer). Every instrument plays a small buff to your soldiers within 5 tiles; its SOLO gives the full buff for a few seconds. One band per player. Fragile: kill it and the music stops.
+zh 乐队指挥（不带武器）以及你为他添加的乐手（鼓手、风笛手、横笛手）。每种乐器为 5 格内的士兵提供小幅增益；其独奏可在数秒内提供完整增益。每名玩家一支乐队。脆弱：乐队被消灭，音乐便停止。
+
+> Marching Band (experiment): drums (speed), pipes (melee damage) and fife (reload). Each instrument plays a small buff within 5 tiles; its SOLO a big one for 8 s. One per player; unarmed and fragile.
+zh 军乐队（实验）：鼓（速度）、风笛（近战伤害）和横笛（装填）。每种乐器在 5 格内提供小幅增益；独奏则提供 8 秒大幅增益。每名玩家一支；不带武器且脆弱。
+
+> Drummer
+zh 鼓手
+
+> Piper
+zh 风笛手
+
+> Fifer
+zh 横笛手
+
+> drummer
+zh 鼓手
+
+> piper
+zh 风笛手
+
+> fifer
+zh 横笛手
+
+> Drums
+zh 鼓
+
+> Pipes
+zh 风笛
+
+> Fife
+zh 横笛
+
+> drums
+zh 鼓
+
+> pipes
+zh 风笛
+
+> fife
+zh 横笛
+
+> movement speed
+zh 移动速度
+
+> melee damage
+zh 近战伤害
+
+> reload speed
+zh 装填速度
+
+> Add a drummer
+zh 添加鼓手
+
+> Add a piper
+zh 添加风笛手
+
+> Add a fifer
+zh 添加横笛手
+
+> Drum solo
+zh 鼓独奏
+
+> Pipe solo
+zh 风笛独奏
+
+> Fife solo
+zh 横笛独奏
+
+> ADD DRUMMER
+zh 加鼓手
+
+> ADD PIPER
+zh 加风笛手
+
+> ADD FIFER
+zh 加横笛手
+
+> DRUMS SOLO
+zh 鼓独奏
+
+> PIPES SOLO
+zh 风笛独奏
+
+> FIFE SOLO
+zh 横笛独奏
+
+> + %s
+zh + %s
+
+> The band already has a %s.
+zh 乐队已经有%s了。
+
+> The band is taking on a musician already.
+zh 乐队已在招收一名乐手。
+
+> No %s in the band yet.
+zh 乐队中还没有%s。
+
+> The band is already playing a solo.
+zh 乐队已在演奏独奏。
+
+> The %s can solo again in %d s.
+zh %s %d 秒后可再次独奏。
+
+> The marching band is an experiment: switch it on in Settings.
+zh 军乐队是实验功能：请在设置中开启。
+
+> Only one Marching Band per player.
+zh 每名玩家只能有一支军乐队。
+
+> The bandmaster alone: ADD a drummer, a piper or a fifer.
+zh 只有乐队指挥：请添加鼓手、风笛手或横笛手。
+
+> Plays: %s · %d tiles
+zh 演奏：%s · %d 格
+
+> %s SOLO: %d s
+zh %s独奏：%d 秒
+
+> a %s joins in %d s
+zh %s将在 %d 秒后加入
+
+> Takes on a %s (%d s): the band plays the %s from then on. As a secondary it gives %s +%d%% to your soldiers within %d tiles of the band; its SOLO gives +%d%% for %d s (then %d s before the next). The band gets %d more health.
+zh 招收一名%s（%d 秒）：此后乐队演奏%s。作为伴奏，它提供%s +%d%%，作用于乐队 %d 格内的士兵；其独奏提供 +%d%%，持续 %d 秒（之后需 %d 秒才能再次独奏）。乐队生命值增加 %d。
+
+> The %s leads for %d s: %s +%d%% to your soldiers within %d tiles of the band (the other instruments keep playing as secondaries). Then %d s before it can solo again; one solo at a time.
+zh %s领奏 %d 秒：%s +%d%%，作用于乐队 %d 格内的士兵（其他乐器继续伴奏）。之后需 %d 秒才能再次独奏；一次只能有一个独奏。

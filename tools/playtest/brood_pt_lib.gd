@@ -431,13 +431,19 @@ func into_match(main: Node, o: Dictionary) -> bool:
 	var lang := String(o.get("lang", "en"))
 	if lang != "en" and Settings.language != lang:
 		# the flags in the corner of the first page (their tooltips name the language)
+		# (the language picker: open it, then the language's row; the rows sit over the whole screen)
+		var was0 := touch_mode
+		touch_mode = false
 		for b in all_buttons(main.menu):
-			if String(b.tooltip_text) == Loc.NATIVE[lang]:
-				var was0 := touch_mode
-				touch_mode = false
+			if b is LangPicker:
 				await click_control(b)
-				touch_mode = was0
+				await frames(4)
 				break
+		for b in all_buttons(main.get_tree().root):
+			if String(b.name) == "Lang_" + lang:
+				await click_control(b)
+				break
+		touch_mode = was0
 		await frames(8)
 		note("language now %s" % Settings.language)
 	var dev := "MOBILE" if touch_mode else "COMPUTER"

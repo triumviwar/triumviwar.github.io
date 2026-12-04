@@ -1,0 +1,91 @@
+# Simplified Chinese for tools/i18n/12_econ.txt (see docs/more_languages.md)
+
+> Efficiency %d%%
+zh 效率 %d%%
+
+> %d/%d Winders
+zh %d/%d 名上弦工
+
+> idle
+zh 闲置
+
+> drive %d%%: %s
+zh 驱动 %d%%：%s
+
+> meshes with a Clocktower or Mainspring
+zh 与钟楼或主发条啮合
+
+> %d rings from a Clocktower or Mainspring
+zh 距离钟楼或主发条 %d 个齿圈
+
+> brass spent
+zh 黄铜耗尽
+
+> Tension full
+zh 张力已满
+
+> Stores %d of your %d Tension
+zh 储存 %d（你共有 %d 张力）
+
+> NEEDS MAINSPRING: its ring meshes with no Mainspring, so it stands idle. Build a Mainspring right beside it.
+zh 需要主发条：它的齿圈没有与任何主发条啮合，因此闲置。在它旁边紧挨着建一座主发条。
+
+> Working: its ring meshes with a Mainspring.
+zh 运作中：它的齿圈与主发条啮合。
+
+> Meshes with a Mainspring: it can make what costs Tension (%s).
+zh 与主发条啮合：可以制造消耗张力的东西（%s）。
+
+> No Mainspring meshes with it: no %s until a Mainspring's ring meshes with its ring (they cost Tension).
+zh 没有主发条与它啮合：在主发条的齿圈与它的齿圈啮合之前，无法制造%s（它们消耗张力）。
+
+> This %s meshes with no Mainspring: anything that costs Tension is made only where a Mainspring's ring meshes with the building's.
+zh 这座%s没有与任何主发条啮合：任何消耗张力的东西，只能在主发条齿圈与该建筑齿圈啮合的地方制造。
+
+> FEEDS %d
+zh 供能 %d
+
+> The Clock Aviary stands idle: mesh its gear ring with a Mainspring's.
+zh 发条鸟舍闲置中：让它的齿圈与主发条的齿圈啮合。
+
+> The Clock Aviary is unlinked: its gear ring must mesh with the gear field.
+zh 发条鸟舍未联动：它的齿圈必须与齿轮场啮合。
+
+> %d/%d tension
+zh %d/%d 张力
+
+> Tension: %d of %d
+zh 张力：%d / %d
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring. Each Mainspring stores 200 Tension (big gear: 400): winding stops when you hold what your Mainsprings store. It pays for the strong things: the Springer, the Swift, the Netter, the Pendulum, the Clock Aviary and the research. Anything that costs Tension is made only at a building whose gear ring meshes with a Mainspring's: the Escapement, the Clock Aviary, and a Light Works for its Springers, Netters and Pendulums.
+zh 发条的第二种资源，由上弦工摇动主发条产生。每座主发条储存 200 张力（大齿轮：400）：持有量达到所有主发条的储量时停止上弦。它用来支付强大的东西：弹跳兵、雨燕、撒网兵、钟摆、发条鸟舍和研究。任何消耗张力的东西，只能在齿圈与主发条齿圈啮合的建筑中制造：擒纵器、发条鸟舍，以及制造弹跳兵、撒网兵和钟摆的轻工坊。
+
+> Working: its ring meshes with a Mainspring. Springers, Netters and Pendulums can be made at a Light Works whose ring meshes with a Mainspring%s.
+zh 运作中：它的齿圈与主发条啮合。可在齿圈与主发条啮合的轻工坊制造弹跳兵、撒网兵和钟摆%s。
+
+> A tall clock tower whose little doors open for brass birds to fly out. It makes the Swift, the Clockwork's flyer, and researches TICKING OWL (then every Swift can be rebuilt into a Ticking Owl). Costs Tension. Needs a working Escapement to be built; everything it makes costs Tension, so its gear ring must mesh with a Mainspring's ring, else it stands idle (NEEDS MAINSPRING).
+zh 一座高高的钟楼，小门打开放出黄铜鸟。它制造发条的飞行单位雨燕，并研究滴答猫头鹰（之后每只雨燕都能改造成滴答猫头鹰）。消耗张力。建造需要一座运作中的擒纵器；它制造的一切都消耗张力，因此其齿圈必须与主发条的齿圈啮合，否则会闲置（需要主发条）。
+
+> Winds TENSION, the Clockwork's second resource: a little by itself, more for every Winder cranking it (SMALL gear: up to 3; BIG gear: up to 6, more in all at 5 or 6). Each Mainspring stores 200 Tension (big: 400): winding stops when you hold what your Mainsprings store. It also DRIVES the rings that mesh with it, like the Clocktower. Anything that costs Tension is made only where a Mainspring's ring meshes: the Escapement, the Clock Aviary, and a Light Works for its Springers, Netters and Pendulums. Must stay linked to the gear field.
+zh 为发条的第二种资源张力上弦：自身缓慢产出，每多一名上弦工摇动就更多（小齿轮：最多 3 名；大齿轮：最多 6 名，5 或 6 名时总产量更高）。每座主发条储存 200 张力（大齿轮：400）：持有量达到所有主发条的储量时停止上弦。它也像钟楼一样驱动与它啮合的齿圈。任何消耗张力的东西，只能在与主发条齿圈啮合的地方制造：擒纵器、发条鸟舍，以及制造弹跳兵、撒网兵和钟摆的轻工坊。必须与齿轮场保持联动。
+
+> A jack-in-the-box on a coil spring: it hops about and shoots spinning screws from its drill arm, at the ground and up at flyers. JUMP: a short crouch, then a leap of up to 5 tiles (10 s to wind the spring again); flat or down any time, UP onto high ground once HIGH LEAP is researched and you can see the spot. It cannot shoot in the air. Costs Tension. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works.
+zh 装在螺旋弹簧上的玩偶匣：它四处蹦跳，用钻臂发射旋转螺钉，可打地面也可向上打飞行单位。跳跃：短暂下蹲，然后跃出最多 5 格（弹簧重新上紧需 10 秒）；平地或向下随时可跳，研究高跃后才能向上跳到看得见的高地。空中无法射击。消耗张力。擒纵器运作后，在齿圈与主发条齿圈啮合的轻工坊制造。
+
+> Presses COGS from its Clocktower's brass: a trickle by itself, and every Winder winding it adds the same share (SMALL gear: faster, up to 6 Winders; BIG gear: slower per Winder but up to 12, and more in all from 9). It works at full speed when its gear ring meshes with the Clocktower's or a Mainspring's, less farther out. Spent brass: a quarter. Must stay linked to the gear field.
+zh 从所属钟楼的黄铜中压出齿轮：自身缓慢产出，每名上弦工增加相同份额（小齿轮：更快，最多 6 名上弦工；大齿轮：每人更慢但最多 12 名，9 名起总产量更高）。齿圈与钟楼或主发条的齿圈啮合时全速运作，离得越远越慢。黄铜耗尽后：四分之一。必须与齿轮场保持联动。
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Netters and Pendulums once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension; a Pendulum only while the Works runs on its BIG gear). Must stay linked to the gear field.
+zh 发条的兵营：一座长厅，在吊挂流水线上组装发条兵；擒纵器运作且主发条齿圈与其齿圈啮合后，也能组装弹跳兵、撒网兵和钟摆（它们消耗张力；钟摆仅在工坊使用大齿轮时）。必须与齿轮场保持联动。
+
+> A tall clock tower on long legs with a pendulum blade under it: every swing cuts EVERY enemy on the ground in the wide arc in front of it (never your own units). Slow and tough; it cannot reach flyers. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works, and only while the Works runs on its BIG gear (the heavy torque). Costs Tension.
+zh 一座长腿高钟楼，下方挂着钟摆刀刃：每次摆动都会砍中前方宽弧内的所有地面敌人（从不伤及己方单位）。缓慢而坚固；打不到飞行单位。擒纵器运作后，在齿圈与主发条齿圈啮合的轻工坊制造，且工坊必须使用大齿轮（重扭矩）。消耗张力。
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or fight for 4 s; a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works. Costs Tension.
+zh 四条短腿撑着一个矮铁鼓，顶上装着弹簧炮：它向一个敌人发射加重的铁链网，使其 4 秒内无法移动或作战；被网住的飞行单位会在这段时间内落到地面，任何单位都能攻击它。它会自动挑选射程内尚未被网住的最危险敌人（右键可指定）。装填时间长，自身脆弱：让它待在战线后方。擒纵器运作后，在齿圈与主发条齿圈啮合的轻工坊制造。消耗张力。
+
+> NO LINK: OTHER LEVEL
+zh 未联动：高度不同
+
+> Gears mesh only on the same ground level: its ring would touch your field only across a cliff or a ramp.
+zh 齿轮只在同一高度的地面上啮合：它的齿圈只能隔着悬崖或斜坡碰到你的齿轮场。

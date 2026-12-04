@@ -1,0 +1,34 @@
+# Simplified Chinese for tools/i18n/90_gear_links.txt (see docs/more_languages.md)
+
+> LINKS BY SHAFT
+zh 传动轴联动
+
+> SHAFT LINKS
+zh 传动轴联动
+
+> SHAFT WAITS
+zh 传动轴等待中
+
+> LINK BROKEN
+zh 联动中断
+
+> LINKED +%d%%
+zh 已联动 +%d%%
+
+> JOINS %d TOWERS +%d%%
+zh 连接 %d 座钟楼 +%d%%
+
+> +%d%% · %d TOWERS LINKED
+zh +%d%% · %d 座钟楼已联动
+
+> 1 TOWER: LINK ANOTHER FOR +%d%%
+zh 1 座钟楼：再联动一座可 +%d%%
+
+> LINKED +%d%%: %d Clocktowers in its gear network
+zh 已联动 +%d%%：其齿轮网络中有 %d 座钟楼
+
+> LINKED CLOCKTOWERS: %d Clocktowers in one gear network: everything in it works %d%% faster (at most %d%%).
+zh 钟楼联动：%d 座钟楼处于同一齿轮网络：其中一切运转加快 %d%%（最多 %d%%）。
+
+> LINKED CLOCKTOWERS: link this gear network to another Clocktower's (a chain of rings, or a shaft down a cliff) and everything in it works %d%% faster.
+zh 钟楼联动：将此齿轮网络与另一座钟楼的网络相连（一串齿环，或沿悬崖而下的传动轴），其中一切运转加快 %d%%。
