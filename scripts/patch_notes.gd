@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.352", "items": [
+		"New language: Russian (Русский), the whole game: menus, the HUD, help, the campaign, the tutorial and these patch notes. Pick it from the language box in the top-right corner of the main menu. Russian titles use the Cormorant SC font. The patch notes are now shown in Chinese too (they stayed in English before).",
+	]},
 	{"v": "0.38.351", "items": [
 		"New language: Simplified Chinese (简体中文), the whole game: menus, the HUD, help, the campaign, the tutorial and these patch notes. The language buttons are now one box in the top-right corner of the main menu (and in Settings): it shows your language's flag; tap it for the list of every language. Chinese text uses the Noto Sans SC font.",
 	]},
@@ -2952,6 +2955,9 @@ static func items(entry: Dictionary) -> Array:
 			tr = PatchPt.N
 		"es":
 			tr = PatchEs.N
+		_:
+			# (every other language: scripts/lang/patch_<code>.gd, if there is one; lang-ru: zh and ru were never read)
+			tr = Loc.lang_const(Loc.lang, "patch", "N")
 	if not tr.has(entry["v"]):
 		return en
 	var out: Array = []
