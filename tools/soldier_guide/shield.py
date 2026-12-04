@@ -1,4 +1,5 @@
-"""Clock Soldier SHIELD FORWARD (docs/clock_soldier_shield.md): the stance's idle and walk strips, built in code from the
+"""RETIRED (0.38.356: both strips are ChatGPT paintings, tools/import_clock_soldier_guard.py; this writes only the guides).
+Clock Soldier SHIELD FORWARD (docs/clock_soldier_shield.md): the stance's idle and walk strips, built in code from the
 game's own painted strips (assets/units/clock_soldier/idle_<d>.png, walk_<d>.png) until ChatGPT paints them.
 The walk since 0.33.26 is the owner's ChatGPT walk (tools/import_clock_soldier.py): its arm and shield swing frame by frame,
 so the fixed wipe ellipses below no longer fit it; the guard walk is still built from the OLD code-legged walk, kept in
@@ -145,8 +146,7 @@ def main():
             sheet = Image.new('RGBA', (CW * len(outs), CH), (0, 0, 0, 0))
             for i, o in enumerate(outs):
                 sheet.alpha_composite(o, (i * CW, 0))
-            if anim == 'guard_walk':     # (the standing guard is ChatGPT's since 0.38.355: tools/import_clock_soldier_guard.py)
-                sheet.save(D + '%s_%s.png' % (anim, d))
+            pass    # RETIRED 0.38.356: guard and guard_walk are ChatGPT's (tools/import_clock_soldier_guard.py); nothing written
             row += outs
         guide_rows.append(row)
     n = max(len(r) for r in guide_rows)

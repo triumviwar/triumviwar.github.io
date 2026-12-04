@@ -1,7 +1,9 @@
 """Import the Clock Soldier's SHIELD FORWARD guard (docs/clock_soldier_shield.md), painted by ChatGPT one view at a time
 (art/redraws/clock_soldier_guard_<d>_chatgpt.png: one row of 4 breathing frames on navy RGB 0,22,48, the cap pure red,
-the body already brass) into assets/units/clock_soldier/guard_<d>.png (4 frames, the unit's cell 78 x 66, anchor 39, 56:
-scripts/cw_art.gd SHEETS), replacing the code-built guard of tools/soldier_guide/shield.py (which still builds guard_walk).
+the body already brass) into assets/units/clock_soldier/guard_<d>.png (4 frames) and, from the walk sheets
+(art/redraws/clock_soldier_guard_walk_<d>_chatgpt.png, 6 frames, 0.38.356), guard_walk_<d>.png (6 frames; height and feet
+line from the game's walk_<d>, the cap over the idle's), all the unit's cell 78 x 66, anchor 39, 56:
+scripts/cw_art.gd SHEETS), replacing the code-built guard of tools/soldier_guide/shield.py (retired).
 
 Per view: key out the navy and cut the 4 frames (import_clock_soldier.keyed_cells), shrink them all by one scale so their
 median height is the game's idle_<d> height (cap to soles), then put each frame with its FEET on the idle's feet line and
@@ -17,6 +19,7 @@ import cw_palette
 import import_clock_soldier as ics
 
 SRC = 'art/redraws/clock_soldier_guard_%s_chatgpt.png'
+WALK_SRC = 'art/redraws/clock_soldier_guard_walk_%s_chatgpt.png'   # (the walking guard: 6 frames, 0.38.356)
 DST = 'assets/units/clock_soldier/'
 CW, CH = 78, 66
 DIRS = ['s', 'se', 'e', 'ne', 'n', 'sw', 'w', 'nw']
@@ -27,9 +30,9 @@ def key_red(c):
     return (c[..., 3] > 0) & (g < 40) & (b < 40) & (r >= 60)
 
 
-def game_ref(d):
-    """The game idle's first frame: (median height, feet line, cap x)."""
-    a = np.array(Image.open(DST + 'idle_%s.png' % d).convert('RGBA'))
+def game_ref(d, anim='idle'):
+    """The game strip's frames: (median height, first frame's feet line, first frame's cap x)."""
+    a = np.array(Image.open(DST + '%s_%s.png' % (anim, d)).convert('RGBA'))
     hs = []
     for i in range(a.shape[1] // CW):
         f = a[:, i * CW:(i + 1) * CW]
@@ -50,13 +53,15 @@ def cap_x(o):
     return float(np.nonzero(red)[1].mean())
 
 
-def one(d):
-    cells = ics.keyed_cells(SRC % d, 4, 1)
-    fl = [cells[(0, c)] for c in range(4) if (cells[(0, c)][..., 3] > 0).any()]
-    assert len(fl) == 4, 'guard %s: %d frames' % (d, len(fl))
-    h, feet, cx = game_ref(d)
+def one(d, walk=False):
+    n = 6 if walk else 4
+    cells = ics.keyed_cells((WALK_SRC if walk else SRC) % d, n, 1)
+    fl = [cells[(0, c)] for c in range(n) if (cells[(0, c)][..., 3] > 0).any()]
+    assert len(fl) == n, 'guard %s: %d frames' % (d, len(fl))
+    h, feet, _ = game_ref(d, 'walk' if walk else 'idle')
+    _, _, cx = game_ref(d)        # (the cap over the idle's cap: the guard and its walk stand in one place)
     k = h / float(np.median([ics.fig_h(o) for o in fl]))
-    strip = np.zeros((CH, CW * 4, 4), np.uint8)
+    strip = np.zeros((CH, CW * n, 4), np.uint8)
     for i, o in enumerate(fl):
         s = ics.shrink(o, k)
         ax, ay = cap_x(s), ics.bottom(s)
@@ -69,10 +74,14 @@ def one(d):
             print('guard %s frame %d: %d px off the cell' % (d, i, (~ok).sum()))
         cell[ty[ok], tx[ok]] = s[ys[ok], xs[ok]]
         strip[:, i * CW:(i + 1) * CW] = cw_palette.snap_team(cell)
-    Image.fromarray(strip, 'RGBA').save(DST + 'guard_%s.png' % d)
-    print('guard %s: x%.3f, height %.0f' % (d, k, h))
+    name = ('guard_walk_%s' if walk else 'guard_%s') % d
+    Image.fromarray(strip, 'RGBA').save(DST + name + '.png')
+    print('%s: x%.3f, height %.0f' % (name, k, h))
 
 
 if __name__ == '__main__':
-    for d in sys.argv[1:] or DIRS:
+    args = [a for a in sys.argv[1:] if a != '--idle-only']
+    for d in args or DIRS:
         one(d)
+        if '--idle-only' not in sys.argv:
+            one(d, True)
