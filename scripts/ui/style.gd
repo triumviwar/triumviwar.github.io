@@ -51,18 +51,60 @@ static func _with_symbols(f: Font) -> void:
 		f.fallbacks = fb
 
 
-## Chinese (and later Japanese / Korean) characters: Noto Sans CJK SC cut down to the characters the translations use
+## Chinese, Japanese and Korean characters: Noto Sans CJK SC cut down to the characters the translations use
 ## (assets/fonts/CJKFallback-*.otf, made by tools/make_cjk_font.py: rerun it when the translations change), after the
 ## symbols. Every game font is one of these three, so the CJK text shows everywhere (more-languages, 0.38.350).
+## LOCAL FORMS (lang-ja, 0.38.352): while a language with its own glyph forms is on (Japanese: 直 骨 角 ...), its file
+## assets/fonts/CJKFallback-<code>-<Weight>.otf (only the characters drawn differently from Chinese) goes in front of
+## the SC one; set_cjk_lang (called by Loc.set_lang) swaps it when the language changes.
+static var _cjk_lang := ""
+static var _cjk_fonts: Array = []          # [font, bold] of every font given the CJK fallback
+static var _cjk_loaded := {}               # path -> Font (the CJK fallback files loaded so far)
+
+
+static func _cjk_file(path: String) -> Font:
+	if not _cjk_loaded.has(path):
+		_cjk_loaded[path] = load(path) if ResourceLoader.exists(path) else null
+	return _cjk_loaded[path]
+
+
+static func _cjk_chain(bold: bool) -> Array:
+	var w := "Bold" if bold else "Regular"
+	var out := []
+	if _cjk_lang != "":
+		var loc := _cjk_file("res://assets/fonts/CJKFallback-%s-%s.otf" % [_cjk_lang, w])
+		if loc != null:
+			out.append(loc)
+	var sc := _cjk_file("res://assets/fonts/CJKFallback-%s.otf" % w)
+	if sc != null:
+		out.append(sc)
+	return out
+
+
 static func _with_cjk(f: Font, bold: bool) -> void:
-	var path := "res://assets/fonts/CJKFallback-%s.otf" % ("Bold" if bold else "Regular")
-	if f == null or not ResourceLoader.exists(path):
+	if f == null:
 		return
-	var cjk: Font = load(path)
-	if cjk != null and not f.fallbacks.has(cjk):
-		var fb := f.fallbacks.duplicate()
-		fb.append(cjk)
+	_cjk_fonts.append([f, bold])
+	_apply_cjk(f, bold)
+
+
+static func _apply_cjk(f: Font, bold: bool) -> void:
+	var fb: Array[Font] = []
+	for x: Font in f.fallbacks:
+		if not _cjk_loaded.values().has(x):
+			fb.append(x)
+	fb.append_array(_cjk_chain(bold))
+	if fb != f.fallbacks:
 		f.fallbacks = fb
+
+
+## The language whose own CJK glyph forms come first ("" or a language without a local-forms file: Chinese forms).
+static func set_cjk_lang(code: String) -> void:
+	if code == _cjk_lang:
+		return
+	_cjk_lang = code
+	for e: Array in _cjk_fonts:
+		_apply_cjk(e[0], e[1])
 
 
 static func body_font() -> Font:

@@ -8,3 +8,7 @@ CJKFallback-Regular.otf / CJKFallback-Bold.otf (more-languages, 0.38.350): Noto 
 SIL Open Font License 1.1 (OFL.txt; Reserved Font Name "Source"), from the fonts-noto-cjk package; the fallback for
 Chinese (later Japanese and Korean) on every game font, cut down to the characters the translations use by
 tools/make_cjk_font.py (rerun it after the translations change, else new characters show as boxes).
+CJKFallback-ja-Regular.otf / CJKFallback-ja-Bold.otf (lang-ja, 0.38.352): Noto Sans CJK JP (c) Adobe and Google,
+SIL Open Font License 1.1 (OFL.txt; Reserved Font Name "Source"), from the fonts-noto-cjk package; only the characters
+of the Japanese translation whose Japanese glyph differs from the Chinese one (about 980), put in front of the SC
+fallback while Japanese is on (UiStyle.set_cjk_lang). Made by tools/make_cjk_font.py (LOCAL_FACES).

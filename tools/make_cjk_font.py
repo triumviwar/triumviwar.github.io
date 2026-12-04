@@ -9,7 +9,13 @@ ko when they exist) and in the scripts (the language list's own names), plus CJK
 RERUN after the translations change (a character not in the subset shows as a box):
     python3 tools/make_cjk_font.py        (then let Godot import: godot --headless --import)
 Source: the system's Noto Sans CJK (fonts-noto-cjk: /usr/share/fonts/opentype/noto/NotoSansCJK-*.ttc, face SC);
-NOTO_CJK_DIR=<dir> to point elsewhere. Needs fontTools (pyftsubset)."""
+NOTO_CJK_DIR=<dir> to point elsewhere. Needs fontTools (pyftsubset).
+
+LOCAL FORMS (lang-ja, 0.38.352): some characters are written differently in Japanese (and Korean) than in Chinese
+(直 骨 角 今 ...). For each language in LOCAL_FACES the script also writes assets/fonts/CJKFallback-<code>-<Weight>.otf:
+that language's own Noto face (JP, KR) cut down to ONLY the characters of its translations whose glyph differs from
+the SC face (a few hundred, small files). UiStyle puts it in front of the SC fallback while that language is on
+(UiStyle.set_cjk_lang, called by Loc.set_lang); every other character falls through to the SC file, the same glyph."""
 import glob, os, subprocess, sys, tempfile
 from fontTools.ttLib import TTCollection
 
@@ -17,6 +23,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.environ.get("NOTO_CJK_DIR", "/usr/share/fonts/opentype/noto")
 CJK_LANGS = ["zh", "ja", "ko"]
 FACE = "Noto Sans CJK SC"
+# A language that needs its own glyph forms: code -> the Noto Sans CJK face (one entry a line, other jobs add theirs).
+LOCAL_FACES = {
+    "ja": "Noto Sans CJK JP",
+}
 
 
 def is_cjk(cp):
@@ -38,6 +48,46 @@ def chars():
     return cs, files
 
 
+def lang_chars(code):
+    """The CJK characters of one language's generated files."""
+    cs = set()
+    for f in glob.glob(os.path.join(ROOT, "scripts", "lang", "*_%s.gd" % code)):
+        for ch in open(f, encoding="utf-8").read():
+            if is_cjk(ord(ch)):
+                cs.add(ord(ch))
+    return cs
+
+
+def face_of(coll, name):
+    face = [f for f in coll.fonts if f["name"].getDebugName(1) == name]
+    return face[0] if face else None
+
+
+def local_forms(tmp):
+    """CJKFallback-<code>-<Weight>.otf: the characters of <code> whose glyph in its own face differs from SC's."""
+    for code, fname in sorted(LOCAL_FACES.items()):
+        want = lang_chars(code)
+        if not want:
+            continue
+        for weight in ("Regular", "Bold"):
+            coll = TTCollection(os.path.join(SRC, "NotoSansCJK-%s.ttc" % weight))
+            sc, loc = face_of(coll, FACE), face_of(coll, fname)
+            if loc is None:
+                sys.exit("no %s in NotoSansCJK-%s.ttc" % (fname, weight))
+            scm, lcm = sc.getBestCmap(), loc.getBestCmap()
+            diff = sorted(c for c in want if c in lcm and scm.get(c) != lcm[c])
+            uni = os.path.join(tmp, "u_%s.txt" % code)
+            open(uni, "w").write(",".join("U+%04X" % c for c in diff))
+            whole = os.path.join(tmp, "%s-%s.otf" % (code, weight))
+            loc.save(whole)
+            out = os.path.join(ROOT, "assets", "fonts", "CJKFallback-%s-%s.otf" % (code, weight))
+            subprocess.check_call(["pyftsubset", whole, "--unicodes-file=" + uni, "--output-file=" + out,
+                                   "--no-hinting", "--layout-features=vert,vrt2,ccmp",
+                                   "--name-IDs=0,1,2,3,4,5,6,13,14", "--name-languages=*", "--drop-tables+=VORG,DSIG"])
+            print("%s: %d characters with %s forms, %.0f KB" % (os.path.relpath(out, ROOT), len(diff), code,
+                                                                os.path.getsize(out) / 1024.0))
+
+
 def main():
     cs, files = chars()
     print("%d characters from %s" % (len(cs), ", ".join(os.path.relpath(f, ROOT) for f in files)))
@@ -57,6 +107,7 @@ def main():
                                    "--no-hinting", "--layout-features=vert,vrt2,locl,ccmp",
                                    "--name-IDs=0,1,2,3,4,5,6,13,14", "--name-languages=*", "--drop-tables+=VORG,DSIG"])
             print("%s: %.0f KB" % (os.path.relpath(out, ROOT), os.path.getsize(out) / 1024.0))
+        local_forms(tmp)
 
 
 if __name__ == "__main__":

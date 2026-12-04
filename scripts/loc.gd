@@ -78,6 +78,7 @@ static func set_lang(code: String) -> void:
 			if _trans == null:
 				_trans = tr
 	TranslationServer.set_locale(LOCALE[code])
+	UiStyle.set_cjk_lang(code)      # (Japanese glyph forms in front of the Chinese ones: lang-ja)
 
 
 static func _build_patterns() -> void:

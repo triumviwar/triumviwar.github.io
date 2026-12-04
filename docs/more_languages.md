@@ -115,6 +115,56 @@ by the browser; a code-only update does not download them again. **Rerun the scr
    the campaign's dialogue (whose English is a placeholder anyway).
 9. Voices stay English (owner, 2026-11-29: text only).
 
+## Japanese (job lang-ja, 0.38.352)
+
+**Japanese (`ja`, 日本語, locale `ja_JP`, no plural endings), complete**: all 8,523 unique texts (11,542 entries with
+the upper-case twins: menus, HUD, Defs, help, editor, tutorial, campaign, war map) in `tools/i18n/ja/` and all 807
+versions of the patch notes in `tools/i18n/ja/patch.txt`. Made like zh: the texts cut into 23 chunks and the patch
+notes into 19 (about 25,000 English characters each), translated in parallel against one glossary
+(`tools/i18n/glossary_ja.txt`), each chunk checked by machine (every text, placeholders in order, line breaks), merged.
+
+Writing rules (in the glossary): buttons and labels short noun phrases; tooltips, help, tutorial and patch notes in
+です・ます; the story in the speaker's voice (the King and the priests formal); full-width punctuation 、。「」, the
+katakana middle dot in foreign names. The main names:
+
+| | | | |
+|---|---|---|---|
+| The Crown | 王冠 | Musketeer | マスケット兵 |
+| The Clockwork | 時計仕掛け | Field Cannon | 野戦砲 |
+| The Brood | 巣群 | Town Hall | 市庁舎 |
+| gold / powder / saltpetre | 金 / 火薬 / 硝石 | Clock Soldier | 時計兵 |
+| cogs / brass / Tension | 歯車 / 真鍮 / 張力 | Winder | ねじ巻き |
+| supply | 補給 | Clocktower / Mainspring | 時計塔 / 主ゼンマイ |
+| food / spoils / swamp | 食料 / 屍肉 / 沼地 | Brood Mother / Queen | 巣母 / 女王 |
+| Raptors / Spitters | ラプター / スピッター | Rootmaw | 根顎獣 |
+| Sire / Challenger | 父獣 / 挑戦獣 | Prepared Charges | 早合 |
+| the King | 国王（コンスタンティヌス4世） | Father Tomasz | トマシュ神父 |
+| Meister Hollweg | ホルヴェーク親方 | Lindqvist / Valadares | リンドクヴィスト / ヴァラダレス |
+
+**The font: Japanese glyph forms.** Many kanji are drawn differently in Japan and China (直 骨 角 今 ...); the SC font
+would show them in the Chinese form. `tools/make_cjk_font.py` now also writes, for each language in its
+`LOCAL_FACES` table (`ja` -> Noto Sans CJK JP), `assets/fonts/CJKFallback-ja-Regular.otf` / `-Bold.otf`: only the
+characters of the Japanese translation whose glyph in the JP face differs from the SC face (about 980 kanji; kana are the same;
+216 KB each). `UiStyle.set_cjk_lang` (called by `Loc.set_lang`) puts that file in front of the SC fallback while
+Japanese is on and takes it out for every other language; all other characters fall through to the SC file, which has
+the same glyph. The SC file grew to about 1.3 MB each (the kanji Japanese uses that Chinese did not). The Korean job
+adds its line `"ko": "Noto Sans CJK KR"` to the same table; nothing else changes. Web: all four files are in `assets/`
+(the art pack, cached by the browser; docs/web_load.md).
+
+Pictures: `docs/shots/more_languages/ja_<pc|mobile>_*.jpg`.
+
+Claude's choices for Japanese (for the owner to confirm):
+
+1. **巣群 for the Brood** (kanji, read as "the nest swarm"), not a katakana "ブルード"; **時計仕掛け for the Clockwork**
+   (the plain word for clockwork), **王冠 for the Crown**.
+2. **Katakana for the creatures that have a natural loanword** (ラプター, スピッター, ブルート), kanji coinings for the
+   rest (根顎獣, 父獣, 挑戦獣, 巣母), so a Sire's line reads as one family (暴君父獣 / 毒父獣 / 嵐父獣).
+3. **早合 for Prepared Charges**: the real Japanese word for the period's paper cartridges.
+4. **Difficulty 易しい / 普通 / 難しい**, the HOLD command 固守, the natural expansion 第2拠点.
+5. Linnea is それ / その個体, never 彼女 (the owner: the Brood is an animal).
+6. Patch notes translated fully, older versions included. The translation was made by AI and has **not been read by
+   a native speaker**.
+
 ## Next
 
 fr, de, ru, ja, ko, it come from other jobs: each adds its folder, one line in `languages.gd` and, if missing, its
