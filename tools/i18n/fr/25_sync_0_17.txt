@@ -1,0 +1,120 @@
+> Tyrant Sire
+fr Géniteur tyran
+
+> A FATHER, open from the start: rooted on his nest beside the Brood Mother, he breathes on the eggs of his line (Raptors; Brutes from her stage 3) to fertilise them; an egg no father reaches in time hatches as a grub. Only one at a time. A terrible biter, but away from her no Raptors or Brutes are fathered.
+fr Un PÈRE, disponible dès le début : enraciné sur son nid près de la Mère de la Couvée, il souffle sur les œufs de sa lignée (Raptors ; Brutes dès son stade 3) pour les féconder ; un œuf qu'aucun père n'atteint à temps éclot en larve. Un seul à la fois. Un mordeur redoutable, mais loin d'elle, aucun Raptor ni Brute n'est fécondé.
+
+> Pick where it roots (a ghost on the grid, as a building's): it walks there and roots on that spot. Rooted it is a building: armour and a quarter less damage, its footprint blocks the way, it takes no move orders (UPROOT gets it up). A Rootmaw roots only on your swamp, its 8-tile circle clear of another's (the Mother's swamp holds 3, a rooted turtle's 2); a Mound Turtle gives 12 supply and swamp and can close a ramp; a father (the Tyrant Sire, the Venom Sire, the Storm Sire, who lands) nests within %d tiles of the Mother. No rooted creature attacks.
+fr Choisissez où il s'enracine (une silhouette sur la grille, comme pour un bâtiment) : il y va et s'enracine à cet endroit. Enraciné, c'est un bâtiment : armure et un quart de dégâts en moins, son emprise bloque le passage, il ne prend pas d'ordre de déplacement (DÉRACINER le relève). Une Gueule-racine ne s'enracine que sur votre marais, son cercle de 8 cases à l'écart de celui d'une autre (le marais de la Mère en tient 3, celui d'une tortue enracinée 2) ; une Tortue-tertre donne 12 de ravitaillement et du marais et peut fermer une rampe ; un père (le Géniteur tyran, le Géniteur venimeux, le Géniteur des tempêtes, qui se pose) niche à %d cases au plus de la Mère. Aucune créature enracinée n'attaque.
+
+> THE NEW BROOD (an experiment: pick "The Brood (new, experiment)" in the skirmish setup) has no buildings, only creatures. The Brood Mother is its heart: kill her and that side is out. Only she lays eggs, walking or rooted. Grubs carry food to her from the Rootmaws, swamp lizards that root on fresh ground on your swamp and drink it (the farther from her, the more a trip pays). A grub's BUILD (B) turns it into a Rootmaw, a Mound Turtle (supply and swamp; rooted 15 tiles or more from her it makes her lay faster) or a FATHER, each the father of a line of warriors (the Tyrant Sire: Raptors, and Brutes once she reaches stage 3; the Venom Sire: Spitters, and Mist Toads at her stage 3; the Storm Sire, a flyer, from her stage 2: Skywings at stage 3): rooted beside her, each fertilises the eggs of his line in his nest. Rooted creatures are the new Brood's buildings: armour, a footprint on the ground, a rally point, and they do not attack; UPROOT gets one up. GROW her, rooted, for more eggs and faster laying. From her stage 2 a young warrior MATURES into a Challenger, a young Sire (MATURE on its card: a Raptor into a Tyrant Challenger, a Spitter into a Venom Challenger). The fallen (HARVEST) and the creatures offered up (SACRIFICE) go to her as spoils.
+fr LA NOUVELLE COUVÉE (une expérience : choisissez « La Couvée (nouvelle, expérience) » dans la préparation d'escarmouche) n'a aucun bâtiment, seulement des créatures. La Mère de la Couvée est son cœur : tuez-la et ce camp est éliminé. Elle seule pond des œufs, en marche ou enracinée. Les larves lui portent la nourriture des Gueules-racines, des lézards de marais qui s'enracinent sur un terrain neuf de votre marais et le boivent (plus c'est loin d'elle, plus un trajet rapporte). CONSTRUIRE (B) change une larve en Gueule-racine, en Tortue-tertre (ravitaillement et marais ; enracinée à 15 cases ou plus d'elle, elle la fait pondre plus vite) ou en PÈRE, chacun père d'une lignée de guerriers (le Géniteur tyran : Raptors, et Brutes dès qu'elle atteint le stade 3 ; le Géniteur venimeux : Cracheurs, et Crapauds des brumes à son stade 3 ; le Géniteur des tempêtes, un volant, dès son stade 2 : Ailes-ciel au stade 3) : enraciné près d'elle, chacun féconde les œufs de sa lignée dans son nid. Les créatures enracinées sont les bâtiments de la nouvelle Couvée : armure, une emprise au sol, un point de ralliement, et elles n'attaquent pas ; DÉRACINER en relève une. GRANDIR, enracinée, lui donne plus d'œufs et une ponte plus rapide. Dès son stade 2, un jeune guerrier MÛRIT en Prétendant, un jeune Géniteur (MÛRIR sur sa carte : un Raptor en Prétendant tyran, un Cracheur en Prétendant venimeux). Les morts (RÉCOLTE) et les créatures offertes (SACRIFIER) lui reviennent en dépouilles.
+
+> YELLOW
+fr JAUNE
+
+> HUGE HORNED TANK. CHARGES IN, KNOCKS ENEMIES BACK AND BATTERS DOWN WALLS AND GATES.
+fr ÉNORME TANK À CORNES. CHARGE, REPOUSSE LES ENNEMIS ET ENFONCE MURS ET PORTES.
+
+> HUGE HORNED TANK: CHARGES IN, KNOCKS ENEMIES BACK AND BATTERS DOWN WALLS AND GATES.
+fr ÉNORME TANK À CORNES : CHARGE, REPOUSSE LES ENNEMIS ET ENFONCE MURS ET PORTES.
+
+> TYRANNOSAUR
+fr TYRANNOSAURE
+
+> Venom Sire
+fr Géniteur venimeux
+
+> Storm Sire
+fr Géniteur des tempêtes
+
+> Needs the Brood Mother at stage %d.
+fr Exige la Mère de la Couvée au stade %d.
+
+> Unlocks: %s.
+fr Débloque : %s.
+
+> (a grub's BUILD)
+fr (CONSTRUIRE d'une larve)
+
+> A FATHER, open from the start: rooted on his nest beside the Brood Mother, he fertilises the eggs of his line (Spitters from the start, Mist Toads from her stage 3). Uprooted he walks and SPITS venom from afar (on flyers too), a strong Spitter of his own. Only one at a time.
+fr Un PÈRE, disponible dès le début : enraciné sur son nid près de la Mère de la Couvée, il féconde les œufs de sa lignée (Cracheurs dès le début, Crapauds des brumes dès son stade 3). Déraciné, il marche et CRACHE du venin de loin (sur les volants aussi), un puissant Cracheur lui-même. Un seul à la fois.
+
+> A FLYING FATHER, unlocked when the Brood Mother reaches stage 2. Uprooted he flies and DIVES to bite, on the ground and in the air. ROOT: he lands on a nest beside her and fertilises the eggs of his line (Hatchlings, from her stage 2; they MATURE into Storm Challengers at her stage 3); landed he is a ground creature anything can hit. Only one at a time.
+fr Un PÈRE VOLANT, débloqué quand la Mère de la Couvée atteint le stade 2. Déraciné, il vole et PLONGE pour mordre, au sol et en l'air. S'ENRACINER : il se pose sur un nid près d'elle et féconde les œufs de sa lignée (Vouivreaux, dès son stade 2 ; ils MÛRISSENT en Prétendants des tempêtes à son stade 3) ; posé, c'est une créature au sol que tout peut toucher. Un seul à la fois.
+
+> Tyrant Challenger
+fr Prétendant tyran
+
+> Venom Challenger
+fr Prétendant venimeux
+
+> MATURE
+fr MÛRIR
+
+> Mature
+fr Mûrir
+
+> VENOM
+fr VENIN
+
+> A Raptor grown into a young Tyrant Sire: a medium all-round biter, tougher than a Raptor, lighter and faster than a Brute. Never laid: a Raptor MATURES into it (the Brood Mother at stage 2).
+fr Un Raptor devenu un jeune Géniteur tyran : un mordeur moyen polyvalent, plus résistant qu'un Raptor, plus léger et plus rapide qu'une Brute. Jamais pondu : un Raptor MÛRIT en lui (la Mère de la Couvée au stade 2).
+
+> A Spitter grown into a young Venom Sire: a heavier venom glob than a Spitter's, as far, that strips armour and splashes a little round its target; it reaches flyers too. Tougher and slower than a Spitter. Never laid: a Spitter MATURES into it (the Brood Mother at stage 2).
+fr Un Cracheur devenu un jeune Géniteur venimeux : un crachat de venin plus lourd que celui d'un Cracheur, aussi loin, qui retire de l'armure et éclabousse un peu autour de sa cible ; il atteint aussi les volants. Plus résistant et plus lent qu'un Cracheur. Jamais pondu : un Cracheur MÛRIT en lui (la Mère de la Couvée au stade 2).
+
+> A matured Raptor, a young Tyrant Sire: a medium all-round biter between the Raptor and the Brute.
+fr Un Raptor mûri, un jeune Géniteur tyran : un mordeur moyen polyvalent, entre le Raptor et la Brute.
+
+> A matured Spitter, a young Venom Sire: a heavier glob than a Spitter's, a little farther, with a small splash.
+fr Un Cracheur mûri, un jeune Géniteur venimeux : un crachat plus lourd que celui d'un Cracheur, un peu plus loin, avec une petite éclaboussure.
+
+> Each young unit selected grows into its mature form, one into one, as far as the food allows: it pays the mature form's price less its own share of its egg, moults %d s where it stands (it cannot move or fight), then it is the mature unit, its veterancy and wounds kept. Needs the Brood Mother at the mature form's stage.
+fr Chaque jeune unité choisie devient sa forme adulte, une pour une, tant que la nourriture suffit : elle paie le prix de la forme adulte moins sa propre part de son œuf, mue %d s sur place (elle ne peut ni bouger ni combattre), puis c'est l'unité adulte, avec son expérience et ses blessures. Exige la Mère de la Couvée au stade de la forme adulte.
+
+> %s into a %s: %s
+fr %s en %s : %s
+
+> They are all moulting.
+fr Ils sont tous en mue.
+
+> MOULTING into a %s: %d s left (it cannot move or fight).
+fr MUE en %s : %d s restantes (il ne peut ni bouger ni combattre).
+
+> Nothing to mature.
+fr Rien à faire mûrir.
+
+> It has no mature form.
+fr Il n'a pas de forme adulte.
+
+> It is already moulting.
+fr Il est déjà en mue.
+
+> It is held fast.
+fr Il est immobilisé.
+
+> Nothing selected can mature.
+fr Rien de ce qui est choisi ne peut mûrir.
+
+> A %s has matured.
+fr Un %s a mûri.
+
+> (MATURE a %s)
+fr (MÛRIR un %s)
+
+> Its venom strips 2 armour for %.1f s; ground units only.
+fr Son venin retire 2 d'armure pendant %.1f s ; unités au sol seulement.
+
+> Its venom strips 2 armour for %.1f s.
+fr Son venin retire 2 d'armure pendant %.1f s.
+
+> Half the blow splashes on enemies within %.1f tiles of its target.
+fr La moitié du coup éclabousse les ennemis à moins de %.1f cases de sa cible.
+
+> In the new Brood it grows into a %s (the Brood Mother at stage %d).
+fr Dans la nouvelle Couvée, il devient un %s (la Mère de la Couvée au stade %d).
+
+> Storm Challenger
+fr Prétendant des tempêtes
+

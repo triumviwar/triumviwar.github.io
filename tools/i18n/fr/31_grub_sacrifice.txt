@@ -1,0 +1,21 @@
+> %s. Four things make the Brood Mother lay faster, and they add up: her growth STAGE; every FATHER near her (as in some real lizards, the males' presence speeds the female's eggs: +%d%% each); every Mound Turtle rooted on NEW GROUND, %d tiles or more from her and from the other counted ones (their chimneys pump scent into the swamp water: she tastes new territory and lays more: +%d%% each, up to %d); and her VETERANCY: every harvest a grub brings her is 1 veterancy, +%d%% each, up to %d. Turtles at home give supply and swamp only.
+fr %s. Quatre choses font pondre la Mère de la Couvée plus vite, et elles s'additionnent : son STADE de croissance ; chaque GÉNITEUR près d'elle (comme chez certains vrais lézards, la présence des mâles accélère les œufs de la femelle : +%d%% chacun) ; chaque Tortue-tertre enracinée sur un NOUVEAU TERRAIN, à %d cases ou plus d'elle et des autres comptées (leurs cheminées pompent une odeur dans l'eau du marais : elle goûte un nouveau territoire et pond plus : +%d%% chacune, jusqu'à %d) ; et sa VÉTÉRANCE : chaque récolte qu'une larve lui apporte vaut 1 de vétérance, +%d%% chacune, jusqu'à %d. Les tortues près de la base ne donnent que ravitaillement et marais.
+
+> veterancy %d
+fr vétérance %d
+
+> VETERANCY %d · EGGS +%d%%
+fr VÉTÉRANCE %d · ŒUFS +%d%%
+
+> Her veterancy
+fr Sa vétérance
+
+> Every harvest a grub delivers to the Brood Mother (a body of either side, wrapped on the field) gives her 1 veterancy: she lays %d%% faster for each, up to %d (+%d%%). She has %d. It adds to her other levers.
+fr Chaque récolte qu'une larve livre à la Mère de la Couvée (un corps de n'importe quel camp, enveloppé sur le terrain) lui donne 1 de vétérance : elle pond %d%% plus vite pour chacune, jusqu'à %d (+%d%%). Elle en a %d. Cela s'ajoute à ses autres leviers.
+
+> Her laying is +%d%% from harvests.
+fr Sa ponte est à +%d%% grâce aux récoltes.
+
+> The grubs wrap every body nearby (friend or foe) in a cocoon and carry it to the Brood Mother as spoils (4 for each point of its supply, 2 for each kill it made); each harvest makes her lay 1% faster (up to 50%). Bodies rot after 2 minutes.
+fr Les larves enveloppent chaque corps proche (allié ou ennemi) dans un cocon et le portent à la Mère de la Couvée comme dépouilles (4 par point de ravitaillement, 2 par victime qu'il a faite) ; chaque récolte la fait pondre 1% plus vite (jusqu'à 50%). Les corps pourrissent après 2 minutes.
+

@@ -1,0 +1,36 @@
+> The machine's plain front-line soldier: a clock-hand sword and a pocket-watch-cover shield. Quick on its feet but light. SHIELD FORWARD (once SHIELD WALL is researched at the Light Works) raises the shield in front: slower, but tougher, and much tougher against shots from the front. Made at the Light Works.
+fr Le simple soldat de première ligne de la machine : une épée en aiguille d'horloge et un bouclier en couvercle de montre de poche. Vif mais léger. BOUCLIER EN AVANT (une fois MUR DE BOUCLIERS recherché à l'Atelier léger) lève le bouclier devant lui : plus lent, mais plus robuste, et bien plus contre les tirs de face. Produit à l'Atelier léger.
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Netters and Pendulums once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension; a Pendulum only while the Works runs on its BIG gear). It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+fr La caserne de l'Horlogerie : une longue halle qui assemble des Soldats-horloges sur une chaîne suspendue, et des Sauteurs, Rétiaires et Pendules une fois un Échappement en marche et l'anneau d'engrenages d'un Grand Ressort engrené avec le sien (ils coûtent de la Tension ; un Pendule seulement tant que l'Atelier tourne sur son GRAND engrenage). Il recherche MUR DE BOUCLIERS (le BOUCLIER EN AVANT des Soldats-horloges ; en Tension aussi). Doit rester lié au champ d'engrenages.
+
+> Shield Wall
+fr Mur de boucliers
+
+> SHIELD WALL
+fr MUR DE BOUCLIERS
+
+> Drilled to hold the shield in front: every Clock Soldier gets 10 more health and SHIELD FORWARD. Raised, it walks 40% slower and swings a little slower, but has 1 more armour and takes half the damage from shots coming from the front (a fifth less from blows from the front).
+fr Exercés à tenir le bouclier devant eux : chaque Soldat-horloge gagne 10 points de vie et BOUCLIER EN AVANT. Levé, il marche 40 % plus lentement et frappe un peu plus lentement, mais a 1 d'armure de plus et subit moitié moins de dégâts des tirs venant de face (un cinquième de moins des coups de face).
+
+> SHIELD FORWARD
+fr BOUCLIER EN AVANT
+
+> Shield forward
+fr Bouclier en avant
+
+> The Clock Soldiers raise their shields in front (%.1f s to switch, standing still): %d%% slower, +%d armour, %d%% less from shots and %d%% less from blows coming from the front; they still fight, a little slower. Nothing against blows from the side or behind, nor against splash. Press again to lower the shields.
+fr Les Soldats-horloges lèvent leur bouclier devant eux (%.1f s pour changer, à l'arrêt) : %d %% plus lents, +%d d'armure, %d %% de moins des tirs et %d %% de moins des coups venant de face ; ils combattent encore, un peu plus lentement. Rien contre les coups de côté ou de dos, ni contre les dégâts de zone. Appuyez de nouveau pour baisser les boucliers.
+
+> Research SHIELD WALL at a Light Works first.
+fr Recherchez d'abord MUR DE BOUCLIERS dans un Atelier léger.
+
+> Only Clock Soldiers.
+fr Soldats-horloges uniquement.
+
+> SHIELD FORWARD: raising the shield...
+fr BOUCLIER EN AVANT : le bouclier se lève...
+
+> SHIELD FORWARD: %d%% slower, armour %d, %d%% less from shots in front.
+fr BOUCLIER EN AVANT : %d %% plus lent, armure %d, %d %% de moins des tirs de face.
+

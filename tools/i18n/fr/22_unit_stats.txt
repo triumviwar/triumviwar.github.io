@@ -1,0 +1,441 @@
+> Melee attack
+fr Attaque au corps à corps
+
+> Ranged attack
+fr Attaque à distance
+
+> Area attack
+fr Attaque de zone
+
+> Attack speed
+fr Vitesse d'attaque
+
+> Damage a second
+fr Dégâts par seconde
+
+> Range
+fr Portée
+
+> Hits flyers
+fr Touche les volants
+
+> Sight
+fr Vue
+
+> Cannot attack now
+fr Ne peut pas attaquer pour l'instant
+
+> Cannot attack
+fr Ne peut pas attaquer
+
+> Health
+fr Santé
+
+> Speed
+fr Vitesse
+
+> Supply
+fr Ravitaillement
+
+> Bonus vs armoured
+fr Bonus contre blindés
+
+> Bonus vs buildings
+fr Bonus contre bâtiments
+
+> Bonus vs light
+fr Bonus contre légers
+
+> Bonus vs flyers
+fr Bonus contre volants
+
+> Bonus damage
+fr Dégâts bonus
+
+> Special attacks and abilities
+fr Attaques spéciales et capacités
+
+> air
+fr air
+
+> buildings
+fr bâtiments
+
+> %d damage a screw · every %.1f s · %.1f a second
+fr %d dégâts par vis · toutes les %.1f s · %.1f par seconde
+
+> Big screws at ground and air alike. SMALL gear: quick light screws; BIG gear: slow heavy ones, better against armour.
+fr De grosses vis contre le sol comme contre l'air. PETIT engrenage : vis légères et rapides ; GRAND engrenage : lourdes et lentes, meilleures contre l'armure.
+
+> %.1f tiles
+fr %.1f cases
+
+> It can hit flyers.
+fr Il peut toucher les volants.
+
+> %d tiles
+fr %d cases
+
+> How far it sees.
+fr Jusqu'où il voit.
+
+> %s: reload x%.2f
+fr %s : rechargement x%.2f
+
+> a Dragoon on foot: reload x%.1f
+fr un Dragon à pied : rechargement x%.1f
+
+> Prepared Charges: reload x%.1f
+fr Cartouches préparées : rechargement x%.1f
+
+> OVERLOADED: reload x%.2f
+fr SURCHARGÉ : rechargement x%.2f
+
+> SHIELD FORWARD: reload x%.2f
+fr BOUCLIER EN AVANT : rechargement x%.2f
+
+> veterancy +%d%% (%d kills)
+fr expérience +%d%% (%d victimes)
+
+> wound %d%%: x%.2f
+fr remonté %d%% : x%.2f
+
+> OVERLOADED x%.1f
+fr SURCHARGÉ x%.1f
+
+> OVERCHARGED x%.2f
+fr SURTENDU x%.2f
+
+> %s damage a hit
+fr %s dégâts par coup
+
+> trained: %s
+fr à la formation : %s
+
+> Now: %s.
+fr Maintenant : %s.
+
+> Hits: %s.
+fr Touche : %s.
+
+> ROOTED
+fr ENRACINÉ
+
+> When it fights: %s damage a hit, every %.1f s (%.1f a second), %.1f tiles.
+fr Au combat : %s dégâts par coup, toutes les %.1f s (%.1f par seconde), %.1f cases.
+
+> Aim %.2f s + blow %.2f s + reload %.2f s: %.2f attacks a second.
+fr Visée %.2f s + coup %.2f s + rechargement %.2f s : %.2f attaques par seconde.
+
+> One attack every %.1f s
+fr Une attaque toutes les %.1f s
+
+> trained: %.1f s
+fr à la formation : %.1f s
+
+> DPS %s
+fr DPS %s
+
+> %.1f damage a second
+fr %.1f dégâts par seconde
+
+> Damage a hit / time between attacks, on one target with no armour (armour takes its value off every hit).
+fr Dégâts par coup / temps entre deux attaques, sur une cible sans armure (l'armure retire sa valeur à chaque coup).
+
+> Every enemy in its blow takes this.
+fr Chaque ennemi pris dans le coup subit cela.
+
+> Nothing closer than %.1f tiles.
+fr Rien à moins de %.1f cases.
+
+> Gunner's Quadrant: +%.1f tiles.
+fr Quart de cercle : +%.1f cases.
+
+> Melee: it must close in.
+fr Corps à corps : il doit approcher.
+
+> %.1f tiles (%d px)
+fr %.1f cases (%d px)
+
+> Canister only: round shot cannot hit flyers.
+fr Mitraille seulement : le boulet ne touche pas les volants.
+
+> No weapon.
+fr Aucune arme.
+
+> No weapon: he heals.
+fr Aucune arme : il soigne.
+
+> Trained: %d.
+fr À la formation : %d.
+
+> %d px a second (a tile is %d px).
+fr %d px par seconde (une case fait %d px).
+
+> SHIELD FORWARD: x%.1f.
+fr BOUCLIER EN AVANT : x%.1f.
+
+> Rooted: it cannot move.
+fr Enraciné : il ne peut pas bouger.
+
+> Uprooted: %.1f tiles a second.
+fr Déraciné : %.1f cases par seconde.
+
+> %.1f tiles a second
+fr %.1f cases par seconde
+
+> Rooted, it gives %d supply.
+fr Enraciné, il donne %d de ravitaillement.
+
+> She gives %d supply.
+fr Elle donne %d de ravitaillement.
+
+> %d hatch from one egg: the numbers are for each one.
+fr %d éclosent d'un œuf : les chiffres valent pour chacun.
+
+> Takes %d supply
+fr Prend %d de ravitaillement
+
+> Every hit loses this much damage (a hit always does at least 1).
+fr Chaque coup perd autant de dégâts (un coup fait toujours au moins 1).
+
+> Rooted: +%d armour, then a quarter less damage.
+fr Enraciné : +%d d'armure, puis un quart de dégâts en moins.
+
+> Armour %s
+fr Armure %s
+
+> Armour refit +%d
+fr Cuirasse +%d
+
+> rooted +%d, and it takes %d%% of each hit
+fr enraciné +%d, et il subit %d%% de chaque coup
+
+> SHIELD FORWARD +%d, half from shots in front
+fr BOUCLIER EN AVANT +%d, moitié moins des tirs de face
+
+> acid -2
+fr acide -2
+
+> x%s damage against armoured units
+fr dégâts x%s contre les unités blindées
+
+> x%s damage against buildings
+fr dégâts x%s contre les bâtiments
+
+> x%s light
+fr x%s légers
+
+> x%s damage against light units
+fr dégâts x%s contre les unités légères
+
+> x%s damage against flyers
+fr dégâts x%s contre les volants
+
+> x%s against %s
+fr x%s contre %s
+
+> A musket ball at one enemy, ground or air.
+fr Une balle de mousquet sur un ennemi, au sol ou en l'air.
+
+> He gets off his horse to fire, and back on to move.
+fr Il descend de cheval pour tirer, et remonte pour bouger.
+
+> The sabre.
+fr Le sabre.
+
+> Round shot: the ball goes on through the line behind where it lands, with a little splash.
+fr Boulet : il traverse la ligne derrière son point d'impact, avec un petit éclat.
+
+> A shell lobbed high over men and walls: it bursts where it lands, friends too.
+fr Un obus tiré haut par-dessus hommes et murs : il éclate où il tombe, alliés compris.
+
+> A big spit blob that splashes a whole area.
+fr Un gros crachat qui éclabousse toute une zone.
+
+> Scalding steam: everything in front of it.
+fr Vapeur brûlante : tout ce qui est devant lui.
+
+> Each blow cuts EVERY enemy on the ground in the arc in front of it.
+fr Chaque coup tranche TOUS les ennemis au sol dans l'arc devant lui.
+
+> A giant screw bolt in a straight line.
+fr Une vis géante en ligne droite.
+
+> A weighted chain net at one enemy unit.
+fr Un filet de chaînes lesté sur une unité ennemie.
+
+> Up close (and when his powder runs dry): %s damage every %.1f s; x2 against cannons, x1.5 against Cuirassiers. Not at flyers.
+fr De près (et quand il n'a plus de poudre) : %s dégâts toutes les %.1f s ; x2 contre les canons, x1.5 contre les Cuirassiers. Pas contre les volants.
+
+> Carries %d shots (%d with the Shot Pouch); refills near a Mill, Barracks, Town Hall or Powder Wagon.
+fr Porte %d coups (%d avec la Giberne) ; se recharge près d'un Moulin, d'une Caserne, d'un Hôtel de ville ou d'un Chariot à poudre.
+
+> One loaded shot: %d damage at %.1f tiles, ground units only. He reloads on foot (%d s).
+fr Un coup chargé : %d dégâts à %.1f cases, unités au sol seulement. Il recharge à pied (%d s).
+
+> After about %d s at the gallop his next blow hits x%d and throws the enemy back.
+fr Après environ %d s au galop, son coup suivant frappe x%d et repousse l'ennemi.
+
+> (Needs the Cavalry Charge at the Armoury.)
+fr (Exige la Charge de cavalerie à l'Armurerie.)
+
+> He strikes in passing, on the move.
+fr Il frappe au passage, en mouvement.
+
+> Close range: %d damage to everything in a cone up to %.1f tiles, every %.1f s; x%s against light units; also hits flyers.
+fr Courte portée : %d dégâts à tout ce qui est dans un cône jusqu'à %.1f cases, toutes les %.1f s ; x%s contre les unités légères ; touche aussi les volants.
+
+> It fires only set up (%.1f s); limbered, the horse tows it.
+fr Il ne tire qu'en batterie (%.1f s) ; attelé, le cheval le tire.
+
+> Bursts over %.1f tiles round where it lands; friends are hurt too.
+fr Éclate sur %.1f cases autour du point d'impact ; les alliés sont touchés aussi.
+
+> It fires only deployed (%.1f s).
+fr Il ne tire que déployé (%.1f s).
+
+> Its acid burns and strips 2 armour for %d s.
+fr Son acide brûle et retire 2 d'armure pendant %d s.
+
+> Every blow throws the enemy back.
+fr Chaque coup repousse l'ennemi.
+
+> She fires only rooted; walking she cannot attack.
+fr Elle ne tire qu'enracinée ; en marche, elle ne peut pas attaquer.
+
+> Spell: a cloud that heals the Brood (%d spoils, every %d s).
+fr Sort : un nuage qui soigne la Couvée (%d dépouilles, toutes les %d s).
+
+> Every spit uses %d gas; out of gas it deflates and cannot attack.
+fr Chaque crachat use %d de gaz ; sans gaz, il se dégonfle et ne peut pas attaquer.
+
+> It bursts as an acid bomb (up to %d damage and a cloud), and is used up.
+fr Il éclate en bombe d'acide (jusqu'à %d dégâts et un nuage), et disparaît.
+
+> Flying it hits only flyers; LANDED it bites ground units (and anything can hit it).
+fr En vol, il ne touche que les volants ; POSÉ, il mord les unités au sol (et tout peut le toucher).
+
+> Spell (%d energy): shots from or into the fog miss half the time.
+fr Sort (%d d'énergie) : les tirs depuis ou vers la brume ratent une fois sur deux.
+
+> Spell (%d energy): marks one enemy (a flyer too) for %d s, then drags it to the Toad; heavy units, the Brood Mother and the fathers are only staggered.
+fr Sort (%d d'énergie) : marque un ennemi (même volant) pendant %d s, puis le tire jusqu'au Crapaud ; les unités lourdes, la Mère de la Couvée et les pères sont seulement ébranlés.
+
+> Spell: stuns everything inside for %.1f s, friends too; no damage.
+fr Sort : étourdit tout ce qui est dedans pendant %.1f s, alliés compris ; aucun dégât.
+
+> Its saws spin up while it cuts: from %d%% to %d%% damage over %d s.
+fr Ses scies s'emballent pendant qu'il coupe : de %d%% à %d%% de dégâts en %d s.
+
+> Each blow bites %d enemies round its target too (%d%%).
+fr Chaque coup mord aussi %d ennemis autour de sa cible (%d%%).
+
+> Its bolt jumps to %d more enemy at %d%%.
+fr Son éclair saute sur %d ennemi de plus à %d%%.
+
+> A leap of up to %.1f tiles (it cannot shoot in the air).
+fr Un bond jusqu'à %.1f cases (il ne peut pas tirer en l'air).
+
+> On buildings it drops its weight: %d damage over a small area.
+fr Sur les bâtiments, il lâche son poids : %d dégâts sur une petite zone.
+
+> Caught, it cannot move or use abilities for %d s (it can still attack); a flyer comes down to the ground.
+fr Pris, il ne peut ni bouger ni utiliser de capacités pendant %d s (il peut encore attaquer) ; un volant tombe au sol.
+
+> The bolt goes on through: the next enemies in line take 50% and 30%.
+fr Le trait traverse : les ennemis suivants dans la ligne subissent 50% et 30%.
+
+> Each Winder aboard: +%d%% reload and speed.
+fr Chaque Remonteur à bord : +%d%% de rechargement et de vitesse.
+
+> Hits every enemy on the ground within %.1f tiles in a third of a circle.
+fr Touche tous les ennemis au sol à moins de %.1f cases, sur un tiers de cercle.
+
+> +%d armour, half damage from shots in front, slower.
+fr +%d d'armure, moitié moins de dégâts des tirs de face, plus lent.
+
+> (Needs SHIELD WALL at the Light Works.)
+fr (Exige MUR DE BOUCLIERS à l'Atelier léger.)
+
+> No weapon: it winds, mends and sweeps wrecks into cogs.
+fr Aucune arme : il remonte, répare et balaie les épaves en rouages.
+
+> Rooted: +%d armour, it takes %d%% of each hit, and it cannot attack.
+fr Enraciné : +%d d'armure, il subit %d%% de chaque coup et ne peut pas attaquer.
+
+> Its blows weaken to 70% as it runs down.
+fr Ses coups faiblissent jusqu'à 70% à mesure qu'il se met à plat.
+
+> Rooted: it cannot attack. UPROOT it to fight.
+fr Enraciné : il ne peut pas attaquer. DÉRACINEZ-le pour combattre.
+
+> Walking: she cannot attack. ROOT her to lob spit blobs.
+fr En marche : elle ne peut pas attaquer. ENRACINEZ-la pour lancer des crachats.
+
+> Landing or taking off: it cannot attack.
+fr À l'atterrissage ou au décollage : il ne peut pas attaquer.
+
+> Limbered: UNLIMBER to fire.
+fr Attelé : DÉTELER pour tirer.
+
+> Packed: DEPLOY to fire.
+fr Replié : DÉPLOYER pour tirer.
+
+> Packed: DEPLOY to fight.
+fr Replié : DÉPLOYER pour combattre.
+
+> POWDER
+fr POUDRE
+
+> PISTOL
+fr PISTOLET
+
+> RIDE BY
+fr AU PASSAGE
+
+> SHELL
+fr OBUS
+
+> ACID
+fr ACIDE
+
+> KNOCKBACK
+fr RECUL
+
+> GAS
+fr GAZ
+
+> BURST
+fr ÉCLATEMENT
+
+> SPINES / BITE
+fr ÉPINES / MORSURE
+
+> SPIN UP
+fr EMBALLEMENT
+
+> CLEAVE
+fr TAILLE
+
+> CHAIN
+fr CHAÎNE
+
+> BOMB
+fr BOMBE
+
+> NET
+fr FILET
+
+> PIERCE
+fr PERCÉE
+
+> CREW
+fr SERVANTS
+
+> WIND / MEND / SWEEP
+fr REMONTER / RÉPARER / BALAYER
+
+> WIND
+fr REMONTER
+

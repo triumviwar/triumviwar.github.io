@@ -1,0 +1,75 @@
+> The Brood Mother's eggs
+fr Les œufs de la Mère de la Couvée
+
+> %d eggs of %d
+fr %d œufs sur %d
+
+> next egg in %s
+fr prochain œuf dans %s
+
+> clutch full in %s
+fr ponte pleine dans %s
+
+> Laying x%.2f: %.1f eggs a minute, one every %.1f s.
+fr Ponte x%.2f : %.1f œufs par minute, un toutes les %.1f s.
+
+> The numbers over her: eggs she holds / her clutch's size, then the time to her next egg (tenths of a second under 10 s) and the time until her clutch is full, at her laying now.
+fr Les nombres au-dessus d'elle : œufs qu'elle porte / taille de sa ponte, puis le temps jusqu'à son prochain œuf (en dixièmes de seconde sous 10 s) et le temps jusqu'à ce que sa ponte soit pleine, à son rythme actuel.
+
+> stage %d: %d
+fr stade %d : %d
+
+> Her clutch holds %d at stage %d; GROW raises it (%s).
+fr Sa ponte contient %d au stade %d ; GRANDIR l'augmente (%s).
+
+> At stage 1 with no lever she lays one egg every %d s. Four levers make it faster:
+fr Au stade 1 sans levier, elle pond un œuf toutes les %d s. Quatre leviers l'accélèrent :
+
+> Her stage %d: x%.1f.
+fr Son stade %d : x%.1f.
+
+> Sires near her (within %d tiles), their pheromones: %s: +%d%%.
+fr Géniteurs près d'elle (à %d cases au plus), leurs phéromones : %s : +%d%%.
+
+> Sires near her: none (each Sire within %d tiles: +%d%%).
+fr Géniteurs près d'elle : aucun (chaque Géniteur à %d cases au plus : +%d%%).
+
+> Mound Turtles on new ground (%d tiles or more from her and from each other): %d of %d: +%d%%.
+fr Tortues-tertres sur un nouveau terrain (à %d cases ou plus d'elle et les unes des autres) : %d sur %d : +%d%%.
+
+> %d rooted nearer count for nothing.
+fr %d enracinées plus près ne comptent pas.
+
+> Her veterancy %d of %d (1 for each harvest a grub brings her): +%d%%.
+fr Sa vétérance %d sur %d (1 par récolte qu'une larve lui apporte) : +%d%%.
+
+> In all: x%.1f x (1 + %.2f) = x%.2f.
+fr En tout : x%.1f x (1 + %.2f) = x%.2f.
+
+> NOW: she is growing, and lays at half speed until she is done.
+fr EN CE MOMENT : elle grandit, et pond à mi-vitesse jusqu'à la fin.
+
+> NOW: her clutch is full: she lays again when an egg is used.
+fr EN CE MOMENT : sa ponte est pleine : elle pondra de nouveau quand un œuf sera utilisé.
+
+> NOW: the %s is researching: he fathers no eggs of his line meanwhile (her laying goes on).
+fr EN CE MOMENT : le %s fait une recherche : il ne féconde aucun œuf de sa lignée en attendant (elle continue de pondre).
+
+> Laying stops while she grows and while her clutch is full. A Sire who researches fathers no eggs of his line meanwhile; she keeps laying while she researches.
+fr La ponte s'arrête pendant qu'elle grandit et quand sa ponte est pleine. Un Géniteur en recherche ne féconde aucun œuf de sa lignée en attendant ; elle continue de pondre pendant sa propre recherche.
+
+> Grubs bringing her food
+fr Larves qui lui apportent la nourriture
+
+> %d grubs at work on %d Rootmaws and food piles, %d carrying food now
+fr %d larves au travail sur %d Gueules-racines et tas de nourriture, %d portant de la nourriture en ce moment
+
+> %d food stored
+fr %d nourriture en réserve
+
+> Grubs carry food from the Rootmaws and the food piles to the Brood Mother: she keeps it as the Brood's food, the green figure at the top. The farther a Rootmaw from her, the more a trip pays; each Rootmaw takes more grubs the farther it is. Select a Rootmaw (or rest the mouse on its GRUBS label) for its own numbers.
+fr Les larves portent la nourriture des Gueules-racines et des tas de nourriture à la Mère de la Couvée : elle la garde comme nourriture de la Couvée, le chiffre vert en haut. Plus une Gueule-racine est loin d'elle, plus un trajet rapporte ; chaque Gueule-racine accepte plus de larves si elle est loin. Sélectionnez une Gueule-racine (ou laissez la souris sur son étiquette LARVES) pour voir ses chiffres.
+
+> Eggs: %d/%d
+fr Œufs : %d/%d
+

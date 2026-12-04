@@ -1,0 +1,42 @@
+> This Town Hall already has its Farms (%d/%d). Build near another Town Hall.
+fr Cet Hôtel de ville a déjà ses Fermes (%d/%d). Construisez près d'un autre Hôtel de ville.
+
+> This Town Hall already has its Powder Mill (%d/%d). Build near another Town Hall.
+fr Cet Hôtel de ville a déjà son Moulin à poudre (%d/%d). Construisez près d'un autre Hôtel de ville.
+
+> This Clocktower already has its Cog Presses (%d/%d). Build near another Clocktower.
+fr Ce Beffroi a déjà ses Presses à rouages (%d/%d). Construisez près d'un autre Beffroi.
+
+> This Clocktower already has its Mainspring (%d/%d). Build near another Clocktower.
+fr Ce Beffroi a déjà son Grand Ressort (%d/%d). Construisez près d'un autre Beffroi.
+
+> This %s already has its %s (%d/%d). Build near another %s.
+fr Ce %s a déjà ses %s (%d/%d). Construisez près d'un autre %s.
+
+> %d per %s (each counts the ones nearest it)
+fr %d par %s (chacun compte ceux les plus proches de lui)
+
+> FARMS %d/%d
+fr FERMES %d/%d
+
+> POWDER MILL %d/%d
+fr MOULIN À POUDRE %d/%d
+
+> COG PRESSES %d/%d
+fr PRESSES À ROUAGES %d/%d
+
+> MAINSPRING %d/%d
+fr GRAND RESSORT %d/%d
+
+> Trains labourers. Right-click Labourers onto it to make them haulers: they lead horses to the Barracks and Foundry (with none free, a Foundry sends a gun crewman for its gun's horse) and carry powder kegs to the Wagons. Each Town Hall allows 2 Farms and 1 Powder Mill round it: each counts for its nearest Town Hall. Its farmland holds a reserve of gold (once the farms have drawn it out they pay nothing) and its ground a reserve of saltpetre for the Mill (spent, the Mill grinds at 15%). Expand to fresh land.
+fr Forme des ouvriers. Clic droit avec des Ouvriers dessus pour en faire des convoyeurs : ils mènent les chevaux à la Caserne et à la Fonderie (s'il n'y en a aucun de libre, la Fonderie envoie un servant chercher le cheval de sa pièce) et portent les barils de poudre aux Chariots. Chaque Hôtel de ville permet 2 Fermes et 1 Moulin à poudre autour de lui : chacun compte pour l'Hôtel de ville le plus proche. Ses terres gardent une réserve d'or (une fois épuisée par les fermes, elles ne rapportent plus rien) et son sol une réserve de salpêtre pour le Moulin (épuisée, le Moulin tourne à 15%). Étendez-vous sur des terres neuves.
+
+> Trains Labourers. Allows 2 Farms and 1 Powder Mill round it; its soil and saltpetre run out in time.
+fr Forme des Ouvriers. Permet 2 Fermes et 1 Moulin à poudre autour de lui ; sa terre et son salpêtre s'épuisent avec le temps.
+
+> Trains Labourers and haulers. Allows 2 Farms and 1 Powder Mill round it.
+fr Forme des Ouvriers et des convoyeurs. Permet 2 Fermes et 1 Moulin à poudre autour de lui.
+
+> The blueprint of the machine: builds Winders, takes in the cogs and unlocks the other buildings. Its gear ring is the biggest: every building must mesh with it, directly or through others, or it stops. Allows 2 Cog Presses and 1 Mainspring round it: each counts for its nearest Clocktower. Its ground holds 9,000 raw brass for its presses (spent, they yield nothing) and 1,320 SPRING LIFE for its Mainspring (it winds less as that runs down, 5% once spent). A new Clocktower brings fresh brass and spring life and starts its own gear field.
+fr Le plan de la machine : construit les Remonteurs, reçoit les rouages et débloque les autres bâtiments. Son anneau d'engrenages est le plus grand : chaque bâtiment doit s'engrener avec lui, directement ou par d'autres, sinon il s'arrête. Permet 2 Presses à rouages et 1 Grand Ressort autour de lui : chacun compte pour le Beffroi le plus proche. Son sol garde 9 000 de laiton brut pour ses presses (épuisé, elles ne rendent plus rien) et 1 320 de VIE DU RESSORT pour son Grand Ressort (il remonte moins à mesure qu'elle s'use, 5% une fois épuisée). Un nouveau Beffroi apporte du laiton et de la vie du ressort neufs et lance son propre champ d'engrenages.
+

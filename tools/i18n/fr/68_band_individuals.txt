@@ -1,0 +1,105 @@
+> A Drummer: an unarmed musician. His drum always gives your soldiers within 5 tiles +5% movement speed, and his DRUM SOLO +30% for 8 s (then 45 s before he can solo again). With a Fifer and a Piper standing close (each within the others' rings) they make a BAND: +8% each, solos +40% for 10 s, but three men in one spot. Two drummers' rings don't add up.
+fr Un Tambour : un musicien sans arme. Son tambour donne toujours à vos soldats à 5 cases +5% de vitesse de déplacement, et son SOLO DE TAMBOUR +30% pendant 8 s (puis 45 s avant un nouveau solo). Avec un Fifre et un Cornemuseur tout près (chacun dans le cercle des autres), ils forment une FANFARE : +8% chacun, solos +40% pendant 10 s, mais trois hommes au même endroit. Les cercles de deux tambours ne s'additionnent pas.
+
+> A Fifer: an unarmed musician. His fife always gives your soldiers within 5 tiles +5% reload speed (muskets, pistols, cannons, mortars), and his FIFE SOLO +30% for 8 s. With a Drummer and a Piper standing close they make a BAND: +8% each, solos +40% for 10 s. Alone beside a lone musician of another instrument he plays out of step: where their rings meet, only the stronger buff counts.
+fr Un Fifre : un musicien sans arme. Son fifre donne toujours à vos soldats à 5 cases +5% de vitesse de rechargement (mousquets, pistolets, canons, mortiers), et son SOLO DE FIFRE +30% pendant 8 s. Avec un Tambour et un Cornemuseur tout près, ils forment une FANFARE : +8% chacun, solos +40% pendant 10 s. Seul à côté d'un musicien seul d'un autre instrument, il joue à contretemps : là où leurs cercles se touchent, seul le bonus le plus fort compte.
+
+> A Piper: an unarmed musician. His bagpipes always give your soldiers within 5 tiles +5% melee damage (bayonets, sabres), and his PIPES SOLO +30% for 8 s. With a Drummer and a Fifer standing close they make a BAND: +8% each, solos +40% for 10 s. Alone beside a lone musician of another instrument he plays out of step: where their rings meet, only the stronger buff counts.
+fr Un Cornemuseur : un musicien sans arme. Sa cornemuse donne toujours à vos soldats à 5 cases +5% de dégâts au corps à corps (baïonnettes, sabres), et son SOLO DE CORNEMUSE +30% pendant 8 s. Avec un Tambour et un Fifre tout près, ils forment une FANFARE : +8% chacun, solos +40% pendant 10 s. Seul à côté d'un musicien seul d'un autre instrument, il joue à contretemps : là où leurs cercles se touchent, seul le bonus le plus fort compte.
+
+> Drummer: +5% movement speed to soldiers within 5 tiles; DRUM SOLO +30% for 8 s. With a Fifer and a Piper close by: a BAND (+8%, solos +40%). Unarmed.
+fr Tambour : +5% de vitesse de déplacement aux soldats à 5 cases ; SOLO DE TAMBOUR +30% pendant 8 s. Avec un Fifre et un Cornemuseur tout près : une FANFARE (+8%, solos +40%). Sans arme.
+
+> Fifer: +5% reload speed to soldiers within 5 tiles; FIFE SOLO +30% for 8 s. With a Drummer and a Piper close by: a BAND (+8%, solos +40%). Unarmed.
+fr Fifre : +5% de vitesse de rechargement aux soldats à 5 cases ; SOLO DE FIFRE +30% pendant 8 s. Avec un Tambour et un Cornemuseur tout près : une FANFARE (+8%, solos +40%). Sans arme.
+
+> Piper: +5% melee damage to soldiers within 5 tiles; PIPES SOLO +30% for 8 s. With a Drummer and a Fifer close by: a BAND (+8%, solos +40%). Unarmed.
+fr Cornemuseur : +5% de dégâts au corps à corps aux soldats à 5 cases ; SOLO DE CORNEMUSE +30% pendant 8 s. Avec un Tambour et un Fifre tout près : une FANFARE (+8%, solos +40%). Sans arme.
+
+> The drum: +5% speed nearby; with a Fifer and a Piper, a band.
+fr Le tambour : +5% de vitesse autour ; avec un Fifre et un Cornemuseur, une fanfare.
+
+> The fife: +5% reload nearby; with a Drummer and a Piper, a band.
+fr Le fifre : +5% de rechargement autour ; avec un Tambour et un Cornemuseur, une fanfare.
+
+> The pipes: +5% melee nearby; with a Drummer and a Fifer, a band.
+fr La cornemuse : +5% au corps à corps autour ; avec un Tambour et un Fifre, une fanfare.
+
+> The Marching Band (Armoury, needs a Barracks): three unarmed musicians, each trained on his own: the Drummer (movement speed), the Fifer (reload: muskets, pistols, cannons, mortars; not a man out of shots) and the Piper (melee damage). Each always gives your soldiers and guns within 5 tiles of him +5%, and his SOLO +30% for 8 s, then 45 s before he can solo again (a plain SOLO press: one musician; Ctrl: every selected one). The same instrument never adds up: under two drummers a soldier gets one drum. A Drummer, a Fifer and a Piper standing within each other's rings make a BAND: one gold ring round the three, +8% each and solos +40% for 10 s, one solo at a time, and they march side by side; SELECT BAND picks all three. Lone musicians of different instruments whose rings overlap play out of step: there only the stronger buff counts. Buffed soldiers show an icon and the percentage over their heads (Settings > BAND BUFF MARKS). Kill the musicians and the music stops.
+fr La Fanfare (Armurerie, exige une Caserne) : trois musiciens sans arme, formés chacun à part : le Tambour (vitesse de déplacement), le Fifre (rechargement : mousquets, pistolets, canons, mortiers ; pas un homme sans munitions) et le Cornemuseur (dégâts au corps à corps). Chacun donne toujours +5% à vos soldats et canons à 5 cases de lui, et son SOLO +30% pendant 8 s, puis 45 s avant un nouveau solo (un simple appui sur SOLO : un musicien ; Ctrl : tous ceux sélectionnés). Le même instrument ne s'additionne jamais : sous deux tambours, un soldat n'a qu'un tambour. Un Tambour, un Fifre et un Cornemuseur placés dans les cercles les uns des autres forment une FANFARE : un cercle doré autour des trois, +8% chacun et solos +40% pendant 10 s, un solo à la fois, et ils marchent côte à côte ; SÉLECT. FANFARE prend les trois. Des musiciens seuls d'instruments différents dont les cercles se chevauchent jouent à contretemps : là, seul le bonus le plus fort compte. Les soldats renforcés affichent une icône et le pourcentage au-dessus de leur tête (Options > MARQUES DE BONUS DE FANFARE). Tuez les musiciens et la musique s'arrête.
+
+> BAND!
+fr FANFARE !
+
+> BAND
+fr FANFARE
+
+> out of step
+fr à contretemps
+
+> %s, band
+fr %s, fanfare
+
+> %s SOLO
+fr SOLO %s
+
+> %s (out of step: not counted)
+fr %s (à contretemps : non compté)
+
+> speed
+fr vitesse
+
+> melee
+fr corps à corps
+
+> reload
+fr rechargement
+
+> A musician on his own plays +%d%% %s in his ring. A Drummer, a Fifer and a Piper standing together make a BAND: stronger (+%d%%, solos +%d%%) but in one spot.
+fr Un musicien seul joue +%d%% %s dans son cercle. Un Tambour, un Fifre et un Cornemuseur réunis forment une FANFARE : plus forte (+%d%%, solos +%d%%) mais au même endroit.
+
+> Plays: %s
+fr Joue : %s
+
+> In a BAND: +%d%% %s (solo +%d%%) · in step · %d tiles
+fr En FANFARE : +%d%% %s (solo +%d%%) · en mesure · %d cases
+
+> Alone: +%d%% %s (solo +%d%%) · %d tiles
+fr Seul : +%d%% %s (solo +%d%%) · %d cases
+
+> OUT OF STEP with another musician: only the stronger buff counts where their rings meet
+fr À CONTRETEMPS avec un autre musicien : seul le bonus le plus fort compte là où leurs cercles se touchent
+
+> SOLO: %d s
+fr SOLO : %d s
+
+> solo again in %d s
+fr nouveau solo dans %d s
+
+> One %s plays his solo (Ctrl: every selected %s): %s +%d%% to your soldiers in his ring (%d tiles) for %d s; in a BAND +%d%% for %d s. Then %d s before he can solo again; one solo at a time in a band.
+fr Un %s joue son solo (Ctrl : chaque %s sélectionné) : %s +%d%% pour vos soldats dans son cercle (%d cases) pendant %d s ; en FANFARE +%d%% pendant %d s. Puis %d s avant un nouveau solo ; un solo à la fois par fanfare.
+
+> Select the band
+fr Sélectionner la fanfare
+
+> Selects the whole band (its Drummer, Fifer and Piper) of each selected musician, so you can order the three as one. A band forms by itself when a Drummer, a Fifer and a Piper stand within each other's rings.
+fr Sélectionne la fanfare entière (son Tambour, son Fifre et son Cornemuseur) de chaque musicien sélectionné, pour donner des ordres aux trois d'un coup. Une fanfare se forme d'elle-même quand un Tambour, un Fifre et un Cornemuseur sont dans les cercles les uns des autres.
+
+> Not in a band: stand a Drummer, a Fifer and a Piper together (each within the others' rings).
+fr Pas dans une fanfare : réunissez un Tambour, un Fifre et un Cornemuseur (chacun dans le cercle des autres).
+
+> SELECT BAND
+fr SÉLECT. FANFARE
+
+> BAND BUFF MARKS
+fr MARQUES DE BONUS DE FANFARE
+
+> SELECTED
+fr SÉLECTIONNÉS
+
+> The %s is playing his solo.
+fr Le %s joue son solo.
+
+> Band
+fr Fanfare
+

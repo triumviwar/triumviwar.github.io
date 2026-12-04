@@ -1,0 +1,129 @@
+> Brass Serpent
+fr Serpent de laiton
+
+> Small Gear
+fr Petit engrenage
+
+> Big Gear
+fr Grand engrenage
+
+> A long serpent of linked brass gears with a biting head. Its gears are its body: few or small gears make it fast, with quick, light bites and little health; many or big gears make it tougher and its bites heavier, but slower. Damage breaks gears off its tail (shorter, faster, weaker; the broken gear lies as a wreck a Great Winder can sweep). The Heavy Works builds gears: COLLECT GEARS sends it back to pick them up, GROW has a Winder carry one out to it. Your Clockwork units standing on its body wind up as on the gear field; enemies crossing it are slowed. LINK two or more Serpents into a HYDRA (a head each, the gears pooled); UNLINK splits it. Made at the Heavy Works (once an Escapement works). Costs Tension.
+fr Un long serpent d'engrenages de laiton liés, avec une tête qui mord. Ses engrenages sont son corps : peu d'engrenages ou des petits le rendent rapide, avec des morsures vives et légères et peu de vie ; beaucoup ou des grands le rendent plus solide et ses morsures plus lourdes, mais plus lent. Les dégâts arrachent des engrenages de sa queue (plus court, plus rapide, plus faible ; l'engrenage cassé reste en épave qu'un Grand Remonteur peut ramasser). L'Atelier lourd fabrique les engrenages : RAMASSER LES ENGRENAGES le renvoie les chercher, GRANDIR fait qu'un Remonteur lui en apporte un. Vos unités de l'Horlogerie sur son corps se remontent comme sur le champ d'engrenages ; les ennemis qui le traversent sont ralentis. LIEZ deux Serpents ou plus en une HYDRE (une tête chacun, les engrenages mis en commun) ; DÉLIER la sépare. Fabriqué à l'Atelier lourd (une fois un Échappement en marche). Coûte de la Tension.
+
+> A small brass gear for a Brass Serpent: +25 health, and it keeps the Serpent quick. Stored at the Heavy Works until a Serpent collects it or a Winder carries it out.
+fr Un petit engrenage de laiton pour un Serpent de laiton : +25 vie, et le Serpent reste rapide. Stocké à l'Atelier lourd jusqu'à ce qu'un Serpent le ramasse ou qu'un Remonteur le lui apporte.
+
+> A big brass gear for a Brass Serpent: +55 health and heavier bites, but the Serpent gets slower. Stored at the Heavy Works until a Serpent collects it or a Winder carries it out. Costs Tension.
+fr Un grand engrenage de laiton pour un Serpent de laiton : +55 vie et des morsures plus lourdes, mais le Serpent ralentit. Stocké à l'Atelier lourd jusqu'à ce qu'un Serpent le ramasse ou qu'un Remonteur le lui apporte. Coûte de la Tension.
+
+> Gear serpent: more gears, tougher bites but slower. LINK makes a HYDRA.
+fr Serpent d'engrenages : plus d'engrenages, morsures plus dures mais plus lent. LIER forme une HYDRE.
+
+> A small gear for a Brass Serpent: health, and it stays quick.
+fr Un petit engrenage pour un Serpent de laiton : de la vie, et il reste rapide.
+
+> A big gear for a Brass Serpent: more health and bite, but slower.
+fr Un grand engrenage pour un Serpent de laiton : plus de vie et de morsure, mais plus lent.
+
+> Makes Pendulums, Ballistas, Great Winders, Serpents and their gears.
+fr Fabrique Pendules, Balistes, Grands Remonteurs, Serpents et leurs engrenages.
+
+> The yard of the heavy machines: under its gantry crane it assembles Pendulums, Spring Ballistas, Great Winders and Brass Serpents (and builds the Serpents' gears into its store), and you can watch each one rise in the bay. It sits on a BIG gear only (slow and strong: the heavy torque), and everything it makes costs Tension, so it needs a Mainspring anywhere in its gear network (Tension flows through every meshed ring), else it stands idle (NEEDS MAINSPRING). Needs a working Escapement.
+fr Le chantier des machines lourdes : sous son pont roulant, il assemble Pendules, Balistes à ressort, Grands Remonteurs et Serpents de laiton (et fabrique les engrenages des Serpents pour son stock), et vous pouvez voir chacun s'élever dans la baie. Il ne se pose que sur un GRAND engrenage (lent et fort : le gros couple), et tout ce qu'il fabrique coûte de la Tension, il lui faut donc un Grand Ressort quelque part dans son réseau d'engrenages (la Tension passe par chaque anneau engrené), sinon il reste à l'arrêt (GRAND RESSORT REQUIS). Exige un Échappement en marche.
+
+> COLLECT
+fr RAMASSER
+
+> LINK
+fr LIER
+
+> UNLINK
+fr DÉLIER
+
+> Collect gears
+fr Ramasser les engrenages
+
+> Grow
+fr Grandir
+
+> Link into a Hydra
+fr Lier en Hydre
+
+> Unlink
+fr Délier
+
+> The Serpent goes back to the nearest Heavy Works with gears in store and takes as many as fit (big ones first): more health and heavier bites, but slower. Right-click a Heavy Works to pick one.
+fr Le Serpent retourne à l'Atelier lourd le plus proche qui a des engrenages en stock et en prend autant qu'il peut (les grands d'abord) : plus de vie et des morsures plus lourdes, mais plus lent. Clic droit sur un Atelier lourd pour le choisir.
+
+> The nearest free Winder fetches a gear from a Heavy Works' store and carries it out to the Serpent, wherever it is. (A Winder's right-click on a Serpent at full health does the same.)
+fr Le Remonteur libre le plus proche prend un engrenage dans le stock d'un Atelier lourd et l'apporte au Serpent, où qu'il soit. (Un clic droit d'un Remonteur sur un Serpent en pleine santé fait de même.)
+
+> The selected Serpents crawl together and join into one HYDRA: one body, a head each (at most %d), the gears pooled; every head bites on its own. Right-click one of your Serpents with others selected to link them to it.
+fr Les Serpents sélectionnés rampent ensemble et s'unissent en une HYDRE : un seul corps, une tête chacun (%d au plus), les engrenages mis en commun ; chaque tête mord de son côté. Clic droit sur l'un de vos Serpents avec d'autres sélectionnés pour les lier à lui.
+
+> The Hydra splits back into Serpents of one head each, its gears shared out between them.
+fr L'Hydre se sépare en Serpents d'une tête chacun, ses engrenages répartis entre eux.
+
+> %d small + %d big gears (of %d) · bites %d every %.1f s · speed %d
+fr %d petits + %d grands engrenages (sur %d) · mord %d toutes les %.1f s · vitesse %d
+
+> HYDRA of %d heads: %d small + %d big gears (of %d) · each head bites %d every %.1f s · speed %d
+fr HYDRE à %d têtes : %d petits + %d grands engrenages (sur %d) · chaque tête mord %d toutes les %.1f s · vitesse %d
+
+> Gear store: %d small, %d big (of %d).
+fr Stock d'engrenages : %d petits, %d grands (sur %d).
+
+> The gear store is full (%d gears).
+fr Le stock d'engrenages est plein (%d engrenages).
+
+> It has all the gears it can carry (%d).
+fr Il a tous les engrenages qu'il peut porter (%d).
+
+> Not enough supply for another gear.
+fr Pas assez de ravitaillement pour un autre engrenage.
+
+> No Heavy Works has gears in store.
+fr Aucun Atelier lourd n'a d'engrenages en stock.
+
+> No free Winder to carry a gear.
+fr Aucun Remonteur libre pour porter un engrenage.
+
+> Pick two or more Brass Serpents to link.
+fr Choisissez deux Serpents de laiton ou plus à lier.
+
+> A Hydra has at most %d heads.
+fr Une Hydre a au plus %d têtes.
+
+> HYDRA: %d heads
+fr HYDRE : %d têtes
+
+> -1 gear
+fr -1 engrenage
+
+> -%d gears
+fr -%d engrenages
+
+> +1 gear
+fr +1 engrenage
+
+> +%d gears
+fr +%d engrenages
+
+> no gears taken
+fr aucun engrenage pris
+
+> +1 small gear
+fr +1 petit engrenage
+
+> +1 big gear
+fr +1 grand engrenage
+
+> %s builds a Brass Serpent at its Heavy Works.
+fr %s construit un Serpent de laiton à son Atelier lourd.
+
+> %s's Winder carries a gear out to its Brass Serpent.
+fr Un Remonteur de %s apporte un engrenage à son Serpent de laiton.
+
+> %s links two Brass Serpents into a Hydra!
+fr %s lie deux Serpents de laiton en une Hydre !
+

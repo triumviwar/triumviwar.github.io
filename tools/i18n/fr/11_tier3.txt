@@ -1,0 +1,45 @@
+> Pendulum
+fr Pendule
+
+> Netter
+fr Rétiaire
+
+> A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep low in turn, like scythes at ankle height, and every blow cuts EVERY enemy on the ground in the wide arc in front of it (never your own units), light units hardest. Slow and tough; it cannot reach flyers. Made at the Light Works once an Escapement works, and only while the Works runs on its BIG gear (the heavy torque). Costs Tension.
+fr Une haute tour d'horloge sur de longues jambes, avec deux bras, chacun un lourd poids muni d'une lame en croissant : ils balaient bas tour à tour, comme des faux à hauteur de cheville, et chaque coup tranche TOUS les ennemis au sol dans le large arc devant lui (jamais vos propres unités), les unités légères le plus durement. Lent et robuste ; il ne peut pas atteindre les volants. Fabriqué à l'Atelier léger dès qu'un Échappement fonctionne, et seulement quand l'Atelier tourne sur son GRAND engrenage (le couple lourd). Coûte de la Tension.
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or fight for 4 s; a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at the Light Works once an Escapement works. Costs Tension.
+fr Un tambour de fer bas sur quatre courtes pattes, avec un canon à ressort dessus : il tire un FILET de chaînes lestées sur un ennemi, qui ne peut alors ni bouger ni combattre pendant 4 s ; un volant pris tombe au sol pendant ce temps, où tout peut le toucher. De lui-même, il vise l'ennemi le plus dangereux à portée qui n'est pas déjà pris (clic droit sur l'un pour choisir). Rechargement long, et fragile lui-même : gardez-le derrière la ligne. Fabriqué à l'Atelier léger dès qu'un Échappement fonctionne. Coûte de la Tension.
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Netters and Pendulums once an Escapement works (a Pendulum only while the Works runs on its BIG gear). Must stay linked to the gear field.
+fr La caserne de l'Horlogerie : une longue halle qui assemble les Soldats-horloges sur une chaîne suspendue, ainsi que Sauteurs, Rétiaires et Pendules dès qu'un Échappement fonctionne (un Pendule seulement quand l'Atelier tourne sur son GRAND engrenage). Doit rester liée au champ d'engrenages.
+
+> A Pendulum needs the heavy torque of the BIG gear: swap this Light Works to its big gear first.
+fr Un Pendule demande le couple lourd du GRAND engrenage : passez d'abord cet Atelier léger sur son grand engrenage.
+
+> A Pendulum is being made here: it needs the big gear. Cancel it (or let it finish) before going back to the small gear.
+fr Un Pendule est en fabrication ici : il demande le grand engrenage. Annulez-le (ou laissez-le finir) avant de revenir au petit engrenage.
+
+> Firing its net.
+fr Tire son filet.
+
+> NET in %d s (the spring cannon is winding).
+fr FILET dans %d s (le canon à ressort se remonte).
+
+> NET ready: it fires at the most dangerous enemy in reach that is not caught.
+fr FILET prêt : il tire sur l'ennemi le plus dangereux à portée qui n'est pas pris.
+
+> Its blade cuts every enemy in the arc in front of it (never your own units). It cannot reach flyers.
+fr Sa lame tranche tous les ennemis dans l'arc devant lui (jamais vos propres unités). Il ne peut pas atteindre les volants.
+
+> CAUGHT IN A NET: %d s (it cannot move or use abilities, but it can still attack)
+fr PRIS DANS UN FILET : %d s (il ne peut ni bouger ni utiliser ses capacités, mais peut encore attaquer)
+
+> It is caught in a net.
+fr Il est pris dans un filet.
+
+> CLOCKWORK LAB, the GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh, ring to ring, back to the Clocktower's big ring, or it stops (UNLINKED); an idler cog fills a small gap between two rings. Winders crank the Cog Presses for cogs and the Mainspring for Tension. The Light Works trains the army, the Regulator adds supply, the Ratchet Turret shoots at ground and air. TIER 2: the ESCAPEMENT must mesh with the Mainspring (every Tension user must, or it shows NEEDS MAINSPRING); it unlocks the SPRINGER, which hops, shoots at ground and air and can JUMP (E, then tap a spot; up a cliff you can see only after HIGH LEAP, researched at the Escapement). THE AIR: the CLOCK AVIARY makes SWIFTS, fast flyers that peck other flyers; once TICKING OWL is researched there, a Swift's MORPH TO OWL turns it into a Ticking Owl that swoops on units and bombs buildings. TIER 3: PENDULUMS (only from a Light Works on its BIG gear, as here; a Works' gear is swapped on its card) cut every enemy in the arc in front of them; a NETTER's chain net stops one enemy for 4 s and brings a flyer down. New buildings: the ghost shows its ring turning and LINKS / NO LINK / CLASH. SANDBOX, tab CLOCK, spawns the new units. The enemy never attacks.
+fr LABO DE L'HORLOGERIE, le CHAMP D'ENGRENAGES : chaque bâtiment de l'Horlogerie repose sur une couronne d'engrenages au sol qui doit s'engrener, couronne à couronne, jusqu'à la grande couronne du Beffroi, sinon il s'arrête (NON LIÉ) ; un pignon fou comble un petit écart entre deux couronnes. Les Remonteurs tournent les Presses à rouages pour les rouages et le Grand Ressort pour la Tension. L'Atelier léger forme l'armée, le Régulateur ajoute du ravitaillement, la Tourelle à cliquet tire au sol et dans les airs. NIVEAU 2 : l'ÉCHAPPEMENT doit s'engrener avec le Grand Ressort (tout utilisateur de Tension le doit, sinon il affiche GRAND RESSORT REQUIS) ; il débloque le SAUTEUR, qui sautille, tire au sol et dans les airs et peut SAUTER (E, puis touchez un endroit ; en haut d'une falaise visible seulement après GRAND BOND, recherché à l'Échappement). LES AIRS : la VOLIÈRE MÉCANIQUE fabrique des MARTINETS, volants rapides qui piquent les autres volants ; une fois HIBOU TIC-TAC recherché là-bas, EN HIBOU change un Martinet en Hibou tic-tac qui fond sur les unités et bombarde les bâtiments. NIVEAU 3 : les PENDULES (seulement d'un Atelier léger sur son GRAND engrenage, comme ici ; l'engrenage d'un Atelier se change sur sa carte) tranchent tous les ennemis dans l'arc devant eux ; le filet de chaînes d'un RÉTIAIRE immobilise un ennemi 4 s et fait tomber un volant. Nouveaux bâtiments : le fantôme montre sa couronne qui tourne et LIÉ / NON LIÉ / CONFLIT. BAC À SABLE, onglet HORLOGE, fait apparaître les nouvelles unités. L'ennemi n'attaque jamais.
+
+> One tap: you as the Clockwork on an open test map against a computer that never attacks, with plenty of cogs, the gear field on show (the Clocktower with two Cog Presses, a Mainspring, a Light Works on its big gear, a Regulator and a Ratchet Turret meshing round it, an Escapement meshing with the Mainspring, a Clock Aviary, four Clock Soldiers, three Springers, two Pendulums, two Netters, three Swifts and a Ticking Owl) and every new experimental unit and building unlocked. Spawn anything from the SANDBOX panel. For trying the gear field and the experimental Clockwork roster.
+fr Une touche : vous jouez l'Horlogerie sur une carte d'essai ouverte contre un ordinateur qui n'attaque jamais, avec beaucoup de rouages, le champ d'engrenages en vitrine (le Beffroi avec deux Presses à rouages, un Grand Ressort, un Atelier léger sur son grand engrenage, un Régulateur et une Tourelle à cliquet engrenés autour, un Échappement engrené au Grand Ressort, une Volière mécanique, quatre Soldats-horloges, trois Sauteurs, deux Pendules, deux Rétiaires, trois Martinets et un Hibou tic-tac) et toutes les nouvelles unités et bâtiments expérimentaux débloqués. Faites apparaître ce que vous voulez depuis le panneau BAC À SABLE. Pour essayer le champ d'engrenages et l'effectif expérimental de l'Horlogerie.
+

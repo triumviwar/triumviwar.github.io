@@ -1,0 +1,651 @@
+> Labourer
+fr Ouvrier
+
+> Builds and repairs (buildings and the guns and wagons), and works the Farms and the Powder Mills. Right-clicked onto a Town Hall he becomes a hauler: he leads horses to the Barracks and Foundry (with none free, a Foundry sends a gun crewman for its gun's horse) and carries powder kegs to the Wagons. MOUNT a horse and he rides as a Messenger. Weak in a fight.
+fr Construit et répare (bâtiments, canons et chariots), et travaille aux Fermes et aux Moulins à poudre. Envoyé par clic droit sur un Hôtel de ville, il devient convoyeur : il mène les chevaux à la Caserne et à la Fonderie (si aucun n'est libre, la Fonderie envoie un servant chercher le cheval de sa pièce) et porte les barils de poudre aux Chariots. MONTER à cheval en fait un Messager. Faible au combat.
+
+> Musketeer
+fr Mousquetaire
+
+> Light line infantry: fires at range and, by itself, stabs with the bayonet when the enemy closes in (or when its 10 shots run dry, 20 with the Shot Pouch; it refills near a Mill, Barracks, Town Hall or Powder Wagon, 1 powder a shot). Long reload. Powder buys his shots: with 10 powder in the bank he comes out with all 10, with less fewer, with none (or ARM WITH POWDER off) he comes out with the bayonet only. The Armoury researches Armour (he becomes a Guardsman), better locks, the socket bayonet and the shot pouch for him. MOUNT a horse and he rides as a Dragoon.
+fr Infanterie de ligne légère : tire à distance et, de lui-même, frappe à la baïonnette quand l'ennemi approche (ou quand ses 10 coups sont épuisés, 20 avec la Giberne ; il se réapprovisionne près d'un Moulin, d'une Caserne, d'un Hôtel de ville ou d'un Chariot à poudre, 1 poudre par coup). Rechargement long. La poudre paie ses coups : avec 10 poudre en réserve il sort avec les 10, avec moins il en a moins, sans poudre (ou ARMER DE POUDRE désactivé) il sort avec la seule baïonnette. L'Armurerie recherche pour lui la Cuirasse (il devient Garde), de meilleures platines, la baïonnette à douille et la giberne. MONTER à cheval en fait un Dragon.
+
+> Field Cannon
+fr Canon de campagne
+
+> Artillery. Limbered, the horse tows it; unlimber (2.5 s) to fire. Round shot reaches further than it can see: other units must spot for it. Canister also hits flyers. Carries 8 shots; refills near a Mill, Barracks, Town Hall or Powder Wagon.
+fr Artillerie. Attelé, le cheval le tracte ; dételez-le (2,5 s) pour tirer. Le boulet porte plus loin que sa vue : d'autres unités doivent repérer pour lui. La mitraille touche aussi les volants. Emporte 8 coups ; se réapprovisionne près d'un Moulin, d'une Caserne, d'un Hôtel de ville ou d'un Chariot à poudre.
+
+> Mortar
+fr Mortier
+
+> Siege mortar. Packed it rolls; DEPLOY it (3 s) to fire. It lobs a shell high over men and walls (5 to 11 tiles away) that bursts where it lands: 30 damage over a wide area, friends too. Can't hit flyers. Carries 6 shells; refills near a Mill, Barracks, Town Hall or Powder Wagon.
+fr Mortier de siège. Replié, il roule ; DÉPLOYEZ-le (3 s) pour tirer. Il lance un obus haut par-dessus hommes et murs (de 5 à 11 cases) qui éclate là où il tombe : 30 dégâts sur une large zone, alliés compris. Ne touche pas les volants. Emporte 6 obus ; se réapprovisionne près d'un Moulin, d'une Caserne, d'un Hôtel de ville ou d'un Chariot à poudre.
+
+> Powder Wagon
+fr Chariot à poudre
+
+> Carries 120 shots of powder for the army: musketeers and cannons within 3 tiles refill from it. Fills up near a Mill, Barracks or Town Hall (1 powder a shot); SUPPLY (on from the start; G turns it off) has your Town Hall's haulers bring kegs from the Powder Mill when it's out in the field (assign Labourers to the Town Hall; nobody is taken off a farm or mill). No weapon, and when it's destroyed it blows up (more powder, bigger blast; friends too): guard it.
+fr Emporte 120 coups de poudre pour l'armée : les mousquetaires et canons à moins de 3 cases s'y réapprovisionnent. Se remplit près d'un Moulin, d'une Caserne ou d'un Hôtel de ville (1 poudre par coup) ; RAVITAILLER (actif dès le départ ; G le coupe) fait apporter par les convoyeurs de votre Hôtel de ville des barils du Moulin à poudre quand il est en campagne (affectez des Ouvriers à l'Hôtel de ville ; personne n'est retiré d'une ferme ou d'un moulin). Sans arme, et il explose quand il est détruit (plus de poudre, plus grosse explosion ; alliés compris) : protégez-le.
+
+> Horseman
+fr Cavalier
+
+> Horse
+fr Cheval
+
+> Bought at a Horse Breeder (40 gold). Lead it by the reins (LEAD), ride it (MOUNT), harness it to a gun or wagon, or bring it to a Barracks or Foundry for cavalry and guns. Left alone with an enemy man beside it, it's stolen.
+fr S'achète au Haras (40 or). Menez-le par la bride (MENER), montez-le (MONTER), attelez-le à une pièce ou un chariot, ou amenez-le à une Caserne ou une Fonderie pour la cavalerie et les canons. Laissé seul avec un ennemi à côté, il est volé.
+
+> Messenger
+fr Messager
+
+> A Labourer on a horse: the fastest thing on the ground, unarmed, a scout. He can still lead horses. DISMOUNT to work again.
+fr Un Ouvrier à cheval : le plus rapide au sol, sans arme, un éclaireur. Il peut encore mener des chevaux. DESCENDRE pour retravailler.
+
+> Dragoon
+fr Dragon
+
+> A Musketeer on a horse: rides fast but can't fight in the saddle. Trained at the Barracks with his horse in one click, for the Musketeer's price (a free horse at a breeder, else the breeder trains one: 40 more); he comes out on foot and rides off on it. Told to attack, he dismounts (0.8 s), fires as a Musketeer (reloading a third slower), and remounts by himself to move on. His reload waits while he rides.
+fr Un Mousquetaire à cheval : va vite mais ne combat pas en selle. Formé à la Caserne avec son cheval en un clic, au prix du Mousquetaire (un cheval libre au haras, sinon le haras en élève un : 40 de plus) ; il sort à pied et part dessus. Sur un ordre d'attaque, il descend (0,8 s), tire comme un Mousquetaire (rechargement un tiers plus lent) et remonte de lui-même pour repartir. Son rechargement attend pendant qu'il chevauche.
+
+> Officer
+fr Officier
+
+> A Horseman on foot: his flintlock pistol (one shot, 30 damage, a little over half a musket's reach) and the same sabre as in the saddle up close (about a plain bayonet's match). On foot he reloads the pistol by himself (4 s, a charge of his powder: his charges refill like a Musketeer's, 1 powder each). Needs no Horse Breeder: without a horse he walks. Powder buys his pistol (5 powder: the loaded shot and 4 charges); with none he comes out with the sabre only. MOUNT a horse and he rides as a Horseman.
+fr Un Cavalier à pied : son pistolet à silex (un coup, 30 dégâts, un peu plus de la moitié de la portée d'un mousquet) et, au contact, le même sabre qu'en selle (à peu près l'égal d'une simple baïonnette). À pied, il recharge son pistolet de lui-même (4 s, une charge de sa poudre : ses charges se réapprovisionnent comme celles d'un Mousquetaire, 1 poudre chacune). Pas besoin de Haras : sans cheval, il marche. La poudre paie son pistolet (5 poudre : le coup chargé et 4 charges) ; sans poudre il sort avec le seul sabre. MONTER à cheval en fait un Cavalier.
+
+> Observation Balloon
+fr Ballon d'observation
+
+> A pilot and a basket for 4 Musketeers or Labourers: LOAD them and UNLOAD them anywhere, even over cliffs. Musketeers aboard shoot from the basket (at the ground or at flyers) and reach 35% further from up there, and refill from its 48-shot powder store; hover it within 2 tiles of a Powder Wagon, Mill, Barracks or Town Hall and the pilot hauls up kegs (RESTOCK). Sees 14 tiles. Slow and fragile; the pilot doesn't fight.
+fr Un pilote et une nacelle pour 4 Mousquetaires ou Ouvriers : EMBARQUEZ-les et DÉBARQUEZ-les n'importe où, même par-dessus les falaises. Les Mousquetaires à bord tirent depuis la nacelle (au sol ou sur les volants), portent 35 % plus loin de là-haut et se réapprovisionnent sur sa réserve de 48 coups ; placez-le à moins de 2 cases d'un Chariot à poudre, d'un Moulin, d'une Caserne ou d'un Hôtel de ville et le pilote hisse des barils (RÉAPPRO). Voit à 14 cases. Lent et fragile ; le pilote ne combat pas.
+
+> Grub
+fr Larve
+
+> Hauls food from Feeding Pits to a Burrow (longer hauls pay more). Turns into buildings.
+fr Transporte la nourriture des Fosses à nourriture vers un Terrier (plus le trajet est long, plus il rapporte). Se transforme en bâtiments.
+
+> Raptors
+fr Raptors
+
+> Fast, flimsy claws. Three hatch from each egg.
+fr Griffes rapides et fragiles. Trois éclosent de chaque œuf.
+
+> Spitters
+fr Cracheurs
+
+> Spit acid that burns and strips armour. Two hatch from each egg.
+fr Crachent un acide qui brûle et ronge l'armure. Deux éclosent de chaque œuf.
+
+> Brute
+fr Brute
+
+> Huge horned tank. Charges in, knocks enemies back and batters down walls and gates.
+fr Énorme bête cornue et blindée. Charge, repousse les ennemis et défonce murs et portes.
+
+> Spore Mother
+fr Mère des spores
+
+> Walking, she can't attack. ROOT her (2.5 s): she lobs big spit blobs that splash a whole area, and spreads swamp. Casts MIASMA, a cloud that heals the Brood.
+fr En marche, elle ne peut pas attaquer. ENRACINEZ-la (2,5 s) : elle lance de gros crachats qui éclaboussent toute une zone, et étend le marais. Lance MIASMES, un nuage qui soigne la Couvée.
+
+> Bloater
+fr Gonfleur
+
+> A floating gas sac full of acid. It spits acid from afar, but every glob uses up gas; out of gas it deflates (slower, harmless) and slowly fills up again, faster on swamp. On HOLD GAS it keeps it all and drifts in to burst as a huge acid bomb. Used up when it bursts.
+fr Une poche de gaz flottante pleine d'acide. Elle crache de l'acide de loin, mais chaque jet consomme du gaz ; à court de gaz elle se dégonfle (plus lente, inoffensive) et se remplit lentement, plus vite sur le marais. Avec RETENIR LE GAZ, elle garde tout et dérive vers l'ennemi pour éclater en énorme bombe d'acide. Disparaît en éclatant.
+
+> Winder
+fr Remonteur
+
+> Cranks Boilers for energy and repairs constructs and buildings. To start a building he fetches a crate from the nearest Clocktower and carries it to the site, where it unfolds and builds itself; killed or sent elsewhere on the way, he drops it for another Winder to carry on.
+fr Actionne les Chaudières pour l'énergie et répare automates et bâtiments. Pour lancer un bâtiment, il prend une caisse au Beffroi le plus proche et la porte sur le chantier, où elle se déplie et se construit seule ; s'il est tué ou envoyé ailleurs en route, il la lâche pour qu'un autre Remonteur prenne la suite.
+
+> Wind-up Soldiers
+fr Soldats mécaniques
+
+> Cheap tin spearmen, three to an order. They run on a spring, not a battery: about 50 s away from a field and they run down and freeze until a Winder cranks them up again (or a field reaches them).
+fr Lanciers de fer-blanc bon marché, trois par commande. Ils marchent sur ressort, pas sur batterie : environ 50 s loin d'un champ et ils sont à plat et se figent jusqu'à ce qu'un Remonteur les remonte (ou qu'un champ les atteigne).
+
+> Thresher
+fr Batteuse
+
+> Saw-armed brute. Its saws SPIN UP while it keeps cutting: from 40% to 160% damage over 3 s, and every blow bites the enemies round its target too. Strong against swarms that stand and fight, weak against anything that runs. A battery junkie: it runs down fast, faster still while spinning.
+fr Brute armée de scies. Ses scies S'EMBALLENT tant qu'elle coupe : de 40 % à 160 % de dégâts en 3 s, et chaque coup mord aussi les ennemis autour de sa cible. Forte contre les essaims qui restent combattre, faible contre tout ce qui court. Dévoreuse de batteries : elle se vide vite, plus vite encore en tournant.
+
+> Bulwark
+fr Rempart
+
+> A tower shield on legs, with a weak piston lance. BRACE plants the shield (holding it up burns its battery 2.5x as fast): it can't move, and musket balls, spit, arc balls and spines aimed at your units behind it hit the shield instead.
+fr Un pavois sur pattes, avec une faible lance à piston. ARC-BOUTER plante le bouclier (le tenir vide sa batterie 2,5x plus vite) : il ne peut plus bouger, et les balles de mousquet, crachats, boules d'arc et épines visant vos unités derrière lui frappent le bouclier à la place.
+
+> Arc Thrower
+fr Lance-arcs
+
+> Throws balls of lightning at one enemy, ground or air. Every throw takes a good bite of its own wind: it runs down fast in a long fight away from a field.
+fr Lance des boules de foudre sur un ennemi, au sol ou en l'air. Chaque lancer mange une bonne part de son remontage : il est vite à plat dans un long combat loin d'un champ.
+
+> Steam Walker
+fr Marcheur à vapeur
+
+> Scalding steam hits everything in front of it. Melts swarms and buildings. A battery junkie: it runs down fast away from a field.
+fr Sa vapeur brûlante frappe tout ce qui est devant lui. Fait fondre essaims et bâtiments. Dévoreur de batteries : il se vide vite loin d'un champ.
+
+> Stormcaller
+fr Mande-tempête
+
+> Fragile lightning caster. STORM stuns everything inside it for 2.5 s, friends too, but does no damage; it burns 2 stored batteries. Its charge only fills inside a Clockwork field.
+fr Lanceur de foudre fragile. TEMPÊTE étourdit tout ce qui s'y trouve pendant 2,5 s, alliés compris, sans infliger de dégâts ; elle brûle 2 batteries stockées. Sa charge ne se remplit que dans un champ de l'Horlogerie.
+
+> Missionary
+fr Missionnaire
+
+> Bandages wounded soldiers back to full health, and by himself raises fallen Crown soldiers from their bodies (6 s): back at half health under the cross for 30 s. One who falls again under the cross is gone for good. Can't be hurt within 20 tiles of one of your Churches (unless near enemy buildings); away from them he can be killed. One per Church. MOUNT a horse to ride as a Mounted Missionary.
+fr Panse les soldats blessés jusqu'à pleine santé et, de lui-même, relève les soldats tombés de la Couronne à partir de leur corps (6 s) : ils reviennent à mi-santé, sous la croix pendant 30 s. Celui qui retombe sous la croix est perdu pour de bon. Invulnérable à moins de 20 cases d'une de vos Églises (sauf près de bâtiments ennemis) ; loin d'elles, il peut être tué. Un par Église. MONTER à cheval en fait un Missionnaire monté.
+
+> Mounted Missionary
+fr Missionnaire monté
+
+> A Missionary on a horse: as fast as a Messenger, unarmed. He gets off to bandage the wounded (and back on after); to raise the fallen he gets off by himself (and stays on foot). Can't be hurt within 20 tiles of one of your Churches (unless near enemy buildings); away from them he can be killed.
+fr Un Missionnaire à cheval : aussi rapide qu'un Messager, sans arme. Il descend pour panser les blessés (et remonte ensuite) ; pour relever les morts, il descend de lui-même (et reste à pied). Invulnérable à moins de 20 cases d'une de vos Églises (sauf près de bâtiments ennemis) ; loin d'elles, il peut être tué.
+
+> Skywing
+fr Aile-ciel
+
+> Flying, it hunts other flyers with volleys of spines (it can't touch the ground). LAND it (1.2 s) to fight on the ground with its bite: then it walks, can't cross cliffs, and anything can hit it. Costs spoils. (Retired in 0.21.0: the Storm Sire fathers Hatchlings now; Skywings in older saves still fight.)
+fr En vol, elle chasse les autres volants avec des salves d'épines (elle ne peut pas toucher le sol). POSEZ-la (1,2 s) pour combattre au sol avec sa morsure : elle marche alors, ne franchit pas les falaises, et tout peut la toucher. Coûte des dépouilles. (Retirée en 0.21.0 : le Géniteur des tempêtes engendre désormais des Vouivreaux ; les Ailes-ciel des anciennes sauvegardes combattent encore.)
+
+> Mist Toad
+fr Crapaud des brumes
+
+> Slow, fragile swamp caster with only a weak lick. Its energy (fills over time, faster on swamp) pays for three spells. FOG lays a swamp fog bank: shots fired from or into it miss half the time, and units inside see only 2 tiles. TONGUE marks one enemy for 3 s (they see the crosshair), then drags it to the Toad's feet, a flyer too (through the air, to just over the Toad); heavy engines, field guns and mortars, the Brood Mother and the fathers are only staggered (stunned 2.5 s). MIASMA lays a green cloud for 8 s: the Brood inside heal up to 30% of their health.
+fr Lanceur des marais lent et fragile, avec un simple coup de langue faible. Son énergie (se remplit avec le temps, plus vite sur le marais) paie trois sorts. BRUME pose un banc de brume du marais : les tirs qui en partent ou y entrent ratent une fois sur deux, et les unités à l'intérieur ne voient qu'à 2 cases. LANGUE marque un ennemi pendant 3 s (il voit le viseur), puis le tire aux pieds du Crapaud, un volant aussi (par les airs, juste au-dessus du Crapaud) ; les lourdes machines, canons de campagne et mortiers, la Mère de la Couvée et les géniteurs sont seulement ébranlés (étourdis 2,5 s). MIASMES pose un nuage vert pendant 8 s : la Couvée à l'intérieur regagne jusqu'à 30 % de sa santé.
+
+> Ornithopter
+fr Ornithoptère
+
+> Fast clockwork flyer with a lightning gun, deadliest against other flyers. On COURIER it fetches charged batteries and winds up stranded constructs; OVERLOAD dumps its battery into one construct (faster, harder hitting for 12 s). Like every construct it winds down away from a field.
+fr Volant mécanique rapide armé d'un canon à foudre, redoutable contre les autres volants. En COURSIER, il va chercher des batteries chargées et remonte les automates en panne ; SURCHARGE vide sa batterie dans un automate (plus rapide, frappe plus fort pendant 12 s). Comme tout automate, il se vide loin d'un champ.
+
+> Tesla Cart
+fr Chariot Tesla
+
+> Mobile power: rolls packed; deploy it (3 s) to wind up (and overcharge) the constructs around it. Its lightning hits flyers too and jumps to one more enemy. Costs 2 energy.
+fr Énergie mobile : roule replié ; déployez-le (3 s) pour remonter (et surcharger) les automates autour de lui. Sa foudre touche aussi les volants et saute sur un ennemi de plus. Coûte 2 énergie.
+
+> Town Hall
+fr Hôtel de ville
+
+> Trains labourers. Right-click Labourers onto it to make them haulers: they lead horses to the Barracks and Foundry (with none free, a Foundry sends a gun crewman for its gun's horse) and carry powder kegs to the Wagons. Each Town Hall allows 2 Farms and 1 Powder Mill nearby. Its farmland holds a reserve of gold (once the farms have drawn it out they pay nothing) and its ground a reserve of saltpetre for the Mill (spent, the Mill grinds nothing). Expand to fresh land.
+fr Forme les ouvriers. Envoyez-y des Ouvriers par clic droit pour en faire des convoyeurs : ils mènent les chevaux à la Caserne et à la Fonderie (si aucun n'est libre, la Fonderie envoie un servant chercher le cheval de sa pièce) et portent les barils de poudre aux Chariots. Chaque Hôtel de ville permet 2 Fermes et 1 Moulin à poudre à proximité. Ses champs contiennent une réserve d'or (une fois épuisée par les fermes, elles ne rapportent plus rien) et son sol une réserve de salpêtre pour le Moulin (épuisée, le Moulin ne moud plus rien). Étendez-vous sur des terres neuves.
+
+> Cottage
+fr Chaumière
+
+> Houses 8 more supply. The first one unlocks the Barracks and the palisade and gates.
+fr Ajoute 8 de ravitaillement. La première débloque la Caserne, la palissade et les portes.
+
+> Palisade
+fr Palissade
+
+> A wooden palisade: blocks the way. Lay it in a line: pick where it starts, then where it ends; the stakes join up with your other palisade and gates. Wall off your ramp and keep a gate.
+fr Une palissade de bois : bloque le passage. Posez-la en ligne : choisissez le début, puis la fin ; les pieux se raccordent à vos autres palissades et portes. Fermez votre rampe et gardez une porte.
+
+> Gate
+fr Porte
+
+> A piece of palisade that opens for your own side and your allies, and stays shut to the enemy. Lay it straight onto your own palisade to swap a piece for a gate. Gates turn to match the palisade they're placed in; R (ROTATE) turns one by hand: while placing, for where the palisade doesn't say; once built, for good.
+fr Un pan de palissade qui s'ouvre pour votre camp et vos alliés, et reste fermé à l'ennemi. Posez-la directement sur votre palissade pour remplacer un pan par une porte. Les portes s'orientent selon la palissade où elles sont placées ; R (PIVOTER) en tourne une à la main : pendant la pose, là où la palissade n'impose rien ; une fois construite, pour de bon.
+
+> Barracks
+fr Caserne
+
+> Trains Musketeers and Officers, Horsemen and Dragoons (with a Horse Breeder: a rider's horse comes in the same click); with Armour, the armoured ones too. Powder buys their shots when they come out (ARM WITH POWDER, on: with none in the bank they come out with bayonet or sabre only, and refill later). Refits soldiers. Needs a Cottage. Two openings: Powder Mill first for armed Musketeers, or Horse Breeder first for a Horseman rush.
+fr Forme Mousquetaires et Officiers, Cavaliers et Dragons (avec un Haras : le cheval du cavalier vient du même clic) ; avec la Cuirasse, leurs versions cuirassées aussi. La poudre paie leurs coups à la sortie (ARMER DE POUDRE, actif : sans poudre en réserve ils sortent avec la seule baïonnette ou le sabre, et se réapprovisionnent plus tard). Rééquipe les soldats. Nécessite une Chaumière. Deux ouvertures : Moulin à poudre d'abord pour des Mousquetaires armés, ou Haras d'abord pour un rush de Cavaliers.
+
+> Armoury
+fr Armurerie
+
+> Foundry
+fr Fonderie
+
+> Casts field cannons and mortars, rigs observation balloons and builds powder wagons (each cannon, mortar and wagon needs a horse: one at the Foundry, else a free one at a breeder is kept for it, else a breeder trains one; a Town Hall hauler leads it over, or with none free a gun crewman comes out and fetches it on the leash; the gun waits for it). Needs a Barracks.
+fr Fond canons de campagne et mortiers, grée des ballons d'observation et construit des chariots à poudre (chaque canon, mortier et chariot demande un cheval : un à la Fonderie, sinon un cheval libre au haras lui est réservé, sinon un haras en élève un ; un convoyeur de l'Hôtel de ville l'amène, ou si aucun n'est libre un servant sort le chercher à la longe ; la pièce l'attend). Nécessite une Caserne.
+
+> Lays eggs (up to 5); every Brood unit hatches here. Your FIRST Burrow is the capital (the Queen's seat): the only one grubs unload at. It has no ground of its own: every Feeding Pit has its own, in a circle round it. The others only lay eggs. If the capital falls, the next oldest takes over. Allows 1 Brood Pen each; Feeding Pits go on your swamp, as far from the capital as it reaches; plant Clutch Mounds forward to push the swamp out. Upgrades to a Warren (10 eggs), then a Broodmound (15 eggs).
+fr Pond des œufs (jusqu'à 5) ; toute unité de la Couvée éclot ici. Votre PREMIER Terrier est la capitale (le siège de la Reine) : le seul où les larves déchargent. Il n'a pas de sol propre : chaque Fosse à nourriture a le sien, en cercle autour d'elle. Les autres ne font que pondre. Si la capitale tombe, le plus ancien suivant prend le relais. Permet 1 Enclos de la Couvée chacun ; les Fosses à nourriture se placent sur votre marais, aussi loin de la capitale qu'il s'étend ; plantez des Tertres de ponte en avant pour étendre le marais. S'améliore en Garenne (10 œufs), puis en Tertre de la Couvée (15 œufs).
+
+> Clutch Mound
+fr Tertre de ponte
+
+> 12 more supply. Its swamp spreads far around it (10 tiles), so plant it forward and guard it: it must stand on swamp joined to a Burrow's. If it falls, the swamp only it held shrinks back. Each one makes your Burrows lay eggs 10% faster (up to 3).
+fr Ajoute 12 de ravitaillement. Son marais s'étend loin autour de lui (10 cases), alors plantez-le en avant et gardez-le : il doit se trouver sur un marais relié à celui d'un Terrier. S'il tombe, le marais qu'il était seul à tenir recule. Chacun fait pondre vos Terriers 10 % plus vite (jusqu'à 3).
+
+> Spawning Den
+fr Antre de frai
+
+> Lets your Burrows hatch Raptors and Spitters.
+fr Permet à vos Terriers de faire éclore Raptors et Cracheurs.
+
+> Gorge Pit
+fr Fosse vorace
+
+> Lets your Burrows hatch Brutes, Spore Mothers and Mist Toads, and a Warren grow into a Broodmound. Needs a Spawning Den.
+fr Permet à vos Terriers de faire éclore Brutes, Mères des spores et Crapauds des brumes, et à une Garenne de devenir un Tertre de la Couvée. Nécessite un Antre de frai.
+
+> Clocktower
+fr Beffroi
+
+> Builds Winders and fills a battery every 2 s. Allows 2 Boilers and 2 Ore Crushers nearby. Its ground holds a reserve of ore for its crushers (spent, they pay nothing), and its Boilers share its coal (once that's burnt they fill no batteries). Expand to fresh coal and ore.
+fr Construit des Remonteurs et remplit une batterie toutes les 2 s. Permet 2 Chaudières et 2 Broyeurs de minerai à proximité. Son sol contient une réserve de minerai pour ses broyeurs (épuisée, ils ne rapportent rien), et ses Chaudières partagent son charbon (une fois brûlé, elles ne remplissent plus de batteries). Étendez-vous vers du charbon et du minerai neufs.
+
+> Spring Tower
+fr Tour à ressort
+
+> 10 more supply. Keeps nearby constructs wound up.
+fr Ajoute 10 de ravitaillement. Garde remontés les automates proches.
+
+> Assembly Works
+fr Atelier d'assemblage
+
+> Assembles the line: Wind-up Soldiers, Threshers, and (with a Boiler) Bulwarks and Arc Throwers. Faster with blue energy.
+fr Assemble la ligne : Soldats mécaniques, Batteuses, et (avec une Chaudière) Remparts et Lance-arcs. Plus rapide avec l'énergie bleue.
+
+> Engine Hall
+fr Hall des machines
+
+> Builds the big engines: Steam Walkers, and (with a Charging Pylon) Tesla Carts, Stormcallers and Ornithopters. They cost energy (stored batteries) too. Needs an Assembly Works and a Boiler.
+fr Construit les grosses machines : Marcheurs à vapeur, et (avec un Pylône de charge) Chariots Tesla, Mande-tempête et Ornithoptères. Elles coûtent aussi de l'énergie (batteries stockées). Nécessite un Atelier d'assemblage et une Chaudière.
+
+> Farm
+fr Ferme
+
+> Ripens into a 380-gold harvest about every 40 s with a full crew. Up to 8 labourers make it grow faster, each as much as the next. Harvests draw on its Town Hall's soil: spent soil pays nothing (barren).
+fr Donne une récolte de 380 or environ toutes les 40 s avec une équipe complète. Jusqu'à 8 ouvriers la font pousser plus vite, chacun autant que le suivant. Les récoltes puisent dans la terre de son Hôtel de ville : une terre épuisée ne rapporte rien (stérile).
+
+> Powder Mill
+fr Moulin à poudre
+
+> Up to 6 labourers grind its Town Hall's saltpetre into black powder for the bank: it buys musketeers and wagons and pays for refilling soldiers' powder. Once that saltpetre is spent it grinds nothing. Soldiers and wagons nearby refill here.
+fr Jusqu'à 6 ouvriers broient le salpêtre de son Hôtel de ville en poudre noire pour la réserve : elle paie mousquetaires et chariots et le réapprovisionnement en poudre des soldats. Une fois ce salpêtre épuisé, il ne moud plus rien. Soldats et chariots proches s'y réapprovisionnent.
+
+> Horse Breeder
+fr Haras
+
+> Church
+fr Église
+
+> Sends out one Missionary. Needs a Barracks.
+fr Envoie un Missionnaire. Nécessite une Caserne.
+
+> Feeding Pit
+fr Fosse à nourriture
+
+> Grubs haul food from here to the capital (6, and one more for every 4 tiles beyond 6, up to 12). Farther from the capital pays more per grub (best from about 18 to 22 tiles). Each pit has its own ground (3,000 biomass) in a circle 5 tiles round it: spent ground yields nothing, and your pits' circles may not overlap. A pit raised over old ground takes over what was left there. Needs swamp joined to the capital's.
+fr Les larves transportent la nourriture d'ici à la capitale (6, et une de plus par tranche de 4 cases au-delà de 6, jusqu'à 12). Plus loin de la capitale, chaque larve rapporte plus (le mieux entre 18 et 22 cases environ). Chaque fosse a son propre sol (3 000 de biomasse) dans un cercle de 5 cases autour d'elle : un sol épuisé ne donne rien, et les cercles de vos fosses ne peuvent pas se chevaucher. Une fosse bâtie sur un ancien sol reprend ce qui y restait. Nécessite un marais relié à celui de la capitale.
+
+> Brood Pen
+fr Enclos de la Couvée
+
+> SACRIFICE: Brood creatures brought here are offered up for spoils (35% of their biomass cost: 9 a Raptor). The fallen give spoils too: grubs wrap the bodies on the field and carry them home.
+fr SACRIFIER : les créatures de la Couvée amenées ici sont offertes contre des dépouilles (35 % de leur coût en biomasse : 9 par Raptor). Les morts donnent aussi des dépouilles : les larves enveloppent les corps sur le terrain et les rapportent.
+
+> Roost
+fr Perchoir
+
+> Lets your Burrows hatch Skywings. Needs a Spawning Den.
+fr Permet à vos Terriers de faire éclore des Ailes-ciel. Nécessite un Antre de frai.
+
+> Boiler
+fr Chaudière
+
+> Fills a battery every second by itself, burning its Clocktower's coal (spent coal: it stops). Up to 7 Winders carry them to Ore Crushers. Constructs that stand by it a while get overcharged. Unlocks Bulwarks, Arc Throwers and the Engine Hall.
+fr Remplit seule une batterie par seconde en brûlant le charbon de son Beffroi (charbon épuisé : elle s'arrête). Jusqu'à 7 Remonteurs les portent aux Broyeurs de minerai. Les automates qui restent près d'elle un moment sont surchargés. Débloque Remparts, Lance-arcs et le Hall des machines.
+
+> Ore Crusher
+fr Broyeur de minerai
+
+> Winders bring batteries here and the charge becomes ore, drawn from its Clocktower's ore; once that's spent it pays nothing. The farther a battery travelled, the more it holds.
+fr Les Remonteurs y apportent des batteries et la charge devient du minerai, tiré du minerai de son Beffroi ; une fois épuisé, il ne rapporte rien. Plus une batterie a voyagé, plus elle contient.
+
+> Capacitor Works
+fr Atelier des condensateurs
+
+> Blue energy: every source fills blue batteries, with more charge and more time before they overload. Needs an Assembly Works.
+fr Énergie bleue : toutes les sources remplissent des batteries bleues, plus chargées et qui tiennent plus longtemps avant de saturer. Nécessite un Atelier d'assemblage.
+
+> Charging Pylon
+fr Pylône de charge
+
+> Winds up and slowly mends constructs nearby (they get overcharged after a while in its field). Unlocks the Tesla Cart, the Stormcaller and the Ornithopter.
+fr Remonte et répare lentement les automates proches (ils sont surchargés après un moment dans son champ). Débloque le Chariot Tesla, le Mande-tempête et l'Ornithoptère.
+
+> Breastplates, morions and cuirasses: unlocks the ARMOUR refit for Musketeers (they become Guardsmen: +1 armour, +20 health; 12 gold + 4 powder a man) and Horsemen (they become Cuirassiers: +1 armour, +30 health, a little slower; 30 gold). The Barracks can then train both armoured.
+fr Plastrons, morions et cuirasses : débloque le rééquipement CUIRASSE des Mousquetaires (ils deviennent Gardes : +1 armure, +20 santé ; 12 or + 4 poudre par homme) et des Cavaliers (ils deviennent Cuirassiers : +1 armure, +30 santé, un peu plus lents ; 30 or). La Caserne peut alors former les deux en version cuirassée.
+
+> Matchlock
+fr Mousquet à mèche
+
+> Better matchlocks: unlocks the refit (reload 10% faster, powder burns faster), 8 gold a man. New Musketeers come out with it.
+fr De meilleures platines à mèche : débloque le rééquipement (rechargement 10 % plus rapide, la poudre brûle plus vite), 8 or par homme. Les nouveaux Mousquetaires sortent équipés.
+
+> Flintlock
+fr Platine à silex
+
+> Flintlocks: unlocks the refit (reload 20% faster than at the start), 12 gold a man. New Musketeers come out with it.
+fr Platines à silex : débloque le rééquipement (rechargement 20 % plus rapide qu'au départ), 12 or par homme. Les nouveaux Mousquetaires sortent équipés.
+
+> Caplock
+fr Platine à percussion
+
+> Percussion caps: unlocks the refit (reload 30% faster than at the start), 16 gold a man. New Musketeers come out with it.
+fr Capsules à percussion : débloque le rééquipement (rechargement 30 % plus rapide qu'au départ), 16 or par homme. Les nouveaux Mousquetaires sortent équipés.
+
+> A socket bayonet that leaves the muzzle free: unlocks the refit (bayonet +6 damage, thrusts 15% faster), 3 gold a man. New Musketeers come out with it.
+fr Une baïonnette à douille qui laisse la bouche libre : débloque le rééquipement (baïonnette +6 dégâts, estocs 15 % plus rapides), 3 or par homme. Les nouveaux Mousquetaires sortent équipés.
+
+> A bigger shot pouch: unlocks the refit (he carries 20 shots instead of 10), 5 gold a man. Every musket soldier: Musketeers, Guardsmen and Dragoons. Recruits don't come with it.
+fr Une giberne plus grande : débloque le rééquipement (il porte 20 coups au lieu de 10), 5 or par homme. Tous les soldats à mousquet : Mousquetaires, Gardes et Dragons. Les recrues ne sortent pas équipées.
+
+> Prepared Charges
+fr Cartouches préparées
+
+> CHARGES
+fr CARTOUCHES
+
+> Powder in ready-made bags: every Field Cannon and Mortar reloads 20% faster.
+fr La poudre en sachets tout prêts : chaque Canon de campagne et Mortier recharge 20 % plus vite.
+
+> Gunner's Quadrant
+fr Quart de cercle
+
+> QUADRANT
+fr QUART
+
+> Laying the guns by the quadrant: every Field Cannon and Mortar reaches 1 tile further.
+fr Pointer les pièces au quart de cercle : chaque Canon de campagne et Mortier porte 1 case plus loin.
+
+> Cavalry Charge
+fr Charge de cavalerie
+
+> CHARGE
+fr CHARGE
+
+> The Crown
+fr La Couronne
+
+> Musketeers, cannons and mortars, and horses for them. Farms ripen into big harvests; Horse Breeders sell the horses that cavalry and guns need; Powder Mills grind each Town Hall's saltpetre into powder for muskets and cannons. Slow and strong when dug in.
+fr Mousquetaires, canons et mortiers, et des chevaux pour eux. Les Fermes donnent de grosses récoltes ; les Haras vendent les chevaux dont la cavalerie et les canons ont besoin ; les Moulins à poudre broient le salpêtre de chaque Hôtel de ville en poudre pour mousquets et canons. Lente, et forte une fois retranchée.
+
+> The Brood
+fr La Couvée
+
+> A swarm of cheap lizards. Grubs haul food from pits to the Burrow: the longer the haul, the richer the food, and each Burrow's ground runs out in time. Upgrade it to a Warren, then a Broodmound, for more eggs. Spoils come from the fallen and from offerings at the Brood Pen. Supply cap 200.
+fr Un essaim de lézards bon marché. Les larves transportent la nourriture des fosses au Terrier : plus le trajet est long, plus la nourriture est riche, et le sol de chaque Terrier s'épuise avec le temps. Améliorez-le en Garenne, puis en Tertre de la Couvée, pour plus d'œufs. Les dépouilles viennent des morts et des offrandes à l'Enclos de la Couvée. Plafond de ravitaillement 200.
+
+> The Clockwork
+fr L'Horlogerie
+
+> Constructs that run on wind and batteries. The Clocktower and Boilers fill batteries; Winders carry them to Ore Crushers (a battery fades on the road), and the batteries left waiting are your Energy. Each Clocktower's ore and coal run out in time. Supply cap 200.
+fr Des automates qui marchent au remontage et aux batteries. Le Beffroi et les Chaudières remplissent des batteries ; les Remonteurs les portent aux Broyeurs de minerai (une batterie faiblit en route), et les batteries qui attendent forment votre Énergie. Le minerai et le charbon de chaque Beffroi s'épuisent avec le temps. Plafond de ravitaillement 200.
+
+> Warren
+fr Garenne
+
+> WARREN
+fr GARENNE
+
+> Upgrade to Warren: up to 10 eggs, more health (2000). The hall keeps laying eggs and hatching meanwhile.
+fr Améliorer en Garenne : jusqu'à 10 œufs, plus de santé (2000). Le bâtiment continue de pondre et de faire éclore pendant ce temps.
+
+> Broodmound
+fr Tertre de la Couvée
+
+> BROODMOUND
+fr TERTRE
+
+> Upgrade to Broodmound: up to 15 eggs, more health (2600) and armour 2. The hall keeps laying eggs and hatching meanwhile.
+fr Améliorer en Tertre de la Couvée : jusqu'à 15 œufs, plus de santé (2600) et armure 2. Le bâtiment continue de pondre et de faire éclore pendant ce temps.
+
+> Guardsman
+fr Garde
+
+> Armoured line infantry: a Musketeer in morion and breastplate (+1 armour, +20 health). Fires at range and stabs with the bayonet up close.
+fr Infanterie de ligne cuirassée : un Mousquetaire en morion et plastron (+1 armure, +20 santé). Tire à distance et frappe à la baïonnette au contact.
+
+> Cuirassier
+fr Cuirassier
+
+> Fast armoured horseman with a pistol and a sabre: a Horseman in helmet and cuirass (+1 armour, +30 health, a little slower). Bayonets hurt him.
+fr Cavalier cuirassé rapide avec pistolet et sabre : un Cavalier en casque et cuirasse (+1 armure, +30 santé, un peu plus lent). Les baïonnettes lui font mal.
+
+> Armoured Dragoon
+fr Dragon cuirassé
+
+> A Guardsman on a horse: rides fast, dismounts to fire as a Guardsman and remounts to move on.
+fr Un Garde à cheval : va vite, descend pour tirer comme un Garde et remonte pour repartir.
+
+> Armoured Officer
+fr Officier cuirassé
+
+> A Cuirassier on foot: pistol and sabre, in his cuirass; he reloads the pistol by himself on foot. MOUNT a horse and he rides as a Cuirassier.
+fr Un Cuirassier à pied : pistolet et sabre, dans sa cuirasse ; à pied, il recharge son pistolet de lui-même. MONTER à cheval en fait un Cuirassier.
+
+> Works Farms and Powder Mills, builds and repairs. Weak in a fight.
+fr Travaille aux Fermes et aux Moulins à poudre, construit et répare. Faible au combat.
+
+> Light line infantry: 10 shots (1 powder each, paid when he comes out: no powder, bayonet only), a long reload, the bayonet up close. Hits flyers. Refills near a Mill, Barracks, Hall or Wagon. MOUNT a horse: a Dragoon.
+fr Infanterie de ligne légère : 10 coups (1 poudre chacun, payés à la sortie : sans poudre, baïonnette seule), rechargement long, baïonnette au contact. Touche les volants. Se réapprovisionne près d'un Moulin, d'une Caserne, d'un Hôtel de ville ou d'un Chariot. MONTER à cheval : un Dragon.
+
+> Each man takes up to 3 of your free horses nearby by the reins; they follow at his side. (Right-click a horse with Labourers: they lead it.)
+fr Chaque homme prend par la bride jusqu'à 3 de vos chevaux libres proches ; ils le suivent à ses côtés. (Clic droit sur un cheval avec des Ouvriers : ils le mènent.)
+
+> Let go of the reins: the horses stay where they stand and graze. Unattended, an enemy man can steal them.
+fr Lâcher la bride : les chevaux restent où ils sont et broutent. Sans surveillance, un ennemi peut les voler.
+
+> Each man walks to the nearest free horse and gets on (1.5 s): Labourer to Messenger, Musketeer to Dragoon, Guardsman to Armoured Dragoon, Missionary to Mounted Missionary, Officer to Horseman (his pistol as it is). (Right-click a horse with soldiers: they mount it.)
+fr Chaque homme va au cheval libre le plus proche et monte (1,5 s) : Ouvrier en Messager, Mousquetaire en Dragon, Garde en Dragon cuirassé, Missionnaire en Missionnaire monté, Officier en Cavalier (son pistolet tel quel). (Clic droit sur un cheval avec des soldats : ils le montent.)
+
+> Get off (1 s): the horse stands beside him, unled. He can lead it or remount it; left alone, it can be stolen.
+fr Descendre (1 s) : le cheval reste à côté de lui, sans guide. Il peut le mener ou remonter ; laissé seul, il peut être volé.
+
+> Your nearest free horse walks over and is hitched: one more each time, up to 4 in a team, each beyond the first +12% speed. (Or right-click the gun with a horse selected or led.)
+fr Votre cheval libre le plus proche vient et est attelé : un de plus à chaque fois, jusqu'à 4 par attelage, chacun au-delà du premier +12 % de vitesse. (Ou clic droit sur la pièce avec un cheval sélectionné ou mené.)
+
+> Armoured line infantry (+1 armour, +20 health): a Musketeer in morion and breastplate. Needs Armour.
+fr Infanterie de ligne cuirassée (+1 armure, +20 santé) : un Mousquetaire en morion et plastron. Nécessite la Cuirasse.
+
+> Long-range artillery (it needs a horse: one click finds or buys it). HARNESS up to 4 horses: +12% speed each. UNLIMBER to fire: round shot ploughs through lines, canister shreds light units and flyers. Needs spotters.
+fr Artillerie à longue portée (il lui faut un cheval : un clic le trouve ou l'achète). ATTELER jusqu'à 4 chevaux : +12 % de vitesse chacun. DÉTELER pour tirer : le boulet laboure les lignes, la mitraille déchiquette unités légères et volants. Nécessite des guetteurs.
+
+> Siege mortar: DEPLOY, then it lobs shells over walls 5 to 11 tiles away. The splash hurts friends too. Can't hit flyers.
+fr Mortier de siège : DÉPLOYER, puis il lance des obus par-dessus les murs, de 5 à 11 cases. L'explosion blesse aussi les alliés. Ne touche pas les volants.
+
+> Carries 120 shots of powder for the soldiers near it. No weapon, and it blows up when destroyed.
+fr Emporte 120 coups de poudre pour les soldats proches. Sans arme, et il explose quand il est détruit.
+
+> Fast armoured horseman (+1 armour, +30 health): a Horseman in helmet and cuirass, pistol and sabre. Needs Armour; his horse comes with him (one click). Bayonets hurt him.
+fr Cavalier cuirassé rapide (+1 armure, +30 santé) : un Cavalier en casque et cuirasse, pistolet et sabre. Nécessite la Cuirasse ; son cheval vient avec lui (un clic). Les baïonnettes lui font mal.
+
+> Bought at a Horse Breeder (40 gold, 15 s). LEAD it, MOUNT it, harness it to a gun or wagon, or bring it to a Barracks or Foundry: cavalry and guns need one each. Left alone near an enemy man, it's stolen.
+fr S'achète au Haras (40 or, 15 s). MENER, MONTER, atteler à une pièce ou un chariot, ou amener à une Caserne ou une Fonderie : cavalerie et canons en demandent un chacun. Laissé seul près d'un ennemi, il est volé.
+
+> A Labourer on a horse: very fast, unarmed, sees far. A scout. He can lead horses too.
+fr Un Ouvrier à cheval : très rapide, sans arme, voit loin. Un éclaireur. Il peut aussi mener des chevaux.
+
+> A Missionary on a horse: fast and unarmed. Gets off to bandage (and back on after) and to raise the fallen.
+fr Un Missionnaire à cheval : rapide et sans arme. Descend pour panser (et remonte ensuite) et pour relever les morts.
+
+> A Musketeer on a horse: rides fast, dismounts to fire (0.8 s), remounts to move. His reload waits while he rides. Needs a Horse Breeder; powder buys his 10 shots; one click trains him and his horse (40 more without a spare).
+fr Un Mousquetaire à cheval : va vite, descend pour tirer (0,8 s), remonte pour bouger. Son rechargement attend pendant qu'il chevauche. Nécessite un Haras ; la poudre paie ses 10 coups ; un clic le forme avec son cheval (40 de plus sans cheval libre).
+
+> A Guardsman on a horse: rides fast, dismounts to fire, remounts to move. Needs Armour; his horse comes with him (one click).
+fr Un Garde à cheval : va vite, descend pour tirer, remonte pour bouger. Nécessite la Cuirasse ; son cheval vient avec lui (un clic).
+
+> Officer: a Horseman on foot. One pistol shot (30 damage, 110 reach), then the sabre; he reloads the pistol by himself on foot (4 s, a charge of powder). Powder buys his pistol (5); no Horse Breeder needed. MOUNT a horse: a Horseman.
+fr Officier : un Cavalier à pied. Un coup de pistolet (30 dégâts, portée 110), puis le sabre ; à pied, il recharge son pistolet de lui-même (4 s, une charge de poudre). La poudre paie son pistolet (5) ; pas besoin de Haras. MONTER à cheval : un Cavalier.
+
+> Armoured Officer: a Cuirassier on foot, pistol and sabre, in his cuirass; reloads on foot. Needs Armour. MOUNT a horse: a Cuirassier.
+fr Officier cuirassé : un Cuirassier à pied, pistolet et sabre, dans sa cuirasse ; recharge à pied. Nécessite la Cuirasse. MONTER à cheval : un Cuirassier.
+
+> Carries 4 Musketeers or Labourers anywhere, over cliffs too. Musketeers aboard shoot 35% further. Slow and fragile.
+fr Transporte 4 Mousquetaires ou Ouvriers n'importe où, même par-dessus les falaises. Les Mousquetaires à bord tirent 35 % plus loin. Lent et fragile.
+
+> Bandages the wounded and raises fallen Crown soldiers. Can't be hurt away from enemy buildings. One per Church.
+fr Panse les blessés et relève les soldats tombés de la Couronne. Invulnérable loin des bâtiments ennemis. Un par Église.
+
+> Hauls food from Feeding Pits to a Burrow (longer hauls pay more) and turns into buildings.
+fr Transporte la nourriture des Fosses à nourriture vers un Terrier (plus le trajet est long, plus il rapporte) et se transforme en bâtiments.
+
+> Spits acid that burns and strips armour. Two hatch from each egg.
+fr Crache un acide qui brûle et ronge l'armure. Deux éclosent de chaque œuf.
+
+> Huge horned tank: charges in, knocks enemies back and batters down walls and gates.
+fr Énorme bête cornue et blindée : charge, repousse les ennemis et défonce murs et portes.
+
+> ROOT her to lob splashing spit blobs and spread swamp; MIASMA heals the Brood. Can't attack while walking.
+fr ENRACINEZ-la pour lancer des crachats à zone et étendre le marais ; MIASMES soigne la Couvée. Ne peut pas attaquer en marchant.
+
+> Floating acid sac: spits from afar until its gas runs out. On HOLD GAS it drifts in to burst as a huge acid bomb.
+fr Poche d'acide flottante : crache de loin jusqu'à épuiser son gaz. Avec RETENIR LE GAZ, elle dérive vers l'ennemi pour éclater en énorme bombe d'acide.
+
+> Flying, it hunts flyers with spines. LAND it to bite ground units (then anything can hit it). Retired: no longer laid.
+fr En vol, elle chasse les volants avec des épines. POSEZ-la pour mordre les unités au sol (tout peut alors la toucher). Retirée : n'est plus pondue.
+
+> Swamp caster. FOG makes shots miss half the time; TONGUE drags an enemy to its feet; MIASMA heals the Brood in its cloud. Weak in a fight.
+fr Lanceur des marais. BRUME fait rater les tirs une fois sur deux ; LANGUE tire un ennemi à ses pieds ; MIASMES soigne la Couvée dans son nuage. Faible au combat.
+
+> Trains Labourers. Allows 2 Farms and 1 Powder Mill nearby; its soil and saltpetre run out in time.
+fr Forme les Ouvriers. Permet 2 Fermes et 1 Moulin à poudre à proximité ; sa terre et son salpêtre s'épuisent avec le temps.
+
+> Houses 8 more supply. The first one unlocks the Barracks and the palisade.
+fr Ajoute 8 de ravitaillement. La première débloque la Caserne et la palissade.
+
+> Palisade: blocks the way. Lay it in a line: pick the start, then the end. Needs a Cottage.
+fr Palissade : bloque le passage. Posez-la en ligne : choisissez le début, puis la fin. Nécessite une Chaumière.
+
+> A palisade piece that opens for your side only. Lay it onto your own palisade to swap a piece. Needs a Cottage.
+fr Un pan de palissade qui ne s'ouvre que pour votre camp. Posez-la sur votre palissade pour remplacer un pan. Nécessite une Chaumière.
+
+> Trains Musketeers and Officers, Horsemen and Dragoons (need a Horse Breeder), and with Armour the armoured ones. Powder buys their shots as they come out (ARM WITH POWDER). Refits soldiers. Needs a Cottage. Two openings: Powder Mill first for armed Musketeers, or Horse Breeder first for a Horseman rush.
+fr Forme Mousquetaires et Officiers, Cavaliers et Dragons (Haras requis), et avec la Cuirasse leurs versions cuirassées. La poudre paie leurs coups à la sortie (ARMER DE POUDRE). Rééquipe les soldats. Nécessite une Chaumière. Deux ouvertures : Moulin à poudre d'abord pour des Mousquetaires armés, ou Haras d'abord pour un rush de Cavaliers.
+
+> Casts cannons and mortars, rigs balloons, builds powder wagons (each needs a horse: one standing here, else a Town Hall hauler leads one over from the Horse Breeder, or with none free a gun crewman comes out and leads it over; a horse never walks over alone).
+fr Fond canons et mortiers, grée des ballons, construit des chariots à poudre (chacun demande un cheval : un qui attend ici, sinon un convoyeur de l'Hôtel de ville en amène un du Haras, ou si aucun n'est libre un servant sort le chercher ; un cheval ne vient jamais seul).
+
+> Ripens into a 380-gold harvest about every 40 s with a full crew (up to 8 Labourers).
+fr Donne une récolte de 380 or environ toutes les 40 s avec une équipe complète (jusqu'à 8 Ouvriers).
+
+> Up to 6 Labourers grind the Hall's saltpetre into powder (you start with none). Unlocks Musketeers. Soldiers and wagons nearby refill here.
+fr Jusqu'à 6 Ouvriers broient le salpêtre de l'Hôtel de ville en poudre (vous commencez sans). Débloque les Mousquetaires. Soldats et chariots proches s'y réapprovisionnent.
+
+> Sends out one Missionary.
+fr Envoie un Missionnaire.
+
+> Lays eggs (up to 5): every Brood unit hatches here. The first Burrow is the capital: the only one grubs unload at. Allows 1 Brood Pen each. Upgrades to a Warren (10 eggs), then a Broodmound (15).
+fr Pond des œufs (jusqu'à 5) : toute unité de la Couvée éclot ici. Le premier Terrier est la capitale : le seul où les larves déchargent. Permet 1 Enclos de la Couvée chacun. S'améliore en Garenne (10 œufs), puis en Tertre de la Couvée (15).
+
+> 12 more supply. Spreads swamp far around it (10 tiles; plant it forward, on swamp joined to a Burrow's); if it falls, the swamp only it held shrinks back. Each makes Burrows lay eggs 10% faster (up to 3).
+fr Ajoute 12 de ravitaillement. Étend le marais loin autour de lui (10 cases ; plantez-le en avant, sur un marais relié à celui d'un Terrier) ; s'il tombe, le marais qu'il était seul à tenir recule. Chacun fait pondre les Terriers 10 % plus vite (jusqu'à 3).
+
+> Lets your Burrows hatch Brutes, Spore Mothers and Mist Toads; a Warren can grow into a Broodmound.
+fr Permet à vos Terriers de faire éclore Brutes, Mères des spores et Crapauds des brumes ; une Garenne peut devenir un Tertre de la Couvée.
+
+> Up to 6 grubs haul food from here to the Burrow. Farther from the Burrow pays more (best 18 to 22 tiles). Its own ground (3,000 biomass) lies in a 5-tile circle round it; your pits' circles may not overlap.
+fr Jusqu'à 6 larves transportent la nourriture d'ici au Terrier. Plus loin du Terrier, plus elle rapporte (le mieux de 18 à 22 cases). Son propre sol (3 000 de biomasse) forme un cercle de 5 cases autour d'elle ; les cercles de vos fosses ne peuvent pas se chevaucher.
+
+> SACRIFICE Brood creatures here for spoils (35% of their biomass cost).
+fr SACRIFIEZ ici des créatures de la Couvée contre des dépouilles (35 % de leur coût en biomasse).
+
+> Lets your Burrows hatch Skywings and Bloaters.
+fr Permet à vos Terriers de faire éclore Ailes-ciel et Gonfleurs.
+
+> Unlocks the ARMOUR refit (Guardsman: +1 armour, +20 health; Cuirassier: +1 armour, +30 health) and the armoured recruits.
+fr Débloque le rééquipement CUIRASSE (Garde : +1 armure, +20 santé ; Cuirassier : +1 armure, +30 santé) et les recrues cuirassées.
+
+> Unlocks the Matchlock refit: reload 10% faster. New Musketeers come out with it.
+fr Débloque le rééquipement Mousquet à mèche : rechargement 10 % plus rapide. Les nouveaux Mousquetaires sortent équipés.
+
+> Unlocks the Flintlock refit: reload 20% faster than at the start.
+fr Débloque le rééquipement Platine à silex : rechargement 20 % plus rapide qu'au départ.
+
+> Unlocks the Caplock refit: reload 30% faster than at the start.
+fr Débloque le rééquipement Platine à percussion : rechargement 30 % plus rapide qu'au départ.
+
+> Unlocks the Socket Bayonet refit: bayonet +6 damage, thrusts 15% faster. New Musketeers come out with it.
+fr Débloque le rééquipement Baïonnette à douille : baïonnette +6 dégâts, estocs 15 % plus rapides. Les nouveaux Mousquetaires sortent équipés.
+
+> Unlocks the Shot Pouch refit: a musket soldier carries 20 shots instead of 10. Recruits don't come with it.
+fr Débloque le rééquipement Giberne : un soldat à mousquet porte 20 coups au lieu de 10. Les recrues ne sortent pas équipées.
+
+> Every Field Cannon and Mortar reloads 20% faster.
+fr Chaque Canon de campagne et Mortier recharge 20 % plus vite.
+
+> Every Field Cannon and Mortar reaches 1 tile further.
+fr Chaque Canon de campagne et Mortier porte 1 case plus loin.
+
+> Shot, shell and black powder
+fr Boulets, obus et poudre noire
+
+> Swarm, swamp and hunger
+fr Essaim, marais et faim
+
+> Gears, steam and lightning
+fr Engrenages, vapeur et foudre
+
+> A broad river cuts the moor corner to corner; three fords.
+fr Une large rivière coupe la lande d'un coin à l'autre ; trois gués.
+
+> Small and quick: a hill in the middle with a ramp from each side.
+fr Petite et rapide : une colline au centre avec une rampe de chaque côté.
+
+> Walls of pine with gaps: a maze of lanes, easy to ambush.
+fr Des murs de pins percés de trouées : un dédale d'allées, propice aux embuscades.
+
+> A tall canyon: cliff walls leave narrow passes across the middle.
+fr Un haut canyon : les parois rocheuses laissent d'étroits passages au centre.
+
+> Four islands joined by coral shallows; the far two hold expansions.
+fr Quatre îles reliées par des hauts-fonds de corail ; les deux plus éloignées portent des expansions.
+
+> A dark wood of glowing caps; ruins and still pools in the middle.
+fr Un bois sombre aux champignons luisants ; ruines et mares dormantes au centre.
+
+> A frozen mere across the middle: three ice fords.
+fr Un étang gelé en travers du centre : trois gués de glace.
+
+> Tiny and hot: a lava flow with three basalt crossings.
+fr Minuscule et brûlante : une coulée de lave avec trois passages de basalte.
+
+> A wide fen: a reedy channel, pools and plenty of room to expand.
+fr Un vaste marécage : un chenal de roseaux, des mares et beaucoup de place pour s'étendre.
+
+> A long valley in autumn: a stream, two lookout hills, many bases.
+fr Une longue vallée en automne : un ruisseau, deux collines de guet, de nombreuses bases.
+
+> Old kingdoms on a moor: allies side by side, a crowned hill between.
+fr D'anciens royaumes sur une lande : alliés côte à côte, une colline couronnée entre eux.
+
+> Thick jungle and a winding river with five fords.
+fr Jungle épaisse et rivière sinueuse avec cinq gués.
+
+> A coast broken into islands; shallows link them.
+fr Une côte morcelée en îles ; des hauts-fonds les relient.
+
+> Two lava flows make three lanes around a black mesa.
+fr Deux coulées de lave tracent trois couloirs autour d'une mesa noire.
+
+> A mountain wall down the middle: three passes, one of them narrow.
+fr Une muraille de montagnes au centre : trois cols, dont un étroit.
+
+> Farmland and hedgerows, villages and a hill in the middle.
+fr Champs et haies, villages et une colline au centre.
+
+> Three abreast against three: walls of pine and a river with five fords.
+fr Trois de front contre trois : murs de pins et une rivière avec cinq gués.
+
+> Gigantic: two realms of four, a great river and a burnt heartland.
+fr Gigantesque : deux royaumes de quatre, un grand fleuve et un cœur brûlé.
+

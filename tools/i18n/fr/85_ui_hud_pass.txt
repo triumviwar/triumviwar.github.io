@@ -1,0 +1,75 @@
+> Alert %s: %s (%d s ago)
+fr Alerte %s : %s (il y a %d s)
+
+> %s finished.
+fr %s terminé.
+
+> %s researched.
+fr %s recherché.
+
+> SUPPLY BLOCKED: production is waiting.
+fr RAVITAILLEMENT BLOQUÉ : la production attend.
+
+> No alerts yet.
+fr Aucune alerte pour l'instant.
+
+> ALERT
+fr ALERTE
+
+> Home
+fr Origine
+
+> Jump to last alert
+fr Aller à la dernière alerte
+
+> Jump to last alert (Home)
+fr Aller à la dernière alerte (Origine)
+
+> Moves the view to the newest alert: under attack, a building finished, a research done. Press again within 4 s for the one before.
+fr Amène la vue sur l'alerte la plus récente : attaque, bâtiment terminé, recherche finie. Appuyez à nouveau dans les 4 s pour la précédente.
+
+> Alerts kept: %d (the last %d).
+fr Alertes gardées : %d (les %d dernières).
+
+> A building's button: its key works only when no unit command has it.
+fr Bouton d'un bâtiment : sa touche ne marche que si aucun ordre d'unité ne l'utilise.
+
+> +%d a minute in · %d a minute spent (the last minute)
+fr +%d par minute reçus · %d par minute dépensés (dernière minute)
+
+> Workers %d · Army %d · In production %d
+fr Travailleurs %d · Armée %d · En production %d
+
+> Press SACRIFICE again to offer up all %d (they can't come back).
+fr Appuyez de nouveau sur SACRIFIER pour offrir les %d (ils ne reviendront pas).
+
+> SHOW APM
+fr AFFICHER L'APM
+
+> Glows while a worker is idle.
+fr S'allume quand un travailleur est inactif.
+
+> Glows red while some of your army is fighting.
+fr S'allume en rouge quand une partie de votre armée combat.
+
+> Glows blue while every one of them is idle: nothing training or researching.
+fr S'allume en bleu quand tous sont inactifs : aucune formation ni recherche.
+
+> View %d saved.
+fr Vue %d sauvegardée.
+
+> View %d is empty: hold the tab to save this view.
+fr La vue %d est vide : maintenez l'onglet pour sauvegarder cette vue.
+
+> View F%d is empty: Shift+F%d saves this view.
+fr La vue F%d est vide : Shift+F%d sauvegarde cette vue.
+
+> Researching %s · %d s
+fr Recherche de %s · %d s
+
+> Making %s · %d s
+fr Production de %s · %d s
+
+> (+%d waiting)
+fr (+%d en attente)
+

@@ -1,0 +1,244 @@
+# Triumviwar: French glossary (fr). Every translator (person or AI) keeps these names.
+# One line: English = français   (notes after a #). The game's own name stays "Triumviwar".
+# Writing rules for fr:
+#  - clear, modern French; the player is addressed with "vous". The story texts (the campaign, the King, the
+#    priests) a little formal, never archaic or pompous
+#  - NO DASHES in anything a character says or the game shows as a sentence: no " - ", no em/en dash (— –). Use a
+#    comma, a colon, a full stop or brackets instead. (Hyphens INSIDE words are fine: peut-être, Saint-Pierre.)
+#  - typography: a NON-BREAKING SPACE (U+00A0) before : ; ! ? and inside « » guillemets (« texte »). Quotes are « ».
+#  - keep EXACTLY: %s %d %.1f %% and the ORDER of the placeholders (the game fills them left to right; rephrase the
+#    sentence so the order stays), "\n" line breaks (same number), " · " separators, [tags], {braces}, key letters
+#    (Q, W, Shift, Esc, F10, Ctrl...), numbers, "x2", file names, paths, URLs, switch words like `cbl:on`
+#  - CAPITALS: what is in CAPITALS in English stays in CAPITALS in French, with the accents (É, À, È). Buttons and
+#    short labels must stay SHORT: aim at no more than ~1.2x the English length; abbreviate if needed (« RECH. »,
+#    « MUN. »). Never translate a one-word button with a sentence.
+#  - numbers: a decimal comma in running text (2,5 s), but never change a placeholder (%.1f stays %.1f)
+#  - names below are fixed. A person's or place's name not listed: keep it as in English (Portuguese, German...
+#    names are not frenchified) unless French has a real, usual form (Lisbonne, Manille, le Tibre)
+#  - the Brood is ANIMALS: never give a creature a will, a plan or feelings ("il", "elle" for a creature is fine)
+
+# ---- the three sides
+The Crown = la Couronne        # (faction label: Couronne)
+Crown = Couronne
+The Clockwork = l'Horlogerie   # (faction label: Horlogerie; adjective: horloger / horlogère / de l'Horlogerie)
+Clockwork = Horlogerie
+The Brood = la Couvée          # (faction label: Couvée)
+Brood = Couvée
+the King = le Roi
+King Constantine IV = le roi Constantin IV
+
+# ---- resources and rules
+gold = or
+powder = poudre                 # shots = coups / munitions
+saltpetre = salpêtre
+soil = terre                    # a Farm's / Town Hall's soil pool (« la terre de la ferme »)
+supply = ravitaillement         # the unit cap; SUPPLY BLOCK = RAVITAILLEMENT BLOQUÉ; short label RAVIT.
+cogs = rouages                  # the Clockwork's money
+brass = laiton
+Tension = Tension
+wind / wound / wind up = remontage / remonté / remonter
+run down (clockwork) = à plat
+spring life = vie du ressort
+food = nourriture
+spoils = dépouilles             # what the Brood takes from bodies
+swamp = marais
+income = revenu
+army value = valeur de l'armée
+bank (resources held) = réserve
+
+# ---- the Crown: units
+Labourer = Ouvrier
+Musketeer = Mousquetaire
+Field Cannon = Canon de campagne
+Mortar = Mortier
+Powder Wagon = Chariot à poudre
+Horseman = Cavalier
+Horse = Cheval
+Messenger = Messager
+Dragoon = Dragon
+Officer = Officier
+Guardsman = Garde
+Cuirassier = Cuirassier
+Armoured Dragoon = Dragon cuirassé
+Armoured Officer = Officier cuirassé
+Observation Balloon = Ballon d'observation
+Missionary = Missionnaire
+Mounted Missionary = Missionnaire monté
+Pikeman = Piquier
+Drummer = Tambour
+Fifer = Fifre
+Piper = Cornemuseur
+band (Drummer + Fifer + Piper) = fanfare
+Gun Crewman = Servant
+Hauler = Convoyeur
+canister = mitraille   round shot = boulet   shell = obus
+# ---- the Crown: buildings
+Town Hall = Hôtel de ville
+Cottage = Chaumière
+Palisade = Palissade
+Gate = Porte
+Barracks = Caserne
+Armoury = Armurerie
+Foundry = Fonderie
+Farm = Ferme
+Powder Mill = Moulin à poudre   # (short: Moulin)
+Horse Breeder = Haras
+Church = Église
+Nitre Beds = Nitrière
+# ---- the Crown: research
+Armour = Cuirasse
+Matchlock = Mousquet à mèche
+Flintlock = Platine à silex
+Caplock = Platine à percussion
+Socket Bayonet = Baïonnette à douille
+Shot Pouch = Giberne
+Prepared Charges = Cartouches préparées
+Gunner's Quadrant = Quart de cercle
+Cavalry Charge = Charge de cavalerie
+ARM WITH POWDER = ARMER DE POUDRE
+UNLIMBER / LIMBER = DÉTELER / ATTELER   # (limbered / unlimbered = attelé / dételé, en batterie)
+MOUNT / DISMOUNT = MONTER / DESCENDRE
+
+# ---- the Clockwork: units
+Winder = Remonteur
+Clock Soldier = Soldat-horloge
+Springer = Sauteur
+Netter = Rétiaire
+Pendulum = Pendule            # (le Pendule)
+Swift = Martinet
+Ticking Owl = Hibou tic-tac
+Spring Ballista = Baliste à ressort
+Great Winder = Grand Remonteur
+Brass Serpent = Serpent de laiton
+Hydra (linked Serpents) = Hydre
+Tin Militia = Milice de fer-blanc
+Wind-up Soldiers = Soldats mécaniques
+Jack = Jacquemart
+# ---- the Clockwork: buildings
+Clocktower = Beffroi
+Cog Press = Presse à rouages
+Mainspring = Grand Ressort
+Regulator = Régulateur
+Escapement = Échappement
+Light Works = Atelier léger
+Heavy Works = Atelier lourd
+Movement Works = Atelier léger   # (old name of the same building)
+Clock Aviary = Volière mécanique
+Ratchet Turret = Tourelle à cliquet
+Small Gear / Big Gear = Petit engrenage / Grand engrenage
+gear link / meshing = liaison d'engrenages / engrènement   (LINKS / NO LINK / CLASH = LIÉ / NON LIÉ / CONFLIT)
+cliff shaft = arbre de falaise
+idler cog = pignon fou
+Boiler = Chaudière
+# ---- the Clockwork: research
+High Leap = Grand Bond
+Shield Wall = Mur de boucliers
+Long Chain = Longue Chaîne
+
+# ---- the Brood
+Brood Mother = Mère de la Couvée   # (short: la Mère)
+the Queen = la Reine
+Grub = Larve
+Egg = Œuf
+Raptors / Raptor = Raptors / Raptor
+Spitters / Spitter = Cracheurs / Cracheur
+Brute = Brute
+Mist Toad = Crapaud des brumes
+Mound Turtle = Tortue-tertre
+Rootmaw = Gueule-racine (pl. Gueules-racines)
+Sire = Géniteur   (the fathers)
+Tyrant Sire = Géniteur tyran
+Venom Sire = Géniteur venimeux
+Storm Sire = Géniteur des tempêtes
+Challenger = Prétendant
+Tyrant Challenger = Prétendant tyran
+Venom Challenger = Prétendant venimeux
+Storm Challenger = Prétendant des tempêtes
+Hatchlings = Vouivreaux   (the small wyverns; one = Vouivreau)
+wyvern = vouivre
+Food Pile = Tas de nourriture
+Feeding Pit = Fosse à nourriture
+biomass = biomasse
+# Brood research / abilities / commands
+Pack Hunt = Chasse en meute
+Quick Roots = Racines rapides
+Bigger Clutch = Ponte accrue
+Swamp Mending = Soin du marais
+Long Spit = Crachat lointain
+Battering Horns = Cornes de bélier
+Updraft = Courant ascendant
+Fog Bank = Banc de brume
+Miasma Cloud = Nuage de miasmes
+TONGUE = LANGUE
+Lure / Storm Lure = Leurre / Leurre des tempêtes
+GROW = GRANDIR   MATURE = MÛRIR   ROOT = S'ENRACINER (short: ENRACINER)   UPROOT = DÉRACINER   LAY = PONDRE   HATCH = ÉCLORE
+rooted / uprooted = enraciné / déraciné
+# old Brood (removed, still in old texts)
+Spore Mother = Mère des spores   Bloater = Gonfleur   Skywing = Aile-ciel   Burrow = Terrier
+
+# ---- commands and the HUD
+attack-move = attaque-déplacement   HOLD = TENIR   STOP = STOP   PATROL = PATROUILLE   RELOAD = RECHARGER
+REPAIR = RÉPARER   BUILD = CONSTRUIRE   DEMOLISH = DÉMOLIR   CANCEL = ANNULER   TRAIN = FORMER   RESEARCH = RECHERCHE
+rally point = point de ralliement   worker = travailleur   hall = base principale (Town Hall / Clocktower / Brood Mother together)
+scout = éclaireur (to scout = reconnaître)   rush = rush   harass = harcèlement   expansion = expansion
+natural (expansion) = expansion naturelle   wave (attack) = vague   push = poussée
+the computer / the AI = l'ordinateur   Easy / Normal / Hard / Brutal = Facile / Normal / Difficile / Brutal   OPTIMAL = OPTIMAL
+plan names: Balanced = Équilibré   Economy = Économie   Rush = Rush   Timing (attack) = Attaque minutée
+Light / Armored / Massive (unit tags) = Léger / Blindé / Massif
+fog (of war) = brouillard de guerre   flyer = volant   ground = sol   high ground = hauteur   ramp = rampe
+tile = case   minimap = minicarte   hotkey = raccourci   tooltip = infobulle   card (command card) = carte
+
+# ---- menus and modes
+PLAY = JOUER   CONTINUE = CONTINUER   TUTORIAL = TUTORIEL   CAMPAIGN = CAMPAGNE   SKIRMISH = ESCARMOUCHE
+WORLD WAR = GUERRE MONDIALE   TOURNAMENTS = TOURNOIS   MULTIPLAYER = MULTIJOUEUR   RANKED = CLASSÉ   UNRANKED = AMICAL
+EXTRAS = EXTRAS   REPLAYS = REPLAYS   EDITOR = ÉDITEUR   ACHIEVEMENTS = SUCCÈS   SETTINGS = OPTIONS   EXIT = QUITTER
+PATCH NOTES = NOTES DE VERSION   BACK = RETOUR   LANGUAGE = LANGUE   OK = OK   YES / NO = OUI / NON
+co-op = coopération (COOP)   versus = affrontement (VERSUS)
+match log = journal de partie   spectator = spectateur   room = salon   host = héberger   join = rejoindre
+Ironman = Ironman   checkpoint = point de contrôle   save / load = sauvegarder / charger   match = partie
+map editor = éditeur de cartes   war map = carte de guerre   hub = quartier général (the campaign's room)
+
+# ---- the story: people (fixed)
+Lord Edmund Fairleigh / Field Marshal Fairleigh = Lord Edmund Fairleigh / le maréchal Fairleigh
+Governor = gouverneur
+Tomasz Wierzbicki / Father Tomasz = Tomasz Wierzbicki / le père Tomasz
+Matteo Ruggieri (Captain / Colonel / General) = Matteo Ruggieri (capitaine / colonel / général)
+Étienne Varenne = Étienne Varenne
+Rouvière = Rouvière
+Meister Hollweg = Maître Hollweg
+Jakob = Jakob
+Father Ferrer = le père Ferrer
+Brother Anselm = frère Anselme     Padre Anselmo = Padre Anselmo
+Lindqvist = Lindqvist
+Valadares = Valadares
+Linnea = Linnea   (the scientists' name for a Brood Mother: an animal, never a person)
+Pieter = Pieter
+Teles = Teles    Joaquim = Joaquim    Benedito = Benedito
+Father Inácio Lourenço = le père Inácio Lourenço
+Tiago = Tiago    Ned Hollins = Ned Hollins    Sergeant Angus Ross = le sergent Angus Ross
+Colonel von Rauch = le colonel von Rauch
+Rui Amaral = Rui Amaral
+the Cardinal Dean = le cardinal doyen
+the Free Assembly = l'Assemblée libre
+the Perpetual (Hollweg's machine) = la Perpétuelle
+the stop-work = le cran d'arrêt
+the Honest One = l'Honnête
+the Machine = la Machine
+the guild = la guilde
+the Naturalist / the Clockmaker (storylines) = le Naturaliste / l'Horloger
+the Academy = l'Académie
+the Church / the Inquisition = l'Église / l'Inquisition
+the heir = l'héritier
+the Post-Modern Age / the Apostasy = l'Âge postmoderne / l'Apostasie
+the ghost in the machine = le fantôme dans la machine
+the Old Mother = la Vieille Mère
+
+# ---- the story: places
+Rome = Rome   Saint Peter's = Saint-Pierre   the Tiber = le Tibre   Castel Sant'Angelo = le château Saint-Ange
+Virginia = la Virginie   Lyon = Lyon   Paris = Paris   Nuremberg = Nuremberg   Fürth = Fürth
+Notre-Dame = Notre-Dame   the Bastille = la Bastille   the Seine = la Seine   Hôtel de Ville (Paris) = l'Hôtel de Ville
+Concórdia = Concórdia   Rio Negro = Rio Negro   Barra do Rio Negro = Barra do Rio Negro   Óbidos = Óbidos
+Vila Rica = Vila Rica   Minas Gerais = Minas Gerais   São Rafael = São Rafael   São Francisco = São Francisco
+the Amazon = l'Amazone   the sertão = le sertão   Brazil = le Brésil   Lisbon = Lisbonne   Goa = Goa   Kongo = le Kongo
+Nagasaki = Nagasaki   Manila = Manille   Ethiopia = l'Éthiopie   Potosí = Potosí
+the Americas / Africa / the Indies / the Southern Seas / Europe = les Amériques / l'Afrique / les Indes / les Mers du Sud / l'Europe

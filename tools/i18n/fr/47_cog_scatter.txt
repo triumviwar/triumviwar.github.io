@@ -1,0 +1,30 @@
+> SCATTER COGS
+fr SEMER DES ROUAGES
+
+> Scatter cogs
+fr Semer des rouages
+
+> Tap a spot within %d tiles (it rolls closer if it must): the key arm winds, then the hopper flings cogs, bolts and springs that litter a circle of %.1f tiles for %d s. Enemies on the ground in the litter move %d%% slower (their attacks are not slowed); flyers and your own units are not slowed. The hopper refills in %d s.
+fr Touchez un endroit à moins de %d cases (il roule plus près s'il le faut) : le bras à clé se remonte, puis la trémie projette rouages, boulons et ressorts qui jonchent un cercle de %.1f cases pendant %d s. Les ennemis au sol dans les débris vont %d%% plus lentement (leurs attaques ne sont pas ralenties) ; les volants et vos propres unités ne sont pas ralentis. La trémie se remplit en %d s.
+
+> %d cogs  ·  %d s
+fr %d rouages  ·  %d s
+
+> Only a Great Winder can SCATTER COGS.
+fr Seul un Grand Remonteur peut SEMER DES ROUAGES.
+
+> The hopper is still filling: SCATTER COGS in %d s.
+fr La trémie se remplit encore : SEMER DES ROUAGES dans %d s.
+
+> Not enough cogs: SCATTER COGS needs %d.
+fr Pas assez de rouages : SEMER DES ROUAGES en demande %d.
+
+> Tap where to SCATTER COGS (enemies on the ground in the litter are slowed)
+fr Touchez où SEMER DES ROUAGES (les ennemis au sol dans les débris sont ralentis)
+
+> Click where to SCATTER COGS (enemies on the ground in the litter are slowed)
+fr Cliquez où SEMER DES ROUAGES (les ennemis au sol dans les débris sont ralentis)
+
+> %d cogs: litters %.1f tiles for %d s; enemies on the ground in it move %d%% slower.
+fr %d rouages : jonche %.1f cases pendant %d s ; les ennemis au sol dedans vont %d%% plus lentement.
+

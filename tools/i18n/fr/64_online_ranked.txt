@@ -1,0 +1,111 @@
+> RANKED
+fr CLASSÉ
+
+> LEADERBOARD
+fr CLASSEMENT
+
+> Signing in...
+fr Connexion...
+
+> SEARCHING FOR AN OPPONENT
+fr RECHERCHE D'UN ADVERSAIRE
+
+> MATCH FOUND
+fr PARTIE TROUVÉE
+
+> MATCH FOUND: starting the match server...
+fr PARTIE TROUVÉE : lancement du serveur de partie...
+
+> Connecting to the match server...
+fr Connexion au serveur de partie...
+
+> FIND A MATCH
+fr TROUVER UNE PARTIE
+
+> LADDER ADDRESS
+fr ADRESSE DU CLASSEMENT
+
+> SIGN IN AGAIN
+fr SE RECONNECTER
+
+> EUROPE
+fr EUROPE
+
+> N. AMERICA
+fr AM. DU NORD
+
+> S. AMERICA
+fr AM. DU SUD
+
+> ASIA
+fr ASIE
+
+> ALL
+fr TOUS
+
+> Ranked 1v1 on our servers: the match runs on a server, not on either player's device, so neither side can see through the fog or fake a result. Your rating moves with every match (the first 5 are placement matches).
+fr Classé en 1v1 sur nos serveurs : la partie tourne sur un serveur, pas sur l'appareil d'un joueur, donc aucun camp ne peut voir à travers le brouillard ni truquer un résultat. Votre cote bouge à chaque partie (les 5 premières sont des parties de placement).
+
+> You play %s. A match is found for a rating close to yours; the wider the wait, the wider the search.
+fr Vous jouez %s. On vous trouve un adversaire de cote proche ; plus l'attente est longue, plus la recherche s'élargit.
+
+> PLACEMENT: %d matches left
+fr PLACEMENT : %d parties restantes
+
+> RATING %d
+fr COTE %d
+
+> %d won, %d lost
+fr %d gagnées, %d perdues
+
+> Against %s (%s, rating %d)
+fr Contre %s (%s, cote %d)
+
+> You: placement, %d matches left
+fr Vous : placement, %d parties restantes
+
+> You: #%s, rating %d
+fr Vous : n° %s, cote %d
+
+> Nobody has finished their placement matches yet.
+fr Personne n'a encore fini ses parties de placement.
+
+> RANKED: waiting for the server's result...
+fr CLASSÉ : en attente du résultat du serveur...
+
+> RANKED: %s
+fr CLASSÉ : %s
+
+> NO RESULT
+fr AUCUN RÉSULTAT
+
+> You are banned from ranked play %s: %s. To appeal: %s
+fr Vous êtes exclu des parties classées %s : %s. Pour faire appel : %s
+
+> for good
+fr définitivement
+
+> until %s
+fr jusqu'au %s
+
+> The match could not start: %s
+fr La partie n'a pas pu démarrer : %s
+
+> Can't reach the ranked server.
+fr Impossible de joindre le serveur classé.
+
+> The ranked server said no (%d).
+fr Le serveur classé a refusé (%d).
+
+> Something went wrong.
+fr Un problème est survenu.
+
+> Too many orders at once: some were dropped.
+fr Trop d'ordres à la fois : certains ont été ignorés.
+
+> This ranked match refused you: %s.
+fr Cette partie classée vous a refusé : %s.
+
+> Player %d is in.
+fr Le joueur %d est entré.
+

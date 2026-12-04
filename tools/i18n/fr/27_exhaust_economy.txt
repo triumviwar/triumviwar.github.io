@@ -1,0 +1,117 @@
+> A spreading machine of gears. Every building sits in a ring of ground gears that must mesh with the Clocktower's: unlinked buildings stop. Winders wind the Cog Presses for COGS, the money, and the Mainspring for TENSION. Each Clocktower's brass and spring life run out in time. Supply cap 200.
+fr Une machine d'engrenages qui s'étend. Chaque bâtiment est posé dans un anneau d'engrenages au sol qui doit engrener avec celui du Beffroi : les bâtiments non liés s'arrêtent. Les Remonteurs remontent les Presses à rouages pour les ROUAGES, la monnaie, et le Grand Ressort pour la TENSION. Le laiton et la vie du ressort de chaque Beffroi s'épuisent avec le temps. Ravitaillement maximal 200.
+
+> Presses COGS from its Clocktower's brass: nothing by itself, and every Winder winding it adds the same share (SMALL gear: up to 5 Winders; BIG gear: less per Winder but up to 8, and more in all from 6). It works at full speed when its gear ring meshes with the Clocktower's or a Mainspring's, less farther out. Spent brass pays nothing: expand to a new Clocktower. 2 per Clocktower. Must stay linked to the gear field.
+fr Presse des ROUAGES avec le laiton de son Beffroi : rien toute seule, et chaque Remonteur qui la remonte ajoute la même part (PETIT engrenage : jusqu'à 5 Remonteurs ; GRAND engrenage : moins par Remonteur mais jusqu'à 8, et plus au total dès 6). Elle tourne à pleine vitesse quand son anneau d'engrenage engrène avec celui du Beffroi ou d'un Grand Ressort, moins plus loin. Un laiton épuisé ne rapporte rien : étendez-vous vers un nouveau Beffroi. 2 par Beffroi. Doit rester liée au réseau d'engrenages.
+
+> FATIGUED
+fr FATIGUÉ
+
+> Spring life %d / %d
+fr Vie du ressort %d / %d
+
+> Spring life
+fr Vie du ressort
+
+> spring life
+fr vie du ressort
+
+> The %s at your %s is spent: %s. Expand to fresh %s.
+fr La ressource %s de votre %s est épuisée : %s. Étendez-vous vers une nouvelle ressource %s.
+
+> its presses yield nothing
+fr ses presses ne rendent rien
+
+> its crushers pay nothing
+fr ses broyeurs ne rapportent rien
+
+> The spring life at your Clocktower is running low (%d%% left): plan a new Clocktower for fresh Tension.
+fr La vie du ressort de votre Beffroi s'épuise (%d%% restants) : prévoyez un nouveau Beffroi pour une Tension neuve.
+
+> Barren: its Town Hall's soil is spent, it grows nothing. Expand to fresh land.
+fr Stérile : la terre de son Hôtel de ville est épuisée, elle ne produit rien. Étendez-vous vers une terre neuve.
+
+> Nobody works it: it grows nothing (+%d gold a harvest with a crew)
+fr Personne n'y travaille : elle ne produit rien (+%d or par récolte avec une équipe)
+
+> Harvest in %ds · +%d gold
+fr Récolte dans %ds · +%d or
+
+> spent: its farms pay nothing
+fr épuisée : ses fermes ne rapportent rien
+
+> Brass: %d left%s · Spring life: %d left%s · allows 2 Cog Presses and 1 Mainspring nearby
+fr Laiton : %d restant%s · Vie du ressort : %d restante%s · autorise 2 Presses à rouages et 1 Grand Ressort autour
+
+> Spring life: %d left%s
+fr Vie du ressort : %d restants%s
+
+> allows 2 Cog Presses and 1 Mainspring nearby
+fr permet 2 Presses à rouages et 1 Grand Ressort à proximité
+
+> (spent: its presses yield nothing; expand)
+fr (épuisé : ses presses ne rendent rien ; étendez-vous)
+
+> (spent: its Mainspring is FATIGUED; expand)
+fr (épuisée : son Grand Ressort est FATIGUÉ ; étendez-vous)
+
+> brass spent: it presses nothing; expand to a new Clocktower
+fr laiton épuisé : elle ne presse rien ; étendez-vous vers un nouveau Beffroi
+
+> x the brass (nothing once it is spent).
+fr x le laiton (rien une fois épuisé).
+
+> Winders winding the Cog Press: it presses cogs from the Clocktower's brass, %.1f a second with all %d; with nobody on it, nothing, and each Winder adds the same share, about %.2f a second.
+fr Remonteurs à la Presse à rouages : elle presse des rouages avec le laiton du Beffroi, %.1f par seconde avec les %d ; sans personne, rien, et chaque Remonteur ajoute la même part, environ %.2f par seconde.
+
+> Labourers working the Farm. With all %d it ripens a %d-gold harvest every %d s; with nobody it grows nothing, and each farmer adds the same share: about %d gold a minute each. Harvests draw on the Town Hall's soil: once it is spent the Farm pays nothing.
+fr Ouvriers à la Ferme. Avec les %d, elle mûrit une récolte de %d or toutes les %d s ; sans personne, rien ne pousse, et chaque fermier ajoute la même part : environ %d or par minute chacun. Les récoltes puisent dans la terre de l'Hôtel de ville : une fois épuisée, la Ferme ne rapporte rien.
+
+> Soil: each Town Hall's farmland holds 9,000 gold that its farms draw out harvest by harvest (shown as "Soil: %" on the hall and its farms). Spent soil turns the fields yellow-brown and they pay nothing (and a Farm with nobody working it grows nothing): expand, and a new Town Hall brings fresh land.
+fr Terre : les champs de chaque Hôtel de ville contiennent 9 000 or que ses fermes tirent récolte après récolte (affiché « Terre : % » sur la base et ses fermes). Une terre épuisée jaunit les champs et ne rapporte rien (et une Ferme sans personne pour la travailler ne produit rien) : étendez-vous, un nouvel Hôtel de ville apporte une terre neuve.
+
+> COGS AND TENSION: Winders wind the Cog Presses (2 per Clocktower) for COGS, the money: a press with nobody on it presses nothing, and each Winder adds the same share (up to 5 Winders, 7.2 cogs a second). They crank the Mainspring (1 per Clocktower) for TENSION, the second resource (up to 3 Winders, 2 a second). Winders also repair (repairs cost cogs) and go with the army.
+fr ROUAGES ET TENSION : les Remonteurs actionnent les Presses à rouages (2 par Beffroi) pour les ROUAGES, l'argent : une presse sans personne ne presse rien, et chaque Remonteur ajoute la même part (jusqu'à 5 Remonteurs, 7,2 rouages par seconde). Ils tournent la manivelle du Grand Ressort (1 par Beffroi) pour la TENSION, la seconde ressource (jusqu'à 3 Remonteurs, 2 par seconde). Les Remonteurs réparent aussi (les réparations coûtent des rouages) et accompagnent l'armée.
+
+> Winds TENSION, the Clockwork's second resource: nothing by itself, more for every Winder cranking it (SMALL gear: up to 3; BIG gear: up to 6, more in all at 5 or 6). It draws its Clocktower's SPRING LIFE (1,320 Tension): it winds less as that runs down, and spent, the spring is FATIGUED (it has taken a set) and winds at 5%: expand to a new Clocktower for full strength. 1 per Clocktower. Each Mainspring stores 200 Tension (big: 400): winding stops when you hold what your Mainsprings store. It also DRIVES the rings that mesh with it, like the Clocktower. Anything that costs Tension is made only where a Mainspring's ring meshes: the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters. Must stay linked to the gear field.
+fr Produit la TENSION, la seconde ressource de l'Horlogerie : rien seul, davantage pour chaque Remonteur à la manivelle (PETIT engrenage : jusqu'à 3 ; GRAND engrenage : jusqu'à 6, plus au total à 5 ou 6). Il puise dans la VIE DU RESSORT de son Beffroi (1 320 Tension) : il remonte moins à mesure qu'elle baisse, et une fois épuisée, le ressort est FATIGUÉ (il s'est déformé) et remonte à 5% : étendez-vous vers un nouveau Beffroi pour retrouver toute sa force. 1 par Beffroi. Chaque Grand Ressort stocke 200 Tension (grand : 400) : le remontage s'arrête quand vous détenez ce que vos Grands Ressorts peuvent stocker. Il ENTRAÎNE aussi les anneaux qui s'engrènent avec lui, comme le Beffroi. Tout ce qui coûte de la Tension ne se fabrique que là où l'anneau d'un Grand Ressort s'engrène : l'Échappement, la Volière mécanique, l'Atelier lourd, et un Atelier léger pour ses Sauteurs et Rétiaires. Doit rester relié au champ d'engrenages.
+
+> The blueprint of the machine: builds Winders, takes in the cogs and unlocks the other buildings. Its gear ring is the biggest: every building must mesh with it, directly or through others, or it stops. Allows 2 Cog Presses and 1 Mainspring nearby. Its ground holds 9,000 raw brass for its presses (spent, they yield nothing) and 1,320 SPRING LIFE for its Mainspring (it winds less as that runs down, 5% once spent). A new Clocktower brings fresh brass and spring life and starts its own gear field.
+fr Le plan de la machine : produit les Remonteurs, reçoit les rouages et débloque les autres bâtiments. Son anneau d'engrenage est le plus grand : chaque bâtiment doit s'engrener avec lui, directement ou par d'autres, sinon il s'arrête. Permet 2 Presses à rouages et 1 Grand Ressort à proximité. Son sol contient 9 000 de laiton brut pour ses presses (épuisé, elles ne rendent rien) et 1 320 de VIE DU RESSORT pour son Grand Ressort (il remonte moins à mesure qu'elle baisse, 5% une fois épuisée). Un nouveau Beffroi apporte du laiton et de la vie du ressort neufs et lance son propre champ d'engrenages.
+
+> Up to 6 labourers grind its Town Hall's saltpetre into black powder for the bank: it buys musketeers and wagons and pays for refilling soldiers' powder. It grinds less as that saltpetre runs down, and 15% once it is spent. Soldiers and wagons nearby refill here.
+fr Jusqu'à 6 ouvriers broient le salpêtre de son Hôtel de ville en poudre noire pour la réserve : elle paie mousquetaires et chariots et le réapprovisionnement des soldats en poudre. Il broie moins à mesure que le salpêtre baisse, et à 15% une fois épuisé. Soldats et chariots proches se réapprovisionnent ici.
+
+> Trains labourers. Right-click Labourers onto it to make them haulers: they lead horses to the Barracks and Foundry (with none free, a Foundry sends a gun crewman for its gun's horse) and carry powder kegs to the Wagons. Each Town Hall allows 2 Farms and 1 Powder Mill nearby. Its farmland holds a reserve of gold (once the farms have drawn it out they pay nothing) and its ground a reserve of saltpetre for the Mill (spent, the Mill grinds at 15%). Expand to fresh land.
+fr Forme des ouvriers. Clic droit avec des Ouvriers dessus pour en faire des convoyeurs : ils mènent les chevaux à la Caserne et à la Fonderie (si aucun n'est libre, la Fonderie envoie un servant chercher le cheval de sa pièce) et portent des barils de poudre aux Chariots. Chaque Hôtel de ville permet 2 Fermes et 1 Moulin à poudre à proximité. Ses champs contiennent une réserve d'or (une fois tirée par les fermes, elles ne rapportent rien) et son sol une réserve de salpêtre pour le Moulin (épuisé, le Moulin broie à 15%). Étendez-vous vers une terre neuve.
+
+> FATIGUED: the spring has taken a set (its Clocktower's spring life is spent): it winds at %d%%. A Mainspring by a new Clocktower winds at full strength.
+fr FATIGUÉ : le ressort s'est déformé (la vie du ressort de son Beffroi est épuisée) : il remonte à %d%%. Un Grand Ressort près d'un nouveau Beffroi remonte à pleine force.
+
+> its Mill grinds at %d%%
+fr son Moulin broie à %d%%
+
+> The spring life at your Clocktower is spent: its Mainspring is FATIGUED (it has taken a set) and winds at %d%% from now on. A Mainspring by a new Clocktower winds at full strength.
+fr La vie du ressort de votre Beffroi est épuisée : son Grand Ressort est FATIGUÉ (il s'est déformé) et remonte désormais à %d%%. Un Grand Ressort près d'un nouveau Beffroi remonte à pleine force.
+
+> spent: the Mill grinds at %d%%
+fr épuisé : le Moulin broie à %d%%
+
+> saltpetre spent: it grinds at %d%%; expand to a new Town Hall
+fr salpêtre épuisé : il broie à %d%% ; étendez-vous vers un nouvel Hôtel de ville
+
+> Labourers grinding the Town Hall's saltpetre into black powder, about %d powder a minute each (%d with all %d). Powder buys Musketeers and Powder Wagons and refills your soldiers' shots. It grinds less as the saltpetre runs down, and %d%% of that once it is spent.
+fr Ouvriers broyant le salpêtre de l'Hôtel de ville en poudre noire, environ %d poudre par minute chacun (%d avec les %d). La poudre paie Mousquetaires et Chariots à poudre et recharge les munitions de vos soldats. Il broie moins à mesure que le salpêtre baisse, et %d%% de cela une fois épuisé.
+
+> Winders cranking the Mainspring: it winds Tension from its Clocktower's spring life, %.1f a second with all %d; with nobody on it, nothing, and each Winder adds the same share, about %.2f a second. Winding stops when you hold what your Mainsprings store. It winds less as the spring life runs down; once it is spent the spring is FATIGUED (it has taken a set) and winds at %d%%.
+fr Remonteurs à la manivelle du Grand Ressort : il produit de la Tension avec la vie du ressort de son Beffroi, %.1f par seconde avec les %d ; sans personne, rien, et chaque Remonteur ajoute la même part, environ %.2f par seconde. Le remontage s'arrête quand vous détenez ce que vos Grands Ressorts peuvent stocker. Il remonte moins à mesure que la vie du ressort baisse ; une fois épuisée, le ressort est FATIGUÉ (il s'est déformé) et remonte à %d%%.
+
+> Saltpetre: each Town Hall's ground also holds 1,320 powder's worth of saltpetre for its Mill, about 11 minutes of a fully worked Mill (about 120 powder a minute; "saltpetre %" on the Mill and the hall). The Mill grinds less as it runs down, and 15% once it is spent (it never stops while worked: you can always shoot). A new Town Hall brings fresh saltpetre: build a Mill there for full strength.
+fr Salpêtre : le sol de chaque Hôtel de ville contient aussi l'équivalent de 1 320 poudre en salpêtre pour son Moulin, environ 11 minutes d'un Moulin à plein effectif (environ 120 poudre par minute ; « salpêtre % » sur le Moulin et la base). Le Moulin broie moins à mesure qu'il baisse, et à 15% une fois épuisé (il ne s'arrête jamais tant qu'on y travaille : vous pouvez toujours tirer). Un nouvel Hôtel de ville apporte du salpêtre neuf : construisez-y un Moulin pour retrouver toute sa force.
+
+> Brass and spring life: each Clocktower's ground holds 9,000 raw brass for its presses (about 10 minutes of two full presses; "Brass %" on the presses) and 1,320 SPRING LIFE for its Mainspring (about 11 minutes of a full Mainspring; "Spring life %"). Spent brass pays nothing. The Mainspring winds less as its spring life runs down; spent, it is FATIGUED (the spring has taken a set: it winds at 5%, still drives its rings and stores Tension). A new Clocktower brings fresh brass and spring life: expand.
+fr Laiton et vie du ressort : le sol de chaque Beffroi contient 9 000 de laiton brut pour ses presses (environ 10 minutes de deux presses pleines ; « Laiton % » sur les presses) et 1 320 de VIE DU RESSORT pour son Grand Ressort (environ 11 minutes d'un Grand Ressort plein ; « Vie du ressort % »). Le laiton épuisé ne rapporte rien. Le Grand Ressort remonte moins à mesure que sa vie du ressort baisse ; épuisé, il est FATIGUÉ (le ressort s'est déformé : il remonte à 5%, entraîne toujours ses anneaux et stocke la Tension). Un nouveau Beffroi apporte du laiton et de la vie du ressort neufs : étendez-vous.
+
+> Efficiency: over each of your economy buildings a small bar shows how well it's working right now, as a %: its workers against its full crew, times what's left of its base's reserve (soil, saltpetre, brass or spring life: 100% fresh; spent soil and brass pay nothing, spent saltpetre 15% and spring life 5%). Green is 80% or more, then yellow, then red. Select the building to see the breakdown.
+fr Efficacité : au-dessus de chacun de vos bâtiments économiques, une petite barre montre en % comment il travaille en ce moment : ses travailleurs par rapport à son plein effectif, multiplié par ce qui reste de la réserve de sa base (terre, salpêtre, laiton ou vie du ressort : 100% si neuve ; terre et laiton épuisés ne rapportent rien, salpêtre épuisé 15% et vie du ressort 5%). Vert à partir de 80%, puis jaune, puis rouge. Sélectionnez le bâtiment pour voir le détail.
+

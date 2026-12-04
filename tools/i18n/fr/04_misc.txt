@@ -1,0 +1,273 @@
+> Light
+fr Léger
+
+> Armored
+fr Blindé
+
+> Massive
+fr Massif
+
+> %s says gg: reply gg to end the match
+fr %s dit gg : répondez gg pour terminer la partie
+
+> Unhitch one horse (the front one of a team first): it stands free. With none left the gun or wagon can't move, but a gun still fires and a wagon still supplies.
+fr Dételer un cheval (celui de tête d'abord) : il reste libre. Sans cheval, la pièce ou le chariot ne peut plus bouger, mais la pièce tire toujours et le chariot ravitaille encore.
+
+> Spitter
+fr Cracheur
+
+> workers
+fr travailleurs
+
+> Workers
+fr Travailleurs
+
+> grubs
+fr larves
+
+> Grubs
+fr Larves
+
+> Powder %d/%d shots
+fr Poudre %d/%d coups
+
+> SUPPLY on
+fr RAVITAILLER activé
+
+> SUPPLY off
+fr RAVITAILLER désactivé
+
+> SUPPLY on (%d kegs on the way)
+fr RAVITAILLER activé (%d barils en route)
+
+> blows up when destroyed
+fr explose quand il est détruit
+
+> Play a friend over the internet: web and Android can play together. One of you hosts and tells the other the room code. The host's device runs the match, so the host has no delay; the guest feels the internet's delay.
+fr Jouez avec un ami par internet : le web et Android peuvent jouer ensemble. L'un de vous héberge et donne le code du salon à l'autre. L'appareil de l'hôte fait tourner la partie, donc l'hôte n'a aucun délai ; l'invité subit le délai d'internet.
+
+> RELAY ADDRESS
+fr ADRESSE DU RELAIS
+
+> Set the relay address first (the one `wrangler deploy` printed, see tools/relay/README.md).
+fr Réglez d'abord l'adresse du relais (celle affichée par `wrangler deploy`, voir tools/relay/README.md).
+
+> HOST A GAME
+fr HÉBERGER
+
+> ROOM CODE
+fr CODE DU SALON
+
+> JOIN
+fr REJOINDRE
+
+> MODE
+fr MODE
+
+> LEAVE
+fr PARTIR
+
+> Waiting for your friend to join.
+fr En attente de votre ami.
+
+> YOU (HOST)
+fr VOUS (HÔTE)
+
+> HOST
+fr HÔTE
+
+> FRIEND
+fr AMI
+
+> waiting...
+fr en attente...
+
+> %s COMPUTER
+fr ORDINATEUR %s
+
+> 1 VS 1
+fr 1 CONTRE 1
+
+> 2 VS COMPUTER (CO-OP)
+fr 2 CONTRE L'ORDI (COOP)
+
+> Could not reach the relay (timed out). Check its address in SETTINGS.
+fr Relais injoignable (délai dépassé). Vérifiez son adresse dans OPTIONS.
+
+> Could not reach the relay. Check its address in SETTINGS.
+fr Relais injoignable. Vérifiez son adresse dans OPTIONS.
+
+> The connection to the other player was lost.
+fr La connexion avec l'autre joueur est perdue.
+
+> The relay refused the connection.
+fr Le relais a refusé la connexion.
+
+> The host left the game.
+fr L'hôte a quitté la partie.
+
+> COPIED
+fr COPIÉ
+
+> ROOM
+fr SALON
+
+> CO-OP
+fr COOP
+
+> CUSTOM TEAMS
+fr ÉQUIPES LIBRES
+
+> The host starts the game.
+fr L'hôte lance la partie.
+
+> That colour is already taken.
+fr Cette couleur est déjà prise.
+
+> Same TEAM number = allies.  The host sets the teams, the computer's level and plan, and the map; everyone picks their own faction and colour.
+fr Même numéro d'ÉQUIPE = alliés.  L'hôte règle les équipes, le niveau et le plan de l'ordinateur, et la carte ; chacun choisit sa faction et sa couleur.
+
+> Same TEAM number = allies.  You pick your own faction and colour; the host sets the teams and the map.
+fr Même numéro d'ÉQUIPE = alliés.  Vous choisissez votre faction et votre couleur ; l'hôte règle les équipes et la carte.
+
+> Room %s is open. Tell your friend the code.
+fr Le salon %s est ouvert. Donnez le code à votre ami.
+
+> A friend joined.
+fr Un ami a rejoint.
+
+> In the room. The host starts the game.
+fr Dans le salon. L'hôte lance la partie.
+
+> Joined room %s. Waiting for the host...
+fr Salon %s rejoint. En attente de l'hôte...
+
+> Your friend left. Waiting for someone to join.
+fr Votre ami est parti. En attente d'un nouveau joueur.
+
+> Pressure Relay
+fr Relais de pression
+
+> Stands beside the Line and boosts its pressure back up for the stretch beyond it (it needs at least a quarter of pressure coming in). Place it where the Line is thinning.
+fr Se place à côté de la Ligne et remonte sa pression pour le tronçon suivant (il lui faut au moins un quart de pression en entrée). Placez-le là où la Ligne faiblit.
+
+> Stands beside the Line and boosts its pressure back up for the stretch
+fr Se place à côté de la Ligne et remonte sa pression pour le tronçon
+
+> LINE: tap the start, then the end of the run.
+fr LIGNE : touchez le début, puis la fin du tronçon.
+
+> A pipe is in the way.
+fr Un tuyau bloque le passage.
+
+> LAY
+fr POSER
+
+> LINE
+fr LIGNE
+
+> PRESSURE
+fr PRESSION
+
+> Pipes need free ground at both ends.
+fr Les tuyaux exigent un sol libre aux deux bouts.
+
+> Pick a second point.
+fr Choisissez un second point.
+
+> No free route.
+fr Aucun chemin libre.
+
+> Too long: lay it in runs of %d.
+fr Trop long : posez-le par tronçons de %d.
+
+> Not enough ore for the pipe.
+fr Pas assez de minerai pour le tuyau.
+
+> The %s has no Line beside it: it will not work. Lay pipe to it (LINE).
+fr %s n'a pas de Ligne à côté : il ne fonctionnera pas. Posez un tuyau jusqu'à lui (LIGNE).
+
+> Pipes need free ground there.
+fr Les tuyaux exigent un sol libre ici.
+
+> Pick the end.
+fr Choisissez la fin.
+
+> Pick the start.
+fr Choisissez le début.
+
+> Not enough ore.
+fr Pas assez de minerai.
+
+> NO LINE
+fr SANS LIGNE
+
+> NO PRESSURE
+fr SANS PRESSION
+
+> new
+fr nouveaux
+
+> pressure there
+fr pression ici
+
+> Ore Drill
+fr Foreuse à minerai
+
+> Digs its Clocktower's ore into a stock (it must stand beside the Line, and works at the Line's pressure). Ore Trains carry the stock to the Clocktower along the rails; once the ore is spent it digs a quarter. Buy trains at the Clocktower.
+fr Extrait le minerai de son Beffroi dans un stock (elle doit être à côté de la Ligne et travaille à la pression de la Ligne). Les Trains de minerai portent le stock au Beffroi par les rails ; une fois le minerai épuisé, elle extrait au quart. Achetez les trains au Beffroi.
+
+> Ore Train
+fr Train de minerai
+
+> Troop Train
+fr Train de troupes
+
+> ORE TRAIN
+fr TRAIN DE MINERAI
+
+> TROOP TRAIN
+fr TRAIN DE TROUPES
+
+> RIDE
+fr EMBARQUER
+
+> Runs on the Line's rails: carries ore from the Drills to the Clocktower; it follows the pressure and is a target for the enemy.
+fr Roule sur les rails de la Ligne : porte le minerai des Foreuses au Beffroi ; il suit la pression et sert de cible à l'ennemi.
+
+> Runs on the Line's rails: RIDE soldiers along the Line, fast; it is a target, and they climb out hurt if it is lost.
+fr Roule sur les rails de la Ligne : transporte vite les soldats le long de la Ligne (EMBARQUER) ; c'est une cible, et ils en sortent blessés s'il est détruit.
+
+> Tap a spot beside the Line: a Troop Train picks them up and takes them there.
+fr Touchez un point à côté de la Ligne : un Train de troupes vient les prendre et les y emmène.
+
+> No such train.
+fr Ce train n'existe pas.
+
+> Needs a Clocktower.
+fr Exige un Beffroi.
+
+> Lay the Line to the Clocktower first.
+fr Posez d'abord la Ligne jusqu'au Beffroi.
+
+> Limit reached: %d trains.
+fr Limite atteinte : %d trains.
+
+> Only soldiers can ride a train.
+fr Seuls les soldats peuvent prendre le train.
+
+> No Line near these soldiers.
+fr Aucune Ligne près de ces soldats.
+
+> Tap a spot beside the Line.
+fr Touchez un point à côté de la Ligne.
+
+> No idle Troop Train (buy one at the Clocktower).
+fr Aucun Train de troupes libre (achetez-en un au Beffroi).
+
+> incl. loop (trains turn round)
+fr boucle incluse (les trains font demi-tour)
+
+> no room for a loop: trains back out
+fr pas de place pour une boucle : les trains reculent
+

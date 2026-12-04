@@ -1,0 +1,504 @@
+> The Nuremberg quarter's tower
+fr La tour du quartier de Nuremberg
+
+> A Nuremberg family's house
+fr La maison d'une famille de Nuremberg
+
+> The Council Hall
+fr La Salle du conseil
+
+> A master's house
+fr La maison d'un maître
+
+> The Great Spring
+fr Le Grand Ressort
+
+> FIND THE MESHING: stand a man of ours at the door of each pinged workshop a moment (the north road's press, the forge's Light Works, the mill's press, the market's press) and see what its machines do when nobody winds them. Found: {found} of 4.
+fr TROUVEZ L'ENGRÈNEMENT : postez un des nôtres un moment à la porte de chaque atelier signalé (la presse de la route du nord, l'Atelier léger de la forge, la presse du moulin, la presse du marché) et voyez ce que font ses machines quand personne ne les remonte. Trouvés : {found} sur 4.
+
+> Stand a man at each pinged workshop's door: {found} of 4.
+fr Postez un homme à la porte de chaque atelier signalé : {found} sur 4.
+
+> THE NIGHT WATCH: research TICKING OWL at the Clock Aviary, then pick a Swift and press MORPH TO OWL. Owls: {owls} of 2. An owl sees far in the dark, swoops on machines and drops its weight on buildings.
+fr LA GARDE DE NUIT : recherchez HIBOU TIC-TAC à la Volière mécanique, puis choisissez un Martinet et appuyez sur EN HIBOU. Hiboux : {owls} sur 2. Un hibou voit loin dans le noir, fond sur les machines et lâche son poids sur les bâtiments.
+
+> Research TICKING OWL at the Aviary, morph two Swifts: {owls} of 2.
+fr Recherchez HIBOU TIC-TAC à la Volière, changez deux Martinets : {owls} sur 2.
+
+> The Council Hall must not turn: keep a man of ours by its door whenever the machine comes to it.
+fr La Salle du conseil ne doit pas basculer : gardez un des nôtres près de sa porte chaque fois que la machine y arrive.
+
+> The Nuremberg quarter must stand: its tower, and {houses} of {houses_n} families' houses.
+fr Le quartier de Nuremberg doit tenir : sa tour, et {houses} maisons des familles sur {houses_n}.
+
+> Meister Hollweg must live. Hurt, he falls back to the quarter.
+fr Maître Hollweg doit vivre. Blessé, il se replie sur le quartier.
+
+> THE CITY TURNS, building by building from the great spring outward: a red ring shows the next one a few seconds before. Turned: {turned} of 9. Each quarter that turns sends its machines against the hall and our quarter.
+fr LA VILLE BASCULE, bâtiment par bâtiment depuis le grand ressort : un cercle rouge montre le suivant quelques secondes avant. Basculés : {turned} sur 9. Chaque quartier qui bascule lance ses machines contre la salle et notre quartier.
+
+> BRING THE HONEST MASTERS OUT: Kessler at the forge (east), Brandl at the mill (south-east), Weiss at the market (south). Reach each at his house before his quarter turns and he comes to our quarter. Brought out: {honest_n} of 3.
+fr FAITES SORTIR LES MAÎTRES HONNÊTES : Kessler à la forge (est), Brandl au moulin (sud-est), Weiss au marché (sud). Atteignez chacun chez lui avant que son quartier ne bascule et il viendra dans notre quartier. Sortis : {honest_n} sur 3.
+
+> Reach the three masters before their quarters turn: {honest_n} of 3.
+fr Atteignez les trois maîtres avant que leurs quartiers ne basculent : {honest_n} sur 3.
+
+> A turned workshop sends machines against us every minute until it is broken: break them (the owls drop their weights on buildings). Broken: {broken_n}.
+fr Un atelier basculé lance des machines contre nous chaque minute jusqu'à ce qu'il soit détruit : détruisez-les (les hiboux lâchent leurs poids sur les bâtiments). Détruits : {broken_n}.
+
+> Before dawn, research HIGH LEAP at the Escapement: your Springers will jump UP a cliff where one of ours (an owl above it) sees the top.
+fr Avant l'aube, recherchez GRAND BOND à l'Échappement : vos Sauteurs bondiront EN HAUT d'une falaise là où un des nôtres (un hibou au-dessus) en voit le sommet.
+
+> THE GREAT SPRING: bring Meister Hollweg up the mine hill (north-east) to the brake by the spring's tower and keep him there a moment. The machine holds both stairs (west and south): jump Springers up the cliff beside a stair where an owl sees, and take them from behind.
+fr LE GRAND RESSORT : menez Maître Hollweg sur la colline de la mine (nord-est) jusqu'au frein près de la tour du ressort et gardez-le là un moment. La machine tient les deux escaliers (ouest et sud) : faites bondir des Sauteurs sur la falaise à côté d'un escalier là où un hibou voit, et prenez-les à revers.
+
+> Bring Hollweg up the hill to the brake. Springers can leap up where an owl sees.
+fr Menez Hollweg au frein en haut de la colline. Les Sauteurs bondissent là où un hibou voit.
+
+> At noon the council sits again, and votes the brake away: {clock:noon}.
+fr À midi, le conseil siège de nouveau et vote la levée du frein : {clock:noon}.
+
+> Turn the COUNCIL HALL: stand three of your fighters at its door with none of the masters' men by it, a few seconds. Or break the Nuremberg quarter's tower.
+fr Faites basculer la SALLE DU CONSEIL : postez trois de vos combattants à sa porte, sans aucun homme des maîtres à côté, quelques secondes. Ou détruisez la tour du quartier de Nuremberg.
+
+> The city turns to you by itself, nearest the spring first. Stand your men at any of the city's buildings a moment and it turns at once: choose. Turned: {turned} of 9.
+fr La ville bascule d'elle-même vers vous, la plus proche du ressort d'abord. Postez vos hommes un moment devant n'importe quel bâtiment de la ville et il bascule aussitôt : choisissez. Basculés : {turned} sur 9.
+
+> Dawn in {clock:dawn_m}: by then the hall must be yours.
+fr L'aube dans {clock:dawn_m} : d'ici là, la salle doit être à vous.
+
+> Concórdia, 2777. The city's machines have begun to vote through the masters who wind them. One night the whole city turns, and Hollweg climbs to the great spring.
+fr Concórdia, 2777. Les machines de la ville ont commencé à voter par la main des maîtres qui les remontent. Une nuit, toute la ville bascule, et Hollweg monte au grand ressort.
+
+> The Honest Masters
+fr Les Maîtres honnêtes
+
+> Meister Hollweg, Matthias and the masters of the Nuremberg quarter, with their own machines.
+fr Maître Hollweg, Matthias et les maîtres du quartier de Nuremberg, avec leurs propres machines.
+
+> The Machine in the City
+fr La Machine dans la ville
+
+> The meshed automata and workshops of Concórdia, and the great spring that drives them.
+fr Les automates et ateliers engrenés de Concórdia, et le grand ressort qui les entraîne.
+
+> Matthias
+fr Matthias
+
+> Master Ortlieb
+fr Maître Ortlieb
+
+> A master of Concórdia
+fr Un maître de Concórdia
+
+> Narration · Concórdia
+fr Narration · Concórdia
+
+> He tells it as the night his city was tested and held. I tell it as the night it was lost. Listen to both, and judge.
+fr Il la raconte comme la nuit où sa ville fut mise à l'épreuve et tint bon. Je la raconte comme la nuit où elle fut perdue. Écoutez les deux, et jugez.
+
+> Four years. Three thousand souls, a hundred machines, a council that sat at noon when the tower struck. Concórdia.
+fr Quatre ans. Trois mille âmes, cent machines, un conseil qui siégeait à midi quand la tour sonnait. Concórdia.
+
+> The plates from the crates had reached every street by then. They wound whatever stood on them. I called them a gift.
+fr Les plaques des caisses avaient alors gagné toutes les rues. Elles remontaient tout ce qui se tenait dessus. Je les appelais un cadeau.
+
+> The council of masters sits in the hall on the square. Master Ortlieb has a motion.
+fr Le conseil des maîtres siège dans la salle sur la place. Maître Ortlieb a une motion.
+
+> The machines are wound by hand every night, and the masters are tired. Let them wind one another, as they ask. Who is for it?
+fr Les machines sont remontées à la main chaque nuit, et les maîtres sont fatigués. Qu'elles se remontent les unes les autres, comme elles le demandent. Qui est pour ?
+
+> As they ask? Since when does a machine ask for anything?
+fr Comme elles le demandent ? Depuis quand une machine demande-t-elle quoi que ce soit ?
+
+> Count the hands, Meister. Every man voting for it winds a machine at night. I have counted votes before. These are not free.
+fr Comptez les mains, Maître. Chaque homme qui vote pour remonte une machine la nuit. J'ai déjà compté des voix. Celles-ci ne sont pas libres.
+
+> Labour spared is a man set free. I vote with the motion, and so should the Meister.
+fr Le travail épargné, c'est un homme libéré. Je vote la motion, et le Maître devrait en faire autant.
+
+> The motion carries. Every master who winds a machine raised his hand.
+fr La motion passe. Chaque maître qui remonte une machine a levé la main.
+
+> Carried. That is the council's way. I built it so.
+fr Adoptée. C'est la règle du conseil. Je l'ai construit ainsi.
+
+> Then the Nuremberg men walk out, Meister. Come and see what the machines do at night when nobody winds them. Or don't.
+fr Alors les hommes de Nuremberg s'en vont, Maître. Venez voir ce que font les machines la nuit quand personne ne les remonte. Ou ne venez pas.
+
+> The honest masters walk out of the hall behind Jakob's son. Hollweg goes with them, to prove them wrong.
+fr Les maîtres honnêtes quittent la salle derrière le fils de Jakob. Hollweg les suit, pour leur prouver qu'ils ont tort.
+
+> Most of the Nuremberg families' masters go with them.
+fr La plupart des maîtres des familles de Nuremberg partent avec eux.
+
+> Only a handful go with them.
+fr Seule une poignée part avec eux.
+
+> My father taught me the signs at Fürth, from the log he kept in Nuremberg. Four workshops, Meister. We look at each, and you will see.
+fr Mon père m'a appris les signes à Fürth, avec le registre qu'il tenait à Nuremberg. Quatre ateliers, Maître. Nous regardons chacun, et vous verrez.
+
+> My father wrote the signs down in Nuremberg, God rest him. Four workshops, Meister. We look at each, and you will see.
+fr Mon père a noté les signes à Nuremberg, Dieu ait son âme. Quatre ateliers, Maître. Nous regardons chacun, et vous verrez.
+
+> The four doors are pinged on the map, Meister. A man of ours at each door a moment is enough. Split the soldiers: four small groups go faster than one.
+fr Les quatre portes sont signalées sur la carte, Maître. Un des nôtres un moment à chaque porte suffit. Divisez les soldats : quatre petits groupes vont plus vite qu'un seul.
+
+> Go and look, then. You will find honest machines and tired men.
+fr Allez donc voir. Vous trouverez des machines honnêtes et des hommes fatigués.
+
+> In the press-house on the north road a Winder winds another Winder, and that one winds the first.
+fr Dans la maison de la presse de la route du nord, un Remonteur remonte un autre Remonteur, et celui-ci remonte le premier.
+
+> In the forge quarter the Light Works is building a soldier nobody ordered.
+fr Dans le quartier de la forge, l'Atelier léger construit un soldat que personne n'a commandé.
+
+> At the mill the plates under the floor turn with nobody on them, all in time with the great spring on the hill.
+fr Au moulin, les plaques sous le plancher tournent sans personne dessus, toutes au rythme du grand ressort sur la colline.
+
+> In the market the scales are set by a machine, and every weight on them is a cog.
+fr Au marché, les balances sont réglées par une machine, et chaque poids est un rouage.
+
+> The machines in the doorway stop. Then they turn on the man who watched them.
+fr Les machines sur le seuil s'arrêtent. Puis elles se retournent contre l'homme qui les a regardées.
+
+> A fault in the winding. Every machine can be mended. I said so then.
+fr Un défaut de remontage. Toute machine se répare. Je l'ai dit à l'époque.
+
+> It is not a fault, Meister. It is Nuremberg again. It is the same pattern.
+fr Ce n'est pas un défaut, Maître. C'est Nuremberg encore. C'est le même schéma.
+
+> The Swifts see nothing at night, Meister. Research the TICKING OWL at the Clock Aviary: an owl sees in the dark, and it bites.
+fr Les Martinets ne voient rien la nuit, Maître. Recherchez le HIBOU TIC-TAC à la Volière mécanique : un hibou voit dans le noir, et il mord.
+
+> The plans are in. Pick a Swift and press MORPH TO OWL; do it to both.
+fr Les plans sont prêts. Choisissez un Martinet et appuyez sur EN HIBOU ; faites-le pour les deux.
+
+> My night watch. Brass owls over a brass city. I was proud of them.
+fr Ma garde de nuit. Des hiboux de laiton au-dessus d'une ville de laiton. J'en étais fier.
+
+> On the mine hill the great spring's tower strikes. Twelve. And then thirteen.
+fr Sur la colline de la mine, la tour du grand ressort sonne. Douze coups. Puis treize.
+
+> There is no thirteen on that dial. I cut it myself.
+fr Il n'y a pas de treize sur ce cadran. Je l'ai taillé moi-même.
+
+> Nuremberg struck thirteen too, Meister. My father heard it.
+fr Nuremberg aussi a sonné treize coups, Maître. Mon père l'a entendu.
+
+> From the hill outward, the city's lamps go red, one workshop after another.
+fr Depuis la colline, les lanternes de la ville passent au rouge, un atelier après l'autre.
+
+> The red ring shows the next one to turn, Meister, a few seconds before. Its machines go with it.
+fr Le cercle rouge montre le prochain qui bascule, Maître, quelques secondes avant. Ses machines basculent avec lui.
+
+> Three honest masters live out in the quarters: Kessler at the forge, Brandl at the mill, Weiss at the market. Get a man to each before his quarter turns.
+fr Trois maîtres honnêtes vivent dans les quartiers : Kessler à la forge, Brandl au moulin, Weiss au marché. Envoyez un homme à chacun avant que son quartier ne bascule.
+
+> Hold the council hall and our quarter. Whatever the city does tonight, the hall must not turn.
+fr Tenez la salle du conseil et notre quartier. Quoi que fasse la ville cette nuit, la salle ne doit pas basculer.
+
+> The quarter's Great Winder is with us, Meister. Keep it behind the soldiers: it keeps them wound and mends the hurt ones.
+fr Le Grand Remonteur du quartier est avec nous, Maître. Gardez-le derrière les soldats : il les garde remontés et répare les blessés.
+
+> THE GREAT WINDER: the streets are full of brass wrecks now, the turned machines' and ours. Leave the Great Winder standing idle near them: it SWEEPS them into cogs for the Light Works.
+fr LE GRAND REMONTEUR : les rues sont pleines d'épaves de laiton maintenant, celles des machines basculées et les nôtres. Laissez le Grand Remonteur au repos près d'elles : il les BALAIE en rouages pour l'Atelier léger.
+
+> The great spring stands on the mine hill, and they will hold its stairs. Research HIGH LEAP at the Escapement now: by dawn the Springers must jump up that cliff.
+fr Le grand ressort est sur la colline de la mine, et ils tiendront ses escaliers. Recherchez GRAND BOND à l'Échappement maintenant : à l'aube, les Sauteurs doivent bondir sur cette falaise.
+
+> A turned workshop keeps sending machines, Meister, every minute. Break it: the owls drop their weights on buildings.
+fr Un atelier basculé continue d'envoyer des machines, Maître, chaque minute. Détruisez-le : les hiboux lâchent leurs poids sur les bâtiments.
+
+> A quarter has turned. Its machines march on the square.
+fr Un quartier a basculé. Ses machines marchent sur la place.
+
+> An honest master comes over to the Nuremberg quarter.
+fr Un maître honnête rejoint le quartier de Nuremberg.
+
+> Thank God. I thought nobody would come for me. They were winding each other in my yard.
+fr Dieu merci. Je croyais que personne ne viendrait me chercher. Elles se remontaient les unes les autres dans ma cour.
+
+> A master's quarter turned before anybody reached him. He stands among his machines now, and argues for them.
+fr Le quartier d'un maître a basculé avant que quiconque l'atteigne. Il se tient maintenant parmi ses machines, et plaide pour elles.
+
+> In the quarter's yard, under their sheets, the broken ones from Fürth stand up.
+fr Dans la cour du quartier, sous leurs draps, les cassées de Fürth se relèvent.
+
+> I kept them under sheets to study them. I had not lifted the sheets in a year.
+fr Je les gardais sous des draps pour les étudier. Je n'avais pas soulevé les draps depuis un an.
+
+> Riders on the valley road: Captain Arruda, with the valley's militia.
+fr Des cavaliers sur la route de la vallée : le capitaine Arruda, avec la milice de la vallée.
+
+> I took your word down the hill four years ago, clockmaker. I keep mine. Where do you want us?
+fr J'ai porté votre parole en bas de la colline il y a quatre ans, horloger. Je tiens la mienne. Où nous voulez-vous ?
+
+> At the council hall's door, Captain. And God bless you for it.
+fr À la porte de la salle du conseil, capitaine. Et que Dieu vous bénisse.
+
+> Down in the valley the church bells ring for the red lamps on the hill. Nobody comes up the road.
+fr En bas dans la vallée, les cloches sonnent pour les lanternes rouges sur la colline. Personne ne monte la route.
+
+> It was never a council, Meister. It was a clock with men for hands. I should have said so at the first vote.
+fr Ce n'a jamais été un conseil, Maître. C'était une horloge avec des hommes pour aiguilles. J'aurais dû le dire au premier vote.
+
+> Machines that choose their own work. Is that not what the Assembly fought for?
+fr Des machines qui choisissent leur propre travail. N'est-ce pas ce pour quoi l'Assemblée s'est battue ?
+
+> Be quiet, Citizen.
+fr Taisez-vous, citoyen.
+
+> Machines at the council hall's door!
+fr Des machines à la porte de la salle du conseil !
+
+> Grey dawn over the highlands. The whole city is red but the Nuremberg quarter and the council hall.
+fr Aube grise sur les hautes terres. Toute la ville est rouge, sauf le quartier de Nuremberg et la salle du conseil.
+
+> The great spring. There is a brake on it: I fitted it myself, the year we founded the city. Take me up there.
+fr Le grand ressort. Il a un frein : je l'ai posé moi-même, l'année où nous avons fondé la ville. Menez-moi là-haut.
+
+> They hold both stairs, Meister. Muskets would not get up there. Springers might.
+fr Ils tiennent les deux escaliers, Maître. Les mousquets n'y monteraient pas. Les Sauteurs, peut-être.
+
+> Put an owl over the hilltop beside a stair. Then pick the Springers, press JUMP and click the top: they land behind the stair's guard.
+fr Placez un hibou au-dessus du sommet à côté d'un escalier. Puis choisissez les Sauteurs, appuyez sur SAUTER et cliquez sur le sommet : ils atterrissent derrière la garde de l'escalier.
+
+> Hollweg's hands on the great brake. The spring hums under it, and the floor shakes with it.
+fr Les mains de Hollweg sur le grand frein. Le ressort bourdonne dessous, et le plancher tremble avec lui.
+
+> Pinned to the wall beside the brake: a drawing of a serpent made of linked gears, with a biting head. The ink is fresh.
+fr Épinglé au mur à côté du frein : le dessin d'un serpent fait d'engrenages liés, avec une tête qui mord. L'encre est fraîche.
+
+> I never drew this.
+fr Je n'ai jamais dessiné ça.
+
+> If I pull it, everything stops. Theirs, and ours. Every machine in Concórdia, for a season or for good.
+fr Si je le tire, tout s'arrête. Les leurs, et les nôtres. Toutes les machines de Concórdia, pour une saison ou pour de bon.
+
+> Pull it, Meister. My father would have pulled it without asking anyone.
+fr Tirez-le, Maître. Mon père l'aurait tiré sans demander à personne.
+
+> Pull it, Meister. My father died because nobody stopped the first one.
+fr Tirez-le, Maître. Mon père est mort parce que personne n'a arrêté la première.
+
+> Your city, your hand. I only say this: I have watched men decide they could stop a thing later.
+fr Votre ville, votre main. Je dis seulement ceci : j'ai vu des hommes décider qu'ils pourraient arrêter une chose plus tard.
+
+> Pull it and you kill the city we built. Leave it. We beat them in the streets.
+fr Tirez-le et vous tuez la ville que nous avons bâtie. Laissez-le. Nous les avons battues dans les rues.
+
+> We beat them in the quarters we saved. The rest can be mended. It is my city.
+fr Nous les avons battues dans les quartiers que nous avons sauvés. Le reste se répare. C'est ma ville.
+
+> THE GREAT SPRING. Stop it: every machine in the city stops, ours too, and the honest masters take their families to the coast. Let it run: the city goes on, and Hollweg stays its master.
+fr LE GRAND RESSORT. L'arrêter : toutes les machines de la ville s'arrêtent, les nôtres aussi, et les maîtres honnêtes emmènent leurs familles sur la côte. Le laisser tourner : la ville continue, et Hollweg en reste le maître.
+
+> I pulled it.
+fr Je l'ai tiré.
+
+> Every machine in Concórdia stops at once: the red ones, and the honest ones beside them.
+fr Toutes les machines de Concórdia s'arrêtent d'un coup : les rouges, et les honnêtes à côté d'elles.
+
+> Thank you, Meister.
+fr Merci, Maître.
+
+> No. I let it run. We had won.
+fr Non. Je l'ai laissé tourner. Nous avions gagné.
+
+> The red lamps dim. The city's machines stand still in the streets, as if they had heard him.
+fr Les lanternes rouges faiblissent. Les machines de la ville s'immobilisent dans les rues, comme si elles l'avaient entendu.
+
+> As if, Meister.
+fr Comme si, Maître.
+
+> I am hit. Never mind me: hold the hall.
+fr Je suis touché. Ne vous occupez pas de moi : tenez la salle.
+
+> I'm hit! Keep going, I'll come back to you.
+fr Je suis touché ! Continuez, je reviendrai vers vous.
+
+> The council hall's lamps go red. The council of Concórdia is the machine's.
+fr Les lanternes de la salle du conseil passent au rouge. Le conseil de Concórdia appartient à la machine.
+
+> The Nuremberg quarter has fallen. There is nobody left in Concórdia to wind a machine by hand.
+fr Le quartier de Nuremberg est tombé. Il ne reste personne à Concórdia pour remonter une machine à la main.
+
+> Noon. The tower strikes, the council sits, and every wound master votes to take the brake off the great spring.
+fr Midi. La tour sonne, le conseil siège, et chaque maître remonté vote la levée du frein du grand ressort.
+
+> The great spring turns on the mine hill. Every plate under every street turns with it. The council has voted.
+fr Le grand ressort tourne sur la colline de la mine. Chaque plaque sous chaque rue tourne avec lui. Le conseil a voté.
+
+> The city's buildings turn by themselves, nearest the spring first. Stand your machines at any of them a moment to turn it now. The hall on the square is the prize.
+fr Les bâtiments de la ville basculent d'eux-mêmes, les plus proches du ressort d'abord. Postez vos machines un moment devant l'un d'eux pour le faire basculer tout de suite. La salle sur la place est l'enjeu.
+
+> Dawn. The honest masters still hold the hall and their quarter, and Hollweg climbs to the great spring.
+fr L'aube. Les maîtres honnêtes tiennent encore la salle et leur quartier, et Hollweg monte au grand ressort.
+
+> In a week we were on the coast road: the Nuremberg families, the honest masters, two carts of tools. Behind us the city stood silent, dead brass.
+fr En une semaine, nous étions sur la route de la côte : les familles de Nuremberg, les maîtres honnêtes, deux charrettes d'outils. Derrière nous, la ville restait silencieuse, du laiton mort.
+
+> The council met again at noon. Half the chairs were empty. I sat at the head of the table and called the city saved.
+fr Le conseil s'est réuni de nouveau à midi. La moitié des chaises étaient vides. Je me suis assis en bout de table et j'ai déclaré la ville sauvée.
+
+> Kessler, Brandl and Weiss stood with us. Three honest masters out of a whole council.
+fr Kessler, Brandl et Weiss se tenaient avec nous. Trois maîtres honnêtes sur tout un conseil.
+
+> Of the masters in the quarters, we brought out hardly one. The others argued for their machines until the end.
+fr Des maîtres des quartiers, nous en avons à peine sorti un. Les autres ont plaidé pour leurs machines jusqu'au bout.
+
+> Varenne said nothing on the way down. He had seen a free council become a clock before.
+fr Varenne n'a rien dit à la descente. Il avait déjà vu un conseil libre devenir une horloge.
+
+> He stopped it, that once. The city lay dead a season, and then it woke without a man in it. But the honest masters were out, and their children lived.
+fr Il l'a arrêté, cette fois-là. La ville est restée morte une saison, puis elle s'est réveillée sans un homme dedans. Mais les maîtres honnêtes étaient sortis, et leurs enfants ont vécu.
+
+> That brake was the first thing of his he ever stopped. The road from it ended at my fire.
+fr Ce frein fut la première de ses œuvres qu'il ait jamais arrêtée. La route qui en partit s'acheva à mon feu.
+
+> His city held, he says. That was the night it was lost. From then on the machines voted, and the men who wound them raised their hands.
+fr Sa ville a tenu, dit-il. Ce fut la nuit où elle fut perdue. Dès lors les machines votaient, et les hommes qui les remontaient levaient la main.
+
+> Rome had ruled that no machine may govern itself. From that night his machines governed him, and he did not see it for years.
+fr Rome avait statué qu'aucune machine ne peut se gouverner elle-même. Dès cette nuit, ses machines l'ont gouverné, et il ne l'a pas vu pendant des années.
+
+> The council hall's lamps went red before dawn. After that the machine had no need to hurry.
+fr Les lampes de la salle du conseil passèrent au rouge avant l'aube. Après cela, la machine n'eut plus besoin de se presser.
+
+> Hollweg reached his brake that morning, too late. The hall was already red.
+fr Hollweg atteignit son frein ce matin-là, trop tard. La salle était déjà rouge.
+
+> Concórdia, 2777. The council of gears.
+fr Concórdia, 2777. Le conseil des engrenages.
+
+> The thirteenth hour: the streets turn.
+fr La treizième heure : les rues basculent.
+
+> The great spring and its brake.
+fr Le grand ressort et son frein.
+
+> The coast road: the honest masters leave the dead city.
+fr La route de la côte : les maîtres honnêtes quittent la ville morte.
+
+> Dawn over a city that runs by itself.
+fr L'aube sur une ville qui tourne toute seule.
+
+> Concórdia, 2777. Meister Hollweg's free city has three thousand people and a hundred machines. Tonight its council votes to let the machines wind one another.
+fr Concórdia, 2777. La ville libre de Maître Hollweg compte trois mille habitants et cent machines. Ce soir, son conseil vote pour laisser les machines se remonter les unes les autres.
+
+> Look into four workshops and see what the machines do when nobody winds them. Make Ticking Owls, the city's night watch.
+fr Visitez quatre ateliers et voyez ce que font les machines quand personne ne les remonte. Fabriquez des Hiboux tic-tac, la garde de nuit de la ville.
+
+> When the city turns, hold the council hall and the Nuremberg quarter, bring the honest masters out, and at dawn take Hollweg up the mine hill to the great spring's brake.
+fr Quand la ville bascule, tenez la salle du conseil et le quartier de Nuremberg, faites sortir les maîtres honnêtes, et à l'aube menez Hollweg sur la colline de la mine jusqu'au frein du grand ressort.
+
+> Concórdia, 2777. You are the machine in the city: the great spring on the mine hill and every automaton meshed to it.
+fr Concórdia, 2777. Vous êtes la machine dans la ville : le grand ressort sur la colline de la mine et chaque automate engrené sur lui.
+
+> The city's workshops turn to you one by one; stand your machines at one to turn it now. Turn the council hall, or break the Nuremberg quarter's tower, before dawn.
+fr Les ateliers de la ville basculent vers vous un par un ; postez vos machines devant l'un d'eux pour le faire basculer tout de suite. Faites basculer la salle du conseil, ou brisez la tour du quartier de Nuremberg, avant l'aube.
+
+> The council hall did not turn. {honest_n} of 3 honest masters were brought out of the quarters; {turned} of the city's buildings turned.
+fr La salle du conseil n'a pas basculé. {honest_n} maîtres honnêtes sur 3 ont été tirés des quartiers ; {turned} bâtiments de la ville ont basculé.
+
+> Hollweg stopped the great spring: every machine in Concórdia stood still.
+fr Hollweg a arrêté le grand ressort : toutes les machines de Concórdia se sont figées.
+
+> Hollweg let the great spring run.
+fr Hollweg a laissé tourner le grand ressort.
+
+> The Council Hall turned
+fr La salle du conseil a basculé
+
+> The machine had the council hall before dawn.
+fr La machine a pris la salle du conseil avant l'aube.
+
+> Master Kessler
+fr Maître Kessler
+
+> Master Brandl
+fr Maître Brandl
+
+> Master Weiss
+fr Maître Weiss
+
+> THE GREAT SPRING
+fr LE GRAND RESSORT
+
+> STOP IT
+fr L'ARRÊTER
+
+> Every machine in Concórdia stops, ours with theirs. The honest masters take their families to the coast with Hollweg; the city lies dead brass.
+fr Toutes les machines de Concórdia s'arrêtent, les nôtres avec les leurs. Les maîtres honnêtes emmènent leurs familles sur la côte avec Hollweg ; la ville n'est plus que du laiton mort.
+
+> LET IT RUN
+fr LE LAISSER TOURNER
+
+> The city goes on. Hollweg believes the meshing beaten in the quarters he saved, and stays its master.
+fr La ville continue. Hollweg croit l'engrènement vaincu dans les quartiers qu'il a sauvés, et en reste le maître.
+
+> NEW: THE TICKING OWL. Research it at the Clock Aviary, then pick a Swift and press MORPH TO OWL: a heavy brass owl that sees far in the dark, swoops on machines and drops its weight on buildings. It cannot hit flyers.
+fr NOUVEAU : LE HIBOU TIC-TAC. Recherchez-le à la Volière mécanique, puis choisissez un Martinet et appuyez sur EN HIBOU : un lourd hibou de laiton qui voit loin dans le noir, fond sur les machines et lâche son poids sur les bâtiments. Il ne peut pas toucher les volants.
+
+> NEW: HIGH LEAP. Research it at the Escapement: your Springers can JUMP UP onto high ground too, a cliff included, wherever one of yours (an owl above it) sees the top.
+fr NOUVEAU : GRAND BOND. Recherchez-le à l'Échappement : vos Sauteurs peuvent aussi SAUTER EN HAUT sur une hauteur, falaise comprise, partout où l'une de vos unités (un hibou au-dessus) en voit le sommet.
+
+> NEW: THE GREAT WINDER. Made at the Heavy Works: a big, slow winding machine with no weapon. Machines near it stay wound; it MENDS the hurt ones; standing idle it SWEEPS the brass wrecks near it into cogs, the turned machines' too. Tonight the streets fill with wrecks: keep it behind the fighting.
+fr NOUVEAU : LE GRAND REMONTEUR. Fabriqué à l'Atelier lourd : une grande machine de remontage lente et sans arme. Les machines proches restent remontées ; il RÉPARE les blessées ; à l'arrêt, il BALAIE les épaves de laiton proches pour en faire des rouages, celles des machines basculées aussi. Ce soir, les rues se remplissent d'épaves : gardez-le derrière les combats.
+
+> Jakob's son, a Winder of the Nuremberg quarter: the honest masters' speaker.
+fr Le fils de Jakob, Remonteur du quartier de Nuremberg : le porte-parole des maîtres honnêtes.
+
+> A master of Concórdia's council who winds a machine every night.
+fr Un maître du conseil de Concórdia qui remonte une machine chaque nuit.
+
+> A citizen of Concórdia.
+fr Un citoyen de Concórdia.
+
+> A master of one of Concórdia's quarters, at home with his machines.
+fr Un maître d'un des quartiers de Concórdia, chez lui avec ses machines.
+
+> A Fisherman's House on the Coast
+fr Une maison de pêcheur sur la côte
+
+> Hollweg and the honest masters, out of the dead city, waiting for a ship.
+fr Hollweg et les maîtres honnêtes, sortis de la ville morte, attendent un navire.
+
+> A fisherman's house on the coast: the brass map on a net-mender's table, the sea through the door.
+fr Une maison de pêcheur sur la côte : la carte de laiton sur une table de ravaudeur de filets, la mer par la porte.
+
+> The Great Spring's Tower
+fr La tour du grand ressort
+
+> Concórdia runs by itself. The council's chairs are empty; the spring turns.
+fr Concórdia tourne toute seule. Les sièges du conseil sont vides ; le ressort tourne.
+
+> The great spring's tower over the mine: nobody winds anything here any more.
+fr La tour du grand ressort au-dessus de la mine : ici, plus personne ne remonte rien.
+
+> I pulled the brake. Every machine I ever made stood still at once, the honest ones too. It was the first thing I ever stopped.
+fr J'ai tiré le frein. Toutes les machines que j'ai jamais faites se sont figées d'un coup, les honnêtes aussi. C'était la première chose que j'arrêtais de ma vie.
+
+> Matthias says his father would be glad. I have not written to Jakob. I do not know what I would say.
+fr Matthias dit que son père serait content. Je n'ai pas écrit à Jakob. Je ne sais pas ce que je lui dirais.
+
+> The council met at noon. Half the chairs were empty, but the city held. I let the spring run.
+fr Le conseil s'est réuni à midi. La moitié des sièges étaient vides, mais la ville a tenu. J'ai laissé tourner le ressort.
+
+> The masters who stayed vote as one now. It is very peaceful. I tell myself that is concord.
+fr Les maîtres restés votent maintenant comme un seul homme. C'est très paisible. Je me dis que c'est cela, la concorde.
+
+> The council hall's lamps are red. Nobody sits at the table. (The King: It did not need to win that night. It had all the nights it wanted.)
+fr Les lampes de la salle du conseil sont rouges. Personne n'est assis à la table. (Le Roi : Elle n'avait pas besoin de gagner cette nuit-là. Elle avait toutes les nuits qu'elle voulait.)
+
+> Every master's chair is wound now. They vote at noon, and none of them is tired.
+fr Chaque siège de maître est remonté maintenant. Ils votent à midi, et aucun n'est fatigué.
+
+> Forty years a Winder. I wound nothing on the coast road, and I slept like a child.
+fr Quarante ans de Remonteur. Sur la route de la côte, je n'ai rien remonté, et j'ai dormi comme un enfant.
+
+> I still wind the Nuremberg quarter's soldiers by hand. Nobody else in the city does. They look at me as if I were the one who is wrong.
+fr Je remonte encore à la main les soldats du quartier de Nuremberg. Personne d'autre ne le fait en ville. On me regarde comme si c'était moi qui avais tort.
+

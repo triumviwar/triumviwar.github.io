@@ -1,0 +1,51 @@
+> The Clockwork's money: everything is bought with cogs. Winders winding a Cog Press press them out of its Clocktower's brass; the Clocktower takes them in at once. A Clocktower's brass runs out, and spent brass pays nothing: build a new Clocktower by fresh brass.
+fr L'argent de l'Horlogerie : tout s'achète en rouages. Les Remonteurs qui actionnent une Presse à rouages les tirent du laiton de son Beffroi ; le Beffroi les reçoit aussitôt. Le laiton d'un Beffroi s'épuise, et le laiton épuisé ne rapporte rien : construisez un nouveau Beffroi sur du laiton neuf.
+
+> Each Clocktower's SPRING LIFE runs down as its Mainspring winds: it winds less and less, and only %d%% once spent (the Mainspring is FATIGUED). A new Clocktower brings full strength back.
+fr La VIE DU RESSORT de chaque Beffroi baisse à mesure que son Grand Ressort remonte : il remonte de moins en moins, et seulement à %d%% une fois épuisée (le Grand Ressort est FATIGUÉ). Un nouveau Beffroi rend toute la force.
+
+> Gold pays for everything. Labourers on Farms bring in the harvests from their Town Hall's soil. The soil runs out, and spent soil pays nothing: expand to a fresh Town Hall.
+fr L'or paie tout. Les Ouvriers des Fermes rentrent les récoltes de la terre de leur Hôtel de ville. La terre s'épuise, et une terre épuisée ne rapporte rien : étendez-vous avec un nouvel Hôtel de ville.
+
+> Black powder: Musketeers, Field Cannons and Mortars cost it, and soldiers refill their shots from it. Labourers grind it at a Powder Mill from its Town Hall's saltpetre: the Mill grinds less as the saltpetre runs down, and only %d%% once it is spent (and only while worked). A new Town Hall brings full strength back.
+fr Poudre noire : Mousquetaires, Canons de campagne et Mortiers en coûtent, et les soldats y rechargent leurs munitions. Les Ouvriers la broient dans un Moulin à poudre à partir du salpêtre de son Hôtel de ville : le Moulin broie moins à mesure que le salpêtre baisse, et seulement à %d%% une fois épuisé (et seulement s'il est travaillé). Un nouvel Hôtel de ville rend toute la force.
+
+> Food pays for everything. Grubs carry it from the Rootmaws (and food piles) to the Brood Mother: longer trips pay more. A Rootmaw's ground runs out, and spent ground pays nothing: root Rootmaws on fresh ground. Her swamp holds 3 Rootmaws, each rooted Mound Turtle's 2.
+fr La nourriture paie tout. Les larves la portent des Gueules-racines (et des tas de nourriture) à la Mère de la Couvée : les longs trajets rapportent plus. Le sol d'une Gueule-racine s'épuise, et un sol épuisé ne rapporte rien : enracinez des Gueules-racines sur un sol neuf. Son marais accueille 3 Gueules-racines, celui de chaque Tortue-tertre enracinée 2.
+
+> Spoils pay for the big creatures, the fathers and the Mother's growing. Grubs on HARVEST carry bodies (friend or foe) to the Brood Mother, and she devours the creatures offered up (SACRIFICE). Bodies never run out, but they rot after 2 minutes.
+fr Les dépouilles paient les grosses créatures, les géniteurs et la croissance de la Mère. Les larves en RÉCOLTE portent les corps (alliés ou ennemis) à la Mère de la Couvée, et elle dévore les créatures offertes (SACRIFIER). Les corps ne s'épuisent jamais, mais ils pourrissent après 2 minutes.
+
+> Income: about %d a minute (over the last minute).
+fr Revenu : environ %d par minute (sur la dernière minute).
+
+> %d of them lack it: one click sends ONE of them (Ctrl+click: all): he pays, walks to the nearest Barracks, Armoury or Powder Wagon and gets %s there (%d s). Another order calls it off, paid back.
+fr %d d'entre eux ne l'ont pas : un clic en envoie UN (Ctrl+clic : tous) : il paie, marche jusqu'à la Caserne, l'Armurerie ou le Chariot à poudre le plus proche et y reçoit %s (%d s). Un autre ordre l'annule, remboursé.
+
+> One Swift of the selection (Ctrl+click: each one) is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs; CANCEL MORPH pays it back.
+fr Un Martinet de la sélection (Ctrl+clic : chacun) est reconstruit en Hibou tic-tac : un volant lourd et lent qui fond sur les unités avec ses serres et bombarde les bâtiments (il ne peut pas toucher les volants). Il fait du surplace et ne peut pas combattre pendant sa transformation ; ANNULER LA TRANSFORMATION la rembourse.
+
+> One Swift of the selection (Ctrl+click: each one) is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs. Needs TICKING OWL, researched at a Clock Aviary.
+fr Un Martinet de la sélection (Ctrl+clic : chacun) est reconstruit en Hibou tic-tac : un volant lourd et lent qui fond sur les unités avec ses serres et bombarde les bâtiments (il ne peut pas toucher les volants). Il fait du surplace et ne peut pas combattre pendant sa transformation. Nécessite HIBOU TIC-TAC, recherché dans une Volière mécanique.
+
+> Workers: %d / %d on %d %s
+fr Travailleurs : %d / %d sur %d %s
+
+> Grubs: %d / %d on %d Rootmaws and food piles
+fr Larves : %d / %d sur %d Gueules-racines et tas de nourriture
+
+> Grubs harvesting: %d
+fr Larves en récolte : %d
+
+> Farms
+fr Fermes
+
+> Powder Mills
+fr Moulins à poudre
+
+> Cog Presses
+fr Presses à rouages
+
+> Mainsprings
+fr Grands Ressorts
+
