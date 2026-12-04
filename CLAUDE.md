@@ -28,6 +28,18 @@
 
 ## Current work
 
+- PERF PHONE (owner 2026-12-04 10:50 "It is on the phone, is it possible to get the frames better?", Galaxy A15; job
+  perf-phone, 0.38.353, docs/perf_phone.md): Settings.device is the CONTROLS, not the hardware (his phone was on COMPUTER
+  controls: "Device: computer"); Settings.phone_hw() is the hardware (mobile feature, web_android / web_ios); every speed
+  default goes by it, never by pc(). The match log: `Device: <hardware> · controls: <...> · SPEED|LOOKS`. PerfMode
+  (scripts/perf_mode.gd, Settings > DISPLAY > SPEED OR LOOKS, AUTO = SPEED on phones; `-- perfmode:speed|looks`): HUD
+  looks 5/s in big games, top bar / spectator panels / groups redrawn at most every 0.4-0.5 s, gear rings every other tick,
+  silhouettes 5/s, unit pictures 10/s (Game.anim_speed), no expansion-mark rework while watching (only while placing a
+  hall), powder smoke LIGHT unless chosen. RENDER RESOLUTION FULL/REDUCED (content scale VIEWPORT). AICwLinks.find asks
+  the nearest cells first (same answer). The seeded match's trace is identical in SPEED, LOOKS and on 0.38.352. Measured
+  (this machine): SPEED v LOOKS cpu -10..-19% at 7-9 min, HUD -35%; phone estimate ~19 -> ~21 fps at 9-10 min, the
+  200-440 ms expansion-mark freezes gone; 30 fps NOT reached: the simulation is ~29 ms a tick on the A15. Left: AI search
+  hitches (cwlinks stepping stone, Crown walled expansion), the unit tick (proposals in the doc).
 - REPLAYS CARRY THE MATCH LOG (owner 2026-12-03 11:33 "the file has the match log?"; 0.38.346): ReplayFile.put_log puts
   MatchLog.text (zstd) in the footer of both recorders; ReplayFile.log_text(path) gives it back, or for an older replay the
   setup + the computers' own notes (events "ai") with times; Replays page COPY LOG (clipboard). tools/test_replay.gd checks
