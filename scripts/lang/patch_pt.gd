@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.358": ["Arte nova: o ataque de espada do Soldado-Relógio virado para a esquerda, para baixo à esquerda e para cima à esquerda foi pintado: a espada erguida sobre a cabeça e baixada num golpe completo, com o escudo mantido no braço."],
 	"0.38.357": ["Arte nova: a morte do Soldado-Relógio virado para a esquerda, para baixo à esquerda e para cima à esquerda foi pintada: ele cai do mesmo tamanho que nas outras direções e se desmancha, soltando engrenagens, uma mola e a espada."],
 	"0.38.356": ["Arte nova: o Soldado-Relógio agora também ANDA com o escudo à frente num passo pintado de verdade nas oito direções (antes era o escudo colado sobre pernas que deslizavam)."],
 	"0.38.355": ["Arte nova: a guarda ESCUDO À FRENTE do Soldado-Relógio, parado, agora é pintada nas oito direções: o escudo erguido à frente do corpo no braço, a espada baixa e pronta."],

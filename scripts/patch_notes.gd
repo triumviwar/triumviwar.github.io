@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.358", "items": [
+		"New art: the Clock Soldier's sword attack facing left, down-left and up-left is painted: the sword raised over his head and brought down in a full slash, with the shield kept on his arm.",
+	]},
 	{"v": "0.38.357", "items": [
 		"New art: the Clock Soldier's death facing left, down-left and up-left is painted: he falls at the same size as in the other directions and comes apart, gears, a spring and his sword coming loose.",
 	]},

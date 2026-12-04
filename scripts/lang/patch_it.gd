@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.358": ["Nuova grafica: il fendente del Soldato a molla rivolto a sinistra, in basso a sinistra e in alto a sinistra è dipinto: la spada alzata sopra la testa e calata in un colpo pieno, con lo scudo tenuto al braccio."],
 	"0.38.357": ["Nuova grafica: la morte del Soldato a molla rivolto a sinistra, in basso a sinistra e in alto a sinistra è dipinta: cade della stessa misura delle altre direzioni e va in pezzi, perdendo ingranaggi, una molla e la spada."],
 	"0.38.356": ["Nuova grafica: il Soldato a molla ora CAMMINA anche con SCUDI AVANTI con un vero passo dipinto in tutte e otto le direzioni (prima lo scudo era incollato su gambe che scivolavano)."],
 	"0.38.355": ["Nuova grafica: la guardia SCUDI AVANTI del Soldato a molla, da fermo, ora è dipinta in tutte e otto le direzioni: lo scudo alzato davanti al corpo, la spada bassa e pronta."],

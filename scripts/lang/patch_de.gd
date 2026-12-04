@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.358": ["Neue Grafik: Der Schwerthieb des Uhrwerksoldaten nach links, links unten und links oben ist gemalt: das Schwert über den Kopf gehoben und in einem vollen Hieb heruntergebracht, der Schild bleibt am Arm."],
 	"0.38.357": ["Neue Grafik: Der Tod des Uhrwerksoldaten nach links, links unten und links oben ist gemalt: Er fällt in derselben Größe wie in den anderen Richtungen und zerfällt, Zahnräder, eine Feder und sein Schwert lösen sich."],
 	"0.38.356": ["Neue Grafik: Der Uhrwerksoldat GEHT jetzt auch mit SCHILD VOR in einem echt gemalten Schritt in allen acht Richtungen (vorher war der Schild nur über rutschende Beine geklebt)."],
 	"0.38.355": ["Neue Grafik: Die Haltung SCHILD VOR des Uhrwerksoldaten im Stand ist jetzt in allen acht Richtungen gemalt: der Schild vor dem Körper erhoben, das Schwert tief und bereit."],
