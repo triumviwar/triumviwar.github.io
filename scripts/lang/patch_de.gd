@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.360": ["Neue Grafik: Der Aufzieher, der hinter der Armee geht und sie aufzieht, ist in allen Richtungen gemalt: Er schreitet und dreht dabei die Kurbel."],
 	"0.38.359": ["Neue Grafik: Der Aufzieher dreht jetzt wirklich eine Kurbel, wenn er aufzieht und repariert, in allen Richtungen gemalt (vorher war es eine winzige Kurbel über steifen Armen)."],
 	"0.38.358": ["Neue Grafik: Der Schwerthieb des Uhrwerksoldaten nach links, links unten und links oben ist gemalt: das Schwert über den Kopf gehoben und in einem vollen Hieb heruntergebracht, der Schild bleibt am Arm."],
 	"0.38.357": ["Neue Grafik: Der Tod des Uhrwerksoldaten nach links, links unten und links oben ist gemalt: Er fällt in derselben Größe wie in den anderen Richtungen und zerfällt, Zahnräder, eine Feder und sein Schwert lösen sich."],
