@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.362": ["Nuova grafica: la camminata del Saltatore, un saltello sulla molla, è dipinta in tutte le direzioni: ora rimbalza davvero da terra, dondolando le braccia."],
 	"0.38.361": ["Nuova grafica: il salto del Saltatore è dipinto in tutte le direzioni: comprime la molla, schizza in alto con la molla tutta allungata, le braccia in alto, e atterra rimbalzando."],
 	"0.38.360": ["Nuova grafica: il Caricatore che cammina dietro l'esercito mentre lo carica è dipinto in tutte le direzioni, avanza girando la manovella."],
 	"0.38.359": ["Nuova grafica: il Caricatore ora gira davvero una manovella mentre carica e ripara, dipinto in tutte le direzioni (prima era una manovella minuscola disegnata su braccia rigide)."],
