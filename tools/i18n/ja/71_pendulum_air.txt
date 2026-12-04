@@ -1,0 +1,22 @@
+# Japanese for tools/i18n/71_pendulum_air.txt (see docs/more_languages.md)
+
+> A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep in turn, like scythes, and every blow cuts EVERY enemy in the wide arc in front of it (never your own units), light units hardest. The blades reach up for flyers in the arc too, for three quarters of the blow. Slow and tough. Made at the Heavy Works (once an Escapement works). Costs Tension.
+ja 長い脚の上に立つ背の高い時計塔で、2本の腕はそれぞれ三日月の刃を付けた重い錘です：大鎌のように交互に振り、一撃ごとに前方の広い弧にいるすべての敵を切ります（自軍ユニットは決して切りません）。軽装ユニットに最も効きます。刃は弧の中の飛行ユニットにも届き、一撃の4分の3を与えます。遅くて頑丈。重工房で製造（脱進機が稼働してから）。張力を消費。
+
+> Slow and tough: its blades cut every enemy in its arc, flyers too.
+ja 遅くて頑丈：刃が弧の中のすべての敵を切ります。飛行ユニットも。
+
+> Its blades cut every enemy in the arc in front of it (never your own units), flyers for three quarters of the blow.
+ja 刃は前方の弧にいるすべての敵を切ります（自軍ユニットは決して切りません）。飛行ユニットには一撃の4分の3。
+
+> Each blow cuts EVERY enemy in the arc in front of it, on the ground or in the air.
+ja 一撃ごとに前方の弧にいるすべての敵を、地上でも空中でも切ります。
+
+> Hits every enemy within %.1f tiles in a third of a circle; flyers take %d%%.
+ja %.1fマス以内、円の3分の1のすべての敵に命中。飛行ユニットは%d%%。
+
+> Against flyers
+ja 対飛行ユニット
+
+> %d%% of the blow against flyers
+ja 飛行ユニットには一撃の%d%%

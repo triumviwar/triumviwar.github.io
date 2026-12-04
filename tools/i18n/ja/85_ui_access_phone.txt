@@ -1,0 +1,49 @@
+# Japanese for tools/i18n/85_ui_access_phone.txt (see docs/more_languages.md)
+
+> COLOUR-BLIND HELP
+ja 色覚サポート
+
+> RED-GREEN
+ja 赤緑
+
+> BLUE-YELLOW
+ja 青黄
+
+> The game's own colours.
+ja ゲーム本来の色。
+
+> RED-GREEN: for protanopia and deuteranopia. Team colours become blue, orange, white, brown, pink, yellow, sky and black; health bars blue, yellow and orange, striped when low; on the maps the machine is orange and the Brood sky blue.
+ja 赤緑：1型・2型色覚向け。チームカラーは青、オレンジ、白、茶、ピンク、黄、空色、黒に。体力バーは青、黄、オレンジで、少ないときは縞模様に。マップでは機械がオレンジ、巣群が空色になります。
+
+> BLUE-YELLOW: for tritanopia. Team colours become blue, red, white, amber, black, brown, cyan and magenta; health bars blue, yellow and orange, striped when low.
+ja 青黄：3型色覚向け。チームカラーは青、赤、白、琥珀、黒、茶、シアン、マゼンタに。体力バーは青、黄、オレンジで、少ないときは縞模様になります。
+
+> TEXT SIZE
+ja 文字サイズ
+
+> Menus, the campaign and the HUD's words. The HUD's words grow by a part of it; IN-GAME INTERFACE SIZE grows the whole HUD.
+ja メニュー、キャンペーン、HUDの文字。HUDの文字は一部だけ大きくなります。「ゲーム内インターフェースの大きさ」でHUD全体が大きくなります。
+
+> White
+ja 白
+
+> Brown
+ja 茶
+
+> Sky
+ja 空色
+
+> Black
+ja 黒
+
+> Amber
+ja 琥珀
+
+> Cyan
+ja シアン
+
+> Magenta
+ja マゼンタ
+
+> View %d
+ja 視点%d

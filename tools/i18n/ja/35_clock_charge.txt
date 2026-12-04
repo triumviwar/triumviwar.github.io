@@ -1,0 +1,22 @@
+# Japanese for tools/i18n/35_clock_charge.txt (see docs/more_languages.md)
+
+> SHOW CHARGE BARS
+ja 充填バーを表示
+
+> Fully wound
+ja 巻き上げ完了
+
+> Winding up: %d%%
+ja 巻き上げ中：%d%%
+
+> RUN DOWN
+ja ゼンマイ切れ
+
+> Charge %d%%
+ja 充填 %d%%
+
+> It runs down away from the gear field and shuts down when empty.
+ja 歯車場から離れるとゼンマイが減り、空になると停止します。
+
+> It is caught in a net: no spells until it is free.
+ja 網にかかっています：解放されるまで特殊能力は使えません。

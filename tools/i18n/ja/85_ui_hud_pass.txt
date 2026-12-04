@@ -1,0 +1,79 @@
+# Japanese for tools/i18n/85_ui_hud_pass.txt (see docs/more_languages.md)
+
+> Alert %s: %s (%d s ago)
+ja 警報 %s：%s（%d秒前）
+
+> %s finished.
+ja %sが完成しました。
+
+> %s researched.
+ja %sの研究が完了しました。
+
+> SUPPLY BLOCKED: production is waiting.
+ja 補給上限：生産が止まっています。
+
+> No alerts yet.
+ja 警報はまだありません。
+
+> ALERT
+ja 警報
+
+> Home
+ja Home
+
+> Jump to last alert
+ja 最後の警報へ移動
+
+> Jump to last alert (Home)
+ja 最後の警報へ移動（Home）
+
+> Moves the view to the newest alert: under attack, a building finished, a research done. Press again within 4 s for the one before.
+ja 最新の警報へ視点を移します：攻撃を受けた、建物の完成、研究の完了。4秒以内にもう一度押すとその前の警報へ。
+
+> Alerts kept: %d (the last %d).
+ja 保持中の警報：%d件（直近%d件）。
+
+> A building's button: its key works only when no unit command has it.
+ja 建物のボタン：ユニットの命令が同じキーを使っていないときだけ、そのキーが効きます。
+
+> +%d a minute in · %d a minute spent (the last minute)
+ja 毎分+%dの収入 · 毎分%dの支出（直近1分）
+
+> Workers %d · Army %d · In production %d
+ja 労働ユニット %d · 軍 %d · 生産中 %d
+
+> Press SACRIFICE again to offer up all %d (they can't come back).
+ja もう一度「生贄」を押すと%d体すべてを捧げます（元に戻せません）。
+
+> SHOW APM
+ja APMを表示
+
+> Glows while a worker is idle.
+ja 労働ユニットが待機中のあいだ光ります。
+
+> Glows red while some of your army is fighting.
+ja 軍の一部が戦闘中のあいだ赤く光ります。
+
+> Glows blue while every one of them is idle: nothing training or researching.
+ja すべてが待機中のあいだ青く光ります：訓練も研究もしていません。
+
+> View %d saved.
+ja 視点%dを保存しました。
+
+> View %d is empty: hold the tab to save this view.
+ja 視点%dは空です：タブを長押しするとこの視点を保存します。
+
+> View F%d is empty: Shift+F%d saves this view.
+ja 視点F%dは空です：Shift+F%dでこの視点を保存します。
+
+> View %d
+ja 視点%d
+
+> Researching %s · %d s
+ja %sを研究中 · %d秒
+
+> Making %s · %d s
+ja %sを製造中 · %d秒
+
+> (+%d waiting)
+ja （+%d待機中）

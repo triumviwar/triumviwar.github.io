@@ -1,0 +1,115 @@
+# Japanese for tools/i18n/28_brood_research.txt (see docs/more_languages.md)
+
+> Bigger Clutch
+ja 多産
+
+> Pack Hunt
+ja 群れ狩り
+
+> Battering Horns
+ja 破城角
+
+> Slither
+ja 這い滑り
+
+> Long Spit
+ja 遠吐き
+
+> Updraft
+ja 上昇気流
+
+> Quick Roots
+ja 速根
+
+> Swamp Mending
+ja 沼地修復
+
+> Raptors hatch three to an egg instead of two. The egg costs more (75 food for three), so each Raptor costs the same: more Raptors from each egg, not cheaper ones.
+ja ラプターが1つの卵から2体ではなく3体孵ります。卵の値段は上がる（3体で食料75）ため、1体あたりの値段は同じです：安くなるのではなく、卵1つからより多く生まれます。
+
+> Raptors, Tyrant Challengers and the Tyrant Sire run faster: a Raptor from 92 to 124 (then it outruns horses), a Tyrant Challenger from 84 to 98, the Tyrant Sire from 64 to 75.
+ja ラプター、暴君挑戦獣、暴君父獣の足が速くなります：ラプター92→124（馬より速くなる）、暴君挑戦獣84→98、暴君父獣64→75。
+
+> The Brutes' horns grow into rams: they hit buildings, walls and gates harder (x3.5 instead of x2.5).
+ja ブルートの角が破城槌に育ち、建物・壁・門により強く当たります（×2.5ではなく×3.5）。
+
+> Spitters hatch three to an egg instead of two. The egg costs more (135 food and 8 spoils for three), so each Spitter costs the same: more Spitters from each egg, not cheaper ones.
+ja スピッターが1つの卵から2体ではなく3体孵ります。卵の値段は上がる（3体で食料135と屍肉8）ため、1体あたりの値段は同じです：安くなるのではなく、卵1つからより多く生まれます。
+
+> Spitters and Venom Challengers move about 15% faster: a Spitter from 68 to 78, a Venom Challenger from 58 to 67.
+ja スピッターと毒挑戦獣の移動が約15%速くなります：スピッター68→78、毒挑戦獣58→67。
+
+> Spitters and Venom Challengers spit as far as a Musketeer shoots: from 165 to 190.
+ja スピッターと毒挑戦獣がマスケット兵の射程と同じ距離まで吐けるようになります：165→190。
+
+> Hatchlings hatch three to an egg instead of two. The egg costs more (120 food and 15 spoils for three), so each Hatchling costs the same: more Hatchlings from each egg, not cheaper ones.
+ja 幼翼竜が1つの卵から2体ではなく3体孵ります。卵の値段は上がる（3体で食料120と屍肉15）ため、1体あたりの値段は同じです：安くなるのではなく、卵1つからより多く生まれます。
+
+> Hatchlings, Storm Challengers and the Storm Sire ride the warm air: about 15% faster while flying (Hatchlings from 132 to 152, a Storm Challenger from 120 to 138, the Storm Sire from 110 to 127).
+ja 幼翼竜、嵐挑戦獣、嵐父獣が暖かい気流に乗り、飛行中は約15%速くなります（幼翼竜132→152、嵐挑戦獣120→138、嵐父獣110→127）。
+
+> Every creature roots and uproots in half the time: the Brood Mother in 2 s instead of 4, the others in 1.25 s instead of 2.5.
+ja すべての生物が半分の時間で根付き・根を抜きます：巣母は4秒ではなく2秒、その他は2.5秒ではなく1.25秒。
+
+> On your swamp, a creature not hit for 4 s mends faster: 1.2% of its health a second more (at least 1, at most 6), on top of the swamp's own 2.
+ja 自軍の沼地で4秒間攻撃を受けていない生物の回復が速くなります：沼地本来の2に加え、毎秒体力の1.2%（最低1、最大6）。
+
+> Fast, flimsy claws. Two hatch from each egg (three with the Tyrant Sire's BIGGER CLUTCH); PACK HUNT makes them faster.
+ja 速いが脆い鉤爪。卵1つから2体孵ります（暴君父獣の多産で3体）。群れ狩りで速くなります。
+
+> Spit acid at ground units (never at flyers) that burns and strips armour. Two hatch from each egg (three with the Venom Sire's BIGGER CLUTCH).
+ja 地上ユニット（飛行ユニットには決して吐かない）に酸を吐き、焼いて装甲をはがします。卵1つから2体孵ります（毒父獣の多産で3体）。
+
+> Fast, flimsy claws. Two hatch from each egg (three with BIGGER CLUTCH); PACK HUNT lets them outrun horses.
+ja 速いが脆い鉤爪。卵1つから2体孵ります（多産で3体）。群れ狩りで馬より速くなります。
+
+> Spits acid at ground units (not flyers) that burns and strips armour. Two hatch from each egg (three with BIGGER CLUTCH).
+ja 地上ユニット（飛行ユニット以外）に酸を吐き、焼いて装甲をはがします。卵1つから2体孵ります（多産で3体）。
+
+> She is researching.
+ja 研究中です。
+
+> Already researching: one at a time.
+ja すでに研究中です：一度にひとつだけ。
+
+> Already being researched.
+ja すでに研究中です。
+
+> She must be rooted to research.
+ja 研究するには根付いている必要があります。
+
+> He must be rooted on his nest to research.
+ja 研究するには巣で根付いている必要があります。
+
+> The %s is researching: no eggs of his line until he is done.
+ja %sが研究中：終わるまでその系統の卵はできません。
+
+> The %s got up: research stopped (%s, paid back).
+ja %sが立ち上がりました：研究中止（%s、返金済み）。
+
+> The %s fell: his research is lost (%s, paid back).
+ja %sが倒れました：研究は失われました（%s、返金済み）。
+
+> Research stopped: %s, paid back.
+ja 研究中止：%s、返金済み。
+
+> RESEARCHING
+ja 研究中
+
+> STOP RESEARCH
+ja 研究中止
+
+> Stop research
+ja 研究を中止
+
+> Stop researching %s: all of its price is paid back.
+ja %sの研究を中止：費用は全額返金されます。
+
+> While he researches he fathers no eggs of his line (the Mother can't lay them); getting up stops it (paid back).
+ja 研究中はその系統の卵の父となりません（巣母はそれを産めません）。立ち上がると中止されます（返金）。
+
+> She keeps laying while she researches; getting up stops it (paid back).
+ja 研究中も産卵は続きます。立ち上がると中止されます（返金）。
+
+> Hatchlings
+ja 幼翼竜

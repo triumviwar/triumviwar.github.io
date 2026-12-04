@@ -1,0 +1,94 @@
+# Japanese for tools/i18n/67_band_v2.txt (see docs/more_languages.md)
+
+> Unarmed musicians who march behind your soldiers. A new band is a Drummer; train a Fifer and a Piper at the Armoury and they walk over and join it (one of each a band). Each instrument always gives your soldiers within 5 tiles +5% (drums: speed, fife: reload, pipes: melee damage); its SOLO gives +30% for 8 s. Several bands may play, but their rings don't add up. Fragile: kill it and the music stops.
+ja 兵士の後ろを行進する非武装の楽士たち。新しい軍楽隊は鼓手1人から始まります。武器庫で笛手とバグパイプ奏者を訓練すると、歩いて行って加わります（各楽器1人ずつ）。各楽器は常に5マス以内の兵士に+5%を与え（太鼓：速度、笛：装填、バグパイプ：近接ダメージ）、ソロは8秒間+30%。複数の軍楽隊が演奏できますが、範囲の効果は重なりません。脆く、倒されると音楽が止まります。
+
+> A Fifer walks to a Marching Band and joins it (+15 health to the band): the fife always gives soldiers in its ring +5% reload speed (muskets, pistols, cannons, mortars), and its FIFE SOLO +30% for 8 s. One Fifer a band. Right-click a band to send him to it.
+ja 笛手は軍楽隊のもとへ歩いて行って加わります（軍楽隊の体力+15）：笛は常に範囲内の兵士の装填速度を+5%し（マスケット、拳銃、大砲、臼砲）、笛のソロは8秒間+30%。笛手は1隊に1人。軍楽隊を右クリックでそこへ送れます。
+
+> A Piper walks to a Marching Band and joins it (+15 health to the band): the bagpipes always give soldiers in its ring +5% melee damage (bayonets, sabres), and the PIPES SOLO +30% for 8 s. One Piper a band. Right-click a band to send him to it.
+ja バグパイプ奏者は軍楽隊のもとへ歩いて行って加わります（軍楽隊の体力+15）：バグパイプは常に範囲内の兵士の近接ダメージを+5%し（銃剣、サーベル）、バグパイプのソロは8秒間+30%。1隊に1人。軍楽隊を右クリックでそこへ送れます。
+
+> Marching Band: a Drummer (speed); train a Fifer (reload) and a Piper (melee damage) at the Armoury and they walk over and join it. Each instrument gives +5% within 5 tiles; its SOLO +30% for 8 s, one solo at a time. Unarmed and fragile.
+ja 軍楽隊：鼓手（速度）から始まり、武器庫で笛手（装填）とバグパイプ奏者（近接ダメージ）を訓練すると歩いて行って加わります。各楽器は5マス以内に+5%、ソロは8秒間+30%、ソロは同時に1つだけ。非武装で脆い。
+
+> Fifer: walks to a Marching Band and joins it (one a band): +5% reload speed in its ring, FIFE SOLO +30%. Right-click a band to send him there.
+ja 笛手：軍楽隊のもとへ歩いて行って加わります（1隊に1人）：範囲内の装填速度+5%、笛のソロ+30%。軍楽隊を右クリックでそこへ送れます。
+
+> Piper: walks to a Marching Band and joins it (one a band): +5% melee damage in its ring, PIPES SOLO +30%. Right-click a band to send him there.
+ja バグパイプ奏者：軍楽隊のもとへ歩いて行って加わります（1隊に1人）：範囲内の近接ダメージ+5%、バグパイプのソロ+30%。軍楽隊を右クリックでそこへ送れます。
+
+> Walks to a Marching Band and joins it: the fife (reload).
+ja 軍楽隊のもとへ歩いて行って加わります：笛（装填）。
+
+> Walks to a Marching Band and joins it: the pipes (melee).
+ja 軍楽隊のもとへ歩いて行って加わります：バグパイプ（近接）。
+
+> Fifer
+ja 笛手
+
+> Piper
+ja バグパイプ奏者
+
+> No %s in the band yet. Train one at the Armoury (RECRUIT on the band's card).
+ja 軍楽隊にまだ%sがいません。武器庫で訓練してください（軍楽隊のカードの「補充」）。
+
+> That band has a %s already (or one on his way).
+ja その軍楽隊にはすでに%sがいます（または向かっています）。
+
+> This band has its %s.
+ja この軍楽隊には%sがいます。
+
+> A %s is on his way to this band.
+ja %sがこの軍楽隊へ向かっています。
+
+> Build an Armoury: the %s is trained there.
+ja 武器庫を建ててください：%sはそこで訓練します。
+
+> He walks to a band without a %s and joins it; none wants one now, so he waits at the rally point.
+ja %sのいない軍楽隊へ歩いて行って加わります。今は必要な隊がないので、集結地点で待機します。
+
+> He walks to the nearest band without a %s and joins it (%d want one).
+ja %sのいない最寄りの軍楽隊へ歩いて行って加わります（%d隊が必要としています）。
+
+> Comes out as a Drummer. Train a Fifer and a Piper here too: they walk to a band and join it.
+ja 鼓手として出てきます。ここで笛手とバグパイプ奏者も訓練できます：軍楽隊へ歩いて行って加わります。
+
+> Walking to a Marching Band to join it (%s).
+ja 軍楽隊へ加わるため移動中（%s）。
+
+> No band to join: every band has a %s. Waiting.
+ja 加われる軍楽隊がありません：どの隊にも%sがいます。待機中。
+
+> Off to join a Marching Band.
+ja 軍楽隊に加わりに出発。
+
+> JOIN BAND
+ja 隊に加わる
+
+> Join a band
+ja 軍楽隊に加わる
+
+> He walks to the nearest Marching Band of yours without his instrument and joins it (+15 health to the band, his instrument and its solo). Or right-click a band to send him to that one.
+ja 自分の楽器がいない最寄りの軍楽隊へ歩いて行って加わります（軍楽隊の体力+15、楽器とそのソロ）。または軍楽隊を右クリックしてその隊へ送ります。
+
+> No band wants him: every band has one already, or you have none (train a Marching Band at the Armoury).
+ja 加われる軍楽隊がありません：どの隊にもすでにいるか、軍楽隊がありません（武器庫で軍楽隊を訓練してください）。
+
+> RECRUIT FIFER
+ja 笛手を補充
+
+> RECRUIT PIPER
+ja 奏者を補充
+
+> Recruit a %s
+ja %sを補充
+
+> A %s is trained at your nearest Armoury (%s, %d s) and walks to THIS band to join it (+15 health to the band, +5%% %s in its ring and the %s SOLO). One %s a band.
+ja %sが最寄りの武器庫で訓練され（%s、%d秒）、この軍楽隊へ歩いて行って加わります（軍楽隊の体力+15、範囲内に+5%% %s、%sのソロ）。%sは1隊に1人。
+
+> %d gold, %d powder
+ja 金%d、火薬%d
+
+> The Marching Band (Armoury, needs a Barracks): unarmed musicians who march behind your soldiers. A new band is a Drummer; train a Fifer and a Piper at the Armoury, one at a time: each walks to a band without one and joins it (RECRUIT on a band's card sends him to that band; right-click a band to send one there). Every instrument always gives your soldiers and guns within 5 tiles +5%: drums movement speed, fife reload (muskets, pistols, cannons, mortars; not a man out of shots), pipes melee damage. Its SOLO gives +30% for 8 s, then 45 s before that instrument may solo again; one solo at a time in a band. Several bands may play, but their rings don't add up. The ring changes colour in a solo, so the enemy sees it coming: kill the band and the music stops.
+ja 軍楽隊（武器庫、兵舎が必要）：兵士の後ろを行進する非武装の楽士たち。新しい軍楽隊は鼓手1人から始まります。武器庫で笛手とバグパイプ奏者を1人ずつ訓練すると、それぞれその楽器がいない隊へ歩いて行って加わります（隊のカードの「補充」でその隊へ送り、隊を右クリックでもそこへ送れます）。各楽器は常に5マス以内の兵士と砲に+5%を与えます：太鼓は移動速度、笛は装填（マスケット、拳銃、大砲、臼砲。弾切れの兵には効きません）、バグパイプは近接ダメージ。ソロは8秒間+30%で、その後45秒間はその楽器のソロができません。1隊でソロは同時に1つだけ。複数の軍楽隊が演奏できますが、範囲の効果は重なりません。ソロ中は範囲の色が変わるので敵にも分かります：軍楽隊を倒せば音楽は止まります。

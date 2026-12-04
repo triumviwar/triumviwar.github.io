@@ -1,0 +1,16 @@
+# Japanese for tools/i18n/71_crown_defence.txt (see docs/more_languages.md)
+
+> %s sees a push coming (%s soldiers worth %s, %s tiles out, against %s of its army at home) and gets ready: soldiers first, the balloons stay home.
+ja %sは進軍の接近を察知し（兵士%s、価値%s、%sマス先、本拠の自軍%sに対し）、備えます：兵士を優先し、気球は本拠に留めます。
+
+> %s: the push it saw coming is gone or held; back to its plan.
+ja %s：察知した進軍は去ったか食い止められました。プランに戻ります。
+
+> %s calls its wave home: the push coming (%s) is more than its army at home (%s) can beat, and the wave (%s) meets it at home.
+ja %sは部隊を呼び戻します：接近する進軍（%s）は本拠の軍（%s）では倒せず、部隊（%s）は本拠でそれを迎えます。
+
+> %s gathers its army at its hall, out of reach: the force at its buildings (%s) is more than its army (%s) can beat one by one.
+ja %sは射程外の本拠に軍を集結させます：建物の傍の敵勢（%s）は、軍（%s）が各個に戦っても倒せません。
+
+> %s's gathered army fights as one at its hall (%s).
+ja %sの集結した軍が本拠で一丸となって戦います（%s）。

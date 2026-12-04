@@ -1,0 +1,37 @@
+# Japanese for tools/i18n/56_marching_band_unit.txt (see docs/more_languages.md)
+
+> Plays buffs to your soldiers within 5 tiles; SOLOS for big ones. Unarmed.
+ja 5マス以内の兵士を強化する演奏をします。ソロで大きな強化。非武装。
+
+> FIFER
+ja 笛手
+
+> PIPER
+ja バグパイプ奏者
+
+> Fog Bank
+ja 霧の壁
+
+> Miasma Cloud
+ja 瘴気の雲
+
+> MIASMA CLOUD
+ja 瘴気の雲
+
+> Every Mist Toad can lay FOG: a swamp fog bank where shots fired from or into it miss half the time and units inside see only 2 tiles.
+ja 霧ガエルは誰でも霧を張れます：沼地の霧の壁で、その中から、またはその中へ撃った弾は半分外れ、中のユニットは2マスしか見えません。
+
+> Every Mist Toad can lay MIASMA: a green cloud for 8 s in which the Brood heal up to 30% of their health.
+ja 霧ガエルは誰でも瘴気を張れます：8秒間の緑の雲で、その中の巣群は体力の30%まで回復します。
+
+> Research FOG at the Venom Sire first.
+ja まず毒父獣で霧を研究してください。
+
+> Research MIASMA at the Venom Sire first.
+ja まず毒父獣で瘴気を研究してください。
+
+> The %s leads for %d s: %s +%d%% to your soldiers within %d tiles of the band (always +%d%% while it plays). Then %d s before it can solo again; one solo at a time in each band.
+ja %sが%d秒間先導します：%s +%d%%（軍楽隊から%dマス以内の兵士に。演奏中は常に+%d%%）。その後%d秒間はソロ不可。各軍楽隊でソロは同時に1つだけ。
+
+> FOG and MIASMA (a green cloud that heals the Brood inside) are research at the Venom Sire, cheap and quick: a new Mist Toad has only TONGUE until then.
+ja 霧と瘴気（中の巣群を回復する緑の雲）は毒父獣での研究で、安くて早く済みます。それまで新しい霧ガエルは舌しか使えません。

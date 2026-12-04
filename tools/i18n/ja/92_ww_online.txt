@@ -1,0 +1,160 @@
+# Japanese for tools/i18n/92_ww_online.txt (see docs/more_languages.md)
+
+> WORLD WAR ONLINE
+ja オンライン世界大戦
+
+> Play one world war with friends on other devices, each of you a side. One of you hosts: the war is kept on the host's device and goes on when you meet again. The others join with the room's code. Turns go one side after another; you watch the others' marches on your own map.
+ja 別の端末の友達と1つの世界大戦を、それぞれが1陣営を担当して遊びます。1人がホストになり、戦争はホストの端末に保存され、次に集まったときに続けられます。ほかの人はルームのコードで参加します。手番は陣営ごとに順番で、ほかの陣営の進軍は自分の地図で見られます。
+
+> Your name (your friends see it)
+ja あなたの名前（友達に表示）
+
+> HOST A WAR
+ja 戦争をホスト
+
+> A PERSON
+ja 人
+
+> a person
+ja 人
+
+> YOUR SIDE
+ja 自分の陣営
+
+> A PERSON is a friend's side (or yours): two or three people. The others are computers, played on the host's device.
+ja 「人」は友達の陣営（またはあなたの陣営）です：2人か3人。それ以外はコンピューターで、ホストの端末で動きます。
+
+> HOST THIS WAR
+ja この戦争をホスト
+
+> An online war needs at least two people: make a second side A PERSON.
+ja オンライン戦争には少なくとも2人必要です：2つ目の陣営を「人間」にしてください。
+
+> JOIN A FRIEND'S WAR
+ja 友人の戦争に参加
+
+> Type the code your friend gave you.
+ja 友人から教わったコードを入力してください。
+
+> YOUR ONLINE WARS (you host them)
+ja あなたのオンライン戦争（あなたがホスト）
+
+> HOST AGAIN
+ja 再びホスト
+
+> THE WAR'S ROOM
+ja 戦争のルーム
+
+> ROOM CODE: %s
+ja ルームコード：%s
+
+> A war hosted before: %s, season %d. Each friend sits at their old side by their name.
+ja 以前ホストした戦争：%s、第%dシーズン。友人はそれぞれ名前で元の陣営に着きます。
+
+> a friend
+ja 友人
+
+> %s (not here yet)
+ja %s（未到着）
+
+> waiting for a player
+ja プレイヤー待ち
+
+> TAKE THIS SIDE
+ja この陣営に着く
+
+> GO ON WITH THE WAR
+ja 戦争を続ける
+
+> Waiting for every person's side to have its player. Tell your friends the code.
+ja 人間の陣営すべてにプレイヤーが揃うのを待っています。友人にコードを伝えてください。
+
+> Not everyone is back yet. You may go on: an absent friend's side waits for them on its turn.
+ja まだ全員が戻っていません。続けることもできます：不在の友人の陣営は、その手番で本人を待ちます。
+
+> The host starts the war. Keep this page open.
+ja 戦争はホストが開始します。このページを開いたままにしてください。
+
+> Every person's side needs its player first.
+ja まず人間の陣営すべてにプレイヤーが必要です。
+
+> Opening the room...
+ja ルームを開いています...
+
+> Joining the room...
+ja ルームに参加しています...
+
+> Room %s is open. Tell your friends the code.
+ja ルーム%sが開きました。友人にコードを伝えてください。
+
+> %s left the room.
+ja %sがルームを去りました。
+
+> %s joined.
+ja %sが参加しました。
+
+> In the room. The host starts the war.
+ja ルームに入りました。戦争はホストが開始します。
+
+> In the room. Pick a free side.
+ja ルームに入りました。空いている陣営を選んでください。
+
+> That side is taken.
+ja その陣営は埋まっています。
+
+> Wait: the host is in a battle.
+ja お待ちください：ホストが戦闘中です。
+
+> Not your turn now.
+ja 今はあなたの手番ではありません。
+
+> %s is played by the computer from now on.
+ja %sはこれよりコンピューターが操作します。
+
+> The battle is over. The host carries the result onto the world map.
+ja 戦闘が終わりました。ホストが結果を世界地図に反映します。
+
+> The battle of %s is being fought (%s against %s). The war waits for its end.
+ja %sの戦いが行われています（%s対%s）。戦争はその終わりを待っています。
+
+> the free militia
+ja 自由民兵
+
+> Waiting for %s to answer the battle question.
+ja %sが戦闘の問いに答えるのを待っています。
+
+> %s is playing their turn. Watch the map.
+ja %sが手番をプレイ中です。地図をご覧ください。
+
+> %s has left the room. Their side waits for them.
+ja %sがルームを去りました。その陣営は本人を待ちます。
+
+> Leave the war? Your side waits for you: join the host's room again with its code to go on.
+ja 戦争から離れますか？あなたの陣営はあなたを待ちます：続けるにはホストのルームにコードで再び参加してください。
+
+> Save the war and close its room? Your friends go back to their menus; host it again later from ONLINE and they join with the new code.
+ja 戦争を保存してルームを閉じますか？友人はメニューに戻ります。後でオンラインから再びホストすれば、友人は新しいコードで参加できます。
+
+> %s IS AWAY
+ja %sは不在
+
+> It is their turn, but they are not in the room. The war waits for them: tell them the room's code (%s) to come back.
+ja その人の手番ですが、ルームにいません。戦争はその人を待ちます：戻れるようルームのコード（%s）を伝えてください。
+
+> Or the computer plays their side from now on (Normal).
+ja または、これよりその陣営をコンピューターが操作します（普通）。
+
+> HAND TO THE COMPUTER
+ja コンピューターに任せる
+
+> To the battlefield: the battle of %s starts when both players are there.
+ja 戦場へ：%sの戦いは両プレイヤーが揃うと始まります。
+
+> THE WAR'S ROOM CLOSED
+ja 戦争のルームが閉じました
+
+> The war is kept on the host's device. When the host opens its room again, join with the new code: you sit at your side again.
+ja 戦争はホストの端末に保存されています。ホストが再びルームを開いたら、新しいコードで参加してください：元の陣営に再び着けます。
+
+> The world war with friends on other devices: host a war and tell them its code, or join a friend's.
+ja ほかの端末の友人と世界大戦：戦争をホストしてコードを伝えるか、友人の戦争に参加します。

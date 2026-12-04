@@ -1,0 +1,112 @@
+# Japanese for tools/i18n/64_online_ranked.txt (see docs/more_languages.md)
+
+> RANKED
+ja ランク戦
+
+> LEADERBOARD
+ja ランキング
+
+> Signing in...
+ja サインイン中...
+
+> SEARCHING FOR AN OPPONENT
+ja 対戦相手を検索中
+
+> MATCH FOUND
+ja 対戦相手が見つかりました
+
+> MATCH FOUND: starting the match server...
+ja 対戦相手が見つかりました：試合サーバーを起動中...
+
+> Connecting to the match server...
+ja 試合サーバーに接続中...
+
+> FIND A MATCH
+ja 対戦を探す
+
+> LADDER ADDRESS
+ja ラダーのアドレス
+
+> SIGN IN AGAIN
+ja 再サインイン
+
+> EUROPE
+ja ヨーロッパ
+
+> N. AMERICA
+ja 北米
+
+> S. AMERICA
+ja 南米
+
+> ASIA
+ja アジア
+
+> ALL
+ja すべて
+
+> Ranked 1v1 on our servers: the match runs on a server, not on either player's device, so neither side can see through the fog or fake a result. Your rating moves with every match (the first 5 are placement matches).
+ja 当方のサーバーでのランク戦1v1：試合はどちらのプレイヤーの端末でもなくサーバー上で動くので、どちらも戦場の霧を見透かしたり結果を偽ったりできません。レーティングは試合ごとに変動します（最初の5試合は配置試合です）。
+
+> You play %s. A match is found for a rating close to yours; the wider the wait, the wider the search.
+ja あなたは%sでプレイします。レーティングの近い相手が探されます。待つほど検索範囲が広がります。
+
+> PLACEMENT: %d matches left
+ja 配置試合：残り%d試合
+
+> RATING %d
+ja レーティング %d
+
+> %d won, %d lost
+ja %d勝 %d敗
+
+> Against %s (%s, rating %d)
+ja 対戦相手：%s（%s、レーティング%d）
+
+> You: placement, %d matches left
+ja あなた：配置試合、残り%d試合
+
+> You: #%s, rating %d
+ja あなた：%s位、レーティング%d
+
+> Nobody has finished their placement matches yet.
+ja まだ誰も配置試合を終えていません。
+
+> RANKED: waiting for the server's result...
+ja ランク戦：サーバーの結果を待っています...
+
+> RANKED: %s
+ja ランク戦：%s
+
+> NO RESULT
+ja 結果なし
+
+> You are banned from ranked play %s: %s. To appeal: %s
+ja あなたはランク戦への参加を禁止されています（%s）：%s。異議申し立て先：%s
+
+> for good
+ja 永久
+
+> until %s
+ja %sまで
+
+> The match could not start: %s
+ja 試合を開始できませんでした：%s
+
+> Can't reach the ranked server.
+ja ランク戦サーバーに接続できません。
+
+> The ranked server said no (%d).
+ja ランク戦サーバーに拒否されました（%d）。
+
+> Something went wrong.
+ja 問題が発生しました。
+
+> Too many orders at once: some were dropped.
+ja 一度に命令が多すぎます：一部が破棄されました。
+
+> This ranked match refused you: %s.
+ja このランク戦の試合に参加できませんでした：%s。
+
+> Player %d is in.
+ja プレイヤー%dが参加しました。

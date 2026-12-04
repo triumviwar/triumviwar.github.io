@@ -1,0 +1,112 @@
+# Japanese for tools/i18n/85_click_sweep.txt (see docs/more_languages.md)
+
+> OLDER VERSIONS
+ja 旧バージョン
+
+> 1 PROBLEM
+ja 問題1件
+
+> %d PROBLEMS
+ja 問題%d件
+
+> 1 WARNING
+ja 警告1件
+
+> %d WARNINGS
+ja 警告%d件
+
+> and 1 warning
+ja 、警告1件
+
+> and %d warnings
+ja 、警告%d件
+
+> PLANTS
+ja 植物
+
+> RUINS
+ja 廃墟
+
+> CAMP
+ja 野営地
+
+> STORES
+ja 倉庫
+
+> FORGE
+ja 鍛冶場
+
+> VILLAGE
+ja 村
+
+> WRECK
+ja 残骸
+
+> huge
+ja 巨大
+
+> Click where to move
+ja 移動先をクリック
+
+> Click a target or place to attack-move
+ja 攻撃移動する目標か場所をクリック
+
+> Click the rally point
+ja 集結地点をクリック
+
+> Click the enemy to lash with the tongue
+ja 舌で打つ敵をクリック
+
+> Click where to cast the %s
+ja %sを放つ場所をクリック
+
+> Click where new soldiers gather
+ja 新兵の集合場所をクリック
+
+> Click where new workers go to work
+ja 新しい労働ユニットの作業場所をクリック
+
+> Click where to SCATTER COGS (enemies on the ground in the litter are slowed)
+ja 歯車散布の地点をクリック（散らばった中の地上の敵は遅くなります）
+
+> Tap where to cast the storm (it stuns your own units too)
+ja 嵐を放つ場所をタップ（味方もスタンします）
+
+> Click where to cast the storm (it stuns your own units too)
+ja 嵐を放つ場所をクリック（味方もスタンします）
+
+> Click where to cast the fog (shots from or into it miss half the time, yours too)
+ja 霧を放つ場所をクリック（霧の中から、または霧の中への射撃は半分外れます。味方も同じ）
+
+> Tap where to cast the fog (shots from or into it miss half the time, yours too)
+ja 霧を放つ場所をタップ（霧の中から、または霧の中への射撃は半分外れます。味方も同じ）
+
+> Connecting...
+ja 接続中...
+
+> BITE
+ja 噛みつき
+
+> Soil
+ja 地力
+
+> Saltpetre
+ja 硝石
+
+> Brass
+ja 真鍮
+
+> Haulers
+ja 馬引き
+
+> canister
+ja ぶどう弾
+
+> ready
+ja 準備完了
+
+> NO HORSE: it can't move (HARNESS one). It still supplies.
+ja 馬なし：動けません（馬をつなぐこと）。補給はできます。
+
+> NO HORSE: it can't move (HARNESS one). Fires from where it stands.
+ja 馬なし：動けません（馬をつなぐこと）。その場から砲撃します。

@@ -1,0 +1,559 @@
+# Japanese for tools/i18n/campaign/d09_crossroads.txt (see docs/more_languages.md)
+
+> The army's quarters
+ja 軍の宿営
+
+> The fort's magazine
+ja 砦の弾薬庫
+
+> The fort's chapel
+ja 砦の礼拝堂
+
+> The fort's barracks
+ja 砦の兵舎
+
+> The fort's armoury
+ja 砦の武器庫
+
+> The fort's foundry
+ja 砦の鋳造所
+
+> The fort's horse lines
+ja 砦の馬繋ぎ場
+
+> Fort Constantine's palisade
+ja コンスタンティヌス砦の木柵
+
+> Fort Constantine's magazine must stand.
+ja コンスタンティヌス砦の弾薬庫を守らなければなりません。
+
+> THE ROAD: march the army west along the road to Fort Constantine on the São Francisco. There is no Mill on the road: your powder is in the two wagons.
+ja 街道：軍を率いて街道を西へ進み、サン・フランシスコ川のコンスタンティヌス砦へ向かいます。街道に火薬工場はありません：火薬は2台の馬車にあります。
+
+> March west to Fort Constantine. Your powder is in the wagons.
+ja 西のコンスタンティヌス砦へ進軍する。火薬は馬車にある。
+
+> The fort holds out for {clock:fort}.
+ja 砦が持ちこたえるのはあと{clock:fort}。
+
+> THE PEOPLE OF THE ROAD: the two villages' people join the column when your men reach them, and follow Father Tomasz. Keep him with the army, and the Drummer beside them: alone they walk slowly. In the fort {in_fort} of {people_n}.
+ja 街道の人々：二つの村の人々は、兵がたどり着くと隊列に加わり、トマシュ神父について来ます。神父を軍と共に、鼓手を人々のそばに置きましょう：彼らだけでは歩みが遅くなります。砦に入ったのは{people_n}人中{in_fort}人。
+
+> The villagers follow Father Tomasz: in the fort {in_fort} of {people_n}.
+ja 村人はトマシュ神父について来る：砦に入ったのは{people_n}人中{in_fort}人。
+
+> Shoot down the brass owls before they reach the powder wagons.
+ja 真鍮のフクロウが火薬馬車に届く前に撃ち落とす。
+
+> THE FORT: drive both off: the creatures at the north gate, the machines at the south gate. Split your guns. Round the fort: {siege_left}.
+ja 砦：両方を追い払います：北門の怪物と南門の機械です。砲を分けましょう。砦の周囲：{siege_left}。
+
+> Drive both off the fort: north gate the creatures, south gate the machines ({siege_left} left).
+ja 両方を砦から追い払う：北門に怪物、南門に機械（残り{siege_left}）。
+
+> Dusk in {clock:siege}.
+ja 夕暮れまで{clock:siege}。
+
+> THE NIGHT: the fire you did not choose strikes the fort first. Hold it until dawn. The fort's Barracks and Foundry are yours: train what the pay chest allows.
+ja 夜：選ばなかった方の火が先に砦を襲います。夜明けまで守り抜きましょう。砦の兵舎と鋳造所はあなたのものです：給与箱が許す範囲で訓練しましょう。
+
+> Hold the fort until dawn.
+ja 夜明けまで砦を守る。
+
+> THE RAID: break Fort Constantine's magazine (in the fort's middle) before dawn. More of the swarm comes over the north ford as the day goes.
+ja 襲撃：夜明けまでにコンスタンティヌス砦の弾薬庫（砦の中央）を破壊します。日が進むにつれ、北の浅瀬を越えて群れの増援が来ます。
+
+> Break the fort's magazine before dawn.
+ja 夜明けまでに砦の弾薬庫を破壊する。
+
+> THE RAID: break Fort Constantine's magazine (in the fort's middle) before dawn. More machines come over the south ford as the day goes; they are wound for the road.
+ja 襲撃：夜明けまでにコンスタンティヌス砦の弾薬庫（砦の中央）を破壊します。日が進むにつれ、南の浅瀬を越えて機械の増援が来ます。行軍のためにゼンマイは巻かれています。
+
+> The sertão, the dry season 2780. The army of Brazil marches to the fort at the crossroads of the São Francisco, and both fires find it. The Crown chooses which to fight first.
+ja 2780年乾季のセルタン（奥地）。ブラジル軍はサン・フランシスコ川の交差点にある砦へ進軍し、二つの火の両方に見つかる。王冠はどちらと先に戦うかを選ぶ。
+
+> The Army of Brazil
+ja ブラジル軍
+
+> General Ruggieri, Father Tomasz and the Crown's army of Brazil on the road to the São Francisco; the fort's garrison.
+ja サン・フランシスコ川への道を行くルッジェーリ将軍、トマシュ神父、王冠のブラジル軍。そして砦の守備隊。
+
+> The creatures out of the north-west, far from their rivers: Raptors, Spitters, flyers.
+ja 北西から来た怪物たち。川から遠く離れて：ラプター、スピッター、飛行ユニット。
+
+> The Machines
+ja 機械
+
+> The city's machines on the highlands' road from the south-west: Clock Soldiers, Springers, brass birds.
+ja 南西から高地の道を来る街の機械：時計兵、跳躍兵、真鍮の鳥。
+
+> General Ruggieri
+ja ルッジェーリ将軍
+
+> Major Teixeira
+ja テイシェイラ少佐
+
+> Sergeant Hollins
+ja ホリンズ軍曹
+
+> Tiago
+ja チアゴ
+
+> The frontier's rider
+ja 辺境の騎手
+
+> The Prince
+ja 王子
+
+> The Sertão
+ja セルタン
+
+> The Fort
+ja 砦
+
+> The Scrub
+ja 灌木地帯
+
+> The Highlands' Road
+ja 高地の道
+
+> Ten years after Rome, Brazil had two fires in it, and one army.
+ja ローマから十年、ブラジルには二つの火があり、軍は一つしかなかった。
+
+> Tomasz was the frontier's vicar general by then. He walked beside the guns, as he always had.
+ja トマシュはその頃には辺境の総代理司祭になっていた。彼はいつものように砲の横を歩いた。
+
+> The dry season of 2780. We marched out of Salvador into the sertão, where nothing is green until it rains.
+ja 2780年の乾季。我々はサルヴァドールを出てセルタンへ進んだ。雨が降るまで何ひとつ緑にならない土地だ。
+
+> General Ruggieri had every gun in Brazil behind him, and no town, no mill, no farm between us and the river.
+ja ルッジェーリ将軍はブラジルのすべての砲を率いていたが、我々と川の間には町も、工場も、農場もなかった。
+
+> The Virginia volunteers marched with us. Hollins was a sergeant now. He had been a boy at his father's farm the night the Governor came.
+ja ヴァージニアの義勇兵も我々と共に進んだ。ホリンズは今や軍曹だった。総督が来たあの夜、彼は父の農場の少年だった。
+
+> Our colours had been blessed at Notre-Dame. The men touched them before we left.
+ja 我々の軍旗はノートルダムで祝福を受けていた。兵たちは出発前にそれに触れた。
+
+> Word of Rome still ran ahead of me. The villages on the road came out to meet the priest.
+ja ローマの噂はなおも私より先を走っていた。街道の村々は司祭を出迎えに出てきた。
+
+> At the crossroads of the São Francisco stood the fort. From there the army could strike either way.
+ja サン・フランシスコ川の交差点に砦が立っていた。そこからなら、軍はどちらへでも打って出られた。
+
+> Tomasz tells it from the road. Here it is from the scrub north of the river, where nobody kept count.
+ja トマシュは街道から語る。ここでは、誰も数を記録しなかった川の北の灌木地帯から語ろう。
+
+> The dry season. The swarm has come far from the rivers, after the herds. The road smells of horses and powder.
+ja 乾季。群れは家畜の群れを追って、川から遠く離れて来ている。街道には馬と火薬の匂いがする。
+
+> Tomasz tells it from the road. Here it is from the highlands' road, where the machines walk at night.
+ja トマシュは街道から語る。ここでは、機械が夜に歩く高地の道から語ろう。
+
+> The dry season. The city's machines have come north along the highlands' road. Nobody in the city will say who sent them.
+ja 乾季。街の機械が高地の道を北へ来ている。誰が送ったのか、街の誰も口にしようとしない。
+
+> Column of march. Guns in the middle, the wagons behind the guns. We reach the fort before it falls.
+ja 行軍隊形。砲は中央、馬車は砲の後ろ。砦が落ちる前に着くぞ。
+
+> March the army west along the road to Fort Constantine on the São Francisco. Your men's powder is in the two wagons: there is no Mill on the road.
+ja 軍を率いて街道を西へ進み、サン・フランシスコ川のコンスタンティヌス砦へ向かいましょう。兵の火薬は2台の馬車にあります：街道に火薬工場はありません。
+
+> Musketeers and guns refill their shot from a powder wagon within 3 tiles. Keep the wagons just behind the line, and guard them: a wagon blows up when it is destroyed.
+ja マスケット兵と砲は、3タイル以内の火薬馬車から弾薬を補充します。馬車は戦列のすぐ後ろに置いて守りましょう：馬車は破壊されると爆発します。
+
+> Over the road, two kinds of flyers: brass birds from the south-west, small green flyers from the north-west. They go for each other, not for your men.
+ja 街道の上空に二種類の飛行ユニット：南西からの真鍮の鳥と、北西からの小さな緑の飛行ユニット。互いを狙っており、あなたの兵には向かってこない。
+
+> I had seen each of them before. Never both in one sky.
+ja どちらも前に見たことがあった。だが、同じ空に両方を見たことはなかった。
+
+> Let them fight. Keep marching.
+ja 勝手に戦わせておけ。行軍を続けろ。
+
+> Riacho Seco, the first village. Its people come with you when your men reach them: they follow Father Tomasz.
+ja 最初の村、リアショ・セコ。兵がたどり着くと、村人はあなたと共に来ます：彼らはトマシュ神父について行きます。
+
+> Come with us, all of you. Bring water, leave the rest. The fort is a day's walk.
+ja 皆、一緒に来なさい。水を持って、ほかは置いていきなさい。砦までは一日歩けば着く。
+
+> A boy of the village has no one left. He walks up to the column and picks up the drum the army carried with no drummer to beat it.
+ja 村の少年には身寄りが一人も残っていない。少年は隊列に歩み寄り、叩く鼓手もないまま軍が運んでいた太鼓を手に取る。
+
+> What is your name, boy? Tiago. Keep the people walking, Tiago. They will follow the noise.
+ja 名前は何だ、坊や？チアゴ。人々を歩かせ続けろ、チアゴ。皆その音について来る。
+
+> THE DRUMMER: the people walk slowly alone; beside Tiago and his drum they keep the army's pace. Keep him with them, out of the fighting.
+ja 鼓手：人々だけでは歩みが遅くなりますが、チアゴと太鼓のそばなら軍の速さについて来ます。彼を人々と共に、戦闘から離しておきましょう。
+
+> Left, right. Left, right. Come on, all of you.
+ja 左、右。左、右。さあ、みんな。
+
+> The drum is too far away: the people fall back to a slow walk. Bring Tiago back beside them.
+ja 太鼓が遠すぎる：人々の歩みが遅くなった。チアゴを彼らのそばに戻せ。
+
+> The drum is with them again: the people keep the army's pace.
+ja 太鼓がまた人々と共にある：人々は軍の速さについて来る。
+
+> Out of the scrub to the north: Raptors, going for the village.
+ja 北の灌木地帯からラプターが現れ、村へ向かっている。
+
+> Lagoa Branca, the second village. Its people join the column too.
+ja 二つ目の村、ラゴア・ブランカ。ここの人々も隊列に加わる。
+
+> From the south, a column of machines out of the thorns: Clock Soldiers and Springers.
+ja 南から、茨の茂みを抜けて機械の隊列：時計兵と跳躍兵。
+
+> Machines, Father? This far north?
+ja 機械ですか、神父様？こんな北まで？
+
+> This far from anywhere, Sergeant.
+ja どこからも遠いこんな所まで、軍曹。
+
+> Two brass owls drop out of the sky on the powder wagons. Shoot them down before they reach them.
+ja 2羽の真鍮のフクロウが空から火薬馬車へ急降下してくる。届く前に撃ち落とせ。
+
+> The wagons! Muskets up, at the owls!
+ja 馬車が！マスケット構え、フクロウを狙え！
+
+> The owls are down.
+ja フクロウは撃ち落とされた。
+
+> Raptors again, between you and the fort, with a big one among them.
+ja またラプターだ。あなたと砦の間に、大きな個体を一体連れている。
+
+> The machines again, out of a dry wash to the south. Netters among them: their chains hold a man fast while the others strike.
+ja また機械だ。南の涸れ谷から出てくる。投網兵が混じっている：その鎖が兵を縛りつけ、ほかの機械が打ちかかる。
+
+> A powder wagon is lost. Keep the other one close.
+ja 火薬馬車が一台失われた。残りの一台をそばに置いておけ。
+
+> The fort's guns are firing. The siege has begun without you.
+ja 砦の砲が撃っている。あなたを待たずに包囲が始まった。
+
+> The first of the road's people are inside the fort.
+ja 街道の人々の最初の一団が砦の中に入った。
+
+> Fort Constantine. Both of them are at it: the swarm at the north gate, the machines at the south gate.
+ja コンスタンティヌス砦。両方が攻めている：北門に群れ、南門に機械。
+
+> General! Thank God. They came the same week, from both sides. We have not slept.
+ja 将軍！ありがたい。やつらは同じ週に両側から来たのです。我々は眠っていません。
+
+> Two sieges at one fort. The north gate is the beasts', the south gate the machines'. Split the guns.
+ja 一つの砦に二つの包囲。北門は獣どもの、南門は機械どもの。砲を分けろ。
+
+> Drive both off the fort. The fort's magazine, in its middle, must stand: if it goes up, the fort goes with it.
+ja 両方を砦から追い払え。中央にある砦の弾薬庫は守らなければならない：あれが吹き飛べば、砦も共に吹き飛ぶ。
+
+> At the ford under the west wall the creatures and the machines meet, and tear at each other.
+ja 西の城壁の下の浅瀬で、怪物と機械がぶつかり、互いを引き裂き合う。
+
+> God forgive me, I was glad to see them fight.
+ja 神よ、お許しを。やつらが戦うのを見て、私は嬉しかった。
+
+> More come over the fords, at both gates.
+ja 両方の門で、さらに浅瀬を越えてくる。
+
+> The fort is relieved. What is left of both draws back over the river.
+ja 砦は解放された。両軍の残りは川の向こうへ退いていく。
+
+> The fort is yours, General. Its barracks, its foundry, its powder.
+ja 砦はあなたのものです、将軍。兵舎も、鋳造所も、火薬も。
+
+> At dusk both draw back over the river. They will be back.
+ja 夕暮れ、両方とも川の向こうへ退く。また来るだろう。
+
+> In the fort your wagons fill again at the Barracks. The Barracks trains armoured men, the Foundry guns and wagons: the army's pay chest came with you.
+ja 砦の中では、兵舎で馬車がまた満たされます。兵舎は重装兵を、鋳造所は砲と馬車を訓練します：軍の給与箱はあなたと共に来ました。
+
+> That evening, in the commander's room: General Ruggieri, Father Tomasz, a map of Brazil on the table. Two riders come in within the hour.
+ja その晩、司令官室：ルッジェーリ将軍、トマシュ神父、卓上にはブラジルの地図。一時間のうちに二人の騎手がやって来る。
+
+> From the Amazon frontier, General. The swarm is on the rivers.
+ja アマゾンの辺境からです、将軍。群れが川に出ています。
+
+> It fed all season on the Tapajós. It is bigger than last year.
+ja 群れはひと季節、タパジョス川で食らい続けました。去年より大きくなっています。
+
+> On the Tapajós it starved where the fields were burned. Everywhere else it fed.
+ja タパジョス川では畑が焼かれた所で群れは飢えました。ほかの所ではどこでも食らいました。
+
+> Valadares holds the Barra. He asks for guns before the floods.
+ja ヴァラダレスがバーハを守っています。洪水の前に砲がほしいと言っています。
+
+> Valadares holds the bluff at the Barra. The lower town is ash.
+ja ヴァラダレスはバーハの崖を守っています。下町は灰です。
+
+> He says the lure worked once. Now the swarm comes to the smell of it.
+ja 誘引は一度は効いたと言っています。今では群れがその匂いに寄って来るのだと。
+
+> Etienne Varenne, for the free city of Concórdia. I come under a white flag.
+ja エティエンヌ・ヴァレンヌ、自由都市コンコルディアの使いとして参りました。白旗を掲げて来ています。
+
+> The city asks one thing: to be left to govern itself, as it has these seven years.
+ja 街の願いはただ一つ：この七年間そうしてきたように、自らを治めるままにしておいてほしいのです。
+
+> Its machines are on my road and at my south gate.
+ja その街の機械が、私の街道と南門にいるのだがな。
+
+> Those are not the city's. The city has not sent anyone. I... do not know whose they are.
+ja あれは街のものではありません。街は誰も送っていません。私には……誰のものなのかわかりません。
+
+> Since Hollweg stopped the great spring, the city runs without him. It runs very well.
+ja ホルヴェークが大ゼンマイを止めてから、街は彼抜きで動いています。とてもうまく動いています。
+
+> Nobody comes from the south. At the ford's post a letter is nailed, unsigned: the free city asks to be left to govern itself.
+ja 南からは誰も来ない。浅瀬の柱に、署名のない手紙が釘で打ちつけてある：自由都市は自らを治めるままにしてほしいと願っている。
+
+> Most of the honest masters stood with Hollweg that night in Concórdia. The ones who stayed are the city's now.
+ja コンコルディアのあの夜、正直な親方の大半はホルヴェークの側に立った。残った者たちは、今では街のものだ。
+
+> General, the people under the swarm cannot wait. The city can.
+ja 将軍、群れの下にいる人々は待てません。街は待てます。
+
+> But the city grows while it waits, and machines do not sleep. I do not know which is worse.
+ja ですが、街は待つ間にも大きくなり、機械は眠りません。どちらが悪いのか、私にはわかりません。
+
+> I have one army, Father. North up the rivers, or south to the highlands. I cannot march both ways.
+ja 軍は一つしかないのです、神父。北へ川を遡るか、南へ高地へ向かうか。両方へは進めません。
+
+> Here I stop. I will tell you what we chose. First, tell me what you would choose.
+ja ここで止めよう。我々が何を選んだかは話す。だがまず、そなたなら何を選ぶか聞かせてくれ。
+
+> Which fire first? The one you leave strikes the fort tonight, and grows while it waits.
+ja どちらの火を先に？残した方が今夜砦を襲い、待つ間に大きくなる。
+
+> The swarm. The people first.
+ja 群れ。人々が先だ。
+
+> The city. Before it grows.
+ja 街。大きくなる前に。
+
+> The swarm first. So Ruggieri chose, before dawn, and so it was.
+ja 群れを先に。夜明け前にルッジェーリはそう選び、そのとおりになった。
+
+> The city first. So Ruggieri chose, before dawn, and so it was.
+ja 街を先に。夜明け前にルッジェーリはそう選び、そのとおりになった。
+
+> North, then. Up the rivers. Send word to Valadares.
+ja では北だ。川を遡る。ヴァラダレスに知らせを送れ。
+
+> South, then. To the highlands. Send word to Father Ferrer.
+ja では南だ。高地へ。フェレール神父に知らせを送れ。
+
+> The machines did not wait for morning. They come at the south gate in the dark. Hold the fort until dawn.
+ja 機械は朝を待たなかった。闇の中、南門に来る。夜明けまで砦を守れ。
+
+> The swarm did not wait for morning. It comes at the north gate in the dark. Hold the fort until dawn.
+ja 群れは朝を待たなかった。闇の中、北門に来る。夜明けまで砦を守れ。
+
+> Get the people into the chapel. All of them.
+ja 人々を礼拝堂へ。全員だ。
+
+> Another wave at the gate.
+ja 門にまた波が来る。
+
+> The last of them, and the biggest, before the light.
+ja 夜明け前の最後の、そして最大の波。
+
+> Dawn over the São Francisco. The fort stands.
+ja サン・フランシスコ川の夜明け。砦は立っている。
+
+> Strike the tents. We march at noon.
+ja 天幕を畳め。正午に出発する。
+
+> The magazine goes up. Fort Constantine burns.
+ja 弾薬庫が吹き飛ぶ。コンスタンティヌス砦が燃える。
+
+> I am hit. Keep them walking, Sergeant.
+ja やられた。人々を歩かせ続けろ、軍曹。
+
+> A scratch. Mind the guns, not me.
+ja かすり傷だ。私ではなく砲に気を配れ。
+
+> You lead the swarm on the north bank: Raptors, Spitters, a Tyrant Challenger and Hatchlings. More come over the north ford as the day goes. Break the fort's magazine before dawn.
+ja あなたは北岸の群れを率いる：ラプター、スピッター、暴君挑戦獣、幼翼竜。日が進むにつれ、北の浅瀬を越えて増援が来る。夜明けまでに砦の弾薬庫を破壊せよ。
+
+> You lead the machines on the south bank: Clock Soldiers, Springers, a Netter and Swifts, wound for the road. More come over the south ford. Break the fort's magazine before dawn.
+ja あなたは南岸の機械を率いる：時計兵、跳躍兵、投網兵、アマツバメ。行軍のためにゼンマイは巻かれている。南の浅瀬を越えて増援が来る。夜明けまでに砦の弾薬庫を破壊せよ。
+
+> More of the swarm comes over the north ford: they are yours.
+ja 北の浅瀬を越えて群れの増援が来る：あなたの配下だ。
+
+> More machines come over the south ford: they are yours.
+ja 南の浅瀬を越えて機械の増援が来る：あなたの配下だ。
+
+> The city's machines are on this land too. They go for anything that is not theirs.
+ja 都市の機械もこの地にいる。自分たちのものでないものには何にでも向かってくる。
+
+> The swarm is on this land too. It goes for anything that moves.
+ja 群れもこの地にいる。動くものには何にでも向かってくる。
+
+> The magazine goes up. Nobody counts what is left.
+ja 弾薬庫が吹き飛ぶ。何が残ったか、誰も数えない。
+
+> Dawn. The fort still stands.
+ja 夜明け。砦はまだ立っている。
+
+> We left the fort at noon, with the road's people behind its walls.
+ja 私たちは正午に砦を発ち、街道の人々をその壁の内に残した。
+
+> Most of them had come in. The fort's cook and I gave out bread at the gate until it was dark.
+ja ほとんどの者が砦に入れた。砦の料理番と私は、日が暮れるまで門でパンを配った。
+
+> Some of them had come in. I said the others' names at Mass.
+ja 何人かは砦に入れた。残りの者たちの名は、ミサで唱えた。
+
+> Few of them had come in. I wrote down the names of their villages in my breviary, to pray for them by name.
+ja 砦に入れた者はわずかだった。私は彼らの村の名を聖務日課書に書き留め、一つずつ名を挙げて祈った。
+
+> We went north, up the rivers, to the swarm.
+ja 私たちは北へ、川をさかのぼり、群れへと向かった。
+
+> We went south, to the highlands, to the city.
+ja 私たちは南へ、高地へ、都市へと向かった。
+
+> You chose, and the army marched.
+ja そなたが選び、軍は進んだ。
+
+> Up the rivers it went. The city waited in the highlands, and grew.
+ja 軍は川をさかのぼった。都市は高地で待ち、そして大きくなった。
+
+> South it went. The swarm waited on the rivers, and spread.
+ja 軍は南へ向かった。群れは川で待ち、そして広がった。
+
+> Ruggieri wrote to me after, to ask if he had chosen right. I told him the truth: I did not know either.
+ja 後にルッジェーリから手紙が来て、自分の選択は正しかったかと尋ねてきた。私は本当のことを答えた。私にも分からない、と。
+
+> That is not how it went. The fort stood. Hear it again from Tomasz.
+ja そうはならなかった。砦は持ちこたえたのだ。トマシュからもう一度聞くがよい。
+
+> The army of Brazil in the sertão, the dry season 2780.
+ja セルタン（奥地）のブラジル軍、2780年の乾季。
+
+> Two skies over the road.
+ja 街道の上に二つの空。
+
+> The council of war at Fort Constantine.
+ja コンスタンティン砦の軍議。
+
+> The sertão, the dry season 2780. You are the army of Brazil: General Ruggieri, Father Tomasz, Musketeers and Guardsmen, Dragoons and Cuirassiers, two Field Cannons, a Mortar and two powder wagons.
+ja セルタン（奥地）、2780年の乾季。あなたはブラジル軍です：ルッジェーリ将軍、トマシュ神父、マスケット兵と近衛兵、竜騎兵と胸甲騎兵、野戦砲2門、臼砲1門、火薬馬車2台。
+
+> March west to Fort Constantine on the São Francisco, bringing the road's villagers with you. There is no Mill on the road: keep the wagons with the line. At the fort both the swarm and the city's machines are waiting.
+ja 街道の村人を連れて、西のサン・フランシスコ川にあるコンスタンティン砦へ進軍します。街道に火薬工場はありません：馬車を戦列のそばに置いてください。砦では群れと都市の機械の両方が待ち構えています。
+
+> Then the council of war: one army, two fires. You choose which the army fights first; the other waits, and grows.
+ja そして軍議：軍は一つ、火は二つ。軍がどちらと先に戦うかを選びます。もう一方は待ち、大きくなります。
+
+> The sertão, the dry season 2780. You are the swarm on the north bank of the São Francisco, far from its rivers.
+ja セルタン（奥地）、2780年の乾季。あなたはサン・フランシスコ川北岸の群れです。自分たちの川からは遠く離れています。
+
+> Break the fort's magazine before dawn. The Crown's army is on the road; the city's machines come from the south and go for you too.
+ja 夜明けまでに砦の弾薬庫を破壊せよ。王冠軍は街道上にいる。都市の機械も南からやって来て、こちらにも向かってくる。
+
+> The sertão, the dry season 2780. You are the city's machines on the south bank of the São Francisco, wound for the road.
+ja セルタン（奥地）、2780年の乾季。あなたはサン・フランシスコ川南岸の都市の機械です。行軍のためにゼンマイは巻かれています。
+
+> Break the fort's magazine before dawn. The Crown's army is on the road; the swarm comes from the north and goes for you too.
+ja 夜明けまでに砦の弾薬庫を破壊せよ。王冠軍は街道上にいる。群れも北からやって来て、こちらにも向かってくる。
+
+> {in_fort} of the {people_n} people of the road reached the fort.
+ja 街道の人々{people_n}人のうち{in_fort}人が砦にたどり着いた。
+
+> The army went north first, up the rivers to the swarm. The city waits, and grows: its siege will be harder.
+ja 軍はまず北へ、川をさかのぼって群れへ向かった。都市は待ち、大きくなる：その包囲戦はより厳しくなる。
+
+> The army went south first, to the city of gears. The swarm waits, and spreads: the jungle front will be harder.
+ja 軍はまず南へ、歯車の都市へ向かった。群れは待ち、広がる：密林の戦線はより厳しくなる。
+
+> Fort Constantine's magazine went up before dawn.
+ja コンスタンティン砦の弾薬庫は夜明け前に吹き飛んだ。
+
+> WHICH FIRE FIRST
+ja どちらの火を先に
+
+> THE SWARM FIRST
+ja 群れを先に
+
+> The army goes north, up the rivers: the jungle front is fought first, while the swarm is fresh. The city waits and grows: its siege comes second, harder. Tonight the machines strike the fort.
+ja 軍は北へ、川をさかのぼります：群れがまだ若いうちに密林の戦線を先に戦います。都市は待って大きくなり、その包囲戦は後に、より厳しくなります。今夜、機械が砦を襲います。
+
+> THE CITY FIRST
+ja 都市を先に
+
+> The army goes south, to the highlands: the siege of Concórdia is fought first, while the city is fresh. The swarm waits and spreads: the jungle front comes second, harder. Tonight the swarm strikes the fort.
+ja 軍は南へ、高地へ向かいます：都市がまだ若いうちにコンコルディア包囲戦を先に戦います。群れは待って広がり、密林の戦線は後に、より厳しくなります。今夜、群れが砦を襲います。
+
+> NEW: ARMOUR. The army of Brazil wears it: your Guardsmen are Musketeers in breastplates, your Cuirassiers Horsemen in cuirasses. They take more before they fall and walk a little slower. The fort's Barracks trains them armoured; its Armoury refits a plain man.
+ja 新登場：甲冑。ブラジル軍はこれを身に着けています：近衛兵は胸当てをつけたマスケット兵、胸甲騎兵は胸甲をつけた騎兵です。倒れるまでに多くの攻撃に耐え、歩みは少し遅くなります。砦の兵舎は甲冑兵を訓練し、武器庫は普通の兵に甲冑を着せ直せます。
+
+> NEW: THE POWDER WAGON. There is no Mill on the road: the wagons carry the army's powder. Musketeers and guns within 3 tiles of one refill from it, so keep it just behind the line, and guard it: it blows up when it is destroyed. It fills again at a Barracks; the fort's Foundry builds more.
+ja 新登場：火薬馬車。街道に火薬工場はありません：馬車が軍の火薬を運びます。3マス以内のマスケット兵と大砲はそこから補充できるので、戦列のすぐ後ろに置き、守ってください：破壊されると爆発します。兵舎で再び満たされ、砦の鋳造所で増やせます。
+
+> NEW: THE DRUMMER. At the first village a boy, Tiago, takes up the army's drum: soldiers in his ring (five tiles) march a little faster, and his SOLO quickens them more for a few seconds. Here he does more: the road's people walk slowly alone, but beside the Drummer they keep the army's pace. Keep him with them, away from the fighting: he has no weapon.
+ja 新登場：鼓手。最初の村で、チアゴという少年が軍の太鼓を手にします：その輪（5マス）の中の兵は少し速く行軍し、ソロでは数秒間さらに速くなります。ここではもっと役立ちます：街道の人々は単独では歩みが遅いですが、鼓手のそばでは軍と同じ速さで進みます。戦闘から離して、人々と一緒にいさせてください：彼は武器を持っていません。
+
+> Matteo Ruggieri, General of the army of Brazil, the guns' man since Virginia.
+ja マッテオ・ルッジェーリ、ブラジル軍の将軍。ヴァージニア以来の砲兵。
+
+> Father Tomasz, the frontier's vicar general, with the army of Brazil.
+ja トマシュ神父、辺境の総代理。ブラジル軍に同行。
+
+> Will Hollins of the Virginia volunteers, a sergeant now.
+ja ヴァージニア義勇兵のウィル・ホリンズ。今は軍曹。
+
+> Major Teixeira, commanding Fort Constantine on the São Francisco.
+ja テイシェイラ少佐、サン・フランシスコ川のコンスタンティン砦の指揮官。
+
+> A villager of the sertão, from a village on the road.
+ja セルタンの村人。街道沿いの村の者。
+
+> Tiago, an orphan boy of the sertão: the army of Brazil gave him its drum.
+ja チアゴ、セルタンの孤児の少年：ブラジル軍が彼に太鼓を与えた。
+
+> You chose the swarm first, as Ruggieri did. Valadares had his guns before the floods.
+ja そなたはルッジェーリと同じく、群れを先に選んだ。ヴァラダレスは洪水の前に大砲を手にした。
+
+> And the city of gears had a year it should not have had.
+ja そして歯車の都市は、本来なかったはずの一年を手にした。
+
+> You chose the city first, as Ruggieri did. Father Ferrer had his siege lines by the spring.
+ja そなたはルッジェーリと同じく、都市を先に選んだ。フェレール神父は春までに包囲線を得た。
+
+> And the swarm came down the rivers the whole year we were away.
+ja そして私たちが離れていた一年の間、群れは川を下ってきた。
+
+> At the São Francisco a general asked me what to do, and I told him I did not know. He chose anyway. That is a general.
+ja サン・フランシスコ川で、ある将軍が私にどうすべきかと尋ね、私は分からないと答えた。それでも彼は選んだ。それが将軍というものだ。
+
+> RUGGIERI'S DISPATCH
+ja ルッジェーリの報告
+
+> Ruggieri's dispatch
+ja ルッジェーリの報告
+
+> Fort Constantine, at the crossroads of the São Francisco. Relieved. Both enemies seen at its gates in the same week.
+ja サン・フランシスコ川の十字路、コンスタンティン砦。救援完了。同じ週に両方の敵がその門前に現れた。
+
+> The army marches north at noon, up the rivers. The southern road is watched, not held.
+ja 軍は正午に北へ、川をさかのぼって進む。南の街道は見張るのみで、保持はしない。
+
+> The army marches south at noon, to the highlands. The rivers are watched, not held.
+ja 軍は正午に南へ、高地へ進む。川は見張るのみで、保持はしない。
+
+> The fort held, Highness. Two sieges in a week and a council in an evening. I chose, and I have not slept well since.
+ja 砦は持ちこたえました、殿下。一週間に二度の包囲、一晩の軍議。私は選び、それ以来よく眠れておりません。
+
+> Varenne went to the São Francisco under a white flag, for the city. He came back and did not speak at the council for a week.
+ja ヴァレンヌは都市のために白旗を掲げてサン・フランシスコ川へ向かった。戻ってきてからの一週間、彼は会議で一言も発しなかった。
+
+> The Crown's army is at the crossroads. The masters say it will come here. I tell them the city has done nothing. They agree, all of them, at once.
+ja 王冠軍が十字路にいる。親方たちは、ここへ来ると言う。私は都市は何もしていないと言う。彼らは皆、一斉に同意する。
+
+> Ruggieri's rider came up the rivers with the word: the army is coming north. I have kept the Barra for this.
+ja ルッジェーリの騎手が知らせを持って川をさかのぼってきた：軍が北へ来る。このためにバーハを守ってきたのだ。
+
+> Ruggieri's rider came up the rivers with the word: the army has gone south first. I am to hold the Barra a year more, with what I have.
+ja ルッジェーリの騎手が知らせを持って川をさかのぼってきた：軍は先に南へ向かった。手元にあるものでもう一年、バーハを守らねばならない。

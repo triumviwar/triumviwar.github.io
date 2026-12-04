@@ -1,0 +1,520 @@
+# Japanese for tools/i18n/campaign/d01_minas.txt (see docs/more_languages.md)
+
+> ON THE TWO HILLS
+ja 2つの丘の上
+
+> IN THE LOW QUARTERS
+ja 下町
+
+> THE PILAR AND THE DIGGINGS
+ja ピラールと採掘場
+
+> THE CARMO AND THE ROSÁRIO
+ja カルモとロザリオ
+
+> One on the Pilar's slope, one on the Carmo's.
+ja 1つはピラールの斜面に、1つはカルモの斜面に。
+
+> One in the Rosário, one in the diggings north of the square.
+ja 1つはロザリオに、1つは広場の北の採掘場に。
+
+> One low on the Pilar, one in the diggings.
+ja 1つはピラールの低地に、1つは採掘場に。
+
+> One low on the Carmo, one in the Rosário.
+ja 1つはカルモの低地に、1つはロザリオに。
+
+> The Royal Foundry House
+ja 王立鋳金所
+
+> The Pilar
+ja ピラール
+
+> The Carmo
+ja カルモ
+
+> The Rosário
+ja ロザリオ
+
+> Santa Efigênia
+ja サンタ・エフィジェニア
+
+> TAKING THE GOLD
+ja 金を奪取中
+
+> GOLD TAKEN!
+ja 金を奪った！
+
+> TAKING IT BACK
+ja 奪還中
+
+> TAKEN BACK!
+ja 奪還した！
+
+> THE TOWN'S TEMPER: {temper} of {temper_top}. It rises in every quarter nobody has spoken to, and for every agitator who reaches a churchyard or the square. At the top, Vila Rica rises.
+ja 町の不満：{temper_top}中{temper}。誰も話しに行っていない地区ごとに、また教会の墓地か広場にたどり着いた扇動者ごとに上がります。頂点に達すると、ヴィラ・リカが蜂起します。
+
+> The town's temper: {temper} of {temper_top}. At the top, Vila Rica rises.
+ja 町の不満：{temper_top}中{temper}。頂点に達すると、ヴィラ・リカが蜂起します。
+
+> Father Tomasz goes to the people: bring him to each quarter's churchyard (the cross before its church) and keep him there a moment. The Pilar (west hill), the Carmo (east hill), the Rosário (south-west), Santa Efigênia (the diggings, north). Calmed: {calmed} of 4.
+ja トマシュ神父が民衆のもとへ向かいます：各地区の教会墓地（教会前の十字架）へ連れて行き、しばらくとどまらせてください。ピラール（西の丘）、カルモ（東の丘）、ロザリオ（南西）、サンタ・エフィジェニア（北の採掘場）。鎮めた地区：4中{calmed}。
+
+> Bring Father Tomasz to each churchyard a moment: {calmed} of 4.
+ja トマシュ神父を各教会墓地にしばらくとどまらせる：4中{calmed}。
+
+> Find the conspiracy's two hidden armouries and close them before the signal: {closed} of 2. They look like any house until one of your men stands at its door a moment. The agitators come out of them: your horsemen can ride them down.
+ja 合図の前に、陰謀の隠し武器庫2つを見つけて閉鎖しましょう：2中{closed}。自軍の兵が戸口にしばらく立つまでは、普通の家にしか見えません。扇動者はそこから出てきます：騎兵で追い詰めましょう。
+
+> Find and close the two hidden armouries: {closed} of 2. A man at a door a moment.
+ja 隠し武器庫2つを見つけて閉鎖：2中{closed}。戸口に兵をしばらく立たせる。
+
+> The conspirators' signal is expected tonight: {clock:signal}.
+ja 陰謀者の合図は今夜と見られています：{clock:signal}。
+
+> At the Armoury (the lower town, beside the barracks), research the MATCHLOCK and the SOCKET BAYONET before night, then turn on AUTO REFIT there so your Musketeers are fitted.
+ja 武器庫（下町、兵舎の隣）で、夜までに火縄銃とソケット銃剣を研究し、そこで自動装備をオンにしてマスケット兵に装備させましょう。
+
+> Armoury: research MATCHLOCK and SOCKET BAYONET, then AUTO REFIT.
+ja 武器庫：火縄銃とソケット銃剣を研究し、自動装備をオンに。
+
+> Father Tomasz must live. Hurt, he falls back to the barracks.
+ja トマシュ神父は生き延びねばなりません。負傷すると兵舎へ退きます。
+
+> Hold the Royal Foundry House on the square: the gold is in it.
+ja 広場の王立鋳金所を守り抜きましょう：金はその中にあります。
+
+> The rising comes up the stairs to the square, from the Rosário (the Rua Direita), the diggings (the north stair) and the Pilar (the ridge). Hold the stairs with the bayonet: {rising_left} of the rising left.
+ja 蜂起勢は下から広場への階段を上ってきます。ロザリオ（直通り）、採掘場（北の階段）、ピラール（尾根）から。銃剣で階段を守りましょう：蜂起勢の残り{rising_left}。
+
+> Hold the square's stairs: {rising_left} of the rising left.
+ja 広場の階段を守る：蜂起勢の残り{rising_left}。
+
+> The miners with picks are no soldiers. Bring Father Tomasz to the Rosário's churchyard (south-west) a moment: the brotherhood's priest may call them home.
+ja つるはしを持った鉱夫は兵士ではありません。トマシュ神父をロザリオの教会墓地（南西）にしばらくとどまらせましょう：信心会の司祭が彼らを家に帰せるかもしれません。
+
+> The second armoury still stands: the conspiracy's papers are kept in it. Close it.
+ja 2つ目の武器庫がまだ残っています：陰謀の書類がそこに保管されています。閉鎖しましょう。
+
+> Bring the gold to the coast: {gold_out} of {carts_n} carts arrived. The carts take the road east through the gorge. Keep soldiers by every cart: conspirators who stand round a cart with none of yours by it TAKE it.
+ja 金を海岸へ運びましょう：{carts_n}台中{gold_out}台到着。荷馬車は東の峡谷を抜ける道を進みます。すべての荷馬車のそばに兵を置きましょう：自軍の兵がいない荷馬車を陰謀者が取り囲むと、奪われます。
+
+> Gold to the coast: {gold_out} of {carts_n}. Soldiers by every cart.
+ja 金を海岸へ：{carts_n}台中{gold_out}台。すべての荷馬車のそばに兵を。
+
+> The carts leave the Foundry House in {clock:carts}: put an escort with them.
+ja 荷馬車は{clock:carts}後に鋳金所を出発します：護衛をつけましょう。
+
+> Men wait on the two rock ledges over the gorge. Send soldiers up the ledges' stairs (from the road, and from the scrub south of it) and clear them before the carts pass: {ledge_left} up there.
+ja 峡谷を見下ろす2つの岩棚で男たちが待ち伏せています。岩棚の階段（道から、またはその南の茂みから）へ兵を上らせ、荷馬車が通る前に一掃しましょう：上に{ledge_left}人。
+
+> Take Lieutenant Ramos ALIVE: wear him down, then a man of yours beside him.
+ja ラモス中尉を生け捕りに：弱らせてから、自軍の兵を彼の横に。
+
+> Raise Vila Rica: walk your agitators to the churchyards and the square. The town's temper: {temper} of {temper_top}.
+ja ヴィラ・リカを蜂起させよ：扇動者を教会墓地と広場へ歩かせる。町の不満：{temper_top}中{temper}。
+
+> Or burn the Royal Foundry House at night, or take its gold on the road.
+ja あるいは夜に王立鋳金所を焼くか、道中で金を奪う。
+
+> Minas Gerais, 2772. On the day of the gold tax the Free Assembly's cell means to seize Vila Rica's Royal Foundry House. Father Tomasz, a missionary in Brazil now, and the garrison stand in its way.
+ja ミナスジェライス、2772年。金税の日、自由議会の細胞はヴィラ・リカの王立鋳金所を奪おうとしている。今はブラジルの宣教師となったトマシュ神父と守備隊が、その前に立ちはだかる。
+
+> Captain Meneses' garrison and Father Tomasz, in the gold town of Vila Rica.
+ja 金の町ヴィラ・リカにて、メネゼス大尉の守備隊とトマシュ神父。
+
+> The Conspiracy
+ja 陰謀
+
+> The Free Assembly's cell in the mines: Lieutenant Ramos, his militia and the miners he stirs up.
+ja 鉱山の自由議会の細胞：ラモス中尉、その民兵、そして彼が煽る鉱夫たち。
+
+> Captain Meneses
+ja メネゼス大尉
+
+> Lieutenant Ramos
+ja ラモス中尉
+
+> A townsman
+ja 町民
+
+> After Rome, Tomasz asked to be sent to Brazil. He said the fire would go there next. He was right, as he usually was, and I let him go.
+ja ローマの後、トマシュはブラジルへの派遣を願い出た。火は次にそこへ向かうと言った。いつものように彼は正しく、余は彼を行かせた。
+
+> The gold of the mines paid for my armies. In Vila Rica, the men who dug it had been told that it paid only for my chains.
+ja 鉱山の金は余の軍隊を養った。ヴィラ・リカでそれを掘る男たちは、その金が余の鎖の代価にしかならぬと吹き込まれていた。
+
+> I was thirty, and I thought I had learnt everything in Lyon. Minas taught me the rest.
+ja 私は30歳で、リヨンですべてを学んだつもりでいました。残りはミナスが教えてくれました。
+
+> Vila Rica sits on two hills and a ridge, with a church on every height and gold in every stream. The day I came, the derrama was to be read on the square.
+ja ヴィラ・リカは2つの丘と1本の尾根の上にあり、高みごとに教会が、流れごとに金があります。私が着いた日、広場でデハーマが読み上げられることになっていました。
+
+> The derrama: the gold the town still owed the Crown, collected house by house in one day. I heard it cursed in three languages before I had found my lodging.
+ja デハーマ：町がまだ王冠に負っている金を、1日で一軒ずつ取り立てるものです。宿を見つける前に、3つの言語でそれが呪われるのを聞きました。
+
+> I had seen what Virginia's families became when someone stood by them. I meant to stand by these.
+ja 誰かがそばに立ったとき、ヴァージニアの家族がどうなったかを私は見ていました。この人々のそばにも立つつもりでした。
+
+> I never stopped praying for the road we left them on, in Virginia. I did not mean to leave anyone on a road again.
+ja ヴァージニアで、あの人々を置き去りにした道のために、私は祈ることをやめませんでした。二度と誰かを道に置き去りにするつもりはありませんでした。
+
+> I carried a letter from Lyon in my breviary. Lyon had risen behind us. The Assembly's ink had crossed the sea before I did.
+ja 私は聖務日課書にリヨンからの手紙を挟んでいました。私たちが去った後、リヨンは蜂起していたのです。議会のインクは私より先に海を渡っていました。
+
+> On the square the Crown's officer reads the decree of the derrama from the steps of the Foundry House. The crowd listens in silence.
+ja 広場では王冠の役人が鋳金所の階段からデハーマの布告を読み上げる。群衆は黙って聞いている。
+
+> Father, I have fourteen muskets and four horses for a town of thirty thousand. If they rise, I hold the Foundry House and nothing else.
+ja 神父様、人口3万の町に、私の手元にはマスケット14丁と馬4頭しかありません。蜂起されたら、守れるのは鋳金所だけです。
+
+> Then let us keep them from rising, Captain. I will go round the churches. Every quarter has its own, and every church its brotherhood.
+ja では蜂起させないようにしましょう、大尉。私は教会を回ります。どの地区にも教会があり、どの教会にも信心会があります。
+
+> And the Assembly's men are somewhere in those houses, with powder. My men will knock on doors. Stand a man at a door and we will know what is behind it.
+ja それに議会の連中は、火薬を持ってあの家々のどこかに潜んでいます。部下に戸を叩かせます。戸口に兵を立たせれば、中に何があるかわかるでしょう。
+
+> Their runners carry the pamphlets from house to house. Ride them down before they reach the churchyards: every one that gets there makes the town angrier.
+ja 奴らの伝令が家から家へとパンフレットを運んでいます。教会墓地に着く前に追い詰めてください：たどり着く者が出るたびに、町の怒りが増します。
+
+> One more thing, Father. The Crown sent us an Armoury this year, and it has not been used. If there is fighting on those stairs tonight, I want better locks and bayonets that can stay fixed.
+ja もう一つ、神父様。今年、王冠が武器庫を送ってきましたが、まだ使われていません。今夜あの階段で戦いになるなら、ましな銃の機構と、着けたままにできる銃剣が欲しい。
+
+> Matchlocks and socket bayonets. Now the men must go to the Armoury to be fitted: turn on AUTO REFIT and send them by.
+ja 火縄銃とソケット銃剣。今度は兵を武器庫へ行かせて装備させねばなりません：自動装備をオンにして、通らせてください。
+
+> The pamphlets were printed on the Lyon type. The last of it, the printer swore. The ink was still wet.
+ja パンフレットはリヨンの活字で刷られていた。印刷屋はあれが最後だと誓ったのに。インクはまだ乾いていなかった。
+
+> The pamphlets were printed on the Lyon type. Lyon still prints.
+ja パンフレットはリヨンの活字で刷られていた。リヨンはまだ刷っている。
+
+> ROME BURNED AND THE CHURCH DID NOT FALL, said the pamphlet. THE NEXT FIRE WILL BE OURS. Half the town had read it.
+ja 「ローマは燃え、教会は倒れなかった」とパンフレットは言う。「次の火は我らのものだ」。町の半分がそれを読んでいた。
+
+> Varenne's face was on every pamphlet, drawn as a saint. I had asked for his life in Paris. They had made his death into a banner.
+ja どのパンフレットにもヴァレンヌの顔が聖人のように描かれていました。私はパリで彼の命乞いをしました。彼らは彼の死を旗印にしたのです。
+
+> The printer's mark from Lyon was on the pamphlets, and Captain Meneses' men knew it. One house printed nothing but it had the same ink on its step.
+ja パンフレットにはリヨンの印刷屋の印があり、メネゼス大尉の部下はそれを知っていた。何も刷っていない一軒の家の戸口に、同じインクがついていた。
+
+> The Pilar's people are shopkeepers and clerks. I told them that a tax can be argued, and a rising cannot be taken back. They went home to argue.
+ja ピラールの人々は商店主や書記です。税は論じられるが、蜂起は取り消せない、と私は言いました。彼らは論じるために家へ帰りました。
+
+> At the Carmo the masters of the mines asked me whose side the Church was on. I said: on the side of the souls in this square, all of them.
+ja カルモでは鉱山の親方たちが、教会はどちらの味方かと私に尋ねました。私は答えました：この広場にいるすべての魂の味方だ、と。
+
+> The Rosário is the miners' own church, built with their own gold dust. They knew the tax better than any officer. I listened before I spoke.
+ja ロザリオは鉱夫たち自身の教会で、彼ら自身の砂金で建てられました。彼らはどの役人よりも税のことを知っていました。私は話す前に耳を傾けました。
+
+> In the diggings they had pamphlets under every stone. I read one aloud to them, slowly, and asked who would pay for it when the soldiers came. Nobody answered.
+ja 採掘場では、どの石の下にもパンフレットがありました。私はその1枚をゆっくり読み上げ、兵が来たとき誰がその代償を払うのかと尋ねました。誰も答えませんでした。
+
+> The quarter is calm. Its temper falls.
+ja 地区は静まった。不満が下がる。
+
+> Four churches, four sermons, and by the last one my voice was a croak. The town was quiet. The Captain said that was what worried him.
+ja 4つの教会で4つの説教、最後には声がかすれていました。町は静かでした。それが心配なのだ、と大尉は言いました。
+
+> A woman of the Rosário came to me after the rosary. Strangers carry powder into a house with its shutters always closed. I sent word to the Captain.
+ja ロザリオの祈りの後、ロザリオ地区の女性が私のもとに来ました。いつも鎧戸を閉めている家に、よそ者が火薬を運び込んでいると。私は大尉に知らせを送りました。
+
+> There, a runner with a bundle of pamphlets! He is making for a churchyard. Ride him down.
+ja あそこだ、パンフレットの束を持った伝令！　教会墓地へ向かっている。追い詰めろ。
+
+> Behind the door: barrels of powder, muskets in straw, and men who reach for them.
+ja 戸の向こうには、火薬の樽、藁に包まれたマスケット、そしてそれに手を伸ばす男たち。
+
+> An armoury! Break it open and burn what is in it.
+ja 武器庫だ！　打ち破って、中のものを焼け。
+
+> An armoury is closed. The muskets in it will not be fired tonight.
+ja 武器庫を閉鎖した。中のマスケットが今夜火を吹くことはない。
+
+> Father! The house with the shutters always closed: men go in at night and nobody comes out. I have marked it for you.
+ja 神父様！　いつも鎧戸を閉めている家です。夜になると男たちが入っていき、誰も出てきません。印をつけておきました。
+
+> Shutters close along the Rua Direita. Men gather at the fountains and stop talking when soldiers pass.
+ja 直通り沿いの鎧戸が閉じていく。男たちが泉に集まり、兵が通ると口をつぐむ。
+
+> Stones fly at the tax collectors in the lower town. Vila Rica is close to rising.
+ja 下町で徴税人に石が飛ぶ。ヴィラ・リカは蜂起寸前だ。
+
+> Father, one more stone and this town goes up. Get to the churches. My riders will see to the runners.
+ja 神父様、あと石ひとつでこの町は爆発します。教会へ急いでください。伝令は私の騎兵が片付けます。
+
+> Vila Rica rises. The Assembly's flag goes up over the Rosário and the garrison is driven down to the barracks.
+ja ヴィラ・リカが蜂起した。ロザリオに議会の旗が揚がり、守備隊は兵舎まで追い落とされる。
+
+> Both of their armouries closed! They know they are found. They will give the signal now, tonight. Get the men in hand.
+ja 奴らの武器庫を2つとも閉鎖した！　見つかったと奴らも気づいた。合図は今夜、今すぐ来る。兵をまとめろ。
+
+> In the second armoury we found a ledger. The muskets had been paid for in coin from the south, through the agents of a guild of clockmakers. I read the page twice to be sure of it.
+ja 2つ目の武器庫で帳簿が見つかりました。マスケットの代金は南からの貨幣で、ある時計職人ギルドの代理人を通じて支払われていました。確かめるために、そのページを2度読みました。
+
+> Concórdia, the ledger said: the clockmakers' city on the southern highlands. Metal went one way and coin came back the other, all entered in a clerk's neat hand.
+ja 帳簿にはコンコルディアとありました：南の高地にある時計職人の都です。金属が一方へ流れ、貨幣がもう一方から戻ってくる。すべてが書記の几帳面な字で記されていました。
+
+> Night. A bell rings from the wrong church at the wrong hour: the signal.
+ja 夜。間違った教会から間違った時刻に鐘が鳴る：合図だ。
+
+> Vila Rica! The gold is yours, not Lisbon's, not Rome's! Up, and take the Foundry House!
+ja ヴィラ・リカよ！　金は君たちのものだ、リスボンのものでもローマのものでもない！　立て、鋳金所を奪え！
+
+> There it is. They will come up the stairs to the square from below and along the ridge. Hold the stairs, bayonets fixed. Not one of them on the square.
+ja 来たぞ。下から広場への階段を上り、尾根伝いにも来る。銃剣を着けて階段を守れ。広場には一人も入れるな。
+
+> The miners with them have picks, not muskets. They are not soldiers, Captain. Some of them sang at the Rosário this morning.
+ja 一緒にいる鉱夫たちはマスケットではなく、つるはしを持っています。彼らは兵士ではありません、大尉。今朝ロザリオで歌っていた者もいます。
+
+> Then go and get them back, Father, if you can. My men will hold the stairs either way.
+ja なら、できるものなら連れ戻してきてください、神父様。どちらにせよ、部下が階段を守ります。
+
+> More of them along the ridge street, from the Pilar.
+ja 尾根の通りからも、ピラールのほうからもっと来るぞ。
+
+> I stood in the Rosário's churchyard, rang its own bell at the right hour, and called the brotherhood man by man. Most of them came down.
+ja 私はロザリオの教会墓地に立ち、正しい時刻にその教会の鐘を鳴らし、信心会の者を一人ずつ呼びました。ほとんどが下りてきました。
+
+> The miners lower their picks and go home behind the brotherhood's banner.
+ja 鉱夫たちはつるはしを下ろし、信心会の旗の後について家へ帰っていく。
+
+> They have a gun up there! They took it from the militia's store. Get the dragoons onto the ridge before it fires on the square.
+ja 上に大砲がある！　民兵の倉庫から奪ったんだ。広場に撃ち込まれる前に竜騎兵を尾根へ上げろ。
+
+> Once more, up the Rua Direita! Every man who can still stand!
+ja もう一度、直通りを上れ！　立てる者は全員だ！
+
+> Here comes Ramos himself, from the Rosário, up the broad stair. Everyone to the south stair!
+ja ラモス本人が来るぞ、ロザリオから大階段を上ってくる。全員、南の階段へ！
+
+> Riders behind us, out of the hollow over the east ford! They are after the carts. Keep men by them!
+ja 後ろに騎兵だ、東の浅瀬を越えて窪地から来るぞ！狙いは荷車だ。荷車のそばに兵を置け！
+
+> Bayonets! Hold the top of the stairs, and let them climb to you.
+ja 着剣！階段の上を守れ。登ってくるのを待ち受けろ。
+
+> Enough! Back, back to the gorge! The gold still has to leave this town, and there is only one road.
+ja もういい！退け、峡谷まで退け！金はまだこの町を出なければならん、道は一本しかないのだ。
+
+> The rising breaks on the stairs. What is left of it runs into the dark.
+ja 蜂起は階段で砕けた。残った者は闇へ逃げていく。
+
+> The Royal Foundry House burns, and the gold with it.
+ja 王立鋳造所が燃え、金もろとも灰になる。
+
+> I am hit. Do not stop for me, Captain.
+ja 撃たれました。私に構わず進んでください、大尉。
+
+> Dawn over the hills. Smoke over the Rosário, and the gold still in the Foundry House.
+ja 丘の上に夜が明ける。ロザリオ教会に煙が立ち、金はまだ鋳造所の中にある。
+
+> The Governor's order: the gold goes to the coast today, before they try again. Four carts, one road, through the gorge.
+ja 総督の命令だ。再び襲われる前に、金は今日海岸へ運ぶ。荷車4台、道は一本、峡谷を抜ける。
+
+> If I were Ramos, I would wait on the rocks above the gorge. Send men up the ledges' stairs before the carts go in, and keep a few by every cart.
+ja 私がラモスなら、峡谷の上の岩場で待ち伏せる。荷車が入る前に岩棚の階段へ兵を上げ、各荷車のそばにも数人置いておけ。
+
+> I asked to ride with the gold. The Captain thought I meant to guard it. I meant to bury whoever died on that road.
+ja 私は金の護送に同行したいと願い出ました。大尉は私が護衛するつもりだと思ったようです。私はあの道で死ぬ者を葬るつもりでした。
+
+> The gold carts roll down the Rua Direita and take the road east.
+ja 金の荷車がディレイタ通りを下り、東への道に入る。
+
+> Now! Off the rocks! Take the carts, never mind the soldiers!
+ja 今だ！岩場から降りろ！荷車を奪え、兵には構うな！
+
+> There he is, Ramos himself, on the road ahead! Take him alive if you can: the Governor will want his names.
+ja あそこだ、ラモス本人が前の道にいる！できれば生け捕りにしろ。総督は仲間の名を聞きたがるはずだ。
+
+> A gold cart is taken. The conspirators drive it back for the east ford.
+ja 金の荷車が奪われた。陰謀者たちが東の浅瀬へ引き返していく。
+
+> After it! Get round that cart before it crosses the ford and it is ours again.
+ja 追え！浅瀬を渡る前に荷車を囲めば取り戻せる。
+
+> The cart is the Crown's again and turns back for the coast.
+ja 荷車は再び王冠のものとなり、海岸へ向けて引き返す。
+
+> A gold cart is through the gorge, on the road to the coast.
+ja 金の荷車が峡谷を抜け、海岸への道に入った。
+
+> It is lost here. South, to the free city! They will want a man who knows the mines.
+ja ここはもう終わりだ。南へ、自由都市へ行くぞ！あそこなら鉱山を知る男を欲しがるはずだ。
+
+> He is running for the hollow beyond the east ford! Catch him before he is across!
+ja 東の浅瀬の向こうの窪地へ逃げるぞ！渡りきる前に捕まえろ！
+
+> Do it quickly, then. The mines will remember me.
+ja ならば早くやれ。鉱山は俺を覚えているだろう。
+
+> He asked me to hear his confession before they took him to the Governor. I heard it sitting on a cart wheel, with a dragoon standing off out of earshot. That is all I will say of it.
+ja 総督のもとへ連れて行かれる前に、彼は告解を聞いてほしいと私に頼みました。私は荷車の車輪に腰掛けて聞き、竜騎兵が一人、声の届かぬ所に立っていました。それについて話せるのはそれだけです。
+
+> Ramos is across the ford and gone into the scrub, south.
+ja ラモスは浅瀬を渡り、南の藪へ消えた。
+
+> The gold is on the coast road. Vila Rica is the King's.
+ja 金は海岸への道にある。ヴィラ・リカは国王のものだ。
+
+> Not one cart reached the coast. The gold of Vila Rica will buy muskets for the next rising.
+ja 海岸に着いた荷車は一台もない。ヴィラ・リカの金は次の蜂起のマスケット銃を買うだろう。
+
+> Today they read their derrama on our square. Tonight we ring the bell. Walk the pamphlets to the churchyards; let the town hear it.
+ja 今日、奴らは我々の広場でデハーマを読み上げる。今夜、我々は鐘を鳴らす。ビラを教会の墓地へ運べ。町に聞かせるのだ。
+
+> Our armouries hide among the houses until a soldier knocks. Keep them hidden: the agitators come out of them.
+ja 我々の武器庫は兵が戸を叩くまで家々に紛れている。隠しておけ。扇動者はそこから出てくる。
+
+> The gold went down to the coast and across the sea, and Vila Rica paid its derrama. I stayed a year among the miners.
+ja 金は海岸へ下り、海を渡り、ヴィラ・リカはデハーマを納めました。私は鉱夫たちのもとに一年留まりました。
+
+> The town stayed quiet after. The brotherhoods remembered who had come to their churches before the bell rang.
+ja その後、町は静かでした。信心会は、鐘が鳴る前に誰が自分たちの教会に来てくれたかを覚えていたのです。
+
+> The town was quiet after, with a dragoon on every corner. The Captain asked the Governor for more men every year after that, and got them.
+ja その後、町は静かでした。どの角にも竜騎兵が立っていましたが。大尉はそれから毎年、総督に増援を求め、それを得ました。
+
+> Ramos was tried at Vila Rica. I wrote to the King for his life, as I had for Varenne's.
+ja ラモスはヴィラ・リカで裁かれました。私はヴァレンヌのときと同じく、彼の助命を国王陛下に願う手紙を書きました。
+
+> Ramos was never found. Years later I heard his name again, from the south, from the city of gears.
+ja ラモスはついに見つかりませんでした。何年も後、私はその名を再び耳にしました。南から、歯車の都から。
+
+> I baptised forty children in Vila Rica that year, and buried eleven of the men who had come up those stairs.
+ja その年、私はヴィラ・リカで40人の子に洗礼を授け、あの階段を登ってきた男たちのうち11人を葬りました。
+
+> I signed Ramos' sentence and Tomasz' letter lay beside it. I commuted it to exile. You may judge whether I learnt from Paris.
+ja 余はラモスの判決に署名した。トマシュの手紙がその傍らにあった。余は刑を追放に減じた。余がパリから学んだかどうかは、そなたが判断するがよい。
+
+> The gold reached Lisbon. Ramos reached the city of gears. I was to hear of both again.
+ja 金はリスボンに届いた。ラモスは歯車の都に辿り着いた。余はそのどちらの話も再び聞くことになる。
+
+> The mines stayed mine. I did not lower the tax, and I have wondered since whether I should have. Tomasz never told me. He sent me the names of the dead instead.
+ja 鉱山は余のものであり続けた。余は税を下げなかった。下げるべきだったのかと、以来考えてきた。トマシュは何も言わなかった。代わりに死者の名を送ってきたのだ。
+
+> Three hundred names. I still have the list.
+ja 300の名だ。その名簿は今も手元にある。
+
+> The Assembly took the Foundry House and proclaimed its republic of the mines. That is not how it went. The gold reached the coast.
+ja 議会は鋳造所を奪い、鉱山共和国を宣言した。だが、そうはならなかったのだ。金は海岸に届いた。
+
+> For one night Vila Rica belonged to the men who dug it. They will not forget it, whatever comes.
+ja 一夜だけ、ヴィラ・リカはそれを掘った男たちのものだった。何が起ころうと、彼らはそれを忘れないだろう。
+
+> Rome, the present. The King tells it; the Cardinal remembers.
+ja ローマ、現在。国王が語り、枢機卿が思い出す。
+
+> Vila Rica, Minas Gerais, 2772: the gold town on its hills.
+ja ヴィラ・リカ、ミナスジェライス、2772年：丘の上の金の町。
+
+> The derrama read on the square.
+ja 広場で読み上げられるデハーマ。
+
+> The night of the signal: the stairs.
+ja 合図の夜：階段。
+
+> The gold road through the gorge.
+ja 峡谷を抜ける金の道。
+
+> Minas Gerais, 2772. In Vila Rica, the gold town, the Crown reads the derrama today: the gold tax owed, collected in one day. The Free Assembly's cell means to use it.
+ja ミナスジェライス、2772年。金の町ヴィラ・リカで、王冠は今日デハーマを読み上げる。滞納された金の税を一日で取り立てるのだ。自由議会の細胞はこれを利用しようとしている。
+
+> Keep the town's temper down: Father Tomasz goes to each quarter's church, your horsemen ride down the agitators, your men find the two hidden armouries.
+ja 町の不穏を抑えましょう：トマシュ神父が各地区の教会を回り、騎兵が扇動者を追い詰め、兵が隠された2つの武器庫を探し出します。
+
+> At night hold the Royal Foundry House on the square. At dawn take its gold to the coast through the gorge.
+ja 夜は広場の王立鋳造所を守り、夜明けにその金を峡谷経由で海岸へ運びます。
+
+> Minas Gerais, 2772. You lead the Free Assembly's cell in Vila Rica under Lieutenant Ramos. Today the Crown reads its derrama on the square.
+ja ミナスジェライス、2772年。あなたはラモス中尉の下、ヴィラ・リカの自由議会の細胞を率います。今日、王冠が広場でデハーマを読み上げます。
+
+> Raise the town with your agitators, burn the Royal Foundry House on the night of the signal, or take its gold on the road to the coast.
+ja 扇動者で町を蜂起させ、合図の夜に王立鋳造所を焼き払うか、海岸への道で金を奪いましょう。
+
+> The gold of Vila Rica
+ja ヴィラ・リカの金
+
+> Vila Rica held. {gold_out} of {carts_n} gold carts reached the coast; {calmed} of 4 quarters were calmed before the signal.
+ja ヴィラ・リカは守られた。金の荷車{carts_n}台のうち{gold_out}台が海岸に到着。合図の前に4地区のうち{calmed}地区が鎮められた。
+
+> The mines are quiet.
+ja 鉱山は平穏だ。
+
+> The mines are quiet only under the bayonet.
+ja 鉱山が平穏なのは銃剣の下でだけだ。
+
+> Lieutenant Ramos was taken alive.
+ja ラモス中尉は生け捕りにされた。
+
+> Lieutenant Ramos escaped south.
+ja ラモス中尉は南へ逃れた。
+
+> The conspiracy's ledger was read: its muskets were paid with a southern guild's gold.
+ja 陰謀の帳簿が読まれた：彼らのマスケット銃は南のギルドの金で支払われていた。
+
+> The republic of the mines
+ja 鉱山共和国
+
+> The conspiracy took Vila Rica for a night.
+ja 陰謀はヴィラ・リカを一夜奪った。
+
+> WHERE THE ARMOURIES HIDE
+ja 武器庫の隠れ場所
+
+> Hidden armoury
+ja 隠された武器庫
+
+> NEW: THE ARMOURY. The garrison's own, in the lower town: it researches better muskets and bayonets for the Musketeers. Pick it to see what it teaches.
+ja 新規：武器庫。下町にある守備隊の施設で、マスケット兵のためのより良いマスケット銃と銃剣を研究します。選択すると教えてくれる内容を確認できます。
+
+> NEW: THE MATCHLOCK. Research it at the Armoury: the Musketeers reload faster. Men already in the ranks get it by a REFIT: turn on AUTO REFIT on the Armoury and idle men near it go to be fitted.
+ja 新規：火縄銃。武器庫で研究すると、マスケット兵の装填が速くなります。すでに隊列にいる兵は改装で受け取ります：武器庫の「自動改装」をオンにすると、近くの待機中の兵が改装に向かいます。
+
+> NEW: THE SOCKET BAYONET. Research it at the Armoury: the bayonet hits harder and quicker, and the musket can still fire with it fixed. On the town's stairs, where the fighting is close, it decides the night.
+ja 新規：ソケット銃剣。武器庫で研究すると、銃剣の攻撃がより強く速くなり、着剣したままでも射撃できます。接近戦となる町の階段では、これが夜の勝敗を決めます。
+
+> A missionary in Brazil since the Council of Rome, sent to the gold country.
+ja ローマ公会議以来ブラジルにいる宣教師。金の地方へ派遣された。
+
+> Captain Luís de Meneses, of the Governor's dragoons, commanding Vila Rica's garrison.
+ja 総督の竜騎兵隊のルイス・デ・メネゼス大尉。ヴィラ・リカの守備隊を指揮する。
+
+> Lieutenant Inácio Ramos, the Free Assembly's man in the mines: an orator with a pistol.
+ja 鉱山における自由議会の男、イナシオ・ラモス中尉。拳銃を持った弁士。
+
+> A conspirator of the Free Assembly's cell, with a musket paid for in southern gold.
+ja 自由議会の細胞の陰謀者。南の金で買ったマスケット銃を持つ。
+
+> One of Varenne's martyrs: he carries the dead orator's face on his sleeve.
+ja ヴァレンヌの殉教者の一人。死んだ弁士の顔を袖につけている。
+
+> A miner of Vila Rica with a pick, angry at the tax.
+ja つるはしを持ったヴィラ・リカの鉱夫。税に怒っている。
+
+> An agitator of the Assembly with a bundle of pamphlets.
+ja ビラの束を抱えた議会の扇動者。
+
+> A townsman of Vila Rica.
+ja ヴィラ・リカの町民。
+
+> The militia's field gun, taken by the conspirators from its store.
+ja 民兵の野砲。陰謀者たちが倉庫から奪ったもの。
+
+> A rider of the mule trains of the mines, gone over to the conspiracy.
+ja 鉱山のラバ隊の騎手。陰謀に寝返った。
+
+> Tomasz wrote from Minas: the gold went down to the coast, and he stayed behind with the miners.
+ja トマシュがミナスから書いてきた。金は海岸へ下り、彼は鉱夫たちのもとに残ったと。
+
+> He sent me the names of the dead of both sides, and asked me to pray for all of them. I did.
+ja 彼は両陣営の死者の名を送り、その全員のために祈ってほしいと頼んできた。余はそうした。
+
+> The lieutenant who led them went south. Remember the city of gears; we will come back to it.
+ja 彼らを率いた中尉は南へ去った。歯車の都を覚えておくがよい。いずれそこへ戻る。
+
+> In Minas I learnt that a sermon is the easy part. Staying afterwards is the work.
+ja ミナスで私は学びました。説教は易しい部分にすぎません。その後に留まることこそが務めなのです。
+
+> I still have the list of the dead from that night. I read it every year on the feast of the Rosary.
+ja あの夜の死者の名簿は今も持っています。毎年、ロザリオの祝日に読み返しています。

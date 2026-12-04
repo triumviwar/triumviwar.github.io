@@ -1,0 +1,34 @@
+# Japanese for tools/i18n/90_gear_links.txt (see docs/more_languages.md)
+
+> LINKS BY SHAFT
+ja 縦軸による連結
+
+> SHAFT LINKS
+ja 縦軸連結
+
+> SHAFT WAITS
+ja 縦軸待機中
+
+> LINK BROKEN
+ja 連結切れ
+
+> LINKED +%d%%
+ja 連結 +%d%%
+
+> JOINS %d TOWERS +%d%%
+ja %d塔を連結 +%d%%
+
+> +%d%% · %d TOWERS LINKED
+ja +%d%% · %d塔連結
+
+> 1 TOWER: LINK ANOTHER FOR +%d%%
+ja 1塔：もう1つ連結で+%d%%
+
+> LINKED +%d%%: %d Clocktowers in its gear network
+ja 連結 +%d%%：歯車網に時計塔%d基
+
+> LINKED CLOCKTOWERS: %d Clocktowers in one gear network: everything in it works %d%% faster (at most %d%%).
+ja 時計塔の連結：%d基の時計塔が1つの歯車網に。網内のすべてが%d%%速く動きます（最大%d%%）。
+
+> LINKED CLOCKTOWERS: link this gear network to another Clocktower's (a chain of rings, or a shaft down a cliff) and everything in it works %d%% faster.
+ja 時計塔の連結：この歯車網を別の時計塔の網とつなぐ（歯車の輪の連鎖、または崖を下る縦軸）と、網内のすべてが%d%%速く動きます。

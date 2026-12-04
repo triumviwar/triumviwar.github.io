@@ -1,0 +1,277 @@
+# Japanese for tools/i18n/04_misc.txt (see docs/more_languages.md)
+
+> Light
+ja 軽装
+
+> Armored
+ja 重装
+
+> Massive
+ja 巨大
+
+> %s says gg: reply gg to end the match
+ja %sが「gg」と言いました：ggと返すと試合が終わります
+
+> Unhitch one horse (the front one of a team first): it stands free. With none left the gun or wagon can't move, but a gun still fires and a wagon still supplies.
+ja 馬を1頭外します（組なら先頭から）：その馬は自由に立ちます。1頭もいなくなると大砲や馬車は動けませんが、大砲は撃てて、馬車は補給を続けます。
+
+> Spitter
+ja スピッター
+
+> workers
+ja 労働ユニット
+
+> Workers
+ja 労働ユニット
+
+> grubs
+ja 幼虫
+
+> Grubs
+ja 幼虫
+
+> Powder %d/%d shots
+ja 火薬 %d/%d 発
+
+> SUPPLY on
+ja 補給 オン
+
+> SUPPLY off
+ja 補給 オフ
+
+> SUPPLY on (%d kegs on the way)
+ja 補給 オン（%d 樽を輸送中）
+
+> blows up when destroyed
+ja 破壊されると爆発
+
+> Play a friend over the internet: web and Android can play together. One of you hosts and tells the other the room code. The host's device runs the match, so the host has no delay; the guest feels the internet's delay.
+ja インターネットで友達と対戦：ウェブ版とAndroid版でも一緒に遊べます。一人がホストになり、ルームコードを相手に伝えます。試合はホストの端末で動くため、ホストに遅延はなく、ゲスト側にはインターネットの遅延が生じます。
+
+> RELAY ADDRESS
+ja 中継サーバーのアドレス
+
+> Set the relay address first (the one `wrangler deploy` printed, see tools/relay/README.md).
+ja 先に中継サーバーのアドレスを設定してください（`wrangler deploy` が表示したもの。tools/relay/README.md を参照）。
+
+> HOST A GAME
+ja ゲームをホスト
+
+> ROOM CODE
+ja ルームコード
+
+> JOIN
+ja 参加
+
+> MODE
+ja モード
+
+> LEAVE
+ja 退出
+
+> Waiting for your friend to join.
+ja 友達の参加を待っています。
+
+> YOU (HOST)
+ja あなた（ホスト）
+
+> HOST
+ja ホスト
+
+> FRIEND
+ja 友達
+
+> waiting...
+ja 待機中...
+
+> %s COMPUTER
+ja %s コンピューター
+
+> 1 VS 1
+ja 1 対 1
+
+> 2 VS COMPUTER (CO-OP)
+ja 2人 対 コンピューター（協力）
+
+> Could not reach the relay (timed out). Check its address in SETTINGS.
+ja 中継サーバーに接続できません（タイムアウト）。設定でアドレスを確認してください。
+
+> Could not reach the relay. Check its address in SETTINGS.
+ja 中継サーバーに接続できません。設定でアドレスを確認してください。
+
+> The connection to the other player was lost.
+ja 相手プレイヤーとの接続が切れました。
+
+> The relay refused the connection.
+ja 中継サーバーが接続を拒否しました。
+
+> The host left the game.
+ja ホストがゲームを退出しました。
+
+> COPY
+ja コピー
+
+> COPIED
+ja コピー完了
+
+> ROOM
+ja ルーム
+
+> CO-OP
+ja 協力
+
+> CUSTOM TEAMS
+ja チーム自由設定
+
+> The host starts the game.
+ja ホストがゲームを開始します。
+
+> That colour is already taken.
+ja その色はすでに使われています。
+
+> Same TEAM number = allies.  The host sets the teams, the computer's level and plan, and the map; everyone picks their own faction and colour.
+ja 同じチーム番号＝味方。ホストがチーム、コンピューターの強さと作戦、マップを決め、各自が自分の陣営と色を選びます。
+
+> Same TEAM number = allies.  You pick your own faction and colour; the host sets the teams and the map.
+ja 同じチーム番号＝味方。自分の陣営と色は自分で選び、チームとマップはホストが決めます。
+
+> Room %s is open. Tell your friend the code.
+ja ルーム %s を開きました。友達にコードを伝えてください。
+
+> A friend joined.
+ja 友達が参加しました。
+
+> In the room. The host starts the game.
+ja ルームに入りました。ホストがゲームを開始します。
+
+> Joined room %s. Waiting for the host...
+ja ルーム %s に参加しました。ホストを待っています...
+
+> Your friend left. Waiting for someone to join.
+ja 友達が退出しました。参加者を待っています。
+
+> Pressure Relay
+ja 圧力中継器
+
+> Stands beside the Line and boosts its pressure back up for the stretch beyond it (it needs at least a quarter of pressure coming in). Place it where the Line is thinning.
+ja ラインの横に立ち、その先の区間の圧力を再び高めます（流れ込む圧力が4分の1以上必要）。ラインが細くなる場所に置いてください。
+
+> Stands beside the Line and boosts its pressure back up for the stretch
+ja ラインの横に立ち、その先の区間の圧力を再び高めます
+
+> LINE: tap the start, then the end of the run.
+ja ライン：区間の始点、次に終点をタップ。
+
+> A pipe is in the way.
+ja パイプが邪魔です。
+
+> LAY
+ja 敷設
+
+> LINE
+ja ライン
+
+> PRESSURE
+ja 圧力
+
+> Pipes need free ground at both ends.
+ja パイプの両端には空いた地面が必要です。
+
+> Pick a second point.
+ja 2つ目の地点を選んでください。
+
+> No free route.
+ja 空いた経路がありません。
+
+> Too long: lay it in runs of %d.
+ja 長すぎます：%d マスずつ敷いてください。
+
+> Not enough ore for the pipe.
+ja パイプに必要な鉱石が足りません。
+
+> The %s has no Line beside it: it will not work. Lay pipe to it (LINE).
+ja %s の横にラインがないため動きません。パイプを敷いてください（ライン）。
+
+> Pipes need free ground there.
+ja そこにはパイプ用の空いた地面が必要です。
+
+> Pick the end.
+ja 終点を選んでください。
+
+> Pick the start.
+ja 始点を選んでください。
+
+> Not enough ore.
+ja 鉱石が足りません。
+
+> NO LINE
+ja ラインなし
+
+> NO PRESSURE
+ja 圧力なし
+
+> new
+ja 新
+
+> pressure there
+ja その地点の圧力
+
+> Ore Drill
+ja 鉱石ドリル
+
+> Digs its Clocktower's ore into a stock (it must stand beside the Line, and works at the Line's pressure). Ore Trains carry the stock to the Clocktower along the rails; once the ore is spent it digs a quarter. Buy trains at the Clocktower.
+ja 時計塔の鉱石を掘って貯めます（ラインの横に置く必要があり、ラインの圧力で稼働します）。鉱石列車が線路で時計塔まで運びます。鉱石が尽きると4分の1の速さで掘ります。列車は時計塔で購入します。
+
+> Ore Train
+ja 鉱石列車
+
+> Troop Train
+ja 兵員列車
+
+> ORE TRAIN
+ja 鉱石列車
+
+> TROOP TRAIN
+ja 兵員列車
+
+> RIDE
+ja 乗車
+
+> Runs on the Line's rails: carries ore from the Drills to the Clocktower; it follows the pressure and is a target for the enemy.
+ja ラインの線路を走り、ドリルから時計塔へ鉱石を運びます。圧力に従って動き、敵の標的になります。
+
+> Runs on the Line's rails: RIDE soldiers along the Line, fast; it is a target, and they climb out hurt if it is lost.
+ja ラインの線路を走り、兵をライン沿いに素早く乗車させて運びます。標的になり、失われると兵は負傷して降ります。
+
+> Tap a spot beside the Line: a Troop Train picks them up and takes them there.
+ja ライン横の地点をタップ：兵員列車が兵を乗せてそこへ運びます。
+
+> No such train.
+ja その列車はありません。
+
+> Needs a Clocktower.
+ja 時計塔が必要です。
+
+> Lay the Line to the Clocktower first.
+ja 先に時計塔までラインを敷いてください。
+
+> Limit reached: %d trains.
+ja 上限に達しました：列車 %d 両。
+
+> Only soldiers can ride a train.
+ja 列車に乗れるのは兵士だけです。
+
+> No Line near these soldiers.
+ja この兵士たちの近くにラインがありません。
+
+> Tap a spot beside the Line.
+ja ライン横の地点をタップしてください。
+
+> No idle Troop Train (buy one at the Clocktower).
+ja 待機中の兵員列車がありません（時計塔で購入）。
+
+> incl. loop (trains turn round)
+ja ループあり（列車が折り返す）
+
+> no room for a loop: trains back out
+ja ループの余地なし：列車は後退で戻る

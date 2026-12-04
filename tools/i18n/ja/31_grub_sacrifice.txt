@@ -1,0 +1,22 @@
+# Japanese for tools/i18n/31_grub_sacrifice.txt (see docs/more_languages.md)
+
+> %s. Four things make the Brood Mother lay faster, and they add up: her growth STAGE; every FATHER near her (as in some real lizards, the males' presence speeds the female's eggs: +%d%% each); every Mound Turtle rooted on NEW GROUND, %d tiles or more from her and from the other counted ones (their chimneys pump scent into the swamp water: she tastes new territory and lays more: +%d%% each, up to %d); and her VETERANCY: every harvest a grub brings her is 1 veterancy, +%d%% each, up to %d. Turtles at home give supply and swamp only.
+ja %s。巣母の産卵を速める要素は4つあり、加算されます：成長段階、近くにいる父獣ごと（一部の実在のトカゲのように、雄の存在が雌の産卵を早めます：1体ごとに+%d%%）、巣母からも他の対象からも%dマス以上離れた新しい土地に根付いた塚亀ごと（その煙突が沼地の水に匂いを送り込み、巣母は新しい縄張りを感じ取って多く産みます：1体ごとに+%d%%、最大%d体）、そして熟練度：幼虫が運んできた収穫1回ごとに熟練度1、1につき+%d%%、最大%d。拠点にいる塚亀は補給と沼地を与えるだけです。
+
+> veterancy %d
+ja 熟練度 %d
+
+> VETERANCY %d · EGGS +%d%%
+ja 熟練度 %d · 卵 +%d%%
+
+> Her veterancy
+ja 巣母の熟練度
+
+> Every harvest a grub delivers to the Brood Mother (a body of either side, wrapped on the field) gives her 1 veterancy: she lays %d%% faster for each, up to %d (+%d%%). She has %d. It adds to her other levers.
+ja 幼虫が巣母に届けた収穫（戦場で包んだどちらの側の死体でも）1回ごとに熟練度1：1につき%d%%速く産み、最大%d（+%d%%）。現在%d。他の要素と加算されます。
+
+> Her laying is +%d%% from harvests.
+ja 収穫により産卵+%d%%。
+
+> The grubs wrap every body nearby (friend or foe) in a cocoon and carry it to the Brood Mother as spoils (4 for each point of its supply, 2 for each kill it made); each harvest makes her lay 1% faster (up to 50%). Bodies rot after 2 minutes.
+ja 幼虫が近くの死体（敵味方問わず）をすべて繭に包み、屍肉として巣母のもとへ運びます（補給1につき4、その者が倒した数1につき2）。収穫1回ごとに巣母の産卵が1%速くなります（最大50%）。死体は2分で腐ります。

@@ -1,0 +1,415 @@
+# Japanese for tools/i18n/campaign/d08_rivers.txt (see docs/more_languages.md)
+
+> The Barra's Town Hall
+ja バーハの市庁舎
+
+> Our Lady of the Conception
+ja 無原罪の御宿りの聖母教会
+
+> The lower town
+ja 下町
+
+> The Barra's palisade
+ja バーハの木柵
+
+> The church on the bluff must stand.
+ja 崖の上の教会を守らなければなりません。
+
+> The Barra's Town Hall must stand.
+ja バーハの市庁舎を守らなければなりません。
+
+> NAZARÉ: take the column north up the bank trail to the village. Walk a man up to each group of its people (the chapel, the houses, the fields): they then go to Benedito's canoes on the beach by themselves. {out_n} of {vill_n} away.
+ja ナザレ：隊列を率いて川岸の道を北へ進み、村へ向かいます。村人の各集団（礼拝堂、家々、畑）のもとに兵を一人ずつ歩かせると、彼らは自分で浜辺のベネディートのカヌーへ向かいます。{vill_n}人中{out_n}人が脱出。
+
+> Nazaré: a man to each group; they go to the canoes. {out_n} of {vill_n} away.
+ja ナザレ：各集団に一人ずつ。彼らはカヌーへ向かいます。{vill_n}人中{out_n}人が脱出。
+
+> The forward Mother across the river roots in {clock:nazare}: then the creatures come over the rapids in numbers.
+ja 川向こうの前進巣母が{clock:nazare}後に根付きます：その後、怪物たちが大挙して急流を渡ってきます。
+
+> THE BLUFF: bring the column home down the bank trail. The creatures come over the shallows in waves: hold the lower town by the river and the three gates of the bluff. Train Musketeers at the Barracks; your Labourers mend the palisade.
+ja 崖：隊列を川岸の道から連れ帰ります。怪物は浅瀬を越えて波状に押し寄せます：川沿いの下町と崖の三つの門を守りましょう。兵舎でマスケット兵を訓練し、労働者に木柵を修理させます。
+
+> The bluff: hold the lower town and the three gates. Wave {wave_n} of 5.
+ja 崖：下町と三つの門を守る。第{wave_n}波／全5波。
+
+> THE FORWARD MOTHERS: two more walk down the far bank to root on it; every one rooted puts more creatures in every wave. Cross a shallows with the Dragoons and kill one while she walks ({fwd_killed} killed, {fwd_rooted} rooted).
+ja 前進巣母：さらに2体が対岸を下り、そこに根付こうとします。根付いた1体ごとに、どの波の怪物も増えます。竜騎兵で浅瀬を渡り、歩いている間に1体を倒しましょう（撃破{fwd_killed}、根付いた{fwd_rooted}）。
+
+> Kill a forward Mother before she roots: {fwd_killed} killed, {fwd_rooted} rooted.
+ja 根付く前に前進巣母を倒す：撃破{fwd_killed}、根付いた{fwd_rooted}。
+
+> THE GREAT WAVE: it comes over the Barra shallows in the dark. Break it, or hold the bluff until first light.
+ja 大波：闇の中、バーハの浅瀬を越えてきます。打ち破るか、夜明けまで崖を守り抜きましょう。
+
+> First light in {clock:dawn}.
+ja 夜明けまで{clock:dawn}。
+
+> Hold the church and the Town Hall until the floods fall: {clock:floods}.
+ja 洪水が引くまで教会と市庁舎を守る：{clock:floods}。
+
+> At least one of your forward Mothers must live.
+ja 前進巣母のうち少なくとも1体は生き残らなければなりません。
+
+> NAZARÉ: the village across the rapids is emptying into Benedito's canoes. Cross the rapids with your Raptors and catch its people before they are away.
+ja ナザレ：急流の向こうの村人たちがベネディートのカヌーへ逃げています。ラプターで急流を渡り、逃げられる前に村人を捕らえましょう。
+
+> THE FAR BANK: walk your second Mother down the far bank and ROOT her in the clearing opposite the Barra (south-west of it, across the Barra shallows). Her swamp then reaches the river.
+ja 対岸：2体目の巣母を対岸に沿って歩かせ、バーハの向かい側の空き地（バーハの浅瀬を挟んだ南西）に根付かせます。すると沼地が川まで届きます。
+
+> BREAK THE BARRA: kill the two guns on the bluff's river edge and break the church ({guns_left} guns left). Brutes break palisades; GROW a Mother to stage 3 for them.
+ja バーハを破る：崖の川側にある2門の砲を倒し、教会を壊しましょう（残り砲{guns_left}門）。ブルートは木柵を壊します。巣母を段階3まで成長させるとブルートが使えます。
+
+> Kill the two guns ({guns_left} left) and break the church.
+ja 2門の砲（残り{guns_left}）を倒し、教会を壊す。
+
+> The floods fall in {clock:floods}: then the far bank dries and the Barra holds.
+ja {clock:floods}後に洪水が引きます：すると対岸は乾き、バーハは持ちこたえます。
+
+> The Rio Negro in the floods of 2778. The swarm comes down the rivers; Valadares brings Nazaré's people out and holds the Barra on its bluff.
+ja 2778年の洪水のネグロ川。群れが川を下ってくる。ヴァラダレスはナザレの人々を連れ出し、崖の上のバーハを守る。
+
+> Valadares and the Barra do Rio Negro: the column, the garrison on the bluff, two guns, the church; Nazaré's people upriver.
+ja ヴァラダレスとバーハ・ド・リオ・ネグロ：隊列、崖の守備隊、2門の砲、教会。上流にはナザレの人々。
+
+> The Brood coming down the rivers in the floods: forward Mothers rooting on the far bank, and what they lay.
+ja 洪水の中、川を下ってくる巣群：対岸に根付く前進巣母と、それらが産み出すもの。
+
+> The Barra's sergeant
+ja バーハの軍曹
+
+> Three years after the island, the floods came higher than the last. The swarm came down with them.
+ja 島の一件から三年、洪水はかつてより高く来た。群れもそれと共に下ってきた。
+
+> Valadares held the Barra that season. This is his report, as he wrote it.
+ja その季節、ヴァラダレスはバーハを守り抜いた。これは彼が書いたままの報告である。
+
+> He told me later he had seen the first of them on the plateau, years before. He knew them at once.
+ja 後に彼は、何年も前に台地で最初の一体を見たと私に語った。ひと目でそれとわかったという。
+
+> The Rio Negro, the floods of 2778. Every town above the Barra was empty by Lent.
+ja 2778年の洪水のネグロ川。四旬節までに、バーハより上流の町はすべて空になっていた。
+
+> Nazaré was the last. Its people had nowhere to go but our canoes.
+ja ナザレが最後だった。そこの人々には、我々のカヌーのほかに行き場がなかった。
+
+> Valadares wrote this down as it happened. Here is how it would have gone if the bluff had fallen.
+ja ヴァラダレスは起きたことをその都度書き留めた。これは、もし崖が落ちていたらどうなっていたかという話だ。
+
+> The floods. Forward Mothers root on the far bank, and the ground creeps out from them toward the river.
+ja 洪水。前進巣母が対岸に根付き、そこから地面が川へと這い広がる。
+
+> Column, with me. Up the bank trail to Nazaré, and quickly. Benedito has the canoes at the beach.
+ja 隊列、ついて来い。川岸の道をナザレまで、急げ。ベネディートが浜にカヌーを用意している。
+
+> Nazaré is north, up the bank trail. Its people are in three groups: by the chapel, in the houses, in the fields. Walk any of your men up to a group and it goes to the canoes by itself.
+ja ナザレは北、川岸の道の先です。村人は三つの集団に分かれています：礼拝堂のそば、家々、畑。どの兵でも集団のもとへ歩かせれば、その集団は自分でカヌーへ向かいます。
+
+> The Barra is yours as well: Labourers on the Farms, Musketeers from the Barracks. The waves will come here when Nazaré is out.
+ja バーハもあなたのものです：農場に労働者を、兵舎からマスケット兵を。ナザレの人々が脱出したら、波はここへ来ます。
+
+> I drew their road down from the plateau myself. They will cross where the river is shallow: the rapids, the middle, the Barra.
+ja 台地から下るやつらの道は、私自身が地図に描いた。やつらは川の浅いところを渡る：急流、中ほど、そしてバーハだ。
+
+> My map of the plateau is under seal in Rome. I will learn their road the hard way, as they come.
+ja 私の台地の地図はローマで封印されている。やつらの道は、来るのを見ながら苦労して覚えるしかない。
+
+> Senhor, I am the last of the plateau's party still on the river. Let us not lose anyone else.
+ja セニョール、台地の一行で今も川にいるのは私だけです。もう誰も失わないようにしましょう。
+
+> The people by the chapel take up their bundles and go down to the beach.
+ja 礼拝堂のそばの人々が荷物を抱え、浜へ下りていく。
+
+> The families in the houses come out and go down to the beach.
+ja 家々の家族が外へ出て、浜へ下りていく。
+
+> The people in the manioc fields leave their baskets and run for the beach.
+ja キャッサバ畑の人々がかごを置いて、浜へ走る。
+
+> The first are in the canoes, Senhor. I can take them all, if they get here.
+ja 最初の人たちがカヌーに乗りました、セニョール。ここまで来られれば、全員運べます。
+
+> Creatures come over the rapids from the far bank, after the people. Keep your men between them and the villagers.
+ja 対岸から怪物たちが急流を渡り、人々を追ってくる。兵を怪物と村人の間に置いておけ。
+
+> Across the river the forward Mother roots. Her ground creeps toward the water, and more come over the rapids.
+ja 川向こうで前進巣母が根付く。その地面が水辺へ這い寄り、さらに多くが急流を渡ってくる。
+
+> I cannot wait much longer, Senhor! Whoever is not on the beach stays.
+ja これ以上は待てません、セニョール！浜にいない者は置いていきます。
+
+> We are away! Down to the Barra, Senhor. Do not stay up here.
+ja 出発します！バーハへ下ってください、セニョール。ここに残ってはいけません。
+
+> Some of Nazaré's people did not reach the beach. They went into the forest, and nobody saw them again.
+ja ナザレの人々の何人かは浜にたどり着けなかった。彼らは森に入り、二度と姿を見た者はいなかった。
+
+> Back to the Barra, all of you. Down the trail. They will be at the shallows before us.
+ja 全員バーハへ戻れ。道を下るんだ。やつらは我々より先に浅瀬に着くぞ。
+
+> Senhor Valadares! Creatures on the far bank, opposite the lower town. The guns are loaded.
+ja ヴァラダレス殿！下町の向かいの対岸に怪物です。砲は装填済みです。
+
+> They come in waves, over the Barra shallows into the lower town and over the middle shallows down the bank trail. The guns on the bluff reach the shallows.
+ja やつらは波状に来ます。バーハの浅瀬を越えて下町へ、中ほどの浅瀬を越えて川岸の道を下って。崖の砲は浅瀬まで届きます。
+
+> A forward Mother walks down the far bank to root. Rooted, her ground creeps, and every wave grows by what she lays. Cross a shallows with the Dragoons and kill her on the way.
+ja 前進巣母が対岸を下って根付こうとしている。根付けばその地面が這い広がり、それが産むぶん毎回の波が大きくなる。竜騎兵で浅瀬を渡り、途中で倒せ。
+
+> Another forward Mother sets off down the far bank, toward the clearing opposite the Barra.
+ja また前進巣母が対岸を下り始めた。バーハの向かいの空き地を目指している。
+
+> A forward Mother has rooted on the far bank. More will come in every wave now.
+ja 前進巣母が対岸に根付いた。これからは毎回の波が大きくなる。
+
+> A forward Mother is dead before she could root. The waves stay smaller.
+ja 前進巣母は根付く前に倒れた。波は小さいままだ。
+
+> Good. Back over the water before the next wave.
+ja よし。次の波の前に川を渡って戻れ。
+
+> A wave is coming over the shallows.
+ja 波が浅瀬を越えてくる。
+
+> Flyers over the river, straight at the bluff: Storm Challengers, the grown young of the flying Sire. They need no shallows. Muskets up; the guns' canister reaches them too.
+ja 川の上に飛行ユニット、まっすぐ崖へ：嵐挑戦獣、空飛ぶ父獣の育った子だ。浅瀬など要らない。マスケット構え。砲のぶどう弾も届く。
+
+> On the plateau the flyers were small. These have grown.
+ja 台地では、飛ぶやつらは小さかった。こいつらは育っている。
+
+> A house in the lower town is burning, Senhor!
+ja 下町の家が燃えています、セニョール！
+
+> Labourers to the palisade. Mend what they break.
+ja 労働者は木柵へ。壊されたところを直せ。
+
+> Dusk. On the far bank they are gathering, more than in any wave before.
+ja 夕暮れ。対岸でやつらが集まっている。これまでのどの波よりも多い。
+
+> Senhor. Your men brought this from the fazenda's ruins. The Doctor's lure book.
+ja セニョール。兵たちが農園の廃墟からこれを持ってきました。博士の誘引の書です。
+
+> Senhor. The Doctor left this at the Barra's warehouse for his passage downriver. His lure book.
+ja セニョール。博士が下流へ渡る際に、バーハの倉庫に置いていったものです。彼の誘引の書です。
+
+> I know the old lure. A post on the far point, a jar on it, and they turn off their road into the flooded forest.
+ja 古い誘引なら知っている。先の岬に杭を立て、その上に壺を置けば、やつらは道を外れて水没林へ入っていく。
+
+> Rome ordered every one of these books burned.
+ja ローマはこの種の書物をすべて焼くよう命じた。
+
+> No man should call them. Not even once. Into the fire with it.
+ja 誰もあれを呼んではならない。一度たりとも。火にくべろ。
+
+> The book burns. The whole wave will come over the Barra shallows: hold the lower town and the west gate.
+ja 書は燃える。大波はすべてバーハの浅瀬を越えてくる：下町と西門を守れ。
+
+> Once, for the town. Then it goes in the fire. Benedito, take two men and the canoe.
+ja 一度だけ、町のために。それから火にくべる。ベネディート、二人連れてカヌーで行け。
+
+> Benedito sets the lure post on the far point. Part of the wave will turn off its road into the flooded forest.
+ja ベネディートが先の岬に誘引の杭を立てる。波の一部は道を外れて水没林へ入っていく。
+
+> Rome ordered the books burned. This one too. We hold the Barra with what we have.
+ja ローマは書物を焼くよう命じた。これもだ。あるもので我々はバーハを守る。
+
+> Night. The great wave comes down to the far bank.
+ja 夜。大波が対岸へ下ってくる。
+
+> The great wave goes into the water at the Barra shallows.
+ja 大波がバーハの浅瀬で水に入る。
+
+> Half the wave turns toward the far point, past it, into the flooded forest.
+ja 波の半分が先の岬へ向きを変え、そこを過ぎて水没林へ入っていく。
+
+> The water closes over their road. They do not come out of the flooded forest tonight.
+ja 水がやつらの道を閉ざす。今夜、やつらは水没林から出てこない。
+
+> Here they come! Canister, at the shallows!
+ja 来たぞ！ぶどう弾、浅瀬へ！
+
+> The great wave is broken. What is left of it goes back into the dark.
+ja 大波は打ち破られた。残りは闇の中へ退いていく。
+
+> First light. The far bank is quiet; the swarm has gone back into the flooded forest.
+ja 夜明け。対岸は静かだ。群れは水没林へ戻っていった。
+
+> The Barra stands. Ring the bell, sergeant. Then count the houses.
+ja バーハは持ちこたえた。鐘を鳴らせ、軍曹。それから家を数えろ。
+
+> I am hit. Keep the line, keep the line.
+ja やられた。戦列を保て、戦列を保て。
+
+> The bluff is broken. The Barra is lost.
+ja 崖が破られた。バーハは失われた。
+
+> Your forward Mother is rooted across the rapids from Nazaré, your Sires by her. Lay eggs on her card; the grubs make Rootmaws on her swamp for food.
+ja 前進巣母がナザレの急流の向こうに根付いており、そばに父獣たちがいます。巣母のカードで卵を産ませましょう。幼虫は巣母の沼地に根顎獣を作り、食料を得ます。
+
+> Your second Mother waits on the far bank's middle. Walk her south and root her opposite the Barra.
+ja 2体目の巣母が対岸の中ほどで待っています。南へ歩かせ、バーハの向かいに根付かせましょう。
+
+> THE STORM CHALLENGER: the Storm Sire is rooted by your Mother. Pick a Hatchling and MATURE it: it moults into a Storm Challenger, a flyer that bites the ground too. It needs no shallows: it flies straight over the river at the guns. UPDRAFT, on the Storm Sire's card, makes every flyer faster.
+ja 嵐挑戦獣：嵐父獣が巣母のそばに根付いています。幼翼竜を選んで成熟させると、脱皮して嵐挑戦獣になります：地上にも噛みつける飛行ユニットです。浅瀬は要りません：川の上をまっすぐ砲へ飛んでいきます。嵐父獣のカードの上昇気流で、すべての飛行ユニットが速くなります。
+
+> Nazaré's people reach the canoes and are gone down the river.
+ja ナザレの人々がカヌーにたどり着き、川を下って去った。
+
+> A Mother roots opposite the Barra. Her swamp reaches the water.
+ja 巣母がバーハの向かいに根付く。その沼地が水辺まで届く。
+
+> Canoes come up from downriver: more men for the Barra.
+ja 下流からカヌーが上ってくる：バーハへの増援だ。
+
+> A gun on the bluff is silent.
+ja 崖の砲が一門沈黙した。
+
+> The guns are silent and the church is down. The bluff is the swarm's.
+ja 砲は沈黙し、教会は倒れた。崖は群れのものだ。
+
+> The floods fall. The far bank dries, and the Barra still stands.
+ja 洪水が引く。対岸は乾き、バーハはなお立っている。
+
+> We held the bluff. Nazaré's people slept in the church, the canoes on the bank below.
+ja 我々は崖を守り抜いた。ナザレの人々は教会で眠り、カヌーは下の岸にあった。
+
+> The lower town stood. Every roof.
+ja 下町は無事だった。屋根ひとつ欠けずに。
+
+> The lower town burned. We held only what stood on the bluff.
+ja 下町は焼けた。我々が守れたのは崖の上にあるものだけだった。
+
+> I burned the book with my own hand, as Rome ordered.
+ja ローマの命令どおり、私は自分の手で書を焼いた。
+
+> I used the book once. Then I burned it. I have confessed it.
+ja 私は一度だけ書を使った。それから焼いた。そのことは告解した。
+
+> He held the river for me that year. He did it with muskets, and once, with Lindqvist's book.
+ja あの年、彼は私のために川を守った。マスケットで、そして一度だけ、リンドクヴィストの書で。
+
+> He held the river for me that year with muskets alone. He never once opened that book.
+ja あの年、彼はマスケットだけで私のために川を守った。あの書を一度も開かなかった。
+
+> The swarm did not go back up the rivers. It stayed in the flooded forest, and came again with the next floods.
+ja 群れは川を遡って帰りはしなかった。水没林にとどまり、次の洪水でまたやって来た。
+
+> That is not how it went. Valadares held the bluff. But I have kept this page.
+ja そうではなかった。ヴァラダレスは崖を守り抜いた。だが、この頁は残しておこう。
+
+> The church burned on the bluff. The swarm's ground crept over the Barra by the dry season.
+ja 崖の上の教会は焼けた。乾季までに、群れの地面はバーハを覆い尽くした。
+
+> The Barra do Rio Negro, where the black river meets the brown, the floods of 2778.
+ja 黒い川と茶色い川が出会うバーハ・ド・リオ・ネグロ、2778年の洪水。
+
+> Nazaré, the canoes.
+ja ナザレ、カヌー。
+
+> The lure book, by the fire.
+ja 火のそばの誘引の書。
+
+> The bluff at first light.
+ja 夜明けの崖。
+
+> The Rio Negro, the floods of 2778. You are Valadares and the Barra do Rio Negro: a column at the north gate, the garrison on the bluff, two guns and the town.
+ja 2778年の洪水のネグロ川。あなたはヴァラダレスとバーハ・ド・リオ・ネグロ：北門の隊列、崖の守備隊、2門の砲、そして町。
+
+> First take the column up the bank trail to Nazaré and send its people to Benedito's canoes. Then come home: the swarm crosses the shallows in waves.
+ja まず隊列を川岸の道からナザレへ向かわせ、村人をベネディートのカヌーへ送り出せ。それから戻れ：群れは波状に浅瀬を渡ってくる。
+
+> At dusk you will decide what to do with Lindqvist's lure book. The church and the Town Hall must stand.
+ja 夕暮れに、リンドクヴィストの誘引の書をどうするか決めることになる。教会と市庁舎を守らなければならない。
+
+> The Rio Negro, the floods of 2778. You are the swarm: two forward Mothers on the far bank, their Sires, and what they lay.
+ja 2778年の洪水のネグロ川。あなたは群れだ：対岸の2体の前進巣母、その父獣たち、そして産み出されるもの。
+
+> Catch Nazaré's people before the canoes take them, root a Mother opposite the Barra, and break the Barra: its two guns and its church, before the floods fall.
+ja カヌーに連れ去られる前にナザレの人々を捕らえ、バーハの向かいに巣母を根付かせ、洪水が引く前にバーハを破れ：2門の砲と教会を。
+
+> The Barra Holds
+ja バーハは持ちこたえる
+
+> Of Nazaré's {vill_n} people, {out_n} came down the river. {q_left} of the lower town's {q_n} houses stand.
+ja ナザレの{vill_n}人のうち{out_n}人が川を下った。下町の{q_n}軒の家のうち{q_left}軒が残っている。
+
+> The lure book was used once, then burned.
+ja 誘引の書は一度使われ、その後焼かれた。
+
+> The Bluff Falls
+ja 崖の陥落
+
+> The guns are silent and the church is down. Of Nazaré's {vill_n} people, {out_n} got away.
+ja 砲は沈黙し、教会は倒れた。ナザレの{vill_n}人のうち{out_n}人が逃げ延びた。
+
+> THE LURE BOOK
+ja 誘引の書
+
+> BURN IT
+ja 焼く
+
+> Rome's order. The whole great wave comes over the Barra shallows tonight: the Barra holds by arms.
+ja ローマの命令。今夜、大波はすべてバーハの浅瀬を越えてくる：バーハは武力で守る。
+
+> USE IT ONCE
+ja 一度だけ使う
+
+> Benedito sets the old lure on the far point: half the great wave turns into the flooded forest. Then the book burns.
+ja ベネディートが先の岬に古い誘引を仕掛ける：大波の半分が水没林へ向きを変える。その後、書は焼かれる。
+
+> NEW: THE STORM CHALLENGER. MATURE a Hatchling and it moults into a young Storm Sire: a flyer that bites the ground as well as the air. It needs no shallows: it flies straight over the river at the guns. The Storm Sire rooted by a Mother fathers the Hatchlings.
+ja 新登場：嵐挑戦獣。幼翼竜を成熟させると、脱皮して若い嵐父獣になります：空だけでなく地上にも噛みつける飛行ユニットです。浅瀬は要りません：川の上をまっすぐ砲へ飛んでいきます。巣母のそばに根付いた嵐父獣が幼翼竜の父となります。
+
+> NEW: UPDRAFT. Research it on the Storm Sire's card: every flyer of the swarm, the Storm Challengers and the Hatchlings, flies faster. Over the water they are on the bluff before the guns can turn.
+ja 新登場：上昇気流。嵐父獣のカードで研究します：嵐挑戦獣と幼翼竜、群れのすべての飛行ユニットが速く飛びます。水の上なら、砲が向きを変える前に崖へ到達します。
+
+> NEW: PACK HUNT. Research it on the Tyrant Sire's card: Raptors, Tyrant Challengers and the Sire run faster; a Raptor then outruns a horse. Catch the people before the canoes.
+ja 新登場：群れ狩り。暴君父獣のカードで研究します：ラプター、暴君挑戦獣、父獣が速く走り、ラプターは馬より速くなります。カヌーに乗られる前に人々を捕らえましょう。
+
+> A forward Mother
+ja 前進巣母
+
+> A Brood Mother of the swarm, walking down the far bank to root on it.
+ja 対岸を下り、そこに根付こうとする群れの巣母。
+
+> The sergeant of the Barra's garrison, twenty years on the Rio Negro.
+ja バーハ守備隊の軍曹。ネグロ川で二十年。
+
+> Valadares' Quarters at the Barra
+ja バーハのヴァラダレスの宿舎
+
+> After the floods the Naturalist's chart is in a Crown hand: Valadares' quarters in the fort at the Barra, the swarm's spread inked in green.
+ja 洪水の後、博物学者の海図は王冠の手にある：バーハの砦にあるヴァラダレスの宿舎。群れの広がりが緑のインクで描かれている。
+
+> Valadares' quarters in the fort at the Barra: the chart on the table, the river through the window.
+ja バーハの砦にあるヴァラダレスの宿舎：卓上の海図、窓の外の川。
+
+> VALADARES
+ja ヴァラダレス
+
+> The floods are going down. Their ground does not.
+ja 洪水は引いていく。やつらの地面は引かない。
+
+> Every forward Mother roots a little nearer each season. A mile a week, in the floods.
+ja 前進巣母は季節ごとに少しずつ近くに根付く。洪水の間は週に1マイルだ。
+
+> I burned the book. I would burn it again. I do not sleep well.
+ja 私は書を焼いた。もう一度でも焼くだろう。よく眠れはしないが。
+
+> I used the book once. The confessor gave me a penance, and I have done it.
+ja 私は一度だけ書を使った。聴罪司祭は私に償いを課し、私はそれを果たした。
+
+> Nazaré's people are in the church. All of them. The vicar counts them at every Mass.
+ja ナザレの人々は教会にいる。全員だ。主任司祭がミサのたびに数えている。
+
+> Some of Nazaré never reached the beach. I write their names in the report, one by one.
+ja ナザレの何人かは浜にたどり着けなかった。報告書に一人ずつ名前を書いている。
+
+> The lower town burned. We are rebuilding it on the bluff, inside the palisade.
+ja 下町は焼けた。崖の上、木柵の内側に建て直している。
+
+> Lindqvist is somewhere downriver. Rome wants him. So do I.
+ja リンドクヴィストはどこか下流にいる。ローマは彼を求めている。私もだ。
+
+> The bluff fell in that telling. In mine it stood, and I was on it.
+ja その語りでは崖は落ちた。私の語りでは崖は立っていて、私はその上にいた。

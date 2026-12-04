@@ -1,0 +1,73 @@
+# Japanese for tools/i18n/59_qa_ui.txt (see docs/more_languages.md)
+
+> ONLINE RELAY ADDRESS
+ja オンライン中継アドレス
+
+> < UNIT
+ja < ユニット
+
+> UNIT >
+ja ユニット >
+
+> < FRAME
+ja < フレーム
+
+> FRAME >
+ja フレーム >
+
+> CENTER
+ja 中央
+
+> COPY NAME
+ja 名前をコピー
+
+> POSE  (keys: Up / Down)
+ja ポーズ  （キー：上 / 下）
+
+> < POSE
+ja < ポーズ
+
+> POSE >
+ja ポーズ >
+
+> DIRECTION  (keys: Left / Right)
+ja 向き  （キー：左 / 右）
+
+> < DIR
+ja < 向き
+
+> DIR >
+ja 向き >
+
+> FLAG FRAME
+ja フレームに印
+
+> CLEAR
+ja 消去
+
+> ALL UNITS
+ja 全ユニット
+
+> NEEDS ART ONLY (!)
+ja 要作画のみ（!）
+
+> ZOOM %.1fx
+ja 拡大 %.1fx
+
+> ONE VIEW
+ja 1方向
+
+> ALL DIRECTIONS
+ja 全方向
+
+> No frames flagged yet.
+ja 印を付けたフレームはまだありません。
+
+> note for the flagged frame
+ja 印を付けたフレームへのメモ
+
+> P%d
+ja P%d
+
+> My map %d
+ja マイマップ %d

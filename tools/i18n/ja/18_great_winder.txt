@@ -1,0 +1,52 @@
+# Japanese for tools/i18n/18_great_winder.txt (see docs/more_languages.md)
+
+> Great Winder
+ja 大ねじ巻き
+
+> The Clockwork's winding machine on cog wheels, big and slow, with no weapon. It keeps the army around it WOUND: every construct near it (the ring on the ground) slowly winds up, so they do not run down off the gear ground, and run-down ones wake again. MEND: with its key arm it mends hurt Clockwork units one at a time, faster than a Winder (it costs cogs, like a repair). SWEEP: standing idle, it rolls to the Clockwork WRECKS near it (yours, and the enemy's against the Clockwork), sweeps them up with its rollers and turns them into COGS for you (30% of the unit's cog price), then rolls back; it keeps away from wrecks with enemies near them. Both are automatic; press them to switch them off. Made at the Light Works once an Escapement works. Costs Tension.
+ja 歯車の車輪に乗った時計仕掛けの巻き上げ機。大きくて遅く、武器はありません。周りの軍をゼンマイが巻かれた状態に保ちます：近く（地面の輪の中）の機械はすべてゆっくり巻き上げられるので、歯車の地面を離れてもゼンマイ切れにならず、ゼンマイ切れのものも再び動き出します。修理：鍵の腕で傷ついた時計仕掛けのユニットを1体ずつ、ねじ巻きより速く修理します（修理と同じく歯車がかかります）。回収：待機中、近くの時計仕掛けの残骸（自軍のもの、そして時計仕掛けと戦う敵のもの）へ転がっていき、ローラーで掃き集めて歯車に変え（ユニットの歯車価格の30%）、戻ってきます。敵が近くにいる残骸には近づきません。どちらも自動です：押すとオフにできます。脱進機が稼働してから軽工房で作れます。張力が必要です。
+
+> MEND
+ja 修理
+
+> SWEEP
+ja 回収
+
+> Mend (automatic)
+ja 修理（自動）
+
+> Sweep (automatic)
+ja 回収（自動）
+
+> On: standing about, the Great Winder mends the most hurt Clockwork unit near it with its key arm, one at a time, %d%% faster than a Winder (it costs cogs, like a repair), and winds it up. Right-click a hurt unit to send it there. Press to switch it off or on.
+ja オン：その場にいる間、大ねじ巻きは近くで最も傷ついた時計仕掛けのユニットを鍵の腕で1体ずつ修理し（ねじ巻きより%d%%速く、修理と同じく歯車がかかります）、ゼンマイも巻きます。傷ついたユニットを右クリックするとそこへ向かいます。押すとオフ／オンを切り替えます。
+
+> On: standing idle, the Great Winder rolls to the Clockwork wrecks near it (yours, and the enemy's against the Clockwork), sweeps them up and turns them into cogs for you (%d%% of the unit's cog price), then rolls back. It skips a wreck with enemies near it, and never sweeps Crown or Brood bodies. Press to switch it off or on.
+ja オン：待機中、大ねじ巻きは近くの時計仕掛けの残骸（自軍のもの、そして時計仕掛けと戦う敵のもの）へ転がっていき、掃き集めて歯車に変え（ユニットの歯車価格の%d%%）、戻ってきます。敵が近くにいる残骸は飛ばし、王冠や巣群の死体は決して回収しません。押すとオフ／オンを切り替えます。
+
+> Mending off.
+ja 修理オフ。
+
+> Mending on: it mends the hurt Clockwork units near it.
+ja 修理オン：近くの傷ついた時計仕掛けのユニットを修理します。
+
+> Sweeping off.
+ja 回収オフ。
+
+> Sweeping on: it turns the Clockwork wrecks near it into cogs.
+ja 回収オン：近くの時計仕掛けの残骸を歯車に変えます。
+
+> Winds everything within %d tiles · mending.
+ja %dタイル以内をすべて巻き上げ · 修理中。
+
+> Winds everything within %d tiles · sweeping a wreck into cogs.
+ja %dタイル以内をすべて巻き上げ · 残骸を歯車に回収中。
+
+> Winds everything within %d tiles.
+ja %dタイル以内をすべて巻き上げ。
+
+> Not enough cogs to mend.
+ja 修理に必要な歯車が足りません。
+
+> +%d cogs
+ja 歯車 +%d

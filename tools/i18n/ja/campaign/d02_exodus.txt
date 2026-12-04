@@ -1,0 +1,436 @@
+# Japanese for tools/i18n/campaign/d02_exodus.txt (see docs/more_languages.md)
+
+> The Honest One
+ja 正直者
+
+> The machine's seed
+ja 機械の種
+
+> Fürth fell to the machine: its seed stands in the guild's own works. Burn it before the families can leave.
+ja フュルトは機械に落ちた。その種はギルド自身の工房に立っている。家族が出発する前に焼き払おう。
+
+> Load the family carts: {loaded} of {carts_n}. Move any of your men to a cart at its barn and keep him there a moment: the family climbs in.
+ja 家族の荷車に積み込む：{carts_n}台中{loaded}台。自軍の兵を納屋の荷車へ動かし、しばらくそこに留めると、家族が乗り込みます。
+
+> Load the family carts: {loaded} of {carts_n}. A man at each cart's barn a moment.
+ja 家族の荷車に積み込む：{carts_n}台中{loaded}台。各荷車の納屋に兵をしばらく置きます。
+
+> Load the drawings: bring Meister Hollweg to his own barn, west of the yard. Only he knows which chests.
+ja 設計図を積む：ホルヴェーク親方を作業場の西にある彼自身の納屋へ連れて行きましょう。どの箱か知っているのは彼だけです。
+
+> Jakob is waiting by the yard. Bring Meister Hollweg to him: he has something to say.
+ja ヤーコプが作業場のそばで待っています。ホルヴェーク親方を彼のもとへ。話があるそうです。
+
+> The commissary's riders come in {clock:riders}. Whatever is not loaded by then stays behind.
+ja 監察官の騎兵は{clock:riders}後に来ます。それまでに積まれなかったものは置いていかれます。
+
+> Get the carts down the valley to the barges on the Main: {families_out} of {carts_n} families out. Keep fighters by every cart: riders who stand round a cart with none of yours by it TAKE it.
+ja 荷車を谷の下、マイン川のはしけまで運ぶ：{carts_n}家族中{families_out}家族が脱出。各荷車に戦闘員を付けましょう。自軍が誰もいない荷車を騎兵が取り囲むと、奪われます。
+
+> Carts to the barges: {families_out} of {carts_n} out. Keep fighters by every cart.
+ja 荷車をはしけへ：{carts_n}家族中{families_out}家族が脱出。各荷車に戦闘員を。
+
+> Meister Hollweg must live. Hurt, he falls back to the carts.
+ja ホルヴェーク親方を生かすこと。負傷すると荷車まで退きます。
+
+> Hold the brook bridge until the last barge is loaded: {clock:last_barge}.
+ja 最後のはしけの積み込みまで小川の橋を守る：{clock:last_barge}。
+
+> Build the Ratchet Turret at the bridge's foot: send a Winder to its site.
+ja 橋のたもとにラチェット砲塔を建てる：ねじ巻きを建設地へ送りましょう。
+
+> The last barge is loaded. Get Meister Hollweg aboard: walk him onto the jetty.
+ja 最後のはしけの積み込みが終わりました。ホルヴェーク親方を乗せましょう：桟橋まで歩かせます。
+
+> The bargemen cast off in {clock:cast_off}.
+ja 船頭たちは{clock:cast_off}後に出航します。
+
+> After them: over the Rednitz bridge and down the valley. The guild's only road to the Main runs through it.
+ja 追え：レドニッツ川の橋を越え、谷を下れ。マイン川へ向かうギルドの道はそこしかない。
+
+> Take the carts: {carts_taken} taken. Stand men round a cart with none of the guild's fighters by it. Rome's order is to take, not to kill.
+ja 荷車を奪う：{carts_taken}台奪取。ギルドの戦闘員がいない荷車を兵で取り囲みましょう。ローマの命令は奪うことであり、殺すことではありません。
+
+> Take Meister Hollweg alive before the last barge: bring him down and stand a man by him.
+ja 最後のはしけが出る前にホルヴェーク親方を生け捕りに：倒してから兵をそばに立たせましょう。
+
+> The Exodus
+ja 脱出
+
+> Fürth, February 2771. The Crown's commissary rides with Rome's verdict. Meister Hollweg does not wait for him: by night the guild leaves the Crown, with its families, down the frozen road to the Main.
+ja フュルト、2771年2月。王冠の監察官がローマの判決を携えてやって来る。ホルヴェーク親方は待たない。夜のうちにギルドは家族を連れて王冠を離れ、凍った道をマイン川へ下る。
+
+> Meister Hollweg's guild and its families, leaving Fürth by night.
+ja ホルヴェーク親方のギルドとその家族。夜のフュルトを去る。
+
+> The Crown's commissary with Rome's verdict, Colonel von Rauch's riders and guns, and Father Ferrer as Rome's witness.
+ja ローマの判決を携えた王冠の監察官、フォン・ラウホ大佐の騎兵と砲、そしてローマの証人フェレール神父。
+
+> Nuremberg's masters. Fürth is emptying.
+ja ニュルンベルクの親方たち。フュルトは空になりつつある。
+
+> Master Ulrich
+ja ウルリヒ親方
+
+> Commissary Brandt
+ja ブラント監察官
+
+> Fürth to the Main
+ja フュルトからマイン川へ
+
+> Ten months after Rome I signed the commissary's orders myself. Seize the works at Fürth. Stop every machine that winds itself.
+ja ローマから10か月後、余は監察官の命令に自ら署名した。フュルトの工房を押収せよ。自らを巻くあらゆる機械を止めよ。
+
+> Hollweg was told the commissary was coming. He did not wait for him.
+ja ホルヴェークは監察官が来ると知らされた。彼は待たなかった。
+
+> I called it a rescue. The Crown meant to melt our works, and the families had lived off those works for three generations.
+ja 私はそれを救出と呼んだ。王冠は私たちの工房を溶かすつもりだったし、家族たちは三代にわたってその工房で食べてきたのだ。
+
+> We rang the night bell at the barn. By morning Fürth was empty.
+ja 私たちは納屋で夜の鐘を鳴らした。朝にはフュルトは空っぽだった。
+
+> Father Ferrer rode with the commissary as Rome's witness. He kept a diary of it in that small Catalan hand of his. I have it still.
+ja フェレール神父はローマの証人として監察官に同行した。彼はあの小さなカタルーニャ風の筆跡で日記をつけていた。それは今も余の手元にある。
+
+> We were a day's ride off when the dogs found their scent. The guild was already on the road.
+ja 犬が匂いを嗅ぎつけたとき、我々は一日の行程の距離にいた。ギルドはすでに道に出ていた。
+
+> Every family to its cart. Every machine that can walk, wind it. We leave tonight.
+ja 各家族は荷車へ。歩ける機械はみな巻け。今夜発つ。
+
+> The carts wait at the barns, Meister. Send one of ours to each and the family climbs in. The marked ones on the map.
+ja 荷車は納屋で待っています、親方。仲間を一人ずつ向かわせれば家族が乗り込みます。地図に印のある所です。
+
+> Your spring cart winds anything that stands on the brass plates round it. Keep the soldiers near it on the road and they never run down.
+ja 親方のバネ荷車は、周りの真鍮板に立つものを何でも巻きます。道中、兵をそのそばに置いておけば、ゼンマイ切れになりません。
+
+> The Clock Soldiers know the shield wall now, Meister. Raise their shields with SHIELD FORWARD on their card when the muskets face them.
+ja 時計兵はもう盾の壁を覚えました、親方。マスケット銃が向いてきたら、カードの「盾構え」で盾を上げさせてください。
+
+> A family climbs into its cart.
+ja 家族が荷車に乗り込む。
+
+> And the drawings. Every sheet of the Perpetual. Nobody touches those chests but me.
+ja それと設計図だ。永久機関の全ての紙だ。あの箱には私以外誰も触るな。
+
+> The drawings are aboard. If they take that cart, they take forty years of my life.
+ja 設計図は積んだ。あの荷車を奪われたら、私の人生の40年を奪われることになる。
+
+> No drawings this time. I left them in Nuremberg for the people. I carry the Perpetual in my head.
+ja 今度は設計図はない。ニュルンベルクに人々のために置いてきた。永久機関は私の頭の中にある。
+
+> Meister. Before you go. Come here, please.
+ja 親方。行く前に。こちらへ来てください。
+
+> I am not coming, Meister. I told Father Ferrer what I found, and I will tell the commissary.
+ja 私は行きません、親方。見つけたことはフェレール神父に話しましたし、監察官にも話します。
+
+> They will melt everything, Jakob. Everything we built.
+ja 奴らは何もかも溶かすぞ、ヤーコプ。私たちが造ったもの全てを。
+
+> Then let them. I would rather melt a wheel than see it take out its own stop-work again. God keep you, Meister.
+ja それなら溶かさせればいい。歯車が自分で停止装置を外すのをまた見るくらいなら、溶かすほうがましです。神のご加護を、親方。
+
+> Jakob walks up the street to the Crown's camp, and does not look back.
+ja ヤーコプは通りを登って王冠の陣営へ歩いていき、振り返らない。
+
+> Jakob would have known which wheels to leave behind. I shall have to guess.
+ja ヤーコプならどの歯車を置いていくべきか分かっただろう。私は推測するしかない。
+
+> Riders on the Bamberg road, Meister. Not long now.
+ja バンベルク街道に騎兵です、親方。もう時間がありません。
+
+> The carts nobody loaded stay at their barns. Those families stay in Fürth.
+ja 誰も積み込まなかった荷車は納屋に残る。その家族はフュルトに残る。
+
+> The machine sits in my own works. My own tower. Burn its seed, or no cart leaves this yard.
+ja 機械は私自身の工房にいる。私自身の塔にだ。その種を焼け。さもなければ一台の荷車もこの作業場を出られない。
+
+> It is down. Now the families. Quickly.
+ja 倒れた。次は家族だ。急げ。
+
+> Dogs, Meister! They are early! The carts must go now!
+ja 犬です、親方！早すぎる！荷車をすぐに出さないと！
+
+> West over the Rednitz, then down the valley to the Main. Keep a fighter by every cart.
+ja 西へレドニッツ川を越え、谷を下ってマイン川へ。どの荷車にも戦闘員を付けろ。
+
+> They will not shoot the carts, Meister. They will stand round one until it is theirs. Drive them off it and the bar empties.
+ja 奴らは荷車を撃ちません、親方。自分たちのものになるまで取り囲むんです。追い払えばゲージは空になります。
+
+> Riders in the valley! They came round by the Würzburg track, from the north!
+ja 谷に騎兵です！北のヴュルツブルクの小道から回り込んできました！
+
+> Dogs on the slope, Meister, and riders behind them! They have our scent!
+ja 斜面に犬です、親方、その後ろに騎兵も！匂いを嗅ぎつけられました！
+
+> More riders on the track!
+ja 小道にさらに騎兵だ！
+
+> The commissary's column is in the yard behind us. Musketeers, and guns.
+ja 監察官の部隊が後ろの作業場にいます。マスケット兵と砲です。
+
+> The commissary's column is in the yard behind us. Musketeers, and more nets than guns.
+ja 監察官の部隊が後ろの作業場にいます。マスケット兵と、砲より多い網です。
+
+> In the empty works, red lights. The machine has come out of Nuremberg for what we left.
+ja 空になった工房に赤い光。機械がニュルンベルクから、私たちの残したものを取りに出てきた。
+
+> Let it have the walls. It will meet the commissary before it meets us.
+ja 壁はくれてやれ。奴は私たちより先に監察官とぶつかる。
+
+> A cart is taken. Its family goes back to Fürth under the Crown's guard.
+ja 荷車が奪われた。その家族は王冠の護衛のもとフュルトへ戻される。
+
+> Get round that cart before it reaches their camp and it is ours again!
+ja 奴らの陣営に着く前にあの荷車を囲め、取り戻せる！
+
+> The cart is the guild's again, and turns back for the Main.
+ja 荷車は再びギルドのものとなり、マイン川へ引き返す。
+
+> The drawings! They have the drawings!
+ja 設計図が！設計図を奪われた！
+
+> Halt. All of you. Let them go, God help them. One minute.
+ja 止まれ。全員だ。行かせてやれ、神よ彼らを救いたまえ。1分だ。
+
+> Colonel! You have the Crown's orders!
+ja 大佐！王冠の命令があるのですぞ！
+
+> Von Rauch remembered the bells of Nuremberg. Go, now, while he looks away!
+ja フォン・ラウホはニュルンベルクの鐘を覚えていた。行け、今だ、彼が目を逸らしているうちに！
+
+> The minute is up. After them.
+ja 1分経った。追え。
+
+> The Main at last: the barges at the jetty, the bargemen stamping their feet in the snow.
+ja ついにマイン川：桟橋にはしけ、雪の中で足踏みする船頭たち。
+
+> We set up the travelling clock by the brook, Meister. Its field winds anything near it. Five of the journeymen came over on the first barge: they are yours. There is a turret in the crates.
+ja 小川のそばに移動式時計を据えました、親方。その場は近くのものを何でも巻きます。最初のはしけで職人が5人渡ってきました。親方の配下です。箱の中に砲塔もあります。
+
+> Hold the bridge until the last barge is loaded. The shields in front, the turret behind them.
+ja 最後のはしけの積み込みまで橋を守れ。盾を前に、砲塔はその後ろに。
+
+> Send a Winder to the turret's site at the bridge's foot. It builds it with the guild's last coins.
+ja 橋のたもとの砲塔建設地へねじ巻きを送れ。ギルド最後の硬貨で建てる。
+
+> A barge pushes off down the Main.
+ja はしけがマイン川を下っていく。
+
+> The rearguard is gone, Meister! They are on the landing: get to the barges before they lay hands on you!
+ja 殿軍がやられました、親方！奴らが船着き場にいます。捕まる前にはしけへ！
+
+> The bank is quiet. The bargemen hurry the last crates aboard.
+ja 岸は静かだ。船頭たちが最後の箱を急いで積み込む。
+
+> The last barge is loaded, Meister! Come aboard, now!
+ja 最後のはしけの積み込みが終わりました、親方！今すぐ乗ってください！
+
+> Cast off. Mind the ice by the piers.
+ja 出航だ。橋脚のそばの氷に気をつけろ。
+
+> The bargemen could wait no longer. The last barge left without the Meister.
+ja 船頭たちはもう待てなかった。最後のはしけは親方を乗せずに出た。
+
+> Every cart was taken on the road. There was nothing left to save.
+ja 道中で荷車は全て奪われた。救うものは何も残らなかった。
+
+> I am hit. Keep them off me, they want me alive.
+ja 撃たれた。奴らを近づけるな、私を生け捕りにする気だ。
+
+> The commissary's men close round Meister Hollweg. He is taken alive.
+ja 監察官の兵がホルヴェーク親方を取り囲む。彼は生け捕りにされた。
+
+> By the Council of Rome and the King's seal: the works at Fürth are the Crown's. Ride.
+ja ローマ公会議と国王の印璽により、フュルトの工房は王冠のものである。進め。
+
+> Take the carts, Commissary. Do not harm the families. And I want Hollweg alive, to answer.
+ja 荷車を奪いなさい、監察官。家族を傷つけてはなりません。そしてホルヴェークは生かして、申し開きをさせたい。
+
+> My riders take a cart by standing round it with none of theirs by it. Bring Hollweg down and stand a man by him: he is taken.
+ja 我が騎兵は、相手の兵が誰もいない荷車を取り囲んで奪います。ホルヴェークを倒して兵をそばに立たせれば、捕縛です。
+
+> They are on the road west. The barges on the Main will not wait for us.
+ja 奴らは西への道にいます。マイン川のはしけは我々を待ってはくれません。
+
+> The machine is in the works behind us. Watch the rear.
+ja 機械は後ろの工房にいる。背後に気をつけろ。
+
+> The reserve is on the track, Commissary. Three more muskets and a rider.
+ja 予備隊が小道に来ました、監察官。マスケット兵3人と騎兵1騎です。
+
+> He is taken. God forgive us both, Meister.
+ja 捕らえました。神よ、我ら二人をお赦しください、親方。
+
+> The last barge is gone down the Main. He is beyond the Crown now.
+ja 最後のはしけはマイン川を下っていった。彼はもう王冠の手の届かぬ所にいる。
+
+> Tick. Tock. The works are empty.
+ja チク。タク。工房は空だ。
+
+> We went down the Main to the sea, and at Hamburg we took ship. Nobody there asked what was in the crates.
+ja 私たちはマイン川を下って海へ出て、ハンブルクで船に乗った。箱の中身を尋ねる者は誰もいなかった。
+
+> Nearly every family came with us. I counted them on the deck, every morning.
+ja ほとんど全ての家族がついて来た。毎朝、甲板で数を数えた。
+
+> Some of the families came. The others went back to Fürth in the Crown's carts.
+ja 一部の家族がついて来た。他はフュルトへ、王冠の荷車で戻った。
+
+> Few of the families came. There was room on the deck to walk.
+ja ついて来た家族はわずかだった。甲板には歩き回る余裕があった。
+
+> And the drawings came with me. Every sheet.
+ja そして設計図も私と共に来た。一枚残らず。
+
+> The drawings stayed with the Crown. I drew them again from memory, on the ship.
+ja 設計図は王冠の手に残った。私は船の上で、記憶を頼りにそれを描き直した。
+
+> Jakob stayed. I wrote to him from Hamburg. He never answered.
+ja ヤーコプは残った。ハンブルクから手紙を書いた。返事は来なかった。
+
+> The ship's manifest said: machinery, for a mine in the southern highlands of Brazil. The clerk at Hamburg did not ask whose mine.
+ja 船の積荷目録にはこうあった：機械類、ブラジル南部高地の鉱山向け。ハンブルクの書記は誰の鉱山かを尋ねなかった。
+
+> He calls it a rescue. The law calls it desertion, and so do I. The guild left the Crown that night and took its families with it.
+ja 彼はそれを救出と呼ぶ。法はそれを脱走と呼び、余もそう呼ぶ。ギルドはあの夜王冠を離れ、家族を連れ去ったのだ。
+
+> I do not blame the families. Someone told them the Crown was coming for their children's bread, and they believed him. It was Hollweg who told them.
+ja 余は家族たちを責めはせぬ。王冠が子供たちのパンを奪いに来ると誰かが告げ、彼らはそれを信じたのだ。告げたのはホルヴェークであった。
+
+> Hollweg in the Crown's custody, twenty-four years before he came to my fire. That is not how it went.
+ja 余の暖炉の前に来る24年前に、王冠に拘束されたホルヴェーク。だが、そうはならなかったのだ。
+
+> We brought him to Rome in irons, and the carts back to Fürth. The commissary called it a success.
+ja 我々は彼を鎖につないでローマへ連れ帰り、荷車はフュルトへ戻した。監察官はそれを成功と呼んだ。
+
+> Fürth, February 2771. The night bell: the guild loads its carts.
+ja フュルト、2771年2月。夜の鐘：ギルドが荷車に積み込む。
+
+> Jakob stays.
+ja ヤーコプは残る。
+
+> The road down the frozen valley.
+ja 凍った谷を下る道。
+
+> Hamburg: the ships to Brazil.
+ja ハンブルク：ブラジルへの船。
+
+> Fürth, February 2771, night. The Crown's commissary is coming with Rome's verdict: seize the works, stop the machines. Meister Hollweg leaves first.
+ja フュルト、2771年2月、夜。王冠の監察官がローマの判決を携えて来る：工房を押収し、機械を止めよと。ホルヴェーク親方は先に発つ。
+
+> Load the family carts at their barns, then guard them down the valley to the barges on the Main. Riders take any cart with none of your fighters by it.
+ja 納屋で家族の荷車に積み込み、谷を下ってマイン川のはしけまで護衛しましょう。戦闘員のいない荷車は騎兵に奪われます。
+
+> Meister Hollweg must reach the last barge. The commissary wants him alive.
+ja ホルヴェーク親方は最後のはしけに辿り着かなければなりません。監察官は彼を生け捕りにしようとしています。
+
+> Fürth, February 2771. You are the Crown's commissary, with Colonel von Rauch's men and Father Ferrer as Rome's witness.
+ja フュルト、2771年2月。あなたは王冠の監察官です。フォン・ラウホ大佐の兵と、ローマの証人フェレール神父が同行します。
+
+> The guild is fleeing for the Main. Take its carts, and take Meister Hollweg alive before the last barge leaves. The machine is behind you.
+ja ギルドはマイン川へ逃げています。荷車を奪い、最後のはしけが出る前にホルヴェーク親方を生け捕りにしましょう。機械が背後にいます。
+
+> The guild left Fürth. {families_out} of {carts_n} families reached the barges; {carts_taken} carts were taken on the road.
+ja ギルドはフュルトを去った。{carts_n}家族中{families_out}家族がはしけに到着。道中で{carts_taken}台の荷車が奪われた。
+
+> The drawings went with Hollweg.
+ja 設計図はホルヴェークと共に去った。
+
+> The drawings were taken by the Crown.
+ja 設計図は王冠に奪われた。
+
+> Jakob stayed with the Crown.
+ja ヤーコプは王冠のもとに残った。
+
+> {families_left} families were never loaded.
+ja {families_left}家族は積み込まれなかった。
+
+> Taken alive
+ja 生け捕り
+
+> Meister Hollweg is in the Crown's custody. {carts_taken} carts were taken on the road.
+ja ホルヴェーク親方は王冠に拘束された。道中で{carts_taken}台の荷車が奪われた。
+
+> The works are being left: nothing more is built or made in Fürth.
+ja 工房は放棄されつつある：フュルトではもう何も建てられず、作られない。
+
+> The travelling clock
+ja 移動式時計
+
+> NEW: THE RATCHET TURRET. A gun of screws that stands still and fires at ground and air. It must stand linked to a gear field: at the landing a Winder builds one by the travelling clock, the rearguard's last stand.
+ja 新規：ラチェット砲塔。動かずに地上と空中を撃つねじの砲。歯車の場に連結していなければなりません：船着き場ではねじ巻きが移動式時計のそばに一基建てます。殿軍の最後の守りです。
+
+> NEW: SHIELD WALL. Your Clock Soldiers are drilled to it: press SHIELD FORWARD on their card and they walk slower but take half from shots in front. Raise it facing the muskets.
+ja 新規：盾の壁。時計兵がこれを訓練済みです：カードの「盾構え」を押すと歩みは遅くなりますが、正面からの射撃のダメージが半分になります。マスケット銃に向けて構えましょう。
+
+> The spring cart
+ja バネ荷車
+
+> The drawings cart
+ja 設計図の荷車
+
+> Hollweg's travelling spring on a cart: every machine of the guild on the brass plates round it is wound.
+ja 荷車に載せたホルヴェークの移動式ゼンマイ：周りの真鍮板に乗ったギルドの機械はすべて巻かれる。
+
+> Iron-bound chests: Hollweg's drawings of the Perpetual, every sheet.
+ja 鉄で補強した箱：ホルヴェークの永久機関の設計図、一枚残らず。
+
+> The Crown's commissary from the chancery, with Rome's verdict in his satchel.
+ja 官房から来た王冠の監察官。鞄にローマの判決を入れている。
+
+> Colonel of the Crown's Franconian army, who held the Fürth line beside the guild.
+ja 王冠のフランケン軍の大佐。ギルドと共にフュルトの戦線を守った。
+
+> We are on the river. The bargemen sing at night, and the families sleep among the crates.
+ja 私たちは川の上にいる。夜には船頭たちが歌い、家族は箱の間で眠る。
+
+> At Hamburg we take ship. Nobody there will ask what a clock is for.
+ja ハンブルクで船に乗る。そこでは時計が何のためのものか誰も尋ねないだろう。
+
+> The commissary has me. He reads Rome's verdict to me every morning, as if I had not heard it.
+ja 私は監察官の手中にある。彼は毎朝ローマの判決を私に読み聞かせる。まるで私が聞いたことがないかのように。
+
+> (The King: That is not how it went. Hollweg went down the Main, and I let him.)
+ja （国王：そうはならなかったのだ。ホルヴェークはマイン川を下り、余はそれを見逃した。）
+
+> The travelling clock rides in a barge's hold, wrapped in sacking. It still keeps Nuremberg's time.
+ja 移動式時計は麻袋に包まれ、はしけの船倉に揺られている。今もニュルンベルクの時を刻んでいる。
+
+> The trestle stayed in Fürth. The commissary's men will have found it by now.
+ja 架台はフュルトに残った。監察官の兵が今頃見つけているだろう。
+
+> Forty years a Winder in Franconia, and now a barge on the Main. My lads wind the soldiers in the hold, in turns, all night.
+ja フランケンで40年ねじ巻きをやってきて、今はマイン川のはしけの上だ。うちの若い衆が交代で一晩中、船倉の兵を巻いている。
+
+> Spend the marks on the bench while we sail. Whatever we fit now comes with us.
+ja 航海の間に作業台で印を使ってください。今取り付けたものは一緒に持っていけます。
+
+> The Main
+ja マイン川
+
+> February 2771
+ja 2771年2月
+
+> The guild's ships, to Brazil
+ja ブラジルへ向かうギルドの船
+
+> The guild left Fürth by night and went down the Main to the sea: it has left the Crown.
+ja ギルドは夜にフュルトを去り、マイン川を下って海へ出た：王冠を離れたのだ。
+
+> Families who left Fürth with the guild: %s.
+ja ギルドと共にフュルトを去った家族：%s。
+
+> Hollweg carried the Perpetual's drawings away.
+ja ホルヴェークは永久機関の設計図を持ち去った。
+
+> The Perpetual's drawings are in the Crown's hands.
+ja 永久機関の設計図は王冠の手にある。
+
+> Jakob stayed at Fürth with the Crown.
+ja ヤーコプは王冠と共にフュルトに残った。
+
+> Hollweg taken alive on the road to the Main: not how it went.
+ja マイン川への道でホルヴェークが生け捕りに：史実とは異なる。

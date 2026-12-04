@@ -1,0 +1,79 @@
+# Japanese for tools/i18n/42_tension_net.txt (see docs/more_languages.md)
+
+> A jack-in-the-box on a coil spring: it hops about and shoots spinning screws from its drill arm, at the ground and up at flyers. JUMP: a short crouch, then a leap of up to 5 tiles (10 s to wind the spring again); flat or down any time, UP onto high ground once HIGH LEAP is researched and you can see the spot. It cannot shoot in the air. Costs Tension. Made at a Light Works whose gear network has a Mainspring, once an Escapement works.
+ja コイルバネに乗ったびっくり箱：跳ね回り、ドリル腕から回転するネジを地上にも飛行ユニットにも撃ちます。跳躍：短くかがんでから最大5タイルの跳躍（バネを巻き直すのに10秒）。平地や下へはいつでも、高台へは大跳躍を研究し、その地点が見えていれば上がれます。空中では撃てません。張力を消費します。脱進機が稼働していれば、歯車網に主ゼンマイがある軽工房で作れます。
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or use abilities for 4 s (it can still attack what is in its reach); a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at a Light Works whose gear network has a Mainspring, once an Escapement works. Costs Tension.
+ja 4本の短い脚に乗った低い鉄の胴で、上にバネ砲を載せています：重りつきの鎖の網を敵1体に放ち、その敵は4秒間動けず能力も使えません（届く範囲は攻撃できます）。捕まえた飛行ユニットはその間地上に落ち、何でも攻撃できるようになります。自動では射程内でまだ捕まっていない最も危険な敵を狙います（右クリックで指定）。装填が長く本体は弱いので、戦列の後ろに置いてください。脱進機が稼働していれば、歯車網に主ゼンマイがある軽工房で作れます。張力を消費します。
+
+> The Clockwork's barracks for the light machines: a long hall that assembles Clock Soldiers on a hanging line, and Springers and Netters once an Escapement works and its gear network has a Mainspring (they cost Tension). On its SMALL gear it trains 15% faster, on its BIG gear 15% slower. It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+ja 時計仕掛けの軽機械の兵舎：長い工房で、吊り下げラインで時計兵を組み立てます。脱進機が稼働し、歯車網に主ゼンマイがあれば跳躍兵と投網兵も作れます（張力を消費）。小歯車では訓練が15%速く、大歯車では15%遅くなります。盾の壁（時計兵の「盾前へ」。これも張力）を研究します。歯車場とつながっている必要があります。
+
+> The yard of the heavy machines: under its gantry crane it assembles Pendulums, Spring Ballistas and Great Winders, and you can watch each one rise in the bay. It sits on a BIG gear only (slow and strong: the heavy torque), and everything it makes costs Tension, so it needs a Mainspring anywhere in its gear network (Tension flows through every meshed ring), else it stands idle (NEEDS MAINSPRING). Needs a working Escapement.
+ja 重機械の工場：ガントリークレーンの下で振り子、バネ式バリスタ、大ねじ巻きを組み立て、それぞれが作業場でせり上がる様子を見られます。大歯車にしか置けず（遅く強い、重いトルク）、作るものはすべて張力を消費するため、歯車網のどこかに主ゼンマイが必要です（張力は噛み合ったすべての輪を流れます）。なければ停止します（主ゼンマイが必要）。稼働中の脱進機が必要です。
+
+> The Clockwork's tech building: it unlocks the Springer and holds the Tension research (HIGH LEAP). It uses Tension, so it needs a Mainspring anywhere in its gear network (Tension flows through every meshed ring), and it must stay linked to the gear field: else it stands idle (NEEDS MAINSPRING). Needs a Light Works.
+ja 時計仕掛けの技術建物：跳躍兵を解放し、張力の研究（大跳躍）を行います。張力を使うので歯車網のどこかに主ゼンマイが必要で（張力は噛み合ったすべての輪を流れます）、歯車場とつながっている必要があります。そうでなければ停止します（主ゼンマイが必要）。軽工房が必要です。
+
+> A tall clock tower whose little doors open for brass birds to fly out. It makes the Swift, the Clockwork's flyer, and researches TICKING OWL (then every Swift can be rebuilt into a Ticking Owl). Costs Tension. Needs a working Escapement to be built; everything it makes costs Tension, so it needs a Mainspring anywhere in its gear network, else it stands idle (NEEDS MAINSPRING).
+ja 小さな扉が開いて真鍮の鳥が飛び出す高い時計塔。時計仕掛けの飛行ユニット、アマツバメを作り、チクタクフクロウを研究します（研究後はどのアマツバメもチクタクフクロウに作り替えられます）。張力を消費します。建てるには稼働中の脱進機が必要です。作るものはすべて張力を消費するため、歯車網のどこかに主ゼンマイが必要で、なければ停止します（主ゼンマイが必要）。
+
+> Winds TENSION, the Clockwork's second resource: nothing by itself, more for every Winder cranking it (SMALL gear: up to 3; BIG gear: up to 6, more in all at 5 or 6). It draws its Clocktower's SPRING LIFE (1,320 Tension): it winds less as that runs down, and spent, the spring is FATIGUED (it has taken a set) and winds at 5%: expand to a new Clocktower for full strength. 1 per Clocktower. Each Mainspring stores 200 Tension (big: 400): winding stops when you hold what your Mainsprings store. It also DRIVES the rings that mesh with it, like the Clocktower. Its Tension flows through the whole gear network, so it may stand anywhere in your town: every building linked to it by any chain of rings is fed (two Clocktowers whose networks touch share it). Anything that costs Tension is made only at a building so fed: the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters. Must stay linked to the gear field.
+ja 時計仕掛けの第2の資源、張力を巻き上げます：単独では何も生まず、回すねじ巻きが増えるほど増えます（小歯車：最大3体、大歯車：最大6体、5〜6体で合計がさらに増加）。時計塔のバネ寿命（張力1,320）を消費し、減るにつれて巻く量が落ち、尽きるとバネは疲労（へたり）して5%しか巻けません。全力に戻すには新しい時計塔へ拡張してください。時計塔1つにつき1基。主ゼンマイ1基は張力200（大：400）を蓄え、主ゼンマイの蓄えいっぱいになると巻き上げは止まります。時計塔と同じく、噛み合う輪を駆動します。張力は歯車網全体を流れるので、町のどこに建てても構いません：どの輪の連なりでもつながっている建物はすべて供給を受けます（網が接する2つの時計塔は共有します）。張力を使うものは、こうして供給を受ける建物でしか作れません：脱進機、からくり鳥舎、重工房、そして跳躍兵と投網兵を作る軽工房。歯車場とつながっている必要があります。
+
+> NEEDS MAINSPRING: no Mainspring in its gear network, so it stands idle (no research, no Springers). Build a Mainspring anywhere in the network.
+ja 主ゼンマイが必要：歯車網に主ゼンマイがないため停止しています（研究も跳躍兵もなし）。網のどこかに主ゼンマイを建ててください。
+
+> Working: a Mainspring feeds it through the gear network. Springers and Netters can be made at a Light Works fed the same way, Pendulums and Spring Ballistas at a Heavy Works%s.
+ja 稼働中：歯車網を通じて主ゼンマイから供給されています。同じく供給される軽工房で跳躍兵と投網兵、重工房で振り子とバネ式バリスタを作れます%s。
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring. Each Mainspring stores 200 Tension (big gear: 400): winding stops when you hold what your Mainsprings store. It pays for the strong things: the Springer, the Swift, the Netter, the Pendulum, the Spring Ballista, the Clock Aviary and the research. Anything that costs Tension is made only at a building with a Mainspring in its gear network (Tension flows through every meshed ring): the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters.
+ja 時計仕掛けの第2の資源で、ねじ巻きが主ゼンマイを回して巻き上げます。主ゼンマイ1基は張力200（大歯車：400）を蓄え、主ゼンマイの蓄えいっぱいになると巻き上げは止まります。強力なものの支払いに使います：跳躍兵、アマツバメ、投網兵、振り子、バネ式バリスタ、からくり鳥舎、そして研究。張力を使うものは、歯車網に主ゼンマイがある建物でしか作れません（張力は噛み合ったすべての輪を流れます）：脱進機、からくり鳥舎、重工房、そして跳躍兵と投網兵を作る軽工房。
+
+> The Clock Aviary stands idle: its gear network has no Mainspring.
+ja からくり鳥舎が停止しています：歯車網に主ゼンマイがありません。
+
+> The Heavy Works stands idle: its gear network has no Mainspring.
+ja 重工房が停止しています：歯車網に主ゼンマイがありません。
+
+> The Escapement stands idle: its gear network has no Mainspring.
+ja 脱進機が停止しています：歯車網に主ゼンマイがありません。
+
+> This %s has no Mainspring in its gear network: anything that costs Tension is made only at a building a Mainspring feeds through the network.
+ja この%sの歯車網には主ゼンマイがありません：張力を使うものは、網を通じて主ゼンマイが供給する建物でしか作れません。
+
+> NEEDS MAINSPRING: no Mainspring in its gear network, so it stands idle. Build a Mainspring anywhere in the network.
+ja 主ゼンマイが必要：歯車網に主ゼンマイがないため停止しています。網のどこかに主ゼンマイを建ててください。
+
+> Working: a Mainspring feeds it through the gear network.
+ja 稼働中：歯車網を通じて主ゼンマイから供給されています。
+
+> Fed by a Mainspring through the gear network: it can make what costs Tension (%s).
+ja 歯車網を通じて主ゼンマイから供給：張力を使うものを作れます（%s）。
+
+> No Mainspring in its gear network: no %s until one stands anywhere in the network (they cost Tension).
+ja 歯車網に主ゼンマイがありません：網のどこかに1基建つまで%sは作れません（張力を消費するため）。
+
+> A Mainspring stands in this building's gear network, so it is fed Tension through the meshed rings: it can work and make what costs Tension. Without a Mainspring in the network, it could not.
+ja この建物の歯車網には主ゼンマイがあるので、噛み合った輪を通じて張力が供給されます：稼働でき、張力を使うものも作れます。網に主ゼンマイがなければ、それはできません。
+
+> THE GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh with your field. You pick its ring when you place it, and only then: SMALL GEAR or BIG GEAR (the G key, or the button on the card while placing; each kind remembers your last pick). A big ring costs 25 cogs more, takes 4 s longer to build and needs more room: it may not cut into another ring. It changes the building: a Cog Press takes up to 8 Winders for 10 cogs a second (small: 5 for 7.2), a Mainspring 6 Winders and stores 400 Tension (small: 3 and 200), a Ratchet Turret fires slow heavy screws, better against armour, and the Light Works, the Escapement and the Clock Aviary work slower (small: faster). The Heavy Works, where the Pendulums and the Spring Ballistas are assembled, always sits on a BIG ring (the heavy torque). Anything that costs Tension is made only at a building with a Mainspring in its gear network: Tension flows through every meshed ring, so the Mainspring may stand anywhere in your town (two Clocktowers whose networks touch share it). Those buildings stand on a brass floor plate, and a small spring mark over it shows that a Mainspring feeds it Tension (hover the mark to read it). Each Ratchet Turret claims a circle of ground 4 tiles round it: two turrets' circles may not overlap. The ` key, or GEAR VIEW on a Clockwork building's card, shows the whole network.
+ja 歯車場：時計仕掛けの建物はどれも地面の歯車の輪の上にあり、その輪はあなたの歯車場と噛み合う必要があります。輪は配置するときに、そのときだけ選びます：小歯車か大歯車（Gキー、または配置中のカードのボタン。種類ごとに最後の選択を覚えます）。大きな輪は歯車25多くかかり、建設に4秒長くかかり、広い場所が必要です：他の輪に食い込めません。輪で建物が変わります：歯車プレスはねじ巻き最大8体で毎秒歯車10（小：5体で7.2）、主ゼンマイはねじ巻き6体で張力400を蓄え（小：3体と200）、ラチェット砲塔は遅く重いネジを撃って重装に強くなり、軽工房、脱進機、からくり鳥舎は作業が遅くなります（小：速くなる）。振り子とバネ式バリスタを組み立てる重工房は、常に大きな輪に置きます（重いトルク）。張力を使うものは、歯車網に主ゼンマイがある建物でしか作れません：張力は噛み合ったすべての輪を流れるので、主ゼンマイは町のどこにあっても構いません（網が接する2つの時計塔は共有します）。そうした建物は真鍮の床板の上に建ち、上の小さなバネの印が主ゼンマイから張力が供給されていることを示します（印にカーソルを合わせると読めます）。ラチェット砲塔は周囲4タイルの円の地面を占有し、2基の円は重なれません。` キー、または時計仕掛けの建物カードの「歯車ビュー」で網全体を表示します。
+
+> CLOCKWORK LAB, the GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh, ring to ring, back to the Clocktower's big ring, or it stops (UNLINKED); an idler cog fills a small gap between two rings. Winders crank the Cog Presses for cogs and the Mainspring for Tension. The Light Works trains the army, the Regulator adds supply, the Ratchet Turret shoots at ground and air (each turret claims a circle of ground: no two may overlap). TIER 2: the ESCAPEMENT needs a Mainspring in its gear network (every Tension user does, or it shows NEEDS MAINSPRING; Tension flows through every meshed ring); it unlocks the SPRINGER, which hops, shoots at ground and air and can JUMP (E, then tap a spot; up a cliff you can see only after HIGH LEAP, researched at the Escapement). THE AIR: the CLOCK AVIARY makes SWIFTS, fast flyers that peck other flyers; once TICKING OWL is researched there, a Swift's MORPH TO OWL turns it into a Ticking Owl that swoops on units and bombs buildings. TIER 3: the HEAVY WORKS (always on its big gear, fed by a Mainspring through the network) assembles PENDULUMS, which cut every enemy in the arc in front of them, and SPRING BALLISTAS; a NETTER's chain net (from the Light Works) stops one enemy for 4 s and brings a flyer down. Press ` or GEAR VIEW on a card to see the whole gear network. New buildings: the ghost shows its ring turning and LINKS / NO LINK / CLASH. SANDBOX, tab CLOCK, spawns the new units. The enemy never attacks.
+ja 時計仕掛けラボ、歯車場：時計仕掛けの建物はどれも地面の歯車の輪の上にあり、輪から輪へ噛み合って時計塔の大きな輪までつながっていないと停止します（未連結）。2つの輪の小さな隙間は遊び歯車で埋めます。ねじ巻きは歯車プレスを回して歯車を、主ゼンマイを回して張力を得ます。軽工房は軍を訓練し、調速機は補給を増やし、ラチェット砲塔は地上と空を撃ちます（砲塔ごとに円の地面を占有し、2基は重なれません）。段階2：脱進機は歯車網に主ゼンマイが必要です（張力を使う建物はすべて同じで、なければ「主ゼンマイが必要」と表示。張力は噛み合ったすべての輪を流れます）。脱進機は跳躍兵を解放します。跳躍兵は跳ね回り、地上と空を撃ち、跳躍できます（Eを押してから地点をタップ。見えている崖の上へは、脱進機で研究する大跳躍の後のみ）。空：からくり鳥舎はアマツバメを作ります。速い飛行ユニットで、他の飛行ユニットをつつきます。そこでチクタクフクロウを研究すると、アマツバメの「フクロウに変形」でチクタクフクロウになり、ユニットに急降下し建物を爆撃します。段階3：重工房（常に大歯車、網を通じて主ゼンマイが供給）は振り子を組み立て、前方の弧にいる敵をすべて斬ります。バネ式バリスタも作ります。投網兵（軽工房）の鎖網は敵1体を4秒止め、飛行ユニットを落とします。` または カードの「歯車ビュー」で歯車網全体を表示。新しい建物：配置の影が輪の回転と「連結」「連結なし」「衝突」を示します。サンドボックスの「時計」タブで新ユニットを出現させます。敵は攻撃してきません。
+
+> GEAR VIEW (the Clockwork): the ` key (left of 1) shows the whole gear network: the drivers, how well every ring works, the Mainsprings (dashed) and the turret circles. On a phone, tap GEAR VIEW on any Clockwork building's card.
+ja 歯車ビュー（時計仕掛け）：` キー（1の左）で歯車網全体を表示します：駆動源、各輪の働き具合、主ゼンマイ（破線）、砲塔の円。スマホでは、時計仕掛けの建物カードの「歯車ビュー」をタップします。
+
+> Winders crank it for TENSION; it feeds its whole gear network.
+ja ねじ巻きが回して張力を得ます。歯車網全体に供給します。
+
+> Fed by a Mainspring through the gear network
+ja 歯車網を通じて主ゼンマイから供給
+
+> TENSION FED
+ja 張力供給中
+
+> No Mainspring in its gear network: it will stand idle. Link it to a network that has a Mainspring.
+ja 歯車網に主ゼンマイがありません：停止します。主ゼンマイのある網につないでください。

@@ -1,0 +1,178 @@
+# Japanese for tools/i18n/08_gear.txt (see docs/more_languages.md)
+
+> Cog Press
+ja 歯車プレス
+
+> Presses COGS from its Clocktower's brass: a trickle by itself, and every Winder winding it adds the same share (SMALL gear: faster, up to 3 Winders; BIG gear: slower per Winder but up to 6, and more in all at 5 or 6). Spent brass: a quarter. Must stay linked to the gear field.
+ja 時計塔の真鍮から歯車を打ち出します：単独では少しずつ、巻くねじ巻き1人ごとに同じ分だけ増えます（小歯車：速く、ねじ巻き最大3人。大歯車：1人あたりは遅いが最大6人で、5〜6人なら合計は多い）。真鍮が尽きると4分の1。歯車の場に連結している必要があります。
+
+> The blueprint of the machine: builds Winders, takes in the cogs, unlocks the other buildings and fills a battery every 2 s. Its gear ring is the biggest: every building must mesh with it, directly or through others, or it stops. Allows 2 Boilers and 2 Cog Presses nearby. Its ground holds a reserve of raw brass for its presses (spent, they yield a quarter), and its Boilers share its coal. A new Clocktower starts its own gear field.
+ja 機械の設計図：ねじ巻きを作り、歯車を受け取り、他の建物を解放し、2秒ごとに電池を1つ満たします。その歯車の輪は最大で、すべての建物は直接または他を介してこれと噛み合わなければ停止します。近くにボイラー2基と歯車プレス2基を置けます。地中には打ち出し用の生の真鍮が蓄えられ（尽きると4分の1に）、ボイラーはその石炭を分け合います。新しい時計塔は独自の歯車の場を始めます。
+
+> Fills a battery every second by itself, burning its Clocktower's coal (spent coal: it stops); the batteries waiting are your Energy. Constructs that stand by it a while get overcharged. Unlocks Bulwarks, Arc Throwers and the Engine Hall.
+ja 単独で毎秒電池を1つ満たし、時計塔の石炭を燃やします（石炭が尽きると停止）。待機中の電池がエネルギーです。しばらく傍に立った機械は過充電されます。防塁機、アーク投射機、機関ホールを解放します。
+
+> The one worker: his job is WINDING. He winds a Cog Press for cogs (send him onto it: up to its crew), builds (he fetches a crate from the nearest Clocktower and carries it to the site, where it unfolds and builds itself; killed or sent elsewhere on the way, he drops it for another Winder to carry on) and repairs. He can fight a little. On the march he winds the walking soldiers too: he walks just behind one, cranking, till it is full, then on to the next (REPAIR on a walking soldier, or by himself while he moves with the army).
+ja 唯一の労働ユニット：仕事は巻き上げ。歯車プレスを巻いて歯車を得ます（プレスに送り込む：定員まで）。建設もします（最寄りの時計塔から木箱を取り、現場まで運ぶと開いて自ら組み上がります。途中で倒されたり別の場所に送られたりすると木箱を落とし、別のねじ巻きが引き継ぎます）し、修理もします。少しは戦えます。行軍中は歩く兵士も巻きます：1体のすぐ後ろを歩いて満タンまで巻き、次へ移ります（歩く兵士に修理を命じるか、軍と一緒に動いているときは自動で）。
+
+> A spreading machine of gears. Every building sits in a ring of ground gears that must mesh with the Clocktower's: unlinked buildings stop. Winders wind the Cog Presses for COGS, the money. Each Clocktower's brass and coal run out in time. Supply cap 200.
+ja 広がっていく歯車の機械。すべての建物は地面の歯車の輪の上にあり、時計塔の輪と噛み合わなければなりません：連結していない建物は停止します。ねじ巻きが歯車プレスを巻いてお金である歯車を作ります。各時計塔の真鍮と石炭はいずれ尽きます。補給上限200。
+
+> Cogs
+ja 歯車
+
+> cogs
+ja 歯車
+
+> brass
+ja 真鍮
+
+> Its gear ring would clash with the %s's ring: leave room for the gears to mesh.
+ja 歯車の輪が%sの輪とぶつかります：噛み合う余地を残してください。
+
+> Its gear ring must touch your gear field: mesh it with a linked building's ring.
+ja 歯車の輪を歯車の場に接触させる必要があります：連結済みの建物の輪と噛み合わせてください。
+
+> Only a Clockwork building's connecting gear can be swapped (not the Clocktower's).
+ja 交換できるのは時計仕掛けの建物の連結歯車だけです（時計塔のものは不可）。
+
+> Wait until it is built.
+ja 完成するまで待ってください。
+
+> Its gear is already being swapped.
+ja すでに歯車を交換中です。
+
+> UNLINKED
+ja 未連結
+
+> SWAPPING
+ja 交換中
+
+> LINKS
+ja 連結
+
+> NO LINK
+ja 連結なし
+
+> CLASH
+ja 衝突
+
+> NEW FIELD
+ja 新しい場
+
+> BIG GEAR
+ja 大歯車
+
+> SMALL GEAR
+ja 小歯車
+
+> Swap to the BIG gear
+ja 大歯車に交換
+
+> Swap to the SMALL gear
+ja 小歯車に交換
+
+> Big gear: turns slow, more torque: a bigger ring and a bigger crew (a Cog Press takes 6 Winders), more cogs at full crew.
+ja 大歯車：ゆっくり回り、トルクが大きい。輪も定員も大きく（歯車プレスはねじ巻き6人）、満員時の歯車が多い。
+
+> Small gear: turns fast, works faster per Winder, a smaller ring and a smaller crew (a Cog Press takes 3 Winders).
+ja 小歯車：速く回り、ねじ巻き1人あたりの作業が速い。輪も定員も小さい（歯車プレスはねじ巻き3人）。
+
+> %d cogs
+ja 歯車%d
+
+> Swapping the gear: the building idles for a few seconds.
+ja 歯車を交換中：建物は数秒間停止します。
+
+> big gear
+ja 大歯車
+
+> small gear
+ja 小歯車
+
+> Cogs: %d
+ja 歯車：%d
+
+> The Clockwork's money. Winders winding a Cog Press press them out of the Clocktower's brass; the Clocktower takes them in at once. Everything is bought with cogs.
+ja 時計仕掛けのお金。ねじ巻きが歯車プレスを巻いて時計塔の真鍮から打ち出し、時計塔がすぐに受け取ります。すべては歯車で購入します。
+
+> UNLINKED: its gear ring does not mesh with the field, so it does nothing. Build a linked building beside it, or put it back in reach.
+ja 未連結：歯車の輪が場と噛み合っていないため、何もしません。隣に連結済みの建物を建てるか、届く位置に戻してください。
+
+> Swapping its gear (%d s)
+ja 歯車を交換中（%d秒）
+
+> +%.1f cogs/s
+ja 歯車+%.1f/秒
+
+> %d/%d Winders winding
+ja ねじ巻き%d/%d人が巻き上げ中
+
+> BIG gear
+ja 大歯車
+
+> SMALL gear
+ja 小歯車
+
+> brass spent: a quarter; expand to a new Clocktower
+ja 真鍮が尽きた：4分の1に。新しい時計塔へ拡張を
+
+> brass running low
+ja 真鍮が残りわずか
+
+> %d/%d batteries ready
+ja 電池%d/%d個準備完了
+
+> Brass: %d left%s
+ja 真鍮：残り%d%s
+
+> allows 2 Boilers and 2 Cog Presses nearby
+ja 近くにボイラー2基と歯車プレス2基を置けます
+
+> (spent: its presses yield a quarter; expand)
+ja （尽きた：プレスの産出は4分の1。拡張を）
+
+> (spent: its Boilers fill no more)
+ja （尽きた：ボイラーはもう満たしません）
+
+> its presses yield
+ja プレスの産出
+
+> Mainspring
+ja 主ゼンマイ
+
+> %d tension
+ja 張力%d
+
+> Tension: %d
+ja 張力：%d
+
+> Light Works
+ja 軽工房
+
+> Regulator
+ja 調速機
+
+> 10 more supply. Its pendulum keeps the machine's units in time: each Regulator keeps only so many in step.
+ja 補給+10。その振り子が機械のユニットの拍子を保ちますが、1基で同調させられる数には限りがあります。
+
+> Clock Soldier
+ja 時計兵
+
+> The machine's plain front-line soldier: a clock-hand sword and a pocket-watch-cover shield. Made at the Light Works.
+ja 機械の素朴な最前線の兵士：時計の針の剣と懐中時計の蓋の盾。軽工房で製造。
+
+> Ratchet Turret
+ja ラチェット砲塔
+
+> Static defence: its head turns to the nearest enemy and fires big screws at ground and air alike. Must stay linked to the gear field or it does not fire. Needs a Light Works.
+ja 固定防衛：頭部が最寄りの敵へ向き、地上も空中も大きなねじで撃ちます。歯車の場に連結していないと撃ちません。軽工房が必要です。
+
+> No power on the gear field.
+ja 歯車の場に動力がありません。
+
+> allows 2 Cog Presses nearby
+ja 近くに歯車プレス2基を置けます
+
+> The blueprint of the machine: builds Winders, takes in the cogs and unlocks the other buildings. Its gear ring is the biggest: every building must mesh with it, directly or through others, or it stops. Allows 2 Cog Presses nearby. Its ground holds a reserve of raw brass for its presses (spent, they yield a quarter). A new Clocktower starts its own gear field.
+ja 機械の設計図：ねじ巻きを作り、歯車を受け取り、他の建物を解放します。その歯車の輪は最大で、すべての建物は直接または他を介してこれと噛み合わなければ停止します。近くに歯車プレス2基を置けます。地中には打ち出し用の生の真鍮が蓄えられています（尽きると4分の1に）。新しい時計塔は独自の歯車の場を始めます。

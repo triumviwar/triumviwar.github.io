@@ -1,0 +1,481 @@
+# Japanese for tools/i18n/22_unit_stats.txt (see docs/more_languages.md)
+
+> Melee attack
+ja 近接攻撃
+
+> Ranged attack
+ja 遠距離攻撃
+
+> Area attack
+ja 範囲攻撃
+
+> Attack speed
+ja 攻撃速度
+
+> Damage a second
+ja 毎秒ダメージ
+
+> Range
+ja 射程
+
+> Hits flyers
+ja 対空可能
+
+> Sight
+ja 視界
+
+> Cannot attack now
+ja 現在攻撃不可
+
+> Cannot attack
+ja 攻撃不可
+
+> Health
+ja 体力
+
+> Speed
+ja 速度
+
+> Supply
+ja 補給
+
+> Armour
+ja 甲冑
+
+> Bonus vs armoured
+ja 対重装ボーナス
+
+> Bonus vs buildings
+ja 対建物ボーナス
+
+> Bonus vs light
+ja 対軽装ボーナス
+
+> Bonus vs flyers
+ja 対空ボーナス
+
+> Bonus damage
+ja 追加ダメージ
+
+> Special attacks and abilities
+ja 特殊攻撃と能力
+
+> ground
+ja 土地
+
+> air
+ja 空中
+
+> buildings
+ja 建物
+
+> %d damage a screw · every %.1f s · %.1f a second
+ja ねじ1本%dダメージ · %.1f秒ごと · 毎秒%.1f
+
+> Big screws at ground and air alike. SMALL gear: quick light screws; BIG gear: slow heavy ones, better against armour.
+ja 地上にも空中にも大きなねじを撃ちます。小歯車：素早く軽いねじ。大歯車：遅く重いねじで、装甲に強い。
+
+> %.1f tiles
+ja %.1fマス
+
+> It can hit flyers.
+ja 飛行ユニットを攻撃できます。
+
+> %d tiles
+ja %dマス
+
+> How far it sees.
+ja 見通せる距離。
+
+> %s: reload x%.2f
+ja %s：装填x%.2f
+
+> a Dragoon on foot: reload x%.1f
+ja 下馬した竜騎兵：装填x%.1f
+
+> Prepared Charges: reload x%.1f
+ja 早合：装填x%.1f
+
+> OVERLOADED: reload x%.2f
+ja 過装填：装填x%.2f
+
+> SHIELD FORWARD: reload x%.2f
+ja 盾を前へ：装填x%.2f
+
+> veterancy +%d%% (%d kills)
+ja 熟練 +%d%%（撃破%d）
+
+> wound %d%%: x%.2f
+ja 負傷%d%%：x%.2f
+
+> OVERLOADED x%.1f
+ja 過装填 x%.1f
+
+> OVERCHARGED x%.2f
+ja 過充填 x%.2f
+
+> %s damage a hit
+ja 1撃%sダメージ
+
+> trained: %s
+ja 訓練済み：%s
+
+> Now: %s.
+ja 現在：%s。
+
+> Hits: %s.
+ja 命中：%s。
+
+> ROOTED
+ja 根付き
+
+> When it fights: %s damage a hit, every %.1f s (%.1f a second), %.1f tiles.
+ja 戦闘時：1撃%sダメージ、%.1f秒ごと（毎秒%.1f）、射程%.1fマス。
+
+> Aim %.2f s + blow %.2f s + reload %.2f s: %.2f attacks a second.
+ja 照準%.2f秒 + 打撃%.2f秒 + 装填%.2f秒：毎秒%.2f回攻撃。
+
+> One attack every %.1f s
+ja %.1f秒ごとに1回攻撃
+
+> trained: %.1f s
+ja 訓練済み：%.1f秒
+
+> DPS %s
+ja DPS %s
+
+> %.1f damage a second
+ja 毎秒%.1fダメージ
+
+> Damage a hit / time between attacks, on one target with no armour (armour takes its value off every hit).
+ja 1撃のダメージ ÷ 攻撃間隔。装甲のない標的1体に対しての値です（装甲は1撃ごとにその値を差し引きます）。
+
+> Every enemy in its blow takes this.
+ja 攻撃範囲内のすべての敵がこれを受けます。
+
+> Nothing closer than %.1f tiles.
+ja %.1fマスより近くは攻撃できません。
+
+> Gunner's Quadrant: +%.1f tiles.
+ja 砲手象限儀：+%.1fマス。
+
+> Melee: it must close in.
+ja 近接：接近する必要があります。
+
+> %.1f tiles (%d px)
+ja %.1fマス（%d px）
+
+> Canister only: round shot cannot hit flyers.
+ja ぶどう弾のみ：球形弾は飛行ユニットに当たりません。
+
+> No weapon.
+ja 武器なし。
+
+> No weapon: he heals.
+ja 武器なし：治療します。
+
+> Trained: %d.
+ja 訓練済み：%d。
+
+> %d px a second (a tile is %d px).
+ja 毎秒%d px（1マス = %d px）。
+
+> SHIELD FORWARD: x%.1f.
+ja 盾を前へ：x%.1f。
+
+> Rooted: it cannot move.
+ja 根付き：移動できません。
+
+> Uprooted: %.1f tiles a second.
+ja 根を抜いた状態：毎秒%.1fマス。
+
+> %.1f tiles a second
+ja 毎秒%.1fマス
+
+> Rooted, it gives %d supply.
+ja 根付くと補給を%d与えます。
+
+> She gives %d supply.
+ja 補給を%d与えます。
+
+> %d hatch from one egg: the numbers are for each one.
+ja 1つの卵から%d体孵化します：数値は1体あたりです。
+
+> Takes %d supply
+ja 補給%dを消費
+
+> Every hit loses this much damage (a hit always does at least 1).
+ja 1撃ごとにこの分だけダメージが減ります（1撃は最低1ダメージ）。
+
+> Rooted: +%d armour, then a quarter less damage.
+ja 根付き：装甲+%d、さらに受けるダメージ4分の1減。
+
+> Armour %s
+ja 装甲 %s
+
+> Armour refit +%d
+ja 装甲改修 +%d
+
+> rooted +%d, and it takes %d%% of each hit
+ja 根付き +%d、1撃の%d%%だけを受ける
+
+> SHIELD FORWARD +%d, half from shots in front
+ja 盾を前へ +%d、正面からの射撃は半減
+
+> acid -2
+ja 酸 -2
+
+> x%s damage against armoured units
+ja 重装ユニットにx%sダメージ
+
+> x%s damage against buildings
+ja 建物にx%sダメージ
+
+> x%s light
+ja 軽装にx%s
+
+> x%s damage against light units
+ja 軽装ユニットにx%sダメージ
+
+> x%s damage against flyers
+ja 飛行ユニットにx%sダメージ
+
+> x%s against %s
+ja x%s（対%s）
+
+> A musket ball at one enemy, ground or air.
+ja 敵1体にマスケット弾を撃ちます。地上も空中も。
+
+> He gets off his horse to fire, and back on to move.
+ja 撃つときは馬を降り、移動するときは再び乗ります。
+
+> The sabre.
+ja サーベル。
+
+> Round shot: the ball goes on through the line behind where it lands, with a little splash.
+ja 球形弾：着弾点から後ろの列を貫いて進み、わずかに飛び散ります。
+
+> A shell lobbed high over men and walls: it bursts where it lands, friends too.
+ja 兵や壁を越えて高く撃ち上げる榴弾：着弾点で炸裂し、味方も巻き込みます。
+
+> A big spit blob that splashes a whole area.
+ja 広い範囲に飛び散る大きな唾の塊。
+
+> Scalding steam: everything in front of it.
+ja 熱い蒸気：正面のすべてに。
+
+> Each blow cuts EVERY enemy on the ground in the arc in front of it.
+ja 一撃ごとに、正面の弧の中にいる地上の敵すべてを斬ります。
+
+> A giant screw bolt in a straight line.
+ja 一直線に飛ぶ巨大なねじ矢。
+
+> A weighted chain net at one enemy unit.
+ja 敵ユニット1体に重りつきの鎖網を投げます。
+
+> Up close (and when his powder runs dry): %s damage every %.1f s; x2 against cannons, x1.5 against Cuirassiers. Not at flyers.
+ja 接近戦（火薬が尽きた時も）：%sダメージを%.1f秒ごと。大砲にはx2、胸甲騎兵にはx1.5。飛行ユニットには不可。
+
+> Carries %d shots (%d with the Shot Pouch); refills near a Mill, Barracks, Town Hall or Powder Wagon.
+ja 弾を%d発携行（弾薬盒で%d発）。火薬工場、兵舎、市庁舎、火薬馬車の近くで補充します。
+
+> One loaded shot: %d damage at %.1f tiles, ground units only. He reloads on foot (%d s).
+ja 装填済みの1発：%dダメージ、射程%.1fマス、地上ユニットのみ。徒歩で再装填します（%d秒）。
+
+> After about %d s at the gallop his next blow hits x%d and throws the enemy back.
+ja 約%d秒疾走すると、次の一撃はx%dで命中し、敵を吹き飛ばします。
+
+> (Needs the Cavalry Charge at the Armoury.)
+ja （武器庫の騎兵突撃が必要。）
+
+> He strikes in passing, on the move.
+ja 移動しながら、すれ違いざまに斬ります。
+
+> Close range: %d damage to everything in a cone up to %.1f tiles, every %.1f s; x%s against light units; also hits flyers.
+ja 近距離：%dダメージを最大%.1fマスの扇形内の全てに、%.1f秒ごと。軽装ユニットにはx%s。飛行ユニットにも命中。
+
+> It fires only set up (%.1f s); limbered, the horse tows it.
+ja 設置時のみ射撃（%.1f秒）。牽引中は馬が引きます。
+
+> Bursts over %.1f tiles round where it lands; friends are hurt too.
+ja 着弾点の周り%.1fマスで炸裂します。味方も傷つきます。
+
+> It fires only deployed (%.1f s).
+ja 展開時のみ射撃（%.1f秒）。
+
+> Its acid burns and strips 2 armour for %d s.
+ja 酸が焼き、%d秒間装甲を2削ります。
+
+> Every blow throws the enemy back.
+ja 一撃ごとに敵を吹き飛ばします。
+
+> She fires only rooted; walking she cannot attack.
+ja 根付いている時のみ攻撃。歩いている間は攻撃できません。
+
+> Spell: a cloud that heals the Brood (%d spoils, every %d s).
+ja 呪文：巣群を癒す雲（屍肉%d、%d秒ごと）。
+
+> Every spit uses %d gas; out of gas it deflates and cannot attack.
+ja 吐くたびにガスを%d消費。ガスが尽きるとしぼんで攻撃できません。
+
+> It bursts as an acid bomb (up to %d damage and a cloud), and is used up.
+ja 酸の爆弾として破裂し（最大%dダメージと雲）、消滅します。
+
+> Flying it hits only flyers; LANDED it bites ground units (and anything can hit it).
+ja 飛行中は飛行ユニットにのみ命中。着地中は地上ユニットに噛みつきます（何からでも攻撃されます）。
+
+> Spell (%d energy): shots from or into the fog miss half the time.
+ja 呪文（エネルギー%d）：霧の中から、または霧の中への射撃は半分外れます。
+
+> Spell (%d energy): marks one enemy (a flyer too) for %d s, then drags it to the Toad; heavy units, the Brood Mother and the fathers are only staggered.
+ja 呪文（エネルギー%d）：敵1体（飛行ユニットも）に%d秒間印をつけ、霧ガエルのもとへ引き寄せます。重いユニット、巣母、父獣はよろめくだけです。
+
+> Spell: stuns everything inside for %.1f s, friends too; no damage.
+ja 呪文：範囲内のすべてを%.1f秒間気絶させます。味方も。ダメージなし。
+
+> Its saws spin up while it cuts: from %d%% to %d%% damage over %d s.
+ja 斬るほど鋸の回転が上がります：ダメージ%d%%から%d%%まで、%d秒かけて。
+
+> Each blow bites %d enemies round its target too (%d%%).
+ja 一撃ごとに標的の周りの敵%d体にも噛みつきます（%d%%）。
+
+> Its bolt jumps to %d more enemy at %d%%.
+ja 矢がさらに敵%d体へ%d%%で跳ねます。
+
+> A leap of up to %.1f tiles (it cannot shoot in the air).
+ja 最大%.1fマスの跳躍（空中では撃てません）。
+
+> On buildings it drops its weight: %d damage over a small area.
+ja 建物には体重を落とします：狭い範囲に%dダメージ。
+
+> Caught, it cannot move or use abilities for %d s (it can still attack); a flyer comes down to the ground.
+ja 捕まると%d秒間移動も能力の使用もできません（攻撃は可能）。飛行ユニットは地上に落ちます。
+
+> The bolt goes on through: the next enemies in line take 50% and 30%.
+ja 矢は貫通します：一直線上の次の敵は50%と30%を受けます。
+
+> Each Winder aboard: +%d%% reload and speed.
+ja 乗っているねじ巻き1体ごとに：装填と速度+%d%%。
+
+> Hits every enemy on the ground within %.1f tiles in a third of a circle.
+ja %.1fマス以内、円の3分の1の範囲にいる地上の敵すべてに命中。
+
+> +%d armour, half damage from shots in front, slower.
+ja 装甲+%d、正面からの射撃は半減、移動は遅くなります。
+
+> (Needs SHIELD WALL at the Light Works.)
+ja （軽工房の盾の壁が必要。）
+
+> No weapon: it winds, mends and sweeps wrecks into cogs.
+ja 武器なし：ゼンマイを巻き、修理し、残骸を掃いて歯車にします。
+
+> Rooted: +%d armour, it takes %d%% of each hit, and it cannot attack.
+ja 根付き：装甲+%d、1撃の%d%%だけを受け、攻撃はできません。
+
+> Its blows weaken to 70% as it runs down.
+ja ゼンマイが切れるにつれ、打撃は70%まで弱まります。
+
+> Rooted: it cannot attack. UPROOT it to fight.
+ja 根付き：攻撃できません。戦うには根を抜いてください。
+
+> Walking: she cannot attack. ROOT her to lob spit blobs.
+ja 歩行中：攻撃できません。根付かせると唾の塊を撃ち上げます。
+
+> Landing or taking off: it cannot attack.
+ja 着陸中・離陸中：攻撃できません。
+
+> Limbered: UNLIMBER to fire.
+ja 牽引中：射撃するには展開してください。
+
+> Packed: DEPLOY to fire.
+ja 収納中：射撃するには展開してください。
+
+> Packed: DEPLOY to fight.
+ja 収納中：戦うには展開してください。
+
+> BAYONET
+ja 銃剣
+
+> POWDER
+ja 火薬
+
+> PISTOL
+ja 拳銃
+
+> CHARGE
+ja 突撃
+
+> RIDE BY
+ja 騎乗斬り
+
+> CANISTER
+ja ぶどう弾
+
+> UNLIMBER
+ja 展開
+
+> SHELL
+ja 榴弾
+
+> DEPLOY
+ja 展開
+
+> ACID
+ja 酸
+
+> KNOCKBACK
+ja 吹き飛ばし
+
+> ROOT
+ja 根付く
+
+> MIASMA
+ja 瘴気
+
+> GAS
+ja ガス
+
+> BURST
+ja 炸裂
+
+> SPINES / BITE
+ja 棘 / 噛みつき
+
+> TONGUE
+ja 舌
+
+> STORM
+ja 嵐
+
+> SPIN UP
+ja 回転上昇
+
+> CLEAVE
+ja なぎ払い
+
+> CHAIN
+ja 連鎖
+
+> JUMP
+ja 跳躍
+
+> BOMB
+ja 爆弾
+
+> NET
+ja 網
+
+> PIERCE
+ja 貫通
+
+> CREW
+ja 搭乗
+
+> SHIELD FORWARD
+ja 盾構え
+
+> WIND / MEND / SWEEP
+ja 巻く / 修理 / 回収
+
+> WIND
+ja 巻き上げ

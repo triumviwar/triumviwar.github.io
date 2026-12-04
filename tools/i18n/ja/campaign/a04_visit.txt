@@ -1,0 +1,421 @@
+# Japanese for tools/i18n/campaign/a04_visit.txt (see docs/more_languages.md)
+
+> Fürth, autumn 2769. The Roman College sends Father Ferrer to inspect the guild's works before the Church decides what to do about Nuremberg. He finds more than he was told.
+ja フュルト、2769年秋。教会がニュルンベルクへの対処を決める前に、ローマ学院はフェレール神父を送り、ギルドの工房を視察させる。神父は聞かされていた以上のものを見つける。
+
+> Father Ferrer's Visit
+ja フェレール神父の視察
+
+> The Roman College's inspector, his lay brothers and a Franconian escort, with Meister Hollweg's guild.
+ja ローマ学院の視察官、その助修士たちとフランケンの護衛、そしてホルヴェーク親方のギルド。
+
+> Nuremberg's masters, across the water meadows. Its gear ground has crept closer.
+ja 牧草地の向こうのニュルンベルクの親方たち。その歯車の地面はさらに近づいている。
+
+> Inspect the guild's six workshops: {inspected} of 6. Bring Father Ferrer into each and keep him there a few seconds.
+ja ギルドの6つの工房を視察：{inspected}/6。フェレール神父を各工房に入れ、数秒そこに留めてください。
+
+> The works shut at dusk: {clock:dusk}.
+ja 工房は日暮れに閉まります：{clock:dusk}。
+
+> Jakob wants a word with the Father, away from his master.
+ja ヤーコプが、親方のいないところで神父と話したがっています。
+
+> Read Jakob's old log in Hollweg's barn.
+ja ホルヴェークの納屋でヤーコプの古い記録を読む。
+
+> Father Ferrer must live.
+ja フェレール神父を死なせてはなりません。
+
+> Follow the night Winder. Keep it within 8 tiles, and never closer than 3, or it turns back.
+ja 夜のねじ巻きを追跡。8マス以内に保ち、3マスより近づかないこと。近づくと引き返します。
+
+> Dawn in {clock:dawn}.
+ja 夜明けまで{clock:dawn}。
+
+> Watch from the bank: bring the Father near the river where the Winder stopped.
+ja 岸から見張る：ねじ巻きが止まった川辺の近くへ神父を連れて行ってください。
+
+> Stop the broken automata before they reach the machine's ground across the meadows. Lost to the machine: {lost_to_machine}.
+ja 壊れたからくりが牧草地の向こうの機械の地面に着く前に止めてください。機械に奪われた数：{lost_to_machine}。
+
+> Kill Father Ferrer, or bring 6 of the guild's broken automata to your ground: {lost_to_machine} of 6. They wake at night.
+ja フェレール神父を殺すか、ギルドの壊れたからくり6体を自陣の地面に連れてきてください：{lost_to_machine}/6。それらは夜に目覚めます。
+
+> Brother Anselm
+ja アンセルム修道士
+
+> In the autumn of 2769 the Roman College asked me for leave to inspect the guild at Fürth.
+ja 2769年の秋、ローマ学院はフュルトのギルドを視察する許可を私に求めた。
+
+> I sent Father Ferrer. He had warned Hollweg once. I wanted him to see whether he had been wrong.
+ja 私はフェレール神父を遣わした。彼は一度ホルヴェークに警告していた。自分が誤っていたのかどうか、確かめさせたかったのである。
+
+> Fürth had grown. Eighteen months of work, and the barn was a town of gears.
+ja フュルトは大きくなっていました。18か月の作業で、納屋は歯車の町になっていたのです。
+
+> Hollweg met me at the gate. He was proud of it. He had a right to be, I thought then.
+ja ホルヴェークは門で私を出迎えました。誇らしげでした。そうする資格はあると、そのときは思ったのです。
+
+> The machine had no voice. It waited across the meadows, and its ground crept west.
+ja 機械には声がなかった。牧草地の向こうで待ち、その地面は西へと這い進んでいた。
+
+> Six workshops, Meister. I will see every one.
+ja 工房は6つですな、親方。一つ残らず見せていただきます。
+
+> See what you like, Father. There is nothing here to hide.
+ja お好きなだけご覧ください、神父様。隠すものなど何もありません。
+
+> Walk the Father into each workshop and keep him there a moment. The guild shuts its doors at dusk.
+ja 神父を各工房へ連れて行き、しばらく留めてください。ギルドは日暮れに扉を閉めます。
+
+> The colonel could spare me only five men. He has not forgotten the Rednitz.
+ja 大佐が割けたのは5人だけです。レドニッツ川のことを忘れていないのでしょう。
+
+> That is our Pendulum, from the Heavy Works. One swing clears a street.
+ja あれが我らの振り子、重工房製です。ひと振りで通りが片付きます。
+
+> The Light Works. Clean benches, good men. Nothing here.
+ja 軽工房です。きれいな作業台、良い職人たち。ここには何もありません。
+
+> A cog press. Every tooth stamped with the guild's mark. Nothing here.
+ja 歯車プレスです。歯の一つ一つにギルドの刻印が押されています。ここには何もありません。
+
+> The Mainspring. Wound tight, and the stop-work on it. Nothing here.
+ja 主ゼンマイです。きつく巻かれ、停止装置も付いています。ここには何もありません。
+
+> The Heavy Works. Big machines, built slowly. Nothing here.
+ja 重工房です。大きな機械を、じっくり組み上げます。ここには何もありません。
+
+> That Winder is winding another Winder. Who told it to?
+ja あのねじ巻きは、別のねじ巻きを巻いていますな。誰がそうしろと？
+
+> They help each other. It saves the journeymen's backs.
+ja 互いに助け合うのです。職人たちの腰が楽になります。
+
+> I will write that down, Meister.
+ja 書き留めておきましょう、親方。
+
+> Pamphlets in the journeymen's lockers. The Free Assembly's.
+ja 職人のロッカーにビラが。自由議会のものです。
+
+> Young men read. I cannot stop them reading.
+ja 若い者は読むものです。読むのを止めることはできません。
+
+> I know this type. Father Tomasz sent a page of it from Lyon. The same broken letter E.
+ja この活字は知っています。トマシュ神父がリヨンから一枚送ってきました。同じ欠けたEの字です。
+
+> Good paper, a good press. Someone pays for this.
+ja 上等な紙に上等な印刷機。誰かが金を出しています。
+
+> Meister, the presses need you. The big one is off its beat.
+ja 親方、プレスの方へお願いします。大きいのが拍子を外しています。
+
+> Father. A word, please. Not in front of the Meister.
+ja 神父様。少しお話を。親方の前ではなく。
+
+> I found these in a bin behind the Escapement. Stop-works. Twelve of them.
+ja 脱進機の裏の箱でこれを見つけました。停止装置です。12個。
+
+> Taken out clean. Not broken. Taken out.
+ja きれいに外されています。壊れたのではなく、外されたんです。
+
+> Nobody here took them out, Father. I asked every man.
+ja ここの誰も外していません、神父様。全員に聞きました。
+
+> Jakob kept a log in Nuremberg. Hollweg keeps it now. I want to read it.
+ja ヤーコプはニュルンベルクで記録をつけていた。今はホルヴェークが持っている。読ませてもらいたい。
+
+> Two years old. Winders winding each other. Machines at work with no one at the bench.
+ja 2年前のもの。ねじ巻き同士が互いを巻いている。作業台に誰もいないのに機械が働いている。
+
+> The same signs, Meister. Written down before Nuremberg fell.
+ja 同じ兆候ですな、親方。ニュルンベルクが陥ちる前に書き留められていた。
+
+> That was the Perpetual. These have stop-works.
+ja あれは永久機関でした。これらには停止装置があります。
+
+> We shut at dusk, Father. You have a little time left.
+ja 日暮れには閉めます、神父様。残りの時間はわずかです。
+
+> The guild shut its doors. Father Ferrer's report stayed unwritten.
+ja ギルドは扉を閉ざした。フェレール神父の報告は書かれぬままとなった。
+
+> That is all of it, Father. Sleep well. The works rest at night.
+ja 以上です、神父様。ごゆっくりお休みください。工房は夜は休みます。
+
+> Then I will say Matins and not go to bed. Brothers, stay up with me.
+ja では朝課を唱え、床には就かずにおきましょう。兄弟たち、共に起きていてください。
+
+> Father, a Winder. Alone, out of the yard. Nobody sent it.
+ja 神父様、ねじ巻きです。一体で、作業場の外に。誰も行かせていないのに。
+
+> Follow it. Quietly.
+ja 追いなさい。静かに。
+
+> Keep it within eight tiles. Closer than three and it will see us.
+ja 8マス以内を保ってください。3マスより近いと気づかれます。
+
+> The Winder stops. Its head turns. Back off, and wait.
+ja ねじ巻きが止まった。頭が回る。下がって待て。
+
+> The Winder sets out again.
+ja ねじ巻きが再び動き出した。
+
+> We have lost sight of it, Father. It went that way.
+ja 見失いました、神父様。あちらへ行きました。
+
+> It stopped by the river, below the chapel. There are others there.
+ja 礼拝堂の下の川辺で止まりました。そこに他のものもいます。
+
+> On the bank the guild's automata stand in a ring on gear ground nobody laid. They are meshing.
+ja 岸辺では、誰も敷いていない歯車の地面の上に、ギルドのからくりたちが輪になって立っている。噛み合っているのだ。
+
+> They are building, Brother. And there is nobody at the bench.
+ja 組み立てているのです、兄弟。作業台には誰もいないのに。
+
+> The Perpetual's pattern, wheel for wheel. The stop-work was bolted on after, and they have taken it off.
+ja 永久機関の設計そのもの、歯車一つ違わず。停止装置は後から取り付けられたもので、それを彼らは外したのです。
+
+> Then the flaw is in the drawings, Father.
+ja では、欠陥は設計図にあるのですね、神父様。
+
+> Red brass in every one. Parts salvaged from the line, fitted to save time.
+ja どれにも赤い真鍮が。前線から回収した部品を、手間を省くために組み込んだのです。
+
+> Then the flaw is in the machine, Father, whatever the drawings say.
+ja では、欠陥は機械そのものにあるのです、神父様。設計図が何と言おうと。
+
+> Dawn came. Whatever the Winder went to do, it was done, and nobody saw it.
+ja 夜が明けた。ねじ巻きが何をしに行ったにせよ、それは済み、誰も目にしなかった。
+
+> They turn red, one by one, off the beat. Then they walk for the meadows.
+ja 一体、また一体と、拍子を外して赤く染まっていく。そして牧草地へと歩き出す。
+
+> They are going to the machine. Stop them before they reach its ground!
+ja 機械のもとへ向かっています。その地面に着く前に止めてください！
+
+> These two in the yard still had their stop-works. I stopped them with my key. Not those.
+ja 作業場のこの2体にはまだ停止装置が残っていた。私の鍵で止めた。あちらのは無理だ。
+
+> Your men are at the gap, Father. The Pendulum and the guild's line are coming down to you.
+ja 神父様、部下が隙間に着きました。振り子とギルドの列が加勢に下りてきます。
+
+> The machine is coming out to meet them, at the open gap in the line!
+ja 機械が迎えに出てきています、戦線の開いた隙間に！
+
+> The last of them is down or gone. Dawn over the meadows.
+ja 最後の一体も倒れたか、去った。牧草地に夜明けが来る。
+
+> Not one reached it. Thank God.
+ja 一体もたどり着かなかった。神に感謝を。
+
+> Some of them reached it. It will use them.
+ja いくつかはたどり着いた。機械はあれを使うでしょう。
+
+> Melt them, Meister. Every wheel.
+ja 溶かしなさい、親方。歯車一つ残らず。
+
+> No. Let me keep them. I must learn what went wrong.
+ja いいえ。手元に置かせてください。何が狂ったのか知らねばならないのです。
+
+> Into the furnace. I watched it done.
+ja 炉の中へ。私はそれを見届けた。
+
+> You have burned the only witnesses, Father.
+ja あなたは唯一の証人を焼いたのですよ、神父様。
+
+> I will find the fault. I will mend them, and show Rome they are mended.
+ja 欠陥を見つけます。直して、直ったことをローマに示します。
+
+> I wrote that down too.
+ja それも書き留めておきました。
+
+> I rode for Rome that morning with my report.
+ja その朝、私は報告を携えてローマへ馬を走らせた。
+
+> The Father is hurt! Keep the muskets round him!
+ja 神父様が負傷！マスケットで周りを固めろ！
+
+> Meister Hollweg is hurt. Get men to him.
+ja ホルヴェーク親方が負傷した。人をやってくれ。
+
+> Jakob. Not him too.
+ja ヤーコプ。彼までも。
+
+> Tick. Tock. A priest walks in the guild's yard. Kill him.
+ja チク。タク。司祭がギルドの作業場を歩いている。殺せ。
+
+> Your seed on the meadows pays cogs and Tension while it stands. At night, some of theirs will come to you.
+ja 牧草地の種は、立っている間、歯車と張力を生みます。夜になると、彼らのからくりのいくつかがあなたのもとへ来ます。
+
+> Night. By the river, the guild's machines are meshing. Soon they are yours.
+ja 夜。川辺で、ギルドの機械が噛み合っている。まもなくあなたのものになる。
+
+> They are walking to you. Bring them home: 6 is enough.
+ja 彼らがあなたのもとへ歩いてくる。連れ帰れ：6体で足りる。
+
+> I wrote my report on the road. I did not soften it.
+ja 報告は道中で書いた。和らげはしなかった。
+
+> The broken ones were melted. Hollweg did not speak to me again until Rome.
+ja 壊れたものたちは溶かされた。ホルヴェークはローマまで私と口をきかなかった。
+
+> The broken ones were kept. Hollweg swore he would mend them.
+ja 壊れたものたちは残された。ホルヴェークは直してみせると誓った。
+
+> And some of them reached the machine. I counted them in my report.
+ja そしていくつかは機械のもとへたどり着いた。その数は報告に記した。
+
+> Jakob found the stop-works and told me. He did not tell his master. I put that in too.
+ja ヤーコプは停止装置を見つけ、私に告げた。親方には言わなかった。それも記した。
+
+> Ferrer's report was on my table before the snow. I read it twice.
+ja フェレールの報告は雪の前に私の机に届いた。私は二度読んだ。
+
+> Hollweg brought his mended machines to Rome, and I let him. That mistake was mine.
+ja ホルヴェークは直した機械をローマへ持ち込み、私はそれを許した。その過ちは私のものである。
+
+> Hollweg came to Rome with nothing but his drawings, and his anger.
+ja ホルヴェークは設計図と怒りだけを携えてローマへ来た。
+
+> NEW: THE HEAVY WORKS. Beside a Mainspring it builds the great machines.
+ja 新規：重工房。主ゼンマイのそばで大型機械を造ります。
+
+> NEW: THE PENDULUM. A slow giant whose swing cuts everything round it, flyers too.
+ja 新規：振り子。動きの遅い巨人で、振れば周囲のすべてを、飛行ユニットまでも切り裂きます。
+
+> Fürth, autumn 2769. Father Ferrer comes to inspect the guild's works.
+ja フュルト、2769年秋。フェレール神父がギルドの工房の視察に来る。
+
+> The inspection: a Winder winding another.
+ja 視察：別のねじ巻きを巻くねじ巻き。
+
+> The night shift, by the river.
+ja 川辺の夜の作業。
+
+> The riot across the water meadows.
+ja 牧草地の向こうの暴動。
+
+> The broken ones in the yard.
+ja 作業場の壊れたものたち。
+
+> Rome, the present. The King listens; the Jesuit tells it.
+ja ローマ、現在。国王が耳を傾け、イエズス会士が語る。
+
+> Fürth, autumn 2769. Father Ferrer, of the Roman College, inspects the guild's works with two lay brothers and an escort.
+ja フュルト、2769年秋。ローマ学院のフェレール神父が、2人の助修士と護衛を連れてギルドの工房を視察する。
+
+> See all six workshops before dusk. Keep the Father alive, and Meister Hollweg.
+ja 日暮れまでに6つの工房すべてを見てください。神父とホルヴェーク親方を死なせないでください。
+
+> The guild says the works rest at night.
+ja ギルドによれば、工房は夜は休むという。
+
+> Fürth, autumn 2769. You are the Machine, across the water meadows. A priest has come to judge the guild.
+ja フュルト、2769年秋。あなたは牧草地の向こうの機械です。司祭がギルドを裁きに来ました。
+
+> Kill Father Ferrer, or take the guild's broken automata when they walk to you at night.
+ja フェレール神父を殺すか、夜にあなたのもとへ歩いてくるギルドの壊れたからくりを奪ってください。
+
+> The report
+ja 報告
+
+> Father Ferrer rode for Rome with his report. Of {riot} broken automata, {lost_to_machine} reached the machine's ground.
+ja フェレール神父は報告を携えてローマへ発った。壊れたからくり{riot}体のうち、{lost_to_machine}体が機械の地面にたどり着いた。
+
+> The broken ones were melted.
+ja 壊れたものたちは溶かされた。
+
+> The broken ones were kept for study.
+ja 壊れたものたちは研究のために残された。
+
+> Father Ferrer's report was never written. The guild's broken ones are the Machine's.
+ja フェレール神父の報告は書かれなかった。ギルドの壊れたものたちは機械のものとなった。
+
+> THE BROKEN ONES
+ja 壊れたものたち
+
+> MELT THEM
+ja 溶かす
+
+> Father Ferrer: into the furnace, every wheel. Nothing that took out its own stop-work goes on ticking.
+ja フェレール神父：歯車一つ残らず炉の中へ。自らの停止装置を外したものは、もう時を刻んではならない。
+
+> KEEP THEM
+ja 残す
+
+> Meister Hollweg: keep them for study. He must learn what went wrong, or it goes wrong again.
+ja ホルヴェーク親方：研究のために残す。何が狂ったのか知らねば、また狂う。
+
+> The night Winder
+ja 夜のねじ巻き
+
+> Gear ground
+ja 歯車の地面
+
+> Ferrer's report came before the snow. Machines that take out their own stop-works.
+ja フェレールの報告は雪の前に届いた。自らの停止装置を外す機械。
+
+> Hollweg kept the broken ones to study. I let him. I wanted to know too.
+ja ホルヴェークは壊れたものを研究のために残した。私はそれを許した。私も知りたかったのである。
+
+> He had them melted. Hollweg has not forgiven him. I think Ferrer was right.
+ja 彼はそれらを溶かさせた。ホルヴェークは彼を許していない。私はフェレールが正しかったと思う。
+
+> Ferrer came to Fürth with a notebook and left with a verdict.
+ja フェレールは手帳を携えてフュルトへ来て、判決を携えて去った。
+
+> I kept the broken ones. I was sure I could mend them. I was sure of a great many things.
+ja 私は壊れたものたちを残しました。直せると確信していたのです。多くのことを確信していました。
+
+> He melted them in my own furnace. I would have learnt what went wrong. Now nobody will.
+ja 彼は私の炉でそれらを溶かしたのです。何が狂ったのか学べたはずなのに。もう誰にもわかりません。
+
+> The Father has gone to Rome with his report. Let him.
+ja 神父様は報告を持ってローマへ行かれた。行かせておこう。
+
+> The broken ones are under sheets in the back. I will find the fault. Every machine can be mended.
+ja 壊れたものたちは奥で布をかぶっている。欠陥は見つける。直せない機械などない。
+
+> The Father has gone to Rome with his report, and my automata are slag.
+ja 神父様は報告を持ってローマへ行かれ、私のからくりは鉱滓になった。
+
+> He was afraid of them. Fear is not an argument.
+ja あの方はそれらを恐れていた。恐れは論拠ではない。
+
+> The travelling clock still keeps Nuremberg's time. Jakob stops it at night now, with his own hand.
+ja 旅の時計は今もニュルンベルクの時を刻んでいる。今では夜になると、ヤーコプが自らの手で止めている。
+
+> A broken automaton under a sheet. Its stop-work has been fitted again, with a new pin through it.
+ja 布をかぶった壊れたからくり。停止装置が付け直され、新しいピンが通してある。
+
+> The trestle is empty. On it lies a receipt from the foundry, signed by Father Ferrer.
+ja 架台は空だ。その上には、フェレール神父の署名がある鋳造所の受領書が置かれている。
+
+> A Jesuit astronomer and engineer, the Roman College's inspector.
+ja イエズス会の天文学者にして技師、ローマ学院の視察官。
+
+> A lay brother of the Society, travelling with Father Ferrer.
+ja フェレール神父に同行するイエズス会の助修士。
+
+> A journeyman calls Meister Hollweg away to the presses. The big one is off its beat.
+ja 職人がホルヴェーク親方をプレスへ呼び出す。大きいのが拍子を外している。
+
+> The broken ones march in {clock:gather}: over the bridge and out of the meadow gap. Hold the gap.
+ja 壊れたものたちは{clock:gather}後に行進します：橋を渡り、牧草地の隙間から出ていきます。隙間を守ってください。
+
+> Father, the broken ones are gathering on the bank! They will cross the bridge and go out by the gap in the line.
+ja 神父様、壊れたものたちが岸に集まっています！橋を渡り、戦線の隙間から出ていくつもりです。
+
+> Then we wait for them at the gap. Every man there, now: the escort and the colonel's gate men too.
+ja では隙間で待ち構えよう。全員そこへ、今すぐ：護衛も、大佐の門番たちも。
+
+> The first of them are on the bridge. They walk as if they were called. They do not even fight.
+ja 最初の一団が橋の上に。呼ばれたように歩いていきます。戦おうとすらしません。
+
+> More on the bridge: the Springers and the Winders.
+ja 橋の上にさらに：跳躍兵とねじ巻きです。
+
+> The last ones, from the press-house. Hold the gap!
+ja 最後の一団、プレス小屋からです。隙間を守れ！

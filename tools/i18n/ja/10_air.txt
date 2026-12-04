@@ -1,0 +1,73 @@
+# Japanese for tools/i18n/10_air.txt (see docs/more_languages.md)
+
+> Swift
+ja アマツバメ
+
+> A fast brass bird with a clock in its chest: it hunts other flyers and pecks them with a short lunge (it must close in, and it cannot touch the ground). MORPH TO OWL rebuilds it into a Ticking Owl once TICKING OWL is researched at a Clock Aviary. Costs Tension. Made at the Clock Aviary.
+ja 胸に時計を抱いた速い真鍮の鳥：他の飛行ユニットを狩り、短く突進してついばみます（接近が必要で、地上には触れられません）。からくり鳥舎でチクタクフクロウを研究すると、フクロウに変身でチクタクフクロウに作り替えられます。張力が必要。からくり鳥舎で製造。
+
+> Ticking Owl
+ja チクタクフクロウ
+
+> A heavy clockwork owl with a pendulum weight under it: it SWOOPS DOWN on units with its talons and DROPS its weight as a BOMB on buildings (it bursts on impact and hurts the buildings close by). Slow; it cannot hit flyers. Made from a Swift: MORPH TO OWL, once TICKING OWL is researched at a Clock Aviary.
+ja 振り子の重りを下げた重いからくりのフクロウ：ユニットには爪で急降下し、建物には重りを爆弾として落とします（着弾で炸裂し、近くの建物も傷つけます）。遅く、飛行ユニットは攻撃できません。からくり鳥舎でチクタクフクロウを研究した後、アマツバメをフクロウに変身させて作ります。
+
+> Clock Aviary
+ja からくり鳥舎
+
+> A tall clock tower whose little doors open for brass birds to fly out. It makes the Swift, the Clockwork's flyer, and researches TICKING OWL (then every Swift can be rebuilt into a Ticking Owl). Needs a working Escapement (meshed with a Mainspring) to be built; it must stay linked to the gear field.
+ja 小さな扉が開いて真鍮の鳥が飛び立つ高い時計塔。時計仕掛けの飛行ユニット、アマツバメを作り、チクタクフクロウを研究します（以後、どのアマツバメもチクタクフクロウに作り替えられます）。建てるには稼働中の脱進機（主ゼンマイと噛み合ったもの）が必要で、歯車の場に連結している必要があります。
+
+> TICKING OWL
+ja チクタクフクロウ
+
+> The plans of the Ticking Owl: every Swift gets MORPH TO OWL (100 cogs and 50 Tension, 20 s each), rebuilding it into a heavy owl that swoops on units and bombs buildings.
+ja チクタクフクロウの設計図：すべてのアマツバメにフクロウに変身が加わり（1体につき歯車100と張力50、20秒）、ユニットに急降下し建物を爆撃する重いフクロウに作り替えます。
+
+> MORPH TO OWL
+ja フクロウに変身
+
+> CANCEL MORPH
+ja 変身中止
+
+> Morph to Owl
+ja フクロウに変身
+
+> Each Swift selected is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs; CANCEL MORPH pays it back.
+ja 選択した各アマツバメをチクタクフクロウに作り替えます：ユニットに爪で急降下し、建物を爆撃する重く遅い飛行ユニット（飛行ユニットは攻撃不可）。変身中はその場に浮かび、戦えません。変身中止で費用が戻ります。
+
+> Each Swift selected is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs. Needs TICKING OWL, researched at a Clock Aviary.
+ja 選択した各アマツバメをチクタクフクロウに作り替えます：ユニットに爪で急降下し、建物を爆撃する重く遅い飛行ユニット（飛行ユニットは攻撃不可）。変身中はその場に浮かび、戦えません。からくり鳥舎で研究するチクタクフクロウが必要です。
+
+> %d cogs + %d tension  ·  %d s  ·  +%d supply
+ja 歯車%d + 張力%d  ·  %d秒  ·  補給+%d
+
+> Cancel the morph
+ja 変身を中止
+
+> The Swifts turning into Ticking Owls stop and stay Swifts: everything paid comes back.
+ja チクタクフクロウに変わりつつあるアマツバメが止まり、アマツバメのままになります：支払った分はすべて戻ります。
+
+> Turning into a Ticking Owl: %d s left (it cannot move or fight; CANCEL MORPH pays it back).
+ja チクタクフクロウに変身中：残り%d秒（移動も戦闘もできません。変身中止で費用が戻ります）。
+
+> Hunts flyers: it pecks them up close; it cannot touch the ground. MORPH TO OWL rebuilds it into a Ticking Owl.
+ja 飛行ユニットを狩る：接近してついばみます。地上には触れられません。フクロウに変身でチクタクフクロウに作り替えられます。
+
+> Hunts flyers: it pecks them up close; it cannot touch the ground. Research TICKING OWL at a Clock Aviary to rebuild it into a Ticking Owl.
+ja 飛行ユニットを狩る：接近してついばみます。地上には触れられません。からくり鳥舎でチクタクフクロウを研究すると、チクタクフクロウに作り替えられます。
+
+> Swoops on units with its talons; drops its weight as a bomb on buildings. It cannot hit flyers.
+ja ユニットには爪で急降下し、建物には重りを爆弾として落とします。飛行ユニットは攻撃できません。
+
+> Only a Swift can be rebuilt into a Ticking Owl.
+ja チクタクフクロウに作り替えられるのはアマツバメだけです。
+
+> It is already turning into a Ticking Owl.
+ja すでにチクタクフクロウに変身中です。
+
+> Research TICKING OWL at a Clock Aviary first.
+ja 先にからくり鳥舎でチクタクフクロウを研究してください。
+
+> A Ticking Owl is ready.
+ja チクタクフクロウが完成しました。

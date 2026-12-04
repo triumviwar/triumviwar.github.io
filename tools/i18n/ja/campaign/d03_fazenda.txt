@@ -1,0 +1,430 @@
+# Japanese for tools/i18n/campaign/d03_fazenda.txt (see docs/more_languages.md)
+
+> The big house
+ja 屋敷
+
+> The cane field
+ja サトウキビ畑
+
+> Move the stock into the deep forest, north of the creek: {deep} of {young_n} there. A creature follows orders only within reach of a lure (the green rings round Lindqvist, Pieter and the keepers): walk a keeper ahead and the creatures with him.
+ja 家畜を小川の北の深い森へ移す：{young_n}体中{deep}体。生き物は誘引の届く範囲（リンドクヴィスト、ピーテル、飼育係の周りの緑の輪）でしか命令に従いません。飼育係を先に歩かせ、生き物を一緒に連れて行きましょう。
+
+> Stock into the deep forest: {deep} of {young_n}. Keep them inside a lure's green ring.
+ja 家畜を深い森へ：{young_n}体中{deep}体。誘引の緑の輪の中に留めます。
+
+> Root the young Mother in the nest clearing (marked, in the middle of the deep forest): select her and press ROOT there.
+ja 若い巣母を巣の空き地（深い森の中央、印あり）で根付かせる：選択して、そこで「根付く」を押しましょう。
+
+> The commission's canoes land in {clock:boat}.
+ja 調査団のカヌーは{clock:boat}後に上陸します。
+
+> The Storm Sire has hatched. Root him beside the young Mother (within a few steps of her), then pick HATCHLINGS on her card: a clutch of little flyers to watch the commission from above.
+ja 嵐父獣が孵化しました。若い巣母のそば（数歩以内）で根付かせ、巣母のカードで「幼翼竜」を選びましょう：上空から調査団を見張る小さな飛行ユニットの一腹です。
+
+> Keep the stock hidden until dusk ({clock:dusk}): {found} of {young_n} found. A creature that keeps STILL is seen only up close; one that moves is seen as far as a soldier can see. Three quarters found and Rome's order is carried out.
+ja 夕暮れ（{clock:dusk}）まで家畜を隠す：{young_n}体中{found}体発見。じっとしている生き物は近くでしか見つかりません。動く生き物は兵の視界いっぱいの距離から見つかります。4分の3が見つかるとローマの命令が実行されます。
+
+> Hide the stock till dusk ({clock:dusk}): {found} of {young_n} found. Still = seen only up close.
+ja 夕暮れ（{clock:dusk}）まで家畜を隠す：{young_n}体中{found}体発見。静止＝近くでしか見えない。
+
+> THE DINNER: walk Lindqvist to the big house's door and keep him there a moment. The magistrate and his party will dine with him for a while instead of searching.
+ja 晩餐：リンドクヴィストを屋敷の戸口まで歩かせ、しばらくそこに留めましょう。判事とその一行が捜索の代わりに、しばらく彼と食事をします。
+
+> A DECOY: stand a keeper (or Pieter) at the west point or the burnt chapel for a moment. He sets a lure post there, and the nearest search party goes to see what it is.
+ja 囮：飼育係（またはピーテル）を西の岬か焼けた礼拝堂にしばらく立たせましょう。そこに誘引の杭を立て、最寄りの捜索隊が様子を見に行きます。
+
+> Keep the stock hidden through the night until the commission leaves at dawn ({clock:dawn}): {found} of {young_n} found.
+ja 調査団が夜明けに去るまで（{clock:dawn}）、一晩中家畜を隠す：{young_n}体中{found}体発見。
+
+> A young one is up and going for the goats by the commission's camp. Get a lure RIGHT BESIDE it (3 steps: a keeper or Lindqvist) before it reaches them, then walk it back into the deep forest.
+ja 幼体が一体起き上がり、調査団の野営地のヤギに向かっています。ヤギに届く前に、誘引（飼育係かリンドクヴィスト）をすぐ横（3歩以内）につけ、深い森へ連れ戻しましょう。
+
+> Find the specimens and destroy them by Rome's order: {destroyed} destroyed, {half} needed ({found} found). Walk your parties through the forest: a sleeping creature is seen only from 3 steps, and it wakes and fights. Pale claw marks on the ground are fresh tracks.
+ja 標本を見つけ、ローマの命令に従って処分する：{destroyed}体処分、必要数{half}体（{found}体発見）。捜索隊に森を歩かせましょう。眠っている生き物は3歩の距離でしか見えず、目を覚ますと戦います。地面の淡い爪跡は新しい足跡です。
+
+> Duarte Valadares must live.
+ja ドゥアルテ・ヴァラダレスを生かすこと。
+
+> The canoes leave at dawn: {clock:c_dawn}.
+ja カヌーは夜明けに出発：{clock:c_dawn}。
+
+> The Island
+ja 島
+
+> The lower Amazon, the dry season 2772. On a river island below Óbidos Lindqvist breeds the creatures Rome ordered destroyed. The Crown's commission comes up the river to search it.
+ja アマゾン下流、2772年の乾季。オビドスの下流の川中島で、リンドクヴィストはローマが処分を命じた生き物を繁殖させている。王冠の調査団が島を捜索するため川を遡ってくる。
+
+> The Stock
+ja 家畜
+
+> Lindqvist's breeding stock on the island, and the people who keep it with the lures.
+ja 島のリンドクヴィストの繁殖用の家畜と、誘引を使ってそれを飼う人々。
+
+> The Commission
+ja 調査団
+
+> The Crown's commission with Rome's order: Duarte Valadares, Desembargador Fonseca and their musketeers.
+ja ローマの命令を携えた王冠の調査団：ドゥアルテ・ヴァラダレス、フォンセカ判事、そのマスケット兵たち。
+
+> Duarte Valadares
+ja ドゥアルテ・ヴァラダレス
+
+> Desembargador Fonseca
+ja フォンセカ判事
+
+> Lindqvist walked out of Rome with the animals the Council had ordered destroyed. He went home to his river.
+ja リンドクヴィストは公会議が処分を命じた動物を連れてローマを去った。彼は自分の川へ帰ったのだ。
+
+> Two years later I sent Valadares up that river with Rome's order in his satchel.
+ja 2年後、余はローマの命令を鞄に入れたヴァラダレスをその川へ遡らせた。
+
+> An island below Óbidos. Sugar for the tax man, and behind the cane, the forest, and in the forest, my pens.
+ja オビドスの下流の島。徴税人のための砂糖。そしてサトウキビの裏には森があり、森の中には私の飼育場がある。
+
+> Rome called them abominations. I called them a new species, and I had bred every species I ever kept. I had the lures. They came to the lures.
+ja ローマはあれらを忌むべきものと呼んだ。私は新種と呼んだ。私はこれまで飼ったあらゆる種を繁殖させてきた。私には誘引があった。あれらは誘引に寄ってきた。
+
+> And among them a young Mother, out of the clutch we carried from the station. Linnea's get. Growing.
+ja そしてその中に若い巣母が一体いた。観測所から運び出した一腹から生まれた、リンネアの子だ。育ちつつある。
+
+> And a young Mother we netted on the mountain. My breeding stock.
+ja そして山で網にかけた若い巣母が一体。私の繁殖用の家畜だ。
+
+> Valadares wrote me a report from that island. It is the only honest account of it I have.
+ja ヴァラダレスはあの島から報告書を送ってきた。余の手元にある、あの件の唯一の正直な記録である。
+
+> We came up the river at first light. Sugar on the banks, a white house, a doctor at the landing with his hat in his hand.
+ja 我々は夜明けに川を遡った。岸には砂糖、白い屋敷、帽子を手に船着き場に立つ博士。
+
+> Pieter! A boat on the river, below the point. The Crown's flag. Get them out of the old pens. All of them. Into the forest, now.
+ja ピーテル！岬の下流の川に舟だ。王冠の旗。古い飼育場から出せ。全部だ。今すぐ森へ。
+
+> They follow the lures, Doctor, nothing else. The keepers go first, and the animals stay inside the ring. Out of it they wander.
+ja あれらは誘引にしか従いませんよ、博士。飼育係が先に行けば、動物は輪の中に留まります。輪から出るとさまよい出します。
+
+> Over the creek by a ford, then up the paths to the clearings. The young Mother roots best in the nest clearing, in the middle.
+ja 浅瀬で小川を渡り、小道を登って空き地へ。若い巣母は真ん中の巣の空き地が一番よく根付く。
+
+> A creature out of every lure's reach goes its own way. Bring a keeper to it.
+ja どの誘引も届かない所にいる生き物は勝手に動く。飼育係を連れて行け。
+
+> The young Mother settles in the nest clearing.
+ja 若い巣母が巣の空き地に落ち着く。
+
+> The big egg. It is cracking. Pieter, the book. Write the hour.
+ja 大きな卵だ。割れかけている。ピーテル、記録帳を。時刻を書け。
+
+> Wings. A Storm Sire. The first one ever bred by a man. Root him by her, and she will lay for him.
+ja 翼だ。嵐父獣。人が繁殖させた最初の一体だ。巣母のそばに根付かせろ、そうすれば産卵する。
+
+> Hatchlings. They will sit in the canopy and watch the river for me. Nobody looks up at a bird.
+ja 幼翼竜だ。樹冠にとまって川を見張ってくれる。鳥を見上げる者などいない。
+
+> They are all in the forest, Doctor. Quiet. I can hear the oars.
+ja みんな森に入りました、博士。静かです。櫂の音が聞こえます。
+
+> The canoes are rounding the point, Doctor. Not long now.
+ja カヌーが岬を回ってきます、博士。もうすぐです。
+
+> The commission lands: musketeers in purple, a magistrate in black, and a man with a map case who looks at the ground before he looks at the house.
+ja 調査団が上陸する：紫の服のマスケット兵、黒衣の判事、そして屋敷より先に地面を見る、地図ケースを持った男。
+
+> Doctor Lindqvist. I carry an order of the Holy See and of His Majesty. You know its contents.
+ja リンドクヴィスト博士。聖座と国王陛下の命令を携えてきた。内容はご存じのはずだ。
+
+> Sugar, Desembargador. Sugar and a few goats. Search what you like.
+ja 砂糖ですよ、判事殿。砂糖とヤギが少し。好きなだけお調べください。
+
+> I have seen what you keep, Doctor. On the mountain. I will know its prints.
+ja あなたが何を飼っているか、私は見ました、博士。山で。足跡を見れば分かります。
+
+> I do not know what I am looking for, Doctor. So I will look at everything.
+ja 何を探せばいいのか分からないのです、博士。だから全てを見ます。
+
+> Keep them still, Doctor. A soldier sees what moves. The rest is just forest to him.
+ja じっとさせておいてください、博士。兵は動くものを見ます。それ以外は、彼らにはただの森です。
+
+> The Desembargador has come a long way. He will be hungry. I will ask him to dine.
+ja 判事殿は遠くからいらした。お腹が空いているはずだ。食事にお誘いしよう。
+
+> Dinner? Well. The search can spare its magistrate for an hour. Sergeant, your men with me.
+ja 食事か？まあよい。捜索は一時間くらい判事なしでもやれる。軍曹、部下を連れてついて来い。
+
+> Go and eat, Desembargador. I am not hungry.
+ja どうぞ召し上がってください、判事殿。私は空腹ではありません。
+
+> A fine table, Doctor. Now. Back to work, men.
+ja 見事な食卓でした、博士。さて、仕事に戻るぞ。
+
+> A lure post at the west point, or at the old chapel, and they will go and look at it. Men always go and look.
+ja 西の岬か古い礼拝堂に誘引の杭を立てれば、奴らは見に行く。人は必ず見に行くものだ。
+
+> A lure post set. A search party turns off its road to see what it is.
+ja 誘引の杭を立てた。捜索隊が道を外れて様子を見に行く。
+
+> A search party is coming near a pen. Keep them still, or move them away under a lure.
+ja 捜索隊が飼育場に近づいている。じっとさせるか、誘引で遠くへ移せ。
+
+> Found. They have seen one of the stock. Get it away under a lure before they shoot it.
+ja 見つかった。家畜の一体が見られた。撃たれる前に誘引で連れ去れ。
+
+> The riders have crossed the creek at the west ford, Doctor. They are going up the paths now.
+ja 騎兵が西の浅瀬で小川を渡りました、博士。今、小道を登っています。
+
+> Everything on this island walks from the middle out. We look in the middle.
+ja この島のものはみな、真ん中から外へ歩く。真ん中を探すぞ。
+
+> Fresh prints. Three toes, a dragged claw. This way.
+ja 新しい足跡だ。三本指に、引きずった爪。こっちだ。
+
+> There. You see it? Sugar and goats, the Doctor said.
+ja あそこだ。見えるか？砂糖とヤギ、と博士は言っていたな。
+
+> No. Not that one. Pieter, move them. Move the others.
+ja いや、あれではない。ピーテル、移せ。他のを移せ。
+
+> They have found half of them, Doctor. If they find many more, they will burn the pens and the house with them.
+ja 半分見つかりました、博士。もっと見つかれば、飼育場も屋敷も一緒に焼かれます。
+
+> The light is going. They will not search the forest in the dark.
+ja 日が暮れる。暗闇で森を捜索はしないだろう。
+
+> Night. The commission camps at the landing to leave at dawn. Fires, a guard, the goats penned by the boats.
+ja 夜。調査団は夜明けに発つため船着き場で野営する。焚き火、見張り、舟のそばの囲いにヤギ。
+
+> Doctor! One of the young is up. It smells the goats. It is going for the camp!
+ja 博士！幼体が一体起きました。ヤギの匂いを嗅いでいます。野営地へ向かっています！
+
+> A lure under its nose, right under it, or it will not turn. If it reaches those goats they will see everything.
+ja 誘引を鼻先へ、すぐ鼻先へだ。でないと向きを変えない。あのヤギに届いたら、全てを見られる。
+
+> Got it. Easy now. Back to the forest, slowly.
+ja 捕まえた。落ち着け。森へ戻れ、ゆっくりと。
+
+> It is back in the forest, Doctor. It is lying down.
+ja 森に戻りました、博士。横になっています。
+
+> The young one is among the goats. A sentry fires; the camp is up with torches; the forest is full of eyes.
+ja 幼体がヤギの群れの中にいる。歩哨が撃ち、野営地は松明を手に起き出し、森は目だらけになる。
+
+> Torches! Into the forest, all of you! Now we know where they are.
+ja 松明だ！全員森へ入れ！これで奴らの居場所が分かった。
+
+> They have found nearly all of them, Doctor. They are bringing the pitch for the pens.
+ja ほとんど全部見つかりました、博士。飼育場に撒く松脂を運んでいます。
+
+> Dawn. The commission walks down to its canoes.
+ja 夜明け。調査団がカヌーへ歩いていく。
+
+> We found what we found, Doctor. It will all be in my report, and in Rome.
+ja 見つけたものは見つけました、博士。全て私の報告書に書き、ローマにも届きます。
+
+> You did not breed them, Doctor. Nobody breeds a thing like that. Somebody made it, long ago, and it is still being made.
+ja あなたが繁殖させたのではありません、博士。あのようなものは誰にも繁殖させられない。誰かが遠い昔にそれを造り、それは今も造られ続けているのです。
+
+> Superstition. They evolved. Everything evolves.
+ja 迷信だ。あれらは進化したのだ。何もかも進化する。
+
+> Three parties, Desembargador: the west paths, the middle and the east. The riders take the fields. I follow the prints.
+ja 3隊です、判事殿：西の小道、中央、東。騎兵は畑を担当します。私は足跡を追います。
+
+> They sleep in the clearings in the day. Walk close, and have your muskets ready: a sleeping one sees you at three steps.
+ja あれらは昼間、空き地で眠っています。近くを歩き、マスケット銃を構えておきなさい。眠っている個体は3歩の距離であなたに気づきます。
+
+> Pale claw marks on the ground are fresh prints. They lead to the ones that walk.
+ja 地面の淡い爪跡は新しい足跡だ。歩いている個体へと続いている。
+
+> The Doctor asks me to dine. I will go, Valadares. Somebody must watch the man himself.
+ja 博士が食事に誘っている。行くとしよう、ヴァラダレス。誰かがあの男自身を見張らねばならん。
+
+> Night. They will move in the dark: watch the camp and the goats.
+ja 夜だ。奴らは闇に紛れて動く：野営地とヤギを見張れ。
+
+> Enough. Burn the pens. Write it down, Desembargador: we found them.
+ja もうよい。飼育場を焼け。書き留めよ、判事殿：我々は見つけたと。
+
+> Dawn, and the canoes. We found too little. He will say we found nothing.
+ja 夜明けとカヌー。見つけたものが少なすぎた。彼は何も見つからなかったと言うだろう。
+
+> A specimen found. It wakes.
+ja 標本を発見。目を覚ます。
+
+> They left at dawn. The Desembargador wrote his report. Valadares wrote another.
+ja 彼らは夜明けに去った。判事は報告書を書いた。ヴァラダレスはもう一通書いた。
+
+> They found nothing. Nothing. I stood at the landing and waved my hat.
+ja 何も見つからなかった。何ひとつ。私は船着き場に立って帽子を振ってやった。
+
+> They found some, and burned what they found. The rest lay in the forest and did not move.
+ja いくらかは見つかり、見つかったものは焼かれた。残りは森に潜み、動かなかった。
+
+> They found most of them. I watched the pens burn from the house. I kept what was left.
+ja ほとんどが見つかった。私は屋敷から囲いが燃えるのを見ていた。残ったものは手元に置いた。
+
+> And the Storm Sire flew over the canopy every evening after, and came back to the lure.
+ja それからというもの、嵐父獣は毎晩樹冠の上を飛び、誘引のもとへ戻ってきた。
+
+> He tells it as if he won. Valadares found enough on that island to know what it was, and he wrote it down.
+ja あの男はまるで勝ったかのように語る。ヴァラダレスはあの島で正体を知るに足るものを見つけ、それを書き記したのだ。
+
+> And Lindqvist still believes the thing evolved. The Church told him what it was. He did not listen then either.
+ja そしてリンドクヴィストは今もあれが進化したものだと信じている。教会はそれが何であるかを告げた。あの時も彼は耳を貸さなかった。
+
+> We burned the pens we found. The Doctor stood at the landing with his hat in his hand, and did not look at the smoke.
+ja 見つけた囲いは焼きました。博士は帽子を手に船着き場に立ち、煙のほうを見ようとしませんでした。
+
+> Lindqvist told me Valadares came away with nothing. Valadares' report is on my desk. It runs to forty pages.
+ja リンドクヴィストは、ヴァラダレスが何も得ずに帰ったと私に言った。ヴァラダレスの報告書は私の机の上にある。40ページに及ぶ。
+
+> We left at dawn with half a report. I knew they were there. I could smell them.
+ja 夜明けに、報告書を半分しか書けぬまま発った。奴らがそこにいるのは分かっていた。臭いがしたのだ。
+
+> The commission has found the stock. By Rome's order the pens are burned.
+ja 委員会が飼育個体を見つけた。ローマの命により、囲いは焼かれる。
+
+> My leg. Pieter, the lures. Keep them together.
+ja 脚が……。ピーテル、誘引を。まとめておけ。
+
+> Lindqvist's guards are Assembly men now, paid in sugar.
+ja リンドクヴィストの護衛は今や自由議会の男たちだ。報酬は砂糖で払われている。
+
+> Pieter did not come back from the mountain. Two keepers carry the lures.
+ja ピーテルは山から戻らなかった。二人の飼育係が誘引を運んでいる。
+
+> An island below Óbidos, the dry season 2772: the fazenda.
+ja オビドス下流の島、2772年の乾季：ファゼンダ（農園）。
+
+> The pens in the forest, and the lure.
+ja 森の中の囲いと、誘引。
+
+> The Crown's commission lands.
+ja 王冠の調査委員会が上陸する。
+
+> The Storm Sire over the canopy.
+ja 樹冠の上を飛ぶ嵐父獣。
+
+> The lower Amazon, the dry season 2772. You are Lindqvist's breeding stock on his island, and the people who keep it with the lures.
+ja アマゾン下流、2772年の乾季。あなたはリンドクヴィストの島の繁殖個体と、誘引を使ってそれを世話する人々です。
+
+> The creatures obey only near a lure. Walk them from the old pens into the deep forest before the Crown's commission lands, then keep them still and hidden until it leaves at dawn.
+ja 生き物は誘引の近くでしか従いません。王冠の調査委員会が上陸する前に、古い囲いから森の奥へ連れて行き、夜明けに委員会が去るまで静かに隠しておきましょう。
+
+> Nothing bites while the commission is on the island. If it finds three quarters of the stock, Rome's order is carried out.
+ja 委員会が島にいる間は、何も噛みつきません。飼育個体の4分の3が見つかると、ローマの命令が執行されます。
+
+> The lower Amazon, the dry season 2772. You are the Crown's commission: Duarte Valadares, Desembargador Fonseca and their musketeers, with Rome's order.
+ja アマゾン下流、2772年の乾季。あなたは王冠の調査委員会：ドゥアルテ・ヴァラダレス、フォンセカ控訴院判事とそのマスケット兵で、ローマの命令を携えています。
+
+> Search the island. Find the specimens Lindqvist hides in the forest and destroy half of them before your canoes leave at dawn. Valadares must live.
+ja 島を捜索せよ。リンドクヴィストが森に隠した標本を見つけ、夜明けにカヌーが出る前にその半数を始末すること。ヴァラダレスは生き延びねばならない。
+
+> The commission left at dawn. It found {found} of the {young_n} young; {unfound} were never found.
+ja 委員会は夜明けに去った。幼体{young_n}体のうち{found}体を見つけ、{unfound}体は見つからなかった。
+
+> The Storm Sire hatched on the island.
+ja 嵐父獣が島で孵化した。
+
+> The magistrate dined at the big house.
+ja 判事は屋敷で夕食をとった。
+
+> Found
+ja 発見
+
+> The commission found {found} specimens and destroyed {destroyed} by Rome's order.
+ja 委員会は標本を{found}体見つけ、ローマの命により{destroyed}体を始末した。
+
+> Not on the island: Lindqvist breeds only from his stock.
+ja この島にはない：リンドクヴィストは自分の飼育個体からしか繁殖させない。
+
+> NEW: THE STORM SIRE. A flying father: up, he flies and dives to bite; ROOTED beside the Mother he lands, and she lays the eggs of his line.
+ja 新登場：嵐父獣。空飛ぶ父獣：飛び立つと空を飛び、急降下して噛みつく。巣母の傍らで根付くと降り立ち、巣母がその系統の卵を産む。
+
+> NEW: THE HATCHLINGS. Pick them on the Mother's card while the Storm Sire is rooted by her: little flyers, two to an egg. They bite only flyers, but they see far over the forest.
+ja 新登場：幼翼竜。嵐父獣が巣母の傍らで根付いている間、巣母のカードで選択。卵1つから2体生まれる小さな飛行ユニット。飛行ユニットにしか噛みつかないが、森の上を遠くまで見渡せる。
+
+> The young Mother
+ja 若い巣母
+
+> A young Brood Mother of Lindqvist's stock, not yet grown: his breeding animal.
+ja リンドクヴィストの飼育個体の若い巣母。まだ成熟しておらず、彼の繁殖用の動物。
+
+> Keeper
+ja 飼育係
+
+> One of Lindqvist's keepers, a musket on his back and a brass lure on a chain.
+ja リンドクヴィストの飼育係の一人。背にはマスケット銃、鎖には真鍮の誘引。
+
+> Assembly guard
+ja 議会の護衛
+
+> A Free Assembly man hired to guard the fazenda after Paris: he asks no questions.
+ja パリ以後、ファゼンダの警護に雇われた自由議会の男。余計なことは聞かない。
+
+> The commission's magistrate, a judge of the Relação, with Rome's order.
+ja 委員会の判事。控訴院の裁判官で、ローマの命令を携えている。
+
+> Lindqvist's fazenda
+ja リンドクヴィストのファゼンダ
+
+> The island
+ja 島
+
+> Dry season 2772
+ja 2772年の乾季
+
+> Lindqvist breeds the specimens on an island below Óbidos, against Rome's verdict.
+ja リンドクヴィストはローマの裁定に背き、オビドス下流の島で標本を繁殖させている。
+
+> The commission searched the island and found nothing of what Lindqvist keeps.
+ja 委員会は島を捜索したが、リンドクヴィストが飼うものは何も見つからなかった。
+
+> The commission found some of Lindqvist's stock and burned it; the rest was never found.
+ja 委員会はリンドクヴィストの飼育個体の一部を見つけて焼いた。残りは見つからなかった。
+
+> The commission found most of Lindqvist's stock and burned the pens.
+ja 委員会はリンドクヴィストの飼育個体のほとんどを見つけ、囲いを焼いた。
+
+> Young never found on the island: %s.
+ja 島で見つからなかった幼体：%s。
+
+> A Storm Sire hatched on the island: the first bred by a man.
+ja 嵐父獣が島で孵化した：人の手で繁殖された最初の一体。
+
+> Valadares' commission destroyed half of Lindqvist's stock.
+ja ヴァラダレスの委員会がリンドクヴィストの飼育個体の半数を始末した。
+
+> The Fazenda's Study
+ja ファゼンダの書斎
+
+> Lindqvist's study in the big house on the island: jars, the stud book, a window on the forest where the pens are.
+ja 島の屋敷にあるリンドクヴィストの書斎：標本瓶、血統台帳、囲いのある森を望む窓。
+
+> The fazenda's study on the island below Óbidos: the stud book open on the desk, the forest dark in the window.
+ja オビドス下流の島にあるファゼンダの書斎：机の上に開かれた血統台帳、窓の外には暗い森。
+
+> The commission has gone down the river. I wrote the Storm Sire's hatching hour in the book myself.
+ja 委員会は川を下って去った。嵐父獣の孵化の時刻は、私自身が台帳に書き込んだ。
+
+> Rome calls it a monster. I call it a breed, the first of its line. Every breed needs patience and a good fence.
+ja ローマはあれを怪物と呼ぶ。私は品種と呼ぶ。その系統の最初の一体だ。どんな品種にも、忍耐と良い柵が要る。
+
+> Valadares said it was made, not born. A Crown man's superstition. Everything that lives was born.
+ja ヴァラダレスは、あれは造られたもので生まれたものではないと言った。王冠の人間の迷信だ。生きているものはすべて生まれたのだ。
+
+> They burned the pens they found. I count the ones that are left every morning. The stud book is thinner.
+ja 奴らは見つけた囲いを焼いた。私は毎朝残りを数える。血統台帳は薄くなった。
+
+> Valadares found half of them and burned them. He wrote that he could smell the rest.
+ja ヴァラダレスは半数を見つけて焼いた。残りは臭いで分かると書いていた。
+
+> The Storm Sire's hour is in the stud book in my hand. The Doctor checks it twice.
+ja 嵐父獣の孵化の時刻は、私の手にある血統台帳に記されている。博士は二度確かめる。
+
+> I paddled the commission down to Óbidos. The judge slept. Senhor Valadares did not.
+ja 俺は委員会をカヌーでオビドスまで送った。判事は眠っていた。ヴァラダレスの旦那は眠らなかった。
+
+> The cages stand empty in the store. The animals are on the island now, in the forest.
+ja 檻は倉庫で空のまま。動物たちは今、島の森の中にいる。
+
+> I searched his island for the Crown. I found enough to know, and not enough to end it.
+ja 私は王冠のために彼の島を捜索した。知るには十分なものを見つけたが、終わらせるには足りなかった。

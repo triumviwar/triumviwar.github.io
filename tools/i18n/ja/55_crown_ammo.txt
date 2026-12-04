@@ -1,0 +1,40 @@
+# Japanese for tools/i18n/55_crown_ammo.txt (see docs/more_languages.md)
+
+> ARM WITH POWDER
+ja 火薬を支給
+
+> Arm with powder (glowing = on)
+ja 火薬を支給（光っている＝オン）
+
+> On: Musketeers, Officers, Horsemen and Dragoons come out with the shots the powder in the bank pays for (1 powder a shot: 10 a Musketeer, 5 an Officer's pistol; less powder, fewer shots). Off: they come out with no shots and fight with bayonet or sabre until they refill at a Mill, Town Hall or Powder Wagon; the powder is kept for the guns, and this Barracks refills nobody.
+ja オン：マスケット兵、士官、騎兵、竜騎兵は、備蓄の火薬で賄える分の弾薬を持って出てきます（1発に火薬1：マスケット兵は10、士官の拳銃は5。火薬が少なければ弾も少なくなります）。オフ：弾なしで出てきて、火薬工場、市庁舎、火薬馬車で補充するまで銃剣やサーベルで戦います。火薬は砲のために温存され、この兵舎は誰にも補充しません。
+
+> Arm with powder off: recruits come out with no shots (bayonet or sabre); the powder is kept for the guns.
+ja 火薬の支給オフ：新兵は弾なしで出てきます（銃剣かサーベル）。火薬は砲のために温存されます。
+
+> Arm with powder on: recruits come out with the shots the bank pays for.
+ja 火薬の支給オン：新兵は備蓄で賄える分の弾薬を持って出てきます。
+
+> ammunition:
+ja 弾薬：
+
+> no ammunition (ARM WITH POWDER off)
+ja 弾薬なし（火薬の支給オフ）
+
+> no ammunition (no powder)
+ja 弾薬なし（火薬がない）
+
+> %d of %d shots (%d powder)
+ja %d / %d発（火薬%d）
+
+> %d powder for %d shots
+ja 火薬%dで%d発
+
+> NO AMMO
+ja 弾切れ
+
+> RELOADING
+ja 装填中
+
+> reloads on foot or at a Mill, Barracks, Hall or Wagon
+ja 徒歩で、または火薬工場・兵舎・本拠・馬車で装填

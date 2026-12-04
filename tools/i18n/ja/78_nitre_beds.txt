@@ -1,0 +1,13 @@
+# Japanese for tools/i18n/78_nitre_beds.txt (see docs/more_languages.md)
+
+> Nitre Beds
+ja 硝石床
+
+> A STUDY BUILDING (crown-powder-study, on only with the match switch powder:nitre). Beds of dung and earth that grow saltpetre: it turns gold into powder slowly by itself (3 gold a powder, 40 powder a minute), never as fast as a fresh Mill. It must stand by a Farm or a Horse Breeder and near a Town Hall; one per Town Hall. It rests while 400 powder are banked.
+ja 研究用の建物（crown-powder-study、試合スイッチ powder:nitre のときのみ）。糞と土の床で硝石を育てます：金をゆっくり自動で火薬に変えます（火薬1につき3金、毎分40火薬）。新しい火薬工場ほど速くはありません。農場か馬牧場のそばで、市庁舎の近くに建てる必要があります。市庁舎1つにつき1つ。火薬が400貯まっている間は休みます。
+
+> Turns gold into powder slowly (3 gold a powder, 40 a minute). By a Farm or Horse Breeder; one per Town Hall.
+ja 金をゆっくり火薬に変えます（火薬1につき3金、毎分40）。農場か馬牧場のそば。市庁舎1つにつき1つ。
+
+> Turns gold into powder slowly. By a Farm or Horse Breeder.
+ja 金をゆっくり火薬に変えます。農場か馬牧場のそば。

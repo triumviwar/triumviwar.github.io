@@ -1,0 +1,97 @@
+# Japanese for tools/i18n/21_brood_new.txt (see docs/more_languages.md)
+
+> Brood Mother
+ja 巣母
+
+> Rootmaw
+ja 根顎獣
+
+> Egg
+ja 卵
+
+> Food Pile
+ja 食料の山
+
+> THE BROOD (NEW, EXPERIMENT)
+ja 巣群（新・試験中）
+
+> The Brood (new, experiment)
+ja 巣群（新・試験中）
+
+> HAUL
+ja 運搬
+
+> Root
+ja 根付く
+
+> Uproot
+ja 根を抜く
+
+> Haul
+ja 運搬
+
+> No Brood Mother.
+ja 巣母がいません。
+
+> Not in the new Brood yet.
+ja 新しい巣群にはまだありません。
+
+> Needs the %s rooted beside the Brood Mother.
+ja 巣母のそばに%sが根付いている必要があります。
+
+> Only one %s at a time.
+ja %sは同時に1体だけです。
+
+> Need more supply: root more Mound Turtles.
+ja 補給が足りません：塚亀をもっと根付かせてください。
+
+> Mound Turtle
+ja 塚亀
+
+> Needs the Brood Mother.
+ja 巣母が必要です。
+
+> Too close to another Rootmaw's ground: their circles may not overlap.
+ja 他の根顎獣の地面に近すぎます：円は重なれません。
+
+> That Rootmaw must be rooted to be fed from.
+ja 食料を受け取るには、その根顎獣が根付いている必要があります。
+
+> An egg wasn't fertilised in time: it hatches as a grub (paid back the difference).
+ja 卵の受精が間に合いませんでした：幼虫として孵化します（差額は返還されます）。
+
+> The heart of the new Brood: if she dies, you lose. Only she lays eggs, walking or rooted: every unit hatches from them. Grubs bring her the food. ROOT her for armour and less damage, swamp around her and faster healing; rooted she cannot attack. GROW her (rooted) for more eggs and faster laying; fathers near her and Mound Turtles on new ground make her lay faster too.
+ja 新しい巣群の心臓：これが死ねばあなたの負けです。卵を産めるのはこれだけで、歩いていても根付いていても産めます：すべてのユニットは卵から孵ります。食料は幼虫が運んできます。根付かせると装甲が増え、受けるダメージが減り、周りが沼地になって回復も速まりますが、根付いている間は攻撃できません。（根付いた状態で）成長させると卵が増え、産卵が速くなります。父獣が近くにいることや、新しい地面に根付いた塚亀も産卵を速めます。
+
+> A swamp lizard that feeds the Brood. ROOT it on fresh ground on your swamp (3,000 food in a 8-tile circle; rooted circles may not overlap; the Brood Mother's swamp holds 3, a rooted Mound Turtle's 2): it drinks the ground and swells, and grubs carry the food from its flank to the Brood Mother (the farther from her, the richer: each trip pays more and it drinks faster). Rooted it has more armour. UPROOT spills its food as a pile (grubs still collect it; it rots); HAUL walks off with it, slow and fat (killed hauling, it bursts). It bites.
+ja 巣群を養う沼のトカゲ。自陣の沼地の新しい地面に根付かせます（8タイルの円に食料3,000。根付いた円同士は重なれません。巣母の沼地には3体、根付いた塚亀の沼地には2体まで）：地面を吸って膨らみ、幼虫がその脇腹から食料を巣母へ運びます（巣母から遠いほど豊か：1往復の稼ぎが増え、吸うのも速くなります）。根付くと装甲が増えます。根を抜くと食料が山としてこぼれ（幼虫は回収できますが腐ります）、運搬すると太って遅いまま食料ごと歩きます（運搬中に倒されると破裂します）。噛みつきます。
+
+> One of the Brood Mother's eggs. A warrior's egg waits for the father's breath (it turns red), then hatches.
+ja 巣母の卵の一つ。戦士の卵は父獣の息吹を待ち（赤くなります）、それから孵ります。
+
+> A huge swamp turtle, the Brood's expansion and its tank. ROOT it: it sinks into the mud, gives 12 supply and turns the ground round it to swamp (10 tiles), where Rootmaws can root, even far from home. Rooted on NEW GROUND (15 tiles or more from the Brood Mother and from other such turtles) it makes her lay 15% faster (up to 3). Rooted it is very hard to hurt and wide enough to close a ramp; it does not attack. Uprooted it walks slowly, gives no supply and no swamp. A weak bite.
+ja 巨大な沼の亀で、巣群の拡張拠点であり盾役。根付かせると泥に沈み、補給12を与え、周囲（10タイル）を沼地に変えます。そこには本拠から遠くても根顎獣が根付けます。新しい地面（巣母とほかのそうした亀から15タイル以上）に根付くと、巣母の産卵が15%速くなります（最大3体）。根付くと非常に傷つきにくく、坂道をふさげるほど幅があります。攻撃はしません。根を抜くとゆっくり歩き、補給も沼地も与えません。弱い噛みつき。
+
+> Food spilled by a Rootmaw. Grubs carry it to the Brood Mother; it rots slowly.
+ja 根顎獣がこぼした食料。幼虫が巣母へ運びます。ゆっくり腐ります。
+
+> She is growing: no eggs meanwhile.
+ja 成長中：その間は産卵しません。
+
+> She must be rooted to grow.
+ja 成長するには根付いている必要があります。
+
+> She is fully grown.
+ja 完全に成長しています。
+
+> She is growing.
+ja 成長中です。
+
+> The Brood Mother got up: her growing stopped (paid back).
+ja 巣母が起き上がりました：成長は中断されました（返還済み）。
+
+> The Brood Mother has grown (stage %d): up to %d eggs, laying faster.
+ja 巣母が成長しました（第%d段階）：卵は最大%d個、産卵が速くなります。
+
+> GROW
+ja 成長

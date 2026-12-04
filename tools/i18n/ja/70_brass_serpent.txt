@@ -1,0 +1,133 @@
+# Japanese for tools/i18n/70_brass_serpent.txt (see docs/more_languages.md)
+
+> Brass Serpent
+ja 真鍮大蛇
+
+> Small Gear
+ja 小歯車
+
+> Big Gear
+ja 大歯車
+
+> A long serpent of linked brass gears with a biting head. Its gears are its body: few or small gears make it fast, with quick, light bites and little health; many or big gears make it tougher and its bites heavier, but slower. Damage breaks gears off its tail (shorter, faster, weaker; the broken gear lies as a wreck a Great Winder can sweep). The Heavy Works builds gears: COLLECT GEARS sends it back to pick them up, GROW has a Winder carry one out to it. Your Clockwork units standing on its body wind up as on the gear field; enemies crossing it are slowed. LINK two or more Serpents into a HYDRA (a head each, the gears pooled); UNLINK splits it. Made at the Heavy Works (once an Escapement works). Costs Tension.
+ja 噛みつく頭を持つ、連結した真鍮歯車の長い大蛇。歯車がその体です：歯車が少ないか小さいと速く、噛みつきは素早く軽く、体力は少なめ。多いか大きいと頑丈で噛みつきは重くなりますが、遅くなります。ダメージを受けると尾から歯車が外れます（短く、速く、弱くなり、外れた歯車は大ねじ巻きが掃き集められる残骸になります）。重工房が歯車を作ります：「回収」で大蛇を戻らせて拾わせ、「成長」でねじ巻きに1つ運ばせます。大蛇の体の上に立つ時計仕掛けのユニットは歯車の床と同様にゼンマイが巻かれ、上を横切る敵は遅くなります。2体以上の大蛇を「連結」でヒュドラにでき（頭はそれぞれ、歯車は共有）、「分離」で分かれます。重工房で製造（脱進機が稼働してから）。張力を消費。
+
+> A small brass gear for a Brass Serpent: +25 health, and it keeps the Serpent quick. Stored at the Heavy Works until a Serpent collects it or a Winder carries it out.
+ja 真鍮大蛇用の小さな真鍮歯車：体力+25、大蛇の素早さを保ちます。大蛇が回収するかねじ巻きが運び出すまで重工房に保管されます。
+
+> A big brass gear for a Brass Serpent: +55 health and heavier bites, but the Serpent gets slower. Stored at the Heavy Works until a Serpent collects it or a Winder carries it out. Costs Tension.
+ja 真鍮大蛇用の大きな真鍮歯車：体力+55、噛みつきが重くなりますが、大蛇は遅くなります。大蛇が回収するかねじ巻きが運び出すまで重工房に保管されます。張力を消費。
+
+> Gear serpent: more gears, tougher bites but slower. LINK makes a HYDRA.
+ja 歯車の大蛇：歯車が多いほど噛みつきは強く、動きは遅い。連結でヒュドラに。
+
+> A small gear for a Brass Serpent: health, and it stays quick.
+ja 真鍮大蛇用の小歯車：体力を増やし、速さを保つ。
+
+> A big gear for a Brass Serpent: more health and bite, but slower.
+ja 真鍮大蛇用の大歯車：体力と噛みつきを増やすが、遅くなる。
+
+> Makes Pendulums, Ballistas, Great Winders, Serpents and their gears.
+ja 振り子、バリスタ、大ねじ巻き、大蛇とその歯車を製造。
+
+> The yard of the heavy machines: under its gantry crane it assembles Pendulums, Spring Ballistas, Great Winders and Brass Serpents (and builds the Serpents' gears into its store), and you can watch each one rise in the bay. It sits on a BIG gear only (slow and strong: the heavy torque), and everything it makes costs Tension, so it needs a Mainspring anywhere in its gear network (Tension flows through every meshed ring), else it stands idle (NEEDS MAINSPRING). Needs a working Escapement.
+ja 重機の工廠：ガントリークレーンの下で振り子、バネ式バリスタ、大ねじ巻き、真鍮大蛇を組み立て（大蛇の歯車も作って保管し）、それぞれが格納庫で立ち上がる様子を見られます。大歯車の上にしか置けず（遅く強い：重いトルク）、作るものはすべて張力を消費するため、歯車網のどこかに主ゼンマイが必要です（張力は噛み合ったすべての輪を流れます）。なければ停止します（主ゼンマイが必要）。稼働中の脱進機が必要です。
+
+> COLLECT
+ja 回収
+
+> GROW
+ja 成長
+
+> LINK
+ja 連結
+
+> UNLINK
+ja 分離
+
+> Collect gears
+ja 歯車を回収
+
+> Grow
+ja 成長
+
+> Link into a Hydra
+ja ヒュドラに連結
+
+> Unlink
+ja 分離
+
+> The Serpent goes back to the nearest Heavy Works with gears in store and takes as many as fit (big ones first): more health and heavier bites, but slower. Right-click a Heavy Works to pick one.
+ja 大蛇は歯車を保管している最寄りの重工房へ戻り、収まるだけ受け取ります（大きいものから）：体力が増え噛みつきが重くなりますが、遅くなります。重工房を右クリックで選べます。
+
+> The nearest free Winder fetches a gear from a Heavy Works' store and carries it out to the Serpent, wherever it is. (A Winder's right-click on a Serpent at full health does the same.)
+ja 空いている最寄りのねじ巻きが重工房の保管庫から歯車を取り、大蛇がどこにいても運び出します。（体力が満タンの大蛇をねじ巻きで右クリックしても同じです。）
+
+> The selected Serpents crawl together and join into one HYDRA: one body, a head each (at most %d), the gears pooled; every head bites on its own. Right-click one of your Serpents with others selected to link them to it.
+ja 選択中の大蛇が集まり、1体のヒュドラになります：体は1つ、頭はそれぞれ（最大%d）、歯車は共有。各頭が個別に噛みつきます。他の大蛇を選択中に自分の大蛇を右クリックすると、その大蛇に連結します。
+
+> The Hydra splits back into Serpents of one head each, its gears shared out between them.
+ja ヒュドラは頭1つずつの大蛇に分かれ、歯車は分け合います。
+
+> %d small + %d big gears (of %d) · bites %d every %.1f s · speed %d
+ja 小%d + 大%d歯車（最大%d） · 噛みつき%d、%.1f秒ごと · 速度%d
+
+> HYDRA of %d heads: %d small + %d big gears (of %d) · each head bites %d every %.1f s · speed %d
+ja %d頭のヒュドラ：小%d + 大%d歯車（最大%d） · 各頭の噛みつき%d、%.1f秒ごと · 速度%d
+
+> Gear store: %d small, %d big (of %d).
+ja 歯車の保管：小%d、大%d（最大%d）。
+
+> The gear store is full (%d gears).
+ja 歯車の保管庫は満杯です（%d個）。
+
+> It has all the gears it can carry (%d).
+ja 運べる歯車はすべて持っています（%d個）。
+
+> Not enough supply for another gear.
+ja 歯車を増やす補給が足りません。
+
+> No Heavy Works has gears in store.
+ja 歯車を保管している重工房がありません。
+
+> No free Winder to carry a gear.
+ja 歯車を運べる空いたねじ巻きがいません。
+
+> Pick two or more Brass Serpents to link.
+ja 連結する真鍮大蛇を2体以上選んでください。
+
+> A Hydra has at most %d heads.
+ja ヒュドラの頭は最大%dです。
+
+> HYDRA: %d heads
+ja ヒュドラ：%d頭
+
+> -1 gear
+ja -1歯車
+
+> -%d gears
+ja -%d歯車
+
+> +1 gear
+ja +1歯車
+
+> +%d gears
+ja +%d歯車
+
+> no gears taken
+ja 歯車なし
+
+> +1 small gear
+ja +1小歯車
+
+> +1 big gear
+ja +1大歯車
+
+> %s builds a Brass Serpent at its Heavy Works.
+ja %sは重工房で真鍮大蛇を作ります。
+
+> %s's Winder carries a gear out to its Brass Serpent.
+ja %sのねじ巻きが真鍮大蛇へ歯車を運び出します。
+
+> %s links two Brass Serpents into a Hydra!
+ja %sが2体の真鍮大蛇をヒュドラに連結！

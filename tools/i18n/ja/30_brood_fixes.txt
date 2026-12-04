@@ -1,0 +1,7 @@
+# Japanese for tools/i18n/30_brood_fixes.txt (see docs/more_languages.md)
+
+> The selected creatures walk to the Brood Mother and she devours them: spoils for each (a Raptor 15, a grub 10), and eggs back by the egg: the young of one egg together give one egg (a Brute or a grub one each), at once if her clutch has room. A grub hands over what it carries first; one on its way to turn into something can't be offered.
+ja 選択した生物が巣母のもとへ歩き、巣母がそれを食べます：それぞれ屍肉（ラプター15、幼虫10）になり、卵単位で卵が戻ります。同じ卵の子が揃えば卵1つ（ブルートや幼虫は1体で1つ）、巣母の卵に空きがあればすぐに戻ります。幼虫は運んでいる物を先に渡します。何かに変態しに向かっている幼虫は差し出せません。
+
+> Spoils: grubs on HARVEST wrap the fallen, friend or foe, and carry them to the Mother (4 spoils for each point of a body's supply, plus 2 for each kill it made, up to 100; each harvest also gives her 1 veterancy: +1% laying, up to +50%); SACRIFICE (C) sends the selected creatures, grubs too, to her to be devoured: spoils for each (a Raptor 15, a grub 10), and eggs back by the egg (the young of one egg together give one egg, a Brute or a grub one each), at once if her clutch has room. Spoils pay for her stage 3, the Venom and Storm Sires and the big creatures.
+ja 屍肉：収穫中の幼虫は倒れた者を敵味方問わず包み、巣母のもとへ運びます（死体の補給1につき屍肉4、その者が倒した数1につき2、最大100。収穫1回ごとに巣母は熟練度1を得ます：産卵+1%、最大+50%）。生贄（C）は選択した生物（幼虫も）を巣母のもとへ送って食べさせます：それぞれ屍肉（ラプター15、幼虫10）になり、卵単位で卵が戻ります（同じ卵の子が揃えば卵1つ、ブルートや幼虫は1体で1つ）。巣母の卵に空きがあればすぐに戻ります。屍肉は巣母の段階3、毒父獣と嵐父獣、大型の生物の代価になります。

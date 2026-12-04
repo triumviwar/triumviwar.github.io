@@ -1,0 +1,22 @@
+# Japanese for tools/i18n/13_ground.txt (see docs/more_languages.md)
+
+> ATTACK GROUND
+ja 地面攻撃
+
+> Attack ground
+ja 地面攻撃
+
+> Then click a spot on the ground (in the fog too), or hold and drag a line to share it out among them: they keep attacking it until you give another order. Bodies have health and rot, faster the longer they lie; hitting them speeds that up, and a body brought to 0 is torn up: the Brood can't harvest it, a Missionary can't raise it (yours too). Guns, mortars and Spore Mothers blast them; shooters shoot along the line; melee units and workers walk up and strike them (workers slowly).
+ja 続けて地面の一点をクリック（霧の中でも可）、または押したまま線を引くと全員に分担させます：別の命令を出すまで攻撃を続けます。死体には体力があって腐り、長く放置されるほど早く腐ります。攻撃すると腐敗が早まり、0になった死体は砕け散ります：巣群は回収できず、宣教師も蘇らせられません（自軍のものも）。大砲、臼砲、胞子母は吹き飛ばし、射撃ユニットは線に沿って撃ち、近接ユニットと労働ユニットは歩み寄って叩きます（労働ユニットは遅い）。
+
+> Tap the spot to attack, or drag a line to share out: they keep at it until another order
+ja 攻撃する地点をタップ、または線を引いて分担：別の命令まで続けます
+
+> Click the spot to attack, or drag a line to share out: they keep at it until another order
+ja 攻撃する地点をクリック、または線を引いて分担：別の命令まで続けます
+
+> None of them can attack the ground.
+ja 地面を攻撃できるユニットがいません。
+
+> +%s spoils
+ja 屍肉 +%s

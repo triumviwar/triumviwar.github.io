@@ -1,0 +1,118 @@
+# Japanese for tools/i18n/09_tier2.txt (see docs/more_languages.md)
+
+> Escapement
+ja 脱進機
+
+> The Clockwork's tech building: it unlocks the Springer and holds the Tension research (HIGH LEAP). It uses Tension, so its gear ring must mesh with a Mainspring's ring (right beside it; an idler between them counts), and it must stay linked to the gear field: else it stands idle (NEEDS MAINSPRING). Needs a Light Works.
+ja 時計仕掛けの技術建物：跳躍兵を解放し、張力の研究（大跳躍）を行います。張力を使うため、その歯車の輪は主ゼンマイの輪と噛み合い（すぐ隣。間の遊び歯車も可）、かつ歯車の場に連結している必要があります。そうでなければ停止します（主ゼンマイが必要）。軽工房が必要です。
+
+> Springer
+ja 跳躍兵
+
+> A jack-in-the-box on a coil spring: it hops about and shoots spinning screws from its drill arm, at the ground and up at flyers. JUMP: a short crouch, then a leap of up to 5 tiles (10 s to wind the spring again); flat or down any time, UP onto high ground once HIGH LEAP is researched and you can see the spot. It cannot shoot in the air. Costs Tension. Made at the Light Works once an Escapement works.
+ja コイルバネに乗ったびっくり箱：跳ね回り、ドリルの腕から回転するねじを地上にも飛行ユニットにも撃ちます。跳躍：短くかがんでから最大5タイルの跳躍（バネを巻き直すのに10秒）。平地や下へはいつでも、大跳躍を研究すれば見えている高台にも上がれます。空中では撃てません。張力が必要。脱進機が稼働していれば軽工房で製造できます。
+
+> High Leap
+ja 大跳躍
+
+> HIGH LEAP
+ja 大跳躍
+
+> A stiffer spring: every Springer can JUMP UP onto high ground too (only where you can see).
+ja より硬いバネ：すべての跳躍兵が高台にも跳び上がれます（見えている場所のみ）。
+
+> Winds TENSION, the Clockwork's second resource: a little by itself, more for every Winder cranking it (up to 3). Must stay linked to the gear field. Tension pays for the Springer and the Escapement's research; a building that uses Tension (the Escapement) must mesh its ring with a Mainspring's.
+ja 時計仕掛けの第2の資源、張力を巻き上げます：単独で少し、巻くねじ巻き1人ごとに増えます（最大3人）。歯車の場に連結している必要があります。張力は跳躍兵と脱進機の研究に使います。張力を使う建物（脱進機）は主ゼンマイの輪と噛み合わせる必要があります。
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring that meshes with the gear field. It pays for the strong things: the Springer and the Escapement's research. A building that uses Tension (the Escapement) must mesh its ring with a Mainspring's.
+ja 時計仕掛けの第2の資源。歯車の場と噛み合う主ゼンマイをねじ巻きが巻いて得ます。強力なものの支払いに使います：跳躍兵と脱進機の研究。張力を使う建物（脱進機）は主ゼンマイの輪と噛み合わせる必要があります。
+
+> NEEDS MAINSPRING
+ja 主ゼンマイが必要
+
+> MESHES MAINSPRING
+ja 主ゼンマイと噛合
+
+> Its ring meshes with no Mainspring: it will stand idle. Place it right beside a Mainspring.
+ja 輪がどの主ゼンマイとも噛み合わないため停止します。主ゼンマイのすぐ隣に置いてください。
+
+> Not enough Tension: it needs %d. Winders cranking a Mainspring wind more.
+ja 張力が足りません：%d必要です。主ゼンマイを巻くねじ巻きが増やします。
+
+> Needs an Escapement first.
+ja 先に脱進機が必要です。
+
+> The Escapement stands idle: mesh its gear ring with a Mainspring's.
+ja 脱進機が停止中：歯車の輪を主ゼンマイの輪と噛み合わせてください。
+
+> The Escapement is unlinked: its gear ring must mesh with the gear field.
+ja 脱進機が未連結：歯車の輪を歯車の場と噛み合わせる必要があります。
+
+> Only a Springer can JUMP.
+ja 跳躍できるのは跳躍兵だけです。
+
+> It is already jumping.
+ja すでに跳躍中です。
+
+> The spring is still winding back: JUMP in %d s.
+ja バネを巻き直し中：あと%d秒で跳躍可能。
+
+> It has run down: wind it up first.
+ja ゼンマイ切れです：先に巻き上げてください。
+
+> Jumping UP onto high ground needs HIGH LEAP: research it at the Escapement.
+ja 高台へ跳び上がるには大跳躍が必要です：脱進機で研究してください。
+
+> No room to land there.
+ja そこには着地する余地がありません。
+
+> A Springer can only jump up where you can see.
+ja 跳躍兵が跳び上がれるのは見えている場所だけです。
+
+> Too close to jump.
+ja 近すぎて跳べません。
+
+> JUMP
+ja 跳躍
+
+> Jump
+ja 跳躍
+
+> Tap where: after a short crouch the Springer leaps up to %d tiles along an arc (each Springer selected, to its own spot of the group). Flat ground and down a cliff any time; %s Not onto water, cliffs or buildings. It cannot shoot in the air; the spring winds back in %d s.
+ja 場所をタップ：短くかがんだ後、跳躍兵は弧を描いて最大%dタイル跳びます（選択した各跳躍兵がグループ内のそれぞれの地点へ）。平地と崖の下へはいつでも可能。%s 水、崖、建物の上には着地できません。空中では撃てず、バネは%d秒で巻き戻ります。
+
+> UP onto high ground too, where you can see (HIGH LEAP).
+ja 見えている高台にも上がれます（大跳躍）。
+
+> UP onto high ground once HIGH LEAP is researched at the Escapement (and only where you can see).
+ja 高台へは脱進機で大跳躍を研究すれば上がれます（見えている場所のみ）。
+
+> Tap where to JUMP (up to 5 tiles; up a cliff only with HIGH LEAP, where you can see)
+ja 跳躍先をタップ（最大5タイル。崖の上へは大跳躍があり見えている場所のみ）
+
+> Click where to JUMP (up to 5 tiles; up a cliff only with HIGH LEAP, where you can see)
+ja 跳躍先をクリック（最大5タイル。崖の上へは大跳躍があり見えている場所のみ）
+
+> NEEDS MAINSPRING: its ring meshes with no Mainspring, so it stands idle (no research, no Springers). Build a Mainspring right beside it.
+ja 主ゼンマイが必要：輪がどの主ゼンマイとも噛み合わないため停止中（研究も跳躍兵もなし）。すぐ隣に主ゼンマイを建ててください。
+
+> Working: its ring meshes with a Mainspring. Springers can be made at the Light Works%s.
+ja 稼働中：輪が主ゼンマイと噛み合っています。跳躍兵を軽工房で製造できます%s。
+
+> ; HIGH LEAP can be researched here
+ja 。ここで大跳躍を研究できます
+
+> In the air.
+ja 空中。
+
+> JUMP ready
+ja 跳躍可能
+
+> JUMP in %d s
+ja 跳躍まで%d秒
+
+> HIGH LEAP: it can jump up onto high ground it can see.
+ja 大跳躍：見えている高台へ跳び上がれます。
+
+> Flat and down only (HIGH LEAP at the Escapement: up too).
+ja 平地と下りのみ（脱進機で大跳躍：上りも可）。

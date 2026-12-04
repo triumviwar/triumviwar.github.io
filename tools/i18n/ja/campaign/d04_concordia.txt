@@ -1,0 +1,490 @@
+# Japanese for tools/i18n/campaign/d04_concordia.txt (see docs/more_languages.md)
+
+> A family's house
+ja 一家の家
+
+> The valley's church
+ja 谷の教会
+
+> TURNING BACK
+ja 追い返し中
+
+> TURNED BACK!
+ja 追い返した！
+
+> Raise the Clocktower over the mine's old shaft: send your Winders to its site. Everything in the city runs from it.
+ja 鉱山の古い竪坑の上に時計塔を建てよう：ねじ巻きを建設地へ送ります。街のすべてはここから動きます。
+
+> Raise the Clocktower: Winders to its site.
+ja 時計塔を建てる：ねじ巻きを建設地へ。
+
+> Build the Mainspring at its site beside the Escapement. It winds the Tension the Clock Aviary and its Swifts are made with.
+ja 脱進機の隣の建設地に主ゼンマイを建てよう。からくり鳥舎とそのアマツバメを作る張力を巻き上げます。
+
+> Build the Cog Press at its site north of the tower: it brings the cogs that pay for soldiers at the Light Works.
+ja 塔の北の建設地に歯車プレスを建てよう：軽工房で兵を作るための歯車をもたらします。
+
+> Build the CLOCK AVIARY at its site: the machines' birds fly from it.
+ja 建設地にからくり鳥舎を建てよう：機械の鳥はここから飛び立ちます。
+
+> Make two Swifts at the Clock Aviary: {swifts} of 2. Pick the Aviary and press SWIFT.
+ja からくり鳥舎でアマツバメを2羽作ろう：{swifts}/2。鳥舎を選んで「アマツバメ」を押します。
+
+> Map the three ways up to the plateau: {mapped} of 3. Fly a Swift over the cart road (west), the pine path (north-west) and the ranch track (south). The land stays dark, and whoever walks on it unseen, until a Swift has flown over it.
+ja 高原への3つの登り道を地図にしよう：{mapped}/3。荷車道（西）、松林の小道（北西）、牧場道（南）の上をアマツバメで飛びます。アマツバメが上を飛ぶまで、土地は暗いままで、そこを歩く者も見えません。
+
+> Map the three ways up: {mapped} of 3. Fly a Swift over each.
+ja 3つの登り道を地図にする：{mapped}/3。それぞれの上をアマツバメで飛ぶ。
+
+> The valley's captain rides up the cart road in {clock:captain}.
+ja 谷の隊長が荷車道を上ってくるまで{clock:captain}。
+
+> The valley's captain waits on the cart road below the west ramp to talk. Walk Meister Hollweg down to him and keep him there a moment: the council's speaker goes with him.
+ja 谷の隊長が西の坂の下の荷車道で話し合いを待っています。ホルヴェーク親方を彼のもとへ歩かせ、しばらくそこに留めましょう：評議会の代弁者が同行します。
+
+> The valley's men are on the plateau: drive them off. {raid_left} left.
+ja 谷の男たちが高原にいる：追い払え。残り{raid_left}。
+
+> The first quarter must stand: {houses} of {houses_n} houses.
+ja 最初の街区を守り抜く：{houses_n}軒中{houses}軒。
+
+> Meister Hollweg must live. Hurt, he falls back to the tower.
+ja ホルヴェーク親方は生き延びねばならない。負傷すると塔へ退く。
+
+> The valley's people come up the road with torches. Your machines will strike no man of the valley: TURN THEM BACK (stand fighters round one, none of the militia by him, a moment) and PUT OUT the fires (any of your men by a burning building). Turned back: {turned_back}.
+ja 谷の人々が松明を手に道を上ってきます。あなたの機械は谷の人間に決して手を上げません：追い返す（松明を持つ者の周りを戦闘ユニットで囲み、民兵がそばにいない状態をしばらく保つ）、そして火を消す（燃える建物のそばに味方を置く）。追い返した数：{turned_back}。
+
+> Turn the torch-bearers back (fighters round one) and put out fires. Turned back: {turned_back}.
+ja 松明を持つ者を追い返し（戦闘ユニットで囲む）、火を消す。追い返した数：{turned_back}。
+
+> The valley's temper: {temper} of {temper_top}. Every fire raises it, a burnt house twice; at the top the militia rides at once.
+ja 谷の怒り：{temper}/{temper_top}。火事が起きるたびに上がり、家が焼け落ちると2倍上がります。最大になると民兵が即座に攻めてきます。
+
+> The crates of 2767 lie in the mine's deepest gallery (north-east, behind the spoil heaps). Bring Meister Hollweg there and keep him there a while: only he knows the seal.
+ja 2767年の木箱は鉱山の最も深い坑道（北東、ボタ山の奥）にあります。ホルヴェーク親方をそこへ連れて行き、しばらく留めましょう：封印を知るのは彼だけです。
+
+> The valley's militia attacks at dawn, up all three ways. Hold the city until the attack breaks: {attack_left} of the attackers left.
+ja 谷の民兵が夜明けに3つの道すべてから攻めてきます。攻撃が崩れるまで街を守り抜こう：攻撃者残り{attack_left}。
+
+> Hold the city until the attack breaks: {attack_left} left.
+ja 攻撃が崩れるまで街を守る：残り{attack_left}。
+
+> The Clocktower must stand.
+ja 時計塔を守り抜く。
+
+> Burn the city's first quarter before it takes root: {houses} houses stand. Torches set them alight; muskets do the rest.
+ja 根を張る前に街の最初の街区を焼け：{houses}軒が建っている。松明で火をつけ、残りはマスケットに任せよ。
+
+> Or bring down the Clocktower, or Meister Hollweg himself.
+ja あるいは時計塔か、ホルヴェーク親方本人を倒せ。
+
+> The southern highlands of Brazil, 2773. Over an old mine Meister Hollweg founds Concórdia, a city that governs itself. The valley below fears it from the first day.
+ja ブラジル南部高原、2773年。古い鉱山の上に、ホルヴェーク親方が自らを治める街コンコルディアを築く。眼下の谷は、初日からそれを恐れている。
+
+> Meister Hollweg's guild and its families, founding a city on the southern highlands.
+ja ホルヴェーク親方のギルドとその家族。南部高原に街を築いている。
+
+> The Valley
+ja 谷
+
+> The colonists of the valley below: Captain Arruda's militia, the ranchers, the town and its priest.
+ja 眼下の谷の入植者たち：アルーダ大尉の民兵、牧場主、町とその司祭。
+
+> Citizen Morel
+ja 市民モレル
+
+> Captain Arruda
+ja アルーダ大尉
+
+> Padre Anselmo
+ja アンセルモ神父
+
+> He named it for concord. The valley named it otherwise.
+ja 彼はそれを和合と名づけた。谷は別の名で呼んだ。
+
+> Two years after he left my Crown, Hollweg bought a dead mine at the bottom of the world, and built a city on it that answered to nobody.
+ja わが王冠を去って2年後、ホルヴェークは世界の果てで廃鉱を買い、誰にも従わぬ街をその上に築いた。
+
+> A city that governs itself. A council of masters, every voice a wheel, and the wheels in time. That was the plan.
+ja 自らを治める街。親方たちの評議会、すべての声が一つの歯車となり、歯車は時を刻む。それが計画だった。
+
+> Rome had said those very words were a sin. I said them louder.
+ja ローマはまさにその言葉を罪だと言った。私はそれをさらに声高に言った。
+
+> A ship from Lisbon brought us a man I never thought I would need: Etienne Varenne, the Assembly's orator, whom the King had spared and sent away.
+ja リスボンからの船が、必要になるとは思いもしなかった男を運んできた。エティエンヌ・ヴァレンヌ、国王が赦して追放した議会の弁士だ。
+
+> A ship from Lisbon brought us one of the Assembly's men, Citizen Morel. Varenne was dead. Morel had not forgiven anyone for it.
+ja リスボンからの船が議会の男を一人運んできた。市民モレルだ。ヴァレンヌは死んでいた。モレルはそのことで誰も赦していなかった。
+
+> The tower first. Over the old shaft, where the ground is sound. Everything else turns round it.
+ja まず塔だ。古い竪坑の上、地盤が堅いところに。ほかのすべてはそれを中心に回る。
+
+> The tower's site is marked by the shaft, Meister. Send the Winders; four hands raise it quickly.
+ja 塔の建設地は竪坑で示されています、親方。ねじ巻きを送ってください。四人の手ならすぐに建ちます。
+
+> And look how little we know of this place. Everything off the plateau is dark to us: anyone could walk up those roads and we would not see him.
+ja それにしても、ここのことは何も分かっていない。高原の外はすべて暗い。誰があの道を上ってきても見えないだろう。
+
+> The tower stands. Now the spring, then the birds. I want this country mapped from the air, every road, before the first winter.
+ja 塔は建った。次はゼンマイ、それから鳥だ。最初の冬までに、この土地の道をすべて空から地図にしたい。
+
+> The tower's gears are turning, Meister. Keep the soldiers on the gear rings round our buildings: there they stay wound. Off the gears they run down in a minute or so.
+ja 塔の歯車が回っています、親方。兵士は建物の周りの歯車の輪の上に置いておいてください：そこならゼンマイが巻かれたままです。歯車を離れると1分ほどで切れます。
+
+> The Aviary runs on Tension, Meister, and Tension comes from the Mainspring. Its site is by the Escapement.
+ja 鳥舎は張力で動きます、親方。張力は主ゼンマイから来ます。その建設地は脱進機のそばです。
+
+> While the Aviary rises: the city has cogs for now, not for ever. The press north of the tower brings more, and the Light Works turns them into soldiers.
+ja 鳥舎が建つ間に：街の歯車は今はありますが、いつまでもではありません。塔の北のプレスがもっともたらし、軽工房がそれを兵士に変えます。
+
+> The spring is wound. Now the Aviary: its site is east of the tower. A Winder or two will raise it.
+ja ゼンマイが巻かれた。次は鳥舎だ。建設地は塔の東。ねじ巻きが一、二体いれば建つ。
+
+> The Aviary is up. Pick it and make Swifts. Little brass birds: they fight only other birds, but they see a long way.
+ja 鳥舎が建ちました。選んでアマツバメを作ってください。小さな真鍮の鳥です。ほかの鳥としか戦いませんが、遠くまで見えます。
+
+> Fly them down the three ways: the cart road west, the pine path north-west, the ranch track south. What a bird has seen, the guild knows.
+ja 3つの道に沿って飛ばしてください：西の荷車道、北西の松林の小道、南の牧場道。鳥が見たものは、ギルドの知るところとなります。
+
+> A way up is mapped.
+ja 登り道を1つ地図にした。
+
+> There. The whole country under one eye. Ulrich, have it copied onto the council's table.
+ja これでいい。この土地全体がひとつの目の下にある。ウルリヒ、評議会の卓に写しておいてくれ。
+
+> A city without a lord, Meister. I have heard this sermon before. I preached it, in Virginia and in Paris.
+ja 領主のいない街ですか、親方。その説教は前にも聞きました。私が説いたのです、ヴァージニアでもパリでも。
+
+> Yours was made of men, Varenne. Mine is made of wheels. Wheels keep time.
+ja 君のは人間でできていた、ヴァレンヌ。私のは歯車でできている。歯車は時を守る。
+
+> Paris burned keeping time. I watched it from a boat.
+ja パリは時を守りながら燃えました。私は船の上から見ていました。
+
+> No lord and no bishop. Good. Then let the valley learn it too, Meister, and quickly.
+ja 領主も司教もいない。結構。ならば谷にもそれを教えてやりましょう、親方。それも早く。
+
+> The valley can learn what it likes. We did not come here to teach.
+ja 谷が何を学ぼうと勝手だ。私たちは教えるために来たのではない。
+
+> Somewhere under us lie the two crates I sent from Nuremberg. They had lain on a quay in the jungle once, I learned later.
+ja 私たちの足元のどこかに、私がニュルンベルクから送った二つの木箱が眠っている。かつてジャングルの埠頭に置かれていたと、のちに知った。
+
+> No Heavy Works yet. I build it from memory, and memory is slow. The drawings are in Nuremberg, or in the Crown's hands.
+ja 重工房はまだない。記憶から作るのだが、記憶は遅い。図面はニュルンベルクにあるか、王冠の手の中だ。
+
+> Meister, the valley has seen our tents and our machines for days, and no tower up. They will not wait for us to be ready.
+ja 親方、谷は何日も前から私たちの天幕と機械を見ています。塔はまだ建っていません。彼らは私たちの準備を待ってはくれません。
+
+> A rider from the valley, Meister. Their captain, coming up the cart road.
+ja 谷から騎手です、親方。彼らの隊長が荷車道を上ってきます。
+
+> I am Bento Arruda, captain of the valley's militia. I will talk with the master of this place. Here, on the road. Not up there among those things.
+ja わしはベント・アルーダ、谷の民兵の隊長だ。ここの主と話がしたい。ここで、道の上でだ。あの化け物どもの間などではなくな。
+
+> He wants to talk, Meister. Walk down to him: the council's speaker will go with you. We will keep the machines back.
+ja 話をしたいそうです、親方。下りてお行きください。評議会の代弁者が同行します。機械は下がらせておきます。
+
+> My people say you raise the devil's own works up here. Clocks that walk. They say it was such things that ended the old world.
+ja うちの者たちは、あんたらがここで悪魔の仕事をこしらえていると言っている。歩く時計だ。古い世界を終わらせたのもそういうものだったとな。
+
+> They are tools, Captain. I have ordered them never to raise a hand against a man of your valley. Not one.
+ja あれは道具です、隊長。谷の人間には決して手を上げぬよう命じてあります。一人たりとも。
+
+> Captain, I have stood where you stand, at the head of frightened men. Go home. Nobody here wants your land.
+ja 隊長、私もあなたの立場に立ったことがあります。怯えた男たちの先頭に。お帰りなさい。ここにあなた方の土地を欲しがる者はいません。
+
+> Your priests have told you to fear us. Ask yourself who profits by your fear, Captain.
+ja あなた方の司祭は私たちを恐れよと言ったのでしょう。その恐れで誰が得をするのか、考えてみなさい、隊長。
+
+> I will take your word down the hill. I cannot promise they will believe it.
+ja あんたの言葉は丘の下へ持って帰る。信じるかどうかは約束できんがな。
+
+> The captain rides home without a blow struck.
+ja 隊長は一撃も交えずに帰っていく。
+
+> Nobody comes down to talk. So be it.
+ja 誰も話しに下りてこない。それならそれでいい。
+
+> Riders on the cart road, Meister, and muskets! The valley does not mean to talk.
+ja 荷車道に騎兵です、親方、それにマスケットも！谷は話す気などありません。
+
+> I hear horses on the dark roads, Meister, and I cannot see them. The Swifts!
+ja 暗い道に馬の音が聞こえます、親方。でも見えません。アマツバメを！
+
+> They have gone back down. Let them. Mend what they broke.
+ja 下りていった。行かせておけ。壊されたものを直せ。
+
+> The sun is going down over the valley, Meister. There are lights on the road. Many lights.
+ja 谷に日が沈みます、親方。道に灯りが見えます。たくさんの灯りが。
+
+> Night. The people of the valley come up the cart road with torches and scythes. No soldiers: farmers, drovers, their wives.
+ja 夜。谷の人々が松明と大鎌を手に荷車道を上ってくる。兵士ではない：農夫、牛追い、その妻たち。
+
+> Nobody strikes them. Do you hear me? Not one blow. I saw Rome burn. It will not start again here, and not by my machines.
+ja 誰も彼らを打つな。聞こえたか？一撃たりともだ。私はローマが燃えるのを見た。ここで再び始めさせはしない。私の機械によってなど、なおさらだ。
+
+> Then we stand in their way, Meister. Put fighters round a man with a torch and he will think better of it. Shields up: they throw stones.
+ja では私たちが行く手に立ちましょう、親方。松明を持った男の周りを戦闘員で囲めば、考え直すでしょう。盾を上げて：石を投げてきます。
+
+> A house is burning! Anyone, to the fire: a man of ours beside it puts it out.
+ja 家が燃えている！誰か、火のところへ：味方がそばにいれば消せる。
+
+> More torches on the road.
+ja 道にさらに松明が。
+
+> The last of them, and the angriest.
+ja 最後の者たち、いちばん怒っている連中だ。
+
+> Let the machines teach them, Meister. One lesson tonight saves a hundred later.
+ja 機械に教えさせればいいのです、親方。今夜の一度の教訓が、のちの百度を防ぎます。
+
+> No, Citizen. I have seen the end of that lesson.
+ja だめだ、市民。その教訓の結末を私は見た。
+
+> Hold, Meister. Hold. I have led crowds like this one. Leave them be and they go home to bed. Shoot one and you will have them for ten years.
+ja 待ってください、親方。待って。こういう群衆を率いたことがあります。放っておけば家に帰って寝ます。一人でも撃てば、十年は敵に回しますよ。
+
+> The fires are seen from the valley, Meister. Every one makes them angrier.
+ja 火は谷から見えています、親方。一つ燃えるたびに彼らの怒りが増します。
+
+> A priest comes up the road alone, in a black cassock, with a lantern.
+ja 黒い僧衣の司祭がひとり、角灯を手に道を上ってくる。
+
+> Enough! Is this how a Christian keeps the Sabbath, with a torch in his hand on a stranger's hill?
+ja もうよい！これがキリスト者の安息日の守り方か、見知らぬ者の丘で松明を手にして？
+
+> Home, all of you. If these men are wrong, God and the Church will judge them, not your torches.
+ja 皆、家に帰りなさい。この者たちが誤っているなら、裁くのは神と教会だ。あなた方の松明ではない。
+
+> The people of the valley lower their torches and go down the road behind their priest.
+ja 谷の人々は松明を下ろし、司祭のあとについて道を下っていく。
+
+> He sent them home with two sentences. My shields had been at it for an hour. I wrote down what he said.
+ja 彼は二言で彼らを家に帰した。私の盾は一時間もかかっていたのに。私は彼の言葉を書き留めた。
+
+> The valley sees the plateau burning. The bells ring in the town, and the militia saddles at once.
+ja 谷から高原が燃えるのが見える。町で鐘が鳴り、民兵はすぐに鞍をつける。
+
+> They are coming with muskets now. Into the tower's field, all of you. We hold.
+ja 今度はマスケットを持って来るぞ。皆、塔の歯車場へ。持ちこたえる。
+
+> A house of the first quarter has burned down.
+ja 最初の街区の家が一軒焼け落ちた。
+
+> Dawn over the highlands, grey and cold. No smoke rises from the valley's chimneys.
+ja 高原の夜明け、灰色で冷たい。谷の煙突からは煙ひとつ上がらない。
+
+> The crates. Before anything else today, I want to see the crates. Ulrich, the lantern.
+ja 木箱だ。今日は何よりもまず木箱を見たい。ウルリヒ、角灯を。
+
+> The deepest gallery is behind the spoil heaps, Meister, north-east. The seal will know your hand.
+ja いちばん深い坑道はボタ山の奥、北東です、親方。封印はあなたの手を覚えているでしょう。
+
+> The crates of 2767 are opened. Inside, the guild's best work of Nuremberg, packed in straw, perfect.
+ja 2767年の木箱が開かれた。中には藁に包まれた、ニュルンベルクのギルドの最高傑作が、完璧な姿で。
+
+> Two soldiers of a pattern I do not remember drawing. A Winder. And plates, so many plates. My best work. It must have been.
+ja 描いた覚えのない型の兵士が二体。ねじ巻きが一体。そして板、おびただしい板。私の最高傑作だ。そのはずだ。
+
+> The plates are lying across the gallery floor, Meister. I did not see anyone lay them.
+ja 板が坑道の床一面に並んでいます、親方。誰かが並べるのは見ていません。
+
+> They slid out of the straw. Leave them. They wind whatever stands on them: a gift.
+ja 藁から滑り出たのだ。そのままにしておけ。上に立つものは何でも巻き上げる：贈り物だ。
+
+> Jakob would have counted the teeth on those plates before he let them lie. But Jakob was in Fürth.
+ja ヤーコプなら、あの板を放っておく前に歯の数を数えただろう。だがヤーコプはフュルトにいた。
+
+> Meister! The militia, up all three roads at once! Riders on the ranch track!
+ja 親方！民兵です、3つの道すべてから一斉に！牧場道に騎兵が！
+
+> For the valley, and for God! Burn the tower!
+ja 谷のために、神のために！塔を焼け！
+
+> I gave them your word, clockmaker. After last night they would not hear it. Forgive me.
+ja あんたの言葉は伝えたよ、時計屋。だが昨夜のあとでは誰も聞かなかった。許してくれ。
+
+> These are soldiers. Defend the city. Shields to the front, the Winders behind.
+ja これは兵士だ。街を守れ。盾を前に、ねじ巻きは後ろに。
+
+> More of them out of the pines, by the north-west path.
+ja 北西の小道、松林からさらに来ます。
+
+> Back! Back down the hill! Enough have died for one morning.
+ja 退け！丘を下りろ！一朝にしては死にすぎた。
+
+> The militia breaks and goes down the hill. The city stands.
+ja 民兵は崩れて丘を下っていく。街は持ちこたえた。
+
+> Count our dead, Ulrich. And theirs.
+ja 死者を数えてくれ、ウルリヒ。こちらのも、向こうのも。
+
+> I am hit. Keep them off the tower, never mind me.
+ja やられた。塔に近づけるな、私にかまうな。
+
+> The Clocktower has fallen. Without it the city is a camp of tents again.
+ja 時計塔が倒れた。塔がなければ、街はまた天幕の野営地にすぎない。
+
+> Every house of the first quarter is ash. The families sleep in the tents, and some take the road to the coast.
+ja 最初の街区の家はすべて灰になった。家族は天幕で眠り、海岸へ向かう道を行く者もいる。
+
+> There it is, on our hill: the thing the old world died of. Burn their houses before they take root, or bring the tower down.
+ja あれだ、我らの丘の上に：古い世界を滅ぼしたものが。根を張る前に奴らの家を焼くか、塔を倒せ。
+
+> The Barracks in the town and the Horse Breeder at the ranches are ours. The people will go up the road tonight whatever we do.
+ja 町の兵舎と牧場の馬牧場は我らのものだ。何をしようと、今夜人々は道を上っていく。
+
+> By the first winter the city had a wall of timber, a council and a name. I sat at the head of the council table and called it concord.
+ja 最初の冬までに、街には木の城壁と評議会と名前ができた。私は評議会の卓の上座に座り、それを和合と呼んだ。
+
+> The valley's captain had taken my word down the hill, and for a while the valley kept to it.
+ja 谷の隊長は私の言葉を丘の下へ持ち帰り、しばらくの間、谷はそれを守った。
+
+> The valley never forgave us that dawn. Its people crossed themselves when our birds flew over.
+ja 谷はあの夜明けを決して許さなかった。私たちの鳥が上を飛ぶと、人々は十字を切った。
+
+> Varenne spoke for the city's people in the council. He was the only one of us who was afraid of it. I thought it was the habit of exile.
+ja ヴァレンヌは評議会で街の人々の代弁をした。私たちの中で、街を恐れていたのは彼だけだった。亡命生活の癖だろうと私は思っていた。
+
+> Morel spoke for the city's people in the council, and wanted the valley taught. I would not have it. That much I had learned in Rome.
+ja モレルは評議会で街の人々の代弁をし、谷に教訓を与えたがった。私は許さなかった。それくらいはローマで学んでいた。
+
+> I kept my machines off the valley's people that year. It never crossed my mind that I might need to keep them off my own.
+ja その年、私は機械を谷の人々から遠ざけておいた。自分の人々から遠ざける必要があるかもしれないとは、思いもしなかった。
+
+> The plates in that gallery were not his best work. They were the Perpetual's. He had sent them ahead himself, six years before.
+ja あの坑道の板は彼の最高傑作などではなかった。永久機関のものだ。6年前、それ自身が先に送っていたのだ。
+
+> He had left the pattern in Nuremberg. He had already sent it ahead.
+ja 彼は型をニュルンベルクに残してきた。だがそれはすでに先に送られていたのだ。
+
+> A priest of the valley stopped a crowd that night with two sentences. Hollweg wrote them down. He told me, at my fire, that he understood them twenty years later.
+ja その夜、谷の司祭が二言で群衆を止めた。ホルヴェークはそれを書き留めた。20年後にようやく意味が分かったと、私の暖炉の前で彼は語った。
+
+> The valley burned the city's first houses on its first night. That is not how it went. It stood, and grew.
+ja 谷は最初の夜に街の最初の家々を焼いた。そうはならなかった。街は持ちこたえ、大きくなったのだ。
+
+> We burned it before it took root. The bishop wrote to thank us. I did not sleep well, all the same.
+ja 根を張る前に焼いてやった。司教からは感謝の手紙が来た。それでも、よく眠れはしなかった。
+
+> The southern highlands, 2773. The old mine where the guild raises its tower.
+ja 南部高原、2773年。ギルドが塔を建てる古い鉱山。
+
+> The valley's fear: the road at night.
+ja 谷の恐れ：夜の道。
+
+> The crates of 2767.
+ja 2767年の木箱。
+
+> Concórdia.
+ja コンコルディア。
+
+> A ship from Lisbon, and a man the King had spared.
+ja リスボンからの船と、国王が赦した男。
+
+> The southern highlands of Brazil, 2773. Meister Hollweg's guild has bought an old mine and means to build a city over it: Concórdia, governed by its own council.
+ja ブラジル南部高原、2773年。ホルヴェーク親方のギルドは古い鉱山を買い、その上に街を築こうとしています：自らの評議会が治めるコンコルディアです。
+
+> Raise the Clocktower, build the CLOCK AVIARY and fly its Swifts over the three ways up: off the plateau the land is dark until a bird has seen it.
+ja 時計塔を建て、からくり鳥舎を建設し、アマツバメを3つの登り道の上に飛ばそう：高原の外は、鳥が見るまで暗いままです。
+
+> The valley below fears the machines. Its people will come at night: turn them back without a blow. Then open the crates of 2767, and hold the city at dawn.
+ja 眼下の谷は機械を恐れています。人々は夜にやって来ます：一撃も加えずに追い返しましょう。それから2767年の木箱を開け、夜明けに街を守り抜きます。
+
+> The southern highlands, 2773. You lead the valley's militia under Captain Arruda. Strangers with walking machines have taken the old mine on the hill.
+ja 南部高原、2773年。あなたはアルーダ大尉の率いる谷の民兵です。歩く機械を連れたよそ者たちが、丘の上の古い鉱山を奪いました。
+
+> Burn their first houses, bring down their tower, or bring down their master, before the city takes root.
+ja 街が根を張る前に、最初の家々を焼くか、塔を倒すか、その主を倒しましょう。
+
+> The city stands. {houses} of {houses_n} houses of the first quarter stand; {turned_back} of the valley's people were turned back without a blow.
+ja 街は持ちこたえた。最初の街区の家{houses_n}軒中{houses}軒が建っている。谷の人々{turned_back}人を一撃も加えずに追い返した。
+
+> The crates of 2767 were opened in the mine.
+ja 鉱山で2767年の木箱が開かれた。
+
+> Burned before it took root
+ja 根を張る前に焼かれた
+
+> The valley's militia drove the guild's city off the hill.
+ja 谷の民兵がギルドの街を丘から追い払った。
+
+> Concórdia's tower
+ja コンコルディアの塔
+
+> Hollweg is drawing the Heavy Works again from memory: not yet.
+ja ホルヴェークは重工房を記憶から描き直している：まだ使えない。
+
+> NEW: THE CLOCK AVIARY. A tall clock with little doors: the machines' birds fly from it. It needs a working Escapement, and runs on Tension: a Mainspring in its gear field.
+ja 新登場：からくり鳥舎。小さな扉のついた背の高い時計：機械の鳥はここから飛び立つ。稼働中の脱進機が必要で、張力で動く：歯車場に主ゼンマイを。
+
+> NEW: THE SWIFT. A fast brass bird made at the Clock Aviary. It fights only other flyers, but it sees far: here the land off the plateau stays dark until a Swift has flown over it.
+ja 新登場：アマツバメ。からくり鳥舎で作る素早い真鍮の鳥。ほかの飛行ユニットとしか戦わないが、遠くまで見える：ここでは、アマツバメが上を飛ぶまで高原の外は暗いまま。
+
+> A settler of the guild: one of the families who came from Fürth.
+ja ギルドの入植者：フュルトから来た家族の一人。
+
+> The Free Assembly's orator, spared at Paris and sent into exile: he came to Concórdia on a ship from Lisbon.
+ja 自由議会の弁士。パリで赦されて追放され、リスボンからの船でコンコルディアに来た。
+
+> A man of the Free Assembly who came to Concórdia after Varenne's death: he wants the valley taught.
+ja ヴァレンヌの死後コンコルディアに来た自由議会の男：谷に教訓を与えたがっている。
+
+> Captain of the valley's militia, a cattleman of the highlands.
+ja 谷の民兵の隊長。高原の牧畜業者。
+
+> A militiaman of the valley: a farmer with his musket.
+ja 谷の民兵：マスケットを持った農夫。
+
+> A rancher of the valley on his working horse.
+ja 仕事馬に乗った谷の牧場主。
+
+> A colonist of the valley: a farmer or a drover of the highlands.
+ja 谷の入植者：高原の農夫か牛追い。
+
+> A colonist of the valley with a torch and a fear of machines.
+ja 松明を持ち、機械を恐れる谷の入植者。
+
+> The valley's parish priest.
+ja 谷の教区司祭。
+
+> A Clock Soldier from the crates of 2767, of a pattern nobody remembers building.
+ja 2767年の木箱から出た時計兵。誰も作った覚えのない型。
+
+> Pattern of 2767
+ja 2767年型
+
+> Concórdia's Council Hall
+ja コンコルディアの評議会堂
+
+> The guild's free city on the southern highlands of Brazil. Hollweg sits at the head of its council.
+ja ブラジル南部高原にあるギルドの自由都市。ホルヴェークがその評議会の上座に座る。
+
+> Concórdia's council hall: the brass map on the council table, the guild's clock on the wall, the highlands through the windows.
+ja コンコルディアの評議会堂：評議会の卓の上の真鍮の地図、壁のギルドの時計、窓の外の高原。
+
+> The council meets at noon, when the tower strikes. Every master has a voice, and every voice a wheel.
+ja 評議会は塔が鳴る正午に開かれる。どの親方にも声があり、どの声も一つの歯車だ。
+
+> The plates in the gallery have reached the shaft. They wind the soldiers on them better than any Winder. A gift.
+ja 坑道の板が竪坑まで達した。上に立つ兵士をどのねじ巻きよりもよく巻き上げる。贈り物だ。
+
+> The valley burned the first quarter. We sleep in tents again, and the families talk of the coast.
+ja 谷が最初の街区を焼いた。私たちはまた天幕で眠り、家族は海岸の話をしている。
+
+> (The King: That is not how it went. The city stood, and grew.)
+ja （国王：そうはならなかった。街は持ちこたえ、大きくなったのだ。）
+
+> The travelling clock stands in the council hall now. It keeps the highlands' time; nobody remembers setting it.
+ja 旅の時計は今、評議会堂に置かれている。高原の時を刻んでいるが、誰も合わせた覚えがない。
+
+> A plate from the gallery's floor lies on the trestle. Its teeth fit nothing in the guild's books.
+ja 坑道の床から拾った板が一枚、架台の上にある。その歯はギルドの帳簿のどれにも合わない。
+
+> Forty years a Winder, and I have never seen plates lay themselves. The Meister says a gift. I wind the soldiers by hand all the same.
+ja ねじ巻き一筋40年、板が勝手に並ぶのなど見たことがない。親方は贈り物だと言う。それでも俺は兵士を手で巻く。
+
+> The Aviary's birds are out every morning. The valley crosses itself when they pass.
+ja 鳥舎の鳥は毎朝飛び立つ。鳥が通ると、谷の者は十字を切る。

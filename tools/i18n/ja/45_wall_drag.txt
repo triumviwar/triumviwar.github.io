@@ -1,0 +1,16 @@
+# Japanese for tools/i18n/45_wall_drag.txt (see docs/more_languages.md)
+
+> Click where the wall starts (drag: straight or diagonal)
+ja 壁の始点をクリック（ドラッグ：直線または斜め）
+
+> Click where it ends (Shift-click: a corner)
+ja 終点をクリック（Shift+クリック：曲がり角）
+
+> Shift-click: another corner; let go of Shift or click to lay it
+ja Shift+クリック：さらに曲がり角。Shiftを離すかクリックで設置
+
+> %d pieces: %d gold
+ja %d個：金%d
+
+> 1 piece: %d gold
+ja 1個：金%d

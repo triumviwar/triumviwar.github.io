@@ -1,0 +1,277 @@
+# Japanese for tools/i18n/84_tournament_room.txt (see docs/more_languages.md)
+
+> ENTRANTS
+ja 参加者
+
+> open seat
+ja 空席
+
+> Computers %d
+ja コンピューター %d
+
+> Teams of people have joined: remove them first, or keep the type.
+ja 人のチームが参加済みです：先に外すか、種類をそのままにしてください。
+
+> SETTING UP
+ja 準備中
+
+> The organiser is setting the tournament up. You see the room as it is; your own name and faction you can change.
+ja 主催者がトーナメントを準備中です。ルームの現状が見えます。自分の名前と陣営は変更できます。
+
+> Set the relay address on the ONLINE page first: until then nobody can join.
+ja 先に「オンライン」ページでリレーのアドレスを設定してください：それまで誰も参加できません。
+
+> The seats: who plays, open seats waiting for players, computers, closed seats. Move them up and down (or drag them) to change the seeding.
+ja 席：誰が戦うか、プレイヤーを待つ空席、コンピューター、閉じた席。上下に動かす（またはドラッグする）とシードが変わります。
+
+> How the tournament is played: kind, type, format, series, factions, seeding, check-in, time limit. The bracket follows every change.
+ja トーナメントの進め方：形式、種類、方式、シリーズ、陣営、シード、チェックイン、制限時間。変更のたびにトーナメント表が更新されます。
+
+> The map pool and how each game's map is chosen.
+ja マップのプールと、各試合のマップの決め方。
+
+> The bracket as it will be drawn, redrawn on every change.
+ja 組まれる予定のトーナメント表。変更のたびに描き直されます。
+
+> The bracket as it will be drawn if you start now. Open seats show as 'open seat'; once every seat is filled it is exactly the bracket START draws.
+ja 今開始した場合のトーナメント表。空席は「空席」と表示されます。全席が埋まれば、「開始」で組まれる表とまったく同じになります。
+
+> Swiss: round 1 is shown. Each later round pairs players with the same score, so it is drawn when the round before is over.
+ja スイス式：1回戦を表示しています。以降の回戦は同じ得点の者同士を組むため、前の回戦が終わってから組まれます。
+
+> The group stage is shown. The playoffs are drawn from the groups' tables when every group is over.
+ja グループステージを表示しています。プレーオフは全グループが終わってから順位表をもとに組まれます。
+
+> Random seeding: SHUFFLE (on ENTRANTS) draws again.
+ja ランダムシード：「参加者」の「シャッフル」で組み直します。
+
+> Drawn teams: the teams are drawn when you start; these are an example.
+ja 抽選チーム：チームは開始時に抽選されます。これは一例です。
+
+> %d people
+ja %d人
+
+> 1 person
+ja 1人
+
+> %d computers
+ja コンピューター%d体
+
+> 1 computer
+ja コンピューター1体
+
+> %d open
+ja 空き%d
+
+> %d closed
+ja 閉鎖%d
+
+> %d seats
+ja %d席
+
+> %d rounds
+ja %d回戦
+
+> %d matches
+ja %d試合
+
+> SEATS
+ja 席
+
+> Make it %d seats.
+ja %d席にする。
+
+> No open seat: add a seat first.
+ja 空席がありません：先に席を追加してください。
+
+> FILL WITH COMPUTERS
+ja CPUで埋める
+
+> REMOVE THE COMPUTERS
+ja CPUを外す
+
+> SHUFFLE
+ja シャッフル
+
+> Open seats wait for players: they join from TOURNAMENTS > JOIN with the code %s.
+ja 空席はプレイヤーを待っています：「トーナメント」>「参加」でコード%sを入力して参加します。
+
+> Keep this page open (or the game running) while they join: your game is the tournament's desk.
+ja 参加者が揃うまでこのページを開いたまま（またはゲームを起動したまま）にしてください：あなたのゲームがトーナメントの受付です。
+
+> Type a person's name in an open seat, or put a computer there. A person plays on this device or by your side; you enter the results.
+ja 空席に人の名前を入力するか、コンピューターを置きます。人はこの端末か隣で対戦し、結果はあなたが入力します。
+
+> Put computers in the seats (FILL WITH COMPUTERS fills them all), then start and watch or play every game quickly.
+ja 席にコンピューターを置き（「CPUで埋める」で全席）、開始して全試合を観戦するか、すばやく進めます。
+
+> A person against a computer plays the game on their own device; the computers' own games are played by the organiser.
+ja 人対コンピューターの試合は本人の端末でプレイします。コンピューター同士の試合は主催者がプレイします。
+
+> Drawn teams: every seat is one player; the teams of %d are drawn when the tournament starts.
+ja 抽選チーム：1席が1人です。%d人のチームは開始時に抽選されます。
+
+> Seeding by hand: the first seat filled is seed 1. Use the arrows or drag a seat to move it.
+ja 手動シード：最初に埋まった席がシード1です。矢印かドラッグで席を動かします。
+
+> Seeding by rating: the highest rating is seed 1. A computer's rating comes from its level; type a person's.
+ja レーティング順シード：最高レーティングがシード1です。コンピューターのレーティングはレベルで決まります。人のレーティングは入力してください。
+
+> The seat's number. With seeding by hand the filled seats in order are the seeds (seed 1 the first). Drag the seat to move it.
+ja 席の番号。手動シードでは埋まった席の順がシードです（最初がシード1）。ドラッグで席を動かします。
+
+> Closed
+ja 閉鎖
+
+> Open: waiting for a player
+ja 空き：プレイヤー待ち
+
+> Open
+ja 空き
+
+> A person's name (a team's name in a team tournament), then ADD or Enter.
+ja 人の名前（チーム戦ではチーム名）を入力し、「追加」かEnter。
+
+> Organiser
+ja 主催者
+
+> Organiser's team
+ja 主催者のチーム
+
+> The name shown in the bracket. Type and press Enter.
+ja トーナメント表に表示される名前。入力してEnterを押します。
+
+> (you)
+ja （あなた）
+
+> This entrant's rating for seeding by rating (the highest is seed 1).
+ja レーティング順シードに使うこの参加者のレーティング（最高がシード1）。
+
+> RATING
+ja レーティング
+
+> rating %d
+ja レーティング %d
+
+> KICK
+ja 追放
+
+> This player's name. Type and press Enter.
+ja このプレイヤーの名前。入力してEnterを押します。
+
+> %d more to join: players type the team's name, %s, when they join.
+ja あと%d人が参加できます：参加時にチーム名「%s」を入力します。
+
+> %d more players needed.
+ja あと%d人必要です。
+
+> The faction played (Random: a faction by the match's dice). In a team tournament, or with factions locked for the whole tournament, it is kept in every game.
+ja 使う陣営（ランダム：試合のさいころで陣営が決まります）。チーム戦、またはトーナメント全体で陣営が固定のときは、全試合で同じ陣営です。
+
+> The computer's plan: how it plays (its build and strategy).
+ja コンピューターのプラン：戦い方（ビルドと戦略）。
+
+> The computer's level, Easy to Brutal.
+ja コンピューターのレベル（易しい〜残酷）。
+
+> SWISS ROUNDS
+ja スイス式の回戦数
+
+> As many as it takes
+ja 必要なだけ
+
+> 3 rounds
+ja 3回戦
+
+> 4 rounds
+ja 4回戦
+
+> 5 rounds
+ja 5回戦
+
+> 6 rounds
+ja 6回戦
+
+> 7 rounds
+ja 7回戦
+
+> By hand (the seats' order)
+ja 手動（席の順）
+
+> By rating (highest first)
+ja レーティング順（高い順）
+
+> No map in the pool fits this tournament.
+ja このトーナメントに合うマップがプールにありません。
+
+> How many seats the tournament has. Open seats wait for players (online) or for you to fill them; a seat with someone in it is never taken away.
+ja トーナメントの席数。空席はプレイヤー（オンライン）か、あなたが埋めるのを待ちます。人が座っている席は消えません。
+
+> Put a computer player in the first open seat. Change its faction, plan and level in its seat.
+ja 最初の空席にコンピューターを置きます。陣営、プラン、レベルは席で変更できます。
+
+> Put a computer player in this seat.
+ja この席にコンピューターを置きます。
+
+> Close this seat: nobody can take it, and it is left out of the bracket.
+ja この席を閉じます：誰も座れず、トーナメント表からも外れます。
+
+> Open this seat again: a player can take it.
+ja この席を再び開けます：プレイヤーが座れます。
+
+> Move up one seat (a better seed).
+ja 1つ上の席へ（シードが上がります）。
+
+> Move down one seat (a worse seed).
+ja 1つ下の席へ（シードが下がります）。
+
+> Take this player out of the tournament. The seat opens again.
+ja このプレイヤーをトーナメントから外します。席は空きに戻ります。
+
+> Take this entrant out. The seat opens again.
+ja この参加者を外します。席は空きに戻ります。
+
+> Open a new tournament's room at once: its seats, its rules, its maps and its bracket side by side. Change anything in place, add computers, then start it.
+ja 新しいトーナメントのルームをすぐに開きます：席、ルール、マップ、トーナメント表が並びます。その場で何でも変更し、コンピューターを加えて開始できます。
+
+> Put a computer player in every open seat (their factions and plans mixed). Change any of them in its seat.
+ja すべての空席にコンピューターを置きます（陣営とプランは混ぜます）。どれも席で変更できます。
+
+> Take every computer player out. Their seats open again.
+ja コンピューターをすべて外します。席は空きに戻ります。
+
+> Put a team of computer players in the first open seat.
+ja 最初の空席にコンピューターのチームを置きます。
+
+> Draw the random seeding again: the bracket beside shows the new draw.
+ja ランダムシードを組み直します：横のトーナメント表に新しい組み合わせが出ます。
+
+> PLAY IT HERE
+ja ここでプレイ
+
+> Play this game on this device: the person against the computer. The result goes into the bracket by itself.
+ja この試合をこの端末でプレイします：人対コンピューター。結果は自動でトーナメント表に入ります。
+
+> The seats: who plays, open seats, computers, closed seats.
+ja 席：誰が戦うか、空席、コンピューター、閉じた席。
+
+> How many rounds a Swiss tournament plays. 'As many as it takes' is enough rounds to halve the field down to one (4 for 16 players).
+ja スイス式の回戦数。「必要なだけ」は参加者を半分ずつ1人まで絞れる回戦数です（16人なら4回）。
+
+> By hand: the seats' order is the seeding (the first filled seat is seed 1). Move a seat with its arrows, or drag it.
+ja 手動：席の順がシードです（最初に埋まった席がシード1）。矢印かドラッグで席を動かします。
+
+> By rating: the highest rating is seed 1. A computer's rating comes from its level (Easy 1000, Normal 1300, Hard 1600, Brutal 1900); type each person's in their seat (1500 until then).
+ja レーティング順：最高レーティングがシード1です。コンピューターのレーティングはレベルで決まります（易しい1000、普通1300、難しい1600、残酷1900）。人のレーティングは各席に入力してください（それまでは1500）。
+
+> A person against the computer: the game is played on this device and its result goes into the bracket by itself.
+ja 人対コンピューター：この端末でプレイし、結果は自動でトーナメント表に入ります。
+
+> A person against the computer: that person plays it on their own device.
+ja 人対コンピューター：その人が自分の端末でプレイします。
+
+> %s hosts the room %s: you join it from here, in your own seat (wait until the host is in it).
+ja %sがルーム%sをホストします：ここから自分の席で参加してください（ホストが入るまでお待ちください）。
+
+> No clear leader at the time limit: play the game again.
+ja 制限時間で明確な優勢なし：もう一度対戦してください。

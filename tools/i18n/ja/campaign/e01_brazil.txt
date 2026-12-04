@@ -1,0 +1,349 @@
+# Japanese for tools/i18n/campaign/e01_brazil.txt (see docs/more_languages.md)
+
+> The harbour fort
+ja 港の砦
+
+> The harbour's Barracks
+ja 港の兵舎
+
+> BRAZIL'S PEOPLE: bring them to the ships ({aboard} of {people_n} aboard). If fewer than two in five are aboard when the ships sail, the army has failed them.
+ja ブラジルの民：彼らを船まで送り届けること（{people_n}人中{aboard}人乗船）。船の出航時に乗船者が5人に2人未満なら、軍は彼らを見捨てたことになる。
+
+> People aboard: {aboard} of {people_n}.
+ja 乗船者：{people_n}人中{aboard}人。
+
+> The harbour fort at the port must stand: the ships load under its guns.
+ja 港の砦は持ちこたえねばならない：船はその砲の下で積み込みを行う。
+
+> THE FORD: hold the ford with the line and the guns. The outposts on the far side are falling back across it. The front breaks in {clock:front}.
+ja 浅瀬：戦列と砲で浅瀬を守ること。対岸の前哨が浅瀬を渡って後退してくる。前線崩壊まで{clock:front}。
+
+> Hold the ford: the front breaks in {clock:front}.
+ja 浅瀬を守れ：前線崩壊まで{clock:front}。
+
+> Cover the outposts' families as they come over the ford: {g1_in} of {g1_n} across.
+ja 浅瀬を渡ってくる前哨の家族を援護せよ：{g1_n}人中{g1_in}人が渡河。
+
+> THE COLUMN: the people walk to the coast by themselves, in three groups. Alone a group only walks; with your DRUMMER beside it (six tiles) it keeps the army's pace. Move him from group to group, and keep the line between them and the forest.
+ja 縦隊：民は3つの集団に分かれ、自力で海岸へ歩く。集団だけではただ歩くのみ。鼓手がそばにいれば（6タイル以内）軍の行軍速度に合わせる。鼓手を集団から集団へ動かし、戦列を彼らと森の間に保つこと。
+
+> Walk the Drummer beside a group: it keeps the army's pace.
+ja 鼓手を集団のそばで歩かせよ：その集団は軍の行軍速度に合わせる。
+
+> THE REARGUARD: they come down the road behind the column. Leave a few men and a gun at the back.
+ja 後衛：奴らが縦隊の後ろから道を下ってくる。最後尾に兵数人と砲1門を残すこと。
+
+> THE PASS: more of them are in the pass on the road ahead ({amb_left} left). The people stop before it: clear it and they go on. They will not wait for ever.
+ja 峠：前方の道の峠にさらに敵がいる（残り{amb_left}）。民はその手前で止まる：掃討すれば先へ進む。いつまでも待ってはくれない。
+
+> Clear the pass ahead: {amb_left} left.
+ja 前方の峠を掃討せよ：残り{amb_left}。
+
+> THE SHIPS sail in {clock:ships}. Hold the bluff before the quay; every group must be on the quay before then. The harbour's Barracks trains for you.
+ja 船は{clock:ships}後に出航する。岸壁前の崖を守ること。それまでにすべての集団が岸壁に着いていなければならない。港の兵舎があなたのために訓練を行う。
+
+> CATCH THEM ON THE ROAD: keep more than half of the people from the ships ({aboard} of {people_n} aboard so far), or break the harbour fort. More of yours come out every minute at the edge.
+ja 道中で捕らえよ：民の半数以上を船に乗せないこと（現在{people_n}人中{aboard}人乗船）、または港の砦を破壊すること。毎分、マップの端からあなたの軍勢がさらに現れる。
+
+> Keep half of them from the ships: {aboard} of {people_n} aboard.
+ja 半数を船に乗せるな：{people_n}人中{aboard}人乗船。
+
+> The ships sail in {clock:ships}.
+ja 船は{clock:ships}後に出航する。
+
+> Brazil After the Fires
+ja 戦火の後のブラジル
+
+> Brazil, 2781. The front fought second has grown past holding. General Ruggieri brings the colonists out to the ships.
+ja ブラジル、2781年。後回しにした前線はもはや手に負えないほど大きくなった。ルッジェーリ将軍は入植者たちを船へ連れ出す。
+
+> THE SOUTHERN ROAD: at the crossing the swarm was fought first, so the city had a year. Its machines come down the highlands.
+ja 南の道：分岐点では群れと先に戦った。そのため街は1年を得た。その機械が高地を下ってくる。
+
+> THE RIVER ROAD: at the crossing the city was fought first, so the swarm had a year. It comes down the rivers.
+ja 川の道：分岐点では街と先に戦った。そのため群れは1年を得た。群れが川を下ってくる。
+
+> General Ruggieri and the army of Brazil: the line, the riders, two guns, the Powder Wagon and a Drummer; the militia; three groups of Brazil's people.
+ja ルッジェーリ将軍とブラジル軍：戦列、騎兵、砲2門、火薬馬車、鼓手。民兵。そしてブラジルの民の3つの集団。
+
+> The Fire Fought Second
+ja 後回しにした火
+
+> What the army fought second at the crossing: the swarm on the river road, or the city's machines on the southern road.
+ja 分岐点で軍が後回しにした相手：川の道の群れ、または南の道の街の機械。
+
+> Brazil
+ja ブラジル
+
+> The Road
+ja 道
+
+> It left Brazil in our own ships, in crates with our seal on them. But first Brazil itself.
+ja それは我ら自身の船で、我らの封印が押された木箱に入ってブラジルを出ていった。だがまずはブラジルそのものだ。
+
+> At the São Francisco you chose which fire to fight first. The other one did not wait for us.
+ja サン・フランシスコ川で、そなたはどちらの火と先に戦うかを選んだ。もう一方は我らを待ってはくれなかった。
+
+> The city had a year behind its walls. Ruggieri wrote to me from the southern road.
+ja 街は城壁の内で1年を得た。ルッジェーリは南の道から余に書き送ってきた。
+
+> The swarm had a year on the rivers. Ruggieri wrote to me from the river road.
+ja 群れは川で1年を得た。ルッジェーリは川の道から余に書き送ってきた。
+
+> Brazil, 2781. I have commanded this army for eleven years. This was the first order I gave to go backwards.
+ja ブラジル、2781年。私はこの軍を11年指揮してきた。後退を命じたのは、これが初めてだった。
+
+> The machines came out of Concórdia in the spring. The valley's people had one road, down the highlands to Santos.
+ja 春、機械がコンコルディアから出てきた。谷の民には道が一つしかなかった。高地を下ってサントスへ向かう道だ。
+
+> The swarm came down the rivers with the flood. The river towns' people had one road, down the Amazon to Belém.
+ja 群れは洪水と共に川を下ってきた。川沿いの町の民には道が一つしかなかった。アマゾンを下ってベレンへ向かう道だ。
+
+> Ruggieri wrote this down as it happened. Here is how it would have gone if the road had been theirs.
+ja ルッジェーリはこれを起きるままに書き留めた。もし道が奴らのものになっていたら、こうなっていたであろう。
+
+> Brazil, 2781. A column of the Crown on the one road to the sea, with the people of a whole country walking in it.
+ja ブラジル、2781年。海へ向かう唯一の道を行く王冠の縦隊。その中を一国の民が歩いている。
+
+> We are a year too late for this country. We can still get its people to the ships.
+ja 我々はこの国には1年遅すぎた。だがその民を船へ届けることはまだできる。
+
+> Hold the ford with the line and the guns. The outposts on the far side are falling back across it with their families. There is no base here: the Powder Wagon refills the muskets.
+ja 戦列と砲で浅瀬を守れ。対岸の前哨が家族を連れて浅瀬を渡って後退してくる。ここに拠点はない：マスケット銃の弾は火薬馬車が補給する。
+
+> The outposts fall back toward the ford. Their families walk ahead of the soldiers.
+ja 前哨が浅瀬の方へ後退してくる。家族が兵士の前を歩いている。
+
+> General! The creek post is coming in. They are right behind us.
+ja 将軍！小川の哨所が引き上げてきます。奴らがすぐ後ろに！
+
+> General! The batteries are coming in. The machines are out of the gates behind them.
+ja 将軍！砲台が引き上げてきます。その後ろで機械が門から出てきました。
+
+> They come after the outposts' families. Send riders over the ford to cover them.
+ja 奴らが前哨の家族を追ってくる。浅瀬の向こうへ騎兵を送って援護せよ。
+
+> Volunteers, at the water. Let the women and the little ones through first.
+ja 志願兵、水際へ。女と子供を先に通せ。
+
+> The outposts' families are over the ford.
+ja 前哨の家族は浅瀬を渡りきった。
+
+> They come at the ford.
+ja 奴らが浅瀬に来る。
+
+> Canister. Let them come to the water.
+ja ぶどう弾。水際まで引きつけろ。
+
+> Fort Constantine's men are with you, General. We held one fort; we can walk one road.
+ja コンスタンティヌス砦の兵がお供します、将軍。砦を一つ守り抜いたのです。道一本くらい歩けます。
+
+> The Virginia Volunteers, General. My father's farm was saved by your guns. We owe you a road.
+ja ヴァージニア志願兵です、将軍。父の農場はあなたの砲に救われました。道一本の借りがあります。
+
+> Boy, keep the drum going. They walk to it better than they walk to me.
+ja 坊主、太鼓を止めるな。みんな俺の声より太鼓の方がよく歩く。
+
+> Father Tomasz left São Rafael's fields standing. Its people walk with us now, and they still sing at Vespers.
+ja トマシュ神父はサン・ラファエルの畑を焼かずに残しました。そこの民が今、我々と共に歩いています。晩課にはまだ歌っています。
+
+> São Rafael's fields were burned in '76. There is nobody from there left to walk with us.
+ja サン・ラファエルの畑は76年に焼かれました。共に歩く者はあそこにはもう一人も残っていません。
+
+> Some of their nests outlived the rains at Óbidos. Everything they laid since is on this river with us.
+ja オビドスの雨季を生き延びた巣がいくつかあった。それ以来産み落とされたものはすべて、我々と共にこの川にいる。
+
+> We only held Concórdia off last year. Its works never stopped. There are more of them than I left at its gates.
+ja 昨年はコンコルディアを食い止めただけでした。その工房は一度も止まりませんでした。門に残してきた時より数が増えています。
+
+> We blew its great spring last year. Whatever comes out of Concórdia now comes without its great engines.
+ja 昨年、大ゼンマイを爆破しました。今コンコルディアから出てくるものは、大きな機関なしで来ます。
+
+> The Barra's lower town burned in '78. What garrison is left came down with Nazaré's people.
+ja バーハの下町は78年に焼けました。残った守備隊はナザレの民と共に下ってきました。
+
+> The valley stood with you once against the machines, General. It walks with you now.
+ja 谷はかつて機械に対してあなたと共に立ちました、将軍。今はあなたと共に歩きます。
+
+> Most of the valley stayed in their houses. They did not believe the machines would come down. A few of us came.
+ja 谷の大半は家に残りました。機械が下りてくるとは信じなかったのです。来たのは我々わずかな者だけです。
+
+> The front breaks. Leave the ford: the people set out for the coast in three groups.
+ja 前線が崩れる。浅瀬を離れよ：民は3つの集団に分かれて海岸へ出発する。
+
+> That is enough. Guns limber up. Everybody walks.
+ja もう十分だ。砲を牽引せよ。全員歩け。
+
+> Alone a group of people only walks. Walk your Drummer beside a group and it keeps the army's pace. Move him from group to group.
+ja 民の集団だけではただ歩くのみ。鼓手を集団のそばで歩かせれば、軍の行軍速度に合わせる。鼓手を集団から集団へ動かすこと。
+
+> The drum sets the pace: the group beside it walks with the army.
+ja 太鼓が歩調を刻む：そばの集団は軍と共に歩く。
+
+> Without the drum the group falls back to a walk.
+ja 太鼓がなければ、集団はただの徒歩に戻る。
+
+> Keep the drum where the children are.
+ja 太鼓は子供たちのいる所に置け。
+
+> A raid out of the forest on the column. They go for the people.
+ja 森から縦隊への襲撃。奴らは民を狙っている。
+
+> Riders to the flank! Do not chase them into the trees.
+ja 騎兵は側面へ！木々の中まで追うな。
+
+> More come down the road behind the column.
+ja 縦隊の後ろから、さらに道を下ってくる。
+
+> A group reaches the port and goes down to the quay.
+ja 集団の一つが港に着き、岸壁へ下りていく。
+
+> One of the groups is gone. Nobody of it reached the ships.
+ja 集団の一つが失われた。誰一人船に着けなかった。
+
+> There are more of them in the pass on the road ahead. The people stop before it and wait until it is clear.
+ja 前方の道の峠にさらに敵がいる。民はその手前で止まり、掃討されるまで待つ。
+
+> Line, forward through the people. Clear the pass, or they walk into it.
+ja 戦列、民の間を抜けて前進。峠を掃討しろ、さもなくば民がそこへ歩き込む。
+
+> The pass is clear. The people go on through it.
+ja 峠は掃討された。民はそこを通って先へ進む。
+
+> The people will not wait any longer with the pursuit behind them. They go into the pass.
+ja 後ろに追っ手が迫り、民はもう待てない。峠へ入っていく。
+
+> The port. The ships lie off the quay. Hold the bluff before it until they sail; every group must be down on the quay by then.
+ja 港だ。船が岸壁の沖に停泊している。出航まで手前の崖を守れ。それまでにすべての集団が岸壁に下りていなければならない。
+
+> Guns on the bluff. The harbour's Barracks is ours: spend the treasury on men, it will not sail with us.
+ja 砲を崖へ。港の兵舎は我々のものだ：国庫を兵につぎ込め。どうせ一緒には船に乗らん。
+
+> They come at the bluff.
+ja 奴らが崖に来る。
+
+> Count them aboard. All of them. I want the number for the King, not a guess.
+ja 乗船者を数えろ。全員だ。陛下に届けるのは推測ではなく数字だ。
+
+> Every group still walking is aboard. The last boats wait for the army: hold the bluff a little longer.
+ja まだ歩いていた集団はすべて乗船した。最後のボートが軍を待っている：もう少し崖を守れ。
+
+> The ships sail. The army goes down to the boats last, the guns spiked on the bluff.
+ja 船が出航する。軍は最後にボートへ下り、崖の砲は火門をふさいで捨てる。
+
+> The harbour fort is broken. No ship can load under the fire on the quay.
+ja 港の砦が破壊された。岸壁への砲火の下では、どの船も積み込みができない。
+
+> The ships sail with too few aboard. Most of Brazil's people are still on the road.
+ja 乗船者が少なすぎるまま船が出航する。ブラジルの民の大半はまだ道の上だ。
+
+> It is nothing. Help me onto the gun carriage and keep walking.
+ja 何でもない。砲車に乗せてくれ、そして歩き続けろ。
+
+> Yours come out at the edge. The army holds the ford; its outposts are falling back across it with their families.
+ja あなたの軍勢がマップの端から現れる。軍は浅瀬を守っている。その前哨が家族を連れて浅瀬を渡って後退中。
+
+> When the front breaks the people walk to the ships in three groups. Catch them on the road.
+ja 前線が崩れると、民は3つの集団に分かれて船へ歩く。道中で捕らえよ。
+
+> More of yours come out at the edge.
+ja あなたの軍勢がさらにマップの端から現れる。
+
+> The front breaks. The column leaves the ford for the coast.
+ja 前線が崩れる。縦隊は浅瀬を離れ海岸へ向かう。
+
+> The first of them reach the port. The ships sail before long.
+ja 最初の者たちが港に着く。まもなく船が出航する。
+
+> The ships sail half empty. The people are still on the road.
+ja 船は半分空のまま出航する。民はまだ道の上だ。
+
+> The ships sail full. The road to the sea is empty.
+ja 船は満員で出航する。海への道には誰も残っていない。
+
+> We brought most of them out. I have the number in my hand: {aboard} of {people_n}.
+ja 我々は大半を連れ出した。数字はこの手にある：{people_n}人中{aboard}人。
+
+> We brought some of them out. The rest are on that road still. I wrote the number down: {aboard} of {people_n}.
+ja 我々は一部を連れ出した。残りはまだあの道の上にいる。数字は書き留めた：{people_n}人中{aboard}人。
+
+> We brought too few of them out. I will carry that number to my grave: {aboard} of {people_n}.
+ja 連れ出せたのはあまりに少なかった。この数字は墓まで持っていく：{people_n}人中{aboard}人。
+
+> From the deck the coast looked as it always had. Green to the water. You would not have known.
+ja 甲板から見た海岸は、いつもと変わらなかった。水際まで緑だった。誰にも分からなかっただろう。
+
+> That was Brazil. We had held it for three hundred years, and we left it in a season.
+ja それがブラジルだった。我らは300年それを保ち、ひと季節で手放した。
+
+> And by then it was already in the ships' holds, on its way to the rest of the world.
+ja そしてその時にはもう、それは船倉の中にあり、世界の他の地へ向かっていた。
+
+> That is not how it went. Ruggieri brought them to the ships. But I have kept this page.
+ja そうではなかった。ルッジェーリは彼らを船まで送り届けた。だが余はこの頁を取っておいた。
+
+> The ships sailed half empty, and the road to the sea stayed full.
+ja 船は半分空のまま出航し、海への道は人で埋まったままだった。
+
+> Rome, the present. The King at the war map.
+ja ローマ、現在。戦況図の前の国王。
+
+> The column to the coast, 2781.
+ja 海岸への縦隊、2781年。
+
+> The ford, the front breaking.
+ja 浅瀬、崩れゆく前線。
+
+> The last bluff over the harbour.
+ja 港を見下ろす最後の崖。
+
+> The ships at the quay.
+ja 岸壁の船。
+
+> Brazil, 2781. You are General Ruggieri and the army of Brazil: the line, the riders, two guns, a Powder Wagon and a Drummer. The front fought second at the crossing has grown past holding: bring the people out to the ships.
+ja ブラジル、2781年。あなたはルッジェーリ将軍とブラジル軍です：戦列、騎兵、砲2門、火薬馬車、鼓手。分岐点で後回しにした前線はもはや手に負えないほど大きくなった：民を船まで連れ出すこと。
+
+> First hold the ford while the outposts fall back. Then walk the people down the road to the port in three groups: a group keeps the army's pace with the Drummer beside it. Last, hold the bluff before the quay until the ships sail.
+ja まず前哨が後退する間、浅瀬を守る。次に民を3つの集団に分けて港への道を歩かせる：鼓手がそばにいる集団は軍の行軍速度に合わせる。最後に、船が出航するまで岸壁前の崖を守る。
+
+> At least two in five of the people must be aboard, and the harbour fort must stand.
+ja 民の少なくとも5人に2人が乗船し、港の砦が持ちこたえなければならない。
+
+> Brazil, 2781. You are what the army fought second at the crossing: the swarm on the river road, or the city's machines on the southern road.
+ja ブラジル、2781年。あなたは分岐点で軍が後回しにした相手です：川の道の群れ、または南の道の街の機械。
+
+> A column of the Crown walks the people of a whole country to the ships. Keep more than half of them from the ships, or break the harbour fort.
+ja 王冠の縦隊が一国の民を船まで歩かせている。その半数以上を船に乗せないか、港の砦を破壊せよ。
+
+> The Ships Sail
+ja 船は出る
+
+> {aboard} of Brazil's {people_n} people aboard.
+ja ブラジルの民{people_n}人中{aboard}人が乗船。
+
+> Most of them came out.
+ja 大半が脱出した。
+
+> Some of them came out.
+ja 一部が脱出した。
+
+> Too few came out.
+ja 脱出できたのはあまりに少なかった。
+
+> The Road Stays Full
+ja 道は人で埋まったまま
+
+> Only {aboard} of {people_n} reached the ships.
+ja 船に着いたのは{people_n}人中わずか{aboard}人。
+
+> Ruggieri brought most of Brazil's people to the ships. He sent me the number, not a guess.
+ja ルッジェーリはブラジルの民の大半を船まで送り届けた。彼は推測ではなく数字を送ってきた。
+
+> Ruggieri brought some of Brazil's people out. The rest are on that road still.
+ja ルッジェーリはブラジルの民の一部を連れ出した。残りはまだあの道の上にいる。
+
+> Ruggieri brought too few of Brazil's people out. He has not forgiven himself, and I have not asked him to.
+ja ルッジェーリが連れ出せたブラジルの民はあまりに少なかった。彼は自分を許しておらず、余も許せとは言っていない。
+
+> Aboard, off the coast of Brazil. The army is at sea with the people it could carry. The guns are spiked on the bluff.
+ja ブラジル沖、船上。軍は運べるだけの民と共に海にいる。崖の砲は火門をふさいで捨てた。

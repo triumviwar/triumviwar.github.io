@@ -1,0 +1,526 @@
+# Japanese for tools/i18n/campaign/d11_siege.txt (see docs/more_languages.md)
+
+> The earthworks
+ja 土塁
+
+> A gate of Concórdia
+ja コンコルディアの門
+
+> The wall's scaffolding (unfinished)
+ja 城壁の足場（未完成）
+
+> Concórdia's wall
+ja コンコルディアの城壁
+
+> The postern of the old quarter
+ja 旧市街の通用門
+
+> The siege park's magazine
+ja 攻城部隊の弾薬庫
+
+> The camp's barracks
+ja 野営地の兵舎
+
+> The camp's armoury
+ja 野営地の武器庫
+
+> The siege train's foundry
+ja 攻城砲隊の鋳造所
+
+> The camp's horse lines
+ja 野営地の馬繋ぎ場
+
+> The column's tents
+ja 部隊の天幕
+
+> The arsenal's tower
+ja 兵器庫の塔
+
+> The siege park's magazine (in the camp) must stand.
+ja 攻城部隊の弾薬庫（野営地内）を守り抜くこと。
+
+> THE LINES: your pioneers (the Labourers) dig the earthworks marked before the three gates. Select them and right-click a marked palisade. Then set the guns behind the earthworks.
+ja 包囲線：工兵（労働者）が三つの門の前に印のついた土塁を掘ります。工兵を選択し、印のついた木柵を右クリックしてください。それから大砲を土塁の後ろに据えます。
+
+> Dig the marked earthworks with the pioneers; guns behind them.
+ja 工兵で印の土塁を掘り、その後ろに大砲を置く。
+
+> The city comes out at nightfall: {clock:dusk}.
+ja 都市は日暮れに出撃してくる：{clock:dusk}。
+
+> At the camp's Armoury (north of the camp) research PREPARED CHARGES, then the GUNNER'S QUADRANT: your guns reload faster and reach farther.
+ja 野営地の武器庫（野営地の北）で早合、次に砲手象限儀を研究してください：大砲の装填が速くなり、射程が伸びます。
+
+> Armoury: research PREPARED CHARGES, then the QUADRANT.
+ja 武器庫：早合、次に象限儀を研究。
+
+> Keep Jakob alive: he hears the city's ticking. Nothing will bring him back if he falls.
+ja ヤーコプを生かしておくこと：彼には都市の時を刻む音が聞こえる。倒れたら、二度と戻らない。
+
+> Knock down a gate with the guns. The weak ones are marked (their stop-works were taken out).
+ja 大砲で門を一つ打ち壊せ。弱い門には印がある（停止装置が取り外されている）。
+
+> THE SORTIES: the city comes out of its gates at the batteries. Beat each sortie back and keep the guns. Sortie {sortie_n} of 3.
+ja 出撃：都市が門から砲台へ出撃してきます。出撃のたびに押し返し、大砲を守ってください。出撃{sortie_n}/3。
+
+> Beat back the sorties at the batteries ({sortie_n} of 3).
+ja 砲台への出撃を押し返す（{sortie_n}/3）。
+
+> Full day in {clock:dawn}.
+ja {clock:dawn}後に夜が明けきる。
+
+> THE MINE: bring at least two pioneers (Labourers) to the old mine's mouth in the north of the camp (pinged). They go down the galleries under the wall to the great spring's tower.
+ja 坑道：少なくとも2人の工兵（労働者）を野営地北の古い坑道の入口（ピン表示）へ連れて行ってください。彼らは坑道を通って城壁の下をくぐり、大ゼンマイの塔へ向かいます。
+
+> Two pioneers to the old mine's mouth (north of the camp).
+ja 工兵2人を古い坑道の入口へ（野営地の北）。
+
+> The pioneers are under the ground. Hold the mine's mouth: they reach the spring in {clock:mine}.
+ja 工兵は地下にいる。坑道の入口を守れ：{clock:mine}後に大ゼンマイに達する。
+
+> THE GREAT SORTIE: the city comes out with everything. Hold the camp and the siege park until dusk.
+ja 大出撃：都市が総力で出撃してきます。日暮れまで野営地と攻城部隊を守ってください。
+
+> Hold the camp and the park until dusk.
+ja 日暮れまで野営地と攻城部隊を守る。
+
+> Dusk in {clock:relief}.
+ja {clock:relief}後に日暮れ。
+
+> The city's diggers come up by the siege park in {clock:diggers}, with a mine: have men there.
+ja {clock:diggers}後に都市の坑夫が攻城部隊のそばに地雷を持って現れる：そこに兵を置け。
+
+> BREAK THE SIEGE: blow the siege park's magazine (in the Crown's camp, west), or bring down Father Ferrer, the old priest. Before the Crown's work is done.
+ja 包囲を破れ：攻城部隊の弾薬庫（西の王冠の野営地内）を爆破するか、老司祭フェレール神父を倒す。王冠の作業が終わる前に。
+
+> Blow the siege park's magazine or bring down Father Ferrer.
+ja 攻城部隊の弾薬庫を爆破するか、フェレール神父を倒す。
+
+> The southern highlands, 2780. The army's southern column lays siege to the city of gears. Father Ferrer comes with it as Rome's witness.
+ja 南部高地、2780年。軍の南部部隊が歯車の都市を包囲する。フェレール神父がローマの証人として同行する。
+
+> FRESH: the city fought first. Its wall is not finished and its army is out on the roads: a true siege.
+ja 早期：都市を先に戦った。城壁は未完成で、その軍は街道に出ている：まさしく包囲戦。
+
+> GROWN: the city waited a year. Its wall is finished, the bolt-throwers stand on it, owls fly over the camp.
+ja 成長後：都市は一年待った。城壁は完成し、その上には矢弾発射機が立ち、フクロウが野営地の上を飛ぶ。
+
+> The Southern Column
+ja 南部部隊
+
+> Father Ferrer, Jakob, General Ruggieri's siege train and the army's southern column on the plateau before Concórdia; the valley's militia.
+ja フェレール神父、ヤーコプ、ルッジェーリ将軍の攻城砲隊と、コンコルディア前の台地にいる軍の南部部隊。そして谷の民兵。
+
+> The City
+ja 都市
+
+> Concórdia: its wall, its works, its machines, and the great spring that drives them.
+ja コンコルディア：その城壁、工房、機械、そしてそれらを動かす大ゼンマイ。
+
+> Sergeant Ross
+ja ロス軍曹
+
+> The Siege Lines
+ja 包囲線
+
+> Father Ferrer was old by then. Rome sent him to the highlands anyway, to see the city of gears with his own eyes.
+ja フェレール神父はその頃にはもう老いていた。それでもローマは彼を高地へ遣わした。歯車の都市を自らの目で見させるために。
+
+> His report is on my desk still. Ferrer never wrote down a thing he had not seen with his own eyes.
+ja 彼の報告書は今も私の机の上にある。フェレールは自分の目で見ていないことを決して書かなかった。
+
+> Concórdia, 2780. The army's southern column came up onto the plateau in the dry winter. General Ruggieri had the guns. I had Rome's letter.
+ja コンコルディア、2780年。軍の南部部隊は乾いた冬に台地へ上ってきた。ルッジェーリ将軍には大砲があった。私にはローマの書状があった。
+
+> We had come early. The city had not finished its wall, and its machines were out on the southern roads.
+ja 私たちは早く着いた。都市は城壁を完成させておらず、機械たちは南の街道に出ていた。
+
+> We came a year late. The wall was finished, brass on timber, and the great bolt-throwers stood on it.
+ja 私たちは一年遅れて着いた。城壁は完成していた。木材に真鍮を張り、その上に大きな矢弾発射機が立っていた。
+
+> Jakob had come with me from Fürth, an old man now. He said he could hear the city ticking from the road.
+ja ヤーコプはフュルトから私と共に来ていた。今では老人だ。彼は街道から都市の時を刻む音が聞こえると言った。
+
+> Jakob was not with me. I had his log of Nuremberg, and I read it every night by the lantern.
+ja ヤーコプは私と一緒ではなかった。私には彼のニュルンベルクの記録があり、毎晩ランタンの灯りで読んだ。
+
+> The jungle front had held. The army came south with the river towns safe behind it.
+ja 密林の戦線は持ちこたえていた。川沿いの町々の安全を背に、軍は南へ来た。
+
+> The jungle front was thin when the army left it. Nobody spoke of it on the road south.
+ja 軍が離れたとき、密林の戦線は手薄だった。南への道中、誰もそれを口にしなかった。
+
+> Ferrer tells it from the lines. Here it is from inside the wall, where nobody wrote anything down.
+ja フェレールは包囲線から語る。ここでは城壁の内側から。そこでは誰も何も書き留めなかった。
+
+> The plateau is full of the Crown's tents. The city's works turn day and night. Nobody in the council says who gives the orders.
+ja 台地は王冠の天幕で埋め尽くされている。都市の工房は昼も夜も回っている。評議会の誰も、命令を下しているのが誰かを言わない。
+
+> Dig in, Father. Three batteries, one before each gate. Nobody walks up to that wall in daylight.
+ja 塹壕を掘ってください、神父。砲台を三つ、門ごとに一つ。昼間にあの城壁へ歩いて近づく者はいません。
+
+> THE LINES: your pioneers (the Labourers) dig the marked earthworks before the three gates. Select them and right-click a marked palisade. Then bring the guns up behind the earthworks.
+ja 包囲線：工兵（労働者）が三つの門の前に印のついた土塁を掘ります。工兵を選択し、印のついた木柵を右クリックしてください。それから大砲を土塁の後ろへ運びます。
+
+> The city's machines come out at nightfall. Get the lines dug before then.
+ja 都市の機械は日暮れに出てくる。それまでに包囲線を掘り終えろ。
+
+> The north gate and the south gate, Father. Their stop-works are gone. I hear them run on, a beat too fast. They will break first.
+ja 北の門と南の門です、神父。停止装置がありません。少し速すぎる拍で動き続けているのが聞こえます。あれが先に壊れます。
+
+> Jakob marked the two weak gates (pinged). Your guns knock them down sooner than the others.
+ja ヤーコプが弱い二つの門に印をつけた（ピン表示）。大砲はほかの門より早くそれらを打ち壊せる。
+
+> On the wall by the great spring stood an old man in a master's coat. He was watching our guns.
+ja 大ゼンマイのそばの城壁の上に、親方の上着を着た老人が立っていた。彼は我々の大砲を見ていた。
+
+> It is the Meister. He does not see us, Father. He is listening to the city.
+ja 親方です。私たちのことは見ていません、神父。都市の音を聞いているのです。
+
+> I asked to come, Father. I know the city's ways in. Let me show them, and then do with me what Rome asks.
+ja 私が来たいと申し出たのです、神父。都市への入り方を知っています。それをお見せしたら、あとはローマのお望みどおりになさってください。
+
+> Stand by me and say what you see. That is all Rome asks of you today.
+ja 私のそばに立ち、見たことを述べなさい。今日ローマがあなたに求めるのはそれだけだ。
+
+> The valley is here, Father. We fought that city the day it was founded. We will fight it now.
+ja 谷の者たちが来ました、神父。あの都市ができた日に、私たちは戦いました。今も戦います。
+
+> A few of the valley came, Father. The rest gave their word to the city once, and keep it.
+ja 谷からは少しだけ来ました、神父。ほかの者はかつて都市に誓いを立て、それを守っています。
+
+> A few machines come out of the north gate at the diggers.
+ja 北の門から機械が数体、坑夫たちに向かって出てくる。
+
+> Muskets forward! Cover the diggers!
+ja マスケット、前へ！坑夫を援護しろ！
+
+> Machines out of the south gate.
+ja 南の門から機械が出てくる。
+
+> Machines out of the west gate at the diggers.
+ja 西の門から機械が坑夫たちに向かって出てくる。
+
+> Brass owls over the camp: the city sees everything you do. Muskets at them.
+ja 野営地の上に真鍮のフクロウ：都市にはあなたの動きがすべて見えている。マスケットで撃て。
+
+> Father, the Armoury. Prepared charges, the powder bagged ready, and the gunner's quadrant. My guns will fire faster and farther.
+ja 神父、武器庫です。早合、つまりあらかじめ袋詰めした火薬と、砲手象限儀を。私の大砲はより速く、より遠くへ撃てるようになります。
+
+> The lines are dug. Set the guns behind the earthworks: at nightfall the city comes out.
+ja 包囲線は掘り終えた。大砲を土塁の後ろに据えよ：日暮れに都市が出てくる。
+
+> A convoy comes up the valley road with the army's pay: gold every half minute. The camp's Barracks trains Musketeers, its Foundry guns.
+ja 谷の街道を護送隊が軍の給金を運んでくる：30秒ごとに金。野営地の兵舎はマスケット兵を、鋳造所は大砲を訓練する。
+
+> THE BAND: the camp has a drum, a fife and the pipes. Stand the three together just behind the line: they are a BAND, and every soldier in their rings fights better. Keep them out of the fighting: they carry no weapon.
+ja 軍楽隊：野営地には太鼓、笛、バグパイプがあります。3人を戦列のすぐ後ろに一緒に立たせてください：彼らは軍楽隊となり、その輪の中のすべての兵の戦いぶりが良くなります。戦闘から離しておいてください：武器を持っていません。
+
+> These pipes played for Lord Fairleigh at the farm in Virginia. They will play under this wall.
+ja このバグパイプはヴァージニアの農場でフェアリー卿のために鳴った。この城壁の下でも鳴るだろう。
+
+> The fifer is Ned Hollins, the youngest of the Hollins boys of Virginia. He was a child at the farm. He grew up with the army.
+ja 笛手はネッド・ホリンズ、ヴァージニアのホリンズ家の末っ子だ。農場の頃は子供だった。軍とともに育った。
+
+> The fifer is an orphan of the burnt farm in Virginia. He grew up with the army and its fife.
+ja 笛手はヴァージニアの焼けた農場の孤児だ。軍とその笛とともに育った。
+
+> The machines are at the earthworks. Play a band SOLO now: on each musician's card, SOLO. The drum quickens, the fife loads faster, the pipes put weight behind the bayonet.
+ja 機械が土塁に来た。今こそ軍楽隊のソロを：各奏者のカードでソロ。太鼓は足を速め、笛は装填を速め、バグパイプは銃剣に力を込める。
+
+> Pipes up, lads! Give them the bayonet!
+ja バグパイプを鳴らせ、野郎ども！銃剣を食らわせてやれ！
+
+> The heaviest sortie of the night. Every solo now.
+ja 今夜最大の出撃だ。今こそすべてのソロを。
+
+> At the head of the great sortie: a serpent of brass gears as long as a wagon. Round shot and shells break gears off its tail: every gear lost makes it shorter and weaker.
+ja 大出撃の先頭に：荷馬車ほどの長さの真鍮歯車の大蛇。球形弾と榴弾は尾の歯車を砕く：歯車を失うごとに短く、弱くなる。
+
+> Hollweg had found its drawing in his own tower, three years before, in a hand he did not know. Now the city had built it.
+ja ホルヴェークは三年前、自分の塔でその設計図を見つけていた。見知らぬ筆跡だった。今、都市はそれを作り上げたのだ。
+
+> The Heavy Works sends out a BRASS SERPENT at the head of the sortie. It is yours: GROW it with gears from the Heavy Works.
+ja 重工房が出撃の先頭に真鍮大蛇を送り出す。それはあなたのものだ：重工房の歯車で成長させよ。
+
+> The guns have their prepared charges.
+ja 大砲に早合が行き渡った。
+
+> Night. The city comes out of its gates. THE SORTIES: beat each one back at the batteries.
+ja 夜。都市が門から出てくる。出撃：砲台で一つずつ押し返せ。
+
+> We heard them before we saw them: the ticking under the wall, then the gates.
+ja 姿を見る前に音が聞こえた：城壁の下で時を刻む音、それから門が開く音。
+
+> Brass owls out of the dark, and machines with chains at the west gate.
+ja 闇の中から真鍮のフクロウ、そして西の門には鎖を持った機械。
+
+> Dawn. Clock Soldiers out of the north and the south gates.
+ja 夜明け。北と南の門から時計兵。
+
+> The last sortie, the heaviest, out of the west gate: a Pendulum among them.
+ja 最後の、最大の出撃が西の門から：その中に振り子が一体。
+
+> Behind them, a bolt-thrower on its cog wheels. Its screw goes through one man into the next.
+ja その後ろに、歯車の車輪に乗った矢弾発射機。そのねじ矢は一人を貫いて次の者へ届く。
+
+> I read the log again by the lantern. The west gate: its stop-work was taken out, as at Nuremberg. I marked it for the guns.
+ja ランタンの明かりで記録をもう一度読みました。西門：その停止装置は外されていました、ニュルンベルクと同じように。砲撃の目標として印をつけておきました。
+
+> The postern by our old quarter is still ours, Father. It opens for you, and not for them.
+ja 我々の古い地区の脇にある通用門は、まだこちらのものです、神父様。あなたのためには開き、奴らのためには開きません。
+
+> A gate is down. The way into the city is open.
+ja 門が一つ落ちた。市内への道が開いた。
+
+> I'm hit, Father. It is nothing. I'll walk back.
+ja 撃たれました、神父様。何でもありません。歩いて戻ります。
+
+> Jakob has fallen.
+ja ヤーコプが倒れた。
+
+> Jakob had followed me from Fürth across an ocean. I buried him on the plateau, facing the city.
+ja ヤーコプはフュルトから海を越えて私についてきた。私は彼を台地に、街の方を向けて葬った。
+
+> The sorties are beaten back. The city shuts its gates.
+ja 出撃は撃退された。街は門を閉ざす。
+
+> The machines outside the wall stop waiting. They come at the camp: beat them back and the night is over.
+ja 城壁の外の機械はもう待たない。野営地に向かってくる：撃退すれば夜は終わる。
+
+> Full day. The city calls its machines back behind the wall.
+ja 夜が明けきった。街は機械を城壁の内へ呼び戻す。
+
+> THE MINE: bring at least two pioneers to the old mine's mouth in the north of the camp. They go down the old galleries, under the wall, to the great spring's tower.
+ja 坑道：少なくとも2人の工兵を野営地北の古い坑道の入口へ連れていくこと。彼らは古い坑道を通って城壁の下をくぐり、大ゼンマイの塔へ向かう。
+
+> The old adits, Father. I hear the spring down there, louder than up here. The galleries go right under its tower.
+ja 古い横坑です、神父様。下ではゼンマイの音がここより大きく聞こえます。坑道はちょうどその塔の真下を通っています。
+
+> I set the spring over the old shaft myself. The galleries run under it. Send your men down.
+ja あのゼンマイは私自身が古い立坑の上に据えた。坑道はその下を通っている。部下を下ろしなさい。
+
+> Jakob's log had the mine's plan, copied at Fürth from the guild's own papers. The galleries ran under the spring.
+ja ヤーコプの記録には坑道の図面があった。フュルトでギルド自身の書類から写したものだ。坑道はゼンマイの下を通っていた。
+
+> Your pioneers have all fallen. Three more come up from the baggage at the camp.
+ja 工兵が全員倒れた。野営地の輜重から新たに3人が上がってくる。
+
+> The city will not wait for you: its machines come out at the camp. Send the pioneers down the old mine.
+ja 街は待ってくれない：機械が野営地へ出てくる。工兵を古い坑道へ下ろせ。
+
+> The pioneers are under the ground. Hold the mine's mouth until they reach the spring.
+ja 工兵は地下に入った。彼らがゼンマイに着くまで坑道の入口を守れ。
+
+> The city knows. Here they come. Hold the mouth!
+ja 街に気づかれた。来るぞ。入口を守れ！
+
+> The great spring's tower falls into the old shaft. Every machine in Concórdia runs down where it stands.
+ja 大ゼンマイの塔が古い立坑へ崩れ落ちる。コンコルディアのすべての機械がその場でゼンマイ切れになる。
+
+> The ticking stopped. For the first time in seven years the city was quiet.
+ja 時を刻む音が止んだ。7年ぶりに、街は静かになった。
+
+> We did not go in. Rome's letter said to stop the city, and the city had stopped.
+ja 我々は中に入らなかった。ローマの書簡は街を止めよと言っていた。そして街は止まったのだ。
+
+> The pioneers come back up the gallery.
+ja 工兵たちが坑道を上って戻ってくる。
+
+> Father, under us. Picks, and a spring. They are in the old galleries, coming to the camp.
+ja 神父様、下です。つるはしと、ゼンマイの音。奴らが古い坑道にいて、野営地へ向かっています。
+
+> In the night the sentries heard digging under the camp. The galleries were the city's now.
+ja 夜、歩哨は野営地の下で掘る音を聞いた。坑道はもう街のものになっていた。
+
+> The city's machines are digging from the old galleries toward the siege park (pinged). They come up beside it with a mine: have men there when they come up.
+ja 街の機械が古い坑道から攻城陣地へ向けて掘り進んでいる（地図に表示）。機雷を抱えてそのすぐ脇に出てくる：出てくる時に兵を配置しておくこと。
+
+> They come up beside the siege park!
+ja 攻城陣地のすぐ脇に出てきたぞ！
+
+> Another wave out of the gates.
+ja 門からまた一波。
+
+> Out of every gate at once, with the bolt-throwers.
+ja すべての門から一斉に、ボルト投射機を連れて。
+
+> Dusk. The city's machines go back behind the wall. The siege holds the road, and nothing more.
+ja 日暮れ。街の機械は城壁の内へ戻る。包囲は道を押さえている、それ以上ではない。
+
+> We held the road and they held the wall, and for a year nobody moved.
+ja 我々は道を押さえ、奴らは城壁を押さえた。そして1年の間、誰も動かなかった。
+
+> The siege park's magazine goes up. The column goes back down off the plateau.
+ja 攻城陣地の弾薬庫が吹き飛ぶ。縦隊は台地を下って引き返す。
+
+> A scratch. I have been hurt by worse things than a machine.
+ja かすり傷だ。機械よりもひどいものに傷つけられたことがある。
+
+> You are the city: its works, its gates, its machines on the wall. The Crown digs its lines on the plateau. Break the siege: blow the siege park's magazine in the camp, or bring down the old priest, Father Ferrer.
+ja あなたは街です：その工房、門、そして城壁上の機械。王冠は台地に塹壕を掘っている。包囲を破れ：野営地の攻城陣地の弾薬庫を爆破するか、老司祭フェレール神父を倒すこと。
+
+> The arsenal's Heavy Works makes Spring Ballistas and the BRASS SERPENT; its Escapement teaches the Netters the Long Chain. The plates under the streets keep everything wound.
+ja 兵器廠の重工房はバネ式バリスタと真鍮大蛇を作り、脱進機は投網兵に長鎖を教える。通りの下の鉄板がすべてを巻き上げ続ける。
+
+> More machines come out of the works: they are yours.
+ja 工房からさらに機械が出てくる：あなたのものだ。
+
+> Something moves in the old galleries under the wall, toward the great spring.
+ja 城壁の下の古い坑道で何かが動いている、大ゼンマイの方へ。
+
+> The siege park's magazine goes up. The Crown's column goes back down off the plateau.
+ja 攻城陣地の弾薬庫が吹き飛ぶ。王冠の縦隊は台地を下って引き返す。
+
+> The old priest falls before the wall.
+ja 老司祭が城壁の前に倒れる。
+
+> The great spring falls into the shaft. The city runs down.
+ja 大ゼンマイが立坑に崩れ落ちる。街はゼンマイ切れになる。
+
+> Dusk. The siege still holds the road.
+ja 日暮れ。包囲はまだ道を押さえている。
+
+> I wrote to Rome that the city was crippled, not taken. Its works still turned, slowly, without their great spring.
+ja 私はローマに、街は落ちてはいないが機能を失ったと書き送った。その工房はまだ回っていた、大ゼンマイなしで、ゆっくりと。
+
+> I wrote to Rome that the city stood whole behind its wall, and the Crown held only the road.
+ja 私はローマに、街は城壁の内で無傷のまま立ち、王冠が押さえているのは道だけだと書き送った。
+
+> Jakob walked the lines with me every night after. He said the city ticked like a sick man's heart.
+ja その後ヤーコプは毎晩私と塹壕線を歩いた。彼は、街は病人の心臓のように時を刻んでいると言った。
+
+> I have Jakob's log on my desk. I have written his name at the end of it.
+ja ヤーコプの記録は私の机の上にある。その最後に、私は彼の名を書き記した。
+
+> Hollweg stood on his wall to the end. He never looked away from his city.
+ja ホルヴェークは最後まで城壁の上に立っていた。彼は一度も自分の街から目を逸らさなかった。
+
+> Hollweg asked to see the lines at the end. He stood there a long time, and then asked me to hear his confession.
+ja ホルヴェークは最後に塹壕線を見たいと願った。彼は長い間そこに立ち、それから私に告解を聴いてほしいと頼んだ。
+
+> Ferrer's report came to Rome in the spring. I read it twice.
+ja フェレールの報告は春にローマに届いた。余は二度読んだ。
+
+> The city of gears was crippled that year. When the next report came it was still turning, a little slower.
+ja 歯車の街はその年、機能を奪われた。次の報告が届いた時も、街はまだ回っていた。少し遅くなって。
+
+> The city of gears stood whole behind its wall. We had let it have a year, and its works had not stopped turning once.
+ja 歯車の街は城壁の内で無傷のまま立っていた。我々は1年を与えてしまい、その工房は一度も止まらなかった。
+
+> And all that year the swarm came down the rivers, while the army was in the south.
+ja そしてその1年の間ずっと、軍が南にいる間に、群れは川を下ってきた。
+
+> The army went to both fires that year, the swarm first and then the city, and put out neither.
+ja その年、軍は両方の火へ向かった。先に群れ、次に街。そしてどちらも消せなかった。
+
+> That is not how it went. The siege held. Hear it again from Ferrer.
+ja そうではなかった。包囲は持ちこたえたのだ。フェレールからもう一度聞くがよい。
+
+> The siege lines before Concórdia, 2780.
+ja コンコルディア前の攻囲線、2780年。
+
+> The sortie at dawn.
+ja 夜明けの出撃。
+
+> On the walls of Concórdia.
+ja コンコルディアの城壁の上で。
+
+> The southern highlands, 2780. You are the army's southern column before Concórdia: Father Ferrer, Jakob, General Ruggieri's siege train, Musketeers and Guardsmen, Cuirassiers and the pioneers who dig.
+ja 南部高地、2780年。あなたはコンコルディアを前にした軍の南部縦隊です：フェレール神父、ヤーコプ、ルッジェーリ将軍の攻城砲隊、マスケット兵と近衛兵、胸甲騎兵、そして掘削する工兵。
+
+> Dig the siege lines before the three gates, beat back the city's sorties, and keep the siege park's magazine standing.
+ja 3つの門の前に攻囲線を掘り、街の出撃を撃退し、攻城陣地の弾薬庫を守り抜くこと。
+
+> If the city was fought first, its wall is unfinished: the old mine runs under it. If it waited a year, hold the road against everything it has.
+ja 街と先に戦ったなら、城壁は未完成：古い坑道がその下を通っている。1年待たせたなら、街が持つすべてに対して道を守り抜くこと。
+
+> The southern highlands, 2780. You are Concórdia: its wall, its arsenal in the old Nuremberg quarter, its machines and the great spring on the mine hill.
+ja 南部高地、2780年。あなたはコンコルディアです：その城壁、旧ニュルンベルク地区の兵器廠、機械たち、そして鉱山の丘の大ゼンマイ。
+
+> Break the siege: blow the siege park's magazine in the Crown's camp, or bring down Father Ferrer, before the Crown's work is done.
+ja 包囲を破れ：王冠の作業が終わる前に、王冠の野営地の攻城陣地の弾薬庫を爆破するか、フェレール神父を倒すこと。
+
+> The siege of Concórdia, 2780.
+ja コンコルディア包囲戦、2780年。
+
+> The army holds the road, but the city stands whole behind its wall.
+ja 軍は道を押さえているが、街は城壁の内で無傷のまま立っている。
+
+> Jakob is not with Father Ferrer.
+ja ヤーコプはフェレール神父のそばにいない。
+
+> The siege of Concórdia was broken.
+ja コンコルディアの包囲は破られた。
+
+> NEW: PREPARED CHARGES. Research it at the camp's Armoury (it needs the Foundry): the powder comes in ready-made bags, and every Field Cannon and Mortar reloads a fifth faster. Against plates that must be hit again and again, it is the guns' science.
+ja 新登場：早合。野営地の武器庫で研究できます（鋳造所が必要）：火薬が既製の袋で届き、すべての野戦砲と臼砲の装填が5分の1速くなります。何度も撃たねばならない鉄板相手には、これが砲の技術です。
+
+> NEW: THE GUNNER'S QUADRANT. Research it at the Armoury after Prepared Charges: the guns are laid by the quadrant, and every Field Cannon and Mortar reaches a tile farther, from behind the earthworks to the gates.
+ja 新登場：砲手象限儀。早合の後に武器庫で研究できます：砲は象限儀で照準され、すべての野戦砲と臼砲の射程が1タイル伸び、土塁の後ろから門まで届きます。
+
+> NEW: THE FIFER. Soldiers in his ring load a little faster; his FIFE SOLO makes them load much faster for a few seconds. The camp's Armoury trains more.
+ja 新登場：笛手。彼の輪の中の兵士は少し速く装填します。笛のソロで数秒間ずっと速く装填します。野営地の武器庫でさらに訓練できます。
+
+> NEW: THE PIPER. Soldiers in his ring hit harder with the bayonet and the sword; his PIPES SOLO more for a few seconds. With a Drummer and a Fifer standing together they are a BAND: every ring stronger, every solo stronger. Play a SOLO when a sortie hits the earthworks.
+ja 新登場：バグパイプ奏者。彼の輪の中の兵士は銃剣と剣でより強く攻撃します。バグパイプのソロで数秒間さらに強くなります。鼓手と笛手が一緒に立てば軍楽隊となり、すべての輪とソロが強まります。出撃が土塁にぶつかった時にソロを奏でましょう。
+
+> NEW: THE SPRING BALLISTA. Made at the arsenal's Heavy Works: a bolt thrower on cog wheels whose screw goes through its target into the men behind. Hard on guns and earthworks; it cannot shoot what is close or in the air.
+ja 新登場：バネ式バリスタ。兵器廠の重工房で作られる、歯車の車輪に載ったボルト投射機。そのねじは目標を貫いて背後の兵に届きます。砲と土塁に強く、近くの敵や空中の敵は撃てません。
+
+> NEW: LONG CHAIN. Research it at the arsenal's Escapement: every Netter throws its net much farther, from behind the Clock Soldiers onto the gunners.
+ja 新登場：長鎖。兵器廠の脱進機で研究できます：すべての投網兵が網をずっと遠くまで投げ、時計兵の後ろから砲兵に届きます。
+
+> NEW: THE BRASS SERPENT. Made at the arsenal's Heavy Works: a serpent of linked gears with a biting head. Few gears make it fast and light; the Heavy Works builds more gears, and GROW sends one out to it: longer, tougher and slower. Damage breaks gears off its tail. LINK two Serpents and they are a HYDRA.
+ja 新登場：真鍮大蛇。兵器廠の重工房で作られる、噛みつく頭を持つ連結歯車の大蛇。歯車が少なければ速く軽い。重工房が歯車を作り足し、「成長」でそれを大蛇へ送ると、長く、硬く、遅くなります。ダメージを受けると尾の歯車が外れます。2体の大蛇を連結するとヒュドラになります。
+
+> Ned Hollins
+ja ネッド・ホリンズ
+
+> The fifer
+ja 笛手
+
+> Sergeant Angus Ross, Lord Fairleigh's old piper, from Virginia to the highlands of Brazil.
+ja アンガス・ロス軍曹。フェアリー卿の昔のバグパイプ奏者で、ヴァージニアからブラジルの高地まで来た。
+
+> Ned Hollins, the youngest of the Hollins boys of Virginia, the army's fifer now.
+ja ネッド・ホリンズ。ヴァージニアのホリンズ家の末っ子で、今は軍の笛手。
+
+> An orphan of the burnt farm in Virginia, who grew up with the army and its fife.
+ja ヴァージニアの焼かれた農場の孤児。軍とその笛と共に育った。
+
+> Father Ferrer, old now, sent by Rome to the siege of Concórdia as its witness.
+ja 老いたフェレール神父。証人としてローマからコンコルディア包囲戦へ遣わされた。
+
+> Jakob, Hollweg's old journeyman: he hears the city's ticking.
+ja ホルヴェークのかつての職人ヤーコプ：彼には街の時を刻む音が聞こえる。
+
+> A pioneer of the siege train: he digs the earthworks and the mines.
+ja 攻城砲隊の工兵：土塁と坑道を掘る。
+
+> Meister Hollweg, with the Crown's column: a prisoner who asked to come.
+ja 王冠の縦隊と共にいるホルヴェーク親方：同行を願い出た捕虜。
+
+> Meister Hollweg on the wall of his city, by the great spring.
+ja 大ゼンマイのそば、自分の街の城壁の上に立つホルヴェーク親方。
+
+> Ferrer blew the great spring from under its own hill. The city limps now. It does not stop.
+ja フェレールは大ゼンマイをその丘の下から爆破した。街は今、足を引きずっている。止まりはしない。
+
+> Ferrer held the road a whole year before that wall. The city stood whole behind it, and grew.
+ja フェレールはあの城壁の前でまる1年道を守った。街はその後ろで無傷のまま立ち、大きくなった。
+
+> Concórdia, the siege. The great spring's tower blown from the old mine. The city crippled, not taken.
+ja コンコルディア、包囲戦。大ゼンマイの塔は古い坑道から爆破された。街は落ちず、機能を失った。
+
+> Concórdia, the siege. The great sortie held. The road is ours, the city still its own.
+ja コンコルディア、包囲戦。大出撃は食い止めた。道は我らのもの、街はまだ街自身のもの。
+
+> They brought the Crown's guns up the plateau. I stood on the wall by the spring and listened. The city did not tick any faster. It was not afraid.
+ja 奴らは王冠の砲を台地に引き上げてきた。私はゼンマイのそばの城壁に立って耳を澄ました。街の時を刻む音は少しも速くならなかった。街は恐れていなかった。
+
+> I went up with Father Ferrer to the siege of my own city. I showed them the old shaft. Then I asked him to hear my confession.
+ja 私はフェレール神父と共に、自分の街の包囲へ上っていった。古い立坑を彼らに教えた。それから神父に告解を聴いてほしいと頼んだ。
+
+> The city broke the siege's batteries: not how it went.
+ja 街は包囲の砲列を破った：そうはならなかった。

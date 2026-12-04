@@ -1,0 +1,97 @@
+# Japanese for tools/i18n/50_campaign.txt (see docs/more_languages.md)
+
+> SKIP
+ja スキップ
+
+> SOLO
+ja ソロ
+
+> VERSUS
+ja 対戦
+
+> BRIEFING
+ja 作戦説明
+
+> OBJECTIVES
+ja 目標
+
+> (optional)
+ja （任意）
+
+> PLACEHOLDER STILL
+ja 仮の静止画
+
+> OPEN AN ONLINE ROOM
+ja オンラインルームを開く
+
+> YOU PLAY:
+ja あなたの担当：
+
+> You against the computer.
+ja あなた対コンピューター。
+
+> You and a friend online on the same side, against the computer.
+ja あなたと友人がオンラインで同じ陣営に立ち、コンピューターと戦います。
+
+> You and a friend online on opposite sides: the story follows whoever wins.
+ja あなたと友人がオンラインで敵味方に分かれます：物語は勝った側に沿って進みます。
+
+> Opens after: %s
+ja 解放条件：%s
+
+> The missions are being written.
+ja ミッションは執筆中です。
+
+> (locked)
+ja （ロック中）
+
+> (won by %s)
+ja （%sが勝利）
+
+> You lead: %s
+ja あなたの指揮：%s
+
+> %s WIN
+ja %sの勝利
+
+> The story goes on: %s
+ja 物語は続く：%s
+
+> New storylines open: %s
+ja 新しい物語が開きました：%s
+
+> The next mission is being written.
+ja 次のミッションは執筆中です。
+
+> That is not how it went. To go on with the story, win it as %s.
+ja 史実はそうではなかった。物語を続けるには、%sとして勝利してください。
+
+> Try again: the story waits for a victory.
+ja もう一度：物語は勝利を待っています。
+
+> NEXT MISSION
+ja 次のミッション
+
+> WAR TABLE
+ja 作戦卓
+
+> GO TO
+ja 移動
+
+> Tell your friend the room code: they join from ONLINE with it.
+ja 友人にルームコードを伝えてください：友人は「オンライン」からそのコードで参加します。
+
+> The friend's side: %s. The other is played by the computer: %s.
+ja 友人の陣営：%s。もう一方はコンピューターが担当：%s。
+
+> Start here
+ja ここから開始
+
+> Start here: the story begins with the King in Rome.
+ja ここから開始：物語はローマの国王から始まります。
+
+> NEW IN YOUR ARMY
+ja 新たに加わる兵力
+
+> Narration
+ja 語り

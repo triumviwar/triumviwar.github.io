@@ -1,0 +1,34 @@
+# Japanese for tools/i18n/79_brood_linger.txt (see docs/more_languages.md)
+
+> The Brood Mother is up: her swamp lingers %d s. The Rootmaws on it wait (no food) until she roots on it again.
+ja 巣母が根を抜きました：その沼地は%d秒残ります。上にいる根顎獣は、巣母がそこに再び根付くまで待機します（食料なし）。
+
+> waiting
+ja 待機中
+
+> WAITING: THE MOTHER IS UP
+ja 待機中：巣母が移動中
+
+> HER SWAMP LINGERS
+ja 巣母の沼地が残留
+
+> A Rootmaw roots again on its own spot.
+ja 根顎獣が元の場所に再び根付きます。
+
+> The Brood Mother is up: her swamp fades over %d s. The Rootmaws on it drink less and less until she roots on it again.
+ja 巣母が根を抜きました：その沼地は%d秒かけて消えます。上にいる根顎獣は、巣母がそこに再び根付くまでだんだん吸えなくなります。
+
+> A Mound Turtle is up: its swamp fades over %d s.
+ja 塚亀が根を抜きました：その沼地は%d秒かけて消えます。
+
+> fading
+ja 消失中
+
+> SWAMP FADING: DRINKS LESS
+ja 沼地消失中：吸収が減少
+
+> HER SWAMP FADES
+ja 巣母の沼地が消失
+
+> ITS SWAMP FADES
+ja 沼地が消失

@@ -1,0 +1,2104 @@
+# Japanese for tools/i18n/02_hud_game.txt (see docs/more_languages.md)
+
+> Get ready
+ja 準備せよ
+
+> map view
+ja マップ表示
+
+> command card
+ja コマンドカード
+
+> One-finger drag now %s.
+ja 1本指ドラッグは%sに変更。
+
+> moves the view
+ja 視点移動
+
+> PRODUCTION
+ja 生産
+
+> (nothing in production)
+ja （生産中のものなし）
+
+> VIEW
+ja 表示
+
+> (out)
+ja （不在）
+
+> PLACE
+ja 配置
+
+> END
+ja 終点
+
+> ROTATE
+ja 回転
+
+> Gates now face %s.
+ja 門の向き：%s。
+
+> Gates face %s off the palisade; this one follows its line.
+ja 門は木柵から%s向き。これは柵の線に沿います。
+
+> CANCEL
+ja キャンセル
+
+> DROP HERE
+ja ここで降ろす
+
+> Not enough %s.
+ja %sが足りません。
+
+> Limit reached: one Brood Pen per Burrow; raise another Burrow.
+ja 上限到達：巣穴1つにつき巣群の囲いは1つ。巣穴を増やしてください。
+
+> Limit reached: expand with another %s.
+ja 上限到達：別の%sで拡張してください。
+
+> MORE
+ja その他
+
+> MOVE
+ja 移動
+
+> ATTACK
+ja 攻撃
+
+> STOP
+ja 停止
+
+> PATROL
+ja 巡回
+
+> BUILD
+ja 建設
+
+> REPAIR
+ja 修理
+
+> Automatic repair on: idle workers fix damaged buildings nearby by themselves, before going back to work.
+ja 自動修理オン：待機中の労働ユニットが近くの損傷した建物を自ら修理し、その後仕事に戻ります。
+
+> Automatic repair off.
+ja 自動修理オフ。
+
+> Tap a damaged building (or wall) to repair it.
+ja 損傷した建物（または壁）をタップして修理。
+
+> HOLD
+ja 固守
+
+> WORK
+ja 作業
+
+> Workers go back to work on their own.
+ja 労働ユニットが自ら仕事に戻ります。
+
+> Automatic work off: these workers wait for orders.
+ja 自動作業オフ：この労働ユニットは命令を待ちます。
+
+> HARVEST
+ja 収穫
+
+> Harvesting: these grubs gather the fallen around here and carry them home as spoils.
+ja 収穫中：この幼虫たちは周囲の死骸を集め、屍肉として持ち帰ります。
+
+> SACRIFICE
+ja 生贄
+
+> %d offered up: they go to the nearest Brood Pen (+%d spoils).
+ja %d体を捧げます：最寄りの巣群の囲いへ向かいます（屍肉+%d）。
+
+> Needs a Brood Pen.
+ja 巣群の囲いが必要です。
+
+> UNLIMBER
+ja 展開
+
+> LIMBER
+ja 牽引
+
+> ROOT
+ja 根付く
+
+> UPROOT
+ja 根を抜く
+
+> DEPLOY
+ja 展開
+
+> PACK
+ja 収納
+
+> UNLOCK
+ja 解錠
+
+> LOCK
+ja 施錠
+
+> Gate unlocked: your units pass again.
+ja 門を解錠：自軍のユニットが再び通れます。
+
+> Gate locked: nobody can pass, yours included, until you unlock it.
+ja 門を施錠：解錠するまで誰も通れません（自軍も）。
+
+> Gate turned. It stays this way.
+ja 門の向きを変えました。このまま固定されます。
+
+> ABANDON
+ja 放棄
+
+> DEMOLISH
+ja 解体
+
+> Press DEMOLISH again to pull it down.
+ja もう一度「解体」を押すと取り壊します。
+
+> STOP UPGRADE
+ja 改良中止
+
+> Stop growing into a %s
+ja %sへの成長を中止
+
+> Stop the upgrade: all of its price is paid back.
+ja 改良を中止：費用は全額返却されます。
+
+> Upgrade to %s cancelled: paid back.
+ja %sへの改良を中止：返却済み。
+
+> Upgrade to %s
+ja %sへ改良
+
+> Your %s is growing into a %s.
+ja %sが%sへ成長中。
+
+> Training %s automatically.
+ja %sを自動訓練中。
+
+> Automatic training off.
+ja 自動訓練オフ。
+
+> RALLY
+ja 集結
+
+> GRUBS
+ja 幼虫
+
+> %s research cancelled: paid back.
+ja %sの研究を中止：返却済み。
+
+> Needs a Barracks, an Armoury or a Powder Wagon to refit at.
+ja 再装備には兵舎、武器庫、または火薬馬車が必要です。
+
+> reload %d%% faster than a plain musket
+ja 通常のマスケット銃より装填が%d%%速い
+
+> %s: +%d armour, +%d health (%s)
+ja %s：甲冑+%d、体力+%d（%s）
+
+> armour (
+ja 甲冑（
+
+> by kind
+ja 種類別
+
+> the socket bayonet (+%d bayonet damage, thrusts %d%% faster)
+ja ソケット銃剣（銃剣ダメージ+%d、突きが%d%%速い）
+
+> the shot pouch (%d shots instead of %d; he fills it at any powder source)
+ja 弾薬盒（%d発、従来は%d発。どの火薬補給源でも補充）
+
+> Refit: %s   (%s a man)
+ja 再装備：%s   （1人あたり%s）
+
+> %d of them lack it: each pays, walks to the nearest Barracks, Armoury or Powder Wagon and gets %s there (%d s). Another order calls it off, paid back.
+ja %d人が未装備：各自が費用を払い、最寄りの兵舎、武器庫、または火薬馬車へ歩いて%sを受け取ります（%d秒）。別の命令で中止すると返金されます。
+
+> Queued: they get refitted after their current orders (%s).
+ja 予約済み：現在の命令の後に再装備します（%s）。
+
+> %d soldier%s off to be refitted: %s.
+ja %d人の兵士%sが再装備へ：%s。
+
+> AUTO REFIT
+ja 自動再装備
+
+> Auto refit (glowing = on)
+ja 自動再装備（光っている＝オン）
+
+> Idle soldiers within %d tiles of it get the upgrades researched that they lack, each paying the fee (if you can afford it).
+ja 周囲%dマス以内の待機中の兵士が、研究済みで未装備の改良を受けます（払える場合、各自が費用を支払います）。
+
+> Auto refit on: idle soldiers nearby get their upgrades here, paying the fees.
+ja 自動再装備オン：近くの待機中の兵士がここで改良を受け、費用を支払います。
+
+> Auto refit off.
+ja 自動再装備オフ。
+
+> LOAD
+ja 搭乗
+
+> Climbing in: the balloon comes down and holds still until they're aboard.
+ja 搭乗中：全員が乗るまで気球は降下して静止します。
+
+> Tap the Musketeers or Labourers to take aboard.
+ja 乗せるマスケット兵か労働者をタップ。
+
+> The basket is full.
+ja カゴは満員です。
+
+> UNLOAD
+ja 降ろす
+
+> Tap where to let them off (or DROP HERE).
+ja 降ろす場所をタップ（または「ここで降ろす」）。
+
+> Nobody aboard.
+ja 誰も乗っていません。
+
+> RESTOCK
+ja 補充
+
+> Flying to the nearest powder: the pilot hauls kegs up on a rope until the store is full.
+ja 最寄りの火薬へ飛行中：倉庫が満杯になるまで操縦士がロープで樽を引き上げます。
+
+> No Powder Wagon, Mill, Barracks or Town Hall to restock from.
+ja 補充できる火薬馬車、火薬工場、兵舎、市庁舎がありません。
+
+> The powder store is full.
+ja 火薬庫は満杯です。
+
+> STORM
+ja 嵐
+
+> Not enough charge: recharge inside a Clockwork field.
+ja 充電不足：時計仕掛けのフィールド内で充電してください。
+
+> Miasma isn't ready yet.
+ja 瘴気はまだ使えません。
+
+> Not enough spoils.
+ja 屍肉が足りません。
+
+> MIASMA
+ja 瘴気
+
+> FOG
+ja 霧
+
+> Not enough energy: FOG needs %d.
+ja エネルギー不足：霧には%d必要です。
+
+> TONGUE
+ja 舌
+
+> Not enough energy: TONGUE needs %d.
+ja エネルギー不足：舌には%d必要です。
+
+> HOLD FIRE
+ja 射撃停止
+
+> Hold fire: they keep their pistols loaded.
+ja 射撃停止：拳銃を装填したまま保ちます。
+
+> Pistols free: they fire by themselves.
+ja 拳銃自由：自分の判断で撃ちます。
+
+> Hold fire: they shoot only at what you order them to attack.
+ja 射撃停止：攻撃命令した目標だけを撃ちます。
+
+> Fire at will: they shoot by themselves.
+ja 自由射撃：自分の判断で撃ちます。
+
+> HOLD GAS
+ja ガス停止
+
+> SPIT
+ja 唾吐き
+
+> COURIER
+ja 伝令役
+
+> Courier: idle Ornithopters fetch batteries and wind up constructs that ran down.
+ja 伝令役：待機中のオーニソプターが電池を取りに行き、ゼンマイ切れの機械を巻き上げます。
+
+> Courier off.
+ja 伝令役オフ。
+
+> OVERLOAD
+ja 過負荷
+
+> No battery: an Ornithopter on COURIER fetches one from an energy building.
+ja 電池なし：伝令役のオーニソプターがエネルギー建物から取ってきます。
+
+> BRACE
+ja 構え
+
+> ~ BRACE
+ja ~ 構え
+
+> LAND
+ja 着陸
+
+> TAKE OFF
+ja 離陸
+
+> SUPPLY
+ja 補給
+
+> The Town Hall's haulers bring kegs from the Powder Mill while the wagon has room.
+ja 馬車に空きがある間、市庁舎の馬引きが火薬工場から樽を運びます。
+
+> Supply off: no more keg runs.
+ja 補給オフ：樽の運搬を停止。
+
+> Keeps %d horse%s: the Town Hall's haulers bring spares.
+ja 予備の馬を%d頭%s保持：市庁舎の馬引きが予備を連れてきます。
+
+> Keeps no spare horses.
+ja 予備の馬を保持しません。
+
+> CANISTER
+ja ぶどう弾
+
+> ROUND SHOT
+ja 球形弾
+
+> ADVANCED
+ja 上級
+
+> ARMOUR
+ja 甲冑
+
+> MATCHLOCK
+ja 火縄銃
+
+> FLINTLOCK
+ja 燧発銃
+
+> CAPLOCK
+ja 雷管銃
+
+> BAYONET
+ja 銃剣
+
+> POUCH
+ja 弾薬盒
+
+> LEAD
+ja 引く
+
+> RELEASE
+ja 放す
+
+> MOUNT
+ja 騎乗
+
+> DISMOUNT
+ja 下馬
+
+> RELEASE HORSE
+ja 馬を放す
+
+> HARNESS
+ja 馬具装着
+
+> Can't train that here.
+ja ここでは訓練できません。
+
+> Training %s automatically in every building that can.
+ja 可能なすべての建物で%sを自動訓練中。
+
+> Not enough gold.
+ja 金が足りません。
+
+> Each grub becomes one building: every selected grub already has one.
+ja 幼虫1体が建物1つになります：選択中の幼虫はすべて割り当て済みです。
+
+> Now pick where it ends (the same spot for a single piece).
+ja 次に終点を選んでください（単品なら同じ場所）。
+
+> Nothing could be placed there.
+ja そこには何も配置できませんでした。
+
+> RESUME
+ja 再開
+
+> MINIMAP
+ja ミニマップ
+
+> SURRENDER
+ja 降伏
+
+> QUIT TO MENU
+ja メニューへ戻る
+
+> YOU
+ja あなた
+
+> type, Enter sends, Esc cancels
+ja 入力、Enterで送信、Escで取消
+
+> QUICK CHAT
+ja クイックチャット
+
+> %d energy (%s batteries stored)
+ja エネルギー%d（電池%s個を保管）
+
+> P%d %s   %d %s · %d %s · %d/%d supply
+ja P%d %s   %d %s · %d %s · 補給 %d/%d
+
+> APM %d
+ja APM %d
+
+> DRAG
+ja ドラッグ
+
+> BOX
+ja 範囲
+
+> PAN
+ja 移動
+
+> Tap where to move
+ja 移動先をタップ
+
+> Tap a target or place to attack-move
+ja 攻撃移動の目標か場所をタップ
+
+> Tap the rally point
+ja 集結地点をタップ
+
+> Tap the enemy to lash with the tongue
+ja 舌で打つ敵をタップ
+
+> Tap where to cast the %s
+ja %sを放つ場所をタップ
+
+> storm (it stuns your own units too)
+ja 嵐（自軍ユニットも気絶します）
+
+> fog (shots from or into it miss half the time, yours too)
+ja 霧（中から、または中への射撃は半分外れます。自軍も）
+
+> healing miasma
+ja 回復の瘴気
+
+> Tap where new soldiers gather
+ja 新兵の集合場所をタップ
+
+> Tap a Feeding Pit (or a spot) for new grubs
+ja 新しい幼虫の餌場（または場所）をタップ
+
+> Tap
+ja タップ
+
+> Click
+ja クリック
+
+> (right-click or Esc cancels)
+ja （右クリックかEscで取消）
+
+> Click to build (Shift-click: queue more), right-click or Esc cancels
+ja クリックで建設（Shift+クリックで追加予約）、右クリックかEscで取消
+
+> Drag to position, tap again or PLACE to build
+ja ドラッグで位置を決め、もう一度タップか「配置」で建設
+
+> Click where the wall starts
+ja 壁の始点をクリック
+
+> Click where it ends
+ja 終点をクリック
+
+> Drag to where the wall starts, then START
+ja 壁の始点までドラッグし、「開始」
+
+> Drag to where it ends, then END
+ja 終点までドラッグし、「終点」
+
+> Tap anything to see what it is  (? again: cancel)
+ja 何でもタップして確認  （?をもう一度：取消）
+
+> PAUSED
+ja 一時停止中
+
+> (loose)
+ja （放れ馬）
+
+> %d/%d horse%s%s
+ja 馬 %d/%d%s%s
+
+> +%d%% speed
+ja 速度+%d%%
+
+> Seasoned horse (rank %d)
+ja 熟練の馬（ランク%d）
+
+> Working at the %s.
+ja %sで作業中。
+
+> Hauling food worth %d to the %s.
+ja 価値%dの食料を%sへ運搬中。
+
+> Burrow
+ja 巣穴
+
+> Feeding at the pit: takes half damage.
+ja 餌場で食事中：受けるダメージ半減。
+
+> Bandaging a soldier.
+ja 兵士に包帯を巻いています。
+
+> Raising a fallen soldier...
+ja 倒れた兵士を蘇らせています...
+
+> Going to raise a fallen soldier.
+ja 倒れた兵士を蘇らせに向かっています。
+
+> Under the cross for %d s: no bandage or raising meanwhile, and if he falls now he's gone for good.
+ja 十字架の下で%d秒：その間は包帯も蘇生もできず、今倒れると永遠に失われます。
+
+> Packed: it rolls, can't fire. DEPLOY to fire.
+ja 収納中：移動できますが撃てません。撃つには「展開」。
+
+> Deploying...
+ja 展開中...
+
+> Set up: lobs shells 5 to 11 tiles (over walls) at anything your side can see.
+ja 設置完了：自軍に見えるあらゆるものへ5～11マス先に榴弾を放ちます（壁越しにも）。
+
+> Packing up...
+ja 収納中...
+
+> Shells %d/%d%s
+ja 榴弾 %d/%d%s
+
+> (OUT: refill at a Mill, Barracks, Hall or Wagon)
+ja （弾切れ：火薬工場、兵舎、本拠、馬車で補充）
+
+> Limbered: the horse tows it. UNLIMBER to fire.
+ja 牽引中：馬が引きます。撃つには「展開」。
+
+> Unlimbering...
+ja 展開中...
+
+> Set up: %s loaded. Fires at anything your side can see.
+ja 設置完了：%s装填済み。自軍に見えるあらゆるものを撃ちます。
+
+> round shot
+ja 球形弾
+
+> Limbering up...
+ja 牽引準備中...
+
+> Powder %d/%d%s
+ja 火薬 %d/%d%s
+
+> Loose: nobody's horse. A man who can lead horses takes it by walking up; the Brood can kill it.
+ja 放れ馬：持ち主なし。馬を引ける者が歩み寄れば連れて行けます。巣群に殺されることも。
+
+> A %s is coming for it.
+ja %sが引き取りに向かっています。
+
+> Led by a %s.
+ja %sが引いています。
+
+> Going to the %s, to be hitched there.
+ja %sへ向かい、そこにつながれます。
+
+> Hitched at the %s till its rider or gun comes out: it can't be hurt or taken.
+ja 騎手か砲が出てくるまで%sにつながれています：傷つけられも奪われもしません。
+
+> Going to be harnessed to the %s.
+ja %sに繋ぎに向かっています。
+
+> Grazing, unattended: keep a man by it, or an enemy man can steal it.
+ja 無人で草を食んでいます：誰かを付けておかないと、敵に盗まれます。
+
+> Seasoning %d/%d tiles. Heals by itself.
+ja 熟練 %d/%dマス。自然回復します。
+
+> Fully seasoned. Heals by itself.
+ja 完全に熟練。自然回復します。
+
+> NO HORSE: it can't move (HARNESS one).
+ja 馬なし：動けません（馬具装着を）。
+
+> Fires from where it stands.
+ja その場から撃ちます。
+
+> It still supplies.
+ja 補給は続けます。
+
+> Rides fast; dismounts to fire. Powder %d/%d · reload %s (waits while he rides)
+ja 高速で走り、下馬して撃ちます。火薬 %d/%d · 装填 %s（騎乗中は待機）
+
+> %.1f s left
+ja 残り%.1f秒
+
+> Unarmed scout: very fast, sees far.
+ja 非武装の偵察：非常に速く、遠くまで見えます。
+
+> Reload %.1f s
+ja 装填 %.1f秒
+
+> Reload %.1f/%.1f s
+ja 装填 %.1f/%.1f秒
+
+> Powder 0/%d OUT: bayonet only · %s
+ja 火薬 0/%d 弾切れ：銃剣のみ · %s
+
+> Powder %d/%d · %s
+ja 火薬 %d/%d · %s
+
+> Powder %d/%d shots · SUPPLY %s%s · blows up when destroyed
+ja 火薬 %d/%d発 · 補給 %s%s · 破壊されると爆発
+
+> (%d kegs on the way)
+ja （樽%d個が運搬中）
+
+> Walking: can't attack. ROOT her to lob spit blobs.
+ja 歩行中：攻撃不可。唾の塊を放つには根付かせてください。
+
+> Rooting...
+ja 根付き中...
+
+> Rooted: lobs spit blobs and spreads swamp.
+ja 根付いた：唾の塊を放ち、沼地を広げます。
+
+> Uprooting...
+ja 根を抜き中...
+
+> Miasma ready in %ds.
+ja 瘴気まで%d秒。
+
+> Energy %d / %d (FOG %d, TONGUE %d, MIASMA %d) · fills %s
+ja エネルギー %d / %d（霧%d、舌%d、瘴気%d） · 回復：%s
+
+> twice as fast on swamp (now)
+ja 沼地上で2倍速（現在）
+
+> faster on swamp
+ja 沼地上で速い
+
+> Aiming its tongue: %.1f s (don't move it!)
+ja 舌で狙い中：%.1f秒（動かさないで！）
+
+> Charge %d / %d (a storm costs %d). %s
+ja 充電 %d / %d（嵐1回%d）。%s
+
+> Recharging in the field.
+ja フィールド内で充電中。
+
+> Full.
+ja 満タン。
+
+> Bring it into a Clockwork field to recharge.
+ja 時計仕掛けのフィールドに入れて充電してください。
+
+> No charge yet: the Armoury drills the Cavalry Charge.
+ja 突撃不可：武器庫で騎兵突撃を訓練します。
+
+> Charge ready: the next blow hits double and throws the enemy back.
+ja 突撃準備完了：次の一撃は2倍のダメージで敵を吹き飛ばします。
+
+> Gallop about 2 s and the next blow is a charge.
+ja 約2秒駆けると、次の一撃が突撃になります。
+
+> Sabre up close. MOUNT a horse to ride.
+ja 近接はサーベル。乗るには馬に「騎乗」。
+
+> Packed: rolls, can't fire. DEPLOY to fight.
+ja 収納中：移動できますが撃てません。戦うには「展開」。
+
+> Deployed: powers constructs nearby and zaps enemies.
+ja 展開済み：近くの機械に動力を送り、敵に電撃を放ちます。
+
+> Powder store %d/%d
+ja 火薬庫 %d/%d
+
+> coming down: %d climbing in
+ja 降下中：%d人が搭乗中
+
+> hauling a keg up (%.1f s)
+ja 樽を引き上げ中（%.1f秒）
+
+> off to restock
+ja 補充へ出発
+
+> pilot only: LOAD Musketeers to fight
+ja 操縦士のみ：戦うにはマスケット兵を搭乗させてください
+
+> low: RESTOCK at a Wagon, Mill, Barracks or Hall
+ja 残り少：火薬馬車、火薬工場、兵舎、本拠で補充
+
+> %d/%d aboard
+ja %d/%d人搭乗
+
+> Flying: hunts flyers with spines. LAND to fight on the ground.
+ja 飛行中：棘で飛行ユニットを狩ります。地上で戦うには「着陸」。
+
+> Looking for open ground to land on...
+ja 着陸できる開けた場所を探しています...
+
+> Landing...
+ja 着陸中...
+
+> Landed: walks and bites ground units; anything can hit it. TAKE OFF to fly.
+ja 着陸済み：歩いて地上ユニットに噛みつきます。何からでも攻撃されます。飛ぶには「離陸」。
+
+> Taking off...
+ja 離陸中...
+
+> Out of gas: deflated, slower and harmless. Gas %d / 100 (fills faster on swamp).
+ja ガス切れ：しぼんで遅く、無害です。ガス %d / 100（沼地上で速く回復）。
+
+> %d + %d s cloud
+ja %d + %d秒の雲
+
+> Gas %d/100 · HOLD GAS: bursts for %s
+ja ガス %d/100 · ガス停止：%sで破裂
+
+> Gas %d/100 · burst %s · %d spit%s left
+ja ガス %d/100 · 破裂 %s · 唾残り%d%s
+
+> Carrying a %s battery: OVERLOAD a construct with it, or it winds one up on COURIER.
+ja %s電池を運搬中：機械を過負荷にするか、伝令役で巻き上げに使います。
+
+> Courier: fetching batteries for constructs that run down.
+ja 伝令役：ゼンマイ切れの機械のために電池を取りに行きます。
+
+> RUN DOWN: frozen until a Winder cranks it up again (or a field reaches it).
+ja ゼンマイ切れ：ねじ巻きが巻き直す（またはフィールドが届く）まで停止。
+
+> Spring %d%%%s: about 50 s away from a field and it runs down.
+ja ゼンマイ %d%%%s：フィールドから約50秒離れると切れます。
+
+> (being cranked)
+ja （巻き上げ中）
+
+> BRACED: can't move; armour 7; shots at your units behind the shield hit it instead. Charge %d%%.
+ja 構え：移動不可、装甲7。盾の後ろの自軍ユニットへの射撃はこれに当たります。充電%d%%。
+
+> Saws %d%% spun up (x%.1f damage) · Charge %d%%: spinning drains it fast.
+ja 鋸の回転 %d%%（ダメージx%.1f） · 充電%d%%：回転で急速に消耗します。
+
+> Winding its own spring (%d s).
+ja 自分のゼンマイを巻いています（%d秒）。
+
+> OVERCHARGED: +15%% damage while it stays here. Charge %d%%.
+ja 過充電：ここにいる間ダメージ+15%%。充電%d%%。
+
+> OVERLOADED for %d s: +50%% damage, +30%% speed. Burns out to 25%% charge.
+ja %d秒間過負荷：ダメージ+50%%、速度+30%%。その後充電25%%まで焼き切れます。
+
+> In danger near enemy buildings!
+ja 敵の建物の近くは危険！
+
+> Can't be hurt here. Bandages wounded soldiers.
+ja ここでは傷つきません。負傷兵に包帯を巻きます。
+
+> OUT OF CHARGE: shut down. A field (tower, pylon, deployed Tesla Cart) or a Winder brings it back.
+ja 充電切れ：停止中。フィールド（塔、鉄塔、展開したテスラ車）かねじ巻きで復帰します。
+
+> Charge %d%%: it runs down away from a field and shuts down when empty.
+ja 充電%d%%：フィールドから離れると減り、空になると停止します。
+
+> Leading %d horse%s
+ja 馬%d頭%sを引いています
+
+> Dragoon on foot (remounts to move)
+ja 徒歩の竜騎兵（移動時に再騎乗）
+
+> refitting: %s...
+ja 再装備中：%s...
+
+> off to be refitted: %s
+ja 再装備へ：%s
+
+> Plain musket
+ja 通常のマスケット銃
+
+> No armour
+ja 甲冑なし
+
+> Waiting for its crate: a Winder fetches it from a Clocktower.
+ja 木箱待ち：ねじ巻きが時計塔から運んできます。
+
+> Its crate is on the way, on a Winder's back.
+ja 木箱はねじ巻きが背負って運搬中。
+
+> Its crate was dropped on the way: send a Winder onto it (destroyed, the building is cancelled).
+ja 運搬中に木箱が落とされました：ねじ巻きを向かわせてください（破壊されると建設は中止）。
+
+> Waiting for a %s.
+ja %sを待っています。
+
+> Winder to start it
+ja 始動させるねじ巻き
+
+> grub to turn into it
+ja これに変わる幼虫
+
+> Growing
+ja 成長中
+
+> Under construction
+ja 建設中
+
+> tired soil: expand
+ja 地力が疲弊：拡張を
+
+> spent: farms pay a third
+ja 枯渇：農場の収穫は3分の1
+
+> running low
+ja 残り少
+
+> spent: the Mill grinds at a quarter
+ja 枯渇：火薬工場は4分の1の速さ
+
+> (spent: its crushers pay a quarter; expand)
+ja （枯渇：粉砕機の収益は4分の1。拡張を）
+
+> (running low)
+ja （残り少）
+
+> (spent: its Boilers fill at a third)
+ja （枯渇：ボイラーの充填は3分の1）
+
+> +%.1f powder/s%s
+ja 火薬+%.1f/秒%s
+
+> saltpetre spent: a quarter; expand to a new Town Hall
+ja 硝石枯渇：4分の1。新しい市庁舎へ拡張を
+
+> saltpetre running low
+ja 硝石残り少
+
+> Each load is worth %.1f%s
+ja 1回の運搬の価値：%.1f%s
+
+> spent ground: a third; grow a Burrow on fresh ground
+ja 土地枯渇：3分の1。新しい土地に巣穴を育ててください
+
+> %d/%d batteries ready (one every %.1f s)%s
+ja 電池 %d/%d個準備完了（%.1f秒ごとに1個）%s
+
+> coal spent: a third as fast
+ja 石炭枯渇：3分の1の速さ
+
+> coal running low
+ja 石炭残り少
+
+> %s batteries: %d ore; after %d s on the road they lose %d%% a second%s
+ja %s電池：鉱石%d。運搬開始から%d秒後、毎秒%d%%ずつ減ります%s
+
+> ore spent: a quarter
+ja 鉱石枯渇：4分の1
+
+> ore running low
+ja 鉱石残り少
+
+> SACRIFICE Brood creatures here: %d%% of their biomass as spoils (a Raptor: %d).
+ja ここで巣群の生物を生贄に：バイオマスの%d%%が屍肉に（ラプター1体：%d）。
+
+> (next in %ds)
+ja （次まで%d秒）
+
+> spent: pits yield a third, grow a Burrow on fresh ground
+ja 枯渇：餌場の収益は3分の1。新しい土地に巣穴を育ててください
+
+> Growing into a %s: %d s left
+ja %sへ成長中：残り%d秒
+
+> base Winders
+ja 基本のねじ巻き
+
+> Winders
+ja ねじ巻き
+
+> (enemy)
+ja （敵）
+
+> Veteran
+ja 古参
+
+> %d kills +%d%%
+ja 撃破%d +%d%%
+
+> Friendly fire: %d of ours killed.
+ja 同士討ち：味方%d体が死亡。
+
+> Armour %d/%d
+ja 甲冑 %d/%d
+
+> Bayonet %d/%d
+ja 銃剣 %d/%d
+
+> Pouch %d/%d
+ja 弾薬盒 %d/%d
+
+> no lock %d
+ja 錠なし %d
+
+> refitting %d
+ja 再装備中 %d
+
+> Pistol LOADED
+ja 拳銃 装填済み
+
+> Pistol EMPTY
+ja 拳銃 空
+
+> reloads on foot
+ja 徒歩で装填
+
+> no powder to reload
+ja 装填する火薬なし
+
+> reloading %.1f s
+ja 装填中 %.1f秒
+
+> reloads when out of the fight
+ja 戦闘を離れると装填
+
+> (HOLD FIRE)
+ja （射撃停止）
+
+> Fetching %d horse%s by the reins.
+ja 馬%d頭%sの手綱を取りに行きます。
+
+> No free horse nearby.
+ja 近くに空いている馬がいません。
+
+> No free horse of yours within %d tiles.
+ja %dマス以内に空いている自軍の馬がいません。
+
+> Released: the horses graze where they stand.
+ja 放しました：馬はその場で草を食みます。
+
+> ARMOURED
+ja 重装
+
+> ARM.
+ja 重装
+
+> Then pick where to go: they walk there without stopping to fight.
+ja 次に行き先を選択：戦わずにそこまで歩きます。
+
+> Then pick a target, or a place: they walk there fighting everything they meet.
+ja 次に目標か場所を選択：出会う敵すべてと戦いながら進みます。
+
+> Drop every order and stand.
+ja すべての命令を取り消して待機。
+
+> Stand here and fight whatever comes in reach, without chasing.
+ja ここに留まり、届く敵と戦います。追撃はしません。
+
+> Then pick a place: they walk there and back, again and again, fighting whatever they meet on the way.
+ja 次に場所を選択：途中の敵と戦いながら、そこと現在地を往復し続けます。
+
+> Every building this worker can put up.
+ja この労働ユニットが建てられるすべての建物。
+
+> Then pick where new units gather when they come out.
+ja 次に新しいユニットの集合場所を選択。
+
+> Then pick a Feeding Pit (or a spot) for new grubs.
+ja 次に新しい幼虫の餌場（または場所）を選択。
+
+> Back to the orders.
+ja 命令に戻る。
+
+> The next page of buttons.
+ja ボタンの次のページ。
+
+> Pull the building down: press twice. Nothing comes back.
+ja 建物を取り壊します：2回押してください。何も戻りません。
+
+> Cancel the building: three quarters of its cost come back (all of it if work never began).
+ja 建設を中止：費用の4分の3が戻ります（着工前なら全額）。
+
+> Build it at the marked spot.
+ja 印の場所に建設します。
+
+> Mark where the wall starts.
+ja 壁の始点に印を付けます。
+
+> Mark where the wall ends (the same spot for a single piece).
+ja 壁の終点に印を付けます（単品なら同じ場所）。
+
+> Turn the gate the other way. It stays that way.
+ja 門の向きを反対にします。このまま固定されます。
+
+> Keg runs (glowing = on): while the wagon has room, the Town Hall's haulers (right-click Labourers onto the Town Hall) carry kegs to it from the nearest Powder Mill. A Labourer killed with a keg blows up.
+ja 樽の運搬（光っている＝オン）：馬車に空きがある間、市庁舎の馬引き（労働者を市庁舎へ右クリック）が最寄りの火薬工場から樽を運びます。樽を持った労働者が倒されると爆発します。
+
+> Set the gun up to fire (2.5 s). It can't move until it limbers again.
+ja 砲を射撃用に設置します（2.5秒）。再び牽引するまで動けません。
+
+> Hitch the gun to the horse to move it (2.5 s). It can't fire while limbered.
+ja 砲を馬につないで移動します（2.5秒）。牽引中は撃てません。
+
+> Set it up to fire (3 s). It can't move until it packs up.
+ja 射撃用に設置します（3秒）。収納するまで動けません。
+
+> Pack it up to move (3 s). It can't fire while packed.
+ja 移動のため収納します（3秒）。収納中は撃てません。
+
+> Short range, a cone of musket balls: big damage, +50% against Light units, and it hits flyers.
+ja 短射程の円錐状の弾幕：大ダメージ、軽装ユニットに+50%、飛行ユニットにも当たります。
+
+> The longest range in the game. The ball ploughs through a line of men, YOUR OWN TOO, and smashes buildings. Can't hit flyers.
+ja ゲーム最長の射程。弾は兵の列を貫き（自軍も！）、建物を砕きます。飛行ユニットには当たりません。
+
+> The grubs wrap every body nearby (friend or foe) in a cocoon and carry it to a Burrow (or Warren, Broodmound) as spoils. Bodies rot after 2 minutes.
+ja 幼虫が近くの死骸（敵味方問わず）を繭で包み、巣穴（または巣窟、巣塚）へ屍肉として運びます。死骸は2分で腐ります。
+
+> The selected creatures (not grubs) go to the nearest Brood Pen and are offered up: 12% of their biomass cost as spoils.
+ja 選択した生物（幼虫以外）が最寄りの巣群の囲いへ行き、捧げられます：バイオマス費用の12%が屍肉に。
+
+> Stop spitting and keep the sac full: the Bloater drifts in and bursts as a huge acid bomb.
+ja 唾吐きを止めて袋を満たしておきます：膨れ獣が漂い寄って巨大な酸の爆弾として破裂します。
+
+> Pistols (glowing = on): Horsemen, Cuirassiers and Officers keep their one pistol shot and fight with the sabre only, until you turn it off. (HOLD is still stand-ground.)
+ja 拳銃（光っている＝オン）：騎兵、胸甲騎兵、士官は拳銃の1発を温存し、オフにするまでサーベルだけで戦います。（固守は引き続きその場で戦います。）
+
+> Lob acid from range. Every glob uses gas, so the final burst gets smaller.
+ja 遠くから酸を放ちます。1発ごとにガスを使うので、最後の破裂は小さくなります。
+
+> 50 energy: a fog bank on a spot for 12 s. Shots fired from or into it miss half the time (yours too); units inside see 2 tiles.
+ja エネルギー50：指定地点に12秒間霧の壁。中から、または中への射撃は半分外れます（自軍も）。中のユニットの視界は2マス。
+
+> 75 energy: mark an enemy on the ground for 3 s, then drag it to the Toad's feet. Heavy engines are only staggered.
+ja エネルギー75：地上の敵に3秒間印を付け、カエルの足元へ引き寄せます。重い機械はよろめくだけです。
+
+> 30 spoils: a green cloud for 8 s. Brood inside heal up to 30% of their health. Then 18 s to recover.
+ja 屍肉30：8秒間の緑の雲。中の巣群は体力の30%まで回復。その後18秒の再使用待ち。
+
+> Dig in (2.5 s): she lobs splashing spit blobs and spreads swamp, but can't move.
+ja 根を張ります（2.5秒）：飛び散る唾の塊を放ち沼地を広げますが、動けません。
+
+> Walk again (2.5 s). Walking, she can't attack.
+ja 再び歩きます（2.5秒）。歩行中は攻撃できません。
+
+> Land (1.2 s) to bite ground units. Landed, anything can hit it, and it can't touch flyers.
+ja 着陸して（1.2秒）地上ユニットに噛みつきます。着陸中は何からでも攻撃され、飛行ユニットには触れられません。
+
+> Fly again (1.2 s) and hunt flyers with spines.
+ja 再び飛び立ち（1.2秒）、棘で飛行ユニットを狩ります。
+
+> Then tap Musketeers or Labourers (4 at most): they climb in. Men selected with the balloon climb in at once.
+ja 次にマスケット兵か労働者をタップ（最大4人）：乗り込みます。気球と一緒に選択した兵はすぐに乗り込みます。
+
+> Then pick where to drop them: the balloon flies there and lets everyone off.
+ja 次に降ろす場所を選択：気球がそこへ飛び、全員を降ろします。
+
+> Let everyone off right below the balloon.
+ja 気球の真下で全員を降ろします。
+
+> Fly to the nearest powder (Wagon, Mill, Barracks or Hall) and haul kegs up until the 40-shot store is full.
+ja 最寄りの火薬（馬車、火薬工場、兵舎、本拠）へ飛び、40発の倉庫が満杯になるまで樽を引き上げます。
+
+> Research: %s
+ja 研究：%s
+
+> Queued like a unit; CANCEL takes it back out (paid back).
+ja ユニットと同じく予約されます。キャンセルで取り消せます（返金）。
+
+> %s  ·  %d s  ·  %d supply%s
+ja %s  ·  %d秒  ·  補給%d%s
+
+> %d an egg
+ja 卵1個%d
+
+> Armour
+ja 甲冑
+
+> the Socket Bayonet
+ja ソケット銃剣
+
+> Comes out with %s (the refit fees are in the price).
+ja %sを装備して出てきます（再装備費は価格に含まれます）。
+
+> Right-click
+ja 右クリック
+
+> Hold
+ja 長押し
+
+> train it automatically (glows while on).
+ja 自動で訓練（オン中は光ります）。
+
+> +%d supply
+ja 補給+%d
+
+> %d built  ·  reach %d tiles from the capital
+ja 建設済み%d  ·  首都から%dマスまで
+
+> %d of %d here
+ja ここに%d / %d
+
+> Automatic work (glowing = on): idle workers go back to their posts by themselves. Press to switch it off, to scout or keep a builder free.
+ja 自動作業（光っている＝オン）：待機中の労働ユニットが自ら持ち場に戻ります。偵察や建設要員を空けておくにはオフに。
+
+> Then pick a damaged building or wall: they fix it (a full repair costs a quarter of its price).
+ja 次に損傷した建物か壁を選択：修理します（全修理は価格の4分の1）。
+
+> automatic repair (glows while on).
+ja 自動修理（オン中は光ります）。
+
+> Take the last thing in the queue back out (paid back).
+ja 予約の最後の項目を取り消します（返金）。
+
+> Back out of this without doing it.
+ja 実行せずに取り消します。
+
+> %d / %d health
+ja 体力 %d / %d
+
+> armour %d
+ja 甲冑 %d
+
+> %d%% built
+ja %d%%完成
+
+> %s, %d led
+ja %s、%d頭を引率
+
+> Your free horses (riders' and guns' horses aren't counted); reserved ones are kept for a recruit in a queue. Horse Breeders sell them (40 gold each). Training a Horseman, Cuirassier, Field Cannon, Mortar or Powder Wagon takes a horse standing at its building, else a free one at a breeder, else a breeder trains one for it (40 gold more): one click does both. Any man can MOUNT a free horse. Left alone near an enemy man, a horse is stolen.
+ja 空いている自軍の馬（騎手や砲の馬は数えません）。予約済みの馬は待機中の新兵用です。馬牧場で売っています（1頭40金）。騎兵、胸甲騎兵、野戦砲、臼砲、火薬馬車の訓練には、その建物にいる馬、なければ牧場の空いている馬、それもなければ牧場がその場で1頭訓練します（40金追加）。1クリックで両方行います。誰でも空いている馬に騎乗できます。敵兵の近くに放置された馬は盗まれます。
+
+> Supply: %d of %d used
+ja 補給：%d / %d使用中
+
+> Workers %d · Army %d · In production %d.\nEvery unit takes supply. Each %s and %s raises the cap, up to %d.
+ja 労働ユニット%d · 軍%d · 生産中%d。\nすべてのユニットが補給を使います。%sと%sごとに上限が上がります（最大%d）。
+
+> Pays for everything. Labourers on Farms bring in the harvests; a Town Hall's soil runs out in time.
+ja すべての支払いに使います。農場の労働者が収穫を運び、市庁舎の地力はやがて尽きます。
+
+> Black powder for muskets, cannons and mortars, and for refilling soldiers. Labourers grind it at the Powder Mill.
+ja マスケット銃、大砲、臼砲、兵士の補充に使う黒色火薬。労働者が火薬工場で作ります。
+
+> Pays for everything. Grubs haul food from Feeding Pits to a Burrow: longer hauls pay more.
+ja すべての支払いに使います。幼虫が餌場から巣穴へ食料を運びます：遠いほど多く稼げます。
+
+> Bodies falling near a Brood Pen, grubs on HARVEST, and SACRIFICE at the Pen. Pays for the big creatures.
+ja 巣群の囲いの近くで倒れた死骸、収穫中の幼虫、囲いでの生贄から得られます。大型生物の費用に使います。
+
+> Nothing to explain there.
+ja ここには説明することがありません。
+
+> behind the hall
+ja 本拠の後方
+
+> about even
+ja ほぼ互角
+
+> ECONOMY
+ja 経済
+
+> Only a built gate can be locked.
+ja 施錠できるのは完成した門だけです。
+
+> Something is in the gateway.
+ja 門の通路に何かがあります。
+
+> Not enough gold for the whole wall.
+ja 壁全体を建てる金が足りません。
+
+> its Mill grinds
+ja 火薬工場の生産
+
+> its crushers pay
+ja 粉砕機の収益
+
+> The %s at your %s is spent: %s at a quarter. Expand to fresh %s.
+ja %sが枯渇（%s）：%sは4分の1。新しい%sへ拡張を。
+
+> The %s at your %s is running low (%d%% left): expand to fresh %s soon.
+ja %sが残り少ない（%s、残り%d%%）：早めに新しい%sへ拡張を。
+
+> Harvest in %ds
+ja 収穫まで%d秒
+
+> +%d gold%s
+ja 金+%d%s
+
+> Haulers %d/%d
+ja 馬引き %d/%d
+
+> Soil: %d%% (%d gold)%s
+ja 地力：%d%%（金%d）%s
+
+> Saltpetre: %d%% (%d powder)%s
+ja 硝石：%d%%（火薬%d）%s
+
+> allows 2 Farms and 1 Powder Mill nearby
+ja 近くに農場2つと火薬工場1つを建設可能
+
+> Ore: %d left%s
+ja 鉱石：残り%d%s
+
+> Coal: %d%%%s
+ja 石炭：%d%%%s
+
+> allows 2 Boilers and 2 Ore Crushers nearby
+ja 近くにボイラー2つと鉱石粉砕機2つを建設可能
+
+> Horses here: %d (Horsemen, Dragoons, cannons, mortars and wagons need one each)
+ja ここの馬：%d頭（騎兵、竜騎兵、大砲、臼砲、馬車は各1頭必要）
+
+> Eggs: %d / %d%s
+ja 卵：%d / %d%s
+
+> Ground: %d%% (%d biomass)%s
+ja 土地：%d%%（バイオマス%d）%s
+
+> Efficiency %d%%: %d/%d %s
+ja 効率%d%%：%d/%d %s
+
+> %s %d%%
+ja %s %d%%
+
+> %s%d kill%s
+ja %s撃破%d%s
+
+> +%d%% damage
+ja ダメージ+%d%%
+
+> soil
+ja 地力
+
+> saltpetre
+ja 硝石
+
+> ore
+ja 鉱石
+
+> coal
+ja 石炭
+
+> ground
+ja 土地
+
+> gold
+ja 金
+
+> powder
+ja 火薬
+
+> spoils
+ja 屍肉
+
+> biomass
+ja バイオマス
+
+> energy
+ja エネルギー
+
+> %d gold
+ja 金%d
+
+> %d powder
+ja 火薬%d
+
+> %d spoils
+ja 屍肉%d
+
+> %d biomass
+ja バイオマス%d
+
+> %d ore
+ja 鉱石%d
+
+> %d energy
+ja エネルギー%d
+
+> Your Boilers' coal is spent: they fill no more batteries. Build a Clocktower on fresh ground.
+ja ボイラーの石炭が枯渇：もう電池を充填しません。新しい土地に時計塔を建ててください。
+
+> Your Boilers' coal is running low (%d%% left): expand to fresh ground soon.
+ja ボイラーの石炭が残り少ない（残り%d%%）：早めに新しい土地へ拡張を。
+
+> The ground around your %s is spent: barren, its pits yield nothing. Grow a Burrow on fresh ground.
+ja %sの周囲の土地が枯渇：不毛になり、餌場は何も産みません。新しい土地に巣穴を育ててください。
+
+> The ground around your %s is running low (%d%% left): grow a Burrow on fresh ground soon.
+ja %sの周囲の土地が残り少ない（残り%d%%）：早めに新しい土地に巣穴を育ててください。
+
+> The soil around your Town Hall is barren: its farms pay nothing. Expand to fresh land.
+ja 市庁舎の周囲の地力が尽きました：農場は何も産みません。新しい土地へ拡張を。
+
+> The soil around your Town Hall is running low (%d%% left): expand to fresh land soon.
+ja 市庁舎の周囲の地力が残り少ない（残り%d%%）：早めに新しい土地へ拡張を。
+
+> Your capital has fallen: the next Burrow is the new capital.
+ja 首都が陥落しました：次の巣穴が新しい首都になります。
+
+> Must stand on swamp joined to a Burrow's swamp.
+ja 巣穴の沼地につながる沼地の上に置く必要があります。
+
+> Needs a finished Burrow (your capital) first.
+ja まず完成した巣穴（首都）が必要です。
+
+> Too far from your capital (reach %d tiles): spread your swamp (plant a Clutch Mound) to reach farther.
+ja 首都から遠すぎます（範囲%dマス）：沼地を広げて（卵塚を植えて）さらに遠くへ。
+
+> Must stand on swamp joined to your capital's.
+ja 首都の沼地につながる沼地の上に置く必要があります。
+
+> Powder bank empty: man your Powder Mills.
+ja 火薬庫が空：火薬工場に人員を配置してください。
+
+> Powder bank empty: refills wait. Man your Powder Mills.
+ja 火薬庫が空：補充は待機中。火薬工場に人員を配置してください。
+
+> Out of powder!
+ja 火薬切れ！
+
+> Musketeers
+ja マスケット兵
+
+> Cannons
+ja 大砲
+
+> Mortars
+ja 臼砲
+
+> Men
+ja 兵
+
+> %s out of powder: bring them to a Mill, Barracks, Hall or Powder Wagon.
+ja %sが火薬切れ：火薬工場、兵舎、本拠、火薬馬車へ連れて行ってください。
+
+> Can't build there: the spot is blocked.
+ja そこには建設できません：場所がふさがっています。
+
+> Can't build there: it can't be reached.
+ja そこには建設できません：たどり着けません。
+
+> the spot was blocked
+ja 場所がふさがっていた
+
+> it couldn't be reached
+ja たどり着けなかった
+
+> nobody was coming to start it
+ja 着工する者が来なかった
+
+> +%d spoils
+ja 屍肉+%d
+
+> Research Armour at the Armoury first.
+ja まず武器庫で甲冑を研究してください。
+
+> Coming soon.
+ja 近日公開。
+
+> Research %s at the %s first.
+ja まず%sで%sを研究してください。
+
+> Needs a %s first.
+ja まず%sが必要です。
+
+> No eggs ready.
+ja 準備できた卵がありません。
+
+> Queue is full.
+ja 予約がいっぱいです。
+
+> Needs a horse: build a Horse Breeder.
+ja 馬が必要です：馬牧場を建ててください。
+
+> The Horse Breeders' queues are full.
+ja 馬牧場の予約がいっぱいです。
+
+> Not enough %s for its horse (%d more).
+ja 馬に必要な%sが足りません（あと%d）。
+
+> Only one %s per %s.
+ja %sは%sごとに1つだけです。
+
+> Supply is maxed out.
+ja 補給が上限に達しています。
+
+> Need more supply: build a %s.
+ja 補給が足りません：%sを建ててください。
+
+> Can't research that here.
+ja ここでは研究できません。
+
+> Already done.
+ja 研究済みです。
+
+> Already in the queue.
+ja すでに予約済みです。
+
+> Research %s first.
+ja まず%sを研究してください。
+
+> %s unlocked.
+ja %sが解放されました。
+
+> %s researched: %s
+ja %sを研究完了：%s
+
+> Can't upgrade that.
+ja それは改良できません。
+
+> Already a %s.
+ja すでに%sです。
+
+> Already upgrading.
+ja すでに改良中です。
+
+> Your %s has grown into a %s: up to %d eggs.
+ja %sが%sに成長しました：卵は最大%d個。
+
+> No Barracks, Armoury or Powder Wagon to refit at.
+ja 再装備できる兵舎、武器庫、火薬馬車がありません。
+
+> Can't build on a ramp: build at the top or the bottom of it.
+ja 坂道には建設できません：坂の上か下に建ててください。
+
+> Blocked.
+ja ふさがっています。
+
+> Blocked: a building is planned there.
+ja ふさがっています：そこには建物が予定されています。
+
+> Brood structures must grow on your swamp.
+ja 巣群の構造物は自軍の沼地の上で育てる必要があります。
+
+> Keep the ramp clear.
+ja 坂道をふさがないでください。
+
+> Too close to your other %s: it needs its own ground.
+ja 他の%sに近すぎます：独自の土地が必要です。
+
+> Each Burrow allows one Brood Pen: raise another Burrow at home for more.
+ja 巣穴1つにつき巣群の囲いは1つ：さらに作るには本拠に巣穴を増やしてください。
+
+> Each %s allows %d %s. Expand for more.
+ja %s1つにつき%d個の%sまで。拡張して増やしてください。
+
+> Must be near your %s.
+ja %sの近くに置く必要があります。
+
+> Not enough energy: FOG needs %d (it fills over time, faster on swamp).
+ja エネルギー不足：霧には%d必要です（時間で回復、沼地上では速い）。
+
+> Not enough charge: the Stormcaller recharges inside a Clockwork field.
+ja 充電不足：嵐呼びは時計仕掛けのフィールド内で充電します。
+
+> Not enough energy: a storm burns %d stored batteries.
+ja エネルギー不足：嵐は保管中の電池を%d個消費します。
+
+> Miasma isn't ready yet (%ds).
+ja 瘴気はまだ使えません（%d秒）。
+
+> The balloon must hover over open ground to take men aboard.
+ja 兵を乗せるには、気球は開けた地面の上に浮かんでいる必要があります。
+
+> Only Musketeers and Labourers fit in the basket.
+ja カゴに乗れるのはマスケット兵と労働者だけです。
+
+> The basket is full (%d men).
+ja カゴは満員です（%d人）。
+
+> Pick one of your constructs to overload.
+ja 過負荷にする自軍の機械を選んでください。
+
+> No Ornithopter here carries a battery.
+ja ここに電池を運んでいるオーニソプターはいません。
+
+> Nobody here can cast that.
+ja ここにはそれを使える者がいません。
+
+> Pick an enemy unit (on the ground or a flyer; not a building).
+ja 敵ユニットを選んでください（地上か飛行ユニット。建物は不可）。
+
+> A Mist Toad is aiming its tongue at your %s: move it away or stun the Toad!
+ja 霧ガエルが%sに舌を向けています：離れるか、カエルを気絶させてください！
+
+> Tongue!
+ja 舌！
+
+> Tongue! (staggered)
+ja 舌！（よろめき）
+
+> %s is defeated!
+ja %sが敗北しました！
+
+> Your forces are under attack!
+ja 部隊が攻撃を受けています！
+
+> Our allies are under attack!
+ja 同盟軍が攻撃を受けています！
+
+> Your base is under attack!
+ja 本拠が攻撃を受けています！
+
+> Your workers are under attack!
+ja 労働ユニットが攻撃を受けています！
+
+> Horses: %d%s
+ja 馬：%d%s
+
+> (%d reserved)
+ja （%d頭予約済み）
+
+> loose horse caught
+ja 放れ馬を捕獲
+
+> A horse was stolen!
+ja 馬が盗まれました！
+
+> horse taken
+ja 馬を奪われた
+
+> loose horse
+ja 放れ馬
+
+> Socket Bayonet
+ja ソケット銃剣
+
+> Shot Pouch
+ja 弾薬盒
+
+> Refit called off: the place is gone. Paid back.
+ja 再装備を中止：施設がなくなりました。返金済み。
+
+> A %s couldn't reach the place to be refitted. Paid back.
+ja %sが再装備の場所にたどり着けませんでした。返金済み。
+
+> seasoned horse (rank %d)
+ja 熟練の馬（ランク%d）
+
+> a horse fell
+ja 馬が倒れた
+
+> +%d shots
+ja +%d発
+
+> battery burst!
+ja 電池が破裂！
+
+> No horse: HARNESS one to move it.
+ja 馬なし：動かすには馬具装着を。
+
+> out of reach
+ja 射程外
+
+> tongue broken
+ja 舌が切れた
+
+> No horse to limber up: HARNESS one first.
+ja 牽引する馬がいません：まず馬具装着を。
+
+> That Town Hall has all its haulers.
+ja その市庁舎の馬引きは満員です。
+
+> That %s is fully crewed.
+ja その%sは人員が満員です。
+
+> They can't reach the balloon: it must hover over ground they can walk to.
+ja 気球にたどり着けません：歩いて行ける地面の上に浮かんでいる必要があります。
+
+> survived the fall
+ja 落下を生き延びた
+
+> out of gas
+ja ガス切れ
+
+> OVERLOAD!
+ja 過負荷！
+
+> wound up
+ja 巻き上げ完了
+
+> burnt out
+ja 焼き切れ
+
+> Holding fire: own men where it lands
+ja 射撃停止：着弾点に味方
+
+> Holding fire: own men in the blast
+ja 射撃停止：爆発範囲に味方
+
+> Not enough ore to repair.
+ja 修理する鉱石が足りません。
+
+> No Brood Pen to offer them at.
+ja 捧げる巣群の囲いがありません。
+
+> Hauler: waiting at the Town Hall for a horse or a keg to fetch.
+ja 馬引き：市庁舎で運ぶ馬か樽を待っています。
+
+> Hauler: carrying a powder keg to the wagon (it blows up if he's killed!)
+ja 馬引き：火薬樽を馬車へ運搬中（倒されると爆発！）
+
+> Hauler: fetching a powder keg from the Powder Mill.
+ja 馬引き：火薬工場へ火薬樽を取りに行っています。
+
+> Hauler: bringing horses to a gun.
+ja 馬引き：馬を砲へ連れて行っています。
+
+> Hauler: leading %d horse%s to the buildings that need them.
+ja 馬引き：馬%d頭%sを必要な建物へ引いています。
+
+> Hauler: going for a horse.
+ja 馬引き：馬を取りに行っています。
+
+> risen!
+ja 復活！
+
+> crate dropped
+ja 木箱を落とした
+
+> Your Powder Wagon blew up!
+ja 火薬馬車が爆発しました！
+
+> Pack
+ja 収納
+
+> %d horses
+ja 馬%d頭
+
+> +%d harvest
+ja 収穫+%d
+
+> CAPITAL
+ja 首都
+
+> THANKS
+ja ありがとう
+
+> OOPS
+ja しまった
+
+> WAIT
+ja 待って
+
+> ATTACK?
+ja 攻撃する？
+
+> Nothing damaged there to repair.
+ja そこに修理が必要なものはありません。
+
+> crate lost
+ja 木箱を失った
+
+> IDLE
+ja 待機
+
+> ARMY
+ja 軍
+
+> MAKE
+ja 生産
+
+> Group %d set (%d).
+ja グループ%dを設定（%d）。
+
+> Group %d cleared.
+ja グループ%dを解除。
+
+> Select something to add to group %d.
+ja グループ%dに追加するものを選択してください。
+
+> Added %d to group %d (now %d).
+ja %d体をグループ%dに追加（現在%d）。
+
+> Group %d is empty.
+ja グループ%dは空です。
+
+> Group %d is empty: Ctrl+%d sets it from the selection.
+ja グループ%dは空です：Ctrl+%dで選択中のものを設定。
+
+> Group %d is empty: select something and hold the button.
+ja グループ%dは空です：何かを選択してボタンを長押し。
+
+> No idle workers.
+ja 待機中の労働ユニットはいません。
+
+> No army yet.
+ja まだ軍がいません。
+
+> No buildings that make anything yet.
+ja まだ生産できる建物がありません。
+
+> View F%d saved.
+ja 視点F%dを保存。
+
+> View F%d is empty: %s saves this view.
+ja 視点F%dは空です：%sでこの視点を保存。
+
+> Shift+F%d
+ja Shift+F%dキー
+
+> hold the tab
+ja タブを長押し
+
+> View F%d
+ja 視点F%d
+
+> F%d: jump to the saved view. Shift+F%d: save this view here.
+ja F%d：保存した視点へ移動。Shift+F%d：この視点をここに保存。
+
+> Tap: jump to the saved view (an empty one saves this view). Hold: save this view here.
+ja タップ：保存した視点へ移動（空なら現在の視点を保存）。長押し：この視点をここに保存。
+
+> Idle workers
+ja 待機中の労働ユニット
+
+> Select every idle worker and jump to the first.
+ja 待機中の労働ユニットをすべて選択し、最初の1体へ移動。
+
+> Army
+ja 軍
+
+> Select every soldier you have.
+ja すべての兵士を選択。
+
+> Make
+ja 生産
+
+> Select every building that makes something (the Town Hall too), to train from all of them at once.
+ja 何かを生産する建物をすべて選択（市庁舎も）、まとめて訓練できます。
+
+> Group %d
+ja グループ%d
+
+> %d: select it (twice: jump to it). Ctrl+%d: set it to the selection. Shift+%d: add the selection to it. Alt+%d: set it and take those units out of every other group (Shift+Alt+%d: add them and take them out). To drop a unit: select the group, Shift+click the unit off, Ctrl+%d.
+ja %d：選択（2回で移動）。Ctrl+%d：選択中のものに設定。Shift+%d：選択中のものを追加。Alt+%d：設定し、それらのユニットを他のグループから外す（Shift+Alt+%d：追加して他から外す）。ユニットを外すには：グループを選択し、Shift+クリックで外してから Ctrl+%d。
+
+> Tap: select it (twice: jump to it). Hold: keep the selection here.
+ja タップ：選択（2回で移動）。長押し：現在の選択をここに保存。
+
+> Income
+ja 収入
+
+> Spent
+ja 支出
+
+> Units trained
+ja 訓練したユニット
+
+> Structures built
+ja 建てた構造物
+
+> Units killed
+ja 倒したユニット
+
+> Units lost
+ja 失ったユニット
+
+> Structures razed
+ja 破壊した構造物
+
+> Structures lost
+ja 失った構造物
+
+> Damage dealt
+ja 与えたダメージ
+
+> Value destroyed
+ja 破壊した価値
+
+> Peak army value
+ja 最大の軍の価値
+
+> %s WINS
+ja %sの勝利
+
+> DRAW
+ja 引き分け
+
+> VICTORY
+ja 勝利
+
+> DEFEAT
+ja 敗北
+
+> Easy
+ja 易しい
+
+> Normal
+ja 普通
+
+> Hard
+ja 難しい
+
+> Brutal
+ja 残酷
+
+> %s   ·   %d:%02d   ·   %s AI   ·   %d players
+ja %s   ·   %d:%02d   ·   %s AI   ·   %d人
+
+> Top killers
+ja 撃破数上位
+
+> INCOME
+ja 収入
+
+> WORKERS
+ja 労働ユニット
+
+> PLAY AGAIN
+ja もう一度
+
+> VIEW MAP
+ja マップを見る
+
+> COPY LOG
+ja ログをコピー
+
+> You (%s)
+ja あなた（%s）
+
+> The
+ja The
+
+> SANDBOX <
+ja サンドボックス <
+
+> SANDBOX >
+ja サンドボックス >
+
+> CONTROL
+ja 操作
+
+> AI: OFF
+ja AI：オフ
+
+> FOG: OFF
+ja 霧：オフ
+
+> FOG: ON
+ja 霧：オン
+
+> SPEED x%d
+ja 速度 x%d
+
+> CLOCK
+ja 時計
+
+> DELETE
+ja 削除
+
+> KILL ALL OF P%d
+ja P%dを全滅
+
+> Click the map to place it (Shift: keep placing).
+ja マップをクリックして配置（Shift：続けて配置）。
+
+> Tap the map to place it.
+ja マップをタップして配置。
+
+> %s for player %d: %s
+ja %s（プレイヤー%d）：%s
+
+> Click anything to remove it.
+ja クリックで何でも削除。
+
+> Tap anything to remove it.
+ja タップで何でも削除。
+
+> Pick something to place.
+ja 配置するものを選んでください。
+
+> No room there.
+ja そこには空きがありません。
+
+> Free · all vision
+ja 自由 · 全視界
+
+> Follow
+ja 追従
+
+> Free · %s vision
+ja 自由 · %sの視界
+
+> P%d is out.
+ja P%dは脱落しました。
+
+> Free camera · P%d's vision (pick Follow again to resume)
+ja 自由カメラ · P%dの視界（再開するにはもう一度「追従」）
+
+> P%d is out: back to all vision.
+ja P%dは脱落：全視界に戻ります。
+
+> STANDARD
+ja 標準
+
+> MINIMAP TOP RIGHT
+ja ミニマップ右上
+
+> CUSTOM 1
+ja カスタム1
+
+> CUSTOM 2
+ja カスタム2
+
+> CUSTOM 3
+ja カスタム3
+
+> HOTKEY BAR
+ja ショートカットバー
+
+> SELECTION
+ja 選択
+
+> COMMANDS
+ja コマンド
+
+> USE THIS LAYOUT
+ja この配置を使う
+
+> » IN USE
+ja » 使用中
+
+> POSITIONS
+ja 位置
+
+> HOTKEYS
+ja ショートカット
+
+> START FROM
+ja 元にする配置
+
+> SELECTION −
+ja 選択 −
+
+> SELECTION +
+ja 選択 +
+
+> RESET
+ja リセット
+
+> press a key…
+ja キーを押してください…
+
+> Built-in layouts can't be changed: pick a CUSTOM slot.
+ja 内蔵の配置は変更できません：カスタム枠を選んでください。
+
+> Drag the boxes to move them. Saved as you go.
+ja 枠をドラッグして移動。自動で保存されます。
+
+> Built-in layout. Pick a CUSTOM slot to make your own.
+ja 内蔵の配置です。自分用に作るにはカスタム枠を選んでください。
+
+> (Enter: chat)
+ja （Enter：チャット）
+
+> Cuts off a route
+ja 経路を遮断
+
+> Narrows a path
+ja 通路を狭める
+
+> blue
+ja 青
+
+> yellow
+ja 黄
+
+> That %s's ground is spent: it yields nothing. Work fresh land.
+ja その%sの土地は枯渇：何も産みません。新しい土地で作業してください。
+
+> spent
+ja 枯渇
+
+> Waiting for the other player...
+ja 相手プレイヤーを待っています...
+
+> Online: the match keeps running.
+ja オンライン：試合は進行し続けます。
+
+> NO
+ja いいえ
+
+> NEXT
+ja 次へ
+
+> YES, SURRENDER
+ja はい、降伏する
+
+> YES, LEAVE
+ja はい、退出する
+
+> BACK TO THE MATCH
+ja 試合に戻る
+
+> Give up this match? Your buildings fall.
+ja この試合を諦めますか？　あなたの建物は崩れ落ちます。
+
+> Leave the match? It ends for your friend too.
+ja 試合を抜けますか？　フレンドの試合も終了します。
+
+> Leave the match? A computer plays your side.
+ja 試合を抜けますか？　あなたの陣営はコンピューターが引き継ぎます。
+
+> PAUSE  (%d LEFT)
+ja 一時停止（残り%d回）
+
+> No pauses left.
+ja 一時停止の残りがありません。
+
+> The host's game is in the background: the match goes on when it is back.
+ja ホストのゲームがバックグラウンドにあります：戻ると試合が再開します。
+
+> Waiting for the host...
+ja ホストを待っています...
+
+> (nothing playing)
+ja （再生中のものはありません）
+
+> %s resumed the match.
+ja %sが試合を再開しました。
+
+> The pause ran out: the match goes on.
+ja 一時停止の時間が切れました：試合が再開します。
+
+> The host's game is in the background: the match waits.
+ja ホストのゲームがバックグラウンドにあります：試合は待機中です。
+
+> The host's game is in the background.
+ja ホストのゲームがバックグラウンドにあります。
+
+> Your game was in the background.
+ja あなたのゲームはバックグラウンドにありました。
+
+> Paused by %s
+ja %sが一時停止
+
+> %s's game went to the background.
+ja %sのゲームがバックグラウンドに移りました。
+
+> %s left the game. A computer plays on.
+ja %sがゲームを抜けました。コンピューターが引き継ぎます。
+
+> That order was refused: it is not yours (any more).
+ja その命令は拒否されました：（もう）あなたのユニットではありません。
+
+> That order was refused: its target is gone.
+ja その命令は拒否されました：対象がもういません。
+
+> That order was refused by the host.
+ja その命令はホストに拒否されました。
+
+> That order can't be given online yet.
+ja その命令はまだオンラインでは出せません。
+
+> That order can't be sent online.
+ja その命令はオンラインでは送れません。
+
+> Can't build that yet.
+ja まだそれは建てられません。

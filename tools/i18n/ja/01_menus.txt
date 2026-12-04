@@ -1,0 +1,556 @@
+# Japanese for tools/i18n/01_menus.txt (see docs/more_languages.md)
+
+> Where are you playing?
+ja どこでプレイしますか？
+
+> COMPUTER
+ja パソコン
+
+> MOBILE
+ja モバイル
+
+> Mouse and keyboard.\nClick, drag to select, right-click\nto command, letter hotkeys.
+ja マウスとキーボード。\nクリック、ドラッグで選択、右クリックで\n命令、文字のショートカットキー。
+
+> Touch.\nTap, drag, pinch to zoom.\nPlayed with the phone sideways.
+ja タッチ操作。\nタップ、ドラッグ、ピンチでズーム。\n端末を横向きにして遊びます。
+
+> You can change this later in Settings.
+ja あとで設定から変更できます。
+
+> THE GAME CLOSED UNEXPECTEDLY
+ja ゲームが予期せず終了しました
+
+> Last time the game didn't close normally (a crash, or the phone shut it). COPY the report and paste it to the developer.
+ja 前回、ゲームが正常に終了しませんでした（クラッシュ、または端末による終了）。レポートをコピーして開発者に送ってください。
+
+> Your match was autosaved: CONTINUE is on the menu.
+ja 試合は自動保存されています：メニューの「続きから」で再開できます。
+
+> COPY REPORT
+ja レポートをコピー
+
+> COPIED!
+ja コピー完了！
+
+> COPY
+ja コピー
+
+> MENU
+ja メニュー
+
+> CONTINUE  (%s, %d:%02d)
+ja 続きから  （%s、%d:%02d）
+
+> Crown
+ja 王冠
+
+> Brood
+ja 巣群
+
+> Clockwork
+ja 時計仕掛け
+
+> Random
+ja ランダム
+
+> Fits map
+ja マップに合わせる
+
+>  vs 
+ja  対 
+
+> EDITOR
+ja エディター
+
+> HOW TO PLAY
+ja 遊び方
+
+> SKIRMISH
+ja スカーミッシュ
+
+> SETTINGS
+ja 設定
+
+> MATCH LOGS
+ja 試合ログ
+
+> playing on computer
+ja パソコンでプレイ中
+
+> playing on mobile
+ja モバイルでプレイ中
+
+> COPY puts a match's log on the clipboard, ready to paste.
+ja 「コピー」で試合ログをクリップボードに入れ、そのまま貼り付けられます。
+
+> No logs yet: play a match.
+ja ログはまだありません：試合をプレイしてください。
+
+> Unfinished or closed match
+ja 未完了または終了した試合
+
+> BACK
+ja 戻る
+
+> SANDBOX
+ja サンドボックス
+
+> Set up any match, then spawn any unit or building for any player, hand out resources, lift the fog, take control of any side, switch AIs off and speed up time.
+ja 好きな試合を設定し、どのプレイヤーにもユニットや建物を出現させ、資源を配り、戦場の霧を晴らし、どの陣営でも操作し、コンピューターを止め、時間を早められます。
+
+> MAP EDITOR
+ja マップエディター
+
+> Maps of any size, 1v1 to 4v4: paint high ground, ramps, water or lava, fords, trees and rocks in any biome, place decorations and start and hall spots with their teams, mirror it all for fairness, CHECK it, then save and play it in Skirmish.
+ja どんな大きさのマップも、1v1から4v4まで：高台、坂道、水や溶岩、浅瀬、木や岩をどのバイオームにも描き、装飾や開始地点・本拠地点をチームごとに配置し、公平のためにすべて左右対称にし、チェックしてから保存してスカーミッシュで遊べます。
+
+> LANGUAGE
+ja 言語
+
+> MUSIC
+ja 音楽
+
+> MUSIC LEVEL
+ja 音楽の音量
+
+> SOUND
+ja 効果音
+
+> SOUND LEVEL
+ja 効果音の音量
+
+> AMBIENCE
+ja 環境音
+
+> AMBIENCE LEVEL
+ja 環境音の音量
+
+> MINIMAP SOLIDITY
+ja ミニマップの不透明度
+
+> MUSIC PLAYER
+ja 音楽プレイヤー
+
+> PATCH NOTES
+ja 更新履歴
+
+> ANIMATION VIEWER
+ja アニメーション閲覧
+
+> INTERFACE LAYOUT & HOTKEYS
+ja 画面配置とショートカットキー
+
+> PLAYING ON: %s
+ja プレイ環境：%s
+
+> IN-GAME INTERFACE SIZE
+ja ゲーム内UIの大きさ
+
+> AUTO (%d%%)
+ja 自動（%d%%）
+
+> FULL SCREEN
+ja 全画面
+
+> ON
+ja オン
+
+> OFF
+ja オフ
+
+> COMMAND KEYS
+ja コマンドキー
+
+> GRID (QWER/ASDF/ZXCV)
+ja グリッド（QWER/ASDF/ZXCV）
+
+> BY NAME
+ja 名前順
+
+> TOOLTIPS
+ja ツールチップ
+
+> BUILD GRID
+ja 建設グリッド
+
+> ONE-FINGER DRAG
+ja 1本指ドラッグ
+
+> BOX-SELECTS
+ja 範囲選択
+
+> MOVES THE VIEW
+ja 視点移動
+
+> VERSION %s%s
+ja バージョン %s%s
+
+>   (THIS VERSION)
+ja   （このバージョン）
+
+> IN A MATCH PLAY
+ja 試合中の再生
+
+> YOUR FACTION + A LITTLE OF THE ENEMY
+ja 自陣営＋敵陣営を少し
+
+> YOUR FACTION ONLY
+ja 自陣営のみ
+
+> EVERYTHING, SHUFFLED
+ja すべてをシャッフル
+
+> ONLY THE TICKED PIECES
+ja チェックした曲のみ
+
+> Now playing: 
+ja 再生中：
+
+> Tap a piece to listen.
+ja 曲をタップして試聴。
+
+> THE CROWN
+ja 王冠
+
+> THE BROOD
+ja 巣群
+
+> THE CLOCKWORK
+ja 時計仕掛け
+
+> OVERTURES
+ja 序曲
+
+> PLAY
+ja 再生
+
+> PAUSE
+ja 一時停止
+
+> Battle
+ja 戦闘
+
+> Main menu
+ja メインメニュー
+
+> Calm
+ja 平穏
+
+> BASICS
+ja 基本
+
+> CROWN
+ja 王冠
+
+> BROOD
+ja 巣群
+
+> CLOCKWORK
+ja 時計仕掛け
+
+> CONTROLS
+ja 操作
+
+> PLAYER
+ja プレイヤー
+
+> FACTION
+ja 陣営
+
+> COLOUR
+ja 色
+
+> PLAN
+ja 作戦
+
+> TEAM
+ja チーム
+
+> TEAM %d
+ja チーム%d
+
+> +  ADD PLAYER
+ja ＋  プレイヤー追加
+
+> Same TEAM number = allies.  BRUTAL AI cheats (+50% income) and never lets up.
+ja チーム番号が同じなら味方。残酷なコンピューターはズルをし（収入+50%）、決して手を緩めません。
+
+> No YOU in the match: the computer plays every side and you watch.
+ja 試合に「あなた」がいません：コンピューターが全陣営を操作し、あなたは観戦します。
+
+> MAP
+ja マップ
+
+> - YOUR OWN MAPS -
+ja - 自作マップ -
+
+> START
+ja 開始
+
+> WATCH
+ja 観戦
+
+> YOU
+ja あなた
+
+> EASY AI
+ja 易しいAI
+
+> NORMAL AI
+ja 普通のAI
+
+> HARD AI
+ja 難しいAI
+
+> BRUTAL AI
+ja 残酷なAI
+
+> RANDOM
+ja ランダム
+
+> RANDOM PLAN
+ja ランダム作戦
+
+> How this computer player plays. Air rush and Extreme rush are Brood only (others play Balanced).
+ja このコンピューターの戦い方。空中ラッシュと極端なラッシュは巣群専用です（他陣営は均衡で戦います）。
+
+> Balanced
+ja 均衡
+
+> Rush
+ja ラッシュ
+
+> Economy
+ja 経済
+
+> Timing attack
+ja タイミング攻撃
+
+> Air rush
+ja 空中ラッシュ
+
+> Extreme rush
+ja 極端なラッシュ
+
+> Blue
+ja 青
+
+> Red
+ja 赤
+
+> Green
+ja 緑
+
+> Yellow
+ja 黄
+
+> Purple
+ja 紫
+
+> Orange
+ja 橙
+
+> Teal
+ja 青緑
+
+> Pink
+ja 桃
+
+> One of %d maps that hold %d players, picked when the match starts.
+ja %d個のマップから1つ（%d人対応）、試合開始時に選ばれます。
+
+> The only map that holds %d players: %s.
+ja %d人に対応するマップはこれだけです：%s。
+
+> Your map: %s, %dx%d, %d start spots.  %s.  %s
+ja 自作マップ：%s、%dx%d、開始地点%d。  %s。  %s
+
+> Passed the editor's CHECK.
+ja エディターのチェックに合格。
+
+> Not checked, or CHECK found problems.
+ja 未チェック、またはチェックで問題あり。
+
+> %s, %dx%d, up to %d players. %s  %s.
+ja %s、%dx%d、最大%d人。%s  %s。
+
+> Open ground around a central hill.
+ja 中央の丘を囲む開けた地形。
+
+> Main bases on high ground, one ramp down.
+ja 本拠は高台、下りの坂道は1本。
+
+> Rivers you can only cross at the fords.
+ja 浅瀬でしか渡れない川。
+
+>   84x60, up to 4 players.  
+ja   84x60、最大4人。  
+
+> Grass
+ja 草原
+
+> Autumn
+ja 秋
+
+> Desert
+ja 砂漠
+
+> Snow
+ja 雪原
+
+> Volcanic
+ja 火山
+
+> Marsh
+ja 湿地
+
+> Heath
+ja 荒野
+
+> Jungle
+ja 密林
+
+> Canyon
+ja 峡谷
+
+> Tundra
+ja ツンドラ
+
+> Ashland
+ja 灰の地
+
+> Pinewood
+ja 松林
+
+> Steppe
+ja ステップ
+
+> Coast
+ja 海岸
+
+> Oldkingdom
+ja 古王国
+
+> Bog
+ja 泥炭地
+
+> Glowwood
+ja 光の森
+
+> Fall
+ja 晩秋
+
+> Badlands
+ja 悪地
+
+> Várzea
+ja ヴァルゼア
+
+> Highlands
+ja 高地
+
+> Sertão
+ja セルタン
+
+> This map has %d start spots.
+ja このマップの開始地点は%d個です。
+
+> No map in this pool holds %d players.
+ja このプールに%d人対応のマップはありません。
+
+> %s holds %d players.
+ja %sは%d人対応です。
+
+> Everyone is on one team.
+ja 全員が同じチームです。
+
+> Random 1v1 maps
+ja ランダム1v1マップ
+
+> Random 2v2 maps
+ja ランダム2v2マップ
+
+> Random 1v1+2v2 maps
+ja ランダム1v1+2v2マップ
+
+> Random 3v3 maps
+ja ランダム3v3マップ
+
+> Random 1v1+2v2+3v3 maps
+ja ランダム1v1+2v2+3v3マップ
+
+> Random 4v4 maps
+ja ランダム4v4マップ
+
+> Random all maps
+ja ランダム全マップ
+
+> %s (your map, %s, %dx%d)
+ja %s（自作マップ、%s、%dx%d）
+
+> Turn your phone sideways
+ja 端末を横向きにしてください
+
+> This game plays in landscape.
+ja このゲームは横画面で遊びます。
+
+> Press F11 to go full screen, and F11 again to leave it
+ja F11で全画面に、もう一度F11で解除します
+
+> BATTLE REPORT
+ja 戦闘報告
+
+> SAME DELAY FOR BOTH PLAYERS: ON
+ja 両者に同じ遅延：オン
+
+> SAME DELAY FOR BOTH PLAYERS: OFF
+ja 両者に同じ遅延：オフ
+
+> On: the host's own orders wait as long as the friend's take to arrive over the internet, so neither side reacts faster.
+ja オン：ホスト自身の命令も、友人の命令がインターネット越しに届くのと同じだけ待つので、どちらかが速く反応することはありません。
+
+> Ping to your friend: %d ms
+ja 友人へのPing：%d ms
+
+> Ping to the host: %d ms
+ja ホストへのPing：%d ms
+
+> No answer from the host yet. Check the room code, and that the host's room is still open. Still trying...
+ja ホストからまだ応答がありません。ルームコードと、ホストのルームがまだ開いているか確認してください。接続を試行中...
+
+> PLAY ONLY THE TICKED PIECES:
+ja チェックした曲のみ再生：
+
+> Every ElevenLabs piece and the best of the rest
+ja ElevenLabsの全曲と、その他の優れた曲
+
+> Every piece
+ja 全曲
+
+> Untick everything, then tick the pieces you want
+ja すべて外してから、聴きたい曲にチェック
+
+> RECOMMENDED
+ja おすすめ
+
+> MAIN MENU PICTURE
+ja メインメニューの絵
+
+> %d of %d campaign pictures seen
+ja キャンペーンの絵 %d / %d 枚を閲覧済み
+
+> Pick the picture behind the main menu. Pictures from the campaign open as you see them in its missions.
+ja メインメニューの背景の絵を選びます。キャンペーンの絵はミッションで見ると解放されます。
+
+> PLAY THE CAMPAIGN
+ja キャンペーンをプレイ
+
+> A NEW ONE EACH TIME THE GAME STARTS
+ja 起動ごとに新しい絵
+
+> Play the campaign to see this picture.
+ja キャンペーンをプレイするとこの絵が見られます。
+
+> DEFAULT
+ja デフォルト

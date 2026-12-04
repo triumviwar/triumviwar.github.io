@@ -1,0 +1,64 @@
+# Japanese for tools/i18n/17_ballista.txt (see docs/more_languages.md)
+
+> Spring Ballista
+ja バネ式バリスタ
+
+> A bolt thrower on cog wheels: its spring fires a giant screw in a straight line that goes THROUGH its target into one or two behind it. Hard on armoured units and buildings, poor against swarms of light units, and it cannot shoot anything closer than 2 tiles or in the air. No set-up: it fires as soon as it stops, and on the move at what is ahead of it, but the spring is wound again only while it stands (a slow reload). One Winder is built in; up to 4 more can BOARD it: each makes it reload and move 10% faster. They push it and crank it, and they can be shot. Made at the Light Works once an Escapement works. Costs Tension.
+ja 歯車の車輪に乗ったボルト投射機：バネで巨大なネジを一直線に放ち、標的を貫いて後ろの1〜2体にも当たります。重装ユニットや建物に強く、軽装ユニットの群れには弱く、2タイルより近くと空中は撃てません。設置不要：止まればすぐ撃ち、移動中も前方を撃ちますが、バネを巻き直せるのは止まっている間だけです（装填が遅い）。ねじ巻きが1体組み込まれており、さらに最大4体が乗り込めます：1体ごとに装填と移動が10%速くなります。乗員は押して回しますが、撃たれることもあります。脱進機が稼働してから軽工房で作れます。張力が必要です。
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Spring Ballistas, Great Winders, Netters and Pendulums once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension; a Pendulum only while the Works runs on its BIG gear). It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+ja 時計仕掛けの兵舎：吊り下げラインで時計兵を組み立てる細長い工場です。脱進機が稼働し、主ゼンマイの輪がこの輪と噛み合えば、跳躍兵・バネ式バリスタ・大ねじ巻き・投網兵・振り子も作れます（張力が必要。振り子は工房が大歯車で動いているときのみ）。盾の壁（時計兵の盾構え。これも張力が必要）を研究します。歯車網との連結を保つ必要があります。
+
+> LOAD CREW
+ja 乗員搭乗
+
+> UNLOAD CREW
+ja 乗員降車
+
+> Then tap Winders (4 at most): they crew the Spring Ballista, each +10% reload and move speed. Winders selected with it climb on at once.
+ja 続けてねじ巻きをタップ（最大4体）：バネ式バリスタの乗員になり、1体ごとに装填と移動速度+10%。一緒に選択したねじ巻きはすぐに乗り込みます。
+
+> Its crew step off where they stand (its own built-in Winder stays).
+ja 乗員はその場で降ります（組み込みのねじ巻きは残ります）。
+
+> These Winders crew your nearest Spring Ballista with room: they push it and crank it (each +10% reload and move speed), and can be shot.
+ja このねじ巻きたちが、空きのある最寄りのバネ式バリスタの乗員になります：押して回し（1体ごとに装填と移動速度+10%）、撃たれることもあります。
+
+> The Winders walk over and take their places: each pushes and cranks.
+ja ねじ巻きが歩いて持ち場につきます：それぞれ押して回します。
+
+> Tap the Winders to take on as crew.
+ja 乗員にするねじ巻きをタップしてください。
+
+> The crew is full.
+ja 乗員は満員です。
+
+> No crew aboard (only its own man).
+ja 乗員なし（組み込みの1体のみ）。
+
+> They crew your nearest Spring Ballista.
+ja 最寄りのバネ式バリスタの乗員になります。
+
+> Every Ballista's crew is full.
+ja どのバリスタも乗員は満員です。
+
+> Only Winders crew a Spring Ballista.
+ja バネ式バリスタに乗れるのはねじ巻きだけです。
+
+> The Ballista's crew is full (%d Winders and its own).
+ja バリスタの乗員は満員です（ねじ巻き%d体と組み込みの1体）。
+
+> They can't reach the Ballista.
+ja バリスタにたどり着けません。
+
+> Loaded. Crew %d of %d (+%d%% reload and speed).
+ja 搭乗完了。乗員%d/%d（装填と速度+%d%%）。
+
+> Winding stops while it moves (%d s left). Crew %d of %d (+%d%% reload and speed).
+ja 移動中は巻き上げが止まります（残り%d秒）。乗員%d/%d（装填と速度+%d%%）。
+
+> Winding the spring: %d s. Crew %d of %d (+%d%% reload and speed).
+ja バネを巻き上げ中：%d秒。乗員%d/%d（装填と速度+%d%%）。
+
+> crew %d
+ja 乗員 %d

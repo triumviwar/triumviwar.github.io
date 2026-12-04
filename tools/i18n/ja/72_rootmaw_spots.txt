@@ -1,0 +1,25 @@
+# Japanese for tools/i18n/72_rootmaw_spots.txt (see docs/more_languages.md)
+
+> ROOTMAWS %d/%d
+ja 根顎獣 %d/%d
+
+> Full: the Brood Mother's swamp holds %d Rootmaws (%d/%d). Root a Mound Turtle for more.
+ja 満杯：巣母の沼地には根顎獣が%d体まで（%d/%d）。増やすには塚亀を根付かせてください。
+
+> Full: a Mound Turtle's swamp holds %d Rootmaws (%d/%d). Root another turtle for more.
+ja 満杯：塚亀の沼地には根顎獣が%d体まで（%d/%d）。増やすには別の塚亀を根付かせてください。
+
+> ROOTMAW SPOT
+ja 根顎獣の場所
+
+> SHOW ROOTMAW SPOTS
+ja 根顎獣の場所を表示
+
+> Rootmaws on this swamp
+ja この沼地の根顎獣
+
+> The Brood Mother's swamp holds %d Rootmaws, each rooted Mound Turtle's %d (their circles may not overlap). Gold marks on your swamp show where the missing ones fit best (Settings: SHOW ROOTMAW SPOTS).
+ja 巣母の沼地には根顎獣が%d体、根付いた塚亀の沼地にはそれぞれ%d体まで（その円は重なれません）。沼地の金色の印は、足りない分を置くのに最適な場所を示します（設定：根顎獣の場所を表示）。
+
+> Rootmaws rooted on this swamp, of the most it holds.
+ja この沼地に根付いた根顎獣の数と、その最大数。

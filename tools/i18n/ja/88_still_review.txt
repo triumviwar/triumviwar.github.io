@@ -1,0 +1,139 @@
+# Japanese for tools/i18n/88_still_review.txt (see docs/more_languages.md)
+
+> STILLS VIEWER
+ja スチル閲覧
+
+> SHOW PICTURE REPORT BUTTON
+ja 絵の報告ボタンを表示
+
+> A small flag on the campaign's paintings: report something that looks wrong in the picture in front of you. Your report stays on this device; nothing is sent by itself.
+ja キャンペーンの絵に小さな旗を表示：目の前の絵でおかしな所を報告できます。報告はこの端末に残り、自動では送信されません。
+
+> Report a problem in this picture
+ja この絵の問題を報告
+
+> Draw round what looks wrong in this picture, pick what kind of problem it is and write what it should be instead. Nothing is sent by itself: you copy the report and post it yourself.
+ja この絵でおかしな所を囲み、問題の種類を選び、本来どうあるべきかを書いてください。自動では送信されません：レポートをコピーしてご自身で投稿してください。
+
+> ‹ PREVIOUS
+ja ‹ 前へ
+
+> NEXT ›
+ja 次へ ›
+
+> DRAW A MARK
+ja 印を描く
+
+> OVAL
+ja 楕円
+
+> LASSO
+ja 投げ縄
+
+> MARKS
+ja 印
+
+> EXTRA OR MISSING LIMB
+ja 手足の過不足
+
+> WRONG HANDS OR FINGERS
+ja 手や指の誤り
+
+> FACE
+ja 顔
+
+> EXTRA OR MISSING WEAPON
+ja 武器の過不足
+
+> WRONG UNIFORM OR COLOUR
+ja 軍服や色の誤り
+
+> WRONG ERA OR OBJECT
+ja 時代や物の誤り
+
+> TEXT OR LETTERING
+ja 文字や銘
+
+> CREATURE ANATOMY
+ja 生物の体のつくり
+
+> PERSPECTIVE OR SCALE
+ja 遠近や縮尺
+
+> WHAT IT SHOULD BE INSTEAD
+ja 本来あるべき姿
+
+> For example: two hands on the musket, not three
+ja 例：マスケット銃を持つ手は3本ではなく2本
+
+> What should it be instead?
+ja 本来はどうあるべきですか？
+
+> DELETE THIS MARK
+ja この印を削除
+
+> SAVE REPORT
+ja 報告を保存
+
+> OPEN THE DISCORD
+ja Discordを開く
+
+> EXPORT ALL REPORTS
+ja 全報告を書き出す
+
+> Keys: B box, O oval, L lasso, M move, F fit, Delete removes the chosen mark, Esc closes.
+ja キー：B 四角、O 楕円、L 投げ縄、M 移動、F 全体表示、Delete 選んだ印を削除、Esc 閉じる。
+
+> Nothing marked: nothing kept.
+ja 印がありません：何も保存されません。
+
+> Saved: %s
+ja 保存しました：%s
+
+> Thank you! Your report is kept on this device. Press COPY REPORT, then post it on our Discord with the saved picture.
+ja ありがとうございます！報告はこの端末に保存されました。「レポートをコピー」を押し、保存した絵と一緒に私たちのDiscordに投稿してください。
+
+> The report is copied: paste it where you like.
+ja レポートをコピーしました：好きな所に貼り付けてください。
+
+> Thank you! Paste the report on our Discord with the saved picture.
+ja ありがとうございます！保存した絵と一緒にレポートを私たちのDiscordに貼り付けてください。
+
+> %d reports exported to %s (the text of them all is copied too).
+ja %d件の報告を%sに書き出しました（全文もコピーしました）。
+
+> No marks yet: pick BOX, OVAL or LASSO and draw round a problem on the picture.
+ja まだ印がありません：四角、楕円、投げ縄のどれかを選び、絵の問題の周りを囲んでください。
+
+> MARK %d
+ja 印%d
+
+> REVIEWED ✓
+ja 確認済み ✓
+
+> MARK AS REVIEWED
+ja 確認済みにする
+
+> This picture is not in the game.
+ja この絵はゲームに含まれていません。
+
+> The stills viewer is switched off in this build.
+ja このビルドではスチル閲覧はオフです。
+
+> EXPORT ALL
+ja すべて書き出す
+
+> For the designer only (removed at release). Open a still to mark what the painter got wrong: draw round it, pick the kind of problem and write what you want instead. EXPORT ALL gathers every report for Claude.
+ja デザイナー専用（リリース時に削除）。スチルを開いて画家の誤りに印を付けます：囲んで、問題の種類を選び、望む内容を書きます。「すべて書き出す」で全報告をClaude用にまとめます。
+
+> UNMARKED
+ja 未チェック
+
+> REVIEWED
+ja 確認済み
+
+> %d stills · %d marked · %d reviewed
+ja スチル%d枚 · 印あり%d · 確認済み%d
+
+> No still fits this filter.
+ja この絞り込みに合うスチルはありません。

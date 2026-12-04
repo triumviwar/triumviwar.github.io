@@ -1,0 +1,226 @@
+# Japanese for tools/i18n/55_ai_optimal.txt (see docs/more_languages.md)
+
+> Optimal
+ja 最適
+
+> OPTIMAL plays the best it can: scouts and picks from all its builds.
+ja 最適は全力で戦います：偵察し、すべての戦法から選びます。
+
+> %s (%s) plays OPTIMAL: a common opening and an early scout, then it picks its build from what it sees.
+ja %s（%s）は最適で戦う：共通の序盤と早期偵察の後、見たものから戦法を選ぶ。
+
+> GREEDY
+ja 強欲
+
+> NORMAL
+ja 普通
+
+> AGGRESSIVE
+ja 攻撃的
+
+> DEFENSIVE
+ja 防御的
+
+> UNKNOWN
+ja 不明
+
+> %s leans to %s before it scouts: %s.
+ja %sは偵察前から%sに傾いている：%s。
+
+> %s reads the enemy as %s (%s) and picks %s: %s.
+ja %sは敵を%s（%s）と判断し、%sを選ぶ：%s。
+
+> %s reads the enemy as %s (%s) but keeps %s: it has switched once this stage already, %s waits.
+ja %sは敵を%s（%s）と判断したが%sを維持：この段階ですでに一度切り替えたため、%sは保留。
+
+> %s reads the enemy as %s (%s) and keeps %s: %s cannot be played from here.
+ja %sは敵を%s（%s）と判断し%sを維持：%sはここからは実行できない。
+
+> %s reads the enemy as %s (%s) and keeps %s: %s.
+ja %sは敵を%s（%s）と判断し%sを維持：%s。
+
+> %s now plays the %s from where it stands.
+ja %sは現在の状況から%sに移行する。
+
+> %s reads the enemy as %s (%s).
+ja %sは敵を%s（%s）と判断。
+
+> %s reads the enemy as %s (%s): it is all economy, so it switches to a timing attack at %s with %s supply.
+ja %sは敵を%s（%s）と判断：経済一辺倒なので、タイミング攻撃に切り替え、%sに補給%sで攻める。
+
+> %s reads the enemy as %s (%s): it is all economy, so its Economy plan races it, more bases sooner.
+ja %sは敵を%s（%s）と判断：経済一辺倒なので、経済計画で張り合い、より早く拠点を増やす。
+
+> %s reads the enemy as %s (%s): it is all economy, and it keeps to its %s plan.
+ja %sは敵を%s（%s）と判断：経済一辺倒だが、%s計画を続ける。
+
+> %s reads the enemy as %s (%s): a rush is coming, so it defends first, then counter-attacks.
+ja %sは敵を%s（%s）と判断：ラッシュが来るので、まず守り、それから反撃する。
+
+> %s reads the enemy as %s (%s): it turtles, so it out-expands it and techs up.
+ja %sは敵を%s（%s）と判断：籠城しているので、拡張で上回り技術を上げる。
+
+> %s reads the enemy as %s (%s): it turtles, and it keeps to its %s plan.
+ja %sは敵を%s（%s）と判断：籠城しているが、%s計画を続ける。
+
+> %s reads the enemy as %s (%s): it keeps to its %s plan.
+ja %sは敵を%s（%s）と判断：%s計画を続ける。
+
+> %s's scout saw too little (%s): that proves nothing, so it builds no army for it and looks again soon.
+ja %sの偵察は見たものが少なすぎた（%s）：何の証拠にもならないので、そのための軍は作らず、すぐにまた見に行く。
+
+> %s's scout backs away from a guarded spot (%s) and keeps looking.
+ja %sの偵察が守られた地点（%s）から退き、偵察を続ける。
+
+> %s's scout was stopped before it saw anything; it will look again soon.
+ja %sの偵察は何も見ないうちに止められた。すぐにまた見に行く。
+
+> %s spots an enemy %s: fast raiders to watch for.
+ja %sが敵の%sを発見：警戒すべき速い襲撃部隊。
+
+> no army and no production at its base
+ja 本拠に軍も生産もない
+
+> a second base and little army
+ja 第2拠点があり軍は少ない
+
+> a full economy and no military building
+ja 経済が充実し軍事建物がない
+
+> a standard opening
+ja 標準的な序盤
+
+> fast rush units early
+ja 序盤からの速いラッシュユニット
+
+> a big early army
+ja 序盤からの大軍
+
+> production buildings and a thin economy
+ja 生産建物が多く経済が薄い
+
+> two Light Works very early
+ja 非常に早い2つの軽工房
+
+> a production building very early
+ja 非常に早い生産建物
+
+> turrets or rooted defenders
+ja 砲塔や根付いた守備隊
+
+> walls all round one base
+ja 1つの拠点を囲む壁
+
+> a walled ramp that kept the scout out
+ja 偵察を締め出した坂道の壁
+
+> too little of its base
+ja 拠点の一部しか見えていない
+
+> the scout was killed
+ja 偵察が倒された
+
+> the scout was blocked
+ja 偵察が阻まれた
+
+> the scout was driven off
+ja 偵察が追い払われた
+
+> the scout was turned back
+ja 偵察が引き返させられた
+
+> no scout got out
+ja 偵察を出せなかった
+
+> an army near its home
+ja 本拠近くの軍
+
+> its army on the move early
+ja 早くから動いている軍
+
+> a new base by its natural
+ja 第2拠点のそばの新拠点
+
+> no read yet
+ja まだ判断なし
+
+> defend against the rush before it counter-attacks
+ja 反撃の前にラッシュを防ぐ
+
+> out-expand and tech up before a siege
+ja 攻城の前に拡張と技術で上回る
+
+> a siege to break its defences
+ja 防御を破る攻城
+
+> an economic race
+ja 経済競争
+
+> a timing attack
+ja タイミング攻撃
+
+> raids on its workers
+ja 労働ユニットへの襲撃
+
+> the Pendulums answer its swarm
+ja 振り子で群れに対抗
+
+> an early rush
+ja 序盤のラッシュ
+
+> a normal game
+ja 通常の試合
+
+> punish the greed before its army is up
+ja 軍が揃う前に欲張りを咎める
+
+> Horsemen are no answer to Musketeers: a timing attack
+ja 騎兵はマスケット兵への答えにならない：タイミング攻撃
+
+> a timing attack before its economy pays off
+ja 経済が実る前のタイミング攻撃
+
+> too late to punish: out-expand it
+ja 咎めるには遅すぎる：拡張で上回る
+
+> what it plays already answers it
+ja 今の戦い方ですでに対処できている
+
+> Horsemen are good against the Brood's grubs
+ja 騎兵は巣群の幼虫に有効
+
+> the common opening
+ja 共通の序盤
+
+> %s opens with its economy: the second base before any Barracks, Musketeers when there is a reason.
+ja %sは経済から始めます：兵舎より先に第2拠点、マスケット兵は理由があるときに。
+
+> %s reads the enemy as %s (%s): an attack is coming, so it defends first, then counter-attacks.
+ja %sは敵を%s（%s）と読みました：攻撃が来るので、まず守ってから反撃します。
+
+> steady waves punish the greed
+ja 継続的な波状攻撃で欲張りを咎める
+
+> the riders would come too late: a siege push
+ja 騎兵では間に合わない：攻城の進軍
+
+> punish the greed: the Horse Breeder at once, the riders before its army
+ja 欲張りを咎める：すぐに馬牧場、敵軍より先に騎兵
+
+> %s's riders are out: it lays its second base right behind the raid.
+ja %sの騎兵が出撃しました：襲撃のすぐ後ろに第2拠点を置きます。
+
+> too late for the riders: out-expand it
+ja 騎兵には遅すぎる：拡張で上回る
+
+> out-expand it
+ja 拡張で上回る
+
+> out-expand it: its early ground is its usual opening
+ja 拡張で上回る：序盤の地上部隊はいつもの序盤
+
+> %s reads the enemy as %s (%s): an economy opening, so its Economy plan races it, more bases sooner.
+ja %sは敵を%s（%s）と読みました：経済型の序盤なので、経済プランで競い、より早く拠点を増やします。
+
+> Horsemen are no answer to Musketeers: a line and guns
+ja 騎兵はマスケット兵への答えにならない：戦列と砲

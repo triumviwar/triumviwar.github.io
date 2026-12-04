@@ -1,0 +1,22 @@
+# Japanese for tools/i18n/40_update_check.txt (see docs/more_languages.md)
+
+> A NEW VERSION IS OUT
+ja 新しいバージョンが出ました
+
+> Version %s is out (you have %s). Download it and replace this copy to update.
+ja バージョン%sが公開されました（現在%s）。ダウンロードしてこのコピーと置き換えると更新できます。
+
+> DOWNLOAD
+ja ダウンロード
+
+> LATER
+ja あとで
+
+> Version %s is out (you have %s). Download it and install it over this app to update.
+ja バージョン%sが公開されました（現在%s）。ダウンロードしてこのアプリに上書きインストールすると更新できます。
+
+> Version %s is out (you have %s). Reload the page to play it.
+ja バージョン%sが公開されました（現在%s）。ページを再読み込みすると遊べます。
+
+> RELOAD THE PAGE
+ja 再読み込み

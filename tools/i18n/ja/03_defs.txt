@@ -1,0 +1,670 @@
+# Japanese for tools/i18n/03_defs.txt (see docs/more_languages.md)
+
+> Labourer
+ja 労働者
+
+> Builds and repairs (buildings and the guns and wagons), and works the Farms and the Powder Mills. Right-clicked onto a Town Hall he becomes a hauler: he leads horses to the Barracks and Foundry (with none free, a Foundry sends a gun crewman for its gun's horse) and carries powder kegs to the Wagons. MOUNT a horse and he rides as a Messenger. Weak in a fight.
+ja 建物（と大砲や馬車）を建設・修理し、農場や火薬工場で働きます。市庁舎に右クリックすると馬引きになります：兵舎や鋳造所へ馬を連れて行き（空きがないときは鋳造所が砲兵を出して大砲の馬を取りに行かせます）、火薬樽を馬車に運びます。馬に騎乗すると伝令になります。戦闘には弱いです。
+
+> Musketeer
+ja マスケット兵
+
+> Light line infantry: fires at range and, by itself, stabs with the bayonet when the enemy closes in (or when its 10 shots run dry, 20 with the Shot Pouch; it refills near a Mill, Barracks, Town Hall or Powder Wagon, 1 powder a shot). Long reload. Powder buys his shots: with 10 powder in the bank he comes out with all 10, with less fewer, with none (or ARM WITH POWDER off) he comes out with the bayonet only. The Armoury researches Armour (he becomes a Guardsman), better locks, the socket bayonet and the shot pouch for him. MOUNT a horse and he rides as a Dragoon.
+ja 軽装の戦列歩兵：遠距離から射撃し、敵が近づくと（または弾薬10発を撃ち尽くすと。弾薬盒で20発）自分で銃剣で突きます。工場、兵舎、市庁舎、火薬馬車の近くで補充します（1発につき火薬1）。装填に時間がかかります。弾薬は火薬で賄います：備蓄に火薬が10あれば10発すべて、少なければその分だけ、まったくなければ（または「火薬を支給」がオフなら）銃剣だけで出てきます。武器庫で甲冑（近衛兵になります）、より良い銃、ソケット銃剣、弾薬盒を研究できます。馬に騎乗すると竜騎兵になります。
+
+> Field Cannon
+ja 野戦砲
+
+> Artillery. Limbered, the horse tows it; unlimber (2.5 s) to fire. Round shot reaches further than it can see: other units must spot for it. Canister also hits flyers. Carries 8 shots; refills near a Mill, Barracks, Town Hall or Powder Wagon.
+ja 砲兵。牽引中は馬が引きます。撃つには展開（2.5秒）が必要です。球形弾は視界より遠くまで届くため、他のユニットが観測する必要があります。ぶどう弾は飛行ユニットにも当たります。8発を携行し、工場、兵舎、市庁舎、火薬馬車の近くで補充します。
+
+> Mortar
+ja 臼砲
+
+> Siege mortar. Packed it rolls; DEPLOY it (3 s) to fire. It lobs a shell high over men and walls (5 to 11 tiles away) that bursts where it lands: 30 damage over a wide area, friends too. Can't hit flyers. Carries 6 shells; refills near a Mill, Barracks, Town Hall or Powder Wagon.
+ja 攻城臼砲。たたんだ状態で移動し、撃つには展開（3秒）します。兵や壁の上を越えて高く榴弾を放ち（5〜11タイル先）、着弾地点で炸裂します：広範囲に30ダメージ、味方にも当たります。飛行ユニットには当たりません。榴弾6発を携行し、工場、兵舎、市庁舎、火薬馬車の近くで補充します。
+
+> Powder Wagon
+ja 火薬馬車
+
+> Carries 120 shots of powder for the army: musketeers and cannons within 3 tiles refill from it. Fills up near a Mill, Barracks or Town Hall (1 powder a shot); SUPPLY (on from the start; G turns it off) has your Town Hall's haulers bring kegs from the Powder Mill when it's out in the field (assign Labourers to the Town Hall; nobody is taken off a farm or mill). No weapon, and when it's destroyed it blows up (more powder, bigger blast; friends too): guard it.
+ja 軍のために火薬120発分を運びます：3タイル以内のマスケット兵と大砲はここから補充します。工場、兵舎、市庁舎の近くで満たされます（1発につき火薬1）。補給（最初からオン、Gでオフ）にすると、野外にいる間、市庁舎の馬引きが火薬工場から樽を運んできます（労働者を市庁舎に割り当ててください。農場や工場からは誰も外れません）。武器はなく、破壊されると爆発します（火薬が多いほど爆発も大きく、味方も巻き込みます）：守ってください。
+
+> Horseman
+ja 騎兵
+
+> Horse
+ja 馬
+
+> Bought at a Horse Breeder (40 gold). Lead it by the reins (LEAD), ride it (MOUNT), harness it to a gun or wagon, or bring it to a Barracks or Foundry for cavalry and guns. Left alone with an enemy man beside it, it's stolen.
+ja 馬牧場で買います（金40）。手綱で引く（引く）、乗る（騎乗）、大砲や馬車につなぐ、または騎兵や大砲のために兵舎か鋳造所へ連れて行けます。敵兵のそばに放っておくと盗まれます。
+
+> Messenger
+ja 伝令
+
+> A Labourer on a horse: the fastest thing on the ground, unarmed, a scout. He can still lead horses. DISMOUNT to work again.
+ja 馬に乗った労働者：地上で最も速く、武器を持たない偵察役です。馬を引くこともできます。働かせるには下馬させます。
+
+> Dragoon
+ja 竜騎兵
+
+> A Musketeer on a horse: rides fast but can't fight in the saddle. Trained at the Barracks with his horse in one click, for the Musketeer's price (a free horse at a breeder, else the breeder trains one: 40 more); he comes out on foot and rides off on it. Told to attack, he dismounts (0.8 s), fires as a Musketeer (reloading a third slower), and remounts by himself to move on. His reload waits while he rides.
+ja 馬に乗ったマスケット兵：速く走りますが、馬上では戦えません。兵舎でマスケット兵と同じ値段で馬ごと1クリックで訓練されます（牧場に空いた馬があればそれを、なければ牧場が1頭育てます：さらに40）。徒歩で出てきて、その馬に乗って走り去ります。攻撃を命じると下馬し（0.8秒）、マスケット兵として撃ち（装填は3分の1遅い）、移動のために自分で再騎乗します。騎乗中は装填が止まります。
+
+> Officer
+ja 士官
+
+> A Horseman on foot: his flintlock pistol (one shot, 30 damage, a little over half a musket's reach) and the same sabre as in the saddle up close (about a plain bayonet's match). On foot he reloads the pistol by himself (4 s, a charge of his powder: his charges refill like a Musketeer's, 1 powder each). Needs no Horse Breeder: without a horse he walks. Powder buys his pistol (5 powder: the loaded shot and 4 charges); with none he comes out with the sabre only. MOUNT a horse and he rides as a Horseman.
+ja 徒歩の騎兵：燧発式拳銃（1発、30ダメージ、マスケットの射程の半分強）と、接近戦では馬上と同じサーベル（普通の銃剣とほぼ互角）。徒歩なら自分で拳銃を装填します（4秒、自分の火薬1回分：マスケット兵と同じく1回につき火薬1で補充）。馬牧場は不要で、馬がなければ歩きます。拳銃は火薬で賄います（火薬5：装填済みの1発と4回分）。火薬がなければサーベルだけで出てきます。馬に騎乗すると騎兵になります。
+
+> Observation Balloon
+ja 観測気球
+
+> A pilot and a basket for 4 Musketeers or Labourers: LOAD them and UNLOAD them anywhere, even over cliffs. Musketeers aboard shoot from the basket (at the ground or at flyers) and reach 35% further from up there, and refill from its 48-shot powder store; hover it within 2 tiles of a Powder Wagon, Mill, Barracks or Town Hall and the pilot hauls up kegs (RESTOCK). Sees 14 tiles. Slow and fragile; the pilot doesn't fight.
+ja 操縦士1人と、マスケット兵か労働者4人用のかご：乗せて（搭乗）、崖の上でもどこでも降ろせます（降車）。乗ったマスケット兵はかごから撃ち（地上にも飛行ユニットにも）、高所から射程が35%伸び、48発の火薬庫から補充します。火薬馬車、工場、兵舎、市庁舎の2タイル以内に浮かべると操縦士が樽を引き上げます（補充）。視界14タイル。遅く脆く、操縦士は戦いません。
+
+> Grub
+ja 幼虫
+
+> Hauls food from Feeding Pits to a Burrow (longer hauls pay more). Turns into buildings.
+ja 餌場から巣穴へ食料を運びます（遠いほど多く稼げます）。建物に変化します。
+
+> Raptors
+ja ラプター
+
+> Fast, flimsy claws. Three hatch from each egg.
+ja 素早く脆い爪。卵1つから3体孵ります。
+
+> Spitters
+ja スピッター
+
+> Spit acid that burns and strips armour. Two hatch from each egg.
+ja 焼けつく酸を吐いて装甲を剥ぎます。卵1つから2体孵ります。
+
+> Brute
+ja ブルート
+
+> Huge horned tank. Charges in, knocks enemies back and batters down walls and gates.
+ja 巨大な角を持つ重戦車。突進して敵を弾き飛ばし、壁や門を打ち壊します。
+
+> Spore Mother
+ja 胞子母
+
+> Walking, she can't attack. ROOT her (2.5 s): she lobs big spit blobs that splash a whole area, and spreads swamp. Casts MIASMA, a cloud that heals the Brood.
+ja 歩いている間は攻撃できません。根付かせると（2.5秒）広範囲に飛び散る大きな唾の塊を放ち、沼地を広げます。巣群を癒やす雲、瘴気を放ちます。
+
+> Bloater
+ja 膨れ獣
+
+> A floating gas sac full of acid. It spits acid from afar, but every glob uses up gas; out of gas it deflates (slower, harmless) and slowly fills up again, faster on swamp. On HOLD GAS it keeps it all and drifts in to burst as a huge acid bomb. Used up when it bursts.
+ja 酸の詰まった浮遊するガス袋。遠くから酸を吐きますが、一吐きごとにガスを消費します。ガスが尽きるとしぼみ（遅く無害に）、ゆっくり再びふくらみます（沼地では速く）。「ガス保持」中はガスをすべて溜め、漂い寄って巨大な酸の爆弾として破裂します。破裂すると消えます。
+
+> Winder
+ja ねじ巻き
+
+> Cranks Boilers for energy and repairs constructs and buildings. To start a building he fetches a crate from the nearest Clocktower and carries it to the site, where it unfolds and builds itself; killed or sent elsewhere on the way, he drops it for another Winder to carry on.
+ja ボイラーを回してエネルギーを得て、機械や建物を修理します。建物を建てるには最寄りの時計塔から木箱を取ってきて建設地へ運び、そこで木箱が広がって自ら組み上がります。途中で倒されたり別の場所へ送られたりすると木箱を落とし、別のねじ巻きが引き継ぎます。
+
+> Wind-up Soldiers
+ja ゼンマイ兵
+
+> Cheap tin spearmen, three to an order. They run on a spring, not a battery: about 50 s away from a field and they run down and freeze until a Winder cranks them up again (or a field reaches them).
+ja 安価なブリキの槍兵で、1回の命令で3体。電池ではなくゼンマイで動きます：場から約50秒離れるとゼンマイ切れで止まり、ねじ巻きが巻き上げる（または場が届く）まで動きません。
+
+> Thresher
+ja 脱穀機兵
+
+> Saw-armed brute. Its saws SPIN UP while it keeps cutting: from 40% to 160% damage over 3 s, and every blow bites the enemies round its target too. Strong against swarms that stand and fight, weak against anything that runs. A battery junkie: it runs down fast, faster still while spinning.
+ja 鋸腕の巨体。切り続ける間、鋸が回転を上げます：3秒で40%から160%のダメージへ、そして一撃ごとに目標の周りの敵も切り裂きます。立ち向かう群れに強く、逃げる相手に弱いです。電池を大食いし、すぐにゼンマイ切れになります。回転中はさらに速く。
+
+> Bulwark
+ja 防壁機
+
+> A tower shield on legs, with a weak piston lance. BRACE plants the shield (holding it up burns its battery 2.5x as fast): it can't move, and musket balls, spit, arc balls and spines aimed at your units behind it hit the shield instead.
+ja 脚の付いた大盾で、弱いピストン槍を持ちます。「構え」で盾を据えると（構えている間は電池を2.5倍の速さで消費）、動けなくなり、その後ろの味方を狙ったマスケット弾、唾、アーク弾、棘は代わりに盾に当たります。
+
+> Arc Thrower
+ja アーク投射機
+
+> Throws balls of lightning at one enemy, ground or air. Every throw takes a good bite of its own wind: it runs down fast in a long fight away from a field.
+ja 地上でも空中でも、敵1体に稲妻の球を投げます。一投ごとに自分のゼンマイを大きく消費します：場から離れた長期戦ではすぐにゼンマイ切れになります。
+
+> Steam Walker
+ja 蒸気歩行機
+
+> Scalding steam hits everything in front of it. Melts swarms and buildings. A battery junkie: it runs down fast away from a field.
+ja 正面のすべてに灼熱の蒸気を浴びせます。群れや建物を溶かします。電池を大食いし、場から離れるとすぐにゼンマイ切れになります。
+
+> Stormcaller
+ja 嵐呼び
+
+> Fragile lightning caster. STORM stuns everything inside it for 2.5 s, friends too, but does no damage; it burns 2 stored batteries. Its charge only fills inside a Clockwork field.
+ja 脆い稲妻使い。「嵐」は範囲内のすべてを2.5秒気絶させます（味方も）が、ダメージはありません。蓄えた電池を2個消費します。充電は時計仕掛けの場の中でしか溜まりません。
+
+> Missionary
+ja 宣教師
+
+> Bandages wounded soldiers back to full health, and by himself raises fallen Crown soldiers from their bodies (6 s): back at half health under the cross for 30 s. One who falls again under the cross is gone for good. Can't be hurt within 20 tiles of one of your Churches (unless near enemy buildings); away from them he can be killed. One per Church. MOUNT a horse to ride as a Mounted Missionary.
+ja 負傷兵に包帯を巻いて全快させ、倒れた王冠の兵を自ら遺体からよみがえらせます（6秒）：十字架の下で30秒間、体力半分で復帰します。十字架の下で再び倒れた者は二度と戻りません。自軍の教会から20タイル以内では傷つきません（敵の建物の近くを除く）。離れると倒されます。教会1つにつき1人。馬に騎乗すると騎乗宣教師になります。
+
+> Mounted Missionary
+ja 騎乗宣教師
+
+> A Missionary on a horse: as fast as a Messenger, unarmed. He gets off to bandage the wounded (and back on after); to raise the fallen he gets off by himself (and stays on foot). Can't be hurt within 20 tiles of one of your Churches (unless near enemy buildings); away from them he can be killed.
+ja 馬に乗った宣教師：伝令と同じ速さで、武器は持ちません。包帯を巻くときは馬を降り（終われば再び乗ります）、倒れた者をよみがえらせるときは自分で降ります（そのまま徒歩）。自軍の教会から20タイル以内では傷つきません（敵の建物の近くを除く）。離れると倒されます。
+
+> Skywing
+ja 天翼獣
+
+> Flying, it hunts other flyers with volleys of spines (it can't touch the ground). LAND it (1.2 s) to fight on the ground with its bite: then it walks, can't cross cliffs, and anything can hit it. Costs spoils. (Retired in 0.21.0: the Storm Sire fathers Hatchlings now; Skywings in older saves still fight.)
+ja 飛行中は棘の連射で他の飛行ユニットを狩ります（地上には届きません）。着地させると（1.2秒）噛みつきで地上戦をします：その間は歩き、崖を越えられず、何からでも攻撃を受けます。屍肉が必要です。（0.21.0で廃止：今は嵐父獣が幼翼竜の父です。古いセーブの天翼獣はそのまま戦います。）
+
+> Mist Toad
+ja 霧ガエル
+
+> Slow, fragile swamp caster with only a weak lick. Its energy (fills over time, faster on swamp) pays for three spells. FOG lays a swamp fog bank: shots fired from or into it miss half the time, and units inside see only 2 tiles. TONGUE marks one enemy for 3 s (they see the crosshair), then drags it to the Toad's feet, a flyer too (through the air, to just over the Toad); heavy engines, field guns and mortars, the Brood Mother and the fathers are only staggered (stunned 2.5 s). MIASMA lays a green cloud for 8 s: the Brood inside heal up to 30% of their health.
+ja 遅く脆い沼地の術者で、攻撃は弱い舐めだけ。エネルギー（時間で溜まり、沼地では速い）で3つの術を使います。「霧」は沼地の霧の壁を張ります：その中から、あるいはその中へ撃った弾は半分外れ、中のユニットは2タイルしか見えません。「舌」は敵1体を3秒間マークし（相手には照準が見えます）、それからカエルの足元へ引き寄せます。飛行ユニットも（空中を通ってカエルの真上へ）。重い機械、野戦砲、臼砲、巣母、父獣はよろめくだけです（2.5秒気絶）。「瘴気」は緑の雲を8秒張ります：中の巣群は体力の30%まで回復します。
+
+> Ornithopter
+ja オーニソプター
+
+> Fast clockwork flyer with a lightning gun, deadliest against other flyers. On COURIER it fetches charged batteries and winds up stranded constructs; OVERLOAD dumps its battery into one construct (faster, harder hitting for 12 s). Like every construct it winds down away from a field.
+ja 稲妻銃を持つ速い時計仕掛けの飛行機で、他の飛行ユニットに最も強力です。「伝送」では充電済みの電池を取りに行き、取り残された機械を巻き上げます。「過負荷」は電池を機械1体に注ぎ込みます（12秒間、速く強く）。他の機械と同じく、場から離れるとゼンマイが切れていきます。
+
+> Tesla Cart
+ja テスラ車
+
+> Mobile power: rolls packed; deploy it (3 s) to wind up (and overcharge) the constructs around it. Its lightning hits flyers too and jumps to one more enemy. Costs 2 energy.
+ja 移動電源：たたんだ状態で移動し、展開すると（3秒）周りの機械を巻き上げます（過充電も）。その稲妻は飛行ユニットにも当たり、もう1体の敵へ跳ねます。エネルギー2を消費します。
+
+> Town Hall
+ja 市庁舎
+
+> Trains labourers. Right-click Labourers onto it to make them haulers: they lead horses to the Barracks and Foundry (with none free, a Foundry sends a gun crewman for its gun's horse) and carry powder kegs to the Wagons. Each Town Hall allows 2 Farms and 1 Powder Mill nearby. Its farmland holds a reserve of gold (once the farms have drawn it out they pay nothing) and its ground a reserve of saltpetre for the Mill (spent, the Mill grinds nothing). Expand to fresh land.
+ja 労働者を訓練します。労働者を右クリックで市庁舎に向けると馬引きになります：兵舎や鋳造所へ馬を連れて行き（空きがないときは鋳造所が砲兵を出して大砲の馬を取りに行かせます）、火薬樽を馬車に運びます。市庁舎1つにつき近くに農場2つと火薬工場1つまで。その農地は金の蓄えを持ち（農場が掘り出し尽くすと何も生みません）、その地面は工場用の硝石の蓄えを持ちます（尽きると工場は何も挽きません）。新しい土地へ拡張しましょう。
+
+> Cottage
+ja 小屋
+
+> Houses 8 more supply. The first one unlocks the Barracks and the palisade and gates.
+ja 補給を8増やします。最初の1軒で兵舎、木柵、門が解放されます。
+
+> Palisade
+ja 木柵
+
+> A wooden palisade: blocks the way. Lay it in a line: pick where it starts, then where it ends; the stakes join up with your other palisade and gates. Wall off your ramp and keep a gate.
+ja 木の柵：道をふさぎます。線で敷きます：始点を選び、次に終点を選びます。杭は自軍の他の木柵や門とつながります。坂道を壁でふさぎ、門を1つ残しましょう。
+
+> Gate
+ja 門
+
+> A piece of palisade that opens for your own side and your allies, and stays shut to the enemy. Lay it straight onto your own palisade to swap a piece for a gate. Gates turn to match the palisade they're placed in; R (ROTATE) turns one by hand: while placing, for where the palisade doesn't say; once built, for good.
+ja 自軍と同盟軍には開き、敵には閉じたままの木柵の一部。自軍の木柵の上にそのまま置くと、その部分が門に入れ替わります。門は置かれた木柵に合わせて向きを変えます。R（回転）で手動で向きを変えられます：配置中は木柵で決まらない場合に、完成後は恒久的に。
+
+> Barracks
+ja 兵舎
+
+> Trains Musketeers and Officers, Horsemen and Dragoons (with a Horse Breeder: a rider's horse comes in the same click); with Armour, the armoured ones too. Powder buys their shots when they come out (ARM WITH POWDER, on: with none in the bank they come out with bayonet or sabre only, and refill later). Refits soldiers. Needs a Cottage. Two openings: Powder Mill first for armed Musketeers, or Horse Breeder first for a Horseman rush.
+ja マスケット兵と士官、騎兵と竜騎兵を訓練します（馬牧場があれば乗り手の馬も同じクリックで）。甲冑があれば重装兵も。出てくるときに弾薬を火薬で賄います（「火薬を支給」オン：備蓄がなければ銃剣かサーベルだけで出てきて、後で補充します）。兵士を換装します。小屋が必要です。2つの序盤：武装したマスケット兵のために火薬工場を先に、または騎兵ラッシュのために馬牧場を先に。
+
+> Armoury
+ja 武器庫
+
+> Foundry
+ja 鋳造所
+
+> Casts field cannons and mortars, rigs observation balloons and builds powder wagons (each cannon, mortar and wagon needs a horse: one at the Foundry, else a free one at a breeder is kept for it, else a breeder trains one; a Town Hall hauler leads it over, or with none free a gun crewman comes out and fetches it on the leash; the gun waits for it). Needs a Barracks.
+ja 野戦砲と臼砲を鋳造し、観測気球を艤装し、火薬馬車を造ります（大砲、臼砲、馬車にはそれぞれ馬が必要：鋳造所にいる馬、なければ牧場の空いた馬を確保、それもなければ牧場が育てます。市庁舎の馬引きが連れてくるか、空きがなければ砲兵が出てきて手綱で引いてきます。大砲は馬を待ちます）。兵舎が必要です。
+
+> Burrow
+ja 巣穴
+
+> Lays eggs (up to 5); every Brood unit hatches here. Your FIRST Burrow is the capital (the Queen's seat): the only one grubs unload at. It has no ground of its own: every Feeding Pit has its own, in a circle round it. The others only lay eggs. If the capital falls, the next oldest takes over. Allows 1 Brood Pen each; Feeding Pits go on your swamp, as far from the capital as it reaches; plant Clutch Mounds forward to push the swamp out. Upgrades to a Warren (10 eggs), then a Broodmound (15 eggs).
+ja 卵を産みます（最大5個）。巣群のユニットはすべてここで孵ります。最初の巣穴が首都（女王の座）で、幼虫が荷を降ろせるのはそこだけです。巣穴自体の地面はなく、餌場ごとに周囲の円の地面があります。他の巣穴は卵を産むだけです。首都が落ちると、次に古い巣穴が引き継ぎます。それぞれ巣群の囲いを1つまで。餌場は首都から届く範囲の沼地に置きます。卵塚を前方に植えて沼地を広げましょう。巣窟（卵10個）、さらに巣群塚（卵15個）へ強化できます。
+
+> Clutch Mound
+ja 卵塚
+
+> 12 more supply. Its swamp spreads far around it (10 tiles), so plant it forward and guard it: it must stand on swamp joined to a Burrow's. If it falls, the swamp only it held shrinks back. Each one makes your Burrows lay eggs 10% faster (up to 3).
+ja 補給を12増やします。その沼地は周囲に遠く（10タイル）広がるので、前方に植えて守りましょう：巣穴の沼地とつながった沼地の上に立つ必要があります。倒れると、それだけが支えていた沼地は縮みます。1つごとに巣穴の産卵が10%速くなります（3つまで）。
+
+> Spawning Den
+ja 産室
+
+> Lets your Burrows hatch Raptors and Spitters.
+ja 巣穴でラプターとスピッターを孵せるようにします。
+
+> Gorge Pit
+ja 暴食穴
+
+> Lets your Burrows hatch Brutes, Spore Mothers and Mist Toads, and a Warren grow into a Broodmound. Needs a Spawning Den.
+ja 巣穴でブルート、胞子母、霧ガエルを孵せるようにし、巣窟を巣群塚に成長させられます。産室が必要です。
+
+> Clocktower
+ja 時計塔
+
+> Builds Winders and fills a battery every 2 s. Allows 2 Boilers and 2 Ore Crushers nearby. Its ground holds a reserve of ore for its crushers (spent, they pay nothing), and its Boilers share its coal (once that's burnt they fill no batteries). Expand to fresh coal and ore.
+ja ねじ巻きを造り、2秒ごとに電池を1つ満たします。近くにボイラー2つと鉱石粉砕機2つまで。その地面は粉砕機用の鉱石の蓄えを持ち（尽きると何も生みません）、ボイラーはその石炭を分け合います（燃え尽きると電池を満たしません）。新しい石炭と鉱石の土地へ拡張しましょう。
+
+> Spring Tower
+ja バネ塔
+
+> 10 more supply. Keeps nearby constructs wound up.
+ja 補給を10増やします。近くの機械のゼンマイを巻いておきます。
+
+> Assembly Works
+ja 組立工房
+
+> Assembles the line: Wind-up Soldiers, Threshers, and (with a Boiler) Bulwarks and Arc Throwers. Faster with blue energy.
+ja 戦列を組み立てます：ゼンマイ兵、脱穀機兵、そして（ボイラーがあれば）防壁機とアーク投射機。青いエネルギーで速くなります。
+
+> Engine Hall
+ja 機関館
+
+> Builds the big engines: Steam Walkers, and (with a Charging Pylon) Tesla Carts, Stormcallers and Ornithopters. They cost energy (stored batteries) too. Needs an Assembly Works and a Boiler.
+ja 大型機械を造ります：蒸気歩行機、そして（充電塔があれば）テスラ車、嵐呼び、オーニソプター。エネルギー（蓄えた電池）も消費します。組立工房とボイラーが必要です。
+
+> Farm
+ja 農場
+
+> Ripens into a 380-gold harvest about every 40 s with a full crew. Up to 8 labourers make it grow faster, each as much as the next. Harvests draw on its Town Hall's soil: spent soil pays nothing (barren).
+ja 作業員がそろっていれば約40秒ごとに金380の収穫が実ります。労働者は8人まで、1人ごとに同じだけ成長を速めます。収穫は市庁舎の地力から引き出されます：尽きた地力は何も生みません（不毛）。
+
+> Powder Mill
+ja 火薬工場
+
+> Up to 6 labourers grind its Town Hall's saltpetre into black powder for the bank: it buys musketeers and wagons and pays for refilling soldiers' powder. Once that saltpetre is spent it grinds nothing. Soldiers and wagons nearby refill here.
+ja 労働者6人まで、市庁舎の硝石を挽いて備蓄用の黒色火薬にします：マスケット兵や馬車を賄い、兵士の火薬補充の代金になります。硝石が尽きると何も挽きません。近くの兵士と馬車はここで補充します。
+
+> Horse Breeder
+ja 馬牧場
+
+> Church
+ja 教会
+
+> Sends out one Missionary. Needs a Barracks.
+ja 宣教師を1人送り出します。兵舎が必要です。
+
+> Feeding Pit
+ja 餌場
+
+> Grubs haul food from here to the capital (6, and one more for every 4 tiles beyond 6, up to 12). Farther from the capital pays more per grub (best from about 18 to 22 tiles). Each pit has its own ground (3,000 biomass) in a circle 5 tiles round it: spent ground yields nothing, and your pits' circles may not overlap. A pit raised over old ground takes over what was left there. Needs swamp joined to the capital's.
+ja 幼虫がここから首都へ食料を運びます（6匹、6タイルを超える4タイルごとに1匹追加、最大12匹）。首都から遠いほど幼虫1匹あたりの稼ぎが増えます（約18〜22タイルが最良）。各餌場は周囲5タイルの円に自分の地面（バイオマス3,000）を持ちます：尽きた地面は何も生まず、餌場同士の円は重ねられません。古い地面の上に作った餌場は、そこに残った分を引き継ぎます。首都の沼地とつながった沼地が必要です。
+
+> Brood Pen
+ja 巣群の囲い
+
+> SACRIFICE: Brood creatures brought here are offered up for spoils (35% of their biomass cost: 9 a Raptor). The fallen give spoils too: grubs wrap the bodies on the field and carry them home.
+ja 生贄：ここへ連れてきた巣群の生き物を捧げて屍肉を得ます（バイオマス費用の35%：ラプター1体で9）。倒れた者からも屍肉が得られます：幼虫が戦場で遺体を包んで持ち帰ります。
+
+> Roost
+ja 止まり木
+
+> Lets your Burrows hatch Skywings. Needs a Spawning Den.
+ja 巣穴で天翼獣を孵せるようにします。産室が必要です。
+
+> Boiler
+ja ボイラー
+
+> Fills a battery every second by itself, burning its Clocktower's coal (spent coal: it stops). Up to 7 Winders carry them to Ore Crushers. Constructs that stand by it a while get overcharged. Unlocks Bulwarks, Arc Throwers and the Engine Hall.
+ja 時計塔の石炭を燃やして、自ら毎秒電池を1つ満たします（石炭が尽きると止まります）。ねじ巻き7人までが電池を鉱石粉砕機へ運びます。しばらくそばに立っていた機械は過充電されます。防壁機、アーク投射機、機関館を解放します。
+
+> Ore Crusher
+ja 鉱石粉砕機
+
+> Winders bring batteries here and the charge becomes ore, drawn from its Clocktower's ore; once that's spent it pays nothing. The farther a battery travelled, the more it holds.
+ja ねじ巻きがここへ電池を運び、その電荷が時計塔の鉱石から引き出された鉱石に変わります。鉱石が尽きると何も生みません。電池が遠くから運ばれるほど、多くの電荷を持ちます。
+
+> Capacitor Works
+ja 蓄電工房
+
+> Blue energy: every source fills blue batteries, with more charge and more time before they overload. Needs an Assembly Works.
+ja 青いエネルギー：すべての源が青い電池を満たし、電荷が多く、過負荷までの時間も長くなります。組立工房が必要です。
+
+> Charging Pylon
+ja 充電塔
+
+> Winds up and slowly mends constructs nearby (they get overcharged after a while in its field). Unlocks the Tesla Cart, the Stormcaller and the Ornithopter.
+ja 近くの機械を巻き上げ、ゆっくり修理します（その場にしばらくいると過充電されます）。テスラ車、嵐呼び、オーニソプターを解放します。
+
+> Armour
+ja 甲冑
+
+> Breastplates, morions and cuirasses: unlocks the ARMOUR refit for Musketeers (they become Guardsmen: +1 armour, +20 health; 12 gold + 4 powder a man) and Horsemen (they become Cuirassiers: +1 armour, +30 health, a little slower; 30 gold). The Barracks can then train both armoured.
+ja 胸当て、モリオン兜、胸甲：マスケット兵（近衛兵になります：装甲+1、体力+20。1人につき金12＋火薬4）と騎兵（胸甲騎兵になります：装甲+1、体力+30、少し遅くなる。金30）の甲冑換装を解放します。以後、兵舎で両方の重装兵を訓練できます。
+
+> Matchlock
+ja 火縄銃
+
+> Better matchlocks: unlocks the refit (reload 10% faster, powder burns faster), 8 gold a man. New Musketeers come out with it.
+ja 改良した火縄銃：換装を解放します（装填10%速く、火薬の燃焼も速い）。1人につき金8。新しいマスケット兵は最初から装備しています。
+
+> Flintlock
+ja 燧発銃
+
+> Flintlocks: unlocks the refit (reload 20% faster than at the start), 12 gold a man. New Musketeers come out with it.
+ja 燧発銃：換装を解放します（装填が初期より20%速く）。1人につき金12。新しいマスケット兵は最初から装備しています。
+
+> Caplock
+ja 雷管銃
+
+> Percussion caps: unlocks the refit (reload 30% faster than at the start), 16 gold a man. New Musketeers come out with it.
+ja 雷管：換装を解放します（装填が初期より30%速く）。1人につき金16。新しいマスケット兵は最初から装備しています。
+
+> Socket Bayonet
+ja ソケット銃剣
+
+> BAYONET
+ja 銃剣
+
+> A socket bayonet that leaves the muzzle free: unlocks the refit (bayonet +6 damage, thrusts 15% faster), 3 gold a man. New Musketeers come out with it.
+ja 銃口をふさがないソケット銃剣：換装を解放します（銃剣のダメージ+6、突きが15%速く）。1人につき金3。新しいマスケット兵は最初から装備しています。
+
+> Shot Pouch
+ja 弾薬盒
+
+> POUCH
+ja 弾薬盒
+
+> A bigger shot pouch: unlocks the refit (he carries 20 shots instead of 10), 5 gold a man. Every musket soldier: Musketeers, Guardsmen and Dragoons. Recruits don't come with it.
+ja 大きな弾薬盒：換装を解放します（10発ではなく20発を携行）。1人につき金5。マスケット銃を持つすべての兵：マスケット兵、近衛兵、竜騎兵。新兵には付きません。
+
+> Prepared Charges
+ja 早合
+
+> CHARGES
+ja 早合
+
+> Powder in ready-made bags: every Field Cannon and Mortar reloads 20% faster.
+ja あらかじめ袋詰めにした火薬：すべての野戦砲と臼砲の装填が20%速くなります。
+
+> Gunner's Quadrant
+ja 砲手象限儀
+
+> QUADRANT
+ja 象限儀
+
+> Laying the guns by the quadrant: every Field Cannon and Mortar reaches 1 tile further.
+ja 象限儀で砲の照準を合わせます：すべての野戦砲と臼砲の射程が1タイル伸びます。
+
+> Cavalry Charge
+ja 騎兵突撃
+
+> CHARGE
+ja 突撃
+
+> The Crown
+ja 王冠
+
+> Musketeers, cannons and mortars, and horses for them. Farms ripen into big harvests; Horse Breeders sell the horses that cavalry and guns need; Powder Mills grind each Town Hall's saltpetre into powder for muskets and cannons. Slow and strong when dug in.
+ja マスケット兵、大砲と臼砲、そしてそれらのための馬。農場は大きな収穫を実らせ、馬牧場は騎兵と大砲に必要な馬を売り、火薬工場は各市庁舎の硝石を挽いてマスケットと大砲の火薬にします。遅いが、陣を固めると強力です。
+
+> The Brood
+ja 巣群
+
+> A swarm of cheap lizards. Grubs haul food from pits to the Burrow: the longer the haul, the richer the food, and each Burrow's ground runs out in time. Upgrade it to a Warren, then a Broodmound, for more eggs. Spoils come from the fallen and from offerings at the Brood Pen. Supply cap 200.
+ja 安価なトカゲの大群。幼虫が餌場から巣穴へ食料を運びます：運ぶ距離が長いほど食料は豊かになり、各巣穴の地面はやがて尽きます。卵を増やすには巣窟、さらに巣群塚へ強化します。屍肉は倒れた者と巣群の囲いでの捧げ物から得られます。補給上限200。
+
+> The Clockwork
+ja 時計仕掛け
+
+> Constructs that run on wind and batteries. The Clocktower and Boilers fill batteries; Winders carry them to Ore Crushers (a battery fades on the road), and the batteries left waiting are your Energy. Each Clocktower's ore and coal run out in time. Supply cap 200.
+ja ゼンマイと電池で動く機械。時計塔とボイラーが電池を満たし、ねじ巻きがそれを鉱石粉砕機へ運びます（電池は道中で減っていきます）。待機中の電池があなたのエネルギーです。各時計塔の鉱石と石炭はやがて尽きます。補給上限200。
+
+> Warren
+ja 巣窟
+
+> WARREN
+ja 巣窟
+
+> Upgrade to Warren: up to 10 eggs, more health (2000). The hall keeps laying eggs and hatching meanwhile.
+ja 巣窟に強化：卵は最大10個、体力増加（2000）。その間も本拠は産卵と孵化を続けます。
+
+> Broodmound
+ja 巣群塚
+
+> BROODMOUND
+ja 巣群塚
+
+> Upgrade to Broodmound: up to 15 eggs, more health (2600) and armour 2. The hall keeps laying eggs and hatching meanwhile.
+ja 巣群塚に強化：卵は最大15個、体力増加（2600）、装甲2。その間も本拠は産卵と孵化を続けます。
+
+> Guardsman
+ja 近衛兵
+
+> Armoured line infantry: a Musketeer in morion and breastplate (+1 armour, +20 health). Fires at range and stabs with the bayonet up close.
+ja 重装の戦列歩兵：モリオン兜と胸当てを着けたマスケット兵（装甲+1、体力+20）。遠距離から射撃し、接近戦では銃剣で突きます。
+
+> Cuirassier
+ja 胸甲騎兵
+
+> Fast armoured horseman with a pistol and a sabre: a Horseman in helmet and cuirass (+1 armour, +30 health, a little slower). Bayonets hurt him.
+ja 拳銃とサーベルを持つ速い重装騎兵：兜と胸甲を着けた騎兵（装甲+1、体力+30、少し遅い）。銃剣に弱いです。
+
+> Armoured Dragoon
+ja 重装竜騎兵
+
+> A Guardsman on a horse: rides fast, dismounts to fire as a Guardsman and remounts to move on.
+ja 馬に乗った近衛兵：速く走り、下馬して近衛兵として撃ち、移動のために再騎乗します。
+
+> Armoured Officer
+ja 重装士官
+
+> A Cuirassier on foot: pistol and sabre, in his cuirass; he reloads the pistol by himself on foot. MOUNT a horse and he rides as a Cuirassier.
+ja 徒歩の胸甲騎兵：胸甲を着けたまま拳銃とサーベルを持ち、徒歩なら自分で拳銃を装填します。馬に騎乗すると胸甲騎兵になります。
+
+> Works Farms and Powder Mills, builds and repairs. Weak in a fight.
+ja 農場と火薬工場で働き、建設・修理をします。戦闘には弱いです。
+
+> Light line infantry: 10 shots (1 powder each, paid when he comes out: no powder, bayonet only), a long reload, the bayonet up close. Hits flyers. Refills near a Mill, Barracks, Hall or Wagon. MOUNT a horse: a Dragoon.
+ja 軽装の戦列歩兵：10発（1発につき火薬1、出てくるときに支払い：火薬なしなら銃剣のみ）、装填は長く、接近戦は銃剣。飛行ユニットにも当たります。工場、兵舎、本拠、馬車の近くで補充。馬に騎乗：竜騎兵。
+
+> Each man takes up to 3 of your free horses nearby by the reins; they follow at his side. (Right-click a horse with Labourers: they lead it.)
+ja 1人につき近くの空いた自軍の馬を3頭まで手綱で引き、馬はそばについて歩きます。（労働者を選んで馬を右クリック：馬を引きます。）
+
+> Let go of the reins: the horses stay where they stand and graze. Unattended, an enemy man can steal them.
+ja 手綱を放す：馬はその場に留まって草を食みます。放っておくと敵兵に盗まれることがあります。
+
+> Each man walks to the nearest free horse and gets on (1.5 s): Labourer to Messenger, Musketeer to Dragoon, Guardsman to Armoured Dragoon, Missionary to Mounted Missionary, Officer to Horseman (his pistol as it is). (Right-click a horse with soldiers: they mount it.)
+ja 各兵が最寄りの空いた馬まで歩いて乗ります（1.5秒）：労働者は伝令に、マスケット兵は竜騎兵に、近衛兵は重装竜騎兵に、宣教師は騎乗宣教師に、士官は騎兵に（拳銃はそのまま）。（兵士を選んで馬を右クリック：その馬に乗ります。）
+
+> Get off (1 s): the horse stands beside him, unled. He can lead it or remount it; left alone, it can be stolen.
+ja 馬を降りる（1秒）：馬は引かれないまま彼のそばに立ちます。引くことも再び乗ることもでき、放っておくと盗まれることがあります。
+
+> Your nearest free horse walks over and is hitched: one more each time, up to 4 in a team, each beyond the first +12% speed. (Or right-click the gun with a horse selected or led.)
+ja 最寄りの空いた馬が歩いてきてつながれます：押すたびに1頭ずつ、1組4頭まで、2頭目からは1頭ごとに速度+12%。（または馬を選ぶか引いた状態で大砲を右クリック。）
+
+> Armoured line infantry (+1 armour, +20 health): a Musketeer in morion and breastplate. Needs Armour.
+ja 重装の戦列歩兵（装甲+1、体力+20）：モリオン兜と胸当てを着けたマスケット兵。甲冑が必要です。
+
+> Long-range artillery (it needs a horse: one click finds or buys it). HARNESS up to 4 horses: +12% speed each. UNLIMBER to fire: round shot ploughs through lines, canister shreds light units and flyers. Needs spotters.
+ja 長射程の砲（馬が必要：1クリックで探すか買います）。馬を4頭までつなげます：1頭ごとに速度+12%。撃つには展開：球形弾は隊列を貫き、ぶどう弾は軽装ユニットと飛行ユニットを引き裂きます。観測役が必要です。
+
+> Siege mortar: DEPLOY, then it lobs shells over walls 5 to 11 tiles away. The splash hurts friends too. Can't hit flyers.
+ja 攻城臼砲：展開すると壁越しに5〜11タイル先へ榴弾を放ちます。爆風は味方にも当たります。飛行ユニットには当たりません。
+
+> Carries 120 shots of powder for the soldiers near it. No weapon, and it blows up when destroyed.
+ja 近くの兵士のために火薬120発分を運びます。武器はなく、破壊されると爆発します。
+
+> Fast armoured horseman (+1 armour, +30 health): a Horseman in helmet and cuirass, pistol and sabre. Needs Armour; his horse comes with him (one click). Bayonets hurt him.
+ja 速い重装騎兵（装甲+1、体力+30）：兜と胸甲を着け、拳銃とサーベルを持つ騎兵。甲冑が必要で、馬も一緒に来ます（1クリック）。銃剣に弱いです。
+
+> Bought at a Horse Breeder (40 gold, 15 s). LEAD it, MOUNT it, harness it to a gun or wagon, or bring it to a Barracks or Foundry: cavalry and guns need one each. Left alone near an enemy man, it's stolen.
+ja 馬牧場で買います（金40、15秒）。引く、騎乗する、大砲や馬車につなぐ、または兵舎か鋳造所へ連れて行けます：騎兵と大砲はそれぞれ1頭必要です。敵兵の近くに放っておくと盗まれます。
+
+> A Labourer on a horse: very fast, unarmed, sees far. A scout. He can lead horses too.
+ja 馬に乗った労働者：とても速く、武器はなく、遠くまで見えます。偵察役。馬を引くこともできます。
+
+> A Missionary on a horse: fast and unarmed. Gets off to bandage (and back on after) and to raise the fallen.
+ja 馬に乗った宣教師：速く、武器はありません。包帯を巻くとき（終われば再び乗ります）と倒れた者をよみがえらせるときに降ります。
+
+> A Musketeer on a horse: rides fast, dismounts to fire (0.8 s), remounts to move. His reload waits while he rides. Needs a Horse Breeder; powder buys his 10 shots; one click trains him and his horse (40 more without a spare).
+ja 馬に乗ったマスケット兵：速く走り、下馬して撃ち（0.8秒）、再騎乗して移動します。騎乗中は装填が止まります。馬牧場が必要。10発は火薬で賄います。1クリックで本人と馬を訓練します（空いた馬がなければさらに40）。
+
+> A Guardsman on a horse: rides fast, dismounts to fire, remounts to move. Needs Armour; his horse comes with him (one click).
+ja 馬に乗った近衛兵：速く走り、下馬して撃ち、再騎乗して移動します。甲冑が必要で、馬も一緒に来ます（1クリック）。
+
+> Officer: a Horseman on foot. One pistol shot (30 damage, 110 reach), then the sabre; he reloads the pistol by himself on foot (4 s, a charge of powder). Powder buys his pistol (5); no Horse Breeder needed. MOUNT a horse: a Horseman.
+ja 士官：徒歩の騎兵。拳銃1発（30ダメージ、射程110）、その後はサーベル。徒歩なら自分で拳銃を装填します（4秒、火薬1回分）。拳銃は火薬で賄います（5）。馬牧場は不要。馬に騎乗：騎兵。
+
+> Armoured Officer: a Cuirassier on foot, pistol and sabre, in his cuirass; reloads on foot. Needs Armour. MOUNT a horse: a Cuirassier.
+ja 重装士官：徒歩の胸甲騎兵。胸甲を着けたまま拳銃とサーベル、徒歩で装填します。甲冑が必要。馬に騎乗：胸甲騎兵。
+
+> Carries 4 Musketeers or Labourers anywhere, over cliffs too. Musketeers aboard shoot 35% further. Slow and fragile.
+ja マスケット兵か労働者4人を、崖の上でもどこへでも運びます。乗ったマスケット兵は射程が35%伸びます。遅く脆いです。
+
+> Bandages the wounded and raises fallen Crown soldiers. Can't be hurt away from enemy buildings. One per Church.
+ja 負傷者に包帯を巻き、倒れた王冠の兵をよみがえらせます。敵の建物から離れていれば傷つきません。教会1つにつき1人。
+
+> Hauls food from Feeding Pits to a Burrow (longer hauls pay more) and turns into buildings.
+ja 餌場から巣穴へ食料を運び（遠いほど多く稼げます）、建物に変化します。
+
+> Spits acid that burns and strips armour. Two hatch from each egg.
+ja 焼けつく酸を吐いて装甲を剥ぎます。卵1つから2体孵ります。
+
+> Huge horned tank: charges in, knocks enemies back and batters down walls and gates.
+ja 巨大な角を持つ重戦車：突進して敵を弾き飛ばし、壁や門を打ち壊します。
+
+> ROOT her to lob splashing spit blobs and spread swamp; MIASMA heals the Brood. Can't attack while walking.
+ja 根付かせると飛び散る唾の塊を放って沼地を広げ、瘴気で巣群を癒やします。歩いている間は攻撃できません。
+
+> Floating acid sac: spits from afar until its gas runs out. On HOLD GAS it drifts in to burst as a huge acid bomb.
+ja 浮遊する酸の袋：ガスが尽きるまで遠くから吐きます。「ガス保持」中は漂い寄って巨大な酸の爆弾として破裂します。
+
+> Flying, it hunts flyers with spines. LAND it to bite ground units (then anything can hit it). Retired: no longer laid.
+ja 飛行中は棘で飛行ユニットを狩ります。着地させると地上ユニットに噛みつきます（その間は何からでも攻撃を受けます）。廃止：もう産まれません。
+
+> Swamp caster. FOG makes shots miss half the time; TONGUE drags an enemy to its feet; MIASMA heals the Brood in its cloud. Weak in a fight.
+ja 沼地の術者。「霧」は弾を半分外させ、「舌」は敵を足元へ引き寄せ、「瘴気」は雲の中の巣群を癒やします。戦闘には弱いです。
+
+> Trains Labourers. Allows 2 Farms and 1 Powder Mill nearby; its soil and saltpetre run out in time.
+ja 労働者を訓練します。近くに農場2つと火薬工場1つまで。その地力と硝石はやがて尽きます。
+
+> Houses 8 more supply. The first one unlocks the Barracks and the palisade.
+ja 補給を8増やします。最初の1軒で兵舎と木柵が解放されます。
+
+> Palisade: blocks the way. Lay it in a line: pick the start, then the end. Needs a Cottage.
+ja 木柵：道をふさぎます。線で敷きます：始点を選び、次に終点。小屋が必要です。
+
+> A palisade piece that opens for your side only. Lay it onto your own palisade to swap a piece. Needs a Cottage.
+ja 自軍にだけ開く木柵の一部。自軍の木柵の上に置くとその部分が入れ替わります。小屋が必要です。
+
+> Trains Musketeers and Officers, Horsemen and Dragoons (need a Horse Breeder), and with Armour the armoured ones. Powder buys their shots as they come out (ARM WITH POWDER). Refits soldiers. Needs a Cottage. Two openings: Powder Mill first for armed Musketeers, or Horse Breeder first for a Horseman rush.
+ja マスケット兵と士官、騎兵と竜騎兵（馬牧場が必要）、甲冑があれば重装兵を訓練します。出てくるときに弾薬を火薬で賄います（火薬を支給）。兵士を換装します。小屋が必要です。2つの序盤：武装したマスケット兵のために火薬工場を先に、または騎兵ラッシュのために馬牧場を先に。
+
+> Casts cannons and mortars, rigs balloons, builds powder wagons (each needs a horse: one standing here, else a Town Hall hauler leads one over from the Horse Breeder, or with none free a gun crewman comes out and leads it over; a horse never walks over alone).
+ja 大砲と臼砲を鋳造し、気球を艤装し、火薬馬車を造ります（それぞれ馬が必要：ここにいる馬、なければ市庁舎の馬引きが馬牧場から連れてくるか、空きがなければ砲兵が出てきて連れてきます。馬が独りで歩いてくることはありません）。
+
+> Ripens into a 380-gold harvest about every 40 s with a full crew (up to 8 Labourers).
+ja 作業員がそろっていれば（労働者8人まで）約40秒ごとに金380の収穫が実ります。
+
+> Up to 6 Labourers grind the Hall's saltpetre into powder (you start with none). Unlocks Musketeers. Soldiers and wagons nearby refill here.
+ja 労働者6人まで、本拠の硝石を挽いて火薬にします（最初は火薬なし）。マスケット兵を解放します。近くの兵士と馬車はここで補充します。
+
+> Sends out one Missionary.
+ja 宣教師を1人送り出します。
+
+> Lays eggs (up to 5): every Brood unit hatches here. The first Burrow is the capital: the only one grubs unload at. Allows 1 Brood Pen each. Upgrades to a Warren (10 eggs), then a Broodmound (15).
+ja 卵を産みます（最大5個）：巣群のユニットはすべてここで孵ります。最初の巣穴が首都で、幼虫が荷を降ろせるのはそこだけです。それぞれ巣群の囲いを1つまで。巣窟（卵10個）、さらに巣群塚（15個）へ強化できます。
+
+> 12 more supply. Spreads swamp far around it (10 tiles; plant it forward, on swamp joined to a Burrow's); if it falls, the swamp only it held shrinks back. Each makes Burrows lay eggs 10% faster (up to 3).
+ja 補給を12増やします。周囲に遠く（10タイル）沼地を広げます（前方に、巣穴の沼地とつながった沼地の上に植えます）。倒れると、それだけが支えていた沼地は縮みます。1つごとに巣穴の産卵が10%速くなります（3つまで）。
+
+> Lets your Burrows hatch Brutes, Spore Mothers and Mist Toads; a Warren can grow into a Broodmound.
+ja 巣穴でブルート、胞子母、霧ガエルを孵せるようにします。巣窟は巣群塚に成長できます。
+
+> Up to 6 grubs haul food from here to the Burrow. Farther from the Burrow pays more (best 18 to 22 tiles). Its own ground (3,000 biomass) lies in a 5-tile circle round it; your pits' circles may not overlap.
+ja 幼虫6匹まで、ここから巣穴へ食料を運びます。巣穴から遠いほど稼ぎが増えます（18〜22タイルが最良）。周囲5タイルの円に自分の地面（バイオマス3,000）を持ち、餌場同士の円は重ねられません。
+
+> SACRIFICE Brood creatures here for spoils (35% of their biomass cost).
+ja ここで巣群の生き物を生贄にして屍肉を得ます（バイオマス費用の35%）。
+
+> Lets your Burrows hatch Skywings and Bloaters.
+ja 巣穴で天翼獣と膨れ獣を孵せるようにします。
+
+> Unlocks the ARMOUR refit (Guardsman: +1 armour, +20 health; Cuirassier: +1 armour, +30 health) and the armoured recruits.
+ja 甲冑換装（近衛兵：装甲+1、体力+20。胸甲騎兵：装甲+1、体力+30）と重装の新兵を解放します。
+
+> Unlocks the Matchlock refit: reload 10% faster. New Musketeers come out with it.
+ja 火縄銃の換装を解放：装填10%速く。新しいマスケット兵は最初から装備しています。
+
+> Unlocks the Flintlock refit: reload 20% faster than at the start.
+ja 燧発銃の換装を解放：装填が初期より20%速く。
+
+> Unlocks the Caplock refit: reload 30% faster than at the start.
+ja 雷管銃の換装を解放：装填が初期より30%速く。
+
+> Unlocks the Socket Bayonet refit: bayonet +6 damage, thrusts 15% faster. New Musketeers come out with it.
+ja ソケット銃剣の換装を解放：銃剣のダメージ+6、突きが15%速く。新しいマスケット兵は最初から装備しています。
+
+> Unlocks the Shot Pouch refit: a musket soldier carries 20 shots instead of 10. Recruits don't come with it.
+ja 弾薬盒の換装を解放：マスケット銃を持つ兵が10発ではなく20発を携行。新兵には付きません。
+
+> Every Field Cannon and Mortar reloads 20% faster.
+ja すべての野戦砲と臼砲の装填が20%速くなります。
+
+> Every Field Cannon and Mortar reaches 1 tile further.
+ja すべての野戦砲と臼砲の射程が1タイル伸びます。
+
+> Shot, shell and black powder
+ja 弾丸、榴弾、黒色火薬
+
+> Swarm, swamp and hunger
+ja 群れ、沼地、飢え
+
+> Gears, steam and lightning
+ja 歯車、蒸気、稲妻
+
+> A broad river cuts the moor corner to corner; three fords.
+ja 広い川が荒野を角から角へ横切る。浅瀬は3つ。
+
+> Small and quick: a hill in the middle with a ramp from each side.
+ja 小さく速い：中央に丘、各方向から坂道。
+
+> Walls of pine with gaps: a maze of lanes, easy to ambush.
+ja 隙間のある松の壁：待ち伏せしやすい小道の迷路。
+
+> A tall canyon: cliff walls leave narrow passes across the middle.
+ja 高い峡谷：崖の壁が中央に狭い通路を残す。
+
+> Four islands joined by coral shallows; the far two hold expansions.
+ja 珊瑚の浅瀬でつながる4つの島。奥の2つに拡張拠点。
+
+> A dark wood of glowing caps; ruins and still pools in the middle.
+ja 光るキノコの暗い森。中央に遺跡と静かな池。
+
+> A frozen mere across the middle: three ice fords.
+ja 中央を横切る凍った湖：氷の浅瀬が3つ。
+
+> Tiny and hot: a lava flow with three basalt crossings.
+ja 小さく暑い：溶岩流と3つの玄武岩の渡り。
+
+> A wide fen: a reedy channel, pools and plenty of room to expand.
+ja 広い湿原：葦の水路、池、拡張する余地が十分。
+
+> A long valley in autumn: a stream, two lookout hills, many bases.
+ja 秋の長い谷：小川、2つの見張りの丘、多くの拠点。
+
+> Old kingdoms on a moor: allies side by side, a crowned hill between.
+ja 荒野の古い王国：同盟は隣り合い、間に冠の丘。
+
+> Thick jungle and a winding river with five fords.
+ja 深いジャングルと、5つの浅瀬がある曲がりくねった川。
+
+> A coast broken into islands; shallows link them.
+ja 島々に砕けた海岸。浅瀬が島をつなぐ。
+
+> Two lava flows make three lanes around a black mesa.
+ja 2本の溶岩流が黒い台地の周りに3つの通り道を作る。
+
+> A mountain wall down the middle: three passes, one of them narrow.
+ja 中央を走る山の壁：3つの峠、うち1つは狭い。
+
+> Farmland and hedgerows, villages and a hill in the middle.
+ja 農地と生け垣、村々と中央の丘。
+
+> Three abreast against three: walls of pine and a river with five fords.
+ja 3人並んで3人と対決：松の壁と5つの浅瀬がある川。
+
+> Gigantic: two realms of four, a great river and a burnt heartland.
+ja 巨大：4人ずつの2つの王国、大河と焼けた中心地。

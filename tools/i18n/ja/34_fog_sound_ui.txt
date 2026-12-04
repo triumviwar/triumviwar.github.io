@@ -1,0 +1,52 @@
+# Japanese for tools/i18n/34_fog_sound_ui.txt (see docs/more_languages.md)
+
+> The Clockwork's money: everything is bought with cogs. Winders winding a Cog Press press them out of its Clocktower's brass; the Clocktower takes them in at once. A Clocktower's brass runs out, and spent brass pays nothing: build a new Clocktower by fresh brass.
+ja 時計仕掛けの資金：すべては歯車で買います。ねじ巻きが歯車プレスを巻いて時計塔の真鍮からプレスし、時計塔がすぐに受け取ります。時計塔の真鍮は尽き、枯渇した真鍮は何も生みません：新しい真鍮のそばに新しい時計塔を建ててください。
+
+> Each Clocktower's SPRING LIFE runs down as its Mainspring winds: it winds less and less, and only %d%% once spent (the Mainspring is FATIGUED). A new Clocktower brings full strength back.
+ja 各時計塔のバネ寿命は主ゼンマイが巻くほど減ります：巻く量はどんどん減り、尽きると%d%%だけになります（主ゼンマイは疲労状態）。新しい時計塔で全力に戻ります。
+
+> Gold pays for everything. Labourers on Farms bring in the harvests from their Town Hall's soil. The soil runs out, and spent soil pays nothing: expand to a fresh Town Hall.
+ja 金はすべての支払いに使います。農場の労働者が市庁舎の地力から収穫をもたらします。地力は尽き、枯渇した地力は何も生みません：新しい市庁舎へ拡張してください。
+
+> Black powder: Musketeers, Field Cannons and Mortars cost it, and soldiers refill their shots from it. Labourers grind it at a Powder Mill from its Town Hall's saltpetre: the Mill grinds less as the saltpetre runs down, and only %d%% once it is spent (and only while worked). A new Town Hall brings full strength back.
+ja 黒色火薬：マスケット兵、野戦砲、臼砲の費用になり、兵士はこれで弾薬を補充します。労働者が火薬工場で市庁舎の硝石から挽きます：硝石が減るほど生産量が減り、尽きると%d%%だけになります（働いている間のみ）。新しい市庁舎で全力に戻ります。
+
+> Food pays for everything. Grubs carry it from the Rootmaws (and food piles) to the Brood Mother: longer trips pay more. A Rootmaw's ground runs out, and spent ground pays nothing: root Rootmaws on fresh ground. Her swamp holds 3 Rootmaws, each rooted Mound Turtle's 2.
+ja 食料はすべての支払いに使います。幼虫が根顎獣（と食料の山）から巣母へ運びます：遠い往復ほど稼ぎが増えます。根顎獣の地面は尽き、枯渇した地面は何も生みません：新しい土地に根顎獣を根付かせてください。巣母の沼地には根顎獣3体、根付いた塚亀の沼地には2体が入ります。
+
+> Spoils pay for the big creatures, the fathers and the Mother's growing. Grubs on HARVEST carry bodies (friend or foe) to the Brood Mother, and she devours the creatures offered up (SACRIFICE). Bodies never run out, but they rot after 2 minutes.
+ja 屍肉は大型の生物、父獣、巣母の成長の代価になります。収穫中の幼虫が死体（敵味方問わず）を巣母へ運び、巣母は差し出された生物を食べます（生贄）。死体は尽きませんが、2分で腐ります。
+
+> Income: about %d a minute (over the last minute).
+ja 収入：毎分約%d（直近1分間）。
+
+> %d of them lack it: one click sends ONE of them (Ctrl+click: all): he pays, walks to the nearest Barracks, Armoury or Powder Wagon and gets %s there (%d s). Another order calls it off, paid back.
+ja %d体がそれを持っていません：クリックで1体（Ctrl+クリックで全員）を送ります。代価を払って最寄りの兵舎、武器庫、火薬馬車へ歩き、そこで%sを受け取ります（%d秒）。別の命令で取り消され、返金されます。
+
+> One Swift of the selection (Ctrl+click: each one) is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs; CANCEL MORPH pays it back.
+ja 選択中のアマツバメ1体（Ctrl+クリックで全員）をチクタクフクロウに作り替えます：重く遅い飛行ユニットで、爪でユニットに襲いかかり建物を爆撃します（飛行ユニットは攻撃不可）。変形中はその場に浮かび戦えません。変形取消で返金されます。
+
+> One Swift of the selection (Ctrl+click: each one) is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs. Needs TICKING OWL, researched at a Clock Aviary.
+ja 選択中のアマツバメ1体（Ctrl+クリックで全員）をチクタクフクロウに作り替えます：重く遅い飛行ユニットで、爪でユニットに襲いかかり建物を爆撃します（飛行ユニットは攻撃不可）。変形中はその場に浮かび戦えません。からくり鳥舎で研究するチクタクフクロウが必要です。
+
+> Workers: %d / %d on %d %s
+ja 労働ユニット：%d / %d（%d棟の%s）
+
+> Grubs: %d / %d on %d Rootmaws and food piles
+ja 幼虫：%d / %d（%d体の根顎獣と食料の山）
+
+> Grubs harvesting: %d
+ja 収穫中の幼虫：%d
+
+> Farms
+ja 農場
+
+> Powder Mills
+ja 火薬工場
+
+> Cog Presses
+ja 歯車プレス
+
+> Mainsprings
+ja 主ゼンマイ

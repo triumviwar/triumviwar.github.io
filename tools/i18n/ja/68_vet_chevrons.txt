@@ -1,0 +1,16 @@
+# Japanese for tools/i18n/68_vet_chevrons.txt (see docs/more_languages.md)
+
+> Veteran (gold): %d kills, +%d%% damage
+ja 古参兵（金）：撃破%d、ダメージ+%d%%
+
+> Veteran (silver): %d kills, +%d%% damage
+ja 古参兵（銀）：撃破%d、ダメージ+%d%%
+
+> Veteran (bronze): %d kills, +%d%% damage
+ja 古参兵（銅）：撃破%d、ダメージ+%d%%
+
+> 1 kill, +1% damage
+ja 撃破1、ダメージ+1%
+
+> %d kills, +%d%% damage
+ja 撃破%d、ダメージ+%d%%

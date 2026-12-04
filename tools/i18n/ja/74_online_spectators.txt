@@ -1,0 +1,79 @@
+# Japanese for tools/i18n/74_online_spectators.txt (see docs/more_languages.md)
+
+> Join as a SPECTATOR: watch every side, give no orders. Also joins a match already under way.
+ja 観戦者として参加：全陣営を見られ、命令は出せません。進行中の試合にも参加できます。
+
+> You are a SPECTATOR: you will see every side and give no orders. Pick a faction under SPECTATORS to take a free seat.
+ja あなたは観戦者です：全陣営を見られ、命令は出せません。「観戦者」の下の陣営を選ぶと空き席に座れます。
+
+> SPECTATOR in your FACTION list: watch instead of playing.
+ja 「陣営」リストの観戦者：プレイせずに観戦します。
+
+> SPECTATORS TALK TO PLAYERS: ON
+ja 観戦者とプレイヤーの会話：オン
+
+> SPECTATORS TALK TO PLAYERS: OFF
+ja 観戦者とプレイヤーの会話：オフ
+
+> Off: spectators chat among themselves only. They see every side, so their words could help a player.
+ja オフ：観戦者は観戦者同士でのみチャットします。全陣営が見えるため、その発言がプレイヤーを助けかねません。
+
+> SPECTATOR (WATCH)
+ja 観戦者（観戦）
+
+> SPECTATORS (%d)
+ja 観戦者（%d）
+
+> watching: every side, no orders
+ja 観戦中：全陣営、命令なし
+
+> YOU (SPECTATOR)
+ja あなた（観戦者）
+
+> SPECTATOR %d
+ja 観戦者%d
+
+> SPECTATOR
+ja 観戦者
+
+> ping %d ms
+ja ping値 %d ms
+
+> TAKE A SEAT
+ja 席に着く
+
+> Pick a faction to play in the free seat.
+ja 空き席でプレイする陣営を選んでください。
+
+> A spectator joined.
+ja 観戦者が参加しました。
+
+> A spectator left.
+ja 観戦者が退出しました。
+
+> A friend watches as a spectator.
+ja 友人が観戦者として観ています。
+
+> A spectator took a seat.
+ja 観戦者が席に着きました。
+
+> Every spectator's place is taken.
+ja 観戦者の枠はすべて埋まっています。
+
+> No free seat: every player's place is taken.
+ja 空き席がありません：プレイヤーの枠はすべて埋まっています。
+
+> This match is already over.
+ja この試合はすでに終わっています。
+
+> The match has begun and every spectator's place is taken.
+ja 試合が始まっており、観戦者の枠もすべて埋まっています。
+
+> You are watching: spectators give no orders.
+ja 観戦中です：観戦者は命令を出せません。
+
+> WATCHING ONLINE\nIn a friend's room pick SPECTATOR in your FACTION list, or press WATCH instead of JOIN (it also joins a match already under way): you leave the players' seats and are listed apart, under SPECTATORS (up to 4; they don't count as players). In the match you see every side with VIEW, PRODUCTION and ARMY & STRUCTURES, give no orders, and chat with the other spectators only, unless the host turns on SPECTATORS TALK TO PLAYERS. A spectator leaving changes nothing for the players. After the end you get the host's whole replay, as the players do.
+ja オンライン観戦\n友人のルームで「陣営」リストから観戦者を選ぶか、「参加」の代わりに「観戦」を押します（進行中の試合にも参加できます）：プレイヤーの席から外れ、「観戦者」の下に別に表示されます（最大4人。プレイヤーには数えません）。試合中は「視点」「生産」「軍と建物」で全陣営を見られ、命令は出せず、チャットは他の観戦者とのみです（ホストが「観戦者とプレイヤーの会話」をオンにしない限り）。観戦者が退出してもプレイヤーには何の影響もありません。終了後はプレイヤーと同じくホストのリプレイ全体を受け取ります。
+
+> A player paused the match: a player resumes it.
+ja プレイヤーが試合を一時停止しました：再開できるのはプレイヤーです。

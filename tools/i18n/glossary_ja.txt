@@ -1,0 +1,231 @@
+# Triumviwar: Japanese glossary (ja). Every translator (person or AI) keeps these names.
+# One line: English = 日本語   (notes after a #). The game's own name stays "Triumviwar" in Latin letters.
+# Writing rules for ja:
+#  - natural modern Japanese. UI labels and buttons: short noun phrases (体言止め), no です/ます.
+#    Tooltips, help, tutorial, settings explanations, patch notes: polite です・ます form, plain and clear.
+#    Story texts (campaign, the King, priests, letters): in the speaker's voice; the King and the priests formal
+#    (である調 or a dignified です・ます), soldiers and workers plainer. Never archaic, never anime-cute.
+#  - full-width punctuation in sentences (、。：！？「」『』（）), the katakana middle dot ・ in foreign names
+#    (エドマンド・フェアリー). No spaces between Japanese words.
+#  - keep EXACTLY: %s %d %.1f %02d %% and the ORDER of the placeholders (the game fills them left to right: if
+#    Japanese word order wants them swapped, rephrase instead), "\n" line breaks (same number), " · " separators,
+#    key letters and key names (Q, W, Shift, Ctrl, Esc, F10, Tab, Home...), numbers, "x2", "1v1", file names, URLs,
+#    the name "Triumviwar"
+#  - English in CAPITALS on buttons is plain Japanese (Japanese has no capitals). A button should be about as short as
+#    the English or shorter (most are 2-6 characters). Prefer 漢字 compounds over long katakana where natural.
+#  - a %s that the code fills with an English plural "s" ("%d unit%s") must stay where it is; Japanese has no plural,
+#    the game drops the "s" (put the %s at the end of the word: "%d体%s" is fine as "%dユニット%s").
+#  - proper names below are fixed; a person's or place's name not listed: the usual katakana transcription of the
+#    language it comes from, used the same way everywhere.
+#  - numbers stay Arabic (3, 200). Times like 8:00 stay as they are.
+
+# ---- the three sides
+The Crown = 王冠          # the faction; in a sentence 王冠 / 王冠軍
+Crown = 王冠
+The Clockwork = 時計仕掛け  # 時計仕掛け軍 in a sentence when it needs to be clearly a side
+Clockwork = 時計仕掛け
+The Brood = 巣群
+Brood = 巣群
+the King = 国王（陛下）
+King Constantine IV = コンスタンティヌス4世
+
+# ---- resources and rules
+gold = 金
+powder = 火薬            # shots / ammunition = 弾薬
+saltpetre = 硝石
+soil = 地力              # a Farm's / Town Hall's soil pool
+supply = 補給            # the unit cap (SUPPLY BLOCK = 補給上限)
+cogs = 歯車              # the Clockwork's money
+brass = 真鍮
+Tension = 張力
+wind / wound / wind up = ゼンマイ / ゼンマイを巻く / 巻き上げ
+run down = ゼンマイ切れ
+spring life = バネ寿命
+food = 食料
+spoils = 屍肉            # what the Brood takes from bodies
+swamp = 沼地
+income = 収入
+army value = 軍の価値
+upkeep = 維持費
+
+# ---- the Crown: units
+Labourer = 労働者
+Musketeer = マスケット兵
+Field Cannon = 野戦砲
+Mortar = 臼砲
+Powder Wagon = 火薬馬車
+Horseman = 騎兵
+Horse = 馬
+Messenger = 伝令
+Dragoon = 竜騎兵
+Officer = 士官
+Guardsman = 近衛兵
+Cuirassier = 胸甲騎兵
+Armoured Dragoon = 重装竜騎兵
+Armoured Officer = 重装士官
+Observation Balloon = 観測気球
+Missionary = 宣教師
+Mounted Missionary = 騎乗宣教師
+Pikeman = 長槍兵
+Drummer = 鼓手
+Fifer = 笛手
+Piper = バグパイプ奏者
+band (Drummer + Fifer + Piper) = 軍楽隊
+Gun Crewman = 砲兵
+Hauler = 馬引き
+canister = ぶどう弾   round shot = 球形弾   shell = 榴弾
+# ---- the Crown: buildings
+Town Hall = 市庁舎
+Cottage = 小屋
+Palisade = 木柵
+Gate = 門
+Barracks = 兵舎
+Armoury = 武器庫
+Foundry = 鋳造所
+Farm = 農場
+Powder Mill = 火薬工場
+Horse Breeder = 馬牧場
+Church = 教会
+Nitre Beds = 硝石床
+# ---- the Crown: research
+Armour = 甲冑
+Matchlock = 火縄銃
+Flintlock = 燧発銃
+Caplock = 雷管銃
+Socket Bayonet = ソケット銃剣
+Shot Pouch = 弾薬盒
+Prepared Charges = 早合
+Gunner's Quadrant = 砲手象限儀
+Cavalry Charge = 騎兵突撃
+ARM WITH POWDER = 火薬を支給
+UNLIMBER / LIMBER = 展開 / 牽引
+
+# ---- the Clockwork: units
+Winder = ねじ巻き
+Clock Soldier = 時計兵
+Springer = 跳躍兵
+Netter = 投網兵
+Pendulum = 振り子
+Swift = アマツバメ
+Ticking Owl = チクタクフクロウ
+Spring Ballista = バネ式バリスタ
+Great Winder = 大ねじ巻き
+Brass Serpent = 真鍮大蛇
+Hydra (linked Serpents) = ヒュドラ
+Tin Militia = ブリキ民兵
+Wind-up Soldiers = ゼンマイ兵
+# ---- the Clockwork: buildings
+Clocktower = 時計塔
+Cog Press = 歯車プレス
+Mainspring = 主ゼンマイ
+Regulator = 調速機
+Escapement = 脱進機
+Light Works = 軽工房
+Heavy Works = 重工房
+Clock Aviary = からくり鳥舎
+Ratchet Turret = ラチェット砲塔
+Small Gear / Big Gear = 小歯車 / 大歯車
+gear link / meshing = 歯車連結 / 噛み合い
+idler cog = 遊び歯車
+# ---- the Clockwork: research
+High Leap = 大跳躍
+Shield Wall = 盾の壁
+Long Chain = 長鎖
+
+# ---- the Brood
+Brood Mother = 巣母
+the Queen = 女王
+Grub = 幼虫
+Egg = 卵
+Raptors / Raptor = ラプター
+Spitters / Spitter = スピッター
+Brute = ブルート
+Mist Toad = 霧ガエル
+Mound Turtle = 塚亀
+Rootmaw = 根顎獣
+Sire = 父獣   (the fathers)
+Tyrant Sire = 暴君父獣
+Venom Sire = 毒父獣
+Storm Sire = 嵐父獣
+Challenger = 挑戦獣
+Tyrant Challenger = 暴君挑戦獣
+Venom Challenger = 毒挑戦獣
+Storm Challenger = 嵐挑戦獣
+Hatchlings = 幼翼竜   (the small wyverns)
+Food Pile = 食料の山
+# Brood research / abilities / commands
+Pack Hunt = 群れ狩り
+Quick Roots = 速根
+Bigger Clutch = 多産
+Swamp Mending = 沼地修復
+Long Spit = 遠吐き
+Battering Horns = 破城角
+Updraft = 上昇気流
+Fog Bank = 霧の壁
+Miasma Cloud = 瘴気の雲
+TONGUE = 舌
+Lure / Storm Lure = 誘引 / 嵐の誘引
+GROW = 成長   MATURE = 成熟   ROOT = 根付く   UPROOT = 根を抜く   LAY = 産卵   HATCH = 孵化
+rooted / uprooted = 根付いた / 根を抜いた
+# old Brood (removed, still in old texts)
+Spore Mother = 胞子母   Bloater = 膨れ獣   Skywing = 天翼獣   Burrow = 巣穴   Feeding Pit = 餌場   biomass = バイオマス
+
+# ---- commands and the HUD
+attack-move = 攻撃移動   HOLD = 固守   STOP = 停止   PATROL = 巡回   RELOAD = 装填
+rally point = 集結地点   worker = 労働ユニット   hall = 本拠 (Town Hall / Clocktower / Brood Mother together)
+scout = 偵察   rush = ラッシュ   harass = 襲撃   expansion = 拡張拠点   natural (expansion) = 第2拠点
+the computer / the AI = コンピューター   Easy / Normal / Hard = 易しい / 普通 / 難しい   OPTIMAL = 最適
+plan names: Balanced = 均衡   Economy = 経済   Rush = ラッシュ   Timing (attack) = タイミング攻撃
+Light / Armored / Massive (unit tags) = 軽装 / 重装 / 巨大
+fog (of war) = 戦場の霧   flyer = 飛行ユニット   ground = 地上
+hotkey = ショートカットキー   tooltip = ツールチップ   minimap = ミニマップ
+
+# ---- menus and modes
+PLAY (the main menu's, key "PLAY THE GAME") = ゲーム開始   PLAY (music/replay) = 再生
+CONTINUE = 続きから   TUTORIAL = チュートリアル   CAMPAIGN = キャンペーン   SKIRMISH = スカーミッシュ
+WORLD WAR = 世界大戦   TOURNAMENTS = トーナメント   MULTIPLAYER = マルチプレイ   RANKED = ランク戦   UNRANKED = フリー対戦
+EXTRAS = その他   REPLAYS = リプレイ   EDITOR = エディター   ACHIEVEMENTS = 実績   SETTINGS = 設定   EXIT = 終了
+PATCH NOTES = 更新履歴   BACK = 戻る   LANGUAGE = 言語   co-op = 協力   versus = 対戦
+match log = 試合ログ   spectator = 観戦者   room = ルーム   host = ホスト   join = 参加
+Ironman = アイアンマン   checkpoint = チェックポイント   SANDBOX = サンドボックス
+
+# ---- the story: people (fixed)
+Lord Edmund Fairleigh / Field Marshal Fairleigh = エドマンド・フェアリー卿 / フェアリー元帥
+Tomasz Wierzbicki / Father Tomasz = トマシュ・ヴィエジビツキ / トマシュ神父
+Matteo Ruggieri (Captain / Colonel / General) = マッテオ・ルッジェーリ（大尉 / 大佐 / 将軍）
+Étienne Varenne = エティエンヌ・ヴァレンヌ
+Rouvière = ルヴィエール
+Meister Hollweg = ホルヴェーク親方
+Jakob = ヤーコプ
+Father Ferrer = フェレール神父
+Brother Anselm = アンセルム修道士     Padre Anselmo = アンセルモ神父
+Lindqvist = リンドクヴィスト
+Valadares = ヴァラダレス
+Linnea = リンネア   (the scientists' name for a Brood Mother: an animal, never a person: それ / その個体, never 彼女)
+Pieter = ピーテル
+Teles = テレス    Joaquim = ジョアキン    Benedito = ベネディート
+Father Inácio Lourenço = イナシオ・ロウレンソ神父
+Tiago = チアゴ    Ned Hollins = ネッド・ホリンズ    Sergeant Angus Ross = アンガス・ロス軍曹
+Colonel von Rauch = フォン・ラウホ大佐
+Rui Amaral = ルイ・アマラル
+the Free Assembly = 自由議会
+the Perpetual (Hollweg's machine) = 永久機関
+the stop-work = 停止装置
+the Honest One = 正直者
+the Machine = 機械
+the guild = ギルド
+the Naturalist / the Clockmaker (storylines) = 博物学者 / 時計職人
+the Academy = アカデミー
+the Church / the Inquisition = 教会 / 異端審問
+the heir = 世継ぎ
+the Post-Modern Age / the Apostasy = ポストモダン時代 / 大背教
+the ghost in the machine = 機械の中の幽霊
+
+# ---- the story: places
+Rome = ローマ   Saint Peter's = サン・ピエトロ大聖堂   the Tiber = テヴェレ川
+Virginia = ヴァージニア   Lyon = リヨン   Paris = パリ   Nuremberg = ニュルンベルク   Fürth = フュルト
+Concórdia = コンコルディア   Rio Negro = ネグロ川   Barra do Rio Negro = バーハ・ド・リオ・ネグロ   Óbidos = オビドス
+Vila Rica = ヴィラ・リカ   Minas Gerais = ミナスジェライス   São Rafael = サン・ラファエル   São Francisco = サン・フランシスコ川
+the Amazon = アマゾン   the sertão = セルタン（奥地）   Brazil = ブラジル   Lisbon = リスボン   Goa = ゴア   Kongo = コンゴ
+Nagasaki = 長崎   Manila = マニラ   Ethiopia = エチオピア   Potosí = ポトシ
+the Americas / Africa / the Indies / the Southern Seas / Europe = 新大陸 / アフリカ / 東インド / 南洋 / ヨーロッパ

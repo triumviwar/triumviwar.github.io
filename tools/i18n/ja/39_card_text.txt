@@ -1,0 +1,199 @@
+# Japanese for tools/i18n/39_card_text.txt (see docs/more_languages.md)
+
+> Builds, repairs, works Farms and Mills, and hauls. Weak in a fight.
+ja 建設、修理、農場と工場での作業、運搬。戦闘は弱い。
+
+> Line infantry: volleys at range, the bayonet up close. Hits flyers.
+ja 戦列歩兵：遠距離で一斉射撃、接近戦は銃剣。飛行ユニットも撃てる。
+
+> Field gun: unlimber it to fire round shot or canister. Needs a horse.
+ja 野戦砲：展開して球形弾かぶどう弾を撃つ。馬が必要。
+
+> Siege mortar: deploy it to lob shells over walls, 5 to 11 tiles.
+ja 攻城臼砲：展開して壁越しに榴弾を放つ。5〜11マス。
+
+> Carries powder: soldiers near it refill. Blows up when destroyed.
+ja 火薬を運ぶ：近くの兵士が補充できる。破壊されると爆発する。
+
+> Fast horseman: one pistol shot, then the sabre. Reloads on foot.
+ja 速い騎兵：拳銃を一発、あとはサーベル。徒歩で装填する。
+
+> Lead it, ride it or harness it to a gun or wagon. Can be stolen.
+ja 引く、乗る、または砲や馬車につなぐ。奪われることもある。
+
+> A Labourer on a horse: a fast, unarmed scout.
+ja 馬に乗った労働者：速く非武装の偵察。
+
+> A Musketeer on a horse: rides fast, dismounts to fire.
+ja 馬に乗ったマスケット兵：速く駆け、下馬して撃つ。
+
+> A Horseman on foot: pistol and sabre. MOUNT a horse to ride.
+ja 徒歩の騎兵：拳銃とサーベル。騎乗で馬に乗る。
+
+> Carries 4 men over anything; Musketeers aboard shoot farther.
+ja どんな地形も越えて4人を運ぶ。乗ったマスケット兵は射程が伸びる。
+
+> Plays small buffs to your soldiers within 5 tiles. Unarmed.
+ja 5マス以内の兵士に小さな強化を奏でる。非武装。
+
+> Bandages the wounded and raises fallen soldiers. One per Church.
+ja 負傷者に包帯を巻き、倒れた兵士を起こす。教会ごとに1人。
+
+> A Missionary on a horse: fast and unarmed; gets off to heal.
+ja 馬に乗った宣教師：速く非武装。治療するときは降りる。
+
+> Carries food to the Brood Mother; BUILD turns it into a rooting creature.
+ja 巣母へ食料を運ぶ。建設で根付く生物に変わる。
+
+> Fast, flimsy claws. Two hatch from each egg.
+ja 速いが脆い鉤爪。卵1つから2体孵る。
+
+> Spits acid at ground units: it burns and strips armour.
+ja 地上ユニットに酸を吐く：焼いて装甲をはがす。
+
+> Huge horned tank: charges, knocks back and batters down walls.
+ja 角のある巨大な戦車：突進し、吹き飛ばし、壁を打ち壊す。
+
+> Cheap, fast little flyers that bite only flyers.
+ja 安く速い小さな飛行ユニット。飛行ユニットにだけ噛みつく。
+
+> Swamp caster: FOG, TONGUE and MIASMA. Weak in a fight.
+ja 沼地の術者：霧、舌、瘴気。戦闘は弱い。
+
+> Retired flyer: hunts flyers; LAND it to bite on the ground.
+ja 退役した飛行ユニット：飛行ユニットを狩る。着地させると地上で噛みつく。
+
+> The heart of the Brood: she lays every egg. If she dies, you lose.
+ja 巣群の心臓：すべての卵を産む。死ねば敗北。
+
+> Roots on your swamp and drinks the ground; grubs carry its food.
+ja 自軍の沼地に根付いて地面を吸う。食料は幼虫が運ぶ。
+
+> Rooted: 12 supply, new swamp and a living wall. Uprooted it walks.
+ja 根付くと補給12、新たな沼地、生きた壁。根を抜くと歩く。
+
+> A father: rooted by the Mother, he fathers Raptors and Brutes.
+ja 父獣：巣母のそばに根付き、ラプターとブルートの父となる。
+
+> A father: rooted by the Mother, he fathers Spitters and Mist Toads.
+ja 父獣：巣母のそばに根付き、スピッターと霧ガエルの父となる。
+
+> A flying father: landed by the Mother, he fathers Hatchlings.
+ja 飛ぶ父獣：巣母のそばに着地し、幼翼竜の父となる。
+
+> A matured Raptor: a medium all-round biter.
+ja 成熟したラプター：中型の万能な噛みつき手。
+
+> A matured Spitter: heavier venom with a small splash; hits flyers.
+ja 成熟したスピッター：強い毒と小さな飛散。飛行ユニットも攻撃。
+
+> A matured Hatchling: swoops to bite flyers and ground alike.
+ja 成熟した幼翼竜：急降下して飛行ユニットにも地上にも噛みつく。
+
+> One of the Mother's eggs: a warrior's waits for its father's breath.
+ja 巣母の卵の一つ：戦士の卵は父獣の息吹を待つ。
+
+> Spilled food: grubs carry it to the Brood Mother. It rots slowly.
+ja こぼれた食料：幼虫が巣母へ運ぶ。ゆっくり腐る。
+
+> The worker: winds Cog Presses and Mainsprings, builds and repairs.
+ja 労働ユニット：歯車プレスと主ゼンマイを巻き、建設と修理を行う。
+
+> Front-line soldier: clock-hand sword and shield. Quick but light.
+ja 前線の兵士：時計の針の剣と盾。素早いが軽い。
+
+> Shoots screws at ground and air; JUMPS up to 5 tiles.
+ja 地上と空中にねじを撃つ。5マスまで跳躍する。
+
+> Fast brass bird that hunts flyers; can MORPH TO OWL.
+ja 飛行ユニットを狩る速い真鍮の鳥。フクロウに変形できる。
+
+> Swoops on units and bombs buildings. Cannot hit flyers.
+ja ユニットに襲いかかり建物を爆撃する。飛行ユニットは攻撃不可。
+
+> Slow and tough: its blades cut every ground enemy in its arc.
+ja 遅く頑丈：その刃が弧の中の地上の敵すべてを切る。
+
+> Nets one enemy for 4 s: it can't move or use abilities.
+ja 敵1体に4秒間網をかける：移動も能力も使えなくなる。
+
+> Bolt thrower: its screw goes through the target into those behind.
+ja ボルト投射機：ねじが標的を貫き、後ろの敵にも当たる。
+
+> Winds and mends troops near it; turns wrecks into cogs; SCATTER COGS slows foes.
+ja 近くの部隊を巻き上げて修理する。残骸を歯車に変える。歯車散布で敵を遅くする。
+
+> Trains Labourers and haulers. Allows 2 Farms and 1 Powder Mill.
+ja 労働者と馬引きを訓練する。農場2つと火薬工場1つを建てられる。
+
+> Houses 8 more supply. The first unlocks the Barracks and palisade.
+ja 補給を8増やす。最初の1軒で兵舎と木柵が解放される。
+
+> Wooden palisade: blocks the way. Lay it in a line.
+ja 木の柵：道をふさぐ。一列に並べて置く。
+
+> A palisade piece that opens for your side only.
+ja 自軍にだけ開く木柵。
+
+> Trains Musketeers, Horsemen, Officers and Dragoons. Refits soldiers.
+ja マスケット兵、騎兵、士官、竜騎兵を訓練する。兵士を再装備する。
+
+> The Crown's research: armour, locks, bayonet, guns and the band.
+ja 王冠の研究：甲冑、銃の機構、銃剣、砲、軍楽隊。
+
+> Casts cannons and mortars, rigs balloons, builds powder wagons.
+ja 大砲と臼砲を鋳造し、気球を艤装し、火薬馬車を作る。
+
+> Labourers grow gold here: a 380-gold harvest about every 40 s.
+ja 労働者が金を育てる：約40秒ごとに380金の収穫。
+
+> Labourers grind saltpetre into powder. Soldiers refill nearby.
+ja 労働者が硝石を挽いて火薬にする。近くの兵士が補充できる。
+
+> Sells horses (40 gold) for cavalry, guns and wagons.
+ja 騎兵、砲、馬車用の馬を売る（40金）。
+
+> Builds Winders and takes in cogs; its gear ring drives the field.
+ja ねじ巻きを作り、歯車を受け取る。その歯車輪が歯車場を駆動する。
+
+> Makes Clock Soldiers; Springers and Netters with a Mainspring.
+ja 時計兵を作る。主ゼンマイがあれば跳躍兵と投網兵も。
+
+> Makes Pendulums, Spring Ballistas and Great Winders.
+ja 振り子、バネ式バリスタ、大ねじ巻きを作る。
+
+> The tech building: unlocks the Springer, researches HIGH LEAP.
+ja 技術建物：跳躍兵を解放し、大跳躍を研究する。
+
+> Makes Swifts and researches TICKING OWL.
+ja アマツバメを作り、チクタクフクロウを研究する。
+
+> 10 more supply for the machine.
+ja 機械の補給を10増やす。
+
+> Static defence: fires screws at ground and air alike.
+ja 固定防御：地上にも空中にもねじを撃つ。
+
+> Winders wind it for COGS from its Clocktower's brass.
+ja ねじ巻きが時計塔の真鍮から歯車を巻き出す。
+
+> Winders crank it for TENSION; it drives the rings that mesh with it.
+ja ねじ巻きが回して張力を得る。噛み合う輪を駆動する。
+
+> Armoured Musketeer: +1 armour, +20 health. Volleys and bayonet.
+ja 重装マスケット兵：装甲+1、体力+20。一斉射撃と銃剣。
+
+> Armoured Horseman: +1 armour, +30 health. Pistol and sabre.
+ja 重装騎兵：装甲+1、体力+30。拳銃とサーベル。
+
+> A Guardsman on a horse: rides fast, dismounts to fire.
+ja 馬に乗った近衛兵：速く駆け、下馬して撃つ。
+
+> A Cuirassier on foot: pistol and sabre. MOUNT a horse to ride.
+ja 徒歩の胸甲騎兵：拳銃とサーベル。騎乗で馬に乗る。
+
+> Costs %s
+ja 費用 %s
+
+> tension
+ja 張力

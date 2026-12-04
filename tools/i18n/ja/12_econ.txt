@@ -1,0 +1,91 @@
+# Japanese for tools/i18n/12_econ.txt (see docs/more_languages.md)
+
+> Efficiency %d%%
+ja 効率 %d%%
+
+> %d/%d Winders
+ja ねじ巻き %d/%d
+
+> idle
+ja 待機中
+
+> drive %d%%: %s
+ja 駆動 %d%%：%s
+
+> meshes with a Clocktower or Mainspring
+ja 時計塔か主ゼンマイと噛み合っている
+
+> %d rings from a Clocktower or Mainspring
+ja 時計塔か主ゼンマイから%d輪先
+
+> brass spent
+ja 真鍮切れ
+
+> Tension full
+ja 張力満タン
+
+> Stores %d of your %d Tension
+ja 張力を%d蓄積（全体%d）
+
+> NEEDS MAINSPRING: its ring meshes with no Mainspring, so it stands idle. Build a Mainspring right beside it.
+ja 主ゼンマイが必要：歯車の輪がどの主ゼンマイとも噛み合っていないため、停止しています。すぐ隣に主ゼンマイを建ててください。
+
+> Working: its ring meshes with a Mainspring.
+ja 稼働中：歯車の輪が主ゼンマイと噛み合っています。
+
+> Meshes with a Mainspring: it can make what costs Tension (%s).
+ja 主ゼンマイと噛み合っています：張力が必要なもの（%s）を作れます。
+
+> No Mainspring meshes with it: no %s until a Mainspring's ring meshes with its ring (they cost Tension).
+ja 主ゼンマイと噛み合っていません：主ゼンマイの輪がこの輪と噛み合うまで%sは作れません（張力が必要です）。
+
+> This %s meshes with no Mainspring: anything that costs Tension is made only where a Mainspring's ring meshes with the building's.
+ja この%sはどの主ゼンマイとも噛み合っていません：張力が必要なものは、主ゼンマイの輪が建物の輪と噛み合っている場所でしか作れません。
+
+> FEEDS %d
+ja 供給 %d
+
+> The Clock Aviary stands idle: mesh its gear ring with a Mainspring's.
+ja からくり鳥舎が停止しています：歯車の輪を主ゼンマイの輪と噛み合わせてください。
+
+> The Clock Aviary is unlinked: its gear ring must mesh with the gear field.
+ja からくり鳥舎が未連結です：歯車の輪を歯車網と噛み合わせる必要があります。
+
+> %d/%d tension
+ja 張力 %d/%d
+
+> Tension: %d of %d
+ja 張力：%d/%d
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring. Each Mainspring stores 200 Tension (big gear: 400): winding stops when you hold what your Mainsprings store. It pays for the strong things: the Springer, the Swift, the Netter, the Pendulum, the Clock Aviary and the research. Anything that costs Tension is made only at a building whose gear ring meshes with a Mainspring's: the Escapement, the Clock Aviary, and a Light Works for its Springers, Netters and Pendulums.
+ja 時計仕掛けの第2の資源で、ねじ巻きが主ゼンマイを回して巻き上げます。主ゼンマイ1基につき張力を200（大歯車なら400）蓄えられ、主ゼンマイの容量いっぱいになると巻き上げは止まります。強力なものの代価になります：跳躍兵、アマツバメ、投網兵、振り子、からくり鳥舎、そして研究。張力が必要なものは、歯車の輪が主ゼンマイの輪と噛み合っている建物でしか作れません：脱進機、からくり鳥舎、そして跳躍兵・投網兵・振り子のための軽工房です。
+
+> Working: its ring meshes with a Mainspring. Springers, Netters and Pendulums can be made at a Light Works whose ring meshes with a Mainspring%s.
+ja 稼働中：歯車の輪が主ゼンマイと噛み合っています。跳躍兵・投網兵・振り子は、輪が主ゼンマイと噛み合っている軽工房で作れます%s。
+
+> A tall clock tower whose little doors open for brass birds to fly out. It makes the Swift, the Clockwork's flyer, and researches TICKING OWL (then every Swift can be rebuilt into a Ticking Owl). Costs Tension. Needs a working Escapement to be built; everything it makes costs Tension, so its gear ring must mesh with a Mainspring's ring, else it stands idle (NEEDS MAINSPRING).
+ja 小さな扉が開いて真鍮の鳥が飛び出す、背の高い時計塔。時計仕掛けの飛行ユニットであるアマツバメを作り、チクタクフクロウを研究します（研究後はどのアマツバメもチクタクフクロウに作り替えられます）。張力が必要です。建てるには稼働中の脱進機が必要です。作るものはすべて張力が必要なので、歯車の輪を主ゼンマイの輪と噛み合わせないと停止します（主ゼンマイが必要）。
+
+> Winds TENSION, the Clockwork's second resource: a little by itself, more for every Winder cranking it (SMALL gear: up to 3; BIG gear: up to 6, more in all at 5 or 6). Each Mainspring stores 200 Tension (big: 400): winding stops when you hold what your Mainsprings store. It also DRIVES the rings that mesh with it, like the Clocktower. Anything that costs Tension is made only where a Mainspring's ring meshes: the Escapement, the Clock Aviary, and a Light Works for its Springers, Netters and Pendulums. Must stay linked to the gear field.
+ja 時計仕掛けの第2の資源、張力を巻き上げます：単独でも少しずつ、回すねじ巻きが増えるほど多く（小歯車：最大3体、大歯車：最大6体、5〜6体で合計がさらに増加）。主ゼンマイ1基につき張力を200（大歯車なら400）蓄えられ、容量いっぱいになると巻き上げは止まります。時計塔と同じく、噛み合う輪を駆動もします。張力が必要なものは、主ゼンマイの輪が噛み合う場所でしか作れません：脱進機、からくり鳥舎、そして跳躍兵・投網兵・振り子のための軽工房です。歯車網との連結を保つ必要があります。
+
+> A jack-in-the-box on a coil spring: it hops about and shoots spinning screws from its drill arm, at the ground and up at flyers. JUMP: a short crouch, then a leap of up to 5 tiles (10 s to wind the spring again); flat or down any time, UP onto high ground once HIGH LEAP is researched and you can see the spot. It cannot shoot in the air. Costs Tension. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works.
+ja コイルバネに乗ったびっくり箱：跳ね回り、ドリルの腕から回転するネジを撃ちます。地上にも飛行ユニットにも撃てます。跳躍：短くかがんでから最大5タイル跳びます（バネを巻き直すのに10秒）。平地や下へはいつでも、高台へは大跳躍を研究し、着地点が見えていれば跳べます。空中では撃てません。張力が必要です。脱進機が稼働してから、歯車の輪が主ゼンマイの輪と噛み合っている軽工房で作れます。
+
+> Presses COGS from its Clocktower's brass: a trickle by itself, and every Winder winding it adds the same share (SMALL gear: faster, up to 6 Winders; BIG gear: slower per Winder but up to 12, and more in all from 9). It works at full speed when its gear ring meshes with the Clocktower's or a Mainspring's, less farther out. Spent brass: a quarter. Must stay linked to the gear field.
+ja 時計塔の真鍮から歯車をプレスします：単独でも少しずつ、巻くねじ巻き1体ごとに同じ分が加わります（小歯車：速く、最大6体。大歯車：1体あたりは遅いが最大12体、9体からは合計がさらに増加）。歯車の輪が時計塔か主ゼンマイの輪と噛み合っていれば全速で、離れるほど遅くなります。真鍮切れ後は4分の1。歯車網との連結を保つ必要があります。
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Netters and Pendulums once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension; a Pendulum only while the Works runs on its BIG gear). Must stay linked to the gear field.
+ja 時計仕掛けの兵舎：吊り下げラインで時計兵を組み立てる細長い工場です。脱進機が稼働し、主ゼンマイの輪がこの輪と噛み合えば、跳躍兵・投網兵・振り子も作れます（張力が必要。振り子は工房が大歯車で動いているときのみ）。歯車網との連結を保つ必要があります。
+
+> A tall clock tower on long legs with a pendulum blade under it: every swing cuts EVERY enemy on the ground in the wide arc in front of it (never your own units). Slow and tough; it cannot reach flyers. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works, and only while the Works runs on its BIG gear (the heavy torque). Costs Tension.
+ja 長い脚と振り子の刃を持つ背の高い時計塔：ひと振りごとに、前方の広い弧にいる地上の敵すべてを切り裂きます（味方は斬りません）。遅いが頑丈で、飛行ユニットには届きません。脱進機が稼働してから、歯車の輪が主ゼンマイの輪と噛み合っている軽工房で、工房が大歯車（重いトルク）で動いているときのみ作れます。張力が必要です。
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or fight for 4 s; a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works. Costs Tension.
+ja 4本の短い脚に乗った低い鉄の胴で、上にバネ砲を載せています：重りのついた鎖の網を敵1体に放ち、その敵は4秒間動けず戦えません。捕らえた飛行ユニットはその間地上に落ち、何でも攻撃できるようになります。自動では射程内でまだ捕まっていない最も危険な敵を狙います（右クリックで選べます）。装填が長く本体も弱いので、戦列の後ろに置きましょう。脱進機が稼働してから、歯車の輪が主ゼンマイの輪と噛み合っている軽工房で作れます。張力が必要です。
+
+> NO LINK: OTHER LEVEL
+ja 連結不可：高さ違い
+
+> Gears mesh only on the same ground level: its ring would touch your field only across a cliff or a ramp.
+ja 歯車は同じ高さの地面でしか噛み合いません：この輪は崖や坂を越えてしか歯車網に触れません。

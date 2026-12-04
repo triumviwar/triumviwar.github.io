@@ -1,0 +1,22 @@
+# Japanese for tools/i18n/63_crown_screen.txt (see docs/more_languages.md)
+
+> %s's wave sends %s Horseman/Horsemen ahead and to its flanks as a screen.
+ja %sの部隊は騎兵%s騎を前方と側面に斥候として出します。
+
+> %s's screen of riders pulls back to the flanks of its musket line.
+ja %sの斥候騎兵はマスケット戦列の側面へ下がります。
+
+> %s's screen rider rides down %s on the flank.
+ja %sの斥候騎兵が側面で%sを討ち取ります。
+
+> %s loses a screen rider.
+ja %sは斥候騎兵を1騎失いました。
+
+> %s sets a Horseman as a picket on the road ahead of its post.
+ja %sは騎兵1騎を、陣地の前方の道に哨兵として置きます。
+
+> %s's picket sees a force coming (%s, %s soldiers) and rides back to warn the post.
+ja %sの哨兵は接近する敵勢（%s、兵士%s）を見つけ、陣地へ知らせに戻ります。
+
+> %s loses its picket.
+ja %sは哨兵を失いました。

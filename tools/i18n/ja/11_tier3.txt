@@ -1,0 +1,46 @@
+# Japanese for tools/i18n/11_tier3.txt (see docs/more_languages.md)
+
+> Pendulum
+ja 振り子
+
+> Netter
+ja 投網兵
+
+> A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep low in turn, like scythes at ankle height, and every blow cuts EVERY enemy on the ground in the wide arc in front of it (never your own units), light units hardest. Slow and tough; it cannot reach flyers. Made at the Light Works once an Escapement works, and only while the Works runs on its BIG gear (the heavy torque). Costs Tension.
+ja 長い脚に2本の腕を持つ高い時計塔。各腕は三日月形の刃を付けた重い錘です：鎌のように足首の高さで交互に低く薙ぎ払い、一撃ごとに前方の広い弧にいる地上の敵すべてを斬ります（味方は斬りません）。軽装ユニットに特に有効。遅く頑丈で、飛行ユニットには届きません。脱進機が稼働していれば、軽工房が大歯車（大きなトルク）で動いている間だけ製造できます。張力が必要。
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or fight for 4 s; a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at the Light Works once an Escapement works. Costs Tension.
+ja 4本の短い脚に乗った低い鉄の胴に、バネ砲を載せたもの：錘付きの鎖の網を敵1体に放ち、その敵は4秒間動くことも戦うこともできません。捕らえた飛行ユニットはその間地上に落ち、何でも攻撃できるようになります。自動で、射程内でまだ捕まっていない最も危険な敵を狙います（右クリックで指定）。装填が長く本体は弱いので、戦列の後ろに置いてください。脱進機が稼働していれば軽工房で製造できます。張力が必要。
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Netters and Pendulums once an Escapement works (a Pendulum only while the Works runs on its BIG gear). Must stay linked to the gear field.
+ja 時計仕掛けの兵舎：吊るしたラインで時計兵を組み立てる長い工房。脱進機が稼働すれば跳躍兵、投網兵、振り子も作れます（振り子は工房が大歯車で動いている間だけ）。歯車の場に連結している必要があります。
+
+> A Pendulum needs the heavy torque of the BIG gear: swap this Light Works to its big gear first.
+ja 振り子には大歯車の大きなトルクが必要です：まずこの軽工房を大歯車に交換してください。
+
+> A Pendulum is being made here: it needs the big gear. Cancel it (or let it finish) before going back to the small gear.
+ja ここで振り子を製造中です：大歯車が必要です。小歯車に戻す前に、中止する（または完成させる）必要があります。
+
+> Firing its net.
+ja 網を発射中。
+
+> NET in %d s (the spring cannon is winding).
+ja あと%d秒で網（バネ砲を巻き上げ中）。
+
+> NET ready: it fires at the most dangerous enemy in reach that is not caught.
+ja 網の準備完了：射程内でまだ捕まっていない最も危険な敵に放ちます。
+
+> Its blade cuts every enemy in the arc in front of it (never your own units). It cannot reach flyers.
+ja 刃は前方の弧にいる敵すべてを斬ります（味方は斬りません）。飛行ユニットには届きません。
+
+> CAUGHT IN A NET: %d s (it cannot move or use abilities, but it can still attack)
+ja 網に捕獲：%d秒（移動や能力は使えませんが、攻撃はできます）
+
+> It is caught in a net.
+ja 網に捕らえられています。
+
+> CLOCKWORK LAB, the GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh, ring to ring, back to the Clocktower's big ring, or it stops (UNLINKED); an idler cog fills a small gap between two rings. Winders crank the Cog Presses for cogs and the Mainspring for Tension. The Light Works trains the army, the Regulator adds supply, the Ratchet Turret shoots at ground and air. TIER 2: the ESCAPEMENT must mesh with the Mainspring (every Tension user must, or it shows NEEDS MAINSPRING); it unlocks the SPRINGER, which hops, shoots at ground and air and can JUMP (E, then tap a spot; up a cliff you can see only after HIGH LEAP, researched at the Escapement). THE AIR: the CLOCK AVIARY makes SWIFTS, fast flyers that peck other flyers; once TICKING OWL is researched there, a Swift's MORPH TO OWL turns it into a Ticking Owl that swoops on units and bombs buildings. TIER 3: PENDULUMS (only from a Light Works on its BIG gear, as here; a Works' gear is swapped on its card) cut every enemy in the arc in front of them; a NETTER's chain net stops one enemy for 4 s and brings a flyer down. New buildings: the ghost shows its ring turning and LINKS / NO LINK / CLASH. SANDBOX, tab CLOCK, spawns the new units. The enemy never attacks.
+ja 時計仕掛けラボ、歯車の場：時計仕掛けの建物はすべて地面の歯車の輪の上にあり、輪から輪へと時計塔の大きな輪まで噛み合っていなければ停止します（未連結）。遊び歯車は2つの輪の間の小さな隙間を埋めます。ねじ巻きは歯車プレスを巻いて歯車を、主ゼンマイを巻いて張力を得ます。軽工房は軍を訓練し、調速機は補給を増やし、ラチェット砲塔は地上と空中を撃ちます。第2段階：脱進機は主ゼンマイと噛み合う必要があり（張力を使うものはすべて同様。でなければ「主ゼンマイが必要」と表示）、跳躍兵を解放します。跳躍兵は跳ね回り、地上と空中を撃ち、跳躍できます（Eを押して地点をタップ。見えている崖の上へは脱進機で研究する大跳躍の後のみ）。空：からくり鳥舎は他の飛行ユニットをついばむ速い飛行ユニット、アマツバメを作ります。そこでチクタクフクロウを研究すると、アマツバメのフクロウに変身でユニットに急降下し建物を爆撃するチクタクフクロウになります。第3段階：振り子（ここのように大歯車の軽工房からのみ。工房の歯車はカードで交換）は前方の弧の敵すべてを斬り、投網兵の鎖の網は敵1体を4秒止め、飛行ユニットを撃ち落とします。新しい建物：設置前の影に輪の回転と「連結／連結なし／衝突」が表示されます。サンドボックスの「時計」タブで新ユニットを出現できます。敵は攻撃してきません。
+
+> One tap: you as the Clockwork on an open test map against a computer that never attacks, with plenty of cogs, the gear field on show (the Clocktower with two Cog Presses, a Mainspring, a Light Works on its big gear, a Regulator and a Ratchet Turret meshing round it, an Escapement meshing with the Mainspring, a Clock Aviary, four Clock Soldiers, three Springers, two Pendulums, two Netters, three Swifts and a Ticking Owl) and every new experimental unit and building unlocked. Spawn anything from the SANDBOX panel. For trying the gear field and the experimental Clockwork roster.
+ja ワンタップで：攻撃してこないコンピューターを相手に、開けたテストマップで時計仕掛けを操作します。歯車は十分にあり、歯車の場が見られます（時計塔の周りに歯車プレス2基、主ゼンマイ、大歯車の軽工房、調速機、ラチェット砲塔が噛み合い、主ゼンマイと噛み合う脱進機、からくり鳥舎、時計兵4体、跳躍兵3体、振り子2体、投網兵2体、アマツバメ3体、チクタクフクロウ1体）。新しい試作ユニットと建物はすべて解放済み。サンドボックスのパネルから何でも出現させられます。歯車の場と時計仕掛けの試作編成を試すためのものです。

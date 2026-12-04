@@ -1,0 +1,61 @@
+# Japanese for tools/i18n/79_player_comforts.txt (see docs/more_languages.md)
+
+> QUIT TO CAMPAIGN
+ja キャンペーンに戻る
+
+> YES, LOAD
+ja はい、読込
+
+> YES, QUIT
+ja はい、終了
+
+> Quit the game?
+ja ゲームを終了しますか？
+
+> Nothing saved yet: SAVE first.
+ja まだ何も保存されていません：先に保存してください。
+
+> Load your save? What happened since then is lost.
+ja セーブを読み込みますか？それ以降の進行は失われます。
+
+> Leave the mission? It is saved: CONTINUE is on its card.
+ja ミッションを離れますか？保存済みです：カードに「続きから」があります。
+
+> Leave? This starts again next time.
+ja 離れますか？次回は最初からになります。
+
+> Leave the match? CONTINUE on the main menu brings it back.
+ja 試合を離れますか？メインメニューの「続きから」で再開できます。
+
+> Saved.
+ja 保存しました。
+
+> This can't be saved.
+ja ここでは保存できません。
+
+> Checkpoint.
+ja チェックポイント。
+
+> Nothing saved to load.
+ja 読み込むセーブがありません。
+
+> CONTINUE  (%s)
+ja 続きから  （%s）
+
+> LOAD SAVE  (%s)
+ja セーブ読込  （%s）
+
+> FROM CHECKPOINT  (%s)
+ja チェックポイントから  （%s）
+
+> RETRY FROM CHECKPOINT
+ja チェックポイントから再挑戦
+
+> RESTART MISSION
+ja ミッションをやり直す
+
+> Your mission was saved: CONTINUE is on its card in the CAMPAIGN.
+ja ミッションは保存されました：キャンペーンのカードに「続きから」があります。
+
+> LOAD SAVE
+ja セーブ読込

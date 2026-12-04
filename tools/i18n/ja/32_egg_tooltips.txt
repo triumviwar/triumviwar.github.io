@@ -1,0 +1,76 @@
+# Japanese for tools/i18n/32_egg_tooltips.txt (see docs/more_languages.md)
+
+> The Brood Mother's eggs
+ja 巣母の卵
+
+> %d eggs of %d
+ja 卵 %d / %d
+
+> next egg in %s
+ja 次の卵まで%s
+
+> clutch full in %s
+ja 卵満杯まで%s
+
+> Laying x%.2f: %.1f eggs a minute, one every %.1f s.
+ja 産卵 x%.2f：毎分%.1f個、%.1f秒に1個。
+
+> The numbers over her: eggs she holds / her clutch's size, then the time to her next egg (tenths of a second under 10 s) and the time until her clutch is full, at her laying now.
+ja 巣母の上の数字：保有している卵 / 卵の容量、次の卵までの時間（10秒未満は0.1秒単位）、現在の産卵速度で卵が満杯になるまでの時間。
+
+> stage %d: %d
+ja 段階%d：%d
+
+> Her clutch holds %d at stage %d; GROW raises it (%s).
+ja 卵の容量は%d（段階%d）。成長で増えます（%s）。
+
+> At stage 1 with no lever she lays one egg every %d s. Four levers make it faster:
+ja 段階1で要素がなければ%d秒に1個産みます。4つの要素で速くなります：
+
+> Her stage %d: x%.1f.
+ja 段階%d：x%.1f。
+
+> Sires near her (within %d tiles), their pheromones: %s: +%d%%.
+ja 近くの父獣（%dマス以内）のフェロモン：%s：+%d%%。
+
+> Sires near her: none (each Sire within %d tiles: +%d%%).
+ja 近くの父獣：なし（%dマス以内の父獣1体ごとに+%d%%）。
+
+> Mound Turtles on new ground (%d tiles or more from her and from each other): %d of %d: +%d%%.
+ja 新しい土地の塚亀（巣母からも互いからも%dマス以上）：%d / %d：+%d%%。
+
+> %d rooted nearer count for nothing.
+ja これより近くに根付いた%d体は数に入りません。
+
+> Her veterancy %d of %d (1 for each harvest a grub brings her): +%d%%.
+ja 熟練度 %d / %d（幼虫が運ぶ収穫1回ごとに1）：+%d%%。
+
+> In all: x%.1f x (1 + %.2f) = x%.2f.
+ja 合計：x%.1f x (1 + %.2f) = x%.2f。
+
+> NOW: she is growing, and lays at half speed until she is done.
+ja 現在：成長中のため、終わるまで半分の速度で産みます。
+
+> NOW: her clutch is full: she lays again when an egg is used.
+ja 現在：卵が満杯です。卵が使われると再び産みます。
+
+> NOW: the %s is researching: he fathers no eggs of his line meanwhile (her laying goes on).
+ja 現在：%sが研究中：その間はその系統の卵の父となりません（産卵は続きます）。
+
+> Laying stops while she grows and while her clutch is full. A Sire who researches fathers no eggs of his line meanwhile; she keeps laying while she researches.
+ja 成長中と卵が満杯のときは産卵が止まります。研究中の父獣はその間その系統の卵の父となりません。巣母は研究中も産み続けます。
+
+> Grubs bringing her food
+ja 食料を運ぶ幼虫
+
+> %d grubs at work on %d Rootmaws and food piles, %d carrying food now
+ja %d匹の幼虫が%d体の根顎獣と食料の山で作業中、うち%d匹が運搬中
+
+> %d food stored
+ja 食料 %d 貯蔵
+
+> Grubs carry food from the Rootmaws and the food piles to the Brood Mother: she keeps it as the Brood's food, the green figure at the top. The farther a Rootmaw from her, the more a trip pays; each Rootmaw takes more grubs the farther it is. Select a Rootmaw (or rest the mouse on its GRUBS label) for its own numbers.
+ja 幼虫が根顎獣と食料の山から巣母へ食料を運びます：巣母はそれを巣群の食料として蓄えます（上部の緑の数字）。根顎獣が巣母から遠いほど1往復の稼ぎが増え、遠い根顎獣ほど多くの幼虫を受け入れます。根顎獣を選択する（またはその幼虫ラベルにマウスを置く）と個別の数字が見られます。
+
+> Eggs: %d/%d
+ja 卵：%d/%d

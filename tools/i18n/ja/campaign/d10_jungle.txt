@@ -1,0 +1,421 @@
+# Japanese for tools/i18n/campaign/d10_jungle.txt (see docs/more_languages.md)
+
+> The Fort of Óbidos
+ja オビドス砦
+
+> Óbidos' church
+ja オビドスの教会
+
+> The column's quarters
+ja 部隊の宿営
+
+> Óbidos' palisade
+ja オビドスの木柵
+
+> The Fort of Óbidos must stand.
+ja オビドス砦を守り抜くこと。
+
+> THE UPRIVER BATTERY: when the Barra fell, the swarm came down as far as Óbidos' outwork west of the fort. Retake it: kill every creature on the little rise west of the gate ({bat_left} left).
+ja 上流の砲台：バーハが陥落したとき、群れは砦の西にあるオビドスの外塁まで下ってきました。これを奪還してください：門の西の小高い丘にいる生き物をすべて倒します（残り{bat_left}）。
+
+> Retake the upriver battery west of the gate: {bat_left} left.
+ja 門の西の上流砲台を奪還：残り{bat_left}。
+
+> THE FOG ON THE RIVER: under the canopy the forest is dark, and whatever is in it stays hidden. Send Father Inácio's balloon west over the water to the island (select it, right-click there) and keep it there while he looks: from up there he sees where they root.
+ja 川の霧：樹冠の下の森は暗く、中にいるものは隠れたままです。イナシオ神父の気球を水上を越えて西の島へ送り（選択して、そこを右クリック）、神父が見渡す間そこにとどめてください：上空からなら、どこに根付いているかが見えます。
+
+> Fly Father Inácio's balloon west to the island.
+ja イナシオ神父の気球を西の島へ飛ばす。
+
+> Hold Óbidos meanwhile: creatures come out of the forest at the west gate. The Barracks and the Foundry in the fort are the column's: train there.
+ja その間オビドスを守ってください：生き物が森から西門に出てきます。砦の兵舎と鋳造所は部隊のものです：そこで訓練してください。
+
+> THE NESTS: break every forward Mother rooted on the river ({fwd_killed} of {fwd_n}). While one stands, what she lays comes down the levee to Óbidos. The balloon spots for the guns: they fire as far as it sees.
+ja 巣：川に根付いた前線の巣母をすべて倒してください（{fwd_n}体中{fwd_killed}体）。一体でも残っていれば、それが産んだものが堤を下ってオビドスへ来ます。気球は大砲の観測をします：大砲は気球が見える範囲まで撃てます。
+
+> Break the forward Mothers: {fwd_killed} of {fwd_n}.
+ja 前線の巣母を倒す：{fwd_n}体中{fwd_killed}体。
+
+> UPRIVER: Father Inácio saw only so far. More of them root up the west creek and on the upriver bank, still under the fog: fly the balloon west to find them.
+ja 上流：イナシオ神父に見えたのはそこまででした。まだ霧の下、西の小川や上流の岸にさらに根付いています：気球を西へ飛ばして探してください。
+
+> The rains come back in {clock:nests}: then the flood carries what the nests lay down to the river towns.
+ja {clock:nests}後に雨が戻ります：そうなれば、巣が産んだものを洪水が川沿いの町へ運びます。
+
+> THE ISLAND: cross the shallows to Lindqvist's old island and break the swarm's oldest ground on the fazenda's ruins: the old mound and its Rootmaws ({isl_left} left).
+ja 島：浅瀬を渡ってリンドクヴィストの古い島へ行き、農園の廃墟にある群れの最も古い地盤を破壊してください：古い塚とその根顎獣です（残り{isl_left}）。
+
+> Break the old ground on the island: {isl_left} left.
+ja 島の古い地盤を破壊：残り{isl_left}。
+
+> THE LAST WAVE: it comes down the levee from upriver, to the island and to Óbidos. Break it, or hold until it ebbs.
+ja 最後の波：上流から堤を下り、島とオビドスへやって来ます。打ち破るか、引くまで持ちこたえてください。
+
+> It ebbs in {clock:ebb}.
+ja {clock:ebb}後に引きます。
+
+> Bring the swarm's forward Mothers down to one before the dry season ({clock:dry}).
+ja 乾季までに群れの前線の巣母を1体まで減らす（{clock:dry}）。
+
+> HOLD THE RIVER: keep at least two of your forward Mothers alive until the dry season ({fwd_left} alive). Lay at them; GROW one and lay a Mist Toad, and cover them with FOG when the guns come.
+ja 川を守れ：乾季まで前線の巣母を少なくとも2体生かしておく（生存{fwd_left}）。そこで産卵し、1体を成長させて霧ガエルを産み、大砲が来たら霧で覆うこと。
+
+> Keep two forward Mothers alive: {fwd_left} alive.
+ja 前線の巣母を2体生かす：生存{fwd_left}。
+
+> OR BREAK ÓBIDOS: break the fort's keep on the bluff over the narrows. Brutes break palisades.
+ja またはオビドスを破壊せよ：狭水道を見下ろす崖の上の砦の天守を破壊する。ブルートは木柵を破れる。
+
+> The dry season in {clock:dry}: the river falls and the column must go home.
+ja {clock:dry}後に乾季：川の水位が下がり、部隊は帰還しなければならない。
+
+> Óbidos and the lower Amazon, 2780. The army's jungle column breaks the swarm's nests on the river, Valadares leading it, Father Inácio's balloon above.
+ja オビドスとアマゾン下流、2780年。軍の密林部隊が川沿いの群れの巣を破壊する。率いるのはヴァラダレス、上空にはイナシオ神父の気球。
+
+> FRESH: the swarm first. Its nests are young below the Barra.
+ja 早期：群れを先に。バーハの下流の巣はまだ若い。
+
+> GROWN: the city first. A year on, the swarm has spread down the rivers.
+ja 成長後：都市を先に。一年が過ぎ、群れは川を下って広がった。
+
+> The Jungle Column
+ja 密林部隊
+
+> Valadares and the army's jungle column at Óbidos: the line, the riders, two guns and Father Inácio's balloon; the fort's garrison.
+ja オビドスのヴァラダレスと軍の密林部隊：戦列、騎兵、大砲2門、イナシオ神父の気球。そして砦の守備隊。
+
+> The Brood rooted on the lower Amazon: forward Mothers on the banks and the creeks, and what they lay.
+ja アマゾン下流に根付いた巣群：岸や小川にいる前線の巣母と、それらが産むもの。
+
+> Father Inácio
+ja イナシオ神父
+
+> The captain of Óbidos
+ja オビドスの隊長
+
+> The army split at the São Francisco. One column went up the rivers, and Valadares led it.
+ja 軍はサン・フランシスコ川で分かれた。一隊が川をさかのぼり、ヴァラダレスがそれを率いた。
+
+> We went north first. The swarm was young on the lower river then.
+ja 私たちは先に北へ向かった。そのころ下流の群れはまだ若かった。
+
+> We went north last. The swarm had a year on the rivers without us.
+ja 私たちは最後に北へ向かった。群れは私たち抜きで、川の上で一年を過ごしていた。
+
+> Valadares, you know the rivers. Take the column to Óbidos and break their nests before the rains.
+ja ヴァラダレス、君は川を知っている。部隊をオビドスへ連れて行き、雨の前に奴らの巣を破壊してくれ。
+
+> And take the priest with the balloon. He swears he can see the whole river from up there.
+ja それと、気球の神父も連れて行け。あそこからなら川全体が見えると言って聞かないんだ。
+
+> Óbidos, on the narrows of the Amazon, 2780. The fog lay on the water every morning.
+ja アマゾンの狭水道にあるオビドス、2780年。毎朝、水面に霧が立ちこめていた。
+
+> I had walked those banks for ten years. I could not see a thing under that canopy.
+ja 私は十年もあの岸を歩いてきた。それでも、あの樹冠の下は何一つ見えなかった。
+
+> Valadares wrote this down as it happened. Here is how it would have gone if the river had been theirs.
+ja ヴァラダレスはこれを起きたとおりに書き留めた。もし川が奴らのものだったら、こうなっていただろう。
+
+> The lower Amazon. Forward Mothers rooted on the banks and up the creeks; a column of the Crown at Óbidos.
+ja アマゾン下流。岸や小川の上流に根付いた前線の巣母。オビドスには王冠の部隊。
+
+> The forest is dark under the canopy. Whatever roots in it, we will not see it from the ground.
+ja 樹冠の下の森は暗い。中に何が根付いていようと、地上からは見えない。
+
+> Then let me go up, Senhor Valadares. The sky over a river is the clearest map God ever drew.
+ja ならば私を上へ行かせてください、ヴァラダレス殿。川の上の空は、神がお描きになった最も明快な地図ですから。
+
+> Father Inácio's balloon is yours. Select it and send it west over the water to the island: what it flies over is mapped, and the creatures there can be seen.
+ja イナシオ神父の気球はあなたのものです。選択して水上を越え、西の島へ送ってください：上空を飛んだ場所は地図に描かれ、そこにいる生き物が見えるようになります。
+
+> Keep the line at the west gate meanwhile. The Barracks and the Foundry in the fort train for the column.
+ja その間、西門の戦列を保ってください。砦の兵舎と鋳造所は部隊のために訓練します。
+
+> I know their road down from the plateau: the east creek. That much I have drawn already.
+ja 台地から奴らが下ってくる道は知っている：東の小川だ。そこまではもう描いてある。
+
+> My map of the plateau is under seal in Rome. I know nothing of their road that the priest cannot see.
+ja 私の台地の地図はローマで封印されている。神父に見えないことで、奴らの道について知っていることは何もない。
+
+> The Barra's lower town burned two years ago. We rebuilt it on the bluff. I think of it every time I see a roof.
+ja バーハの下町は二年前に焼けた。私たちは崖の上に建て直した。屋根を見るたびに、あのことを思い出す。
+
+> Senhor! Something moving in the trees west of the gate. We cannot see what.
+ja セニョール！門の西の木々の中で何かが動いています。何かは見えません。
+
+> Creatures come out of the forest at Óbidos' west gate.
+ja オビドスの西門に、森から生き物が出てくる。
+
+> Line, at the gate. Let them come into the open.
+ja 戦列、門へ。開けた場所まで来させろ。
+
+> Up we go! Mind the rope, my sons, it is the only one I have.
+ja さあ上がりますよ！綱に気をつけて、皆さん、これ一本しかないのです。
+
+> Hold her here a little, the wind is kind. I am counting.
+ja ここで少し止めてください、風が穏やかです。数えています。
+
+> The Mother lays as the column comes: young ones out of the swamp round her.
+ja 部隊が来ると巣母が産卵する：その周りの沼地から幼体が出てくる。
+
+> Higher than the herons now. The fog is under me like milk in a bowl.
+ja もう鷺より高いところです。霧が足の下に、椀の中の牛乳のように広がっています。
+
+> Senhor Valadares! Those of us who got out of the Barra. They are on the old battery, west of the gate. They came down after us.
+ja ヴァラダレス様！バーハから逃げ延びた者たちです。門の西の古い砲台にいます。私たちを追って下ってきたのです。
+
+> Then we take it back before anything else. The guns there cover the levee.
+ja ならば何より先にそこを取り戻す。あそこの大砲は堤を見張れる。
+
+> The upriver battery is the Crown's again. The Barra's survivors come out of the fort to man it.
+ja 上流の砲台は再び王冠のものとなった。バーハの生存者たちが砦から出てきて守りにつく。
+
+> There! I see the river from the narrows to the bend. The island in the middle, and a ruin on it.
+ja あそこです！狭水道から曲がり目まで川が見えます。真ん中に島があり、その上に廃墟が。
+
+> On the banks, where the ground is dry, the green has gone bare in rings. Something great lies in each ring.
+ja 地面の乾いた岸では、緑が輪の形に禿げています。それぞれの輪に何か大きなものが横たわっています。
+
+> I count them for you, Senhor. Mark them on your map, and God keep the men who go in under those trees.
+ja 数えてお伝えします、ヴァラダレス殿。地図に印をつけてください。あの木々の下へ入っていく者たちを、神が守ってくださいますように。
+
+> Forward Mothers, rooted where the bank is dry. Every one of them is a wave at our gate.
+ja 岸の乾いた場所に根付いた前線の巣母だ。その一体一体が、門に押し寄せる波になる。
+
+> A canoe comes down from the creeks with word of where they root. The column has it now, if not from above.
+ja 小川から丸木舟が下ってきて、奴らの根付く場所を知らせた。上空からでなくとも、部隊はもうそれを知っている。
+
+> Break each forward Mother. While one stands, what she lays comes down the levee. The rains come back before long.
+ja 前線の巣母を一体ずつ倒せ。一体でも残っていれば、それが産んだものが堤を下ってくる。雨はまもなく戻る。
+
+> Riders to the near one on the bank. The guns behind them, under the priest.
+ja 騎兵は岸の近くのものへ。その後ろに大砲、神父の下だ。
+
+> There is more up the west creek, Senhor, and on the upriver bank. I cannot see through it from here.
+ja 西の小川の上流にもっといます、ヴァラダレス殿。それに上流の岸にも。ここからでは見通せません。
+
+> From over the west creek the priest sees two more rings on the bank.
+ja 西の小川の上空から、神父は岸にさらに二つの輪を見つける。
+
+> A wave comes down the levee to the west gate.
+ja 波が堤を下って西門に来る。
+
+> At the gate again, Senhor! Canister!
+ja また門です、セニョール！ぶどう弾を！
+
+> A forward Mother is broken. Her ground stops creeping, and her waves stop.
+ja 前線の巣母を倒した。その地盤の広がりは止まり、波も止まる。
+
+> One less. Mark it, Father.
+ja 一つ減った。印をつけてください、神父。
+
+> A Mist Toad by the nest lays a fog bank: shots into it miss half the time. Go in with bayonets, or wait for it to thin.
+ja 巣のそばの霧ガエルが霧の壁を張る：その中への射撃は半分外れる。銃剣で突っ込むか、霧が薄れるのを待て。
+
+> Fog out of a toad's throat. I have seen everything now.
+ja 蛙の喉から霧が出るとは。これで何もかも見た気がする。
+
+> I used the old lure once, at the Barra. God forgive me, I kept the recipe. Once more, under our guns.
+ja バーハで一度だけ古い誘引を使った。神よお許しを、調合法は取っておいた。もう一度だけ、我々の大砲の下で。
+
+> The wave turns off the levee toward the lure post, into the open ground under the guns.
+ja 波は堤を外れて誘引の杭へと向かい、大砲の下の開けた地面に出てくる。
+
+> Every forward Mother on this river is broken.
+ja この川の前線の巣母はすべて倒された。
+
+> With the rains the nests still rooted send everything they have laid down the levee at once: THE FLOOD comes at Óbidos.
+ja 雨とともに、まだ根付いている巣が産んだものすべてを一度に堤から下ろしてくる：洪水がオビドスに押し寄せる。
+
+> A boat from Ruggieri's army comes down to Óbidos' landing with the column's pay and powder: train at the Barracks and the Foundry.
+ja ルッジェーリの軍の船が部隊の給金と火薬を積んでオビドスの船着き場へ下ってきた：兵舎と鋳造所で訓練せよ。
+
+> The rains come back. The nests still rooted will send their young down with the flood.
+ja 雨が戻ってくる。まだ根付いている巣は、洪水とともに幼体を下へ送り出すだろう。
+
+> Lindqvist's island. Their oldest ground is on the ruins of his house. Over the shallows, and burn it.
+ja リンドクヴィストの島だ。奴らの最も古い地盤は彼の屋敷の廃墟にある。浅瀬を渡って、焼き払え。
+
+> Cross either shallows to the island. The old mound and its Rootmaws sit on the fazenda's ruins.
+ja どちらかの浅瀬を渡って島へ。古い塚とその根顎獣が農園の廃墟の上にいる。
+
+> I see the ruin plainly now. The ground round it is the colour of a bruise.
+ja 今は廃墟がはっきり見えます。その周りの地面は痣のような色をしています。
+
+> The old mound is broken. The ruins burn, and the ground round them goes grey.
+ja 古い塚を倒した。廃墟は燃え、その周りの地面は灰色になる。
+
+> Senhor! Up the levee, out of the west: more than I can count. Coming down to the island and to the town both.
+ja セニョール！堤の上、西から：数え切れないほどです。島へも町へも下ってきます。
+
+> The last wave comes down the levee from upriver. Break it, or hold until it ebbs.
+ja 最後の波が上流から堤を下ってくる。打ち破るか、引くまで持ちこたえよ。
+
+> We hold the gate, Senhor! Mind the island!
+ja 門は守ります、セニョール！島に気をつけて！
+
+> More come down the levee to the place where the lure was set. They follow the smell of it.
+ja 誘引が仕掛けられていた場所へ、さらに多くが堤を下ってくる。その匂いを追っているのだ。
+
+> The last wave ebbs. What is left of it goes back up the levee into the fog.
+ja 最後の波が引く。残ったものは堤をさかのぼって霧の中へ戻っていく。
+
+> Ring the bell in Óbidos. Then count the men.
+ja オビドスの鐘を鳴らせ。それから兵を数えろ。
+
+> From up here the river is quiet. I will say Mass for them all on the island, if you let me land.
+ja ここから見ると、川は静かです。降ろしていただけるなら、島で皆のためにミサを捧げましょう。
+
+> I am hit. It is the arm, it will do. Hold the gate.
+ja 撃たれた。腕だ、大したことはない。門を守れ。
+
+> They have torn the silk! I am coming down, Senhor, slowly, I hope.
+ja 絹を破られました！降ります、セニョール、ゆっくりだといいのですが。
+
+> The Fort of Óbidos is broken. The narrows are the swarm's.
+ja オビドス砦は破壊された。狭水道は群れのものだ。
+
+> Your forward Mothers are rooted on the river's banks and up the creeks. Lay at them; your grubs make Rootmaws on their swamp for food.
+ja 前線の巣母は川の岸や小川の上流に根付いている。そこで産卵せよ。幼虫はその沼地に根顎獣を作り、食料を得る。
+
+> The Mother at the creek mouth is grown to her third stage, the Venom Sire rooted by her: she can lay Mist Toads. Research FOG on the Sire's card.
+ja 小川の河口の巣母は第3段階まで成長し、毒父獣がそばに根付いている：霧ガエルを産める。父獣のカードで霧を研究せよ。
+
+> The column comes out of Óbidos with its guns, the balloon over it.
+ja 部隊が大砲を連れてオビドスから出てくる。その上には気球。
+
+> Boats come up from downriver: more men for Óbidos.
+ja 下流から船がさかのぼってくる：オビドスへの増援だ。
+
+> Riders come out of Óbidos to look at the nearest nest.
+ja 騎兵がオビドスから出てきて、一番近い巣を偵察する。
+
+> One of your forward Mothers is broken.
+ja 前線の巣母の一体が倒された。
+
+> The dry season comes and the river falls. The column goes home, and the swarm is still rooted on the river.
+ja 乾季が来て、川の水位が下がる。部隊は帰還し、群れはまだ川に根付いている。
+
+> Only one forward Mother is left on the river. The column has broken the nests.
+ja 川に残る前線の巣母は1体だけ。部隊は巣を破壊した。
+
+> We broke their ground on the island and burned the ruin over it. Father Inácio said Mass there.
+ja 私たちは島の奴らの地盤を破壊し、その上の廃墟を焼いた。イナシオ神父がそこでミサを捧げた。
+
+> We did not reach the island in time. Their old ground is still there, under the ruin.
+ja 私たちは間に合わず島にたどり着けなかった。奴らの古い地盤は、今も廃墟の下にある。
+
+> Every nest on the river was broken before the rains. The towns below Óbidos had a quiet year.
+ja 川の巣はすべて雨の前に破壊された。オビドス下流の町々は穏やかな一年を過ごした。
+
+> Some of the nests outlived the rains. We held Óbidos; the river above it we only watched.
+ja いくつかの巣は雨の季節を生き延びた。私たちはオビドスを守ったが、その上流の川はただ見張るだけだった。
+
+> The priest stayed with the army. The men made him their chaplain, and he flew that patched balloon over every camp we made.
+ja 神父は軍に残った。兵たちは彼を従軍司祭とし、彼はあのつぎはぎの気球を私たちの野営地ごとに飛ばした。
+
+> That was the jungle front. Valadares held the river, and a priest in a basket showed him where.
+ja それが密林の戦線であった。ヴァラダレスは川を守り、籠に乗った司祭がその場所を示した。
+
+> The Queen was never on that map. She was further up, beyond anything we had drawn.
+ja 女王はあの地図には一度も載らなかった。さらに上流、我々が描いたどこよりも先にいたのだ。
+
+> That is not how it went. Valadares broke their nests on the river. But I have kept this page.
+ja そうはならなかった。ヴァラダレスは川の巣を破壊したのだ。だが、この頁は残しておいた。
+
+> The column went home with the dry season. The swarm stayed rooted on the lower river.
+ja 部隊は乾季とともに帰還した。群れは下流の川に根付いたままだった。
+
+> Óbidos on the narrows of the Amazon, 2780: the fog on the water.
+ja アマゾンの狭水道にあるオビドス、2780年：水面の霧。
+
+> Father Inácio's balloon over the canopy.
+ja 樹冠の上のイナシオ神父の気球。
+
+> The nests burn.
+ja 巣が燃える。
+
+> Mass on the island, at the fazenda's ruins.
+ja 島の農園の廃墟でのミサ。
+
+> Óbidos on the lower Amazon, 2780. You are Valadares and the army's jungle column: the line, the riders, two guns, a Powder Wagon and Father Inácio's balloon. Óbidos' garrison holds the fort.
+ja アマゾン下流のオビドス、2780年。あなたはヴァラダレスと軍の密林部隊です：戦列、騎兵、大砲2門、火薬馬車1台、イナシオ神父の気球。オビドスの守備隊が砦を守っています。
+
+> The forest is dark under the fog: send the balloon over the river to find the swarm's forward Mothers, then break each one before the rains. Last, cross to Lindqvist's old island and burn their oldest ground.
+ja 霧の下の森は暗いです：気球を川の上へ送って群れの前線の巣母を見つけ、雨の前に一体ずつ倒してください。最後にリンドクヴィストの古い島へ渡り、奴らの最も古い地盤を焼き払います。
+
+> The lower Amazon, 2780. You are the swarm: forward Mothers rooted on the banks and up the creeks, and what they lay.
+ja アマゾン下流、2780年。あなたは群れです：岸や小川の上流に根付いた前線の巣母と、それらが産むもの。
+
+> A column of the Crown comes out of Óbidos with guns and a balloon. Keep two of your Mothers alive until the dry season, or break the fort's keep.
+ja 王冠の部隊が大砲と気球を連れてオビドスから出てきます。乾季まで巣母を2体生かしておくか、砦の天守を破壊してください。
+
+> The River Holds
+ja 川は守られた
+
+> {fwd_killed} of the {fwd_n} forward Mothers broken.
+ja {fwd_n}体の前線の巣母のうち{fwd_killed}体を倒した。
+
+> Every nest was broken before the rains.
+ja 雨の前にすべての巣が破壊された。
+
+> Some nests outlived the rains.
+ja いくつかの巣が雨の季節を生き延びた。
+
+> The swarm's oldest ground on the island was burned.
+ja 島にある群れの最も古い地盤が焼かれた。
+
+> The River Stays Green
+ja 川は緑のまま
+
+> {fwd_left} forward Mothers still rooted on the river.
+ja 前線の巣母{fwd_left}体がまだ川に根付いている。
+
+> NEW: THE OBSERVATION BALLOON. Father Inácio's: it flies over the forest and sees 14 tiles round it, so your Field Cannons can fire as far as they reach at what it sees. Here the land under the canopy stays dark until a balloon has flown over it. The Foundry at Óbidos builds more; it can also carry four men over the flood.
+ja 新登場：観測気球。イナシオ神父のもの：森の上を飛び、周囲14マスを見通すので、野戦砲は気球が見るものに射程いっぱいまで撃てます。ここでは樹冠の下の土地は、気球が上を飛ぶまで暗いままです。オビドスの鋳造所で増やせ、洪水の上を4人運ぶこともできます。
+
+> NEW: THE MIST TOAD. Laid by a Mother grown to her third stage with the Venom Sire rooted beside her: a slow swamp caster. Its TONGUE drags one enemy to its feet; its spells need research.
+ja 新登場：霧ガエル。第3段階まで成長し、毒父獣がそばに根付いた巣母が産みます：動きの遅い沼地の術者です。その舌は敵1体を足元へ引き寄せます。術には研究が必要です。
+
+> NEW: FOG BANK. Research it on the Venom Sire's card: a Mist Toad lays a fog bank where shots fired from or into it miss half the time. Lay it over your Mothers when the guns come.
+ja 新登場：霧の壁。毒父獣のカードで研究します：霧ガエルが霧の壁を張り、その中から、またはその中への射撃は半分外れます。大砲が来たら巣母の上に張ってください。
+
+> NEW: MIASMA. Research it on the Venom Sire's card: a Mist Toad lays a green cloud in which the Brood heal. Lay it where your creatures fight.
+ja 新登場：瘴気。毒父獣のカードで研究します：霧ガエルが緑の雲を張り、その中では巣群が回復します。生き物たちが戦う場所に張ってください。
+
+> Father Inácio Lourenço, priest and aeronaut, in his own balloon: he sees over the canopy.
+ja イナシオ・ロウレンソ神父、司祭にして飛行家。自分の気球に乗り、樹冠の上を見通す。
+
+> A Brood Mother of the swarm, rooted on the river's bank: what she lays comes down the levee.
+ja 群れの巣母。川の岸に根付いている：それが産んだものが堤を下ってくる。
+
+> The old mound
+ja 古い塚
+
+> The swarm's oldest ground, on the ruins of Lindqvist's fazenda: a great Mound Turtle rooted there for years.
+ja リンドクヴィストの農園の廃墟にある群れの最も古い地盤：何年もそこに根付いた巨大な塚亀。
+
+> The captain of the fort at Óbidos, on the narrows of the Amazon.
+ja アマゾンの狭水道にあるオビドス砦の隊長。
+
+> The jungle column came home, Highness. Valadares sends you a map drawn from a balloon. I have hung it in the armoury.
+ja 密林部隊が帰還しました、殿下。ヴァラダレスが気球から描いた地図を送ってまいりました。武器庫に掛けてあります。
+
+> Valadares broke every nest on the lower river before the rains. A priest in a basket showed him where.
+ja ヴァラダレスは雨の前に下流の巣をすべて破壊しました。籠に乗った司祭がその場所を示したのです。
+
+> Valadares held Óbidos. Some of their nests outlived the rains, and the river above it was theirs that year.
+ja ヴァラダレスはオビドスを守りました。いくつかの巣は雨の季節を生き延び、その年、上流の川は奴らのものでした。
+
+> Óbidos, the lower Amazon. The column's work is done; the priest's balloon has mapped the river from the narrows to the bend.
+ja アマゾン下流、オビドス。部隊の仕事は終わった。神父の気球が狭水道から曲がり目まで川を地図にした。
+
+> Father Inácio drew the river from above. My maps are better for it. I tell him so, and he laughs.
+ja イナシオ神父が上空から川を描いた。おかげで私の地図は良くなった。そう伝えると、彼は笑う。
+
+> We burned the old ground on Lindqvist's island. The ruin is ash. I did not feel what I thought I would.
+ja リンドクヴィストの島の古い地盤を焼いた。廃墟は灰になった。思っていたような気持ちにはならなかった。
+
+> In that telling the river stayed green. In mine we broke the nests, and I was there.
+ja あの話では、川は緑のままだった。私の話では、我々は巣を破壊した。私はそこにいたのだ。

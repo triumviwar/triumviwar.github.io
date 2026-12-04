@@ -1,0 +1,28 @@
+# Japanese for tools/i18n/58_scout_deny.txt (see docs/more_languages.md)
+
+> %s sends %s hunters after the %s's scouting %s.
+ja %sは%s体の追手を%sの偵察中の%sに差し向けます。
+
+> %s kills the %s's scouting %s at %s: that scout reports nothing more.
+ja %sは%sの偵察中の%sを%sで仕留めました：その偵察はもう何も報告しません。
+
+> %s lets the %s's scouting %s go (%s).
+ja %sは%sの偵察中の%sを見逃します（%s）。
+
+> the chase took too long
+ja 追跡が長引きすぎた
+
+> away past the leash
+ja 追跡範囲を越えた
+
+> out of sight
+ja 見失った
+
+> its friends are near
+ja 味方が近くにいる
+
+> its hunters fell
+ja 追手が倒れた
+
+> it got away
+ja 逃げられた

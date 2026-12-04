@@ -1,0 +1,121 @@
+# Japanese for tools/i18n/25_sync_0_17.txt (see docs/more_languages.md)
+
+> Tyrant Sire
+ja 暴君父獣
+
+> A FATHER, open from the start: rooted on his nest beside the Brood Mother, he breathes on the eggs of his line (Raptors; Brutes from her stage 3) to fertilise them; an egg no father reaches in time hatches as a grub. Only one at a time. A terrible biter, but away from her no Raptors or Brutes are fathered.
+ja 最初から使える父獣：巣母の傍らの巣に根付き、自分の系統の卵（ラプター、巣母の段階3からはブルート）に息を吹きかけて受精させます。間に合わなかった卵は幼虫として孵化します。同時に1体のみ。恐るべき噛みつき役ですが、巣母から離れるとラプターもブルートも受精しません。
+
+> Pick where it roots (a ghost on the grid, as a building's): it walks there and roots on that spot. Rooted it is a building: armour and a quarter less damage, its footprint blocks the way, it takes no move orders (UPROOT gets it up). A Rootmaw roots only on your swamp, its 8-tile circle clear of another's (the Mother's swamp holds 3, a rooted turtle's 2); a Mound Turtle gives 12 supply and swamp and can close a ramp; a father (the Tyrant Sire, the Venom Sire, the Storm Sire, who lands) nests within %d tiles of the Mother. No rooted creature attacks.
+ja 根付く場所を選びます（建物と同じくグリッド上の影）：そこへ歩いて根付きます。根付くと建物になります：装甲と受けるダメージ4分の1減、占有地は通行を妨げ、移動命令は受けません（根を抜くと起き上がります）。根顎獣は自軍の沼地にのみ根付き、8マスの円が他と重なってはいけません（巣母の沼地に3体、根付いた塚亀の沼地に2体）。塚亀は補給12と沼地を与え、坂道を塞げます。父獣（暴君父獣、毒父獣、着地する嵐父獣）は巣母から%dマス以内に巣を構えます。根付いた生き物は攻撃しません。
+
+> THE NEW BROOD (an experiment: pick "The Brood (new, experiment)" in the skirmish setup) has no buildings, only creatures. The Brood Mother is its heart: kill her and that side is out. Only she lays eggs, walking or rooted. Grubs carry food to her from the Rootmaws, swamp lizards that root on fresh ground on your swamp and drink it (the farther from her, the more a trip pays). A grub's BUILD (B) turns it into a Rootmaw, a Mound Turtle (supply and swamp; rooted 15 tiles or more from her it makes her lay faster) or a FATHER, each the father of a line of warriors (the Tyrant Sire: Raptors, and Brutes once she reaches stage 3; the Venom Sire: Spitters, and Mist Toads at her stage 3; the Storm Sire, a flyer, from her stage 2: Skywings at stage 3): rooted beside her, each fertilises the eggs of his line in his nest. Rooted creatures are the new Brood's buildings: armour, a footprint on the ground, a rally point, and they do not attack; UPROOT gets one up. GROW her, rooted, for more eggs and faster laying. From her stage 2 a young warrior MATURES into a Challenger, a young Sire (MATURE on its card: a Raptor into a Tyrant Challenger, a Spitter into a Venom Challenger). The fallen (HARVEST) and the creatures offered up (SACRIFICE) go to her as spoils.
+ja 新しい巣群（実験版：スカーミッシュ設定で「巣群（新・実験版）」を選択）には建物がなく、生き物だけです。巣母がその心臓です：倒せばその陣営は脱落します。卵を産むのは巣母だけで、歩いていても根付いていても産めます。幼虫は根顎獣から巣母へ食料を運びます。根顎獣は自軍の沼地の新しい土地に根付いてそれを吸う沼トカゲです（巣母から遠いほど1往復の稼ぎが増えます）。幼虫の建設（B）で、根顎獣、塚亀（補給と沼地。巣母から15マス以上離れて根付くと産卵が速まります）、または父獣に変わります。父獣はそれぞれ戦士の系統の父です（暴君父獣：ラプター、巣母の段階3からはブルート。毒父獣：スピッター、段階3からは霧ガエル。飛行する嵐父獣は段階2から：段階3で天翼獣）。巣母の傍らに根付くと、それぞれ自分の巣で系統の卵を受精させます。根付いた生き物は新しい巣群の建物です：装甲、地面の占有地、集結地点を持ち、攻撃はしません。根を抜くと起き上がります。巣母を根付かせて成長させると、卵が増え産卵が速くなります。段階2から、若い戦士は若い父獣である挑戦獣へ成熟します（カードの成熟：ラプターは暴君挑戦獣に、スピッターは毒挑戦獣に）。倒れた者（回収）と捧げられた生き物（生贄）は屍肉として巣母のものになります。
+
+> YELLOW
+ja 黄
+
+> HUGE HORNED TANK. CHARGES IN, KNOCKS ENEMIES BACK AND BATTERS DOWN WALLS AND GATES.
+ja 角を持つ巨大な戦車。突撃して敵を吹き飛ばし、壁や門を打ち崩す。
+
+> HUGE HORNED TANK: CHARGES IN, KNOCKS ENEMIES BACK AND BATTERS DOWN WALLS AND GATES.
+ja 角を持つ巨大な戦車：突撃して敵を吹き飛ばし、壁や門を打ち崩す。
+
+> TYRANNOSAUR
+ja ティラノサウルス
+
+> Venom Sire
+ja 毒父獣
+
+> Storm Sire
+ja 嵐父獣
+
+> Needs the Brood Mother at stage %d.
+ja 巣母の段階%dが必要。
+
+> Unlocks: %s.
+ja 解放：%s。
+
+> (a grub's BUILD)
+ja （幼虫の建設）
+
+> A FATHER, open from the start: rooted on his nest beside the Brood Mother, he fertilises the eggs of his line (Spitters from the start, Mist Toads from her stage 3). Uprooted he walks and SPITS venom from afar (on flyers too), a strong Spitter of his own. Only one at a time.
+ja 最初から使える父獣：巣母の傍らの巣に根付き、自分の系統の卵（最初からスピッター、巣母の段階3からは霧ガエル）を受精させます。根を抜くと歩き、遠くから毒を吐きます（飛行ユニットにも）。それ自体が強力なスピッターです。同時に1体のみ。
+
+> A FLYING FATHER, unlocked when the Brood Mother reaches stage 2. Uprooted he flies and DIVES to bite, on the ground and in the air. ROOT: he lands on a nest beside her and fertilises the eggs of his line (Hatchlings, from her stage 2; they MATURE into Storm Challengers at her stage 3); landed he is a ground creature anything can hit. Only one at a time.
+ja 飛行する父獣。巣母が段階2になると解放されます。根を抜くと飛び、急降下して地上でも空中でも噛みつきます。根付く：巣母の傍らの巣に着地し、自分の系統の卵（巣母の段階2から幼翼竜。段階3で嵐挑戦獣に成熟）を受精させます。着地中は何からでも攻撃される地上の生き物です。同時に1体のみ。
+
+> Tyrant Challenger
+ja 暴君挑戦獣
+
+> Venom Challenger
+ja 毒挑戦獣
+
+> MATURE
+ja 成熟
+
+> Mature
+ja 成熟
+
+> VENOM
+ja 毒
+
+> A Raptor grown into a young Tyrant Sire: a medium all-round biter, tougher than a Raptor, lighter and faster than a Brute. Never laid: a Raptor MATURES into it (the Brood Mother at stage 2).
+ja 若い暴君父獣へと育ったラプター：中程度の万能な噛みつき役で、ラプターより頑丈、ブルートより軽く速い。産卵では生まれません：ラプターが成熟して変わります（巣母の段階2）。
+
+> A Spitter grown into a young Venom Sire: a heavier venom glob than a Spitter's, as far, that strips armour and splashes a little round its target; it reaches flyers too. Tougher and slower than a Spitter. Never laid: a Spitter MATURES into it (the Brood Mother at stage 2).
+ja 若い毒父獣へと育ったスピッター：スピッターより重い毒の塊を同じ距離に吐き、装甲を削り、標的の周りに少し飛び散ります。飛行ユニットにも届きます。スピッターより頑丈で遅い。産卵では生まれません：スピッターが成熟して変わります（巣母の段階2）。
+
+> A matured Raptor, a young Tyrant Sire: a medium all-round biter between the Raptor and the Brute.
+ja 成熟したラプター、若い暴君父獣：ラプターとブルートの間の、中程度の万能な噛みつき役。
+
+> A matured Spitter, a young Venom Sire: a heavier glob than a Spitter's, a little farther, with a small splash.
+ja 成熟したスピッター、若い毒父獣：スピッターより重い塊を少し遠くへ、小さな飛散つきで。
+
+> Each young unit selected grows into its mature form, one into one, as far as the food allows: it pays the mature form's price less its own share of its egg, moults %d s where it stands (it cannot move or fight), then it is the mature unit, its veterancy and wounds kept. Needs the Brood Mother at the mature form's stage.
+ja 選んだ若いユニットはそれぞれ1対1で、食料の許す限り成熟形態へ育ちます：成熟形態の価格から自分の卵の分を引いた額を払い、その場で%d秒脱皮し（移動も戦闘もできません）、成熟ユニットになります。熟練と傷は引き継がれます。成熟形態の段階の巣母が必要です。
+
+> %s into a %s: %s
+ja %sから%sへ：%s
+
+> They are all moulting.
+ja すべて脱皮中です。
+
+> MOULTING into a %s: %d s left (it cannot move or fight).
+ja %sへ脱皮中：残り%d秒（移動も戦闘もできません）。
+
+> Nothing to mature.
+ja 成熟できるものがいません。
+
+> It has no mature form.
+ja 成熟形態がありません。
+
+> It is already moulting.
+ja すでに脱皮中です。
+
+> It is held fast.
+ja 拘束されています。
+
+> Nothing selected can mature.
+ja 選んだものはどれも成熟できません。
+
+> A %s has matured.
+ja %sが成熟しました。
+
+> (MATURE a %s)
+ja （%sを成熟）
+
+> Its venom strips 2 armour for %.1f s; ground units only.
+ja 毒が%.1f秒間装甲を2削ります。地上ユニットのみ。
+
+> Its venom strips 2 armour for %.1f s.
+ja 毒が%.1f秒間装甲を2削ります。
+
+> Half the blow splashes on enemies within %.1f tiles of its target.
+ja 打撃の半分が標的から%.1fマス以内の敵に飛び散ります。
+
+> In the new Brood it grows into a %s (the Brood Mother at stage %d).
+ja 新しい巣群では%sに育ちます（巣母の段階%d）。
+
+> Storm Challenger
+ja 嵐挑戦獣

@@ -1,0 +1,331 @@
+# Japanese for tools/i18n/campaign/a01_presses.txt (see docs/more_languages.md)
+
+> Lyon, spring 2768. The Free Assembly's pamphlets are everywhere, and Lyon's presses print them. The garrison and the city's clergy hunt the presses through the streets before the city turns.
+ja リヨン、2768年春。自由議会のビラがいたるところにあり、それを刷るのはリヨンの印刷所だ。街が背く前に、守備隊と街の聖職者たちが通りを巡って印刷所を探す。
+
+> Captain Delorme's garrison, the City Watch and a young priest, Father Tomasz.
+ja ドロルム大尉の守備隊、市警、そして若い司祭トマシュ神父。
+
+> Varenne's people in Lyon: the presses, their runners and the silk-weavers they stir up. Green and black.
+ja リヨンのヴァレンヌ一派：印刷所、その走り手、彼らが煽る絹織工たち。緑と黒。
+
+> Find the Assembly's printing houses and close them: {closed} of 4. They look like any other house until your men come close.
+ja 議会の印刷所を見つけて閉鎖せよ：{closed} / 4。兵が近づくまでは普通の家と見分けがつかない。
+
+> The city's temper: {temper} of 20. Every runner who reaches a square raises it; at 20 the city rises.
+ja 街の気配：{temper} / 20。走り手が広場に着くたびに上がり、20で街が蜂起する。
+
+> Father Tomasz must live.
+ja トマシュ神父を生かせ。
+
+> Father Tomasz speaks to the weavers: he stays on the square by the Weavers' Hall for 45 seconds.
+ja トマシュ神父が織工たちに語る：織工会館の広場に45秒とどまる。
+
+> The Weavers' Hall must stand.
+ja 織工会館を守れ。
+
+> Find the great press under the hill: the traboules lead into its yard.
+ja 丘の下の大印刷機を見つけよ：トラブールがその中庭へ通じている。
+
+> Take Master Rouvière, the printer, ALIVE: wear him down, then a man of yours beside him.
+ja 印刷工ルヴィエール親方を生け捕りにせよ：弱らせてから、味方の兵を一人そばに付ける。
+
+> Close the great press.
+ja 大印刷機を閉鎖せよ。
+
+> Raise the city: walk your runners to the squares. The temper {temper} of 20.
+ja 街を蜂起させよ：走り手を広場へ歩かせる。気配 {temper} / 20。
+
+> Or silence the priest: Father Tomasz.
+ja または司祭を黙らせよ：トマシュ神父。
+
+> Father Tomasz
+ja トマシュ神父
+
+> Captain Delorme
+ja ドロルム大尉
+
+> Sergeant of the Watch
+ja 市警の軍曹
+
+> Mère Gautier
+ja ゴーティエ婆さん
+
+> Master Rouvière
+ja ルヴィエール親方
+
+> The year after Virginia, the Assembly's pamphlets were in every city of the Crown.
+ja ヴァージニアの翌年、議会のビラは王冠のあらゆる都市にあった。
+
+> Most of them were printed in Lyon. The Cardinal was there. He was a young priest then.
+ja その大半はリヨンで刷られていた。枢機卿もそこにいた。当時は若い司祭であった。
+
+> I was ordained that spring and sent to a parish on the hill. I thought I would baptise silk-weavers' children.
+ja 私はその春に叙階され、丘の上の小教区に遣わされました。絹織工の子らに洗礼を授けるものと思っていました。
+
+> The papers were on every church door by morning. Nobody saw who nailed them.
+ja 朝になると、どの教会の扉にもビラが貼られていました。誰が打ちつけたのか、見た者はいません。
+
+> The Hollins boys wrote to me from Virginia. Their families were safe. I kept the letter in my breviary.
+ja ヴァージニアのホリンズ家の息子たちが手紙をくれました。家族は無事だと。私はその手紙を聖務日課書に挟んでおきました。
+
+> I still prayed for the families we left on the road in Virginia. Nobody wrote to me about them.
+ja ヴァージニアの道に置き去りにした家族のために、私はまだ祈っていました。彼らのことを知らせてくれる人はいませんでした。
+
+> Captain Delorme came to the presbytery. He said: Father, you know these streets. Help me find the presses.
+ja ドロルム大尉が司祭館に来て言いました。「神父様、この通りをご存じでしょう。印刷所を探すのを手伝ってください」と。
+
+> The Assembly left no account of that spring. Here is what it set out to do.
+ja その春について、議会は何の記録も残さなかった。これは議会が企てたことである。
+
+> Six presses at least, Father, hidden in houses like any other. The runners carry the papers to the squares.
+ja 少なくとも6つの印刷所です、神父様。普通の家に隠れています。走り手がビラを広場へ運びます。
+
+> Then we watch the squares, and follow the runners home.
+ja ならば広場を見張り、走り手の後をつけて家まで行きましょう。
+
+> A press looks like a house until our men stand at its door. Every runner who reaches a square stirs the city.
+ja 兵が戸口に立つまで、印刷所はただの家に見えます。広場に着いた走り手は一人残らず街を騒がせます。
+
+> The riders are quick through the streets. Send them to look. Keep the muskets on the squares.
+ja 騎兵は通りを素早く抜けます。偵察に出してください。マスケット兵は広場に置いておくこと。
+
+> We went back for the families in Virginia, Captain. I mean to do as well by these people.
+ja ヴァージニアでは家族を助けに戻りましたね、大尉。この人たちにも同じようにするつもりです。
+
+> We left the families on the road in Virginia. I have confessed it. I will not do it twice.
+ja ヴァージニアでは家族を道に置き去りにしました。私はそれを告解しました。二度はしません。
+
+> A runner, Captain! A boy with a bundle of papers, running for the squares.
+ja 走り手です、大尉！ビラの束を抱えた少年が広場へ走っています。
+
+> We saw where a runner came out, Captain. That house there. The door was still open.
+ja 走り手が出てきた場所を見ました、大尉。あの家です。扉がまだ開いていました。
+
+> A press! Their men are inside. Break it.
+ja 印刷所だ！中に奴らがいる。叩き壊せ。
+
+> Spare the boys who carry the papers if you can. They cannot read what they carry.
+ja できれば、ビラを運ぶ少年たちは見逃してください。自分が何を運んでいるか読めないのです。
+
+> One press silent. The type goes into the river.
+ja 印刷所がひとつ黙った。活字は川に沈める。
+
+> I spoke on the square until my voice went. Some of them listened. Some went home.
+ja 声が枯れるまで広場で語りました。耳を傾けた者もいれば、家に帰った者もいました。
+
+> Shutters close on the Presqu'île. Men gather at the corners and do not talk when soldiers pass.
+ja プレスキルで鎧戸が閉まる。男たちが街角に集まり、兵が通るときは口をつぐむ。
+
+> Stones are thrown at the Watch on the bridges. The city is close to rising.
+ja 橋の上で市警に石が投げられている。街は蜂起寸前だ。
+
+> Father, they are throwing stones on the bridges. Stop the runners or we lose the city.
+ja 神父様、橋で石を投げています。走り手を止めないと街を失います。
+
+> Four presses closed. Now the Assembly calls the weavers up the hill, to their hall.
+ja 印刷所を4つ閉鎖した。今度は議会が織工たちを丘の上の会館へ呼び集めている。
+
+> Let me speak to them, Captain. They are my parish. Hold the stairs and give me the time.
+ja 私に話をさせてください、大尉。彼らは私の教区民です。階段を守って、時間をください。
+
+> Father Tomasz must stand on the hall's square. While he is not there, the agitators turn the weavers.
+ja トマシュ神父は会館の広場に立たねばならない。神父がいない間、扇動者たちが織工を寝返らせる。
+
+> A band at the Terreaux, coming up the middle stair!
+ja テロー広場から一団が、中央の階段を上ってきます！
+
+> More from the Saône bridge, for the west stair.
+ja ソーヌ川の橋からも、西の階段へ。
+
+> And from the Rhône, with torches, for the east stair.
+ja ローヌ川からも、松明を持って東の階段へ。
+
+> Weavers pick up stones. A few of them follow the green cockades.
+ja 織工たちが石を拾う。何人かが緑の花形帽章について行く。
+
+> Bring me to them. They will not turn while I am speaking.
+ja 彼らのところへ連れて行ってください。私が話している間は寝返りません。
+
+> I told them who I was, and whose son. I told them nobody in that hall had ever printed bread.
+ja 私は自分が何者で、誰の息子かを話しました。あの会館で、パンを刷った者などいないと話しました。
+
+> That's enough. Home, all of you, and at the looms by first light. The little Father is right.
+ja もういい。みんな家に帰れ、夜明けには機の前だ。小さな神父様の言う通りだ。
+
+> The Weavers' Hall is burning. The whole hill can see it.
+ja 織工会館が燃えている。丘じゅうから見える。
+
+> Father. There is a yard under the hill with no street to it. You go in through the houses.
+ja 神父様。丘の下に、通りのない中庭があります。家々を抜けて入るのです。
+
+> The traboules. Captain, the great press is there.
+ja トラブールです。大尉、大印刷機はそこにあります。
+
+> Two passages lead into that yard. Take the printer alive: the King will want to know who pays him.
+ja あの中庭へ通じる道は二つ。印刷工は生け捕りに：国王陛下は誰が金を出しているか知りたがるだろう。
+
+> There it is. A press as big as a church organ.
+ja あれだ。教会のオルガンほどもある印刷機だ。
+
+> You are too late, Father. Half of France has read us already.
+ja 遅すぎましたな、神父。フランスの半分はもう我々を読んでいる。
+
+> A great press in a yard! We will come back for it with more men.
+ja 中庭に大印刷機が！もっと人数を揃えて出直そう。
+
+> Take me, then. The paper comes from Paris. Ask there.
+ja ならば捕らえるがいい。紙はパリから来る。あちらで尋ねろ。
+
+> He said Paris. He said it as if it were a threat.
+ja 彼は「パリ」と言いました。まるで脅しのように。
+
+> The great press is broken. Lyon is quiet.
+ja 大印刷機は壊された。リヨンは静まった。
+
+> The bells rang for Lauds. I had not slept, and I said Mass anyway.
+ja 讃課の鐘が鳴りました。眠っていませんでしたが、それでもミサを捧げました。
+
+> The Father is hurt! Men round the priest!
+ja 神父様が負傷した！神父の周りを固めろ！
+
+> Lyon rises. The Assembly's flags are on the Terreaux.
+ja リヨンが蜂起する。テロー広場に議会の旗が翻る。
+
+> Your presses print in houses like any other. Walk the runners to the squares and the city will rise.
+ja あなたの印刷所は普通の家の中で刷っている。走り手を広場へ歩かせれば街は蜂起する。
+
+> The Crown cannot touch a press it has not found. Keep its men away from your doors.
+ja 王冠は見つけていない印刷所には手を出せない。奴らの兵を戸口に近づけるな。
+
+> Your presses: the hill's west, the slopes, the Presqu'île, Vieux Lyon's north and Guillotière's south.
+ja あなたの印刷所：丘の西、斜面、プレスキル、ヴィユー・リヨンの北、ギヨティエールの南。
+
+> Your presses: the hill's east, the slopes, the Presqu'île, Vieux Lyon's south and Guillotière's north.
+ja あなたの印刷所：丘の東、斜面、プレスキル、ヴィユー・リヨンの南、ギヨティエールの北。
+
+> Your presses: the hill's west, the slopes, the Presqu'île, Vieux Lyon's north and Guillotière's north.
+ja あなたの印刷所：丘の西、斜面、プレスキル、ヴィユー・リヨンの北、ギヨティエールの北。
+
+> Rouvière went to Rome in chains. He never named the man who paid him. Only Paris, whenever they asked.
+ja ルヴィエールは鎖につながれてローマへ送られた。金を出した男の名は決して明かさなかった。問われるたびに、ただ「パリ」と。
+
+> By Pentecost the weavers were back at their looms, and they came to Mass.
+ja 聖霊降臨祭までには織工たちは機に戻り、ミサにも来るようになりました。
+
+> The city stayed quiet. When I crossed a square, the talk stopped until I had gone by.
+ja 街は静かなままでした。私が広場を横切ると、通り過ぎるまで話し声が止みました。
+
+> I wrote to the Hollins boys that summer. I told them about Lyon. I did not tell them everything.
+ja その夏、ホリンズ家の息子たちに手紙を書きました。リヨンのことを伝えました。すべては伝えませんでした。
+
+> I was proud of that spring, God forgive me. I was also lucky.
+ja あの春を誇りに思っていました。神よ、お赦しください。私は運にも恵まれていたのです。
+
+> Lucky. He talked a city home without a shot fired, and he calls it luck.
+ja 運だと。一発も撃たずに街を家へ帰らせておいて、それを運と呼ぶ。
+
+> Paris was another matter.
+ja パリは別の話であった。
+
+> That is not how it went. Lyon did not rise.
+ja そうはならなかった。リヨンは蜂起しなかった。
+
+> Had it risen, Paris would not have stood alone that summer.
+ja もし蜂起していれば、その夏、パリは孤立してはいなかったであろう。
+
+> Rome, the present. The King and the Cardinal.
+ja ローマ、現在。国王と枢機卿。
+
+> Lyon, spring 2768. Pamphlets on the bridges.
+ja リヨン、2768年春。橋の上のビラ。
+
+> A printing house behind a weaver's shutters.
+ja 織工の鎧戸の奥の印刷所。
+
+> The Croix-Rousse: the weavers at their hall.
+ja クロワ＝ルース：会館に集まる織工たち。
+
+> Through the traboules.
+ja トラブールを抜けて。
+
+> The last press, and its printer.
+ja 最後の印刷機と、その印刷工。
+
+> Lyon, spring 2768. The Free Assembly prints its pamphlets in houses like any other, and its runners carry them to the squares.
+ja リヨン、2768年春。自由議会は普通の家でビラを刷り、走り手がそれを広場へ運ぶ。
+
+> Find the printing houses and close them; keep the runners off the squares before the city's temper boils over.
+ja 印刷所を見つけて閉鎖し、街の気配が沸き立つ前に走り手を広場に近づけるな。
+
+> Lyon, spring 2768. You are the Free Assembly. Six of your presses print in the city's houses.
+ja リヨン、2768年春。あなたは自由議会だ。あなたの印刷所6つが街の家々で刷っている。
+
+> Walk your runners to the squares until the city rises, or silence the young priest.
+ja 街が蜂起するまで走り手を広場へ歩かせるか、若い司祭を黙らせよ。
+
+> The presses are silent
+ja 印刷所は沈黙した
+
+> Master Rouvière is taken and the great press broken. Lyon went home.
+ja ルヴィエール親方は捕らえられ、大印刷機は壊された。リヨンは家に帰った。
+
+> The city is calm: its temper {temper} of 20.
+ja 街は穏やかだ：気配 {temper} / 20。
+
+> The city is sullen: its temper {temper} of 20.
+ja 街は不穏だ：気配 {temper} / 20。
+
+> {weavers} weavers followed the Assembly on the hill.
+ja 丘で{weavers}人の織工が議会に従った。
+
+> Lyon rises
+ja リヨン蜂起
+
+> The Assembly's flags fly on the Terreaux. The garrison holds only the east bank.
+ja テロー広場に議会の旗が翻る。守備隊が保つのは東岸だけだ。
+
+> WHERE THE PRESSES PRINT
+ja 印刷所の場所
+
+> THE WEST HILL AND THE SOUTH
+ja 西の丘と南
+
+> The hill's west, the slopes, the Presqu'île, Vieux Lyon's north and Guillotière's south.
+ja 丘の西、斜面、プレスキル、ヴィユー・リヨンの北、ギヨティエールの南。
+
+> THE EAST HILL AND THE NORTH
+ja 東の丘と北
+
+> The hill's east, the slopes, the Presqu'île, Vieux Lyon's south and Guillotière's north.
+ja 丘の東、斜面、プレスキル、ヴィユー・リヨンの南、ギヨティエールの北。
+
+> THE WEST HILL AND THE NORTH
+ja 西の丘と北
+
+> The hill's west, the slopes, the Presqu'île, Vieux Lyon's north and Guillotière's north.
+ja 丘の西、斜面、プレスキル、ヴィユー・リヨンの北、ギヨティエールの北。
+
+> Told by the King in Rome. The Free Assembly rises against Church and Crown: Virginia in 2767, then the cities of the Crown.
+ja ローマで国王が語る。自由議会が教会と王冠に反旗を翻す：2767年のヴァージニア、そして王冠の諸都市。
+
+> Lyon went home without a volley. The Cardinal will tell you it was luck. Do not believe him.
+ja リヨンは一斉射撃もなく家に帰った。枢機卿は運だったと言うであろう。信じてはならぬ。
+
+> The printer named Paris. We should have listened sooner.
+ja 印刷工はパリの名を挙げた。もっと早く耳を傾けるべきであった。
+
+> I spoke on the weavers' square until I had no voice left. Some of them still write to me.
+ja 声が出なくなるまで織工の広場で語りました。今も手紙をくれる者がいます。
+
+> Rouvière would not say who paid him. He said Paris, as if it were a prayer.
+ja ルヴィエールは誰が金を出したか言わなかった。「パリ」と、まるで祈りのように言うのみであった。
+
+> Ten shots a musket, Father, then the bayonet. The powder wagon fills them again: keep it near the men.
+ja マスケット1挺につき10発です、神父様、その後は銃剣。火薬馬車が補充します：兵の近くに置いてください。
+
+> NEW: THE HORSE BREEDER. It raises the horses: a mounted man is the fastest thing in a city.
+ja 新規：馬牧場。馬を育てる：街中では騎乗した兵が何より速い。
+
+> NEW: THE HORSEMAN. Fast and hard-hitting: ride down the runners before they reach the squares.
+ja 新規：騎兵。速く、強く打つ：走り手が広場に着く前に追い詰めよ。

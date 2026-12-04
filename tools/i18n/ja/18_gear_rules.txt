@@ -1,0 +1,124 @@
+# Japanese for tools/i18n/18_gear_rules.txt (see docs/more_languages.md)
+
+> Light Works
+ja 軽工房
+
+> Heavy Works
+ja 重工房
+
+> The Clockwork's barracks for the light machines: a long hall that assembles Clock Soldiers on a hanging line, and Springers and Netters once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension). On its SMALL gear it trains 15% faster, on its BIG gear 15% slower. It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+ja 軽い機械のための時計仕掛けの兵舎：吊り下げラインで時計兵を組み立てる細長い工場です。脱進機が稼働し、主ゼンマイの輪がこの輪と噛み合えば、跳躍兵と投網兵も作れます（張力が必要）。小歯車では訓練が15%速く、大歯車では15%遅くなります。盾の壁（時計兵の盾構え。これも張力が必要）を研究します。歯車網との連結を保つ必要があります。
+
+> The yard of the heavy machines: under its gantry crane it assembles Pendulums, Spring Ballistas and Great Winders, and you can watch each one rise in the bay. It sits on a BIG gear only (slow and strong: the heavy torque), and everything it makes costs Tension, so its gear ring must mesh with a Mainspring's ring, else it stands idle (NEEDS MAINSPRING). Needs a working Escapement.
+ja 重い機械の作業場：ガントリークレーンの下で振り子、バネ式バリスタ、大ねじ巻きを組み立て、それぞれが区画の中で立ち上がる様子を見られます。大歯車にしか乗りません（遅く力強い：重いトルク）。作るものはすべて張力が必要なので、歯車の輪を主ゼンマイの輪と噛み合わせないと停止します（主ゼンマイが必要）。稼働中の脱進機が必要です。
+
+> Static defence: its head turns to the nearest enemy and fires big screws at ground and air alike. SMALL gear: quick light screws. BIG gear: slow heavy screws, better against armour. Each turret claims a circle of ground 4 tiles round it, and two turrets' circles may not overlap: its spring draws every bit of force from the gears under it. Must stay linked to the gear field or it does not fire. Needs a Light Works.
+ja 固定防衛：頭が最寄りの敵に向き、地上にも空中にも大きなネジを撃ちます。小歯車：速く軽いネジ。大歯車：遅く重いネジで、装甲に強い。砲塔は周囲4タイルの円の地面を占有し、2基の円は重なれません：バネが下の歯車の力をすべて吸い上げるためです。歯車網との連結を保たないと撃ちません。軽工房が必要です。
+
+> The Clockwork's tech building: it unlocks the Springer and holds the Tension research (HIGH LEAP). It uses Tension, so its gear ring must mesh with a Mainspring's ring (right beside it; an idler between them counts), and it must stay linked to the gear field: else it stands idle (NEEDS MAINSPRING). Needs a Light Works.
+ja 時計仕掛けの技術建物：跳躍兵を解放し、張力の研究（大跳躍）を行います。張力を使うため、その歯車の輪は主ゼンマイの輪と噛み合い（すぐ隣。間の遊び歯車も可）、かつ歯車の場に連結している必要があります。そうでなければ停止します（主ゼンマイが必要）。軽工房が必要です。
+
+> The machine's plain front-line soldier: a clock-hand sword and a pocket-watch-cover shield. Quick on its feet but light. SHIELD FORWARD (once SHIELD WALL is researched at the Light Works) raises the shield in front: slower, but tougher, and much tougher against shots from the front. Made at the Light Works.
+ja 機械の素朴な前線兵：時計の針の剣と、懐中時計の蓋の盾。足は速いが軽装です。盾構え（軽工房で盾の壁を研究後）で盾を前に構えます：遅くなりますが頑丈になり、正面からの射撃にはずっと強くなります。軽工房で作れます。
+
+> A jack-in-the-box on a coil spring: it hops about and shoots spinning screws from its drill arm, at the ground and up at flyers. JUMP: a short crouch, then a leap of up to 5 tiles (10 s to wind the spring again); flat or down any time, UP onto high ground once HIGH LEAP is researched and you can see the spot. It cannot shoot in the air. Costs Tension. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works.
+ja コイルバネに乗ったびっくり箱：跳ね回り、ドリルの腕から回転するネジを撃ちます。地上にも飛行ユニットにも撃てます。跳躍：短くかがんでから最大5タイル跳びます（バネを巻き直すのに10秒）。平地や下へはいつでも、高台へは大跳躍を研究し、着地点が見えていれば跳べます。空中では撃てません。張力が必要です。脱進機が稼働してから、歯車の輪が主ゼンマイの輪と噛み合っている軽工房で作れます。
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or use abilities for 4 s (it can still attack what is in its reach); a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works. Costs Tension.
+ja 4本の短い脚に乗った低い鉄の胴で、上にバネ砲を載せています：重りのついた鎖の網を敵1体に放ち、その敵は4秒間動けず能力も使えません（射程内のものへの攻撃はできます）。捕らえた飛行ユニットはその間地上に落ち、何でも攻撃できるようになります。自動では射程内でまだ捕まっていない最も危険な敵を狙います（右クリックで選べます）。装填が長く本体も弱いので、戦列の後ろに置きましょう。脱進機が稼働してから、歯車の輪が主ゼンマイの輪と噛み合っている軽工房で作れます。張力が必要です。
+
+> A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep low in turn, like scythes at ankle height, and every blow cuts EVERY enemy on the ground in the wide arc in front of it (never your own units), light units hardest. Slow and tough; it cannot reach flyers. Made at the Heavy Works (once an Escapement works). Costs Tension.
+ja 長い脚と2本の腕を持つ背の高い時計塔。腕はそれぞれ三日月の刃のついた重りです：足首の高さを刈る大鎌のように交互に低く薙ぎ、一撃ごとに前方の広い弧にいる地上の敵すべてを切り裂きます（味方は斬りません）。軽装ユニットに特に強力。遅いが頑丈で、飛行ユニットには届きません。重工房で作れます（脱進機の稼働後）。張力が必要です。
+
+> A bolt thrower on cog wheels: its spring fires a giant screw in a straight line that goes THROUGH its target into one or two behind it. Hard on armoured units and buildings, poor against swarms of light units, and it cannot shoot anything closer than 2 tiles or in the air. No set-up: it fires as soon as it stops, and on the move at what is ahead of it, but the spring is wound again only while it stands (a slow reload). One Winder is built in; up to 4 more can BOARD it: each makes it reload and move 10% faster. They push it and crank it, and they can be shot. Made at the Heavy Works (once an Escapement works). Costs Tension.
+ja 歯車の車輪に乗ったボルト投射機：バネで巨大なネジを一直線に放ち、標的を貫いて後ろの1〜2体にも当たります。重装ユニットや建物に強く、軽装ユニットの群れには弱く、2タイルより近くと空中は撃てません。設置不要：止まればすぐ撃ち、移動中も前方を撃ちますが、バネを巻き直せるのは止まっている間だけです（装填が遅い）。ねじ巻きが1体組み込まれており、さらに最大4体が乗り込めます：1体ごとに装填と移動が10%速くなります。乗員は押して回しますが、撃たれることもあります。重工房で作れます（脱進機の稼働後）。張力が必要です。
+
+> Winds TENSION, the Clockwork's second resource: a little by itself, more for every Winder cranking it (SMALL gear: up to 3; BIG gear: up to 6, more in all at 5 or 6). Each Mainspring stores 200 Tension (big: 400): winding stops when you hold what your Mainsprings store. It also DRIVES the rings that mesh with it, like the Clocktower. Anything that costs Tension is made only where a Mainspring's ring meshes: the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters. Must stay linked to the gear field.
+ja 時計仕掛けの第2の資源、張力を巻き上げます：単独でも少しずつ、回すねじ巻きが増えるほど多く（小歯車：最大3体、大歯車：最大6体、5〜6体で合計がさらに増加）。主ゼンマイ1基につき張力を200（大歯車なら400）蓄えられ、容量いっぱいになると巻き上げは止まります。時計塔と同じく、噛み合う輪を駆動もします。張力が必要なものは、主ゼンマイの輪が噛み合う場所でしか作れません：脱進機、からくり鳥舎、重工房、そして跳躍兵・投網兵のための軽工房です。歯車網との連結を保つ必要があります。
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring. Each Mainspring stores 200 Tension (big gear: 400): winding stops when you hold what your Mainsprings store. It pays for the strong things: the Springer, the Swift, the Netter, the Pendulum, the Spring Ballista, the Clock Aviary and the research. Anything that costs Tension is made only at a building whose gear ring meshes with a Mainspring's: the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters.
+ja 時計仕掛けの第2の資源で、ねじ巻きが主ゼンマイを回して巻き上げます。主ゼンマイ1基につき張力を200（大歯車なら400）蓄えられ、主ゼンマイの容量いっぱいになると巻き上げは止まります。強力なものの代価になります：跳躍兵、アマツバメ、投網兵、振り子、バネ式バリスタ、からくり鳥舎、そして研究。張力が必要なものは、歯車の輪が主ゼンマイの輪と噛み合っている建物でしか作れません：脱進機、からくり鳥舎、重工房、そして跳躍兵・投網兵のための軽工房です。
+
+> Working: its ring meshes with a Mainspring. Springers and Netters can be made at a Light Works whose ring meshes with a Mainspring, Pendulums and Spring Ballistas at a Heavy Works%s.
+ja 稼働中：歯車の輪が主ゼンマイと噛み合っています。跳躍兵と投網兵は輪が主ゼンマイと噛み合っている軽工房で、振り子とバネ式バリスタは重工房で作れます%s。
+
+> Research SHIELD WALL at a Light Works first.
+ja 先に軽工房で盾の壁を研究してください。
+
+> A Pendulum needs the heavy torque of the BIG gear: only the Heavy Works runs on it.
+ja 振り子には大歯車の重いトルクが必要です：大歯車で動くのは重工房だけです。
+
+> The %s runs only on its big gear: the heavy torque.
+ja %sは大歯車でしか動きません：重いトルクです。
+
+> The Heavy Works stands idle: mesh its gear ring with a Mainspring's.
+ja 重工房が停止しています：歯車の輪を主ゼンマイの輪と噛み合わせてください。
+
+> The Heavy Works is unlinked: its gear ring must mesh with the gear field.
+ja 重工房が未連結です：歯車の輪を歯車網と噛み合わせる必要があります。
+
+> Too near a Ratchet Turret: each turret's spring draws all the force from the gears in its circle (4 tiles round it), and two turrets' circles may not overlap.
+ja ラチェット砲塔に近すぎます：砲塔のバネは円（周囲4タイル）内の歯車の力をすべて吸い上げるため、2基の円は重なれません。
+
+> TOO NEAR A TURRET
+ja 砲塔に近すぎる
+
+> Big gear only: slow and strong, the heavy torque.
+ja 大歯車のみ：遅く力強い、重いトルク。
+
+> Big gear: works %d%% slower, reaches farther.
+ja 大歯車：作業%d%%低速、届く範囲が広い。
+
+> Small gear: works %d%% faster.
+ja 小歯車：作業%d%%高速。
+
+> Big gear: slow heavy screws, %d every %.1f s: better against armour.
+ja 大歯車：遅く重いネジ、%d発/%.1f秒：装甲に強い。
+
+> Small gear: quick light screws, %d every %.1f s.
+ja 小歯車：速く軽いネジ、%d発/%.1f秒。
+
+> Big gear: up to %d Winders, %.1f cogs a second at full crew.
+ja 大歯車：ねじ巻き最大%d体、満員で毎秒%.1f歯車。
+
+> Small gear: up to %d Winders, %.1f cogs a second at full crew.
+ja 小歯車：ねじ巻き最大%d体、満員で毎秒%.1f歯車。
+
+> Big gear: up to %d Winders, stores %d Tension.
+ja 大歯車：ねじ巻き最大%d体、張力を%d蓄える。
+
+> Small gear: up to %d Winders, stores %d Tension.
+ja 小歯車：ねじ巻き最大%d体、張力を%d蓄える。
+
+> Big gear: turns slow and works heavy and strong; a bigger ring that reaches farther.
+ja 大歯車：ゆっくり回り、重く力強く働く。輪が大きく遠くまで届く。
+
+> Small gear: turns fast and works quick and light; a smaller ring.
+ja 小歯車：速く回り、素早く軽く働く。輪は小さい。
+
+> GEAR VIEW
+ja 歯車表示
+
+> Gear view
+ja 歯車表示
+
+> Shows the whole gear network: the drivers glow gold, every ring is tinted by how well it works (green full speed, lime 90%, yellow 80%, orange 70%, red stopped), each Mainspring's reach is outlined and the turrets' circles are drawn. Key: `
+ja 歯車網全体を表示します：駆動源は金色に光り、各輪は働きの良さで色分けされ（緑は全速、黄緑90%、黄80%、橙70%、赤は停止）、各主ゼンマイの届く範囲が縁取られ、砲塔の円が描かれます。キー：`
+
+> GEAR VIEW: green full speed, lime 90%, yellow 80%, orange 70%, red stopped.
+ja 歯車表示：緑は全速、黄緑90%、黄80%、橙70%、赤は停止。
+
+> Gear view off.
+ja 歯車表示オフ。
+
+> CLOCKWORK LAB, the GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh, ring to ring, back to the Clocktower's big ring, or it stops (UNLINKED); an idler cog fills a small gap between two rings. Winders crank the Cog Presses for cogs and the Mainspring for Tension. The Light Works trains the army, the Regulator adds supply, the Ratchet Turret shoots at ground and air (each turret claims a circle of ground: no two may overlap). TIER 2: the ESCAPEMENT must mesh with the Mainspring (every Tension user must, or it shows NEEDS MAINSPRING); it unlocks the SPRINGER, which hops, shoots at ground and air and can JUMP (E, then tap a spot; up a cliff you can see only after HIGH LEAP, researched at the Escapement). THE AIR: the CLOCK AVIARY makes SWIFTS, fast flyers that peck other flyers; once TICKING OWL is researched there, a Swift's MORPH TO OWL turns it into a Ticking Owl that swoops on units and bombs buildings. TIER 3: the HEAVY WORKS (always on its big gear, meshing with a Mainspring) assembles PENDULUMS, which cut every enemy in the arc in front of them, and SPRING BALLISTAS; a NETTER's chain net (from the Light Works) stops one enemy for 4 s and brings a flyer down. Press ` or GEAR VIEW on a card to see the whole gear network. New buildings: the ghost shows its ring turning and LINKS / NO LINK / CLASH. SANDBOX, tab CLOCK, spawns the new units. The enemy never attacks.
+ja 時計仕掛け研究所、歯車網：時計仕掛けの建物はすべて地面の歯車の輪の上に建ち、輪から輪へと噛み合って時計塔の大きな輪までつながっていなければ停止します（未連結）。2つの輪の小さな隙間は遊び歯車で埋められます。ねじ巻きは歯車プレスを回して歯車を、主ゼンマイを回して張力を得ます。軽工房は軍を訓練し、調速機は補給を増やし、ラチェット砲塔は地上と空中を撃ちます（各砲塔は円の地面を占有：重なれません）。第2段階：脱進機は主ゼンマイと噛み合う必要があります（張力を使うものはすべてそうで、さもなくば「主ゼンマイが必要」と表示）。脱進機で跳躍兵が解禁されます。跳ね回り、地上と空中を撃ち、跳躍できます（E、続けて地点をタップ。見えている崖の上へは脱進機で大跳躍を研究してから）。空：からくり鳥舎はアマツバメを作ります。他の飛行ユニットをつつく速い飛行ユニットです。そこでチクタクフクロウを研究すると、アマツバメの「フクロウに変身」でチクタクフクロウになり、ユニットに急降下し建物を爆撃します。第3段階：重工房（常に大歯車で、主ゼンマイと噛み合う）は振り子（前方の弧の敵すべてを切り裂く）とバネ式バリスタを組み立てます。投網兵（軽工房）の鎖の網は敵1体を4秒止め、飛行ユニットを落とします。`か情報カードの「歯車表示」で歯車網全体が見られます。新しい建物：配置中の影に輪の回転と「連結／連結不可／衝突」が表示されます。サンドボックスの時計タブで新ユニットを出現させられます。敵は決して攻撃してきません。
+
+> One tap: you as the Clockwork on an open test map against a computer that never attacks, with plenty of cogs, the gear field on show (the Clocktower with two Cog Presses, a Mainspring, a Light Works, a Regulator and a Ratchet Turret meshing round it, an Escapement meshing with the Mainspring, a Clock Aviary, a Heavy Works, four Clock Soldiers, three Springers, two Pendulums, two Netters, three Swifts and a Ticking Owl) and every new experimental unit and building unlocked. Spawn anything from the SANDBOX panel. For trying the gear field and the experimental Clockwork roster.
+ja ワンタップで：開けたテストマップで時計仕掛けとして、攻撃してこないコンピューターと対戦します。歯車はたっぷり、歯車網も見本つき（時計塔の周りに歯車プレス2基、主ゼンマイ、軽工房、調速機、ラチェット砲塔が噛み合い、脱進機が主ゼンマイと噛み合い、からくり鳥舎、重工房、時計兵4体、跳躍兵3体、振り子2体、投網兵2体、アマツバメ3体、チクタクフクロウ1体）、試験中の新ユニットと建物はすべて解禁済み。サンドボックスのパネルから何でも出現させられます。歯車網と試験中の時計仕掛けの編成を試すためのものです。
+
+> The Clockwork's winding machine on cog wheels, big and slow, with no weapon. It keeps the army around it WOUND: every construct near it (the ring on the ground) slowly winds up, so they do not run down off the gear ground, and run-down ones wake again. MEND: with its key arm it mends hurt Clockwork units one at a time, faster than a Winder (it costs cogs, like a repair). SWEEP: standing idle, it rolls to the Clockwork WRECKS near it (yours, and the enemy's against the Clockwork), sweeps them up with its rollers and turns them into COGS for you (30% of the unit's cog price), then rolls back; it keeps away from wrecks with enemies near them. Both are automatic; press them to switch them off. SCATTER COGS: its hopper flings cogs, bolts and springs onto a spot, and enemies on the ground in the litter move 40% slower for 15 s. Made at the Heavy Works (once an Escapement works). Costs Tension.
+ja 歯車の車輪に乗った時計仕掛けの巻き上げ機。大きくて遅く、武器はありません。周りの軍をゼンマイが巻かれた状態に保ちます：近く（地面の輪の中）の機械はすべてゆっくり巻き上げられるので、歯車の地面を離れてもゼンマイ切れにならず、ゼンマイ切れのものも再び動き出します。修理：鍵の腕で傷ついた時計仕掛けのユニットを1体ずつ、ねじ巻きより速く修理します（修理と同じく歯車がかかります）。回収：待機中、近くの時計仕掛けの残骸（自軍のもの、そして時計仕掛けと戦う敵のもの）へ転がっていき、ローラーで掃き集めて歯車に変え（ユニットの歯車価格の30%）、戻ってきます。敵が近くにいる残骸には近づきません。どちらも自動です：押すとオフにできます。歯車ばらまき：ホッパーから歯車・ボルト・バネを一点にばらまき、散らばった中にいる地上の敵は15秒間40%遅くなります。重工房で作れます（脱進機の稼働後）。張力が必要です。
+
+> GEAR VIEW (the Clockwork): the ` key (left of 1) shows the whole gear network: the drivers, how well every ring works, each Mainspring's reach and the turret circles. On a phone, tap GEAR VIEW on any Clockwork building's card.
+ja 歯車表示（時計仕掛け）：`キー（1の左）で歯車網全体を表示します：駆動源、各輪の働きの良さ、各主ゼンマイの届く範囲、砲塔の円。スマホでは、時計仕掛けの建物の情報カードで「歯車表示」をタップします。

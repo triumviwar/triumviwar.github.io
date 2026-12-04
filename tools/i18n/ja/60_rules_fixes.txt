@@ -1,0 +1,7 @@
+# Japanese for tools/i18n/60_rules_fixes.txt (see docs/more_languages.md)
+
+> A hit on a building: %s damage (%.1f a second).
+ja 建物への一撃：%sダメージ（毎秒%.1f）。
+
+> Nothing left to fight with: train a worker or a soldier within a minute, or the battle is lost.
+ja 戦う手段が残っていません：1分以内に労働ユニットか兵士を訓練しないと、戦いに敗れます。

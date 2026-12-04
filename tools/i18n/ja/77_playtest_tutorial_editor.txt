@@ -1,0 +1,19 @@
+# Japanese for tools/i18n/77_playtest_tutorial_editor.txt (see docs/more_languages.md)
+
+> Not saved. Press BACK again to leave without saving.
+ja 保存されていません。保存せずに出るにはもう一度「戻る」を押してください。
+
+> Not saved. Press NEW again to start another map anyway.
+ja 保存されていません。それでも新しいマップを始めるにはもう一度「新規」を押してください。
+
+> Not saved. Press LOAD again to open another map anyway.
+ja 保存されていません。それでも別のマップを開くにはもう一度「読込」を押してください。
+
+> Press SURE? to delete "%s" for good.
+ja 「本当に？」を押すと「%s」を完全に削除します。
+
+> There is already a map called "%s". Press again to replace it.
+ja 「%s」という名前のマップはすでにあります。もう一度押すと置き換えます。
+
+> Start %d: team %s. Every start is on one team now: give one of them another team.
+ja 開始地点%d：チーム%s。今は全開始地点が同じチームです：どれかを別のチームにしてください。

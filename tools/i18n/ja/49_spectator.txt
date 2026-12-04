@@ -1,0 +1,454 @@
+# Japanese for tools/i18n/49_spectator.txt (see docs/more_languages.md)
+
+> ARMY & STRUCTURES
+ja 軍と建物
+
+> AI STORY
+ja AIの物語
+
+> All players
+ja 全プレイヤー
+
+> All AIs
+ja 全AI
+
+> ... more
+ja …さらに
+
+> Structures
+ja 建物
+
+> army %d · supply %d/%d
+ja 軍 %d · 補給 %d/%d
+
+> No computers in this match.
+ja この試合にコンピューターはいません。
+
+> This replay has no AI story (it was recorded before 0.27.0).
+ja このリプレイにはAIの物語がありません（0.27.0より前の記録です）。
+
+> No voice for this language here: text only.
+ja この言語の音声がありません：文字のみです。
+
+> The computers are thinking...
+ja コンピューターが考え中…
+
+> Narrator on
+ja ナレーターオン
+
+> Narrator muted
+ja ナレーター消音
+
+> Player %d
+ja プレイヤー%d
+
+> SPECTATOR NARRATOR
+ja 観戦ナレーター
+
+> NARRATOR VOLUME
+ja ナレーター音量
+
+> NARRATOR SPEED
+ja ナレーター速度
+
+> The narrator reads the computers' big decisions out loud while you watch them play (the AI STORY panel; N or its speaker mutes it). It uses your system's voices: without one for your language the story is text only.
+ja 観戦中、ナレーターがコンピューターの大きな判断を読み上げます（AIの物語パネル。Nキーかスピーカーで消音）。システムの音声を使うため、あなたの言語の音声がなければ物語は文字のみです。
+
+> easy
+ja 易しい
+
+> normal
+ja 普通
+
+> hard
+ja 難しい
+
+> brutal
+ja 苛烈
+
+> rush
+ja ラッシュ
+
+> economy
+ja 経済
+
+> balanced
+ja 均衡
+
+> timing attack
+ja タイミング攻撃
+
+> air rush
+ja 空中ラッシュ
+
+> extreme rush
+ja 極端ラッシュ
+
+> land
+ja 地上
+
+> the riders are dead
+ja 騎兵が全滅した
+
+> the defenders are worth more than the riders
+ja 守備側が騎兵より価値が高い
+
+> out of time
+ja 時間切れ
+
+> the raiding party was cut down
+ja 襲撃隊が討ち取られた
+
+> the wave is gone
+ja 波が尽きた
+
+> greedy economy
+ja 強欲な経済
+
+> standard opening
+ja 標準的な序盤
+
+> uncertain
+ja 不確か
+
+> %s: %s
+ja %s：%s
+
+> %s (%s) plays a balanced game: economy, tech and an army in steady waves.
+ja %s（%s）は均衡型：経済、技術、着実な波状の軍。
+
+> %s (%s) plans a rush: an early attack with a small army, expanding late.
+ja %s（%s）はラッシュを計画：少数の軍で早期攻撃、拡張は後回し。
+
+> %s (%s) plays greedy: many workers and bases first, a big army later.
+ja %s（%s）は強欲型：まず労働ユニットと拠点を増やし、大軍は後から。
+
+> %s (%s) plans a timing attack: it builds up and strikes once, in force, at about 4:30.
+ja %s（%s）はタイミング攻撃を計画：戦力を蓄え、4:30ごろに総力で一度だけ攻める。
+
+> %s (%s) plans an air rush: fliers early, before the enemy can shoot them down.
+ja %s（%s）は空中ラッシュを計画：敵が撃ち落とせるようになる前に飛行ユニットを早く出す。
+
+> %s (%s) gambles on an extreme rush: everything on Raptors, the first wave as soon as they hatch.
+ja %s（%s）は極端ラッシュに賭ける：ラプターにすべてを注ぎ、孵った瞬間に第1波。
+
+> %s opens with a Horse Breeder: it plans an early Horseman rush.
+ja %sは馬牧場から始める：早期の騎兵ラッシュを計画。
+
+> %s opens with a Powder Mill: Musketeers first, a steady line of fire.
+ja %sは火薬工場から始める：まずマスケット兵、着実な射撃の戦列。
+
+> %s starts a new base (base %s).
+ja %sが新しい拠点を築く（拠点%s）。
+
+> %s starts its first %s: new tech.
+ja %sが最初の%sを建て始める：新技術。
+
+> %s starts its first %s, to make %s.
+ja %sが最初の%sを建て始める：%sを作るため。
+
+> %s's scout saw a rush coming: it switches to defence, army and walls first, then a counter-attack.
+ja %sの偵察がラッシュの接近を察知：防御に切り替え、まず軍と壁、それから反撃。
+
+> %s's scout saw a greedy enemy: it plans one big attack at %s with %s supply.
+ja %sの偵察が強欲な敵を確認：%sに補給%sで一度の大攻撃を計画。
+
+> %s's scout saw %s: it keeps to its %s plan.
+ja %sの偵察は%sを確認：%s計画を続ける。
+
+> %s could not see the enemy: it plays safe, army and walls before greed, and will look again.
+ja %sは敵が見えなかった：安全策で強欲より軍と壁を優先し、もう一度偵察する。
+
+> %s spots an enemy %s: a sign of a %s rush.
+ja %sが敵の%sを発見：%sラッシュの兆し。
+
+> %s spots an enemy %s: a normal opening, no rush yet.
+ja %sが敵の%sを発見：普通の序盤、まだラッシュはない。
+
+> %s sends a %s to scout.
+ja %sが%sを偵察に出す。
+
+> %s's scout plays safe and will look again.
+ja %sの偵察は安全策を取り、もう一度見に行く。
+
+> %s posts a %s at the foot of the enemy's ramp to keep watch.
+ja %sが敵の坂道のふもとに%sを置いて見張らせる。
+
+> %s's rush rides out: %s Horsemen together.
+ja %sのラッシュが出撃：騎兵%s騎がまとまって。
+
+> %s's rush has failed (%s): it builds up and will attack only with a proper force.
+ja %sのラッシュは失敗（%s）：戦力を蓄え、十分な軍でのみ攻める。
+
+> %s's rush worked: the riders regroup to finish the job together.
+ja %sのラッシュは成功：騎兵が再集結し、まとまってとどめを刺す。
+
+> %s's rush worked: only %s enemy workers are left.
+ja %sのラッシュは成功：敵の労働ユニットは残り%sのみ。
+
+> %s's %s failed: it falls back on economy and tech, and will return in force.
+ja %sの%sは失敗：経済と技術に戻り、戦力を整えて再来する。
+
+> %s held the enemy (its army %s against %s): it counter-attacks now with everything, %s supply.
+ja %sは敵を食い止めた（自軍%s 対 %s）：今すぐ全軍で反撃、補給%s。
+
+> %s held the enemy (its army %s against %s): it expands now while its army covers the new base.
+ja %sは敵を食い止めた（自軍%s 対 %s）：軍が新拠点を守る間に拡張する。
+
+> %s held the enemy (its army %s against %s): back to economy and tech; the next attack waits for %s supply.
+ja %sは敵を食い止めた（自軍%s 対 %s）：経済と技術に戻る。次の攻撃は補給%sまで待つ。
+
+> %s sends out its first attack: %s supply, %s of them Horsemen.
+ja %sが最初の攻撃を送り出す：補給%s、うち騎兵%s。
+
+> %s attacks again: wave %s goes out with %s supply; the next one waits for %s.
+ja %sが再び攻撃：第%s波が補給%sで出撃、次は%sまで待つ。
+
+> %s is at the supply cap or far ahead (%s supply): it attacks again.
+ja %sは補給上限か大きく優勢（補給%s）：再び攻撃する。
+
+> %s pulls its army back: it lost %s for only %s, a bad trade.
+ja %sが軍を引く：%sを失い、倒したのは%sだけ。割に合わない。
+
+> %s breaks through at the enemy's %s.
+ja %sが敵の%sを突破。
+
+> %s pulls back from the enemy's %s: the fire there is too strong.
+ja %sが敵の%sから退く：そこの砲火が強すぎる。
+
+> %s drops %s Musketeers from a balloon behind the enemy lines!
+ja %sが気球から敵陣の背後にマスケット兵%s人を降ろす！
+
+> %s sends its Great Winder along with the army, to mend it in the field.
+ja %sは大ねじ巻きを軍に同行させ、戦場で修理させる。
+
+> %s sends %s soldiers home to refit.
+ja %sが兵士%s人を補充のため帰還させる。
+
+> %s's raiders are through the wall and after the workers.
+ja %sの襲撃隊が壁を抜け、労働ユニットを追う。
+
+> %s's raiders break the %s in their way.
+ja %sの襲撃隊が行く手の%sを破壊する。
+
+> %s's raiders find the workers walled off and look elsewhere.
+ja %sの襲撃隊は労働ユニットが壁で守られているのを見て、別の場所を探す。
+
+> %s's %s goes after the enemy workers.
+ja %sの%sが敵の労働ユニットを狙う。
+
+> %s's %s comes home.
+ja %sの%sが帰還する。
+
+> %s's %s keeps away from a %s.
+ja %sの%sが%sから距離を取る。
+
+> %s holds the top of its ramp: against the force below (%s) its army (%s) goes down only at %s.
+ja %sは坂道の上を固守：下の敵（%s）に対し、自軍（%s）は%sになってから降りる。
+
+> %s holds the gate of its walled natural: against the force outside (%s) its army (%s) goes out only at %s.
+ja %sは壁で囲んだ第2拠点の門を固守：外の敵（%s）に対し、自軍（%s）は%sになってから出る。
+
+> %s holds the top of its ramp: the force below (%s) is more than its army (%s) can beat.
+ja %sは坂道の上を固守：下の敵（%s）は自軍（%s）で勝てる相手ではない。
+
+> %s holds the gate of its walled natural: the force outside (%s) is too strong to go out and meet with its army (%s).
+ja %sは壁で囲んだ第2拠点の門を固守：外の敵（%s）は強すぎて、自軍（%s）で迎え撃てない。
+
+> %s posts its army down at its natural's gate: room for %s Musketeers behind the palisade and %s guns behind them.
+ja %sが第2拠点の門に軍を配置：木柵の後ろにマスケット兵%s人、その後ろに砲%s門の余地。
+
+> %s moves its army along the palisade to where it is attacked (a line of %s behind the wall).
+ja %sが攻撃されている場所へ木柵沿いに軍を移す（壁の後ろに%sの戦列）。
+
+> %s moves its musket line to the cliff edge above its %s.
+ja %sがマスケット兵の戦列を%sの上の崖の縁へ移す。
+
+> %s looks for another spot for its %s: the first one stayed blocked.
+ja %sが%sの別の場所を探す：最初の場所がふさがれたまま。
+
+> %s goes down its ramp with its army.
+ja %sが軍を連れて坂道を降りる。
+
+> %s holds behind its wall: the enemy wave (%s) is bigger than its army (%s).
+ja %sは壁の後ろで守る：敵の波（%s）が自軍（%s）より大きい。
+
+> %s keeps its army home: the enemy's army (%s) is bigger than its own (%s).
+ja %sは軍を本拠に留める：敵軍（%s）が自軍（%s）より大きい。
+
+> %s posts %s Clock Soldiers at the top of its ramp against the riders.
+ja %sが騎兵に備え、坂道の上に時計兵%s体を配置。
+
+> %s gathers its Winders to fight the riders together.
+ja %sがねじ巻きを集め、まとまって騎兵と戦わせる。
+
+> %s sends its Clock Soldiers as one group to guard its Winders.
+ja %sが時計兵を1つの集団としてねじ巻きの護衛に送る。
+
+> %s thinks the game is lost.
+ja %sは負けたと考えている。
+
+> %s resigns: good game.
+ja %sが投了：良い試合でした。
+
+> %s walls its ramp in a hurry, %s pieces: it fears a rush.
+ja %sが急いで坂道を壁で塞ぐ（%s個）：ラッシュを警戒。
+
+> %s walls off its ramp: %s pieces.
+ja %sが坂道を壁で塞ぐ：%s個。
+
+> %s's ramp wall is up.
+ja %sの坂道の壁が完成。
+
+> %s plans a walled expansion.
+ja %sが壁で囲んだ拡張を計画。
+
+> %s walls in its new hall: %s pieces.
+ja %sが新しい本拠を壁で囲む：%s個。
+
+> %s expands while its base is still rich: more %s, %s tiles out.
+ja %sは本拠がまだ豊かなうちに拡張：%sを増やすため、%sタイル先へ。
+
+> %s's riders are chased off the grubs there: they pull back and come again at another Rootmaw.
+ja %sの騎兵はそこの幼虫から追い払われた：退いて別の根顎獣を狙い直す。
+
+> %s's rush is over: it hands over to its Economy plan, labourers to two halls and a walled natural.
+ja %sのラッシュは終了：経済計画へ移行し、労働者を2つの本拠と壁で囲んだ第2拠点へ。
+
+> %s's rush is over: it hands over to its Siege push, guns first, then a push on the Brood's rooted ground.
+ja %sのラッシュは終了：攻城前進へ移行し、まず砲、それから巣群の根付いた地面へ前進。
+
+> %s puts its musket line before more buildings (%s of Musketeers and guns against the %s it wants by now).
+ja %sは建物より先にマスケット兵の戦列を整える（マスケット兵と砲で%s、今ほしいのは%s）。
+
+> %s goes out at once with %s of army: the Brood's wave just died at its line.
+ja %sが軍%sで即座に出撃：巣群の波がちょうど戦列の前で全滅した。
+
+> %s goes out at once with %s of army: its army is far bigger than the Brood army it saw lately.
+ja %sが軍%sで即座に出撃：最近見た巣群の軍よりずっと大きい。
+
+> %s turns from its natural's gate to the enemy inside its wall (%s against %s).
+ja %sが第2拠点の門から、壁の内側の敵へ向き直る（%s 対 %s）。
+
+> %s lost a base: it keeps off that ground until it is clear of enemies.
+ja %sは拠点を失った：敵がいなくなるまでその土地に近づかない。
+
+> %s expands to fresh %s: its best base has only %s%% left, so it goes %s tiles out.
+ja %sが新しい%sへ拡張：最良の拠点の残りが%s%%しかないため、%sタイル先へ。
+
+> %s's economy is full on %s bases: it needs a new one to grow.
+ja %sの経済は%s拠点で手一杯：成長には新しい拠点が必要。
+
+> %s puts its expansion off: it must answer the swarm first.
+ja %sは拡張を延期：まず群れに対処しなければならない。
+
+> %s puts its next base off until its army can hold it.
+ja %sは軍が守れるようになるまで次の拠点を延期する。
+
+> %s stops at %s workers: the army comes first.
+ja %sは労働ユニット%sで止める：軍が先。
+
+> %s pulls down a spent %s.
+ja %sが使い切った%sを取り壊す。
+
+> %s researches Shield Wall: it has met %s enemy shooters.
+ja %sが盾の壁を研究：敵の射手%s体と遭遇した。
+
+> %s researches High Leap for its %s Springers, to jump the enemy's cliffs and walls.
+ja %sが跳躍兵%s体のため大跳躍を研究し、敵の崖や壁を跳び越えさせる。
+
+> %s sees a swarm of %s light fighters: it answers with a Heavy Works, Pendulums and another turret.
+ja %sが軽装戦闘ユニット%s体の群れを確認：重工房、振り子、砲塔の追加で対抗。
+
+> %s lays down a Heavy Works, for Pendulums and Spring Ballistas.
+ja %sが振り子とバネ式バリスタのため重工房を建てる。
+
+> %s builds a Mainspring by its Light Works, so it can make Springers.
+ja %sが跳躍兵を作るため軽工房のそばに主ゼンマイを建てる。
+
+> %s builds a Mainspring by a fresh Clocktower: its old springs are worn out.
+ja %sが新しい時計塔のそばに主ゼンマイを建てる：古いバネは使い古した。
+
+> %s sends %s Winders to crew its Spring Ballista.
+ja %sがバネ式バリスタの操作にねじ巻き%s体を送る。
+
+> %s's %s shells %s bodies so the Brood cannot feed on them.
+ja %sの%sが死体%s体を砲撃し、巣群に食わせない。
+
+> %s sounds the alarm: an enemy army of %s is on the move. Warriors gather, grubs pull back.
+ja %sが警報を鳴らす：敵軍%sが動いている。戦士は集まり、幼虫は退く。
+
+> %s gets a Mound Turtle up to root in front of its natural.
+ja %sが塚亀を起こし、第2拠点の前に根付かせる。
+
+> %s sees signs of a rush: it keeps its army home and lays warriors.
+ja %sがラッシュの兆しを見た：軍を本拠に留め、戦士を産む。
+
+> %s attacks with %s supply.
+ja %sが補給%sで攻撃。
+
+> %s pulls its wave back: only %s of %s is left.
+ja %sが波を引く：残りは%s、元は%s。
+
+> %s's wave moves on to the next target.
+ja %sの波が次の目標へ向かう。
+
+> %s calls its wave home: the Mother is under attack.
+ja %sが波を呼び戻す：巣母が攻撃されている。
+
+> %s's rush failed: it builds up and will return in force.
+ja %sのラッシュは失敗：戦力を蓄え、総力で再来する。
+
+> %s defends its Mother with %s against %s.
+ja %sが%sで巣母を守る、相手は%s。
+
+> %s defends its home with %s against %s.
+ja %sが%sで本拠を守る、相手は%s。
+
+> %s pulls its defenders back to the Mother.
+ja %sが守備隊を巣母のもとへ引き戻す。
+
+> %s turns its wave to meet an enemy army of %s heading for its Mother.
+ja %sが波を転じ、巣母へ向かう敵軍%sを迎え撃つ。
+
+> %s's wave goes for the enemy Mother with %s creatures.
+ja %sの波が%s体で敵の巣母へ向かう。
+
+> %s's wave closes up before it meets an enemy army of %s.
+ja %sの波が敵軍%sと当たる前に隊列を詰める。
+
+> %s grows its Mother to stage %s.
+ja %sが巣母を段階%sへ成長させる。
+
+> %s researches %s.
+ja %sが%sを研究。
+
+> %s takes new ground: a Mound Turtle roots %s tiles out.
+ja %sが新しい地面を取る：塚亀が%sタイル先に根付く。
+
+> %s sends a grub to grow a %s.
+ja %sが幼虫を送り、%sに育てる。
+
+> %s roots a Mound Turtle in front of its natural.
+ja %sが第2拠点の前に塚亀を根付かせる。
+
+> %s's grubs gang up on a %s.
+ja %sの幼虫が%sに群がる。
+
+> SPECTATOR PANELS\nWatching computers or a replay, a column down the right has three panels, each opened and closed by its title and each with its own player list (All players or one player), apart from VIEW and from each other: PRODUCTION (what each player is making, with progress bars), ARMY & STRUCTURES (each player's army value, supply, resources, its units with counts, army and workers apart, and its buildings, the ones going up dimmer with a bar) and AI STORY (each computer's plan at the start and its decisions with their reasons, newest first: attacks, expansions, defence, tech, walls, raids; big decisions bright, details dim; the mouse wheel or a tap pages back). The narrator reads the big decisions out loud with your system's voice; the speaker on the AI STORY panel or the N key mutes it, and Settings > SOUND has its volume and speed. Without a voice for your language the story is text only. None of this exists in a match you play.
+ja 観戦パネル\nコンピューター同士の試合やリプレイを観戦中は、右側の列に3つのパネルが並びます。それぞれ見出しで開閉し、表示とは別に、互いに独立したプレイヤーリスト（全プレイヤーまたは1人）を持ちます：生産（各プレイヤーが作っているものと進行バー）、軍と建物（各プレイヤーの軍の価値、補給、資源、ユニットと数（軍と労働ユニットは別）、建物（建設中のものは薄く、バー付き））、AIの物語（各コンピューターの開始時の計画と、理由つきの判断を新しい順に：攻撃、拡張、防御、技術、壁、襲撃。大きな判断は明るく、細部は薄く。マウスホイールかタップでさかのぼれます）。ナレーターはシステムの音声で大きな判断を読み上げます。AIの物語パネルのスピーカーかNキーで消音でき、設定 > サウンドで音量と速度を変えられます。あなたの言語の音声がなければ物語は文字のみです。自分でプレイする試合にはどれもありません。
+
+> %s's wave was strung out on the march: its %s men close up before they go on.
+ja %sの波が行軍で間延びした：%s人が詰めてから進む。
+
+> %s's wave forms up before the enemy army ahead (%s): %s men close up before they fight.
+ja %sの波が前方の敵軍（%s）の前で隊形を組む：%s人が詰めてから戦う。
+
+> %s trains Musketeers first (%s): enemy soldiers (%s) are at its labourers and too few of its own meet them.
+ja %sはまずマスケット兵を訓練（%s）：敵兵（%s）が労働者を襲っており、迎え撃つ味方が少なすぎる。
+
+> %s brings its guns up to shell the enemy's Town Hall over its wall.
+ja %sが砲を前に出し、壁越しに敵の市庁舎を砲撃する。
+
+> %s holds its musket line out of reach and shells the enemy's Town Hall with %s guns.
+ja %sがマスケット兵の戦列を射程外に保ち、砲%s門で敵の市庁舎を砲撃する。

@@ -1,0 +1,22 @@
+# Japanese for tools/i18n/62_crown_line.txt (see docs/more_languages.md)
+
+> %s's wave forms its musket line before the enemy army ahead (%s): %s muskets in %s rank(s), %s gun(s) behind them.
+ja %sの部隊は前方の敵軍（%s）の前でマスケット戦列を組みます：マスケット%s挺を%s列に、その後ろに砲%s門。
+
+> %s's wave meets the enemy before its line is formed: %s muskets deploy into a line under fire.
+ja %sの部隊は戦列が整う前に敵と遭遇：マスケット%s挺が砲火の中で戦列に展開します。
+
+> %s's musket line has won the field: it forms up again and goes on.
+ja %sのマスケット戦列が戦場を制しました：再び隊列を組んで前進します。
+
+> %s's musket line is losing the fight (%s lost for %s): it falls back toward its guns in order.
+ja %sのマスケット戦列は劣勢です（損失%s、撃破%s）：秩序を保って砲の方へ後退します。
+
+> %s meets the force at its buildings with a musket line: %s muskets facing it, %s gun(s) behind them.
+ja %sは建物の傍の敵勢をマスケット戦列で迎えます：マスケット%s挺が正面に、その後ろに砲%s門。
+
+> %s's wave forms its musket line before the enemy's %s: %s muskets in %s rank(s), %s gun(s) behind them to break it.
+ja %sの部隊は敵の%sの前でマスケット戦列を組みます：マスケット%s挺を%s列に、それを破るため後ろに砲%s門。
+
+> %s's wave halts out of reach of the enemy's base and forms its musket line: %s muskets in %s rank(s), %s gun(s) behind them.
+ja %sの部隊は敵本拠の射程外で止まり、マスケット戦列を組みます：マスケット%s挺を%s列に、その後ろに砲%s門。

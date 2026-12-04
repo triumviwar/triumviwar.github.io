@@ -1,0 +1,151 @@
+# Japanese for tools/i18n/90_ranked_ladder.txt (see docs/more_languages.md)
+
+> Ranked 1v1 on our servers: the match runs on a server, not on either player's device, so neither side can see through the fog or fake a result. Your rating moves with every match (the first 5 are placement matches). If your connection drops, the game joins your match again by itself.
+ja 公式サーバーでのランク戦1v1：試合はどちらの端末でもなくサーバーで動くため、どちらも戦場の霧を見通したり結果を偽ったりできません。レーティングは試合ごとに変動します（最初の5試合は配置試合）。接続が切れても、ゲームが自動で試合に再参加します。
+
+> MY MATCHES
+ja 自分の試合
+
+> SEASONS
+ja シーズン
+
+> YOUR RANKED MATCH IS STILL GOING
+ja ランク戦がまだ続いています
+
+> REJOIN THE MATCH
+ja 試合に再参加
+
+> That match is over.
+ja その試合は終了しました。
+
+> AUTO
+ja 自動
+
+> %d ms
+ja %d ms
+
+> OCEANIA
+ja オセアニア
+
+> After 30 s, also meet players from other regions
+ja 30秒後、他の地域のプレイヤーとも対戦
+
+> Too many requests: wait a little and try again.
+ja リクエストが多すぎます：少し待ってからやり直してください。
+
+> You play %s in %s. A match is found for a rating close to yours; the longer the wait, the wider the search.
+ja %sでプレイ（地域：%s）。近いレーティングの相手を探します。待つほど探す範囲が広がります。
+
+> ‹ OLDER
+ja ‹ 前
+
+> NEWER ›
+ja 次 ›
+
+> (ended)
+ja （終了）
+
+> A season lasts a few months. When a new one starts, your rating comes halfway back to 1500 and you play again from there; the old leaderboards stay.
+ja シーズンは数か月続きます。新シーズンが始まると、レーティングは1500との中間まで戻り、そこから再開します。過去のランキングは残ります。
+
+> NOW
+ja 現在
+
+> ends %s
+ja %sに終了
+
+> You did not play this season.
+ja このシーズンはプレイしていません。
+
+> Rating %d · %d matches, %d won, %d lost
+ja レーティング %d · %d試合、%d勝、%d敗
+
+> #%d
+ja #%d
+
+> in placement
+ja 配置中
+
+> No ranked matches yet.
+ja ランク戦の記録はまだありません。
+
+> v
+ja 対
+
+> (forfeit)
+ja （棄権）
+
+> REPORT
+ja 通報
+
+> REPORT A PLAYER
+ja プレイヤーを通報
+
+> REPORT YOUR OPPONENT IN THIS MATCH
+ja この試合の相手を通報
+
+> CHEATING
+ja 不正行為
+
+> ABUSE IN CHAT
+ja チャットでの暴言
+
+> DID NOT PLAY
+ja プレイしなかった
+
+> SMURF ACCOUNT
+ja サブアカウント
+
+> What happened? (optional)
+ja 何がありましたか？（任意）
+
+> SEND THE REPORT
+ja 通報を送信
+
+> Thank you: a person will look at the match's replay.
+ja ありがとうございます：担当者が試合のリプレイを確認します。
+
+> (the other player left and did not come back: a forfeit)
+ja （相手が退出して戻らなかったため棄権）
+
+> (you left and did not come back in time: a forfeit)
+ja （退出して時間内に戻らなかったため棄権）
+
+> Connection lost: getting back into the match (%d s)...
+ja 接続が切れました：試合に戻っています（%d秒）...
+
+> Could not get back into the match: it counts as a loss. MENU > QUIT TO MENU to leave.
+ja 試合に戻れませんでした：敗北扱いになります。退出は「メニュー」>「メニューに戻る」。
+
+> The match is over: the server no longer holds a seat for you. MENU > QUIT TO MENU to leave.
+ja 試合は終了しました：サーバーにあなたの席はもうありません。退出は「メニュー」>「メニューに戻る」。
+
+> You are back: the match goes on once your game has loaded.
+ja 戻りました：ゲームの読み込みが終わると試合が再開します。
+
+> %s lost the connection: waiting %d s for them to come back.
+ja %sの接続が切れました：戻るまで%d秒待っています。
+
+> The match waits for the player who lost the connection.
+ja 接続が切れたプレイヤーを待っています。
+
+> you are already in a match
+ja すでに試合中です
+
+> you already reported that match
+ja その試合はすでに通報済みです
+
+> you did not play that match
+ja その試合に参加していません
+
+> that match is too old to report
+ja その試合は古すぎて通報できません
+
+> The ranked server is restarting for an update: try again in a few minutes.
+ja ランク戦サーバーは更新のため再起動中です：数分後にやり直してください。
+
+> Loading...
+ja 読み込み中...
+
+> AFRICA
+ja アフリカ

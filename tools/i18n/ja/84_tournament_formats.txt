@@ -1,0 +1,145 @@
+# Japanese for tools/i18n/84_tournament_formats.txt (see docs/more_languages.md)
+
+> TYPE
+ja 種類
+
+> TEAMS
+ja チーム
+
+> Type
+ja 種類
+
+> 1 v 1
+ja 1 対 1
+
+> 2 v 2
+ja 2 対 2
+
+> 3 v 3
+ja 3 対 3
+
+> 4 v 4
+ja 4 対 4
+
+> 2 v 2 (teams of two)
+ja 2 対 2（2人チーム）
+
+> 3 v 3 (teams of three)
+ja 3 対 3（3人チーム）
+
+> 4 v 4 (teams of four)
+ja 4 対 4（4人チーム）
+
+> Fixed teams (players join a team by its name)
+ja 固定チーム（プレイヤーはチーム名で参加）
+
+> Drawn by the organiser at the start
+ja 開始時に主催者が抽選
+
+> Teams: a team's score at the time limit is its players' added together. In a team tournament every player keeps the faction it joined with.
+ja チーム戦：制限時間でのチームの得点は、メンバーの得点の合計です。チーム戦のトーナメントでは、各プレイヤーは参加時の陣営を最後まで使います。
+
+> SEARCH A MAP
+ja マップを検索
+
+> FIND
+ja 検索
+
+> 2 PLAYERS
+ja 2人用
+
+> 4 PLAYERS
+ja 4人用
+
+> 6-8 PLAYERS
+ja 6〜8人用
+
+> BUILT-IN
+ja 内蔵
+
+> CLASSIC
+ja クラシック
+
+> ADD ALL SHOWN
+ja 表示分をすべて追加
+
+> CLEAR THE POOL
+ja プールを空に
+
+> 2-PLAYER MAPS
+ja 2人用マップ
+
+> 4-PLAYER MAPS
+ja 4人用マップ
+
+> MAPS FOR 6-8 PLAYERS
+ja 6〜8人用マップ
+
+> No map matches these filters.
+ja この条件に合うマップはありません。
+
+> %d maps in the pool. A %s tournament needs maps that hold %d players; a bigger map uses only the start spots it needs.
+ja プールのマップ：%d個。%s のトーナメントには%d人が入るマップが必要です。大きいマップは必要な開始地点だけを使います。
+
+> built-in
+ja 内蔵
+
+> classic
+ja クラシック
+
+> your map
+ja 自作マップ
+
+> online: your maps can't be sent
+ja オンライン：自作マップは送れません
+
+> holds %d players
+ja %d人用
+
+> TEAM (team tournaments)
+ja チーム（チーム戦）
+
+> teams
+ja チーム
+
+> TEAMS (%d of %d)
+ja チーム（%d / %d）
+
+> A %s tournament: %d players a team. Players join a team by typing its name when they join (the first one makes it).
+ja %s のトーナメント：1チーム%d人。プレイヤーは参加時にチーム名を入力して加わります（最初の1人がチームを作ります）。
+
+> A %s tournament with drawn teams: everyone signs up alone; the teams of %d are drawn when the tournament starts.
+ja チーム抽選の %s トーナメント：全員が個人で登録し、%d人のチームは開始時に抽選されます。
+
+> YOUR TEAM
+ja 自分のチーム
+
+> That team is full, or its name is taken.
+ja そのチームは満員か、名前が使われています。
+
+> TEAM NAME
+ja チーム名
+
+> PLAYER %d
+ja プレイヤー%d
+
+> ADD THE TEAM
+ja チームを追加
+
+> ADD A COMPUTER TEAM
+ja CPUチームを追加
+
+> FILL WITH A FIELD OF 8 TEAMS
+ja 8チームで埋める
+
+> Team %d
+ja チーム%d
+
+> You host the room %s: your team-mates and the other team join it from here.
+ja あなたがルーム%sのホストです：味方と相手チームはここから参加します。
+
+> %s's first player hosts the room %s: you join it from here, in your own seat (wait until the host is in it).
+ja %sの1人目がルーム%sをホストします：ここから自分の席で参加してください（ホストが入るまでお待ちください）。
+
+> Type your team's name (the same for everyone in the team).
+ja チーム名を入力してください（チーム全員で同じ名前）。

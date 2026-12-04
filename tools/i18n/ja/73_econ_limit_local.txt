@@ -1,0 +1,43 @@
+# Japanese for tools/i18n/73_econ_limit_local.txt (see docs/more_languages.md)
+
+> This Town Hall already has its Farms (%d/%d). Build near another Town Hall.
+ja この市庁舎にはすでに農場があります（%d/%d）。別の市庁舎の近くに建ててください。
+
+> This Town Hall already has its Powder Mill (%d/%d). Build near another Town Hall.
+ja この市庁舎にはすでに火薬工場があります（%d/%d）。別の市庁舎の近くに建ててください。
+
+> This Clocktower already has its Cog Presses (%d/%d). Build near another Clocktower.
+ja この時計塔にはすでに歯車プレスがあります（%d/%d）。別の時計塔の近くに建ててください。
+
+> This Clocktower already has its Mainspring (%d/%d). Build near another Clocktower.
+ja この時計塔にはすでに主ゼンマイがあります（%d/%d）。別の時計塔の近くに建ててください。
+
+> This %s already has its %s (%d/%d). Build near another %s.
+ja この%sにはすでに%sがあります（%d/%d）。別の%sの近くに建ててください。
+
+> %d per %s (each counts the ones nearest it)
+ja %dつ / %s（それぞれ最寄りのものを数えます）
+
+> FARMS %d/%d
+ja 農場 %d/%d
+
+> POWDER MILL %d/%d
+ja 火薬工場 %d/%d
+
+> COG PRESSES %d/%d
+ja 歯車プレス %d/%d
+
+> MAINSPRING %d/%d
+ja 主ゼンマイ %d/%d
+
+> Trains labourers. Right-click Labourers onto it to make them haulers: they lead horses to the Barracks and Foundry (with none free, a Foundry sends a gun crewman for its gun's horse) and carry powder kegs to the Wagons. Each Town Hall allows 2 Farms and 1 Powder Mill round it: each counts for its nearest Town Hall. Its farmland holds a reserve of gold (once the farms have drawn it out they pay nothing) and its ground a reserve of saltpetre for the Mill (spent, the Mill grinds at 15%). Expand to fresh land.
+ja 労働者を訓練します。労働者を右クリックで乗せると馬引きになります：兵舎と鋳造所へ馬を連れて行き（空きがいなければ鋳造所が砲の馬のために砲兵を送ります）、火薬樽を馬車へ運びます。各市庁舎の周りには農場2つと火薬工場1つまで：それぞれ最寄りの市庁舎に数えられます。農地には金の蓄えがあり（農場が引き出し尽くすと何も生みません）、地面には火薬工場用の硝石の蓄えがあります（尽きると工場は15%で稼働）。新しい土地へ拡張しましょう。
+
+> Trains Labourers. Allows 2 Farms and 1 Powder Mill round it; its soil and saltpetre run out in time.
+ja 労働者を訓練します。周りに農場2つと火薬工場1つまで。地力と硝石はいずれ尽きます。
+
+> Trains Labourers and haulers. Allows 2 Farms and 1 Powder Mill round it.
+ja 労働者と馬引きを訓練します。周りに農場2つと火薬工場1つまで。
+
+> The blueprint of the machine: builds Winders, takes in the cogs and unlocks the other buildings. Its gear ring is the biggest: every building must mesh with it, directly or through others, or it stops. Allows 2 Cog Presses and 1 Mainspring round it: each counts for its nearest Clocktower. Its ground holds 9,000 raw brass for its presses (spent, they yield nothing) and 1,320 SPRING LIFE for its Mainspring (it winds less as that runs down, 5% once spent). A new Clocktower brings fresh brass and spring life and starts its own gear field.
+ja 機械の設計図：ねじ巻きを作り、歯車を受け取り、他の建物を解放します。歯車の輪は最大で、すべての建物は直接または他を介してこれと噛み合わなければ停止します。周りに歯車プレス2つと主ゼンマイ1つまで：それぞれ最寄りの時計塔に数えられます。地面にはプレス用の真鍮原料9,000（尽きると何も産出しません）と主ゼンマイ用のバネ寿命1,320があります（減るにつれ巻く量が減り、尽きると5%）。新しい時計塔は新たな真鍮とバネ寿命をもたらし、独自の歯車の床を始めます。

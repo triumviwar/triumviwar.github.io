@@ -1,0 +1,37 @@
+# Japanese for tools/i18n/48_crew_breeders.txt (see docs/more_languages.md)
+
+> + WORKER
+ja ＋労働
+
+> - WORKER
+ja －労働
+
+> + Worker
+ja ＋労働ユニット
+
+> - Worker
+ja －労働ユニット
+
+> One more worker comes to work here: an idle one first, else the nearest one taken from the least important job (a Farm before a Powder Mill, haulers last).
+ja ここで働く労働ユニットを1体増やします：まず待機中の者、いなければ最も重要度の低い仕事から一番近い者を連れてきます（火薬工場より農場が先、馬引きは最後）。
+
+> One of its workers leaves for another job with room (a different kind of post first).
+ja 労働ユニットを1体、空きのある別の仕事へ移します（別の種類の持ち場を優先）。
+
+> It takes no workers.
+ja 労働ユニットを受け入れません。
+
+> It has all its workers.
+ja 労働ユニットは満員です。
+
+> Its ground is spent: work fresh land.
+ja 地力が尽きました：新しい土地で働かせてください。
+
+> No worker to spare: train more.
+ja 余っている労働ユニットがいません：訓練してください。
+
+> Nobody works here.
+ja ここでは誰も働いていません。
+
+> No other work with room for him.
+ja 空きのある他の仕事がありません。

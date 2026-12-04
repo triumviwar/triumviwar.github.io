@@ -1,0 +1,718 @@
+# Japanese for tools/i18n/82_world_war.txt (see docs/more_languages.md)
+
+> WORLD WAR
+ja 世界大戦
+
+> The Crown, the Clockwork and the Brood fight for the whole world, region by region. One turn is a season: march your armies, raise new ones, build, and fight every battle on the field or let it be decided at once. Not the campaign's story: a war of your own.
+ja 王冠、時計仕掛け、巣群が地域ごとに全世界を奪い合います。1ターンは1季節：軍を進め、新たに編成し、建設し、すべての戦いを戦場で戦うか即座に決着させます。キャンペーンの物語ではなく、あなた自身の戦争です。
+
+> YOUR WARS
+ja あなたの戦争
+
+> %s, season %d
+ja %s、第%d季
+
+> won by %s
+ja 勝者：%s
+
+> CONTINUE
+ja 続きから
+
+> A NEW WAR
+ja 新しい戦争
+
+> HOW TO WIN
+ja 勝利条件
+
+> THE LAST SEASON
+ja 最終季
+
+> STORY HEROES
+ja 物語の英雄
+
+> A war always ends at its last season: then the side holding the most land wins. Story heroes lead armies: Lord Fairleigh, Captain Ruggieri and Lieutenant Valadares for the Crown, Meister Hollweg for the Clockwork (+10% to the army each leads). The Brood has no heroes: its armies grow back in its swamps.
+ja 戦争は必ず最終季で終わり、そのとき最も多くの土地を持つ陣営が勝ちます。物語の英雄が軍を率います：王冠はフェアリー卿、ルッジェーリ大尉、ヴァラダレス中尉、時計仕掛けはホルヴェーク親方（率いる軍に+10%）。巣群に英雄はいません：その軍は沼地で再び育ちます。
+
+> START THE WAR
+ja 戦争開始
+
+> At least two sides must be in the war.
+ja 戦争には少なくとも2陣営が必要です。
+
+> NO LAST SEASON
+ja 最終季なし
+
+> %d SEASONS (%d YEARS)
+ja %d季（%d年）
+
+> END TURN
+ja ターン終了
+
+> (season %d of %d)
+ja （第%d季／全%d季）
+
+> %s's turn
+ja %sのターン
+
+> Gold %d  ·  income %d, upkeep %d a season  ·  lands %d, key regions %d
+ja 金%d  ·  収入%d、維持費%d／季  ·  領地%d、要衝%d
+
+> The war is over.
+ja 戦争は終わりました。
+
+> %s is moving...
+ja %sが行動中...
+
+> Tap a glowing region to march there (a dotted line is a sea crossing). Tap the army again to let it go.
+ja 光っている地域をタップして進軍（点線は海路）。軍をもう一度タップすると選択解除。
+
+> This army has marched this season. Pick another army, or END TURN.
+ja この軍は今季すでに進軍しました。別の軍を選ぶか、ターン終了を押してください。
+
+> Your armies are the discs with a gold ring. Tap one, then a glowing region to march. Tap a region of yours to build or raise soldiers. Then END TURN.
+ja 自軍は金の輪の付いた円盤です。1つをタップし、光っている地域をタップして進軍。自分の地域をタップすると建設や徴兵ができます。最後にターン終了。
+
+> capital
+ja 首都
+
+> key region
+ja 要衝
+
+> port
+ja 港
+
+> Held by: %s
+ja 支配：%s
+
+> Worth %d: %d gold a season to %s.
+ja 価値%d：毎季%d金が%sへ。
+
+> Unrest %d of 100 (from 40 it may rise and break free).
+ja 不穏度 %d／100（40を超えると反乱して独立することがあります）。
+
+> Building: %s.
+ja 建物：%s。
+
+> none
+ja なし
+
+> Worth %d. Free land, held by its own militia (strength %d).
+ja 価値%d。自由な土地で、自前の民兵が守っています（戦力%d）。
+
+> BUILD (one a region)
+ja 建設（1地域に1つ）
+
+> %s  (%d gold)
+ja %s  （%d金）
+
+> RAISE SOLDIERS
+ja 徴兵
+
+> %d %s, strength %d.
+ja %d %s、戦力%d。
+
+> Soldiers are raised at your capital and in regions with your %s.
+ja 兵士は首都と、%sのある地域で徴兵できます。
+
+> %s's army: strength %d
+ja %sの軍：戦力%d
+
+> Veterans: +%d%% strength.
+ja 古参兵：戦力+%d%%。
+
+> Led by %s.
+ja 指揮：%s。
+
+> It has marched this season.
+ja 今季は進軍済みです。
+
+> It can march: tap a glowing region.
+ja 進軍できます：光っている地域をタップ。
+
+> MARCH WITH THIS ARMY
+ja この軍で進軍
+
+> SPLIT IN TWO
+ja 二分割
+
+> Half of each kind of soldier forms a second army here.
+ja 各兵種の半数がここで2つ目の軍になります。
+
+> soldiers can be raised here
+ja ここで徴兵できます
+
+> +%d to its defence
+ja 防御+%d
+
+> -%d unrest a season
+ja 不穏度-%d／季
+
+> +%d%% income
+ja 収入+%d%%
+
+> +10% more for each Trade Post next to it
+ja 隣の交易所1つごとにさらに+10%
+
+> the land becomes wet: the Clockwork rusts in it
+ja 土地が湿地になります：時計仕掛けはそこで錆びます
+
+> armies here get back 10% a season
+ja ここの軍は毎季10%回復します
+
+> Pass the device to the player of %s.
+ja 端末を%sのプレイヤーに渡してください。
+
+> New to this? Press HELP at the top at any time.
+ja 初めてですか？上の「ヘルプ」をいつでも押せます。
+
+> %s: %s's turn
+ja %s：%sのターン
+
+> %s attacks %s, held by %s.
+ja %sが%sを攻撃（支配：%s）。
+
+> Attacker: %s (strength %d with its bonuses).
+ja 攻撃側：%s（ボーナス込みの戦力%d）。
+
+> Defender: %s, and the region's guard %d (strength %d with its bonuses).
+ja 防御側：%s、地域の守備隊%d（ボーナス込みの戦力%d）。
+
+> If it is decided at once, your side wins about %d times in 100.
+ja 即座に決着させると、あなたの陣営が勝つのは100回中約%d回です。
+
+> FIGHT IT: play the battle yourself on a %s map with exactly these armies; the survivors go back to the world map.
+ja 自分で戦う：%sのマップで、まさにこの軍同士の戦いを自分でプレイします。生き残りは世界地図に戻ります。
+
+> BATTLE OF %s
+ja %sの戦い
+
+> no army
+ja 軍なし
+
+> WHAT HAPPENED (newest first)
+ja 出来事（新しい順）
+
+> %s: %d regions, %d key regions%s.
+ja %s：%d地域、要衝%d%s。
+
+>  (fallen)
+ja （陥落）
+
+> %s WINS THE WAR
+ja %sが戦争に勝利
+
+> NO ONE WINS THE WAR
+ja 勝者なし
+
+> HOW THE WORLD WAR WORKS
+ja 世界大戦の遊び方
+
+> The war begins: %s.
+ja 戦争開始：%s。
+
+> A storm at sea: %s's army sailing to %s loses a fifth of its men.
+ja 海の嵐：%sの軍が%sへ航海中に兵の5分の1を失いました。
+
+> The Brood can't live in the cold: %s is laid waste and left free.
+ja 巣群は寒さの中で生きられない：%sは荒れ果て、自由な土地に戻りました。
+
+> The Queen is dead: %s took %s and the Brood is broken.
+ja 女王が死んだ：%sが%sを奪い、巣群は崩壊しました。
+
+> Income %d gold, upkeep of armies and far lands %d.
+ja 収入%d金、軍と遠方の土地の維持費%d。
+
+> The treasury is empty: unpaid soldiers desert (each army loses %d%%).
+ja 国庫が空です：給料のない兵士が脱走します（各軍が%d%%を失います）。
+
+> Rust: the army at %s loses %d%% of its men.
+ja 錆：%sの軍が兵の%d%%を失いました。
+
+> The war is over: %s wins.
+ja 戦争終結：%sの勝利。
+
+> Horsemen
+ja 騎兵
+
+> Field Cannons
+ja 野戦砲
+
+> Clock Soldiers
+ja 時計兵
+
+> Springers
+ja 跳躍兵
+
+> Brutes
+ja ブルート
+
+> Fort
+ja 砦
+
+> Market
+ja 市場
+
+> Works
+ja 工房
+
+> Trade Post
+ja 交易所
+
+> Nest
+ja 巣
+
+> Swamp
+ja 沼地
+
+> Never falls back in disorder: loses only half as much when beaten.
+ja 決して総崩れにならない：敗れたときの損失が半分になります。
+
+> His guns: +15% more when attacking a region with a building or a capital.
+ja 彼の大砲：建物のある地域や首都を攻撃するとき、さらに+15%。
+
+> Lieutenant Valadares
+ja ヴァラダレス中尉
+
+> Knows the sea and the jungle: no storms, no jungle penalty, +10% in the jungle.
+ja 海と密林に通じる：嵐に遭わず、密林のペナルティなし、密林で+10%。
+
+> His army never rusts, at sea or in the wet.
+ja 彼の軍は海でも湿地でも錆びません。
+
+> EASY COMPUTER
+ja コンピューター（易しい）
+
+> NORMAL COMPUTER
+ja コンピューター（普通）
+
+> HARD COMPUTER
+ja コンピューター（難しい）
+
+> NOT IN THIS WAR
+ja 不参加
+
+> TAKE THE ENEMY CAPITALS
+ja 敵の首都を奪う
+
+> HOLD 8 OF THE 15 KEY REGIONS
+ja 15の要衝のうち8つを保持
+
+> THE MOST LAND AT THE LAST SEASON
+ja 最終季に最大の領土
+
+> Temperate land: good for everyone.
+ja 温帯：どの陣営にも良い土地です。
+
+> Cold land: the Brood can't live here (its armies lose 30% a season, more in winter) and can't hold it.
+ja 寒冷地：巣群はここで生きられず（その軍は毎季30%を失い、冬はさらに多く）、保持もできません。
+
+> Wet land: the Clockwork rusts here (its armies lose 10% a season); the Brood fights well here.
+ja 湿地：時計仕掛けはここで錆びます（その軍は毎季10%を失います）。巣群はここでよく戦います。
+
+> Jungle: the Brood's home ground; the Clockwork rusts here.
+ja 密林：巣群の本拠地。時計仕掛けはここで錆びます。
+
+> Desert: poor land for the Brood.
+ja 砂漠：巣群には貧しい土地です。
+
+> WHAT THIS IS
+ja 概要
+
+> A war for the whole world. Each side holds regions; each turn is one season. On your turn you march your armies, raise soldiers and put up buildings, then press END TURN. The computers then play their turns quickly.
+ja 全世界をかけた戦争です。各陣営は地域を支配し、1ターンは1季節です。自分のターンに軍を進め、兵を徴し、建物を建ててから、ターン終了を押します。その後コンピューターが素早くターンを進めます。
+
+> ARMIES
+ja 軍
+
+> An army is a disc on the map in its side's colour; the number is its strength (the worth of its soldiers in gold). A gold ring means it can still march this season. Tap it, then tap a glowing region next to it. A dotted line is a sea lane between two ports: armies may sail along it (one crossing in ten meets a storm and loses a fifth of its men).
+ja 軍は地図上の陣営色の円盤で、数字は戦力（兵士の金額での価値）です。金の輪はこの季にまだ進軍できることを示します。タップしてから、隣の光っている地域をタップします。点線は2つの港を結ぶ海路で、軍はそこを航海できます（10回に1回は嵐に遭い、兵の5分の1を失います）。
+
+> BATTLES
+ja 戦い
+
+> Marching into a region held by another side, or by free militia, starts a battle. If both sides have armies and one is yours, you choose: FIGHT IT (play it yourself as a skirmish on a map of that kind of land, with exactly the armies on the world map, and the survivors are carried back) or AUTO-RESOLVE (decided at once: strength against strength, the defender's bonus, the land, a little luck). The loser falls back to a region of its own next door, or is lost. Winners become veterans: +10% strength a rank, up to three.
+ja 他の陣営や自由な民兵が支配する地域へ進軍すると戦いになります。両陣営に軍がいて一方があなたのものなら、選べます：自分で戦う（その土地に合ったマップで、世界地図とまったく同じ軍によるスカーミッシュとして自分でプレイし、生き残りが戻ります）か、自動決着（即座に決定：戦力対戦力、防御側のボーナス、土地、少しの運）。敗者は隣の自分の地域へ後退するか、失われます。勝者は古参兵になります：1段階ごとに戦力+10%、最大3段階。
+
+> DEFENCE
+ja 防御
+
+> A defender gets +20% (+35% at a capital), and the region's own guard: its worth x 250, a capital 1,500 more (less as the war goes on), and a Fort, Works or Nest adds 400. Capitals are hard to take. An army far from its capital fights a little weaker (its supply lines are long).
+ja 防御側は+20%（首都では+35%）と地域自身の守備隊を得ます：価値x 250、首都はさらに1,500（戦争が進むと減少）、砦・工房・巣があれば+400。首都は落としにくいです。首都から遠い軍は少し弱く戦います（補給線が長いため）。
+
+> MONEY
+ja 資金
+
+> Each region pays gold every season (its worth x 50, less where your side lives badly). The more land you hold, the less each new region adds. Armies cost 8% of their worth a season to keep, and regions far from your capital cost more (a sea crossing counts as two steps).
+ja 各地域は毎季金を納めます（価値x 50、その陣営が暮らしにくい土地では少なめ）。領土が多いほど、新しい地域ごとの増加は小さくなります。軍の維持費は毎季その価値の8%で、首都から遠い地域ほど費用がかさみます（海路は2歩と数えます）。
+
+> UNREST
+ja 不穏
+
+> Regions far from your capital (or from your nearest Fort, Works or Nest), or in a climate your side hates, grow restless; a big empire is restless everywhere. Above 40 a region may rise and become free again. An army standing there, a Church, a Regulator or a Nest calm it.
+ja 首都（または最寄りの砦・工房・巣）から遠い地域や、その陣営が嫌う気候の地域は不穏になります。大帝国はどこも不穏です。40を超えると地域が反乱し、再び独立することがあります。そこに軍を置くか、教会、調速機、巣があれば鎮まります。
+
+> THE SIDES
+ja 陣営
+
+> THE CROWN (purple) holds Rome; it fights a little better in temperate land and dislikes the jungle and the desert; Churches calm its lands, Forts raise its soldiers. THE CLOCKWORK (red) holds Nuremberg; it fights a little better in temperate land and earns as well in the cold; it RUSTS in wet land and the jungle (10% a season, 5% at each sea crossing), and its Trade Posts earn more side by side. THE BROOD (green) is the creatures of its Queen in the Amazon; it CAN'T LIVE IN THE COLD (30% a season, and it can't hold cold land), it fights well in the jungle and the wetlands, its creatures hunt men well (+25% against the Crown, +5% against the Clockwork) but a tenth die in the ships' holds at each sea crossing, and its Swamps turn land wet.
+ja 王冠（紫）はローマを持ちます。温帯で少し強く、密林と砂漠を嫌います。教会が領地を鎮め、砦で兵を徴します。時計仕掛け（赤）はニュルンベルクを持ちます。温帯で少し強く、寒冷地でも同じく稼げますが、湿地と密林では錆びます（毎季10%、海路ごとに5%）。交易所は隣り合うと多く稼ぎます。巣群（緑）はアマゾンの女王の生き物たちです。寒冷地では生きられず（毎季30%、寒冷地は保持不可）、密林と湿地でよく戦い、その生き物は人間をよく狩ります（王冠に+25%、時計仕掛けに+5%）が、海路ごとに10分の1が船倉で死にます。その沼地は土地を湿地にします。
+
+> WINNING
+ja 勝利
+
+> A side whose capital is taken is out of the war (for the Brood: the Queen is dead). The war ends when one side is left, or (by the setup) when a side holds 8 of the 15 key regions (the diamonds; capitals are stars), and always at the last season: then the most land wins.
+ja 首都を奪われた陣営は脱落します（巣群の場合：女王の死）。戦争は1陣営だけが残ったとき、または（設定により）ある陣営が15の要衝（ひし形。首都は星）のうち8つを保持したときに終わり、必ず最終季で終わります：そのときは最大の領土を持つ陣営が勝ちます。
+
+> SAVING
+ja 保存
+
+> The war is saved at the end of every turn. SAVE & LEAVE goes back to your wars; CONTINUE there brings it back.
+ja 戦争は毎ターン終了時に保存されます。「保存して退出」で戦争一覧に戻り、そこで「続きから」を押すと再開します。
+
+> Free lands
+ja 自由な土地
+
+> Spring
+ja 春
+
+> Summer
+ja 夏
+
+> Winter
+ja 冬
+
+> %s is wounded and carried back to %s.
+ja %sが負傷し、%sへ運ばれました。
+
+> That army can't go there this turn.
+ja その軍は今ターン、そこへ行けません。
+
+> The army was lost at sea.
+ja 軍は海で失われました。
+
+> The armies join.
+ja 軍が合流しました。
+
+> %s wins at %s.
+ja %sが%sで勝利。
+
+> %s holds %s against %s.
+ja %sが%sを守り抜きました（相手：%s）。
+
+> %s's army falls back to %s.
+ja %sの軍が%sへ後退。
+
+> %s's army has nowhere to fall back to and is lost.
+ja %sの軍は後退先がなく、失われました。
+
+> %s has fallen: %s took %s.
+ja %sが陥落：%sが%sを奪いました。
+
+> %s wins the battle of %s.
+ja %sが%sの戦いに勝利。
+
+> %s holds %s in the battle against %s.
+ja %sが%sを守り抜きました（戦いの相手：%s）。
+
+> Not one of your buildings.
+ja 自分の建物ではありません。
+
+> You don't hold this region.
+ja この地域を支配していません。
+
+> This region already has a building.
+ja この地域にはすでに建物があります。
+
+> Something was built here this season.
+ja この地域では今季すでに建設しました。
+
+> No swamp grows here (too cold or too dry).
+ja ここには沼地が育ちません（寒すぎるか乾きすぎ）。
+
+> An enemy army stands here.
+ja 敵の軍がここにいます。
+
+> Not one of your regiments.
+ja 自分の連隊ではありません。
+
+> Armies are raised only at your capital and your %s.
+ja 軍は首都と%sでしか徴兵できません。
+
+> Cold: the army at %s loses %d%% of its creatures.
+ja 寒さ：%sの軍が生き物の%d%%を失いました。
+
+> %s is back and leads the army at %s.
+ja %sが復帰し、%sの軍を率います。
+
+> %s rises against %s and is free again.
+ja %sが%sに反旗を翻し、再び独立しました。
+
+> A plague year: every army in the jungle or the wetlands loses a tenth.
+ja 疫病の年：密林と湿地のすべての軍が10分の1を失います。
+
+> A council meets in Rome: the Crown's lands grow calmer this season.
+ja ローマで公会議：今季、王冠の領地は穏やかになります。
+
+> A council meets in Rome, but Rome is not the Crown's: nothing comes of it.
+ja ローマで公会議が開かれましたが、ローマは王冠のものではありません：何も起きません。
+
+> A season of storms: sea crossings meet storms three times as often.
+ja 嵐の季節：海路で嵐に遭う確率が3倍になります。
+
+> A good harvest: every side gets 100 gold.
+ja 豊作：各陣営が100金を得ます。
+
+> %s begins.
+ja %sが始まります。
+
+> The war is over: no one is left.
+ja 戦争終結：誰も残りませんでした。
+
+> SAVE & LEAVE
+ja 保存して退出
+
+> AUTO-RESOLVE
+ja 自動決着
+
+> FIGHT IT
+ja 自分で戦う
+
+> LOOK AT THE MAP
+ja 地図を見る
+
+> BACK TO THE WARS
+ja 戦争一覧へ
+
+> Delete this war for good?
+ja この戦争を完全に削除しますか？
+
+> capital Rome; forts, churches, markets
+ja 首都ローマ。砦、教会、市場
+
+> capital Nuremberg; works and trade posts; rusts in the wet
+ja 首都ニュルンベルク。工房と交易所。湿地で錆びる
+
+> its Queen in the Amazon; nests and swamps; can't live in the cold
+ja アマゾンの女王。巣と沼地。寒さでは生きられない
+
+> LOG
+ja 記録
+
+> temperate
+ja 温帯
+
+> cold
+ja 寒冷
+
+> wet
+ja 湿地
+
+> jungle
+ja 密林
+
+> desert
+ja 砂漠
+
+> No one
+ja なし
+
+> no one
+ja なし
+
+> Naples
+ja ナポリ
+
+> Milan
+ja ミラノ
+
+> Low Countries
+ja 低地諸国
+
+> Rhineland
+ja ラインラント
+
+> Saxony
+ja ザクセン
+
+> Vienna
+ja ウィーン
+
+> Hungary
+ja ハンガリー
+
+> Poland
+ja ポーランド
+
+> Muscovy
+ja モスクワ大公国
+
+> Scandinavia
+ja スカンディナヴィア
+
+> London
+ja ロンドン
+
+> Scotland
+ja スコットランド
+
+> Lisbon
+ja リスボン
+
+> Castile
+ja カスティーリャ
+
+> Andalusia
+ja アンダルシア
+
+> Constantinople
+ja コンスタンティノープル
+
+> Morocco
+ja モロッコ
+
+> Egypt
+ja エジプト
+
+> Sahara
+ja サハラ
+
+> Guinea
+ja ギニア
+
+> Kongo
+ja コンゴ
+
+> Luanda
+ja ルアンダ
+
+> Ethiopia
+ja エチオピア
+
+> Mozambique
+ja モザンビーク
+
+> The Cape
+ja 喜望峰
+
+> Arabia
+ja アラビア
+
+> Persia
+ja ペルシア
+
+> Goa
+ja ゴア
+
+> Bengal
+ja ベンガル
+
+> Malacca
+ja マラッカ
+
+> Canton
+ja 広東
+
+> Manila
+ja マニラ
+
+> Nagasaki
+ja 長崎
+
+> Siberia
+ja シベリア
+
+> Tartary
+ja タタール
+
+> New Holland
+ja ニューホランド
+
+> Quebec
+ja ケベック
+
+> New England
+ja ニューイングランド
+
+> Ohio
+ja オハイオ
+
+> Louisiana
+ja ルイジアナ
+
+> Great Plains
+ja 大平原
+
+> New Spain
+ja ヌエバ・エスパーニャ
+
+> California
+ja カリフォルニア
+
+> Caribbean
+ja カリブ
+
+> New Granada
+ja ヌエバ・グラナダ
+
+> Peru
+ja ペルー
+
+> The Amazon
+ja アマゾン
+
+> Pará
+ja パラー
+
+> Bahia
+ja バイーア
+
+> Minas Gerais
+ja ミナスジェライス
+
+> Rio de Janeiro
+ja リオデジャネイロ
+
+> Mato Grosso
+ja マット・グロッソ
+
+> The Plate
+ja ラ・プラタ
+
+> Patagonia
+ja パタゴニア
+
+> CALL IT OFF
+ja 中止
+
+> RETREAT
+ja 撤退
+
+> CALL IT OFF: your army turns back and stays in %s; nothing is lost, but its march this season is spent.
+ja 中止：軍は引き返して%sに留まります。何も失いませんが、今季の進軍は消費されます。
+
+> RETREAT: your army falls back to %s and loses %d%% of its men to the rear guard; %s is given up to %s.
+ja 撤退：軍は%sへ後退し、殿（しんがり）で兵の%d%%を失います。%sは%sに明け渡されます。
+
+> %s calls off the attack on %s.
+ja %sが%sへの攻撃を中止しました。
+
+> %s's army retreats from %s to %s; %s takes %s.
+ja %sの軍が%sから%sへ撤退。%sが%sを奪いました。
+
+> There is no army here to take away.
+ja ここに退かせる軍はいません。
+
+> A capital is never given up: its army must stand and fight.
+ja 首都は決して明け渡せません：その軍は踏みとどまって戦わねばなりません。
+
+> NO WAY OUT: no region of your side next door is free of the enemy. Your army must fight.
+ja 退路なし：隣に敵のいない自陣営の地域がありません。軍は戦うしかありません。
+
+> A WAY OUT
+ja 退路
+
+> The battle question shows your odds. Attacking, CALL IT OFF turns your army back: it stays where it was and loses nothing, but its march this season is spent. Defending, RETREAT takes your army to the safest region of yours next door, losing a tenth of its men, and gives the region up. A capital is never given up, and with no free region of yours next door there is no way out. A march into a region with no army in it asks first only when you would probably lose. The computers retreat and call off too when it is hopeless.
+ja 戦いの確認画面に勝算が表示されます。攻撃時は「中止」で軍を引き返させられます：元の場所に留まり何も失いませんが、今季の進軍は消費されます。防御時は「撤退」で軍を隣の最も安全な自分の地域へ下げ、兵の10分の1を失い、地域を明け渡します。首都は決して明け渡せず、隣に空いた自分の地域がなければ退路はありません。軍のいない地域への進軍は、負けそうなときだけ確認が出ます。コンピューターも望みがないときは撤退や中止をします。
+
+> %s attacks %s, held by its free militia.
+ja %sが%sを攻撃（守るのは自由民兵）。

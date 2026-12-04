@@ -1,0 +1,19 @@
+# Japanese for tools/i18n/52_crown_siege.txt (see docs/more_languages.md)
+
+> Siege push
+ja 攻城前進
+
+> How this computer player plays. Air rush and Extreme rush are Brood only, Springer timing is Clockwork only, Siege push is Crown only (others play Balanced).
+ja このコンピューターの戦い方。空中ラッシュと極端ラッシュは巣群専用、跳躍兵タイミングは時計仕掛け専用、攻城前進は王冠専用です（他の陣営は均衡になります）。
+
+> %s's siege push goes out: %s supply, %s guns behind a line of Musketeers.
+ja %sの攻城前進が出撃：補給%s、マスケット兵の戦列の後ろに砲%s門。
+
+> %s's line stands and its guns unlimber behind it, against the enemy's %s.
+ja %sの戦列が踏みとどまり、その後ろで砲が展開する。相手は敵の%s。
+
+> %s's siege push falls back: the guns limber and go home first.
+ja %sの攻城前進が後退：砲を牽引してまず帰還させる。
+
+> %s holds its siege push back: the enemy army it knows is bigger.
+ja %sが攻城前進を控える：把握している敵軍のほうが大きい。

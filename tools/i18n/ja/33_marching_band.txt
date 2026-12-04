@@ -1,0 +1,136 @@
+# Japanese for tools/i18n/33_marching_band.txt (see docs/more_languages.md)
+
+> MARCHING BAND (experiment)
+ja 軍楽隊（実験）
+
+> Marching Band
+ja 軍楽隊
+
+> The bandmaster, unarmed, and the musicians you add to him (a drummer, a piper, a fifer). Every instrument plays a small buff to your soldiers within 5 tiles; its SOLO gives the full buff for a few seconds. One band per player. Fragile: kill it and the music stops.
+ja 非武装の楽隊長と、あなたが加える奏者（鼓手、バグパイプ奏者、笛手）。各楽器が5マス以内の兵士に小さな強化を奏で、ソロでは数秒間フルの強化を与えます。プレイヤーごとに1隊。脆く、倒されると音楽は止まります。
+
+> Marching Band (experiment): drums (speed), pipes (melee damage) and fife (reload). Each instrument plays a small buff within 5 tiles; its SOLO a big one for 8 s. One per player; unarmed and fragile.
+ja 軍楽隊（実験）：太鼓（速度）、バグパイプ（近接攻撃力）、笛（装填）。各楽器が5マス以内に小さな強化を奏で、ソロでは8秒間大きな強化。プレイヤーごとに1隊。非武装で脆い。
+
+> Drummer
+ja 鼓手
+
+> Piper
+ja バグパイプ奏者
+
+> Fifer
+ja 笛手
+
+> drummer
+ja 鼓手
+
+> piper
+ja バグパイプ奏者
+
+> fifer
+ja 笛手
+
+> Drums
+ja 太鼓
+
+> Pipes
+ja バグパイプ
+
+> Fife
+ja 笛
+
+> drums
+ja 太鼓
+
+> pipes
+ja バグパイプ
+
+> fife
+ja 笛
+
+> movement speed
+ja 移動速度
+
+> melee damage
+ja 近接攻撃力
+
+> reload speed
+ja 装填速度
+
+> Add a drummer
+ja 鼓手を加える
+
+> Add a piper
+ja バグパイプ奏者を加える
+
+> Add a fifer
+ja 笛手を加える
+
+> Drum solo
+ja 太鼓ソロ
+
+> Pipe solo
+ja バグパイプソロ
+
+> Fife solo
+ja 笛ソロ
+
+> ADD DRUMMER
+ja 鼓手追加
+
+> ADD PIPER
+ja パイプ追加
+
+> ADD FIFER
+ja 笛手追加
+
+> DRUMS SOLO
+ja 太鼓ソロ
+
+> PIPES SOLO
+ja パイプソロ
+
+> FIFE SOLO
+ja 笛ソロ
+
+> + %s
+ja + %s
+
+> The band already has a %s.
+ja 楽隊にはすでに%sがいます。
+
+> The band is taking on a musician already.
+ja 楽隊はすでに奏者を迎えている最中です。
+
+> No %s in the band yet.
+ja 楽隊にはまだ%sがいません。
+
+> The band is already playing a solo.
+ja 楽隊はすでにソロを演奏中です。
+
+> The %s can solo again in %d s.
+ja %sは%d秒後に再びソロできます。
+
+> The marching band is an experiment: switch it on in Settings.
+ja 軍楽隊は実験機能です：設定で有効にしてください。
+
+> Only one Marching Band per player.
+ja 軍楽隊はプレイヤーごとに1隊だけです。
+
+> The bandmaster alone: ADD a drummer, a piper or a fifer.
+ja 楽隊長のみ：鼓手、バグパイプ奏者、笛手を加えてください。
+
+> Plays: %s · %d tiles
+ja 演奏：%s · %dマス
+
+> %s SOLO: %d s
+ja %sソロ：%d秒
+
+> a %s joins in %d s
+ja %sが%d秒後に加入
+
+> Takes on a %s (%d s): the band plays the %s from then on. As a secondary it gives %s +%d%% to your soldiers within %d tiles of the band; its SOLO gives +%d%% for %d s (then %d s before the next). The band gets %d more health.
+ja %sを迎えます（%d秒）：以後、楽隊は%sを演奏します。副演奏として楽隊の周囲の兵士に%s+%d%%（%dマス以内）。ソロでは+%d%%を%d秒間（次のソロまで%d秒）。楽隊の体力が%d増えます。
+
+> The %s leads for %d s: %s +%d%% to your soldiers within %d tiles of the band (the other instruments keep playing as secondaries). Then %d s before it can solo again; one solo at a time.
+ja %sが%d秒間リード：楽隊の周囲の兵士に%s+%d%%（%dマス以内。他の楽器は副演奏を続けます）。その後%d秒は再びソロできません。ソロは一度にひとつ。

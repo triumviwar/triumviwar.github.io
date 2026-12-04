@@ -1,0 +1,646 @@
+# Japanese for tools/i18n/83_tournament.txt (see docs/more_languages.md)
+
+> TOURNAMENTS
+ja トーナメント
+
+> Run a whole tournament inside the game: brackets, best-of series, map vetoes, faction rules, check-in, results reported by the games themselves, replays and spectators. Online, offline or between computer players.
+ja ゲーム内でトーナメントを丸ごと運営：ブラケット、複数戦の勝ち抜き、マップ拒否、陣営ルール、チェックイン、試合自体による結果報告、リプレイと観戦者。オンラインでも、オフラインでも、コンピューター同士でも。
+
+> MAKE A TOURNAMENT
+ja トーナメント作成
+
+> JOIN ONE
+ja 参加する
+
+> TOURNAMENT CODE
+ja トーナメントコード
+
+> YOUR NAME
+ja あなたの名前
+
+> Type the code the organiser gave you.
+ja 主催者から受け取ったコードを入力してください。
+
+> Type your name.
+ja 名前を入力してください。
+
+> Set the relay address on the ONLINE page first.
+ja 先にオンラインページで中継アドレスを設定してください。
+
+> PASTE A TOURNAMENT FILE CODE (TOUR1:...)
+ja トーナメントのファイルコードを貼り付け（TOUR1:...）
+
+> OPEN IT
+ja 開く
+
+> That is not a tournament code.
+ja トーナメントコードではありません。
+
+> YOUR TOURNAMENTS
+ja あなたのトーナメント
+
+> Delete this tournament?
+ja このトーナメントを削除しますか？
+
+> TOURNAMENTS YOU JOINED
+ja 参加したトーナメント
+
+> sign-up open
+ja 受付中
+
+> under way
+ja 進行中
+
+> over
+ja 終了
+
+> players
+ja プレイヤー
+
+> champion: %s
+ja 優勝：%s
+
+> My tournament
+ja マイトーナメント
+
+> NAME
+ja 名前
+
+> KIND
+ja 種類
+
+> FORMAT
+ja 形式
+
+> SERIES
+ja シリーズ
+
+> Best of 1
+ja 1本勝負
+
+> Best of 3
+ja 3本勝負
+
+> Best of 5
+ja 5本勝負
+
+> Best of 7
+ja 7本勝負
+
+> THE FINAL
+ja 決勝
+
+> MAPS
+ja マップ
+
+> NEXT MAP
+ja 次のマップ
+
+> The loser of a game picks the next map
+ja 試合の敗者が次のマップを選ぶ
+
+> SEEDING
+ja シード
+
+> By hand (the players' list order)
+ja 手動（プレイヤー一覧の順）
+
+> CHECK-IN
+ja チェックイン
+
+> Yes: only those who check in play
+ja あり：チェックインした人だけが出場
+
+> TIME LIMIT
+ja 制限時間
+
+> 15 minutes
+ja 15分
+
+> 20 minutes
+ja 20分
+
+> 30 minutes
+ja 30分
+
+> 2 groups
+ja 2グループ
+
+> 4 groups
+ja 4グループ
+
+> 8 groups
+ja 8グループ
+
+> OUT OF EACH GROUP
+ja 各グループの通過数
+
+> Top 1
+ja 上位1名
+
+> Top 2
+ja 上位2名
+
+> Top 4
+ja 上位4名
+
+> The time limit: at the bell, the side clearly ahead (its income earned plus twice its army, at least 10% more than the other's) wins the game; with no clear leader the game is played again (at most twice, then the higher score wins). Groups apply only to 'Groups, then playoffs'.
+ja 制限時間：時間切れの時点で明らかに優勢な側（稼いだ収入＋軍の2倍が相手より10%以上多い）が勝ちます。明確な優勢がなければ再試合です（最大2回、その後は得点の高い方の勝ち）。グループは「グループ戦の後プレーオフ」にのみ適用されます。
+
+> MAP POOL
+ja マッププール
+
+> MAKE IT
+ja 作成
+
+> Tournament
+ja トーナメント
+
+> Calling the desk...
+ja 受付に接続中...
+
+> Opening the desk...
+ja 受付を開設中...
+
+> The desk is open: players join with the code %s.
+ja 受付が開きました：プレイヤーはコード%sで参加します。
+
+> The desk closed (%s). It opens again in a few seconds.
+ja 受付が閉じました（%s）。数秒後に再開します。
+
+> The desk is busy, waiting a moment...
+ja 受付が混み合っています。少しお待ちください...
+
+> The desk is busy. Try again in a moment.
+ja 受付が混み合っています。少し後でもう一度お試しください。
+
+> The desk did not answer. Is the organiser's game open?
+ja 受付から応答がありません。主催者のゲームは開いていますか？
+
+> The tournament has already started.
+ja トーナメントはすでに始まっています。
+
+> The tournament is full.
+ja トーナメントは満員です。
+
+> That name is taken in this tournament.
+ja その名前はこのトーナメントで使われています。
+
+> You are not in this tournament.
+ja このトーナメントに参加していません。
+
+> No such match.
+ja その試合はありません。
+
+> That is not your match.
+ja あなたの試合ではありません。
+
+> Not your ban now, or not a map in the pool.
+ja 今はあなたの拒否の番ではないか、プールにないマップです。
+
+> Not your pick now.
+ja 今はあなたの選択の番ではありません。
+
+> That faction can't be played now.
+ja その陣営は今は選べません。
+
+> At least 2 players are needed.
+ja 少なくとも2人のプレイヤーが必要です。
+
+> At least 2 players are needed (checked in).
+ja 少なくとも2人のプレイヤーが必要です（チェックイン済み）。
+
+> Each group needs at least 2 players.
+ja 各グループに少なくとも2人が必要です。
+
+> The map pool is empty.
+ja マッププールが空です。
+
+> Best of %d
+ja %d本勝負
+
+> CODE %s
+ja コード %s
+
+> COPY CODE
+ja コードをコピー
+
+> YOUR MATCH: against %s  ›
+ja あなたの試合：対%s  ›
+
+> BRACKET
+ja ブラケット
+
+> STANDINGS
+ja 順位
+
+> SCHEDULE
+ja 日程
+
+> PLAYERS
+ja プレイヤー
+
+> RULES
+ja ルール
+
+> THE CHAMPION
+ja 優勝者
+
+> The bracket is drawn when the organiser starts the tournament. Until then players join on the PLAYERS tab.
+ja ブラケットは主催者がトーナメントを始めると組まれます。それまでプレイヤーは「プレイヤー」タブから参加します。
+
+> FIT
+ja 合わせる
+
+> PLAY EVERY GAME QUICKLY
+ja 全試合を高速で消化
+
+> WATCH THE NEXT GAME
+ja 次の試合を観戦
+
+> Nothing played yet.
+ja まだ試合はありません。
+
+> GROUP
+ja グループ
+
+> THE FACTIONS' GAMES
+ja 陣営別の成績
+
+> won
+ja 勝
+
+> lost
+ja 敗
+
+> WON
+ja 勝利
+
+> LOST
+ja 敗北
+
+> GAMES
+ja 試合
+
+> DIFF
+ja 差
+
+> BUCHHOLZ
+ja ブッフホルツ
+
+> FINAL PLACES
+ja 最終順位
+
+> KNOCKED OUT SO FAR
+ja これまでの敗退者
+
+> PLAY NOW
+ja 今すぐ対戦
+
+> WAITING FOR PLAYERS
+ja プレイヤー待ち
+
+> PLAYED
+ja 終了
+
+> a bye
+ja 不戦（bye）
+
+> DISPUTED
+ja 異議あり
+
+> PLAYERS (%d of %d)
+ja プレイヤー（%d／%d）
+
+> Players join from TOURNAMENTS > JOIN with the code %s and their name. Keep this page open (or the game running) while they join: your game is the tournament's desk.
+ja プレイヤーはトーナメント > 参加する から、コード%sと名前で参加します。参加中はこのページを開いたまま（またはゲームを起動したまま）にしてください：あなたのゲームがトーナメントの受付です。
+
+> person
+ja 人間
+
+> checked in
+ja チェックイン済み
+
+> not checked in
+ja 未チェックイン
+
+> left
+ja 離脱
+
+> CHECK IN
+ja チェックイン
+
+> Drop %s? Their matches still to play are lost by walkover.
+ja %sを外しますか？残りの試合は不戦敗になります。
+
+> START THE TOURNAMENT
+ja トーナメント開始
+
+> LEAVE THE TOURNAMENT
+ja トーナメントから離脱
+
+> ADD A PLAYER
+ja プレイヤーを追加
+
+> ADD
+ja 追加
+
+> ADD MYSELF
+ja 自分を追加
+
+> ADD A COMPUTER
+ja コンピューターを追加
+
+> FILL WITH A FIELD OF 16
+ja 16人で埋める
+
+> Format
+ja 形式
+
+> Series
+ja シリーズ
+
+> the final best of %d
+ja 決勝は%d本勝負
+
+> Maps
+ja マップ
+
+> the loser picks the next map
+ja 敗者が次のマップを選ぶ
+
+> Map pool
+ja マッププール
+
+> Factions
+ja 陣営
+
+> Seeding
+ja シード
+
+> By hand
+ja 手動
+
+> Check-in
+ja チェックイン
+
+> Time limit
+ja 制限時間
+
+> %d minutes
+ja %d分
+
+> KEEP IT SAFE
+ja 大切に保管
+
+> The tournament is saved on this device after every change. Its file code below holds all of it: paste it on TOURNAMENTS to open it again on another device (a new organiser), or keep it as a record.
+ja トーナメントは変更のたびにこの端末に保存されます。下のファイルコードにすべてが入っています：トーナメントの画面に貼り付ければ別の端末で再び開けます（新しい主催者）。記録として保管することもできます。
+
+> COPY THE FILE CODE
+ja ファイルコードをコピー
+
+> WHAT HAPPENED
+ja 出来事
+
+> winner: %s
+ja 勝者：%s
+
+> DISPUTE: 
+ja 異議：
+
+> %s reported the game; waiting for the other player (or the organiser).
+ja %sが試合結果を報告しました。相手プレイヤー（または主催者）を待っています。
+
+> Banned: %s
+ja 拒否：%s
+
+> at the time limit
+ja 時間切れ
+
+> walkover
+ja 不戦勝
+
+> set by the organiser
+ja 主催者が設定
+
+> Game %d
+ja 第%d試合
+
+> (replay on a player's device)
+ja （リプレイはプレイヤーの端末に）
+
+> Waiting for the matches before it.
+ja 前の試合を待っています。
+
+> GAME %d
+ja 第%d試合
+
+> %s bans a map.
+ja %sがマップを1つ拒否します。
+
+> %s picks the map.
+ja %sがマップを選びます。
+
+> Map: %s
+ja マップ：%s
+
+> %s: choose your faction for this game.
+ja %s：この試合の陣営を選んでください。
+
+> Waiting for %s to choose a faction (they see it on their own screen).
+ja %sの陣営選択を待っています（本人の画面に表示されます）。
+
+> WATCH THIS GAME
+ja この試合を観戦
+
+> PLAY IT QUICKLY
+ja 高速で消化
+
+> Play the game on your own devices (a skirmish or a friendly room), then enter who won.
+ja 自分たちの端末で試合をして（スカーミッシュかフレンドルーム）、勝者を入力してください。
+
+> %s WON THIS GAME
+ja この試合の勝者：%s
+
+> PLAY YOUR MATCH
+ja 自分の試合をプレイ
+
+> You host the room %s: your opponent joins it from here.
+ja あなたがルーム%sのホストです：相手はここから参加します。
+
+> Your opponent hosts the room %s: you join it from here (wait until they are in it).
+ja 相手がルーム%sのホストです：ここから参加してください（相手が入るまで待ちます）。
+
+> I WON THIS GAME
+ja この試合に勝った
+
+> I LOST THIS GAME
+ja この試合に負けた
+
+> ORGANISER
+ja 主催者
+
+> ACCEPT THE REPORT
+ja 報告を承認
+
+> SET %d-%d
+ja %d-%dに設定
+
+> Set %s %d-%d %s?
+ja %s %d-%d %sに設定しますか？
+
+> SET
+ja 設定
+
+> A result can't be changed once a match after it has been played.
+ja 後続の試合が行われた後は結果を変更できません。
+
+> WALKOVER TO %s
+ja %sの不戦勝
+
+> No clear leader at the time limit: the game is played again.
+ja 時間切れで明確な優勢なし：再試合になります。
+
+> Your result was sent to the organiser.
+ja 結果を主催者に送りました。
+
+> The game was left before its end: no result was recorded.
+ja 試合が途中で放棄されました：結果は記録されていません。
+
+> STOP AFTER THIS GAME
+ja この試合で止める
+
+> PLAYING A TOURNAMENT GAME QUICKLY
+ja トーナメント試合を高速で消化中
+
+> game time
+ja ゲーム内時間
+
+> CHAMPION
+ja 優勝
+
+> THE BRACKET
+ja ブラケット
+
+> UPPER BRACKET
+ja 勝者側
+
+> LOWER BRACKET
+ja 敗者側
+
+> GRAND FINAL
+ja グランドファイナル
+
+> PLAYOFFS
+ja プレーオフ
+
+> Round %d
+ja 第%dラウンド
+
+> The bracket is drawn when the tournament starts.
+ja ブラケットはトーナメント開始時に組まれます。
+
+> not needed
+ja 不要
+
+> Single elimination
+ja シングルエリミネーション
+
+> Double elimination
+ja ダブルエリミネーション
+
+> Round robin
+ja 総当たり
+
+> Swiss
+ja スイス式
+
+> Groups, then playoffs
+ja グループ戦の後プレーオフ
+
+> Free: pick before every game
+ja 自由：毎試合前に選ぶ
+
+> Locked for a series
+ja シリーズ中は固定
+
+> Locked for the whole tournament
+ja トーナメント中ずっと固定
+
+> Each faction once in a series
+ja シリーズ中、各陣営1回ずつ
+
+> Random from the pool
+ja プールからランダム
+
+> Each player bans one, then random
+ja 各自1つ拒否、その後ランダム
+
+> Each player bans one, the higher seed picks game 1
+ja 各自1つ拒否、上位シードが第1試合を選ぶ
+
+> Online (players join by code)
+ja オンライン（コードで参加）
+
+> Offline / LAN (results by hand)
+ja オフライン／LAN（結果は手入力）
+
+> All computer players
+ja 全員コンピューター
+
+> Upper round %d
+ja 勝者側 第%dラウンド
+
+> Upper final
+ja 勝者側決勝
+
+> Lower round %d
+ja 敗者側 第%dラウンド
+
+> Lower final
+ja 敗者側決勝
+
+> Grand final
+ja グランドファイナル
+
+> Grand final (reset)
+ja グランドファイナル（リセット）
+
+> Playoff round %d
+ja プレーオフ 第%dラウンド
+
+> Swiss round %d
+ja スイス式 第%dラウンド
+
+> Group %s, round %d
+ja グループ%s、第%dラウンド
+
+> Final
+ja 決勝
+
+> Semi-finals
+ja 準決勝
+
+> Quarter-finals
+ja 準々決勝
+
+> The organiser plays version %s: both need the same version.
+ja 主催者のバージョンは%sです：双方が同じバージョンである必要があります。
+
+> No
+ja いいえ
+
+> None
+ja なし
+
+> Yes
+ja はい
+
+> Nobody is out yet.
+ja まだ誰も敗退していません。
+
+> TOURNAMENT MATCH: the map and the factions come from the bracket; the result goes to the organiser when the game ends.
+ja トーナメント試合：マップと陣営はブラケットで決まり、試合終了時に結果が主催者へ送られます。
+
+> COPY LAST GAME'S LOG
+ja 前の試合のログをコピー

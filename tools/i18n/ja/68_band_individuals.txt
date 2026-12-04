@@ -1,0 +1,112 @@
+# Japanese for tools/i18n/68_band_individuals.txt (see docs/more_languages.md)
+
+> A Drummer: an unarmed musician. His drum always gives your soldiers within 5 tiles +5% movement speed, and his DRUM SOLO +30% for 8 s (then 45 s before he can solo again). With a Fifer and a Piper standing close (each within the others' rings) they make a BAND: +8% each, solos +40% for 10 s, but three men in one spot. Two drummers' rings don't add up.
+ja 鼓手：非武装の楽士。太鼓は常に5マス以内の兵士の移動速度を+5%し、太鼓のソロは8秒間+30%（その後45秒間はソロ不可）。笛手とバグパイプ奏者が近くに立つと（互いの範囲内に）軍楽隊になります：それぞれ+8%、ソロは10秒間+40%。ただし3人が一か所にまとまります。2人の鼓手の範囲は重なりません。
+
+> A Fifer: an unarmed musician. His fife always gives your soldiers within 5 tiles +5% reload speed (muskets, pistols, cannons, mortars), and his FIFE SOLO +30% for 8 s. With a Drummer and a Piper standing close they make a BAND: +8% each, solos +40% for 10 s. Alone beside a lone musician of another instrument he plays out of step: where their rings meet, only the stronger buff counts.
+ja 笛手：非武装の楽士。笛は常に5マス以内の兵士の装填速度を+5%し（マスケット、拳銃、大砲、臼砲）、笛のソロは8秒間+30%。鼓手とバグパイプ奏者が近くに立つと軍楽隊になります：それぞれ+8%、ソロは10秒間+40%。別の楽器の単独の楽士と並ぶと調子が合わず、範囲が重なる所では強い方の効果だけが有効です。
+
+> A Piper: an unarmed musician. His bagpipes always give your soldiers within 5 tiles +5% melee damage (bayonets, sabres), and his PIPES SOLO +30% for 8 s. With a Drummer and a Fifer standing close they make a BAND: +8% each, solos +40% for 10 s. Alone beside a lone musician of another instrument he plays out of step: where their rings meet, only the stronger buff counts.
+ja バグパイプ奏者：非武装の楽士。バグパイプは常に5マス以内の兵士の近接ダメージを+5%し（銃剣、サーベル）、バグパイプのソロは8秒間+30%。鼓手と笛手が近くに立つと軍楽隊になります：それぞれ+8%、ソロは10秒間+40%。別の楽器の単独の楽士と並ぶと調子が合わず、範囲が重なる所では強い方の効果だけが有効です。
+
+> Drummer: +5% movement speed to soldiers within 5 tiles; DRUM SOLO +30% for 8 s. With a Fifer and a Piper close by: a BAND (+8%, solos +40%). Unarmed.
+ja 鼓手：5マス以内の兵士の移動速度+5%。太鼓のソロ8秒間+30%。笛手とバグパイプ奏者が近くにいれば軍楽隊（+8%、ソロ+40%）。非武装。
+
+> Fifer: +5% reload speed to soldiers within 5 tiles; FIFE SOLO +30% for 8 s. With a Drummer and a Piper close by: a BAND (+8%, solos +40%). Unarmed.
+ja 笛手：5マス以内の兵士の装填速度+5%。笛のソロ8秒間+30%。鼓手とバグパイプ奏者が近くにいれば軍楽隊（+8%、ソロ+40%）。非武装。
+
+> Piper: +5% melee damage to soldiers within 5 tiles; PIPES SOLO +30% for 8 s. With a Drummer and a Fifer close by: a BAND (+8%, solos +40%). Unarmed.
+ja バグパイプ奏者：5マス以内の兵士の近接ダメージ+5%。バグパイプのソロ8秒間+30%。鼓手と笛手が近くにいれば軍楽隊（+8%、ソロ+40%）。非武装。
+
+> The drum: +5% speed nearby; with a Fifer and a Piper, a band.
+ja 太鼓：近くの速度+5%。笛手とバグパイプ奏者とで軍楽隊。
+
+> The fife: +5% reload nearby; with a Drummer and a Piper, a band.
+ja 笛：近くの装填+5%。鼓手とバグパイプ奏者とで軍楽隊。
+
+> The pipes: +5% melee nearby; with a Drummer and a Fifer, a band.
+ja バグパイプ：近くの近接+5%。鼓手と笛手とで軍楽隊。
+
+> The Marching Band (Armoury, needs a Barracks): three unarmed musicians, each trained on his own: the Drummer (movement speed), the Fifer (reload: muskets, pistols, cannons, mortars; not a man out of shots) and the Piper (melee damage). Each always gives your soldiers and guns within 5 tiles of him +5%, and his SOLO +30% for 8 s, then 45 s before he can solo again (a plain SOLO press: one musician; Ctrl: every selected one). The same instrument never adds up: under two drummers a soldier gets one drum. A Drummer, a Fifer and a Piper standing within each other's rings make a BAND: one gold ring round the three, +8% each and solos +40% for 10 s, one solo at a time, and they march side by side; SELECT BAND picks all three. Lone musicians of different instruments whose rings overlap play out of step: there only the stronger buff counts. Buffed soldiers show an icon and the percentage over their heads (Settings > BAND BUFF MARKS). Kill the musicians and the music stops.
+ja 軍楽隊（武器庫、兵舎が必要）：それぞれ個別に訓練する3人の非武装の楽士：鼓手（移動速度）、笛手（装填：マスケット、拳銃、大砲、臼砲。弾切れの兵には効きません）、バグパイプ奏者（近接ダメージ）。各自が常に5マス以内の兵士と砲に+5%を与え、ソロは8秒間+30%、その後45秒間はソロ不可（「ソロ」を押すと1人、Ctrlで選択中の全員）。同じ楽器は重なりません：鼓手2人の下でも兵士が得る太鼓は1つです。鼓手・笛手・バグパイプ奏者が互いの範囲内に立つと軍楽隊になります：3人を囲む金色の輪、それぞれ+8%、ソロは10秒間+40%、ソロは同時に1つだけで、3人は並んで行進します。「隊を選択」で3人をまとめて選べます。範囲が重なる別の楽器の単独の楽士は調子が合わず、そこでは強い方の効果だけが有効です。強化された兵士は頭上にアイコンと割合を表示します（設定 > 軍楽隊の強化表示）。楽士を倒せば音楽は止まります。
+
+> BAND!
+ja 軍楽隊！
+
+> BAND
+ja 軍楽隊
+
+> out of step
+ja 調子外れ
+
+> %s, band
+ja %s、軍楽隊
+
+> %s SOLO
+ja %sのソロ
+
+> %s (out of step: not counted)
+ja %s（調子外れ：無効）
+
+> speed
+ja 速度
+
+> melee
+ja 近接
+
+> reload
+ja 装填
+
+> A musician on his own plays +%d%% %s in his ring. A Drummer, a Fifer and a Piper standing together make a BAND: stronger (+%d%%, solos +%d%%) but in one spot.
+ja 単独の楽士は範囲内に+%d%% %sを与えます。鼓手・笛手・バグパイプ奏者が一緒に立つと軍楽隊になります：より強力（+%d%%、ソロ+%d%%）ですが一か所にまとまります。
+
+> Plays: %s
+ja 演奏：%s
+
+> In a BAND: +%d%% %s (solo +%d%%) · in step · %d tiles
+ja 軍楽隊：+%d%% %s（ソロ+%d%%） · 調子が合う · %dマス
+
+> Alone: +%d%% %s (solo +%d%%) · %d tiles
+ja 単独：+%d%% %s（ソロ+%d%%） · %dマス
+
+> OUT OF STEP with another musician: only the stronger buff counts where their rings meet
+ja 他の楽士と調子外れ：範囲が重なる所では強い方の効果だけが有効
+
+> SOLO: %d s
+ja ソロ：%d秒
+
+> solo again in %d s
+ja %d秒後に再びソロ可能
+
+> One %s plays his solo (Ctrl: every selected %s): %s +%d%% to your soldiers in his ring (%d tiles) for %d s; in a BAND +%d%% for %d s. Then %d s before he can solo again; one solo at a time in a band.
+ja %sが1人ソロを演奏します（Ctrl：選択中の%s全員）：%s +%d%%（範囲%dマス内の兵士に%d秒間）。軍楽隊では+%d%%を%d秒間。その後%d秒間はソロ不可。1隊でソロは同時に1つだけ。
+
+> Select the band
+ja 軍楽隊を選択
+
+> Selects the whole band (its Drummer, Fifer and Piper) of each selected musician, so you can order the three as one. A band forms by itself when a Drummer, a Fifer and a Piper stand within each other's rings.
+ja 選択中の各楽士の軍楽隊全体（鼓手、笛手、バグパイプ奏者）を選択し、3人に一度に命令できます。鼓手・笛手・バグパイプ奏者が互いの範囲内に立つと、軍楽隊は自然に結成されます。
+
+> Not in a band: stand a Drummer, a Fifer and a Piper together (each within the others' rings).
+ja 軍楽隊に入っていません：鼓手・笛手・バグパイプ奏者を一緒に立たせてください（互いの範囲内に）。
+
+> SELECT BAND
+ja 隊を選択
+
+> BAND BUFF MARKS
+ja 軍楽隊の強化表示
+
+> SELECTED
+ja 選択中
+
+> The %s is playing his solo.
+ja %sがソロを演奏中です。
+
+> FIFE SOLO
+ja 笛ソロ
+
+> PIPES SOLO
+ja パイプソロ
+
+> Band
+ja 軍楽隊

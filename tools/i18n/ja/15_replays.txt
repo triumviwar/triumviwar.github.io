@@ -1,0 +1,151 @@
+# Japanese for tools/i18n/15_replays.txt (see docs/more_languages.md)
+
+> REPLAYS
+ja リプレイ
+
+> REPLAYS KEPT
+ja リプレイ保存数
+
+> NEWEST %d
+ja 最新%d件
+
+> Every match you play is recorded: skirmish and online (online, each player gets the host's whole replay at the end). A replay is not a video: move the camera, select units, switch the fog, and change the speed. The newest replays are kept (Settings > REPLAYS KEPT); KEEP one to keep it for good.
+ja プレイした試合はすべて記録されます：スカーミッシュもオンラインも（オンラインでは試合後に各プレイヤーがホストの完全なリプレイを受け取ります）。リプレイは動画ではありません：カメラを動かし、ユニットを選び、霧を切り替え、速度を変えられます。最新のリプレイが残ります（設定 > リプレイ保存数）。「保存」すればずっと残ります。
+
+> IMPORT
+ja 読み込み
+
+> OPEN FOLDER
+ja フォルダを開く
+
+> No replays yet: play a match.
+ja リプレイはまだありません：試合をプレイしてください。
+
+> WATCHED
+ja 視聴済み
+
+> UNFINISHED
+ja 未完了
+
+> LEFT EARLY
+ja 途中退出
+
+> YOUR VIEW ONLY
+ja 自分の視点のみ
+
+> KEPT
+ja 保存済み
+
+> KEEP
+ja 保存
+
+> UNKEEP
+ja 保存解除
+
+> EXPORT
+ja 書き出し
+
+> SURE?
+ja 本当に？
+
+> %s is downloading.
+ja %sをダウンロード中です。
+
+> This phone has no file picker here. The replay is in the game's own folder: %s
+ja この端末にはファイル選択がありません。リプレイはゲームのフォルダにあります：%s
+
+> Could not write %s.
+ja %sを書き込めませんでした。
+
+> Saved as %s.
+ja %sとして保存しました。
+
+> This phone has no file picker here: put the .hfr file in the game's replays folder.
+ja この端末にはファイル選択がありません：.hfrファイルをゲームのreplaysフォルダに入れてください。
+
+> That file is not a replay of this game.
+ja このゲームのリプレイファイルではありません。
+
+> Replay imported.
+ja リプレイを読み込みました。
+
+> Can't play it: %s
+ja 再生できません：%s
+
+> This replay file is damaged or empty.
+ja リプレイファイルが壊れているか空です。
+
+> Its map (%s) is not in this version of the game.
+ja そのマップ（%s）はこのバージョンのゲームにありません。
+
+> A faction in it is not in this version of the game.
+ja 含まれる陣営がこのバージョンのゲームにありません。
+
+> Recorded on v%s: some things may look different.
+ja v%sで記録：見た目が異なる部分があるかもしれません。
+
+> income %d/min · army %d · %d workers
+ja 収入 %d/分 · 軍 %d · 労働ユニット%d
+
+> QUIT
+ja 終了
+
+> FOG: ALL
+ja 霧：全体
+
+> FOG: P%d
+ja 霧：P%d
+
+> CAMERA: P%d
+ja カメラ：P%d
+
+> CAMERA: FREE
+ja カメラ：自由
+
+> Your view only: what your side saw.
+ja 自分の視点のみ：自陣営が見たもの。
+
+> The end: %s.
+ja 終了：%s。
+
+> %s wins
+ja %sの勝利
+
+> no winner
+ja 勝者なし
+
+> WATCH REPLAY
+ja リプレイを見る
+
+> Replay saved: the whole match, every side.
+ja リプレイを保存しました：試合全体、全陣営。
+
+> Your view is saved. The host's whole replay is coming: %d%%
+ja 自分の視点を保存しました。ホストの完全なリプレイを受信中：%d%%
+
+> Replay saved (your view only). The host's whole replay comes in a moment.
+ja リプレイを保存しました（自分の視点のみ）。ホストの完全なリプレイがまもなく届きます。
+
+> Replay saved. Sending it to your friend: %d%%
+ja リプレイを保存しました。フレンドに送信中：%d%%
+
+> Replay saved, and sent to your friend.
+ja リプレイを保存し、フレンドに送りました。
+
+> Replay saved.
+ja リプレイを保存しました。
+
+> Every match is recorded: a skirmish, a match you watch, and online. A replay is not a video: it keeps what was on the map a few times a second, so you can move the camera anywhere, select units and buildings to read their health and orders, look through any player's fog, and watch at any speed.
+ja 試合はすべて記録されます：スカーミッシュ、観戦した試合、オンライン。リプレイは動画ではありません：マップ上の状態を1秒に数回記録するので、カメラをどこへでも動かし、ユニットや建物を選んで体力や命令を確かめ、どのプレイヤーの霧からでも眺め、好きな速度で見られます。
+
+> Online, the host's game records every side. When the match ends the host sends the whole replay to each friend; until it arrives (or if you leave early) you keep your own, marked YOUR VIEW ONLY: what your side saw.
+ja オンラインでは、ホストのゲームが全陣営を記録します。試合が終わるとホストが各フレンドに完全なリプレイを送ります。届くまで（または途中退出した場合）は、自分の視点のリプレイが「自分の視点のみ」として残ります：自陣営が見たものです。
+
+> REPLAYS on the main menu lists them, newest first: WATCH, KEEP (kept ones are never deleted), EXPORT (a file to send or keep), DELETE, and IMPORT for a file a friend sent you. The newest 30 that are not kept stay; Settings > REPLAYS KEPT changes the number.
+ja メインメニューの「リプレイ」に新しい順で並びます：見る、保存（保存したものは削除されません）、書き出し（送ったり残したりするファイル）、削除、そしてフレンドから届いたファイルの読み込み。保存していないものは最新30件が残ります。設定 > リプレイ保存数で数を変えられます。
+
+> WATCHING: play and pause, half speed to 8x, and the timeline to jump to any moment. FOG switches between everything and one player's view; CAMERA follows the camera of the player who recorded it. Select anything to see its card. On a computer: Space pauses, + and - change the speed, Home goes back to the start. A replay from another version of the game still plays, but some things may look different.
+ja 視聴中：再生と一時停止、半分から8倍までの速度、タイムラインで好きな場面へ移動。「霧」で全体と各プレイヤーの視点を切り替え、「カメラ」で記録したプレイヤーのカメラを追います。何でも選べば情報カードが出ます。パソコンでは：Spaceで一時停止、+と-で速度変更、Homeで最初に戻ります。別バージョンのリプレイも再生できますが、見た目が異なる部分があるかもしれません。
+
+> P%d %s is out.
+ja P%d %sが脱落しました。

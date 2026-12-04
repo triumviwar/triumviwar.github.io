@@ -1,0 +1,31 @@
+# Japanese for tools/i18n/36_gear_pick.txt (see docs/more_languages.md)
+
+> BIG GEAR: +%d cogs, +%d s to build, a wider ring.
+ja 大歯車：歯車+%d、建設+%d秒、より広い輪。
+
+> SMALL GEAR: its own price, a smaller ring.
+ja 小歯車：通常の価格、より小さな輪。
+
+> Big gear (press for small)
+ja 大歯車（押すと小）
+
+> Small gear (press for big)
+ja 小歯車（押すと大）
+
+> Pick the ring it is built on, now and only now: it can't be changed later.
+ja 建てる輪を選んでください。選べるのは今だけで、あとから変更できません。
+
+> Big gear: a wider ring that reaches farther.
+ja 大歯車：より遠くまで届く広い輪。
+
+> The big ring costs %d cogs more, takes %d s longer to build and needs more room: it may not cut into another ring.
+ja 大きな輪は歯車が%d多くかかり、建設に%d秒長くかかり、より広い場所が必要です：他の輪に食い込めません。
+
+> Small: %d cogs, %d s  ·  Big: %d cogs, %d s
+ja 小：歯車%d、%d秒  ·  大：歯車%d、%d秒
+
+> Placed on a SMALL or a BIG gear (G while placing; fixed once placed): the big one costs %d cogs more and takes %d s longer.
+ja 小歯車か大歯車の上に置かれます（配置中にG。配置後は固定）：大歯車は歯車が%d多く、%d秒長くかかります。
+
+> THE GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh with your field. You pick its ring when you place it, and only then: SMALL GEAR or BIG GEAR (the G key, or the button on the card while placing; each kind remembers your last pick). A big ring costs 25 cogs more, takes 4 s longer to build and needs more room: it may not cut into another ring. It changes the building: a Cog Press takes up to 8 Winders for 10 cogs a second (small: 5 for 7.2), a Mainspring 6 Winders and stores 400 Tension (small: 3 and 200), a Ratchet Turret fires slow heavy screws, better against armour, and the Light Works, the Escapement and the Clock Aviary work slower (small: faster). The Heavy Works, where the Pendulums and the Spring Ballistas are assembled, always sits on a BIG ring (the heavy torque). Anything that costs Tension is made only where a Mainspring's ring meshes; those buildings stand on a brass floor plate, and a small spring mark over it shows that a Mainspring feeds it Tension (hover the mark to read it). Each Ratchet Turret claims a circle of ground 4 tiles round it: two turrets' circles may not overlap. The ` key, or GEAR VIEW on a Clockwork building's card, shows the whole network.
+ja 歯車場：時計仕掛けの建物はすべて、自軍の歯車場と噛み合う地面の歯車輪の上に建ちます。輪は配置するとき、そのときだけ選べます：小歯車か大歯車（Gキー、または配置中のカードのボタン。種類ごとに前回の選択を覚えます）。大きな輪は歯車が25多く、建設に4秒長くかかり、より広い場所が必要です：他の輪に食い込めません。輪で建物が変わります：歯車プレスはねじ巻き最大8体で毎秒10歯車（小：5体で7.2）、主ゼンマイはねじ巻き6体で張力400を蓄え（小：3体で200）、ラチェット砲塔は遅く重いねじを撃ち装甲に強くなり、軽工房・脱進機・からくり鳥舎は作業が遅くなります（小：速い）。振り子とバネ式バリスタを組み立てる重工房は、常に大きな輪の上に建ちます（重いトルクのため）。張力を消費するものは主ゼンマイの輪と噛み合う場所でのみ作れます。それらの建物は真鍮の床板の上に建ち、その上の小さなバネの印が主ゼンマイから張力が供給されていることを示します（印にカーソルを置くと読めます）。ラチェット砲塔はそれぞれ周囲4マスの円形の地面を占有し、2基の円は重なれません。`キー、または時計仕掛けの建物のカードの歯車ビューでネットワーク全体を表示します。

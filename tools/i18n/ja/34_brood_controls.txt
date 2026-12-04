@@ -1,0 +1,40 @@
+# Japanese for tools/i18n/34_brood_controls.txt (see docs/more_languages.md)
+
+> Where what comes out goes: the Mother's warriors (also those hatching in a Sire's nest: her rally comes first), an egg's own hatchling. A right-click does the same; it never uproots. The Mother's right-clicks take turns: the first sets her grubs' rally (WORKERS), the next her warriors' (RALLY), and so on; the button the next right-click sets is shown pressed.
+ja 生まれたものの行き先：巣母の戦士（父獣の巣で孵る戦士も含む。巣母の集結地点が優先）と、卵から孵る幼体。右クリックでも同じで、根を抜くことはありません。巣母の右クリックは交互に働きます：1回目は幼虫の集結地点（労働）、次は戦士の集結地点（集結）、以下交互。次の右クリックで設定されるボタンが押された状態で表示されます。
+
+> Workers rally
+ja 労働ユニットの集結
+
+> Where her new grubs go (drawn gold): on a Rootmaw or a food pile they start gathering there. Her right-clicks take turns: the first sets this one, the next her warriors' rally (green), and so on; the button the next right-click sets is shown pressed. Without it, a new grub finds work by itself.
+ja 新しい幼虫の行き先（金色で表示）：根顎獣や食料の山の上なら、そこで集め始めます。巣母の右クリックは交互に働きます：1回目はこれ、次は戦士の集結地点（緑）、以下交互。次の右クリックで設定されるボタンが押された状態で表示されます。設定しなければ、新しい幼虫は自分で仕事を見つけます。
+
+> Tap where her new grubs go to work.
+ja 新しい幼虫が働きに行く場所をタップしてください。
+
+> Ground
+ja 地上
+
+> Automatic harvest on: an idle grub goes by itself to any body your side can see, harvests it, then goes back to work.
+ja 自動収穫オン：手の空いた幼虫が、自軍から見える死体へ自分で向かって収穫し、仕事に戻ります。
+
+> Automatic harvest off.
+ja 自動収穫オフ。
+
+> A click (or its key) matures ONE of them; Ctrl+click (Ctrl+its key), a right-click or a long press matures ALL that can.
+ja クリック（またはそのキー）で1体を成熟させます。Ctrl+クリック（Ctrl+そのキー）、右クリック、長押しで可能な全員を成熟させます。
+
+> %d food in the ground
+ja 地中の食料 %d
+
+> The research queue is full.
+ja 研究の予約がいっぱいです。
+
+> Not enough energy: MIASMA needs %d (it fills over time, faster on swamp).
+ja エネルギー不足：瘴気には%d必要です（時間とともにたまり、沼地では速くたまります）。
+
+> Not enough energy: MIASMA needs %d.
+ja エネルギー不足：瘴気には%d必要です。
+
+> 60 energy: a green cloud on a spot for 8 s. The Brood inside heal up to 30% of their health (7 a second; clouds don't stack).
+ja エネルギー60：ある地点に8秒間緑の雲を出します。中にいる巣群は体力の30%まで回復します（毎秒7。雲は重複しません）。

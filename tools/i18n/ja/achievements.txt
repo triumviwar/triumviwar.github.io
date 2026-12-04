@@ -1,0 +1,199 @@
+# Japanese for tools/i18n/achievements.txt (see docs/more_languages.md)
+
+> ACHIEVEMENTS
+ja 実績
+
+> ACHIEVEMENT EARNED
+ja 実績解除
+
+> %d of %d earned
+ja %d / %d 達成
+
+> %d of %d
+ja %d / %d
+
+> %d OF %d
+ja %d / %d
+
+> EARNED %04d-%02d-%02d
+ja 達成 %04d-%02d-%02d
+
+> A hidden achievement: it shows itself when you earn it.
+ja 隠し実績：達成すると姿を現します。
+
+> The 29 achievements: hard feats in the campaign, against the computer, in the world war and online, with your progress.
+ja 29の実績：キャンペーン、対コンピューター、世界大戦、オンラインでの難しい偉業と、その進み具合。
+
+> The Iron Crown
+ja 鉄の王冠
+
+> Finish every mission of the campaign on HARD in IRONMAN.
+ja アイアンマンで、キャンペーンの全ミッションを「難しい」でクリアする。
+
+> Every Road Taken
+ja すべての道をたどって
+
+> See all the campaign's pictures. They hang on different choices, versions and sides.
+ja キャンペーンの絵をすべて見る。絵は選択、版、陣営によって異なります。
+
+> Between Two Fires, Twice
+ja 二つの炎の間で、二度
+
+> Win the Siege of Concórdia and the Jungle Front in both their FRESH and GROWN versions.
+ja コンコルディア包囲戦とジャングル戦線を、早期版と成長版の両方で勝利する。
+
+> That Is Not How It Went
+ja そうはならなかった
+
+> Win a mirror mission the King says never happened (the Fürth Line as the Machine, the Specimens as the creatures), on HARD.
+ja 国王が「起きなかった」と言うミラーミッション（機械としてのフュルト防衛線、獣たちとしての標本）に「難しい」で勝利する。
+
+> Not One Left Behind
+ja 一人も残さず
+
+> In the Thirteenth Hour, bring every townsman out of Nuremberg and Jakob's drawings with them, on HARD.
+ja 『十三時』で、町の人々全員とヤーコプの図面をニュルンベルクから連れ出す（「難しい」）。
+
+> Thirty Seconds at the Quay
+ja 波止場の30秒
+
+> In Paris, take Varenne before he reaches the boat, without burning Notre-Dame, on HARD.
+ja パリで、ノートルダムを焼かずに、ヴァレンヌが船にたどり着く前に捕らえる（「難しい」）。
+
+> No Stone Thrown
+ja 石ひとつ投げずに
+
+> In the City of Gears, hold the night without striking a single townsman and with the valley's temper never past half.
+ja 『歯車の都』で、町の人を一人も打たず、谷の気配を半分より上げずに夜を守り抜く。
+
+> Walk Softly
+ja そっと歩け
+
+> In the Specimens, cage every young creature and take the eggs without waking the nest once.
+ja 『標本』で、巣を一度も起こさずに幼い獣をすべて檻に入れ、卵を持ち去る。
+
+> Rome Holds
+ja ローマは揺るがず
+
+> Win the last mission by HOLDING ROME on HARD.
+ja 最後のミッションで「ローマを守る」を選び、「難しい」で勝利する。
+
+> Nine Thrones
+ja 九つの玉座
+
+> Beat the HARD OPTIMAL computer with every faction against every faction: all nine matchups.
+ja 「難しい」の最適コンピューターに、すべての陣営ですべての陣営に勝つ：9つの組み合わせすべて。
+
+> Two Against One
+ja 二対一
+
+> Win a 1 v 2 against two HARD computers.
+ja 「難しい」のコンピューター2体を相手に1対2で勝利する。
+
+> Not a Stone Lost
+ja 石ひとつ失わず
+
+> Beat the HARD computer without losing a single building.
+ja 建物をひとつも失わずに「難しい」のコンピューターに勝つ。
+
+> Kill the Queen
+ja 女王を討て
+
+> Beat a HARD Brood computer by killing its Brood Mother before 9:00.
+ja 「難しい」の巣群コンピューターに、9:00までに巣母を倒して勝つ。
+
+> Surrender Accepted
+ja 降伏受諾
+
+> Make a HARD computer say gg and leave before 10:00.
+ja 「難しい」のコンピューターに10:00までにggと言わせて退出させる。
+
+> Greed Is Good
+ja 強欲は善
+
+> Beat the HARD computer with four halls up before your first army unit is trained.
+ja 最初の戦闘ユニットを訓練する前に本拠を4つ建て、「難しい」のコンピューターに勝つ。
+
+> Canister!
+ja ぶどう弾！
+
+> Kill 40 enemies with canister shot in one match.
+ja 1試合でぶどう弾により敵を40体倒す。
+
+> The Gun Line
+ja 砲列
+
+> Set your guns before contact in ten separate fights in one match.
+ja 1試合で、10回の別々の戦闘で接触前に砲を展開する。
+
+> Play Them Home
+ja 凱旋の調べ
+
+> Win with a full band (Drummer, Fifer, Piper) that never lost a man, playing a solo in the last fight.
+ja 一人も欠けなかった完全な軍楽隊（鼓手、笛手、バグパイプ奏者）で勝ち、最後の戦闘で独奏する。
+
+> The Hydra
+ja ヒュドラ
+
+> Link a three-headed Brass Serpent and kill 30 enemies with it in one match.
+ja 三つ首の真鍮大蛇を連結し、1試合でそれで敵を30体倒す。
+
+> Never Run Down
+ja ゼンマイ切れなし
+
+> Win as the Clockwork without a single unit running out of wind.
+ja 時計仕掛けで、ゼンマイ切れのユニットを一体も出さずに勝つ。
+
+> The Old Man of the Forest
+ja 森の老王
+
+> As the Brood, have your Tyrant Sire kill 50 enemies in one match and live.
+ja 巣群で、1試合で暴君父獣に敵を50体倒させ、生き残らせる。
+
+> Nothing Wasted
+ja 無駄はなし
+
+> As the Clockwork, sweep 3,000 cogs of wrecks with Great Winders in one match.
+ja 時計仕掛けで、1試合で大ねじ巻きにより残骸から3,000の歯車を回収する。
+
+> Dry Powder
+ja 乾いた火薬
+
+> As the Crown, win without a single musket man ever standing empty of powder.
+ja 王冠で、マスケットを持つ兵を一度も火薬切れにせずに勝つ。
+
+> The World Is Ours
+ja 世界は我らのもの
+
+> Win a three-side World War on HARD by taking both enemy capitals, once with each faction.
+ja 三陣営の世界大戦に「難しい」で、敵の首都を両方奪って勝つ。各陣営で一度ずつ。
+
+> Not One Capital
+ja 首都ひとつ失わず
+
+> Win a three-side World War on HARD without ever losing a region you started with.
+ja 三陣営の世界大戦に「難しい」で、初期の地域をひとつも失わずに勝つ。
+
+> From the Losers' Bracket
+ja 敗者側からの頂点
+
+> Win a double-elimination tournament of 8 or more human players after losing a match on the way.
+ja 人間8人以上のダブルエリミネーション・トーナメントで、途中で1試合負けてから優勝する。
+
+> Three Banners
+ja 三つの旗
+
+> Win online against human players with all three factions, five wins each.
+ja オンラインで人間を相手に、3陣営すべてでそれぞれ5勝する。
+
+> The Last Stroke
+ja 最後の一打
+
+> In the Thirteenth Hour, still be holding the west gate with Hollweg alive when the countdown reaches its very last second.
+ja 『十三時』で、カウントダウンの最後の1秒まで、ホルヴェーク親方を生かしたまま西門を守り続ける。
+
+> The King's Pipe
+ja 国王のパイプ
+
+> Hear every one of the King's corrections: win every mission's mistaken version, the side the King says it did not go that way.
+ja 国王の訂正をすべて聞く：各ミッションの誤った版、国王が「そうはならなかった」と言う側で勝利する。

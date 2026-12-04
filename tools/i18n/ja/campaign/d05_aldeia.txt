@@ -1,0 +1,448 @@
+# Japanese for tools/i18n/campaign/d05_aldeia.txt (see docs/more_languages.md)
+
+> The church of São Rafael
+ja サン・ラファエル教会
+
+> The granary
+ja 穀物倉
+
+> A house of the mission
+ja 伝道村の家
+
+> The mission's fields
+ja 伝道村の畑
+
+> A house of Santa Luzia
+ja サンタ・ルジアの家
+
+> The chapel of Santa Luzia
+ja サンタ・ルジアの礼拝堂
+
+> The river fort's barracks
+ja 川の砦の兵舎
+
+> The river fort's horse breeder
+ja 川の砦の馬牧場
+
+> The river fort's palisade
+ja 川の砦の木柵
+
+> The church of São Rafael must stand until the people leave it.
+ja 人々が去るまで、サン・ラファエル教会を守り抜く。
+
+> THE FIRST NIGHT: the people in the three fields can't hear the bell. Send a soldier or Father Tomasz to each field: its people run for the church when one of yours reaches them. In the churchyard: {sheltered} of {field_n}.
+ja 最初の夜：3つの畑にいる人々には鐘が聞こえません。兵士かトマシュ神父を各畑へ送りましょう：味方がたどり着くと、その畑の人々は教会へ走ります。教会の庭に：{sheltered}/{field_n}。
+
+> Fetch the people from the three fields: {sheltered} of {field_n} at the church.
+ja 3つの畑から人々を連れてくる：教会に{sheltered}/{field_n}。
+
+> Dawn in {clock:night}.
+ja 夜明けまで{clock:night}。
+
+> THE HAMLET: ride out along the causeway (west) to Santa Luzia. Drive the Raptors off: its people come out of the chapel and follow your men back to the church ({hamlet_in} of {hamlet_n}).
+ja 集落：土手道（西）を進んでサンタ・ルジアへ。ラプターを追い払うと、人々が礼拝堂から出てきて味方について教会へ戻ります（{hamlet_in}/{hamlet_n}）。
+
+> Santa Luzia (west, the causeway): drive the pack off, bring its people back ({hamlet_in} of {hamlet_n}).
+ja サンタ・ルジア（西、土手道）：群れを追い払い、人々を連れ戻す（{hamlet_in}/{hamlet_n}）。
+
+> The chapel at Santa Luzia holds for {clock:hamlet}.
+ja サンタ・ルジアの礼拝堂が持ちこたえるのはあと{clock:hamlet}。
+
+> Drill the CAVALRY CHARGE at the river fort's Horse Breeder (far down the trail: select it on the map). A Horseman's first blow after a gallop then hits more than twice as hard on light creatures.
+ja 川の砦の馬牧場で騎兵突撃を訓練しよう（道のずっと先：マップ上で選択）。騎兵の疾走後の最初の一撃が、軽装の生き物に2倍以上の威力で当たります。
+
+> Shoot down the flyers over the village: where they circle, the pack follows ({hatch_left} left).
+ja 村の上の飛行ユニットを撃ち落とせ：それが旋回する所に群れが続く（残り{hatch_left}）。
+
+> THE ROAD TO THE FORT: the people follow Father Tomasz. Walk him down the trail to the river fort and keep the column covered: at the fort {at_fort} of {people_n}. The flood on both sides is the creatures' road, not yours.
+ja 砦への道：人々はトマシュ神父についていきます。神父を道に沿って川の砦まで歩かせ、列を守りましょう：砦に{at_fort}/{people_n}。両側の洪水は生き物の道で、味方の道ではありません。
+
+> The people follow Tomasz: walk him to the river fort. At the fort {at_fort} of {people_n}.
+ja 人々はトマシュについていく：川の砦まで歩かせる。砦に{at_fort}/{people_n}。
+
+> The fort shuts its gate at dusk: {clock:column}.
+ja 砦は日暮れに門を閉じる：{clock:column}。
+
+> A forward Mother has rooted on the mud bank in the north flood. While she lives every wave is bigger. Kill her if you can spare the men.
+ja 北の洪水の泥の土手に前線の巣母が根付きました。生きている限り、波ごとの敵が増えます。兵に余裕があれば倒しましょう。
+
+> Your Mother must live.
+ja あなたの巣母は生き延びねばならない。
+
+> THE RAID: break the church of São Rafael, or catch more than half of the people before they reach the river fort: caught {dead_p} of {people_n} (more than {half} wins). Lay eggs on your Mother's card; the granary feeds whoever holds it.
+ja 襲撃：サン・ラファエル教会を壊すか、人々が川の砦に着く前に半数を超えて捕らえよう：捕らえた数{dead_p}/{people_n}（{half}を超えれば勝利）。巣母のカードで産卵。穀物倉は押さえた側を養います。
+
+> Break the church, or catch more than {half} of {people_n} people ({dead_p} now).
+ja 教会を壊すか、{people_n}人中{half}人を超えて捕らえる（現在{dead_p}）。
+
+> The Tapajós, the wet season 2776. The swarm comes out of the flooded forest at Father Tomasz's mission village. Bring the people to the river fort.
+ja タパジョス川、2776年の雨季。トマシュ神父の伝道村に、浸水した森から群れが現れる。人々を川の砦へ連れて行け。
+
+> The Mission
+ja 伝道村
+
+> Father Tomasz, Brother Tiago and the mission's militia at São Rafael; the river fort down the trail.
+ja サン・ラファエルのトマシュ神父、チアゴ修道士と伝道村の民兵。道の先には川の砦。
+
+> The Swarm
+ja 群れ
+
+> The creatures out of the flooded forest: a forward Mother, her Sires, Raptors and flyers.
+ja 浸水した森から来た生き物たち：前線の巣母、その父獣、ラプター、飛行ユニット。
+
+> Brother Tiago
+ja チアゴ修道士
+
+> Captain Sobral
+ja ソブラル大尉
+
+> The Flood
+ja 洪水
+
+> After Minas, Tomasz asked for the hardest place in Brazil. They sent him up the Tapajós.
+ja ミナスのあと、トマシュはブラジルで最も困難な地を願い出た。彼はタパジョス川の上流へ送られた。
+
+> In the wet season of 2776 he met the swarm, before any of us in Rome knew what it was.
+ja 2776年の雨季、彼は群れに出会った。ローマの誰もそれが何かを知る前のことだ。
+
+> São Rafael. Thirty families, a church of timber, fields on the dry ground above the flood.
+ja サン・ラファエル。30の家族、木の教会、洪水を見下ろす乾いた土地の畑。
+
+> Brother Tiago taught the catechism in his own tongue. I taught it in Portuguese, and the children laughed at my accent.
+ja チアゴ修道士は自分たちの言葉で教理を教えました。私はポルトガル語で教え、子どもたちは私の訛りを笑いました。
+
+> Word of Rome had come up the river before me. They trusted me before I had earned it.
+ja ローマの知らせは私より先に川を上ってきていました。私がそれに値する前から、彼らは私を信頼してくれたのです。
+
+> I had left Minas uneasy. I thought the frontier would be quieter.
+ja 私は不安を抱えてミナスを去りました。辺境のほうが静かだろうと思っていたのです。
+
+> Ramos was somewhere in the south by then. I prayed for him on the boat.
+ja その頃ラモスはどこか南にいました。私は船の上で彼のために祈りました。
+
+> That year the river came up into the forest and did not go down.
+ja その年、川は森へと溢れ、引かなかった。
+
+> Tomasz tells that night as a priest. Here it is from the flooded forest, where nobody was keeping count.
+ja トマシュはその夜を司祭として語る。これは浸水した森の側から見た話だ。そこでは誰も数など数えていなかった。
+
+> The wet season. The forest stands in the river. The pack is hungry, and the village smells of grain and smoke.
+ja 雨季。森は川の中に立つ。群れは飢え、村からは穀物と煙の匂いがする。
+
+> Tiago, the bell! Ring it!
+ja チアゴ、鐘を！鳴らしなさい！
+
+> They are out in the fields, Father. In this rain they will not hear it.
+ja 皆、畑に出ています、神父様。この雨では聞こえません。
+
+> The people in the three fields can't hear the bell. Send a soldier or Father Tomasz to each field: its people run for the church when one of yours reaches them.
+ja 3つの畑にいる人々には鐘が聞こえません。兵士かトマシュ神父を各畑へ送りましょう：味方がたどり着くと、その畑の人々は教会へ走ります。
+
+> Your men wade the flooded forest at half pace. The creatures go through it as fast as on dry ground. Keep to the dry paths.
+ja 味方は浸水した森を半分の速さでしか進めません。生き物は乾いた地面と同じ速さで進みます。乾いた道を通りましょう。
+
+> To the church! All of you! Leave the baskets!
+ja 教会へ！皆！籠は置いていきなさい！
+
+> Something comes out of the flood at the west field. Raptors.
+ja 西の畑で、洪水から何かが出てくる。ラプターだ。
+
+> Those are not jaguars, Father.
+ja あれはジャガーではありません、神父様。
+
+> More come out of the flood at the north field.
+ja 北の畑でも、洪水からさらに出てくる。
+
+> And at the river field, by the landing.
+ja 川の畑でも、船着き場のそばで。
+
+> Everyone from the fields is in the churchyard, Father. The children too.
+ja 畑の者は皆、教会の庭にいます、神父様。子どもたちも。
+
+> They come up the bluff for the churchyard. Hold the line on the bluff.
+ja 奴らが教会の庭を目指して崖を上ってくる。崖の上で戦列を保て。
+
+> Kneel, all of you, and stay down. Let the men shoot over you.
+ja 皆、ひざまずいて伏せていなさい。男たちに頭越しに撃たせなさい。
+
+> Dawn. I have never been so glad of a grey sky.
+ja 夜明けだ。灰色の空がこれほどありがたかったことはない。
+
+> Dawn. Whoever was still out in the fields runs in now, if they can.
+ja 夜明け。まだ畑に残っていた者は、行けるなら今のうちに駆け込む。
+
+> Horses on the trail from the south: the relief from the river fort.
+ja 南の道から馬の音：川の砦からの援軍だ。
+
+> Captain Sobral, of the river fort. Your canoe reached us yesterday. We rode all night.
+ja 川の砦のソブラル大尉です。昨日、あなたのカヌーが着きました。夜通し駆けてきました。
+
+> The Governor's purse is thin since Minas. I could bring only a few.
+ja ミナス以来、総督の財布は薄いのです。連れてこられたのはわずかです。
+
+> Santa Luzia. The hamlet on the causeway. Nobody came in from there.
+ja サンタ・ルジア。土手道の集落です。あそこからは誰も来ていません。
+
+> My sister's family is there. They will have gone into the chapel.
+ja 妹の一家があそこにいます。礼拝堂に逃げ込んでいるはずです。
+
+> Ride out along the causeway (west) to Santa Luzia. Drive the Raptors off, and its people come out and follow your men back.
+ja 土手道（西）を進んでサンタ・ルジアへ。ラプターを追い払えば、人々が出てきて味方について戻ってきます。
+
+> My horsemen are drilled for the charge, if the fort gives them the time. A charge breaks the small ones like reeds.
+ja 砦が時間をくれれば、私の騎兵は突撃の訓練ができます。突撃なら小さいのは葦のように折れます。
+
+> Select the river fort's Horse Breeder (down the trail) and press CHARGE: the drill needs nobody there.
+ja 川の砦の馬牧場（道の先）を選んで「突撃」を押そう：訓練に人は要りません。
+
+> The Charge is drilled. Gallop your Horsemen into the light ones.
+ja 突撃の訓練が済んだ。騎兵を軽装の奴らへ突っ込ませろ。
+
+> Small flyers circle over the village. Where they circle, the pack follows.
+ja 村の上を小さな飛行ユニットが旋回している。それが旋回する所に群れが続く。
+
+> Shoot those birds down! They are not birds.
+ja あの鳥を撃ち落とせ！あれは鳥ではない！
+
+> The flyers are down. The pack comes on blind.
+ja 飛ぶものは落ちた。群れは目を失ったまま来る。
+
+> The people of Santa Luzia come out of the chapel. They follow your men back along the causeway.
+ja サンタ・ルジアの人々が礼拝堂から出てくる。味方について土手道を戻っていく。
+
+> They hid in the chapel all night. They prayed the whole time, my sister says.
+ja 一晩中礼拝堂に隠れていたそうです。ずっと祈っていたと妹が言っています。
+
+> The flyers still circle over you: more of the pack comes at the causeway out of the flood.
+ja 飛ぶものがまだ頭上を旋回している：洪水から群れがさらに土手道へ押し寄せる。
+
+> A few come up at the village while your riders are away.
+ja 騎兵が出払っている間に、何体かが村へ上がってくる。
+
+> The chapel at Santa Luzia is broken. Nobody comes out.
+ja サンタ・ルジアの礼拝堂が壊された。誰も出てこない。
+
+> They are in, Father. All we could find.
+ja 皆、中に入りました、神父様。見つけられた者は全員です。
+
+> In the north flood a big one has rooted on the mud bank: a forward Mother. While she lives, every wave is bigger than the last.
+ja 北の洪水で、大きな奴が泥の土手に根付いた：前線の巣母だ。あれが生きている限り、波は前より大きくなる。
+
+> And that Sire beside her. My men call him the Lindqvist Sire. They say he came out of the doctor's cages.
+ja それにその隣の父獣。部下は「リンドクヴィストの父獣」と呼んでいます。博士の檻から出てきたのだと。
+
+> We cannot hold this, Father. Not with these men. The fort can.
+ja ここは守りきれません、神父様。この兵では。砦なら守れます。
+
+> Then we go. Everyone. The old ones in the middle.
+ja では行きましょう。全員で。年寄りは真ん中に。
+
+> The people follow Father Tomasz. Walk him down the trail to the river fort, and keep the column covered.
+ja 人々はトマシュ神父に従う。神父を連れて小道を川の砦まで下り、列を守り抜け。
+
+> Burn the fields and the granary, Father. Leave them nothing to eat.
+ja 畑と穀物庫を焼いてください、神父様。奴らに食べる物を何も残してはなりません。
+
+> That is the people's bread for the winter.
+ja それは人々の冬のパンです。
+
+> They ask you to choose, Father. They will do what you say.
+ja 皆があなたに決めてほしいと言っています、神父様。あなたの言う通りにすると。
+
+> Captain Sobral would burn the fields and the granary so the swarm finds nothing to eat. They are the people's bread for the winter.
+ja ソブラル大尉は、群れが何も食べられないよう畑と穀物庫を焼くつもりだ。それは人々の冬のパンである。
+
+> God forgive me. Burn them.
+ja 神よ、お赦しください。焼きなさい。
+
+> No. It is their bread. We will hold them off with powder.
+ja いいえ。これは彼らのパンです。火薬で食い止めましょう。
+
+> The fields and the granary burn behind the column.
+ja 列の後ろで畑と穀物庫が燃える。
+
+> Behind the column the swarm comes up into the fields and feeds. Its waves come bigger.
+ja 列の後ろで群れが畑に上がり、食らう。その波はさらに大きくなる。
+
+> They come out of the flood at the column.
+ja 奴らが洪水の中から列に向かって出てくる。
+
+> The big one in the flood is down! They come slower now.
+ja 洪水の中の大物が倒れた！奴らの来るのが遅くなった。
+
+> The first of the people reach the river fort.
+ja 最初の人々が川の砦に着いた。
+
+> I am hit. Keep them walking, Tiago.
+ja 撃たれた。皆を歩かせ続けてくれ、チアゴ。
+
+> Stay close to me. Do not look into the water.
+ja 私のそばを離れないで。水の中を覗いてはいけません。
+
+> Dusk. The river fort shuts its gate. Whoever is still on the trail is left to the flood.
+ja 夕暮れ。川の砦が門を閉ざす。まだ小道にいる者は洪水に取り残される。
+
+> The church of São Rafael falls with the people in its yard.
+ja サン・ラファエルの教会が、境内の人々もろとも陥落する。
+
+> Nobody of São Rafael is left alive.
+ja サン・ラファエルの者は一人も生き残っていない。
+
+> Your Mother is rooted on the mud bank. Lay eggs on her card: Raptors by the Tyrant Sire, flyers by the Storm Sire.
+ja 巣母は泥の土手に根付いている。巣母のカードで産卵せよ：暴君父獣からはラプター、嵐父獣からは飛行ユニット。
+
+> The flood is your road: your creatures cross it at full pace, the men wade it slowly. The granary feeds whoever stands round it.
+ja 洪水こそお前の道だ：お前の生き物は全速で渡り、人間はゆっくりと水をかき分ける。穀物庫はその周りに立つ者を養う。
+
+> Horses on the trail from the south: the men from the river fort.
+ja 南からの小道に馬：川の砦の兵たちだ。
+
+> The people leave the bluff and go down the trail in a long line.
+ja 人々は断崖を離れ、長い列になって小道を下っていく。
+
+> The column breaks in the flood. Nobody counts what is left.
+ja 列は洪水の中で崩れる。残った者を数える者はいない。
+
+> The fort's gate shuts on the last of them.
+ja 砦の門が最後の者たちの後ろで閉ざされる。
+
+> The Mother is dead. The pack scatters into the flood.
+ja 巣母は死んだ。群れは洪水の中へ散っていく。
+
+> We came through the fort's gate at dusk, and I counted them.
+ja 私たちは夕暮れに砦の門をくぐり、私は皆を数えました。
+
+> Most of them were there. I counted twice to be sure.
+ja ほとんどの者がそこにいました。確かめるために二度数えました。
+
+> Some of them were there. I named the others that night, on my knees.
+ja 何人かはそこにいました。残りの者の名を、その夜ひざまずいて唱えました。
+
+> Few of them were there. I have their names still.
+ja そこにいたのはわずかでした。彼らの名を今も覚えています。
+
+> Behind us the smoke of the fields stood over the forest all night.
+ja 私たちの背後で、畑の煙が一晩中森の上に立ちのぼっていました。
+
+> Behind us the fields stood green in the rain. The swarm fed on them all season.
+ja 私たちの背後で、畑は雨の中で青々としていました。群れはひと季節ずっとそれを食らいました。
+
+> A priest, a catechist and a handful of dragoons brought a village through the flood.
+ja 一人の司祭と一人の伝道師、わずかな竜騎兵が、一つの村を洪水の中から連れ出した。
+
+> He would not burn the poor's bread. My soldiers paid for that bread on the Tapajós for years. I would have done the same.
+ja 彼は貧しき者のパンを焼こうとしなかった。我が兵はタパジョス川で何年もそのパンの代価を払った。余も同じことをしたであろう。
+
+> He burned the poor's bread to starve the swarm. He has confessed it every year since. It was a hard thing, and he chose it.
+ja 彼は群れを飢えさせるために貧しき者のパンを焼いた。以来、毎年それを告解している。つらいことであったが、彼はそれを選んだのだ。
+
+> That is not how it went. Tomasz brought them to the fort. Hear it again from him.
+ja そうではなかった。トマシュは彼らを砦まで導いたのだ。彼の口からもう一度聞くがよい。
+
+> Rome, the present. The King tells it.
+ja ローマ、現在。国王が語る。
+
+> São Rafael, on the Tapajós, the wet season 2776.
+ja タパジョス川のサン・ラファエル、2776年の雨季。
+
+> The bell in the night.
+ja 夜の鐘。
+
+> The relief from the river fort.
+ja 川の砦からの救援。
+
+> The fields at dusk.
+ja 夕暮れの畑。
+
+> The Tapajós, the wet season 2776. You are Tomasz's mission village of São Rafael: Father Tomasz, Brother Tiago and the mission's militia.
+ja タパジョス川、2776年の雨季。あなたはトマシュ神父の伝道村サン・ラファエル：トマシュ神父、チアゴ修道士、そして伝道村の民兵です。
+
+> Something hunts in the flooded forest round the village. First bring the people in from the fields to the church; then the relief rides up from the river fort, and the hamlet of Santa Luzia must be fetched.
+ja 村の周りの浸水した森で何かが狩りをしています。まず畑の人々を教会に集めてください。次に川の砦から救援が来るので、サンタ・ルジアの集落の人々を連れてこなければなりません。
+
+> Then lead everyone down the trail to the river fort. Men wade the flood slowly; the creatures do not.
+ja それから全員を率いて小道を川の砦まで下ってください。人間は洪水の中をゆっくりしか進めませんが、生き物は違います。
+
+> The Tapajós, the wet season 2776. You are the swarm in the flooded forest: a forward Mother rooted on a mud bank, her two Sires and a pack.
+ja タパジョス川、2776年の雨季。あなたは浸水した森の群れ：泥の土手に根付いた前線の巣母、その2体の父獣、そして群れです。
+
+> The village on the bluff has grain and people. Break its church, or catch more than half of its people before they reach the river fort down the trail.
+ja 断崖の上の村には穀物と人々がいます。その教会を壊すか、人々が小道を下って川の砦に着く前に半数以上を捕らえてください。
+
+> The River Fort
+ja 川の砦
+
+> {at_fort} of the {people_n} people of São Rafael reached the river fort.
+ja サン・ラファエルの{people_n}人のうち{at_fort}人が川の砦に着いた。
+
+> The fields and the granary were burned behind them.
+ja 畑と穀物庫は彼らの背後で焼き払われた。
+
+> The fields were left standing for their return. The swarm fed on them.
+ja 畑は彼らの帰りのために残された。群れはそれを食らった。
+
+> The forward Mother on the mud bank was killed.
+ja 泥の土手の前線の巣母は倒された。
+
+> Of the {people_n} people of São Rafael, {dead_p} never reached the fort.
+ja サン・ラファエルの{people_n}人のうち、{dead_p}人は砦にたどり着けなかった。
+
+> THE FIELDS
+ja 畑
+
+> BURN THEM
+ja 焼く
+
+> The swarm finds nothing to eat here: its waves come no bigger. The people come home to ashes.
+ja 群れはここで何も食べられない：その波は大きくならない。人々は灰の待つ家に帰る。
+
+> LEAVE THEM
+ja 残す
+
+> The people's bread for their return. The swarm will feed on it: its waves come bigger.
+ja 人々が帰ったときのパン。群れはそれを食らう：その波は大きくなる。
+
+> NEW: THE DRAGOON. A Musketeer on a horse: he rides fast down the trails and fires on foot. The relief brings four; the river fort's Barracks trains more beside its Horse Breeder.
+ja 新規：竜騎兵。馬に乗ったマスケット兵：小道を速く駆け、降りて撃ちます。救援が4騎連れてきます。川の砦の兵舎が馬牧場の隣でさらに訓練します。
+
+> NEW: THE CAVALRY CHARGE. Drill it at a Horse Breeder: a Horseman's first blow after a gallop hits more than twice as hard on light creatures, and throws them back.
+ja 新規：騎兵突撃。馬牧場で訓練します：駆けた後の騎兵の最初の一撃は、軽装の生き物に2倍以上の威力で当たり、吹き飛ばします。
+
+> The forward Mother
+ja 前線の巣母
+
+> Father Tomasz at his mission of São Rafael on the Tapajós.
+ja タパジョス川の伝道村サン・ラファエルのトマシュ神父。
+
+> The catechist of São Rafael, a son of the village: he teaches in his own tongue.
+ja サン・ラファエルの伝道師。村の生まれで、自分たちの言葉で教える。
+
+> A militiaman of the mission, armed by the Crown in 2773.
+ja 伝道村の民兵。2773年に王冠から武器を与えられた。
+
+> A villager of São Rafael.
+ja サン・ラファエルの村人。
+
+> Captain Duarte Sobral, commanding the river fort on the Tapajós.
+ja ドゥアルテ・ソブラル大尉。タパジョス川の川の砦の指揮官。
+
+> A Brood Mother rooted on a mud bank in the flooded forest.
+ja 浸水した森の泥の土手に根付いた巣母。
+
+> Not in the flooded forest: nothing stands in the várzea's water.
+ja 浸水した森には置けません：ヴァルゼアの水の上には何も建ちません。
+
+> Tomasz wrote from the river fort. He brought them out of São Rafael, and asked me for nothing but a priest for the fort.
+ja トマシュは川の砦から手紙を寄こした。彼はサン・ラファエルから人々を連れ出し、余には砦のための司祭一人のほか何も求めなかった。
+
+> He left the fields standing. My soldiers paid for that bread for years. I would have done the same.
+ja 彼は畑を残した。我が兵は何年もそのパンの代価を払った。余も同じことをしたであろう。
+
+> He burned the fields behind them. He confesses it every year. It was hard, and it was his to choose.
+ja 彼は背後の畑を焼いた。毎年それを告解している。つらいことであったが、それは彼が選ぶべきことであった。
+
+> On the Tapajós I learnt that the swarm does not hate anyone. It eats. That is worse.
+ja タパジョス川で私は学びました。群れは誰も憎んでいない。ただ食らうのです。そのほうが恐ろしい。
+
+> Tiago still writes to me from the fort. He says the children have stopped looking into the water.
+ja チアゴは今も砦から手紙をくれます。子どもたちはもう水の中を覗かなくなったそうです。

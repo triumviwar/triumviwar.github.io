@@ -1,0 +1,277 @@
+# Japanese for tools/i18n/22_brood_fixes_2.txt (see docs/more_languages.md)
+
+> Carries food from Rootmaws (and food piles) to the Brood Mother: the farther the trip, the more it pays. BUILD (B): it turns into a Rootmaw, a Mound Turtle or a father where you pick (the grub is used up). HARVEST: it wraps bodies and carries them to her as spoils.
+ja 根顎獣（と食料の山）から巣母へ食料を運びます：遠い往復ほど稼ぎが増えます。建設（B）：選んだ場所で根顎獣、塚亀、または父獣に変身します（幼虫は消費されます）。回収：死体を包んで屍肉として巣母へ運びます。
+
+> Carries food from Rootmaws and food piles to the Brood Mother (longer trips pay more). BUILD turns it into a Rootmaw, a Mound Turtle or a father.
+ja 根顎獣と食料の山から巣母へ食料を運びます（長い往復ほど稼ぎが増えます）。建設で根顎獣、塚亀、父獣に変身します。
+
+> The creatures a grub turns into: the Rootmaw, the Mound Turtle and the fathers. Pick one, then where it roots: a grub walks there, pays and morphs in its cocoon.
+ja 幼虫が変身する生き物：根顎獣、塚亀、父獣。どれかを選び、次に根付く場所を選びます：幼虫がそこへ歩き、代価を払って繭の中で変身します。
+
+> Build
+ja 建設
+
+> Harvest
+ja 回収
+
+> The grubs wrap every body nearby (friend or foe) in a cocoon and carry it to the Brood Mother as spoils. Bodies rot after 2 minutes.
+ja 幼虫が近くの死体すべて（敵味方問わず）を繭に包み、屍肉として巣母へ運びます。死体は2分で腐ります。
+
+> Sacrifice
+ja 生贄
+
+> The selected creatures (not grubs) walk to the Brood Mother and she devours them: spoils for each, and one egg at once if her clutch has room.
+ja 選んだ生き物（幼虫以外）が巣母のもとへ歩き、巣母がそれを喰らいます：1体ごとに屍肉を得て、卵の枠に空きがあればすぐに卵が1つ増えます。
+
+> %d offered up: they go to the Brood Mother to be devoured (+%d spoils).
+ja %d体を捧げました：巣母のもとへ向かい、喰らわれます（屍肉+%d）。
+
+> No Brood Mother to offer them to.
+ja 捧げる相手の巣母がいません。
+
+> Carrying food worth %d to the Brood Mother.
+ja %d分の食料を巣母へ運んでいます。
+
+> Taking food at the Rootmaw's flank: takes half damage.
+ja 根顎獣の脇で食料を受け取り中：受けるダメージは半分です。
+
+> Workers %d · Army %d · In production %d.\nEvery unit takes supply. The Brood Mother gives %d and each ROOTED Mound Turtle %d more, up to %d.
+ja 労働ユニット%d · 軍%d · 生産中%d。\nすべてのユニットは補給を消費します。巣母は%d、根付いた塚亀は1体ごとにさらに%dを与え、上限は%dです。
+
+> Pays for everything. Grubs carry food from the Rootmaws (and food piles) to the Brood Mother: longer trips pay more.
+ja すべての支払いに使います。幼虫が根顎獣（と食料の山）から巣母へ食料を運びます：遠い往復ほど多く稼げます。
+
+> Grubs on HARVEST carry bodies to the Brood Mother, and she devours the creatures offered up (SACRIFICE). Pays for the big creatures and her growing.
+ja 回収中の幼虫は死体を巣母へ運び、巣母は捧げられた生き物を喰らいます（生贄）。大型の生き物と巣母の成長の支払いに使います。
+
+> Your Brood Mother is under attack!
+ja 巣母が攻撃を受けています！
+
+> Your rooted creatures are under attack!
+ja 根付いた生き物が攻撃を受けています！
+
+> STOP GROWING
+ja 成長中止
+
+> Stop growing
+ja 成長を中止
+
+> Stop her growing: all of its price is paid back.
+ja 成長を中止します：費用は全額返却されます。
+
+> Growing stopped: paid back.
+ja 成長を中止しました：返金済み。
+
+> GROWING · STAGE %d
+ja 成長中 · 段階%d
+
+> MORPHING
+ja 変態中
+
+> MORPHING %ds
+ja 変態中 %d秒
+
+> ROOTING
+ja 根付き中
+
+> UPROOTING
+ja 根抜き中
+
+> FERTILISING
+ja 受精中
+
+> HATCHING
+ja 孵化中
+
+> WAITING FOR THE FATHER
+ja 父獣待ち
+
+> WAITING FOR THE FATHER %ds
+ja 父獣待ち %d秒
+
+> FERTILISED %ds
+ja 受精済み %d秒
+
+> Egg: %s
+ja 卵：%s
+
+> It hatches in %d s%s.
+ja %d秒後に孵化します%s。
+
+> It hatches in %d s (fertilised by the father).
+ja %d秒後に孵化します（父獣により受精済み）。
+
+> It hatches in %d s.
+ja %d秒後に孵化します。
+
+> Right-click (or RALLY) sets where the hatchling goes.
+ja 右クリック（または集結地点）で孵化した子の行き先を設定します。
+
+> Not fertilised yet: the %s must breathe on it (rooted within %d tiles of the Mother). In %d s it hatches as a grub (the difference paid back).
+ja まだ受精していません：%sが息を吹きかける必要があります（巣母から%dマス以内に根付いて）。%d秒後に幼虫として孵化します（差額は返金）。
+
+> A grub is turning into a %s: it comes out rooted in %d s.
+ja 幼虫が%sに変わっています：%d秒後に根付いた状態で現れます。
+
+> Turn a grub into a %s
+ja 幼虫を%sに変える
+
+> Pick where it roots: a grub walks there, pays and morphs in its cocoon (%d s), then it is rooted.
+ja 根付く場所を選びます：幼虫がそこへ歩き、支払いをして繭の中で変態し（%d秒）、根付きます。
+
+> Pick where it roots: a grub walks there and turns into it.
+ja 根付く場所を選びます：幼虫がそこへ歩いて変わります。
+
+> Pick where it roots.
+ja 根付く場所を選びます。
+
+> No grub selected.
+ja 幼虫が選ばれていません。
+
+> None of them can root now.
+ja 今はどれも根付けません。
+
+> Root
+ja 根付く
+
+> Uproot
+ja 根を抜く
+
+> Pull up the roots and walk: a unit again (its footprint freed). A Rootmaw spills its food as a pile on the ground (grubs still collect it; it rots slowly) and walks off thin and quick.
+ja 根を抜いて歩きます：再びユニットになります（占有地は解放）。根顎獣は食料を地面に山としてこぼし（幼虫は回収可能、ゆっくり腐ります）、痩せて身軽に歩き去ります。
+
+> Haul
+ja 運搬
+
+> Uproot the Rootmaw full: it walks at half speed carrying its food and keeps it when it roots again. Killed while hauling, all of it bursts out as a pile.
+ja 根顎獣を満腹のまま根を抜きます：食料を抱えて半分の速さで歩き、再び根付いても食料を保ちます。運搬中に倒されると、すべてが山となって飛び散ります。
+
+> Rally point
+ja 集結地点
+
+> Tap where the hatchlings go.
+ja 孵化した子の行き先をタップ
+
+> Her laying
+ja 巣母の産卵
+
+> Grow (stage %d)
+ja 成長（段階%d）
+
+> Unlocks the second father, when one exists: nothing yet.
+ja 2体目の父獣を解放（存在する場合）：現在はなし。
+
+> Unlocks the third father, when one exists: nothing yet.
+ja 3体目の父獣を解放（存在する場合）：現在はなし。
+
+> She grows bigger: up to %d eggs, laying %d%% faster (stage x%.1f), but a bigger, slower target with a wider swamp. Rooted only; %d s, and she lays at half speed meanwhile (uprooting stops it and pays it back). %s
+ja 巣母が大きく成長します：卵は最大%d個、産卵が%d%%速くなります（段階x%.1f）。ただし大きく遅い標的になり、沼地も広がります。根付いている時のみ。%d秒かかり、その間の産卵は半分の速さです（根を抜くと中止され返金されます）。%s
+
+> %s. Three things make the Brood Mother lay faster, and they add up: her growth STAGE; every FATHER near her (as in some real lizards, the males' presence speeds the female's eggs: +%d%% each); every Mound Turtle rooted on NEW GROUND, %d tiles or more from her and from the other counted ones (their chimneys pump scent into the swamp water: she tastes new territory and lays more: +%d%% each, up to %d). Turtles at home give supply and swamp only.
+ja %s。巣母の産卵を速める要素は3つあり、効果は足し合わされます：成長の段階、近くにいる父獣1体ごと（現実の一部のトカゲと同じく、雄がいると雌の卵が早まります：1体ごとに+%d%%）、そして巣母と他の数に入る塚亀から%dマス以上離れた新しい土地に根付いた塚亀1体ごと（その煙突が沼の水に匂いを送り込み、巣母は新しい縄張りを感じ取って産卵を増やします：1体ごとに+%d%%、最大%d体）。拠点内の塚亀は補給と沼地だけを与えます。
+
+> stage %d
+ja 段階%d
+
+> %s near
+ja 近くに%s
+
+> %d fathers
+ja 父獣%d体
+
+> 1 expansion
+ja 拡張拠点1か所
+
+> %d expansions
+ja 拡張拠点%dか所
+
+> Laying +%d%%: %s
+ja 産卵+%d%%：%s
+
+> Laying: no lever yet
+ja 産卵：強化要素なし
+
+> A grub turns into it now: pick it on a grub's card.
+ja 今すぐ幼虫がこれに変わります：幼虫のカードで選んでください。
+
+> %d eggs
+ja 卵%d個
+
+> too far from the Mother
+ja 巣母から遠すぎる
+
+> dry
+ja 枯渇
+
+> FATHER RANGE
+ja 父獣の範囲
+
+> IN RANGE
+ja 範囲内
+
+> OUT OF RANGE
+ja 範囲外
+
+> ROOT HERE
+ja ここに根付く
+
+> Off the map.
+ja マップの外です。
+
+> A cliff is in the way.
+ja 崖が邪魔です。
+
+> Blocked: trees, rocks or water.
+ja 障害物：木、岩、または水。
+
+> Blocked: a building or a rooted creature is in the way.
+ja 障害物：建物か根付いた生き物があります。
+
+> Not on a ramp (only a Mound Turtle roots across one).
+ja 坂道には不可（坂道をまたいで根付けるのは塚亀だけ）。
+
+> Uneven ground: it needs level ground.
+ja 地面が平らではありません：平地が必要です。
+
+> Blocked: another creature roots there.
+ja 障害物：別の生き物がそこに根付きます。
+
+> No swamp here: a Rootmaw roots only on your swamp (root a Mound Turtle to spread it).
+ja ここに沼地はありません：根顎獣は自軍の沼地にしか根付けません（塚亀を根付かせて沼地を広げましょう）。
+
+> Too close to another Rootmaw's planned ground.
+ja 別の根顎獣の予定地に近すぎます。
+
+> Out of range: he must nest within %d tiles of the Brood Mother.
+ja 範囲外：巣母から%dマス以内に巣を構える必要があります。
+
+> The %s can't root there: %s
+ja %sはそこに根付けません：%s
+
+> The %s can't get to that spot.
+ja %sはその地点にたどり着けません。
+
+> A grub can't turn into that.
+ja 幼虫はそれに変われません。
+
+> The grub can't turn into a %s: %s
+ja 幼虫は%sに変われません：%s
+
+> The grub can't get to that spot.
+ja 幼虫はその地点にたどり着けません。
+
+> A %s has grown from its cocoon, rooted.
+ja %sが繭から育ち、根付きました。
+
+> OPTIMAL EXPANSION SPOT
+ja 最適な拡張地点
+
+> EXPANSION SPOT
+ja 拡張地点
+
+> A Rootmaw's ground is spent: UPROOT it and root it on fresh ground, outside the old circles.
+ja 根顎獣の土地が尽きました：根を抜き、古い円の外の新しい土地に根付かせてください。
+
+> A Rootmaw's ground is running low (%d%% left): plan fresh ground for it.
+ja 根顎獣の土地が残りわずかです（残り%d%%）：新しい土地を計画してください。

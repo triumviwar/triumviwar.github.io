@@ -1,0 +1,358 @@
+# Japanese for tools/i18n/07_clockwork_roster.txt (see docs/more_languages.md)
+
+> Tin Militia
+ja ブリキ民兵
+
+> Scrapper
+ja 解体兵
+
+> Rail Rifleman
+ja 鉄路ライフル兵
+
+> Work Car
+ja 作業車
+
+> Plate Wagon
+ja 装甲貨車
+
+> Heavy Locomotive
+ja 重機関車
+
+> Carrier Car
+ja 母艦車
+
+> Tesla Locomotive
+ja テスラ機関車
+
+> Storm Engine
+ja 嵐機関
+
+> Rail Yard
+ja 操車場
+
+> Cheap tin spearmen, four to an order, that fight only within 7 tiles of the Line: orders to go farther are cut short at the edge of that ground, and near the Line they never run down. They climb into a Heavy Locomotive or a Storm Engine as its crew (aboard they stay wound and safe), and when they fall they feed a nearby Scrapper.
+ja 安価なブリキの槍兵。1回の命令で4体、鉄路から7タイル以内でしか戦えません。それより遠くへの命令はその範囲の端で打ち切られ、鉄路の近くではゼンマイ切れになりません。重機関車や嵐機関に乗員として乗り込み（乗車中はゼンマイが保たれ安全）、倒れると近くの解体兵の糧になります。
+
+> A walking scrapheap with a cutting arm. Whenever anything dies near it, friend or foe, it salvages the wreck: up to 5 stacks of +10% damage and +4% speed, one stack lost every 4 s (a fallen Tin Militia counts double). It mends a little while it salvages. Strong where the dead pile up, nothing special in a quiet fight.
+ja 切断アームを持つ歩くスクラップの山。敵味方を問わず近くで何かが倒れるたびに残骸を回収します：最大5スタックまで攻撃力+10%、速度+4%、4秒ごとに1スタック減少（倒れたブリキ民兵は2倍に数えます）。回収中は少し修復します。死体が積み上がる場所では強く、静かな戦いでは特に目立ちません。
+
+> Lightning rifle. Standing on or beside the Line (2 tiles) it reaches 30% farther and hits 30% harder, drawing on the pipe. He can ride a Troop Train (RIDE) and shoot from the carriage.
+ja 雷のライフル。鉄路の上か隣（2タイル）に立つと、管から力を引き出して射程が30%伸び、30%強く撃ちます。兵員列車に乗り（乗車）、車両から射撃できます。
+
+> A rail car with a crew of 3 Winders (4 at most) and the building crates: it replaces the Winder as the Line's builder. Pick it to BUILD (it runs along the Line to the site, crew go out and build), and the crew mend, wind and lay within 6 tiles of it, then walk back aboard. CREW OUT sends them all out, CREW IN calls them back. Lose the car and the crew are stranded, slow on their feet. Rail-bound.
+ja ねじ巻き3人（最大4人）を乗せ、建築用の木箱を積んだ鉄道車両：ねじ巻きに代わって鉄路の建設役を務めます。選んで建築すると鉄路に沿って現場へ走り、乗員が降りて建てます。乗員は車両から6タイル以内で修理、巻き上げ、敷設を行い、歩いて車両に戻ります。乗員を出すで全員降ろし、乗員を戻すで呼び戻します。車両を失うと乗員は取り残され、徒歩では遅くなります。鉄路専用。
+
+> A moving gate: its body blocks the track across 3 tiles and enemy ground units cannot pass it (yours can). PLATES raises side shields for 6 s: wider block, and your units near it take only 40% of ranged hits. Weak to siege: cannons, mortars and heavy hitters do double damage to it. Rail-bound.
+ja 動く門：車体が線路を3タイルにわたって塞ぎ、敵の地上ユニットは通れません（味方は通れます）。装甲板で6秒間側面の盾を上げます：塞ぐ幅が広がり、付近の味方は遠距離攻撃を40%しか受けません。攻城に弱く、大砲・臼砲・重い攻撃は2倍のダメージを与えます。鉄路専用。
+
+> Slow armoured train with a cannon turret: full damage on the rails. SET UP takes it off the rails (up to 6 tiles from the Line) as a ground battery, but then it needs Tin Militia aboard to stay steamed: with a full crew of 3 it fires at 60% power, with none it is helpless. BOARD sends the Tin Militia selected with it aboard; they stay wound and safe inside. PACK drives it back to the rails.
+ja 砲塔を備えた低速の装甲列車：線路上では全力で撃ちます。設置で線路を離れ（鉄路から最大6タイル）地上砲台になりますが、蒸気を保つにはブリキ民兵の乗車が必要です：乗員3人が揃えば60%の力で撃ち、いなければ無力です。乗車で一緒に選んだブリキ民兵を乗り込ませます。車内ではゼンマイが保たれ安全です。撤収で線路に戻ります。
+
+> A rail wagon with a landing deck for 2 Ornithopters (DOCK them on it). Landed flyers are healed, wound up and recharged. A landed Ornithopter can CARRY one small unit (a Winder) and DROP it elsewhere. One per team. Rail-bound.
+ja オーニソプター2機の着陸甲板を持つ貨車（ドッキングで着陸）。着陸した飛行ユニットは回復し、巻き上げられ、再充電されます。着陸したオーニソプターは小型ユニット（ねじ巻き）を1体運搬し、別の場所で降ろせます。1チームに1両。鉄路専用。
+
+> Zaps along the Line, flyers too. Its bolts jump to 2 more enemies and then along the pipe to enemies beside the Line; the more pressure under it, the harder it hits, and your constructs it passes are overcharged. Rail-bound.
+ja 鉄路に沿って電撃を放ち、飛行ユニットにも当たります。雷は敵2体に跳び移り、さらに管を伝って鉄路脇の敵へ。下の圧力が高いほど強く、通り過ぎた味方の機械は過充電されます。鉄路専用。
+
+> Rail-bound zoning engine. THUNDER raises a big storm for 9 s up to 330 px away: it hurts and slows everything of the enemy inside. SET UP puts it off the rails (6 tiles from the Line), but then it needs Tin Militia aboard and storms at 60% damage and 70% size.
+ja 鉄路専用の制圧機関。雷鳴で最大330px先に9秒間の大嵐を起こし、範囲内の敵すべてを傷つけて減速させます。設置で線路を離れます（鉄路から6タイル）が、ブリキ民兵の乗車が必要で、嵐の威力は60%、大きさは70%になります。
+
+> Builds the rail vehicles: Work Cars, Plate Wagons, Heavy Locomotives, Carrier Cars, Tesla Locomotives and Storm Engines. They come out onto the Line beside it, so it must touch the Line (it runs at the Line's pressure). Needs an Assembly Works.
+ja 鉄道車両を作ります：作業車、装甲貨車、重機関車、母艦車、テスラ機関車、嵐機関。車両はすぐ脇の鉄路に出てくるため、鉄路に接している必要があります（鉄路の圧力で稼働）。組立工房が必要です。
+
+> CLOCKWORK LAB
+ja 時計仕掛けラボ
+
+> One tap: you as the Clockwork on an open test map against a computer that never attacks, with plenty of ore, a Line, a Rail Yard and every new experimental unit and building unlocked. Spawn anything from the SANDBOX panel. For trying the experimental Clockwork roster.
+ja ワンタップで：攻撃してこないコンピューターを相手に、開けたテストマップで時計仕掛けを操作します。鉱石は十分、鉄路と操車場があり、新しい試作ユニットと建物はすべて解放済み。サンドボックスのパネルから何でも出現させられます。時計仕掛けの試作編成を試すためのものです。
+
+> CLOCKWORK LAB: open SANDBOX, tab CLOCK, to spawn the new units (rail vehicles land on the Line). The Rail Yard and Assembly Works train them too. The enemy never attacks.
+ja 時計仕掛けラボ：サンドボックスの「時計」タブを開いて新ユニットを出現させます（鉄道車両は鉄路の上に現れます）。操車場と組立工房でも訓練できます。敵は攻撃してきません。
+
+> Tap a finished piece of your Line.
+ja 完成した自分の鉄路をタップしてください。
+
+> There is a siding here already.
+ja ここにはすでに側線があります。
+
+> A siding needs a straight piece with no joint.
+ja 側線には継ぎ目のないまっすぐな区間が必要です。
+
+> No free ground beside it for the side arm.
+ja 脇に側線を伸ばす空き地がありません。
+
+> Too close to another siding (%d tiles apart at least).
+ja 他の側線に近すぎます（最低%dタイル離す必要があります）。
+
+> Only %d %s per side.
+ja 1陣営につき%d台の%sまでです。
+
+> It is set up already: PACK it first.
+ja すでに設置済みです：先に撤収してください。
+
+> Too far from the Line (%d tiles at most).
+ja 鉄路から遠すぎます（最大%dタイル）。
+
+> No room to set up there.
+ja そこには設置する余地がありません。
+
+> The plates are up already.
+ja 装甲板はすでに上がっています。
+
+> The plates are cooling: %d s.
+ja 装甲板の冷却中：%d秒。
+
+> It must be landed on a Carrier Car.
+ja 母艦車に着陸している必要があります。
+
+> It carries one already.
+ja すでに1体運んでいます。
+
+> No small unit beside the car.
+ja 車両の脇に小型ユニットがいません。
+
+> It carries nothing.
+ja 何も運んでいません。
+
+> Recharging: %d s.
+ja 再充電中：%d秒。
+
+> Set up first (or pack onto the rails).
+ja 先に設置してください（または撤収して線路へ）。
+
+> No Tin Militia aboard: it cannot steam.
+ja ブリキ民兵が乗っていません：蒸気を起こせません。
+
+> Aboard a machine: wound and safe.
+ja 機械に乗車中：ゼンマイは保たれ安全。
+
+> Holds ground within %d tiles of the Line.
+ja 鉄路から%dタイル以内を守ります。
+
+> Salvage x%d of %d: +%d%% damage, +%d%% speed, one stack lost every %d s.
+ja 回収 x%d／%d：攻撃力+%d%%、速度+%d%%、%d秒ごとに1スタック減少。
+
+> Beside the Line: +%d%% range, +%d%% damage.
+ja 鉄路の傍：射程+%d%%、攻撃力+%d%%。
+
+> Too far from the Line for the bonus (+%d%% range, +%d%% damage).
+ja 鉄路から遠すぎてボーナスなし（射程+%d%%、攻撃力+%d%%）。
+
+> Crew %d (%d aboard, %d out).
+ja 乗員%d（乗車%d、外%d）。
+
+> Plates up for %d s: ranged hits on your units near it do %d%%.
+ja 装甲板展開中 %d秒：付近の味方への遠距離攻撃は%d%%。
+
+> Plates cooling: %d s.
+ja 装甲板の冷却中：%d秒。
+
+> A gate across the track for enemy ground units.
+ja 敵の地上ユニットを線路で阻む門。
+
+> On the rails. Crew %d/%d.
+ja 線路上。乗員%d/%d。
+
+> SET UP. Crew %d/%d: power %d%%.
+ja 設置済み。乗員%d/%d：出力%d%%。
+
+> Off the rails. Crew %d/%d: power %d%%.
+ja 線路外。乗員%d/%d：出力%d%%。
+
+> SET UP. Crew %d/%d: helpless without crew.
+ja 設置済み。乗員%d/%d：乗員なしでは無力。
+
+> Off the rails. Crew %d/%d: helpless without crew.
+ja 線路外。乗員%d/%d：乗員なしでは無力。
+
+> Deck: %d of %d seats free.
+ja 甲板：%d／%d席が空き。
+
+> Pressure under it: %d%%.
+ja 下の圧力：%d%%。
+
+> Landed on a Carrier Car: healing, winding up, recharging.
+ja 母艦車に着陸中：回復、巻き上げ、再充電。
+
+> Carrying a %s.
+ja %sを運搬中。
+
+> SIDING
+ja 側線
+
+> CREW OUT
+ja 乗員を出す
+
+> CREW IN
+ja 乗員を戻す
+
+> PLATES
+ja 装甲板
+
+> SET UP
+ja 設置
+
+> BOARD
+ja 乗車
+
+> THUNDER
+ja 雷鳴
+
+> DOCK
+ja ドッキング
+
+> CARRY
+ja 運搬
+
+> DROP
+ja 降ろす
+
+> Siding
+ja 側線
+
+> Tap a straight piece of your Line to give it (or take away) a side arm where a vehicle waits for another to pass (%d ore; one every %d tiles).
+ja 自分の鉄路のまっすぐな区間をタップして、車両が他の車両の通過を待つ側線を付けます（または外します）（鉱石%d、%dタイルごとに1つ）。
+
+> Tap a straight piece of the Line.
+ja 鉄路のまっすぐな区間をタップしてください。
+
+> The crew come out and work within %d tiles of the car.
+ja 乗員が降りて、車両から%dタイル以内で作業します。
+
+> They are out already.
+ja すでに降りています。
+
+> The crew walk back aboard.
+ja 乗員が歩いて車両に戻ります。
+
+> Side plates up for %d s.
+ja 側面の装甲板を%d秒間展開。
+
+> Packing: back onto the rails.
+ja 撤収中：線路に戻ります。
+
+> Tap the ground (up to %d tiles from the Line) to set up. It needs Tin Militia aboard there.
+ja 地面をタップして設置します（鉄路から最大%dタイル）。そこではブリキ民兵の乗車が必要です。
+
+> %d Tin Militia climb aboard.
+ja ブリキ民兵%d体が乗り込みます。
+
+> Select Tin Militia with it first (they must be within their ground).
+ja 先に一緒にブリキ民兵を選択してください（彼らの守備範囲内にいる必要があります）。
+
+> The crew climb out.
+ja 乗員が降ります。
+
+> Tap where the storm should break (up to %d px away).
+ja 嵐を起こす場所をタップしてください（最大%dpx先）。
+
+> The Carrier Car's deck is full.
+ja 母艦車の甲板が満杯です。
+
+> %d Ornithopter(s) fly to the deck.
+ja オーニソプター%d機が甲板へ飛びます。
+
+> Land on a Carrier Car first (DOCK).
+ja 先に母艦車に着陸してください（ドッキング）。
+
+> A small unit climbs aboard.
+ja 小型ユニットが乗り込みます。
+
+> Tap where to set it down.
+ja 降ろす場所をタップしてください。
+
+> Crew out
+ja 乗員を出す
+
+> Work Car: every Winder comes out and works (builds, mends, winds) near the car. Heavy Locomotive and Storm Engine: the Tin Militia aboard climb down.
+ja 作業車：すべてのねじ巻きが降りて、車両の近くで作業（建設、修理、巻き上げ）します。重機関車と嵐機関：乗っているブリキ民兵が降ります。
+
+> Crew in
+ja 乗員を戻す
+
+> The Winders walk back aboard the car and wait there, safe.
+ja ねじ巻きが歩いて車両に戻り、そこで安全に待機します。
+
+> Raise the plates
+ja 装甲板を上げる
+
+> Side plates go up for a few seconds: the gate widens and your units near the wagon take far less from ranged fire. Then they cool down.
+ja 側面の装甲板が数秒間上がります：門が広がり、貨車付近の味方は遠距離攻撃をはるかに受けにくくなります。その後、冷却されます。
+
+> Set up off the rails
+ja 線路を離れて設置
+
+> Drive off the Line (a few tiles at most) and set up on the ground. Without Tin Militia aboard it is helpless; with a full crew it works at reduced power.
+ja 鉄路を離れ（数タイルまで）地上に設置します。ブリキ民兵が乗っていなければ無力で、乗員が揃っても出力は低下します。
+
+> Board
+ja 乗車
+
+> The Tin Militia selected with the machine climb aboard as its crew. Aboard they are wound and safe.
+ja 機械と一緒に選んだブリキ民兵が乗員として乗り込みます。乗車中はゼンマイが保たれ安全です。
+
+> Thunder
+ja 雷鳴
+
+> Raise a big thunderstorm at a spot in range: slow damage and slowed movement for the enemy inside. Then it recharges.
+ja 射程内の地点に大きな雷雨を起こします：範囲内の敵にじわじわとダメージを与え、移動を遅くします。その後、再充電します。
+
+> Dock
+ja ドッキング
+
+> The selected Ornithopters fly to the Carrier Car and land: they are healed, rewound and recharged there.
+ja 選択したオーニソプターが母艦車へ飛んで着陸し、そこで回復、巻き上げ、再充電されます。
+
+> Carry
+ja 運搬
+
+> A landed Ornithopter takes a small unit standing by the car aboard.
+ja 着陸したオーニソプターが、車両の脇に立つ小型ユニットを乗せます。
+
+> Drop
+ja 降ろす
+
+> Fly to a spot and set the passenger down.
+ja 地点へ飛び、乗っているユニットを降ろします。
+
+> COUPLE
+ja 連結
+
+> UNCOUPLE
+ja 切り離し
+
+> Couple
+ja 連結
+
+> Uncouple
+ja 切り離し
+
+> Hook the selected rail vehicles (and trains) into one train: the one with a Heavy Locomotive (else another locomotive) leads and waits, the others drive to its last car and hook on. Driving a vehicle into an idle one hooks it on too. A train moves as one at the speed of its slowest car and takes one order; each car keeps its job. A Heavy Locomotive shields the other cars.
+ja 選択した鉄道車両（と列車）を1本の列車に連結します：重機関車（なければ別の機関車）が先頭で待ち、他はその最後尾まで走って連結します。待機中の車両に突っ込んでも連結します。列車は最も遅い車両の速度でまとまって動き、命令は1つ。各車両は役目を保ちます。重機関車は他の車両を守ります。
+
+> Split the train in front of the car you tapped (the last car if you selected the whole train). The rear part becomes a train of its own. A car that dies splits the train too.
+ja タップした車両の前で列車を切り離します（列車全体を選んだ場合は最後尾の車両）。後ろの部分が独立した列車になります。車両が壊れても列車は分かれます。
+
+> Select two or more rail vehicles (or trains) to couple.
+ja 連結するには鉄道車両（または列車）を2つ以上選択してください。
+
+> A train holds %d cars at most.
+ja 列車は最大%d両までです。
+
+> A vehicle could not reach the train to couple.
+ja 連結のため列車にたどり着けない車両がありました。
+
+> The selected vehicles drive to the last car and hook on.
+ja 選択した車両が最後尾まで走って連結します。
+
+> The train is split in front of the car you tapped (the last car if none).
+ja タップした車両（なければ最後尾）の前で列車を切り離しました。
+
+> No train selected.
+ja 列車が選択されていません。
+
+> Train of %d, car %d (%s leads): it goes at the speed of its slowest car.
+ja %d両編成、%d両目（%sが先頭）：最も遅い車両の速度で進みます。
+
+> The Heavy Locomotive shields it: %d%% less damage.
+ja 重機関車が守っています：ダメージ%d%%減。

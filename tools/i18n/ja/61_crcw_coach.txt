@@ -1,0 +1,16 @@
+# Japanese for tools/i18n/61_crcw_coach.txt (see docs/more_languages.md)
+
+> %s's wave stays out: only scouts are by its buildings at home.
+ja %sの部隊は出撃を続けます：本拠の建物の傍にいるのは偵察だけです。
+
+> %s's wave stays out: a raid worth %s at home is left to the soldiers there (the wave is worth %s).
+ja %sの部隊は出撃を続けます：本拠への価値%sの襲撃は現地の兵士に任せます（部隊の価値は%s）。
+
+> %s keeps training labourers for its Farms (%s for %s halls, it wants %s) while its army holds half the enemy's.
+ja %sは農場のために労働者の訓練を続けます（%s人で本拠%s箇所分、目標%s）。軍は敵の半分を保っています。
+
+> %s holds its %s back: a rush is read, soldiers first.
+ja %sは%sを控えます：ラッシュと読んだので、兵士が先です。
+
+> %s puts %s idle cogs into %s Clock Soldiers (no step of its build was waiting for them).
+ja %sは遊んでいる歯車%sを時計兵%s体につぎ込みます（ビルドのどの段階もそれを待っていませんでした）。

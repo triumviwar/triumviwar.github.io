@@ -1,0 +1,37 @@
+# Japanese for tools/i18n/15_shield.txt (see docs/more_languages.md)
+
+> The machine's plain front-line soldier: a clock-hand sword and a pocket-watch-cover shield. Quick on its feet but light. SHIELD FORWARD (once SHIELD WALL is researched at the Light Works) raises the shield in front: slower, but tougher, and much tougher against shots from the front. Made at the Light Works.
+ja 機械の素朴な前線兵：時計の針の剣と、懐中時計の蓋の盾。足は速いが軽装です。盾構え（軽工房で盾の壁を研究後）で盾を前に構えます：遅くなりますが頑丈になり、正面からの射撃にはずっと強くなります。軽工房で作れます。
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Netters and Pendulums once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension; a Pendulum only while the Works runs on its BIG gear). It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+ja 時計仕掛けの兵舎：吊り下げラインで時計兵を組み立てる細長い工場です。脱進機が稼働し、主ゼンマイの輪がこの輪と噛み合えば、跳躍兵・投網兵・振り子も作れます（張力が必要。振り子は工房が大歯車で動いているときのみ）。盾の壁（時計兵の盾構え。これも張力が必要）を研究します。歯車網との連結を保つ必要があります。
+
+> Shield Wall
+ja 盾の壁
+
+> SHIELD WALL
+ja 盾の壁
+
+> Drilled to hold the shield in front: every Clock Soldier gets 10 more health and SHIELD FORWARD. Raised, it walks 40% slower and swings a little slower, but has 1 more armour and takes half the damage from shots coming from the front (a fifth less from blows from the front).
+ja 盾を前に構える訓練：時計兵すべての体力が10増え、盾構えを使えるようになります。構えると歩く速度が40%落ち、攻撃も少し遅くなりますが、装甲+1、正面からの射撃のダメージは半分（正面からの打撃は5分の1軽減）になります。
+
+> SHIELD FORWARD
+ja 盾構え
+
+> Shield forward
+ja 盾構え
+
+> The Clock Soldiers raise their shields in front (%.1f s to switch, standing still): %d%% slower, +%d armour, %d%% less from shots and %d%% less from blows coming from the front; they still fight, a little slower. Nothing against blows from the side or behind, nor against splash. Press again to lower the shields.
+ja 時計兵が盾を前に構えます（切替%.1f秒、静止中）：速度%d%%低下、装甲+%d、正面からの射撃%d%%軽減、正面からの打撃%d%%軽減。攻撃は続けますが少し遅くなります。側面や背後からの打撃、範囲攻撃には効果がありません。もう一度押すと盾を下ろします。
+
+> Research SHIELD WALL at a Light Works first.
+ja 先に軽工房で盾の壁を研究してください。
+
+> Only Clock Soldiers.
+ja 時計兵のみ。
+
+> SHIELD FORWARD: raising the shield...
+ja 盾構え：盾を構えています…
+
+> SHIELD FORWARD: %d%% slower, armour %d, %d%% less from shots in front.
+ja 盾構え：速度%d%%低下、装甲%d、正面からの射撃%d%%軽減。

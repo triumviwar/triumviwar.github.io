@@ -1,0 +1,46 @@
+# Japanese for tools/i18n/67_reload_command.txt (see docs/more_languages.md)
+
+> RELOAD
+ja 装填
+
+> Reload
+ja 装填
+
+> Each one below a full load walks to the nearest powder that can fill it now (a Powder Wagon, a keg, or a Mill, Barracks or Town Hall while the bank has powder), stays until full, then walks back to where it was. Shift: after its other orders.
+ja 弾が満タンでない各ユニットが、今補充できる最寄りの火薬（火薬馬車、火薬樽、または備蓄に火薬がある間の火薬工場・兵舎・市庁舎）へ歩いて行き、満タンになるまで留まり、元の場所へ戻ります。Shift：他の命令の後に。
+
+> No powder to reload from now.
+ja 今は補充できる火薬がありません。
+
+> Nearest powder: %s.
+ja 最寄りの火薬：%s。
+
+> the Powder Mill
+ja 火薬工場
+
+> the Barracks
+ja 兵舎
+
+> the Town Hall
+ja 市庁舎
+
+> the Powder Wagon
+ja 火薬馬車
+
+> a powder keg
+ja 火薬樽
+
+> Off to reload: they come back once full.
+ja 装填に出発：満タンになったら戻ります。
+
+> No Powder Wagon, keg, or Mill, Barracks or Town Hall with powder to reload from.
+ja 補充できる火薬馬車、火薬樽、火薬のある火薬工場・兵舎・市庁舎がありません。
+
+> They are all full.
+ja 全員満タンです。
+
+> Couldn't reach the powder: stopped.
+ja 火薬にたどり着けません：停止しました。
+
+> No more powder to reload from: the bank and the wagons are empty.
+ja 補充できる火薬がもうありません：備蓄も馬車も空です。

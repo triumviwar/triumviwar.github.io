@@ -1,0 +1,31 @@
+# Japanese for tools/i18n/47_cog_scatter.txt (see docs/more_languages.md)
+
+> SCATTER COGS
+ja 歯車散布
+
+> Scatter cogs
+ja 歯車散布
+
+> Tap a spot within %d tiles (it rolls closer if it must): the key arm winds, then the hopper flings cogs, bolts and springs that litter a circle of %.1f tiles for %d s. Enemies on the ground in the litter move %d%% slower (their attacks are not slowed); flyers and your own units are not slowed. The hopper refills in %d s.
+ja %dタイル以内の地点をタップ（必要なら近くまで転がります）：鍵の腕が巻かれ、ホッパーが歯車、ボルト、バネを放り出し、%.1fタイルの円に%d秒間散らばります。散らばった中の地上の敵は移動が%d%%遅くなります（攻撃は遅くなりません）。飛行ユニットと味方は遅くなりません。ホッパーの補充に%d秒かかります。
+
+> %d cogs  ·  %d s
+ja 歯車%d  ·  %d秒
+
+> Only a Great Winder can SCATTER COGS.
+ja 歯車散布は大ねじ巻きだけが使えます。
+
+> The hopper is still filling: SCATTER COGS in %d s.
+ja ホッパーを補充中：歯車散布まで%d秒。
+
+> Not enough cogs: SCATTER COGS needs %d.
+ja 歯車が足りません：歯車散布には%d必要です。
+
+> Tap where to SCATTER COGS (enemies on the ground in the litter are slowed)
+ja 歯車散布の地点をタップ（散らばった中の地上の敵は遅くなります）
+
+> Click where to SCATTER COGS (enemies on the ground in the litter are slowed)
+ja 歯車散布の地点をクリック（散らばった中の地上の敵は遅くなります）
+
+> %d cogs: litters %.1f tiles for %d s; enemies on the ground in it move %d%% slower.
+ja 歯車%d：%.1fタイルに%d秒間散らばり、その中の地上の敵は%d%%遅くなります。

@@ -1,0 +1,37 @@
+# Japanese for tools/i18n/14_pit_ground.txt (see docs/more_languages.md)
+
+> Too close to another Feeding Pit: their grounds would overlap.
+ja 他の餌場に近すぎます：地面が重なってしまいます。
+
+> Too close: the grounds would overlap
+ja 近すぎます：地面が重なります
+
+> Fresh ground: %d biomass
+ja 新しい地面：バイオマス%d
+
+> Old ground: %d biomass left
+ja 古い地面：バイオマス残り%d
+
+> Old ground, spent: this pit would yield nothing
+ja 古い地面、枯渇：この餌場は何も生みません
+
+> Old ground: %d%%
+ja 古い地面：%d%%
+
+> Old ground: spent
+ja 古い地面：枯渇
+
+> Ground: %d%%
+ja 地面：%d%%
+
+> Ground: %d%% (%d biomass)%s · each load is worth %.1f
+ja 地面：%d%%（バイオマス%d）%s · 1回の運搬の価値 %.1f
+
+> spent: it yields nothing, grow a new pit on fresh ground
+ja 枯渇：何も生みません。新しい地面に餌場を育ててください
+
+> A Feeding Pit's ground is spent: it yields nothing. Grow a new pit on fresh ground, outside the old circles.
+ja 餌場の地面が枯渇しました：何も生みません。古い円の外、新しい地面に餌場を育ててください。
+
+> A Feeding Pit's ground is running low (%d%% left): plan a new pit on fresh ground.
+ja 餌場の地面が残り少なくなっています（残り%d%%）：新しい地面に次の餌場を計画しましょう。
