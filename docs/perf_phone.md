@@ -157,3 +157,13 @@ changing how the match plays (or without moving it off GDScript).
 4. Watching in SPEED, a side's gold expansion marks keep the start's rating (a new hall elsewhere doesn't move them).
 5. RENDER RESOLUTION stays FULL by default on phones (the processor is the limit, not the graphics chip).
 6. The powder smoke LIGHT by default in SPEED (a chosen level always wins).
+
+## Tests
+- The seeded match's trace (10 minutes, every unit, building, money and fog every 5 s): identical on 0.38.352, this branch
+  in LOOKS and this branch in SPEED (`perf_bench.gd ... trace:`).
+- tools/test_gear_links.gd: 0 failures (AICwLinks.find's new order).
+- tools/test_expansion_spots.gd: ALL OK (one run failed Highmoor's 4-player Clockwork ring, 5 of 8 laid: the test's 4-player
+  start layout is random (no seed); the rerun and 0.38.352 pass).
+- tools/test_gear_turn.gd: its "the same scene twice gives the same hash" check fails on 0.38.352 too (not from this job).
+- tools/test_hud_pass.gd: no script error.
+- A rendered run (xvfb, opengl3, SPEED, spectating) for 40 s: no script error.
