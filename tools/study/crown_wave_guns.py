@@ -10,7 +10,7 @@ or the first Crown, in slot 0). tools/cwg_watch.gd (in tools/qa_match.gd) counts
 count (result.json crown_ai guns) every fight's guns set at contact and firing in its first 10 s; AIGunHunt the hunts.
     python3 tools/study/crown_wave_guns.py run ARM [--jobs 2] [--end 900] [--only ck,cb,cc,kt] [--n 20] [--root FROZEN]
     python3 tools/study/crown_wave_guns.py report [ARM ...]
-ARM: on (the new code) | off (`cwg:off`: all of it, the hunt too).
+ARM: on (the new code) | off (`cwg:off`: all of it, the hunt too) | nohunt (`cwghunt:off`: the Crown's fixes only).
 Data: docs/crown_wave_guns/data/<arm>/<tag>/ (result.json, story.txt, planlog.txt)."""
 import os, sys, json, glob, statistics as st, math
 from concurrent.futures import ThreadPoolExecutor
@@ -18,7 +18,7 @@ from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import qa_matches as qm
 
-ARMS = {"off": ["cwg:off"], "on": []}
+ARMS = {"off": ["cwg:off"], "on": [], "nohunt": ["cwghunt:off"]}
 DATA = os.path.join(qm.ROOT, "docs/crown_wave_guns/data")
 OUT = "/tmp/claude-0/cwg_runs"
 PAIRS = {"ck": ("optimal", "clockwork", "optimal"), "cb": ("optimal", "brood", "optimal"),

@@ -1,0 +1,345 @@
+  P2 Crown  side 2  colour Red  AI: HARD, OPTIMAL
+[00:00] P2 Crown's plan: OPTIMAL: the common opening (the ramp Cottage, the Gate, the Barracks, the second Farm), a scout at once, then it picks its build from what it sees
+[00:00] P2 Crown's base layout at its main: 8 Cottage spots in 2 blocks at the back, 4 production rows' spots, 1 Farm and 1 Mill spots by the hall
+[00:00] P2 Crown's build order: the ramp Cottage (supply 6, 4 labourers, 100 gold)
+[00:02] P2 Crown sends a Labourer to scout
+[00:12] P2 Crown got its first Labourer
+[00:23] P2 Crown finished a Cottage
+[00:23] P2 Crown walled its ramp with a Cottage (1 pieces, 1 labourers on it)
+[00:23] P2 Crown's build order: the ramp Gate (supply 7, 5 labourers, 0 gold)
+[00:36] P2 Crown's ramp wall stands (1 pieces, 13 s after it was laid)
+[00:46] P2 Crown's build order: Farm 2 (supply 9, 7 labourers, 180 gold)
+[00:48] P1 Clockwork sends 1 Winder after the Crown's scouting Labourer
+[00:56] P1 Clockwork lets the Crown's scouting Labourer go (away past the leash)
+  P2 Crown: earned 380 gold total, has 130 + 0 powder | supply 10/18 | workers 8 | halls 1 | army (0 value): none | kills +0 (0) losses +0 (0) | soil 96% | saltpetre 100% | efficiency 60%
+[01:16] P2 Crown finished a Farm
+[01:17] P1 Clockwork sends 2 Winders after the Crown's scouting Labourer
+[01:27] P2 Crown scouted: NORMAL [a standard opening] (1 halls, 2 economy, 0 military buildings, 0 supply of army): OPTIMAL picks its build from this
+[01:27] P2 Crown's plan: Timing attack, a build order of 12 steps from here (scripts/ai_crown.gd)
+[01:27] P2 Crown's plan: optimal: reads NORMAL [a standard opening]: picks Timing attack (a timing attack)
+[01:34] P1 Clockwork killed the Crown's scouting Labourer at 1:34
+[01:46] P2 Crown's build order: a Cottage (supply 13/18) (supply 13, 11 labourers, 210 gold)
+  P2 Crown: earned 760 gold total, has 160 + 0 powder | supply 14/18 | workers 12 | halls 1 | army (0 value): none | kills +0 (0) losses +1 (1) | soil 92% | saltpetre 100% | efficiency 63%
+[02:07] P2 Crown finished a Cottage
+[02:18] P2 Crown is expanding to fresh land (left at its best hall: 87%), 18 tiles from its main (its build order)
+[02:18] P2 Crown's build order: Town Hall 2 (supply 15, 13 labourers, 90 gold)
+[02:18] P2 Crown's build order: the ramp Cottage (supply 15, 13 labourers, 90 gold)
+[02:18] P2 Crown's build order: the ramp Gate (supply 15, 13 labourers, 90 gold)
+[02:18] P2 Crown plans a walled expansion: 69 ways-in cells (radius 16), 8 building slots, 44 palisade, 2 gate
+[02:38] P2 Crown sends 1 Labourer after the Clockwork's scouting Winder
+[02:43] P2 Crown scouted: GREEDY [no army and no production at its base] (its base seen (97%) at 2:43: no army, no production building; 2 economy buildings, 8 workers, 0 wall pieces): OPTIMAL picks its build from this
+[02:43] P2 Crown's plan: optimal: reads GREEDY [no army and no production at its base]: keeps Timing attack (a timing attack)
+[02:46] P2 Crown finished a Town Hall (expansion)
+[02:47] P2 Crown sends 2 Labourers after the Clockwork's scouting Winder
+[02:51] P2 Crown lets the Clockwork's scouting Winder go (away past the leash)
+[02:52] P2 Crown lets the Clockwork's scouting Winder go (away past the leash)
+  P2 Crown: earned 1140 gold total, has 40 + 0 powder | supply 16/36 | workers 16 | halls 2 | army (0 value): none | kills +0 (0) losses +0 (1) | soil 87% 100% | saltpetre 100% 100% | efficiency 71%
+[03:02] P2 Crown's plan: a Farm at its new hall at once (15 s after it stood)
+[03:10] P2 Crown's build order: Barracks 1 (supply 19, 16 labourers, 300 gold)
+[03:10] P2 Crown's build order: Powder Mill 1 (supply 19, 16 labourers, 200 gold)
+[03:10] P2 Crown's build order: Farm 2 (supply 19, 16 labourers, 200 gold)
+[03:10] P2 Crown's build order: Musketeers from now on (supply 19, 16 labourers, 200 gold)
+[03:29] P2 Crown sends 1 Labourer after the Clockwork's scouting Winder
+[03:30] P2 Crown lets the Clockwork's scouting Winder go (away past the leash)
+[03:31] P2 Crown finished a Farm
+[03:37] P2 Crown finished a Cottage
+[03:41] P2 Crown finished a Powder Mill
+[03:43] P2 Crown's plan: the army first: 0 of army against the 139 it reckons the enemy has (it wants 60%): the labourers and the tech wait for the soldiers
+[03:46] P2 Crown plans palisade for an empty wall slot at its new hall (4 pieces, laid later)
+[03:46] P2 Crown plans palisade for an empty wall slot at its new hall (4 pieces, laid later)
+[03:46] P2 Crown plans palisade for an empty wall slot at its new hall (3 pieces, laid later)
+[03:46] P2 Crown plans palisade for an empty wall slot at its new hall (2 pieces, laid later)
+[03:46] P2 Crown plans palisade for an empty wall slot at its new hall (2 pieces, laid later)
+[03:46] P2 Crown plans palisade for an empty wall slot at its new hall (2 pieces, laid later)
+[03:50] P2 Crown sends 1 Labourer after the Clockwork's scouting Winder
+[03:51] P2 Crown lets the Clockwork's scouting Winder go (away past the leash)
+[03:55] P2 Crown finished a Barracks
+  P2 Crown: earned 2280 gold total, has 30 + 4 powder | supply 26/44 | workers 24 | halls 2 | army (0 value): none | kills +0 (0) losses +0 (1) | soil 75% 100% | saltpetre 100% 100% | efficiency 48%
+[04:01] P2 Crown's build order: Foundry 1 (supply 28, 24 labourers, 110 gold)
+[04:01] P2 Crown's build order: Horse Breeder 1 (supply 28, 24 labourers, 10 gold)
+[04:01] P2 Crown's build order: labourers up to 30 (supply 28, 24 labourers, 10 gold)
+[04:12] P2 Crown finished a Farm
+[04:12] P2 Crown sends 1 Labourer after the Clockwork's scouting Winder
+[04:14] P2 Crown lets the Clockwork's scouting Winder go (away past the leash)
+[04:15] P2 Crown finished a Powder Mill
+[04:17] P2 Crown sends a Labourer to scout again (trip 2)
+[04:28] P2 Crown finished a Horse Breeder
+[04:32] P2 Crown's build order: a Cottage (supply 32/44) (supply 32, 28 labourers, 90 gold)
+[04:44] P2 Crown's plan: the army first: 0 of army against the 266 it reckons the enemy has (it wants 60%): the labourers and the tech wait for the soldiers
+[04:46] P2 Crown finished a Foundry
+[04:47] P2 Crown got its first Musketeer
+[04:52] P2 Crown finished a Cottage
+[04:55] P2 Crown's build order: Barracks 2 (supply 35, 30 labourers, 160 gold)
+[04:55] P2 Crown's build order: a Cottage (supply 38/52) (supply 38, 30 labourers, 300 gold)
+[04:56] P1 Clockwork sends 2 Clock Soldiers after the Crown's scouting Labourer
+[04:57] P2 Crown scout under guard (Clock Soldier), backing out of range
+  P2 Crown: earned 3800 gold total, has 100 + 35 powder | supply 43/52 | workers 32 | halls 2 | army (60 value): 1 Musketeer | kills +1 (1) losses +0 (1) | soil 62% 96% | saltpetre 97% 100% | efficiency 51%
+[05:00] P2 Crown scout killed: it saw nothing to go on, will look again soon
+[05:00] P2 Crown could not see the enemy [the scout was killed] (the scout was killed before it saw the base): that proves nothing; no army for it, keeps to Timing attack and looks again soon
+[05:01] P1 Clockwork killed the Crown's scouting Labourer at 5:01
+[05:10] P2 Crown got its first Horse
+[05:15] P2 Crown's first gun crewman went out of a Foundry to fetch a gun's horse (no hauler free)
+[05:17] P2 Crown got its first Horseman
+[05:17] P2 Crown finished a Cottage
+[05:17] P2 Crown's build order: a Cottage (supply 49/60) (supply 49, 33 labourers, 10 gold)
+[05:35] P2 Crown finished a Barracks
+[05:36] P2 Crown sends a Musketeer to scout again (trip 3)
+[05:37] P2 Crown's first Officer mounted (Horseman)
+[05:37] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[05:37] P2 Crown's scouts know: an enemy army of 210 (seen in the last 120 s), 2 enemy halls, tech none seen
+[05:38] P2 Crown finished a Cottage
+[05:44] P2 Crown's plan: the army first: 260 of army against the 503 it reckons the enemy has (it wants 60%): the labourers and the tech wait for the soldiers
+[05:47] P2 Crown's build order: a Cottage (supply 58/68) (supply 58, 38 labourers, 360 gold)
+  P2 Crown: earned 5700 gold total, has 570 + 112 powder | supply 67/68 | workers 40 | halls 2 | army (340 value): 2 Musketeer, 1 Gun Crewman, 3 Horseman, 1 Horse | kills +0 (1) losses +1 (2) | soil 49% 87% | saltpetre 89% 100% | efficiency 60%
+[06:01] P2 Crown float: the bank keeps growing with every producer busy: another Barracks
+[06:02] P2 Crown's first horse hauled by a hauler
+[06:02] P2 Crown got its first Field Cannon
+[06:08] P2 Crown's Horseman goes on to harass the workers (the scout found workers)
+[06:08] P2 Crown's scout found workers to hunt: it hands over to the raid
+[06:08] P2 Crown's first pistol shot (Horseman)
+[06:10] P2 Crown finished a Cottage
+[06:11] P2 Crown's build order: a Cottage (supply 67/76) (supply 67, 39 labourers, 320 gold)
+[06:12] P2 Crown scout under guard (Springer), backing out of range
+[06:15] P2 Crown scout killed: it saw nothing to go on, will look again soon
+[06:15] P2 Crown's Horseman goes home (hurt)
+[06:16] P2 Crown's Horseman was killed and a horse bolted loose (the first: anyone's to catch)
+[06:16] P2 Crown scouted: NORMAL [a standard opening] (2 halls, 5 economy, 0 military buildings, 12 supply of army): OPTIMAL picks its build from this
+[06:16] P2 Crown's plan: optimal: reads NORMAL [a standard opening]: keeps Timing attack (what it plays already answers it)
+[06:20] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[06:24] P2 Crown float: 590 free over a level of 520: 170 into units from its producers
+[06:28] P2 Crown's plan: meets a raid worth 140 at its workers with 3 soldiers worth 180; the rest of its army plays on
+[06:31] P2 Crown's first Field Cannon with a team of 2 horses
+[06:32] P2 Crown finished a Cottage
+[06:32] P2 Crown's build order: a Cottage (supply 75/84) (supply 75, 40 labourers, 920 gold)
+[06:40] P2 Crown's plan: the opening is over (the timing's window is shut: the Clockwork's economy is paying off; its waves weigh what it reckons from here): the milestones take over
+[06:40] P2 Crown queued research: Cavalry Charge
+[06:42] P2 Crown plans a walled expansion: 40 ways-in cells (radius 16), 8 building slots, 17 palisade, 1 gate
+[06:48] P2 Crown's Horseman goes on to harass the workers (the scout found workers)
+[06:48] P2 Crown's scout found workers to hunt: it hands over to the raid
+[06:49] P2 Crown's plan: the army first: 510 of army against the 860 it reckons the enemy has (it wants 60%): the labourers and the tech wait for the soldiers
+[06:49] P2 Crown finished a Barracks
+[06:55] P2 Crown's Horseman goes home (hurt)
+[06:55] P2 Crown finished a Cottage
+[06:57] P2 Crown got its first Officer
+  P2 Crown: earned 7220 gold total, has 10 + 127 powder | supply 79/92 | workers 43 | halls 2 | army (510 value): 3 Horseman, 1 Gun Crewman, 1 Field Cannon, 1 Musketeer, 1 Horse, 1 Officer | kills +7 (8) losses +8 (10) | soil 41% 79% | saltpetre 84% 99% | efficiency 25%
+[07:09] P2 Crown finished a Foundry
+[07:09] P2 Crown's plan: milestone Armoury waits: the army is far behind the enemy's (570 against the 1210 it reckons)
+[07:16] P2 Crown dropped a Cottage: nobody was coming to start it (refunded)
+[07:20] P2 Crown researched Cavalry Charge
+[07:37] P2 Crown's Horseman keeps away from Clock Soldier (the raid stays)
+[07:39] P1 Clockwork's Netter caught P2 Crown's Labourer
+[07:43] P2 Crown's plan: meets a raid worth 143 at its workers with 6 soldiers worth 308; the rest of its army plays on
+[07:49] P2 Crown finished a Town Hall (expansion)
+[07:51] P2 Crown sends a Labourer to scout again (trip 4)
+[07:51] P2 Crown's first attack goes out (23 supply, 0 Horsemen)
+[07:52] P2 Crown's wave meets the enemy before its line is formed: 9 muskets deploy into a line through the 0 already firing
+[07:56] P2 Crown's plan: its wave stays out: a raid worth 50 at home is left to the soldiers there (the wave is worth 821)
+[07:56] P2 Crown dropped a Barracks: nobody was coming to start it (refunded)
+[07:56] P2 Crown's Officer comes home (out alone, too slow to harass)
+[07:57] P2 Crown sends a Labourer to finish its Cottage (nobody was working on it)
+[07:58] P2 Crown sends another Labourer to its Farm site (its builder was pulled away)
+  P2 Crown: earned 8360 gold total, has 62 + 57 powder | supply 86/102 | workers 46 | halls 3 | army (1270 value): 2 Horseman, 3 Field Cannon, 7 Musketeer, 3 Officer, 1 Horse | kills +20 (28) losses +4 (14) | soil 28% 79% 100% | saltpetre 76% 98% 100% | efficiency 46%
+[08:15] P2 Crown's wave 2 goes out (33 supply; the next waits for 41)
+[08:22] P2 Crown: the soil around a Town Hall is running low (under 25%)
+[08:24] P2 Crown sends another Labourer to its Barracks site (its builder was pulled away)
+[08:24] P2 Crown finished a Farm
+[08:24] P2 Crown finished a Cottage
+[08:24] P2 Crown's fight at 6:11 at home (unformed): 1 gun near, 0 set at contact, 0 fired in its first 10 s; killed 1810, lost 830
+[08:26] P2 Crown's plan: milestone: Armoury 1 (47 labourers, 3 halls, army 39 supply)
+[08:29] P2 Crown scout under guard (Spring Ballista), backing out of range
+[08:31] P2 Crown scout killed: it saw nothing to go on, will look again soon
+[08:31] P2 Crown could not see the enemy [the scout was killed] (the scout was killed before it saw the base): that proves nothing; no army for it, keeps to Timing attack and looks again soon
+[08:32] P1 Clockwork's Netter caught P2 Crown's Musketeer
+[08:40] P1 Clockwork's Netter caught P2 Crown's Officer
+[08:48] P2 Crown finished a Cottage
+[08:50] P2 Crown plans palisade for an empty wall slot at its new hall (4 pieces, laid later)
+[08:50] P2 Crown plans palisade for an empty wall slot at its new hall (3 pieces, laid later)
+[08:50] P2 Crown plans palisade for an empty wall slot at its new hall (2 pieces, laid later)
+[08:50] P2 Crown plans palisade for an empty wall slot at its new hall (2 pieces, laid later)
+[08:54] P2 Crown's plan: meets a raid worth 181 at its workers with 5 soldiers worth 300; the rest of its army plays on
+[08:55] P2 Crown finished a Farm
+[09:00] P2 Crown finished a Powder Mill
+  P2 Crown: earned 9880 gold total, has 82 + 153 powder | supply 97/118 | workers 47 | halls 3 | army (1640 value): 2 Horseman, 4 Field Cannon, 7 Musketeer, 3 Horse, 5 Officer | kills +18 (46) losses +7 (21) | soil 24% 66% 100% | saltpetre 71% 92% 100% | efficiency 38%
+[09:06] P2 Crown finished a Church
+[09:06] P2 Crown sends a Officer to scout again (trip 5)
+[09:07] P2 Crown is expanding to fresh land (left at its best hall: 100%), 28 tiles from its main
+[09:07] P2 Crown finished a Armoury
+[09:08] P2 Crown found no wall plan for its new Town Hall (2 radii too small for its farms, 7 with a way in no palisade may close (e.g. (77, 45): Blocked.))
+[09:08] P2 Crown's plan: trains a Drummer for its Marching Band (17 soldiers)
+[09:11] P2 Crown finished a Barracks
+[09:23] P2 Crown got its first Drummer
+[09:28] P2 Crown finished a Town Hall (expansion)
+[09:30] P2 Crown's plan: trains a Piper for its Marching Band (12 soldiers)
+[09:33] P2 Crown's plan: trains a Fifer for its Marching Band (12 soldiers)
+[09:33] P2 Crown queued research: Prepared Charges
+[09:34] P2 Crown's fight at 8:26 at home (unformed): 2 guns near, 0 set at contact, 1 fired in its first 10 s; killed 1585, lost 770
+[09:39] P2 Crown queued research: Gunner's Quadrant
+[09:44] P2 Crown scout under guard (Spring Ballista), backing out of range
+[09:48] P2 Crown saw an enemy Swift (fast): raiders to watch for
+[09:48] P2 Crown got its first Piper
+[09:52] P2 Crown scout killed: it saw nothing to go on, will look again soon
+[09:52] P2 Crown scouted: NORMAL [a standard opening] (3 halls, 8 economy, 0 military buildings, 19 supply of army): OPTIMAL picks its build from this
+[09:52] P2 Crown's plan: optimal: reads NORMAL [a standard opening]: keeps Timing attack (what it plays already answers it)
+[09:57] P2 Crown's plan: meets a raid worth 75 at its workers with 3 soldiers worth 180; the rest of its army plays on
+[09:58] P2 Crown finished a Farm
+  P2 Crown: earned 12160 gold total, has 7 + 166 powder | supply 114/128 | workers 59 | halls 4 | army (1525 value): 2 Horseman, 4 Field Cannon, 3 Musketeer, 3 Horse, 5 Officer, 1 Drummer, 1 Piper | kills +5 (51) losses +7 (28) | soil 16% 58% 96% 96% | saltpetre 67% 87% 100% 100% | efficiency 46%
+[10:01] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[10:01] P2 Crown's scouts know: an enemy army of 1015 (seen in the last 120 s), 3 enemy halls, tech none seen
+[10:06] P2 Crown got its first Fifer
+[10:08] P2 Crown's fight at 9:44 out (unformed): 0 guns near, 0 set at contact, 0 fired in its first 10 s; killed 0, lost 60
+[10:13] P2 Crown finished a Powder Mill
+[10:14] P2 Crown got its first Missionary
+[10:14] P2 Crown: a Marching Band forms (Drummer #1)
+[10:15] P2 Crown queued research: Armour
+[10:15] P2 Crown queued research: Matchlock
+[10:17] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[10:27] P2 Crown finished a Barracks
+[10:28] P2 Crown finished a Cottage
+[10:30] P2 Crown's scout rides home (hurt)
+[10:30] P1 Clockwork's Netter caught P2 Crown's Horseman
+[10:32] P2 Crown finished a Farm
+[10:32] P2 Crown queued research: Socket Bayonet
+[10:34] P2 Crown lost a Church to P1 Clockwork (clock_soldier)
+[10:34] P2 Crown plans palisade for an empty wall slot at its new hall (3 pieces, laid later)
+[10:35] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[10:36] P2 Crown's fight at 10:08 at home (unformed): 4 guns near, 3 set at contact, 0 fired in its first 10 s; killed 145, lost 335
+[10:44] P1 Clockwork lost a Cog Press to P2 Crown
+[10:44] P2 Crown's plan: milestone: Church 1 (69 labourers, 4 halls, army 49 supply)
+[10:45] P1 Clockwork's Netter caught P2 Crown's Officer
+[10:46] P1 Clockwork sends 1 Springer after the Crown's scouting Horseman
+[10:46] P2 Crown researched Prepared Charges
+[10:53] P2 Crown's Fifer: solo (band)
+[10:55] P2 Crown queued research: Flintlock
+[10:56] P1 Clockwork lets the Crown's scouting Horseman go (away past the leash)
+  P2 Crown: earned 14440 gold total, has 177 + 90 powder | supply 133/136 | workers 69 | halls 4 | army (1775 value): 4 Horseman, 4 Field Cannon, 9 Musketeer, 1 Drummer, 1 Piper, 1 Fifer, 3 Horse, 1 Gun Crewman | kills +11 (62) losses +7 (35) | soil 16% 54% 83% 87% | saltpetre 62% 81% 100% 100% | efficiency 40%
+[11:03] P2 Crown's scout rides home (chased)
+[11:04] P2 Crown finished a Cottage
+[11:17] P2 Crown's scouts know: an enemy army of 630 (seen in the last 120 s), 4 enemy halls, tech none seen
+[11:21] P2 Crown finished a Church
+[11:23] P2 Crown got its first Powder Wagon
+[11:23] P2 Crown's plan: meets a raid worth 273 at its workers with 10 soldiers worth 596; the rest of its army plays on
+[11:31] P2 Crown researched Gunner's Quadrant
+[11:31] P2 Crown's wave 3 goes out (43 supply; the next waits for 49)
+[11:35] P2 Crown is expanding to fresh land (left at its best hall: 83%), 46 tiles from its main
+[11:36] P2 Crown found no wall plan for its new Town Hall (4 radii too small for its farms, 5 with a way in no palisade may close (e.g. (90, 27): Blocked.))
+[11:39] P2 Crown finished a Cottage
+[11:47] P2 Crown queued research: Shot Pouch
+[11:53] P2 Crown's Drummer: solo (band)
+[11:58] P2 Crown finished a Town Hall (expansion)
+  P2 Crown: earned 16720 gold total, has 37 + 216 powder | supply 144/162 | workers 73 | halls 5 | army (2035 value): 3 Horseman, 4 Field Cannon, 1 Piper, 1 Fifer, 10 Musketeer, 4 Officer, 1 Powder Wagon, 3 Horse | kills +24 (86) losses +13 (48) | soil 16% 41% 79% 79% 100% | saltpetre 57% 74% 96% 93% 100% | efficiency 51%
+[12:01] P2 Crown's Piper: solo
+[12:01] P1 Clockwork's Netter caught P2 Crown's Officer
+[12:02] P1 Clockwork lost a Clocktower to P2 Crown (cannon)
+[12:07] P2 Crown's line has won the field: it forms up again and goes on
+[12:08] P2 Crown finished a Cottage
+[12:09] P2 Crown's wave strung out on the march: 6 men 5.2 tiles apart close up before going on
+[12:16] P2 Crown researched Armour
+[12:17] P2 Crown's plan: trains a Drummer for its Marching Band (20 soldiers)
+[12:17] P2 Crown's wave goes on together (2.3 tiles apart)
+[12:17] P2 Crown auto-refit: 3 upgrades ordered
+[12:25] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[12:26] P2 Crown's wave forms its line before the enemy army ahead (410): 7 muskets in 1 rank, 3 guns behind
+[12:29] P2 Crown finished a Farm
+[12:30] P2 Crown auto-refit: 2 upgrades ordered
+[12:30] P2 Crown's Horseman goes on to harass the workers (the scout found workers)
+[12:30] P2 Crown's scout found workers to hunt: it hands over to the raid
+[12:31] P2 Crown finished a Powder Mill
+[12:32] P2 Crown auto-refit: 1 upgrade ordered
+[12:32] P2 Crown's scouts know: an enemy army of 1685 (seen in the last 120 s), 5 enemy halls, tech none seen
+[12:35] P2 Crown finished a Cottage
+[12:37] P2 Crown auto-refit: 1 upgrade ordered
+[12:37] P2 Crown's fight at 10:39 at home (unformed): 4 guns near, 0 set at contact, 0 fired in its first 10 s; killed 4160, lost 1805
+[12:39] P2 Crown auto-refit: 2 upgrades ordered
+[12:40] P2 Crown's Horseman goes home (hurt)
+[12:41] P2 Crown auto-refit: 1 upgrade ordered
+[12:42] P2 Crown auto-refit: 1 upgrade ordered
+[12:42] P2 Crown's line has lost sight of the enemy it formed for: it marches on
+[12:43] P2 Crown auto-refit: 1 upgrade ordered
+[12:44] P2 Crown finished a Barracks
+[12:46] P2 Crown's wave forms its line before the enemy army ahead (520): 16 muskets in 2 ranks, 4 guns behind
+[12:46] P2 Crown researched Matchlock
+[12:47] P2 Crown queued research: Caplock
+[12:47] P2 Crown auto-refit: 2 upgrades ordered
+[12:55] P1 Clockwork's Netter caught P2 Crown's Armoured Officer
+[12:55] P2 Crown finished a Farm
+[12:58] P2 Crown finished a Cottage
+  P2 Crown: earned 20140 gold total, has 412 + 216 powder | supply 171/186 | workers 91 | halls 5 | army (2315 value): 1 Cuirassier, 3 Horseman, 4 Field Cannon, 6 Guardsman, 1 Powder Wagon, 4 Musketeer, 3 Horse, 5 Armoured Officer, 3 Officer, 1 Missionary | kills +23 (109) losses +15 (63) | soil 11% 32% 66% 66% 100% | saltpetre 54% 72% 92% 93% 92% | efficiency 32%
+[13:05] P2 Crown auto-refit: 1 upgrade ordered
+[13:06] P2 Crown researched Socket Bayonet
+[13:07] P2 Crown auto-refit: 1 upgrade ordered
+[13:08] P2 Crown caught a loose horse (its first; by a Officer)
+[13:09] P1 Clockwork's Netter caught P2 Crown's Armoured Officer
+[13:13] P2 Crown auto-refit: 1 upgrade ordered
+[13:16] P2 Crown: the soil around a Town Hall is running low (under 25%)
+[13:20] P2 Crown's Missionary raised a fallen Armoured Officer
+[13:21] P2 Crown finished a Cottage
+[13:26] P2 Crown's Horseman goes on to harass the workers (the scout found workers)
+[13:26] P2 Crown's scout found workers to hunt: it hands over to the raid
+[13:26] P2 Crown's Missionary raised a fallen Armoured Officer
+[13:27] P2 Crown auto-refit: 1 upgrade ordered
+[13:27] P2 Crown scouted: DEFENSIVE [turrets or rooted defenders] (2 static defences, 0 wall pieces, 5 halls, 10 economy, 1 military buildings, 54 supply of army): OPTIMAL picks its build from this
+[13:27] P2 Crown's plan: Siege push, a build order of 1 steps from here (scripts/ai_crown.gd)
+[13:27] P2 Crown's plan: optimal: reads DEFENSIVE [turrets or rooted defenders]: picks Siege push (a siege to break its defences)
+[13:28] P2 Crown finished a Barracks
+[13:33] P2 Crown's Horseman goes home (hurt)
+[13:35] P2 Crown's Missionary raised a fallen Officer
+[13:43] P2 Crown's Missionary raised a fallen Officer
+[13:44] P2 Crown's plan: meets a raid worth 313 at its workers with 13 soldiers worth 684; the rest of its army plays on
+[13:46] P2 Crown auto-refit: 1 upgrade ordered
+[13:46] P2 Crown researched Flintlock
+[13:47] P2 Crown auto-refit: 1 upgrade ordered
+[13:48] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[13:48] P2 Crown's scouts know: an enemy army of 200 (seen in the last 120 s), 5 enemy halls, tech movement_works
+[13:50] P2 Crown's Missionary raised a fallen Officer
+[13:51] P2 Crown auto-refit: 1 upgrade ordered
+[13:51] P2 Crown's siege push: goes out: 50 supply (3 guns, 20 in the line), worth 1965
+[13:55] P2 Crown auto-refit: 2 upgrades ordered
+[13:56] P2 Crown's Missionary raised a fallen Musketeer
+[13:57] P2 Crown auto-refit: 2 upgrades ordered
+[13:58] P2 Crown auto-refit: 1 upgrade ordered
+  P2 Crown: earned 23940 gold total, has 778 + 3 powder | supply 183/194 | workers 91 | halls 5 | army (2805 value): 3 Cuirassier, 2 Horseman, 21 Guardsman, 1 Powder Wagon, 3 Field Cannon, 4 Armoured Officer, 1 Missionary, 3 Horse, 2 Officer, 1 Musketeer | kills +45 (154) losses +21 (84) | soil 3% 24% 62% 54% 92% | saltpetre 50% 66% 90% 92% 86% | efficiency 44%
+[14:00] P2 Crown is expanding to fresh land (left at its best hall: 92%), 60 tiles from its main
+[14:00] P2 Crown's siege push: 7 supply joins it
+[14:01] P2 Crown found no wall plan for its new Town Hall (5 radii too small for its farms, 4 with a way in no palisade may close (e.g. (78, 14): Blocked.))
+[14:01] P2 Crown's plan: trains a Drummer for its Marching Band (36 soldiers)
+[14:01] P2 Crown finished a Cottage
+[14:03] P2 Crown's siege push: is over (the finisher takes the army): killed 60, lost 60, broke {  }
+[14:03] P2 Crown's plan: finisher: the Crown is clearly ahead (cap): 2310 of army against the 0 of the enemy it reckons, 6 halls to 5: the whole army goes for the kill (0 stay home)
+[14:03] P2 Crown's plan: finisher: goes for a Clocktower (1117 px off)
+[14:04] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[14:05] P2 Crown's Missionary raised a fallen Armoured Officer
+[14:06] P2 Crown calls a Horseman back from chasing a scout out of its base (amove, 636 px past the leash)
+[14:08] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[14:11] P2 Crown researched Shot Pouch
+[14:15] P2 Crown's Missionary raised a fallen Armoured Officer
+[14:15] P2 Crown's scout rides home (hurt)
+[14:18] P2 Crown's fight at 12:49 at home (formed): 3 guns near, 0 set at contact, 3 fired in its first 10 s; killed 5165, lost 2010
+[14:18] P2 Crown's plan: trains a Fifer for its Marching Band (42 soldiers)
+[14:19] P2 Crown's plan: trains a Fifer for its Marching Band (42 soldiers)
+[14:20] P2 Crown finished a Barracks
+[14:22] P1 Clockwork lost a Mainspring to P2 Crown (dismounted)
+[14:23] P2 Crown finished a Town Hall (expansion)
+[14:23] P1 Clockwork's Netter caught P2 Crown's Horseman
+[14:23] P2 Crown's Missionary raised a fallen Guardsman
+[14:23] P2 Crown auto-refit: 3 upgrades ordered
+[14:26] P1 Clockwork's Netter caught P2 Crown's Guardsman
+[14:27] P2 Crown's plan: trains a Piper for its Marching Band (42 soldiers)
+[14:28] P1 Clockwork's Netter caught P2 Crown's Officer
+[14:30] P1 Clockwork's Netter caught P2 Crown's Armoured Officer
+[14:30] P2 Crown auto-refit: 1 upgrade ordered
+[14:30] P2 Crown's scout rides home (hurt)
+[14:32] P2 Crown's Missionary raised a fallen Guardsman
+[14:35] P2 Crown sent 1 soldier back to refit
+[14:40] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[14:41] P2 Crown auto-refit: 1 upgrade ordered
+[14:42] P2 Crown: the soil around a Town Hall is spent (barren: its farms pay nothing)
+[14:44] P1 Clockwork lost a Clocktower to P2 Crown (musketeer)
+[14:44] P2 Crown's plan: finisher: goes for a Light Works (448 px off)
+[14:49] P2 Crown auto-refit: 1 upgrade ordered
+[14:51] P2 Crown finished a Farm
+[14:51] P1 Clockwork lost a Cog Press to P2 Crown (cannon)
+[14:51] P2 Crown stole a horse from P1 Clockwork
+[14:51] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[14:53] P1 Clockwork lost a Ratchet Turret to P2 Crown (cannon)
+[14:55] P2 Crown finished a Powder Mill
+[14:59] P1 Clockwork lost a Regulator to P2 Crown (musketeer)
