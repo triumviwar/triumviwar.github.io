@@ -2949,12 +2949,9 @@ static func current() -> Dictionary:
 ## translations live in scripts/lang/patch_<code>.gd, built by tools/i18n_patch_build.py).
 static func items(entry: Dictionary) -> Array:
 	var en: Array = entry["items"]
-	var tr: Dictionary = {}
-	match Loc.lang:
-		"pt":
-			tr = PatchPt.N
-		"es":
-			tr = PatchEs.N
+	# (any language of the list: scripts/lang/patch_<code>.gd's N; this matched only pt and es before, so the zh notes
+	# never showed: lang-ja, 0.38.352)
+	var tr: Dictionary = Loc.lang_const(Loc.lang, "patch", "N")
 	if not tr.has(entry["v"]):
 		return en
 	var out: Array = []

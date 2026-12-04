@@ -91,10 +91,14 @@ func _initialize() -> void:
 			var tr: Dictionary = PatchPt.N if code == "pt" else PatchEs.N
 			if not tr.has(n["v"]) or tr[n["v"]].size() != n["items"].size() or tr[n["v"]].has(""):
 				_fail("patch notes %s not fully translated to %s" % [n["v"], code])
-	Loc.set_lang("pt")
-	var shown: Array = PatchNotes.items(PatchNotes.NOTES[0])
-	if shown == PatchNotes.NOTES[0]["items"]:
-		_fail("PatchNotes.items did not translate")
+	# (every language with a patch table shows it: the page matched only pt and es before 0.38.352)
+	for code: String in Languages.codes():
+		if code == "en" or Loc.lang_const(code, "patch", "N").is_empty():
+			continue
+		Loc.set_lang(code)
+		var shown: Array = PatchNotes.items(PatchNotes.NOTES[0])
+		if shown == PatchNotes.NOTES[0]["items"]:
+			_fail("PatchNotes.items did not translate to %s" % code)
 	Loc.set_lang("en")
 	# voices: each translated line folder has the same file names as the English one where it speaks
 	for code in ["pt", "es"]:
