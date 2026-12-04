@@ -121,3 +121,52 @@ fr, de, ru, ja, ko, it come from other jobs: each adds its folder, one line in `
 flag picture. ja and ko: rerun `tools/make_cjk_font.py` (it already collects their characters) and set
 `"plural_s": false`; Japanese and Korean need other faces than SC for some glyph shapes (a JP / KR Noto subset, a small
 change in the script).
+
+## French (job lang-fr, 0.38.352)
+
+French (`fr`, « Français », flag `fr`, locale `fr_FR`) is complete: all 11,542 texts (8,523 unique keys, cut into 23
+chunks of ~25,000 English characters, the Spanish text beside each as a hint) and all 807 versions of the patch notes
+(1,316 items, 19 chunks), translated in parallel against one glossary, each chunk checked by machine (every block,
+placeholders in order, `\n` count, no dashes) and merged into `tools/i18n/fr/` (one file per base file, same names).
+No new font is needed (Cinzel and Alegreya Sans have every French letter, Œ œ « » and the non-breaking space).
+
+The glossary, `tools/i18n/glossary_fr.txt`, has every name and the writing rules: the player is addressed with
+« vous »; no dashes in sentences; a non-breaking space before : ; ! ? and inside « »; CAPITALS stay capitals with
+accents; buttons kept short. The main choices:
+
+| | | | |
+|---|---|---|---|
+| The Crown | la Couronne | Musketeer | Mousquetaire |
+| The Clockwork | l'Horlogerie | Field Cannon | Canon de campagne |
+| The Brood | la Couvée | Town Hall | Hôtel de ville |
+| gold / powder / saltpetre | or / poudre / salpêtre | Labourer | Ouvrier |
+| cogs / brass / Tension | rouages / laiton / Tension | Clock Soldier | Soldat-horloge |
+| supply | ravitaillement | Winder / Great Winder | Remonteur / Grand Remonteur |
+| food / spoils / swamp | nourriture / dépouilles / marais | Clocktower / Mainspring | Beffroi / Grand Ressort |
+| Brood Mother / Queen | Mère de la Couvée / la Reine | Netter / Springer | Rétiaire / Sauteur |
+| Raptors / Spitters | Raptors / Cracheurs | Rootmaw | Gueule-racine |
+| Sire / Challenger | Géniteur / Prétendant | Hatchlings | Vouivreaux |
+| the King | le Roi (Constantin IV) | Father Tomasz | le père Tomasz |
+| Meister Hollweg | Maître Hollweg | RANKED / UNRANKED | CLASSÉ / AMICAL |
+
+Terms the translators coined (not in the glossary): swarm = essaim, forward Mother = Mère avancée, stock (Lindqvist's
+breeding animals) = cheptel, pen = enclos, magazine = poudrière, pioneers = sapeurs, AI STORY = RÉCIT DE L'IA, GEAR VIEW =
+VUE DES ENGRENAGES, SCATTER COGS = SEMER DES ROUAGES, FIGHT IT = LIVRER BATAILLE, CALL IT OFF = RENONCER, AUTO REFIT =
+RÉÉQUIP. AUTO, MORPH TO OWL = EN HIBOU, bracket = tableau, seeding = têtes de série, "horse%s" with a plural `%s` =
+"monture%s" (« cheval » cannot take a plural s). After the merge a few spellings that differed between chunks were made one
+(RÉCIT DE L'IA, SEMER DES ROUAGES, ARMÉE ET STRUCTURES, CESSEZ LE FEU, EN HIBOU, Tertre de ponte, GRAND RESSORT REQUIS).
+
+### Claude's choices (for the owner to confirm)
+
+1. **L'Horlogerie** for the Clockwork (the clockmaker's trade; « les Rouages » or « les Automates » were the other
+   candidates), **la Couvée** for the Brood (a brood, a clutch), **rouages** for cogs (the money).
+2. **Beffroi** for the Clocktower (short on buttons; a belfry with a clock), **Grand Ressort** for the Mainspring.
+3. **Rétiaire** for the Netter (the Roman net fighter) and **Prétendant** for the Challenger (it challenges the Sire);
+   **Géniteur** for the Sire; **Vouivreaux** for the Hatchlings (young wyverns, from « vouivre »).
+4. **Ouvrier** for the Labourer; « travailleur » for the generic worker.
+5. **AMICAL** for UNRANKED (what French players call unranked games), **OPTIONS** for SETTINGS.
+6. Names of people and places kept as in English unless French has a usual form (Lisbonne, Manille, le Tibre,
+   le roi Constantin IV, frère Anselme).
+7. Music titles stay in English.
+8. Made by AI, **not read by a native speaker**: expect wording fixes, above all in the campaign (whose English is a
+   placeholder anyway).
