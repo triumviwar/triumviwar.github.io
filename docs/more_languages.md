@@ -205,3 +205,43 @@ Claude's choices for Korean (for the owner to confirm):
    reader may want one rule for them.
 5. As for zh, the translation is by AI and **not read by a native speaker**; a few minor names differ between chunks
    (e.g. the Commissary 감독관 / 병참관 in older lines).
+## Russian (job lang-ru)
+
+**Русский (`ru`), complete**: all 11,542 texts (8,523 unique keys and their upper-case twins: menus, HUD, Defs, help,
+editor, tutorial, campaign, war map) and all 806 versions of the patch notes (1,315 items). Files in `tools/i18n/ru/`
+(the base files' names and folders), patch notes in `tools/i18n/ru/patch.txt`, the glossary in
+`tools/i18n/glossary_ru.txt`. Entry: `{"code": "ru", "name": "Русский", "flag": "ru", "locale": "ru_RU", "plural_s": false}`.
+
+How: the unique keys cut into 26 chunks and the patch items into 21 (about 22,000 English characters each), numbered
+`id<TAB>English`, translated in parallel against the one glossary, each checked by machine (every id, placeholders the
+same and in order, the same number of `\n`, no dash the English lacks, CAPITALS kept), then merged into the base files'
+layout (a key shared by several files is written once, in the first).
+
+**Plurals.** Russian has three plural forms, so `"plural_s": false`: an English "s" the code fills into a `%s` after a
+number is dropped, and every counted text is phrased so one form fits any number ("%d unit%s" -> «Юнитов: %d%s»).
+
+**The font.** Alegreya Sans (body and bold) has Cyrillic. Cinzel (the titles) does not: `UiStyle._with_cyrillic` puts
+`assets/fonts/CyrillicTitle-Bold.ttf` behind it, **Cormorant SC Bold** (SIL OFL 1.1, `assets/fonts/OFL-Cormorant.txt`,
+credited in `assets/fonts/README.txt`), small caps like Cinzel's, cut to the Cyrillic block and № by
+`tools/make_cyrillic_font.py` (79 KB, in the art pack on the web). Latin titles stay Cinzel.
+
+Pictures: `docs/shots/more_languages/ru_<pc|mobile>_*.jpg`.
+
+Found on the way: `PatchNotes.items` only read pt and es, so the PATCH NOTES page showed English in zh (and would have
+in ru); it now reads `scripts/lang/patch_<code>.gd` for every other language (`Loc.lang_const`). Keys with edge spaces
+("  (THIS VERSION)", "Now playing: ") keep them in ru. `tools/test_qa_settings_persist.gd`'s "language: three flags"
+check is stale since the picker (fails on main too).
+
+Claude's choices (for the owner to confirm):
+
+1. **Корона / Заводные / Выводок** for the three sides («Заводные», "the wound-up ones", a plural noun like the
+   Brood's units; «заводной» as an adjective).
+2. **Ключник** for the Winder (the one with the key) and **Великий ключник** for the Great Winder.
+3. **Хищники** for Raptors and **Самец** for Sire (Самец-тиран, Ядовитый самец, Грозовой самец; Претендент for
+   Challenger): not dinosaur names (the Brood is engineered), and not «отец», which is the priests' title
+   (отец Томаш, отец Феррер).
+4. **Матка** for the Brood Mother, **Корнепасть** for the Rootmaw, **падаль** for spoils.
+5. Gamer words where Russian players use them: **раш**, **тайминг**, **юнит**.
+6. **No dashes**: Russian's usual «Это — ...» is written with a colon or reworded (the game's rule).
+7. The translation was made by AI and has **not been read by a native speaker**; the campaign's English is a
+   placeholder anyway. Voices stay English.

@@ -1,0 +1,22 @@
+# Russian for tools/i18n/62_crown_line.txt (see docs/more_languages.md)
+
+> %s's wave forms its musket line before the enemy army ahead (%s): %s muskets in %s rank(s), %s gun(s) behind them.
+ru Волна %s строит мушкетную линию перед армией врага впереди (%s): мушкетов %s, шеренг %s, пушек позади %s.
+
+> %s's wave meets the enemy before its line is formed: %s muskets deploy into a line under fire.
+ru Волна %s встречает врага, не построив линию: мушкеты (%s) разворачиваются в линию под огнём.
+
+> %s's musket line has won the field: it forms up again and goes on.
+ru Мушкетная линия %s выиграла поле: она снова строится и идёт дальше.
+
+> %s's musket line is losing the fight (%s lost for %s): it falls back toward its guns in order.
+ru Мушкетная линия %s проигрывает бой (потеряно %s за %s): она в порядке отходит к своим пушкам.
+
+> %s meets the force at its buildings with a musket line: %s muskets facing it, %s gun(s) behind them.
+ru %s встречает силы у своих зданий мушкетной линией: мушкетов к ним лицом %s, пушек позади %s.
+
+> %s's wave forms its musket line before the enemy's %s: %s muskets in %s rank(s), %s gun(s) behind them to break it.
+ru Волна %s строит мушкетную линию перед врагом (%s): мушкетов %s, шеренг %s, пушек позади %s, чтобы его сломить.
+
+> %s's wave halts out of reach of the enemy's base and forms its musket line: %s muskets in %s rank(s), %s gun(s) behind them.
+ru Волна %s останавливается вне досягаемости вражеской базы и строит мушкетную линию: мушкетов %s, шеренг %s, пушек позади %s.

@@ -1,0 +1,454 @@
+# Russian for tools/i18n/06_editor.txt (see docs/more_languages.md)
+
+> GROUND
+ru ЗЕМЛЯ
+
+> HIGH
+ru ВЫСОТА
+
+> RAMP
+ru СКЛОН
+
+> WATER
+ru ВОДА
+
+> FORD
+ru БРОД
+
+> TREES
+ru ДЕРЕВЬЯ
+
+> ROCKS
+ru СКАЛЫ
+
+> PROPS
+ru ДЕКОР
+
+> HALL
+ru БАЗА
+
+> REMOVE
+ru УДАЛИТЬ
+
+> Low ground (paints over anything: also the eraser for terrain and decorations)
+ru Низина (рисует поверх всего: также ластик для местности и украшений)
+
+> High ground: plateaus get cliffs all round, except where a ramp leads down
+ru Возвышенность: у плато обрывы со всех сторон, кроме мест, где вниз ведёт склон
+
+> Ramp: paint across the edge of high ground; it's squared into a clean rectangle
+ru Склон: рисуйте поперёк края возвышенности; он выравнивается в ровный прямоугольник
+
+> Water (lava in volcanic lands): impassable
+ru Вода (лава в вулканических землях): непроходима
+
+> Ford: shallow water units can cross
+ru Брод: мелкая вода, которую юниты могут перейти
+
+> Trees: impassable (they keep the height they're painted on)
+ru Деревья: непроходимы (сохраняют высоту, на которой нарисованы)
+
+> Rocks: impassable
+ru Скалы: непроходимы
+
+> Decorations: pick one (or a whole group) on the right, click to place
+ru Украшения: выберите одно (или целую группу) справа, щелчок ставит
+
+> Start spot: where a player's Town Hall stands (2-8)
+ru Стартовая точка: где стоит Ратуша игрока (2-8)
+
+> Hall spot: a place to expand to
+ru Место базы: куда можно расшириться
+
+> Click a start spot to change its team
+ru Щёлкните стартовую точку, чтобы сменить её команду
+
+> Remove start and hall spots
+ru Удалить стартовые точки и места баз
+
+> TURN 180
+ru ПОВОРОТ 180
+
+> LEFT | RIGHT
+ru ЛЕВО | ПРАВО
+
+> TOP | BOTTOM
+ru ВЕРХ | НИЗ
+
+> 4-WAY
+ru 4 СТОРОНЫ
+
+> TURN 90
+ru ПОВОРОТ 90
+
+> DIAGONAL
+ru ДИАГОНАЛЬ
+
+> PATCHES
+ru ПЯТНА
+
+> MIDDLE
+ru СЕРЕДИНА
+
+> tiny 1v1
+ru крошечная 1v1
+
+> small 1v1
+ru малая 1v1
+
+> wide 1v1
+ru широкая 1v1
+
+> tall 1v1
+ru высокая 1v1
+
+> tall 2v2
+ru высокая 2v2
+
+> tall 3v3
+ru высокая 3v3
+
+> Nothing to undo.
+ru Нечего отменять.
+
+> Undone (%d more).
+ru Отменено (осталось: %d).
+
+> Nothing to redo.
+ru Нечего повторять.
+
+> Redone.
+ru Повторено.
+
+> The map's name
+ru Название карты
+
+> Mode (from the start spots' teams) and size in cells
+ru Режим (по командам стартовых точек) и размер в клетках
+
+> NEW
+ru НОВАЯ
+
+> A new map: pick its size
+ru Новая карта: выберите размер
+
+> Open one of your maps
+ru Открыть одну из ваших карт
+
+> SAVE
+ru СОХРАНИТЬ
+
+> Save the map (it shows up in Skirmish)
+ru Сохранить карту (она появится в Схватке)
+
+> CHECK
+ru ПРОВЕРКА
+
+> Check the map for problems and outline them
+ru Проверить карту на ошибки и обвести их
+
+> UNDO
+ru ОТМЕНИТЬ
+
+> Undo (Ctrl+Z)
+ru Отменить (Ctrl+Z)
+
+> REDO
+ru ПОВТОРИТЬ
+
+> Redo (Ctrl+Y)
+ru Повторить (Ctrl+Y)
+
+> HELP
+ru СПРАВКА
+
+> Save and play it in Skirmish
+ru Сохранить и сыграть в Схватке
+
+> DRAG: 
+ru ПЕРЕТАСК.: 
+
+> PAINT
+ru РИСОВАТЬ
+
+> One finger paints, or moves the map
+ru Один палец рисует или двигает карту
+
+> LAVA
+ru ЛАВА
+
+> BRUSH
+ru КИСТЬ
+
+> Brush size %d (%d cells across)
+ru Размер кисти %d (%d клеток в поперечнике)
+
+> ROUND
+ru КРУГЛАЯ
+
+> SQUARE
+ru КВАДРАТНАЯ
+
+> FILL
+ru ЗАЛИВКА
+
+> Round brush
+ru Круглая кисть
+
+> Square brush
+ru Квадратная кисть
+
+> Fill: floods the area of the same terrain you click
+ru Заливка: заполняет область той же местности, где вы щёлкнули
+
+> MIRROR
+ru ЗЕРКАЛО
+
+> What you paint and place is copied for the other players
+ru Нарисованное и поставленное копируется для других игроков
+
+> The map's biome
+ru Биом карты
+
+> MIX: 
+ru СМЕСЬ: 
+
+> NONE
+ru НЕТ
+
+> A second biome blended in
+ru Второй биом, смешанный с первым
+
+> BLEND: 
+ru СМЕШЕНИЕ: 
+
+> How the two biomes share the map
+ru Как два биома делят карту
+
+> OLD KINGDOM
+ru СТАРОЕ КОРОЛЕВСТВО
+
+> CLOSE
+ru ЗАКРЫТЬ
+
+> NEW MAP
+ru НОВАЯ КАРТА
+
+> Pick a size (cells across x down), or set your own below.
+ru Выберите размер (клеток в ширину x в высоту) или задайте свой ниже.
+
+> WIDTH
+ru ШИРИНА
+
+>    HEIGHT
+ru    ВЫСОТА
+
+> About 64-112 across suits 1v1, 112-136 2v2, 144-168 3v3, 192x160 4v4.
+ru Примерно 64-112 в ширину подходит для 1v1, 112-136 для 2v2, 144-168 для 3v3, 192x160 для 4v4.
+
+> CREATE %dx%d
+ru СОЗДАТЬ %dx%d
+
+> YOUR MAPS
+ru ВАШИ КАРТЫ
+
+> No saved maps yet.
+ru Сохранённых карт пока нет.
+
+> Delete this map
+ru Удалить эту карту
+
+> MIX WITH
+ru СМЕШАТЬ С
+
+> Its water is lava
+ru Вода здесь лава
+
+> Click the map to place the picked decoration
+ru Щёлкните по карте, чтобы поставить выбранное украшение
+
+> ERASE
+ru УБРАТЬ
+
+> Click a decoration to remove it (a right click does it too)
+ru Щёлкните украшение, чтобы убрать его (правый щелчок тоже)
+
+> Group: %s (%d pieces)
+ru Группа: %s (частей: %d)
+
+> blocks like a rock
+ru мешает проходу, как скала
+
+> walked through
+ru проходимо
+
+> Red frame: blocks like a rock. Plain: looks only.
+ru Красная рамка: мешает проходу, как скала. Без рамки: только для вида.
+
+> GROUPS
+ru ГРУППЫ
+
+> Place the whole group (as the named maps do)
+ru Поставить всю группу (как на именных картах)
+
+> ALL GOOD
+ru ВСЁ ХОРОШО
+
+> PROBLEM
+ru ПРОБЛЕМА
+
+> WARNING
+ru ВНИМАНИЕ
+
+> and 
+ru и 
+
+> Every start can reach the others, each main has a ramp to wall, no decorations in the way, room for every economy.
+ru Каждый старт может добраться до остальных, у каждой главной базы есть склон для стены, ничто не мешает, есть место для каждой экономики.
+
+> Give the map a name first.
+ru Сначала дайте карте название.
+
+> Couldn't save the map.
+ru Не удалось сохранить карту.
+
+> Saved "%s", but CHECK found %d problem%s (listed on the right).
+ru Карта «%s» сохранена, но ПРОВЕРКА нашла проблем: %d%s (список справа).
+
+> Saved "%s" (%s, %dx%d).
+ru Карта «%s» сохранена (%s, %dx%d).
+
+> Place at least two START spots to play.
+ru Чтобы играть, поставьте хотя бы две СТАРТОВЫЕ точки.
+
+> Every start must be reachable from start 1 before you can play it.
+ru Прежде чем играть, каждый старт должен быть достижим от старта 1.
+
+> No room there (not on water, cliffs, ramps, trees or other solid things).
+ru Здесь нет места (не на воде, обрывах, склонах, деревьях и других препятствиях).
+
+> There's a spot there already.
+ru Здесь уже есть точка.
+
+> At most 8 start spots.
+ru Не больше 8 стартовых точек.
+
+> %d start spots: %s.
+ru Стартовых точек: %d (%s).
+
+> Click a start spot to change its team.
+ru Щёлкните стартовую точку, чтобы сменить её команду.
+
+> Start %d: team %s. The map is %s.
+ru Старт %d: команда %s. Карта: %s.
+
+> TEAM 
+ru КОМАНДА 
+
+> This ramp doesn't join high ground to low ground: paint it across a plateau's edge.
+ru Этот склон не соединяет высоту с низиной: рисуйте его поперёк края плато.
+
+> Left click paints · right drag or WASD moves · wheel zooms · 1-8 brush · Ctrl+Z undo
+ru Левый щелчок рисует · перетаскивание правой кнопкой или WASD двигает · колесо масштаб · 1-8 кисть · Ctrl+Z отмена
+
+> Drag to paint · two fingers move and zoom
+ru Проведите, чтобы рисовать · два пальца двигают и масштабируют
+
+> Click a decoration to remove it
+ru Щёлкните украшение, чтобы убрать его
+
+> Click to place · right click removes
+ru Щелчок ставит · правый щелчок убирает
+
+> Tap a decoration to remove it
+ru Коснитесь украшения, чтобы убрать его
+
+> Tap to place
+ru Коснитесь, чтобы поставить
+
+> Start %d
+ru Старт %d
+
+> Hall spot %d
+ru Место базы %d
+
+> TEAM %s
+ru КОМАНДА %s
+
+> Place at least two start spots (there are %d).
+ru Поставьте хотя бы две стартовые точки (сейчас: %d).
+
+> At most eight start spots (there are %d).
+ru Не больше восьми стартовых точек (сейчас: %d).
+
+> %s stands on blocked ground (trees, rocks, water, a ramp or a cliff).
+ru %s стоит на непроходимой земле (деревья, скалы, вода, склон или обрыв).
+
+> %s sits across the edge of high ground.
+ru %s лежит поперёк края возвышенности.
+
+> %s and %s overlap.
+ru %s и %s накладываются друг на друга.
+
+> %s can't be reached on foot from start 1.
+ru До %s нельзя дойти пешком от старта 1.
+
+> Start %d isn't on high ground closed by cliffs, so it has no ramp to wall.
+ru Старт %d не на возвышенности, закрытой обрывами, поэтому у него нет склона для стены.
+
+> Start %d's high ground has no ramp down.
+ru С возвышенности старта %d нет склона вниз.
+
+> Start %d's ramp is %d cells wide at the top: too wide to wall (at most %d).
+ru Склон старта %d наверху шириной %d клеток: слишком широко для стены (не больше %d).
+
+> Start %d's main has %d ramps (one or two are easier to hold).
+ru У главной базы старта %d склонов: %d (один или два удержать легче).
+
+> A ramp must join high ground to low ground (%d ramp cells don't).
+ru Склон должен соединять высоту с низиной (не соединяют клеток склона: %d).
+
+> The %s stands on or beside a ramp.
+ru %s: стоит на склоне или рядом с ним.
+
+> The %s stands on %s's land.
+ru %s: стоит на земле точки «%s».
+
+> Start %d has little open ground for its farms and mills (%d cells, about %d needed).
+ru У старта %d мало открытой земли для ферм и мельниц (клеток: %d, нужно около %d).
+
+> Start %d has no hall spot nearby for an expansion.
+ru У старта %d рядом нет места для новой базы.
+
+> %d cells don't match their mirror copies.
+ru Клеток, не совпадающих с зеркальными копиями: %d.
+
+> Some hall spots have no mirror twin (the outlined places).
+ru У некоторых мест баз нет зеркального двойника (обведённые места).
+
+> START SPOT
+ru СТАРТ. ТОЧКА
+
+> LOAD MAP
+ru ЗАГРУЗИТЬ
+
+> PLAY MAP
+ru ИГРАТЬ
+
+> BIOME LAND
+ru ЗЕМЛЯ БИОМА
+
+> MIX
+ru СМЕСЬ
+
+> BLEND
+ru СМЕШЕНИЕ
+
+> EXAMPLES
+ru ПРИМЕРЫ
+
+> Example: %s
+ru Пример: %s
+
+> Opens a copy of this example
+ru Открывает копию этого примера

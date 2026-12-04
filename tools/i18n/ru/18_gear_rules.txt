@@ -1,0 +1,109 @@
+# Russian for tools/i18n/18_gear_rules.txt (see docs/more_languages.md)
+
+> Heavy Works
+ru Тяжёлая мастерская
+
+> The Clockwork's barracks for the light machines: a long hall that assembles Clock Soldiers on a hanging line, and Springers and Netters once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension). On its SMALL gear it trains 15% faster, on its BIG gear 15% slower. It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+ru Казармы Заводных для лёгких машин: длинный цех, где на подвесной линии собирают Заводных солдат, а также Прыгунов и Сетемётов, когда работает Анкер и кольцо Заводной пружины сцеплено с её кольцом (они стоят натяжения). На МАЛОЙ шестерне обучает на 15% быстрее, на БОЛЬШОЙ на 15% медленнее. Исследует СТЕНУ ЩИТОВ (ЩИТ ВПЕРЁД для Заводных солдат; тоже за натяжение). Должна оставаться связанной с полем шестерён.
+
+> The yard of the heavy machines: under its gantry crane it assembles Pendulums, Spring Ballistas and Great Winders, and you can watch each one rise in the bay. It sits on a BIG gear only (slow and strong: the heavy torque), and everything it makes costs Tension, so its gear ring must mesh with a Mainspring's ring, else it stands idle (NEEDS MAINSPRING). Needs a working Escapement.
+ru Двор тяжёлых машин: под козловым краном здесь собирают Маятники, Пружинные баллисты и Великих ключников, и видно, как каждая машина поднимается в отсеке. Стоит только на БОЛЬШОЙ шестерне (медленно и мощно: тяжёлый момент), и всё, что она делает, стоит натяжения, поэтому её кольцо должно быть сцеплено с кольцом Заводной пружины, иначе она простаивает (НУЖНА ПРУЖИНА). Нужен работающий Анкер.
+
+> Static defence: its head turns to the nearest enemy and fires big screws at ground and air alike. SMALL gear: quick light screws. BIG gear: slow heavy screws, better against armour. Each turret claims a circle of ground 4 tiles round it, and two turrets' circles may not overlap: its spring draws every bit of force from the gears under it. Must stay linked to the gear field or it does not fire. Needs a Light Works.
+ru Стационарная оборона: её голова поворачивается к ближайшему врагу и стреляет большими винтами по наземным и воздушным целям. МАЛАЯ шестерня: быстрые лёгкие винты. БОЛЬШАЯ шестерня: медленные тяжёлые винты, лучше против брони. Каждая турель занимает круг земли радиусом 4 клетки, и круги двух турелей не могут пересекаться: её пружина забирает всю силу шестерён под ней. Должна оставаться связанной с полем шестерён, иначе не стреляет. Нужна Лёгкая мастерская.
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or use abilities for 4 s (it can still attack what is in its reach); a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works. Costs Tension.
+ru Низкий железный барабан на четырёх коротких ногах с пружинной пушкой сверху: стреляет утяжелённой цепной СЕТЬЮ в одного врага, и тот 4 с не может двигаться и применять способности (атаковать то, до чего дотягивается, он всё ещё может); пойманный летун на это время падает на землю, где его может достать кто угодно. Сам выбирает самого опасного врага в радиусе, который ещё не пойман (правый щелчок, чтобы выбрать цель). Долгая перезарядка, сам слаб: держите его за строем. Делается в Лёгкой мастерской, чьё кольцо сцеплено с кольцом Заводной пружины, когда работает Анкер. Стоит натяжения.
+
+> A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep low in turn, like scythes at ankle height, and every blow cuts EVERY enemy on the ground in the wide arc in front of it (never your own units), light units hardest. Slow and tough; it cannot reach flyers. Made at the Heavy Works (once an Escapement works). Costs Tension.
+ru Высокая часовая башня на длинных ногах с двумя руками, на каждой тяжёлый груз с серповидным лезвием: они по очереди проходят низко, как косы на уровне лодыжек, и каждый удар режет ВСЕХ наземных врагов в широкой дуге перед ним (своих никогда), сильнее всего лёгких. Медленный и крепкий; до летунов не достаёт. Делается в Тяжёлой мастерской (когда работает Анкер). Стоит натяжения.
+
+> A bolt thrower on cog wheels: its spring fires a giant screw in a straight line that goes THROUGH its target into one or two behind it. Hard on armoured units and buildings, poor against swarms of light units, and it cannot shoot anything closer than 2 tiles or in the air. No set-up: it fires as soon as it stops, and on the move at what is ahead of it, but the spring is wound again only while it stands (a slow reload). One Winder is built in; up to 4 more can BOARD it: each makes it reload and move 10% faster. They push it and crank it, and they can be shot. Made at the Heavy Works (once an Escapement works). Costs Tension.
+ru Болтомёт на зубчатых колёсах: его пружина выпускает гигантский винт по прямой, который проходит СКВОЗЬ цель в одного или двух за ней. Хорош против бронированных юнитов и зданий, слаб против роёв лёгких юнитов, не стреляет ближе чем на 2 клетки и по воздуху. Без развёртывания: стреляет, как только остановится, а на ходу по тому, что впереди, но пружина заводится только на месте (медленная перезарядка). Один Ключник встроен; ещё до 4 могут СЕСТЬ на неё: каждый ускоряет перезарядку и движение на 10%. Они толкают её и крутят ворот, и по ним можно стрелять. Делается в Тяжёлой мастерской (когда работает Анкер). Стоит натяжения.
+
+> Winds TENSION, the Clockwork's second resource: a little by itself, more for every Winder cranking it (SMALL gear: up to 3; BIG gear: up to 6, more in all at 5 or 6). Each Mainspring stores 200 Tension (big: 400): winding stops when you hold what your Mainsprings store. It also DRIVES the rings that mesh with it, like the Clocktower. Anything that costs Tension is made only where a Mainspring's ring meshes: the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters. Must stay linked to the gear field.
+ru Заводит НАТЯЖЕНИЕ, второй ресурс Заводных: немного сама, больше за каждого Ключника у ворота (МАЛАЯ шестерня: до 3; БОЛЬШАЯ: до 6, всего больше при 5 или 6). Каждая Заводная пружина хранит 200 натяжения (большая: 400): завод останавливается, когда запас достигает вместимости ваших пружин. Она также ВРАЩАЕТ сцепленные с ней кольца, как Часовая башня. Всё, что стоит натяжения, делается только там, где сцеплено кольцо Заводной пружины: Анкер, Часовой вольер, Тяжёлая мастерская и Лёгкая мастерская для Прыгунов и Сетемётов. Должна оставаться связанной с полем шестерён.
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring. Each Mainspring stores 200 Tension (big gear: 400): winding stops when you hold what your Mainsprings store. It pays for the strong things: the Springer, the Swift, the Netter, the Pendulum, the Spring Ballista, the Clock Aviary and the research. Anything that costs Tension is made only at a building whose gear ring meshes with a Mainspring's: the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters.
+ru Второй ресурс Заводных, его заводят Ключники у ворота Заводной пружины. Каждая Заводная пружина хранит 200 натяжения (большая шестерня: 400): завод останавливается, когда запас достигает вместимости ваших пружин. Им оплачивается сильное: Прыгун, Стриж, Сетемёт, Маятник, Пружинная баллиста, Часовой вольер и исследования. Всё, что стоит натяжения, делается только в здании, чьё кольцо сцеплено с кольцом Заводной пружины: Анкер, Часовой вольер, Тяжёлая мастерская и Лёгкая мастерская для Прыгунов и Сетемётов.
+
+> Working: its ring meshes with a Mainspring. Springers and Netters can be made at a Light Works whose ring meshes with a Mainspring, Pendulums and Spring Ballistas at a Heavy Works%s.
+ru Работает: его кольцо сцеплено с Заводной пружиной. Прыгунов и Сетемётов можно делать в Лёгкой мастерской, сцепленной с Заводной пружиной, Маятники и Пружинные баллисты в Тяжёлой мастерской%s.
+
+> A Pendulum needs the heavy torque of the BIG gear: only the Heavy Works runs on it.
+ru Маятнику нужен тяжёлый момент БОЛЬШОЙ шестерни: на ней работает только Тяжёлая мастерская.
+
+> The %s runs only on its big gear: the heavy torque.
+ru «%s» работает только на своей большой шестерне: тяжёлый момент.
+
+> The Heavy Works stands idle: mesh its gear ring with a Mainspring's.
+ru Тяжёлая мастерская простаивает: сцепите её кольцо с кольцом Заводной пружины.
+
+> The Heavy Works is unlinked: its gear ring must mesh with the gear field.
+ru Тяжёлая мастерская не связана: её кольцо должно быть сцеплено с полем шестерён.
+
+> Too near a Ratchet Turret: each turret's spring draws all the force from the gears in its circle (4 tiles round it), and two turrets' circles may not overlap.
+ru Слишком близко к Храповой турели: пружина каждой турели забирает всю силу шестерён в своём круге (радиус 4 клетки), и круги двух турелей не могут пересекаться.
+
+> TOO NEAR A TURRET
+ru СЛИШКОМ БЛИЗКО К ТУРЕЛИ
+
+> Big gear only: slow and strong, the heavy torque.
+ru Только большая шестерня: медленно и мощно, тяжёлый момент.
+
+> Big gear: works %d%% slower, reaches farther.
+ru Большая шестерня: работает на %d%% медленнее, достаёт дальше.
+
+> Small gear: works %d%% faster.
+ru Малая шестерня: работает на %d%% быстрее.
+
+> Big gear: slow heavy screws, %d every %.1f s: better against armour.
+ru Большая шестерня: медленные тяжёлые винты, %d урона каждые %.1f с: лучше против брони.
+
+> Small gear: quick light screws, %d every %.1f s.
+ru Малая шестерня: быстрые лёгкие винты, %d урона каждые %.1f с.
+
+> Big gear: up to %d Winders, %.1f cogs a second at full crew.
+ru Большая шестерня: Ключников до %d, %.1f шестерни в секунду при полном расчёте.
+
+> Small gear: up to %d Winders, %.1f cogs a second at full crew.
+ru Малая шестерня: Ключников до %d, %.1f шестерни в секунду при полном расчёте.
+
+> Big gear: up to %d Winders, stores %d Tension.
+ru Большая шестерня: Ключников до %d, хранит натяжения: %d.
+
+> Small gear: up to %d Winders, stores %d Tension.
+ru Малая шестерня: Ключников до %d, хранит натяжения: %d.
+
+> Big gear: turns slow and works heavy and strong; a bigger ring that reaches farther.
+ru Большая шестерня: вращается медленно, работает тяжело и мощно; большее кольцо, которое достаёт дальше.
+
+> Small gear: turns fast and works quick and light; a smaller ring.
+ru Малая шестерня: вращается быстро, работает быстро и легко; кольцо меньше.
+
+> GEAR VIEW
+ru ШЕСТЕРНИ
+
+> Gear view
+ru Вид шестерён
+
+> Shows the whole gear network: the drivers glow gold, every ring is tinted by how well it works (green full speed, lime 90%, yellow 80%, orange 70%, red stopped), each Mainspring's reach is outlined and the turrets' circles are drawn. Key: `
+ru Показывает всю сеть шестерён: ведущие светятся золотом, каждое кольцо окрашено по тому, как оно работает (зелёный: полная скорость, салатовый 90%, жёлтый 80%, оранжевый 70%, красный: стоит), обведён охват каждой Заводной пружины и нарисованы круги турелей. Клавиша: `
+
+> GEAR VIEW: green full speed, lime 90%, yellow 80%, orange 70%, red stopped.
+ru ВИД ШЕСТЕРЁН: зелёный полная скорость, салатовый 90%, жёлтый 80%, оранжевый 70%, красный стоит.
+
+> Gear view off.
+ru Вид шестерён выключен.
+
+> CLOCKWORK LAB, the GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh, ring to ring, back to the Clocktower's big ring, or it stops (UNLINKED); an idler cog fills a small gap between two rings. Winders crank the Cog Presses for cogs and the Mainspring for Tension. The Light Works trains the army, the Regulator adds supply, the Ratchet Turret shoots at ground and air (each turret claims a circle of ground: no two may overlap). TIER 2: the ESCAPEMENT must mesh with the Mainspring (every Tension user must, or it shows NEEDS MAINSPRING); it unlocks the SPRINGER, which hops, shoots at ground and air and can JUMP (E, then tap a spot; up a cliff you can see only after HIGH LEAP, researched at the Escapement). THE AIR: the CLOCK AVIARY makes SWIFTS, fast flyers that peck other flyers; once TICKING OWL is researched there, a Swift's MORPH TO OWL turns it into a Ticking Owl that swoops on units and bombs buildings. TIER 3: the HEAVY WORKS (always on its big gear, meshing with a Mainspring) assembles PENDULUMS, which cut every enemy in the arc in front of them, and SPRING BALLISTAS; a NETTER's chain net (from the Light Works) stops one enemy for 4 s and brings a flyer down. Press ` or GEAR VIEW on a card to see the whole gear network. New buildings: the ghost shows its ring turning and LINKS / NO LINK / CLASH. SANDBOX, tab CLOCK, spawns the new units. The enemy never attacks.
+ru ЛАБОРАТОРИЯ ЗАВОДНЫХ, ПОЛЕ ШЕСТЕРЁН: каждое здание Заводных стоит на кольце земляных шестерён, которые должны сцепляться кольцо к кольцу до большого кольца Часовой башни, иначе оно останавливается (НЕ СВЯЗАНО); паразитная шестерня закрывает небольшой зазор между двумя кольцами. Ключники крутят Шестерёночные прессы ради шестерней и Заводную пружину ради натяжения. Лёгкая мастерская обучает армию, Регулятор добавляет снабжение, Храповая турель стреляет по наземным и воздушным целям (каждая турель занимает круг земли: два не могут пересекаться). УРОВЕНЬ 2: АНКЕР должен быть сцеплен с Заводной пружиной (как и всё, что тратит натяжение, иначе НУЖНА ПРУЖИНА); он открывает ПРЫГУНА, который скачет, стреляет по земле и воздуху и умеет ПРЫГАТЬ (E, затем точка; на утёс, который вы видите, только после ВЫСОКОГО ПРЫЖКА, исследуемого в Анкере). ВОЗДУХ: ЧАСОВОЙ ВОЛЬЕР делает СТРИЖЕЙ, быстрых летунов, клюющих других летунов; после исследования ТИКАЮЩЕЙ СОВЫ там же ПРЕВРАЩЕНИЕ В СОВУ делает из Стрижа Тикающую сову, которая пикирует на юнитов и бомбит здания. УРОВЕНЬ 3: ТЯЖЁЛАЯ МАСТЕРСКАЯ (всегда на большой шестерне, сцепленной с Заводной пружиной) собирает МАЯТНИКИ, режущие всех врагов в дуге перед собой, и ПРУЖИННЫЕ БАЛЛИСТЫ; цепная сеть СЕТЕМЁТА (из Лёгкой мастерской) останавливает одного врага на 4 с и сбивает летуна на землю. Нажмите ` или ВИД ШЕСТЕРЁН на карточке, чтобы увидеть всю сеть шестерён. Новые здания: призрак показывает вращение кольца и СЦЕПКА / НЕТ СЦЕПКИ / КОНФЛИКТ. ПЕСОЧНИЦА, вкладка ЧАСЫ, создаёт новых юнитов. Враг никогда не нападает.
+
+> One tap: you as the Clockwork on an open test map against a computer that never attacks, with plenty of cogs, the gear field on show (the Clocktower with two Cog Presses, a Mainspring, a Light Works, a Regulator and a Ratchet Turret meshing round it, an Escapement meshing with the Mainspring, a Clock Aviary, a Heavy Works, four Clock Soldiers, three Springers, two Pendulums, two Netters, three Swifts and a Ticking Owl) and every new experimental unit and building unlocked. Spawn anything from the SANDBOX panel. For trying the gear field and the experimental Clockwork roster.
+ru Одним нажатием: вы играете за Заводных на открытой тестовой карте против компьютера, который никогда не нападает, с большим запасом шестерней и готовым полем шестерён (Часовая башня с двумя Шестерёночными прессами, Заводной пружиной, Лёгкой мастерской, Регулятором и Храповой турелью, сцепленными вокруг неё, Анкер, сцепленный с Заводной пружиной, Часовой вольер, Тяжёлая мастерская, четыре Заводных солдата, три Прыгуна, два Маятника, два Сетемёта, три Стрижа и Тикающая сова), и все новые экспериментальные юниты и здания открыты. Создавайте что угодно на панели ПЕСОЧНИЦА. Чтобы опробовать поле шестерён и экспериментальный состав Заводных.
+
+> The Clockwork's winding machine on cog wheels, big and slow, with no weapon. It keeps the army around it WOUND: every construct near it (the ring on the ground) slowly winds up, so they do not run down off the gear ground, and run-down ones wake again. MEND: with its key arm it mends hurt Clockwork units one at a time, faster than a Winder (it costs cogs, like a repair). SWEEP: standing idle, it rolls to the Clockwork WRECKS near it (yours, and the enemy's against the Clockwork), sweeps them up with its rollers and turns them into COGS for you (30% of the unit's cog price), then rolls back; it keeps away from wrecks with enemies near them. Both are automatic; press them to switch them off. SCATTER COGS: its hopper flings cogs, bolts and springs onto a spot, and enemies on the ground in the litter move 40% slower for 15 s. Made at the Heavy Works (once an Escapement works). Costs Tension.
+ru Заводная машина Заводных на зубчатых колёсах, большая и медленная, без оружия. Держит армию вокруг себя ЗАВЕДЁННОЙ: каждый механизм рядом с ней (кольцо на земле) понемногу заводится, так что вне земли шестерён у них не кончается завод, а остановившиеся просыпаются снова. ПОЧИНКА: ключом на руке она чинит раненых заводных юнитов по одному, быстрее Ключника (стоит шестерней, как ремонт). УБОРКА: когда простаивает, она катится к ОБЛОМКАМ заводных юнитов рядом (ваших, а против Заводных и вражеских), сгребает их валками и превращает для вас в ШЕСТЕРНИ (30% цены юнита в шестернях), затем катится обратно; от обломков рядом с врагами держится подальше. Обе работают сами; нажмите, чтобы выключить. РАЗБРОСАТЬ ШЕСТЕРНИ: её бункер швыряет шестерни, болты и пружины в точку, и наземные враги на этом мусоре 15 с двигаются на 40% медленнее. Делается в Тяжёлой мастерской (когда работает Анкер). Стоит натяжения.
+
+> GEAR VIEW (the Clockwork): the ` key (left of 1) shows the whole gear network: the drivers, how well every ring works, each Mainspring's reach and the turret circles. On a phone, tap GEAR VIEW on any Clockwork building's card.
+ru ВИД ШЕСТЕРЁН (Заводные): клавиша ` (слева от 1) показывает всю сеть шестерён: ведущие, как работает каждое кольцо, охват каждой Заводной пружины и круги турелей. На телефоне нажмите ВИД ШЕСТЕРЁН на карточке любого здания Заводных.

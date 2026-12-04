@@ -1,0 +1,46 @@
+# Russian for tools/i18n/67_reload_command.txt (see docs/more_languages.md)
+
+> RELOAD
+ru ПЕРЕЗАРЯДКА
+
+> Reload
+ru Перезарядка
+
+> Each one below a full load walks to the nearest powder that can fill it now (a Powder Wagon, a keg, or a Mill, Barracks or Town Hall while the bank has powder), stays until full, then walks back to where it was. Shift: after its other orders.
+ru Каждый, у кого неполный запас, идёт к ближайшему пороху, который может его сейчас пополнить (Пороховая повозка, бочонок или Мельница, Казармы или Ратуша, пока в запасе есть порох), ждёт до полного и возвращается туда, где был. Shift: после остальных приказов.
+
+> No powder to reload from now.
+ru Сейчас перезарядиться негде.
+
+> Nearest powder: %s.
+ru Ближайший порох: %s.
+
+> the Powder Mill
+ru Пороховая мельница
+
+> the Barracks
+ru Казармы
+
+> the Town Hall
+ru Ратуша
+
+> the Powder Wagon
+ru Пороховая повозка
+
+> a powder keg
+ru пороховой бочонок
+
+> Off to reload: they come back once full.
+ru Ушли на перезарядку: вернутся, когда пополнятся.
+
+> No Powder Wagon, keg, or Mill, Barracks or Town Hall with powder to reload from.
+ru Нет ни Пороховой повозки, ни бочонка, ни Мельницы, Казарм или Ратуши с порохом для перезарядки.
+
+> They are all full.
+ru У всех полный запас.
+
+> Couldn't reach the powder: stopped.
+ru Не удалось добраться до пороха: остановлены.
+
+> No more powder to reload from: the bank and the wagons are empty.
+ru Перезаряжаться больше нечем: запас и повозки пусты.

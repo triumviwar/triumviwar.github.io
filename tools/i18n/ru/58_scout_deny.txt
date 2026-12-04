@@ -1,0 +1,28 @@
+# Russian for tools/i18n/58_scout_deny.txt (see docs/more_languages.md)
+
+> %s sends %s hunters after the %s's scouting %s.
+ru %s посылает охотников (%s) за разведчиком стороны %s: %s.
+
+> %s kills the %s's scouting %s at %s: that scout reports nothing more.
+ru %s убивает разведчика стороны %s (%s) в %s: больше этот разведчик ничего не доложит.
+
+> %s lets the %s's scouting %s go (%s).
+ru %s отпускает разведчика стороны %s: %s (%s).
+
+> the chase took too long
+ru погоня слишком затянулась
+
+> away past the leash
+ru ушёл дальше поводка
+
+> out of sight
+ru скрылся из виду
+
+> its friends are near
+ru рядом его союзники
+
+> its hunters fell
+ru его охотники пали
+
+> it got away
+ru он ускользнул

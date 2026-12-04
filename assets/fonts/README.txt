@@ -15,3 +15,7 @@ fallback while Japanese is on (UiStyle.set_cjk_lang). Made by tools/make_cjk_fon
 CJKFallbackKR-Regular.otf / CJKFallbackKR-Bold.otf (lang-ko): Noto Sans CJK KR (c) Adobe and Google, SIL Open Font
 License 1.1 (OFL.txt), from the fonts-noto-cjk package; the Korean Hangul (Korean glyph shapes), cut down by
 tools/make_cjk_font.py to the ~1,200 syllables the Korean texts use (about 125 KB each), behind the SC fallback.
+CyrillicTitle-Bold.ttf (lang-ru): Cormorant SC Bold (c) the Cormorant Project Authors, SIL Open Font License 1.1
+(OFL-Cormorant.txt), from github.com/google/fonts (ofl/cormorantsc); the Cyrillic fallback behind the title font Cinzel
+(which has no Cyrillic), cut down to U+0400-04FF and the numero sign by tools/make_cyrillic_font.py. Alegreya Sans has
+Cyrillic of its own.

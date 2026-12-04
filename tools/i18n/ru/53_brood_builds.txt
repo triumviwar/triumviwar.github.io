@@ -1,0 +1,31 @@
+# Russian for tools/i18n/53_brood_builds.txt (see docs/more_languages.md)
+
+> Spitter timing
+ru Тайминг Плевунов
+
+> Brute siege
+ru Осада Громил
+
+> %s's Spitter timing goes out: %s supply, %s Spitters behind a pack of Raptors.
+ru %s: тайминг Плевунов выступает, снабжение %s, Плевуны (%s) за стаей Хищников.
+
+> %s's Raptors go in and its Spitters spit from behind them.
+ru %s: Хищники идут вперёд, а Плевуны плюются из-за их спин.
+
+> %s's Brute siege goes out: %s supply, %s Brutes in front to break the way in.
+ru %s: осада Громил выступает, снабжение %s, Громилы (%s) впереди, чтобы пробить путь.
+
+> %s's Brutes batter the enemy's %s while its Spitters cover them.
+ru %s: Громилы бьют по вражескому объекту (%s), Плевуны их прикрывают.
+
+> %s's Brutes break through: the swarm pours in through the gap.
+ru %s: Громилы прорвались. Рой хлынул в брешь.
+
+> %s's Brute siege falls back: the way in still stands.
+ru %s: осада Громил отходит. Проход всё ещё закрыт.
+
+> %s (%s) plans a Spitter timing: the Venom Sire early and a Spitter-backed wave at about 6:00, its economy growing behind it.
+ru %s (%s) планирует тайминг Плевунов: ранний Ядовитый самец и волна с Плевунами около 6:00, экономика растёт позади неё.
+
+> %s (%s) plans a Brute siege: its Mother grows fast for Brutes that break the walls and turrets, the swarm behind them.
+ru %s (%s) планирует осаду Громил: Матка быстро растёт ради Громил, ломающих стены и турели, рой идёт за ними.

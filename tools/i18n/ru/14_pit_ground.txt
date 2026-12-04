@@ -1,0 +1,37 @@
+# Russian for tools/i18n/14_pit_ground.txt (see docs/more_languages.md)
+
+> Too close to another Feeding Pit: their grounds would overlap.
+ru Слишком близко к другой Кормовой яме: их земли перекроются.
+
+> Too close: the grounds would overlap
+ru Слишком близко: земли перекроются
+
+> Fresh ground: %d biomass
+ru Свежая земля: биомасса %d
+
+> Old ground: %d biomass left
+ru Старая земля: осталось биомассы %d
+
+> Old ground, spent: this pit would yield nothing
+ru Старая земля, истощена: эта яма ничего не даст
+
+> Old ground: %d%%
+ru Старая земля: %d%%
+
+> Old ground: spent
+ru Старая земля: истощена
+
+> Ground: %d%%
+ru Земля: %d%%
+
+> Ground: %d%% (%d biomass)%s · each load is worth %.1f
+ru Земля: %d%% (биомасса %d)%s · каждая ноша стоит %.1f
+
+> spent: it yields nothing, grow a new pit on fresh ground
+ru истощена: ничего не даёт, вырастите новую яму на свежей земле
+
+> A Feeding Pit's ground is spent: it yields nothing. Grow a new pit on fresh ground, outside the old circles.
+ru Земля Кормовой ямы истощена: она ничего не даёт. Вырастите новую яму на свежей земле, вне старых кругов.
+
+> A Feeding Pit's ground is running low (%d%% left): plan a new pit on fresh ground.
+ru Земля Кормовой ямы на исходе (осталось %d%%): готовьте новую яму на свежей земле.

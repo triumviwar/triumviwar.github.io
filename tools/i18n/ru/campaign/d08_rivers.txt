@@ -1,0 +1,415 @@
+# Russian for tools/i18n/campaign/d08_rivers.txt (see docs/more_languages.md)
+
+> The Barra's Town Hall
+ru Ратуша Барры
+
+> Our Lady of the Conception
+ru Церковь Непорочного Зачатия
+
+> The lower town
+ru Нижний город
+
+> The Barra's palisade
+ru Частокол Барры
+
+> The church on the bluff must stand.
+ru Церковь на круче должна устоять.
+
+> The Barra's Town Hall must stand.
+ru Ратуша Барры должна устоять.
+
+> NAZARÉ: take the column north up the bank trail to the village. Walk a man up to each group of its people (the chapel, the houses, the fields): they then go to Benedito's canoes on the beach by themselves. {out_n} of {vill_n} away.
+ru НАЗАРЕ: ведите колонну на север по береговой тропе к деревне. Подведите человека к каждой группе её жителей (часовня, дома, поля): дальше они сами пойдут к лодкам Бенедиту на пляже. Уведено: {out_n} из {vill_n}.
+
+> Nazaré: a man to each group; they go to the canoes. {out_n} of {vill_n} away.
+ru Назаре: человека к каждой группе; они идут к лодкам. Уведено: {out_n} из {vill_n}.
+
+> The forward Mother across the river roots in {clock:nazare}: then the creatures come over the rapids in numbers.
+ru Передовая Матка за рекой укоренится через {clock:nazare}: тогда твари толпами пойдут через пороги.
+
+> THE BLUFF: bring the column home down the bank trail. The creatures come over the shallows in waves: hold the lower town by the river and the three gates of the bluff. Train Musketeers at the Barracks; your Labourers mend the palisade.
+ru КРУЧА: ведите колонну домой по береговой тропе. Твари идут волнами через мели: удержите нижний город у реки и трое ворот кручи. Обучайте Мушкетёров в Казармах; Работники чинят частокол.
+
+> The bluff: hold the lower town and the three gates. Wave {wave_n} of 5.
+ru Круча: удержите нижний город и трое ворот. Волна {wave_n} из 5.
+
+> THE FORWARD MOTHERS: two more walk down the far bank to root on it; every one rooted puts more creatures in every wave. Cross a shallows with the Dragoons and kill one while she walks ({fwd_killed} killed, {fwd_rooted} rooted).
+ru ПЕРЕДОВЫЕ МАТКИ: ещё две идут вниз по дальнему берегу, чтобы укорениться; каждая укоренённая добавляет тварей в каждую волну. Переправьтесь через мель с Драгунами и убейте одну, пока она идёт (убито: {fwd_killed}, укоренилось: {fwd_rooted}).
+
+> Kill a forward Mother before she roots: {fwd_killed} killed, {fwd_rooted} rooted.
+ru Убейте передовую Матку до того, как она укоренится: убито {fwd_killed}, укоренилось {fwd_rooted}.
+
+> THE GREAT WAVE: it comes over the Barra shallows in the dark. Break it, or hold the bluff until first light.
+ru ВЕЛИКАЯ ВОЛНА: она идёт через мели Барры в темноте. Разбейте её или удержите кручу до первого света.
+
+> First light in {clock:dawn}.
+ru Первый свет через {clock:dawn}.
+
+> Hold the church and the Town Hall until the floods fall: {clock:floods}.
+ru Удержите церковь и Ратушу, пока не спадёт паводок: {clock:floods}.
+
+> At least one of your forward Mothers must live.
+ru Хотя бы одна из ваших передовых Маток должна выжить.
+
+> NAZARÉ: the village across the rapids is emptying into Benedito's canoes. Cross the rapids with your Raptors and catch its people before they are away.
+ru НАЗАРЕ: деревня за порогами пустеет, люди садятся в лодки Бенедиту. Переправьте Хищников через пороги и поймайте жителей, пока они не уплыли.
+
+> THE FAR BANK: walk your second Mother down the far bank and ROOT her in the clearing opposite the Barra (south-west of it, across the Barra shallows). Her swamp then reaches the river.
+ru ДАЛЬНИЙ БЕРЕГ: ведите вторую Матку вниз по дальнему берегу и УКОРЕНИТЕ её на поляне напротив Барры (к юго-западу от неё, за мелью Барры). Тогда её болото дойдёт до реки.
+
+> BREAK THE BARRA: kill the two guns on the bluff's river edge and break the church ({guns_left} guns left). Brutes break palisades; GROW a Mother to stage 3 for them.
+ru СЛОМИТЬ БАРРУ: убейте две пушки на речном краю кручи и разрушьте церковь (пушек осталось: {guns_left}). Громилы ломают частокол; вырастите Матку до 3-й стадии (РАСТИ), чтобы их получить.
+
+> Kill the two guns ({guns_left} left) and break the church.
+ru Убейте две пушки (осталось: {guns_left}) и разрушьте церковь.
+
+> The floods fall in {clock:floods}: then the far bank dries and the Barra holds.
+ru Паводок спадёт через {clock:floods}: тогда дальний берег высохнет, и Барра устоит.
+
+> The Rio Negro in the floods of 2778. The swarm comes down the rivers; Valadares brings Nazaré's people out and holds the Barra on its bluff.
+ru Риу-Негру в паводок 2778 года. Рой спускается по рекам; Валадарис выводит жителей Назаре и удерживает Барру на её круче.
+
+> Valadares and the Barra do Rio Negro: the column, the garrison on the bluff, two guns, the church; Nazaré's people upriver.
+ru Валадарис и Барра-ду-Риу-Негру: колонна, гарнизон на круче, две пушки, церковь; выше по реке жители Назаре.
+
+> The Brood coming down the rivers in the floods: forward Mothers rooting on the far bank, and what they lay.
+ru Выводок спускается по рекам в паводок: передовые Матки укореняются на дальнем берегу, и всё, что они откладывают.
+
+> The Barra's sergeant
+ru Сержант Барры
+
+> Three years after the island, the floods came higher than the last. The swarm came down with them.
+ru Через три года после острова паводок поднялся выше прежнего. Рой спустился вместе с ним.
+
+> Valadares held the Barra that season. This is his report, as he wrote it.
+ru В тот сезон Валадарис удержал Барру. Вот его донесение, как он его записал.
+
+> He told me later he had seen the first of them on the plateau, years before. He knew them at once.
+ru Позже он сказал мне, что видел первых из них на плато, годами раньше. Он сразу их узнал.
+
+> The Rio Negro, the floods of 2778. Every town above the Barra was empty by Lent.
+ru Риу-Негру, паводок 2778 года. К Великому посту все городки выше Барры опустели.
+
+> Nazaré was the last. Its people had nowhere to go but our canoes.
+ru Назаре был последним. Его жителям некуда было идти, кроме как в наши лодки.
+
+> Valadares wrote this down as it happened. Here is how it would have gone if the bluff had fallen.
+ru Валадарис записывал это по ходу событий. Вот как всё было бы, если бы круча пала.
+
+> The floods. Forward Mothers root on the far bank, and the ground creeps out from them toward the river.
+ru Паводок. Передовые Матки укореняются на дальнем берегу, и земля от них ползёт к реке.
+
+> Column, with me. Up the bank trail to Nazaré, and quickly. Benedito has the canoes at the beach.
+ru Колонна, за мной. Вверх по береговой тропе к Назаре, и поживее. Бенедиту держит лодки на пляже.
+
+> Nazaré is north, up the bank trail. Its people are in three groups: by the chapel, in the houses, in the fields. Walk any of your men up to a group and it goes to the canoes by itself.
+ru Назаре на севере, вверх по береговой тропе. Жители в трёх группах: у часовни, в домах, в полях. Подведите любого из своих людей к группе, и она сама пойдёт к лодкам.
+
+> The Barra is yours as well: Labourers on the Farms, Musketeers from the Barracks. The waves will come here when Nazaré is out.
+ru Барра тоже ваша: Работники на Фермах, Мушкетёры из Казарм. Когда Назаре опустеет, волны придут сюда.
+
+> I drew their road down from the plateau myself. They will cross where the river is shallow: the rapids, the middle, the Barra.
+ru Я сам нарисовал их путь вниз с плато. Они будут переходить там, где река мелка: пороги, середина, Барра.
+
+> My map of the plateau is under seal in Rome. I will learn their road the hard way, as they come.
+ru Моя карта плато лежит под печатью в Риме. Их путь я узнаю на собственной шкуре, по мере того как они придут.
+
+> Senhor, I am the last of the plateau's party still on the river. Let us not lose anyone else.
+ru Сеньор, я последний из отряда с плато, кто ещё на реке. Давайте больше никого не терять.
+
+> The people by the chapel take up their bundles and go down to the beach.
+ru Люди у часовни берут свои узлы и спускаются к пляжу.
+
+> The families in the houses come out and go down to the beach.
+ru Семьи выходят из домов и спускаются к пляжу.
+
+> The people in the manioc fields leave their baskets and run for the beach.
+ru Люди на маниоковых полях бросают корзины и бегут к пляжу.
+
+> The first are in the canoes, Senhor. I can take them all, if they get here.
+ru Первые уже в лодках, сеньор. Я могу взять всех, если они доберутся.
+
+> Creatures come over the rapids from the far bank, after the people. Keep your men between them and the villagers.
+ru Твари идут через пороги с дальнего берега вслед за людьми. Держите своих людей между ними и жителями.
+
+> Across the river the forward Mother roots. Her ground creeps toward the water, and more come over the rapids.
+ru За рекой укореняется передовая Матка. Её земля ползёт к воде, и через пороги идёт всё больше тварей.
+
+> I cannot wait much longer, Senhor! Whoever is not on the beach stays.
+ru Я не могу больше ждать, сеньор! Кто не на пляже, тот остаётся.
+
+> We are away! Down to the Barra, Senhor. Do not stay up here.
+ru Отчаливаем! Вниз к Барре, сеньор. Не задерживайтесь здесь.
+
+> Some of Nazaré's people did not reach the beach. They went into the forest, and nobody saw them again.
+ru Часть жителей Назаре не дошла до пляжа. Они ушли в лес, и больше их никто не видел.
+
+> Back to the Barra, all of you. Down the trail. They will be at the shallows before us.
+ru Все назад в Барру. Вниз по тропе. Они будут у мелей раньше нас.
+
+> Senhor Valadares! Creatures on the far bank, opposite the lower town. The guns are loaded.
+ru Сеньор Валадарис! Твари на дальнем берегу, напротив нижнего города. Пушки заряжены.
+
+> They come in waves, over the Barra shallows into the lower town and over the middle shallows down the bank trail. The guns on the bluff reach the shallows.
+ru Они идут волнами: через мель Барры в нижний город и через среднюю мель вниз по береговой тропе. Пушки на круче достают до мелей.
+
+> A forward Mother walks down the far bank to root. Rooted, her ground creeps, and every wave grows by what she lays. Cross a shallows with the Dragoons and kill her on the way.
+ru Передовая Матка идёт вниз по дальнему берегу, чтобы укорениться. Укоренившись, она расползается землёй, и каждая волна растёт на то, что она отложит. Переправьтесь через мель с Драгунами и убейте её по дороге.
+
+> Another forward Mother sets off down the far bank, toward the clearing opposite the Barra.
+ru Ещё одна передовая Матка двинулась вниз по дальнему берегу, к поляне напротив Барры.
+
+> A forward Mother has rooted on the far bank. More will come in every wave now.
+ru Передовая Матка укоренилась на дальнем берегу. Теперь в каждой волне их будет больше.
+
+> A forward Mother is dead before she could root. The waves stay smaller.
+ru Передовая Матка убита, не успев укорениться. Волны останутся меньше.
+
+> Good. Back over the water before the next wave.
+ru Хорошо. Назад через воду до следующей волны.
+
+> A wave is coming over the shallows.
+ru Через мели идёт волна.
+
+> Flyers over the river, straight at the bluff: Storm Challengers, the grown young of the flying Sire. They need no shallows. Muskets up; the guns' canister reaches them too.
+ru Летуны над рекой, прямо на кручу: Грозовые претенденты, выросший молодняк летающего Самца. Мели им не нужны. Мушкеты вверх; картечь пушек тоже их достаёт.
+
+> On the plateau the flyers were small. These have grown.
+ru На плато летуны были маленькими. Эти выросли.
+
+> A house in the lower town is burning, Senhor!
+ru В нижнем городе горит дом, сеньор!
+
+> Labourers to the palisade. Mend what they break.
+ru Работники к частоколу. Чините, что они ломают.
+
+> Dusk. On the far bank they are gathering, more than in any wave before.
+ru Сумерки. На дальнем берегу они собираются, больше, чем в любой волне до этого.
+
+> Senhor. Your men brought this from the fazenda's ruins. The Doctor's lure book.
+ru Сеньор. Ваши люди принесли это из развалин фазенды. Книга приманок Доктора.
+
+> Senhor. The Doctor left this at the Barra's warehouse for his passage downriver. His lure book.
+ru Сеньор. Доктор оставил это на складе Барры, когда плыл вниз по реке. Его книга приманок.
+
+> I know the old lure. A post on the far point, a jar on it, and they turn off their road into the flooded forest.
+ru Я знаю старую приманку. Шест на дальнем мысу, на нём кувшин, и они сворачивают со своего пути в затопленный лес.
+
+> Rome ordered every one of these books burned.
+ru Рим приказал сжечь все такие книги.
+
+> No man should call them. Not even once. Into the fire with it.
+ru Никто не должен их звать. Ни разу. В огонь её.
+
+> The book burns. The whole wave will come over the Barra shallows: hold the lower town and the west gate.
+ru Книга горит. Вся волна пойдёт через мель Барры: удержите нижний город и западные ворота.
+
+> Once, for the town. Then it goes in the fire. Benedito, take two men and the canoe.
+ru Один раз, ради города. Потом в огонь. Бенедиту, возьми двоих и лодку.
+
+> Benedito sets the lure post on the far point. Part of the wave will turn off its road into the flooded forest.
+ru Бенедиту ставит шест с приманкой на дальнем мысу. Часть волны свернёт со своего пути в затопленный лес.
+
+> Rome ordered the books burned. This one too. We hold the Barra with what we have.
+ru Рим приказал сжечь книги. И эту тоже. Мы удержим Барру тем, что у нас есть.
+
+> Night. The great wave comes down to the far bank.
+ru Ночь. Великая волна спускается к дальнему берегу.
+
+> The great wave goes into the water at the Barra shallows.
+ru Великая волна входит в воду у мели Барры.
+
+> Half the wave turns toward the far point, past it, into the flooded forest.
+ru Половина волны поворачивает к дальнему мысу, мимо него, в затопленный лес.
+
+> The water closes over their road. They do not come out of the flooded forest tonight.
+ru Вода смыкается над их путём. Этой ночью из затопленного леса они не выйдут.
+
+> Here they come! Canister, at the shallows!
+ru Идут! Картечью, по мели!
+
+> The great wave is broken. What is left of it goes back into the dark.
+ru Великая волна разбита. Её остатки уходят обратно во тьму.
+
+> First light. The far bank is quiet; the swarm has gone back into the flooded forest.
+ru Первый свет. На дальнем берегу тихо; рой ушёл обратно в затопленный лес.
+
+> The Barra stands. Ring the bell, sergeant. Then count the houses.
+ru Барра стоит. Звоните в колокол, сержант. Потом посчитайте дома.
+
+> I am hit. Keep the line, keep the line.
+ru Я ранен. Держать строй, держать строй.
+
+> The bluff is broken. The Barra is lost.
+ru Круча прорвана. Барра потеряна.
+
+> Your forward Mother is rooted across the rapids from Nazaré, your Sires by her. Lay eggs on her card; the grubs make Rootmaws on her swamp for food.
+ru Ваша передовая Матка укоренилась за порогами от Назаре, рядом с ней ваши Самцы. Откладывайте яйца на её карточке; личинки делают Корнепасти на её болоте для пищи.
+
+> Your second Mother waits on the far bank's middle. Walk her south and root her opposite the Barra.
+ru Ваша вторая Матка ждёт в середине дальнего берега. Ведите её на юг и укорените напротив Барры.
+
+> THE STORM CHALLENGER: the Storm Sire is rooted by your Mother. Pick a Hatchling and MATURE it: it moults into a Storm Challenger, a flyer that bites the ground too. It needs no shallows: it flies straight over the river at the guns. UPDRAFT, on the Storm Sire's card, makes every flyer faster.
+ru ГРОЗОВОЙ ПРЕТЕНДЕНТ: Грозовой самец укоренён возле вашей Матки. Выберите Птенца и нажмите ВЗРОСЛЕТЬ: он перелиняет в Грозового претендента, летуна, который кусает и наземных. Мели ему не нужны: он летит прямо через реку на пушки. ВОСХОДЯЩИЙ ПОТОК на карточке Грозового самца ускоряет всех летунов.
+
+> Nazaré's people reach the canoes and are gone down the river.
+ru Жители Назаре добираются до лодок и уплывают вниз по реке.
+
+> A Mother roots opposite the Barra. Her swamp reaches the water.
+ru Матка укореняется напротив Барры. Её болото доходит до воды.
+
+> Canoes come up from downriver: more men for the Barra.
+ru Снизу по реке поднимаются лодки: подкрепление для Барры.
+
+> A gun on the bluff is silent.
+ru Пушка на круче умолкла.
+
+> The guns are silent and the church is down. The bluff is the swarm's.
+ru Пушки умолкли, церковь разрушена. Круча за роем.
+
+> The floods fall. The far bank dries, and the Barra still stands.
+ru Паводок спадает. Дальний берег высыхает, а Барра всё ещё стоит.
+
+> We held the bluff. Nazaré's people slept in the church, the canoes on the bank below.
+ru Мы удержали кручу. Жители Назаре спали в церкви, лодки стояли у берега внизу.
+
+> The lower town stood. Every roof.
+ru Нижний город устоял. Все крыши до одной.
+
+> The lower town burned. We held only what stood on the bluff.
+ru Нижний город сгорел. Мы удержали лишь то, что стояло на круче.
+
+> I burned the book with my own hand, as Rome ordered.
+ru Я сжёг книгу собственной рукой, как приказал Рим.
+
+> I used the book once. Then I burned it. I have confessed it.
+ru Я воспользовался книгой один раз. Потом сжёг её. Я в этом исповедался.
+
+> He held the river for me that year. He did it with muskets, and once, with Lindqvist's book.
+ru В тот год он удержал для меня реку. Мушкетами и однажды книгой Линдквиста.
+
+> He held the river for me that year with muskets alone. He never once opened that book.
+ru В тот год он удержал для меня реку одними мушкетами. Ту книгу он так ни разу и не открыл.
+
+> The swarm did not go back up the rivers. It stayed in the flooded forest, and came again with the next floods.
+ru Рой не ушёл обратно вверх по рекам. Он остался в затопленном лесу и вернулся со следующим паводком.
+
+> That is not how it went. Valadares held the bluff. But I have kept this page.
+ru Было не так. Валадарис удержал кручу. Но эту страницу я сохранил.
+
+> The church burned on the bluff. The swarm's ground crept over the Barra by the dry season.
+ru Церковь на круче сгорела. К сухому сезону земля роя расползлась по Барре.
+
+> The Barra do Rio Negro, where the black river meets the brown, the floods of 2778.
+ru Барра-ду-Риу-Негру, где чёрная река встречается с бурой, паводок 2778 года.
+
+> Nazaré, the canoes.
+ru Назаре, лодки.
+
+> The lure book, by the fire.
+ru Книга приманок у огня.
+
+> The bluff at first light.
+ru Круча на первом свету.
+
+> The Rio Negro, the floods of 2778. You are Valadares and the Barra do Rio Negro: a column at the north gate, the garrison on the bluff, two guns and the town.
+ru Риу-Негру, паводок 2778 года. Вы Валадарис и Барра-ду-Риу-Негру: колонна у северных ворот, гарнизон на круче, две пушки и город.
+
+> First take the column up the bank trail to Nazaré and send its people to Benedito's canoes. Then come home: the swarm crosses the shallows in waves.
+ru Сначала ведите колонну по береговой тропе в Назаре и отправьте жителей к лодкам Бенедиту. Затем возвращайтесь: рой волнами переходит мели.
+
+> At dusk you will decide what to do with Lindqvist's lure book. The church and the Town Hall must stand.
+ru В сумерках вы решите, что делать с книгой приманок Линдквиста. Церковь и Ратуша должны устоять.
+
+> The Rio Negro, the floods of 2778. You are the swarm: two forward Mothers on the far bank, their Sires, and what they lay.
+ru Риу-Негру, паводок 2778 года. Вы рой: две передовые Матки на дальнем берегу, их Самцы и всё, что они откладывают.
+
+> Catch Nazaré's people before the canoes take them, root a Mother opposite the Barra, and break the Barra: its two guns and its church, before the floods fall.
+ru Перехватите людей Назаре, пока их не увезли каноэ, укорените Матку напротив Барры и сломите Барру: две её пушки и церковь, до спада паводка.
+
+> The Barra Holds
+ru Барра держится
+
+> Of Nazaré's {vill_n} people, {out_n} came down the river. {q_left} of the lower town's {q_n} houses stand.
+ru Из {vill_n} жителей Назаре по реке спустились {out_n}. Из {q_n} домов нижнего города стоят {q_left}.
+
+> The lure book was used once, then burned.
+ru Книгой приманок воспользовались один раз, а потом сожгли её.
+
+> The Bluff Falls
+ru Утёс пал
+
+> The guns are silent and the church is down. Of Nazaré's {vill_n} people, {out_n} got away.
+ru Пушки молчат, церковь разрушена. Из {vill_n} жителей Назаре спаслись {out_n}.
+
+> THE LURE BOOK
+ru КНИГА ПРИМАНОК
+
+> BURN IT
+ru СЖЕЧЬ
+
+> Rome's order. The whole great wave comes over the Barra shallows tonight: the Barra holds by arms.
+ru Приказ Рима. Этой ночью вся великая волна пойдёт через отмели Барры: Барра выстоит силой оружия.
+
+> USE IT ONCE
+ru ОДИН РАЗ
+
+> Benedito sets the old lure on the far point: half the great wave turns into the flooded forest. Then the book burns.
+ru Бенедиту ставит старую приманку на дальнем мысу: половина великой волны уходит в затопленный лес. Потом книга сгорает.
+
+> NEW: THE STORM CHALLENGER. MATURE a Hatchling and it moults into a young Storm Sire: a flyer that bites the ground as well as the air. It needs no shallows: it flies straight over the river at the guns. The Storm Sire rooted by a Mother fathers the Hatchlings.
+ru НОВОЕ: ГРОЗОВОЙ ПРЕТЕНДЕНТ. Используйте ВЗРОСЛЕТЬ на Птенце, и он перелиняет в молодого Грозового самца: летуна, который бьёт и по земле, и по воздуху. Отмели ему не нужны: он летит прямо через реку на пушки. Грозовой самец, укоренённый у Матки, даёт потомство Птенцов.
+
+> NEW: UPDRAFT. Research it on the Storm Sire's card: every flyer of the swarm, the Storm Challengers and the Hatchlings, flies faster. Over the water they are on the bluff before the guns can turn.
+ru НОВОЕ: ВОСХОДЯЩИЙ ПОТОК. Исследуется на карточке Грозового самца: все летуны роя, Грозовые претенденты и Птенцы, летают быстрее. Над водой они оказываются на утёсе раньше, чем пушки успеют развернуться.
+
+> NEW: PACK HUNT. Research it on the Tyrant Sire's card: Raptors, Tyrant Challengers and the Sire run faster; a Raptor then outruns a horse. Catch the people before the canoes.
+ru НОВОЕ: СТАЙНАЯ ОХОТА. Исследуется на карточке Самца-тирана: Хищники, Претенденты-тираны и сам Самец бегают быстрее; тогда Хищник обгоняет лошадь. Перехватите людей до каноэ.
+
+> A forward Mother
+ru Передовая Матка
+
+> A Brood Mother of the swarm, walking down the far bank to root on it.
+ru Матка роя, идущая вниз по дальнему берегу, чтобы укорениться на нём.
+
+> The sergeant of the Barra's garrison, twenty years on the Rio Negro.
+ru Сержант гарнизона Барры, двадцать лет на Риу-Негру.
+
+> Valadares' Quarters at the Barra
+ru Квартира Валадариса в Барре
+
+> After the floods the Naturalist's chart is in a Crown hand: Valadares' quarters in the fort at the Barra, the swarm's spread inked in green.
+ru После паводка карта Натуралиста в руках Короны: квартира Валадариса в форте Барры, распространение роя отмечено зелёными чернилами.
+
+> Valadares' quarters in the fort at the Barra: the chart on the table, the river through the window.
+ru Квартира Валадариса в форте Барры: карта на столе, река за окном.
+
+> VALADARES
+ru ВАЛАДАРИС
+
+> The floods are going down. Their ground does not.
+ru Вода спадает. Их земля не уходит.
+
+> Every forward Mother roots a little nearer each season. A mile a week, in the floods.
+ru Каждая передовая Матка с каждым сезоном укореняется чуть ближе. В паводок по миле в неделю.
+
+> I burned the book. I would burn it again. I do not sleep well.
+ru Я сжёг книгу. Сжёг бы и снова. Сплю я плохо.
+
+> I used the book once. The confessor gave me a penance, and I have done it.
+ru Я воспользовался книгой один раз. Духовник наложил на меня епитимью, и я её исполнил.
+
+> Nazaré's people are in the church. All of them. The vicar counts them at every Mass.
+ru Люди Назаре в церкви. Все до одного. Викарий пересчитывает их на каждой мессе.
+
+> Some of Nazaré never reached the beach. I write their names in the report, one by one.
+ru Часть людей Назаре так и не дошла до берега. Я вписываю их имена в донесение, одно за другим.
+
+> The lower town burned. We are rebuilding it on the bluff, inside the palisade.
+ru Нижний город сгорел. Мы отстраиваем его на утёсе, за частоколом.
+
+> Lindqvist is somewhere downriver. Rome wants him. So do I.
+ru Линдквист где-то ниже по реке. Рим хочет его заполучить. Как и я.
+
+> The bluff fell in that telling. In mine it stood, and I was on it.
+ru В том рассказе утёс пал. В моём он выстоял, и я был на нём.

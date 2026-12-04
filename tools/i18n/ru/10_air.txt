@@ -1,0 +1,73 @@
+# Russian for tools/i18n/10_air.txt (see docs/more_languages.md)
+
+> Swift
+ru Стриж
+
+> A fast brass bird with a clock in its chest: it hunts other flyers and pecks them with a short lunge (it must close in, and it cannot touch the ground). MORPH TO OWL rebuilds it into a Ticking Owl once TICKING OWL is researched at a Clock Aviary. Costs Tension. Made at the Clock Aviary.
+ru Быстрая латунная птица с часами в груди: охотится на других летунов и клюёт их коротким выпадом (ей нужно подлететь вплотную, по земле она бить не может). ПРЕВРАТИТЬ В СОВУ перестраивает её в Тикающую сову после исследования ТИКАЮЩАЯ СОВА в Часовом вольере. Стоит натяжения. Делается в Часовом вольере.
+
+> Ticking Owl
+ru Тикающая сова
+
+> A heavy clockwork owl with a pendulum weight under it: it SWOOPS DOWN on units with its talons and DROPS its weight as a BOMB on buildings (it bursts on impact and hurts the buildings close by). Slow; it cannot hit flyers. Made from a Swift: MORPH TO OWL, once TICKING OWL is researched at a Clock Aviary.
+ru Тяжёлая заводная сова с маятниковой гирей снизу: она ПИКИРУЕТ на юниты, хватая когтями, и СБРАСЫВАЕТ гирю как БОМБУ на здания (та разрывается при ударе и ранит здания рядом). Медленная; летунов бить не может. Делается из Стрижа: ПРЕВРАТИТЬ В СОВУ, после исследования ТИКАЮЩАЯ СОВА в Часовом вольере.
+
+> Clock Aviary
+ru Часовой вольер
+
+> A tall clock tower whose little doors open for brass birds to fly out. It makes the Swift, the Clockwork's flyer, and researches TICKING OWL (then every Swift can be rebuilt into a Ticking Owl). Needs a working Escapement (meshed with a Mainspring) to be built; it must stay linked to the gear field.
+ru Высокая часовая башня, чьи дверцы открываются, выпуская латунных птиц. Делает Стрижа, летуна Заводных, и исследует ТИКАЮЩУЮ СОВУ (тогда каждого Стрижа можно перестроить в Тикающую сову). Для постройки нужен работающий Анкер (сцепленный с Заводной пружиной); вольер должен оставаться подключённым к полю шестерён.
+
+> TICKING OWL
+ru ТИКАЮЩАЯ СОВА
+
+> The plans of the Ticking Owl: every Swift gets MORPH TO OWL (100 cogs and 50 Tension, 20 s each), rebuilding it into a heavy owl that swoops on units and bombs buildings.
+ru Чертежи Тикающей совы: каждый Стриж получает ПРЕВРАТИТЬ В СОВУ (100 шестерён и 50 натяжения, по 20 с), перестройку в тяжёлую сову, которая пикирует на юниты и бомбит здания.
+
+> MORPH TO OWL
+ru В СОВУ
+
+> CANCEL MORPH
+ru ОТМЕНИТЬ
+
+> Morph to Owl
+ru Превратить в сову
+
+> Each Swift selected is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs; CANCEL MORPH pays it back.
+ru Каждый выбранный Стриж перестраивается в Тикающую сову: тяжёлого медленного летуна, который пикирует на юниты, хватая когтями, и бомбит здания (летунов бить не может). Во время превращения он зависает на месте и не может сражаться; ОТМЕНИТЬ возвращает плату.
+
+> Each Swift selected is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs. Needs TICKING OWL, researched at a Clock Aviary.
+ru Каждый выбранный Стриж перестраивается в Тикающую сову: тяжёлого медленного летуна, который пикирует на юниты, хватая когтями, и бомбит здания (летунов бить не может). Во время превращения он зависает на месте и не может сражаться. Нужна ТИКАЮЩАЯ СОВА, исследуемая в Часовом вольере.
+
+> %d cogs + %d tension  ·  %d s  ·  +%d supply
+ru %d шест. + %d натяж.  ·  %d с  ·  +%d снабж.
+
+> Cancel the morph
+ru Отменить превращение
+
+> The Swifts turning into Ticking Owls stop and stay Swifts: everything paid comes back.
+ru Стрижи, превращающиеся в Тикающих сов, останавливаются и остаются Стрижами: всё уплаченное возвращается.
+
+> Turning into a Ticking Owl: %d s left (it cannot move or fight; CANCEL MORPH pays it back).
+ru Превращение в Тикающую сову: осталось %d с (не может двигаться и сражаться; ОТМЕНИТЬ возвращает плату).
+
+> Hunts flyers: it pecks them up close; it cannot touch the ground. MORPH TO OWL rebuilds it into a Ticking Owl.
+ru Охотится на летунов: клюёт их вплотную; по земле бить не может. ПРЕВРАТИТЬ В СОВУ перестраивает его в Тикающую сову.
+
+> Hunts flyers: it pecks them up close; it cannot touch the ground. Research TICKING OWL at a Clock Aviary to rebuild it into a Ticking Owl.
+ru Охотится на летунов: клюёт их вплотную; по земле бить не может. Исследуйте ТИКАЮЩУЮ СОВУ в Часовом вольере, чтобы перестроить его в Тикающую сову.
+
+> Swoops on units with its talons; drops its weight as a bomb on buildings. It cannot hit flyers.
+ru Пикирует на юниты, хватая когтями; сбрасывает гирю как бомбу на здания. Летунов бить не может.
+
+> Only a Swift can be rebuilt into a Ticking Owl.
+ru В Тикающую сову можно перестроить только Стрижа.
+
+> It is already turning into a Ticking Owl.
+ru Он уже превращается в Тикающую сову.
+
+> Research TICKING OWL at a Clock Aviary first.
+ru Сначала исследуйте ТИКАЮЩУЮ СОВУ в Часовом вольере.
+
+> A Ticking Owl is ready.
+ru Тикающая сова готова.

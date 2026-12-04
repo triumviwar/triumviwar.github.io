@@ -1,0 +1,2101 @@
+# Russian for tools/i18n/02_hud_game.txt (see docs/more_languages.md)
+
+> Get ready
+ru Приготовьтесь
+
+> map view
+ru обзор карты
+
+> command card
+ru панель команд
+
+> One-finger drag now %s.
+ru Перетаскивание одним пальцем теперь %s.
+
+> moves the view
+ru двигает обзор
+
+> PRODUCTION
+ru ПРОИЗВОДСТВО
+
+> (nothing in production)
+ru (ничего не производится)
+
+> VIEW
+ru ОБЗОР
+
+> (out)
+ru (снаружи)
+
+> PLACE
+ru ПОСТАВИТЬ
+
+> END
+ru КОНЕЦ
+
+> ROTATE
+ru ПОВЕРНУТЬ
+
+> Gates now face %s.
+ru Ворота теперь смотрят: %s.
+
+> Gates face %s off the palisade; this one follows its line.
+ru Ворота смотрят %s от частокола; эти следуют его линии.
+
+> CANCEL
+ru ОТМЕНА
+
+> DROP HERE
+ru ВЫСАДИТЬ ЗДЕСЬ
+
+> Not enough %s.
+ru Не хватает: %s.
+
+> Limit reached: one Brood Pen per Burrow; raise another Burrow.
+ru Предел: один Загон Выводка на Нору; вырастите ещё одну Нору.
+
+> Limit reached: expand with another %s.
+ru Предел: стройте новую базу: %s.
+
+> MORE
+ru ЕЩЁ
+
+> MOVE
+ru ИДТИ
+
+> ATTACK
+ru АТАКА
+
+> STOP
+ru СТОП
+
+> PATROL
+ru ПАТРУЛЬ
+
+> BUILD
+ru СТРОИТЬ
+
+> REPAIR
+ru ЧИНИТЬ
+
+> Automatic repair on: idle workers fix damaged buildings nearby by themselves, before going back to work.
+ru Автопочинка вкл: свободные рабочие сами чинят повреждённые здания рядом, прежде чем вернуться к работе.
+
+> Automatic repair off.
+ru Автопочинка выкл.
+
+> Tap a damaged building (or wall) to repair it.
+ru Нажмите на повреждённое здание (или стену), чтобы починить.
+
+> HOLD
+ru ДЕРЖАТЬ
+
+> WORK
+ru РАБОТА
+
+> Workers go back to work on their own.
+ru Рабочие сами возвращаются к работе.
+
+> Automatic work off: these workers wait for orders.
+ru Авторабота выкл: эти рабочие ждут приказов.
+
+> HARVEST
+ru СБОР
+
+> Harvesting: these grubs gather the fallen around here and carry them home as spoils.
+ru Сбор: эти личинки собирают павших вокруг и несут их домой как падаль.
+
+> SACRIFICE
+ru ЖЕРТВА
+
+> %d offered up: they go to the nearest Brood Pen (+%d spoils).
+ru Принесено в жертву: %d, идут к ближайшему Загону Выводка (+%d падали).
+
+> Needs a Brood Pen.
+ru Нужен Загон Выводка.
+
+> UNLIMBER
+ru РАЗВЕРНУТЬ
+
+> LIMBER
+ru НА ПЕРЕДОК
+
+> ROOT
+ru УКОРЕНИТЬСЯ
+
+> UPROOT
+ru СНЯТЬСЯ
+
+> DEPLOY
+ru РАЗВЕРНУТЬ
+
+> PACK
+ru СВЕРНУТЬ
+
+> UNLOCK
+ru ОТКРЫТЬ
+
+> LOCK
+ru ЗАПЕРЕТЬ
+
+> Gate unlocked: your units pass again.
+ru Ворота открыты: ваши юниты снова проходят.
+
+> Gate locked: nobody can pass, yours included, until you unlock it.
+ru Ворота заперты: никто не пройдёт, даже ваши, пока вы их не откроете.
+
+> Gate turned. It stays this way.
+ru Ворота повёрнуты. Так и останутся.
+
+> ABANDON
+ru БРОСИТЬ
+
+> DEMOLISH
+ru СНЕСТИ
+
+> Press DEMOLISH again to pull it down.
+ru Нажмите СНЕСТИ ещё раз, чтобы разрушить.
+
+> STOP UPGRADE
+ru ОТМЕНИТЬ УЛУЧШЕНИЕ
+
+> Stop growing into a %s
+ru Прекратить рост в: %s
+
+> Stop the upgrade: all of its price is paid back.
+ru Отменить улучшение: вся его цена возвращается.
+
+> Upgrade to %s cancelled: paid back.
+ru Улучшение до «%s» отменено: средства возвращены.
+
+> Upgrade to %s
+ru Улучшить до: %s
+
+> Your %s is growing into a %s.
+ru Ваш объект «%s» растёт в: %s.
+
+> Training %s automatically.
+ru Автоматическое обучение: %s.
+
+> Automatic training off.
+ru Автообучение выкл.
+
+> RALLY
+ru СБОР
+
+> GRUBS
+ru ЛИЧИНКИ
+
+> %s research cancelled: paid back.
+ru Исследование «%s» отменено: средства возвращены.
+
+> Needs a Barracks, an Armoury or a Powder Wagon to refit at.
+ru Для переоснащения нужны Казармы, Арсенал или Пороховая повозка.
+
+> reload %d%% faster than a plain musket
+ru перезарядка на %d%% быстрее простого мушкета
+
+> %s: +%d armour, +%d health (%s)
+ru %s: +%d брони, +%d здоровья (%s)
+
+> armour (
+ru броня (
+
+> by kind
+ru по типу
+
+> the socket bayonet (+%d bayonet damage, thrusts %d%% faster)
+ru втульчатый штык (+%d урона штыком, удар на %d%% быстрее)
+
+> the shot pouch (%d shots instead of %d; he fills it at any powder source)
+ru патронная сумка (зарядов %d вместо %d; пополняется у любого источника пороха)
+
+> Refit: %s   (%s a man)
+ru Переоснащение: %s   (%s за человека)
+
+> %d of them lack it: each pays, walks to the nearest Barracks, Armoury or Powder Wagon and gets %s there (%d s). Another order calls it off, paid back.
+ru Без него: %d. Каждый платит, идёт к ближайшим Казармам, Арсеналу или Пороховой повозке и получает там %s (%d с). Другой приказ отменяет это, средства возвращаются.
+
+> Queued: they get refitted after their current orders (%s).
+ru В очереди: их переоснастят после текущих приказов (%s).
+
+> %d soldier%s off to be refitted: %s.
+ru Солдат на переоснащение: %d%s: %s.
+
+> AUTO REFIT
+ru АВТОПЕРЕОСН.
+
+> Auto refit (glowing = on)
+ru Автопереоснащение (светится = вкл)
+
+> Idle soldiers within %d tiles of it get the upgrades researched that they lack, each paying the fee (if you can afford it).
+ru Свободные солдаты в пределах %d клеток получают недостающие исследованные улучшения, каждый платит взнос (если хватает средств).
+
+> Auto refit on: idle soldiers nearby get their upgrades here, paying the fees.
+ru Автопереоснащение вкл: свободные солдаты рядом получают здесь улучшения и платят взносы.
+
+> Auto refit off.
+ru Автопереоснащение выкл.
+
+> LOAD
+ru ПОСАДКА
+
+> Climbing in: the balloon comes down and holds still until they're aboard.
+ru Посадка: аэростат опускается и ждёт, пока все не сядут.
+
+> Tap the Musketeers or Labourers to take aboard.
+ru Нажмите на Мушкетёров или Работников, чтобы взять на борт.
+
+> The basket is full.
+ru Корзина полна.
+
+> UNLOAD
+ru ВЫСАДКА
+
+> Tap where to let them off (or DROP HERE).
+ru Нажмите, где их высадить (или ВЫСАДИТЬ ЗДЕСЬ).
+
+> Nobody aboard.
+ru На борту никого.
+
+> RESTOCK
+ru ПОПОЛНИТЬ
+
+> Flying to the nearest powder: the pilot hauls kegs up on a rope until the store is full.
+ru Летит к ближайшему пороху: пилот поднимает бочонки на верёвке, пока запас не заполнится.
+
+> No Powder Wagon, Mill, Barracks or Town Hall to restock from.
+ru Нет Пороховой повозки, Мельницы, Казарм или Ратуши для пополнения.
+
+> The powder store is full.
+ru Запас пороха полон.
+
+> STORM
+ru БУРЯ
+
+> Not enough charge: recharge inside a Clockwork field.
+ru Мало заряда: подзарядитесь в заводном поле.
+
+> Miasma isn't ready yet.
+ru Миазмы ещё не готовы.
+
+> Not enough spoils.
+ru Не хватает падали.
+
+> MIASMA
+ru МИАЗМЫ
+
+> FOG
+ru ТУМАН
+
+> Not enough energy: FOG needs %d.
+ru Мало энергии: для ТУМАНА нужно %d.
+
+> TONGUE
+ru ЯЗЫК
+
+> Not enough energy: TONGUE needs %d.
+ru Мало энергии: для ЯЗЫКА нужно %d.
+
+> HOLD FIRE
+ru НЕ СТРЕЛЯТЬ
+
+> Hold fire: they keep their pistols loaded.
+ru Не стрелять: пистолеты остаются заряженными.
+
+> Pistols free: they fire by themselves.
+ru Пистолеты свободны: стреляют сами.
+
+> Hold fire: they shoot only at what you order them to attack.
+ru Не стрелять: стреляют только по тому, что вы прикажете атаковать.
+
+> Fire at will: they shoot by themselves.
+ru Огонь по готовности: стреляют сами.
+
+> HOLD GAS
+ru ДЕРЖАТЬ ГАЗ
+
+> SPIT
+ru ПЛЕВОК
+
+> COURIER
+ru КУРЬЕР
+
+> Courier: idle Ornithopters fetch batteries and wind up constructs that ran down.
+ru Курьер: свободные орнитоптеры приносят батареи и заводят остановившиеся конструкты.
+
+> Courier off.
+ru Курьер выкл.
+
+> OVERLOAD
+ru ПЕРЕГРУЗ
+
+> No battery: an Ornithopter on COURIER fetches one from an energy building.
+ru Нет батареи: орнитоптер на режиме КУРЬЕР принесёт её из энергетического здания.
+
+> BRACE
+ru УПОР
+
+> ~ BRACE
+ru ~ УПОР
+
+> LAND
+ru СЕСТЬ
+
+> TAKE OFF
+ru ВЗЛЁТ
+
+> SUPPLY
+ru ПОДВОЗ
+
+> The Town Hall's haulers bring kegs from the Powder Mill while the wagon has room.
+ru Коноводы Ратуши возят бочонки с Пороховой мельницы, пока в повозке есть место.
+
+> Supply off: no more keg runs.
+ru Подвоз выкл: бочонки больше не возят.
+
+> Keeps %d horse%s: the Town Hall's haulers bring spares.
+ru Запасных лошадей: %d%s, коноводы Ратуши приводят новых.
+
+> Keeps no spare horses.
+ru Без запасных лошадей.
+
+> CANISTER
+ru КАРТЕЧЬ
+
+> ROUND SHOT
+ru ЯДРО
+
+> ADVANCED
+ru ДОПОЛНИТЕЛЬНО
+
+> ARMOUR
+ru ДОСПЕХИ
+
+> MATCHLOCK
+ru ФИТИЛЬ
+
+> FLINTLOCK
+ru КРЕМЕНЬ
+
+> CAPLOCK
+ru КАПСЮЛЬ
+
+> BAYONET
+ru ШТЫК
+
+> POUCH
+ru СУМКА
+
+> LEAD
+ru ВЕСТИ
+
+> RELEASE
+ru ОТПУСТИТЬ
+
+> MOUNT
+ru В СЕДЛО
+
+> DISMOUNT
+ru СПЕШИТЬСЯ
+
+> RELEASE HORSE
+ru ОТПУСТИТЬ КОНЯ
+
+> HARNESS
+ru ЗАПРЯЧЬ
+
+> Can't train that here.
+ru Здесь этого не обучить.
+
+> Training %s automatically in every building that can.
+ru Автообучение «%s» во всех подходящих зданиях.
+
+> Not enough gold.
+ru Не хватает золота.
+
+> Each grub becomes one building: every selected grub already has one.
+ru Каждая личинка становится одним зданием: у всех выбранных личинок оно уже есть.
+
+> Now pick where it ends (the same spot for a single piece).
+ru Теперь выберите, где конец (то же место для одного звена).
+
+> Nothing could be placed there.
+ru Ничего не удалось поставить.
+
+> RESUME
+ru ПРОДОЛЖИТЬ
+
+> MINIMAP
+ru МИНИКАРТА
+
+> SURRENDER
+ru СДАТЬСЯ
+
+> QUIT TO MENU
+ru ВЫЙТИ В МЕНЮ
+
+> type, Enter sends, Esc cancels
+ru пишите, Enter отправляет, Esc отменяет
+
+> QUICK CHAT
+ru БЫСТРЫЙ ЧАТ
+
+> %d energy (%s batteries stored)
+ru %d энергии (батарей в запасе: %s)
+
+> P%d %s   %d %s · %d %s · %d/%d supply
+ru И%d %s   %d %s · %d %s · %d/%d снабжения
+
+> APM %d
+ru APM %d
+
+> DRAG
+ru ТЯНУТЬ
+
+> BOX
+ru РАМКА
+
+> PAN
+ru ОБЗОР
+
+> Tap where to move
+ru Нажмите, куда идти
+
+> Tap a target or place to attack-move
+ru Нажмите на цель или место для атаки с ходу
+
+> Tap the rally point
+ru Нажмите точку сбора
+
+> Tap the enemy to lash with the tongue
+ru Нажмите на врага, чтобы хлестнуть языком
+
+> Tap where to cast the %s
+ru Нажмите, куда применить: %s
+
+> storm (it stuns your own units too)
+ru бурю (она оглушает и ваших)
+
+> fog (shots from or into it miss half the time, yours too)
+ru туман (выстрелы из него или в него мажут в половине случаев, и ваши тоже)
+
+> healing miasma
+ru целебные миазмы
+
+> Tap where new soldiers gather
+ru Нажмите, где собираться новым солдатам
+
+> Tap a Feeding Pit (or a spot) for new grubs
+ru Нажмите на Кормовую яму (или место) для новых личинок
+
+> Tap
+ru Нажмите
+
+> Click
+ru Щёлкните
+
+> (right-click or Esc cancels)
+ru (правый щелчок или Esc отменяет)
+
+> Click to build (Shift-click: queue more), right-click or Esc cancels
+ru Щелчок: строить (Shift-щелчок: ещё в очередь), правый щелчок или Esc отменяет
+
+> Drag to position, tap again or PLACE to build
+ru Перетащите на место, нажмите снова или ПОСТАВИТЬ, чтобы строить
+
+> Click where the wall starts
+ru Щёлкните, где начинается стена
+
+> Click where it ends
+ru Щёлкните, где она кончается
+
+> Drag to where the wall starts, then START
+ru Перетащите к началу стены, затем СТАРТ
+
+> Drag to where it ends, then END
+ru Перетащите к концу, затем КОНЕЦ
+
+> Tap anything to see what it is  (? again: cancel)
+ru Нажмите на что угодно, чтобы узнать, что это  (? ещё раз: отмена)
+
+> PAUSED
+ru ПАУЗА
+
+> (loose)
+ru (без хозяина)
+
+> %d/%d horse%s%s
+ru Лошади: %d/%d%s%s
+
+> +%d%% speed
+ru +%d%% скорости
+
+> Seasoned horse (rank %d)
+ru Обученная лошадь (ранг %d)
+
+> Working at the %s.
+ru Работает: %s.
+
+> Hauling food worth %d to the %s.
+ru Несёт пищу на %d к зданию: %s.
+
+> Burrow
+ru Нора
+
+> Feeding at the pit: takes half damage.
+ru Кормится у ямы: получает половину урона.
+
+> Bandaging a soldier.
+ru Перевязывает солдата.
+
+> Raising a fallen soldier...
+ru Поднимает павшего солдата...
+
+> Going to raise a fallen soldier.
+ru Идёт поднять павшего солдата.
+
+> Under the cross for %d s: no bandage or raising meanwhile, and if he falls now he's gone for good.
+ru Под крестом ещё %d с: ни перевязок, ни подъёма павших, а если он падёт сейчас, то навсегда.
+
+> Packed: it rolls, can't fire. DEPLOY to fire.
+ru Свёрнута: катится, не стреляет. РАЗВЕРНУТЬ для стрельбы.
+
+> Deploying...
+ru Развёртывается...
+
+> Set up: lobs shells 5 to 11 tiles (over walls) at anything your side can see.
+ru Готова: бросает бомбы на 5-11 клеток (через стены) по всему, что видит ваша сторона.
+
+> Packing up...
+ru Сворачивается...
+
+> Shells %d/%d%s
+ru Бомбы %d/%d%s
+
+> (OUT: refill at a Mill, Barracks, Hall or Wagon)
+ru (ПУСТО: пополнение у Мельницы, Казарм, Ратуши или Повозки)
+
+> Limbered: the horse tows it. UNLIMBER to fire.
+ru На передке: лошадь тянет её. РАЗВЕРНУТЬ для стрельбы.
+
+> Unlimbering...
+ru Развёртывается...
+
+> Set up: %s loaded. Fires at anything your side can see.
+ru Готова: заряжено %s. Стреляет по всему, что видит ваша сторона.
+
+> round shot
+ru ядро
+
+> Limbering up...
+ru Берётся на передок...
+
+> Powder %d/%d%s
+ru Порох %d/%d%s
+
+> Loose: nobody's horse. A man who can lead horses takes it by walking up; the Brood can kill it.
+ru Без хозяина: ничья лошадь. Её заберёт человек, умеющий водить лошадей, если подойдёт; Выводок может её убить.
+
+> A %s is coming for it.
+ru За ней идёт: %s.
+
+> Led by a %s.
+ru Ведёт: %s.
+
+> Going to the %s, to be hitched there.
+ru Идёт к зданию «%s», чтобы её там привязали.
+
+> Hitched at the %s till its rider or gun comes out: it can't be hurt or taken.
+ru Привязана у здания «%s», пока не выйдет всадник или пушка: её нельзя ранить или угнать.
+
+> Going to be harnessed to the %s.
+ru Идёт в упряжь: %s.
+
+> Grazing, unattended: keep a man by it, or an enemy man can steal it.
+ru Пасётся без присмотра: оставьте рядом человека, иначе враг может её угнать.
+
+> Seasoning %d/%d tiles. Heals by itself.
+ru Обучение %d/%d клеток. Лечится сама.
+
+> Fully seasoned. Heals by itself.
+ru Полностью обучена. Лечится сама.
+
+> NO HORSE: it can't move (HARNESS one).
+ru НЕТ ЛОШАДИ: не может двигаться (ЗАПРЯЧЬ).
+
+> Fires from where it stands.
+ru Стреляет с места.
+
+> It still supplies.
+ru Всё ещё снабжает.
+
+> Rides fast; dismounts to fire. Powder %d/%d · reload %s (waits while he rides)
+ru Быстро скачет; спешивается для стрельбы. Порох %d/%d · перезарядка %s (ждёт, пока он скачет)
+
+> %.1f s left
+ru Осталось %.1f с
+
+> Unarmed scout: very fast, sees far.
+ru Безоружный разведчик: очень быстрый, видит далеко.
+
+> Reload %.1f s
+ru Перезарядка %.1f с
+
+> Reload %.1f/%.1f s
+ru Перезарядка %.1f/%.1f с
+
+> Powder 0/%d OUT: bayonet only · %s
+ru Порох 0/%d ПУСТО: только штык · %s
+
+> Powder %d/%d · %s
+ru Порох %d/%d · %s
+
+> Powder %d/%d shots · SUPPLY %s%s · blows up when destroyed
+ru Порох %d/%d зарядов · ПОДВОЗ %s%s · взрывается при уничтожении
+
+> (%d kegs on the way)
+ru (бочонков в пути: %d)
+
+> Walking: can't attack. ROOT her to lob spit blobs.
+ru Идёт: не может атаковать. УКОРЕНИТЬСЯ, чтобы метать сгустки слюны.
+
+> Rooting...
+ru Укореняется...
+
+> Rooted: lobs spit blobs and spreads swamp.
+ru Укоренена: мечет сгустки слюны и разносит болото.
+
+> Uprooting...
+ru Снимается...
+
+> Miasma ready in %ds.
+ru Миазмы будут готовы через %d с.
+
+> Energy %d / %d (FOG %d, TONGUE %d, MIASMA %d) · fills %s
+ru Энергия %d / %d (ТУМАН %d, ЯЗЫК %d, МИАЗМЫ %d) · копится %s
+
+> twice as fast on swamp (now)
+ru вдвое быстрее на болоте (сейчас)
+
+> faster on swamp
+ru быстрее на болоте
+
+> Aiming its tongue: %.1f s (don't move it!)
+ru Целится языком: %.1f с (не двигайте её!)
+
+> Charge %d / %d (a storm costs %d). %s
+ru Заряд %d / %d (буря стоит %d). %s
+
+> Recharging in the field.
+ru Подзаряжается в поле.
+
+> Full.
+ru Полный.
+
+> Bring it into a Clockwork field to recharge.
+ru Приведите в заводное поле для подзарядки.
+
+> No charge yet: the Armoury drills the Cavalry Charge.
+ru Атаки пока нет: Арсенал обучает Кавалерийской атаке.
+
+> Charge ready: the next blow hits double and throws the enemy back.
+ru Атака готова: следующий удар бьёт вдвое и отбрасывает врага.
+
+> Gallop about 2 s and the next blow is a charge.
+ru Проскачите около 2 с, и следующий удар будет атакой.
+
+> Sabre up close. MOUNT a horse to ride.
+ru Сабля вблизи. В СЕДЛО, чтобы ехать верхом.
+
+> Packed: rolls, can't fire. DEPLOY to fight.
+ru Свёрнута: катится, не стреляет. РАЗВЕРНУТЬ для боя.
+
+> Deployed: powers constructs nearby and zaps enemies.
+ru Развёрнута: питает конструкты рядом и бьёт врагов током.
+
+> Powder store %d/%d
+ru Запас пороха %d/%d
+
+> coming down: %d climbing in
+ru спускается: садятся %d
+
+> hauling a keg up (%.1f s)
+ru поднимает бочонок (%.1f с)
+
+> off to restock
+ru летит пополняться
+
+> pilot only: LOAD Musketeers to fight
+ru только пилот: ПОСАДКА Мушкетёров для боя
+
+> low: RESTOCK at a Wagon, Mill, Barracks or Hall
+ru мало: ПОПОЛНИТЬ у Повозки, Мельницы, Казарм или Ратуши
+
+> %d/%d aboard
+ru на борту %d/%d
+
+> Flying: hunts flyers with spines. LAND to fight on the ground.
+ru Летит: охотится на летунов шипами. СЕСТЬ, чтобы биться на земле.
+
+> Looking for open ground to land on...
+ru Ищет открытое место для посадки...
+
+> Landing...
+ru Садится...
+
+> Landed: walks and bites ground units; anything can hit it. TAKE OFF to fly.
+ru Сел: ходит и кусает наземные юниты; его может бить кто угодно. ВЗЛЁТ, чтобы лететь.
+
+> Taking off...
+ru Взлетает...
+
+> Out of gas: deflated, slower and harmless. Gas %d / 100 (fills faster on swamp).
+ru Газ кончился: сдулся, медленнее и безвреден. Газ %d / 100 (на болоте копится быстрее).
+
+> %d + %d s cloud
+ru %d + %d с облако
+
+> Gas %d/100 · HOLD GAS: bursts for %s
+ru Газ %d/100 · ДЕРЖАТЬ ГАЗ: взрыв на %s
+
+> Gas %d/100 · burst %s · %d spit%s left
+ru Газ %d/100 · взрыв %s · плевков осталось: %d%s
+
+> Carrying a %s battery: OVERLOAD a construct with it, or it winds one up on COURIER.
+ru Несёт батарею (%s): ПЕРЕГРУЗ конструкта, или заводит остановившийся в режиме КУРЬЕР.
+
+> Courier: fetching batteries for constructs that run down.
+ru Курьер: носит батареи остановившимся конструктам.
+
+> RUN DOWN: frozen until a Winder cranks it up again (or a field reaches it).
+ru ЗАВОД КОНЧИЛСЯ: стоит, пока Ключник снова его не заведёт (или пока его не достанет поле).
+
+> Spring %d%%%s: about 50 s away from a field and it runs down.
+ru Пружина %d%%%s: примерно 50 с вдали от поля, и завод кончится.
+
+> (being cranked)
+ru (заводится)
+
+> BRACED: can't move; armour 7; shots at your units behind the shield hit it instead. Charge %d%%.
+ru УПОР: не двигается; броня 7; выстрелы по вашим юнитам за щитом попадают в него. Заряд %d%%.
+
+> Saws %d%% spun up (x%.1f damage) · Charge %d%%: spinning drains it fast.
+ru Пилы раскручены на %d%% (урон x%.1f) · Заряд %d%%: вращение быстро его тратит.
+
+> Winding its own spring (%d s).
+ru Заводит свою пружину (%d с).
+
+> OVERCHARGED: +15%% damage while it stays here. Charge %d%%.
+ru ПЕРЕЗАРЯЖЕН: +15%% урона, пока остаётся здесь. Заряд %d%%.
+
+> OVERLOADED for %d s: +50%% damage, +30%% speed. Burns out to 25%% charge.
+ru ПЕРЕГРУЗ на %d с: +50%% урона, +30%% скорости. Выгорает до 25%% заряда.
+
+> In danger near enemy buildings!
+ru Опасно у вражеских зданий!
+
+> Can't be hurt here. Bandages wounded soldiers.
+ru Здесь неуязвим. Перевязывает раненых солдат.
+
+> OUT OF CHARGE: shut down. A field (tower, pylon, deployed Tesla Cart) or a Winder brings it back.
+ru ЗАРЯД КОНЧИЛСЯ: отключён. Поле (башня, пилон, развёрнутая повозка Теслы) или Ключник вернут его.
+
+> Charge %d%%: it runs down away from a field and shuts down when empty.
+ru Заряд %d%%: вдали от поля тратится, на нуле отключается.
+
+> Leading %d horse%s
+ru Ведёт лошадей: %d%s
+
+> Dragoon on foot (remounts to move)
+ru Драгун пешком (садится в седло для движения)
+
+> refitting: %s...
+ru переоснащение: %s...
+
+> off to be refitted: %s
+ru идёт на переоснащение: %s
+
+> Plain musket
+ru Простой мушкет
+
+> No armour
+ru Без доспехов
+
+> Waiting for its crate: a Winder fetches it from a Clocktower.
+ru Ждёт свой ящик: Ключник принесёт его из Часовой башни.
+
+> Its crate is on the way, on a Winder's back.
+ru Ящик в пути, на спине Ключника.
+
+> Its crate was dropped on the way: send a Winder onto it (destroyed, the building is cancelled).
+ru Ящик уронили по дороге: пошлите к нему Ключника (если ящик уничтожен, здание отменяется).
+
+> Waiting for a %s.
+ru Ждёт: %s.
+
+> Winder to start it
+ru Ключника, чтобы начать
+
+> grub to turn into it
+ru личинку, чтобы превратиться
+
+> Growing
+ru Растёт
+
+> Under construction
+ru Строится
+
+> tired soil: expand
+ru почва истощается: расширяйтесь
+
+> spent: farms pay a third
+ru истощена: фермы дают треть
+
+> running low
+ru кончается
+
+> spent: the Mill grinds at a quarter
+ru истощена: Мельница мелет вчетверть
+
+> (spent: its crushers pay a quarter; expand)
+ru (истощено: дробилки дают четверть; расширяйтесь)
+
+> (running low)
+ru (кончается)
+
+> (spent: its Boilers fill at a third)
+ru (истощено: Котлы наполняются на треть)
+
+> +%.1f powder/s%s
+ru +%.1f пороха/с%s
+
+> saltpetre spent: a quarter; expand to a new Town Hall
+ru селитра истощена: четверть; стройте новую Ратушу
+
+> saltpetre running low
+ru селитра кончается
+
+> Each load is worth %.1f%s
+ru Каждая ноша стоит %.1f%s
+
+> spent ground: a third; grow a Burrow on fresh ground
+ru земля истощена: треть; вырастите Нору на свежей земле
+
+> %d/%d batteries ready (one every %.1f s)%s
+ru Батарей готово %d/%d (по одной каждые %.1f с)%s
+
+> coal spent: a third as fast
+ru уголь истощён: втрое медленнее
+
+> coal running low
+ru уголь кончается
+
+> %s batteries: %d ore; after %d s on the road they lose %d%% a second%s
+ru Батареи %s: руда %d; после %d с в пути теряют %d%% в секунду%s
+
+> ore spent: a quarter
+ru руда истощена: четверть
+
+> ore running low
+ru руда кончается
+
+> SACRIFICE Brood creatures here: %d%% of their biomass as spoils (a Raptor: %d).
+ru ЖЕРТВА существ Выводка здесь: %d%% их биомассы идёт в падаль (Хищник: %d).
+
+> (next in %ds)
+ru (следующее через %d с)
+
+> spent: pits yield a third, grow a Burrow on fresh ground
+ru истощено: ямы дают треть, вырастите Нору на свежей земле
+
+> Growing into a %s: %d s left
+ru Растёт в «%s»: осталось %d с
+
+> base Winders
+ru базовые Ключники
+
+> Winders
+ru Ключники
+
+> (enemy)
+ru (враг)
+
+> Veteran
+ru Ветеран
+
+> %d kills +%d%%
+ru Убийств %d +%d%%
+
+> Friendly fire: %d of ours killed.
+ru Огонь по своим: убито наших %d.
+
+> Armour %d/%d
+ru Доспехи %d/%d
+
+> Bayonet %d/%d
+ru Штык %d/%d
+
+> Pouch %d/%d
+ru Сумка %d/%d
+
+> no lock %d
+ru без замка %d
+
+> refitting %d
+ru переоснащается %d
+
+> Pistol LOADED
+ru Пистолет ЗАРЯЖЕН
+
+> Pistol EMPTY
+ru Пистолет ПУСТ
+
+> reloads on foot
+ru перезаряжает пешком
+
+> no powder to reload
+ru нет пороха для перезарядки
+
+> reloading %.1f s
+ru перезарядка %.1f с
+
+> reloads when out of the fight
+ru перезаряжает вне боя
+
+> (HOLD FIRE)
+ru (НЕ СТРЕЛЯТЬ)
+
+> Fetching %d horse%s by the reins.
+ru Ведёт лошадей под уздцы: %d%s.
+
+> No free horse nearby.
+ru Рядом нет свободной лошади.
+
+> No free horse of yours within %d tiles.
+ru Нет вашей свободной лошади в пределах %d клеток.
+
+> Released: the horses graze where they stand.
+ru Отпущены: лошади пасутся на месте.
+
+> ARMOURED
+ru ЛАТНЫЙ
+
+> ARM.
+ru ЛАТН.
+
+> Then pick where to go: they walk there without stopping to fight.
+ru Затем выберите, куда идти: они идут туда, не останавливаясь для боя.
+
+> Then pick a target, or a place: they walk there fighting everything they meet.
+ru Затем выберите цель или место: они идут туда, сражаясь со всеми на пути.
+
+> Drop every order and stand.
+ru Бросить все приказы и стоять.
+
+> Stand here and fight whatever comes in reach, without chasing.
+ru Стоять здесь и бить всё, что в досягаемости, не преследуя.
+
+> Then pick a place: they walk there and back, again and again, fighting whatever they meet on the way.
+ru Затем выберите место: они ходят туда и обратно снова и снова, сражаясь со всеми на пути.
+
+> Every building this worker can put up.
+ru Все здания, которые может возвести этот рабочий.
+
+> Then pick where new units gather when they come out.
+ru Затем выберите, где собираются новые юниты.
+
+> Then pick a Feeding Pit (or a spot) for new grubs.
+ru Затем выберите Кормовую яму (или место) для новых личинок.
+
+> Back to the orders.
+ru Назад к приказам.
+
+> The next page of buttons.
+ru Следующая страница кнопок.
+
+> Pull the building down: press twice. Nothing comes back.
+ru Снести здание: нажмите дважды. Ничего не возвращается.
+
+> Cancel the building: three quarters of its cost come back (all of it if work never began).
+ru Отменить здание: возвращаются три четверти цены (вся цена, если работа не начиналась).
+
+> Build it at the marked spot.
+ru Построить на отмеченном месте.
+
+> Mark where the wall starts.
+ru Отметьте начало стены.
+
+> Mark where the wall ends (the same spot for a single piece).
+ru Отметьте конец стены (то же место для одного звена).
+
+> Turn the gate the other way. It stays that way.
+ru Повернуть ворота в другую сторону. Так и останутся.
+
+> Keg runs (glowing = on): while the wagon has room, the Town Hall's haulers (right-click Labourers onto the Town Hall) carry kegs to it from the nearest Powder Mill. A Labourer killed with a keg blows up.
+ru Подвоз бочонков (светится = вкл): пока в повозке есть место, коноводы Ратуши (правый щелчок Работниками по Ратуше) носят в неё бочонки с ближайшей Пороховой мельницы. Работник, убитый с бочонком, взрывается.
+
+> Set the gun up to fire (2.5 s). It can't move until it limbers again.
+ru Развернуть пушку для стрельбы (2,5 с). Она не может двигаться, пока снова не возьмёт на передок.
+
+> Hitch the gun to the horse to move it (2.5 s). It can't fire while limbered.
+ru Прицепить пушку к лошади, чтобы двигать (2,5 с). На передке она не стреляет.
+
+> Set it up to fire (3 s). It can't move until it packs up.
+ru Развернуть для стрельбы (3 с). Не может двигаться, пока не свернётся.
+
+> Pack it up to move (3 s). It can't fire while packed.
+ru Свернуть для движения (3 с). Свёрнутая не стреляет.
+
+> Short range, a cone of musket balls: big damage, +50% against Light units, and it hits flyers.
+ru Малая дальность, конус мушкетных пуль: большой урон, +50% против Лёгких юнитов, бьёт и летунов.
+
+> The longest range in the game. The ball ploughs through a line of men, YOUR OWN TOO, and smashes buildings. Can't hit flyers.
+ru Самая большая дальность в игре. Ядро пробивает строй людей, И ВАШИХ ТОЖЕ, и крушит здания. Не бьёт летунов.
+
+> The grubs wrap every body nearby (friend or foe) in a cocoon and carry it to a Burrow (or Warren, Broodmound) as spoils. Bodies rot after 2 minutes.
+ru Личинки заворачивают каждое тело рядом (своё или чужое) в кокон и несут в Нору (или Логово, Курган Выводка) как падаль. Тела гниют через 2 минуты.
+
+> The selected creatures (not grubs) go to the nearest Brood Pen and are offered up: 12% of their biomass cost as spoils.
+ru Выбранные существа (не личинки) идут к ближайшему Загону Выводка и приносятся в жертву: 12% цены их биомассы идёт в падаль.
+
+> Stop spitting and keep the sac full: the Bloater drifts in and bursts as a huge acid bomb.
+ru Перестать плеваться и держать мешок полным: Раздутень подплывает и лопается огромной кислотной бомбой.
+
+> Pistols (glowing = on): Horsemen, Cuirassiers and Officers keep their one pistol shot and fight with the sabre only, until you turn it off. (HOLD is still stand-ground.)
+ru Пистолеты (светится = вкл): Всадники, Кирасиры и Офицеры берегут свой единственный выстрел и бьются только саблей, пока вы не выключите. (ДЕРЖАТЬ всё так же означает стоять на месте.)
+
+> Lob acid from range. Every glob uses gas, so the final burst gets smaller.
+ru Метать кислоту издалека. Каждый сгусток тратит газ, поэтому последний взрыв меньше.
+
+> 50 energy: a fog bank on a spot for 12 s. Shots fired from or into it miss half the time (yours too); units inside see 2 tiles.
+ru 50 энергии: стена тумана на месте на 12 с. Выстрелы из неё или в неё мажут в половине случаев (и ваши тоже); юниты внутри видят на 2 клетки.
+
+> 75 energy: mark an enemy on the ground for 3 s, then drag it to the Toad's feet. Heavy engines are only staggered.
+ru 75 энергии: пометить врага на земле на 3 с, затем подтащить его к ногам Жабы. Тяжёлые машины только пошатываются.
+
+> 30 spoils: a green cloud for 8 s. Brood inside heal up to 30% of their health. Then 18 s to recover.
+ru 30 падали: зелёное облако на 8 с. Выводок внутри восстанавливает до 30% здоровья. Затем 18 с на восстановление.
+
+> Dig in (2.5 s): she lobs splashing spit blobs and spreads swamp, but can't move.
+ru Окопаться (2,5 с): мечет брызжущие сгустки слюны и разносит болото, но не может двигаться.
+
+> Walk again (2.5 s). Walking, she can't attack.
+ru Снова идти (2,5 с). На ходу не может атаковать.
+
+> Land (1.2 s) to bite ground units. Landed, anything can hit it, and it can't touch flyers.
+ru Сесть (1,2 с), чтобы кусать наземные юниты. На земле его может бить кто угодно, а летунов он не достаёт.
+
+> Fly again (1.2 s) and hunt flyers with spines.
+ru Снова взлететь (1,2 с) и охотиться на летунов шипами.
+
+> Then tap Musketeers or Labourers (4 at most): they climb in. Men selected with the balloon climb in at once.
+ru Затем нажмите на Мушкетёров или Работников (не больше 4): они садятся. Выбранные вместе с аэростатом садятся сразу.
+
+> Then pick where to drop them: the balloon flies there and lets everyone off.
+ru Затем выберите, где высадить: аэростат летит туда и высаживает всех.
+
+> Let everyone off right below the balloon.
+ru Высадить всех прямо под аэростатом.
+
+> Fly to the nearest powder (Wagon, Mill, Barracks or Hall) and haul kegs up until the 40-shot store is full.
+ru Лететь к ближайшему пороху (Повозка, Мельница, Казармы или Ратуша) и поднимать бочонки, пока запас на 40 зарядов не заполнится.
+
+> Research: %s
+ru Исследование: %s
+
+> Queued like a unit; CANCEL takes it back out (paid back).
+ru Ставится в очередь как юнит; ОТМЕНА убирает его (средства возвращаются).
+
+> %s  ·  %d s  ·  %d supply%s
+ru %s  ·  %d с  ·  %d снабжения%s
+
+> %d an egg
+ru %d за яйцо
+
+> Armour
+ru Доспехи
+
+> the Socket Bayonet
+ru Втульчатый штык
+
+> Comes out with %s (the refit fees are in the price).
+ru Выходит с улучшением: %s (взносы за переоснащение в цене).
+
+> Right-click
+ru Правый щелчок
+
+> Hold
+ru Удерживать
+
+> train it automatically (glows while on).
+ru обучать автоматически (светится, пока вкл).
+
+> +%d supply
+ru +%d снабжения
+
+> %d built  ·  reach %d tiles from the capital
+ru Построено: %d  ·  досягаемость %d клеток от столицы
+
+> %d of %d here
+ru Здесь %d из %d
+
+> Automatic work (glowing = on): idle workers go back to their posts by themselves. Press to switch it off, to scout or keep a builder free.
+ru Авторабота (светится = вкл): свободные рабочие сами возвращаются на места. Нажмите, чтобы выключить, для разведки или чтобы держать строителя свободным.
+
+> Then pick a damaged building or wall: they fix it (a full repair costs a quarter of its price).
+ru Затем выберите повреждённое здание или стену: они чинят (полная починка стоит четверть цены).
+
+> automatic repair (glows while on).
+ru автопочинка (светится, пока вкл).
+
+> Take the last thing in the queue back out (paid back).
+ru Убрать последнее из очереди (средства возвращаются).
+
+> Back out of this without doing it.
+ru Отказаться, ничего не делая.
+
+> %d / %d health
+ru %d / %d здоровья
+
+> armour %d
+ru броня %d
+
+> %d%% built
+ru Построено на %d%%
+
+> %s, %d led
+ru %s, ведомых: %d
+
+> Your free horses (riders' and guns' horses aren't counted); reserved ones are kept for a recruit in a queue. Horse Breeders sell them (40 gold each). Training a Horseman, Cuirassier, Field Cannon, Mortar or Powder Wagon takes a horse standing at its building, else a free one at a breeder, else a breeder trains one for it (40 gold more): one click does both. Any man can MOUNT a free horse. Left alone near an enemy man, a horse is stolen.
+ru Ваши свободные лошади (лошади всадников и пушек не считаются); зарезервированные ждут рекрута в очереди. Конюшни продают их (40 золота за каждую). Для обучения Всадника, Кирасира, Полевой пушки, Мортиры или Пороховой повозки нужна лошадь у здания, иначе свободная у конюшни, иначе конюшня обучит её (ещё 40 золота): одним щелчком. Любой человек может сесть В СЕДЛО свободной лошади. Оставленную рядом с врагом лошадь угоняют.
+
+> Supply: %d of %d used
+ru Снабжение: занято %d из %d
+
+> Workers %d · Army %d · In production %d.\nEvery unit takes supply. Each %s and %s raises the cap, up to %d.
+ru Рабочие %d · Армия %d · В производстве %d.\nКаждый юнит занимает снабжение. Каждое здание «%s» и «%s» поднимает предел, до %d.
+
+> Pays for everything. Labourers on Farms bring in the harvests; a Town Hall's soil runs out in time.
+ru Платит за всё. Работники на Фермах собирают урожай; почва Ратуши со временем истощается.
+
+> Black powder for muskets, cannons and mortars, and for refilling soldiers. Labourers grind it at the Powder Mill.
+ru Чёрный порох для мушкетов, пушек и мортир, и для пополнения солдат. Работники мелют его на Пороховой мельнице.
+
+> Pays for everything. Grubs haul food from Feeding Pits to a Burrow: longer hauls pay more.
+ru Платит за всё. Личинки носят пищу из Кормовых ям в Нору: чем дальше, тем больше платят.
+
+> Bodies falling near a Brood Pen, grubs on HARVEST, and SACRIFICE at the Pen. Pays for the big creatures.
+ru Тела, падающие у Загона Выводка, личинки на СБОРЕ и ЖЕРТВА в Загоне. Платит за крупных существ.
+
+> Nothing to explain there.
+ru Здесь нечего объяснять.
+
+> behind the hall
+ru за главным зданием
+
+> about even
+ru примерно поровну
+
+> ECONOMY
+ru ЭКОНОМИКА
+
+> Only a built gate can be locked.
+ru Запереть можно только построенные ворота.
+
+> Something is in the gateway.
+ru В проходе что-то есть.
+
+> Not enough gold for the whole wall.
+ru Не хватает золота на всю стену.
+
+> its Mill grinds
+ru её Мельница мелет
+
+> its crushers pay
+ru её дробилки дают
+
+> The %s at your %s is spent: %s at a quarter. Expand to fresh %s.
+ru Ресурс «%s» у здания «%s» истощён: %s на четверть. Расширяйтесь, ищите свежий ресурс: %s.
+
+> The %s at your %s is running low (%d%% left): expand to fresh %s soon.
+ru Ресурс «%s» у здания «%s» кончается (осталось %d%%): скоро расширяйтесь, ищите свежий ресурс: %s.
+
+> Harvest in %ds
+ru Урожай через %d с
+
+> +%d gold%s
+ru +%d золота%s
+
+> Haulers %d/%d
+ru Коноводы %d/%d
+
+> Soil: %d%% (%d gold)%s
+ru Почва: %d%% (%d золота)%s
+
+> Saltpetre: %d%% (%d powder)%s
+ru Селитра: %d%% (%d пороха)%s
+
+> allows 2 Farms and 1 Powder Mill nearby
+ru позволяет 2 Фермы и 1 Пороховую мельницу рядом
+
+> Ore: %d left%s
+ru Руда: осталось %d%s
+
+> Coal: %d%%%s
+ru Уголь: %d%%%s
+
+> allows 2 Boilers and 2 Ore Crushers nearby
+ru позволяет 2 Котла и 2 Рудодробилки рядом
+
+> Horses here: %d (Horsemen, Dragoons, cannons, mortars and wagons need one each)
+ru Лошадей здесь: %d (Всадникам, Драгунам, пушкам, мортирам и повозкам нужно по одной)
+
+> Eggs: %d / %d%s
+ru Яйца: %d / %d%s
+
+> Ground: %d%% (%d biomass)%s
+ru Земля: %d%% (%d биомассы)%s
+
+> Efficiency %d%%: %d/%d %s
+ru Эффективность %d%%: %d/%d %s
+
+> %s %d%%
+ru %s %d%%
+
+> %s%d kill%s
+ru %sУбийств: %d%s
+
+> +%d%% damage
+ru +%d%% урона
+
+> soil
+ru почва
+
+> saltpetre
+ru селитра
+
+> ore
+ru руда
+
+> coal
+ru уголь
+
+> ground
+ru земля
+
+> gold
+ru золото
+
+> powder
+ru порох
+
+> spoils
+ru падаль
+
+> biomass
+ru биомасса
+
+> energy
+ru энергия
+
+> %d gold
+ru %d золота
+
+> %d powder
+ru %d пороха
+
+> %d spoils
+ru %d падали
+
+> %d biomass
+ru %d биомассы
+
+> %d ore
+ru %d руды
+
+> %d energy
+ru %d энергии
+
+> Your Boilers' coal is spent: they fill no more batteries. Build a Clocktower on fresh ground.
+ru Уголь ваших Котлов истощён: они больше не заполняют батареи. Постройте Часовую башню на свежей земле.
+
+> Your Boilers' coal is running low (%d%% left): expand to fresh ground soon.
+ru Уголь ваших Котлов кончается (осталось %d%%): скоро расширяйтесь на свежую землю.
+
+> The ground around your %s is spent: barren, its pits yield nothing. Grow a Burrow on fresh ground.
+ru Земля вокруг здания «%s» истощена: бесплодна, её ямы ничего не дают. Вырастите Нору на свежей земле.
+
+> The ground around your %s is running low (%d%% left): grow a Burrow on fresh ground soon.
+ru Земля вокруг здания «%s» кончается (осталось %d%%): скоро вырастите Нору на свежей земле.
+
+> The soil around your Town Hall is barren: its farms pay nothing. Expand to fresh land.
+ru Почва вокруг вашей Ратуши бесплодна: её фермы ничего не дают. Расширяйтесь на свежие земли.
+
+> The soil around your Town Hall is running low (%d%% left): expand to fresh land soon.
+ru Почва вокруг вашей Ратуши истощается (осталось %d%%): скоро расширяйтесь на свежие земли.
+
+> Your capital has fallen: the next Burrow is the new capital.
+ru Ваша столица пала: следующая Нора становится новой столицей.
+
+> Must stand on swamp joined to a Burrow's swamp.
+ru Должно стоять на болоте, соединённом с болотом Норы.
+
+> Needs a finished Burrow (your capital) first.
+ru Сначала нужна достроенная Нора (ваша столица).
+
+> Too far from your capital (reach %d tiles): spread your swamp (plant a Clutch Mound) to reach farther.
+ru Слишком далеко от столицы (досягаемость %d клеток): расширьте болото (посадите Курган кладки), чтобы дотянуться дальше.
+
+> Must stand on swamp joined to your capital's.
+ru Должно стоять на болоте, соединённом с болотом столицы.
+
+> Powder bank empty: man your Powder Mills.
+ru Запас пороха пуст: отправьте людей на Пороховые мельницы.
+
+> Powder bank empty: refills wait. Man your Powder Mills.
+ru Запас пороха пуст: пополнение ждёт. Отправьте людей на Пороховые мельницы.
+
+> Out of powder!
+ru Порох кончился!
+
+> Musketeers
+ru Мушкетёры
+
+> Cannons
+ru Пушки
+
+> Mortars
+ru Мортиры
+
+> Men
+ru Люди
+
+> %s out of powder: bring them to a Mill, Barracks, Hall or Powder Wagon.
+ru %s без пороха: приведите их к Мельнице, Казармам, Ратуше или Пороховой повозке.
+
+> Can't build there: the spot is blocked.
+ru Здесь строить нельзя: место занято.
+
+> Can't build there: it can't be reached.
+ru Здесь строить нельзя: туда не добраться.
+
+> the spot was blocked
+ru место было занято
+
+> it couldn't be reached
+ru туда не удалось добраться
+
+> nobody was coming to start it
+ru никто не пришёл начать стройку
+
+> +%d spoils
+ru +%d падали
+
+> Research Armour at the Armoury first.
+ru Сначала исследуйте Доспехи в Арсенале.
+
+> Coming soon.
+ru Скоро.
+
+> Research %s at the %s first.
+ru Сначала исследуйте «%s» в здании «%s».
+
+> Needs a %s first.
+ru Сначала нужно: %s.
+
+> No eggs ready.
+ru Нет готовых яиц.
+
+> Queue is full.
+ru Очередь заполнена.
+
+> Needs a horse: build a Horse Breeder.
+ru Нужна лошадь: постройте Конюшню.
+
+> The Horse Breeders' queues are full.
+ru Очереди Конюшен заполнены.
+
+> Not enough %s for its horse (%d more).
+ru Не хватает ресурса «%s» на лошадь (ещё %d).
+
+> Only one %s per %s.
+ru Только одно здание «%s» на «%s».
+
+> Supply is maxed out.
+ru Снабжение на пределе.
+
+> Need more supply: build a %s.
+ru Нужно больше снабжения. Постройте здание: %s.
+
+> Can't research that here.
+ru Здесь это не исследовать.
+
+> Already done.
+ru Уже сделано.
+
+> Already in the queue.
+ru Уже в очереди.
+
+> Research %s first.
+ru Сначала исследуйте: %s.
+
+> %s unlocked.
+ru Открыто: %s.
+
+> %s researched: %s
+ru Исследовано «%s»: %s
+
+> Can't upgrade that.
+ru Это нельзя улучшить.
+
+> Already a %s.
+ru Уже: %s.
+
+> Already upgrading.
+ru Уже улучшается.
+
+> Your %s has grown into a %s: up to %d eggs.
+ru Ваш объект «%s» вырос в «%s»: до %d яиц.
+
+> No Barracks, Armoury or Powder Wagon to refit at.
+ru Негде переоснастить: нет Казарм, Арсенала или Пороховой повозки.
+
+> Can't build on a ramp: build at the top or the bottom of it.
+ru Нельзя строить на склоне: стройте наверху или внизу.
+
+> Blocked.
+ru Занято.
+
+> Blocked: a building is planned there.
+ru Занято: здесь запланировано здание.
+
+> Brood structures must grow on your swamp.
+ru Постройки Выводка должны расти на вашем болоте.
+
+> Keep the ramp clear.
+ru Не загораживайте склон.
+
+> Too close to your other %s: it needs its own ground.
+ru Слишком близко к другому зданию «%s»: ему нужна своя земля.
+
+> Each Burrow allows one Brood Pen: raise another Burrow at home for more.
+ru Каждая Нора позволяет один Загон Выводка: вырастите дома ещё одну Нору.
+
+> Each %s allows %d %s. Expand for more.
+ru Каждое здание «%s» позволяет %d: %s. Расширяйтесь, чтобы было больше.
+
+> Must be near your %s.
+ru Должно быть рядом с: %s.
+
+> Not enough energy: FOG needs %d (it fills over time, faster on swamp).
+ru Мало энергии: для ТУМАНА нужно %d (копится со временем, быстрее на болоте).
+
+> Not enough charge: the Stormcaller recharges inside a Clockwork field.
+ru Мало заряда: Громовержец подзаряжается в заводном поле.
+
+> Not enough energy: a storm burns %d stored batteries.
+ru Мало энергии: буря сжигает батарей из запаса: %d.
+
+> Miasma isn't ready yet (%ds).
+ru Миазмы ещё не готовы (%d с).
+
+> The balloon must hover over open ground to take men aboard.
+ru Аэростат должен висеть над открытым местом, чтобы брать людей на борт.
+
+> Only Musketeers and Labourers fit in the basket.
+ru В корзину помещаются только Мушкетёры и Работники.
+
+> The basket is full (%d men).
+ru Корзина полна (людей: %d).
+
+> Pick one of your constructs to overload.
+ru Выберите свой конструкт для перегрузки.
+
+> No Ornithopter here carries a battery.
+ru Здесь ни один орнитоптер не несёт батарею.
+
+> Nobody here can cast that.
+ru Здесь никто не может это применить.
+
+> Pick an enemy unit (on the ground or a flyer; not a building).
+ru Выберите вражеский юнит (на земле или летуна; не здание).
+
+> A Mist Toad is aiming its tongue at your %s: move it away or stun the Toad!
+ru Туманная жаба целится языком в ваш юнит «%s»: уведите его или оглушите Жабу!
+
+> Tongue!
+ru Язык!
+
+> Tongue! (staggered)
+ru Язык! (пошатнулся)
+
+> %s is defeated!
+ru %s побеждён!
+
+> Your forces are under attack!
+ru Ваши войска атакованы!
+
+> Our allies are under attack!
+ru Наши союзники атакованы!
+
+> Your base is under attack!
+ru Ваша база атакована!
+
+> Your workers are under attack!
+ru Ваши рабочие атакованы!
+
+> Horses: %d%s
+ru Лошади: %d%s
+
+> (%d reserved)
+ru (зарезервировано: %d)
+
+> loose horse caught
+ru поймана лошадь без хозяина
+
+> A horse was stolen!
+ru Лошадь угнали!
+
+> horse taken
+ru лошадь угнана
+
+> loose horse
+ru лошадь без хозяина
+
+> Socket Bayonet
+ru Втульчатый штык
+
+> Shot Pouch
+ru Патронная сумка
+
+> Refit called off: the place is gone. Paid back.
+ru Переоснащение отменено: места больше нет. Средства возвращены.
+
+> A %s couldn't reach the place to be refitted. Paid back.
+ru %s не смог дойти до места переоснащения. Средства возвращены.
+
+> seasoned horse (rank %d)
+ru обученная лошадь (ранг %d)
+
+> a horse fell
+ru лошадь пала
+
+> +%d shots
+ru +%d зарядов
+
+> battery burst!
+ru батарея лопнула!
+
+> No horse: HARNESS one to move it.
+ru Нет лошади: ЗАПРЯЧЬ, чтобы двигать.
+
+> out of reach
+ru вне досягаемости
+
+> tongue broken
+ru язык сорван
+
+> No horse to limber up: HARNESS one first.
+ru Нет лошади для передка: сначала ЗАПРЯЧЬ.
+
+> That Town Hall has all its haulers.
+ru У этой Ратуши уже все коноводы.
+
+> That %s is fully crewed.
+ru Здание «%s» полностью укомплектовано.
+
+> They can't reach the balloon: it must hover over ground they can walk to.
+ru Им не добраться до аэростата: он должен висеть над землёй, куда они могут дойти.
+
+> survived the fall
+ru пережил падение
+
+> out of gas
+ru газ кончился
+
+> OVERLOAD!
+ru ПЕРЕГРУЗКА!
+
+> wound up
+ru заведён
+
+> burnt out
+ru выгорел
+
+> Holding fire: own men where it lands
+ru Огонь задержан: там, куда упадёт, свои
+
+> Holding fire: own men in the blast
+ru Огонь задержан: в зоне взрыва свои
+
+> Not enough ore to repair.
+ru Не хватает руды для ремонта.
+
+> No Brood Pen to offer them at.
+ru Нет Загона Выводка, чтобы принести их в жертву.
+
+> Hauler: waiting at the Town Hall for a horse or a keg to fetch.
+ru Коновод: ждёт у Ратуши лошадь или бочонок, за которыми нужно сходить.
+
+> Hauler: carrying a powder keg to the wagon (it blows up if he's killed!)
+ru Коновод: несёт пороховой бочонок к повозке (если его убьют, бочонок взорвётся!)
+
+> Hauler: fetching a powder keg from the Powder Mill.
+ru Коновод: идёт за пороховым бочонком к Пороховой мельнице.
+
+> Hauler: bringing horses to a gun.
+ru Коновод: ведёт лошадей к пушке.
+
+> Hauler: leading %d horse%s to the buildings that need them.
+ru Коновод: ведёт лошадей (%d%s) к зданиям, которым они нужны.
+
+> Hauler: going for a horse.
+ru Коновод: идёт за лошадью.
+
+> risen!
+ru воскрес!
+
+> crate dropped
+ru ящик брошен
+
+> Your Powder Wagon blew up!
+ru Ваша Пороховая повозка взорвалась!
+
+> Pack
+ru Стая
+
+> %d horses
+ru Лошадей: %d
+
+> +%d harvest
+ru +%d урожая
+
+> CAPITAL
+ru СТОЛИЦА
+
+> THANKS
+ru СПАСИБО
+
+> OOPS
+ru УПС
+
+> WAIT
+ru ЖДИТЕ
+
+> ATTACK?
+ru АТАКА?
+
+> Nothing damaged there to repair.
+ru Там нечего чинить.
+
+> crate lost
+ru ящик потерян
+
+> IDLE
+ru БЕЗДЕЛЬ.
+
+> ARMY
+ru АРМИЯ
+
+> MAKE
+ru ПРОИЗВ.
+
+> Group %d set (%d).
+ru Группа %d задана (%d).
+
+> Group %d cleared.
+ru Группа %d очищена.
+
+> Select something to add to group %d.
+ru Выберите, что добавить в группу %d.
+
+> Added %d to group %d (now %d).
+ru Добавлено: %d в группу %d (теперь %d).
+
+> Group %d is empty.
+ru Группа %d пуста.
+
+> Group %d is empty: Ctrl+%d sets it from the selection.
+ru Группа %d пуста: Ctrl+%d задаёт её из выделения.
+
+> Group %d is empty: select something and hold the button.
+ru Группа %d пуста: выделите что-нибудь и удерживайте кнопку.
+
+> No idle workers.
+ru Нет бездельничающих рабочих.
+
+> No army yet.
+ru Армии пока нет.
+
+> No buildings that make anything yet.
+ru Пока нет зданий, которые что-то производят.
+
+> View F%d saved.
+ru Вид F%d сохранён.
+
+> View F%d is empty: %s saves this view.
+ru Вид F%d пуст: %s сохраняет этот вид.
+
+> Shift+F%d
+ru Shift+F%d
+
+> hold the tab
+ru удерживайте вкладку
+
+> View F%d
+ru Вид F%d
+
+> F%d: jump to the saved view. Shift+F%d: save this view here.
+ru F%d: перейти к сохранённому виду. Shift+F%d: сохранить сюда этот вид.
+
+> Tap: jump to the saved view (an empty one saves this view). Hold: save this view here.
+ru Касание: перейти к сохранённому виду (пустой сохранит этот вид). Удержание: сохранить сюда этот вид.
+
+> Idle workers
+ru Бездельники
+
+> Select every idle worker and jump to the first.
+ru Выделить всех бездельничающих рабочих и перейти к первому.
+
+> Army
+ru Армия
+
+> Select every soldier you have.
+ru Выделить всех ваших солдат.
+
+> Make
+ru Производство
+
+> Select every building that makes something (the Town Hall too), to train from all of them at once.
+ru Выделить все здания, которые что-то производят (и Ратушу), чтобы обучать во всех сразу.
+
+> Group %d
+ru Группа %d
+
+> %d: select it (twice: jump to it). Ctrl+%d: set it to the selection. Shift+%d: add the selection to it. Alt+%d: set it and take those units out of every other group (Shift+Alt+%d: add them and take them out). To drop a unit: select the group, Shift+click the unit off, Ctrl+%d.
+ru %d: выделить её (дважды: перейти к ней). Ctrl+%d: задать из выделения. Shift+%d: добавить в неё выделение. Alt+%d: задать её и убрать эти юниты из всех других групп (Shift+Alt+%d: добавить их и убрать из других). Чтобы убрать юнит: выделите группу, Shift+щелчок по юниту, Ctrl+%d.
+
+> Tap: select it (twice: jump to it). Hold: keep the selection here.
+ru Касание: выделить её (дважды: перейти к ней). Удержание: запомнить сюда выделение.
+
+> Income
+ru Доход
+
+> Spent
+ru Потрачено
+
+> Units trained
+ru Обучено юнитов
+
+> Structures built
+ru Построено зданий
+
+> Units killed
+ru Убито юнитов
+
+> Units lost
+ru Потеряно юнитов
+
+> Structures razed
+ru Разрушено зданий
+
+> Structures lost
+ru Потеряно зданий
+
+> Damage dealt
+ru Нанесено урона
+
+> Value destroyed
+ru Уничтожено ценности
+
+> Peak army value
+ru Пик ценности армии
+
+> %s WINS
+ru %s ПОБЕЖДАЕТ
+
+> DRAW
+ru НИЧЬЯ
+
+> VICTORY
+ru ПОБЕДА
+
+> DEFEAT
+ru ПОРАЖЕНИЕ
+
+> Easy
+ru Лёгкий
+
+> Normal
+ru Средний
+
+> Hard
+ru Сложный
+
+> Brutal
+ru Жестокий
+
+> %s   ·   %d:%02d   ·   %s AI   ·   %d players
+ru %s   ·   %d:%02d   ·   компьютер: %s   ·   игроков: %d
+
+> Top killers
+ru Лучшие убийцы
+
+> INCOME
+ru ДОХОД
+
+> WORKERS
+ru РАБОЧИЕ
+
+> PLAY AGAIN
+ru ЕЩЁ РАЗ
+
+> VIEW MAP
+ru КАРТА
+
+> COPY LOG
+ru КОПИР. ЖУРНАЛ
+
+> You (%s)
+ru Вы (%s)
+
+> The
+ru The
+
+> SANDBOX <
+ru ПЕСОЧНИЦА <
+
+> SANDBOX >
+ru ПЕСОЧНИЦА >
+
+> CONTROL
+ru УПРАВЛЕНИЕ
+
+> AI: OFF
+ru ИИ: ВЫКЛ
+
+> FOG: OFF
+ru ТУМАН: ВЫКЛ
+
+> FOG: ON
+ru ТУМАН: ВКЛ
+
+> SPEED x%d
+ru СКОРОСТЬ x%d
+
+> CLOCK
+ru ЧАСЫ
+
+> DELETE
+ru УДАЛИТЬ
+
+> KILL ALL OF P%d
+ru УБИТЬ ВСЕХ У И%d
+
+> Click the map to place it (Shift: keep placing).
+ru Щёлкните по карте, чтобы поставить (Shift: ставить дальше).
+
+> Tap the map to place it.
+ru Коснитесь карты, чтобы поставить.
+
+> %s for player %d: %s
+ru %s для игрока %d: %s
+
+> Click anything to remove it.
+ru Щёлкните по чему угодно, чтобы убрать.
+
+> Tap anything to remove it.
+ru Коснитесь чего угодно, чтобы убрать.
+
+> Pick something to place.
+ru Выберите, что поставить.
+
+> No room there.
+ru Там нет места.
+
+> Free · all vision
+ru Свободно · весь обзор
+
+> Follow
+ru Следить
+
+> Free · %s vision
+ru Свободно · обзор: %s
+
+> P%d is out.
+ru И%d выбыл.
+
+> Free camera · P%d's vision (pick Follow again to resume)
+ru Свободная камера · обзор И%d (выберите «Следить», чтобы продолжить)
+
+> P%d is out: back to all vision.
+ru И%d выбыл: снова весь обзор.
+
+> STANDARD
+ru СТАНДАРТ
+
+> MINIMAP TOP RIGHT
+ru МИНИКАРТА СПРАВА ВВЕРХУ
+
+> CUSTOM 1
+ru СВОЯ 1
+
+> CUSTOM 2
+ru СВОЯ 2
+
+> CUSTOM 3
+ru СВОЯ 3
+
+> HOTKEY BAR
+ru ПАНЕЛЬ ГОРЯЧИХ КЛАВИШ
+
+> SELECTION
+ru ВЫДЕЛЕНИЕ
+
+> COMMANDS
+ru КОМАНДЫ
+
+> USE THIS LAYOUT
+ru ВЫБРАТЬ
+
+> » IN USE
+ru » ВЫБРАНА
+
+> POSITIONS
+ru ПОЛОЖЕНИЕ
+
+> HOTKEYS
+ru КЛАВИШИ
+
+> START FROM
+ru ОСНОВА
+
+> SELECTION −
+ru ВЫДЕЛЕНИЕ −
+
+> SELECTION +
+ru ВЫДЕЛЕНИЕ +
+
+> RESET
+ru СБРОС
+
+> press a key…
+ru нажмите клавишу…
+
+> Built-in layouts can't be changed: pick a CUSTOM slot.
+ru Встроенные раскладки менять нельзя: выберите ячейку СВОЯ.
+
+> Drag the boxes to move them. Saved as you go.
+ru Перетаскивайте блоки. Всё сохраняется сразу.
+
+> Built-in layout. Pick a CUSTOM slot to make your own.
+ru Встроенная раскладка. Выберите ячейку СВОЯ, чтобы сделать свою.
+
+> (Enter: chat)
+ru (Enter: чат)
+
+> Cuts off a route
+ru Перекрывает путь
+
+> Narrows a path
+ru Сужает проход
+
+> blue
+ru синий
+
+> yellow
+ru жёлтый
+
+> That %s's ground is spent: it yields nothing. Work fresh land.
+ru Земля здания «%s» истощена: оно ничего не даёт. Осваивайте свежую землю.
+
+> spent
+ru истощено
+
+> Waiting for the other player...
+ru Ждём другого игрока...
+
+> Online: the match keeps running.
+ru По сети: матч продолжается.
+
+> NO
+ru НЕТ
+
+> NEXT
+ru ДАЛЕЕ
+
+> YES, SURRENDER
+ru ДА, СДАТЬСЯ
+
+> YES, LEAVE
+ru ДА, ВЫЙТИ
+
+> BACK TO THE MATCH
+ru НАЗАД В МАТЧ
+
+> Give up this match? Your buildings fall.
+ru Сдаться? Ваши здания рухнут.
+
+> Leave the match? It ends for your friend too.
+ru Выйти из матча? Он закончится и для вашего друга.
+
+> Leave the match? A computer plays your side.
+ru Выйти из матча? Вашу сторону поведёт компьютер.
+
+> PAUSE  (%d LEFT)
+ru ПАУЗА  (ОСТАЛОСЬ: %d)
+
+> No pauses left.
+ru Паузы закончились.
+
+> The host's game is in the background: the match goes on when it is back.
+ru Игра хоста свёрнута: матч продолжится, когда она вернётся.
+
+> Waiting for the host...
+ru Ждём хоста...
+
+> (nothing playing)
+ru (ничего не играет)
+
+> %s resumed the match.
+ru %s продолжил матч.
+
+> The pause ran out: the match goes on.
+ru Пауза истекла: матч продолжается.
+
+> The host's game is in the background: the match waits.
+ru Игра хоста свёрнута: матч ждёт.
+
+> The host's game is in the background.
+ru Игра хоста свёрнута.
+
+> Your game was in the background.
+ru Ваша игра была свёрнута.
+
+> Paused by %s
+ru Пауза: %s
+
+> %s's game went to the background.
+ru Игра игрока %s свёрнута.
+
+> %s left the game. A computer plays on.
+ru %s покинул игру. Дальше играет компьютер.
+
+> That order was refused: it is not yours (any more).
+ru Приказ отклонён: это (уже) не ваше.
+
+> That order was refused: its target is gone.
+ru Приказ отклонён: цели больше нет.
+
+> That order was refused by the host.
+ru Приказ отклонён хостом.
+
+> That order can't be given online yet.
+ru Этот приказ пока нельзя отдать по сети.
+
+> That order can't be sent online.
+ru Этот приказ нельзя отправить по сети.
+
+> Can't build that yet.
+ru Это пока нельзя построить.

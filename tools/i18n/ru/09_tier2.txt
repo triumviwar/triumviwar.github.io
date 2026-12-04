@@ -1,0 +1,118 @@
+# Russian for tools/i18n/09_tier2.txt (see docs/more_languages.md)
+
+> Escapement
+ru Анкер
+
+> The Clockwork's tech building: it unlocks the Springer and holds the Tension research (HIGH LEAP). It uses Tension, so its gear ring must mesh with a Mainspring's ring (right beside it; an idler between them counts), and it must stay linked to the gear field: else it stands idle (NEEDS MAINSPRING). Needs a Light Works.
+ru Технологическое здание Заводных: открывает Прыгуна и хранит исследование натяжения (ВЫСОКИЙ ПРЫЖОК). Использует натяжение, поэтому его кольцо шестерён должно сцепляться с кольцом Заводной пружины (вплотную; промежуточная шестерня между ними тоже считается), и оно должно оставаться подключённым к полю шестерён, иначе простаивает (НУЖНА ПРУЖИНА). Нужна Лёгкая мастерская.
+
+> Springer
+ru Прыгун
+
+> A jack-in-the-box on a coil spring: it hops about and shoots spinning screws from its drill arm, at the ground and up at flyers. JUMP: a short crouch, then a leap of up to 5 tiles (10 s to wind the spring again); flat or down any time, UP onto high ground once HIGH LEAP is researched and you can see the spot. It cannot shoot in the air. Costs Tension. Made at the Light Works once an Escapement works.
+ru Чёртик из табакерки на витой пружине: скачет вокруг и стреляет вращающимися винтами из своей руки-сверла, по земле и вверх по летунам. ПРЫЖОК: короткое приседание, затем прыжок до 5 клеток (10 с, чтобы снова завести пружину); на ровное место или вниз в любое время, ВВЕРХ на возвышенность после исследования ВЫСОКИЙ ПРЫЖОК и если место видно. В воздухе стрелять не может. Стоит натяжения. Делается в Лёгкой мастерской, когда работает Анкер.
+
+> High Leap
+ru Высокий прыжок
+
+> HIGH LEAP
+ru ВЫСОКИЙ ПРЫЖОК
+
+> A stiffer spring: every Springer can JUMP UP onto high ground too (only where you can see).
+ru Пружина жёстче: каждый Прыгун может ПРЫГНУТЬ и ВВЕРХ на возвышенность (только туда, где видно).
+
+> Winds TENSION, the Clockwork's second resource: a little by itself, more for every Winder cranking it (up to 3). Must stay linked to the gear field. Tension pays for the Springer and the Escapement's research; a building that uses Tension (the Escapement) must mesh its ring with a Mainspring's.
+ru Накручивает НАТЯЖЕНИЕ, второй ресурс Заводных: немного сама по себе, больше за каждого Ключника, который её крутит (до 3). Должна оставаться подключённой к полю шестерён. Натяжение оплачивает Прыгуна и исследования Анкера; здание, которое использует натяжение (Анкер), должно сцеплять своё кольцо с кольцом Заводной пружины.
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring that meshes with the gear field. It pays for the strong things: the Springer and the Escapement's research. A building that uses Tension (the Escapement) must mesh its ring with a Mainspring's.
+ru Второй ресурс Заводных: его накручивают Ключники, вращающие Заводную пружину, сцепленную с полем шестерён. Им платят за сильное: Прыгуна и исследования Анкера. Здание, которое использует натяжение (Анкер), должно сцеплять своё кольцо с кольцом Заводной пружины.
+
+> NEEDS MAINSPRING
+ru НУЖНА ПРУЖИНА
+
+> MESHES MAINSPRING
+ru СЦЕПЛЕНО С ПРУЖИНОЙ
+
+> Its ring meshes with no Mainspring: it will stand idle. Place it right beside a Mainspring.
+ru Его кольцо не сцепляется ни с одной Заводной пружиной: оно будет простаивать. Поставьте его вплотную к Заводной пружине.
+
+> Not enough Tension: it needs %d. Winders cranking a Mainspring wind more.
+ru Не хватает натяжения: нужно %d. Ключники, вращающие Заводную пружину, накрутят ещё.
+
+> Needs an Escapement first.
+ru Сначала нужен Анкер.
+
+> The Escapement stands idle: mesh its gear ring with a Mainspring's.
+ru Анкер простаивает: сцепите его кольцо шестерён с кольцом Заводной пружины.
+
+> The Escapement is unlinked: its gear ring must mesh with the gear field.
+ru Анкер не подключён: его кольцо шестерён должно сцепляться с полем шестерён.
+
+> Only a Springer can JUMP.
+ru ПРЫГАТЬ может только Прыгун.
+
+> It is already jumping.
+ru Он уже прыгает.
+
+> The spring is still winding back: JUMP in %d s.
+ru Пружина ещё заводится: ПРЫЖОК через %d с.
+
+> It has run down: wind it up first.
+ru Его завод кончился: сначала заведите его.
+
+> Jumping UP onto high ground needs HIGH LEAP: research it at the Escapement.
+ru Для прыжка ВВЕРХ на возвышенность нужен ВЫСОКИЙ ПРЫЖОК: исследуйте его в Анкере.
+
+> No room to land there.
+ru Там негде приземлиться.
+
+> A Springer can only jump up where you can see.
+ru Прыгун может прыгать вверх только туда, где видно.
+
+> Too close to jump.
+ru Слишком близко для прыжка.
+
+> JUMP
+ru ПРЫЖОК
+
+> Jump
+ru Прыжок
+
+> Tap where: after a short crouch the Springer leaps up to %d tiles along an arc (each Springer selected, to its own spot of the group). Flat ground and down a cliff any time; %s Not onto water, cliffs or buildings. It cannot shoot in the air; the spring winds back in %d s.
+ru Коснитесь места: после короткого приседания Прыгун прыгает по дуге до %d клеток (каждый выбранный Прыгун к своей точке группы). На ровное место и вниз с обрыва в любое время; %s Не на воду, обрывы или здания. В воздухе стрелять не может; пружина заводится снова за %d с.
+
+> UP onto high ground too, where you can see (HIGH LEAP).
+ru ВВЕРХ на возвышенность тоже, где видно (ВЫСОКИЙ ПРЫЖОК).
+
+> UP onto high ground once HIGH LEAP is researched at the Escapement (and only where you can see).
+ru ВВЕРХ на возвышенность после исследования ВЫСОКИЙ ПРЫЖОК в Анкере (и только туда, где видно).
+
+> Tap where to JUMP (up to 5 tiles; up a cliff only with HIGH LEAP, where you can see)
+ru Коснитесь места для ПРЫЖКА (до 5 клеток; на обрыв только с ВЫСОКИМ ПРЫЖКОМ и где видно)
+
+> Click where to JUMP (up to 5 tiles; up a cliff only with HIGH LEAP, where you can see)
+ru Щёлкните место для ПРЫЖКА (до 5 клеток; на обрыв только с ВЫСОКИМ ПРЫЖКОМ и где видно)
+
+> NEEDS MAINSPRING: its ring meshes with no Mainspring, so it stands idle (no research, no Springers). Build a Mainspring right beside it.
+ru НУЖНА ПРУЖИНА: его кольцо не сцепляется ни с одной Заводной пружиной, поэтому он простаивает (ни исследований, ни Прыгунов). Постройте Заводную пружину вплотную к нему.
+
+> Working: its ring meshes with a Mainspring. Springers can be made at the Light Works%s.
+ru Работает: его кольцо сцеплено с Заводной пружиной. Прыгунов можно делать в Лёгкой мастерской%s.
+
+> ; HIGH LEAP can be researched here
+ru ; здесь можно исследовать ВЫСОКИЙ ПРЫЖОК
+
+> In the air.
+ru В воздухе.
+
+> JUMP ready
+ru ПРЫЖОК готов
+
+> JUMP in %d s
+ru ПРЫЖОК через %d с
+
+> HIGH LEAP: it can jump up onto high ground it can see.
+ru ВЫСОКИЙ ПРЫЖОК: может прыгать вверх на видимую возвышенность.
+
+> Flat and down only (HIGH LEAP at the Escapement: up too).
+ru Только по ровному и вниз (ВЫСОКИЙ ПРЫЖОК в Анкере: и вверх).

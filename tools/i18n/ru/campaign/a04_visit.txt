@@ -1,0 +1,421 @@
+# Russian for tools/i18n/campaign/a04_visit.txt (see docs/more_languages.md)
+
+> Fürth, autumn 2769. The Roman College sends Father Ferrer to inspect the guild's works before the Church decides what to do about Nuremberg. He finds more than he was told.
+ru Фюрт, осень 2769 года. Римская коллегия посылает отца Феррера осмотреть мастерские гильдии, прежде чем Церковь решит, как быть с Нюрнбергом. Он находит больше, чем ему сказали.
+
+> Father Ferrer's Visit
+ru Визит отца Феррера
+
+> The Roman College's inspector, his lay brothers and a Franconian escort, with Meister Hollweg's guild.
+ru Инспектор Римской коллегии, его послушники и франконский конвой вместе с гильдией мастера Холльвега.
+
+> Nuremberg's masters, across the water meadows. Its gear ground has crept closer.
+ru Хозяева Нюрнберга, за заливными лугами. Их шестерёночная земля подползла ближе.
+
+> Inspect the guild's six workshops: {inspected} of 6. Bring Father Ferrer into each and keep him there a few seconds.
+ru Осмотрите шесть мастерских гильдии: {inspected} из 6. Приведите отца Феррера в каждую и задержите его там на несколько секунд.
+
+> The works shut at dusk: {clock:dusk}.
+ru Мастерские закрываются в сумерках: {clock:dusk}.
+
+> Jakob wants a word with the Father, away from his master.
+ru Якоб хочет поговорить с отцом наедине, без своего мастера.
+
+> Read Jakob's old log in Hollweg's barn.
+ru Прочтите старый журнал Якоба в амбаре Холльвега.
+
+> Father Ferrer must live.
+ru Отец Феррер должен выжить.
+
+> Follow the night Winder. Keep it within 8 tiles, and never closer than 3, or it turns back.
+ru Следуйте за ночным Ключником. Держитесь в пределах 8 клеток, но не ближе 3, иначе он повернёт назад.
+
+> Dawn in {clock:dawn}.
+ru Рассвет через {clock:dawn}.
+
+> Watch from the bank: bring the Father near the river where the Winder stopped.
+ru Наблюдайте с берега: приведите отца к реке, где остановился Ключник.
+
+> Stop the broken automata before they reach the machine's ground across the meadows. Lost to the machine: {lost_to_machine}.
+ru Остановите сломанные автоматы, пока они не дошли до земли машины за лугами. Потеряно для машины: {lost_to_machine}.
+
+> Kill Father Ferrer, or bring 6 of the guild's broken automata to your ground: {lost_to_machine} of 6. They wake at night.
+ru Убейте отца Феррера или приведите на свою землю 6 сломанных автоматов гильдии: {lost_to_machine} из 6. Они просыпаются ночью.
+
+> Brother Anselm
+ru Брат Ансельм
+
+> In the autumn of 2769 the Roman College asked me for leave to inspect the guild at Fürth.
+ru Осенью 2769 года Римская коллегия попросила у меня дозволения осмотреть гильдию в Фюрте.
+
+> I sent Father Ferrer. He had warned Hollweg once. I wanted him to see whether he had been wrong.
+ru Я послал отца Феррера. Он однажды уже предостерегал Холльвега. Я хотел, чтобы он увидел, не ошибался ли он.
+
+> Fürth had grown. Eighteen months of work, and the barn was a town of gears.
+ru Фюрт разросся. Полтора года работы, и амбар стал городом шестерён.
+
+> Hollweg met me at the gate. He was proud of it. He had a right to be, I thought then.
+ru Холльвег встретил меня у ворот. Он гордился этим. Тогда я думал, что по праву.
+
+> The machine had no voice. It waited across the meadows, and its ground crept west.
+ru У машины не было голоса. Она ждала за лугами, и её земля ползла на запад.
+
+> Six workshops, Meister. I will see every one.
+ru Шесть мастерских, мастер. Я осмотрю каждую.
+
+> See what you like, Father. There is nothing here to hide.
+ru Смотрите что угодно, отец. Здесь нечего скрывать.
+
+> Walk the Father into each workshop and keep him there a moment. The guild shuts its doors at dusk.
+ru Проведите отца в каждую мастерскую и задержите его там ненадолго. Гильдия закрывает двери в сумерках.
+
+> The colonel could spare me only five men. He has not forgotten the Rednitz.
+ru Полковник смог выделить мне лишь пятерых. Он не забыл Редниц.
+
+> That is our Pendulum, from the Heavy Works. One swing clears a street.
+ru Это наш Маятник из Тяжёлой мастерской. Один взмах расчищает улицу.
+
+> The Light Works. Clean benches, good men. Nothing here.
+ru Лёгкая мастерская. Чистые верстаки, хорошие люди. Ничего.
+
+> A cog press. Every tooth stamped with the guild's mark. Nothing here.
+ru Шестерёночный пресс. На каждом зубце клеймо гильдии. Ничего.
+
+> The Mainspring. Wound tight, and the stop-work on it. Nothing here.
+ru Заводная пружина. Туго заведена, и стопор на ней. Ничего.
+
+> The Heavy Works. Big machines, built slowly. Nothing here.
+ru Тяжёлая мастерская. Большие машины, построенные неспешно. Ничего.
+
+> That Winder is winding another Winder. Who told it to?
+ru Этот Ключник заводит другого Ключника. Кто ему велел?
+
+> They help each other. It saves the journeymen's backs.
+ru Они помогают друг другу. Это бережёт спины подмастерьев.
+
+> I will write that down, Meister.
+ru Я это запишу, мастер.
+
+> Pamphlets in the journeymen's lockers. The Free Assembly's.
+ru Листовки в шкафчиках подмастерьев. Свободного собрания.
+
+> Young men read. I cannot stop them reading.
+ru Молодые люди читают. Я не могу запретить им читать.
+
+> I know this type. Father Tomasz sent a page of it from Lyon. The same broken letter E.
+ru Я знаю этот шрифт. Отец Томаш прислал из Лиона страницу, набранную им. Та же сломанная буква Е.
+
+> Good paper, a good press. Someone pays for this.
+ru Хорошая бумага, хороший станок. Кто-то за это платит.
+
+> Meister, the presses need you. The big one is off its beat.
+ru Мастер, вы нужны у прессов. Большой сбился с такта.
+
+> Father. A word, please. Not in front of the Meister.
+ru Отец. На пару слов, прошу. Не при мастере.
+
+> I found these in a bin behind the Escapement. Stop-works. Twelve of them.
+ru Я нашёл это в ящике за Анкером. Стопоры. Двенадцать штук.
+
+> Taken out clean. Not broken. Taken out.
+ru Сняты аккуратно. Не сломаны. Сняты.
+
+> Nobody here took them out, Father. I asked every man.
+ru Здесь никто их не снимал, отец. Я спросил каждого.
+
+> Jakob kept a log in Nuremberg. Hollweg keeps it now. I want to read it.
+ru Якоб вёл журнал в Нюрнберге. Теперь он у Холльвега. Я хочу его прочесть.
+
+> Two years old. Winders winding each other. Machines at work with no one at the bench.
+ru Двухлетней давности. Ключники заводят друг друга. Машины работают, а за верстаком никого.
+
+> The same signs, Meister. Written down before Nuremberg fell.
+ru Те же признаки, мастер. Записанные ещё до падения Нюрнберга.
+
+> That was the Perpetual. These have stop-works.
+ru То был Перпетуум. На этих стоят стопоры.
+
+> We shut at dusk, Father. You have a little time left.
+ru Мы закрываемся в сумерках, отец. У вас осталось немного времени.
+
+> The guild shut its doors. Father Ferrer's report stayed unwritten.
+ru Гильдия закрыла двери. Донесение отца Феррера осталось ненаписанным.
+
+> That is all of it, Father. Sleep well. The works rest at night.
+ru Вот и всё, отец. Спите спокойно. Ночью мастерские отдыхают.
+
+> Then I will say Matins and not go to bed. Brothers, stay up with me.
+ru Тогда я прочту утреню и не лягу. Братья, бодрствуйте со мной.
+
+> Father, a Winder. Alone, out of the yard. Nobody sent it.
+ru Отец, Ключник. Один, вышел со двора. Никто его не посылал.
+
+> Follow it. Quietly.
+ru Следуйте за ним. Тихо.
+
+> Keep it within eight tiles. Closer than three and it will see us.
+ru Держитесь в восьми клетках. Ближе трёх, и он нас заметит.
+
+> The Winder stops. Its head turns. Back off, and wait.
+ru Ключник остановился. Поворачивает голову. Отойдите и ждите.
+
+> The Winder sets out again.
+ru Ключник снова двинулся.
+
+> We have lost sight of it, Father. It went that way.
+ru Мы потеряли его из виду, отец. Он ушёл туда.
+
+> It stopped by the river, below the chapel. There are others there.
+ru Он остановился у реки, ниже часовни. Там есть другие.
+
+> On the bank the guild's automata stand in a ring on gear ground nobody laid. They are meshing.
+ru На берегу автоматы гильдии стоят кольцом на шестерёночной земле, которую никто не клал. Они сцепляются.
+
+> They are building, Brother. And there is nobody at the bench.
+ru Они строят, брат. И за верстаком никого.
+
+> The Perpetual's pattern, wheel for wheel. The stop-work was bolted on after, and they have taken it off.
+ru Узор Перпетуума, колесо в колесо. Стопор привинтили потом, а они его сняли.
+
+> Then the flaw is in the drawings, Father.
+ru Значит, изъян в чертежах, отец.
+
+> Red brass in every one. Parts salvaged from the line, fitted to save time.
+ru Красная латунь в каждом. Детали, снятые с линии, поставлены ради экономии времени.
+
+> Then the flaw is in the machine, Father, whatever the drawings say.
+ru Значит, изъян в машине, отец, что бы ни говорили чертежи.
+
+> Dawn came. Whatever the Winder went to do, it was done, and nobody saw it.
+ru Настал рассвет. Зачем бы ни шёл Ключник, дело было сделано, и никто этого не видел.
+
+> They turn red, one by one, off the beat. Then they walk for the meadows.
+ru Они краснеют один за другим, вне такта. Потом идут к лугам.
+
+> They are going to the machine. Stop them before they reach its ground!
+ru Они идут к машине. Остановите их, пока они не дошли до её земли!
+
+> These two in the yard still had their stop-works. I stopped them with my key. Not those.
+ru Эти двое во дворе ещё были со стопорами. Я остановил их своим ключом. Не тех.
+
+> Your men are at the gap, Father. The Pendulum and the guild's line are coming down to you.
+ru Ваши люди у прохода, отец. Маятник и строй гильдии спускаются к вам.
+
+> The machine is coming out to meet them, at the open gap in the line!
+ru Машина выходит им навстречу, к открытому проходу в линии!
+
+> The last of them is down or gone. Dawn over the meadows.
+ru Последний из них повержен или ушёл. Рассвет над лугами.
+
+> Not one reached it. Thank God.
+ru Ни один не дошёл. Слава Богу.
+
+> Some of them reached it. It will use them.
+ru Некоторые дошли. Она их использует.
+
+> Melt them, Meister. Every wheel.
+ru Переплавьте их, мастер. До последнего колеса.
+
+> No. Let me keep them. I must learn what went wrong.
+ru Нет. Позвольте мне их оставить. Я должен понять, что пошло не так.
+
+> Into the furnace. I watched it done.
+ru В печь. Я видел это своими глазами.
+
+> You have burned the only witnesses, Father.
+ru Вы сожгли единственных свидетелей, отец.
+
+> I will find the fault. I will mend them, and show Rome they are mended.
+ru Я найду изъян. Я починю их и покажу Риму, что они исправлены.
+
+> I wrote that down too.
+ru Это я тоже записал.
+
+> I rode for Rome that morning with my report.
+ru В то утро я поскакал в Рим со своим донесением.
+
+> The Father is hurt! Keep the muskets round him!
+ru Отец ранен! Держите мушкеты вокруг него!
+
+> Meister Hollweg is hurt. Get men to him.
+ru Мастер Холльвег ранен. Отправьте к нему людей.
+
+> Jakob. Not him too.
+ru Якоб. Только не он.
+
+> Tick. Tock. A priest walks in the guild's yard. Kill him.
+ru Тик. Так. Священник ходит по двору гильдии. Убей его.
+
+> Your seed on the meadows pays cogs and Tension while it stands. At night, some of theirs will come to you.
+ru Ваше семя на лугах даёт шестерни и натяжение, пока стоит. Ночью некоторые из их машин придут к вам.
+
+> Night. By the river, the guild's machines are meshing. Soon they are yours.
+ru Ночь. У реки машины гильдии сцепляются. Скоро они станут вашими.
+
+> They are walking to you. Bring them home: 6 is enough.
+ru Они идут к вам. Приведите их домой: 6 достаточно.
+
+> I wrote my report on the road. I did not soften it.
+ru Я писал донесение в дороге. Я его не смягчал.
+
+> The broken ones were melted. Hollweg did not speak to me again until Rome.
+ru Сломанные были переплавлены. Холльвег не заговаривал со мной до самого Рима.
+
+> The broken ones were kept. Hollweg swore he would mend them.
+ru Сломанных оставили. Холльвег поклялся их починить.
+
+> And some of them reached the machine. I counted them in my report.
+ru И некоторые из них дошли до машины. Я пересчитал их в своём донесении.
+
+> Jakob found the stop-works and told me. He did not tell his master. I put that in too.
+ru Якоб нашёл стопоры и рассказал мне. Своему мастеру он не сказал. Это я тоже вписал.
+
+> Ferrer's report was on my table before the snow. I read it twice.
+ru Донесение Феррера легло мне на стол до снега. Я прочёл его дважды.
+
+> Hollweg brought his mended machines to Rome, and I let him. That mistake was mine.
+ru Холльвег привёз в Рим свои починенные машины, и я позволил ему. Это была моя ошибка.
+
+> Hollweg came to Rome with nothing but his drawings, and his anger.
+ru Холльвег пришёл в Рим лишь со своими чертежами и своим гневом.
+
+> NEW: THE HEAVY WORKS. Beside a Mainspring it builds the great machines.
+ru НОВОЕ: ТЯЖЁЛАЯ МАСТЕРСКАЯ. У Заводной пружины она строит великие машины.
+
+> NEW: THE PENDULUM. A slow giant whose swing cuts everything round it, flyers too.
+ru НОВОЕ: МАЯТНИК. Медленный гигант, чей взмах рубит всё вокруг, и летунов тоже.
+
+> Fürth, autumn 2769. Father Ferrer comes to inspect the guild's works.
+ru Фюрт, осень 2769 года. Отец Феррер приезжает осмотреть мастерские гильдии.
+
+> The inspection: a Winder winding another.
+ru Осмотр: Ключник заводит другого.
+
+> The night shift, by the river.
+ru Ночная смена у реки.
+
+> The riot across the water meadows.
+ru Бунт за заливными лугами.
+
+> The broken ones in the yard.
+ru Сломанные во дворе.
+
+> Rome, the present. The King listens; the Jesuit tells it.
+ru Рим, наши дни. Король слушает; рассказывает иезуит.
+
+> Fürth, autumn 2769. Father Ferrer, of the Roman College, inspects the guild's works with two lay brothers and an escort.
+ru Фюрт, осень 2769 года. Отец Феррер из Римской коллегии осматривает мастерские гильдии с двумя братьями-мирянами и охраной.
+
+> See all six workshops before dusk. Keep the Father alive, and Meister Hollweg.
+ru Осмотрите все шесть мастерских до заката. Сохраните жизнь отцу Ферреру и мастеру Холльвегу.
+
+> The guild says the works rest at night.
+ru Гильдия говорит, что ночью мастерские спят.
+
+> Fürth, autumn 2769. You are the Machine, across the water meadows. A priest has come to judge the guild.
+ru Фюрт, осень 2769 года. Вы Машина, за заливными лугами. Священник приехал судить гильдию.
+
+> Kill Father Ferrer, or take the guild's broken automata when they walk to you at night.
+ru Убейте отца Феррера или заберите сломанных автоматов гильдии, когда они ночью пойдут к вам.
+
+> The report
+ru Отчет
+
+> Father Ferrer rode for Rome with his report. Of {riot} broken automata, {lost_to_machine} reached the machine's ground.
+ru Отец Феррер уехал в Рим с отчетом. Из {riot} сломанных автоматов до земли Машины дошли {lost_to_machine}.
+
+> The broken ones were melted.
+ru Сломанных переплавили.
+
+> The broken ones were kept for study.
+ru Сломанных оставили для изучения.
+
+> Father Ferrer's report was never written. The guild's broken ones are the Machine's.
+ru Отчет отца Феррера так и не был написан. Сломанные гильдии теперь у Машины.
+
+> THE BROKEN ONES
+ru СЛОМАННЫЕ
+
+> MELT THEM
+ru ПЕРЕПЛАВИТЬ
+
+> Father Ferrer: into the furnace, every wheel. Nothing that took out its own stop-work goes on ticking.
+ru Отец Феррер: в печь, каждое колесо. То, что само вынуло свой стопор, больше тикать не будет.
+
+> KEEP THEM
+ru ОСТАВИТЬ
+
+> Meister Hollweg: keep them for study. He must learn what went wrong, or it goes wrong again.
+ru Мастер Холльвег: оставить их для изучения. Он должен понять, что пошло не так, иначе это повторится.
+
+> The night Winder
+ru Ночной Ключник
+
+> Gear ground
+ru Шестерёночная земля
+
+> Ferrer's report came before the snow. Machines that take out their own stop-works.
+ru Отчет Феррера пришел до снега. Машины, которые сами вынимают свои стопоры.
+
+> Hollweg kept the broken ones to study. I let him. I wanted to know too.
+ru Холльвег оставил сломанных для изучения. Я позволил. Мне тоже хотелось знать.
+
+> He had them melted. Hollweg has not forgiven him. I think Ferrer was right.
+ru Феррер велел их переплавить. Холльвег его так и не простил. По-моему, Феррер был прав.
+
+> Ferrer came to Fürth with a notebook and left with a verdict.
+ru Феррер приехал в Фюрт с записной книжкой, а уехал с приговором.
+
+> I kept the broken ones. I was sure I could mend them. I was sure of a great many things.
+ru Я оставил сломанных. Я был уверен, что смогу их починить. Я был уверен во многом.
+
+> He melted them in my own furnace. I would have learnt what went wrong. Now nobody will.
+ru Он переплавил их в моей же печи. Я бы узнал, что пошло не так. Теперь не узнает никто.
+
+> The Father has gone to Rome with his report. Let him.
+ru Отец уехал в Рим со своим отчетом. Пусть.
+
+> The broken ones are under sheets in the back. I will find the fault. Every machine can be mended.
+ru Сломанные лежат под простынями в задней комнате. Я найду неисправность. Любую машину можно починить.
+
+> The Father has gone to Rome with his report, and my automata are slag.
+ru Отец уехал в Рим со своим отчетом, а от моих автоматов остался шлак.
+
+> He was afraid of them. Fear is not an argument.
+ru Он их боялся. Страх не довод.
+
+> The travelling clock still keeps Nuremberg's time. Jakob stops it at night now, with his own hand.
+ru Дорожные часы все еще идут по нюрнбергскому времени. Теперь Якоб на ночь останавливает их своей рукой.
+
+> A broken automaton under a sheet. Its stop-work has been fitted again, with a new pin through it.
+ru Сломанный автомат под простыней. Стопор ему поставили заново, с новым штифтом.
+
+> The trestle is empty. On it lies a receipt from the foundry, signed by Father Ferrer.
+ru Козлы пусты. На них лежит квитанция из литейни за подписью отца Феррера.
+
+> A Jesuit astronomer and engineer, the Roman College's inspector.
+ru Иезуит, астроном и инженер, инспектор Римской коллегии.
+
+> A lay brother of the Society, travelling with Father Ferrer.
+ru Брат-мирянин из Общества, спутник отца Феррера.
+
+> A journeyman calls Meister Hollweg away to the presses. The big one is off its beat.
+ru Подмастерье зовет мастера Холльвега к прессам. Большой сбился с такта.
+
+> The broken ones march in {clock:gather}: over the bridge and out of the meadow gap. Hold the gap.
+ru Сломанные выступают через {clock:gather}: по мосту и через проход в лугах. Удержите проход.
+
+> Father, the broken ones are gathering on the bank! They will cross the bridge and go out by the gap in the line.
+ru Отец, сломанные собираются на берегу! Они перейдут мост и уйдут через проход в линии.
+
+> Then we wait for them at the gap. Every man there, now: the escort and the colonel's gate men too.
+ru Тогда ждем их у прохода. Все туда, сейчас же: и охрана, и привратники полковника.
+
+> The first of them are on the bridge. They walk as if they were called. They do not even fight.
+ru Первые уже на мосту. Идут, будто их позвали. Даже не дерутся.
+
+> More on the bridge: the Springers and the Winders.
+ru На мосту еще: Прыгуны и Ключники.
+
+> The last ones, from the press-house. Hold the gap!
+ru Последние, из прессовой. Держите проход!

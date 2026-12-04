@@ -1,0 +1,520 @@
+# Russian for tools/i18n/campaign/d01_minas.txt (see docs/more_languages.md)
+
+> ON THE TWO HILLS
+ru НА ДВУХ ХОЛМАХ
+
+> IN THE LOW QUARTERS
+ru В НИЖНИХ КВАРТАЛАХ
+
+> THE PILAR AND THE DIGGINGS
+ru ПИЛАР И ПРИИСКИ
+
+> THE CARMO AND THE ROSÁRIO
+ru КАРМУ И РОЗАРИУ
+
+> One on the Pilar's slope, one on the Carmo's.
+ru Один на склоне Пилара, другой на склоне Карму.
+
+> One in the Rosário, one in the diggings north of the square.
+ru Один в Розариу, другой на приисках к северу от площади.
+
+> One low on the Pilar, one in the diggings.
+ru Один внизу у Пилара, другой на приисках.
+
+> One low on the Carmo, one in the Rosário.
+ru Один внизу у Карму, другой в Розариу.
+
+> The Royal Foundry House
+ru Королевская плавильня
+
+> The Pilar
+ru Пилар
+
+> The Carmo
+ru Карму
+
+> The Rosário
+ru Розариу
+
+> Santa Efigênia
+ru Санта-Эфижения
+
+> TAKING THE GOLD
+ru ЗАХВАТ ЗОЛОТА
+
+> GOLD TAKEN!
+ru ЗОЛОТО ЗАХВАЧЕНО!
+
+> TAKING IT BACK
+ru ВОЗВРАТ
+
+> TAKEN BACK!
+ru ВОЗВРАЩЕНО!
+
+> THE TOWN'S TEMPER: {temper} of {temper_top}. It rises in every quarter nobody has spoken to, and for every agitator who reaches a churchyard or the square. At the top, Vila Rica rises.
+ru НАСТРОЙ ГОРОДА: {temper} из {temper_top}. Он растёт в каждом квартале, с которым никто не поговорил, и за каждого агитатора, дошедшего до церковного двора или площади. На вершине Вила-Рика восстаёт.
+
+> The town's temper: {temper} of {temper_top}. At the top, Vila Rica rises.
+ru Настрой города: {temper} из {temper_top}. На вершине Вила-Рика восстаёт.
+
+> Father Tomasz goes to the people: bring him to each quarter's churchyard (the cross before its church) and keep him there a moment. The Pilar (west hill), the Carmo (east hill), the Rosário (south-west), Santa Efigênia (the diggings, north). Calmed: {calmed} of 4.
+ru Отец Томаш идёт к людям: приведите его на церковный двор каждого квартала (крест перед церковью) и задержите там ненадолго. Пилар (западный холм), Карму (восточный холм), Розариу (юго-запад), Санта-Эфижения (прииски, север). Успокоено: {calmed} из 4.
+
+> Bring Father Tomasz to each churchyard a moment: {calmed} of 4.
+ru Приведите отца Томаша на каждый церковный двор ненадолго: {calmed} из 4.
+
+> Find the conspiracy's two hidden armouries and close them before the signal: {closed} of 2. They look like any house until one of your men stands at its door a moment. The agitators come out of them: your horsemen can ride them down.
+ru Найдите два тайных арсенала заговорщиков и закройте их до сигнала: {closed} из 2. Они выглядят как обычные дома, пока ваш человек ненадолго не встанет у двери. Из них выходят агитаторы: ваши всадники могут их зарубить.
+
+> Find and close the two hidden armouries: {closed} of 2. A man at a door a moment.
+ru Найдите и закройте два тайных арсенала: {closed} из 2. Человек у двери ненадолго.
+
+> The conspirators' signal is expected tonight: {clock:signal}.
+ru Сигнал заговорщиков ожидается сегодня ночью: {clock:signal}.
+
+> At the Armoury (the lower town, beside the barracks), research the MATCHLOCK and the SOCKET BAYONET before night, then turn on AUTO REFIT there so your Musketeers are fitted.
+ru В Арсенале (нижний город, рядом с казармами) исследуйте ФИТИЛЬНЫЙ ЗАМОК и ВТУЛЬЧАТЫЙ ШТЫК до ночи, затем включите там АВТОПЕРЕВООРУЖЕНИЕ, чтобы ваших Мушкетёров перевооружили.
+
+> Armoury: research MATCHLOCK and SOCKET BAYONET, then AUTO REFIT.
+ru Арсенал: исследуйте ФИТИЛЬНЫЙ ЗАМОК и ВТУЛЬЧАТЫЙ ШТЫК, затем АВТОПЕРЕВООРУЖЕНИЕ.
+
+> Father Tomasz must live. Hurt, he falls back to the barracks.
+ru Отец Томаш должен выжить. Раненый, он отходит к казармам.
+
+> Hold the Royal Foundry House on the square: the gold is in it.
+ru Удержите Королевскую плавильню на площади: золото в ней.
+
+> The rising comes up the stairs to the square, from the Rosário (the Rua Direita), the diggings (the north stair) and the Pilar (the ridge). Hold the stairs with the bayonet: {rising_left} of the rising left.
+ru Восстание поднимается по лестницам к площади: из Розариу (Руа-Директа), с приисков (северная лестница) и от Пилара (гребень). Удержите лестницы штыками. Восставших осталось: {rising_left}.
+
+> Hold the square's stairs: {rising_left} of the rising left.
+ru Удержите лестницы площади. Восставших осталось: {rising_left}.
+
+> The miners with picks are no soldiers. Bring Father Tomasz to the Rosário's churchyard (south-west) a moment: the brotherhood's priest may call them home.
+ru Рудокопы с кирками не солдаты. Приведите отца Томаша на церковный двор Розариу (юго-запад) ненадолго: священник братства может позвать их по домам.
+
+> The second armoury still stands: the conspiracy's papers are kept in it. Close it.
+ru Второй арсенал всё ещё стоит: в нём хранятся бумаги заговора. Закройте его.
+
+> Bring the gold to the coast: {gold_out} of {carts_n} carts arrived. The carts take the road east through the gorge. Keep soldiers by every cart: conspirators who stand round a cart with none of yours by it TAKE it.
+ru Доставьте золото к побережью: прибыло телег {gold_out} из {carts_n}. Телеги идут по дороге на восток через ущелье. Держите солдат у каждой телеги: заговорщики, окружившие телегу без ваших людей рядом, ЗАХВАТЫВАЮТ её.
+
+> Gold to the coast: {gold_out} of {carts_n}. Soldiers by every cart.
+ru Золото к побережью: {gold_out} из {carts_n}. Солдаты у каждой телеги.
+
+> The carts leave the Foundry House in {clock:carts}: put an escort with them.
+ru Телеги выходят из плавильни через {clock:carts}: дайте им охрану.
+
+> Men wait on the two rock ledges over the gorge. Send soldiers up the ledges' stairs (from the road, and from the scrub south of it) and clear them before the carts pass: {ledge_left} up there.
+ru На двух скальных уступах над ущельем ждут люди. Пошлите солдат на уступы по лестницам (с дороги и из зарослей к югу от неё) и очистите их до прохода телег. Там наверху: {ledge_left}.
+
+> Take Lieutenant Ramos ALIVE: wear him down, then a man of yours beside him.
+ru Возьмите лейтенанта Рамуша ЖИВЫМ: измотайте его, затем поставьте рядом своего человека.
+
+> Raise Vila Rica: walk your agitators to the churchyards and the square. The town's temper: {temper} of {temper_top}.
+ru Поднимите Вила-Рику: ведите агитаторов к церковным дворам и на площадь. Настрой города: {temper} из {temper_top}.
+
+> Or burn the Royal Foundry House at night, or take its gold on the road.
+ru Или сожгите Королевскую плавильню ночью, или отнимите её золото в дороге.
+
+> Minas Gerais, 2772. On the day of the gold tax the Free Assembly's cell means to seize Vila Rica's Royal Foundry House. Father Tomasz, a missionary in Brazil now, and the garrison stand in its way.
+ru Минас-Жерайс, 2772. В день золотого налога ячейка Свободного собрания намерена захватить Королевскую плавильню Вила-Рики. На её пути стоят отец Томаш, теперь миссионер в Бразилии, и гарнизон.
+
+> Captain Meneses' garrison and Father Tomasz, in the gold town of Vila Rica.
+ru Гарнизон капитана Менезиша и отец Томаш в золотом городе Вила-Рика.
+
+> The Conspiracy
+ru Заговор
+
+> The Free Assembly's cell in the mines: Lieutenant Ramos, his militia and the miners he stirs up.
+ru Ячейка Свободного собрания на приисках: лейтенант Рамуш, его ополчение и рудокопы, которых он подстрекает.
+
+> Captain Meneses
+ru Капитан Менезиш
+
+> Lieutenant Ramos
+ru Лейтенант Рамуш
+
+> A townsman
+ru Горожанин
+
+> After Rome, Tomasz asked to be sent to Brazil. He said the fire would go there next. He was right, as he usually was, and I let him go.
+ru После Рима Томаш попросил отправить его в Бразилию. Он сказал, что огонь пойдёт туда следующим. Он был прав, как обычно, и я его отпустил.
+
+> The gold of the mines paid for my armies. In Vila Rica, the men who dug it had been told that it paid only for my chains.
+ru Золото рудников оплачивало мои армии. В Вила-Рике людям, которые его добывали, сказали, что оно оплачивает лишь их цепи.
+
+> I was thirty, and I thought I had learnt everything in Lyon. Minas taught me the rest.
+ru Мне было тридцать, и я думал, что всему научился в Лионе. Минас научил меня остальному.
+
+> Vila Rica sits on two hills and a ridge, with a church on every height and gold in every stream. The day I came, the derrama was to be read on the square.
+ru Вила-Рика стоит на двух холмах и гребне, с церковью на каждой высоте и золотом в каждом ручье. В день моего приезда на площади должны были зачитать дерраму.
+
+> The derrama: the gold the town still owed the Crown, collected house by house in one day. I heard it cursed in three languages before I had found my lodging.
+ru Деррама: золото, которое город ещё задолжал Короне, собиралось из дома в дом за один день. Я услышал проклятия ей на трёх языках, прежде чем нашёл себе жильё.
+
+> I had seen what Virginia's families became when someone stood by them. I meant to stand by these.
+ru Я видел, какими стали семьи Виргинии, когда кто-то встал рядом с ними. Я собирался встать рядом и с этими.
+
+> I never stopped praying for the road we left them on, in Virginia. I did not mean to leave anyone on a road again.
+ru Я так и не перестал молиться о дороге, на которой мы их оставили, в Виргинии. Я не хотел больше никого оставлять на дороге.
+
+> I carried a letter from Lyon in my breviary. Lyon had risen behind us. The Assembly's ink had crossed the sea before I did.
+ru Я вёз в бревиарии письмо из Лиона. Лион восстал у нас за спиной. Чернила Собрания пересекли море раньше меня.
+
+> On the square the Crown's officer reads the decree of the derrama from the steps of the Foundry House. The crowd listens in silence.
+ru На площади офицер Короны читает указ о дерраме со ступеней плавильни. Толпа слушает молча.
+
+> Father, I have fourteen muskets and four horses for a town of thirty thousand. If they rise, I hold the Foundry House and nothing else.
+ru Отец, у меня четырнадцать мушкетов и четыре лошади на город в тридцать тысяч. Если они восстанут, я удержу плавильню и больше ничего.
+
+> Then let us keep them from rising, Captain. I will go round the churches. Every quarter has its own, and every church its brotherhood.
+ru Тогда не дадим им восстать, капитан. Я обойду церкви. У каждого квартала своя, и при каждой церкви своё братство.
+
+> And the Assembly's men are somewhere in those houses, with powder. My men will knock on doors. Stand a man at a door and we will know what is behind it.
+ru А люди Собрания где-то в этих домах, с порохом. Мои люди будут стучать в двери. Поставьте человека у двери, и мы узнаем, что за ней.
+
+> Their runners carry the pamphlets from house to house. Ride them down before they reach the churchyards: every one that gets there makes the town angrier.
+ru Их гонцы разносят листовки по домам. Зарубите их, пока они не дошли до церковных дворов: каждый дошедший злит город сильнее.
+
+> One more thing, Father. The Crown sent us an Armoury this year, and it has not been used. If there is fighting on those stairs tonight, I want better locks and bayonets that can stay fixed.
+ru И ещё, отец. Корона прислала нам в этом году Арсенал, и им не пользовались. Если ночью на тех лестницах будет бой, мне нужны замки получше и штыки, которые держатся.
+
+> Matchlocks and socket bayonets. Now the men must go to the Armoury to be fitted: turn on AUTO REFIT and send them by.
+ru Фитильные замки и втульчатые штыки. Теперь людям надо пойти в Арсенал на перевооружение: включите АВТОПЕРЕВООРУЖЕНИЕ и пошлите их туда.
+
+> The pamphlets were printed on the Lyon type. The last of it, the printer swore. The ink was still wet.
+ru Листовки напечатаны лионским шрифтом. Последним, клялся печатник. Чернила ещё не высохли.
+
+> The pamphlets were printed on the Lyon type. Lyon still prints.
+ru Листовки напечатаны лионским шрифтом. Лион всё ещё печатает.
+
+> ROME BURNED AND THE CHURCH DID NOT FALL, said the pamphlet. THE NEXT FIRE WILL BE OURS. Half the town had read it.
+ru «РИМ СГОРЕЛ, А ЦЕРКОВЬ НЕ ПАЛА, говорилось в листовке. СЛЕДУЮЩИЙ ПОЖАР БУДЕТ НАШИМ». Её прочла половина города.
+
+> Varenne's face was on every pamphlet, drawn as a saint. I had asked for his life in Paris. They had made his death into a banner.
+ru Лицо Варенна было на каждой листовке, нарисованное как у святого. Я просил сохранить ему жизнь в Париже. Из его смерти сделали знамя.
+
+> The printer's mark from Lyon was on the pamphlets, and Captain Meneses' men knew it. One house printed nothing but it had the same ink on its step.
+ru На листовках стоял знак лионского печатника, и люди капитана Менезиша его знали. Один дом ничего не печатал, но на его пороге были те же чернила.
+
+> The Pilar's people are shopkeepers and clerks. I told them that a tax can be argued, and a rising cannot be taken back. They went home to argue.
+ru Люди Пилара лавочники и писари. Я сказал им, что о налоге можно спорить, а восстание назад не вернёшь. Они пошли по домам спорить.
+
+> At the Carmo the masters of the mines asked me whose side the Church was on. I said: on the side of the souls in this square, all of them.
+ru В Карму хозяева рудников спросили меня, на чьей стороне Церковь. Я ответил: на стороне душ на этой площади, всех до одной.
+
+> The Rosário is the miners' own church, built with their own gold dust. They knew the tax better than any officer. I listened before I spoke.
+ru Розариу это церковь самих рудокопов, построенная на их собственный золотой песок. Они знали налог лучше любого офицера. Прежде чем говорить, я слушал.
+
+> In the diggings they had pamphlets under every stone. I read one aloud to them, slowly, and asked who would pay for it when the soldiers came. Nobody answered.
+ru На приисках листовки лежали под каждым камнем. Я прочёл им одну вслух, медленно, и спросил, кто за неё заплатит, когда придут солдаты. Никто не ответил.
+
+> The quarter is calm. Its temper falls.
+ru Квартал спокоен. Его настрой падает.
+
+> Four churches, four sermons, and by the last one my voice was a croak. The town was quiet. The Captain said that was what worried him.
+ru Четыре церкви, четыре проповеди, и к последней я хрипел. Город затих. Капитан сказал, что именно это его и тревожит.
+
+> A woman of the Rosário came to me after the rosary. Strangers carry powder into a house with its shutters always closed. I sent word to the Captain.
+ru После розария ко мне подошла женщина из Розариу. Чужие люди носят порох в дом, где ставни всегда закрыты. Я дал знать капитану.
+
+> There, a runner with a bundle of pamphlets! He is making for a churchyard. Ride him down.
+ru Вон гонец со связкой листовок! Он направляется к церковному двору. Зарубите его.
+
+> Behind the door: barrels of powder, muskets in straw, and men who reach for them.
+ru За дверью: бочки с порохом, мушкеты в соломе и люди, которые к ним тянутся.
+
+> An armoury! Break it open and burn what is in it.
+ru Арсенал! Вскройте его и сожгите то, что внутри.
+
+> An armoury is closed. The muskets in it will not be fired tonight.
+ru Арсенал закрыт. Мушкеты из него этой ночью не выстрелят.
+
+> Father! The house with the shutters always closed: men go in at night and nobody comes out. I have marked it for you.
+ru Отец! Дом, где ставни всегда закрыты: ночью туда входят люди, и никто не выходит. Я отметил его для вас.
+
+> Shutters close along the Rua Direita. Men gather at the fountains and stop talking when soldiers pass.
+ru Вдоль Руа-Директы закрываются ставни. Мужчины собираются у фонтанов и замолкают, когда проходят солдаты.
+
+> Stones fly at the tax collectors in the lower town. Vila Rica is close to rising.
+ru В нижнем городе в сборщиков налога летят камни. Вила-Рика близка к восстанию.
+
+> Father, one more stone and this town goes up. Get to the churches. My riders will see to the runners.
+ru Отец, ещё один камень, и город взорвётся. Идите к церквям. Гонцами займутся мои всадники.
+
+> Vila Rica rises. The Assembly's flag goes up over the Rosário and the garrison is driven down to the barracks.
+ru Вила-Рика восстаёт. Над Розариу поднимается флаг Собрания, а гарнизон оттеснён к казармам.
+
+> Both of their armouries closed! They know they are found. They will give the signal now, tonight. Get the men in hand.
+ru Оба их арсенала закрыты! Они знают, что раскрыты. Теперь они дадут сигнал, сегодня ночью. Держите людей наготове.
+
+> In the second armoury we found a ledger. The muskets had been paid for in coin from the south, through the agents of a guild of clockmakers. I read the page twice to be sure of it.
+ru Во втором арсенале мы нашли счётную книгу. Мушкеты оплатили монетой с юга, через агентов гильдии часовщиков. Я дважды перечитал страницу, чтобы убедиться.
+
+> Concórdia, the ledger said: the clockmakers' city on the southern highlands. Metal went one way and coin came back the other, all entered in a clerk's neat hand.
+ru Конкордия, говорилось в книге: город часовщиков на южном нагорье. Металл шёл в одну сторону, монета возвращалась в другую, и всё записано аккуратной рукой писаря.
+
+> Night. A bell rings from the wrong church at the wrong hour: the signal.
+ru Ночь. С не той церкви в не тот час звонит колокол: сигнал.
+
+> Vila Rica! The gold is yours, not Lisbon's, not Rome's! Up, and take the Foundry House!
+ru Вила-Рика! Золото ваше, не Лиссабона, не Рима! Вставайте и берите плавильню!
+
+> There it is. They will come up the stairs to the square from below and along the ridge. Hold the stairs, bayonets fixed. Not one of them on the square.
+ru Вот оно. Они пойдут по лестницам к площади снизу и вдоль гребня. Держите лестницы, штыки примкнуть. На площадь ни одного.
+
+> The miners with them have picks, not muskets. They are not soldiers, Captain. Some of them sang at the Rosário this morning.
+ru У рудокопов с ними кирки, а не мушкеты. Они не солдаты, капитан. Некоторые из них сегодня утром пели в Розариу.
+
+> Then go and get them back, Father, if you can. My men will hold the stairs either way.
+ru Тогда идите и верните их, отец, если сможете. Мои люди удержат лестницы в любом случае.
+
+> More of them along the ridge street, from the Pilar.
+ru Ещё больше их по улице вдоль гребня, со стороны Пилара.
+
+> I stood in the Rosário's churchyard, rang its own bell at the right hour, and called the brotherhood man by man. Most of them came down.
+ru Я встал на церковном дворе Розариу, ударил в его собственный колокол в положенный час и позвал братство поимённо. Большинство спустились.
+
+> The miners lower their picks and go home behind the brotherhood's banner.
+ru Рудокопы опускают кирки и идут по домам за хоругвью братства.
+
+> They have a gun up there! They took it from the militia's store. Get the dragoons onto the ridge before it fires on the square.
+ru У них там наверху пушка! Взяли со склада ополчения. Поднимите драгун на гребень, пока она не ударила по площади.
+
+> Once more, up the Rua Direita! Every man who can still stand!
+ru Ещё раз, вверх по Руа-Директе! Все, кто ещё стоит на ногах!
+
+> Here comes Ramos himself, from the Rosário, up the broad stair. Everyone to the south stair!
+ru Вот и сам Рамуш, со стороны Розариу, по широкой лестнице. Все к южной лестнице!
+
+> Riders behind us, out of the hollow over the east ford! They are after the carts. Keep men by them!
+ru Всадники у нас за спиной, из лощины за восточным бродом! Им нужны телеги. Держите людей рядом!
+
+> Bayonets! Hold the top of the stairs, and let them climb to you.
+ru Штыки! Держите верх лестницы, пусть сами к вам лезут.
+
+> Enough! Back, back to the gorge! The gold still has to leave this town, and there is only one road.
+ru Хватит! Назад, назад к ущелью! Золото всё равно должно покинуть город, а дорога тут одна.
+
+> The rising breaks on the stairs. What is left of it runs into the dark.
+ru Восстание разбивается о лестницы. Что от него осталось, бежит во тьму.
+
+> The Royal Foundry House burns, and the gold with it.
+ru Королевский плавильный двор горит, и золото вместе с ним.
+
+> I am hit. Do not stop for me, Captain.
+ru Я ранен. Не останавливайтесь из-за меня, капитан.
+
+> Dawn over the hills. Smoke over the Rosário, and the gold still in the Foundry House.
+ru Рассвет над холмами. Дым над Розариу, а золото всё ещё в Плавильном дворе.
+
+> The Governor's order: the gold goes to the coast today, before they try again. Four carts, one road, through the gorge.
+ru Приказ губернатора: золото уходит к побережью сегодня, пока они не попытались снова. Четыре повозки, одна дорога, через ущелье.
+
+> If I were Ramos, I would wait on the rocks above the gorge. Send men up the ledges' stairs before the carts go in, and keep a few by every cart.
+ru Будь я Рамусом, я ждал бы на скалах над ущельем. Пошлите людей вверх по уступам, прежде чем повозки войдут туда, и держите по несколько бойцов у каждой повозки.
+
+> I asked to ride with the gold. The Captain thought I meant to guard it. I meant to bury whoever died on that road.
+ru Я попросился ехать с золотом. Капитан решил, что я хочу его охранять. А я хотел хоронить тех, кто погибнет на той дороге.
+
+> The gold carts roll down the Rua Direita and take the road east.
+ru Повозки с золотом катятся вниз по Руа-Диреита и сворачивают на восточную дорогу.
+
+> Now! Off the rocks! Take the carts, never mind the soldiers!
+ru Сейчас! Со скал! Хватайте повозки, на солдат не смотрите!
+
+> There he is, Ramos himself, on the road ahead! Take him alive if you can: the Governor will want his names.
+ru Вот он, сам Рамус, на дороге впереди! Возьмите его живым, если сможете: губернатору нужны его имена.
+
+> A gold cart is taken. The conspirators drive it back for the east ford.
+ru Повозка с золотом захвачена. Заговорщики гонят её обратно к восточному броду.
+
+> After it! Get round that cart before it crosses the ford and it is ours again.
+ru За ней! Окружите повозку, пока она не перешла брод, и она снова наша.
+
+> The cart is the Crown's again and turns back for the coast.
+ru Повозка снова принадлежит Короне и поворачивает к побережью.
+
+> A gold cart is through the gorge, on the road to the coast.
+ru Повозка с золотом прошла ущелье и едет к побережью.
+
+> It is lost here. South, to the free city! They will want a man who knows the mines.
+ru Здесь всё потеряно. На юг, в свободный город! Им пригодится человек, знающий рудники.
+
+> He is running for the hollow beyond the east ford! Catch him before he is across!
+ru Он бежит к лощине за восточным бродом! Поймайте его, пока он не переправился!
+
+> Do it quickly, then. The mines will remember me.
+ru Тогда делайте это быстро. Рудники меня запомнят.
+
+> He asked me to hear his confession before they took him to the Governor. I heard it sitting on a cart wheel, with a dragoon standing off out of earshot. That is all I will say of it.
+ru Он попросил меня выслушать его исповедь, прежде чем его отвели к губернатору. Я слушал, сидя на колесе повозки, а драгун стоял в стороне, чтобы не слышать. Больше я об этом ничего не скажу.
+
+> Ramos is across the ford and gone into the scrub, south.
+ru Рамус перешёл брод и скрылся в зарослях, на юге.
+
+> The gold is on the coast road. Vila Rica is the King's.
+ru Золото на прибрежной дороге. Вила-Рика принадлежит Королю.
+
+> Not one cart reached the coast. The gold of Vila Rica will buy muskets for the next rising.
+ru Ни одна повозка не дошла до побережья. Золото Вила-Рики купит мушкеты для следующего восстания.
+
+> Today they read their derrama on our square. Tonight we ring the bell. Walk the pamphlets to the churchyards; let the town hear it.
+ru Сегодня они зачитали свою дерраму на нашей площади. Ночью мы ударим в колокол. Разнесите листовки по церковным дворам; пусть город услышит.
+
+> Our armouries hide among the houses until a soldier knocks. Keep them hidden: the agitators come out of them.
+ru Наши арсеналы прячутся среди домов, пока в дверь не постучит солдат. Держите их скрытыми: из них выходят агитаторы.
+
+> The gold went down to the coast and across the sea, and Vila Rica paid its derrama. I stayed a year among the miners.
+ru Золото ушло к побережью и за море, и Вила-Рика заплатила свою дерраму. Я остался на год среди рудокопов.
+
+> The town stayed quiet after. The brotherhoods remembered who had come to their churches before the bell rang.
+ru После этого город был спокоен. Братства помнили, кто приходил в их церкви до того, как зазвонил колокол.
+
+> The town was quiet after, with a dragoon on every corner. The Captain asked the Governor for more men every year after that, and got them.
+ru После этого город был спокоен, с драгуном на каждом углу. Капитан с тех пор каждый год просил у губернатора больше людей и получал их.
+
+> Ramos was tried at Vila Rica. I wrote to the King for his life, as I had for Varenne's.
+ru Рамуса судили в Вила-Рике. Я написал Королю, прося сохранить ему жизнь, как когда-то просил за Варенна.
+
+> Ramos was never found. Years later I heard his name again, from the south, from the city of gears.
+ru Рамуса так и не нашли. Годы спустя я снова услышал его имя, с юга, из города шестерён.
+
+> I baptised forty children in Vila Rica that year, and buried eleven of the men who had come up those stairs.
+ru В тот год я крестил в Вила-Рике сорок детей и похоронил одиннадцать из тех, кто поднялся по тем лестницам.
+
+> I signed Ramos' sentence and Tomasz' letter lay beside it. I commuted it to exile. You may judge whether I learnt from Paris.
+ru Я подписал приговор Рамусу, а рядом лежало письмо Томаша. Я заменил казнь изгнанием. Судите сами, научил ли меня чему-то Париж.
+
+> The gold reached Lisbon. Ramos reached the city of gears. I was to hear of both again.
+ru Золото дошло до Лиссабона. Рамус дошёл до города шестерён. Мне ещё предстояло услышать об обоих.
+
+> The mines stayed mine. I did not lower the tax, and I have wondered since whether I should have. Tomasz never told me. He sent me the names of the dead instead.
+ru Рудники остались моими. Я не снизил налог и с тех пор не раз думал, не следовало ли. Томаш мне так и не сказал. Вместо этого он прислал мне имена погибших.
+
+> Three hundred names. I still have the list.
+ru Триста имён. Список до сих пор у меня.
+
+> The Assembly took the Foundry House and proclaimed its republic of the mines. That is not how it went. The gold reached the coast.
+ru Собрание захватило Плавильный двор и провозгласило свою республику рудников. Всё было не так. Золото дошло до побережья.
+
+> For one night Vila Rica belonged to the men who dug it. They will not forget it, whatever comes.
+ru Одну ночь Вила-Рика принадлежала тем, кто добывал её золото. Они этого не забудут, что бы ни случилось.
+
+> Rome, the present. The King tells it; the Cardinal remembers.
+ru Рим, наши дни. Рассказывает Король; кардинал вспоминает.
+
+> Vila Rica, Minas Gerais, 2772: the gold town on its hills.
+ru Вила-Рика, Минас-Жерайс, 2772: золотой город на холмах.
+
+> The derrama read on the square.
+ru Деррама, зачитанная на площади.
+
+> The night of the signal: the stairs.
+ru Ночь сигнала: лестницы.
+
+> The gold road through the gorge.
+ru Золотая дорога через ущелье.
+
+> Minas Gerais, 2772. In Vila Rica, the gold town, the Crown reads the derrama today: the gold tax owed, collected in one day. The Free Assembly's cell means to use it.
+ru Минас-Жерайс, 2772. В Вила-Рике, золотом городе, Корона сегодня зачитывает дерраму: недоимку золотого налога, взыскиваемую за один день. Ячейка Свободного собрания намерена этим воспользоваться.
+
+> Keep the town's temper down: Father Tomasz goes to each quarter's church, your horsemen ride down the agitators, your men find the two hidden armouries.
+ru Не дайте городу вскипеть: отец Томаш идёт в церковь каждого квартала, ваши всадники ловят агитаторов, ваши люди ищут два тайных арсенала.
+
+> At night hold the Royal Foundry House on the square. At dawn take its gold to the coast through the gorge.
+ru Ночью удержите Королевский плавильный двор на площади. На рассвете доставьте его золото через ущелье к побережью.
+
+> Minas Gerais, 2772. You lead the Free Assembly's cell in Vila Rica under Lieutenant Ramos. Today the Crown reads its derrama on the square.
+ru Минас-Жерайс, 2772. Вы ведёте ячейку Свободного собрания в Вила-Рике под началом лейтенанта Рамуса. Сегодня Корона зачитывает на площади свою дерраму.
+
+> Raise the town with your agitators, burn the Royal Foundry House on the night of the signal, or take its gold on the road to the coast.
+ru Поднимите город агитаторами, сожгите Королевский плавильный двор в ночь сигнала или отбейте золото на дороге к побережью.
+
+> The gold of Vila Rica
+ru Золото Вила-Рики
+
+> Vila Rica held. {gold_out} of {carts_n} gold carts reached the coast; {calmed} of 4 quarters were calmed before the signal.
+ru Вила-Рика устояла. Повозок с золотом дошло до побережья: {gold_out} из {carts_n}; кварталов успокоено до сигнала: {calmed} из 4.
+
+> The mines are quiet.
+ru На рудниках спокойно.
+
+> The mines are quiet only under the bayonet.
+ru На рудниках спокойно, но лишь под штыками.
+
+> Lieutenant Ramos was taken alive.
+ru Лейтенант Рамус взят живым.
+
+> Lieutenant Ramos escaped south.
+ru Лейтенант Рамус бежал на юг.
+
+> The conspiracy's ledger was read: its muskets were paid with a southern guild's gold.
+ru Книгу заговорщиков прочли: их мушкеты оплачены золотом южной гильдии.
+
+> The republic of the mines
+ru Республика рудников
+
+> The conspiracy took Vila Rica for a night.
+ru Заговорщики на одну ночь захватили Вила-Рику.
+
+> WHERE THE ARMOURIES HIDE
+ru ГДЕ ПРЯЧУТСЯ АРСЕНАЛЫ
+
+> Hidden armoury
+ru Тайный арсенал
+
+> NEW: THE ARMOURY. The garrison's own, in the lower town: it researches better muskets and bayonets for the Musketeers. Pick it to see what it teaches.
+ru НОВОЕ: АРСЕНАЛ. Собственный арсенал гарнизона в нижнем городе: в нём исследуют лучшие мушкеты и штыки для мушкетёров. Выберите его, чтобы увидеть, чему он учит.
+
+> NEW: THE MATCHLOCK. Research it at the Armoury: the Musketeers reload faster. Men already in the ranks get it by a REFIT: turn on AUTO REFIT on the Armoury and idle men near it go to be fitted.
+ru НОВОЕ: ФИТИЛЬНЫЙ ЗАМОК. Исследуйте его в Арсенале: мушкетёры перезаряжаются быстрее. Солдаты, уже стоящие в строю, получают его через ПЕРЕВООРУЖЕНИЕ: включите АВТОПЕРЕВООРУЖЕНИЕ в Арсенале, и свободные солдаты рядом пойдут перевооружаться.
+
+> NEW: THE SOCKET BAYONET. Research it at the Armoury: the bayonet hits harder and quicker, and the musket can still fire with it fixed. On the town's stairs, where the fighting is close, it decides the night.
+ru НОВОЕ: ВТУЛЬЧАТЫЙ ШТЫК. Исследуйте его в Арсенале: штык бьёт сильнее и быстрее, а мушкет может стрелять с примкнутым штыком. На городских лестницах, где бой идёт вплотную, он решает исход ночи.
+
+> A missionary in Brazil since the Council of Rome, sent to the gold country.
+ru Миссионер в Бразилии со времён Римского собора, посланный в золотой край.
+
+> Captain Luís de Meneses, of the Governor's dragoons, commanding Vila Rica's garrison.
+ru Капитан Луис ди Менезис из губернаторских драгун, командир гарнизона Вила-Рики.
+
+> Lieutenant Inácio Ramos, the Free Assembly's man in the mines: an orator with a pistol.
+ru Лейтенант Инасиу Рамус, человек Свободного собрания на рудниках: оратор с пистолетом.
+
+> A conspirator of the Free Assembly's cell, with a musket paid for in southern gold.
+ru Заговорщик из ячейки Свободного собрания, с мушкетом, оплаченным южным золотом.
+
+> One of Varenne's martyrs: he carries the dead orator's face on his sleeve.
+ru Один из мучеников Варенна: носит лицо погибшего оратора на рукаве.
+
+> A miner of Vila Rica with a pick, angry at the tax.
+ru Рудокоп Вила-Рики с киркой, злой из-за налога.
+
+> An agitator of the Assembly with a bundle of pamphlets.
+ru Агитатор Собрания с пачкой листовок.
+
+> A townsman of Vila Rica.
+ru Горожанин Вила-Рики.
+
+> The militia's field gun, taken by the conspirators from its store.
+ru Полевое орудие ополчения, взятое заговорщиками со склада.
+
+> A rider of the mule trains of the mines, gone over to the conspiracy.
+ru Погонщик мулов с рудников, перешедший к заговорщикам.
+
+> Tomasz wrote from Minas: the gold went down to the coast, and he stayed behind with the miners.
+ru Томаш писал из Минаса: золото ушло к побережью, а он остался с рудокопами.
+
+> He sent me the names of the dead of both sides, and asked me to pray for all of them. I did.
+ru Он прислал мне имена погибших с обеих сторон и попросил помолиться за всех. Я помолился.
+
+> The lieutenant who led them went south. Remember the city of gears; we will come back to it.
+ru Лейтенант, который вёл их, ушёл на юг. Запомните город шестерён; мы к нему ещё вернёмся.
+
+> In Minas I learnt that a sermon is the easy part. Staying afterwards is the work.
+ru В Минасе я понял, что проповедь это лёгкая часть. Остаться после неё: вот настоящий труд.
+
+> I still have the list of the dead from that night. I read it every year on the feast of the Rosary.
+ru Список погибших той ночи до сих пор у меня. Я перечитываю его каждый год в праздник Розария.

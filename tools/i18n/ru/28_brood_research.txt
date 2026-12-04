@@ -1,0 +1,115 @@
+# Russian for tools/i18n/28_brood_research.txt (see docs/more_languages.md)
+
+> Bigger Clutch
+ru Большая кладка
+
+> Pack Hunt
+ru Стайная охота
+
+> Battering Horns
+ru Таранные рога
+
+> Slither
+ru Скольжение
+
+> Long Spit
+ru Дальний плевок
+
+> Updraft
+ru Восходящий поток
+
+> Quick Roots
+ru Быстрые корни
+
+> Swamp Mending
+ru Заживление болота
+
+> Raptors hatch three to an egg instead of two. The egg costs more (75 food for three), so each Raptor costs the same: more Raptors from each egg, not cheaper ones.
+ru Из яйца вылупляются три Хищника вместо двух. Яйцо стоит дороже (75 пищи за трёх), так что каждый Хищник стоит столько же: больше Хищников из каждого яйца, но не дешевле.
+
+> Raptors, Tyrant Challengers and the Tyrant Sire run faster: a Raptor from 92 to 124 (then it outruns horses), a Tyrant Challenger from 84 to 98, the Tyrant Sire from 64 to 75.
+ru Хищники, Претенденты-тираны и Самец-тиран бегают быстрее: Хищник с 92 до 124 (тогда он обгоняет лошадей), Претендент-тиран с 84 до 98, Самец-тиран с 64 до 75.
+
+> The Brutes' horns grow into rams: they hit buildings, walls and gates harder (x3.5 instead of x2.5).
+ru Рога Громил вырастают в тараны: они сильнее бьют здания, стены и ворота (x3.5 вместо x2.5).
+
+> Spitters hatch three to an egg instead of two. The egg costs more (135 food and 8 spoils for three), so each Spitter costs the same: more Spitters from each egg, not cheaper ones.
+ru Из яйца вылупляются три Плевуна вместо двух. Яйцо стоит дороже (135 пищи и 8 падали за трёх), так что каждый Плевун стоит столько же: больше Плевунов из каждого яйца, но не дешевле.
+
+> Spitters and Venom Challengers move about 15% faster: a Spitter from 68 to 78, a Venom Challenger from 58 to 67.
+ru Плевуны и Ядовитые претенденты движутся примерно на 15% быстрее: Плевун с 68 до 78, Ядовитый претендент с 58 до 67.
+
+> Spitters and Venom Challengers spit as far as a Musketeer shoots: from 165 to 190.
+ru Плевуны и Ядовитые претенденты плюются так же далеко, как стреляет Мушкетёр: с 165 до 190.
+
+> Hatchlings hatch three to an egg instead of two. The egg costs more (120 food and 15 spoils for three), so each Hatchling costs the same: more Hatchlings from each egg, not cheaper ones.
+ru Из яйца вылупляются три Птенца вместо двух. Яйцо стоит дороже (120 пищи и 15 падали за трёх), так что каждый Птенец стоит столько же: больше Птенцов из каждого яйца, но не дешевле.
+
+> Hatchlings, Storm Challengers and the Storm Sire ride the warm air: about 15% faster while flying (Hatchlings from 132 to 152, a Storm Challenger from 120 to 138, the Storm Sire from 110 to 127).
+ru Птенцы, Грозовые претенденты и Грозовой самец ловят тёплые потоки: в полёте они примерно на 15% быстрее (Птенцы с 132 до 152, Грозовой претендент со 120 до 138, Грозовой самец со 110 до 127).
+
+> Every creature roots and uproots in half the time: the Brood Mother in 2 s instead of 4, the others in 1.25 s instead of 2.5.
+ru Все существа укореняются и снимаются вдвое быстрее: Матка за 2 с вместо 4, остальные за 1.25 с вместо 2.5.
+
+> On your swamp, a creature not hit for 4 s mends faster: 1.2% of its health a second more (at least 1, at most 6), on top of the swamp's own 2.
+ru На вашем болоте существо, которое не получало урона 4 с, лечится быстрее: ещё 1.2% здоровья в секунду (не меньше 1, не больше 6) сверх собственных 2 от болота.
+
+> Fast, flimsy claws. Two hatch from each egg (three with the Tyrant Sire's BIGGER CLUTCH); PACK HUNT makes them faster.
+ru Быстрые хрупкие когти. Из каждого яйца вылупляются двое (трое с БОЛЬШОЙ КЛАДКОЙ Самца-тирана); СТАЙНАЯ ОХОТА делает их быстрее.
+
+> Spit acid at ground units (never at flyers) that burns and strips armour. Two hatch from each egg (three with the Venom Sire's BIGGER CLUTCH).
+ru Плюются кислотой в наземных юнитов (никогда в летунов), которая жжёт и снимает доспехи. Из каждого яйца вылупляются двое (трое с БОЛЬШОЙ КЛАДКОЙ Ядовитого самца).
+
+> Fast, flimsy claws. Two hatch from each egg (three with BIGGER CLUTCH); PACK HUNT lets them outrun horses.
+ru Быстрые хрупкие когти. Из каждого яйца вылупляются двое (трое с БОЛЬШОЙ КЛАДКОЙ); СТАЙНАЯ ОХОТА позволяет им обгонять лошадей.
+
+> Spits acid at ground units (not flyers) that burns and strips armour. Two hatch from each egg (three with BIGGER CLUTCH).
+ru Плюётся кислотой в наземных юнитов (не в летунов), которая жжёт и снимает доспехи. Из каждого яйца вылупляются двое (трое с БОЛЬШОЙ КЛАДКОЙ).
+
+> She is researching.
+ru Она проводит исследование.
+
+> Already researching: one at a time.
+ru Исследование уже идёт: только одно за раз.
+
+> Already being researched.
+ru Уже исследуется.
+
+> She must be rooted to research.
+ru Для исследования она должна быть укоренена.
+
+> He must be rooted on his nest to research.
+ru Для исследования он должен быть укоренён на своём гнезде.
+
+> The %s is researching: no eggs of his line until he is done.
+ru %s исследует: яиц его линии не будет, пока он не закончит.
+
+> The %s got up: research stopped (%s, paid back).
+ru %s поднялся: исследование остановлено (%s, стоимость возвращена).
+
+> The %s fell: his research is lost (%s, paid back).
+ru %s пал: его исследование потеряно (%s, стоимость возвращена).
+
+> Research stopped: %s, paid back.
+ru Исследование остановлено: %s, стоимость возвращена.
+
+> RESEARCHING
+ru ИССЛЕДУЕТ
+
+> STOP RESEARCH
+ru СТОП ИССЛ.
+
+> Stop research
+ru Остановить исследование
+
+> Stop researching %s: all of its price is paid back.
+ru Остановить исследование «%s»: вся стоимость возвращается.
+
+> While he researches he fathers no eggs of his line (the Mother can't lay them); getting up stops it (paid back).
+ru Пока он исследует, он не оплодотворяет яиц своей линии (Матка не может их отложить); если он поднимется, исследование остановится (стоимость возвращается).
+
+> She keeps laying while she researches; getting up stops it (paid back).
+ru Она продолжает откладывать яйца во время исследования; если она поднимется, исследование остановится (стоимость возвращается).
+
+> Hatchlings
+ru Птенцы

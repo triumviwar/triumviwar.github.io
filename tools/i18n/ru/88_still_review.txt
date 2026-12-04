@@ -1,0 +1,139 @@
+# Russian for tools/i18n/88_still_review.txt (see docs/more_languages.md)
+
+> STILLS VIEWER
+ru ПРОСМОТР КАДРОВ
+
+> SHOW PICTURE REPORT BUTTON
+ru КНОПКА ОТЧЁТА О КАРТИНКЕ
+
+> A small flag on the campaign's paintings: report something that looks wrong in the picture in front of you. Your report stays on this device; nothing is sent by itself.
+ru Маленький флажок на картинах кампании: сообщите, если что-то на картинке выглядит неправильно. Отчёт остаётся на этом устройстве; ничего не отправляется само.
+
+> Report a problem in this picture
+ru Сообщить о проблеме на картинке
+
+> Draw round what looks wrong in this picture, pick what kind of problem it is and write what it should be instead. Nothing is sent by itself: you copy the report and post it yourself.
+ru Обведите то, что выглядит неправильно, выберите вид проблемы и напишите, как должно быть. Ничего не отправляется само: вы копируете отчёт и публикуете его сами.
+
+> ‹ PREVIOUS
+ru ‹ НАЗАД
+
+> NEXT ›
+ru ДАЛЕЕ ›
+
+> DRAW A MARK
+ru ПОСТАВИТЬ МЕТКУ
+
+> OVAL
+ru ОВАЛ
+
+> LASSO
+ru ЛАССО
+
+> MARKS
+ru МЕТКИ
+
+> EXTRA OR MISSING LIMB
+ru ЛИШНЯЯ ИЛИ НЕДОСТАЮЩАЯ КОНЕЧНОСТЬ
+
+> WRONG HANDS OR FINGERS
+ru НЕВЕРНЫЕ РУКИ ИЛИ ПАЛЬЦЫ
+
+> FACE
+ru ЛИЦО
+
+> EXTRA OR MISSING WEAPON
+ru ЛИШНЕЕ ИЛИ НЕДОСТАЮЩЕЕ ОРУЖИЕ
+
+> WRONG UNIFORM OR COLOUR
+ru НЕВЕРНЫЙ МУНДИР ИЛИ ЦВЕТ
+
+> WRONG ERA OR OBJECT
+ru НЕ ТА ЭПОХА ИЛИ ПРЕДМЕТ
+
+> TEXT OR LETTERING
+ru ТЕКСТ ИЛИ НАДПИСЬ
+
+> CREATURE ANATOMY
+ru АНАТОМИЯ СУЩЕСТВА
+
+> PERSPECTIVE OR SCALE
+ru ПЕРСПЕКТИВА ИЛИ МАСШТАБ
+
+> WHAT IT SHOULD BE INSTEAD
+ru КАК ДОЛЖНО БЫТЬ
+
+> For example: two hands on the musket, not three
+ru Например: две руки на мушкете, а не три
+
+> What should it be instead?
+ru Как должно быть?
+
+> DELETE THIS MARK
+ru УДАЛИТЬ МЕТКУ
+
+> SAVE REPORT
+ru СОХРАНИТЬ ОТЧЁТ
+
+> OPEN THE DISCORD
+ru ОТКРЫТЬ DISCORD
+
+> EXPORT ALL REPORTS
+ru ЭКСПОРТ ВСЕХ ОТЧЁТОВ
+
+> Keys: B box, O oval, L lasso, M move, F fit, Delete removes the chosen mark, Esc closes.
+ru Клавиши: B рамка, O овал, L лассо, M перемещение, F вписать, Delete удаляет выбранную метку, Esc закрывает.
+
+> Nothing marked: nothing kept.
+ru Нет меток: ничего не сохранено.
+
+> Saved: %s
+ru Сохранено: %s
+
+> Thank you! Your report is kept on this device. Press COPY REPORT, then post it on our Discord with the saved picture.
+ru Спасибо! Отчёт хранится на этом устройстве. Нажмите СКОПИРОВАТЬ ОТЧЁТ и опубликуйте его в нашем Discord вместе с сохранённой картинкой.
+
+> The report is copied: paste it where you like.
+ru Отчёт скопирован: вставьте его, куда хотите.
+
+> Thank you! Paste the report on our Discord with the saved picture.
+ru Спасибо! Вставьте отчёт в нашем Discord вместе с сохранённой картинкой.
+
+> %d reports exported to %s (the text of them all is copied too).
+ru Экспортировано отчётов: %d, в %s (их общий текст тоже скопирован).
+
+> No marks yet: pick BOX, OVAL or LASSO and draw round a problem on the picture.
+ru Меток пока нет: выберите РАМКА, ОВАЛ или ЛАССО и обведите проблему на картинке.
+
+> MARK %d
+ru МЕТКА %d
+
+> REVIEWED ✓
+ru ПРОВЕРЕНО ✓
+
+> MARK AS REVIEWED
+ru ОТМЕТИТЬ КАК ПРОВЕРЕННОЕ
+
+> This picture is not in the game.
+ru Этой картинки нет в игре.
+
+> The stills viewer is switched off in this build.
+ru Просмотр кадров отключён в этой сборке.
+
+> EXPORT ALL
+ru ЭКСПОРТ ВСЕГО
+
+> For the designer only (removed at release). Open a still to mark what the painter got wrong: draw round it, pick the kind of problem and write what you want instead. EXPORT ALL gathers every report for Claude.
+ru Только для дизайнера (убирается к выпуску). Откройте кадр, чтобы отметить ошибки художника: обведите место, выберите вид проблемы и напишите, как должно быть. ЭКСПОРТ ВСЕГО собирает все отчёты для Claude.
+
+> UNMARKED
+ru БЕЗ МЕТОК
+
+> REVIEWED
+ru ПРОВЕРЕННЫЕ
+
+> %d stills · %d marked · %d reviewed
+ru Кадров: %d · с метками: %d · проверено: %d
+
+> No still fits this filter.
+ru Ни один кадр не подходит под фильтр.

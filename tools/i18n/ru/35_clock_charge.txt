@@ -1,0 +1,22 @@
+# Russian for tools/i18n/35_clock_charge.txt (see docs/more_languages.md)
+
+> SHOW CHARGE BARS
+ru ПОЛОСКИ ЗАВОДА
+
+> Fully wound
+ru Полностью заведён
+
+> Winding up: %d%%
+ru Заводится: %d%%
+
+> RUN DOWN
+ru ЗАВОД КОНЧИЛСЯ
+
+> Charge %d%%
+ru Завод %d%%
+
+> It runs down away from the gear field and shuts down when empty.
+ru Вдали от поля шестерён завод кончается, а опустев, юнит останавливается.
+
+> It is caught in a net: no spells until it is free.
+ru Пойман в сеть: никаких заклинаний, пока не освободится.

@@ -1,0 +1,22 @@
+# Russian for tools/i18n/71_pendulum_air.txt (see docs/more_languages.md)
+
+> A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep in turn, like scythes, and every blow cuts EVERY enemy in the wide arc in front of it (never your own units), light units hardest. The blades reach up for flyers in the arc too, for three quarters of the blow. Slow and tough. Made at the Heavy Works (once an Escapement works). Costs Tension.
+ru Высокая часовая башня на длинных ногах с двумя руками, на каждой тяжёлый груз с серповидным клинком: они по очереди машут, как косы, и каждый удар режет ВСЕХ врагов в широкой дуге перед ней (никогда ваших юнитов), лёгкие юниты сильнее всего. Клинки достают и летунов в дуге, на три четверти удара. Медленная и крепкая. Делается в Тяжёлой мастерской (когда работает Анкер). Стоит натяжения.
+
+> Slow and tough: its blades cut every enemy in its arc, flyers too.
+ru Медленный и крепкий: его клинки режут всех врагов в дуге, летунов тоже.
+
+> Its blades cut every enemy in the arc in front of it (never your own units), flyers for three quarters of the blow.
+ru Его клинки режут всех врагов в дуге перед ним (никогда ваших юнитов), летунов на три четверти удара.
+
+> Each blow cuts EVERY enemy in the arc in front of it, on the ground or in the air.
+ru Каждый удар режет ВСЕХ врагов в дуге перед ним, на земле и в воздухе.
+
+> Hits every enemy within %.1f tiles in a third of a circle; flyers take %d%%.
+ru Бьёт всех врагов в радиусе %.1f кл. в трети круга; летуны получают %d%%.
+
+> Against flyers
+ru Против летунов
+
+> %d%% of the blow against flyers
+ru %d%% удара против летунов

@@ -1,0 +1,226 @@
+# Russian for tools/i18n/55_ai_optimal.txt (see docs/more_languages.md)
+
+> Optimal
+ru Оптимальный
+
+> OPTIMAL plays the best it can: scouts and picks from all its builds.
+ru ОПТИМАЛЬНЫЙ играет как можно лучше: разведывает и выбирает из всех своих стратегий.
+
+> %s (%s) plays OPTIMAL: a common opening and an early scout, then it picks its build from what it sees.
+ru %s (%s) играет ОПТИМАЛЬНО: общее начало и ранняя разведка, затем выбор стратегии по увиденному.
+
+> GREEDY
+ru ЖАДНЫЙ
+
+> NORMAL
+ru ОБЫЧНЫЙ
+
+> AGGRESSIVE
+ru АГРЕССИВНЫЙ
+
+> DEFENSIVE
+ru ОБОРОНИТЕЛЬНЫЙ
+
+> UNKNOWN
+ru НЕИЗВЕСТНО
+
+> %s leans to %s before it scouts: %s.
+ru %s до разведки склоняется к варианту %s: %s.
+
+> %s reads the enemy as %s (%s) and picks %s: %s.
+ru %s оценивает врага как %s (%s) и выбирает %s: %s.
+
+> %s reads the enemy as %s (%s) but keeps %s: it has switched once this stage already, %s waits.
+ru %s оценивает врага как %s (%s), но сохраняет %s: на этом этапе уже была одна смена, %s подождёт.
+
+> %s reads the enemy as %s (%s) and keeps %s: %s cannot be played from here.
+ru %s оценивает врага как %s (%s) и сохраняет %s: %s отсюда не сыграть.
+
+> %s reads the enemy as %s (%s) and keeps %s: %s.
+ru %s оценивает врага как %s (%s) и сохраняет %s: %s.
+
+> %s now plays the %s from where it stands.
+ru %s теперь играет %s с текущей позиции.
+
+> %s reads the enemy as %s (%s).
+ru %s оценивает врага как %s (%s).
+
+> %s reads the enemy as %s (%s): it is all economy, so it switches to a timing attack at %s with %s supply.
+ru %s оценивает врага как %s (%s): у него одна экономика, поэтому переход к тайминг-атаке в %s со снабжением %s.
+
+> %s reads the enemy as %s (%s): it is all economy, so its Economy plan races it, more bases sooner.
+ru %s оценивает врага как %s (%s): у него одна экономика, поэтому план «Экономика» обгоняет его, больше баз раньше.
+
+> %s reads the enemy as %s (%s): it is all economy, and it keeps to its %s plan.
+ru %s оценивает врага как %s (%s): у него одна экономика, но план остаётся прежним: %s.
+
+> %s reads the enemy as %s (%s): a rush is coming, so it defends first, then counter-attacks.
+ru %s оценивает врага как %s (%s): идёт раш, поэтому сначала оборона, потом контратака.
+
+> %s reads the enemy as %s (%s): it turtles, so it out-expands it and techs up.
+ru %s оценивает врага как %s (%s): он уходит в глухую оборону, поэтому его обгоняют в расширении и технологиях.
+
+> %s reads the enemy as %s (%s): it turtles, and it keeps to its %s plan.
+ru %s оценивает врага как %s (%s): он уходит в глухую оборону, но план остаётся прежним: %s.
+
+> %s reads the enemy as %s (%s): it keeps to its %s plan.
+ru %s оценивает врага как %s (%s): держится своего плана «%s».
+
+> %s's scout saw too little (%s): that proves nothing, so it builds no army for it and looks again soon.
+ru Разведчик %s увидел слишком мало (%s): это ничего не доказывает, поэтому армию под это он не строит и скоро посмотрит снова.
+
+> %s's scout backs away from a guarded spot (%s) and keeps looking.
+ru Разведчик %s отходит от охраняемого места (%s) и продолжает искать.
+
+> %s's scout was stopped before it saw anything; it will look again soon.
+ru Разведчика %s остановили, прежде чем он что-то увидел; скоро он посмотрит снова.
+
+> %s spots an enemy %s: fast raiders to watch for.
+ru %s замечает у врага: %s. Быстрые налётчики, за ними нужен глаз.
+
+> no army and no production at its base
+ru ни армии, ни производства на базе
+
+> a second base and little army
+ru вторая база и мало армии
+
+> a full economy and no military building
+ru полная экономика и ни одного военного здания
+
+> a standard opening
+ru стандартное начало
+
+> fast rush units early
+ru ранние быстрые юниты для раша
+
+> a big early army
+ru большая ранняя армия
+
+> production buildings and a thin economy
+ru производственные здания и слабая экономика
+
+> two Light Works very early
+ru две Лёгкие мастерские очень рано
+
+> a production building very early
+ru производственное здание очень рано
+
+> turrets or rooted defenders
+ru турели или укоренённые защитники
+
+> walls all round one base
+ru стены вокруг одной базы
+
+> a walled ramp that kept the scout out
+ru стена на подъёме, не пустившая разведчика
+
+> too little of its base
+ru слишком мало его базы
+
+> the scout was killed
+ru разведчика убили
+
+> the scout was blocked
+ru разведчику преградили путь
+
+> the scout was driven off
+ru разведчика отогнали
+
+> the scout was turned back
+ru разведчика развернули
+
+> no scout got out
+ru ни один разведчик не вышел
+
+> an army near its home
+ru армия рядом с домом
+
+> its army on the move early
+ru армия рано вышла в поход
+
+> a new base by its natural
+ru новая база у ближней базы
+
+> no read yet
+ru оценки пока нет
+
+> defend against the rush before it counter-attacks
+ru отбиться от раша, потом контратаковать
+
+> out-expand and tech up before a siege
+ru обогнать по базам и технологиям, потом осада
+
+> a siege to break its defences
+ru осада, чтобы сломать его оборону
+
+> an economic race
+ru экономическая гонка
+
+> a timing attack
+ru атака по таймингу
+
+> raids on its workers
+ru набеги на его рабочих
+
+> the Pendulums answer its swarm
+ru Маятники отвечают на его рой
+
+> an early rush
+ru ранний раш
+
+> a normal game
+ru обычная игра
+
+> punish the greed before its army is up
+ru наказать жадность, пока его армия не готова
+
+> Horsemen are no answer to Musketeers: a timing attack
+ru Всадники не ответ на Мушкетёров: атака по таймингу
+
+> a timing attack before its economy pays off
+ru атака по таймингу, пока его экономика не окупилась
+
+> too late to punish: out-expand it
+ru наказывать поздно: обогнать по базам
+
+> what it plays already answers it
+ru то, что он играет, уже отвечает на это
+
+> Horsemen are good against the Brood's grubs
+ru Всадники хороши против личинок Выводка
+
+> the common opening
+ru общее начало
+
+> %s opens with its economy: the second base before any Barracks, Musketeers when there is a reason.
+ru %s начинает с экономики: вторая база раньше любых Казарм, Мушкетёры, когда есть причина.
+
+> %s reads the enemy as %s (%s): an attack is coming, so it defends first, then counter-attacks.
+ru %s оценивает врага как %s (%s): идёт атака, поэтому сначала оборона, потом контратака.
+
+> steady waves punish the greed
+ru ровные волны наказывают жадность
+
+> the riders would come too late: a siege push
+ru всадники опоздают: осадный натиск
+
+> punish the greed: the Horse Breeder at once, the riders before its army
+ru наказать жадность: Конюшня сразу, всадники раньше его армии
+
+> %s's riders are out: it lays its second base right behind the raid.
+ru Всадники %s вышли: вторую базу он ставит сразу за набегом.
+
+> too late for the riders: out-expand it
+ru для всадников поздно: обогнать по базам
+
+> out-expand it
+ru обогнать по базам
+
+> out-expand it: its early ground is its usual opening
+ru обогнать по базам: его ранняя земля обычное начало
+
+> %s reads the enemy as %s (%s): an economy opening, so its Economy plan races it, more bases sooner.
+ru %s оценивает врага как %s (%s): экономическое начало, поэтому его план «Экономика» гонится за ним, больше баз и раньше.
+
+> Horsemen are no answer to Musketeers: a line and guns
+ru Всадники не ответ на Мушкетёров: линия и пушки

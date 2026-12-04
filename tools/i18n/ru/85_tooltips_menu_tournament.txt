@@ -1,0 +1,301 @@
+# Russian for tools/i18n/85_tooltips_menu_tournament.txt (see docs/more_languages.md)
+
+> Play on this device: the tutorial, the campaign, skirmish against the computer, and the world war.
+ru Игра на этом устройстве: обучение, кампания, схватка против компьютера и мировая война.
+
+> Play with other people over the internet: friendly rooms with friends, ranked matches, and tournaments.
+ru Игра с другими людьми через интернет: дружеские комнаты с друзьями, рейтинговые матчи и турниры.
+
+> Back to the main menu's first page.
+ru Назад на первую страницу главного меню.
+
+> Learn to play step by step: the basics, then each faction (the Crown, the Clockwork, the Brood), then an easy practice game.
+ru Учитесь играть шаг за шагом: основы, затем каждая фракция (Корона, Заводные, Выводок), затем лёгкая тренировочная игра.
+
+> The story told by the King: missions on three storylines, played alone, with a friend, or against a friend from the other side. Choices carry forward.
+ru История, которую рассказывает Король: миссии трёх сюжетных линий, в одиночку, с другом или против друга за другую сторону. Ваш выбор влияет на дальнейшее.
+
+> A single match on any map against the computer or with computer allies: up to four players, any factions, any level from EASY to BRUTAL.
+ru Один матч на любой карте против компьютера или с компьютерными союзниками: до четырёх игроков, любые фракции, любой уровень от ЛЁГКОГО до ЖЕСТОКОГО.
+
+> Play online: friendly rooms (make one and send its code, or join a friend's), co-op and versus, spectators, and ranked matches.
+ru Игра по сети: дружеские комнаты (создайте свою и отправьте код или войдите к другу), кооператив и игра друг против друга, зрители и рейтинговые матчи.
+
+> How the game works: the controls, the three factions and their economies, the units and buildings, and the keys.
+ru Как устроена игра: управление, три фракции и их экономика, юниты и здания, клавиши.
+
+> Watch your recorded matches again, at any speed, from any side.
+ru Пересматривайте записанные матчи с любой скоростью и за любую сторону.
+
+> Make your own maps: the ground, the high ground and ramps, water, the start spots and the resources. Play them in skirmish.
+ru Создавайте свои карты: земля, возвышенности и подъёмы, вода, стартовые точки и ресурсы. Играйте на них в схватке.
+
+> Go on with the match you left: same map, same factions, from where it was saved.
+ru Продолжите оставленный матч: та же карта, те же фракции, с места сохранения.
+
+> Sound, music, the screen, the interface size, tooltips, the language, the controls and the keys.
+ru Звук, музыка, экран, размер интерфейса, подсказки, язык, управление и клавиши.
+
+> A war over the whole world map, season by season: march your armies over 60 regions, build, and fight every battle yourself or let it be resolved.
+ru Война на всей карте мира, сезон за сезоном: ведите армии по 60 регионам, стройте и сражайтесь в каждой битве сами или доверьте её автобою.
+
+> Run a whole tournament: brackets, best-of series, map bans, faction rules. Online by code, offline with results by hand, or all computer players.
+ru Проведите целый турнир: сетки, серии матчей, вычёркивание карт, правила фракций. По сети по коду, без сети с ручным вводом результатов или только компьютерные игроки.
+
+> Quit the game. It asks first.
+ru Выйти из игры. Сначала будет вопрос.
+
+> Go back one page. Nothing you made is lost: tournaments are saved on this device.
+ru На страницу назад. Ничего из созданного не теряется: турниры сохраняются на этом устройстве.
+
+> Set up a new tournament: who plays (online, offline or computers), the format, the series length, the maps and the faction rules.
+ru Настроить новый турнир: кто играет (по сети, без сети или компьютеры), формат, длина серии, карты и правила фракций.
+
+> Make the tournament with the settings below. You can still add players, change the order and start it afterwards.
+ru Создать турнир с настройками ниже. Потом ещё можно добавлять игроков, менять порядок и запускать его.
+
+> Join an online tournament with the code the organiser gave you, under your name and faction (and your team's name in a team tournament).
+ru Войти в сетевой турнир по коду организатора, под своим именем и фракцией (в командном турнире и с названием команды).
+
+> Follow it as a spectator: see the bracket and the results, and watch the games being played. You don't take a place.
+ru Следить как зритель: видеть сетку и результаты, смотреть идущие игры. Место вы не занимаете.
+
+> Open a tournament from a file code (TOUR1:...) someone copied for you: the whole tournament, its players, results and bracket.
+ru Открыть турнир по коду файла (TOUR1:...), который вам скопировали: весь турнир, его игроков, результаты и сетку.
+
+> Open it to see all of it and act on it.
+ru Откройте, чтобы увидеть всё и действовать.
+
+> Delete this tournament from this device. It asks first. Other players keep their own copies.
+ru Удалить этот турнир с устройства. Сначала будет вопрос. У других игроков останутся их копии.
+
+> Show only the maps whose name has these letters.
+ru Показывать только карты, в названии которых есть эти буквы.
+
+> Put every map shown in the list into the tournament's pool.
+ru Добавить все показанные карты в пул турнира.
+
+> Take every map out of the pool. A tournament with an empty pool gets the first fair maps for its type when you make it.
+ru Убрать все карты из пула. Турнир с пустым пулом при создании получит первые честные карты для своего типа.
+
+> Copy the tournament's code. Send it to the players: they type it on the TOURNAMENTS page to join.
+ru Скопировать код турнира. Отправьте его игрокам: они вводят его на странице ТУРНИРЫ, чтобы войти.
+
+> The winner, the final standings and the tournament's story.
+ru Победитель, итоговая таблица и история турнира.
+
+> The bracket: every match, who plays whom and how far each player went. Tap a match to open it.
+ru Сетка: все матчи, кто с кем играет и как далеко прошёл каждый игрок. Коснитесь матча, чтобы открыть его.
+
+> The table: wins, losses, games won and lost, and the tie-breaks, for round robin, Swiss and the groups.
+ru Таблица: победы, поражения, выигранные и проигранные игры и дополнительные показатели для круговой, швейцарской системы и групп.
+
+> Every match in the order it is played: the ones ready now first, then those waiting on earlier results.
+ru Все матчи в порядке игры: сначала готовые сейчас, затем ждущие прежних результатов.
+
+> Who is in: add players or computers, check in, change the seeding order, start the tournament.
+ru Кто участвует: добавляйте игроков или компьютеры, отмечайтесь, меняйте порядок посева, начинайте турнир.
+
+> The tournament's rules as set: format, series, maps, factions, time limit. Copy its file code here to share it.
+ru Установленные правила турнира: формат, серия, карты, фракции, лимит времени. Здесь можно скопировать код файла, чтобы поделиться им.
+
+> Zoom the bracket so all of it fits on the screen.
+ru Уменьшить сетку, чтобы она целиком поместилась на экране.
+
+> Play every game left between computer players at high speed with the screen covered, one after another, to the champion.
+ru Сыграть все оставшиеся игры компьютеров на высокой скорости со скрытым экраном, одну за другой, до чемпиона.
+
+> Watch the next game between computer players at normal speed.
+ru Смотреть следующую игру компьютеров на обычной скорости.
+
+> Say you are here and ready. With check-in on, only those who checked in are drawn into the bracket.
+ru Сообщить, что вы здесь и готовы. При включённой регистрации в сетку попадают только отметившиеся.
+
+> Take the check-in back.
+ru Снять отметку о регистрации.
+
+> Take this player out before the tournament starts.
+ru Убрать этого игрока до начала турнира.
+
+> Drop this player from a tournament already running: every match left of theirs is lost by walkover.
+ru Исключить игрока из уже идущего турнира: все его оставшиеся матчи засчитываются как неявка.
+
+> Close the sign-up and draw the bracket. No one can join after this.
+ru Закрыть запись и составить сетку. После этого никто не сможет войти.
+
+> Leave it. Before it starts you are simply taken out; once it runs your matches left are lost by walkover.
+ru Покинуть турнир. До старта вас просто уберут; после старта ваши оставшиеся матчи засчитаются как неявка.
+
+> Put yourself in the tournament as a player.
+ru Записать себя в турнир как игрока.
+
+> Add this player (offline: someone playing on this device or by your side, with results entered by hand).
+ru Добавить этого игрока (без сети: он играет на этом устройстве или рядом с вами, результаты вводятся вручную).
+
+> Add a computer player at the level and plan chosen beside it.
+ru Добавить компьютерного игрока с уровнем и планом, выбранными рядом.
+
+> Fill the empty places with computer players until there are 16.
+ru Заполнить пустые места компьютерными игроками, пока их не станет 16.
+
+> Fill the empty places with teams of computer players until there are 8 teams.
+ru Заполнить пустые места командами компьютерных игроков, пока команд не станет 8.
+
+> Add this team with its players.
+ru Добавить эту команду с её игроками.
+
+> Copy the whole tournament as a code (TOUR1:...). Paste it on another device with OPEN IT to carry it on there.
+ru Скопировать весь турнир как код (TOUR1:...). Вставьте его на другом устройстве через ОТКРЫТЬ, чтобы продолжить там.
+
+> Close the match and go back to the tournament.
+ru Закрыть матч и вернуться к турниру.
+
+> Watch this game's replay.
+ru Смотреть повтор этой игры.
+
+> Play this game between the computers and watch it at normal speed.
+ru Сыграть эту игру между компьютерами и смотреть на обычной скорости.
+
+> Play this game between the computers at high speed with the screen covered. Only the result shows.
+ru Сыграть эту игру между компьютерами на высокой скорости со скрытым экраном. Показывается только результат.
+
+> Open a game room for this match with your opponent. The game reports the result to the tournament by itself.
+ru Открыть игровую комнату для этого матча с соперником. Игра сама сообщит турниру результат.
+
+> Report that you won this game (when it was played outside the tournament's own room). Your opponent can dispute it.
+ru Сообщить, что вы выиграли эту игру (если она прошла вне комнаты турнира). Соперник может оспорить.
+
+> Report that you lost this game. A loser's word is enough: the result goes in at once.
+ru Сообщить, что вы проиграли эту игру. Слова проигравшего достаточно: результат вносится сразу.
+
+> Agree with the result the players sent and put it in.
+ru Согласиться с результатом, присланным игроками, и внести его.
+
+> The tournament's name, shown on its page and to every player.
+ru Название турнира, которое видно на его странице и всем игрокам.
+
+> Who plays and how results come in: online by code, offline with results entered by hand, or computer players only.
+ru Кто играет и как поступают результаты: по сети по коду, без сети с ручным вводом или только компьютерные игроки.
+
+> Players a side in every match: 1 v 1, or teams of two, three or four. The map pool keeps only maps big enough for it.
+ru Игроков на сторону в каждом матче: 1 v 1 или команды по двое, трое или четверо. В пуле остаются только достаточно большие карты.
+
+> How the teams are made: players join a team by its name, or they sign up alone and the teams are drawn at the start.
+ru Как составляются команды: игроки входят в команду по названию, или записываются по одному, а команды тянутся жребием при старте.
+
+> How the matches are arranged and who goes out when. Open the list and point at a format to read what it means.
+ru Как устроены матчи и кто когда выбывает. Откройте список и наведите на формат, чтобы прочесть пояснение.
+
+> How many games make a match. Best of 3: the first to win 2 games wins the match.
+ru Сколько игр в матче. Серия из 3: кто первым выиграет 2 игры, выигрывает матч.
+
+> How many games the final match has. Often longer than the rest.
+ru Сколько игр в финальном матче. Часто больше, чем в остальных.
+
+> How the map of each match's first game is chosen.
+ru Как выбирается карта для первой игры каждого матча.
+
+> How the map of every later game in a series is chosen.
+ru Как выбирается карта для каждой следующей игры серии.
+
+> When the players choose their faction and how long they must keep it.
+ru Когда игроки выбирают фракцию и как долго должны её сохранять.
+
+> Who meets whom in the first round. Seeds keep the strongest players apart until late.
+ru Кто с кем встречается в первом раунде. Посев разводит сильнейших игроков до поздних стадий.
+
+> Whether players must say they are here before the bracket is drawn.
+ru Должны ли игроки отметиться перед составлением сетки.
+
+> How long a game may last. At the bell the side clearly ahead wins (income earned plus twice its army, at least 10% more).
+ru Сколько может длиться игра. По сигналу побеждает явно идущая впереди сторона (заработанный доход плюс двойная ценность армии, хотя бы на 10% больше).
+
+> How many groups, for 'Groups, then playoffs' only.
+ru Сколько групп, только для формата «Группы, затем плей-офф».
+
+> How many players of each group go on to the playoffs, for 'Groups, then playoffs' only.
+ru Сколько игроков из каждой группы выходят в плей-офф, только для формата «Группы, затем плей-офф».
+
+> Single elimination: lose one match and you are out. The winners meet until one is left. Quick, but one bad match ends your tournament.
+ru Олимпийская система: проиграли один матч, и вы выбыли. Победители встречаются, пока не останется один. Быстро, но один неудачный матч завершает ваш турнир.
+
+> Double elimination: you are out only after losing two matches. A first loss drops you to the losers' bracket, where you can fight back to the grand final. If the player from the losers' bracket wins the grand final, it is played again (a bracket reset), since the other has lost only once then.
+ru Двойное выбывание: вы выбываете только после двух проигранных матчей. После первого поражения вы попадаете в нижнюю сетку, откуда можно пробиться в большой финал. Если игрок из нижней сетки выигрывает большой финал, он переигрывается (сброс сетки), ведь у соперника тогда лишь одно поражение.
+
+> Round robin: everyone plays everyone once. The most match wins takes it (ties broken by games won). Fairest, but the number of matches grows fast with players.
+ru Круговая система: каждый играет с каждым один раз. Побеждает больше всех выигравший матчей (при равенстве решают выигранные игры). Самая честная, но число матчей быстро растёт с числом игроков.
+
+> Swiss: a set number of rounds (enough to find a winner); each round pairs players with the same score, and no one meets the same player twice. No one is knocked out. The best record wins.
+ru Швейцарская система: заданное число раундов (достаточное, чтобы найти победителя); в каждом раунде сводятся игроки с равным счётом, и никто не встречается с одним соперником дважды. Никто не выбывает. Побеждает лучший результат.
+
+> Groups, then playoffs: players are split into groups that play round robin; the best of each group go on to a single elimination bracket.
+ru Группы, затем плей-офф: игроки делятся на группы, которые играют по круговой системе; лучшие из каждой группы выходят в сетку на выбывание.
+
+> Online: players join from their own devices with the tournament's code. Games are played in rooms the bracket opens, and they report their results themselves.
+ru По сети: игроки входят со своих устройств по коду турнира. Игры проходят в комнатах, которые открывает сетка, и сами сообщают результаты.
+
+> Offline / LAN: players are added by hand and play on this device or side by side; you enter each result.
+ru Без сети / LAN: игроки добавляются вручную и играют на этом устройстве или рядом; каждый результат вводите вы.
+
+> All computer players: watch a whole tournament of computers, or play it out quickly to see who wins.
+ru Только компьютерные игроки: смотрите целый турнир компьютеров или быстро доиграйте его, чтобы узнать победителя.
+
+> Fixed teams: players sign up as a team, or join one by typing its name.
+ru Постоянные команды: игроки записываются командой или входят в неё, введя её название.
+
+> Drawn: players sign up alone; when the tournament starts the organiser's dice put them into teams.
+ru Жребий: игроки записываются по одному; при старте турнира жребий организатора распределяет их по командам.
+
+> Random: a map from the pool, by chance.
+ru Случайная: карта из пула наугад.
+
+> Bans: each player bans one map from the pool, then a random one of the rest is played.
+ru Вычёркивание: каждый игрок вычёркивает одну карту из пула, затем играется случайная из оставшихся.
+
+> Bans and a pick: each player bans one map, then the higher seed picks the first game's map from the rest.
+ru Запреты и выбор: каждый игрок запрещает одну карту, затем игрок с более высоким посевом выбирает карту первой игры из оставшихся.
+
+> Free: each player may pick any faction before every game.
+ru Свободно: перед каждой игрой каждый игрок может выбрать любую фракцию.
+
+> Locked for a series: the faction picked for a match's first game is kept for the whole match.
+ru На серию: фракция, выбранная в первой игре матча, остаётся на весь матч.
+
+> Locked for the whole tournament: each player plays the faction they joined with in every game.
+ru На весь турнир: каждый игрок во всех играх играет фракцией, с которой записался.
+
+> Each faction once in a series: a player may not repeat a faction until they have played all three in that match.
+ru Каждая фракция по разу в серии: игрок не может повторить фракцию, пока не сыграет всеми тремя в этом матче.
+
+> The loser of each game picks the next game's map from the pool.
+ru Проигравший в каждой игре выбирает карту следующей игры из пула.
+
+> Every later game's map is drawn at random from the pool.
+ru Карта каждой следующей игры выбирается из пула случайно.
+
+> Random: the first round is drawn by chance.
+ru Случайно: первый раунд определяет жребий.
+
+> By hand: the players list's order is the seeding (the first is seed 1). Change it with the arrows on the PLAYERS tab.
+ru Вручную: порядок в списке игроков и есть посев (первый получает посев 1). Меняйте его стрелками на вкладке ИГРОКИ.
+
+> No check-in: everyone signed up is drawn into the bracket.
+ru Без регистрации: в сетку попадают все записавшиеся.
+
+> Check-in: only those who press CHECK IN before the start are drawn in. Good for online tournaments where some don't turn up.
+ru Регистрация: в сетку попадают только те, кто нажал ОТМЕТИТЬСЯ до начала. Удобно для сетевых турниров, где кто-то может не прийти.
+
+> The code of an online tournament (5 or 6 letters), from its organiser.
+ru Код сетевого турнира (5 или 6 букв), его даёт организатор.
+
+> The name the other players see in the bracket.
+ru Имя, которое другие игроки видят в сетке.
+
+> In a team tournament with fixed teams: your team's name. Type the same name as your friends to join their team; a new name makes a new team.
+ru В командном турнире с постоянными командами: название вашей команды. Введите то же название, что и друзья, чтобы вступить в их команду; новое название создаёт новую команду.
+
+> The faction you join with. If the faction rule locks it for the whole tournament, you play it in every game.
+ru Фракция, с которой вы записываетесь. Если правило фракций закрепляет её на весь турнир, вы играете ею во всех играх.
+
+> Paste a whole tournament copied with COPY THE FILE CODE on another device, then press OPEN IT.
+ru Вставьте турнир целиком, скопированный кнопкой СКОПИРОВАТЬ КОД ФАЙЛА на другом устройстве, затем нажмите ОТКРЫТЬ.

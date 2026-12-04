@@ -1,0 +1,16 @@
+# Russian for tools/i18n/71_crown_defence.txt (see docs/more_languages.md)
+
+> %s sees a push coming (%s soldiers worth %s, %s tiles out, against %s of its army at home) and gets ready: soldiers first, the balloons stay home.
+ru %s видит идущее наступление (солдат %s ценностью %s, в %s кл., против армии дома: %s) и готовится: сначала солдаты, аэростаты остаются дома.
+
+> %s: the push it saw coming is gone or held; back to its plan.
+ru %s: наступление, которое он видел, ушло или остановлено; назад к плану.
+
+> %s calls its wave home: the push coming (%s) is more than its army at home (%s) can beat, and the wave (%s) meets it at home.
+ru %s отзывает волну домой: идущее наступление (%s) сильнее, чем может разбить армия дома (%s), и волна (%s) встречает его дома.
+
+> %s gathers its army at its hall, out of reach: the force at its buildings (%s) is more than its army (%s) can beat one by one.
+ru %s собирает армию у главного здания, вне досягаемости: силы у его зданий (%s) больше, чем его армия (%s) может разбить по частям.
+
+> %s's gathered army fights as one at its hall (%s).
+ru Собранная армия %s бьётся как одна у главного здания (%s).

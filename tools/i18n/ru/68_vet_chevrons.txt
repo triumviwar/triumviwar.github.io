@@ -1,0 +1,16 @@
+# Russian for tools/i18n/68_vet_chevrons.txt (see docs/more_languages.md)
+
+> Veteran (gold): %d kills, +%d%% damage
+ru Ветеран (золото): убийств %d, урон +%d%%
+
+> Veteran (silver): %d kills, +%d%% damage
+ru Ветеран (серебро): убийств %d, урон +%d%%
+
+> Veteran (bronze): %d kills, +%d%% damage
+ru Ветеран (бронза): убийств %d, урон +%d%%
+
+> 1 kill, +1% damage
+ru 1 убийство, урон +1%
+
+> %d kills, +%d%% damage
+ru Убийств: %d, урон +%d%%

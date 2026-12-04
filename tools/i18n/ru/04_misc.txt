@@ -1,0 +1,274 @@
+# Russian for tools/i18n/04_misc.txt (see docs/more_languages.md)
+
+> Light
+ru Лёгкий
+
+> Armored
+ru Бронированный
+
+> Massive
+ru Массивный
+
+> %s says gg: reply gg to end the match
+ru %s пишет gg: ответьте gg, чтобы закончить матч
+
+> Unhitch one horse (the front one of a team first): it stands free. With none left the gun or wagon can't move, but a gun still fires and a wagon still supplies.
+ru Отпрячь одну лошадь (сначала переднюю в упряжке): она встанет свободно. Без лошадей пушка или повозка не сдвинется, но пушка всё равно стреляет, а повозка снабжает.
+
+> Spitter
+ru Плевун
+
+> workers
+ru рабочие
+
+> Workers
+ru Рабочие
+
+> grubs
+ru личинки
+
+> Grubs
+ru Личинки
+
+> Powder %d/%d shots
+ru Порох: заряды %d/%d
+
+> SUPPLY on
+ru ПОДВОЗ вкл.
+
+> SUPPLY off
+ru ПОДВОЗ выкл.
+
+> SUPPLY on (%d kegs on the way)
+ru ПОДВОЗ вкл. (бочонков в пути: %d)
+
+> blows up when destroyed
+ru взрывается при уничтожении
+
+> Play a friend over the internet: web and Android can play together. One of you hosts and tells the other the room code. The host's device runs the match, so the host has no delay; the guest feels the internet's delay.
+ru Играйте с другом через интернет: веб и Android играют вместе. Один создаёт игру и сообщает другому код комнаты. Матч идёт на устройстве создателя, поэтому у него нет задержки; гость чувствует задержку интернета.
+
+> RELAY ADDRESS
+ru АДРЕС РЕТРАНСЛЯТОРА
+
+> Set the relay address first (the one `wrangler deploy` printed, see tools/relay/README.md).
+ru Сначала укажите адрес ретранслятора (тот, что вывела команда `wrangler deploy`, см. tools/relay/README.md).
+
+> HOST A GAME
+ru СОЗДАТЬ ИГРУ
+
+> ROOM CODE
+ru КОД КОМНАТЫ
+
+> JOIN
+ru ВОЙТИ
+
+> MODE
+ru РЕЖИМ
+
+> LEAVE
+ru ВЫЙТИ
+
+> Waiting for your friend to join.
+ru Ждём, пока друг войдёт.
+
+> YOU (HOST)
+ru ВЫ (СОЗДАТЕЛЬ)
+
+> HOST
+ru СОЗДАТЕЛЬ
+
+> FRIEND
+ru ДРУГ
+
+> waiting...
+ru ожидание...
+
+> %s COMPUTER
+ru %s КОМПЬЮТЕР
+
+> 1 VS 1
+ru 1 НА 1
+
+> 2 VS COMPUTER (CO-OP)
+ru 2 ПРОТИВ КОМПЬЮТЕРА (КООП)
+
+> Could not reach the relay (timed out). Check its address in SETTINGS.
+ru Не удалось связаться с ретранслятором (время вышло). Проверьте его адрес в НАСТРОЙКАХ.
+
+> Could not reach the relay. Check its address in SETTINGS.
+ru Не удалось связаться с ретранслятором. Проверьте его адрес в НАСТРОЙКАХ.
+
+> The connection to the other player was lost.
+ru Связь с другим игроком потеряна.
+
+> The relay refused the connection.
+ru Ретранслятор отклонил соединение.
+
+> The host left the game.
+ru Создатель покинул игру.
+
+> COPIED
+ru СКОПИРОВАНО
+
+> ROOM
+ru КОМНАТА
+
+> CO-OP
+ru КООП
+
+> CUSTOM TEAMS
+ru СВОИ КОМАНДЫ
+
+> The host starts the game.
+ru Игру начинает создатель.
+
+> That colour is already taken.
+ru Этот цвет уже занят.
+
+> Same TEAM number = allies.  The host sets the teams, the computer's level and plan, and the map; everyone picks their own faction and colour.
+ru Одинаковый номер КОМАНДЫ = союзники.  Создатель задаёт команды, уровень и план компьютера и карту; каждый сам выбирает фракцию и цвет.
+
+> Same TEAM number = allies.  You pick your own faction and colour; the host sets the teams and the map.
+ru Одинаковый номер КОМАНДЫ = союзники.  Вы сами выбираете фракцию и цвет; создатель задаёт команды и карту.
+
+> Room %s is open. Tell your friend the code.
+ru Комната %s открыта. Сообщите другу код.
+
+> A friend joined.
+ru Друг вошёл.
+
+> In the room. The host starts the game.
+ru Вы в комнате. Игру начинает создатель.
+
+> Joined room %s. Waiting for the host...
+ru Вы вошли в комнату %s. Ждём создателя...
+
+> Your friend left. Waiting for someone to join.
+ru Друг вышел. Ждём, пока кто-нибудь войдёт.
+
+> Pressure Relay
+ru Подкачка давления
+
+> Stands beside the Line and boosts its pressure back up for the stretch beyond it (it needs at least a quarter of pressure coming in). Place it where the Line is thinning.
+ru Стоит у Линии и поднимает давление на участке за собой (на входе нужна хотя бы четверть давления). Ставьте там, где давление в Линии слабеет.
+
+> Stands beside the Line and boosts its pressure back up for the stretch
+ru Стоит у Линии и поднимает давление на участке за собой
+
+> LINE: tap the start, then the end of the run.
+ru ЛИНИЯ: коснитесь начала, затем конца участка.
+
+> A pipe is in the way.
+ru Мешает труба.
+
+> LAY
+ru ПРОЛОЖИТЬ
+
+> LINE
+ru ЛИНИЯ
+
+> PRESSURE
+ru ДАВЛЕНИЕ
+
+> Pipes need free ground at both ends.
+ru Трубам нужна свободная земля на обоих концах.
+
+> Pick a second point.
+ru Выберите вторую точку.
+
+> No free route.
+ru Нет свободного пути.
+
+> Too long: lay it in runs of %d.
+ru Слишком длинно: прокладывайте отрезками не длиннее %d.
+
+> Not enough ore for the pipe.
+ru Не хватает руды на трубу.
+
+> The %s has no Line beside it: it will not work. Lay pipe to it (LINE).
+ru У здания «%s» рядом нет Линии: оно не будет работать. Проложите к нему трубу (ЛИНИЯ).
+
+> Pipes need free ground there.
+ru Там трубам нужна свободная земля.
+
+> Pick the end.
+ru Выберите конец.
+
+> Pick the start.
+ru Выберите начало.
+
+> Not enough ore.
+ru Не хватает руды.
+
+> NO LINE
+ru НЕТ ЛИНИИ
+
+> NO PRESSURE
+ru НЕТ ДАВЛЕНИЯ
+
+> new
+ru новое
+
+> pressure there
+ru давление там
+
+> Ore Drill
+ru Рудный бур
+
+> Digs its Clocktower's ore into a stock (it must stand beside the Line, and works at the Line's pressure). Ore Trains carry the stock to the Clocktower along the rails; once the ore is spent it digs a quarter. Buy trains at the Clocktower.
+ru Добывает руду своей Часовой башни в запас (должен стоять у Линии и работает при давлении Линии). Рудные поезда везут запас к Часовой башне по рельсам; когда руда кончится, бур добывает на четверть. Поезда покупаются в Часовой башне.
+
+> Ore Train
+ru Рудный поезд
+
+> Troop Train
+ru Войсковой поезд
+
+> ORE TRAIN
+ru РУДНЫЙ ПОЕЗД
+
+> TROOP TRAIN
+ru ВОЙСКОВОЙ ПОЕЗД
+
+> RIDE
+ru ЕХАТЬ
+
+> Runs on the Line's rails: carries ore from the Drills to the Clocktower; it follows the pressure and is a target for the enemy.
+ru Ходит по рельсам Линии: везёт руду от Буров к Часовой башне; зависит от давления и служит целью для врага.
+
+> Runs on the Line's rails: RIDE soldiers along the Line, fast; it is a target, and they climb out hurt if it is lost.
+ru Ходит по рельсам Линии: быстро ВЕЗЁТ солдат вдоль Линии; служит целью, и если поезд погибнет, солдаты выберутся ранеными.
+
+> Tap a spot beside the Line: a Troop Train picks them up and takes them there.
+ru Коснитесь места у Линии: Войсковой поезд заберёт их и отвезёт туда.
+
+> No such train.
+ru Такого поезда нет.
+
+> Needs a Clocktower.
+ru Нужна Часовая башня.
+
+> Lay the Line to the Clocktower first.
+ru Сначала проложите Линию к Часовой башне.
+
+> Limit reached: %d trains.
+ru Достигнут предел поездов: %d.
+
+> Only soldiers can ride a train.
+ru На поезде могут ехать только солдаты.
+
+> No Line near these soldiers.
+ru Рядом с этими солдатами нет Линии.
+
+> Tap a spot beside the Line.
+ru Коснитесь места у Линии.
+
+> No idle Troop Train (buy one at the Clocktower).
+ru Нет свободного Войскового поезда (купите его в Часовой башне).
+
+> incl. loop (trains turn round)
+ru с петлёй (поезда разворачиваются)
+
+> no room for a loop: trains back out
+ru нет места для петли: поезда едут задом

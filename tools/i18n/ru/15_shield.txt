@@ -1,0 +1,37 @@
+# Russian for tools/i18n/15_shield.txt (see docs/more_languages.md)
+
+> The machine's plain front-line soldier: a clock-hand sword and a pocket-watch-cover shield. Quick on its feet but light. SHIELD FORWARD (once SHIELD WALL is researched at the Light Works) raises the shield in front: slower, but tougher, and much tougher against shots from the front. Made at the Light Works.
+ru Простой солдат передовой линии машины: меч из часовой стрелки и щит из крышки карманных часов. Быстрый, но лёгкий. ЩИТ ВПЕРЁД (после исследования СТЕНА ЩИТОВ в Лёгкой мастерской) выставляет щит перед собой: медленнее, но крепче, и гораздо крепче против выстрелов спереди. Делается в Лёгкой мастерской.
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Netters and Pendulums once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension; a Pendulum only while the Works runs on its BIG gear). It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+ru Казармы Заводных: длинный цех, который собирает Заводных солдат на подвесной линии, а также Прыгунов, Сетемётов и Маятников, когда работает Анкер и кольцо Заводной пружины сцеплено с её кольцом (они стоят натяжения; Маятника только пока мастерская работает на БОЛЬШОЙ шестерне). Исследует СТЕНУ ЩИТОВ (ЩИТ ВПЕРЁД Заводных солдат; тоже за натяжение). Должна оставаться подключённой к полю шестерён.
+
+> Shield Wall
+ru Стена щитов
+
+> SHIELD WALL
+ru СТЕНА ЩИТОВ
+
+> Drilled to hold the shield in front: every Clock Soldier gets 10 more health and SHIELD FORWARD. Raised, it walks 40% slower and swings a little slower, but has 1 more armour and takes half the damage from shots coming from the front (a fifth less from blows from the front).
+ru Обучены держать щит перед собой: каждый Заводной солдат получает 10 здоровья и ЩИТ ВПЕРЁД. С поднятым щитом он ходит на 40% медленнее и бьёт чуть медленнее, но получает 1 брони и вдвое меньше урона от выстрелов спереди (на пятую часть меньше от ударов спереди).
+
+> SHIELD FORWARD
+ru ЩИТ ВПЕРЁД
+
+> Shield forward
+ru Щит вперёд
+
+> The Clock Soldiers raise their shields in front (%.1f s to switch, standing still): %d%% slower, +%d armour, %d%% less from shots and %d%% less from blows coming from the front; they still fight, a little slower. Nothing against blows from the side or behind, nor against splash. Press again to lower the shields.
+ru Заводные солдаты выставляют щиты вперёд (%.1f с на смену, стоя на месте): на %d%% медленнее, +%d брони, на %d%% меньше урона от выстрелов и на %d%% меньше от ударов спереди; они продолжают сражаться, чуть медленнее. Не защищает от ударов сбоку или сзади и от урона по площади. Нажмите снова, чтобы опустить щиты.
+
+> Research SHIELD WALL at a Light Works first.
+ru Сначала исследуйте СТЕНУ ЩИТОВ в Лёгкой мастерской.
+
+> Only Clock Soldiers.
+ru Только Заводные солдаты.
+
+> SHIELD FORWARD: raising the shield...
+ru ЩИТ ВПЕРЁД: щит поднимается...
+
+> SHIELD FORWARD: %d%% slower, armour %d, %d%% less from shots in front.
+ru ЩИТ ВПЕРЁД: на %d%% медленнее, броня %d, на %d%% меньше урона от выстрелов спереди.

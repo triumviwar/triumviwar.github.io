@@ -1,0 +1,7 @@
+# Russian for tools/i18n/60_rules_fixes.txt (see docs/more_languages.md)
+
+> A hit on a building: %s damage (%.1f a second).
+ru Удар по зданию: урон %s (%.1f в секунду).
+
+> Nothing left to fight with: train a worker or a soldier within a minute, or the battle is lost.
+ru Сражаться больше нечем: обучите рабочего или солдата в течение минуты, иначе битва проиграна.

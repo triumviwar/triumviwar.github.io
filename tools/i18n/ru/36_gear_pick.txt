@@ -1,0 +1,31 @@
+# Russian for tools/i18n/36_gear_pick.txt (see docs/more_languages.md)
+
+> BIG GEAR: +%d cogs, +%d s to build, a wider ring.
+ru БОЛЬШАЯ ШЕСТЕРНЯ: +%d шестерён, +%d с к постройке, кольцо шире.
+
+> SMALL GEAR: its own price, a smaller ring.
+ru МАЛАЯ ШЕСТЕРНЯ: обычная цена, кольцо меньше.
+
+> Big gear (press for small)
+ru Большая шестерня (нажмите для малой)
+
+> Small gear (press for big)
+ru Малая шестерня (нажмите для большой)
+
+> Pick the ring it is built on, now and only now: it can't be changed later.
+ru Выберите кольцо, на котором оно строится, сейчас и только сейчас: позже его не изменить.
+
+> Big gear: a wider ring that reaches farther.
+ru Большая шестерня: более широкое кольцо, достаёт дальше.
+
+> The big ring costs %d cogs more, takes %d s longer to build and needs more room: it may not cut into another ring.
+ru Большое кольцо стоит на %d шестерён дороже, строится на %d с дольше и требует больше места: оно не может врезаться в другое кольцо.
+
+> Small: %d cogs, %d s  ·  Big: %d cogs, %d s
+ru Малая: %d шестерён, %d с  ·  Большая: %d шестерён, %d с
+
+> Placed on a SMALL or a BIG gear (G while placing; fixed once placed): the big one costs %d cogs more and takes %d s longer.
+ru Ставится на МАЛУЮ или БОЛЬШУЮ шестерню (G при размещении; после постановки не меняется): большая стоит на %d шестерён дороже и строится на %d с дольше.
+
+> THE GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh with your field. You pick its ring when you place it, and only then: SMALL GEAR or BIG GEAR (the G key, or the button on the card while placing; each kind remembers your last pick). A big ring costs 25 cogs more, takes 4 s longer to build and needs more room: it may not cut into another ring. It changes the building: a Cog Press takes up to 8 Winders for 10 cogs a second (small: 5 for 7.2), a Mainspring 6 Winders and stores 400 Tension (small: 3 and 200), a Ratchet Turret fires slow heavy screws, better against armour, and the Light Works, the Escapement and the Clock Aviary work slower (small: faster). The Heavy Works, where the Pendulums and the Spring Ballistas are assembled, always sits on a BIG ring (the heavy torque). Anything that costs Tension is made only where a Mainspring's ring meshes; those buildings stand on a brass floor plate, and a small spring mark over it shows that a Mainspring feeds it Tension (hover the mark to read it). Each Ratchet Turret claims a circle of ground 4 tiles round it: two turrets' circles may not overlap. The ` key, or GEAR VIEW on a Clockwork building's card, shows the whole network.
+ru ПОЛЕ ШЕСТЕРЁН: каждое здание Заводных стоит на кольце наземных шестерён, которое должно сцепляться с вашим полем. Кольцо выбирается при размещении, и только тогда: МАЛАЯ ШЕСТЕРНЯ или БОЛЬШАЯ ШЕСТЕРНЯ (клавиша G или кнопка на карточке при размещении; каждый тип запоминает ваш последний выбор). Большое кольцо стоит на 25 шестерён дороже, строится на 4 с дольше и требует больше места: оно не может врезаться в другое кольцо. Оно меняет здание: Шестерёночный пресс принимает до 8 Ключников и даёт 10 шестерён в секунду (малое: 5 и 7.2), Заводная пружина 6 Ключников и хранит 400 натяжения (малое: 3 и 200), Храповая турель стреляет медленными тяжёлыми винтами, сильнее против брони, а Лёгкая мастерская, Анкер и Часовой вольер работают медленнее (малое: быстрее). Тяжёлая мастерская, где собирают Маятники и Пружинные баллисты, всегда стоит на БОЛЬШОМ кольце (тяжёлый крутящий момент). Всё, что стоит натяжения, делается только там, где сцеплено кольцо Заводной пружины; такие здания стоят на латунной плите, и маленький знак пружины над ней показывает, что Заводная пружина питает их натяжением (наведите на знак, чтобы прочесть). Каждая Храповая турель занимает круг земли в 4 клетки вокруг себя: круги двух турелей не могут пересекаться. Клавиша ` или ВИД ШЕСТЕРЁН на карточке здания Заводных показывает всю сеть.

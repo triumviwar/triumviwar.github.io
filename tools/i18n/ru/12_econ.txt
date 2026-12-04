@@ -1,0 +1,91 @@
+# Russian for tools/i18n/12_econ.txt (see docs/more_languages.md)
+
+> Efficiency %d%%
+ru Эффективность %d%%
+
+> %d/%d Winders
+ru Ключники: %d/%d
+
+> idle
+ru простой
+
+> drive %d%%: %s
+ru привод %d%%: %s
+
+> meshes with a Clocktower or Mainspring
+ru сцеплено с Часовой башней или Заводной пружиной
+
+> %d rings from a Clocktower or Mainspring
+ru Колец от Часовой башни или Заводной пружины: %d
+
+> brass spent
+ru латунь иссякла
+
+> Tension full
+ru Натяжение полное
+
+> Stores %d of your %d Tension
+ru Хранит %d из ваших %d натяжения
+
+> NEEDS MAINSPRING: its ring meshes with no Mainspring, so it stands idle. Build a Mainspring right beside it.
+ru НУЖНА ПРУЖИНА: его кольцо не сцепляется ни с одной Заводной пружиной, поэтому оно простаивает. Постройте Заводную пружину вплотную к нему.
+
+> Working: its ring meshes with a Mainspring.
+ru Работает: его кольцо сцеплено с Заводной пружиной.
+
+> Meshes with a Mainspring: it can make what costs Tension (%s).
+ru Сцеплено с Заводной пружиной: может делать то, что стоит натяжения (%s).
+
+> No Mainspring meshes with it: no %s until a Mainspring's ring meshes with its ring (they cost Tension).
+ru С ним не сцеплена ни одна Заводная пружина: %s недоступны, пока кольцо Заводной пружины не сцепится с его кольцом (они стоят натяжения).
+
+> This %s meshes with no Mainspring: anything that costs Tension is made only where a Mainspring's ring meshes with the building's.
+ru Здание «%s» не сцеплено ни с одной Заводной пружиной: всё, что стоит натяжения, делается только там, где кольцо Заводной пружины сцеплено с кольцом здания.
+
+> FEEDS %d
+ru ПИТАЕТ: %d
+
+> The Clock Aviary stands idle: mesh its gear ring with a Mainspring's.
+ru Часовой вольер простаивает: сцепите его кольцо шестерён с кольцом Заводной пружины.
+
+> The Clock Aviary is unlinked: its gear ring must mesh with the gear field.
+ru Часовой вольер не подключён: его кольцо шестерён должно сцепляться с полем шестерён.
+
+> %d/%d tension
+ru натяжение %d/%d
+
+> Tension: %d of %d
+ru Натяжение: %d из %d
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring. Each Mainspring stores 200 Tension (big gear: 400): winding stops when you hold what your Mainsprings store. It pays for the strong things: the Springer, the Swift, the Netter, the Pendulum, the Clock Aviary and the research. Anything that costs Tension is made only at a building whose gear ring meshes with a Mainspring's: the Escapement, the Clock Aviary, and a Light Works for its Springers, Netters and Pendulums.
+ru Второй ресурс Заводных: его накручивают Ключники, вращающие Заводную пружину. Каждая Заводная пружина хранит 200 натяжения (на большой шестерне 400): завод останавливается, когда у вас столько, сколько вмещают ваши пружины. Им платят за сильное: Прыгуна, Стрижа, Сетемёта, Маятника, Часовой вольер и исследования. Всё, что стоит натяжения, делается только в здании, чьё кольцо шестерён сцеплено с кольцом Заводной пружины: в Анкере, Часовом вольере и Лёгкой мастерской для её Прыгунов, Сетемётов и Маятников.
+
+> Working: its ring meshes with a Mainspring. Springers, Netters and Pendulums can be made at a Light Works whose ring meshes with a Mainspring%s.
+ru Работает: его кольцо сцеплено с Заводной пружиной. Прыгунов, Сетемётов и Маятников можно делать в Лёгкой мастерской, чьё кольцо сцеплено с Заводной пружиной%s.
+
+> A tall clock tower whose little doors open for brass birds to fly out. It makes the Swift, the Clockwork's flyer, and researches TICKING OWL (then every Swift can be rebuilt into a Ticking Owl). Costs Tension. Needs a working Escapement to be built; everything it makes costs Tension, so its gear ring must mesh with a Mainspring's ring, else it stands idle (NEEDS MAINSPRING).
+ru Высокая часовая башня, чьи дверцы открываются, выпуская латунных птиц. Делает Стрижа, летуна Заводных, и исследует ТИКАЮЩУЮ СОВУ (тогда каждого Стрижа можно перестроить в Тикающую сову). Стоит натяжения. Для постройки нужен работающий Анкер; всё, что вольер делает, стоит натяжения, поэтому его кольцо шестерён должно сцепляться с кольцом Заводной пружины, иначе он простаивает (НУЖНА ПРУЖИНА).
+
+> Winds TENSION, the Clockwork's second resource: a little by itself, more for every Winder cranking it (SMALL gear: up to 3; BIG gear: up to 6, more in all at 5 or 6). Each Mainspring stores 200 Tension (big: 400): winding stops when you hold what your Mainsprings store. It also DRIVES the rings that mesh with it, like the Clocktower. Anything that costs Tension is made only where a Mainspring's ring meshes: the Escapement, the Clock Aviary, and a Light Works for its Springers, Netters and Pendulums. Must stay linked to the gear field.
+ru Накручивает НАТЯЖЕНИЕ, второй ресурс Заводных: немного сама по себе, больше за каждого Ключника, который её крутит (МАЛАЯ шестерня: до 3; БОЛЬШАЯ шестерня: до 6, всего больше при 5 или 6). Каждая Заводная пружина хранит 200 натяжения (большая: 400): завод останавливается, когда у вас столько, сколько вмещают ваши пружины. Она также ПРИВОДИТ в движение сцепленные с ней кольца, как Часовая башня. Всё, что стоит натяжения, делается только там, где сцеплено кольцо Заводной пружины: в Анкере, Часовом вольере и Лёгкой мастерской для её Прыгунов, Сетемётов и Маятников. Должна оставаться подключённой к полю шестерён.
+
+> A jack-in-the-box on a coil spring: it hops about and shoots spinning screws from its drill arm, at the ground and up at flyers. JUMP: a short crouch, then a leap of up to 5 tiles (10 s to wind the spring again); flat or down any time, UP onto high ground once HIGH LEAP is researched and you can see the spot. It cannot shoot in the air. Costs Tension. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works.
+ru Чёртик из табакерки на витой пружине: скачет вокруг и стреляет вращающимися винтами из своей руки-сверла, по земле и вверх по летунам. ПРЫЖОК: короткое приседание, затем прыжок до 5 клеток (10 с, чтобы снова завести пружину); на ровное место или вниз в любое время, ВВЕРХ на возвышенность после исследования ВЫСОКИЙ ПРЫЖОК и если место видно. В воздухе стрелять не может. Стоит натяжения. Делается в Лёгкой мастерской, чьё кольцо шестерён сцеплено с кольцом Заводной пружины, когда работает Анкер.
+
+> Presses COGS from its Clocktower's brass: a trickle by itself, and every Winder winding it adds the same share (SMALL gear: faster, up to 6 Winders; BIG gear: slower per Winder but up to 12, and more in all from 9). It works at full speed when its gear ring meshes with the Clocktower's or a Mainspring's, less farther out. Spent brass: a quarter. Must stay linked to the gear field.
+ru Выдавливает ШЕСТЕРНИ из латуни своей Часовой башни: понемногу сам по себе, и каждый заводящий его Ключник добавляет столько же (МАЛАЯ шестерня: быстрее, до 6 Ключников; БОЛЬШАЯ шестерня: медленнее на Ключника, но до 12, и всего больше начиная с 9). Работает на полной скорости, когда его кольцо шестерён сцеплено с кольцом Часовой башни или Заводной пружины, дальше слабее. Иссякшая латунь: четверть. Должен оставаться подключённым к полю шестерён.
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Netters and Pendulums once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension; a Pendulum only while the Works runs on its BIG gear). Must stay linked to the gear field.
+ru Казармы Заводных: длинный цех, который собирает Заводных солдат на подвесной линии, а также Прыгунов, Сетемётов и Маятников, когда работает Анкер и кольцо Заводной пружины сцеплено с её кольцом (они стоят натяжения; Маятника только пока мастерская работает на БОЛЬШОЙ шестерне). Должна оставаться подключённой к полю шестерён.
+
+> A tall clock tower on long legs with a pendulum blade under it: every swing cuts EVERY enemy on the ground in the wide arc in front of it (never your own units). Slow and tough; it cannot reach flyers. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works, and only while the Works runs on its BIG gear (the heavy torque). Costs Tension.
+ru Высокая часовая башня на длинных ногах с маятниковым клинком снизу: каждый взмах режет ВСЕХ наземных врагов в широкой дуге перед ним (никогда ваших юнитов). Медленный и крепкий; до летунов не достаёт. Делается в Лёгкой мастерской, чьё кольцо шестерён сцеплено с кольцом Заводной пружины, когда работает Анкер, и только пока мастерская работает на БОЛЬШОЙ шестерне (тяжёлый крутящий момент). Стоит натяжения.
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or fight for 4 s; a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works. Costs Tension.
+ru Низкий железный барабан на четырёх коротких ногах с пружинной пушкой сверху: стреляет утяжелённой цепной СЕТЬЮ в одного врага, который затем 4 с не может двигаться и сражаться; пойманный летун на это время падает на землю, где его может бить кто угодно. Сам выбирает самого опасного врага в досягаемости, который ещё не пойман (щелчок правой кнопкой по врагу, чтобы выбрать). Долгая перезарядка, сам слаб: держите его за линией. Делается в Лёгкой мастерской, чьё кольцо шестерён сцеплено с кольцом Заводной пружины, когда работает Анкер. Стоит натяжения.
+
+> NO LINK: OTHER LEVEL
+ru НЕТ СЦЕПКИ: ДРУГОЙ УРОВЕНЬ
+
+> Gears mesh only on the same ground level: its ring would touch your field only across a cliff or a ramp.
+ru Шестерни сцепляются только на одном уровне земли: его кольцо коснулось бы вашего поля только через обрыв или склон.

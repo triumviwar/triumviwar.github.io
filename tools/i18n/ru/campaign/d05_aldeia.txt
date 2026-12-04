@@ -1,0 +1,448 @@
+# Russian for tools/i18n/campaign/d05_aldeia.txt (see docs/more_languages.md)
+
+> The church of São Rafael
+ru Церковь Сан-Рафаэла
+
+> The granary
+ru Амбар
+
+> A house of the mission
+ru Дом миссии
+
+> The mission's fields
+ru Поля миссии
+
+> A house of Santa Luzia
+ru Дом в Санта-Лузии
+
+> The chapel of Santa Luzia
+ru Часовня Санта-Лузии
+
+> The river fort's barracks
+ru Казармы речного форта
+
+> The river fort's horse breeder
+ru Конюшня речного форта
+
+> The river fort's palisade
+ru Частокол речного форта
+
+> The church of São Rafael must stand until the people leave it.
+ru Церковь Сан-Рафаэла должна стоять, пока люди её не покинут.
+
+> THE FIRST NIGHT: the people in the three fields can't hear the bell. Send a soldier or Father Tomasz to each field: its people run for the church when one of yours reaches them. In the churchyard: {sheltered} of {field_n}.
+ru ПЕРВАЯ НОЧЬ: люди на трёх полях не слышат колокола. Пошлите солдата или отца Томаша на каждое поле: люди бегут к церкви, как только до них доберётся кто-то из ваших. На церковном дворе: {sheltered} из {field_n}.
+
+> Fetch the people from the three fields: {sheltered} of {field_n} at the church.
+ru Приведите людей с трёх полей: у церкви {sheltered} из {field_n}.
+
+> Dawn in {clock:night}.
+ru Рассвет через {clock:night}.
+
+> THE HAMLET: ride out along the causeway (west) to Santa Luzia. Drive the Raptors off: its people come out of the chapel and follow your men back to the church ({hamlet_in} of {hamlet_n}).
+ru ХУТОР: скачите по гати (на запад) в Санта-Лузию. Прогоните Хищников: жители выйдут из часовни и пойдут за вашими людьми назад к церкви ({hamlet_in} из {hamlet_n}).
+
+> Santa Luzia (west, the causeway): drive the pack off, bring its people back ({hamlet_in} of {hamlet_n}).
+ru Санта-Лузия (запад, гать): прогоните стаю, приведите жителей назад ({hamlet_in} из {hamlet_n}).
+
+> The chapel at Santa Luzia holds for {clock:hamlet}.
+ru Часовня Санта-Лузии продержится ещё {clock:hamlet}.
+
+> Drill the CAVALRY CHARGE at the river fort's Horse Breeder (far down the trail: select it on the map). A Horseman's first blow after a gallop then hits more than twice as hard on light creatures.
+ru Изучите КАВАЛЕРИЙСКУЮ АТАКУ в Конюшне речного форта (далеко вниз по тропе: выберите её на карте). Тогда первый удар Всадника после галопа бьёт лёгких тварей более чем вдвое сильнее.
+
+> Shoot down the flyers over the village: where they circle, the pack follows ({hatch_left} left).
+ru Сбейте летунов над деревней: где они кружат, туда идёт стая (осталось: {hatch_left}).
+
+> THE ROAD TO THE FORT: the people follow Father Tomasz. Walk him down the trail to the river fort and keep the column covered: at the fort {at_fort} of {people_n}. The flood on both sides is the creatures' road, not yours.
+ru ДОРОГА К ФОРТУ: люди идут за отцом Томашем. Ведите его по тропе к речному форту и прикрывайте колонну: в форте {at_fort} из {people_n}. Разлив по обе стороны: дорога для тварей, не для вас.
+
+> The people follow Tomasz: walk him to the river fort. At the fort {at_fort} of {people_n}.
+ru Люди идут за Томашем: ведите его к речному форту. В форте {at_fort} из {people_n}.
+
+> The fort shuts its gate at dusk: {clock:column}.
+ru Форт закрывает ворота в сумерках: {clock:column}.
+
+> A forward Mother has rooted on the mud bank in the north flood. While she lives every wave is bigger. Kill her if you can spare the men.
+ru Передовая Матка укоренилась на илистой отмели в северном разливе. Пока она жива, каждая волна больше. Убейте её, если можете выделить людей.
+
+> Your Mother must live.
+ru Ваша Матка должна выжить.
+
+> THE RAID: break the church of São Rafael, or catch more than half of the people before they reach the river fort: caught {dead_p} of {people_n} (more than {half} wins). Lay eggs on your Mother's card; the granary feeds whoever holds it.
+ru НАБЕГ: разрушьте церковь Сан-Рафаэла или схватите больше половины людей, прежде чем они дойдут до речного форта: схвачено {dead_p} из {people_n} (для победы больше {half}). Откладывайте яйца на карточке Матки; амбар кормит того, кто его держит.
+
+> Break the church, or catch more than {half} of {people_n} people ({dead_p} now).
+ru Разрушьте церковь или схватите больше {half} из {people_n} человек (сейчас {dead_p}).
+
+> The Tapajós, the wet season 2776. The swarm comes out of the flooded forest at Father Tomasz's mission village. Bring the people to the river fort.
+ru Тапажос, сезон дождей 2776 года. Рой выходит из затопленного леса к миссионерской деревне отца Томаша. Доведите людей до речного форта.
+
+> The Mission
+ru Миссия
+
+> Father Tomasz, Brother Tiago and the mission's militia at São Rafael; the river fort down the trail.
+ru Отец Томаш, брат Тиагу и ополчение миссии в Сан-Рафаэле; речной форт ниже по тропе.
+
+> The Swarm
+ru Рой
+
+> The creatures out of the flooded forest: a forward Mother, her Sires, Raptors and flyers.
+ru Твари из затопленного леса: передовая Матка, её Самцы, Хищники и летуны.
+
+> Brother Tiago
+ru Брат Тиагу
+
+> Captain Sobral
+ru Капитан Собрал
+
+> The Flood
+ru Разлив
+
+> After Minas, Tomasz asked for the hardest place in Brazil. They sent him up the Tapajós.
+ru После Минаса Томаш попросил самое трудное место в Бразилии. Его отправили вверх по Тапажосу.
+
+> In the wet season of 2776 he met the swarm, before any of us in Rome knew what it was.
+ru В сезон дождей 2776 года он встретил рой, прежде чем кто-либо из нас в Риме понял, что это такое.
+
+> São Rafael. Thirty families, a church of timber, fields on the dry ground above the flood.
+ru Сан-Рафаэл. Тридцать семей, деревянная церковь, поля на сухой земле над разливом.
+
+> Brother Tiago taught the catechism in his own tongue. I taught it in Portuguese, and the children laughed at my accent.
+ru Брат Тиагу учил катехизису на родном языке. Я учил по-португальски, и дети смеялись над моим акцентом.
+
+> Word of Rome had come up the river before me. They trusted me before I had earned it.
+ru Вести о Риме пришли вверх по реке раньше меня. Мне доверяли прежде, чем я это заслужил.
+
+> I had left Minas uneasy. I thought the frontier would be quieter.
+ru Я уехал из Минаса с тяжёлым сердцем. Думал, на границе будет спокойнее.
+
+> Ramos was somewhere in the south by then. I prayed for him on the boat.
+ru Рамос к тому времени был где-то на юге. Я молился за него в лодке.
+
+> That year the river came up into the forest and did not go down.
+ru В тот год река вошла в лес и не отступила.
+
+> Tomasz tells that night as a priest. Here it is from the flooded forest, where nobody was keeping count.
+ru Томаш рассказывает ту ночь как священник. А вот она из затопленного леса, где никто не вёл счёт.
+
+> The wet season. The forest stands in the river. The pack is hungry, and the village smells of grain and smoke.
+ru Сезон дождей. Лес стоит в реке. Стая голодна, а деревня пахнет зерном и дымом.
+
+> Tiago, the bell! Ring it!
+ru Тиагу, колокол! Звони!
+
+> They are out in the fields, Father. In this rain they will not hear it.
+ru Они в поле, отче. В такой дождь они не услышат.
+
+> The people in the three fields can't hear the bell. Send a soldier or Father Tomasz to each field: its people run for the church when one of yours reaches them.
+ru Люди на трёх полях не слышат колокола. Пошлите солдата или отца Томаша на каждое поле: люди бегут к церкви, как только до них доберётся кто-то из ваших.
+
+> Your men wade the flooded forest at half pace. The creatures go through it as fast as on dry ground. Keep to the dry paths.
+ru Ваши люди бредут по затопленному лесу вдвое медленнее. Твари проходят его так же быстро, как по суше. Держитесь сухих троп.
+
+> To the church! All of you! Leave the baskets!
+ru В церковь! Все! Бросайте корзины!
+
+> Something comes out of the flood at the west field. Raptors.
+ru Что-то выходит из воды у западного поля. Хищники.
+
+> Those are not jaguars, Father.
+ru Это не ягуары, отче.
+
+> More come out of the flood at the north field.
+ru Ещё выходят из воды у северного поля.
+
+> And at the river field, by the landing.
+ru И у речного поля, возле пристани.
+
+> Everyone from the fields is in the churchyard, Father. The children too.
+ru Все с полей на церковном дворе, отче. И дети тоже.
+
+> They come up the bluff for the churchyard. Hold the line on the bluff.
+ru Они лезут на обрыв к церковному двору. Держите строй на обрыве.
+
+> Kneel, all of you, and stay down. Let the men shoot over you.
+ru Все на колени и не поднимайтесь. Пусть мужчины стреляют поверх вас.
+
+> Dawn. I have never been so glad of a grey sky.
+ru Рассвет. Никогда я так не радовался серому небу.
+
+> Dawn. Whoever was still out in the fields runs in now, if they can.
+ru Рассвет. Кто ещё оставался в полях, бежит сюда, если может.
+
+> Horses on the trail from the south: the relief from the river fort.
+ru Лошади на тропе с юга: подмога из речного форта.
+
+> Captain Sobral, of the river fort. Your canoe reached us yesterday. We rode all night.
+ru Капитан Собрал, из речного форта. Ваше каноэ добралось до нас вчера. Мы скакали всю ночь.
+
+> The Governor's purse is thin since Minas. I could bring only a few.
+ru После Минаса казна губернатора скудна. Я смог привести лишь немногих.
+
+> Santa Luzia. The hamlet on the causeway. Nobody came in from there.
+ru Санта-Лузия. Хутор на гати. Оттуда никто не пришёл.
+
+> My sister's family is there. They will have gone into the chapel.
+ru Там семья моей сестры. Они, должно быть, укрылись в часовне.
+
+> Ride out along the causeway (west) to Santa Luzia. Drive the Raptors off, and its people come out and follow your men back.
+ru Скачите по гати (на запад) в Санта-Лузию. Прогоните Хищников, и жители выйдут и пойдут за вашими людьми назад.
+
+> My horsemen are drilled for the charge, if the fort gives them the time. A charge breaks the small ones like reeds.
+ru Мои всадники обучены атаке, если форт даст им время. Атака ломает мелких, как тростник.
+
+> Select the river fort's Horse Breeder (down the trail) and press CHARGE: the drill needs nobody there.
+ru Выберите Конюшню речного форта (ниже по тропе) и нажмите АТАКА: для обучения там никто не нужен.
+
+> The Charge is drilled. Gallop your Horsemen into the light ones.
+ru Атака изучена. Пускайте Всадников галопом на лёгких тварей.
+
+> Small flyers circle over the village. Where they circle, the pack follows.
+ru Над деревней кружат мелкие летуны. Где они кружат, туда идёт стая.
+
+> Shoot those birds down! They are not birds.
+ru Сбейте этих птиц! Это не птицы.
+
+> The flyers are down. The pack comes on blind.
+ru Летуны сбиты. Стая идёт вслепую.
+
+> The people of Santa Luzia come out of the chapel. They follow your men back along the causeway.
+ru Жители Санта-Лузии выходят из часовни. Они идут за вашими людьми назад по гати.
+
+> They hid in the chapel all night. They prayed the whole time, my sister says.
+ru Они всю ночь прятались в часовне. Сестра говорит, всё время молились.
+
+> The flyers still circle over you: more of the pack comes at the causeway out of the flood.
+ru Летуны всё ещё кружат над вами: из разлива к гати выходит новая часть стаи.
+
+> A few come up at the village while your riders are away.
+ru Несколько тварей подходят к деревне, пока ваши всадники в отлучке.
+
+> The chapel at Santa Luzia is broken. Nobody comes out.
+ru Часовня Санта-Лузии разрушена. Никто не выходит.
+
+> They are in, Father. All we could find.
+ru Они здесь, отче. Все, кого мы смогли найти.
+
+> In the north flood a big one has rooted on the mud bank: a forward Mother. While she lives, every wave is bigger than the last.
+ru В северном разливе на илистой отмели укоренилась большая: передовая Матка. Пока она жива, каждая волна больше прежней.
+
+> And that Sire beside her. My men call him the Lindqvist Sire. They say he came out of the doctor's cages.
+ru И тот Самец рядом с ней. Мои люди зовут его Самцом Линдквиста. Говорят, он вышел из клеток доктора.
+
+> We cannot hold this, Father. Not with these men. The fort can.
+ru Нам это не удержать, отче. Не с этими людьми. Форт удержит.
+
+> Then we go. Everyone. The old ones in the middle.
+ru Тогда уходим. Все. Старики в середине.
+
+> The people follow Father Tomasz. Walk him down the trail to the river fort, and keep the column covered.
+ru Люди идут за отцом Томашем. Ведите его по тропе к речному форту и прикрывайте колонну.
+
+> Burn the fields and the granary, Father. Leave them nothing to eat.
+ru Сожгите поля и амбар, отче. Не оставляйте им ничего съестного.
+
+> That is the people's bread for the winter.
+ru Это хлеб людей на зиму.
+
+> They ask you to choose, Father. They will do what you say.
+ru Они просят вас решить, отче. Они сделают, как вы скажете.
+
+> Captain Sobral would burn the fields and the granary so the swarm finds nothing to eat. They are the people's bread for the winter.
+ru Капитан Собрал сжёг бы поля и амбар, чтобы рою нечего было есть. Но это хлеб людей на зиму.
+
+> God forgive me. Burn them.
+ru Прости меня, Господи. Сожгите их.
+
+> No. It is their bread. We will hold them off with powder.
+ru Нет. Это их хлеб. Мы сдержим их порохом.
+
+> The fields and the granary burn behind the column.
+ru Поля и амбар горят позади колонны.
+
+> Behind the column the swarm comes up into the fields and feeds. Its waves come bigger.
+ru Позади колонны рой выходит на поля и кормится. Его волны становятся больше.
+
+> They come out of the flood at the column.
+ru Они выходят из воды к колонне.
+
+> The big one in the flood is down! They come slower now.
+ru Большая в разливе убита! Теперь они идут медленнее.
+
+> The first of the people reach the river fort.
+ru Первые люди дошли до речного форта.
+
+> I am hit. Keep them walking, Tiago.
+ru Я ранен. Веди их дальше, Тиагу.
+
+> Stay close to me. Do not look into the water.
+ru Держитесь ближе ко мне. Не смотрите в воду.
+
+> Dusk. The river fort shuts its gate. Whoever is still on the trail is left to the flood.
+ru Сумерки. Речной форт закрывает ворота. Кто ещё на тропе, остаётся разливу.
+
+> The church of São Rafael falls with the people in its yard.
+ru Церковь Сан-Рафаэла падает вместе с людьми на её дворе.
+
+> Nobody of São Rafael is left alive.
+ru Из жителей Сан-Рафаэла никого не осталось в живых.
+
+> Your Mother is rooted on the mud bank. Lay eggs on her card: Raptors by the Tyrant Sire, flyers by the Storm Sire.
+ru Ваша Матка укоренена на илистой отмели. Откладывайте яйца на её карточке: Хищников от Самца-тирана, летунов от Грозового самца.
+
+> The flood is your road: your creatures cross it at full pace, the men wade it slowly. The granary feeds whoever stands round it.
+ru Разлив: ваша дорога. Ваши твари пересекают его на полной скорости, люди бредут медленно. Амбар кормит тех, кто стоит вокруг него.
+
+> Horses on the trail from the south: the men from the river fort.
+ru Лошади на тропе с юга: люди из речного форта.
+
+> The people leave the bluff and go down the trail in a long line.
+ru Люди покидают обрыв и длинной цепью спускаются по тропе.
+
+> The column breaks in the flood. Nobody counts what is left.
+ru Колонна гибнет в разливе. Никто не считает, сколько осталось.
+
+> The fort's gate shuts on the last of them.
+ru Ворота форта закрываются за последними из них.
+
+> The Mother is dead. The pack scatters into the flood.
+ru Матка мертва. Стая разбегается по разливу.
+
+> We came through the fort's gate at dusk, and I counted them.
+ru Мы вошли в ворота форта в сумерках, и я их пересчитал.
+
+> Most of them were there. I counted twice to be sure.
+ru Большинство было там. Я пересчитал дважды, чтобы убедиться.
+
+> Some of them were there. I named the others that night, on my knees.
+ru Часть была там. Остальных я в ту ночь поминал по именам, на коленях.
+
+> Few of them were there. I have their names still.
+ru Там были немногие. Я до сих пор помню их имена.
+
+> Behind us the smoke of the fields stood over the forest all night.
+ru Позади нас дым полей стоял над лесом всю ночь.
+
+> Behind us the fields stood green in the rain. The swarm fed on them all season.
+ru Позади нас поля зеленели под дождём. Рой кормился на них весь сезон.
+
+> A priest, a catechist and a handful of dragoons brought a village through the flood.
+ru Священник, катехизатор и горстка драгун провели деревню сквозь разлив.
+
+> He would not burn the poor's bread. My soldiers paid for that bread on the Tapajós for years. I would have done the same.
+ru Он не стал жечь хлеб бедняков. Мои солдаты годами платили за этот хлеб на Тапажосе. Я поступил бы так же.
+
+> He burned the poor's bread to starve the swarm. He has confessed it every year since. It was a hard thing, and he chose it.
+ru Он сжёг хлеб бедняков, чтобы уморить рой голодом. С тех пор он исповедуется в этом каждый год. Это было тяжело, и он сделал этот выбор.
+
+> That is not how it went. Tomasz brought them to the fort. Hear it again from him.
+ru Было не так. Томаш довёл их до форта. Послушайте ещё раз от него самого.
+
+> Rome, the present. The King tells it.
+ru Рим, наши дни. Рассказывает Король.
+
+> São Rafael, on the Tapajós, the wet season 2776.
+ru Сан-Рафаэл на Тапажосе, сезон дождей 2776 года.
+
+> The bell in the night.
+ru Колокол в ночи.
+
+> The relief from the river fort.
+ru Подмога из речного форта.
+
+> The fields at dusk.
+ru Поля в сумерках.
+
+> The Tapajós, the wet season 2776. You are Tomasz's mission village of São Rafael: Father Tomasz, Brother Tiago and the mission's militia.
+ru Тапажос, сезон дождей 2776 года. Вы: миссионерская деревня Томаша Сан-Рафаэл, отец Томаш, брат Тиагу и ополчение миссии.
+
+> Something hunts in the flooded forest round the village. First bring the people in from the fields to the church; then the relief rides up from the river fort, and the hamlet of Santa Luzia must be fetched.
+ru В затопленном лесу вокруг деревни кто-то охотится. Сначала приведите людей с полей в церковь; затем из речного форта прискачет подмога, и нужно будет вывести хутор Санта-Лузия.
+
+> Then lead everyone down the trail to the river fort. Men wade the flood slowly; the creatures do not.
+ru Затем ведите всех по тропе к речному форту. Люди бредут по разливу медленно; твари нет.
+
+> The Tapajós, the wet season 2776. You are the swarm in the flooded forest: a forward Mother rooted on a mud bank, her two Sires and a pack.
+ru Тапажос, сезон дождей 2776 года. Вы: рой в затопленном лесу, передовая Матка, укоренённая на илистой отмели, два её Самца и стая.
+
+> The village on the bluff has grain and people. Break its church, or catch more than half of its people before they reach the river fort down the trail.
+ru В деревне на обрыве есть зерно и люди. Разрушьте её церковь или схватите больше половины людей, прежде чем они дойдут до речного форта ниже по тропе.
+
+> The River Fort
+ru Речной форт
+
+> {at_fort} of the {people_n} people of São Rafael reached the river fort.
+ru До речного форта дошли {at_fort} из {people_n} жителей Сан-Рафаэла.
+
+> The fields and the granary were burned behind them.
+ru Поля и амбар сожгли позади них.
+
+> The fields were left standing for their return. The swarm fed on them.
+ru Поля оставили к их возвращению. Рой кормился на них.
+
+> The forward Mother on the mud bank was killed.
+ru Передовая Матка на илистой отмели убита.
+
+> Of the {people_n} people of São Rafael, {dead_p} never reached the fort.
+ru Из {people_n} жителей Сан-Рафаэла {dead_p} так и не дошли до форта.
+
+> THE FIELDS
+ru ПОЛЯ
+
+> BURN THEM
+ru СЖЕЧЬ
+
+> The swarm finds nothing to eat here: its waves come no bigger. The people come home to ashes.
+ru Рою здесь нечего есть: его волны не растут. Люди вернутся на пепелище.
+
+> LEAVE THEM
+ru ОСТАВИТЬ
+
+> The people's bread for their return. The swarm will feed on it: its waves come bigger.
+ru Хлеб людей к их возвращению. Рой будет им кормиться: его волны станут больше.
+
+> NEW: THE DRAGOON. A Musketeer on a horse: he rides fast down the trails and fires on foot. The relief brings four; the river fort's Barracks trains more beside its Horse Breeder.
+ru НОВОЕ: ДРАГУН. Мушкетёр на коне: быстро скачет по тропам и стреляет спешившись. Подмога приводит четверых; Казармы речного форта рядом с Конюшней обучают новых.
+
+> NEW: THE CAVALRY CHARGE. Drill it at a Horse Breeder: a Horseman's first blow after a gallop hits more than twice as hard on light creatures, and throws them back.
+ru НОВОЕ: КАВАЛЕРИЙСКАЯ АТАКА. Изучается в Конюшне: первый удар Всадника после галопа бьёт лёгких тварей более чем вдвое сильнее и отбрасывает их.
+
+> The forward Mother
+ru Передовая Матка
+
+> Father Tomasz at his mission of São Rafael on the Tapajós.
+ru Отец Томаш в своей миссии Сан-Рафаэл на Тапажосе.
+
+> The catechist of São Rafael, a son of the village: he teaches in his own tongue.
+ru Катехизатор Сан-Рафаэла, сын деревни: учит на родном языке.
+
+> A militiaman of the mission, armed by the Crown in 2773.
+ru Ополченец миссии, вооружённый Короной в 2773 году.
+
+> A villager of São Rafael.
+ru Житель Сан-Рафаэла.
+
+> Captain Duarte Sobral, commanding the river fort on the Tapajós.
+ru Капитан Дуарте Собрал, командир речного форта на Тапажосе.
+
+> A Brood Mother rooted on a mud bank in the flooded forest.
+ru Матка, укоренённая на илистой отмели в затопленном лесу.
+
+> Not in the flooded forest: nothing stands in the várzea's water.
+ru Не в затопленном лесу: в воде варзеи ничего не построить.
+
+> Tomasz wrote from the river fort. He brought them out of São Rafael, and asked me for nothing but a priest for the fort.
+ru Томаш написал из речного форта. Он вывел их из Сан-Рафаэла и не просил ничего, кроме священника для форта.
+
+> He left the fields standing. My soldiers paid for that bread for years. I would have done the same.
+ru Он оставил поля. Мои солдаты годами платили за этот хлеб. Я поступил бы так же.
+
+> He burned the fields behind them. He confesses it every year. It was hard, and it was his to choose.
+ru Он сжёг поля позади них. Каждый год он исповедуется в этом. Это было тяжело, и выбор был за ним.
+
+> On the Tapajós I learnt that the swarm does not hate anyone. It eats. That is worse.
+ru На Тапажосе я понял, что рой никого не ненавидит. Он ест. Это хуже.
+
+> Tiago still writes to me from the fort. He says the children have stopped looking into the water.
+ru Тиагу до сих пор пишет мне из форта. Говорит, дети перестали смотреть в воду.

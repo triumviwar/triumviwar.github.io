@@ -1,0 +1,46 @@
+# Russian for tools/i18n/11_tier3.txt (see docs/more_languages.md)
+
+> Pendulum
+ru Маятник
+
+> Netter
+ru Сетемёт
+
+> A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep low in turn, like scythes at ankle height, and every blow cuts EVERY enemy on the ground in the wide arc in front of it (never your own units), light units hardest. Slow and tough; it cannot reach flyers. Made at the Light Works once an Escapement works, and only while the Works runs on its BIG gear (the heavy torque). Costs Tension.
+ru Высокая часовая башня на длинных ногах с двумя руками, каждая из которых тяжёлая гиря с серповидным клинком: они по очереди метут низко, как косы на уровне лодыжек, и каждый удар режет ВСЕХ наземных врагов в широкой дуге перед ним (никогда ваших юнитов), лёгкие юниты сильнее всего. Медленный и крепкий; до летунов не достаёт. Делается в Лёгкой мастерской, когда работает Анкер, и только пока мастерская работает на БОЛЬШОЙ шестерне (тяжёлый крутящий момент). Стоит натяжения.
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or fight for 4 s; a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at the Light Works once an Escapement works. Costs Tension.
+ru Низкий железный барабан на четырёх коротких ногах с пружинной пушкой сверху: стреляет утяжелённой цепной СЕТЬЮ в одного врага, который затем 4 с не может двигаться и сражаться; пойманный летун на это время падает на землю, где его может бить кто угодно. Сам выбирает самого опасного врага в досягаемости, который ещё не пойман (щелчок правой кнопкой по врагу, чтобы выбрать). Долгая перезарядка, сам слаб: держите его за линией. Делается в Лёгкой мастерской, когда работает Анкер. Стоит натяжения.
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Netters and Pendulums once an Escapement works (a Pendulum only while the Works runs on its BIG gear). Must stay linked to the gear field.
+ru Казармы Заводных: длинный цех, который собирает Заводных солдат на подвесной линии, а также Прыгунов, Сетемётов и Маятников, когда работает Анкер (Маятника только пока мастерская работает на БОЛЬШОЙ шестерне). Должна оставаться подключённой к полю шестерён.
+
+> A Pendulum needs the heavy torque of the BIG gear: swap this Light Works to its big gear first.
+ru Маятнику нужен тяжёлый крутящий момент БОЛЬШОЙ шестерни: сначала переведите эту Лёгкую мастерскую на большую шестерню.
+
+> A Pendulum is being made here: it needs the big gear. Cancel it (or let it finish) before going back to the small gear.
+ru Здесь делается Маятник: ему нужна большая шестерня. Отмените его (или дождитесь готовности), прежде чем вернуться на малую шестерню.
+
+> Firing its net.
+ru Стреляет сетью.
+
+> NET in %d s (the spring cannon is winding).
+ru СЕТЬ через %d с (пружинная пушка заводится).
+
+> NET ready: it fires at the most dangerous enemy in reach that is not caught.
+ru СЕТЬ готова: стреляет в самого опасного врага в досягаемости, который ещё не пойман.
+
+> Its blade cuts every enemy in the arc in front of it (never your own units). It cannot reach flyers.
+ru Его клинок режет всех врагов в дуге перед ним (никогда ваших юнитов). До летунов не достаёт.
+
+> CAUGHT IN A NET: %d s (it cannot move or use abilities, but it can still attack)
+ru ПОЙМАН СЕТЬЮ: %d с (не может двигаться и применять способности, но может атаковать)
+
+> It is caught in a net.
+ru Он пойман сетью.
+
+> CLOCKWORK LAB, the GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh, ring to ring, back to the Clocktower's big ring, or it stops (UNLINKED); an idler cog fills a small gap between two rings. Winders crank the Cog Presses for cogs and the Mainspring for Tension. The Light Works trains the army, the Regulator adds supply, the Ratchet Turret shoots at ground and air. TIER 2: the ESCAPEMENT must mesh with the Mainspring (every Tension user must, or it shows NEEDS MAINSPRING); it unlocks the SPRINGER, which hops, shoots at ground and air and can JUMP (E, then tap a spot; up a cliff you can see only after HIGH LEAP, researched at the Escapement). THE AIR: the CLOCK AVIARY makes SWIFTS, fast flyers that peck other flyers; once TICKING OWL is researched there, a Swift's MORPH TO OWL turns it into a Ticking Owl that swoops on units and bombs buildings. TIER 3: PENDULUMS (only from a Light Works on its BIG gear, as here; a Works' gear is swapped on its card) cut every enemy in the arc in front of them; a NETTER's chain net stops one enemy for 4 s and brings a flyer down. New buildings: the ghost shows its ring turning and LINKS / NO LINK / CLASH. SANDBOX, tab CLOCK, spawns the new units. The enemy never attacks.
+ru ЗАВОДНАЯ ЛАБОРАТОРИЯ, ПОЛЕ ШЕСТЕРЁН: каждое заводное здание стоит на кольце наземных шестерён, которое должно сцепляться, кольцо к кольцу, вплоть до большого кольца Часовой башни, иначе оно останавливается (НЕ СЦЕПЛЕНО); промежуточная шестерня заполняет небольшой зазор между двумя кольцами. Ключники крутят Шестерёночные прессы ради шестерён и Заводную пружину ради натяжения. Лёгкая мастерская обучает армию, Регулятор добавляет снабжение, Храповая турель стреляет по земле и воздуху. УРОВЕНЬ 2: АНКЕР должен сцепляться с Заводной пружиной (как и каждый потребитель натяжения, иначе он показывает НУЖНА ПРУЖИНА); он открывает ПРЫГУНА, который скачет, стреляет по земле и воздуху и может ПРЫГАТЬ (E, затем коснитесь места; на видимый обрыв только после ВЫСОКОГО ПРЫЖКА, исследуемого в Анкере). ВОЗДУХ: ЧАСОВОЙ ВОЛЬЕР делает СТРИЖЕЙ, быстрых летунов, которые клюют других летунов; после исследования там ТИКАЮЩЕЙ СОВЫ команда Стрижа ПРЕВРАТИТЬ В СОВУ делает из него Тикающую сову, которая пикирует на юниты и бомбит здания. УРОВЕНЬ 3: МАЯТНИКИ (только из Лёгкой мастерской на БОЛЬШОЙ шестерне, как здесь; шестерню мастерской меняют на её карточке) режут всех врагов в дуге перед собой; цепная сеть СЕТЕМЁТА останавливает одного врага на 4 с и сбивает летуна на землю. Новые здания: призрак показывает, как вращается его кольцо, и СЦЕПКА / НЕТ СЦЕПКИ / СТОЛКНОВЕНИЕ. ПЕСОЧНИЦА, вкладка CLOCK, создаёт новые юниты. Враг никогда не атакует.
+
+> One tap: you as the Clockwork on an open test map against a computer that never attacks, with plenty of cogs, the gear field on show (the Clocktower with two Cog Presses, a Mainspring, a Light Works on its big gear, a Regulator and a Ratchet Turret meshing round it, an Escapement meshing with the Mainspring, a Clock Aviary, four Clock Soldiers, three Springers, two Pendulums, two Netters, three Swifts and a Ticking Owl) and every new experimental unit and building unlocked. Spawn anything from the SANDBOX panel. For trying the gear field and the experimental Clockwork roster.
+ru Одно касание: вы играете за Заводных на открытой тестовой карте против компьютера, который никогда не атакует, с кучей шестерён и полем шестерён напоказ (Часовая башня с двумя Шестерёночными прессами, Заводная пружина, Лёгкая мастерская на большой шестерне, Регулятор и Храповая турель, сцепленные вокруг, Анкер, сцепленный с Заводной пружиной, Часовой вольер, четыре Заводных солдата, три Прыгуна, два Маятника, два Сетемёта, три Стрижа и Тикающая сова), и все новые экспериментальные юниты и здания открыты. Создавайте что угодно с панели ПЕСОЧНИЦА. Чтобы опробовать поле шестерён и экспериментальный состав Заводных.

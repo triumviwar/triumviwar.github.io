@@ -1,0 +1,556 @@
+# Russian for tools/i18n/01_menus.txt (see docs/more_languages.md)
+
+> Where are you playing?
+ru Где вы играете?
+
+> COMPUTER
+ru КОМПЬЮТЕР
+
+> MOBILE
+ru ТЕЛЕФОН
+
+> Mouse and keyboard.\nClick, drag to select, right-click\nto command, letter hotkeys.
+ru Мышь и клавиатура.\nЩелчок, рамка для выбора, правый щелчок\nдля приказа, горячие клавиши.
+
+> Touch.\nTap, drag, pinch to zoom.\nPlayed with the phone sideways.
+ru Сенсорный экран.\nКасание, перетаскивание, щипок для масштаба.\nТелефон держится горизонтально.
+
+> You can change this later in Settings.
+ru Это можно изменить позже в настройках.
+
+> THE GAME CLOSED UNEXPECTEDLY
+ru ИГРА ЗАКРЫЛАСЬ НЕОЖИДАННО
+
+> Last time the game didn't close normally (a crash, or the phone shut it). COPY the report and paste it to the developer.
+ru В прошлый раз игра закрылась не как обычно (сбой, или её закрыл телефон). Нажмите КОПИРОВАТЬ и отправьте отчёт разработчику.
+
+> Your match was autosaved: CONTINUE is on the menu.
+ru Ваш матч сохранён автоматически: в меню есть ПРОДОЛЖИТЬ.
+
+> COPY REPORT
+ru КОПИРОВАТЬ ОТЧЁТ
+
+> COPIED!
+ru СКОПИРОВАНО!
+
+> COPY
+ru КОПИРОВАТЬ
+
+> MENU
+ru МЕНЮ
+
+> CONTINUE  (%s, %d:%02d)
+ru ПРОДОЛЖИТЬ  (%s, %d:%02d)
+
+> Crown
+ru Корона
+
+> Brood
+ru Выводок
+
+> Clockwork
+ru Заводные
+
+> Random
+ru Случайно
+
+> Fits map
+ru По карте
+
+>  vs 
+ru  против 
+
+> EDITOR
+ru РЕДАКТОР
+
+> HOW TO PLAY
+ru КАК ИГРАТЬ
+
+> SKIRMISH
+ru СХВАТКА
+
+> SETTINGS
+ru НАСТРОЙКИ
+
+> MATCH LOGS
+ru ЖУРНАЛЫ МАТЧЕЙ
+
+> playing on computer
+ru игра на компьютере
+
+> playing on mobile
+ru игра на телефоне
+
+> COPY puts a match's log on the clipboard, ready to paste.
+ru КОПИРОВАТЬ помещает журнал матча в буфер обмена, его можно сразу вставить.
+
+> No logs yet: play a match.
+ru Журналов пока нет: сыграйте матч.
+
+> Unfinished or closed match
+ru Незаконченный или закрытый матч
+
+> BACK
+ru НАЗАД
+
+> SANDBOX
+ru ПЕСОЧНИЦА
+
+> Set up any match, then spawn any unit or building for any player, hand out resources, lift the fog, take control of any side, switch AIs off and speed up time.
+ru Настройте любой матч, затем создавайте любые юниты и здания любому игроку, раздавайте ресурсы, снимайте туман войны, управляйте любой стороной, отключайте компьютер и ускоряйте время.
+
+> MAP EDITOR
+ru РЕДАКТОР КАРТ
+
+> Maps of any size, 1v1 to 4v4: paint high ground, ramps, water or lava, fords, trees and rocks in any biome, place decorations and start and hall spots with their teams, mirror it all for fairness, CHECK it, then save and play it in Skirmish.
+ru Карты любого размера, от 1 на 1 до 4 на 4: рисуйте возвышенности, склоны, воду или лаву, броды, деревья и скалы в любом биоме, расставляйте украшения, места старта и главных зданий с их командами, отразите всё для честности, нажмите ПРОВЕРИТЬ, затем сохраните и играйте в режиме «Схватка».
+
+> LANGUAGE
+ru ЯЗЫК
+
+> MUSIC
+ru МУЗЫКА
+
+> MUSIC LEVEL
+ru ГРОМКОСТЬ МУЗЫКИ
+
+> SOUND
+ru ЗВУК
+
+> SOUND LEVEL
+ru ГРОМКОСТЬ ЗВУКА
+
+> AMBIENCE
+ru ФОН
+
+> AMBIENCE LEVEL
+ru ГРОМКОСТЬ ФОНА
+
+> MINIMAP SOLIDITY
+ru НЕПРОЗРАЧНОСТЬ МИНИКАРТЫ
+
+> MUSIC PLAYER
+ru МУЗЫКАЛЬНЫЙ ПЛЕЕР
+
+> PATCH NOTES
+ru СПИСОК ИЗМЕНЕНИЙ
+
+> ANIMATION VIEWER
+ru ПРОСМОТР АНИМАЦИЙ
+
+> INTERFACE LAYOUT & HOTKEYS
+ru ИНТЕРФЕЙС И ГОРЯЧИЕ КЛАВИШИ
+
+> PLAYING ON: %s
+ru ИГРА НА: %s
+
+> IN-GAME INTERFACE SIZE
+ru РАЗМЕР ИНТЕРФЕЙСА В ИГРЕ
+
+> AUTO (%d%%)
+ru АВТО (%d%%)
+
+> FULL SCREEN
+ru ВО ВЕСЬ ЭКРАН
+
+> ON
+ru ВКЛ
+
+> OFF
+ru ВЫКЛ
+
+> COMMAND KEYS
+ru КЛАВИШИ КОМАНД
+
+> GRID (QWER/ASDF/ZXCV)
+ru СЕТКА (QWER/ASDF/ZXCV)
+
+> BY NAME
+ru ПО НАЗВАНИЮ
+
+> TOOLTIPS
+ru ПОДСКАЗКИ
+
+> BUILD GRID
+ru СЕТКА СТРОЙКИ
+
+> ONE-FINGER DRAG
+ru ПЕРЕТАСКИВАНИЕ ОДНИМ ПАЛЬЦЕМ
+
+> BOX-SELECTS
+ru ВЫДЕЛЯЕТ РАМКОЙ
+
+> MOVES THE VIEW
+ru ДВИГАЕТ ОБЗОР
+
+> VERSION %s%s
+ru ВЕРСИЯ %s%s
+
+>   (THIS VERSION)
+ru   (ЭТА ВЕРСИЯ)
+
+> IN A MATCH PLAY
+ru В МАТЧЕ ИГРАЕТ
+
+> YOUR FACTION + A LITTLE OF THE ENEMY
+ru ВАША ФРАКЦИЯ + НЕМНОГО ВРАГА
+
+> YOUR FACTION ONLY
+ru ТОЛЬКО ВАША ФРАКЦИЯ
+
+> EVERYTHING, SHUFFLED
+ru ВСЁ ВПЕРЕМЕШКУ
+
+> ONLY THE TICKED PIECES
+ru ТОЛЬКО ОТМЕЧЕННОЕ
+
+> Now playing: 
+ru Сейчас играет: 
+
+> Tap a piece to listen.
+ru Нажмите на композицию, чтобы послушать.
+
+> THE CROWN
+ru КОРОНА
+
+> THE BROOD
+ru ВЫВОДОК
+
+> THE CLOCKWORK
+ru ЗАВОДНЫЕ
+
+> OVERTURES
+ru УВЕРТЮРЫ
+
+> PLAY
+ru ИГРАТЬ
+
+> PAUSE
+ru ПАУЗА
+
+> Battle
+ru Битва
+
+> Main menu
+ru Главное меню
+
+> Calm
+ru Затишье
+
+> BASICS
+ru ОСНОВЫ
+
+> CROWN
+ru КОРОНА
+
+> BROOD
+ru ВЫВОДОК
+
+> CLOCKWORK
+ru ЗАВОДНЫЕ
+
+> CONTROLS
+ru УПРАВЛЕНИЕ
+
+> PLAYER
+ru ИГРОК
+
+> FACTION
+ru ФРАКЦИЯ
+
+> COLOUR
+ru ЦВЕТ
+
+> PLAN
+ru ПЛАН
+
+> TEAM
+ru КОМАНДА
+
+> TEAM %d
+ru КОМАНДА %d
+
+> +  ADD PLAYER
+ru +  ДОБАВИТЬ ИГРОКА
+
+> Same TEAM number = allies.  BRUTAL AI cheats (+50% income) and never lets up.
+ru Одинаковый номер КОМАНДЫ = союзники.  БЕСПОЩАДНЫЙ компьютер жульничает (+50% дохода) и не даёт передышки.
+
+> No YOU in the match: the computer plays every side and you watch.
+ru ВАС нет в матче: компьютер играет за все стороны, а вы смотрите.
+
+> MAP
+ru КАРТА
+
+> - YOUR OWN MAPS -
+ru - ВАШИ КАРТЫ -
+
+> START
+ru СТАРТ
+
+> WATCH
+ru СМОТРЕТЬ
+
+> YOU
+ru ВЫ
+
+> EASY AI
+ru ЛЁГКИЙ ИИ
+
+> NORMAL AI
+ru СРЕДНИЙ ИИ
+
+> HARD AI
+ru СЛОЖНЫЙ ИИ
+
+> BRUTAL AI
+ru БЕСПОЩАДНЫЙ ИИ
+
+> RANDOM
+ru СЛУЧАЙНО
+
+> RANDOM PLAN
+ru СЛУЧАЙНЫЙ ПЛАН
+
+> How this computer player plays. Air rush and Extreme rush are Brood only (others play Balanced).
+ru Как играет этот компьютер. Воздушный раш и Крайний раш только для Выводка (остальные играют сбалансированно).
+
+> Balanced
+ru Сбалансированный
+
+> Rush
+ru Раш
+
+> Economy
+ru Экономика
+
+> Timing attack
+ru Тайминг
+
+> Air rush
+ru Воздушный раш
+
+> Extreme rush
+ru Крайний раш
+
+> Blue
+ru Синий
+
+> Red
+ru Красный
+
+> Green
+ru Зелёный
+
+> Yellow
+ru Жёлтый
+
+> Purple
+ru Фиолетовый
+
+> Orange
+ru Оранжевый
+
+> Teal
+ru Бирюзовый
+
+> Pink
+ru Розовый
+
+> One of %d maps that hold %d players, picked when the match starts.
+ru Одна из карт (всего %d) на %d игроков, выбирается при старте матча.
+
+> The only map that holds %d players: %s.
+ru Единственная карта на %d игроков: %s.
+
+> Your map: %s, %dx%d, %d start spots.  %s.  %s
+ru Ваша карта: %s, %dx%d, мест старта: %d.  %s.  %s
+
+> Passed the editor's CHECK.
+ru Прошла ПРОВЕРКУ редактора.
+
+> Not checked, or CHECK found problems.
+ru Не проверена, или ПРОВЕРКА нашла проблемы.
+
+> %s, %dx%d, up to %d players. %s  %s.
+ru %s, %dx%d, игроков до %d. %s  %s.
+
+> Open ground around a central hill.
+ru Открытая местность вокруг центрального холма.
+
+> Main bases on high ground, one ramp down.
+ru Главные базы на возвышенности, один склон вниз.
+
+> Rivers you can only cross at the fords.
+ru Реки, которые можно перейти только вброд.
+
+>   84x60, up to 4 players.  
+ru   84x60, до 4 игроков.  
+
+> Grass
+ru Луга
+
+> Autumn
+ru Осень
+
+> Desert
+ru Пустыня
+
+> Snow
+ru Снег
+
+> Volcanic
+ru Вулкан
+
+> Marsh
+ru Болото
+
+> Heath
+ru Пустошь
+
+> Jungle
+ru Джунгли
+
+> Canyon
+ru Каньон
+
+> Tundra
+ru Тундра
+
+> Ashland
+ru Пепелище
+
+> Pinewood
+ru Сосновый бор
+
+> Steppe
+ru Степь
+
+> Coast
+ru Побережье
+
+> Oldkingdom
+ru Древнее царство
+
+> Bog
+ru Трясина
+
+> Glowwood
+ru Светящийся лес
+
+> Fall
+ru Листопад
+
+> Badlands
+ru Бесплодные земли
+
+> Várzea
+ru Варзеа
+
+> Highlands
+ru Нагорье
+
+> Sertão
+ru Сертан
+
+> This map has %d start spots.
+ru Мест старта на этой карте: %d.
+
+> No map in this pool holds %d players.
+ru В этом наборе нет карт на %d игроков.
+
+> %s holds %d players.
+ru %s вмещает игроков: %d.
+
+> Everyone is on one team.
+ru Все в одной команде.
+
+> Random 1v1 maps
+ru Случайные карты 1 на 1
+
+> Random 2v2 maps
+ru Случайные карты 2 на 2
+
+> Random 1v1+2v2 maps
+ru Случайные карты 1 на 1 и 2 на 2
+
+> Random 3v3 maps
+ru Случайные карты 3 на 3
+
+> Random 1v1+2v2+3v3 maps
+ru Случайные карты 1 на 1, 2 на 2, 3 на 3
+
+> Random 4v4 maps
+ru Случайные карты 4 на 4
+
+> Random all maps
+ru Все карты случайно
+
+> %s (your map, %s, %dx%d)
+ru %s (ваша карта, %s, %dx%d)
+
+> Turn your phone sideways
+ru Поверните телефон горизонтально
+
+> This game plays in landscape.
+ru Эта игра идёт в альбомной ориентации.
+
+> Press F11 to go full screen, and F11 again to leave it
+ru Нажмите F11 для полноэкранного режима и F11 ещё раз, чтобы выйти
+
+> BATTLE REPORT
+ru ОТЧЁТ О БИТВЕ
+
+> SAME DELAY FOR BOTH PLAYERS: ON
+ru ОДНА ЗАДЕРЖКА ДЛЯ ОБОИХ: ВКЛ
+
+> SAME DELAY FOR BOTH PLAYERS: OFF
+ru ОДНА ЗАДЕРЖКА ДЛЯ ОБОИХ: ВЫКЛ
+
+> On: the host's own orders wait as long as the friend's take to arrive over the internet, so neither side reacts faster.
+ru Вкл: приказы хоста ждут столько же, сколько приказы друга идут через интернет, и никто не реагирует быстрее.
+
+> Ping to your friend: %d ms
+ru Пинг до друга: %d мс
+
+> Ping to the host: %d ms
+ru Пинг до хоста: %d мс
+
+> No answer from the host yet. Check the room code, and that the host's room is still open. Still trying...
+ru Хост пока не отвечает. Проверьте код комнаты и что комната хоста ещё открыта. Пробуем дальше...
+
+> PLAY ONLY THE TICKED PIECES:
+ru ИГРАТЬ ТОЛЬКО ОТМЕЧЕННОЕ:
+
+> Every ElevenLabs piece and the best of the rest
+ru Все композиции ElevenLabs и лучшие из остальных
+
+> Every piece
+ru Все композиции
+
+> Untick everything, then tick the pieces you want
+ru Снимите все отметки, затем отметьте нужные композиции
+
+> RECOMMENDED
+ru РЕКОМЕНДУЕМОЕ
+
+> MAIN MENU PICTURE
+ru КАРТИНА ГЛАВНОГО МЕНЮ
+
+> %d of %d campaign pictures seen
+ru Увидено картин кампании: %d из %d
+
+> Pick the picture behind the main menu. Pictures from the campaign open as you see them in its missions.
+ru Выберите картину для главного меню. Картины кампании открываются, когда вы видите их в миссиях.
+
+> PLAY THE CAMPAIGN
+ru ИГРАТЬ КАМПАНИЮ
+
+> A NEW ONE EACH TIME THE GAME STARTS
+ru НОВАЯ ПРИ КАЖДОМ ЗАПУСКЕ
+
+> Play the campaign to see this picture.
+ru Пройдите кампанию, чтобы увидеть эту картину.
+
+> DEFAULT
+ru ПО УМОЛЧАНИЮ

@@ -1,0 +1,19 @@
+# Russian for tools/i18n/77_playtest_tutorial_editor.txt (see docs/more_languages.md)
+
+> Not saved. Press BACK again to leave without saving.
+ru Не сохранено. Нажмите НАЗАД ещё раз, чтобы выйти без сохранения.
+
+> Not saved. Press NEW again to start another map anyway.
+ru Не сохранено. Нажмите НОВАЯ ещё раз, чтобы всё равно начать другую карту.
+
+> Not saved. Press LOAD again to open another map anyway.
+ru Не сохранено. Нажмите ЗАГРУЗИТЬ ещё раз, чтобы всё равно открыть другую карту.
+
+> Press SURE? to delete "%s" for good.
+ru Нажмите ТОЧНО?, чтобы удалить «%s» навсегда.
+
+> There is already a map called "%s". Press again to replace it.
+ru Карта «%s» уже есть. Нажмите ещё раз, чтобы заменить её.
+
+> Start %d: team %s. Every start is on one team now: give one of them another team.
+ru Старт %d: команда %s. Все старты сейчас в одной команде: дайте одному из них другую команду.

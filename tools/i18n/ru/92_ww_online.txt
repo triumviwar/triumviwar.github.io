@@ -1,0 +1,160 @@
+# Russian for tools/i18n/92_ww_online.txt (see docs/more_languages.md)
+
+> WORLD WAR ONLINE
+ru МИРОВАЯ ВОЙНА ПО СЕТИ
+
+> Play one world war with friends on other devices, each of you a side. One of you hosts: the war is kept on the host's device and goes on when you meet again. The others join with the room's code. Turns go one side after another; you watch the others' marches on your own map.
+ru Одна мировая война с друзьями на других устройствах, у каждого своя сторона. Один из вас создаёт её: война хранится на его устройстве и продолжается, когда вы снова собираетесь. Остальные входят по коду комнаты. Ходы идут по очереди; походы других вы видите на своей карте.
+
+> Your name (your friends see it)
+ru Ваше имя (его видят друзья)
+
+> HOST A WAR
+ru СОЗДАТЬ ВОЙНУ
+
+> A PERSON
+ru ЧЕЛОВЕК
+
+> a person
+ru человек
+
+> YOUR SIDE
+ru ВАША СТОРОНА
+
+> A PERSON is a friend's side (or yours): two or three people. The others are computers, played on the host's device.
+ru ЧЕЛОВЕК: сторона друга (или ваша), два или три человека. Остальные стороны играет компьютер на устройстве создателя.
+
+> HOST THIS WAR
+ru СОЗДАТЬ ЭТУ ВОЙНУ
+
+> An online war needs at least two people: make a second side A PERSON.
+ru Для сетевой войны нужны минимум два человека: сделайте вторую сторону ЧЕЛОВЕКОМ.
+
+> JOIN A FRIEND'S WAR
+ru ВОЙТИ В ВОЙНУ ДРУГА
+
+> Type the code your friend gave you.
+ru Введите код, который дал вам друг.
+
+> YOUR ONLINE WARS (you host them)
+ru ВАШИ СЕТЕВЫЕ ВОЙНЫ (вы их создатель)
+
+> HOST AGAIN
+ru СОЗДАТЬ СНОВА
+
+> THE WAR'S ROOM
+ru КОМНАТА ВОЙНЫ
+
+> ROOM CODE: %s
+ru КОД КОМНАТЫ: %s
+
+> A war hosted before: %s, season %d. Each friend sits at their old side by their name.
+ru Ранее созданная война: %s, сезон %d. Каждый друг занимает свою прежнюю сторону по имени.
+
+> a friend
+ru друг
+
+> %s (not here yet)
+ru %s (ещё не здесь)
+
+> waiting for a player
+ru ждём игрока
+
+> TAKE THIS SIDE
+ru ЗАНЯТЬ СТОРОНУ
+
+> GO ON WITH THE WAR
+ru ПРОДОЛЖИТЬ ВОЙНУ
+
+> Waiting for every person's side to have its player. Tell your friends the code.
+ru Ждём, пока у каждой стороны людей будет свой игрок. Сообщите друзьям код.
+
+> Not everyone is back yet. You may go on: an absent friend's side waits for them on its turn.
+ru Ещё не все вернулись. Можно продолжать: сторона отсутствующего друга ждёт его на своём ходу.
+
+> The host starts the war. Keep this page open.
+ru Войну начинает создатель. Не закрывайте эту страницу.
+
+> Every person's side needs its player first.
+ru Сначала у каждой стороны людей должен быть свой игрок.
+
+> Opening the room...
+ru Открываем комнату...
+
+> Joining the room...
+ru Входим в комнату...
+
+> Room %s is open. Tell your friends the code.
+ru Комната %s открыта. Сообщите друзьям код.
+
+> %s left the room.
+ru %s покидает комнату.
+
+> %s joined.
+ru %s входит.
+
+> In the room. The host starts the war.
+ru Вы в комнате. Войну начинает создатель.
+
+> In the room. Pick a free side.
+ru Вы в комнате. Выберите свободную сторону.
+
+> That side is taken.
+ru Эта сторона занята.
+
+> Wait: the host is in a battle.
+ru Подождите: создатель в битве.
+
+> Not your turn now.
+ru Сейчас не ваш ход.
+
+> %s is played by the computer from now on.
+ru Сторону %s теперь играет компьютер.
+
+> The battle is over. The host carries the result onto the world map.
+ru Битва окончена. Создатель переносит итог на карту мира.
+
+> The battle of %s is being fought (%s against %s). The war waits for its end.
+ru Идёт битва за %s (%s против %s). Война ждёт её окончания.
+
+> the free militia
+ru вольное ополчение
+
+> Waiting for %s to answer the battle question.
+ru Ждём, пока %s ответит на вопрос о битве.
+
+> %s is playing their turn. Watch the map.
+ru Ходит %s. Следите за картой.
+
+> %s has left the room. Their side waits for them.
+ru %s покидает комнату. Его сторона ждёт его.
+
+> Leave the war? Your side waits for you: join the host's room again with its code to go on.
+ru Покинуть войну? Ваша сторона будет ждать: войдите в комнату создателя снова по её коду, чтобы продолжить.
+
+> Save the war and close its room? Your friends go back to their menus; host it again later from ONLINE and they join with the new code.
+ru Сохранить войну и закрыть комнату? Друзья вернутся в свои меню; создайте её позже через ПО СЕТИ, и они войдут по новому коду.
+
+> %s IS AWAY
+ru %s ОТСУТСТВУЕТ
+
+> It is their turn, but they are not in the room. The war waits for them: tell them the room's code (%s) to come back.
+ru Сейчас его ход, но его нет в комнате. Война ждёт: сообщите ему код комнаты (%s), чтобы он вернулся.
+
+> Or the computer plays their side from now on (Normal).
+ru Или пусть его сторону дальше играет компьютер (Средний).
+
+> HAND TO THE COMPUTER
+ru ОТДАТЬ КОМПЬЮТЕРУ
+
+> To the battlefield: the battle of %s starts when both players are there.
+ru На поле боя: битва за %s начнётся, когда оба игрока будут на месте.
+
+> THE WAR'S ROOM CLOSED
+ru КОМНАТА ВОЙНЫ ЗАКРЫТА
+
+> The war is kept on the host's device. When the host opens its room again, join with the new code: you sit at your side again.
+ru Война хранится на устройстве создателя. Когда он снова откроет комнату, войдите по новому коду: вы снова займёте свою сторону.
+
+> The world war with friends on other devices: host a war and tell them its code, or join a friend's.
+ru Мировая война с друзьями на других устройствах: создайте войну и сообщите им код или войдите в войну друга.

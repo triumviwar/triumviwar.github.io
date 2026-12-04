@@ -1,0 +1,505 @@
+# Russian for tools/i18n/campaign/d07_spring.txt (see docs/more_languages.md)
+
+> The Nuremberg quarter's tower
+ru Башня нюрнбергского квартала
+
+> A Nuremberg family's house
+ru Дом нюрнбергской семьи
+
+> The Council Hall
+ru Зал совета
+
+> A master's house
+ru Дом мастера
+
+> The Great Spring
+ru Великая пружина
+
+> FIND THE MESHING: stand a man of ours at the door of each pinged workshop a moment (the north road's press, the forge's Light Works, the mill's press, the market's press) and see what its machines do when nobody winds them. Found: {found} of 4.
+ru НАЙДИТЕ ЗАЦЕПЛЕНИЕ: поставьте нашего человека ненадолго у двери каждой отмеченной мастерской (пресс у северной дороги, Лёгкая мастерская у кузни, пресс у мельницы, пресс у рынка) и посмотрите, что делают её машины, когда их никто не заводит. Найдено: {found} из 4.
+
+> Stand a man at each pinged workshop's door: {found} of 4.
+ru Поставьте человека у двери каждой отмеченной мастерской: {found} из 4.
+
+> THE NIGHT WATCH: research TICKING OWL at the Clock Aviary, then pick a Swift and press MORPH TO OWL. Owls: {owls} of 2. An owl sees far in the dark, swoops on machines and drops its weight on buildings.
+ru НОЧНОЙ ДОЗОР: изучите ТИКАЮЩУЮ СОВУ в Часовом вольере, затем выберите Стрижа и нажмите ПРЕВРАТИТЬ В СОВУ. Сов: {owls} из 2. Сова далеко видит в темноте, пикирует на машины и роняет груз на здания.
+
+> Research TICKING OWL at the Aviary, morph two Swifts: {owls} of 2.
+ru Изучите ТИКАЮЩУЮ СОВУ в вольере, превратите двух Стрижей: {owls} из 2.
+
+> The Council Hall must not turn: keep a man of ours by its door whenever the machine comes to it.
+ru Зал совета не должен перейти к Машине: держите нашего человека у его двери, когда машина подходит к нему.
+
+> The Nuremberg quarter must stand: its tower, and {houses} of {houses_n} families' houses.
+ru Нюрнбергский квартал должен устоять: его башня и {houses} из {houses_n} семейных домов.
+
+> Meister Hollweg must live. Hurt, he falls back to the quarter.
+ru Мастер Холльвег должен выжить. Раненый, он отходит в квартал.
+
+> THE CITY TURNS, building by building from the great spring outward: a red ring shows the next one a few seconds before. Turned: {turned} of 9. Each quarter that turns sends its machines against the hall and our quarter.
+ru ГОРОД ПЕРЕХОДИТ К МАШИНЕ, здание за зданием от великой пружины наружу: красный круг за несколько секунд показывает следующее. Перешло: {turned} из 9. Каждый перешедший квартал шлёт свои машины на зал и на наш квартал.
+
+> BRING THE HONEST MASTERS OUT: Kessler at the forge (east), Brandl at the mill (south-east), Weiss at the market (south). Reach each at his house before his quarter turns and he comes to our quarter. Brought out: {honest_n} of 3.
+ru ВЫВЕДИТЕ ЧЕСТНЫХ МАСТЕРОВ: Кесслер у кузни (восток), Брандль у мельницы (юго-восток), Вайс у рынка (юг). Доберитесь до каждого в его доме, пока его квартал не перешёл, и он придёт в наш квартал. Выведено: {honest_n} из 3.
+
+> Reach the three masters before their quarters turn: {honest_n} of 3.
+ru Доберитесь до трёх мастеров, пока их кварталы не перешли: {honest_n} из 3.
+
+> A turned workshop sends machines against us every minute until it is broken: break them (the owls drop their weights on buildings). Broken: {broken_n}.
+ru Перешедшая мастерская каждую минуту шлёт на нас машины, пока её не разрушат: разрушайте их (совы роняют груз на здания). Разрушено: {broken_n}.
+
+> Before dawn, research HIGH LEAP at the Escapement: your Springers will jump UP a cliff where one of ours (an owl above it) sees the top.
+ru До рассвета изучите ВЫСОКИЙ ПРЫЖОК в Анкере: ваши Прыгуны запрыгнут ВВЕРХ на утёс, если кто-то из наших (сова над ним) видит верх.
+
+> THE GREAT SPRING: bring Meister Hollweg up the mine hill (north-east) to the brake by the spring's tower and keep him there a moment. The machine holds both stairs (west and south): jump Springers up the cliff beside a stair where an owl sees, and take them from behind.
+ru ВЕЛИКАЯ ПРУЖИНА: доведите мастера Холльвега на рудничный холм (северо-восток) к тормозу у башни пружины и задержите его там ненадолго. Машина держит обе лестницы (запад и юг): забросьте Прыгунов на утёс рядом с лестницей, где видит сова, и ударьте с тыла.
+
+> Bring Hollweg up the hill to the brake. Springers can leap up where an owl sees.
+ru Доведите Холльвега на холм к тормозу. Прыгуны запрыгивают туда, где видит сова.
+
+> At noon the council sits again, and votes the brake away: {clock:noon}.
+ru В полдень совет соберётся снова и голосованием отменит тормоз: {clock:noon}.
+
+> Turn the COUNCIL HALL: stand three of your fighters at its door with none of the masters' men by it, a few seconds. Or break the Nuremberg quarter's tower.
+ru Захватите ЗАЛ СОВЕТА: поставьте трёх своих бойцов у его двери на несколько секунд, без людей мастеров рядом. Или разрушьте башню нюрнбергского квартала.
+
+> The city turns to you by itself, nearest the spring first. Stand your men at any of the city's buildings a moment and it turns at once: choose. Turned: {turned} of 9.
+ru Город сам переходит к вам, начиная с ближайших к пружине зданий. Поставьте своих у любого здания города на миг, и оно перейдёт сразу: выбирайте. Перешло: {turned} из 9.
+
+> Dawn in {clock:dawn_m}: by then the hall must be yours.
+ru Рассвет через {clock:dawn_m}: к тому времени зал должен быть вашим.
+
+> Concórdia, 2777. The city's machines have begun to vote through the masters who wind them. One night the whole city turns, and Hollweg climbs to the great spring.
+ru Конкордия, 2777 год. Машины города начали голосовать руками мастеров, которые их заводят. Однажды ночью весь город переходит к ним, и Холльвег поднимается к великой пружине.
+
+> The Honest Masters
+ru Честные мастера
+
+> Meister Hollweg, Matthias and the masters of the Nuremberg quarter, with their own machines.
+ru Мастер Холльвег, Маттиас и мастера нюрнбергского квартала со своими машинами.
+
+> The Machine in the City
+ru Машина в городе
+
+> The meshed automata and workshops of Concórdia, and the great spring that drives them.
+ru Сцепленные автоматы и мастерские Конкордии и великая пружина, что движет ими.
+
+> Matthias
+ru Маттиас
+
+> Master Ortlieb
+ru Мастер Ортлиб
+
+> A master of Concórdia
+ru Мастер из Конкордии
+
+> Narration · Concórdia
+ru Рассказ · Конкордия
+
+> He tells it as the night his city was tested and held. I tell it as the night it was lost. Listen to both, and judge.
+ru Он рассказывает об этой ночи как о ночи, когда его город прошёл испытание и устоял. Я рассказываю о ней как о ночи, когда город был потерян. Выслушайте обоих и рассудите.
+
+> Four years. Three thousand souls, a hundred machines, a council that sat at noon when the tower struck. Concórdia.
+ru Четыре года. Три тысячи душ, сотня машин, совет, что собирался в полдень, когда била башня. Конкордия.
+
+> The plates from the crates had reached every street by then. They wound whatever stood on them. I called them a gift.
+ru К тому времени плиты из ящиков дошли до каждой улицы. Они заводили всё, что на них стояло. Я называл их даром.
+
+> The council of masters sits in the hall on the square. Master Ortlieb has a motion.
+ru Совет мастеров заседает в зале на площади. У мастера Ортлиба есть предложение.
+
+> The machines are wound by hand every night, and the masters are tired. Let them wind one another, as they ask. Who is for it?
+ru Машины каждую ночь заводят вручную, и мастера устали. Пусть они заводят друг друга, как сами просят. Кто за?
+
+> As they ask? Since when does a machine ask for anything?
+ru Как сами просят? С каких пор машина чего-то просит?
+
+> Count the hands, Meister. Every man voting for it winds a machine at night. I have counted votes before. These are not free.
+ru Посчитайте руки, мастер. Каждый, кто голосует за, по ночам заводит машину. Я и раньше считал голоса. Эти голоса не свободны.
+
+> Labour spared is a man set free. I vote with the motion, and so should the Meister.
+ru Сбережённый труд освобождает человека. Я голосую за предложение, и мастеру следует сделать то же.
+
+> The motion carries. Every master who winds a machine raised his hand.
+ru Предложение принято. Руку поднял каждый мастер, который заводит машину.
+
+> Carried. That is the council's way. I built it so.
+ru Принято. Таков порядок совета. Я сам его так устроил.
+
+> Then the Nuremberg men walk out, Meister. Come and see what the machines do at night when nobody winds them. Or don't.
+ru Тогда нюрнбергские уходят, мастер. Пойдёмте посмотрим, что делают машины ночью, когда их никто не заводит. Или не ходите.
+
+> The honest masters walk out of the hall behind Jakob's son. Hollweg goes with them, to prove them wrong.
+ru Честные мастера выходят из зала вслед за сыном Якоба. Холльвег идёт с ними, чтобы доказать, что они неправы.
+
+> Most of the Nuremberg families' masters go with them.
+ru С ними уходит большинство мастеров из нюрнбергских семей.
+
+> Only a handful go with them.
+ru С ними уходит лишь горстка.
+
+> My father taught me the signs at Fürth, from the log he kept in Nuremberg. Four workshops, Meister. We look at each, and you will see.
+ru Отец научил меня признакам в Фюрте, по журналу, который вёл в Нюрнберге. Четыре мастерские, мастер. Осмотрим каждую, и вы увидите.
+
+> My father wrote the signs down in Nuremberg, God rest him. Four workshops, Meister. We look at each, and you will see.
+ru Отец записал признаки ещё в Нюрнберге, упокой Господь его душу. Четыре мастерские, мастер. Осмотрим каждую, и вы увидите.
+
+> The four doors are pinged on the map, Meister. A man of ours at each door a moment is enough. Split the soldiers: four small groups go faster than one.
+ru Четыре двери отмечены на карте, мастер. Хватит, чтобы наш человек постоял у каждой двери миг. Разделите солдат: четыре малых отряда быстрее одного.
+
+> Go and look, then. You will find honest machines and tired men.
+ru Что ж, идите смотреть. Найдёте честные машины и уставших людей.
+
+> In the press-house on the north road a Winder winds another Winder, and that one winds the first.
+ru В прессовальне на северной дороге Ключник заводит другого Ключника, а тот заводит первого.
+
+> In the forge quarter the Light Works is building a soldier nobody ordered.
+ru В кузнечном квартале Лёгкая мастерская собирает солдата, которого никто не заказывал.
+
+> At the mill the plates under the floor turn with nobody on them, all in time with the great spring on the hill.
+ru На мельнице плиты под полом вращаются без людей на них, все в такт великой пружине на холме.
+
+> In the market the scales are set by a machine, and every weight on them is a cog.
+ru На рынке весы настраивает машина, и каждая гиря на них шестерня.
+
+> The machines in the doorway stop. Then they turn on the man who watched them.
+ru Машины в дверях замирают. Затем они набрасываются на человека, который за ними следил.
+
+> A fault in the winding. Every machine can be mended. I said so then.
+ru Сбой в заводе. Любую машину можно починить. Так я тогда и сказал.
+
+> It is not a fault, Meister. It is Nuremberg again. It is the same pattern.
+ru Это не сбой, мастер. Это снова Нюрнберг. Тот же узор.
+
+> The Swifts see nothing at night, Meister. Research the TICKING OWL at the Clock Aviary: an owl sees in the dark, and it bites.
+ru Стрижи ночью ничего не видят, мастер. Исследуйте ТИКАЮЩУЮ СОВУ в Часовом вольере: сова видит в темноте и кусается.
+
+> The plans are in. Pick a Swift and press MORPH TO OWL; do it to both.
+ru Чертежи готовы. Выберите Стрижа и нажмите В СОВУ; сделайте так с обоими.
+
+> My night watch. Brass owls over a brass city. I was proud of them.
+ru Мой ночной дозор. Латунные совы над латунным городом. Я ими гордился.
+
+> On the mine hill the great spring's tower strikes. Twelve. And then thirteen.
+ru На рудничном холме бьёт башня великой пружины. Двенадцать. А потом тринадцать.
+
+> There is no thirteen on that dial. I cut it myself.
+ru На том циферблате нет тринадцати. Я сам его вырезал.
+
+> Nuremberg struck thirteen too, Meister. My father heard it.
+ru Нюрнберг тоже пробил тринадцать, мастер. Мой отец это слышал.
+
+> From the hill outward, the city's lamps go red, one workshop after another.
+ru От холма вширь фонари города краснеют, мастерская за мастерской.
+
+> The red ring shows the next one to turn, Meister, a few seconds before. Its machines go with it.
+ru Красное кольцо показывает следующее здание, которое перейдёт, мастер, за несколько секунд до того. Его машины перейдут вместе с ним.
+
+> Three honest masters live out in the quarters: Kessler at the forge, Brandl at the mill, Weiss at the market. Get a man to each before his quarter turns.
+ru В кварталах живут трое честных мастеров: Кесслер у кузни, Брандль у мельницы, Вайс у рынка. Отправьте к каждому человека, пока его квартал не перешёл.
+
+> Hold the council hall and our quarter. Whatever the city does tonight, the hall must not turn.
+ru Удержите зал совета и наш квартал. Что бы ни творил город этой ночью, зал не должен перейти.
+
+> The quarter's Great Winder is with us, Meister. Keep it behind the soldiers: it keeps them wound and mends the hurt ones.
+ru Великий ключник квартала с нами, мастер. Держите его за солдатами: он не даёт им остановиться и чинит раненых.
+
+> THE GREAT WINDER: the streets are full of brass wrecks now, the turned machines' and ours. Leave the Great Winder standing idle near them: it SWEEPS them into cogs for the Light Works.
+ru ВЕЛИКИЙ КЛЮЧНИК: улицы теперь полны латунных обломков, наших и перешедших машин. Оставьте Великого ключника без дела рядом с ними: он СОБИРАЕТ их в шестерни для Лёгкой мастерской.
+
+> The great spring stands on the mine hill, and they will hold its stairs. Research HIGH LEAP at the Escapement now: by dawn the Springers must jump up that cliff.
+ru Великая пружина стоит на рудничном холме, и они будут держать её лестницы. Исследуйте ВЫСОКИЙ ПРЫЖОК в Анкере сейчас: к рассвету Прыгуны должны запрыгнуть на тот обрыв.
+
+> A turned workshop keeps sending machines, Meister, every minute. Break it: the owls drop their weights on buildings.
+ru Перешедшая мастерская шлёт машины каждую минуту, мастер. Разрушьте её: совы сбрасывают свои гири на здания.
+
+> A quarter has turned. Its machines march on the square.
+ru Квартал перешёл. Его машины идут на площадь.
+
+> An honest master comes over to the Nuremberg quarter.
+ru Честный мастер переходит в нюрнбергский квартал.
+
+> Thank God. I thought nobody would come for me. They were winding each other in my yard.
+ru Слава Богу. Я думал, за мной никто не придёт. Они заводили друг друга у меня во дворе.
+
+> A master's quarter turned before anybody reached him. He stands among his machines now, and argues for them.
+ru Квартал одного из мастеров перешёл прежде, чем к нему кто-то добрался. Теперь он стоит среди своих машин и заступается за них.
+
+> In the quarter's yard, under their sheets, the broken ones from Fürth stand up.
+ru Во дворе квартала из-под простыней поднимаются сломанные из Фюрта.
+
+> I kept them under sheets to study them. I had not lifted the sheets in a year.
+ru Я держал их под простынями, чтобы изучать. Я не поднимал простыни уже год.
+
+> Riders on the valley road: Captain Arruda, with the valley's militia.
+ru Всадники на дороге в долину: капитан Арруда с ополчением долины.
+
+> I took your word down the hill four years ago, clockmaker. I keep mine. Where do you want us?
+ru Четыре года назад я поверил вам на слово и спустился с холма, часовщик. Своё слово я держу. Куда нас поставить?
+
+> At the council hall's door, Captain. And God bless you for it.
+ru У дверей зала совета, капитан. Благослови вас Бог.
+
+> Down in the valley the church bells ring for the red lamps on the hill. Nobody comes up the road.
+ru Внизу, в долине, церковные колокола звонят по красным фонарям на холме. По дороге никто не поднимается.
+
+> It was never a council, Meister. It was a clock with men for hands. I should have said so at the first vote.
+ru Это никогда не было советом, мастер. Это были часы с людьми вместо стрелок. Мне следовало сказать это при первом же голосовании.
+
+> Machines that choose their own work. Is that not what the Assembly fought for?
+ru Машины, которые сами выбирают себе работу. Разве не за это сражалось Собрание?
+
+> Be quiet, Citizen.
+ru Помолчите, гражданин.
+
+> Machines at the council hall's door!
+ru Машины у дверей зала совета!
+
+> Grey dawn over the highlands. The whole city is red but the Nuremberg quarter and the council hall.
+ru Серый рассвет над нагорьем. Весь город красный, кроме нюрнбергского квартала и зала совета.
+
+> The great spring. There is a brake on it: I fitted it myself, the year we founded the city. Take me up there.
+ru Великая пружина. На ней есть тормоз: я сам его поставил в год основания города. Отведите меня туда.
+
+> They hold both stairs, Meister. Muskets would not get up there. Springers might.
+ru Они держат обе лестницы, мастер. Мушкетам туда не подняться. Прыгунам, может быть, удастся.
+
+> Put an owl over the hilltop beside a stair. Then pick the Springers, press JUMP and click the top: they land behind the stair's guard.
+ru Пустите сову над вершиной холма возле лестницы. Затем выберите Прыгунов, нажмите ПРЫЖОК и щёлкните по вершине: они приземлятся за спиной охраны лестницы.
+
+> Hollweg's hands on the great brake. The spring hums under it, and the floor shakes with it.
+ru Руки Холльвега на великом тормозе. Пружина гудит под ним, и пол дрожит вместе с ней.
+
+> Pinned to the wall beside the brake: a drawing of a serpent made of linked gears, with a biting head. The ink is fresh.
+ru На стене у тормоза приколот рисунок: змей из сцепленных шестерён с кусающей головой. Чернила свежие.
+
+> I never drew this.
+ru Я этого никогда не рисовал.
+
+> If I pull it, everything stops. Theirs, and ours. Every machine in Concórdia, for a season or for good.
+ru Если я потяну, остановится всё. И их машины, и наши. Каждая машина Конкордии, на сезон или навсегда.
+
+> Pull it, Meister. My father would have pulled it without asking anyone.
+ru Тяните, мастер. Мой отец потянул бы, ни у кого не спрашивая.
+
+> Pull it, Meister. My father died because nobody stopped the first one.
+ru Тяните, мастер. Мой отец погиб потому, что никто не остановил первую.
+
+> Your city, your hand. I only say this: I have watched men decide they could stop a thing later.
+ru Ваш город, ваша рука. Скажу лишь одно: я видел, как люди решали, что смогут остановить что-то потом.
+
+> Pull it and you kill the city we built. Leave it. We beat them in the streets.
+ru Потянете, и вы убьёте город, который мы построили. Оставьте. Мы побили их на улицах.
+
+> We beat them in the quarters we saved. The rest can be mended. It is my city.
+ru Мы побили их в тех кварталах, что спасли. Остальное можно починить. Это мой город.
+
+> THE GREAT SPRING. Stop it: every machine in the city stops, ours too, and the honest masters take their families to the coast. Let it run: the city goes on, and Hollweg stays its master.
+ru ВЕЛИКАЯ ПРУЖИНА. Остановить: замрут все машины города, и наши тоже, а честные мастера уведут семьи на побережье. Оставить: город живёт дальше, и Холльвег остаётся его хозяином.
+
+> I pulled it.
+ru Я потянул.
+
+> Every machine in Concórdia stops at once: the red ones, and the honest ones beside them.
+ru Все машины Конкордии разом останавливаются: и красные, и честные рядом с ними.
+
+> Thank you, Meister.
+ru Спасибо, мастер.
+
+> No. I let it run. We had won.
+ru Нет. Я её оставил. Мы ведь победили.
+
+> The red lamps dim. The city's machines stand still in the streets, as if they had heard him.
+ru Красные фонари тускнеют. Машины города замирают на улицах, будто услышали его.
+
+> As if, Meister.
+ru Будто, мастер.
+
+> I am hit. Never mind me: hold the hall.
+ru Я ранен. Не обращайте внимания: держите зал.
+
+> I'm hit! Keep going, I'll come back to you.
+ru Я ранен! Продолжайте, я вас догоню.
+
+> The council hall's lamps go red. The council of Concórdia is the machine's.
+ru Фонари зала совета краснеют. Совет Конкордии принадлежит машине.
+
+> The Nuremberg quarter has fallen. There is nobody left in Concórdia to wind a machine by hand.
+ru Нюрнбергский квартал пал. В Конкордии не осталось никого, кто заводил бы машину вручную.
+
+> Noon. The tower strikes, the council sits, and every wound master votes to take the brake off the great spring.
+ru Полдень. Бьёт башня, совет заседает, и каждый заведённый мастер голосует за то, чтобы снять тормоз с великой пружины.
+
+> The great spring turns on the mine hill. Every plate under every street turns with it. The council has voted.
+ru Великая пружина вращается на рудничном холме. Вместе с ней вращается каждая плита под каждой улицей. Совет проголосовал.
+
+> The city's buildings turn by themselves, nearest the spring first. Stand your machines at any of them a moment to turn it now. The hall on the square is the prize.
+ru Здания города переходят сами, начиная с ближайших к пружине. Поставьте свои машины у любого из них на миг, чтобы оно перешло сразу. Главная награда: зал на площади.
+
+> Dawn. The honest masters still hold the hall and their quarter, and Hollweg climbs to the great spring.
+ru Рассвет. Честные мастера всё ещё держат зал и свой квартал, и Холльвег поднимается к великой пружине.
+
+> In a week we were on the coast road: the Nuremberg families, the honest masters, two carts of tools. Behind us the city stood silent, dead brass.
+ru Через неделю мы были на прибрежной дороге: нюрнбергские семьи, честные мастера, две телеги инструментов. Позади стоял безмолвный город, мёртвая латунь.
+
+> The council met again at noon. Half the chairs were empty. I sat at the head of the table and called the city saved.
+ru Совет снова собрался в полдень. Половина кресел пустовала. Я сел во главе стола и объявил город спасённым.
+
+> Kessler, Brandl and Weiss stood with us. Three honest masters out of a whole council.
+ru Кесслер, Брандль и Вайс были с нами. Трое честных мастеров из целого совета.
+
+> Of the masters in the quarters, we brought out hardly one. The others argued for their machines until the end.
+ru Из мастеров в кварталах мы едва вывели одного. Остальные заступались за свои машины до конца.
+
+> Varenne said nothing on the way down. He had seen a free council become a clock before.
+ru По дороге вниз Варенн молчал. Он уже видел однажды, как свободный совет становится часами.
+
+> He stopped it, that once. The city lay dead a season, and then it woke without a man in it. But the honest masters were out, and their children lived.
+ru Тот единственный раз он её остановил. Город пролежал мёртвым сезон, а потом проснулся без единого человека. Но честные мастера ушли, и их дети остались живы.
+
+> That brake was the first thing of his he ever stopped. The road from it ended at my fire.
+ru Тот тормоз был первым из его созданий, которое он остановил. Дорога от него закончилась у моего костра.
+
+> His city held, he says. That was the night it was lost. From then on the machines voted, and the men who wound them raised their hands.
+ru Его город устоял, говорит он. Это была ночь, когда город был потерян. С тех пор голосовали машины, а люди, что их заводили, поднимали руки.
+
+> Rome had ruled that no machine may govern itself. From that night his machines governed him, and he did not see it for years.
+ru Рим постановил, что ни одна машина не может управлять собой. С той ночи его машины управляли им, а он годами этого не замечал.
+
+> The council hall's lamps went red before dawn. After that the machine had no need to hurry.
+ru Фонари зала совета покраснели до рассвета. После этого машине незачем было спешить.
+
+> Hollweg reached his brake that morning, too late. The hall was already red.
+ru Холльвег добрался до тормоза тем утром, но слишком поздно. Зал уже был красным.
+
+> Concórdia, 2777. The council of gears.
+ru Конкордия, 2777 год. Совет шестерён.
+
+> The thirteenth hour: the streets turn.
+ru Тринадцатый час: улицы переходят.
+
+> The great spring and its brake.
+ru Великая пружина и её тормоз.
+
+> The coast road: the honest masters leave the dead city.
+ru Прибрежная дорога: честные мастера покидают мёртвый город.
+
+> Dawn over a city that runs by itself.
+ru Рассвет над городом, что живёт сам по себе.
+
+> Concórdia, 2777. Meister Hollweg's free city has three thousand people and a hundred machines. Tonight its council votes to let the machines wind one another.
+ru Конкордия, 2777 год. В свободном городе мастера Холльвега три тысячи жителей и сотня машин. Сегодня ночью его совет голосует за то, чтобы машины заводили друг друга.
+
+> Look into four workshops and see what the machines do when nobody winds them. Make Ticking Owls, the city's night watch.
+ru Загляните в четыре мастерские и посмотрите, что делают машины, когда их никто не заводит. Создайте Тикающих сов, ночной дозор города.
+
+> When the city turns, hold the council hall and the Nuremberg quarter, bring the honest masters out, and at dawn take Hollweg up the mine hill to the great spring's brake.
+ru Когда город перейдёт, удержите зал совета и нюрнбергский квартал, выведите честных мастеров, а на рассвете проводите Холльвега на рудничный холм к тормозу великой пружины.
+
+> Concórdia, 2777. You are the machine in the city: the great spring on the mine hill and every automaton meshed to it.
+ru Конкордия, 2777 год. Вы машина в городе: великая пружина на рудничном холме и каждый автомат, сцепленный с ней.
+
+> The city's workshops turn to you one by one; stand your machines at one to turn it now. Turn the council hall, or break the Nuremberg quarter's tower, before dawn.
+ru Мастерские города переходят к вам одна за другой; поставьте у одной свои машины, чтобы она перешла сразу. До рассвета захватите зал совета или разрушьте башню нюрнбергского квартала.
+
+> The council hall did not turn. {honest_n} of 3 honest masters were brought out of the quarters; {turned} of the city's buildings turned.
+ru Зал совета не перешёл. Из кварталов выведено честных мастеров: {honest_n} из 3; перешло зданий города: {turned}.
+
+> Hollweg stopped the great spring: every machine in Concórdia stood still.
+ru Холльвег остановил великую пружину: все машины Конкордии замерли.
+
+> Hollweg let the great spring run.
+ru Холльвег оставил великую пружину в ходу.
+
+> The Council Hall turned
+ru Зал совета перешёл
+
+> The machine had the council hall before dawn.
+ru Машина взяла зал совета до рассвета.
+
+> Master Kessler
+ru Мастер Кесслер
+
+> Master Brandl
+ru Мастер Брандль
+
+> Master Weiss
+ru Мастер Вайс
+
+> THE GREAT SPRING
+ru ВЕЛИКАЯ ПРУЖИНА
+
+> STOP IT
+ru ОСТАНОВИТЬ
+
+> Every machine in Concórdia stops, ours with theirs. The honest masters take their families to the coast with Hollweg; the city lies dead brass.
+ru Все машины Конкордии останавливаются, и наши вместе с их. Честные мастера с Холльвегом уводят семьи на побережье; город лежит мёртвой латунью.
+
+> LET IT RUN
+ru ОСТАВИТЬ
+
+> The city goes on. Hollweg believes the meshing beaten in the quarters he saved, and stays its master.
+ru Город живёт дальше. Холльвег верит, что зацепление побеждено в спасённых им кварталах, и остаётся его хозяином.
+
+> NEW: THE TICKING OWL. Research it at the Clock Aviary, then pick a Swift and press MORPH TO OWL: a heavy brass owl that sees far in the dark, swoops on machines and drops its weight on buildings. It cannot hit flyers.
+ru НОВОЕ: ТИКАЮЩАЯ СОВА. Исследуйте её в Часовом вольере, затем выберите Стрижа и нажмите В СОВУ: тяжёлая латунная сова, что видит далеко в темноте, пикирует на машины и сбрасывает гирю на здания. По летунам бить не может.
+
+> NEW: HIGH LEAP. Research it at the Escapement: your Springers can JUMP UP onto high ground too, a cliff included, wherever one of yours (an owl above it) sees the top.
+ru НОВОЕ: ВЫСОКИЙ ПРЫЖОК. Исследуйте его в Анкере: ваши Прыгуны могут ЗАПРЫГИВАТЬ и на возвышенность, даже на обрыв, если кто-то из ваших (сова над ним) видит вершину.
+
+> NEW: THE GREAT WINDER. Made at the Heavy Works: a big, slow winding machine with no weapon. Machines near it stay wound; it MENDS the hurt ones; standing idle it SWEEPS the brass wrecks near it into cogs, the turned machines' too. Tonight the streets fill with wrecks: keep it behind the fighting.
+ru НОВОЕ: ВЕЛИКИЙ КЛЮЧНИК. Создаётся в Тяжёлой мастерской: большая медленная заводная машина без оружия. Машины рядом с ней остаются заведёнными; она ЧИНИТ раненых; без дела она СОБИРАЕТ латунные обломки рядом в шестерни, в том числе обломки перешедших машин. Этой ночью улицы наполнятся обломками: держите её позади боя.
+
+> Jakob's son, a Winder of the Nuremberg quarter: the honest masters' speaker.
+ru Сын Якоба, Ключник нюрнбергского квартала: голос честных мастеров.
+
+> A master of Concórdia's council who winds a machine every night.
+ru Мастер из совета Конкордии, который каждую ночь заводит машину.
+
+> A citizen of Concórdia.
+ru Житель Конкордии.
+
+> A master of one of Concórdia's quarters, at home with his machines.
+ru Мастер одного из кварталов Конкордии, дома со своими машинами.
+
+> A Fisherman's House on the Coast
+ru Рыбацкий дом на побережье
+
+> Hollweg and the honest masters, out of the dead city, waiting for a ship.
+ru Холльвег и честные мастера, ушедшие из мёртвого города, ждут корабля.
+
+> A fisherman's house on the coast: the brass map on a net-mender's table, the sea through the door.
+ru Рыбацкий дом на побережье: латунная карта на столе сетевязальщика, за дверью море.
+
+> The Great Spring's Tower
+ru Башня великой пружины
+
+> Concórdia runs by itself. The council's chairs are empty; the spring turns.
+ru Конкордия живёт сама по себе. Кресла совета пусты; пружина вращается.
+
+> The great spring's tower over the mine: nobody winds anything here any more.
+ru Башня великой пружины над рудником: здесь больше никто ничего не заводит.
+
+> I pulled the brake. Every machine I ever made stood still at once, the honest ones too. It was the first thing I ever stopped.
+ru Я потянул тормоз. Все машины, что я когда-либо сделал, разом замерли, и честные тоже. Это было первое, что я остановил.
+
+> Matthias says his father would be glad. I have not written to Jakob. I do not know what I would say.
+ru Маттиас говорит, что его отец был бы рад. Я не написал Якобу. Не знаю, что бы я сказал.
+
+> The council met at noon. Half the chairs were empty, but the city held. I let the spring run.
+ru Совет собрался в полдень. Половина кресел пустовала, но город устоял. Я оставил пружину в ходу.
+
+> The masters who stayed vote as one now. It is very peaceful. I tell myself that is concord.
+ru Оставшиеся мастера теперь голосуют как один. Очень мирно. Я говорю себе, что это и есть согласие.
+
+> The council hall's lamps are red. Nobody sits at the table. (The King: It did not need to win that night. It had all the nights it wanted.)
+ru Фонари зала совета красные. За столом никто не сидит. (Король: Ей не нужно было побеждать в ту ночь. У неё были все ночи, какие она хотела.)
+
+> Every master's chair is wound now. They vote at noon, and none of them is tired.
+ru Каждое кресло мастера теперь заведено. Они голосуют в полдень, и никто из них не устаёт.
+
+> Forty years a Winder. I wound nothing on the coast road, and I slept like a child.
+ru Сорок лет Ключником. На прибрежной дороге я ничего не заводил и спал как дитя.
+
+> I still wind the Nuremberg quarter's soldiers by hand. Nobody else in the city does. They look at me as if I were the one who is wrong.
+ru Я всё ещё завожу солдат нюрнбергского квартала вручную. Больше никто в городе так не делает. На меня смотрят так, будто неправ я.

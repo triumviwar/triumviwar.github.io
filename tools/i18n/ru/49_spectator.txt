@@ -1,0 +1,454 @@
+# Russian for tools/i18n/49_spectator.txt (see docs/more_languages.md)
+
+> ARMY & STRUCTURES
+ru АРМИЯ И ЗДАНИЯ
+
+> AI STORY
+ru ИСТОРИЯ ИИ
+
+> All players
+ru Все игроки
+
+> All AIs
+ru Все ИИ
+
+> ... more
+ru ... ещё
+
+> Structures
+ru Здания
+
+> army %d · supply %d/%d
+ru армия %d · снабжение %d/%d
+
+> No computers in this match.
+ru В этом матче нет компьютеров.
+
+> This replay has no AI story (it was recorded before 0.27.0).
+ru В этом повторе нет истории ИИ (он записан до версии 0.27.0).
+
+> No voice for this language here: text only.
+ru Для этого языка здесь нет голоса: только текст.
+
+> The computers are thinking...
+ru Компьютеры думают...
+
+> Narrator on
+ru Рассказчик включён
+
+> Narrator muted
+ru Рассказчик выключен
+
+> Player %d
+ru Игрок %d
+
+> SPECTATOR NARRATOR
+ru РАССКАЗЧИК ДЛЯ ЗРИТЕЛЯ
+
+> NARRATOR VOLUME
+ru ГРОМКОСТЬ РАССКАЗЧИКА
+
+> NARRATOR SPEED
+ru СКОРОСТЬ РАССКАЗЧИКА
+
+> The narrator reads the computers' big decisions out loud while you watch them play (the AI STORY panel; N or its speaker mutes it). It uses your system's voices: without one for your language the story is text only.
+ru Рассказчик вслух зачитывает крупные решения компьютеров, пока вы смотрите их игру (панель ИСТОРИЯ ИИ; N или её динамик выключает его). Используются голоса вашей системы: без голоса для вашего языка история только текстом.
+
+> easy
+ru лёгкий
+
+> normal
+ru средний
+
+> hard
+ru сложный
+
+> brutal
+ru жестокий
+
+> rush
+ru раш
+
+> economy
+ru экономика
+
+> balanced
+ru сбалансированный
+
+> timing attack
+ru тайминг-атака
+
+> air rush
+ru воздушный раш
+
+> extreme rush
+ru экстремальный раш
+
+> land
+ru земля
+
+> the riders are dead
+ru всадники мертвы
+
+> the defenders are worth more than the riders
+ru защитники ценнее всадников
+
+> out of time
+ru время вышло
+
+> the raiding party was cut down
+ru отряд налётчиков уничтожен
+
+> the wave is gone
+ru волны больше нет
+
+> greedy economy
+ru жадная экономика
+
+> standard opening
+ru стандартное начало
+
+> uncertain
+ru неясно
+
+> %s: %s
+ru %s: %s
+
+> %s (%s) plays a balanced game: economy, tech and an army in steady waves.
+ru %s (%s) играет сбалансированно: экономика, технологии и армия ровными волнами.
+
+> %s (%s) plans a rush: an early attack with a small army, expanding late.
+ru %s (%s) планирует раш: ранняя атака малой армией, расширение позже.
+
+> %s (%s) plays greedy: many workers and bases first, a big army later.
+ru %s (%s) играет жадно: сначала много рабочих и баз, большая армия потом.
+
+> %s (%s) plans a timing attack: it builds up and strikes once, in force, at about 4:30.
+ru %s (%s) планирует тайминг-атаку: копит силы и наносит один мощный удар около 4:30.
+
+> %s (%s) plans an air rush: fliers early, before the enemy can shoot them down.
+ru %s (%s) планирует воздушный раш: летуны рано, пока враг не может их сбить.
+
+> %s (%s) gambles on an extreme rush: everything on Raptors, the first wave as soon as they hatch.
+ru %s (%s) рискует экстремальным рашем: всё на Хищников, первая волна сразу, как они вылупятся.
+
+> %s opens with a Horse Breeder: it plans an early Horseman rush.
+ru %s начинает с Конюшни: планирует ранний раш всадниками.
+
+> %s opens with a Powder Mill: Musketeers first, a steady line of fire.
+ru %s начинает с Пороховой мельницы: сначала мушкетёры, ровная линия огня.
+
+> %s starts a new base (base %s).
+ru %s закладывает новую базу (база %s).
+
+> %s starts its first %s: new tech.
+ru %s строит первое здание: %s. Новые технологии.
+
+> %s starts its first %s, to make %s.
+ru %s строит первое здание: %s, чтобы делать: %s.
+
+> %s's scout saw a rush coming: it switches to defence, army and walls first, then a counter-attack.
+ru %s: разведка заметила приближение раша. Переход к обороне: сначала армия и стены, потом контратака.
+
+> %s's scout saw a greedy enemy: it plans one big attack at %s with %s supply.
+ru %s: разведка видит жадного противника. Планируется одна большая атака в %s со снабжением %s.
+
+> %s's scout saw %s: it keeps to its %s plan.
+ru %s: разведка увидела: %s. План остаётся прежним: %s.
+
+> %s could not see the enemy: it plays safe, army and walls before greed, and will look again.
+ru %s не видит противника: играет осторожно, армия и стены раньше жадности, и посмотрит снова.
+
+> %s spots an enemy %s: a sign of a %s rush.
+ru %s замечает у врага: %s. Признак раша (%s).
+
+> %s spots an enemy %s: a normal opening, no rush yet.
+ru %s замечает у врага: %s. Обычное начало, раша пока нет.
+
+> %s sends a %s to scout.
+ru %s отправляет на разведку: %s.
+
+> %s's scout plays safe and will look again.
+ru %s: разведка действует осторожно и посмотрит снова.
+
+> %s posts a %s at the foot of the enemy's ramp to keep watch.
+ru %s ставит дозорного у подножия вражеского склона: %s.
+
+> %s's rush rides out: %s Horsemen together.
+ru %s: раш выступает, всадников вместе: %s.
+
+> %s's rush has failed (%s): it builds up and will attack only with a proper force.
+ru %s: раш провалился (%s). Копит силы и атакует только достаточной армией.
+
+> %s's rush worked: the riders regroup to finish the job together.
+ru %s: раш удался. Всадники собираются, чтобы вместе довершить дело.
+
+> %s's rush worked: only %s enemy workers are left.
+ru %s: раш удался. У врага осталось рабочих: %s.
+
+> %s's %s failed: it falls back on economy and tech, and will return in force.
+ru %s: неудача (%s). Возврат к экономике и технологиям, потом вернётся с силой.
+
+> %s held the enemy (its army %s against %s): it counter-attacks now with everything, %s supply.
+ru %s отбил врага (армия %s против %s): теперь контратака всеми силами, снабжение %s.
+
+> %s held the enemy (its army %s against %s): it expands now while its army covers the new base.
+ru %s отбил врага (армия %s против %s): теперь расширяется, пока армия прикрывает новую базу.
+
+> %s held the enemy (its army %s against %s): back to economy and tech; the next attack waits for %s supply.
+ru %s отбил врага (армия %s против %s): назад к экономике и технологиям; следующая атака ждёт снабжения %s.
+
+> %s sends out its first attack: %s supply, %s of them Horsemen.
+ru %s отправляет первую атаку: снабжение %s, из них всадники: %s.
+
+> %s attacks again: wave %s goes out with %s supply; the next one waits for %s.
+ru %s снова атакует: волна %s выходит со снабжением %s; следующая ждёт %s.
+
+> %s is at the supply cap or far ahead (%s supply): it attacks again.
+ru %s у предела снабжения или далеко впереди (снабжение %s): снова атакует.
+
+> %s pulls its army back: it lost %s for only %s, a bad trade.
+ru %s отводит армию: потеряно %s при уроне врагу всего %s, плохой размен.
+
+> %s breaks through at the enemy's %s.
+ru %s прорывается у вражеского объекта: %s.
+
+> %s pulls back from the enemy's %s: the fire there is too strong.
+ru %s отступает от вражеского объекта (%s): там слишком сильный огонь.
+
+> %s drops %s Musketeers from a balloon behind the enemy lines!
+ru %s высаживает с аэростата в тылу врага мушкетёров: %s!
+
+> %s sends its Great Winder along with the army, to mend it in the field.
+ru %s отправляет Великого ключника вместе с армией, чтобы чинить её в поле.
+
+> %s sends %s soldiers home to refit.
+ru %s отправляет домой на пополнение солдат: %s.
+
+> %s's raiders are through the wall and after the workers.
+ru %s: налётчики прошли стену и охотятся на рабочих.
+
+> %s's raiders break the %s in their way.
+ru %s: налётчики ломают преграду на пути (%s).
+
+> %s's raiders find the workers walled off and look elsewhere.
+ru %s: налётчики видят, что рабочие отгорожены стеной, и ищут в другом месте.
+
+> %s's %s goes after the enemy workers.
+ru %s: %s идёт за вражескими рабочими.
+
+> %s's %s comes home.
+ru %s: %s возвращается домой.
+
+> %s's %s keeps away from a %s.
+ru %s: %s держится подальше от врага (%s).
+
+> %s holds the top of its ramp: against the force below (%s) its army (%s) goes down only at %s.
+ru %s держит верх своего склона: против сил внизу (%s) армия (%s) спустится только при %s.
+
+> %s holds the gate of its walled natural: against the force outside (%s) its army (%s) goes out only at %s.
+ru %s держит ворота огороженной ближней базы: против сил снаружи (%s) армия (%s) выйдет только при %s.
+
+> %s holds the top of its ramp: the force below (%s) is more than its army (%s) can beat.
+ru %s держит верх своего склона: силы внизу (%s) больше, чем может одолеть армия (%s).
+
+> %s holds the gate of its walled natural: the force outside (%s) is too strong to go out and meet with its army (%s).
+ru %s держит ворота огороженной ближней базы: силы снаружи (%s) слишком велики, чтобы армия (%s) вышла им навстречу.
+
+> %s posts its army down at its natural's gate: room for %s Musketeers behind the palisade and %s guns behind them.
+ru %s ставит армию у ворот ближней базы: за частоколом место для мушкетёров (%s) и пушек позади них (%s).
+
+> %s moves its army along the palisade to where it is attacked (a line of %s behind the wall).
+ru %s ведёт армию вдоль частокола туда, где атакуют (линия за стеной: %s).
+
+> %s moves its musket line to the cliff edge above its %s.
+ru %s выводит линию мушкетёров на край обрыва над своим зданием: %s.
+
+> %s looks for another spot for its %s: the first one stayed blocked.
+ru %s ищет другое место для постройки (%s): первое так и осталось занято.
+
+> %s goes down its ramp with its army.
+ru %s спускается по склону с армией.
+
+> %s holds behind its wall: the enemy wave (%s) is bigger than its army (%s).
+ru %s держится за стеной: вражеская волна (%s) больше его армии (%s).
+
+> %s keeps its army home: the enemy's army (%s) is bigger than its own (%s).
+ru %s держит армию дома: армия врага (%s) больше его собственной (%s).
+
+> %s posts %s Clock Soldiers at the top of its ramp against the riders.
+ru %s ставит на верх склона против всадников Заводных солдат: %s.
+
+> %s gathers its Winders to fight the riders together.
+ru %s собирает Ключников, чтобы вместе отбиваться от всадников.
+
+> %s sends its Clock Soldiers as one group to guard its Winders.
+ru %s отправляет Заводных солдат одной группой охранять Ключников.
+
+> %s thinks the game is lost.
+ru %s считает игру проигранной.
+
+> %s resigns: good game.
+ru %s сдаётся: хорошая игра.
+
+> %s walls its ramp in a hurry, %s pieces: it fears a rush.
+ru %s спешно перекрывает склон стеной (частей: %s), опасаясь раша.
+
+> %s walls off its ramp: %s pieces.
+ru %s перекрывает склон стеной (частей: %s).
+
+> %s's ramp wall is up.
+ru %s: стена на склоне построена.
+
+> %s plans a walled expansion.
+ru %s планирует огороженную новую базу.
+
+> %s walls in its new hall: %s pieces.
+ru %s обносит стеной новое главное здание (частей: %s).
+
+> %s expands while its base is still rich: more %s, %s tiles out.
+ru %s расширяется, пока база ещё богата: больше ресурса (%s), расстояние в клетках: %s.
+
+> %s's riders are chased off the grubs there: they pull back and come again at another Rootmaw.
+ru %s: всадников прогнали от личинок. Они отходят и снова нападут у другой Корнепасти.
+
+> %s's rush is over: it hands over to its Economy plan, labourers to two halls and a walled natural.
+ru %s: раш окончен. Переход к плану «Экономика»: работники на два главных здания и огороженная ближняя база.
+
+> %s's rush is over: it hands over to its Siege push, guns first, then a push on the Brood's rooted ground.
+ru %s: раш окончен. Переход к осадному натиску: сначала пушки, затем натиск на укоренённую землю Выводка.
+
+> %s puts its musket line before more buildings (%s of Musketeers and guns against the %s it wants by now).
+ru %s ставит линию мушкетёров выше новых зданий (мушкетёры и пушки: %s при желаемых к этому времени %s).
+
+> %s goes out at once with %s of army: the Brood's wave just died at its line.
+ru %s сразу выступает с армией %s: волна Выводка только что погибла у его линии.
+
+> %s goes out at once with %s of army: its army is far bigger than the Brood army it saw lately.
+ru %s сразу выступает с армией %s: его армия намного больше армии Выводка, замеченной недавно.
+
+> %s turns from its natural's gate to the enemy inside its wall (%s against %s).
+ru %s поворачивает от ворот ближней базы к врагу внутри стены (%s против %s).
+
+> %s lost a base: it keeps off that ground until it is clear of enemies.
+ru %s потерял базу: держится подальше от этой земли, пока там есть враги.
+
+> %s expands to fresh %s: its best base has only %s%% left, so it goes %s tiles out.
+ru %s уходит на свежий ресурс (%s): у лучшей базы осталось лишь %s%%, поэтому расстояние в клетках: %s.
+
+> %s's economy is full on %s bases: it needs a new one to grow.
+ru %s: экономика заполнена (баз: %s). Для роста нужна новая база.
+
+> %s puts its expansion off: it must answer the swarm first.
+ru %s откладывает расширение: сначала нужно ответить рою.
+
+> %s puts its next base off until its army can hold it.
+ru %s откладывает следующую базу, пока армия не сможет её удержать.
+
+> %s stops at %s workers: the army comes first.
+ru %s прекращает обучение рабочих (%s): армия важнее.
+
+> %s pulls down a spent %s.
+ru %s сносит истощённое здание: %s.
+
+> %s researches Shield Wall: it has met %s enemy shooters.
+ru %s исследует «Стену щитов»: встречено вражеских стрелков: %s.
+
+> %s researches High Leap for its %s Springers, to jump the enemy's cliffs and walls.
+ru %s исследует «Высокий прыжок» для Прыгунов (%s), чтобы перепрыгивать вражеские обрывы и стены.
+
+> %s sees a swarm of %s light fighters: it answers with a Heavy Works, Pendulums and another turret.
+ru %s видит рой лёгких бойцов (%s) и отвечает Тяжёлой мастерской, Маятниками и ещё одной турелью.
+
+> %s lays down a Heavy Works, for Pendulums and Spring Ballistas.
+ru %s закладывает Тяжёлую мастерскую ради Маятников и Пружинных баллист.
+
+> %s builds a Mainspring by its Light Works, so it can make Springers.
+ru %s строит Заводную пружину у Лёгкой мастерской, чтобы делать Прыгунов.
+
+> %s builds a Mainspring by a fresh Clocktower: its old springs are worn out.
+ru %s строит Заводную пружину у новой Часовой башни: старые пружины износились.
+
+> %s sends %s Winders to crew its Spring Ballista.
+ru %s отправляет Ключников (%s) обслуживать Пружинную баллисту.
+
+> %s's %s shells %s bodies so the Brood cannot feed on them.
+ru %s: %s обстреливает тела (%s), чтобы Выводок не питался ими.
+
+> %s sounds the alarm: an enemy army of %s is on the move. Warriors gather, grubs pull back.
+ru %s бьёт тревогу: вражеская армия (%s) в движении. Воины собираются, личинки отходят.
+
+> %s gets a Mound Turtle up to root in front of its natural.
+ru %s поднимает Курганную черепаху, чтобы укоренить её перед ближней базой.
+
+> %s sees signs of a rush: it keeps its army home and lays warriors.
+ru %s видит признаки раша: держит армию дома и откладывает воинов.
+
+> %s attacks with %s supply.
+ru %s атакует со снабжением %s.
+
+> %s pulls its wave back: only %s of %s is left.
+ru %s отводит волну: осталось лишь %s из %s.
+
+> %s's wave moves on to the next target.
+ru %s: волна идёт к следующей цели.
+
+> %s calls its wave home: the Mother is under attack.
+ru %s отзывает волну домой: Матку атакуют.
+
+> %s's rush failed: it builds up and will return in force.
+ru %s: раш провалился. Копит силы и вернётся с мощью.
+
+> %s defends its Mother with %s against %s.
+ru %s защищает Матку: %s против %s.
+
+> %s defends its home with %s against %s.
+ru %s защищает свою базу: %s против %s.
+
+> %s pulls its defenders back to the Mother.
+ru %s отводит защитников к Матке.
+
+> %s turns its wave to meet an enemy army of %s heading for its Mother.
+ru %s разворачивает волну навстречу вражеской армии (%s), идущей к Матке.
+
+> %s's wave goes for the enemy Mother with %s creatures.
+ru %s: волна идёт на вражескую Матку, существ: %s.
+
+> %s's wave closes up before it meets an enemy army of %s.
+ru %s: волна смыкается перед встречей с вражеской армией (%s).
+
+> %s grows its Mother to stage %s.
+ru %s растит Матку до стадии %s.
+
+> %s researches %s.
+ru %s исследует: %s.
+
+> %s takes new ground: a Mound Turtle roots %s tiles out.
+ru %s занимает новую землю: Курганная черепаха укореняется, расстояние в клетках: %s.
+
+> %s sends a grub to grow a %s.
+ru %s отправляет личинку на превращение: %s.
+
+> %s roots a Mound Turtle in front of its natural.
+ru %s укореняет Курганную черепаху перед ближней базой.
+
+> %s's grubs gang up on a %s.
+ru %s: личинки толпой нападают на врага (%s).
+
+> SPECTATOR PANELS\nWatching computers or a replay, a column down the right has three panels, each opened and closed by its title and each with its own player list (All players or one player), apart from VIEW and from each other: PRODUCTION (what each player is making, with progress bars), ARMY & STRUCTURES (each player's army value, supply, resources, its units with counts, army and workers apart, and its buildings, the ones going up dimmer with a bar) and AI STORY (each computer's plan at the start and its decisions with their reasons, newest first: attacks, expansions, defence, tech, walls, raids; big decisions bright, details dim; the mouse wheel or a tap pages back). The narrator reads the big decisions out loud with your system's voice; the speaker on the AI STORY panel or the N key mutes it, and Settings > SOUND has its volume and speed. Without a voice for your language the story is text only. None of this exists in a match you play.
+ru ПАНЕЛИ ЗРИТЕЛЯ\nКогда вы смотрите игру компьютеров или повтор, справа идёт колонка из трёх панелей, каждая открывается и закрывается своим заголовком и имеет свой список игроков (Все игроки или один игрок), независимо от ВИДА и друг от друга: ПРОИЗВОДСТВО (что делает каждый игрок, с полосами прогресса), АРМИЯ И ЗДАНИЯ (ценность армии каждого игрока, снабжение, ресурсы, его юниты с количеством, армия и рабочие отдельно, и его здания, строящиеся тусклее и с полосой) и ИСТОРИЯ ИИ (план каждого компьютера в начале и его решения с причинами, новые сверху: атаки, расширения, оборона, технологии, стены, набеги; крупные решения ярко, детали тускло; колесо мыши или касание листает назад). Рассказчик зачитывает крупные решения вслух голосом вашей системы; динамик на панели ИСТОРИЯ ИИ или клавиша N выключает его, а в Настройки > ЗВУК есть его громкость и скорость. Без голоса для вашего языка история только текстом. Ничего этого нет в матче, который вы играете сами.
+
+> %s's wave was strung out on the march: its %s men close up before they go on.
+ru %s: волна растянулась на марше. Бойцы (%s) смыкаются, прежде чем идти дальше.
+
+> %s's wave forms up before the enemy army ahead (%s): %s men close up before they fight.
+ru %s: волна строится перед вражеской армией впереди (%s). Бойцы (%s) смыкаются перед боем.
+
+> %s trains Musketeers first (%s): enemy soldiers (%s) are at its labourers and too few of its own meet them.
+ru %s сначала обучает мушкетёров (%s): вражеские солдаты (%s) у его работников, а своих для отпора мало.
+
+> %s brings its guns up to shell the enemy's Town Hall over its wall.
+ru %s подтягивает пушки, чтобы обстрелять вражескую Ратушу через стену.
+
+> %s holds its musket line out of reach and shells the enemy's Town Hall with %s guns.
+ru %s держит мушкетёров вне досягаемости и обстреливает вражескую Ратушу, пушек: %s.

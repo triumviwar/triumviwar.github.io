@@ -1,0 +1,73 @@
+# Russian for tools/i18n/59_qa_ui.txt (see docs/more_languages.md)
+
+> ONLINE RELAY ADDRESS
+ru АДРЕС СЕТЕВОГО РЕТРАНСЛЯТОРА
+
+> < UNIT
+ru < ЮНИТ
+
+> UNIT >
+ru ЮНИТ >
+
+> < FRAME
+ru < КАДР
+
+> FRAME >
+ru КАДР >
+
+> CENTER
+ru ЦЕНТР
+
+> COPY NAME
+ru КОПИР. ИМЯ
+
+> POSE  (keys: Up / Down)
+ru ПОЗА  (клавиши: Up / Down)
+
+> < POSE
+ru < ПОЗА
+
+> POSE >
+ru ПОЗА >
+
+> DIRECTION  (keys: Left / Right)
+ru НАПРАВЛЕНИЕ  (клавиши: Left / Right)
+
+> < DIR
+ru < НАПР
+
+> DIR >
+ru НАПР >
+
+> FLAG FRAME
+ru ОТМЕТИТЬ КАДР
+
+> CLEAR
+ru ОЧИСТИТЬ
+
+> ALL UNITS
+ru ВСЕ ЮНИТЫ
+
+> NEEDS ART ONLY (!)
+ru ТОЛЬКО БЕЗ АРТА (!)
+
+> ZOOM %.1fx
+ru МАСШТАБ %.1fx
+
+> ONE VIEW
+ru ОДИН ВИД
+
+> ALL DIRECTIONS
+ru ВСЕ НАПРАВЛЕНИЯ
+
+> No frames flagged yet.
+ru Отмеченных кадров пока нет.
+
+> note for the flagged frame
+ru заметка к отмеченному кадру
+
+> P%d
+ru P%d
+
+> My map %d
+ru Моя карта %d

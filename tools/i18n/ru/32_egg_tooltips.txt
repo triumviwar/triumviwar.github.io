@@ -1,0 +1,76 @@
+# Russian for tools/i18n/32_egg_tooltips.txt (see docs/more_languages.md)
+
+> The Brood Mother's eggs
+ru Яйца Матки
+
+> %d eggs of %d
+ru Яиц: %d из %d
+
+> next egg in %s
+ru след. яйцо через %s
+
+> clutch full in %s
+ru кладка полна через %s
+
+> Laying x%.2f: %.1f eggs a minute, one every %.1f s.
+ru Кладка x%.2f: %.1f яиц в минуту, одно каждые %.1f с.
+
+> The numbers over her: eggs she holds / her clutch's size, then the time to her next egg (tenths of a second under 10 s) and the time until her clutch is full, at her laying now.
+ru Числа над ней: яйца у неё / размер её кладки, затем время до следующего яйца (десятые доли секунды, если меньше 10 с) и время до заполнения кладки при нынешней скорости.
+
+> stage %d: %d
+ru стадия %d: %d
+
+> Her clutch holds %d at stage %d; GROW raises it (%s).
+ru Её кладка вмещает %d на стадии %d; РАСТИ увеличивает её (%s).
+
+> At stage 1 with no lever she lays one egg every %d s. Four levers make it faster:
+ru На стадии 1 без рычагов она откладывает одно яйцо каждые %d с. Четыре рычага ускоряют это:
+
+> Her stage %d: x%.1f.
+ru Её стадия %d: x%.1f.
+
+> Sires near her (within %d tiles), their pheromones: %s: +%d%%.
+ru Самцы рядом с ней (в пределах %d клеток), их феромоны: %s: +%d%%.
+
+> Sires near her: none (each Sire within %d tiles: +%d%%).
+ru Самцов рядом нет (каждый самец в пределах %d клеток: +%d%%).
+
+> Mound Turtles on new ground (%d tiles or more from her and from each other): %d of %d: +%d%%.
+ru Курганные черепахи на новой земле (в %d клетках или дальше от неё и друг от друга): %d из %d: +%d%%.
+
+> %d rooted nearer count for nothing.
+ru Укоренённые ближе (%d) не учитываются.
+
+> Her veterancy %d of %d (1 for each harvest a grub brings her): +%d%%.
+ru Её опыт %d из %d (1 за каждый сбор, который приносит личинка): +%d%%.
+
+> In all: x%.1f x (1 + %.2f) = x%.2f.
+ru Итого: x%.1f x (1 + %.2f) = x%.2f.
+
+> NOW: she is growing, and lays at half speed until she is done.
+ru СЕЙЧАС: она растёт и откладывает вдвое медленнее, пока не закончит.
+
+> NOW: her clutch is full: she lays again when an egg is used.
+ru СЕЙЧАС: её кладка полна: она снова начнёт откладывать, когда яйцо будет использовано.
+
+> NOW: the %s is researching: he fathers no eggs of his line meanwhile (her laying goes on).
+ru СЕЙЧАС: %s исследует: тем временем он не оплодотворяет яиц своей линии (её кладка продолжается).
+
+> Laying stops while she grows and while her clutch is full. A Sire who researches fathers no eggs of his line meanwhile; she keeps laying while she researches.
+ru Кладка останавливается, пока она растёт и пока её кладка полна. Самец, который исследует, тем временем не оплодотворяет яиц своей линии; сама она продолжает откладывать во время исследования.
+
+> Grubs bringing her food
+ru Личинки, несущие ей пищу
+
+> %d grubs at work on %d Rootmaws and food piles, %d carrying food now
+ru Личинок за работой: %d, на Корнепастях и грудах пищи: %d, несут пищу сейчас: %d
+
+> %d food stored
+ru Пищи в запасе: %d
+
+> Grubs carry food from the Rootmaws and the food piles to the Brood Mother: she keeps it as the Brood's food, the green figure at the top. The farther a Rootmaw from her, the more a trip pays; each Rootmaw takes more grubs the farther it is. Select a Rootmaw (or rest the mouse on its GRUBS label) for its own numbers.
+ru Личинки носят пищу от Корнепастей и груд пищи к Матке: она хранит её как пищу Выводка, зелёное число вверху. Чем дальше Корнепасть от неё, тем больше даёт каждый рейс; чем дальше Корнепасть, тем больше личинок она принимает. Выберите Корнепасть (или наведите мышь на её надпись ЛИЧИНКИ), чтобы увидеть её собственные числа.
+
+> Eggs: %d/%d
+ru Яйца: %d/%d

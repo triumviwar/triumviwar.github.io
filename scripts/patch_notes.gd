@@ -7,6 +7,7 @@ const NOTES := [
 	{"v": "0.38.352", "items": [
 		"New language: Japanese (日本語), the whole game: menus, the HUD, help, the campaign, the tutorial and these patch notes. Pick it in the language box in the top-right corner of the main menu. Japanese text uses the Noto Sans JP forms of the characters (直, 骨, 角...) where they differ from Chinese.",
 		"New language: Korean (한국어), the whole game: menus, the HUD, help, the campaign, the tutorial and these patch notes. Pick it in the language box in the top-right corner of the main menu (or in Settings). Korean text uses the Noto Sans KR font.",
+		"New language: Russian (Русский), the whole game: menus, the HUD, help, the campaign, the tutorial and these patch notes. Pick it from the language box in the top-right corner of the main menu. Russian titles use the Cormorant SC font. The patch notes are now shown in Chinese too (they stayed in English before).",
 	]},
 	{"v": "0.38.351", "items": [
 		"New language: Simplified Chinese (简体中文), the whole game: menus, the HUD, help, the campaign, the tutorial and these patch notes. The language buttons are now one box in the top-right corner of the main menu (and in Settings): it shows your language's flag; tap it for the list of every language. Chinese text uses the Noto Sans SC font.",

@@ -1,0 +1,358 @@
+# Russian for tools/i18n/07_clockwork_roster.txt (see docs/more_languages.md)
+
+> Tin Militia
+ru Оловянное ополчение
+
+> Scrapper
+ru Старьёвщик
+
+> Rail Rifleman
+ru Рельсовый стрелок
+
+> Work Car
+ru Рабочий вагон
+
+> Plate Wagon
+ru Щитовой вагон
+
+> Heavy Locomotive
+ru Тяжёлый локомотив
+
+> Carrier Car
+ru Вагон-носитель
+
+> Tesla Locomotive
+ru Тесла-локомотив
+
+> Storm Engine
+ru Грозовая машина
+
+> Rail Yard
+ru Депо
+
+> Cheap tin spearmen, four to an order, that fight only within 7 tiles of the Line: orders to go farther are cut short at the edge of that ground, and near the Line they never run down. They climb into a Heavy Locomotive or a Storm Engine as its crew (aboard they stay wound and safe), and when they fall they feed a nearby Scrapper.
+ru Дешёвые оловянные копейщики, по четыре за заказ, сражаются только в пределах 7 клеток от Линии: приказы идти дальше обрываются на краю этой земли, а у Линии их завод никогда не кончается. Они садятся в Тяжёлый локомотив или Грозовую машину как экипаж (на борту они заведены и в безопасности), а погибнув, кормят ближайшего Старьёвщика.
+
+> A walking scrapheap with a cutting arm. Whenever anything dies near it, friend or foe, it salvages the wreck: up to 5 stacks of +10% damage and +4% speed, one stack lost every 4 s (a fallen Tin Militia counts double). It mends a little while it salvages. Strong where the dead pile up, nothing special in a quiet fight.
+ru Ходячая груда лома с режущей рукой. Когда рядом кто-то гибнет, свой или чужой, он разбирает обломки: до 5 зарядов по +10% урона и +4% скорости, один заряд теряется каждые 4 с (павшее Оловянное ополчение считается вдвойне). Пока разбирает, понемногу чинится. Силён там, где громоздятся мёртвые, ничем не примечателен в тихом бою.
+
+> Lightning rifle. Standing on or beside the Line (2 tiles) it reaches 30% farther and hits 30% harder, drawing on the pipe. He can ride a Troop Train (RIDE) and shoot from the carriage.
+ru Молниевая винтовка. На Линии или рядом с ней (2 клетки) бьёт на 30% дальше и на 30% сильнее, черпая силу из трубы. Может ехать на Войсковом поезде (ЕХАТЬ) и стрелять из вагона.
+
+> A rail car with a crew of 3 Winders (4 at most) and the building crates: it replaces the Winder as the Line's builder. Pick it to BUILD (it runs along the Line to the site, crew go out and build), and the crew mend, wind and lay within 6 tiles of it, then walk back aboard. CREW OUT sends them all out, CREW IN calls them back. Lose the car and the crew are stranded, slow on their feet. Rail-bound.
+ru Вагон с экипажем из 3 Ключников (не больше 4) и строительными ящиками: он заменяет Ключника как строитель Линии. Выберите его, чтобы СТРОИТЬ (он едет по Линии к месту, экипаж выходит и строит), а экипаж чинит, заводит и прокладывает в пределах 6 клеток от него, затем возвращается на борт. ЭКИПАЖ ВОН выводит всех, ЭКИПАЖ НА БОРТ зовёт обратно. Потеряете вагон, и экипаж застрянет, медленно передвигаясь пешком. Только по рельсам.
+
+> A moving gate: its body blocks the track across 3 tiles and enemy ground units cannot pass it (yours can). PLATES raises side shields for 6 s: wider block, and your units near it take only 40% of ranged hits. Weak to siege: cannons, mortars and heavy hitters do double damage to it. Rail-bound.
+ru Подвижные ворота: его корпус перекрывает путь на 3 клетки, и вражеские наземные юниты не могут пройти (ваши могут). ЩИТЫ поднимает боковые щиты на 6 с: заслон шире, а ваши юниты рядом получают лишь 40% урона от выстрелов. Уязвим для осады: пушки, мортиры и тяжёлые бойцы наносят ему двойной урон. Только по рельсам.
+
+> Slow armoured train with a cannon turret: full damage on the rails. SET UP takes it off the rails (up to 6 tiles from the Line) as a ground battery, but then it needs Tin Militia aboard to stay steamed: with a full crew of 3 it fires at 60% power, with none it is helpless. BOARD sends the Tin Militia selected with it aboard; they stay wound and safe inside. PACK drives it back to the rails.
+ru Медленный бронепоезд с пушечной башней: полный урон на рельсах. РАЗВЕРНУТЬ снимает его с рельсов (до 6 клеток от Линии) как наземную батарею, но тогда ему нужно Оловянное ополчение на борту, чтобы держать пар: с полным экипажем из 3 он стреляет в 60% силы, без экипажа беспомощен. НА БОРТ сажает выбранное вместе с ним Оловянное ополчение; внутри оно заведено и в безопасности. СВЕРНУТЬ возвращает его на рельсы.
+
+> A rail wagon with a landing deck for 2 Ornithopters (DOCK them on it). Landed flyers are healed, wound up and recharged. A landed Ornithopter can CARRY one small unit (a Winder) and DROP it elsewhere. One per team. Rail-bound.
+ru Вагон с посадочной палубой на 2 Орнитоптера (ПОСАДКА на него). Севших летунов лечат, заводят и заряжают. Севший Орнитоптер может ВЗЯТЬ одного маленького юнита (Ключника) и ВЫСАДИТЬ его в другом месте. Один на команду. Только по рельсам.
+
+> Zaps along the Line, flyers too. Its bolts jump to 2 more enemies and then along the pipe to enemies beside the Line; the more pressure under it, the harder it hits, and your constructs it passes are overcharged. Rail-bound.
+ru Бьёт молниями вдоль Линии, по летунам тоже. Его разряды перескакивают ещё на 2 врагов, а затем по трубе на врагов у Линии; чем выше давление под ним, тем сильнее удар, а ваши механизмы, мимо которых он едет, перезаряжаются. Только по рельсам.
+
+> Rail-bound zoning engine. THUNDER raises a big storm for 9 s up to 330 px away: it hurts and slows everything of the enemy inside. SET UP puts it off the rails (6 tiles from the Line), but then it needs Tin Militia aboard and storms at 60% damage and 70% size.
+ru Рельсовая машина контроля территории. ГРОМ поднимает большую бурю на 9 с на расстоянии до 330 px: она ранит и замедляет всех врагов внутри. РАЗВЕРНУТЬ снимает её с рельсов (6 клеток от Линии), но тогда ей нужно Оловянное ополчение на борту, и бури бьют на 60% урона и 70% размера.
+
+> Builds the rail vehicles: Work Cars, Plate Wagons, Heavy Locomotives, Carrier Cars, Tesla Locomotives and Storm Engines. They come out onto the Line beside it, so it must touch the Line (it runs at the Line's pressure). Needs an Assembly Works.
+ru Строит рельсовые машины: Рабочие вагоны, Щитовые вагоны, Тяжёлые локомотивы, Вагоны-носители, Тесла-локомотивы и Грозовые машины. Они выезжают на Линию рядом с ним, поэтому оно должно касаться Линии (и работает от давления Линии). Нужна Сборочная мастерская.
+
+> CLOCKWORK LAB
+ru ЗАВОДНАЯ ЛАБОРАТОРИЯ
+
+> One tap: you as the Clockwork on an open test map against a computer that never attacks, with plenty of ore, a Line, a Rail Yard and every new experimental unit and building unlocked. Spawn anything from the SANDBOX panel. For trying the experimental Clockwork roster.
+ru Одно касание: вы за Заводных на открытой тестовой карте против компьютера, который никогда не нападает, с изобилием руды, Линией, Депо и всеми новыми экспериментальными юнитами и зданиями. Создавайте что угодно из панели ПЕСОЧНИЦА. Для проб экспериментального состава Заводных.
+
+> CLOCKWORK LAB: open SANDBOX, tab CLOCK, to spawn the new units (rail vehicles land on the Line). The Rail Yard and Assembly Works train them too. The enemy never attacks.
+ru ЗАВОДНАЯ ЛАБОРАТОРИЯ: откройте ПЕСОЧНИЦУ, вкладку ЧАСЫ, чтобы создавать новых юнитов (рельсовые машины появляются на Линии). Депо и Сборочная мастерская тоже их обучают. Враг никогда не нападает.
+
+> Tap a finished piece of your Line.
+ru Коснитесь готового участка вашей Линии.
+
+> There is a siding here already.
+ru Здесь уже есть разъезд.
+
+> A siding needs a straight piece with no joint.
+ru Разъезду нужен прямой участок без стыков.
+
+> No free ground beside it for the side arm.
+ru Рядом нет свободной земли для боковой ветки.
+
+> Too close to another siding (%d tiles apart at least).
+ru Слишком близко к другому разъезду (не ближе %d клеток).
+
+> Only %d %s per side.
+ru Не больше %d (%s) на сторону.
+
+> It is set up already: PACK it first.
+ru Уже развёрнуто: сначала СВЕРНУТЬ.
+
+> Too far from the Line (%d tiles at most).
+ru Слишком далеко от Линии (не больше %d клеток).
+
+> No room to set up there.
+ru Здесь нет места, чтобы развернуться.
+
+> The plates are up already.
+ru Щиты уже подняты.
+
+> The plates are cooling: %d s.
+ru Щиты остывают: %d с.
+
+> It must be landed on a Carrier Car.
+ru Сначала нужно сесть на Вагон-носитель.
+
+> It carries one already.
+ru Уже кого-то везёт.
+
+> No small unit beside the car.
+ru Рядом с вагоном нет маленького юнита.
+
+> It carries nothing.
+ru Ничего не везёт.
+
+> Recharging: %d s.
+ru Перезарядка: %d с.
+
+> Set up first (or pack onto the rails).
+ru Сначала разверните (или сверните на рельсы).
+
+> No Tin Militia aboard: it cannot steam.
+ru Нет Оловянного ополчения на борту: не может держать пар.
+
+> Aboard a machine: wound and safe.
+ru На борту машины: заведён и в безопасности.
+
+> Holds ground within %d tiles of the Line.
+ru Держится в пределах %d клеток от Линии.
+
+> Salvage x%d of %d: +%d%% damage, +%d%% speed, one stack lost every %d s.
+ru Разбор x%d из %d: +%d%% урона, +%d%% скорости, один заряд теряется каждые %d с.
+
+> Beside the Line: +%d%% range, +%d%% damage.
+ru У Линии: +%d%% дальности, +%d%% урона.
+
+> Too far from the Line for the bonus (+%d%% range, +%d%% damage).
+ru Слишком далеко от Линии для бонуса (+%d%% дальности, +%d%% урона).
+
+> Crew %d (%d aboard, %d out).
+ru Экипаж %d (на борту %d, снаружи %d).
+
+> Plates up for %d s: ranged hits on your units near it do %d%%.
+ru Щиты подняты на %d с: выстрелы по вашим юнитам рядом наносят %d%%.
+
+> Plates cooling: %d s.
+ru Щиты остывают: %d с.
+
+> A gate across the track for enemy ground units.
+ru Ворота поперёк пути для вражеских наземных юнитов.
+
+> On the rails. Crew %d/%d.
+ru На рельсах. Экипаж %d/%d.
+
+> SET UP. Crew %d/%d: power %d%%.
+ru РАЗВЁРНУТ. Экипаж %d/%d: мощность %d%%.
+
+> Off the rails. Crew %d/%d: power %d%%.
+ru Вне рельсов. Экипаж %d/%d: мощность %d%%.
+
+> SET UP. Crew %d/%d: helpless without crew.
+ru РАЗВЁРНУТ. Экипаж %d/%d: без экипажа беспомощен.
+
+> Off the rails. Crew %d/%d: helpless without crew.
+ru Вне рельсов. Экипаж %d/%d: без экипажа беспомощен.
+
+> Deck: %d of %d seats free.
+ru Палуба: свободно %d мест из %d.
+
+> Pressure under it: %d%%.
+ru Давление под ним: %d%%.
+
+> Landed on a Carrier Car: healing, winding up, recharging.
+ru Сел на Вагон-носитель: лечится, заводится, заряжается.
+
+> Carrying a %s.
+ru Везёт: %s.
+
+> SIDING
+ru РАЗЪЕЗД
+
+> CREW OUT
+ru ЭКИПАЖ ВОН
+
+> CREW IN
+ru НА БОРТ
+
+> PLATES
+ru ЩИТЫ
+
+> SET UP
+ru РАЗВЕРНУТЬ
+
+> BOARD
+ru НА БОРТ
+
+> THUNDER
+ru ГРОМ
+
+> DOCK
+ru ПОСАДКА
+
+> CARRY
+ru ВЗЯТЬ
+
+> DROP
+ru ВЫСАДИТЬ
+
+> Siding
+ru Разъезд
+
+> Tap a straight piece of your Line to give it (or take away) a side arm where a vehicle waits for another to pass (%d ore; one every %d tiles).
+ru Коснитесь прямого участка вашей Линии, чтобы добавить (или убрать) боковую ветку, где машина ждёт, пока пройдёт другая (руды: %d; не чаще одного на %d клеток).
+
+> Tap a straight piece of the Line.
+ru Коснитесь прямого участка Линии.
+
+> The crew come out and work within %d tiles of the car.
+ru Экипаж выходит и работает в пределах %d клеток от вагона.
+
+> They are out already.
+ru Они уже снаружи.
+
+> The crew walk back aboard.
+ru Экипаж возвращается на борт.
+
+> Side plates up for %d s.
+ru Боковые щиты подняты на %d с.
+
+> Packing: back onto the rails.
+ru Сворачиваемся: обратно на рельсы.
+
+> Tap the ground (up to %d tiles from the Line) to set up. It needs Tin Militia aboard there.
+ru Коснитесь земли (до %d клеток от Линии), чтобы развернуться. Там нужно Оловянное ополчение на борту.
+
+> %d Tin Militia climb aboard.
+ru Бойцов Оловянного ополчения поднимается на борт: %d.
+
+> Select Tin Militia with it first (they must be within their ground).
+ru Сначала выберите вместе с машиной Оловянное ополчение (оно должно быть на своей земле).
+
+> The crew climb out.
+ru Экипаж выходит.
+
+> Tap where the storm should break (up to %d px away).
+ru Коснитесь места, где должна разразиться буря (не дальше %d px).
+
+> The Carrier Car's deck is full.
+ru Палуба Вагона-носителя заполнена.
+
+> %d Ornithopter(s) fly to the deck.
+ru Орнитоптеров летит на палубу: %d.
+
+> Land on a Carrier Car first (DOCK).
+ru Сначала сядьте на Вагон-носитель (ПОСАДКА).
+
+> A small unit climbs aboard.
+ru Маленький юнит поднимается на борт.
+
+> Tap where to set it down.
+ru Коснитесь места, где высадить.
+
+> Crew out
+ru Экипаж вон
+
+> Work Car: every Winder comes out and works (builds, mends, winds) near the car. Heavy Locomotive and Storm Engine: the Tin Militia aboard climb down.
+ru Рабочий вагон: все Ключники выходят и работают (строят, чинят, заводят) рядом с вагоном. Тяжёлый локомотив и Грозовая машина: Оловянное ополчение на борту спускается.
+
+> Crew in
+ru Экипаж на борт
+
+> The Winders walk back aboard the car and wait there, safe.
+ru Ключники возвращаются в вагон и ждут там в безопасности.
+
+> Raise the plates
+ru Поднять щиты
+
+> Side plates go up for a few seconds: the gate widens and your units near the wagon take far less from ranged fire. Then they cool down.
+ru Боковые щиты поднимаются на несколько секунд: ворота становятся шире, а ваши юниты рядом с вагоном получают гораздо меньше урона от стрельбы. Затем щиты остывают.
+
+> Set up off the rails
+ru Развернуть вне рельсов
+
+> Drive off the Line (a few tiles at most) and set up on the ground. Without Tin Militia aboard it is helpless; with a full crew it works at reduced power.
+ru Съехать с Линии (не больше чем на несколько клеток) и развернуться на земле. Без Оловянного ополчения на борту машина беспомощна; с полным экипажем работает на пониженной мощности.
+
+> Board
+ru На борт
+
+> The Tin Militia selected with the machine climb aboard as its crew. Aboard they are wound and safe.
+ru Оловянное ополчение, выбранное вместе с машиной, садится на борт как экипаж. На борту оно заведено и в безопасности.
+
+> Thunder
+ru Гром
+
+> Raise a big thunderstorm at a spot in range: slow damage and slowed movement for the enemy inside. Then it recharges.
+ru Вызвать большую грозу в месте в пределах дальности: медленный урон и замедление для врагов внутри. Затем идёт перезарядка.
+
+> Dock
+ru Посадка
+
+> The selected Ornithopters fly to the Carrier Car and land: they are healed, rewound and recharged there.
+ru Выбранные Орнитоптеры летят к Вагону-носителю и садятся: там их лечат, заводят и заряжают.
+
+> Carry
+ru Взять
+
+> A landed Ornithopter takes a small unit standing by the car aboard.
+ru Севший Орнитоптер берёт на борт маленького юнита, стоящего у вагона.
+
+> Drop
+ru Высадить
+
+> Fly to a spot and set the passenger down.
+ru Долететь до места и высадить пассажира.
+
+> COUPLE
+ru СЦЕПИТЬ
+
+> UNCOUPLE
+ru РАСЦЕПИТЬ
+
+> Couple
+ru Сцепить
+
+> Uncouple
+ru Расцепить
+
+> Hook the selected rail vehicles (and trains) into one train: the one with a Heavy Locomotive (else another locomotive) leads and waits, the others drive to its last car and hook on. Driving a vehicle into an idle one hooks it on too. A train moves as one at the speed of its slowest car and takes one order; each car keeps its job. A Heavy Locomotive shields the other cars.
+ru Сцепить выбранные рельсовые машины (и поезда) в один поезд: машина с Тяжёлым локомотивом (иначе другим локомотивом) ведёт и ждёт, остальные подъезжают к её последнему вагону и сцепляются. Машина, въехавшая в стоящую, тоже сцепляется с ней. Поезд движется как одно целое со скоростью самого медленного вагона и получает один приказ; каждый вагон сохраняет свою работу. Тяжёлый локомотив прикрывает остальные вагоны.
+
+> Split the train in front of the car you tapped (the last car if you selected the whole train). The rear part becomes a train of its own. A car that dies splits the train too.
+ru Расцепить поезд перед вагоном, которого вы коснулись (перед последним, если выбран весь поезд). Задняя часть становится отдельным поездом. Гибель вагона тоже разрывает поезд.
+
+> Select two or more rail vehicles (or trains) to couple.
+ru Выберите две или больше рельсовые машины (или поезда), чтобы сцепить.
+
+> A train holds %d cars at most.
+ru В поезде не больше %d вагонов.
+
+> A vehicle could not reach the train to couple.
+ru Машина не смогла доехать до поезда, чтобы сцепиться.
+
+> The selected vehicles drive to the last car and hook on.
+ru Выбранные машины едут к последнему вагону и сцепляются.
+
+> The train is split in front of the car you tapped (the last car if none).
+ru Поезд расцеплен перед вагоном, которого вы коснулись (перед последним, если ни одного).
+
+> No train selected.
+ru Поезд не выбран.
+
+> Train of %d, car %d (%s leads): it goes at the speed of its slowest car.
+ru Поезд, вагонов: %d, вагон %d (ведёт %s): идёт со скоростью самого медленного вагона.
+
+> The Heavy Locomotive shields it: %d%% less damage.
+ru Его прикрывает Тяжёлый локомотив: урон меньше на %d%%.

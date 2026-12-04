@@ -1,0 +1,37 @@
+# Russian for tools/i18n/56_marching_band_unit.txt (see docs/more_languages.md)
+
+> Plays buffs to your soldiers within 5 tiles; SOLOS for big ones. Unarmed.
+ru Даёт усиления вашим солдатам в радиусе 5 клеток; СОЛО для больших. Без оружия.
+
+> FIFER
+ru ФЛЕЙТИСТ
+
+> PIPER
+ru ВОЛЫНЩИК
+
+> Fog Bank
+ru Стена тумана
+
+> Miasma Cloud
+ru Облако миазмов
+
+> MIASMA CLOUD
+ru ОБЛАКО МИАЗМОВ
+
+> Every Mist Toad can lay FOG: a swamp fog bank where shots fired from or into it miss half the time and units inside see only 2 tiles.
+ru Каждая Туманная жаба может напустить ТУМАН: болотную стену тумана, где выстрелы из неё и в неё мажут в половине случаев, а юниты внутри видят лишь на 2 клетки.
+
+> Every Mist Toad can lay MIASMA: a green cloud for 8 s in which the Brood heal up to 30% of their health.
+ru Каждая Туманная жаба может напустить МИАЗМЫ: зелёное облако на 8 с, в котором Выводок лечится до 30% здоровья.
+
+> Research FOG at the Venom Sire first.
+ru Сначала исследуйте ТУМАН у Ядовитого самца.
+
+> Research MIASMA at the Venom Sire first.
+ru Сначала исследуйте МИАЗМЫ у Ядовитого самца.
+
+> The %s leads for %d s: %s +%d%% to your soldiers within %d tiles of the band (always +%d%% while it plays). Then %d s before it can solo again; one solo at a time in each band.
+ru %s ведёт %d с: %s +%d%% вашим солдатам в радиусе %d кл. от оркестра (пока играет, всегда +%d%%). Затем %d с до следующего соло; в каждом оркестре одно соло за раз.
+
+> FOG and MIASMA (a green cloud that heals the Brood inside) are research at the Venom Sire, cheap and quick: a new Mist Toad has only TONGUE until then.
+ru ТУМАН и МИАЗМЫ (зелёное облако, которое лечит Выводок внутри) исследуются у Ядовитого самца, дёшево и быстро: до тех пор у новой Туманной жабы есть только ЯЗЫК.

@@ -1,0 +1,52 @@
+# Russian for tools/i18n/34_fog_sound_ui.txt (see docs/more_languages.md)
+
+> The Clockwork's money: everything is bought with cogs. Winders winding a Cog Press press them out of its Clocktower's brass; the Clocktower takes them in at once. A Clocktower's brass runs out, and spent brass pays nothing: build a new Clocktower by fresh brass.
+ru Деньги Заводных: всё покупается за шестерни. Ключники, заводящие Шестерёночный пресс, выжимают их из латуни его Часовой башни; башня сразу забирает их. Латунь Часовой башни кончается, а израсходованная латунь ничего не даёт: постройте новую Часовую башню у свежей латуни.
+
+> Each Clocktower's SPRING LIFE runs down as its Mainspring winds: it winds less and less, and only %d%% once spent (the Mainspring is FATIGUED). A new Clocktower brings full strength back.
+ru РЕСУРС ПРУЖИНЫ каждой Часовой башни тратится, пока её Заводная пружина заводит: она заводит всё слабее, а когда ресурс исчерпан, только на %d%% (Заводная пружина УСТАЛА). Новая Часовая башня возвращает полную силу.
+
+> Gold pays for everything. Labourers on Farms bring in the harvests from their Town Hall's soil. The soil runs out, and spent soil pays nothing: expand to a fresh Town Hall.
+ru Золотом оплачивается всё. Работники на Фермах собирают урожай с почвы своей Ратуши. Почва кончается, а израсходованная почва ничего не даёт: расширяйтесь к новой Ратуше.
+
+> Black powder: Musketeers, Field Cannons and Mortars cost it, and soldiers refill their shots from it. Labourers grind it at a Powder Mill from its Town Hall's saltpetre: the Mill grinds less as the saltpetre runs down, and only %d%% once it is spent (and only while worked). A new Town Hall brings full strength back.
+ru Чёрный порох: его стоят Мушкетёры, Полевые пушки и Мортиры, и из него солдаты пополняют заряды. Работники мелют его на Пороховой мельнице из селитры её Ратуши: мельница мелет всё меньше по мере того, как кончается селитра, и лишь %d%%, когда она исчерпана (и только пока на ней работают). Новая Ратуша возвращает полную силу.
+
+> Food pays for everything. Grubs carry it from the Rootmaws (and food piles) to the Brood Mother: longer trips pay more. A Rootmaw's ground runs out, and spent ground pays nothing: root Rootmaws on fresh ground. Her swamp holds 3 Rootmaws, each rooted Mound Turtle's 2.
+ru Пищей оплачивается всё. Личинки носят её от Корнепастей (и груд пищи) к Матке: дальние рейсы дают больше. Земля Корнепасти истощается, а истощённая земля ничего не даёт: укореняйте Корнепасти на свежей земле. Её болото вмещает 3 Корнепасти, болото каждой укоренённой Курганной черепахи 2.
+
+> Spoils pay for the big creatures, the fathers and the Mother's growing. Grubs on HARVEST carry bodies (friend or foe) to the Brood Mother, and she devours the creatures offered up (SACRIFICE). Bodies never run out, but they rot after 2 minutes.
+ru Падалью оплачиваются большие существа, самцы и рост Матки. Личинки на СБОРЕ носят тела (свои и чужие) к Матке, и она пожирает принесённых в ЖЕРТВУ существ. Тела не кончаются, но гниют через 2 минуты.
+
+> Income: about %d a minute (over the last minute).
+ru Доход: около %d в минуту (за последнюю минуту).
+
+> %d of them lack it: one click sends ONE of them (Ctrl+click: all): he pays, walks to the nearest Barracks, Armoury or Powder Wagon and gets %s there (%d s). Another order calls it off, paid back.
+ru Без этого из них: %d. Один щелчок отправляет ОДНОГО (Ctrl+щелчок: всех): он платит, идёт к ближайшим Казармам, Арсеналу или Пороховой повозке и получает там %s (%d с). Другой приказ отменяет это, стоимость возвращается.
+
+> One Swift of the selection (Ctrl+click: each one) is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs; CANCEL MORPH pays it back.
+ru Один Стриж из выделенных (Ctrl+щелчок: каждый) перестраивается в Тикающую сову: тяжёлого медленного летуна, который пикирует на юнитов с когтями и бомбит здания (летунов бить не может). Во время превращения он висит на месте и не может сражаться; ОТМЕНА ПРЕВРАЩЕНИЯ возвращает стоимость.
+
+> One Swift of the selection (Ctrl+click: each one) is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs. Needs TICKING OWL, researched at a Clock Aviary.
+ru Один Стриж из выделенных (Ctrl+щелчок: каждый) перестраивается в Тикающую сову: тяжёлого медленного летуна, который пикирует на юнитов с когтями и бомбит здания (летунов бить не может). Во время превращения он висит на месте и не может сражаться. Нужно исследование ТИКАЮЩАЯ СОВА в Часовом вольере.
+
+> Workers: %d / %d on %d %s
+ru Рабочих: %d / %d, на объектах (%d): %s
+
+> Grubs: %d / %d on %d Rootmaws and food piles
+ru Личинок: %d / %d, на Корнепастях и грудах пищи: %d
+
+> Grubs harvesting: %d
+ru Личинок на сборе: %d
+
+> Farms
+ru Фермы
+
+> Powder Mills
+ru Пороховые мельницы
+
+> Cog Presses
+ru Шестерёночные прессы
+
+> Mainsprings
+ru Заводные пружины

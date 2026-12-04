@@ -1,0 +1,151 @@
+# Russian for tools/i18n/15_replays.txt (see docs/more_languages.md)
+
+> REPLAYS
+ru ПОВТОРЫ
+
+> REPLAYS KEPT
+ru ХРАНИТЬ ПОВТОРОВ
+
+> NEWEST %d
+ru ПОСЛЕДНИЕ: %d
+
+> Every match you play is recorded: skirmish and online (online, each player gets the host's whole replay at the end). A replay is not a video: move the camera, select units, switch the fog, and change the speed. The newest replays are kept (Settings > REPLAYS KEPT); KEEP one to keep it for good.
+ru Каждый ваш матч записывается: схватка и сетевая игра (в сети каждый игрок в конце получает полный повтор хоста). Повтор не видео: двигайте камеру, выбирайте юниты, переключайте туман и меняйте скорость. Хранятся последние повторы (Настройки > ХРАНИТЬ ПОВТОРОВ); СОХРАНИТЬ оставляет повтор навсегда.
+
+> IMPORT
+ru ИМПОРТ
+
+> OPEN FOLDER
+ru ОТКРЫТЬ ПАПКУ
+
+> No replays yet: play a match.
+ru Повторов пока нет: сыграйте матч.
+
+> WATCHED
+ru ПРОСМОТРЕН
+
+> UNFINISHED
+ru НЕ ЗАКОНЧЕН
+
+> LEFT EARLY
+ru ВЫШЕЛ РАНО
+
+> YOUR VIEW ONLY
+ru ТОЛЬКО ВАШ ОБЗОР
+
+> KEPT
+ru СОХРАНЁН
+
+> KEEP
+ru СОХРАНИТЬ
+
+> UNKEEP
+ru НЕ ХРАНИТЬ
+
+> EXPORT
+ru ЭКСПОРТ
+
+> SURE?
+ru ТОЧНО?
+
+> %s is downloading.
+ru %s скачивается.
+
+> This phone has no file picker here. The replay is in the game's own folder: %s
+ru На этом телефоне здесь нет выбора файлов. Повтор лежит в собственной папке игры: %s
+
+> Could not write %s.
+ru Не удалось записать %s.
+
+> Saved as %s.
+ru Сохранено как %s.
+
+> This phone has no file picker here: put the .hfr file in the game's replays folder.
+ru На этом телефоне здесь нет выбора файлов: положите файл .hfr в папку повторов игры.
+
+> That file is not a replay of this game.
+ru Этот файл не повтор этой игры.
+
+> Replay imported.
+ru Повтор импортирован.
+
+> Can't play it: %s
+ru Не удаётся воспроизвести: %s
+
+> This replay file is damaged or empty.
+ru Файл повтора повреждён или пуст.
+
+> Its map (%s) is not in this version of the game.
+ru Его карты (%s) нет в этой версии игры.
+
+> A faction in it is not in this version of the game.
+ru Одной из фракций в нём нет в этой версии игры.
+
+> Recorded on v%s: some things may look different.
+ru Записан в v%s: кое-что может выглядеть иначе.
+
+> income %d/min · army %d · %d workers
+ru доход %d/мин · армия %d · рабочих: %d
+
+> QUIT
+ru ВЫЙТИ
+
+> FOG: ALL
+ru ТУМАН: ВСЕ
+
+> FOG: P%d
+ru ТУМАН: P%d
+
+> CAMERA: P%d
+ru КАМЕРА: P%d
+
+> CAMERA: FREE
+ru КАМЕРА: СВОБОДНО
+
+> Your view only: what your side saw.
+ru Только ваш обзор: то, что видела ваша сторона.
+
+> The end: %s.
+ru Конец: %s.
+
+> %s wins
+ru %s побеждает
+
+> no winner
+ru нет победителя
+
+> WATCH REPLAY
+ru СМОТРЕТЬ ПОВТОР
+
+> Replay saved: the whole match, every side.
+ru Повтор сохранён: весь матч, все стороны.
+
+> Your view is saved. The host's whole replay is coming: %d%%
+ru Ваш обзор сохранён. Полный повтор хоста в пути: %d%%
+
+> Replay saved (your view only). The host's whole replay comes in a moment.
+ru Повтор сохранён (только ваш обзор). Полный повтор хоста придёт через минуту.
+
+> Replay saved. Sending it to your friend: %d%%
+ru Повтор сохранён. Отправка другу: %d%%
+
+> Replay saved, and sent to your friend.
+ru Повтор сохранён и отправлен другу.
+
+> Replay saved.
+ru Повтор сохранён.
+
+> Every match is recorded: a skirmish, a match you watch, and online. A replay is not a video: it keeps what was on the map a few times a second, so you can move the camera anywhere, select units and buildings to read their health and orders, look through any player's fog, and watch at any speed.
+ru Записывается каждый матч: схватка, матч, который вы смотрите, и сетевая игра. Повтор не видео: он несколько раз в секунду запоминает, что было на карте, поэтому можно двигать камеру куда угодно, выбирать юниты и здания, чтобы видеть их здоровье и приказы, смотреть сквозь туман любого игрока и смотреть с любой скоростью.
+
+> Online, the host's game records every side. When the match ends the host sends the whole replay to each friend; until it arrives (or if you leave early) you keep your own, marked YOUR VIEW ONLY: what your side saw.
+ru В сети игра хоста записывает все стороны. Когда матч кончается, хост отправляет полный повтор каждому другу; пока он не придёт (или если вы ушли раньше), у вас остаётся свой, с пометкой ТОЛЬКО ВАШ ОБЗОР: то, что видела ваша сторона.
+
+> REPLAYS on the main menu lists them, newest first: WATCH, KEEP (kept ones are never deleted), EXPORT (a file to send or keep), DELETE, and IMPORT for a file a friend sent you. The newest 30 that are not kept stay; Settings > REPLAYS KEPT changes the number.
+ru ПОВТОРЫ в главном меню показывают их, новые сверху: СМОТРЕТЬ, СОХРАНИТЬ (сохранённые никогда не удаляются), ЭКСПОРТ (файл, чтобы отправить или хранить), УДАЛИТЬ и ИМПОРТ для файла, присланного другом. Остаются 30 последних несохранённых; Настройки > ХРАНИТЬ ПОВТОРОВ меняет это число.
+
+> WATCHING: play and pause, half speed to 8x, and the timeline to jump to any moment. FOG switches between everything and one player's view; CAMERA follows the camera of the player who recorded it. Select anything to see its card. On a computer: Space pauses, + and - change the speed, Home goes back to the start. A replay from another version of the game still plays, but some things may look different.
+ru ПРОСМОТР: пуск и пауза, скорость от половинной до 8x, и шкала времени, чтобы перейти к любому моменту. ТУМАН переключает между всем и обзором одного игрока; КАМЕРА следует за камерой записавшего игрока. Выберите что угодно, чтобы увидеть его карточку. На компьютере: Space ставит паузу, + и - меняют скорость, Home возвращает к началу. Повтор из другой версии игры всё равно воспроизводится, но кое-что может выглядеть иначе.
+
+> P%d %s is out.
+ru P%d %s выбывает.

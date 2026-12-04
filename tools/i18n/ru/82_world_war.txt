@@ -1,0 +1,718 @@
+# Russian for tools/i18n/82_world_war.txt (see docs/more_languages.md)
+
+> WORLD WAR
+ru МИРОВАЯ ВОЙНА
+
+> The Crown, the Clockwork and the Brood fight for the whole world, region by region. One turn is a season: march your armies, raise new ones, build, and fight every battle on the field or let it be decided at once. Not the campaign's story: a war of your own.
+ru Корона, Заводные и Выводок сражаются за весь мир, регион за регионом. Один ход равен сезону: ведите армии, набирайте новые, стройте и ведите каждую битву на поле боя или решайте её сразу. Это не сюжет кампании: это ваша собственная война.
+
+> YOUR WARS
+ru ВАШИ ВОЙНЫ
+
+> %s, season %d
+ru %s, сезон %d
+
+> won by %s
+ru победитель: %s
+
+> CONTINUE
+ru ПРОДОЛЖИТЬ
+
+> A NEW WAR
+ru НОВАЯ ВОЙНА
+
+> HOW TO WIN
+ru КАК ПОБЕДИТЬ
+
+> THE LAST SEASON
+ru ПОСЛЕДНИЙ СЕЗОН
+
+> STORY HEROES
+ru ГЕРОИ СЮЖЕТА
+
+> A war always ends at its last season: then the side holding the most land wins. Story heroes lead armies: Lord Fairleigh, Captain Ruggieri and Lieutenant Valadares for the Crown, Meister Hollweg for the Clockwork (+10% to the army each leads). The Brood has no heroes: its armies grow back in its swamps.
+ru Война всегда кончается в последнем сезоне: тогда побеждает сторона, у которой больше всего земли. Герои сюжета ведут армии: лорд Фэрли, капитан Руджери и лейтенант Валадарис за Корону, мастер Холльвег за Заводных (+10% армии, которую ведёт каждый). У Выводка нет героев: его армии отрастают заново в его болотах.
+
+> START THE WAR
+ru НАЧАТЬ ВОЙНУ
+
+> At least two sides must be in the war.
+ru В войне должны участвовать хотя бы две стороны.
+
+> NO LAST SEASON
+ru БЕЗ ПОСЛЕДНЕГО СЕЗОНА
+
+> %d SEASONS (%d YEARS)
+ru СЕЗОНОВ: %d (ЛЕТ: %d)
+
+> END TURN
+ru КОНЕЦ ХОДА
+
+> (season %d of %d)
+ru (сезон %d из %d)
+
+> %s's turn
+ru Ход: %s
+
+> Gold %d  ·  income %d, upkeep %d a season  ·  lands %d, key regions %d
+ru Золото %d  ·  доход %d, содержание %d за сезон  ·  земли %d, ключевые регионы %d
+
+> The war is over.
+ru Война окончена.
+
+> %s is moving...
+ru Ходит %s...
+
+> Tap a glowing region to march there (a dotted line is a sea crossing). Tap the army again to let it go.
+ru Коснитесь светящегося региона, чтобы пойти туда (пунктир означает переход по морю). Коснитесь армии ещё раз, чтобы отпустить её.
+
+> This army has marched this season. Pick another army, or END TURN.
+ru Эта армия уже ходила в этом сезоне. Выберите другую армию или КОНЕЦ ХОДА.
+
+> Your armies are the discs with a gold ring. Tap one, then a glowing region to march. Tap a region of yours to build or raise soldiers. Then END TURN.
+ru Ваши армии: диски с золотым кольцом. Коснитесь армии, затем светящегося региона, чтобы пойти туда. Коснитесь своего региона, чтобы строить или набирать солдат. Затем КОНЕЦ ХОДА.
+
+> capital
+ru столица
+
+> key region
+ru ключевой регион
+
+> port
+ru порт
+
+> Held by: %s
+ru Владелец: %s
+
+> Worth %d: %d gold a season to %s.
+ru Ценность %d: %d золота за сезон для стороны %s.
+
+> Unrest %d of 100 (from 40 it may rise and break free).
+ru Волнения %d из 100 (с 40 регион может восстать и освободиться).
+
+> Building: %s.
+ru Здание: %s.
+
+> none
+ru нет
+
+> Worth %d. Free land, held by its own militia (strength %d).
+ru Ценность %d. Свободная земля, её держит своё ополчение (сила %d).
+
+> BUILD (one a region)
+ru СТРОИТЬ (одно на регион)
+
+> %s  (%d gold)
+ru %s  (%d золота)
+
+> RAISE SOLDIERS
+ru НАБРАТЬ СОЛДАТ
+
+> %d %s, strength %d.
+ru %d шт.: %s, сила %d.
+
+> Soldiers are raised at your capital and in regions with your %s.
+ru Солдат набирают в вашей столице и в регионах, где есть ваше здание «%s».
+
+> %s's army: strength %d
+ru Армия: %s, сила %d
+
+> Veterans: +%d%% strength.
+ru Ветераны: +%d%% силы.
+
+> Led by %s.
+ru Ведёт: %s.
+
+> It has marched this season.
+ru Она уже ходила в этом сезоне.
+
+> It can march: tap a glowing region.
+ru Она может идти: коснитесь светящегося региона.
+
+> MARCH WITH THIS ARMY
+ru ИДТИ ЭТОЙ АРМИЕЙ
+
+> SPLIT IN TWO
+ru РАЗДЕЛИТЬ НАДВОЕ
+
+> Half of each kind of soldier forms a second army here.
+ru Половина солдат каждого вида образует здесь вторую армию.
+
+> soldiers can be raised here
+ru здесь можно набирать солдат
+
+> +%d to its defence
+ru +%d к его обороне
+
+> -%d unrest a season
+ru -%d волнений за сезон
+
+> +%d%% income
+ru +%d%% дохода
+
+> +10% more for each Trade Post next to it
+ru ещё +10% за каждую Торговую факторию по соседству
+
+> the land becomes wet: the Clockwork rusts in it
+ru земля становится влажной: Заводные в ней ржавеют
+
+> armies here get back 10% a season
+ru армии здесь восстанавливают 10% за сезон
+
+> Pass the device to the player of %s.
+ru Передайте устройство игроку за сторону %s.
+
+> New to this? Press HELP at the top at any time.
+ru Впервые здесь? Нажмите СПРАВКА наверху в любой момент.
+
+> %s: %s's turn
+ru %s: ход, %s
+
+> %s attacks %s, held by %s.
+ru %s нападает на %s, владелец %s.
+
+> Attacker: %s (strength %d with its bonuses).
+ru Нападающий: %s (сила %d с бонусами).
+
+> Defender: %s, and the region's guard %d (strength %d with its bonuses).
+ru Защитник: %s и стража региона %d (сила %d с бонусами).
+
+> If it is decided at once, your side wins about %d times in 100.
+ru Если решить сразу, ваша сторона победит примерно %d раз из 100.
+
+> FIGHT IT: play the battle yourself on a %s map with exactly these armies; the survivors go back to the world map.
+ru СРАЗИТЬСЯ: сыграйте битву сами на карте типа «%s» ровно с этими армиями; выжившие вернутся на карту мира.
+
+> BATTLE OF %s
+ru БИТВА: %s
+
+> no army
+ru нет армии
+
+> WHAT HAPPENED (newest first)
+ru ЧТО СЛУЧИЛОСЬ (сначала новое)
+
+> %s: %d regions, %d key regions%s.
+ru %s: регионов %d, ключевых регионов %d%s.
+
+>  (fallen)
+ru  (пала)
+
+> %s WINS THE WAR
+ru %s ПОБЕЖДАЕТ В ВОЙНЕ
+
+> NO ONE WINS THE WAR
+ru В ВОЙНЕ НИКТО НЕ ПОБЕДИЛ
+
+> HOW THE WORLD WAR WORKS
+ru КАК УСТРОЕНА МИРОВАЯ ВОЙНА
+
+> The war begins: %s.
+ru Война начинается: %s.
+
+> A storm at sea: %s's army sailing to %s loses a fifth of its men.
+ru Шторм на море: армия стороны %s, плывущая в %s, теряет пятую часть людей.
+
+> The Brood can't live in the cold: %s is laid waste and left free.
+ru Выводок не может жить в холоде: %s опустошён и остаётся свободным.
+
+> The Queen is dead: %s took %s and the Brood is broken.
+ru Королева мертва: %s взяли %s, и Выводок сломлен.
+
+> Income %d gold, upkeep of armies and far lands %d.
+ru Доход %d золота, содержание армий и дальних земель %d.
+
+> The treasury is empty: unpaid soldiers desert (each army loses %d%%).
+ru Казна пуста: солдаты без жалованья дезертируют (каждая армия теряет %d%%).
+
+> Rust: the army at %s loses %d%% of its men.
+ru Ржавчина: армия в регионе %s теряет %d%% людей.
+
+> The war is over: %s wins.
+ru Война окончена: победитель %s.
+
+> Horsemen
+ru Всадники
+
+> Field Cannons
+ru Полевые пушки
+
+> Clock Soldiers
+ru Заводные солдаты
+
+> Springers
+ru Прыгуны
+
+> Brutes
+ru Громилы
+
+> Fort
+ru Форт
+
+> Market
+ru Рынок
+
+> Works
+ru Мастерские
+
+> Trade Post
+ru Торговая фактория
+
+> Nest
+ru Гнездо
+
+> Swamp
+ru Болото
+
+> Never falls back in disorder: loses only half as much when beaten.
+ru Никогда не отступает в беспорядке: при поражении теряет вдвое меньше.
+
+> His guns: +15% more when attacking a region with a building or a capital.
+ru Его пушки: ещё +15% при атаке на регион со зданием или на столицу.
+
+> Lieutenant Valadares
+ru Лейтенант Валадарис
+
+> Knows the sea and the jungle: no storms, no jungle penalty, +10% in the jungle.
+ru Знает море и джунгли: без штормов, без штрафа в джунглях, +10% в джунглях.
+
+> His army never rusts, at sea or in the wet.
+ru Его армия никогда не ржавеет, ни в море, ни в сырости.
+
+> EASY COMPUTER
+ru ЛЁГКИЙ КОМПЬЮТЕР
+
+> NORMAL COMPUTER
+ru СРЕДНИЙ КОМПЬЮТЕР
+
+> HARD COMPUTER
+ru СЛОЖНЫЙ КОМПЬЮТЕР
+
+> NOT IN THIS WAR
+ru НЕ В ЭТОЙ ВОЙНЕ
+
+> TAKE THE ENEMY CAPITALS
+ru ВЗЯТЬ ВРАЖЕСКИЕ СТОЛИЦЫ
+
+> HOLD 8 OF THE 15 KEY REGIONS
+ru УДЕРЖАТЬ 8 ИЗ 15 КЛЮЧЕВЫХ РЕГИОНОВ
+
+> THE MOST LAND AT THE LAST SEASON
+ru БОЛЬШЕ ВСЕГО ЗЕМЛИ В ПОСЛЕДНЕМ СЕЗОНЕ
+
+> Temperate land: good for everyone.
+ru Умеренная земля: хороша для всех.
+
+> Cold land: the Brood can't live here (its armies lose 30% a season, more in winter) and can't hold it.
+ru Холодная земля: Выводок не может здесь жить (его армии теряют 30% за сезон, зимой больше) и не может её удержать.
+
+> Wet land: the Clockwork rusts here (its armies lose 10% a season); the Brood fights well here.
+ru Влажная земля: Заводные здесь ржавеют (их армии теряют 10% за сезон); Выводок здесь хорошо сражается.
+
+> Jungle: the Brood's home ground; the Clockwork rusts here.
+ru Джунгли: родная земля Выводка; Заводные здесь ржавеют.
+
+> Desert: poor land for the Brood.
+ru Пустыня: бедная земля для Выводка.
+
+> WHAT THIS IS
+ru ЧТО ЭТО
+
+> A war for the whole world. Each side holds regions; each turn is one season. On your turn you march your armies, raise soldiers and put up buildings, then press END TURN. The computers then play their turns quickly.
+ru Война за весь мир. Каждая сторона держит регионы; каждый ход равен одному сезону. В свой ход вы ведёте армии, набираете солдат и строите здания, затем нажимаете КОНЕЦ ХОДА. Потом компьютеры быстро делают свои ходы.
+
+> ARMIES
+ru АРМИИ
+
+> An army is a disc on the map in its side's colour; the number is its strength (the worth of its soldiers in gold). A gold ring means it can still march this season. Tap it, then tap a glowing region next to it. A dotted line is a sea lane between two ports: armies may sail along it (one crossing in ten meets a storm and loses a fifth of its men).
+ru Армия на карте выглядит как диск цвета её стороны; число означает её силу (стоимость её солдат в золоте). Золотое кольцо значит, что она ещё может идти в этом сезоне. Коснитесь её, затем светящегося региона рядом. Пунктир означает морской путь между двумя портами: армии могут плыть по нему (каждый десятый переход попадает в шторм и теряет пятую часть людей).
+
+> BATTLES
+ru БИТВЫ
+
+> Marching into a region held by another side, or by free militia, starts a battle. If both sides have armies and one is yours, you choose: FIGHT IT (play it yourself as a skirmish on a map of that kind of land, with exactly the armies on the world map, and the survivors are carried back) or AUTO-RESOLVE (decided at once: strength against strength, the defender's bonus, the land, a little luck). The loser falls back to a region of its own next door, or is lost. Winners become veterans: +10% strength a rank, up to three.
+ru Вход в регион, который держит другая сторона или свободное ополчение, начинает битву. Если армии есть у обеих сторон и одна из них ваша, выбираете вы: СРАЗИТЬСЯ (сыграть самому как схватку на карте такой земли, ровно с армиями с карты мира, а выжившие вернутся) или АВТОБОЙ (решается сразу: сила против силы, бонус защитника, земля, немного удачи). Проигравший отступает в свой соседний регион или погибает. Победители становятся ветеранами: +10% силы за ранг, до трёх.
+
+> DEFENCE
+ru ОБОРОНА
+
+> A defender gets +20% (+35% at a capital), and the region's own guard: its worth x 250, a capital 1,500 more (less as the war goes on), and a Fort, Works or Nest adds 400. Capitals are hard to take. An army far from its capital fights a little weaker (its supply lines are long).
+ru Защитник получает +20% (+35% в столице) и стражу региона: его ценность x 250, у столицы ещё 1500 (с ходом войны меньше), а Форт, Мастерские или Гнездо добавляют 400. Столицы взять трудно. Армия далеко от своей столицы сражается чуть слабее (её линии снабжения длинные).
+
+> MONEY
+ru ДЕНЬГИ
+
+> Each region pays gold every season (its worth x 50, less where your side lives badly). The more land you hold, the less each new region adds. Armies cost 8% of their worth a season to keep, and regions far from your capital cost more (a sea crossing counts as two steps).
+ru Каждый регион платит золото каждый сезон (его ценность x 50, меньше там, где вашей стороне живётся плохо). Чем больше у вас земли, тем меньше даёт каждый новый регион. Содержание армий стоит 8% их ценности за сезон, а регионы далеко от столицы обходятся дороже (переход по морю считается за два шага).
+
+> UNREST
+ru ВОЛНЕНИЯ
+
+> Regions far from your capital (or from your nearest Fort, Works or Nest), or in a climate your side hates, grow restless; a big empire is restless everywhere. Above 40 a region may rise and become free again. An army standing there, a Church, a Regulator or a Nest calm it.
+ru Регионы далеко от вашей столицы (или от ближайшего Форта, Мастерских или Гнезда) или в климате, который ваша сторона не выносит, становятся беспокойными; в большой империи неспокойно везде. Выше 40 регион может восстать и снова стать свободным. Их успокаивают стоящая там армия, Церковь, Регулятор или Гнездо.
+
+> THE SIDES
+ru СТОРОНЫ
+
+> THE CROWN (purple) holds Rome; it fights a little better in temperate land and dislikes the jungle and the desert; Churches calm its lands, Forts raise its soldiers. THE CLOCKWORK (red) holds Nuremberg; it fights a little better in temperate land and earns as well in the cold; it RUSTS in wet land and the jungle (10% a season, 5% at each sea crossing), and its Trade Posts earn more side by side. THE BROOD (green) is the creatures of its Queen in the Amazon; it CAN'T LIVE IN THE COLD (30% a season, and it can't hold cold land), it fights well in the jungle and the wetlands, its creatures hunt men well (+25% against the Crown, +5% against the Clockwork) but a tenth die in the ships' holds at each sea crossing, and its Swamps turn land wet.
+ru КОРОНА (пурпурная) держит Рим; она сражается чуть лучше на умеренной земле и не любит джунгли и пустыню; Церкви успокаивают её земли, Форты набирают её солдат. ЗАВОДНЫЕ (красные) держат Нюрнберг; они сражаются чуть лучше на умеренной земле и так же хорошо зарабатывают в холоде; они РЖАВЕЮТ на влажной земле и в джунглях (10% за сезон, 5% на каждом морском переходе), а их Торговые фактории приносят больше, стоя рядом. ВЫВОДОК (зелёный) это создания его Королевы в Амазонке; он НЕ МОЖЕТ ЖИТЬ В ХОЛОДЕ (30% за сезон, и он не может удержать холодную землю), хорошо сражается в джунглях и на болотистых землях, его создания хорошо охотятся на людей (+25% против Короны, +5% против Заводных), но десятая часть гибнет в трюмах на каждом морском переходе, а его Болота делают землю влажной.
+
+> WINNING
+ru ПОБЕДА
+
+> A side whose capital is taken is out of the war (for the Brood: the Queen is dead). The war ends when one side is left, or (by the setup) when a side holds 8 of the 15 key regions (the diamonds; capitals are stars), and always at the last season: then the most land wins.
+ru Сторона, чья столица взята, выбывает из войны (для Выводка: Королева мертва). Война кончается, когда остаётся одна сторона, или (по настройке) когда сторона держит 8 из 15 ключевых регионов (ромбы; столицы отмечены звёздами), и всегда в последнем сезоне: тогда побеждает тот, у кого больше всего земли.
+
+> SAVING
+ru СОХРАНЕНИЕ
+
+> The war is saved at the end of every turn. SAVE & LEAVE goes back to your wars; CONTINUE there brings it back.
+ru Война сохраняется в конце каждого хода. СОХРАНИТЬ И ВЫЙТИ возвращает к вашим войнам; ПРОДОЛЖИТЬ там возвращает её.
+
+> Free lands
+ru Свободные земли
+
+> Spring
+ru Весна
+
+> Summer
+ru Лето
+
+> Winter
+ru Зима
+
+> %s is wounded and carried back to %s.
+ru %s ранен, его уносят в %s.
+
+> That army can't go there this turn.
+ru Эта армия не может пойти туда в этот ход.
+
+> The army was lost at sea.
+ru Армия погибла в море.
+
+> The armies join.
+ru Армии объединяются.
+
+> %s wins at %s.
+ru %s побеждает: %s.
+
+> %s holds %s against %s.
+ru %s удерживает %s против: %s.
+
+> %s's army falls back to %s.
+ru Армия стороны %s отступает в %s.
+
+> %s's army has nowhere to fall back to and is lost.
+ru Армии стороны %s некуда отступать, и она погибает.
+
+> %s has fallen: %s took %s.
+ru %s пал: %s взяли %s.
+
+> %s wins the battle of %s.
+ru %s побеждает в битве: %s.
+
+> %s holds %s in the battle against %s.
+ru %s удерживает %s в битве против: %s.
+
+> Not one of your buildings.
+ru Это не ваше здание.
+
+> You don't hold this region.
+ru Вы не держите этот регион.
+
+> This region already has a building.
+ru В этом регионе уже есть здание.
+
+> Something was built here this season.
+ru Здесь уже строили в этом сезоне.
+
+> No swamp grows here (too cold or too dry).
+ru Болото здесь не растёт (слишком холодно или сухо).
+
+> An enemy army stands here.
+ru Здесь стоит вражеская армия.
+
+> Not one of your regiments.
+ru Это не ваш полк.
+
+> Armies are raised only at your capital and your %s.
+ru Армии набирают только в вашей столице и в зданиях «%s».
+
+> Cold: the army at %s loses %d%% of its creatures.
+ru Холод: армия в регионе %s теряет %d%% созданий.
+
+> %s is back and leads the army at %s.
+ru %s вернулся и ведёт армию в регионе %s.
+
+> %s rises against %s and is free again.
+ru %s восстаёт против стороны %s и снова свободен.
+
+> A plague year: every army in the jungle or the wetlands loses a tenth.
+ru Год мора: каждая армия в джунглях или на болотах теряет десятую часть.
+
+> A council meets in Rome: the Crown's lands grow calmer this season.
+ru В Риме собирается собор: земли Короны в этом сезоне спокойнее.
+
+> A council meets in Rome, but Rome is not the Crown's: nothing comes of it.
+ru В Риме собирается собор, но Рим не принадлежит Короне: ничего не выходит.
+
+> A season of storms: sea crossings meet storms three times as often.
+ru Сезон штормов: на морских переходах штормы случаются втрое чаще.
+
+> A good harvest: every side gets 100 gold.
+ru Богатый урожай: каждая сторона получает 100 золота.
+
+> %s begins.
+ru %s: начало.
+
+> The war is over: no one is left.
+ru Война окончена: никого не осталось.
+
+> SAVE & LEAVE
+ru СОХРАНИТЬ И ВЫЙТИ
+
+> AUTO-RESOLVE
+ru АВТОБОЙ
+
+> FIGHT IT
+ru СРАЗИТЬСЯ
+
+> LOOK AT THE MAP
+ru ВЗГЛЯНУТЬ НА КАРТУ
+
+> BACK TO THE WARS
+ru К СПИСКУ ВОЙН
+
+> Delete this war for good?
+ru Удалить эту войну навсегда?
+
+> capital Rome; forts, churches, markets
+ru столица Рим; форты, церкви, рынки
+
+> capital Nuremberg; works and trade posts; rusts in the wet
+ru столица Нюрнберг; мастерские и фактории; ржавеет в сырости
+
+> its Queen in the Amazon; nests and swamps; can't live in the cold
+ru Королева в Амазонке; гнёзда и болота; не выживает в холоде
+
+> LOG
+ru ЖУРНАЛ
+
+> temperate
+ru умеренный
+
+> cold
+ru холодный
+
+> wet
+ru влажный
+
+> jungle
+ru джунгли
+
+> desert
+ru пустыня
+
+> No one
+ru Никто
+
+> no one
+ru никто
+
+> Naples
+ru Неаполь
+
+> Milan
+ru Милан
+
+> Low Countries
+ru Нидерланды
+
+> Rhineland
+ru Рейнланд
+
+> Saxony
+ru Саксония
+
+> Vienna
+ru Вена
+
+> Hungary
+ru Венгрия
+
+> Poland
+ru Польша
+
+> Muscovy
+ru Московия
+
+> Scandinavia
+ru Скандинавия
+
+> London
+ru Лондон
+
+> Scotland
+ru Шотландия
+
+> Lisbon
+ru Лиссабон
+
+> Castile
+ru Кастилия
+
+> Andalusia
+ru Андалусия
+
+> Constantinople
+ru Константинополь
+
+> Morocco
+ru Марокко
+
+> Egypt
+ru Египет
+
+> Sahara
+ru Сахара
+
+> Guinea
+ru Гвинея
+
+> Kongo
+ru Конго
+
+> Luanda
+ru Луанда
+
+> Ethiopia
+ru Эфиопия
+
+> Mozambique
+ru Мозамбик
+
+> The Cape
+ru Мыс Доброй Надежды
+
+> Arabia
+ru Аравия
+
+> Persia
+ru Персия
+
+> Goa
+ru Гоа
+
+> Bengal
+ru Бенгалия
+
+> Malacca
+ru Малакка
+
+> Canton
+ru Кантон
+
+> Manila
+ru Манила
+
+> Nagasaki
+ru Нагасаки
+
+> Siberia
+ru Сибирь
+
+> Tartary
+ru Тартария
+
+> New Holland
+ru Новая Голландия
+
+> Quebec
+ru Квебек
+
+> New England
+ru Новая Англия
+
+> Ohio
+ru Огайо
+
+> Louisiana
+ru Луизиана
+
+> Great Plains
+ru Великие равнины
+
+> New Spain
+ru Новая Испания
+
+> California
+ru Калифорния
+
+> Caribbean
+ru Карибы
+
+> New Granada
+ru Новая Гранада
+
+> Peru
+ru Перу
+
+> The Amazon
+ru Амазонка
+
+> Pará
+ru Пара
+
+> Bahia
+ru Баия
+
+> Minas Gerais
+ru Минас-Жерайс
+
+> Rio de Janeiro
+ru Рио-де-Жанейро
+
+> Mato Grosso
+ru Мату-Гросу
+
+> The Plate
+ru Ла-Плата
+
+> Patagonia
+ru Патагония
+
+> CALL IT OFF
+ru ОТМЕНИТЬ
+
+> RETREAT
+ru ОТСТУПИТЬ
+
+> CALL IT OFF: your army turns back and stays in %s; nothing is lost, but its march this season is spent.
+ru ОТМЕНИТЬ: армия поворачивает назад и остаётся в регионе %s; ничего не потеряно, но её поход в этом сезоне истрачен.
+
+> RETREAT: your army falls back to %s and loses %d%% of its men to the rear guard; %s is given up to %s.
+ru ОТСТУПИТЬ: армия отходит в регион %s и теряет %d%% людей в арьергарде; регион %s отдан стороне %s.
+
+> %s calls off the attack on %s.
+ru %s отменяет атаку на %s.
+
+> %s's army retreats from %s to %s; %s takes %s.
+ru Армия стороны %s отступает из %s в %s; %s занимает %s.
+
+> There is no army here to take away.
+ru Здесь нет армии, которую можно увести.
+
+> A capital is never given up: its army must stand and fight.
+ru Столицу никогда не сдают: её армия должна стоять и сражаться.
+
+> NO WAY OUT: no region of your side next door is free of the enemy. Your army must fight.
+ru НЕКУДА ОТСТУПАТЬ: рядом нет ни одного вашего региона без врага. Армия должна сражаться.
+
+> A WAY OUT
+ru ПУТЬ К ОТСТУПЛЕНИЮ
+
+> The battle question shows your odds. Attacking, CALL IT OFF turns your army back: it stays where it was and loses nothing, but its march this season is spent. Defending, RETREAT takes your army to the safest region of yours next door, losing a tenth of its men, and gives the region up. A capital is never given up, and with no free region of yours next door there is no way out. A march into a region with no army in it asks first only when you would probably lose. The computers retreat and call off too when it is hopeless.
+ru Окно битвы показывает ваши шансы. При атаке ОТМЕНИТЬ поворачивает армию назад: она остаётся на месте и ничего не теряет, но её поход в этом сезоне истрачен. При обороне ОТСТУПИТЬ уводит армию в самый безопасный соседний ваш регион, она теряет десятую часть людей, а регион сдаётся. Столицу никогда не сдают, а если рядом нет свободного вашего региона, отступать некуда. Поход в регион без армии спрашивает подтверждения, только если вы, скорее всего, проиграете. Компьютеры тоже отступают и отменяют атаки, когда дело безнадёжно.
+
+> %s attacks %s, held by its free militia.
+ru %s атакует %s, которую держит местное ополчение.

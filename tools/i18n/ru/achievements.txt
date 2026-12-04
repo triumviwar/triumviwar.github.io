@@ -1,0 +1,199 @@
+# Russian for tools/i18n/achievements.txt (see docs/more_languages.md)
+
+> ACHIEVEMENTS
+ru ДОСТИЖЕНИЯ
+
+> ACHIEVEMENT EARNED
+ru ДОСТИЖЕНИЕ ПОЛУЧЕНО
+
+> %d of %d earned
+ru Получено: %d из %d
+
+> %d of %d
+ru %d из %d
+
+> %d OF %d
+ru %d ИЗ %d
+
+> EARNED %04d-%02d-%02d
+ru ПОЛУЧЕНО %04d-%02d-%02d
+
+> A hidden achievement: it shows itself when you earn it.
+ru Скрытое достижение: оно откроется, когда вы его получите.
+
+> The 29 achievements: hard feats in the campaign, against the computer, in the world war and online, with your progress.
+ru 29 достижений: трудные подвиги в кампании, против компьютера, в мировой войне и по сети, с вашим прогрессом.
+
+> The Iron Crown
+ru Железная корона
+
+> Finish every mission of the campaign on HARD in IRONMAN.
+ru Пройдите все миссии кампании на СЛОЖНОМ в ЖЕЛЕЗНОМ РЕЖИМЕ.
+
+> Every Road Taken
+ru Все дороги пройдены
+
+> See all the campaign's pictures. They hang on different choices, versions and sides.
+ru Увидьте все картины кампании. Они зависят от разных выборов, версий и сторон.
+
+> Between Two Fires, Twice
+ru Меж двух огней, дважды
+
+> Win the Siege of Concórdia and the Jungle Front in both their FRESH and GROWN versions.
+ru Выиграйте Осаду Конкордии и Фронт в джунглях в обеих версиях: СВЕЖЕЙ и РАЗРОСШЕЙСЯ.
+
+> That Is Not How It Went
+ru Всё было не так
+
+> Win a mirror mission the King says never happened (the Fürth Line as the Machine, the Specimens as the creatures), on HARD.
+ru Выиграйте зеркальную миссию, которой, по словам Короля, никогда не было (Фюртская линия за Машину, Образцы за существ), на СЛОЖНОМ.
+
+> Not One Left Behind
+ru Никого не бросили
+
+> In the Thirteenth Hour, bring every townsman out of Nuremberg and Jakob's drawings with them, on HARD.
+ru В миссии «Тринадцатый час» выведите из Нюрнберга всех горожан вместе с чертежами Якоба, на СЛОЖНОМ.
+
+> Thirty Seconds at the Quay
+ru Тридцать секунд у пристани
+
+> In Paris, take Varenne before he reaches the boat, without burning Notre-Dame, on HARD.
+ru В Париже схватите Варенна, пока он не добрался до лодки, не спалив Нотр-Дам, на СЛОЖНОМ.
+
+> No Stone Thrown
+ru Ни одного брошенного камня
+
+> In the City of Gears, hold the night without striking a single townsman and with the valley's temper never past half.
+ru В Городе шестерён продержитесь ночь, не ударив ни одного горожанина, и не дайте нраву долины перейти за половину.
+
+> Walk Softly
+ru Тише шаг
+
+> In the Specimens, cage every young creature and take the eggs without waking the nest once.
+ru В миссии «Образцы» поймайте в клетки всех детёнышей и заберите яйца, ни разу не разбудив гнездо.
+
+> Rome Holds
+ru Рим устоял
+
+> Win the last mission by HOLDING ROME on HARD.
+ru Выиграйте последнюю миссию, УДЕРЖАВ РИМ, на СЛОЖНОМ.
+
+> Nine Thrones
+ru Девять тронов
+
+> Beat the HARD OPTIMAL computer with every faction against every faction: all nine matchups.
+ru Победите СЛОЖНЫЙ ОПТИМАЛЬНЫЙ компьютер каждой фракцией против каждой фракции: все девять пар.
+
+> Two Against One
+ru Двое на одного
+
+> Win a 1 v 2 against two HARD computers.
+ru Выиграйте 1 на 2 против двух СЛОЖНЫХ компьютеров.
+
+> Not a Stone Lost
+ru Ни камня не потеряно
+
+> Beat the HARD computer without losing a single building.
+ru Победите СЛОЖНЫЙ компьютер, не потеряв ни одного здания.
+
+> Kill the Queen
+ru Убить Королеву
+
+> Beat a HARD Brood computer by killing its Brood Mother before 9:00.
+ru Победите СЛОЖНЫЙ компьютер за Выводок, убив его Матку до 9:00.
+
+> Surrender Accepted
+ru Капитуляция принята
+
+> Make a HARD computer say gg and leave before 10:00.
+ru Заставьте СЛОЖНЫЙ компьютер написать gg и уйти до 10:00.
+
+> Greed Is Good
+ru Жадность во благо
+
+> Beat the HARD computer with four halls up before your first army unit is trained.
+ru Победите СЛОЖНЫЙ компьютер, поставив четыре главных здания до того, как обучен ваш первый боевой юнит.
+
+> Canister!
+ru Картечь!
+
+> Kill 40 enemies with canister shot in one match.
+ru Убейте 40 врагов картечью за один матч.
+
+> The Gun Line
+ru Линия пушек
+
+> Set your guns before contact in ten separate fights in one match.
+ru Разверните пушки до столкновения в десяти отдельных боях за один матч.
+
+> Play Them Home
+ru Под музыку домой
+
+> Win with a full band (Drummer, Fifer, Piper) that never lost a man, playing a solo in the last fight.
+ru Победите с полным оркестром (Барабанщик, Флейтист, Волынщик), не потерявшим ни одного человека и сыгравшим соло в последнем бою.
+
+> The Hydra
+ru Гидра
+
+> Link a three-headed Brass Serpent and kill 30 enemies with it in one match.
+ru Соедините трёхглавого Латунного змея и убейте им 30 врагов за один матч.
+
+> Never Run Down
+ru Завод не кончается
+
+> Win as the Clockwork without a single unit running out of wind.
+ru Победите за Заводных так, чтобы ни у одного юнита ни разу не кончился завод.
+
+> The Old Man of the Forest
+ru Старик из леса
+
+> As the Brood, have your Tyrant Sire kill 50 enemies in one match and live.
+ru За Выводок: пусть ваш Самец-тиран убьёт 50 врагов за один матч и выживет.
+
+> Nothing Wasted
+ru Ничего не пропало
+
+> As the Clockwork, sweep 3,000 cogs of wrecks with Great Winders in one match.
+ru За Заводных: соберите Великими ключниками обломков на 3000 шестерён за один матч.
+
+> Dry Powder
+ru Сухой порох
+
+> As the Crown, win without a single musket man ever standing empty of powder.
+ru За Корону: победите так, чтобы ни один стрелок ни разу не остался без пороха.
+
+> The World Is Ours
+ru Мир принадлежит нам
+
+> Win a three-side World War on HARD by taking both enemy capitals, once with each faction.
+ru Выиграйте Мировую войну трёх сторон на СЛОЖНОМ, взяв обе вражеские столицы, по разу каждой фракцией.
+
+> Not One Capital
+ru Ни одной столицы
+
+> Win a three-side World War on HARD without ever losing a region you started with.
+ru Выиграйте Мировую войну трёх сторон на СЛОЖНОМ, ни разу не потеряв ни одного стартового региона.
+
+> From the Losers' Bracket
+ru Из нижней сетки
+
+> Win a double-elimination tournament of 8 or more human players after losing a match on the way.
+ru Выиграйте турнир на выбывание после двух поражений с 8 или более живыми игроками, проиграв по пути матч.
+
+> Three Banners
+ru Три знамени
+
+> Win online against human players with all three factions, five wins each.
+ru Побеждайте по сети живых игроков всеми тремя фракциями, по пять побед каждой.
+
+> The Last Stroke
+ru Последний удар
+
+> In the Thirteenth Hour, still be holding the west gate with Hollweg alive when the countdown reaches its very last second.
+ru В миссии «Тринадцатый час» удерживайте западные ворота с живым Холльвегом, когда отсчёт дойдёт до самой последней секунды.
+
+> The King's Pipe
+ru Трубка Короля
+
+> Hear every one of the King's corrections: win every mission's mistaken version, the side the King says it did not go that way.
+ru Услышьте все поправки Короля: выиграйте ошибочную версию каждой миссии, за ту сторону, про которую Король говорит, что всё было не так.
