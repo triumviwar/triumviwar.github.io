@@ -30,7 +30,7 @@ const SHEETS := {
 	"clock_soldier": [78, 66, 39, 56],
 	# tier 2: the Springer (tools/import_springer.py prints this line); its walk is a hop, plus a JUMP strip (8 frames) and the raised
 	# arm for shooting at flyers (attack_up)
-	"springer": [108, 80, 54, 69],
+	"springer": [108, 94, 54, 83],   # (14 px more room on top since 0.38.361: the painted jump's long spring)
 	# the air (tools/import_cuckoo.py prints these): the Swift (fly loop as idle and walk, attack, death) and the Ticking Owl
 	# (the same, its swoop as the attack, and the bomb drop)
 	"cuckoo": [74, 55, 37, 44],

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.361": ["Nouveaux dessins : le saut du Sauteur est peint dans toutes les directions : il comprime son ressort, s'élance dessus tout étiré, les bras levés, et atterrit en rebondissant."],
 	"0.38.360": ["Nouveaux dessins : le Remonteur qui marche derrière l'armée en la remontant est peint dans toutes les directions, il avance en tournant la manivelle."],
 	"0.38.359": ["Nouveaux dessins : le Remonteur tourne maintenant vraiment une manivelle quand il remonte et répare, peint dans toutes les directions (c'était une minuscule manivelle dessinée sur des bras raides)."],
 	"0.38.358": ["Nouveaux dessins : le coup d'épée du Soldat-horloge vers la gauche, en bas à gauche et en haut à gauche est peint : l'épée levée au-dessus de la tête puis abattue d'un coup franc, le bouclier gardé au bras."],

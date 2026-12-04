@@ -1,4 +1,6 @@
-"""Import the Springer's sheets (art/redraws/jack_*.png, navy background RGB 0,22,48, rows = directions S SE E NE N; the west
+"""AFTER IT (0.38.361): pad every strip 14 px on top (the cell is 108 x 94, anchor (54, 83) in scripts/cw_art.gd: the painted
+jump's long spring needs the room) and run tools/import_jack_jump.py (the jump is ChatGPT's).
+Import the Springer's sheets (art/redraws/jack_*.png, navy background RGB 0,22,48, rows = directions S SE E NE N; the west
 views are the east ones mirrored in the game) into the game's unit strips:
   assets/units/springer/{idle,walk,jump,attack_r,attack_l,attack_up,death}_{s,se,e,ne,n}.png (frames side by side, one canvas)
 the card portrait assets/icons/springer.png, and prints the scripts/cw_art.gd SHEETS line and the drill tips for
