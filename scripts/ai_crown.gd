@@ -125,6 +125,13 @@ func _line_keeps(u: Unit) -> bool:
 	return gn != null and gn.keeps(u)
 
 
+## (crown-wave-guns "lone") the wave's strength is its fighters: two Field Cannons (8 supply) alone are no wave.
+func _wave_strength(wave: Array) -> int:
+	if AICrownWaveGuns.on("lone"):
+		return AICrownWaveGuns.wave_supply(wave)
+	return _army_supply(wave)
+
+
 var mic: AICrownMicro = null     # (crown-micro) the men's fight against the Brood (scripts/ai_crown_micro.gd)
 var cav: AICavMicro = null       # (crown-coach-cavalry) the riders' hit and run (scripts/ai_cav_micro.gd)
 
@@ -2911,6 +2918,8 @@ func _army() -> void:
 		AIWr1000CrownMirror.army_tick(self)     # (wr1000-crown-mirror: its mirror experiments on the wave)
 	_tg("crown/harass")
 	hc().army_tick()            # (ai-harass-crown: the squads, the hall guards, hitting back)
+	_tg("crown/loneguns")
+	AICrownWaveGuns.lone_tick(self)      # (crown-wave-guns "lone": a gun alone by the enemy goes back to its men)
 	_tg("army/screen")
 	super()
 

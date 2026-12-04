@@ -22,6 +22,7 @@ var next_s5 := 5.0
 var next_s10 := 10.0
 var next_s1 := 1.0
 var cff = null              # (crown-field-fixes: frozen firearm men and the Crown's guns lost, tools/cff_watch.gd)
+var cwg = null              # (crown-wave-guns: the Crown's lone guns, tools/cwg_watch.gd)
 var afb = null              # (ai-fixes-b: the wheels' stuck time and the Crown's fights at its halls below, tools/afb_watch.gd)
 var minutes: Array = []
 var events: Array = []
@@ -124,6 +125,9 @@ func _process(delta: float) -> bool:
 		if cff == null:
 			cff = load("res://tools/cff_watch.gd").new(g, self, n)
 		cff.tick()
+		if cwg == null:
+			cwg = load("res://tools/cwg_watch.gd").new(g, self, n)
+		cwg.tick()
 		if sw == null:
 			sw = load("res://tools/stray_watch.gd").new(g, n)      # (ai-strays: the stray detector, result.json "strays")
 		sw.tick()
@@ -210,6 +214,7 @@ func _crown_counters() -> Dictionary:
 		d.merge(preload("res://scripts/ai_crown_brood_fix.gd").counters(tm))      # (crown-brood-fix: its changes' counters)
 		d.merge(preload("res://scripts/ai_crown_brood_late.gd").counters(tm))     # (crown-brood-late: its parts' counters)
 		d.merge(preload("res://scripts/ai_crown_micro.gd").counters(tm))          # (crown-micro: its parts' counters)
+		d.merge(AICrownWaveGuns.counters(tm))     # (crown-wave-guns: waits, falls back to the guns, lone guns sent back)
 		var sg = a.get("siege")
 		if sg != null:
 			d["siege_pushes"] = sg.get("pushes")       # (crown-1000-brood: every siege push, what it killed, lost and broke)
@@ -782,6 +787,8 @@ func _finish() -> void:
 		"float_ai": range(n).map(func(tm: int) -> Dictionary: return AIFloat.report(_ai(tm))),   # (ai-float-posts: what the spend rule did)
 		"afb": afb.report() if afb != null else {},
 		"cff": cff.report() if cff != null else {},
+		"cwg": cwg.report() if cwg != null else {},
+		"gunhunt": _gunhunt(),
 		"strays": sw.report() if sw != null else {},
 		"units_mgr": _units_mgr(),
 		"slots": slots, "end": int(round(g.clock)), "over": g.over,
@@ -845,3 +852,15 @@ func _log_roots(tm: int) -> void:
 		var home := Vector2(g.starts[tm]) + Vector2(2.5, 2.0)
 		events.append({"t": int(g.clock), "p": tm, "ev": "root", "kind": String(u.kind), "at": [c.x, c.y], "canon": [cc.x, cc.y],
 			"d": snappedf(Vector2(c).distance_to(home), 0.1)})
+
+
+## (crown-wave-guns) every computer's hunts of lone enemy guns (scripts/ai_gun_hunt.gd), by team.
+func _gunhunt() -> Dictionary:
+	var out := {}
+	if g == null:
+		return out
+	for a in g.ais:
+		var h = a.get("_gun_hunt")
+		if h != null:
+			out[str(a.team)] = h.n.duplicate()
+	return out

@@ -481,6 +481,7 @@ func _form(ground: Array, bc: Vector2, near_o: Unit, foes: Array) -> bool:
 	c = _same_level(c, lvl, bc)
 	_c = c
 	st = "form"
+	_approach_on = false
 	_t0 = game.clock
 	_last_form = game.clock
 	var n := lay(ground, c, _face, false)
@@ -514,6 +515,7 @@ func _form_piece(ground: Array, bc: Vector2, pc: Building) -> bool:
 	if _face == Vector2.ZERO:
 		return false
 	_piece_pt = near
+	_approach_on = false
 	var nd: float = (near - bc).dot(_face)
 	var c: Vector2 = _same_level(bc + _face * clampf(nd - FORM_D - 60.0, 0.0, 260.0), game.level_of(bc), bc)
 	_c = c
@@ -543,6 +545,7 @@ func _form_approach(ground: Array, bc: Vector2, target: Vector2) -> bool:
 	if _face == Vector2.ZERO:
 		return false
 	_piece_pt = target
+	_approach_on = true
 	_c = bc
 	st = "form"
 	_t0 = game.clock
@@ -579,15 +582,30 @@ func _forming(ground: Array, target: Vector2, contact: bool, foes: Array) -> boo
 	var share := settle(_face, st == "form" or reach)
 	if contact:
 		return _fight_begin(ground)         # (they came to us: the line shoots where it stands)
+	var wg := AICrownWaveGuns.on("wait")
 	if foes.is_empty() and game.clock - _t0 > 4.0:
 		if _piece_pt == Vector2.INF:
 			lost_sight += 1
 			return _reset(ground, target, "'s line has lost sight of the enemy it formed for: it marches on")
-		return _reset(ground, target, "")
+		if not (wg and _approach_on and game.clock - _t0 < AICrownWaveGuns.WAIT_MAX):
+			return _reset(ground, target, "")
+		# (crown-wave-guns "wait": the halt before the enemy's base walks on to it in line with its guns; it gave up after
+		# 4 s with no enemy in sight, and the wave walked on unformed: the owner's game, Cinder Steps 8:25 halt, 8:34 met
+		# unformed, 0 of 2 guns set)
 	if st == "set":
 		if _guns_set() or game.clock - _t0 > SET_MAX:
 			_step(foes)
 		return true
+	if wg and st in ["form", "step"] and AICrownWaveGuns.lag(self) > AICrownWaveGuns.LAG:
+		# (crown-wave-guns "wait": THE LINE WAITS FOR ITS GUNS; the enemy near and the guns far behind: the men fall back to
+		# the guns rather than stand out alone; else they wait for them where they stand)
+		if AICrownWaveGuns.danger(self, foes) and game.clock - _wg_back_t > AICrownWaveGuns.BACK_COOL and _back_to_guns(ground):
+			return true
+		if game.clock - _t0 <= AICrownWaveGuns.WAIT_MAX:
+			if _wg_wait_for != _t0:
+				_wg_wait_for = _t0
+				AICrownWaveGuns.count(ai.team, "waits")
+			return true
 	var guns_up := _guns_at_spots()
 	if (share >= FORMED and (st == "form" or guns_up)) or game.clock - _t0 > (FORM_MAX if st == "form" else STEP_MAX):
 		_step(foes)
@@ -597,6 +615,33 @@ func _forming(ground: Array, target: Vector2, contact: bool, foes: Array) -> boo
 ## The formed line goes on: while the nearest enemy known is beyond the guns' reach from behind the line, a STEP_LEN step
 ## of everyone, guns too (packed, they keep up: the line waits for them at each halt); once in their reach the guns set up
 ## where they are and the line walks on alone to just inside musket reach (an attack-move: they stop to fire as one).
+## (crown-wave-guns "wait") The front rank laid again GUN_BACK ahead of the guns' middle (the men back to their guns).
+var _wg_back_t := -99.0
+var _wg_wait_for := -1.0
+var _approach_on := false        # (crown-wave-guns) the line formed for the halt before the enemy's base
+
+
+func _back_to_guns(ground: Array) -> bool:
+	var gm := AICrownWaveGuns.guns_mid(self)
+	if gm == Vector2.INF or _face == Vector2.ZERO:
+		return false
+	var c: Vector2 = _same_level(gm + _face * (GUN_BACK * Defs.TILE), game.level_of(gm), gm)
+	var ahead: float = (_c - c).dot(_face)
+	if ahead < AICrownWaveGuns.LAG:
+		return false
+	var c0 := _c
+	_c = c
+	if lay(ground, c, _face, false) == 0:
+		_c = c0
+		return false
+	st = "form"
+	_t0 = game.clock
+	_wg_back_t = game.clock
+	AICrownWaveGuns.count(ai.team, "backs")
+	_say("'s line falls back %d px to its guns before the enemy comes on (they were %d px behind their places): it forms there" % [int(ahead), int(AICrownWaveGuns.lag(self))])
+	return true
+
+
 func _step(foes: Array, hold_ok := true) -> void:
 	var nd := INF
 	for o in foes:
@@ -862,6 +907,7 @@ func _reset(ground: Array, target: Vector2, why: String) -> bool:
 	st = ""
 	_spot.clear()
 	_piece_pt = Vector2.INF
+	_approach_on = false
 	if why != "":
 		_say(why)
 	if was == "close":
