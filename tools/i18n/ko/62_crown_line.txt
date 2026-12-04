@@ -1,0 +1,22 @@
+# Korean for tools/i18n/62_crown_line.txt (see docs/more_languages.md)
+
+> %s's wave forms its musket line before the enemy army ahead (%s): %s muskets in %s rank(s), %s gun(s) behind them.
+ko %s의 공격대가 앞의 적 군대(%s) 앞에서 머스킷 전열을 갖춥니다: 머스킷 %s정이 %s열, 그 뒤에 포 %s문.
+
+> %s's wave meets the enemy before its line is formed: %s muskets deploy into a line under fire.
+ko %s의 공격대가 전열을 갖추기 전에 적과 마주칩니다. 머스킷 %s정이 사격을 받으며 전열을 펼칩니다.
+
+> %s's musket line has won the field: it forms up again and goes on.
+ko %s의 머스킷 전열이 싸움에서 이겼습니다. 다시 대열을 갖추고 전진합니다.
+
+> %s's musket line is losing the fight (%s lost for %s): it falls back toward its guns in order.
+ko %s의 머스킷 전열이 밀리고 있습니다 (손실 %s, 적 손실 %s). 질서 있게 포 쪽으로 물러납니다.
+
+> %s meets the force at its buildings with a musket line: %s muskets facing it, %s gun(s) behind them.
+ko %s(은)는 건물에 온 적을 머스킷 전열로 맞습니다: 머스킷 %s정이 마주하고, 그 뒤에 포 %s문.
+
+> %s's wave forms its musket line before the enemy's %s: %s muskets in %s rank(s), %s gun(s) behind them to break it.
+ko %s의 공격대가 적의 %s 앞에서 머스킷 전열을 갖춥니다: 머스킷 %s정이 %s열, 그 뒤에 부술 포 %s문.
+
+> %s's wave halts out of reach of the enemy's base and forms its musket line: %s muskets in %s rank(s), %s gun(s) behind them.
+ko %s의 공격대가 적 기지 사거리 밖에서 멈춰 머스킷 전열을 갖춥니다: 머스킷 %s정이 %s열, 그 뒤에 포 %s문.

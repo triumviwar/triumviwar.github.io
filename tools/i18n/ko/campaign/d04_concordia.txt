@@ -1,0 +1,490 @@
+# Korean for tools/i18n/campaign/d04_concordia.txt (see docs/more_languages.md)
+
+> A family's house
+ko 한 가족의 집
+
+> The valley's church
+ko 골짜기의 교회
+
+> TURNING BACK
+ko 돌려보내는 중
+
+> TURNED BACK!
+ko 돌려보냄!
+
+> Raise the Clocktower over the mine's old shaft: send your Winders to its site. Everything in the city runs from it.
+ko 광산의 옛 수갱 위에 시계탑을 세우십시오: 태엽공을 그 부지로 보내십시오. 도시의 모든 것이 그것으로 돌아갑니다.
+
+> Raise the Clocktower: Winders to its site.
+ko 시계탑 건설: 태엽공을 부지로.
+
+> Build the Mainspring at its site beside the Escapement. It winds the Tension the Clock Aviary and its Swifts are made with.
+ko 탈진기 옆 부지에 주태엽을 지으십시오. 주태엽은 태엽 새장과 칼새를 만드는 데 쓰이는 장력을 감습니다.
+
+> Build the Cog Press at its site north of the tower: it brings the cogs that pay for soldiers at the Light Works.
+ko 탑 북쪽 부지에 톱니 압착기를 지으십시오: 경공방에서 병사를 만드는 데 드는 톱니를 가져옵니다.
+
+> Build the CLOCK AVIARY at its site: the machines' birds fly from it.
+ko 부지에 태엽 새장을 지으십시오: 기계 새들이 그곳에서 날아오릅니다.
+
+> Make two Swifts at the Clock Aviary: {swifts} of 2. Pick the Aviary and press SWIFT.
+ko 태엽 새장에서 칼새 두 기를 만드십시오: {swifts} / 2. 새장을 고르고 칼새를 누르십시오.
+
+> Map the three ways up to the plateau: {mapped} of 3. Fly a Swift over the cart road (west), the pine path (north-west) and the ranch track (south). The land stays dark, and whoever walks on it unseen, until a Swift has flown over it.
+ko 고원으로 오르는 세 길을 지도에 담으십시오: {mapped} / 3. 칼새를 수레길(서쪽), 소나무 오솔길(북서쪽), 목장 길(남쪽) 위로 날리십시오. 칼새가 그 위를 날기 전까지는 땅이 어둡게 남고, 그 위를 걷는 자도 보이지 않습니다.
+
+> Map the three ways up: {mapped} of 3. Fly a Swift over each.
+ko 오르는 세 길 지도 작성: {mapped} / 3. 각 길 위로 칼새를 날리십시오.
+
+> The valley's captain rides up the cart road in {clock:captain}.
+ko 골짜기의 대장이 {clock:captain} 뒤 수레길로 말을 타고 올라옵니다.
+
+> The valley's captain waits on the cart road below the west ramp to talk. Walk Meister Hollweg down to him and keep him there a moment: the council's speaker goes with him.
+ko 골짜기의 대장이 서쪽 경사로 아래 수레길에서 대화하려고 기다립니다. 홀베크 장인을 그에게 걸어 내려 보내 잠시 머물게 하십시오: 의회 대변인이 함께 갑니다.
+
+> The valley's men are on the plateau: drive them off. {raid_left} left.
+ko 골짜기 사람들이 고원에 올라왔습니다: 몰아내십시오. 남은 수: {raid_left}.
+
+> The first quarter must stand: {houses} of {houses_n} houses.
+ko 첫 구역이 버텨야 합니다: 집 {houses} / {houses_n}채.
+
+> Meister Hollweg must live. Hurt, he falls back to the tower.
+ko 홀베크 장인은 살아남아야 합니다. 다치면 탑으로 물러납니다.
+
+> The valley's people come up the road with torches. Your machines will strike no man of the valley: TURN THEM BACK (stand fighters round one, none of the militia by him, a moment) and PUT OUT the fires (any of your men by a burning building). Turned back: {turned_back}.
+ko 골짜기 사람들이 횃불을 들고 길을 올라옵니다. 당신의 기계는 골짜기의 누구도 치지 않습니다: 그들을 돌려보내고(한 사람 주위에 전투 유닛을 잠시 세우되 근처에 민병대가 없어야 함) 불을 끄십시오(불타는 건물 옆에 아군 아무나). 돌려보낸 수: {turned_back}.
+
+> Turn the torch-bearers back (fighters round one) and put out fires. Turned back: {turned_back}.
+ko 횃불 든 자들을 돌려보내고(한 사람 주위에 전투 유닛) 불을 끄십시오. 돌려보낸 수: {turned_back}.
+
+> The valley's temper: {temper} of {temper_top}. Every fire raises it, a burnt house twice; at the top the militia rides at once.
+ko 골짜기의 분노: {temper} / {temper_top}. 불이 날 때마다 오르고, 타 버린 집은 두 배로 올립니다. 꼭대기에 이르면 민병대가 즉시 출격합니다.
+
+> The crates of 2767 lie in the mine's deepest gallery (north-east, behind the spoil heaps). Bring Meister Hollweg there and keep him there a while: only he knows the seal.
+ko 2767년의 상자들이 광산의 가장 깊은 갱도(북동쪽, 폐석 더미 뒤)에 있습니다. 홀베크 장인을 그곳에 데려가 한동안 머물게 하십시오: 봉인은 그만이 압니다.
+
+> The valley's militia attacks at dawn, up all three ways. Hold the city until the attack breaks: {attack_left} of the attackers left.
+ko 골짜기의 민병대가 새벽에 세 길 모두로 공격해 옵니다. 공격이 꺾일 때까지 도시를 지키십시오: 남은 공격자 {attack_left}.
+
+> Hold the city until the attack breaks: {attack_left} left.
+ko 공격이 꺾일 때까지 도시 사수: 남은 수 {attack_left}.
+
+> The Clocktower must stand.
+ko 시계탑이 버텨야 합니다.
+
+> Burn the city's first quarter before it takes root: {houses} houses stand. Torches set them alight; muskets do the rest.
+ko 도시의 첫 구역이 뿌리내리기 전에 불태우십시오: 집 {houses}채가 서 있습니다. 횃불로 불을 붙이고, 나머지는 머스킷이 처리합니다.
+
+> Or bring down the Clocktower, or Meister Hollweg himself.
+ko 또는 시계탑이나 홀베크 장인 본인을 쓰러뜨리십시오.
+
+> The southern highlands of Brazil, 2773. Over an old mine Meister Hollweg founds Concórdia, a city that governs itself. The valley below fears it from the first day.
+ko 브라질 남부 고원, 2773년. 홀베크 장인은 옛 광산 위에 스스로 다스리는 도시 콩코르지아를 세웁니다. 아래 골짜기는 첫날부터 그 도시를 두려워합니다.
+
+> Meister Hollweg's guild and its families, founding a city on the southern highlands.
+ko 남부 고원에 도시를 세우는 홀베크 장인의 길드와 그 가족들.
+
+> The Valley
+ko 골짜기
+
+> The colonists of the valley below: Captain Arruda's militia, the ranchers, the town and its priest.
+ko 아래 골짜기의 정착민: 아후다 대장의 민병대, 목장주들, 마을과 그 사제.
+
+> Citizen Morel
+ko 시민 모렐
+
+> Captain Arruda
+ko 아후다 대장
+
+> Padre Anselmo
+ko 안셀무 신부
+
+> He named it for concord. The valley named it otherwise.
+ko 그는 화합을 기려 그 이름을 지었소. 골짜기는 다른 이름으로 불렀지.
+
+> Two years after he left my Crown, Hollweg bought a dead mine at the bottom of the world, and built a city on it that answered to nobody.
+ko 나의 왕관을 떠난 지 두 해 뒤, 홀베크는 세상 끝자락의 버려진 광산을 사서 그 위에 누구에게도 답하지 않는 도시를 세웠소.
+
+> A city that governs itself. A council of masters, every voice a wheel, and the wheels in time. That was the plan.
+ko 스스로 다스리는 도시. 장인들의 의회, 목소리 하나하나가 바퀴이고, 그 바퀴들이 박자를 맞추는 곳. 그것이 계획이었습니다.
+
+> Rome had said those very words were a sin. I said them louder.
+ko 로마는 바로 그 말이 죄라고 했습니다. 저는 그 말을 더 크게 했지요.
+
+> A ship from Lisbon brought us a man I never thought I would need: Etienne Varenne, the Assembly's orator, whom the King had spared and sent away.
+ko 리스본에서 온 배가 제가 필요하리라 생각지도 못한 사람을 데려왔습니다: 국왕이 살려 주고 추방한 의회의 연설가, 에티엔 바렌이었지요.
+
+> A ship from Lisbon brought us one of the Assembly's men, Citizen Morel. Varenne was dead. Morel had not forgiven anyone for it.
+ko 리스본에서 온 배가 의회 사람 하나, 시민 모렐을 데려왔습니다. 바렌은 죽었고, 모렐은 그 일로 아무도 용서하지 않았지요.
+
+> The tower first. Over the old shaft, where the ground is sound. Everything else turns round it.
+ko 탑이 먼저다. 땅이 단단한 옛 수갱 위에. 다른 모든 것은 그 주위를 돈다.
+
+> The tower's site is marked by the shaft, Meister. Send the Winders; four hands raise it quickly.
+ko 탑 부지는 수갱으로 표시돼 있습니다, 장인님. 태엽공을 보내십시오. 네 손이면 금방 세웁니다.
+
+> And look how little we know of this place. Everything off the plateau is dark to us: anyone could walk up those roads and we would not see him.
+ko 그리고 우리가 이곳을 얼마나 모르는지 보게. 고원 밖은 모두 깜깜하네: 누가 저 길로 걸어 올라와도 우린 보지 못할 걸세.
+
+> The tower stands. Now the spring, then the birds. I want this country mapped from the air, every road, before the first winter.
+ko 탑이 섰다. 이제 태엽, 그다음은 새들이다. 첫 겨울이 오기 전에 이 땅의 모든 길을 하늘에서 지도에 담고 싶네.
+
+> The tower's gears are turning, Meister. Keep the soldiers on the gear rings round our buildings: there they stay wound. Off the gears they run down in a minute or so.
+ko 탑의 톱니바퀴가 돌고 있습니다, 장인님. 병사들을 우리 건물 주위의 톱니바퀴 고리 위에 두십시오: 거기서는 태엽이 감긴 채로 있습니다. 톱니바퀴를 벗어나면 1분쯤 뒤 태엽이 풀립니다.
+
+> The Aviary runs on Tension, Meister, and Tension comes from the Mainspring. Its site is by the Escapement.
+ko 새장은 장력으로 돌아갑니다, 장인님. 그리고 장력은 주태엽에서 나옵니다. 그 부지는 탈진기 옆입니다.
+
+> While the Aviary rises: the city has cogs for now, not for ever. The press north of the tower brings more, and the Light Works turns them into soldiers.
+ko 새장이 올라가는 동안에: 도시의 톱니는 지금은 있지만 영원하진 않습니다. 탑 북쪽의 압착기가 더 가져오고, 경공방이 그것을 병사로 바꿉니다.
+
+> The spring is wound. Now the Aviary: its site is east of the tower. A Winder or two will raise it.
+ko 태엽이 감겼습니다. 이제 새장입니다: 부지는 탑 동쪽입니다. 태엽공 한둘이면 세울 겁니다.
+
+> The Aviary is up. Pick it and make Swifts. Little brass birds: they fight only other birds, but they see a long way.
+ko 새장이 섰습니다. 고르고 칼새를 만드십시오. 작은 황동 새들입니다: 다른 새들하고만 싸우지만 멀리까지 봅니다.
+
+> Fly them down the three ways: the cart road west, the pine path north-west, the ranch track south. What a bird has seen, the guild knows.
+ko 세 길을 따라 날리십시오: 서쪽 수레길, 북서쪽 소나무 오솔길, 남쪽 목장 길. 새가 본 것은 길드가 압니다.
+
+> A way up is mapped.
+ko 오르는 길 하나를 지도에 담았습니다.
+
+> There. The whole country under one eye. Ulrich, have it copied onto the council's table.
+ko 됐다. 온 땅이 한눈에 들어오는군. 울리히, 이걸 의회 탁자에 옮겨 그려 두게.
+
+> A city without a lord, Meister. I have heard this sermon before. I preached it, in Virginia and in Paris.
+ko 영주 없는 도시라, 장인. 이 설교는 전에도 들었소. 버지니아와 파리에서 내가 설교했던 것이니.
+
+> Yours was made of men, Varenne. Mine is made of wheels. Wheels keep time.
+ko 당신의 것은 사람으로 만들어졌소, 바렌. 내 것은 바퀴로 만들어졌지. 바퀴는 박자를 지키오.
+
+> Paris burned keeping time. I watched it from a boat.
+ko 파리는 박자를 지키다 불탔소. 나는 배에서 그것을 지켜보았지.
+
+> No lord and no bishop. Good. Then let the valley learn it too, Meister, and quickly.
+ko 영주도 없고 주교도 없다. 좋소. 그렇다면 골짜기도 그걸 배우게 합시다, 장인. 그것도 서둘러서.
+
+> The valley can learn what it likes. We did not come here to teach.
+ko 골짜기는 배우고 싶은 걸 배우면 되오. 우리는 가르치러 온 게 아니오.
+
+> Somewhere under us lie the two crates I sent from Nuremberg. They had lain on a quay in the jungle once, I learned later.
+ko 우리 발밑 어딘가에 제가 뉘른베르크에서 보낸 두 상자가 있습니다. 한때 밀림의 부두에 놓여 있었다는 것을 나중에야 알았지요.
+
+> No Heavy Works yet. I build it from memory, and memory is slow. The drawings are in Nuremberg, or in the Crown's hands.
+ko 아직 중공방은 없습니다. 기억에 의지해 짓는데, 기억은 더디지요. 도면은 뉘른베르크에, 아니면 왕관의 손에 있습니다.
+
+> Meister, the valley has seen our tents and our machines for days, and no tower up. They will not wait for us to be ready.
+ko 장인님, 골짜기는 며칠째 우리 천막과 기계를 보았는데 탑은 아직 서지 않았습니다. 그들은 우리가 준비될 때까지 기다려 주지 않을 겁니다.
+
+> A rider from the valley, Meister. Their captain, coming up the cart road.
+ko 골짜기에서 말 탄 자가 옵니다, 장인님. 그들의 대장입니다. 수레길로 올라오고 있습니다.
+
+> I am Bento Arruda, captain of the valley's militia. I will talk with the master of this place. Here, on the road. Not up there among those things.
+ko 나는 골짜기 민병대 대장 벤투 아후다요. 이곳 주인과 이야기하겠소. 여기, 길 위에서. 저 위 저것들 사이에서는 말고.
+
+> He wants to talk, Meister. Walk down to him: the council's speaker will go with you. We will keep the machines back.
+ko 대화를 원합니다, 장인님. 그에게 걸어 내려가십시오: 의회 대변인이 함께 갈 겁니다. 기계들은 저희가 뒤로 물려 두겠습니다.
+
+> My people say you raise the devil's own works up here. Clocks that walk. They say it was such things that ended the old world.
+ko 우리 사람들은 당신이 여기서 악마의 물건을 세운다고 하오. 걸어 다니는 시계 말이오. 옛 세상을 끝낸 것이 바로 그런 것들이었다고들 하지.
+
+> They are tools, Captain. I have ordered them never to raise a hand against a man of your valley. Not one.
+ko 그것들은 도구요, 대장. 당신 골짜기의 사람에게는 절대 손을 들지 말라고 명령해 두었소. 단 한 사람에게도.
+
+> Captain, I have stood where you stand, at the head of frightened men. Go home. Nobody here wants your land.
+ko 대장, 나도 당신이 선 자리에, 겁에 질린 사람들 앞에 서 보았소. 돌아가시오. 여기서 당신 땅을 원하는 자는 아무도 없소.
+
+> Your priests have told you to fear us. Ask yourself who profits by your fear, Captain.
+ko 당신네 사제들이 우리를 두려워하라고 했겠지. 당신들의 두려움으로 누가 이득을 보는지 스스로 물어보시오, 대장.
+
+> I will take your word down the hill. I cannot promise they will believe it.
+ko 당신의 말을 언덕 아래로 가져가겠소. 그들이 믿으리라 약속할 수는 없소.
+
+> The captain rides home without a blow struck.
+ko 대장은 주먹 한 번 오가지 않고 말을 타고 돌아갑니다.
+
+> Nobody comes down to talk. So be it.
+ko 아무도 대화하러 내려오지 않는군. 그렇다면 어쩔 수 없지.
+
+> Riders on the cart road, Meister, and muskets! The valley does not mean to talk.
+ko 수레길에 기병이 있습니다, 장인님, 머스킷도요! 골짜기는 대화할 생각이 없습니다.
+
+> I hear horses on the dark roads, Meister, and I cannot see them. The Swifts!
+ko 어두운 길에서 말발굽 소리가 들립니다, 장인님. 그런데 보이지 않습니다. 칼새를!
+
+> They have gone back down. Let them. Mend what they broke.
+ko 그들이 다시 내려갔다. 내버려 두게. 부순 것을 고치게.
+
+> The sun is going down over the valley, Meister. There are lights on the road. Many lights.
+ko 골짜기 위로 해가 지고 있습니다, 장인님. 길에 불빛이 있습니다. 아주 많은 불빛이.
+
+> Night. The people of the valley come up the cart road with torches and scythes. No soldiers: farmers, drovers, their wives.
+ko 밤. 골짜기 사람들이 횃불과 낫을 들고 수레길을 올라옵니다. 병사는 없습니다: 농부, 가축몰이꾼, 그들의 아내들입니다.
+
+> Nobody strikes them. Do you hear me? Not one blow. I saw Rome burn. It will not start again here, and not by my machines.
+ko 아무도 그들을 치지 마라. 알겠나? 단 한 대도. 나는 로마가 불타는 것을 보았다. 여기서 다시 시작되게 두지 않겠다. 내 기계로는 더더욱.
+
+> Then we stand in their way, Meister. Put fighters round a man with a torch and he will think better of it. Shields up: they throw stones.
+ko 그렇다면 길을 막아서겠습니다, 장인님. 횃불 든 자 주위에 전투 유닛을 세우면 생각을 고쳐먹을 겁니다. 방패를 드십시오: 돌을 던집니다.
+
+> A house is burning! Anyone, to the fire: a man of ours beside it puts it out.
+ko 집이 불탑니다! 누구든 불로 가십시오: 아군이 옆에 서면 불을 끕니다.
+
+> More torches on the road.
+ko 길에 횃불이 더 있습니다.
+
+> The last of them, and the angriest.
+ko 마지막 무리, 그리고 가장 성난 자들입니다.
+
+> Let the machines teach them, Meister. One lesson tonight saves a hundred later.
+ko 기계들이 가르치게 하시오, 장인. 오늘 밤 교훈 하나가 나중의 백 번을 아껴 주오.
+
+> No, Citizen. I have seen the end of that lesson.
+ko 아니오, 시민. 나는 그 교훈의 끝을 보았소.
+
+> Hold, Meister. Hold. I have led crowds like this one. Leave them be and they go home to bed. Shoot one and you will have them for ten years.
+ko 참으시오, 장인. 참으시오. 나는 이런 군중을 이끌어 본 적이 있소. 내버려 두면 집에 가서 잠자리에 들지. 하나라도 쏘면 십 년 동안 그들을 상대하게 될 거요.
+
+> The fires are seen from the valley, Meister. Every one makes them angrier.
+ko 계곡에서 불길이 보입니다, 장인님. 불 하나하나가 그들을 더 화나게 합니다.
+
+> A priest comes up the road alone, in a black cassock, with a lantern.
+ko 검은 수단을 입은 사제가 등불을 들고 홀로 길을 올라옵니다.
+
+> Enough! Is this how a Christian keeps the Sabbath, with a torch in his hand on a stranger's hill?
+ko 그만! 그리스도인이 이렇게 주일을 지킵니까? 남의 언덕에서 손에 횃불을 들고서?
+
+> Home, all of you. If these men are wrong, God and the Church will judge them, not your torches.
+ko 모두 집으로 가십시오. 이 사람들이 잘못했다면 하느님과 교회가 심판하실 것이지, 여러분의 횃불이 아닙니다.
+
+> The people of the valley lower their torches and go down the road behind their priest.
+ko 계곡 사람들이 횃불을 내리고 사제를 따라 길을 내려갑니다.
+
+> He sent them home with two sentences. My shields had been at it for an hour. I wrote down what he said.
+ko 그는 두 문장으로 그들을 집에 돌려보냈소. 내 방패병들은 한 시간을 애썼는데. 나는 그가 한 말을 적어 두었소.
+
+> The valley sees the plateau burning. The bells ring in the town, and the militia saddles at once.
+ko 계곡에서 고원이 불타는 것이 보입니다. 마을에 종이 울리고, 민병대가 곧바로 말에 안장을 얹습니다.
+
+> They are coming with muskets now. Into the tower's field, all of you. We hold.
+ko 이제 머스킷을 들고 옵니다. 모두 탑의 톱니바퀴 지대 안으로. 우리는 버팁니다.
+
+> A house of the first quarter has burned down.
+ko 제1구역의 집 한 채가 불타 무너졌습니다.
+
+> Dawn over the highlands, grey and cold. No smoke rises from the valley's chimneys.
+ko 고원에 잿빛의 차가운 새벽이 옵니다. 계곡의 굴뚝에서는 연기가 오르지 않습니다.
+
+> The crates. Before anything else today, I want to see the crates. Ulrich, the lantern.
+ko 상자들. 오늘은 무엇보다 먼저 상자들을 보고 싶네. 울리히, 등불을.
+
+> The deepest gallery is behind the spoil heaps, Meister, north-east. The seal will know your hand.
+ko 가장 깊은 갱도는 북동쪽 폐석 더미 뒤에 있습니다, 장인님. 봉인은 장인님의 손을 알아볼 겁니다.
+
+> The crates of 2767 are opened. Inside, the guild's best work of Nuremberg, packed in straw, perfect.
+ko 2767년의 상자들이 열립니다. 안에는 뉘른베르크 길드의 최고 작품들이 짚에 싸여 완벽한 모습으로 있습니다.
+
+> Two soldiers of a pattern I do not remember drawing. A Winder. And plates, so many plates. My best work. It must have been.
+ko 내가 그린 기억이 없는 설계의 병사 둘. 태엽공 하나. 그리고 판들, 수많은 판들. 내 최고의 작품. 그랬을 것이오.
+
+> The plates are lying across the gallery floor, Meister. I did not see anyone lay them.
+ko 판들이 갱도 바닥에 깔려 있습니다, 장인님. 누가 깔았는지 보지 못했습니다.
+
+> They slid out of the straw. Leave them. They wind whatever stands on them: a gift.
+ko 짚에서 미끄러져 나온 걸세. 그냥 두게. 그 위에 선 것은 무엇이든 태엽을 감아 주니, 선물이지.
+
+> Jakob would have counted the teeth on those plates before he let them lie. But Jakob was in Fürth.
+ko 야코프였다면 그 판들을 그대로 두기 전에 톱니 이빨을 세어 보았을 것이오. 하지만 야코프는 퓌르트에 있었소.
+
+> Meister! The militia, up all three roads at once! Riders on the ranch track!
+ko 장인님! 민병대가 세 길로 한꺼번에 올라옵니다! 목장 길에는 기병들이!
+
+> For the valley, and for God! Burn the tower!
+ko 계곡을 위하여, 하느님을 위하여! 탑을 불태워라!
+
+> I gave them your word, clockmaker. After last night they would not hear it. Forgive me.
+ko 당신의 약속을 그들에게 전했소, 시계 장인. 어젯밤 이후로는 들으려 하지 않더군. 용서하시오.
+
+> These are soldiers. Defend the city. Shields to the front, the Winders behind.
+ko 이번엔 군인들이다. 도시를 지켜라. 방패는 앞으로, 태엽공은 뒤로.
+
+> More of them out of the pines, by the north-west path.
+ko 북서쪽 길, 소나무 숲에서 더 나옵니다.
+
+> Back! Back down the hill! Enough have died for one morning.
+ko 물러나라! 언덕 아래로! 한 아침에 죽은 자로 충분하다.
+
+> The militia breaks and goes down the hill. The city stands.
+ko 민병대가 무너져 언덕을 내려갑니다. 도시는 건재합니다.
+
+> Count our dead, Ulrich. And theirs.
+ko 우리 쪽 사망자를 세게, 울리히. 저쪽 것도.
+
+> I am hit. Keep them off the tower, never mind me.
+ko 맞았네. 나는 신경 쓰지 말고 놈들을 탑에서 떼어 놓게.
+
+> The Clocktower has fallen. Without it the city is a camp of tents again.
+ko 시계탑이 무너졌습니다. 시계탑이 없으니 도시는 다시 천막촌일 뿐입니다.
+
+> Every house of the first quarter is ash. The families sleep in the tents, and some take the road to the coast.
+ko 제1구역의 집이 모두 재가 되었습니다. 가족들은 천막에서 자고, 일부는 해안으로 가는 길에 오릅니다.
+
+> There it is, on our hill: the thing the old world died of. Burn their houses before they take root, or bring the tower down.
+ko 저기, 우리 언덕 위에 있소. 옛 세상을 죽인 바로 그것이. 뿌리내리기 전에 그들의 집을 태우거나 탑을 무너뜨리시오.
+
+> The Barracks in the town and the Horse Breeder at the ranches are ours. The people will go up the road tonight whatever we do.
+ko 마을의 병영과 목장의 말 사육장은 우리 것이오. 우리가 무얼 하든 사람들은 오늘 밤 그 길을 올라갈 것이오.
+
+> By the first winter the city had a wall of timber, a council and a name. I sat at the head of the council table and called it concord.
+ko 첫 겨울이 되자 도시에는 나무 성벽과 의회와 이름이 생겼소. 나는 의회 탁자의 상석에 앉아 그것을 화합이라 불렀소.
+
+> The valley's captain had taken my word down the hill, and for a while the valley kept to it.
+ko 계곡의 대장은 내 약속을 가지고 언덕을 내려갔고, 한동안 계곡은 그것을 지켰소.
+
+> The valley never forgave us that dawn. Its people crossed themselves when our birds flew over.
+ko 계곡은 그 새벽을 끝내 용서하지 않았소. 우리 새들이 날아가면 그곳 사람들은 성호를 그었소.
+
+> Varenne spoke for the city's people in the council. He was the only one of us who was afraid of it. I thought it was the habit of exile.
+ko 바렌은 의회에서 도시 사람들을 대변했소. 우리 중 그것을 두려워한 사람은 그뿐이었소. 나는 망명 생활의 버릇이라 여겼소.
+
+> Morel spoke for the city's people in the council, and wanted the valley taught. I would not have it. That much I had learned in Rome.
+ko 모렐은 의회에서 도시 사람들을 대변했고, 계곡에 본때를 보이기를 원했소. 나는 허락하지 않았소. 그 정도는 로마에서 배웠으니까.
+
+> I kept my machines off the valley's people that year. It never crossed my mind that I might need to keep them off my own.
+ko 그해 나는 내 기계들을 계곡 사람들에게서 떼어 놓았소. 내 사람들에게서도 떼어 놓아야 할 줄은 꿈에도 몰랐소.
+
+> The plates in that gallery were not his best work. They were the Perpetual's. He had sent them ahead himself, six years before.
+ko 그 갱도의 판들은 그의 최고 작품이 아니었네. 영구기관의 것이었지. 여섯 해 전에 그것이 스스로 미리 보내 둔 것이었네.
+
+> He had left the pattern in Nuremberg. He had already sent it ahead.
+ko 그는 설계를 뉘른베르크에 두고 왔소. 그것은 이미 앞서 보내져 있었소.
+
+> A priest of the valley stopped a crowd that night with two sentences. Hollweg wrote them down. He told me, at my fire, that he understood them twenty years later.
+ko 그날 밤 계곡의 한 사제가 두 문장으로 군중을 멈춰 세웠네. 홀베크가 그 말을 적어 두었지. 그는 내 화롯가에서, 스무 해가 지나서야 그 뜻을 알았다고 말했네.
+
+> The valley burned the city's first houses on its first night. That is not how it went. It stood, and grew.
+ko 계곡이 첫날 밤 도시의 첫 집들을 불태웠다고? 그렇게 된 일이 아니오. 도시는 버텼고, 자라났소.
+
+> We burned it before it took root. The bishop wrote to thank us. I did not sleep well, all the same.
+ko 우리는 그것이 뿌리내리기 전에 불태웠소. 주교께서 감사 편지를 보내셨지. 그래도 나는 잠을 편히 자지 못했소.
+
+> The southern highlands, 2773. The old mine where the guild raises its tower.
+ko 남부 고원, 2773년. 길드가 탑을 세우는 옛 광산.
+
+> The valley's fear: the road at night.
+ko 계곡의 두려움: 밤길.
+
+> The crates of 2767.
+ko 2767년의 상자들.
+
+> Concórdia.
+ko 콩코르지아.
+
+> A ship from Lisbon, and a man the King had spared.
+ko 리스본에서 온 배, 그리고 국왕이 살려 준 한 사람.
+
+> The southern highlands of Brazil, 2773. Meister Hollweg's guild has bought an old mine and means to build a city over it: Concórdia, governed by its own council.
+ko 브라질 남부 고원, 2773년. 홀베크 장인의 길드가 옛 광산을 사들여 그 위에 도시를 세우려 합니다. 스스로의 의회가 다스리는 콩코르지아입니다.
+
+> Raise the Clocktower, build the CLOCK AVIARY and fly its Swifts over the three ways up: off the plateau the land is dark until a bird has seen it.
+ko 시계탑을 세우고 태엽 새장을 지어, 칼새를 올라오는 세 길 위로 날리십시오. 고원 밖의 땅은 새가 보기 전까지 어둠에 덮여 있습니다.
+
+> The valley below fears the machines. Its people will come at night: turn them back without a blow. Then open the crates of 2767, and hold the city at dawn.
+ko 아래 계곡은 기계를 두려워합니다. 그곳 사람들이 밤에 올라올 것입니다. 한 대도 치지 말고 돌려보내십시오. 그다음 2767년의 상자들을 열고, 새벽에 도시를 지키십시오.
+
+> The southern highlands, 2773. You lead the valley's militia under Captain Arruda. Strangers with walking machines have taken the old mine on the hill.
+ko 남부 고원, 2773년. 당신은 아후다 대장 휘하의 계곡 민병대를 이끕니다. 걸어 다니는 기계를 거느린 이방인들이 언덕의 옛 광산을 차지했습니다.
+
+> Burn their first houses, bring down their tower, or bring down their master, before the city takes root.
+ko 도시가 뿌리내리기 전에 첫 집들을 불태우거나, 탑을 무너뜨리거나, 그들의 우두머리를 쓰러뜨리십시오.
+
+> The city stands. {houses} of {houses_n} houses of the first quarter stand; {turned_back} of the valley's people were turned back without a blow.
+ko 도시는 건재합니다. 제1구역의 집 {houses_n}채 중 {houses}채가 남았고, 계곡 사람 {turned_back}명을 한 대도 치지 않고 돌려보냈습니다.
+
+> The crates of 2767 were opened in the mine.
+ko 광산에서 2767년의 상자들이 열렸습니다.
+
+> Burned before it took root
+ko 뿌리내리기 전에 불타다
+
+> The valley's militia drove the guild's city off the hill.
+ko 계곡 민병대가 길드의 도시를 언덕에서 몰아냈습니다.
+
+> Concórdia's tower
+ko 콩코르지아의 탑
+
+> Hollweg is drawing the Heavy Works again from memory: not yet.
+ko 홀베크가 기억을 더듬어 중공방을 다시 설계하고 있습니다. 아직은 안 됩니다.
+
+> NEW: THE CLOCK AVIARY. A tall clock with little doors: the machines' birds fly from it. It needs a working Escapement, and runs on Tension: a Mainspring in its gear field.
+ko 새로운 것: 태엽 새장. 작은 문들이 달린 높은 시계로, 기계 새들이 이곳에서 날아오릅니다. 작동하는 탈진기가 필요하고 장력으로 움직입니다. 톱니바퀴 지대 안에 주태엽을 두십시오.
+
+> NEW: THE SWIFT. A fast brass bird made at the Clock Aviary. It fights only other flyers, but it sees far: here the land off the plateau stays dark until a Swift has flown over it.
+ko 새로운 것: 칼새. 태엽 새장에서 만드는 빠른 황동 새입니다. 다른 비행 유닛하고만 싸우지만 멀리 봅니다. 이곳에서는 칼새가 날아가기 전까지 고원 밖의 땅이 어둠에 덮여 있습니다.
+
+> A settler of the guild: one of the families who came from Fürth.
+ko 길드의 정착민: 퓌르트에서 온 가족 중 하나입니다.
+
+> The Free Assembly's orator, spared at Paris and sent into exile: he came to Concórdia on a ship from Lisbon.
+ko 자유 의회의 연설가. 파리에서 목숨을 건지고 망명길에 올랐으며, 리스본에서 온 배를 타고 콩코르지아에 왔습니다.
+
+> A man of the Free Assembly who came to Concórdia after Varenne's death: he wants the valley taught.
+ko 바렌이 죽은 뒤 콩코르지아에 온 자유 의회의 사람. 계곡에 본때를 보이기를 원합니다.
+
+> Captain of the valley's militia, a cattleman of the highlands.
+ko 계곡 민병대의 대장. 고원의 목축업자입니다.
+
+> A militiaman of the valley: a farmer with his musket.
+ko 계곡의 민병: 머스킷을 든 농부입니다.
+
+> A rancher of the valley on his working horse.
+ko 일하는 말을 탄 계곡의 목장주입니다.
+
+> A colonist of the valley: a farmer or a drover of the highlands.
+ko 계곡의 정착민: 고원의 농부나 소몰이꾼입니다.
+
+> A colonist of the valley with a torch and a fear of machines.
+ko 횃불을 들고 기계를 두려워하는 계곡의 정착민입니다.
+
+> The valley's parish priest.
+ko 계곡의 본당 신부입니다.
+
+> A Clock Soldier from the crates of 2767, of a pattern nobody remembers building.
+ko 2767년의 상자에서 나온 태엽병. 아무도 만든 기억이 없는 설계입니다.
+
+> Pattern of 2767
+ko 2767년 설계
+
+> Concórdia's Council Hall
+ko 콩코르지아 의회당
+
+> The guild's free city on the southern highlands of Brazil. Hollweg sits at the head of its council.
+ko 브라질 남부 고원에 있는 길드의 자유 도시. 홀베크가 의회의 수장입니다.
+
+> Concórdia's council hall: the brass map on the council table, the guild's clock on the wall, the highlands through the windows.
+ko 콩코르지아 의회당: 의회 탁자 위의 황동 지도, 벽에 걸린 길드의 시계, 창밖의 고원.
+
+> The council meets at noon, when the tower strikes. Every master has a voice, and every voice a wheel.
+ko 의회는 정오, 탑이 종을 칠 때 모입니다. 장인마다 목소리가 있고, 목소리마다 톱니바퀴가 있습니다.
+
+> The plates in the gallery have reached the shaft. They wind the soldiers on them better than any Winder. A gift.
+ko 갱도의 판들이 수직갱까지 닿았네. 그 위의 병사들은 어느 태엽공보다도 태엽을 잘 감아 주지. 선물이야.
+
+> The valley burned the first quarter. We sleep in tents again, and the families talk of the coast.
+ko 계곡이 제1구역을 불태웠소. 우리는 다시 천막에서 자고, 가족들은 해안 이야기를 하오.
+
+> (The King: That is not how it went. The city stood, and grew.)
+ko (국왕: 그렇게 된 일이 아니오. 도시는 버텼고, 자라났소.)
+
+> The travelling clock stands in the council hall now. It keeps the highlands' time; nobody remembers setting it.
+ko 여행용 시계는 이제 의회당에 서 있소. 고원의 시간을 맞추고 있지만, 누구도 그것을 맞춘 기억이 없소.
+
+> A plate from the gallery's floor lies on the trestle. Its teeth fit nothing in the guild's books.
+ko 갱도 바닥에서 가져온 판 하나가 작업대 위에 놓여 있소. 그 톱니는 길드의 어느 책에 나온 것과도 맞지 않소.
+
+> Forty years a Winder, and I have never seen plates lay themselves. The Meister says a gift. I wind the soldiers by hand all the same.
+ko 사십 년을 태엽공으로 살았지만 판이 저절로 깔리는 건 처음 봅니다. 장인님은 선물이라 하시지만, 저는 그래도 병사들 태엽을 손으로 감습니다.
+
+> The Aviary's birds are out every morning. The valley crosses itself when they pass.
+ko 새장의 새들이 매일 아침 날아오릅니다. 새들이 지나가면 계곡 사람들은 성호를 긋습니다.

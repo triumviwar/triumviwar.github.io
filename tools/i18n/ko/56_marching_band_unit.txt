@@ -1,0 +1,37 @@
+# Korean for tools/i18n/56_marching_band_unit.txt (see docs/more_languages.md)
+
+> Plays buffs to your soldiers within 5 tiles; SOLOS for big ones. Unarmed.
+ko 5칸 안의 아군 병사에게 연주로 강화 효과를 줍니다. 독주는 큰 효과를 냅니다. 비무장입니다.
+
+> FIFER
+ko 피리수
+
+> PIPER
+ko 백파이프수
+
+> Fog Bank
+ko 안개 장벽
+
+> Miasma Cloud
+ko 독기 구름
+
+> MIASMA CLOUD
+ko 독기 구름
+
+> Every Mist Toad can lay FOG: a swamp fog bank where shots fired from or into it miss half the time and units inside see only 2 tiles.
+ko 모든 안개두꺼비가 안개를 깔 수 있습니다. 늪 안개 장벽 안에서 쏘거나 안으로 쏜 공격은 절반이 빗나가고, 안의 유닛은 2칸까지만 봅니다.
+
+> Every Mist Toad can lay MIASMA: a green cloud for 8 s in which the Brood heal up to 30% of their health.
+ko 모든 안개두꺼비가 독기를 깔 수 있습니다. 8초 동안 남는 초록 구름 안에서 브루드는 체력을 최대 30%까지 회복합니다.
+
+> Research FOG at the Venom Sire first.
+ko 먼저 독 아비에서 안개를 연구하세요.
+
+> Research MIASMA at the Venom Sire first.
+ko 먼저 독 아비에서 독기를 연구하세요.
+
+> The %s leads for %d s: %s +%d%% to your soldiers within %d tiles of the band (always +%d%% while it plays). Then %d s before it can solo again; one solo at a time in each band.
+ko %s(이)가 %d초 동안 이끕니다: %s +%d%%, 군악대 %d칸 안의 아군 병사에게 (연주 중에는 항상 +%d%%). 그 뒤 %d초가 지나야 다시 독주할 수 있습니다. 군악대마다 독주는 한 번에 하나입니다.
+
+> FOG and MIASMA (a green cloud that heals the Brood inside) are research at the Venom Sire, cheap and quick: a new Mist Toad has only TONGUE until then.
+ko 안개와 독기(안의 브루드를 치유하는 초록 구름)는 독 아비에서 하는 싸고 빠른 연구입니다. 그 전까지 새 안개두꺼비는 혀만 쓸 수 있습니다.

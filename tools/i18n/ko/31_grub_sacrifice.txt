@@ -1,0 +1,22 @@
+# Korean for tools/i18n/31_grub_sacrifice.txt (see docs/more_languages.md)
+
+> %s. Four things make the Brood Mother lay faster, and they add up: her growth STAGE; every FATHER near her (as in some real lizards, the males' presence speeds the female's eggs: +%d%% each); every Mound Turtle rooted on NEW GROUND, %d tiles or more from her and from the other counted ones (their chimneys pump scent into the swamp water: she tastes new territory and lays more: +%d%% each, up to %d); and her VETERANCY: every harvest a grub brings her is 1 veterancy, +%d%% each, up to %d. Turtles at home give supply and swamp only.
+ko %s. 둥지어미의 산란을 빠르게 하는 네 가지가 있으며, 모두 합산됩니다. 성장 단계; 근처의 모든 아비(실제 일부 도마뱀처럼 수컷이 있으면 암컷의 알이 빨라집니다: 하나당 +%d%%); 어미와 다른 계산된 거북에게서 %d칸 이상 떨어진 새 땅에 뿌리내린 모든 둔덕거북(굴뚝이 늪 물에 냄새를 뿜어 어미가 새 영역을 느끼고 더 많이 낳습니다: 하나당 +%d%%, 최대 %d); 그리고 숙련도: 유충이 가져오는 수확 하나가 숙련도 1, 하나당 +%d%%, 최대 %d. 본진의 거북은 보급과 늪만 제공합니다.
+
+> veterancy %d
+ko 숙련도 %d
+
+> VETERANCY %d · EGGS +%d%%
+ko 숙련도 %d · 알 +%d%%
+
+> Her veterancy
+ko 어미의 숙련도
+
+> Every harvest a grub delivers to the Brood Mother (a body of either side, wrapped on the field) gives her 1 veterancy: she lays %d%% faster for each, up to %d (+%d%%). She has %d. It adds to her other levers.
+ko 유충이 둥지어미에게 가져오는 수확 하나(전장에서 감싼 어느 쪽의 시체든)마다 숙련도가 1 오릅니다. 하나당 산란이 %d%% 빨라지며, 최대 %d(+%d%%)입니다. 현재 %d입니다. 다른 요인과 합산됩니다.
+
+> Her laying is +%d%% from harvests.
+ko 수확으로 산란 +%d%%.
+
+> The grubs wrap every body nearby (friend or foe) in a cocoon and carry it to the Brood Mother as spoils (4 for each point of its supply, 2 for each kill it made); each harvest makes her lay 1% faster (up to 50%). Bodies rot after 2 minutes.
+ko 유충들이 근처의 모든 시체(아군이든 적이든)를 고치로 감싸 사체로서 둥지어미에게 나릅니다(보급 1당 4, 그것이 올린 처치 하나당 2). 수확마다 어미의 산란이 1% 빨라집니다(최대 50%). 시체는 2분 뒤 썩습니다.

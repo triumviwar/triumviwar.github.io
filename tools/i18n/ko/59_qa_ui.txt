@@ -1,0 +1,73 @@
+# Korean for tools/i18n/59_qa_ui.txt (see docs/more_languages.md)
+
+> ONLINE RELAY ADDRESS
+ko 온라인 중계 주소
+
+> < UNIT
+ko < 유닛
+
+> UNIT >
+ko 유닛 >
+
+> < FRAME
+ko < 프레임
+
+> FRAME >
+ko 프레임 >
+
+> CENTER
+ko 가운데
+
+> COPY NAME
+ko 이름 복사
+
+> POSE  (keys: Up / Down)
+ko 자세  (키: Up / Down)
+
+> < POSE
+ko < 자세
+
+> POSE >
+ko 자세 >
+
+> DIRECTION  (keys: Left / Right)
+ko 방향  (키: Left / Right)
+
+> < DIR
+ko < 방향
+
+> DIR >
+ko 방향 >
+
+> FLAG FRAME
+ko 프레임 표시
+
+> CLEAR
+ko 지우기
+
+> ALL UNITS
+ko 모든 유닛
+
+> NEEDS ART ONLY (!)
+ko 그림 필요만 (!)
+
+> ZOOM %.1fx
+ko 확대 %.1fx
+
+> ONE VIEW
+ko 한 방향
+
+> ALL DIRECTIONS
+ko 모든 방향
+
+> No frames flagged yet.
+ko 아직 표시된 프레임이 없습니다.
+
+> note for the flagged frame
+ko 표시한 프레임에 대한 메모
+
+> P%d
+ko P%d
+
+> My map %d
+ko 내 지도 %d

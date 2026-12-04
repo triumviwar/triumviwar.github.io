@@ -1,0 +1,679 @@
+# Korean for tools/i18n/campaign/tutorial.txt (see docs/more_languages.md)
+
+> Learn the game one step at a time. Each lesson waits for you to do what it asks.
+ko 게임을 한 단계씩 배웁니다. 각 강의는 요구한 일을 할 때까지 기다립니다.
+
+> Basics
+ko 기초
+
+> The Basics
+ko 기초
+
+> Move the view, pick your soldiers, march them, fight, and use the command card, the minimap and control groups. The controls are the same for every faction.
+ko 시점을 옮기고, 병사를 고르고, 행군시키고, 싸우고, 명령 카드와 미니맵, 부대 지정을 사용합니다. 조작법은 모든 진영이 같습니다.
+
+> Bandits
+ko 산적
+
+> Move the view (screen edge, arrow keys or middle button).
+ko 시점을 옮기세요(화면 가장자리, 화살표 키 또는 가운데 버튼).
+
+> Move the view (drag with two fingers).
+ko 시점을 옮기세요(두 손가락으로 드래그).
+
+> Zoom with the mouse wheel.
+ko 마우스 휠로 확대/축소하세요.
+
+> Zoom by pinching.
+ko 손가락을 오므리거나 벌려 확대/축소하세요.
+
+> Click one Musketeer.
+ko 머스킷병 한 명을 클릭하세요.
+
+> Tap one Musketeer.
+ko 머스킷병 한 명을 누르세요.
+
+> Select all five Musketeers.
+ko 머스킷병 5명을 모두 선택하세요.
+
+> Move your Musketeers to the gold ring.
+ko 머스킷병을 금색 원으로 이동시키세요.
+
+> Defeat the bandits.
+ko 산적을 물리치세요.
+
+> Select your Musketeers and press HOLD (H).
+ko 머스킷병을 선택하고 위치 사수(H)를 누르세요.
+
+> Select your Musketeers and tap HOLD.
+ko 머스킷병을 선택하고 위치 사수를 누르세요.
+
+> Click the minimap.
+ko 미니맵을 클릭하세요.
+
+> Tap the minimap.
+ko 미니맵을 누르세요.
+
+> Select your Musketeers and press Ctrl+1.
+ko 머스킷병을 선택하고 Ctrl+1을 누르세요.
+
+> Select your Musketeers and hold the 1 on the bar.
+ko 머스킷병을 선택하고 막대의 1을 길게 누르세요.
+
+> Press 1 to select group 1.
+ko 1을 눌러 1번 부대를 선택하세요.
+
+> Tap 1 to select group 1.
+ko 1을 눌러 1번 부대를 선택하세요.
+
+> Sergeant Holt
+ko 홀트 중사
+
+> Welcome, recruit. I am Sergeant Holt, and I will teach you to command.
+ko 환영한다, 신병. 나는 홀트 중사다. 지휘하는 법을 가르쳐 주겠다.
+
+> First, look around. Push the mouse to an edge of the screen, use the arrow keys, or hold the middle button and drag.
+ko 먼저 주위를 둘러봐라. 마우스를 화면 가장자리로 밀거나, 화살표 키를 쓰거나, 가운데 버튼을 누른 채 드래그해라.
+
+> First, look around. Drag the map with two fingers.
+ko 먼저 주위를 둘러봐라. 두 손가락으로 지도를 드래그해라.
+
+> Good. Now roll the mouse wheel to zoom in and out.
+ko 좋다. 이제 마우스 휠을 굴려 확대하고 축소해 봐라.
+
+> Good. Now pinch with two fingers to zoom in and out.
+ko 좋다. 이제 두 손가락을 오므리거나 벌려 확대하고 축소해 봐라.
+
+> These are your Musketeers. Click one to select it.
+ko 이들이 네 머스킷병이다. 한 명을 클릭해 선택해라.
+
+> These are your Musketeers. Tap one to select it.
+ko 이들이 네 머스킷병이다. 한 명을 눌러 선택해라.
+
+> Now take them all: hold the left button and drag a box round them. A double-click picks every one of that kind on screen.
+ko 이제 전부 잡아라. 왼쪽 버튼을 누른 채 그들 주위로 상자를 그려라. 더블 클릭하면 화면에 있는 같은 종류를 모두 고른다.
+
+> Now take them all: double-tap one to pick every Musketeer on screen.
+ko 이제 전부 잡아라. 한 명을 두 번 누르면 화면의 머스킷병을 모두 고른다.
+
+> March! Right-click the ground by the gold ring to move them there.
+ko 행군! 금색 원 옆의 땅을 오른쪽 클릭해 그곳으로 이동시켜라.
+
+> March! Tap the ground by the gold ring to move them there.
+ko 행군! 금색 원 옆의 땅을 눌러 그곳으로 이동시켜라.
+
+> Bandits, over there! Shooters fire by themselves when an enemy comes in range.
+ko 저기 산적이다! 사격 병사는 적이 사거리에 들어오면 알아서 쏜다.
+
+> Right-click an enemy to attack it. Or press A, then click a spot: they attack everything on the way.
+ko 적을 오른쪽 클릭하면 공격한다. 또는 A를 누르고 한 지점을 클릭해라. 가는 길의 모든 적을 공격한다.
+
+> Tap an enemy to attack it. Or tap ATTACK on the card, then a spot: they attack everything on the way.
+ko 적을 누르면 공격한다. 또는 카드에서 공격을 누르고 한 지점을 눌러라. 가는 길의 모든 적을 공격한다.
+
+> Well shot. The command card, bottom right, holds every order for what you selected.
+ko 잘 쐈다. 오른쪽 아래의 명령 카드에는 선택한 대상의 모든 명령이 있다.
+
+> Holding men stay where they stand and shoot what comes.
+ko 위치를 사수하는 병사는 그 자리에 머물며 다가오는 적을 쏜다.
+
+> Each button has a key: hover it to see. Press HOLD, or H.
+ko 버튼마다 단축키가 있다. 마우스를 올려 확인해라. 위치 사수나 H를 눌러라.
+
+> Tap HOLD.
+ko 위치 사수를 눌러라.
+
+> The minimap shows the whole map. Click it to jump the view there.
+ko 미니맵은 지도 전체를 보여 준다. 클릭하면 시점이 그곳으로 이동한다.
+
+> The minimap shows the whole map. Tap it to jump the view there.
+ko 미니맵은 지도 전체를 보여 준다. 누르면 시점이 그곳으로 이동한다.
+
+> Last, control groups. Select your Musketeers and press Ctrl+1: they become group 1.
+ko 마지막으로 부대 지정이다. 머스킷병을 선택하고 Ctrl+1을 눌러라. 그들이 1번 부대가 된다.
+
+> Last, control groups. Select your Musketeers, then hold the 1 on the bar above the card: they become group 1.
+ko 마지막으로 부대 지정이다. 머스킷병을 선택한 뒤 카드 위 막대의 1을 길게 눌러라. 그들이 1번 부대가 된다.
+
+> Now press 1 to pick the group again, from anywhere. Press it twice to jump the view to them.
+ko 이제 어디서든 1을 누르면 그 부대를 다시 고른다. 두 번 누르면 시점이 그들에게로 이동한다.
+
+> Now tap the 1 to pick the group again, from anywhere. Tap it twice to jump the view to them.
+ko 이제 어디서든 1을 누르면 그 부대를 다시 고른다. 두 번 누르면 시점이 그들에게로 이동한다.
+
+> That is the basics, recruit. Every faction is commanded the same way.
+ko 이것이 기초다, 신병. 모든 진영은 같은 방식으로 지휘한다.
+
+> Next, learn a faction: the Crown, the Clockwork or the Brood.
+ko 다음은 진영을 배워라. 왕관, 태엽, 브루드 중 하나다.
+
+> You can move the view, select, march, fight and use the card, the minimap and control groups.
+ko 이제 시점 이동, 선택, 행군, 전투, 그리고 카드와 미니맵, 부대 지정을 사용할 수 있습니다.
+
+> Moving and zooming the view
+ko 시점 이동과 확대/축소
+
+> Selecting units
+ko 유닛 선택
+
+> Moving and attacking
+ko 이동과 공격
+
+> The command card and its keys
+ko 명령 카드와 단축키
+
+> The minimap
+ko 미니맵
+
+> Control groups
+ko 부대 지정
+
+> Build the Crown's economy and its army: gold from the Farm, powder from the Mill, Musketeers, a wall on the ramp and a cannon. Then hold the high ground.
+ko 왕관의 경제와 군대를 갖춥니다. 농장의 금, 방앗간의 화약, 머스킷병, 경사로의 방벽, 그리고 대포. 그다음 고지를 지킵니다.
+
+> Raiders
+ko 약탈자
+
+> Select your Town Hall.
+ko 시청을 선택하세요.
+
+> Train a Labourer.
+ko 일꾼을 훈련하세요.
+
+> Build a Cottage.
+ko 오두막을 건설하세요.
+
+> Build a Powder Mill.
+ko 화약 방앗간을 건설하세요.
+
+> Put 2 Labourers in the Powder Mill.
+ko 화약 방앗간에 일꾼 2명을 배치하세요.
+
+> Build a Barracks.
+ko 병영을 건설하세요.
+
+> Train 3 Musketeers.
+ko 머스킷병 3명을 훈련하세요.
+
+> Wall the top of the ramp, with a gate in it.
+ko 경사로 꼭대기를 막고, 목책문을 하나 넣으세요.
+
+> Build a Foundry.
+ko 주조소를 건설하세요.
+
+> Train a Field Cannon.
+ko 야포를 훈련하세요.
+
+> Put 3 Musketeers on the ridge above the ramp.
+ko 경사로 위 능선에 머스킷병 3명을 배치하세요.
+
+> Beat the raiders.
+ko 약탈자를 물리치세요.
+
+> Welcome to the Crown, commander. That is your Town Hall, and beside it its Farm.
+ko 왕관에 온 것을 환영합니다, 지휘관님. 저것이 시청이고, 그 옆이 농장입니다.
+
+> Labourers hoe the Farm. Each harvest brings in gold.
+ko 일꾼이 농장을 일굽니다. 수확할 때마다 금이 들어옵니다.
+
+> Train a Labourer: press LABOURER on the card, or its key.
+ko 일꾼을 훈련하세요. 카드의 일꾼을 누르거나 단축키를 누르세요.
+
+> Train a Labourer: tap LABOURER on the card.
+ko 일꾼을 훈련하세요. 카드의 일꾼을 누르세요.
+
+> A full Farm ripens about every forty seconds.
+ko 일꾼이 꽉 찬 농장은 약 40초마다 수확합니다.
+
+> Mind the Soil on your hall: the land runs out in time. Then you must build a new Town Hall on fresh ground.
+ko 본진 건물의 지력을 살피세요. 땅은 언젠가 고갈됩니다. 그러면 새 땅에 새 시청을 지어야 합니다.
+
+> Men need room. A Cottage gives supply.
+ko 병사에게는 자리가 필요합니다. 오두막은 보급을 늘립니다.
+
+> Select a Labourer, press BUILD (B), pick the COTTAGE and click where it goes.
+ko 일꾼을 선택하고 건설(B)을 누른 뒤, 오두막을 골라 지을 곳을 클릭하세요.
+
+> Select a Labourer, tap BUILD, pick the COTTAGE and tap where it goes.
+ko 일꾼을 선택하고 건설을 누른 뒤, 오두막을 골라 지을 곳을 누르세요.
+
+> Musketeers need black powder for their shots. Build a Powder Mill near the hall: each hall allows one.
+ko 머스킷병은 사격에 흑색 화약이 필요합니다. 본진 건물 근처에 화약 방앗간을 지으세요. 본진 건물마다 하나만 지을 수 있습니다.
+
+> It grinds the hall's saltpetre into powder. Saltpetre runs out too.
+ko 방앗간은 본진 건물의 초석을 갈아 화약을 만듭니다. 초석도 고갈됩니다.
+
+> Now put Labourers to work in it: select some and right-click the Mill.
+ko 이제 일꾼에게 일을 시키세요. 몇 명을 선택하고 방앗간을 오른쪽 클릭하세요.
+
+> Now put Labourers to work in it: select some and tap the Mill.
+ko 이제 일꾼에게 일을 시키세요. 몇 명을 선택하고 방앗간을 누르세요.
+
+> Now a Barracks. It needs the Cottage you built. Here is some gold from the treasury.
+ko 이제 병영입니다. 앞서 지은 오두막이 필요합니다. 국고에서 금을 조금 보내 드립니다.
+
+> Select the Barracks and train three Musketeers. Each costs gold and ten powder.
+ko 병영을 선택하고 머스킷병 3명을 훈련하세요. 한 명당 금과 화약 10이 듭니다.
+
+> Your base sits on high ground, and the ramp is the only way up.
+ko 기지는 고지에 있고, 경사로가 유일한 오르막입니다.
+
+> Gates open for your side only.
+ko 목책문은 아군에게만 열립니다.
+
+> Close it: select a Labourer, BUILD, PALISADE, and drag across the top of the ramp. Then place a GATE in the line.
+ko 막으세요. 일꾼을 선택하고 건설, 목책을 고른 뒤 경사로 꼭대기를 가로질러 드래그하세요. 그다음 그 줄에 목책문을 놓으세요.
+
+> Close it: select a Labourer, tap BUILD, PALISADE, and drag across the top of the ramp. Then place a GATE in the line.
+ko 막으세요. 일꾼을 선택하고 건설, 목책을 누른 뒤 경사로 꼭대기를 가로질러 드래그하세요. 그다음 그 줄에 목책문을 놓으세요.
+
+> Now the guns. Build a Foundry: it needs the Barracks.
+ko 이제 대포입니다. 주조소를 지으세요. 병영이 필요합니다.
+
+> Cannons are drawn by horses. Your Horse Breeder trains them, and one click at the Foundry pays for both.
+ko 대포는 말이 끕니다. 말 사육장이 말을 기르며, 주조소에서 한 번 누르면 둘 다 값이 치러집니다.
+
+> Train a Field Cannon. Round shot reaches farther than anything.
+ko 야포를 훈련하세요. 구형탄은 그 무엇보다 멀리 닿습니다.
+
+> Hold the high ground. Men below a cliff cannot see up onto it, but you can shoot down.
+ko 고지를 지키세요. 절벽 아래의 병사는 위를 볼 수 없지만, 당신은 아래로 쏠 수 있습니다.
+
+> Raiders at the foot of the ramp! Let them come to your wall.
+ko 경사로 아래에 약탈자입니다! 방벽까지 오게 두세요.
+
+> That is the Crown's way: a strong economy, a wall on the ramp, and shot from the high ground.
+ko 이것이 왕관의 방식입니다. 튼튼한 경제, 경사로의 방벽, 그리고 고지에서의 사격.
+
+> Now try it in a practice game against the computer.
+ko 이제 컴퓨터와의 연습 게임에서 해 보세요.
+
+> You built the Crown's economy, walled your ramp, trained Musketeers and a cannon, and held the high ground.
+ko 왕관의 경제를 세우고, 경사로에 벽을 쌓고, 머스킷병과 대포를 훈련하고, 고지를 지켜 냈습니다.
+
+> Labourers and the Farm (gold)
+ko 일꾼과 농장 (금)
+
+> The Powder Mill (powder); soil and saltpetre run out
+ko 화약 방앗간 (화약); 지력과 초석은 바닥납니다
+
+> Cottages (supply)
+ko 오두막 (보급)
+
+> The Barracks and Musketeers
+ko 병영과 머스킷병
+
+> Walls and a gate on the ramp
+ko 경사로의 벽과 목책문
+
+> The Foundry and the cannon
+ko 주조소와 대포
+
+> Holding the high ground
+ko 고지 지키기
+
+> Practice: the Crown
+ko 연습: 왕관
+
+> A small game against an Easy computer playing the Clockwork, with hints along the way. Destroy every enemy building to win.
+ko 태엽을 플레이하는 쉬움 컴퓨터와 겨루는 작은 게임으로, 도중에 힌트가 나옵니다. 적 건물을 모두 파괴하면 승리합니다.
+
+> Destroy every enemy building.
+ko 적 건물을 모두 파괴하세요.
+
+> Train 3 more Labourers.
+ko 일꾼을 3명 더 훈련하세요.
+
+> Have 6 Musketeers.
+ko 머스킷병 6명을 갖추세요.
+
+> Your soil is running low by now. Build a second Town Hall at the foot of your ramp: fresh land.
+ko 이제 지력이 떨어져 갑니다. 경사로 아래에 두 번째 시청을 지으세요. 새 땅입니다.
+
+> A real game now, against an easy computer playing the Clockwork. I will give you hints.
+ko 이제 실전입니다. 태엽을 플레이하는 쉬운 컴퓨터가 상대입니다. 힌트를 드리겠습니다.
+
+> Win by destroying every enemy building. First, more Labourers.
+ko 적 건물을 모두 파괴하면 승리합니다. 먼저 일꾼을 더 뽑으세요.
+
+> Good. Now a Cottage, a Powder Mill with Labourers in it, and a Barracks.
+ko 좋습니다. 이제 오두막, 일꾼이 일하는 화약 방앗간, 그리고 병영을 지으세요.
+
+> Keep the Barracks busy: Musketeers, one after another. An idle Barracks wins no wars.
+ko 병영을 쉬지 않게 하세요. 머스킷병을 잇달아 훈련하세요. 노는 병영으로는 전쟁에서 이길 수 없습니다.
+
+> Wall your ramp, and build a Foundry for cannons. The Clockwork's machines fear round shot.
+ko 경사로에 벽을 쌓고, 대포를 위해 주조소를 지으세요. 태엽의 기계들은 구형탄을 두려워합니다.
+
+> The enemy is in the far corner. Gather your army, press A and click their base.
+ko 적은 먼 구석에 있습니다. 군대를 모아 A를 누르고 적 기지를 클릭하세요.
+
+> The enemy is in the far corner. Gather your army, tap ATTACK and tap their base.
+ko 적은 먼 구석에 있습니다. 군대를 모아 공격을 누르고 적 기지를 누르세요.
+
+> Keep training while you fight.
+ko 싸우는 동안에도 계속 훈련하세요.
+
+> You won a whole game. You are ready for a skirmish, or the campaign.
+ko 한 게임을 끝까지 이겼습니다. 이제 스커미시나 캠페인을 할 준비가 되었습니다.
+
+> A whole game, with hints
+ko 힌트와 함께하는 한 게임
+
+> Win by destroying the enemy
+ko 적을 파괴하여 승리하기
+
+> The computer won this time. Build up, defend your ramp, and try again.
+ko 이번에는 컴퓨터가 이겼습니다. 힘을 기르고 경사로를 지키며 다시 도전하세요.
+
+> Run the Clockwork's machine: Winders, the Clocktower and its gear rings, the Cog Presses for cogs and the Mainspring for Tension, then the Light Works and its Clock Soldiers.
+ko 태엽의 기계를 돌려 보세요. 태엽공, 시계탑과 그 톱니바퀴, 톱니를 만드는 톱니 압착기와 장력을 만드는 주태엽, 그리고 경공방과 태엽병입니다.
+
+> Nobody
+ko 없음
+
+> Select the Clocktower.
+ko 시계탑을 선택하세요.
+
+> Train a Winder.
+ko 태엽공을 훈련하세요.
+
+> Open the GEAR VIEW.
+ko 톱니 보기를 여세요.
+
+> Close the GEAR VIEW.
+ko 톱니 보기를 닫으세요.
+
+> Build a second Cog Press.
+ko 두 번째 톱니 압착기를 지으세요.
+
+> Put 2 Winders on each Cog Press.
+ko 톱니 압착기마다 태엽공 2명을 배치하세요.
+
+> Build a Mainspring.
+ko 주태엽을 지으세요.
+
+> Crank the Mainspring to 10 Tension.
+ko 주태엽을 감아 장력 10을 채우세요.
+
+> Build a Light Works.
+ko 경공방을 지으세요.
+
+> Make 2 Clock Soldiers.
+ko 태엽병 2기를 만드세요.
+
+> Master Tock
+ko 톡 장인
+
+> Welcome to the Clockwork. I am Master Tock, and this is your Clocktower.
+ko 태엽에 온 것을 환영하네. 나는 톡 장인이고, 이것이 자네의 시계탑일세.
+
+> Beside it stands a Cog Press. Its Winders turn it, and it presses cogs: your money.
+ko 그 옆에 톱니 압착기가 있네. 태엽공들이 그것을 돌리면 톱니를 찍어 내지. 그게 자네의 돈일세.
+
+> Train a Winder. Winders wind the machines, carry the building crates and repair.
+ko 태엽공을 훈련하게. 태엽공은 기계의 태엽을 감고, 건물 상자를 나르고, 수리를 한다네.
+
+> Every Clockwork building stands on a ring of ground gears. A ring must mesh with your others, or it never turns.
+ko 모든 태엽 건물은 땅에 놓인 톱니바퀴 위에 서 있네. 톱니바퀴는 다른 톱니바퀴와 맞물려야 하고, 그렇지 않으면 절대 돌지 않지.
+
+> Press the ` key, under Esc, or GEAR VIEW on a building's card, to see the whole network.
+ko Esc 아래의 ` 키나 건물 카드의 톱니 보기를 누르면 연결망 전체를 볼 수 있네.
+
+> Tap GEAR VIEW on a building's card to see the whole network.
+ko 건물 카드의 톱니 보기를 누르면 연결망 전체를 볼 수 있네.
+
+> Green rings turn at full speed. Red ones are stopped: they mesh with nothing.
+ko 초록색 톱니바퀴는 전속력으로 돌고, 빨간색은 멈춰 있네. 아무것과도 맞물리지 않았기 때문이지.
+
+> Close the view again the same way.
+ko 같은 방법으로 다시 닫게.
+
+> Each Clocktower takes two Cog Presses. Build the second.
+ko 시계탑 하나에 톱니 압착기 두 개를 둘 수 있네. 두 번째를 짓게.
+
+> Select a Winder, press BUILD (B), pick the COG PRESS. While placing, G picks its ring: SMALL or BIG GEAR.
+ko 태엽공을 선택하고 건설(B)을 눌러 톱니 압착기를 고르게. 배치하는 동안 G로 톱니바퀴를 고르네. 작은 톱니바퀴 또는 큰 톱니바퀴일세.
+
+> Select a Winder, tap BUILD, pick the COG PRESS. While placing, the gear button picks its ring: SMALL or BIG.
+ko 태엽공을 선택하고 건설을 눌러 톱니 압착기를 고르게. 배치하는 동안 톱니바퀴 버튼으로 크기를 고르네. 작은 것 또는 큰 것일세.
+
+> Place it so its ring meshes with the others. A Winder carries its crate there.
+ko 톱니바퀴가 다른 것들과 맞물리도록 놓게. 태엽공이 그곳으로 상자를 나를 걸세.
+
+> Each Winder adds the same share of cogs. Train more Winders if you run short.
+ko 태엽공마다 같은 몫의 톱니를 더하네. 모자라면 태엽공을 더 훈련하게.
+
+> A press with nobody on it presses nothing. Select Winders and right-click the new press.
+ko 아무도 없는 압착기는 아무것도 찍어 내지 않네. 태엽공을 선택하고 새 압착기를 우클릭하게.
+
+> A press with nobody on it presses nothing. Select Winders and tap the new press.
+ko 아무도 없는 압착기는 아무것도 찍어 내지 않네. 태엽공을 선택하고 새 압착기를 누르게.
+
+> Cogs are your money. TENSION is your second resource, and the Mainspring winds it.
+ko 톱니는 자네의 돈일세. 장력은 두 번째 자원이고, 주태엽이 그것을 감아 내네.
+
+> Build a Mainspring. Each Clocktower takes one.
+ko 주태엽을 짓게. 시계탑 하나에 하나씩일세.
+
+> Put Winders on the Mainspring to crank it. Its Tension flows through every meshed ring.
+ko 태엽공을 주태엽에 붙여 감게. 그 장력은 맞물린 모든 톱니바퀴로 흘러가네.
+
+> Now the army. Build a Light Works: it assembles Clock Soldiers.
+ko 이제 군대일세. 경공방을 짓게. 그곳에서 태엽병을 조립하네.
+
+> Select the Light Works and make two Clock Soldiers: quick swords behind a shield.
+ko 경공방을 선택하고 태엽병 두 기를 만들게. 방패 뒤에서 재빠르게 칼을 휘두르는 녀석들이지.
+
+> Machines run down away from a Clocktower or a Spring Tower. Winders crank them up again, and repair them.
+ko 기계는 시계탑이나 태엽탑에서 멀어지면 태엽이 풀리네. 태엽공이 다시 감아 주고, 수리도 해 주지.
+
+> Select Winders with your soldiers when you send them out: the Winders follow behind the army and keep it wound and mended (WIND UP on their card does it too).
+ko 병사를 내보낼 때 태엽공도 함께 선택하게. 태엽공은 군대 뒤를 따라가며 태엽을 감고 수리하네 (태엽공 카드의 태엽 감기로도 할 수 있네).
+
+> Cogs, Tension and meshing rings: that is the Clockwork. Try it in a practice game.
+ko 톱니, 장력, 그리고 맞물리는 톱니바퀴. 그것이 태엽일세. 연습 게임에서 시험해 보게.
+
+> You trained a Winder, read the gear network, wound the presses and the Mainspring, and made Clock Soldiers.
+ko 태엽공을 훈련하고, 톱니 연결망을 읽고, 압착기와 주태엽을 감고, 태엽병을 만들었습니다.
+
+> The Clocktower and the gear rings (meshing, the GEAR VIEW)
+ko 시계탑과 톱니바퀴 (맞물림, 톱니 보기)
+
+> Cog Presses (cogs) and the Mainspring (Tension)
+ko 톱니 압착기 (톱니)와 주태엽 (장력)
+
+> Winding the machines
+ko 기계의 태엽 감기
+
+> The Light Works and Clock Soldiers
+ko 경공방과 태엽병
+
+> Practice: the Clockwork
+ko 연습: 태엽
+
+> A small game against an Easy computer playing the Brood, with hints along the way. Kill the Brood Mother to win.
+ko 브루드를 플레이하는 쉬움 컴퓨터와 겨루는 작은 게임으로, 도중에 힌트가 나옵니다. 둥지어미를 죽이면 승리합니다.
+
+> Kill the enemy's Brood Mother.
+ko 적의 둥지어미를 죽이세요.
+
+> Train 3 more Winders.
+ko 태엽공을 3명 더 훈련하세요.
+
+> Have 6 Clock Soldiers.
+ko 태엽병 6기를 갖추세요.
+
+> Your brass runs out in time. Build a second Clocktower at the foot of your ramp: fresh ground.
+ko 황동은 시간이 지나면 바닥납니다. 경사로 아래에 두 번째 시계탑을 지으세요. 새 땅입니다.
+
+> A real game now, against an easy computer playing the Brood. I will give you hints.
+ko 이제 실전일세. 브루드를 플레이하는 쉬운 컴퓨터가 상대지. 힌트를 주겠네.
+
+> The Brood has no buildings: kill its Brood Mother to win. First, more Winders.
+ko 브루드에게는 건물이 없네. 둥지어미를 죽이면 이기지. 먼저 태엽공을 더 뽑게.
+
+> Good. A second Cog Press, a Mainspring with Winders on it, and a Light Works. Mind the rings mesh.
+ko 좋네. 두 번째 톱니 압착기, 태엽공이 붙은 주태엽, 그리고 경공방일세. 톱니바퀴가 맞물리도록 신경 쓰게.
+
+> Keep the Light Works busy: Clock Soldiers, one after another.
+ko 경공방을 쉬지 않게 하게. 태엽병을 잇달아 만들게.
+
+> The Brood nests in the far corner. Gather your army, press A and click there. Strike the Mother.
+ko 브루드는 먼 구석에 둥지를 틀고 있네. 군대를 모아 A를 누르고 그곳을 클릭하게. 둥지어미를 치게.
+
+> The Brood nests in the far corner. Gather your army, tap ATTACK and tap there. Strike the Mother.
+ko 브루드는 먼 구석에 둥지를 틀고 있네. 군대를 모아 공격을 누르고 그곳을 누르게. 둥지어미를 치게.
+
+> Winders go with the army to repair it.
+ko 태엽공은 군대와 함께 가서 수리를 하네.
+
+> Raise the Brood: the Mother lays the eggs, grubs carry the food, rooted creatures are your buildings. Root a Mound Turtle and a Rootmaw on new ground, then a Sire, and hatch Raptors.
+ko 브루드를 키워 보세요. 둥지어미가 알을 낳고, 유충이 먹이를 나르며, 뿌리내린 생물이 건물 역할을 합니다. 새 땅에 둔덕거북과 뿌리아귀를 뿌리내리고, 아비를 뿌리내린 뒤 랩터를 부화시키세요.
+
+> Select the Brood Mother.
+ko 둥지어미를 선택하세요.
+
+> Lay a grub egg.
+ko 유충 알을 낳으세요.
+
+> Root a Mound Turtle at the foot of the ramp.
+ko 경사로 아래에 둔덕거북을 뿌리내리세요.
+
+> Root a Rootmaw on the turtle's swamp.
+ko 거북의 늪에 뿌리아귀를 뿌리내리세요.
+
+> Put 2 grubs on each Rootmaw.
+ko 뿌리아귀마다 유충 2마리를 배치하세요.
+
+> Root a Tyrant Sire beside the Mother.
+ko 둥지어미 옆에 폭군 아비를 뿌리내리세요.
+
+> Hatch Raptors.
+ko 랩터를 부화시키세요.
+
+> The Old Hunger
+ko 오래된 굶주림
+
+> The Brood has no buildings, only creatures. Hear me, little one.
+ko 브루드에게는 건물이 없다. 생물뿐이다. 들어라, 어린것아.
+
+> This is your Brood Mother, the heart of the swarm. If she dies, you lose.
+ko 이것이 너의 둥지어미, 무리의 심장이다. 그것이 죽으면 너는 진다.
+
+> Only she lays eggs. Pick a GRUB on her card: she lays its egg at once.
+ko 알을 낳는 것은 둥지어미뿐이다. 카드에서 유충을 골라라. 곧바로 그 알을 낳는다.
+
+> Grubs carry food from the Rootmaw to her. Food is your money: watch it on the top bar.
+ko 유충은 뿌리아귀에서 둥지어미에게 먹이를 나른다. 먹이가 너의 돈이다. 위쪽 막대에서 지켜봐라.
+
+> A new grub goes to work by itself when it hatches.
+ko 새 유충은 부화하면 스스로 일하러 간다.
+
+> Room for more creatures is supply. She gives 16, and each ROOTED Mound Turtle 12 more.
+ko 생물을 더 둘 자리가 보급이다. 둥지어미가 16을 주고, 뿌리내린 둔덕거북마다 12를 더 준다.
+
+> A turtle also spreads swamp round it: new ground for your Rootmaws.
+ko 거북은 주위에 늪도 퍼뜨린다. 뿌리아귀를 위한 새 땅이다.
+
+> Select a grub, press BUILD (B), pick the MOUND TURTLE and place it at the foot of your ramp.
+ko 유충을 선택하고 건설(B)을 눌러 둔덕거북을 골라 경사로 아래에 놓아라.
+
+> Select a grub, tap BUILD, pick the MOUND TURTLE and place it at the foot of your ramp.
+ko 유충을 선택하고 건설을 눌러 둔덕거북을 골라 경사로 아래에 놓아라.
+
+> The turtle's swamp is fresh ground. A Rootmaw rooted there drinks its food.
+ko 거북의 늪은 새 땅이다. 그곳에 뿌리내린 뿌리아귀가 먹이를 빨아들인다.
+
+> Each swamp holds a few Rootmaws: 3 on hers, 2 on a turtle's. Gold marks show where they fit best.
+ko 늪마다 뿌리아귀를 몇 마리만 둘 수 있다. 둥지어미의 늪에는 3마리, 거북의 늪에는 2마리. 금색 표시가 가장 알맞은 자리다.
+
+> Turn a grub into a Rootmaw on that swamp. Farther from her, each trip pays more.
+ko 그 늪에서 유충 하나를 뿌리아귀로 바꿔라. 둥지어미에게서 멀수록 한 번 나를 때마다 더 많이 얻는다.
+
+> Send grubs to it: select some and right-click the new Rootmaw.
+ko 유충을 보내라. 몇 마리를 선택하고 새 뿌리아귀를 우클릭해라.
+
+> Send grubs to it: select some and tap the new Rootmaw.
+ko 유충을 보내라. 몇 마리를 선택하고 새 뿌리아귀를 눌러라.
+
+> Keep two on each Rootmaw. Lay more grubs if you need them.
+ko 뿌리아귀마다 두 마리씩 두어라. 필요하면 유충을 더 낳아라.
+
+> Your warriors need a father. A grub becomes the Tyrant Sire, the father of the Raptors.
+ko 너의 전사들에게는 아비가 필요하다. 유충 하나가 랩터의 아비인 폭군 아비가 된다.
+
+> Root him beside the Mother, inside the father range she shows.
+ko 그것을 둥지어미 옆, 둥지어미가 보여 주는 아비 범위 안에 뿌리내려라.
+
+> Now select the Mother and lay a RAPTOR egg. The Sire breathes on it in his nest, and it hatches.
+ko 이제 둥지어미를 선택하고 랩터 알을 낳아라. 아비가 둥지에서 숨을 불어넣으면 알이 부화한다.
+
+> Rooted creatures are your buildings: they never fight. UPROOT gets one up to walk and bite.
+ko 뿌리내린 생물은 너의 건물이다. 싸우지 않는다. 뿌리 뽑기를 하면 일어나 걷고 물어뜯는다.
+
+> GROW the Mother for more eggs, and guard her above all. Now try a practice game.
+ko 둥지어미를 성장시켜 알을 더 낳게 하고, 무엇보다 그것을 지켜라. 이제 연습 게임을 해 봐라.
+
+> You laid eggs, rooted a Mound Turtle and a Rootmaw on new ground, rooted a Sire and hatched Raptors.
+ko 알을 낳고, 새 땅에 둔덕거북과 뿌리아귀를 뿌리내리고, 아비를 뿌리내린 뒤 랩터를 부화시켰습니다.
+
+> The Brood Mother and her eggs
+ko 둥지어미와 알
+
+> Grubs and food
+ko 유충과 먹이
+
+> Mound Turtles: supply, swamp and new ground
+ko 둔덕거북: 보급, 늪, 새 땅
+
+> Rooting a Rootmaw
+ko 뿌리아귀 뿌리내리기
+
+> The Sires: the fathers of your warriors
+ko 아비: 전사들의 아버지
+
+> Hatching Raptors
+ko 랩터 부화시키기
+
+> Practice: the Brood
+ko 연습: 브루드
+
+> A small game against an Easy computer playing the Crown, with hints along the way. Destroy every enemy building to win.
+ko 왕관을 플레이하는 쉬움 컴퓨터와 겨루는 작은 게임으로, 도중에 힌트가 나옵니다. 적 건물을 모두 파괴하면 승리합니다.
+
+> Lay 3 more grubs.
+ko 유충을 3마리 더 낳으세요.
+
+> Root a Tyrant Sire.
+ko 폭군 아비를 뿌리내리세요.
+
+> Have 10 Raptors.
+ko 랩터 10마리를 갖추세요.
+
+> Your Rootmaws drink their ground dry in time. Root a turtle on new ground and a Rootmaw on its swamp.
+ko 뿌리아귀는 시간이 지나면 땅을 말려 버린다. 새 땅에 거북을 뿌리내리고 그 늪에 뿌리아귀를 뿌리내려라.
+
+> A real game now, against an easy computer playing the Crown. I will give you hints.
+ko 이제 실전이다. 왕관을 플레이하는 쉬운 컴퓨터가 상대다. 힌트를 주겠다.
+
+> Win by destroying every enemy building. First, more grubs from the Mother.
+ko 적 건물을 모두 파괴하면 이긴다. 먼저 둥지어미에게서 유충을 더 낳아라.
+
+> Good. Root a Mound Turtle for supply, and a Tyrant Sire beside the Mother.
+ko 좋다. 보급을 위해 둔덕거북을, 둥지어미 옆에 폭군 아비를 뿌리내려라.
+
+> Now lay Raptor eggs, again and again. The swarm wins by numbers.
+ko 이제 랩터 알을 낳고 또 낳아라. 무리는 숫자로 이긴다.
+
+> The Crown sits in the far corner, behind its wall. Gather the swarm, press A and click their base.
+ko 왕관은 먼 구석, 벽 뒤에 있다. 무리를 모아 A를 누르고 적 기지를 클릭해라.
+
+> The Crown sits in the far corner, behind its wall. Gather the swarm, tap ATTACK and tap their base.
+ko 왕관은 먼 구석, 벽 뒤에 있다. 무리를 모아 공격을 누르고 적 기지를 눌러라.
+
+> Keep the Mother home and keep her laying.
+ko 둥지어미는 집에 두고 계속 알을 낳게 해라.
+
+> Your Musketeers are all gone, recruit. Start the lesson again.
+ko 머스킷병이 모두 쓰러졌네, 신병. 수업을 다시 시작하게.

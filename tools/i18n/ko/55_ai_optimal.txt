@@ -1,0 +1,226 @@
+# Korean for tools/i18n/55_ai_optimal.txt (see docs/more_languages.md)
+
+> Optimal
+ko 최적
+
+> OPTIMAL plays the best it can: scouts and picks from all its builds.
+ko 최적은 최선을 다해 플레이합니다. 정찰한 뒤 모든 빌드 중에서 고릅니다.
+
+> %s (%s) plays OPTIMAL: a common opening and an early scout, then it picks its build from what it sees.
+ko %s (%s)의 플레이는 최적입니다. 공통 초반과 이른 정찰 뒤, 본 것에 따라 빌드를 고릅니다.
+
+> GREEDY
+ko 탐욕
+
+> NORMAL
+ko 보통
+
+> AGGRESSIVE
+ko 공격적
+
+> DEFENSIVE
+ko 방어적
+
+> UNKNOWN
+ko 알 수 없음
+
+> %s leans to %s before it scouts: %s.
+ko %s(은)는 정찰 전에 %s 쪽으로 기웁니다: %s.
+
+> %s reads the enemy as %s (%s) and picks %s: %s.
+ko %s의 적 판단: %s (%s). %s 선택: %s.
+
+> %s reads the enemy as %s (%s) but keeps %s: it has switched once this stage already, %s waits.
+ko %s의 적 판단: %s (%s). 그러나 %s 유지: 이번 단계에서 이미 한 번 바꿨으므로 %s(은)는 기다립니다.
+
+> %s reads the enemy as %s (%s) and keeps %s: %s cannot be played from here.
+ko %s의 적 판단: %s (%s). %s 유지: %s(은)는 지금 상황에서 할 수 없습니다.
+
+> %s reads the enemy as %s (%s) and keeps %s: %s.
+ko %s의 적 판단: %s (%s). %s 유지: %s.
+
+> %s now plays the %s from where it stands.
+ko %s(은)는 이제 현재 상황에서 %s(을)를 진행합니다.
+
+> %s reads the enemy as %s (%s).
+ko %s의 적 판단: %s (%s).
+
+> %s reads the enemy as %s (%s): it is all economy, so it switches to a timing attack at %s with %s supply.
+ko %s의 적 판단: %s (%s). 경제에만 몰두하므로 %s에 보급 %s의 타이밍 공격으로 전환합니다.
+
+> %s reads the enemy as %s (%s): it is all economy, so its Economy plan races it, more bases sooner.
+ko %s의 적 판단: %s (%s). 경제에만 몰두하므로 경제 계획으로 맞서 더 빨리 더 많은 기지를 늘립니다.
+
+> %s reads the enemy as %s (%s): it is all economy, and it keeps to its %s plan.
+ko %s의 적 판단: %s (%s). 경제에만 몰두하지만 %s 계획을 유지합니다.
+
+> %s reads the enemy as %s (%s): a rush is coming, so it defends first, then counter-attacks.
+ko %s의 적 판단: %s (%s). 러시가 오므로 먼저 방어한 뒤 반격합니다.
+
+> %s reads the enemy as %s (%s): it turtles, so it out-expands it and techs up.
+ko %s의 적 판단: %s (%s). 수비에 웅크리므로 더 많이 확장하고 기술을 올립니다.
+
+> %s reads the enemy as %s (%s): it turtles, and it keeps to its %s plan.
+ko %s의 적 판단: %s (%s). 수비에 웅크리지만 %s 계획을 유지합니다.
+
+> %s reads the enemy as %s (%s): it keeps to its %s plan.
+ko %s의 적 판단: %s (%s). %s 계획을 유지합니다.
+
+> %s's scout saw too little (%s): that proves nothing, so it builds no army for it and looks again soon.
+ko %s의 정찰이 본 것이 너무 적습니다 (%s). 아무것도 증명하지 못하므로 군대를 만들지 않고 곧 다시 살펴봅니다.
+
+> %s's scout backs away from a guarded spot (%s) and keeps looking.
+ko %s의 정찰 유닛이 지키는 곳(%s)에서 물러나 계속 살핍니다.
+
+> %s's scout was stopped before it saw anything; it will look again soon.
+ko %s의 정찰 유닛이 아무것도 보기 전에 저지당했습니다. 곧 다시 살펴봅니다.
+
+> %s spots an enemy %s: fast raiders to watch for.
+ko %s(이)가 적 %s(을)를 발견했습니다. 경계해야 할 빠른 습격대입니다.
+
+> no army and no production at its base
+ko 기지에 군대도 생산 건물도 없음
+
+> a second base and little army
+ko 두 번째 기지와 적은 군대
+
+> a full economy and no military building
+ko 경제만 가득하고 군사 건물 없음
+
+> a standard opening
+ko 표준 초반
+
+> fast rush units early
+ko 이른 빠른 러시 유닛
+
+> a big early army
+ko 이른 대규모 군대
+
+> production buildings and a thin economy
+ko 생산 건물과 빈약한 경제
+
+> two Light Works very early
+ko 아주 이른 경공방 두 개
+
+> a production building very early
+ko 아주 이른 생산 건물
+
+> turrets or rooted defenders
+ko 포탑이나 뿌리내린 수비 유닛
+
+> walls all round one base
+ko 기지 하나를 두른 벽
+
+> a walled ramp that kept the scout out
+ko 정찰을 막은 벽 쌓은 경사로
+
+> too little of its base
+ko 기지를 너무 적게 봄
+
+> the scout was killed
+ko 정찰 유닛이 죽음
+
+> the scout was blocked
+ko 정찰 유닛이 막힘
+
+> the scout was driven off
+ko 정찰 유닛이 쫓겨남
+
+> the scout was turned back
+ko 정찰 유닛이 되돌아감
+
+> no scout got out
+ko 정찰이 나가지 못함
+
+> an army near its home
+ko 본진 근처의 군대
+
+> its army on the move early
+ko 일찍 움직이는 군대
+
+> a new base by its natural
+ko 앞마당의 새 기지
+
+> no read yet
+ko 아직 판단 없음
+
+> defend against the rush before it counter-attacks
+ko 반격 전에 러시 방어
+
+> out-expand and tech up before a siege
+ko 공성 전에 더 확장하고 기술 향상
+
+> a siege to break its defences
+ko 방어를 부술 공성
+
+> an economic race
+ko 경제 경쟁
+
+> a timing attack
+ko 타이밍 공격
+
+> raids on its workers
+ko 일꾼 습격
+
+> the Pendulums answer its swarm
+ko 진자로 무리에 대응
+
+> an early rush
+ko 이른 러시
+
+> a normal game
+ko 평범한 게임
+
+> punish the greed before its army is up
+ko 군대가 갖춰지기 전에 탐욕을 응징
+
+> Horsemen are no answer to Musketeers: a timing attack
+ko 기병은 머스킷병에 대한 답이 아님: 타이밍 공격
+
+> a timing attack before its economy pays off
+ko 경제가 결실을 맺기 전의 타이밍 공격
+
+> too late to punish: out-expand it
+ko 응징하기엔 늦음: 더 많이 확장
+
+> what it plays already answers it
+ko 지금 플레이가 이미 대응이 됨
+
+> Horsemen are good against the Brood's grubs
+ko 기병은 브루드의 유충에 강함
+
+> the common opening
+ko 공통 초반
+
+> %s opens with its economy: the second base before any Barracks, Musketeers when there is a reason.
+ko %s(은)는 경제로 시작합니다. 병영보다 두 번째 기지를 먼저 짓고, 이유가 있을 때 머스킷병을 뽑습니다.
+
+> %s reads the enemy as %s (%s): an attack is coming, so it defends first, then counter-attacks.
+ko %s의 적 판단: %s (%s). 공격이 오므로 먼저 방어한 뒤 반격합니다.
+
+> steady waves punish the greed
+ko 꾸준한 공격으로 탐욕을 응징
+
+> the riders would come too late: a siege push
+ko 기병은 너무 늦음: 공성 진격
+
+> punish the greed: the Horse Breeder at once, the riders before its army
+ko 탐욕 응징: 즉시 말 사육장, 적 군대보다 먼저 기병
+
+> %s's riders are out: it lays its second base right behind the raid.
+ko %s의 기병이 출격했습니다. 습격 바로 뒤에 두 번째 기지를 세웁니다.
+
+> too late for the riders: out-expand it
+ko 기병은 늦음: 더 많이 확장
+
+> out-expand it
+ko 더 많이 확장
+
+> out-expand it: its early ground is its usual opening
+ko 더 많이 확장: 적의 이른 확장은 평소 초반임
+
+> %s reads the enemy as %s (%s): an economy opening, so its Economy plan races it, more bases sooner.
+ko %s의 적 판단: %s (%s). 경제 초반이므로 경제 계획으로 맞서 더 빨리 더 많은 기지를 늘립니다.
+
+> Horsemen are no answer to Musketeers: a line and guns
+ko 기병은 머스킷병에 대한 답이 아님: 전열과 포

@@ -1,0 +1,28 @@
+# Korean for tools/i18n/58_scout_deny.txt (see docs/more_languages.md)
+
+> %s sends %s hunters after the %s's scouting %s.
+ko %s(이)가 사냥꾼 %s기를 보내 %s의 정찰 %s(을)를 쫓습니다.
+
+> %s kills the %s's scouting %s at %s: that scout reports nothing more.
+ko %s(이)가 %s의 정찰 %s(을)를 %s에 처치합니다. 그 정찰은 더 이상 보고하지 못합니다.
+
+> %s lets the %s's scouting %s go (%s).
+ko %s(은)는 %s의 정찰 %s(을)를 놓아줍니다 (%s).
+
+> the chase took too long
+ko 추격이 너무 오래 걸림
+
+> away past the leash
+ko 추격 범위를 벗어남
+
+> out of sight
+ko 시야 밖
+
+> its friends are near
+ko 아군이 근처에 있음
+
+> its hunters fell
+ko 사냥꾼이 쓰러짐
+
+> it got away
+ko 도망침

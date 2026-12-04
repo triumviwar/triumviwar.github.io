@@ -1,0 +1,31 @@
+# Korean for tools/i18n/53_brood_builds.txt (see docs/more_languages.md)
+
+> Spitter timing
+ko 침뱉이 타이밍
+
+> Brute siege
+ko 야수 공성
+
+> %s's Spitter timing goes out: %s supply, %s Spitters behind a pack of Raptors.
+ko %s의 침뱉이 타이밍 공격 출발: 보급 %s, 랩터 무리 뒤에 침뱉이 %s마리.
+
+> %s's Raptors go in and its Spitters spit from behind them.
+ko %s의 랩터가 돌입하고 침뱉이가 그 뒤에서 침을 뱉습니다.
+
+> %s's Brute siege goes out: %s supply, %s Brutes in front to break the way in.
+ko %s의 야수 공성 출발: 보급 %s, 길을 뚫을 야수 %s마리가 앞장섭니다.
+
+> %s's Brutes batter the enemy's %s while its Spitters cover them.
+ko %s의 야수가 적의 %s(을)를 들이받고 침뱉이가 엄호합니다.
+
+> %s's Brutes break through: the swarm pours in through the gap.
+ko %s의 야수가 돌파했습니다. 무리가 틈으로 쏟아져 들어갑니다.
+
+> %s's Brute siege falls back: the way in still stands.
+ko %s의 야수 공성이 물러납니다. 입구는 아직 버티고 있습니다.
+
+> %s (%s) plans a Spitter timing: the Venom Sire early and a Spitter-backed wave at about 6:00, its economy growing behind it.
+ko %s (%s)의 계획은 침뱉이 타이밍입니다. 독 아비를 일찍 들이고 6:00쯤 침뱉이가 받치는 공격을 보내며, 그 뒤로 경제를 키웁니다.
+
+> %s (%s) plans a Brute siege: its Mother grows fast for Brutes that break the walls and turrets, the swarm behind them.
+ko %s (%s)의 계획은 야수 공성입니다. 둥지어미를 빠르게 키워 벽과 포탑을 부술 야수를 내고, 무리가 그 뒤를 따릅니다.

@@ -1,0 +1,88 @@
+# Korean for tools/i18n/67_band_v2.txt (see docs/more_languages.md)
+
+> Unarmed musicians who march behind your soldiers. A new band is a Drummer; train a Fifer and a Piper at the Armoury and they walk over and join it (one of each a band). Each instrument always gives your soldiers within 5 tiles +5% (drums: speed, fife: reload, pipes: melee damage); its SOLO gives +30% for 8 s. Several bands may play, but their rings don't add up. Fragile: kill it and the music stops.
+ko 병사들 뒤에서 행진하는 비무장 악사입니다. 새 군악대는 고수 한 명으로 시작합니다. 병기고에서 피리수와 백파이프수를 훈련하면 걸어와 합류합니다 (군악대마다 하나씩). 각 악기는 5칸 안의 아군 병사에게 항상 +5%를 줍니다 (북: 속도, 피리: 재장전, 백파이프: 근접 피해). 독주는 8초 동안 +30%를 줍니다. 여러 군악대가 연주할 수 있지만 범위 효과는 겹치지 않습니다. 약합니다: 쓰러지면 음악이 멈춥니다.
+
+> A Fifer walks to a Marching Band and joins it (+15 health to the band): the fife always gives soldiers in its ring +5% reload speed (muskets, pistols, cannons, mortars), and its FIFE SOLO +30% for 8 s. One Fifer a band. Right-click a band to send him to it.
+ko 피리수는 군악대로 걸어가 합류합니다(군악대 체력 +15). 피리는 범위 안의 병사에게 항상 재장전 속도 +5%(머스킷, 권총, 대포, 박격포)를 주고, 피리 독주는 8초간 +30%를 줍니다. 군악대 하나에 피리수 한 명. 군악대를 우클릭하면 그곳으로 보냅니다.
+
+> A Piper walks to a Marching Band and joins it (+15 health to the band): the bagpipes always give soldiers in its ring +5% melee damage (bayonets, sabres), and the PIPES SOLO +30% for 8 s. One Piper a band. Right-click a band to send him to it.
+ko 백파이프수는 군악대로 걸어가 합류합니다(군악대 체력 +15). 백파이프는 범위 안의 병사에게 항상 근접 피해 +5%(총검, 군도)를 주고, 백파이프 독주는 8초간 +30%를 줍니다. 군악대 하나에 백파이프수 한 명. 군악대를 우클릭하면 그곳으로 보냅니다.
+
+> Marching Band: a Drummer (speed); train a Fifer (reload) and a Piper (melee damage) at the Armoury and they walk over and join it. Each instrument gives +5% within 5 tiles; its SOLO +30% for 8 s, one solo at a time. Unarmed and fragile.
+ko 군악대: 고수(속도) 한 명으로 시작합니다. 병기고에서 피리수(재장전)와 백파이프수(근접 피해)를 훈련하면 걸어와 합류합니다. 악기마다 5칸 안에 +5%를 주고, 독주는 8초간 +30%이며 한 번에 하나만 가능합니다. 무장이 없고 약합니다.
+
+> Fifer: walks to a Marching Band and joins it (one a band): +5% reload speed in its ring, FIFE SOLO +30%. Right-click a band to send him there.
+ko 피리수: 군악대로 걸어가 합류합니다(군악대당 한 명). 범위 안 재장전 속도 +5%, 피리 독주 +30%. 군악대를 우클릭하면 그곳으로 보냅니다.
+
+> Piper: walks to a Marching Band and joins it (one a band): +5% melee damage in its ring, PIPES SOLO +30%. Right-click a band to send him there.
+ko 백파이프수: 군악대로 걸어가 합류합니다(군악대당 한 명). 범위 안 근접 피해 +5%, 백파이프 독주 +30%. 군악대를 우클릭하면 그곳으로 보냅니다.
+
+> Walks to a Marching Band and joins it: the fife (reload).
+ko 군악대로 걸어가 합류합니다: 피리(재장전).
+
+> Walks to a Marching Band and joins it: the pipes (melee).
+ko 군악대로 걸어가 합류합니다: 백파이프(근접).
+
+> No %s in the band yet. Train one at the Armoury (RECRUIT on the band's card).
+ko 군악대에 아직 %s(이)가 없습니다. 병기고에서 훈련하세요(군악대 카드의 모집).
+
+> That band has a %s already (or one on his way).
+ko 그 군악대에는 이미 %s(이)가 있습니다(또는 오는 중입니다).
+
+> This band has its %s.
+ko 이 군악대에는 %s(이)가 있습니다.
+
+> A %s is on his way to this band.
+ko %s(이)가 이 군악대로 오는 중입니다.
+
+> Build an Armoury: the %s is trained there.
+ko 병기고를 지으세요: %s(은)는 그곳에서 훈련합니다.
+
+> He walks to a band without a %s and joins it; none wants one now, so he waits at the rally point.
+ko %s(이)가 없는 군악대로 걸어가 합류합니다. 지금은 필요한 군악대가 없어 집결지에서 기다립니다.
+
+> He walks to the nearest band without a %s and joins it (%d want one).
+ko %s(이)가 없는 가장 가까운 군악대로 걸어가 합류합니다(필요한 군악대 %d개).
+
+> Comes out as a Drummer. Train a Fifer and a Piper here too: they walk to a band and join it.
+ko 고수로 나옵니다. 여기서 피리수와 백파이프수도 훈련하세요: 군악대로 걸어가 합류합니다.
+
+> Walking to a Marching Band to join it (%s).
+ko 군악대에 합류하러 가는 중(%s).
+
+> No band to join: every band has a %s. Waiting.
+ko 합류할 군악대가 없습니다: 모든 군악대에 %s(이)가 있습니다. 대기 중.
+
+> Off to join a Marching Band.
+ko 군악대에 합류하러 갑니다.
+
+> JOIN BAND
+ko 군악대 합류
+
+> Join a band
+ko 군악대 합류
+
+> He walks to the nearest Marching Band of yours without his instrument and joins it (+15 health to the band, his instrument and its solo). Or right-click a band to send him to that one.
+ko 그의 악기가 없는 가장 가까운 아군 군악대로 걸어가 합류합니다(군악대 체력 +15, 그의 악기와 독주). 또는 군악대를 우클릭해 그곳으로 보내세요.
+
+> No band wants him: every band has one already, or you have none (train a Marching Band at the Armoury).
+ko 그를 필요로 하는 군악대가 없습니다: 모든 군악대에 이미 있거나 군악대가 없습니다(병기고에서 군악대를 훈련하세요).
+
+> RECRUIT FIFER
+ko 피리수 모집
+
+> RECRUIT PIPER
+ko 백파이프수 모집
+
+> Recruit a %s
+ko %s 모집
+
+> A %s is trained at your nearest Armoury (%s, %d s) and walks to THIS band to join it (+15 health to the band, +5%% %s in its ring and the %s SOLO). One %s a band.
+ko 가장 가까운 병기고에서 %s(을)를 훈련하면(%s, %d초) 이 군악대로 걸어와 합류합니다(군악대 체력 +15, 범위 안 +5%% %s, %s 독주). 군악대 하나에 %s 한 명.
+
+> %d gold, %d powder
+ko 금 %d, 화약 %d
+
+> The Marching Band (Armoury, needs a Barracks): unarmed musicians who march behind your soldiers. A new band is a Drummer; train a Fifer and a Piper at the Armoury, one at a time: each walks to a band without one and joins it (RECRUIT on a band's card sends him to that band; right-click a band to send one there). Every instrument always gives your soldiers and guns within 5 tiles +5%: drums movement speed, fife reload (muskets, pistols, cannons, mortars; not a man out of shots), pipes melee damage. Its SOLO gives +30% for 8 s, then 45 s before that instrument may solo again; one solo at a time in a band. Several bands may play, but their rings don't add up. The ring changes colour in a solo, so the enemy sees it coming: kill the band and the music stops.
+ko 군악대(병기고, 병영 필요): 병사들 뒤에서 행진하는 무장 없는 악사들입니다. 새 군악대는 고수 한 명입니다. 병기고에서 피리수와 백파이프수를 한 명씩 훈련하면 각자 그 악기가 없는 군악대로 걸어가 합류합니다(군악대 카드의 모집은 그 군악대로 보내고, 군악대를 우클릭해도 그곳으로 보냅니다). 모든 악기는 5칸 안의 아군 병사와 포에 항상 +5%를 줍니다: 북은 이동 속도, 피리는 재장전(머스킷, 권총, 대포, 박격포; 탄약이 떨어진 병사는 제외), 백파이프는 근접 피해. 독주는 8초간 +30%를 주며, 그 뒤 45초가 지나야 그 악기가 다시 독주할 수 있고, 군악대 안에서는 한 번에 하나만 독주합니다. 군악대 여럿이 연주할 수 있지만 범위 효과는 합쳐지지 않습니다. 독주 중에는 범위 색이 바뀌어 적도 알아봅니다: 군악대를 쓰러뜨리면 음악이 멈춥니다.

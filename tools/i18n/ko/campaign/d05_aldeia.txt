@@ -1,0 +1,448 @@
+# Korean for tools/i18n/campaign/d05_aldeia.txt (see docs/more_languages.md)
+
+> The church of São Rafael
+ko 상하파엘 성당
+
+> The granary
+ko 곡물 창고
+
+> A house of the mission
+ko 선교 마을의 집
+
+> The mission's fields
+ko 선교 마을의 밭
+
+> A house of Santa Luzia
+ko 산타 루지아의 집
+
+> The chapel of Santa Luzia
+ko 산타 루지아 경당
+
+> The river fort's barracks
+ko 강 요새의 병영
+
+> The river fort's horse breeder
+ko 강 요새의 말 사육장
+
+> The river fort's palisade
+ko 강 요새의 목책
+
+> The church of São Rafael must stand until the people leave it.
+ko 사람들이 떠날 때까지 상하파엘 성당이 버텨야 합니다.
+
+> THE FIRST NIGHT: the people in the three fields can't hear the bell. Send a soldier or Father Tomasz to each field: its people run for the church when one of yours reaches them. In the churchyard: {sheltered} of {field_n}.
+ko 첫날 밤: 세 밭에 있는 사람들은 종소리를 듣지 못합니다. 밭마다 병사나 토마시 신부를 보내십시오. 아군이 닿으면 그 밭의 사람들이 성당으로 달려갑니다. 성당 마당: {field_n}명 중 {sheltered}명.
+
+> Fetch the people from the three fields: {sheltered} of {field_n} at the church.
+ko 세 밭에서 사람들을 데려오십시오: 성당에 {field_n}명 중 {sheltered}명.
+
+> Dawn in {clock:night}.
+ko 새벽까지 {clock:night}.
+
+> THE HAMLET: ride out along the causeway (west) to Santa Luzia. Drive the Raptors off: its people come out of the chapel and follow your men back to the church ({hamlet_in} of {hamlet_n}).
+ko 작은 마을: 둑길을 따라 (서쪽) 산타 루지아로 달려가십시오. 랩터를 몰아내면 그곳 사람들이 경당에서 나와 아군을 따라 성당으로 돌아옵니다 ({hamlet_n}명 중 {hamlet_in}명).
+
+> Santa Luzia (west, the causeway): drive the pack off, bring its people back ({hamlet_in} of {hamlet_n}).
+ko 산타 루지아 (서쪽, 둑길): 무리를 몰아내고 사람들을 데려오십시오 ({hamlet_n}명 중 {hamlet_in}명).
+
+> The chapel at Santa Luzia holds for {clock:hamlet}.
+ko 산타 루지아 경당은 {clock:hamlet} 동안 버팁니다.
+
+> Drill the CAVALRY CHARGE at the river fort's Horse Breeder (far down the trail: select it on the map). A Horseman's first blow after a gallop then hits more than twice as hard on light creatures.
+ko 강 요새의 말 사육장(길 저 아래: 지도에서 선택)에서 기병 돌격을 훈련하십시오. 그러면 기병이 질주한 뒤 날리는 첫 일격이 경장갑 생물에게 두 배 넘게 강해집니다.
+
+> Shoot down the flyers over the village: where they circle, the pack follows ({hatch_left} left).
+ko 마을 위의 비행 유닛을 쏘아 떨어뜨리십시오. 그것들이 맴도는 곳으로 무리가 따라옵니다 ({hatch_left} 남음).
+
+> THE ROAD TO THE FORT: the people follow Father Tomasz. Walk him down the trail to the river fort and keep the column covered: at the fort {at_fort} of {people_n}. The flood on both sides is the creatures' road, not yours.
+ko 요새로 가는 길: 사람들은 토마시 신부를 따릅니다. 신부를 길을 따라 강 요새까지 걷게 하고 행렬을 엄호하십시오. 요새 도착: {people_n}명 중 {at_fort}명. 양쪽의 물난리는 생물들의 길이지, 당신의 길이 아닙니다.
+
+> The people follow Tomasz: walk him to the river fort. At the fort {at_fort} of {people_n}.
+ko 사람들은 토마시를 따릅니다. 그를 강 요새까지 걷게 하십시오. 요새 도착: {people_n}명 중 {at_fort}명.
+
+> The fort shuts its gate at dusk: {clock:column}.
+ko 요새는 해 질 녘에 문을 닫습니다: {clock:column}.
+
+> A forward Mother has rooted on the mud bank in the north flood. While she lives every wave is bigger. Kill her if you can spare the men.
+ko 북쪽 물난리 속 진흙 둑에 전진 어미가 뿌리내렸습니다. 그녀가 살아 있는 한 공격대는 매번 커집니다. 병력을 뺄 수 있다면 죽이십시오.
+
+> Your Mother must live.
+ko 당신의 둥지어미가 살아 있어야 합니다.
+
+> THE RAID: break the church of São Rafael, or catch more than half of the people before they reach the river fort: caught {dead_p} of {people_n} (more than {half} wins). Lay eggs on your Mother's card; the granary feeds whoever holds it.
+ko 습격: 상하파엘 성당을 부수거나, 사람들이 강 요새에 닿기 전에 절반 넘게 잡으십시오. 잡은 수: {dead_p}/{people_n} ({half} 초과 시 승리). 둥지어미의 카드에서 알을 낳으십시오. 곡물 창고는 차지한 쪽을 먹여 살립니다.
+
+> Break the church, or catch more than {half} of {people_n} people ({dead_p} now).
+ko 성당을 부수거나, 사람들을 {half}명 넘게 잡으십시오 (전체 {people_n}명, 현재 {dead_p}명).
+
+> The Tapajós, the wet season 2776. The swarm comes out of the flooded forest at Father Tomasz's mission village. Bring the people to the river fort.
+ko 타파조스강, 2776년 우기. 물에 잠긴 숲에서 무리가 토마시 신부의 선교 마을로 몰려나옵니다. 사람들을 강 요새로 데려가십시오.
+
+> The Mission
+ko 선교 마을
+
+> Father Tomasz, Brother Tiago and the mission's militia at São Rafael; the river fort down the trail.
+ko 상하파엘의 토마시 신부, 치아구 수사, 선교 마을 민병대. 길 아래에는 강 요새.
+
+> The Swarm
+ko 무리
+
+> The creatures out of the flooded forest: a forward Mother, her Sires, Raptors and flyers.
+ko 물에 잠긴 숲에서 나온 생물들: 전진 어미, 그 아비들, 랩터와 비행 유닛.
+
+> Brother Tiago
+ko 치아구 수사
+
+> Captain Sobral
+ko 소브랄 대위
+
+> The Flood
+ko 물난리
+
+> After Minas, Tomasz asked for the hardest place in Brazil. They sent him up the Tapajós.
+ko 미나스 이후, 토마시는 브라질에서 가장 험한 곳을 청했소. 그들은 그를 타파조스강 상류로 보냈소.
+
+> In the wet season of 2776 he met the swarm, before any of us in Rome knew what it was.
+ko 2776년 우기에 그는 그 무리를 마주쳤소. 로마의 우리 누구도 그게 무엇인지 알기 전이었지.
+
+> São Rafael. Thirty families, a church of timber, fields on the dry ground above the flood.
+ko 상하파엘. 서른 가구, 나무로 지은 성당, 물 위 마른 땅의 밭들.
+
+> Brother Tiago taught the catechism in his own tongue. I taught it in Portuguese, and the children laughed at my accent.
+ko 치아구 수사는 자기 말로 교리를 가르쳤습니다. 저는 포르투갈어로 가르쳤고, 아이들은 제 억양을 듣고 웃었지요.
+
+> Word of Rome had come up the river before me. They trusted me before I had earned it.
+ko 로마의 소식이 저보다 먼저 강을 거슬러 올라와 있었습니다. 그들은 제가 믿음을 얻기도 전에 저를 믿어 주었습니다.
+
+> I had left Minas uneasy. I thought the frontier would be quieter.
+ko 저는 불안한 마음으로 미나스를 떠났습니다. 변경은 더 조용하리라 생각했지요.
+
+> Ramos was somewhere in the south by then. I prayed for him on the boat.
+ko 그 무렵 하무스는 남쪽 어딘가에 있었습니다. 저는 배 위에서 그를 위해 기도했습니다.
+
+> That year the river came up into the forest and did not go down.
+ko 그해 강물은 숲까지 차올라 빠지지 않았습니다.
+
+> Tomasz tells that night as a priest. Here it is from the flooded forest, where nobody was keeping count.
+ko 토마시는 그 밤을 사제로서 이야기하네. 여기서는 아무도 수를 세지 않던 물에 잠긴 숲 쪽에서 보겠네.
+
+> The wet season. The forest stands in the river. The pack is hungry, and the village smells of grain and smoke.
+ko 우기. 숲이 강물 속에 서 있습니다. 무리는 굶주렸고, 마을에서는 곡식과 연기 냄새가 납니다.
+
+> Tiago, the bell! Ring it!
+ko 치아구, 종! 종을 쳐요!
+
+> They are out in the fields, Father. In this rain they will not hear it.
+ko 다들 밭에 나가 있습니다, 신부님. 이 빗속에선 못 들을 겁니다.
+
+> The people in the three fields can't hear the bell. Send a soldier or Father Tomasz to each field: its people run for the church when one of yours reaches them.
+ko 세 밭에 있는 사람들은 종소리를 듣지 못합니다. 밭마다 병사나 토마시 신부를 보내십시오. 아군이 닿으면 그 밭의 사람들이 성당으로 달려갑니다.
+
+> Your men wade the flooded forest at half pace. The creatures go through it as fast as on dry ground. Keep to the dry paths.
+ko 아군은 물에 잠긴 숲을 절반 속도로 헤치고 나아갑니다. 생물들은 마른 땅처럼 빠르게 지나갑니다. 마른 길로 다니십시오.
+
+> To the church! All of you! Leave the baskets!
+ko 성당으로! 모두! 바구니는 버려요!
+
+> Something comes out of the flood at the west field. Raptors.
+ko 서쪽 밭의 물속에서 무언가 나옵니다. 랩터입니다.
+
+> Those are not jaguars, Father.
+ko 저건 재규어가 아닙니다, 신부님.
+
+> More come out of the flood at the north field.
+ko 북쪽 밭의 물속에서 더 나옵니다.
+
+> And at the river field, by the landing.
+ko 그리고 선착장 옆 강가 밭에서도.
+
+> Everyone from the fields is in the churchyard, Father. The children too.
+ko 밭에 있던 사람들이 모두 성당 마당에 왔습니다, 신부님. 아이들도요.
+
+> They come up the bluff for the churchyard. Hold the line on the bluff.
+ko 놈들이 성당 마당을 노리고 절벽을 올라옵니다. 절벽 위에서 전열을 지키십시오.
+
+> Kneel, all of you, and stay down. Let the men shoot over you.
+ko 모두 무릎을 꿇고 엎드려 있어요. 저 사람들이 여러분 머리 위로 쏘게 하세요.
+
+> Dawn. I have never been so glad of a grey sky.
+ko 새벽입니다. 잿빛 하늘이 그토록 반가웠던 적은 없었습니다.
+
+> Dawn. Whoever was still out in the fields runs in now, if they can.
+ko 새벽. 아직 밭에 남아 있던 사람은 할 수 있다면 지금 달려 들어옵니다.
+
+> Horses on the trail from the south: the relief from the river fort.
+ko 남쪽 길에 말들이 나타납니다. 강 요새에서 온 지원군입니다.
+
+> Captain Sobral, of the river fort. Your canoe reached us yesterday. We rode all night.
+ko 강 요새의 소브랄 대위입니다. 보내신 카누가 어제 도착했습니다. 밤새 달려왔습니다.
+
+> The Governor's purse is thin since Minas. I could bring only a few.
+ko 미나스 이후로 총독의 지갑이 얇아졌습니다. 몇 명밖에 데려오지 못했습니다.
+
+> Santa Luzia. The hamlet on the causeway. Nobody came in from there.
+ko 산타 루지아. 둑길 위의 작은 마을. 그곳에서는 아무도 오지 않았습니다.
+
+> My sister's family is there. They will have gone into the chapel.
+ko 제 누이의 가족이 거기 있습니다. 경당으로 들어갔을 겁니다.
+
+> Ride out along the causeway (west) to Santa Luzia. Drive the Raptors off, and its people come out and follow your men back.
+ko 둑길을 따라 (서쪽) 산타 루지아로 달려가십시오. 랩터를 몰아내면 그곳 사람들이 나와 아군을 따라 돌아옵니다.
+
+> My horsemen are drilled for the charge, if the fort gives them the time. A charge breaks the small ones like reeds.
+ko 요새가 시간만 준다면 제 기병들은 돌격 훈련을 받을 수 있습니다. 돌격이면 작은 놈들은 갈대처럼 부러집니다.
+
+> Select the river fort's Horse Breeder (down the trail) and press CHARGE: the drill needs nobody there.
+ko 강 요새의 말 사육장(길 아래)을 선택하고 돌격을 누르십시오. 훈련에는 그곳에 아무도 필요 없습니다.
+
+> The Charge is drilled. Gallop your Horsemen into the light ones.
+ko 돌격 훈련이 끝났습니다. 기병을 경장갑 적에게 질주시키십시오.
+
+> Small flyers circle over the village. Where they circle, the pack follows.
+ko 작은 비행 유닛들이 마을 위를 맴돕니다. 그것들이 맴도는 곳으로 무리가 따라옵니다.
+
+> Shoot those birds down! They are not birds.
+ko 저 새들을 쏘아 떨어뜨려라! 새가 아니다.
+
+> The flyers are down. The pack comes on blind.
+ko 비행 유닛들이 떨어졌습니다. 무리가 눈먼 채로 다가옵니다.
+
+> The people of Santa Luzia come out of the chapel. They follow your men back along the causeway.
+ko 산타 루지아 사람들이 경당에서 나옵니다. 아군을 따라 둑길로 돌아갑니다.
+
+> They hid in the chapel all night. They prayed the whole time, my sister says.
+ko 밤새 경당에 숨어 있었답니다. 내내 기도했다고 누이가 말합니다.
+
+> The flyers still circle over you: more of the pack comes at the causeway out of the flood.
+ko 비행 유닛들이 아직 머리 위를 맴돕니다. 무리가 더 많이 물에서 나와 둑길로 몰려옵니다.
+
+> A few come up at the village while your riders are away.
+ko 기병이 자리를 비운 사이 몇 마리가 마을로 올라옵니다.
+
+> The chapel at Santa Luzia is broken. Nobody comes out.
+ko 산타 루지아 경당이 부서졌습니다. 아무도 나오지 않습니다.
+
+> They are in, Father. All we could find.
+ko 다 들어왔습니다, 신부님. 찾을 수 있는 사람은 전부요.
+
+> In the north flood a big one has rooted on the mud bank: a forward Mother. While she lives, every wave is bigger than the last.
+ko 북쪽 물난리 속 진흙 둑에 큰 놈이 뿌리내렸습니다. 전진 어미입니다. 그녀가 살아 있는 한 공격대는 매번 지난번보다 커집니다.
+
+> And that Sire beside her. My men call him the Lindqvist Sire. They say he came out of the doctor's cages.
+ko 그리고 그 옆의 아비. 제 부하들은 린드크비스트 아비라 부릅니다. 그 박사의 우리에서 나왔다더군요.
+
+> We cannot hold this, Father. Not with these men. The fort can.
+ko 여기선 버틸 수 없습니다, 신부님. 이 인원으로는요. 요새라면 됩니다.
+
+> Then we go. Everyone. The old ones in the middle.
+ko 그럼 갑시다. 모두. 노인들은 가운데로.
+
+> The people follow Father Tomasz. Walk him down the trail to the river fort, and keep the column covered.
+ko 사람들은 토마시 신부를 따릅니다. 신부를 길을 따라 강 요새까지 걷게 하고 행렬을 엄호하십시오.
+
+> Burn the fields and the granary, Father. Leave them nothing to eat.
+ko 밭과 곡물 창고를 태우십시오, 신부님. 놈들이 먹을 것을 하나도 남기지 마십시오.
+
+> That is the people's bread for the winter.
+ko 저건 사람들이 겨울을 날 양식입니다.
+
+> They ask you to choose, Father. They will do what you say.
+ko 다들 신부님께서 정해 달라고 합니다. 신부님 말씀대로 하겠답니다.
+
+> Captain Sobral would burn the fields and the granary so the swarm finds nothing to eat. They are the people's bread for the winter.
+ko 소브랄 대위는 무리가 먹을 것을 찾지 못하도록 밭과 곡물 창고를 태우려 합니다. 그것은 사람들이 겨울을 날 양식입니다.
+
+> God forgive me. Burn them.
+ko 하느님, 용서하소서. 태우십시오.
+
+> No. It is their bread. We will hold them off with powder.
+ko 안 됩니다. 저들의 양식입니다. 화약으로 막아 냅시다.
+
+> The fields and the granary burn behind the column.
+ko 행렬 뒤에서 밭과 곡물 창고가 불탑니다.
+
+> Behind the column the swarm comes up into the fields and feeds. Its waves come bigger.
+ko 행렬 뒤에서 무리가 밭으로 올라와 먹어 치웁니다. 공격대가 더 커집니다.
+
+> They come out of the flood at the column.
+ko 놈들이 물에서 나와 행렬을 덮칩니다.
+
+> The big one in the flood is down! They come slower now.
+ko 물속의 큰 놈이 쓰러졌다! 이제 놈들이 느려진다.
+
+> The first of the people reach the river fort.
+ko 첫 사람들이 강 요새에 도착합니다.
+
+> I am hit. Keep them walking, Tiago.
+ko 맞았어요. 계속 걷게 해요, 치아구.
+
+> Stay close to me. Do not look into the water.
+ko 제 곁에 꼭 붙어 계세요. 물속은 보지 마세요.
+
+> Dusk. The river fort shuts its gate. Whoever is still on the trail is left to the flood.
+ko 해 질 녘. 강 요새가 문을 닫습니다. 아직 길 위에 있는 사람은 물난리 속에 남겨집니다.
+
+> The church of São Rafael falls with the people in its yard.
+ko 상하파엘 성당이 마당의 사람들과 함께 무너집니다.
+
+> Nobody of São Rafael is left alive.
+ko 상하파엘에는 살아남은 사람이 아무도 없습니다.
+
+> Your Mother is rooted on the mud bank. Lay eggs on her card: Raptors by the Tyrant Sire, flyers by the Storm Sire.
+ko 당신의 둥지어미가 진흙 둑에 뿌리내렸습니다. 그녀의 카드에서 알을 낳으십시오. 폭군 아비로는 랩터를, 폭풍 아비로는 비행 유닛을.
+
+> The flood is your road: your creatures cross it at full pace, the men wade it slowly. The granary feeds whoever stands round it.
+ko 물난리는 당신의 길입니다. 아군 생물은 제 속도로 건너고, 인간들은 느리게 헤치고 나아갑니다. 곡물 창고는 그 주위에 선 쪽을 먹여 살립니다.
+
+> Horses on the trail from the south: the men from the river fort.
+ko 남쪽 길에 말들이 나타납니다. 강 요새에서 온 인간들입니다.
+
+> The people leave the bluff and go down the trail in a long line.
+ko 사람들이 절벽을 떠나 긴 줄을 지어 길을 내려갑니다.
+
+> The column breaks in the flood. Nobody counts what is left.
+ko 행렬이 물난리 속에서 무너집니다. 남은 것을 세는 이는 없습니다.
+
+> The fort's gate shuts on the last of them.
+ko 마지막 사람이 들어가자 요새의 문이 닫힙니다.
+
+> The Mother is dead. The pack scatters into the flood.
+ko 둥지어미가 죽었습니다. 무리가 물난리 속으로 흩어집니다.
+
+> We came through the fort's gate at dusk, and I counted them.
+ko 우리는 해 질 녘에 요새 문을 지났고, 저는 사람들을 세었습니다.
+
+> Most of them were there. I counted twice to be sure.
+ko 대부분 거기 있었습니다. 확실히 하려고 두 번 세었습니다.
+
+> Some of them were there. I named the others that night, on my knees.
+ko 몇몇은 그곳에 닿았습니다. 나머지의 이름은 그날 밤 무릎을 꿇고 불렀습니다.
+
+> Few of them were there. I have their names still.
+ko 그곳에 닿은 이는 얼마 되지 않았습니다. 그들의 이름을 아직도 간직하고 있습니다.
+
+> Behind us the smoke of the fields stood over the forest all night.
+ko 우리 뒤로 밭에서 오른 연기가 밤새 숲 위에 걸려 있었습니다.
+
+> Behind us the fields stood green in the rain. The swarm fed on them all season.
+ko 우리 뒤로 밭은 빗속에 푸르게 남아 있었습니다. 무리는 그 철 내내 그것을 먹었습니다.
+
+> A priest, a catechist and a handful of dragoons brought a village through the flood.
+ko 신부 하나, 교리교사 하나, 그리고 용기병 몇 명이 마을 하나를 홍수 속에서 이끌어 냈소.
+
+> He would not burn the poor's bread. My soldiers paid for that bread on the Tapajós for years. I would have done the same.
+ko 그는 가난한 이들의 빵을 태우려 하지 않았소. 내 병사들은 타파조스에서 여러 해 동안 그 빵의 값을 치렀소. 나라도 그리했을 것이오.
+
+> He burned the poor's bread to starve the swarm. He has confessed it every year since. It was a hard thing, and he chose it.
+ko 그는 무리를 굶기려고 가난한 이들의 빵을 태웠소. 그 뒤로 해마다 그것을 고해하고 있소. 힘든 일이었고, 그가 택한 일이었소.
+
+> That is not how it went. Tomasz brought them to the fort. Hear it again from him.
+ko 그렇게 된 일이 아니오. 토마시는 그들을 요새까지 데려갔소. 그의 입으로 다시 들어 보시오.
+
+> Rome, the present. The King tells it.
+ko 로마, 현재. 국왕이 이야기한다.
+
+> São Rafael, on the Tapajós, the wet season 2776.
+ko 타파조스강의 상하파엘, 2776년 우기.
+
+> The bell in the night.
+ko 한밤의 종소리.
+
+> The relief from the river fort.
+ko 강 요새에서 온 구원군.
+
+> The fields at dusk.
+ko 해 질 녘의 밭.
+
+> The Tapajós, the wet season 2776. You are Tomasz's mission village of São Rafael: Father Tomasz, Brother Tiago and the mission's militia.
+ko 타파조스, 2776년 우기. 당신은 토마시의 선교 마을 상하파엘입니다: 토마시 신부, 치아구 수사, 그리고 선교회의 민병대입니다.
+
+> Something hunts in the flooded forest round the village. First bring the people in from the fields to the church; then the relief rides up from the river fort, and the hamlet of Santa Luzia must be fetched.
+ko 마을 주변의 물에 잠긴 숲에서 무언가가 사냥하고 있습니다. 먼저 밭에 있는 사람들을 교회로 데려오십시오. 그다음 강 요새에서 구원군이 올라오고, 산타 루지아 마을 사람들을 데려와야 합니다.
+
+> Then lead everyone down the trail to the river fort. Men wade the flood slowly; the creatures do not.
+ko 그다음 모두를 이끌고 오솔길을 따라 강 요새로 내려가십시오. 사람은 물을 헤치며 느리게 걷지만, 짐승들은 그렇지 않습니다.
+
+> The Tapajós, the wet season 2776. You are the swarm in the flooded forest: a forward Mother rooted on a mud bank, her two Sires and a pack.
+ko 타파조스, 2776년 우기. 당신은 물에 잠긴 숲의 무리입니다: 진흙 둑에 뿌리내린 전진 둥지어미, 그 아비 둘, 그리고 무리 하나입니다.
+
+> The village on the bluff has grain and people. Break its church, or catch more than half of its people before they reach the river fort down the trail.
+ko 절벽 위 마을에는 곡식과 사람들이 있습니다. 교회를 부수거나, 사람들이 오솔길을 따라 강 요새에 닿기 전에 절반 넘게 잡으십시오.
+
+> The River Fort
+ko 강 요새
+
+> {at_fort} of the {people_n} people of São Rafael reached the river fort.
+ko 상하파엘 주민 {people_n}명 가운데 {at_fort}명이 강 요새에 닿았습니다.
+
+> The fields and the granary were burned behind them.
+ko 그들이 떠난 뒤 밭과 곡물 창고는 불탔습니다.
+
+> The fields were left standing for their return. The swarm fed on them.
+ko 밭은 그들이 돌아올 때를 위해 남겨졌습니다. 무리가 그것을 먹었습니다.
+
+> The forward Mother on the mud bank was killed.
+ko 진흙 둑의 전진 둥지어미가 죽었습니다.
+
+> Of the {people_n} people of São Rafael, {dead_p} never reached the fort.
+ko 상하파엘 주민 {people_n}명 가운데 {dead_p}명은 끝내 요새에 닿지 못했습니다.
+
+> THE FIELDS
+ko 밭
+
+> BURN THEM
+ko 불태우기
+
+> The swarm finds nothing to eat here: its waves come no bigger. The people come home to ashes.
+ko 무리는 이곳에서 먹을 것을 찾지 못합니다: 공격대가 더 커지지 않습니다. 사람들은 잿더미로 돌아옵니다.
+
+> LEAVE THEM
+ko 남겨 두기
+
+> The people's bread for their return. The swarm will feed on it: its waves come bigger.
+ko 사람들이 돌아와 먹을 빵입니다. 무리가 그것을 먹을 것입니다: 공격대가 더 커집니다.
+
+> NEW: THE DRAGOON. A Musketeer on a horse: he rides fast down the trails and fires on foot. The relief brings four; the river fort's Barracks trains more beside its Horse Breeder.
+ko 새 유닛: 용기병. 말에 탄 머스킷병입니다: 오솔길을 빠르게 달리고 내려서 사격합니다. 구원군이 넷을 데려오며, 강 요새의 병영이 말 사육장 옆에서 더 훈련합니다.
+
+> NEW: THE CAVALRY CHARGE. Drill it at a Horse Breeder: a Horseman's first blow after a gallop hits more than twice as hard on light creatures, and throws them back.
+ko 새 연구: 기병 돌격. 말 사육장에서 훈련합니다: 질주 뒤 기병의 첫 일격은 가벼운 짐승에게 두 배 넘게 강하게 들어가고, 그들을 뒤로 밀쳐 냅니다.
+
+> The forward Mother
+ko 전진 둥지어미
+
+> Father Tomasz at his mission of São Rafael on the Tapajós.
+ko 타파조스강의 상하파엘 선교회에 있는 토마시 신부.
+
+> The catechist of São Rafael, a son of the village: he teaches in his own tongue.
+ko 상하파엘의 교리교사이자 마을 출신 청년: 자기 말로 가르칩니다.
+
+> A militiaman of the mission, armed by the Crown in 2773.
+ko 2773년 왕관이 무장시킨 선교회의 민병.
+
+> A villager of São Rafael.
+ko 상하파엘의 마을 사람.
+
+> Captain Duarte Sobral, commanding the river fort on the Tapajós.
+ko 타파조스강의 강 요새를 지휘하는 두아르트 소브랄 대위.
+
+> A Brood Mother rooted on a mud bank in the flooded forest.
+ko 물에 잠긴 숲의 진흙 둑에 뿌리내린 둥지어미.
+
+> Not in the flooded forest: nothing stands in the várzea's water.
+ko 물에 잠긴 숲에는 안 됩니다: 바르제아의 물속에는 아무것도 세울 수 없습니다.
+
+> Tomasz wrote from the river fort. He brought them out of São Rafael, and asked me for nothing but a priest for the fort.
+ko 토마시가 강 요새에서 편지를 보냈소. 그는 상하파엘에서 그들을 데리고 나왔고, 요새에 신부 하나를 보내 달라는 것 말고는 아무것도 청하지 않았소.
+
+> He left the fields standing. My soldiers paid for that bread for years. I would have done the same.
+ko 그는 밭을 그대로 두었소. 내 병사들은 여러 해 동안 그 빵의 값을 치렀소. 나라도 그리했을 것이오.
+
+> He burned the fields behind them. He confesses it every year. It was hard, and it was his to choose.
+ko 그는 떠나며 밭을 태웠소. 해마다 그것을 고해하오. 힘든 일이었고, 그가 택할 일이었소.
+
+> On the Tapajós I learnt that the swarm does not hate anyone. It eats. That is worse.
+ko 타파조스에서 나는 무리가 누구도 미워하지 않는다는 것을 배웠습니다. 그저 먹을 뿐입니다. 그것이 더 끔찍합니다.
+
+> Tiago still writes to me from the fort. He says the children have stopped looking into the water.
+ko 치아구는 아직도 요새에서 편지를 보냅니다. 아이들이 이제 물속을 들여다보지 않는다고 합니다.

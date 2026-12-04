@@ -1,0 +1,349 @@
+# Korean for tools/i18n/campaign/e01_brazil.txt (see docs/more_languages.md)
+
+> The harbour fort
+ko 항구 요새
+
+> The harbour's Barracks
+ko 항구의 병영
+
+> BRAZIL'S PEOPLE: bring them to the ships ({aboard} of {people_n} aboard). If fewer than two in five are aboard when the ships sail, the army has failed them.
+ko 브라질의 사람들: 그들을 배로 데려가세요({people_n}명 중 {aboard}명 승선). 배가 떠날 때 다섯 중 둘도 타지 못했다면, 군대는 그들을 저버린 것입니다.
+
+> People aboard: {aboard} of {people_n}.
+ko 승선 인원: {people_n}명 중 {aboard}명.
+
+> The harbour fort at the port must stand: the ships load under its guns.
+ko 항구 요새는 버텨야 합니다. 배는 그 포의 엄호 아래 짐을 싣습니다.
+
+> THE FORD: hold the ford with the line and the guns. The outposts on the far side are falling back across it. The front breaks in {clock:front}.
+ko 여울: 전열과 포로 여울을 지키세요. 건너편 전초들이 여울을 건너 물러나고 있습니다. 전선은 {clock:front} 후에 무너집니다.
+
+> Hold the ford: the front breaks in {clock:front}.
+ko 여울을 지키세요. 전선이 {clock:front} 후에 무너집니다.
+
+> Cover the outposts' families as they come over the ford: {g1_in} of {g1_n} across.
+ko 여울을 건너오는 전초 가족들을 엄호하세요: {g1_n}명 중 {g1_in}명 건넘.
+
+> THE COLUMN: the people walk to the coast by themselves, in three groups. Alone a group only walks; with your DRUMMER beside it (six tiles) it keeps the army's pace. Move him from group to group, and keep the line between them and the forest.
+ko 행렬: 사람들은 세 무리로 나뉘어 스스로 해안까지 걷습니다. 혼자인 무리는 걷기만 하지만, 고수가 곁에 있으면(6칸) 군대의 속도를 따라갑니다. 고수를 무리에서 무리로 옮기고, 전열을 그들과 숲 사이에 두세요.
+
+> Walk the Drummer beside a group: it keeps the army's pace.
+ko 고수를 무리 곁에서 걷게 하세요. 무리가 군대의 속도를 따라갑니다.
+
+> THE REARGUARD: they come down the road behind the column. Leave a few men and a gun at the back.
+ko 후위: 놈들이 행렬 뒤로 길을 따라 내려옵니다. 뒤쪽에 병사 몇과 포 하나를 남겨 두세요.
+
+> THE PASS: more of them are in the pass on the road ahead ({amb_left} left). The people stop before it: clear it and they go on. They will not wait for ever.
+ko 고갯길: 앞길의 고갯길에 놈들이 더 있습니다({amb_left} 남음). 사람들은 그 앞에서 멈춥니다. 길을 뚫으면 다시 나아갑니다. 영원히 기다리지는 않습니다.
+
+> Clear the pass ahead: {amb_left} left.
+ko 앞의 고갯길을 뚫으세요: {amb_left} 남음.
+
+> THE SHIPS sail in {clock:ships}. Hold the bluff before the quay; every group must be on the quay before then. The harbour's Barracks trains for you.
+ko 배는 {clock:ships} 후에 떠납니다. 부두 앞 절벽을 지키세요. 모든 무리가 그 전에 부두에 닿아야 합니다. 항구의 병영이 당신을 위해 훈련합니다.
+
+> CATCH THEM ON THE ROAD: keep more than half of the people from the ships ({aboard} of {people_n} aboard so far), or break the harbour fort. More of yours come out every minute at the edge.
+ko 길에서 붙잡으세요: 사람들의 절반 넘게 배에 타지 못하게 하거나(지금까지 {people_n}명 중 {aboard}명 승선), 항구 요새를 부수세요. 매분 가장자리에서 아군이 더 나옵니다.
+
+> Keep half of them from the ships: {aboard} of {people_n} aboard.
+ko 절반을 배에 타지 못하게 하세요: {people_n}명 중 {aboard}명 승선.
+
+> The ships sail in {clock:ships}.
+ko 배는 {clock:ships} 후에 떠납니다.
+
+> Brazil After the Fires
+ko 불길 이후의 브라질
+
+> Brazil, 2781. The front fought second has grown past holding. General Ruggieri brings the colonists out to the ships.
+ko 브라질, 2781년. 나중에 싸운 전선은 더는 막을 수 없을 만큼 커졌습니다. 루지에리 장군이 정착민들을 배로 데려갑니다.
+
+> THE SOUTHERN ROAD: at the crossing the swarm was fought first, so the city had a year. Its machines come down the highlands.
+ko 남쪽 길: 갈림길에서 무리와 먼저 싸웠기에 도시는 일 년을 얻었습니다. 그 기계들이 고원을 따라 내려옵니다.
+
+> THE RIVER ROAD: at the crossing the city was fought first, so the swarm had a year. It comes down the rivers.
+ko 강의 길: 갈림길에서 도시와 먼저 싸웠기에 무리는 일 년을 얻었습니다. 무리가 강을 따라 내려옵니다.
+
+> General Ruggieri and the army of Brazil: the line, the riders, two guns, the Powder Wagon and a Drummer; the militia; three groups of Brazil's people.
+ko 루지에리 장군과 브라질 군대: 전열, 기병, 포 두 문, 화약 마차와 고수 한 명. 민병대. 브라질 사람들의 세 무리.
+
+> The Fire Fought Second
+ko 나중에 싸운 불길
+
+> What the army fought second at the crossing: the swarm on the river road, or the city's machines on the southern road.
+ko 갈림길에서 군대가 나중에 싸운 상대: 강의 길에서는 무리, 남쪽 길에서는 도시의 기계들.
+
+> Brazil
+ko 브라질
+
+> The Road
+ko 길
+
+> It left Brazil in our own ships, in crates with our seal on them. But first Brazil itself.
+ko 그것은 우리 배를 타고, 우리 인장이 찍힌 궤짝에 담겨 브라질을 떠났네. 하지만 먼저 브라질 그 자체부터.
+
+> At the São Francisco you chose which fire to fight first. The other one did not wait for us.
+ko 상프란시스쿠강에서 그대는 어느 불길과 먼저 싸울지 골랐네. 다른 불길은 우리를 기다려 주지 않았네.
+
+> The city had a year behind its walls. Ruggieri wrote to me from the southern road.
+ko 도시는 성벽 뒤에서 일 년을 얻었네. 루지에리는 남쪽 길에서 내게 편지를 썼네.
+
+> The swarm had a year on the rivers. Ruggieri wrote to me from the river road.
+ko 무리는 강에서 일 년을 얻었네. 루지에리는 강의 길에서 내게 편지를 썼네.
+
+> Brazil, 2781. I have commanded this army for eleven years. This was the first order I gave to go backwards.
+ko 브라질, 2781년. 나는 십일 년 동안 이 군대를 지휘했습니다. 뒤로 물러나라는 명령은 이번이 처음이었습니다.
+
+> The machines came out of Concórdia in the spring. The valley's people had one road, down the highlands to Santos.
+ko 봄에 기계들이 콩코르지아에서 나왔습니다. 골짜기 사람들에게는 고원을 내려가 산투스로 가는 길 하나뿐이었습니다.
+
+> The swarm came down the rivers with the flood. The river towns' people had one road, down the Amazon to Belém.
+ko 무리는 홍수와 함께 강을 따라 내려왔습니다. 강가 마을 사람들에게는 아마존을 따라 벨렝으로 가는 길 하나뿐이었습니다.
+
+> Ruggieri wrote this down as it happened. Here is how it would have gone if the road had been theirs.
+ko 루지에리는 일어난 그대로 이것을 적었네. 길이 저들의 것이었다면 이렇게 되었을 것이네.
+
+> Brazil, 2781. A column of the Crown on the one road to the sea, with the people of a whole country walking in it.
+ko 브라질, 2781년. 바다로 가는 단 하나의 길 위에 선 왕관의 행렬, 그 안에서 한 나라의 사람들이 걷고 있습니다.
+
+> We are a year too late for this country. We can still get its people to the ships.
+ko 이 나라를 구하기엔 일 년이 늦었다. 그래도 사람들은 아직 배에 태울 수 있다.
+
+> Hold the ford with the line and the guns. The outposts on the far side are falling back across it with their families. There is no base here: the Powder Wagon refills the muskets.
+ko 전열과 포로 여울을 지키세요. 건너편 전초들이 가족과 함께 여울을 건너 물러나고 있습니다. 이곳엔 기지가 없습니다. 화약 마차가 머스킷을 다시 채웁니다.
+
+> The outposts fall back toward the ford. Their families walk ahead of the soldiers.
+ko 전초들이 여울 쪽으로 물러납니다. 그 가족들이 병사들 앞에서 걷습니다.
+
+> General! The creek post is coming in. They are right behind us.
+ko 장군님! 개울 초소가 들어옵니다. 놈들이 바로 뒤에 있습니다.
+
+> General! The batteries are coming in. The machines are out of the gates behind them.
+ko 장군님! 포대가 들어옵니다. 기계들이 그 뒤로 성문을 나섰습니다.
+
+> They come after the outposts' families. Send riders over the ford to cover them.
+ko 놈들이 전초 가족들을 쫓아옵니다. 기병을 여울 너머로 보내 엄호하세요.
+
+> Volunteers, at the water. Let the women and the little ones through first.
+ko 의용병, 물가로. 여자들과 아이들을 먼저 보내라.
+
+> The outposts' families are over the ford.
+ko 전초 가족들이 여울을 건넜습니다.
+
+> They come at the ford.
+ko 놈들이 여울로 옵니다.
+
+> Canister. Let them come to the water.
+ko 산탄. 물가까지 오게 둬라.
+
+> Fort Constantine's men are with you, General. We held one fort; we can walk one road.
+ko 콘스탄티누스 요새의 병사들이 함께합니다, 장군님. 요새 하나를 지켰으니 길 하나쯤 걸을 수 있습니다.
+
+> The Virginia Volunteers, General. My father's farm was saved by your guns. We owe you a road.
+ko 버지니아 의용병입니다, 장군님. 제 아버지의 농장은 장군님의 포 덕분에 살았습니다. 길 하나는 빚졌지요.
+
+> Boy, keep the drum going. They walk to it better than they walk to me.
+ko 얘야, 북을 멈추지 마라. 사람들은 내 말보다 네 북에 맞춰 더 잘 걷는다.
+
+> Father Tomasz left São Rafael's fields standing. Its people walk with us now, and they still sing at Vespers.
+ko 토마시 신부님이 상하파엘의 밭을 남겨 두셨지요. 그곳 사람들이 지금 우리와 함께 걷고, 아직도 저녁기도 때 노래합니다.
+
+> São Rafael's fields were burned in '76. There is nobody from there left to walk with us.
+ko 상하파엘의 밭은 76년에 불탔습니다. 그곳에서 우리와 함께 걸을 사람은 아무도 남지 않았습니다.
+
+> Some of their nests outlived the rains at Óbidos. Everything they laid since is on this river with us.
+ko 놈들의 둥지 몇은 오비두스의 우기를 견뎌 냈습니다. 그 뒤로 낳은 모든 것이 우리와 함께 이 강 위에 있습니다.
+
+> We only held Concórdia off last year. Its works never stopped. There are more of them than I left at its gates.
+ko 작년엔 콩코르지아를 막아 냈을 뿐입니다. 그 공방은 멈춘 적이 없습니다. 제가 성문 앞에 두고 온 것보다 더 많습니다.
+
+> We blew its great spring last year. Whatever comes out of Concórdia now comes without its great engines.
+ko 작년에 놈들의 거대 태엽을 폭파했지요. 지금 콩코르지아에서 나오는 것은 무엇이든 거대한 기관 없이 나옵니다.
+
+> The Barra's lower town burned in '78. What garrison is left came down with Nazaré's people.
+ko 바하의 아랫마을은 78년에 불탔습니다. 남은 수비대는 나자레 사람들과 함께 내려왔습니다.
+
+> The valley stood with you once against the machines, General. It walks with you now.
+ko 골짜기는 한때 장군님과 함께 기계들에 맞섰습니다. 지금은 장군님과 함께 걷습니다.
+
+> Most of the valley stayed in their houses. They did not believe the machines would come down. A few of us came.
+ko 골짜기 사람들 대부분은 집에 남았습니다. 기계들이 내려올 거라 믿지 않았지요. 우리 몇만 왔습니다.
+
+> The front breaks. Leave the ford: the people set out for the coast in three groups.
+ko 전선이 무너집니다. 여울을 떠나세요. 사람들이 세 무리로 해안을 향해 출발합니다.
+
+> That is enough. Guns limber up. Everybody walks.
+ko 그만하면 됐다. 포 견인. 모두 걷는다.
+
+> Alone a group of people only walks. Walk your Drummer beside a group and it keeps the army's pace. Move him from group to group.
+ko 혼자인 무리는 걷기만 합니다. 고수를 무리 곁에서 걷게 하면 군대의 속도를 따라갑니다. 그를 무리에서 무리로 옮기세요.
+
+> The drum sets the pace: the group beside it walks with the army.
+ko 북이 박자를 맞춥니다. 곁의 무리가 군대와 함께 걷습니다.
+
+> Without the drum the group falls back to a walk.
+ko 북이 없으면 무리는 다시 걷는 속도로 처집니다.
+
+> Keep the drum where the children are.
+ko 북은 아이들이 있는 곳에 둬라.
+
+> A raid out of the forest on the column. They go for the people.
+ko 숲에서 행렬을 습격합니다. 놈들이 사람들을 노립니다.
+
+> Riders to the flank! Do not chase them into the trees.
+ko 기병은 측면으로! 숲속까지 쫓지 마라.
+
+> More come down the road behind the column.
+ko 행렬 뒤로 길을 따라 더 내려옵니다.
+
+> A group reaches the port and goes down to the quay.
+ko 한 무리가 항구에 닿아 부두로 내려갑니다.
+
+> One of the groups is gone. Nobody of it reached the ships.
+ko 한 무리가 사라졌습니다. 그중 아무도 배에 닿지 못했습니다.
+
+> There are more of them in the pass on the road ahead. The people stop before it and wait until it is clear.
+ko 앞길의 고갯길에 놈들이 더 있습니다. 사람들은 그 앞에서 멈추고 길이 뚫릴 때까지 기다립니다.
+
+> Line, forward through the people. Clear the pass, or they walk into it.
+ko 전열, 사람들 사이로 전진. 고갯길을 뚫어라, 아니면 저들이 그리로 걸어 들어간다.
+
+> The pass is clear. The people go on through it.
+ko 고갯길이 뚫렸습니다. 사람들이 그 길로 나아갑니다.
+
+> The people will not wait any longer with the pursuit behind them. They go into the pass.
+ko 추격이 뒤에 있으니 사람들은 더 기다리지 않습니다. 고갯길로 들어갑니다.
+
+> The port. The ships lie off the quay. Hold the bluff before it until they sail; every group must be down on the quay by then.
+ko 항구. 배들이 부두 앞바다에 떠 있습니다. 배가 떠날 때까지 그 앞 절벽을 지키세요. 그때까지 모든 무리가 부두로 내려와야 합니다.
+
+> Guns on the bluff. The harbour's Barracks is ours: spend the treasury on men, it will not sail with us.
+ko 포는 절벽 위로. 항구의 병영은 우리 것이다. 금고를 병사에 써라. 금고는 우리와 함께 배에 오르지 않는다.
+
+> They come at the bluff.
+ko 놈들이 절벽으로 옵니다.
+
+> Count them aboard. All of them. I want the number for the King, not a guess.
+ko 승선 인원을 세라. 한 명도 빠짐없이. 국왕께 올릴 것은 짐작이 아니라 숫자다.
+
+> Every group still walking is aboard. The last boats wait for the army: hold the bluff a little longer.
+ko 아직 걷던 무리가 모두 배에 올랐습니다. 마지막 보트들이 군대를 기다립니다. 절벽을 조금만 더 지키세요.
+
+> The ships sail. The army goes down to the boats last, the guns spiked on the bluff.
+ko 배가 떠납니다. 군대가 마지막으로 보트로 내려가고, 포는 절벽 위에서 못을 박아 버려집니다.
+
+> The harbour fort is broken. No ship can load under the fire on the quay.
+ko 항구 요새가 무너졌습니다. 부두에 쏟아지는 포화 속에서는 어떤 배도 짐을 실을 수 없습니다.
+
+> The ships sail with too few aboard. Most of Brazil's people are still on the road.
+ko 너무 적은 인원만 태운 채 배가 떠납니다. 브라질 사람들 대부분은 아직 길 위에 있습니다.
+
+> It is nothing. Help me onto the gun carriage and keep walking.
+ko 아무것도 아니다. 포차에 올려 다오, 그리고 계속 걸어라.
+
+> Yours come out at the edge. The army holds the ford; its outposts are falling back across it with their families.
+ko 가장자리에서 아군이 나옵니다. 적군은 여울을 지키고, 그 전초들이 가족과 함께 여울을 건너 물러나고 있습니다.
+
+> When the front breaks the people walk to the ships in three groups. Catch them on the road.
+ko 전선이 무너지면 사람들이 세 무리로 배를 향해 걷습니다. 길에서 붙잡으세요.
+
+> More of yours come out at the edge.
+ko 가장자리에서 아군이 더 나옵니다.
+
+> The front breaks. The column leaves the ford for the coast.
+ko 전선이 무너집니다. 행렬이 여울을 떠나 해안으로 향합니다.
+
+> The first of them reach the port. The ships sail before long.
+ko 첫 무리가 항구에 닿습니다. 배가 곧 떠납니다.
+
+> The ships sail half empty. The people are still on the road.
+ko 배가 반쯤 빈 채로 떠납니다. 사람들은 아직 길 위에 있습니다.
+
+> The ships sail full. The road to the sea is empty.
+ko 배가 가득 차서 떠납니다. 바다로 가는 길은 비었습니다.
+
+> We brought most of them out. I have the number in my hand: {aboard} of {people_n}.
+ko 우리는 대부분을 데리고 나왔습니다. 제 손에 숫자가 있습니다: {people_n}명 중 {aboard}명.
+
+> We brought some of them out. The rest are on that road still. I wrote the number down: {aboard} of {people_n}.
+ko 우리는 일부를 데리고 나왔습니다. 나머지는 아직 그 길 위에 있습니다. 숫자를 적어 두었습니다: {people_n}명 중 {aboard}명.
+
+> We brought too few of them out. I will carry that number to my grave: {aboard} of {people_n}.
+ko 우리는 너무 적게 데리고 나왔습니다. 그 숫자를 무덤까지 안고 가겠습니다: {people_n}명 중 {aboard}명.
+
+> From the deck the coast looked as it always had. Green to the water. You would not have known.
+ko 갑판에서 본 해안은 언제나처럼 보였습니다. 물가까지 푸르렀지요. 아무도 몰랐을 겁니다.
+
+> That was Brazil. We had held it for three hundred years, and we left it in a season.
+ko 그것이 브라질이었네. 우리는 삼백 년을 지켰고, 한 계절 만에 떠났네.
+
+> And by then it was already in the ships' holds, on its way to the rest of the world.
+ko 그리고 그때 그것은 이미 배의 짐칸에 실려 세상 곳곳으로 가고 있었네.
+
+> That is not how it went. Ruggieri brought them to the ships. But I have kept this page.
+ko 그렇게 되지 않았네. 루지에리는 그들을 배에 태웠네. 하지만 이 장은 남겨 두었네.
+
+> The ships sailed half empty, and the road to the sea stayed full.
+ko 배는 반쯤 빈 채로 떠났고, 바다로 가는 길은 가득 찬 채로 남았네.
+
+> Rome, the present. The King at the war map.
+ko 로마, 현재. 전쟁 지도 앞의 국왕.
+
+> The column to the coast, 2781.
+ko 해안으로 가는 행렬, 2781년.
+
+> The ford, the front breaking.
+ko 여울, 무너지는 전선.
+
+> The last bluff over the harbour.
+ko 항구 위의 마지막 절벽.
+
+> The ships at the quay.
+ko 부두의 배들.
+
+> Brazil, 2781. You are General Ruggieri and the army of Brazil: the line, the riders, two guns, a Powder Wagon and a Drummer. The front fought second at the crossing has grown past holding: bring the people out to the ships.
+ko 브라질, 2781년. 당신은 루지에리 장군과 브라질 군대입니다. 전열, 기병, 포 두 문, 화약 마차와 고수 한 명. 갈림길에서 나중에 싸운 전선은 더는 막을 수 없을 만큼 커졌습니다. 사람들을 배로 데려가세요.
+
+> First hold the ford while the outposts fall back. Then walk the people down the road to the port in three groups: a group keeps the army's pace with the Drummer beside it. Last, hold the bluff before the quay until the ships sail.
+ko 먼저 전초 부대가 물러나는 동안 여울을 지키십시오. 그다음 사람들을 세 무리로 나누어 길을 따라 항구까지 데려가십시오. 고수가 곁에 있는 무리는 군대와 같은 속도로 걷습니다. 마지막으로 배가 떠날 때까지 부두 앞 절벽을 지키십시오.
+
+> At least two in five of the people must be aboard, and the harbour fort must stand.
+ko 사람들 가운데 최소 다섯 중 둘이 배에 올라야 하며, 항구 요새가 무너지지 않아야 합니다.
+
+> Brazil, 2781. You are what the army fought second at the crossing: the swarm on the river road, or the city's machines on the southern road.
+ko 브라질, 2781년. 당신은 교차로에서 군대가 두 번째로 싸운 상대입니다. 강길의 무리, 또는 남쪽 길의 도시 기계들입니다.
+
+> A column of the Crown walks the people of a whole country to the ships. Keep more than half of them from the ships, or break the harbour fort.
+ko 왕관의 행렬이 한 나라의 사람들을 배로 이끌고 있습니다. 그 절반 넘게 배에 오르지 못하게 막거나, 항구 요새를 부수십시오.
+
+> The Ships Sail
+ko 배가 떠나다
+
+> {aboard} of Brazil's {people_n} people aboard.
+ko 브라질 사람 {people_n}명 가운데 {aboard}명 승선.
+
+> Most of them came out.
+ko 대부분이 빠져나왔습니다.
+
+> Some of them came out.
+ko 일부가 빠져나왔습니다.
+
+> Too few came out.
+ko 너무 적은 수만 빠져나왔습니다.
+
+> The Road Stays Full
+ko 길은 여전히 가득하다
+
+> Only {aboard} of {people_n} reached the ships.
+ko {people_n}명 가운데 {aboard}명만 배에 닿았습니다.
+
+> Ruggieri brought most of Brazil's people to the ships. He sent me the number, not a guess.
+ko 루지에리는 브라질 사람 대부분을 배까지 데려왔소. 그는 짐작이 아니라 정확한 숫자를 보내왔소.
+
+> Ruggieri brought some of Brazil's people out. The rest are on that road still.
+ko 루지에리는 브라질 사람 일부를 데려 나왔소. 나머지는 아직 그 길 위에 있소.
+
+> Ruggieri brought too few of Brazil's people out. He has not forgiven himself, and I have not asked him to.
+ko 루지에리가 데려 나온 브라질 사람은 너무 적었소. 그는 아직 스스로를 용서하지 못했고, 나도 그러라고 하지 않았소.
+
+> Aboard, off the coast of Brazil. The army is at sea with the people it could carry. The guns are spiked on the bluff.
+ko 브라질 앞바다의 배 위. 군대는 태울 수 있었던 사람들과 함께 바다에 있습니다. 대포들은 절벽 위에 못을 박아 버려두었습니다.

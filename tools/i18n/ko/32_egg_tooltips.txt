@@ -1,0 +1,76 @@
+# Korean for tools/i18n/32_egg_tooltips.txt (see docs/more_languages.md)
+
+> The Brood Mother's eggs
+ko 둥지어미의 알
+
+> %d eggs of %d
+ko 알 %d / %d
+
+> next egg in %s
+ko 다음 알까지 %s
+
+> clutch full in %s
+ko 산란 자리 가득 참까지 %s
+
+> Laying x%.2f: %.1f eggs a minute, one every %.1f s.
+ko 산란 x%.2f: 분당 알 %.1f개, %.1f초마다 하나.
+
+> The numbers over her: eggs she holds / her clutch's size, then the time to her next egg (tenths of a second under 10 s) and the time until her clutch is full, at her laying now.
+ko 어미 위의 숫자: 보유한 알 / 산란 자리 크기, 그다음 지금 산란 속도로 다음 알까지 남은 시간(10초 미만은 0.1초 단위)과 산란 자리가 가득 찰 때까지의 시간입니다.
+
+> stage %d: %d
+ko %d단계: %d
+
+> Her clutch holds %d at stage %d; GROW raises it (%s).
+ko 산란 자리는 %d개입니다(%d단계). 성장하면 늘어납니다(%s).
+
+> At stage 1 with no lever she lays one egg every %d s. Four levers make it faster:
+ko 1단계에서 아무 요인이 없으면 %d초마다 알 하나를 낳습니다. 네 가지 요인이 이를 빠르게 합니다:
+
+> Her stage %d: x%.1f.
+ko %d단계: x%.1f.
+
+> Sires near her (within %d tiles), their pheromones: %s: +%d%%.
+ko 근처 아비(%d칸 이내)의 페로몬: %s: +%d%%.
+
+> Sires near her: none (each Sire within %d tiles: +%d%%).
+ko 근처 아비: 없음(%d칸 이내 아비 하나당 +%d%%).
+
+> Mound Turtles on new ground (%d tiles or more from her and from each other): %d of %d: +%d%%.
+ko 새 땅의 둔덕거북(어미와 서로에게서 %d칸 이상): %d / %d: +%d%%.
+
+> %d rooted nearer count for nothing.
+ko 더 가까이 뿌리내린 %d마리는 계산되지 않습니다.
+
+> Her veterancy %d of %d (1 for each harvest a grub brings her): +%d%%.
+ko 숙련도 %d / %d(유충이 가져오는 수확 하나당 1): +%d%%.
+
+> In all: x%.1f x (1 + %.2f) = x%.2f.
+ko 합계: x%.1f x (1 + %.2f) = x%.2f.
+
+> NOW: she is growing, and lays at half speed until she is done.
+ko 현재: 성장 중이며, 끝날 때까지 절반 속도로 산란합니다.
+
+> NOW: her clutch is full: she lays again when an egg is used.
+ko 현재: 산란 자리가 가득 찼습니다. 알을 쓰면 다시 낳습니다.
+
+> NOW: the %s is researching: he fathers no eggs of his line meanwhile (her laying goes on).
+ko 현재: %s(이)가 연구 중입니다. 그동안 그의 계열 알은 수정되지 않습니다(어미의 산란은 계속됩니다).
+
+> Laying stops while she grows and while her clutch is full. A Sire who researches fathers no eggs of his line meanwhile; she keeps laying while she researches.
+ko 성장하는 동안과 산란 자리가 가득 찬 동안에는 산란이 멈춥니다. 연구 중인 아비는 그동안 자기 계열의 알을 수정하지 않습니다. 어미는 연구하는 동안에도 계속 산란합니다.
+
+> Grubs bringing her food
+ko 먹이를 나르는 유충
+
+> %d grubs at work on %d Rootmaws and food piles, %d carrying food now
+ko 유충 %d마리가 뿌리아귀와 먹이 더미 %d곳에서 작업 중, 지금 먹이를 나르는 유충 %d마리
+
+> %d food stored
+ko 저장된 먹이 %d
+
+> Grubs carry food from the Rootmaws and the food piles to the Brood Mother: she keeps it as the Brood's food, the green figure at the top. The farther a Rootmaw from her, the more a trip pays; each Rootmaw takes more grubs the farther it is. Select a Rootmaw (or rest the mouse on its GRUBS label) for its own numbers.
+ko 유충은 뿌리아귀와 먹이 더미에서 둥지어미에게 먹이를 나릅니다. 어미는 이를 브루드의 먹이로 보관하며, 위쪽의 초록 숫자가 그것입니다. 뿌리아귀가 어미에게서 멀수록 한 번 나를 때 더 많이 벌며, 멀수록 더 많은 유충을 받습니다. 뿌리아귀를 선택하거나(또는 유충 표시 위에 마우스를 올리면) 개별 수치를 볼 수 있습니다.
+
+> Eggs: %d/%d
+ko 알: %d/%d

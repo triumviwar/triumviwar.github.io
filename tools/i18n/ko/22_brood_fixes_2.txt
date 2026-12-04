@@ -1,0 +1,268 @@
+# Korean for tools/i18n/22_brood_fixes_2.txt (see docs/more_languages.md)
+
+> Carries food from Rootmaws (and food piles) to the Brood Mother: the farther the trip, the more it pays. BUILD (B): it turns into a Rootmaw, a Mound Turtle or a father where you pick (the grub is used up). HARVEST: it wraps bodies and carries them to her as spoils.
+ko 뿌리아귀(와 먹이 더미)의 먹이를 둥지어미에게 나릅니다: 거리가 멀수록 더 많이 벌어들입니다. 건설(B): 고른 자리에서 뿌리아귀, 둔덕거북 또는 아비로 변합니다(유충은 소모됩니다). 수확: 시체를 감싸 사체로 둥지어미에게 나릅니다.
+
+> Carries food from Rootmaws and food piles to the Brood Mother (longer trips pay more). BUILD turns it into a Rootmaw, a Mound Turtle or a father.
+ko 뿌리아귀와 먹이 더미의 먹이를 둥지어미에게 나릅니다(먼 거리일수록 더 많이 벌어들입니다). 건설하면 뿌리아귀, 둔덕거북 또는 아비로 변합니다.
+
+> The creatures a grub turns into: the Rootmaw, the Mound Turtle and the fathers. Pick one, then where it roots: a grub walks there, pays and morphs in its cocoon.
+ko 유충이 변할 수 있는 생물: 뿌리아귀, 둔덕거북, 아비들입니다. 하나를 고른 뒤 뿌리내릴 자리를 고르세요: 유충이 그곳으로 걸어가 비용을 내고 고치 속에서 변태합니다.
+
+> Build
+ko 건설
+
+> Harvest
+ko 수확
+
+> The grubs wrap every body nearby (friend or foe) in a cocoon and carry it to the Brood Mother as spoils. Bodies rot after 2 minutes.
+ko 유충들이 근처의 모든 시체(아군이든 적이든)를 고치로 감싸 사체로 둥지어미에게 나릅니다. 시체는 2분 뒤에 썩습니다.
+
+> Sacrifice
+ko 희생
+
+> The selected creatures (not grubs) walk to the Brood Mother and she devours them: spoils for each, and one egg at once if her clutch has room.
+ko 선택한 생물(유충 제외)이 둥지어미에게 걸어가 잡아먹힙니다: 각각 사체를 얻고, 알 자리가 남아 있으면 즉시 알 하나를 얻습니다.
+
+> %d offered up: they go to the Brood Mother to be devoured (+%d spoils).
+ko %d마리 바침: 둥지어미에게 가서 잡아먹힙니다(사체 +%d).
+
+> No Brood Mother to offer them to.
+ko 바칠 둥지어미가 없습니다.
+
+> Carrying food worth %d to the Brood Mother.
+ko 먹이 %d만큼을 둥지어미에게 나르는 중입니다.
+
+> Taking food at the Rootmaw's flank: takes half damage.
+ko 뿌리아귀 옆구리에서 먹이를 받는 중: 피해를 절반만 받습니다.
+
+> Workers %d · Army %d · In production %d.\nEvery unit takes supply. The Brood Mother gives %d and each ROOTED Mound Turtle %d more, up to %d.
+ko 일꾼 %d · 군대 %d · 생산 중 %d.\n모든 유닛은 보급을 차지합니다. 둥지어미가 %d, 뿌리내린 둔덕거북 하나마다 %d를 더 주며, 최대 %d입니다.
+
+> Pays for everything. Grubs carry food from the Rootmaws (and food piles) to the Brood Mother: longer trips pay more.
+ko 모든 비용에 쓰입니다. 유충이 뿌리아귀(와 먹이 더미)의 먹이를 둥지어미에게 나릅니다: 먼 거리일수록 더 많이 벌어들입니다.
+
+> Grubs on HARVEST carry bodies to the Brood Mother, and she devours the creatures offered up (SACRIFICE). Pays for the big creatures and her growing.
+ko 수확 중인 유충이 시체를 둥지어미에게 나르고, 둥지어미는 바쳐진 생물을 잡아먹습니다(희생). 큰 생물과 둥지어미의 성장에 쓰입니다.
+
+> Your Brood Mother is under attack!
+ko 둥지어미가 공격받고 있습니다!
+
+> Your rooted creatures are under attack!
+ko 뿌리내린 생물이 공격받고 있습니다!
+
+> STOP GROWING
+ko 성장 중단
+
+> Stop growing
+ko 성장 중단
+
+> Stop her growing: all of its price is paid back.
+ko 성장을 중단합니다: 비용 전액이 환불됩니다.
+
+> Growing stopped: paid back.
+ko 성장 중단: 비용 환불.
+
+> GROWING · STAGE %d
+ko 성장 중 · %d단계
+
+> MORPHING
+ko 변태 중
+
+> MORPHING %ds
+ko 변태 중 %d초
+
+> ROOTING
+ko 뿌리내리는 중
+
+> UPROOTING
+ko 뿌리 뽑는 중
+
+> FERTILISING
+ko 수정 중
+
+> HATCHING
+ko 부화 중
+
+> WAITING FOR THE FATHER
+ko 아비 대기 중
+
+> WAITING FOR THE FATHER %ds
+ko 아비 대기 중 %d초
+
+> FERTILISED %ds
+ko 수정됨 %d초
+
+> Egg: %s
+ko 알: %s
+
+> It hatches in %d s%s.
+ko %d초 후 부화합니다%s.
+
+> It hatches in %d s (fertilised by the father).
+ko %d초 후 부화합니다(아비가 수정함).
+
+> It hatches in %d s.
+ko %d초 후 부화합니다.
+
+> Right-click (or RALLY) sets where the hatchling goes.
+ko 오른쪽 클릭(또는 집결)으로 새끼가 갈 곳을 정합니다.
+
+> Not fertilised yet: the %s must breathe on it (rooted within %d tiles of the Mother). In %d s it hatches as a grub (the difference paid back).
+ko 아직 수정되지 않았습니다: %s(이)가 숨결을 불어넣어야 합니다(둥지어미로부터 %d타일 안에 뿌리내린 채로). %d초 뒤에는 유충으로 부화합니다(차액 환불).
+
+> A grub is turning into a %s: it comes out rooted in %d s.
+ko 유충이 %s(으)로 변하는 중입니다: %d초 뒤 뿌리내린 채로 나옵니다.
+
+> Turn a grub into a %s
+ko 유충을 %s(으)로 변태
+
+> Pick where it roots: a grub walks there, pays and morphs in its cocoon (%d s), then it is rooted.
+ko 뿌리내릴 자리를 고르세요: 유충이 그곳으로 걸어가 비용을 내고 고치 속에서 변태한 뒤(%d초) 뿌리내립니다.
+
+> Pick where it roots: a grub walks there and turns into it.
+ko 뿌리내릴 자리를 고르세요: 유충이 그곳으로 걸어가 변태합니다.
+
+> Pick where it roots.
+ko 뿌리내릴 자리를 고르세요.
+
+> No grub selected.
+ko 선택한 유충이 없습니다.
+
+> None of them can root now.
+ko 지금은 아무도 뿌리내릴 수 없습니다.
+
+> Pull up the roots and walk: a unit again (its footprint freed). A Rootmaw spills its food as a pile on the ground (grubs still collect it; it rots slowly) and walks off thin and quick.
+ko 뿌리를 뽑고 걷습니다: 다시 유닛이 됩니다(차지하던 자리가 비워집니다). 뿌리아귀는 먹이를 땅에 더미로 쏟아 놓고(유충이 여전히 모을 수 있으며, 천천히 썩습니다) 가볍고 빠르게 걸어갑니다.
+
+> Uproot the Rootmaw full: it walks at half speed carrying its food and keeps it when it roots again. Killed while hauling, all of it bursts out as a pile.
+ko 뿌리아귀를 가득 찬 채로 뿌리 뽑습니다: 먹이를 지고 절반 속도로 걸으며, 다시 뿌리내리면 그대로 간직합니다. 나르다 죽으면 전부 더미로 터져 나옵니다.
+
+> Rally point
+ko 집결지
+
+> Tap where the hatchlings go.
+ko 새끼들이 갈 곳을 누르세요.
+
+> Her laying
+ko 산란
+
+> Grow (stage %d)
+ko 성장(%d단계)
+
+> Unlocks the second father, when one exists: nothing yet.
+ko 두 번째 아비가 생기면 해금합니다: 아직 없습니다.
+
+> Unlocks the third father, when one exists: nothing yet.
+ko 세 번째 아비가 생기면 해금합니다: 아직 없습니다.
+
+> She grows bigger: up to %d eggs, laying %d%% faster (stage x%.1f), but a bigger, slower target with a wider swamp. Rooted only; %d s, and she lays at half speed meanwhile (uprooting stops it and pays it back). %s
+ko 더 크게 자랍니다: 알 최대 %d개, 산란 %d%% 빨라짐(단계 x%.1f). 대신 더 크고 느린 표적이 되며 늪이 넓어집니다. 뿌리내린 상태에서만 가능; %d초 걸리며 그동안 절반 속도로 산란합니다(뿌리를 뽑으면 중단되고 환불됩니다). %s
+
+> %s. Three things make the Brood Mother lay faster, and they add up: her growth STAGE; every FATHER near her (as in some real lizards, the males' presence speeds the female's eggs: +%d%% each); every Mound Turtle rooted on NEW GROUND, %d tiles or more from her and from the other counted ones (their chimneys pump scent into the swamp water: she tastes new territory and lays more: +%d%% each, up to %d). Turtles at home give supply and swamp only.
+ko %s. 둥지어미의 산란을 빠르게 하는 세 가지가 있으며, 효과는 합산됩니다: 성장 단계; 곁에 있는 아비 하나하나(실제 일부 도마뱀처럼 수컷이 있으면 암컷의 알이 빨라집니다: 각 +%d%%); 새 땅에 뿌리내린 둔덕거북 하나하나(둥지어미와 이미 계산된 다른 거북으로부터 %d타일 이상: 굴뚝이 늪 물에 냄새를 뿜어 둥지어미가 새 영역을 맛보고 더 많이 낳습니다: 각 +%d%%, 최대 %d). 본진의 거북은 보급과 늪만 줍니다.
+
+> stage %d
+ko %d단계
+
+> %s near
+ko 근처에 %s
+
+> %d fathers
+ko 아비 %d
+
+> 1 expansion
+ko 확장 기지 1
+
+> %d expansions
+ko 확장 기지 %d
+
+> Laying +%d%%: %s
+ko 산란 +%d%%: %s
+
+> Laying: no lever yet
+ko 산란: 아직 가속 요인 없음
+
+> A grub turns into it now: pick it on a grub's card.
+ko 이제 유충이 이것으로 변합니다: 유충의 명령 카드에서 고르세요.
+
+> %d eggs
+ko 알 %d개
+
+> too far from the Mother
+ko 둥지어미에게서 너무 멂
+
+> dry
+ko 마름
+
+> FATHER RANGE
+ko 아비 범위
+
+> IN RANGE
+ko 범위 안
+
+> OUT OF RANGE
+ko 범위 밖
+
+> ROOT HERE
+ko 여기에 뿌리내리기
+
+> Off the map.
+ko 지도 밖입니다.
+
+> A cliff is in the way.
+ko 절벽이 가로막고 있습니다.
+
+> Blocked: trees, rocks or water.
+ko 막힘: 나무, 바위 또는 물.
+
+> Blocked: a building or a rooted creature is in the way.
+ko 막힘: 건물이나 뿌리내린 생물이 가로막고 있습니다.
+
+> Not on a ramp (only a Mound Turtle roots across one).
+ko 경사로 위는 안 됩니다(둔덕거북만 경사로에 걸쳐 뿌리내립니다).
+
+> Uneven ground: it needs level ground.
+ko 고르지 않은 땅: 평평한 땅이 필요합니다.
+
+> Blocked: another creature roots there.
+ko 막힘: 다른 생물이 그곳에 뿌리내립니다.
+
+> No swamp here: a Rootmaw roots only on your swamp (root a Mound Turtle to spread it).
+ko 여기는 늪이 없습니다: 뿌리아귀는 내 늪에만 뿌리내립니다(둔덕거북을 뿌리내려 늪을 넓히세요).
+
+> Too close to another Rootmaw's planned ground.
+ko 다른 뿌리아귀의 예정 영역에 너무 가깝습니다.
+
+> Out of range: he must nest within %d tiles of the Brood Mother.
+ko 범위 밖: 둥지어미로부터 %d타일 안에 자리 잡아야 합니다.
+
+> The %s can't root there: %s
+ko %s: 그곳에 뿌리내릴 수 없습니다: %s
+
+> The %s can't get to that spot.
+ko %s: 그 자리에 갈 수 없습니다.
+
+> A grub can't turn into that.
+ko 유충은 그것으로 변할 수 없습니다.
+
+> The grub can't turn into a %s: %s
+ko 유충이 %s(으)로 변할 수 없습니다: %s
+
+> The grub can't get to that spot.
+ko 유충이 그 자리에 갈 수 없습니다.
+
+> A %s has grown from its cocoon, rooted.
+ko %s(이)가 고치에서 자라나 뿌리내렸습니다.
+
+> OPTIMAL EXPANSION SPOT
+ko 최적 확장 지점
+
+> EXPANSION SPOT
+ko 확장 지점
+
+> A Rootmaw's ground is spent: UPROOT it and root it on fresh ground, outside the old circles.
+ko 뿌리아귀의 땅이 고갈되었습니다: 뿌리 뽑아 기존 원 바깥의 새 땅에 뿌리내리세요.
+
+> A Rootmaw's ground is running low (%d%% left): plan fresh ground for it.
+ko 뿌리아귀의 땅이 줄고 있습니다(%d%% 남음): 새 땅을 준비하세요.

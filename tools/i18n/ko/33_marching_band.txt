@@ -1,0 +1,136 @@
+# Korean for tools/i18n/33_marching_band.txt (see docs/more_languages.md)
+
+> MARCHING BAND (experiment)
+ko 군악대 (실험)
+
+> Marching Band
+ko 군악대
+
+> The bandmaster, unarmed, and the musicians you add to him (a drummer, a piper, a fifer). Every instrument plays a small buff to your soldiers within 5 tiles; its SOLO gives the full buff for a few seconds. One band per player. Fragile: kill it and the music stops.
+ko 무장하지 않은 악장과 그에게 더하는 악사들(고수, 백파이프수, 피리수). 각 악기는 5칸 이내 아군 병사에게 작은 강화를 줍니다. 독주는 몇 초 동안 최대 강화를 줍니다. 플레이어당 군악대 하나. 연약합니다: 죽으면 음악이 멈춥니다.
+
+> Marching Band (experiment): drums (speed), pipes (melee damage) and fife (reload). Each instrument plays a small buff within 5 tiles; its SOLO a big one for 8 s. One per player; unarmed and fragile.
+ko 군악대 (실험): 북(속도), 백파이프(근접 피해), 피리(재장전). 각 악기는 5칸 이내에 작은 강화를, 독주는 8초 동안 큰 강화를 줍니다. 플레이어당 하나. 비무장이며 연약합니다.
+
+> Drummer
+ko 고수
+
+> Piper
+ko 백파이프수
+
+> Fifer
+ko 피리수
+
+> drummer
+ko 고수
+
+> piper
+ko 백파이프수
+
+> fifer
+ko 피리수
+
+> Drums
+ko 북
+
+> Pipes
+ko 백파이프
+
+> Fife
+ko 피리
+
+> drums
+ko 북
+
+> pipes
+ko 백파이프
+
+> fife
+ko 피리
+
+> movement speed
+ko 이동 속도
+
+> melee damage
+ko 근접 피해
+
+> reload speed
+ko 재장전 속도
+
+> Add a drummer
+ko 고수 추가
+
+> Add a piper
+ko 백파이프수 추가
+
+> Add a fifer
+ko 피리수 추가
+
+> Drum solo
+ko 북 독주
+
+> Pipe solo
+ko 백파이프 독주
+
+> Fife solo
+ko 피리 독주
+
+> ADD DRUMMER
+ko 고수 추가
+
+> ADD PIPER
+ko 백파이프수 추가
+
+> ADD FIFER
+ko 피리수 추가
+
+> DRUMS SOLO
+ko 북 독주
+
+> PIPES SOLO
+ko 백파이프 독주
+
+> FIFE SOLO
+ko 피리 독주
+
+> + %s
+ko + %s
+
+> The band already has a %s.
+ko 군악대에 이미 %s(이)가 있습니다.
+
+> The band is taking on a musician already.
+ko 군악대가 이미 악사를 받아들이는 중입니다.
+
+> No %s in the band yet.
+ko 군악대에 아직 %s(이)가 없습니다.
+
+> The band is already playing a solo.
+ko 군악대가 이미 독주 중입니다.
+
+> The %s can solo again in %d s.
+ko %s: %d초 뒤 다시 독주할 수 있습니다.
+
+> The marching band is an experiment: switch it on in Settings.
+ko 군악대는 실험 기능입니다. 설정에서 켜세요.
+
+> Only one Marching Band per player.
+ko 군악대는 플레이어당 하나뿐입니다.
+
+> The bandmaster alone: ADD a drummer, a piper or a fifer.
+ko 악장 혼자입니다. 고수, 백파이프수, 피리수를 추가하세요.
+
+> Plays: %s · %d tiles
+ko 연주: %s · %d칸
+
+> %s SOLO: %d s
+ko %s 독주: %d초
+
+> a %s joins in %d s
+ko %s 합류까지 %d초
+
+> Takes on a %s (%d s): the band plays the %s from then on. As a secondary it gives %s +%d%% to your soldiers within %d tiles of the band; its SOLO gives +%d%% for %d s (then %d s before the next). The band gets %d more health.
+ko %s 영입(%d초): 이후 군악대가 %s(을)를 연주합니다. 보조 연주로 %s +%d%%를 군악대 주변 %d칸 이내 아군 병사에게 줍니다. 독주는 +%d%%를 %d초 동안 줍니다(다음 독주까지 %d초). 군악대 체력이 %d 늘어납니다.
+
+> The %s leads for %d s: %s +%d%% to your soldiers within %d tiles of the band (the other instruments keep playing as secondaries). Then %d s before it can solo again; one solo at a time.
+ko %s(이)가 %d초 동안 이끕니다: %s +%d%%를 군악대 주변 %d칸 이내 아군 병사에게 줍니다(다른 악기는 보조로 계속 연주합니다). 그 뒤 %d초가 지나야 다시 독주할 수 있습니다. 독주는 한 번에 하나만.

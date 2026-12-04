@@ -1,0 +1,49 @@
+# Korean for tools/i18n/85_ui_access_phone.txt (see docs/more_languages.md)
+
+> COLOUR-BLIND HELP
+ko 색각 이상 보조
+
+> RED-GREEN
+ko 적록
+
+> BLUE-YELLOW
+ko 청황
+
+> The game's own colours.
+ko 게임 기본 색상입니다.
+
+> RED-GREEN: for protanopia and deuteranopia. Team colours become blue, orange, white, brown, pink, yellow, sky and black; health bars blue, yellow and orange, striped when low; on the maps the machine is orange and the Brood sky blue.
+ko 적록: 제1색맹과 제2색맹용입니다. 팀 색상은 파랑, 주황, 하양, 갈색, 분홍, 노랑, 하늘색, 검정이 되고, 체력 막대는 파랑, 노랑, 주황이며 낮을 때 줄무늬가 생깁니다. 지도에서 기계는 주황, 브루드는 하늘색입니다.
+
+> BLUE-YELLOW: for tritanopia. Team colours become blue, red, white, amber, black, brown, cyan and magenta; health bars blue, yellow and orange, striped when low.
+ko 청황: 제3색맹용입니다. 팀 색상은 파랑, 빨강, 하양, 호박색, 검정, 갈색, 청록, 자홍이 되고, 체력 막대는 파랑, 노랑, 주황이며 낮을 때 줄무늬가 생깁니다.
+
+> TEXT SIZE
+ko 글자 크기
+
+> Menus, the campaign and the HUD's words. The HUD's words grow by a part of it; IN-GAME INTERFACE SIZE grows the whole HUD.
+ko 메뉴, 캠페인, HUD의 글자 크기입니다. HUD 글자는 일부만 커지며, 게임 내 인터페이스 크기는 HUD 전체를 키웁니다.
+
+> White
+ko 하양
+
+> Brown
+ko 갈색
+
+> Sky
+ko 하늘색
+
+> Black
+ko 검정
+
+> Amber
+ko 호박색
+
+> Cyan
+ko 청록
+
+> Magenta
+ko 자홍
+
+> View %d
+ko 시점 %d

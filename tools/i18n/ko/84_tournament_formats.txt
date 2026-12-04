@@ -1,0 +1,145 @@
+# Korean for tools/i18n/84_tournament_formats.txt (see docs/more_languages.md)
+
+> TYPE
+ko 유형
+
+> TEAMS
+ko 팀
+
+> Type
+ko 유형
+
+> 1 v 1
+ko 1 대 1
+
+> 2 v 2
+ko 2 대 2
+
+> 3 v 3
+ko 3 대 3
+
+> 4 v 4
+ko 4 대 4
+
+> 2 v 2 (teams of two)
+ko 2 대 2 (2인 팀)
+
+> 3 v 3 (teams of three)
+ko 3 대 3 (3인 팀)
+
+> 4 v 4 (teams of four)
+ko 4 대 4 (4인 팀)
+
+> Fixed teams (players join a team by its name)
+ko 고정 팀(팀 이름으로 참가)
+
+> Drawn by the organiser at the start
+ko 시작할 때 주최자가 추첨
+
+> Teams: a team's score at the time limit is its players' added together. In a team tournament every player keeps the faction it joined with.
+ko 팀: 시간 제한 시 팀 점수는 팀원 점수의 합입니다. 팀 토너먼트에서는 모든 플레이어가 참가할 때 고른 진영을 계속 씁니다.
+
+> SEARCH A MAP
+ko 맵 검색
+
+> FIND
+ko 찾기
+
+> 2 PLAYERS
+ko 2인
+
+> 4 PLAYERS
+ko 4인
+
+> 6-8 PLAYERS
+ko 6-8인
+
+> BUILT-IN
+ko 기본 제공
+
+> CLASSIC
+ko 클래식
+
+> ADD ALL SHOWN
+ko 표시된 맵 모두 추가
+
+> CLEAR THE POOL
+ko 목록 비우기
+
+> 2-PLAYER MAPS
+ko 2인용 맵
+
+> 4-PLAYER MAPS
+ko 4인용 맵
+
+> MAPS FOR 6-8 PLAYERS
+ko 6-8인용 맵
+
+> No map matches these filters.
+ko 조건에 맞는 맵이 없습니다.
+
+> %d maps in the pool. A %s tournament needs maps that hold %d players; a bigger map uses only the start spots it needs.
+ko 맵 목록에 맵 %d개. %s 토너먼트에는 %d명을 수용하는 맵이 필요합니다. 더 큰 맵은 필요한 시작 지점만 씁니다.
+
+> built-in
+ko 기본 제공
+
+> classic
+ko 클래식
+
+> your map
+ko 내 맵
+
+> online: your maps can't be sent
+ko 온라인: 내 맵은 보낼 수 없음
+
+> holds %d players
+ko %d인 수용
+
+> TEAM (team tournaments)
+ko 팀(팀 토너먼트)
+
+> teams
+ko 팀
+
+> TEAMS (%d of %d)
+ko 팀 (%d / %d)
+
+> A %s tournament: %d players a team. Players join a team by typing its name when they join (the first one makes it).
+ko %s 토너먼트: 팀당 %d명. 참가할 때 팀 이름을 입력해 팀에 들어갑니다(처음 입력한 사람이 팀을 만듭니다).
+
+> A %s tournament with drawn teams: everyone signs up alone; the teams of %d are drawn when the tournament starts.
+ko 추첨 팀 %s 토너먼트: 모두 혼자 등록하며, %d인 팀은 토너먼트가 시작될 때 추첨됩니다.
+
+> YOUR TEAM
+ko 내 팀
+
+> That team is full, or its name is taken.
+ko 팀이 가득 찼거나 이미 쓰이는 이름입니다.
+
+> TEAM NAME
+ko 팀 이름
+
+> PLAYER %d
+ko 플레이어 %d
+
+> ADD THE TEAM
+ko 팀 추가
+
+> ADD A COMPUTER TEAM
+ko 컴퓨터 팀 추가
+
+> FILL WITH A FIELD OF 8 TEAMS
+ko 8팀으로 채우기
+
+> Team %d
+ko %d팀
+
+> You host the room %s: your team-mates and the other team join it from here.
+ko 당신이 %s 방을 만듭니다. 팀원과 상대 팀이 여기서 참가합니다.
+
+> %s's first player hosts the room %s: you join it from here, in your own seat (wait until the host is in it).
+ko %s 팀의 첫 번째 플레이어가 %s 방을 만듭니다. 여기서 자기 자리로 참가하세요(호스트가 방에 들어올 때까지 기다리세요).
+
+> Type your team's name (the same for everyone in the team).
+ko 팀 이름을 입력하세요(팀원 모두 같은 이름).

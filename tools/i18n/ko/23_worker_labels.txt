@@ -1,0 +1,115 @@
+# Korean for tools/i18n/23_worker_labels.txt (see docs/more_languages.md)
+
+> HAULERS
+ko 말몰이꾼
+
+> FARMERS
+ko 농부
+
+> POWDER MAKERS
+ko 화약공
+
+> Farmers
+ko 농부
+
+> Powder makers
+ko 화약공
+
+> Drive
+ko 운반
+
+> Efficiency
+ko 효율
+
+> Haulers: %d assigned, %d needed
+ko 말몰이꾼: %d명 배치, %d명 필요
+
+> %d of %d at work
+ko %d/%d명 작업 중
+
+> soil left %d%%
+ko 남은 지력 %d%%
+
+> saltpetre left %d%%
+ko 남은 초석 %d%%
+
+> ground left %d%%
+ko 남은 땅 %d%%
+
+> %d tiles from the capital
+ko 수도에서 %d타일
+
+> %d tiles from the Mother
+ko 둥지어미에서 %d타일
+
+> %d food left
+ko 남은 먹이 %d
+
+> %d food in it, %d in its ground
+ko 먹이 %d 보유, 땅에 %d
+
+> %d of %d free  ·  this base can use %d (up to %d)
+ko %d/%d 여유  ·  이 기지는 %d 사용 가능(최대 %d)
+
+> Nothing to haul yet: build a Horse Breeder, or put a Powder Wagon on SUPPLY.
+ko 아직 나를 것이 없습니다: 말 사육장을 짓거나 화약 마차를 보급에 배치하세요.
+
+> More haulers than needed: the spare Labourers could be farming.
+ko 말몰이꾼이 필요보다 많습니다: 남는 일꾼은 농사를 지을 수 있습니다.
+
+> Labourers working the Farm. With all %d it ripens a %d-gold harvest every %d s; with nobody it grows at %d%% of that speed, and each farmer adds the same share: about %d gold a minute each. Harvests draw on the Town Hall's soil: once it is spent the Farm pays nothing.
+ko 농장에서 일하는 일꾼입니다. %d명이 모두 있으면 수확(금 %d)이 %d초마다 익습니다; 아무도 없으면 그 속도의 %d%%로 자라며, 농부 한 명마다 같은 몫이 더해집니다: 1명당 분당 금 약 %d. 수확은 시청의 지력을 소모합니다: 지력이 다하면 농장은 아무것도 내지 않습니다.
+
+> Labourers grinding the Town Hall's saltpetre into black powder, about %d powder a minute each (%d with all %d). Powder buys Musketeers and Powder Wagons and refills your soldiers' shots. Once the saltpetre is spent the Mill grinds nothing.
+ko 시청의 초석을 갈아 흑색 화약을 만드는 일꾼입니다. 1명당 분당 화약 약 %d(%d, 전원 %d명일 때). 화약으로 머스킷병과 화약 마차를 만들고 병사의 탄약을 보충합니다. 초석이 다하면 방앗간은 아무것도 갈지 못합니다.
+
+> Grubs carry food from this pit's ground to the Burrow. A trip from here pays about %d food, about %d a minute for each grub: the farther the pit, the more a trip pays (best about %d to %d tiles out). It takes %d grubs, one more for every %d tiles beyond %d, up to %d.
+ko 유충이 이 구덩이의 땅에서 굴로 먹이를 나릅니다. 여기서 한 번 나르면 먹이 약 %d, 유충 1마리당 분당 약 %d: 구덩이가 멀수록 한 번에 더 많이 벌어들입니다(약 %d~%d타일이 최적). 유충 %d마리가 필요하며, %d타일마다 1마리씩 더(%d타일 초과분), 최대 %d마리.
+
+> Food spilled on the ground by an uprooted Rootmaw (or a hauling one killed). Up to %d grubs carry it to the Brood Mother; a trip from here pays about %d food. It rots slowly.
+ko 뿌리 뽑힌 뿌리아귀(또는 나르다 죽은 뿌리아귀)가 땅에 쏟은 먹이입니다. 유충 최대 %d마리가 둥지어미에게 나르며, 여기서 한 번 나르면 먹이 약 %d. 천천히 썩습니다.
+
+> Grubs carry the food this Rootmaw draws from its ground to the Brood Mother. A trip from here pays about %d food, about %d a minute for each grub: the farther from her, the more a trip pays. It takes %d grubs, one more for every %d tiles beyond %d from her, up to %d.
+ko 유충이 이 뿌리아귀가 땅에서 끌어올린 먹이를 둥지어미에게 나릅니다. 여기서 한 번 나르면 먹이 약 %d, 유충 1마리당 분당 약 %d: 둥지어미에게서 멀수록 한 번에 더 많이 벌어들입니다. 유충 %d마리가 필요하며, %d타일마다 1마리씩 더(둥지어미로부터 %d타일 초과분), 최대 %d마리.
+
+> The % is how hard it works now: its Winders' share x its DRIVE (100% when its ring meshes with the Clocktower's or a Mainspring's, 90, 80, 70% for each ring farther out; 0 unlinked)
+ko %는 지금 얼마나 일하는지를 나타냅니다: 태엽공 비율 x 구동력 (톱니바퀴가 시계탑이나 주태엽의 톱니바퀴와 맞물리면 100%, 한 칸씩 멀어질 때마다 90, 80, 70%; 연결 없으면 0)
+
+> x the brass (a quarter once it is spent).
+ko x 황동 (다 쓰면 4분의 1).
+
+> Winders winding the Cog Press: it presses cogs from the Clocktower's brass, %.1f a second with all %d; alone it makes %d%% of that and each Winder adds the same share, about %.2f a second.
+ko 톱니 압착기를 감는 태엽공: 시계탑의 황동으로 톱니를 찍어 내며, %.1f/초(전원 %d명일 때)입니다. 혼자서는 그 %d%%를 만들고 태엽공마다 같은 몫, 초당 약 %.2f씩 더합니다.
+
+> Winders cranking the Mainspring: it winds Tension, %.1f a second with all %d; alone it makes %d%% of that and each Winder adds the same share, about %.2f a second. Winding stops when you hold what your Mainsprings store.
+ko 주태엽을 돌리는 태엽공: 장력을 감으며, %.1f/초(전원 %d명일 때)입니다. 혼자서는 그 %d%%를 만들고 태엽공마다 같은 몫, 초당 약 %.2f씩 더합니다. 주태엽이 저장할 수 있는 만큼 모이면 감기가 멈춥니다.
+
+> How fast it works now: 100% when its gear ring meshes with the Clocktower's or a Mainspring's, 90%, 80%, 70% for each ring farther out, 0 when it is not linked to the gear field.
+ko 지금 작동 속도: 톱니바퀴가 시계탑이나 주태엽의 톱니바퀴와 맞물리면 100%, 한 칸씩 멀어질 때마다 90%, 80%, 70%, 톱니 연결망에 연결되지 않으면 0입니다.
+
+> How hard it works now: the share of its crew at work x what is left of the reserve it draws on.
+ko 지금 얼마나 일하는지: 일하는 인원 비율 x 끌어 쓰는 매장량의 남은 비율입니다.
+
+> Winders carry the batteries it fills to an Ore Crusher, where the charge becomes ore: the farther a battery travels, the more it holds.
+ko 태엽공이 이곳에서 채운 축전지를 광석 분쇄기로 나르면 충전된 힘이 광석이 됩니다. 축전지는 멀리 갈수록 더 많이 담습니다.
+
+> %d for the Horse Breeder(s)
+ko 말 사육장용 %d
+
+> %d for powder: %d wagon(s) about %d tiles from a Powder Mill, using about 1 keg every %s s
+ko 화약용 %d: 마차 %d대, 화약 방앗간에서 약 %d칸, 약 %s초마다 화약통 1개 사용
+
+> Needed %d: %s.
+ko 필요 %d: %s.
+
+> The base could use more than %d: build another Town Hall nearer the fighting.
+ko 기지에 %d명보다 더 필요할 수 있습니다. 전투 지역 가까이에 시청을 하나 더 지으세요.
+
+> Haulers are Labourers you right-click onto the Town Hall. They lead new horses from the Horse Breeder to the Barracks or Foundry, bring spare horses to guns and wagons short of a team, and carry powder kegs from a Powder Mill to Powder Wagons on SUPPLY. The base can use 1 for each Horse Breeder, and for each wagon on SUPPLY that is being drawn from as many as keep its kegs coming: the kegs it uses a second x the walk from the Mill and back (at least 1). A hauler who finds the wagon full waits by it, following it with his keg, and hands it over when there is room. Up to %d in all.
+ko 말몰이꾼은 시청에 우클릭으로 보낸 일꾼입니다. 말 사육장의 새 말을 병영이나 주조소로 끌고 가고, 말이 모자란 포와 마차에 예비 말을 데려가며, 화약 방앗간의 화약통을 보급 중인 화약 마차로 나릅니다. 기지에는 말 사육장마다 1명, 그리고 보급 중이며 화약을 쓰는 마차마다 화약통이 끊이지 않을 만큼(초당 쓰는 화약통 x 방앗간 왕복 거리, 최소 1명)이 필요합니다. 마차가 가득 차 있으면 말몰이꾼은 화약통을 든 채 마차를 따라가며 기다렸다가 자리가 나면 건넵니다. 최대 %d명.
+
+> Hauler: waiting by the wagon for room (keg in hand; it blows up if he's killed!)
+ko 말몰이꾼: 마차 옆에서 자리를 기다리는 중 (화약통을 들고 있음. 죽으면 폭발합니다!)
+
+> Hauler: picking up a dropped powder keg.
+ko 말몰이꾼: 떨어진 화약통을 줍는 중.

@@ -1,0 +1,178 @@
+# Korean for tools/i18n/08_gear.txt (see docs/more_languages.md)
+
+> Cog Press
+ko 톱니 압착기
+
+> Presses COGS from its Clocktower's brass: a trickle by itself, and every Winder winding it adds the same share (SMALL gear: faster, up to 3 Winders; BIG gear: slower per Winder but up to 6, and more in all at 5 or 6). Spent brass: a quarter. Must stay linked to the gear field.
+ko 시계탑의 황동으로 톱니를 찍어 냅니다. 혼자서는 조금씩 나오고, 태엽을 감는 태엽공마다 같은 몫이 더해집니다(작은 톱니바퀴: 더 빠르고 태엽공 최대 3명, 큰 톱니바퀴: 태엽공당 느리지만 최대 6명이며 5~6명일 때 총량이 더 많습니다). 황동이 고갈되면 4분의 1만 나옵니다. 톱니 영역에 계속 연결되어 있어야 합니다.
+
+> The blueprint of the machine: builds Winders, takes in the cogs, unlocks the other buildings and fills a battery every 2 s. Its gear ring is the biggest: every building must mesh with it, directly or through others, or it stops. Allows 2 Boilers and 2 Cog Presses nearby. Its ground holds a reserve of raw brass for its presses (spent, they yield a quarter), and its Boilers share its coal. A new Clocktower starts its own gear field.
+ko 기계의 설계도입니다. 태엽공을 만들고, 톱니를 받아들이고, 다른 건물을 해금하며, 2초마다 축전지 하나를 채웁니다. 톱니바퀴 고리가 가장 커서 모든 건물은 직접 또는 다른 건물을 거쳐 이것과 맞물려야 하며, 그렇지 않으면 멈춥니다. 근처에 보일러 2개와 톱니 압착기 2개를 지을 수 있습니다. 땅에는 압착기용 원료 황동이 매장되어 있고(고갈되면 4분의 1만 나옵니다), 보일러는 그 석탄을 나눠 씁니다. 새 시계탑은 자신의 톱니 영역을 새로 시작합니다.
+
+> Fills a battery every second by itself, burning its Clocktower's coal (spent coal: it stops); the batteries waiting are your Energy. Constructs that stand by it a while get overcharged. Unlocks Bulwarks, Arc Throwers and the Engine Hall.
+ko 시계탑의 석탄을 태워 매초 혼자서 축전지 하나를 채웁니다(석탄이 고갈되면 멈춥니다). 대기 중인 축전지가 에너지입니다. 곁에 잠시 서 있는 구조물은 과충전됩니다. 보루, 아크 투척기, 엔진 공방을 해금합니다.
+
+> The one worker: his job is WINDING. He winds a Cog Press for cogs (send him onto it: up to its crew), builds (he fetches a crate from the nearest Clocktower and carries it to the site, where it unfolds and builds itself; killed or sent elsewhere on the way, he drops it for another Winder to carry on) and repairs. He can fight a little. On the march he winds the walking soldiers too: he walks just behind one, cranking, till it is full, then on to the next (REPAIR on a walking soldier, or by himself while he moves with the army).
+ko 유일한 일꾼으로, 그의 일은 태엽 감기입니다. 톱니 압착기의 태엽을 감아 톱니를 얻고(압착기로 보내세요: 정원까지), 건설하며(가장 가까운 시계탑에서 상자를 가져와 현장으로 옮기면 상자가 펼쳐져 스스로 지어집니다. 도중에 죽거나 다른 곳으로 보내지면 상자를 내려놓고 다른 태엽공이 이어 옮깁니다), 수리합니다. 조금은 싸울 수 있습니다. 행군 중에는 걷는 병사의 태엽도 감습니다. 한 병사 바로 뒤를 따라 걸으며 가득 찰 때까지 크랭크를 돌리고 다음 병사로 넘어갑니다(걷는 병사에게 수리 명령을 내리거나, 군대와 함께 이동할 때 스스로 합니다).
+
+> A spreading machine of gears. Every building sits in a ring of ground gears that must mesh with the Clocktower's: unlinked buildings stop. Winders wind the Cog Presses for COGS, the money. Each Clocktower's brass and coal run out in time. Supply cap 200.
+ko 퍼져 나가는 톱니의 기계입니다. 모든 건물은 시계탑의 것과 맞물려야 하는 지면 톱니바퀴 고리 위에 있으며, 연결되지 않은 건물은 멈춥니다. 태엽공이 톱니 압착기의 태엽을 감아 돈인 톱니를 얻습니다. 시계탑마다 황동과 석탄은 언젠가 바닥납니다. 보급 한도 200.
+
+> Cogs
+ko 톱니
+
+> cogs
+ko 톱니
+
+> brass
+ko 황동
+
+> Its gear ring would clash with the %s's ring: leave room for the gears to mesh.
+ko 톱니바퀴 고리가 %s의 고리와 충돌합니다. 톱니바퀴가 맞물릴 공간을 남기세요.
+
+> Its gear ring must touch your gear field: mesh it with a linked building's ring.
+ko 톱니바퀴 고리가 톱니 영역에 닿아야 합니다. 연결된 건물의 고리와 맞물리게 하세요.
+
+> Only a Clockwork building's connecting gear can be swapped (not the Clocktower's).
+ko 태엽 건물의 연결 톱니바퀴만 교체할 수 있습니다 (시계탑 제외).
+
+> Wait until it is built.
+ko 완공될 때까지 기다리세요.
+
+> Its gear is already being swapped.
+ko 이미 톱니바퀴를 교체하는 중입니다.
+
+> UNLINKED
+ko 연결 끊김
+
+> SWAPPING
+ko 교체 중
+
+> LINKS
+ko 연결
+
+> NO LINK
+ko 연결 없음
+
+> CLASH
+ko 충돌
+
+> NEW FIELD
+ko 새 영역
+
+> BIG GEAR
+ko 큰 톱니바퀴
+
+> SMALL GEAR
+ko 작은 톱니바퀴
+
+> Swap to the BIG gear
+ko 큰 톱니바퀴로 교체
+
+> Swap to the SMALL gear
+ko 작은 톱니바퀴로 교체
+
+> Big gear: turns slow, more torque: a bigger ring and a bigger crew (a Cog Press takes 6 Winders), more cogs at full crew.
+ko 큰 톱니바퀴: 느리게 돌지만 힘이 셉니다. 고리와 정원이 더 크고(톱니 압착기에 태엽공 6명), 정원이 다 차면 톱니가 더 많이 나옵니다.
+
+> Small gear: turns fast, works faster per Winder, a smaller ring and a smaller crew (a Cog Press takes 3 Winders).
+ko 작은 톱니바퀴: 빠르게 돌고 태엽공당 더 빨리 일합니다. 고리와 정원이 더 작습니다(톱니 압착기에 태엽공 3명).
+
+> %d cogs
+ko 톱니 %d
+
+> Swapping the gear: the building idles for a few seconds.
+ko 톱니바퀴 교체 중: 건물이 몇 초 동안 멈춥니다.
+
+> big gear
+ko 큰 톱니바퀴
+
+> small gear
+ko 작은 톱니바퀴
+
+> Cogs: %d
+ko 톱니: %d
+
+> The Clockwork's money. Winders winding a Cog Press press them out of the Clocktower's brass; the Clocktower takes them in at once. Everything is bought with cogs.
+ko 태엽의 돈입니다. 톱니 압착기의 태엽을 감는 태엽공이 시계탑의 황동으로 찍어 내고, 시계탑이 즉시 받아들입니다. 모든 것을 톱니로 삽니다.
+
+> UNLINKED: its gear ring does not mesh with the field, so it does nothing. Build a linked building beside it, or put it back in reach.
+ko 연결 끊김: 톱니바퀴 고리가 영역과 맞물리지 않아 아무 일도 하지 않습니다. 옆에 연결된 건물을 짓거나 다시 닿는 곳에 두세요.
+
+> Swapping its gear (%d s)
+ko 톱니바퀴 교체 중 (%d초)
+
+> +%.1f cogs/s
+ko 톱니 +%.1f/초
+
+> %d/%d Winders winding
+ko 태엽공 %d/%d명 감는 중
+
+> BIG gear
+ko 큰 톱니바퀴
+
+> SMALL gear
+ko 작은 톱니바퀴
+
+> brass spent: a quarter; expand to a new Clocktower
+ko 황동 고갈: 4분의 1만 나옴. 새 시계탑으로 확장하세요
+
+> brass running low
+ko 황동 부족
+
+> %d/%d batteries ready
+ko 축전지 %d/%d개 준비
+
+> Brass: %d left%s
+ko 황동: %d 남음%s
+
+> allows 2 Boilers and 2 Cog Presses nearby
+ko 근처에 보일러 2개와 톱니 압착기 2개 가능
+
+> (spent: its presses yield a quarter; expand)
+ko (고갈: 압착기가 4분의 1만 생산함. 확장하세요)
+
+> (spent: its Boilers fill no more)
+ko (고갈: 보일러가 더 이상 채우지 못함)
+
+> its presses yield
+ko 압착기 생산량
+
+> Mainspring
+ko 주태엽
+
+> %d tension
+ko 장력 %d
+
+> Tension: %d
+ko 장력: %d
+
+> Light Works
+ko 경공방
+
+> Regulator
+ko 조속기
+
+> 10 more supply. Its pendulum keeps the machine's units in time: each Regulator keeps only so many in step.
+ko 보급 10 증가. 진자가 기계의 유닛들의 박자를 맞춥니다. 조속기 하나가 박자를 맞출 수 있는 수에는 한계가 있습니다.
+
+> Clock Soldier
+ko 태엽병
+
+> The machine's plain front-line soldier: a clock-hand sword and a pocket-watch-cover shield. Made at the Light Works.
+ko 기계의 평범한 전열 병사입니다. 시곗바늘 검과 회중시계 뚜껑 방패를 듭니다. 경공방에서 만듭니다.
+
+> Ratchet Turret
+ko 래칫 포탑
+
+> Static defence: its head turns to the nearest enemy and fires big screws at ground and air alike. Must stay linked to the gear field or it does not fire. Needs a Light Works.
+ko 고정 방어 시설입니다. 머리가 가장 가까운 적을 향해 돌아 지상과 공중 모두에 큰 나사를 쏩니다. 톱니 영역에 연결되어 있지 않으면 쏘지 않습니다. 경공방이 필요합니다.
+
+> No power on the gear field.
+ko 톱니 영역에 동력이 없습니다.
+
+> allows 2 Cog Presses nearby
+ko 근처에 톱니 압착기 2개 가능
+
+> The blueprint of the machine: builds Winders, takes in the cogs and unlocks the other buildings. Its gear ring is the biggest: every building must mesh with it, directly or through others, or it stops. Allows 2 Cog Presses nearby. Its ground holds a reserve of raw brass for its presses (spent, they yield a quarter). A new Clocktower starts its own gear field.
+ko 기계의 설계도입니다. 태엽공을 만들고, 톱니를 받아들이며, 다른 건물을 해금합니다. 톱니바퀴 고리가 가장 커서 모든 건물은 직접 또는 다른 건물을 거쳐 이것과 맞물려야 하며, 그렇지 않으면 멈춥니다. 근처에 톱니 압착기 2개를 지을 수 있습니다. 땅에는 압착기용 원료 황동이 매장되어 있습니다(고갈되면 4분의 1만 나옵니다). 새 시계탑은 자신의 톱니 영역을 새로 시작합니다.

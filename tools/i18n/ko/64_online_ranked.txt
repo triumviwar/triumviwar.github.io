@@ -1,0 +1,112 @@
+# Korean for tools/i18n/64_online_ranked.txt (see docs/more_languages.md)
+
+> RANKED
+ko 랭크
+
+> LEADERBOARD
+ko 순위표
+
+> Signing in...
+ko 로그인 중...
+
+> SEARCHING FOR AN OPPONENT
+ko 상대 찾는 중
+
+> MATCH FOUND
+ko 경기 찾음
+
+> MATCH FOUND: starting the match server...
+ko 경기 찾음: 경기 서버 시작 중...
+
+> Connecting to the match server...
+ko 경기 서버에 연결 중...
+
+> FIND A MATCH
+ko 경기 찾기
+
+> LADDER ADDRESS
+ko 래더 주소
+
+> SIGN IN AGAIN
+ko 다시 로그인
+
+> EUROPE
+ko 유럽
+
+> N. AMERICA
+ko 북미
+
+> S. AMERICA
+ko 남미
+
+> ASIA
+ko 아시아
+
+> ALL
+ko 전체
+
+> Ranked 1v1 on our servers: the match runs on a server, not on either player's device, so neither side can see through the fog or fake a result. Your rating moves with every match (the first 5 are placement matches).
+ko 우리 서버에서 하는 랭크 1v1입니다. 경기는 어느 플레이어의 기기도 아닌 서버에서 진행되므로, 누구도 전장의 안개 너머를 보거나 결과를 조작할 수 없습니다. 점수는 경기마다 바뀝니다 (처음 5경기는 배치 경기입니다).
+
+> You play %s. A match is found for a rating close to yours; the wider the wait, the wider the search.
+ko 진영: %s. 점수가 비슷한 상대와 경기가 잡힙니다. 오래 기다릴수록 검색 범위가 넓어집니다.
+
+> PLACEMENT: %d matches left
+ko 배치: %d경기 남음
+
+> RATING %d
+ko 점수 %d
+
+> %d won, %d lost
+ko %d승, %d패
+
+> Against %s (%s, rating %d)
+ko 상대: %s (%s, 점수 %d)
+
+> You: placement, %d matches left
+ko 나: 배치 중, %d경기 남음
+
+> You: #%s, rating %d
+ko 나: #%s, 점수 %d
+
+> Nobody has finished their placement matches yet.
+ko 아직 배치 경기를 마친 사람이 없습니다.
+
+> RANKED: waiting for the server's result...
+ko 랭크: 서버 결과 기다리는 중...
+
+> RANKED: %s
+ko 랭크: %s
+
+> NO RESULT
+ko 결과 없음
+
+> You are banned from ranked play %s: %s. To appeal: %s
+ko 랭크 게임이 금지되었습니다 (%s): %s. 이의 제기: %s
+
+> for good
+ko 영구히
+
+> until %s
+ko %s까지
+
+> The match could not start: %s
+ko 경기를 시작할 수 없습니다: %s
+
+> Can't reach the ranked server.
+ko 랭크 서버에 연결할 수 없습니다.
+
+> The ranked server said no (%d).
+ko 랭크 서버가 거부했습니다 (%d).
+
+> Something went wrong.
+ko 문제가 발생했습니다.
+
+> Too many orders at once: some were dropped.
+ko 한 번에 명령이 너무 많아 일부가 무시되었습니다.
+
+> This ranked match refused you: %s.
+ko 이 랭크 경기가 참가를 거부했습니다: %s.
+
+> Player %d is in.
+ko 플레이어 %d 참가.

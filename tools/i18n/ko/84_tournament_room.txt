@@ -1,0 +1,277 @@
+# Korean for tools/i18n/84_tournament_room.txt (see docs/more_languages.md)
+
+> ENTRANTS
+ko 참가자
+
+> open seat
+ko 빈자리
+
+> Computers %d
+ko 컴퓨터 %d
+
+> Teams of people have joined: remove them first, or keep the type.
+ko 사람으로 된 팀이 참가해 있습니다. 먼저 제외하거나 유형을 유지하세요.
+
+> SETTING UP
+ko 준비 중
+
+> The organiser is setting the tournament up. You see the room as it is; your own name and faction you can change.
+ko 주최자가 토너먼트를 준비하고 있습니다. 방의 현재 상태가 보이며, 자기 이름과 진영은 바꿀 수 있습니다.
+
+> Set the relay address on the ONLINE page first: until then nobody can join.
+ko 먼저 온라인 화면에서 중계 주소를 설정하세요. 그 전에는 아무도 참가할 수 없습니다.
+
+> The seats: who plays, open seats waiting for players, computers, closed seats. Move them up and down (or drag them) to change the seeding.
+ko 자리: 참가자, 플레이어를 기다리는 빈자리, 컴퓨터, 닫힌 자리. 위아래로 옮기거나 끌어서 시드를 바꿉니다.
+
+> How the tournament is played: kind, type, format, series, factions, seeding, check-in, time limit. The bracket follows every change.
+ko 토너먼트 진행 방식: 종류, 유형, 형식, 시리즈, 진영, 시드, 체크인, 시간 제한. 바꿀 때마다 대진표에 반영됩니다.
+
+> The map pool and how each game's map is chosen.
+ko 맵 목록과 경기별 맵 선택 방식.
+
+> The bracket as it will be drawn, redrawn on every change.
+ko 짜일 대진표입니다. 바꿀 때마다 다시 그려집니다.
+
+> The bracket as it will be drawn if you start now. Open seats show as 'open seat'; once every seat is filled it is exactly the bracket START draws.
+ko 지금 시작하면 짜일 대진표입니다. 빈자리는 '빈자리'로 표시되며, 모든 자리가 차면 시작 시 짜이는 대진표와 똑같습니다.
+
+> Swiss: round 1 is shown. Each later round pairs players with the same score, so it is drawn when the round before is over.
+ko 스위스 방식: 1라운드만 표시됩니다. 이후 라운드는 같은 점수끼리 짝지으므로 앞 라운드가 끝나야 짜입니다.
+
+> The group stage is shown. The playoffs are drawn from the groups' tables when every group is over.
+ko 조별 리그가 표시됩니다. 플레이오프는 모든 조의 경기가 끝나면 조 순위표에 따라 짜입니다.
+
+> Random seeding: SHUFFLE (on ENTRANTS) draws again.
+ko 무작위 시드: 참가자 목록의 섞기로 다시 추첨합니다.
+
+> Drawn teams: the teams are drawn when you start; these are an example.
+ko 추첨 팀: 팀은 시작할 때 추첨되며, 지금 보이는 것은 예시입니다.
+
+> %d people
+ko %d명
+
+> 1 person
+ko 1명
+
+> %d computers
+ko 컴퓨터 %d
+
+> 1 computer
+ko 컴퓨터 1
+
+> %d open
+ko 빈자리 %d
+
+> %d closed
+ko 닫힘 %d
+
+> %d seats
+ko %d자리
+
+> %d rounds
+ko %d라운드
+
+> %d matches
+ko %d경기
+
+> SEATS
+ko 자리
+
+> Make it %d seats.
+ko %d자리로 만듭니다.
+
+> No open seat: add a seat first.
+ko 빈자리가 없습니다. 먼저 자리를 추가하세요.
+
+> FILL WITH COMPUTERS
+ko 컴퓨터로 채우기
+
+> REMOVE THE COMPUTERS
+ko 컴퓨터 제외
+
+> SHUFFLE
+ko 섞기
+
+> Open seats wait for players: they join from TOURNAMENTS > JOIN with the code %s.
+ko 빈자리는 플레이어를 기다립니다. 토너먼트 > 참가에서 코드 %s(으)로 참가합니다.
+
+> Keep this page open (or the game running) while they join: your game is the tournament's desk.
+ko 참가하는 동안 이 화면을 열어 두세요(또는 게임을 계속 실행하세요). 당신의 게임이 토너먼트 본부입니다.
+
+> Type a person's name in an open seat, or put a computer there. A person plays on this device or by your side; you enter the results.
+ko 빈자리에 사람 이름을 입력하거나 컴퓨터를 넣으세요. 사람은 이 기기나 옆에서 플레이하며, 결과는 당신이 입력합니다.
+
+> Put computers in the seats (FILL WITH COMPUTERS fills them all), then start and watch or play every game quickly.
+ko 자리에 컴퓨터를 넣고(컴퓨터로 채우기로 모두 채움) 시작한 뒤 모든 경기를 관전하거나 빠르게 진행하세요.
+
+> A person against a computer plays the game on their own device; the computers' own games are played by the organiser.
+ko 사람 대 컴퓨터 경기는 그 사람의 기기에서 치릅니다. 컴퓨터끼리의 경기는 주최자가 진행합니다.
+
+> Drawn teams: every seat is one player; the teams of %d are drawn when the tournament starts.
+ko 추첨 팀: 자리마다 플레이어 한 명이며, %d인 팀은 토너먼트가 시작될 때 추첨됩니다.
+
+> Seeding by hand: the first seat filled is seed 1. Use the arrows or drag a seat to move it.
+ko 직접 시드: 먼저 채운 자리가 1번 시드입니다. 화살표를 쓰거나 자리를 끌어서 옮기세요.
+
+> Seeding by rating: the highest rating is seed 1. A computer's rating comes from its level; type a person's.
+ko 점수 시드: 점수가 가장 높은 쪽이 1번 시드입니다. 컴퓨터의 점수는 난이도로 정해지며, 사람의 점수는 입력하세요.
+
+> The seat's number. With seeding by hand the filled seats in order are the seeds (seed 1 the first). Drag the seat to move it.
+ko 자리 번호. 직접 시드에서는 채워진 자리 순서가 시드입니다(첫 자리가 1번 시드). 자리를 끌어서 옮깁니다.
+
+> Closed
+ko 닫힘
+
+> Open: waiting for a player
+ko 빈자리: 플레이어 대기 중
+
+> Open
+ko 빈자리
+
+> A person's name (a team's name in a team tournament), then ADD or Enter.
+ko 사람 이름(팀 토너먼트에서는 팀 이름)을 입력하고 추가 또는 Enter.
+
+> Organiser
+ko 주최자
+
+> Organiser's team
+ko 주최자 팀
+
+> The name shown in the bracket. Type and press Enter.
+ko 대진표에 표시되는 이름. 입력하고 Enter를 누르세요.
+
+> (you)
+ko (나)
+
+> This entrant's rating for seeding by rating (the highest is seed 1).
+ko 점수 시드에 쓰이는 이 참가자의 점수(가장 높은 쪽이 1번 시드).
+
+> RATING
+ko 점수
+
+> rating %d
+ko 점수 %d
+
+> KICK
+ko 내보내기
+
+> This player's name. Type and press Enter.
+ko 이 플레이어의 이름. 입력하고 Enter를 누르세요.
+
+> %d more to join: players type the team's name, %s, when they join.
+ko %d명 더 참가해야 합니다. 참가할 때 팀 이름 %s(을)를 입력합니다.
+
+> %d more players needed.
+ko 플레이어 %d명이 더 필요합니다.
+
+> The faction played (Random: a faction by the match's dice). In a team tournament, or with factions locked for the whole tournament, it is kept in every game.
+ko 플레이할 진영(무작위: 경기의 주사위로 진영 결정). 팀 토너먼트이거나 토너먼트 내내 진영이 고정되면 모든 경기에서 유지됩니다.
+
+> The computer's plan: how it plays (its build and strategy).
+ko 컴퓨터의 계획: 플레이 방식(빌드와 전략).
+
+> The computer's level, Easy to Brutal.
+ko 컴퓨터의 난이도, 쉬움부터 잔혹까지.
+
+> SWISS ROUNDS
+ko 스위스 라운드
+
+> As many as it takes
+ko 필요한 만큼
+
+> 3 rounds
+ko 3라운드
+
+> 4 rounds
+ko 4라운드
+
+> 5 rounds
+ko 5라운드
+
+> 6 rounds
+ko 6라운드
+
+> 7 rounds
+ko 7라운드
+
+> By hand (the seats' order)
+ko 직접(자리 순서)
+
+> By rating (highest first)
+ko 점수순(높은 순)
+
+> No map in the pool fits this tournament.
+ko 맵 목록에 이 토너먼트에 맞는 맵이 없습니다.
+
+> How many seats the tournament has. Open seats wait for players (online) or for you to fill them; a seat with someone in it is never taken away.
+ko 토너먼트의 자리 수. 빈자리는 플레이어(온라인)를 기다리거나 당신이 채웁니다. 누군가 있는 자리는 없어지지 않습니다.
+
+> Put a computer player in the first open seat. Change its faction, plan and level in its seat.
+ko 첫 빈자리에 컴퓨터 플레이어를 넣습니다. 진영, 계획, 난이도는 그 자리에서 바꾸세요.
+
+> Put a computer player in this seat.
+ko 이 자리에 컴퓨터 플레이어를 넣습니다.
+
+> Close this seat: nobody can take it, and it is left out of the bracket.
+ko 이 자리를 닫습니다. 아무도 앉을 수 없고 대진표에서 빠집니다.
+
+> Open this seat again: a player can take it.
+ko 이 자리를 다시 엽니다. 플레이어가 앉을 수 있습니다.
+
+> Move up one seat (a better seed).
+ko 한 자리 위로(더 높은 시드).
+
+> Move down one seat (a worse seed).
+ko 한 자리 아래로(더 낮은 시드).
+
+> Take this player out of the tournament. The seat opens again.
+ko 이 플레이어를 토너먼트에서 제외합니다. 자리가 다시 비워집니다.
+
+> Take this entrant out. The seat opens again.
+ko 이 참가자를 제외합니다. 자리가 다시 비워집니다.
+
+> Open a new tournament's room at once: its seats, its rules, its maps and its bracket side by side. Change anything in place, add computers, then start it.
+ko 새 토너먼트 방을 바로 엽니다. 자리, 규칙, 맵, 대진표가 나란히 보입니다. 그 자리에서 무엇이든 바꾸고 컴퓨터를 넣은 뒤 시작하세요.
+
+> Put a computer player in every open seat (their factions and plans mixed). Change any of them in its seat.
+ko 모든 빈자리에 컴퓨터 플레이어를 넣습니다(진영과 계획은 섞어서). 각자 자리에서 바꿀 수 있습니다.
+
+> Take every computer player out. Their seats open again.
+ko 컴퓨터 플레이어를 모두 제외합니다. 그 자리들이 다시 비워집니다.
+
+> Put a team of computer players in the first open seat.
+ko 첫 빈자리에 컴퓨터 플레이어 팀을 넣습니다.
+
+> Draw the random seeding again: the bracket beside shows the new draw.
+ko 무작위 시드를 다시 추첨합니다. 옆의 대진표에 새 추첨 결과가 표시됩니다.
+
+> PLAY IT HERE
+ko 여기서 플레이
+
+> Play this game on this device: the person against the computer. The result goes into the bracket by itself.
+ko 이 기기에서 사람 대 컴퓨터로 경기를 치릅니다. 결과는 대진표에 자동으로 기록됩니다.
+
+> The seats: who plays, open seats, computers, closed seats.
+ko 자리: 참가자, 빈자리, 컴퓨터, 닫힌 자리.
+
+> How many rounds a Swiss tournament plays. 'As many as it takes' is enough rounds to halve the field down to one (4 for 16 players).
+ko 스위스 토너먼트의 라운드 수. '필요한 만큼'은 참가자를 절반씩 줄여 한 명이 남을 만큼입니다(16명이면 4라운드).
+
+> By hand: the seats' order is the seeding (the first filled seat is seed 1). Move a seat with its arrows, or drag it.
+ko 직접: 자리 순서가 시드입니다(먼저 채운 자리가 1번 시드). 화살표로 옮기거나 끌어서 옮기세요.
+
+> By rating: the highest rating is seed 1. A computer's rating comes from its level (Easy 1000, Normal 1300, Hard 1600, Brutal 1900); type each person's in their seat (1500 until then).
+ko 점수순: 점수가 가장 높은 쪽이 1번 시드입니다. 컴퓨터 점수는 난이도로 정해집니다(쉬움 1000, 보통 1300, 어려움 1600, 잔혹 1900). 사람의 점수는 각자 자리에 입력하세요(그 전에는 1500).
+
+> A person against the computer: the game is played on this device and its result goes into the bracket by itself.
+ko 사람 대 컴퓨터: 이 기기에서 경기를 치르며 결과는 대진표에 자동으로 기록됩니다.
+
+> A person against the computer: that person plays it on their own device.
+ko 사람 대 컴퓨터: 그 사람이 자기 기기에서 경기를 치릅니다.
+
+> %s hosts the room %s: you join it from here, in your own seat (wait until the host is in it).
+ko %s 측이 %s 방을 만듭니다. 여기서 자기 자리로 참가하세요(호스트가 방에 들어올 때까지 기다리세요).
+
+> No clear leader at the time limit: play the game again.
+ko 시간 제한까지 확실한 우세가 없습니다. 경기를 다시 치르세요.

@@ -1,0 +1,34 @@
+# Korean for tools/i18n/90_gear_links.txt (see docs/more_languages.md)
+
+> LINKS BY SHAFT
+ko 축으로 연결
+
+> SHAFT LINKS
+ko 축 연결
+
+> SHAFT WAITS
+ko 축 대기
+
+> LINK BROKEN
+ko 연결 끊김
+
+> LINKED +%d%%
+ko 연결됨 +%d%%
+
+> JOINS %d TOWERS +%d%%
+ko 시계탑 %d개 연결 +%d%%
+
+> +%d%% · %d TOWERS LINKED
+ko +%d%% · 시계탑 %d개 연결됨
+
+> 1 TOWER: LINK ANOTHER FOR +%d%%
+ko 시계탑 1개: 하나 더 연결 시 +%d%%
+
+> LINKED +%d%%: %d Clocktowers in its gear network
+ko 연결됨 +%d%%: 톱니 연결망의 시계탑 %d개
+
+> LINKED CLOCKTOWERS: %d Clocktowers in one gear network: everything in it works %d%% faster (at most %d%%).
+ko 연결된 시계탑: 한 톱니 연결망에 시계탑 %d개: 연결망 안의 모든 것이 %d%% 빠르게 작동합니다(최대 %d%%).
+
+> LINKED CLOCKTOWERS: link this gear network to another Clocktower's (a chain of rings, or a shaft down a cliff) and everything in it works %d%% faster.
+ko 연결된 시계탑: 이 톱니 연결망을 다른 시계탑의 연결망과 이으면(톱니바퀴 사슬이나 절벽 아래로 내린 축) 그 안의 모든 것이 %d%% 빠르게 작동합니다.

@@ -179,6 +179,9 @@ def font_check():
     if not os.path.exists(path):
         return
     have = set(TTFont(path).getBestCmap())
+    kr = os.path.join(ROOT, "assets", "fonts", "CJKFallbackKR-Regular.otf")     # (the Hangul: lang-ko)
+    if os.path.exists(kr):
+        have |= set(TTFont(kr).getBestCmap())
     need, _files = make_cjk_font.chars()
     miss = [chr(c) for c in need if c not in have and make_cjk_font.is_cjk(c)]
     if miss:

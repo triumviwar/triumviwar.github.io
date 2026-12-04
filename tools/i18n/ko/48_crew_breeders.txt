@@ -1,0 +1,37 @@
+# Korean for tools/i18n/48_crew_breeders.txt (see docs/more_languages.md)
+
+> + WORKER
+ko + 일꾼
+
+> - WORKER
+ko - 일꾼
+
+> + Worker
+ko + 일꾼
+
+> - Worker
+ko - 일꾼
+
+> One more worker comes to work here: an idle one first, else the nearest one taken from the least important job (a Farm before a Powder Mill, haulers last).
+ko 일꾼 한 명이 더 와서 여기서 일합니다: 쉬는 일꾼이 먼저, 없으면 가장 덜 중요한 일에서 가장 가까운 일꾼을 데려옵니다(화약 방앗간보다 농장 먼저, 말몰이꾼은 마지막).
+
+> One of its workers leaves for another job with room (a different kind of post first).
+ko 일꾼 한 명이 자리가 있는 다른 일로 떠납니다(다른 종류의 일터가 먼저).
+
+> It takes no workers.
+ko 일꾼을 받지 않습니다.
+
+> It has all its workers.
+ko 일꾼이 다 찼습니다.
+
+> Its ground is spent: work fresh land.
+ko 땅이 고갈되었습니다: 새 땅을 일구세요.
+
+> No worker to spare: train more.
+ko 남는 일꾼이 없습니다: 더 훈련하세요.
+
+> Nobody works here.
+ko 여기서 일하는 사람이 없습니다.
+
+> No other work with room for him.
+ko 그를 받을 자리가 있는 다른 일이 없습니다.

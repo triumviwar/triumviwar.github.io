@@ -1,0 +1,19 @@
+# Korean for tools/i18n/77_playtest_tutorial_editor.txt (see docs/more_languages.md)
+
+> Not saved. Press BACK again to leave without saving.
+ko 저장되지 않았습니다. 저장하지 않고 나가려면 뒤로를 한 번 더 누르세요.
+
+> Not saved. Press NEW again to start another map anyway.
+ko 저장되지 않았습니다. 그래도 새 맵을 시작하려면 새로 만들기를 한 번 더 누르세요.
+
+> Not saved. Press LOAD again to open another map anyway.
+ko 저장되지 않았습니다. 그래도 다른 맵을 열려면 불러오기를 한 번 더 누르세요.
+
+> Press SURE? to delete "%s" for good.
+ko "%s"(을)를 영구히 삭제하려면 확실합니까?를 누르세요.
+
+> There is already a map called "%s". Press again to replace it.
+ko "%s"(이)라는 맵이 이미 있습니다. 덮어쓰려면 한 번 더 누르세요.
+
+> Start %d: team %s. Every start is on one team now: give one of them another team.
+ko 시작 지점 %d: 팀 %s. 지금은 모든 시작 지점이 한 팀입니다: 그중 하나에 다른 팀을 지정하세요.

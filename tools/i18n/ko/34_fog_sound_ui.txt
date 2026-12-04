@@ -1,0 +1,52 @@
+# Korean for tools/i18n/34_fog_sound_ui.txt (see docs/more_languages.md)
+
+> The Clockwork's money: everything is bought with cogs. Winders winding a Cog Press press them out of its Clocktower's brass; the Clocktower takes them in at once. A Clocktower's brass runs out, and spent brass pays nothing: build a new Clocktower by fresh brass.
+ko 태엽의 돈: 모든 것을 톱니로 삽니다. 태엽공이 톱니 압착기를 감아 시계탑의 황동으로 톱니를 찍어 내며, 시계탑이 즉시 받아들입니다. 시계탑의 황동은 고갈되고, 고갈된 황동은 아무것도 주지 않습니다. 새 황동이 있는 곳에 새 시계탑을 지으세요.
+
+> Each Clocktower's SPRING LIFE runs down as its Mainspring winds: it winds less and less, and only %d%% once spent (the Mainspring is FATIGUED). A new Clocktower brings full strength back.
+ko 각 시계탑의 태엽 수명은 주태엽이 감길수록 줄어듭니다. 점점 덜 감기며, 다하면 %d%%만 감깁니다(주태엽 피로). 새 시계탑을 지으면 최대 출력이 돌아옵니다.
+
+> Gold pays for everything. Labourers on Farms bring in the harvests from their Town Hall's soil. The soil runs out, and spent soil pays nothing: expand to a fresh Town Hall.
+ko 금으로 모든 것을 삽니다. 농장의 일꾼들이 시청의 지력으로 수확을 거둡니다. 지력은 고갈되고, 고갈된 지력은 아무것도 주지 않습니다. 새 시청으로 확장하세요.
+
+> Black powder: Musketeers, Field Cannons and Mortars cost it, and soldiers refill their shots from it. Labourers grind it at a Powder Mill from its Town Hall's saltpetre: the Mill grinds less as the saltpetre runs down, and only %d%% once it is spent (and only while worked). A new Town Hall brings full strength back.
+ko 흑색 화약: 머스킷병, 야포, 박격포에 들며, 병사들은 화약으로 탄약을 채웁니다. 일꾼들이 화약 방앗간에서 시청의 초석을 갈아 만듭니다. 초석이 줄어들수록 덜 갈리며, 고갈되면 %d%%만 나옵니다(일꾼이 있을 때만). 새 시청을 지으면 최대 출력이 돌아옵니다.
+
+> Food pays for everything. Grubs carry it from the Rootmaws (and food piles) to the Brood Mother: longer trips pay more. A Rootmaw's ground runs out, and spent ground pays nothing: root Rootmaws on fresh ground. Her swamp holds 3 Rootmaws, each rooted Mound Turtle's 2.
+ko 먹이로 모든 것을 삽니다. 유충이 뿌리아귀(와 먹이 더미)에서 둥지어미에게 나르며, 먼 길일수록 더 많이 법니다. 뿌리아귀의 땅은 고갈되고, 고갈된 땅은 아무것도 주지 않습니다. 새 땅에 뿌리아귀를 뿌리내리세요. 어미의 늪에는 뿌리아귀 3개, 뿌리내린 둔덕거북의 늪에는 각각 2개가 들어갑니다.
+
+> Spoils pay for the big creatures, the fathers and the Mother's growing. Grubs on HARVEST carry bodies (friend or foe) to the Brood Mother, and she devours the creatures offered up (SACRIFICE). Bodies never run out, but they rot after 2 minutes.
+ko 사체로 큰 생물, 아비, 어미의 성장 값을 치릅니다. 수확 중인 유충이 시체(아군이든 적이든)를 둥지어미에게 나르고, 어미는 바쳐진 생물을 잡아먹습니다(희생). 시체는 고갈되지 않지만 2분 뒤 썩습니다.
+
+> Income: about %d a minute (over the last minute).
+ko 수입: 분당 약 %d (지난 1분 기준).
+
+> %d of them lack it: one click sends ONE of them (Ctrl+click: all): he pays, walks to the nearest Barracks, Armoury or Powder Wagon and gets %s there (%d s). Another order calls it off, paid back.
+ko %d기에게 없습니다. 클릭 한 번에 한 기를 보냅니다(Ctrl+클릭: 전부). 비용을 내고 가장 가까운 병영, 병기고 또는 화약 마차로 걸어가 %s(을)를 받습니다(%d초). 다른 명령을 내리면 취소되고 환불됩니다.
+
+> One Swift of the selection (Ctrl+click: each one) is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs; CANCEL MORPH pays it back.
+ko 선택한 칼새 하나(Ctrl+클릭: 모두)를 째깍 올빼미로 개조합니다. 발톱으로 유닛을 급습하고 건물을 폭격하는 무겁고 느린 비행 유닛입니다(비행 유닛은 공격 불가). 변형하는 동안 제자리에 떠 있으며 싸울 수 없습니다. 변형 취소 시 환불됩니다.
+
+> One Swift of the selection (Ctrl+click: each one) is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs. Needs TICKING OWL, researched at a Clock Aviary.
+ko 선택한 칼새 하나(Ctrl+클릭: 모두)를 째깍 올빼미로 개조합니다. 발톱으로 유닛을 급습하고 건물을 폭격하는 무겁고 느린 비행 유닛입니다(비행 유닛은 공격 불가). 변형하는 동안 제자리에 떠 있으며 싸울 수 없습니다. 태엽 새장에서 째깍 올빼미 연구가 필요합니다.
+
+> Workers: %d / %d on %d %s
+ko 일꾼: %d / %d (%d개 %s)
+
+> Grubs: %d / %d on %d Rootmaws and food piles
+ko 유충: %d / %d (뿌리아귀와 먹이 더미 %d곳)
+
+> Grubs harvesting: %d
+ko 수확 중인 유충: %d
+
+> Farms
+ko 농장
+
+> Powder Mills
+ko 화약 방앗간
+
+> Cog Presses
+ko 톱니 압착기
+
+> Mainsprings
+ko 주태엽

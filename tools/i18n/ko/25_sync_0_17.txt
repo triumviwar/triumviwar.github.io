@@ -1,0 +1,121 @@
+# Korean for tools/i18n/25_sync_0_17.txt (see docs/more_languages.md)
+
+> Tyrant Sire
+ko 폭군 아비
+
+> A FATHER, open from the start: rooted on his nest beside the Brood Mother, he breathes on the eggs of his line (Raptors; Brutes from her stage 3) to fertilise them; an egg no father reaches in time hatches as a grub. Only one at a time. A terrible biter, but away from her no Raptors or Brutes are fathered.
+ko 처음부터 열려 있는 아비입니다. 둥지어미 곁의 둥지에 뿌리내리면 자기 계통의 알(랩터, 어미 3단계부터 야수)에 숨을 불어 수정시킵니다. 제때 아비가 닿지 못한 알은 유충으로 부화합니다. 한 번에 하나만 둘 수 있습니다. 무시무시하게 물어뜯지만, 어미에게서 떨어져 있으면 랩터도 야수도 수정되지 않습니다.
+
+> Pick where it roots (a ghost on the grid, as a building's): it walks there and roots on that spot. Rooted it is a building: armour and a quarter less damage, its footprint blocks the way, it takes no move orders (UPROOT gets it up). A Rootmaw roots only on your swamp, its 8-tile circle clear of another's (the Mother's swamp holds 3, a rooted turtle's 2); a Mound Turtle gives 12 supply and swamp and can close a ramp; a father (the Tyrant Sire, the Venom Sire, the Storm Sire, who lands) nests within %d tiles of the Mother. No rooted creature attacks.
+ko 뿌리내릴 곳을 고르세요(건물처럼 격자 위에 반투명하게 표시). 그곳까지 걸어가 뿌리내립니다. 뿌리내리면 건물이 됩니다: 갑옷이 생기고 받는 피해가 4분의 1 줄며, 차지한 자리가 길을 막고, 이동 명령을 받지 않습니다(뿌리 뽑기로 일으킵니다). 뿌리아귀는 내 늪에만, 다른 뿌리아귀의 8칸 원과 겹치지 않게 뿌리내립니다(어미의 늪에 3기, 뿌리내린 거북의 늪에 2기). 둔덕거북은 보급 12와 늪을 주며 경사로를 막을 수 있습니다. 아비(폭군 아비, 독 아비, 내려앉는 폭풍 아비)는 어미에게서 %d칸 안에 둥지를 틉니다. 뿌리내린 생물은 공격하지 않습니다.
+
+> THE NEW BROOD (an experiment: pick "The Brood (new, experiment)" in the skirmish setup) has no buildings, only creatures. The Brood Mother is its heart: kill her and that side is out. Only she lays eggs, walking or rooted. Grubs carry food to her from the Rootmaws, swamp lizards that root on fresh ground on your swamp and drink it (the farther from her, the more a trip pays). A grub's BUILD (B) turns it into a Rootmaw, a Mound Turtle (supply and swamp; rooted 15 tiles or more from her it makes her lay faster) or a FATHER, each the father of a line of warriors (the Tyrant Sire: Raptors, and Brutes once she reaches stage 3; the Venom Sire: Spitters, and Mist Toads at her stage 3; the Storm Sire, a flyer, from her stage 2: Skywings at stage 3): rooted beside her, each fertilises the eggs of his line in his nest. Rooted creatures are the new Brood's buildings: armour, a footprint on the ground, a rally point, and they do not attack; UPROOT gets one up. GROW her, rooted, for more eggs and faster laying. From her stage 2 a young warrior MATURES into a Challenger, a young Sire (MATURE on its card: a Raptor into a Tyrant Challenger, a Spitter into a Venom Challenger). The fallen (HARVEST) and the creatures offered up (SACRIFICE) go to her as spoils.
+ko 새 브루드(실험: 스커미시 설정에서 "브루드 (신규, 실험)"을 고르세요)는 건물이 없고 생물만 있습니다. 둥지어미가 심장입니다. 어미가 죽으면 그 진영은 탈락합니다. 알은 어미만 낳으며, 걸을 때도 뿌리내렸을 때도 낳습니다. 유충은 뿌리아귀에게서 먹이를 어미에게 나릅니다. 뿌리아귀는 내 늪의 새 땅에 뿌리내려 그 땅을 빨아들이는 늪 도마뱀입니다(어미에게서 멀수록 한 번 나를 때 더 많이 줍니다). 유충의 건설(B)은 유충을 뿌리아귀, 둔덕거북(보급과 늪; 어미에게서 15칸 이상 떨어져 뿌리내리면 어미가 더 빨리 산란) 또는 아비로 바꿉니다. 아비는 각각 한 계통 전사들의 아비입니다(폭군 아비: 랩터, 어미 3단계부터 야수; 독 아비: 침뱉이, 어미 3단계부터 안개두꺼비; 비행 유닛인 폭풍 아비는 어미 2단계부터: 3단계에 하늘날개). 어미 곁에 뿌리내리면 각자 둥지에서 자기 계통의 알을 수정시킵니다. 뿌리내린 생물이 새 브루드의 건물입니다: 갑옷, 땅을 차지하는 자리, 집결지가 있으며 공격하지 않습니다. 뿌리 뽑기로 일으킵니다. 어미를 뿌리내린 채 성장시키면 알이 늘고 산란이 빨라집니다. 어미 2단계부터 어린 전사는 어린 아비인 도전자로 성숙합니다(카드의 성숙: 랩터는 폭군 도전자, 침뱉이는 독 도전자로). 쓰러진 자(수확)와 바친 생물(제물)은 사체가 되어 어미에게 갑니다.
+
+> YELLOW
+ko 노랑
+
+> HUGE HORNED TANK. CHARGES IN, KNOCKS ENEMIES BACK AND BATTERS DOWN WALLS AND GATES.
+ko 뿔 달린 거대한 탱커. 돌진하여 적을 밀쳐내고 벽과 목책문을 부숩니다.
+
+> HUGE HORNED TANK: CHARGES IN, KNOCKS ENEMIES BACK AND BATTERS DOWN WALLS AND GATES.
+ko 뿔 달린 거대한 탱커: 돌진하여 적을 밀쳐내고 벽과 목책문을 부숩니다.
+
+> TYRANNOSAUR
+ko 티라노사우루스
+
+> Venom Sire
+ko 독 아비
+
+> Storm Sire
+ko 폭풍 아비
+
+> Needs the Brood Mother at stage %d.
+ko 둥지어미 %d단계 필요.
+
+> Unlocks: %s.
+ko 해금: %s.
+
+> (a grub's BUILD)
+ko (유충의 건설)
+
+> A FATHER, open from the start: rooted on his nest beside the Brood Mother, he fertilises the eggs of his line (Spitters from the start, Mist Toads from her stage 3). Uprooted he walks and SPITS venom from afar (on flyers too), a strong Spitter of his own. Only one at a time.
+ko 처음부터 열려 있는 아비입니다. 둥지어미 곁의 둥지에 뿌리내리면 자기 계통의 알(처음부터 침뱉이, 어미 3단계부터 안개두꺼비)을 수정시킵니다. 뿌리 뽑히면 걸어 다니며 멀리서 독을 뱉습니다(비행 유닛에게도). 그 자체로 강한 침뱉이입니다. 한 번에 하나만 둘 수 있습니다.
+
+> A FLYING FATHER, unlocked when the Brood Mother reaches stage 2. Uprooted he flies and DIVES to bite, on the ground and in the air. ROOT: he lands on a nest beside her and fertilises the eggs of his line (Hatchlings, from her stage 2; they MATURE into Storm Challengers at her stage 3); landed he is a ground creature anything can hit. Only one at a time.
+ko 날아다니는 아비로, 둥지어미가 2단계가 되면 해금됩니다. 뿌리 뽑히면 날아다니며 급강하해 물어뜯습니다(지상과 공중 모두). 뿌리내리기: 어미 곁의 둥지에 내려앉아 자기 계통의 알(어미 2단계부터 새끼 와이번; 어미 3단계에 폭풍 도전자로 성숙)을 수정시킵니다. 내려앉으면 누구나 공격할 수 있는 지상 생물이 됩니다. 한 번에 하나만 둘 수 있습니다.
+
+> Tyrant Challenger
+ko 폭군 도전자
+
+> Venom Challenger
+ko 독 도전자
+
+> MATURE
+ko 성숙
+
+> Mature
+ko 성숙
+
+> VENOM
+ko 독
+
+> A Raptor grown into a young Tyrant Sire: a medium all-round biter, tougher than a Raptor, lighter and faster than a Brute. Never laid: a Raptor MATURES into it (the Brood Mother at stage 2).
+ko 랩터가 자라 어린 폭군 아비가 된 것: 무엇이든 무는 중형 근접 생물로, 랩터보다 튼튼하고 야수보다 가볍고 빠릅니다. 알로 낳지 않으며, 랩터가 성숙해 됩니다(둥지어미 2단계).
+
+> A Spitter grown into a young Venom Sire: a heavier venom glob than a Spitter's, as far, that strips armour and splashes a little round its target; it reaches flyers too. Tougher and slower than a Spitter. Never laid: a Spitter MATURES into it (the Brood Mother at stage 2).
+ko 침뱉이가 자라 어린 독 아비가 된 것: 침뱉이보다 무거운 독 덩이를 같은 거리로 뱉어 갑옷을 벗기고 대상 주위에 조금 튀깁니다. 비행 유닛도 맞힙니다. 침뱉이보다 튼튼하고 느립니다. 알로 낳지 않으며, 침뱉이가 성숙해 됩니다(둥지어미 2단계).
+
+> A matured Raptor, a young Tyrant Sire: a medium all-round biter between the Raptor and the Brute.
+ko 성숙한 랩터, 어린 폭군 아비: 랩터와 야수 사이의 중형 근접 생물입니다.
+
+> A matured Spitter, a young Venom Sire: a heavier glob than a Spitter's, a little farther, with a small splash.
+ko 성숙한 침뱉이, 어린 독 아비: 침뱉이보다 무거운 덩이를 조금 더 멀리 뱉으며 약간 튀깁니다.
+
+> Each young unit selected grows into its mature form, one into one, as far as the food allows: it pays the mature form's price less its own share of its egg, moults %d s where it stands (it cannot move or fight), then it is the mature unit, its veterancy and wounds kept. Needs the Brood Mother at the mature form's stage.
+ko 선택한 어린 유닛이 먹이가 허락하는 만큼 하나씩 성숙형으로 자랍니다. 성숙형 가격에서 자기 알 몫을 뺀 만큼 내고, 그 자리에서 %d초 동안 탈피한 뒤(이동도 전투도 불가) 성숙한 유닛이 됩니다. 숙련도와 부상은 그대로입니다. 둥지어미가 성숙형의 단계여야 합니다.
+
+> %s into a %s: %s
+ko %s → %s: %s
+
+> They are all moulting.
+ko 모두 탈피 중입니다.
+
+> MOULTING into a %s: %d s left (it cannot move or fight).
+ko %s(으)로 탈피 중: %d초 남음 (이동도 전투도 할 수 없음).
+
+> Nothing to mature.
+ko 성숙시킬 것이 없습니다.
+
+> It has no mature form.
+ko 성숙형이 없습니다.
+
+> It is already moulting.
+ko 이미 탈피 중입니다.
+
+> It is held fast.
+ko 붙잡혀 있습니다.
+
+> Nothing selected can mature.
+ko 선택한 유닛 중 성숙할 수 있는 것이 없습니다.
+
+> A %s has matured.
+ko %s 성숙 완료.
+
+> (MATURE a %s)
+ko (%s 성숙)
+
+> Its venom strips 2 armour for %.1f s; ground units only.
+ko 독이 %.1f초 동안 갑옷을 2 벗깁니다. 지상 유닛만.
+
+> Its venom strips 2 armour for %.1f s.
+ko 독이 %.1f초 동안 갑옷을 2 벗깁니다.
+
+> Half the blow splashes on enemies within %.1f tiles of its target.
+ko 피해의 절반이 대상 주위 %.1f칸 안의 적에게 튑니다.
+
+> In the new Brood it grows into a %s (the Brood Mother at stage %d).
+ko 새 브루드에서는 %s(으)로 자랍니다 (둥지어미 %d단계).
+
+> Storm Challenger
+ko 폭풍 도전자

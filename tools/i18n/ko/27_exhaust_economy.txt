@@ -1,0 +1,118 @@
+# Korean for tools/i18n/27_exhaust_economy.txt (see docs/more_languages.md)
+
+> A spreading machine of gears. Every building sits in a ring of ground gears that must mesh with the Clocktower's: unlinked buildings stop. Winders wind the Cog Presses for COGS, the money, and the Mainspring for TENSION. Each Clocktower's brass and spring life run out in time. Supply cap 200.
+ko 퍼져 나가는 톱니 기계입니다. 모든 건물은 땅의 톱니바퀴 위에 서 있으며 시계탑의 톱니바퀴와 맞물려야 합니다. 연결되지 않은 건물은 멈춥니다. 태엽공이 톱니 압착기를 감아 돈인 톱니를, 주태엽을 감아 장력을 얻습니다. 시계탑마다 황동과 태엽 수명은 언젠가 바닥납니다. 보급 한도 200.
+
+> Presses COGS from its Clocktower's brass: nothing by itself, and every Winder winding it adds the same share (SMALL gear: up to 5 Winders; BIG gear: less per Winder but up to 8, and more in all from 6). It works at full speed when its gear ring meshes with the Clocktower's or a Mainspring's, less farther out. Spent brass pays nothing: expand to a new Clocktower. 2 per Clocktower. Must stay linked to the gear field.
+ko 시계탑의 황동으로 톱니를 찍어 냅니다. 혼자서는 아무것도 만들지 않으며, 감는 태엽공마다 같은 몫을 더합니다(작은 톱니바퀴: 태엽공 최대 5명; 큰 톱니바퀴: 1명당 적지만 최대 8명, 6명부터 총량이 더 많음). 톱니바퀴가 시계탑이나 주태엽의 톱니바퀴와 맞물리면 최고 속도로, 멀어질수록 느리게 작동합니다. 바닥난 황동은 아무것도 주지 않습니다: 새 시계탑으로 확장하세요. 시계탑당 2개. 톱니 연결망에 계속 연결되어 있어야 합니다.
+
+> FATIGUED
+ko 피로
+
+> Spring life %d / %d
+ko 태엽 수명 %d / %d
+
+> Spring life
+ko 태엽 수명
+
+> spring life
+ko 태엽 수명
+
+> The %s at your %s is spent: %s. Expand to fresh %s.
+ko %s(이)가 바닥났습니다(위치: %s): %s. 새로운 %s(으)로 확장하세요.
+
+> its presses yield nothing
+ko 압착기가 아무것도 만들지 않습니다
+
+> its crushers pay nothing
+ko 분쇄기가 아무것도 주지 않습니다
+
+> The spring life at your Clocktower is running low (%d%% left): plan a new Clocktower for fresh Tension.
+ko 시계탑의 태엽 수명이 얼마 남지 않았습니다(%d%% 남음). 새 장력을 위해 새 시계탑을 계획하세요.
+
+> Barren: its Town Hall's soil is spent, it grows nothing. Expand to fresh land.
+ko 불모: 시청의 지력이 바닥나 아무것도 자라지 않습니다. 새 땅으로 확장하세요.
+
+> Nobody works it: it grows nothing (+%d gold a harvest with a crew)
+ko 일하는 사람이 없어 아무것도 자라지 않습니다 (일꾼이 있으면 수확당 금 +%d)
+
+> Harvest in %ds · +%d gold
+ko %d초 후 수확 · 금 +%d
+
+> spent: its farms pay nothing
+ko 고갈: 농장이 아무것도 주지 않습니다
+
+> Brass: %d left%s · Spring life: %d left%s · allows 2 Cog Presses and 1 Mainspring nearby
+ko 황동: %d 남음%s · 태엽 수명: %d 남음%s · 주변에 톱니 압착기 2개와 주태엽 1개 허용
+
+> Spring life: %d left%s
+ko 태엽 수명: %d 남음%s
+
+> allows 2 Cog Presses and 1 Mainspring nearby
+ko 주변에 톱니 압착기 2개와 주태엽 1개 허용
+
+> (spent: its presses yield nothing; expand)
+ko (고갈: 압착기가 아무것도 만들지 않음. 확장하세요)
+
+> (spent: its Mainspring is FATIGUED; expand)
+ko (고갈: 주태엽이 피로 상태. 확장하세요)
+
+> brass spent: it presses nothing; expand to a new Clocktower
+ko 황동 고갈: 아무것도 찍어 내지 않습니다. 새 시계탑으로 확장하세요
+
+> x the brass (nothing once it is spent).
+ko x 황동 (다 쓰면 0).
+
+> Winders winding the Cog Press: it presses cogs from the Clocktower's brass, %.1f a second with all %d; with nobody on it, nothing, and each Winder adds the same share, about %.2f a second.
+ko 톱니 압착기를 감는 태엽공: 시계탑의 황동으로 톱니를 찍어 내며, %.1f/초(전원 %d명일 때)입니다. 아무도 없으면 0이고, 태엽공마다 같은 몫, 초당 약 %.2f씩 더합니다.
+
+> Labourers working the Farm. With all %d it ripens a %d-gold harvest every %d s; with nobody it grows nothing, and each farmer adds the same share: about %d gold a minute each. Harvests draw on the Town Hall's soil: once it is spent the Farm pays nothing.
+ko 농장에서 일하는 일꾼. 전원 %d명이면 금 %d의 수확물이 %d초마다 익습니다. 아무도 없으면 아무것도 자라지 않으며, 농부마다 같은 몫을 더합니다: 1명당 분당 금 약 %d. 수확은 시청의 지력을 끌어 쓰며, 지력이 바닥나면 농장은 아무것도 주지 않습니다.
+
+> Soil: each Town Hall's farmland holds 9,000 gold that its farms draw out harvest by harvest (shown as "Soil: %" on the hall and its farms). Spent soil turns the fields yellow-brown and they pay nothing (and a Farm with nobody working it grows nothing): expand, and a new Town Hall brings fresh land.
+ko 지력: 시청마다 농지에 금 9,000이 있으며 농장이 수확할 때마다 끌어 씁니다(시청과 농장에 "지력: %"로 표시). 지력이 바닥나면 밭이 누렇게 변하고 아무것도 주지 않습니다(일하는 사람이 없는 농장도 아무것도 자라지 않습니다). 확장하면 새 시청이 새 땅을 가져옵니다.
+
+> COGS AND TENSION: Winders wind the Cog Presses (2 per Clocktower) for COGS, the money: a press with nobody on it presses nothing, and each Winder adds the same share (up to 5 Winders, 7.2 cogs a second). They crank the Mainspring (1 per Clocktower) for TENSION, the second resource (up to 3 Winders, 2 a second). Winders also repair (repairs cost cogs) and go with the army.
+ko 톱니와 장력: 태엽공은 톱니 압착기(시계탑당 2개)를 감아 돈인 톱니를 얻습니다. 아무도 없는 압착기는 아무것도 찍어 내지 않으며, 태엽공마다 같은 몫을 더합니다(태엽공 최대 5명, 초당 톱니 7.2). 주태엽(시계탑당 1개)을 돌려 두 번째 자원인 장력을 얻습니다(태엽공 최대 3명, 초당 2). 태엽공은 수리도 하며(수리에 톱니 소모) 군대와 함께 다닙니다.
+
+> Winds TENSION, the Clockwork's second resource: nothing by itself, more for every Winder cranking it (SMALL gear: up to 3; BIG gear: up to 6, more in all at 5 or 6). It draws its Clocktower's SPRING LIFE (1,320 Tension): it winds less as that runs down, and spent, the spring is FATIGUED (it has taken a set) and winds at 5%: expand to a new Clocktower for full strength. 1 per Clocktower. Each Mainspring stores 200 Tension (big: 400): winding stops when you hold what your Mainsprings store. It also DRIVES the rings that mesh with it, like the Clocktower. Anything that costs Tension is made only where a Mainspring's ring meshes: the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters. Must stay linked to the gear field.
+ko 태엽의 두 번째 자원인 장력을 감습니다. 혼자서는 아무것도 만들지 않으며, 돌리는 태엽공마다 늘어납니다(작은 톱니바퀴: 최대 3명; 큰 톱니바퀴: 최대 6명, 5~6명일 때 총량이 더 많음). 시계탑의 태엽 수명(장력 1,320)을 끌어 쓰며, 그것이 줄수록 덜 감고, 바닥나면 태엽이 피로 상태(늘어져 굳음)가 되어 5%로 감깁니다: 새 시계탑으로 확장해야 제 힘을 냅니다. 시계탑당 1개. 주태엽마다 장력 200(큰 것은 400)을 저장하며, 저장량만큼 모이면 감기가 멈춥니다. 시계탑처럼 맞물린 톱니바퀴들을 구동합니다. 장력이 드는 것은 주태엽의 톱니바퀴와 맞물린 곳에서만 만들 수 있습니다: 탈진기, 태엽 새장, 중공방, 그리고 스프링병과 그물병을 위한 경공방. 톱니 연결망에 계속 연결되어 있어야 합니다.
+
+> The blueprint of the machine: builds Winders, takes in the cogs and unlocks the other buildings. Its gear ring is the biggest: every building must mesh with it, directly or through others, or it stops. Allows 2 Cog Presses and 1 Mainspring nearby. Its ground holds 9,000 raw brass for its presses (spent, they yield nothing) and 1,320 SPRING LIFE for its Mainspring (it winds less as that runs down, 5% once spent). A new Clocktower brings fresh brass and spring life and starts its own gear field.
+ko 기계의 설계도: 태엽공을 만들고, 톱니를 받아들이며, 다른 건물들을 해금합니다. 톱니바퀴가 가장 크며, 모든 건물은 직접 또는 다른 건물을 거쳐 이와 맞물려야 하고 그렇지 않으면 멈춥니다. 주변에 톱니 압착기 2개와 주태엽 1개를 허용합니다. 땅에 압착기용 원료 황동 9,000(바닥나면 아무것도 만들지 않음)과 주태엽용 태엽 수명 1,320(줄수록 덜 감고, 바닥나면 5%)이 있습니다. 새 시계탑은 새 황동과 태엽 수명을 가져오고 자체 톱니 연결망을 시작합니다.
+
+> Up to 6 labourers grind its Town Hall's saltpetre into black powder for the bank: it buys musketeers and wagons and pays for refilling soldiers' powder. It grinds less as that saltpetre runs down, and 15% once it is spent. Soldiers and wagons nearby refill here.
+ko 일꾼 최대 6명이 시청의 초석을 갈아 흑색 화약을 비축합니다. 화약은 머스킷병과 마차를 사고 병사의 화약 보충에 쓰입니다. 초석이 줄수록 덜 갈고, 바닥나면 15%로 갈립니다. 근처의 병사와 마차는 여기서 보충합니다.
+
+> Trains labourers. Right-click Labourers onto it to make them haulers: they lead horses to the Barracks and Foundry (with none free, a Foundry sends a gun crewman for its gun's horse) and carry powder kegs to the Wagons. Each Town Hall allows 2 Farms and 1 Powder Mill nearby. Its farmland holds a reserve of gold (once the farms have drawn it out they pay nothing) and its ground a reserve of saltpetre for the Mill (spent, the Mill grinds at 15%). Expand to fresh land.
+ko 일꾼을 훈련합니다. 일꾼을 이곳에 우클릭하면 말몰이꾼이 됩니다: 말을 병영과 주조소로 끌고 가고(한가한 말몰이꾼이 없으면 주조소가 포수를 보내 포의 말을 데려옵니다), 화약통을 마차로 나릅니다. 시청마다 주변에 농장 2개와 화약 방앗간 1개를 허용합니다. 농지에는 금이 비축되어 있고(농장이 다 끌어 쓰면 아무것도 주지 않음), 땅에는 방앗간용 초석이 비축되어 있습니다(바닥나면 방앗간은 15%로 갈림). 새 땅으로 확장하세요.
+
+> FATIGUED: the spring has taken a set (its Clocktower's spring life is spent): it winds at %d%%. A Mainspring by a new Clocktower winds at full strength.
+ko 피로: 태엽이 영구 변형되었습니다(시계탑의 태엽 수명이 다했습니다). 이제 %d%%로 감깁니다. 새 시계탑 곁의 주태엽은 최대 출력으로 감깁니다.
+
+> its Mill grinds at %d%%
+ko 방앗간 가동률 %d%%
+
+> The spring life at your Clocktower is spent: its Mainspring is FATIGUED (it has taken a set) and winds at %d%% from now on. A Mainspring by a new Clocktower winds at full strength.
+ko 시계탑의 태엽 수명이 다했습니다. 주태엽이 피로 상태가 되어(영구 변형) 이제부터 %d%%로 감깁니다. 새 시계탑 곁의 주태엽은 최대 출력으로 감깁니다.
+
+> spent: the Mill grinds at %d%%
+ko 고갈: 방앗간 가동률 %d%%
+
+> saltpetre spent: it grinds at %d%%; expand to a new Town Hall
+ko 초석 고갈: 가동률 %d%%. 새 시청으로 확장하세요
+
+> Labourers grinding the Town Hall's saltpetre into black powder, about %d powder a minute each (%d with all %d). Powder buys Musketeers and Powder Wagons and refills your soldiers' shots. It grinds less as the saltpetre runs down, and %d%% of that once it is spent.
+ko 일꾼들이 시청의 초석을 갈아 흑색 화약을 만듭니다. 1인당 분당 약 %d 화약입니다(합계 %d, 정원 %d명 모두일 때). 화약으로 머스킷병과 화약 마차를 사고 병사들의 탄약을 채웁니다. 초석이 줄어들수록 덜 갈리며, 고갈되면 그 %d%%만 나옵니다.
+
+> Winders cranking the Mainspring: it winds Tension from its Clocktower's spring life, %.1f a second with all %d; with nobody on it, nothing, and each Winder adds the same share, about %.2f a second. Winding stops when you hold what your Mainsprings store. It winds less as the spring life runs down; once it is spent the spring is FATIGUED (it has taken a set) and winds at %d%%.
+ko 태엽공들이 주태엽을 돌립니다. 시계탑의 태엽 수명에서 장력을 감으며, 초당 %.1f입니다(정원 %d명 모두일 때). 아무도 없으면 0이고, 태엽공마다 같은 몫인 초당 약 %.2f씩 더합니다. 주태엽 저장량이 가득 차면 감기가 멈춥니다. 태엽 수명이 줄어들수록 덜 감기며, 다하면 태엽이 피로 상태가 되어(영구 변형) %d%%로 감깁니다.
+
+> Saltpetre: each Town Hall's ground also holds 1,320 powder's worth of saltpetre for its Mill, about 11 minutes of a fully worked Mill (about 120 powder a minute; "saltpetre %" on the Mill and the hall). The Mill grinds less as it runs down, and 15% once it is spent (it never stops while worked: you can always shoot). A new Town Hall brings fresh saltpetre: build a Mill there for full strength.
+ko 초석: 각 시청의 땅에는 방앗간용 초석이 화약 1,320만큼 있습니다. 일꾼이 가득 찬 방앗간으로 약 11분 분량입니다(분당 화약 약 120, 방앗간과 시청에 "초석 %" 표시). 초석이 줄어들수록 덜 갈리며, 고갈되면 15%로 떨어집니다(일꾼이 있으면 멈추지 않으므로 언제나 사격할 수 있습니다). 새 시청에는 새 초석이 있으니, 거기에 방앗간을 지어 최대 출력을 내세요.
+
+> Brass and spring life: each Clocktower's ground holds 9,000 raw brass for its presses (about 10 minutes of two full presses; "Brass %" on the presses) and 1,320 SPRING LIFE for its Mainspring (about 11 minutes of a full Mainspring; "Spring life %"). Spent brass pays nothing. The Mainspring winds less as its spring life runs down; spent, it is FATIGUED (the spring has taken a set: it winds at 5%, still drives its rings and stores Tension). A new Clocktower brings fresh brass and spring life: expand.
+ko 황동과 태엽 수명: 각 시계탑의 땅에는 압착기용 원료 황동 9,000(가득 찬 압착기 두 대로 약 10분, 압착기에 "황동 %" 표시)과 주태엽용 태엽 수명 1,320(가득 찬 주태엽으로 약 11분, "태엽 수명 %" 표시)이 있습니다. 고갈된 황동은 아무것도 주지 않습니다. 태엽 수명이 줄어들수록 주태엽은 덜 감기며, 다하면 피로 상태가 됩니다(태엽이 영구 변형되어 5%로 감기지만, 여전히 고리를 돌리고 장력을 저장합니다). 새 시계탑에는 새 황동과 태엽 수명이 있으니 확장하세요.
+
+> Efficiency: over each of your economy buildings a small bar shows how well it's working right now, as a %: its workers against its full crew, times what's left of its base's reserve (soil, saltpetre, brass or spring life: 100% fresh; spent soil and brass pay nothing, spent saltpetre 15% and spring life 5%). Green is 80% or more, then yellow, then red. Select the building to see the breakdown.
+ko 효율: 각 경제 건물 위의 작은 막대가 지금 얼마나 잘 돌아가는지 %로 보여 줍니다. 정원 대비 일꾼 수에 기지 매장량(지력, 초석, 황동, 태엽 수명: 처음엔 100%, 고갈된 지력과 황동은 0, 고갈된 초석은 15%, 태엽 수명은 5%)의 남은 비율을 곱한 값입니다. 80% 이상은 초록, 그다음 노랑, 그다음 빨강입니다. 건물을 선택하면 세부 내역을 볼 수 있습니다.

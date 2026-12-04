@@ -1,0 +1,328 @@
+# Korean for tools/i18n/campaign/a02_furth.txt (see docs/more_languages.md)
+
+> The Fürth Line
+ko 퓌르트 방어선
+
+> Fürth, March 2768. Three months after Nuremberg fell, the machine comes out of its gates. The guild in exile holds the line beside the Crown's army, and swears every machine it builds has a stop-work.
+ko 퓌르트, 2768년 3월. 뉘른베르크가 함락된 지 석 달 뒤, 기계가 성문 밖으로 나옵니다. 망명한 길드는 왕관의 군대와 나란히 방어선을 지키며, 자신들이 만드는 모든 기계에 정지 장치가 있다고 맹세합니다.
+
+> The Guild in Exile
+ko 망명 길드
+
+> Meister Hollweg's guild, rebuilt at Fürth with what it saved, beside the Crown's Franconian army.
+ko 홀베크 장인의 길드. 건져 낸 것으로 퓌르트에서 재건했으며, 왕관의 프랑켄군 곁에 있습니다.
+
+> Nuremberg's new masters. They tick off the beat and they want Fürth.
+ko 뉘른베르크의 새 주인. 박자를 어긋나게 째깍거리며 퓌르트를 노립니다.
+
+> Fit the stop-work: Meister Hollweg stays by the Honest One for 25 seconds.
+ko 정지 장치 장착: 홀베크 장인이 정직한 자 곁에 25초 동안 머무릅니다.
+
+> Build a Light Works by the Honest One.
+ko 정직한 자 옆에 경공방을 건설하십시오.
+
+> The Honest One must stand.
+ko 정직한 자가 무너져서는 안 됩니다.
+
+> Hold the earthworks: {sorties} of 3 sorties beaten back.
+ko 토루 사수: 출격 {sorties}/3회 격퇴.
+
+> Burn the machine's seed at the Rednitz mill.
+ko 레드니츠 방앗간의 기계 씨앗을 불태우십시오.
+
+> Fürth's line is finished in {clock:line}.
+ko 퓌르트 방어선 완공까지 {clock:line}.
+
+> Burn the Honest One or kill Meister Hollweg before the line is finished.
+ko 방어선이 완공되기 전에 정직한 자를 불태우거나 홀베크 장인을 죽이십시오.
+
+> Keep the seed at the Rednitz mill: your ground half way to Fürth.
+ko 레드니츠 방앗간의 씨앗을 지키십시오. 퓌르트로 가는 길 중간에 있는 당신의 땅입니다.
+
+> The Machine kept Nuremberg through the winter. In March it came out of the gates.
+ko 기계는 겨우내 뉘른베르크를 차지했습니다. 3월, 그것이 성문 밖으로 나왔습니다.
+
+> The guild had gone three miles, to Fürth. The Crown gave it a field and a barn.
+ko 길드는 3마일 떨어진 퓌르트로 옮겨 갔습니다. 왕관은 길드에게 밭과 헛간을 내주었습니다.
+
+> We raised a new tower in the barn's yard. The men called it the Honest One.
+ko 우리는 헛간 마당에 새 탑을 세웠습니다. 사람들은 그것을 정직한 자라고 불렀습니다.
+
+> Every wheel in it was cut by a hand I knew, and every machine it made would carry a stop-work. I gave my word on that.
+ko 그 안의 모든 바퀴는 제가 아는 손으로 깎았고, 그것이 만드는 모든 기계에는 정지 장치가 달릴 터였습니다. 저는 그렇게 약속했습니다.
+
+> The Machine has no voice and kept no account. We know that spring by what it did.
+ko 기계는 목소리도 없고 기록도 남기지 않았습니다. 그 봄의 일은 기계가 한 짓으로만 알 수 있습니다.
+
+> In March it came out of Nuremberg's gates, west along the river, toward the guild that made it.
+ko 3월, 그것은 뉘른베르크의 성문을 나와 강을 따라 서쪽으로, 자신을 만든 길드를 향해 갔습니다.
+
+> Before anything else, the stop-work. Bring me to the tower.
+ko 무엇보다 먼저 정지 장치요. 나를 탑으로 데려가시오.
+
+> My men are digging, Meister. Your machines stay on your side of the ditch.
+ko 내 병사들이 땅을 파고 있소, 장인. 당신 기계들은 해자 당신 쪽에 두시오.
+
+> Keep me by the Honest One until the stop-work is fitted. Then a Light Works for the soldiers.
+ko 정지 장치가 장착될 때까지 나를 정직한 자 곁에 두시오. 그다음 병사들을 위한 경공방이오.
+
+> The Crown has read Father Ferrer's letter, Meister. Nothing is built here until I see that stop-work.
+ko 왕관은 페레르 신부의 편지를 읽었소, 장인. 그 정지 장치를 내 눈으로 보기 전까지 여기선 아무것도 지을 수 없소.
+
+> Then watch closely. You will see it fitted.
+ko 그럼 잘 지켜보시오. 장착되는 걸 보게 될 것이오.
+
+> They say you rang the bells, Meister. Half my regiment owes you its family. Build what you need.
+ko 당신이 종을 울렸다고 들었소, 장인. 내 연대의 절반이 당신 덕에 가족을 건졌소. 필요한 걸 지으시오.
+
+> I kept the log all winter, Meister. It is quieter in Nuremberg than it should be.
+ko 겨우내 기록을 했습니다, 장인님. 뉘른베르크가 있어야 할 것보다 더 조용합니다.
+
+> The line is dug from the woods to the Rednitz. Two gates. Nothing else gets through.
+ko 방어선은 숲에서 레드니츠강까지 파 두었소. 문은 둘. 그 밖에는 아무것도 통과하지 못하오.
+
+> There. A stop-work on the Honest One, and on everything it makes. It will stop when we say.
+ko 됐소. 정직한 자에도, 그것이 만드는 모든 것에도 정지 장치가 있소. 우리가 말하면 멈출 것이오.
+
+> It keeps the beat, Meister. On the beat, every tooth.
+ko 박자를 지킵니다, 장인님. 톱니 하나하나가 박자에 맞습니다.
+
+> Seen and noted. You may build your works.
+ko 확인하고 기록했소. 공방을 지어도 좋소.
+
+> Riders from the river. The gates of Nuremberg are open.
+ko 강에서 기수들이 옵니다. 뉘른베르크의 성문이 열렸습니다.
+
+> It is coming to us. Man the earthworks.
+ko 우리에게 오고 있소. 토루에 배치하시오.
+
+> A lamp in a window in Nuremberg, three times: the loyal quarter's signal.
+ko 뉘른베르크의 한 창문에서 등불이 세 번 깜빡입니다. 충성파 구역의 신호입니다.
+
+> Our people inside. They are telling us where it gathers.
+ko 안에 있는 우리 사람들이오. 그것이 어디에 모이는지 알려 주고 있소.
+
+> Listen. Off the beat, south of the river. They are coming by the meadows.
+ko 들어 보시오. 박자가 어긋났소, 강 남쪽이오. 풀밭으로 오고 있소.
+
+> Again. North this time, on the road.
+ko 또요. 이번엔 북쪽, 길 위입니다.
+
+> No, the road is silent. We cut its links last winter. The meadows again.
+ko 아니오, 길은 조용하오. 지난겨울 우리가 연결을 끊었소. 다시 풀밭이오.
+
+> More of them. Many more.
+ko 더 옵니다. 훨씬 더 많이.
+
+> On the meadows! Hold the gate!
+ko 풀밭이다! 문을 지켜라!
+
+> The road! They are on the road!
+ko 길이다! 놈들이 길 위에 있다!
+
+> The meadows again. They know only the one way.
+ko 또 풀밭이오. 놈들은 길을 하나밖에 모르오.
+
+> Everything it has. Hold, Franconians!
+ko 가진 걸 전부 쏟아붓는다. 버텨라, 프랑켄 병사들이여!
+
+> Beaten back. It will try again.
+ko 격퇴했소. 다시 올 것이오.
+
+> They run down off their ground. The line is far enough.
+ko 놈들은 자기 땅을 벗어나면 태엽이 풀리오. 방어선은 충분히 멀리 있소.
+
+> The Rednitz mill, Meister. There is a tower turning there.
+ko 레드니츠 방앗간입니다, 장인님. 거기서 탑 하나가 돌고 있습니다.
+
+> A seed, half way to us. Burn it before it grows.
+ko 씨앗이오, 우리에게 오는 길 중간에 있소. 자라기 전에 불태우시오.
+
+> My reserve goes with you. Burn it and the line holds.
+ko 내 예비대가 함께 가겠소. 그걸 불태우면 방어선은 버틸 것이오.
+
+> I have my drawings. Open the Heavy Works: we will build a Pendulum.
+ko 내 도면이 있소. 중공방을 여시오. 진자를 만들 것이오.
+
+> The Heavy Works must stand by a Mainspring, Meister.
+ko 중공방은 주태엽 옆에 있어야 합니다, 장인님.
+
+> No drawings, so no Pendulum. But the families I brought out lend us their hands: four more Winders.
+ko 도면이 없으니 진자도 없소. 하지만 내가 데리고 나온 가족들이 손을 빌려주오. 태엽공 넷이 더 생겼소.
+
+> The mill is burning. The line holds.
+ko 방앗간이 불타고 있소. 방어선은 버티오.
+
+> Safe this time.
+ko 이번엔 무사하오.
+
+> Meister, you are hurt. Stay behind the earthworks.
+ko 장인님, 다치셨습니다. 토루 뒤에 계십시오.
+
+> Jakob. Not twice.
+ko 야코프. 두 번은 안 된다.
+
+> Tick. Tock. West along the river. The tower at Fürth ticks on the beat. Stop it.
+ko 째깍. 째깍. 강을 따라 서쪽으로. 퓌르트의 탑이 박자에 맞춰 째깍거린다. 멈춰라.
+
+> Your seeds by the gates send constructs and cogs while they stand. Off your ground your constructs run down.
+ko 성문 옆의 씨앗들은 서 있는 동안 구조물과 톱니를 보냅니다. 당신의 땅을 벗어나면 구조물의 태엽이 풀립니다.
+
+> A seed at the Rednitz mill. New ground, half way to Fürth.
+ko 레드니츠 방앗간의 씨앗. 퓌르트로 가는 길 중간의 새 땅입니다.
+
+> The mill seed is burnt.
+ko 방앗간 씨앗이 불탔습니다.
+
+> Two minutes. The line is almost closed.
+ko 2분. 방어선이 거의 닫혔습니다.
+
+> The machine went back behind its walls. The line held all that spring.
+ko 기계는 성벽 뒤로 물러났습니다. 방어선은 그 봄 내내 버텼습니다.
+
+> The colonel kept most of his men. He let the guild build inside his line after that.
+ko 대령은 병사 대부분을 지켰습니다. 그 뒤로 그는 길드가 자기 방어선 안에서 짓는 것을 허락했습니다.
+
+> The colonel buried many of his men by the Rednitz. He did not forgive us that.
+ko 대령은 레드니츠 강가에 많은 병사를 묻었습니다. 그는 그 일로 우리를 용서하지 않았습니다.
+
+> Jakob kept his log of the ticking. He wrote down every beat.
+ko 야코프는 째깍 소리의 기록을 계속 남겼습니다. 박자 하나하나를 적었지요.
+
+> Every machine we built at Fürth had its stop-work. I would swear to it still, before God.
+ko 퓌르트에서 우리가 만든 모든 기계에는 정지 장치가 있었습니다. 지금도 하느님 앞에서 맹세할 수 있습니다.
+
+> He believes it. I have never taken him for a liar.
+ko 그는 그렇게 믿고 있소. 나는 그를 거짓말쟁이로 여긴 적이 없소.
+
+> A stop-work is a wheel like any other. A wheel can be taken out.
+ko 정지 장치도 다른 것과 같은 바퀴일 뿐이오. 바퀴는 빼낼 수 있소.
+
+> That is not how it went. The line held at Fürth.
+ko 그렇게 되지 않았소. 퓌르트의 방어선은 버텼소.
+
+> If the line had broken, the Machine would have had the Regnitz by midsummer.
+ko 방어선이 무너졌다면 기계는 한여름까지 레그니츠강을 차지했을 것이오.
+
+> Fürth, March 2768. The guild in exile, in a barn.
+ko 퓌르트, 2768년 3월. 헛간에 자리 잡은 망명 길드.
+
+> The Honest One, and its stop-work.
+ko 정직한 자와 그 정지 장치.
+
+> The sortie across the water meadows.
+ko 습지 풀밭을 가로지르는 출격.
+
+> The Rednitz mill.
+ko 레드니츠 방앗간.
+
+> The line holds.
+ko 방어선이 버티다.
+
+> Colonel von Rauch
+ko 폰 라우흐 대령
+
+> The Commissary
+ko 감독관
+
+> Fürth
+ko 퓌르트
+
+> Fürth, March 2768. The guild in exile has raised its new Clocktower, the Honest One, beside the Crown's Franconian army.
+ko 퓌르트, 2768년 3월. 망명 길드가 왕관의 프랑켄군 곁에 새 시계탑, 정직한 자를 세웠습니다.
+
+> Fit the stop-work, build your works, hold the earthworks when the machine comes out of Nuremberg.
+ko 정지 장치를 장착하고, 공방을 짓고, 기계가 뉘른베르크에서 나오면 토루를 지키십시오.
+
+> Meister Hollweg must live. The Honest One must stand.
+ko 홀베크 장인은 살아야 합니다. 정직한 자는 무너져서는 안 됩니다.
+
+> Fürth, March 2768. You are the Machine. Nuremberg is yours; the guild that made you is three miles west.
+ko 퓌르트, 2768년 3월. 당신은 기계입니다. 뉘른베르크는 당신의 것이고, 당신을 만든 길드는 3마일 서쪽에 있습니다.
+
+> Burn the Honest One or kill Meister Hollweg before the Crown finishes its line.
+ko 왕관이 방어선을 완공하기 전에 정직한 자를 불태우거나 홀베크 장인을 죽이십시오.
+
+> The line holds
+ko 방어선이 버팁니다
+
+> The Rednitz mill burned and the machine went back behind Nuremberg's walls. Fürth stands.
+ko 레드니츠 방앗간이 불타고 기계는 뉘른베르크의 성벽 뒤로 물러났습니다. 퓌르트는 건재합니다.
+
+> The Franconian army kept its strength: {army} men on the line.
+ko 프랑켄군은 전력을 지켰습니다: 방어선에 {army}명.
+
+> The Franconian army is thin: {army} men on the line.
+ko 프랑켄군이 약해졌습니다: 방어선에 {army}명.
+
+> Jakob is not with the guild.
+ko 야코프는 길드와 함께 있지 않습니다.
+
+> Fürth burns
+ko 퓌르트가 불탑니다
+
+> The guild's tower is down. The Machine has the Pegnitz from Nuremberg to the Regnitz.
+ko 길드의 탑이 무너졌습니다. 기계가 뉘른베르크에서 레그니츠강까지 페그니츠강을 차지했습니다.
+
+> The Guild in Exile at Fürth
+ko 퓌르트의 망명 길드
+
+> Nuremberg is the machine's. The guild works in a barn at Fürth, three miles west, beside the Crown's army.
+ko 뉘른베르크는 기계의 것입니다. 길드는 3마일 서쪽 퓌르트의 헛간에서 왕관의 군대 곁에서 일합니다.
+
+> The guild's barn workshop at Fürth: the brass map saved from Nuremberg on a trestle, the red towers of the lost city through the door.
+ko 퓌르트에 있는 길드의 헛간 작업장. 뉘른베르크에서 건져 낸 황동 지도가 받침대 위에 있고, 문 너머로 잃어버린 도시의 붉은 탑들이 보입니다.
+
+> A barn, a forge and the Crown's goodwill. It is more than we had in December.
+ko 헛간 하나, 대장간 하나, 그리고 왕관의 호의. 12월에 가졌던 것보다는 많소.
+
+> The new tower will have a stop-work. Every wheel of it. I will fit it with my own hands.
+ko 새 탑에는 정지 장치가 달릴 것이오. 바퀴 하나하나에. 내 손으로 직접 달겠소.
+
+> The line held. The machine went back behind its walls.
+ko 방어선은 버텼소. 기계는 성벽 뒤로 물러났소.
+
+> The commissary writes his reports. Let him. Our machines are honest.
+ko 감독관은 보고서를 쓰오. 쓰라고 하시오. 우리 기계는 정직하오.
+
+> The guild's travelling clock, carried out of Nuremberg on the last cart. It keeps the old city's time, and nobody resets it.
+ko 마지막 수레에 실려 뉘른베르크를 빠져나온 길드의 여행용 시계. 옛 도시의 시간을 가리키며, 아무도 다시 맞추지 않습니다.
+
+> A new labouring automaton on the trestle. A small brass plate on its back reads STOP-WORK FITTED.
+ko 받침대 위의 새 노동 자동인형. 등에 붙은 작은 황동판에 '정지 장치 장착됨'이라고 적혀 있습니다.
+
+> Off the Honest One's ground our soldiers run down, as theirs do. Send Winders with them to the earthworks.
+ko 정직한 자의 땅을 벗어나면 우리 병사들도 저쪽처럼 태엽이 풀리오. 토루로 갈 때 태엽공을 함께 보내시오.
+
+> The mill is sending a second wave. Burn it, Meister, before there is a third.
+ko 방앗간에서 두 번째 공격대가 나옵니다. 세 번째가 오기 전에 불태우십시오, 장인님.
+
+> The mill seed has grown a Pendulum. Its blades bite through walls.
+ko 방앗간 씨앗이 진자를 키워 냈습니다. 그 칼날은 벽도 뚫습니다.
+
+> Your master is hurt, guild! Get soldiers round him.
+ko 길드여, 너희 장인이 다쳤다! 병사들을 그 주위로 보내라.
+
+> NEW: THE SPRINGER. Built at the Light Works once an Escapement ticks: it leaps over the line onto what stands behind it.
+ko 신규: 스프링병. 탈진기가 돌아가면 경공방에서 만듭니다. 전열을 뛰어넘어 그 뒤에 있는 것을 덮칩니다.
+
+> NEW: THE NETTER. Also from the Light Works with an Escapement: its chain and net hold a man fast while the others strike.
+ko 신규: 그물병. 역시 탈진기가 있으면 경공방에서 만듭니다. 사슬과 그물로 적을 붙잡아 두는 동안 다른 병사들이 공격합니다.
+
+> The commissary forbids it until the stop-work is fitted.
+ko 정지 장치가 장착될 때까지 감독관이 이를 금지합니다.
+
+> The machine went back behind Nuremberg's walls. Fürth stands.
+ko 기계는 뉘른베르크의 성벽 뒤로 물러났습니다. 퓌르트는 건재합니다.
+
+> The Rednitz mill burned.
+ko 레드니츠 방앗간이 불탔습니다.
+
+> Fürth's line was finished before the machine broke through.
+ko 기계가 돌파하기 전에 퓌르트 방어선이 완공되었습니다.
+
+> The Machine has the Pegnitz from Nuremberg to the Regnitz.
+ko 기계가 뉘른베르크에서 레그니츠강까지 페그니츠강을 차지했습니다.
+
+> The guild's tower is down.
+ko 길드의 탑이 무너졌습니다.

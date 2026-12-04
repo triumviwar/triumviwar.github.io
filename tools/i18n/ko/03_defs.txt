@@ -1,0 +1,652 @@
+# Korean for tools/i18n/03_defs.txt (see docs/more_languages.md)
+
+> Labourer
+ko 일꾼
+
+> Builds and repairs (buildings and the guns and wagons), and works the Farms and the Powder Mills. Right-clicked onto a Town Hall he becomes a hauler: he leads horses to the Barracks and Foundry (with none free, a Foundry sends a gun crewman for its gun's horse) and carries powder kegs to the Wagons. MOUNT a horse and he rides as a Messenger. Weak in a fight.
+ko 건물과 대포, 마차를 짓고 수리하며 농장과 화약 방앗간에서 일합니다. 시청에 오른쪽 클릭하면 말몰이꾼이 됩니다: 병영과 주조소로 말을 데려가고(남는 말몰이꾼이 없으면 주조소가 포수를 보내 대포의 말을 데려옵니다) 화약통을 마차로 나릅니다. 말에 올라타면(MOUNT) 전령으로 달립니다. 전투에는 약합니다.
+
+> Musketeer
+ko 머스킷병
+
+> Light line infantry: fires at range and, by itself, stabs with the bayonet when the enemy closes in (or when its 10 shots run dry, 20 with the Shot Pouch; it refills near a Mill, Barracks, Town Hall or Powder Wagon, 1 powder a shot). Long reload. Powder buys his shots: with 10 powder in the bank he comes out with all 10, with less fewer, with none (or ARM WITH POWDER off) he comes out with the bayonet only. The Armoury researches Armour (he becomes a Guardsman), better locks, the socket bayonet and the shot pouch for him. MOUNT a horse and he rides as a Dragoon.
+ko 경전열 보병: 원거리에서 사격하며, 적이 다가오면(또는 탄약 10발이 떨어지면, 탄약 주머니로는 20발) 스스로 총검으로 찌릅니다. 방앗간, 병영, 시청 또는 화약 마차 근처에서 탄약을 보충합니다(1발에 화약 1). 재장전이 깁니다. 화약으로 탄약을 삽니다: 비축 화약이 10이면 10발을 모두 갖고 나오고, 적으면 그만큼 적게, 없으면(또는 화약 지급을 끄면) 총검만 들고 나옵니다. 병기고에서 갑옷(근위병이 됨), 더 나은 격발 장치, 소켓 총검, 탄약 주머니를 연구합니다. 말에 올라타면(MOUNT) 용기병으로 달립니다.
+
+> Field Cannon
+ko 야포
+
+> Artillery. Limbered, the horse tows it; unlimber (2.5 s) to fire. Round shot reaches further than it can see: other units must spot for it. Canister also hits flyers. Carries 8 shots; refills near a Mill, Barracks, Town Hall or Powder Wagon.
+ko 포병. 포 견인 상태에서는 말이 끌고, 사격하려면 포를 거치합니다(2.5초). 구형탄은 시야보다 멀리 닿으므로 다른 유닛이 관측해 줘야 합니다. 산탄은 비행 유닛도 맞힙니다. 8발을 싣고 다니며 방앗간, 병영, 시청 또는 화약 마차 근처에서 보충합니다.
+
+> Mortar
+ko 박격포
+
+> Siege mortar. Packed it rolls; DEPLOY it (3 s) to fire. It lobs a shell high over men and walls (5 to 11 tiles away) that bursts where it lands: 30 damage over a wide area, friends too. Can't hit flyers. Carries 6 shells; refills near a Mill, Barracks, Town Hall or Powder Wagon.
+ko 공성 박격포. 접힌 상태로 굴러가며, 사격하려면 전개합니다(DEPLOY, 3초). 병사와 성벽 너머로 유탄을 높이 쏘아 올려(5~11칸 거리) 떨어진 곳에서 터뜨립니다: 넓은 범위에 30 피해, 아군도 맞습니다. 비행 유닛은 맞히지 못합니다. 유탄 6발을 싣고 다니며 방앗간, 병영, 시청 또는 화약 마차 근처에서 보충합니다.
+
+> Powder Wagon
+ko 화약 마차
+
+> Carries 120 shots of powder for the army: musketeers and cannons within 3 tiles refill from it. Fills up near a Mill, Barracks or Town Hall (1 powder a shot); SUPPLY (on from the start; G turns it off) has your Town Hall's haulers bring kegs from the Powder Mill when it's out in the field (assign Labourers to the Town Hall; nobody is taken off a farm or mill). No weapon, and when it's destroyed it blows up (more powder, bigger blast; friends too): guard it.
+ko 군대를 위해 120발 분량의 화약을 싣고 다닙니다: 3칸 안의 머스킷병과 대포가 여기서 보충합니다. 방앗간, 병영 또는 시청 근처에서 채워집니다(1발에 화약 1). 보급(처음부터 켜짐, G로 끔)을 켜 두면 마차가 야전에 나가 있을 때 시청의 말몰이꾼이 화약 방앗간에서 화약통을 가져옵니다(시청에 일꾼을 배치하세요. 농장이나 방앗간의 일꾼은 빼 가지 않습니다). 무기가 없고, 파괴되면 폭발합니다(화약이 많을수록 폭발이 크며 아군도 맞습니다): 잘 지키세요.
+
+> Horseman
+ko 기병
+
+> Horse
+ko 말
+
+> Bought at a Horse Breeder (40 gold). Lead it by the reins (LEAD), ride it (MOUNT), harness it to a gun or wagon, or bring it to a Barracks or Foundry for cavalry and guns. Left alone with an enemy man beside it, it's stolen.
+ko 말 사육장에서 삽니다(금 40). 고삐를 잡고 끌거나(LEAD), 올라타거나(MOUNT), 대포나 마차에 매거나, 병영이나 주조소로 데려가 기병과 대포를 만듭니다. 홀로 남은 말 옆에 적 병사가 있으면 도둑맞습니다.
+
+> Messenger
+ko 전령
+
+> A Labourer on a horse: the fastest thing on the ground, unarmed, a scout. He can still lead horses. DISMOUNT to work again.
+ko 말을 탄 일꾼: 지상에서 가장 빠르고, 무장하지 않은 정찰병입니다. 여전히 말을 끌 수 있습니다. 다시 일하려면 말에서 내리세요(DISMOUNT).
+
+> Dragoon
+ko 용기병
+
+> A Musketeer on a horse: rides fast but can't fight in the saddle. Trained at the Barracks with his horse in one click, for the Musketeer's price (a free horse at a breeder, else the breeder trains one: 40 more); he comes out on foot and rides off on it. Told to attack, he dismounts (0.8 s), fires as a Musketeer (reloading a third slower), and remounts by himself to move on. His reload waits while he rides.
+ko 말을 탄 머스킷병: 빠르게 달리지만 말 위에서는 싸우지 못합니다. 병영에서 클릭 한 번으로 말과 함께 머스킷병 가격에 훈련합니다(사육장에 남는 말이 있으면 그 말을, 없으면 사육장이 한 마리를 키웁니다: 40 추가). 걸어서 나와 그 말을 타고 떠납니다. 공격 명령을 받으면 말에서 내려(0.8초) 머스킷병처럼 사격하고(재장전은 3분의 1 느림), 이동할 때는 스스로 다시 말에 오릅니다. 말을 타는 동안에는 재장전이 멈춥니다.
+
+> Officer
+ko 장교
+
+> A Horseman on foot: his flintlock pistol (one shot, 30 damage, a little over half a musket's reach) and the same sabre as in the saddle up close (about a plain bayonet's match). On foot he reloads the pistol by himself (4 s, a charge of his powder: his charges refill like a Musketeer's, 1 powder each). Needs no Horse Breeder: without a horse he walks. Powder buys his pistol (5 powder: the loaded shot and 4 charges); with none he comes out with the sabre only. MOUNT a horse and he rides as a Horseman.
+ko 말에서 내린 기병: 수발 권총(한 발, 30 피해, 머스킷 사거리의 절반을 조금 넘음)을 쓰고, 근접에서는 말 위에서와 같은 기병도를 씁니다(일반 총검과 비슷한 수준). 걸어서는 권총을 스스로 재장전합니다(4초, 화약 한 번 분량: 머스킷병처럼 보충하며 한 번에 화약 1). 말 사육장이 필요 없습니다: 말이 없으면 걸어 다닙니다. 화약으로 권총을 삽니다(화약 5: 장전된 한 발과 4회분). 화약이 없으면 기병도만 들고 나옵니다. 말에 올라타면(MOUNT) 기병으로 달립니다.
+
+> Observation Balloon
+ko 관측 기구
+
+> A pilot and a basket for 4 Musketeers or Labourers: LOAD them and UNLOAD them anywhere, even over cliffs. Musketeers aboard shoot from the basket (at the ground or at flyers) and reach 35% further from up there, and refill from its 48-shot powder store; hover it within 2 tiles of a Powder Wagon, Mill, Barracks or Town Hall and the pilot hauls up kegs (RESTOCK). Sees 14 tiles. Slow and fragile; the pilot doesn't fight.
+ko 조종사 한 명과 머스킷병이나 일꾼 4명이 타는 바구니: 어디서든, 절벽 너머에서도 태우고(LOAD) 내립니다(UNLOAD). 탑승한 머스킷병은 바구니에서 (지상이나 비행 유닛을) 사격하며 높은 곳이라 사거리가 35% 늘어나고, 48발 분량의 화약 저장고에서 보충합니다. 화약 마차, 방앗간, 병영 또는 시청에서 2칸 안에 띄우면 조종사가 화약통을 끌어올립니다(RESTOCK). 시야 14칸. 느리고 약하며, 조종사는 싸우지 않습니다.
+
+> Grub
+ko 유충
+
+> Hauls food from Feeding Pits to a Burrow (longer hauls pay more). Turns into buildings.
+ko 먹이 구덩이에서 굴로 먹이를 나릅니다(먼 거리를 나를수록 더 많이 얻습니다). 건물로 변합니다.
+
+> Raptors
+ko 랩터
+
+> Fast, flimsy claws. Three hatch from each egg.
+ko 빠르지만 약한 발톱. 알 하나에서 세 마리가 부화합니다.
+
+> Spitters
+ko 침뱉이
+
+> Spit acid that burns and strips armour. Two hatch from each egg.
+ko 태우고 갑옷을 벗겨 내는 산을 뱉습니다. 알 하나에서 두 마리가 부화합니다.
+
+> Brute
+ko 야수
+
+> Huge horned tank. Charges in, knocks enemies back and batters down walls and gates.
+ko 뿔 달린 거대한 탱커입니다. 돌진해 적을 밀쳐 내고 성벽과 문을 부숩니다.
+
+> Spore Mother
+ko 포자 어미
+
+> Walking, she can't attack. ROOT her (2.5 s): she lobs big spit blobs that splash a whole area, and spreads swamp. Casts MIASMA, a cloud that heals the Brood.
+ko 걷는 동안에는 공격할 수 없습니다. 뿌리내리기(2.5 s)를 하면 넓은 범위에 튀는 큰 침 덩어리를 던지고 늪을 퍼뜨립니다. 브루드를 치유하는 구름인 독기를 펼칩니다.
+
+> Bloater
+ko 부풀이
+
+> A floating gas sac full of acid. It spits acid from afar, but every glob uses up gas; out of gas it deflates (slower, harmless) and slowly fills up again, faster on swamp. On HOLD GAS it keeps it all and drifts in to burst as a huge acid bomb. Used up when it bursts.
+ko 산으로 가득 찬 떠다니는 가스 주머니입니다. 멀리서 산을 뱉지만 한 번 뱉을 때마다 가스를 씁니다. 가스가 떨어지면 쪼그라들어(느려지고 무해해짐) 천천히 다시 차오르며, 늪 위에서는 더 빨리 찹니다. 가스 보존 상태에서는 가스를 모두 모아 적에게 떠가서 거대한 산성 폭탄으로 터집니다. 터지면 사라집니다.
+
+> Winder
+ko 태엽공
+
+> Cranks Boilers for energy and repairs constructs and buildings. To start a building he fetches a crate from the nearest Clocktower and carries it to the site, where it unfolds and builds itself; killed or sent elsewhere on the way, he drops it for another Winder to carry on.
+ko 보일러를 돌려 에너지를 만들고 기계와 건물을 수리합니다. 건물을 지을 때는 가장 가까운 시계탑에서 상자를 가져와 부지로 나르며, 상자는 그곳에서 펼쳐져 스스로 지어집니다. 도중에 죽거나 다른 곳으로 보내지면 상자를 내려놓고, 다른 태엽공이 이어서 나릅니다.
+
+> Wind-up Soldiers
+ko 태엽 병사
+
+> Cheap tin spearmen, three to an order. They run on a spring, not a battery: about 50 s away from a field and they run down and freeze until a Winder cranks them up again (or a field reaches them).
+ko 값싼 양철 창병으로, 한 번 주문에 셋이 나옵니다. 배터리가 아닌 태엽으로 움직입니다. 역장을 벗어나 약 50 s가 지나면 태엽이 풀려 멈추며, 태엽공이 다시 감아 주거나 역장이 닿을 때까지 움직이지 못합니다.
+
+> Thresher
+ko 탈곡기
+
+> Saw-armed brute. Its saws SPIN UP while it keeps cutting: from 40% to 160% damage over 3 s, and every blow bites the enemies round its target too. Strong against swarms that stand and fight, weak against anything that runs. A battery junkie: it runs down fast, faster still while spinning.
+ko 톱날 팔을 단 괴물입니다. 계속 베는 동안 톱날이 가속되어 3 s에 걸쳐 피해가 40%에서 160%로 오르고, 매 타격이 대상 주변의 적도 벱니다. 버티고 싸우는 무리에 강하고, 달아나는 적에게는 약합니다. 배터리를 많이 먹어 빨리 풀리며, 회전 중에는 더 빨리 풀립니다.
+
+> Bulwark
+ko 보루병
+
+> A tower shield on legs, with a weak piston lance. BRACE plants the shield (holding it up burns its battery 2.5x as fast): it can't move, and musket balls, spit, arc balls and spines aimed at your units behind it hit the shield instead.
+ko 다리 달린 큰 방패에 약한 피스톤 창을 들었습니다. 버티기를 하면 방패를 세웁니다(세우고 있는 동안 배터리를 2.5x 빠르게 소모). 움직일 수 없게 되며, 뒤에 있는 아군 유닛을 노린 머스킷 탄, 침, 아크 구체, 가시가 대신 방패에 맞습니다.
+
+> Arc Thrower
+ko 아크 투척기
+
+> Throws balls of lightning at one enemy, ground or air. Every throw takes a good bite of its own wind: it runs down fast in a long fight away from a field.
+ko 지상이든 공중이든 적 하나에게 번개 구체를 던집니다. 던질 때마다 자신의 태엽을 꽤 소모하므로, 역장을 벗어난 긴 전투에서는 빨리 풀립니다.
+
+> Steam Walker
+ko 증기 보행기
+
+> Scalding steam hits everything in front of it. Melts swarms and buildings. A battery junkie: it runs down fast away from a field.
+ko 뜨거운 증기가 앞에 있는 모든 것을 칩니다. 무리와 건물을 녹입니다. 배터리를 많이 먹어 역장을 벗어나면 빨리 풀립니다.
+
+> Stormcaller
+ko 폭풍 소환사
+
+> Fragile lightning caster. STORM stuns everything inside it for 2.5 s, friends too, but does no damage; it burns 2 stored batteries. Its charge only fills inside a Clockwork field.
+ko 연약한 번개 시전자입니다. 폭풍은 범위 안의 모든 것을 아군까지 2.5 s 기절시키지만 피해는 주지 않으며, 저장된 배터리 2개를 소모합니다. 충전은 태엽 역장 안에서만 찹니다.
+
+> Missionary
+ko 선교사
+
+> Bandages wounded soldiers back to full health, and by himself raises fallen Crown soldiers from their bodies (6 s): back at half health under the cross for 30 s. One who falls again under the cross is gone for good. Can't be hurt within 20 tiles of one of your Churches (unless near enemy buildings); away from them he can be killed. One per Church. MOUNT a horse to ride as a Mounted Missionary.
+ko 부상병에게 붕대를 감아 체력을 모두 회복시키고, 스스로 쓰러진 왕관 병사를 시신에서 일으킵니다(6 s). 일으킨 병사는 체력 절반으로 30초 동안 십자가 아래에 돌아옵니다. 십자가 아래에서 다시 쓰러지면 영영 사라집니다. 아군 교회 20칸 이내에서는 피해를 입지 않으며(적 건물 근처 제외), 그 밖에서는 죽을 수 있습니다. 교회당 한 명입니다. 말에 타면 기마 선교사가 됩니다.
+
+> Mounted Missionary
+ko 기마 선교사
+
+> A Missionary on a horse: as fast as a Messenger, unarmed. He gets off to bandage the wounded (and back on after); to raise the fallen he gets off by himself (and stays on foot). Can't be hurt within 20 tiles of one of your Churches (unless near enemy buildings); away from them he can be killed.
+ko 말에 탄 선교사입니다. 전령만큼 빠르고 무장하지 않았습니다. 부상병에게 붕대를 감을 때는 내렸다가 다시 타며, 쓰러진 자를 일으킬 때는 스스로 내려서 걸어 다닙니다. 아군 교회 20칸 이내에서는 피해를 입지 않으며(적 건물 근처 제외), 그 밖에서는 죽을 수 있습니다.
+
+> Skywing
+ko 하늘날개
+
+> Flying, it hunts other flyers with volleys of spines (it can't touch the ground). LAND it (1.2 s) to fight on the ground with its bite: then it walks, can't cross cliffs, and anything can hit it. Costs spoils. (Retired in 0.21.0: the Storm Sire fathers Hatchlings now; Skywings in older saves still fight.)
+ko 날면서 가시 연사로 다른 비행 유닛을 사냥합니다(지상은 공격 불가). 착지(1.2 s)시키면 물기로 지상에서 싸우며, 이때는 걸어 다니고 절벽을 넘지 못하며 무엇이든 공격할 수 있습니다. 사체가 듭니다. (0.21.0에서 퇴역: 이제 폭풍 아비가 새끼 와이번을 낳습니다. 예전 저장 파일의 하늘날개는 여전히 싸웁니다.)
+
+> Mist Toad
+ko 안개두꺼비
+
+> Slow, fragile swamp caster with only a weak lick. Its energy (fills over time, faster on swamp) pays for three spells. FOG lays a swamp fog bank: shots fired from or into it miss half the time, and units inside see only 2 tiles. TONGUE marks one enemy for 3 s (they see the crosshair), then drags it to the Toad's feet, a flyer too (through the air, to just over the Toad); heavy engines, field guns and mortars, the Brood Mother and the fathers are only staggered (stunned 2.5 s). MIASMA lays a green cloud for 8 s: the Brood inside heal up to 30% of their health.
+ko 느리고 연약한 늪 시전자로, 약한 혀 공격만 있습니다. 에너지(시간이 지나면 차며 늪 위에서 더 빠름)로 세 가지 주문을 씁니다. 안개는 늪 안개 장벽을 깝니다. 그 안에서 쏘거나 안으로 쏜 사격은 절반이 빗나가고, 안의 유닛은 2칸까지만 봅니다. 혀는 적 하나를 3 s 동안 표시한 뒤(상대도 조준점을 봅니다) 두꺼비 발치로 끌어옵니다. 비행 유닛도 공중으로 끌려와 두꺼비 바로 위에 옵니다. 대형 기계, 야포와 박격포, 둥지어미와 아비들은 휘청이기만 합니다(2.5 s 기절). 독기는 8 s 동안 초록 구름을 깔아, 안의 브루드가 체력의 최대 30%까지 회복합니다.
+
+> Ornithopter
+ko 오니솝터
+
+> Fast clockwork flyer with a lightning gun, deadliest against other flyers. On COURIER it fetches charged batteries and winds up stranded constructs; OVERLOAD dumps its battery into one construct (faster, harder hitting for 12 s). Like every construct it winds down away from a field.
+ko 번개총을 단 빠른 태엽 비행 유닛으로, 다른 비행 유닛에게 가장 치명적입니다. 운반 상태에서는 충전된 배터리를 가져오고 멈춘 기계의 태엽을 감습니다. 과부하는 배터리를 기계 하나에 쏟아 12 s 동안 더 빠르고 세게 만듭니다. 모든 기계처럼 역장을 벗어나면 태엽이 풀립니다.
+
+> Tesla Cart
+ko 테슬라 수레
+
+> Mobile power: rolls packed; deploy it (3 s) to wind up (and overcharge) the constructs around it. Its lightning hits flyers too and jumps to one more enemy. Costs 2 energy.
+ko 이동식 동력원입니다. 접힌 채로 굴러다니며, 전개(3 s)하면 주변 기계의 태엽을 감고 과충전합니다. 번개는 비행 유닛도 맞히고 적 하나에게 더 튑니다. 에너지 2가 듭니다.
+
+> Town Hall
+ko 시청
+
+> Trains labourers. Right-click Labourers onto it to make them haulers: they lead horses to the Barracks and Foundry (with none free, a Foundry sends a gun crewman for its gun's horse) and carry powder kegs to the Wagons. Each Town Hall allows 2 Farms and 1 Powder Mill nearby. Its farmland holds a reserve of gold (once the farms have drawn it out they pay nothing) and its ground a reserve of saltpetre for the Mill (spent, the Mill grinds nothing). Expand to fresh land.
+ko 일꾼을 훈련합니다. 일꾼으로 시청을 우클릭하면 말몰이꾼이 되어 병영과 주조소로 말을 끌고 가고(한가한 말몰이꾼이 없으면 주조소가 포수를 보내 포의 말을 데려옵니다) 마차로 화약통을 나릅니다. 시청마다 근처에 농장 2개와 화약 방앗간 1개를 지을 수 있습니다. 농지에는 금 매장량이 있고(농장이 다 뽑아 쓰면 더는 나오지 않음), 땅에는 방앗간용 초석 매장량이 있습니다(바닥나면 방앗간이 아무것도 빻지 못함). 새 땅으로 확장하세요.
+
+> Cottage
+ko 오두막
+
+> Houses 8 more supply. The first one unlocks the Barracks and the palisade and gates.
+ko 보급을 8 늘립니다. 처음 지으면 병영과 목책, 목책문이 해금됩니다.
+
+> Palisade
+ko 목책
+
+> A wooden palisade: blocks the way. Lay it in a line: pick where it starts, then where it ends; the stakes join up with your other palisade and gates. Wall off your ramp and keep a gate.
+ko 길을 막는 나무 목책입니다. 시작점과 끝점을 골라 일렬로 놓으면 말뚝이 다른 목책과 목책문에 이어집니다. 경사로를 막고 문 하나를 남겨 두세요.
+
+> Gate
+ko 목책문
+
+> A piece of palisade that opens for your own side and your allies, and stays shut to the enemy. Lay it straight onto your own palisade to swap a piece for a gate. Gates turn to match the palisade they're placed in; R (ROTATE) turns one by hand: while placing, for where the palisade doesn't say; once built, for good.
+ko 아군과 동맹에게는 열리고 적에게는 닫혀 있는 목책 한 칸입니다. 아군 목책 위에 바로 놓으면 그 칸이 문으로 바뀝니다. 문은 놓인 목책 방향에 맞춰 돌아갑니다. R(회전)로 직접 돌릴 수 있습니다. 배치 중에는 목책이 방향을 정하지 않는 곳에서, 지은 뒤에는 영구적으로 돌립니다.
+
+> Barracks
+ko 병영
+
+> Trains Musketeers and Officers, Horsemen and Dragoons (with a Horse Breeder: a rider's horse comes in the same click); with Armour, the armoured ones too. Powder buys their shots when they come out (ARM WITH POWDER, on: with none in the bank they come out with bayonet or sabre only, and refill later). Refits soldiers. Needs a Cottage. Two openings: Powder Mill first for armed Musketeers, or Horse Breeder first for a Horseman rush.
+ko 머스킷병과 장교, 기병과 용기병을 훈련합니다(말 사육장이 있으면 한 번 클릭으로 기수의 말도 함께 옵니다). 갑옷이 있으면 중장 병종도 훈련합니다. 병사가 나올 때 화약으로 탄약을 삽니다(화약 지급 켜짐: 비축이 없으면 총검이나 사브르만 들고 나와 나중에 보충). 병사를 재무장합니다. 오두막이 필요합니다. 두 가지 오프닝: 무장한 머스킷병을 위해 화약 방앗간 먼저, 또는 기병 러시를 위해 말 사육장 먼저.
+
+> Armoury
+ko 병기고
+
+> Foundry
+ko 주조소
+
+> Casts field cannons and mortars, rigs observation balloons and builds powder wagons (each cannon, mortar and wagon needs a horse: one at the Foundry, else a free one at a breeder is kept for it, else a breeder trains one; a Town Hall hauler leads it over, or with none free a gun crewman comes out and fetches it on the leash; the gun waits for it). Needs a Barracks.
+ko 야포와 박격포를 주조하고, 관측 기구를 띄우고, 화약 마차를 만듭니다(포, 박격포, 마차마다 말이 필요합니다. 주조소에 있는 말, 없으면 사육장의 남는 말을 맡아 두고, 그것도 없으면 사육장이 새로 훈련합니다. 시청의 말몰이꾼이 끌고 오며, 한가한 말몰이꾼이 없으면 포수가 나와 고삐를 쥐고 데려옵니다. 포는 말을 기다립니다). 병영이 필요합니다.
+
+> Lays eggs (up to 5); every Brood unit hatches here. Your FIRST Burrow is the capital (the Queen's seat): the only one grubs unload at. It has no ground of its own: every Feeding Pit has its own, in a circle round it. The others only lay eggs. If the capital falls, the next oldest takes over. Allows 1 Brood Pen each; Feeding Pits go on your swamp, as far from the capital as it reaches; plant Clutch Mounds forward to push the swamp out. Upgrades to a Warren (10 eggs), then a Broodmound (15 eggs).
+ko 알을 낳습니다(최대 5개). 모든 브루드 유닛이 여기서 부화합니다. 첫 번째 굴이 수도(여왕의 자리)이며, 유충이 짐을 내리는 유일한 곳입니다. 수도에는 자체 땅이 없고, 먹이 구덩이마다 주변 원형의 땅이 있습니다. 다른 굴은 알만 낳습니다. 수도가 무너지면 다음으로 오래된 굴이 이어받습니다. 굴마다 브루드 우리 1개를 지을 수 있습니다. 먹이 구덩이는 늪 위, 수도에서 닿는 만큼 멀리 놓을 수 있습니다. 산란 둔덕을 앞쪽에 심어 늪을 넓히세요. 소굴(알 10개), 이어서 브루드 둔덕(알 15개)으로 업그레이드합니다.
+
+> Clutch Mound
+ko 산란 둔덕
+
+> 12 more supply. Its swamp spreads far around it (10 tiles), so plant it forward and guard it: it must stand on swamp joined to a Burrow's. If it falls, the swamp only it held shrinks back. Each one makes your Burrows lay eggs 10% faster (up to 3).
+ko 보급을 12 늘립니다. 늪이 주변으로 멀리(10칸) 퍼지므로 앞쪽에 심고 지키세요. 굴의 늪과 이어진 늪 위에 있어야 합니다. 무너지면 이것만 유지하던 늪이 줄어듭니다. 하나마다 굴의 산란이 10% 빨라집니다(최대 3개).
+
+> Spawning Den
+ko 산란장
+
+> Lets your Burrows hatch Raptors and Spitters.
+ko 굴에서 랩터와 침뱉이를 부화할 수 있게 합니다.
+
+> Gorge Pit
+ko 포식 구덩이
+
+> Lets your Burrows hatch Brutes, Spore Mothers and Mist Toads, and a Warren grow into a Broodmound. Needs a Spawning Den.
+ko 굴에서 야수, 포자 어미, 안개두꺼비를 부화할 수 있게 하고, 소굴이 브루드 둔덕으로 자랄 수 있게 합니다. 산란장이 필요합니다.
+
+> Clocktower
+ko 시계탑
+
+> Builds Winders and fills a battery every 2 s. Allows 2 Boilers and 2 Ore Crushers nearby. Its ground holds a reserve of ore for its crushers (spent, they pay nothing), and its Boilers share its coal (once that's burnt they fill no batteries). Expand to fresh coal and ore.
+ko 태엽공을 만들고 2 s마다 배터리 하나를 채웁니다. 근처에 보일러 2개와 광석 분쇄기 2개를 지을 수 있습니다. 땅에는 분쇄기용 광석 매장량이 있고(바닥나면 아무것도 나오지 않음), 보일러들은 시계탑의 석탄을 나눠 씁니다(다 타면 배터리를 채우지 못함). 새 석탄과 광석이 있는 곳으로 확장하세요.
+
+> Spring Tower
+ko 태엽탑
+
+> 10 more supply. Keeps nearby constructs wound up.
+ko 보급을 10 늘립니다. 근처 기계의 태엽을 감긴 상태로 유지합니다.
+
+> Assembly Works
+ko 조립 공방
+
+> Assembles the line: Wind-up Soldiers, Threshers, and (with a Boiler) Bulwarks and Arc Throwers. Faster with blue energy.
+ko 전열 부대를 조립합니다. 태엽 병사, 탈곡기, 그리고 보일러가 있으면 보루병과 아크 투척기. 푸른 에너지가 있으면 더 빠릅니다.
+
+> Engine Hall
+ko 기관 공장
+
+> Builds the big engines: Steam Walkers, and (with a Charging Pylon) Tesla Carts, Stormcallers and Ornithopters. They cost energy (stored batteries) too. Needs an Assembly Works and a Boiler.
+ko 대형 기계를 만듭니다. 증기 보행기, 그리고 충전탑이 있으면 테슬라 수레, 폭풍 소환사, 오니솝터. 에너지(저장된 배터리)도 듭니다. 조립 공방과 보일러가 필요합니다.
+
+> Farm
+ko 농장
+
+> Ripens into a 380-gold harvest about every 40 s with a full crew. Up to 8 labourers make it grow faster, each as much as the next. Harvests draw on its Town Hall's soil: spent soil pays nothing (barren).
+ko 일꾼이 가득 차면 약 40 s마다 금 380의 수확이 익습니다. 일꾼은 최대 8명까지 성장을 빠르게 하며, 각자 똑같이 기여합니다. 수확은 시청의 지력을 끌어 씁니다. 지력이 다하면 아무것도 나오지 않습니다(불모지).
+
+> Powder Mill
+ko 화약 방앗간
+
+> Up to 6 labourers grind its Town Hall's saltpetre into black powder for the bank: it buys musketeers and wagons and pays for refilling soldiers' powder. Once that saltpetre is spent it grinds nothing. Soldiers and wagons nearby refill here.
+ko 일꾼 최대 6명이 시청의 초석을 빻아 흑색 화약으로 비축합니다. 화약으로 머스킷병과 마차를 사고 병사의 화약 보충 비용을 냅니다. 초석이 바닥나면 아무것도 빻지 못합니다. 근처의 병사와 마차가 여기서 보충합니다.
+
+> Horse Breeder
+ko 말 사육장
+
+> Church
+ko 교회
+
+> Sends out one Missionary. Needs a Barracks.
+ko 선교사 한 명을 내보냅니다. 병영이 필요합니다.
+
+> Feeding Pit
+ko 먹이 구덩이
+
+> Grubs haul food from here to the capital (6, and one more for every 4 tiles beyond 6, up to 12). Farther from the capital pays more per grub (best from about 18 to 22 tiles). Each pit has its own ground (3,000 biomass) in a circle 5 tiles round it: spent ground yields nothing, and your pits' circles may not overlap. A pit raised over old ground takes over what was left there. Needs swamp joined to the capital's.
+ko 유충이 여기서 수도로 먹이를 나릅니다(6마리, 6칸을 넘는 4칸마다 1마리 추가, 최대 12마리). 수도에서 멀수록 유충당 수익이 큽니다(약 18~22칸이 최적). 구덩이마다 주변 5칸 원형의 자체 땅(생체량 3,000)이 있습니다. 바닥난 땅에서는 아무것도 나오지 않으며, 구덩이들의 원은 겹칠 수 없습니다. 옛 땅 위에 세운 구덩이는 남아 있던 양을 이어받습니다. 수도의 늪과 이어진 늪이 필요합니다.
+
+> Brood Pen
+ko 브루드 우리
+
+> SACRIFICE: Brood creatures brought here are offered up for spoils (35% of their biomass cost: 9 a Raptor). The fallen give spoils too: grubs wrap the bodies on the field and carry them home.
+ko 제물: 여기로 데려온 브루드 생물을 바쳐 사체를 얻습니다(생체량 비용의 35%: 랩터 하나에 9). 쓰러진 자들도 사체를 줍니다. 유충이 전장의 시신을 감싸 집으로 나릅니다.
+
+> Roost
+ko 횃대
+
+> Lets your Burrows hatch Skywings. Needs a Spawning Den.
+ko 굴에서 하늘날개를 부화할 수 있게 합니다. 산란장이 필요합니다.
+
+> Boiler
+ko 보일러
+
+> Fills a battery every second by itself, burning its Clocktower's coal (spent coal: it stops). Up to 7 Winders carry them to Ore Crushers. Constructs that stand by it a while get overcharged. Unlocks Bulwarks, Arc Throwers and the Engine Hall.
+ko 시계탑의 석탄을 태워 스스로 매초 배터리 하나를 채웁니다(석탄이 다하면 멈춤). 태엽공 최대 7명이 배터리를 광석 분쇄기로 나릅니다. 옆에 한동안 서 있는 기계는 과충전됩니다. 보루병, 아크 투척기, 기관 공장을 해금합니다.
+
+> Ore Crusher
+ko 광석 분쇄기
+
+> Winders bring batteries here and the charge becomes ore, drawn from its Clocktower's ore; once that's spent it pays nothing. The farther a battery travelled, the more it holds.
+ko 태엽공이 배터리를 가져오면 그 충전이 시계탑의 광석에서 뽑아낸 광석이 됩니다. 광석이 바닥나면 아무것도 나오지 않습니다. 배터리가 멀리 이동했을수록 더 많이 담깁니다.
+
+> Capacitor Works
+ko 축전 공방
+
+> Blue energy: every source fills blue batteries, with more charge and more time before they overload. Needs an Assembly Works.
+ko 푸른 에너지: 모든 공급원이 푸른 배터리를 채웁니다. 충전량이 더 많고 과부하까지 시간이 더 깁니다. 조립 공방이 필요합니다.
+
+> Charging Pylon
+ko 충전탑
+
+> Winds up and slowly mends constructs nearby (they get overcharged after a while in its field). Unlocks the Tesla Cart, the Stormcaller and the Ornithopter.
+ko 근처 기계의 태엽을 감고 천천히 수리합니다(역장 안에 한동안 있으면 과충전됨). 테슬라 수레, 폭풍 소환사, 오니솝터를 해금합니다.
+
+> Breastplates, morions and cuirasses: unlocks the ARMOUR refit for Musketeers (they become Guardsmen: +1 armour, +20 health; 12 gold + 4 powder a man) and Horsemen (they become Cuirassiers: +1 armour, +30 health, a little slower; 30 gold). The Barracks can then train both armoured.
+ko 가슴받이, 모리온 투구, 흉갑: 머스킷병(근위병이 됨: 방어력 +1, 체력 +20; 한 명당 금 12 + 화약 4)과 기병(흉갑기병이 됨: 방어력 +1, 체력 +30, 조금 느려짐; 금 30)의 갑옷 재무장을 해금합니다. 이후 병영에서 두 병종 모두 중장으로 훈련할 수 있습니다.
+
+> Matchlock
+ko 화승총
+
+> Better matchlocks: unlocks the refit (reload 10% faster, powder burns faster), 8 gold a man. New Musketeers come out with it.
+ko 개량 화승총: 재무장을 해금합니다(재장전 10% 빠름, 화약 소모 빠름). 한 명당 금 8. 새 머스킷병은 이것을 갖추고 나옵니다.
+
+> Flintlock
+ko 수발총
+
+> Flintlocks: unlocks the refit (reload 20% faster than at the start), 12 gold a man. New Musketeers come out with it.
+ko 수발총: 재무장을 해금합니다(재장전이 처음보다 20% 빠름). 한 명당 금 12. 새 머스킷병은 이것을 갖추고 나옵니다.
+
+> Caplock
+ko 뇌관총
+
+> Percussion caps: unlocks the refit (reload 30% faster than at the start), 16 gold a man. New Musketeers come out with it.
+ko 뇌관: 재무장을 해금합니다(재장전이 처음보다 30% 빠름). 한 명당 금 16. 새 머스킷병은 이것을 갖추고 나옵니다.
+
+> A socket bayonet that leaves the muzzle free: unlocks the refit (bayonet +6 damage, thrusts 15% faster), 3 gold a man. New Musketeers come out with it.
+ko 총구를 막지 않는 소켓 총검: 재무장을 해금합니다(총검 피해 +6, 찌르기 15% 빠름). 한 명당 금 3. 새 머스킷병은 이것을 갖추고 나옵니다.
+
+> A bigger shot pouch: unlocks the refit (he carries 20 shots instead of 10), 5 gold a man. Every musket soldier: Musketeers, Guardsmen and Dragoons. Recruits don't come with it.
+ko 더 큰 탄약 주머니: 재무장을 해금합니다(탄약 10발 대신 20발 휴대). 한 명당 금 5. 모든 머스킷 병사 대상: 머스킷병, 근위병, 용기병. 신병은 이것 없이 나옵니다.
+
+> Prepared Charges
+ko 종이 탄약포
+
+> CHARGES
+ko 탄약포
+
+> Powder in ready-made bags: every Field Cannon and Mortar reloads 20% faster.
+ko 미리 만든 화약 자루: 모든 야포와 박격포의 재장전이 20% 빨라집니다.
+
+> Gunner's Quadrant
+ko 포수 사분의
+
+> QUADRANT
+ko 사분의
+
+> Laying the guns by the quadrant: every Field Cannon and Mortar reaches 1 tile further.
+ko 사분의로 포를 조준합니다. 모든 야포와 박격포의 사거리가 1칸 늘어납니다.
+
+> Cavalry Charge
+ko 기병 돌격
+
+> CHARGE
+ko 돌격
+
+> The Crown
+ko 왕관
+
+> Musketeers, cannons and mortars, and horses for them. Farms ripen into big harvests; Horse Breeders sell the horses that cavalry and guns need; Powder Mills grind each Town Hall's saltpetre into powder for muskets and cannons. Slow and strong when dug in.
+ko 머스킷병, 대포와 박격포, 그리고 그들을 위한 말. 농장은 큰 수확으로 익고, 말 사육장은 기병과 포에 필요한 말을 팔며, 화약 방앗간은 시청마다의 초석을 빻아 머스킷과 대포용 화약을 만듭니다. 느리지만 진지를 구축하면 강합니다.
+
+> The Brood
+ko 브루드
+
+> A swarm of cheap lizards. Grubs haul food from pits to the Burrow: the longer the haul, the richer the food, and each Burrow's ground runs out in time. Upgrade it to a Warren, then a Broodmound, for more eggs. Spoils come from the fallen and from offerings at the Brood Pen. Supply cap 200.
+ko 값싼 도마뱀 무리입니다. 유충이 구덩이에서 굴로 먹이를 나릅니다. 멀리 나를수록 먹이가 풍부하며, 굴마다 땅은 언젠가 바닥납니다. 알을 더 낳으려면 소굴로, 이어서 브루드 둔덕으로 업그레이드하세요. 사체는 쓰러진 자들과 브루드 우리의 제물에서 얻습니다. 보급 상한 200.
+
+> The Clockwork
+ko 태엽
+
+> Constructs that run on wind and batteries. The Clocktower and Boilers fill batteries; Winders carry them to Ore Crushers (a battery fades on the road), and the batteries left waiting are your Energy. Each Clocktower's ore and coal run out in time. Supply cap 200.
+ko 태엽과 배터리로 움직이는 기계들입니다. 시계탑과 보일러가 배터리를 채우고, 태엽공이 그것을 광석 분쇄기로 나르며(배터리는 길에서 약해짐), 대기 중인 배터리가 곧 에너지입니다. 시계탑마다 광석과 석탄은 언젠가 바닥납니다. 보급 상한 200.
+
+> Warren
+ko 소굴
+
+> WARREN
+ko 소굴
+
+> Upgrade to Warren: up to 10 eggs, more health (2000). The hall keeps laying eggs and hatching meanwhile.
+ko 소굴로 업그레이드: 알 최대 10개, 체력 증가(2000). 그동안에도 본진 건물은 계속 알을 낳고 부화시킵니다.
+
+> Broodmound
+ko 브루드 둔덕
+
+> BROODMOUND
+ko 브루드 둔덕
+
+> Upgrade to Broodmound: up to 15 eggs, more health (2600) and armour 2. The hall keeps laying eggs and hatching meanwhile.
+ko 브루드 둔덕으로 업그레이드: 알 최대 15개, 체력 증가(2600), 방어력 2. 그동안에도 본진 건물은 계속 알을 낳고 부화시킵니다.
+
+> Guardsman
+ko 근위병
+
+> Armoured line infantry: a Musketeer in morion and breastplate (+1 armour, +20 health). Fires at range and stabs with the bayonet up close.
+ko 중장 전열 보병: 모리온 투구와 가슴받이를 갖춘 머스킷병입니다(방어력 +1, 체력 +20). 원거리에서 사격하고 근접하면 총검으로 찌릅니다.
+
+> Cuirassier
+ko 흉갑기병
+
+> Fast armoured horseman with a pistol and a sabre: a Horseman in helmet and cuirass (+1 armour, +30 health, a little slower). Bayonets hurt him.
+ko 권총과 사브르를 든 빠른 중장 기병: 투구와 흉갑을 갖춘 기병입니다(방어력 +1, 체력 +30, 조금 느림). 총검에 약합니다.
+
+> Armoured Dragoon
+ko 중장 용기병
+
+> A Guardsman on a horse: rides fast, dismounts to fire as a Guardsman and remounts to move on.
+ko 말에 탄 근위병: 빠르게 달리고, 내려서 근위병으로 사격한 뒤 다시 타고 이동합니다.
+
+> Armoured Officer
+ko 중장 장교
+
+> A Cuirassier on foot: pistol and sabre, in his cuirass; he reloads the pistol by himself on foot. MOUNT a horse and he rides as a Cuirassier.
+ko 걸어 다니는 흉갑기병: 흉갑 차림에 권총과 사브르를 들었고, 걸을 때 스스로 권총을 재장전합니다. 말에 타면 흉갑기병이 됩니다.
+
+> Works Farms and Powder Mills, builds and repairs. Weak in a fight.
+ko 농장과 화약 방앗간에서 일하고, 건설하고 수리합니다. 전투에는 약합니다.
+
+> Light line infantry: 10 shots (1 powder each, paid when he comes out: no powder, bayonet only), a long reload, the bayonet up close. Hits flyers. Refills near a Mill, Barracks, Hall or Wagon. MOUNT a horse: a Dragoon.
+ko 경보병: 탄약 10발(발당 화약 1, 나올 때 지불: 화약이 없으면 총검만), 긴 재장전, 근접 시 총검. 비행 유닛을 맞힙니다. 방앗간, 병영, 시청, 마차 근처에서 보충합니다. 말에 타면 용기병.
+
+> Each man takes up to 3 of your free horses nearby by the reins; they follow at his side. (Right-click a horse with Labourers: they lead it.)
+ko 한 명당 근처의 남는 말을 최대 3마리까지 고삐로 잡으며, 말은 옆에서 따라옵니다. (일꾼으로 말을 우클릭하면 끌고 갑니다.)
+
+> Let go of the reins: the horses stay where they stand and graze. Unattended, an enemy man can steal them.
+ko 고삐를 놓습니다. 말은 그 자리에 서서 풀을 뜯습니다. 지키는 이가 없으면 적이 훔쳐 갈 수 있습니다.
+
+> Each man walks to the nearest free horse and gets on (1.5 s): Labourer to Messenger, Musketeer to Dragoon, Guardsman to Armoured Dragoon, Missionary to Mounted Missionary, Officer to Horseman (his pistol as it is). (Right-click a horse with soldiers: they mount it.)
+ko 각자 가장 가까운 남는 말로 걸어가 올라탑니다(1.5 s). 일꾼은 전령, 머스킷병은 용기병, 근위병은 중장 용기병, 선교사는 기마 선교사, 장교는 기병이 됩니다(권총은 그대로). (병사로 말을 우클릭하면 올라탑니다.)
+
+> Get off (1 s): the horse stands beside him, unled. He can lead it or remount it; left alone, it can be stolen.
+ko 말에서 내립니다(1 s). 말은 고삐 없이 옆에 서 있습니다. 끌고 가거나 다시 탈 수 있으며, 혼자 두면 도둑맞을 수 있습니다.
+
+> Your nearest free horse walks over and is hitched: one more each time, up to 4 in a team, each beyond the first +12% speed. (Or right-click the gun with a horse selected or led.)
+ko 가장 가까운 남는 말이 걸어와 매어집니다. 할 때마다 한 마리씩, 한 조에 최대 4마리이며, 첫 마리 이후 한 마리마다 속도 +12%. (또는 말을 선택하거나 끌고 있는 상태에서 포를 우클릭하세요.)
+
+> Armoured line infantry (+1 armour, +20 health): a Musketeer in morion and breastplate. Needs Armour.
+ko 중장 전열 보병(방어력 +1, 체력 +20): 모리온 투구와 가슴받이를 갖춘 머스킷병. 갑옷이 필요합니다.
+
+> Long-range artillery (it needs a horse: one click finds or buys it). HARNESS up to 4 horses: +12% speed each. UNLIMBER to fire: round shot ploughs through lines, canister shreds light units and flyers. Needs spotters.
+ko 장거리 포병(말이 필요하며, 한 번 클릭으로 찾거나 삽니다). 말을 최대 4마리까지 매면 한 마리당 속도 +12%. 포 거치 후 사격: 구형탄은 전열을 꿰뚫고, 산탄은 경장갑 유닛과 비행 유닛을 찢습니다. 관측병이 필요합니다.
+
+> Siege mortar: DEPLOY, then it lobs shells over walls 5 to 11 tiles away. The splash hurts friends too. Can't hit flyers.
+ko 공성 박격포: 전개한 뒤 5~11칸 떨어진 곳에 벽 너머로 유탄을 쏩니다. 폭발은 아군도 다치게 합니다. 비행 유닛은 맞힐 수 없습니다.
+
+> Carries 120 shots of powder for the soldiers near it. No weapon, and it blows up when destroyed.
+ko 근처 병사들을 위한 화약 120발 분량을 싣고 다닙니다. 무기가 없으며, 파괴되면 폭발합니다.
+
+> Fast armoured horseman (+1 armour, +30 health): a Horseman in helmet and cuirass, pistol and sabre. Needs Armour; his horse comes with him (one click). Bayonets hurt him.
+ko 빠른 중장 기병(방어력 +1, 체력 +30): 투구와 흉갑을 갖추고 권총과 사브르를 든 기병. 갑옷이 필요하며, 말도 함께 옵니다(한 번 클릭). 총검에 약합니다.
+
+> Bought at a Horse Breeder (40 gold, 15 s). LEAD it, MOUNT it, harness it to a gun or wagon, or bring it to a Barracks or Foundry: cavalry and guns need one each. Left alone near an enemy man, it's stolen.
+ko 말 사육장에서 삽니다(금 40, 15 s). 끌고 가거나, 올라타거나, 포나 마차에 매거나, 병영이나 주조소로 데려가세요. 기병과 포는 각각 한 마리씩 필요합니다. 적 근처에 혼자 두면 도둑맞습니다.
+
+> A Labourer on a horse: very fast, unarmed, sees far. A scout. He can lead horses too.
+ko 말에 탄 일꾼: 매우 빠르고, 무장하지 않았으며, 멀리 봅니다. 정찰용입니다. 말도 끌고 갈 수 있습니다.
+
+> A Missionary on a horse: fast and unarmed. Gets off to bandage (and back on after) and to raise the fallen.
+ko 말에 탄 선교사: 빠르고 무장하지 않았습니다. 붕대를 감을 때(이후 다시 탐)와 쓰러진 자를 일으킬 때 내립니다.
+
+> A Musketeer on a horse: rides fast, dismounts to fire (0.8 s), remounts to move. His reload waits while he rides. Needs a Horse Breeder; powder buys his 10 shots; one click trains him and his horse (40 more without a spare).
+ko 말에 탄 머스킷병: 빠르게 달리고, 내려서 사격하며(0.8 s), 다시 타고 이동합니다. 말을 타는 동안에는 재장전이 멈춥니다. 말 사육장이 필요하고, 화약으로 탄약 10발을 삽니다. 한 번 클릭으로 병사와 말을 함께 훈련합니다(남는 말이 없으면 40 추가).
+
+> A Guardsman on a horse: rides fast, dismounts to fire, remounts to move. Needs Armour; his horse comes with him (one click).
+ko 말에 탄 근위병: 빠르게 달리고, 내려서 사격하며, 다시 타고 이동합니다. 갑옷이 필요하며, 말도 함께 옵니다(한 번 클릭).
+
+> Officer: a Horseman on foot. One pistol shot (30 damage, 110 reach), then the sabre; he reloads the pistol by himself on foot (4 s, a charge of powder). Powder buys his pistol (5); no Horse Breeder needed. MOUNT a horse: a Horseman.
+ko 장교: 걸어 다니는 기병. 권총 한 발(피해 30, 사거리 110) 후 사브르로 싸웁니다. 걸을 때 스스로 권총을 재장전합니다(4 s, 화약 1회분). 화약으로 권총탄을 삽니다(5). 말 사육장 불필요. 말에 타면 기병.
+
+> Armoured Officer: a Cuirassier on foot, pistol and sabre, in his cuirass; reloads on foot. Needs Armour. MOUNT a horse: a Cuirassier.
+ko 중장 장교: 걸어 다니는 흉갑기병으로, 흉갑 차림에 권총과 사브르를 들었고 걸을 때 재장전합니다. 갑옷이 필요합니다. 말에 타면 흉갑기병.
+
+> Carries 4 Musketeers or Labourers anywhere, over cliffs too. Musketeers aboard shoot 35% further. Slow and fragile.
+ko 머스킷병이나 일꾼 4명을 어디로든, 절벽 너머로도 실어 나릅니다. 탑승한 머스킷병은 35% 더 멀리 쏩니다. 느리고 연약합니다.
+
+> Bandages the wounded and raises fallen Crown soldiers. Can't be hurt away from enemy buildings. One per Church.
+ko 부상병에게 붕대를 감고 쓰러진 왕관 병사를 일으킵니다. 적 건물에서 떨어져 있으면 피해를 입지 않습니다. 교회당 한 명.
+
+> Hauls food from Feeding Pits to a Burrow (longer hauls pay more) and turns into buildings.
+ko 먹이 구덩이에서 굴로 먹이를 나르고(멀리 나를수록 수익이 큼) 건물로 변합니다.
+
+> Spits acid that burns and strips armour. Two hatch from each egg.
+ko 태우고 방어력을 벗겨 내는 산을 뱉습니다. 알 하나에서 둘이 부화합니다.
+
+> Huge horned tank: charges in, knocks enemies back and batters down walls and gates.
+ko 뿔 달린 거대한 탱커: 돌진해 적을 밀쳐 내고 성벽과 문을 부숩니다.
+
+> ROOT her to lob splashing spit blobs and spread swamp; MIASMA heals the Brood. Can't attack while walking.
+ko 뿌리내리기를 하면 튀는 침 덩어리를 던지고 늪을 퍼뜨립니다. 독기는 브루드를 치유합니다. 걷는 동안에는 공격할 수 없습니다.
+
+> Floating acid sac: spits from afar until its gas runs out. On HOLD GAS it drifts in to burst as a huge acid bomb.
+ko 떠다니는 산 주머니: 가스가 떨어질 때까지 멀리서 침을 뱉습니다. 가스 보존 상태에서는 적에게 떠가 거대한 산성 폭탄으로 터집니다.
+
+> Flying, it hunts flyers with spines. LAND it to bite ground units (then anything can hit it). Retired: no longer laid.
+ko 날면서 가시로 비행 유닛을 사냥합니다. 착지시키면 지상 유닛을 뭅니다(이때는 무엇이든 공격할 수 있음). 퇴역: 더는 낳지 않습니다.
+
+> Swamp caster. FOG makes shots miss half the time; TONGUE drags an enemy to its feet; MIASMA heals the Brood in its cloud. Weak in a fight.
+ko 늪의 주술 유닛입니다. 안개는 사격을 절반 확률로 빗나가게 하고, 혀는 적을 발치로 끌어오며, 독기는 구름 속의 브루드를 치유합니다. 전투에는 약합니다.
+
+> Trains Labourers. Allows 2 Farms and 1 Powder Mill nearby; its soil and saltpetre run out in time.
+ko 일꾼을 훈련합니다. 근처에 농장 2개와 화약 방앗간 1개를 지을 수 있으며, 지력과 초석은 시간이 지나면 고갈됩니다.
+
+> Houses 8 more supply. The first one unlocks the Barracks and the palisade.
+ko 보급을 8 늘립니다. 첫 오두막은 병영과 목책을 해금합니다.
+
+> Palisade: blocks the way. Lay it in a line: pick the start, then the end. Needs a Cottage.
+ko 목책: 길을 막습니다. 줄지어 설치합니다: 시작점을 고른 뒤 끝점을 고르세요. 오두막이 필요합니다.
+
+> A palisade piece that opens for your side only. Lay it onto your own palisade to swap a piece. Needs a Cottage.
+ko 아군에게만 열리는 목책 조각입니다. 자신의 목책 위에 놓으면 그 조각과 교체됩니다. 오두막이 필요합니다.
+
+> Trains Musketeers and Officers, Horsemen and Dragoons (need a Horse Breeder), and with Armour the armoured ones. Powder buys their shots as they come out (ARM WITH POWDER). Refits soldiers. Needs a Cottage. Two openings: Powder Mill first for armed Musketeers, or Horse Breeder first for a Horseman rush.
+ko 머스킷병과 장교, 기병과 용기병(말 사육장 필요)을 훈련하며, 갑옷 연구 후에는 중장 병력도 훈련합니다. 병사가 나올 때 화약으로 탄약을 지급합니다(화약 지급). 병사를 재무장합니다. 오두막이 필요합니다. 두 가지 시작: 무장한 머스킷병을 위해 화약 방앗간을 먼저, 또는 기병 러시를 위해 말 사육장을 먼저 짓습니다.
+
+> Casts cannons and mortars, rigs balloons, builds powder wagons (each needs a horse: one standing here, else a Town Hall hauler leads one over from the Horse Breeder, or with none free a gun crewman comes out and leads it over; a horse never walks over alone).
+ko 대포와 박격포를 주조하고, 기구를 꾸리고, 화약 마차를 만듭니다(각각 말이 필요합니다: 여기 서 있는 말을 쓰거나, 없으면 시청의 말몰이꾼이 말 사육장에서 데려오며, 한가한 말몰이꾼이 없으면 포수가 나와서 데려옵니다. 말은 혼자 걸어오지 않습니다).
+
+> Ripens into a 380-gold harvest about every 40 s with a full crew (up to 8 Labourers).
+ko 일꾼이 가득 차면(최대 8명) 약 40초마다 금 380의 수확이 무르익습니다.
+
+> Up to 6 Labourers grind the Hall's saltpetre into powder (you start with none). Unlocks Musketeers. Soldiers and wagons nearby refill here.
+ko 일꾼 최대 6명이 시청의 초석을 갈아 화약을 만듭니다(시작 시 화약은 없습니다). 머스킷병을 해금합니다. 근처의 병사와 마차가 여기서 재보급합니다.
+
+> Sends out one Missionary.
+ko 선교사 한 명을 내보냅니다.
+
+> Lays eggs (up to 5): every Brood unit hatches here. The first Burrow is the capital: the only one grubs unload at. Allows 1 Brood Pen each. Upgrades to a Warren (10 eggs), then a Broodmound (15).
+ko 알을 낳습니다(최대 5개): 모든 브루드 유닛이 여기서 부화합니다. 첫 굴이 수도이며, 유충이 짐을 내리는 유일한 곳입니다. 굴마다 브루드 우리 1개를 지을 수 있습니다. 토굴(알 10개), 이어서 브루드 둔덕(15개)으로 업그레이드됩니다.
+
+> 12 more supply. Spreads swamp far around it (10 tiles; plant it forward, on swamp joined to a Burrow's); if it falls, the swamp only it held shrinks back. Each makes Burrows lay eggs 10% faster (up to 3).
+ko 보급 12 증가. 주위로 늪을 넓게 퍼뜨립니다(10칸. 굴의 늪과 이어진 늪 위, 앞쪽에 세우세요). 무너지면 이것만이 유지하던 늪은 줄어듭니다. 하나마다 굴의 산란이 10% 빨라집니다(최대 3개).
+
+> Lets your Burrows hatch Brutes, Spore Mothers and Mist Toads; a Warren can grow into a Broodmound.
+ko 굴에서 야수, 포자 어미, 안개두꺼비를 부화할 수 있게 합니다. 토굴은 브루드 둔덕으로 자랄 수 있습니다.
+
+> Up to 6 grubs haul food from here to the Burrow. Farther from the Burrow pays more (best 18 to 22 tiles). Its own ground (3,000 biomass) lies in a 5-tile circle round it; your pits' circles may not overlap.
+ko 유충 최대 6마리가 여기서 굴까지 먹이를 나릅니다. 굴에서 멀수록 수입이 많습니다(18~22칸이 최적). 자체 땅(생체량 3,000)은 주위 5칸 원 안에 있으며, 구덩이들의 원은 겹칠 수 없습니다.
+
+> SACRIFICE Brood creatures here for spoils (35% of their biomass cost).
+ko 여기서 브루드 생물을 희생시켜 사체를 얻습니다(생체량 비용의 35%).
+
+> Lets your Burrows hatch Skywings and Bloaters.
+ko 굴에서 하늘날개와 부풀이를 부화할 수 있게 합니다.
+
+> Unlocks the ARMOUR refit (Guardsman: +1 armour, +20 health; Cuirassier: +1 armour, +30 health) and the armoured recruits.
+ko 갑옷 재무장(근위병: 방어력 +1, 체력 +20, 흉갑기병: 방어력 +1, 체력 +30)과 중장 신병을 해금합니다.
+
+> Unlocks the Matchlock refit: reload 10% faster. New Musketeers come out with it.
+ko 화승총 재무장을 해금합니다: 재장전 10% 빠름. 새 머스킷병은 이것을 갖추고 나옵니다.
+
+> Unlocks the Flintlock refit: reload 20% faster than at the start.
+ko 수발총 재무장을 해금합니다: 재장전이 처음보다 20% 빠릅니다.
+
+> Unlocks the Caplock refit: reload 30% faster than at the start.
+ko 뇌관총 재무장을 해금합니다: 재장전이 처음보다 30% 빠릅니다.
+
+> Unlocks the Socket Bayonet refit: bayonet +6 damage, thrusts 15% faster. New Musketeers come out with it.
+ko 소켓 총검 재무장을 해금합니다: 총검 피해 +6, 찌르기 15% 빠름. 새 머스킷병은 이것을 갖추고 나옵니다.
+
+> Unlocks the Shot Pouch refit: a musket soldier carries 20 shots instead of 10. Recruits don't come with it.
+ko 탄약 주머니 재무장을 해금합니다: 머스킷 병사가 탄약을 10발 대신 20발 가집니다. 신병은 이것을 갖추고 나오지 않습니다.
+
+> Every Field Cannon and Mortar reloads 20% faster.
+ko 모든 야포와 박격포의 재장전이 20% 빨라집니다.
+
+> Every Field Cannon and Mortar reaches 1 tile further.
+ko 모든 야포와 박격포의 사거리가 1칸 늘어납니다.
+
+> Shot, shell and black powder
+ko 탄환, 포탄, 그리고 흑색 화약
+
+> Swarm, swamp and hunger
+ko 무리, 늪, 그리고 굶주림
+
+> Gears, steam and lightning
+ko 톱니바퀴, 증기, 그리고 번개
+
+> A broad river cuts the moor corner to corner; three fords.
+ko 넓은 강이 황무지를 대각선으로 가릅니다. 여울 세 곳.
+
+> Small and quick: a hill in the middle with a ramp from each side.
+ko 작고 빠른 맵: 가운데 언덕이 있고 양쪽에서 경사로가 오릅니다.
+
+> Walls of pine with gaps: a maze of lanes, easy to ambush.
+ko 틈이 난 소나무 벽: 길이 미로처럼 얽혀 매복하기 좋습니다.
+
+> A tall canyon: cliff walls leave narrow passes across the middle.
+ko 높은 협곡: 절벽 사이로 가운데를 가로지르는 좁은 통로가 납니다.
+
+> Four islands joined by coral shallows; the far two hold expansions.
+ko 산호 여울로 이어진 네 섬. 먼 두 섬에 확장 기지가 있습니다.
+
+> A dark wood of glowing caps; ruins and still pools in the middle.
+ko 빛나는 버섯의 어두운 숲. 가운데에 폐허와 고요한 웅덩이가 있습니다.
+
+> A frozen mere across the middle: three ice fords.
+ko 가운데를 가로지르는 얼어붙은 호수: 얼음 여울 세 곳.
+
+> Tiny and hot: a lava flow with three basalt crossings.
+ko 작고 뜨거운 맵: 용암 줄기에 현무암 건널목 세 곳.
+
+> A wide fen: a reedy channel, pools and plenty of room to expand.
+ko 넓은 늪지: 갈대 수로와 웅덩이, 확장할 공간이 넉넉합니다.
+
+> A long valley in autumn: a stream, two lookout hills, many bases.
+ko 가을의 긴 골짜기: 시내 하나, 감시 언덕 둘, 기지 자리 여럿.
+
+> Old kingdoms on a moor: allies side by side, a crowned hill between.
+ko 황무지 위의 옛 왕국들: 동맹이 나란히 서고, 사이에 왕관 언덕이 있습니다.
+
+> Thick jungle and a winding river with five fords.
+ko 울창한 정글과 여울 다섯 곳의 굽이치는 강.
+
+> A coast broken into islands; shallows link them.
+ko 섬들로 쪼개진 해안. 여울이 섬들을 잇습니다.
+
+> Two lava flows make three lanes around a black mesa.
+ko 두 용암 줄기가 검은 메사 주위로 세 갈래 길을 만듭니다.
+
+> A mountain wall down the middle: three passes, one of them narrow.
+ko 가운데를 가르는 산맥: 고개 세 곳, 그중 하나는 좁습니다.
+
+> Farmland and hedgerows, villages and a hill in the middle.
+ko 농지와 산울타리, 마을들, 그리고 가운데 언덕.
+
+> Three abreast against three: walls of pine and a river with five fords.
+ko 셋 대 셋 나란히: 소나무 벽과 여울 다섯 곳의 강.
+
+> Gigantic: two realms of four, a great river and a burnt heartland.
+ko 거대한 맵: 넷씩 두 왕국, 큰 강, 그리고 불탄 중심부.

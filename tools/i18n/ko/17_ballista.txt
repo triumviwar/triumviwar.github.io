@@ -1,0 +1,64 @@
+# Korean for tools/i18n/17_ballista.txt (see docs/more_languages.md)
+
+> Spring Ballista
+ko 스프링 노포
+
+> A bolt thrower on cog wheels: its spring fires a giant screw in a straight line that goes THROUGH its target into one or two behind it. Hard on armoured units and buildings, poor against swarms of light units, and it cannot shoot anything closer than 2 tiles or in the air. No set-up: it fires as soon as it stops, and on the move at what is ahead of it, but the spring is wound again only while it stands (a slow reload). One Winder is built in; up to 4 more can BOARD it: each makes it reload and move 10% faster. They push it and crank it, and they can be shot. Made at the Light Works once an Escapement works. Costs Tension.
+ko 톱니바퀴 위의 노포: 스프링이 거대한 나사를 일직선으로 쏘아 목표를 관통해 뒤의 한두 기까지 맞힙니다. 중장갑 유닛과 건물에 강하고, 경장갑 유닛 무리에는 약하며, 2타일보다 가까운 대상이나 공중은 쏠 수 없습니다. 설치가 필요 없습니다: 멈추자마자 쏘고, 이동 중에도 앞에 있는 대상을 쏘지만, 스프링은 서 있을 때만 다시 감깁니다(느린 재장전). 태엽공 1기가 내장되어 있고, 최대 4기가 더 탑승할 수 있습니다: 1기마다 재장전과 이동이 10% 빨라집니다. 이들은 노포를 밀고 크랭크를 돌리며, 공격받을 수 있습니다. 탈진기가 작동하면 경공방에서 생산합니다. 장력 소모.
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Spring Ballistas, Great Winders, Netters and Pendulums once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension; a Pendulum only while the Works runs on its BIG gear). It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+ko 태엽의 병영: 매달린 조립 라인에서 태엽병을 조립하는 긴 공방이며, 탈진기가 작동하고 주태엽의 톱니바퀴 고리가 이 고리와 맞물리면 스프링병, 스프링 노포, 거대 태엽기, 그물병, 진자도 만듭니다(장력 소모. 진자는 공방이 큰 톱니바퀴로 돌아갈 때만). 방패벽을 연구합니다(태엽병의 방패 전방. 역시 장력 소모). 톱니 연결망에 계속 연결되어 있어야 합니다.
+
+> LOAD CREW
+ko 승무원 탑승
+
+> UNLOAD CREW
+ko 승무원 하차
+
+> Then tap Winders (4 at most): they crew the Spring Ballista, each +10% reload and move speed. Winders selected with it climb on at once.
+ko 그다음 태엽공을 누르세요(최대 4기): 스프링 노포에 탑승해 1기마다 재장전과 이동 속도가 +10%. 함께 선택한 태엽공은 즉시 탑승합니다.
+
+> Its crew step off where they stand (its own built-in Winder stays).
+ko 승무원이 그 자리에서 내립니다(내장된 태엽공은 남습니다).
+
+> These Winders crew your nearest Spring Ballista with room: they push it and crank it (each +10% reload and move speed), and can be shot.
+ko 이 태엽공들이 자리가 있는 가장 가까운 스프링 노포에 탑승합니다: 노포를 밀고 크랭크를 돌리며(1기마다 재장전과 이동 속도 +10%), 공격받을 수 있습니다.
+
+> The Winders walk over and take their places: each pushes and cranks.
+ko 태엽공들이 걸어가 자리를 잡습니다: 각자 밀고 크랭크를 돌립니다.
+
+> Tap the Winders to take on as crew.
+ko 승무원으로 태울 태엽공을 누르세요.
+
+> The crew is full.
+ko 승무원이 가득 찼습니다.
+
+> No crew aboard (only its own man).
+ko 탑승한 승무원이 없습니다(자체 인원뿐).
+
+> They crew your nearest Spring Ballista.
+ko 가장 가까운 스프링 노포에 탑승합니다.
+
+> Every Ballista's crew is full.
+ko 모든 노포의 승무원이 가득 찼습니다.
+
+> Only Winders crew a Spring Ballista.
+ko 스프링 노포에는 태엽공만 탑승할 수 있습니다.
+
+> The Ballista's crew is full (%d Winders and its own).
+ko 노포의 승무원이 가득 찼습니다(태엽공 %d기와 자체 인원).
+
+> They can't reach the Ballista.
+ko 노포에 도달할 수 없습니다.
+
+> Loaded. Crew %d of %d (+%d%% reload and speed).
+ko 장전됨. 승무원 %d/%d (재장전과 속도 +%d%%).
+
+> Winding stops while it moves (%d s left). Crew %d of %d (+%d%% reload and speed).
+ko 이동 중에는 태엽 감기가 멈춥니다(%d초 남음). 승무원 %d/%d (재장전과 속도 +%d%%).
+
+> Winding the spring: %d s. Crew %d of %d (+%d%% reload and speed).
+ko 스프링 감는 중: %d초. 승무원 %d/%d (재장전과 속도 +%d%%).
+
+> crew %d
+ko 승무원 %d

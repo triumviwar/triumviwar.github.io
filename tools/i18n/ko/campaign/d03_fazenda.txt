@@ -1,0 +1,430 @@
+# Korean for tools/i18n/campaign/d03_fazenda.txt (see docs/more_languages.md)
+
+> The big house
+ko 큰 저택
+
+> The cane field
+ko 사탕수수밭
+
+> Move the stock into the deep forest, north of the creek: {deep} of {young_n} there. A creature follows orders only within reach of a lure (the green rings round Lindqvist, Pieter and the keepers): walk a keeper ahead and the creatures with him.
+ko 사육 개체들을 개울 북쪽의 깊은 숲으로 옮기십시오: {young_n}마리 중 {deep}마리 도착. 생물은 유인 범위(린드크비스트, 피터르, 사육사들 둘레의 초록 고리) 안에서만 명령을 따릅니다: 사육사를 앞세워 걷게 하고 생물들을 함께 이동시키십시오.
+
+> Stock into the deep forest: {deep} of {young_n}. Keep them inside a lure's green ring.
+ko 깊은 숲으로 이동: {young_n}마리 중 {deep}마리. 유인의 초록 고리 안에 두십시오.
+
+> Root the young Mother in the nest clearing (marked, in the middle of the deep forest): select her and press ROOT there.
+ko 어린 둥지어미를 둥지 공터(깊은 숲 한가운데 표시된 곳)에 뿌리내리게 하십시오: 그녀를 선택하고 그곳에서 뿌리내리기를 누르십시오.
+
+> The commission's canoes land in {clock:boat}.
+ko 조사단의 카누가 {clock:boat} 후에 상륙합니다.
+
+> The Storm Sire has hatched. Root him beside the young Mother (within a few steps of her), then pick HATCHLINGS on her card: a clutch of little flyers to watch the commission from above.
+ko 폭풍 아비가 부화했습니다. 어린 둥지어미 곁(몇 걸음 안)에 뿌리내리게 한 뒤, 그녀의 명령 카드에서 새끼 와이번을 고르십시오: 위에서 조사단을 감시할 작은 비행 유닛 한 무리입니다.
+
+> Keep the stock hidden until dusk ({clock:dusk}): {found} of {young_n} found. A creature that keeps STILL is seen only up close; one that moves is seen as far as a soldier can see. Three quarters found and Rome's order is carried out.
+ko 해 질 녘({clock:dusk})까지 사육 개체들을 숨기십시오: {young_n}마리 중 {found}마리 발각. 가만히 있는 생물은 가까이에서만 보이고, 움직이는 생물은 병사의 시야 끝에서도 보입니다. 4분의 3이 발각되면 로마의 명령이 집행됩니다.
+
+> Hide the stock till dusk ({clock:dusk}): {found} of {young_n} found. Still = seen only up close.
+ko 해 질 녘({clock:dusk})까지 숨기기: {young_n}마리 중 {found}마리 발각. 정지 = 가까이서만 보임.
+
+> THE DINNER: walk Lindqvist to the big house's door and keep him there a moment. The magistrate and his party will dine with him for a while instead of searching.
+ko 만찬: 린드크비스트를 큰 저택 문 앞으로 걸어가게 해 잠시 머무르게 하십시오. 판사와 일행이 수색 대신 한동안 그와 식사를 합니다.
+
+> A DECOY: stand a keeper (or Pieter) at the west point or the burnt chapel for a moment. He sets a lure post there, and the nearest search party goes to see what it is.
+ko 미끼: 사육사(또는 피터르)를 서쪽 곶이나 불탄 예배당에 잠시 세우십시오. 그가 그곳에 유인 말뚝을 세우면, 가장 가까운 수색대가 확인하러 갑니다.
+
+> Keep the stock hidden through the night until the commission leaves at dawn ({clock:dawn}): {found} of {young_n} found.
+ko 조사단이 새벽({clock:dawn})에 떠날 때까지 밤새 사육 개체들을 숨기십시오: {young_n}마리 중 {found}마리 발각.
+
+> A young one is up and going for the goats by the commission's camp. Get a lure RIGHT BESIDE it (3 steps: a keeper or Lindqvist) before it reaches them, then walk it back into the deep forest.
+ko 어린 개체 하나가 깨어나 조사단 야영지 옆 염소들에게 가고 있습니다. 염소에 닿기 전에 바로 곁(3걸음: 사육사나 린드크비스트)에 유인을 대고, 깊은 숲으로 데리고 돌아가십시오.
+
+> Find the specimens and destroy them by Rome's order: {destroyed} destroyed, {half} needed ({found} found). Walk your parties through the forest: a sleeping creature is seen only from 3 steps, and it wakes and fights. Pale claw marks on the ground are fresh tracks.
+ko 로마의 명령에 따라 표본을 찾아 없애십시오: {destroyed}마리 처치, {half}마리 필요({found}마리 발견). 수색대를 숲으로 보내십시오: 잠든 생물은 3걸음 안에서만 보이며, 깨어나 싸웁니다. 땅의 옅은 발톱 자국은 새 흔적입니다.
+
+> Duarte Valadares must live.
+ko 두아르트 발라다르스는 살아남아야 합니다.
+
+> The canoes leave at dawn: {clock:c_dawn}.
+ko 카누는 새벽에 떠납니다: {clock:c_dawn}.
+
+> The Island
+ko 섬
+
+> The lower Amazon, the dry season 2772. On a river island below Óbidos Lindqvist breeds the creatures Rome ordered destroyed. The Crown's commission comes up the river to search it.
+ko 아마존강 하류, 2772년 건기. 오비두스 아래의 강 섬에서 린드크비스트는 로마가 없애라고 명한 생물들을 기릅니다. 왕관의 조사단이 섬을 수색하러 강을 거슬러 올라옵니다.
+
+> The Stock
+ko 사육 개체
+
+> Lindqvist's breeding stock on the island, and the people who keep it with the lures.
+ko 섬에 있는 린드크비스트의 번식용 개체들과, 유인으로 그것들을 돌보는 사람들.
+
+> The Commission
+ko 조사단
+
+> The Crown's commission with Rome's order: Duarte Valadares, Desembargador Fonseca and their musketeers.
+ko 로마의 명령을 가진 왕관의 조사단: 두아르트 발라다르스, 폰세카 고등판사, 그리고 그들의 머스킷병.
+
+> Duarte Valadares
+ko 두아르트 발라다르스
+
+> Desembargador Fonseca
+ko 폰세카 고등판사
+
+> Lindqvist walked out of Rome with the animals the Council had ordered destroyed. He went home to his river.
+ko 린드크비스트는 공의회가 없애라고 명한 짐승들을 데리고 로마를 걸어 나갔소. 그는 자기 강으로 돌아갔지.
+
+> Two years later I sent Valadares up that river with Rome's order in his satchel.
+ko 두 해 뒤, 나는 로마의 명령서를 가방에 넣은 발라다르스를 그 강 위로 보냈소.
+
+> An island below Óbidos. Sugar for the tax man, and behind the cane, the forest, and in the forest, my pens.
+ko 오비두스 아래의 섬. 세리에게는 설탕을, 사탕수수 뒤에는 숲을, 숲속에는 내 우리를.
+
+> Rome called them abominations. I called them a new species, and I had bred every species I ever kept. I had the lures. They came to the lures.
+ko 로마는 그것들을 가증한 것이라 불렀습니다. 나는 새로운 종이라 불렀고, 나는 내가 키운 모든 종을 번식시켰지요. 나에겐 유인이 있었습니다. 그것들은 유인을 따라왔습니다.
+
+> And among them a young Mother, out of the clutch we carried from the station. Linnea's get. Growing.
+ko 그리고 그중에 어린 둥지어미가 있었습니다. 우리가 연구소에서 가져온 알에서 나온 것. 린네아의 새끼. 자라고 있었지요.
+
+> And a young Mother we netted on the mountain. My breeding stock.
+ko 그리고 산에서 그물로 잡은 어린 둥지어미. 내 번식용 개체였습니다.
+
+> Valadares wrote me a report from that island. It is the only honest account of it I have.
+ko 발라다르스가 그 섬에서 보고서를 보내왔소. 그 일에 대해 내가 가진 유일한 정직한 기록이오.
+
+> We came up the river at first light. Sugar on the banks, a white house, a doctor at the landing with his hat in his hand.
+ko 우리는 동틀 녘에 강을 거슬러 올라갔습니다. 강둑의 사탕수수, 하얀 저택, 그리고 모자를 손에 든 채 선착장에 선 박사.
+
+> Pieter! A boat on the river, below the point. The Crown's flag. Get them out of the old pens. All of them. Into the forest, now.
+ko 피터르! 강에 배가 있다, 곶 아래에. 왕관의 깃발이다. 낡은 우리에서 꺼내라. 전부. 숲으로, 지금.
+
+> They follow the lures, Doctor, nothing else. The keepers go first, and the animals stay inside the ring. Out of it they wander.
+ko 그것들은 유인만 따릅니다, 박사님. 사육사가 앞서가면 짐승들은 고리 안에 머뭅니다. 고리를 벗어나면 제멋대로 다닙니다.
+
+> Over the creek by a ford, then up the paths to the clearings. The young Mother roots best in the nest clearing, in the middle.
+ko 여울로 개울을 건너, 오솔길을 따라 공터로. 어린 둥지어미는 한가운데 있는 둥지 공터에서 가장 잘 뿌리내립니다.
+
+> A creature out of every lure's reach goes its own way. Bring a keeper to it.
+ko 모든 유인 범위를 벗어난 생물은 제멋대로 갑니다. 사육사를 그쪽으로 보내십시오.
+
+> The young Mother settles in the nest clearing.
+ko 어린 둥지어미가 둥지 공터에 자리 잡습니다.
+
+> The big egg. It is cracking. Pieter, the book. Write the hour.
+ko 큰 알이다. 금이 가고 있어. 피터르, 기록부. 시각을 적어라.
+
+> Wings. A Storm Sire. The first one ever bred by a man. Root him by her, and she will lay for him.
+ko 날개다. 폭풍 아비. 사람이 번식시킨 최초의 개체야. 그녀 곁에 뿌리내리게 하면 그녀가 그를 위해 알을 낳을 거다.
+
+> Hatchlings. They will sit in the canopy and watch the river for me. Nobody looks up at a bird.
+ko 새끼 와이번이다. 수관에 앉아 나 대신 강을 지켜볼 거다. 아무도 새를 올려다보지 않지.
+
+> They are all in the forest, Doctor. Quiet. I can hear the oars.
+ko 전부 숲에 들어갔습니다, 박사님. 조용히. 노 젓는 소리가 들립니다.
+
+> The canoes are rounding the point, Doctor. Not long now.
+ko 카누가 곶을 돌고 있습니다, 박사님. 얼마 남지 않았습니다.
+
+> The commission lands: musketeers in purple, a magistrate in black, and a man with a map case who looks at the ground before he looks at the house.
+ko 조사단이 상륙합니다: 보라색 옷의 머스킷병들, 검은 옷의 판사, 그리고 저택보다 땅을 먼저 살피는 지도 통을 든 남자.
+
+> Doctor Lindqvist. I carry an order of the Holy See and of His Majesty. You know its contents.
+ko 린드크비스트 박사. 나는 교황청과 국왕 폐하의 명령을 가지고 왔소. 그 내용은 알고 계시겠지.
+
+> Sugar, Desembargador. Sugar and a few goats. Search what you like.
+ko 설탕입니다, 판사님. 설탕과 염소 몇 마리뿐이지요. 마음껏 수색하십시오.
+
+> I have seen what you keep, Doctor. On the mountain. I will know its prints.
+ko 당신이 키우는 걸 본 적이 있소, 박사. 산에서. 그 발자국은 알아볼 수 있소.
+
+> I do not know what I am looking for, Doctor. So I will look at everything.
+ko 제가 무엇을 찾는지 모르겠습니다, 박사님. 그러니 전부 다 보겠습니다.
+
+> Keep them still, Doctor. A soldier sees what moves. The rest is just forest to him.
+ko 녀석들을 가만히 두세요, 박사님. 병사는 움직이는 것을 봅니다. 나머지는 그저 숲일 뿐이지요.
+
+> The Desembargador has come a long way. He will be hungry. I will ask him to dine.
+ko 데젬바르가도르께서 먼 길을 오셨소. 시장하실 게요. 저녁 식사에 모시겠소.
+
+> Dinner? Well. The search can spare its magistrate for an hour. Sergeant, your men with me.
+ko 저녁 식사라? 좋소. 수색은 판사 하나 없이 한 시간쯤은 버틸 수 있겠지. 중사, 부하들을 데리고 나를 따르게.
+
+> Go and eat, Desembargador. I am not hungry.
+ko 가서 드십시오, 데젬바르가도르. 저는 배고프지 않습니다.
+
+> A fine table, Doctor. Now. Back to work, men.
+ko 훌륭한 식탁이었소, 박사. 자. 다들 다시 일하러 가세.
+
+> A lure post at the west point, or at the old chapel, and they will go and look at it. Men always go and look.
+ko 서쪽 곶이나 옛 예배당에 유인 기둥을 세우면 그들은 가서 들여다볼 겁니다. 사람은 늘 가서 들여다보니까요.
+
+> A lure post set. A search party turns off its road to see what it is.
+ko 유인 기둥이 세워졌습니다. 수색대가 무엇인지 보려고 길을 벗어납니다.
+
+> A search party is coming near a pen. Keep them still, or move them away under a lure.
+ko 수색대가 우리 근처로 다가옵니다. 녀석들을 가만히 두거나, 유인으로 멀리 옮기십시오.
+
+> Found. They have seen one of the stock. Get it away under a lure before they shoot it.
+ko 발각되었습니다. 그들이 종축 하나를 보았습니다. 쏘기 전에 유인으로 빼내십시오.
+
+> The riders have crossed the creek at the west ford, Doctor. They are going up the paths now.
+ko 기병들이 서쪽 여울에서 개울을 건넜습니다, 박사님. 지금 오솔길을 오르고 있습니다.
+
+> Everything on this island walks from the middle out. We look in the middle.
+ko 이 섬의 모든 것은 한가운데서 바깥으로 걸어 나옵니다. 한가운데를 살핍시다.
+
+> Fresh prints. Three toes, a dragged claw. This way.
+ko 새 발자국입니다. 발가락 셋에, 질질 끈 발톱. 이쪽입니다.
+
+> There. You see it? Sugar and goats, the Doctor said.
+ko 저기. 보이십니까? 박사는 설탕과 염소뿐이라고 했지요.
+
+> No. Not that one. Pieter, move them. Move the others.
+ko 안 돼. 그건 안 돼. 피터르, 녀석들을 옮겨. 나머지를 옮겨.
+
+> They have found half of them, Doctor. If they find many more, they will burn the pens and the house with them.
+ko 그들이 절반을 찾아냈습니다, 박사님. 더 많이 찾으면 우리와 함께 집까지 불태울 겁니다.
+
+> The light is going. They will not search the forest in the dark.
+ko 해가 지고 있습니다. 어둠 속에서 숲을 뒤지지는 않을 겁니다.
+
+> Night. The commission camps at the landing to leave at dawn. Fires, a guard, the goats penned by the boats.
+ko 밤. 조사단은 새벽에 떠나려고 선착장에 야영합니다. 모닥불, 보초, 그리고 배 옆 우리에 갇힌 염소들.
+
+> Doctor! One of the young is up. It smells the goats. It is going for the camp!
+ko 박사님! 어린 녀석 하나가 일어났습니다. 염소 냄새를 맡았어요. 야영지로 갑니다!
+
+> A lure under its nose, right under it, or it will not turn. If it reaches those goats they will see everything.
+ko 유인을 코앞에, 바로 코밑에 대야 해. 아니면 돌아서지 않아. 저 염소들에게 닿으면 그들이 전부 보게 될 거야.
+
+> Got it. Easy now. Back to the forest, slowly.
+ko 잡았다. 진정해. 숲으로, 천천히.
+
+> It is back in the forest, Doctor. It is lying down.
+ko 숲으로 돌아갔습니다, 박사님. 엎드려 있습니다.
+
+> The young one is among the goats. A sentry fires; the camp is up with torches; the forest is full of eyes.
+ko 어린 녀석이 염소들 사이에 있습니다. 보초가 발포하고, 야영지는 횃불을 들고 일어나며, 숲은 눈으로 가득합니다.
+
+> Torches! Into the forest, all of you! Now we know where they are.
+ko 횃불을 들어라! 모두 숲으로! 이제 놈들이 어디 있는지 안다.
+
+> They have found nearly all of them, Doctor. They are bringing the pitch for the pens.
+ko 그들이 거의 전부 찾아냈습니다, 박사님. 우리에 바를 역청을 가져오고 있습니다.
+
+> Dawn. The commission walks down to its canoes.
+ko 새벽. 조사단이 카누로 내려갑니다.
+
+> We found what we found, Doctor. It will all be in my report, and in Rome.
+ko 찾을 만큼은 찾았소, 박사. 모두 내 보고서에 실릴 것이고, 로마에도 전해질 것이오.
+
+> You did not breed them, Doctor. Nobody breeds a thing like that. Somebody made it, long ago, and it is still being made.
+ko 당신이 그것들을 길러 낸 게 아니오, 박사. 저런 것을 길러 내는 자는 없소. 누군가 오래전에 만들었고, 지금도 만들어지고 있는 것이오.
+
+> Superstition. They evolved. Everything evolves.
+ko 미신이오. 그것들은 진화했소. 모든 것은 진화하오.
+
+> Three parties, Desembargador: the west paths, the middle and the east. The riders take the fields. I follow the prints.
+ko 세 무리로 나누지요, 데젬바르가도르: 서쪽 오솔길, 가운데, 그리고 동쪽. 기병들은 들판을 맡고, 저는 발자국을 따라가겠습니다.
+
+> They sleep in the clearings in the day. Walk close, and have your muskets ready: a sleeping one sees you at three steps.
+ko 놈들은 낮에는 빈터에서 잡니다. 가까이 걸어가되 머스킷을 준비하십시오: 자는 놈도 세 걸음 거리면 알아챕니다.
+
+> Pale claw marks on the ground are fresh prints. They lead to the ones that walk.
+ko 땅 위의 희미한 발톱 자국이 새 발자국입니다. 그것을 따라가면 돌아다니는 놈들이 나옵니다.
+
+> The Doctor asks me to dine. I will go, Valadares. Somebody must watch the man himself.
+ko 박사가 나를 식사에 초대했소. 가겠소, 발라다르스. 누군가는 그 사람 자체를 지켜봐야 하니.
+
+> Night. They will move in the dark: watch the camp and the goats.
+ko 밤입니다. 놈들은 어둠 속에서 움직일 겁니다: 야영지와 염소들을 지켜보십시오.
+
+> Enough. Burn the pens. Write it down, Desembargador: we found them.
+ko 됐습니다. 우리를 불태우십시오. 기록해 두십시오, 데젬바르가도르: 우리가 찾아냈다고.
+
+> Dawn, and the canoes. We found too little. He will say we found nothing.
+ko 새벽, 그리고 카누. 너무 적게 찾았습니다. 그는 우리가 아무것도 찾지 못했다고 말할 겁니다.
+
+> A specimen found. It wakes.
+ko 표본 발견. 깨어납니다.
+
+> They left at dawn. The Desembargador wrote his report. Valadares wrote another.
+ko 그들은 새벽에 떠났소. 데젬바르가도르는 자기 보고서를 썼고, 발라다르스는 또 다른 보고서를 썼지.
+
+> They found nothing. Nothing. I stood at the landing and waved my hat.
+ko 그들은 아무것도 찾지 못했소. 아무것도. 나는 선착장에 서서 모자를 흔들었지.
+
+> They found some, and burned what they found. The rest lay in the forest and did not move.
+ko 그들은 몇 마리를 찾아 찾은 것을 불태웠소. 나머지는 숲속에 엎드려 꼼짝하지 않았지.
+
+> They found most of them. I watched the pens burn from the house. I kept what was left.
+ko 그들은 대부분을 찾아냈소. 나는 집에서 우리가 타는 것을 지켜보았지. 남은 것은 지켰소.
+
+> And the Storm Sire flew over the canopy every evening after, and came back to the lure.
+ko 그리고 그 뒤로 폭풍 아비는 저녁마다 수관 위를 날다가 유인으로 돌아왔소.
+
+> He tells it as if he won. Valadares found enough on that island to know what it was, and he wrote it down.
+ko 그는 마치 이긴 것처럼 말하는군. 발라다르스는 그 섬에서 그것이 무엇인지 알 만큼은 찾아냈고, 그것을 기록했네.
+
+> And Lindqvist still believes the thing evolved. The Church told him what it was. He did not listen then either.
+ko 그리고 린드크비스트는 아직도 그것이 진화했다고 믿네. 교회가 그것이 무엇인지 말해 주었지. 그때도 그는 듣지 않았네.
+
+> We burned the pens we found. The Doctor stood at the landing with his hat in his hand, and did not look at the smoke.
+ko 우리는 찾아낸 우리를 불태웠습니다. 박사는 모자를 손에 든 채 선착장에 서서 연기를 쳐다보지 않았지요.
+
+> Lindqvist told me Valadares came away with nothing. Valadares' report is on my desk. It runs to forty pages.
+ko 린드크비스트는 발라다르스가 빈손으로 돌아갔다고 내게 말했네. 발라다르스의 보고서는 내 책상 위에 있네. 마흔 쪽에 달하지.
+
+> We left at dawn with half a report. I knew they were there. I could smell them.
+ko 우리는 반쪽짜리 보고서를 들고 새벽에 떠났습니다. 놈들이 거기 있다는 걸 알았습니다. 냄새가 났으니까요.
+
+> The commission has found the stock. By Rome's order the pens are burned.
+ko 조사단이 종축을 찾아냈습니다. 로마의 명령에 따라 우리가 불태워집니다.
+
+> My leg. Pieter, the lures. Keep them together.
+ko 내 다리. 피터르, 유인을. 녀석들을 한데 모아 둬.
+
+> Lindqvist's guards are Assembly men now, paid in sugar.
+ko 린드크비스트의 경비병은 이제 설탕으로 품삯을 받는 의회 사람들입니다.
+
+> Pieter did not come back from the mountain. Two keepers carry the lures.
+ko 피터르는 산에서 돌아오지 않았습니다. 사육사 둘이 유인을 나릅니다.
+
+> An island below Óbidos, the dry season 2772: the fazenda.
+ko 오비두스 아래의 섬, 2772년 건기: 파젠다.
+
+> The pens in the forest, and the lure.
+ko 숲속의 우리, 그리고 유인.
+
+> The Crown's commission lands.
+ko 왕관의 조사단이 상륙합니다.
+
+> The Storm Sire over the canopy.
+ko 수관 위의 폭풍 아비.
+
+> The lower Amazon, the dry season 2772. You are Lindqvist's breeding stock on his island, and the people who keep it with the lures.
+ko 아마존 하류, 2772년 건기. 당신은 섬에 있는 린드크비스트의 번식용 종축이자, 유인으로 그것을 관리하는 사람들입니다.
+
+> The creatures obey only near a lure. Walk them from the old pens into the deep forest before the Crown's commission lands, then keep them still and hidden until it leaves at dawn.
+ko 생물들은 유인 근처에서만 복종합니다. 왕관의 조사단이 상륙하기 전에 옛 우리에서 깊은 숲으로 데려간 뒤, 새벽에 조사단이 떠날 때까지 가만히 숨겨 두십시오.
+
+> Nothing bites while the commission is on the island. If it finds three quarters of the stock, Rome's order is carried out.
+ko 조사단이 섬에 있는 동안에는 아무것도 물지 않습니다. 조사단이 종축의 4분의 3을 찾으면 로마의 명령이 집행됩니다.
+
+> The lower Amazon, the dry season 2772. You are the Crown's commission: Duarte Valadares, Desembargador Fonseca and their musketeers, with Rome's order.
+ko 아마존 하류, 2772년 건기. 당신은 로마의 명령을 받은 왕관의 조사단입니다: 두아르트 발라다르스, 폰세카 데젬바르가도르, 그리고 그들의 머스킷병.
+
+> Search the island. Find the specimens Lindqvist hides in the forest and destroy half of them before your canoes leave at dawn. Valadares must live.
+ko 섬을 수색하십시오. 린드크비스트가 숲에 숨긴 표본을 찾아, 새벽에 카누가 떠나기 전에 절반을 없애십시오. 발라다르스는 살아남아야 합니다.
+
+> The commission left at dawn. It found {found} of the {young_n} young; {unfound} were never found.
+ko 조사단은 새벽에 떠났습니다. 어린 것 {young_n}마리 중 {found}마리를 찾았고, {unfound}마리는 끝내 찾지 못했습니다.
+
+> The Storm Sire hatched on the island.
+ko 섬에서 폭풍 아비가 부화했습니다.
+
+> The magistrate dined at the big house.
+ko 판사가 큰 저택에서 식사했습니다.
+
+> Found
+ko 발견됨
+
+> The commission found {found} specimens and destroyed {destroyed} by Rome's order.
+ko 조사단은 표본 {found}마리를 찾아 로마의 명령에 따라 {destroyed}마리를 없앴습니다.
+
+> Not on the island: Lindqvist breeds only from his stock.
+ko 섬에서는 불가: 린드크비스트는 자기 종축에서만 번식시킵니다.
+
+> NEW: THE STORM SIRE. A flying father: up, he flies and dives to bite; ROOTED beside the Mother he lands, and she lays the eggs of his line.
+ko 신규: 폭풍 아비. 날아다니는 아비: 뿌리 뽑힌 상태에서는 날아다니다 급강하해 물고, 어미 곁에 뿌리내리면 내려앉아 어미가 그의 혈통의 알을 낳습니다.
+
+> NEW: THE HATCHLINGS. Pick them on the Mother's card while the Storm Sire is rooted by her: little flyers, two to an egg. They bite only flyers, but they see far over the forest.
+ko 신규: 새끼 와이번. 폭풍 아비가 어미 곁에 뿌리내린 동안 어미의 명령 카드에서 고르십시오: 작은 비행 유닛으로, 알 하나에 둘씩 나옵니다. 비행 유닛만 물지만 숲 너머 멀리까지 봅니다.
+
+> The young Mother
+ko 어린 어미
+
+> A young Brood Mother of Lindqvist's stock, not yet grown: his breeding animal.
+ko 아직 다 자라지 않은 린드크비스트 종축의 어린 둥지어미: 그의 번식용 동물입니다.
+
+> Keeper
+ko 사육사
+
+> One of Lindqvist's keepers, a musket on his back and a brass lure on a chain.
+ko 린드크비스트의 사육사 중 한 명으로, 등에는 머스킷을, 사슬에는 황동 유인을 달고 있습니다.
+
+> Assembly guard
+ko 의회 경비병
+
+> A Free Assembly man hired to guard the fazenda after Paris: he asks no questions.
+ko 파리 이후 파젠다를 지키려고 고용된 자유 의회 사람: 아무것도 묻지 않습니다.
+
+> The commission's magistrate, a judge of the Relação, with Rome's order.
+ko 로마의 명령을 받은 조사단의 판사이자 항소법원 판관입니다.
+
+> Lindqvist's fazenda
+ko 린드크비스트의 파젠다
+
+> The island
+ko 섬
+
+> Dry season 2772
+ko 2772년 건기
+
+> Lindqvist breeds the specimens on an island below Óbidos, against Rome's verdict.
+ko 린드크비스트는 로마의 판결을 거슬러 오비두스 아래의 섬에서 표본을 번식시킵니다.
+
+> The commission searched the island and found nothing of what Lindqvist keeps.
+ko 조사단은 섬을 수색했으나 린드크비스트가 기르는 것을 하나도 찾지 못했습니다.
+
+> The commission found some of Lindqvist's stock and burned it; the rest was never found.
+ko 조사단은 린드크비스트의 종축 일부를 찾아 불태웠고, 나머지는 끝내 찾지 못했습니다.
+
+> The commission found most of Lindqvist's stock and burned the pens.
+ko 조사단은 린드크비스트의 종축 대부분을 찾아 우리를 불태웠습니다.
+
+> Young never found on the island: %s.
+ko 섬에서 끝내 찾지 못한 어린 것: %s.
+
+> A Storm Sire hatched on the island: the first bred by a man.
+ko 섬에서 폭풍 아비가 부화했습니다: 사람이 번식시킨 첫 번째입니다.
+
+> Valadares' commission destroyed half of Lindqvist's stock.
+ko 발라다르스의 조사단이 린드크비스트 종축의 절반을 없앴습니다.
+
+> The Fazenda's Study
+ko 파젠다의 서재
+
+> Lindqvist's study in the big house on the island: jars, the stud book, a window on the forest where the pens are.
+ko 섬의 큰 저택에 있는 린드크비스트의 서재: 표본 병, 혈통 대장, 우리가 있는 숲으로 난 창.
+
+> The fazenda's study on the island below Óbidos: the stud book open on the desk, the forest dark in the window.
+ko 오비두스 아래 섬에 있는 파젠다의 서재: 책상 위에 펼쳐진 혈통 대장, 창밖으로 어두운 숲.
+
+> The commission has gone down the river. I wrote the Storm Sire's hatching hour in the book myself.
+ko 조사단은 강을 따라 내려갔소. 폭풍 아비가 부화한 시각은 내가 직접 대장에 적었지.
+
+> Rome calls it a monster. I call it a breed, the first of its line. Every breed needs patience and a good fence.
+ko 로마는 그것을 괴물이라 부르오. 나는 그것을 품종이라 부르지, 그 혈통의 첫 번째라고. 모든 품종에는 인내와 튼튼한 울타리가 필요하오.
+
+> Valadares said it was made, not born. A Crown man's superstition. Everything that lives was born.
+ko 발라다르스는 그것이 태어난 게 아니라 만들어졌다고 했소. 왕관 사람의 미신이지. 살아 있는 모든 것은 태어났소.
+
+> They burned the pens they found. I count the ones that are left every morning. The stud book is thinner.
+ko 그들은 찾아낸 우리를 불태웠소. 나는 아침마다 남은 것을 센다오. 혈통 대장이 얇아졌지.
+
+> Valadares found half of them and burned them. He wrote that he could smell the rest.
+ko 발라다르스는 절반을 찾아 불태웠소. 나머지는 냄새로 알 수 있었다고 적었더군.
+
+> The Storm Sire's hour is in the stud book in my hand. The Doctor checks it twice.
+ko 폭풍 아비의 시각은 제 손에 든 혈통 대장에 있습니다. 박사님은 그것을 두 번씩 확인하십니다.
+
+> I paddled the commission down to Óbidos. The judge slept. Senhor Valadares did not.
+ko 제가 조사단을 오비두스까지 노 저어 모셨습니다. 판사님은 주무셨지요. 발라다르스 나리는 주무시지 않았고요.
+
+> The cages stand empty in the store. The animals are on the island now, in the forest.
+ko 창고의 우리들은 비어 있습니다. 동물들은 이제 섬에, 숲속에 있습니다.
+
+> I searched his island for the Crown. I found enough to know, and not enough to end it.
+ko 나는 왕관을 위해 그의 섬을 뒤졌습니다. 알기에는 충분했지만, 끝내기에는 부족했습니다.

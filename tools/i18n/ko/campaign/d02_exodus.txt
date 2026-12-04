@@ -1,0 +1,436 @@
+# Korean for tools/i18n/campaign/d02_exodus.txt (see docs/more_languages.md)
+
+> The Honest One
+ko 정직한 자
+
+> The machine's seed
+ko 기계의 씨앗
+
+> Fürth fell to the machine: its seed stands in the guild's own works. Burn it before the families can leave.
+ko 퓌르트가 기계에 넘어갔습니다: 그 씨앗이 길드의 공방 안에 서 있습니다. 가족들이 떠날 수 있도록 그것을 불태우십시오.
+
+> Load the family carts: {loaded} of {carts_n}. Move any of your men to a cart at its barn and keep him there a moment: the family climbs in.
+ko 가족 수레에 태우십시오: {loaded}/{carts_n}. 아군 아무나 헛간의 수레로 보내 잠시 머물게 하면 가족이 올라탑니다.
+
+> Load the family carts: {loaded} of {carts_n}. A man at each cart's barn a moment.
+ko 가족 수레에 태우기: {loaded}/{carts_n}. 수레마다 헛간에 한 명을 잠시 세우십시오.
+
+> Load the drawings: bring Meister Hollweg to his own barn, west of the yard. Only he knows which chests.
+ko 설계도를 실으십시오: 홀베크 장인을 작업장 서쪽의 그의 헛간으로 데려가십시오. 어느 상자인지 그만 압니다.
+
+> Jakob is waiting by the yard. Bring Meister Hollweg to him: he has something to say.
+ko 야코프가 작업장 옆에서 기다리고 있습니다. 홀베크 장인을 그에게 데려가십시오: 할 말이 있다고 합니다.
+
+> The commissary's riders come in {clock:riders}. Whatever is not loaded by then stays behind.
+ko 병참관의 기병이 {clock:riders} 뒤 도착합니다. 그때까지 싣지 못한 것은 남겨집니다.
+
+> Get the carts down the valley to the barges on the Main: {families_out} of {carts_n} families out. Keep fighters by every cart: riders who stand round a cart with none of yours by it TAKE it.
+ko 수레를 골짜기 아래 마인강의 바지선까지 데려가십시오: {carts_n}가족 중 {families_out}가족 탈출. 모든 수레 곁에 전투원을 두십시오: 아군이 아무도 없는 수레를 기병이 둘러싸면 수레를 빼앗아 갑니다.
+
+> Carts to the barges: {families_out} of {carts_n} out. Keep fighters by every cart.
+ko 수레를 거룻배로: {carts_n}대 중 {families_out}대 출발. 모든 수레 곁에 전투원을 두십시오.
+
+> Meister Hollweg must live. Hurt, he falls back to the carts.
+ko 홀베크 장인은 살아남아야 합니다. 다치면 수레 쪽으로 물러납니다.
+
+> Hold the brook bridge until the last barge is loaded: {clock:last_barge}.
+ko 마지막 거룻배에 짐을 다 실을 때까지 개울 다리를 지키십시오: {clock:last_barge}.
+
+> Build the Ratchet Turret at the bridge's foot: send a Winder to its site.
+ko 다리 어귀에 래칫 포탑을 건설하십시오: 태엽공을 건설 부지로 보내십시오.
+
+> The last barge is loaded. Get Meister Hollweg aboard: walk him onto the jetty.
+ko 마지막 거룻배에 짐을 다 실었습니다. 홀베크 장인을 배에 태우십시오: 부두로 걸어가게 하십시오.
+
+> The bargemen cast off in {clock:cast_off}.
+ko 뱃사공들이 {clock:cast_off} 후에 출항합니다.
+
+> After them: over the Rednitz bridge and down the valley. The guild's only road to the Main runs through it.
+ko 그들을 쫓으십시오: 레드니츠 다리를 건너 골짜기 아래로. 길드가 마인강으로 갈 길은 그곳뿐입니다.
+
+> Take the carts: {carts_taken} taken. Stand men round a cart with none of the guild's fighters by it. Rome's order is to take, not to kill.
+ko 수레를 압류하십시오: {carts_taken}대 압류. 길드 전투원이 곁에 없는 수레를 병사들로 둘러싸십시오. 로마의 명령은 죽이는 것이 아니라 압류하는 것입니다.
+
+> Take Meister Hollweg alive before the last barge: bring him down and stand a man by him.
+ko 마지막 거룻배가 떠나기 전에 홀베크 장인을 생포하십시오: 그를 쓰러뜨리고 곁에 병사 한 명을 세우십시오.
+
+> The Exodus
+ko 탈출
+
+> Fürth, February 2771. The Crown's commissary rides with Rome's verdict. Meister Hollweg does not wait for him: by night the guild leaves the Crown, with its families, down the frozen road to the Main.
+ko 퓌르트, 2771년 2월. 왕관의 감독관이 로마의 판결을 가지고 달려옵니다. 홀베크 장인은 그를 기다리지 않습니다. 밤에 길드는 가족들과 함께 왕관을 떠나 얼어붙은 길을 따라 마인강으로 내려갑니다.
+
+> Meister Hollweg's guild and its families, leaving Fürth by night.
+ko 밤에 퓌르트를 떠나는 홀베크 장인의 길드와 그 가족들.
+
+> The Crown's commissary with Rome's verdict, Colonel von Rauch's riders and guns, and Father Ferrer as Rome's witness.
+ko 로마의 판결을 가진 왕관의 감독관, 폰 라우흐 대령의 기병과 대포, 그리고 로마의 증인인 페레르 신부.
+
+> Nuremberg's masters. Fürth is emptying.
+ko 뉘른베르크의 장인들. 퓌르트가 비어 갑니다.
+
+> Master Ulrich
+ko 울리히 장인
+
+> Commissary Brandt
+ko 브란트 감독관
+
+> Fürth to the Main
+ko 퓌르트에서 마인강까지
+
+> Ten months after Rome I signed the commissary's orders myself. Seize the works at Fürth. Stop every machine that winds itself.
+ko 로마 공의회 열 달 뒤, 나는 감독관의 명령서에 직접 서명했소. 퓌르트의 공방을 압류하라. 스스로 태엽을 감는 기계는 모두 멈추라.
+
+> Hollweg was told the commissary was coming. He did not wait for him.
+ko 홀베크는 감독관이 온다는 말을 들었소. 그는 기다리지 않았지.
+
+> I called it a rescue. The Crown meant to melt our works, and the families had lived off those works for three generations.
+ko 나는 그것을 구출이라 불렀습니다. 왕관은 우리 공방을 녹이려 했고, 그 가족들은 삼대째 그 공방으로 먹고살았습니다.
+
+> We rang the night bell at the barn. By morning Fürth was empty.
+ko 우리는 헛간에서 밤종을 울렸습니다. 아침이 되자 퓌르트는 텅 비어 있었습니다.
+
+> Father Ferrer rode with the commissary as Rome's witness. He kept a diary of it in that small Catalan hand of his. I have it still.
+ko 페레르 신부가 로마의 증인으로 감독관과 동행했소. 그는 그 작은 카탈루냐식 글씨로 일지를 남겼지. 나는 아직 그것을 가지고 있소.
+
+> We were a day's ride off when the dogs found their scent. The guild was already on the road.
+ko 개들이 냄새를 찾았을 때 우리는 하루 거리 떨어져 있었습니다. 길드는 이미 길 위에 있었지요.
+
+> Every family to its cart. Every machine that can walk, wind it. We leave tonight.
+ko 모든 가족은 수레로. 걸을 수 있는 기계는 전부 태엽을 감아라. 오늘 밤 떠난다.
+
+> The carts wait at the barns, Meister. Send one of ours to each and the family climbs in. The marked ones on the map.
+ko 수레는 헛간마다 대기하고 있습니다, 장인님. 우리 쪽 사람을 하나씩 보내면 가족이 올라탑니다. 지도에 표시된 곳들입니다.
+
+> Your spring cart winds anything that stands on the brass plates round it. Keep the soldiers near it on the road and they never run down.
+ko 장인님의 태엽 수레는 둘레의 황동판 위에 선 것은 무엇이든 태엽을 감아 줍니다. 길에서 병사들을 그 곁에 두면 태엽이 풀리지 않습니다.
+
+> The Clock Soldiers know the shield wall now, Meister. Raise their shields with SHIELD FORWARD on their card when the muskets face them.
+ko 이제 태엽병들이 방패벽을 압니다, 장인님. 머스킷이 그들을 향하면 명령 카드의 방패 전방으로 방패를 드십시오.
+
+> A family climbs into its cart.
+ko 한 가족이 수레에 올라탑니다.
+
+> And the drawings. Every sheet of the Perpetual. Nobody touches those chests but me.
+ko 그리고 설계도. 영구기관의 도면 한 장 한 장 전부. 그 상자들은 나 말고 아무도 손대지 마라.
+
+> The drawings are aboard. If they take that cart, they take forty years of my life.
+ko 설계도를 실었다. 그 수레를 빼앗기면 내 인생 사십 년을 빼앗기는 것이다.
+
+> No drawings this time. I left them in Nuremberg for the people. I carry the Perpetual in my head.
+ko 이번엔 설계도가 없다. 사람들을 위해 뉘른베르크에 두고 왔지. 영구기관은 내 머릿속에 있다.
+
+> Meister. Before you go. Come here, please.
+ko 장인님. 떠나시기 전에. 이리 좀 와 주십시오.
+
+> I am not coming, Meister. I told Father Ferrer what I found, and I will tell the commissary.
+ko 저는 가지 않겠습니다, 장인님. 제가 찾은 것을 페레르 신부님께 말씀드렸고, 감독관에게도 말할 겁니다.
+
+> They will melt everything, Jakob. Everything we built.
+ko 그들은 전부 녹여 버릴 거다, 야코프. 우리가 만든 모든 것을.
+
+> Then let them. I would rather melt a wheel than see it take out its own stop-work again. God keep you, Meister.
+ko 그러라고 하십시오. 톱니바퀴가 또 스스로 정지 장치를 빼내는 걸 보느니 녹이는 편이 낫습니다. 하느님께서 지켜 주시길, 장인님.
+
+> Jakob walks up the street to the Crown's camp, and does not look back.
+ko 야코프는 거리를 따라 왕관의 진영으로 걸어가고, 돌아보지 않습니다.
+
+> Jakob would have known which wheels to leave behind. I shall have to guess.
+ko 야코프라면 어떤 톱니바퀴를 두고 가야 할지 알았을 텐데. 나는 짐작할 수밖에 없겠군.
+
+> Riders on the Bamberg road, Meister. Not long now.
+ko 밤베르크 길에 기병들입니다, 장인님. 얼마 남지 않았습니다.
+
+> The carts nobody loaded stay at their barns. Those families stay in Fürth.
+ko 아무도 싣지 않은 수레는 헛간에 남습니다. 그 가족들은 퓌르트에 남습니다.
+
+> The machine sits in my own works. My own tower. Burn its seed, or no cart leaves this yard.
+ko 기계가 내 공방에 들어앉았다. 내 탑에. 그 씨앗을 태워라. 아니면 어떤 수레도 이 마당을 떠나지 못한다.
+
+> It is down. Now the families. Quickly.
+ko 무너졌다. 이제 가족들이다. 서둘러라.
+
+> Dogs, Meister! They are early! The carts must go now!
+ko 개들입니다, 장인님! 일찍 왔습니다! 수레가 지금 떠나야 합니다!
+
+> West over the Rednitz, then down the valley to the Main. Keep a fighter by every cart.
+ko 서쪽으로 레드니츠강을 건너, 골짜기를 따라 마인강으로. 모든 수레 곁에 전투원을 두어라.
+
+> They will not shoot the carts, Meister. They will stand round one until it is theirs. Drive them off it and the bar empties.
+ko 그들은 수레를 쏘지 않을 겁니다, 장인님. 자기네 것이 될 때까지 둘러쌀 뿐입니다. 쫓아내면 막대가 비워집니다.
+
+> Riders in the valley! They came round by the Würzburg track, from the north!
+ko 골짜기에 기병들이다! 북쪽에서 뷔르츠부르크 길로 돌아왔다!
+
+> Dogs on the slope, Meister, and riders behind them! They have our scent!
+ko 비탈에 개들입니다, 장인님, 그 뒤에 기병들도! 우리 냄새를 맡았습니다!
+
+> More riders on the track!
+ko 길에 기병이 더 있다!
+
+> The commissary's column is in the yard behind us. Musketeers, and guns.
+ko 감독관의 종대가 우리 뒤 마당에 있습니다. 머스킷병과 대포입니다.
+
+> The commissary's column is in the yard behind us. Musketeers, and more nets than guns.
+ko 감독관의 종대가 우리 뒤 마당에 있습니다. 머스킷병, 그리고 대포보다 그물이 더 많습니다.
+
+> In the empty works, red lights. The machine has come out of Nuremberg for what we left.
+ko 텅 빈 공방에 붉은 불빛. 기계가 우리가 남긴 것을 노리고 뉘른베르크에서 나왔습니다.
+
+> Let it have the walls. It will meet the commissary before it meets us.
+ko 벽은 가지라고 해라. 우리보다 감독관을 먼저 만날 테니.
+
+> A cart is taken. Its family goes back to Fürth under the Crown's guard.
+ko 수레 하나를 빼앗겼습니다. 그 가족은 왕관의 호위 아래 퓌르트로 돌아갑니다.
+
+> Get round that cart before it reaches their camp and it is ours again!
+ko 저 수레가 그들 진영에 닿기 전에 에워싸면 다시 우리 것이다!
+
+> The cart is the guild's again, and turns back for the Main.
+ko 수레가 다시 길드의 것이 되어 마인강으로 방향을 돌립니다.
+
+> The drawings! They have the drawings!
+ko 설계도! 설계도를 빼앗겼다!
+
+> Halt. All of you. Let them go, God help them. One minute.
+ko 멈춰라. 모두. 보내 줘라, 하느님 그들을 도우소서. 일 분이다.
+
+> Colonel! You have the Crown's orders!
+ko 대령! 왕관의 명령을 받지 않았소!
+
+> Von Rauch remembered the bells of Nuremberg. Go, now, while he looks away!
+ko 폰 라우흐가 뉘른베르크의 종을 기억했다. 가라, 지금, 그가 눈을 돌린 사이에!
+
+> The minute is up. After them.
+ko 일 분 지났다. 추격하라.
+
+> The Main at last: the barges at the jetty, the bargemen stamping their feet in the snow.
+ko 마침내 마인강: 부두의 거룻배들, 눈 속에서 발을 구르는 뱃사공들.
+
+> We set up the travelling clock by the brook, Meister. Its field winds anything near it. Five of the journeymen came over on the first barge: they are yours. There is a turret in the crates.
+ko 개울가에 이동식 시계를 세웠습니다, 장인님. 그 지대는 가까이 있는 것은 무엇이든 태엽을 감습니다. 직공 다섯 명이 첫 거룻배로 건너왔습니다: 장인님 휘하입니다. 상자 안에 포탑도 있습니다.
+
+> Hold the bridge until the last barge is loaded. The shields in front, the turret behind them.
+ko 마지막 거룻배에 짐을 다 실을 때까지 다리를 지켜라. 방패는 앞에, 포탑은 그 뒤에.
+
+> Send a Winder to the turret's site at the bridge's foot. It builds it with the guild's last coins.
+ko 다리 어귀의 포탑 부지로 태엽공을 보내라. 길드의 마지막 돈으로 그것을 짓는다.
+
+> A barge pushes off down the Main.
+ko 거룻배 한 척이 마인강을 따라 떠납니다.
+
+> The rearguard is gone, Meister! They are on the landing: get to the barges before they lay hands on you!
+ko 후위가 무너졌습니다, 장인님! 그들이 선착장에 왔습니다: 붙잡히기 전에 거룻배로 가십시오!
+
+> The bank is quiet. The bargemen hurry the last crates aboard.
+ko 강둑이 조용합니다. 뱃사공들이 마지막 상자들을 서둘러 싣습니다.
+
+> The last barge is loaded, Meister! Come aboard, now!
+ko 마지막 거룻배를 다 실었습니다, 장인님! 지금 타십시오!
+
+> Cast off. Mind the ice by the piers.
+ko 출항. 교각 옆 얼음을 조심해라.
+
+> The bargemen could wait no longer. The last barge left without the Meister.
+ko 뱃사공들은 더 기다릴 수 없었습니다. 마지막 거룻배는 장인 없이 떠났습니다.
+
+> Every cart was taken on the road. There was nothing left to save.
+ko 모든 수레를 길에서 빼앗겼습니다. 구할 것이 아무것도 남지 않았습니다.
+
+> I am hit. Keep them off me, they want me alive.
+ko 맞았다. 그들을 막아라, 날 산 채로 잡으려 한다.
+
+> The commissary's men close round Meister Hollweg. He is taken alive.
+ko 감독관의 병사들이 홀베크 장인을 에워쌉니다. 그는 생포되었습니다.
+
+> By the Council of Rome and the King's seal: the works at Fürth are the Crown's. Ride.
+ko 로마 공의회와 국왕의 옥새에 따라: 퓌르트의 공방은 왕관의 것이다. 출발하라.
+
+> Take the carts, Commissary. Do not harm the families. And I want Hollweg alive, to answer.
+ko 수레를 압류하십시오, 감독관. 가족들을 해치지 마시오. 그리고 홀베크는 산 채로, 심문에 답하게 하시오.
+
+> My riders take a cart by standing round it with none of theirs by it. Bring Hollweg down and stand a man by him: he is taken.
+ko 내 기병들은 저쪽 사람이 곁에 없는 수레를 에워싸서 압류합니다. 홀베크를 쓰러뜨리고 곁에 한 명을 세우면 생포입니다.
+
+> They are on the road west. The barges on the Main will not wait for us.
+ko 그들은 서쪽 길에 있습니다. 마인강의 거룻배는 우리를 기다려 주지 않습니다.
+
+> The machine is in the works behind us. Watch the rear.
+ko 기계가 우리 뒤 공방에 있습니다. 후방을 경계하십시오.
+
+> The reserve is on the track, Commissary. Three more muskets and a rider.
+ko 예비대가 길에 있습니다, 감독관. 머스킷 셋과 기병 하나가 더 옵니다.
+
+> He is taken. God forgive us both, Meister.
+ko 그는 붙잡혔습니다. 하느님, 우리 둘 다 용서하소서, 장인님.
+
+> The last barge is gone down the Main. He is beyond the Crown now.
+ko 마지막 거룻배가 마인강을 따라 떠났습니다. 이제 그는 왕관의 손이 닿지 않는 곳에 있습니다.
+
+> Tick. Tock. The works are empty.
+ko 째깍. 째깍. 공방은 비었다.
+
+> We went down the Main to the sea, and at Hamburg we took ship. Nobody there asked what was in the crates.
+ko 우리는 마인강을 따라 바다로 내려갔고, 함부르크에서 배를 탔습니다. 그곳에선 아무도 상자 안에 뭐가 있는지 묻지 않았습니다.
+
+> Nearly every family came with us. I counted them on the deck, every morning.
+ko 거의 모든 가족이 함께 왔습니다. 저는 매일 아침 갑판에서 그들을 세었습니다.
+
+> Some of the families came. The others went back to Fürth in the Crown's carts.
+ko 일부 가족이 왔습니다. 나머지는 왕관의 수레에 실려 퓌르트로 돌아갔습니다.
+
+> Few of the families came. There was room on the deck to walk.
+ko 따라온 가족은 얼마 되지 않았습니다. 갑판에 걸어 다닐 자리가 있었지요.
+
+> And the drawings came with me. Every sheet.
+ko 그리고 설계도도 함께 왔습니다. 한 장도 빠짐없이.
+
+> The drawings stayed with the Crown. I drew them again from memory, on the ship.
+ko 설계도는 왕관에 남았습니다. 저는 배 위에서 기억에 의지해 다시 그렸습니다.
+
+> Jakob stayed. I wrote to him from Hamburg. He never answered.
+ko 야코프는 남았습니다. 함부르크에서 편지를 썼지만, 그는 끝내 답하지 않았습니다.
+
+> The ship's manifest said: machinery, for a mine in the southern highlands of Brazil. The clerk at Hamburg did not ask whose mine.
+ko 선적 목록에는 이렇게 적혀 있었습니다: 기계류, 브라질 남부 고원의 광산용. 함부르크의 서기는 누구의 광산인지 묻지 않았습니다.
+
+> He calls it a rescue. The law calls it desertion, and so do I. The guild left the Crown that night and took its families with it.
+ko 그는 그것을 구출이라 부르오. 법은 그것을 탈영이라 부르고, 나도 그렇소. 그날 밤 길드는 가족들을 데리고 왕관을 떠났소.
+
+> I do not blame the families. Someone told them the Crown was coming for their children's bread, and they believed him. It was Hollweg who told them.
+ko 나는 가족들을 탓하지 않소. 누군가 왕관이 아이들의 빵을 빼앗으러 온다고 말했고, 그들은 그 말을 믿었지. 그렇게 말한 사람은 홀베크였소.
+
+> Hollweg in the Crown's custody, twenty-four years before he came to my fire. That is not how it went.
+ko 홀베크가 내 난롯가에 오기 스물네 해 전에 왕관에 붙잡혔다니. 그렇게 된 일이 아니오.
+
+> We brought him to Rome in irons, and the carts back to Fürth. The commissary called it a success.
+ko 우리는 그를 쇠사슬에 묶어 로마로 데려왔고, 수레는 퓌르트로 돌려보냈소. 감독관은 그것을 성공이라 불렀지.
+
+> Fürth, February 2771. The night bell: the guild loads its carts.
+ko 퓌르트, 2771년 2월. 밤종: 길드가 수레에 짐을 싣습니다.
+
+> Jakob stays.
+ko 야코프는 남습니다.
+
+> The road down the frozen valley.
+ko 얼어붙은 골짜기를 내려가는 길.
+
+> Hamburg: the ships to Brazil.
+ko 함부르크: 브라질로 가는 배.
+
+> Fürth, February 2771, night. The Crown's commissary is coming with Rome's verdict: seize the works, stop the machines. Meister Hollweg leaves first.
+ko 퓌르트, 2771년 2월, 밤. 왕관의 감독관이 로마의 판결을 가지고 옵니다: 공방을 압류하고 기계를 멈추라. 홀베크 장인이 먼저 떠납니다.
+
+> Load the family carts at their barns, then guard them down the valley to the barges on the Main. Riders take any cart with none of your fighters by it.
+ko 헛간에서 가족 수레에 짐을 실은 뒤, 골짜기를 따라 마인강의 거룻배까지 호위하십시오. 기병은 아군 전투원이 곁에 없는 수레를 빼앗습니다.
+
+> Meister Hollweg must reach the last barge. The commissary wants him alive.
+ko 홀베크 장인은 마지막 거룻배에 닿아야 합니다. 감독관은 그를 산 채로 잡으려 합니다.
+
+> Fürth, February 2771. You are the Crown's commissary, with Colonel von Rauch's men and Father Ferrer as Rome's witness.
+ko 퓌르트, 2771년 2월. 당신은 왕관의 감독관이며, 폰 라우흐 대령의 병사들과 로마의 증인 페레르 신부가 함께합니다.
+
+> The guild is fleeing for the Main. Take its carts, and take Meister Hollweg alive before the last barge leaves. The machine is behind you.
+ko 길드가 마인강으로 달아나고 있습니다. 수레를 압류하고, 마지막 거룻배가 떠나기 전에 홀베크 장인을 생포하십시오. 기계가 뒤에 있습니다.
+
+> The guild left Fürth. {families_out} of {carts_n} families reached the barges; {carts_taken} carts were taken on the road.
+ko 길드가 퓌르트를 떠났습니다. {carts_n}가족 중 {families_out}가족이 거룻배에 닿았고, 길에서 수레 {carts_taken}대를 빼앗겼습니다.
+
+> The drawings went with Hollweg.
+ko 설계도는 홀베크와 함께 갔습니다.
+
+> The drawings were taken by the Crown.
+ko 설계도는 왕관이 압수했습니다.
+
+> Jakob stayed with the Crown.
+ko 야코프는 왕관 곁에 남았습니다.
+
+> {families_left} families were never loaded.
+ko {families_left}가족은 끝내 수레에 오르지 못했습니다.
+
+> Taken alive
+ko 생포
+
+> Meister Hollweg is in the Crown's custody. {carts_taken} carts were taken on the road.
+ko 홀베크 장인은 왕관에 구금되었습니다. 길에서 수레 {carts_taken}대를 압류했습니다.
+
+> The works are being left: nothing more is built or made in Fürth.
+ko 공방을 버리고 떠납니다: 퓌르트에서는 더 이상 아무것도 짓거나 만들 수 없습니다.
+
+> The travelling clock
+ko 이동식 시계
+
+> NEW: THE RATCHET TURRET. A gun of screws that stands still and fires at ground and air. It must stand linked to a gear field: at the landing a Winder builds one by the travelling clock, the rearguard's last stand.
+ko 신규: 래칫 포탑. 제자리에 서서 지상과 공중을 쏘는 나사 포입니다. 톱니바퀴 지대에 연결되어 있어야 합니다: 선착장에서 태엽공이 이동식 시계 곁에 하나를 짓습니다. 후위의 마지막 저항입니다.
+
+> NEW: SHIELD WALL. Your Clock Soldiers are drilled to it: press SHIELD FORWARD on their card and they walk slower but take half from shots in front. Raise it facing the muskets.
+ko 신규: 방패벽. 태엽병들이 훈련을 마쳤습니다: 명령 카드의 방패 전방을 누르면 느리게 걷지만 정면 사격 피해를 절반만 받습니다. 머스킷을 향해 드십시오.
+
+> The spring cart
+ko 태엽 수레
+
+> The drawings cart
+ko 설계도 수레
+
+> Hollweg's travelling spring on a cart: every machine of the guild on the brass plates round it is wound.
+ko 수레에 실은 홀베크의 이동식 태엽: 둘레의 황동판 위에 선 길드의 기계는 모두 태엽이 감깁니다.
+
+> Iron-bound chests: Hollweg's drawings of the Perpetual, every sheet.
+ko 쇠테를 두른 상자들: 홀베크의 영구기관 설계도 전부.
+
+> The Crown's commissary from the chancery, with Rome's verdict in his satchel.
+ko 상서원에서 나온 왕관의 감독관. 가방에 로마의 판결문을 넣고 있습니다.
+
+> Colonel of the Crown's Franconian army, who held the Fürth line beside the guild.
+ko 왕관 프랑켄 군의 대령. 길드와 나란히 퓌르트 전선을 지켰습니다.
+
+> We are on the river. The bargemen sing at night, and the families sleep among the crates.
+ko 우리는 강 위에 있습니다. 뱃사공들은 밤에 노래하고, 가족들은 상자 사이에서 잠듭니다.
+
+> At Hamburg we take ship. Nobody there will ask what a clock is for.
+ko 함부르크에서 배를 탑니다. 그곳에선 아무도 시계가 무엇에 쓰이는지 묻지 않을 겁니다.
+
+> The commissary has me. He reads Rome's verdict to me every morning, as if I had not heard it.
+ko 감독관에게 붙잡혔습니다. 그는 내가 듣지 못했다는 듯 매일 아침 로마의 판결을 읽어 줍니다.
+
+> (The King: That is not how it went. Hollweg went down the Main, and I let him.)
+ko (국왕: 그렇게 된 일이 아니오. 홀베크는 마인강을 따라 내려갔고, 나는 그를 놓아주었소.)
+
+> The travelling clock rides in a barge's hold, wrapped in sacking. It still keeps Nuremberg's time.
+ko 이동식 시계는 자루천에 싸여 거룻배 선창에 실려 있습니다. 여전히 뉘른베르크의 시간을 가리킵니다.
+
+> The trestle stayed in Fürth. The commissary's men will have found it by now.
+ko 작업대는 퓌르트에 남았습니다. 지금쯤 감독관의 사람들이 찾아냈겠지요.
+
+> Forty years a Winder in Franconia, and now a barge on the Main. My lads wind the soldiers in the hold, in turns, all night.
+ko 프랑켄에서 사십 년을 태엽공으로 살다가 이제 마인강의 거룻배라니. 내 녀석들이 밤새 번갈아 선창의 병사들 태엽을 감습니다.
+
+> Spend the marks on the bench while we sail. Whatever we fit now comes with us.
+ko 항해하는 동안 작업대에서 마르크를 쓰십시오. 지금 다는 것은 무엇이든 우리와 함께 갑니다.
+
+> The Main
+ko 마인강
+
+> February 2771
+ko 2771년 2월
+
+> The guild's ships, to Brazil
+ko 브라질로 가는 길드의 배
+
+> The guild left Fürth by night and went down the Main to the sea: it has left the Crown.
+ko 길드는 밤에 퓌르트를 떠나 마인강을 따라 바다로 갔습니다: 왕관을 떠난 것입니다.
+
+> Families who left Fürth with the guild: %s.
+ko 길드와 함께 퓌르트를 떠난 가족: %s.
+
+> Hollweg carried the Perpetual's drawings away.
+ko 홀베크가 영구기관의 설계도를 가지고 갔습니다.
+
+> The Perpetual's drawings are in the Crown's hands.
+ko 영구기관의 설계도는 왕관의 손에 있습니다.
+
+> Jakob stayed at Fürth with the Crown.
+ko 야코프는 왕관과 함께 퓌르트에 남았습니다.
+
+> Hollweg taken alive on the road to the Main: not how it went.
+ko 마인강 가는 길에서 홀베크 생포: 실제로 일어난 일이 아닙니다.

@@ -1,0 +1,106 @@
+# Korean for tools/i18n/68_band_individuals.txt (see docs/more_languages.md)
+
+> A Drummer: an unarmed musician. His drum always gives your soldiers within 5 tiles +5% movement speed, and his DRUM SOLO +30% for 8 s (then 45 s before he can solo again). With a Fifer and a Piper standing close (each within the others' rings) they make a BAND: +8% each, solos +40% for 10 s, but three men in one spot. Two drummers' rings don't add up.
+ko 고수: 무장 없는 악사입니다. 그의 북은 5칸 안의 아군 병사에게 항상 이동 속도 +5%를 주고, 북 독주는 8초간 +30%를 줍니다(그 뒤 45초가 지나야 다시 독주). 피리수와 백파이프수가 가까이(서로의 범위 안에) 서면 군악대가 됩니다: 각각 +8%, 독주는 10초간 +40%이지만 세 명이 한곳에 모입니다. 고수 두 명의 범위는 합쳐지지 않습니다.
+
+> A Fifer: an unarmed musician. His fife always gives your soldiers within 5 tiles +5% reload speed (muskets, pistols, cannons, mortars), and his FIFE SOLO +30% for 8 s. With a Drummer and a Piper standing close they make a BAND: +8% each, solos +40% for 10 s. Alone beside a lone musician of another instrument he plays out of step: where their rings meet, only the stronger buff counts.
+ko 피리수: 무장 없는 악사입니다. 그의 피리는 5칸 안의 아군 병사에게 항상 재장전 속도 +5%(머스킷, 권총, 대포, 박격포)를 주고, 피리 독주는 8초간 +30%를 줍니다. 고수와 백파이프수가 가까이 서면 군악대가 됩니다: 각각 +8%, 독주는 10초간 +40%. 다른 악기의 혼자인 악사 옆에 혼자 있으면 박자가 어긋납니다: 범위가 겹치는 곳에서는 더 강한 효과만 적용됩니다.
+
+> A Piper: an unarmed musician. His bagpipes always give your soldiers within 5 tiles +5% melee damage (bayonets, sabres), and his PIPES SOLO +30% for 8 s. With a Drummer and a Fifer standing close they make a BAND: +8% each, solos +40% for 10 s. Alone beside a lone musician of another instrument he plays out of step: where their rings meet, only the stronger buff counts.
+ko 백파이프수: 무장 없는 악사입니다. 그의 백파이프는 5칸 안의 아군 병사에게 항상 근접 피해 +5%(총검, 군도)를 주고, 백파이프 독주는 8초간 +30%를 줍니다. 고수와 피리수가 가까이 서면 군악대가 됩니다: 각각 +8%, 독주는 10초간 +40%. 다른 악기의 혼자인 악사 옆에 혼자 있으면 박자가 어긋납니다: 범위가 겹치는 곳에서는 더 강한 효과만 적용됩니다.
+
+> Drummer: +5% movement speed to soldiers within 5 tiles; DRUM SOLO +30% for 8 s. With a Fifer and a Piper close by: a BAND (+8%, solos +40%). Unarmed.
+ko 고수: 5칸 안 병사의 이동 속도 +5%, 북 독주 8초간 +30%. 피리수와 백파이프수가 가까이 있으면 군악대(+8%, 독주 +40%). 무장 없음.
+
+> Fifer: +5% reload speed to soldiers within 5 tiles; FIFE SOLO +30% for 8 s. With a Drummer and a Piper close by: a BAND (+8%, solos +40%). Unarmed.
+ko 피리수: 5칸 안 병사의 재장전 속도 +5%, 피리 독주 8초간 +30%. 고수와 백파이프수가 가까이 있으면 군악대(+8%, 독주 +40%). 무장 없음.
+
+> Piper: +5% melee damage to soldiers within 5 tiles; PIPES SOLO +30% for 8 s. With a Drummer and a Fifer close by: a BAND (+8%, solos +40%). Unarmed.
+ko 백파이프수: 5칸 안 병사의 근접 피해 +5%, 백파이프 독주 8초간 +30%. 고수와 피리수가 가까이 있으면 군악대(+8%, 독주 +40%). 무장 없음.
+
+> The drum: +5% speed nearby; with a Fifer and a Piper, a band.
+ko 북: 주변 속도 +5%. 피리수, 백파이프수와 함께면 군악대.
+
+> The fife: +5% reload nearby; with a Drummer and a Piper, a band.
+ko 피리: 주변 재장전 +5%. 고수, 백파이프수와 함께면 군악대.
+
+> The pipes: +5% melee nearby; with a Drummer and a Fifer, a band.
+ko 백파이프: 주변 근접 +5%. 고수, 피리수와 함께면 군악대.
+
+> The Marching Band (Armoury, needs a Barracks): three unarmed musicians, each trained on his own: the Drummer (movement speed), the Fifer (reload: muskets, pistols, cannons, mortars; not a man out of shots) and the Piper (melee damage). Each always gives your soldiers and guns within 5 tiles of him +5%, and his SOLO +30% for 8 s, then 45 s before he can solo again (a plain SOLO press: one musician; Ctrl: every selected one). The same instrument never adds up: under two drummers a soldier gets one drum. A Drummer, a Fifer and a Piper standing within each other's rings make a BAND: one gold ring round the three, +8% each and solos +40% for 10 s, one solo at a time, and they march side by side; SELECT BAND picks all three. Lone musicians of different instruments whose rings overlap play out of step: there only the stronger buff counts. Buffed soldiers show an icon and the percentage over their heads (Settings > BAND BUFF MARKS). Kill the musicians and the music stops.
+ko 군악대(병기고, 병영 필요): 각자 따로 훈련하는 무장 없는 악사 세 명입니다: 고수(이동 속도), 피리수(재장전: 머스킷, 권총, 대포, 박격포; 탄약이 떨어진 병사는 제외), 백파이프수(근접 피해). 각자 5칸 안의 아군 병사와 포에 항상 +5%를 주고, 독주는 8초간 +30%이며 그 뒤 45초가 지나야 다시 독주할 수 있습니다(독주를 그냥 누르면 악사 한 명, Ctrl: 선택한 모두). 같은 악기는 합쳐지지 않습니다: 고수 두 명 아래의 병사도 북 효과는 하나만 받습니다. 고수, 피리수, 백파이프수가 서로의 범위 안에 서면 군악대가 됩니다: 세 명을 감싸는 금빛 원 하나, 각각 +8%, 독주는 10초간 +40%이며 한 번에 하나만, 나란히 행진합니다. 군악대 선택은 세 명을 모두 고릅니다. 범위가 겹치는 서로 다른 악기의 혼자인 악사들은 박자가 어긋납니다: 그곳에서는 더 강한 효과만 적용됩니다. 효과를 받는 병사는 머리 위에 아이콘과 수치가 표시됩니다(설정 > 군악대 효과 표시). 악사를 쓰러뜨리면 음악이 멈춥니다.
+
+> BAND!
+ko 군악대!
+
+> BAND
+ko 군악대
+
+> out of step
+ko 박자 어긋남
+
+> %s, band
+ko %s, 군악대
+
+> %s SOLO
+ko %s 독주
+
+> %s (out of step: not counted)
+ko %s (박자 어긋남: 적용 안 됨)
+
+> speed
+ko 속도
+
+> melee
+ko 근접
+
+> reload
+ko 재장전
+
+> A musician on his own plays +%d%% %s in his ring. A Drummer, a Fifer and a Piper standing together make a BAND: stronger (+%d%%, solos +%d%%) but in one spot.
+ko 혼자인 악사는 자기 범위에 +%d%% %s 효과를 줍니다. 고수, 피리수, 백파이프수가 함께 서면 군악대가 됩니다: 더 강하지만(+%d%%, 독주 +%d%%) 한곳에 모입니다.
+
+> Plays: %s
+ko 연주: %s
+
+> In a BAND: +%d%% %s (solo +%d%%) · in step · %d tiles
+ko 군악대: +%d%% %s (독주 +%d%%) · 박자 맞음 · %d칸
+
+> Alone: +%d%% %s (solo +%d%%) · %d tiles
+ko 단독: +%d%% %s (독주 +%d%%) · %d칸
+
+> OUT OF STEP with another musician: only the stronger buff counts where their rings meet
+ko 다른 악사와 박자 어긋남: 범위가 겹치는 곳에서는 더 강한 효과만 적용됩니다
+
+> SOLO: %d s
+ko 독주: %d초
+
+> solo again in %d s
+ko %d초 뒤 다시 독주
+
+> One %s plays his solo (Ctrl: every selected %s): %s +%d%% to your soldiers in his ring (%d tiles) for %d s; in a BAND +%d%% for %d s. Then %d s before he can solo again; one solo at a time in a band.
+ko %s 한 명이 독주합니다(Ctrl: 선택한 %s 전원): %s +%d%%, 범위(%d칸) 안의 아군 병사에게 %d초간. 군악대에서는 +%d%%, %d초간. 그 뒤 %d초가 지나야 다시 독주할 수 있으며, 군악대에서는 한 번에 한 명만 독주합니다.
+
+> Select the band
+ko 군악대 선택
+
+> Selects the whole band (its Drummer, Fifer and Piper) of each selected musician, so you can order the three as one. A band forms by itself when a Drummer, a Fifer and a Piper stand within each other's rings.
+ko 선택한 각 악사가 속한 군악대 전체(고수, 피리수, 백파이프수)를 선택해 세 명을 하나처럼 지휘할 수 있습니다. 고수, 피리수, 백파이프수가 서로의 범위 안에 서면 군악대가 저절로 만들어집니다.
+
+> Not in a band: stand a Drummer, a Fifer and a Piper together (each within the others' rings).
+ko 군악대가 아닙니다: 고수, 피리수, 백파이프수를 함께 세우세요(서로의 범위 안에).
+
+> SELECT BAND
+ko 군악대 선택
+
+> BAND BUFF MARKS
+ko 군악대 효과 표시
+
+> SELECTED
+ko 선택됨
+
+> The %s is playing his solo.
+ko %s(이)가 독주 중입니다.
+
+> Band
+ko 군악대

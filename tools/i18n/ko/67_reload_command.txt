@@ -1,0 +1,46 @@
+# Korean for tools/i18n/67_reload_command.txt (see docs/more_languages.md)
+
+> RELOAD
+ko 재장전
+
+> Reload
+ko 재장전
+
+> Each one below a full load walks to the nearest powder that can fill it now (a Powder Wagon, a keg, or a Mill, Barracks or Town Hall while the bank has powder), stays until full, then walks back to where it was. Shift: after its other orders.
+ko 탄약이 가득 차지 않은 유닛은 지금 채울 수 있는 가장 가까운 화약(화약 마차, 화약통, 또는 비축 화약이 있을 때의 방앗간, 병영, 시청)으로 걸어가 가득 찰 때까지 머문 뒤 원래 자리로 돌아옵니다. Shift: 다른 명령 뒤에.
+
+> No powder to reload from now.
+ko 지금은 재장전할 화약이 없습니다.
+
+> Nearest powder: %s.
+ko 가장 가까운 화약: %s.
+
+> the Powder Mill
+ko 화약 방앗간
+
+> the Barracks
+ko 병영
+
+> the Town Hall
+ko 시청
+
+> the Powder Wagon
+ko 화약 마차
+
+> a powder keg
+ko 화약통
+
+> Off to reload: they come back once full.
+ko 재장전하러 갑니다: 가득 차면 돌아옵니다.
+
+> No Powder Wagon, keg, or Mill, Barracks or Town Hall with powder to reload from.
+ko 재장전할 화약 마차, 화약통, 또는 화약이 있는 방앗간, 병영, 시청이 없습니다.
+
+> They are all full.
+ko 모두 가득 찼습니다.
+
+> Couldn't reach the powder: stopped.
+ko 화약에 닿을 수 없습니다: 멈춤.
+
+> No more powder to reload from: the bank and the wagons are empty.
+ko 재장전할 화약이 더 없습니다: 비축과 마차가 비었습니다.

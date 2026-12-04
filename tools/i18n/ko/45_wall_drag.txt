@@ -1,0 +1,16 @@
+# Korean for tools/i18n/45_wall_drag.txt (see docs/more_languages.md)
+
+> Click where the wall starts (drag: straight or diagonal)
+ko 벽이 시작할 곳을 클릭하세요 (드래그: 직선 또는 대각선)
+
+> Click where it ends (Shift-click: a corner)
+ko 끝날 곳을 클릭하세요 (Shift-클릭: 모서리)
+
+> Shift-click: another corner; let go of Shift or click to lay it
+ko Shift-클릭: 모서리 추가; Shift를 떼거나 클릭하면 설치
+
+> %d pieces: %d gold
+ko %d조각: 금 %d
+
+> 1 piece: %d gold
+ko 1조각: 금 %d

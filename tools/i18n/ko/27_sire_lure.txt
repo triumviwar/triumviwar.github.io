@@ -1,0 +1,28 @@
+# Korean for tools/i18n/27_sire_lure.txt (see docs/more_languages.md)
+
+> Tyrant Lure
+ko 폭군 유인
+
+> Venom Lure
+ko 독 유인
+
+> Storm Lure
+ko 폭풍 유인
+
+> LURE RIPENING
+ko 유인 숙성 중
+
+> THE SIRE ARRIVES
+ko 아비 도착
+
+> LURE %ds
+ko 유인 %d초
+
+> A grub's lure calls the %s: he comes, eats it and nests there in %d s.
+ko 유충의 유인이 %s(을)를 부릅니다. 그가 와서 유인을 먹고 %d초 뒤 그곳에 둥지를 틉니다.
+
+> Pick where his lure grows: a grub walks there, pays and swells into a lure; ripe, the %s comes, eats it and nests there (%d s in all).
+ko 유인이 자랄 곳을 고르세요. 유충이 그곳으로 걸어가 비용을 내고 부풀어 유인이 됩니다. 다 익으면 %s(이)가 와서 먹고 그곳에 둥지를 틉니다(총 %d초).
+
+> The %s came to the lure and ate it: he is yours, on his nest.
+ko %s(이)가 유인에 와서 먹었습니다. 이제 둥지 위의 그는 당신의 것입니다.

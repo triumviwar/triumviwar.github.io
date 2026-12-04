@@ -1,0 +1,37 @@
+# Korean for tools/i18n/14_pit_ground.txt (see docs/more_languages.md)
+
+> Too close to another Feeding Pit: their grounds would overlap.
+ko 다른 먹이 구덩이와 너무 가깝습니다: 지면이 겹칩니다.
+
+> Too close: the grounds would overlap
+ko 너무 가까움: 지면이 겹칩니다
+
+> Fresh ground: %d biomass
+ko 새 지면: 생체량 %d
+
+> Old ground: %d biomass left
+ko 오래된 지면: 생체량 %d 남음
+
+> Old ground, spent: this pit would yield nothing
+ko 오래된 지면, 고갈: 이 구덩이는 아무것도 내지 않습니다
+
+> Old ground: %d%%
+ko 오래된 지면: %d%%
+
+> Old ground: spent
+ko 오래된 지면: 고갈
+
+> Ground: %d%%
+ko 지면: %d%%
+
+> Ground: %d%% (%d biomass)%s · each load is worth %.1f
+ko 지면: %d%% (생체량 %d)%s · 한 번 나를 때마다 %.1f
+
+> spent: it yields nothing, grow a new pit on fresh ground
+ko 고갈: 아무것도 내지 않으니 새 지면에 새 구덩이를 키우세요
+
+> A Feeding Pit's ground is spent: it yields nothing. Grow a new pit on fresh ground, outside the old circles.
+ko 먹이 구덩이의 지면이 고갈되어 아무것도 내지 않습니다. 옛 원 바깥의 새 지면에 새 구덩이를 키우세요.
+
+> A Feeding Pit's ground is running low (%d%% left): plan a new pit on fresh ground.
+ko 먹이 구덩이의 지면이 줄어들고 있습니다(%d%% 남음): 새 지면에 새 구덩이를 준비하세요.

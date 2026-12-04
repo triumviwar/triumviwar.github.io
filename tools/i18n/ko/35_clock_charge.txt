@@ -1,0 +1,22 @@
+# Korean for tools/i18n/35_clock_charge.txt (see docs/more_languages.md)
+
+> SHOW CHARGE BARS
+ko 태엽 막대 표시
+
+> Fully wound
+ko 태엽 가득 감김
+
+> Winding up: %d%%
+ko 태엽 감는 중: %d%%
+
+> RUN DOWN
+ko 태엽 풀림
+
+> Charge %d%%
+ko 태엽 %d%%
+
+> It runs down away from the gear field and shuts down when empty.
+ko 톱니바퀴 지대를 벗어나면 태엽이 풀리며, 다 풀리면 멈춥니다.
+
+> It is caught in a net: no spells until it is free.
+ko 그물에 걸렸습니다: 풀려날 때까지 능력을 쓸 수 없습니다.

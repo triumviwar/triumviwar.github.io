@@ -1,0 +1,421 @@
+# Korean for tools/i18n/campaign/d10_jungle.txt (see docs/more_languages.md)
+
+> The Fort of Óbidos
+ko 오비두스 요새
+
+> Óbidos' church
+ko 오비두스 교회
+
+> The column's quarters
+ko 종대 숙영지
+
+> Óbidos' palisade
+ko 오비두스 목책
+
+> The Fort of Óbidos must stand.
+ko 오비두스 요새를 지켜야 합니다.
+
+> THE UPRIVER BATTERY: when the Barra fell, the swarm came down as far as Óbidos' outwork west of the fort. Retake it: kill every creature on the little rise west of the gate ({bat_left} left).
+ko 상류 포대: 바하가 무너졌을 때 무리는 요새 서쪽의 오비두스 외곽 보루까지 내려왔습니다. 되찾으십시오. 문 서쪽 작은 언덕의 괴물을 모두 죽이십시오(남은 수 {bat_left}).
+
+> Retake the upriver battery west of the gate: {bat_left} left.
+ko 문 서쪽의 상류 포대 탈환: 남은 수 {bat_left}.
+
+> THE FOG ON THE RIVER: under the canopy the forest is dark, and whatever is in it stays hidden. Send Father Inácio's balloon west over the water to the island (select it, right-click there) and keep it there while he looks: from up there he sees where they root.
+ko 강 위의 안개: 수관 아래 숲은 어둡고, 그 안의 것은 숨겨져 있습니다. 이나시우 신부의 기구를 물 위로 서쪽 섬까지 보내고(선택한 뒤 그곳을 우클릭) 그가 살피는 동안 그 자리에 두십시오. 위에서는 그들이 어디에 뿌리내렸는지 보입니다.
+
+> Fly Father Inácio's balloon west to the island.
+ko 이나시우 신부의 기구를 서쪽 섬으로 띄우십시오.
+
+> Hold Óbidos meanwhile: creatures come out of the forest at the west gate. The Barracks and the Foundry in the fort are the column's: train there.
+ko 그동안 오비두스를 지키십시오. 괴물들이 숲에서 나와 서문으로 옵니다. 요새의 병영과 주조소는 종대의 것이니 그곳에서 훈련하십시오.
+
+> THE NESTS: break every forward Mother rooted on the river ({fwd_killed} of {fwd_n}). While one stands, what she lays comes down the levee to Óbidos. The balloon spots for the guns: they fire as far as it sees.
+ko 둥지: 강가에 뿌리내린 전진 둥지어미를 모두 부수십시오({fwd_n}마리 중 {fwd_killed}). 하나라도 남아 있으면 그 어미가 낳은 것이 둑을 따라 오비두스로 내려옵니다. 기구가 포의 관측을 맡습니다. 포는 기구가 보는 곳까지 쏩니다.
+
+> Break the forward Mothers: {fwd_killed} of {fwd_n}.
+ko 전진 둥지어미 파괴: {fwd_n}마리 중 {fwd_killed}.
+
+> UPRIVER: Father Inácio saw only so far. More of them root up the west creek and on the upriver bank, still under the fog: fly the balloon west to find them.
+ko 상류: 이나시우 신부가 볼 수 있던 곳은 거기까지였습니다. 서쪽 개울과 상류 강둑에 더 많이 뿌리내려 있고, 아직 안개 아래에 있습니다. 기구를 서쪽으로 띄워 찾으십시오.
+
+> The rains come back in {clock:nests}: then the flood carries what the nests lay down to the river towns.
+ko {clock:nests} 후 우기가 돌아옵니다. 그러면 홍수가 둥지에서 낳은 것들을 강가 마을로 실어 나릅니다.
+
+> THE ISLAND: cross the shallows to Lindqvist's old island and break the swarm's oldest ground on the fazenda's ruins: the old mound and its Rootmaws ({isl_left} left).
+ko 섬: 여울을 건너 린드크비스트의 옛 섬으로 가서 파젠다 폐허에 있는 무리의 가장 오래된 터를 부수십시오. 옛 둔덕과 그 뿌리아귀입니다(남은 수 {isl_left}).
+
+> Break the old ground on the island: {isl_left} left.
+ko 섬의 옛 터 파괴: 남은 수 {isl_left}.
+
+> THE LAST WAVE: it comes down the levee from upriver, to the island and to Óbidos. Break it, or hold until it ebbs.
+ko 마지막 공격대: 상류에서 둑을 따라 섬과 오비두스로 내려옵니다. 부수거나, 물러갈 때까지 버티십시오.
+
+> It ebbs in {clock:ebb}.
+ko {clock:ebb} 후 물러갑니다.
+
+> Bring the swarm's forward Mothers down to one before the dry season ({clock:dry}).
+ko 건기 전에({clock:dry}) 무리의 전진 둥지어미를 하나로 줄이십시오.
+
+> HOLD THE RIVER: keep at least two of your forward Mothers alive until the dry season ({fwd_left} alive). Lay at them; GROW one and lay a Mist Toad, and cover them with FOG when the guns come.
+ko 강 사수: 건기까지 전진 둥지어미를 최소 둘 살려 두십시오(생존 {fwd_left}). 그들에게서 산란하고, 하나를 성장시켜 안개두꺼비를 낳고, 포가 오면 안개로 덮으십시오.
+
+> Keep two forward Mothers alive: {fwd_left} alive.
+ko 전진 둥지어미 둘 생존 유지: 생존 {fwd_left}.
+
+> OR BREAK ÓBIDOS: break the fort's keep on the bluff over the narrows. Brutes break palisades.
+ko 또는 오비두스 파괴: 좁은 물길 위 절벽에 있는 요새의 본성을 부수십시오. 야수는 목책을 부숩니다.
+
+> The dry season in {clock:dry}: the river falls and the column must go home.
+ko {clock:dry} 후 건기: 강물이 빠지면 종대는 돌아가야 합니다.
+
+> Óbidos and the lower Amazon, 2780. The army's jungle column breaks the swarm's nests on the river, Valadares leading it, Father Inácio's balloon above.
+ko 오비두스와 아마존 하류, 2780년. 발라다르스가 이끄는 군의 정글 종대가 강가의 무리 둥지를 부숩니다. 머리 위에는 이나시우 신부의 기구가 떠 있습니다.
+
+> FRESH: the swarm first. Its nests are young below the Barra.
+ko 초기: 무리 먼저. 바하 아래의 둥지들은 아직 어립니다.
+
+> GROWN: the city first. A year on, the swarm has spread down the rivers.
+ko 성장: 도시 먼저. 한 해가 지나 무리는 강을 따라 퍼졌습니다.
+
+> The Jungle Column
+ko 정글 종대
+
+> Valadares and the army's jungle column at Óbidos: the line, the riders, two guns and Father Inácio's balloon; the fort's garrison.
+ko 오비두스의 발라다르스와 군의 정글 종대: 전열, 기병, 포 두 문, 이나시우 신부의 기구, 그리고 요새 수비대.
+
+> The Brood rooted on the lower Amazon: forward Mothers on the banks and the creeks, and what they lay.
+ko 아마존 하류에 뿌리내린 브루드: 강둑과 개울의 전진 둥지어미들과 그들이 낳은 것들.
+
+> Father Inácio
+ko 이나시우 신부
+
+> The captain of Óbidos
+ko 오비두스 대장
+
+> The army split at the São Francisco. One column went up the rivers, and Valadares led it.
+ko 군대는 상프란시스쿠강에서 갈라졌습니다. 한 종대가 강을 거슬러 올랐고, 발라다르스가 그것을 이끌었습니다.
+
+> We went north first. The swarm was young on the lower river then.
+ko 우리는 먼저 북쪽으로 갔습니다. 그때 하류의 무리는 아직 어렸습니다.
+
+> We went north last. The swarm had a year on the rivers without us.
+ko 우리는 나중에야 북쪽으로 갔습니다. 무리는 우리 없이 강에서 한 해를 보냈습니다.
+
+> Valadares, you know the rivers. Take the column to Óbidos and break their nests before the rains.
+ko 발라다르스, 자네는 강을 알지. 종대를 오비두스로 데려가 우기 전에 놈들의 둥지를 부숴라.
+
+> And take the priest with the balloon. He swears he can see the whole river from up there.
+ko 그리고 기구를 가진 신부도 데려가라. 저 위에서 강 전체가 보인다고 장담하더군.
+
+> Óbidos, on the narrows of the Amazon, 2780. The fog lay on the water every morning.
+ko 아마존의 좁은 물길, 오비두스, 2780년. 아침마다 물 위에 안개가 깔렸습니다.
+
+> I had walked those banks for ten years. I could not see a thing under that canopy.
+ko 저는 그 강둑을 십 년이나 걸었습니다. 그런데 그 수관 아래에서는 아무것도 보이지 않았습니다.
+
+> Valadares wrote this down as it happened. Here is how it would have gone if the river had been theirs.
+ko 발라다르스는 이 일을 일어난 그대로 적었네. 강이 놈들의 것이었다면 어떻게 되었을지 들려주겠네.
+
+> The lower Amazon. Forward Mothers rooted on the banks and up the creeks; a column of the Crown at Óbidos.
+ko 아마존 하류. 강둑과 개울 위쪽에 뿌리내린 전진 둥지어미들. 오비두스에는 왕관의 종대.
+
+> The forest is dark under the canopy. Whatever roots in it, we will not see it from the ground.
+ko 수관 아래 숲은 어둡습니다. 그 안에 무엇이 뿌리내리든 땅에서는 보이지 않을 겁니다.
+
+> Then let me go up, Senhor Valadares. The sky over a river is the clearest map God ever drew.
+ko 그럼 제가 올라가지요, 발라다르스 나리. 강 위의 하늘은 하느님께서 그리신 가장 선명한 지도입니다.
+
+> Father Inácio's balloon is yours. Select it and send it west over the water to the island: what it flies over is mapped, and the creatures there can be seen.
+ko 이나시우 신부의 기구는 당신의 것입니다. 선택해서 물 위로 서쪽 섬까지 보내십시오. 기구가 지나간 곳은 지도에 그려지고, 그곳의 괴물들이 보이게 됩니다.
+
+> Keep the line at the west gate meanwhile. The Barracks and the Foundry in the fort train for the column.
+ko 그동안 서문에서 전열을 유지하십시오. 요새의 병영과 주조소가 종대를 위해 훈련합니다.
+
+> I know their road down from the plateau: the east creek. That much I have drawn already.
+ko 고원에서 내려오는 놈들의 길은 압니다. 동쪽 개울입니다. 그 정도는 이미 그려 두었습니다.
+
+> My map of the plateau is under seal in Rome. I know nothing of their road that the priest cannot see.
+ko 제 고원 지도는 로마에 봉인되어 있습니다. 놈들의 길에 대해서라면 신부님이 보지 못하는 것은 저도 모릅니다.
+
+> The Barra's lower town burned two years ago. We rebuilt it on the bluff. I think of it every time I see a roof.
+ko 바하의 아랫마을은 이 년 전에 불탔습니다. 우리는 절벽 위에 다시 지었습니다. 지붕을 볼 때마다 그 생각이 납니다.
+
+> Senhor! Something moving in the trees west of the gate. We cannot see what.
+ko 나리! 문 서쪽 나무 사이에서 뭔가 움직입니다. 뭔지 보이지 않습니다.
+
+> Creatures come out of the forest at Óbidos' west gate.
+ko 괴물들이 숲에서 나와 오비두스 서문으로 옵니다.
+
+> Line, at the gate. Let them come into the open.
+ko 전열, 문 앞으로. 놈들이 트인 곳으로 나오게 둬라.
+
+> Up we go! Mind the rope, my sons, it is the only one I have.
+ko 올라갑니다! 밧줄 조심하게, 형제들. 이것 하나뿐이라네.
+
+> Hold her here a little, the wind is kind. I am counting.
+ko 여기서 잠시 붙잡아 두게, 바람이 순하군. 세고 있네.
+
+> The Mother lays as the column comes: young ones out of the swamp round her.
+ko 종대가 다가오자 둥지어미가 산란합니다. 그 주변의 늪에서 새끼들이 나옵니다.
+
+> Higher than the herons now. The fog is under me like milk in a bowl.
+ko 이제 왜가리보다 높네. 안개가 그릇에 담긴 우유처럼 발아래에 있어.
+
+> Senhor Valadares! Those of us who got out of the Barra. They are on the old battery, west of the gate. They came down after us.
+ko 발라다르스 나리! 바하에서 빠져나온 저희 사람들입니다. 놈들이 문 서쪽 옛 포대에 있습니다. 저희를 쫓아 내려왔습니다.
+
+> Then we take it back before anything else. The guns there cover the levee.
+ko 그럼 무엇보다 먼저 그곳을 되찾는다. 거기 포가 둑을 엄호한다.
+
+> The upriver battery is the Crown's again. The Barra's survivors come out of the fort to man it.
+ko 상류 포대가 다시 왕관의 것이 되었습니다. 바하의 생존자들이 요새에서 나와 포대를 맡습니다.
+
+> There! I see the river from the narrows to the bend. The island in the middle, and a ruin on it.
+ko 저기! 좁은 물길에서 굽이까지 강이 보이네. 가운데 섬이 있고, 그 위에 폐허가 있어.
+
+> On the banks, where the ground is dry, the green has gone bare in rings. Something great lies in each ring.
+ko 땅이 마른 강둑 곳곳에 초록이 고리 모양으로 벗겨져 있네. 고리마다 거대한 무언가가 누워 있어.
+
+> I count them for you, Senhor. Mark them on your map, and God keep the men who go in under those trees.
+ko 세어 드리겠소, 나리. 지도에 표시하시오. 저 나무 아래로 들어가는 이들을 하느님께서 지켜 주시기를.
+
+> Forward Mothers, rooted where the bank is dry. Every one of them is a wave at our gate.
+ko 강둑이 마른 곳에 뿌리내린 전진 둥지어미들. 하나하나가 우리 문 앞의 공격대입니다.
+
+> A canoe comes down from the creeks with word of where they root. The column has it now, if not from above.
+ko 카누 한 척이 개울에서 내려와 놈들이 뿌리내린 곳을 알려 줍니다. 위에서는 아니어도, 이제 종대가 그 정보를 얻었습니다.
+
+> Break each forward Mother. While one stands, what she lays comes down the levee. The rains come back before long.
+ko 전진 둥지어미를 하나씩 부수십시오. 하나라도 남아 있으면 그 어미가 낳은 것이 둑을 따라 내려옵니다. 머지않아 우기가 돌아옵니다.
+
+> Riders to the near one on the bank. The guns behind them, under the priest.
+ko 기병은 강둑의 가까운 둥지로. 포는 그 뒤에, 신부님 아래에 두라.
+
+> There is more up the west creek, Senhor, and on the upriver bank. I cannot see through it from here.
+ko 서쪽 샛강 위쪽과 상류 강둑에도 더 있습니다, 세뇨르. 여기서는 안개 너머가 보이지 않습니다.
+
+> From over the west creek the priest sees two more rings on the bank.
+ko 서쪽 샛강 위에서 신부가 강둑에 고리 두 개를 더 발견합니다.
+
+> A wave comes down the levee to the west gate.
+ko 공격대가 제방을 따라 서문으로 내려옵니다.
+
+> At the gate again, Senhor! Canister!
+ko 또 문에 왔습니다, 세뇨르! 산탄!
+
+> A forward Mother is broken. Her ground stops creeping, and her waves stop.
+ko 전진 둥지어미 하나를 무너뜨렸습니다. 그 땅은 더 번지지 않고, 공격대도 멈춥니다.
+
+> One less. Mark it, Father.
+ko 하나 줄었소. 표시해 두십시오, 신부님.
+
+> A Mist Toad by the nest lays a fog bank: shots into it miss half the time. Go in with bayonets, or wait for it to thin.
+ko 둥지 옆의 안개두꺼비가 안개 장벽을 깝니다: 그 안으로 쏜 탄은 절반이 빗나갑니다. 총검으로 들어가거나 안개가 옅어지길 기다리세요.
+
+> Fog out of a toad's throat. I have seen everything now.
+ko 두꺼비 목구멍에서 안개라니. 이제 볼 건 다 봤군.
+
+> I used the old lure once, at the Barra. God forgive me, I kept the recipe. Once more, under our guns.
+ko 바하에서 옛 유인을 한 번 쓴 적이 있소. 주여 용서하소서, 그 제조법을 간직했소. 한 번만 더, 우리 포 아래에서.
+
+> The wave turns off the levee toward the lure post, into the open ground under the guns.
+ko 공격대가 제방을 벗어나 유인 장소 쪽, 포 아래의 탁 트인 땅으로 향합니다.
+
+> Every forward Mother on this river is broken.
+ko 이 강의 전진 둥지어미를 모두 무너뜨렸습니다.
+
+> With the rains the nests still rooted send everything they have laid down the levee at once: THE FLOOD comes at Óbidos.
+ko 우기가 오자 아직 뿌리내린 둥지들이 낳은 것을 모두 한꺼번에 제방 아래로 보냅니다: 홍수가 오비두스로 밀려옵니다.
+
+> A boat from Ruggieri's army comes down to Óbidos' landing with the column's pay and powder: train at the Barracks and the Foundry.
+ko 루지에리 군의 배가 종대의 급료와 화약을 싣고 오비두스 선착장으로 내려옵니다: 병영과 주조소에서 훈련하세요.
+
+> The rains come back. The nests still rooted will send their young down with the flood.
+ko 비가 다시 옵니다. 아직 뿌리내린 둥지들이 홍수를 타고 새끼들을 내려보낼 것입니다.
+
+> Lindqvist's island. Their oldest ground is on the ruins of his house. Over the shallows, and burn it.
+ko 린드크비스트의 섬. 놈들의 가장 오래된 땅이 그의 집 폐허 위에 있소. 여울을 건너 불태우시오.
+
+> Cross either shallows to the island. The old mound and its Rootmaws sit on the fazenda's ruins.
+ko 어느 여울로든 섬에 건너가세요. 오래된 둔덕과 뿌리아귀들이 파젠다 폐허 위에 있습니다.
+
+> I see the ruin plainly now. The ground round it is the colour of a bruise.
+ko 이제 폐허가 똑똑히 보입니다. 그 주변 땅은 멍 같은 빛깔입니다.
+
+> The old mound is broken. The ruins burn, and the ground round them goes grey.
+ko 오래된 둔덕이 무너졌습니다. 폐허가 불타고 그 주변 땅이 잿빛으로 변합니다.
+
+> Senhor! Up the levee, out of the west: more than I can count. Coming down to the island and to the town both.
+ko 세뇨르! 제방 위, 서쪽에서: 셀 수 없이 많습니다. 섬과 마을 양쪽으로 내려오고 있습니다.
+
+> The last wave comes down the levee from upriver. Break it, or hold until it ebbs.
+ko 마지막 공격대가 상류에서 제방을 따라 내려옵니다. 격파하거나 물러갈 때까지 버티세요.
+
+> We hold the gate, Senhor! Mind the island!
+ko 문은 저희가 지킵니다, 세뇨르! 섬을 살피십시오!
+
+> More come down the levee to the place where the lure was set. They follow the smell of it.
+ko 더 많은 놈들이 제방을 따라 유인이 놓였던 곳으로 내려옵니다. 그 냄새를 따라옵니다.
+
+> The last wave ebbs. What is left of it goes back up the levee into the fog.
+ko 마지막 공격대가 물러갑니다. 남은 놈들은 제방을 거슬러 안개 속으로 돌아갑니다.
+
+> Ring the bell in Óbidos. Then count the men.
+ko 오비두스의 종을 울리시오. 그리고 병사들을 세시오.
+
+> From up here the river is quiet. I will say Mass for them all on the island, if you let me land.
+ko 여기서 보니 강이 고요합니다. 내려가게 해 주시면 섬에서 모두를 위해 미사를 드리겠습니다.
+
+> I am hit. It is the arm, it will do. Hold the gate.
+ko 맞았소. 팔이니 괜찮소. 문을 지키시오.
+
+> They have torn the silk! I am coming down, Senhor, slowly, I hope.
+ko 놈들이 비단을 찢었습니다! 내려갑니다, 세뇨르. 천천히였으면 좋겠군요.
+
+> The Fort of Óbidos is broken. The narrows are the swarm's.
+ko 오비두스 요새가 무너졌습니다. 해협은 무리의 것입니다.
+
+> Your forward Mothers are rooted on the river's banks and up the creeks. Lay at them; your grubs make Rootmaws on their swamp for food.
+ko 당신의 전진 둥지어미들이 강둑과 샛강 위쪽에 뿌리내려 있습니다. 그곳에서 산란하세요. 유충들이 늪 위에 뿌리아귀를 만들어 먹이를 얻습니다.
+
+> The Mother at the creek mouth is grown to her third stage, the Venom Sire rooted by her: she can lay Mist Toads. Research FOG on the Sire's card.
+ko 샛강 어귀의 둥지어미가 3단계로 자랐고, 독 아비가 그 곁에 뿌리내렸습니다: 안개두꺼비를 낳을 수 있습니다. 아비의 카드에서 안개를 연구하세요.
+
+> The column comes out of Óbidos with its guns, the balloon over it.
+ko 종대가 포를 끌고 오비두스에서 나옵니다. 그 위에는 기구가 떠 있습니다.
+
+> Boats come up from downriver: more men for Óbidos.
+ko 하류에서 배들이 올라옵니다: 오비두스에 병력이 더해집니다.
+
+> Riders come out of Óbidos to look at the nearest nest.
+ko 기병들이 가장 가까운 둥지를 살피러 오비두스에서 나옵니다.
+
+> One of your forward Mothers is broken.
+ko 전진 둥지어미 하나가 무너졌습니다.
+
+> The dry season comes and the river falls. The column goes home, and the swarm is still rooted on the river.
+ko 건기가 오고 강물이 줄어듭니다. 종대는 돌아가고, 무리는 여전히 강에 뿌리내려 있습니다.
+
+> Only one forward Mother is left on the river. The column has broken the nests.
+ko 강에 남은 전진 둥지어미는 하나뿐입니다. 종대가 둥지들을 무너뜨렸습니다.
+
+> We broke their ground on the island and burned the ruin over it. Father Inácio said Mass there.
+ko 우리는 섬에서 놈들의 땅을 부수고 그 위의 폐허를 불태웠소. 이나시우 로렌수 신부가 그곳에서 미사를 드렸소.
+
+> We did not reach the island in time. Their old ground is still there, under the ruin.
+ko 우리는 제때 섬에 닿지 못했소. 놈들의 오래된 땅은 아직 폐허 아래에 있소.
+
+> Every nest on the river was broken before the rains. The towns below Óbidos had a quiet year.
+ko 강의 모든 둥지가 우기 전에 무너졌소. 오비두스 아래 마을들은 조용한 한 해를 보냈소.
+
+> Some of the nests outlived the rains. We held Óbidos; the river above it we only watched.
+ko 몇몇 둥지는 우기를 넘겼소. 우리는 오비두스를 지켰지만, 그 위의 강은 지켜보기만 했소.
+
+> The priest stayed with the army. The men made him their chaplain, and he flew that patched balloon over every camp we made.
+ko 신부는 군대에 남았소. 병사들은 그를 군종 신부로 삼았고, 그는 우리가 친 모든 야영지 위로 그 기운 기구를 띄웠소.
+
+> That was the jungle front. Valadares held the river, and a priest in a basket showed him where.
+ko 그것이 밀림 전선이었소. 발라다르스는 강을 지켰고, 바구니 속 신부가 그에게 어디인지 보여 주었소.
+
+> The Queen was never on that map. She was further up, beyond anything we had drawn.
+ko 여왕은 그 지도에 없었소. 우리가 그린 어떤 곳보다 더 상류에 있었소.
+
+> That is not how it went. Valadares broke their nests on the river. But I have kept this page.
+ko 그렇게 되지는 않았소. 발라다르스는 강의 둥지들을 무너뜨렸소. 하지만 이 장은 남겨 두었소.
+
+> The column went home with the dry season. The swarm stayed rooted on the lower river.
+ko 종대는 건기와 함께 돌아갔소. 무리는 강 하류에 뿌리내린 채 남았소.
+
+> Óbidos on the narrows of the Amazon, 2780: the fog on the water.
+ko 아마존 해협의 오비두스, 2780년: 물 위의 안개.
+
+> Father Inácio's balloon over the canopy.
+ko 숲 지붕 위의 이나시우 신부의 기구.
+
+> The nests burn.
+ko 둥지들이 불탄다.
+
+> Mass on the island, at the fazenda's ruins.
+ko 섬의 파젠다 폐허에서 드리는 미사.
+
+> Óbidos on the lower Amazon, 2780. You are Valadares and the army's jungle column: the line, the riders, two guns, a Powder Wagon and Father Inácio's balloon. Óbidos' garrison holds the fort.
+ko 아마존 하류의 오비두스, 2780년. 당신은 발라다르스와 군대의 밀림 종대입니다: 전열, 기병, 포 두 문, 화약 마차 하나, 그리고 이나시우 신부의 기구. 오비두스 수비대가 요새를 지킵니다.
+
+> The forest is dark under the fog: send the balloon over the river to find the swarm's forward Mothers, then break each one before the rains. Last, cross to Lindqvist's old island and burn their oldest ground.
+ko 숲은 안개 아래 어둡습니다: 기구를 강 위로 보내 무리의 전진 둥지어미들을 찾고, 우기 전에 하나씩 무너뜨리세요. 마지막으로 린드크비스트의 옛 섬으로 건너가 놈들의 가장 오래된 땅을 불태우세요.
+
+> The lower Amazon, 2780. You are the swarm: forward Mothers rooted on the banks and up the creeks, and what they lay.
+ko 아마존 하류, 2780년. 당신은 무리입니다: 강둑과 샛강 위쪽에 뿌리내린 전진 둥지어미들, 그리고 그들이 낳은 것들.
+
+> A column of the Crown comes out of Óbidos with guns and a balloon. Keep two of your Mothers alive until the dry season, or break the fort's keep.
+ko 왕관의 종대가 포와 기구를 이끌고 오비두스에서 나옵니다. 건기까지 둥지어미 둘을 살려 두거나, 요새의 본성을 무너뜨리세요.
+
+> The River Holds
+ko 강을 지키다
+
+> {fwd_killed} of the {fwd_n} forward Mothers broken.
+ko 전진 둥지어미 격파: {fwd_killed}/{fwd_n}.
+
+> Every nest was broken before the rains.
+ko 우기 전에 모든 둥지를 무너뜨렸습니다.
+
+> Some nests outlived the rains.
+ko 몇몇 둥지가 우기를 넘겼습니다.
+
+> The swarm's oldest ground on the island was burned.
+ko 섬에 있던 무리의 가장 오래된 땅을 불태웠습니다.
+
+> The River Stays Green
+ko 강은 푸르게 남다
+
+> {fwd_left} forward Mothers still rooted on the river.
+ko 전진 둥지어미 {fwd_left}이(가) 아직 강에 뿌리내려 있습니다.
+
+> NEW: THE OBSERVATION BALLOON. Father Inácio's: it flies over the forest and sees 14 tiles round it, so your Field Cannons can fire as far as they reach at what it sees. Here the land under the canopy stays dark until a balloon has flown over it. The Foundry at Óbidos builds more; it can also carry four men over the flood.
+ko 신규: 관측 기구. 이나시우 신부의 것입니다: 숲 위를 날며 주변 14칸을 봅니다. 그래서 야포가 기구가 보는 목표를 사거리 끝까지 쏠 수 있습니다. 이곳에서는 기구가 지나가기 전까지 숲 지붕 아래 땅이 어둡습니다. 오비두스의 주조소에서 더 만들 수 있으며, 병사 넷을 태워 홍수를 건널 수도 있습니다.
+
+> NEW: THE MIST TOAD. Laid by a Mother grown to her third stage with the Venom Sire rooted beside her: a slow swamp caster. Its TONGUE drags one enemy to its feet; its spells need research.
+ko 신규: 안개두꺼비. 3단계로 자라고 곁에 독 아비가 뿌리내린 둥지어미가 낳습니다: 느린 늪 술사입니다. 혀로 적 하나를 발밑까지 끌어오며, 주문에는 연구가 필요합니다.
+
+> NEW: FOG BANK. Research it on the Venom Sire's card: a Mist Toad lays a fog bank where shots fired from or into it miss half the time. Lay it over your Mothers when the guns come.
+ko 신규: 안개 장벽. 독 아비의 카드에서 연구하세요: 안개두꺼비가 안개 장벽을 깔며, 그 안에서 쏘거나 그 안으로 쏜 탄은 절반이 빗나갑니다. 포가 다가오면 둥지어미 위에 까세요.
+
+> NEW: MIASMA. Research it on the Venom Sire's card: a Mist Toad lays a green cloud in which the Brood heal. Lay it where your creatures fight.
+ko 신규: 독기 구름. 독 아비의 카드에서 연구하세요: 안개두꺼비가 녹색 구름을 깔며, 그 안에서 브루드가 회복합니다. 생물들이 싸우는 곳에 까세요.
+
+> Father Inácio Lourenço, priest and aeronaut, in his own balloon: he sees over the canopy.
+ko 이나시우 로렌수 신부, 사제이자 기구 비행사. 자신의 기구를 타고 숲 지붕 너머를 봅니다.
+
+> A Brood Mother of the swarm, rooted on the river's bank: what she lays comes down the levee.
+ko 강둑에 뿌리내린 무리의 둥지어미: 그녀가 낳은 것들이 제방을 따라 내려옵니다.
+
+> The old mound
+ko 오래된 둔덕
+
+> The swarm's oldest ground, on the ruins of Lindqvist's fazenda: a great Mound Turtle rooted there for years.
+ko 린드크비스트의 파젠다 폐허 위, 무리의 가장 오래된 땅: 거대한 둔덕거북이 수년간 그곳에 뿌리내려 있었습니다.
+
+> The captain of the fort at Óbidos, on the narrows of the Amazon.
+ko 아마존 해협에 있는 오비두스 요새의 대장.
+
+> The jungle column came home, Highness. Valadares sends you a map drawn from a balloon. I have hung it in the armoury.
+ko 밀림 종대가 돌아왔습니다, 전하. 발라다르스가 기구에서 그린 지도를 보내왔습니다. 병기고에 걸어 두었습니다.
+
+> Valadares broke every nest on the lower river before the rains. A priest in a basket showed him where.
+ko 발라다르스는 우기 전에 강 하류의 모든 둥지를 무너뜨렸습니다. 바구니 속 신부가 그에게 위치를 알려 주었습니다.
+
+> Valadares held Óbidos. Some of their nests outlived the rains, and the river above it was theirs that year.
+ko 발라다르스는 오비두스를 지켰습니다. 놈들의 둥지 몇은 우기를 넘겼고, 그해 그 위쪽 강은 놈들의 것이었습니다.
+
+> Óbidos, the lower Amazon. The column's work is done; the priest's balloon has mapped the river from the narrows to the bend.
+ko 아마존 하류의 오비두스. 종대의 일은 끝났습니다. 신부의 기구가 해협부터 굽이까지 강을 지도로 그렸습니다.
+
+> Father Inácio drew the river from above. My maps are better for it. I tell him so, and he laughs.
+ko 이나시우 신부가 위에서 강을 그렸소. 덕분에 내 지도가 나아졌지. 그렇게 말하면 그는 웃소.
+
+> We burned the old ground on Lindqvist's island. The ruin is ash. I did not feel what I thought I would.
+ko 우리는 린드크비스트의 섬에서 오래된 땅을 불태웠소. 폐허는 재가 되었소. 예상했던 감정은 들지 않았소.
+
+> In that telling the river stayed green. In mine we broke the nests, and I was there.
+ko 그 이야기에서는 강이 푸르게 남았소. 내 이야기에서는 우리가 둥지들을 무너뜨렸고, 나는 그 자리에 있었소.

@@ -1,0 +1,115 @@
+# Korean for tools/i18n/28_brood_research.txt (see docs/more_languages.md)
+
+> Bigger Clutch
+ko 큰 산란
+
+> Pack Hunt
+ko 무리 사냥
+
+> Battering Horns
+ko 충각
+
+> Slither
+ko 미끄러지기
+
+> Long Spit
+ko 원거리 침
+
+> Updraft
+ko 상승 기류
+
+> Quick Roots
+ko 빠른 뿌리
+
+> Swamp Mending
+ko 늪 재생
+
+> Raptors hatch three to an egg instead of two. The egg costs more (75 food for three), so each Raptor costs the same: more Raptors from each egg, not cheaper ones.
+ko 알 하나에서 랩터가 두 마리 대신 세 마리 부화합니다. 알 값이 오르므로(세 마리에 먹이 75) 랩터 한 마리의 값은 같습니다. 더 싸지는 것이 아니라 알 하나에서 더 많이 나옵니다.
+
+> Raptors, Tyrant Challengers and the Tyrant Sire run faster: a Raptor from 92 to 124 (then it outruns horses), a Tyrant Challenger from 84 to 98, the Tyrant Sire from 64 to 75.
+ko 랩터, 폭군 도전자, 폭군 아비가 더 빨리 달립니다. 랩터 92에서 124(이러면 말보다 빠릅니다), 폭군 도전자 84에서 98, 폭군 아비 64에서 75.
+
+> The Brutes' horns grow into rams: they hit buildings, walls and gates harder (x3.5 instead of x2.5).
+ko 야수의 뿔이 충각으로 자랍니다. 건물, 성벽, 문을 더 세게 칩니다(x2.5 대신 x3.5).
+
+> Spitters hatch three to an egg instead of two. The egg costs more (135 food and 8 spoils for three), so each Spitter costs the same: more Spitters from each egg, not cheaper ones.
+ko 알 하나에서 침뱉이가 두 마리 대신 세 마리 부화합니다. 알 값이 오르므로(세 마리에 먹이 135, 사체 8) 침뱉이 한 마리의 값은 같습니다. 더 싸지는 것이 아니라 알 하나에서 더 많이 나옵니다.
+
+> Spitters and Venom Challengers move about 15% faster: a Spitter from 68 to 78, a Venom Challenger from 58 to 67.
+ko 침뱉이와 독 도전자가 약 15% 더 빨리 움직입니다. 침뱉이 68에서 78, 독 도전자 58에서 67.
+
+> Spitters and Venom Challengers spit as far as a Musketeer shoots: from 165 to 190.
+ko 침뱉이와 독 도전자가 머스킷병의 사거리만큼 멀리 침을 뱉습니다. 165에서 190.
+
+> Hatchlings hatch three to an egg instead of two. The egg costs more (120 food and 15 spoils for three), so each Hatchling costs the same: more Hatchlings from each egg, not cheaper ones.
+ko 알 하나에서 새끼 와이번이 두 마리 대신 세 마리 부화합니다. 알 값이 오르므로(세 마리에 먹이 120, 사체 15) 한 마리의 값은 같습니다. 더 싸지는 것이 아니라 알 하나에서 더 많이 나옵니다.
+
+> Hatchlings, Storm Challengers and the Storm Sire ride the warm air: about 15% faster while flying (Hatchlings from 132 to 152, a Storm Challenger from 120 to 138, the Storm Sire from 110 to 127).
+ko 새끼 와이번, 폭풍 도전자, 폭풍 아비가 따뜻한 기류를 탑니다. 비행 중 약 15% 더 빠릅니다(새끼 와이번 132에서 152, 폭풍 도전자 120에서 138, 폭풍 아비 110에서 127).
+
+> Every creature roots and uproots in half the time: the Brood Mother in 2 s instead of 4, the others in 1.25 s instead of 2.5.
+ko 모든 생물이 절반의 시간에 뿌리내리고 뿌리 뽑습니다. 둥지어미는 4초 대신 2초, 나머지는 2.5초 대신 1.25초입니다.
+
+> On your swamp, a creature not hit for 4 s mends faster: 1.2% of its health a second more (at least 1, at most 6), on top of the swamp's own 2.
+ko 아군 늪 위에서 4초 동안 공격받지 않은 생물은 더 빨리 회복합니다. 늪 자체의 초당 2에 더해 초당 체력의 1.2%를 추가로 회복합니다(최소 1, 최대 6).
+
+> Fast, flimsy claws. Two hatch from each egg (three with the Tyrant Sire's BIGGER CLUTCH); PACK HUNT makes them faster.
+ko 빠르고 연약한 발톱. 알 하나에서 두 마리가 부화합니다(폭군 아비의 큰 산란이 있으면 세 마리). 무리 사냥으로 더 빨라집니다.
+
+> Spit acid at ground units (never at flyers) that burns and strips armour. Two hatch from each egg (three with the Venom Sire's BIGGER CLUTCH).
+ko 지상 유닛에게(비행 유닛에게는 절대 아님) 산을 뱉어 태우고 갑옷을 벗겨 냅니다. 알 하나에서 두 마리가 부화합니다(독 아비의 큰 산란이 있으면 세 마리).
+
+> Fast, flimsy claws. Two hatch from each egg (three with BIGGER CLUTCH); PACK HUNT lets them outrun horses.
+ko 빠르고 연약한 발톱. 알 하나에서 두 마리가 부화합니다(큰 산란이 있으면 세 마리). 무리 사냥이 있으면 말보다 빠릅니다.
+
+> Spits acid at ground units (not flyers) that burns and strips armour. Two hatch from each egg (three with BIGGER CLUTCH).
+ko 지상 유닛에게(비행 유닛 제외) 산을 뱉어 태우고 갑옷을 벗겨 냅니다. 알 하나에서 두 마리가 부화합니다(큰 산란이 있으면 세 마리).
+
+> She is researching.
+ko 연구 중입니다.
+
+> Already researching: one at a time.
+ko 이미 연구 중입니다. 한 번에 하나씩만 가능합니다.
+
+> Already being researched.
+ko 이미 연구 중입니다.
+
+> She must be rooted to research.
+ko 연구하려면 뿌리내려야 합니다.
+
+> He must be rooted on his nest to research.
+ko 연구하려면 둥지에 뿌리내려야 합니다.
+
+> The %s is researching: no eggs of his line until he is done.
+ko %s(이)가 연구 중입니다. 끝날 때까지 그의 계열 알은 나오지 않습니다.
+
+> The %s got up: research stopped (%s, paid back).
+ko %s(이)가 일어났습니다. 연구 중단(%s, 환불됨).
+
+> The %s fell: his research is lost (%s, paid back).
+ko %s(이)가 쓰러졌습니다. 연구를 잃었습니다(%s, 환불됨).
+
+> Research stopped: %s, paid back.
+ko 연구 중단: %s, 환불됨.
+
+> RESEARCHING
+ko 연구 중
+
+> STOP RESEARCH
+ko 연구 중단
+
+> Stop research
+ko 연구 중단
+
+> Stop researching %s: all of its price is paid back.
+ko %s 연구 중단: 비용 전액을 돌려받습니다.
+
+> While he researches he fathers no eggs of his line (the Mother can't lay them); getting up stops it (paid back).
+ko 연구하는 동안 그의 계열 알은 수정되지 않습니다(어미가 낳을 수 없습니다). 일어나면 연구가 멈춥니다(환불됨).
+
+> She keeps laying while she researches; getting up stops it (paid back).
+ko 연구하는 동안에도 산란은 계속됩니다. 일어나면 연구가 멈춥니다(환불됨).
+
+> Hatchlings
+ko 새끼 와이번

@@ -1,0 +1,79 @@
+# Korean for tools/i18n/74_online_spectators.txt (see docs/more_languages.md)
+
+> Join as a SPECTATOR: watch every side, give no orders. Also joins a match already under way.
+ko 관전자로 참가: 모든 진영을 보며 명령은 내리지 않습니다. 이미 진행 중인 경기에도 참가할 수 있습니다.
+
+> You are a SPECTATOR: you will see every side and give no orders. Pick a faction under SPECTATORS to take a free seat.
+ko 당신은 관전자입니다: 모든 진영을 볼 수 있고 명령은 내리지 않습니다. 빈자리에 앉으려면 관전자 아래에서 진영을 고르세요.
+
+> SPECTATOR in your FACTION list: watch instead of playing.
+ko 진영 목록의 관전자: 플레이 대신 관전합니다.
+
+> SPECTATORS TALK TO PLAYERS: ON
+ko 관전자와 플레이어 대화: 켜짐
+
+> SPECTATORS TALK TO PLAYERS: OFF
+ko 관전자와 플레이어 대화: 꺼짐
+
+> Off: spectators chat among themselves only. They see every side, so their words could help a player.
+ko 꺼짐: 관전자는 관전자끼리만 대화합니다. 관전자는 모든 진영을 보므로 그 말이 플레이어에게 도움이 될 수 있습니다.
+
+> SPECTATOR (WATCH)
+ko 관전자 (관전)
+
+> SPECTATORS (%d)
+ko 관전자 (%d)
+
+> watching: every side, no orders
+ko 관전 중: 모든 진영, 명령 불가
+
+> YOU (SPECTATOR)
+ko 나 (관전자)
+
+> SPECTATOR %d
+ko 관전자 %d
+
+> SPECTATOR
+ko 관전자
+
+> ping %d ms
+ko 핑 %d ms
+
+> TAKE A SEAT
+ko 자리 앉기
+
+> Pick a faction to play in the free seat.
+ko 빈자리에서 플레이할 진영을 고르세요.
+
+> A spectator joined.
+ko 관전자가 참가했습니다.
+
+> A spectator left.
+ko 관전자가 나갔습니다.
+
+> A friend watches as a spectator.
+ko 친구가 관전자로 지켜봅니다.
+
+> A spectator took a seat.
+ko 관전자가 자리에 앉았습니다.
+
+> Every spectator's place is taken.
+ko 관전자 자리가 모두 찼습니다.
+
+> No free seat: every player's place is taken.
+ko 빈자리가 없습니다: 플레이어 자리가 모두 찼습니다.
+
+> This match is already over.
+ko 이 경기는 이미 끝났습니다.
+
+> The match has begun and every spectator's place is taken.
+ko 경기가 시작되었고 관전자 자리도 모두 찼습니다.
+
+> You are watching: spectators give no orders.
+ko 관전 중입니다: 관전자는 명령을 내릴 수 없습니다.
+
+> WATCHING ONLINE\nIn a friend's room pick SPECTATOR in your FACTION list, or press WATCH instead of JOIN (it also joins a match already under way): you leave the players' seats and are listed apart, under SPECTATORS (up to 4; they don't count as players). In the match you see every side with VIEW, PRODUCTION and ARMY & STRUCTURES, give no orders, and chat with the other spectators only, unless the host turns on SPECTATORS TALK TO PLAYERS. A spectator leaving changes nothing for the players. After the end you get the host's whole replay, as the players do.
+ko 온라인 관전\n친구의 방에서 진영 목록의 관전자를 고르거나, 참가 대신 관전을 누르세요(이미 진행 중인 경기에도 참가합니다): 플레이어 자리에서 빠져 관전자 목록에 따로 표시됩니다(최대 4명, 플레이어 수에 들지 않습니다). 경기 중에는 시점, 생산, 군대 및 건물로 모든 진영을 볼 수 있고, 명령은 내릴 수 없으며, 호스트가 관전자와 플레이어 대화를 켜지 않는 한 다른 관전자와만 대화합니다. 관전자가 나가도 플레이어에게는 아무 변화가 없습니다. 경기가 끝나면 플레이어와 마찬가지로 호스트의 전체 리플레이를 받습니다.
+
+> A player paused the match: a player resumes it.
+ko 플레이어가 경기를 일시 정지했습니다: 플레이어가 재개해야 합니다.

@@ -1,0 +1,199 @@
+# Korean for tools/i18n/39_card_text.txt (see docs/more_languages.md)
+
+> Builds, repairs, works Farms and Mills, and hauls. Weak in a fight.
+ko 건설, 수리, 농장과 방앗간 일, 운반을 맡습니다. 전투에는 약합니다.
+
+> Line infantry: volleys at range, the bayonet up close. Hits flyers.
+ko 전열 보병: 멀리서는 일제 사격, 가까이서는 총검. 비행 유닛을 공격합니다.
+
+> Field gun: unlimber it to fire round shot or canister. Needs a horse.
+ko 야전포: 포를 거치하면 구형탄이나 산탄을 쏩니다. 말이 필요합니다.
+
+> Siege mortar: deploy it to lob shells over walls, 5 to 11 tiles.
+ko 공성 박격포: 전개하면 벽 너머로 유탄을 쏘아 올립니다. 5~11칸.
+
+> Carries powder: soldiers near it refill. Blows up when destroyed.
+ko 화약을 싣고 다닙니다: 근처 병사가 재보급합니다. 파괴되면 폭발합니다.
+
+> Fast horseman: one pistol shot, then the sabre. Reloads on foot.
+ko 빠른 기병: 권총 한 발, 그다음 군도. 내려서 재장전합니다.
+
+> Lead it, ride it or harness it to a gun or wagon. Can be stolen.
+ko 끌고 가거나, 타거나, 포나 마차에 맵니다. 빼앗길 수 있습니다.
+
+> A Labourer on a horse: a fast, unarmed scout.
+ko 말을 탄 일꾼: 빠르고 무장 없는 정찰병입니다.
+
+> A Musketeer on a horse: rides fast, dismounts to fire.
+ko 말을 탄 머스킷병: 빠르게 달리고, 내려서 사격합니다.
+
+> A Horseman on foot: pistol and sabre. MOUNT a horse to ride.
+ko 말에서 내린 기병: 권총과 군도. 말에 승마하면 탈 수 있습니다.
+
+> Carries 4 men over anything; Musketeers aboard shoot farther.
+ko 4명을 태우고 무엇이든 넘어갑니다. 탑승한 머스킷병은 더 멀리 쏩니다.
+
+> Plays small buffs to your soldiers within 5 tiles. Unarmed.
+ko 5칸 안의 아군 병사에게 작은 강화를 연주합니다. 무장 없음.
+
+> Bandages the wounded and raises fallen soldiers. One per Church.
+ko 부상자를 치료하고 쓰러진 병사를 일으킵니다. 교회당 하나.
+
+> A Missionary on a horse: fast and unarmed; gets off to heal.
+ko 말을 탄 선교사: 빠르고 무장 없음. 내려서 치료합니다.
+
+> Carries food to the Brood Mother; BUILD turns it into a rooting creature.
+ko 둥지어미에게 먹이를 나릅니다. 건설로 뿌리내리는 생물로 변합니다.
+
+> Fast, flimsy claws. Two hatch from each egg.
+ko 빠르지만 연약한 발톱. 알 하나에서 둘이 부화합니다.
+
+> Spits acid at ground units: it burns and strips armour.
+ko 지상 유닛에 산을 뱉습니다: 태우고 갑옷을 벗겨 냅니다.
+
+> Huge horned tank: charges, knocks back and batters down walls.
+ko 뿔 달린 거대한 돌격수: 돌진해 밀쳐 내고 벽을 부숩니다.
+
+> Cheap, fast little flyers that bite only flyers.
+ko 싸고 빠른 작은 비행 유닛으로, 비행 유닛만 뭅니다.
+
+> Swamp caster: FOG, TONGUE and MIASMA. Weak in a fight.
+ko 늪의 술사: 안개, 혀, 독기. 전투에는 약합니다.
+
+> Retired flyer: hunts flyers; LAND it to bite on the ground.
+ko 퇴역한 비행 유닛: 비행 유닛을 사냥합니다. 착륙하면 지상을 뭅니다.
+
+> The heart of the Brood: she lays every egg. If she dies, you lose.
+ko 브루드의 심장: 모든 알을 낳습니다. 죽으면 패배합니다.
+
+> Roots on your swamp and drinks the ground; grubs carry its food.
+ko 아군 늪에 뿌리내리고 땅을 빨아들입니다. 유충이 먹이를 나릅니다.
+
+> Rooted: 12 supply, new swamp and a living wall. Uprooted it walks.
+ko 뿌리내리면: 보급 12, 새 늪, 살아 있는 벽. 뿌리 뽑으면 걷습니다.
+
+> A father: rooted by the Mother, he fathers Raptors and Brutes.
+ko 아비: 어미 곁에 뿌리내려 랩터와 야수를 낳게 합니다.
+
+> A father: rooted by the Mother, he fathers Spitters and Mist Toads.
+ko 아비: 어미 곁에 뿌리내려 침뱉이와 안개두꺼비를 낳게 합니다.
+
+> A flying father: landed by the Mother, he fathers Hatchlings.
+ko 날아다니는 아비: 어미 곁에 내려앉아 새끼 와이번을 낳게 합니다.
+
+> A matured Raptor: a medium all-round biter.
+ko 성숙한 랩터: 무난한 중형 공격수입니다.
+
+> A matured Spitter: heavier venom with a small splash; hits flyers.
+ko 성숙한 침뱉이: 작은 범위 피해의 더 강한 독. 비행 유닛을 공격합니다.
+
+> A matured Hatchling: swoops to bite flyers and ground alike.
+ko 성숙한 새끼 와이번: 급강하해 비행 유닛과 지상을 가리지 않고 뭅니다.
+
+> One of the Mother's eggs: a warrior's waits for its father's breath.
+ko 어미의 알: 전사의 알은 아비의 숨결을 기다립니다.
+
+> Spilled food: grubs carry it to the Brood Mother. It rots slowly.
+ko 흘린 먹이: 유충이 둥지어미에게 나릅니다. 천천히 썩습니다.
+
+> The worker: winds Cog Presses and Mainsprings, builds and repairs.
+ko 일꾼: 톱니 압착기와 주태엽을 감고, 건설과 수리를 합니다.
+
+> Front-line soldier: clock-hand sword and shield. Quick but light.
+ko 최전선 병사: 시곗바늘 검과 방패. 빠르지만 가볍습니다.
+
+> Shoots screws at ground and air; JUMPS up to 5 tiles.
+ko 지상과 공중에 나사를 쏩니다. 최대 5칸 도약합니다.
+
+> Fast brass bird that hunts flyers; can MORPH TO OWL.
+ko 비행 유닛을 사냥하는 빠른 황동 새. 올빼미로 변형할 수 있습니다.
+
+> Swoops on units and bombs buildings. Cannot hit flyers.
+ko 유닛에 급강하하고 건물을 폭격합니다. 비행 유닛은 공격할 수 없습니다.
+
+> Slow and tough: its blades cut every ground enemy in its arc.
+ko 느리고 단단합니다: 칼날이 호 안의 모든 지상 적을 벱니다.
+
+> Nets one enemy for 4 s: it can't move or use abilities.
+ko 적 하나를 4초 동안 그물로 묶습니다: 움직이거나 능력을 쓸 수 없습니다.
+
+> Bolt thrower: its screw goes through the target into those behind.
+ko 투척기: 나사가 대상을 꿰뚫고 뒤의 적까지 맞힙니다.
+
+> Winds and mends troops near it; turns wrecks into cogs; SCATTER COGS slows foes.
+ko 근처 부대의 태엽을 감고 수리합니다. 잔해를 톱니로 바꾸며, 톱니 뿌리기로 적을 느리게 합니다.
+
+> Trains Labourers and haulers. Allows 2 Farms and 1 Powder Mill.
+ko 일꾼과 말몰이꾼을 훈련합니다. 농장 2개와 화약 방앗간 1개를 허용합니다.
+
+> Houses 8 more supply. The first unlocks the Barracks and palisade.
+ko 보급 8 추가. 첫 오두막이 병영과 목책을 해금합니다.
+
+> Wooden palisade: blocks the way. Lay it in a line.
+ko 나무 목책: 길을 막습니다. 줄지어 설치합니다.
+
+> A palisade piece that opens for your side only.
+ko 아군에게만 열리는 목책입니다.
+
+> Trains Musketeers, Horsemen, Officers and Dragoons. Refits soldiers.
+ko 머스킷병, 기병, 장교, 용기병을 훈련합니다. 병사를 재정비합니다.
+
+> The Crown's research: armour, locks, bayonet, guns and the band.
+ko 왕관의 연구: 갑옷, 격발 장치, 총검, 포, 군악대.
+
+> Casts cannons and mortars, rigs balloons, builds powder wagons.
+ko 대포와 박격포를 주조하고, 기구를 꾸리며, 화약 마차를 만듭니다.
+
+> Labourers grow gold here: a 380-gold harvest about every 40 s.
+ko 일꾼이 이곳에서 금을 기릅니다: 약 40초마다 금 380 수확.
+
+> Labourers grind saltpetre into powder. Soldiers refill nearby.
+ko 일꾼이 초석을 빻아 화약을 만듭니다. 근처 병사가 재보급합니다.
+
+> Sells horses (40 gold) for cavalry, guns and wagons.
+ko 기병, 포, 마차에 쓸 말을 팝니다 (금 40).
+
+> Builds Winders and takes in cogs; its gear ring drives the field.
+ko 태엽공을 만들고 톱니를 받습니다. 톱니바퀴가 지대를 돌립니다.
+
+> Makes Clock Soldiers; Springers and Netters with a Mainspring.
+ko 태엽병을 만듭니다. 주태엽이 있으면 스프링병과 그물병도 만듭니다.
+
+> Makes Pendulums, Spring Ballistas and Great Winders.
+ko 진자, 스프링 노포, 거대 태엽기를 만듭니다.
+
+> The tech building: unlocks the Springer, researches HIGH LEAP.
+ko 기술 건물: 스프링병을 해금하고 높이뛰기를 연구합니다.
+
+> Makes Swifts and researches TICKING OWL.
+ko 칼새를 만들고 째깍 올빼미를 연구합니다.
+
+> 10 more supply for the machine.
+ko 기계에 보급 10 추가.
+
+> Static defence: fires screws at ground and air alike.
+ko 고정 방어 시설: 지상과 공중 모두에 나사를 쏩니다.
+
+> Winders wind it for COGS from its Clocktower's brass.
+ko 태엽공이 감아 시계탑의 황동으로 톱니를 만듭니다.
+
+> Winders crank it for TENSION; it drives the rings that mesh with it.
+ko 태엽공이 돌려 장력을 얻습니다. 맞물린 톱니바퀴를 구동합니다.
+
+> Armoured Musketeer: +1 armour, +20 health. Volleys and bayonet.
+ko 갑옷 입은 머스킷병: 방어력 +1, 체력 +20. 일제 사격과 총검.
+
+> Armoured Horseman: +1 armour, +30 health. Pistol and sabre.
+ko 갑옷 입은 기병: 방어력 +1, 체력 +30. 권총과 군도.
+
+> A Guardsman on a horse: rides fast, dismounts to fire.
+ko 말을 탄 근위병: 빠르게 달리고, 내려서 사격합니다.
+
+> A Cuirassier on foot: pistol and sabre. MOUNT a horse to ride.
+ko 말에서 내린 흉갑기병: 권총과 군도. 말에 승마하면 탈 수 있습니다.
+
+> Costs %s
+ko 비용 %s
+
+> tension
+ko 장력
