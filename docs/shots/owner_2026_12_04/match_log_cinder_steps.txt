@@ -1,0 +1,1304 @@
+Triumviwar v0.38.351 match log  (2026-12-04 09:51:16)
+Map: Cinder Steps, 2 players  (seed 1090362156)
+  P1 Clockwork  side 1  colour Blue  AI: HARD, BALANCED
+  P2 Crown  side 2  colour Red  AI: HARD, TIMING ATTACK
+Device: computer
+
+[00:00] P1 Clockwork's Clockwork: plays the Balanced: the opening build (19 steps)
+[00:00] P2 Crown opens with a Powder Mill (Musketeers)
+[00:00] P2 Crown's plan: Timing attack, a build order of 12 steps (scripts/ai_crown.gd)
+[00:00] slow frame 97 ms: ai 38.5, ai/sites_warm 38.1, hud draw 30.0, hud/spec story 23.6, hud/groups 2.3, units 2.0, hud 1.1, hud/look 1.1, the rest 22.6 (drawing: 0.0 processor, 0.0 graphics card)
+[00:00] P2 Crown's build order: the ramp Cottage (supply 6, 4 labourers, 100 gold)
+[00:00] slow frame 81 ms: ai 63.3, ai/build 61.8, building draw 5.6, hud 1.6, hud/look 1.6, the rest 9.0 (drawing: 0.0 processor, 0.0 graphics card)
+[00:00] P1 Clockwork's Clockwork: army: the army rests on its gears at (8, 15), where the enemy's way in reaches the base
+[00:12] P2 Crown got its first Labourer
+[00:12] P1 Clockwork got its first Winder
+[00:18] P1 Clockwork sends a Winder to scout
+[00:18] P2 Crown sends a Labourer to scout
+[00:23] P2 Crown finished a Cottage
+[00:23] P2 Crown walled its ramp with a Cottage (1 pieces, 1 labourers on it)
+[00:23] P2 Crown's build order: the ramp Gate (supply 7, 5 labourers, 0 gold)
+[00:25] P1 Clockwork's Clockwork: lays a Regulator at 7 supply (step 1: 7 regulator)
+[00:25] slow frame 53 ms: ai 34.5, ai/build 33.9, units 2.6, building draw 2.5, hud 1.4, hud/look 1.4, the rest 11.0 (drawing: 2.7 processor, 0.0 graphics card)
+[00:36] P2 Crown's ramp wall stands (1 pieces, 13 s after it was laid)
+[00:37] P1 Clockwork's Clockwork: lays a Cog Press at 8 supply (step 2: 8 cog_press)
+[00:39] slow frame 52 ms: buildings 17.0, hud draw 14.0, units 10.0 (slowest unit: winder 7.1 ms, idle), hud/top 4.7, hud/groups 4.2, hud/spec army 2.9, silhouettes 1.4, silhouettes/scan 1.4, the rest 8.7 (drawing: 3.8 processor, 0.0 graphics card)
+[00:44] P2 Crown's build order: Farm 2 (supply 9, 7 labourers, 180 gold)
+[00:51] P1 Clockwork finished a Regulator
+--- minute 1 ---
+  Performance: 87 fps avg, 1% low 28 fps, worst frame 97 ms, 17 frames over 33 ms, 4 over 50 ms, 0.3 physics steps a frame | units 16, buildings 9, bodies 0, corpses 0, effects 1, smoke puffs 0, nodes 426, objects 5196
+    busy with: hud draw 68.8 ms/s (46 calls/s), units 61.1 ms/s (354 calls/s), hud 47.4 ms/s (87 calls/s), ai 41.5 ms/s (60 calls/s), hud/top 40.8 ms/s (14 calls/s), buildings 32.3 ms/s (205 calls/s), hud/look 31.0 ms/s (19 calls/s), game 20.8 ms/s (30 calls/s), hud/tip check 11.9 ms/s (18 calls/s), ai/sites_warm 9.1 ms/s (23 calls/s), silhouettes 7.2 ms/s (87 calls/s), hud/spec army 7.1 ms/s (3 calls/s), expansion marks 6.4 ms/s (2 calls/s), silhouettes/scan 6.1 ms/s (9 calls/s), game/gears 6.1 ms/s (30 calls/s), hud/spec prod 5.8 ms/s (4 calls/s), ai/build 5.5 ms/s (3 calls/s), overlay draw 5.2 ms/s (4 calls/s), hud/groups 4.5 ms/s (1 calls/s), ai/workers 4.4 ms/s (3 calls/s), hud/minimap 4.2 ms/s (6 calls/s), building draw 4.2 ms/s (23 calls/s), ai/army 4.0 ms/s (3 calls/s), hud/hover 3.5 ms/s (6 calls/s), game/fog 3.4 ms/s (4 calls/s), game/unit grid 3.1 ms/s (30 calls/s), hud/map view 3.0 ms/s (10 calls/s), game/fog/units 2.6 ms/s (4 calls/s), effects 2.0 ms/s (150 calls/s), hud/card build 1.9 ms/s (4 calls/s), game/econ 1.9 ms/s (30 calls/s), hud/spec story 1.9 ms/s (1 calls/s), ai/raid 1.3 ms/s (3 calls/s), ai/produce 1.2 ms/s (3 calls/s), ai/micro 1.0 ms/s (3 calls/s), powder smoke 0.7 ms/s (87 calls/s), game/paths 0.6 ms/s (30 calls/s), hud/rest 0.5 ms/s (1 calls/s), replay/key 0.4 ms/s (0 calls/s), game/fog/buildings 0.3 ms/s (4 calls/s), game/path smoothing 0.3 ms/s (0 calls/s), game/line net 0.3 ms/s (30 calls/s), game/pathfinder 0.3 ms/s (0 calls/s), unit draw 0.2 ms/s (1 calls/s), game/swamp 0.2 ms/s (30 calls/s), hud/selection 0.2 ms/s (1 calls/s), ai/gg 0.1 ms/s (1 calls/s), ai/abil 0.1 ms/s (1 calls/s), hud/command card 0.1 ms/s (1 calls/s), game/zones 0.1 ms/s (30 calls/s), game/end+ghosts 0.1 ms/s (1 calls/s), ai/build/supply 0.1 ms/s (1 calls/s), hud/pause 0.0 ms/s (1 calls/s), ai/workers/wall 0.0 ms/s (1 calls/s), ai/build/econ 0.0 ms/s (1 calls/s), game/refit 0.0 ms/s (1 calls/s), hud/chat 0.0 ms/s (1 calls/s), ai/loose 0.0 ms/s (1 calls/s), ai/horses 0.0 ms/s (1 calls/s), game/stats 0.0 ms/s (0 calls/s), ai/econ 0.0 ms/s (1 calls/s), ai/workers/xwall 0.0 ms/s (1 calls/s), hud/tooltip 0.0 ms/s (1 calls/s), hud/glow 0.0 ms/s (1 calls/s)
+  P1 Clockwork: earned 374 cogs total, has 134 + 0 tension | supply 9/20 | workers 8 | halls 1 | army (0 value): none | kills +0 (0) losses +0 (0) | brass 96% | efficiency 100%
+  P2 Crown: earned 380 gold total, has 130 + 0 powder | supply 10/18 | workers 8 | halls 1 | army (0 value): none | kills +0 (0) losses +0 (0) | soil 96% | saltpetre 100% | efficiency 60%
+[01:03] slow frame 128 ms: units 3.1, hud draw 2.3, hud/top 2.2, buildings 1.0, the rest 119.8 (drawing: 4.6 processor, 0.0 graphics card)
+[01:06] P1 Clockwork sends 2 Winders after the Crown's scouting Labourer
+[01:12] P2 Crown finished a Farm
+[01:12] slow frame 52 ms: hud draw 36.5, hud/spec story 36.5, units 2.7, game 2.5, game/paths 1.9, game/pathfinder 1.7, ai 1.3, buildings 1.2, the rest 6.5 (drawing: 2.9 processor, 0.0 graphics card)
+[01:14] P1 Clockwork finished a Cog Press
+[01:15] P1 Clockwork lets the Crown's scouting Labourer go (away past the leash)
+[01:20] P2 Crown scouted: NORMAL [a standard opening] (1 halls, 1 economy, 0 military buildings, 0 supply of army): keeps to its Timing attack plan
+[01:28] P1 Clockwork could not see the enemy [the scout was blocked] (it saw too little of the base): that proves nothing; no army for it, keeps to its Balanced plan and looks again soon
+[01:30] P1 Clockwork's Clockwork: army: the army rests on its gears at (8, 18), where the enemy's way in reaches the base
+[01:34] P2 Crown's build order: Barracks 1 (supply 12, 10 labourers, 210 gold)
+[01:34] P2 Crown's build order: Powder Mill 1 (supply 12, 10 labourers, 110 gold)
+[01:34] P2 Crown's build order: Musketeers from now on (supply 12, 10 labourers, 110 gold)
+[01:34] slow frame 85 ms: ai 65.6, ai/build 64.7, building draw 4.9, buildings 2.3, units 1.7, the rest 10.0 (drawing: 3.2 processor, 0.0 graphics card)
+[01:34] slow frame 59 ms: hud draw 33.2, hud/spec prod 21.8, hud/spec story 9.1, units 6.0, ai 4.4, silhouettes 2.6, silhouettes/scan 2.6, hud/top 2.2, the rest 8.6 (drawing: 5.5 processor, 0.0 graphics card)
+[01:34] slow frame 56 ms: ai 38.8, ai/build 37.2, units 4.2, the rest 11.0 (drawing: 2.4 processor, 0.0 graphics card)
+[01:40] P1 Clockwork posts a Winder at the foot of the walled ramp to keep watch
+[01:45] P1 Clockwork's Clockwork: its next Clocktower's spot: (9, 32), room for 8 of its ring's buildings (78% open ground beyond), 21 steps from its halls
+[01:45] P1 Clockwork's Clockwork: lays a Clocktower at 13 supply (step 4: clocktower)
+[01:45] slow frame 208 ms: ai 186.6, ai/build 185.7, building draw 6.6, units 3.1, the rest 9.2 (drawing: 3.7 processor, 0.0 graphics card)
+[01:46] slow frame 188 ms: expansion marks 180.3, the rest 7.1 (drawing: 3.0 processor, 0.0 graphics card)
+[01:57] slow frame 72 ms: the rest 71.6 (drawing: 5.3 processor, 0.0 graphics card)
+--- minute 2 ---
+  Performance: 83 fps avg, 1% low 23 fps, worst frame 208 ms, 19 frames over 33 ms, 8 over 50 ms, 0.4 physics steps a frame | units 25, buildings 12, bodies 1, corpses 0, effects 1, smoke puffs 0, nodes 466, objects 6595
+    busy with: units 90.6 ms/s (608 calls/s), hud draw 68.3 ms/s (47 calls/s), hud 46.7 ms/s (83 calls/s), hud/top 40.7 ms/s (15 calls/s), ai 37.5 ms/s (60 calls/s), buildings 37.0 ms/s (301 calls/s), hud/look 31.3 ms/s (19 calls/s), game 26.2 ms/s (30 calls/s), silhouettes 14.4 ms/s (83 calls/s), hud/tip check 12.1 ms/s (18 calls/s), ai/build 7.9 ms/s (3 calls/s), game/gears 7.7 ms/s (30 calls/s), silhouettes/scan 7.4 ms/s (9 calls/s), ai/workers 6.2 ms/s (3 calls/s), hud/spec army 5.7 ms/s (3 calls/s), hud/groups 5.4 ms/s (1 calls/s), hud/spec prod 5.3 ms/s (4 calls/s), ai/army 4.9 ms/s (3 calls/s), overlay draw 4.7 ms/s (4 calls/s), game/fog 4.7 ms/s (4 calls/s), hud/minimap 4.5 ms/s (6 calls/s), game/unit grid 4.5 ms/s (30 calls/s), building draw 4.5 ms/s (32 calls/s), hud/hover 4.0 ms/s (7 calls/s), game/fog/units 3.8 ms/s (4 calls/s), expansion marks 3.8 ms/s (2 calls/s), hud/spec story 2.9 ms/s (1 calls/s), hud/map view 2.6 ms/s (10 calls/s), game/econ 2.4 ms/s (30 calls/s), effects 1.8 ms/s (150 calls/s), ai/produce 1.7 ms/s (3 calls/s), ai/micro 1.2 ms/s (3 calls/s), ai/sites_warm 1.1 ms/s (23 calls/s), ai/raid 1.0 ms/s (3 calls/s), hud/card build 0.8 ms/s (4 calls/s), game/paths 0.7 ms/s (30 calls/s), powder smoke 0.7 ms/s (83 calls/s), game/pathfinder 0.5 ms/s (1 calls/s), replay/key 0.4 ms/s (0 calls/s), game/fog/buildings 0.4 ms/s (4 calls/s), game/line net 0.3 ms/s (30 calls/s), hud/rest 0.3 ms/s (1 calls/s), unit draw 0.3 ms/s (2 calls/s), game/path smoothing 0.3 ms/s (1 calls/s), ai/abil 0.2 ms/s (1 calls/s), hud/selection 0.1 ms/s (1 calls/s), hud/command card 0.1 ms/s (1 calls/s), game/zones 0.1 ms/s (30 calls/s), game/swamp 0.1 ms/s (30 calls/s), game/end+ghosts 0.1 ms/s (1 calls/s), ai/gg 0.1 ms/s (1 calls/s), game/stats 0.0 ms/s (0 calls/s), ai/loose 0.0 ms/s (1 calls/s), ai/build/supply 0.0 ms/s (1 calls/s), ai/workers/wall 0.0 ms/s (1 calls/s), game/refit 0.0 ms/s (1 calls/s), ai/build/econ 0.0 ms/s (1 calls/s), ai/horses 0.0 ms/s (1 calls/s), hud/chat 0.0 ms/s (1 calls/s), ai/econ 0.0 ms/s (1 calls/s), ai/workers/xwall 0.0 ms/s (1 calls/s), hud/tooltip 0.0 ms/s (1 calls/s), hud/glow 0.0 ms/s (1 calls/s), hud/pause 0.0 ms/s (1 calls/s)
+  P1 Clockwork: earned 1082 cogs total, has 142 + 0 tension | supply 14/20 | workers 13 | halls 1 | army (0 value): none | kills +1 (1) losses +0 (0) | brass 88% | efficiency 100%
+  P2 Crown: earned 760 gold total, has 10 + 0 powder | supply 14/18 | workers 12 | halls 1 | army (0 value): none | kills +0 (0) losses +1 (1) | soil 92% | saltpetre 100% | efficiency 57%
+[02:01] P1 Clockwork's Clockwork: lays a Light Works at 14 supply (step 5: movement_works)
+[02:03] P1 Clockwork sends a Winder to scout again (trip 2)
+[02:04] P2 Crown finished a Powder Mill
+[02:15] P1 Clockwork's Clockwork: lays a Mainspring at 15 supply (step 6: mainspring)
+[02:15] slow frame 61 ms: ai 39.5, ai/build 38.1, units 5.3, buildings 3.6, building draw 3.3, the rest 8.7 (drawing: 5.3 processor, 0.0 graphics card)
+[02:15] P2 Crown finished a Barracks
+[02:17] P2 Crown's build order: a Cottage (supply 15/18) (supply 15, 13 labourers, 240 gold)
+[02:18] P2 Crown's build order: Foundry 1 (supply 15, 13 labourers, 40 gold)
+[02:22] P1 Clockwork's Clockwork: lays a Regulator at 15 supply (step 8: 15 regulator)
+[02:22] P1 Clockwork the sentry peeks up the walled ramp now and then (it backs off at once when it sees the guard)
+[02:28] P2 Crown sends 1 Labourer after the Clockwork's scouting Winder
+[02:30] P1 Clockwork the sentry backs away from a Labourer
+[02:34] P1 Clockwork the sentry backs away from a Labourer
+[02:35] P2 Crown scouted: GREEDY [no army and no production at its base] (its base seen (47%) at 2:35: no army, no production building; 1 economy buildings, 5 workers, 0 wall pieces): it is all economy; switches to a timing attack at 4:55 (14 supply)
+[02:36] P2 Crown lets the Clockwork's scouting Winder go (away past the leash)
+[02:37] P2 Crown finished a Cottage
+[02:39] P1 Clockwork the sentry backs away from a Labourer
+[02:45] P1 Clockwork scout under guard (Labourer), backing out of range
+[02:45] P1 Clockwork finished a Regulator
+[02:46] P1 Clockwork finished a Light Works
+[02:46] slow frame 52 ms: hud draw 22.5, hud/spec prod 14.8, units 8.0, game 6.2, game/paths 5.2, buildings 5.0, game/pathfinder 4.6, hud/groups 2.3, the rest 7.5 (drawing: 2.8 processor, 0.0 graphics card)
+[02:50] P2 Crown finished a Foundry
+[02:55] P1 Clockwork finished a Mainspring
+[02:55] P1 Clockwork finished a Clocktower (expansion)
+[02:55] P1 Clockwork's Clockwork: army: the army rests on its gears at (16, 36), where the enemy's way in reaches the base
+[02:56] P1 Clockwork's Clockwork: lays a Cog Press by its new Clocktower at 20 supply (step 11: press_new)
+[02:56] slow frame 94 ms: hud draw 67.9, hud/pause 65.3, units 7.8, buildings 3.8, game 2.0, hud/top 1.9, overlay draw 1.3, hud 1.2, the rest 8.8 (drawing: 5.7 processor, 0.0 graphics card)
+[02:56] P2 Crown's build order: a Cottage (supply 17/26) (supply 17, 15 labourers, 220 gold)
+[02:57] slow frame 77 ms: hud draw 40.2, hud/pause 25.6, units 8.1, hud/spec prod 6.8, game 4.7, buildings 4.3, ai 3.9, overlay draw 3.8, the rest 9.5 (drawing: 4.3 processor, 0.0 graphics card)
+[02:57] slow frame 78 ms: hud draw 30.9, hud/pause 26.0, buildings 14.8, units 5.3, game 3.3, hud/top 2.7, hud/spec prod 2.2, game/gears 1.3, the rest 20.2 (drawing: 3.5 processor, 0.0 graphics card)
+[02:57] P2 Crown's build order: Horse Breeder 1 (supply 18, 15 labourers, 60 gold)
+[02:57] slow frame 82 ms: ai 57.0, ai/build 55.7, units 5.5, hud draw 3.1, hud/top 3.1, building draw 2.2, buildings 1.4, the rest 12.0 (drawing: 3.6 processor, 0.0 graphics card) (1 pictures came in, 0 MB)
+[02:57] slow frame 52 ms: hud draw 34.4, hud/pause 23.0, hud/spec prod 9.5, units 2.6, hud/top 1.9, hud 1.4, hud/look 1.4, buildings 1.3, the rest 11.3 (drawing: 3.5 processor, 0.0 graphics card) (1 pictures came in, 0 MB)
+[02:58] slow frame 64 ms: hud draw 33.4, hud/pause 24.8, units 7.7, buildings 3.3, hud/top 2.9, hud/groups 2.3, game 2.0, ai 1.3, the rest 13.8 (drawing: 4.0 processor, 0.0 graphics card) (1 pictures came in, 0 MB)
+[02:58] P1 Clockwork the sentry backs away from a Labourer
+--- minute 3 ---
+  Performance: 71 fps avg, 1% low 21 fps, worst frame 94 ms, 47 frames over 33 ms, 10 over 50 ms, 0.4 physics steps a frame | units 32, buildings 20, bodies 0, corpses 0, effects 3, smoke puffs 0, nodes 502, objects 8436
+    busy with: units 134.2 ms/s (873 calls/s), hud draw 77.3 ms/s (40 calls/s), buildings 65.5 ms/s (477 calls/s), hud/top 47.3 ms/s (16 calls/s), hud 43.2 ms/s (71 calls/s), ai 42.5 ms/s (60 calls/s), game 32.4 ms/s (30 calls/s), hud/look 32.1 ms/s (18 calls/s), hud/tip check 11.8 ms/s (17 calls/s), ai/workers 8.7 ms/s (3 calls/s), game/gears 8.5 ms/s (30 calls/s), silhouettes 8.0 ms/s (71 calls/s), ai/build 7.4 ms/s (3 calls/s), game/fog 6.8 ms/s (4 calls/s), hud/spec army 6.8 ms/s (3 calls/s), silhouettes/scan 6.6 ms/s (9 calls/s), ai/army 6.4 ms/s (3 calls/s), overlay draw 6.1 ms/s (4 calls/s), game/unit grid 6.1 ms/s (30 calls/s), building draw 6.0 ms/s (51 calls/s), hud/spec prod 5.7 ms/s (4 calls/s), hud/groups 5.5 ms/s (1 calls/s), game/fog/units 5.4 ms/s (4 calls/s), hud/minimap 5.0 ms/s (6 calls/s), hud/pause 4.7 ms/s (1 calls/s), game/econ 2.8 ms/s (30 calls/s), ai/produce 2.3 ms/s (3 calls/s), game/paths 1.7 ms/s (30 calls/s), effects 1.7 ms/s (195 calls/s), ai/micro 1.5 ms/s (3 calls/s), ai/sites_warm 1.1 ms/s (23 calls/s), ai/raid 1.0 ms/s (3 calls/s), game/pathfinder 0.7 ms/s (2 calls/s), expansion marks 0.7 ms/s (2 calls/s), hud/card build 0.7 ms/s (3 calls/s), hud/spec story 0.7 ms/s (1 calls/s), game/path smoothing 0.7 ms/s (2 calls/s), game/fog/buildings 0.6 ms/s (4 calls/s), powder smoke 0.6 ms/s (71 calls/s), replay/key 0.4 ms/s (0 calls/s), hud/map view 0.4 ms/s (2 calls/s), hud/hover 0.4 ms/s (1 calls/s), hud/rest 0.3 ms/s (1 calls/s), game/line net 0.3 ms/s (30 calls/s), ai/abil 0.2 ms/s (1 calls/s), game/zones 0.2 ms/s (30 calls/s), hud/selection 0.2 ms/s (1 calls/s), hud/command card 0.1 ms/s (1 calls/s), game/swamp 0.1 ms/s (30 calls/s), ai/gg 0.1 ms/s (1 calls/s), game/end+ghosts 0.1 ms/s (1 calls/s), ai/build/supply 0.1 ms/s (1 calls/s), unit draw 0.1 ms/s (0 calls/s), ai/loose 0.1 ms/s (1 calls/s), game/stats 0.0 ms/s (0 calls/s), ai/workers/wall 0.0 ms/s (1 calls/s), game/refit 0.0 ms/s (1 calls/s), ai/horses 0.0 ms/s (1 calls/s), ai/build/econ 0.0 ms/s (1 calls/s), hud/chat 0.0 ms/s (1 calls/s), ai/econ 0.0 ms/s (1 calls/s), hud/glow 0.0 ms/s (1 calls/s), ai/workers/xwall 0.0 ms/s (1 calls/s), hud/tooltip 0.0 ms/s (1 calls/s)
+  P1 Clockwork: earned 1937 cogs total, has 72 + 5 tension | supply 20/40 | workers 17 | halls 2 | army (0 value): none | kills +0 (1) losses +0 (0) | brass 78% 100% | efficiency 100%
+  P2 Crown: earned 1520 gold total, has 0 + 17 powder | supply 19/26 | workers 15 | halls 1 | army (0 value): none | kills +0 (0) losses +0 (1) | soil 83% | saltpetre 99% | efficiency 30%
+[03:00] P1 Clockwork got its first Clock Soldier
+[03:00] P1 Clockwork's Clockwork: 2 Clock Soldier queued (step 10)
+[03:00] slow frame 65 ms: hud draw 30.7, hud/pause 25.9, units 10.2, buildings 6.0, hud/top 4.7, game 1.8, the rest 14.5 (drawing: 5.0 processor, 0.0 graphics card)
+[03:00] slow frame 55 ms: hud draw 24.8, hud/pause 23.1, units 9.2, buildings 5.3, hud/top 1.7, game 1.6, the rest 13.7 (drawing: 5.5 processor, 0.0 graphics card)
+[03:01] slow frame 62 ms: hud draw 35.5, hud/pause 24.7, units 8.4, hud/top 3.5, buildings 3.0, hud/groups 2.1, ai 2.1, hud/spec prod 1.7, the rest 11.7 (drawing: 3.8 processor, 0.0 graphics card)
+[03:01] slow frame 51 ms: hud draw 28.3, hud/pause 28.3, units 8.3, buildings 3.7, game 2.3, game/gears 1.6, the rest 7.0 (drawing: 5.2 processor, 0.0 graphics card)
+[03:02] slow frame 63 ms: hud draw 33.6, hud/pause 23.7, ai 8.0, ai/army 5.9, units 5.6, hud/groups 3.5, buildings 3.2, hud/top 2.5, the rest 9.7 (drawing: 5.6 processor, 0.0 graphics card)
+[03:03] slow frame 64 ms: hud draw 33.9, hud/pause 24.3, units 7.2, hud/top 3.2, game 3.2, buildings 2.5, hud/groups 2.2, hud 2.1, the rest 12.5 (drawing: 4.9 processor, 0.0 graphics card)
+[03:03] slow frame 65 ms: hud draw 31.8, hud/pause 27.4, units 12.3, buildings 5.7, hud/top 4.4, game 1.3, the rest 11.3 (drawing: 6.0 processor, 0.0 graphics card)
+[03:04] slow frame 80 ms: hud draw 38.3, hud/pause 25.1, units 13.6 (slowest unit: labourer 2.1 ms, gather), ai 4.6, game 4.6, hud/groups 3.7, ai/workers 3.7, buildings 3.5, the rest 11.5 (drawing: 3.7 processor, 0.0 graphics card)
+[03:05] P2 Crown sends 1 Labourer after the Clockwork's scouting Winder
+[03:06] P1 Clockwork the sentry backs away from a Labourer
+[03:11] P2 Crown lets the Clockwork's scouting Winder go (away past the leash)
+[03:12] P2 Crown got its first Musketeer
+[03:16] P1 Clockwork the sentry backs away from a Labourer
+[03:18] P2 Crown finished a Cottage
+[03:19] P1 Clockwork the sentry backs away from a Labourer
+[03:22] P1 Clockwork's Clockwork: lays a Cog Press by its new Clocktower at 24 supply (step 12: press_new)
+[03:22] P1 Clockwork the sentry backs away from a Labourer
+[03:22] P2 Crown finished a Horse Breeder
+[03:26] P1 Clockwork the sentry backs away from a Labourer
+[03:27] P1 Clockwork's Clockwork: the second Clocktower's presses are laid: the army grows from now on (a Clock Soldier from every idle Light Works)
+[03:29] P1 Clockwork the sentry backs away from a Labourer
+[03:31] P2 Crown sends 1 Labourer after the Clockwork's scouting Winder
+[03:32] P1 Clockwork the sentry backs away from a Labourer
+[03:32] the game's window lost focus
+[03:32] the game was put in the background
+[03:33] P2 Crown lets the Clockwork's scouting Winder go (away past the leash)
+[03:35] P2 Crown's build order: a Cottage (supply 21/34) (supply 21, 17 labourers, 180 gold)
+[03:35] P1 Clockwork the sentry backs away from a Labourer
+[03:38] P1 Clockwork's Clockwork: lays a Light Works at 25 supply (step 13: movement_works)
+[03:40] slow frame 178 ms: units 74.4 (slowest unit: winder 20.2 ms, gather), overlay draw 45.5, ai 12.5, ai/workers 9.8, hud draw 8.5, hud/top 8.5, buildings 6.6, game 2.4, the rest 28.0 (drawing: 3.7 processor, 0.0 graphics card)
+[03:41] P1 Clockwork the sentry backs away from a Labourer
+[03:43] P1 Clockwork's Clockwork: army: the army rests on its gears: 1 run-down units step onto the gears to wind
+[03:43] P1 Clockwork finished a Cog Press
+[03:43] P1 Clockwork the sentry backs away from a Labourer
+[03:44] slow frame 156 ms: units 67.6 (slowest unit: labourer 19.5 ms, gather), buildings 16.7, hud 8.7, hud/look 8.7, ai 3.0, the rest 58.2 (drawing: 4.4 processor, 0.0 graphics card)
+[03:45] P1 Clockwork the sentry backs away from a Labourer
+[03:46] the game's window has focus again
+[03:46] slow frame 243 ms: units 33.3 (slowest unit: labourer 13.9 ms, gather), buildings 10.0, game 4.3, hud 2.6, hud/look 2.5, game/fog 2.2, game/fog/units 1.9, hud/tip check 1.1, the rest 191.7 (drawing: 5.5 processor, 0.0 graphics card)
+[03:46] P1 Clockwork the sentry backs away from a Labourer
+[03:48] P1 Clockwork the sentry backs away from a Labourer
+[03:49] P1 Clockwork's Clockwork: lays a Regulator at 26 supply (step 14: 21 regulator)
+[03:49] P1 Clockwork the sentry backs away from a Labourer
+[03:50] P2 Crown got its first Horse
+[03:51] P1 Clockwork the sentry backs away from a Labourer
+[03:52] P1 Clockwork the sentry backs away from a Labourer
+[03:54] P1 Clockwork the sentry backs away from a Labourer
+[03:55] P1 Clockwork the sentry backs away from a Labourer
+[03:55] P1 Clockwork's Clockwork: army: the army rests on its gears at (17, 32), where the enemy's way in reaches the base
+[03:56] P2 Crown finished a Cottage
+[03:57] P2 Crown got its first Horseman
+[03:57] P1 Clockwork the sentry backs away from a Labourer
+[03:59] P1 Clockwork finished a Cog Press
+[04:00] P1 Clockwork's Clockwork: lays a Escapement at 27 supply (step 15: escapement)
+--- minute 4 ---
+  Performance: 45 fps avg, 1% low 9 fps, worst frame 243 ms, 471 frames over 33 ms, 154 over 50 ms, 0.6 physics steps a frame | units 49, buildings 25, bodies 0, corpses 0, effects 2, smoke puffs 0, nodes 557, objects 10376
+    busy with: units 213.3 ms/s (1168 calls/s), buildings 100.4 ms/s (613 calls/s), hud draw 92.4 ms/s (41 calls/s), ai 54.4 ms/s (57 calls/s), hud/top 52.6 ms/s (15 calls/s), game 49.7 ms/s (28 calls/s), hud 43.1 ms/s (45 calls/s), hud/look 35.8 ms/s (16 calls/s), game/gears 14.5 ms/s (28 calls/s), game/fog 13.2 ms/s (4 calls/s), hud/tip check 11.8 ms/s (15 calls/s), game/fog/units 11.1 ms/s (4 calls/s), hud/pause 10.6 ms/s (1 calls/s), ai/workers 10.2 ms/s (3 calls/s), ai/army 9.4 ms/s (3 calls/s), ai/build 8.4 ms/s (3 calls/s), game/unit grid 8.3 ms/s (28 calls/s), hud/spec army 8.0 ms/s (3 calls/s), hud/groups 7.1 ms/s (2 calls/s), building draw 6.9 ms/s (61 calls/s), overlay draw 6.3 ms/s (4 calls/s), silhouettes 5.6 ms/s (45 calls/s), hud/minimap 5.3 ms/s (5 calls/s), hud/spec prod 5.2 ms/s (4 calls/s), silhouettes/scan 4.8 ms/s (6 calls/s), ai/produce 3.3 ms/s (3 calls/s), game/econ 3.2 ms/s (28 calls/s), game/paths 2.6 ms/s (28 calls/s), ai/micro 2.3 ms/s (3 calls/s), hud/hover 1.7 ms/s (3 calls/s), hud/map view 1.5 ms/s (5 calls/s), ai/sites_warm 1.4 ms/s (22 calls/s), effects 1.4 ms/s (177 calls/s), game/path smoothing 1.0 ms/s (4 calls/s), game/fog/buildings 0.9 ms/s (4 calls/s), replay/key 0.9 ms/s (0 calls/s), ai/raid 0.8 ms/s (3 calls/s), expansion marks 0.8 ms/s (2 calls/s), game/pathfinder 0.7 ms/s (4 calls/s), hud/spec story 0.7 ms/s (1 calls/s), hud/card build 0.6 ms/s (3 calls/s), powder smoke 0.4 ms/s (45 calls/s), game/line net 0.4 ms/s (28 calls/s), unit draw 0.3 ms/s (2 calls/s), hud/rest 0.3 ms/s (1 calls/s), ai/gg 0.3 ms/s (1 calls/s), ai/abil 0.3 ms/s (1 calls/s), hud/selection 0.2 ms/s (1 calls/s), hud/command card 0.2 ms/s (1 calls/s), game/swamp 0.1 ms/s (28 calls/s), game/zones 0.1 ms/s (28 calls/s), game/end+ghosts 0.1 ms/s (1 calls/s), game/stats 0.1 ms/s (0 calls/s), ai/build/supply 0.1 ms/s (1 calls/s), game/refit 0.1 ms/s (1 calls/s), ai/loose 0.1 ms/s (1 calls/s), hud/glow 0.1 ms/s (1 calls/s), ai/build/econ 0.0 ms/s (1 calls/s), ai/econ 0.0 ms/s (1 calls/s), ai/workers/wall 0.0 ms/s (1 calls/s), hud/chat 0.0 ms/s (1 calls/s), ai/horses 0.0 ms/s (1 calls/s), ai/workers/xwall 0.0 ms/s (1 calls/s), hud/tooltip 0.0 ms/s (1 calls/s)
+  P1 Clockwork: earned 2871 cogs total, has 6 + 120 tension | supply 27/40 | workers 22 | halls 2 | army (280 value): 4 Clock Soldier | kills +0 (1) losses +0 (0) | brass 69% 99% | efficiency 67%
+  P2 Crown: earned 1900 gold total, has 40 + 61 powder | supply 24/42 | workers 19 | halls 1 | army (220 value): 2 Musketeer, 1 Horse, 1 Officer | kills +0 (0) losses +0 (1) | soil 79% | saltpetre 93% | efficiency 52%
+[04:01] P2 Crown sends 1 Labourer after the Clockwork's scouting Winder
+[04:02] P1 Clockwork saw an enemy Officer: a slow foot soldier, the Crown's standard opening (a horse rush would show Horsemen)
+[04:04] P1 Clockwork the sentry backs away from a Labourer
+[04:06] P2 Crown lets the Clockwork's scouting Winder go (away past the leash)
+[04:06] slow frame 166 ms: hud draw 127.2, hud/spec army 121.3, units 10.0, game 7.2, hud/top 5.8, buildings 4.6, game/gears 3.3, game/fog 2.6, the rest 12.2 (drawing: 4.3 processor, 0.0 graphics card)
+[04:08] P2 Crown calls a Officer back from chasing a scout out of its base (amove, 1 px past the leash)
+[04:09] slow frame 82 ms: units 8.9, buildings 3.6, the rest 68.0 (drawing: 5.7 processor, 0.0 graphics card)
+[04:09] P2 Crown's first horse hauled by a hauler
+[04:10] P2 Crown sends a Labourer to scout again (trip 2)
+[04:12] P1 Clockwork finished a Regulator
+[04:13] P2 Crown's first Officer mounted (Horseman)
+[04:13] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[04:13] P2 Crown's scouts know: an enemy army of 0 (seen in the last 120 s), 1 enemy hall, tech none seen
+[04:13] P1 Clockwork's Clockwork: lays a Regulator at 30 supply (step 18: 27 regulator)
+[04:13] slow frame 53 ms: ai 27.9, ai/build 25.9, units 6.0, buildings 3.6, hud 2.3, hud/look 2.2, game 2.1, game/gears 1.7, the rest 10.0 (drawing: 5.6 processor, 0.0 graphics card)
+[04:16] P1 Clockwork posts a Winder at the foot of the walled ramp to keep watch
+[04:22] P1 Clockwork finished a Light Works
+[04:22] slow frame 51 ms: ai 18.2, ai/army 17.6, game 7.2, game/gears 6.7, units 5.6, buildings 3.5, the rest 16.3 (drawing: 3.6 processor, 0.0 graphics card)
+[04:23] P1 Clockwork sends a Winder to scout again (trip 3)
+[04:25] P1 Clockwork's Clockwork: the opening build is over (its end step) at 34 supply: the computer plays on (Balanced numbers)
+[04:25] slow frame 93 ms: ai 61.9, ai/army 61.0, units 12.5, game/path smoothing 3.1, buildings 2.9, hud 1.8, hud/look 1.7, game/pathfinder 1.2, the rest 12.7 (drawing: 5.3 processor, 0.0 graphics card)
+[04:25] slow frame 66 ms: units 29.8 (slowest unit: winder 7.7 ms, gather), hud draw 14.0, hud/top 6.1, ai 5.2, hud/groups 3.1, buildings 3.0, ai/micro 2.5, hud/spec army 1.9, the rest 13.1 (drawing: 3.1 processor, 0.0 graphics card)
+[04:26] slow frame 73 ms: units 28.0 (slowest unit: labourer 3.7 ms, gather), hud draw 9.6, buildings 8.2, hud/top 7.8, hud 3.6, hud/look 3.5, game 2.7, ai 2.0, the rest 17.8 (drawing: 6.9 processor, 0.0 graphics card)
+[04:26] slow frame 87 ms: units 31.4 (slowest unit: labourer 6.1 ms, move), game 22.1, game/fog 16.3, game/fog/units 15.9, buildings 11.5, game/gears 4.5, hud draw 2.5, hud/top 2.5, the rest 17.5 (drawing: 3.2 processor, 0.0 graphics card)
+[04:26] P1 Clockwork keeps room for a Heavy Works' big ring on its gear field (a Mainspring anywhere in the network feeds it)
+[04:26] slow frame 172 ms: ai 146.4, ai/build 143.7, units 7.9, buildings 4.2, hud 2.7, hud/look 2.3, game 2.0, game/unit grid 1.6, the rest 8.5 (drawing: 6.0 processor, 0.0 graphics card)
+[04:38] P2 Crown is expanding to fresh land (left at its best hall: 70%), 18 tiles from its main (its build order)
+[04:38] P2 Crown's build order: Town Hall 2 (supply 26, 20 labourers, 300 gold)
+[04:38] P2 Crown's build order: labourers up to 30 (supply 26, 20 labourers, 300 gold)
+[04:38] P2 Crown's build order: Barracks 2 (supply 26, 20 labourers, 150 gold)
+[04:38] P1 Clockwork finished a Regulator
+[04:38] slow frame 242 ms: expansion marks 207.6, units 8.2, buildings 5.7, game 5.7, game/fog 4.2, game/fog/units 3.9, the rest 14.6 (drawing: 3.0 processor, 0.0 graphics card)
+[04:38] P2 Crown plans a walled expansion: 69 ways-in cells (radius 16), 8 building slots, 44 palisade, 2 gate
+[04:38] slow frame 372 ms: ai 347.0, ai/workers 345.4, units 9.5, buildings 3.4, game 3.0, game/gears 2.4, hud draw 2.3, hud/top 2.3, the rest 6.7 (drawing: 3.1 processor, 0.0 graphics card)
+[04:39] P1 Clockwork groups its Winders up to fight the riders together (the soldiers are coming)
+[04:39] P2 Crown's Horseman goes on to harass the workers (the scout found workers)
+[04:39] P2 Crown's scout found workers to hunt: it hands over to the raid
+[04:39] P1 Clockwork saw an enemy Horseman (fast): raiders to watch for
+[04:39] P1 Clockwork's Clockwork: army: goes out: worth 560 against the 261 it reckons (a report 34 s old)
+[04:39] P1 Clockwork's Clockwork: push: push 1 goes out: 8 units, 8 supply, 560 value { "clock_soldier": 8 }
+[04:40] P2 Crown's first pistol shot (Horseman)
+[04:40] P1 Clockwork's Clockwork: push: heads for the enemy's base at (83, 64)
+[04:45] P1 Clockwork finished a Escapement
+[04:49] P2 Crown's Horseman goes home (hurt)
+[04:52] P2 Crown scout under guard (Clock Soldier), backing out of range
+[04:52] P1 Clockwork sends 2 Winders after the Crown's scouting Labourer
+[04:53] P1 Clockwork's Clockwork: its next Clocktower's spot: (11, 50), room for 9 of its ring's buildings (98% open ground beyond), 41 steps from its halls
+[04:53] slow frame 299 ms: ai 264.7, ai/build 260.8, units 10.6, buildings 7.0, hud draw 2.4, hud/top 1.6, the rest 11.8 (drawing: 7.2 processor, 0.0 graphics card)
+[04:54] P1 Clockwork's Clockwork: push: holds short of the enemy's main: worth 560, the enemy's army seen lately 32
+[04:54] slow frame 260 ms: ai 11.4, ai/army 11.0, units 10.1 (slowest unit: winder 2.3 ms, attack), game 6.7, game/gears 5.2, buildings 2.4, hud draw 1.9, hud/top 1.8, the rest 225.5 (drawing: 3.7 processor, 0.0 graphics card)
+[04:55] P1 Clockwork's Clockwork: push: 1 fast rider (60 value) round it: it does not chase them, the march goes on
+[04:58] P2 Crown scouted: AGGRESSIVE [a big early army] (early army (7 supply) in or out of its base): an attack is coming; switching to a defensive build: defends first, army and walls, then a counter-attack
+[04:58] P1 Clockwork killed the Crown's scouting Labourer at 4:58
+[04:58] P2 Crown's plan: a rush is scouted: soldiers before labourers, no new hall till it is held
+--- minute 5 ---
+  Performance: 45 fps avg, 1% low 9 fps, worst frame 372 ms, 360 frames over 33 ms, 36 over 50 ms, 0.6 physics steps a frame | units 62, buildings 29, bodies 4, corpses 0, effects 0, smoke puffs 0, nodes 614, objects 9383
+    busy with: units 239.5 ms/s (1616 calls/s), buildings 101.9 ms/s (777 calls/s), ai 78.1 ms/s (58 calls/s), hud draw 71.1 ms/s (38 calls/s), game 55.2 ms/s (29 calls/s), hud/top 45.2 ms/s (15 calls/s), hud 39.5 ms/s (45 calls/s), hud/look 33.1 ms/s (16 calls/s), ai/build 17.6 ms/s (3 calls/s), ai/workers 16.9 ms/s (3 calls/s), game/fog 16.6 ms/s (4 calls/s), game/gears 16.0 ms/s (29 calls/s), game/fog/units 14.6 ms/s (4 calls/s), hud/tip check 12.3 ms/s (15 calls/s), ai/army 12.2 ms/s (3 calls/s), game/unit grid 9.1 ms/s (29 calls/s), hud/spec army 8.9 ms/s (3 calls/s), building draw 6.1 ms/s (67 calls/s), silhouettes 5.7 ms/s (45 calls/s), hud/minimap 5.1 ms/s (5 calls/s), hud/groups 5.1 ms/s (1 calls/s), silhouettes/scan 4.6 ms/s (5 calls/s), hud/spec prod 4.6 ms/s (4 calls/s), overlay draw 4.5 ms/s (4 calls/s), expansion marks 4.2 ms/s (2 calls/s), ai/produce 4.1 ms/s (3 calls/s), game/econ 3.4 ms/s (29 calls/s), ai/micro 3.2 ms/s (3 calls/s), game/paths 2.8 ms/s (29 calls/s), ai/sites_warm 2.6 ms/s (23 calls/s), ai/raid 1.3 ms/s (3 calls/s), effects 1.2 ms/s (167 calls/s), game/path smoothing 1.0 ms/s (5 calls/s), replay/key 0.9 ms/s (0 calls/s), game/pathfinder 0.9 ms/s (5 calls/s), game/fog/buildings 0.8 ms/s (4 calls/s), powder smoke 0.7 ms/s (45 calls/s), hud/spec story 0.6 ms/s (1 calls/s), hud/hover 0.6 ms/s (1 calls/s), hud/map view 0.6 ms/s (2 calls/s), ai/econ 0.5 ms/s (1 calls/s), ai/gg 0.5 ms/s (1 calls/s), unit draw 0.5 ms/s (4 calls/s), hud/card build 0.5 ms/s (3 calls/s), ai/abil 0.4 ms/s (1 calls/s), game/line net 0.3 ms/s (29 calls/s), ai/build/supply 0.3 ms/s (1 calls/s), hud/rest 0.3 ms/s (1 calls/s), game/end+ghosts 0.2 ms/s (1 calls/s), hud/selection 0.2 ms/s (1 calls/s), game/zones 0.2 ms/s (29 calls/s), hud/command card 0.1 ms/s (1 calls/s), game/swamp 0.1 ms/s (29 calls/s), ai/loose 0.1 ms/s (1 calls/s), game/stats 0.1 ms/s (0 calls/s), game/refit 0.1 ms/s (1 calls/s), ai/workers/wall 0.0 ms/s (1 calls/s), ai/workers/xwall 0.0 ms/s (1 calls/s), ai/build/econ 0.0 ms/s (1 calls/s), hud/chat 0.0 ms/s (1 calls/s), ai/horses 0.0 ms/s (1 calls/s), hud/tooltip 0.0 ms/s (1 calls/s), hud/glow 0.0 ms/s (1 calls/s), hud/pause 0.0 ms/s (1 calls/s)
+  P1 Clockwork: earned 4192 cogs total, has 122 + 200 tension | supply 40/60 | workers 28 | halls 2 | army (630 value): 9 Clock Soldier | kills +2 (3) losses +2 (2) | brass 60% 94% | efficiency 77%
+  P2 Crown: earned 2660 gold total, has 10 + 117 powder | supply 24/42 | workers 21 | halls 1 | army (200 value): 2 Musketeer, 2 Horse | kills +2 (2) losses +2 (3) | soil 70% | saltpetre 89% | efficiency 50%
+[05:00] slow frame 50 ms: ai 17.2, ai/workers 14.3, the rest 32.7 (drawing: 3.3 processor, 0.0 graphics card)
+[05:04] P1 Clockwork scout under guard (Musketeer), backing out of range
+[05:05] P2 Crown sends 2 Musketeers after the Clockwork's scouting Winder
+[05:06] P2 Crown's first gun crewman went out of a Foundry to fetch a gun's horse (no hauler free)
+[05:06] slow frame 62 ms: units 18.4, hud draw 11.0, game 10.2, hud/top 6.6, buildings 5.0, hud/groups 4.4, ai 3.0, ai/micro 1.9, the rest 13.2 (drawing: 7.2 processor, 0.0 graphics card)
+[05:06] P2 Crown finished a Town Hall (expansion)
+[05:06] P2 Crown's plan: the army first: 200 of army against the 560 it reckons the enemy has (it wants 60%): the labourers and the tech wait for the soldiers
+[05:06] slow frame 57 ms: ai 17.9, units 12.1, ai/army 10.4, hud draw 5.7, hud/top 5.7, game 4.3, buildings 3.6, game/gears 2.8, the rest 12.8 (drawing: 7.8 processor, 0.0 graphics card) (1 pictures came in, 0 MB)
+[05:10] P1 Clockwork is expanding to fresh ore (left at its best hall: 92%), 42 tiles from its main
+[05:10] slow frame 260 ms: expansion marks 223.7, units 11.5, hud draw 7.3, hud/top 6.5, buildings 3.0, the rest 13.1 (drawing: 3.4 processor, 0.0 graphics card)
+[05:11] slow frame 51 ms: ai 18.3, ai/workers 14.4, hud draw 13.4, units 7.1, hud/top 3.6, hud/spec prod 2.7, hud/groups 2.6, hud/spec army 2.3, the rest 9.0 (drawing: 3.5 processor, 0.0 graphics card)
+[05:14] P1 Clockwork scouted: GREEDY [a second base and little army] (2 halls, 0 economy, 0 military buildings, 3 supply of army): it is all economy; switches to a timing attack at 5:51 (12 supply)
+[05:14] P1 Clockwork posts a Winder at the foot of the walled ramp to keep watch
+[05:14] slow frame 57 ms: hud draw 11.3, game 10.2, game/fog 9.2, units 8.4, game/fog/buildings 5.2, hud/groups 4.5, game/fog/units 3.6, ai 3.4, the rest 13.8 (drawing: 5.6 processor, 0.0 graphics card)
+[05:14] slow frame 54 ms: units 18.3, buildings 8.6, ai 8.5, ai/sites_warm 6.8, hud draw 4.1, game 3.3, hud/groups 2.2, game/paths 2.0, the rest 8.9 (drawing: 4.2 processor, 0.0 graphics card)
+[05:15] slow frame 54 ms: units 20.0, ai 7.0, ai/sites_warm 6.7, buildings 6.1, hud draw 4.1, hud/top 2.2, hud/spec army 1.9, game 1.8, the rest 13.6 (drawing: 3.3 processor, 0.0 graphics card)
+[05:18] P2 Crown finished a Barracks
+[05:21] P2 Crown lets the Clockwork's scouting Winder go (out of sight)
+[05:21] P1 Clockwork's Clockwork: push: heads for the enemy's base at (63, 62)
+[05:28] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[05:28] P1 Clockwork finished a Ratchet Turret
+[05:28] P2 Crown's scouts know: an enemy army of 560 (seen in the last 120 s), 2 enemy halls, tech none seen
+[05:34] P2 Crown finished a Cottage
+[05:34] P1 Clockwork's Clockwork: push: holds short of the enemy's main: worth 560, the enemy's army seen lately 120
+[05:34] P1 Clockwork's Clockwork: army: the army rests on its gears: 1 run-down units step onto the gears to wind
+[05:38] P2 Crown got its first Field Cannon
+[05:40] slow frame 151 ms: hud draw 106.0, hud/top 106.0, units 20.4, buildings 6.8, game 3.2, hud 2.6, hud/look 2.6, hud/tip check 1.6, the rest 10.5 (drawing: 3.7 processor, 0.0 graphics card)
+[05:42] P1 Clockwork's Clockwork: push: heads for the enemy's base at (75, 31)
+[05:43] P2 Crown sends 1 Labourer after the Clockwork's scouting Winder
+[05:44] P1 Clockwork the sentry backs away from a Labourer
+[05:51] P1 Clockwork got its first Netter
+[05:53] P1 Clockwork's Clockwork: push: is at its goal (75, 31): the front goes in
+[05:53] P1 Clockwork's Clockwork: army: the whole army defends the base (3 units, 265, with its Winders) against a raid worth 300 at (23, 53)
+[05:53] P2 Crown lets the Clockwork's scouting Winder go (away past the leash)
+[05:56] P2 Crown's Horseman goes on to harass the workers (the scout found workers)
+[05:56] P2 Crown's scout found workers to hunt: it hands over to the raid
+[05:56] P1 Clockwork lays a Ratchet Turret by a hall raided 2 times
+[05:56] P2 Crown finished a Farm
+[05:57] P1 Clockwork finished a Regulator
+[05:58] P2 Crown's Horseman keeps away from Clock Soldier
+--- minute 6 ---
+  Performance: 38 fps avg, 1% low 13 fps, worst frame 260 ms, 565 frames over 33 ms, 42 over 50 ms, 0.8 physics steps a frame | units 75, buildings 38, bodies 5, corpses 0, effects 6, smoke puffs 3, nodes 684, objects 8675
+    busy with: units 277.6 ms/s (2059 calls/s), buildings 109.0 ms/s (974 calls/s), hud draw 75.8 ms/s (40 calls/s), ai 69.3 ms/s (59 calls/s), game 60.9 ms/s (30 calls/s), hud/top 49.2 ms/s (15 calls/s), hud 41.2 ms/s (38 calls/s), hud/look 36.2 ms/s (16 calls/s), game/gears 18.5 ms/s (30 calls/s), game/fog 18.1 ms/s (4 calls/s), game/fog/units 15.5 ms/s (4 calls/s), ai/workers 15.4 ms/s (3 calls/s), hud/tip check 12.9 ms/s (15 calls/s), ai/army 12.8 ms/s (3 calls/s), game/unit grid 10.8 ms/s (30 calls/s), silhouettes 8.0 ms/s (38 calls/s), hud/spec army 7.4 ms/s (3 calls/s), hud/groups 6.4 ms/s (2 calls/s), ai/build 6.1 ms/s (3 calls/s), silhouettes/scan 6.1 ms/s (5 calls/s), hud/minimap 6.0 ms/s (5 calls/s), hud/spec prod 4.6 ms/s (4 calls/s), building draw 4.6 ms/s (60 calls/s), expansion marks 4.4 ms/s (2 calls/s), overlay draw 4.3 ms/s (4 calls/s), ai/micro 4.2 ms/s (3 calls/s), ai/produce 4.0 ms/s (3 calls/s), game/econ 3.8 ms/s (30 calls/s), ai/sites_warm 3.7 ms/s (23 calls/s), game/paths 2.4 ms/s (30 calls/s), unit draw 2.0 ms/s (12 calls/s), game/path smoothing 1.4 ms/s (5 calls/s), ai/build/supply 1.4 ms/s (1 calls/s), ai/raid 1.2 ms/s (3 calls/s), game/fog/buildings 1.1 ms/s (4 calls/s), effects 0.9 ms/s (146 calls/s), replay/key 0.9 ms/s (0 calls/s), ai/econ 0.9 ms/s (1 calls/s), powder smoke 0.9 ms/s (38 calls/s), hud/hover 0.7 ms/s (2 calls/s), ai/gg 0.7 ms/s (1 calls/s), hud/spec story 0.6 ms/s (1 calls/s), hud/map view 0.6 ms/s (3 calls/s), ai/abil 0.6 ms/s (1 calls/s), hud/card build 0.5 ms/s (3 calls/s), game/pathfinder 0.5 ms/s (5 calls/s), game/line net 0.3 ms/s (30 calls/s), hud/rest 0.2 ms/s (1 calls/s), game/end+ghosts 0.2 ms/s (1 calls/s), game/zones 0.2 ms/s (30 calls/s), hud/selection 0.1 ms/s (1 calls/s), game/stats 0.1 ms/s (0 calls/s), hud/command card 0.1 ms/s (1 calls/s), game/swamp 0.1 ms/s (30 calls/s), ai/loose 0.1 ms/s (1 calls/s), game/refit 0.1 ms/s (1 calls/s), ai/workers/wall 0.1 ms/s (1 calls/s), ai/build/econ 0.0 ms/s (1 calls/s), ai/horses 0.0 ms/s (1 calls/s), hud/chat 0.0 ms/s (1 calls/s), ai/workers/xwall 0.0 ms/s (1 calls/s), hud/tooltip 0.0 ms/s (1 calls/s), hud/glow 0.0 ms/s (1 calls/s), hud/pause 0.0 ms/s (1 calls/s)
+  P1 Clockwork: earned 5985 cogs total, has 55 + 97 tension | supply 59/70 | workers 35 | halls 2 | army (825 value): 10 Clock Soldier, 1 Netter | kills +0 (3) losses +1 (3) | brass 50% 83% | efficiency 64%
+  P2 Crown: earned 3800 gold total, has 0 + 177 powder | supply 40/60 | workers 22 | halls 2 | army (510 value): 4 Musketeer, 1 Horse, 1 Horseman, 1 Field Cannon | kills +1 (3) losses +0 (3) | soil 58% 100% | saltpetre 83% 100% | efficiency 43%
+[06:01] slow frame 70 ms: units 18.8, ai 18.4, ai/army 15.6, buildings 10.0, hud draw 3.7, game 3.6, game/unit grid 2.4, hud/top 2.2, the rest 13.5 (drawing: 4.3 processor, 0.0 graphics card)
+[06:01] slow frame 52 ms: units 15.6, ai 15.1, ai/workers 12.8, buildings 6.7, hud 2.3, hud/look 2.3, game 2.1, game/gears 1.3, the rest 8.4 (drawing: 3.5 processor, 0.0 graphics card)
+[06:01] slow frame 67 ms: units 28.0, ai 15.7, buildings 7.2, ai/produce 5.2, ai/build 3.6, hud draw 2.8, hud/top 2.8, game 2.1, the rest 8.3 (drawing: 3.5 processor, 0.0 graphics card)
+[06:01] slow frame 71 ms: units 31.7, buildings 8.9, hud draw 8.7, game 5.5, game/gears 3.8, hud/top 2.3, hud/groups 2.2, hud 1.9, the rest 12.4 (drawing: 3.5 processor, 0.0 graphics card)
+[06:02] slow frame 62 ms: units 19.5, hud draw 12.8, buildings 7.0, hud/groups 6.4, hud/top 6.4, hud 2.4, hud/look 2.4, game 2.1, the rest 15.1 (drawing: 5.3 processor, 0.0 graphics card)
+[06:02] slow frame 52 ms: ai 13.8, game 12.7, ai/workers 11.7, units 8.7, game/paths 8.0, buildings 5.6, hud 3.8, hud/look 3.7, the rest 7.3 (drawing: 3.4 processor, 0.0 graphics card)
+[06:02] slow frame 82 ms: units 20.4, ai 18.9, game 12.9, game/fog 11.3, ai/build 9.4, buildings 9.4, ai/produce 6.5, game/fog/buildings 6.2, the rest 12.9 (drawing: 8.5 processor, 0.0 graphics card)
+[06:02] slow frame 53 ms: units 22.3, buildings 10.6, hud draw 3.5, hud/top 1.9, game 1.9, hud/spec army 1.5, ai 1.3, the rest 12.0 (drawing: 3.6 processor, 0.0 graphics card)
+[06:05] P1 Clockwork got its first Springer
+[06:06] P2 Crown plans palisade for an empty wall slot at its new hall (4 pieces, laid later)
+[06:06] P2 Crown plans palisade for an empty wall slot at its new hall (4 pieces, laid later)
+[06:06] P2 Crown plans palisade for an empty wall slot at its new hall (3 pieces, laid later)
+[06:06] P2 Crown plans palisade for an empty wall slot at its new hall (2 pieces, laid later)
+[06:06] P2 Crown plans palisade for an empty wall slot at its new hall (2 pieces, laid later)
+[06:07] P1 Clockwork's Clockwork: push: 4 fresh units walk out to join it (6 supply)
+[06:09] P1 Clockwork's Clockwork: push: meets 1 armed enemies (60 value) at (72, 31)
+[06:10] P1 Clockwork queued research: Shield Wall
+[06:10] P1 Clockwork researches SHIELD WALL (it met 4 shooters)
+[06:11] P1 Clockwork finished a Regulator
+[06:12] P1 Clockwork's Clockwork: army: the base is calm again: the army walks back to rest on its gears
+[06:13] P1 Clockwork builds a Mainspring by a Clocktower that had none (2 standing) [cwlatesprings]
+[06:16] P2 Crown got its first Officer
+[06:16] P2 Crown lost a Barracks (unfinished) to P1 Clockwork (clock_soldier)
+[06:16] P2 Crown plans palisade for an empty wall slot at its new hall (4 pieces, laid later)
+[06:16] P1 Clockwork's Clockwork: push: heads for the enemy's base at (60, 59)
+[06:18] P1 Clockwork finished a Clocktower (expansion)
+[06:23] P1 Clockwork posts a Winder at the foot of the walled ramp to keep watch
+[06:24] P2 Crown's Horseman keeps away from Clock Soldier
+[06:25] P2 Crown's Horseman goes home (hurt)
+[06:27] P1 Clockwork's Clockwork: macro: a second Cog Press at once for the idle Winders (4 idle)
+[06:27] P2 Crown finished a Cottage
+[06:28] P1 Clockwork's Clockwork: push: pulls back (it has lost 350 of the 560 that went out and joined): 210 value left of 560, killed 170 since it went out
+[06:28] P2 Crown finished a Farm
+[06:29] P2 Crown's plan: meets a raid worth 126 at its workers with 5 soldiers worth 205; the rest of its army plays on
+[06:29] P1 Clockwork scouted: NORMAL [a standard opening] (2 halls, 2 economy, 0 military buildings, 16 supply of army): keeps to its Balanced plan
+[06:32] P1 Clockwork finished a Ratchet Turret
+[06:37] slow frame 181 ms: units 16.3, buildings 9.2, game 3.9, building draw 3.1, overlay draw 2.7, game/gears 2.3, hud 1.4, hud/look 1.4, the rest 143.2 (drawing: 3.8 processor, 0.0 graphics card)
+[06:40] P2 Crown's plan: the opening is over (the timing's window is shut: the Clockwork's economy is paying off; its waves weigh what it reckons from here): the milestones take over
+[06:46] P2 Crown finished a Powder Mill
+[06:48] P1 Clockwork's Clockwork: army: the army rests on its gears at (21, 35), where the enemy's way in reaches the base
+[06:48] P2 Crown's Officer comes home (out alone, too slow to harass)
+[06:48] P2 Crown's Officer comes home (out alone, too slow to harass)
+[06:48] P2 Crown's fight at 6:08 at home (unformed): 1 gun near, 0 set at contact, 1 fired in its first 10 s; killed 660, lost 60
+[06:50] P2 Crown's Musketeer comes home (out alone, too slow to harass)
+[06:50] P1 Clockwork finished a Mainspring
+[06:51] P1 Clockwork researched Shield Wall
+[06:51] P1 Clockwork's Clockwork: push: is home again: it gathers for the next push (it waits for 4 more supply)
+[06:52] P1 Clockwork's Clockwork: army: goes out: worth 1025 against the 649 it reckons (a report 3 s old)
+[06:52] P1 Clockwork's Clockwork: push: push 2 goes out: 10 units, 15 supply, 1025 value { "clock_soldier": 5, "netter": 1, "springer": 4 }
+[06:53] P1 Clockwork's Clockwork: push: heads for the enemy's base at (60, 59)
+[06:55] P1 Clockwork builds a Mainspring by a Clocktower that had none (3 standing) [cwlatesprings]
+[06:59] P2 Crown the rush held (no rider near for 24 s), its army 770 against the 715 it saw: back to economy and tech; the next attack waits for 22 supply
+[07:00] slow frame 59 ms: units 24.2, buildings 11.4, hud 3.3, hud/look 3.3, game 2.6, hud draw 2.3, hud/top 2.3, hud/tip check 1.6, the rest 12.5 (drawing: 6.4 processor, 0.0 graphics card)
+--- minute 7 ---
+  Performance: 27 fps avg, 1% low 11 fps, worst frame 181 ms, 1015 frames over 33 ms, 225 over 50 ms, 1.0 physics steps a frame | units 96, buildings 43, bodies 13, corpses 0, effects 9, smoke puffs 0, nodes 783, objects 10693
+    busy with: units 318.6 ms/s (2319 calls/s), buildings 124.8 ms/s (1138 calls/s), game 76.3 ms/s (28 calls/s), ai 75.1 ms/s (56 calls/s), hud draw 63.7 ms/s (39 calls/s), hud/top 38.1 ms/s (14 calls/s), hud 35.5 ms/s (27 calls/s), hud/look 32.2 ms/s (14 calls/s), game/fog 27.2 ms/s (4 calls/s), game/fog/units 24.1 ms/s (4 calls/s), game/gears 22.8 ms/s (28 calls/s), ai/army 15.4 ms/s (3 calls/s), ai/workers 13.5 ms/s (3 calls/s), hud/tip check 11.8 ms/s (14 calls/s), silhouettes 11.3 ms/s (27 calls/s), game/unit grid 10.9 ms/s (28 calls/s), silhouettes/scan 9.6 ms/s (4 calls/s), hud/spec army 7.3 ms/s (3 calls/s), ai/build 7.0 ms/s (3 calls/s), hud/groups 6.3 ms/s (2 calls/s), building draw 5.8 ms/s (71 calls/s), ai/produce 5.8 ms/s (3 calls/s), unit draw 5.3 ms/s (44 calls/s), hud/minimap 5.1 ms/s (5 calls/s), overlay draw 5.1 ms/s (4 calls/s), game/paths 4.6 ms/s (28 calls/s), hud/spec prod 4.3 ms/s (4 calls/s), game/econ 3.9 ms/s (28 calls/s), ai/sites_warm 3.7 ms/s (22 calls/s), ai/micro 2.8 ms/s (3 calls/s), game/path smoothing 2.0 ms/s (9 calls/s), ai/econ 1.7 ms/s (2 calls/s), powder smoke 1.6 ms/s (27 calls/s), game/fog/buildings 1.6 ms/s (4 calls/s), ai/horses 1.5 ms/s (2 calls/s), ai/raid 1.3 ms/s (3 calls/s), ai/workers/xwall 1.3 ms/s (2 calls/s), replay/key 1.1 ms/s (0 calls/s), ai/abil 1.0 ms/s (2 calls/s), hud/hover 1.0 ms/s (2 calls/s), game/pathfinder 1.0 ms/s (9 calls/s), hud/map view 0.8 ms/s (4 calls/s), ai/gg 0.8 ms/s (2 calls/s), expansion marks 0.8 ms/s (2 calls/s), effects 0.8 ms/s (156 calls/s), ai/build/supply 0.7 ms/s (2 calls/s), ai/build/econ 0.7 ms/s (2 calls/s), hud/spec story 0.6 ms/s (1 calls/s), hud/rest 0.6 ms/s (1 calls/s), hud/card build 0.5 ms/s (2 calls/s), game/end+ghosts 0.3 ms/s (1 calls/s), game/line net 0.2 ms/s (28 calls/s), projectiles 0.2 ms/s (1 calls/s), game/swamp 0.2 ms/s (28 calls/s), game/zones 0.1 ms/s (28 calls/s), game/refit 0.1 ms/s (1 calls/s), game/stats 0.1 ms/s (0 calls/s), hud/command card 0.1 ms/s (1 calls/s), hud/selection 0.1 ms/s (1 calls/s), ai/loose 0.1 ms/s (2 calls/s), ai/workers/wall 0.0 ms/s (2 calls/s), hud/chat 0.0 ms/s (1 calls/s), hud/tooltip 0.0 ms/s (1 calls/s), hud/glow 0.0 ms/s (1 calls/s), hud/pause 0.0 ms/s (1 calls/s)
+  P1 Clockwork: earned 7760 cogs total, has 72 + 152 tension | supply 65/90 | workers 43 | halls 3 | army (1015 value): 7 Clock Soldier, 1 Netter, 4 Springer | kills +1 (4) losses +10 (13) | brass 41% 73% 100% | efficiency 96%
+  P2 Crown: earned 4940 gold total, has 20 + 149 powder | supply 59/68 | workers 27 | halls 2 | army (890 value): 5 Musketeer, 3 Horse, 1 Horseman, 1 Field Cannon, 4 Officer | kills +10 (13) losses +1 (4) | soil 45% 100% | saltpetre 80% 100% | efficiency 33%
+[07:00] slow frame 53 ms: ai 21.7, ai/produce 13.7, units 9.6, hud draw 6.4, ai/raid 6.0, hud/groups 4.1, buildings 3.8, hud/top 2.1, the rest 9.4 (drawing: 4.4 processor, 0.0 graphics card)
+[07:00] slow frame 56 ms: units 18.6, game 10.2, buildings 9.6, game/gears 7.9, hud draw 4.7, hud/top 4.7, game/unit grid 1.3, the rest 11.7 (drawing: 3.9 processor, 0.0 graphics card)
+[07:01] slow frame 55 ms: ai 21.4, units 15.7, ai/workers 10.6, buildings 4.5, ai/workers/xwall 2.6, ai/econ 1.1, game 1.1, the rest 11.9 (drawing: 3.8 processor, 0.0 graphics card)
+[07:01] slow frame 66 ms: units 20.8, ai 18.5, ai/army 9.5, buildings 8.9, ai/produce 7.2, hud draw 3.7, hud/top 1.9, hud 1.8, the rest 8.5 (drawing: 3.7 processor, 0.0 graphics card)
+[07:01] slow frame 65 ms: ai 22.5, units 11.9, hud draw 9.5, ai/workers 7.6, buildings 5.5, ai/workers/xwall 3.5, hud/top 2.8, hud/groups 2.3, the rest 13.2 (drawing: 5.2 processor, 0.0 graphics card)
+[07:01] slow frame 55 ms: ai 14.5, units 12.9, ai/produce 10.5, hud draw 5.2, hud/top 5.2, buildings 5.1, ai/raid 3.5, game 1.6, the rest 15.2 (drawing: 4.1 processor, 0.0 graphics card)
+[07:02] slow frame 51 ms: units 13.6, ai 7.5, ai/army 7.0, game 6.8, game/fog 5.8, game/fog/units 5.4, hud 4.8, hud/look 4.7, the rest 13.4 (drawing: 6.6 processor, 0.0 graphics card)
+[07:04] P1 Clockwork finished a Cog Press
+[07:08] P1 Clockwork finished a Cog Press
+[07:10] P2 Crown finished a Barracks
+[07:12] P1 Clockwork lays a Heavy Works on the spot it kept by a Mainspring
+[07:12] slow frame 208 ms: ai 73.3, units 37.4 (slowest unit: winder 7.0 ms, gather), ai/build 29.6, game 16.8, ai/build/econ 14.7, ai/workers 14.5, game/gears 14.0, hud draw 9.0, the rest 54.3 (drawing: 5.3 processor, 0.0 graphics card)
+[07:13] P1 Clockwork's Clockwork: push: is at its goal (60, 59): the front goes in
+[07:14] slow frame 158 ms: hud draw 125.6, hud/spec army 122.1, units 13.2, buildings 4.5, hud/top 3.3, ai 2.4, ai/sites_warm 1.1, game 1.1, the rest 10.3 (drawing: 5.6 processor, 0.0 graphics card)
+[07:15] P2 Crown's plan: meets a raid worth 300 at its workers with 12 soldiers worth 600; the rest of its army plays on
+[07:25] P2 Crown lost a Cottage to P1 Clockwork (clock_soldier)
+[07:25] P2 Crown plans palisade for an empty wall slot at its new hall (2 pieces, laid later)
+[07:25] P1 Clockwork's Clockwork: push: heads for the enemy's base at (63, 62)
+[07:25] P1 Clockwork's Clockwork: push: holds short of the enemy's main: worth 1025, the enemy's army seen lately 240
+[07:26] P1 Clockwork the sentry backs away from a Field Cannon
+[07:26] P1 Clockwork's Clockwork: push: rushes 2 enemy guns (340 value) guarded by 1 (60 value) with all it has (1025): close in fast, never stand off
+[07:28] P1 Clockwork lays a Regulator to join two Clocktowers' gear networks (by a cliff shaft) [cwlinks]
+[07:28] slow frame 194 ms: ai 143.3, ai/build 135.9, units 24.1, buildings 5.8, hud 4.1, hud/look 3.0, game 2.4, silhouettes 1.9, the rest 11.7 (drawing: 4.7 processor, 0.0 graphics card)
+[07:28] P2 Crown's first Field Cannon with a team of 2 horses
+[07:32] P1 Clockwork the sentry backs away from a Field Cannon
+[07:35] P1 Clockwork's Clockwork: push: stops rushing the guns: worth 635 against a guard of 420 and 2 guns (340)
+[07:35] P1 Clockwork finished a Mainspring
+[07:35] P1 Clockwork's Clockwork: army: the army rests on its gears: 1 run-down units step onto the gears to wind
+[07:36] P1 Clockwork's Netter caught P2 Crown's Horseman
+[07:36] P1 Clockwork's Netter caught P2 Crown's Officer
+[07:37] P2 Crown sends 1 Officer after the Clockwork's scouting Winder
+[07:37] P1 Clockwork's Clockwork: push: pulls back (it has lost 710 of the 1025 that went out and joined): 315 value left of 1025, killed 100 since it went out
+[07:40] P2 Crown lets the Clockwork's scouting Winder go (out of sight)
+[07:40] P1 Clockwork's Clockwork: push: is home again: it gathers for the next push (it waits for 8 more supply)
+[07:45] P2 Crown is expanding to fresh land (left at its best hall: 96%), 25 tiles from its main
+[07:45] slow frame 218 ms: expansion marks 182.0, game 11.2, game/fog 10.3, game/fog/units 9.9, units 8.4, hud 4.7, hud/look 4.7, buildings 3.1, the rest 7.2 (drawing: 4.1 processor, 0.0 graphics card)
+[07:45] P2 Crown finished a Cottage
+[07:45] P2 Crown found no wall plan for its new Town Hall (2 radii too small for its farms, 7 with a way in no palisade may close (e.g. (77, 45): Blocked.))
+[07:48] P2 Crown sends a Labourer to scout again (trip 3)
+[07:54] P2 Crown's first attack goes out (31 supply, 1 Horsemen)
+[07:56] P1 Clockwork finished a Regulator
+[07:59] P1 Clockwork lays a Regulator to step toward another Clocktower's network (5 tiles left) [cwlinks]
+[07:59] slow frame 640 ms: ai 582.6, ai/build 551.9, units 27.4, ai/workers 12.3, buildings 10.1, ai/workers/xwall 7.1, ai/build/econ 4.0, game 1.9, the rest 14.9 (drawing: 4.0 processor, 0.0 graphics card)
+[08:00] slow frame 67 ms: units 17.2, ai 11.6, game 9.1, buildings 8.8, game/fog 6.8, game/fog/units 6.1, ai/horses 5.8, hud draw 3.9, the rest 14.2 (drawing: 4.7 processor, 0.0 graphics card)
+[08:00] slow frame 52 ms: units 14.2, game 10.7, hud draw 9.2, game/gears 9.1, buildings 4.8, hud/groups 2.2, hud/top 2.1, hud/spec army 1.5, the rest 12.2 (drawing: 4.4 processor, 0.0 graphics card)
+--- minute 8 ---
+  Performance: 20 fps avg, 1% low 6 fps, worst frame 640 ms, 1313 frames over 33 ms, 596 over 50 ms, 1.2 physics steps a frame | units 104, buildings 49, bodies 22, corpses 0, effects 4, smoke puffs 0, nodes 835, objects 9957
+    busy with: units 334.6 ms/s (2373 calls/s), buildings 132.1 ms/s (1067 calls/s), ai 98.5 ms/s (46 calls/s), game 79.4 ms/s (23 calls/s), hud draw 61.5 ms/s (31 calls/s), hud/top 38.5 ms/s (11 calls/s), hud 32.9 ms/s (20 calls/s), hud/look 30.5 ms/s (11 calls/s), game/fog 26.0 ms/s (3 calls/s), game/gears 23.8 ms/s (23 calls/s), game/fog/units 23.3 ms/s (3 calls/s), ai/build 16.7 ms/s (2 calls/s), ai/army 14.6 ms/s (2 calls/s), ai/workers 12.5 ms/s (2 calls/s), ai/produce 12.2 ms/s (2 calls/s), game/unit grid 11.5 ms/s (23 calls/s), hud/tip check 10.7 ms/s (11 calls/s), game/paths 8.2 ms/s (23 calls/s), hud/spec army 7.4 ms/s (2 calls/s), silhouettes 7.0 ms/s (20 calls/s), silhouettes/scan 6.5 ms/s (3 calls/s), building draw 6.4 ms/s (88 calls/s), overlay draw 5.8 ms/s (3 calls/s), hud/groups 5.4 ms/s (2 calls/s), hud/minimap 5.2 ms/s (4 calls/s), ai/workers/xwall 4.4 ms/s (2 calls/s), ai/horses 4.0 ms/s (2 calls/s), ai/build/econ 3.9 ms/s (2 calls/s), game/econ 3.7 ms/s (23 calls/s), game/pathfinder 3.5 ms/s (9 calls/s), game/path smoothing 3.4 ms/s (9 calls/s), unit draw 3.3 ms/s (26 calls/s), hud/spec prod 3.2 ms/s (3 calls/s), expansion marks 3.1 ms/s (1 calls/s), ai/abil 2.4 ms/s (2 calls/s), ai/econ 2.0 ms/s (2 calls/s), ai/build/supply 1.6 ms/s (2 calls/s), ai/sites_warm 1.6 ms/s (18 calls/s), ai/raid 1.6 ms/s (2 calls/s), powder smoke 1.2 ms/s (20 calls/s), replay/key 1.2 ms/s (0 calls/s), game/fog/buildings 1.2 ms/s (3 calls/s), ai/gg 1.1 ms/s (2 calls/s), ai/micro 0.9 ms/s (2 calls/s), effects 0.7 ms/s (154 calls/s), hud/hover 0.7 ms/s (1 calls/s), hud/map view 0.7 ms/s (3 calls/s), hud/spec story 0.5 ms/s (1 calls/s), hud/card build 0.3 ms/s (2 calls/s), hud/rest 0.2 ms/s (1 calls/s), projectiles 0.2 ms/s (1 calls/s), game/line net 0.2 ms/s (23 calls/s), game/refit 0.2 ms/s (1 calls/s), game/end+ghosts 0.2 ms/s (1 calls/s), game/stats 0.1 ms/s (0 calls/s), game/zones 0.1 ms/s (23 calls/s), ai/loose 0.1 ms/s (2 calls/s), game/swamp 0.1 ms/s (23 calls/s), hud/selection 0.1 ms/s (1 calls/s), hud/command card 0.1 ms/s (1 calls/s), ai/workers/wall 0.1 ms/s (2 calls/s), hud/chat 0.0 ms/s (1 calls/s), hud/tooltip 0.0 ms/s (1 calls/s), hud/glow 0.0 ms/s (1 calls/s), hud/pause 0.0 ms/s (1 calls/s)
+  P1 Clockwork: earned 10216 cogs total, has 810 + 230 tension | supply 66/100 | workers 45 | halls 3 | army (660 value): 8 Clock Soldier, 1 Springer | kills +0 (4) losses +14 (27) | brass 31% 62% 93% | efficiency 92%
+  P2 Crown: earned 6080 gold total, has 0 + 66 powder | supply 68/68 | workers 33 | halls 2 | army (1240 value): 10 Musketeer, 1 Horseman, 2 Field Cannon, 4 Officer | kills +14 (27) losses +0 (4) | soil 37% 96% | saltpetre 78% 100% | efficiency 34%
+[08:00] P2 Crown's fight at 7:29 at home (unformed): 2 guns near, 2 set at contact, 2 fired in its first 10 s; killed 1115, lost 0
+[08:00] slow frame 57 ms: units 23.6, buildings 7.9, ai 7.2, overlay draw 3.5, hud draw 2.8, game 2.0, hud/top 1.9, the rest 9.4 (drawing: 4.2 processor, 0.0 graphics card)
+[08:00] P1 Clockwork finished a Heavy Works
+[08:00] slow frame 96 ms: ai 34.0, game 17.1, game/gears 15.3, units 14.8, ai/workers 10.1, ai/build/econ 6.7, buildings 6.4, hud draw 6.1, the rest 13.7 (drawing: 3.9 processor, 0.0 graphics card)
+[08:00] slow frame 51 ms: ai 15.6, units 13.4, ai/produce 13.1, buildings 5.2, hud 2.6, hud/look 2.6, hud draw 2.2, hud/top 2.2, the rest 9.6 (drawing: 4.3 processor, 0.0 graphics card)
+[08:00] slow frame 84 ms: ai 30.3, ai/army 30.0, buildings 16.2, units 9.9, hud draw 4.9, hud/top 2.7, hud/groups 2.2, game 1.0, the rest 21.8 (drawing: 4.2 processor, 0.0 graphics card)
+[08:00] slow frame 71 ms: units 26.4, game 10.2, buildings 9.2, game/fog 6.1, hud draw 5.8, game/fog/units 5.7, hud 3.9, hud/look 3.9, the rest 15.3 (drawing: 5.6 processor, 0.0 graphics card)
+[08:00] slow frame 70 ms: units 25.6, hud draw 16.4, hud/spec prod 14.3, buildings 13.5, hud/top 2.2, game 2.0, hud 1.8, hud/look 1.8, the rest 10.2 (drawing: 4.2 processor, 0.0 graphics card) (1 pictures came in, 0 MB)
+[08:04] P1 Clockwork sends a Winder to scout again (trip 4)
+[08:07] P2 Crown's wave strung out on the march: 15 men 5.0 tiles apart close up before going on
+[08:08] P2 Crown finished a Town Hall (expansion)
+[08:08] P2 Crown is expanding to fresh land (left at its best hall: 100%), 18 tiles from its main
+[08:08] slow frame 160 ms: ai 121.6, ai/build 115.5, units 14.2, buildings 6.1, ai/build/econ 2.8, game 2.5, hud 2.4, hud/look 2.3, the rest 11.8 (drawing: 7.0 processor, 0.0 graphics card)
+[08:09] slow frame 213 ms: expansion marks 179.7, units 11.8, buildings 8.0, hud draw 3.0, hud/top 2.8, game 1.3, ai 1.2, the rest 7.9 (drawing: 3.9 processor, 0.0 graphics card)
+[08:09] P2 Crown found no wall plan for its new Town Hall (7 radii too small for its farms, 2 with a way in no palisade may close (e.g. (63, 56): Blocked.))
+[08:09] P2 Crown finished a Cottage
+[08:09] P1 Clockwork finished a Light Works
+[08:10] P1 Clockwork sends 2 Clock Soldiers after the Crown's scouting Labourer
+[08:10] P2 Crown scout under guard (Springer), backing out of range
+[08:11] P2 Crown's wave goes on together (2.1 tiles apart)
+[08:14] P1 Clockwork killed the Crown's scouting Labourer at 8:14
+[08:14] P2 Crown scout killed: it saw nothing to go on, will look again soon
+[08:14] P2 Crown could not see the enemy [the scout was killed] (the scout was killed before it saw the base): that proves nothing; no army for it, keeps to its Timing attack plan and looks again soon
+[08:22] P1 Clockwork's Clockwork: army: the whole army defends the base (12 units, 955, with its Winders) against a raid worth 300 at (26, 56)
+[08:24] P1 Clockwork finished a Regulator
+[08:25] P2 Crown's wave halts out of reach of the enemy's base and forms its line: 12 muskets in 2 ranks, 2 guns behind
+[08:27] P1 Clockwork got its first Spring Ballista
+[08:28] P1 Clockwork sends 2 Winders to crew its Spring Ballista
+[08:28] P2 Crown's Horseman was killed and a horse bolted loose (the first: anyone's to catch)
+[08:29] P1 Clockwork's first Winder crews a Spring Ballista
+[08:29] P1 Clockwork a Regulator ahead of need (90/110, 517 cogs) [cwlatesupply]
+[08:32] P2 Crown finished a Town Hall (expansion)
+[08:34] P1 Clockwork: the brass at a Clocktower is running low (under 25%)
+[08:34] P1 Clockwork's Clockwork: its next Clocktower's spot: (31, 20), room for 9 of its ring's buildings (95% open ground beyond), 34 steps from its halls
+[08:34] P1 Clockwork is expanding to fresh ore (left at its best hall: 89%), 27 tiles from its main
+[08:34] slow frame 366 ms: ai 297.5, ai/build 264.5, units 26.0, ai/workers 14.1, buildings 11.7, hud draw 8.6, ai/workers/xwall 5.7, ai/build/econ 3.8, the rest 15.2 (drawing: 4.7 processor, 0.0 graphics card)
+[08:34] P2 Crown's wave meets the enemy before its line is formed: 12 muskets deploy into a line through the 0 already firing
+[08:34] slow frame 496 ms: expansion marks 437.9, units 17.5, buildings 6.2, hud draw 6.0, ai 4.6, hud 4.3, hud/look 4.3, hud/top 2.8, the rest 15.8 (drawing: 4.3 processor, 0.0 graphics card)
+[08:34] P2 Crown caught a loose horse (its first; by a Officer)
+[08:35] P1 Clockwork's Clockwork: army: the base is calm again: the army walks back to rest on its gears
+[08:35] P2 Crown finished a Farm
+[08:35] P1 Clockwork holds its push: 390 of 1165 of its army has gathered, it waits for the rest
+[08:38] P1 Clockwork's Clockwork: army: goes out: worth 1380 against the 848 it reckons (a report 0 s old)
+[08:38] P1 Clockwork's Clockwork: push: push 3 goes out: 14 units, 20 supply, 1380 value { "clock_soldier": 9, "springer": 3, "netter": 1, "ballista": 1 }
+[08:38] P1 Clockwork's Clockwork: push: heads for the enemy's base at (88, 39)
+[08:38] P1 Clockwork's Clockwork: push: 2 fast riders (120 value) round it: it does not chase them, the march goes on
+[08:38] P2 Crown's plan: its wave stays out: only scouts by its buildings at home (the wave is worth 967)
+[08:39] slow frame 177 ms: ai 86.5, ai/workers/xwall 45.0, units 24.9, hud draw 15.4, game 15.2, ai/workers 15.1, buildings 13.5, game/fog 12.5, the rest 12.7 (drawing: 5.1 processor, 0.0 graphics card)
+[08:39] P1 Clockwork scout under guard (Musketeer), backing out of range
+[08:41] P1 Clockwork's Clockwork: army: a raid worth 559 at (26, 56) is far stronger than its 100: the whole army holds together on its gears at (21, 35), the Winders mend it
+[08:42] P1 Clockwork's Clockwork: push: meets 5 armed enemies (300 value) at (19, 43)
+[08:42] P1 Clockwork's Springer jumped (2 tiles)
+[08:42] P1 Clockwork's Clockwork: army: a Springer jumps in to shoot at a Officer
+[08:43] P1 Clockwork queued research: High Leap
+[08:43] P1 Clockwork researches HIGH LEAP (5 Springers, a walled enemy)
+[08:43] P1 Clockwork scout killed: it saw nothing to go on, will look again soon
+[08:43] P1 Clockwork could not see the enemy [the scout was killed] (the scout was killed before it saw the base): that proves nothing; no army for it, keeps to its Balanced plan and looks again soon
+[08:43] P1 Clockwork's Springer jumped (5 tiles)
+[08:47] P2 Crown: the soil around a Town Hall is running low (under 25%)
+[08:47] P1 Clockwork's Clockwork: army: the whole army defends the base (2 units, 200, with its Winders) against a raid worth 441 at (24, 53)
+[08:49] P2 Crown sends a Musketeer to scout again (trip 4)
+[08:53] P1 Clockwork finished a Light Works
+[08:56] P2 Crown's plan: milestone: Foundry 2 (41 labourers, 4 halls, army 18 supply)
+[08:57] P1 Clockwork finished a Regulator
+[08:59] P1 Clockwork got its first Great Winder
+[09:00] slow frame 109 ms: ai 41.1, units 20.7, game 16.0, ai/workers 12.6, game/fog 12.2, buildings 11.0, game/fog/units 10.8, ai/build/econ 6.5, the rest 16.7 (drawing: 4.6 processor, 0.0 graphics card)
+[09:00] slow frame 52 ms: units 14.3, ai 13.0, ai/produce 11.1, buildings 7.2, hud 3.8, hud/look 3.7, hud/tip check 1.7, game 1.1, the rest 12.3 (drawing: 3.8 processor, 0.0 graphics card)
+[09:00] P1 Clockwork's Clockwork: army: its Great Winder sweeps the wrecks by the army into cogs between fights
+[09:00] slow frame 98 ms: ai 27.1, units 26.2, ai/army 17.7, buildings 13.7, hud draw 9.8, hud/top 3.6, hud/groups 3.5, ai/horses 3.3, the rest 13.7 (drawing: 6.4 processor, 0.0 graphics card)
+--- minute 9 ---
+  Performance: 19 fps avg, 1% low 6 fps, worst frame 496 ms, 1355 frames over 33 ms, 676 over 50 ms, 1.2 physics steps a frame | units 116, buildings 59, bodies 35, corpses 0, effects 2, smoke puffs 27, nodes 939, objects 9517
+    busy with: units 314.4 ms/s (2550 calls/s), buildings 130.8 ms/s (1190 calls/s), ai 104.3 ms/s (45 calls/s), game 82.0 ms/s (22 calls/s), hud draw 60.3 ms/s (33 calls/s), hud/top 37.5 ms/s (11 calls/s), hud 34.0 ms/s (19 calls/s), hud/look 31.4 ms/s (11 calls/s), game/fog 29.0 ms/s (3 calls/s), game/gears 27.9 ms/s (22 calls/s), game/fog/units 25.6 ms/s (3 calls/s), silhouettes 18.8 ms/s (19 calls/s), ai/army 17.2 ms/s (2 calls/s), silhouettes/scan 15.9 ms/s (6 calls/s), ai/build 13.9 ms/s (2 calls/s), ai/workers 12.6 ms/s (2 calls/s), ai/produce 12.3 ms/s (2 calls/s), game/unit grid 11.5 ms/s (22 calls/s), hud/tip check 11.1 ms/s (11 calls/s), expansion marks 8.3 ms/s (1 calls/s), overlay draw 7.3 ms/s (4 calls/s), ai/workers/xwall 6.1 ms/s (2 calls/s), hud/groups 5.8 ms/s (2 calls/s), hud/spec army 5.4 ms/s (2 calls/s), ai/horses 5.4 ms/s (2 calls/s), hud/minimap 5.1 ms/s (4 calls/s), ai/build/econ 4.2 ms/s (2 calls/s), hud/spec prod 4.0 ms/s (3 calls/s), building draw 3.9 ms/s (41 calls/s), game/paths 3.9 ms/s (22 calls/s), ai/econ 3.7 ms/s (2 calls/s), unit draw 3.5 ms/s (31 calls/s), game/econ 3.5 ms/s (22 calls/s), ai/abil 2.5 ms/s (2 calls/s), game/path smoothing 1.9 ms/s (10 calls/s), game/fog/buildings 1.7 ms/s (3 calls/s), powder smoke 1.6 ms/s (19 calls/s), ai/gg 1.6 ms/s (2 calls/s), ai/raid 1.5 ms/s (2 calls/s), ai/build/supply 1.3 ms/s (2 calls/s), ai/micro 1.2 ms/s (2 calls/s), replay/key 1.2 ms/s (0 calls/s), hud/map view 1.1 ms/s (6 calls/s), hud/hover 1.0 ms/s (2 calls/s), game/pathfinder 0.6 ms/s (10 calls/s), ai/sites_warm 0.6 ms/s (17 calls/s), effects 0.5 ms/s (101 calls/s), hud/rest 0.5 ms/s (1 calls/s), hud/spec story 0.4 ms/s (1 calls/s), hud/card build 0.3 ms/s (2 calls/s), game/refit 0.2 ms/s (1 calls/s), game/line net 0.2 ms/s (22 calls/s), game/end+ghosts 0.2 ms/s (1 calls/s), game/stats 0.1 ms/s (0 calls/s), ai/loose 0.1 ms/s (2 calls/s), game/swamp 0.1 ms/s (22 calls/s), ai/workers/wall 0.1 ms/s (2 calls/s), hud/selection 0.1 ms/s (1 calls/s), game/zones 0.1 ms/s (22 calls/s), hud/command card 0.1 ms/s (1 calls/s), projectiles 0.0 ms/s (0 calls/s), hud/chat 0.0 ms/s (1 calls/s), hud/tooltip 0.0 ms/s (1 calls/s), hud/glow 0.0 ms/s (1 calls/s), hud/pause 0.0 ms/s (1 calls/s)
+  P1 Clockwork: earned 12885 cogs total, has 308 + 168 tension | supply 88/120 | workers 50 | halls 3 | army (1030 value): 4 Clock Soldier, 1 Netter, 1 Spring Ballista, 3 Springer, 1 Great Winder | kills +8 (12) losses +14 (41) | brass 21% 51% 86% | efficiency 81%
+  P2 Crown: earned 8360 gold total, has 50 + 67 powder | supply 86/96 | workers 43 | halls 4 | army (940 value): 2 Field Cannon, 8 Musketeer, 3 Horse | kills +14 (41) losses +8 (12) | soil 20% 87% 100% 100% | saltpetre 76% 100% 100% 100% | efficiency 22%
+[09:00] slow frame 82 ms: the rest 81.2 (drawing: 4.0 processor, 0.0 graphics card)
+[09:00] slow frame 87 ms: units 30.7 (slowest unit: winder 2.1 ms, gather), buildings 13.7, game 10.5, game/fog 7.7, game/fog/units 6.6, hud 4.0, hud/look 3.9, hud draw 3.6, the rest 23.2 (drawing: 4.7 processor, 0.0 graphics card)
+[09:00] slow frame 88 ms: units 31.2, buildings 13.8, hud draw 10.3, game 5.9, hud/top 5.6, hud/spec army 4.8, ai 4.7, game/paths 3.0, the rest 19.2 (drawing: 4.3 processor, 0.0 graphics card)
+[09:00] slow frame 78 ms: ai 23.6, units 17.9, buildings 11.1, ai/workers 9.1, hud draw 6.5, hud/top 5.3, ai/workers/xwall 5.0, game 1.7, the rest 15.6 (drawing: 8.6 processor, 0.0 graphics card)
+[09:00] slow frame 68 ms: ai 21.8, units 16.7 (slowest unit: labourer 2.1 ms, gather), ai/build/econ 10.2, ai/build 8.6, buildings 5.2, hud 2.5, hud/look 2.4, silhouettes 2.3, the rest 17.1 (drawing: 5.8 processor, 0.0 graphics card)
+[09:01] P1 Clockwork's Netter caught P2 Crown's Musketeer
+[09:01] P1 Clockwork's Clockwork: push: pulls back (it has lost 880 of the 1380 that went out and joined): 500 value left of 1380, killed 360 since it went out
+[09:01] P2 Crown got its first Powder Wagon
+[09:02] P1 Clockwork's Netter caught P2 Crown's Musketeer
+[09:02] P1 Clockwork sends its Great Winder with the army
+[09:02] P2 Crown finished a Farm
+[09:05] P1 Clockwork lost a Light Works (unfinished) to P2 Crown (cannon)
+[09:07] P1 Clockwork's Clockwork: push: is home again: it gathers for the next push (it waits for 12 more supply)
+[09:11] P2 Crown finished a Cottage
+[09:12] P1 Clockwork lost a Light Works (unfinished) to P2 Crown (cannon)
+[09:18] P2 Crown finished a Powder Mill
+[09:22] P1 Clockwork sends a Winder to scout again (trip 5)
+[09:22] P2 Crown scout killed: it saw nothing to go on, will look again soon
+[09:24] P1 Clockwork scout under guard (Field Cannon), backing out of range
+[09:24] P1 Clockwork lays a second Heavy Works (3 Mainsprings winding) [cwlateheavy]
+[09:27] slow frame 161 ms: ai 49.0, units 30.6, hud draw 29.5, hud/pause 22.4, ai/workers 15.4, game 12.4, ai/build/econ 11.6, game/gears 11.1, the rest 19.9 (drawing: 11.1 processor, 0.0 graphics card)
+[09:27] the game's window lost focus
+[09:27] the game was put in the background
+[09:27] the game's window has focus again
+[09:28] P1 Clockwork's Clockwork: army: the base is calm again: the army walks back to rest on its gears
+[09:29] P1 Clockwork's Clockwork: army: goes out: worth 1895 against the 574 it reckons (a report 2 s old)
+[09:29] P1 Clockwork's Clockwork: push: push 4 goes out: 18 units, 28 supply, 1895 value { "netter": 1, "ballista": 1, "springer": 4, "clock_soldier": 11, "great_winder": 1 }
+[09:30] P1 Clockwork's Clockwork: push: is clearly ahead (worth 1895, the enemy army seen lately 319, reckoned 575): it presses on to the enemy's halls to finish
+[09:30] P1 Clockwork's Clockwork: push: heads for Town Hall at (73, 49)
+[09:30] P2 Crown scouted: NORMAL [a standard opening] (3 halls, 6 economy, 0 military buildings, 18 supply of army): keeps to its Timing attack plan
+[09:31] P1 Clockwork got its first Pendulum
+[09:32] P1 Clockwork researched High Leap
+[09:33] P1 Clockwork scout killed: it saw nothing to go on, will look again soon
+[09:36] P1 Clockwork's Clockwork: push: 2 fast riders (120 value) round it: it does not chase them, the march goes on
+[09:36] P1 Clockwork's Clockwork: army: a small raid worth 120 at (39, 30), far from the army: sends 2 units (270) at it, the rest stays on its gears
+[09:36] P1 Clockwork's Clockwork: army: the whole army defends the base (2 units, 270, with its Winders) against a raid worth 180 at (38, 29)
+[09:37] P1 Clockwork's Netter caught P2 Crown's Officer
+[09:37] P1 Clockwork's Netter caught P2 Crown's Officer
+[09:38] P1 Clockwork's Netter caught P2 Crown's Officer
+[09:43] P2 Crown finished a Foundry
+[09:43] P1 Clockwork's Netter caught P2 Crown's Officer
+[09:44] P1 Clockwork's Clockwork: push: 4 fresh units walk out to join it (8 supply)
+[09:46] P1 Clockwork finished a Clocktower (expansion)
+[09:46] P1 Clockwork builds a Mainspring by a Clocktower that had none (4 standing) [cwlatesprings]
+[09:47] P1 Clockwork's Netter caught P2 Crown's Officer
+[09:49] P1 Clockwork's Netter caught P2 Crown's Officer
+[09:49] P2 Crown's plan: the army first: 730 of army against the 1305 it reckons the enemy has (it wants 60%): the labourers and the tech wait for the soldiers
+[09:49] P2 Crown's plan: milestone Armoury waits: the army is far behind the enemy's (730 against the 1305 it reckons)
+[09:49] P1 Clockwork's Clockwork: army: the base is calm again: the army walks back to rest on its gears
+[09:49] P1 Clockwork's Netter caught P2 Crown's Officer
+[09:55] P1 Clockwork finished a Regulator
+[09:55] P1 Clockwork finished a Light Works
+[09:57] P1 Clockwork's Clockwork: push: rushes 1 enemy gun (170 value) guarded by 0 (0 value) with all it has (1645): close in fast, never stand off
+[09:58] P2 Crown sends a Labourer to scout again (trip 5)
+[10:00] slow frame 57 ms: units 24.0, buildings 8.3, game 3.8, overlay draw 2.8, hud 2.4, hud/look 2.4, the rest 14.8 (drawing: 6.7 processor, 0.0 graphics card)
+[10:00] slow frame 103 ms: ai 41.6, units 23.3, ai/build/supply 13.3, game 11.5, game/gears 10.0, ai/workers 10.0, buildings 7.8, ai/build 5.1, the rest 13.9 (drawing: 6.8 processor, 0.0 graphics card)
+[10:00] P1 Clockwork's Springer jumped (5 tiles)
+[10:00] P1 Clockwork's Clockwork: army: a Springer jumps in to shoot at a Field Cannon
+[10:00] P1 Clockwork's Springer jumped (4 tiles)
+[10:00] P1 Clockwork's Springer jumped (4 tiles)
+[10:00] P1 Clockwork's Springer jumped (4 tiles)
+[10:00] slow frame 53 ms: ai 12.5, ai/army 12.0, units 11.0, hud draw 5.2, hud 4.8, hud/look 4.8, buildings 4.0, game 2.4, the rest 12.7 (drawing: 6.7 processor, 0.0 graphics card)
+[10:00] slow frame 80 ms: hud draw 28.5, hud/pause 26.2, units 15.8, game 8.8, ai 7.6, game/fog 7.2, game/fog/units 6.6, buildings 5.1, the rest 13.0 (drawing: 6.7 processor, 0.0 graphics card)
+[10:00] slow frame 67 ms: units 26.4, buildings 9.6, silhouettes 4.1, silhouettes/scan 4.0, overlay draw 3.0, game 2.8, hud 2.4, hud/look 2.4, the rest 16.6 (drawing: 6.9 processor, 0.0 graphics card)
+--- minute 10 ---
+  Performance: 19 fps avg, 1% low 8 fps, worst frame 161 ms, 1428 frames over 33 ms, 707 over 50 ms, 1.2 physics steps a frame | units 149, buildings 68, bodies 37, corpses 0, effects 9, smoke puffs 0, nodes 1056, objects 11703
+    busy with: units 310.0 ms/s (3023 calls/s), buildings 121.1 ms/s (1360 calls/s), ai 98.3 ms/s (44 calls/s), game 82.4 ms/s (22 calls/s), hud draw 68.8 ms/s (41 calls/s), hud 67.7 ms/s (51 calls/s), hud/look 61.4 ms/s (19 calls/s), hud/top 32.9 ms/s (11 calls/s), game/fog 29.3 ms/s (3 calls/s), game/gears 26.9 ms/s (22 calls/s), game/fog/units 26.3 ms/s (3 calls/s), silhouettes 21.2 ms/s (19 calls/s), silhouettes/scan 17.8 ms/s (5 calls/s), ai/army 15.4 ms/s (2 calls/s), ai/produce 13.7 ms/s (2 calls/s), ai/workers 11.9 ms/s (2 calls/s), game/unit grid 11.7 ms/s (22 calls/s), hud/tip check 10.4 ms/s (19 calls/s), hud/minimap 9.6 ms/s (7 calls/s), ai/build 9.5 ms/s (2 calls/s), overlay draw 8.3 ms/s (3 calls/s), hud/groups 7.5 ms/s (3 calls/s), building draw 7.4 ms/s (117 calls/s), hud/spec prod 6.4 ms/s (5 calls/s), ai/build/econ 5.8 ms/s (2 calls/s), ai/workers/xwall 5.8 ms/s (2 calls/s), hud/spec army 5.7 ms/s (2 calls/s), ai/horses 5.5 ms/s (2 calls/s), game/paths 4.7 ms/s (22 calls/s), hud/pause 4.3 ms/s (1 calls/s), game/econ 3.7 ms/s (22 calls/s), unit draw 3.6 ms/s (38 calls/s), ai/econ 3.4 ms/s (2 calls/s), ai/abil 3.1 ms/s (2 calls/s), game/path smoothing 2.0 ms/s (12 calls/s), powder smoke 1.7 ms/s (19 calls/s), ai/build/supply 1.6 ms/s (2 calls/s), game/fog/buildings 1.4 ms/s (3 calls/s), replay/key 1.2 ms/s (0 calls/s), game/pathfinder 1.2 ms/s (12 calls/s), ai/gg 1.2 ms/s (2 calls/s), ai/raid 1.0 ms/s (2 calls/s), ai/micro 0.9 ms/s (2 calls/s), expansion marks 0.7 ms/s (1 calls/s), hud/map view 0.7 ms/s (4 calls/s), hud/spec story 0.6 ms/s (1 calls/s), effects 0.6 ms/s (161 calls/s), hud/hover 0.6 ms/s (1 calls/s), hud/card build 0.6 ms/s (4 calls/s), ai/sites_warm 0.5 ms/s (17 calls/s), hud/rest 0.3 ms/s (1 calls/s), projectiles 0.3 ms/s (2 calls/s), hud/command card 0.2 ms/s (1 calls/s), game/end+ghosts 0.2 ms/s (1 calls/s), game/refit 0.2 ms/s (1 calls/s), game/line net 0.2 ms/s (22 calls/s), hud/selection 0.1 ms/s (1 calls/s), ai/loose 0.1 ms/s (2 calls/s), game/stats 0.1 ms/s (0 calls/s), game/zones 0.1 ms/s (22 calls/s), ai/workers/wall 0.1 ms/s (2 calls/s), game/swamp 0.1 ms/s (22 calls/s), hud/chat 0.0 ms/s (1 calls/s), hud/tooltip 0.0 ms/s (1 calls/s), hud/glow 0.0 ms/s (1 calls/s)
+  P1 Clockwork: earned 15869 cogs total, has 204 + 234 tension | supply 116/140 | workers 55 | halls 4 | army (2510 value): 1 Netter, 1 Spring Ballista, 6 Springer, 18 Clock Soldier, 1 Great Winder, 1 Pendulum | kills +12 (24) losses +3 (44) | brass 10% 38% 75% 100% | efficiency 91%
+  P2 Crown: earned 9880 gold total, has 10 + 225 powder | supply 89/104 | workers 59 | halls 4 | army (610 value): 2 Field Cannon, 2 Musketeer, 2 Horse, 1 Powder Wagon | kills +3 (44) losses +12 (24) | soil 20% 79% 92% 100% | saltpetre 72% 93% 96% 100% | efficiency 49%
+[10:00] slow frame 86 ms: units 24.5, hud draw 20.4, hud/pause 17.8, game 9.6, buildings 8.7, game/fog 7.3, game/fog/units 6.7, silhouettes 3.9, the rest 15.0 (drawing: 8.0 processor, 0.0 graphics card)
+[10:00] slow frame 55 ms: units 25.2, buildings 8.3, hud draw 2.4, hud/top 2.4, game 2.4, the rest 14.4 (drawing: 7.3 processor, 0.0 graphics card)
+[10:00] slow frame 76 ms: units 25.6, game 9.8, buildings 9.0, game/fog 7.3, game/fog/units 6.7, hud draw 6.5, hud/top 3.1, overlay draw 3.0, the rest 17.0 (drawing: 7.3 processor, 0.0 graphics card)
+[10:00] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[10:00] P2 Crown's scouts know: an enemy army of 1515 (seen in the last 120 s), 4 enemy halls, tech none seen
+[10:03] P1 Clockwork's Clockwork: push: 6 fresh units walk out to join it (7 supply)
+[10:03] P1 Clockwork's Clockwork: push: the guns are gone: the push goes on
+[10:06] P1 Clockwork's Clockwork: army: its Great Winder sweeps the wrecks by the army into cogs between fights
+[10:06] P2 Crown finished a Farm
+[10:08] P1 Clockwork's Clockwork: push: meets 1 armed enemies (60 value) at (51, 41)
+[10:09] P2 Crown scout under guard (Netter), backing out of range
+[10:11] P1 Clockwork's Netter caught P2 Crown's Powder Wagon
+[10:11] P2 Crown's scout rides home (chased)
+[10:11] P1 Clockwork's Clockwork: push: 2 fast riders (120 value) round it: it does not chase them, the march goes on
+[10:11] P1 Clockwork's Netter caught P2 Crown's Horseman
+[10:12] P2 Crown finished a Powder Mill
+[10:12] P1 Clockwork's Great Winder sweeps up its first wreck
+[10:14] P1 Clockwork's Clockwork: push: rushes 1 enemy gun (170 value) guarded by 0 (0 value) with all it has (2185): close in fast, never stand off
+[10:14] P1 Clockwork's Springer jumped (2 tiles)
+[10:15] P1 Clockwork lays Light Works 6: every one busy, 327 cogs banked [cwlateworks]
+[10:16] P1 Clockwork's Netter caught P2 Crown's Field Cannon
+[10:17] P1 Clockwork finished a Heavy Works
+[10:17] P1 Clockwork's Clockwork: push: the guns are gone: the push goes on
+[10:22] P1 Clockwork's Clockwork: push: 7 fresh units walk out to join it (11 supply)
+[10:24] P2 Crown's fight at 8:34 out (unformed): 2 guns near, 0 set at contact, 0 fired in its first 10 s; killed 1210, lost 1540
+[10:24] P1 Clockwork finished a Regulator
+[10:25] P1 Clockwork's Clockwork: push: is at its goal (73, 49): the front goes in
+[10:25] P2 Crown scout killed: it saw nothing to go on, will look again soon
+[10:26] P1 Clockwork finished a Cog Press
+[10:30] P1 Clockwork's Clockwork: push: meets 5 armed enemies (300 value) at (67, 46)
+[10:30] P1 Clockwork's Springer jumped (5 tiles)
+[10:30] P1 Clockwork's Clockwork: army: a Springer jumps in to shoot at a Musketeer
+[10:33] P1 Clockwork's Clockwork: push: 4 fast riders (240 value) round it: it does not chase them, the march goes on
+[10:33] P1 Clockwork's Netter caught P2 Crown's Musketeer
+[10:34] P2 Crown finished a Cottage
+[10:36] P1 Clockwork finished a Mainspring
+[10:37] P1 Clockwork's Clockwork: push: 6 fresh units walk out to join it (11 supply)
+[10:37] P1 Clockwork's Clockwork: push: rushes 1 enemy gun (170 value) guarded by 2 (120 value) with all it has (2590): close in fast, never stand off
+[10:37] P1 Clockwork's Netter caught P2 Crown's Field Cannon
+[10:39] P1 Clockwork's Clockwork: push: the guns are gone: the push goes on
+[10:40] P1 Clockwork finished a Cog Press
+[10:45] P1 Clockwork finished a Regulator
+[10:47] P1 Clockwork's Clockwork: push: rushes 1 enemy gun (170 value) guarded by 0 (0 value) with all it has (2800): close in fast, never stand off
+[10:50] P2 Crown's plan: the army first: 620 of army against the 2475 it reckons the enemy has (it wants 60%): the labourers and the tech wait for the soldiers
+[10:50] P2 Crown's plan: milestone Armoury waits: the army is far behind the enemy's (620 against the 2475 it reckons)
+[10:52] P2 Crown finished a Farm
+[10:54] P1 Clockwork's Clockwork: army: a Springer jumps in to shoot at a Field Cannon
+[10:58] P1 Clockwork's Clockwork: push: 7 fresh units walk out to join it (11 supply)
+[10:59] P1 Clockwork: the brass at a Clocktower is spent (its presses yield nothing)
+[11:00] slow frame 61 ms: units 27.2, buildings 8.6, hud draw 7.1, game 2.8, hud/top 2.5, hud/groups 2.1, overlay draw 1.5, hud/minimap 1.2, the rest 11.4 (drawing: 4.0 processor, 0.0 graphics card)
+[11:00] slow frame 62 ms: units 30.2, buildings 10.3, game 5.3, hud draw 2.6, hud/top 2.6, game/paths 2.4, game/pathfinder 1.7, game/unit grid 1.2, the rest 10.7 (drawing: 4.1 processor, 0.0 graphics card)
+[11:00] slow frame 58 ms: ai 22.6, units 17.3, ai/workers 16.6, buildings 5.6, ai/workers/xwall 2.4, ai/econ 2.4, game 1.5, the rest 9.9 (drawing: 4.1 processor, 0.0 graphics card)
+[11:00] slow frame 94 ms: units 29.4, ai 23.9, ai/army 18.3, game 14.7, buildings 9.6, game/paths 8.6, game/pathfinder 4.2, ai/produce 3.9, the rest 11.0 (drawing: 4.3 processor, 0.0 graphics card)
+--- minute 11 ---
+  Performance: 18 fps avg, 1% low 8 fps, worst frame 149 ms, 1479 frames over 33 ms, 782 over 50 ms, 1.2 physics steps a frame | units 171, buildings 75, bodies 44, corpses 0, effects 11, smoke puffs 47, nodes 1169, objects 10499
+    busy with: units 338.5 ms/s (3551 calls/s), buildings 113.5 ms/s (1514 calls/s), game 89.8 ms/s (21 calls/s), ai 77.3 ms/s (42 calls/s), hud draw 34.9 ms/s (22 calls/s), game/fog 28.5 ms/s (3 calls/s), game/gears 27.1 ms/s (21 calls/s), game/fog/units 25.5 ms/s (3 calls/s), silhouettes 21.9 ms/s (18 calls/s), hud 20.1 ms/s (18 calls/s), hud/top 19.0 ms/s (6 calls/s), hud/look 18.4 ms/s (6 calls/s), ai/army 17.4 ms/s (2 calls/s), silhouettes/scan 17.4 ms/s (3 calls/s), ai/workers 14.1 ms/s (2 calls/s), overlay draw 13.4 ms/s (4 calls/s), game/unit grid 12.1 ms/s (21 calls/s), game/paths 10.9 ms/s (21 calls/s), building draw 9.6 ms/s (193 calls/s), unit draw 6.8 ms/s (87 calls/s), hud/tip check 5.9 ms/s (6 calls/s), ai/produce 5.9 ms/s (2 calls/s), ai/build 5.2 ms/s (2 calls/s), hud/minimap 5.0 ms/s (4 calls/s), game/pathfinder 5.0 ms/s (23 calls/s), ai/workers/xwall 4.6 ms/s (2 calls/s), game/path smoothing 4.1 ms/s (23 calls/s), hud/groups 4.1 ms/s (2 calls/s), game/econ 3.8 ms/s (21 calls/s), ai/abil 3.3 ms/s (2 calls/s), hud/spec army 3.3 ms/s (2 calls/s), ai/horses 2.7 ms/s (2 calls/s), ai/econ 2.5 ms/s (2 calls/s), ai/build/supply 2.3 ms/s (2 calls/s), hud/spec prod 1.7 ms/s (2 calls/s), powder smoke 1.6 ms/s (18 calls/s), game/fog/buildings 1.4 ms/s (3 calls/s), ai/gg 1.3 ms/s (2 calls/s), replay/key 1.1 ms/s (0 calls/s), ai/raid 1.1 ms/s (2 calls/s), ai/micro 1.1 ms/s (2 calls/s), hud/pause 0.9 ms/s (1 calls/s), ai/build/econ 0.8 ms/s (2 calls/s), effects 0.8 ms/s (324 calls/s), expansion marks 0.6 ms/s (1 calls/s), ai/sites_warm 0.5 ms/s (16 calls/s), hud/hover 0.3 ms/s (1 calls/s), hud/spec story 0.3 ms/s (1 calls/s), hud/map view 0.2 ms/s (2 calls/s), game/end+ghosts 0.2 ms/s (1 calls/s), game/refit 0.2 ms/s (1 calls/s), ai/loose 0.2 ms/s (2 calls/s), game/line net 0.2 ms/s (21 calls/s), hud/card build 0.1 ms/s (1 calls/s), game/stats 0.1 ms/s (0 calls/s), hud/rest 0.1 ms/s (1 calls/s), ai/workers/wall 0.1 ms/s (2 calls/s), game/zones 0.1 ms/s (21 calls/s), game/swamp 0.1 ms/s (21 calls/s), hud/selection 0.1 ms/s (1 calls/s), projectiles 0.1 ms/s (1 calls/s), hud/command card 0.1 ms/s (1 calls/s), hud/chat 0.0 ms/s (1 calls/s), hud/tooltip 0.0 ms/s (1 calls/s), hud/glow 0.0 ms/s (1 calls/s)
+  P1 Clockwork: earned 19091 cogs total, has 442 + 115 tension | supply 145/160 | workers 53 | halls 4 | army (3970 value): 1 Netter, 1 Spring Ballista, 9 Springer, 1 Great Winder, 26 Clock Soldier, 4 Pendulum | kills +10 (34) losses +12 (56) | brass 0% 26% 65% 98% | efficiency 60%
+  P2 Crown: earned 11780 gold total, has 180 + 148 powder | supply 106/112 | workers 63 | halls 4 | army (780 value): 2 Musketeer, 1 Powder Wagon, 3 Horse, 1 Field Cannon, 1 Gun Crewman, 5 Officer | kills +12 (56) losses +10 (34) | soil 16% 70% 83% 100% | saltpetre 72% 92% 94% 98% | efficiency 25%
+[11:00] slow frame 53 ms: ai 8.8, silhouettes 3.5, ai/abil 3.5, silhouettes/scan 3.3, ai/horses 2.8, hud 2.0, hud/look 2.0, ai/gg 1.5, the rest 37.7 (drawing: 4.5 processor, 0.0 graphics card)
+[11:00] slow frame 72 ms: units 31.4, game 12.5, buildings 9.5, game/fog 9.5, game/fog/units 8.7, hud draw 4.8, hud/top 2.6, hud/groups 2.2, the rest 11.7 (drawing: 4.3 processor, 0.0 graphics card)
+[11:00] slow frame 57 ms: units 16.7, game 14.8, game/gears 13.7, buildings 5.4, silhouettes 3.6, silhouettes/scan 3.4, hud 2.5, ai 2.5, the rest 10.0 (drawing: 4.4 processor, 0.0 graphics card)
+[11:00] slow frame 64 ms: units 29.3, buildings 10.6, hud draw 5.8, game 3.5, hud/top 3.2, hud/groups 2.4, unit draw 1.2, game/unit grid 1.2, the rest 12.8 (drawing: 4.7 processor, 0.0 graphics card)
+[11:01] P1 Clockwork finished a Regulator
+[11:01] P1 Clockwork finished a Light Works
+[11:03] P1 Clockwork: the brass at a Clocktower is running low (under 25%)
+[11:03] P1 Clockwork's Clockwork: its next Clocktower's spot: (27, 38), room for 7 of its ring's buildings (84% open ground beyond), 45 steps from its halls
+[11:03] slow frame 300 ms: ai 264.8, ai/build 261.8, units 13.0, buildings 4.6, silhouettes 3.4, silhouettes/scan 3.2, hud 2.1, hud/look 2.0, the rest 9.5 (drawing: 4.4 processor, 0.0 graphics card)
+[11:06] P1 Clockwork is expanding to fresh ore (left at its best hall: 97%), 36 tiles from its main
+[11:06] slow frame 236 ms: expansion marks 140.9, units 26.4, game 21.8, ai 21.6, ai/army 16.9, game/gears 16.1, buildings 8.8, game/paths 4.0, the rest 10.5 (drawing: 5.4 processor, 0.0 graphics card)
+[11:09] P1 Clockwork finished a Regulator
+[11:09] P1 Clockwork's Clockwork: push: 5 fresh units walk out to join it (9 supply)
+[11:12] P2 Crown's plan: milestone: Armoury 1 (62 labourers, 4 halls, army 34 supply)
+[11:14] P1 Clockwork's Springer jumped (5 tiles)
+[11:14] P1 Clockwork's Clockwork: army: a Springer jumps in to shoot at a Field Cannon
+[11:18] P1 Clockwork's Springer jumped (4 tiles)
+[11:20] P1 Clockwork's Clockwork: push: 5 fresh units walk out to join it (7 supply)
+[11:20] P2 Crown's plan: milestone: Church 1 (62 labourers, 4 halls, army 25 supply)
+[11:23] P2 Crown sends another Labourer to its Church site (its builder was pulled away)
+[11:24] P1 Clockwork's Clockwork: push: is no longer clearly ahead (worth 1055 against 429): it marches on with care
+[11:25] P1 Clockwork's Clockwork: push: 3 fresh units walk out to join it (7 supply)
+[11:31] P1 Clockwork's Clockwork: push: heads for the enemy's base at (58, 63)
+[11:33] P2 Crown dropped a Church: nobody was coming to start it (refunded)
+[11:33] P2 Crown's plan: milestone Church 1 could not be placed now: the next ones go on
+[11:39] P1 Clockwork's Clockwork: push: 6 fresh units walk out to join it (6 supply)
+[11:41] P2 Crown's plan: milestone: Church 1 (62 labourers, 4 halls, army 26 supply)
+[11:42] P1 Clockwork's Springer jumped (4 tiles)
+[11:42] P2 Crown dropped a Church: nobody was coming to start it (refunded)
+[11:42] P1 Clockwork's Clockwork: push: stops rushing the guns: worth 805 against a guard of 540 and 2 guns (340)
+[11:43] P1 Clockwork's Clockwork: push: pulls back (it has lost 4245 of the 5300 that went out and joined): 1055 value left of 1895, killed 1630 since it went out
+[11:44] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[11:44] P2 Crown's scouts know: an enemy army of 1050 (seen in the last 120 s), 4 enemy halls, tech none seen
+[11:44] (left the tournament game before its end)
+--- minute 12 ---
+  Performance: 23 fps avg, 1% low 7 fps, worst frame 300 ms, 854 frames over 33 ms, 267 over 50 ms, 1.1 physics steps a frame | units 158, buildings 77, bodies 73, corpses 0, effects 6, smoke puffs 35, nodes 1216, objects 11833
+    busy with: units 337.3 ms/s (4168 calls/s), buildings 122.5 ms/s (1982 calls/s), game 119.0 ms/s (26 calls/s), ai 89.5 ms/s (52 calls/s), hud draw 42.0 ms/s (29 calls/s), game/gears 38.5 ms/s (26 calls/s), game/fog 34.5 ms/s (4 calls/s), game/fog/units 31.3 ms/s (4 calls/s), hud/top 26.6 ms/s (10 calls/s), hud 22.6 ms/s (23 calls/s), silhouettes 21.5 ms/s (23 calls/s), hud/look 20.5 ms/s (10 calls/s), game/paths 20.0 ms/s (26 calls/s), ai/army 19.9 ms/s (2 calls/s), silhouettes/scan 19.1 ms/s (7 calls/s), ai/workers 18.5 ms/s (2 calls/s), game/unit grid 14.0 ms/s (26 calls/s), ai/build 10.8 ms/s (2 calls/s), game/pathfinder 9.4 ms/s (31 calls/s), game/path smoothing 8.1 ms/s (31 calls/s), unit draw 7.1 ms/s (78 calls/s), building draw 5.9 ms/s (97 calls/s), hud/minimap 5.9 ms/s (5 calls/s), hud/groups 5.6 ms/s (3 calls/s), ai/workers/xwall 5.1 ms/s (2 calls/s), overlay draw 5.0 ms/s (3 calls/s), ai/produce 4.8 ms/s (2 calls/s), game/econ 4.5 ms/s (26 calls/s), expansion marks 3.5 ms/s (2 calls/s), powder smoke 3.4 ms/s (23 calls/s), ai/horses 2.9 ms/s (2 calls/s), ai/abil 2.7 ms/s (2 calls/s), ai/econ 2.6 ms/s (2 calls/s), hud/pause 2.3 ms/s (1 calls/s), hud/tip check 2.1 ms/s (10 calls/s), ai/gg 1.8 ms/s (2 calls/s), ai/micro 1.4 ms/s (2 calls/s), ai/raid 1.3 ms/s (2 calls/s), replay/key 1.2 ms/s (0 calls/s), game/fog/buildings 1.1 ms/s (4 calls/s), ai/build/supply 1.0 ms/s (2 calls/s), effects 0.8 ms/s (322 calls/s), ai/sites_warm 0.6 ms/s (20 calls/s), hud/map view 0.5 ms/s (3 calls/s), hud/hover 0.4 ms/s (1 calls/s), projectiles 0.4 ms/s (4 calls/s), ai/build/econ 0.3 ms/s (2 calls/s), hud/spec prod 0.3 ms/s (1 calls/s), hud/spec story 0.3 ms/s (1 calls/s), game/end+ghosts 0.2 ms/s (1 calls/s), hud/card build 0.2 ms/s (2 calls/s), hud/spec army 0.2 ms/s (1 calls/s), game/refit 0.2 ms/s (1 calls/s), game/line net 0.2 ms/s (26 calls/s), ai/loose 0.1 ms/s (2 calls/s), hud/rest 0.1 ms/s (1 calls/s), game/stats 0.1 ms/s (0 calls/s), game/zones 0.1 ms/s (26 calls/s), ai/workers/wall 0.1 ms/s (2 calls/s), hud/selection 0.1 ms/s (1 calls/s), game/swamp 0.1 ms/s (26 calls/s), hud/command card 0.1 ms/s (1 calls/s), hud/chat 0.0 ms/s (1 calls/s), hud/tooltip 0.0 ms/s (1 calls/s), hud/glow 0.0 ms/s (1 calls/s)
+  P1 Clockwork: earned 21147 cogs total, has 48 + 79 tension | supply 121/180 | workers 54 | halls 4 | army (2525 value): 7 Springer, 1 Great Winder, 3 Pendulum, 15 Clock Soldier | kills +6 (40) losses +40 (96) | brass 0% 17% 57% 92% | efficiency 73%
+  P2 Crown: earned 12920 gold total, has 373 + 0 powder | supply 110/112 | workers 62 | halls 4 | army (1110 value): 7 Musketeer, 1 Powder Wagon, 1 Horse, 2 Field Cannon, 2 Officer, 1 Gun Crewman, 2 Horseman | kills +40 (96) losses +6 (40) | soil 16% 70% 75% 96% | saltpetre 71% 92% 94% 97% | efficiency 14%
+
+RESULT at 11:44: no winner
+  Performance per minute: m1 87 fps (1% low 28), m2 83 fps (1% low 23), m3 71 fps (1% low 21), m4 45 fps (1% low 9), m5 45 fps (1% low 9), m6 38 fps (1% low 13), m7 27 fps (1% low 11), m8 20 fps (1% low 6), m9 19 fps (1% low 6), m10 19 fps (1% low 8), m11 18 fps (1% low 8), m12 23 fps (1% low 7). Worst: minute 9 (1% low 6 fps, worst frame 496 ms).
+  P1 Clockwork: earned 21147, spent 21025, trained 172, built 42, killed 40, lost 96, razed 1, buildings lost 2, peak army 4140. Kills by: Winder 3, Clock Soldier 8, Springer 10, Spring Ballista 13, Pendulum 6
+  P2 Crown: earned 12920, spent 12820, trained 127, built 35, killed 96, lost 40, razed 0, buildings lost 2, peak army 1240. Kills by: Horseman 9, Musketeer 26, Field Cannon 7, Officer 54 Haulers brought 10 horses and 0 powder kegs. Loose horses: 3 of its own bolted, 3 caught.
+
+--- SOUND LOG (every sound and music change, per second; x2 = played twice) ---
+[00:00] MUSIC clock_battle_14, AMBIENCE volcanic
+[00:02] work/cog_press_stamp, work/winder_crank
+[00:03] work/winder_crank
+[00:04] work/cog_press_stamp
+[00:06] work/crown_build
+[00:07] work/hoe x2
+[00:08] work/crown_build
+[00:09] work/hoe x2
+[00:10] work/crown_build, work/hoe, ui/click
+[00:12] work/crown_build, select/town_hall, work/hoe
+[00:13] work/hoe
+[00:14] work/crown_build
+[00:15] work/hoe
+[00:16] work/crown_build, work/hoe
+[00:17] work/hoe
+[00:18] work/crown_build
+[00:19] work/hoe
+[00:20] work/crown_build, work/hoe
+[00:22] work/crown_build, work/hoe
+[00:23] work/hoe
+[00:24] select/town_hall, work/hoe, work/crown_build
+[00:25] work/hoe
+[00:26] work/hoe, work/crown_build
+[00:27] work/hoe
+[00:28] work/crown_build
+[00:29] work/hoe
+[00:30] work/hoe x2, work/crown_build
+[00:31] work/hoe
+[00:32] work/hoe x2, work/crown_build
+[00:34] work/hoe x2, work/crown_build
+[00:36] select/town_hall
+[00:37] work/hoe x2
+[00:40] work/hoe x2
+[00:41] work/hoe x3
+[00:43] work/hoe
+[00:44] work/farm_harvest, work/hoe x2
+[00:45] work/hoe
+[00:46] work/hoe
+[00:47] work/hoe, work/crown_build
+[00:48] work/hoe x2
+[00:49] work/crown_build, work/hoe
+[00:50] work/hoe x2
+[00:51] work/hoe, work/crown_build
+[00:52] work/hoe
+[00:53] work/hoe x2, work/crown_build
+[00:54] work/hoe
+[00:55] work/hoe x2, work/crown_build
+[00:56] work/hoe x2, select/town_hall
+[00:57] work/crown_build, work/hoe
+[00:58] work/hoe x3
+[00:59] work/hoe, work/crown_build
+[01:00] work/hoe x2
+[01:01] work/winder_crank
+[01:03] work/cog_press_stamp, work/winder_crank
+[01:05] work/cog_press_stamp, work/winder_crank
+[01:06] work/winder_crank
+[01:07] work/cog_press_stamp, work/winder_crank
+[01:09] work/winder_crank, work/cog_press_stamp, combat/winder_attack
+[01:10] combat/winder_attack, work/winder_crank
+[01:11] work/winder_crank, work/cog_press_stamp, combat/winder_attack
+[01:12] ui/click
+[01:13] work/winder_crank, work/cog_press_stamp
+[01:15] work/winder_crank, work/cog_press_stamp
+[01:16] work/winder_crank, combat/winder_attack
+[01:17] work/cog_press_stamp, combat/winder_attack, work/winder_crank
+[01:18] work/cog_press_stamp, work/winder_crank
+[01:19] work/cog_press_stamp, combat/winder_attack x2, combat/crown_death
+[01:20] work/winder_crank, work/cog_press_stamp, ui/click
+[01:21] work/cog_press_stamp, work/winder_crank
+[01:22] work/cog_press_stamp, work/winder_crank
+[01:23] work/cog_press_stamp, work/hoe
+[01:24] work/hoe
+[01:25] work/hoe x2
+[01:26] ui/click, work/hoe
+[01:27] work/hoe x3
+[01:28] work/hoe
+[01:29] work/hoe
+[01:30] work/hoe x3
+[01:31] work/hoe
+[01:32] work/hoe x2, select/town_hall
+[01:33] work/hoe x3, work/farm_harvest
+[01:34] work/hoe, ui/click
+[01:35] work/crown_build, work/hoe x3
+[01:36] work/hoe x2
+[01:37] work/crown_build, work/hoe x2
+[01:38] work/hoe x2
+[01:39] work/crown_build, work/hoe x2
+[01:40] work/hoe x2
+[01:41] work/crown_build, work/hoe x2
+[01:42] work/hoe x2
+[01:43] work/crown_build, work/hoe
+[01:44] work/hoe x2, select/town_hall
+[01:45] work/crown_build, work/hoe
+[01:46] work/hoe x2
+[01:47] work/crown_build, work/hoe x2
+[01:48] work/hoe x2
+[01:49] work/crown_build, work/hoe x2
+[01:50] work/hoe x3
+[01:51] work/hoe x2, work/crown_build
+[01:52] work/hoe x3
+[01:53] work/crown_build, work/hoe x2
+[01:54] work/hoe x2
+[01:55] work/crown_build, work/hoe x2
+[01:56] select/town_hall, work/hoe
+[01:57] work/hoe x3, work/crown_build, MUSIC ended clock_battle_14, MUSIC clock_peace_9
+[01:58] work/hoe
+[01:59] work/crown_build, work/hoe x2
+[02:00] work/hoe
+[02:01] work/crown_build, work/hoe x3
+[02:02] work/hoe
+[02:03] work/crown_build, work/hoe x2
+[02:04] work/hoe x3
+[02:05] work/crown_build
+[02:06] work/hoe
+[02:07] work/hoe x2, work/crown_build
+[02:08] work/hoe x3, select/town_hall
+[02:09] work/hoe x3, work/crown_build
+[02:10] work/hoe x2
+[02:11] work/hoe x4, work/crown_build
+[02:12] work/hoe x2
+[02:13] work/hoe x2, work/crown_build
+[02:14] work/hoe x4
+[02:15] work/hoe x2
+[02:16] work/hoe x2
+[02:17] work/hoe x2, work/farm_harvest
+[02:18] work/crown_build, work/hoe
+[02:19] work/hoe, work/crown_build
+[02:20] work/hoe x2, select/town_hall
+[02:21] work/hoe, work/crown_build
+[02:22] work/hoe
+[02:23] work/hoe x3, work/crown_build
+[02:24] work/hoe x2
+[02:25] work/hoe x3, work/crown_build
+[02:26] work/hoe
+[02:27] work/hoe, work/crown_build
+[02:28] work/hoe x2
+[02:29] work/hoe x2, work/crown_build
+[02:30] work/hoe x3
+[02:31] work/hoe x2, work/crown_build
+[02:32] select/town_hall, work/hoe
+[02:33] work/hoe, work/crown_build
+[02:34] work/hoe x2
+[02:35] work/hoe, work/crown_build
+[02:36] work/hoe x2
+[02:37] work/hoe x3, work/crown_build
+[02:38] work/hoe x2
+[02:39] work/hoe x3, clash, work/crown_build
+[02:40] work/hoe x3
+[02:41] work/hoe, work/crown_build
+[02:42] work/hoe x2
+[02:43] work/hoe x3, work/crown_build
+[02:44] work/hoe
+[02:45] work/hoe x4, work/crown_build
+[02:46] work/hoe x2
+[02:47] clash, work/hoe, work/crown_build
+[02:48] work/hoe x3
+[02:49] work/hoe x2, work/crown_build
+[02:50] work/hoe x3
+[02:51] work/hoe x3
+[02:52] work/hoe x2
+[02:53] work/hoe x2
+[02:54] work/hoe x3
+[02:55] work/hoe x3
+[02:56] work/farm_harvest, work/hoe x2, ui/click
+[02:57] work/hoe x3, combat/musketeer_attack
+[02:58] work/hoe x3, work/crown_build
+[02:59] work/hoe x2
+[03:00] work/hoe x2, work/crown_build, combat/musketeer_attack
+[03:01] clash
+[03:02] work/hoe x2, work/crown_build
+[03:03] work/hoe x3
+[03:04] combat/musketeer_attack, work/hoe, work/crown_build
+[03:05] work/hoe x2
+[03:06] work/hoe x3, work/crown_build
+[03:07] combat/musketeer_attack, ui/click, work/hoe, clash
+[03:08] work/hoe x2, select/town_hall, work/crown_build
+[03:09] clash
+[03:10] combat/musketeer_attack, work/hoe, work/crown_build
+[03:11] work/hoe
+[03:12] work/hoe x2, work/crown_build
+[03:13] combat/musketeer_attack, work/hoe x2
+[03:14] work/hoe, work/crown_build
+[03:15] work/hoe x3
+[03:16] work/hoe x3, combat/musketeer_attack, work/crown_build
+[03:17] work/hoe
+[03:18] work/hoe x3
+[03:19] work/crown_build, combat/musketeer_attack, work/hoe
+[03:20] work/crown_build, select/town_hall, work/hoe
+[03:21] work/crown_build, work/hoe x2
+[03:22] work/crown_build, work/hoe x3, combat/musketeer_attack
+[03:23] work/hoe x3, combat/musketeer_attack
+[03:24] work/hoe x2
+[03:25] work/hoe x2
+[03:26] work/hoe x3, combat/musketeer_attack
+[03:27] work/hoe x2
+[03:28] work/hoe x3
+[03:29] work/hoe x2
+[03:30] work/hoe x3
+[03:31] work/hoe x4
+[03:32] clash, work/hoe x2
+[03:33] work/hoe x2
+[03:34] work/hoe x4, work/farm_harvest
+[03:35] work/hoe x2, clash
+[03:36] work/hoe, combat/cuirassier_attack
+[03:37] work/crown_build, work/hoe x4, combat/cuirassier_attack
+[03:38] work/hoe x2
+[03:39] work/crown_build, work/hoe x2
+[03:40] work/hoe, combat/cuirassier_attack
+[03:41] work/hoe x3, work/crown_build, combat/cuirassier_attack
+[03:42] work/hoe x2
+[03:43] work/crown_build, work/hoe x2
+[03:44] work/hoe x3
+[03:45] combat/cuirassier_attack x2, work/hoe x3, work/crown_build
+[03:46] work/hoe x2, select/town_hall
+[03:47] work/hoe x3, work/crown_build
+[03:48] work/hoe x4
+[03:49] work/hoe x4, work/crown_build, combat/cuirassier_attack x2
+[03:50] work/hoe x3
+[03:51] work/crown_build, work/hoe x3
+[03:52] work/hoe x3
+[03:53] work/crown_build, combat/cuirassier_attack, work/hoe
+[03:54] combat/cuirassier_attack, work/hoe x4
+[03:55] work/crown_build, work/hoe x2
+[03:56] work/hoe x3
+[03:57] work/hoe x4
+[03:58] work/hoe x2, select/town_hall
+[03:59] work/hoe x2
+[04:00] work/hoe x2
+[04:01] work/hoe x3
+[04:02] work/hoe x3
+[04:03] work/hoe x4
+[04:04] work/hoe x2
+[04:05] work/hoe x4
+[04:06] work/hoe x2
+[04:07] work/hoe x3
+[04:08] work/farm_harvest, work/hoe
+[04:09] MUSIC ended clock_peace_9, MUSIC clock_peace_8, work/hoe x3
+[04:10] work/hoe x2
+[04:11] work/hoe x2
+[04:12] work/hoe x3
+[04:13] work/hoe
+[04:14] work/hoe x3
+[04:15] work/hoe x3
+[04:16] work/hoe x2
+[04:17] work/hoe x4
+[04:18] work/hoe x2
+[04:19] work/hoe x4
+[04:20] work/hoe x2, select/town_hall
+[04:21] work/hoe
+[04:22] work/hoe x2
+[04:23] work/hoe x4
+[04:24] work/hoe x3
+[04:25] work/hoe x2
+[04:26] work/hoe x3
+[04:27] work/hoe x3
+[04:28] work/hoe x3
+[04:29] work/hoe x3
+[04:30] work/hoe x2
+[04:31] work/hoe x3
+[04:32] work/hoe x3, select/town_hall
+[04:33] work/hoe x2
+[04:34] work/hoe x2
+[04:35] work/hoe x4
+[04:36] work/hoe x3
+[04:37] work/hoe x3
+[04:38] work/farm_harvest, work/hoe x2
+[04:39] work/hoe x3
+[04:40] work/hoe x2
+[04:41] work/hoe x2
+[04:42] work/hoe x2, work/crown_build
+[04:43] work/hoe x2
+[04:44] work/hoe x4, work/crown_build
+[04:45] work/hoe x2, work/crown_build
+[04:46] work/hoe x4, work/crown_build
+[04:47] work/hoe x2, work/crown_build
+[04:48] work/hoe x2, work/crown_build
+[04:49] work/hoe x2, work/crown_build
+[04:50] work/hoe x2, select/town_hall, work/crown_build
+[04:51] work/hoe x2, work/crown_build
+[04:52] work/hoe x3, work/crown_build
+[04:53] work/hoe x3, work/crown_build
+[04:54] work/hoe x2, work/crown_build
+[04:55] work/winder_crank, combat/clock_soldier_attack, combat/winder_attack x2, work/cog_press_stamp, work/crown_build
+[04:56] work/winder_crank, work/cog_press_stamp, work/crown_build
+[04:57] work/cog_press_stamp, work/winder_wind, work/winder_crank, combat/winder_attack, combat/cuirassier_attack, work/crown_build
+[04:58] combat/crown_death, combat/winder_attack, combat/clock_soldier_attack x3, work/winder_crank, work/cog_press_stamp, combat/cuirassier_death, ratchet, work/crown_build
+[04:59] work/cog_press_stamp, work/winder_crank, work/crown_build
+[05:00] work/cog_press_stamp, work/crown_build, work/winder_crank
+[05:01] work/cog_press_stamp, work/winder_wind, work/winder_crank, work/crown_build
+[05:02] work/cog_press_stamp, work/crown_build, work/winder_crank
+[05:03] work/winder_crank, work/cog_press_stamp, work/crown_build
+[05:04] combat/musketeer_attack, work/crown_build, work/cog_press_stamp
+[05:05] work/winder_crank, work/crown_build
+[05:06] work/cog_press_stamp, work/winder_crank, work/crown_build
+[05:07] work/cog_press_stamp
+[05:08] work/winder_crank, work/cog_press_stamp, work/crown_build
+[05:09] work/winder_crank, work/cog_press_stamp
+[05:10] work/winder_crank x2, work/cog_press_stamp, work/crown_build
+[05:11] ratchet, work/cog_press_stamp, work/winder_crank
+[05:12] work/cog_press_stamp, work/crown_build
+[05:13] work/winder_crank, work/cog_press_stamp
+[05:14] work/crown_build, work/hoe x2
+[05:15] work/hoe x3, work/crown_build, combat/cuirassier_attack
+[05:16] work/hoe x3, work/crown_build, combat/cuirassier_attack
+[05:17] work/hoe x3, work/crown_build
+[05:18] work/hoe x4, work/crown_build
+[05:19] work/hoe x3, combat/cuirassier_attack
+[05:20] work/hoe, work/crown_build, combat/cuirassier_attack
+[05:21] work/hoe x2
+[05:22] work/hoe x3, work/crown_build
+[05:23] work/hoe x3, work/farm_harvest
+[05:24] combat/cuirassier_attack x2, work/hoe x3, work/crown_build
+[05:25] work/hoe x3, combat/musketeer_attack
+[05:26] work/crown_build, work/hoe x2
+[05:27] work/hoe x2, work/winder_wind
+[05:28] work/hoe x3, combat/musketeer_attack x2, work/crown_build
+[05:29] work/hoe x2, work/winder_wind
+[05:30] work/hoe x3, work/crown_build
+[05:31] work/hoe x3, combat/musketeer_attack x2, work/winder_wind
+[05:32] work/hoe x3, work/crown_build
+[05:33] work/hoe x2
+[05:34] work/hoe x3, work/crown_build, combat/musketeer_attack x2
+[05:35] work/hoe x2, work/winder_wind
+[05:36] work/crown_build, work/hoe x2
+[05:37] work/hoe x4, combat/musketeer_attack x2
+[05:38] work/hoe x3, work/crown_build
+[05:39] work/hoe x2
+[05:40] work/hoe x4, work/crown_build
+[05:41] combat/musketeer_attack, work/hoe
+[05:42] work/hoe x2, work/crown_build
+[05:43] work/hoe x4, work/winder_wind
+[05:44] work/crown_build, work/hoe x3, work/winder_wind
+[05:45] work/hoe x3, work/winder_wind
+[05:46] work/hoe x2, work/crown_build, clash, work/winder_wind
+[05:47] work/hoe x2
+[05:48] clash, work/hoe x3, work/crown_build, work/winder_wind
+[05:49] work/hoe x2
+[05:50] work/hoe x2, work/crown_build
+[05:51] work/hoe x4
+[05:52] work/hoe, work/crown_build
+[05:53] work/hoe x4
+[05:54] work/hoe x2, work/crown_build
+[05:55] work/hoe x3
+[05:56] work/hoe x3, work/crown_build
+[05:57] work/hoe x3, combat/clock_soldier_attack x4, work/farm_harvest
+[05:58] work/hoe x2, combat/clock_soldier_attack x2, combat/musketeer_attack
+[05:59] work/hoe x3, combat/clock_soldier_attack x4, combat/musketeer_attack, MUSIC clock_battle_19
+[06:00] work/hoe x2, combat/clock_soldier_attack
+[06:01] combat/clock_soldier_attack x5, work/hoe x3, combat/musketeer_attack
+[06:02] combat/musketeer_attack, work/hoe x2
+[06:03] combat/clock_soldier_attack x4, work/hoe x3, ui/error
+[06:04] work/hoe x3, work/farm_harvest, work/crown_build, combat/musketeer_attack, combat/clock_soldier_attack
+[06:05] work/hoe x3, combat/clock_soldier_attack x3, combat/musketeer_attack
+[06:06] work/hoe, work/crown_build, combat/clock_soldier_attack
+[06:07] combat/clock_soldier_attack x3, work/hoe x3, combat/musketeer_attack
+[06:08] work/hoe x2, combat/musketeer_attack, work/crown_build, combat/clock_soldier_attack
+[06:09] combat/clock_soldier_attack x3, work/hoe, combat/musketeer_attack
+[06:10] work/hoe x4, combat/clock_soldier_attack x2, work/crown_build, combat/musketeer_attack x3, combat/clock_soldier_death
+[06:11] work/winder_wind, combat/musketeer_attack x2, work/hoe x2, combat/clock_soldier_attack x2
+[06:12] work/crown_build, combat/clock_soldier_attack x2, combat/musketeer_attack, work/hoe
+[06:13] work/hoe x3, combat/pikeman_attack, combat/cuirassier_attack, work/winder_wind, combat/clock_soldier_attack x2, combat/musketeer_attack
+[06:14] work/hoe, work/crown_build, combat/musketeer_attack x3, combat/clock_soldier_attack x2, combat/winder_death, combat/cuirassier_attack, combat/pikeman_attack
+[06:15] work/hoe x4, combat/clock_soldier_attack x2, combat/musketeer_attack
+[06:16] work/crown_build x2, work/hoe, combat/building_collapse, combat/explosion_big, combat/clock_soldier_attack x2, combat/pikeman_attack, select/town_hall, combat/cannon_attack
+[06:17] work/winder_wind, work/hoe x4, combat/musketeer_attack x2, combat/winder_death, combat/clock_soldier_death, combat/cannon_hit
+[06:18] work/crown_build, combat/winder_death, combat/musketeer_attack x3, work/hoe x3, work/winder_wind
+[06:19] work/hoe x2, combat/clock_soldier_attack x2
+[06:20] work/crown_build x2, combat/clock_soldier_attack, work/hoe x3, combat/musketeer_attack, work/winder_wind
+[06:21] work/hoe x3, combat/musketeer_attack, combat/clock_soldier_attack x2, combat/crown_death, combat/winder_death, combat/pikeman_attack
+[06:22] work/crown_build, combat/clock_soldier_attack x3, combat/pikeman_attack, work/hoe x3, combat/musketeer_attack x2
+[06:23] work/hoe x3, combat/cannon_attack, combat/musketeer_attack, combat/cannon_hit, MUSIC clock_battle_5, combat/clock_soldier_death, combat/pikeman_attack
+[06:24] work/hoe x3, work/crown_build x2, combat/pikeman_attack x2, combat/clock_soldier_attack x4, combat/cuirassier_attack, combat/musketeer_attack
+[06:25] work/hoe x3, combat/cuirassier_attack, combat/musketeer_attack
+[06:26] work/hoe x4, combat/pikeman_attack, combat/clock_soldier_attack x2, work/crown_build, combat/musketeer_attack x2
+[06:27] work/hoe x3, combat/clock_soldier_death x2, combat/musketeer_attack x3
+[06:28] combat/clock_soldier_attack, work/hoe x2, work/crown_build, combat/cannon_attack, combat/clock_soldier_death, combat/musketeer_attack
+[06:29] work/hoe x2, combat/cannon_hit, combat/cannon_attack, combat/musketeer_attack
+[06:30] combat/cannon_hit, work/hoe x3, combat/musketeer_attack
+[06:31] work/hoe x3, work/crown_build
+[06:32] work/hoe x2, combat/musketeer_attack
+[06:33] work/hoe x3, combat/musketeer_attack, work/crown_build
+[06:34] work/hoe x3, combat/musketeer_attack
+[06:35] work/hoe x4, work/crown_build
+[06:36] work/hoe x3
+[06:37] work/hoe x2, work/cog_press_stamp, work/winder_crank
+[06:38] work/winder_crank, work/cog_press_stamp
+[06:39] work/winder_crank, work/cog_press_stamp
+[06:40] work/winder_crank
+[06:41] work/cog_press_stamp, work/winder_crank
+[06:42] work/cog_press_stamp, work/winder_crank
+[06:43] work/cog_press_stamp, work/winder_crank, work/hoe, work/crown_build
+[06:44] work/cog_press_stamp, work/winder_crank
+[06:45] work/hoe x2, work/cog_press_stamp, work/winder_wind, work/winder_crank, combat/musketeer_attack, work/crown_build
+[06:46] work/hoe x2, work/cog_press_stamp, work/winder_crank
+[06:47] work/winder_crank, work/winder_wind, work/cog_press_stamp, work/hoe
+[06:48] work/hoe, work/winder_crank, work/cog_press_stamp
+[06:49] work/winder_crank, work/cog_press_stamp, work/hoe
+[06:50] work/winder_crank, MUSIC clock_peace_8, work/cog_press_stamp, work/hoe
+[06:51] work/winder_crank x2, work/winder_wind, work/cog_press_stamp
+[06:52] work/hoe, work/winder_crank, work/cog_press_stamp
+[06:53] work/winder_wind, work/winder_crank, work/hoe
+[06:54] work/cog_press_stamp, work/hoe x2, work/crown_build, work/winder_crank, combat/musketeer_attack
+[06:55] work/cog_press_stamp, work/hoe x2, work/winder_crank, work/winder_wind
+[06:56] work/cog_press_stamp, work/winder_crank, ratchet, work/crown_build, work/hoe
+[06:57] work/hoe x4, combat/musketeer_attack x2, select/town_hall, work/winder_crank
+[06:58] work/hoe x3, work/crown_build, work/winder_wind
+[06:59] work/hoe x5
+[07:00] work/hoe x3, combat/musketeer_attack x2, work/crown_build
+[07:01] work/hoe x2, work/winder_wind
+[07:02] work/hoe x4, work/crown_build
+[07:03] work/hoe x2, combat/musketeer_attack x2
+[07:04] work/hoe x3, work/crown_build
+[07:05] work/hoe x3, work/winder_crank, work/cog_press_stamp
+[07:06] work/hoe x2, work/winder_crank, work/crown_build, work/cog_press_stamp
+[07:07] combat/musketeer_attack, work/winder_crank, work/hoe x2
+[07:08] work/cog_press_stamp, work/hoe x4, work/crown_build, work/winder_crank
+[07:09] select/town_hall, work/cog_press_stamp, work/winder_crank, work/hoe x4
+[07:10] work/winder_crank, work/cog_press_stamp, combat/musketeer_attack, work/crown_build, work/hoe x2
+[07:11] work/hoe x4
+[07:12] work/winder_crank, work/hoe x5, work/cog_press_stamp
+[07:13] work/hoe x5, combat/musketeer_attack
+[07:14] work/hoe x5, combat/springer_attack
+[07:15] combat/springer_attack x2, work/hoe x2
+[07:16] work/hoe x5, combat/springer_attack x2
+[07:17] combat/springer_attack x3, work/hoe x3, combat/clock_soldier_attack
+[07:18] work/hoe x5, combat/springer_attack x2, combat/clock_soldier_attack, work/winder_wind
+[07:19] combat/springer_attack x3, work/hoe x2, combat/clock_soldier_attack x3, work/winder_wind
+[07:20] work/hoe x4, combat/springer_attack x3, combat/clock_soldier_attack, work/winder_wind
+[07:21] work/hoe x7, combat/clock_soldier_attack x3, combat/springer_attack x3, MUSIC clock_battle_15
+[07:22] work/hoe x4, combat/clock_soldier_attack, combat/springer_attack x2
+[07:23] combat/clock_soldier_attack x3, work/winder_wind x2, work/hoe x3, combat/springer_attack x3
+[07:24] combat/clock_soldier_attack x3, work/hoe x4, combat/springer_attack x3, work/farm_harvest
+[07:25] combat/springer_attack x2, combat/building_collapse, combat/explosion_big, combat/clock_soldier_attack, work/hoe x4, combat/musketeer_attack x2
+[07:26] work/hoe x4, work/winder_wind, combat/springer_attack x2, combat/cannon_attack x2, combat/clock_soldier_attack
+[07:27] work/hoe x2, work/crown_build, combat/cannon_hit x2, work/farm_harvest
+[07:28] work/winder_wind x2, work/hoe x2, combat/musketeer_attack
+[07:29] work/hoe x5, work/crown_build
+[07:30] work/hoe x3, ratchet, combat/musketeer_attack
+[07:31] work/crown_build, work/hoe x4, combat/musketeer_attack x3, ratchet
+[07:32] combat/musketeer_attack x3, work/hoe x3, combat/cannon_attack x2, combat/springer_death
+[07:33] combat/musketeer_attack x5, combat/clock_soldier_death, combat/pikeman_attack x2, combat/cannon_hit x2, work/crown_build, work/hoe x2, work/winder_wind
+[07:34] work/hoe x3, combat/musketeer_attack x4, combat/clock_soldier_death, combat/springer_death
+[07:35] work/hoe x5, combat/pikeman_attack x2, combat/musketeer_attack x3, work/crown_build, combat/clock_soldier_attack, combat/clock_soldier_death, ratchet, combat/netter_attack, combat/springer_death
+[07:36] combat/musketeer_attack x5, combat/netter_hit x2, combat/clock_soldier_attack, combat/pikeman_attack, combat/netter_attack, select/town_hall, combat/springer_attack
+[07:37] combat/musketeer_attack x5, work/hoe x4, work/crown_build, work/winder_wind, combat/clock_soldier_attack, combat/springer_death, combat/pikeman_attack, combat/cannon_attack, ratchet
+[07:38] combat/winder_death x2, combat/musketeer_attack x3, work/hoe x2, combat/cannon_attack, combat/clock_soldier_death, combat/cannon_hit x2, combat/netter_death
+[07:39] combat/cuirassier_attack, combat/musketeer_attack x3, work/hoe x2, work/crown_build, combat/winder_death
+[07:40] work/hoe x4, ratchet, combat/musketeer_attack x3, combat/clock_soldier_death, combat/winder_death
+[07:41] work/hoe x4, work/crown_build, MUSIC clock_battle_17
+[07:42] work/hoe x2
+[07:43] work/hoe x4, work/crown_build
+[07:44] work/hoe x4
+[07:45] work/hoe x3, work/farm_harvest, work/crown_build
+[07:46] work/hoe x4
+[07:47] work/hoe x4
+[07:48] work/hoe x3, work/crown_build
+[07:49] work/crown_build, work/hoe x3
+[07:50] work/crown_build, work/hoe x3
+[07:51] work/crown_build, work/hoe x4
+[07:52] work/hoe x5, work/crown_build
+[07:53] work/crown_build, work/hoe x3
+[07:54] work/hoe x5, work/crown_build
+[07:55] work/crown_build, work/hoe x3
+[07:56] work/hoe x4, work/crown_build
+[07:57] work/hoe x5, work/crown_build, select/town_hall
+[07:58] work/crown_build, work/hoe x2
+[07:59] work/hoe x5, work/crown_build
+[08:00] work/hoe x3, work/crown_build
+[08:01] work/crown_build, work/hoe x3
+[08:02] work/hoe x5, work/crown_build
+[08:03] work/crown_build, work/hoe x4, MUSIC clock_peace_9
+[08:04] work/hoe x4, work/crown_build
+[08:05] work/crown_build, work/hoe x2
+[08:06] work/crown_build, work/hoe
+[08:07] work/crown_build, work/hoe x2
+[08:08] work/hoe x2
+[08:09] work/hoe x2, select/town_hall
+[08:10] work/hoe x2
+[08:12] work/hoe x2
+[08:14] work/hoe
+[08:17] work/hoe x3
+[08:18] work/hoe x4, work/winder_crank, work/crown_build x2
+[08:19] work/winder_crank x2, work/cog_press_stamp
+[08:20] work/hoe x4, work/crown_build x2, work/cog_press_stamp, work/winder_crank
+[08:21] work/hoe, work/cog_press_stamp, work/winder_crank
+[08:22] select/town_hall, work/crown_build x2, work/cog_press_stamp, work/winder_crank, work/hoe
+[08:23] work/winder_crank, work/cog_press_stamp
+[08:24] work/winder_crank, combat/musketeer_attack, work/cog_press_stamp, combat/winder_death, combat/cuirassier_attack
+[08:25] work/winder_crank, combat/winder_attack x3, work/cog_press_stamp
+[08:26] combat/cuirassier_attack, work/winder_crank, work/cog_press_stamp
+[08:27] work/winder_crank, work/hoe, work/cog_press_stamp
+[08:28] work/winder_crank x2, work/hoe x2, work/crown_build, combat/cuirassier_attack, combat/crown_death, combat/winder_attack
+[08:29] work/cog_press_stamp, work/winder_wind, work/winder_crank, ui/click
+[08:30] work/cog_press_stamp, ui/click, work/winder_crank, work/hoe, work/crown_build
+[08:31] work/winder_wind, work/winder_crank x2, work/cog_press_stamp
+[08:32] work/cog_press_stamp, work/winder_crank
+[08:33] work/hoe, work/cog_press_stamp, work/winder_crank
+[08:34] work/winder_crank x2, work/cog_press_stamp
+[08:35] ratchet x3, work/winder_crank x2, combat/musketeer_attack, combat/springer_attack, work/cog_press_stamp, work/hoe x2
+[08:36] combat/musketeer_attack x3, work/cog_press_stamp, work/winder_crank, combat/springer_attack
+[08:37] combat/musketeer_attack, work/winder_crank, combat/pikeman_attack x3, combat/clock_soldier_death, work/cog_press_stamp
+[08:38] combat/pikeman_attack x3, combat/clock_soldier_attack x3, MUSIC clock_battle_15, work/hoe x2, combat/musketeer_attack x2, work/winder_crank, combat/springer_attack, work/cog_press_stamp, ratchet
+[08:39] work/winder_crank x2, combat/clock_soldier_death x2, combat/musketeer_attack x3, ratchet, combat/pikeman_attack x2
+[08:40] combat/pikeman_attack x2, combat/musketeer_attack, work/winder_crank, work/hoe x2, combat/clock_soldier_attack, work/cog_press_stamp
+[08:41] work/winder_crank, work/winder_wind, combat/clock_soldier_attack, combat/pikeman_attack, combat/clock_soldier_death
+[08:42] work/cog_press_stamp, combat/pikeman_attack x2, work/winder_crank x2, combat/clock_soldier_attack, combat/springer_crouch, ratchet, combat/springer_jump
+[08:43] work/cog_press_stamp, ratchet, combat/springer_land, work/winder_crank, combat/pikeman_attack x2, combat/clock_soldier_attack, combat/springer_attack, combat/musketeer_attack, combat/clock_soldier_death, combat/springer_crouch
+[08:44] work/winder_crank x2, combat/pikeman_attack x2, work/cog_press_stamp, combat/musketeer_attack, combat/springer_jump, work/winder_wind, combat/springer_land
+[08:45] combat/springer_attack x4, work/cog_press_stamp, combat/crown_death, work/winder_crank, combat/clock_soldier_death, combat/pikeman_attack
+[08:46] work/winder_crank x2, ratchet x2, work/cog_press_stamp, combat/springer_attack
+[08:47] combat/ballista_hit, combat/ballista_attack, combat/springer_attack, work/cog_press_stamp, combat/pikeman_attack x3, work/winder_crank, combat/crown_death, combat/clock_soldier_attack, combat/ballista_crank, combat/musketeer_attack
+[08:48] combat/clock_soldier_attack, work/winder_crank x2, combat/springer_attack x2, ratchet, work/cog_press_stamp
+[08:49] ratchet, combat/ballista_crank, work/winder_crank, work/cog_press_stamp, combat/pikeman_attack x2, combat/springer_attack
+[08:50] combat/springer_attack, combat/clock_soldier_attack, work/winder_crank, work/cog_press_stamp, combat/ballista_crank
+[08:51] combat/musketeer_attack x6, work/winder_crank, combat/clock_soldier_death, combat/springer_attack x2, combat/pikeman_attack, combat/cannon_attack, work/cog_press_stamp
+[08:52] work/winder_crank x2, combat/ballista_crank, combat/springer_death, combat/cannon_hit, combat/crown_death, combat/clock_soldier_attack x2, combat/pikeman_attack, combat/springer_attack, work/cog_press_stamp
+[08:53] combat/musketeer_attack, work/winder_crank, work/cog_press_stamp, combat/clock_soldier_attack
+[08:54] combat/springer_attack, combat/ballista_wound x2, work/winder_crank, combat/pikeman_attack, combat/crown_death, combat/ballista_hit, combat/ballista_attack, work/winder_wind, ui/error, combat/musketeer_attack, work/cog_press_stamp
+[08:55] combat/musketeer_attack x3, combat/clock_soldier_death, work/winder_crank, combat/winder_death, combat/springer_attack
+[08:56] combat/musketeer_attack x4, work/cog_press_stamp, work/winder_crank x2, ratchet, combat/springer_death
+[08:57] work/cog_press_stamp, combat/crown_death, combat/ballista_hit, combat/ballista_attack, combat/ballista_wound, ratchet, work/winder_crank
+[08:58] MUSIC clock_battle_20, work/cog_press_stamp, combat/musketeer_attack, work/winder_crank, ratchet x2
+[08:59] ratchet x2, combat/cannon_attack, work/cog_press_stamp, work/winder_crank, combat/cannon_hit, combat/musketeer_attack
+[09:00] work/winder_crank x2, combat/musketeer_attack x3, combat/clock_soldier_death x2, work/cog_press_stamp, combat/netter_attack, combat/clock_soldier_attack
+[09:01] combat/netter_hit, combat/musketeer_attack x2, combat/netter_attack, work/winder_crank, combat/great_winder_step, combat/cannon_attack
+[09:02] combat/netter_hit, combat/crown_death, combat/ballista_hit, combat/ballista_attack, combat/musketeer_attack, combat/great_winder_step, combat/cannon_hit, work/winder_crank
+[09:03] combat/great_winder_step, work/winder_crank, work/cog_press_stamp
+[09:04] combat/great_winder_step x2, combat/musketeer_attack, work/winder_crank, combat/cannon_attack, work/cog_press_stamp
+[09:05] work/winder_wind, combat/musketeer_attack, combat/cannon_hit, combat/building_collapse, combat/explosion_big, work/winder_crank, combat/great_winder_step, work/cog_press_stamp
+[09:06] work/winder_crank, combat/great_winder_step, combat/musketeer_attack, work/cog_press_stamp, ratchet
+[09:07] work/winder_crank x2, combat/great_winder_step x2, combat/ballista_crank, work/cog_press_stamp, work/winder_wind
+[09:08] combat/musketeer_attack, combat/great_winder_step, work/winder_crank, ratchet
+[09:09] work/cog_press_stamp, combat/musketeer_attack, combat/ballista_crank, work/winder_crank, combat/springer_attack x3, work/winder_wind, ratchet x2, combat/great_winder_step
+[09:10] work/winder_crank, ratchet x2, work/cog_press_stamp, combat/musketeer_attack, combat/great_winder_step, combat/ballista_crank, combat/springer_attack
+[09:11] work/winder_crank x2, ratchet, work/cog_press_stamp, combat/springer_attack x2, combat/great_winder_step, combat/pikeman_attack, combat/cannon_attack
+[09:12] combat/great_winder_step x2, combat/crown_death, combat/springer_attack x4, combat/musketeer_attack x3, combat/ballista_crank, work/winder_crank, combat/building_collapse, combat/explosion_big, combat/cannon_hit x2
+[09:13] work/winder_crank x2, work/winder_wind, work/cog_press_stamp, combat/ballista_wound, combat/springer_attack x2, combat/great_winder_step, combat/crown_death, combat/ballista_hit, combat/ballista_attack, combat/musketeer_attack
+[09:14] combat/springer_attack x2, work/winder_crank x2, work/cog_press_stamp, combat/crown_death, combat/ballista_hit, combat/ballista_attack, combat/great_winder_step, ratchet x2
+[09:15] combat/great_winder_step x2, work/cog_press_stamp, work/winder_crank, ratchet
+[09:16] work/winder_crank, ratchet x2, work/cog_press_stamp
+[09:17] work/winder_crank, ratchet, work/cog_press_stamp
+[09:18] work/winder_crank
+[09:19] work/winder_crank x2, work/cog_press_stamp
+[09:20] work/winder_crank, work/cog_press_stamp
+[09:21] work/winder_crank, work/cog_press_stamp
+[09:22] work/winder_crank
+[09:23] work/winder_crank
+[09:25] combat/great_winder_step x2, work/winder_crank x2, work/cog_press_stamp, work/hoe x4
+[09:26] work/hoe x6, ratchet, work/cog_press_stamp, work/winder_crank x2, work/crown_build, combat/cannon_attack x2, combat/great_winder_step, ui/click
+[09:27] combat/cannon_hit x2, work/hoe x4, ui/click x3, MUSIC clock_peace_5, combat/great_winder_step, work/cog_press_stamp, work/winder_crank x2
+[09:28] work/hoe x5, combat/great_winder_step x2, work/crown_build, work/cog_press_stamp, work/winder_crank
+[09:29] work/hoe x5, work/winder_crank x2, work/cog_press_stamp, combat/great_winder_step, ratchet
+[09:30] work/hoe x3, combat/great_winder_step, work/crown_build, work/cog_press_stamp, work/winder_crank
+[09:31] work/hoe x5, combat/great_winder_step x2, combat/musketeer_attack, work/winder_crank, work/cog_press_stamp
+[09:32] work/hoe x3, work/crown_build, work/winder_crank, ratchet, combat/winder_death, combat/musketeer_attack, combat/great_winder_step, work/cog_press_stamp
+[09:33] work/hoe x5, ratchet x2, work/winder_crank, combat/great_winder_step, work/cog_press_stamp
+[09:34] work/winder_crank x2, ratchet, work/hoe x5, combat/great_winder_step, work/crown_build, work/cog_press_stamp
+[09:35] combat/great_winder_step x2, work/hoe x4, ratchet, work/winder_crank
+[09:36] work/cog_press_stamp, work/winder_crank x2, work/hoe x5, ratchet x3, work/crown_build, combat/great_winder_step, combat/ballista_hit, combat/ballista_attack, select/town_hall, combat/netter_attack
+[09:37] work/hoe x3, work/cog_press_stamp, combat/great_winder_step, work/winder_crank x2, combat/netter_hit x2, combat/springer_attack x2, ratchet, combat/netter_attack, combat/ballista_crank
+[09:38] work/hoe x6, combat/netter_attack, work/cog_press_stamp, work/farm_harvest, combat/musketeer_attack, combat/springer_attack x2, work/crown_build, combat/netter_hit, work/winder_crank, combat/great_winder_step, combat/crown_death
+[09:39] combat/springer_attack x3, work/hoe x5, work/cog_press_stamp, work/winder_crank, combat/ballista_crank, combat/musketeer_attack, combat/great_winder_step
+[09:40] work/winder_crank x2, work/hoe x5, work/cog_press_stamp, combat/cuirassier_attack, combat/great_winder_step, ratchet, combat/springer_attack x2, combat/clock_soldier_attack, combat/ballista_crank
+[09:41] combat/cuirassier_attack, combat/great_winder_step x2, work/hoe x4, combat/springer_attack x2, work/cog_press_stamp, combat/clock_soldier_attack, work/crown_build, work/winder_crank, combat/cannon_attack, combat/crown_death
+[09:42] work/hoe x4, combat/springer_attack x3, MUSIC clock_battle_15, work/crown_build, combat/ballista_crank, combat/cannon_hit x2, work/winder_crank, combat/great_winder_step
+[09:43] combat/netter_attack, work/hoe x4, combat/pikeman_attack, combat/netter_hit, combat/clock_soldier_attack x2, combat/ballista_wound, work/winder_crank, work/cog_press_stamp, combat/springer_attack, combat/crown_death, combat/ballista_hit, combat/ballista_attack
+[09:44] work/hoe x5, ratchet, combat/great_winder_step x2, work/winder_wind, work/winder_crank, combat/cuirassier_attack, work/cog_press_stamp
+[09:45] work/hoe x4, work/winder_crank, combat/cuirassier_attack, work/farm_harvest, work/cog_press_stamp, combat/great_winder_step, work/crown_build
+[09:46] work/winder_crank x2, work/hoe x5, combat/musketeer_attack, combat/great_winder_step, work/cog_press_stamp
+[09:47] work/hoe x4, combat/netter_attack, combat/great_winder_step, combat/cuirassier_attack, combat/cannon_attack, combat/springer_attack, combat/netter_hit, work/winder_crank, work/crown_build, ratchet, combat/musketeer_attack, combat/cannon_hit x2, combat/winder_death
+[09:48] combat/springer_attack x3, combat/great_winder_step x2, work/hoe x3, work/crown_build, work/winder_crank, ratchet, combat/netter_attack, combat/cuirassier_attack, work/cog_press_stamp, select/town_hall
+[09:49] work/hoe x4, combat/netter_hit x2, work/winder_crank x2, ratchet, work/winder_wind, combat/crown_death, combat/ballista_hit, combat/ballista_attack, combat/ballista_wound, combat/netter_attack, work/crown_build
+[09:50] work/cog_press_stamp, work/hoe x6, combat/springer_attack x2, combat/musketeer_attack, combat/great_winder_step, ratchet, work/winder_crank
+[09:51] combat/crown_death x2, combat/ballista_hit x2, combat/ballista_attack, combat/great_winder_step x2, combat/ballista_wound x2, work/hoe x3, work/winder_wind, work/winder_crank, combat/cuirassier_attack, combat/springer_attack, ratchet
+[09:52] work/hoe x6, ratchet x3, work/cog_press_stamp, combat/cuirassier_attack x2, work/winder_crank, combat/musketeer_attack, combat/great_winder_step
+[09:53] work/hoe x4, work/winder_crank x2, work/cog_press_stamp, combat/great_winder_step, combat/cuirassier_attack, work/crown_build
+[09:54] work/hoe x4, combat/great_winder_step x2, work/cog_press_stamp, work/winder_crank
+[09:55] work/hoe x6, work/cog_press_stamp, work/winder_crank, combat/great_winder_step, combat/musketeer_attack, work/crown_build
+[09:56] work/hoe x4, work/winder_crank, combat/great_winder_step, combat/cuirassier_attack, work/cog_press_stamp
+[09:57] combat/cuirassier_attack x2, work/hoe x5, work/winder_crank x2, combat/springer_attack, combat/great_winder_step, work/cog_press_stamp, work/crown_build, combat/ballista_hit, combat/ballista_attack
+[09:58] combat/great_winder_step x2, work/hoe x5, work/crown_build, work/winder_crank, work/cog_press_stamp
+[09:59] work/farm_harvest, work/hoe x5, ui/click, combat/springer_attack, work/winder_crank, combat/great_winder_step, work/crown_build, work/cog_press_stamp, ratchet
+[10:00] work/hoe x6, combat/clock_soldier_attack x2, ui/click, combat/springer_crouch, combat/great_winder_step, work/winder_crank, combat/springer_jump, combat/springer_attack, combat/ballista_crank, work/cog_press_stamp
+[10:01] select/town_hall, combat/great_winder_step x2, combat/springer_land, work/winder_crank, work/hoe x4, combat/musketeer_attack, ratchet, combat/springer_attack, combat/pendulum_attack, work/crown_build, ui/back, work/cog_press_stamp
+[10:02] ratchet x2, work/hoe x4, combat/clock_soldier_attack x2, work/winder_crank, combat/springer_attack x2, combat/netter_attack, combat/great_winder_step, combat/crown_death, work/winder_wind
+[10:03] work/cog_press_stamp, work/winder_crank x2, work/hoe x6, combat/ballista_crank, combat/great_winder_step, work/crown_build
+[10:04] work/cog_press_stamp, combat/cuirassier_attack x2, combat/great_winder_step x2, work/hoe x4, work/crown_build, combat/musketeer_attack, work/winder_crank, ratchet, work/farm_harvest, combat/ballista_crank
+[10:05] work/hoe x4, work/cog_press_stamp, ratchet, work/winder_crank, combat/great_winder_step, work/crown_build
+[10:06] work/hoe x6, work/winder_crank x2, work/cog_press_stamp, work/crown_build, combat/great_winder_step
+[10:07] work/hoe x5, combat/great_winder_step x2, work/cog_press_stamp, combat/musketeer_attack, work/winder_crank, work/crown_build
+[10:08] combat/musketeer_attack x2, work/hoe x5, work/crown_build, work/winder_crank, work/cog_press_stamp, combat/great_winder_step
+[10:09] work/winder_crank x2, work/hoe x5, work/cog_press_stamp, combat/great_winder_step, work/crown_build
+[10:10] work/hoe x4, combat/great_winder_step, combat/springer_crouch, work/cog_press_stamp, combat/netter_attack, combat/musketeer_attack, work/winder_crank, combat/springer_jump
+[10:11] combat/great_winder_sweep, work/hoe x5, combat/musketeer_attack x3, combat/netter_hit x2, combat/netter_attack, combat/springer_land, work/winder_crank, combat/springer_attack, work/crown_build
+[10:12] combat/great_winder_sweep, work/hoe x4, work/winder_crank x2, combat/musketeer_attack, combat/ballista_crank, work/cog_press_stamp
+[10:13] work/hoe x4, combat/great_winder_step x2, combat/springer_attack x2, combat/clock_soldier_attack x2, combat/musketeer_attack, combat/ballista_wound x2, work/winder_crank, combat/crown_death, combat/ballista_hit, combat/ballista_attack
+[10:14] work/hoe x5, combat/springer_crouch, combat/musketeer_attack x2, work/winder_crank, combat/springer_jump, combat/ballista_hit, combat/ballista_attack, combat/great_winder_step, combat/springer_attack, work/cog_press_stamp, combat/springer_land
+[10:15] work/hoe x4, work/winder_crank x2, combat/springer_attack x2, combat/great_winder_step, combat/ballista_crank, work/cog_press_stamp
+[10:16] combat/netter_attack, combat/musketeer_attack x2, combat/great_winder_step x2, combat/springer_attack x2, work/hoe x3, combat/netter_hit, work/winder_crank, combat/clock_soldier_attack
+[10:17] ratchet, work/cog_press_stamp, work/hoe x4, combat/musketeer_attack, combat/ballista_crank, combat/clock_soldier_attack, work/winder_wind, combat/crown_death, work/winder_crank, work/crown_build, combat/great_winder_step
+[10:18] work/hoe x6, work/cog_press_stamp, work/winder_crank, combat/great_winder_step, select/town_hall, combat/ballista_crank
+[10:19] work/winder_crank x2, work/hoe x5, combat/musketeer_attack x3, work/cog_press_stamp, combat/great_winder_step, ratchet, work/crown_build
+[10:20] combat/great_winder_step x2, work/hoe x6, work/cog_press_stamp, combat/cuirassier_attack, combat/ballista_crank, work/winder_crank, combat/clock_soldier_attack
+[10:21] work/hoe x4, work/winder_crank x2, combat/clock_soldier_attack, combat/great_winder_step, ratchet, combat/springer_attack x2, work/crown_build, combat/musketeer_attack
+[10:22] combat/ballista_wound, combat/musketeer_attack x2, work/hoe x4, combat/springer_attack, combat/cuirassier_attack, combat/great_winder_step, combat/ballista_hit, combat/ballista_attack, work/cog_press_stamp, work/winder_crank
+[10:23] combat/great_winder_step, work/hoe x4, combat/clock_soldier_death, combat/cuirassier_attack, work/cog_press_stamp, work/crown_build, work/winder_crank, combat/ballista_crank, combat/crown_death, combat/springer_attack
+[10:24] work/hoe x5, work/winder_crank, work/cog_press_stamp, combat/great_winder_step, combat/springer_attack x2
+[10:25] work/hoe x5, combat/crown_death, combat/springer_attack, combat/musketeer_attack x2, work/winder_crank x2, combat/great_winder_step, work/farm_harvest, ratchet, work/crown_build
+[10:26] work/farm_harvest x2, work/hoe x5, combat/great_winder_step x2, ratchet x2, combat/musketeer_attack, work/winder_crank, work/cog_press_stamp
+[10:27] work/hoe x5, combat/musketeer_attack, work/crown_build x2, ratchet x2, work/winder_wind, work/winder_crank, combat/great_winder_step, work/cog_press_stamp
+[10:28] combat/springer_attack x5, work/hoe x4, work/winder_crank x2, combat/musketeer_attack x3, combat/great_winder_step, combat/pikeman_attack, ratchet
+[10:29] work/crown_build x2, combat/great_winder_step x2, work/hoe x5, combat/springer_attack x4, combat/musketeer_attack, work/winder_crank, combat/clock_soldier_attack
+[10:30] work/winder_wind, combat/clock_soldier_attack x2, combat/springer_attack x3, combat/pikeman_attack, work/hoe x3, combat/musketeer_attack x2, ratchet, work/winder_crank, combat/springer_jump, combat/great_winder_step
+[10:31] combat/springer_crouch x2, combat/springer_attack x4, work/cog_press_stamp, combat/musketeer_attack x2, combat/clock_soldier_attack x3, work/crown_build, combat/springer_land x2, work/winder_crank, combat/springer_jump, work/hoe x3, combat/great_winder_step
+[10:32] work/crown_build, work/winder_crank x2, combat/springer_attack x3, combat/springer_jump, work/hoe x3, combat/clock_soldier_attack x2, combat/great_winder_step, combat/musketeer_attack, combat/crown_death, combat/springer_land, MUSIC clock_battle_17, combat/ballista_crank
+[10:33] combat/great_winder_step x2, work/winder_wind, combat/springer_attack x4, work/hoe x4, combat/netter_attack, work/crown_build, combat/clock_soldier_attack, ratchet, work/winder_crank, combat/netter_hit, combat/musketeer_attack
+[10:34] work/hoe x5, work/winder_crank x2, work/crown_build, combat/ballista_crank, combat/clock_soldier_attack x5, combat/musketeer_attack x3, work/winder_wind, combat/springer_attack x3, combat/great_winder_step
+[10:35] combat/springer_attack, work/winder_wind, work/hoe x4, work/crown_build x2, combat/pendulum_attack, combat/great_winder_step, combat/clock_soldier_attack, work/cog_press_stamp, work/winder_crank, ratchet, combat/ballista_crank, combat/musketeer_attack, combat/ballista_wound
+[10:36] combat/clock_soldier_attack x6, work/hoe x6, work/winder_crank x2, combat/springer_attack x3, combat/great_winder_step x2, combat/ballista_hit, ratchet, work/winder_wind, work/cog_press_stamp
+[10:37] combat/clock_soldier_attack x3, work/hoe x4, combat/musketeer_attack x2, work/winder_wind, work/crown_build x2, combat/springer_attack x3, combat/pikeman_attack, work/winder_crank x2, work/cog_press_stamp, combat/great_winder_step, ratchet, combat/netter_attack, combat/ballista_crank, combat/netter_hit
+[10:38] combat/pendulum_attack, combat/clock_soldier_attack x2, work/hoe x3, ratchet, combat/great_winder_step, work/winder_crank, combat/musketeer_attack, work/cog_press_stamp, combat/springer_attack, combat/pikeman_attack
+[10:39] work/farm_harvest, work/hoe x4, work/winder_crank x2, combat/great_winder_step x2, work/crown_build, combat/springer_attack x3, combat/ballista_crank, combat/musketeer_attack, combat/clock_soldier_attack x2, combat/pendulum_attack, work/winder_wind
+[10:40] work/hoe x3, combat/clock_soldier_attack x3, combat/musketeer_attack x2, combat/springer_attack x3, combat/pikeman_attack, work/winder_crank, ratchet, combat/great_winder_step, work/cog_press_stamp
+[10:41] combat/ballista_crank, work/hoe x5, combat/pendulum_attack, combat/crown_death, combat/clock_soldier_attack x3, work/crown_build, work/winder_crank, ratchet x2, combat/musketeer_attack, combat/great_winder_step, combat/springer_attack, work/winder_wind, work/cog_press_stamp
+[10:42] work/hoe x4, combat/pikeman_attack, combat/clock_soldier_attack x4, combat/springer_attack x4, combat/great_winder_step, work/winder_crank, combat/pendulum_attack, combat/ballista_crank, combat/crown_death, work/winder_wind, combat/ballista_wound, ratchet, work/cog_press_stamp
+[10:43] work/winder_crank x2, combat/great_winder_step, combat/clock_soldier_attack x4, combat/ballista_hit, combat/musketeer_attack x2, combat/springer_attack x3, work/crown_build, work/hoe x4
+[10:44] work/cog_press_stamp, work/winder_wind x2, work/hoe x6, combat/springer_attack x3, combat/clock_soldier_attack x3, work/winder_crank x2, combat/musketeer_attack
+[10:45] combat/musketeer_attack x2, combat/great_winder_step x2, combat/springer_attack x2, work/cog_press_stamp, combat/clock_soldier_attack x5, work/crown_build, work/hoe x4, work/winder_crank, ratchet
+[10:46] combat/clock_soldier_attack x5, combat/springer_attack x4, combat/musketeer_attack x3, work/hoe x4, work/winder_crank, ratchet, combat/pendulum_attack, combat/ballista_crank, combat/great_winder_step
+[10:47] work/winder_wind, work/winder_crank x2, ratchet x2, work/crown_build, work/hoe x4, combat/musketeer_attack x3, combat/clock_soldier_death, combat/cannon_hit
+[10:48] combat/winder_death, combat/musketeer_attack x3, work/hoe x5, combat/great_winder_sweep, combat/springer_attack, work/winder_crank x2, work/winder_wind, work/cog_press_stamp, ratchet
+[10:49] combat/great_winder_sweep x2, combat/musketeer_attack x4, work/crown_build, work/hoe x3, ratchet, work/cog_press_stamp, work/winder_crank, combat/springer_attack
+[10:50] work/hoe x6, work/winder_crank x2, ratchet x3, combat/great_winder_step x2, combat/musketeer_attack, work/cog_press_stamp, work/winder_wind, combat/clock_soldier_death
+[10:51] combat/springer_attack, work/hoe x4, work/crown_build, work/winder_crank x2, combat/musketeer_attack, work/cog_press_stamp, combat/great_winder_step, combat/clock_soldier_death
+[10:52] work/hoe x4, combat/musketeer_attack x5, combat/cannon_attack, combat/great_winder_step, combat/springer_attack, work/cog_press_stamp, work/winder_crank, combat/cannon_hit
+[10:53] work/hoe x6, combat/great_winder_step x2, combat/musketeer_attack, work/winder_crank, work/cog_press_stamp, ratchet, combat/winder_death
+[10:54] combat/springer_attack, ui/click x2, work/winder_crank x2, work/hoe x4, combat/musketeer_attack, combat/pikeman_attack, combat/springer_crouch, combat/clock_soldier_attack, combat/great_winder_step, combat/springer_jump, work/cog_press_stamp
+[10:55] combat/musketeer_attack x3, work/hoe x4, combat/clock_soldier_attack, combat/springer_crouch, ratchet, combat/springer_land, combat/springer_attack x2, combat/great_winder_step, work/winder_crank, work/winder_wind, combat/pikeman_attack x2, work/cog_press_stamp
+[10:56] combat/clock_soldier_death, combat/pikeman_attack x2, work/hoe x4, combat/springer_land, combat/great_winder_step, work/winder_crank x2, combat/musketeer_attack x3, work/winder_wind, combat/clock_soldier_attack, combat/springer_attack x2
+[10:57] work/cog_press_stamp, work/hoe x6, combat/great_winder_step x2, combat/clock_soldier_attack x2, work/winder_crank, combat/cannon_attack, combat/musketeer_attack x2
+[10:58] combat/clock_soldier_death, combat/pikeman_attack x3, work/cog_press_stamp, combat/musketeer_attack x2, work/hoe x3, combat/springer_attack x3, combat/cannon_hit, work/winder_wind
+[10:59] combat/musketeer_attack x3, work/hoe x3, combat/clock_soldier_attack x2, combat/pikeman_attack, combat/springer_attack x2
+[11:00] work/hoe x3, combat/clock_soldier_attack x3, combat/great_winder_step, combat/musketeer_attack x3, combat/winder_death, work/winder_wind, combat/pendulum_attack, combat/clock_soldier_death, combat/pikeman_attack x2, combat/springer_jump
+[11:01] combat/great_winder_step, combat/musketeer_attack x3, work/hoe x3, combat/pikeman_attack x3, combat/springer_attack x2, combat/springer_land, combat/clock_soldier_attack x3, combat/springer_death, combat/pendulum_attack
+[11:02] combat/great_winder_step x2, combat/musketeer_attack x4, combat/clock_soldier_death, work/hoe, combat/clock_soldier_attack x2, combat/pikeman_attack, combat/springer_attack x2
+[11:03] combat/springer_death, combat/musketeer_attack x4, combat/clock_soldier_attack x3, work/hoe x4, work/crown_build, combat/cannon_attack, combat/cuirassier_attack, combat/cannon_hit
+[11:04] combat/cuirassier_attack, work/hoe x3, combat/clock_soldier_death x2, combat/pikeman_attack x2, combat/springer_attack, combat/clock_soldier_attack x3, combat/musketeer_attack x4, combat/springer_death
+[11:05] combat/clock_soldier_attack x2, work/crown_build, combat/pikeman_attack x2, combat/musketeer_attack x4, work/hoe x2, combat/clock_soldier_death, work/farm_harvest, ratchet, combat/winder_death
+[11:06] work/hoe x3, combat/great_winder_step x2, combat/musketeer_attack, combat/clock_soldier_attack x2
+[11:07] combat/clock_soldier_death x3, combat/musketeer_attack x4, combat/clock_soldier_attack x2, work/crown_build, work/hoe x3, combat/pikeman_attack, combat/cuirassier_attack
+[11:08] combat/clock_soldier_attack x2, work/hoe x3, combat/cuirassier_attack, combat/musketeer_attack x3, work/crown_build, combat/clock_soldier_death, combat/pendulum_attack, combat/cannon_attack, combat/great_winder_step
+[11:09] combat/clock_soldier_death, combat/musketeer_attack x5, combat/clock_soldier_attack, combat/pikeman_attack x4, work/crown_build, work/hoe x2, combat/ballista_crank, combat/crown_death, combat/cannon_hit, combat/great_winder_step
+[11:10] work/hoe, combat/musketeer_attack x3, combat/pendulum_attack, combat/clock_soldier_attack x3, work/crown_build, combat/clock_soldier_death, combat/ballista_crank
+[11:11] work/hoe x3, combat/clock_soldier_attack, work/crown_build, combat/pikeman_attack x4, combat/musketeer_attack x2, combat/pendulum_attack x2, combat/clock_soldier_death, combat/cuirassier_attack
+[11:12] work/hoe x3, combat/great_winder_step x2, combat/musketeer_attack x2, combat/clock_soldier_attack x2, work/crown_build, combat/cuirassier_attack, combat/ballista_crank, combat/ballista_wound, combat/pendulum_attack, combat/ballista_hit, combat/ballista_attack
+[11:13] combat/pendulum_attack, work/crown_build, combat/musketeer_attack x4, work/hoe, combat/clock_soldier_death, combat/pikeman_attack, ratchet, combat/great_winder_step, combat/ballista_death
+[11:14] work/hoe x3, combat/clock_soldier_death, combat/musketeer_attack x4, combat/pendulum_attack, combat/springer_crouch, combat/cannon_attack, combat/pikeman_attack, combat/great_winder_step, combat/clock_soldier_attack, combat/crown_death, combat/winder_death
+[11:15] combat/cannon_hit, combat/clock_soldier_attack, work/hoe x2, combat/springer_land, combat/clock_soldier_death, combat/pikeman_attack, combat/springer_attack, combat/cuirassier_attack, combat/pendulum_attack, combat/musketeer_attack
+[11:16] work/hoe x3, combat/musketeer_attack x4, combat/pendulum_attack, combat/pikeman_attack x3, combat/clock_soldier_death, work/crown_build, combat/cuirassier_attack, combat/winder_death, combat/springer_attack
+[11:17] combat/musketeer_attack x3, work/hoe x3, combat/pikeman_attack x3, combat/pendulum_attack x2, combat/springer_death, combat/crown_death, combat/clock_soldier_attack
+[11:18] combat/clock_soldier_death, combat/musketeer_attack x3, work/hoe x3, work/crown_build, combat/springer_crouch, combat/crown_death, combat/pendulum_attack
+[11:19] combat/springer_jump, work/hoe x3, combat/musketeer_attack x3, combat/springer_land, combat/clock_soldier_death, combat/pikeman_attack, combat/cannon_attack, combat/crown_death, combat/pendulum_attack
+[11:20] combat/cuirassier_attack x2, combat/pikeman_attack x2, work/hoe x2, combat/musketeer_attack x2, combat/pendulum_attack, work/farm_harvest, work/crown_build, combat/cannon_hit
+[11:21] combat/great_winder_step x2, combat/springer_attack, combat/pendulum_death, combat/musketeer_attack x3, work/hoe, combat/pendulum_attack, combat/pikeman_attack, combat/springer_death
+[11:22] work/hoe x2, combat/musketeer_attack x4, work/crown_build, combat/great_winder_step
+[11:23] combat/cuirassier_attack x2, combat/pendulum_attack, combat/musketeer_attack x3, work/hoe x2, combat/great_winder_step, work/crown_build
+[11:24] work/hoe x3, combat/musketeer_attack x3, work/crown_build, combat/pendulum_attack, combat/pendulum_death
+[11:25] work/hoe x2, combat/musketeer_attack x3, combat/cannon_attack, work/crown_build
+[11:26] combat/musketeer_attack x2, ratchet, combat/cannon_hit, work/hoe x3, combat/pikeman_attack x2, work/crown_build
+[11:27] work/hoe x2, combat/cuirassier_attack, combat/musketeer_attack x2, combat/pikeman_attack x2, ratchet, work/crown_build
+[11:28] combat/cuirassier_attack, combat/pikeman_attack x2, work/hoe x3, work/crown_build, combat/crown_death, combat/pendulum_attack, ratchet
+[11:29] work/hoe x2, combat/pendulum_death, combat/musketeer_attack
+[11:30] work/hoe, combat/great_winder_step, work/crown_build, combat/musketeer_attack x2, combat/cannon_attack
+[11:31] combat/great_winder_step, combat/pikeman_attack x2, combat/cuirassier_attack, combat/musketeer_attack, combat/cannon_hit, combat/crown_death, work/hoe x2, ratchet
+[11:32] combat/great_winder_step x2, combat/cuirassier_attack, work/hoe, combat/clock_soldier_death, combat/musketeer_attack
+[11:33] combat/musketeer_attack x2, combat/pikeman_attack, work/hoe, combat/great_winder_step
+[11:34] combat/clock_soldier_death, combat/musketeer_attack x2, combat/great_winder_step, work/hoe
+[11:35] combat/musketeer_attack x3, combat/great_winder_step, combat/pikeman_attack x2, ratchet, work/hoe x2, combat/cuirassier_attack
+[11:36] combat/clock_soldier_attack, combat/cuirassier_attack, combat/cannon_attack, work/crown_build, work/hoe, combat/musketeer_attack x2
+[11:37] combat/clock_soldier_death, combat/pikeman_attack x2, combat/cannon_hit, combat/clock_soldier_attack, combat/musketeer_attack, work/hoe, ratchet, combat/cannon_attack
+[11:38] work/hoe x2, combat/musketeer_attack x3, work/crown_build, ratchet, combat/cannon_hit, combat/cuirassier_attack
+[11:39] combat/clock_soldier_death, combat/pikeman_attack, ratchet, combat/cuirassier_attack, combat/musketeer_attack, work/hoe
+[11:40] combat/musketeer_attack, combat/cuirassier_attack x2, combat/pikeman_attack x2, work/hoe x2, work/crown_build
+[11:41] combat/clock_soldier_death, combat/musketeer_attack x4, work/hoe x3, combat/cuirassier_attack, combat/cannon_attack
+[11:42] combat/springer_crouch, combat/pikeman_attack x2, work/hoe x3, combat/springer_death, work/crown_build, ui/click, combat/great_winder_step, combat/cannon_hit, combat/musketeer_attack x2
+[11:43] combat/springer_attack, combat/cuirassier_attack, combat/pikeman_attack x3, work/hoe x2, combat/great_winder_step, ratchet, combat/clock_soldier_death
+[11:44] combat/cuirassier_attack, work/hoe, combat/great_winder_step, combat/musketeer_attack, combat/cannon_hit, ratchet, work/crown_build
