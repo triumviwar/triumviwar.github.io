@@ -138,7 +138,11 @@ change in the script).
   1,181 syllables used: about 125 KB each, 250 KB together in the art pack. The script now keeps Hangul out of the SC
   files and writes it to the KR ones (Korean glyph shapes); `UiStyle._with_kr` puts them behind the SC fallback.
   `tools/i18n_build.py`'s font check reads both.
-- Pictures: `docs/shots/more_languages/ko_<pc|mobile>_*.jpg`.
+- **A fix on the way**: the PATCH NOTES page only looked up pt and es (`PatchNotes.items`), so the zh notes were built
+  but never shown; any other language now loads `scripts/lang/patch_<code>.gd` (zh and ko show translated notes).
+- Pictures: `docs/shots/more_languages/ko_<pc|mobile>_*.jpg` (menu, picker open, Settings, patch notes, a match, the
+  Town Hall's card, a campaign still and dialogue; 1600x900 and 1560x720): no missing glyphs, nothing runs off.
+- Checks: `tools/test_i18n.gd` PASS (ko 11,542 of 11,542, 807 of 807 patch versions, placeholders clean).
 
 Claude's choices for Korean (for the owner to confirm):
 

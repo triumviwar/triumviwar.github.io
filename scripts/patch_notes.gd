@@ -2955,6 +2955,13 @@ static func items(entry: Dictionary) -> Array:
 			tr = PatchPt.N
 		"es":
 			tr = PatchEs.N
+		_:
+			# (every other language of the list: scripts/lang/patch_<code>.gd, made by tools/i18n_patch_build.py; lang-ko)
+			var path := "res://scripts/lang/patch_%s.gd" % Loc.lang
+			if Loc.lang != "en" and ResourceLoader.exists(path):
+				var sc = load(path)
+				if sc != null and "N" in sc:
+					tr = sc.N
 	if not tr.has(entry["v"]):
 		return en
 	var out: Array = []
