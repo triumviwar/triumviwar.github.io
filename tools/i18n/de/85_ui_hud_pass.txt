@@ -1,0 +1,77 @@
+# German (de) for tools/i18n/85_ui_hud_pass.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Alert %s: %s (%d s ago)
+de Alarm %s: %s (vor %d s)
+
+> %s finished.
+de %s fertig.
+
+> %s researched.
+de %s erforscht.
+
+> SUPPLY BLOCKED: production is waiting.
+de VERSORGUNG VOLL: Die Produktion wartet.
+
+> No alerts yet.
+de Noch keine Alarme.
+
+> ALERT
+de ALARM
+
+> Home
+de Pos1
+
+> Jump to last alert
+de Zum letzten Alarm springen
+
+> Jump to last alert (Home)
+de Zum letzten Alarm springen (Pos1)
+
+> Moves the view to the newest alert: under attack, a building finished, a research done. Press again within 4 s for the one before.
+de Bewegt die Ansicht zum neuesten Alarm: Angriff, Gebäude fertig, Forschung abgeschlossen. Drücke innerhalb von 4 s erneut für den davor.
+
+> Alerts kept: %d (the last %d).
+de Gespeicherte Alarme: %d (die letzten %d).
+
+> A building's button: its key works only when no unit command has it.
+de Die Taste eines Gebäudes wirkt nur, wenn kein Einheitenbefehl sie belegt.
+
+> +%d a minute in · %d a minute spent (the last minute)
+de +%d pro Minute ein · %d pro Minute ausgegeben (letzte Minute)
+
+> Workers %d · Army %d · In production %d
+de Arbeiter %d · Armee %d · In Produktion %d
+
+> Press SACRIFICE again to offer up all %d (they can't come back).
+de Drücke OPFERN erneut, um alle %d darzubringen (sie kommen nicht zurück).
+
+> SHOW APM
+de APM ZEIGEN
+
+> Glows while a worker is idle.
+de Leuchtet, solange ein Arbeiter untätig ist.
+
+> Glows red while some of your army is fighting.
+de Leuchtet rot, solange ein Teil deiner Armee kämpft.
+
+> Glows blue while every one of them is idle: nothing training or researching.
+de Leuchtet blau, solange alle untätig sind: nichts wird ausgebildet oder erforscht.
+
+> View %d saved.
+de Ansicht %d gespeichert.
+
+> View %d is empty: hold the tab to save this view.
+de Ansicht %d ist leer: Halte den Reiter, um diese Ansicht zu speichern.
+
+> View F%d is empty: Shift+F%d saves this view.
+de Ansicht F%d ist leer: Shift+F%d speichert diese Ansicht.
+
+> Researching %s · %d s
+de Erforscht %s · %d s
+
+> Making %s · %d s
+de Baut %s · %d s
+
+> (+%d waiting)
+de (+%d wartend)
+

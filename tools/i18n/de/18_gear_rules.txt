@@ -1,0 +1,110 @@
+# German (de) for tools/i18n/18_gear_rules.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Heavy Works
+de Schwerwerk
+
+> The Clockwork's barracks for the light machines: a long hall that assembles Clock Soldiers on a hanging line, and Springers and Netters once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension). On its SMALL gear it trains 15% faster, on its BIG gear 15% slower. It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+de Die Kaserne des Uhrwerks für die leichten Maschinen: eine lange Halle, die Uhrwerksoldaten an einer hängenden Linie zusammensetzt, dazu Springer und Netzwerfer, sobald eine Hemmung arbeitet und der Zahnkranz einer Zugfeder in ihren Kranz greift (sie kosten Spannung). Auf ihrem KLEINEN Zahnrad bildet sie 15% schneller aus, auf ihrem GROSSEN 15% langsamer. Sie erforscht SCHILDWALL (SCHILD VOR der Uhrwerksoldaten; ebenfalls Spannung). Muss mit dem Getriebefeld verbunden bleiben.
+
+> The yard of the heavy machines: under its gantry crane it assembles Pendulums, Spring Ballistas and Great Winders, and you can watch each one rise in the bay. It sits on a BIG gear only (slow and strong: the heavy torque), and everything it makes costs Tension, so its gear ring must mesh with a Mainspring's ring, else it stands idle (NEEDS MAINSPRING). Needs a working Escapement.
+de Der Hof der schweren Maschinen: Unter seinem Portalkran setzt es Pendel, Federballisten und Große Aufzieher zusammen, und du kannst zusehen, wie jede Maschine in der Halle emporsteigt. Es steht nur auf einem GROSSEN Zahnrad (langsam und stark: das schwere Drehmoment), und alles, was es baut, kostet Spannung, also muss sein Zahnkranz in den einer Zugfeder greifen, sonst steht es still (BRAUCHT ZUGFEDER). Braucht eine arbeitende Hemmung.
+
+> Static defence: its head turns to the nearest enemy and fires big screws at ground and air alike. SMALL gear: quick light screws. BIG gear: slow heavy screws, better against armour. Each turret claims a circle of ground 4 tiles round it, and two turrets' circles may not overlap: its spring draws every bit of force from the gears under it. Must stay linked to the gear field or it does not fire. Needs a Light Works.
+de Statische Verteidigung: Sein Kopf dreht sich zum nächsten Feind und feuert große Schrauben auf Boden und Luft gleichermaßen. KLEINES Zahnrad: schnelle leichte Schrauben. GROSSES Zahnrad: langsame schwere Schrauben, besser gegen Panzerung. Jeder Turm beansprucht einen Bodenkreis von 4 Feldern um sich, und die Kreise zweier Türme dürfen sich nicht überschneiden: Seine Feder zieht jede Kraft aus den Zahnrädern unter ihm. Muss mit dem Getriebefeld verbunden bleiben, sonst feuert er nicht. Braucht ein Leichtwerk.
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or use abilities for 4 s (it can still attack what is in its reach); a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works. Costs Tension.
+de Eine niedrige Eisentrommel auf vier kurzen Beinen mit einer Federkanone obenauf: Sie schießt ein beschwertes Ketten-NETZ auf einen Feind, der sich dann 4 s lang nicht bewegen und keine Fähigkeiten nutzen kann (er kann noch angreifen, was in seiner Reichweite ist); ein gefangener Flieger fällt für diese Zeit zu Boden, wo alles ihn treffen kann. Von selbst wählt er den gefährlichsten Feind in Reichweite, der noch nicht gefangen ist (Rechtsklick auf einen, um selbst zu wählen). Langes Nachladen und selbst schwach: Halte ihn hinter der Linie. Gebaut in einem Leichtwerk, dessen Zahnkranz in den einer Zugfeder greift, sobald eine Hemmung arbeitet. Kostet Spannung.
+
+> A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep low in turn, like scythes at ankle height, and every blow cuts EVERY enemy on the ground in the wide arc in front of it (never your own units), light units hardest. Slow and tough; it cannot reach flyers. Made at the Heavy Works (once an Escapement works). Costs Tension.
+de Ein hoher Uhrturm auf langen Beinen mit zwei Armen, jeder ein schweres Gewicht mit einer Sichelklinge: Sie fegen abwechselnd tief, wie Sensen auf Knöchelhöhe, und jeder Hieb trifft JEDEN Feind am Boden im weiten Bogen vor ihm (nie deine eigenen Einheiten), leichte Einheiten am härtesten. Langsam und zäh; Flieger erreicht es nicht. Gebaut im Schwerwerk (sobald eine Hemmung arbeitet). Kostet Spannung.
+
+> A bolt thrower on cog wheels: its spring fires a giant screw in a straight line that goes THROUGH its target into one or two behind it. Hard on armoured units and buildings, poor against swarms of light units, and it cannot shoot anything closer than 2 tiles or in the air. No set-up: it fires as soon as it stops, and on the move at what is ahead of it, but the spring is wound again only while it stands (a slow reload). One Winder is built in; up to 4 more can BOARD it: each makes it reload and move 10% faster. They push it and crank it, and they can be shot. Made at the Heavy Works (once an Escapement works). Costs Tension.
+de Ein Bolzenwerfer auf Zahnrädern: Seine Feder schießt eine riesige Schraube in gerader Linie, die DURCH ihr Ziel in ein oder zwei dahinter geht. Hart gegen gepanzerte Einheiten und Gebäude, schwach gegen Schwärme leichter Einheiten, und sie kann nichts näher als 2 Felder oder in der Luft beschießen. Kein Aufbau: Sie feuert, sobald sie hält, und in Bewegung auf das, was vor ihr ist, aber die Feder wird nur im Stand wieder aufgezogen (langsames Nachladen). Ein Aufzieher ist eingebaut; bis zu 4 weitere können AUFSTEIGEN: Jeder lässt sie 10% schneller nachladen und fahren. Sie schieben und kurbeln sie und können beschossen werden. Gebaut im Schwerwerk (sobald eine Hemmung arbeitet). Kostet Spannung.
+
+> Winds TENSION, the Clockwork's second resource: a little by itself, more for every Winder cranking it (SMALL gear: up to 3; BIG gear: up to 6, more in all at 5 or 6). Each Mainspring stores 200 Tension (big: 400): winding stops when you hold what your Mainsprings store. It also DRIVES the rings that mesh with it, like the Clocktower. Anything that costs Tension is made only where a Mainspring's ring meshes: the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters. Must stay linked to the gear field.
+de Zieht SPANNUNG auf, die zweite Ressource des Uhrwerks: ein wenig von selbst, mehr für jeden Aufzieher, der sie kurbelt (KLEINES Zahnrad: bis zu 3; GROSSES Zahnrad: bis zu 6, insgesamt mehr bei 5 oder 6). Jede Zugfeder speichert 200 Spannung (groß: 400): Das Aufziehen stoppt, wenn du hältst, was deine Zugfedern speichern. Sie TREIBT auch die Kränze an, die in sie greifen, wie der Uhrturm. Alles, was Spannung kostet, entsteht nur, wo der Kranz einer Zugfeder eingreift: die Hemmung, die Uhrwerk-Voliere, das Schwerwerk und ein Leichtwerk für seine Springer und Netzwerfer. Muss mit dem Getriebefeld verbunden bleiben.
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring. Each Mainspring stores 200 Tension (big gear: 400): winding stops when you hold what your Mainsprings store. It pays for the strong things: the Springer, the Swift, the Netter, the Pendulum, the Spring Ballista, the Clock Aviary and the research. Anything that costs Tension is made only at a building whose gear ring meshes with a Mainspring's: the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters.
+de Die zweite Ressource des Uhrwerks, aufgezogen von Aufziehern, die eine Zugfeder kurbeln. Jede Zugfeder speichert 200 Spannung (großes Zahnrad: 400): Das Aufziehen stoppt, wenn du hältst, was deine Zugfedern speichern. Sie bezahlt die starken Dinge: den Springer, den Segler, den Netzwerfer, das Pendel, die Federballiste, die Uhrwerk-Voliere und die Forschung. Alles, was Spannung kostet, entsteht nur in einem Gebäude, dessen Zahnkranz in den einer Zugfeder greift: die Hemmung, die Uhrwerk-Voliere, das Schwerwerk und ein Leichtwerk für seine Springer und Netzwerfer.
+
+> Working: its ring meshes with a Mainspring. Springers and Netters can be made at a Light Works whose ring meshes with a Mainspring, Pendulums and Spring Ballistas at a Heavy Works%s.
+de Arbeitet: Ihr Kranz greift in eine Zugfeder. Springer und Netzwerfer entstehen in einem Leichtwerk, dessen Kranz in eine Zugfeder greift, Pendel und Federballisten in einem Schwerwerk%s.
+
+> A Pendulum needs the heavy torque of the BIG gear: only the Heavy Works runs on it.
+de Ein Pendel braucht das schwere Drehmoment des GROSSEN Zahnrads: Nur das Schwerwerk läuft darauf.
+
+> The %s runs only on its big gear: the heavy torque.
+de %s läuft nur auf seinem großen Zahnrad: das schwere Drehmoment.
+
+> The Heavy Works stands idle: mesh its gear ring with a Mainspring's.
+de Das Schwerwerk steht still: Lass seinen Zahnkranz in den einer Zugfeder greifen.
+
+> The Heavy Works is unlinked: its gear ring must mesh with the gear field.
+de Das Schwerwerk ist nicht verbunden: Sein Zahnkranz muss ins Getriebefeld greifen.
+
+> Too near a Ratchet Turret: each turret's spring draws all the force from the gears in its circle (4 tiles round it), and two turrets' circles may not overlap.
+de Zu nah an einem Ratschenturm: Die Feder jedes Turms zieht alle Kraft aus den Zahnrädern in seinem Kreis (4 Felder um ihn), und die Kreise zweier Türme dürfen sich nicht überschneiden.
+
+> TOO NEAR A TURRET
+de ZU NAH AM TURM
+
+> Big gear only: slow and strong, the heavy torque.
+de Nur großes Zahnrad: langsam und stark, das schwere Drehmoment.
+
+> Big gear: works %d%% slower, reaches farther.
+de Großes Zahnrad: arbeitet %d%% langsamer, reicht weiter.
+
+> Small gear: works %d%% faster.
+de Kleines Zahnrad: arbeitet %d%% schneller.
+
+> Big gear: slow heavy screws, %d every %.1f s: better against armour.
+de Großes Zahnrad: langsame schwere Schrauben, %d alle %.1f s: besser gegen Panzerung.
+
+> Small gear: quick light screws, %d every %.1f s.
+de Kleines Zahnrad: schnelle leichte Schrauben, %d alle %.1f s.
+
+> Big gear: up to %d Winders, %.1f cogs a second at full crew.
+de Großes Zahnrad: bis zu %d Aufzieher, %.1f Zahnräder pro Sekunde bei voller Besatzung.
+
+> Small gear: up to %d Winders, %.1f cogs a second at full crew.
+de Kleines Zahnrad: bis zu %d Aufzieher, %.1f Zahnräder pro Sekunde bei voller Besatzung.
+
+> Big gear: up to %d Winders, stores %d Tension.
+de Großes Zahnrad: bis zu %d Aufzieher, speichert %d Spannung.
+
+> Small gear: up to %d Winders, stores %d Tension.
+de Kleines Zahnrad: bis zu %d Aufzieher, speichert %d Spannung.
+
+> Big gear: turns slow and works heavy and strong; a bigger ring that reaches farther.
+de Großes Zahnrad: dreht langsam und arbeitet schwer und stark; ein größerer Kranz, der weiter reicht.
+
+> Small gear: turns fast and works quick and light; a smaller ring.
+de Kleines Zahnrad: dreht schnell und arbeitet rasch und leicht; ein kleinerer Kranz.
+
+> GEAR VIEW
+de GETRIEBEANSICHT
+
+> Gear view
+de Getriebeansicht
+
+> Shows the whole gear network: the drivers glow gold, every ring is tinted by how well it works (green full speed, lime 90%, yellow 80%, orange 70%, red stopped), each Mainspring's reach is outlined and the turrets' circles are drawn. Key: `
+de Zeigt das ganze Getriebenetz: Die Antriebe leuchten golden, jeder Kranz ist nach seiner Leistung getönt (grün volle Geschwindigkeit, hellgrün 90%, gelb 80%, orange 70%, rot gestoppt), die Reichweite jeder Zugfeder ist umrandet und die Kreise der Türme sind eingezeichnet. Taste: `
+
+> GEAR VIEW: green full speed, lime 90%, yellow 80%, orange 70%, red stopped.
+de GETRIEBEANSICHT: grün volle Geschwindigkeit, hellgrün 90%, gelb 80%, orange 70%, rot gestoppt.
+
+> Gear view off.
+de Getriebeansicht aus.
+
+> CLOCKWORK LAB, the GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh, ring to ring, back to the Clocktower's big ring, or it stops (UNLINKED); an idler cog fills a small gap between two rings. Winders crank the Cog Presses for cogs and the Mainspring for Tension. The Light Works trains the army, the Regulator adds supply, the Ratchet Turret shoots at ground and air (each turret claims a circle of ground: no two may overlap). TIER 2: the ESCAPEMENT must mesh with the Mainspring (every Tension user must, or it shows NEEDS MAINSPRING); it unlocks the SPRINGER, which hops, shoots at ground and air and can JUMP (E, then tap a spot; up a cliff you can see only after HIGH LEAP, researched at the Escapement). THE AIR: the CLOCK AVIARY makes SWIFTS, fast flyers that peck other flyers; once TICKING OWL is researched there, a Swift's MORPH TO OWL turns it into a Ticking Owl that swoops on units and bombs buildings. TIER 3: the HEAVY WORKS (always on its big gear, meshing with a Mainspring) assembles PENDULUMS, which cut every enemy in the arc in front of them, and SPRING BALLISTAS; a NETTER's chain net (from the Light Works) stops one enemy for 4 s and brings a flyer down. Press ` or GEAR VIEW on a card to see the whole gear network. New buildings: the ghost shows its ring turning and LINKS / NO LINK / CLASH. SANDBOX, tab CLOCK, spawns the new units. The enemy never attacks.
+de UHRWERK-LABOR, das GETRIEBEFELD: Jedes Uhrwerk-Gebäude steht auf einem Kranz aus Bodenzahnrädern, der Kranz für Kranz bis zum großen Kranz des Uhrturms eingreifen muss, sonst stoppt es (NICHT VERBUNDEN); ein Zwischenrad füllt eine kleine Lücke zwischen zwei Kränzen. Aufzieher kurbeln die Zahnradpressen für Zahnräder und die Zugfeder für Spannung. Das Leichtwerk bildet die Armee aus, der Regulator erhöht die Versorgung, der Ratschenturm schießt auf Boden und Luft (jeder Turm beansprucht einen Bodenkreis: keine zwei dürfen sich überschneiden). STUFE 2: Die HEMMUNG muss in die Zugfeder greifen (jeder Spannungsverbraucher muss das, sonst zeigt er BRAUCHT ZUGFEDER); sie schaltet den SPRINGER frei, der hüpft, auf Boden und Luft schießt und SPRINGEN kann (E, dann eine Stelle antippen; auf eine Klippe, die du sehen kannst, erst nach HOCHSPRUNG, erforscht in der Hemmung). DIE LUFT: Die UHRWERK-VOLIERE baut SEGLER, schnelle Flieger, die andere Flieger picken; sobald dort TICKENDE EULE erforscht ist, verwandelt ZUR EULE WANDELN einen Segler in eine Tickende Eule, die auf Einheiten herabstößt und Gebäude bombardiert. STUFE 3: Das SCHWERWERK (immer auf seinem großen Zahnrad, in eine Zugfeder greifend) baut PENDEL, die jeden Feind im Bogen vor sich treffen, und FEDERBALLISTEN; das Kettennetz eines NETZWERFERS (aus dem Leichtwerk) stoppt einen Feind 4 s lang und holt einen Flieger herunter. Drücke ` oder GETRIEBEANSICHT auf einer Karte, um das ganze Getriebenetz zu sehen. Neue Gebäude: Der Umriss zeigt seinen Kranz drehend und VERBUNDEN / KEINE VERBINDUNG / KONFLIKT. SANDKASTEN, Reiter UHR, erzeugt die neuen Einheiten. Der Feind greift nie an.
+
+> One tap: you as the Clockwork on an open test map against a computer that never attacks, with plenty of cogs, the gear field on show (the Clocktower with two Cog Presses, a Mainspring, a Light Works, a Regulator and a Ratchet Turret meshing round it, an Escapement meshing with the Mainspring, a Clock Aviary, a Heavy Works, four Clock Soldiers, three Springers, two Pendulums, two Netters, three Swifts and a Ticking Owl) and every new experimental unit and building unlocked. Spawn anything from the SANDBOX panel. For trying the gear field and the experimental Clockwork roster.
+de Ein Fingertipp genügt: du als Uhrwerk auf einer offenen Testkarte gegen einen Computer, der nie angreift, mit reichlich Zahnrädern, das Getriebefeld vorgeführt (der Uhrturm mit zwei Zahnradpressen, einer Zugfeder, einem Leichtwerk, einem Regulator und einem Ratschenturm, die um ihn eingreifen, eine Hemmung, die in die Zugfeder greift, eine Uhrwerk-Voliere, ein Schwerwerk, vier Uhrwerksoldaten, drei Springer, zwei Pendel, zwei Netzwerfer, drei Segler und eine Tickende Eule) und jede neue experimentelle Einheit und jedes Gebäude freigeschaltet. Erzeuge alles im SANDKASTEN-Feld. Zum Ausprobieren des Getriebefelds und der experimentellen Uhrwerk-Truppe.
+
+> The Clockwork's winding machine on cog wheels, big and slow, with no weapon. It keeps the army around it WOUND: every construct near it (the ring on the ground) slowly winds up, so they do not run down off the gear ground, and run-down ones wake again. MEND: with its key arm it mends hurt Clockwork units one at a time, faster than a Winder (it costs cogs, like a repair). SWEEP: standing idle, it rolls to the Clockwork WRECKS near it (yours, and the enemy's against the Clockwork), sweeps them up with its rollers and turns them into COGS for you (30% of the unit's cog price), then rolls back; it keeps away from wrecks with enemies near them. Both are automatic; press them to switch them off. SCATTER COGS: its hopper flings cogs, bolts and springs onto a spot, and enemies on the ground in the litter move 40% slower for 15 s. Made at the Heavy Works (once an Escapement works). Costs Tension.
+de Die Aufziehmaschine des Uhrwerks auf Zahnrädern, groß und langsam, ohne Waffe. Sie hält die Armee um sich AUFGEZOGEN: Jedes Konstrukt in ihrer Nähe (der Kreis am Boden) wird langsam aufgezogen, sodass es abseits des Getriebebodens nicht abläuft, und abgelaufene erwachen wieder. AUSBESSERN: Mit ihrem Schlüsselarm bessert sie verletzte Uhrwerk-Einheiten einzeln aus, schneller als ein Aufzieher (es kostet Zahnräder, wie eine Reparatur). AUFKEHREN: Untätig rollt sie zu den Uhrwerk-WRACKS in ihrer Nähe (deinen und denen des Feindes gegen das Uhrwerk), kehrt sie mit ihren Walzen auf und macht daraus ZAHNRÄDER für dich (30% des Zahnradpreises der Einheit), dann rollt sie zurück; Wracks mit Feinden in der Nähe meidet sie. Beides läuft automatisch; drücke darauf, um es abzuschalten. ZAHNRÄDER STREUEN: Ihr Trichter schleudert Zahnräder, Bolzen und Federn auf eine Stelle, und Feinde am Boden im Schrott bewegen sich 15 s lang 40% langsamer. Gebaut im Schwerwerk (sobald eine Hemmung arbeitet). Kostet Spannung.
+
+> GEAR VIEW (the Clockwork): the ` key (left of 1) shows the whole gear network: the drivers, how well every ring works, each Mainspring's reach and the turret circles. On a phone, tap GEAR VIEW on any Clockwork building's card.
+de GETRIEBEANSICHT (das Uhrwerk): Die Taste ` (links von 1) zeigt das ganze Getriebenetz: die Antriebe, wie gut jeder Kranz arbeitet, die Reichweite jeder Zugfeder und die Turmkreise. Am Handy tippe GETRIEBEANSICHT auf der Karte eines beliebigen Uhrwerk-Gebäudes an.
+

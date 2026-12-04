@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.352", "items": [
+		"New language: German (Deutsch), the whole game: menus, the HUD, help, the campaign, the tutorial and these patch notes. Pick it in the language box in the top-right corner of the main menu (or in Settings).",
+	]},
 	{"v": "0.38.351", "items": [
 		"New language: Simplified Chinese (简体中文), the whole game: menus, the HUD, help, the campaign, the tutorial and these patch notes. The language buttons are now one box in the top-right corner of the main menu (and in Settings): it shows your language's flag; tap it for the list of every language. Chinese text uses the Noto Sans SC font.",
 	]},

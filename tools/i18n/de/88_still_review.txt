@@ -1,0 +1,140 @@
+# German (de) for tools/i18n/88_still_review.txt (glossary: tools/i18n/glossary_de.txt)
+
+> STILLS VIEWER
+de BILDBETRACHTER
+
+> SHOW PICTURE REPORT BUTTON
+de BUTTON FÜR BILDMELDUNG ZEIGEN
+
+> A small flag on the campaign's paintings: report something that looks wrong in the picture in front of you. Your report stays on this device; nothing is sent by itself.
+de Eine kleine Fahne auf den Gemälden der Kampagne: Melde etwas, das im Bild vor dir falsch aussieht. Deine Meldung bleibt auf diesem Gerät; nichts wird von selbst gesendet.
+
+> Report a problem in this picture
+de Ein Problem in diesem Bild melden
+
+> Draw round what looks wrong in this picture, pick what kind of problem it is and write what it should be instead. Nothing is sent by itself: you copy the report and post it yourself.
+de Umrande, was in diesem Bild falsch aussieht, wähle die Art des Problems und schreib, wie es stattdessen sein sollte. Nichts wird von selbst gesendet: Du kopierst die Meldung und postest sie selbst.
+
+> ‹ PREVIOUS
+de ‹ ZURÜCK
+
+> NEXT ›
+de WEITER ›
+
+> DRAW A MARK
+de MARKIERUNG ZEICHNEN
+
+> OVAL
+de OVAL
+
+> LASSO
+de LASSO
+
+> MARKS
+de MARKIERUNGEN
+
+> EXTRA OR MISSING LIMB
+de GLIED ZU VIEL ODER FEHLT
+
+> WRONG HANDS OR FINGERS
+de FALSCHE HÄNDE ODER FINGER
+
+> FACE
+de GESICHT
+
+> EXTRA OR MISSING WEAPON
+de WAFFE ZU VIEL ODER FEHLT
+
+> WRONG UNIFORM OR COLOUR
+de FALSCHE UNIFORM ODER FARBE
+
+> WRONG ERA OR OBJECT
+de FALSCHE EPOCHE ODER OBJEKT
+
+> TEXT OR LETTERING
+de TEXT ODER SCHRIFT
+
+> CREATURE ANATOMY
+de ANATOMIE DER KREATUR
+
+> PERSPECTIVE OR SCALE
+de PERSPEKTIVE ODER MASSSTAB
+
+> WHAT IT SHOULD BE INSTEAD
+de WIE ES SEIN SOLLTE
+
+> For example: two hands on the musket, not three
+de Zum Beispiel: zwei Hände an der Muskete, nicht drei
+
+> What should it be instead?
+de Wie sollte es stattdessen sein?
+
+> DELETE THIS MARK
+de MARKIERUNG LÖSCHEN
+
+> SAVE REPORT
+de MELDUNG SPEICHERN
+
+> OPEN THE DISCORD
+de DISCORD ÖFFNEN
+
+> EXPORT ALL REPORTS
+de ALLE MELDUNGEN EXPORTIEREN
+
+> Keys: B box, O oval, L lasso, M move, F fit, Delete removes the chosen mark, Esc closes.
+de Tasten: B Rahmen, O Oval, L Lasso, M bewegen, F einpassen, Entf löscht die gewählte Markierung, Esc schließt.
+
+> Nothing marked: nothing kept.
+de Nichts markiert: nichts behalten.
+
+> Saved: %s
+de Gespeichert: %s
+
+> Thank you! Your report is kept on this device. Press COPY REPORT, then post it on our Discord with the saved picture.
+de Danke! Deine Meldung bleibt auf diesem Gerät. Drücke MELDUNG KOPIEREN und poste sie dann mit dem gespeicherten Bild auf unserem Discord.
+
+> The report is copied: paste it where you like.
+de Die Meldung ist kopiert: Füge sie ein, wo du willst.
+
+> Thank you! Paste the report on our Discord with the saved picture.
+de Danke! Füge die Meldung mit dem gespeicherten Bild auf unserem Discord ein.
+
+> %d reports exported to %s (the text of them all is copied too).
+de %d Meldungen nach %s exportiert (der Text aller ist auch kopiert).
+
+> No marks yet: pick BOX, OVAL or LASSO and draw round a problem on the picture.
+de Noch keine Markierungen: Wähle RAHMEN, OVAL oder LASSO und umrande ein Problem im Bild.
+
+> MARK %d
+de MARKIERUNG %d
+
+> REVIEWED ✓
+de GEPRÜFT ✓
+
+> MARK AS REVIEWED
+de ALS GEPRÜFT MARKIEREN
+
+> This picture is not in the game.
+de Dieses Bild ist nicht im Spiel.
+
+> The stills viewer is switched off in this build.
+de Der Bildbetrachter ist in diesem Build abgeschaltet.
+
+> EXPORT ALL
+de ALLE EXPORTIEREN
+
+> For the designer only (removed at release). Open a still to mark what the painter got wrong: draw round it, pick the kind of problem and write what you want instead. EXPORT ALL gathers every report for Claude.
+de Nur für den Designer (wird zur Veröffentlichung entfernt). Öffne ein Bild, um zu markieren, was der Maler falsch gemacht hat: Umrande es, wähle die Art des Problems und schreib, was du stattdessen willst. ALLE EXPORTIEREN sammelt jede Meldung für Claude.
+
+> UNMARKED
+de UNMARKIERT
+
+> REVIEWED
+de GEPRÜFT
+
+> %d stills · %d marked · %d reviewed
+de %d Bilder · %d markiert · %d geprüft
+
+> No still fits this filter.
+de Kein Bild passt zu diesem Filter.
+

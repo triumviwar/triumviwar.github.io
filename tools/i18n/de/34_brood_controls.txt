@@ -1,0 +1,41 @@
+# German (de) for tools/i18n/34_brood_controls.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Where what comes out goes: the Mother's warriors (also those hatching in a Sire's nest: her rally comes first), an egg's own hatchling. A right-click does the same; it never uproots. The Mother's right-clicks take turns: the first sets her grubs' rally (WORKERS), the next her warriors' (RALLY), and so on; the button the next right-click sets is shown pressed.
+de Wohin das Hervorgebrachte geht: die Krieger der Mutter (auch die im Nest eines Vaters schlüpfenden: ihr Sammelpunkt geht vor), der eigene Schlüpfling eines Eis. Ein Rechtsklick tut dasselbe; er entwurzelt nie. Die Rechtsklicks der Mutter wechseln sich ab: Der erste setzt den Sammelpunkt ihrer Larven (ARBEITER), der nächste den ihrer Krieger (SAMMELN) und so weiter; der Knopf, den der nächste Rechtsklick setzt, wird gedrückt angezeigt.
+
+> Workers rally
+de Sammelpunkt Arbeiter
+
+> Where her new grubs go (drawn gold): on a Rootmaw or a food pile they start gathering there. Her right-clicks take turns: the first sets this one, the next her warriors' rally (green), and so on; the button the next right-click sets is shown pressed. Without it, a new grub finds work by itself.
+de Wohin ihre neuen Larven gehen (golden gezeichnet): Auf einem Wurzelschlund oder Nahrungshaufen fangen sie dort an zu sammeln. Ihre Rechtsklicks wechseln sich ab: Der erste setzt diesen, der nächste den Sammelpunkt ihrer Krieger (grün) und so weiter; der Knopf, den der nächste Rechtsklick setzt, wird gedrückt angezeigt. Ohne ihn sucht sich eine neue Larve selbst Arbeit.
+
+> Tap where her new grubs go to work.
+de Tippe dorthin, wo ihre neuen Larven arbeiten sollen.
+
+> Ground
+de Boden
+
+> Automatic harvest on: an idle grub goes by itself to any body your side can see, harvests it, then goes back to work.
+de Automatische Ernte an: Eine untätige Larve geht von selbst zu jedem Körper, den deine Seite sieht, erntet ihn und geht dann zurück an die Arbeit.
+
+> Automatic harvest off.
+de Automatische Ernte aus.
+
+> A click (or its key) matures ONE of them; Ctrl+click (Ctrl+its key), a right-click or a long press matures ALL that can.
+de Ein Klick (oder seine Taste) lässt EINE von ihnen reifen; Ctrl+Klick (Ctrl+Taste), ein Rechtsklick oder langes Drücken lässt ALLE reifen, die können.
+
+> %d food in the ground
+de %d Nahrung im Boden
+
+> The research queue is full.
+de Die Forschungswarteschlange ist voll.
+
+> Not enough energy: MIASMA needs %d (it fills over time, faster on swamp).
+de Nicht genug Energie: MIASMA braucht %d (sie füllt sich mit der Zeit, auf Sumpf schneller).
+
+> Not enough energy: MIASMA needs %d.
+de Nicht genug Energie: MIASMA braucht %d.
+
+> 60 energy: a green cloud on a spot for 8 s. The Brood inside heal up to 30% of their health (7 a second; clouds don't stack).
+de 60 Energie: eine grüne Wolke an einer Stelle für 8 s. Die Brut darin heilt bis zu 30 % ihrer Lebenspunkte (7 pro Sekunde; Wolken stapeln sich nicht).
+

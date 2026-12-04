@@ -1,0 +1,449 @@
+# German (de) for tools/i18n/campaign/d05_aldeia.txt (glossary: tools/i18n/glossary_de.txt)
+
+> The church of São Rafael
+de Die Kirche von São Rafael
+
+> The granary
+de Der Kornspeicher
+
+> A house of the mission
+de Ein Haus der Mission
+
+> The mission's fields
+de Die Felder der Mission
+
+> A house of Santa Luzia
+de Ein Haus von Santa Luzia
+
+> The chapel of Santa Luzia
+de Die Kapelle von Santa Luzia
+
+> The river fort's barracks
+de Die Kaserne des Flussforts
+
+> The river fort's horse breeder
+de Die Pferdezucht des Flussforts
+
+> The river fort's palisade
+de Die Palisade des Flussforts
+
+> The church of São Rafael must stand until the people leave it.
+de Die Kirche von São Rafael muss stehen, bis die Leute sie verlassen.
+
+> THE FIRST NIGHT: the people in the three fields can't hear the bell. Send a soldier or Father Tomasz to each field: its people run for the church when one of yours reaches them. In the churchyard: {sheltered} of {field_n}.
+de DIE ERSTE NACHT: Die Leute auf den drei Feldern hören die Glocke nicht. Schick einen Soldaten oder Pater Tomasz zu jedem Feld: Seine Leute laufen zur Kirche, sobald einer von deinen sie erreicht. Auf dem Kirchhof: {sheltered} von {field_n}.
+
+> Fetch the people from the three fields: {sheltered} of {field_n} at the church.
+de Hol die Leute von den drei Feldern: {sheltered} von {field_n} bei der Kirche.
+
+> Dawn in {clock:night}.
+de Morgengrauen in {clock:night}.
+
+> THE HAMLET: ride out along the causeway (west) to Santa Luzia. Drive the Raptors off: its people come out of the chapel and follow your men back to the church ({hamlet_in} of {hamlet_n}).
+de DER WEILER: Reite über den Damm (Westen) nach Santa Luzia. Vertreib die Raptoren: Die Leute kommen aus der Kapelle und folgen deinen Männern zurück zur Kirche ({hamlet_in} von {hamlet_n}).
+
+> Santa Luzia (west, the causeway): drive the pack off, bring its people back ({hamlet_in} of {hamlet_n}).
+de Santa Luzia (Westen, der Damm): Vertreib das Rudel, bring die Leute zurück ({hamlet_in} von {hamlet_n}).
+
+> The chapel at Santa Luzia holds for {clock:hamlet}.
+de Die Kapelle von Santa Luzia hält noch {clock:hamlet}.
+
+> Drill the CAVALRY CHARGE at the river fort's Horse Breeder (far down the trail: select it on the map). A Horseman's first blow after a gallop then hits more than twice as hard on light creatures.
+de Übe die KAVALLERIEATTACKE an der Pferdezucht des Flussforts (weit unten am Pfad: wähle sie auf der Karte). Der erste Hieb eines Reiters nach einem Galopp trifft leichte Kreaturen dann mehr als doppelt so hart.
+
+> Shoot down the flyers over the village: where they circle, the pack follows ({hatch_left} left).
+de Schieß die Flieger über dem Dorf ab: Wo sie kreisen, folgt das Rudel ({hatch_left} übrig).
+
+> THE ROAD TO THE FORT: the people follow Father Tomasz. Walk him down the trail to the river fort and keep the column covered: at the fort {at_fort} of {people_n}. The flood on both sides is the creatures' road, not yours.
+de DER WEG ZUM FORT: Die Leute folgen Pater Tomasz. Führ ihn den Pfad hinunter zum Flussfort und deck die Kolonne: im Fort {at_fort} von {people_n}. Die Flut zu beiden Seiten ist der Weg der Kreaturen, nicht deiner.
+
+> The people follow Tomasz: walk him to the river fort. At the fort {at_fort} of {people_n}.
+de Die Leute folgen Tomasz: Führ ihn zum Flussfort. Im Fort {at_fort} von {people_n}.
+
+> The fort shuts its gate at dusk: {clock:column}.
+de Das Fort schließt sein Tor in der Dämmerung: {clock:column}.
+
+> A forward Mother has rooted on the mud bank in the north flood. While she lives every wave is bigger. Kill her if you can spare the men.
+de Eine vorgeschobene Mutter hat auf der Schlammbank in der Nordflut Wurzeln geschlagen. Solange sie lebt, ist jede Welle größer. Töte sie, wenn du die Männer entbehren kannst.
+
+> Your Mother must live.
+de Deine Mutter muss leben.
+
+> THE RAID: break the church of São Rafael, or catch more than half of the people before they reach the river fort: caught {dead_p} of {people_n} (more than {half} wins). Lay eggs on your Mother's card; the granary feeds whoever holds it.
+de DER ÜBERFALL: Zerstör die Kirche von São Rafael oder fang mehr als die Hälfte der Leute, bevor sie das Flussfort erreichen: gefangen {dead_p} von {people_n} (mehr als {half} gewinnt). Leg Eier über die Befehlskarte deiner Mutter; der Speicher nährt, wer ihn hält.
+
+> Break the church, or catch more than {half} of {people_n} people ({dead_p} now).
+de Zerstör die Kirche oder fang mehr als {half} von {people_n} Leuten (jetzt {dead_p}).
+
+> The Tapajós, the wet season 2776. The swarm comes out of the flooded forest at Father Tomasz's mission village. Bring the people to the river fort.
+de Der Tapajós, Regenzeit 2776. Der Schwarm kommt aus dem überfluteten Wald beim Missionsdorf von Pater Tomasz. Bring die Leute zum Flussfort.
+
+> The Mission
+de Die Mission
+
+> Father Tomasz, Brother Tiago and the mission's militia at São Rafael; the river fort down the trail.
+de Pater Tomasz, Bruder Tiago und die Miliz der Mission in São Rafael; das Flussfort weiter unten am Pfad.
+
+> The Swarm
+de Der Schwarm
+
+> The creatures out of the flooded forest: a forward Mother, her Sires, Raptors and flyers.
+de Die Kreaturen aus dem überfluteten Wald: eine vorgeschobene Mutter, ihre Väter, Raptoren und Flieger.
+
+> Brother Tiago
+de Bruder Tiago
+
+> Captain Sobral
+de Hauptmann Sobral
+
+> The Flood
+de Die Flut
+
+> After Minas, Tomasz asked for the hardest place in Brazil. They sent him up the Tapajós.
+de Nach Minas bat Tomasz um den schwersten Ort in Brasilien. Man schickte ihn den Tapajós hinauf.
+
+> In the wet season of 2776 he met the swarm, before any of us in Rome knew what it was.
+de In der Regenzeit 2776 traf er auf den Schwarm, bevor irgendeiner von uns in Rom wusste, was er war.
+
+> São Rafael. Thirty families, a church of timber, fields on the dry ground above the flood.
+de São Rafael. Dreißig Familien, eine Kirche aus Holz, Felder auf dem trockenen Land über der Flut.
+
+> Brother Tiago taught the catechism in his own tongue. I taught it in Portuguese, and the children laughed at my accent.
+de Bruder Tiago lehrte den Katechismus in seiner eigenen Sprache. Ich lehrte ihn auf Portugiesisch, und die Kinder lachten über meinen Akzent.
+
+> Word of Rome had come up the river before me. They trusted me before I had earned it.
+de Die Kunde aus Rom war vor mir den Fluss hinaufgekommen. Sie vertrauten mir, bevor ich es mir verdient hatte.
+
+> I had left Minas uneasy. I thought the frontier would be quieter.
+de Ich hatte Minas unruhig verlassen. Ich dachte, an der Grenze wäre es ruhiger.
+
+> Ramos was somewhere in the south by then. I prayed for him on the boat.
+de Ramos war damals irgendwo im Süden. Ich betete auf dem Boot für ihn.
+
+> That year the river came up into the forest and did not go down.
+de In jenem Jahr stieg der Fluss in den Wald und fiel nicht wieder.
+
+> Tomasz tells that night as a priest. Here it is from the flooded forest, where nobody was keeping count.
+de Tomasz erzählt jene Nacht als Priester. Hier ist sie aus dem überfluteten Wald, wo niemand mitzählte.
+
+> The wet season. The forest stands in the river. The pack is hungry, and the village smells of grain and smoke.
+de Die Regenzeit. Der Wald steht im Fluss. Das Rudel ist hungrig, und das Dorf riecht nach Getreide und Rauch.
+
+> Tiago, the bell! Ring it!
+de Tiago, die Glocke! Läute sie!
+
+> They are out in the fields, Father. In this rain they will not hear it.
+de Sie sind draußen auf den Feldern, Pater. Bei diesem Regen hören sie sie nicht.
+
+> The people in the three fields can't hear the bell. Send a soldier or Father Tomasz to each field: its people run for the church when one of yours reaches them.
+de Die Leute auf den drei Feldern hören die Glocke nicht. Schick einen Soldaten oder Pater Tomasz zu jedem Feld: Seine Leute laufen zur Kirche, sobald einer von deinen sie erreicht.
+
+> Your men wade the flooded forest at half pace. The creatures go through it as fast as on dry ground. Keep to the dry paths.
+de Deine Männer waten nur mit halbem Tempo durch den überfluteten Wald. Die Kreaturen kommen dort so schnell voran wie auf trockenem Boden. Bleib auf den trockenen Wegen.
+
+> To the church! All of you! Leave the baskets!
+de Zur Kirche! Alle! Lasst die Körbe liegen!
+
+> Something comes out of the flood at the west field. Raptors.
+de Etwas kommt beim Westfeld aus der Flut. Raptoren.
+
+> Those are not jaguars, Father.
+de Das sind keine Jaguare, Pater.
+
+> More come out of the flood at the north field.
+de Beim Nordfeld kommen noch mehr aus der Flut.
+
+> And at the river field, by the landing.
+de Und beim Flussfeld, an der Anlegestelle.
+
+> Everyone from the fields is in the churchyard, Father. The children too.
+de Alle von den Feldern sind auf dem Kirchhof, Pater. Die Kinder auch.
+
+> They come up the bluff for the churchyard. Hold the line on the bluff.
+de Sie kommen die Böschung herauf zum Kirchhof. Haltet die Linie auf der Böschung.
+
+> Kneel, all of you, and stay down. Let the men shoot over you.
+de Kniet nieder, alle, und bleibt unten. Lasst die Männer über euch hinwegschießen.
+
+> Dawn. I have never been so glad of a grey sky.
+de Morgengrauen. Noch nie war ich so froh über einen grauen Himmel.
+
+> Dawn. Whoever was still out in the fields runs in now, if they can.
+de Morgengrauen. Wer noch draußen auf den Feldern war, rennt jetzt herein, wenn er kann.
+
+> Horses on the trail from the south: the relief from the river fort.
+de Pferde auf dem Pfad von Süden: die Verstärkung aus dem Flussfort.
+
+> Captain Sobral, of the river fort. Your canoe reached us yesterday. We rode all night.
+de Hauptmann Sobral, vom Flussfort. Euer Kanu hat uns gestern erreicht. Wir sind die ganze Nacht geritten.
+
+> The Governor's purse is thin since Minas. I could bring only a few.
+de Die Kasse des Gouverneurs ist seit Minas knapp. Ich konnte nur wenige mitbringen.
+
+> Santa Luzia. The hamlet on the causeway. Nobody came in from there.
+de Santa Luzia. Der Weiler auf dem Damm. Von dort ist niemand gekommen.
+
+> My sister's family is there. They will have gone into the chapel.
+de Die Familie meiner Schwester ist dort. Sie werden in die Kapelle gegangen sein.
+
+> Ride out along the causeway (west) to Santa Luzia. Drive the Raptors off, and its people come out and follow your men back.
+de Reite über den Damm (Westen) nach Santa Luzia. Vertreib die Raptoren, dann kommen die Leute heraus und folgen deinen Männern zurück.
+
+> My horsemen are drilled for the charge, if the fort gives them the time. A charge breaks the small ones like reeds.
+de Meine Reiter sind für die Attacke gedrillt, wenn das Fort ihnen die Zeit gibt. Eine Attacke bricht die Kleinen wie Schilf.
+
+> Select the river fort's Horse Breeder (down the trail) and press CHARGE: the drill needs nobody there.
+de Wähle die Pferdezucht des Flussforts (unten am Pfad) und drück ATTACKE: Für den Drill muss niemand dort sein.
+
+> The Charge is drilled. Gallop your Horsemen into the light ones.
+de Die Attacke ist gedrillt. Lass deine Reiter in die leichten galoppieren.
+
+> Small flyers circle over the village. Where they circle, the pack follows.
+de Kleine Flieger kreisen über dem Dorf. Wo sie kreisen, folgt das Rudel.
+
+> Shoot those birds down! They are not birds.
+de Schießt diese Vögel ab! Das sind keine Vögel.
+
+> The flyers are down. The pack comes on blind.
+de Die Flieger sind unten. Das Rudel kommt blind.
+
+> The people of Santa Luzia come out of the chapel. They follow your men back along the causeway.
+de Die Leute von Santa Luzia kommen aus der Kapelle. Sie folgen deinen Männern zurück über den Damm.
+
+> They hid in the chapel all night. They prayed the whole time, my sister says.
+de Sie haben sich die ganze Nacht in der Kapelle versteckt. Sie haben die ganze Zeit gebetet, sagt meine Schwester.
+
+> The flyers still circle over you: more of the pack comes at the causeway out of the flood.
+de Die Flieger kreisen noch über euch: Mehr vom Rudel kommt am Damm aus der Flut.
+
+> A few come up at the village while your riders are away.
+de Ein paar kommen zum Dorf herauf, während deine Reiter fort sind.
+
+> The chapel at Santa Luzia is broken. Nobody comes out.
+de Die Kapelle von Santa Luzia ist zerstört. Niemand kommt heraus.
+
+> They are in, Father. All we could find.
+de Sie sind drin, Pater. Alle, die wir finden konnten.
+
+> In the north flood a big one has rooted on the mud bank: a forward Mother. While she lives, every wave is bigger than the last.
+de In der Nordflut hat ein großes auf der Schlammbank Wurzeln geschlagen: eine vorgeschobene Mutter. Solange sie lebt, ist jede Welle größer als die letzte.
+
+> And that Sire beside her. My men call him the Lindqvist Sire. They say he came out of the doctor's cages.
+de Und der Vater neben ihr. Meine Männer nennen ihn den Lindqvist-Vater. Sie sagen, er stamme aus den Käfigen des Doktors.
+
+> We cannot hold this, Father. Not with these men. The fort can.
+de Wir können das nicht halten, Pater. Nicht mit diesen Männern. Das Fort kann es.
+
+> Then we go. Everyone. The old ones in the middle.
+de Dann gehen wir. Alle. Die Alten in der Mitte.
+
+> The people follow Father Tomasz. Walk him down the trail to the river fort, and keep the column covered.
+de Die Leute folgen Pater Tomasz. Führ ihn den Pfad hinunter zum Flussfort und deck die Kolonne.
+
+> Burn the fields and the granary, Father. Leave them nothing to eat.
+de Verbrennt die Felder und den Speicher, Pater. Lasst ihnen nichts zu fressen.
+
+> That is the people's bread for the winter.
+de Das ist das Brot der Leute für den Winter.
+
+> They ask you to choose, Father. They will do what you say.
+de Sie bitten Euch zu entscheiden, Pater. Sie tun, was Ihr sagt.
+
+> Captain Sobral would burn the fields and the granary so the swarm finds nothing to eat. They are the people's bread for the winter.
+de Hauptmann Sobral würde die Felder und den Speicher verbrennen, damit der Schwarm nichts zu fressen findet. Sie sind das Brot der Leute für den Winter.
+
+> God forgive me. Burn them.
+de Gott vergebe mir. Verbrennt sie.
+
+> No. It is their bread. We will hold them off with powder.
+de Nein. Es ist ihr Brot. Wir halten sie mit Pulver auf.
+
+> The fields and the granary burn behind the column.
+de Die Felder und der Speicher brennen hinter der Kolonne.
+
+> Behind the column the swarm comes up into the fields and feeds. Its waves come bigger.
+de Hinter der Kolonne kommt der Schwarm auf die Felder und frisst. Seine Wellen werden größer.
+
+> They come out of the flood at the column.
+de Sie kommen bei der Kolonne aus der Flut.
+
+> The big one in the flood is down! They come slower now.
+de Das große in der Flut ist tot! Jetzt kommen sie langsamer.
+
+> The first of the people reach the river fort.
+de Die ersten Leute erreichen das Flussfort.
+
+> I am hit. Keep them walking, Tiago.
+de Ich bin getroffen. Halt sie in Bewegung, Tiago.
+
+> Stay close to me. Do not look into the water.
+de Bleibt dicht bei mir. Schaut nicht ins Wasser.
+
+> Dusk. The river fort shuts its gate. Whoever is still on the trail is left to the flood.
+de Dämmerung. Das Flussfort schließt sein Tor. Wer noch auf dem Pfad ist, bleibt der Flut überlassen.
+
+> The church of São Rafael falls with the people in its yard.
+de Die Kirche von São Rafael fällt mit den Leuten in ihrem Hof.
+
+> Nobody of São Rafael is left alive.
+de Niemand aus São Rafael ist mehr am Leben.
+
+> Your Mother is rooted on the mud bank. Lay eggs on her card: Raptors by the Tyrant Sire, flyers by the Storm Sire.
+de Deine Mutter ist auf der Schlammbank verwurzelt. Leg Eier über ihre Befehlskarte: Raptoren durch den Tyrannenvater, Flieger durch den Sturmvater.
+
+> The flood is your road: your creatures cross it at full pace, the men wade it slowly. The granary feeds whoever stands round it.
+de Die Flut ist dein Weg: Deine Kreaturen durchqueren sie mit vollem Tempo, die Männer waten langsam. Der Speicher nährt, wer um ihn herum steht.
+
+> Horses on the trail from the south: the men from the river fort.
+de Pferde auf dem Pfad von Süden: die Männer aus dem Flussfort.
+
+> The people leave the bluff and go down the trail in a long line.
+de Die Leute verlassen die Böschung und ziehen in einer langen Reihe den Pfad hinunter.
+
+> The column breaks in the flood. Nobody counts what is left.
+de Die Kolonne zerbricht in der Flut. Niemand zählt, was übrig ist.
+
+> The fort's gate shuts on the last of them.
+de Das Tor des Forts schließt sich hinter den Letzten.
+
+> The Mother is dead. The pack scatters into the flood.
+de Die Mutter ist tot. Das Rudel zerstreut sich in die Flut.
+
+> We came through the fort's gate at dusk, and I counted them.
+de Wir kamen in der Dämmerung durch das Tor des Forts, und ich zählte sie.
+
+> Most of them were there. I counted twice to be sure.
+de Die meisten waren da. Ich zählte zweimal, um sicher zu sein.
+
+> Some of them were there. I named the others that night, on my knees.
+de Einige waren da. Die Namen der anderen sprach ich in jener Nacht auf Knien.
+
+> Few of them were there. I have their names still.
+de Wenige waren da. Ihre Namen habe ich noch.
+
+> Behind us the smoke of the fields stood over the forest all night.
+de Hinter uns stand der Rauch der Felder die ganze Nacht über dem Wald.
+
+> Behind us the fields stood green in the rain. The swarm fed on them all season.
+de Hinter uns standen die Felder grün im Regen. Der Schwarm fraß die ganze Saison davon.
+
+> A priest, a catechist and a handful of dragoons brought a village through the flood.
+de Ein Priester, ein Katechet und eine Handvoll Dragoner brachten ein Dorf durch die Flut.
+
+> He would not burn the poor's bread. My soldiers paid for that bread on the Tapajós for years. I would have done the same.
+de Er wollte das Brot der Armen nicht verbrennen. Meine Soldaten haben am Tapajós jahrelang für dieses Brot bezahlt. Ich hätte dasselbe getan.
+
+> He burned the poor's bread to starve the swarm. He has confessed it every year since. It was a hard thing, and he chose it.
+de Er verbrannte das Brot der Armen, um den Schwarm auszuhungern. Er hat es seither jedes Jahr gebeichtet. Es war eine harte Sache, und er hat sie gewählt.
+
+> That is not how it went. Tomasz brought them to the fort. Hear it again from him.
+de So ist es nicht gewesen. Tomasz brachte sie zum Fort. Hör es noch einmal von ihm.
+
+> Rome, the present. The King tells it.
+de Rom, die Gegenwart. Der König erzählt.
+
+> São Rafael, on the Tapajós, the wet season 2776.
+de São Rafael, am Tapajós, Regenzeit 2776.
+
+> The bell in the night.
+de Die Glocke in der Nacht.
+
+> The relief from the river fort.
+de Die Verstärkung aus dem Flussfort.
+
+> The fields at dusk.
+de Die Felder in der Dämmerung.
+
+> The Tapajós, the wet season 2776. You are Tomasz's mission village of São Rafael: Father Tomasz, Brother Tiago and the mission's militia.
+de Der Tapajós, Regenzeit 2776. Du bist das Missionsdorf São Rafael von Tomasz: Pater Tomasz, Bruder Tiago und die Miliz der Mission.
+
+> Something hunts in the flooded forest round the village. First bring the people in from the fields to the church; then the relief rides up from the river fort, and the hamlet of Santa Luzia must be fetched.
+de Etwas jagt im überfluteten Wald rund um das Dorf. Bring zuerst die Leute von den Feldern zur Kirche; dann reitet die Verstärkung vom Flussfort herauf, und der Weiler Santa Luzia muss geholt werden.
+
+> Then lead everyone down the trail to the river fort. Men wade the flood slowly; the creatures do not.
+de Dann führ alle den Pfad hinunter zum Flussfort. Männer waten langsam durch die Flut; die Kreaturen nicht.
+
+> The Tapajós, the wet season 2776. You are the swarm in the flooded forest: a forward Mother rooted on a mud bank, her two Sires and a pack.
+de Der Tapajós, Regenzeit 2776. Du bist der Schwarm im überfluteten Wald: eine vorgeschobene Mutter, verwurzelt auf einer Schlammbank, ihre zwei Väter und ein Rudel.
+
+> The village on the bluff has grain and people. Break its church, or catch more than half of its people before they reach the river fort down the trail.
+de Das Dorf auf der Böschung hat Getreide und Leute. Zerstör seine Kirche oder fang mehr als die Hälfte seiner Leute, bevor sie das Flussfort unten am Pfad erreichen.
+
+> The River Fort
+de Das Flussfort
+
+> {at_fort} of the {people_n} people of São Rafael reached the river fort.
+de {at_fort} der {people_n} Leute von São Rafael erreichten das Flussfort.
+
+> The fields and the granary were burned behind them.
+de Die Felder und der Speicher wurden hinter ihnen verbrannt.
+
+> The fields were left standing for their return. The swarm fed on them.
+de Die Felder blieben für ihre Rückkehr stehen. Der Schwarm fraß davon.
+
+> The forward Mother on the mud bank was killed.
+de Die vorgeschobene Mutter auf der Schlammbank wurde getötet.
+
+> Of the {people_n} people of São Rafael, {dead_p} never reached the fort.
+de Von den {people_n} Leuten von São Rafael erreichten {dead_p} das Fort nie.
+
+> THE FIELDS
+de DIE FELDER
+
+> BURN THEM
+de VERBRENNEN
+
+> The swarm finds nothing to eat here: its waves come no bigger. The people come home to ashes.
+de Der Schwarm findet hier nichts zu fressen: Seine Wellen werden nicht größer. Die Leute kehren zu Asche heim.
+
+> LEAVE THEM
+de STEHEN LASSEN
+
+> The people's bread for their return. The swarm will feed on it: its waves come bigger.
+de Das Brot der Leute für ihre Rückkehr. Der Schwarm wird davon fressen: Seine Wellen werden größer.
+
+> NEW: THE DRAGOON. A Musketeer on a horse: he rides fast down the trails and fires on foot. The relief brings four; the river fort's Barracks trains more beside its Horse Breeder.
+de NEU: DER DRAGONER. Ein Musketier zu Pferd: Er reitet schnell die Pfade hinunter und schießt zu Fuß. Die Verstärkung bringt vier; die Kaserne des Flussforts neben seiner Pferdezucht bildet mehr aus.
+
+> NEW: THE CAVALRY CHARGE. Drill it at a Horse Breeder: a Horseman's first blow after a gallop hits more than twice as hard on light creatures, and throws them back.
+de NEU: DIE KAVALLERIEATTACKE. Übe sie an einer Pferdezucht: Der erste Hieb eines Reiters nach einem Galopp trifft leichte Kreaturen mehr als doppelt so hart und wirft sie zurück.
+
+> The forward Mother
+de Die vorgeschobene Mutter
+
+> Father Tomasz at his mission of São Rafael on the Tapajós.
+de Pater Tomasz in seiner Mission São Rafael am Tapajós.
+
+> The catechist of São Rafael, a son of the village: he teaches in his own tongue.
+de Der Katechet von São Rafael, ein Sohn des Dorfes: Er lehrt in seiner eigenen Sprache.
+
+> A militiaman of the mission, armed by the Crown in 2773.
+de Ein Milizionär der Mission, 2773 von der Krone bewaffnet.
+
+> A villager of São Rafael.
+de Ein Dorfbewohner von São Rafael.
+
+> Captain Duarte Sobral, commanding the river fort on the Tapajós.
+de Hauptmann Duarte Sobral, Kommandant des Flussforts am Tapajós.
+
+> A Brood Mother rooted on a mud bank in the flooded forest.
+de Eine Brutmutter, verwurzelt auf einer Schlammbank im überfluteten Wald.
+
+> Not in the flooded forest: nothing stands in the várzea's water.
+de Nicht im überfluteten Wald: Im Wasser der Várzea steht nichts.
+
+> Tomasz wrote from the river fort. He brought them out of São Rafael, and asked me for nothing but a priest for the fort.
+de Tomasz schrieb aus dem Flussfort. Er brachte sie aus São Rafael heraus und bat mich um nichts als einen Priester für das Fort.
+
+> He left the fields standing. My soldiers paid for that bread for years. I would have done the same.
+de Er ließ die Felder stehen. Meine Soldaten haben jahrelang für dieses Brot bezahlt. Ich hätte dasselbe getan.
+
+> He burned the fields behind them. He confesses it every year. It was hard, and it was his to choose.
+de Er verbrannte die Felder hinter ihnen. Er beichtet es jedes Jahr. Es war hart, und die Wahl lag bei ihm.
+
+> On the Tapajós I learnt that the swarm does not hate anyone. It eats. That is worse.
+de Am Tapajós lernte ich, dass der Schwarm niemanden hasst. Er frisst. Das ist schlimmer.
+
+> Tiago still writes to me from the fort. He says the children have stopped looking into the water.
+de Tiago schreibt mir noch immer aus dem Fort. Er sagt, die Kinder schauen nicht mehr ins Wasser.
+

@@ -1,0 +1,161 @@
+# German (de) for tools/i18n/92_ww_online.txt (glossary: tools/i18n/glossary_de.txt)
+
+> WORLD WAR ONLINE
+de WELTKRIEG ONLINE
+
+> Play one world war with friends on other devices, each of you a side. One of you hosts: the war is kept on the host's device and goes on when you meet again. The others join with the room's code. Turns go one side after another; you watch the others' marches on your own map.
+de Spiele einen Weltkrieg mit Freunden auf anderen Geräten, jeder von euch eine Seite. Einer von euch hostet: Der Krieg wird auf dem Gerät des Gastgebers gespeichert und geht weiter, wenn ihr euch wieder trefft. Die anderen treten mit dem Code des Raums bei. Die Züge gehen eine Seite nach der anderen; die Märsche der anderen siehst du auf deiner eigenen Karte.
+
+> Your name (your friends see it)
+de Dein Name (deine Freunde sehen ihn)
+
+> HOST A WAR
+de KRIEG HOSTEN
+
+> A PERSON
+de EIN MENSCH
+
+> a person
+de ein Mensch
+
+> YOUR SIDE
+de DEINE SEITE
+
+> A PERSON is a friend's side (or yours): two or three people. The others are computers, played on the host's device.
+de EIN MENSCH ist die Seite eines Freundes (oder deine): zwei oder drei Menschen. Die anderen sind Computer, gespielt auf dem Gerät des Gastgebers.
+
+> HOST THIS WAR
+de DIESEN KRIEG HOSTEN
+
+> An online war needs at least two people: make a second side A PERSON.
+de Ein Online-Krieg braucht mindestens zwei Menschen: Mache eine zweite Seite zu EIN MENSCH.
+
+> JOIN A FRIEND'S WAR
+de KRIEG EINES FREUNDES BEITRETEN
+
+> Type the code your friend gave you.
+de Gib den Code ein, den dein Freund dir gegeben hat.
+
+> YOUR ONLINE WARS (you host them)
+de DEINE ONLINE-KRIEGE (du hostest sie)
+
+> HOST AGAIN
+de ERNEUT HOSTEN
+
+> THE WAR'S ROOM
+de DER RAUM DES KRIEGES
+
+> ROOM CODE: %s
+de RAUMCODE: %s
+
+> A war hosted before: %s, season %d. Each friend sits at their old side by their name.
+de Ein früher gehosteter Krieg: %s, Saison %d. Jeder Freund sitzt per Namen wieder an seiner alten Seite.
+
+> a friend
+de ein Freund
+
+> %s (not here yet)
+de %s (noch nicht da)
+
+> waiting for a player
+de wartet auf einen Spieler
+
+> TAKE THIS SIDE
+de DIESE SEITE NEHMEN
+
+> GO ON WITH THE WAR
+de KRIEG FORTSETZEN
+
+> Waiting for every person's side to have its player. Tell your friends the code.
+de Warte, bis jede Menschen-Seite ihren Spieler hat. Sag deinen Freunden den Code.
+
+> Not everyone is back yet. You may go on: an absent friend's side waits for them on its turn.
+de Noch sind nicht alle zurück. Du kannst weitermachen: Die Seite eines abwesenden Freundes wartet in ihrem Zug auf ihn.
+
+> The host starts the war. Keep this page open.
+de Der Gastgeber startet den Krieg. Lass diese Seite offen.
+
+> Every person's side needs its player first.
+de Jede Menschen-Seite braucht erst ihren Spieler.
+
+> Opening the room...
+de Raum wird geöffnet...
+
+> Joining the room...
+de Raum wird betreten...
+
+> Room %s is open. Tell your friends the code.
+de Raum %s ist offen. Sag deinen Freunden den Code.
+
+> %s left the room.
+de %s hat den Raum verlassen.
+
+> %s joined.
+de %s ist beigetreten.
+
+> In the room. The host starts the war.
+de Im Raum. Der Gastgeber startet den Krieg.
+
+> In the room. Pick a free side.
+de Im Raum. Wähle eine freie Seite.
+
+> That side is taken.
+de Diese Seite ist vergeben.
+
+> Wait: the host is in a battle.
+de Warte: Der Gastgeber ist in einer Schlacht.
+
+> Not your turn now.
+de Du bist jetzt nicht am Zug.
+
+> %s is played by the computer from now on.
+de %s wird ab jetzt vom Computer gespielt.
+
+> The battle is over. The host carries the result onto the world map.
+de Die Schlacht ist vorbei. Der Gastgeber überträgt das Ergebnis auf die Weltkarte.
+
+> The battle of %s is being fought (%s against %s). The war waits for its end.
+de Die Schlacht um %s wird geschlagen (%s gegen %s). Der Krieg wartet auf ihr Ende.
+
+> the free militia
+de die freie Miliz
+
+> Waiting for %s to answer the battle question.
+de Warte darauf, dass %s die Schlachtfrage beantwortet.
+
+> %s is playing their turn. Watch the map.
+de %s spielt seinen Zug. Beobachte die Karte.
+
+> %s has left the room. Their side waits for them.
+de %s hat den Raum verlassen. Die Seite wartet auf die Rückkehr.
+
+> Leave the war? Your side waits for you: join the host's room again with its code to go on.
+de Den Krieg verlassen? Deine Seite wartet auf dich: Tritt dem Raum des Gastgebers mit seinem Code wieder bei, um weiterzumachen.
+
+> Save the war and close its room? Your friends go back to their menus; host it again later from ONLINE and they join with the new code.
+de Den Krieg speichern und seinen Raum schließen? Deine Freunde kehren in ihre Menüs zurück; hoste ihn später wieder unter ONLINE, und sie treten mit dem neuen Code bei.
+
+> %s IS AWAY
+de %s IST WEG
+
+> It is their turn, but they are not in the room. The war waits for them: tell them the room's code (%s) to come back.
+de Die Seite ist am Zug, aber der Spieler ist nicht im Raum. Der Krieg wartet: Gib ihm den Code des Raums (%s), damit er zurückkommt.
+
+> Or the computer plays their side from now on (Normal).
+de Oder der Computer spielt die Seite ab jetzt (Normal).
+
+> HAND TO THE COMPUTER
+de AN DEN COMPUTER GEBEN
+
+> To the battlefield: the battle of %s starts when both players are there.
+de Aufs Schlachtfeld: Die Schlacht um %s beginnt, wenn beide Spieler da sind.
+
+> THE WAR'S ROOM CLOSED
+de DER RAUM DES KRIEGES IST GESCHLOSSEN
+
+> The war is kept on the host's device. When the host opens its room again, join with the new code: you sit at your side again.
+de Der Krieg ist auf dem Gerät des Gastgebers gespeichert. Öffnet der Gastgeber seinen Raum wieder, tritt mit dem neuen Code bei: Du sitzt wieder an deiner Seite.
+
+> The world war with friends on other devices: host a war and tell them its code, or join a friend's.
+de Der Weltkrieg mit Freunden auf anderen Geräten: Hoste einen Krieg und sag ihnen den Code, oder tritt dem eines Freundes bei.
+

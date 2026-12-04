@@ -1,0 +1,23 @@
+# German (de) for tools/i18n/31_grub_sacrifice.txt (glossary: tools/i18n/glossary_de.txt)
+
+> %s. Four things make the Brood Mother lay faster, and they add up: her growth STAGE; every FATHER near her (as in some real lizards, the males' presence speeds the female's eggs: +%d%% each); every Mound Turtle rooted on NEW GROUND, %d tiles or more from her and from the other counted ones (their chimneys pump scent into the swamp water: she tastes new territory and lays more: +%d%% each, up to %d); and her VETERANCY: every harvest a grub brings her is 1 veterancy, +%d%% each, up to %d. Turtles at home give supply and swamp only.
+de %s. Vier Dinge lassen die Brutmutter schneller legen, und sie addieren sich: ihre Wachstums-STUFE; jeder VATER in ihrer Nähe (wie bei manchen echten Echsen beschleunigt die Nähe der Männchen die Eier des Weibchens: je +%d%%); jede auf NEUEM BODEN verwurzelte Hügelschildkröte, %d Felder oder mehr von ihr und den anderen gezählten entfernt (ihre Schlote pumpen Duft ins Sumpfwasser: Sie schmeckt neues Revier und legt mehr: je +%d%%, bis %d); und ihre VETERANENSTUFE: Jede Ernte, die eine Larve ihr bringt, ist 1 Stufe, je +%d%%, bis %d. Schildkröten zu Hause geben nur Versorgung und Sumpf.
+
+> veterancy %d
+de Veteranenstufe %d
+
+> VETERANCY %d · EGGS +%d%%
+de VETERANENSTUFE %d · EIER +%d%%
+
+> Her veterancy
+de Ihre Veteranenstufe
+
+> Every harvest a grub delivers to the Brood Mother (a body of either side, wrapped on the field) gives her 1 veterancy: she lays %d%% faster for each, up to %d (+%d%%). She has %d. It adds to her other levers.
+de Jede Ernte, die eine Larve der Brutmutter bringt (ein Körper beider Seiten, auf dem Feld eingehüllt), gibt ihr 1 Veteranenstufe: Sie legt je %d%% schneller, bis %d (+%d%%). Sie hat %d. Das kommt zu ihren anderen Hebeln hinzu.
+
+> Her laying is +%d%% from harvests.
+de Ihr Legen ist +%d%% durch Ernten.
+
+> The grubs wrap every body nearby (friend or foe) in a cocoon and carry it to the Brood Mother as spoils (4 for each point of its supply, 2 for each kill it made); each harvest makes her lay 1% faster (up to 50%). Bodies rot after 2 minutes.
+de Die Larven hüllen jeden Körper in der Nähe (Freund oder Feind) in einen Kokon und tragen ihn als Beute zur Brutmutter (4 pro Versorgungspunkt, 2 für jeden seiner Kills); jede Ernte lässt sie 1 % schneller legen (bis 50 %). Körper verrotten nach 2 Minuten.
+

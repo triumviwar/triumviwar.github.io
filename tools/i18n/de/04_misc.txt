@@ -1,0 +1,275 @@
+# German (de) for tools/i18n/04_misc.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Light
+de Leicht
+
+> Armored
+de Gepanzert
+
+> Massive
+de Massiv
+
+> %s says gg: reply gg to end the match
+de %s sagt gg: antworte gg, um das Spiel zu beenden
+
+> Unhitch one horse (the front one of a team first): it stands free. With none left the gun or wagon can't move, but a gun still fires and a wagon still supplies.
+de Ein Pferd ausspannen (bei einem Gespann zuerst das vordere): es steht frei. Ohne Pferd kann sich das Geschütz oder der Wagen nicht bewegen, aber ein Geschütz feuert noch und ein Wagen versorgt noch.
+
+> Spitter
+de Speier
+
+> workers
+de Arbeiter
+
+> Workers
+de Arbeiter
+
+> grubs
+de Larven
+
+> Grubs
+de Larven
+
+> Powder %d/%d shots
+de Pulver %d/%d Schuss
+
+> SUPPLY on
+de NACHSCHUB an
+
+> SUPPLY off
+de NACHSCHUB aus
+
+> SUPPLY on (%d kegs on the way)
+de NACHSCHUB an (%d Fässer unterwegs)
+
+> blows up when destroyed
+de explodiert bei Zerstörung
+
+> Play a friend over the internet: web and Android can play together. One of you hosts and tells the other the room code. The host's device runs the match, so the host has no delay; the guest feels the internet's delay.
+de Spiele mit einem Freund übers Internet: Web und Android können zusammen spielen. Einer von euch hostet und nennt dem anderen den Raumcode. Das Gerät des Gastgebers führt das Spiel, also hat der Gastgeber keine Verzögerung; der Gast spürt die Verzögerung des Internets.
+
+> RELAY ADDRESS
+de RELAY-ADRESSE
+
+> Set the relay address first (the one `wrangler deploy` printed, see tools/relay/README.md).
+de Lege zuerst die Relay-Adresse fest (die von `wrangler deploy` ausgegebene, siehe tools/relay/README.md).
+
+> HOST A GAME
+de SPIEL HOSTEN
+
+> ROOM CODE
+de RAUMCODE
+
+> JOIN
+de BEITRETEN
+
+> MODE
+de MODUS
+
+> LEAVE
+de VERLASSEN
+
+> Waiting for your friend to join.
+de Warte, bis dein Freund beitritt.
+
+> YOU (HOST)
+de DU (GASTGEBER)
+
+> HOST
+de GASTGEBER
+
+> FRIEND
+de FREUND
+
+> waiting...
+de warte...
+
+> %s COMPUTER
+de %s COMPUTER
+
+> 1 VS 1
+de 1 GEGEN 1
+
+> 2 VS COMPUTER (CO-OP)
+de 2 GEGEN COMPUTER (KOOP)
+
+> Could not reach the relay (timed out). Check its address in SETTINGS.
+de Relay nicht erreichbar (Zeitüberschreitung). Prüfe seine Adresse in EINSTELLUNGEN.
+
+> Could not reach the relay. Check its address in SETTINGS.
+de Relay nicht erreichbar. Prüfe seine Adresse in EINSTELLUNGEN.
+
+> The connection to the other player was lost.
+de Die Verbindung zum anderen Spieler ist abgebrochen.
+
+> The relay refused the connection.
+de Das Relay hat die Verbindung abgelehnt.
+
+> The host left the game.
+de Der Gastgeber hat das Spiel verlassen.
+
+> COPIED
+de KOPIERT
+
+> ROOM
+de RAUM
+
+> CO-OP
+de KOOP
+
+> CUSTOM TEAMS
+de EIGENE TEAMS
+
+> The host starts the game.
+de Der Gastgeber startet das Spiel.
+
+> That colour is already taken.
+de Diese Farbe ist schon vergeben.
+
+> Same TEAM number = allies.  The host sets the teams, the computer's level and plan, and the map; everyone picks their own faction and colour.
+de Gleiche TEAM-Nummer = Verbündete.  Der Gastgeber legt die Teams, Stufe und Plan des Computers sowie die Karte fest; jeder wählt seine eigene Fraktion und Farbe.
+
+> Same TEAM number = allies.  You pick your own faction and colour; the host sets the teams and the map.
+de Gleiche TEAM-Nummer = Verbündete.  Du wählst deine eigene Fraktion und Farbe; der Gastgeber legt die Teams und die Karte fest.
+
+> Room %s is open. Tell your friend the code.
+de Raum %s ist offen. Nenne deinem Freund den Code.
+
+> A friend joined.
+de Ein Freund ist beigetreten.
+
+> In the room. The host starts the game.
+de Im Raum. Der Gastgeber startet das Spiel.
+
+> Joined room %s. Waiting for the host...
+de Raum %s beigetreten. Warte auf den Gastgeber...
+
+> Your friend left. Waiting for someone to join.
+de Dein Freund ist gegangen. Warte, bis jemand beitritt.
+
+> Pressure Relay
+de Druckverstärker
+
+> Stands beside the Line and boosts its pressure back up for the stretch beyond it (it needs at least a quarter of pressure coming in). Place it where the Line is thinning.
+de Steht neben der Leitung und bringt ihren Druck für die Strecke dahinter wieder hoch (es muss mindestens ein Viertel des Drucks ankommen). Stelle ihn dort auf, wo die Leitung schwächer wird.
+
+> Stands beside the Line and boosts its pressure back up for the stretch
+de Steht neben der Leitung und bringt ihren Druck für die Strecke dahinter wieder hoch
+
+> LINE: tap the start, then the end of the run.
+de LEITUNG: tippe auf den Anfang, dann auf das Ende des Abschnitts.
+
+> A pipe is in the way.
+de Ein Rohr ist im Weg.
+
+> LAY
+de LEGEN
+
+> LINE
+de LEITUNG
+
+> PRESSURE
+de DRUCK
+
+> Pipes need free ground at both ends.
+de Rohre brauchen an beiden Enden freien Boden.
+
+> Pick a second point.
+de Wähle einen zweiten Punkt.
+
+> No free route.
+de Kein freier Weg.
+
+> Too long: lay it in runs of %d.
+de Zu lang: lege sie in Abschnitten von %d.
+
+> Not enough ore for the pipe.
+de Nicht genug Erz für das Rohr.
+
+> The %s has no Line beside it: it will not work. Lay pipe to it (LINE).
+de %s hat keine Leitung daneben: es wird nicht arbeiten. Lege ein Rohr dorthin (LEITUNG).
+
+> Pipes need free ground there.
+de Rohre brauchen dort freien Boden.
+
+> Pick the end.
+de Wähle das Ende.
+
+> Pick the start.
+de Wähle den Anfang.
+
+> Not enough ore.
+de Nicht genug Erz.
+
+> NO LINE
+de KEINE LEITUNG
+
+> NO PRESSURE
+de KEIN DRUCK
+
+> new
+de neu
+
+> pressure there
+de Druck dort
+
+> Ore Drill
+de Erzbohrer
+
+> Digs its Clocktower's ore into a stock (it must stand beside the Line, and works at the Line's pressure). Ore Trains carry the stock to the Clocktower along the rails; once the ore is spent it digs a quarter. Buy trains at the Clocktower.
+de Fördert das Erz seines Uhrturms auf einen Vorrat (er muss neben der Leitung stehen und arbeitet mit dem Druck der Leitung). Erzzüge bringen den Vorrat auf den Schienen zum Uhrturm; ist das Erz erschöpft, fördert er ein Viertel. Züge kaufst du am Uhrturm.
+
+> Ore Train
+de Erzzug
+
+> Troop Train
+de Truppenzug
+
+> ORE TRAIN
+de ERZZUG
+
+> TROOP TRAIN
+de TRUPPENZUG
+
+> RIDE
+de FAHREN
+
+> Runs on the Line's rails: carries ore from the Drills to the Clocktower; it follows the pressure and is a target for the enemy.
+de Fährt auf den Schienen der Leitung: bringt Erz von den Bohrern zum Uhrturm; er folgt dem Druck und ist ein Ziel für den Feind.
+
+> Runs on the Line's rails: RIDE soldiers along the Line, fast; it is a target, and they climb out hurt if it is lost.
+de Fährt auf den Schienen der Leitung: FAHREN bringt Soldaten schnell entlang der Leitung; er ist ein Ziel, und geht er verloren, steigen sie verletzt aus.
+
+> Tap a spot beside the Line: a Troop Train picks them up and takes them there.
+de Tippe auf eine Stelle neben der Leitung: ein Truppenzug holt sie ab und bringt sie dorthin.
+
+> No such train.
+de Kein solcher Zug.
+
+> Needs a Clocktower.
+de Braucht einen Uhrturm.
+
+> Lay the Line to the Clocktower first.
+de Lege zuerst die Leitung zum Uhrturm.
+
+> Limit reached: %d trains.
+de Grenze erreicht: %d Züge.
+
+> Only soldiers can ride a train.
+de Nur Soldaten können mit einem Zug fahren.
+
+> No Line near these soldiers.
+de Keine Leitung in der Nähe dieser Soldaten.
+
+> Tap a spot beside the Line.
+de Tippe auf eine Stelle neben der Leitung.
+
+> No idle Troop Train (buy one at the Clocktower).
+de Kein untätiger Truppenzug (kauf einen am Uhrturm).
+
+> incl. loop (trains turn round)
+de inkl. Schleife (Züge wenden)
+
+> no room for a loop: trains back out
+de kein Platz für eine Schleife: Züge setzen zurück
+

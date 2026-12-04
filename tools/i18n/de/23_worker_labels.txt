@@ -1,0 +1,116 @@
+# German (de) for tools/i18n/23_worker_labels.txt (glossary: tools/i18n/glossary_de.txt)
+
+> HAULERS
+de KNECHTE
+
+> FARMERS
+de BAUERN
+
+> POWDER MAKERS
+de PULVERMACHER
+
+> Farmers
+de Bauern
+
+> Powder makers
+de Pulvermacher
+
+> Drive
+de Antrieb
+
+> Efficiency
+de Effizienz
+
+> Haulers: %d assigned, %d needed
+de Pferdeknechte: %d zugeteilt, %d benötigt
+
+> %d of %d at work
+de %d von %d bei der Arbeit
+
+> soil left %d%%
+de Boden übrig %d%%
+
+> saltpetre left %d%%
+de Salpeter übrig %d%%
+
+> ground left %d%%
+de Grund übrig %d%%
+
+> %d tiles from the capital
+de %d Felder von der Hauptstadt
+
+> %d tiles from the Mother
+de %d Felder von der Mutter
+
+> %d food left
+de %d Nahrung übrig
+
+> %d food in it, %d in its ground
+de %d Nahrung darin, %d in seinem Grund
+
+> %d of %d free  ·  this base can use %d (up to %d)
+de %d von %d frei  ·  diese Basis kann %d nutzen (bis zu %d)
+
+> Nothing to haul yet: build a Horse Breeder, or put a Powder Wagon on SUPPLY.
+de Noch nichts zu transportieren: baue eine Pferdezucht oder stelle einen Pulverwagen auf VERSORGUNG.
+
+> More haulers than needed: the spare Labourers could be farming.
+de Mehr Pferdeknechte als nötig: die übrigen Arbeiter könnten auf dem Hof arbeiten.
+
+> Labourers working the Farm. With all %d it ripens a %d-gold harvest every %d s; with nobody it grows at %d%% of that speed, and each farmer adds the same share: about %d gold a minute each. Harvests draw on the Town Hall's soil: once it is spent the Farm pays nothing.
+de Arbeiter auf dem Hof. Mit allen %d reift eine Ernte von %d Gold alle %d s; ohne Arbeiter wächst sie mit %d%% dieses Tempos, und jeder Bauer fügt den gleichen Anteil hinzu: etwa %d Gold pro Minute je Bauer. Ernten zehren vom Boden des Rathauses: ist er erschöpft, bringt der Hof nichts mehr.
+
+> Labourers grinding the Town Hall's saltpetre into black powder, about %d powder a minute each (%d with all %d). Powder buys Musketeers and Powder Wagons and refills your soldiers' shots. Once the saltpetre is spent the Mill grinds nothing.
+de Arbeiter mahlen den Salpeter des Rathauses zu Schwarzpulver, etwa %d Pulver pro Minute je Arbeiter (%d mit allen %d). Mit Pulver kaufst du Musketiere und Pulverwagen und füllst die Munition deiner Soldaten auf. Ist der Salpeter erschöpft, mahlt die Mühle nichts mehr.
+
+> Grubs carry food from this pit's ground to the Burrow. A trip from here pays about %d food, about %d a minute for each grub: the farther the pit, the more a trip pays (best about %d to %d tiles out). It takes %d grubs, one more for every %d tiles beyond %d, up to %d.
+de Larven tragen Nahrung vom Grund dieser Grube zum Bau. Ein Gang von hier bringt etwa %d Nahrung, etwa %d pro Minute je Larve: je weiter die Grube, desto mehr bringt ein Gang (am besten etwa %d bis %d Felder entfernt). Es braucht %d Larven, eine mehr je %d Felder über %d hinaus, bis zu %d.
+
+> Food spilled on the ground by an uprooted Rootmaw (or a hauling one killed). Up to %d grubs carry it to the Brood Mother; a trip from here pays about %d food. It rots slowly.
+de Nahrung, die ein entwurzelter Wurzelschlund (oder ein beim Schleppen getöteter) auf den Boden verschüttet hat. Bis zu %d Larven tragen sie zur Brutmutter; ein Gang von hier bringt etwa %d Nahrung. Sie verrottet langsam.
+
+> Grubs carry the food this Rootmaw draws from its ground to the Brood Mother. A trip from here pays about %d food, about %d a minute for each grub: the farther from her, the more a trip pays. It takes %d grubs, one more for every %d tiles beyond %d from her, up to %d.
+de Larven tragen die Nahrung, die dieser Wurzelschlund aus seinem Grund zieht, zur Brutmutter. Ein Gang von hier bringt etwa %d Nahrung, etwa %d pro Minute je Larve: je weiter von ihr entfernt, desto mehr bringt ein Gang. Es braucht %d Larven, eine mehr je %d Felder über %d von ihr hinaus, bis zu %d.
+
+> The % is how hard it works now: its Winders' share x its DRIVE (100% when its ring meshes with the Clocktower's or a Mainspring's, 90, 80, 70% for each ring farther out; 0 unlinked)
+de Die % zeigen, wie stark er gerade arbeitet: der Anteil seiner Aufzieher x sein ANTRIEB (100%, wenn sein Ring in den des Uhrturms oder einer Zugfeder greift, 90, 80, 70% für jeden Ring weiter außen; 0 ohne Verbindung)
+
+> x the brass (a quarter once it is spent).
+de x das Messing (ein Viertel, sobald es erschöpft ist).
+
+> Winders winding the Cog Press: it presses cogs from the Clocktower's brass, %.1f a second with all %d; alone it makes %d%% of that and each Winder adds the same share, about %.2f a second.
+de Aufzieher ziehen die Zahnradpresse auf: sie presst Zahnräder aus dem Messing des Uhrturms, %.1f pro Sekunde mit allen %d; allein schafft sie %d%% davon, und jeder Aufzieher fügt den gleichen Anteil hinzu, etwa %.2f pro Sekunde.
+
+> Winders cranking the Mainspring: it winds Tension, %.1f a second with all %d; alone it makes %d%% of that and each Winder adds the same share, about %.2f a second. Winding stops when you hold what your Mainsprings store.
+de Aufzieher kurbeln die Zugfeder: sie zieht Spannung auf, %.1f pro Sekunde mit allen %d; allein schafft sie %d%% davon, und jeder Aufzieher fügt den gleichen Anteil hinzu, etwa %.2f pro Sekunde. Das Aufziehen stoppt, sobald du so viel hast, wie deine Zugfedern speichern.
+
+> How fast it works now: 100% when its gear ring meshes with the Clocktower's or a Mainspring's, 90%, 80%, 70% for each ring farther out, 0 when it is not linked to the gear field.
+de Wie schnell er gerade arbeitet: 100%, wenn sein Zahnring in den des Uhrturms oder einer Zugfeder greift, 90%, 80%, 70% für jeden Ring weiter außen, 0, wenn er nicht mit dem Zahnradfeld verbunden ist.
+
+> How hard it works now: the share of its crew at work x what is left of the reserve it draws on.
+de Wie stark er gerade arbeitet: der Anteil seiner Mannschaft bei der Arbeit x der Rest der Reserve, aus der er schöpft.
+
+> Winders carry the batteries it fills to an Ore Crusher, where the charge becomes ore: the farther a battery travels, the more it holds.
+de Aufzieher tragen die Batterien, die er füllt, zu einem Erzbrecher, wo die Ladung zu Erz wird: je weiter eine Batterie reist, desto mehr hält sie.
+
+> %d for the Horse Breeder(s)
+de %d für die Pferdezucht(en)
+
+> %d for powder: %d wagon(s) about %d tiles from a Powder Mill, using about 1 keg every %s s
+de %d für Pulver: %d Wagen etwa %d Felder von einer Pulvermühle entfernt, verbrauchen etwa 1 Fass alle %s s
+
+> Needed %d: %s.
+de Benötigt %d: %s.
+
+> The base could use more than %d: build another Town Hall nearer the fighting.
+de Die Basis könnte mehr als %d brauchen: baue ein weiteres Rathaus näher am Kampfgeschehen.
+
+> Haulers are Labourers you right-click onto the Town Hall. They lead new horses from the Horse Breeder to the Barracks or Foundry, bring spare horses to guns and wagons short of a team, and carry powder kegs from a Powder Mill to Powder Wagons on SUPPLY. The base can use 1 for each Horse Breeder, and for each wagon on SUPPLY that is being drawn from as many as keep its kegs coming: the kegs it uses a second x the walk from the Mill and back (at least 1). A hauler who finds the wagon full waits by it, following it with his keg, and hands it over when there is room. Up to %d in all.
+de Pferdeknechte sind Arbeiter, die du per Rechtsklick auf das Rathaus schickst. Sie führen neue Pferde von der Pferdezucht zur Kaserne oder Gießerei, bringen Ersatzpferde zu Geschützen und Wagen ohne volles Gespann und tragen Pulverfässer von einer Pulvermühle zu Pulverwagen auf VERSORGUNG. Die Basis kann 1 je Pferdezucht nutzen und für jeden Wagen auf VERSORGUNG, aus dem geschöpft wird, so viele, wie seine Fässer am Laufen halten: die Fässer, die er pro Sekunde verbraucht, x der Weg von der Mühle und zurück (mindestens 1). Ein Knecht, der den Wagen voll findet, wartet bei ihm, folgt ihm mit seinem Fass und übergibt es, sobald Platz ist. Insgesamt bis zu %d.
+
+> Hauler: waiting by the wagon for room (keg in hand; it blows up if he's killed!)
+de Pferdeknecht: wartet beim Wagen auf Platz (Fass in der Hand; es explodiert, wenn er getötet wird!)
+
+> Hauler: picking up a dropped powder keg.
+de Pferdeknecht: hebt ein fallengelassenes Pulverfass auf.
+

@@ -1,0 +1,152 @@
+# German (de) for tools/i18n/90_ranked_ladder.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Ranked 1v1 on our servers: the match runs on a server, not on either player's device, so neither side can see through the fog or fake a result. Your rating moves with every match (the first 5 are placement matches). If your connection drops, the game joins your match again by itself.
+de Gewertetes 1v1 auf unseren Servern: Das Spiel läuft auf einem Server, nicht auf dem Gerät eines Spielers, daher kann keine Seite durch den Kriegsnebel sehen oder ein Ergebnis fälschen. Deine Wertung ändert sich mit jedem Spiel (die ersten 5 sind Platzierungsspiele). Bricht deine Verbindung ab, tritt das Spiel deinem Match von selbst wieder bei.
+
+> MY MATCHES
+de MEINE SPIELE
+
+> SEASONS
+de SAISONS
+
+> YOUR RANKED MATCH IS STILL GOING
+de DEIN GEWERTETES SPIEL LÄUFT NOCH
+
+> REJOIN THE MATCH
+de WIEDER BEITRETEN
+
+> That match is over.
+de Dieses Spiel ist vorbei.
+
+> AUTO
+de AUTO
+
+> %d ms
+de %d ms
+
+> OCEANIA
+de OZEANIEN
+
+> After 30 s, also meet players from other regions
+de Nach 30 s auch Spieler aus anderen Regionen treffen
+
+> Too many requests: wait a little and try again.
+de Zu viele Anfragen: Warte kurz und versuche es erneut.
+
+> You play %s in %s. A match is found for a rating close to yours; the longer the wait, the wider the search.
+de Du spielst %s in %s. Ein Spiel wird für eine Wertung nahe deiner gesucht; je länger du wartest, desto breiter die Suche.
+
+> ‹ OLDER
+de ‹ ÄLTER
+
+> NEWER ›
+de NEUER ›
+
+> (ended)
+de (beendet)
+
+> A season lasts a few months. When a new one starts, your rating comes halfway back to 1500 and you play again from there; the old leaderboards stay.
+de Eine Saison dauert einige Monate. Beginnt eine neue, rückt deine Wertung halb zurück auf 1500 und du spielst von dort weiter; die alten Ranglisten bleiben.
+
+> NOW
+de JETZT
+
+> ends %s
+de endet %s
+
+> You did not play this season.
+de Du hast in dieser Saison nicht gespielt.
+
+> Rating %d · %d matches, %d won, %d lost
+de Wertung %d · %d Spiele, %d gewonnen, %d verloren
+
+> #%d
+de #%d
+
+> in placement
+de in Platzierung
+
+> No ranked matches yet.
+de Noch keine gewerteten Spiele.
+
+> v
+de v
+
+> (forfeit)
+de (aufgegeben)
+
+> REPORT
+de MELDEN
+
+> REPORT A PLAYER
+de SPIELER MELDEN
+
+> REPORT YOUR OPPONENT IN THIS MATCH
+de GEGNER IN DIESEM SPIEL MELDEN
+
+> CHEATING
+de BETRUG
+
+> ABUSE IN CHAT
+de BELEIDIGUNG IM CHAT
+
+> DID NOT PLAY
+de HAT NICHT GESPIELT
+
+> SMURF ACCOUNT
+de SMURF-KONTO
+
+> What happened? (optional)
+de Was ist passiert? (optional)
+
+> SEND THE REPORT
+de MELDUNG SENDEN
+
+> Thank you: a person will look at the match's replay.
+de Danke: Ein Mensch wird sich das Replay des Spiels ansehen.
+
+> (the other player left and did not come back: a forfeit)
+de (der andere Spieler ging und kam nicht zurück: aufgegeben)
+
+> (you left and did not come back in time: a forfeit)
+de (du bist gegangen und nicht rechtzeitig zurückgekommen: aufgegeben)
+
+> Connection lost: getting back into the match (%d s)...
+de Verbindung verloren: Rückkehr ins Spiel (%d s)...
+
+> Could not get back into the match: it counts as a loss. MENU > QUIT TO MENU to leave.
+de Rückkehr ins Spiel nicht möglich: Es zählt als Niederlage. MENÜ > ZUM MENÜ zum Verlassen.
+
+> The match is over: the server no longer holds a seat for you. MENU > QUIT TO MENU to leave.
+de Das Spiel ist vorbei: Der Server hält keinen Platz mehr für dich. MENÜ > ZUM MENÜ zum Verlassen.
+
+> You are back: the match goes on once your game has loaded.
+de Du bist zurück: Das Spiel geht weiter, sobald dein Spiel geladen ist.
+
+> %s lost the connection: waiting %d s for them to come back.
+de %s hat die Verbindung verloren: Warte %d s auf die Rückkehr.
+
+> The match waits for the player who lost the connection.
+de Das Spiel wartet auf den Spieler, der die Verbindung verloren hat.
+
+> you are already in a match
+de du bist schon in einem Spiel
+
+> you already reported that match
+de du hast dieses Spiel schon gemeldet
+
+> you did not play that match
+de du hast dieses Spiel nicht gespielt
+
+> that match is too old to report
+de dieses Spiel ist zu alt zum Melden
+
+> The ranked server is restarting for an update: try again in a few minutes.
+de Der Ranglistenserver startet für ein Update neu: Versuche es in ein paar Minuten erneut.
+
+> Loading...
+de Lädt...
+
+> AFRICA
+de AFRIKA
+

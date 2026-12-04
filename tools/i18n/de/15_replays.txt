@@ -1,0 +1,152 @@
+# German (de) for tools/i18n/15_replays.txt (glossary: tools/i18n/glossary_de.txt)
+
+> REPLAYS
+de REPLAYS
+
+> REPLAYS KEPT
+de REPLAYS BEHALTEN
+
+> NEWEST %d
+de NEUESTE %d
+
+> Every match you play is recorded: skirmish and online (online, each player gets the host's whole replay at the end). A replay is not a video: move the camera, select units, switch the fog, and change the speed. The newest replays are kept (Settings > REPLAYS KEPT); KEEP one to keep it for good.
+de Jedes Spiel, das du spielst, wird aufgezeichnet: Gefecht und online (online erhält jeder Spieler am Ende das ganze Replay des Gastgebers). Ein Replay ist kein Video: bewege die Kamera, wähle Einheiten aus, schalte den Nebel um und ändere die Geschwindigkeit. Die neuesten Replays werden behalten (Einstellungen > REPLAYS BEHALTEN); BEHALTE eines, um es dauerhaft zu sichern.
+
+> IMPORT
+de IMPORT
+
+> OPEN FOLDER
+de ORDNER ÖFFNEN
+
+> No replays yet: play a match.
+de Noch keine Replays: spiel eine Partie.
+
+> WATCHED
+de ANGESEHEN
+
+> UNFINISHED
+de UNFERTIG
+
+> LEFT EARLY
+de FRÜH VERLASSEN
+
+> YOUR VIEW ONLY
+de NUR DEINE SICHT
+
+> KEPT
+de BEHALTEN
+
+> KEEP
+de BEHALTEN
+
+> UNKEEP
+de FREIGEBEN
+
+> EXPORT
+de EXPORT
+
+> SURE?
+de SICHER?
+
+> %s is downloading.
+de %s wird heruntergeladen.
+
+> This phone has no file picker here. The replay is in the game's own folder: %s
+de Dieses Telefon hat hier keine Dateiauswahl. Das Replay liegt im eigenen Ordner des Spiels: %s
+
+> Could not write %s.
+de Konnte %s nicht schreiben.
+
+> Saved as %s.
+de Gespeichert als %s.
+
+> This phone has no file picker here: put the .hfr file in the game's replays folder.
+de Dieses Telefon hat hier keine Dateiauswahl: lege die .hfr-Datei in den Replay-Ordner des Spiels.
+
+> That file is not a replay of this game.
+de Diese Datei ist kein Replay dieses Spiels.
+
+> Replay imported.
+de Replay importiert.
+
+> Can't play it: %s
+de Kann es nicht abspielen: %s
+
+> This replay file is damaged or empty.
+de Diese Replay-Datei ist beschädigt oder leer.
+
+> Its map (%s) is not in this version of the game.
+de Seine Karte (%s) gibt es in dieser Version des Spiels nicht.
+
+> A faction in it is not in this version of the game.
+de Eine Fraktion darin gibt es in dieser Version des Spiels nicht.
+
+> Recorded on v%s: some things may look different.
+de Aufgenommen mit v%s: manches kann anders aussehen.
+
+> income %d/min · army %d · %d workers
+de Einkommen %d/min · Armee %d · %d Arbeiter
+
+> QUIT
+de BEENDEN
+
+> FOG: ALL
+de NEBEL: ALLE
+
+> FOG: P%d
+de NEBEL: S%d
+
+> CAMERA: P%d
+de KAMERA: S%d
+
+> CAMERA: FREE
+de KAMERA: FREI
+
+> Your view only: what your side saw.
+de Nur deine Sicht: was deine Seite gesehen hat.
+
+> The end: %s.
+de Das Ende: %s.
+
+> %s wins
+de %s gewinnt
+
+> no winner
+de kein Sieger
+
+> WATCH REPLAY
+de REPLAY ANSEHEN
+
+> Replay saved: the whole match, every side.
+de Replay gespeichert: das ganze Spiel, jede Seite.
+
+> Your view is saved. The host's whole replay is coming: %d%%
+de Deine Sicht ist gespeichert. Das ganze Replay des Gastgebers kommt: %d%%
+
+> Replay saved (your view only). The host's whole replay comes in a moment.
+de Replay gespeichert (nur deine Sicht). Das ganze Replay des Gastgebers kommt gleich.
+
+> Replay saved. Sending it to your friend: %d%%
+de Replay gespeichert. Wird an deinen Freund gesendet: %d%%
+
+> Replay saved, and sent to your friend.
+de Replay gespeichert und an deinen Freund gesendet.
+
+> Replay saved.
+de Replay gespeichert.
+
+> Every match is recorded: a skirmish, a match you watch, and online. A replay is not a video: it keeps what was on the map a few times a second, so you can move the camera anywhere, select units and buildings to read their health and orders, look through any player's fog, and watch at any speed.
+de Jedes Spiel wird aufgezeichnet: ein Gefecht, ein Spiel, dem du zusiehst, und online. Ein Replay ist kein Video: es hält mehrmals pro Sekunde fest, was auf der Karte war, sodass du die Kamera überallhin bewegen, Einheiten und Gebäude auswählen und ihre Lebenspunkte und Befehle lesen, durch den Nebel jedes Spielers blicken und in jeder Geschwindigkeit zusehen kannst.
+
+> Online, the host's game records every side. When the match ends the host sends the whole replay to each friend; until it arrives (or if you leave early) you keep your own, marked YOUR VIEW ONLY: what your side saw.
+de Online zeichnet das Spiel des Gastgebers jede Seite auf. Wenn das Spiel endet, sendet der Gastgeber das ganze Replay an jeden Freund; bis es ankommt (oder wenn du früh gehst) behältst du dein eigenes, markiert als NUR DEINE SICHT: was deine Seite gesehen hat.
+
+> REPLAYS on the main menu lists them, newest first: WATCH, KEEP (kept ones are never deleted), EXPORT (a file to send or keep), DELETE, and IMPORT for a file a friend sent you. The newest 30 that are not kept stay; Settings > REPLAYS KEPT changes the number.
+de REPLAYS im Hauptmenü listet sie auf, die neuesten zuerst: ANSEHEN, BEHALTEN (behaltene werden nie gelöscht), EXPORT (eine Datei zum Versenden oder Aufbewahren), LÖSCHEN und IMPORT für eine Datei, die dir ein Freund geschickt hat. Die neuesten 30 nicht behaltenen bleiben; Einstellungen > REPLAYS BEHALTEN ändert die Zahl.
+
+> WATCHING: play and pause, half speed to 8x, and the timeline to jump to any moment. FOG switches between everything and one player's view; CAMERA follows the camera of the player who recorded it. Select anything to see its card. On a computer: Space pauses, + and - change the speed, Home goes back to the start. A replay from another version of the game still plays, but some things may look different.
+de ANSEHEN: Wiedergabe und Pause, halbe bis 8-fache Geschwindigkeit und die Zeitleiste, um zu jedem Moment zu springen. NEBEL wechselt zwischen allem und der Sicht eines Spielers; KAMERA folgt der Kamera des Spielers, der es aufgenommen hat. Wähle etwas aus, um seine Karte zu sehen. Am Computer: Leertaste pausiert, + und - ändern die Geschwindigkeit, Pos1 springt zum Anfang zurück. Ein Replay aus einer anderen Version des Spiels läuft trotzdem, aber manches kann anders aussehen.
+
+> P%d %s is out.
+de S%d %s ist raus.
+

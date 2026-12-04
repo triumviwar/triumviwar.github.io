@@ -1,0 +1,29 @@
+# German (de) for tools/i18n/58_scout_deny.txt (glossary: tools/i18n/glossary_de.txt)
+
+> %s sends %s hunters after the %s's scouting %s.
+de %s schickt %s Jäger los: Ziel ist der Späher von %s (%s).
+
+> %s kills the %s's scouting %s at %s: that scout reports nothing more.
+de %s tötet den Späher von %s (%s) bei %s: Dieser Späher meldet nichts mehr.
+
+> %s lets the %s's scouting %s go (%s).
+de %s lässt den Späher von %s (%s) ziehen (%s).
+
+> the chase took too long
+de die Jagd dauerte zu lange
+
+> away past the leash
+de zu weit von der Basis weg
+
+> out of sight
+de außer Sicht
+
+> its friends are near
+de seine Freunde sind nah
+
+> its hunters fell
+de seine Jäger sind gefallen
+
+> it got away
+de er ist entkommen
+

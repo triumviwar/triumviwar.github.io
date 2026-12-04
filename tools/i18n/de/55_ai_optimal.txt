@@ -1,0 +1,227 @@
+# German (de) for tools/i18n/55_ai_optimal.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Optimal
+de Optimal
+
+> OPTIMAL plays the best it can: scouts and picks from all its builds.
+de OPTIMAL spielt so gut es kann: Es klärt auf und wählt aus all seinen Bauweisen.
+
+> %s (%s) plays OPTIMAL: a common opening and an early scout, then it picks its build from what it sees.
+de %s (%s) spielt OPTIMAL: eine gemeinsame Eröffnung und frühes Aufklären, dann wählt es seine Bauweise nach dem, was es sieht.
+
+> GREEDY
+de GIERIG
+
+> NORMAL
+de NORMAL
+
+> AGGRESSIVE
+de AGGRESSIV
+
+> DEFENSIVE
+de DEFENSIV
+
+> UNKNOWN
+de UNBEKANNT
+
+> %s leans to %s before it scouts: %s.
+de %s neigt vor dem Aufklären zu %s: %s.
+
+> %s reads the enemy as %s (%s) and picks %s: %s.
+de %s schätzt den Gegner als %s ein (%s) und wählt %s: %s.
+
+> %s reads the enemy as %s (%s) but keeps %s: it has switched once this stage already, %s waits.
+de %s schätzt den Gegner als %s ein (%s), behält aber %s: Es hat in dieser Phase schon einmal gewechselt, %s wartet.
+
+> %s reads the enemy as %s (%s) and keeps %s: %s cannot be played from here.
+de %s schätzt den Gegner als %s ein (%s) und behält %s: %s lässt sich von hier aus nicht spielen.
+
+> %s reads the enemy as %s (%s) and keeps %s: %s.
+de %s schätzt den Gegner als %s ein (%s) und behält %s: %s.
+
+> %s now plays the %s from where it stands.
+de %s spielt jetzt %s von seiner jetzigen Lage aus.
+
+> %s reads the enemy as %s (%s).
+de %s schätzt den Gegner als %s ein (%s).
+
+> %s reads the enemy as %s (%s): it is all economy, so it switches to a timing attack at %s with %s supply.
+de %s schätzt den Gegner als %s ein (%s): Er setzt ganz auf Wirtschaft, also wechselt es zu einem Timing-Angriff um %s mit %s Versorgung.
+
+> %s reads the enemy as %s (%s): it is all economy, so its Economy plan races it, more bases sooner.
+de %s schätzt den Gegner als %s ein (%s): Er setzt ganz auf Wirtschaft, also liefert sich sein Wirtschaftsplan ein Rennen mit ihm, mehr Basen früher.
+
+> %s reads the enemy as %s (%s): it is all economy, and it keeps to its %s plan.
+de %s schätzt den Gegner als %s ein (%s): Er setzt ganz auf Wirtschaft, und es bleibt bei seinem Plan (%s).
+
+> %s reads the enemy as %s (%s): a rush is coming, so it defends first, then counter-attacks.
+de %s schätzt den Gegner als %s ein (%s): Ein Rush kommt, also verteidigt es zuerst und greift dann zurück an.
+
+> %s reads the enemy as %s (%s): it turtles, so it out-expands it and techs up.
+de %s schätzt den Gegner als %s ein (%s): Er igelt sich ein, also expandiert es schneller und baut seine Technik aus.
+
+> %s reads the enemy as %s (%s): it turtles, and it keeps to its %s plan.
+de %s schätzt den Gegner als %s ein (%s): Er igelt sich ein, und es bleibt bei seinem Plan (%s).
+
+> %s reads the enemy as %s (%s): it keeps to its %s plan.
+de %s deutet den Gegner als %s (%s): Er bleibt bei seinem %s-Plan.
+
+> %s's scout saw too little (%s): that proves nothing, so it builds no army for it and looks again soon.
+de Der Späher von %s hat zu wenig gesehen (%s): Das beweist nichts, also baut er dafür keine Armee und schaut bald wieder nach.
+
+> %s's scout backs away from a guarded spot (%s) and keeps looking.
+de Der Späher von %s weicht vor einer bewachten Stelle zurück (%s) und sucht weiter.
+
+> %s's scout was stopped before it saw anything; it will look again soon.
+de Der Späher von %s wurde aufgehalten, bevor er etwas sah; er schaut bald wieder nach.
+
+> %s spots an enemy %s: fast raiders to watch for.
+de %s entdeckt beim Gegner: %s. Schnelle Plünderer, auf die man achten muss.
+
+> no army and no production at its base
+de keine Armee und keine Produktion in seiner Basis
+
+> a second base and little army
+de eine zweite Basis und wenig Armee
+
+> a full economy and no military building
+de eine volle Wirtschaft und kein Militärgebäude
+
+> a standard opening
+de eine Standarderöffnung
+
+> fast rush units early
+de früh schnelle Rush-Einheiten
+
+> a big early army
+de eine große frühe Armee
+
+> production buildings and a thin economy
+de Produktionsgebäude und eine dünne Wirtschaft
+
+> two Light Works very early
+de zwei Leichtwerke sehr früh
+
+> a production building very early
+de ein Produktionsgebäude sehr früh
+
+> turrets or rooted defenders
+de Türme oder verwurzelte Verteidiger
+
+> walls all round one base
+de Mauern rund um eine Basis
+
+> a walled ramp that kept the scout out
+de eine ummauerte Rampe, die den Späher draußen hielt
+
+> too little of its base
+de zu wenig von seiner Basis
+
+> the scout was killed
+de der Späher wurde getötet
+
+> the scout was blocked
+de der Späher wurde blockiert
+
+> the scout was driven off
+de der Späher wurde vertrieben
+
+> the scout was turned back
+de der Späher wurde zurückgedrängt
+
+> no scout got out
+de kein Späher kam hinaus
+
+> an army near its home
+de eine Armee nahe seiner Basis
+
+> its army on the move early
+de seine Armee früh unterwegs
+
+> a new base by its natural
+de eine neue Basis bei seiner Vorbasis
+
+> no read yet
+de noch keine Einschätzung
+
+> defend against the rush before it counter-attacks
+de gegen den Rush verteidigen, bevor er zum Gegenangriff übergeht
+
+> out-expand and tech up before a siege
+de schneller expandieren und aufrüsten vor einer Belagerung
+
+> a siege to break its defences
+de eine Belagerung, um seine Verteidigung zu brechen
+
+> an economic race
+de ein Wirtschaftsrennen
+
+> a timing attack
+de ein Timing-Angriff
+
+> raids on its workers
+de Überfälle auf seine Arbeiter
+
+> the Pendulums answer its swarm
+de die Pendel antworten auf seinen Schwarm
+
+> an early rush
+de ein früher Rush
+
+> a normal game
+de ein normales Spiel
+
+> punish the greed before its army is up
+de die Gier bestrafen, bevor seine Armee steht
+
+> Horsemen are no answer to Musketeers: a timing attack
+de Reiter sind keine Antwort auf Musketiere: ein Timing-Angriff
+
+> a timing attack before its economy pays off
+de ein Timing-Angriff, bevor sich seine Wirtschaft auszahlt
+
+> too late to punish: out-expand it
+de zu spät zum Bestrafen: schneller expandieren
+
+> what it plays already answers it
+de was er spielt, ist schon die Antwort darauf
+
+> Horsemen are good against the Brood's grubs
+de Reiter sind gut gegen die Larven der Brut
+
+> the common opening
+de die gemeinsame Eröffnung
+
+> %s opens with its economy: the second base before any Barracks, Musketeers when there is a reason.
+de %s eröffnet mit seiner Wirtschaft: die zweite Basis vor jeder Kaserne, Musketiere nur, wenn es einen Grund gibt.
+
+> %s reads the enemy as %s (%s): an attack is coming, so it defends first, then counter-attacks.
+de %s deutet den Gegner als %s (%s): Ein Angriff kommt, also verteidigt er zuerst und kontert dann.
+
+> steady waves punish the greed
+de stetige Wellen bestrafen die Gier
+
+> the riders would come too late: a siege push
+de die Reiter kämen zu spät: ein Belagerungsvorstoß
+
+> punish the greed: the Horse Breeder at once, the riders before its army
+de die Gier bestrafen: sofort die Pferdezucht, die Reiter vor seiner Armee
+
+> %s's riders are out: it lays its second base right behind the raid.
+de Die Reiter von %s sind unterwegs: Er legt seine zweite Basis direkt hinter dem Überfall an.
+
+> too late for the riders: out-expand it
+de zu spät für die Reiter: schneller expandieren
+
+> out-expand it
+de schneller expandieren
+
+> out-expand it: its early ground is its usual opening
+de schneller expandieren: sein früher Boden ist seine übliche Eröffnung
+
+> %s reads the enemy as %s (%s): an economy opening, so its Economy plan races it, more bases sooner.
+de %s deutet den Gegner als %s (%s): eine Wirtschaftseröffnung, also hält sein Wirtschaftsplan dagegen, mit früheren Basen.
+
+> Horsemen are no answer to Musketeers: a line and guns
+de Reiter sind keine Antwort auf Musketiere: eine Linie und Kanonen
+

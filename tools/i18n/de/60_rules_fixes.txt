@@ -1,0 +1,8 @@
+# German (de) for tools/i18n/60_rules_fixes.txt (glossary: tools/i18n/glossary_de.txt)
+
+> A hit on a building: %s damage (%.1f a second).
+de Ein Treffer auf ein Gebäude: %s Schaden (%.1f pro Sekunde).
+
+> Nothing left to fight with: train a worker or a soldier within a minute, or the battle is lost.
+de Nichts mehr zum Kämpfen: Bilde innerhalb einer Minute einen Arbeiter oder Soldaten aus, sonst ist die Schlacht verloren.
+

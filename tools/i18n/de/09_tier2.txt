@@ -1,0 +1,119 @@
+# German (de) for tools/i18n/09_tier2.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Escapement
+de Hemmung
+
+> The Clockwork's tech building: it unlocks the Springer and holds the Tension research (HIGH LEAP). It uses Tension, so its gear ring must mesh with a Mainspring's ring (right beside it; an idler between them counts), and it must stay linked to the gear field: else it stands idle (NEEDS MAINSPRING). Needs a Light Works.
+de Das Technologiegebäude des Uhrwerks: es schaltet den Springer frei und bietet die Spannungsforschung (HOCHSPRUNG). Es verbraucht Spannung, daher muss sein Zahnradring in den Ring einer Zugfeder greifen (direkt daneben; ein Zwischenrad dazwischen zählt), und es muss mit dem Getriebefeld verbunden bleiben, sonst steht es still (BRAUCHT ZUGFEDER). Braucht ein Leichtwerk.
+
+> Springer
+de Springer
+
+> A jack-in-the-box on a coil spring: it hops about and shoots spinning screws from its drill arm, at the ground and up at flyers. JUMP: a short crouch, then a leap of up to 5 tiles (10 s to wind the spring again); flat or down any time, UP onto high ground once HIGH LEAP is researched and you can see the spot. It cannot shoot in the air. Costs Tension. Made at the Light Works once an Escapement works.
+de Ein Springteufel auf einer Spiralfeder: er hüpft umher und schießt rotierende Schrauben aus seinem Bohrarm, auf den Boden und hinauf auf Flieger. SPRINGEN: kurz in die Hocke, dann ein Sprung von bis zu 5 Feldern (10 s, um die Feder wieder aufzuziehen); eben oder abwärts jederzeit, HINAUF auf eine Anhöhe, sobald HOCHSPRUNG erforscht ist und du die Stelle sehen kannst. In der Luft kann er nicht schießen. Kostet Spannung. Wird im Leichtwerk gebaut, sobald eine Hemmung arbeitet.
+
+> High Leap
+de Hochsprung
+
+> HIGH LEAP
+de HOCHSPRUNG
+
+> A stiffer spring: every Springer can JUMP UP onto high ground too (only where you can see).
+de Eine steifere Feder: jeder Springer kann auch HINAUF auf eine Anhöhe SPRINGEN (nur wo du sehen kannst).
+
+> Winds TENSION, the Clockwork's second resource: a little by itself, more for every Winder cranking it (up to 3). Must stay linked to the gear field. Tension pays for the Springer and the Escapement's research; a building that uses Tension (the Escapement) must mesh its ring with a Mainspring's.
+de Zieht SPANNUNG auf, die zweite Ressource des Uhrwerks: ein wenig von selbst, mehr für jeden Aufzieher, der sie kurbelt (bis zu 3). Muss mit dem Getriebefeld verbunden bleiben. Spannung bezahlt den Springer und die Forschung der Hemmung; ein Gebäude, das Spannung verbraucht (die Hemmung), muss seinen Ring in den einer Zugfeder greifen lassen.
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring that meshes with the gear field. It pays for the strong things: the Springer and the Escapement's research. A building that uses Tension (the Escapement) must mesh its ring with a Mainspring's.
+de Die zweite Ressource des Uhrwerks, aufgezogen von Aufziehern, die eine Zugfeder kurbeln, die in das Getriebefeld greift. Sie bezahlt die starken Dinge: den Springer und die Forschung der Hemmung. Ein Gebäude, das Spannung verbraucht (die Hemmung), muss seinen Ring in den einer Zugfeder greifen lassen.
+
+> NEEDS MAINSPRING
+de BRAUCHT ZUGFEDER
+
+> MESHES MAINSPRING
+de GREIFT IN ZUGFEDER
+
+> Its ring meshes with no Mainspring: it will stand idle. Place it right beside a Mainspring.
+de Sein Ring greift in keine Zugfeder: es wird stillstehen. Stelle es direkt neben eine Zugfeder.
+
+> Not enough Tension: it needs %d. Winders cranking a Mainspring wind more.
+de Nicht genug Spannung: es braucht %d. Aufzieher, die eine Zugfeder kurbeln, ziehen mehr auf.
+
+> Needs an Escapement first.
+de Braucht zuerst eine Hemmung.
+
+> The Escapement stands idle: mesh its gear ring with a Mainspring's.
+de Die Hemmung steht still: lass ihren Zahnradring in den einer Zugfeder greifen.
+
+> The Escapement is unlinked: its gear ring must mesh with the gear field.
+de Die Hemmung ist getrennt: ihr Zahnradring muss in das Getriebefeld greifen.
+
+> Only a Springer can JUMP.
+de Nur ein Springer kann SPRINGEN.
+
+> It is already jumping.
+de Er springt bereits.
+
+> The spring is still winding back: JUMP in %d s.
+de Die Feder wird noch aufgezogen: SPRINGEN in %d s.
+
+> It has run down: wind it up first.
+de Er ist abgelaufen: zieh ihn zuerst auf.
+
+> Jumping UP onto high ground needs HIGH LEAP: research it at the Escapement.
+de Hinauf auf eine Anhöhe zu springen braucht HOCHSPRUNG: erforsche ihn in der Hemmung.
+
+> No room to land there.
+de Dort ist kein Platz zum Landen.
+
+> A Springer can only jump up where you can see.
+de Ein Springer kann nur dorthin hinaufspringen, wo du sehen kannst.
+
+> Too close to jump.
+de Zu nah zum Springen.
+
+> JUMP
+de SPRINGEN
+
+> Jump
+de Springen
+
+> Tap where: after a short crouch the Springer leaps up to %d tiles along an arc (each Springer selected, to its own spot of the group). Flat ground and down a cliff any time; %s Not onto water, cliffs or buildings. It cannot shoot in the air; the spring winds back in %d s.
+de Tippe auf das Ziel: nach kurzem Hocken springt der Springer bis zu %d Felder im Bogen (jeder ausgewählte Springer zu seinem eigenen Platz in der Gruppe). Auf ebenen Boden und eine Klippe hinab jederzeit; %s Nicht auf Wasser, Klippen oder Gebäude. In der Luft kann er nicht schießen; die Feder zieht sich in %d s wieder auf.
+
+> UP onto high ground too, where you can see (HIGH LEAP).
+de auch HINAUF auf eine Anhöhe, wo du sehen kannst (HOCHSPRUNG).
+
+> UP onto high ground once HIGH LEAP is researched at the Escapement (and only where you can see).
+de HINAUF auf eine Anhöhe, sobald HOCHSPRUNG in der Hemmung erforscht ist (und nur wo du sehen kannst).
+
+> Tap where to JUMP (up to 5 tiles; up a cliff only with HIGH LEAP, where you can see)
+de Tippe auf das Ziel zum SPRINGEN (bis zu 5 Felder; eine Klippe hinauf nur mit HOCHSPRUNG, wo du sehen kannst)
+
+> Click where to JUMP (up to 5 tiles; up a cliff only with HIGH LEAP, where you can see)
+de Klicke auf das Ziel zum SPRINGEN (bis zu 5 Felder; eine Klippe hinauf nur mit HOCHSPRUNG, wo du sehen kannst)
+
+> NEEDS MAINSPRING: its ring meshes with no Mainspring, so it stands idle (no research, no Springers). Build a Mainspring right beside it.
+de BRAUCHT ZUGFEDER: sein Ring greift in keine Zugfeder, also steht es still (keine Forschung, keine Springer). Baue eine Zugfeder direkt daneben.
+
+> Working: its ring meshes with a Mainspring. Springers can be made at the Light Works%s.
+de Arbeitet: sein Ring greift in eine Zugfeder. Springer können im Leichtwerk gebaut werden%s.
+
+> ; HIGH LEAP can be researched here
+de ; HOCHSPRUNG kann hier erforscht werden
+
+> In the air.
+de In der Luft.
+
+> JUMP ready
+de SPRUNG bereit
+
+> JUMP in %d s
+de SPRUNG in %d s
+
+> HIGH LEAP: it can jump up onto high ground it can see.
+de HOCHSPRUNG: er kann auf eine Anhöhe springen, die er sieht.
+
+> Flat and down only (HIGH LEAP at the Escapement: up too).
+de Nur eben und abwärts (HOCHSPRUNG in der Hemmung: auch aufwärts).
+

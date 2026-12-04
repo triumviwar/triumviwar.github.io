@@ -1,0 +1,719 @@
+# German (de) for tools/i18n/82_world_war.txt (glossary: tools/i18n/glossary_de.txt)
+
+> WORLD WAR
+de WELTKRIEG
+
+> The Crown, the Clockwork and the Brood fight for the whole world, region by region. One turn is a season: march your armies, raise new ones, build, and fight every battle on the field or let it be decided at once. Not the campaign's story: a war of your own.
+de Die Krone, das Uhrwerk und die Brut kämpfen um die ganze Welt, Region um Region. Ein Zug ist eine Jahreszeit: Lass deine Armeen marschieren, stelle neue auf, baue und schlage jede Schlacht auf dem Feld oder lass sie sofort entscheiden. Nicht die Geschichte der Kampagne: ein Krieg ganz für dich.
+
+> YOUR WARS
+de DEINE KRIEGE
+
+> %s, season %d
+de %s, Jahreszeit %d
+
+> won by %s
+de gewonnen von %s
+
+> CONTINUE
+de FORTSETZEN
+
+> A NEW WAR
+de EIN NEUER KRIEG
+
+> HOW TO WIN
+de WIE MAN GEWINNT
+
+> THE LAST SEASON
+de DIE LETZTE JAHRESZEIT
+
+> STORY HEROES
+de HELDEN DER GESCHICHTE
+
+> A war always ends at its last season: then the side holding the most land wins. Story heroes lead armies: Lord Fairleigh, Captain Ruggieri and Lieutenant Valadares for the Crown, Meister Hollweg for the Clockwork (+10% to the army each leads). The Brood has no heroes: its armies grow back in its swamps.
+de Ein Krieg endet immer mit seiner letzten Jahreszeit: Dann gewinnt die Seite mit dem meisten Land. Helden der Geschichte führen Armeen: Lord Fairleigh, Hauptmann Ruggieri und Leutnant Valadares für die Krone, Meister Hollweg für das Uhrwerk (+10% für die Armee, die jeder führt). Die Brut hat keine Helden: Ihre Armeen wachsen in ihren Sümpfen nach.
+
+> START THE WAR
+de KRIEG BEGINNEN
+
+> At least two sides must be in the war.
+de Mindestens zwei Seiten müssen am Krieg teilnehmen.
+
+> NO LAST SEASON
+de KEINE LETZTE JAHRESZEIT
+
+> %d SEASONS (%d YEARS)
+de %d JAHRESZEITEN (%d JAHRE)
+
+> END TURN
+de ZUG BEENDEN
+
+> (season %d of %d)
+de (Jahreszeit %d von %d)
+
+> %s's turn
+de %s ist am Zug
+
+> Gold %d  ·  income %d, upkeep %d a season  ·  lands %d, key regions %d
+de Gold %d  ·  Einkommen %d, Unterhalt %d pro Jahreszeit  ·  Länder %d, Schlüsselregionen %d
+
+> The war is over.
+de Der Krieg ist vorbei.
+
+> %s is moving...
+de %s zieht...
+
+> Tap a glowing region to march there (a dotted line is a sea crossing). Tap the army again to let it go.
+de Tippe eine leuchtende Region an, um dorthin zu marschieren (eine gepunktete Linie ist eine Seeüberfahrt). Tippe die Armee nochmal an, um sie loszulassen.
+
+> This army has marched this season. Pick another army, or END TURN.
+de Diese Armee ist in dieser Jahreszeit schon marschiert. Wähle eine andere Armee oder ZUG BEENDEN.
+
+> Your armies are the discs with a gold ring. Tap one, then a glowing region to march. Tap a region of yours to build or raise soldiers. Then END TURN.
+de Deine Armeen sind die Scheiben mit einem goldenen Ring. Tippe eine an, dann eine leuchtende Region, um zu marschieren. Tippe eine deiner Regionen an, um zu bauen oder Soldaten aufzustellen. Dann ZUG BEENDEN.
+
+> capital
+de Hauptstadt
+
+> key region
+de Schlüsselregion
+
+> port
+de Hafen
+
+> Held by: %s
+de Gehalten von: %s
+
+> Worth %d: %d gold a season to %s.
+de Wert %d: %d Gold pro Jahreszeit an %s.
+
+> Unrest %d of 100 (from 40 it may rise and break free).
+de Unruhe %d von 100 (ab 40 kann sie sich erheben und frei werden).
+
+> Building: %s.
+de Gebäude: %s.
+
+> none
+de keines
+
+> Worth %d. Free land, held by its own militia (strength %d).
+de Wert %d. Freies Land, gehalten von seiner eigenen Miliz (Stärke %d).
+
+> BUILD (one a region)
+de BAUEN (eines je Region)
+
+> %s  (%d gold)
+de %s  (%d Gold)
+
+> RAISE SOLDIERS
+de SOLDATEN AUFSTELLEN
+
+> %d %s, strength %d.
+de %d %s, Stärke %d.
+
+> Soldiers are raised at your capital and in regions with your %s.
+de Soldaten werden in deiner Hauptstadt und in Regionen mit deinem Gebäude %s aufgestellt.
+
+> %s's army: strength %d
+de Armee von %s: Stärke %d
+
+> Veterans: +%d%% strength.
+de Veteranen: +%d%% Stärke.
+
+> Led by %s.
+de Geführt von %s.
+
+> It has marched this season.
+de Sie ist in dieser Jahreszeit schon marschiert.
+
+> It can march: tap a glowing region.
+de Sie kann marschieren: Tippe eine leuchtende Region an.
+
+> MARCH WITH THIS ARMY
+de MIT DIESER ARMEE MARSCHIEREN
+
+> SPLIT IN TWO
+de IN ZWEI TEILEN
+
+> Half of each kind of soldier forms a second army here.
+de Die Hälfte jeder Soldatenart bildet hier eine zweite Armee.
+
+> soldiers can be raised here
+de hier können Soldaten aufgestellt werden
+
+> +%d to its defence
+de +%d auf ihre Verteidigung
+
+> -%d unrest a season
+de -%d Unruhe pro Jahreszeit
+
+> +%d%% income
+de +%d%% Einkommen
+
+> +10% more for each Trade Post next to it
+de +10% mehr für jeden Handelsposten daneben
+
+> the land becomes wet: the Clockwork rusts in it
+de das Land wird nass: Das Uhrwerk rostet darin
+
+> armies here get back 10% a season
+de Armeen hier erholen sich um 10% pro Jahreszeit
+
+> Pass the device to the player of %s.
+de Gib das Gerät an den Spieler von %s weiter.
+
+> New to this? Press HELP at the top at any time.
+de Neu hier? Drücke jederzeit oben auf HILFE.
+
+> %s: %s's turn
+de %s: %s ist am Zug
+
+> %s attacks %s, held by %s.
+de %s greift %s an, gehalten von %s.
+
+> Attacker: %s (strength %d with its bonuses).
+de Angreifer: %s (Stärke %d mit ihren Boni).
+
+> Defender: %s, and the region's guard %d (strength %d with its bonuses).
+de Verteidiger: %s und die Wache der Region %d (Stärke %d mit ihren Boni).
+
+> If it is decided at once, your side wins about %d times in 100.
+de Wird sofort entschieden, gewinnt deine Seite etwa %d von 100 Mal.
+
+> FIGHT IT: play the battle yourself on a %s map with exactly these armies; the survivors go back to the world map.
+de SELBST KÄMPFEN: Spiel die Schlacht selbst auf einer Karte vom Typ %s mit genau diesen Armeen; die Überlebenden kehren auf die Weltkarte zurück.
+
+> BATTLE OF %s
+de SCHLACHT VON %s
+
+> no army
+de keine Armee
+
+> WHAT HAPPENED (newest first)
+de WAS GESCHAH (neueste zuerst)
+
+> %s: %d regions, %d key regions%s.
+de %s: %d Regionen, %d Schlüsselregionen%s.
+
+>  (fallen)
+de  (gefallen)
+
+> %s WINS THE WAR
+de %s GEWINNT DEN KRIEG
+
+> NO ONE WINS THE WAR
+de NIEMAND GEWINNT DEN KRIEG
+
+> HOW THE WORLD WAR WORKS
+de SO FUNKTIONIERT DER WELTKRIEG
+
+> The war begins: %s.
+de Der Krieg beginnt: %s.
+
+> A storm at sea: %s's army sailing to %s loses a fifth of its men.
+de Ein Sturm auf See: Die Armee von %s auf dem Weg nach %s verliert ein Fünftel ihrer Männer.
+
+> The Brood can't live in the cold: %s is laid waste and left free.
+de Die Brut kann in der Kälte nicht leben: %s wird verwüstet und frei gelassen.
+
+> The Queen is dead: %s took %s and the Brood is broken.
+de Die Königin ist tot: %s hat %s eingenommen und die Brut ist gebrochen.
+
+> Income %d gold, upkeep of armies and far lands %d.
+de Einkommen %d Gold, Unterhalt der Armeen und fernen Länder %d.
+
+> The treasury is empty: unpaid soldiers desert (each army loses %d%%).
+de Die Staatskasse ist leer: Unbezahlte Soldaten desertieren (jede Armee verliert %d%%).
+
+> Rust: the army at %s loses %d%% of its men.
+de Rost: Die Armee in %s verliert %d%% ihrer Männer.
+
+> The war is over: %s wins.
+de Der Krieg ist vorbei: %s gewinnt.
+
+> Horsemen
+de Reiter
+
+> Field Cannons
+de Feldkanonen
+
+> Clock Soldiers
+de Uhrwerksoldaten
+
+> Springers
+de Springer
+
+> Brutes
+de Brecher
+
+> Fort
+de Fort
+
+> Market
+de Markt
+
+> Works
+de Werk
+
+> Trade Post
+de Handelsposten
+
+> Nest
+de Nest
+
+> Swamp
+de Sumpf
+
+> Never falls back in disorder: loses only half as much when beaten.
+de Weicht nie in Unordnung zurück: verliert bei einer Niederlage nur halb so viel.
+
+> His guns: +15% more when attacking a region with a building or a capital.
+de Seine Geschütze: +15% mehr beim Angriff auf eine Region mit einem Gebäude oder eine Hauptstadt.
+
+> Lieutenant Valadares
+de Leutnant Valadares
+
+> Knows the sea and the jungle: no storms, no jungle penalty, +10% in the jungle.
+de Kennt das Meer und den Dschungel: keine Stürme, kein Dschungelnachteil, +10% im Dschungel.
+
+> His army never rusts, at sea or in the wet.
+de Seine Armee rostet nie, weder auf See noch im Nassen.
+
+> EASY COMPUTER
+de LEICHTER COMPUTER
+
+> NORMAL COMPUTER
+de NORMALER COMPUTER
+
+> HARD COMPUTER
+de SCHWERER COMPUTER
+
+> NOT IN THIS WAR
+de NICHT IN DIESEM KRIEG
+
+> TAKE THE ENEMY CAPITALS
+de DIE FEINDLICHEN HAUPTSTÄDTE NEHMEN
+
+> HOLD 8 OF THE 15 KEY REGIONS
+de 8 DER 15 SCHLÜSSELREGIONEN HALTEN
+
+> THE MOST LAND AT THE LAST SEASON
+de DAS MEISTE LAND IN DER LETZTEN JAHRESZEIT
+
+> Temperate land: good for everyone.
+de Gemäßigtes Land: gut für alle.
+
+> Cold land: the Brood can't live here (its armies lose 30% a season, more in winter) and can't hold it.
+de Kaltes Land: Die Brut kann hier nicht leben (ihre Armeen verlieren 30% pro Jahreszeit, mehr im Winter) und es nicht halten.
+
+> Wet land: the Clockwork rusts here (its armies lose 10% a season); the Brood fights well here.
+de Nasses Land: Das Uhrwerk rostet hier (seine Armeen verlieren 10% pro Jahreszeit); die Brut kämpft hier gut.
+
+> Jungle: the Brood's home ground; the Clockwork rusts here.
+de Dschungel: die Heimat der Brut; das Uhrwerk rostet hier.
+
+> Desert: poor land for the Brood.
+de Wüste: schlechtes Land für die Brut.
+
+> WHAT THIS IS
+de WAS DAS IST
+
+> A war for the whole world. Each side holds regions; each turn is one season. On your turn you march your armies, raise soldiers and put up buildings, then press END TURN. The computers then play their turns quickly.
+de Ein Krieg um die ganze Welt. Jede Seite hält Regionen; jeder Zug ist eine Jahreszeit. In deinem Zug lässt du deine Armeen marschieren, stellst Soldaten auf und errichtest Gebäude, dann drückst du ZUG BEENDEN. Die Computer spielen ihre Züge dann schnell.
+
+> ARMIES
+de ARMEEN
+
+> An army is a disc on the map in its side's colour; the number is its strength (the worth of its soldiers in gold). A gold ring means it can still march this season. Tap it, then tap a glowing region next to it. A dotted line is a sea lane between two ports: armies may sail along it (one crossing in ten meets a storm and loses a fifth of its men).
+de Eine Armee ist eine Scheibe auf der Karte in der Farbe ihrer Seite; die Zahl ist ihre Stärke (der Wert ihrer Soldaten in Gold). Ein goldener Ring heißt, dass sie in dieser Jahreszeit noch marschieren kann. Tippe sie an, dann eine leuchtende Region daneben. Eine gepunktete Linie ist ein Seeweg zwischen zwei Häfen: Armeen können ihn entlangsegeln (eine von zehn Überfahrten gerät in einen Sturm und verliert ein Fünftel ihrer Männer).
+
+> BATTLES
+de SCHLACHTEN
+
+> Marching into a region held by another side, or by free militia, starts a battle. If both sides have armies and one is yours, you choose: FIGHT IT (play it yourself as a skirmish on a map of that kind of land, with exactly the armies on the world map, and the survivors are carried back) or AUTO-RESOLVE (decided at once: strength against strength, the defender's bonus, the land, a little luck). The loser falls back to a region of its own next door, or is lost. Winners become veterans: +10% strength a rank, up to three.
+de Marschiert man in eine Region, die eine andere Seite oder freie Miliz hält, beginnt eine Schlacht. Haben beide Seiten Armeen und ist eine davon deine, wählst du: SELBST KÄMPFEN (spiel sie selbst als Gefecht auf einer Karte dieser Landart, mit genau den Armeen der Weltkarte, und die Überlebenden werden zurückgebracht) oder AUTOMATISCH (sofort entschieden: Stärke gegen Stärke, der Bonus des Verteidigers, das Land, ein wenig Glück). Der Verlierer zieht sich in eine eigene Nachbarregion zurück oder geht verloren. Sieger werden Veteranen: +10% Stärke pro Rang, bis zu drei.
+
+> DEFENCE
+de VERTEIDIGUNG
+
+> A defender gets +20% (+35% at a capital), and the region's own guard: its worth x 250, a capital 1,500 more (less as the war goes on), and a Fort, Works or Nest adds 400. Capitals are hard to take. An army far from its capital fights a little weaker (its supply lines are long).
+de Ein Verteidiger bekommt +20% (+35% in einer Hauptstadt) und die eigene Wache der Region: ihr Wert x 250, eine Hauptstadt 1.500 mehr (weniger, je länger der Krieg dauert), und ein Fort, Werk oder Nest fügt 400 hinzu. Hauptstädte sind schwer einzunehmen. Eine Armee weit von ihrer Hauptstadt kämpft etwas schwächer (ihre Nachschubwege sind lang).
+
+> MONEY
+de GELD
+
+> Each region pays gold every season (its worth x 50, less where your side lives badly). The more land you hold, the less each new region adds. Armies cost 8% of their worth a season to keep, and regions far from your capital cost more (a sea crossing counts as two steps).
+de Jede Region zahlt jede Jahreszeit Gold (ihr Wert x 50, weniger, wo deine Seite schlecht lebt). Je mehr Land du hältst, desto weniger bringt jede neue Region. Armeen kosten pro Jahreszeit 8% ihres Werts an Unterhalt, und Regionen fern deiner Hauptstadt kosten mehr (eine Seeüberfahrt zählt als zwei Schritte).
+
+> UNREST
+de UNRUHE
+
+> Regions far from your capital (or from your nearest Fort, Works or Nest), or in a climate your side hates, grow restless; a big empire is restless everywhere. Above 40 a region may rise and become free again. An army standing there, a Church, a Regulator or a Nest calm it.
+de Regionen fern deiner Hauptstadt (oder deines nächsten Forts, Werks oder Nests) oder in einem Klima, das deine Seite hasst, werden unruhig; ein großes Reich ist überall unruhig. Über 40 kann sich eine Region erheben und wieder frei werden. Eine dort stehende Armee, eine Kirche, ein Regulator oder ein Nest beruhigen sie.
+
+> THE SIDES
+de DIE SEITEN
+
+> THE CROWN (purple) holds Rome; it fights a little better in temperate land and dislikes the jungle and the desert; Churches calm its lands, Forts raise its soldiers. THE CLOCKWORK (red) holds Nuremberg; it fights a little better in temperate land and earns as well in the cold; it RUSTS in wet land and the jungle (10% a season, 5% at each sea crossing), and its Trade Posts earn more side by side. THE BROOD (green) is the creatures of its Queen in the Amazon; it CAN'T LIVE IN THE COLD (30% a season, and it can't hold cold land), it fights well in the jungle and the wetlands, its creatures hunt men well (+25% against the Crown, +5% against the Clockwork) but a tenth die in the ships' holds at each sea crossing, and its Swamps turn land wet.
+de DIE KRONE (lila) hält Rom; sie kämpft in gemäßigtem Land etwas besser und mag weder Dschungel noch Wüste; Kirchen beruhigen ihre Länder, Forts stellen ihre Soldaten auf. DAS UHRWERK (rot) hält Nürnberg; es kämpft in gemäßigtem Land etwas besser und verdient in der Kälte genauso gut; im nassen Land und im Dschungel ROSTET es (10% pro Jahreszeit, 5% bei jeder Seeüberfahrt), und seine Handelsposten verdienen nebeneinander mehr. DIE BRUT (grün) sind die Kreaturen ihrer Königin im Amazonas; sie KANN IN DER KÄLTE NICHT LEBEN (30% pro Jahreszeit, und sie kann kaltes Land nicht halten), sie kämpft gut im Dschungel und in Feuchtgebieten, ihre Kreaturen jagen Menschen gut (+25% gegen die Krone, +5% gegen das Uhrwerk), aber ein Zehntel stirbt bei jeder Seeüberfahrt in den Laderäumen der Schiffe, und ihre Sümpfe machen Land nass.
+
+> WINNING
+de SIEG
+
+> A side whose capital is taken is out of the war (for the Brood: the Queen is dead). The war ends when one side is left, or (by the setup) when a side holds 8 of the 15 key regions (the diamonds; capitals are stars), and always at the last season: then the most land wins.
+de Eine Seite, deren Hauptstadt eingenommen wird, scheidet aus dem Krieg aus (für die Brut: Die Königin ist tot). Der Krieg endet, wenn nur noch eine Seite übrig ist, oder (je nach Einstellung) wenn eine Seite 8 der 15 Schlüsselregionen hält (die Rauten; Hauptstädte sind Sterne), und immer in der letzten Jahreszeit: Dann gewinnt das meiste Land.
+
+> SAVING
+de SPEICHERN
+
+> The war is saved at the end of every turn. SAVE & LEAVE goes back to your wars; CONTINUE there brings it back.
+de Der Krieg wird am Ende jedes Zugs gespeichert. SPEICHERN & VERLASSEN führt zurück zu deinen Kriegen; FORTSETZEN dort holt ihn zurück.
+
+> Free lands
+de Freie Länder
+
+> Spring
+de Frühling
+
+> Summer
+de Sommer
+
+> Winter
+de Winter
+
+> %s is wounded and carried back to %s.
+de %s ist verwundet und wird nach %s zurückgebracht.
+
+> That army can't go there this turn.
+de Diese Armee kann in diesem Zug nicht dorthin.
+
+> The army was lost at sea.
+de Die Armee ging auf See verloren.
+
+> The armies join.
+de Die Armeen vereinen sich.
+
+> %s wins at %s.
+de %s siegt bei %s.
+
+> %s holds %s against %s.
+de %s hält %s gegen %s.
+
+> %s's army falls back to %s.
+de Die Armee von %s zieht sich nach %s zurück.
+
+> %s's army has nowhere to fall back to and is lost.
+de Die Armee von %s kann sich nirgendwohin zurückziehen und ist verloren.
+
+> %s has fallen: %s took %s.
+de %s ist gefallen: %s hat %s eingenommen.
+
+> %s wins the battle of %s.
+de %s gewinnt die Schlacht von %s.
+
+> %s holds %s in the battle against %s.
+de %s hält %s in der Schlacht gegen %s.
+
+> Not one of your buildings.
+de Keines deiner Gebäude.
+
+> You don't hold this region.
+de Du hältst diese Region nicht.
+
+> This region already has a building.
+de Diese Region hat schon ein Gebäude.
+
+> Something was built here this season.
+de Hier wurde in dieser Jahreszeit schon etwas gebaut.
+
+> No swamp grows here (too cold or too dry).
+de Hier wächst kein Sumpf (zu kalt oder zu trocken).
+
+> An enemy army stands here.
+de Hier steht eine feindliche Armee.
+
+> Not one of your regiments.
+de Keines deiner Regimenter.
+
+> Armies are raised only at your capital and your %s.
+de Armeen werden nur in deiner Hauptstadt und deinen Gebäuden %s aufgestellt.
+
+> Cold: the army at %s loses %d%% of its creatures.
+de Kälte: Die Armee in %s verliert %d%% ihrer Kreaturen.
+
+> %s is back and leads the army at %s.
+de %s ist zurück und führt die Armee in %s.
+
+> %s rises against %s and is free again.
+de %s erhebt sich gegen %s und ist wieder frei.
+
+> A plague year: every army in the jungle or the wetlands loses a tenth.
+de Ein Seuchenjahr: Jede Armee im Dschungel oder in den Feuchtgebieten verliert ein Zehntel.
+
+> A council meets in Rome: the Crown's lands grow calmer this season.
+de In Rom tagt ein Konzil: Die Länder der Krone werden in dieser Jahreszeit ruhiger.
+
+> A council meets in Rome, but Rome is not the Crown's: nothing comes of it.
+de In Rom tagt ein Konzil, aber Rom gehört nicht der Krone: Es kommt nichts dabei heraus.
+
+> A season of storms: sea crossings meet storms three times as often.
+de Eine Jahreszeit der Stürme: Seeüberfahrten geraten dreimal so oft in Stürme.
+
+> A good harvest: every side gets 100 gold.
+de Eine gute Ernte: Jede Seite erhält 100 Gold.
+
+> %s begins.
+de %s beginnt.
+
+> The war is over: no one is left.
+de Der Krieg ist vorbei: Niemand ist übrig.
+
+> SAVE & LEAVE
+de SPEICHERN & GEHEN
+
+> AUTO-RESOLVE
+de AUTOMATISCH
+
+> FIGHT IT
+de SELBST KÄMPFEN
+
+> LOOK AT THE MAP
+de KARTE ANSEHEN
+
+> BACK TO THE WARS
+de ZURÜCK ZU DEN KRIEGEN
+
+> Delete this war for good?
+de Diesen Krieg endgültig löschen?
+
+> capital Rome; forts, churches, markets
+de Hauptstadt Rom; Festungen, Kirchen, Märkte
+
+> capital Nuremberg; works and trade posts; rusts in the wet
+de Hauptstadt Nürnberg; Werke und Handelsposten; rostet in der Nässe
+
+> its Queen in the Amazon; nests and swamps; can't live in the cold
+de seine Königin im Amazonas; Nester und Sümpfe; kann in der Kälte nicht leben
+
+> LOG
+de LOG
+
+> temperate
+de gemäßigt
+
+> cold
+de kalt
+
+> wet
+de nass
+
+> jungle
+de Dschungel
+
+> desert
+de Wüste
+
+> No one
+de Niemand
+
+> no one
+de niemand
+
+> Naples
+de Neapel
+
+> Milan
+de Mailand
+
+> Low Countries
+de Niederlande
+
+> Rhineland
+de Rheinland
+
+> Saxony
+de Sachsen
+
+> Vienna
+de Wien
+
+> Hungary
+de Ungarn
+
+> Poland
+de Polen
+
+> Muscovy
+de Moskowien
+
+> Scandinavia
+de Skandinavien
+
+> London
+de London
+
+> Scotland
+de Schottland
+
+> Lisbon
+de Lissabon
+
+> Castile
+de Kastilien
+
+> Andalusia
+de Andalusien
+
+> Constantinople
+de Konstantinopel
+
+> Morocco
+de Marokko
+
+> Egypt
+de Ägypten
+
+> Sahara
+de Sahara
+
+> Guinea
+de Guinea
+
+> Kongo
+de Kongo
+
+> Luanda
+de Luanda
+
+> Ethiopia
+de Äthiopien
+
+> Mozambique
+de Mosambik
+
+> The Cape
+de Das Kap
+
+> Arabia
+de Arabien
+
+> Persia
+de Persien
+
+> Goa
+de Goa
+
+> Bengal
+de Bengalen
+
+> Malacca
+de Malakka
+
+> Canton
+de Kanton
+
+> Manila
+de Manila
+
+> Nagasaki
+de Nagasaki
+
+> Siberia
+de Sibirien
+
+> Tartary
+de Tatarei
+
+> New Holland
+de Neuholland
+
+> Quebec
+de Quebec
+
+> New England
+de Neuengland
+
+> Ohio
+de Ohio
+
+> Louisiana
+de Louisiana
+
+> Great Plains
+de Große Ebenen
+
+> New Spain
+de Neuspanien
+
+> California
+de Kalifornien
+
+> Caribbean
+de Karibik
+
+> New Granada
+de Neugranada
+
+> Peru
+de Peru
+
+> The Amazon
+de Der Amazonas
+
+> Pará
+de Pará
+
+> Bahia
+de Bahia
+
+> Minas Gerais
+de Minas Gerais
+
+> Rio de Janeiro
+de Rio de Janeiro
+
+> Mato Grosso
+de Mato Grosso
+
+> The Plate
+de La Plata
+
+> Patagonia
+de Patagonien
+
+> CALL IT OFF
+de ABBLASEN
+
+> RETREAT
+de RÜCKZUG
+
+> CALL IT OFF: your army turns back and stays in %s; nothing is lost, but its march this season is spent.
+de ABBLASEN: Deine Armee kehrt um und bleibt in %s; nichts geht verloren, aber ihr Marsch in dieser Jahreszeit ist verbraucht.
+
+> RETREAT: your army falls back to %s and loses %d%% of its men to the rear guard; %s is given up to %s.
+de RÜCKZUG: Deine Armee weicht nach %s zurück und verliert %d%% ihrer Männer an die Nachhut; %s wird %s überlassen.
+
+> %s calls off the attack on %s.
+de %s bricht den Angriff auf %s ab.
+
+> %s's army retreats from %s to %s; %s takes %s.
+de Die Armee von %s zieht sich von %s nach %s zurück; %s nimmt %s ein.
+
+> There is no army here to take away.
+de Hier gibt es keine Armee zum Abziehen.
+
+> A capital is never given up: its army must stand and fight.
+de Eine Hauptstadt wird nie aufgegeben: Ihre Armee muss standhalten und kämpfen.
+
+> NO WAY OUT: no region of your side next door is free of the enemy. Your army must fight.
+de KEIN AUSWEG: Keine angrenzende Region deiner Seite ist frei vom Feind. Deine Armee muss kämpfen.
+
+> A WAY OUT
+de EIN AUSWEG
+
+> The battle question shows your odds. Attacking, CALL IT OFF turns your army back: it stays where it was and loses nothing, but its march this season is spent. Defending, RETREAT takes your army to the safest region of yours next door, losing a tenth of its men, and gives the region up. A capital is never given up, and with no free region of yours next door there is no way out. A march into a region with no army in it asks first only when you would probably lose. The computers retreat and call off too when it is hopeless.
+de Die Kampffrage zeigt deine Chancen. Im Angriff lässt ABBLASEN deine Armee umkehren: Sie bleibt, wo sie war, und verliert nichts, aber ihr Marsch in dieser Jahreszeit ist verbraucht. In der Verteidigung führt RÜCKZUG deine Armee in die sicherste angrenzende Region deiner Seite; sie verliert ein Zehntel ihrer Männer, und die Region wird aufgegeben. Eine Hauptstadt wird nie aufgegeben, und ohne freie angrenzende Region deiner Seite gibt es keinen Ausweg. Ein Marsch in eine Region ohne Armee fragt nur dann zuerst, wenn du wahrscheinlich verlieren würdest. Auch die Computer ziehen sich zurück oder blasen ab, wenn es hoffnungslos ist.
+
+> %s attacks %s, held by its free militia.
+de %s greift %s an, gehalten von seiner freien Miliz.
+

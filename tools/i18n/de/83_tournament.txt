@@ -1,0 +1,647 @@
+# German (de) for tools/i18n/83_tournament.txt (glossary: tools/i18n/glossary_de.txt)
+
+> TOURNAMENTS
+de TURNIERE
+
+> Run a whole tournament inside the game: brackets, best-of series, map vetoes, faction rules, check-in, results reported by the games themselves, replays and spectators. Online, offline or between computer players.
+de Ein ganzes Turnier im Spiel: Turnierbäume, Best-of-Serien, Karten-Vetos, Fraktionsregeln, Check-in, Ergebnisse, die die Spiele selbst melden, Replays und Zuschauer. Online, offline oder zwischen Computerspielern.
+
+> MAKE A TOURNAMENT
+de TURNIER ERSTELLEN
+
+> JOIN ONE
+de BEITRETEN
+
+> TOURNAMENT CODE
+de TURNIERCODE
+
+> YOUR NAME
+de DEIN NAME
+
+> Type the code the organiser gave you.
+de Gib den Code ein, den dir der Veranstalter gegeben hat.
+
+> Type your name.
+de Gib deinen Namen ein.
+
+> Set the relay address on the ONLINE page first.
+de Stelle zuerst auf der ONLINE-Seite die Relay-Adresse ein.
+
+> PASTE A TOURNAMENT FILE CODE (TOUR1:...)
+de TURNIER-DATEICODE EINFÜGEN (TOUR1:...)
+
+> OPEN IT
+de ÖFFNEN
+
+> That is not a tournament code.
+de Das ist kein Turniercode.
+
+> YOUR TOURNAMENTS
+de DEINE TURNIERE
+
+> Delete this tournament?
+de Dieses Turnier löschen?
+
+> TOURNAMENTS YOU JOINED
+de BEIGETRETENE TURNIERE
+
+> sign-up open
+de Anmeldung offen
+
+> under way
+de läuft
+
+> over
+de vorbei
+
+> players
+de Spieler
+
+> champion: %s
+de Champion: %s
+
+> My tournament
+de Mein Turnier
+
+> NAME
+de NAME
+
+> KIND
+de ART
+
+> FORMAT
+de FORMAT
+
+> SERIES
+de SERIE
+
+> Best of 1
+de Best of 1
+
+> Best of 3
+de Best of 3
+
+> Best of 5
+de Best of 5
+
+> Best of 7
+de Best of 7
+
+> THE FINAL
+de DAS FINALE
+
+> MAPS
+de KARTEN
+
+> NEXT MAP
+de NÄCHSTE KARTE
+
+> The loser of a game picks the next map
+de Der Verlierer eines Spiels wählt die nächste Karte
+
+> SEEDING
+de SETZUNG
+
+> By hand (the players' list order)
+de Von Hand (Reihenfolge der Spielerliste)
+
+> CHECK-IN
+de CHECK-IN
+
+> Yes: only those who check in play
+de Ja: Nur wer eincheckt, spielt
+
+> TIME LIMIT
+de ZEITLIMIT
+
+> 15 minutes
+de 15 Minuten
+
+> 20 minutes
+de 20 Minuten
+
+> 30 minutes
+de 30 Minuten
+
+> 2 groups
+de 2 Gruppen
+
+> 4 groups
+de 4 Gruppen
+
+> 8 groups
+de 8 Gruppen
+
+> OUT OF EACH GROUP
+de AUS JEDER GRUPPE
+
+> Top 1
+de Top 1
+
+> Top 2
+de Top 2
+
+> Top 4
+de Top 4
+
+> The time limit: at the bell, the side clearly ahead (its income earned plus twice its army, at least 10% more than the other's) wins the game; with no clear leader the game is played again (at most twice, then the higher score wins). Groups apply only to 'Groups, then playoffs'.
+de Das Zeitlimit: Beim Glockenschlag gewinnt die Seite, die klar vorne liegt (ihr verdientes Einkommen plus das Doppelte ihrer Armee, mindestens 10% mehr als die andere); ohne klaren Führenden wird das Spiel wiederholt (höchstens zweimal, dann gewinnt die höhere Punktzahl). Gruppen gelten nur für „Gruppen, dann Playoffs“.
+
+> MAP POOL
+de KARTENPOOL
+
+> MAKE IT
+de ERSTELLEN
+
+> Tournament
+de Turnier
+
+> Calling the desk...
+de Rufe den Schalter...
+
+> Opening the desk...
+de Öffne den Schalter...
+
+> The desk is open: players join with the code %s.
+de Der Schalter ist offen: Spieler treten mit dem Code %s bei.
+
+> The desk closed (%s). It opens again in a few seconds.
+de Der Schalter wurde geschlossen (%s). Er öffnet in einigen Sekunden wieder.
+
+> The desk is busy, waiting a moment...
+de Der Schalter ist beschäftigt, kurz warten...
+
+> The desk is busy. Try again in a moment.
+de Der Schalter ist beschäftigt. Versuche es gleich noch einmal.
+
+> The desk did not answer. Is the organiser's game open?
+de Der Schalter hat nicht geantwortet. Ist das Spiel des Veranstalters offen?
+
+> The tournament has already started.
+de Das Turnier hat schon begonnen.
+
+> The tournament is full.
+de Das Turnier ist voll.
+
+> That name is taken in this tournament.
+de Dieser Name ist in diesem Turnier schon vergeben.
+
+> You are not in this tournament.
+de Du bist nicht in diesem Turnier.
+
+> No such match.
+de Dieses Match gibt es nicht.
+
+> That is not your match.
+de Das ist nicht dein Match.
+
+> Not your ban now, or not a map in the pool.
+de Du bist gerade nicht mit Bannen dran, oder die Karte ist nicht im Pool.
+
+> Not your pick now.
+de Du bist gerade nicht mit Wählen dran.
+
+> That faction can't be played now.
+de Diese Fraktion kann jetzt nicht gespielt werden.
+
+> At least 2 players are needed.
+de Mindestens 2 Spieler werden gebraucht.
+
+> At least 2 players are needed (checked in).
+de Mindestens 2 Spieler werden gebraucht (eingecheckt).
+
+> Each group needs at least 2 players.
+de Jede Gruppe braucht mindestens 2 Spieler.
+
+> The map pool is empty.
+de Der Kartenpool ist leer.
+
+> Best of %d
+de Best of %d
+
+> CODE %s
+de CODE %s
+
+> COPY CODE
+de CODE KOPIEREN
+
+> YOUR MATCH: against %s  ›
+de DEIN MATCH: gegen %s  ›
+
+> BRACKET
+de TURNIERBAUM
+
+> STANDINGS
+de TABELLE
+
+> SCHEDULE
+de SPIELPLAN
+
+> PLAYERS
+de SPIELER
+
+> RULES
+de REGELN
+
+> THE CHAMPION
+de DER CHAMPION
+
+> The bracket is drawn when the organiser starts the tournament. Until then players join on the PLAYERS tab.
+de Der Turnierbaum wird gezogen, wenn der Veranstalter das Turnier startet. Bis dahin treten Spieler über den Reiter SPIELER bei.
+
+> FIT
+de EINPASSEN
+
+> PLAY EVERY GAME QUICKLY
+de ALLE SPIELE SCHNELL SPIELEN
+
+> WATCH THE NEXT GAME
+de NÄCHSTES SPIEL ANSEHEN
+
+> Nothing played yet.
+de Noch nichts gespielt.
+
+> GROUP
+de GRUPPE
+
+> THE FACTIONS' GAMES
+de DIE SPIELE DER FRAKTIONEN
+
+> won
+de gewonnen
+
+> lost
+de verloren
+
+> WON
+de GEWONNEN
+
+> LOST
+de VERLOREN
+
+> GAMES
+de SPIELE
+
+> DIFF
+de DIFF
+
+> BUCHHOLZ
+de BUCHHOLZ
+
+> FINAL PLACES
+de ENDPLATZIERUNG
+
+> KNOCKED OUT SO FAR
+de BISHER AUSGESCHIEDEN
+
+> PLAY NOW
+de JETZT SPIELEN
+
+> WAITING FOR PLAYERS
+de WARTE AUF SPIELER
+
+> PLAYED
+de GESPIELT
+
+> a bye
+de ein Freilos
+
+> DISPUTED
+de STRITTIG
+
+> PLAYERS (%d of %d)
+de SPIELER (%d von %d)
+
+> Players join from TOURNAMENTS > JOIN with the code %s and their name. Keep this page open (or the game running) while they join: your game is the tournament's desk.
+de Spieler treten über TURNIERE > BEITRETEN mit dem Code %s und ihrem Namen bei. Lass diese Seite offen (oder das Spiel laufen), während sie beitreten: Dein Spiel ist der Schalter des Turniers.
+
+> person
+de Person
+
+> checked in
+de eingecheckt
+
+> not checked in
+de nicht eingecheckt
+
+> left
+de ausgestiegen
+
+> CHECK IN
+de EINCHECKEN
+
+> Drop %s? Their matches still to play are lost by walkover.
+de %s entfernen? Die noch offenen Matches gehen kampflos verloren.
+
+> START THE TOURNAMENT
+de TURNIER STARTEN
+
+> LEAVE THE TOURNAMENT
+de TURNIER VERLASSEN
+
+> ADD A PLAYER
+de SPIELER HINZUFÜGEN
+
+> ADD
+de HINZUFÜGEN
+
+> ADD MYSELF
+de MICH HINZUFÜGEN
+
+> ADD A COMPUTER
+de COMPUTER HINZUFÜGEN
+
+> FILL WITH A FIELD OF 16
+de AUF 16 AUFFÜLLEN
+
+> Format
+de Format
+
+> Series
+de Serie
+
+> the final best of %d
+de das Finale Best of %d
+
+> Maps
+de Karten
+
+> the loser picks the next map
+de der Verlierer wählt die nächste Karte
+
+> Map pool
+de Kartenpool
+
+> Factions
+de Fraktionen
+
+> Seeding
+de Setzung
+
+> By hand
+de Von Hand
+
+> Check-in
+de Check-in
+
+> Time limit
+de Zeitlimit
+
+> %d minutes
+de %d Minuten
+
+> KEEP IT SAFE
+de SICHER AUFBEWAHREN
+
+> The tournament is saved on this device after every change. Its file code below holds all of it: paste it on TOURNAMENTS to open it again on another device (a new organiser), or keep it as a record.
+de Das Turnier wird nach jeder Änderung auf diesem Gerät gespeichert. Der Dateicode unten enthält alles: Füge ihn unter TURNIERE ein, um es auf einem anderen Gerät wieder zu öffnen (ein neuer Veranstalter), oder bewahre ihn als Aufzeichnung auf.
+
+> COPY THE FILE CODE
+de DATEICODE KOPIEREN
+
+> WHAT HAPPENED
+de WAS GESCHAH
+
+> winner: %s
+de Sieger: %s
+
+> DISPUTE: 
+de EINSPRUCH: 
+
+> %s reported the game; waiting for the other player (or the organiser).
+de %s hat das Spiel gemeldet; warte auf den anderen Spieler (oder den Veranstalter).
+
+> Banned: %s
+de Gebannt: %s
+
+> at the time limit
+de beim Zeitlimit
+
+> walkover
+de kampflos
+
+> set by the organiser
+de vom Veranstalter gesetzt
+
+> Game %d
+de Spiel %d
+
+> (replay on a player's device)
+de (Replay auf dem Gerät eines Spielers)
+
+> Waiting for the matches before it.
+de Warte auf die vorherigen Matches.
+
+> GAME %d
+de SPIEL %d
+
+> %s bans a map.
+de %s bannt eine Karte.
+
+> %s picks the map.
+de %s wählt die Karte.
+
+> Map: %s
+de Karte: %s
+
+> %s: choose your faction for this game.
+de %s: Wähle deine Fraktion für dieses Spiel.
+
+> Waiting for %s to choose a faction (they see it on their own screen).
+de Warte, bis %s eine Fraktion wählt (auf dem eigenen Bildschirm).
+
+> WATCH THIS GAME
+de DIESES SPIEL ANSEHEN
+
+> PLAY IT QUICKLY
+de SCHNELL SPIELEN
+
+> Play the game on your own devices (a skirmish or a friendly room), then enter who won.
+de Spielt das Spiel auf euren eigenen Geräten (ein Gefecht oder ein freundschaftlicher Raum), dann gib ein, wer gewonnen hat.
+
+> %s WON THIS GAME
+de %s HAT DIESES SPIEL GEWONNEN
+
+> PLAY YOUR MATCH
+de DEIN MATCH SPIELEN
+
+> You host the room %s: your opponent joins it from here.
+de Du hostest den Raum %s: Dein Gegner tritt ihm von hier bei.
+
+> Your opponent hosts the room %s: you join it from here (wait until they are in it).
+de Dein Gegner hostet den Raum %s: Du trittst ihm von hier bei (warte, bis er drin ist).
+
+> I WON THIS GAME
+de ICH HABE GEWONNEN
+
+> I LOST THIS GAME
+de ICH HABE VERLOREN
+
+> ORGANISER
+de VERANSTALTER
+
+> ACCEPT THE REPORT
+de MELDUNG ANNEHMEN
+
+> SET %d-%d
+de SETZE %d-%d
+
+> Set %s %d-%d %s?
+de %s %d-%d %s eintragen?
+
+> SET
+de SETZEN
+
+> A result can't be changed once a match after it has been played.
+de Ein Ergebnis kann nicht mehr geändert werden, sobald ein späteres Match gespielt wurde.
+
+> WALKOVER TO %s
+de KAMPFLOS FÜR %s
+
+> No clear leader at the time limit: the game is played again.
+de Kein klarer Führender beim Zeitlimit: Das Spiel wird wiederholt.
+
+> Your result was sent to the organiser.
+de Dein Ergebnis wurde an den Veranstalter gesendet.
+
+> The game was left before its end: no result was recorded.
+de Das Spiel wurde vor seinem Ende verlassen: Kein Ergebnis wurde eingetragen.
+
+> STOP AFTER THIS GAME
+de NACH DIESEM SPIEL STOPPEN
+
+> PLAYING A TOURNAMENT GAME QUICKLY
+de TURNIERSPIEL WIRD SCHNELL GESPIELT
+
+> game time
+de Spielzeit
+
+> CHAMPION
+de CHAMPION
+
+> THE BRACKET
+de DER TURNIERBAUM
+
+> UPPER BRACKET
+de OBERER BAUM
+
+> LOWER BRACKET
+de UNTERER BAUM
+
+> GRAND FINAL
+de GROSSES FINALE
+
+> PLAYOFFS
+de PLAYOFFS
+
+> Round %d
+de Runde %d
+
+> The bracket is drawn when the tournament starts.
+de Der Turnierbaum wird beim Start des Turniers gezogen.
+
+> not needed
+de nicht nötig
+
+> Single elimination
+de Einfaches K.-o.
+
+> Double elimination
+de Doppeltes K.-o.
+
+> Round robin
+de Jeder gegen jeden
+
+> Swiss
+de Schweizer System
+
+> Groups, then playoffs
+de Gruppen, dann Playoffs
+
+> Free: pick before every game
+de Frei: Wahl vor jedem Spiel
+
+> Locked for a series
+de Fest für eine Serie
+
+> Locked for the whole tournament
+de Fest für das ganze Turnier
+
+> Each faction once in a series
+de Jede Fraktion einmal pro Serie
+
+> Random from the pool
+de Zufällig aus dem Pool
+
+> Each player bans one, then random
+de Jeder Spieler bannt eine, dann zufällig
+
+> Each player bans one, the higher seed picks game 1
+de Jeder Spieler bannt eine, der höher Gesetzte wählt Spiel 1
+
+> Online (players join by code)
+de Online (Spieler treten per Code bei)
+
+> Offline / LAN (results by hand)
+de Offline / LAN (Ergebnisse von Hand)
+
+> All computer players
+de Nur Computerspieler
+
+> Upper round %d
+de Obere Runde %d
+
+> Upper final
+de Oberes Finale
+
+> Lower round %d
+de Untere Runde %d
+
+> Lower final
+de Unteres Finale
+
+> Grand final
+de Großes Finale
+
+> Grand final (reset)
+de Großes Finale (Reset)
+
+> Playoff round %d
+de Playoff-Runde %d
+
+> Swiss round %d
+de Schweizer Runde %d
+
+> Group %s, round %d
+de Gruppe %s, Runde %d
+
+> Final
+de Finale
+
+> Semi-finals
+de Halbfinale
+
+> Quarter-finals
+de Viertelfinale
+
+> The organiser plays version %s: both need the same version.
+de Der Veranstalter spielt Version %s: Beide brauchen dieselbe Version.
+
+> No
+de Nein
+
+> None
+de Keine
+
+> Yes
+de Ja
+
+> Nobody is out yet.
+de Noch ist niemand ausgeschieden.
+
+> TOURNAMENT MATCH: the map and the factions come from the bracket; the result goes to the organiser when the game ends.
+de TURNIERMATCH: Karte und Fraktionen kommen aus dem Turnierbaum; das Ergebnis geht am Spielende an den Veranstalter.
+
+> COPY LAST GAME'S LOG
+de LOG DES LETZTEN SPIELS KOPIEREN
+

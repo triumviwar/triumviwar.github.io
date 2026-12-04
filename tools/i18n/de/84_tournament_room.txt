@@ -1,0 +1,278 @@
+# German (de) for tools/i18n/84_tournament_room.txt (glossary: tools/i18n/glossary_de.txt)
+
+> ENTRANTS
+de TEILNEHMER
+
+> open seat
+de freier Platz
+
+> Computers %d
+de Computer %d
+
+> Teams of people have joined: remove them first, or keep the type.
+de Teams aus Personen sind beigetreten: Entferne sie zuerst, oder behalte den Typ.
+
+> SETTING UP
+de EINRICHTUNG
+
+> The organiser is setting the tournament up. You see the room as it is; your own name and faction you can change.
+de Der Veranstalter richtet das Turnier ein. Du siehst den Raum, wie er ist; deinen eigenen Namen und deine Fraktion kannst du ändern.
+
+> Set the relay address on the ONLINE page first: until then nobody can join.
+de Stelle zuerst auf der ONLINE-Seite die Relay-Adresse ein: Bis dahin kann niemand beitreten.
+
+> The seats: who plays, open seats waiting for players, computers, closed seats. Move them up and down (or drag them) to change the seeding.
+de Die Plätze: wer spielt, freie Plätze, die auf Spieler warten, Computer, geschlossene Plätze. Schiebe sie hoch und runter (oder ziehe sie), um die Setzung zu ändern.
+
+> How the tournament is played: kind, type, format, series, factions, seeding, check-in, time limit. The bracket follows every change.
+de Wie das Turnier gespielt wird: Art, Typ, Format, Serie, Fraktionen, Setzung, Check-in, Zeitlimit. Der Turnierbaum folgt jeder Änderung.
+
+> The map pool and how each game's map is chosen.
+de Der Kartenpool und wie die Karte jedes Spiels gewählt wird.
+
+> The bracket as it will be drawn, redrawn on every change.
+de Der Turnierbaum, wie er gezogen wird, bei jeder Änderung neu gezeichnet.
+
+> The bracket as it will be drawn if you start now. Open seats show as 'open seat'; once every seat is filled it is exactly the bracket START draws.
+de Der Turnierbaum, wie er gezogen würde, wenn du jetzt startest. Freie Plätze erscheinen als „freier Platz“; sind alle Plätze besetzt, ist es genau der Baum, den START zieht.
+
+> Swiss: round 1 is shown. Each later round pairs players with the same score, so it is drawn when the round before is over.
+de Schweizer System: Runde 1 wird gezeigt. Jede spätere Runde paart Spieler mit gleicher Punktzahl, sie wird also erst gezogen, wenn die vorige Runde vorbei ist.
+
+> The group stage is shown. The playoffs are drawn from the groups' tables when every group is over.
+de Die Gruppenphase wird gezeigt. Die Playoffs werden aus den Gruppentabellen gezogen, wenn alle Gruppen fertig sind.
+
+> Random seeding: SHUFFLE (on ENTRANTS) draws again.
+de Zufällige Setzung: MISCHEN (unter TEILNEHMER) zieht neu.
+
+> Drawn teams: the teams are drawn when you start; these are an example.
+de Geloste Teams: Die Teams werden beim Start gelost; diese sind ein Beispiel.
+
+> %d people
+de %d Personen
+
+> 1 person
+de 1 Person
+
+> %d computers
+de %d Computer
+
+> 1 computer
+de 1 Computer
+
+> %d open
+de %d frei
+
+> %d closed
+de %d geschlossen
+
+> %d seats
+de %d Plätze
+
+> %d rounds
+de %d Runden
+
+> %d matches
+de %d Matches
+
+> SEATS
+de PLÄTZE
+
+> Make it %d seats.
+de Auf %d Plätze setzen.
+
+> No open seat: add a seat first.
+de Kein freier Platz: Füge zuerst einen Platz hinzu.
+
+> FILL WITH COMPUTERS
+de MIT COMPUTERN FÜLLEN
+
+> REMOVE THE COMPUTERS
+de COMPUTER ENTFERNEN
+
+> SHUFFLE
+de MISCHEN
+
+> Open seats wait for players: they join from TOURNAMENTS > JOIN with the code %s.
+de Freie Plätze warten auf Spieler: Sie treten über TURNIERE > BEITRETEN mit dem Code %s bei.
+
+> Keep this page open (or the game running) while they join: your game is the tournament's desk.
+de Lass diese Seite offen (oder das Spiel laufen), während sie beitreten: Dein Spiel ist der Schalter des Turniers.
+
+> Type a person's name in an open seat, or put a computer there. A person plays on this device or by your side; you enter the results.
+de Gib den Namen einer Person in einen freien Platz ein, oder setze dort einen Computer hin. Eine Person spielt auf diesem Gerät oder neben dir; du gibst die Ergebnisse ein.
+
+> Put computers in the seats (FILL WITH COMPUTERS fills them all), then start and watch or play every game quickly.
+de Setze Computer auf die Plätze (MIT COMPUTERN FÜLLEN füllt alle), dann starte und sieh jedes Spiel an oder spiele es schnell.
+
+> A person against a computer plays the game on their own device; the computers' own games are played by the organiser.
+de Eine Person gegen einen Computer spielt das Spiel auf dem eigenen Gerät; die Spiele der Computer untereinander spielt der Veranstalter.
+
+> Drawn teams: every seat is one player; the teams of %d are drawn when the tournament starts.
+de Geloste Teams: Jeder Platz ist ein Spieler; die Teams zu je %d werden beim Start des Turniers gelost.
+
+> Seeding by hand: the first seat filled is seed 1. Use the arrows or drag a seat to move it.
+de Setzung von Hand: Der zuerst besetzte Platz ist Setzplatz 1. Nutze die Pfeile oder ziehe einen Platz, um ihn zu verschieben.
+
+> Seeding by rating: the highest rating is seed 1. A computer's rating comes from its level; type a person's.
+de Setzung nach Wertung: Die höchste Wertung ist Setzplatz 1. Die Wertung eines Computers ergibt sich aus seiner Stufe; die einer Person gibst du ein.
+
+> The seat's number. With seeding by hand the filled seats in order are the seeds (seed 1 the first). Drag the seat to move it.
+de Die Nummer des Platzes. Bei Setzung von Hand sind die besetzten Plätze der Reihe nach die Setzplätze (Setzplatz 1 der erste). Ziehe den Platz, um ihn zu verschieben.
+
+> Closed
+de Geschlossen
+
+> Open: waiting for a player
+de Frei: wartet auf einen Spieler
+
+> Open
+de Frei
+
+> A person's name (a team's name in a team tournament), then ADD or Enter.
+de Der Name einer Person (in einem Teamturnier der Name eines Teams), dann HINZUFÜGEN oder Enter.
+
+> Organiser
+de Veranstalter
+
+> Organiser's team
+de Team des Veranstalters
+
+> The name shown in the bracket. Type and press Enter.
+de Der Name im Turnierbaum. Tippen und Enter drücken.
+
+> (you)
+de (du)
+
+> This entrant's rating for seeding by rating (the highest is seed 1).
+de Die Wertung dieses Teilnehmers für die Setzung nach Wertung (die höchste ist Setzplatz 1).
+
+> RATING
+de WERTUNG
+
+> rating %d
+de Wertung %d
+
+> KICK
+de RAUSWERFEN
+
+> This player's name. Type and press Enter.
+de Der Name dieses Spielers. Tippen und Enter drücken.
+
+> %d more to join: players type the team's name, %s, when they join.
+de Noch %d fehlen: Beim Beitreten geben die Spieler den Teamnamen %s ein.
+
+> %d more players needed.
+de Noch %d Spieler nötig.
+
+> The faction played (Random: a faction by the match's dice). In a team tournament, or with factions locked for the whole tournament, it is kept in every game.
+de Die gespielte Fraktion (Zufall: eine Fraktion nach dem Würfel des Matches). In einem Teamturnier oder wenn die Fraktionen für das ganze Turnier fest sind, bleibt sie in jedem Spiel gleich.
+
+> The computer's plan: how it plays (its build and strategy).
+de Der Plan des Computers: wie er spielt (sein Aufbau und seine Strategie).
+
+> The computer's level, Easy to Brutal.
+de Die Stufe des Computers, von Leicht bis Brutal.
+
+> SWISS ROUNDS
+de SCHWEIZER RUNDEN
+
+> As many as it takes
+de So viele wie nötig
+
+> 3 rounds
+de 3 Runden
+
+> 4 rounds
+de 4 Runden
+
+> 5 rounds
+de 5 Runden
+
+> 6 rounds
+de 6 Runden
+
+> 7 rounds
+de 7 Runden
+
+> By hand (the seats' order)
+de Von Hand (Reihenfolge der Plätze)
+
+> By rating (highest first)
+de Nach Wertung (höchste zuerst)
+
+> No map in the pool fits this tournament.
+de Keine Karte im Pool passt zu diesem Turnier.
+
+> How many seats the tournament has. Open seats wait for players (online) or for you to fill them; a seat with someone in it is never taken away.
+de Wie viele Plätze das Turnier hat. Freie Plätze warten auf Spieler (online) oder darauf, dass du sie füllst; ein besetzter Platz wird nie weggenommen.
+
+> Put a computer player in the first open seat. Change its faction, plan and level in its seat.
+de Setzt einen Computerspieler auf den ersten freien Platz. Fraktion, Plan und Stufe änderst du auf seinem Platz.
+
+> Put a computer player in this seat.
+de Setzt einen Computerspieler auf diesen Platz.
+
+> Close this seat: nobody can take it, and it is left out of the bracket.
+de Schließt diesen Platz: Niemand kann ihn nehmen, und er bleibt aus dem Turnierbaum.
+
+> Open this seat again: a player can take it.
+de Öffnet diesen Platz wieder: Ein Spieler kann ihn nehmen.
+
+> Move up one seat (a better seed).
+de Einen Platz nach oben (bessere Setzung).
+
+> Move down one seat (a worse seed).
+de Einen Platz nach unten (schlechtere Setzung).
+
+> Take this player out of the tournament. The seat opens again.
+de Nimmt diesen Spieler aus dem Turnier. Der Platz wird wieder frei.
+
+> Take this entrant out. The seat opens again.
+de Nimmt diesen Teilnehmer heraus. Der Platz wird wieder frei.
+
+> Open a new tournament's room at once: its seats, its rules, its maps and its bracket side by side. Change anything in place, add computers, then start it.
+de Öffnet sofort den Raum eines neuen Turniers: Plätze, Regeln, Karten und Turnierbaum nebeneinander. Ändere alles direkt, füge Computer hinzu, dann starte es.
+
+> Put a computer player in every open seat (their factions and plans mixed). Change any of them in its seat.
+de Setzt einen Computerspieler auf jeden freien Platz (Fraktionen und Pläne gemischt). Jeden davon kannst du auf seinem Platz ändern.
+
+> Take every computer player out. Their seats open again.
+de Nimmt alle Computerspieler heraus. Ihre Plätze werden wieder frei.
+
+> Put a team of computer players in the first open seat.
+de Setzt ein Team aus Computerspielern auf den ersten freien Platz.
+
+> Draw the random seeding again: the bracket beside shows the new draw.
+de Lost die zufällige Setzung neu: Der Turnierbaum daneben zeigt die neue Ziehung.
+
+> PLAY IT HERE
+de HIER SPIELEN
+
+> Play this game on this device: the person against the computer. The result goes into the bracket by itself.
+de Spiele dieses Spiel auf diesem Gerät: die Person gegen den Computer. Das Ergebnis kommt von selbst in den Turnierbaum.
+
+> The seats: who plays, open seats, computers, closed seats.
+de Die Plätze: wer spielt, freie Plätze, Computer, geschlossene Plätze.
+
+> How many rounds a Swiss tournament plays. 'As many as it takes' is enough rounds to halve the field down to one (4 for 16 players).
+de Wie viele Runden ein Turnier im Schweizer System spielt. „So viele wie nötig“ heißt genug Runden, um das Feld bis auf einen zu halbieren (4 bei 16 Spielern).
+
+> By hand: the seats' order is the seeding (the first filled seat is seed 1). Move a seat with its arrows, or drag it.
+de Von Hand: Die Reihenfolge der Plätze ist die Setzung (der erste besetzte Platz ist Setzplatz 1). Verschiebe einen Platz mit seinen Pfeilen oder ziehe ihn.
+
+> By rating: the highest rating is seed 1. A computer's rating comes from its level (Easy 1000, Normal 1300, Hard 1600, Brutal 1900); type each person's in their seat (1500 until then).
+de Nach Wertung: Die höchste Wertung ist Setzplatz 1. Die Wertung eines Computers ergibt sich aus seiner Stufe (Leicht 1000, Normal 1300, Schwer 1600, Brutal 1900); die jeder Person gibst du auf ihrem Platz ein (bis dahin 1500).
+
+> A person against the computer: the game is played on this device and its result goes into the bracket by itself.
+de Eine Person gegen den Computer: Das Spiel wird auf diesem Gerät gespielt und sein Ergebnis kommt von selbst in den Turnierbaum.
+
+> A person against the computer: that person plays it on their own device.
+de Eine Person gegen den Computer: Diese Person spielt es auf ihrem eigenen Gerät.
+
+> %s hosts the room %s: you join it from here, in your own seat (wait until the host is in it).
+de %s hostet den Raum %s: Du trittst ihm von hier bei, auf deinem eigenen Platz (warte, bis der Gastgeber drin ist).
+
+> No clear leader at the time limit: play the game again.
+de Kein klarer Führender beim Zeitlimit: Spielt das Spiel noch einmal.
+

@@ -1,0 +1,35 @@
+# German (de) for tools/i18n/79_brood_linger.txt (glossary: tools/i18n/glossary_de.txt)
+
+> The Brood Mother is up: her swamp lingers %d s. The Rootmaws on it wait (no food) until she roots on it again.
+de Die Brutmutter ist aufgestanden: Ihr Sumpf bleibt noch %d s. Die Wurzelschlünde darauf warten (keine Nahrung), bis sie wieder darauf wurzelt.
+
+> waiting
+de wartet
+
+> WAITING: THE MOTHER IS UP
+de WARTET: DIE MUTTER IST AUF
+
+> HER SWAMP LINGERS
+de IHR SUMPF BLEIBT
+
+> A Rootmaw roots again on its own spot.
+de Ein Wurzelschlund wurzelt wieder an seinem eigenen Platz.
+
+> The Brood Mother is up: her swamp fades over %d s. The Rootmaws on it drink less and less until she roots on it again.
+de Die Brutmutter ist aufgestanden: Ihr Sumpf schwindet über %d s. Die Wurzelschlünde darauf trinken immer weniger, bis sie wieder darauf wurzelt.
+
+> A Mound Turtle is up: its swamp fades over %d s.
+de Eine Hügelschildkröte ist aufgestanden: Ihr Sumpf schwindet über %d s.
+
+> fading
+de schwindet
+
+> SWAMP FADING: DRINKS LESS
+de SUMPF SCHWINDET: TRINKT WENIGER
+
+> HER SWAMP FADES
+de IHR SUMPF SCHWINDET
+
+> ITS SWAMP FADES
+de IHR SUMPF SCHWINDET
+

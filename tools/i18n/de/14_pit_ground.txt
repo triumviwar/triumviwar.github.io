@@ -1,0 +1,38 @@
+# German (de) for tools/i18n/14_pit_ground.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Too close to another Feeding Pit: their grounds would overlap.
+de Zu nah an einer anderen Futtergrube: ihr Boden würde sich überschneiden.
+
+> Too close: the grounds would overlap
+de Zu nah: die Böden würden sich überschneiden
+
+> Fresh ground: %d biomass
+de Frischer Boden: %d Biomasse
+
+> Old ground: %d biomass left
+de Alter Boden: noch %d Biomasse
+
+> Old ground, spent: this pit would yield nothing
+de Alter Boden, erschöpft: diese Grube würde nichts liefern
+
+> Old ground: %d%%
+de Alter Boden: %d%%
+
+> Old ground: spent
+de Alter Boden: erschöpft
+
+> Ground: %d%%
+de Boden: %d%%
+
+> Ground: %d%% (%d biomass)%s · each load is worth %.1f
+de Boden: %d%% (%d Biomasse)%s · jede Ladung ist %.1f wert
+
+> spent: it yields nothing, grow a new pit on fresh ground
+de erschöpft: liefert nichts, lass eine neue Grube auf frischem Boden wachsen
+
+> A Feeding Pit's ground is spent: it yields nothing. Grow a new pit on fresh ground, outside the old circles.
+de Der Boden einer Futtergrube ist erschöpft: sie liefert nichts. Lass eine neue Grube auf frischem Boden wachsen, außerhalb der alten Kreise.
+
+> A Feeding Pit's ground is running low (%d%% left): plan a new pit on fresh ground.
+de Der Boden einer Futtergrube wird knapp (noch %d%%): plane eine neue Grube auf frischem Boden.
+

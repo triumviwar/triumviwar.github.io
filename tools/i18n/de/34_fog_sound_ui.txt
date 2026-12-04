@@ -1,0 +1,53 @@
+# German (de) for tools/i18n/34_fog_sound_ui.txt (glossary: tools/i18n/glossary_de.txt)
+
+> The Clockwork's money: everything is bought with cogs. Winders winding a Cog Press press them out of its Clocktower's brass; the Clocktower takes them in at once. A Clocktower's brass runs out, and spent brass pays nothing: build a new Clocktower by fresh brass.
+de Das Geld des Uhrwerks: Alles wird mit Zahnrädern bezahlt. Aufzieher, die eine Zahnradpresse aufziehen, pressen sie aus dem Messing ihres Uhrturms; der Uhrturm nimmt sie sofort auf. Das Messing eines Uhrturms geht zur Neige, und verbrauchtes Messing bringt nichts: Baue einen neuen Uhrturm bei frischem Messing.
+
+> Each Clocktower's SPRING LIFE runs down as its Mainspring winds: it winds less and less, and only %d%% once spent (the Mainspring is FATIGUED). A new Clocktower brings full strength back.
+de Die FEDERKRAFT jedes Uhrturms schwindet, während seine Zugfeder spannt: Sie spannt immer weniger, verbraucht nur noch mit %d%% (die Zugfeder ist ERMÜDET). Ein neuer Uhrturm bringt die volle Kraft zurück.
+
+> Gold pays for everything. Labourers on Farms bring in the harvests from their Town Hall's soil. The soil runs out, and spent soil pays nothing: expand to a fresh Town Hall.
+de Gold bezahlt alles. Arbeiter auf Höfen bringen die Ernten aus dem Boden ihres Rathauses ein. Der Boden geht zur Neige, und verbrauchter Boden bringt nichts: Expandiere zu einem frischen Rathaus.
+
+> Black powder: Musketeers, Field Cannons and Mortars cost it, and soldiers refill their shots from it. Labourers grind it at a Powder Mill from its Town Hall's saltpetre: the Mill grinds less as the saltpetre runs down, and only %d%% once it is spent (and only while worked). A new Town Hall brings full strength back.
+de Schwarzpulver: Musketiere, Feldkanonen und Mörser kosten es, und Soldaten füllen ihre Schuss daraus auf. Arbeiter mahlen es in einer Pulvermühle aus dem Salpeter ihres Rathauses: Die Mühle mahlt weniger, je mehr der Salpeter schwindet, verbraucht nur noch mit %d%% (und nur, solange sie bearbeitet wird). Ein neues Rathaus bringt die volle Kraft zurück.
+
+> Food pays for everything. Grubs carry it from the Rootmaws (and food piles) to the Brood Mother: longer trips pay more. A Rootmaw's ground runs out, and spent ground pays nothing: root Rootmaws on fresh ground. Her swamp holds 3 Rootmaws, each rooted Mound Turtle's 2.
+de Nahrung bezahlt alles. Larven tragen sie von den Wurzelschlünden (und Nahrungshaufen) zur Brutmutter: Längere Wege bringen mehr. Der Boden eines Wurzelschlunds geht zur Neige, und verbrauchter Boden bringt nichts: Verwurzle Wurzelschlünde auf frischem Boden. Ihr Sumpf fasst 3 Wurzelschlünde, der jeder verwurzelten Hügelschildkröte 2.
+
+> Spoils pay for the big creatures, the fathers and the Mother's growing. Grubs on HARVEST carry bodies (friend or foe) to the Brood Mother, and she devours the creatures offered up (SACRIFICE). Bodies never run out, but they rot after 2 minutes.
+de Beute bezahlt die großen Kreaturen, die Väter und das Wachsen der Mutter. Larven auf ERNTEN tragen Körper (Freund oder Feind) zur Brutmutter, und sie verschlingt die dargebrachten Kreaturen (OPFERN). Körper gehen nie aus, aber sie verrotten nach 2 Minuten.
+
+> Income: about %d a minute (over the last minute).
+de Einkommen: etwa %d pro Minute (in der letzten Minute).
+
+> %d of them lack it: one click sends ONE of them (Ctrl+click: all): he pays, walks to the nearest Barracks, Armoury or Powder Wagon and gets %s there (%d s). Another order calls it off, paid back.
+de %d von ihnen fehlt es: Ein Klick schickt EINEN von ihnen (Ctrl+Klick: alle): Er zahlt, geht zur nächsten Kaserne, zum Zeughaus oder Pulverwagen und erhält dort %s (%d s). Ein anderer Befehl bricht es ab, erstattet.
+
+> One Swift of the selection (Ctrl+click: each one) is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs; CANCEL MORPH pays it back.
+de Ein Segler der Auswahl (Ctrl+Klick: jeder) wird zu einer Tickenden Eule umgebaut: ein schwerer, langsamer Flieger, der mit seinen Krallen auf Einheiten herabstößt und Gebäude bombardiert (Flieger trifft er nicht). Während der Verwandlung schwebt er auf der Stelle und kann nicht kämpfen; VERWANDLUNG ABBRECHEN erstattet sie.
+
+> One Swift of the selection (Ctrl+click: each one) is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs. Needs TICKING OWL, researched at a Clock Aviary.
+de Ein Segler der Auswahl (Ctrl+Klick: jeder) wird zu einer Tickenden Eule umgebaut: ein schwerer, langsamer Flieger, der mit seinen Krallen auf Einheiten herabstößt und Gebäude bombardiert (Flieger trifft er nicht). Während der Verwandlung schwebt er auf der Stelle und kann nicht kämpfen. Braucht TICKENDE EULE, erforscht in einer Uhrwerk-Voliere.
+
+> Workers: %d / %d on %d %s
+de Arbeiter: %d / %d an %d %s
+
+> Grubs: %d / %d on %d Rootmaws and food piles
+de Larven: %d / %d an %d Wurzelschlünden und Nahrungshaufen
+
+> Grubs harvesting: %d
+de Larven beim Ernten: %d
+
+> Farms
+de Höfe
+
+> Powder Mills
+de Pulvermühlen
+
+> Cog Presses
+de Zahnradpressen
+
+> Mainsprings
+de Zugfedern
+

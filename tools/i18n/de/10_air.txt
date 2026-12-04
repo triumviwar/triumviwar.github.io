@@ -1,0 +1,74 @@
+# German (de) for tools/i18n/10_air.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Swift
+de Segler
+
+> A fast brass bird with a clock in its chest: it hunts other flyers and pecks them with a short lunge (it must close in, and it cannot touch the ground). MORPH TO OWL rebuilds it into a Ticking Owl once TICKING OWL is researched at a Clock Aviary. Costs Tension. Made at the Clock Aviary.
+de Ein schneller Messingvogel mit einer Uhr in der Brust: er jagt andere Flieger und pickt sie mit einem kurzen Vorstoß (er muss nah heran und kann den Boden nicht berühren). ZUR EULE UMBAUEN baut ihn zu einer Tickenden Eule um, sobald TICKENDE EULE in einer Uhrwerk-Voliere erforscht ist. Kostet Spannung. Wird in der Uhrwerk-Voliere gebaut.
+
+> Ticking Owl
+de Tickende Eule
+
+> A heavy clockwork owl with a pendulum weight under it: it SWOOPS DOWN on units with its talons and DROPS its weight as a BOMB on buildings (it bursts on impact and hurts the buildings close by). Slow; it cannot hit flyers. Made from a Swift: MORPH TO OWL, once TICKING OWL is researched at a Clock Aviary.
+de Eine schwere Uhrwerk-Eule mit einem Pendelgewicht darunter: sie STÖSST mit ihren Krallen auf Einheiten HERAB und WIRFT ihr Gewicht als BOMBE auf Gebäude (es platzt beim Aufprall und beschädigt nahe Gebäude). Langsam; sie kann keine Flieger treffen. Entsteht aus einem Segler: ZUR EULE UMBAUEN, sobald TICKENDE EULE in einer Uhrwerk-Voliere erforscht ist.
+
+> Clock Aviary
+de Uhrwerk-Voliere
+
+> A tall clock tower whose little doors open for brass birds to fly out. It makes the Swift, the Clockwork's flyer, and researches TICKING OWL (then every Swift can be rebuilt into a Ticking Owl). Needs a working Escapement (meshed with a Mainspring) to be built; it must stay linked to the gear field.
+de Ein hoher Uhrturm, dessen kleine Türen sich öffnen, damit Messingvögel hinausfliegen. Er baut den Segler, den Flieger des Uhrwerks, und erforscht TICKENDE EULE (danach kann jeder Segler zu einer Tickenden Eule umgebaut werden). Braucht zum Bau eine arbeitende Hemmung (mit einer Zugfeder verbunden); muss mit dem Getriebefeld verbunden bleiben.
+
+> TICKING OWL
+de TICKENDE EULE
+
+> The plans of the Ticking Owl: every Swift gets MORPH TO OWL (100 cogs and 50 Tension, 20 s each), rebuilding it into a heavy owl that swoops on units and bombs buildings.
+de Die Pläne der Tickenden Eule: jeder Segler erhält ZUR EULE UMBAUEN (100 Zahnräder und 50 Spannung, je 20 s) und wird zu einer schweren Eule, die auf Einheiten herabstößt und Gebäude bombardiert.
+
+> MORPH TO OWL
+de ZUR EULE UMBAUEN
+
+> CANCEL MORPH
+de UMBAU ABBRECHEN
+
+> Morph to Owl
+de Zur Eule umbauen
+
+> Each Swift selected is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs; CANCEL MORPH pays it back.
+de Jeder ausgewählte Segler wird zu einer Tickenden Eule umgebaut: ein schwerer, langsamer Flieger, der mit den Krallen auf Einheiten herabstößt und Gebäude bombardiert (er kann keine Flieger treffen). Während des Umbaus schwebt er auf der Stelle und kann nicht kämpfen; UMBAU ABBRECHEN erstattet die Kosten.
+
+> Each Swift selected is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs. Needs TICKING OWL, researched at a Clock Aviary.
+de Jeder ausgewählte Segler wird zu einer Tickenden Eule umgebaut: ein schwerer, langsamer Flieger, der mit den Krallen auf Einheiten herabstößt und Gebäude bombardiert (er kann keine Flieger treffen). Während des Umbaus schwebt er auf der Stelle und kann nicht kämpfen. Braucht TICKENDE EULE, erforscht in einer Uhrwerk-Voliere.
+
+> %d cogs + %d tension  ·  %d s  ·  +%d supply
+de %d Zahnräder + %d Spannung  ·  %d s  ·  +%d Versorgung
+
+> Cancel the morph
+de Umbau abbrechen
+
+> The Swifts turning into Ticking Owls stop and stay Swifts: everything paid comes back.
+de Die Segler, die zu Tickenden Eulen werden, hören auf und bleiben Segler: alles Bezahlte kommt zurück.
+
+> Turning into a Ticking Owl: %d s left (it cannot move or fight; CANCEL MORPH pays it back).
+de Wird zur Tickenden Eule: noch %d s (sie kann sich nicht bewegen oder kämpfen; UMBAU ABBRECHEN erstattet die Kosten).
+
+> Hunts flyers: it pecks them up close; it cannot touch the ground. MORPH TO OWL rebuilds it into a Ticking Owl.
+de Jagt Flieger: pickt sie aus der Nähe; kann den Boden nicht berühren. ZUR EULE UMBAUEN macht ihn zur Tickenden Eule.
+
+> Hunts flyers: it pecks them up close; it cannot touch the ground. Research TICKING OWL at a Clock Aviary to rebuild it into a Ticking Owl.
+de Jagt Flieger: pickt sie aus der Nähe; kann den Boden nicht berühren. Erforsche TICKENDE EULE in einer Uhrwerk-Voliere, um ihn zur Tickenden Eule umzubauen.
+
+> Swoops on units with its talons; drops its weight as a bomb on buildings. It cannot hit flyers.
+de Stößt mit den Krallen auf Einheiten herab; wirft ihr Gewicht als Bombe auf Gebäude. Kann keine Flieger treffen.
+
+> Only a Swift can be rebuilt into a Ticking Owl.
+de Nur ein Segler kann zu einer Tickenden Eule umgebaut werden.
+
+> It is already turning into a Ticking Owl.
+de Er wird bereits zu einer Tickenden Eule.
+
+> Research TICKING OWL at a Clock Aviary first.
+de Erforsche zuerst TICKENDE EULE in einer Uhrwerk-Voliere.
+
+> A Ticking Owl is ready.
+de Eine Tickende Eule ist bereit.
+

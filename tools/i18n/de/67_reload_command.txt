@@ -1,0 +1,47 @@
+# German (de) for tools/i18n/67_reload_command.txt (glossary: tools/i18n/glossary_de.txt)
+
+> RELOAD
+de NACHLADEN
+
+> Reload
+de Nachladen
+
+> Each one below a full load walks to the nearest powder that can fill it now (a Powder Wagon, a keg, or a Mill, Barracks or Town Hall while the bank has powder), stays until full, then walks back to where it was. Shift: after its other orders.
+de Jede Einheit unter voller Ladung geht zum nächsten Pulver, das sie jetzt füllen kann (ein Pulverwagen, ein Fass oder eine Mühle, Kaserne oder ein Rathaus, solange der Vorrat Pulver hat), bleibt, bis sie voll ist, und geht dann zurück, wo sie war. Shift: nach ihren anderen Befehlen.
+
+> No powder to reload from now.
+de Gerade kein Pulver zum Nachladen.
+
+> Nearest powder: %s.
+de Nächstes Pulver: %s.
+
+> the Powder Mill
+de die Pulvermühle
+
+> the Barracks
+de die Kaserne
+
+> the Town Hall
+de das Rathaus
+
+> the Powder Wagon
+de der Pulverwagen
+
+> a powder keg
+de ein Pulverfass
+
+> Off to reload: they come back once full.
+de Zum Nachladen unterwegs: Sie kommen zurück, sobald sie voll sind.
+
+> No Powder Wagon, keg, or Mill, Barracks or Town Hall with powder to reload from.
+de Kein Pulverwagen, kein Fass und keine Mühle, Kaserne oder Rathaus mit Pulver zum Nachladen.
+
+> They are all full.
+de Alle sind voll.
+
+> Couldn't reach the powder: stopped.
+de Pulver nicht erreichbar: angehalten.
+
+> No more powder to reload from: the bank and the wagons are empty.
+de Kein Pulver mehr zum Nachladen: Vorrat und Wagen sind leer.
+

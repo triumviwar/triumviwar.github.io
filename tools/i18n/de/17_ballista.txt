@@ -1,0 +1,65 @@
+# German (de) for tools/i18n/17_ballista.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Spring Ballista
+de Federballiste
+
+> A bolt thrower on cog wheels: its spring fires a giant screw in a straight line that goes THROUGH its target into one or two behind it. Hard on armoured units and buildings, poor against swarms of light units, and it cannot shoot anything closer than 2 tiles or in the air. No set-up: it fires as soon as it stops, and on the move at what is ahead of it, but the spring is wound again only while it stands (a slow reload). One Winder is built in; up to 4 more can BOARD it: each makes it reload and move 10% faster. They push it and crank it, and they can be shot. Made at the Light Works once an Escapement works. Costs Tension.
+de Ein Bolzenwerfer auf Zahnrädern: seine Feder schießt eine riesige Schraube in gerader Linie, die DURCH ihr Ziel in ein oder zwei dahinter fährt. Stark gegen gepanzerte Einheiten und Gebäude, schwach gegen Schwärme leichter Einheiten, und sie kann nichts näher als 2 Felder und nichts in der Luft beschießen. Kein Aufbau: sie feuert, sobald sie hält, und in der Bewegung auf das, was vor ihr ist, aber die Feder wird nur im Stehen wieder aufgezogen (langsames Nachladen). Ein Aufzieher ist eingebaut; bis zu 4 weitere können sie BESTEIGEN: jeder lässt sie 10% schneller nachladen und fahren. Sie schieben und kurbeln sie und können beschossen werden. Wird im Leichtwerk gebaut, sobald eine Hemmung arbeitet. Kostet Spannung.
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Spring Ballistas, Great Winders, Netters and Pendulums once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension; a Pendulum only while the Works runs on its BIG gear). It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+de Die Kaserne des Uhrwerks: eine lange Halle, die Uhrwerksoldaten an einem hängenden Band montiert, und Springer, Federballisten, Große Aufzieher, Netzwerfer und Pendel, sobald eine Hemmung arbeitet und der Zahnradring einer Zugfeder in ihren Ring greift (sie kosten Spannung; ein Pendel nur, solange das Werk auf seinem GROSSEN Zahnrad läuft). Sie erforscht SCHILDWALL (das SCHILD VOR der Uhrwerksoldaten; ebenfalls Spannung). Muss mit dem Getriebefeld verbunden bleiben.
+
+> LOAD CREW
+de BEMANNEN
+
+> UNLOAD CREW
+de BESATZUNG AB
+
+> Then tap Winders (4 at most): they crew the Spring Ballista, each +10% reload and move speed. Winders selected with it climb on at once.
+de Tippe dann Aufzieher an (höchstens 4): Sie bemannen die Federballiste, jeder bringt +10% Nachladen und Tempo. Mit ihr ausgewählte Aufzieher steigen sofort auf.
+
+> Its crew step off where they stand (its own built-in Winder stays).
+de Ihre Besatzung steigt dort ab, wo sie steht (ihr eingebauter Aufzieher bleibt).
+
+> These Winders crew your nearest Spring Ballista with room: they push it and crank it (each +10% reload and move speed), and can be shot.
+de Diese Aufzieher bemannen deine nächste Federballiste mit freiem Platz: Sie schieben und kurbeln sie (jeder +10% Nachladen und Tempo) und können beschossen werden.
+
+> The Winders walk over and take their places: each pushes and cranks.
+de Die Aufzieher gehen hin und nehmen ihre Plätze ein: Jeder schiebt und kurbelt.
+
+> Tap the Winders to take on as crew.
+de Tippe die Aufzieher an, die zur Besatzung sollen.
+
+> The crew is full.
+de Die Besatzung ist voll.
+
+> No crew aboard (only its own man).
+de Keine Besatzung an Bord (nur ihr eigener Mann).
+
+> They crew your nearest Spring Ballista.
+de Sie bemannen deine nächste Federballiste.
+
+> Every Ballista's crew is full.
+de Die Besatzung jeder Balliste ist voll.
+
+> Only Winders crew a Spring Ballista.
+de Nur Aufzieher bemannen eine Federballiste.
+
+> The Ballista's crew is full (%d Winders and its own).
+de Die Besatzung der Balliste ist voll (%d Aufzieher und ihr eigener).
+
+> They can't reach the Ballista.
+de Sie kommen nicht zur Balliste.
+
+> Loaded. Crew %d of %d (+%d%% reload and speed).
+de Geladen. Besatzung %d von %d (+%d%% Nachladen und Tempo).
+
+> Winding stops while it moves (%d s left). Crew %d of %d (+%d%% reload and speed).
+de Das Aufziehen stoppt während der Fahrt (noch %d s). Besatzung %d von %d (+%d%% Nachladen und Tempo).
+
+> Winding the spring: %d s. Crew %d of %d (+%d%% reload and speed).
+de Feder wird aufgezogen: %d s. Besatzung %d von %d (+%d%% Nachladen und Tempo).
+
+> crew %d
+de Besatzung %d
+

@@ -1,0 +1,557 @@
+# German (de) for tools/i18n/01_menus.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Where are you playing?
+de Wo spielst du?
+
+> COMPUTER
+de COMPUTER
+
+> MOBILE
+de MOBIL
+
+> Mouse and keyboard.\nClick, drag to select, right-click\nto command, letter hotkeys.
+de Maus und Tastatur.\nKlicken, ziehen zum Auswählen, Rechtsklick\nzum Befehlen, Buchstaben-Hotkeys.
+
+> Touch.\nTap, drag, pinch to zoom.\nPlayed with the phone sideways.
+de Touch.\nTippen, ziehen, zum Zoomen spreizen.\nMit dem Handy quer gespielt.
+
+> You can change this later in Settings.
+de Du kannst das später in den Einstellungen ändern.
+
+> THE GAME CLOSED UNEXPECTEDLY
+de DAS SPIEL WURDE UNERWARTET BEENDET
+
+> Last time the game didn't close normally (a crash, or the phone shut it). COPY the report and paste it to the developer.
+de Beim letzten Mal wurde das Spiel nicht normal beendet (ein Absturz, oder das Handy hat es geschlossen). KOPIERE den Bericht und schick ihn dem Entwickler.
+
+> Your match was autosaved: CONTINUE is on the menu.
+de Dein Spiel wurde automatisch gespeichert: FORTSETZEN steht im Menü.
+
+> COPY REPORT
+de BERICHT KOPIEREN
+
+> COPIED!
+de KOPIERT!
+
+> COPY
+de KOPIEREN
+
+> MENU
+de MENÜ
+
+> CONTINUE  (%s, %d:%02d)
+de FORTSETZEN  (%s, %d:%02d)
+
+> Crown
+de Krone
+
+> Brood
+de Brut
+
+> Clockwork
+de Uhrwerk
+
+> Random
+de Zufällig
+
+> Fits map
+de Passend zur Karte
+
+>  vs 
+de  vs
+
+> EDITOR
+de EDITOR
+
+> HOW TO PLAY
+de SPIELANLEITUNG
+
+> SKIRMISH
+de GEFECHT
+
+> SETTINGS
+de EINSTELLUNGEN
+
+> MATCH LOGS
+de SPIELPROTOKOLLE
+
+> playing on computer
+de spielt am Computer
+
+> playing on mobile
+de spielt mobil
+
+> COPY puts a match's log on the clipboard, ready to paste.
+de KOPIEREN legt das Protokoll eines Spiels in die Zwischenablage, bereit zum Einfügen.
+
+> No logs yet: play a match.
+de Noch keine Protokolle: spiel eine Partie.
+
+> Unfinished or closed match
+de Unbeendetes oder geschlossenes Spiel
+
+> BACK
+de ZURÜCK
+
+> SANDBOX
+de SANDKASTEN
+
+> Set up any match, then spawn any unit or building for any player, hand out resources, lift the fog, take control of any side, switch AIs off and speed up time.
+de Richte ein beliebiges Spiel ein, dann erschaffe jede Einheit oder jedes Gebäude für jeden Spieler, verteile Ressourcen, hebe den Kriegsnebel auf, übernimm jede Seite, schalte KIs ab und beschleunige die Zeit.
+
+> MAP EDITOR
+de KARTENEDITOR
+
+> Maps of any size, 1v1 to 4v4: paint high ground, ramps, water or lava, fords, trees and rocks in any biome, place decorations and start and hall spots with their teams, mirror it all for fairness, CHECK it, then save and play it in Skirmish.
+de Karten jeder Größe, 1v1 bis 4v4: male Anhöhen, Rampen, Wasser oder Lava, Furten, Bäume und Felsen in jedem Biom, setze Dekorationen sowie Start- und Hauptgebäudeplätze mit ihren Teams, spiegle alles für Fairness, PRÜFE es, dann speichere es und spiel es im Gefecht.
+
+> LANGUAGE
+de SPRACHE
+
+> MUSIC
+de MUSIK
+
+> MUSIC LEVEL
+de MUSIKLAUTSTÄRKE
+
+> SOUND
+de TON
+
+> SOUND LEVEL
+de TONLAUTSTÄRKE
+
+> AMBIENCE
+de UMGEBUNG
+
+> AMBIENCE LEVEL
+de UMGEBUNGSLAUTSTÄRKE
+
+> MINIMAP SOLIDITY
+de MINIKARTEN-DECKKRAFT
+
+> MUSIC PLAYER
+de MUSIKPLAYER
+
+> PATCH NOTES
+de PATCHNOTIZEN
+
+> ANIMATION VIEWER
+de ANIMATIONSANSICHT
+
+> INTERFACE LAYOUT & HOTKEYS
+de OBERFLÄCHE & HOTKEYS
+
+> PLAYING ON: %s
+de SPIELT AUF: %s
+
+> IN-GAME INTERFACE SIZE
+de OBERFLÄCHENGRÖSSE IM SPIEL
+
+> AUTO (%d%%)
+de AUTO (%d%%)
+
+> FULL SCREEN
+de VOLLBILD
+
+> ON
+de AN
+
+> OFF
+de AUS
+
+> COMMAND KEYS
+de BEFEHLSTASTEN
+
+> GRID (QWER/ASDF/ZXCV)
+de RASTER (QWER/ASDF/ZXCV)
+
+> BY NAME
+de NACH NAME
+
+> TOOLTIPS
+de TOOLTIPS
+
+> BUILD GRID
+de BAURASTER
+
+> ONE-FINGER DRAG
+de ZIEHEN MIT EINEM FINGER
+
+> BOX-SELECTS
+de AUSWAHLRAHMEN
+
+> MOVES THE VIEW
+de BEWEGT DIE ANSICHT
+
+> VERSION %s%s
+de VERSION %s%s
+
+>   (THIS VERSION)
+de   (DIESE VERSION)
+
+> IN A MATCH PLAY
+de IM SPIEL SPIELEN
+
+> YOUR FACTION + A LITTLE OF THE ENEMY
+de DEINE FRAKTION + ETWAS VOM FEIND
+
+> YOUR FACTION ONLY
+de NUR DEINE FRAKTION
+
+> EVERYTHING, SHUFFLED
+de ALLES, GEMISCHT
+
+> ONLY THE TICKED PIECES
+de NUR ANGEHAKTE STÜCKE
+
+> Now playing: 
+de Es läuft:
+
+> Tap a piece to listen.
+de Tippe ein Stück an, um es zu hören.
+
+> THE CROWN
+de DIE KRONE
+
+> THE BROOD
+de DIE BRUT
+
+> THE CLOCKWORK
+de DAS UHRWERK
+
+> OVERTURES
+de OUVERTÜREN
+
+> PLAY
+de ABSPIELEN
+
+> PAUSE
+de PAUSE
+
+> Battle
+de Schlacht
+
+> Main menu
+de Hauptmenü
+
+> Calm
+de Ruhe
+
+> BASICS
+de GRUNDLAGEN
+
+> CROWN
+de KRONE
+
+> BROOD
+de BRUT
+
+> CLOCKWORK
+de UHRWERK
+
+> CONTROLS
+de STEUERUNG
+
+> PLAYER
+de SPIELER
+
+> FACTION
+de FRAKTION
+
+> COLOUR
+de FARBE
+
+> PLAN
+de PLAN
+
+> TEAM
+de TEAM
+
+> TEAM %d
+de TEAM %d
+
+> +  ADD PLAYER
+de +  SPIELER HINZUFÜGEN
+
+> Same TEAM number = allies.  BRUTAL AI cheats (+50% income) and never lets up.
+de Gleiche TEAM-Nummer = Verbündete.  BRUTALE KI schummelt (+50% Einkommen) und lässt nie nach.
+
+> No YOU in the match: the computer plays every side and you watch.
+de Kein DU im Spiel: der Computer spielt jede Seite und du schaust zu.
+
+> MAP
+de KARTE
+
+> - YOUR OWN MAPS -
+de - DEINE EIGENEN KARTEN -
+
+> START
+de START
+
+> WATCH
+de ZUSCHAUEN
+
+> YOU
+de DU
+
+> EASY AI
+de LEICHTE KI
+
+> NORMAL AI
+de NORMALE KI
+
+> HARD AI
+de SCHWERE KI
+
+> BRUTAL AI
+de BRUTALE KI
+
+> RANDOM
+de ZUFÄLLIG
+
+> RANDOM PLAN
+de ZUFALLSPLAN
+
+> How this computer player plays. Air rush and Extreme rush are Brood only (others play Balanced).
+de Wie dieser Computerspieler spielt. Luft-Rush und Extrem-Rush gibt es nur bei der Brut (andere spielen Ausgewogen).
+
+> Balanced
+de Ausgewogen
+
+> Rush
+de Rush
+
+> Economy
+de Wirtschaft
+
+> Timing attack
+de Timing-Angriff
+
+> Air rush
+de Luft-Rush
+
+> Extreme rush
+de Extrem-Rush
+
+> Blue
+de Blau
+
+> Red
+de Rot
+
+> Green
+de Grün
+
+> Yellow
+de Gelb
+
+> Purple
+de Lila
+
+> Orange
+de Orange
+
+> Teal
+de Türkis
+
+> Pink
+de Rosa
+
+> One of %d maps that hold %d players, picked when the match starts.
+de Eine von %d Karten für %d Spieler, gewählt beim Spielstart.
+
+> The only map that holds %d players: %s.
+de Die einzige Karte für %d Spieler: %s.
+
+> Your map: %s, %dx%d, %d start spots.  %s.  %s
+de Deine Karte: %s, %dx%d, %d Startplätze.  %s.  %s
+
+> Passed the editor's CHECK.
+de Hat die PRÜFUNG des Editors bestanden.
+
+> Not checked, or CHECK found problems.
+de Nicht geprüft, oder die PRÜFUNG fand Probleme.
+
+> %s, %dx%d, up to %d players. %s  %s.
+de %s, %dx%d, bis zu %d Spieler. %s  %s.
+
+> Open ground around a central hill.
+de Offenes Gelände um einen Hügel in der Mitte.
+
+> Main bases on high ground, one ramp down.
+de Hauptbasen auf Anhöhen, eine Rampe hinunter.
+
+> Rivers you can only cross at the fords.
+de Flüsse, die du nur an den Furten überqueren kannst.
+
+>   84x60, up to 4 players.  
+de   84x60, bis zu 4 Spieler.
+
+> Grass
+de Gras
+
+> Autumn
+de Herbst
+
+> Desert
+de Wüste
+
+> Snow
+de Schnee
+
+> Volcanic
+de Vulkanisch
+
+> Marsh
+de Marsch
+
+> Heath
+de Heide
+
+> Jungle
+de Dschungel
+
+> Canyon
+de Canyon
+
+> Tundra
+de Tundra
+
+> Ashland
+de Aschland
+
+> Pinewood
+de Kiefernwald
+
+> Steppe
+de Steppe
+
+> Coast
+de Küste
+
+> Oldkingdom
+de Altes Königreich
+
+> Bog
+de Moor
+
+> Glowwood
+de Leuchtwald
+
+> Fall
+de Laubfall
+
+> Badlands
+de Ödland
+
+> Várzea
+de Várzea
+
+> Highlands
+de Hochland
+
+> Sertão
+de Sertão
+
+> This map has %d start spots.
+de Diese Karte hat %d Startplätze.
+
+> No map in this pool holds %d players.
+de Keine Karte in diesem Pool fasst %d Spieler.
+
+> %s holds %d players.
+de %s fasst %d Spieler.
+
+> Everyone is on one team.
+de Alle sind in einem Team.
+
+> Random 1v1 maps
+de Zufällige 1v1-Karten
+
+> Random 2v2 maps
+de Zufällige 2v2-Karten
+
+> Random 1v1+2v2 maps
+de Zufällige 1v1+2v2-Karten
+
+> Random 3v3 maps
+de Zufällige 3v3-Karten
+
+> Random 1v1+2v2+3v3 maps
+de Zufällige 1v1+2v2+3v3-Karten
+
+> Random 4v4 maps
+de Zufällige 4v4-Karten
+
+> Random all maps
+de Alle Karten zufällig
+
+> %s (your map, %s, %dx%d)
+de %s (deine Karte, %s, %dx%d)
+
+> Turn your phone sideways
+de Dreh dein Handy quer
+
+> This game plays in landscape.
+de Dieses Spiel läuft im Querformat.
+
+> Press F11 to go full screen, and F11 again to leave it
+de Drück F11 für Vollbild, und nochmal F11, um es zu verlassen
+
+> BATTLE REPORT
+de SCHLACHTBERICHT
+
+> SAME DELAY FOR BOTH PLAYERS: ON
+de GLEICHE VERZÖGERUNG FÜR BEIDE: AN
+
+> SAME DELAY FOR BOTH PLAYERS: OFF
+de GLEICHE VERZÖGERUNG FÜR BEIDE: AUS
+
+> On: the host's own orders wait as long as the friend's take to arrive over the internet, so neither side reacts faster.
+de An: die eigenen Befehle des Gastgebers warten so lange, wie die des Freundes über das Internet brauchen, damit keine Seite schneller reagiert.
+
+> Ping to your friend: %d ms
+de Ping zu deinem Freund: %d ms
+
+> Ping to the host: %d ms
+de Ping zum Gastgeber: %d ms
+
+> No answer from the host yet. Check the room code, and that the host's room is still open. Still trying...
+de Noch keine Antwort vom Gastgeber. Prüf den Raumcode und ob der Raum des Gastgebers noch offen ist. Versuche weiter...
+
+> PLAY ONLY THE TICKED PIECES:
+de NUR ANGEHAKTE STÜCKE SPIELEN:
+
+> Every ElevenLabs piece and the best of the rest
+de Jedes ElevenLabs-Stück und das Beste vom Rest
+
+> Every piece
+de Jedes Stück
+
+> Untick everything, then tick the pieces you want
+de Alles abwählen, dann die gewünschten Stücke anhaken
+
+> RECOMMENDED
+de EMPFOHLEN
+
+> MAIN MENU PICTURE
+de HAUPTMENÜ-BILD
+
+> %d of %d campaign pictures seen
+de %d von %d Kampagnenbildern gesehen
+
+> Pick the picture behind the main menu. Pictures from the campaign open as you see them in its missions.
+de Wähle das Bild hinter dem Hauptmenü. Bilder aus der Kampagne werden frei, sobald du sie in ihren Missionen siehst.
+
+> PLAY THE CAMPAIGN
+de KAMPAGNE SPIELEN
+
+> A NEW ONE EACH TIME THE GAME STARTS
+de BEI JEDEM SPIELSTART EIN NEUES
+
+> Play the campaign to see this picture.
+de Spiel die Kampagne, um dieses Bild zu sehen.
+
+> DEFAULT
+de STANDARD
+

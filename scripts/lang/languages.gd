@@ -13,7 +13,8 @@ const LIST := [
 	{"code": "en", "name": "English", "flag": "en", "locale": "en"},
 	{"code": "pt", "name": "Português", "flag": "pt", "locale": "pt_BR"},
 	{"code": "es", "name": "Español", "flag": "es", "locale": "es_ES"},
-	{"code": "zh", "name": "简体中文", "flag": "zh", "locale": "zh_CN", "plural_s": false}
+	{"code": "zh", "name": "简体中文", "flag": "zh", "locale": "zh_CN", "plural_s": false},
+	{"code": "de", "name": "Deutsch", "flag": "de", "locale": "de_DE", "plural_s": false}
 # LANGUAGES-END
 ]
 

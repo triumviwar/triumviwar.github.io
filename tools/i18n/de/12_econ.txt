@@ -1,0 +1,92 @@
+# German (de) for tools/i18n/12_econ.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Efficiency %d%%
+de Wirkungsgrad %d%%
+
+> %d/%d Winders
+de %d/%d Aufzieher
+
+> idle
+de untätig
+
+> drive %d%%: %s
+de Antrieb %d%%: %s
+
+> meshes with a Clocktower or Mainspring
+de greift in einen Uhrturm oder eine Zugfeder
+
+> %d rings from a Clocktower or Mainspring
+de %d Ringe von einem Uhrturm oder einer Zugfeder
+
+> brass spent
+de Messing erschöpft
+
+> Tension full
+de Spannung voll
+
+> Stores %d of your %d Tension
+de Speichert %d deiner %d Spannung
+
+> NEEDS MAINSPRING: its ring meshes with no Mainspring, so it stands idle. Build a Mainspring right beside it.
+de BRAUCHT ZUGFEDER: sein Ring greift in keine Zugfeder, also steht es still. Baue eine Zugfeder direkt daneben.
+
+> Working: its ring meshes with a Mainspring.
+de Arbeitet: sein Ring greift in eine Zugfeder.
+
+> Meshes with a Mainspring: it can make what costs Tension (%s).
+de Greift in eine Zugfeder: es kann bauen, was Spannung kostet (%s).
+
+> No Mainspring meshes with it: no %s until a Mainspring's ring meshes with its ring (they cost Tension).
+de Keine Zugfeder greift hinein: keine %s, bis der Ring einer Zugfeder in seinen Ring greift (sie kosten Spannung).
+
+> This %s meshes with no Mainspring: anything that costs Tension is made only where a Mainspring's ring meshes with the building's.
+de Dieses Gebäude (%s) greift in keine Zugfeder: alles, was Spannung kostet, wird nur dort gebaut, wo der Ring einer Zugfeder in den Ring des Gebäudes greift.
+
+> FEEDS %d
+de VERSORGT %d
+
+> The Clock Aviary stands idle: mesh its gear ring with a Mainspring's.
+de Die Uhrwerk-Voliere steht still: lass ihren Zahnradring in den einer Zugfeder greifen.
+
+> The Clock Aviary is unlinked: its gear ring must mesh with the gear field.
+de Die Uhrwerk-Voliere ist getrennt: ihr Zahnradring muss in das Getriebefeld greifen.
+
+> %d/%d tension
+de %d/%d Spannung
+
+> Tension: %d of %d
+de Spannung: %d von %d
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring. Each Mainspring stores 200 Tension (big gear: 400): winding stops when you hold what your Mainsprings store. It pays for the strong things: the Springer, the Swift, the Netter, the Pendulum, the Clock Aviary and the research. Anything that costs Tension is made only at a building whose gear ring meshes with a Mainspring's: the Escapement, the Clock Aviary, and a Light Works for its Springers, Netters and Pendulums.
+de Die zweite Ressource des Uhrwerks, aufgezogen von Aufziehern, die eine Zugfeder kurbeln. Jede Zugfeder speichert 200 Spannung (großes Zahnrad: 400): das Aufziehen stoppt, wenn du so viel hast, wie deine Zugfedern speichern. Sie bezahlt die starken Dinge: den Springer, den Segler, den Netzwerfer, das Pendel, die Uhrwerk-Voliere und die Forschung. Alles, was Spannung kostet, wird nur in einem Gebäude gebaut, dessen Zahnradring in den einer Zugfeder greift: die Hemmung, die Uhrwerk-Voliere und ein Leichtwerk für seine Springer, Netzwerfer und Pendel.
+
+> Working: its ring meshes with a Mainspring. Springers, Netters and Pendulums can be made at a Light Works whose ring meshes with a Mainspring%s.
+de Arbeitet: sein Ring greift in eine Zugfeder. Springer, Netzwerfer und Pendel können in einem Leichtwerk gebaut werden, dessen Ring in eine Zugfeder greift%s.
+
+> A tall clock tower whose little doors open for brass birds to fly out. It makes the Swift, the Clockwork's flyer, and researches TICKING OWL (then every Swift can be rebuilt into a Ticking Owl). Costs Tension. Needs a working Escapement to be built; everything it makes costs Tension, so its gear ring must mesh with a Mainspring's ring, else it stands idle (NEEDS MAINSPRING).
+de Ein hoher Uhrturm, dessen kleine Türen sich öffnen, damit Messingvögel hinausfliegen. Er baut den Segler, den Flieger des Uhrwerks, und erforscht TICKENDE EULE (danach kann jeder Segler zu einer Tickenden Eule umgebaut werden). Kostet Spannung. Braucht zum Bau eine arbeitende Hemmung; alles, was er baut, kostet Spannung, daher muss sein Zahnradring in den Ring einer Zugfeder greifen, sonst steht er still (BRAUCHT ZUGFEDER).
+
+> Winds TENSION, the Clockwork's second resource: a little by itself, more for every Winder cranking it (SMALL gear: up to 3; BIG gear: up to 6, more in all at 5 or 6). Each Mainspring stores 200 Tension (big: 400): winding stops when you hold what your Mainsprings store. It also DRIVES the rings that mesh with it, like the Clocktower. Anything that costs Tension is made only where a Mainspring's ring meshes: the Escapement, the Clock Aviary, and a Light Works for its Springers, Netters and Pendulums. Must stay linked to the gear field.
+de Zieht SPANNUNG auf, die zweite Ressource des Uhrwerks: ein wenig von selbst, mehr für jeden Aufzieher, der sie kurbelt (KLEINES Zahnrad: bis zu 3; GROSSES Zahnrad: bis zu 6, insgesamt mehr bei 5 oder 6). Jede Zugfeder speichert 200 Spannung (groß: 400): das Aufziehen stoppt, wenn du so viel hast, wie deine Zugfedern speichern. Sie TREIBT auch die Ringe an, die in sie greifen, wie der Uhrturm. Alles, was Spannung kostet, wird nur dort gebaut, wo der Ring einer Zugfeder hineingreift: die Hemmung, die Uhrwerk-Voliere und ein Leichtwerk für seine Springer, Netzwerfer und Pendel. Muss mit dem Getriebefeld verbunden bleiben.
+
+> A jack-in-the-box on a coil spring: it hops about and shoots spinning screws from its drill arm, at the ground and up at flyers. JUMP: a short crouch, then a leap of up to 5 tiles (10 s to wind the spring again); flat or down any time, UP onto high ground once HIGH LEAP is researched and you can see the spot. It cannot shoot in the air. Costs Tension. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works.
+de Ein Springteufel auf einer Spiralfeder: er hüpft umher und schießt rotierende Schrauben aus seinem Bohrarm, auf den Boden und hinauf auf Flieger. SPRINGEN: kurz in die Hocke, dann ein Sprung von bis zu 5 Feldern (10 s, um die Feder wieder aufzuziehen); eben oder abwärts jederzeit, HINAUF auf eine Anhöhe, sobald HOCHSPRUNG erforscht ist und du die Stelle sehen kannst. In der Luft kann er nicht schießen. Kostet Spannung. Wird in einem Leichtwerk gebaut, dessen Zahnradring in den einer Zugfeder greift, sobald eine Hemmung arbeitet.
+
+> Presses COGS from its Clocktower's brass: a trickle by itself, and every Winder winding it adds the same share (SMALL gear: faster, up to 6 Winders; BIG gear: slower per Winder but up to 12, and more in all from 9). It works at full speed when its gear ring meshes with the Clocktower's or a Mainspring's, less farther out. Spent brass: a quarter. Must stay linked to the gear field.
+de Presst ZAHNRÄDER aus dem Messing ihres Uhrturms: ein wenig von selbst, und jeder Aufzieher, der sie aufzieht, fügt den gleichen Anteil hinzu (KLEINES Zahnrad: schneller, bis zu 6 Aufzieher; GROSSES Zahnrad: langsamer pro Aufzieher, aber bis zu 12, und insgesamt mehr ab 9). Sie arbeitet mit voller Geschwindigkeit, wenn ihr Zahnradring in den des Uhrturms oder einer Zugfeder greift, weiter draußen weniger. Erschöpftes Messing: ein Viertel. Muss mit dem Getriebefeld verbunden bleiben.
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Netters and Pendulums once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension; a Pendulum only while the Works runs on its BIG gear). Must stay linked to the gear field.
+de Die Kaserne des Uhrwerks: eine lange Halle, die Uhrwerksoldaten an einem hängenden Band montiert, und Springer, Netzwerfer und Pendel, sobald eine Hemmung arbeitet und der Zahnradring einer Zugfeder in ihren Ring greift (sie kosten Spannung; ein Pendel nur, solange das Werk auf seinem GROSSEN Zahnrad läuft). Muss mit dem Getriebefeld verbunden bleiben.
+
+> A tall clock tower on long legs with a pendulum blade under it: every swing cuts EVERY enemy on the ground in the wide arc in front of it (never your own units). Slow and tough; it cannot reach flyers. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works, and only while the Works runs on its BIG gear (the heavy torque). Costs Tension.
+de Ein hoher Uhrturm auf langen Beinen mit einer Pendelklinge darunter: jeder Schwung trifft JEDEN Feind am Boden im weiten Bogen vor ihm (nie deine eigenen Einheiten). Langsam und zäh; Flieger erreicht er nicht. Wird in einem Leichtwerk gebaut, dessen Zahnradring in den einer Zugfeder greift, sobald eine Hemmung arbeitet, und nur solange das Werk auf seinem GROSSEN Zahnrad läuft (das schwere Drehmoment). Kostet Spannung.
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or fight for 4 s; a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works. Costs Tension.
+de Eine niedrige Eisentrommel auf vier kurzen Beinen mit einer Federkanone obendrauf: sie feuert ein beschwertes Kettennetz auf einen Feind, der sich dann 4 s nicht bewegen oder kämpfen kann; ein gefangener Flieger kommt für diese Zeit zu Boden, wo alles ihn treffen kann. Von selbst wählt sie den gefährlichsten Feind in Reichweite, der noch nicht gefangen ist (Rechtsklick auf einen, um zu wählen). Langes Nachladen und selbst schwach: halte sie hinter der Linie. Wird in einem Leichtwerk gebaut, dessen Zahnradring in den einer Zugfeder greift, sobald eine Hemmung arbeitet. Kostet Spannung.
+
+> NO LINK: OTHER LEVEL
+de KEINE VERBINDUNG: ANDERE EBENE
+
+> Gears mesh only on the same ground level: its ring would touch your field only across a cliff or a ramp.
+de Zahnräder greifen nur auf derselben Bodenebene ineinander: sein Ring würde dein Feld nur über eine Klippe oder eine Rampe hinweg berühren.
+

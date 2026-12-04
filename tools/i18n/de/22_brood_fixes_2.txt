@@ -1,0 +1,269 @@
+# German (de) for tools/i18n/22_brood_fixes_2.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Carries food from Rootmaws (and food piles) to the Brood Mother: the farther the trip, the more it pays. BUILD (B): it turns into a Rootmaw, a Mound Turtle or a father where you pick (the grub is used up). HARVEST: it wraps bodies and carries them to her as spoils.
+de Trägt Nahrung von Wurzelschlünden (und Nahrungshaufen) zur Brutmutter: Je weiter der Weg, desto mehr bringt er. BAUEN (B): Sie verwandelt sich, wo du willst, in einen Wurzelschlund, eine Hügelschildkröte oder einen Vater (die Larve wird verbraucht). ERNTEN: Sie hüllt Körper ein und trägt sie ihr als Beute zu.
+
+> Carries food from Rootmaws and food piles to the Brood Mother (longer trips pay more). BUILD turns it into a Rootmaw, a Mound Turtle or a father.
+de Trägt Nahrung von Wurzelschlünden und Nahrungshaufen zur Brutmutter (längere Wege bringen mehr). BAUEN verwandelt sie in einen Wurzelschlund, eine Hügelschildkröte oder einen Vater.
+
+> The creatures a grub turns into: the Rootmaw, the Mound Turtle and the fathers. Pick one, then where it roots: a grub walks there, pays and morphs in its cocoon.
+de Die Kreaturen, in die sich eine Larve verwandelt: der Wurzelschlund, die Hügelschildkröte und die Väter. Wähle eine, dann wo sie wurzelt: Eine Larve geht hin, zahlt und verwandelt sich in ihrem Kokon.
+
+> Build
+de Bauen
+
+> Harvest
+de Ernten
+
+> The grubs wrap every body nearby (friend or foe) in a cocoon and carry it to the Brood Mother as spoils. Bodies rot after 2 minutes.
+de Die Larven hüllen jeden Körper in der Nähe (Freund oder Feind) in einen Kokon und tragen ihn als Beute zur Brutmutter. Körper verrotten nach 2 Minuten.
+
+> Sacrifice
+de Opfern
+
+> The selected creatures (not grubs) walk to the Brood Mother and she devours them: spoils for each, and one egg at once if her clutch has room.
+de Die ausgewählten Kreaturen (keine Larven) gehen zur Brutmutter und sie verschlingt sie: Beute für jede, und sofort ein Ei, wenn ihr Gelege Platz hat.
+
+> %d offered up: they go to the Brood Mother to be devoured (+%d spoils).
+de %d dargebracht: Sie gehen zur Brutmutter, um verschlungen zu werden (+%d Beute).
+
+> No Brood Mother to offer them to.
+de Keine Brutmutter, der man sie darbringen kann.
+
+> Carrying food worth %d to the Brood Mother.
+de Trägt Nahrung im Wert von %d zur Brutmutter.
+
+> Taking food at the Rootmaw's flank: takes half damage.
+de Nimmt Nahrung an der Flanke des Wurzelschlunds: erleidet halben Schaden.
+
+> Workers %d · Army %d · In production %d.\nEvery unit takes supply. The Brood Mother gives %d and each ROOTED Mound Turtle %d more, up to %d.
+de Arbeiter %d · Armee %d · In Produktion %d.\nJede Einheit braucht Versorgung. Die Brutmutter gibt %d und jede VERWURZELTE Hügelschildkröte %d mehr, bis zu %d.
+
+> Pays for everything. Grubs carry food from the Rootmaws (and food piles) to the Brood Mother: longer trips pay more.
+de Bezahlt alles. Larven tragen Nahrung von den Wurzelschlünden (und Nahrungshaufen) zur Brutmutter: Längere Wege bringen mehr.
+
+> Grubs on HARVEST carry bodies to the Brood Mother, and she devours the creatures offered up (SACRIFICE). Pays for the big creatures and her growing.
+de Larven auf ERNTEN tragen Körper zur Brutmutter, und sie verschlingt die dargebrachten Kreaturen (OPFERN). Bezahlt die großen Kreaturen und ihr Wachsen.
+
+> Your Brood Mother is under attack!
+de Deine Brutmutter wird angegriffen!
+
+> Your rooted creatures are under attack!
+de Deine verwurzelten Kreaturen werden angegriffen!
+
+> STOP GROWING
+de WACHSEN STOPPEN
+
+> Stop growing
+de Wachsen stoppen
+
+> Stop her growing: all of its price is paid back.
+de Ihr Wachsen stoppen: Der ganze Preis wird erstattet.
+
+> Growing stopped: paid back.
+de Wachsen gestoppt: erstattet.
+
+> GROWING · STAGE %d
+de WÄCHST · STUFE %d
+
+> MORPHING
+de VERWANDLUNG
+
+> MORPHING %ds
+de VERWANDLUNG %ds
+
+> ROOTING
+de WURZELT
+
+> UPROOTING
+de ENTWURZELT
+
+> FERTILISING
+de BEFRUCHTUNG
+
+> HATCHING
+de SCHLÜPFT
+
+> WAITING FOR THE FATHER
+de WARTET AUF DEN VATER
+
+> WAITING FOR THE FATHER %ds
+de WARTET AUF DEN VATER %ds
+
+> FERTILISED %ds
+de BEFRUCHTET %ds
+
+> Egg: %s
+de Ei: %s
+
+> It hatches in %d s%s.
+de Es schlüpft in %d s%s.
+
+> It hatches in %d s (fertilised by the father).
+de Es schlüpft in %d s (vom Vater befruchtet).
+
+> It hatches in %d s.
+de Es schlüpft in %d s.
+
+> Right-click (or RALLY) sets where the hatchling goes.
+de Rechtsklick (oder SAMMELN) legt fest, wohin der Schlüpfling geht.
+
+> Not fertilised yet: the %s must breathe on it (rooted within %d tiles of the Mother). In %d s it hatches as a grub (the difference paid back).
+de Noch nicht befruchtet: %s muss es anhauchen (verwurzelt im Umkreis von %d Feldern um die Mutter). In %d s schlüpft es als Larve (die Differenz wird erstattet).
+
+> A grub is turning into a %s: it comes out rooted in %d s.
+de Eine Larve verwandelt sich in: %s. Sie kommt in %d s verwurzelt heraus.
+
+> Turn a grub into a %s
+de Eine Larve verwandeln in: %s
+
+> Pick where it roots: a grub walks there, pays and morphs in its cocoon (%d s), then it is rooted.
+de Wähle, wo sie wurzelt: Eine Larve geht hin, zahlt und verwandelt sich in ihrem Kokon (%d s), dann ist sie verwurzelt.
+
+> Pick where it roots: a grub walks there and turns into it.
+de Wähle, wo sie wurzelt: Eine Larve geht hin und verwandelt sich.
+
+> Pick where it roots.
+de Wähle, wo sie wurzelt.
+
+> No grub selected.
+de Keine Larve ausgewählt.
+
+> None of them can root now.
+de Keine von ihnen kann jetzt wurzeln.
+
+> Pull up the roots and walk: a unit again (its footprint freed). A Rootmaw spills its food as a pile on the ground (grubs still collect it; it rots slowly) and walks off thin and quick.
+de Die Wurzeln ziehen und gehen: wieder eine Einheit (ihr Platz wird frei). Ein Wurzelschlund verschüttet seine Nahrung als Haufen am Boden (Larven sammeln ihn noch; er verrottet langsam) und geht dünn und schnell davon.
+
+> Uproot the Rootmaw full: it walks at half speed carrying its food and keeps it when it roots again. Killed while hauling, all of it bursts out as a pile.
+de Den Wurzelschlund voll entwurzeln: Er geht mit halber Geschwindigkeit, trägt seine Nahrung und behält sie, wenn er wieder wurzelt. Beim Schleppen getötet, platzt alles als Haufen heraus.
+
+> Rally point
+de Sammelpunkt
+
+> Tap where the hatchlings go.
+de Tippe an, wohin die Schlüpflinge gehen.
+
+> Her laying
+de Ihr Legen
+
+> Grow (stage %d)
+de Wachsen (Stufe %d)
+
+> Unlocks the second father, when one exists: nothing yet.
+de Schaltet den zweiten Vater frei, sobald es einen gibt: noch nichts.
+
+> Unlocks the third father, when one exists: nothing yet.
+de Schaltet den dritten Vater frei, sobald es einen gibt: noch nichts.
+
+> She grows bigger: up to %d eggs, laying %d%% faster (stage x%.1f), but a bigger, slower target with a wider swamp. Rooted only; %d s, and she lays at half speed meanwhile (uprooting stops it and pays it back). %s
+de Sie wird größer: bis zu %d Eier, legt %d%% schneller (Stufe x%.1f), aber ein größeres, langsameres Ziel mit breiterem Sumpf. Nur verwurzelt; %d s, und so lange legt sie mit halber Geschwindigkeit (Entwurzeln stoppt es und erstattet). %s
+
+> %s. Three things make the Brood Mother lay faster, and they add up: her growth STAGE; every FATHER near her (as in some real lizards, the males' presence speeds the female's eggs: +%d%% each); every Mound Turtle rooted on NEW GROUND, %d tiles or more from her and from the other counted ones (their chimneys pump scent into the swamp water: she tastes new territory and lays more: +%d%% each, up to %d). Turtles at home give supply and swamp only.
+de %s. Drei Dinge lassen die Brutmutter schneller legen, und sie addieren sich: ihre Wachstums-STUFE; jeder VATER in ihrer Nähe (wie bei manchen echten Echsen beschleunigt die Anwesenheit der Männchen die Eier des Weibchens: je +%d%%); jede Hügelschildkröte, auf NEUEM BODEN verwurzelt, %d Felder oder mehr von ihr und den anderen gezählten entfernt (ihre Schlote pumpen Duft ins Sumpfwasser: Sie schmeckt neues Gebiet und legt mehr: je +%d%%, bis zu %d). Schildkröten zu Hause geben nur Versorgung und Sumpf.
+
+> stage %d
+de Stufe %d
+
+> %s near
+de %s in der Nähe
+
+> %d fathers
+de %d Väter
+
+> 1 expansion
+de 1 Außenbasis
+
+> %d expansions
+de %d Außenbasen
+
+> Laying +%d%%: %s
+de Legen +%d%%: %s
+
+> Laying: no lever yet
+de Legen: noch kein Hebel
+
+> A grub turns into it now: pick it on a grub's card.
+de Eine Larve verwandelt sich jetzt darin: Wähle es auf der Karte einer Larve.
+
+> %d eggs
+de %d Eier
+
+> too far from the Mother
+de zu weit von der Mutter
+
+> dry
+de trocken
+
+> FATHER RANGE
+de VATERREICHWEITE
+
+> IN RANGE
+de IN REICHWEITE
+
+> OUT OF RANGE
+de AUSSER REICHWEITE
+
+> ROOT HERE
+de HIER WURZELN
+
+> Off the map.
+de Außerhalb der Karte.
+
+> A cliff is in the way.
+de Eine Klippe ist im Weg.
+
+> Blocked: trees, rocks or water.
+de Blockiert: Bäume, Felsen oder Wasser.
+
+> Blocked: a building or a rooted creature is in the way.
+de Blockiert: Ein Gebäude oder eine verwurzelte Kreatur ist im Weg.
+
+> Not on a ramp (only a Mound Turtle roots across one).
+de Nicht auf einer Rampe (nur eine Hügelschildkröte wurzelt quer darüber).
+
+> Uneven ground: it needs level ground.
+de Unebener Boden: Es braucht ebenen Boden.
+
+> Blocked: another creature roots there.
+de Blockiert: Dort wurzelt eine andere Kreatur.
+
+> No swamp here: a Rootmaw roots only on your swamp (root a Mound Turtle to spread it).
+de Kein Sumpf hier: Ein Wurzelschlund wurzelt nur in deinem Sumpf (verwurzle eine Hügelschildkröte, um ihn auszubreiten).
+
+> Too close to another Rootmaw's planned ground.
+de Zu nah am geplanten Boden eines anderen Wurzelschlunds.
+
+> Out of range: he must nest within %d tiles of the Brood Mother.
+de Außer Reichweite: Er muss im Umkreis von %d Feldern um die Brutmutter nisten.
+
+> The %s can't root there: %s
+de %s kann dort nicht wurzeln: %s
+
+> The %s can't get to that spot.
+de %s kommt nicht zu dieser Stelle.
+
+> A grub can't turn into that.
+de Darin kann sich eine Larve nicht verwandeln.
+
+> The grub can't turn into a %s: %s
+de Die Larve kann sich nicht in %s verwandeln: %s
+
+> The grub can't get to that spot.
+de Die Larve kommt nicht zu dieser Stelle.
+
+> A %s has grown from its cocoon, rooted.
+de Ein Kokon ist aufgegangen: %s, verwurzelt.
+
+> OPTIMAL EXPANSION SPOT
+de OPTIMALER AUSSENBASIS-PLATZ
+
+> EXPANSION SPOT
+de AUSSENBASIS-PLATZ
+
+> A Rootmaw's ground is spent: UPROOT it and root it on fresh ground, outside the old circles.
+de Der Boden eines Wurzelschlunds ist erschöpft: ENTWURZLE ihn und verwurzle ihn auf frischem Boden, außerhalb der alten Kreise.
+
+> A Rootmaw's ground is running low (%d%% left): plan fresh ground for it.
+de Der Boden eines Wurzelschlunds wird knapp (noch %d%%): Plane frischen Boden für ihn.
+

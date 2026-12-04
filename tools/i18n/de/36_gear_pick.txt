@@ -1,0 +1,32 @@
+# German (de) for tools/i18n/36_gear_pick.txt (glossary: tools/i18n/glossary_de.txt)
+
+> BIG GEAR: +%d cogs, +%d s to build, a wider ring.
+de GROSSES ZAHNRAD: +%d Zahnräder, +%d s Bauzeit, ein weiterer Ring.
+
+> SMALL GEAR: its own price, a smaller ring.
+de KLEINES ZAHNRAD: sein eigener Preis, ein kleinerer Ring.
+
+> Big gear (press for small)
+de Großes Zahnrad (drücken für klein)
+
+> Small gear (press for big)
+de Kleines Zahnrad (drücken für groß)
+
+> Pick the ring it is built on, now and only now: it can't be changed later.
+de Wähle den Ring, auf dem es gebaut wird, jetzt und nur jetzt: Er kann später nicht geändert werden.
+
+> Big gear: a wider ring that reaches farther.
+de Großes Zahnrad: ein weiterer Ring, der weiter reicht.
+
+> The big ring costs %d cogs more, takes %d s longer to build and needs more room: it may not cut into another ring.
+de Der große Ring kostet %d Zahnräder mehr, braucht %d s länger zum Bauen und mehr Platz: Er darf keinen anderen Ring schneiden.
+
+> Small: %d cogs, %d s  ·  Big: %d cogs, %d s
+de Klein: %d Zahnräder, %d s  ·  Groß: %d Zahnräder, %d s
+
+> Placed on a SMALL or a BIG gear (G while placing; fixed once placed): the big one costs %d cogs more and takes %d s longer.
+de Auf einem KLEINEN oder GROSSEN Zahnrad gebaut (G beim Platzieren; nach dem Platzieren fest): Das große kostet %d Zahnräder mehr und braucht %d s länger.
+
+> THE GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh with your field. You pick its ring when you place it, and only then: SMALL GEAR or BIG GEAR (the G key, or the button on the card while placing; each kind remembers your last pick). A big ring costs 25 cogs more, takes 4 s longer to build and needs more room: it may not cut into another ring. It changes the building: a Cog Press takes up to 8 Winders for 10 cogs a second (small: 5 for 7.2), a Mainspring 6 Winders and stores 400 Tension (small: 3 and 200), a Ratchet Turret fires slow heavy screws, better against armour, and the Light Works, the Escapement and the Clock Aviary work slower (small: faster). The Heavy Works, where the Pendulums and the Spring Ballistas are assembled, always sits on a BIG ring (the heavy torque). Anything that costs Tension is made only where a Mainspring's ring meshes; those buildings stand on a brass floor plate, and a small spring mark over it shows that a Mainspring feeds it Tension (hover the mark to read it). Each Ratchet Turret claims a circle of ground 4 tiles round it: two turrets' circles may not overlap. The ` key, or GEAR VIEW on a Clockwork building's card, shows the whole network.
+de DAS GETRIEBEFELD: Jedes Uhrwerk-Gebäude sitzt auf einem Ring aus Bodenzahnrädern, der in dein Feld eingreifen muss. Du wählst seinen Ring beim Platzieren, und nur dann: KLEINES ZAHNRAD oder GROSSES ZAHNRAD (die Taste G oder der Knopf auf der Karte beim Platzieren; jede Art merkt sich deine letzte Wahl). Ein großer Ring kostet 25 Zahnräder mehr, braucht 4 s länger zum Bauen und mehr Platz: Er darf keinen anderen Ring schneiden. Er verändert das Gebäude: Eine Zahnradpresse nimmt bis zu 8 Aufzieher für 10 Zahnräder pro Sekunde (klein: 5 für 7,2), eine Zugfeder 6 Aufzieher und speichert 400 Spannung (klein: 3 und 200), ein Ratschenturm feuert langsame schwere Schrauben, besser gegen Panzerung, und das Leichtwerk, die Hemmung und die Uhrwerk-Voliere arbeiten langsamer (klein: schneller). Das Schwerwerk, in dem die Pendel und die Federballisten gebaut werden, sitzt immer auf einem GROSSEN Ring (das schwere Drehmoment). Alles, was Spannung kostet, wird nur dort hergestellt, wo der Ring einer Zugfeder eingreift; diese Gebäude stehen auf einer Messingbodenplatte, und ein kleines Federzeichen darüber zeigt, dass eine Zugfeder sie mit Spannung speist (halte die Maus über das Zeichen, um es zu lesen). Jeder Ratschenturm beansprucht einen Bodenkreis von 4 Feldern um sich: Die Kreise zweier Türme dürfen sich nicht überlappen. Die Taste ` oder GETRIEBEANSICHT auf der Karte eines Uhrwerk-Gebäudes zeigt das ganze Netz.
+

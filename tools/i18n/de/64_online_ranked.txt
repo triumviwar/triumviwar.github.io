@@ -1,0 +1,113 @@
+# German (de) for tools/i18n/64_online_ranked.txt (glossary: tools/i18n/glossary_de.txt)
+
+> RANKED
+de GEWERTET
+
+> LEADERBOARD
+de RANGLISTE
+
+> Signing in...
+de Anmeldung...
+
+> SEARCHING FOR AN OPPONENT
+de SUCHE GEGNER
+
+> MATCH FOUND
+de SPIEL GEFUNDEN
+
+> MATCH FOUND: starting the match server...
+de SPIEL GEFUNDEN: Spielserver wird gestartet...
+
+> Connecting to the match server...
+de Verbinde mit dem Spielserver...
+
+> FIND A MATCH
+de SPIEL SUCHEN
+
+> LADDER ADDRESS
+de LADDER-ADRESSE
+
+> SIGN IN AGAIN
+de ERNEUT ANMELDEN
+
+> EUROPE
+de EUROPA
+
+> N. AMERICA
+de NORDAMERIKA
+
+> S. AMERICA
+de SÜDAMERIKA
+
+> ASIA
+de ASIEN
+
+> ALL
+de ALLE
+
+> Ranked 1v1 on our servers: the match runs on a server, not on either player's device, so neither side can see through the fog or fake a result. Your rating moves with every match (the first 5 are placement matches).
+de Gewertetes 1v1 auf unseren Servern: Das Spiel läuft auf einem Server, nicht auf dem Gerät eines Spielers, also kann keine Seite durch den Kriegsnebel sehen oder ein Ergebnis fälschen. Deine Wertung ändert sich mit jedem Spiel (die ersten 5 sind Platzierungsspiele).
+
+> You play %s. A match is found for a rating close to yours; the wider the wait, the wider the search.
+de Du spielst %s. Gesucht wird ein Gegner mit ähnlicher Wertung; je länger du wartest, desto breiter die Suche.
+
+> PLACEMENT: %d matches left
+de PLATZIERUNG: noch %d Spiele
+
+> RATING %d
+de WERTUNG %d
+
+> %d won, %d lost
+de %d gewonnen, %d verloren
+
+> Against %s (%s, rating %d)
+de Gegen %s (%s, Wertung %d)
+
+> You: placement, %d matches left
+de Du: Platzierung, noch %d Spiele
+
+> You: #%s, rating %d
+de Du: #%s, Wertung %d
+
+> Nobody has finished their placement matches yet.
+de Noch niemand hat seine Platzierungsspiele beendet.
+
+> RANKED: waiting for the server's result...
+de GEWERTET: warte auf das Ergebnis des Servers...
+
+> RANKED: %s
+de GEWERTET: %s
+
+> NO RESULT
+de KEIN ERGEBNIS
+
+> You are banned from ranked play %s: %s. To appeal: %s
+de Du bist %s von gewerteten Spielen gesperrt: %s. Einspruch: %s
+
+> for good
+de dauerhaft
+
+> until %s
+de bis %s
+
+> The match could not start: %s
+de Das Spiel konnte nicht starten: %s
+
+> Can't reach the ranked server.
+de Der Server für gewertete Spiele ist nicht erreichbar.
+
+> The ranked server said no (%d).
+de Der Server für gewertete Spiele hat abgelehnt (%d).
+
+> Something went wrong.
+de Etwas ist schiefgelaufen.
+
+> Too many orders at once: some were dropped.
+de Zu viele Befehle auf einmal: Einige wurden verworfen.
+
+> This ranked match refused you: %s.
+de Dieses gewertete Spiel hat dich abgelehnt: %s.
+
+> Player %d is in.
+de Spieler %d ist drin.
+

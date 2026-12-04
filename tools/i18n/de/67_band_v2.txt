@@ -1,0 +1,89 @@
+# German (de) for tools/i18n/67_band_v2.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Unarmed musicians who march behind your soldiers. A new band is a Drummer; train a Fifer and a Piper at the Armoury and they walk over and join it (one of each a band). Each instrument always gives your soldiers within 5 tiles +5% (drums: speed, fife: reload, pipes: melee damage); its SOLO gives +30% for 8 s. Several bands may play, but their rings don't add up. Fragile: kill it and the music stops.
+de Unbewaffnete Musiker, die hinter deinen Soldaten marschieren. Ein neuer Spielmannszug ist ein Trommler; bilde im Zeughaus einen Pfeifer und einen Dudelsackpfeifer aus, und sie gehen hinüber und schließen sich an (je einer pro Spielmannszug). Jedes Instrument gibt deinen Soldaten im Umkreis von 5 Feldern immer +5% (Trommeln: Tempo, Pfeife: Nachladen, Dudelsack: Nahkampfschaden); sein SOLO gibt +30% für 8 s. Mehrere Spielmannszüge können spielen, aber ihre Ringe addieren sich nicht. Zerbrechlich: Töte ihn, und die Musik verstummt.
+
+> A Fifer walks to a Marching Band and joins it (+15 health to the band): the fife always gives soldiers in its ring +5% reload speed (muskets, pistols, cannons, mortars), and its FIFE SOLO +30% for 8 s. One Fifer a band. Right-click a band to send him to it.
+de Ein Pfeifer geht zu einem Spielmannszug und schließt sich an (+15 Gesundheit für den Zug): Die Pfeife gibt Soldaten in ihrem Ring immer +5% Nachladetempo (Musketen, Pistolen, Kanonen, Mörser) und ihr PFEIFENSOLO +30% für 8 s. Ein Pfeifer pro Zug. Rechtsklick auf einen Zug, um ihn dorthin zu schicken.
+
+> A Piper walks to a Marching Band and joins it (+15 health to the band): the bagpipes always give soldiers in its ring +5% melee damage (bayonets, sabres), and the PIPES SOLO +30% for 8 s. One Piper a band. Right-click a band to send him to it.
+de Ein Dudelsackpfeifer geht zu einem Spielmannszug und schließt sich an (+15 Gesundheit für den Zug): Der Dudelsack gibt Soldaten in seinem Ring immer +5% Nahkampfschaden (Bajonette, Säbel) und sein DUDELSACKSOLO +30% für 8 s. Ein Dudelsackpfeifer pro Zug. Rechtsklick auf einen Zug, um ihn dorthin zu schicken.
+
+> Marching Band: a Drummer (speed); train a Fifer (reload) and a Piper (melee damage) at the Armoury and they walk over and join it. Each instrument gives +5% within 5 tiles; its SOLO +30% for 8 s, one solo at a time. Unarmed and fragile.
+de Spielmannszug: ein Trommler (Tempo); bilde im Zeughaus einen Pfeifer (Nachladen) und einen Dudelsackpfeifer (Nahkampfschaden) aus, und sie gehen hinüber und schließen sich an. Jedes Instrument gibt +5% im Umkreis von 5 Feldern; sein SOLO +30% für 8 s, ein Solo zur Zeit. Unbewaffnet und zerbrechlich.
+
+> Fifer: walks to a Marching Band and joins it (one a band): +5% reload speed in its ring, FIFE SOLO +30%. Right-click a band to send him there.
+de Pfeifer: geht zu einem Spielmannszug und schließt sich an (einer pro Zug): +5% Nachladetempo in seinem Ring, PFEIFENSOLO +30%. Rechtsklick auf einen Zug, um ihn dorthin zu schicken.
+
+> Piper: walks to a Marching Band and joins it (one a band): +5% melee damage in its ring, PIPES SOLO +30%. Right-click a band to send him there.
+de Dudelsackpfeifer: geht zu einem Spielmannszug und schließt sich an (einer pro Zug): +5% Nahkampfschaden in seinem Ring, DUDELSACKSOLO +30%. Rechtsklick auf einen Zug, um ihn dorthin zu schicken.
+
+> Walks to a Marching Band and joins it: the fife (reload).
+de Geht zu einem Spielmannszug und schließt sich an: die Pfeife (Nachladen).
+
+> Walks to a Marching Band and joins it: the pipes (melee).
+de Geht zu einem Spielmannszug und schließt sich an: der Dudelsack (Nahkampf).
+
+> No %s in the band yet. Train one at the Armoury (RECRUIT on the band's card).
+de Noch kein %s im Zug. Bilde einen im Zeughaus aus (ANWERBEN auf der Karte des Zugs).
+
+> That band has a %s already (or one on his way).
+de Dieser Zug hat schon einen %s (oder einer ist unterwegs).
+
+> This band has its %s.
+de Dieser Zug hat seinen %s.
+
+> A %s is on his way to this band.
+de Ein %s ist auf dem Weg zu diesem Zug.
+
+> Build an Armoury: the %s is trained there.
+de Baue ein Zeughaus: Dort wird der %s ausgebildet.
+
+> He walks to a band without a %s and joins it; none wants one now, so he waits at the rally point.
+de Er geht zu einem Zug ohne %s und schließt sich an; gerade will keiner einen, also wartet er am Sammelpunkt.
+
+> He walks to the nearest band without a %s and joins it (%d want one).
+de Er geht zum nächsten Zug ohne %s und schließt sich an (%d wollen einen).
+
+> Comes out as a Drummer. Train a Fifer and a Piper here too: they walk to a band and join it.
+de Kommt als Trommler heraus. Bilde hier auch einen Pfeifer und einen Dudelsackpfeifer aus: Sie gehen zu einem Zug und schließen sich an.
+
+> Walking to a Marching Band to join it (%s).
+de Geht zu einem Spielmannszug, um sich anzuschließen (%s).
+
+> No band to join: every band has a %s. Waiting.
+de Kein Zug zum Anschließen: Jeder Zug hat einen %s. Wartet.
+
+> Off to join a Marching Band.
+de Unterwegs zu einem Spielmannszug.
+
+> JOIN BAND
+de ZUG BEITRETEN
+
+> Join a band
+de Einem Zug beitreten
+
+> He walks to the nearest Marching Band of yours without his instrument and joins it (+15 health to the band, his instrument and its solo). Or right-click a band to send him to that one.
+de Er geht zum nächsten deiner Spielmannszüge ohne sein Instrument und schließt sich an (+15 Gesundheit für den Zug, sein Instrument und dessen Solo). Oder Rechtsklick auf einen Zug, um ihn dorthin zu schicken.
+
+> No band wants him: every band has one already, or you have none (train a Marching Band at the Armoury).
+de Kein Zug will ihn: Jeder Zug hat schon einen, oder du hast keinen (bilde im Zeughaus einen Spielmannszug aus).
+
+> RECRUIT FIFER
+de PFEIFER ANWERBEN
+
+> RECRUIT PIPER
+de DUDELSACKPF. ANWERBEN
+
+> Recruit a %s
+de Einen %s anwerben
+
+> A %s is trained at your nearest Armoury (%s, %d s) and walks to THIS band to join it (+15 health to the band, +5%% %s in its ring and the %s SOLO). One %s a band.
+de Ein %s wird in deinem nächsten Zeughaus ausgebildet (%s, %d s) und geht zu DIESEM Zug, um sich anzuschließen (+15 Gesundheit für den Zug, +5%% %s in seinem Ring und das %s-SOLO). Ein %s pro Zug.
+
+> %d gold, %d powder
+de %d Gold, %d Pulver
+
+> The Marching Band (Armoury, needs a Barracks): unarmed musicians who march behind your soldiers. A new band is a Drummer; train a Fifer and a Piper at the Armoury, one at a time: each walks to a band without one and joins it (RECRUIT on a band's card sends him to that band; right-click a band to send one there). Every instrument always gives your soldiers and guns within 5 tiles +5%: drums movement speed, fife reload (muskets, pistols, cannons, mortars; not a man out of shots), pipes melee damage. Its SOLO gives +30% for 8 s, then 45 s before that instrument may solo again; one solo at a time in a band. Several bands may play, but their rings don't add up. The ring changes colour in a solo, so the enemy sees it coming: kill the band and the music stops.
+de Der Spielmannszug (Zeughaus, braucht eine Kaserne): unbewaffnete Musiker, die hinter deinen Soldaten marschieren. Ein neuer Zug ist ein Trommler; bilde im Zeughaus einen Pfeifer und einen Dudelsackpfeifer aus, einen nach dem anderen: Jeder geht zu einem Zug ohne ihn und schließt sich an (ANWERBEN auf der Karte eines Zugs schickt ihn zu diesem Zug; Rechtsklick auf einen Zug schickt einen dorthin). Jedes Instrument gibt deinen Soldaten und Kanonen im Umkreis von 5 Feldern immer +5%: Trommeln Bewegungstempo, Pfeife Nachladen (Musketen, Pistolen, Kanonen, Mörser; nicht für einen Mann ohne Schuss), Dudelsack Nahkampfschaden. Sein SOLO gibt +30% für 8 s, dann 45 s, bis dieses Instrument wieder ein Solo spielen darf; ein Solo zur Zeit pro Zug. Mehrere Züge können spielen, aber ihre Ringe addieren sich nicht. Der Ring wechselt bei einem Solo die Farbe, also sieht der Gegner es kommen: Töte den Zug, und die Musik verstummt.
+

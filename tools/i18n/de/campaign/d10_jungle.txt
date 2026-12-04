@@ -1,0 +1,422 @@
+# German (de) for tools/i18n/campaign/d10_jungle.txt (glossary: tools/i18n/glossary_de.txt)
+
+> The Fort of Óbidos
+de Das Fort von Óbidos
+
+> Óbidos' church
+de Die Kirche von Óbidos
+
+> The column's quarters
+de Das Quartier der Kolonne
+
+> Óbidos' palisade
+de Die Palisade von Óbidos
+
+> The Fort of Óbidos must stand.
+de Das Fort von Óbidos muss stehen bleiben.
+
+> THE UPRIVER BATTERY: when the Barra fell, the swarm came down as far as Óbidos' outwork west of the fort. Retake it: kill every creature on the little rise west of the gate ({bat_left} left).
+de DIE FLUSSAUFWÄRTS-BATTERIE: Als die Barra fiel, kam der Schwarm bis zum Außenwerk von Óbidos westlich des Forts herab. Nimm es zurück: Töte jede Kreatur auf der kleinen Anhöhe westlich des Tors ({bat_left} übrig).
+
+> Retake the upriver battery west of the gate: {bat_left} left.
+de Nimm die Flussaufwärts-Batterie westlich des Tors zurück: {bat_left} übrig.
+
+> THE FOG ON THE RIVER: under the canopy the forest is dark, and whatever is in it stays hidden. Send Father Inácio's balloon west over the water to the island (select it, right-click there) and keep it there while he looks: from up there he sees where they root.
+de DER NEBEL AUF DEM FLUSS: Unter dem Blätterdach ist der Wald dunkel, und was darin ist, bleibt verborgen. Schick Pater Inácios Ballon nach Westen über das Wasser zur Insel (auswählen, dort rechtsklicken) und halte ihn dort, während er schaut: Von oben sieht er, wo sie wurzeln.
+
+> Fly Father Inácio's balloon west to the island.
+de Flieg Pater Inácios Ballon nach Westen zur Insel.
+
+> Hold Óbidos meanwhile: creatures come out of the forest at the west gate. The Barracks and the Foundry in the fort are the column's: train there.
+de Halte inzwischen Óbidos: Am Westtor kommen Kreaturen aus dem Wald. Kaserne und Gießerei im Fort gehören der Kolonne: Bilde dort aus.
+
+> THE NESTS: break every forward Mother rooted on the river ({fwd_killed} of {fwd_n}). While one stands, what she lays comes down the levee to Óbidos. The balloon spots for the guns: they fire as far as it sees.
+de DIE NESTER: Zerstöre jede vorgeschobene Mutter, die am Fluss wurzelt ({fwd_killed} von {fwd_n}). Solange eine steht, kommt, was sie legt, den Deich herab nach Óbidos. Der Ballon späht für die Kanonen: Sie feuern so weit, wie er sieht.
+
+> Break the forward Mothers: {fwd_killed} of {fwd_n}.
+de Zerstöre die vorgeschobenen Mütter: {fwd_killed} von {fwd_n}.
+
+> UPRIVER: Father Inácio saw only so far. More of them root up the west creek and on the upriver bank, still under the fog: fly the balloon west to find them.
+de FLUSSAUFWÄRTS: Pater Inácio sah nur so weit. Weitere wurzeln den Westbach hinauf und am oberen Ufer, noch unter dem Nebel: Flieg den Ballon nach Westen, um sie zu finden.
+
+> The rains come back in {clock:nests}: then the flood carries what the nests lay down to the river towns.
+de Der Regen kehrt in {clock:nests} zurück: Dann trägt die Flut, was die Nester legen, zu den Städten am Fluss.
+
+> THE ISLAND: cross the shallows to Lindqvist's old island and break the swarm's oldest ground on the fazenda's ruins: the old mound and its Rootmaws ({isl_left} left).
+de DIE INSEL: Überquere die Untiefen zu Lindqvists alter Insel und zerstöre das älteste Gebiet des Schwarms auf den Ruinen der Fazenda: den alten Hügel und seine Wurzelschlünde ({isl_left} übrig).
+
+> Break the old ground on the island: {isl_left} left.
+de Zerstöre das alte Gebiet auf der Insel: {isl_left} übrig.
+
+> THE LAST WAVE: it comes down the levee from upriver, to the island and to Óbidos. Break it, or hold until it ebbs.
+de DIE LETZTE WELLE: Sie kommt flussaufwärts den Deich herab, zur Insel und nach Óbidos. Brich sie oder halte durch, bis sie abebbt.
+
+> It ebbs in {clock:ebb}.
+de Sie ebbt in {clock:ebb} ab.
+
+> Bring the swarm's forward Mothers down to one before the dry season ({clock:dry}).
+de Bring die vorgeschobenen Mütter des Schwarms vor der Trockenzeit auf eine herunter ({clock:dry}).
+
+> HOLD THE RIVER: keep at least two of your forward Mothers alive until the dry season ({fwd_left} alive). Lay at them; GROW one and lay a Mist Toad, and cover them with FOG when the guns come.
+de HALTE DEN FLUSS: Halte mindestens zwei deiner vorgeschobenen Mütter bis zur Trockenzeit am Leben ({fwd_left} am Leben). Lege bei ihnen; lass eine WACHSEN, lege eine Nebelkröte und decke sie mit NEBEL, wenn die Kanonen kommen.
+
+> Keep two forward Mothers alive: {fwd_left} alive.
+de Halte zwei vorgeschobene Mütter am Leben: {fwd_left} am Leben.
+
+> OR BREAK ÓBIDOS: break the fort's keep on the bluff over the narrows. Brutes break palisades.
+de ODER ZERSTÖRE ÓBIDOS: Zerstöre den Bergfried des Forts auf der Steilküste über der Enge. Brecher brechen Palisaden.
+
+> The dry season in {clock:dry}: the river falls and the column must go home.
+de Die Trockenzeit in {clock:dry}: Der Fluss fällt und die Kolonne muss heim.
+
+> Óbidos and the lower Amazon, 2780. The army's jungle column breaks the swarm's nests on the river, Valadares leading it, Father Inácio's balloon above.
+de Óbidos und der untere Amazonas, 2780. Die Dschungelkolonne der Armee zerstört die Nester des Schwarms am Fluss, Valadares führt sie, Pater Inácios Ballon darüber.
+
+> FRESH: the swarm first. Its nests are young below the Barra.
+de FRISCH: zuerst der Schwarm. Seine Nester unterhalb der Barra sind jung.
+
+> GROWN: the city first. A year on, the swarm has spread down the rivers.
+de GEWACHSEN: zuerst die Stadt. Ein Jahr später hat sich der Schwarm die Flüsse hinab ausgebreitet.
+
+> The Jungle Column
+de Die Dschungelkolonne
+
+> Valadares and the army's jungle column at Óbidos: the line, the riders, two guns and Father Inácio's balloon; the fort's garrison.
+de Valadares und die Dschungelkolonne der Armee in Óbidos: die Linie, die Reiter, zwei Kanonen und Pater Inácios Ballon; die Garnison des Forts.
+
+> The Brood rooted on the lower Amazon: forward Mothers on the banks and the creeks, and what they lay.
+de Die Brut, verwurzelt am unteren Amazonas: vorgeschobene Mütter an den Ufern und Bächen, und was sie legen.
+
+> Father Inácio
+de Pater Inácio
+
+> The captain of Óbidos
+de Der Hauptmann von Óbidos
+
+> The army split at the São Francisco. One column went up the rivers, and Valadares led it.
+de Die Armee teilte sich am São Francisco. Eine Kolonne zog die Flüsse hinauf, und Valadares führte sie.
+
+> We went north first. The swarm was young on the lower river then.
+de Wir zogen zuerst nach Norden. Der Schwarm war damals am unteren Fluss noch jung.
+
+> We went north last. The swarm had a year on the rivers without us.
+de Wir zogen zuletzt nach Norden. Der Schwarm hatte ein Jahr auf den Flüssen ohne uns.
+
+> Valadares, you know the rivers. Take the column to Óbidos and break their nests before the rains.
+de Valadares, Sie kennen die Flüsse. Führen Sie die Kolonne nach Óbidos und zerstören Sie ihre Nester vor dem Regen.
+
+> And take the priest with the balloon. He swears he can see the whole river from up there.
+de Und nehmen Sie den Priester mit dem Ballon mit. Er schwört, er könne von dort oben den ganzen Fluss sehen.
+
+> Óbidos, on the narrows of the Amazon, 2780. The fog lay on the water every morning.
+de Óbidos, an der Enge des Amazonas, 2780. Jeden Morgen lag Nebel auf dem Wasser.
+
+> I had walked those banks for ten years. I could not see a thing under that canopy.
+de Ich war zehn Jahre an diesen Ufern entlanggegangen. Unter diesem Blätterdach sah ich nichts.
+
+> Valadares wrote this down as it happened. Here is how it would have gone if the river had been theirs.
+de Valadares schrieb dies auf, während es geschah. So wäre es gekommen, wenn der Fluss ihnen gehört hätte.
+
+> The lower Amazon. Forward Mothers rooted on the banks and up the creeks; a column of the Crown at Óbidos.
+de Der untere Amazonas. Vorgeschobene Mütter verwurzelt an den Ufern und die Bäche hinauf; eine Kolonne der Krone in Óbidos.
+
+> The forest is dark under the canopy. Whatever roots in it, we will not see it from the ground.
+de Der Wald ist dunkel unter dem Blätterdach. Was darin wurzelt, sehen wir vom Boden aus nicht.
+
+> Then let me go up, Senhor Valadares. The sky over a river is the clearest map God ever drew.
+de Dann lassen Sie mich aufsteigen, Senhor Valadares. Der Himmel über einem Fluss ist die klarste Karte, die Gott je gezeichnet hat.
+
+> Father Inácio's balloon is yours. Select it and send it west over the water to the island: what it flies over is mapped, and the creatures there can be seen.
+de Pater Inácios Ballon gehört dir. Wähle ihn aus und schick ihn nach Westen über das Wasser zur Insel: Was er überfliegt, wird kartiert, und die Kreaturen dort werden sichtbar.
+
+> Keep the line at the west gate meanwhile. The Barracks and the Foundry in the fort train for the column.
+de Halte inzwischen die Linie am Westtor. Kaserne und Gießerei im Fort bilden für die Kolonne aus.
+
+> I know their road down from the plateau: the east creek. That much I have drawn already.
+de Ich kenne ihren Weg vom Plateau herab: den Ostbach. So viel habe ich schon gezeichnet.
+
+> My map of the plateau is under seal in Rome. I know nothing of their road that the priest cannot see.
+de Meine Karte des Plateaus liegt versiegelt in Rom. Ich weiß nichts von ihrem Weg, was der Priester nicht sehen kann.
+
+> The Barra's lower town burned two years ago. We rebuilt it on the bluff. I think of it every time I see a roof.
+de Die Unterstadt der Barra brannte vor zwei Jahren ab. Wir bauten sie auf der Steilküste wieder auf. Ich denke daran, jedes Mal, wenn ich ein Dach sehe.
+
+> Senhor! Something moving in the trees west of the gate. We cannot see what.
+de Senhor! Etwas bewegt sich in den Bäumen westlich des Tors. Wir können nicht sehen, was.
+
+> Creatures come out of the forest at Óbidos' west gate.
+de Am Westtor von Óbidos kommen Kreaturen aus dem Wald.
+
+> Line, at the gate. Let them come into the open.
+de Linie, ans Tor. Lasst sie ins Offene kommen.
+
+> Up we go! Mind the rope, my sons, it is the only one I have.
+de Hinauf geht's! Achtet auf das Seil, meine Söhne, es ist das einzige, das ich habe.
+
+> Hold her here a little, the wind is kind. I am counting.
+de Haltet ihn hier ein wenig, der Wind ist gnädig. Ich zähle.
+
+> The Mother lays as the column comes: young ones out of the swamp round her.
+de Die Mutter legt, während die Kolonne kommt: Junge kriechen aus dem Sumpf um sie herum.
+
+> Higher than the herons now. The fog is under me like milk in a bowl.
+de Jetzt höher als die Reiher. Der Nebel liegt unter mir wie Milch in einer Schüssel.
+
+> Senhor Valadares! Those of us who got out of the Barra. They are on the old battery, west of the gate. They came down after us.
+de Senhor Valadares! Die von uns, die aus der Barra herauskamen. Sie sind auf der alten Batterie westlich des Tors. Sie sind uns nachgekommen.
+
+> Then we take it back before anything else. The guns there cover the levee.
+de Dann holen wir sie uns zuerst zurück. Die Kanonen dort decken den Deich.
+
+> The upriver battery is the Crown's again. The Barra's survivors come out of the fort to man it.
+de Die Batterie flussaufwärts gehört wieder der Krone. Die Überlebenden der Barra kommen aus dem Fort, um sie zu bemannen.
+
+> There! I see the river from the narrows to the bend. The island in the middle, and a ruin on it.
+de Da! Ich sehe den Fluss von der Enge bis zur Biegung. Die Insel in der Mitte, und eine Ruine darauf.
+
+> On the banks, where the ground is dry, the green has gone bare in rings. Something great lies in each ring.
+de An den Ufern, wo der Boden trocken ist, ist das Grün in Ringen kahl geworden. In jedem Ring liegt etwas Großes.
+
+> I count them for you, Senhor. Mark them on your map, and God keep the men who go in under those trees.
+de Ich zähle sie für Sie, Senhor. Tragen Sie sie in Ihre Karte ein, und Gott schütze die Männer, die unter diese Bäume gehen.
+
+> Forward Mothers, rooted where the bank is dry. Every one of them is a wave at our gate.
+de Vorgeschobene Mütter, verwurzelt, wo das Ufer trocken ist. Jede von ihnen ist eine Welle vor unserem Tor.
+
+> A canoe comes down from the creeks with word of where they root. The column has it now, if not from above.
+de Ein Kanu kommt aus den Bächen herab und bringt Nachricht, wo sie wurzeln. Die Kolonne weiß es jetzt, wenn auch nicht von oben.
+
+> Break each forward Mother. While one stands, what she lays comes down the levee. The rains come back before long.
+de Zerschlage jede vorgeschobene Mutter. Solange eine steht, kommt herab, was sie legt, den Deich entlang. Bald kommt der Regen zurück.
+
+> Riders to the near one on the bank. The guns behind them, under the priest.
+de Reiter zur nächsten am Ufer. Die Kanonen hinter ihnen, unter dem Pater.
+
+> There is more up the west creek, Senhor, and on the upriver bank. I cannot see through it from here.
+de Weiter oben am Westbach ist noch mehr, Senhor, und am Ufer flussaufwärts. Von hier sehe ich nicht hindurch.
+
+> From over the west creek the priest sees two more rings on the bank.
+de Jenseits des Westbachs sieht der Pater zwei weitere Ringe am Ufer.
+
+> A wave comes down the levee to the west gate.
+de Eine Welle kommt den Deich herab zum Westtor.
+
+> At the gate again, Senhor! Canister!
+de Wieder am Tor, Senhor! Kartätschen!
+
+> A forward Mother is broken. Her ground stops creeping, and her waves stop.
+de Eine vorgeschobene Mutter ist zerschlagen. Ihr Boden kriecht nicht weiter, und ihre Wellen hören auf.
+
+> One less. Mark it, Father.
+de Eine weniger. Tragen Sie es ein, Pater.
+
+> A Mist Toad by the nest lays a fog bank: shots into it miss half the time. Go in with bayonets, or wait for it to thin.
+de Eine Nebelkröte beim Nest legt eine Nebelbank: Schüsse hinein gehen zur Hälfte daneben. Geh mit dem Bajonett hinein oder warte, bis sie sich lichtet.
+
+> Fog out of a toad's throat. I have seen everything now.
+de Nebel aus dem Schlund einer Kröte. Jetzt habe ich alles gesehen.
+
+> I used the old lure once, at the Barra. God forgive me, I kept the recipe. Once more, under our guns.
+de Den alten Lockstoff habe ich einmal benutzt, an der Barra. Gott vergebe mir, ich habe das Rezept behalten. Noch einmal, unter unseren Kanonen.
+
+> The wave turns off the levee toward the lure post, into the open ground under the guns.
+de Die Welle biegt vom Deich ab zum Lockposten, ins offene Gelände unter den Kanonen.
+
+> Every forward Mother on this river is broken.
+de Jede vorgeschobene Mutter an diesem Fluss ist zerschlagen.
+
+> With the rains the nests still rooted send everything they have laid down the levee at once: THE FLOOD comes at Óbidos.
+de Mit dem Regen schicken die noch verwurzelten Nester alles, was sie gelegt haben, auf einmal den Deich herab: DIE FLUT kommt über Óbidos.
+
+> A boat from Ruggieri's army comes down to Óbidos' landing with the column's pay and powder: train at the Barracks and the Foundry.
+de Ein Boot von Ruggieris Armee kommt mit Sold und Pulver der Kolonne zur Anlegestelle von Óbidos: bilde in Kaserne und Gießerei aus.
+
+> The rains come back. The nests still rooted will send their young down with the flood.
+de Der Regen kehrt zurück. Die noch verwurzelten Nester schicken ihre Jungen mit der Flut herab.
+
+> Lindqvist's island. Their oldest ground is on the ruins of his house. Over the shallows, and burn it.
+de Lindqvists Insel. Ihr ältester Boden liegt auf den Ruinen seines Hauses. Über die Untiefen, und brennt ihn nieder.
+
+> Cross either shallows to the island. The old mound and its Rootmaws sit on the fazenda's ruins.
+de Überquere eine der Untiefen zur Insel. Der alte Hügel und seine Wurzelschlünde liegen auf den Ruinen der Fazenda.
+
+> I see the ruin plainly now. The ground round it is the colour of a bruise.
+de Jetzt sehe ich die Ruine deutlich. Der Boden um sie herum hat die Farbe eines blauen Flecks.
+
+> The old mound is broken. The ruins burn, and the ground round them goes grey.
+de Der alte Hügel ist zerschlagen. Die Ruinen brennen, und der Boden um sie wird grau.
+
+> Senhor! Up the levee, out of the west: more than I can count. Coming down to the island and to the town both.
+de Senhor! Den Deich hinauf, aus dem Westen: mehr, als ich zählen kann. Sie kommen herab, zur Insel und zur Stadt zugleich.
+
+> The last wave comes down the levee from upriver. Break it, or hold until it ebbs.
+de Die letzte Welle kommt von flussaufwärts den Deich herab. Zerschlage sie oder halte stand, bis sie abebbt.
+
+> We hold the gate, Senhor! Mind the island!
+de Wir halten das Tor, Senhor! Achten Sie auf die Insel!
+
+> More come down the levee to the place where the lure was set. They follow the smell of it.
+de Weitere kommen den Deich herab zu der Stelle, wo der Lockstoff lag. Sie folgen seinem Geruch.
+
+> The last wave ebbs. What is left of it goes back up the levee into the fog.
+de Die letzte Welle ebbt ab. Was von ihr übrig ist, zieht den Deich hinauf in den Nebel zurück.
+
+> Ring the bell in Óbidos. Then count the men.
+de Läutet die Glocke in Óbidos. Dann zählt die Männer.
+
+> From up here the river is quiet. I will say Mass for them all on the island, if you let me land.
+de Von hier oben ist der Fluss ruhig. Ich will auf der Insel für sie alle die Messe lesen, wenn Sie mich landen lassen.
+
+> I am hit. It is the arm, it will do. Hold the gate.
+de Ich bin getroffen. Es ist der Arm, das geht schon. Haltet das Tor.
+
+> They have torn the silk! I am coming down, Senhor, slowly, I hope.
+de Sie haben die Seide zerrissen! Ich komme herunter, Senhor, langsam, hoffe ich.
+
+> The Fort of Óbidos is broken. The narrows are the swarm's.
+de Das Fort von Óbidos ist gefallen. Die Enge gehört dem Schwarm.
+
+> Your forward Mothers are rooted on the river's banks and up the creeks. Lay at them; your grubs make Rootmaws on their swamp for food.
+de Deine vorgeschobenen Mütter wurzeln an den Ufern des Flusses und die Bäche hinauf. Lege an ihnen; deine Larven bilden auf ihrem Sumpf Wurzelschlünde für Nahrung.
+
+> The Mother at the creek mouth is grown to her third stage, the Venom Sire rooted by her: she can lay Mist Toads. Research FOG on the Sire's card.
+de Die Mutter an der Bachmündung ist zu ihrer dritten Stufe gewachsen, der Giftvater neben ihr verwurzelt: Sie kann Nebelkröten legen. Erforsche NEBEL auf der Karte des Vaters.
+
+> The column comes out of Óbidos with its guns, the balloon over it.
+de Die Kolonne zieht mit ihren Kanonen aus Óbidos, der Ballon über ihr.
+
+> Boats come up from downriver: more men for Óbidos.
+de Boote kommen von flussabwärts herauf: mehr Männer für Óbidos.
+
+> Riders come out of Óbidos to look at the nearest nest.
+de Reiter kommen aus Óbidos, um sich das nächste Nest anzusehen.
+
+> One of your forward Mothers is broken.
+de Eine deiner vorgeschobenen Mütter ist zerschlagen.
+
+> The dry season comes and the river falls. The column goes home, and the swarm is still rooted on the river.
+de Die Trockenzeit kommt, und der Fluss fällt. Die Kolonne zieht heim, und der Schwarm wurzelt noch am Fluss.
+
+> Only one forward Mother is left on the river. The column has broken the nests.
+de Nur noch eine vorgeschobene Mutter ist am Fluss übrig. Die Kolonne hat die Nester zerschlagen.
+
+> We broke their ground on the island and burned the ruin over it. Father Inácio said Mass there.
+de Wir zerschlugen ihren Boden auf der Insel und brannten die Ruine darüber nieder. Pater Inácio las dort die Messe.
+
+> We did not reach the island in time. Their old ground is still there, under the ruin.
+de Wir erreichten die Insel nicht rechtzeitig. Ihr alter Boden ist noch dort, unter der Ruine.
+
+> Every nest on the river was broken before the rains. The towns below Óbidos had a quiet year.
+de Jedes Nest am Fluss wurde vor dem Regen zerschlagen. Die Städte unterhalb von Óbidos hatten ein ruhiges Jahr.
+
+> Some of the nests outlived the rains. We held Óbidos; the river above it we only watched.
+de Einige Nester überdauerten den Regen. Wir hielten Óbidos; den Fluss oberhalb beobachteten wir nur.
+
+> The priest stayed with the army. The men made him their chaplain, and he flew that patched balloon over every camp we made.
+de Der Pater blieb bei der Armee. Die Männer machten ihn zu ihrem Kaplan, und er ließ den geflickten Ballon über jedem Lager steigen, das wir aufschlugen.
+
+> That was the jungle front. Valadares held the river, and a priest in a basket showed him where.
+de Das war die Dschungelfront. Valadares hielt den Fluss, und ein Priester in einem Korb zeigte ihm, wo.
+
+> The Queen was never on that map. She was further up, beyond anything we had drawn.
+de Die Königin war nie auf dieser Karte. Sie war weiter oben, jenseits von allem, was wir gezeichnet hatten.
+
+> That is not how it went. Valadares broke their nests on the river. But I have kept this page.
+de So ist es nicht gewesen. Valadares hat ihre Nester am Fluss zerschlagen. Aber ich habe diese Seite aufbewahrt.
+
+> The column went home with the dry season. The swarm stayed rooted on the lower river.
+de Die Kolonne zog mit der Trockenzeit heim. Der Schwarm blieb am unteren Fluss verwurzelt.
+
+> Óbidos on the narrows of the Amazon, 2780: the fog on the water.
+de Óbidos an der Enge des Amazonas, 2780: der Nebel auf dem Wasser.
+
+> Father Inácio's balloon over the canopy.
+de Pater Inácios Ballon über dem Blätterdach.
+
+> The nests burn.
+de Die Nester brennen.
+
+> Mass on the island, at the fazenda's ruins.
+de Messe auf der Insel, bei den Ruinen der Fazenda.
+
+> Óbidos on the lower Amazon, 2780. You are Valadares and the army's jungle column: the line, the riders, two guns, a Powder Wagon and Father Inácio's balloon. Óbidos' garrison holds the fort.
+de Óbidos am unteren Amazonas, 2780. Du bist Valadares und die Dschungelkolonne der Armee: die Linie, die Reiter, zwei Kanonen, ein Pulverwagen und Pater Inácios Ballon. Die Garnison von Óbidos hält das Fort.
+
+> The forest is dark under the fog: send the balloon over the river to find the swarm's forward Mothers, then break each one before the rains. Last, cross to Lindqvist's old island and burn their oldest ground.
+de Unter dem Nebel ist der Wald dunkel: Schicke den Ballon über den Fluss, um die vorgeschobenen Mütter des Schwarms zu finden, und zerschlage dann jede vor dem Regen. Zuletzt setze zu Lindqvists alter Insel über und brenne ihren ältesten Boden nieder.
+
+> The lower Amazon, 2780. You are the swarm: forward Mothers rooted on the banks and up the creeks, and what they lay.
+de Der untere Amazonas, 2780. Du bist der Schwarm: vorgeschobene Mütter, verwurzelt an den Ufern und die Bäche hinauf, und was sie legen.
+
+> A column of the Crown comes out of Óbidos with guns and a balloon. Keep two of your Mothers alive until the dry season, or break the fort's keep.
+de Eine Kolonne der Krone zieht mit Kanonen und einem Ballon aus Óbidos. Halte zwei deiner Mütter bis zur Trockenzeit am Leben oder zerstöre den Bergfried des Forts.
+
+> The River Holds
+de Der Fluss hält
+
+> {fwd_killed} of the {fwd_n} forward Mothers broken.
+de {fwd_killed} der {fwd_n} vorgeschobenen Mütter zerschlagen.
+
+> Every nest was broken before the rains.
+de Jedes Nest wurde vor dem Regen zerschlagen.
+
+> Some nests outlived the rains.
+de Einige Nester überdauerten den Regen.
+
+> The swarm's oldest ground on the island was burned.
+de Der älteste Boden des Schwarms auf der Insel wurde niedergebrannt.
+
+> The River Stays Green
+de Der Fluss bleibt grün
+
+> {fwd_left} forward Mothers still rooted on the river.
+de {fwd_left} vorgeschobene Mütter wurzeln noch am Fluss.
+
+> NEW: THE OBSERVATION BALLOON. Father Inácio's: it flies over the forest and sees 14 tiles round it, so your Field Cannons can fire as far as they reach at what it sees. Here the land under the canopy stays dark until a balloon has flown over it. The Foundry at Óbidos builds more; it can also carry four men over the flood.
+de NEU: DER BEOBACHTUNGSBALLON. Pater Inácios: Er fliegt über den Wald und sieht 14 Felder um sich, sodass deine Feldkanonen so weit feuern können, wie sie reichen, auf alles, was er sieht. Hier bleibt das Land unter dem Blätterdach dunkel, bis ein Ballon darüber geflogen ist. Die Gießerei in Óbidos baut weitere; er kann auch vier Männer über die Flut tragen.
+
+> NEW: THE MIST TOAD. Laid by a Mother grown to her third stage with the Venom Sire rooted beside her: a slow swamp caster. Its TONGUE drags one enemy to its feet; its spells need research.
+de NEU: DIE NEBELKRÖTE. Gelegt von einer Mutter in ihrer dritten Stufe, mit dem Giftvater neben ihr verwurzelt: eine langsame Sumpfzauberin. Ihre ZUNGE zieht einen Feind vor ihre Füße; ihre Zauber brauchen Forschung.
+
+> NEW: FOG BANK. Research it on the Venom Sire's card: a Mist Toad lays a fog bank where shots fired from or into it miss half the time. Lay it over your Mothers when the guns come.
+de NEU: NEBELBANK. Erforsche sie auf der Karte des Giftvaters: Eine Nebelkröte legt eine Nebelbank, in der Schüsse aus ihr oder in sie hinein zur Hälfte danebengehen. Lege sie über deine Mütter, wenn die Kanonen kommen.
+
+> NEW: MIASMA. Research it on the Venom Sire's card: a Mist Toad lays a green cloud in which the Brood heal. Lay it where your creatures fight.
+de NEU: MIASMA. Erforsche es auf der Karte des Giftvaters: Eine Nebelkröte legt eine grüne Wolke, in der die Brut heilt. Lege sie dorthin, wo deine Kreaturen kämpfen.
+
+> Father Inácio Lourenço, priest and aeronaut, in his own balloon: he sees over the canopy.
+de Pater Inácio Lourenço, Priester und Luftschiffer, in seinem eigenen Ballon: Er sieht über das Blätterdach.
+
+> A Brood Mother of the swarm, rooted on the river's bank: what she lays comes down the levee.
+de Eine Brutmutter des Schwarms, am Flussufer verwurzelt: Was sie legt, kommt den Deich herab.
+
+> The old mound
+de Der alte Hügel
+
+> The swarm's oldest ground, on the ruins of Lindqvist's fazenda: a great Mound Turtle rooted there for years.
+de Der älteste Boden des Schwarms, auf den Ruinen von Lindqvists Fazenda: Eine große Hügelschildkröte wurzelt dort seit Jahren.
+
+> The captain of the fort at Óbidos, on the narrows of the Amazon.
+de Der Hauptmann des Forts von Óbidos, an der Enge des Amazonas.
+
+> The jungle column came home, Highness. Valadares sends you a map drawn from a balloon. I have hung it in the armoury.
+de Die Dschungelkolonne ist heimgekehrt, Hoheit. Valadares schickt Euch eine Karte, gezeichnet aus einem Ballon. Ich habe sie im Zeughaus aufgehängt.
+
+> Valadares broke every nest on the lower river before the rains. A priest in a basket showed him where.
+de Valadares zerschlug vor dem Regen jedes Nest am unteren Fluss. Ein Priester in einem Korb zeigte ihm, wo.
+
+> Valadares held Óbidos. Some of their nests outlived the rains, and the river above it was theirs that year.
+de Valadares hielt Óbidos. Einige ihrer Nester überdauerten den Regen, und der Fluss oberhalb gehörte in jenem Jahr ihnen.
+
+> Óbidos, the lower Amazon. The column's work is done; the priest's balloon has mapped the river from the narrows to the bend.
+de Óbidos, der untere Amazonas. Die Arbeit der Kolonne ist getan; der Ballon des Paters hat den Fluss von der Enge bis zur Biegung kartiert.
+
+> Father Inácio drew the river from above. My maps are better for it. I tell him so, and he laughs.
+de Pater Inácio hat den Fluss von oben gezeichnet. Meine Karten sind dadurch besser. Ich sage es ihm, und er lacht.
+
+> We burned the old ground on Lindqvist's island. The ruin is ash. I did not feel what I thought I would.
+de Wir haben den alten Boden auf Lindqvists Insel niedergebrannt. Die Ruine ist Asche. Ich fühlte nicht, was ich zu fühlen glaubte.
+
+> In that telling the river stayed green. In mine we broke the nests, and I was there.
+de In jener Erzählung blieb der Fluss grün. In meiner zerschlugen wir die Nester, und ich war dabei.
+
