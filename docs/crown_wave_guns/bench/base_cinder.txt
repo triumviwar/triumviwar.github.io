@@ -1,0 +1,59 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+[session] v0.38.351 menu
+[session] v0.38.351 match on cinder_steps: crown vs clockwork (seed 7305)
+[match] map ready
+   at (757.077, 636.4736) foe_at (1781.219, 1404.87) goal (2592.0, 1984.0) mid (1472.0, 1184.0) clock 3.1
+   gn { "sets": 0, "follows": 0, "paces": 0, "spots": 0, "feet": 0, "ups": 0, "climbs": 0, "leaves": 0 }
+clock  run 0: contact 29.8 (line form), guns 3, set at contact 0, fired in 10 s 0; killed 970 lost 180; [[24.7, "\'s wave forms its line before the enemy army ahead (630): 12 muskets in 2 ranks, 3 guns behind"]]
+[session] v0.38.351 menu
+[session] v0.38.351 match on cinder_steps: crown vs clockwork (seed 7322)
+[match] map ready
+   at (722.2028, 685.2976) foe_at (1781.219, 1404.87) goal (2592.0, 1984.0) mid (1472.0, 1184.0) clock 3.1
+   gn { "sets": 0, "follows": 0, "paces": 0, "spots": 0, "feet": 0, "ups": 0, "climbs": 0, "leaves": 0 }
+clock  run 1: contact 38.6 (line step), guns 3, set at contact 0, fired in 10 s 0; killed 760 lost 240; [[16.2, "\'s wave strung out on the march: 15 men 5.0 tiles apart close up before going on"], [24.3, "\'s wave goes on together (2.3 tiles apart)"], [33.1, "\'s wave forms its line before the enemy army ahead (980): 12 muskets in 2 ranks, 3 guns behind"]]
+[session] v0.38.351 menu
+[session] v0.38.351 match on cinder_steps: crown vs clockwork (seed 7339)
+[match] map ready
+   at (687.3284, 734.1216) foe_at (1781.219, 1404.87) goal (2592.0, 1984.0) mid (1472.0, 1184.0) clock 3.1
+   gn { "sets": 0, "follows": 0, "paces": 0, "spots": 0, "feet": 0, "ups": 0, "climbs": 0, "leaves": 0 }
+clock  run 2: contact 32.1 (line step), guns 3, set at contact 0, fired in 10 s 0; killed 1090 lost 180; [[25.3, "\'s wave forms its line before the enemy army ahead (560): 12 muskets in 2 ranks, 3 guns behind"], [62.0, "\'s line has won the field: it forms up again and goes on"], [62.7, "\'s wave halts out of reach of the enemy\'s base and forms its line: 10 muskets in 1 rank, 3 guns behind"]]
+[session] v0.38.351 menu
+[session] v0.38.351 match on cinder_steps: crown vs brood (seed 7306)
+[match] map ready
+   at (757.077, 636.4736) foe_at (1781.219, 1404.87) goal (2592.0, 1984.0) mid (1472.0, 1184.0) clock 3.1
+   gn { "sets": 11, "follows": 8, "paces": 1, "spots": 0, "feet": 0, "ups": 0, "climbs": 0, "leaves": 0 }
+raptor run 0: contact 40.3 (line form), guns 3, set at contact 1, fired in 10 s 1; killed 850 lost 50; [[35.1, "\'s wave forms its line before the enemy army ahead (375): 12 muskets in 1 rank, 3 guns behind (its screen saw it 739 px off)"]]
+[session] v0.38.351 menu
+[session] v0.38.351 match on cinder_steps: crown vs brood (seed 7323)
+[match] map ready
+   at (722.2028, 685.2976) foe_at (1781.219, 1404.87) goal (2592.0, 1984.0) mid (1472.0, 1184.0) clock 3.1
+   gn { "sets": 7, "follows": 8, "paces": 1, "spots": 0, "feet": 0, "ups": 0, "climbs": 0, "leaves": 0 }
+raptor run 1: contact 39.0 (line form), guns 3, set at contact 1, fired in 10 s 1; killed 525 lost 120; [[34.8, "\'s wave forms its line before the enemy army ahead (375): 12 muskets in 1 rank, 3 guns behind (its screen saw it 776 px off)"]]
+[session] v0.38.351 menu
+[session] v0.38.351 match on cinder_steps: crown vs brood (seed 7340)
+[match] map ready
+   at (687.3284, 734.1216) foe_at (1781.219, 1404.87) goal (2592.0, 1984.0) mid (1472.0, 1184.0) clock 3.1
+   gn { "sets": 5, "follows": 2, "paces": 2, "spots": 0, "feet": 0, "ups": 0, "climbs": 0, "leaves": 0 }
+raptor run 2: contact 38.4 (line form), guns 3, set at contact 0, fired in 10 s 3; killed 750 lost 60; [[34.7, "\'s wave forms its line before the enemy army ahead (125): 12 muskets in 1 rank, 3 guns behind (its screen saw it 834 px off)"], [43.5, "\'s line has won the field: it forms up again and goes on"], [45.7, "\'s wave strung out on the march: 16 men 5.1 tiles apart close up before going on"], [51.6, "\'s wave goes on together (2.3 tiles apart)"], [65.5, "\'s wave meets the enemy before its line is formed: 11 muskets deploy into a line through the 0 already firing"]]
+[session] v0.38.351 menu
+[session] v0.38.351 match on cinder_steps: crown vs crown (seed 7304)
+[match] map ready
+   at (757.077, 636.4736) foe_at (1781.219, 1404.87) goal (2592.0, 1984.0) mid (1472.0, 1184.0) clock 3.1
+   gn { "sets": 0, "follows": 0, "paces": 2, "spots": 0, "feet": 0, "ups": 0, "climbs": 0, "leaves": 0 }
+hold   run 0: contact 73.9 (line ), guns 3, set at contact 0, fired in 10 s 2; killed 870 lost 300; [[48.5, "\'s wave halts out of reach of the enemy\'s base and forms its line: 12 muskets in 1 rank, 3 guns behind"], [99.8, "\'s wave meets the enemy before its line is formed: 7 muskets deploy into a line through the 0 already firing"], [104.9, "\'s line has won the field: it forms up again and goes on"], [105.7, "\'s wave strung out on the march: 10 men 5.5 tiles apart close up before going on"]]
+[session] v0.38.351 menu
+[session] v0.38.351 match on cinder_steps: crown vs crown (seed 7321)
+[match] map ready
+   at (722.2028, 685.2976) foe_at (1781.219, 1404.87) goal (2592.0, 1984.0) mid (1472.0, 1184.0) clock 3.1
+   gn { "sets": 6, "follows": 0, "paces": 2, "spots": 5, "feet": 0, "ups": 0, "climbs": 0, "leaves": 0 }
+hold   run 1: contact 65.2 (line advance), guns 3, set at contact 3, fired in 10 s 0; killed 870 lost 240; [[46.5, "\'s wave forms its line before the enemy army ahead (240): 12 muskets in 1 rank, 3 guns behind (its screen saw it 587 px off)"], [82.4, "\'s wave meets the enemy before its line is formed: 9 muskets deploy into a line through the 0 already firing"], [101.5, "\'s line has won the field: it forms up again and goes on"], [102.2, "\'s wave halts out of reach of the enemy\'s base and forms its line: 9 muskets in 1 rank, 3 guns behind"]]
+[session] v0.38.351 menu
+[session] v0.38.351 match on cinder_steps: crown vs crown (seed 7338)
+[match] map ready
+   at (687.3284, 734.1216) foe_at (1781.219, 1404.87) goal (2592.0, 1984.0) mid (1472.0, 1184.0) clock 3.1
+   gn { "sets": 6, "follows": 0, "paces": 2, "spots": 1, "feet": 0, "ups": 0, "climbs": 0, "leaves": 0 }
+hold   run 2: contact 53.9 (line advance), guns 3, set at contact 0, fired in 10 s 1; killed 870 lost 240; [[48.1, "\'s wave forms its line before the enemy army ahead (240): 12 muskets in 1 rank, 3 guns behind (its screen saw it 552 px off)"], [84.1, "\'s wave forms its line before the enemy army ahead (420): 10 muskets in 1 rank, 3 guns behind (its screen saw it 298 px off)"], [98.0, "\'s line has won the field: it forms up again and goes on"]]
+TOTAL clock   runs 3  guns 9  set at contact 0  fired in 10 s 0  formed 3  killed 2820  lost 600  (k/l 4.70)
+TOTAL raptor  runs 3  guns 9  set at contact 2  fired in 10 s 5  formed 3  killed 2125  lost 230  (k/l 9.24)
+TOTAL hold    runs 3  guns 9  set at contact 3  fired in 10 s 3  formed 2  killed 2610  lost 780  (k/l 3.35)

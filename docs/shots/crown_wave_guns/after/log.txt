@@ -1,0 +1,475 @@
+Triumviwar v0.38.351 match log  (2026-12-04 18:39:00)
+Map: Cinder Steps, 2 players  (seed 1090362156)
+  P1 Clockwork  side 1  colour Blue  AI: HARD, BALANCED
+  P2 Crown  side 2  colour Red  AI: HARD, TIMING ATTACK
+Device: computer
+
+[00:00] P1 Clockwork's Clockwork: plays the Balanced: the opening build (19 steps)
+[00:00] P2 Crown opens with a Powder Mill (Musketeers)
+[00:00] P2 Crown's plan: Timing attack, a build order of 12 steps (scripts/ai_crown.gd)
+[00:00] P2 Crown's build order: the ramp Cottage (supply 6, 4 labourers, 100 gold)
+[00:00] P1 Clockwork's Clockwork: army: the army rests on its gears at (8, 15), where the enemy's way in reaches the base
+[00:12] P2 Crown got its first Labourer
+[00:12] P1 Clockwork got its first Winder
+[00:18] P1 Clockwork sends a Winder to scout
+[00:18] P2 Crown sends a Labourer to scout
+[00:23] P2 Crown finished a Cottage
+[00:23] P2 Crown walled its ramp with a Cottage (1 pieces, 1 labourers on it)
+[00:23] P2 Crown's build order: the ramp Gate (supply 7, 5 labourers, 0 gold)
+[00:25] P1 Clockwork's Clockwork: lays a Regulator at 7 supply (step 1: 7 regulator)
+[00:36] P2 Crown's ramp wall stands (1 pieces, 13 s after it was laid)
+[00:37] P1 Clockwork's Clockwork: lays a Cog Press at 8 supply (step 2: 8 cog_press)
+[00:44] P2 Crown's build order: Farm 2 (supply 9, 7 labourers, 180 gold)
+[00:51] P1 Clockwork finished a Regulator
+--- minute 1 ---
+  Performance: 345 fps avg, 1% low 35 fps, worst frame 248 ms, 2 frames over 33 ms, 2 over 50 ms, 1.0 physics steps a frame | units 16, buildings 9, bodies 0, corpses 0, effects 1, smoke puffs 0, nodes 424, objects 4065
+  P1 Clockwork: earned 374 cogs total, has 134 + 0 tension | supply 9/20 | workers 8 | halls 1 | army (0 value): none | kills +0 (0) losses +0 (0) | brass 96% | efficiency 100%
+  P2 Crown: earned 380 gold total, has 130 + 0 powder | supply 10/18 | workers 8 | halls 1 | army (0 value): none | kills +0 (0) losses +0 (0) | soil 96% | saltpetre 100% | efficiency 60%
+[01:06] P1 Clockwork sends 2 Winders after the Crown's scouting Labourer
+[01:12] P2 Crown finished a Farm
+[01:14] P1 Clockwork finished a Cog Press
+[01:15] P1 Clockwork lets the Crown's scouting Labourer go (away past the leash)
+[01:20] P2 Crown scouted: NORMAL [a standard opening] (1 halls, 1 economy, 0 military buildings, 0 supply of army): keeps to its Timing attack plan
+[01:29] P1 Clockwork could not see the enemy [the scout was blocked] (it saw too little of the base): that proves nothing; no army for it, keeps to its Balanced plan and looks again soon
+[01:30] P1 Clockwork's Clockwork: army: the army rests on its gears at (8, 18), where the enemy's way in reaches the base
+[01:34] P2 Crown's build order: Barracks 1 (supply 12, 10 labourers, 210 gold)
+[01:34] P2 Crown's build order: Powder Mill 1 (supply 12, 10 labourers, 110 gold)
+[01:34] P2 Crown's build order: Musketeers from now on (supply 12, 10 labourers, 110 gold)
+[01:40] P1 Clockwork posts a Winder at the foot of the walled ramp to keep watch
+[01:45] P1 Clockwork's Clockwork: its next Clocktower's spot: (9, 32), room for 8 of its ring's buildings (78% open ground beyond), 21 steps from its halls
+[01:45] P1 Clockwork's Clockwork: lays a Clocktower at 13 supply (step 4: clocktower)
+--- minute 2 ---
+  Performance: 306 fps avg, 1% low 65 fps, worst frame 50 ms, 2 frames over 33 ms, 1 over 50 ms, 1.0 physics steps a frame | units 25, buildings 12, bodies 1, corpses 0, effects 1, smoke puffs 0, nodes 461, objects 4144
+  P1 Clockwork: earned 1078 cogs total, has 138 + 0 tension | supply 14/20 | workers 13 | halls 1 | army (0 value): none | kills +1 (1) losses +0 (0) | brass 88% | efficiency 100%
+  P2 Crown: earned 760 gold total, has 10 + 0 powder | supply 14/18 | workers 12 | halls 1 | army (0 value): none | kills +0 (0) losses +1 (1) | soil 92% | saltpetre 100% | efficiency 57%
+[02:01] P1 Clockwork's Clockwork: lays a Light Works at 14 supply (step 5: movement_works)
+[02:04] P1 Clockwork sends a Winder to scout again (trip 2)
+[02:04] P2 Crown finished a Powder Mill
+[02:15] P2 Crown finished a Barracks
+[02:15] P1 Clockwork's Clockwork: lays a Mainspring at 15 supply (step 6: mainspring)
+[02:17] P2 Crown's build order: a Cottage (supply 15/18) (supply 15, 13 labourers, 240 gold)
+[02:18] P2 Crown's build order: Foundry 1 (supply 15, 13 labourers, 40 gold)
+[02:22] P1 Clockwork's Clockwork: lays a Regulator at 15 supply (step 8: 15 regulator)
+[02:22] P1 Clockwork the sentry peeks up the walled ramp now and then (it backs off at once when it sees the guard)
+[02:28] P2 Crown sends 1 Labourer after the Clockwork's scouting Winder
+[02:30] P1 Clockwork the sentry backs away from a Labourer
+[02:34] P1 Clockwork the sentry backs away from a Labourer
+[02:35] P2 Crown scouted: GREEDY [no army and no production at its base] (its base seen (47%) at 2:35: no army, no production building; 1 economy buildings, 5 workers, 0 wall pieces): it is all economy; switches to a timing attack at 4:55 (14 supply)
+[02:36] P2 Crown lets the Clockwork's scouting Winder go (away past the leash)
+[02:37] P2 Crown finished a Cottage
+[02:40] P1 Clockwork the sentry backs away from a Labourer
+[02:45] P2 Crown sends 1 Labourer after the Clockwork's scouting Winder
+[02:45] P1 Clockwork finished a Regulator
+[02:46] P1 Clockwork scout under guard (Labourer), backing out of range
+[02:46] P1 Clockwork finished a Light Works
+[02:50] P2 Crown finished a Foundry
+[02:51] P2 Crown lets the Clockwork's scouting Winder go (away past the leash)
+[02:54] P1 Clockwork the sentry backs away from a Labourer
+[02:54] P1 Clockwork finished a Mainspring
+[02:56] P2 Crown's build order: a Cottage (supply 17/26) (supply 17, 15 labourers, 220 gold)
+[02:56] P1 Clockwork finished a Clocktower (expansion)
+[02:56] P1 Clockwork's Clockwork: lays a Cog Press by its new Clocktower at 20 supply (step 11: press_new)
+[02:56] P2 Crown's build order: Horse Breeder 1 (supply 18, 15 labourers, 60 gold)
+[02:57] P1 Clockwork's Clockwork: army: the army rests on its gears at (16, 36), where the enemy's way in reaches the base
+--- minute 3 ---
+  Performance: 225 fps avg, 1% low 39 fps, worst frame 122 ms, 3 frames over 33 ms, 2 over 50 ms, 1.0 physics steps a frame | units 32, buildings 20, bodies 0, corpses 0, effects 0, smoke puffs 0, nodes 492, objects 4394
+  P1 Clockwork: earned 1933 cogs total, has 68 + 6 tension | supply 20/40 | workers 17 | halls 2 | army (0 value): none | kills +0 (1) losses +0 (0) | brass 79% 100% | efficiency 100%
+  P2 Crown: earned 1520 gold total, has 0 + 17 powder | supply 19/26 | workers 15 | halls 1 | army (0 value): none | kills +0 (0) losses +0 (1) | soil 83% | saltpetre 99% | efficiency 30%
+[03:01] P1 Clockwork got its first Clock Soldier
+[03:01] P1 Clockwork's Clockwork: 2 Clock Soldier queued (step 10)
+[03:01] P1 Clockwork the sentry backs away from a Labourer
+[03:03] P1 Clockwork the sentry backs away from a Labourer
+[03:05] P1 Clockwork the sentry backs away from a Labourer
+[03:06] P1 Clockwork the sentry backs away from a Labourer
+[03:11] P2 Crown got its first Musketeer
+[03:14] P1 Clockwork the sentry backs away from a Labourer
+[03:16] P2 Crown sends 1 Labourer after the Clockwork's scouting Winder
+[03:16] P1 Clockwork the sentry backs away from a Labourer
+[03:17] P2 Crown lets the Clockwork's scouting Winder go (away past the leash)
+[03:19] P2 Crown finished a Cottage
+[03:20] P1 Clockwork the sentry backs away from a Labourer
+[03:22] P2 Crown finished a Horse Breeder
+[03:23] P1 Clockwork's Clockwork: lays a Cog Press by its new Clocktower at 24 supply (step 12: press_new)
+[03:24] P1 Clockwork the sentry backs away from a Labourer
+[03:27] P1 Clockwork the sentry backs away from a Labourer
+[03:27] P1 Clockwork's Clockwork: the second Clocktower's presses are laid: the army grows from now on (a Clock Soldier from every idle Light Works)
+[03:30] P1 Clockwork the sentry backs away from a Labourer
+[03:32] P1 Clockwork the sentry backs away from a Labourer
+[03:33] P2 Crown's build order: a Cottage (supply 21/34) (supply 21, 17 labourers, 180 gold)
+[03:35] P1 Clockwork the sentry backs away from a Labourer
+[03:37] P2 Crown sends 1 Labourer after the Clockwork's scouting Winder
+[03:38] P1 Clockwork the sentry backs away from a Labourer
+[03:38] P1 Clockwork's Clockwork: lays a Light Works at 25 supply (step 13: movement_works)
+[03:39] P2 Crown lets the Clockwork's scouting Winder go (away past the leash)
+[03:42] P1 Clockwork the sentry backs away from a Labourer
+[03:43] P1 Clockwork's Clockwork: army: the army rests on its gears: 1 run-down units step onto the gears to wind
+[03:45] P1 Clockwork finished a Cog Press
+[03:46] P1 Clockwork the sentry backs away from a Labourer
+[03:48] P2 Crown got its first Horse
+[03:49] P1 Clockwork the sentry backs away from a Labourer
+[03:49] P1 Clockwork's Clockwork: lays a Regulator at 26 supply (step 14: 21 regulator)
+[03:50] P1 Clockwork the sentry backs away from a Labourer
+[03:52] P1 Clockwork the sentry backs away from a Labourer
+[03:53] P1 Clockwork the sentry backs away from a Labourer
+[03:54] P1 Clockwork the sentry backs away from a Labourer
+[03:55] P2 Crown finished a Cottage
+[03:55] P2 Crown got its first Horseman
+[03:57] P1 Clockwork's Clockwork: army: the army rests on its gears at (17, 32), where the enemy's way in reaches the base
+[03:59] P2 Crown sends 1 Labourer after the Clockwork's scouting Winder
+--- minute 4 ---
+  Performance: 128 fps avg, 1% low 7 fps, worst frame 1009 ms, 54 frames over 33 ms, 36 over 50 ms, 1.0 physics steps a frame | units 49, buildings 24, bodies 0, corpses 0, effects 1, smoke puffs 0, nodes 547, objects 4715
+  P1 Clockwork: earned 2854 cogs total, has 139 + 120 tension | supply 27/40 | workers 22 | halls 2 | army (280 value): 4 Clock Soldier | kills +0 (1) losses +0 (0) | brass 69% 99% | efficiency 92%
+  P2 Crown: earned 1900 gold total, has 40 + 54 powder | supply 24/42 | workers 19 | halls 1 | army (220 value): 2 Musketeer, 1 Horse, 1 Officer | kills +0 (0) losses +0 (1) | soil 79% | saltpetre 94% | efficiency 61%
+[04:00] P1 Clockwork finished a Cog Press
+[04:00] P1 Clockwork's Clockwork: lays a Escapement at 27 supply (step 15: escapement)
+[04:00] P2 Crown's first Officer mounted (Horseman)
+[04:01] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[04:01] P2 Crown's scouts know: an enemy army of 0 (seen in the last 120 s), 1 enemy hall, tech none seen
+[04:01] P1 Clockwork the sentry backs away from a Labourer
+[04:03] P2 Crown lets the Clockwork's scouting Winder go (away past the leash)
+[04:05] P1 Clockwork saw an enemy Horseman (fast): raiders to watch for
+[04:07] P1 Clockwork the sentry backs away from a Horseman
+[04:10] P2 Crown sends a Labourer to scout again (trip 2)
+[04:13] P1 Clockwork finished a Regulator
+[04:13] P1 Clockwork's Clockwork: lays a Regulator at 30 supply (step 18: 27 regulator)
+[04:19] P1 Clockwork sends a Winder to scout again (trip 3)
+[04:23] P1 Clockwork finished a Light Works
+[04:24] P1 Clockwork's Clockwork: the opening build is over (its end step) at 34 supply: the computer plays on (Balanced numbers)
+[04:25] P1 Clockwork keeps room for a Heavy Works' big ring on its gear field (a Mainspring anywhere in the network feeds it)
+[04:30] P1 Clockwork's Clockwork: army: the whole army defends the base (6 units, 420, with its Winders) against a raid worth 300 at (15, 43)
+[04:31] P2 Crown's Horseman goes on to harass the workers (the scout found workers)
+[04:31] P2 Crown's scout found workers to hunt: it hands over to the raid
+[04:32] P1 Clockwork groups its Winders up to fight the riders together (the soldiers are coming)
+[04:32] P2 Crown's first pistol shot (Horseman)
+[04:33] P2 Crown's Horseman keeps away from Clock Soldier
+[04:36] P2 Crown is expanding to fresh land (left at its best hall: 70%), 18 tiles from its main (its build order)
+[04:36] P2 Crown's build order: Town Hall 2 (supply 26, 20 labourers, 300 gold)
+[04:36] P2 Crown's build order: labourers up to 30 (supply 26, 20 labourers, 300 gold)
+[04:36] P2 Crown's build order: Barracks 2 (supply 26, 20 labourers, 150 gold)
+[04:36] P2 Crown plans a walled expansion: 69 ways-in cells (radius 16), 8 building slots, 44 palisade, 2 gate
+[04:38] P1 Clockwork finished a Regulator
+[04:41] P2 Crown's Horseman goes home (hurt)
+[04:44] P1 Clockwork's Clockwork: its next Clocktower's spot: (11, 50), room for 9 of its ring's buildings (98% open ground beyond), 41 steps from its halls
+[04:45] P1 Clockwork finished a Escapement
+[04:46] P1 Clockwork sends 2 Clock Soldiers after the Crown's scouting Labourer
+[04:46] P1 Clockwork calls a Clock Soldier back from chasing a scout out of its base (amove, 0 px past the leash)
+[04:46] P1 Clockwork calls a Clock Soldier back from chasing a scout out of its base (amove, 0 px past the leash)
+[04:46] P1 Clockwork calls a Clock Soldier back from chasing a scout out of its base (amove, 0 px past the leash)
+[04:48] P2 Crown scout under guard (Clock Soldier), backing out of range
+[04:50] P1 Clockwork's Clockwork: army: the base is calm again: the army walks back to rest on its gears
+[04:51] P1 Clockwork scout under guard (Musketeer), backing out of range
+[04:51] P2 Crown sends 2 Musketeers after the Clockwork's scouting Winder
+[04:55] P1 Clockwork scouted: GREEDY [a second base and little army] (2 halls, 0 economy, 0 military buildings, 3 supply of army): it is all economy; switches to a timing attack at 5:51 (12 supply)
+[04:55] P1 Clockwork posts a Winder at the foot of the walled ramp to keep watch
+[04:55] P2 Crown killed the Clockwork's scouting Winder at 4:55
+[04:56] P1 Clockwork killed the Crown's scouting Labourer at 4:56
+[04:56] P1 Clockwork's Clockwork: army: goes out: worth 560 against the 272 it reckons (a report 0 s old)
+[04:56] P1 Clockwork's Clockwork: push: push 1 goes out: 8 units, 8 supply, 560 value { "clock_soldier": 8 }
+[04:56] P2 Crown scouted: AGGRESSIVE [a big early army] (early army (8 supply) in or out of its base): an attack is coming; switching to a defensive build: defends first, army and walls, then a counter-attack
+[04:57] P2 Crown's plan: a rush is scouted: soldiers before labourers, no new hall till it is held
+[04:57] P1 Clockwork's Clockwork: push: heads for the enemy's base at (73, 49)
+--- minute 5 ---
+  Performance: 138 fps avg, 1% low 24 fps, worst frame 167 ms, 5 frames over 33 ms, 3 over 50 ms, 1.0 physics steps a frame | units 63, buildings 28, bodies 3, corpses 0, effects 1, smoke puffs 0, nodes 601, objects 4887
+  P1 Clockwork: earned 4082 cogs total, has 326 + 200 tension | supply 37/60 | workers 28 | halls 2 | army (560 value): 8 Clock Soldier | kills +1 (2) losses +2 (2) | brass 61% 94% | efficiency 89%
+  P2 Crown: earned 2660 gold total, has 0 + 97 powder | supply 27/42 | workers 21 | halls 1 | army (320 value): 3 Musketeer, 1 Horseman, 2 Horse | kills +2 (2) losses +1 (2) | soil 70% | saltpetre 90% | efficiency 56%
+[05:03] P1 Clockwork is expanding to fresh ore (left at its best hall: 93%), 42 tiles from its main
+[05:04] P2 Crown's first gun crewman went out of a Foundry to fetch a gun's horse (no hauler free)
+[05:04] P2 Crown finished a Town Hall (expansion)
+[05:09] P1 Clockwork's Clockwork: push: holds short of the enemy's main: worth 560, the enemy's army seen lately 146
+[05:10] P2 Crown's first horse hauled by a hauler
+[05:16] P2 Crown finished a Barracks
+[05:17] P1 Clockwork's Clockwork: push: heads for the enemy's base at (63, 62)
+[05:21] P2 Crown got its first Officer
+[05:32] P2 Crown finished a Cottage
+[05:35] P2 Crown sends 2 Officer and Horseman after the Clockwork's scouting Winder
+[05:35] P2 Crown got its first Field Cannon
+[05:38] P1 Clockwork's Clockwork: push: heads for the enemy's base at (75, 31)
+[05:42] P1 Clockwork the sentry backs away from a Horseman
+[05:42] P2 Crown killed the Clockwork's scouting Winder at 5:42
+[05:49] P1 Clockwork finished a Ratchet Turret
+[05:50] P1 Clockwork's Clockwork: push: is at its goal (75, 31): the front goes in
+[05:51] P1 Clockwork got its first Netter
+[05:55] P1 Clockwork got its first Springer
+[05:58] P2 Crown finished a Farm
+[05:59] P1 Clockwork's Clockwork: push: 1 fast rider (60 value) round it: it does not chase them, the march goes on
+--- minute 6 ---
+  Performance: 130 fps avg, 1% low 27 fps, worst frame 142 ms, 5 frames over 33 ms, 3 over 50 ms, 1.0 physics steps a frame | units 77, buildings 37, bodies 4, corpses 0, effects 3, smoke puffs 0, nodes 678, objects 5139
+  P1 Clockwork: earned 5893 cogs total, has 157 + 106 tension | supply 58/60 | workers 36 | halls 2 | army (785 value): 8 Clock Soldier, 1 Netter, 1 Springer | kills +0 (2) losses +1 (3) | brass 52% 83% | efficiency 96%
+  P2 Crown: earned 3800 gold total, has 30 + 162 powder | supply 43/60 | workers 21 | halls 2 | army (670 value): 3 Musketeer, 1 Horseman, 2 Horse, 3 Officer, 1 Field Cannon | kills +1 (3) losses +0 (2) | soil 58% 100% | saltpetre 83% 100% | efficiency 40%
+[06:02] P1 Clockwork builds a Mainspring by a Clocktower that had none (2 standing) [cwlatesprings]
+[06:02] P1 Clockwork finished a Regulator
+[06:04] P2 Crown's Horseman was killed and a horse bolted loose (the first: anyone's to catch)
+[06:04] P2 Crown plans palisade for an empty wall slot at its new hall (4 pieces, laid later)
+[06:04] P2 Crown plans palisade for an empty wall slot at its new hall (4 pieces, laid later)
+[06:04] P2 Crown plans palisade for an empty wall slot at its new hall (3 pieces, laid later)
+[06:04] P2 Crown plans palisade for an empty wall slot at its new hall (2 pieces, laid later)
+[06:04] P2 Crown plans palisade for an empty wall slot at its new hall (2 pieces, laid later)
+[06:04] P1 Clockwork's Clockwork: push: meets 1 armed enemies (60 value) at (72, 32)
+[06:05] P1 Clockwork queued research: Shield Wall
+[06:05] P1 Clockwork researches SHIELD WALL (it met 5 shooters)
+[06:07] P2 Crown caught a loose horse (its first; by a Officer)
+[06:10] P1 Clockwork finished a Clocktower (expansion)
+[06:10] P1 Clockwork scouted: NORMAL [a standard opening] (2 halls, 1 economy, 1 military buildings, 12 supply of army): keeps to its Balanced plan
+[06:13] P1 Clockwork's Clockwork: push: pulls back (it has lost 350 of the 560 that went out and joined): 210 value left of 560, killed 60 since it went out
+[06:13] P2 Crown's plan: meets a raid worth 189 at its workers with 7 soldiers worth 380; the rest of its army plays on
+[06:15] P2 Crown sends a Labourer to finish its Barracks (nobody was working on it)
+[06:16] P2 Crown finished a Powder Mill
+[06:17] P1 Clockwork's Clockwork: macro: a second Cog Press at once for the idle Winders (7 idle)
+[06:17] P1 Clockwork finished a Regulator
+[06:29] P1 Clockwork's Clockwork: army: the army rests on its gears: 1 run-down units step onto the gears to wind
+[06:30] P2 Crown the rush held (no rider near for 10 s), its army 710 against the 560 it saw: back to economy and tech; the next attack waits for 18 supply
+[06:35] P2 Crown finished a Cottage
+[06:36] P1 Clockwork's Clockwork: push: is home again: it gathers for the next push (it waits for 4 more supply)
+[06:37] P1 Clockwork lays a Regulator to step toward another Clocktower's network (3 tiles left) [cwlinks]
+[06:38] P1 Clockwork's Clockwork: army: goes out: worth 815 against the 605 it reckons (a report 8 s old)
+[06:38] P1 Clockwork's Clockwork: push: push 2 goes out: 7 units, 12 supply, 815 value { "clock_soldier": 2, "netter": 1, "springer": 4 }
+[06:39] P1 Clockwork's Clockwork: push: heads for the enemy's base at (75, 31)
+[06:39] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[06:39] P2 Crown's scouts know: an enemy army of 70 (seen in the last 120 s), 2 enemy halls, tech none seen
+[06:40] P2 Crown's plan: the opening is over (the timing's window is shut: the Clockwork's economy is paying off; its waves weigh what it reckons from here): the milestones take over
+[06:41] P1 Clockwork finished a Mainspring
+[06:42] P1 Clockwork builds a Mainspring by a Clocktower that had none (3 standing) [cwlatesprings]
+[06:42] P1 Clockwork posts a Winder at the foot of the walled ramp to keep watch
+[06:46] P1 Clockwork researched Shield Wall
+[06:46] P2 Crown finished a Barracks
+[06:50] P2 Crown's fight at 6:04 at home (unformed): 1 gun near, 0 set at contact, 0 fired in its first 10 s; killed 550, lost 60
+[06:53] P1 Clockwork lays a Heavy Works on the spot it kept by a Mainspring
+[06:57] P1 Clockwork finished a Cog Press
+--- minute 7 ---
+  Performance: 71 fps avg, 1% low 7 fps, worst frame 308 ms, 73 frames over 33 ms, 29 over 50 ms, 1.0 physics steps a frame | units 90, buildings 44, bodies 10, corpses 0, effects 0, smoke puffs 0, nodes 748, objects 5302
+  P1 Clockwork: earned 7761 cogs total, has 79 + 174 tension | supply 65/90 | workers 44 | halls 3 | army (875 value): 5 Clock Soldier, 1 Netter, 4 Springer | kills +1 (3) losses +8 (11) | brass 42% 72% 100% | efficiency 82%
+  P2 Crown: earned 4560 gold total, has 30 + 196 powder | supply 56/68 | workers 22 | halls 2 | army (980 value): 6 Musketeer, 3 Officer, 2 Field Cannon, 1 Horse, 1 Horseman, 1 Gun Crewman | kills +8 (11) losses +1 (3) | soil 49% 100% | saltpetre 77% 100% | efficiency 35%
+[07:00] P2 Crown finished a Farm
+[07:01] P1 Clockwork finished a Cog Press
+[07:04] P1 Clockwork's Clockwork: army: the whole army defends the base (3 units, 210, with its Winders) against a raid worth 300 at (26, 57)
+[07:04] P1 Clockwork finished a Regulator
+[07:07] P2 Crown's first attack goes out (23 supply, 0 Horsemen)
+[07:07] P1 Clockwork lays a Regulator to join two Clocktowers' gear networks (by a cliff shaft) [cwlinks]
+[07:08] P2 Crown's Horseman goes on to harass the workers (the scout found workers)
+[07:08] P2 Crown's scout found workers to hunt: it hands over to the raid
+[07:11] P1 Clockwork's Clockwork: push: is at its goal (75, 31): the front goes in
+[07:13] P2 Crown's plan: its wave stays out: a raid worth 300 at home is left to the soldiers there (the wave is worth 840)
+[07:17] P1 Clockwork answers 1 of the enemy on its ground with 2
+[07:18] P2 Crown's Horseman keeps away from Clock Soldier
+[07:19] P2 Crown's Horseman goes home (hurt)
+[07:20] P1 Clockwork lays a Ratchet Turret by a hall raided 2 times
+[07:22] P1 Clockwork finished a Mainspring
+[07:24] P1 Clockwork's Clockwork: push: meets 1 armed enemies (60 value) at (69, 31)
+[07:24] P1 Clockwork's Springer jumped (5 tiles)
+[07:24] P1 Clockwork's Clockwork: army: a Springer jumps in to shoot at a Musketeer
+[07:24] P1 Clockwork's Springer jumped (5 tiles)
+[07:24] P1 Clockwork's Springer jumped (3 tiles)
+[07:24] P1 Clockwork's Springer jumped (4 tiles)
+[07:25] P1 Clockwork's Netter caught P2 Crown's Officer
+[07:26] P1 Clockwork's Clockwork: army: the base is calm again: the army walks back to rest on its gears
+[07:27] P1 Clockwork's Clockwork: push: 6 fresh units walk out to join it (6 supply)
+[07:31] P1 Clockwork's Netter caught P2 Crown's Officer
+[07:34] P1 Clockwork's Netter caught P2 Crown's Musketeer
+[07:35] P1 Clockwork posts a Winder at the foot of the walled ramp to keep watch
+[07:35] P1 Clockwork finished a Regulator
+[07:35] P1 Clockwork's Netter caught P2 Crown's Musketeer
+[07:35] P1 Clockwork the sentry backs away from a Musketeer
+[07:37] P1 Clockwork's Netter caught P2 Crown's Musketeer
+[07:40] P1 Clockwork's Netter caught P2 Crown's Musketeer
+[07:42] P1 Clockwork finished a Heavy Works
+[07:42] P1 Clockwork's Netter caught P2 Crown's Musketeer
+[07:43] P1 Clockwork's Clockwork: push: rushes 1 enemy gun (170 value) guarded by 2 (120 value) with all it has (745): close in fast, never stand off
+[07:45] P1 Clockwork sends a Winder to scout again (trip 4)
+[07:46] P1 Clockwork's Netter caught P2 Crown's Field Cannon
+[07:47] P1 Clockwork's Clockwork: army: a Springer jumps in to shoot at a Field Cannon
+[07:47] P2 Crown got its first Powder Wagon
+[07:53] P1 Clockwork finished a Ratchet Turret
+[07:56] P2 Crown finished a Cottage
+[07:57] P1 Clockwork's Clockwork: army: the army rests on its gears at (21, 35), where the enemy's way in reaches the base
+[07:57] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[07:57] P2 Crown's scouts know: an enemy army of 620 (seen in the last 120 s), 3 enemy halls, tech none seen
+--- minute 8 ---
+  Performance: 73 fps avg, 1% low 9 fps, worst frame 258 ms, 71 frames over 33 ms, 44 over 50 ms, 1.0 physics steps a frame | units 98, buildings 48, bodies 28, corpses 0, effects 8, smoke puffs 42, nodes 828, objects 5641
+  P1 Clockwork: earned 10138 cogs total, has 416 + 211 tension | supply 74/110 | workers 44 | halls 3 | army (1040 value): 12 Clock Soldier, 2 Springer | kills +9 (12) losses +12 (23) | brass 32% 61% 94% | efficiency 94%
+  P2 Crown: earned 5700 gold total, has 0 + 148 powder | supply 61/76 | workers 29 | halls 2 | army (890 value): 5 Musketeer, 2 Officer, 2 Field Cannon, 1 Powder Wagon, 1 Horseman | kills +12 (23) losses +9 (12) | soil 37% 100% | saltpetre 72% 100% | efficiency 25%
+[08:05] P1 Clockwork's Clockwork: push: stops rushing the guns: worth 280 against a guard of 180 and 2 guns (340)
+[08:05] P1 Clockwork's Clockwork: push: pulls back (it has lost 955 of the 1235 that went out and joined): 280 value left of 815, killed 650 since it went out
+[08:06] P2 Crown's plan: meets a raid worth 181 at its workers with 4 soldiers worth 240; the rest of its army plays on
+[08:08] P2 Crown sends a Labourer to scout again (trip 3)
+[08:09] P1 Clockwork got its first Spring Ballista
+[08:10] P1 Clockwork sends 2 Winders to crew its Spring Ballista
+[08:10] P2 Crown sends 1 Officer after the Clockwork's scouting Winder
+[08:14] P1 Clockwork's first Winder crews a Spring Ballista
+[08:14] P1 Clockwork scout under guard (Horseman), backing out of range
+[08:15] P2 Crown killed the Clockwork's scouting Winder at 8:15
+[08:16] P1 Clockwork scout killed: it saw nothing to go on, will look again soon
+[08:16] P1 Clockwork could not see the enemy [the scout was killed] (the scout was killed before it saw the base): that proves nothing; no army for it, keeps to its Balanced plan and looks again soon
+[08:18] P1 Clockwork finished a Light Works
+[08:19] P1 Clockwork's Clockwork: army: the army rests on its gears: 1 run-down units step onto the gears to wind
+[08:24] P2 Crown's Musketeer comes home (out alone, too slow to harass)
+[08:26] P1 Clockwork's Clockwork: push: is home again: it gathers for the next push (it waits for 8 more supply)
+[08:28] P2 Crown is expanding to fresh land (left at its best hall: 100%), 25 tiles from its main
+[08:28] P2 Crown's Horseman goes on to harass the workers (the scout found workers)
+[08:28] P2 Crown's scout found workers to hunt: it hands over to the raid
+[08:28] P1 Clockwork lays a Ratchet Turret by a hall raided 2 times
+[08:28] P1 Clockwork's Clockwork: army: a small raid worth 60 at (25, 57), far from the army: sends 3 units (240) at it, the rest stays on its gears
+[08:28] P2 Crown's fight at 7:23 at home (unformed): 2 guns near, 0 set at contact, 0 fired in its first 10 s; killed 1315, lost 590
+[08:29] P2 Crown found no wall plan for its new Town Hall (2 radii too small for its farms, 7 with a way in no palisade may close (e.g. (77, 45): Blocked.))
+[08:29] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[08:33] P1 Clockwork sends 2 Springer and Clock Soldier after the Crown's scouting Labourer
+[08:33] P2 Crown scout killed: it saw nothing to go on, will look again soon
+[08:33] P2 Crown could not see the enemy [the scout was killed] (the scout was killed before it saw the base): that proves nothing; no army for it, keeps to its Timing attack plan and looks again soon
+[08:33] P1 Clockwork killed the Crown's scouting Labourer at 8:33
+[08:35] P2 Crown's Horseman goes home (hurt)
+[08:39] P1 Clockwork holds its push: 700 of 925 of its army has gathered, it waits for the rest
+[08:40] P1 Clockwork a Regulator ahead of need (87/110, 461 cogs) [cwlatesupply]
+[08:41] P1 Clockwork got its first Great Winder
+[08:41] P1 Clockwork: the brass at a Clocktower is running low (under 25%)
+[08:41] P1 Clockwork's Clockwork: its next Clocktower's spot: (31, 20), room for 9 of its ring's buildings (95% open ground beyond), 34 steps from its halls
+[08:41] P1 Clockwork is expanding to fresh ore (left at its best hall: 89%), 27 tiles from its main
+[08:42] P1 Clockwork's Clockwork: army: the raid is over: 3 defenders walk back to the army
+[08:43] P1 Clockwork's Clockwork: army: goes out: worth 1615 against the 612 it reckons (a report 7 s old)
+[08:43] P1 Clockwork's Clockwork: push: push 3 goes out: 14 units, 24 supply, 1615 value { "clock_soldier": 7, "springer": 4, "ballista": 1, "netter": 1, "great_winder": 1 }
+[08:43] P1 Clockwork's Clockwork: push: is clearly ahead (worth 1615, the enemy army seen lately 398, reckoned 613): it presses on to the enemy's halls to finish
+[08:43] P1 Clockwork's Clockwork: push: heads for Town Hall at (73, 49)
+[08:49] P2 Crown finished a Cottage
+[08:51] P1 Clockwork sends a Winder to scout again (trip 5)
+[08:52] P2 Crown finished a Town Hall (expansion)
+[08:54] P2 Crown's Horseman goes on to harass the workers (the scout found workers)
+[08:54] P2 Crown's scout found workers to hunt: it hands over to the raid
+[08:54] P1 Clockwork's Clockwork: army: its Great Winder sweeps the wrecks by the army into cogs between fights
+[08:54] P1 Clockwork's Clockwork: army: a small raid worth 60 at (24, 57), far from the army: sends 3 units (210) at it, the rest stays on its gears
+[08:59] P2 Crown: the soil around a Town Hall is running low (under 25%)
+[08:59] P2 Crown is expanding to fresh land (left at its best hall: 100%), 18 tiles from its main
+[08:59] P2 Crown found no wall plan for its new Town Hall (7 radii too small for its farms, 2 with a way in no palisade may close (e.g. (63, 56): Blocked.))
+[09:00] P2 Crown's Horseman goes home (hurt)
+--- minute 9 ---
+  Performance: 78 fps avg, 1% low 16 fps, worst frame 243 ms, 11 frames over 33 ms, 5 over 50 ms, 1.0 physics steps a frame | units 122, buildings 56, bodies 31, corpses 0, effects 1, smoke puffs 0, nodes 904, objects 5822
+  P1 Clockwork: earned 12802 cogs total, has 239 + 323 tension | supply 96/110 | workers 51 | halls 3 | army (1620 value): 11 Clock Soldier, 4 Springer, 1 Spring Ballista, 1 Netter, 1 Great Winder | kills +2 (14) losses +12 (35) | brass 22% 49% 87% | efficiency 60%
+  P2 Crown: earned 7600 gold total, has 20 + 144 powder | supply 78/94 | workers 37 | halls 3 | army (1090 value): 7 Musketeer, 2 Officer, 2 Field Cannon, 1 Powder Wagon, 2 Horse, 1 Horseman | kills +12 (35) losses +2 (14) | soil 24% 92% 100% | saltpetre 69% 100% 100% | efficiency 32%
+[09:01] P1 Clockwork finished a Ratchet Turret
+[09:03] P1 Clockwork finished a Light Works
+[09:03] P1 Clockwork caught a loose horse (its first; by a Winder)
+[09:06] P1 Clockwork finished a Regulator
+[09:06] P1 Clockwork's Clockwork: army: the raid is over: 3 defenders walk back to the army
+[09:08] P2 Crown sends a Officer to scout again (trip 4)
+[09:12] P1 Clockwork queued research: High Leap
+[09:12] P1 Clockwork researches HIGH LEAP (5 Springers, a walled enemy)
+[09:12] P1 Clockwork's Clockwork: push: meets 1 armed enemies (60 value) at (59, 46)
+[09:13] P1 Clockwork got its first Pendulum
+[09:13] P1 Clockwork's Clockwork: push: 6 fresh units walk out to join it (9 supply)
+[09:14] P1 Clockwork's Springer jumped (5 tiles)
+[09:14] P1 Clockwork's Clockwork: army: a Springer jumps in to shoot at a Musketeer
+[09:14] P1 Clockwork's Springer jumped (5 tiles)
+[09:14] P1 Clockwork's Clockwork: push: 2 fast riders (120 value) round it: it does not chase them, the march goes on
+[09:16] P1 Clockwork's Clockwork: push: rushes 2 enemy guns (340 value) guarded by 3 (180 value) with all it has (1365): close in fast, never stand off
+[09:16] P1 Clockwork scout under guard (Field Cannon), backing out of range
+[09:19] P1 Clockwork's Springer jumped (5 tiles)
+[09:19] P1 Clockwork's Springer jumped (5 tiles)
+[09:19] P2 Crown scout under guard (Clock Soldier), backing out of range
+[09:22] P2 Crown finished a Town Hall (expansion)
+[09:26] P1 Clockwork's Clockwork: push: is no longer clearly ahead (worth 1085 against 660): it marches on with care
+[09:29] P2 Crown's plan: meets a raid worth 181 at its workers with 7 soldiers worth 392; the rest of its army plays on
+[09:30] P1 Clockwork's Clockwork: push: 5 fresh units walk out to join it (6 supply)
+[09:31] P1 Clockwork scout driven off by the enemy's guns: it saw nothing to go on, will look again soon
+[09:32] P1 Clockwork finished a Regulator
+[09:32] P1 Clockwork's Clockwork: push: heads for the enemy's base at (88, 39)
+[09:34] P2 Crown finished a Cottage
+[09:36] P2 Crown scout killed: it saw nothing to go on, will look again soon
+[09:39] P2 Crown finished a Farm
+[09:42] P1 Clockwork's Clockwork: push: pulls back (only 2 fighters left): 390 value left of 1615, killed 240 since it went out
+[09:42] P1 Clockwork sends its Great Winder with the army
+[09:49] P2 Crown scouted: NORMAL [a standard opening] (3 halls, 6 economy, 0 military buildings, 18 supply of army): keeps to its Timing attack plan
+[09:54] P1 Clockwork finished a Clocktower (expansion)
+[10:00] P1 Clockwork builds a Mainspring by a Clocktower that had none (4 standing) [cwlatesprings]
+--- minute 10 ---
+  Performance: 65 fps avg, 1% low 9 fps, worst frame 290 ms, 54 frames over 33 ms, 32 over 50 ms, 1.0 physics steps a frame | units 135, buildings 63, bodies 44, corpses 0, effects 2, smoke puffs 0, nodes 988, objects 6010
+  P1 Clockwork: earned 15695 cogs total, has 71 + 161 tension | supply 106/140 | workers 55 | halls 4 | army (1965 value): 2 Horse, 1 Great Winder, 13 Clock Soldier, 4 Springer, 2 Pendulum | kills +4 (18) losses +20 (55) | brass 11% 37% 77% 100% | efficiency 88%
+  P2 Crown: earned 7980 gold total, has 0 + 89 powder | supply 74/112 | workers 43 | halls 4 | army (1200 value): 4 Officer, 5 Musketeer, 3 Field Cannon, 1 Powder Wagon, 2 Horse | kills +20 (55) losses +4 (18) | soil 20% 92% 100% 100% | saltpetre 65% 99% 100% 100% | efficiency 49%
+[10:02] P1 Clockwork researched High Leap
+[10:02] P1 Clockwork lays a Regulator to step toward another Clocktower's network (8 tiles left) [cwlinks]
+[10:03] P1 Clockwork's Clockwork: army: the army rests on its gears: 1 run-down units step onto the gears to wind
+[10:06] P1 Clockwork's Clockwork: army: a small raid worth 120 at (42, 35), far from the army: sends 3 units (340) at it, the rest stays on its gears
+[10:06] P2 Crown's Officer comes home (out alone, too slow to harass)
+[10:07] P2 Crown's Officer comes home (out alone, too slow to harass)
+[10:11] P2 Crown's fight at 9:12 at home (unformed): 2 guns near, 0 set at contact, 2 fired in its first 10 s; killed 1615, lost 180
+[10:11] P2 Crown sends a Labourer to scout again (trip 5)
+[10:12] P2 Crown finished a Barracks
+[10:14] P1 Clockwork's Clockwork: army: the raid is over: 3 defenders walk back to the army
+[10:17] P1 Clockwork's Clockwork: push: is home again: it gathers for the next push (it waits for 12 more supply)
+[10:17] P1 Clockwork's Clockwork: army: goes out: worth 2800 against the 777 it reckons (a report 8 s old)
+[10:17] P1 Clockwork's Clockwork: push: push 4 goes out: 25 units, 42 supply, 2800 value { "great_winder": 1, "clock_soldier": 15, "springer": 6, "pendulum": 2, "ballista": 1 }
+[10:18] P1 Clockwork's Clockwork: push: is clearly ahead (worth 2800, the enemy army seen lately 777, reckoned 777): it presses on to the enemy's halls to finish
+[10:18] P1 Clockwork's Clockwork: push: heads for Town Hall at (73, 49)
+[10:18] P1 Clockwork's Clockwork: push: the guns are gone: the push goes on
+[10:23] P1 Clockwork finished a Light Works
+[10:25] P2 Crown's plan: milestone: Armoury 1 (46 labourers, 4 halls, army 31 supply)
+[10:28] P1 Clockwork lays Light Works 6: every one busy, 388 cogs banked [cwlateworks]
+[10:28] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[10:28] P2 Crown's scouts know: an enemy army of 340 (seen in the last 120 s), 3 enemy halls, tech none seen
+[10:32] P2 Crown finished a Farm
+[10:36] P2 Crown scout under guard (Springer), backing out of range
+[10:36] P1 Clockwork finished a Regulator
+[10:38] P2 Crown scout killed: it saw nothing to go on, will look again soon
+[10:39] P1 Clockwork finished a Cog Press
+[10:39] P1 Clockwork lost a Cog Press to P2 Crown
+[10:39] P1 Clockwork pulled down a Cog Press by spent brass (fresh brass by another hall)
+[10:40] P2 Crown's scout rides home (chased)
+[10:40] P1 Clockwork's Clockwork: push: 1 fast rider (60 value) round it: it does not chase them, the march goes on
+[10:40] P2 Crown's wave 2 goes out (31 supply; the next waits for 38)
+[10:42] P1 Clockwork finished a Cog Press
+[10:45] P2 Crown finished a Powder Mill
+[10:45] P1 Clockwork finished a Mainspring
+[10:46] P1 Clockwork's Clockwork: push: 8 fresh units walk out to join it (12 supply)
+[10:50] P1 Clockwork's Clockwork: push: meets 8 armed enemies (480 value) at (65, 48)
+[10:50] P1 Clockwork's Springer jumped (4 tiles)
+[10:50] P1 Clockwork's Clockwork: army: a Springer jumps in to shoot at a Musketeer
+[10:50] P1 Clockwork's Springer jumped (4 tiles)
+[10:50] P1 Clockwork's Springer jumped (4 tiles)
+[10:51] P1 Clockwork's Springer jumped (5 tiles)
+[10:51] P1 Clockwork's Springer jumped (5 tiles)
+[10:53] P1 Clockwork's Clockwork: push: rushes 3 enemy guns (510 value) guarded by 2 (120 value) with all it has (2410): close in fast, never stand off
+[10:57] P1 Clockwork: the brass at a Clocktower is running low (under 25%)
+[10:57] P1 Clockwork's Clockwork: its next Clocktower's spot: (26, 40), room for 9 of its ring's buildings (82% open ground beyond), 46 steps from its halls
+[10:57] P1 Clockwork is expanding to fresh ore (left at its best hall: 100%), 37 tiles from its main
+--- minute 11 ---
+  Performance: 50 fps avg, 1% low 7 fps, worst frame 269 ms, 130 frames over 33 ms, 72 over 50 ms, 1.0 physics steps a frame | units 160, buildings 71, bodies 39, corpses 0, effects 4, smoke puffs 79, nodes 1087, objects 6166
+  P1 Clockwork: earned 18744 cogs total, has 32 + 186 tension | supply 124/150 | workers 53 | halls 4 | army (2990 value): 2 Horse, 1 Great Winder, 18 Clock Soldier, 6 Springer, 3 Pendulum, 1 Spring Ballista, 1 Netter | kills +4 (22) losses +13 (68) | brass 1% 24% 67% 100% | efficiency 81%
+  P2 Crown: earned 9500 gold total, has 30 + 44 powder | supply 94/112 | workers 56 | halls 4 | army (1380 value): 5 Officer, 6 Musketeer, 3 Field Cannon, 1 Powder Wagon, 1 Horseman, 2 Horse | kills +13 (68) losses +4 (22) | soil 16% 83% 96% 100% | saltpetre 62% 98% 99% 100% | efficiency 35%
+[11:01] P1 Clockwork's Clockwork: push: 6 fresh units walk out to join it (8 supply)
+[11:04] P1 Clockwork's Clockwork: push: is no longer clearly ahead (worth 1130 against 926): it marches on with care
+[11:05] P1 Clockwork: the brass at a Clocktower is spent (its presses yield nothing)
+[11:05] P2 Crown finished a Armoury
+[11:06] P1 Clockwork's Clockwork: push: heads for the enemy's base at (88, 39)
+[11:09] P1 Clockwork finished a Regulator
+[11:10] P1 Clockwork finished a Clock Aviary
+[11:10] P1 Clockwork's Clockwork: push: stops rushing the guns: worth 545 against a guard of 180 and 3 guns (510)
+[11:10] P1 Clockwork's Springer jumped (2 tiles)
+[11:10] P1 Clockwork's Clockwork: army: a Springer jumps in to shoot at a Musketeer
+[11:11] P1 Clockwork's Clockwork: push: pulls back (it has lost 2550 of the 3275 that went out and joined): 725 value left of 2800, killed 230 since it went out
+[11:14] P1 Clockwork lays a Regulator to join two Clocktowers' gear networks (ring to ring) [cwlinks]
+[11:14] P1 Clockwork finished a Light Works
+[11:15] P2 Crown's plan: its wave stays out: a raid worth 325 at home is left to the soldiers there (the wave is worth 856)
+[11:17] P2 Crown's plan: milestone: Church 1 (56 labourers, 4 halls, army 38 supply)
+[11:18] P1 Clockwork finished a Cog Press
+[11:19] P2 Crown's wave meets the enemy before its line is formed: 9 muskets deploy into a line through the 1 already firing
+[11:28] P2 Crown's plan: milestone: Foundry 2 (56 labourers, 4 halls, army 38 supply)
+[11:28] P2 Crown's plan: trains a Drummer for its Marching Band (15 soldiers)
+[11:30] P2 Crown's first Field Cannon with a team of 2 horses
+[11:30] P1 Clockwork's Clockwork: army: a small raid worth 60 at (40, 35), far from the army: sends 3 units (340) at it, the rest stays on its gears
+[11:33] P2 Crown's line has won the field: it forms up again and goes on
+[11:34] P1 Clockwork's Clockwork: push: is home again: it gathers for the next push (it waits for 16 more supply)
+[11:34] P2 Crown's wave keeps with its guns on the march (9 men wait for them)
+[11:34] P1 Clockwork's Clockwork: army: holds at its gathering point: its last push (3275) had to pull back; the next goes worth 4093 (it has 2055)
+[11:34] P1 Clockwork's Clockwork: army: the army rests on its gears: 1 run-down units step onto the gears to wind
+[11:38] P2 Crown's plan: trains a Fifer for its Marching Band (15 soldiers)
+[11:38] P2 Crown queued research: Matchlock
+[11:38] P2 Crown queued research: Socket Bayonet
+[11:38] P2 Crown queued research: Cavalry Charge
+[11:43] P1 Clockwork finished a Regulator
+[11:43] P2 Crown got its first Drummer
+[11:45] P2 Crown's plan: trains a Piper for its Marching Band (15 soldiers)
+[11:45] P2 Crown's fight at 10:45 at home (unformed): 3 guns near, 0 set at contact, 3 fired in its first 10 s; killed 2825, lost 180
+[11:46] P2 Crown finished a Cottage
+[11:46] P1 Clockwork's Clockwork: army: the raid is over: 3 defenders walk back to the army
+[11:46] P2 Crown finished a Farm
+[11:50] P2 Crown sends a Horseman to scout the map (a loop of 8 spots: the hall sites and the foot of the enemy's ramp)
+[11:50] P2 Crown's scouts know: an enemy army of 720 (seen in the last 120 s), 4 enemy halls, tech none seen
+[11:51] P2 Crown finished a Powder Mill
+[11:54] P2 Crown finished a Church
+[11:58] P2 Crown queued research: Shot Pouch

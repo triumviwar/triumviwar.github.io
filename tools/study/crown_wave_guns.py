@@ -188,9 +188,12 @@ def report(arms):
             print("       lone gun-s %d (near the enemy %d) runs near %d, lone guns died %d of %d lost | waits %d backs %d sent back %d | enemy hunts %d killed %d guns"
                   % (s["lone_s"], s["near_s"], s["runs_near"], s["died_lone"], s["guns_lost"], s["waits"], s["backs"], s["lone_back"], s["hunt_sent"], s["hunt_guns_killed"]))
             print("       W-led-even-behind-L %d-%d-%d-%d-%d  errors %d" % (s["won"], s["led"], s["even"], s["behind"], s["lost"], s["errors"]))
-        p = paired(key)
-        if p:
-            print("  paired on-off (the Crown's share): n %d mean %+.3f t %.2f better %d worse %d" % (p["n"], p["mean"], p["t"], p["better"], p["worse"]))
+        for a, b in (("on", "off"), ("nohunt", "off"), ("on", "nohunt")):
+            if a not in arms or b not in arms:
+                continue
+            p = paired(key, a, b)
+            if p:
+                print("  paired %s-%s (the Crown's share): n %d mean %+.3f t %.2f better %d worse %d" % (a, b, p["n"], p["mean"], p["t"], p["better"], p["worse"]))
 
 
 if __name__ == "__main__":
@@ -199,4 +202,4 @@ if __name__ == "__main__":
         qm.RUN_ROOT = os.path.abspath(arg("--root", qm.ROOT))
         run(sys.argv[2], int(arg("--jobs", "2")), int(arg("--end", "900")), arg("--only", ""), int(arg("--n", "20")))
     else:
-        report(sys.argv[2:] or ["off", "on"])
+        report(sys.argv[2:] or ["off", "on", "nohunt"])

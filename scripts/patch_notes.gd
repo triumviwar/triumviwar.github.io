@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.352", "items": [
+		"The Crown computer waits for its guns: its army keeps with its cannons on the march, the line steps on only once the guns are behind it, and falls back to them when the enemy comes on first. A cannon left alone by the enemy goes back to its men instead of shelling on, and two cannons alone no longer count as an attack. The Clockwork and Brood computers now hunt cannons standing near their base or army with little guard, fastest units first.",
+	]},
 	{"v": "0.38.351", "items": [
 		"New language: Simplified Chinese (简体中文), the whole game: menus, the HUD, help, the campaign, the tutorial and these patch notes. The language buttons are now one box in the top-right corner of the main menu (and in Settings): it shows your language's flag; tap it for the list of every language. Chinese text uses the Noto Sans SC font.",
 	]},
