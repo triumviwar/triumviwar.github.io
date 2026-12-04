@@ -1,0 +1,76 @@
+# Russian for tools/i18n/85_ui_hud_pass.txt (see docs/more_languages.md)
+
+> Alert %s: %s (%d s ago)
+ru Оповещение %s: %s (%d с назад)
+
+> %s finished.
+ru Готово: %s.
+
+> %s researched.
+ru Исследовано: %s.
+
+> SUPPLY BLOCKED: production is waiting.
+ru НЕТ СНАБЖЕНИЯ: производство ждёт.
+
+> No alerts yet.
+ru Оповещений пока нет.
+
+> ALERT
+ru ТРЕВОГА
+
+> Home
+ru Home
+
+> Jump to last alert
+ru К последнему оповещению
+
+> Jump to last alert (Home)
+ru К последнему оповещению (Home)
+
+> Moves the view to the newest alert: under attack, a building finished, a research done. Press again within 4 s for the one before.
+ru Переводит вид к самому новому оповещению: нападение, достроенное здание, завершённое исследование. Нажмите ещё раз в течение 4 с, чтобы перейти к предыдущему.
+
+> Alerts kept: %d (the last %d).
+ru Хранится оповещений: %d (последние %d).
+
+> A building's button: its key works only when no unit command has it.
+ru Кнопка здания: её клавиша работает, только если она не занята командой юнитов.
+
+> +%d a minute in · %d a minute spent (the last minute)
+ru +%d в минуту приход · %d в минуту расход (за последнюю минуту)
+
+> Workers %d · Army %d · In production %d
+ru Рабочие: %d · Армия: %d · В производстве: %d
+
+> Press SACRIFICE again to offer up all %d (they can't come back).
+ru Нажмите ЖЕРТВА ещё раз, чтобы принести в жертву всех (%d): их не вернуть.
+
+> SHOW APM
+ru ПОКАЗЫВАТЬ APM
+
+> Glows while a worker is idle.
+ru Светится, пока есть бездействующий рабочий.
+
+> Glows red while some of your army is fighting.
+ru Светится красным, пока часть вашей армии в бою.
+
+> Glows blue while every one of them is idle: nothing training or researching.
+ru Светится синим, пока все они простаивают: ничего не обучается и не исследуется.
+
+> View %d saved.
+ru Вид %d сохранён.
+
+> View %d is empty: hold the tab to save this view.
+ru Вид %d пуст: удерживайте вкладку, чтобы сохранить этот вид.
+
+> View F%d is empty: Shift+F%d saves this view.
+ru Вид F%d пуст: Shift+F%d сохраняет этот вид.
+
+> Researching %s · %d s
+ru Исследуется %s · %d с
+
+> Making %s · %d s
+ru Производится %s · %d с
+
+> (+%d waiting)
+ru (+%d в очереди)

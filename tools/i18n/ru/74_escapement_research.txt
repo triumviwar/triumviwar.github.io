@@ -1,0 +1,37 @@
+# Russian for tools/i18n/74_escapement_research.txt (see docs/more_languages.md)
+
+> Long Chain
+ru Длинная цепь
+
+> LONG CHAIN
+ru ДЛИННАЯ ЦЕПЬ
+
+> A longer chain and a stronger spring in the net cannon: every Netter throws its net 90 further (from 150 to 240), from well behind the line.
+ru Длиннее цепь и сильнее пружина в сетевой пушке: каждый Сетемёт бросает сеть на 90 дальше (со 150 до 240), из-за линии войск.
+
+> Long Chain: +%.1f tiles.
+ru Длинная цепь: +%.1f клетки.
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or use abilities for 4 s (it can still attack what is in its reach); a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Its net reaches about as far as a Spitter spits; LONG CHAIN, researched at the Escapement, makes it reach further than a Musketeer shoots. Made at a Light Works whose gear network has a Mainspring, once an Escapement works. Costs Tension.
+ru Низкий железный барабан на четырёх коротких ногах с пружинной пушкой сверху: он стреляет утяжелённой СЕТЬЮ на цепи в одного врага, который затем 4 с не может двигаться и применять способности (но может атаковать то, до чего дотянется); пойманный летун на это время падает на землю, где его может бить кто угодно. Сам выбирает самого опасного врага в досягаемости, ещё не пойманного (щёлкните правой кнопкой по врагу, чтобы выбрать). Долгая перезарядка, сам слаб: держите его за линией войск. Его сеть летит примерно на дальность плевка Плевуна; ДЛИННАЯ ЦЕПЬ, исследуемая в Анкере, даёт ему дальность больше выстрела Мушкетёра. Делается в Лёгкой мастерской, в сети шестерён которой есть Заводная пружина, когда работает Анкер. Стоит натяжения.
+
+> The Clockwork's tech building: it unlocks the Springer and holds the Tension research: HIGH LEAP (Springers jump up), SHIELD WALL (the Clock Soldiers' SHIELD FORWARD) and LONG CHAIN (the Netters' reach). It uses Tension, so it needs a Mainspring anywhere in its gear network (Tension flows through every meshed ring), and it must stay linked to the gear field: else it stands idle (NEEDS MAINSPRING). Needs a Light Works.
+ru Технологическое здание Заводных: открывает Прыгуна и хранит исследования натяжения: ВЫСОКИЙ ПРЫЖОК (Прыгуны прыгают вверх), СТЕНА ЩИТОВ (ЩИТ ВПЕРЁД Заводных солдат) и ДЛИННАЯ ЦЕПЬ (дальность Сетемётов). Тратит натяжение, поэтому ему нужна Заводная пружина где угодно в его сети шестерён (натяжение идёт через каждое сцепленное кольцо), и он должен оставаться связан с полем шестерён: иначе простаивает (НУЖНА ЗАВОДНАЯ ПРУЖИНА). Нужна Лёгкая мастерская.
+
+> The Clockwork's barracks for the light machines: a long hall that assembles Clock Soldiers on a hanging line, and Springers and Netters once an Escapement works and its gear network has a Mainspring (they cost Tension). On its SMALL gear it trains 15% faster, on its BIG gear 15% slower. Must stay linked to the gear field.
+ru Казармы Заводных для лёгких машин: длинный цех, где Заводные солдаты собираются на подвесной линии, а Прыгуны и Сетемёты появляются, когда работает Анкер и в сети шестерён есть Заводная пружина (они стоят натяжения). На МАЛОЙ шестерне обучает на 15% быстрее, на БОЛЬШОЙ на 15% медленнее. Должна оставаться связана с полем шестерён.
+
+> The machine's plain front-line soldier: a clock-hand sword and a pocket-watch-cover shield. Quick on its feet but light. SHIELD FORWARD (once SHIELD WALL is researched at the Escapement) raises the shield in front: slower, but tougher, and much tougher against shots from the front. Made at the Light Works.
+ru Простой солдат передовой у машины: меч из часовой стрелки и щит из крышки карманных часов. Проворен, но лёгок. ЩИТ ВПЕРЁД (когда в Анкере исследована СТЕНА ЩИТОВ) выставляет щит перед собой: медленнее, но крепче, и гораздо крепче против выстрелов спереди. Делается в Лёгкой мастерской.
+
+> Research SHIELD WALL at an Escapement first.
+ru Сначала исследуйте СТЕНУ ЩИТОВ в Анкере.
+
+> (Needs SHIELD WALL at the Escapement.)
+ru (Нужна СТЕНА ЩИТОВ в Анкере.)
+
+> ; HIGH LEAP, SHIELD WALL and LONG CHAIN are researched here
+ru ; ВЫСОКИЙ ПРЫЖОК, СТЕНА ЩИТОВ и ДЛИННАЯ ЦЕПЬ исследуются здесь
+
+> %s researches Long Chain: its %s Netters throw their nets from further back.
+ru %s исследует Длинную цепь: %s Сетемёты бросают сети издалека.

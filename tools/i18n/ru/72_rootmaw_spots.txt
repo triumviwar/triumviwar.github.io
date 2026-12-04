@@ -1,0 +1,25 @@
+# Russian for tools/i18n/72_rootmaw_spots.txt (see docs/more_languages.md)
+
+> ROOTMAWS %d/%d
+ru КОРНЕПАСТИ %d/%d
+
+> Full: the Brood Mother's swamp holds %d Rootmaws (%d/%d). Root a Mound Turtle for more.
+ru Мест нет: болото Матки вмещает Корнепастей: %d (%d/%d). Укорените Курганную черепаху, чтобы было больше.
+
+> Full: a Mound Turtle's swamp holds %d Rootmaws (%d/%d). Root another turtle for more.
+ru Мест нет: болото Курганной черепахи вмещает Корнепастей: %d (%d/%d). Укорените ещё одну черепаху, чтобы было больше.
+
+> ROOTMAW SPOT
+ru МЕСТО КОРНЕПАСТИ
+
+> SHOW ROOTMAW SPOTS
+ru МЕСТА КОРНЕПАСТЕЙ
+
+> Rootmaws on this swamp
+ru Корнепасти на этом болоте
+
+> The Brood Mother's swamp holds %d Rootmaws, each rooted Mound Turtle's %d (their circles may not overlap). Gold marks on your swamp show where the missing ones fit best (Settings: SHOW ROOTMAW SPOTS).
+ru Болото Матки вмещает Корнепастей: %d, болото каждой укоренённой Курганной черепахи: %d (их круги не должны пересекаться). Золотые метки на вашем болоте показывают, где лучше встанут недостающие (Настройки: МЕСТА КОРНЕПАСТЕЙ).
+
+> Rootmaws rooted on this swamp, of the most it holds.
+ru Корнепасти, укоренённые на этом болоте, из наибольшего числа, которое оно вмещает.

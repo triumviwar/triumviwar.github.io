@@ -1,0 +1,106 @@
+# Russian for tools/i18n/68_band_individuals.txt (see docs/more_languages.md)
+
+> A Drummer: an unarmed musician. His drum always gives your soldiers within 5 tiles +5% movement speed, and his DRUM SOLO +30% for 8 s (then 45 s before he can solo again). With a Fifer and a Piper standing close (each within the others' rings) they make a BAND: +8% each, solos +40% for 10 s, but three men in one spot. Two drummers' rings don't add up.
+ru Барабанщик: безоружный музыкант. Его барабан всегда даёт вашим солдатам в радиусе 5 клеток +5% к скорости движения, а СОЛО БАРАБАНА +30% на 8 с (затем 45 с до следующего соло). С Флейтистом и Волынщиком рядом (каждый в кольцах других) они составляют ОРКЕСТР: +8% каждый, соло +40% на 10 с, но трое в одном месте. Кольца двух барабанщиков не складываются.
+
+> A Fifer: an unarmed musician. His fife always gives your soldiers within 5 tiles +5% reload speed (muskets, pistols, cannons, mortars), and his FIFE SOLO +30% for 8 s. With a Drummer and a Piper standing close they make a BAND: +8% each, solos +40% for 10 s. Alone beside a lone musician of another instrument he plays out of step: where their rings meet, only the stronger buff counts.
+ru Флейтист: безоружный музыкант. Его флейта всегда даёт вашим солдатам в радиусе 5 клеток +5% к скорости перезарядки (мушкеты, пистолеты, пушки, мортиры), а СОЛО ФЛЕЙТЫ +30% на 8 с. С Барабанщиком и Волынщиком рядом они составляют ОРКЕСТР: +8% каждый, соло +40% на 10 с. Один рядом с одиноким музыкантом с другим инструментом он играет не в такт: там, где их кольца встречаются, считается только более сильное усиление.
+
+> A Piper: an unarmed musician. His bagpipes always give your soldiers within 5 tiles +5% melee damage (bayonets, sabres), and his PIPES SOLO +30% for 8 s. With a Drummer and a Fifer standing close they make a BAND: +8% each, solos +40% for 10 s. Alone beside a lone musician of another instrument he plays out of step: where their rings meet, only the stronger buff counts.
+ru Волынщик: безоружный музыкант. Его волынка всегда даёт вашим солдатам в радиусе 5 клеток +5% к урону в ближнем бою (штыки, сабли), а СОЛО ВОЛЫНКИ +30% на 8 с. С Барабанщиком и Флейтистом рядом они составляют ОРКЕСТР: +8% каждый, соло +40% на 10 с. Один рядом с одиноким музыкантом с другим инструментом он играет не в такт: там, где их кольца встречаются, считается только более сильное усиление.
+
+> Drummer: +5% movement speed to soldiers within 5 tiles; DRUM SOLO +30% for 8 s. With a Fifer and a Piper close by: a BAND (+8%, solos +40%). Unarmed.
+ru Барабанщик: +5% к скорости движения солдатам в радиусе 5 клеток; СОЛО БАРАБАНА +30% на 8 с. С Флейтистом и Волынщиком рядом: ОРКЕСТР (+8%, соло +40%). Без оружия.
+
+> Fifer: +5% reload speed to soldiers within 5 tiles; FIFE SOLO +30% for 8 s. With a Drummer and a Piper close by: a BAND (+8%, solos +40%). Unarmed.
+ru Флейтист: +5% к скорости перезарядки солдатам в радиусе 5 клеток; СОЛО ФЛЕЙТЫ +30% на 8 с. С Барабанщиком и Волынщиком рядом: ОРКЕСТР (+8%, соло +40%). Без оружия.
+
+> Piper: +5% melee damage to soldiers within 5 tiles; PIPES SOLO +30% for 8 s. With a Drummer and a Fifer close by: a BAND (+8%, solos +40%). Unarmed.
+ru Волынщик: +5% к урону в ближнем бою солдатам в радиусе 5 клеток; СОЛО ВОЛЫНКИ +30% на 8 с. С Барабанщиком и Флейтистом рядом: ОРКЕСТР (+8%, соло +40%). Без оружия.
+
+> The drum: +5% speed nearby; with a Fifer and a Piper, a band.
+ru Барабан: +5% к скорости рядом; с Флейтистом и Волынщиком оркестр.
+
+> The fife: +5% reload nearby; with a Drummer and a Piper, a band.
+ru Флейта: +5% к перезарядке рядом; с Барабанщиком и Волынщиком оркестр.
+
+> The pipes: +5% melee nearby; with a Drummer and a Fifer, a band.
+ru Волынка: +5% к ближнему бою рядом; с Барабанщиком и Флейтистом оркестр.
+
+> The Marching Band (Armoury, needs a Barracks): three unarmed musicians, each trained on his own: the Drummer (movement speed), the Fifer (reload: muskets, pistols, cannons, mortars; not a man out of shots) and the Piper (melee damage). Each always gives your soldiers and guns within 5 tiles of him +5%, and his SOLO +30% for 8 s, then 45 s before he can solo again (a plain SOLO press: one musician; Ctrl: every selected one). The same instrument never adds up: under two drummers a soldier gets one drum. A Drummer, a Fifer and a Piper standing within each other's rings make a BAND: one gold ring round the three, +8% each and solos +40% for 10 s, one solo at a time, and they march side by side; SELECT BAND picks all three. Lone musicians of different instruments whose rings overlap play out of step: there only the stronger buff counts. Buffed soldiers show an icon and the percentage over their heads (Settings > BAND BUFF MARKS). Kill the musicians and the music stops.
+ru Походный оркестр (Арсенал, нужны Казармы): три безоружных музыканта, каждый обучается отдельно: Барабанщик (скорость движения), Флейтист (перезарядка: мушкеты, пистолеты, пушки, мортиры; не тому, у кого кончились заряды) и Волынщик (урон в ближнем бою). Каждый всегда даёт вашим солдатам и орудиям в радиусе 5 клеток от себя +5%, а его СОЛО +30% на 8 с, затем 45 с до следующего соло (простое нажатие СОЛО: один музыкант; Ctrl: все выбранные). Одинаковые инструменты не складываются: под двумя барабанщиками солдат получает один барабан. Барабанщик, Флейтист и Волынщик в кольцах друг друга составляют ОРКЕСТР: одно золотое кольцо вокруг троих, +8% каждый и соло +40% на 10 с, одно соло за раз, и они маршируют бок о бок; ВЫБРАТЬ ОРКЕСТР выделяет всех троих. Одинокие музыканты с разными инструментами, чьи кольца пересекаются, играют не в такт: там считается только более сильное усиление. Над усиленными солдатами видны значок и процент (Настройки > МЕТКИ УСИЛЕНИЯ ОРКЕСТРА). Убейте музыкантов, и музыка смолкнет.
+
+> BAND!
+ru ОРКЕСТР!
+
+> BAND
+ru ОРКЕСТР
+
+> out of step
+ru не в такт
+
+> %s, band
+ru %s, оркестр
+
+> %s SOLO
+ru %s: СОЛО
+
+> %s (out of step: not counted)
+ru %s (не в такт: не считается)
+
+> speed
+ru скорость
+
+> melee
+ru ближний бой
+
+> reload
+ru перезарядка
+
+> A musician on his own plays +%d%% %s in his ring. A Drummer, a Fifer and a Piper standing together make a BAND: stronger (+%d%%, solos +%d%%) but in one spot.
+ru Музыкант в одиночку даёт +%d%% (%s) в своём кольце. Барабанщик, Флейтист и Волынщик рядом составляют ОРКЕСТР: сильнее (+%d%%, соло +%d%%), но в одном месте.
+
+> Plays: %s
+ru Играет: %s
+
+> In a BAND: +%d%% %s (solo +%d%%) · in step · %d tiles
+ru В ОРКЕСТРЕ: +%d%% (%s), соло +%d%% · в такт · %d кл.
+
+> Alone: +%d%% %s (solo +%d%%) · %d tiles
+ru Один: +%d%% (%s), соло +%d%% · %d кл.
+
+> OUT OF STEP with another musician: only the stronger buff counts where their rings meet
+ru НЕ В ТАКТ с другим музыкантом: там, где их кольца встречаются, считается только более сильное усиление
+
+> SOLO: %d s
+ru СОЛО: %d с
+
+> solo again in %d s
+ru соло снова через %d с
+
+> One %s plays his solo (Ctrl: every selected %s): %s +%d%% to your soldiers in his ring (%d tiles) for %d s; in a BAND +%d%% for %d s. Then %d s before he can solo again; one solo at a time in a band.
+ru Один %s играет соло (Ctrl: все выбранные, %s): %s +%d%% вашим солдатам в его кольце (%d кл.) на %d с; в ОРКЕСТРЕ +%d%% на %d с. Затем %d с до следующего соло; в оркестре одно соло за раз.
+
+> Select the band
+ru Выбрать оркестр
+
+> Selects the whole band (its Drummer, Fifer and Piper) of each selected musician, so you can order the three as one. A band forms by itself when a Drummer, a Fifer and a Piper stand within each other's rings.
+ru Выбирает весь оркестр (Барабанщика, Флейтиста и Волынщика) каждого выбранного музыканта, чтобы отдавать приказы троим как одному. Оркестр складывается сам, когда Барабанщик, Флейтист и Волынщик стоят в кольцах друг друга.
+
+> Not in a band: stand a Drummer, a Fifer and a Piper together (each within the others' rings).
+ru Не в оркестре: поставьте Барабанщика, Флейтиста и Волынщика вместе (каждый в кольцах других).
+
+> SELECT BAND
+ru ВЫБРАТЬ ОРКЕСТР
+
+> BAND BUFF MARKS
+ru МЕТКИ УСИЛЕНИЯ ОРКЕСТРА
+
+> SELECTED
+ru ВЫБРАН
+
+> The %s is playing his solo.
+ru %s играет соло.
+
+> Band
+ru Оркестр

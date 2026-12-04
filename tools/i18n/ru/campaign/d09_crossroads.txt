@@ -1,0 +1,559 @@
+# Russian for tools/i18n/campaign/d09_crossroads.txt (see docs/more_languages.md)
+
+> The army's quarters
+ru Квартиры армии
+
+> The fort's magazine
+ru Пороховой склад форта
+
+> The fort's chapel
+ru Часовня форта
+
+> The fort's barracks
+ru Казармы форта
+
+> The fort's armoury
+ru Арсенал форта
+
+> The fort's foundry
+ru Литейня форта
+
+> The fort's horse lines
+ru Коновязь форта
+
+> Fort Constantine's palisade
+ru Частокол форта Константин
+
+> Fort Constantine's magazine must stand.
+ru Пороховой склад форта Константин должен уцелеть.
+
+> THE ROAD: march the army west along the road to Fort Constantine on the São Francisco. There is no Mill on the road: your powder is in the two wagons.
+ru ДОРОГА: ведите армию на запад по дороге к форту Константин на Сан-Франсиску. На дороге нет Мельницы: ваш порох в двух повозках.
+
+> March west to Fort Constantine. Your powder is in the wagons.
+ru Идите на запад к форту Константин. Ваш порох в повозках.
+
+> The fort holds out for {clock:fort}.
+ru Форт продержится ещё {clock:fort}.
+
+> THE PEOPLE OF THE ROAD: the two villages' people join the column when your men reach them, and follow Father Tomasz. Keep him with the army, and the Drummer beside them: alone they walk slowly. In the fort {in_fort} of {people_n}.
+ru ЛЮДИ ДОРОГИ: жители двух деревень присоединяются к колонне, когда до них доходят ваши солдаты, и идут за отцом Томашем. Держите его при армии, а Барабанщика рядом с ними: сами по себе они идут медленно. В форте {in_fort} из {people_n}.
+
+> The villagers follow Father Tomasz: in the fort {in_fort} of {people_n}.
+ru Жители идут за отцом Томашем: в форте {in_fort} из {people_n}.
+
+> Shoot down the brass owls before they reach the powder wagons.
+ru Собейте латунных сов, пока они не долетели до пороховых повозок.
+
+> THE FORT: drive both off: the creatures at the north gate, the machines at the south gate. Split your guns. Round the fort: {siege_left}.
+ru ФОРТ: отбросьте обоих: тварей у северных ворот, машины у южных. Разделите пушки. Вокруг форта: {siege_left}.
+
+> Drive both off the fort: north gate the creatures, south gate the machines ({siege_left} left).
+ru Отбросьте обоих от форта: у северных ворот твари, у южных машины (осталось: {siege_left}).
+
+> Dusk in {clock:siege}.
+ru Сумерки через {clock:siege}.
+
+> THE NIGHT: the fire you did not choose strikes the fort first. Hold it until dawn. The fort's Barracks and Foundry are yours: train what the pay chest allows.
+ru НОЧЬ: огонь, который вы не выбрали, первым ударит по форту. Держитесь до рассвета. Казармы и Литейня форта ваши: обучайте то, на что хватит полковой казны.
+
+> Hold the fort until dawn.
+ru Удержите форт до рассвета.
+
+> THE RAID: break Fort Constantine's magazine (in the fort's middle) before dawn. More of the swarm comes over the north ford as the day goes.
+ru НАБЕГ: уничтожьте пороховой склад форта Константин (в центре форта) до рассвета. С ходом дня через северный брод идёт всё больше роя.
+
+> Break the fort's magazine before dawn.
+ru Уничтожьте пороховой склад форта до рассвета.
+
+> THE RAID: break Fort Constantine's magazine (in the fort's middle) before dawn. More machines come over the south ford as the day goes; they are wound for the road.
+ru НАБЕГ: уничтожьте пороховой склад форта Константин (в центре форта) до рассвета. С ходом дня через южный брод идёт всё больше машин; они заведены для похода.
+
+> The sertão, the dry season 2780. The army of Brazil marches to the fort at the crossroads of the São Francisco, and both fires find it. The Crown chooses which to fight first.
+ru Сертан, сухой сезон 2780 года. Армия Бразилии идёт к форту на перекрёстке у Сан-Франсиску, и оба огня находят её. Корона выбирает, с каким бороться первым.
+
+> The Army of Brazil
+ru Армия Бразилии
+
+> General Ruggieri, Father Tomasz and the Crown's army of Brazil on the road to the São Francisco; the fort's garrison.
+ru Генерал Руджери, отец Томаш и армия Короны в Бразилии на пути к Сан-Франсиску; гарнизон форта.
+
+> The creatures out of the north-west, far from their rivers: Raptors, Spitters, flyers.
+ru Твари с северо-запада, вдали от своих рек: Хищники, Плевуны, летуны.
+
+> The Machines
+ru Машины
+
+> The city's machines on the highlands' road from the south-west: Clock Soldiers, Springers, brass birds.
+ru Машины города на горной дороге с юго-запада: Заводные солдаты, Прыгуны, латунные птицы.
+
+> General Ruggieri
+ru Генерал Руджери
+
+> Major Teixeira
+ru Майор Тейшейра
+
+> Sergeant Hollins
+ru Сержант Холлинс
+
+> Tiago
+ru Тиагу
+
+> The frontier's rider
+ru Гонец с границы
+
+> The Prince
+ru Принц
+
+> The Sertão
+ru Сертан
+
+> The Fort
+ru Форт
+
+> The Scrub
+ru Заросли
+
+> The Highlands' Road
+ru Горная дорога
+
+> Ten years after Rome, Brazil had two fires in it, and one army.
+ru Через десять лет после Рима в Бразилии горели два огня, а армия была одна.
+
+> Tomasz was the frontier's vicar general by then. He walked beside the guns, as he always had.
+ru Томаш к тому времени был генеральным викарием пограничья. Он шёл рядом с пушками, как всегда.
+
+> The dry season of 2780. We marched out of Salvador into the sertão, where nothing is green until it rains.
+ru Сухой сезон 2780 года. Мы вышли из Салвадора в сертан, где ничто не зеленеет, пока не пойдёт дождь.
+
+> General Ruggieri had every gun in Brazil behind him, and no town, no mill, no farm between us and the river.
+ru За генералом Руджери шли все пушки Бразилии, а между нами и рекой не было ни города, ни мельницы, ни фермы.
+
+> The Virginia volunteers marched with us. Hollins was a sergeant now. He had been a boy at his father's farm the night the Governor came.
+ru С нами шли добровольцы из Виргинии. Холлинс стал сержантом. Он был мальчишкой на отцовской ферме в ту ночь, когда пришёл губернатор.
+
+> Our colours had been blessed at Notre-Dame. The men touched them before we left.
+ru Наши знамёна освятили в Нотр-Даме. Перед выходом солдаты касались их.
+
+> Word of Rome still ran ahead of me. The villages on the road came out to meet the priest.
+ru Молва о Риме всё ещё бежала впереди меня. Деревни на дороге выходили встречать священника.
+
+> At the crossroads of the São Francisco stood the fort. From there the army could strike either way.
+ru На перекрёстке у Сан-Франсиску стоял форт. Оттуда армия могла ударить в любую сторону.
+
+> Tomasz tells it from the road. Here it is from the scrub north of the river, where nobody kept count.
+ru Томаш рассказывает это с дороги. А вот как это было в зарослях к северу от реки, где никто не вёл счёт.
+
+> The dry season. The swarm has come far from the rivers, after the herds. The road smells of horses and powder.
+ru Сухой сезон. Рой ушёл далеко от рек вслед за стадами. Дорога пахнет лошадьми и порохом.
+
+> Tomasz tells it from the road. Here it is from the highlands' road, where the machines walk at night.
+ru Томаш рассказывает это с дороги. А вот как это было на горной дороге, где машины ходят по ночам.
+
+> The dry season. The city's machines have come north along the highlands' road. Nobody in the city will say who sent them.
+ru Сухой сезон. Машины города пришли на север по горной дороге. В городе никто не скажет, кто их послал.
+
+> Column of march. Guns in the middle, the wagons behind the guns. We reach the fort before it falls.
+ru Походная колонна. Пушки в середине, повозки за пушками. Мы дойдём до форта раньше, чем он падёт.
+
+> March the army west along the road to Fort Constantine on the São Francisco. Your men's powder is in the two wagons: there is no Mill on the road.
+ru Ведите армию на запад по дороге к форту Константин на Сан-Франсиску. Порох ваших солдат в двух повозках: на дороге нет Мельницы.
+
+> Musketeers and guns refill their shot from a powder wagon within 3 tiles. Keep the wagons just behind the line, and guard them: a wagon blows up when it is destroyed.
+ru Мушкетёры и пушки пополняют заряды из пороховой повозки в пределах 3 клеток. Держите повозки прямо за строем и охраняйте их: уничтоженная повозка взрывается.
+
+> Over the road, two kinds of flyers: brass birds from the south-west, small green flyers from the north-west. They go for each other, not for your men.
+ru Над дорогой два вида летунов: латунные птицы с юго-запада, маленькие зелёные летуны с северо-запада. Они бросаются друг на друга, а не на ваших солдат.
+
+> I had seen each of them before. Never both in one sky.
+ru Я видел и тех, и других. Но никогда в одном небе.
+
+> Let them fight. Keep marching.
+ru Пусть дерутся. Продолжаем марш.
+
+> Riacho Seco, the first village. Its people come with you when your men reach them: they follow Father Tomasz.
+ru Риашу-Секу, первая деревня. Её жители пойдут с вами, когда до них дойдут ваши солдаты: они идут за отцом Томашем.
+
+> Come with us, all of you. Bring water, leave the rest. The fort is a day's walk.
+ru Идёмте с нами, все. Берите воду, остальное оставьте. До форта день пути.
+
+> A boy of the village has no one left. He walks up to the column and picks up the drum the army carried with no drummer to beat it.
+ru У мальчика из деревни никого не осталось. Он подходит к колонне и поднимает барабан, который армия несла без барабанщика.
+
+> What is your name, boy? Tiago. Keep the people walking, Tiago. They will follow the noise.
+ru Как тебя зовут, мальчик? Тиагу. Не давай людям остановиться, Тиагу. Они пойдут на звук.
+
+> THE DRUMMER: the people walk slowly alone; beside Tiago and his drum they keep the army's pace. Keep him with them, out of the fighting.
+ru БАРАБАНЩИК: сами по себе люди идут медленно; рядом с Тиагу и его барабаном они держат шаг армии. Держите его с ними, подальше от боя.
+
+> Left, right. Left, right. Come on, all of you.
+ru Левой, правой. Левой, правой. Давайте, все вместе.
+
+> The drum is too far away: the people fall back to a slow walk. Bring Tiago back beside them.
+ru Барабан слишком далеко: люди переходят на медленный шаг. Верните Тиагу к ним.
+
+> The drum is with them again: the people keep the army's pace.
+ru Барабан снова с ними: люди держат шаг армии.
+
+> Out of the scrub to the north: Raptors, going for the village.
+ru Из зарослей на севере: Хищники, идут на деревню.
+
+> Lagoa Branca, the second village. Its people join the column too.
+ru Лагоа-Бранка, вторая деревня. Её жители тоже присоединяются к колонне.
+
+> From the south, a column of machines out of the thorns: Clock Soldiers and Springers.
+ru С юга из колючек выходит колонна машин: Заводные солдаты и Прыгуны.
+
+> Machines, Father? This far north?
+ru Машины, отче? Так далеко на севере?
+
+> This far from anywhere, Sergeant.
+ru Так далеко от всего на свете, сержант.
+
+> Two brass owls drop out of the sky on the powder wagons. Shoot them down before they reach them.
+ru Две латунные совы падают с неба на пороховые повозки. Собейте их, пока не долетели.
+
+> The wagons! Muskets up, at the owls!
+ru Повозки! Мушкеты вверх, по совам!
+
+> The owls are down.
+ru Совы сбиты.
+
+> Raptors again, between you and the fort, with a big one among them.
+ru Снова Хищники, между вами и фортом, и среди них большой.
+
+> The machines again, out of a dry wash to the south. Netters among them: their chains hold a man fast while the others strike.
+ru Снова машины, из сухого русла на юге. Среди них Сетемёты: их цепи держат человека, пока другие бьют.
+
+> A powder wagon is lost. Keep the other one close.
+ru Одна пороховая повозка потеряна. Держите вторую рядом.
+
+> The fort's guns are firing. The siege has begun without you.
+ru Пушки форта стреляют. Осада началась без вас.
+
+> The first of the road's people are inside the fort.
+ru Первые люди с дороги уже в форте.
+
+> Fort Constantine. Both of them are at it: the swarm at the north gate, the machines at the south gate.
+ru Форт Константин. Оба уже здесь: рой у северных ворот, машины у южных.
+
+> General! Thank God. They came the same week, from both sides. We have not slept.
+ru Генерал! Слава Богу. Они пришли на одной неделе, с двух сторон. Мы не спали.
+
+> Two sieges at one fort. The north gate is the beasts', the south gate the machines'. Split the guns.
+ru Две осады одного форта. Северные ворота за зверями, южные за машинами. Разделите пушки.
+
+> Drive both off the fort. The fort's magazine, in its middle, must stand: if it goes up, the fort goes with it.
+ru Отбросьте обоих от форта. Пороховой склад форта, в центре, должен уцелеть: взлетит он, взлетит и форт.
+
+> At the ford under the west wall the creatures and the machines meet, and tear at each other.
+ru У брода под западной стеной твари и машины сходятся и рвут друг друга.
+
+> God forgive me, I was glad to see them fight.
+ru Прости меня, Господи, я был рад видеть, как они дерутся.
+
+> More come over the fords, at both gates.
+ru Через броды идут новые, к обоим воротам.
+
+> The fort is relieved. What is left of both draws back over the river.
+ru Осада с форта снята. Остатки обоих отходят за реку.
+
+> The fort is yours, General. Its barracks, its foundry, its powder.
+ru Форт ваш, генерал. Его казармы, литейня, порох.
+
+> At dusk both draw back over the river. They will be back.
+ru В сумерках оба отходят за реку. Они вернутся.
+
+> In the fort your wagons fill again at the Barracks. The Barracks trains armoured men, the Foundry guns and wagons: the army's pay chest came with you.
+ru В форте ваши повозки снова наполняются у Казарм. Казармы обучают латников, Литейня отливает пушки и делает повозки: полковая казна пришла с вами.
+
+> That evening, in the commander's room: General Ruggieri, Father Tomasz, a map of Brazil on the table. Two riders come in within the hour.
+ru В тот вечер, в комнате коменданта: генерал Руджери, отец Томаш, карта Бразилии на столе. За час приезжают два гонца.
+
+> From the Amazon frontier, General. The swarm is on the rivers.
+ru С амазонской границы, генерал. Рой на реках.
+
+> It fed all season on the Tapajós. It is bigger than last year.
+ru Весь сезон он кормился на Тапажосе. Он больше, чем в прошлом году.
+
+> On the Tapajós it starved where the fields were burned. Everywhere else it fed.
+ru На Тапажосе он голодал там, где сожгли поля. Везде в других местах он кормился.
+
+> Valadares holds the Barra. He asks for guns before the floods.
+ru Валадарис держит Барру. Он просит пушек до паводка.
+
+> Valadares holds the bluff at the Barra. The lower town is ash.
+ru Валадарис держит утёс в Барре. Нижний город в пепле.
+
+> He says the lure worked once. Now the swarm comes to the smell of it.
+ru Он говорит, приманка сработала один раз. Теперь рой идёт на её запах.
+
+> Etienne Varenne, for the free city of Concórdia. I come under a white flag.
+ru Этьен Варенн, от вольного города Конкордии. Я пришёл под белым флагом.
+
+> The city asks one thing: to be left to govern itself, as it has these seven years.
+ru Город просит об одном: чтобы ему позволили управлять собой, как все эти семь лет.
+
+> Its machines are on my road and at my south gate.
+ru Его машины на моей дороге и у моих южных ворот.
+
+> Those are not the city's. The city has not sent anyone. I... do not know whose they are.
+ru Это не машины города. Город никого не посылал. Я... не знаю, чьи они.
+
+> Since Hollweg stopped the great spring, the city runs without him. It runs very well.
+ru С тех пор как Холльвег остановил великую пружину, город работает без него. Работает очень хорошо.
+
+> Nobody comes from the south. At the ford's post a letter is nailed, unsigned: the free city asks to be left to govern itself.
+ru С юга никто не приходит. На посту у брода прибито письмо без подписи: вольный город просит позволить ему управлять собой.
+
+> Most of the honest masters stood with Hollweg that night in Concórdia. The ones who stayed are the city's now.
+ru Большинство честных мастеров в ту ночь в Конкордии встали на сторону Холльвега. Те, кто остался, теперь принадлежат городу.
+
+> General, the people under the swarm cannot wait. The city can.
+ru Генерал, люди под роем ждать не могут. Город может.
+
+> But the city grows while it waits, and machines do not sleep. I do not know which is worse.
+ru Но город растёт, пока ждёт, а машины не спят. Не знаю, что хуже.
+
+> I have one army, Father. North up the rivers, or south to the highlands. I cannot march both ways.
+ru У меня одна армия, отче. На север вверх по рекам или на юг к нагорьям. Я не могу идти в обе стороны.
+
+> Here I stop. I will tell you what we chose. First, tell me what you would choose.
+ru Здесь я остановлюсь. Я расскажу вам, что мы выбрали. Но сначала скажите, что выбрали бы вы.
+
+> Which fire first? The one you leave strikes the fort tonight, and grows while it waits.
+ru Какой огонь первым? Тот, который вы оставите, этой ночью ударит по форту и будет расти, пока ждёт.
+
+> The swarm. The people first.
+ru Рой. Сначала люди.
+
+> The city. Before it grows.
+ru Город. Пока он не вырос.
+
+> The swarm first. So Ruggieri chose, before dawn, and so it was.
+ru Сначала рой. Так Руджери решил до рассвета, так и было.
+
+> The city first. So Ruggieri chose, before dawn, and so it was.
+ru Сначала город. Так Руджери решил до рассвета, так и было.
+
+> North, then. Up the rivers. Send word to Valadares.
+ru Значит, на север. Вверх по рекам. Пошлите весть Валадарису.
+
+> South, then. To the highlands. Send word to Father Ferrer.
+ru Значит, на юг. К нагорьям. Пошлите весть отцу Ферреру.
+
+> The machines did not wait for morning. They come at the south gate in the dark. Hold the fort until dawn.
+ru Машины не стали ждать утра. Они идут на южные ворота в темноте. Удержите форт до рассвета.
+
+> The swarm did not wait for morning. It comes at the north gate in the dark. Hold the fort until dawn.
+ru Рой не стал ждать утра. Он идёт на северные ворота в темноте. Удержите форт до рассвета.
+
+> Get the people into the chapel. All of them.
+ru Отведите людей в часовню. Всех.
+
+> Another wave at the gate.
+ru Новая волна у ворот.
+
+> The last of them, and the biggest, before the light.
+ru Последняя и самая большая, перед рассветом.
+
+> Dawn over the São Francisco. The fort stands.
+ru Рассвет над Сан-Франсиску. Форт стоит.
+
+> Strike the tents. We march at noon.
+ru Снимайте палатки. Выступаем в полдень.
+
+> The magazine goes up. Fort Constantine burns.
+ru Пороховой склад взлетает на воздух. Форт Константин горит.
+
+> I am hit. Keep them walking, Sergeant.
+ru Я ранен. Не давай им остановиться, сержант.
+
+> A scratch. Mind the guns, not me.
+ru Царапина. Смотрите за пушками, а не за мной.
+
+> You lead the swarm on the north bank: Raptors, Spitters, a Tyrant Challenger and Hatchlings. More come over the north ford as the day goes. Break the fort's magazine before dawn.
+ru Вы ведёте рой на северном берегу: Хищники, Плевуны, Претендент-тиран и Птенцы. С ходом дня через северный брод идут новые. Уничтожьте пороховой склад форта до рассвета.
+
+> You lead the machines on the south bank: Clock Soldiers, Springers, a Netter and Swifts, wound for the road. More come over the south ford. Break the fort's magazine before dawn.
+ru Вы ведёте машины на южном берегу: Заводные солдаты, Прыгуны, Сетемёт и Стрижи, заведённые для похода. Через южный брод идут новые. Уничтожьте пороховой склад форта до рассвета.
+
+> More of the swarm comes over the north ford: they are yours.
+ru Через северный брод идёт ещё рой: он ваш.
+
+> More machines come over the south ford: they are yours.
+ru Через южный брод идут ещё машины: они ваши.
+
+> The city's machines are on this land too. They go for anything that is not theirs.
+ru Машины города тоже на этой земле. Они нападают на всё, что не их.
+
+> The swarm is on this land too. It goes for anything that moves.
+ru Рой тоже на этой земле. Он нападает на всё, что движется.
+
+> The magazine goes up. Nobody counts what is left.
+ru Пороховой склад взлетает на воздух. Никто не считает, что осталось.
+
+> Dawn. The fort still stands.
+ru Рассвет. Форт всё ещё стоит.
+
+> We left the fort at noon, with the road's people behind its walls.
+ru Мы ушли из форта в полдень, оставив людей с дороги за его стенами.
+
+> Most of them had come in. The fort's cook and I gave out bread at the gate until it was dark.
+ru Почти все дошли. Повар форта и я раздавали хлеб у ворот до темноты.
+
+> Some of them had come in. I said the others' names at Mass.
+ru Часть из них дошла. Имена остальных я назвал на мессе.
+
+> Few of them had come in. I wrote down the names of their villages in my breviary, to pray for them by name.
+ru Дошли немногие. Я записал названия их деревень в свой бревиарий, чтобы молиться за них поимённо.
+
+> We went north, up the rivers, to the swarm.
+ru Мы пошли на север, вверх по рекам, на рой.
+
+> We went south, to the highlands, to the city.
+ru Мы пошли на юг, к нагорьям, на город.
+
+> You chose, and the army marched.
+ru Вы выбрали, и армия выступила.
+
+> Up the rivers it went. The city waited in the highlands, and grew.
+ru Она пошла вверх по рекам. Город ждал на нагорьях и рос.
+
+> South it went. The swarm waited on the rivers, and spread.
+ru Она пошла на юг. Рой ждал на реках и расползался.
+
+> Ruggieri wrote to me after, to ask if he had chosen right. I told him the truth: I did not know either.
+ru Потом Руджери написал мне и спросил, правильно ли он выбрал. Я сказал ему правду: я тоже не знал.
+
+> That is not how it went. The fort stood. Hear it again from Tomasz.
+ru Всё было не так. Форт выстоял. Послушайте ещё раз, как рассказывает Томаш.
+
+> The army of Brazil in the sertão, the dry season 2780.
+ru Армия Бразилии в сертане, сухой сезон 2780 года.
+
+> Two skies over the road.
+ru Два неба над дорогой.
+
+> The council of war at Fort Constantine.
+ru Военный совет в форте Константин.
+
+> The sertão, the dry season 2780. You are the army of Brazil: General Ruggieri, Father Tomasz, Musketeers and Guardsmen, Dragoons and Cuirassiers, two Field Cannons, a Mortar and two powder wagons.
+ru Сертан, сухой сезон 2780 года. Вы армия Бразилии: генерал Руджери, отец Томаш, Мушкетёры и Гвардейцы, Драгуны и Кирасиры, две Полевые пушки, Мортира и две пороховые повозки.
+
+> March west to Fort Constantine on the São Francisco, bringing the road's villagers with you. There is no Mill on the road: keep the wagons with the line. At the fort both the swarm and the city's machines are waiting.
+ru Идите на запад к форту Константин на Сан-Франсиску, ведя с собой жителей деревень на дороге. На дороге нет Мельницы: держите повозки при строе. У форта вас ждут и рой, и машины города.
+
+> Then the council of war: one army, two fires. You choose which the army fights first; the other waits, and grows.
+ru Затем военный совет: одна армия, два огня. Вы выбираете, с кем армия сразится первой; другой ждёт и растёт.
+
+> The sertão, the dry season 2780. You are the swarm on the north bank of the São Francisco, far from its rivers.
+ru Сертан, сухой сезон 2780 года. Вы рой на северном берегу Сан-Франсиску, вдали от своих рек.
+
+> Break the fort's magazine before dawn. The Crown's army is on the road; the city's machines come from the south and go for you too.
+ru Уничтожьте пороховой склад форта до рассвета. Армия Короны на дороге; машины города идут с юга и нападают и на вас.
+
+> The sertão, the dry season 2780. You are the city's machines on the south bank of the São Francisco, wound for the road.
+ru Сертан, сухой сезон 2780 года. Вы машины города на южном берегу Сан-Франсиску, заведённые для похода.
+
+> Break the fort's magazine before dawn. The Crown's army is on the road; the swarm comes from the north and goes for you too.
+ru Уничтожьте пороховой склад форта до рассвета. Армия Короны на дороге; рой идёт с севера и нападает и на вас.
+
+> {in_fort} of the {people_n} people of the road reached the fort.
+ru До форта дошли {in_fort} из {people_n} людей с дороги.
+
+> The army went north first, up the rivers to the swarm. The city waits, and grows: its siege will be harder.
+ru Армия сначала пошла на север, вверх по рекам, на рой. Город ждёт и растёт: его осада будет тяжелее.
+
+> The army went south first, to the city of gears. The swarm waits, and spreads: the jungle front will be harder.
+ru Армия сначала пошла на юг, на город шестерён. Рой ждёт и расползается: фронт в джунглях будет тяжелее.
+
+> Fort Constantine's magazine went up before dawn.
+ru Пороховой склад форта Константин взлетел на воздух до рассвета.
+
+> WHICH FIRE FIRST
+ru КАКОЙ ОГОНЬ ПЕРВЫМ
+
+> THE SWARM FIRST
+ru СНАЧАЛА РОЙ
+
+> The army goes north, up the rivers: the jungle front is fought first, while the swarm is fresh. The city waits and grows: its siege comes second, harder. Tonight the machines strike the fort.
+ru Армия идёт на север, вверх по рекам: сначала бой на фронте в джунглях, пока рой ещё свеж. Город ждёт и растёт: его осада будет второй и тяжелее. Этой ночью по форту ударят машины.
+
+> THE CITY FIRST
+ru СНАЧАЛА ГОРОД
+
+> The army goes south, to the highlands: the siege of Concórdia is fought first, while the city is fresh. The swarm waits and spreads: the jungle front comes second, harder. Tonight the swarm strikes the fort.
+ru Армия идёт на юг, к нагорьям: сначала осада Конкордии, пока город ещё свеж. Рой ждёт и расползается: фронт в джунглях будет вторым и тяжелее. Этой ночью по форту ударит рой.
+
+> NEW: ARMOUR. The army of Brazil wears it: your Guardsmen are Musketeers in breastplates, your Cuirassiers Horsemen in cuirasses. They take more before they fall and walk a little slower. The fort's Barracks trains them armoured; its Armoury refits a plain man.
+ru НОВОЕ: ДОСПЕХИ. Армия Бразилии носит их: ваши Гвардейцы это Мушкетёры в кирасах, ваши Кирасиры это Всадники в кирасах. Они выдерживают больше, прежде чем пасть, и ходят чуть медленнее. Казармы форта обучают их уже в доспехах; его Арсенал переоснащает простого солдата.
+
+> NEW: THE POWDER WAGON. There is no Mill on the road: the wagons carry the army's powder. Musketeers and guns within 3 tiles of one refill from it, so keep it just behind the line, and guard it: it blows up when it is destroyed. It fills again at a Barracks; the fort's Foundry builds more.
+ru НОВОЕ: ПОРОХОВАЯ ПОВОЗКА. На дороге нет Мельницы: повозки везут порох армии. Мушкетёры и пушки в пределах 3 клеток от повозки пополняют из неё заряды, поэтому держите её прямо за строем и охраняйте: уничтоженная, она взрывается. Она снова наполняется у Казарм; Литейня форта делает новые.
+
+> NEW: THE DRUMMER. At the first village a boy, Tiago, takes up the army's drum: soldiers in his ring (five tiles) march a little faster, and his SOLO quickens them more for a few seconds. Here he does more: the road's people walk slowly alone, but beside the Drummer they keep the army's pace. Keep him with them, away from the fighting: he has no weapon.
+ru НОВОЕ: БАРАБАНЩИК. В первой деревне мальчик Тиагу берёт армейский барабан: солдаты в его круге (пять клеток) идут чуть быстрее, а его СОЛО на несколько секунд ускоряет их ещё сильнее. Здесь он делает больше: сами по себе люди с дороги идут медленно, но рядом с Барабанщиком держат шаг армии. Держите его с ними, подальше от боя: у него нет оружия.
+
+> Matteo Ruggieri, General of the army of Brazil, the guns' man since Virginia.
+ru Маттео Руджери, генерал армии Бразилии, пушкарь ещё со времён Виргинии.
+
+> Father Tomasz, the frontier's vicar general, with the army of Brazil.
+ru Отец Томаш, генеральный викарий пограничья, при армии Бразилии.
+
+> Will Hollins of the Virginia volunteers, a sergeant now.
+ru Уилл Холлинс из добровольцев Виргинии, теперь сержант.
+
+> Major Teixeira, commanding Fort Constantine on the São Francisco.
+ru Майор Тейшейра, комендант форта Константин на Сан-Франсиску.
+
+> A villager of the sertão, from a village on the road.
+ru Житель сертана из деревни на дороге.
+
+> Tiago, an orphan boy of the sertão: the army of Brazil gave him its drum.
+ru Тиагу, сирота из сертана: армия Бразилии отдала ему свой барабан.
+
+> You chose the swarm first, as Ruggieri did. Valadares had his guns before the floods.
+ru Вы выбрали сначала рой, как и Руджери. Валадарис получил свои пушки до паводка.
+
+> And the city of gears had a year it should not have had.
+ru А город шестерён получил год, которого у него не должно было быть.
+
+> You chose the city first, as Ruggieri did. Father Ferrer had his siege lines by the spring.
+ru Вы выбрали сначала город, как и Руджери. Отец Феррер построил осадные линии к весне.
+
+> And the swarm came down the rivers the whole year we were away.
+ru А рой весь год, пока нас не было, спускался по рекам.
+
+> At the São Francisco a general asked me what to do, and I told him I did not know. He chose anyway. That is a general.
+ru На Сан-Франсиску генерал спросил меня, что делать, и я сказал, что не знаю. Он всё равно выбрал. Вот это и есть генерал.
+
+> RUGGIERI'S DISPATCH
+ru ДОНЕСЕНИЕ РУДЖЕРИ
+
+> Ruggieri's dispatch
+ru Донесение Руджери
+
+> Fort Constantine, at the crossroads of the São Francisco. Relieved. Both enemies seen at its gates in the same week.
+ru Форт Константин на перекрёстке у Сан-Франсиску. Осада снята. Оба врага замечены у его ворот на одной неделе.
+
+> The army marches north at noon, up the rivers. The southern road is watched, not held.
+ru Армия выступает на север в полдень, вверх по рекам. Южная дорога под наблюдением, но не удерживается.
+
+> The army marches south at noon, to the highlands. The rivers are watched, not held.
+ru Армия выступает на юг в полдень, к нагорьям. Реки под наблюдением, но не удерживаются.
+
+> The fort held, Highness. Two sieges in a week and a council in an evening. I chose, and I have not slept well since.
+ru Форт выстоял, Ваше высочество. Две осады за неделю и совет за один вечер. Я выбрал и с тех пор плохо сплю.
+
+> Varenne went to the São Francisco under a white flag, for the city. He came back and did not speak at the council for a week.
+ru Варенн ездил на Сан-Франсиску под белым флагом, от имени города. Он вернулся и неделю не говорил на совете.
+
+> The Crown's army is at the crossroads. The masters say it will come here. I tell them the city has done nothing. They agree, all of them, at once.
+ru Армия Короны на перекрёстке. Мастера говорят, что она придёт сюда. Я говорю им, что город ничего не сделал. Они соглашаются, все сразу.
+
+> Ruggieri's rider came up the rivers with the word: the army is coming north. I have kept the Barra for this.
+ru Гонец Руджери поднялся по рекам с вестью: армия идёт на север. Я держал Барру ради этого.
+
+> Ruggieri's rider came up the rivers with the word: the army has gone south first. I am to hold the Barra a year more, with what I have.
+ru Гонец Руджери поднялся по рекам с вестью: армия сначала ушла на юг. Мне держать Барру ещё год, с тем, что есть.

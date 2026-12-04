@@ -1,0 +1,526 @@
+# Russian for tools/i18n/campaign/d11_siege.txt (see docs/more_languages.md)
+
+> The earthworks
+ru Земляные укрепления
+
+> A gate of Concórdia
+ru Ворота Конкордии
+
+> The wall's scaffolding (unfinished)
+ru Леса стены (не достроена)
+
+> Concórdia's wall
+ru Стена Конкордии
+
+> The postern of the old quarter
+ru Калитка старого квартала
+
+> The siege park's magazine
+ru Пороховой склад осадного парка
+
+> The camp's barracks
+ru Казармы лагеря
+
+> The camp's armoury
+ru Арсенал лагеря
+
+> The siege train's foundry
+ru Литейня осадного обоза
+
+> The camp's horse lines
+ru Коновязи лагеря
+
+> The column's tents
+ru Палатки колонны
+
+> The arsenal's tower
+ru Башня арсенала
+
+> The siege park's magazine (in the camp) must stand.
+ru Пороховой склад осадного парка (в лагере) должен уцелеть.
+
+> THE LINES: your pioneers (the Labourers) dig the earthworks marked before the three gates. Select them and right-click a marked palisade. Then set the guns behind the earthworks.
+ru ОСАДНЫЕ ЛИНИИ: ваши сапёры (Работники) роют отмеченные укрепления перед тремя воротами. Выделите их и щёлкните правой кнопкой по отмеченному Частоколу. Затем поставьте пушки за укреплениями.
+
+> Dig the marked earthworks with the pioneers; guns behind them.
+ru Выройте сапёрами отмеченные укрепления; пушки за ними.
+
+> The city comes out at nightfall: {clock:dusk}.
+ru Город выйдет с наступлением ночи: {clock:dusk}.
+
+> At the camp's Armoury (north of the camp) research PREPARED CHARGES, then the GUNNER'S QUADRANT: your guns reload faster and reach farther.
+ru В Арсенале лагеря (к северу от лагеря) исследуйте ГОТОВЫЕ ЗАРЯДЫ, затем КВАДРАНТ КАНОНИРА: ваши пушки перезаряжаются быстрее и бьют дальше.
+
+> Armoury: research PREPARED CHARGES, then the QUADRANT.
+ru Арсенал: исследуйте ГОТОВЫЕ ЗАРЯДЫ, затем КВАДРАНТ.
+
+> Keep Jakob alive: he hears the city's ticking. Nothing will bring him back if he falls.
+ru Сохраните Якоба: он слышит тиканье города. Если он падёт, ничто его не вернёт.
+
+> Knock down a gate with the guns. The weak ones are marked (their stop-works were taken out).
+ru Разбейте пушками ворота. Слабые отмечены (у них вынули стопоры).
+
+> THE SORTIES: the city comes out of its gates at the batteries. Beat each sortie back and keep the guns. Sortie {sortie_n} of 3.
+ru ВЫЛАЗКИ: город выходит из ворот на батареи. Отбейте каждую вылазку и сохраните пушки. Вылазка {sortie_n} из 3.
+
+> Beat back the sorties at the batteries ({sortie_n} of 3).
+ru Отбейте вылазки у батарей ({sortie_n} из 3).
+
+> Full day in {clock:dawn}.
+ru Полный день через {clock:dawn}.
+
+> THE MINE: bring at least two pioneers (Labourers) to the old mine's mouth in the north of the camp (pinged). They go down the galleries under the wall to the great spring's tower.
+ru ПОДКОП: приведите не меньше двух сапёров (Работников) к устью старой шахты на севере лагеря (отмечено). Они спустятся по штольням под стеной к башне великой пружины.
+
+> Two pioneers to the old mine's mouth (north of the camp).
+ru Два сапёра к устью старой шахты (север лагеря).
+
+> The pioneers are under the ground. Hold the mine's mouth: they reach the spring in {clock:mine}.
+ru Сапёры под землёй. Держите устье шахты: они доберутся до пружины через {clock:mine}.
+
+> THE GREAT SORTIE: the city comes out with everything. Hold the camp and the siege park until dusk.
+ru БОЛЬШАЯ ВЫЛАЗКА: город выходит со всем, что у него есть. Удержите лагерь и осадный парк до сумерек.
+
+> Hold the camp and the park until dusk.
+ru Удержите лагерь и парк до сумерек.
+
+> Dusk in {clock:relief}.
+ru Сумерки через {clock:relief}.
+
+> The city's diggers come up by the siege park in {clock:diggers}, with a mine: have men there.
+ru Землекопы города выйдут у осадного парка через {clock:diggers}, с миной: держите там людей.
+
+> BREAK THE SIEGE: blow the siege park's magazine (in the Crown's camp, west), or bring down Father Ferrer, the old priest. Before the Crown's work is done.
+ru СНИМИТЕ ОСАДУ: взорвите пороховой склад осадного парка (в лагере Короны, на западе) или сразите отца Феррера, старого священника. До того как Корона закончит своё дело.
+
+> Blow the siege park's magazine or bring down Father Ferrer.
+ru Взорвите пороховой склад осадного парка или сразите отца Феррера.
+
+> The southern highlands, 2780. The army's southern column lays siege to the city of gears. Father Ferrer comes with it as Rome's witness.
+ru Южное нагорье, 2780. Южная колонна армии осаждает город шестерён. Отец Феррер идёт с ней свидетелем от Рима.
+
+> FRESH: the city fought first. Its wall is not finished and its army is out on the roads: a true siege.
+ru СВЕЖИЙ: с городом сразились первым. Его стена не достроена, а его армия на дорогах: настоящая осада.
+
+> GROWN: the city waited a year. Its wall is finished, the bolt-throwers stand on it, owls fly over the camp.
+ru ОКРЕПШИЙ: город ждал год. Его стена достроена, на ней стоят болтомёты, над лагерем летают совы.
+
+> The Southern Column
+ru Южная колонна
+
+> Father Ferrer, Jakob, General Ruggieri's siege train and the army's southern column on the plateau before Concórdia; the valley's militia.
+ru Отец Феррер, Якоб, осадный обоз генерала Руджери и южная колонна армии на плато перед Конкордией; ополчение долины.
+
+> The City
+ru Город
+
+> Concórdia: its wall, its works, its machines, and the great spring that drives them.
+ru Конкордия: её стена, её мастерские, её машины и великая пружина, что движет ими.
+
+> Sergeant Ross
+ru Сержант Росс
+
+> The Siege Lines
+ru Осадные линии
+
+> Father Ferrer was old by then. Rome sent him to the highlands anyway, to see the city of gears with his own eyes.
+ru Отец Феррер к тому времени был стар. Рим всё равно послал его на нагорье, чтобы он своими глазами увидел город шестерён.
+
+> His report is on my desk still. Ferrer never wrote down a thing he had not seen with his own eyes.
+ru Его донесение до сих пор лежит у меня на столе. Феррер никогда не записывал того, чего не видел своими глазами.
+
+> Concórdia, 2780. The army's southern column came up onto the plateau in the dry winter. General Ruggieri had the guns. I had Rome's letter.
+ru Конкордия, 2780. Южная колонна армии поднялась на плато сухой зимой. У генерала Руджери были пушки. У меня было письмо Рима.
+
+> We had come early. The city had not finished its wall, and its machines were out on the southern roads.
+ru Мы пришли рано. Город не достроил стену, а его машины ушли на южные дороги.
+
+> We came a year late. The wall was finished, brass on timber, and the great bolt-throwers stood on it.
+ru Мы пришли на год позже. Стена была достроена, латунь на дереве, и на ней стояли огромные болтомёты.
+
+> Jakob had come with me from Fürth, an old man now. He said he could hear the city ticking from the road.
+ru Якоб пришёл со мной из Фюрта, теперь уже старик. Он говорил, что слышит тиканье города с дороги.
+
+> Jakob was not with me. I had his log of Nuremberg, and I read it every night by the lantern.
+ru Якоба со мной не было. У меня был его нюрнбергский журнал, и я читал его каждую ночь при фонаре.
+
+> The jungle front had held. The army came south with the river towns safe behind it.
+ru Фронт в джунглях выстоял. Армия пошла на юг, оставив за спиной безопасные речные города.
+
+> The jungle front was thin when the army left it. Nobody spoke of it on the road south.
+ru Когда армия ушла, фронт в джунглях остался слабым. По дороге на юг об этом никто не говорил.
+
+> Ferrer tells it from the lines. Here it is from inside the wall, where nobody wrote anything down.
+ru Феррер рассказывает об этом из осадных линий. А вот как это было за стеной, где никто ничего не записывал.
+
+> The plateau is full of the Crown's tents. The city's works turn day and night. Nobody in the council says who gives the orders.
+ru Плато заполнено палатками Короны. Мастерские города вращаются днём и ночью. Никто в совете не говорит, кто отдаёт приказы.
+
+> Dig in, Father. Three batteries, one before each gate. Nobody walks up to that wall in daylight.
+ru Окапывайтесь, отче. Три батареи, по одной перед каждыми воротами. Днём к этой стене никто не подойдёт.
+
+> THE LINES: your pioneers (the Labourers) dig the marked earthworks before the three gates. Select them and right-click a marked palisade. Then bring the guns up behind the earthworks.
+ru ОСАДНЫЕ ЛИНИИ: ваши сапёры (Работники) роют отмеченные укрепления перед тремя воротами. Выделите их и щёлкните правой кнопкой по отмеченному Частоколу. Затем подведите пушки за укрепления.
+
+> The city's machines come out at nightfall. Get the lines dug before then.
+ru Машины города выходят с наступлением ночи. Выройте линии до этого.
+
+> The north gate and the south gate, Father. Their stop-works are gone. I hear them run on, a beat too fast. They will break first.
+ru Северные и южные ворота, отче. Их стопоров больше нет. Я слышу, как они идут на такт быстрее. Они сломаются первыми.
+
+> Jakob marked the two weak gates (pinged). Your guns knock them down sooner than the others.
+ru Якоб отметил двое слабых ворот (отмечены). Ваши пушки разобьют их быстрее остальных.
+
+> On the wall by the great spring stood an old man in a master's coat. He was watching our guns.
+ru На стене у великой пружины стоял старик в мастерском сюртуке. Он смотрел на наши пушки.
+
+> It is the Meister. He does not see us, Father. He is listening to the city.
+ru Это мастер. Он нас не видит, отче. Он слушает город.
+
+> I asked to come, Father. I know the city's ways in. Let me show them, and then do with me what Rome asks.
+ru Я сам просил взять меня, отче. Я знаю ходы в город. Позвольте мне их показать, а потом поступите со мной, как велит Рим.
+
+> Stand by me and say what you see. That is all Rome asks of you today.
+ru Стойте рядом со мной и говорите, что видите. Это всё, чего Рим просит от вас сегодня.
+
+> The valley is here, Father. We fought that city the day it was founded. We will fight it now.
+ru Долина здесь, отче. Мы сражались с этим городом в день его основания. Будем сражаться и теперь.
+
+> A few of the valley came, Father. The rest gave their word to the city once, and keep it.
+ru Пришли немногие из долины, отче. Остальные однажды дали городу слово и держат его.
+
+> A few machines come out of the north gate at the diggers.
+ru Из северных ворот на землекопов выходят несколько машин.
+
+> Muskets forward! Cover the diggers!
+ru Мушкеты вперёд! Прикройте землекопов!
+
+> Machines out of the south gate.
+ru Машины из южных ворот.
+
+> Machines out of the west gate at the diggers.
+ru Машины из западных ворот идут на землекопов.
+
+> Brass owls over the camp: the city sees everything you do. Muskets at them.
+ru Латунные совы над лагерем: город видит всё, что вы делаете. Мушкеты по ним.
+
+> Father, the Armoury. Prepared charges, the powder bagged ready, and the gunner's quadrant. My guns will fire faster and farther.
+ru Отче, Арсенал. Готовые заряды, порох в готовых мешочках, и квадрант канонира. Мои пушки будут бить быстрее и дальше.
+
+> The lines are dug. Set the guns behind the earthworks: at nightfall the city comes out.
+ru Линии вырыты. Поставьте пушки за укрепления: с наступлением ночи город выйдет.
+
+> A convoy comes up the valley road with the army's pay: gold every half minute. The camp's Barracks trains Musketeers, its Foundry guns.
+ru По дороге долины поднимается обоз с жалованьем армии: золото каждые полминуты. Казармы лагеря обучают Мушкетёров, его Литейня льёт пушки.
+
+> THE BAND: the camp has a drum, a fife and the pipes. Stand the three together just behind the line: they are a BAND, and every soldier in their rings fights better. Keep them out of the fighting: they carry no weapon.
+ru ОРКЕСТР: в лагере есть барабан, флейта и волынка. Поставьте всех троих вместе прямо за строем: это ОРКЕСТР, и каждый солдат в их кругах сражается лучше. Держите их подальше от боя: они безоружны.
+
+> These pipes played for Lord Fairleigh at the farm in Virginia. They will play under this wall.
+ru Эти волынки играли для лорда Фэрли на ферме в Виргинии. Они сыграют и под этой стеной.
+
+> The fifer is Ned Hollins, the youngest of the Hollins boys of Virginia. He was a child at the farm. He grew up with the army.
+ru Флейтист Нед Холлинс, младший из братьев Холлинс из Виргинии. На ферме он был ребёнком. Вырос он в армии.
+
+> The fifer is an orphan of the burnt farm in Virginia. He grew up with the army and its fife.
+ru Флейтист: сирота со сгоревшей фермы в Виргинии. Он вырос в армии со своей флейтой.
+
+> The machines are at the earthworks. Play a band SOLO now: on each musician's card, SOLO. The drum quickens, the fife loads faster, the pipes put weight behind the bayonet.
+ru Машины у укреплений. Сыграйте СОЛО оркестра сейчас: на карточке каждого музыканта есть СОЛО. Барабан ускоряет шаг, флейта ускоряет перезарядку, волынка придаёт силы штыку.
+
+> Pipes up, lads! Give them the bayonet!
+ru Волынки, ребята! Дайте им штыка!
+
+> The heaviest sortie of the night. Every solo now.
+ru Самая тяжёлая вылазка за ночь. Все соло сейчас.
+
+> At the head of the great sortie: a serpent of brass gears as long as a wagon. Round shot and shells break gears off its tail: every gear lost makes it shorter and weaker.
+ru Во главе большой вылазки: змей из латунных шестерён длиной с повозку. Ядра и бомбы отбивают шестерни от его хвоста: каждая потерянная шестерня делает его короче и слабее.
+
+> Hollweg had found its drawing in his own tower, three years before, in a hand he did not know. Now the city had built it.
+ru Холльвег нашёл его чертёж в собственной башне три года назад, написанный незнакомой рукой. Теперь город его построил.
+
+> The Heavy Works sends out a BRASS SERPENT at the head of the sortie. It is yours: GROW it with gears from the Heavy Works.
+ru Тяжёлая мастерская выпускает во главе вылазки ЛАТУННОГО ЗМЕЯ. Он ваш: РАСТИТЕ его шестернями из Тяжёлой мастерской.
+
+> The guns have their prepared charges.
+ru Готовые заряды у пушек есть.
+
+> Night. The city comes out of its gates. THE SORTIES: beat each one back at the batteries.
+ru Ночь. Город выходит из ворот. ВЫЛАЗКИ: отбейте каждую у батарей.
+
+> We heard them before we saw them: the ticking under the wall, then the gates.
+ru Мы услышали их раньше, чем увидели: тиканье под стеной, потом ворота.
+
+> Brass owls out of the dark, and machines with chains at the west gate.
+ru Латунные совы из темноты и машины с цепями у западных ворот.
+
+> Dawn. Clock Soldiers out of the north and the south gates.
+ru Рассвет. Заводные солдаты из северных и южных ворот.
+
+> The last sortie, the heaviest, out of the west gate: a Pendulum among them.
+ru Последняя вылазка, самая тяжёлая, из западных ворот: среди них Маятник.
+
+> Behind them, a bolt-thrower on its cog wheels. Its screw goes through one man into the next.
+ru За ними болтомёт на зубчатых колёсах. Его винт проходит сквозь одного человека в следующего.
+
+> I read the log again by the lantern. The west gate: its stop-work was taken out, as at Nuremberg. I marked it for the guns.
+ru Я снова читал журнал при фонаре. Западные ворота: их стопор вынут, как в Нюрнберге. Я отметил их для пушек.
+
+> The postern by our old quarter is still ours, Father. It opens for you, and not for them.
+ru Калитка у нашего старого квартала всё ещё наша, отче. Она открывается для вас, а не для них.
+
+> A gate is down. The way into the city is open.
+ru Ворота пали. Путь в город открыт.
+
+> I'm hit, Father. It is nothing. I'll walk back.
+ru Я ранен, отче. Пустяки. Дойду обратно сам.
+
+> Jakob has fallen.
+ru Якоб пал.
+
+> Jakob had followed me from Fürth across an ocean. I buried him on the plateau, facing the city.
+ru Якоб последовал за мной из Фюрта через океан. Я похоронил его на плато, лицом к городу.
+
+> The sorties are beaten back. The city shuts its gates.
+ru Вылазки отбиты. Город закрывает ворота.
+
+> The machines outside the wall stop waiting. They come at the camp: beat them back and the night is over.
+ru Машины за стеной больше не ждут. Они идут на лагерь: отбейте их, и ночь окончена.
+
+> Full day. The city calls its machines back behind the wall.
+ru Полный день. Город отзывает машины за стену.
+
+> THE MINE: bring at least two pioneers to the old mine's mouth in the north of the camp. They go down the old galleries, under the wall, to the great spring's tower.
+ru ПОДКОП: приведите не меньше двух сапёров к устью старой шахты на севере лагеря. Они спустятся по старым штольням под стеной к башне великой пружины.
+
+> The old adits, Father. I hear the spring down there, louder than up here. The galleries go right under its tower.
+ru Старые штольни, отче. Там, внизу, я слышу пружину громче, чем здесь. Штольни идут прямо под её башню.
+
+> I set the spring over the old shaft myself. The galleries run under it. Send your men down.
+ru Я сам поставил пружину над старым стволом. Штольни идут под ней. Посылайте людей вниз.
+
+> Jakob's log had the mine's plan, copied at Fürth from the guild's own papers. The galleries ran under the spring.
+ru В журнале Якоба был план шахты, переписанный в Фюрте из бумаг самой гильдии. Штольни шли под пружиной.
+
+> Your pioneers have all fallen. Three more come up from the baggage at the camp.
+ru Все ваши сапёры пали. Из обоза в лагерь подходят ещё трое.
+
+> The city will not wait for you: its machines come out at the camp. Send the pioneers down the old mine.
+ru Город не станет вас ждать: его машины идут на лагерь. Пошлите сапёров вниз, в старую шахту.
+
+> The pioneers are under the ground. Hold the mine's mouth until they reach the spring.
+ru Сапёры под землёй. Держите устье шахты, пока они не доберутся до пружины.
+
+> The city knows. Here they come. Hold the mouth!
+ru Город знает. Вот они. Держите устье!
+
+> The great spring's tower falls into the old shaft. Every machine in Concórdia runs down where it stands.
+ru Башня великой пружины рушится в старый ствол. Каждая машина Конкордии останавливается там, где стоит: завод кончился.
+
+> The ticking stopped. For the first time in seven years the city was quiet.
+ru Тиканье стихло. Впервые за семь лет город замолчал.
+
+> We did not go in. Rome's letter said to stop the city, and the city had stopped.
+ru Мы не вошли. Письмо Рима велело остановить город, и город остановился.
+
+> The pioneers come back up the gallery.
+ru Сапёры поднимаются из штольни.
+
+> Father, under us. Picks, and a spring. They are in the old galleries, coming to the camp.
+ru Отче, под нами. Кирки и пружина. Они в старых штольнях, идут к лагерю.
+
+> In the night the sentries heard digging under the camp. The galleries were the city's now.
+ru Ночью часовые услышали, как под лагерем роют. Теперь штольни принадлежали городу.
+
+> The city's machines are digging from the old galleries toward the siege park (pinged). They come up beside it with a mine: have men there when they come up.
+ru Машины города роют из старых штолен к осадному парку (отмечено). Они выйдут рядом с ним с миной: держите там людей к их выходу.
+
+> They come up beside the siege park!
+ru Они выходят рядом с осадным парком!
+
+> Another wave out of the gates.
+ru Ещё одна волна из ворот.
+
+> Out of every gate at once, with the bolt-throwers.
+ru Из всех ворот разом, с болтомётами.
+
+> Dusk. The city's machines go back behind the wall. The siege holds the road, and nothing more.
+ru Сумерки. Машины города уходят за стену. Осада держит дорогу, и не более того.
+
+> We held the road and they held the wall, and for a year nobody moved.
+ru Мы держали дорогу, а они стену, и целый год никто не двигался.
+
+> The siege park's magazine goes up. The column goes back down off the plateau.
+ru Пороховой склад осадного парка взлетает на воздух. Колонна спускается с плато.
+
+> A scratch. I have been hurt by worse things than a machine.
+ru Царапина. Меня ранили вещи и похуже машины.
+
+> You are the city: its works, its gates, its machines on the wall. The Crown digs its lines on the plateau. Break the siege: blow the siege park's magazine in the camp, or bring down the old priest, Father Ferrer.
+ru Вы город: его мастерские, его ворота, его машины на стене. Корона роет свои линии на плато. Снимите осаду: взорвите пороховой склад осадного парка в лагере или сразите старого священника, отца Феррера.
+
+> The arsenal's Heavy Works makes Spring Ballistas and the BRASS SERPENT; its Escapement teaches the Netters the Long Chain. The plates under the streets keep everything wound.
+ru Тяжёлая мастерская арсенала делает Пружинные баллисты и ЛАТУННОГО ЗМЕЯ; его Анкер учит Сетемётов Длинной цепи. Плиты под улицами держат всё заведённым.
+
+> More machines come out of the works: they are yours.
+ru Из мастерских выходят новые машины: они ваши.
+
+> Something moves in the old galleries under the wall, toward the great spring.
+ru Что-то движется в старых штольнях под стеной, к великой пружине.
+
+> The siege park's magazine goes up. The Crown's column goes back down off the plateau.
+ru Пороховой склад осадного парка взлетает на воздух. Колонна Короны спускается с плато.
+
+> The old priest falls before the wall.
+ru Старый священник падает перед стеной.
+
+> The great spring falls into the shaft. The city runs down.
+ru Великая пружина рушится в ствол. Завод города кончился.
+
+> Dusk. The siege still holds the road.
+ru Сумерки. Осада всё ещё держит дорогу.
+
+> I wrote to Rome that the city was crippled, not taken. Its works still turned, slowly, without their great spring.
+ru Я написал в Рим, что город искалечен, но не взят. Его мастерские всё ещё вращались, медленно, без великой пружины.
+
+> I wrote to Rome that the city stood whole behind its wall, and the Crown held only the road.
+ru Я написал в Рим, что город стоит невредимым за своей стеной, а Корона держит лишь дорогу.
+
+> Jakob walked the lines with me every night after. He said the city ticked like a sick man's heart.
+ru Якоб потом каждую ночь обходил со мной линии. Он говорил, что город тикает, как сердце больного.
+
+> I have Jakob's log on my desk. I have written his name at the end of it.
+ru Журнал Якоба лежит у меня на столе. Я вписал в его конце имя Якоба.
+
+> Hollweg stood on his wall to the end. He never looked away from his city.
+ru Холльвег стоял на своей стене до конца. Он так и не отвёл глаз от своего города.
+
+> Hollweg asked to see the lines at the end. He stood there a long time, and then asked me to hear his confession.
+ru Под конец Холльвег попросил показать ему линии. Он долго стоял там, а потом попросил меня выслушать его исповедь.
+
+> Ferrer's report came to Rome in the spring. I read it twice.
+ru Донесение Феррера пришло в Рим весной. Я прочёл его дважды.
+
+> The city of gears was crippled that year. When the next report came it was still turning, a little slower.
+ru В тот год город шестерён был искалечен. Когда пришло следующее донесение, он всё ещё вращался, чуть медленнее.
+
+> The city of gears stood whole behind its wall. We had let it have a year, and its works had not stopped turning once.
+ru Город шестерён стоял невредимым за своей стеной. Мы дали ему год, и его мастерские ни разу не остановились.
+
+> And all that year the swarm came down the rivers, while the army was in the south.
+ru И весь тот год рой спускался по рекам, пока армия была на юге.
+
+> The army went to both fires that year, the swarm first and then the city, and put out neither.
+ru В тот год армия пошла к обоим пожарам, сначала к рою, потом к городу, и не потушила ни одного.
+
+> That is not how it went. The siege held. Hear it again from Ferrer.
+ru Всё было не так. Осада выстояла. Послушайте ещё раз от Феррера.
+
+> The siege lines before Concórdia, 2780.
+ru Осадные линии перед Конкордией, 2780.
+
+> The sortie at dawn.
+ru Вылазка на рассвете.
+
+> On the walls of Concórdia.
+ru На стенах Конкордии.
+
+> The southern highlands, 2780. You are the army's southern column before Concórdia: Father Ferrer, Jakob, General Ruggieri's siege train, Musketeers and Guardsmen, Cuirassiers and the pioneers who dig.
+ru Южное нагорье, 2780. Вы южная колонна армии перед Конкордией: отец Феррер, Якоб, осадный обоз генерала Руджери, Мушкетёры и Гвардейцы, Кирасиры и сапёры, что роют.
+
+> Dig the siege lines before the three gates, beat back the city's sorties, and keep the siege park's magazine standing.
+ru Выройте осадные линии перед тремя воротами, отбейте вылазки города и сохраните пороховой склад осадного парка.
+
+> If the city was fought first, its wall is unfinished: the old mine runs under it. If it waited a year, hold the road against everything it has.
+ru Если с городом сразились первым, его стена не достроена: под ней проходит старая шахта. Если он ждал год, удержите дорогу против всего, что у него есть.
+
+> The southern highlands, 2780. You are Concórdia: its wall, its arsenal in the old Nuremberg quarter, its machines and the great spring on the mine hill.
+ru Южное нагорье, 2780. Вы Конкордия: её стена, её арсенал в старом нюрнбергском квартале, её машины и великая пружина на горе с шахтой.
+
+> Break the siege: blow the siege park's magazine in the Crown's camp, or bring down Father Ferrer, before the Crown's work is done.
+ru Снимите осаду: взорвите пороховой склад осадного парка в лагере Короны или сразите отца Феррера, пока Корона не закончила своё дело.
+
+> The siege of Concórdia, 2780.
+ru Осада Конкордии, 2780.
+
+> The army holds the road, but the city stands whole behind its wall.
+ru Армия держит дорогу, но город стоит невредимым за своей стеной.
+
+> Jakob is not with Father Ferrer.
+ru Якоба нет с отцом Феррером.
+
+> The siege of Concórdia was broken.
+ru Осада Конкордии снята.
+
+> NEW: PREPARED CHARGES. Research it at the camp's Armoury (it needs the Foundry): the powder comes in ready-made bags, and every Field Cannon and Mortar reloads a fifth faster. Against plates that must be hit again and again, it is the guns' science.
+ru НОВОЕ: ГОТОВЫЕ ЗАРЯДЫ. Исследуйте в Арсенале лагеря (нужна Литейня): порох приходит в готовых мешочках, и каждая Полевая пушка и Мортира перезаряжается на пятую часть быстрее. Против плит, по которым надо бить снова и снова, это наука пушкарей.
+
+> NEW: THE GUNNER'S QUADRANT. Research it at the Armoury after Prepared Charges: the guns are laid by the quadrant, and every Field Cannon and Mortar reaches a tile farther, from behind the earthworks to the gates.
+ru НОВОЕ: КВАДРАНТ КАНОНИРА. Исследуйте в Арсенале после Готовых зарядов: орудия наводятся по квадранту, и каждая Полевая пушка и Мортира бьёт на клетку дальше, из-за укреплений до самых ворот.
+
+> NEW: THE FIFER. Soldiers in his ring load a little faster; his FIFE SOLO makes them load much faster for a few seconds. The camp's Armoury trains more.
+ru НОВОЕ: ФЛЕЙТИСТ. Солдаты в его круге перезаряжаются чуть быстрее; его СОЛО ФЛЕЙТЫ на несколько секунд сильно ускоряет перезарядку. Арсенал лагеря обучает новых.
+
+> NEW: THE PIPER. Soldiers in his ring hit harder with the bayonet and the sword; his PIPES SOLO more for a few seconds. With a Drummer and a Fifer standing together they are a BAND: every ring stronger, every solo stronger. Play a SOLO when a sortie hits the earthworks.
+ru НОВОЕ: ВОЛЫНЩИК. Солдаты в его круге сильнее бьют штыком и саблей; его СОЛО ВОЛЫНКИ на несколько секунд ещё сильнее. Вместе с Барабанщиком и Флейтистом они ОРКЕСТР: каждый круг сильнее, каждое соло сильнее. Играйте СОЛО, когда вылазка ударяет в укрепления.
+
+> NEW: THE SPRING BALLISTA. Made at the arsenal's Heavy Works: a bolt thrower on cog wheels whose screw goes through its target into the men behind. Hard on guns and earthworks; it cannot shoot what is close or in the air.
+ru НОВОЕ: ПРУЖИННАЯ БАЛЛИСТА. Делается в Тяжёлой мастерской арсенала: болтомёт на зубчатых колёсах, чей винт проходит сквозь цель в стоящих за ней. Опасна для пушек и укреплений; не может стрелять по близким и воздушным целям.
+
+> NEW: LONG CHAIN. Research it at the arsenal's Escapement: every Netter throws its net much farther, from behind the Clock Soldiers onto the gunners.
+ru НОВОЕ: ДЛИННАЯ ЦЕПЬ. Исследуйте в Анкере арсенала: каждый Сетемёт бросает сеть гораздо дальше, из-за Заводных солдат прямо на канониров.
+
+> NEW: THE BRASS SERPENT. Made at the arsenal's Heavy Works: a serpent of linked gears with a biting head. Few gears make it fast and light; the Heavy Works builds more gears, and GROW sends one out to it: longer, tougher and slower. Damage breaks gears off its tail. LINK two Serpents and they are a HYDRA.
+ru НОВОЕ: ЛАТУННЫЙ ЗМЕЙ. Делается в Тяжёлой мастерской арсенала: змей из сцепленных шестерён с кусачей головой. С малым числом шестерён он быстрый и лёгкий; Тяжёлая мастерская делает новые шестерни, а РАСТИ отправляет к нему одну: он длиннее, крепче и медленнее. Урон отбивает шестерни от его хвоста. СЦЕПИТЕ двух Змеев, и получится ГИДРА.
+
+> Ned Hollins
+ru Нед Холлинс
+
+> The fifer
+ru Флейтист
+
+> Sergeant Angus Ross, Lord Fairleigh's old piper, from Virginia to the highlands of Brazil.
+ru Сержант Ангус Росс, старый волынщик лорда Фэрли, из Виргинии на нагорья Бразилии.
+
+> Ned Hollins, the youngest of the Hollins boys of Virginia, the army's fifer now.
+ru Нед Холлинс, младший из братьев Холлинс из Виргинии, теперь флейтист армии.
+
+> An orphan of the burnt farm in Virginia, who grew up with the army and its fife.
+ru Сирота со сгоревшей фермы в Виргинии, выросший в армии со своей флейтой.
+
+> Father Ferrer, old now, sent by Rome to the siege of Concórdia as its witness.
+ru Отец Феррер, теперь старый, посланный Римом к осаде Конкордии как свидетель.
+
+> Jakob, Hollweg's old journeyman: he hears the city's ticking.
+ru Якоб, старый подмастерье Холльвега: он слышит тиканье города.
+
+> A pioneer of the siege train: he digs the earthworks and the mines.
+ru Сапёр осадного обоза: он роет укрепления и подкопы.
+
+> Meister Hollweg, with the Crown's column: a prisoner who asked to come.
+ru Мастер Холльвег при колонне Короны: пленник, который сам просил взять его.
+
+> Meister Hollweg on the wall of his city, by the great spring.
+ru Мастер Холльвег на стене своего города, у великой пружины.
+
+> Ferrer blew the great spring from under its own hill. The city limps now. It does not stop.
+ru Феррер взорвал великую пружину из-под её же холма. Город теперь хромает. Но не останавливается.
+
+> Ferrer held the road a whole year before that wall. The city stood whole behind it, and grew.
+ru Феррер целый год держал дорогу перед той стеной. Город за ней стоял невредимым и рос.
+
+> Concórdia, the siege. The great spring's tower blown from the old mine. The city crippled, not taken.
+ru Конкордия, осада. Башня великой пружины взорвана из старой шахты. Город искалечен, но не взят.
+
+> Concórdia, the siege. The great sortie held. The road is ours, the city still its own.
+ru Конкордия, осада. Великая вылазка отбита. Дорога наша, а город по-прежнему сам по себе.
+
+> They brought the Crown's guns up the plateau. I stood on the wall by the spring and listened. The city did not tick any faster. It was not afraid.
+ru Они подняли пушки Короны на плато. Я стоял на стене у пружины и слушал. Город не затикал быстрее. Он не боялся.
+
+> I went up with Father Ferrer to the siege of my own city. I showed them the old shaft. Then I asked him to hear my confession.
+ru Я пошёл с отцом Феррером на осаду собственного города. Я показал им старую шахту. Потом попросил его выслушать мою исповедь.
+
+> The city broke the siege's batteries: not how it went.
+ru Город разбил осадные батареи: всё было не так.

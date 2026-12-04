@@ -31,6 +31,7 @@ static func title_font() -> Font:
 	if _title == null:
 		var base: FontFile = load("res://assets/fonts/Cinzel.ttf")
 		_with_symbols(base)
+		_with_cyrillic(base)
 		_with_cjk(base, false)
 		var v := FontVariation.new()
 		v.base_font = base
@@ -48,6 +49,19 @@ static func _with_symbols(f: Font) -> void:
 	if sym != null and not f.fallbacks.has(sym):
 		var fb := f.fallbacks.duplicate()
 		fb.append(sym)
+		f.fallbacks = fb
+
+
+## Cyrillic (Russian) behind the title font: Cinzel has none, Alegreya Sans (body, bold) has its own. Cormorant SC Bold
+## cut down to the Cyrillic block (assets/fonts/CyrillicTitle-Bold.ttf, tools/make_cyrillic_font.py; lang-ru).
+static func _with_cyrillic(f: Font) -> void:
+	var path := "res://assets/fonts/CyrillicTitle-Bold.ttf"
+	if f == null or not ResourceLoader.exists(path):
+		return
+	var cyr: Font = load(path)
+	if cyr != null and not f.fallbacks.has(cyr):
+		var fb := f.fallbacks.duplicate()
+		fb.append(cyr)
 		f.fallbacks = fb
 
 

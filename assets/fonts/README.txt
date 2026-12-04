@@ -8,3 +8,7 @@ CJKFallback-Regular.otf / CJKFallback-Bold.otf (more-languages, 0.38.350): Noto 
 SIL Open Font License 1.1 (OFL.txt; Reserved Font Name "Source"), from the fonts-noto-cjk package; the fallback for
 Chinese (later Japanese and Korean) on every game font, cut down to the characters the translations use by
 tools/make_cjk_font.py (rerun it after the translations change, else new characters show as boxes).
+CyrillicTitle-Bold.ttf (lang-ru): Cormorant SC Bold (c) the Cormorant Project Authors, SIL Open Font License 1.1
+(OFL-Cormorant.txt), from github.com/google/fonts (ofl/cormorantsc); the Cyrillic fallback behind the title font Cinzel
+(which has no Cyrillic), cut down to U+0400-04FF and the numero sign by tools/make_cyrillic_font.py. Alegreya Sans has
+Cyrillic of its own.

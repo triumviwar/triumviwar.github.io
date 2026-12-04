@@ -1,0 +1,136 @@
+# Russian for tools/i18n/33_marching_band.txt (see docs/more_languages.md)
+
+> MARCHING BAND (experiment)
+ru ВОЕННЫЙ ОРКЕСТР (эксперимент)
+
+> Marching Band
+ru Военный оркестр
+
+> The bandmaster, unarmed, and the musicians you add to him (a drummer, a piper, a fifer). Every instrument plays a small buff to your soldiers within 5 tiles; its SOLO gives the full buff for a few seconds. One band per player. Fragile: kill it and the music stops.
+ru Капельмейстер, безоружный, и музыканты, которых вы к нему добавляете (барабанщик, волынщик, флейтист). Каждый инструмент даёт небольшое усиление вашим солдатам в пределах 5 клеток; его СОЛО на несколько секунд даёт полное усиление. Один оркестр на игрока. Хрупкий: убейте его, и музыка смолкнет.
+
+> Marching Band (experiment): drums (speed), pipes (melee damage) and fife (reload). Each instrument plays a small buff within 5 tiles; its SOLO a big one for 8 s. One per player; unarmed and fragile.
+ru Военный оркестр (эксперимент): барабаны (скорость), волынки (урон в ближнем бою) и флейта (перезарядка). Каждый инструмент даёт небольшое усиление в пределах 5 клеток; его СОЛО даёт большое на 8 с. Один на игрока; безоружен и хрупок.
+
+> Drummer
+ru Барабанщик
+
+> Piper
+ru Волынщик
+
+> Fifer
+ru Флейтист
+
+> drummer
+ru барабанщик
+
+> piper
+ru волынщик
+
+> fifer
+ru флейтист
+
+> Drums
+ru Барабаны
+
+> Pipes
+ru Волынки
+
+> Fife
+ru Флейта
+
+> drums
+ru барабаны
+
+> pipes
+ru волынки
+
+> fife
+ru флейта
+
+> movement speed
+ru скорость движения
+
+> melee damage
+ru урон в ближнем бою
+
+> reload speed
+ru скорость перезарядки
+
+> Add a drummer
+ru Добавить барабанщика
+
+> Add a piper
+ru Добавить волынщика
+
+> Add a fifer
+ru Добавить флейтиста
+
+> Drum solo
+ru Соло барабанов
+
+> Pipe solo
+ru Соло волынок
+
+> Fife solo
+ru Соло флейты
+
+> ADD DRUMMER
+ru + БАРАБАНЩИК
+
+> ADD PIPER
+ru + ВОЛЫНЩИК
+
+> ADD FIFER
+ru + ФЛЕЙТИСТ
+
+> DRUMS SOLO
+ru СОЛО БАРАБАНОВ
+
+> PIPES SOLO
+ru СОЛО ВОЛЫНОК
+
+> FIFE SOLO
+ru СОЛО ФЛЕЙТЫ
+
+> + %s
+ru + %s
+
+> The band already has a %s.
+ru В оркестре уже есть: %s.
+
+> The band is taking on a musician already.
+ru Оркестр уже принимает музыканта.
+
+> No %s in the band yet.
+ru В оркестре пока нет: %s.
+
+> The band is already playing a solo.
+ru Оркестр уже играет соло.
+
+> The %s can solo again in %d s.
+ru %s снова сможет играть соло через %d с.
+
+> The marching band is an experiment: switch it on in Settings.
+ru Военный оркестр: это эксперимент, включите его в настройках.
+
+> Only one Marching Band per player.
+ru Только один военный оркестр на игрока.
+
+> The bandmaster alone: ADD a drummer, a piper or a fifer.
+ru Капельмейстер один: ДОБАВЬТЕ барабанщика, волынщика или флейтиста.
+
+> Plays: %s · %d tiles
+ru Играет: %s · %d клеток
+
+> %s SOLO: %d s
+ru СОЛО (%s): %d с
+
+> a %s joins in %d s
+ru %s присоединится через %d с
+
+> Takes on a %s (%d s): the band plays the %s from then on. As a secondary it gives %s +%d%% to your soldiers within %d tiles of the band; its SOLO gives +%d%% for %d s (then %d s before the next). The band gets %d more health.
+ru Принимает музыканта (%s, %d с): с этого момента оркестр играет на инструменте «%s». Как второстепенный он даёт «%s» +%d%% вашим солдатам в пределах %d клеток от оркестра; его СОЛО даёт +%d%% на %d с (затем %d с до следующего). Оркестр получает ещё %d здоровья.
+
+> The %s leads for %d s: %s +%d%% to your soldiers within %d tiles of the band (the other instruments keep playing as secondaries). Then %d s before it can solo again; one solo at a time.
+ru %s ведёт %d с: %s +%d%% вашим солдатам в пределах %d клеток от оркестра (остальные инструменты продолжают играть как второстепенные). Затем %d с до следующего соло; только одно соло за раз.

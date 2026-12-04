@@ -1,0 +1,268 @@
+# Russian for tools/i18n/22_brood_fixes_2.txt (see docs/more_languages.md)
+
+> Carries food from Rootmaws (and food piles) to the Brood Mother: the farther the trip, the more it pays. BUILD (B): it turns into a Rootmaw, a Mound Turtle or a father where you pick (the grub is used up). HARVEST: it wraps bodies and carries them to her as spoils.
+ru Носит пищу от Корнепастей (и груд пищи) к Матке: чем дальше рейс, тем больше приносит. СТРОИТЬ (B): превращается в Корнепасть, Курганную черепаху или самца там, где вы укажете (Личинка расходуется). СБОР: заворачивает тела и носит их Матке как падаль.
+
+> Carries food from Rootmaws and food piles to the Brood Mother (longer trips pay more). BUILD turns it into a Rootmaw, a Mound Turtle or a father.
+ru Носит пищу от Корнепастей и груд пищи к Матке (дальние рейсы приносят больше). СТРОИТЬ превращает её в Корнепасть, Курганную черепаху или самца.
+
+> The creatures a grub turns into: the Rootmaw, the Mound Turtle and the fathers. Pick one, then where it roots: a grub walks there, pays and morphs in its cocoon.
+ru Существа, в которых превращается Личинка: Корнепасть, Курганная черепаха и самцы. Выберите одно, затем место, где оно укоренится: Личинка идёт туда, платит и превращается в коконе.
+
+> Build
+ru Строить
+
+> Harvest
+ru Сбор
+
+> The grubs wrap every body nearby (friend or foe) in a cocoon and carry it to the Brood Mother as spoils. Bodies rot after 2 minutes.
+ru Личинки заворачивают в кокон каждое тело рядом (своё или чужое) и несут его Матке как падаль. Тела гниют через 2 минуты.
+
+> Sacrifice
+ru Жертва
+
+> The selected creatures (not grubs) walk to the Brood Mother and she devours them: spoils for each, and one egg at once if her clutch has room.
+ru Выбранные существа (не Личинки) идут к Матке, и она их пожирает: падаль за каждого и сразу одно яйцо, если в кладке есть место.
+
+> %d offered up: they go to the Brood Mother to be devoured (+%d spoils).
+ru Принесено в жертву: %d. Они идут к Матке на съедение (+%d падали).
+
+> No Brood Mother to offer them to.
+ru Некому принести их в жертву: нет Матки.
+
+> Carrying food worth %d to the Brood Mother.
+ru Несёт Матке пищу на %d.
+
+> Taking food at the Rootmaw's flank: takes half damage.
+ru Берёт пищу у бока Корнепасти: получает половину урона.
+
+> Workers %d · Army %d · In production %d.\nEvery unit takes supply. The Brood Mother gives %d and each ROOTED Mound Turtle %d more, up to %d.
+ru Рабочие %d · Армия %d · В производстве %d.\nКаждый юнит занимает снабжение. Матка даёт %d, каждая УКОРЕНЁННАЯ Курганная черепаха ещё %d, максимум %d.
+
+> Pays for everything. Grubs carry food from the Rootmaws (and food piles) to the Brood Mother: longer trips pay more.
+ru Оплачивает всё. Личинки носят пищу от Корнепастей (и груд пищи) к Матке: дальние рейсы приносят больше.
+
+> Grubs on HARVEST carry bodies to the Brood Mother, and she devours the creatures offered up (SACRIFICE). Pays for the big creatures and her growing.
+ru Личинки на СБОРЕ носят тела Матке, и она пожирает существ, принесённых в ЖЕРТВУ. Оплачивает больших существ и её рост.
+
+> Your Brood Mother is under attack!
+ru Ваша Матка под атакой!
+
+> Your rooted creatures are under attack!
+ru Ваши укоренённые существа под атакой!
+
+> STOP GROWING
+ru ОСТАНОВИТЬ РОСТ
+
+> Stop growing
+ru Остановить рост
+
+> Stop her growing: all of its price is paid back.
+ru Остановить её рост: вся цена возвращается.
+
+> Growing stopped: paid back.
+ru Рост остановлен: возвращено.
+
+> GROWING · STAGE %d
+ru РОСТ · СТАДИЯ %d
+
+> MORPHING
+ru ПРЕВРАЩЕНИЕ
+
+> MORPHING %ds
+ru ПРЕВРАЩЕНИЕ %dс
+
+> ROOTING
+ru УКОРЕНЕНИЕ
+
+> UPROOTING
+ru СНЯТИЕ С КОРНЕЙ
+
+> FERTILISING
+ru ОПЛОДОТВОРЕНИЕ
+
+> HATCHING
+ru ВЫЛУПЛЕНИЕ
+
+> WAITING FOR THE FATHER
+ru ЖДЁТ САМЦА
+
+> WAITING FOR THE FATHER %ds
+ru ЖДЁТ САМЦА %dс
+
+> FERTILISED %ds
+ru ОПЛОДОТВОРЕНО %dс
+
+> Egg: %s
+ru Яйцо: %s
+
+> It hatches in %d s%s.
+ru Вылупится через %d с%s.
+
+> It hatches in %d s (fertilised by the father).
+ru Вылупится через %d с (оплодотворено самцом).
+
+> It hatches in %d s.
+ru Вылупится через %d с.
+
+> Right-click (or RALLY) sets where the hatchling goes.
+ru Правый щелчок (или ТОЧКА СБОРА) задаёт, куда пойдёт вылупившийся.
+
+> Not fertilised yet: the %s must breathe on it (rooted within %d tiles of the Mother). In %d s it hatches as a grub (the difference paid back).
+ru Ещё не оплодотворено: «%s» должен дохнуть на него (укоренившись в радиусе %d кл. от Матки). Через %d с из него вылупится Личинка (разница возвращается).
+
+> A grub is turning into a %s: it comes out rooted in %d s.
+ru Личинка превращается в «%s»: выйдет укоренённым через %d с.
+
+> Turn a grub into a %s
+ru Превратить Личинку в «%s»
+
+> Pick where it roots: a grub walks there, pays and morphs in its cocoon (%d s), then it is rooted.
+ru Выберите, где укоренить: Личинка идёт туда, платит и превращается в коконе (%d с), затем укоренена.
+
+> Pick where it roots: a grub walks there and turns into it.
+ru Выберите, где укоренить: Личинка идёт туда и превращается.
+
+> Pick where it roots.
+ru Выберите, где укоренить.
+
+> No grub selected.
+ru Личинка не выбрана.
+
+> None of them can root now.
+ru Никто из них сейчас не может укорениться.
+
+> Pull up the roots and walk: a unit again (its footprint freed). A Rootmaw spills its food as a pile on the ground (grubs still collect it; it rots slowly) and walks off thin and quick.
+ru Вытащить корни и пойти: снова юнит (место освобождается). Корнепасть вываливает свою пищу грудой на землю (Личинки всё равно собирают её; она медленно гниёт) и уходит худой и быстрой.
+
+> Uproot the Rootmaw full: it walks at half speed carrying its food and keeps it when it roots again. Killed while hauling, all of it bursts out as a pile.
+ru Снять Корнепасть сытой: она идёт вдвое медленнее, неся свою пищу, и сохраняет её, когда снова укоренится. Если её убьют в пути, вся пища вываливается грудой.
+
+> Rally point
+ru Точка сбора
+
+> Tap where the hatchlings go.
+ru Укажите, куда идут вылупившиеся.
+
+> Her laying
+ru Её кладка
+
+> Grow (stage %d)
+ru Расти (стадия %d)
+
+> Unlocks the second father, when one exists: nothing yet.
+ru Открывает второго самца, когда он появится: пока ничего.
+
+> Unlocks the third father, when one exists: nothing yet.
+ru Открывает третьего самца, когда он появится: пока ничего.
+
+> She grows bigger: up to %d eggs, laying %d%% faster (stage x%.1f), but a bigger, slower target with a wider swamp. Rooted only; %d s, and she lays at half speed meanwhile (uprooting stops it and pays it back). %s
+ru Она становится больше: яиц до %d, кладка на %d%% быстрее (стадия x%.1f), но и цель крупнее и медленнее, с более широким болотом. Только укоренённой; %d с, всё это время она откладывает вдвое медленнее (если сняться с корней, рост останавливается и цена возвращается). %s
+
+> %s. Three things make the Brood Mother lay faster, and they add up: her growth STAGE; every FATHER near her (as in some real lizards, the males' presence speeds the female's eggs: +%d%% each); every Mound Turtle rooted on NEW GROUND, %d tiles or more from her and from the other counted ones (their chimneys pump scent into the swamp water: she tastes new territory and lays more: +%d%% each, up to %d). Turtles at home give supply and swamp only.
+ru %s. Кладку Матки ускоряют три вещи, и они складываются: СТАДИЯ её роста; каждый САМЕЦ рядом с ней (как у некоторых настоящих ящериц, присутствие самцов ускоряет яйца самки: +%d%% за каждого); каждая Курганная черепаха, укоренённая на НОВОЙ ЗЕМЛЕ, не ближе %d кл. от Матки и от других засчитанных (их трубы гонят запах в болотную воду: Матка чует новую территорию и откладывает больше: +%d%% за каждую, не больше %d). Черепахи дома дают только снабжение и болото.
+
+> stage %d
+ru стадия %d
+
+> %s near
+ru %s рядом
+
+> %d fathers
+ru Самцов: %d
+
+> 1 expansion
+ru 1 новая база
+
+> %d expansions
+ru Новых баз: %d
+
+> Laying +%d%%: %s
+ru Кладка +%d%%: %s
+
+> Laying: no lever yet
+ru Кладка: ускорений пока нет
+
+> A grub turns into it now: pick it on a grub's card.
+ru Личинка превращается в это сразу: выберите на карточке Личинки.
+
+> %d eggs
+ru Яиц: %d
+
+> too far from the Mother
+ru слишком далеко от Матки
+
+> dry
+ru сухо
+
+> FATHER RANGE
+ru ОХВАТ САМЦА
+
+> IN RANGE
+ru В ОХВАТЕ
+
+> OUT OF RANGE
+ru ВНЕ ОХВАТА
+
+> ROOT HERE
+ru УКОРЕНИТЬ ЗДЕСЬ
+
+> Off the map.
+ru За пределами карты.
+
+> A cliff is in the way.
+ru Мешает утёс.
+
+> Blocked: trees, rocks or water.
+ru Занято: деревья, камни или вода.
+
+> Blocked: a building or a rooted creature is in the way.
+ru Занято: мешает здание или укоренённое существо.
+
+> Not on a ramp (only a Mound Turtle roots across one).
+ru Не на подъёме (поперёк подъёма укореняется только Курганная черепаха).
+
+> Uneven ground: it needs level ground.
+ru Неровная земля: нужна ровная.
+
+> Blocked: another creature roots there.
+ru Занято: там укореняется другое существо.
+
+> No swamp here: a Rootmaw roots only on your swamp (root a Mound Turtle to spread it).
+ru Здесь нет болота: Корнепасть укореняется только на вашем болоте (укорените Курганную черепаху, чтобы его расширить).
+
+> Too close to another Rootmaw's planned ground.
+ru Слишком близко к запланированной земле другой Корнепасти.
+
+> Out of range: he must nest within %d tiles of the Brood Mother.
+ru Вне охвата: он должен гнездиться в радиусе %d кл. от Матки.
+
+> The %s can't root there: %s
+ru «%s» не может укорениться здесь: %s
+
+> The %s can't get to that spot.
+ru «%s» не может туда добраться.
+
+> A grub can't turn into that.
+ru Личинка не может в это превратиться.
+
+> The grub can't turn into a %s: %s
+ru Личинка не может превратиться в «%s»: %s
+
+> The grub can't get to that spot.
+ru Личинка не может туда добраться.
+
+> A %s has grown from its cocoon, rooted.
+ru Из кокона вырос «%s», уже укоренённый.
+
+> OPTIMAL EXPANSION SPOT
+ru ЛУЧШЕЕ МЕСТО ДЛЯ БАЗЫ
+
+> EXPANSION SPOT
+ru МЕСТО ДЛЯ БАЗЫ
+
+> A Rootmaw's ground is spent: UPROOT it and root it on fresh ground, outside the old circles.
+ru Земля Корнепасти истощена: СНИМИТЕ её с корней и укорените на свежей земле, вне старых кругов.
+
+> A Rootmaw's ground is running low (%d%% left): plan fresh ground for it.
+ru Земля Корнепасти истощается (осталось %d%%): подготовьте ей свежую землю.

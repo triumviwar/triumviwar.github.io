@@ -1,0 +1,22 @@
+# Russian for tools/i18n/50_crown_ai.txt (see docs/more_languages.md)
+
+> %s follows its own %s build order: %s steps, then its milestones.
+ru %s следует своему порядку постройки (%s): шагов %s, затем свои вехи.
+
+> %s's build order: %s.
+ru %s: порядок постройки: %s.
+
+> %s's opening is over: its milestones and its doctrine take over.
+ru %s: начало пройдено. Дальше ведут вехи и доктрина.
+
+> %s puts up its next milestone: %s.
+ru %s ставит следующую веху: %s.
+
+> %s holds its wave back: the enemy army it knows is bigger.
+ru %s придерживает волну: известная ему армия врага больше.
+
+> %s holds its timing attack: its army (%s) is not clearly bigger than the %s it reckons the enemy has.
+ru %s придерживает тайминг-атаку: его армия (%s) не явно больше той, что, по его оценке, у врага (%s).
+
+> %s keeps training labourers (%s for %s halls) though its army is far behind the enemy's: more soldiers alone cannot catch up.
+ru %s продолжает обучать работников (%s при главных зданиях: %s), хотя его армия сильно отстаёт: одними солдатами не догнать.

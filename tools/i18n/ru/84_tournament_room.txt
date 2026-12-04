@@ -1,0 +1,277 @@
+# Russian for tools/i18n/84_tournament_room.txt (see docs/more_languages.md)
+
+> ENTRANTS
+ru УЧАСТНИКИ
+
+> open seat
+ru свободное место
+
+> Computers %d
+ru Компьютеры %d
+
+> Teams of people have joined: remove them first, or keep the type.
+ru Уже вошли команды людей: сначала удалите их или оставьте тип.
+
+> SETTING UP
+ru ПОДГОТОВКА
+
+> The organiser is setting the tournament up. You see the room as it is; your own name and faction you can change.
+ru Организатор готовит турнир. Вы видите комнату как есть; своё имя и фракцию можно менять.
+
+> Set the relay address on the ONLINE page first: until then nobody can join.
+ru Сначала укажите адрес ретранслятора на странице СЕТЕВАЯ ИГРА: до тех пор никто не сможет войти.
+
+> The seats: who plays, open seats waiting for players, computers, closed seats. Move them up and down (or drag them) to change the seeding.
+ru Места: кто играет, свободные места в ожидании игроков, компьютеры, закрытые места. Двигайте их вверх и вниз (или перетаскивайте), чтобы менять посев.
+
+> How the tournament is played: kind, type, format, series, factions, seeding, check-in, time limit. The bracket follows every change.
+ru Как проходит турнир: вид, тип, формат, серия, фракции, посев, регистрация, лимит времени. Сетка следует за каждым изменением.
+
+> The map pool and how each game's map is chosen.
+ru Пул карт и способ выбора карты на каждую игру.
+
+> The bracket as it will be drawn, redrawn on every change.
+ru Сетка в том виде, в каком будет составлена; перестраивается при каждом изменении.
+
+> The bracket as it will be drawn if you start now. Open seats show as 'open seat'; once every seat is filled it is exactly the bracket START draws.
+ru Сетка в том виде, в каком будет составлена, если начать сейчас. Свободные места показаны как «свободное место»; когда все места заняты, это ровно та сетка, которую составит НАЧАТЬ.
+
+> Swiss: round 1 is shown. Each later round pairs players with the same score, so it is drawn when the round before is over.
+ru Швейцарская система: показан раунд 1. Каждый следующий раунд сводит игроков с равным счётом, поэтому он составляется, когда закончится предыдущий.
+
+> The group stage is shown. The playoffs are drawn from the groups' tables when every group is over.
+ru Показан групповой этап. Плей-офф составляется по таблицам групп, когда все группы доиграют.
+
+> Random seeding: SHUFFLE (on ENTRANTS) draws again.
+ru Случайный посев: ПЕРЕМЕШАТЬ (на вкладке УЧАСТНИКИ) тянет жребий заново.
+
+> Drawn teams: the teams are drawn when you start; these are an example.
+ru Команды по жребию: команды составляются при старте; эти лишь для примера.
+
+> %d people
+ru Людей: %d
+
+> 1 person
+ru 1 человек
+
+> %d computers
+ru Компьютеров: %d
+
+> 1 computer
+ru 1 компьютер
+
+> %d open
+ru Свободно: %d
+
+> %d closed
+ru Закрыто: %d
+
+> %d seats
+ru Мест: %d
+
+> %d rounds
+ru Раундов: %d
+
+> %d matches
+ru Матчей: %d
+
+> SEATS
+ru МЕСТА
+
+> Make it %d seats.
+ru Сделать мест: %d.
+
+> No open seat: add a seat first.
+ru Нет свободного места: сначала добавьте место.
+
+> FILL WITH COMPUTERS
+ru ЗАПОЛНИТЬ КОМПЬЮТЕРАМИ
+
+> REMOVE THE COMPUTERS
+ru УБРАТЬ КОМПЬЮТЕРЫ
+
+> SHUFFLE
+ru ПЕРЕМЕШАТЬ
+
+> Open seats wait for players: they join from TOURNAMENTS > JOIN with the code %s.
+ru Свободные места ждут игроков: они входят через ТУРНИРЫ > ВОЙТИ В ТУРНИР с кодом %s.
+
+> Keep this page open (or the game running) while they join: your game is the tournament's desk.
+ru Держите эту страницу открытой (или игру запущенной), пока игроки входят: ваша игра служит столом турнира.
+
+> Type a person's name in an open seat, or put a computer there. A person plays on this device or by your side; you enter the results.
+ru Впишите имя человека в свободное место или поставьте туда компьютер. Человек играет на этом устройстве или рядом с вами; результаты вводите вы.
+
+> Put computers in the seats (FILL WITH COMPUTERS fills them all), then start and watch or play every game quickly.
+ru Поставьте компьютеры на места (ЗАПОЛНИТЬ КОМПЬЮТЕРАМИ заполнит все), затем запустите турнир и смотрите или быстро сыграйте каждую игру.
+
+> A person against a computer plays the game on their own device; the computers' own games are played by the organiser.
+ru Человек против компьютера играет на своём устройстве; игры компьютеров между собой проводит организатор.
+
+> Drawn teams: every seat is one player; the teams of %d are drawn when the tournament starts.
+ru Команды по жребию: каждое место это один игрок; команды (игроков в каждой: %d) составляются при старте турнира.
+
+> Seeding by hand: the first seat filled is seed 1. Use the arrows or drag a seat to move it.
+ru Ручной посев: первое занятое место это посев 1. Двигайте место стрелками или перетаскивайте.
+
+> Seeding by rating: the highest rating is seed 1. A computer's rating comes from its level; type a person's.
+ru Посев по рейтингу: высший рейтинг это посев 1. Рейтинг компьютера зависит от его уровня; рейтинг человека введите сами.
+
+> The seat's number. With seeding by hand the filled seats in order are the seeds (seed 1 the first). Drag the seat to move it.
+ru Номер места. При ручном посеве занятые места по порядку дают посев (посев 1 первое). Перетащите место, чтобы передвинуть его.
+
+> Closed
+ru Закрыто
+
+> Open: waiting for a player
+ru Свободно: ждём игрока
+
+> Open
+ru Свободно
+
+> A person's name (a team's name in a team tournament), then ADD or Enter.
+ru Имя человека (в командном турнире название команды), затем ДОБАВИТЬ или Enter.
+
+> Organiser
+ru Организатор
+
+> Organiser's team
+ru Команда организатора
+
+> The name shown in the bracket. Type and press Enter.
+ru Имя в сетке. Введите и нажмите Enter.
+
+> (you)
+ru (вы)
+
+> This entrant's rating for seeding by rating (the highest is seed 1).
+ru Рейтинг участника для посева по рейтингу (высший получает посев 1).
+
+> RATING
+ru РЕЙТИНГ
+
+> rating %d
+ru рейтинг %d
+
+> KICK
+ru ВЫГНАТЬ
+
+> This player's name. Type and press Enter.
+ru Имя игрока. Введите и нажмите Enter.
+
+> %d more to join: players type the team's name, %s, when they join.
+ru Ещё нужно игроков: %d; при входе они вводят название команды: %s.
+
+> %d more players needed.
+ru Нужно ещё игроков: %d.
+
+> The faction played (Random: a faction by the match's dice). In a team tournament, or with factions locked for the whole tournament, it is kept in every game.
+ru Фракция игрока (Случайная: фракцию решает жребий матча). В командном турнире или если фракции закреплены на весь турнир, она сохраняется во всех играх.
+
+> The computer's plan: how it plays (its build and strategy).
+ru План компьютера: как он играет (его развитие и стратегия).
+
+> The computer's level, Easy to Brutal.
+ru Уровень компьютера, от Лёгкого до Жестокого.
+
+> SWISS ROUNDS
+ru ШВЕЙЦАРСКИЕ РАУНДЫ
+
+> As many as it takes
+ru Сколько потребуется
+
+> 3 rounds
+ru 3 раунда
+
+> 4 rounds
+ru 4 раунда
+
+> 5 rounds
+ru 5 раундов
+
+> 6 rounds
+ru 6 раундов
+
+> 7 rounds
+ru 7 раундов
+
+> By hand (the seats' order)
+ru Вручную (по порядку мест)
+
+> By rating (highest first)
+ru По рейтингу (высший первым)
+
+> No map in the pool fits this tournament.
+ru Ни одна карта в пуле не подходит для этого турнира.
+
+> How many seats the tournament has. Open seats wait for players (online) or for you to fill them; a seat with someone in it is never taken away.
+ru Сколько мест в турнире. Свободные места ждут игроков (по сети) или пока вы их заполните; занятое место никогда не отнимается.
+
+> Put a computer player in the first open seat. Change its faction, plan and level in its seat.
+ru Поставить компьютерного игрока на первое свободное место. Его фракцию, план и уровень меняйте на его месте.
+
+> Put a computer player in this seat.
+ru Поставить компьютерного игрока на это место.
+
+> Close this seat: nobody can take it, and it is left out of the bracket.
+ru Закрыть это место: никто не сможет его занять, и оно не попадёт в сетку.
+
+> Open this seat again: a player can take it.
+ru Снова открыть это место: его сможет занять игрок.
+
+> Move up one seat (a better seed).
+ru На одно место выше (лучший посев).
+
+> Move down one seat (a worse seed).
+ru На одно место ниже (худший посев).
+
+> Take this player out of the tournament. The seat opens again.
+ru Убрать этого игрока из турнира. Место снова освободится.
+
+> Take this entrant out. The seat opens again.
+ru Убрать этого участника. Место снова освободится.
+
+> Open a new tournament's room at once: its seats, its rules, its maps and its bracket side by side. Change anything in place, add computers, then start it.
+ru Сразу открыть комнату нового турнира: места, правила, карты и сетка рядом. Меняйте что угодно на месте, добавляйте компьютеры, затем начинайте.
+
+> Put a computer player in every open seat (their factions and plans mixed). Change any of them in its seat.
+ru Поставить компьютерного игрока на каждое свободное место (фракции и планы вперемешку). Любого из них можно изменить на его месте.
+
+> Take every computer player out. Their seats open again.
+ru Убрать всех компьютерных игроков. Их места снова освободятся.
+
+> Put a team of computer players in the first open seat.
+ru Поставить команду компьютерных игроков на первое свободное место.
+
+> Draw the random seeding again: the bracket beside shows the new draw.
+ru Заново тянуть случайный посев: сетка рядом покажет новый жребий.
+
+> PLAY IT HERE
+ru ИГРАТЬ ЗДЕСЬ
+
+> Play this game on this device: the person against the computer. The result goes into the bracket by itself.
+ru Сыграть эту игру на этом устройстве: человек против компьютера. Результат сам попадёт в сетку.
+
+> The seats: who plays, open seats, computers, closed seats.
+ru Места: кто играет, свободные места, компьютеры, закрытые места.
+
+> How many rounds a Swiss tournament plays. 'As many as it takes' is enough rounds to halve the field down to one (4 for 16 players).
+ru Сколько раундов играет турнир по швейцарской системе. «Сколько потребуется» означает столько раундов, чтобы делить участников пополам до одного (4 для 16 игроков).
+
+> By hand: the seats' order is the seeding (the first filled seat is seed 1). Move a seat with its arrows, or drag it.
+ru Вручную: порядок мест и есть посев (первое занятое место это посев 1). Двигайте место стрелками или перетаскивайте.
+
+> By rating: the highest rating is seed 1. A computer's rating comes from its level (Easy 1000, Normal 1300, Hard 1600, Brutal 1900); type each person's in their seat (1500 until then).
+ru По рейтингу: высший рейтинг это посев 1. Рейтинг компьютера зависит от уровня (Лёгкий 1000, Средний 1300, Сложный 1600, Жестокий 1900); рейтинг каждого человека введите на его месте (до тех пор 1500).
+
+> A person against the computer: the game is played on this device and its result goes into the bracket by itself.
+ru Человек против компьютера: игра проходит на этом устройстве, и её результат сам попадает в сетку.
+
+> A person against the computer: that person plays it on their own device.
+ru Человек против компьютера: этот человек играет на своём устройстве.
+
+> %s hosts the room %s: you join it from here, in your own seat (wait until the host is in it).
+ru %s создаёт комнату %s: вы входите в неё отсюда, на своё место (дождитесь, пока создатель в ней появится).
+
+> No clear leader at the time limit: play the game again.
+ru Явного лидера по лимиту времени нет: сыграйте игру заново.

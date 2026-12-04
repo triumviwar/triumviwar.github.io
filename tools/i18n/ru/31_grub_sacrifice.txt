@@ -1,0 +1,22 @@
+# Russian for tools/i18n/31_grub_sacrifice.txt (see docs/more_languages.md)
+
+> %s. Four things make the Brood Mother lay faster, and they add up: her growth STAGE; every FATHER near her (as in some real lizards, the males' presence speeds the female's eggs: +%d%% each); every Mound Turtle rooted on NEW GROUND, %d tiles or more from her and from the other counted ones (their chimneys pump scent into the swamp water: she tastes new territory and lays more: +%d%% each, up to %d); and her VETERANCY: every harvest a grub brings her is 1 veterancy, +%d%% each, up to %d. Turtles at home give supply and swamp only.
+ru %s. Четыре вещи ускоряют кладку Матки, и они складываются: её СТАДИЯ роста; каждый САМЕЦ рядом с ней (как у некоторых настоящих ящериц, присутствие самцов ускоряет яйца самки: +%d%% за каждого); каждая Курганная черепаха, укоренённая на НОВОЙ ЗЕМЛЕ, в %d клетках или дальше от неё и от других учтённых (их трубы гонят запах в воду болота: она чует новую территорию и откладывает больше: +%d%% за каждую, до %d); и её ОПЫТ: каждый сбор, который приносит ей личинка, даёт 1 опыт, +%d%% за каждый, до %d. Черепахи дома дают только снабжение и болото.
+
+> veterancy %d
+ru опыт %d
+
+> VETERANCY %d · EGGS +%d%%
+ru ОПЫТ %d · ЯЙЦА +%d%%
+
+> Her veterancy
+ru Её опыт
+
+> Every harvest a grub delivers to the Brood Mother (a body of either side, wrapped on the field) gives her 1 veterancy: she lays %d%% faster for each, up to %d (+%d%%). She has %d. It adds to her other levers.
+ru Каждый сбор, который личинка доставляет Матке (тело любой стороны, обмотанное на поле), даёт ей 1 опыт: она откладывает на %d%% быстрее за каждый, до %d (+%d%%). У неё: %d. Это складывается с другими её рычагами.
+
+> Her laying is +%d%% from harvests.
+ru Её кладка: +%d%% от сборов.
+
+> The grubs wrap every body nearby (friend or foe) in a cocoon and carry it to the Brood Mother as spoils (4 for each point of its supply, 2 for each kill it made); each harvest makes her lay 1% faster (up to 50%). Bodies rot after 2 minutes.
+ru Личинки обматывают в кокон каждое тело поблизости (своё или чужое) и несут его Матке как падаль (4 за каждую единицу его снабжения, 2 за каждое его убийство); каждый сбор ускоряет её кладку на 1% (до 50%). Тела гниют через 2 минуты.

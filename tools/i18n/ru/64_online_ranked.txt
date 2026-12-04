@@ -1,0 +1,112 @@
+# Russian for tools/i18n/64_online_ranked.txt (see docs/more_languages.md)
+
+> RANKED
+ru РЕЙТИНГ
+
+> LEADERBOARD
+ru ТАБЛИЦА ЛИДЕРОВ
+
+> Signing in...
+ru Вход...
+
+> SEARCHING FOR AN OPPONENT
+ru ПОИСК ПРОТИВНИКА
+
+> MATCH FOUND
+ru МАТЧ НАЙДЕН
+
+> MATCH FOUND: starting the match server...
+ru МАТЧ НАЙДЕН: запуск сервера матча...
+
+> Connecting to the match server...
+ru Подключение к серверу матча...
+
+> FIND A MATCH
+ru НАЙТИ МАТЧ
+
+> LADDER ADDRESS
+ru АДРЕС РЕЙТИНГА
+
+> SIGN IN AGAIN
+ru ВОЙТИ СНОВА
+
+> EUROPE
+ru ЕВРОПА
+
+> N. AMERICA
+ru СЕВ. АМЕРИКА
+
+> S. AMERICA
+ru ЮЖ. АМЕРИКА
+
+> ASIA
+ru АЗИЯ
+
+> ALL
+ru ВСЕ
+
+> Ranked 1v1 on our servers: the match runs on a server, not on either player's device, so neither side can see through the fog or fake a result. Your rating moves with every match (the first 5 are placement matches).
+ru Рейтинговые 1 на 1 на наших серверах: матч идёт на сервере, а не на устройстве игрока, поэтому ни одна сторона не может видеть сквозь туман войны или подделать результат. Ваш рейтинг меняется после каждого матча (первые 5 калибровочные).
+
+> You play %s. A match is found for a rating close to yours; the wider the wait, the wider the search.
+ru Вы играете за %s. Матч ищется с рейтингом, близким к вашему; чем дольше ожидание, тем шире поиск.
+
+> PLACEMENT: %d matches left
+ru КАЛИБРОВКА, осталось матчей: %d
+
+> RATING %d
+ru РЕЙТИНГ %d
+
+> %d won, %d lost
+ru Побед: %d, поражений: %d
+
+> Against %s (%s, rating %d)
+ru Против %s (%s, рейтинг %d)
+
+> You: placement, %d matches left
+ru Вы: калибровка, осталось матчей: %d
+
+> You: #%s, rating %d
+ru Вы: #%s, рейтинг %d
+
+> Nobody has finished their placement matches yet.
+ru Никто ещё не завершил калибровочные матчи.
+
+> RANKED: waiting for the server's result...
+ru РЕЙТИНГ: ждём результат сервера...
+
+> RANKED: %s
+ru РЕЙТИНГ: %s
+
+> NO RESULT
+ru НЕТ РЕЗУЛЬТАТА
+
+> You are banned from ranked play %s: %s. To appeal: %s
+ru Вам закрыт доступ к рейтинговой игре %s: %s. Обжалование: %s
+
+> for good
+ru навсегда
+
+> until %s
+ru до %s
+
+> The match could not start: %s
+ru Матч не удалось начать: %s
+
+> Can't reach the ranked server.
+ru Рейтинговый сервер недоступен.
+
+> The ranked server said no (%d).
+ru Рейтинговый сервер отказал (%d).
+
+> Something went wrong.
+ru Что-то пошло не так.
+
+> Too many orders at once: some were dropped.
+ru Слишком много приказов сразу: часть отброшена.
+
+> This ranked match refused you: %s.
+ru Этот рейтинговый матч вам отказал: %s.
+
+> Player %d is in.
+ru Игрок %d вошёл.

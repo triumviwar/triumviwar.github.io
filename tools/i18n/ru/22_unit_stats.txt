@@ -1,0 +1,442 @@
+# Russian for tools/i18n/22_unit_stats.txt (see docs/more_languages.md)
+
+> Melee attack
+ru Ближняя атака
+
+> Ranged attack
+ru Дальняя атака
+
+> Area attack
+ru Атака по площади
+
+> Attack speed
+ru Скорость атаки
+
+> Damage a second
+ru Урон в секунду
+
+> Range
+ru Дальность
+
+> Hits flyers
+ru Бьёт летунов
+
+> Sight
+ru Обзор
+
+> Cannot attack now
+ru Сейчас не может атаковать
+
+> Cannot attack
+ru Не может атаковать
+
+> Health
+ru Здоровье
+
+> Speed
+ru Скорость
+
+> Supply
+ru Снабжение
+
+> Bonus vs armoured
+ru Бонус против бронированных
+
+> Bonus vs buildings
+ru Бонус против зданий
+
+> Bonus vs light
+ru Бонус против лёгких
+
+> Bonus vs flyers
+ru Бонус против летунов
+
+> Bonus damage
+ru Бонусный урон
+
+> Special attacks and abilities
+ru Особые атаки и способности
+
+> air
+ru воздух
+
+> buildings
+ru здания
+
+> %d damage a screw · every %.1f s · %.1f a second
+ru %d урона за винт · каждые %.1f с · %.1f в секунду
+
+> Big screws at ground and air alike. SMALL gear: quick light screws; BIG gear: slow heavy ones, better against armour.
+ru Большие винты по наземным и воздушным целям. МАЛАЯ шестерня: быстрые лёгкие винты; БОЛЬШАЯ: медленные тяжёлые, лучше против брони.
+
+> %.1f tiles
+ru %.1f кл.
+
+> It can hit flyers.
+ru Может бить летунов.
+
+> %d tiles
+ru %d кл.
+
+> How far it sees.
+ru Как далеко видит.
+
+> %s: reload x%.2f
+ru %s: перезарядка x%.2f
+
+> a Dragoon on foot: reload x%.1f
+ru Драгун пешком: перезарядка x%.1f
+
+> Prepared Charges: reload x%.1f
+ru Готовые заряды: перезарядка x%.1f
+
+> OVERLOADED: reload x%.2f
+ru ПЕРЕГРУЗКА: перезарядка x%.2f
+
+> SHIELD FORWARD: reload x%.2f
+ru ЩИТ ВПЕРЁД: перезарядка x%.2f
+
+> veterancy +%d%% (%d kills)
+ru опыт +%d%% (убийств: %d)
+
+> wound %d%%: x%.2f
+ru завод %d%%: x%.2f
+
+> OVERLOADED x%.1f
+ru ПЕРЕГРУЗКА x%.1f
+
+> OVERCHARGED x%.2f
+ru СВЕРХЗАРЯД x%.2f
+
+> %s damage a hit
+ru %s урона за удар
+
+> trained: %s
+ru с выучкой: %s
+
+> Now: %s.
+ru Сейчас: %s.
+
+> Hits: %s.
+ru Бьёт: %s.
+
+> ROOTED
+ru УКОРЕНЁН
+
+> When it fights: %s damage a hit, every %.1f s (%.1f a second), %.1f tiles.
+ru В бою: %s урона за удар, каждые %.1f с (%.1f в секунду), %.1f кл.
+
+> Aim %.2f s + blow %.2f s + reload %.2f s: %.2f attacks a second.
+ru Прицел %.2f с + удар %.2f с + перезарядка %.2f с: атак в секунду %.2f.
+
+> One attack every %.1f s
+ru Одна атака каждые %.1f с
+
+> trained: %.1f s
+ru с выучкой: %.1f с
+
+> DPS %s
+ru ДПС %s
+
+> %.1f damage a second
+ru %.1f урона в секунду
+
+> Damage a hit / time between attacks, on one target with no armour (armour takes its value off every hit).
+ru Урон за удар / время между атаками, по одной цели без брони (броня снимает своё значение с каждого удара).
+
+> Every enemy in its blow takes this.
+ru Это получает каждый враг под ударом.
+
+> Nothing closer than %.1f tiles.
+ru Не ближе %.1f кл.
+
+> Gunner's Quadrant: +%.1f tiles.
+ru Квадрант канонира: +%.1f кл.
+
+> Melee: it must close in.
+ru Ближний бой: нужно подойти вплотную.
+
+> %.1f tiles (%d px)
+ru %.1f кл. (%d пикс.)
+
+> Canister only: round shot cannot hit flyers.
+ru Только картечь: ядро не попадает по летунам.
+
+> No weapon.
+ru Нет оружия.
+
+> No weapon: he heals.
+ru Нет оружия: он лечит.
+
+> Trained: %d.
+ru Обучено: %d.
+
+> %d px a second (a tile is %d px).
+ru %d пикс. в секунду (клетка: %d пикс.).
+
+> SHIELD FORWARD: x%.1f.
+ru ЩИТ ВПЕРЁД: x%.1f.
+
+> Rooted: it cannot move.
+ru Укоренён: не может двигаться.
+
+> Uprooted: %.1f tiles a second.
+ru Снят с корней: %.1f кл. в секунду.
+
+> %.1f tiles a second
+ru %.1f кл. в секунду
+
+> Rooted, it gives %d supply.
+ru Укоренённый, даёт снабжения: %d.
+
+> She gives %d supply.
+ru Даёт снабжения: %d.
+
+> %d hatch from one egg: the numbers are for each one.
+ru Из одного яйца вылупляется: %d. Числа указаны для каждого.
+
+> Takes %d supply
+ru Снабжение: %d
+
+> Every hit loses this much damage (a hit always does at least 1).
+ru Каждый удар теряет столько урона (удар всегда наносит хотя бы 1).
+
+> Rooted: +%d armour, then a quarter less damage.
+ru Укоренён: +%d к броне, затем на четверть меньше урона.
+
+> Armour %s
+ru Броня %s
+
+> Armour refit +%d
+ru Улучшение брони +%d
+
+> rooted +%d, and it takes %d%% of each hit
+ru укоренён +%d, и получает %d%% от каждого удара
+
+> SHIELD FORWARD +%d, half from shots in front
+ru ЩИТ ВПЕРЁД +%d, половина урона от выстрелов спереди
+
+> acid -2
+ru кислота -2
+
+> x%s damage against armoured units
+ru x%s урона по бронированным юнитам
+
+> x%s damage against buildings
+ru x%s урона по зданиям
+
+> x%s light
+ru x%s по лёгким
+
+> x%s damage against light units
+ru x%s урона по лёгким юнитам
+
+> x%s damage against flyers
+ru x%s урона по летунам
+
+> x%s against %s
+ru x%s против: %s
+
+> A musket ball at one enemy, ground or air.
+ru Мушкетная пуля в одного врага, наземного или воздушного.
+
+> He gets off his horse to fire, and back on to move.
+ru Спешивается, чтобы стрелять, и садится в седло, чтобы двигаться.
+
+> The sabre.
+ru Сабля.
+
+> Round shot: the ball goes on through the line behind where it lands, with a little splash.
+ru Ядро: летит дальше сквозь строй за местом падения, с небольшим разлётом.
+
+> A shell lobbed high over men and walls: it bursts where it lands, friends too.
+ru Бомба навесом над людьми и стенами: взрывается там, где падает, задевая и своих.
+
+> A big spit blob that splashes a whole area.
+ru Большой сгусток плевка, обдающий целую область.
+
+> Scalding steam: everything in front of it.
+ru Обжигающий пар: всё перед ним.
+
+> Each blow cuts EVERY enemy on the ground in the arc in front of it.
+ru Каждый удар режет ВСЕХ наземных врагов в дуге перед ним.
+
+> A giant screw bolt in a straight line.
+ru Гигантский винт по прямой.
+
+> A weighted chain net at one enemy unit.
+ru Утяжелённая цепная сеть в одного вражеского юнита.
+
+> Up close (and when his powder runs dry): %s damage every %.1f s; x2 against cannons, x1.5 against Cuirassiers. Not at flyers.
+ru Вблизи (и когда кончился порох): %s урона каждые %.1f с; x2 против пушек, x1.5 против Кирасиров. Не по летунам.
+
+> Carries %d shots (%d with the Shot Pouch); refills near a Mill, Barracks, Town Hall or Powder Wagon.
+ru Зарядов: %d (%d с Патронной сумкой); пополняет у Мельницы, Казарм, Ратуши или Пороховой повозки.
+
+> One loaded shot: %d damage at %.1f tiles, ground units only. He reloads on foot (%d s).
+ru Один заряженный выстрел: %d урона на %.1f кл., только по наземным юнитам. Перезаряжает пешком (%d с).
+
+> After about %d s at the gallop his next blow hits x%d and throws the enemy back.
+ru Примерно после %d с галопа его следующий удар бьёт x%d и отбрасывает врага.
+
+> (Needs the Cavalry Charge at the Armoury.)
+ru (Нужна Кавалерийская атака в Арсенале.)
+
+> He strikes in passing, on the move.
+ru Бьёт мимоходом, на ходу.
+
+> Close range: %d damage to everything in a cone up to %.1f tiles, every %.1f s; x%s against light units; also hits flyers.
+ru Вблизи: %d урона всему в конусе до %.1f кл., каждые %.1f с; x%s против лёгких юнитов; бьёт и летунов.
+
+> It fires only set up (%.1f s); limbered, the horse tows it.
+ru Стреляет только развёрнутой (%.1f с); на передке её тянет лошадь.
+
+> Bursts over %.1f tiles round where it lands; friends are hurt too.
+ru Разрывается на %.1f кл. вокруг места падения; задевает и своих.
+
+> It fires only deployed (%.1f s).
+ru Стреляет только развёрнутой (%.1f с).
+
+> Its acid burns and strips 2 armour for %d s.
+ru Её кислота жжёт и снимает 2 брони на %d с.
+
+> Every blow throws the enemy back.
+ru Каждый удар отбрасывает врага.
+
+> She fires only rooted; walking she cannot attack.
+ru Стреляет только укоренённой; на ходу атаковать не может.
+
+> Spell: a cloud that heals the Brood (%d spoils, every %d s).
+ru Заклинание: облако, лечащее Выводок (падаль: %d, раз в %d с).
+
+> Every spit uses %d gas; out of gas it deflates and cannot attack.
+ru Каждый плевок тратит газа: %d; без газа он сдувается и не может атаковать.
+
+> It bursts as an acid bomb (up to %d damage and a cloud), and is used up.
+ru Лопается как кислотная бомба (урон до %d и облако) и расходуется.
+
+> Flying it hits only flyers; LANDED it bites ground units (and anything can hit it).
+ru В полёте бьёт только летунов; ПРИЗЕМЛИВШИСЬ, кусает наземных юнитов (и тогда его может достать кто угодно).
+
+> Spell (%d energy): shots from or into the fog miss half the time.
+ru Заклинание (энергия: %d): выстрелы из тумана или в туман мажут в половине случаев.
+
+> Spell (%d energy): marks one enemy (a flyer too) for %d s, then drags it to the Toad; heavy units, the Brood Mother and the fathers are only staggered.
+ru Заклинание (энергия: %d): метит одного врага (и летуна) на %d с, затем притягивает его к Жабе; тяжёлые юниты, Матка и самцы только пошатываются.
+
+> Spell: stuns everything inside for %.1f s, friends too; no damage.
+ru Заклинание: оглушает всех внутри на %.1f с, своих тоже; без урона.
+
+> Its saws spin up while it cuts: from %d%% to %d%% damage over %d s.
+ru Его пилы раскручиваются, пока он режет: урон растёт с %d%% до %d%% за %d с.
+
+> Each blow bites %d enemies round its target too (%d%%).
+ru Каждый удар кусает и врагов вокруг цели (до %d, %d%%).
+
+> Its bolt jumps to %d more enemy at %d%%.
+ru Разряд перескакивает на дополнительных врагов (%d) с силой %d%%.
+
+> A leap of up to %.1f tiles (it cannot shoot in the air).
+ru Прыжок до %.1f кл. (в воздухе не стреляет).
+
+> On buildings it drops its weight: %d damage over a small area.
+ru На здания обрушивает свой вес: %d урона по небольшой площади.
+
+> Caught, it cannot move or use abilities for %d s (it can still attack); a flyer comes down to the ground.
+ru Пойманный не может двигаться и применять способности %d с (атаковать может); летун опускается на землю.
+
+> The bolt goes on through: the next enemies in line take 50% and 30%.
+ru Болт летит дальше: следующие враги на линии получают 50% и 30%.
+
+> Each Winder aboard: +%d%% reload and speed.
+ru Каждый Ключник на борту: +%d%% к перезарядке и скорости.
+
+> Hits every enemy on the ground within %.1f tiles in a third of a circle.
+ru Бьёт всех наземных врагов в радиусе %.1f кл. в секторе в треть круга.
+
+> +%d armour, half damage from shots in front, slower.
+ru +%d к броне, половина урона от выстрелов спереди, медленнее.
+
+> (Needs SHIELD WALL at the Light Works.)
+ru (Нужна СТЕНА ЩИТОВ в Лёгкой мастерской.)
+
+> No weapon: it winds, mends and sweeps wrecks into cogs.
+ru Без оружия: заводит, чинит и собирает обломки в шестерни.
+
+> Rooted: +%d armour, it takes %d%% of each hit, and it cannot attack.
+ru Укоренён: +%d к броне, получает %d%% от каждого удара и не может атаковать.
+
+> Its blows weaken to 70% as it runs down.
+ru По мере того как кончается завод, удары слабеют до 70%.
+
+> Rooted: it cannot attack. UPROOT it to fight.
+ru Укоренён: не может атаковать. Прикажите СНЯТЬСЯ, чтобы сражаться.
+
+> Walking: she cannot attack. ROOT her to lob spit blobs.
+ru На ходу она не может атаковать. Прикажите УКОРЕНИТЬСЯ, чтобы метать сгустки слюны.
+
+> Landing or taking off: it cannot attack.
+ru При посадке и взлёте не может атаковать.
+
+> Limbered: UNLIMBER to fire.
+ru На передке: РАЗВЕРНУТЬ, чтобы стрелять.
+
+> Packed: DEPLOY to fire.
+ru В походном виде: РАЗВЕРНУТЬ, чтобы стрелять.
+
+> Packed: DEPLOY to fight.
+ru В походном виде: РАЗВЕРНУТЬ, чтобы сражаться.
+
+> POWDER
+ru ПОРОХ
+
+> PISTOL
+ru ПИСТОЛЕТ
+
+> RIDE BY
+ru ПРОСКОК
+
+> SHELL
+ru БОМБА
+
+> ACID
+ru КИСЛОТА
+
+> KNOCKBACK
+ru ОТБРОС
+
+> GAS
+ru ГАЗ
+
+> BURST
+ru ЗАЛП
+
+> SPINES / BITE
+ru ШИПЫ / УКУС
+
+> SPIN UP
+ru РАСКРУТКА
+
+> CLEAVE
+ru РАССЕЧЕНИЕ
+
+> CHAIN
+ru ЦЕПЬ
+
+> BOMB
+ru БОМБА
+
+> NET
+ru СЕТЬ
+
+> PIERCE
+ru ПРОБОЙ
+
+> CREW
+ru РАСЧЁТ
+
+> WIND / MEND / SWEEP
+ru ЗАВОД / ПОЧИНКА / СБОР
+
+> WIND
+ru ЗАВОД

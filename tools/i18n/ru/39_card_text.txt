@@ -1,0 +1,199 @@
+# Russian for tools/i18n/39_card_text.txt (see docs/more_languages.md)
+
+> Builds, repairs, works Farms and Mills, and hauls. Weak in a fight.
+ru Строит, чинит, работает на Фермах и Мельницах, перевозит. Слаб в бою.
+
+> Line infantry: volleys at range, the bayonet up close. Hits flyers.
+ru Линейная пехота: залпы на расстоянии, вблизи штык. Бьёт летунов.
+
+> Field gun: unlimber it to fire round shot or canister. Needs a horse.
+ru Полевое орудие: разверните его, чтобы стрелять ядрами или картечью. Нужна лошадь.
+
+> Siege mortar: deploy it to lob shells over walls, 5 to 11 tiles.
+ru Осадная мортира: разверните её, чтобы бросать бомбы через стены, на 5...11 клеток.
+
+> Carries powder: soldiers near it refill. Blows up when destroyed.
+ru Везёт порох: солдаты рядом пополняют заряды. Взрывается при уничтожении.
+
+> Fast horseman: one pistol shot, then the sabre. Reloads on foot.
+ru Быстрый всадник: один выстрел из пистолета, затем сабля. Перезаряжается пешим.
+
+> Lead it, ride it or harness it to a gun or wagon. Can be stolen.
+ru Ведите её, садитесь верхом или запрягайте в пушку или повозку. Её можно украсть.
+
+> A Labourer on a horse: a fast, unarmed scout.
+ru Работник на лошади: быстрый безоружный разведчик.
+
+> A Musketeer on a horse: rides fast, dismounts to fire.
+ru Мушкетёр на лошади: быстро скачет, спешивается для стрельбы.
+
+> A Horseman on foot: pistol and sabre. MOUNT a horse to ride.
+ru Всадник пешим: пистолет и сабля. СЕСТЬ на лошадь, чтобы скакать.
+
+> Carries 4 men over anything; Musketeers aboard shoot farther.
+ru Переносит 4 человек над чем угодно; Мушкетёры на борту стреляют дальше.
+
+> Plays small buffs to your soldiers within 5 tiles. Unarmed.
+ru Даёт небольшие усиления вашим солдатам в пределах 5 клеток. Безоружен.
+
+> Bandages the wounded and raises fallen soldiers. One per Church.
+ru Перевязывает раненых и поднимает павших солдат. Один на Церковь.
+
+> A Missionary on a horse: fast and unarmed; gets off to heal.
+ru Миссионер на лошади: быстр и безоружен; спешивается, чтобы лечить.
+
+> Carries food to the Brood Mother; BUILD turns it into a rooting creature.
+ru Носит пищу Матке; СТРОИТЬ превращает её в укореняющееся существо.
+
+> Fast, flimsy claws. Two hatch from each egg.
+ru Быстрые хрупкие когти. Из каждого яйца вылупляются двое.
+
+> Spits acid at ground units: it burns and strips armour.
+ru Плюётся кислотой в наземных юнитов: она жжёт и снимает доспехи.
+
+> Huge horned tank: charges, knocks back and batters down walls.
+ru Огромный рогатый танк: таранит, отбрасывает и рушит стены.
+
+> Cheap, fast little flyers that bite only flyers.
+ru Дешёвые быстрые летуны, кусают только летунов.
+
+> Swamp caster: FOG, TONGUE and MIASMA. Weak in a fight.
+ru Болотный колдун: ТУМАН, ЯЗЫК и МИАЗМЫ. Слаб в бою.
+
+> Retired flyer: hunts flyers; LAND it to bite on the ground.
+ru Старый летун: охотится на летунов; ПОСАДИТЕ его, чтобы кусал на земле.
+
+> The heart of the Brood: she lays every egg. If she dies, you lose.
+ru Сердце Выводка: она откладывает все яйца. Если она умрёт, вы проиграете.
+
+> Roots on your swamp and drinks the ground; grubs carry its food.
+ru Укореняется на вашем болоте и пьёт землю; личинки носят её пищу.
+
+> Rooted: 12 supply, new swamp and a living wall. Uprooted it walks.
+ru Укоренена: 12 снабжения, новое болото и живая стена. Снявшись, ходит.
+
+> A father: rooted by the Mother, he fathers Raptors and Brutes.
+ru Самец: укоренённый у Матки, он даёт Хищников и Громил.
+
+> A father: rooted by the Mother, he fathers Spitters and Mist Toads.
+ru Самец: укоренённый у Матки, он даёт Плевунов и Туманных жаб.
+
+> A flying father: landed by the Mother, he fathers Hatchlings.
+ru Летающий самец: севший у Матки, он даёт Птенцов.
+
+> A matured Raptor: a medium all-round biter.
+ru Повзрослевший Хищник: средний универсальный кусака.
+
+> A matured Spitter: heavier venom with a small splash; hits flyers.
+ru Повзрослевший Плевун: яд тяжелее, с небольшим разбрызгом; бьёт летунов.
+
+> A matured Hatchling: swoops to bite flyers and ground alike.
+ru Повзрослевший Птенец: пикирует, чтобы кусать и летунов, и наземных.
+
+> One of the Mother's eggs: a warrior's waits for its father's breath.
+ru Одно из яиц Матки: яйцо воина ждёт дыхания своего самца.
+
+> Spilled food: grubs carry it to the Brood Mother. It rots slowly.
+ru Рассыпанная пища: личинки несут её Матке. Медленно гниёт.
+
+> The worker: winds Cog Presses and Mainsprings, builds and repairs.
+ru Рабочий: заводит Шестерёночные прессы и Заводные пружины, строит и чинит.
+
+> Front-line soldier: clock-hand sword and shield. Quick but light.
+ru Солдат передовой: меч-стрелка и щит. Быстр, но лёгок.
+
+> Shoots screws at ground and air; JUMPS up to 5 tiles.
+ru Стреляет винтами по земле и воздуху; ПРЫГАЕТ до 5 клеток.
+
+> Fast brass bird that hunts flyers; can MORPH TO OWL.
+ru Быстрая латунная птица, охотится на летунов; может ПРЕВРАТИТЬСЯ В СОВУ.
+
+> Swoops on units and bombs buildings. Cannot hit flyers.
+ru Пикирует на юнитов и бомбит здания. Летунов бить не может.
+
+> Slow and tough: its blades cut every ground enemy in its arc.
+ru Медленный и крепкий: его лезвия режут всех наземных врагов на дуге.
+
+> Nets one enemy for 4 s: it can't move or use abilities.
+ru Опутывает сетью одного врага на 4 с: он не может ни двигаться, ни применять способности.
+
+> Bolt thrower: its screw goes through the target into those behind.
+ru Болтомёт: его винт пробивает цель и бьёт тех, кто за ней.
+
+> Winds and mends troops near it; turns wrecks into cogs; SCATTER COGS slows foes.
+ru Заводит и чинит войска рядом; превращает обломки в шестерни; РАЗБРОС ШЕСТЕРЁН замедляет врагов.
+
+> Trains Labourers and haulers. Allows 2 Farms and 1 Powder Mill.
+ru Обучает Работников и коноводов. Разрешает 2 Фермы и 1 Пороховую мельницу.
+
+> Houses 8 more supply. The first unlocks the Barracks and palisade.
+ru Даёт ещё 8 снабжения. Первая открывает Казармы и частокол.
+
+> Wooden palisade: blocks the way. Lay it in a line.
+ru Деревянный частокол: перекрывает путь. Ставится линией.
+
+> A palisade piece that opens for your side only.
+ru Часть частокола, которая открывается только для вашей стороны.
+
+> Trains Musketeers, Horsemen, Officers and Dragoons. Refits soldiers.
+ru Обучает Мушкетёров, Всадников, Офицеров и Драгунов. Перевооружает солдат.
+
+> The Crown's research: armour, locks, bayonet, guns and the band.
+ru Исследования Короны: доспехи, замки, штык, орудия и оркестр.
+
+> Casts cannons and mortars, rigs balloons, builds powder wagons.
+ru Отливает пушки и мортиры, снаряжает аэростаты, строит пороховые повозки.
+
+> Labourers grow gold here: a 380-gold harvest about every 40 s.
+ru Работники выращивают здесь золото: урожай в 380 золота примерно каждые 40 с.
+
+> Labourers grind saltpetre into powder. Soldiers refill nearby.
+ru Работники мелют селитру в порох. Солдаты рядом пополняют заряды.
+
+> Sells horses (40 gold) for cavalry, guns and wagons.
+ru Продаёт лошадей (40 золота) для кавалерии, пушек и повозок.
+
+> Builds Winders and takes in cogs; its gear ring drives the field.
+ru Строит Ключников и принимает шестерни; её кольцо шестерён движет поле.
+
+> Makes Clock Soldiers; Springers and Netters with a Mainspring.
+ru Делает Заводных солдат; Прыгунов и Сетемётов с Заводной пружиной.
+
+> Makes Pendulums, Spring Ballistas and Great Winders.
+ru Делает Маятники, Пружинные баллисты и Великих ключников.
+
+> The tech building: unlocks the Springer, researches HIGH LEAP.
+ru Технологическое здание: открывает Прыгуна, исследует ВЫСОКИЙ ПРЫЖОК.
+
+> Makes Swifts and researches TICKING OWL.
+ru Делает Стрижей и исследует ТИКАЮЩУЮ СОВУ.
+
+> 10 more supply for the machine.
+ru Ещё 10 снабжения для машины.
+
+> Static defence: fires screws at ground and air alike.
+ru Оборонное сооружение: стреляет винтами и по земле, и по воздуху.
+
+> Winders wind it for COGS from its Clocktower's brass.
+ru Ключники заводят его, получая ШЕСТЕРНИ из латуни его Часовой башни.
+
+> Winders crank it for TENSION; it drives the rings that mesh with it.
+ru Ключники крутят её ради НАТЯЖЕНИЯ; она вращает сцепленные с ней кольца.
+
+> Armoured Musketeer: +1 armour, +20 health. Volleys and bayonet.
+ru Латный Мушкетёр: +1 броня, +20 здоровья. Залпы и штык.
+
+> Armoured Horseman: +1 armour, +30 health. Pistol and sabre.
+ru Латный Всадник: +1 броня, +30 здоровья. Пистолет и сабля.
+
+> A Guardsman on a horse: rides fast, dismounts to fire.
+ru Гвардеец на лошади: быстро скачет, спешивается для стрельбы.
+
+> A Cuirassier on foot: pistol and sabre. MOUNT a horse to ride.
+ru Кирасир пешим: пистолет и сабля. СЕСТЬ на лошадь, чтобы скакать.
+
+> Costs %s
+ru Стоимость: %s
+
+> tension
+ru натяжение

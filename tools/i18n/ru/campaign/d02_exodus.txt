@@ -1,0 +1,436 @@
+# Russian for tools/i18n/campaign/d02_exodus.txt (see docs/more_languages.md)
+
+> The Honest One
+ru Честный
+
+> The machine's seed
+ru Семя машины
+
+> Fürth fell to the machine: its seed stands in the guild's own works. Burn it before the families can leave.
+ru Фюрт пал перед машиной: её семя стоит в мастерских самой гильдии. Сожгите его, иначе семьи не смогут уйти.
+
+> Load the family carts: {loaded} of {carts_n}. Move any of your men to a cart at its barn and keep him there a moment: the family climbs in.
+ru Погрузите семейные повозки: {loaded} из {carts_n}. Отведите любого своего человека к повозке у её амбара и задержите его там ненадолго: семья сядет в повозку.
+
+> Load the family carts: {loaded} of {carts_n}. A man at each cart's barn a moment.
+ru Погрузите семейные повозки: {loaded} из {carts_n}. Человека к амбару каждой повозки ненадолго.
+
+> Load the drawings: bring Meister Hollweg to his own barn, west of the yard. Only he knows which chests.
+ru Погрузите чертежи: приведите мастера Холльвега к его амбару, к западу от двора. Только он знает, какие сундуки брать.
+
+> Jakob is waiting by the yard. Bring Meister Hollweg to him: he has something to say.
+ru Якоб ждёт у двора. Приведите к нему мастера Холльвега: ему есть что сказать.
+
+> The commissary's riders come in {clock:riders}. Whatever is not loaded by then stays behind.
+ru Всадники комиссара будут здесь через {clock:riders}. Всё, что не погружено к тому времени, останется.
+
+> Get the carts down the valley to the barges on the Main: {families_out} of {carts_n} families out. Keep fighters by every cart: riders who stand round a cart with none of yours by it TAKE it.
+ru Доведите повозки по долине до барж на Майне, вывезено семей {families_out} из {carts_n}. Держите бойцов у каждой повозки: всадники, окружившие повозку, у которой нет ваших людей, ЗАХВАТЫВАЮТ её.
+
+> Carts to the barges: {families_out} of {carts_n} out. Keep fighters by every cart.
+ru Повозки к баржам: вывезено {families_out} из {carts_n}. Держите бойцов у каждой повозки.
+
+> Meister Hollweg must live. Hurt, he falls back to the carts.
+ru Мастер Холльвег должен выжить. Раненый, он отходит к повозкам.
+
+> Hold the brook bridge until the last barge is loaded: {clock:last_barge}.
+ru Удерживайте мост через ручей, пока не погружена последняя баржа: {clock:last_barge}.
+
+> Build the Ratchet Turret at the bridge's foot: send a Winder to its site.
+ru Постройте Храповую турель у подножия моста: отправьте Ключника к её месту.
+
+> The last barge is loaded. Get Meister Hollweg aboard: walk him onto the jetty.
+ru Последняя баржа погружена. Посадите мастера Холльвега на борт: проведите его на причал.
+
+> The bargemen cast off in {clock:cast_off}.
+ru Лодочники отчалят через {clock:cast_off}.
+
+> After them: over the Rednitz bridge and down the valley. The guild's only road to the Main runs through it.
+ru За ними: через мост на Редниц и вниз по долине. Единственная дорога гильдии к Майну идёт здесь.
+
+> Take the carts: {carts_taken} taken. Stand men round a cart with none of the guild's fighters by it. Rome's order is to take, not to kill.
+ru Захватывайте повозки: захвачено {carts_taken}. Окружите повозку, у которой нет бойцов гильдии. Приказ Рима: захватить, а не убивать.
+
+> Take Meister Hollweg alive before the last barge: bring him down and stand a man by him.
+ru Возьмите мастера Холльвега живым до отплытия последней баржи: собейте его с ног и поставьте рядом своего человека.
+
+> The Exodus
+ru Исход
+
+> Fürth, February 2771. The Crown's commissary rides with Rome's verdict. Meister Hollweg does not wait for him: by night the guild leaves the Crown, with its families, down the frozen road to the Main.
+ru Фюрт, февраль 2771. Комиссар Короны едет с приговором Рима. Мастер Холльвег его не ждёт: ночью гильдия покидает Корону вместе с семьями, по замёрзшей дороге к Майну.
+
+> Meister Hollweg's guild and its families, leaving Fürth by night.
+ru Гильдия мастера Холльвега и её семьи, ночью покидающие Фюрт.
+
+> The Crown's commissary with Rome's verdict, Colonel von Rauch's riders and guns, and Father Ferrer as Rome's witness.
+ru Комиссар Короны с приговором Рима, всадники и пушки полковника фон Рауха и отец Феррер как свидетель Рима.
+
+> Nuremberg's masters. Fürth is emptying.
+ru Нюрнбергские мастера. Фюрт пустеет.
+
+> Master Ulrich
+ru Мастер Ульрих
+
+> Commissary Brandt
+ru Комиссар Брандт
+
+> Fürth to the Main
+ru Из Фюрта к Майну
+
+> Ten months after Rome I signed the commissary's orders myself. Seize the works at Fürth. Stop every machine that winds itself.
+ru Через десять месяцев после Рима я сам подписал приказы комиссару. Занять мастерские в Фюрте. Остановить каждую машину, что заводит сама себя.
+
+> Hollweg was told the commissary was coming. He did not wait for him.
+ru Холльвегу сказали, что едет комиссар. Он не стал его ждать.
+
+> I called it a rescue. The Crown meant to melt our works, and the families had lived off those works for three generations.
+ru Я назвал это спасением. Корона собиралась переплавить наши мастерские, а семьи кормились этими мастерскими три поколения.
+
+> We rang the night bell at the barn. By morning Fürth was empty.
+ru Мы ударили в ночной колокол у амбара. К утру Фюрт опустел.
+
+> Father Ferrer rode with the commissary as Rome's witness. He kept a diary of it in that small Catalan hand of his. I have it still.
+ru Отец Феррер ехал с комиссаром как свидетель Рима. Он вёл об этом дневник своим мелким каталонским почерком. Дневник до сих пор у меня.
+
+> We were a day's ride off when the dogs found their scent. The guild was already on the road.
+ru Мы были в дне пути, когда собаки взяли их след. Гильдия уже была в дороге.
+
+> Every family to its cart. Every machine that can walk, wind it. We leave tonight.
+ru Каждая семья к своей повозке. Каждую машину, что может ходить, завести. Уходим сегодня ночью.
+
+> The carts wait at the barns, Meister. Send one of ours to each and the family climbs in. The marked ones on the map.
+ru Повозки ждут у амбаров, мастер. Пошлите к каждой одного из наших, и семья сядет. Они отмечены на карте.
+
+> Your spring cart winds anything that stands on the brass plates round it. Keep the soldiers near it on the road and they never run down.
+ru Ваша пружинная повозка заводит всё, что стоит на латунных плитах вокруг неё. Держите солдат рядом с ней в пути, и у них никогда не кончится завод.
+
+> The Clock Soldiers know the shield wall now, Meister. Raise their shields with SHIELD FORWARD on their card when the muskets face them.
+ru Заводные солдаты теперь знают стену щитов, мастер. Поднимите их щиты кнопкой ЩИТЫ ВПЕРЁД на их карточке, когда перед ними мушкеты.
+
+> A family climbs into its cart.
+ru Семья садится в повозку.
+
+> And the drawings. Every sheet of the Perpetual. Nobody touches those chests but me.
+ru И чертежи. Каждый лист Перпетуума. К этим сундукам не прикасается никто, кроме меня.
+
+> The drawings are aboard. If they take that cart, they take forty years of my life.
+ru Чертежи на борту. Если они захватят эту повозку, то заберут сорок лет моей жизни.
+
+> No drawings this time. I left them in Nuremberg for the people. I carry the Perpetual in my head.
+ru На этот раз без чертежей. Я оставил их в Нюрнберге ради людей. Перпетуум я ношу в голове.
+
+> Meister. Before you go. Come here, please.
+ru Мастер. Прежде чем уйдёте. Подойдите, пожалуйста.
+
+> I am not coming, Meister. I told Father Ferrer what I found, and I will tell the commissary.
+ru Я не еду, мастер. Я рассказал отцу Ферреру, что нашёл, и расскажу комиссару.
+
+> They will melt everything, Jakob. Everything we built.
+ru Они всё переплавят, Якоб. Всё, что мы построили.
+
+> Then let them. I would rather melt a wheel than see it take out its own stop-work again. God keep you, Meister.
+ru Пусть переплавят. Лучше расплавить колесо, чем снова смотреть, как оно вынимает собственный стопор. Храни вас Бог, мастер.
+
+> Jakob walks up the street to the Crown's camp, and does not look back.
+ru Якоб идёт вверх по улице к лагерю Короны и не оглядывается.
+
+> Jakob would have known which wheels to leave behind. I shall have to guess.
+ru Якоб знал бы, какие колёса оставить. Мне придётся гадать.
+
+> Riders on the Bamberg road, Meister. Not long now.
+ru Всадники на бамбергской дороге, мастер. Уже скоро.
+
+> The carts nobody loaded stay at their barns. Those families stay in Fürth.
+ru Непогруженные повозки остаются у амбаров. Эти семьи остаются в Фюрте.
+
+> The machine sits in my own works. My own tower. Burn its seed, or no cart leaves this yard.
+ru Машина сидит в моих собственных мастерских. В моей собственной башне. Сожгите её семя, иначе ни одна повозка не покинет двор.
+
+> It is down. Now the families. Quickly.
+ru Оно уничтожено. Теперь семьи. Быстрее.
+
+> Dogs, Meister! They are early! The carts must go now!
+ru Собаки, мастер! Они раньше времени! Повозкам надо ехать сейчас же!
+
+> West over the Rednitz, then down the valley to the Main. Keep a fighter by every cart.
+ru На запад через Редниц, потом вниз по долине к Майну. Держите бойца у каждой повозки.
+
+> They will not shoot the carts, Meister. They will stand round one until it is theirs. Drive them off it and the bar empties.
+ru Они не станут стрелять по повозкам, мастер. Они окружат одну, пока она не станет их. Отгоните их от повозки, и полоска опустеет.
+
+> Riders in the valley! They came round by the Würzburg track, from the north!
+ru Всадники в долине! Они обошли по вюрцбургской тропе, с севера!
+
+> Dogs on the slope, Meister, and riders behind them! They have our scent!
+ru Собаки на склоне, мастер, а за ними всадники! Они взяли наш след!
+
+> More riders on the track!
+ru На тропе ещё всадники!
+
+> The commissary's column is in the yard behind us. Musketeers, and guns.
+ru Колонна комиссара во дворе позади нас. Мушкетёры и пушки.
+
+> The commissary's column is in the yard behind us. Musketeers, and more nets than guns.
+ru Колонна комиссара во дворе позади нас. Мушкетёры, и сетей больше, чем пушек.
+
+> In the empty works, red lights. The machine has come out of Nuremberg for what we left.
+ru В опустевших мастерских красные огни. Машина вышла из Нюрнберга за тем, что мы оставили.
+
+> Let it have the walls. It will meet the commissary before it meets us.
+ru Пусть забирает стены. Она встретит комиссара раньше, чем нас.
+
+> A cart is taken. Its family goes back to Fürth under the Crown's guard.
+ru Повозка захвачена. Её семья возвращается в Фюрт под охраной Короны.
+
+> Get round that cart before it reaches their camp and it is ours again!
+ru Окружите эту повозку, пока она не добралась до их лагеря, и она снова наша!
+
+> The cart is the guild's again, and turns back for the Main.
+ru Повозка снова у гильдии и поворачивает обратно к Майну.
+
+> The drawings! They have the drawings!
+ru Чертежи! Они забрали чертежи!
+
+> Halt. All of you. Let them go, God help them. One minute.
+ru Стой. Все. Пусть уходят, помоги им Бог. Одна минута.
+
+> Colonel! You have the Crown's orders!
+ru Полковник! У вас приказ Короны!
+
+> Von Rauch remembered the bells of Nuremberg. Go, now, while he looks away!
+ru Фон Раух помнил колокола Нюрнберга. Идите, сейчас, пока он отвернулся!
+
+> The minute is up. After them.
+ru Минута прошла. За ними.
+
+> The Main at last: the barges at the jetty, the bargemen stamping their feet in the snow.
+ru Наконец Майн: баржи у причала, лодочники притоптывают в снегу.
+
+> We set up the travelling clock by the brook, Meister. Its field winds anything near it. Five of the journeymen came over on the first barge: they are yours. There is a turret in the crates.
+ru Мы поставили походные часы у ручья, мастер. Их поле заводит всё рядом. Пятеро подмастерьев переправились первой баржей: они ваши. В ящиках есть турель.
+
+> Hold the bridge until the last barge is loaded. The shields in front, the turret behind them.
+ru Удерживайте мост, пока не погружена последняя баржа. Щиты впереди, турель за ними.
+
+> Send a Winder to the turret's site at the bridge's foot. It builds it with the guild's last coins.
+ru Отправьте Ключника к месту турели у подножия моста. Он построит её на последние монеты гильдии.
+
+> A barge pushes off down the Main.
+ru Баржа отходит вниз по Майну.
+
+> The rearguard is gone, Meister! They are on the landing: get to the barges before they lay hands on you!
+ru Арьергард пал, мастер! Они на пристани: бегите к баржам, пока вас не схватили!
+
+> The bank is quiet. The bargemen hurry the last crates aboard.
+ru На берегу тихо. Лодочники спешно грузят последние ящики.
+
+> The last barge is loaded, Meister! Come aboard, now!
+ru Последняя баржа погружена, мастер! На борт, сейчас же!
+
+> Cast off. Mind the ice by the piers.
+ru Отдать швартовы. Осторожно со льдом у опор.
+
+> The bargemen could wait no longer. The last barge left without the Meister.
+ru Лодочники больше не могли ждать. Последняя баржа ушла без мастера.
+
+> Every cart was taken on the road. There was nothing left to save.
+ru Все повозки захвачены в пути. Спасать больше нечего.
+
+> I am hit. Keep them off me, they want me alive.
+ru Я ранен. Не подпускайте их ко мне, им нужен я живым.
+
+> The commissary's men close round Meister Hollweg. He is taken alive.
+ru Люди комиссара окружают мастера Холльвега. Он взят живым.
+
+> By the Council of Rome and the King's seal: the works at Fürth are the Crown's. Ride.
+ru Именем Римского собора и печатью Короля: мастерские в Фюрте принадлежат Короне. Вперёд.
+
+> Take the carts, Commissary. Do not harm the families. And I want Hollweg alive, to answer.
+ru Захватите повозки, комиссар. Семьям не вредите. И Холльвег нужен мне живым, чтобы ответить.
+
+> My riders take a cart by standing round it with none of theirs by it. Bring Hollweg down and stand a man by him: he is taken.
+ru Мои всадники захватывают повозку, окружив её, когда рядом нет их людей. Собейте Холльвега с ног и поставьте рядом человека: он взят.
+
+> They are on the road west. The barges on the Main will not wait for us.
+ru Они на западной дороге. Баржи на Майне нас ждать не будут.
+
+> The machine is in the works behind us. Watch the rear.
+ru Машина в мастерских позади нас. Следите за тылом.
+
+> The reserve is on the track, Commissary. Three more muskets and a rider.
+ru Резерв на тропе, комиссар. Ещё три мушкета и всадник.
+
+> He is taken. God forgive us both, Meister.
+ru Он взят. Прости нас обоих Господь, мастер.
+
+> The last barge is gone down the Main. He is beyond the Crown now.
+ru Последняя баржа ушла вниз по Майну. Теперь Корона его не достанет.
+
+> Tick. Tock. The works are empty.
+ru Тик. Так. Мастерские пусты.
+
+> We went down the Main to the sea, and at Hamburg we took ship. Nobody there asked what was in the crates.
+ru Мы спустились по Майну к морю, а в Гамбурге сели на корабль. Никто там не спросил, что в ящиках.
+
+> Nearly every family came with us. I counted them on the deck, every morning.
+ru С нами ушли почти все семьи. Я пересчитывал их на палубе каждое утро.
+
+> Some of the families came. The others went back to Fürth in the Crown's carts.
+ru Часть семей ушла с нами. Остальные вернулись в Фюрт в повозках Короны.
+
+> Few of the families came. There was room on the deck to walk.
+ru С нами ушли немногие семьи. На палубе было где прогуляться.
+
+> And the drawings came with me. Every sheet.
+ru И чертежи ушли со мной. Каждый лист.
+
+> The drawings stayed with the Crown. I drew them again from memory, on the ship.
+ru Чертежи остались у Короны. Я заново начертил их по памяти на корабле.
+
+> Jakob stayed. I wrote to him from Hamburg. He never answered.
+ru Якоб остался. Я писал ему из Гамбурга. Он так и не ответил.
+
+> The ship's manifest said: machinery, for a mine in the southern highlands of Brazil. The clerk at Hamburg did not ask whose mine.
+ru В судовом манифесте значилось: машины для рудника на южном нагорье Бразилии. Писарь в Гамбурге не спросил, чей это рудник.
+
+> He calls it a rescue. The law calls it desertion, and so do I. The guild left the Crown that night and took its families with it.
+ru Он называет это спасением. Закон называет это дезертирством, и я тоже. Той ночью гильдия покинула Корону и забрала с собой свои семьи.
+
+> I do not blame the families. Someone told them the Crown was coming for their children's bread, and they believed him. It was Hollweg who told them.
+ru Я не виню семьи. Кто-то сказал им, что Корона идёт за хлебом их детей, и они поверили. Сказал им это Холльвег.
+
+> Hollweg in the Crown's custody, twenty-four years before he came to my fire. That is not how it went.
+ru Холльвег под стражей Короны, за двадцать четыре года до того, как пришёл к моему огню. Всё было не так.
+
+> We brought him to Rome in irons, and the carts back to Fürth. The commissary called it a success.
+ru Мы привезли его в Рим в кандалах, а повозки вернули в Фюрт. Комиссар назвал это успехом.
+
+> Fürth, February 2771. The night bell: the guild loads its carts.
+ru Фюрт, февраль 2771. Ночной колокол: гильдия грузит повозки.
+
+> Jakob stays.
+ru Якоб остаётся.
+
+> The road down the frozen valley.
+ru Дорога вниз по замёрзшей долине.
+
+> Hamburg: the ships to Brazil.
+ru Гамбург: корабли в Бразилию.
+
+> Fürth, February 2771, night. The Crown's commissary is coming with Rome's verdict: seize the works, stop the machines. Meister Hollweg leaves first.
+ru Фюрт, февраль 2771, ночь. Комиссар Короны едет с приговором Рима: занять мастерские, остановить машины. Мастер Холльвег уходит первым.
+
+> Load the family carts at their barns, then guard them down the valley to the barges on the Main. Riders take any cart with none of your fighters by it.
+ru Погрузите семейные повозки у амбаров, затем проводите их по долине к баржам на Майне. Всадники захватывают любую повозку, у которой нет ваших бойцов.
+
+> Meister Hollweg must reach the last barge. The commissary wants him alive.
+ru Мастер Холльвег должен добраться до последней баржи. Комиссару он нужен живым.
+
+> Fürth, February 2771. You are the Crown's commissary, with Colonel von Rauch's men and Father Ferrer as Rome's witness.
+ru Фюрт, февраль 2771. Вы комиссар Короны, с вами люди полковника фон Рауха и отец Феррер как свидетель Рима.
+
+> The guild is fleeing for the Main. Take its carts, and take Meister Hollweg alive before the last barge leaves. The machine is behind you.
+ru Гильдия бежит к Майну. Захватите её повозки и возьмите мастера Холльвега живым, пока не ушла последняя баржа. Машина у вас за спиной.
+
+> The guild left Fürth. {families_out} of {carts_n} families reached the barges; {carts_taken} carts were taken on the road.
+ru Гильдия покинула Фюрт. Семей добралось до барж: {families_out} из {carts_n}; повозок захвачено в пути: {carts_taken}.
+
+> The drawings went with Hollweg.
+ru Чертежи ушли с Холльвегом.
+
+> The drawings were taken by the Crown.
+ru Чертежи забрала Корона.
+
+> Jakob stayed with the Crown.
+ru Якоб остался с Короной.
+
+> {families_left} families were never loaded.
+ru Непогруженных семей: {families_left}.
+
+> Taken alive
+ru Взят живым
+
+> Meister Hollweg is in the Crown's custody. {carts_taken} carts were taken on the road.
+ru Мастер Холльвег под стражей Короны. Повозок захвачено в пути: {carts_taken}.
+
+> The works are being left: nothing more is built or made in Fürth.
+ru Мастерские оставлены: в Фюрте больше ничего не строится и не производится.
+
+> The travelling clock
+ru Походные часы
+
+> NEW: THE RATCHET TURRET. A gun of screws that stands still and fires at ground and air. It must stand linked to a gear field: at the landing a Winder builds one by the travelling clock, the rearguard's last stand.
+ru НОВОЕ: ХРАПОВАЯ ТУРЕЛЬ. Неподвижное винтовое орудие, стреляющее по наземным и воздушным целям. Она должна стоять в связке с полем шестерён: на пристани Ключник строит её у походных часов, последний рубеж арьергарда.
+
+> NEW: SHIELD WALL. Your Clock Soldiers are drilled to it: press SHIELD FORWARD on their card and they walk slower but take half from shots in front. Raise it facing the muskets.
+ru НОВОЕ: СТЕНА ЩИТОВ. Ваши заводные солдаты обучены ей: нажмите ЩИТЫ ВПЕРЁД на их карточке, и они идут медленнее, но получают вдвое меньше урона от выстрелов спереди. Поднимайте щиты лицом к мушкетам.
+
+> The spring cart
+ru Пружинная повозка
+
+> The drawings cart
+ru Повозка с чертежами
+
+> Hollweg's travelling spring on a cart: every machine of the guild on the brass plates round it is wound.
+ru Походная пружина Холльвега на повозке: каждая машина гильдии на латунных плитах вокруг неё заведена.
+
+> Iron-bound chests: Hollweg's drawings of the Perpetual, every sheet.
+ru Окованные железом сундуки: чертежи Перпетуума работы Холльвега, все до единого листа.
+
+> The Crown's commissary from the chancery, with Rome's verdict in his satchel.
+ru Комиссар Короны из канцелярии, с приговором Рима в сумке.
+
+> Colonel of the Crown's Franconian army, who held the Fürth line beside the guild.
+ru Полковник франконской армии Короны, державший рубеж у Фюрта рядом с гильдией.
+
+> We are on the river. The bargemen sing at night, and the families sleep among the crates.
+ru Мы на реке. Ночью лодочники поют, а семьи спят среди ящиков.
+
+> At Hamburg we take ship. Nobody there will ask what a clock is for.
+ru В Гамбурге мы сядем на корабль. Там никто не спросит, для чего часы.
+
+> The commissary has me. He reads Rome's verdict to me every morning, as if I had not heard it.
+ru Комиссар держит меня под стражей. Каждое утро он зачитывает мне приговор Рима, будто я его не слышал.
+
+> (The King: That is not how it went. Hollweg went down the Main, and I let him.)
+ru (Король: Всё было не так. Холльвег ушёл вниз по Майну, и я его отпустил.)
+
+> The travelling clock rides in a barge's hold, wrapped in sacking. It still keeps Nuremberg's time.
+ru Походные часы едут в трюме баржи, обёрнутые мешковиной. Они всё ещё идут по нюрнбергскому времени.
+
+> The trestle stayed in Fürth. The commissary's men will have found it by now.
+ru Козлы остались в Фюрте. Люди комиссара их, должно быть, уже нашли.
+
+> Forty years a Winder in Franconia, and now a barge on the Main. My lads wind the soldiers in the hold, in turns, all night.
+ru Сорок лет ключником во Франконии, а теперь баржа на Майне. Мои ребята всю ночь по очереди заводят солдат в трюме.
+
+> Spend the marks on the bench while we sail. Whatever we fit now comes with us.
+ru Потратьте марки на верстаке, пока мы плывём. Всё, что поставим сейчас, поедет с нами.
+
+> The Main
+ru Майн
+
+> February 2771
+ru Февраль 2771
+
+> The guild's ships, to Brazil
+ru Корабли гильдии, в Бразилию
+
+> The guild left Fürth by night and went down the Main to the sea: it has left the Crown.
+ru Гильдия ночью покинула Фюрт и спустилась по Майну к морю: она ушла от Короны.
+
+> Families who left Fürth with the guild: %s.
+ru Семей, ушедших из Фюрта с гильдией: %s.
+
+> Hollweg carried the Perpetual's drawings away.
+ru Холльвег увёз чертежи Перпетуума.
+
+> The Perpetual's drawings are in the Crown's hands.
+ru Чертежи Перпетуума в руках Короны.
+
+> Jakob stayed at Fürth with the Crown.
+ru Якоб остался в Фюрте с Короной.
+
+> Hollweg taken alive on the road to the Main: not how it went.
+ru Холльвег взят живым по дороге к Майну: всё было не так.

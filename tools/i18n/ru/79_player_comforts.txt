@@ -1,0 +1,61 @@
+# Russian for tools/i18n/79_player_comforts.txt (see docs/more_languages.md)
+
+> QUIT TO CAMPAIGN
+ru ВЫЙТИ В КАМПАНИЮ
+
+> YES, LOAD
+ru ДА, ЗАГРУЗИТЬ
+
+> YES, QUIT
+ru ДА, ВЫЙТИ
+
+> Quit the game?
+ru Выйти из игры?
+
+> Nothing saved yet: SAVE first.
+ru Ещё ничего не сохранено: сначала СОХРАНИТЬ.
+
+> Load your save? What happened since then is lost.
+ru Загрузить сохранение? Всё, что случилось с тех пор, будет потеряно.
+
+> Leave the mission? It is saved: CONTINUE is on its card.
+ru Покинуть миссию? Она сохранена: ПРОДОЛЖИТЬ есть на её карточке.
+
+> Leave? This starts again next time.
+ru Уйти? В следующий раз начнётся заново.
+
+> Leave the match? CONTINUE on the main menu brings it back.
+ru Покинуть матч? ПРОДОЛЖИТЬ в главном меню вернёт его.
+
+> Saved.
+ru Сохранено.
+
+> This can't be saved.
+ru Это нельзя сохранить.
+
+> Checkpoint.
+ru Контрольная точка.
+
+> Nothing saved to load.
+ru Нечего загружать.
+
+> CONTINUE  (%s)
+ru ПРОДОЛЖИТЬ  (%s)
+
+> LOAD SAVE  (%s)
+ru ЗАГРУЗИТЬ  (%s)
+
+> FROM CHECKPOINT  (%s)
+ru С КОНТР. ТОЧКИ  (%s)
+
+> RETRY FROM CHECKPOINT
+ru С КОНТРОЛЬНОЙ ТОЧКИ
+
+> RESTART MISSION
+ru ЗАНОВО
+
+> Your mission was saved: CONTINUE is on its card in the CAMPAIGN.
+ru Ваша миссия сохранена: ПРОДОЛЖИТЬ есть на её карточке в КАМПАНИИ.
+
+> LOAD SAVE
+ru ЗАГРУЗИТЬ

@@ -1,0 +1,97 @@
+# Russian for tools/i18n/50_campaign.txt (see docs/more_languages.md)
+
+> SKIP
+ru ПРОПУСТИТЬ
+
+> SOLO
+ru ОДИН
+
+> VERSUS
+ru ПРОТИВ
+
+> BRIEFING
+ru БРИФИНГ
+
+> OBJECTIVES
+ru ЗАДАЧИ
+
+> (optional)
+ru (необязательно)
+
+> PLACEHOLDER STILL
+ru ВРЕМЕННАЯ КАРТИНКА
+
+> OPEN AN ONLINE ROOM
+ru ОТКРЫТЬ СЕТЕВУЮ КОМНАТУ
+
+> YOU PLAY:
+ru ВЫ ИГРАЕТЕ:
+
+> You against the computer.
+ru Вы против компьютера.
+
+> You and a friend online on the same side, against the computer.
+ru Вы и друг по сети на одной стороне, против компьютера.
+
+> You and a friend online on opposite sides: the story follows whoever wins.
+ru Вы и друг по сети на разных сторонах: история идёт за победителем.
+
+> Opens after: %s
+ru Откроется после: %s
+
+> The missions are being written.
+ru Миссии ещё пишутся.
+
+> (locked)
+ru (закрыто)
+
+> (won by %s)
+ru (победа: %s)
+
+> You lead: %s
+ru Вы ведёте: %s
+
+> %s WIN
+ru ПОБЕДА: %s
+
+> The story goes on: %s
+ru История продолжается: %s
+
+> New storylines open: %s
+ru Открыты новые сюжетные линии: %s
+
+> The next mission is being written.
+ru Следующая миссия ещё пишется.
+
+> That is not how it went. To go on with the story, win it as %s.
+ru Всё было не так. Чтобы продолжить историю, победите за сторону: %s.
+
+> Try again: the story waits for a victory.
+ru Попробуйте снова: история ждёт победы.
+
+> NEXT MISSION
+ru СЛЕД. МИССИЯ
+
+> WAR TABLE
+ru ВОЕННЫЙ СТОЛ
+
+> GO TO
+ru ПЕРЕЙТИ
+
+> Tell your friend the room code: they join from ONLINE with it.
+ru Сообщите другу код комнаты: он войдёт с ним через СЕТЬ.
+
+> The friend's side: %s. The other is played by the computer: %s.
+ru Сторона друга: %s. Другую играет компьютер: %s.
+
+> Start here
+ru Начать здесь
+
+> Start here: the story begins with the King in Rome.
+ru Начать здесь: история начинается с Короля в Риме.
+
+> NEW IN YOUR ARMY
+ru НОВОЕ В АРМИИ
+
+> Narration
+ru Повествование

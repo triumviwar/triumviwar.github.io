@@ -1,0 +1,22 @@
+# Russian for tools/i18n/63_crown_screen.txt (see docs/more_languages.md)
+
+> %s's wave sends %s Horseman/Horsemen ahead and to its flanks as a screen.
+ru Волна %s высылает всадников (%s) вперёд и на фланги как заслон.
+
+> %s's screen of riders pulls back to the flanks of its musket line.
+ru Конный заслон %s отходит на фланги мушкетной линии.
+
+> %s's screen rider rides down %s on the flank.
+ru Всадник заслона %s рубит на фланге: %s.
+
+> %s loses a screen rider.
+ru %s теряет всадника заслона.
+
+> %s sets a Horseman as a picket on the road ahead of its post.
+ru %s выставляет Всадника дозорным на дороге перед постом.
+
+> %s's picket sees a force coming (%s, %s soldiers) and rides back to warn the post.
+ru Дозорный %s видит идущие силы (%s, солдат %s) и скачет назад предупредить пост.
+
+> %s loses its picket.
+ru %s теряет дозорного.

@@ -1,0 +1,88 @@
+# Russian for tools/i18n/67_band_v2.txt (see docs/more_languages.md)
+
+> Unarmed musicians who march behind your soldiers. A new band is a Drummer; train a Fifer and a Piper at the Armoury and they walk over and join it (one of each a band). Each instrument always gives your soldiers within 5 tiles +5% (drums: speed, fife: reload, pipes: melee damage); its SOLO gives +30% for 8 s. Several bands may play, but their rings don't add up. Fragile: kill it and the music stops.
+ru Безоружные музыканты, что маршируют за вашими солдатами. Новый оркестр это Барабанщик; обучите в Арсенале Флейтиста и Волынщика, и они подойдут и вступят в него (по одному каждого на оркестр). Каждый инструмент всегда даёт вашим солдатам в радиусе 5 клеток +5% (барабан: скорость, флейта: перезарядка, волынка: урон в ближнем бою); его СОЛО даёт +30% на 8 с. Играть могут несколько оркестров, но их кольца не складываются. Хрупкий: убейте его, и музыка смолкнет.
+
+> A Fifer walks to a Marching Band and joins it (+15 health to the band): the fife always gives soldiers in its ring +5% reload speed (muskets, pistols, cannons, mortars), and its FIFE SOLO +30% for 8 s. One Fifer a band. Right-click a band to send him to it.
+ru Флейтист идёт к Походному оркестру и вступает в него (+15 здоровья оркестру): флейта всегда даёт солдатам в его кольце +5% к скорости перезарядки (мушкеты, пистолеты, пушки, мортиры), а СОЛО ФЛЕЙТЫ +30% на 8 с. Один Флейтист на оркестр. Щёлкните правой кнопкой по оркестру, чтобы отправить его туда.
+
+> A Piper walks to a Marching Band and joins it (+15 health to the band): the bagpipes always give soldiers in its ring +5% melee damage (bayonets, sabres), and the PIPES SOLO +30% for 8 s. One Piper a band. Right-click a band to send him to it.
+ru Волынщик идёт к Походному оркестру и вступает в него (+15 здоровья оркестру): волынка всегда даёт солдатам в его кольце +5% к урону в ближнем бою (штыки, сабли), а СОЛО ВОЛЫНКИ +30% на 8 с. Один Волынщик на оркестр. Щёлкните правой кнопкой по оркестру, чтобы отправить его туда.
+
+> Marching Band: a Drummer (speed); train a Fifer (reload) and a Piper (melee damage) at the Armoury and they walk over and join it. Each instrument gives +5% within 5 tiles; its SOLO +30% for 8 s, one solo at a time. Unarmed and fragile.
+ru Походный оркестр: Барабанщик (скорость); обучите в Арсенале Флейтиста (перезарядка) и Волынщика (урон в ближнем бою), и они подойдут и вступят в него. Каждый инструмент даёт +5% в радиусе 5 клеток; его СОЛО +30% на 8 с, одно соло за раз. Без оружия и хрупкий.
+
+> Fifer: walks to a Marching Band and joins it (one a band): +5% reload speed in its ring, FIFE SOLO +30%. Right-click a band to send him there.
+ru Флейтист: идёт к Походному оркестру и вступает в него (один на оркестр): +5% к скорости перезарядки в его кольце, СОЛО ФЛЕЙТЫ +30%. Щёлкните правой кнопкой по оркестру, чтобы отправить его туда.
+
+> Piper: walks to a Marching Band and joins it (one a band): +5% melee damage in its ring, PIPES SOLO +30%. Right-click a band to send him there.
+ru Волынщик: идёт к Походному оркестру и вступает в него (один на оркестр): +5% к урону в ближнем бою в его кольце, СОЛО ВОЛЫНКИ +30%. Щёлкните правой кнопкой по оркестру, чтобы отправить его туда.
+
+> Walks to a Marching Band and joins it: the fife (reload).
+ru Идёт к Походному оркестру и вступает в него: флейта (перезарядка).
+
+> Walks to a Marching Band and joins it: the pipes (melee).
+ru Идёт к Походному оркестру и вступает в него: волынка (ближний бой).
+
+> No %s in the band yet. Train one at the Armoury (RECRUIT on the band's card).
+ru В оркестре ещё нет: %s. Обучите в Арсенале (НАБРАТЬ на карточке оркестра).
+
+> That band has a %s already (or one on his way).
+ru В этом оркестре уже есть %s (или он уже в пути).
+
+> This band has its %s.
+ru В этом оркестре есть: %s.
+
+> A %s is on his way to this band.
+ru К этому оркестру идёт %s.
+
+> Build an Armoury: the %s is trained there.
+ru Постройте Арсенал: там обучается %s.
+
+> He walks to a band without a %s and joins it; none wants one now, so he waits at the rally point.
+ru Он идёт к оркестру без такого музыканта (%s) и вступает в него; сейчас никому не нужен, поэтому ждёт в точке сбора.
+
+> He walks to the nearest band without a %s and joins it (%d want one).
+ru Он идёт к ближайшему оркестру без такого музыканта (%s) и вступает в него (нужен оркестрам: %d).
+
+> Comes out as a Drummer. Train a Fifer and a Piper here too: they walk to a band and join it.
+ru Выходит Барабанщиком. Обучайте здесь же Флейтиста и Волынщика: они идут к оркестру и вступают в него.
+
+> Walking to a Marching Band to join it (%s).
+ru Идёт к Походному оркестру, чтобы вступить (%s).
+
+> No band to join: every band has a %s. Waiting.
+ru Некуда вступить: в каждом оркестре уже есть %s. Ждёт.
+
+> Off to join a Marching Band.
+ru Идёт вступать в Походный оркестр.
+
+> JOIN BAND
+ru В ОРКЕСТР
+
+> Join a band
+ru Вступить в оркестр
+
+> He walks to the nearest Marching Band of yours without his instrument and joins it (+15 health to the band, his instrument and its solo). Or right-click a band to send him to that one.
+ru Он идёт к ближайшему вашему Походному оркестру без его инструмента и вступает в него (+15 здоровья оркестру, его инструмент и соло). Или щёлкните правой кнопкой по оркестру, чтобы отправить его туда.
+
+> No band wants him: every band has one already, or you have none (train a Marching Band at the Armoury).
+ru Он никому не нужен: в каждом оркестре такой уже есть, или оркестров нет (обучите Походный оркестр в Арсенале).
+
+> RECRUIT FIFER
+ru НАБРАТЬ ФЛЕЙТИСТА
+
+> RECRUIT PIPER
+ru НАБРАТЬ ВОЛЫНЩИКА
+
+> Recruit a %s
+ru Набрать: %s
+
+> A %s is trained at your nearest Armoury (%s, %d s) and walks to THIS band to join it (+15 health to the band, +5%% %s in its ring and the %s SOLO). One %s a band.
+ru %s обучается в ближайшем Арсенале (%s, %d с) и идёт к ЭТОМУ оркестру, чтобы вступить в него (+15 здоровья оркестру, +5%% (%s) в его кольце и соло %s). Один %s на оркестр.
+
+> %d gold, %d powder
+ru Золото: %d, порох: %d
+
+> The Marching Band (Armoury, needs a Barracks): unarmed musicians who march behind your soldiers. A new band is a Drummer; train a Fifer and a Piper at the Armoury, one at a time: each walks to a band without one and joins it (RECRUIT on a band's card sends him to that band; right-click a band to send one there). Every instrument always gives your soldiers and guns within 5 tiles +5%: drums movement speed, fife reload (muskets, pistols, cannons, mortars; not a man out of shots), pipes melee damage. Its SOLO gives +30% for 8 s, then 45 s before that instrument may solo again; one solo at a time in a band. Several bands may play, but their rings don't add up. The ring changes colour in a solo, so the enemy sees it coming: kill the band and the music stops.
+ru Походный оркестр (Арсенал, нужны Казармы): безоружные музыканты, что маршируют за вашими солдатами. Новый оркестр это Барабанщик; обучайте в Арсенале Флейтиста и Волынщика по одному: каждый идёт к оркестру, где его ещё нет, и вступает в него (НАБРАТЬ на карточке оркестра отправляет его к этому оркестру; щелчок правой кнопкой по оркестру отправляет туда). Каждый инструмент всегда даёт вашим солдатам и орудиям в радиусе 5 клеток +5%: барабан к скорости движения, флейта к перезарядке (мушкеты, пистолеты, пушки, мортиры; не тому, у кого кончились заряды), волынка к урону в ближнем бою. Его СОЛО даёт +30% на 8 с, затем 45 с, пока этот инструмент снова сможет играть соло; в оркестре одно соло за раз. Играть могут несколько оркестров, но их кольца не складываются. В соло кольцо меняет цвет, так что враг видит его заранее: убейте оркестр, и музыка смолкнет.

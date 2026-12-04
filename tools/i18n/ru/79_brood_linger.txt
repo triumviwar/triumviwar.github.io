@@ -1,0 +1,34 @@
+# Russian for tools/i18n/79_brood_linger.txt (see docs/more_languages.md)
+
+> The Brood Mother is up: her swamp lingers %d s. The Rootmaws on it wait (no food) until she roots on it again.
+ru Матка поднялась: её болото держится %d с. Корнепасти на нём ждут (без пищи), пока она снова не укоренится на нём.
+
+> waiting
+ru ждёт
+
+> WAITING: THE MOTHER IS UP
+ru ЖДЁТ: МАТКА ПОДНЯЛАСЬ
+
+> HER SWAMP LINGERS
+ru ЕЁ БОЛОТО ДЕРЖИТСЯ
+
+> A Rootmaw roots again on its own spot.
+ru Корнепасть снова укореняется на своём месте.
+
+> The Brood Mother is up: her swamp fades over %d s. The Rootmaws on it drink less and less until she roots on it again.
+ru Матка поднялась: её болото исчезает за %d с. Корнепасти на нём пьют всё меньше, пока она снова не укоренится на нём.
+
+> A Mound Turtle is up: its swamp fades over %d s.
+ru Курганная черепаха поднялась: её болото исчезает за %d с.
+
+> fading
+ru исчезает
+
+> SWAMP FADING: DRINKS LESS
+ru БОЛОТО ИСЧЕЗАЕТ: ПЬЁТ МЕНЬШЕ
+
+> HER SWAMP FADES
+ru ЕЁ БОЛОТО ИСЧЕЗАЕТ
+
+> ITS SWAMP FADES
+ru ЕГО БОЛОТО ИСЧЕЗАЕТ

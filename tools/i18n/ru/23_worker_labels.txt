@@ -1,0 +1,115 @@
+# Russian for tools/i18n/23_worker_labels.txt (see docs/more_languages.md)
+
+> HAULERS
+ru КОНОВОДЫ
+
+> FARMERS
+ru ФЕРМЕРЫ
+
+> POWDER MAKERS
+ru ПОРОХОВЩИКИ
+
+> Farmers
+ru Фермеры
+
+> Powder makers
+ru Пороховщики
+
+> Drive
+ru Привод
+
+> Efficiency
+ru Эффективность
+
+> Haulers: %d assigned, %d needed
+ru Коноводы: назначено %d, нужно %d
+
+> %d of %d at work
+ru Работают: %d из %d
+
+> soil left %d%%
+ru осталось почвы: %d%%
+
+> saltpetre left %d%%
+ru осталось селитры: %d%%
+
+> ground left %d%%
+ru осталось земли: %d%%
+
+> %d tiles from the capital
+ru До столицы: %d кл.
+
+> %d tiles from the Mother
+ru До Матки: %d кл.
+
+> %d food left
+ru Осталось пищи: %d
+
+> %d food in it, %d in its ground
+ru Пищи в ней: %d, в её земле: %d
+
+> %d of %d free  ·  this base can use %d (up to %d)
+ru Свободно %d из %d  ·  этой базе нужно %d (до %d)
+
+> Nothing to haul yet: build a Horse Breeder, or put a Powder Wagon on SUPPLY.
+ru Возить пока нечего: постройте Конюшню или поставьте Пороховую повозку на СНАБЖЕНИЕ.
+
+> More haulers than needed: the spare Labourers could be farming.
+ru Коноводов больше, чем нужно: лишние Работники могли бы трудиться на ферме.
+
+> Labourers working the Farm. With all %d it ripens a %d-gold harvest every %d s; with nobody it grows at %d%% of that speed, and each farmer adds the same share: about %d gold a minute each. Harvests draw on the Town Hall's soil: once it is spent the Farm pays nothing.
+ru Работники на Ферме. При полном составе (%d) она даёт урожай в %d золота каждые %d с; без работников растёт на %d%% от этой скорости, и каждый фермер добавляет равную долю: около %d золота в минуту на каждого. Урожай берётся из почвы Ратуши: когда она истощена, Ферма ничего не приносит.
+
+> Labourers grinding the Town Hall's saltpetre into black powder, about %d powder a minute each (%d with all %d). Powder buys Musketeers and Powder Wagons and refills your soldiers' shots. Once the saltpetre is spent the Mill grinds nothing.
+ru Работники перемалывают селитру Ратуши в чёрный порох, около %d пороха в минуту каждый (%d при полном составе из %d). Порох нужен для Мушкетёров и Пороховых повозок и пополняет заряды ваших солдат. Когда селитра кончается, Мельница ничего не мелет.
+
+> Grubs carry food from this pit's ground to the Burrow. A trip from here pays about %d food, about %d a minute for each grub: the farther the pit, the more a trip pays (best about %d to %d tiles out). It takes %d grubs, one more for every %d tiles beyond %d, up to %d.
+ru Личинки носят пищу из земли этой ямы в Нору. Рейс отсюда приносит около %d пищи, около %d в минуту на каждую личинку: чем дальше яма, тем выгоднее рейс (лучше всего примерно от %d до %d кл.). Нужно личинок: %d, плюс одна за каждые %d кл. сверх %d, но не больше %d.
+
+> Food spilled on the ground by an uprooted Rootmaw (or a hauling one killed). Up to %d grubs carry it to the Brood Mother; a trip from here pays about %d food. It rots slowly.
+ru Пища, пролитая на землю снятой с корней Корнепастью (или убитой при перевозке). Личинки (до %d) несут её Матке; рейс отсюда приносит около %d пищи. Пища медленно гниёт.
+
+> Grubs carry the food this Rootmaw draws from its ground to the Brood Mother. A trip from here pays about %d food, about %d a minute for each grub: the farther from her, the more a trip pays. It takes %d grubs, one more for every %d tiles beyond %d from her, up to %d.
+ru Личинки носят Матке пищу, которую эта Корнепасть пьёт из земли. Рейс отсюда приносит около %d пищи, около %d в минуту на каждую личинку: чем дальше от Матки, тем выгоднее рейс. Нужно личинок: %d, плюс одна за каждые %d кл. сверх %d от Матки, но не больше %d.
+
+> The % is how hard it works now: its Winders' share x its DRIVE (100% when its ring meshes with the Clocktower's or a Mainspring's, 90, 80, 70% for each ring farther out; 0 unlinked)
+ru % показывает, насколько усердно здание работает сейчас: доля его Ключников x его ПРИВОД (100%, если его кольцо сцеплено с кольцом Часовой башни или Заводной пружины, 90, 80, 70% за каждое кольцо дальше; 0 без сцепки)
+
+> x the brass (a quarter once it is spent).
+ru x латунь (четверть, когда она исчерпана).
+
+> Winders winding the Cog Press: it presses cogs from the Clocktower's brass, %.1f a second with all %d; alone it makes %d%% of that and each Winder adds the same share, about %.2f a second.
+ru Ключники заводят Шестерёночный пресс: он прессует шестерни из латуни Часовой башни, %.1f в секунду при полном составе (%d); один пресс даёт %d%% от этого, и каждый Ключник добавляет равную долю, около %.2f в секунду.
+
+> Winders cranking the Mainspring: it winds Tension, %.1f a second with all %d; alone it makes %d%% of that and each Winder adds the same share, about %.2f a second. Winding stops when you hold what your Mainsprings store.
+ru Ключники крутят Заводную пружину: она накапливает натяжение, %.1f в секунду при полном составе (%d); одна даёт %d%% от этого, и каждый Ключник добавляет равную долю, около %.2f в секунду. Завод останавливается, когда натяжения столько, сколько вмещают ваши Заводные пружины.
+
+> How fast it works now: 100% when its gear ring meshes with the Clocktower's or a Mainspring's, 90%, 80%, 70% for each ring farther out, 0 when it is not linked to the gear field.
+ru Скорость работы сейчас: 100%, если его кольцо шестерён сцеплено с кольцом Часовой башни или Заводной пружины, 90%, 80%, 70% за каждое кольцо дальше, 0, если оно не связано с полем шестерён.
+
+> How hard it works now: the share of its crew at work x what is left of the reserve it draws on.
+ru Насколько усердно здание работает сейчас: доля работающих из его расчёта x остаток запаса, из которого оно берёт.
+
+> Winders carry the batteries it fills to an Ore Crusher, where the charge becomes ore: the farther a battery travels, the more it holds.
+ru Ключники носят заряженные батареи к Рудодробилке, где заряд становится рудой: чем дальше несут батарею, тем больше в ней заряда.
+
+> %d for the Horse Breeder(s)
+ru %d для Конюшен
+
+> %d for powder: %d wagon(s) about %d tiles from a Powder Mill, using about 1 keg every %s s
+ru %d для пороха: повозок %d, примерно в %d кл. от Пороховой мельницы, расход около 1 бочонка каждые %s с
+
+> Needed %d: %s.
+ru Нужно %d: %s.
+
+> The base could use more than %d: build another Town Hall nearer the fighting.
+ru Базе нужно больше %d: постройте ещё одну Ратушу ближе к боям.
+
+> Haulers are Labourers you right-click onto the Town Hall. They lead new horses from the Horse Breeder to the Barracks or Foundry, bring spare horses to guns and wagons short of a team, and carry powder kegs from a Powder Mill to Powder Wagons on SUPPLY. The base can use 1 for each Horse Breeder, and for each wagon on SUPPLY that is being drawn from as many as keep its kegs coming: the kegs it uses a second x the walk from the Mill and back (at least 1). A hauler who finds the wagon full waits by it, following it with his keg, and hands it over when there is room. Up to %d in all.
+ru Коноводы: это Работники, которых вы отправили правым щелчком на Ратушу. Они ведут новых лошадей из Конюшни в Казармы или Литейню, приводят запасных лошадей к пушкам и повозкам без полной упряжки и носят бочонки пороха от Пороховой мельницы к Пороховым повозкам на СНАБЖЕНИИ. Базе нужен 1 на каждую Конюшню, а на каждую повозку на СНАБЖЕНИИ, из которой берут порох, столько, чтобы бочонки не кончались: расход бочонков в секунду x путь от Мельницы и обратно (не меньше 1). Коновод, который застал повозку полной, ждёт рядом, идёт за ней с бочонком и отдаёт его, когда появится место. Всего не больше %d.
+
+> Hauler: waiting by the wagon for room (keg in hand; it blows up if he's killed!)
+ru Коновод: ждёт у повозки, пока появится место (с бочонком в руках; если его убьют, бочонок взорвётся!)
+
+> Hauler: picking up a dropped powder keg.
+ru Коновод: подбирает брошенный бочонок пороха.

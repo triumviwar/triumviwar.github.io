@@ -1,0 +1,421 @@
+# Russian for tools/i18n/campaign/d10_jungle.txt (see docs/more_languages.md)
+
+> The Fort of Óbidos
+ru Форт Обидуса
+
+> Óbidos' church
+ru Церковь Обидуса
+
+> The column's quarters
+ru Квартиры колонны
+
+> Óbidos' palisade
+ru Частокол Обидуса
+
+> The Fort of Óbidos must stand.
+ru Форт Обидуса должен устоять.
+
+> THE UPRIVER BATTERY: when the Barra fell, the swarm came down as far as Óbidos' outwork west of the fort. Retake it: kill every creature on the little rise west of the gate ({bat_left} left).
+ru БАТАРЕЯ ВЫШЕ ПО РЕКЕ: когда пала Барра, рой спустился до самого внешнего укрепления Обидуса к западу от форта. Отбейте его: убейте всех тварей на небольшом холме к западу от ворот (осталось: {bat_left}).
+
+> Retake the upriver battery west of the gate: {bat_left} left.
+ru Отбейте батарею к западу от ворот: осталось {bat_left}.
+
+> THE FOG ON THE RIVER: under the canopy the forest is dark, and whatever is in it stays hidden. Send Father Inácio's balloon west over the water to the island (select it, right-click there) and keep it there while he looks: from up there he sees where they root.
+ru ТУМАН НАД РЕКОЙ: под пологом леса темно, и всё, что в нём, остаётся скрытым. Отправьте аэростат отца Инасиу на запад над водой к острову (выберите его, правый щелчок там) и держите его там, пока он смотрит: сверху он видит, где они укореняются.
+
+> Fly Father Inácio's balloon west to the island.
+ru Отправьте аэростат отца Инасиу на запад к острову.
+
+> Hold Óbidos meanwhile: creatures come out of the forest at the west gate. The Barracks and the Foundry in the fort are the column's: train there.
+ru Тем временем удерживайте Обидус: твари выходят из леса к западным воротам. Казармы и Литейня в форте принадлежат колонне: обучайте там.
+
+> THE NESTS: break every forward Mother rooted on the river ({fwd_killed} of {fwd_n}). While one stands, what she lays comes down the levee to Óbidos. The balloon spots for the guns: they fire as far as it sees.
+ru ГНЁЗДА: уничтожьте все передовые Матки, укоренённые на реке ({fwd_killed} из {fwd_n}). Пока стоит хоть одна, её потомство спускается по дамбе к Обидусу. Аэростат корректирует огонь: пушки бьют так далеко, как он видит.
+
+> Break the forward Mothers: {fwd_killed} of {fwd_n}.
+ru Уничтожьте передовые Матки: {fwd_killed} из {fwd_n}.
+
+> UPRIVER: Father Inácio saw only so far. More of them root up the west creek and on the upriver bank, still under the fog: fly the balloon west to find them.
+ru ВВЕРХ ПО РЕКЕ: отец Инасиу видел не всё. Другие укореняются вверх по западному ручью и на верхнем берегу, всё ещё в тумане: отправьте аэростат на запад, чтобы найти их.
+
+> The rains come back in {clock:nests}: then the flood carries what the nests lay down to the river towns.
+ru Дожди вернутся через {clock:nests}: тогда паводок понесёт потомство гнёзд к речным городам.
+
+> THE ISLAND: cross the shallows to Lindqvist's old island and break the swarm's oldest ground on the fazenda's ruins: the old mound and its Rootmaws ({isl_left} left).
+ru ОСТРОВ: переправьтесь через отмели на старый остров Линдквиста и уничтожьте самую старую землю роя на руинах фазенды: старый курган и его Корнепасти (осталось: {isl_left}).
+
+> Break the old ground on the island: {isl_left} left.
+ru Уничтожьте старую землю на острове: осталось {isl_left}.
+
+> THE LAST WAVE: it comes down the levee from upriver, to the island and to Óbidos. Break it, or hold until it ebbs.
+ru ПОСЛЕДНЯЯ ВОЛНА: она спускается по дамбе сверху, к острову и к Обидусу. Разбейте её или держитесь, пока она не отхлынет.
+
+> It ebbs in {clock:ebb}.
+ru Отхлынет через {clock:ebb}.
+
+> Bring the swarm's forward Mothers down to one before the dry season ({clock:dry}).
+ru Сократите передовые Матки роя до одной до сухого сезона ({clock:dry}).
+
+> HOLD THE RIVER: keep at least two of your forward Mothers alive until the dry season ({fwd_left} alive). Lay at them; GROW one and lay a Mist Toad, and cover them with FOG when the guns come.
+ru УДЕРЖИТЕ РЕКУ: сохраните хотя бы две свои передовые Матки до сухого сезона (живых: {fwd_left}). Откладывайте у них яйца; используйте РАСТИ на одной и отложите Туманную жабу, а когда придут пушки, укройте их ТУМАНОМ.
+
+> Keep two forward Mothers alive: {fwd_left} alive.
+ru Сохраните две передовые Матки: живых {fwd_left}.
+
+> OR BREAK ÓBIDOS: break the fort's keep on the bluff over the narrows. Brutes break palisades.
+ru ИЛИ СЛОМИТЕ ОБИДУС: уничтожьте донжон форта на утёсе над узостью. Громилы ломают частоколы.
+
+> The dry season in {clock:dry}: the river falls and the column must go home.
+ru Сухой сезон через {clock:dry}: река спадёт, и колонне придётся уйти домой.
+
+> Óbidos and the lower Amazon, 2780. The army's jungle column breaks the swarm's nests on the river, Valadares leading it, Father Inácio's balloon above.
+ru Обидус и нижняя Амазонка, 2780 год. Армейская колонна в джунглях уничтожает гнёзда роя на реке; ведёт её Валадарис, над ней аэростат отца Инасиу.
+
+> FRESH: the swarm first. Its nests are young below the Barra.
+ru СВЕЖИЙ: сначала рой. Его гнёзда ниже Барры ещё молоды.
+
+> GROWN: the city first. A year on, the swarm has spread down the rivers.
+ru РАЗРОСШИЙСЯ: сначала город. Через год рой расползся вниз по рекам.
+
+> The Jungle Column
+ru Колонна в джунглях
+
+> Valadares and the army's jungle column at Óbidos: the line, the riders, two guns and Father Inácio's balloon; the fort's garrison.
+ru Валадарис и армейская колонна в джунглях у Обидуса: строй, всадники, две пушки и аэростат отца Инасиу; гарнизон форта.
+
+> The Brood rooted on the lower Amazon: forward Mothers on the banks and the creeks, and what they lay.
+ru Выводок, укоренившийся на нижней Амазонке: передовые Матки на берегах и ручьях и их потомство.
+
+> Father Inácio
+ru Отец Инасиу
+
+> The captain of Óbidos
+ru Капитан Обидуса
+
+> The army split at the São Francisco. One column went up the rivers, and Valadares led it.
+ru Армия разделилась у Сан-Франсиску. Одна колонна пошла вверх по рекам, и вёл её Валадарис.
+
+> We went north first. The swarm was young on the lower river then.
+ru Мы пошли на север первыми. Тогда рой на нижней реке был ещё молод.
+
+> We went north last. The swarm had a year on the rivers without us.
+ru Мы пошли на север последними. У роя был год на реках без нас.
+
+> Valadares, you know the rivers. Take the column to Óbidos and break their nests before the rains.
+ru Валадарис, вы знаете реки. Ведите колонну к Обидусу и уничтожьте их гнёзда до дождей.
+
+> And take the priest with the balloon. He swears he can see the whole river from up there.
+ru И возьмите священника с аэростатом. Он клянётся, что оттуда видит всю реку.
+
+> Óbidos, on the narrows of the Amazon, 2780. The fog lay on the water every morning.
+ru Обидус, на узости Амазонки, 2780 год. Каждое утро на воде лежал туман.
+
+> I had walked those banks for ten years. I could not see a thing under that canopy.
+ru Десять лет я ходил по этим берегам. Под этим пологом я не видел ничего.
+
+> Valadares wrote this down as it happened. Here is how it would have gone if the river had been theirs.
+ru Валадарис записывал это по ходу дела. А вот как всё пошло бы, если бы река была их.
+
+> The lower Amazon. Forward Mothers rooted on the banks and up the creeks; a column of the Crown at Óbidos.
+ru Нижняя Амазонка. Передовые Матки укоренились на берегах и вверх по ручьям; колонна Короны в Обидусе.
+
+> The forest is dark under the canopy. Whatever roots in it, we will not see it from the ground.
+ru Под пологом леса темно. Что бы там ни укоренилось, с земли мы этого не увидим.
+
+> Then let me go up, Senhor Valadares. The sky over a river is the clearest map God ever drew.
+ru Тогда позвольте мне подняться, сеньор Валадарис. Небо над рекой: самая ясная карта, какую когда-либо рисовал Господь.
+
+> Father Inácio's balloon is yours. Select it and send it west over the water to the island: what it flies over is mapped, and the creatures there can be seen.
+ru Аэростат отца Инасиу ваш. Выберите его и отправьте на запад над водой к острову: всё, над чем он пролетает, наносится на карту, и тварей там становится видно.
+
+> Keep the line at the west gate meanwhile. The Barracks and the Foundry in the fort train for the column.
+ru Тем временем держите строй у западных ворот. Казармы и Литейня в форте обучают для колонны.
+
+> I know their road down from the plateau: the east creek. That much I have drawn already.
+ru Я знаю их дорогу вниз с плато: восточный ручей. Это я уже нанёс на карту.
+
+> My map of the plateau is under seal in Rome. I know nothing of their road that the priest cannot see.
+ru Моя карта плато лежит под печатью в Риме. Об их дороге я не знаю ничего такого, чего священник не увидит.
+
+> The Barra's lower town burned two years ago. We rebuilt it on the bluff. I think of it every time I see a roof.
+ru Нижний город Барры сгорел два года назад. Мы отстроили его на утёсе. Я вспоминаю об этом всякий раз, когда вижу крышу.
+
+> Senhor! Something moving in the trees west of the gate. We cannot see what.
+ru Сеньор! Что-то движется в деревьях к западу от ворот. Не видно, что.
+
+> Creatures come out of the forest at Óbidos' west gate.
+ru Твари выходят из леса к западным воротам Обидуса.
+
+> Line, at the gate. Let them come into the open.
+ru Строй, к воротам. Пусть выйдут на открытое место.
+
+> Up we go! Mind the rope, my sons, it is the only one I have.
+ru Поднимаемся! Осторожнее с верёвкой, сыны мои, она у меня одна.
+
+> Hold her here a little, the wind is kind. I am counting.
+ru Подержите её здесь немного, ветер добрый. Я считаю.
+
+> The Mother lays as the column comes: young ones out of the swamp round her.
+ru Матка откладывает яйца, пока подходит колонна: молодняк выходит из болота вокруг неё.
+
+> Higher than the herons now. The fog is under me like milk in a bowl.
+ru Уже выше цапель. Туман подо мной, как молоко в миске.
+
+> Senhor Valadares! Those of us who got out of the Barra. They are on the old battery, west of the gate. They came down after us.
+ru Сеньор Валадарис! Те из нас, кто выбрался из Барры. Они на старой батарее к западу от ворот. Пришли вслед за нами.
+
+> Then we take it back before anything else. The guns there cover the levee.
+ru Тогда сначала отобьём её. Пушки там прикрывают дамбу.
+
+> The upriver battery is the Crown's again. The Barra's survivors come out of the fort to man it.
+ru Батарея выше по реке снова у Короны. Уцелевшие из Барры выходят из форта, чтобы встать к орудиям.
+
+> There! I see the river from the narrows to the bend. The island in the middle, and a ruin on it.
+ru Вот! Я вижу реку от теснины до излучины. Остров посередине, а на нём руины.
+
+> On the banks, where the ground is dry, the green has gone bare in rings. Something great lies in each ring.
+ru По берегам, где земля сухая, зелень вытерта кольцами. В каждом кольце лежит что-то огромное.
+
+> I count them for you, Senhor. Mark them on your map, and God keep the men who go in under those trees.
+ru Я сосчитаю их для вас, сеньор. Отметьте их на карте, и храни Господь тех, кто пойдёт под эти деревья.
+
+> Forward Mothers, rooted where the bank is dry. Every one of them is a wave at our gate.
+ru Передовые Матки, укоренившиеся там, где берег сух. Каждая из них означает волну у наших ворот.
+
+> A canoe comes down from the creeks with word of where they root. The column has it now, if not from above.
+ru С протоков спускается каноэ с вестью о том, где они укоренились. Теперь колонна знает, пусть и не сверху.
+
+> Break each forward Mother. While one stands, what she lays comes down the levee. The rains come back before long.
+ru Уничтожьте каждую передовую Матку. Пока хоть одна стоит, всё, что она откладывает, спускается по дамбе. Скоро вернутся дожди.
+
+> Riders to the near one on the bank. The guns behind them, under the priest.
+ru Всадники к ближней на берегу. Пушки за ними, под присмотром священника.
+
+> There is more up the west creek, Senhor, and on the upriver bank. I cannot see through it from here.
+ru Есть ещё выше по западному протоку, сеньор, и на верхнем берегу. Отсюда я сквозь это не вижу.
+
+> From over the west creek the priest sees two more rings on the bank.
+ru Из-за западного протока священник видит на берегу ещё два кольца.
+
+> A wave comes down the levee to the west gate.
+ru По дамбе к западным воротам спускается волна.
+
+> At the gate again, Senhor! Canister!
+ru Снова у ворот, сеньор! Картечью!
+
+> A forward Mother is broken. Her ground stops creeping, and her waves stop.
+ru Передовая Матка уничтожена. Её земля перестаёт расползаться, и волны прекращаются.
+
+> One less. Mark it, Father.
+ru Одной меньше. Отметьте, отче.
+
+> A Mist Toad by the nest lays a fog bank: shots into it miss half the time. Go in with bayonets, or wait for it to thin.
+ru Туманная жаба у гнезда выпускает стену тумана: выстрелы в неё мажут в половине случаев. Идите в штыки или ждите, пока туман рассеется.
+
+> Fog out of a toad's throat. I have seen everything now.
+ru Туман из жабьей глотки. Теперь я видел всё.
+
+> I used the old lure once, at the Barra. God forgive me, I kept the recipe. Once more, under our guns.
+ru Однажды, в Барре, я уже пользовался старой приманкой. Прости меня Господь, я сохранил рецепт. Ещё один раз, под нашими пушками.
+
+> The wave turns off the levee toward the lure post, into the open ground under the guns.
+ru Волна сворачивает с дамбы к столбу с приманкой, на открытое место под пушками.
+
+> Every forward Mother on this river is broken.
+ru Все передовые Матки на этой реке уничтожены.
+
+> With the rains the nests still rooted send everything they have laid down the levee at once: THE FLOOD comes at Óbidos.
+ru С дождями ещё укоренённые гнёзда разом пускают по дамбе всё, что отложили: на Обидус идёт ПОТОП.
+
+> A boat from Ruggieri's army comes down to Óbidos' landing with the column's pay and powder: train at the Barracks and the Foundry.
+ru Лодка из армии Руджери спускается к пристани Обидуса с жалованьем и порохом для колонны: обучайте войска в Казармах и Литейне.
+
+> The rains come back. The nests still rooted will send their young down with the flood.
+ru Дожди возвращаются. Ещё укоренённые гнёзда пошлют свой молодняк вниз вместе с паводком.
+
+> Lindqvist's island. Their oldest ground is on the ruins of his house. Over the shallows, and burn it.
+ru Остров Линдквиста. Их самая старая земля лежит на руинах его дома. Через отмели, и сожгите её.
+
+> Cross either shallows to the island. The old mound and its Rootmaws sit on the fazenda's ruins.
+ru Переправьтесь на остров по любой из отмелей. Старый курган и его Корнепасти стоят на руинах фазенды.
+
+> I see the ruin plainly now. The ground round it is the colour of a bruise.
+ru Теперь я ясно вижу руины. Земля вокруг цвета синяка.
+
+> The old mound is broken. The ruins burn, and the ground round them goes grey.
+ru Старый курган уничтожен. Руины горят, и земля вокруг сереет.
+
+> Senhor! Up the levee, out of the west: more than I can count. Coming down to the island and to the town both.
+ru Сеньор! Вверх по дамбе, с запада: больше, чем я могу сосчитать. Идут и на остров, и на город.
+
+> The last wave comes down the levee from upriver. Break it, or hold until it ebbs.
+ru Последняя волна спускается по дамбе сверху по реке. Разбейте её или держитесь, пока она не схлынет.
+
+> We hold the gate, Senhor! Mind the island!
+ru Мы держим ворота, сеньор! Следите за островом!
+
+> More come down the levee to the place where the lure was set. They follow the smell of it.
+ru Ещё больше спускается по дамбе к месту, где стояла приманка. Они идут на её запах.
+
+> The last wave ebbs. What is left of it goes back up the levee into the fog.
+ru Последняя волна схлынула. Остатки уходят вверх по дамбе, в туман.
+
+> Ring the bell in Óbidos. Then count the men.
+ru Звоните в колокол Обидуса. Потом пересчитайте людей.
+
+> From up here the river is quiet. I will say Mass for them all on the island, if you let me land.
+ru Отсюда, сверху, река спокойна. Я отслужу мессу за всех на острове, если позволите мне спуститься.
+
+> I am hit. It is the arm, it will do. Hold the gate.
+ru Я ранен. Это рука, ничего страшного. Держите ворота.
+
+> They have torn the silk! I am coming down, Senhor, slowly, I hope.
+ru Они порвали шёлк! Я спускаюсь, сеньор, надеюсь, медленно.
+
+> The Fort of Óbidos is broken. The narrows are the swarm's.
+ru Форт Обидус пал. Теснина досталась рою.
+
+> Your forward Mothers are rooted on the river's banks and up the creeks. Lay at them; your grubs make Rootmaws on their swamp for food.
+ru Ваши передовые Матки укоренились на берегах реки и вверх по протокам. Откладывайте у них; ваши Личинки превращаются в Корнепасти на их болоте и добывают пищу.
+
+> The Mother at the creek mouth is grown to her third stage, the Venom Sire rooted by her: she can lay Mist Toads. Research FOG on the Sire's card.
+ru Матка у устья протока выросла до третьей стадии, рядом с ней укоренился Ядовитый самец: она может откладывать Туманных жаб. Исследуйте ТУМАН на карточке Самца.
+
+> The column comes out of Óbidos with its guns, the balloon over it.
+ru Колонна выходит из Обидуса с пушками, над ней аэростат.
+
+> Boats come up from downriver: more men for Óbidos.
+ru Снизу по реке поднимаются лодки: подкрепление для Обидуса.
+
+> Riders come out of Óbidos to look at the nearest nest.
+ru Всадники выезжают из Обидуса осмотреть ближайшее гнездо.
+
+> One of your forward Mothers is broken.
+ru Одна из ваших передовых Маток уничтожена.
+
+> The dry season comes and the river falls. The column goes home, and the swarm is still rooted on the river.
+ru Наступает сухой сезон, и река мелеет. Колонна уходит домой, а рой всё так же укоренён на реке.
+
+> Only one forward Mother is left on the river. The column has broken the nests.
+ru На реке осталась лишь одна передовая Матка. Колонна разбила гнёзда.
+
+> We broke their ground on the island and burned the ruin over it. Father Inácio said Mass there.
+ru Мы уничтожили их землю на острове и сожгли руины над ней. Отец Инасиу отслужил там мессу.
+
+> We did not reach the island in time. Their old ground is still there, under the ruin.
+ru Мы не успели дойти до острова. Их старая земля всё ещё там, под руинами.
+
+> Every nest on the river was broken before the rains. The towns below Óbidos had a quiet year.
+ru Все гнёзда на реке были уничтожены до дождей. Города ниже Обидуса прожили спокойный год.
+
+> Some of the nests outlived the rains. We held Óbidos; the river above it we only watched.
+ru Некоторые гнёзда пережили дожди. Мы удержали Обидус; за рекой выше него мы лишь следили.
+
+> The priest stayed with the army. The men made him their chaplain, and he flew that patched balloon over every camp we made.
+ru Священник остался с армией. Солдаты сделали его своим капелланом, и он поднимал свой залатанный аэростат над каждым нашим лагерем.
+
+> That was the jungle front. Valadares held the river, and a priest in a basket showed him where.
+ru Таков был фронт в джунглях. Валадарис удержал реку, а священник в корзине показал ему, где.
+
+> The Queen was never on that map. She was further up, beyond anything we had drawn.
+ru Королевы на той карте не было никогда. Она была дальше, за пределами всего, что мы нанесли.
+
+> That is not how it went. Valadares broke their nests on the river. But I have kept this page.
+ru Всё было не так. Валадарис уничтожил их гнёзда на реке. Но эту страницу я сохранил.
+
+> The column went home with the dry season. The swarm stayed rooted on the lower river.
+ru С сухим сезоном колонна ушла домой. Рой остался укоренённым в нижнем течении.
+
+> Óbidos on the narrows of the Amazon, 2780: the fog on the water.
+ru Обидус на теснине Амазонки, 2780: туман над водой.
+
+> Father Inácio's balloon over the canopy.
+ru Аэростат отца Инасиу над пологом леса.
+
+> The nests burn.
+ru Гнёзда горят.
+
+> Mass on the island, at the fazenda's ruins.
+ru Месса на острове, у руин фазенды.
+
+> Óbidos on the lower Amazon, 2780. You are Valadares and the army's jungle column: the line, the riders, two guns, a Powder Wagon and Father Inácio's balloon. Óbidos' garrison holds the fort.
+ru Обидус в нижнем течении Амазонки, 2780. Вы Валадарис и армейская колонна в джунглях: строй, всадники, две пушки, Пороховая повозка и аэростат отца Инасиу. Гарнизон Обидуса держит форт.
+
+> The forest is dark under the fog: send the balloon over the river to find the swarm's forward Mothers, then break each one before the rains. Last, cross to Lindqvist's old island and burn their oldest ground.
+ru Лес под туманом темён: пошлите аэростат над рекой найти передовые Матки роя, затем уничтожьте каждую до дождей. Напоследок переправьтесь на старый остров Линдквиста и сожгите их самую старую землю.
+
+> The lower Amazon, 2780. You are the swarm: forward Mothers rooted on the banks and up the creeks, and what they lay.
+ru Нижнее течение Амазонки, 2780. Вы рой: передовые Матки, укоренённые на берегах и вверх по протокам, и всё, что они откладывают.
+
+> A column of the Crown comes out of Óbidos with guns and a balloon. Keep two of your Mothers alive until the dry season, or break the fort's keep.
+ru Колонна Короны выходит из Обидуса с пушками и аэростатом. Сохраните двух своих Маток живыми до сухого сезона или разрушьте главную башню форта.
+
+> The River Holds
+ru Река выстояла
+
+> {fwd_killed} of the {fwd_n} forward Mothers broken.
+ru Уничтожено передовых Маток: {fwd_killed} из {fwd_n}.
+
+> Every nest was broken before the rains.
+ru Все гнёзда были уничтожены до дождей.
+
+> Some nests outlived the rains.
+ru Некоторые гнёзда пережили дожди.
+
+> The swarm's oldest ground on the island was burned.
+ru Самая старая земля роя на острове сожжена.
+
+> The River Stays Green
+ru Река осталась зелёной
+
+> {fwd_left} forward Mothers still rooted on the river.
+ru Передовых Маток ещё укоренено на реке: {fwd_left}.
+
+> NEW: THE OBSERVATION BALLOON. Father Inácio's: it flies over the forest and sees 14 tiles round it, so your Field Cannons can fire as far as they reach at what it sees. Here the land under the canopy stays dark until a balloon has flown over it. The Foundry at Óbidos builds more; it can also carry four men over the flood.
+ru НОВОЕ: АЭРОСТАТ НАБЛЮДЕНИЯ. Аэростат отца Инасиу: он летит над лесом и видит на 14 клеток вокруг, так что ваши Полевые пушки бьют на полную дальность по тому, что он видит. Здесь земля под пологом леса остаётся тёмной, пока над ней не пролетит аэростат. Литейня в Обидусе строит новые; аэростат также может перенести четверых над паводком.
+
+> NEW: THE MIST TOAD. Laid by a Mother grown to her third stage with the Venom Sire rooted beside her: a slow swamp caster. Its TONGUE drags one enemy to its feet; its spells need research.
+ru НОВОЕ: ТУМАННАЯ ЖАБА. Её откладывает Матка третьей стадии, рядом с которой укоренён Ядовитый самец: медленный болотный заклинатель. Её ЯЗЫК подтягивает одного врага к её ногам; её чары требуют исследований.
+
+> NEW: FOG BANK. Research it on the Venom Sire's card: a Mist Toad lays a fog bank where shots fired from or into it miss half the time. Lay it over your Mothers when the guns come.
+ru НОВОЕ: СТЕНА ТУМАНА. Исследуйте на карточке Ядовитого самца: Туманная жаба выпускает стену тумана, в которой выстрелы изнутри и снаружи мажут в половине случаев. Накрывайте ею своих Маток, когда подходят пушки.
+
+> NEW: MIASMA. Research it on the Venom Sire's card: a Mist Toad lays a green cloud in which the Brood heal. Lay it where your creatures fight.
+ru НОВОЕ: МИАЗМЫ. Исследуйте на карточке Ядовитого самца: Туманная жаба выпускает зелёное облако, в котором Выводок лечится. Ставьте его там, где сражаются ваши существа.
+
+> Father Inácio Lourenço, priest and aeronaut, in his own balloon: he sees over the canopy.
+ru Отец Инасиу Лоуренсу, священник и воздухоплаватель, в собственном аэростате: он видит поверх полога леса.
+
+> A Brood Mother of the swarm, rooted on the river's bank: what she lays comes down the levee.
+ru Матка роя, укоренённая на берегу реки: всё, что она откладывает, спускается по дамбе.
+
+> The old mound
+ru Старый курган
+
+> The swarm's oldest ground, on the ruins of Lindqvist's fazenda: a great Mound Turtle rooted there for years.
+ru Самая старая земля роя, на руинах фазенды Линдквиста: здесь годами укоренена огромная Курганная черепаха.
+
+> The captain of the fort at Óbidos, on the narrows of the Amazon.
+ru Капитан форта в Обидусе, на теснине Амазонки.
+
+> The jungle column came home, Highness. Valadares sends you a map drawn from a balloon. I have hung it in the armoury.
+ru Колонна из джунглей вернулась, Ваше высочество. Валадарис шлёт вам карту, снятую с аэростата. Я повесил её в арсенале.
+
+> Valadares broke every nest on the lower river before the rains. A priest in a basket showed him where.
+ru Валадарис уничтожил все гнёзда в нижнем течении до дождей. Священник в корзине показал ему, где.
+
+> Valadares held Óbidos. Some of their nests outlived the rains, and the river above it was theirs that year.
+ru Валадарис удержал Обидус. Некоторые их гнёзда пережили дожди, и в тот год река выше него была их.
+
+> Óbidos, the lower Amazon. The column's work is done; the priest's balloon has mapped the river from the narrows to the bend.
+ru Обидус, нижнее течение Амазонки. Колонна сделала своё дело; аэростат священника нанёс на карту реку от теснины до излучины.
+
+> Father Inácio drew the river from above. My maps are better for it. I tell him so, and he laughs.
+ru Отец Инасиу нарисовал реку сверху. Мои карты от этого стали лучше. Я говорю ему об этом, а он смеётся.
+
+> We burned the old ground on Lindqvist's island. The ruin is ash. I did not feel what I thought I would.
+ru Мы сожгли старую землю на острове Линдквиста. От руин остался пепел. Я почувствовал не то, чего ждал.
+
+> In that telling the river stayed green. In mine we broke the nests, and I was there.
+ru В том рассказе река осталась зелёной. В моём мы уничтожили гнёзда, и я был там.

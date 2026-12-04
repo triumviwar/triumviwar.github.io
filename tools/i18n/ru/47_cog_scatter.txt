@@ -1,0 +1,31 @@
+# Russian for tools/i18n/47_cog_scatter.txt (see docs/more_languages.md)
+
+> SCATTER COGS
+ru РАЗБРОСАТЬ ШЕСТЕРНИ
+
+> Scatter cogs
+ru Разбросать шестерни
+
+> Tap a spot within %d tiles (it rolls closer if it must): the key arm winds, then the hopper flings cogs, bolts and springs that litter a circle of %.1f tiles for %d s. Enemies on the ground in the litter move %d%% slower (their attacks are not slowed); flyers and your own units are not slowed. The hopper refills in %d s.
+ru Коснитесь точки в пределах %d клеток (если нужно, она сдвинется ближе): ключ заводится, затем бункер швыряет шестерни, болты и пружины, усеивая круг в %.1f клетки на %d с. Наземные враги в этом мусоре движутся на %d%% медленнее (их атаки не замедляются); летуны и ваши юниты не замедляются. Бункер наполняется за %d с.
+
+> %d cogs  ·  %d s
+ru Шестерни: %d  ·  %d с
+
+> Only a Great Winder can SCATTER COGS.
+ru Только Великий ключник может РАЗБРОСАТЬ ШЕСТЕРНИ.
+
+> The hopper is still filling: SCATTER COGS in %d s.
+ru Бункер ещё наполняется: РАЗБРОСАТЬ ШЕСТЕРНИ через %d с.
+
+> Not enough cogs: SCATTER COGS needs %d.
+ru Не хватает шестерён: для РАЗБРОСА ШЕСТЕРЁН нужно %d.
+
+> Tap where to SCATTER COGS (enemies on the ground in the litter are slowed)
+ru Коснитесь, где РАЗБРОСАТЬ ШЕСТЕРНИ (наземные враги в мусоре замедляются)
+
+> Click where to SCATTER COGS (enemies on the ground in the litter are slowed)
+ru Щёлкните, где РАЗБРОСАТЬ ШЕСТЕРНИ (наземные враги в мусоре замедляются)
+
+> %d cogs: litters %.1f tiles for %d s; enemies on the ground in it move %d%% slower.
+ru Шестерни: %d; усеивает %.1f клетки на %d с; наземные враги в мусоре движутся на %d%% медленнее.

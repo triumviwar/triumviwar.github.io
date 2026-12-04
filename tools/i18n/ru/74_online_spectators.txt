@@ -1,0 +1,79 @@
+# Russian for tools/i18n/74_online_spectators.txt (see docs/more_languages.md)
+
+> Join as a SPECTATOR: watch every side, give no orders. Also joins a match already under way.
+ru Войти ЗРИТЕЛЕМ: смотреть за всеми сторонами, не отдавая приказов. Можно войти и в уже идущий матч.
+
+> You are a SPECTATOR: you will see every side and give no orders. Pick a faction under SPECTATORS to take a free seat.
+ru Вы ЗРИТЕЛЬ: вы видите все стороны и не отдаёте приказов. Выберите фракцию под ЗРИТЕЛЯМИ, чтобы занять свободное место.
+
+> SPECTATOR in your FACTION list: watch instead of playing.
+ru ЗРИТЕЛЬ в списке ФРАКЦИЯ: смотреть вместо игры.
+
+> SPECTATORS TALK TO PLAYERS: ON
+ru ЗРИТЕЛИ ГОВОРЯТ С ИГРОКАМИ: ВКЛ
+
+> SPECTATORS TALK TO PLAYERS: OFF
+ru ЗРИТЕЛИ ГОВОРЯТ С ИГРОКАМИ: ВЫКЛ
+
+> Off: spectators chat among themselves only. They see every side, so their words could help a player.
+ru Выкл: зрители переписываются только между собой. Они видят все стороны, поэтому их слова могли бы помочь игроку.
+
+> SPECTATOR (WATCH)
+ru ЗРИТЕЛЬ (СМОТРЕТЬ)
+
+> SPECTATORS (%d)
+ru ЗРИТЕЛИ (%d)
+
+> watching: every side, no orders
+ru просмотр: все стороны, без приказов
+
+> YOU (SPECTATOR)
+ru ВЫ (ЗРИТЕЛЬ)
+
+> SPECTATOR %d
+ru ЗРИТЕЛЬ %d
+
+> SPECTATOR
+ru ЗРИТЕЛЬ
+
+> ping %d ms
+ru пинг %d мс
+
+> TAKE A SEAT
+ru ЗАНЯТЬ МЕСТО
+
+> Pick a faction to play in the free seat.
+ru Выберите фракцию, чтобы играть на свободном месте.
+
+> A spectator joined.
+ru Зритель вошёл.
+
+> A spectator left.
+ru Зритель вышел.
+
+> A friend watches as a spectator.
+ru Друг смотрит как зритель.
+
+> A spectator took a seat.
+ru Зритель занял место.
+
+> Every spectator's place is taken.
+ru Все места зрителей заняты.
+
+> No free seat: every player's place is taken.
+ru Нет свободного места: все места игроков заняты.
+
+> This match is already over.
+ru Этот матч уже закончен.
+
+> The match has begun and every spectator's place is taken.
+ru Матч начался, и все места зрителей заняты.
+
+> You are watching: spectators give no orders.
+ru Вы смотрите: зрители не отдают приказов.
+
+> WATCHING ONLINE\nIn a friend's room pick SPECTATOR in your FACTION list, or press WATCH instead of JOIN (it also joins a match already under way): you leave the players' seats and are listed apart, under SPECTATORS (up to 4; they don't count as players). In the match you see every side with VIEW, PRODUCTION and ARMY & STRUCTURES, give no orders, and chat with the other spectators only, unless the host turns on SPECTATORS TALK TO PLAYERS. A spectator leaving changes nothing for the players. After the end you get the host's whole replay, as the players do.
+ru ПРОСМОТР ПО СЕТИ\nВ комнате друга выберите ЗРИТЕЛЬ в списке ФРАКЦИЯ или нажмите СМОТРЕТЬ вместо ВОЙТИ (так можно войти и в уже идущий матч): вы покидаете места игроков и значитесь отдельно, под ЗРИТЕЛЯМИ (до 4; они не считаются игроками). В матче вы видите все стороны через ОБЗОР, ПРОИЗВОДСТВО и АРМИЯ И ЗДАНИЯ, не отдаёте приказов и переписываетесь только с другими зрителями, если создатель не включит ЗРИТЕЛИ ГОВОРЯТ С ИГРОКАМИ. Уход зрителя ничего не меняет для игроков. После конца вы получаете полный повтор создателя, как и игроки.
+
+> A player paused the match: a player resumes it.
+ru Игрок поставил матч на паузу: продолжить может игрок.

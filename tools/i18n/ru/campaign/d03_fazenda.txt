@@ -1,0 +1,430 @@
+# Russian for tools/i18n/campaign/d03_fazenda.txt (see docs/more_languages.md)
+
+> The big house
+ru Большой дом
+
+> The cane field
+ru Тростниковое поле
+
+> Move the stock into the deep forest, north of the creek: {deep} of {young_n} there. A creature follows orders only within reach of a lure (the green rings round Lindqvist, Pieter and the keepers): walk a keeper ahead and the creatures with him.
+ru Уведите скот в глубокий лес, к северу от ручья: там {deep} из {young_n}. Существо слушается приказов только в пределах приманки (зелёные кольца вокруг Линдквиста, Питера и смотрителей): ведите смотрителя впереди, и существа пойдут с ним.
+
+> Stock into the deep forest: {deep} of {young_n}. Keep them inside a lure's green ring.
+ru Скот в глубокий лес: {deep} из {young_n}. Держите их в зелёном кольце приманки.
+
+> Root the young Mother in the nest clearing (marked, in the middle of the deep forest): select her and press ROOT there.
+ru Укорените молодую матку на гнездовой поляне (отмечена, посреди глубокого леса): выберите её и нажмите там УКОРЕНИТЬСЯ.
+
+> The commission's canoes land in {clock:boat}.
+ru Лодки комиссии причалят через {clock:boat}.
+
+> The Storm Sire has hatched. Root him beside the young Mother (within a few steps of her), then pick HATCHLINGS on her card: a clutch of little flyers to watch the commission from above.
+ru Грозовой самец вылупился. Укорените его рядом с молодой маткой (в нескольких шагах от неё), затем выберите ПТЕНЦЫ на её карточке: выводок маленьких летунов будет следить за комиссией сверху.
+
+> Keep the stock hidden until dusk ({clock:dusk}): {found} of {young_n} found. A creature that keeps STILL is seen only up close; one that moves is seen as far as a soldier can see. Three quarters found and Rome's order is carried out.
+ru Прячьте скот до сумерек ({clock:dusk}): найдено {found} из {young_n}. Существо, стоящее НЕПОДВИЖНО, видно только вблизи; движущееся видно так далеко, как видит солдат. Найдут три четверти, и приказ Рима будет исполнен.
+
+> Hide the stock till dusk ({clock:dusk}): {found} of {young_n} found. Still = seen only up close.
+ru Прячьте скот до сумерек ({clock:dusk}): найдено {found} из {young_n}. Неподвижных видно только вблизи.
+
+> THE DINNER: walk Lindqvist to the big house's door and keep him there a moment. The magistrate and his party will dine with him for a while instead of searching.
+ru УЖИН: доведите Линдквиста до двери большого дома и задержите его там ненадолго. Судья и его спутники какое-то время будут ужинать с ним, а не обыскивать остров.
+
+> A DECOY: stand a keeper (or Pieter) at the west point or the burnt chapel for a moment. He sets a lure post there, and the nearest search party goes to see what it is.
+ru ПРИМАНКА: поставьте смотрителя (или Питера) ненадолго у западного мыса или сгоревшей часовни. Он установит там шест с приманкой, и ближайший поисковый отряд пойдёт посмотреть, что это.
+
+> Keep the stock hidden through the night until the commission leaves at dawn ({clock:dawn}): {found} of {young_n} found.
+ru Прячьте скот всю ночь, пока комиссия не уедет на рассвете ({clock:dawn}): найдено {found} из {young_n}.
+
+> A young one is up and going for the goats by the commission's camp. Get a lure RIGHT BESIDE it (3 steps: a keeper or Lindqvist) before it reaches them, then walk it back into the deep forest.
+ru Один из молодых проснулся и идёт к козам у лагеря комиссии. Подведите приманку ВПЛОТНУЮ к нему (3 шага: смотритель или Линдквист), пока он не добрался до коз, затем уведите его обратно в глубокий лес.
+
+> Find the specimens and destroy them by Rome's order: {destroyed} destroyed, {half} needed ({found} found). Walk your parties through the forest: a sleeping creature is seen only from 3 steps, and it wakes and fights. Pale claw marks on the ground are fresh tracks.
+ru Найдите образцы и уничтожьте их по приказу Рима: уничтожено {destroyed}, нужно {half} (найдено {found}). Проводите отряды через лес: спящее существо видно только с 3 шагов, и оно просыпается и дерётся. Бледные следы когтей на земле означают свежий след.
+
+> Duarte Valadares must live.
+ru Дуарте Валадарис должен выжить.
+
+> The canoes leave at dawn: {clock:c_dawn}.
+ru Лодки уходят на рассвете: {clock:c_dawn}.
+
+> The Island
+ru Остров
+
+> The lower Amazon, the dry season 2772. On a river island below Óbidos Lindqvist breeds the creatures Rome ordered destroyed. The Crown's commission comes up the river to search it.
+ru Нижняя Амазонка, сухой сезон 2772. На речном острове ниже Обидуса Линдквист разводит существ, которых Рим велел уничтожить. Комиссия Короны поднимается по реке, чтобы обыскать остров.
+
+> The Stock
+ru Скот
+
+> Lindqvist's breeding stock on the island, and the people who keep it with the lures.
+ru Племенной скот Линдквиста на острове и люди, которые держат его приманками.
+
+> The Commission
+ru Комиссия
+
+> The Crown's commission with Rome's order: Duarte Valadares, Desembargador Fonseca and their musketeers.
+ru Комиссия Короны с приказом Рима: Дуарте Валадарис, десембаргадор Фонсека и их мушкетёры.
+
+> Duarte Valadares
+ru Дуарте Валадарис
+
+> Desembargador Fonseca
+ru Десембаргадор Фонсека
+
+> Lindqvist walked out of Rome with the animals the Council had ordered destroyed. He went home to his river.
+ru Линдквист ушёл из Рима с животными, которых Собор велел уничтожить. Он вернулся домой, на свою реку.
+
+> Two years later I sent Valadares up that river with Rome's order in his satchel.
+ru Через два года я послал Валадариса вверх по той реке с приказом Рима в сумке.
+
+> An island below Óbidos. Sugar for the tax man, and behind the cane, the forest, and in the forest, my pens.
+ru Остров ниже Обидуса. Сахар для сборщика податей, а за тростником лес, а в лесу мои загоны.
+
+> Rome called them abominations. I called them a new species, and I had bred every species I ever kept. I had the lures. They came to the lures.
+ru Рим назвал их мерзостью. Я назвал их новым видом, а я разводил каждый вид, какой когда-либо держал. У меня были приманки. Они шли на приманки.
+
+> And among them a young Mother, out of the clutch we carried from the station. Linnea's get. Growing.
+ru И среди них молодая матка из той кладки, что мы увезли со станции. Потомство Линнеи. Растёт.
+
+> And a young Mother we netted on the mountain. My breeding stock.
+ru И молодая матка, которую мы поймали сетью на горе. Мой племенной скот.
+
+> Valadares wrote me a report from that island. It is the only honest account of it I have.
+ru Валадарис прислал мне отчёт с того острова. Это единственный честный рассказ о нём, что у меня есть.
+
+> We came up the river at first light. Sugar on the banks, a white house, a doctor at the landing with his hat in his hand.
+ru Мы поднялись по реке с первым светом. Сахар по берегам, белый дом, доктор на пристани со шляпой в руке.
+
+> Pieter! A boat on the river, below the point. The Crown's flag. Get them out of the old pens. All of them. Into the forest, now.
+ru Питер! Лодка на реке, ниже мыса. Флаг Короны. Выводи их из старых загонов. Всех. В лес, сейчас же.
+
+> They follow the lures, Doctor, nothing else. The keepers go first, and the animals stay inside the ring. Out of it they wander.
+ru Они идут только за приманками, доктор, больше ни за чем. Смотрители идут первыми, а животные держатся внутри кольца. Вне его они разбредаются.
+
+> Over the creek by a ford, then up the paths to the clearings. The young Mother roots best in the nest clearing, in the middle.
+ru Через ручей бродом, потом по тропам к полянам. Молодая матка лучше всего укореняется на гнездовой поляне, посередине.
+
+> A creature out of every lure's reach goes its own way. Bring a keeper to it.
+ru Существо вне досягаемости приманок бредёт куда хочет. Подведите к нему смотрителя.
+
+> The young Mother settles in the nest clearing.
+ru Молодая матка устраивается на гнездовой поляне.
+
+> The big egg. It is cracking. Pieter, the book. Write the hour.
+ru Большое яйцо. Оно трескается. Питер, журнал. Запиши час.
+
+> Wings. A Storm Sire. The first one ever bred by a man. Root him by her, and she will lay for him.
+ru Крылья. Грозовой самец. Первый, выведенный человеком. Укорени его рядом с ней, и она будет класть для него яйца.
+
+> Hatchlings. They will sit in the canopy and watch the river for me. Nobody looks up at a bird.
+ru Птенцы. Они будут сидеть в кронах и следить за рекой вместо меня. Никто не смотрит вверх на птиц.
+
+> They are all in the forest, Doctor. Quiet. I can hear the oars.
+ru Они все в лесу, доктор. Тихо. Я слышу вёсла.
+
+> The canoes are rounding the point, Doctor. Not long now.
+ru Лодки огибают мыс, доктор. Уже скоро.
+
+> The commission lands: musketeers in purple, a magistrate in black, and a man with a map case who looks at the ground before he looks at the house.
+ru Комиссия высаживается: мушкетёры в пурпуре, судья в чёрном и человек с футляром для карт, который смотрит на землю раньше, чем на дом.
+
+> Doctor Lindqvist. I carry an order of the Holy See and of His Majesty. You know its contents.
+ru Доктор Линдквист. У меня приказ Святого Престола и Его Величества. Вам известно его содержание.
+
+> Sugar, Desembargador. Sugar and a few goats. Search what you like.
+ru Сахар, десембаргадор. Сахар и несколько коз. Обыскивайте что угодно.
+
+> I have seen what you keep, Doctor. On the mountain. I will know its prints.
+ru Я видел, что вы держите, доктор. На горе. Я узнаю их следы.
+
+> I do not know what I am looking for, Doctor. So I will look at everything.
+ru Я не знаю, что ищу, доктор. Поэтому буду осматривать всё.
+
+> Keep them still, Doctor. A soldier sees what moves. The rest is just forest to him.
+ru Держите их неподвижно, Доктор. Солдат видит то, что движется. Всё остальное для него просто лес.
+
+> The Desembargador has come a long way. He will be hungry. I will ask him to dine.
+ru Дезембаргадор проделал долгий путь. Он, должно быть, голоден. Я приглашу его отобедать.
+
+> Dinner? Well. The search can spare its magistrate for an hour. Sergeant, your men with me.
+ru Обед? Что ж. Поиски обойдутся без своего судьи один час. Сержант, ваши люди со мной.
+
+> Go and eat, Desembargador. I am not hungry.
+ru Идите обедать, Дезембаргадор. Я не голоден.
+
+> A fine table, Doctor. Now. Back to work, men.
+ru Прекрасный стол, Доктор. А теперь за работу, ребята.
+
+> A lure post at the west point, or at the old chapel, and they will go and look at it. Men always go and look.
+ru Пост с приманкой у западного мыса или у старой часовни, и они пойдут посмотреть. Люди всегда идут посмотреть.
+
+> A lure post set. A search party turns off its road to see what it is.
+ru Пост с приманкой установлен. Поисковый отряд сворачивает с дороги, чтобы взглянуть, что это.
+
+> A search party is coming near a pen. Keep them still, or move them away under a lure.
+ru Поисковый отряд приближается к загону. Держите их неподвижно или уведите под приманкой.
+
+> Found. They have seen one of the stock. Get it away under a lure before they shoot it.
+ru Найден. Они увидели одно из животных. Уведите его под приманкой, пока его не застрелили.
+
+> The riders have crossed the creek at the west ford, Doctor. They are going up the paths now.
+ru Всадники перешли ручей у западного брода, Доктор. Теперь они поднимаются по тропам.
+
+> Everything on this island walks from the middle out. We look in the middle.
+ru Всё на этом острове расходится от середины. Ищем в середине.
+
+> Fresh prints. Three toes, a dragged claw. This way.
+ru Свежие следы. Три пальца, волочащийся коготь. Сюда.
+
+> There. You see it? Sugar and goats, the Doctor said.
+ru Вон там. Видите? Сахар и козы, говорил Доктор.
+
+> No. Not that one. Pieter, move them. Move the others.
+ru Нет. Только не этот. Питер, уводи их. Уводи остальных.
+
+> They have found half of them, Doctor. If they find many more, they will burn the pens and the house with them.
+ru Они нашли половину, Доктор. Если найдут ещё много, сожгут загоны, а с ними и дом.
+
+> The light is going. They will not search the forest in the dark.
+ru Темнеет. В темноте они лес обыскивать не станут.
+
+> Night. The commission camps at the landing to leave at dawn. Fires, a guard, the goats penned by the boats.
+ru Ночь. Комиссия встаёт лагерем у пристани, чтобы уйти на рассвете. Костры, часовой, козы в загоне у лодок.
+
+> Doctor! One of the young is up. It smells the goats. It is going for the camp!
+ru Доктор! Один из молодых поднялся. Он чует коз. Он идёт к лагерю!
+
+> A lure under its nose, right under it, or it will not turn. If it reaches those goats they will see everything.
+ru Приманку ему под нос, прямо под нос, иначе он не повернёт. Если он доберётся до коз, они увидят всё.
+
+> Got it. Easy now. Back to the forest, slowly.
+ru Есть. Тише, тише. Назад в лес, медленно.
+
+> It is back in the forest, Doctor. It is lying down.
+ru Он снова в лесу, Доктор. Лёг.
+
+> The young one is among the goats. A sentry fires; the camp is up with torches; the forest is full of eyes.
+ru Молодой среди коз. Часовой стреляет; лагерь поднимается с факелами; лес полон глаз.
+
+> Torches! Into the forest, all of you! Now we know where they are.
+ru Факелы! В лес, все! Теперь мы знаем, где они.
+
+> They have found nearly all of them, Doctor. They are bringing the pitch for the pens.
+ru Они нашли почти всех, Доктор. Несут смолу для загонов.
+
+> Dawn. The commission walks down to its canoes.
+ru Рассвет. Комиссия спускается к своим каноэ.
+
+> We found what we found, Doctor. It will all be in my report, and in Rome.
+ru Мы нашли то, что нашли, Доктор. Всё это будет в моём докладе, и в Риме.
+
+> You did not breed them, Doctor. Nobody breeds a thing like that. Somebody made it, long ago, and it is still being made.
+ru Вы не выводили их, Доктор. Никто не выводит такое. Кто-то сделал это давным-давно, и это всё ещё делается.
+
+> Superstition. They evolved. Everything evolves.
+ru Суеверие. Они эволюционировали. Всё эволюционирует.
+
+> Three parties, Desembargador: the west paths, the middle and the east. The riders take the fields. I follow the prints.
+ru Три отряда, Дезембаргадор: западные тропы, середина и восток. Всадники берут поля. Я иду по следам.
+
+> They sleep in the clearings in the day. Walk close, and have your muskets ready: a sleeping one sees you at three steps.
+ru Днём они спят на полянах. Подходите близко, мушкеты наготове: спящий видит вас за три шага.
+
+> Pale claw marks on the ground are fresh prints. They lead to the ones that walk.
+ru Светлые следы когтей на земле: это свежие следы. Они ведут к тем, что ходят.
+
+> The Doctor asks me to dine. I will go, Valadares. Somebody must watch the man himself.
+ru Доктор приглашает меня отобедать. Я пойду, Валадарис. Кто-то должен следить за ним самим.
+
+> Night. They will move in the dark: watch the camp and the goats.
+ru Ночь. В темноте они двинутся: следите за лагерем и козами.
+
+> Enough. Burn the pens. Write it down, Desembargador: we found them.
+ru Довольно. Сжечь загоны. Запишите, Дезембаргадор: мы их нашли.
+
+> Dawn, and the canoes. We found too little. He will say we found nothing.
+ru Рассвет и каноэ. Мы нашли слишком мало. Он скажет, что мы ничего не нашли.
+
+> A specimen found. It wakes.
+ru Образец найден. Он просыпается.
+
+> They left at dawn. The Desembargador wrote his report. Valadares wrote another.
+ru Они ушли на рассвете. Дезембаргадор написал свой доклад. Валадарис написал другой.
+
+> They found nothing. Nothing. I stood at the landing and waved my hat.
+ru Они ничего не нашли. Ничего. Я стоял у пристани и махал шляпой.
+
+> They found some, and burned what they found. The rest lay in the forest and did not move.
+ru Кое-кого нашли и сожгли найденное. Остальные лежали в лесу и не шевелились.
+
+> They found most of them. I watched the pens burn from the house. I kept what was left.
+ru Они нашли большинство. Я смотрел из дома, как горят загоны. Я сохранил то, что осталось.
+
+> And the Storm Sire flew over the canopy every evening after, and came back to the lure.
+ru А Грозовой самец потом каждый вечер пролетал над кронами и возвращался к приманке.
+
+> He tells it as if he won. Valadares found enough on that island to know what it was, and he wrote it down.
+ru Он рассказывает так, будто победил. Валадарис нашёл на том острове достаточно, чтобы понять, что это было, и записал это.
+
+> And Lindqvist still believes the thing evolved. The Church told him what it was. He did not listen then either.
+ru А Линдквист до сих пор верит, что эта тварь эволюционировала. Церковь сказала ему, что это такое. Он и тогда не послушал.
+
+> We burned the pens we found. The Doctor stood at the landing with his hat in his hand, and did not look at the smoke.
+ru Мы сожгли найденные загоны. Доктор стоял у пристани со шляпой в руке и не смотрел на дым.
+
+> Lindqvist told me Valadares came away with nothing. Valadares' report is on my desk. It runs to forty pages.
+ru Линдквист сказал мне, что Валадарис ушёл ни с чем. Доклад Валадариса лежит у меня на столе. В нём сорок страниц.
+
+> We left at dawn with half a report. I knew they were there. I could smell them.
+ru Мы ушли на рассвете с половиной доклада. Я знал, что они там. Я чуял их.
+
+> The commission has found the stock. By Rome's order the pens are burned.
+ru Комиссия нашла животных. По приказу Рима загоны сожжены.
+
+> My leg. Pieter, the lures. Keep them together.
+ru Моя нога. Питер, приманки. Держи их вместе.
+
+> Lindqvist's guards are Assembly men now, paid in sugar.
+ru Охрана Линдквиста теперь из людей Собрания, им платят сахаром.
+
+> Pieter did not come back from the mountain. Two keepers carry the lures.
+ru Питер не вернулся с горы. Приманки несут двое смотрителей.
+
+> An island below Óbidos, the dry season 2772: the fazenda.
+ru Остров ниже Обидуса, сухой сезон 2772 года: фазенда.
+
+> The pens in the forest, and the lure.
+ru Загоны в лесу и приманка.
+
+> The Crown's commission lands.
+ru Высаживается комиссия Короны.
+
+> The Storm Sire over the canopy.
+ru Грозовой самец над кронами.
+
+> The lower Amazon, the dry season 2772. You are Lindqvist's breeding stock on his island, and the people who keep it with the lures.
+ru Нижняя Амазонка, сухой сезон 2772 года. Вы племенное стадо Линдквиста на его острове и люди, что держат его приманками.
+
+> The creatures obey only near a lure. Walk them from the old pens into the deep forest before the Crown's commission lands, then keep them still and hidden until it leaves at dawn.
+ru Существа слушаются только рядом с приманкой. Уведите их из старых загонов в глубь леса, пока не высадилась комиссия Короны, а затем держите их неподвижно и скрытно, пока она не уйдёт на рассвете.
+
+> Nothing bites while the commission is on the island. If it finds three quarters of the stock, Rome's order is carried out.
+ru Никто не кусается, пока комиссия на острове. Если она найдёт три четверти стада, приказ Рима будет исполнен.
+
+> The lower Amazon, the dry season 2772. You are the Crown's commission: Duarte Valadares, Desembargador Fonseca and their musketeers, with Rome's order.
+ru Нижняя Амазонка, сухой сезон 2772 года. Вы комиссия Короны: Дуарте Валадарис, дезембаргадор Фонсека и их мушкетёры с приказом Рима.
+
+> Search the island. Find the specimens Lindqvist hides in the forest and destroy half of them before your canoes leave at dawn. Valadares must live.
+ru Обыщите остров. Найдите образцы, что Линдквист прячет в лесу, и уничтожьте половину до того, как ваши каноэ уйдут на рассвете. Валадарис должен выжить.
+
+> The commission left at dawn. It found {found} of the {young_n} young; {unfound} were never found.
+ru Комиссия ушла на рассвете. Из молодых ({young_n}) найдено: {found}; так и не найдено: {unfound}.
+
+> The Storm Sire hatched on the island.
+ru На острове вылупился Грозовой самец.
+
+> The magistrate dined at the big house.
+ru Судья отобедал в большом доме.
+
+> Found
+ru Найден
+
+> The commission found {found} specimens and destroyed {destroyed} by Rome's order.
+ru Комиссия нашла образцов: {found}, уничтожила по приказу Рима: {destroyed}.
+
+> Not on the island: Lindqvist breeds only from his stock.
+ru Не на острове: Линдквист разводит только из своего стада.
+
+> NEW: THE STORM SIRE. A flying father: up, he flies and dives to bite; ROOTED beside the Mother he lands, and she lays the eggs of his line.
+ru НОВОЕ: ГРОЗОВОЙ САМЕЦ. Летающий отец: в воздухе он летает и пикирует, чтобы укусить; УКОРЕНЁННЫЙ рядом с Маткой, он садится, и она откладывает яйца его рода.
+
+> NEW: THE HATCHLINGS. Pick them on the Mother's card while the Storm Sire is rooted by her: little flyers, two to an egg. They bite only flyers, but they see far over the forest.
+ru НОВОЕ: ПТЕНЦЫ. Выберите их на карточке Матки, пока Грозовой самец укоренён рядом с ней: маленькие летуны, по двое из яйца. Кусают только летунов, зато далеко видят над лесом.
+
+> The young Mother
+ru Молодая Матка
+
+> A young Brood Mother of Lindqvist's stock, not yet grown: his breeding animal.
+ru Молодая Матка из стада Линдквиста, ещё не выросшая: его племенное животное.
+
+> Keeper
+ru Смотритель
+
+> One of Lindqvist's keepers, a musket on his back and a brass lure on a chain.
+ru Один из смотрителей Линдквиста, мушкет за спиной и латунная приманка на цепи.
+
+> Assembly guard
+ru Страж Собрания
+
+> A Free Assembly man hired to guard the fazenda after Paris: he asks no questions.
+ru Человек Свободного собрания, нанятый охранять фазенду после Парижа: он не задаёт вопросов.
+
+> The commission's magistrate, a judge of the Relação, with Rome's order.
+ru Судья комиссии, член Реласан, с приказом Рима.
+
+> Lindqvist's fazenda
+ru Фазенда Линдквиста
+
+> The island
+ru Остров
+
+> Dry season 2772
+ru Сухой сезон 2772
+
+> Lindqvist breeds the specimens on an island below Óbidos, against Rome's verdict.
+ru Линдквист разводит образцы на острове ниже Обидуса вопреки приговору Рима.
+
+> The commission searched the island and found nothing of what Lindqvist keeps.
+ru Комиссия обыскала остров и не нашла ничего из того, что держит Линдквист.
+
+> The commission found some of Lindqvist's stock and burned it; the rest was never found.
+ru Комиссия нашла часть стада Линдквиста и сожгла её; остальных так и не нашли.
+
+> The commission found most of Lindqvist's stock and burned the pens.
+ru Комиссия нашла большую часть стада Линдквиста и сожгла загоны.
+
+> Young never found on the island: %s.
+ru Молодые, так и не найденные на острове: %s.
+
+> A Storm Sire hatched on the island: the first bred by a man.
+ru На острове вылупился Грозовой самец: первый, выведенный человеком.
+
+> Valadares' commission destroyed half of Lindqvist's stock.
+ru Комиссия Валадариса уничтожила половину стада Линдквиста.
+
+> The Fazenda's Study
+ru Кабинет на фазенде
+
+> Lindqvist's study in the big house on the island: jars, the stud book, a window on the forest where the pens are.
+ru Кабинет Линдквиста в большом доме на острове: банки, племенная книга, окно на лес, где стоят загоны.
+
+> The fazenda's study on the island below Óbidos: the stud book open on the desk, the forest dark in the window.
+ru Кабинет на фазенде на острове ниже Обидуса: племенная книга раскрыта на столе, за окном темнеет лес.
+
+> The commission has gone down the river. I wrote the Storm Sire's hatching hour in the book myself.
+ru Комиссия ушла вниз по реке. Час, когда вылупился Грозовой самец, я сам записал в книгу.
+
+> Rome calls it a monster. I call it a breed, the first of its line. Every breed needs patience and a good fence.
+ru Рим называет это чудовищем. Я называю это породой, первой в своей линии. Любой породе нужны терпение и хорошая ограда.
+
+> Valadares said it was made, not born. A Crown man's superstition. Everything that lives was born.
+ru Валадарис сказал, что это сделано, а не рождено. Суеверие человека Короны. Всё живое рождено.
+
+> They burned the pens they found. I count the ones that are left every morning. The stud book is thinner.
+ru Они сожгли найденные загоны. Каждое утро я пересчитываю оставшихся. Племенная книга тоньше.
+
+> Valadares found half of them and burned them. He wrote that he could smell the rest.
+ru Валадарис нашёл половину и сжёг. Он написал, что чуял остальных.
+
+> The Storm Sire's hour is in the stud book in my hand. The Doctor checks it twice.
+ru Час Грозового самца записан в племенной книге, что у меня в руке. Доктор проверяет его дважды.
+
+> I paddled the commission down to Óbidos. The judge slept. Senhor Valadares did not.
+ru Я отвёз комиссию на каноэ вниз до Обидуса. Судья спал. Сеньор Валадарис нет.
+
+> The cages stand empty in the store. The animals are on the island now, in the forest.
+ru Клетки на складе стоят пустые. Животные теперь на острове, в лесу.
+
+> I searched his island for the Crown. I found enough to know, and not enough to end it.
+ru Я обыскал его остров для Короны. Нашёл достаточно, чтобы знать, и недостаточно, чтобы покончить с этим.

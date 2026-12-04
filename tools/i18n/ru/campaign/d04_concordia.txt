@@ -1,0 +1,490 @@
+# Russian for tools/i18n/campaign/d04_concordia.txt (see docs/more_languages.md)
+
+> A family's house
+ru Дом семьи
+
+> The valley's church
+ru Церковь долины
+
+> TURNING BACK
+ru РАЗВОРОТ
+
+> TURNED BACK!
+ru ПОВЕРНУЛИ НАЗАД!
+
+> Raise the Clocktower over the mine's old shaft: send your Winders to its site. Everything in the city runs from it.
+ru Поднимите Часовую башню над старым стволом шахты: пошлите Ключников на её площадку. Всё в городе работает от неё.
+
+> Raise the Clocktower: Winders to its site.
+ru Поднимите Часовую башню: Ключники на площадку.
+
+> Build the Mainspring at its site beside the Escapement. It winds the Tension the Clock Aviary and its Swifts are made with.
+ru Постройте Заводную пружину на её площадке рядом с Анкером. Она заводит натяжение, из которого делаются Часовой вольер и его Стрижи.
+
+> Build the Cog Press at its site north of the tower: it brings the cogs that pay for soldiers at the Light Works.
+ru Постройте Шестерёночный пресс на его площадке к северу от башни: он даёт шестерни, которыми платят за солдат в Лёгкой мастерской.
+
+> Build the CLOCK AVIARY at its site: the machines' birds fly from it.
+ru Постройте ЧАСОВОЙ ВОЛЬЕР на его площадке: из него вылетают птицы машин.
+
+> Make two Swifts at the Clock Aviary: {swifts} of 2. Pick the Aviary and press SWIFT.
+ru Сделайте двух Стрижей в Часовом вольере: {swifts} из 2. Выберите вольер и нажмите СТРИЖ.
+
+> Map the three ways up to the plateau: {mapped} of 3. Fly a Swift over the cart road (west), the pine path (north-west) and the ranch track (south). The land stays dark, and whoever walks on it unseen, until a Swift has flown over it.
+ru Нанесите на карту три пути на плато: {mapped} из 3. Пролетите Стрижом над тележной дорогой (запад), сосновой тропой (северо-запад) и тропой ранчо (юг). Земля и всё, что по ней ходит, остаются во тьме, пока над ней не пролетит Стриж.
+
+> Map the three ways up: {mapped} of 3. Fly a Swift over each.
+ru Нанесите на карту три пути наверх: {mapped} из 3. Пролетите Стрижом над каждым.
+
+> The valley's captain rides up the cart road in {clock:captain}.
+ru Капитан долины поднимется по тележной дороге через {clock:captain}.
+
+> The valley's captain waits on the cart road below the west ramp to talk. Walk Meister Hollweg down to him and keep him there a moment: the council's speaker goes with him.
+ru Капитан долины ждёт на тележной дороге под западным подъёмом, чтобы поговорить. Проведите мастера Холльвега к нему и задержите там ненадолго: с ним пойдёт представитель совета.
+
+> The valley's men are on the plateau: drive them off. {raid_left} left.
+ru Люди долины на плато: прогоните их. Осталось: {raid_left}.
+
+> The first quarter must stand: {houses} of {houses_n} houses.
+ru Первый квартал должен устоять: {houses} из {houses_n} домов.
+
+> Meister Hollweg must live. Hurt, he falls back to the tower.
+ru Мастер Холльвег должен выжить. Раненый, он отходит к башне.
+
+> The valley's people come up the road with torches. Your machines will strike no man of the valley: TURN THEM BACK (stand fighters round one, none of the militia by him, a moment) and PUT OUT the fires (any of your men by a burning building). Turned back: {turned_back}.
+ru Люди долины поднимаются по дороге с факелами. Ваши машины не тронут ни одного человека долины: ПОВЕРНИТЕ ИХ НАЗАД (поставьте бойцов вокруг одного, без ополченцев рядом, на мгновение) и ПОТУШИТЕ пожары (любой ваш человек у горящего здания). Повернули назад: {turned_back}.
+
+> Turn the torch-bearers back (fighters round one) and put out fires. Turned back: {turned_back}.
+ru Поворачивайте факельщиков назад (бойцы вокруг одного) и тушите пожары. Повернули назад: {turned_back}.
+
+> The valley's temper: {temper} of {temper_top}. Every fire raises it, a burnt house twice; at the top the militia rides at once.
+ru Гнев долины: {temper} из {temper_top}. Каждый пожар поднимает его, сгоревший дом вдвойне; на пределе ополчение выступает сразу.
+
+> The crates of 2767 lie in the mine's deepest gallery (north-east, behind the spoil heaps). Bring Meister Hollweg there and keep him there a while: only he knows the seal.
+ru Ящики 2767 года лежат в самой глубокой штольне шахты (северо-восток, за отвалами). Приведите туда мастера Холльвега и задержите его там: только он знает печать.
+
+> The valley's militia attacks at dawn, up all three ways. Hold the city until the attack breaks: {attack_left} of the attackers left.
+ru Ополчение долины атакует на рассвете по всем трём путям. Удерживайте город, пока атака не захлебнётся. Осталось нападающих: {attack_left}.
+
+> Hold the city until the attack breaks: {attack_left} left.
+ru Удерживайте город, пока атака не захлебнётся. Осталось: {attack_left}.
+
+> The Clocktower must stand.
+ru Часовая башня должна устоять.
+
+> Burn the city's first quarter before it takes root: {houses} houses stand. Torches set them alight; muskets do the rest.
+ru Сожгите первый квартал города, пока он не пустил корни: стоит домов: {houses}. Факелы поджигают их, мушкеты довершают остальное.
+
+> Or bring down the Clocktower, or Meister Hollweg himself.
+ru Или обрушьте Часовую башню, или самого мастера Холльвега.
+
+> The southern highlands of Brazil, 2773. Over an old mine Meister Hollweg founds Concórdia, a city that governs itself. The valley below fears it from the first day.
+ru Южное нагорье Бразилии, 2773 год. Над старой шахтой мастер Холльвег основывает Конкордию, город, что правит собой сам. Долина внизу боится его с первого дня.
+
+> Meister Hollweg's guild and its families, founding a city on the southern highlands.
+ru Гильдия мастера Холльвега и её семьи основывают город на южном нагорье.
+
+> The Valley
+ru Долина
+
+> The colonists of the valley below: Captain Arruda's militia, the ranchers, the town and its priest.
+ru Колонисты долины внизу: ополчение капитана Арруды, скотоводы, городок и его священник.
+
+> Citizen Morel
+ru Гражданин Морель
+
+> Captain Arruda
+ru Капитан Арруда
+
+> Padre Anselmo
+ru Падре Ансельмо
+
+> He named it for concord. The valley named it otherwise.
+ru Он назвал его в честь согласия. Долина назвала его иначе.
+
+> Two years after he left my Crown, Hollweg bought a dead mine at the bottom of the world, and built a city on it that answered to nobody.
+ru Через два года после того, как он покинул мою Корону, Холльвег купил мёртвую шахту на краю света и построил на ней город, который никому не подчинялся.
+
+> A city that governs itself. A council of masters, every voice a wheel, and the wheels in time. That was the plan.
+ru Город, что правит собой сам. Совет мастеров, каждый голос как колесо, и колёса в такт. Таков был замысел.
+
+> Rome had said those very words were a sin. I said them louder.
+ru Рим сказал, что сами эти слова грех. Я произнёс их громче.
+
+> A ship from Lisbon brought us a man I never thought I would need: Etienne Varenne, the Assembly's orator, whom the King had spared and sent away.
+ru Корабль из Лиссабона привёз нам человека, который, как я думал, мне никогда не понадобится: Этьена Варенна, оратора Собрания, которого Король пощадил и выслал.
+
+> A ship from Lisbon brought us one of the Assembly's men, Citizen Morel. Varenne was dead. Morel had not forgiven anyone for it.
+ru Корабль из Лиссабона привёз нам одного из людей Собрания, гражданина Мореля. Варенн был мёртв. Морель никому этого не простил.
+
+> The tower first. Over the old shaft, where the ground is sound. Everything else turns round it.
+ru Сначала башня. Над старым стволом, где грунт крепкий. Всё остальное вращается вокруг неё.
+
+> The tower's site is marked by the shaft, Meister. Send the Winders; four hands raise it quickly.
+ru Площадка башни отмечена стволом, мастер. Пошлите Ключников; четыре пары рук быстро её поднимут.
+
+> And look how little we know of this place. Everything off the plateau is dark to us: anyone could walk up those roads and we would not see him.
+ru И посмотрите, как мало мы знаем об этом месте. Всё за пределами плато для нас во тьме: кто угодно может подняться по этим дорогам, и мы его не увидим.
+
+> The tower stands. Now the spring, then the birds. I want this country mapped from the air, every road, before the first winter.
+ru Башня стоит. Теперь пружина, потом птицы. Я хочу, чтобы эта страна была нанесена на карту с воздуха, каждая дорога, до первой зимы.
+
+> The tower's gears are turning, Meister. Keep the soldiers on the gear rings round our buildings: there they stay wound. Off the gears they run down in a minute or so.
+ru Шестерни башни вращаются, мастер. Держите солдат на кольцах шестерён вокруг наших зданий: там они остаются заведёнными. Вне шестерён их завод кончается примерно за минуту.
+
+> The Aviary runs on Tension, Meister, and Tension comes from the Mainspring. Its site is by the Escapement.
+ru Вольер работает на натяжении, мастер, а натяжение даёт Заводная пружина. Её площадка у Анкера.
+
+> While the Aviary rises: the city has cogs for now, not for ever. The press north of the tower brings more, and the Light Works turns them into soldiers.
+ru Пока поднимается вольер: шестерни у города пока есть, но не навсегда. Пресс к северу от башни даёт ещё, а Лёгкая мастерская превращает их в солдат.
+
+> The spring is wound. Now the Aviary: its site is east of the tower. A Winder or two will raise it.
+ru Пружина заведена. Теперь вольер: его площадка к востоку от башни. Его поднимут один-два Ключника.
+
+> The Aviary is up. Pick it and make Swifts. Little brass birds: they fight only other birds, but they see a long way.
+ru Вольер готов. Выберите его и делайте Стрижей. Маленькие латунные птицы: дерутся только с другими птицами, зато видят далеко.
+
+> Fly them down the three ways: the cart road west, the pine path north-west, the ranch track south. What a bird has seen, the guild knows.
+ru Пустите их вдоль трёх путей: тележная дорога на западе, сосновая тропа на северо-западе, тропа ранчо на юге. Что увидела птица, то знает гильдия.
+
+> A way up is mapped.
+ru Путь наверх нанесён на карту.
+
+> There. The whole country under one eye. Ulrich, have it copied onto the council's table.
+ru Вот. Вся страна под одним глазом. Ульрих, перенесите это на стол совета.
+
+> A city without a lord, Meister. I have heard this sermon before. I preached it, in Virginia and in Paris.
+ru Город без господина, мастер. Я уже слышал эту проповедь. Я сам её читал, в Виргинии и в Париже.
+
+> Yours was made of men, Varenne. Mine is made of wheels. Wheels keep time.
+ru Ваш был сделан из людей, Варенн. Мой сделан из колёс. Колёса держат время.
+
+> Paris burned keeping time. I watched it from a boat.
+ru Париж сгорел, держа время. Я смотрел на это с лодки.
+
+> No lord and no bishop. Good. Then let the valley learn it too, Meister, and quickly.
+ru Ни господина, ни епископа. Хорошо. Тогда пусть и долина это усвоит, мастер, и побыстрее.
+
+> The valley can learn what it likes. We did not come here to teach.
+ru Долина может усваивать что хочет. Мы пришли сюда не учить.
+
+> Somewhere under us lie the two crates I sent from Nuremberg. They had lain on a quay in the jungle once, I learned later.
+ru Где-то под нами лежат два ящика, которые я отправил из Нюрнберга. Когда-то они лежали на пристани в джунглях, как я узнал позже.
+
+> No Heavy Works yet. I build it from memory, and memory is slow. The drawings are in Nuremberg, or in the Crown's hands.
+ru Тяжёлой мастерской ещё нет. Я строю её по памяти, а память медлительна. Чертежи в Нюрнберге или в руках Короны.
+
+> Meister, the valley has seen our tents and our machines for days, and no tower up. They will not wait for us to be ready.
+ru Мастер, долина уже много дней видит наши шатры и машины, а башни всё нет. Они не станут ждать, пока мы будем готовы.
+
+> A rider from the valley, Meister. Their captain, coming up the cart road.
+ru Всадник из долины, мастер. Их капитан поднимается по тележной дороге.
+
+> I am Bento Arruda, captain of the valley's militia. I will talk with the master of this place. Here, on the road. Not up there among those things.
+ru Я Бенту Арруда, капитан ополчения долины. Я поговорю с хозяином этого места. Здесь, на дороге. Не там, наверху, среди этих штук.
+
+> He wants to talk, Meister. Walk down to him: the council's speaker will go with you. We will keep the machines back.
+ru Он хочет поговорить, мастер. Спуститесь к нему: представитель совета пойдёт с вами. Машины мы придержим.
+
+> My people say you raise the devil's own works up here. Clocks that walk. They say it was such things that ended the old world.
+ru Мои люди говорят, что вы возводите здесь дьявольские творения. Часы, что ходят. Говорят, именно такие вещи погубили старый мир.
+
+> They are tools, Captain. I have ordered them never to raise a hand against a man of your valley. Not one.
+ru Это инструменты, капитан. Я приказал им никогда не поднимать руку на человека из вашей долины. Ни на одного.
+
+> Captain, I have stood where you stand, at the head of frightened men. Go home. Nobody here wants your land.
+ru Капитан, я стоял там, где стоите вы, во главе испуганных людей. Идите домой. Никому здесь не нужна ваша земля.
+
+> Your priests have told you to fear us. Ask yourself who profits by your fear, Captain.
+ru Ваши священники велели вам бояться нас. Спросите себя, кому выгоден ваш страх, капитан.
+
+> I will take your word down the hill. I cannot promise they will believe it.
+ru Я передам ваше слово вниз по склону. Не могу обещать, что ему поверят.
+
+> The captain rides home without a blow struck.
+ru Капитан уезжает домой, не нанеся ни одного удара.
+
+> Nobody comes down to talk. So be it.
+ru Никто не спускается поговорить. Да будет так.
+
+> Riders on the cart road, Meister, and muskets! The valley does not mean to talk.
+ru Всадники на тележной дороге, мастер, и мушкеты! Долина не собирается говорить.
+
+> I hear horses on the dark roads, Meister, and I cannot see them. The Swifts!
+ru Я слышу коней на тёмных дорогах, мастер, и не вижу их. Стрижей!
+
+> They have gone back down. Let them. Mend what they broke.
+ru Они ушли вниз. Пусть. Почините то, что они сломали.
+
+> The sun is going down over the valley, Meister. There are lights on the road. Many lights.
+ru Солнце садится над долиной, мастер. На дороге огни. Много огней.
+
+> Night. The people of the valley come up the cart road with torches and scythes. No soldiers: farmers, drovers, their wives.
+ru Ночь. Люди долины поднимаются по тележной дороге с факелами и косами. Не солдаты: крестьяне, гуртовщики, их жёны.
+
+> Nobody strikes them. Do you hear me? Not one blow. I saw Rome burn. It will not start again here, and not by my machines.
+ru Никто их не бьёт. Слышите? Ни одного удара. Я видел, как горел Рим. Здесь это не начнётся снова, и не из-за моих машин.
+
+> Then we stand in their way, Meister. Put fighters round a man with a torch and he will think better of it. Shields up: they throw stones.
+ru Тогда мы встанем у них на пути, мастер. Окружите бойцами человека с факелом, и он передумает. Щиты вверх: они бросают камни.
+
+> A house is burning! Anyone, to the fire: a man of ours beside it puts it out.
+ru Горит дом! Кто-нибудь, к огню: наш человек рядом его потушит.
+
+> More torches on the road.
+ru Ещё факелы на дороге.
+
+> The last of them, and the angriest.
+ru Последние, и самые злые.
+
+> Let the machines teach them, Meister. One lesson tonight saves a hundred later.
+ru Пусть машины их проучат, мастер. Один урок сегодня избавит от сотни потом.
+
+> No, Citizen. I have seen the end of that lesson.
+ru Нет, гражданин. Я видел, чем кончается такой урок.
+
+> Hold, Meister. Hold. I have led crowds like this one. Leave them be and they go home to bed. Shoot one and you will have them for ten years.
+ru Стойте, мастер. Стойте. Я водил такие толпы. Оставьте их, и они пойдут по домам спать. Застрелите одного, и они будут с вами лет десять.
+
+> The fires are seen from the valley, Meister. Every one makes them angrier.
+ru Пожары видны из долины, мастер. Каждый злит их ещё сильнее.
+
+> A priest comes up the road alone, in a black cassock, with a lantern.
+ru По дороге поднимается один священник, в чёрной сутане, с фонарём.
+
+> Enough! Is this how a Christian keeps the Sabbath, with a torch in his hand on a stranger's hill?
+ru Довольно! Так ли христианин хранит день Господень, с факелом в руке на чужом холме?
+
+> Home, all of you. If these men are wrong, God and the Church will judge them, not your torches.
+ru По домам, все. Если эти люди не правы, их рассудят Бог и Церковь, а не ваши факелы.
+
+> The people of the valley lower their torches and go down the road behind their priest.
+ru Люди долины опускают факелы и уходят вниз по дороге вслед за своим священником.
+
+> He sent them home with two sentences. My shields had been at it for an hour. I wrote down what he said.
+ru Он отправил их по домам двумя фразами. Мои щиты бились над этим целый час. Я записал, что он сказал.
+
+> The valley sees the plateau burning. The bells ring in the town, and the militia saddles at once.
+ru Долина видит, как горит плато. В городке звонят колокола, и ополчение тотчас седлает коней.
+
+> They are coming with muskets now. Into the tower's field, all of you. We hold.
+ru Теперь они идут с мушкетами. Все на поле башни. Держимся.
+
+> A house of the first quarter has burned down.
+ru Дом первого квартала сгорел дотла.
+
+> Dawn over the highlands, grey and cold. No smoke rises from the valley's chimneys.
+ru Рассвет над нагорьем, серый и холодный. Над трубами долины не поднимается дым.
+
+> The crates. Before anything else today, I want to see the crates. Ulrich, the lantern.
+ru Ящики. Сегодня прежде всего я хочу увидеть ящики. Ульрих, фонарь.
+
+> The deepest gallery is behind the spoil heaps, Meister, north-east. The seal will know your hand.
+ru Самая глубокая штольня за отвалами, мастер, на северо-востоке. Печать узнает вашу руку.
+
+> The crates of 2767 are opened. Inside, the guild's best work of Nuremberg, packed in straw, perfect.
+ru Ящики 2767 года вскрыты. Внутри лучшая работа гильдии из Нюрнберга, упакованная в солому, безупречная.
+
+> Two soldiers of a pattern I do not remember drawing. A Winder. And plates, so many plates. My best work. It must have been.
+ru Два солдата образца, который я не помню, чтобы чертил. Ключник. И плиты, столько плит. Моя лучшая работа. Должно быть, так.
+
+> The plates are lying across the gallery floor, Meister. I did not see anyone lay them.
+ru Плиты лежат по всему полу штольни, мастер. Я не видел, чтобы кто-то их укладывал.
+
+> They slid out of the straw. Leave them. They wind whatever stands on them: a gift.
+ru Они выскользнули из соломы. Оставьте их. Они заводят всё, что на них стоит: это подарок.
+
+> Jakob would have counted the teeth on those plates before he let them lie. But Jakob was in Fürth.
+ru Якоб пересчитал бы зубцы на этих плитах, прежде чем дать им лежать. Но Якоб был в Фюрте.
+
+> Meister! The militia, up all three roads at once! Riders on the ranch track!
+ru Мастер! Ополчение, по всем трём дорогам сразу! Всадники на тропе ранчо!
+
+> For the valley, and for God! Burn the tower!
+ru За долину и за Бога! Сжечь башню!
+
+> I gave them your word, clockmaker. After last night they would not hear it. Forgive me.
+ru Я передал им ваше слово, часовщик. После прошлой ночи они не стали слушать. Простите меня.
+
+> These are soldiers. Defend the city. Shields to the front, the Winders behind.
+ru Это солдаты. Защищайте город. Щиты вперёд, Ключники позади.
+
+> More of them out of the pines, by the north-west path.
+ru Ещё из сосняка, по северо-западной тропе.
+
+> Back! Back down the hill! Enough have died for one morning.
+ru Назад! Назад вниз по склону! Довольно смертей для одного утра.
+
+> The militia breaks and goes down the hill. The city stands.
+ru Ополчение ломается и уходит вниз по склону. Город стоит.
+
+> Count our dead, Ulrich. And theirs.
+ru Сочтите наших мёртвых, Ульрих. И их тоже.
+
+> I am hit. Keep them off the tower, never mind me.
+ru Я ранен. Не подпускайте их к башне, обо мне не думайте.
+
+> The Clocktower has fallen. Without it the city is a camp of tents again.
+ru Часовая башня пала. Без неё город снова лишь лагерь из шатров.
+
+> Every house of the first quarter is ash. The families sleep in the tents, and some take the road to the coast.
+ru Все дома первого квартала в пепле. Семьи спят в шатрах, а некоторые уходят по дороге к побережью.
+
+> There it is, on our hill: the thing the old world died of. Burn their houses before they take root, or bring the tower down.
+ru Вот оно, на нашем холме: то, от чего погиб старый мир. Сожгите их дома, пока они не пустили корни, или обрушьте башню.
+
+> The Barracks in the town and the Horse Breeder at the ranches are ours. The people will go up the road tonight whatever we do.
+ru Казармы в городке и Конюшня на ранчо наши. Люди пойдут вверх по дороге этой ночью, что бы мы ни делали.
+
+> By the first winter the city had a wall of timber, a council and a name. I sat at the head of the council table and called it concord.
+ru К первой зиме у города были деревянная стена, совет и имя. Я сидел во главе стола совета и называл это согласием.
+
+> The valley's captain had taken my word down the hill, and for a while the valley kept to it.
+ru Капитан долины передал моё слово вниз по склону, и какое-то время долина его держалась.
+
+> The valley never forgave us that dawn. Its people crossed themselves when our birds flew over.
+ru Долина так и не простила нам того рассвета. Её люди крестились, когда над ними пролетали наши птицы.
+
+> Varenne spoke for the city's people in the council. He was the only one of us who was afraid of it. I thought it was the habit of exile.
+ru Варенн говорил в совете за горожан. Он был единственным из нас, кто боялся города. Я думал, это привычка изгнанника.
+
+> Morel spoke for the city's people in the council, and wanted the valley taught. I would not have it. That much I had learned in Rome.
+ru Морель говорил в совете за горожан и хотел проучить долину. Я этого не допустил. Хоть этому я научился в Риме.
+
+> I kept my machines off the valley's people that year. It never crossed my mind that I might need to keep them off my own.
+ru В тот год я держал свои машины подальше от людей долины. Мне и в голову не приходило, что придётся держать их подальше от своих.
+
+> The plates in that gallery were not his best work. They were the Perpetual's. He had sent them ahead himself, six years before.
+ru Плиты в той штольне не были его лучшей работой. Они были работой Перпетуума. Он сам отправил их вперёд, за шесть лет до того.
+
+> He had left the pattern in Nuremberg. He had already sent it ahead.
+ru Он оставил образец в Нюрнберге. Он уже отправил его вперёд.
+
+> A priest of the valley stopped a crowd that night with two sentences. Hollweg wrote them down. He told me, at my fire, that he understood them twenty years later.
+ru Священник долины остановил толпу той ночью двумя фразами. Холльвег их записал. Он сказал мне, у моего очага, что понял их двадцать лет спустя.
+
+> The valley burned the city's first houses on its first night. That is not how it went. It stood, and grew.
+ru Долина сожгла первые дома города в первую же ночь. Не так всё было. Город устоял и вырос.
+
+> We burned it before it took root. The bishop wrote to thank us. I did not sleep well, all the same.
+ru Мы сожгли его, пока он не пустил корни. Епископ написал нам благодарность. Мне всё равно плохо спалось.
+
+> The southern highlands, 2773. The old mine where the guild raises its tower.
+ru Южное нагорье, 2773 год. Старая шахта, где гильдия поднимает свою башню.
+
+> The valley's fear: the road at night.
+ru Страх долины: дорога в ночи.
+
+> The crates of 2767.
+ru Ящики 2767 года.
+
+> Concórdia.
+ru Конкордия.
+
+> A ship from Lisbon, and a man the King had spared.
+ru Корабль из Лиссабона и человек, которого пощадил Король.
+
+> The southern highlands of Brazil, 2773. Meister Hollweg's guild has bought an old mine and means to build a city over it: Concórdia, governed by its own council.
+ru Южное нагорье Бразилии, 2773 год. Гильдия мастера Холльвега купила старую шахту и хочет построить над ней город: Конкордию, которой правит её собственный совет.
+
+> Raise the Clocktower, build the CLOCK AVIARY and fly its Swifts over the three ways up: off the plateau the land is dark until a bird has seen it.
+ru Поднимите Часовую башню, постройте ЧАСОВОЙ ВОЛЬЕР и пустите его Стрижей над тремя путями наверх: за пределами плато земля остаётся во тьме, пока её не увидит птица.
+
+> The valley below fears the machines. Its people will come at night: turn them back without a blow. Then open the crates of 2767, and hold the city at dawn.
+ru Долина внизу боится машин. Её люди придут ночью: поверните их назад без единого удара. Затем вскройте ящики 2767 года и удержите город на рассвете.
+
+> The southern highlands, 2773. You lead the valley's militia under Captain Arruda. Strangers with walking machines have taken the old mine on the hill.
+ru Южное нагорье, 2773 год. Вы ведёте ополчение долины под началом капитана Арруды. Чужаки с ходячими машинами заняли старую шахту на холме.
+
+> Burn their first houses, bring down their tower, or bring down their master, before the city takes root.
+ru Сожгите их первые дома, обрушьте их башню или убейте их хозяина, пока город не пустил корни.
+
+> The city stands. {houses} of {houses_n} houses of the first quarter stand; {turned_back} of the valley's people were turned back without a blow.
+ru Город стоит. Домов первого квартала уцелело: {houses} из {houses_n}; людей долины повернули назад без удара: {turned_back}.
+
+> The crates of 2767 were opened in the mine.
+ru Ящики 2767 года были вскрыты в шахте.
+
+> Burned before it took root
+ru Сожжён, не успев пустить корни
+
+> The valley's militia drove the guild's city off the hill.
+ru Ополчение долины прогнало город гильдии с холма.
+
+> Concórdia's tower
+ru Башня Конкордии
+
+> Hollweg is drawing the Heavy Works again from memory: not yet.
+ru Холльвег снова чертит Тяжёлую мастерскую по памяти: пока нет.
+
+> NEW: THE CLOCK AVIARY. A tall clock with little doors: the machines' birds fly from it. It needs a working Escapement, and runs on Tension: a Mainspring in its gear field.
+ru НОВОЕ: ЧАСОВОЙ ВОЛЬЕР. Высокие часы с маленькими дверцами: из них вылетают птицы машин. Нужен работающий Анкер, и вольер работает на натяжении: Заводная пружина в его поле шестерён.
+
+> NEW: THE SWIFT. A fast brass bird made at the Clock Aviary. It fights only other flyers, but it sees far: here the land off the plateau stays dark until a Swift has flown over it.
+ru НОВОЕ: СТРИЖ. Быстрая латунная птица из Часового вольера. Сражается только с другими летунами, зато видит далеко: здесь земля за пределами плато остаётся во тьме, пока над ней не пролетит Стриж.
+
+> A settler of the guild: one of the families who came from Fürth.
+ru Поселенец гильдии: из семей, пришедших из Фюрта.
+
+> The Free Assembly's orator, spared at Paris and sent into exile: he came to Concórdia on a ship from Lisbon.
+ru Оратор Свободного собрания, пощажённый в Париже и сосланный: он прибыл в Конкордию на корабле из Лиссабона.
+
+> A man of the Free Assembly who came to Concórdia after Varenne's death: he wants the valley taught.
+ru Человек Свободного собрания, прибывший в Конкордию после смерти Варенна: он хочет проучить долину.
+
+> Captain of the valley's militia, a cattleman of the highlands.
+ru Капитан ополчения долины, скотовод с нагорья.
+
+> A militiaman of the valley: a farmer with his musket.
+ru Ополченец долины: крестьянин со своим мушкетом.
+
+> A rancher of the valley on his working horse.
+ru Скотовод долины на рабочей лошади.
+
+> A colonist of the valley: a farmer or a drover of the highlands.
+ru Колонист долины: крестьянин или гуртовщик с нагорья.
+
+> A colonist of the valley with a torch and a fear of machines.
+ru Колонист долины с факелом и страхом перед машинами.
+
+> The valley's parish priest.
+ru Приходской священник долины.
+
+> A Clock Soldier from the crates of 2767, of a pattern nobody remembers building.
+ru Заводной солдат из ящиков 2767 года, образца, который никто не помнит, чтобы строил.
+
+> Pattern of 2767
+ru Образец 2767 года
+
+> Concórdia's Council Hall
+ru Зал совета Конкордии
+
+> The guild's free city on the southern highlands of Brazil. Hollweg sits at the head of its council.
+ru Вольный город гильдии на южном нагорье Бразилии. Холльвег сидит во главе его совета.
+
+> Concórdia's council hall: the brass map on the council table, the guild's clock on the wall, the highlands through the windows.
+ru Зал совета Конкордии: латунная карта на столе совета, часы гильдии на стене, нагорье за окнами.
+
+> The council meets at noon, when the tower strikes. Every master has a voice, and every voice a wheel.
+ru Совет собирается в полдень, когда бьёт башня. У каждого мастера есть голос, и каждый голос как колесо.
+
+> The plates in the gallery have reached the shaft. They wind the soldiers on them better than any Winder. A gift.
+ru Плиты из штольни дошли до ствола. Они заводят стоящих на них солдат лучше любого Ключника. Подарок.
+
+> The valley burned the first quarter. We sleep in tents again, and the families talk of the coast.
+ru Долина сожгла первый квартал. Мы снова спим в шатрах, и семьи говорят о побережье.
+
+> (The King: That is not how it went. The city stood, and grew.)
+ru (Король: Не так всё было. Город устоял и вырос.)
+
+> The travelling clock stands in the council hall now. It keeps the highlands' time; nobody remembers setting it.
+ru Дорожные часы теперь стоят в зале совета. Они идут по времени нагорья; никто не помнит, чтобы их ставил.
+
+> A plate from the gallery's floor lies on the trestle. Its teeth fit nothing in the guild's books.
+ru Плита с пола штольни лежит на козлах. Её зубцы не подходят ни к чему в книгах гильдии.
+
+> Forty years a Winder, and I have never seen plates lay themselves. The Meister says a gift. I wind the soldiers by hand all the same.
+ru Сорок лет я Ключник и ни разу не видел, чтобы плиты укладывались сами. Мастер говорит: подарок. А я всё равно завожу солдат вручную.
+
+> The Aviary's birds are out every morning. The valley crosses itself when they pass.
+ru Птицы вольера вылетают каждое утро. Долина крестится, когда они пролетают.

@@ -1,0 +1,37 @@
+# Russian for tools/i18n/48_crew_breeders.txt (see docs/more_languages.md)
+
+> + WORKER
+ru + РАБОЧИЙ
+
+> - WORKER
+ru - РАБОЧИЙ
+
+> + Worker
+ru + Рабочий
+
+> - Worker
+ru - Рабочий
+
+> One more worker comes to work here: an idle one first, else the nearest one taken from the least important job (a Farm before a Powder Mill, haulers last).
+ru Сюда придёт ещё один рабочий: сначала свободный, иначе ближайший, снятый с наименее важной работы (Ферма раньше Пороховой мельницы, коноводы в последнюю очередь).
+
+> One of its workers leaves for another job with room (a different kind of post first).
+ru Один из рабочих уходит на другую работу, где есть место (сначала на пост другого вида).
+
+> It takes no workers.
+ru Здесь не нужны рабочие.
+
+> It has all its workers.
+ru Здесь все рабочие на месте.
+
+> Its ground is spent: work fresh land.
+ru Земля истощена: работайте на свежей.
+
+> No worker to spare: train more.
+ru Нет свободных рабочих: обучите ещё.
+
+> Nobody works here.
+ru Здесь никто не работает.
+
+> No other work with room for him.
+ru Для него нет другой работы со свободным местом.

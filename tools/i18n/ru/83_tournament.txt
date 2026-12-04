@@ -1,0 +1,646 @@
+# Russian for tools/i18n/83_tournament.txt (see docs/more_languages.md)
+
+> TOURNAMENTS
+ru ТУРНИРЫ
+
+> Run a whole tournament inside the game: brackets, best-of series, map vetoes, faction rules, check-in, results reported by the games themselves, replays and spectators. Online, offline or between computer players.
+ru Проводите целый турнир прямо в игре: сетки, серии матчей, вычёркивание карт, правила фракций, регистрация, результаты от самих игр, повторы и зрители. По сети, без сети или между компьютерными игроками.
+
+> MAKE A TOURNAMENT
+ru СОЗДАТЬ ТУРНИР
+
+> JOIN ONE
+ru ВОЙТИ В ТУРНИР
+
+> TOURNAMENT CODE
+ru КОД ТУРНИРА
+
+> YOUR NAME
+ru ВАШЕ ИМЯ
+
+> Type the code the organiser gave you.
+ru Введите код, который дал организатор.
+
+> Type your name.
+ru Введите своё имя.
+
+> Set the relay address on the ONLINE page first.
+ru Сначала укажите адрес ретранслятора на странице СЕТЕВАЯ ИГРА.
+
+> PASTE A TOURNAMENT FILE CODE (TOUR1:...)
+ru ВСТАВЬТЕ КОД ФАЙЛА ТУРНИРА (TOUR1:...)
+
+> OPEN IT
+ru ОТКРЫТЬ
+
+> That is not a tournament code.
+ru Это не код турнира.
+
+> YOUR TOURNAMENTS
+ru ВАШИ ТУРНИРЫ
+
+> Delete this tournament?
+ru Удалить этот турнир?
+
+> TOURNAMENTS YOU JOINED
+ru ТУРНИРЫ, В КОТОРЫХ ВЫ УЧАСТВУЕТЕ
+
+> sign-up open
+ru идёт запись
+
+> under way
+ru идёт
+
+> over
+ru окончен
+
+> players
+ru игроки
+
+> champion: %s
+ru чемпион: %s
+
+> My tournament
+ru Мой турнир
+
+> NAME
+ru НАЗВАНИЕ
+
+> KIND
+ru ВИД
+
+> FORMAT
+ru ФОРМАТ
+
+> SERIES
+ru СЕРИЯ
+
+> Best of 1
+ru Одна игра
+
+> Best of 3
+ru Серия из 3 игр
+
+> Best of 5
+ru Серия из 5 игр
+
+> Best of 7
+ru Серия из 7 игр
+
+> THE FINAL
+ru ФИНАЛ
+
+> MAPS
+ru КАРТЫ
+
+> NEXT MAP
+ru СЛЕДУЮЩАЯ КАРТА
+
+> The loser of a game picks the next map
+ru Проигравший в игре выбирает следующую карту
+
+> SEEDING
+ru ПОСЕВ
+
+> By hand (the players' list order)
+ru Вручную (по порядку списка игроков)
+
+> CHECK-IN
+ru РЕГИСТРАЦИЯ
+
+> Yes: only those who check in play
+ru Да: играют только отметившиеся
+
+> TIME LIMIT
+ru ЛИМИТ ВРЕМЕНИ
+
+> 15 minutes
+ru 15 минут
+
+> 20 minutes
+ru 20 минут
+
+> 30 minutes
+ru 30 минут
+
+> 2 groups
+ru 2 группы
+
+> 4 groups
+ru 4 группы
+
+> 8 groups
+ru 8 групп
+
+> OUT OF EACH GROUP
+ru ВЫХОДЯТ ИЗ ГРУППЫ
+
+> Top 1
+ru Лучший 1
+
+> Top 2
+ru Лучшие 2
+
+> Top 4
+ru Лучшие 4
+
+> The time limit: at the bell, the side clearly ahead (its income earned plus twice its army, at least 10% more than the other's) wins the game; with no clear leader the game is played again (at most twice, then the higher score wins). Groups apply only to 'Groups, then playoffs'.
+ru Лимит времени: по сигналу сторона, явно идущая впереди (заработанный доход плюс двойная ценность армии, хотя бы на 10% больше, чем у другой), выигрывает игру; если явного лидера нет, игра переигрывается (не более двух раз, затем побеждает больший счёт). Группы действуют только в формате «Группы, затем плей-офф».
+
+> MAP POOL
+ru ПУЛ КАРТ
+
+> MAKE IT
+ru СОЗДАТЬ
+
+> Tournament
+ru Турнир
+
+> Calling the desk...
+ru Связь со столом...
+
+> Opening the desk...
+ru Открываем стол...
+
+> The desk is open: players join with the code %s.
+ru Стол открыт: игроки входят с кодом %s.
+
+> The desk closed (%s). It opens again in a few seconds.
+ru Стол закрылся (%s). Он откроется снова через несколько секунд.
+
+> The desk is busy, waiting a moment...
+ru Стол занят, ждём немного...
+
+> The desk is busy. Try again in a moment.
+ru Стол занят. Попробуйте ещё раз чуть позже.
+
+> The desk did not answer. Is the organiser's game open?
+ru Стол не ответил. Открыта ли игра организатора?
+
+> The tournament has already started.
+ru Турнир уже начался.
+
+> The tournament is full.
+ru Турнир заполнен.
+
+> That name is taken in this tournament.
+ru Это имя в турнире уже занято.
+
+> You are not in this tournament.
+ru Вы не участвуете в этом турнире.
+
+> No such match.
+ru Такого матча нет.
+
+> That is not your match.
+ru Это не ваш матч.
+
+> Not your ban now, or not a map in the pool.
+ru Сейчас не ваш черёд вычёркивать, или такой карты нет в пуле.
+
+> Not your pick now.
+ru Сейчас не ваш черёд выбирать.
+
+> That faction can't be played now.
+ru Эту фракцию сейчас выбрать нельзя.
+
+> At least 2 players are needed.
+ru Нужно не меньше 2 игроков.
+
+> At least 2 players are needed (checked in).
+ru Нужно не меньше 2 игроков (отметившихся).
+
+> Each group needs at least 2 players.
+ru В каждой группе нужно не меньше 2 игроков.
+
+> The map pool is empty.
+ru Пул карт пуст.
+
+> Best of %d
+ru Серия из %d
+
+> CODE %s
+ru КОД %s
+
+> COPY CODE
+ru КОПИР. КОД
+
+> YOUR MATCH: against %s  ›
+ru ВАШ МАТЧ: против %s  ›
+
+> BRACKET
+ru СЕТКА
+
+> STANDINGS
+ru ТАБЛИЦА
+
+> SCHEDULE
+ru РАСПИСАНИЕ
+
+> PLAYERS
+ru ИГРОКИ
+
+> RULES
+ru ПРАВИЛА
+
+> THE CHAMPION
+ru ЧЕМПИОН
+
+> The bracket is drawn when the organiser starts the tournament. Until then players join on the PLAYERS tab.
+ru Сетка составляется, когда организатор запускает турнир. До тех пор игроки входят на вкладке ИГРОКИ.
+
+> FIT
+ru ВМЕСТИТЬ
+
+> PLAY EVERY GAME QUICKLY
+ru СЫГРАТЬ ВСЕ ИГРЫ БЫСТРО
+
+> WATCH THE NEXT GAME
+ru СМОТРЕТЬ СЛЕДУЮЩУЮ ИГРУ
+
+> Nothing played yet.
+ru Ещё ничего не сыграно.
+
+> GROUP
+ru ГРУППА
+
+> THE FACTIONS' GAMES
+ru ИГРЫ ФРАКЦИЙ
+
+> won
+ru побед
+
+> lost
+ru поражений
+
+> WON
+ru ПОБЕДЫ
+
+> LOST
+ru ПОРАЖЕНИЯ
+
+> GAMES
+ru ИГРЫ
+
+> DIFF
+ru РАЗН.
+
+> BUCHHOLZ
+ru БУХГОЛЬЦ
+
+> FINAL PLACES
+ru ИТОГОВЫЕ МЕСТА
+
+> KNOCKED OUT SO FAR
+ru ВЫБЫЛИ НА ДАННЫЙ МОМЕНТ
+
+> PLAY NOW
+ru ИГРАТЬ
+
+> WAITING FOR PLAYERS
+ru ЖДЁМ ИГРОКОВ
+
+> PLAYED
+ru СЫГРАНО
+
+> a bye
+ru без соперника
+
+> DISPUTED
+ru ОСПОРЕНО
+
+> PLAYERS (%d of %d)
+ru ИГРОКИ (%d из %d)
+
+> Players join from TOURNAMENTS > JOIN with the code %s and their name. Keep this page open (or the game running) while they join: your game is the tournament's desk.
+ru Игроки входят через ТУРНИРЫ > ВОЙТИ В ТУРНИР с кодом %s и своим именем. Держите эту страницу открытой (или игру запущенной), пока они входят: ваша игра служит столом турнира.
+
+> person
+ru человек
+
+> checked in
+ru отметился
+
+> not checked in
+ru не отметился
+
+> left
+ru вышел
+
+> CHECK IN
+ru ОТМЕТИТЬСЯ
+
+> Drop %s? Their matches still to play are lost by walkover.
+ru Исключить игрока %s? Его оставшиеся матчи засчитываются как неявка.
+
+> START THE TOURNAMENT
+ru НАЧАТЬ ТУРНИР
+
+> LEAVE THE TOURNAMENT
+ru ПОКИНУТЬ ТУРНИР
+
+> ADD A PLAYER
+ru ДОБАВИТЬ ИГРОКА
+
+> ADD
+ru ДОБАВИТЬ
+
+> ADD MYSELF
+ru ДОБАВИТЬ СЕБЯ
+
+> ADD A COMPUTER
+ru ДОБАВИТЬ КОМПЬЮТЕР
+
+> FILL WITH A FIELD OF 16
+ru ЗАПОЛНИТЬ ДО 16
+
+> Format
+ru Формат
+
+> Series
+ru Серия
+
+> the final best of %d
+ru финал: серия из %d
+
+> Maps
+ru Карты
+
+> the loser picks the next map
+ru проигравший выбирает следующую карту
+
+> Map pool
+ru Пул карт
+
+> Factions
+ru Фракции
+
+> Seeding
+ru Посев
+
+> By hand
+ru Вручную
+
+> Check-in
+ru Регистрация
+
+> Time limit
+ru Лимит времени
+
+> %d minutes
+ru Минут: %d
+
+> KEEP IT SAFE
+ru СОХРАНИТЬ
+
+> The tournament is saved on this device after every change. Its file code below holds all of it: paste it on TOURNAMENTS to open it again on another device (a new organiser), or keep it as a record.
+ru Турнир сохраняется на этом устройстве после каждого изменения. Код файла ниже содержит его целиком: вставьте его на странице ТУРНИРЫ, чтобы открыть турнир на другом устройстве (у нового организатора), или храните как запись.
+
+> COPY THE FILE CODE
+ru КОПИРОВАТЬ КОД ФАЙЛА
+
+> WHAT HAPPENED
+ru ЧТО ПРОИЗОШЛО
+
+> winner: %s
+ru победитель: %s
+
+> DISPUTE: 
+ru СПОР:
+
+> %s reported the game; waiting for the other player (or the organiser).
+ru %s сообщил о результате; ждём другого игрока (или организатора).
+
+> Banned: %s
+ru Вычеркнута: %s
+
+> at the time limit
+ru по лимиту времени
+
+> walkover
+ru неявка
+
+> set by the organiser
+ru задано организатором
+
+> Game %d
+ru Игра %d
+
+> (replay on a player's device)
+ru (повтор на устройстве игрока)
+
+> Waiting for the matches before it.
+ru Ждём матчей перед этим.
+
+> GAME %d
+ru ИГРА %d
+
+> %s bans a map.
+ru %s вычёркивает карту.
+
+> %s picks the map.
+ru %s выбирает карту.
+
+> Map: %s
+ru Карта: %s
+
+> %s: choose your faction for this game.
+ru %s: выберите фракцию на эту игру.
+
+> Waiting for %s to choose a faction (they see it on their own screen).
+ru Ждём, пока %s выберет фракцию (выбор на своём экране).
+
+> WATCH THIS GAME
+ru СМОТРЕТЬ ЭТУ ИГРУ
+
+> PLAY IT QUICKLY
+ru СЫГРАТЬ БЫСТРО
+
+> Play the game on your own devices (a skirmish or a friendly room), then enter who won.
+ru Сыграйте игру на своих устройствах (схватка или дружеская комната), затем укажите победителя.
+
+> %s WON THIS GAME
+ru %s ВЫИГРАЛ ЭТУ ИГРУ
+
+> PLAY YOUR MATCH
+ru СЫГРАТЬ СВОЙ МАТЧ
+
+> You host the room %s: your opponent joins it from here.
+ru Вы создаёте комнату %s: соперник входит в неё отсюда.
+
+> Your opponent hosts the room %s: you join it from here (wait until they are in it).
+ru Соперник создаёт комнату %s: вы входите в неё отсюда (дождитесь, пока он в ней появится).
+
+> I WON THIS GAME
+ru Я ВЫИГРАЛ
+
+> I LOST THIS GAME
+ru Я ПРОИГРАЛ
+
+> ORGANISER
+ru ОРГАНИЗАТОР
+
+> ACCEPT THE REPORT
+ru ПРИНЯТЬ РЕЗУЛЬТАТ
+
+> SET %d-%d
+ru СЧЁТ %d-%d
+
+> Set %s %d-%d %s?
+ru Записать: %s %d-%d %s?
+
+> SET
+ru ЗАПИСАТЬ
+
+> A result can't be changed once a match after it has been played.
+ru Результат нельзя изменить, если после него уже сыгран следующий матч.
+
+> WALKOVER TO %s
+ru НЕЯВКА, ПОБЕДА: %s
+
+> No clear leader at the time limit: the game is played again.
+ru Явного лидера по лимиту времени нет: игра переигрывается.
+
+> Your result was sent to the organiser.
+ru Ваш результат отправлен организатору.
+
+> The game was left before its end: no result was recorded.
+ru Игру покинули до конца: результат не записан.
+
+> STOP AFTER THIS GAME
+ru ОСТАНОВИТЬ ПОСЛЕ ЭТОЙ ИГРЫ
+
+> PLAYING A TOURNAMENT GAME QUICKLY
+ru БЫСТРАЯ ИГРА ТУРНИРА
+
+> game time
+ru игровое время
+
+> CHAMPION
+ru ЧЕМПИОН
+
+> THE BRACKET
+ru СЕТКА
+
+> UPPER BRACKET
+ru ВЕРХНЯЯ СЕТКА
+
+> LOWER BRACKET
+ru НИЖНЯЯ СЕТКА
+
+> GRAND FINAL
+ru БОЛЬШОЙ ФИНАЛ
+
+> PLAYOFFS
+ru ПЛЕЙ-ОФФ
+
+> Round %d
+ru Раунд %d
+
+> The bracket is drawn when the tournament starts.
+ru Сетка составляется при запуске турнира.
+
+> not needed
+ru не нужен
+
+> Single elimination
+ru Олимпийская система
+
+> Double elimination
+ru Двойное выбывание
+
+> Round robin
+ru Круговая система
+
+> Swiss
+ru Швейцарская система
+
+> Groups, then playoffs
+ru Группы, затем плей-офф
+
+> Free: pick before every game
+ru Свободно: выбор перед каждой игрой
+
+> Locked for a series
+ru Закреплена на серию
+
+> Locked for the whole tournament
+ru Закреплена на весь турнир
+
+> Each faction once in a series
+ru Каждая фракция один раз за серию
+
+> Random from the pool
+ru Случайная из пула
+
+> Each player bans one, then random
+ru Каждый вычёркивает одну, затем случайная
+
+> Each player bans one, the higher seed picks game 1
+ru Каждый вычёркивает одну, высший посев выбирает для игры 1
+
+> Online (players join by code)
+ru По сети (игроки входят по коду)
+
+> Offline / LAN (results by hand)
+ru Без сети / LAN (результаты вручную)
+
+> All computer players
+ru Только компьютерные игроки
+
+> Upper round %d
+ru Верхний раунд %d
+
+> Upper final
+ru Финал верхней сетки
+
+> Lower round %d
+ru Нижний раунд %d
+
+> Lower final
+ru Финал нижней сетки
+
+> Grand final
+ru Большой финал
+
+> Grand final (reset)
+ru Большой финал (переигровка)
+
+> Playoff round %d
+ru Раунд плей-офф %d
+
+> Swiss round %d
+ru Швейцарский раунд %d
+
+> Group %s, round %d
+ru Группа %s, раунд %d
+
+> Final
+ru Финал
+
+> Semi-finals
+ru Полуфиналы
+
+> Quarter-finals
+ru Четвертьфиналы
+
+> The organiser plays version %s: both need the same version.
+ru У организатора версия %s: нужна одна и та же версия.
+
+> No
+ru Нет
+
+> None
+ru Нет
+
+> Yes
+ru Да
+
+> Nobody is out yet.
+ru Пока никто не выбыл.
+
+> TOURNAMENT MATCH: the map and the factions come from the bracket; the result goes to the organiser when the game ends.
+ru ТУРНИРНЫЙ МАТЧ: карта и фракции берутся из сетки; результат уходит организатору, когда игра закончится.
+
+> COPY LAST GAME'S LOG
+ru КОПИР. ЖУРНАЛ ИГРЫ

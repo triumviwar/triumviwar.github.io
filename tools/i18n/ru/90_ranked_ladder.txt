@@ -1,0 +1,151 @@
+# Russian for tools/i18n/90_ranked_ladder.txt (see docs/more_languages.md)
+
+> Ranked 1v1 on our servers: the match runs on a server, not on either player's device, so neither side can see through the fog or fake a result. Your rating moves with every match (the first 5 are placement matches). If your connection drops, the game joins your match again by itself.
+ru Рейтинговые 1 на 1 на наших серверах: матч идёт на сервере, а не на устройстве игрока, поэтому никто не может видеть сквозь туман войны или подделать результат. Ваш рейтинг меняется после каждого матча (первые 5 матчей квалификационные). Если связь прервётся, игра сама вернёт вас в матч.
+
+> MY MATCHES
+ru МОИ МАТЧИ
+
+> SEASONS
+ru СЕЗОНЫ
+
+> YOUR RANKED MATCH IS STILL GOING
+ru ВАШ РЕЙТИНГОВЫЙ МАТЧ ЕЩЁ ИДЁТ
+
+> REJOIN THE MATCH
+ru ВЕРНУТЬСЯ В МАТЧ
+
+> That match is over.
+ru Этот матч окончен.
+
+> AUTO
+ru АВТО
+
+> %d ms
+ru %d мс
+
+> OCEANIA
+ru ОКЕАНИЯ
+
+> After 30 s, also meet players from other regions
+ru Через 30 с искать игроков и из других регионов
+
+> Too many requests: wait a little and try again.
+ru Слишком много запросов: подождите немного и попробуйте снова.
+
+> You play %s in %s. A match is found for a rating close to yours; the longer the wait, the wider the search.
+ru Ваша фракция: %s, регион: %s. Соперник подбирается с близким рейтингом; чем дольше ожидание, тем шире поиск.
+
+> ‹ OLDER
+ru ‹ СТАРЕЕ
+
+> NEWER ›
+ru НОВЕЕ ›
+
+> (ended)
+ru (завершён)
+
+> A season lasts a few months. When a new one starts, your rating comes halfway back to 1500 and you play again from there; the old leaderboards stay.
+ru Сезон длится несколько месяцев. Когда начинается новый, ваш рейтинг наполовину возвращается к 1500, и вы играете дальше оттуда; старые таблицы лидеров сохраняются.
+
+> NOW
+ru СЕЙЧАС
+
+> ends %s
+ru до %s
+
+> You did not play this season.
+ru Вы не играли в этом сезоне.
+
+> Rating %d · %d matches, %d won, %d lost
+ru Рейтинг %d · матчей: %d, побед: %d, поражений: %d
+
+> #%d
+ru #%d
+
+> in placement
+ru квалификация
+
+> No ranked matches yet.
+ru Рейтинговых матчей пока нет.
+
+> v
+ru vs
+
+> (forfeit)
+ru (техническое поражение)
+
+> REPORT
+ru ЖАЛОБА
+
+> REPORT A PLAYER
+ru ПОЖАЛОВАТЬСЯ НА ИГРОКА
+
+> REPORT YOUR OPPONENT IN THIS MATCH
+ru ПОЖАЛОВАТЬСЯ НА СОПЕРНИКА В ЭТОМ МАТЧЕ
+
+> CHEATING
+ru ЧИТЫ
+
+> ABUSE IN CHAT
+ru ОСКОРБЛЕНИЯ В ЧАТЕ
+
+> DID NOT PLAY
+ru НЕ ИГРАЛ
+
+> SMURF ACCOUNT
+ru СМУРФ
+
+> What happened? (optional)
+ru Что случилось? (необязательно)
+
+> SEND THE REPORT
+ru ОТПРАВИТЬ ЖАЛОБУ
+
+> Thank you: a person will look at the match's replay.
+ru Спасибо: человек просмотрит повтор матча.
+
+> (the other player left and did not come back: a forfeit)
+ru (другой игрок вышел и не вернулся: техническое поражение)
+
+> (you left and did not come back in time: a forfeit)
+ru (вы вышли и не вернулись вовремя: техническое поражение)
+
+> Connection lost: getting back into the match (%d s)...
+ru Связь потеряна: возвращаемся в матч (%d с)...
+
+> Could not get back into the match: it counts as a loss. MENU > QUIT TO MENU to leave.
+ru Не удалось вернуться в матч: засчитано поражение. Чтобы выйти: МЕНЮ > ВЫЙТИ В МЕНЮ.
+
+> The match is over: the server no longer holds a seat for you. MENU > QUIT TO MENU to leave.
+ru Матч окончен: сервер больше не держит для вас место. Чтобы выйти: МЕНЮ > ВЫЙТИ В МЕНЮ.
+
+> You are back: the match goes on once your game has loaded.
+ru Вы вернулись: матч продолжится, когда ваша игра загрузится.
+
+> %s lost the connection: waiting %d s for them to come back.
+ru %s: связь потеряна, ждём возвращения %d с.
+
+> The match waits for the player who lost the connection.
+ru Матч ждёт игрока, потерявшего связь.
+
+> you are already in a match
+ru вы уже в матче
+
+> you already reported that match
+ru вы уже пожаловались на этот матч
+
+> you did not play that match
+ru вы не играли в этом матче
+
+> that match is too old to report
+ru этот матч слишком старый для жалобы
+
+> The ranked server is restarting for an update: try again in a few minutes.
+ru Рейтинговый сервер перезапускается для обновления: попробуйте через несколько минут.
+
+> Loading...
+ru Загрузка...
+
+> AFRICA
+ru АФРИКА

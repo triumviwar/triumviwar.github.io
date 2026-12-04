@@ -1,0 +1,121 @@
+# Russian for tools/i18n/25_sync_0_17.txt (see docs/more_languages.md)
+
+> Tyrant Sire
+ru Самец-тиран
+
+> A FATHER, open from the start: rooted on his nest beside the Brood Mother, he breathes on the eggs of his line (Raptors; Brutes from her stage 3) to fertilise them; an egg no father reaches in time hatches as a grub. Only one at a time. A terrible biter, but away from her no Raptors or Brutes are fathered.
+ru ОТЕЦ, доступен с самого начала: укоренившись в гнезде рядом с Маткой, он дышит на яйца своей линии (Хищники; Громилы с её стадии 3) и оплодотворяет их; яйцо, до которого отец не успел дотянуться, вылупляется личинкой. Только один одновременно. Страшный кусака, но вдали от Матки Хищники и Громилы не оплодотворяются.
+
+> Pick where it roots (a ghost on the grid, as a building's): it walks there and roots on that spot. Rooted it is a building: armour and a quarter less damage, its footprint blocks the way, it takes no move orders (UPROOT gets it up). A Rootmaw roots only on your swamp, its 8-tile circle clear of another's (the Mother's swamp holds 3, a rooted turtle's 2); a Mound Turtle gives 12 supply and swamp and can close a ramp; a father (the Tyrant Sire, the Venom Sire, the Storm Sire, who lands) nests within %d tiles of the Mother. No rooted creature attacks.
+ru Выберите, где укорениться (призрак на сетке, как у здания): существо идёт туда и укореняется на этом месте. Укоренённое, оно становится зданием: броня и на четверть меньше урона, его площадь перекрывает путь, приказы двигаться оно не принимает (СНЯТЬСЯ поднимает его). Корнепасть укореняется только на вашем болоте, и её круг в 8 клеток не должен задевать чужой (болото Матки вмещает 3, болото укоренённой черепахи 2); Курганная черепаха даёт 12 снабжения и болото и может перекрыть пандус; отец (Самец-тиран, Ядовитый самец, Грозовой самец, который приземляется) гнездится в пределах %d кл. от Матки. Укоренённые существа не атакуют.
+
+> THE NEW BROOD (an experiment: pick "The Brood (new, experiment)" in the skirmish setup) has no buildings, only creatures. The Brood Mother is its heart: kill her and that side is out. Only she lays eggs, walking or rooted. Grubs carry food to her from the Rootmaws, swamp lizards that root on fresh ground on your swamp and drink it (the farther from her, the more a trip pays). A grub's BUILD (B) turns it into a Rootmaw, a Mound Turtle (supply and swamp; rooted 15 tiles or more from her it makes her lay faster) or a FATHER, each the father of a line of warriors (the Tyrant Sire: Raptors, and Brutes once she reaches stage 3; the Venom Sire: Spitters, and Mist Toads at her stage 3; the Storm Sire, a flyer, from her stage 2: Skywings at stage 3): rooted beside her, each fertilises the eggs of his line in his nest. Rooted creatures are the new Brood's buildings: armour, a footprint on the ground, a rally point, and they do not attack; UPROOT gets one up. GROW her, rooted, for more eggs and faster laying. From her stage 2 a young warrior MATURES into a Challenger, a young Sire (MATURE on its card: a Raptor into a Tyrant Challenger, a Spitter into a Venom Challenger). The fallen (HARVEST) and the creatures offered up (SACRIFICE) go to her as spoils.
+ru НОВЫЙ ВЫВОДОК (эксперимент: выберите «Выводок (новый, эксперимент)» в настройках схватки) не имеет зданий, только существ. Сердце Выводка: Матка; убейте её, и эта сторона выбывает. Только она откладывает яйца, на ходу или укоренившись. Личинки носят ей пищу от Корнепастей, болотных ящеров, которые укореняются на свежей земле вашего болота и пьют её (чем дальше от Матки, тем выгоднее рейс). СТРОИТЬ (B) превращает личинку в Корнепасть, Курганную черепаху (снабжение и болото; укоренённая в 15 клетках от Матки или дальше, ускоряет кладку) или в ОТЦА, родоначальника линии воинов (Самец-тиран: Хищники, а с её стадии 3 и Громилы; Ядовитый самец: Плевуны, а на её стадии 3 Туманные жабы; Грозовой самец, летун, с её стадии 2: Небокрылы на стадии 3): укоренившись рядом с ней, каждый оплодотворяет яйца своей линии в своём гнезде. Укоренённые существа служат новому Выводку зданиями: броня, площадь на земле, точка сбора, и они не атакуют; СНЯТЬСЯ поднимает их. РАСТИ, укоренившись, даёт больше яиц и быструю кладку. С её стадии 2 молодой воин ВЗРОСЛЕЕТ в Претендента, молодого самца (ВЗРОСЛЕТЬ на его карточке: Хищник в Претендента-тирана, Плевун в Ядовитого претендента). Павшие (СБОР) и принесённые в жертву существа (ЖЕРТВА) достаются ей как падаль.
+
+> YELLOW
+ru ЖЁЛТЫЙ
+
+> HUGE HORNED TANK. CHARGES IN, KNOCKS ENEMIES BACK AND BATTERS DOWN WALLS AND GATES.
+ru ОГРОМНЫЙ РОГАТЫЙ ТАНК. ВРЫВАЕТСЯ, ОТБРАСЫВАЕТ ВРАГОВ И ПРОЛАМЫВАЕТ СТЕНЫ И ВОРОТА.
+
+> HUGE HORNED TANK: CHARGES IN, KNOCKS ENEMIES BACK AND BATTERS DOWN WALLS AND GATES.
+ru ОГРОМНЫЙ РОГАТЫЙ ТАНК: ВРЫВАЕТСЯ, ОТБРАСЫВАЕТ ВРАГОВ И ПРОЛАМЫВАЕТ СТЕНЫ И ВОРОТА.
+
+> TYRANNOSAUR
+ru ТИРАННОЗАВР
+
+> Venom Sire
+ru Ядовитый самец
+
+> Storm Sire
+ru Грозовой самец
+
+> Needs the Brood Mother at stage %d.
+ru Нужна Матка на стадии %d.
+
+> Unlocks: %s.
+ru Открывает: %s.
+
+> (a grub's BUILD)
+ru (СТРОИТЬ у личинки)
+
+> A FATHER, open from the start: rooted on his nest beside the Brood Mother, he fertilises the eggs of his line (Spitters from the start, Mist Toads from her stage 3). Uprooted he walks and SPITS venom from afar (on flyers too), a strong Spitter of his own. Only one at a time.
+ru ОТЕЦ, доступен с самого начала: укоренившись в гнезде рядом с Маткой, он оплодотворяет яйца своей линии (Плевуны с самого начала, Туманные жабы с её стадии 3). Снятый с корней, ходит и ПЛЮЁТСЯ ядом издалека (и по летунам), сам как сильный Плевун. Только один одновременно.
+
+> A FLYING FATHER, unlocked when the Brood Mother reaches stage 2. Uprooted he flies and DIVES to bite, on the ground and in the air. ROOT: he lands on a nest beside her and fertilises the eggs of his line (Hatchlings, from her stage 2; they MATURE into Storm Challengers at her stage 3); landed he is a ground creature anything can hit. Only one at a time.
+ru ЛЕТАЮЩИЙ ОТЕЦ, открывается, когда Матка достигает стадии 2. Снятый с корней, летает и ПИКИРУЕТ, кусая цели на земле и в воздухе. УКОРЕНИТЬСЯ: он садится в гнездо рядом с ней и оплодотворяет яйца своей линии (Птенцы с её стадии 2; на её стадии 3 они ВЗРОСЛЕЮТ в Грозовых претендентов); севший, он наземное существо, по которому может бить кто угодно. Только один одновременно.
+
+> Tyrant Challenger
+ru Претендент-тиран
+
+> Venom Challenger
+ru Ядовитый претендент
+
+> MATURE
+ru ВЗРОСЛЕТЬ
+
+> Mature
+ru Взрослеть
+
+> VENOM
+ru ЯД
+
+> A Raptor grown into a young Tyrant Sire: a medium all-round biter, tougher than a Raptor, lighter and faster than a Brute. Never laid: a Raptor MATURES into it (the Brood Mother at stage 2).
+ru Хищник, выросший в молодого Самца-тирана: средний универсальный кусака, крепче Хищника, легче и быстрее Громилы. Из яйца не появляется: в него ВЗРОСЛЕЕТ Хищник (Матка на стадии 2).
+
+> A Spitter grown into a young Venom Sire: a heavier venom glob than a Spitter's, as far, that strips armour and splashes a little round its target; it reaches flyers too. Tougher and slower than a Spitter. Never laid: a Spitter MATURES into it (the Brood Mother at stage 2).
+ru Плевун, выросший в молодого Ядовитого самца: сгусток яда тяжелее, чем у Плевуна, бьёт так же далеко, снимает броню и немного брызжет вокруг цели; достаёт и летунов. Крепче и медленнее Плевуна. Из яйца не появляется: в него ВЗРОСЛЕЕТ Плевун (Матка на стадии 2).
+
+> A matured Raptor, a young Tyrant Sire: a medium all-round biter between the Raptor and the Brute.
+ru Повзрослевший Хищник, молодой Самец-тиран: средний универсальный кусака, между Хищником и Громилой.
+
+> A matured Spitter, a young Venom Sire: a heavier glob than a Spitter's, a little farther, with a small splash.
+ru Повзрослевший Плевун, молодой Ядовитый самец: сгусток тяжелее, чем у Плевуна, бьёт чуть дальше и немного брызжет.
+
+> Each young unit selected grows into its mature form, one into one, as far as the food allows: it pays the mature form's price less its own share of its egg, moults %d s where it stands (it cannot move or fight), then it is the mature unit, its veterancy and wounds kept. Needs the Brood Mother at the mature form's stage.
+ru Каждый выбранный молодой юнит вырастает во взрослую форму, один в одного, насколько хватает пищи: он платит цену взрослой формы за вычетом своей доли яйца, линяет %d с на месте (не может двигаться и сражаться), а затем становится взрослым юнитом, сохраняя опыт и раны. Нужна Матка на стадии взрослой формы.
+
+> %s into a %s: %s
+ru %s → %s: %s
+
+> They are all moulting.
+ru Все они линяют.
+
+> MOULTING into a %s: %d s left (it cannot move or fight).
+ru ЛИНЯЕТ (станет: %s): осталось %d с (не может двигаться и сражаться).
+
+> Nothing to mature.
+ru Некому взрослеть.
+
+> It has no mature form.
+ru У него нет взрослой формы.
+
+> It is already moulting.
+ru Он уже линяет.
+
+> It is held fast.
+ru Он крепко схвачен.
+
+> Nothing selected can mature.
+ru Никто из выбранных не может повзрослеть.
+
+> A %s has matured.
+ru Повзрослел: %s.
+
+> (MATURE a %s)
+ru (ВЗРОСЛЕТЬ: %s)
+
+> Its venom strips 2 armour for %.1f s; ground units only.
+ru Его яд снимает 2 брони на %.1f с; только наземные юниты.
+
+> Its venom strips 2 armour for %.1f s.
+ru Его яд снимает 2 брони на %.1f с.
+
+> Half the blow splashes on enemies within %.1f tiles of its target.
+ru Половина удара брызжет на врагов в радиусе %.1f кл. от цели.
+
+> In the new Brood it grows into a %s (the Brood Mother at stage %d).
+ru В новом Выводке взрослеет в форму «%s» (Матка на стадии %d).
+
+> Storm Challenger
+ru Грозовой претендент

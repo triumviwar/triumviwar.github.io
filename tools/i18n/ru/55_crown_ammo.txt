@@ -1,0 +1,40 @@
+# Russian for tools/i18n/55_crown_ammo.txt (see docs/more_languages.md)
+
+> ARM WITH POWDER
+ru ВЫДАВАТЬ ПОРОХ
+
+> Arm with powder (glowing = on)
+ru Выдавать порох (светится = вкл.)
+
+> On: Musketeers, Officers, Horsemen and Dragoons come out with the shots the powder in the bank pays for (1 powder a shot: 10 a Musketeer, 5 an Officer's pistol; less powder, fewer shots). Off: they come out with no shots and fight with bayonet or sabre until they refill at a Mill, Town Hall or Powder Wagon; the powder is kept for the guns, and this Barracks refills nobody.
+ru Вкл.: Мушкетёры, Офицеры, Всадники и Драгуны выходят с зарядами, за которые платит порох в запасе (1 порох за заряд: 10 на Мушкетёра, 5 на пистолет Офицера; меньше пороха, меньше зарядов). Выкл.: они выходят без зарядов и дерутся штыком или саблей, пока не пополнятся у Мельницы, Ратуши или Пороховой повозки; порох бережётся для пушек, и эти Казармы никого не пополняют.
+
+> Arm with powder off: recruits come out with no shots (bayonet or sabre); the powder is kept for the guns.
+ru Выдача пороха выкл.: новобранцы выходят без зарядов (штык или сабля); порох бережётся для пушек.
+
+> Arm with powder on: recruits come out with the shots the bank pays for.
+ru Выдача пороха вкл.: новобранцы выходят с зарядами, за которые платит запас.
+
+> ammunition:
+ru боеприпасы:
+
+> no ammunition (ARM WITH POWDER off)
+ru нет боеприпасов (ВЫДАВАТЬ ПОРОХ выкл.)
+
+> no ammunition (no powder)
+ru нет боеприпасов (нет пороха)
+
+> %d of %d shots (%d powder)
+ru Зарядов %d из %d (пороха: %d)
+
+> %d powder for %d shots
+ru Порох: %d, заряды: %d
+
+> NO AMMO
+ru НЕТ ЗАРЯДОВ
+
+> RELOADING
+ru ПЕРЕЗАРЯДКА
+
+> reloads on foot or at a Mill, Barracks, Hall or Wagon
+ru пополняется сам или у Мельницы, Казарм, Ратуши или Повозки

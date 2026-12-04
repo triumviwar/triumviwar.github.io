@@ -1,0 +1,145 @@
+# Russian for tools/i18n/84_tournament_formats.txt (see docs/more_languages.md)
+
+> TYPE
+ru ТИП
+
+> TEAMS
+ru КОМАНДЫ
+
+> Type
+ru Тип
+
+> 1 v 1
+ru 1 v 1
+
+> 2 v 2
+ru 2 v 2
+
+> 3 v 3
+ru 3 v 3
+
+> 4 v 4
+ru 4 v 4
+
+> 2 v 2 (teams of two)
+ru 2 v 2 (команды по двое)
+
+> 3 v 3 (teams of three)
+ru 3 v 3 (команды по трое)
+
+> 4 v 4 (teams of four)
+ru 4 v 4 (команды по четверо)
+
+> Fixed teams (players join a team by its name)
+ru Постоянные команды (игроки входят в команду по её названию)
+
+> Drawn by the organiser at the start
+ru Жребий организатора при старте
+
+> Teams: a team's score at the time limit is its players' added together. In a team tournament every player keeps the faction it joined with.
+ru Команды: счёт команды по лимиту времени складывается из счёта её игроков. В командном турнире каждый игрок сохраняет фракцию, с которой вошёл.
+
+> SEARCH A MAP
+ru ПОИСК КАРТЫ
+
+> FIND
+ru НАЙТИ
+
+> 2 PLAYERS
+ru 2 ИГРОКА
+
+> 4 PLAYERS
+ru 4 ИГРОКА
+
+> 6-8 PLAYERS
+ru 6-8 ИГРОКОВ
+
+> BUILT-IN
+ru ВСТРОЕННЫЕ
+
+> CLASSIC
+ru КЛАССИЧЕСКИЕ
+
+> ADD ALL SHOWN
+ru ДОБАВИТЬ ВСЕ ПОКАЗАННЫЕ
+
+> CLEAR THE POOL
+ru ОЧИСТИТЬ ПУЛ
+
+> 2-PLAYER MAPS
+ru КАРТЫ НА 2 ИГРОКА
+
+> 4-PLAYER MAPS
+ru КАРТЫ НА 4 ИГРОКА
+
+> MAPS FOR 6-8 PLAYERS
+ru КАРТЫ НА 6-8 ИГРОКОВ
+
+> No map matches these filters.
+ru Нет карт под эти фильтры.
+
+> %d maps in the pool. A %s tournament needs maps that hold %d players; a bigger map uses only the start spots it needs.
+ru Карт в пуле: %d. Турниру %s нужны карты, вмещающие игроков: %d; на большой карте используются только нужные стартовые точки.
+
+> built-in
+ru встроенная
+
+> classic
+ru классическая
+
+> your map
+ru ваша карта
+
+> online: your maps can't be sent
+ru по сети: ваши карты нельзя отправить
+
+> holds %d players
+ru игроков: до %d
+
+> TEAM (team tournaments)
+ru КОМАНДА (командные турниры)
+
+> teams
+ru команды
+
+> TEAMS (%d of %d)
+ru КОМАНДЫ (%d из %d)
+
+> A %s tournament: %d players a team. Players join a team by typing its name when they join (the first one makes it).
+ru Турнир %s: игроков в команде: %d. При входе игроки вводят название команды (первый её создаёт).
+
+> A %s tournament with drawn teams: everyone signs up alone; the teams of %d are drawn when the tournament starts.
+ru Турнир %s с командами по жребию: все записываются по одному; команды (игроков в каждой: %d) составляются при старте турнира.
+
+> YOUR TEAM
+ru ВАША КОМАНДА
+
+> That team is full, or its name is taken.
+ru Команда заполнена, или её название занято.
+
+> TEAM NAME
+ru НАЗВАНИЕ КОМАНДЫ
+
+> PLAYER %d
+ru ИГРОК %d
+
+> ADD THE TEAM
+ru ДОБАВИТЬ КОМАНДУ
+
+> ADD A COMPUTER TEAM
+ru ДОБАВИТЬ КОМАНДУ КОМПЬЮТЕРОВ
+
+> FILL WITH A FIELD OF 8 TEAMS
+ru ЗАПОЛНИТЬ ДО 8 КОМАНД
+
+> Team %d
+ru Команда %d
+
+> You host the room %s: your team-mates and the other team join it from here.
+ru Вы создаёте комнату %s: союзники и другая команда входят в неё отсюда.
+
+> %s's first player hosts the room %s: you join it from here, in your own seat (wait until the host is in it).
+ru Первый игрок команды %s создаёт комнату %s: вы входите в неё отсюда, на своё место (дождитесь, пока создатель в ней появится).
+
+> Type your team's name (the same for everyone in the team).
+ru Введите название своей команды (одинаковое для всех в команде).

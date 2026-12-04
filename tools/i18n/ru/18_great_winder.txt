@@ -1,0 +1,52 @@
+# Russian for tools/i18n/18_great_winder.txt (see docs/more_languages.md)
+
+> Great Winder
+ru Великий ключник
+
+> The Clockwork's winding machine on cog wheels, big and slow, with no weapon. It keeps the army around it WOUND: every construct near it (the ring on the ground) slowly winds up, so they do not run down off the gear ground, and run-down ones wake again. MEND: with its key arm it mends hurt Clockwork units one at a time, faster than a Winder (it costs cogs, like a repair). SWEEP: standing idle, it rolls to the Clockwork WRECKS near it (yours, and the enemy's against the Clockwork), sweeps them up with its rollers and turns them into COGS for you (30% of the unit's cog price), then rolls back; it keeps away from wrecks with enemies near them. Both are automatic; press them to switch them off. Made at the Light Works once an Escapement works. Costs Tension.
+ru Заводная машина Заводных на зубчатых колёсах, большая и медленная, без оружия. Держит армию вокруг себя ЗАВЕДЁННОЙ: каждый механизм рядом с ней (кольцо на земле) понемногу заводится, так что вне земли шестерён у них не кончается завод, а остановившиеся просыпаются снова. ПОЧИНКА: ключом на руке она чинит раненых заводных юнитов по одному, быстрее Ключника (стоит шестерней, как ремонт). УБОРКА: когда простаивает, она катится к ОБЛОМКАМ заводных юнитов рядом (ваших, а против Заводных и вражеских), сгребает их валками и превращает для вас в ШЕСТЕРНИ (30% цены юнита в шестернях), затем катится обратно; от обломков рядом с врагами держится подальше. Обе работают сами; нажмите, чтобы выключить. Делается в Лёгкой мастерской, когда работает Анкер. Стоит натяжения.
+
+> MEND
+ru ПОЧИНКА
+
+> SWEEP
+ru УБОРКА
+
+> Mend (automatic)
+ru Починка (сама)
+
+> Sweep (automatic)
+ru Уборка (сама)
+
+> On: standing about, the Great Winder mends the most hurt Clockwork unit near it with its key arm, one at a time, %d%% faster than a Winder (it costs cogs, like a repair), and winds it up. Right-click a hurt unit to send it there. Press to switch it off or on.
+ru Вкл.: стоя без дела, Великий ключник ключом на руке чинит самого раненого заводного юнита рядом, по одному, на %d%% быстрее Ключника (стоит шестерней, как ремонт), и заводит его. Правый щелчок по раненому юниту отправляет его туда. Нажмите, чтобы выключить или включить.
+
+> On: standing idle, the Great Winder rolls to the Clockwork wrecks near it (yours, and the enemy's against the Clockwork), sweeps them up and turns them into cogs for you (%d%% of the unit's cog price), then rolls back. It skips a wreck with enemies near it, and never sweeps Crown or Brood bodies. Press to switch it off or on.
+ru Вкл.: когда простаивает, Великий ключник катится к обломкам заводных юнитов рядом (ваших, а против Заводных и вражеских), сгребает их и превращает для вас в шестерни (%d%% цены юнита в шестернях), затем катится обратно. Обломки рядом с врагами пропускает и никогда не убирает тела Короны или Выводка. Нажмите, чтобы выключить или включить.
+
+> Mending off.
+ru Починка выключена.
+
+> Mending on: it mends the hurt Clockwork units near it.
+ru Починка включена: чинит раненых заводных юнитов рядом.
+
+> Sweeping off.
+ru Уборка выключена.
+
+> Sweeping on: it turns the Clockwork wrecks near it into cogs.
+ru Уборка включена: превращает обломки заводных юнитов рядом в шестерни.
+
+> Winds everything within %d tiles · mending.
+ru Заводит всё в радиусе %d кл. · чинит.
+
+> Winds everything within %d tiles · sweeping a wreck into cogs.
+ru Заводит всё в радиусе %d кл. · превращает обломок в шестерни.
+
+> Winds everything within %d tiles.
+ru Заводит всё в радиусе %d кл.
+
+> Not enough cogs to mend.
+ru Не хватает шестерней на починку.
+
+> +%d cogs
+ru +%d шест.

@@ -1,0 +1,22 @@
+# Russian for tools/i18n/13_ground.txt (see docs/more_languages.md)
+
+> ATTACK GROUND
+ru АТАКА ЗЕМЛИ
+
+> Attack ground
+ru Атаковать землю
+
+> Then click a spot on the ground (in the fog too), or hold and drag a line to share it out among them: they keep attacking it until you give another order. Bodies have health and rot, faster the longer they lie; hitting them speeds that up, and a body brought to 0 is torn up: the Brood can't harvest it, a Missionary can't raise it (yours too). Guns, mortars and Spore Mothers blast them; shooters shoot along the line; melee units and workers walk up and strike them (workers slowly).
+ru Затем щёлкните точку на земле (можно и в тумане) или зажмите и протяните линию, чтобы распределить её между ними: они атакуют её, пока вы не отдадите другой приказ. У тел есть здоровье, и они гниют, тем быстрее, чем дольше лежат; удары ускоряют это, и тело, доведённое до 0, разорвано: Выводок не может его собрать, Миссионер не может его поднять (и ваше тоже). Пушки, мортиры и Споровые матки взрывают их; стрелки стреляют вдоль линии; бойцы ближнего боя и рабочие подходят и бьют их (рабочие медленно).
+
+> Tap the spot to attack, or drag a line to share out: they keep at it until another order
+ru Коснитесь точки атаки или протяните линию, чтобы распределить: они бьют туда до другого приказа
+
+> Click the spot to attack, or drag a line to share out: they keep at it until another order
+ru Щёлкните точку атаки или протяните линию, чтобы распределить: они бьют туда до другого приказа
+
+> None of them can attack the ground.
+ru Никто из них не может атаковать землю.
+
+> +%s spoils
+ru +%s падали

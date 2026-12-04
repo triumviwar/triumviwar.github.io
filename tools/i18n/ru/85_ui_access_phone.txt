@@ -1,0 +1,49 @@
+# Russian for tools/i18n/85_ui_access_phone.txt (see docs/more_languages.md)
+
+> COLOUR-BLIND HELP
+ru ПОМОЩЬ ПРИ ДАЛЬТОНИЗМЕ
+
+> RED-GREEN
+ru КРАСНЫЙ-ЗЕЛЁНЫЙ
+
+> BLUE-YELLOW
+ru СИНИЙ-ЖЁЛТЫЙ
+
+> The game's own colours.
+ru Собственные цвета игры.
+
+> RED-GREEN: for protanopia and deuteranopia. Team colours become blue, orange, white, brown, pink, yellow, sky and black; health bars blue, yellow and orange, striped when low; on the maps the machine is orange and the Brood sky blue.
+ru КРАСНЫЙ-ЗЕЛЁНЫЙ: при протанопии и дейтеранопии. Цвета команд становятся синим, оранжевым, белым, коричневым, розовым, жёлтым, голубым и чёрным; полоски здоровья синие, жёлтые и оранжевые, полосатые при низком здоровье; на картах машины оранжевые, а Выводок голубой.
+
+> BLUE-YELLOW: for tritanopia. Team colours become blue, red, white, amber, black, brown, cyan and magenta; health bars blue, yellow and orange, striped when low.
+ru СИНИЙ-ЖЁЛТЫЙ: при тританопии. Цвета команд становятся синим, красным, белым, янтарным, чёрным, коричневым, бирюзовым и пурпурным; полоски здоровья синие, жёлтые и оранжевые, полосатые при низком здоровье.
+
+> TEXT SIZE
+ru РАЗМЕР ТЕКСТА
+
+> Menus, the campaign and the HUD's words. The HUD's words grow by a part of it; IN-GAME INTERFACE SIZE grows the whole HUD.
+ru Меню, кампания и надписи интерфейса. Надписи интерфейса увеличиваются частично; РАЗМЕР ИГРОВОГО ИНТЕРФЕЙСА увеличивает интерфейс целиком.
+
+> White
+ru Белый
+
+> Brown
+ru Коричневый
+
+> Sky
+ru Голубой
+
+> Black
+ru Чёрный
+
+> Amber
+ru Янтарный
+
+> Cyan
+ru Бирюзовый
+
+> Magenta
+ru Пурпурный
+
+> View %d
+ru Вид %d

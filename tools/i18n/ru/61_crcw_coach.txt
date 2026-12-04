@@ -1,0 +1,16 @@
+# Russian for tools/i18n/61_crcw_coach.txt (see docs/more_languages.md)
+
+> %s's wave stays out: only scouts are by its buildings at home.
+ru Волна %s остаётся снаружи: у зданий дома только разведчики.
+
+> %s's wave stays out: a raid worth %s at home is left to the soldiers there (the wave is worth %s).
+ru Волна %s остаётся снаружи: набег ценностью %s дома оставлен солдатам там (ценность волны %s).
+
+> %s keeps training labourers for its Farms (%s for %s halls, it wants %s) while its army holds half the enemy's.
+ru %s продолжает обучать работников для Ферм (работников %s, главных зданий %s, нужно %s), пока его армия держит половину вражеской.
+
+> %s holds its %s back: a rush is read, soldiers first.
+ru %s придерживает %s: прочитан раш, сначала солдаты.
+
+> %s puts %s idle cogs into %s Clock Soldiers (no step of its build was waiting for them).
+ru %s тратит простаивающие шестерни (%s) на Заводных солдат: %s. Ни один шаг его плана их не ждал.

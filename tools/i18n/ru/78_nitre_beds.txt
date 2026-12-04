@@ -1,0 +1,13 @@
+# Russian for tools/i18n/78_nitre_beds.txt (see docs/more_languages.md)
+
+> Nitre Beds
+ru Селитряница
+
+> A STUDY BUILDING (crown-powder-study, on only with the match switch powder:nitre). Beds of dung and earth that grow saltpetre: it turns gold into powder slowly by itself (3 gold a powder, 40 powder a minute), never as fast as a fresh Mill. It must stand by a Farm or a Horse Breeder and near a Town Hall; one per Town Hall. It rests while 400 powder are banked.
+ru ИССЛЕДОВАТЕЛЬСКОЕ ЗДАНИЕ (crown-powder-study, включается только переключателем матча powder:nitre). Грядки из навоза и земли, в которых растёт селитра: сама медленно превращает золото в порох (3 золота за порох, 40 пороха в минуту), никогда не так быстро, как свежая Мельница. Должна стоять у Фермы или Конюшни и рядом с Ратушей; одна на Ратушу. Отдыхает, пока в запасе 400 пороха.
+
+> Turns gold into powder slowly (3 gold a powder, 40 a minute). By a Farm or Horse Breeder; one per Town Hall.
+ru Медленно превращает золото в порох (3 золота за порох, 40 в минуту). У Фермы или Конюшни; одна на Ратушу.
+
+> Turns gold into powder slowly. By a Farm or Horse Breeder.
+ru Медленно превращает золото в порох. У Фермы или Конюшни.

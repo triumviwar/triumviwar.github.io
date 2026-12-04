@@ -1,0 +1,349 @@
+# Russian for tools/i18n/campaign/e01_brazil.txt (see docs/more_languages.md)
+
+> The harbour fort
+ru Портовый форт
+
+> The harbour's Barracks
+ru Портовые Казармы
+
+> BRAZIL'S PEOPLE: bring them to the ships ({aboard} of {people_n} aboard). If fewer than two in five are aboard when the ships sail, the army has failed them.
+ru ЖИТЕЛИ БРАЗИЛИИ: доведите их до кораблей (на борту {aboard} из {people_n}). Если к отплытию на борту будет меньше двух из пяти, армия их подвела.
+
+> People aboard: {aboard} of {people_n}.
+ru На борту: {aboard} из {people_n}.
+
+> The harbour fort at the port must stand: the ships load under its guns.
+ru Портовый форт должен устоять: корабли грузятся под его пушками.
+
+> THE FORD: hold the ford with the line and the guns. The outposts on the far side are falling back across it. The front breaks in {clock:front}.
+ru БРОД: удержите брод строем и пушками. Заставы на том берегу отходят через него. Фронт рухнет через {clock:front}.
+
+> Hold the ford: the front breaks in {clock:front}.
+ru Удержите брод: фронт рухнет через {clock:front}.
+
+> Cover the outposts' families as they come over the ford: {g1_in} of {g1_n} across.
+ru Прикройте семьи с застав, пока они переходят брод: перешли {g1_in} из {g1_n}.
+
+> THE COLUMN: the people walk to the coast by themselves, in three groups. Alone a group only walks; with your DRUMMER beside it (six tiles) it keeps the army's pace. Move him from group to group, and keep the line between them and the forest.
+ru КОЛОННА: люди сами идут к побережью тремя группами. Одна группа просто бредёт; с вашим БАРАБАНЩИКОМ рядом (шесть клеток) она держит шаг армии. Водите его от группы к группе и держите строй между ними и лесом.
+
+> Walk the Drummer beside a group: it keeps the army's pace.
+ru Ведите Барабанщика рядом с группой: она держит шаг армии.
+
+> THE REARGUARD: they come down the road behind the column. Leave a few men and a gun at the back.
+ru АРЬЕРГАРД: они идут по дороге за колонной. Оставьте сзади несколько солдат и пушку.
+
+> THE PASS: more of them are in the pass on the road ahead ({amb_left} left). The people stop before it: clear it and they go on. They will not wait for ever.
+ru ПЕРЕВАЛ: на перевале впереди ещё враги (осталось {amb_left}). Люди останавливаются перед ним: расчистите его, и они пойдут дальше. Вечно они ждать не будут.
+
+> Clear the pass ahead: {amb_left} left.
+ru Расчистите перевал впереди: осталось {amb_left}.
+
+> THE SHIPS sail in {clock:ships}. Hold the bluff before the quay; every group must be on the quay before then. The harbour's Barracks trains for you.
+ru КОРАБЛИ отплывают через {clock:ships}. Удержите утёс перед пристанью; к тому времени все группы должны быть на пристани. Портовые Казармы обучают войска для вас.
+
+> CATCH THEM ON THE ROAD: keep more than half of the people from the ships ({aboard} of {people_n} aboard so far), or break the harbour fort. More of yours come out every minute at the edge.
+ru ПЕРЕХВАТИТЕ ИХ НА ДОРОГЕ: не пустите на корабли больше половины людей (пока на борту {aboard} из {people_n}) или разрушьте портовый форт. Каждую минуту у края карты появляются ваши новые силы.
+
+> Keep half of them from the ships: {aboard} of {people_n} aboard.
+ru Не пустите половину из них на корабли: на борту {aboard} из {people_n}.
+
+> The ships sail in {clock:ships}.
+ru Корабли отплывают через {clock:ships}.
+
+> Brazil After the Fires
+ru Бразилия после пожаров
+
+> Brazil, 2781. The front fought second has grown past holding. General Ruggieri brings the colonists out to the ships.
+ru Бразилия, 2781. Фронт, с которым сражались вторым, разросся так, что его уже не удержать. Генерал Руджери ведёт колонистов к кораблям.
+
+> THE SOUTHERN ROAD: at the crossing the swarm was fought first, so the city had a year. Its machines come down the highlands.
+ru ЮЖНАЯ ДОРОГА: на распутье первым сражались с роем, и у города был год. Его машины спускаются с нагорья.
+
+> THE RIVER ROAD: at the crossing the city was fought first, so the swarm had a year. It comes down the rivers.
+ru РЕЧНАЯ ДОРОГА: на распутье первым сражались с городом, и у роя был год. Он спускается по рекам.
+
+> General Ruggieri and the army of Brazil: the line, the riders, two guns, the Powder Wagon and a Drummer; the militia; three groups of Brazil's people.
+ru Генерал Руджери и армия Бразилии: строй, всадники, две пушки, Пороховая повозка и Барабанщик; ополчение; три группы жителей Бразилии.
+
+> The Fire Fought Second
+ru Пожар, потушенный вторым
+
+> What the army fought second at the crossing: the swarm on the river road, or the city's machines on the southern road.
+ru То, с чем армия сражалась второй на распутье: рой на речной дороге или машины города на южной дороге.
+
+> Brazil
+ru Бразилия
+
+> The Road
+ru Дорога
+
+> It left Brazil in our own ships, in crates with our seal on them. But first Brazil itself.
+ru Это покинуло Бразилию на наших же кораблях, в ящиках с нашей печатью. Но сначала сама Бразилия.
+
+> At the São Francisco you chose which fire to fight first. The other one did not wait for us.
+ru У Сан-Франсиску вы выбрали, какой пожар тушить первым. Второй нас ждать не стал.
+
+> The city had a year behind its walls. Ruggieri wrote to me from the southern road.
+ru У города был год за его стенами. Руджери писал мне с южной дороги.
+
+> The swarm had a year on the rivers. Ruggieri wrote to me from the river road.
+ru У роя был год на реках. Руджери писал мне с речной дороги.
+
+> Brazil, 2781. I have commanded this army for eleven years. This was the first order I gave to go backwards.
+ru Бразилия, 2781. Я командую этой армией одиннадцать лет. Это был первый мой приказ отступать.
+
+> The machines came out of Concórdia in the spring. The valley's people had one road, down the highlands to Santos.
+ru Машины вышли из Конкордии весной. У жителей долины была одна дорога: с нагорья вниз, к Сантусу.
+
+> The swarm came down the rivers with the flood. The river towns' people had one road, down the Amazon to Belém.
+ru Рой спустился по рекам с паводком. У жителей речных городов была одна дорога: вниз по Амазонке, к Белену.
+
+> Ruggieri wrote this down as it happened. Here is how it would have gone if the road had been theirs.
+ru Руджери записывал всё по ходу дела. Вот как всё могло бы пойти, если бы дорога досталась им.
+
+> Brazil, 2781. A column of the Crown on the one road to the sea, with the people of a whole country walking in it.
+ru Бразилия, 2781. Колонна Короны на единственной дороге к морю, и с ней идёт народ целой страны.
+
+> We are a year too late for this country. We can still get its people to the ships.
+ru Мы на год опоздали для этой страны. Но её людей мы ещё можем довести до кораблей.
+
+> Hold the ford with the line and the guns. The outposts on the far side are falling back across it with their families. There is no base here: the Powder Wagon refills the muskets.
+ru Удержите брод строем и пушками. Заставы на том берегу отходят через него вместе с семьями. Базы здесь нет: мушкеты пополняет Пороховая повозка.
+
+> The outposts fall back toward the ford. Their families walk ahead of the soldiers.
+ru Заставы отходят к броду. Их семьи идут впереди солдат.
+
+> General! The creek post is coming in. They are right behind us.
+ru Генерал! Пост у ручья отходит. Они прямо за нами.
+
+> General! The batteries are coming in. The machines are out of the gates behind them.
+ru Генерал! Батареи отходят. Машины вышли из ворот за ними.
+
+> They come after the outposts' families. Send riders over the ford to cover them.
+ru Они идут за семьями с застав. Пошлите всадников за брод прикрыть их.
+
+> Volunteers, at the water. Let the women and the little ones through first.
+ru Добровольцы, к воде. Сначала пропустите женщин и малых.
+
+> The outposts' families are over the ford.
+ru Семьи с застав перешли брод.
+
+> They come at the ford.
+ru Они идут на брод.
+
+> Canister. Let them come to the water.
+ru Картечь. Пусть подойдут к воде.
+
+> Fort Constantine's men are with you, General. We held one fort; we can walk one road.
+ru Люди форта Константина с вами, генерал. Мы удержали один форт; пройдём и одну дорогу.
+
+> The Virginia Volunteers, General. My father's farm was saved by your guns. We owe you a road.
+ru Виргинские добровольцы, генерал. Ферму моего отца спасли ваши пушки. Мы должны вам дорогу.
+
+> Boy, keep the drum going. They walk to it better than they walk to me.
+ru Мальчик, не бросай барабан. Под него они идут лучше, чем за мной.
+
+> Father Tomasz left São Rafael's fields standing. Its people walk with us now, and they still sing at Vespers.
+ru Отец Томаш оставил поля Сан-Рафаэла нетронутыми. Его люди теперь идут с нами и всё так же поют на вечерне.
+
+> São Rafael's fields were burned in '76. There is nobody from there left to walk with us.
+ru Поля Сан-Рафаэла сожгли в 76-м. Оттуда больше некому идти с нами.
+
+> Some of their nests outlived the rains at Óbidos. Everything they laid since is on this river with us.
+ru Некоторые их гнёзда пережили дожди у Обидуса. Всё, что они отложили с тех пор, здесь, на этой реке, вместе с нами.
+
+> We only held Concórdia off last year. Its works never stopped. There are more of them than I left at its gates.
+ru В прошлом году мы лишь сдержали Конкордию. Её мастерские не останавливались. Их теперь больше, чем я оставил у её ворот.
+
+> We blew its great spring last year. Whatever comes out of Concórdia now comes without its great engines.
+ru В прошлом году мы взорвали её великую пружину. Всё, что сейчас выходит из Конкордии, выходит без её великих машин.
+
+> The Barra's lower town burned in '78. What garrison is left came down with Nazaré's people.
+ru Нижний город Барры сгорел в 78-м. Что осталось от гарнизона, спустилось вместе с людьми Назаре.
+
+> The valley stood with you once against the machines, General. It walks with you now.
+ru Однажды долина уже стояла с вами против машин, генерал. Теперь она идёт с вами.
+
+> Most of the valley stayed in their houses. They did not believe the machines would come down. A few of us came.
+ru Большинство в долине осталось по домам. Не верили, что машины спустятся. Пришли немногие из нас.
+
+> The front breaks. Leave the ford: the people set out for the coast in three groups.
+ru Фронт рушится. Оставьте брод: люди тремя группами отправляются к побережью.
+
+> That is enough. Guns limber up. Everybody walks.
+ru Хватит. Пушки на передок. Все идут.
+
+> Alone a group of people only walks. Walk your Drummer beside a group and it keeps the army's pace. Move him from group to group.
+ru Одна группа людей просто бредёт. Ведите Барабанщика рядом с группой, и она будет держать шаг армии. Водите его от группы к группе.
+
+> The drum sets the pace: the group beside it walks with the army.
+ru Барабан задаёт шаг: группа рядом с ним идёт вместе с армией.
+
+> Without the drum the group falls back to a walk.
+ru Без барабана группа снова еле бредёт.
+
+> Keep the drum where the children are.
+ru Держите барабан там, где дети.
+
+> A raid out of the forest on the column. They go for the people.
+ru Набег из леса на колонну. Они нападают на людей.
+
+> Riders to the flank! Do not chase them into the trees.
+ru Всадники на фланг! Не гонитесь за ними в лес.
+
+> More come down the road behind the column.
+ru По дороге за колонной идут новые.
+
+> A group reaches the port and goes down to the quay.
+ru Группа дошла до порта и спускается к пристани.
+
+> One of the groups is gone. Nobody of it reached the ships.
+ru Одной из групп больше нет. Никто из неё не дошёл до кораблей.
+
+> There are more of them in the pass on the road ahead. The people stop before it and wait until it is clear.
+ru На перевале впереди ещё враги. Люди останавливаются перед ним и ждут, пока его не расчистят.
+
+> Line, forward through the people. Clear the pass, or they walk into it.
+ru Строй, вперёд сквозь людей. Расчистите перевал, иначе они в него войдут.
+
+> The pass is clear. The people go on through it.
+ru Перевал чист. Люди идут через него дальше.
+
+> The people will not wait any longer with the pursuit behind them. They go into the pass.
+ru Люди больше не могут ждать, за ними погоня. Они идут на перевал.
+
+> The port. The ships lie off the quay. Hold the bluff before it until they sail; every group must be down on the quay by then.
+ru Порт. Корабли стоят у пристани. Держите утёс перед ней до отплытия; к тому времени все группы должны спуститься на пристань.
+
+> Guns on the bluff. The harbour's Barracks is ours: spend the treasury on men, it will not sail with us.
+ru Пушки на утёс. Портовые Казармы наши: тратьте казну на людей, с нами она не поплывёт.
+
+> They come at the bluff.
+ru Они идут на утёс.
+
+> Count them aboard. All of them. I want the number for the King, not a guess.
+ru Пересчитайте всех на борту. Всех до одного. Мне нужно для Короля число, а не догадка.
+
+> Every group still walking is aboard. The last boats wait for the army: hold the bluff a little longer.
+ru Все группы, что ещё шли, на борту. Последние шлюпки ждут армию: продержите утёс ещё немного.
+
+> The ships sail. The army goes down to the boats last, the guns spiked on the bluff.
+ru Корабли отплывают. Армия спускается к шлюпкам последней, пушки на утёсе заклёпаны.
+
+> The harbour fort is broken. No ship can load under the fire on the quay.
+ru Портовый форт разрушен. Под огнём на пристани ни один корабль не может грузиться.
+
+> The ships sail with too few aboard. Most of Brazil's people are still on the road.
+ru Корабли отплывают почти пустыми. Большинство жителей Бразилии всё ещё на дороге.
+
+> It is nothing. Help me onto the gun carriage and keep walking.
+ru Пустяки. Помогите мне сесть на лафет, и идём дальше.
+
+> Yours come out at the edge. The army holds the ford; its outposts are falling back across it with their families.
+ru Ваши выходят у края карты. Армия держит брод; её заставы отходят через него вместе с семьями.
+
+> When the front breaks the people walk to the ships in three groups. Catch them on the road.
+ru Когда фронт рухнет, люди пойдут к кораблям тремя группами. Перехватите их на дороге.
+
+> More of yours come out at the edge.
+ru У края карты появляются новые ваши силы.
+
+> The front breaks. The column leaves the ford for the coast.
+ru Фронт рушится. Колонна уходит от брода к побережью.
+
+> The first of them reach the port. The ships sail before long.
+ru Первые из них дошли до порта. Скоро корабли отплывут.
+
+> The ships sail half empty. The people are still on the road.
+ru Корабли отплывают полупустыми. Люди всё ещё на дороге.
+
+> The ships sail full. The road to the sea is empty.
+ru Корабли отплывают полными. Дорога к морю пуста.
+
+> We brought most of them out. I have the number in my hand: {aboard} of {people_n}.
+ru Мы вывезли большинство. Число у меня в руке: {aboard} из {people_n}.
+
+> We brought some of them out. The rest are on that road still. I wrote the number down: {aboard} of {people_n}.
+ru Мы вывезли часть. Остальные всё ещё на той дороге. Я записал число: {aboard} из {people_n}.
+
+> We brought too few of them out. I will carry that number to my grave: {aboard} of {people_n}.
+ru Мы вывезли слишком мало. Это число я унесу в могилу: {aboard} из {people_n}.
+
+> From the deck the coast looked as it always had. Green to the water. You would not have known.
+ru С палубы берег выглядел как всегда. Зелень до самой воды. Ни за что не догадаешься.
+
+> That was Brazil. We had held it for three hundred years, and we left it in a season.
+ru Это была Бразилия. Мы держали её триста лет, а оставили за один сезон.
+
+> And by then it was already in the ships' holds, on its way to the rest of the world.
+ru А к тому времени оно уже было в трюмах кораблей, на пути в остальной мир.
+
+> That is not how it went. Ruggieri brought them to the ships. But I have kept this page.
+ru Всё было не так. Руджери довёл их до кораблей. Но эту страницу я сохранил.
+
+> The ships sailed half empty, and the road to the sea stayed full.
+ru Корабли отплыли полупустыми, а дорога к морю так и осталась полной.
+
+> Rome, the present. The King at the war map.
+ru Рим, наши дни. Король у карты войны.
+
+> The column to the coast, 2781.
+ru Колонна к побережью, 2781.
+
+> The ford, the front breaking.
+ru Брод, фронт рушится.
+
+> The last bluff over the harbour.
+ru Последний утёс над гаванью.
+
+> The ships at the quay.
+ru Корабли у пристани.
+
+> Brazil, 2781. You are General Ruggieri and the army of Brazil: the line, the riders, two guns, a Powder Wagon and a Drummer. The front fought second at the crossing has grown past holding: bring the people out to the ships.
+ru Бразилия, 2781. Вы генерал Руджери и армия Бразилии: строй, всадники, две пушки, Пороховая повозка и Барабанщик. Фронт, с которым сражались вторым на распутье, уже не удержать: выведите людей к кораблям.
+
+> First hold the ford while the outposts fall back. Then walk the people down the road to the port in three groups: a group keeps the army's pace with the Drummer beside it. Last, hold the bluff before the quay until the ships sail.
+ru Сначала удержите брод, пока отходят заставы. Затем ведите людей по дороге к порту тремя группами: группа держит шаг армии, если рядом Барабанщик. Наконец удержите утёс перед пристанью до отплытия кораблей.
+
+> At least two in five of the people must be aboard, and the harbour fort must stand.
+ru На борту должны быть хотя бы двое из пяти, и портовый форт должен устоять.
+
+> Brazil, 2781. You are what the army fought second at the crossing: the swarm on the river road, or the city's machines on the southern road.
+ru Бразилия, 2781. Вы то, с чем армия сражалась второй на распутье: рой на речной дороге или машины города на южной дороге.
+
+> A column of the Crown walks the people of a whole country to the ships. Keep more than half of them from the ships, or break the harbour fort.
+ru Колонна Короны ведёт к кораблям народ целой страны. Не пустите на корабли больше половины из них или разрушьте портовый форт.
+
+> The Ships Sail
+ru Корабли отплывают
+
+> {aboard} of Brazil's {people_n} people aboard.
+ru На борту {aboard} из {people_n} жителей Бразилии.
+
+> Most of them came out.
+ru Большинство удалось вывезти.
+
+> Some of them came out.
+ru Часть удалось вывезти.
+
+> Too few came out.
+ru Вывезли слишком мало.
+
+> The Road Stays Full
+ru Дорога остаётся полной
+
+> Only {aboard} of {people_n} reached the ships.
+ru До кораблей дошли лишь {aboard} из {people_n}.
+
+> Ruggieri brought most of Brazil's people to the ships. He sent me the number, not a guess.
+ru Руджери довёл большинство жителей Бразилии до кораблей. Он прислал мне число, а не догадку.
+
+> Ruggieri brought some of Brazil's people out. The rest are on that road still.
+ru Руджери вывез часть жителей Бразилии. Остальные всё ещё на той дороге.
+
+> Ruggieri brought too few of Brazil's people out. He has not forgiven himself, and I have not asked him to.
+ru Руджери вывез слишком мало жителей Бразилии. Он себя не простил, и я его об этом не просил.
+
+> Aboard, off the coast of Brazil. The army is at sea with the people it could carry. The guns are spiked on the bluff.
+ru На борту, у берегов Бразилии. Армия в море с теми, кого смогла взять. Пушки на утёсе заклёпаны.

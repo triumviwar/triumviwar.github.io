@@ -1,0 +1,232 @@
+# Triumviwar: Russian glossary (ru). Every translator (person or AI) keeps these names.
+# One line: English = Русский   (notes after a #). The game's own name stays "Triumviwar" in Latin letters.
+# Writing rules for ru:
+#  - plain, modern Russian; address the player as «вы» (lower case); the story texts (campaign, the King, the
+#    priests) a little formal and dignified, never archaic or slangy
+#  - NO DASHES: never write «—» or «–» or " - " as punctuation (the game's rule: no dashes in spoken lines or
+#    anything the game shows). Russian's usual dash («Это — ...», «Х — это Y») becomes a colon, a comma, a full
+#    stop or a reworded sentence. A hyphen INSIDE a word is fine (Риу-Негру, Самец-тиран, из-за, кто-то).
+#    Keep a dash only where the English text itself has one in the same place.
+#  - quotes «ёлочки» in sentences
+#  - keep in place exactly: %s %d %.1f %% and the ORDER of the placeholders (the game fills them in order),
+#    "\n" line breaks (same number), " · " separators, [tags], key letters (Q, W, Shift, Esc, F10...), numbers,
+#    "x2", file names, URLs, BBCode/markup
+#  - COUNTS: Russian plurals have three forms, and the game fills an English "s" into some "%s" after a number
+#    ("%d unit%s"). For Russian that "s" is dropped (the slot is filled with nothing), so: keep that %s but put it
+#    right after the number or at the end, and phrase the count so one form is right for every number:
+#    "%d unit%s" -> "Юнитов: %d%s" ; "%d problems" -> "Проблем: %d" ; "x%d" stays. Never write "1 юнитов".
+#  - English in CAPITALS (buttons, headings) stays in CAPITALS in Russian. Buttons must be SHORT: Russian runs long,
+#    so pick the shortest clear word (a button label no more than ~1.3x the English length; abbreviate if needed:
+#    «ИССЛ.», «ПОДКР.» only when nothing short exists)
+#  - proper names below are fixed in their base form and declined normally in sentences (армия Короны, у Заводных,
+#    против Выводка, отца Томаша); a name not listed: the usual Russian transliteration, the same everywhere
+#  - ё may be written as е except where it changes the meaning; be consistent within a text
+
+# ---- the three sides
+The Crown = Корона            # (the faction; «Корона», «армия Короны»)
+Crown = Корона
+The Clockwork = Заводные      # (a plural noun: «Заводные», «у Заводных», «против Заводных»)
+Clockwork = Заводные          # as an adjective before a noun: заводной (заводной юнит, заводные здания)
+The Brood = Выводок
+Brood = Выводок
+the King = Король
+King Constantine IV = король Константин IV
+faction = фракция   side = сторона
+
+# ---- resources and rules
+gold = золото
+powder = порох            # shots = заряды
+saltpetre = селитра
+soil = почва              # a Farm's / Town Hall's soil pool
+supply = снабжение        # the unit cap; SUPPLY BLOCK = НЕТ СНАБЖЕНИЯ
+cogs = шестерни           # the Clockwork's money
+brass = латунь
+Tension = натяжение       # (TENSION = НАТЯЖЕНИЕ)
+wind / wound / wind up = завод / заведён / завести   # run down = завод кончился
+spring life = ресурс пружины
+food = пища
+spoils = падаль           # what the Brood takes from bodies
+swamp = болото
+income = доход
+army value = ценность армии
+unit = юнит   building = здание   research = исследование   upgrade = улучшение
+
+# ---- the Crown: units
+Labourer = Работник
+Musketeer = Мушкетёр
+Field Cannon = Полевая пушка
+Mortar = Мортира
+Powder Wagon = Пороховая повозка
+Horseman = Всадник
+Horse = Лошадь
+Messenger = Гонец
+Dragoon = Драгун
+Officer = Офицер
+Guardsman = Гвардеец
+Cuirassier = Кирасир
+Armoured Dragoon = Латный драгун
+Armoured Officer = Латный офицер
+Observation Balloon = Аэростат наблюдения
+Missionary = Миссионер
+Mounted Missionary = Конный миссионер
+Pikeman = Пикинёр
+Drummer = Барабанщик
+Fifer = Флейтист
+Piper = Волынщик
+band (Drummer + Fifer + Piper) = оркестр
+Gun Crewman = Канонир
+Hauler = Коновод
+canister = картечь   round shot = ядро   shell = бомба
+# ---- the Crown: buildings
+Town Hall = Ратуша
+Cottage = Хижина
+Palisade = Частокол
+Gate = Ворота
+Barracks = Казармы
+Armoury = Арсенал
+Foundry = Литейня
+Farm = Ферма
+Powder Mill = Пороховая мельница
+Horse Breeder = Конюшня
+Church = Церковь
+Nitre Beds = Селитряница
+# ---- the Crown: research
+Armour = Доспехи
+Matchlock = Фитильный замок
+Flintlock = Кремнёвый замок
+Caplock = Капсюльный замок
+Socket Bayonet = Втульчатый штык
+Shot Pouch = Патронная сумка
+Prepared Charges = Готовые заряды
+Gunner's Quadrant = Квадрант канонира
+Cavalry Charge = Кавалерийская атака
+ARM WITH POWDER = ВЫДАВАТЬ ПОРОХ
+UNLIMBER / LIMBER = РАЗВЕРНУТЬ / НА ПЕРЕДОК
+
+# ---- the Clockwork: units
+Winder = Ключник            # (winds the others up with a key)
+Clock Soldier = Заводной солдат
+Springer = Прыгун
+Netter = Сетемёт
+Pendulum = Маятник
+Swift = Стриж
+Ticking Owl = Тикающая сова
+Spring Ballista = Пружинная баллиста
+Great Winder = Великий ключник
+Brass Serpent = Латунный змей
+Hydra (linked Serpents) = Гидра
+Tin Militia = Оловянное ополчение
+Wind-up Soldiers = Заводные солдаты
+# ---- the Clockwork: buildings
+Clocktower = Часовая башня
+Cog Press = Шестерёночный пресс
+Mainspring = Заводная пружина
+Regulator = Регулятор
+Escapement = Анкер
+Light Works = Лёгкая мастерская
+Heavy Works = Тяжёлая мастерская
+Clock Aviary = Часовой вольер
+Ratchet Turret = Храповая турель
+Small Gear / Big Gear = Малая шестерня / Большая шестерня
+gear link / meshing = сцепка шестерён / зацепление
+# ---- the Clockwork: research
+High Leap = Высокий прыжок
+Shield Wall = Стена щитов
+Long Chain = Длинная цепь
+
+# ---- the Brood
+Brood Mother = Матка
+the Queen = Королева
+Grub = Личинка
+Egg = Яйцо
+Raptors / Raptor = Хищники / Хищник     # (not «раптор»: the Brood is engineered, not real dinosaurs)
+Spitters / Spitter = Плевуны / Плевун
+Brute = Громила
+Mist Toad = Туманная жаба
+Mound Turtle = Курганная черепаха
+Rootmaw = Корнепасть
+Sire = Самец   (the fathers; «самцы»)
+Tyrant Sire = Самец-тиран
+Venom Sire = Ядовитый самец
+Storm Sire = Грозовой самец
+Challenger = Претендент
+Tyrant Challenger = Претендент-тиран
+Venom Challenger = Ядовитый претендент
+Storm Challenger = Грозовой претендент
+Hatchlings = Птенцы   (the small wyverns)
+Food Pile = Груда пищи
+# Brood research / abilities / commands
+Pack Hunt = Стайная охота
+Quick Roots = Быстрые корни
+Bigger Clutch = Большая кладка
+Swamp Mending = Заживление болота
+Long Spit = Дальний плевок
+Battering Horns = Таранные рога
+Updraft = Восходящий поток
+Fog Bank = Стена тумана
+Miasma Cloud = Облако миазмов
+TONGUE = ЯЗЫК
+Lure / Storm Lure = Приманка / Грозовая приманка
+GROW = РАСТИ   MATURE = ВЗРОСЛЕТЬ   ROOT = УКОРЕНИТЬСЯ   UPROOT = СНЯТЬСЯ   LAY = ОТЛОЖИТЬ   HATCH = ВЫЛУПИТЬ
+rooted / uprooted = укоренён / снят с корней
+# old Brood (removed, still in old texts)
+Spore Mother = Споровая матка   Bloater = Раздутень   Skywing = Небокрыл   Burrow = Нора
+
+# ---- commands and the HUD
+attack-move = атака с ходу   HOLD = ДЕРЖАТЬ   STOP = СТОП   PATROL = ПАТРУЛЬ   RELOAD = ПЕРЕЗАРЯДКА
+rally point = точка сбора   worker = рабочий   hall = главное здание (Town Hall / Clocktower / Brood Mother together)
+scout = разведка / разведчик   rush = раш   harass = набег / беспокоить   expansion = новая база
+natural (expansion) = ближняя база
+the computer / the AI = компьютер   Easy / Normal / Hard = Лёгкий / Средний / Сложный   OPTIMAL = ОПТИМАЛЬНЫЙ
+plan names: Balanced = Сбалансированный   Economy = Экономика   Rush = Раш   Timing (attack) = Тайминг
+Light / Armored / Massive (unit tags) = Лёгкий / Бронированный / Массивный
+fog (of war) = туман войны   flyer = летун   ground = наземный
+
+# ---- menus and modes
+PLAY = ИГРАТЬ   CONTINUE = ПРОДОЛЖИТЬ   TUTORIAL = ОБУЧЕНИЕ   CAMPAIGN = КАМПАНИЯ   SKIRMISH = СХВАТКА
+WORLD WAR = МИРОВАЯ ВОЙНА   TOURNAMENTS = ТУРНИРЫ   MULTIPLAYER = СЕТЕВАЯ ИГРА   RANKED = РЕЙТИНГ   UNRANKED = БЕЗ РЕЙТИНГА
+EXTRAS = РАЗНОЕ   REPLAYS = ПОВТОРЫ   EDITOR = РЕДАКТОР   ACHIEVEMENTS = ДОСТИЖЕНИЯ   SETTINGS = НАСТРОЙКИ   EXIT = ВЫХОД
+PATCH NOTES = СПИСОК ИЗМЕНЕНИЙ   BACK = НАЗАД   LANGUAGE = ЯЗЫК   co-op = кооператив   versus = против друг друга
+match log = журнал матча   spectator = зритель   room = комната   host = создать (комнату)   join = войти
+Ironman = Железный режим   checkpoint = контрольная точка   replay = повтор   save / load = сохранить / загрузить
+
+# ---- the story: people (fixed)
+Lord Edmund Fairleigh / Field Marshal Fairleigh = лорд Эдмунд Фэрли / фельдмаршал Фэрли
+Tomasz Wierzbicki / Father Tomasz = Томаш Вежбицкий / отец Томаш
+Matteo Ruggieri (Captain / Colonel / General) = Маттео Руджери (капитан / полковник / генерал)
+Étienne Varenne = Этьен Варенн
+Rouvière = Рувьер
+Meister Hollweg = мастер Холльвег
+Jakob = Якоб
+Father Ferrer = отец Феррер
+Brother Anselm = брат Ансельм     Padre Anselmo = падре Ансельмо
+Lindqvist = Линдквист
+Valadares = Валадарис
+Linnea = Линнея   (the scientists' name for a Brood Mother: an animal, never a person; «она» only as for an animal)
+Pieter = Питер
+Teles = Телес    Joaquim = Жоакин    Benedito = Бенедиту
+Father Inácio Lourenço = отец Инасиу Лоуренсу
+Tiago = Тиагу    Ned Hollins = Нед Холлинс    Sergeant Angus Ross = сержант Ангус Росс
+Colonel von Rauch = полковник фон Раух
+Rui Amaral = Руй Амарал
+the Free Assembly = Свободное собрание
+the Perpetual (Hollweg's machine) = Перпетуум
+the stop-work = стопор
+the Honest One = Честный
+the Machine = Машина
+the guild = гильдия
+the Naturalist / the Clockmaker (storylines) = Натуралист / Часовщик
+the Academy = Академия
+the Church / the Inquisition = Церковь / Инквизиция
+the heir = наследник
+the Post-Modern Age / the Apostasy = Эпоха постмодерна / Отступничество
+the ghost in the machine = призрак в машине
+
+# ---- the story: places
+Rome = Рим   Saint Peter's = собор Святого Петра   the Tiber = Тибр
+Virginia = Виргиния   Lyon = Лион   Paris = Париж   Nuremberg = Нюрнберг   Fürth = Фюрт
+Concórdia = Конкордия   Rio Negro = Риу-Негру   Barra do Rio Negro = Барра-ду-Риу-Негру   Óbidos = Обидус
+Vila Rica = Вила-Рика   Minas Gerais = Минас-Жерайс   São Rafael = Сан-Рафаэл   São Francisco = Сан-Франсиску
+the Amazon = Амазонка   the sertão = сертан   Brazil = Бразилия   Lisbon = Лиссабон   Goa = Гоа   Kongo = Конго
+Nagasaki = Нагасаки   Manila = Манила   Ethiopia = Эфиопия   Potosí = Потоси
+the Americas / Africa / the Indies / the Southern Seas / Europe = Америки / Африка / Индии / Южные моря / Европа

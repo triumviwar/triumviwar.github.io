@@ -1,0 +1,178 @@
+# Russian for tools/i18n/08_gear.txt (see docs/more_languages.md)
+
+> Cog Press
+ru Шестерёночный пресс
+
+> Presses COGS from its Clocktower's brass: a trickle by itself, and every Winder winding it adds the same share (SMALL gear: faster, up to 3 Winders; BIG gear: slower per Winder but up to 6, and more in all at 5 or 6). Spent brass: a quarter. Must stay linked to the gear field.
+ru Штампует ШЕСТЕРНИ из латуни своей Часовой башни: понемногу сам, и каждый Ключник, заводящий его, добавляет столько же (МАЛАЯ шестерня: быстрее, до 3 Ключников; БОЛЬШАЯ шестерня: медленнее на Ключника, но до 6, и больше в сумме при 5 или 6). Когда латунь иссякнет: четверть. Должен оставаться сцеплен с полем шестерён.
+
+> The blueprint of the machine: builds Winders, takes in the cogs, unlocks the other buildings and fills a battery every 2 s. Its gear ring is the biggest: every building must mesh with it, directly or through others, or it stops. Allows 2 Boilers and 2 Cog Presses nearby. Its ground holds a reserve of raw brass for its presses (spent, they yield a quarter), and its Boilers share its coal. A new Clocktower starts its own gear field.
+ru Чертёж машины: строит Ключников, принимает шестерни, открывает другие здания и заряжает батарею каждые 2 с. Её кольцо шестерён самое большое: каждое здание должно быть сцеплено с ним, напрямую или через другие, иначе встанет. Разрешает 2 Котла и 2 Шестерёночных пресса рядом. Её земля хранит запас сырой латуни для прессов (когда он иссякнет, они дают четверть), а её Котлы делят её уголь. Новая Часовая башня начинает своё поле шестерён.
+
+> Fills a battery every second by itself, burning its Clocktower's coal (spent coal: it stops); the batteries waiting are your Energy. Constructs that stand by it a while get overcharged. Unlocks Bulwarks, Arc Throwers and the Engine Hall.
+ru Сам заряжает батарею каждую секунду, сжигая уголь своей Часовой башни (уголь кончился: встаёт); ждущие батареи это ваша Энергия. Механизмы, постоявшие рядом с ним, перезаряжаются. Открывает Заслоны, Дуговые метатели и Машинный зал.
+
+> The one worker: his job is WINDING. He winds a Cog Press for cogs (send him onto it: up to its crew), builds (he fetches a crate from the nearest Clocktower and carries it to the site, where it unfolds and builds itself; killed or sent elsewhere on the way, he drops it for another Winder to carry on) and repairs. He can fight a little. On the march he winds the walking soldiers too: he walks just behind one, cranking, till it is full, then on to the next (REPAIR on a walking soldier, or by himself while he moves with the army).
+ru Единственный рабочий: его дело ЗАВОД. Он заводит Шестерёночный пресс ради шестерён (пошлите его туда: до полного расчёта), строит (берёт ящик у ближайшей Часовой башни и несёт к месту, где тот раскрывается и строится сам; если его убьют или пошлют куда-то по пути, он бросит ящик, и донести его сможет другой Ключник) и чинит. Немного умеет драться. На марше он заводит и идущих солдат: идёт прямо за одним, крутя ключ, пока не заведёт полностью, затем к следующему (РЕМОНТ по идущему солдату или сам, пока идёт с армией).
+
+> A spreading machine of gears. Every building sits in a ring of ground gears that must mesh with the Clocktower's: unlinked buildings stop. Winders wind the Cog Presses for COGS, the money. Each Clocktower's brass and coal run out in time. Supply cap 200.
+ru Расползающаяся машина из шестерён. Каждое здание стоит в кольце наземных шестерён, которое должно сцепляться с кольцом Часовой башни: несцепленные здания останавливаются. Ключники заводят Шестерёночные прессы ради ШЕСТЕРЁН, денег Заводных. Латунь и уголь каждой Часовой башни со временем кончаются. Предел снабжения 200.
+
+> Cogs
+ru Шестерни
+
+> cogs
+ru шестерни
+
+> brass
+ru латунь
+
+> Its gear ring would clash with the %s's ring: leave room for the gears to mesh.
+ru Его кольцо шестерён столкнётся с кольцом здания «%s»: оставьте место, чтобы шестерни сцепились.
+
+> Its gear ring must touch your gear field: mesh it with a linked building's ring.
+ru Его кольцо шестерён должно касаться вашего поля шестерён: сцепите его с кольцом подключённого здания.
+
+> Only a Clockwork building's connecting gear can be swapped (not the Clocktower's).
+ru Сменить можно только соединительную шестерню заводного здания (не Часовой башни).
+
+> Wait until it is built.
+ru Дождитесь окончания стройки.
+
+> Its gear is already being swapped.
+ru Его шестерню уже меняют.
+
+> UNLINKED
+ru НЕ СЦЕПЛЕНО
+
+> SWAPPING
+ru СМЕНА
+
+> LINKS
+ru СЦЕПКА
+
+> NO LINK
+ru НЕТ СЦЕПКИ
+
+> CLASH
+ru СТОЛКНОВЕНИЕ
+
+> NEW FIELD
+ru НОВОЕ ПОЛЕ
+
+> BIG GEAR
+ru БОЛЬШАЯ ШЕСТЕРНЯ
+
+> SMALL GEAR
+ru МАЛАЯ ШЕСТЕРНЯ
+
+> Swap to the BIG gear
+ru Сменить на БОЛЬШУЮ шестерню
+
+> Swap to the SMALL gear
+ru Сменить на МАЛУЮ шестерню
+
+> Big gear: turns slow, more torque: a bigger ring and a bigger crew (a Cog Press takes 6 Winders), more cogs at full crew.
+ru Большая шестерня: крутится медленно, больше крутящего момента: больше кольцо и больше бригада (Шестерёночному прессу нужно 6 Ключников), больше шестерён при полной бригаде.
+
+> Small gear: turns fast, works faster per Winder, a smaller ring and a smaller crew (a Cog Press takes 3 Winders).
+ru Малая шестерня: крутится быстро, каждый Ключник работает быстрее, кольцо меньше и бригада меньше (Шестерёночному прессу нужно 3 Ключника).
+
+> %d cogs
+ru шестерни: %d
+
+> Swapping the gear: the building idles for a few seconds.
+ru Смена шестерни: здание простаивает несколько секунд.
+
+> big gear
+ru большая шестерня
+
+> small gear
+ru малая шестерня
+
+> Cogs: %d
+ru Шестерни: %d
+
+> The Clockwork's money. Winders winding a Cog Press press them out of the Clocktower's brass; the Clocktower takes them in at once. Everything is bought with cogs.
+ru Деньги Заводных. Ключники, заводящие Шестерёночный пресс, выдавливают их из латуни Часовой башни; Часовая башня сразу их принимает. Всё покупается за шестерни.
+
+> UNLINKED: its gear ring does not mesh with the field, so it does nothing. Build a linked building beside it, or put it back in reach.
+ru НЕ СЦЕПЛЕНО: его кольцо шестерён не сцепляется с полем, поэтому оно ничего не делает. Постройте рядом подключённое здание или верните его в зону досягаемости.
+
+> Swapping its gear (%d s)
+ru Смена шестерни (%d с)
+
+> +%.1f cogs/s
+ru +%.1f шест./с
+
+> %d/%d Winders winding
+ru Ключников заводит: %d/%d
+
+> BIG gear
+ru БОЛЬШАЯ шестерня
+
+> SMALL gear
+ru МАЛАЯ шестерня
+
+> brass spent: a quarter; expand to a new Clocktower
+ru латунь иссякла: четверть выработки; ставьте новую Часовую башню
+
+> brass running low
+ru латунь на исходе
+
+> %d/%d batteries ready
+ru Батарей готово: %d/%d
+
+> Brass: %d left%s
+ru Латунь: осталось %d%s
+
+> allows 2 Boilers and 2 Cog Presses nearby
+ru позволяет 2 котла и 2 Шестерёночных пресса рядом
+
+> (spent: its presses yield a quarter; expand)
+ru (иссякла: её прессы дают четверть; расширяйтесь)
+
+> (spent: its Boilers fill no more)
+ru (иссякла: её котлы больше не наполняются)
+
+> its presses yield
+ru её прессы дают
+
+> Mainspring
+ru Заводная пружина
+
+> %d tension
+ru натяжение: %d
+
+> Tension: %d
+ru Натяжение: %d
+
+> Light Works
+ru Лёгкая мастерская
+
+> Regulator
+ru Регулятор
+
+> 10 more supply. Its pendulum keeps the machine's units in time: each Regulator keeps only so many in step.
+ru Ещё 10 снабжения. Его маятник держит юниты машины в такт: каждый Регулятор удерживает в такте лишь ограниченное число.
+
+> Clock Soldier
+ru Заводной солдат
+
+> The machine's plain front-line soldier: a clock-hand sword and a pocket-watch-cover shield. Made at the Light Works.
+ru Простой солдат передовой линии машины: меч из часовой стрелки и щит из крышки карманных часов. Делается в Лёгкой мастерской.
+
+> Ratchet Turret
+ru Храповая турель
+
+> Static defence: its head turns to the nearest enemy and fires big screws at ground and air alike. Must stay linked to the gear field or it does not fire. Needs a Light Works.
+ru Статическая оборона: её голова поворачивается к ближайшему врагу и стреляет большими винтами по земле и воздуху. Должна оставаться подключённой к полю шестерён, иначе не стреляет. Нужна Лёгкая мастерская.
+
+> No power on the gear field.
+ru На поле шестерён нет привода.
+
+> allows 2 Cog Presses nearby
+ru позволяет 2 Шестерёночных пресса рядом
+
+> The blueprint of the machine: builds Winders, takes in the cogs and unlocks the other buildings. Its gear ring is the biggest: every building must mesh with it, directly or through others, or it stops. Allows 2 Cog Presses nearby. Its ground holds a reserve of raw brass for its presses (spent, they yield a quarter). A new Clocktower starts its own gear field.
+ru Чертёж машины: строит Ключников, принимает шестерни и открывает остальные здания. Её кольцо шестерён самое большое: каждое здание должно сцепляться с ним, напрямую или через другие, иначе оно останавливается. Позволяет 2 Шестерёночных пресса рядом. В её земле лежит запас сырой латуни для прессов (когда он иссякнет, они дают четверть). Новая Часовая башня начинает своё поле шестерён.

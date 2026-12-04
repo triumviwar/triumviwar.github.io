@@ -1,0 +1,31 @@
+# Russian for tools/i18n/58_brood_anti_riders.txt (see docs/more_languages.md)
+
+> a Horse Breeder or riders early
+ru ранняя Конюшня или всадники
+
+> %s saw a Horse Breeder at %s and no Powder Mill: riders are coming. Raptors now, its grubs kept beside them.
+ru %s видел Конюшню в %s и ни одной Пороховой мельницы: идут всадники. Сейчас Хищники, личинки держатся рядом с ними.
+
+> %s sees %s riders leave the enemy's main at %s: Raptors now, its grubs kept beside them.
+ru %s видит, как всадники (%s) покидают главную базу врага в %s: сейчас Хищники, личинки держатся рядом с ними.
+
+> %s saw a Horseman at %s: riders are coming. Raptors now, its grubs kept beside them.
+ru %s видел Всадника в %s: идут всадники. Сейчас Хищники, личинки держатся рядом с ними.
+
+> %s saw %s horses at %s: riders are coming. Raptors now, its grubs kept beside them.
+ru %s видел лошадей (%s) в %s: идут всадники. Сейчас Хищники, личинки держатся рядом с ними.
+
+> %s finds %s riders in its land at %s: Raptors now, its grubs kept beside them.
+ru %s находит всадников (%s) на своей земле в %s: сейчас Хищники, личинки держатся рядом с ними.
+
+> %s has %s riders in its land: the grubs run to the warriors, who guard them and do not chase.
+ru У %s на земле всадники (%s): личинки бегут к воинам, а те охраняют их и не преследуют.
+
+> %s guards its grubs by the Mother with %s warriors against %s riders, no chase.
+ru %s охраняет личинок у Матки воинами (%s) против всадников (%s), без погони.
+
+> %s guards its grubs where the riders are with %s warriors against %s riders, no chase.
+ru %s охраняет личинок там, где всадники, воинами (%s) против всадников (%s), без погони.
+
+> %s: the riders are gone. Its grubs go back to work and it goes back to its plan.
+ru %s: всадники ушли. Личинки возвращаются к работе, а он к своему плану.

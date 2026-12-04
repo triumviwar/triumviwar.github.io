@@ -1,0 +1,64 @@
+# Russian for tools/i18n/17_ballista.txt (see docs/more_languages.md)
+
+> Spring Ballista
+ru Пружинная баллиста
+
+> A bolt thrower on cog wheels: its spring fires a giant screw in a straight line that goes THROUGH its target into one or two behind it. Hard on armoured units and buildings, poor against swarms of light units, and it cannot shoot anything closer than 2 tiles or in the air. No set-up: it fires as soon as it stops, and on the move at what is ahead of it, but the spring is wound again only while it stands (a slow reload). One Winder is built in; up to 4 more can BOARD it: each makes it reload and move 10% faster. They push it and crank it, and they can be shot. Made at the Light Works once an Escapement works. Costs Tension.
+ru Болтомёт на зубчатых колёсах: пружина пускает по прямой гигантский винт, который проходит СКВОЗЬ цель в одного или двух за ней. Сильна против бронированных юнитов и зданий, слаба против роёв лёгких юнитов и не может стрелять ближе 2 клеток и по воздуху. Без развёртывания: стреляет, как только остановится, а на ходу по тому, что впереди, но пружина заводится снова только на месте (медленная перезарядка). Один Ключник встроен; ещё до 4 могут СЕСТЬ на неё: каждый ускоряет перезарядку и движение на 10%. Они толкают и крутят её, и в них можно попасть. Делается в Лёгкой мастерской, когда работает Анкер. Стоит натяжения.
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Spring Ballistas, Great Winders, Netters and Pendulums once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension; a Pendulum only while the Works runs on its BIG gear). It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+ru Казармы Заводных: длинный цех, который собирает Заводных солдат на подвесной линии, а также Прыгунов, Пружинные баллисты, Великих ключников, Сетемётов и Маятников, когда работает Анкер и кольцо Заводной пружины сцеплено с её кольцом (они стоят натяжения; Маятника только пока мастерская работает на БОЛЬШОЙ шестерне). Исследует СТЕНУ ЩИТОВ (ЩИТ ВПЕРЁД Заводных солдат; тоже за натяжение). Должна оставаться подключённой к полю шестерён.
+
+> LOAD CREW
+ru ПОСАДКА
+
+> UNLOAD CREW
+ru ВЫСАДКА
+
+> Then tap Winders (4 at most): they crew the Spring Ballista, each +10% reload and move speed. Winders selected with it climb on at once.
+ru Затем выберите Ключников (не больше 4): они станут расчётом Пружинной баллисты, каждый даёт +10% к перезарядке и скорости. Ключники, выбранные вместе с ней, садятся сразу.
+
+> Its crew step off where they stand (its own built-in Winder stays).
+ru Расчёт сходит там, где стоит (её собственный встроенный Ключник остаётся).
+
+> These Winders crew your nearest Spring Ballista with room: they push it and crank it (each +10% reload and move speed), and can be shot.
+ru Эти Ключники встанут в расчёт ближайшей Пружинной баллисты со свободным местом: они толкают её и крутят ворот (каждый +10% к перезарядке и скорости), и по ним можно стрелять.
+
+> The Winders walk over and take their places: each pushes and cranks.
+ru Ключники подходят и занимают места: каждый толкает и крутит ворот.
+
+> Tap the Winders to take on as crew.
+ru Выберите Ключников, которых взять в расчёт.
+
+> The crew is full.
+ru Расчёт полон.
+
+> No crew aboard (only its own man).
+ru Расчёта нет (только свой человек).
+
+> They crew your nearest Spring Ballista.
+ru Они встают в расчёт ближайшей Пружинной баллисты.
+
+> Every Ballista's crew is full.
+ru Расчёт каждой баллисты полон.
+
+> Only Winders crew a Spring Ballista.
+ru В расчёт Пружинной баллисты встают только Ключники.
+
+> The Ballista's crew is full (%d Winders and its own).
+ru Расчёт баллисты полон (Ключников: %d и свой).
+
+> They can't reach the Ballista.
+ru Они не могут добраться до баллисты.
+
+> Loaded. Crew %d of %d (+%d%% reload and speed).
+ru Загружено. Расчёт %d из %d (+%d%% к перезарядке и скорости).
+
+> Winding stops while it moves (%d s left). Crew %d of %d (+%d%% reload and speed).
+ru На ходу завод пружины останавливается (осталось %d с). Расчёт %d из %d (+%d%% к перезарядке и скорости).
+
+> Winding the spring: %d s. Crew %d of %d (+%d%% reload and speed).
+ru Завод пружины: %d с. Расчёт %d из %d (+%d%% к перезарядке и скорости).
+
+> crew %d
+ru расчёт %d

@@ -1,0 +1,16 @@
+# Russian for tools/i18n/45_wall_drag.txt (see docs/more_languages.md)
+
+> Click where the wall starts (drag: straight or diagonal)
+ru Щёлкните, где начинается стена (тяните: прямо или по диагонали)
+
+> Click where it ends (Shift-click: a corner)
+ru Щёлкните, где она кончается (Shift и щелчок: угол)
+
+> Shift-click: another corner; let go of Shift or click to lay it
+ru Shift и щелчок: ещё угол; отпустите Shift или щёлкните, чтобы проложить
+
+> %d pieces: %d gold
+ru Частей: %d, золота: %d
+
+> 1 piece: %d gold
+ru 1 часть: %d золота

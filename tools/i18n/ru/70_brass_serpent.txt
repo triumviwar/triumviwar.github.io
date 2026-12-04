@@ -1,0 +1,130 @@
+# Russian for tools/i18n/70_brass_serpent.txt (see docs/more_languages.md)
+
+> Brass Serpent
+ru Латунный змей
+
+> Small Gear
+ru Малая шестерня
+
+> Big Gear
+ru Большая шестерня
+
+> A long serpent of linked brass gears with a biting head. Its gears are its body: few or small gears make it fast, with quick, light bites and little health; many or big gears make it tougher and its bites heavier, but slower. Damage breaks gears off its tail (shorter, faster, weaker; the broken gear lies as a wreck a Great Winder can sweep). The Heavy Works builds gears: COLLECT GEARS sends it back to pick them up, GROW has a Winder carry one out to it. Your Clockwork units standing on its body wind up as on the gear field; enemies crossing it are slowed. LINK two or more Serpents into a HYDRA (a head each, the gears pooled); UNLINK splits it. Made at the Heavy Works (once an Escapement works). Costs Tension.
+ru Длинный змей из сцепленных латунных шестерён с кусачей головой. Шестерни это его тело: мало шестерён или малые делают его быстрым, с быстрыми слабыми укусами и малым здоровьем; много или большие делают его крепче и укусы тяжелее, но медленнее. Урон отламывает шестерни с хвоста (короче, быстрее, слабее; отломанная шестерня лежит обломком, который может смести Великий ключник). Шестерни делает Тяжёлая мастерская: СОБРАТЬ ШЕСТЕРНИ отправляет его за ними, РАСТИ велит Ключнику вынести одну ему. Ваши заводные юниты, стоящие на его теле, заводятся, как на поле шестерён; враги, пересекающие его, замедляются. СВЯЗАТЬ двух и более Змеев в ГИДРУ (у каждого своя голова, шестерни общие); РАЗВЯЗАТЬ разделяет её. Делается в Тяжёлой мастерской (когда работает Анкер). Стоит натяжения.
+
+> A small brass gear for a Brass Serpent: +25 health, and it keeps the Serpent quick. Stored at the Heavy Works until a Serpent collects it or a Winder carries it out.
+ru Малая латунная шестерня для Латунного змея: +25 здоровья, и змей остаётся быстрым. Хранится в Тяжёлой мастерской, пока змей её не заберёт или Ключник не вынесет.
+
+> A big brass gear for a Brass Serpent: +55 health and heavier bites, but the Serpent gets slower. Stored at the Heavy Works until a Serpent collects it or a Winder carries it out. Costs Tension.
+ru Большая латунная шестерня для Латунного змея: +55 здоровья и тяжелее укусы, но змей медленнее. Хранится в Тяжёлой мастерской, пока змей её не заберёт или Ключник не вынесет. Стоит натяжения.
+
+> Gear serpent: more gears, tougher bites but slower. LINK makes a HYDRA.
+ru Змей из шестерён: больше шестерён, крепче укусы, но медленнее. СВЯЗАТЬ делает ГИДРУ.
+
+> A small gear for a Brass Serpent: health, and it stays quick.
+ru Малая шестерня для Латунного змея: здоровье, и он остаётся быстрым.
+
+> A big gear for a Brass Serpent: more health and bite, but slower.
+ru Большая шестерня для Латунного змея: больше здоровья и укуса, но медленнее.
+
+> Makes Pendulums, Ballistas, Great Winders, Serpents and their gears.
+ru Делает Маятники, Баллисты, Великих ключников, Змеев и их шестерни.
+
+> The yard of the heavy machines: under its gantry crane it assembles Pendulums, Spring Ballistas, Great Winders and Brass Serpents (and builds the Serpents' gears into its store), and you can watch each one rise in the bay. It sits on a BIG gear only (slow and strong: the heavy torque), and everything it makes costs Tension, so it needs a Mainspring anywhere in its gear network (Tension flows through every meshed ring), else it stands idle (NEEDS MAINSPRING). Needs a working Escapement.
+ru Двор тяжёлых машин: под своим козловым краном он собирает Маятники, Пружинные баллисты, Великих ключников и Латунных змеев (и делает шестерни Змеев себе на склад), и видно, как каждая машина поднимается в пролёте. Стоит только на БОЛЬШОЙ шестерне (медленно и сильно: тяжёлый момент), и всё, что он делает, стоит натяжения, поэтому ему нужна Заводная пружина где-нибудь в его сети шестерён (натяжение идёт по каждому сцепленному кольцу), иначе он стоит без дела (НУЖНА ЗАВОДНАЯ ПРУЖИНА). Нужен работающий Анкер.
+
+> COLLECT
+ru СОБРАТЬ
+
+> LINK
+ru СВЯЗАТЬ
+
+> UNLINK
+ru РАЗВЯЗАТЬ
+
+> Collect gears
+ru Собрать шестерни
+
+> Grow
+ru Расти
+
+> Link into a Hydra
+ru Связать в Гидру
+
+> Unlink
+ru Развязать
+
+> The Serpent goes back to the nearest Heavy Works with gears in store and takes as many as fit (big ones first): more health and heavier bites, but slower. Right-click a Heavy Works to pick one.
+ru Змей возвращается к ближайшей Тяжёлой мастерской с шестернями на складе и забирает столько, сколько поместится (сначала большие): больше здоровья и тяжелее укусы, но медленнее. Щёлкните правой кнопкой по Тяжёлой мастерской, чтобы выбрать её.
+
+> The nearest free Winder fetches a gear from a Heavy Works' store and carries it out to the Serpent, wherever it is. (A Winder's right-click on a Serpent at full health does the same.)
+ru Ближайший свободный Ключник берёт шестерню со склада Тяжёлой мастерской и несёт её Змею, где бы тот ни был. (Щелчок правой кнопкой Ключника по Змею с полным здоровьем делает то же.)
+
+> The selected Serpents crawl together and join into one HYDRA: one body, a head each (at most %d), the gears pooled; every head bites on its own. Right-click one of your Serpents with others selected to link them to it.
+ru Выбранные Змеи сползаются и соединяются в одну ГИДРУ: одно тело, у каждого своя голова (не больше %d), шестерни общие; каждая голова кусает сама. Щёлкните правой кнопкой по одному из своих Змеев, выбрав других, чтобы связать их с ним.
+
+> The Hydra splits back into Serpents of one head each, its gears shared out between them.
+ru Гидра снова распадается на Змеев с одной головой, шестерни делятся между ними.
+
+> %d small + %d big gears (of %d) · bites %d every %.1f s · speed %d
+ru Шестерни: малых %d + больших %d (из %d) · укус %d каждые %.1f с · скорость %d
+
+> HYDRA of %d heads: %d small + %d big gears (of %d) · each head bites %d every %.1f s · speed %d
+ru ГИДРА, голов: %d. Шестерни: малых %d + больших %d (из %d) · каждая голова кусает на %d каждые %.1f с · скорость %d
+
+> Gear store: %d small, %d big (of %d).
+ru Склад шестерён: малых %d, больших %d (из %d).
+
+> The gear store is full (%d gears).
+ru Склад шестерён полон (шестерён: %d).
+
+> It has all the gears it can carry (%d).
+ru У него все шестерни, что он может нести (%d).
+
+> Not enough supply for another gear.
+ru Не хватает снабжения ещё на одну шестерню.
+
+> No Heavy Works has gears in store.
+ru Ни в одной Тяжёлой мастерской нет шестерён на складе.
+
+> No free Winder to carry a gear.
+ru Нет свободного Ключника, чтобы нести шестерню.
+
+> Pick two or more Brass Serpents to link.
+ru Выберите двух и более Латунных змеев, чтобы связать.
+
+> A Hydra has at most %d heads.
+ru Голов у Гидры не больше %d.
+
+> HYDRA: %d heads
+ru ГИДРА: голов %d
+
+> -1 gear
+ru -1 шестерня
+
+> -%d gears
+ru -%d шест.
+
+> +1 gear
+ru +1 шестерня
+
+> +%d gears
+ru +%d шест.
+
+> no gears taken
+ru шестерни не взяты
+
+> +1 small gear
+ru +1 малая шестерня
+
+> +1 big gear
+ru +1 большая шестерня
+
+> %s builds a Brass Serpent at its Heavy Works.
+ru %s строит Латунного змея в своей Тяжёлой мастерской.
+
+> %s's Winder carries a gear out to its Brass Serpent.
+ru Ключник %s несёт шестерню своему Латунному змею.
+
+> %s links two Brass Serpents into a Hydra!
+ru %s связывает двух Латунных змеев в Гидру!

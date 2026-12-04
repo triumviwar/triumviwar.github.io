@@ -1,0 +1,19 @@
+# Russian for tools/i18n/52_crown_siege.txt (see docs/more_languages.md)
+
+> Siege push
+ru Осадный натиск
+
+> How this computer player plays. Air rush and Extreme rush are Brood only, Springer timing is Clockwork only, Siege push is Crown only (others play Balanced).
+ru Как играет этот компьютер. Воздушный раш и Экстремальный раш только у Выводка, Тайминг Прыгунов только у Заводных, Осадный натиск только у Короны (остальные играют Сбалансированно).
+
+> %s's siege push goes out: %s supply, %s guns behind a line of Musketeers.
+ru %s: осадный натиск выступает, снабжение %s, пушки (%s) за линией мушкетёров.
+
+> %s's line stands and its guns unlimber behind it, against the enemy's %s.
+ru %s: линия стоит, пушки развёрнуты позади неё против вражеского объекта (%s).
+
+> %s's siege push falls back: the guns limber and go home first.
+ru %s: осадный натиск отходит. Пушки на передках уходят домой первыми.
+
+> %s holds its siege push back: the enemy army it knows is bigger.
+ru %s придерживает осадный натиск: известная ему армия врага больше.

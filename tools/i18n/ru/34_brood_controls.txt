@@ -1,0 +1,40 @@
+# Russian for tools/i18n/34_brood_controls.txt (see docs/more_languages.md)
+
+> Where what comes out goes: the Mother's warriors (also those hatching in a Sire's nest: her rally comes first), an egg's own hatchling. A right-click does the same; it never uproots. The Mother's right-clicks take turns: the first sets her grubs' rally (WORKERS), the next her warriors' (RALLY), and so on; the button the next right-click sets is shown pressed.
+ru Куда идёт то, что выходит: воины Матки (а также вылупляющиеся в гнезде самца: её точка сбора важнее), молодь из яйца. Правый щелчок делает то же самое; он никогда не снимает с корней. Правые щелчки Матки чередуются: первый задаёт точку сбора её личинок (РАБОЧИЕ), следующий точку сбора воинов (СБОР) и так далее; кнопка, которую задаст следующий правый щелчок, показана нажатой.
+
+> Workers rally
+ru Сбор рабочих
+
+> Where her new grubs go (drawn gold): on a Rootmaw or a food pile they start gathering there. Her right-clicks take turns: the first sets this one, the next her warriors' rally (green), and so on; the button the next right-click sets is shown pressed. Without it, a new grub finds work by itself.
+ru Куда идут её новые личинки (отмечено золотым): на Корнепасти или груде пищи они начинают там собирать. Её правые щелчки чередуются: первый задаёт эту точку, следующий точку сбора воинов (зелёная) и так далее; кнопка, которую задаст следующий правый щелчок, показана нажатой. Без неё новая личинка сама находит себе работу.
+
+> Tap where her new grubs go to work.
+ru Укажите, куда идут работать её новые личинки.
+
+> Ground
+ru Земля
+
+> Automatic harvest on: an idle grub goes by itself to any body your side can see, harvests it, then goes back to work.
+ru Автосбор включён: свободная личинка сама идёт к любому телу, которое видит ваша сторона, собирает его и возвращается к работе.
+
+> Automatic harvest off.
+ru Автосбор выключен.
+
+> A click (or its key) matures ONE of them; Ctrl+click (Ctrl+its key), a right-click or a long press matures ALL that can.
+ru Щелчок (или его клавиша) взрослеет ОДНОГО из них; Ctrl+щелчок (Ctrl+клавиша), правый щелчок или долгое нажатие: ВСЕХ, кто может.
+
+> %d food in the ground
+ru Пищи в земле: %d
+
+> The research queue is full.
+ru Очередь исследований заполнена.
+
+> Not enough energy: MIASMA needs %d (it fills over time, faster on swamp).
+ru Мало энергии: МИАЗМАМ нужно %d (энергия копится со временем, на болоте быстрее).
+
+> Not enough energy: MIASMA needs %d.
+ru Мало энергии: МИАЗМАМ нужно %d.
+
+> 60 energy: a green cloud on a spot for 8 s. The Brood inside heal up to 30% of their health (7 a second; clouds don't stack).
+ru 60 энергии: зелёное облако на месте на 8 с. Выводок внутри лечится до 30% здоровья (7 в секунду; облака не складываются).
