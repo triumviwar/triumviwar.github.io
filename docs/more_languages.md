@@ -121,3 +121,50 @@ fr, de, ru, ja, ko, it come from other jobs: each adds its folder, one line in `
 flag picture. ja and ko: rerun `tools/make_cjk_font.py` (it already collects their characters) and set
 `"plural_s": false`; Japanese and Korean need other faces than SC for some glyph shapes (a JP / KR Noto subset, a small
 change in the script).
+
+## Italian (job lang-it, 0.38.352)
+
+**Italian (`it`, Italiano, flag `it`, locale `it_IT`), complete**: all 11,542 texts (menus, HUD, Defs, help, editor,
+tutorial, campaign, war map, world war, tournaments) in `tools/i18n/it/` and all 807 versions of the patch notes in
+`tools/i18n/it/patch.txt`. Made like zh: the 8,523 unique keys and 1,315 patch items cut into 26 + 18 chunks,
+translated in parallel against one glossary (`tools/i18n/glossary_it.txt`), each chunk checked by machine (every
+text, placeholders in order, the same number of `\n`, no dashes added, no stray spaces), then merged. The painted
+flag `assets/ui/flags/it.png` was already there.
+
+`"plural_s": false` for Italian too: Italian plurals are not an added "s" ("%d soldier%s" -> "%d soldati%s"), so the
+English ending the code fills in is dropped and the translation always shows the plural form.
+
+Glossary choices (owner to confirm):
+
+| | | | |
+|---|---|---|---|
+| The Crown | La Corona | Musketeer | Moschettiere |
+| The Clockwork | Il Meccanismo | Labourer | Manovale |
+| The Brood | La Covata | Town Hall | Municipio |
+| gold / powder / saltpetre | oro / polvere da sparo / salnitro | Clock Soldier | Soldato a molla |
+| cogs / brass / Tension | ingranaggi / ottone / Tensione | Winder | Caricatore |
+| supply | rifornimenti | Clocktower / Mainspring | Torre dell'Orologio / Molla Motrice |
+| food / spoils / swamp | cibo / spoglie / palude | Brood Mother / Queen | Madre della Covata / Regina |
+| Raptors / Spitters | Raptor / Sputatori | Rootmaw | Fauceradice |
+| Sire / Challenger | Sire / Sfidante | Tyrant Sire | Sire Tiranno |
+| the King | il Re (Re Costantino IV) | Father Tomasz | Padre Tomasz |
+| Meister Hollweg | Mastro Hollweg | Swift | Cuculo (like pt/es Cuco) |
+
+Claude's choices:
+
+1. **Il Meccanismo / La Covata**, like es/pt (Mecanismo, Nidada/Ninhada): short and readable on buttons.
+2. **Sire kept as Sire** (Italian knows it as an old title), **Raptor** invariable, **Fauceradice** coined for Rootmaw.
+3. Real Italian forms only where Italian really has them: Roma, il Tevere, San Pietro, Lione, Parigi, Norimberga,
+   Lisbona, Re Costantino IV, fra Anselmo; Brazilian and German names stay (Concórdia, Óbidos, Fürth, Matteo Ruggieri).
+4. Catholic terms the Italian way (la Messa, il Cardinale Decano, la Quaresima, l'Avvento, Padre for priests).
+5. "tu" for the player; buttons in capitals and imperative (COSTRUISCI, ADDESTRA, TIENI, FERMA).
+6. Map names and music titles stay English (as in pt/es).
+7. AI translation, **not read by a native speaker**: expect wording fixes; some rare terms (old removed units, a few
+   buttons such as AUTO REFIT = RIEQUIP. AUTO) were chosen by single translators and may vary slightly between texts.
+8. Voices stay English.
+
+Also fixed on the way: the PATCH NOTES page only knew pt and es (`PatchNotes.items`), so zh's translated notes were
+never shown; every other language now reads `scripts/lang/patch_<code>.gd` (`Loc.lang_const`). Shortened after the
+pictures: IDLE / ARMY = LIBERI / TRUPPE, + WORKER / - WORKER = + OPERAIO / - OPERAIO (they ran off their buttons).
+Pictures: `docs/shots/more_languages/it_<pc|mobile>_*.jpg`. Known on main, not from this job: test_egg_tooltips
+fails 12 checks with or without Italian.

@@ -2955,6 +2955,9 @@ static func items(entry: Dictionary) -> Array:
 			tr = PatchPt.N
 		"es":
 			tr = PatchEs.N
+		_:
+			# every other language: scripts/lang/patch_<code>.gd (zh, it, ...; lang-it: zh's were never shown)
+			tr = Loc.lang_const(Loc.lang, "patch", "N")
 	if not tr.has(entry["v"]):
 		return en
 	var out: Array = []
