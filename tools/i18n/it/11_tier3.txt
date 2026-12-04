@@ -1,0 +1,46 @@
+# Italian for tools/i18n/11_tier3.txt (see docs/more_languages.md)
+
+> Pendulum
+it Pendolo
+
+> Netter
+it Lanciareti
+
+> A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep low in turn, like scythes at ankle height, and every blow cuts EVERY enemy on the ground in the wide arc in front of it (never your own units), light units hardest. Slow and tough; it cannot reach flyers. Made at the Light Works once an Escapement works, and only while the Works runs on its BIG gear (the heavy torque). Costs Tension.
+it Un'alta torre dell'orologio su lunghe gambe con due bracci, ognuno un peso massiccio con una lama a mezzaluna: falciano basso a turno, come falci all'altezza delle caviglie, e ogni colpo taglia OGNI nemico a terra nell'ampio arco davanti (mai le tue unità), le unità leggere più di tutte. Lento e robusto; non raggiunge i volanti. Prodotto all'Officina Leggera quando uno Scappamento funziona, e solo mentre l'Officina gira sull'ingranaggio GRANDE (la coppia pesante). Costa Tensione.
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or fight for 4 s; a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at the Light Works once an Escapement works. Costs Tension.
+it Un basso tamburo di ferro su quattro gambe corte con un cannone a molla sopra: spara una RETE a catena zavorrata su un nemico, che per 4 s non può muoversi né combattere; un volante catturato scende a terra per quel tempo, dove tutto può colpirlo. Da solo sceglie il nemico più pericoloso a portata non ancora catturato (clic destro su uno per sceglierlo tu). Ricarica lunga, e debole di suo: tienilo dietro la linea. Prodotto all'Officina Leggera quando uno Scappamento funziona. Costa Tensione.
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Netters and Pendulums once an Escapement works (a Pendulum only while the Works runs on its BIG gear). Must stay linked to the gear field.
+it La caserma del Meccanismo: un lungo capannone che assembla Soldati a molla su una catena sospesa, e Saltatori, Lanciareti e Pendoli quando uno Scappamento funziona (un Pendolo solo mentre l'Officina gira sull'ingranaggio GRANDE). Deve restare collegata al campo di ingranaggi.
+
+> A Pendulum needs the heavy torque of the BIG gear: swap this Light Works to its big gear first.
+it Un Pendolo richiede la coppia pesante dell'ingranaggio GRANDE: prima passa questa Officina Leggera all'ingranaggio grande.
+
+> A Pendulum is being made here: it needs the big gear. Cancel it (or let it finish) before going back to the small gear.
+it Qui si sta producendo un Pendolo: richiede l'ingranaggio grande. Annullalo (o lascialo finire) prima di tornare all'ingranaggio piccolo.
+
+> Firing its net.
+it Spara la rete.
+
+> NET in %d s (the spring cannon is winding).
+it RETE tra %d s (il cannone a molla si carica).
+
+> NET ready: it fires at the most dangerous enemy in reach that is not caught.
+it RETE pronta: spara al nemico più pericoloso a portata non ancora catturato.
+
+> Its blade cuts every enemy in the arc in front of it (never your own units). It cannot reach flyers.
+it La sua lama taglia ogni nemico nell'arco davanti (mai le tue unità). Non raggiunge i volanti.
+
+> CAUGHT IN A NET: %d s (it cannot move or use abilities, but it can still attack)
+it PRESO NELLA RETE: %d s (non può muoversi né usare abilità, ma può ancora attaccare)
+
+> It is caught in a net.
+it È preso in una rete.
+
+> CLOCKWORK LAB, the GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh, ring to ring, back to the Clocktower's big ring, or it stops (UNLINKED); an idler cog fills a small gap between two rings. Winders crank the Cog Presses for cogs and the Mainspring for Tension. The Light Works trains the army, the Regulator adds supply, the Ratchet Turret shoots at ground and air. TIER 2: the ESCAPEMENT must mesh with the Mainspring (every Tension user must, or it shows NEEDS MAINSPRING); it unlocks the SPRINGER, which hops, shoots at ground and air and can JUMP (E, then tap a spot; up a cliff you can see only after HIGH LEAP, researched at the Escapement). THE AIR: the CLOCK AVIARY makes SWIFTS, fast flyers that peck other flyers; once TICKING OWL is researched there, a Swift's MORPH TO OWL turns it into a Ticking Owl that swoops on units and bombs buildings. TIER 3: PENDULUMS (only from a Light Works on its BIG gear, as here; a Works' gear is swapped on its card) cut every enemy in the arc in front of them; a NETTER's chain net stops one enemy for 4 s and brings a flyer down. New buildings: the ghost shows its ring turning and LINKS / NO LINK / CLASH. SANDBOX, tab CLOCK, spawns the new units. The enemy never attacks.
+it LABORATORIO DEL MECCANISMO, il CAMPO DI INGRANAGGI: ogni edificio del Meccanismo sta su un anello di ingranaggi a terra che deve ingranarsi, anello dopo anello, fino al grande anello della Torre dell'Orologio, o si ferma (SCOLLEGATO); un ingranaggio folle colma un piccolo spazio tra due anelli. I Caricatori girano le Presse per gli ingranaggi e la Molla Motrice per la Tensione. L'Officina Leggera addestra l'esercito, il Regolatore aggiunge rifornimenti, la Torretta a Cricchetto spara a terra e in aria. LIVELLO 2: lo SCAPPAMENTO deve ingranarsi con la Molla Motrice (ogni edificio che usa Tensione deve farlo, o mostra SERVE MOLLA); sblocca il SALTATORE, che saltella, spara a terra e in aria e può SALTARE (E, poi tocca un punto; in cima a un dirupo che vedi solo dopo SALTO ALTO, ricercato allo Scappamento). L'ARIA: la VOLIERA produce CUCULI, volanti veloci che beccano gli altri volanti; una volta ricercato lì GUFO TIC-TAC, TRASFORMA IN GUFO di un Cuculo lo rende un Gufo Tic-Tac che piomba sulle unità e bombarda gli edifici. LIVELLO 3: i PENDOLI (solo da un'Officina Leggera sull'ingranaggio GRANDE, come qui; l'ingranaggio di un'Officina si cambia dalla sua scheda) tagliano ogni nemico nell'arco davanti; la rete a catena di un LANCIARETI ferma un nemico per 4 s e fa scendere un volante. Nuovi edifici: la sagoma mostra il suo anello che gira e COLLEGA / NESSUN LINK / COZZA. SANDBOX, scheda CLOCK, genera le nuove unità. Il nemico non attacca mai.
+
+> One tap: you as the Clockwork on an open test map against a computer that never attacks, with plenty of cogs, the gear field on show (the Clocktower with two Cog Presses, a Mainspring, a Light Works on its big gear, a Regulator and a Ratchet Turret meshing round it, an Escapement meshing with the Mainspring, a Clock Aviary, four Clock Soldiers, three Springers, two Pendulums, two Netters, three Swifts and a Ticking Owl) and every new experimental unit and building unlocked. Spawn anything from the SANDBOX panel. For trying the gear field and the experimental Clockwork roster.
+it Un tocco: tu come Meccanismo su una mappa di prova aperta contro un computer che non attacca mai, con ingranaggi in abbondanza, il campo di ingranaggi in mostra (la Torre dell'Orologio con due Presse, una Molla Motrice, un'Officina Leggera sull'ingranaggio grande, un Regolatore e una Torretta a Cricchetto ingranati intorno, uno Scappamento ingranato con la Molla Motrice, una Voliera, quattro Soldati a molla, tre Saltatori, due Pendoli, due Lanciareti, tre Cuculi e un Gufo Tic-Tac) e ogni nuova unità ed edificio sperimentale sbloccato. Genera qualunque cosa dal pannello SANDBOX. Per provare il campo di ingranaggi e la rosa sperimentale del Meccanismo.

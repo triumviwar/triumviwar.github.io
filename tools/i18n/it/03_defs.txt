@@ -1,0 +1,652 @@
+# Italian for tools/i18n/03_defs.txt (see docs/more_languages.md)
+
+> Labourer
+it Manovale
+
+> Builds and repairs (buildings and the guns and wagons), and works the Farms and the Powder Mills. Right-clicked onto a Town Hall he becomes a hauler: he leads horses to the Barracks and Foundry (with none free, a Foundry sends a gun crewman for its gun's horse) and carries powder kegs to the Wagons. MOUNT a horse and he rides as a Messenger. Weak in a fight.
+it Costruisce e ripara (gli edifici, i cannoni e i carri) e lavora nelle Fattorie e nei Polverifici. Con un clic destro su un Municipio diventa conducente: porta i cavalli alla Caserma e alla Fonderia (se non ce n'è uno libero, una Fonderia manda un artigliere a prendere il cavallo del suo cannone) e porta i barili di polvere ai Carri. Monta a CAVALLO e diventa un Messaggero. Debole in combattimento.
+
+> Musketeer
+it Moschettiere
+
+> Light line infantry: fires at range and, by itself, stabs with the bayonet when the enemy closes in (or when its 10 shots run dry, 20 with the Shot Pouch; it refills near a Mill, Barracks, Town Hall or Powder Wagon, 1 powder a shot). Long reload. Powder buys his shots: with 10 powder in the bank he comes out with all 10, with less fewer, with none (or ARM WITH POWDER off) he comes out with the bayonet only. The Armoury researches Armour (he becomes a Guardsman), better locks, the socket bayonet and the shot pouch for him. MOUNT a horse and he rides as a Dragoon.
+it Fanteria di linea leggera: spara a distanza e, da solo, colpisce con la baionetta quando il nemico si avvicina (o quando finisce i suoi 10 colpi, 20 con la Giberna; si rifornisce vicino a un Polverificio, una Caserma, un Municipio o un Carro della polvere, 1 di polvere a colpo). Ricarica lenta. La polvere gli compra i colpi: con 10 di polvere in riserva esce con tutti e 10, con meno ne ha meno, senza (o con ARMA CON POLVERE spento) esce con la sola baionetta. L'Armeria ricerca per lui l'Armatura (diventa una Guardia), acciarini migliori, la baionetta a ghiera e la giberna. Monta a CAVALLO e diventa un Dragone.
+
+> Field Cannon
+it Cannone da campagna
+
+> Artillery. Limbered, the horse tows it; unlimber (2.5 s) to fire. Round shot reaches further than it can see: other units must spot for it. Canister also hits flyers. Carries 8 shots; refills near a Mill, Barracks, Town Hall or Powder Wagon.
+it Artiglieria. Agganciato, lo traina il cavallo; sgancialo (2,5 s) per sparare. La palla piena arriva più lontano di quanto veda: altre unità devono avvistare per lui. La mitraglia colpisce anche i volanti. Porta 8 colpi; si rifornisce vicino a un Polverificio, una Caserma, un Municipio o un Carro della polvere.
+
+> Mortar
+it Mortaio
+
+> Siege mortar. Packed it rolls; DEPLOY it (3 s) to fire. It lobs a shell high over men and walls (5 to 11 tiles away) that bursts where it lands: 30 damage over a wide area, friends too. Can't hit flyers. Carries 6 shells; refills near a Mill, Barracks, Town Hall or Powder Wagon.
+it Mortaio da assedio. Impacchettato si sposta; SCHIERALO (3 s) per sparare. Lancia una granata alta sopra uomini e mura (da 5 a 11 caselle di distanza) che esplode dove cade: 30 danni su un'ampia area, anche agli alleati. Non colpisce i volanti. Porta 6 granate; si rifornisce vicino a un Polverificio, una Caserma, un Municipio o un Carro della polvere.
+
+> Powder Wagon
+it Carro della polvere
+
+> Carries 120 shots of powder for the army: musketeers and cannons within 3 tiles refill from it. Fills up near a Mill, Barracks or Town Hall (1 powder a shot); SUPPLY (on from the start; G turns it off) has your Town Hall's haulers bring kegs from the Powder Mill when it's out in the field (assign Labourers to the Town Hall; nobody is taken off a farm or mill). No weapon, and when it's destroyed it blows up (more powder, bigger blast; friends too): guard it.
+it Porta 120 colpi di polvere per l'esercito: moschettieri e cannoni entro 3 caselle si riforniscono da esso. Si riempie vicino a un Polverificio, una Caserma o un Municipio (1 di polvere a colpo); RIFORNIMENTO (attivo dall'inizio; G lo spegne) fa portare dai conducenti del tuo Municipio i barili dal Polverificio quando è in campo (assegna i Manovali al Municipio; nessuno viene tolto da una fattoria o un polverificio). Nessun'arma, e quando viene distrutto esplode (più polvere, esplosione più grande; anche sugli alleati): proteggilo.
+
+> Horseman
+it Cavaliere
+
+> Horse
+it Cavallo
+
+> Bought at a Horse Breeder (40 gold). Lead it by the reins (LEAD), ride it (MOUNT), harness it to a gun or wagon, or bring it to a Barracks or Foundry for cavalry and guns. Left alone with an enemy man beside it, it's stolen.
+it Si compra a un Allevamento (40 oro). Guidalo per le redini (GUIDA), montalo (MONTA), attaccalo a un cannone o a un carro, o portalo a una Caserma o Fonderia per cavalleria e cannoni. Lasciato solo con un nemico accanto, viene rubato.
+
+> Messenger
+it Messaggero
+
+> A Labourer on a horse: the fastest thing on the ground, unarmed, a scout. He can still lead horses. DISMOUNT to work again.
+it Un Manovale a cavallo: la cosa più veloce a terra, disarmato, un esploratore. Può ancora guidare cavalli. SMONTA per tornare a lavorare.
+
+> Dragoon
+it Dragone
+
+> A Musketeer on a horse: rides fast but can't fight in the saddle. Trained at the Barracks with his horse in one click, for the Musketeer's price (a free horse at a breeder, else the breeder trains one: 40 more); he comes out on foot and rides off on it. Told to attack, he dismounts (0.8 s), fires as a Musketeer (reloading a third slower), and remounts by himself to move on. His reload waits while he rides.
+it Un Moschettiere a cavallo: va veloce ma non può combattere in sella. Si addestra alla Caserma con il suo cavallo in un clic, al prezzo del Moschettiere (un cavallo libero a un allevamento, altrimenti l'allevamento ne addestra uno: 40 in più); esce a piedi e parte in sella. Se gli ordini di attaccare, smonta (0,8 s), spara come un Moschettiere (ricaricando un terzo più lento) e rimonta da solo per ripartire. La ricarica aspetta mentre cavalca.
+
+> Officer
+it Ufficiale
+
+> A Horseman on foot: his flintlock pistol (one shot, 30 damage, a little over half a musket's reach) and the same sabre as in the saddle up close (about a plain bayonet's match). On foot he reloads the pistol by himself (4 s, a charge of his powder: his charges refill like a Musketeer's, 1 powder each). Needs no Horse Breeder: without a horse he walks. Powder buys his pistol (5 powder: the loaded shot and 4 charges); with none he comes out with the sabre only. MOUNT a horse and he rides as a Horseman.
+it Un Cavaliere a piedi: la sua pistola a pietra focaia (un colpo, 30 danni, poco più di metà della gittata di un moschetto) e da vicino la stessa sciabola che usa in sella (all'incirca pari a una semplice baionetta). A piedi ricarica la pistola da solo (4 s, una carica della sua polvere: le cariche si riforniscono come quelle di un Moschettiere, 1 di polvere ciascuna). Non serve l'Allevamento: senza cavallo va a piedi. La polvere gli compra la pistola (5 di polvere: il colpo carico e 4 cariche); senza esce con la sola sciabola. Monta a CAVALLO e diventa un Cavaliere.
+
+> Observation Balloon
+it Pallone d'osservazione
+
+> A pilot and a basket for 4 Musketeers or Labourers: LOAD them and UNLOAD them anywhere, even over cliffs. Musketeers aboard shoot from the basket (at the ground or at flyers) and reach 35% further from up there, and refill from its 48-shot powder store; hover it within 2 tiles of a Powder Wagon, Mill, Barracks or Town Hall and the pilot hauls up kegs (RESTOCK). Sees 14 tiles. Slow and fragile; the pilot doesn't fight.
+it Un pilota e una cesta per 4 Moschettieri o Manovali: CARICALI e SCARICALI ovunque, anche oltre i dirupi. I Moschettieri a bordo sparano dalla cesta (a terra o ai volanti), da lassù arrivano il 35% più lontano e si riforniscono dalla sua scorta di 48 colpi; tienilo entro 2 caselle da un Carro della polvere, un Polverificio, una Caserma o un Municipio e il pilota tira su i barili (RIFORNISCI). Vede a 14 caselle. Lento e fragile; il pilota non combatte.
+
+> Grub
+it Larva
+
+> Hauls food from Feeding Pits to a Burrow (longer hauls pay more). Turns into buildings.
+it Trasporta il cibo dalle Fosse del Cibo a una Tana (i tragitti più lunghi rendono di più). Si trasforma in edifici.
+
+> Raptors
+it Raptor
+
+> Fast, flimsy claws. Three hatch from each egg.
+it Artigli veloci e fragili. Ne nascono tre da ogni uovo.
+
+> Spitters
+it Sputatori
+
+> Spit acid that burns and strips armour. Two hatch from each egg.
+it Sputano acido che brucia e scioglie l'armatura. Ne nascono due da ogni uovo.
+
+> Brute
+it Bruto
+
+> Huge horned tank. Charges in, knocks enemies back and batters down walls and gates.
+it Enorme carro armato cornuto. Carica, respinge i nemici e abbatte mura e porte.
+
+> Spore Mother
+it Madre delle Spore
+
+> Walking, she can't attack. ROOT her (2.5 s): she lobs big spit blobs that splash a whole area, and spreads swamp. Casts MIASMA, a cloud that heals the Brood.
+it Mentre cammina non può attaccare. RADICALA (2,5 s): lancia grossi grumi di sputo che schizzano su tutta un'area e spande la palude. Lancia MIASMA, una nube che cura la Covata.
+
+> Bloater
+it Gonfiore
+
+> A floating gas sac full of acid. It spits acid from afar, but every glob uses up gas; out of gas it deflates (slower, harmless) and slowly fills up again, faster on swamp. On HOLD GAS it keeps it all and drifts in to burst as a huge acid bomb. Used up when it bursts.
+it Una sacca di gas fluttuante piena d'acido. Sputa acido da lontano, ma ogni grumo consuma gas; senza gas si sgonfia (più lento, innocuo) e si riempie piano, più in fretta sulla palude. Con TRATTIENI GAS lo conserva tutto e si avvicina fluttuando per scoppiare come un'enorme bomba d'acido. Si consuma quando scoppia.
+
+> Winder
+it Caricatore
+
+> Cranks Boilers for energy and repairs constructs and buildings. To start a building he fetches a crate from the nearest Clocktower and carries it to the site, where it unfolds and builds itself; killed or sent elsewhere on the way, he drops it for another Winder to carry on.
+it Gira le manovelle delle Caldaie per l'energia e ripara costrutti ed edifici. Per avviare un edificio prende una cassa dalla Torre dell'Orologio più vicina e la porta sul posto, dove si apre e si costruisce da sola; se viene ucciso o mandato altrove lungo la strada, la lascia perché un altro Caricatore la porti avanti.
+
+> Wind-up Soldiers
+it Soldatini a carica
+
+> Cheap tin spearmen, three to an order. They run on a spring, not a battery: about 50 s away from a field and they run down and freeze until a Winder cranks them up again (or a field reaches them).
+it Lancieri di latta economici, tre per ordine. Vanno a molla, non a batteria: a circa 50 s da un campo si scaricano e si bloccano finché un Caricatore non dà loro di nuovo la carica (o un campo non li raggiunge).
+
+> Thresher
+it Trebbiatrice
+
+> Saw-armed brute. Its saws SPIN UP while it keeps cutting: from 40% to 160% damage over 3 s, and every blow bites the enemies round its target too. Strong against swarms that stand and fight, weak against anything that runs. A battery junkie: it runs down fast, faster still while spinning.
+it Bruto armato di seghe. Le seghe ACCELERANO mentre continua a tagliare: dal 40% al 160% dei danni in 3 s, e ogni colpo morde anche i nemici attorno al bersaglio. Forte contro gli sciami che restano a combattere, debole contro chi scappa. Divora batterie: si scarica in fretta, ancor più mentre gira.
+
+> Bulwark
+it Baluardo
+
+> A tower shield on legs, with a weak piston lance. BRACE plants the shield (holding it up burns its battery 2.5x as fast): it can't move, and musket balls, spit, arc balls and spines aimed at your units behind it hit the shield instead.
+it Uno scudo da torre su gambe, con una debole lancia a pistone. PIANTA pianta lo scudo (tenerlo su consuma la batteria 2,5x più in fretta): non può muoversi, e palle di moschetto, sputi, sfere d'arco e aculei diretti alle tue unità dietro di esso colpiscono lo scudo.
+
+> Arc Thrower
+it Lanciafulmini
+
+> Throws balls of lightning at one enemy, ground or air. Every throw takes a good bite of its own wind: it runs down fast in a long fight away from a field.
+it Lancia sfere di fulmine contro un nemico, di terra o volante. Ogni lancio consuma una buona parte della sua carica: si scarica in fretta in uno scontro lungo lontano da un campo.
+
+> Steam Walker
+it Camminatore a vapore
+
+> Scalding steam hits everything in front of it. Melts swarms and buildings. A battery junkie: it runs down fast away from a field.
+it Il vapore bollente colpisce tutto ciò che ha davanti. Scioglie sciami ed edifici. Divora batterie: si scarica in fretta lontano da un campo.
+
+> Stormcaller
+it Evocatempeste
+
+> Fragile lightning caster. STORM stuns everything inside it for 2.5 s, friends too, but does no damage; it burns 2 stored batteries. Its charge only fills inside a Clockwork field.
+it Fragile lanciatore di fulmini. TEMPESTA stordisce tutto ciò che c'è dentro per 2,5 s, alleati compresi, ma non fa danni; consuma 2 batterie in riserva. La sua carica si riempie solo dentro un campo del Meccanismo.
+
+> Missionary
+it Missionario
+
+> Bandages wounded soldiers back to full health, and by himself raises fallen Crown soldiers from their bodies (6 s): back at half health under the cross for 30 s. One who falls again under the cross is gone for good. Can't be hurt within 20 tiles of one of your Churches (unless near enemy buildings); away from them he can be killed. One per Church. MOUNT a horse to ride as a Mounted Missionary.
+it Fascia i soldati feriti riportandoli in piena salute e, da solo, rialza i soldati caduti della Corona dai loro corpi (6 s): tornano a metà salute sotto la croce per 30 s. Chi cade di nuovo sotto la croce è perso per sempre. Non può essere ferito entro 20 caselle da una tua Chiesa (salvo vicino a edifici nemici); lontano da esse può essere ucciso. Uno per Chiesa. Monta a CAVALLO per diventare un Missionario a cavallo.
+
+> Mounted Missionary
+it Missionario a cavallo
+
+> A Missionary on a horse: as fast as a Messenger, unarmed. He gets off to bandage the wounded (and back on after); to raise the fallen he gets off by himself (and stays on foot). Can't be hurt within 20 tiles of one of your Churches (unless near enemy buildings); away from them he can be killed.
+it Un Missionario a cavallo: veloce come un Messaggero, disarmato. Scende per fasciare i feriti (e poi risale); per rialzare i caduti scende da solo (e resta a piedi). Non può essere ferito entro 20 caselle da una tua Chiesa (salvo vicino a edifici nemici); lontano da esse può essere ucciso.
+
+> Skywing
+it Alacielo
+
+> Flying, it hunts other flyers with volleys of spines (it can't touch the ground). LAND it (1.2 s) to fight on the ground with its bite: then it walks, can't cross cliffs, and anything can hit it. Costs spoils. (Retired in 0.21.0: the Storm Sire fathers Hatchlings now; Skywings in older saves still fight.)
+it In volo dà la caccia agli altri volanti con raffiche di aculei (non può colpire a terra). FALLO ATTERRARE (1,2 s) per combattere a terra con il morso: allora cammina, non può superare i dirupi e chiunque può colpirlo. Costa spoglie. (Ritirato nella 0.21.0: ora il Sire della Tempesta genera i Nidiacei; gli Alacielo dei vecchi salvataggi combattono ancora.)
+
+> Mist Toad
+it Rospo della Nebbia
+
+> Slow, fragile swamp caster with only a weak lick. Its energy (fills over time, faster on swamp) pays for three spells. FOG lays a swamp fog bank: shots fired from or into it miss half the time, and units inside see only 2 tiles. TONGUE marks one enemy for 3 s (they see the crosshair), then drags it to the Toad's feet, a flyer too (through the air, to just over the Toad); heavy engines, field guns and mortars, the Brood Mother and the fathers are only staggered (stunned 2.5 s). MIASMA lays a green cloud for 8 s: the Brood inside heal up to 30% of their health.
+it Lento e fragile incantatore di palude, con una debole leccata. La sua energia (si riempie col tempo, più in fretta sulla palude) paga tre incantesimi. NEBBIA stende un banco di nebbia di palude: i colpi sparati da dentro o verso l'interno mancano metà delle volte, e le unità all'interno vedono solo a 2 caselle. LINGUA marca un nemico per 3 s (vede il mirino), poi lo trascina ai piedi del Rospo, anche un volante (per aria, fin sopra il Rospo); macchine pesanti, cannoni da campagna e mortai, la Madre della Covata e i padri vengono solo scossi (storditi 2,5 s). MIASMA stende una nube verde per 8 s: la Covata all'interno guarisce fino al 30% della salute.
+
+> Ornithopter
+it Ornitottero
+
+> Fast clockwork flyer with a lightning gun, deadliest against other flyers. On COURIER it fetches charged batteries and winds up stranded constructs; OVERLOAD dumps its battery into one construct (faster, harder hitting for 12 s). Like every construct it winds down away from a field.
+it Veloce volante a molla con un cannone a fulmini, letale soprattutto contro gli altri volanti. Su CORRIERE va a prendere batterie cariche e dà la carica ai costrutti bloccati; SOVRACCARICO svuota la sua batteria in un costrutto (più veloce e più forte per 12 s). Come ogni costrutto si scarica lontano da un campo.
+
+> Tesla Cart
+it Carro Tesla
+
+> Mobile power: rolls packed; deploy it (3 s) to wind up (and overcharge) the constructs around it. Its lightning hits flyers too and jumps to one more enemy. Costs 2 energy.
+it Energia mobile: si sposta impacchettato; schieralo (3 s) per dare la carica (e sovraccaricare) i costrutti attorno. Il suo fulmine colpisce anche i volanti e salta su un altro nemico. Costa 2 di energia.
+
+> Town Hall
+it Municipio
+
+> Trains labourers. Right-click Labourers onto it to make them haulers: they lead horses to the Barracks and Foundry (with none free, a Foundry sends a gun crewman for its gun's horse) and carry powder kegs to the Wagons. Each Town Hall allows 2 Farms and 1 Powder Mill nearby. Its farmland holds a reserve of gold (once the farms have drawn it out they pay nothing) and its ground a reserve of saltpetre for the Mill (spent, the Mill grinds nothing). Expand to fresh land.
+it Addestra i manovali. Con un clic destro dei Manovali su di esso li rendi conducenti: portano i cavalli alla Caserma e alla Fonderia (se non ce n'è uno libero, una Fonderia manda un artigliere a prendere il cavallo del suo cannone) e i barili di polvere ai Carri. Ogni Municipio consente 2 Fattorie e 1 Polverificio vicino. I suoi campi hanno una riserva d'oro (quando le fattorie l'hanno esaurita non rendono nulla) e il suo terreno una riserva di salnitro per il Polverificio (esaurita, il Polverificio non macina nulla). Espanditi su terra nuova.
+
+> Cottage
+it Casolare
+
+> Houses 8 more supply. The first one unlocks the Barracks and the palisade and gates.
+it Dà 8 rifornimenti in più. Il primo sblocca la Caserma, la palizzata e le porte.
+
+> Palisade
+it Palizzata
+
+> A wooden palisade: blocks the way. Lay it in a line: pick where it starts, then where it ends; the stakes join up with your other palisade and gates. Wall off your ramp and keep a gate.
+it Una palizzata di legno: blocca il passaggio. Stendila in linea: scegli dove inizia, poi dove finisce; i pali si uniscono alle tue altre palizzate e porte. Chiudi la tua rampa e tieni una porta.
+
+> Gate
+it Porta
+
+> A piece of palisade that opens for your own side and your allies, and stays shut to the enemy. Lay it straight onto your own palisade to swap a piece for a gate. Gates turn to match the palisade they're placed in; R (ROTATE) turns one by hand: while placing, for where the palisade doesn't say; once built, for good.
+it Un tratto di palizzata che si apre per la tua parte e i tuoi alleati e resta chiuso al nemico. Piazzala direttamente sulla tua palizzata per sostituirne un tratto con una porta. Le porte si girano secondo la palizzata in cui sono messe; R (RUOTA) ne gira una a mano: durante il piazzamento, dove la palizzata non lo indica; una volta costruita, per sempre.
+
+> Barracks
+it Caserma
+
+> Trains Musketeers and Officers, Horsemen and Dragoons (with a Horse Breeder: a rider's horse comes in the same click); with Armour, the armoured ones too. Powder buys their shots when they come out (ARM WITH POWDER, on: with none in the bank they come out with bayonet or sabre only, and refill later). Refits soldiers. Needs a Cottage. Two openings: Powder Mill first for armed Musketeers, or Horse Breeder first for a Horseman rush.
+it Addestra Moschettieri e Ufficiali, Cavalieri e Dragoni (con un Allevamento: il cavallo del cavaliere arriva con lo stesso clic); con l'Armatura, anche quelli corazzati. La polvere compra i loro colpi quando escono (ARMA CON POLVERE, attivo: senza polvere in riserva escono con la sola baionetta o sciabola e si riforniscono dopo). Riequipaggia i soldati. Richiede un Casolare. Due aperture: prima il Polverificio per Moschettieri armati, o prima l'Allevamento per un rush di Cavalieri.
+
+> Armoury
+it Armeria
+
+> Foundry
+it Fonderia
+
+> Casts field cannons and mortars, rigs observation balloons and builds powder wagons (each cannon, mortar and wagon needs a horse: one at the Foundry, else a free one at a breeder is kept for it, else a breeder trains one; a Town Hall hauler leads it over, or with none free a gun crewman comes out and fetches it on the leash; the gun waits for it). Needs a Barracks.
+it Fonde cannoni da campagna e mortai, allestisce palloni d'osservazione e costruisce carri della polvere (ogni cannone, mortaio e carro richiede un cavallo: uno alla Fonderia, altrimenti uno libero a un allevamento gli viene riservato, altrimenti un allevamento ne addestra uno; un conducente del Municipio lo porta, o se non ce n'è uno libero esce un artigliere a prenderlo alla cavezza; il cannone lo aspetta). Richiede una Caserma.
+
+> Lays eggs (up to 5); every Brood unit hatches here. Your FIRST Burrow is the capital (the Queen's seat): the only one grubs unload at. It has no ground of its own: every Feeding Pit has its own, in a circle round it. The others only lay eggs. If the capital falls, the next oldest takes over. Allows 1 Brood Pen each; Feeding Pits go on your swamp, as far from the capital as it reaches; plant Clutch Mounds forward to push the swamp out. Upgrades to a Warren (10 eggs), then a Broodmound (15 eggs).
+it Depone uova (fino a 5); ogni unità della Covata nasce qui. La tua PRIMA Tana è la capitale (la sede della Regina): l'unica dove le larve scaricano. Non ha terreno proprio: ogni Fossa del Cibo ha il suo, in un cerchio attorno. Le altre depongono solo uova. Se la capitale cade, subentra la più vecchia rimasta. Consente 1 Recinto della Covata ciascuna; le Fosse del Cibo vanno sulla tua palude, fin dove arriva dalla capitale; pianta Tumuli delle Uova in avanti per estendere la palude. Si potenzia in Cunicolo (10 uova), poi in Grande Tumulo (15 uova).
+
+> Clutch Mound
+it Tumulo delle Uova
+
+> 12 more supply. Its swamp spreads far around it (10 tiles), so plant it forward and guard it: it must stand on swamp joined to a Burrow's. If it falls, the swamp only it held shrinks back. Each one makes your Burrows lay eggs 10% faster (up to 3).
+it 12 rifornimenti in più. La sua palude si estende molto attorno (10 caselle), quindi piantalo in avanti e proteggilo: deve stare su palude unita a quella di una Tana. Se cade, la palude che reggeva solo lui si ritira. Ognuno fa deporre uova alle tue Tane il 10% più in fretta (fino a 3).
+
+> Spawning Den
+it Covo di Schiusa
+
+> Lets your Burrows hatch Raptors and Spitters.
+it Permette alle tue Tane di far nascere Raptor e Sputatori.
+
+> Gorge Pit
+it Fossa del Pasto
+
+> Lets your Burrows hatch Brutes, Spore Mothers and Mist Toads, and a Warren grow into a Broodmound. Needs a Spawning Den.
+it Permette alle tue Tane di far nascere Bruti, Madri delle Spore e Rospi della Nebbia, e a un Cunicolo di diventare un Grande Tumulo. Richiede un Covo di Schiusa.
+
+> Clocktower
+it Torre dell'Orologio
+
+> Builds Winders and fills a battery every 2 s. Allows 2 Boilers and 2 Ore Crushers nearby. Its ground holds a reserve of ore for its crushers (spent, they pay nothing), and its Boilers share its coal (once that's burnt they fill no batteries). Expand to fresh coal and ore.
+it Costruisce Caricatori e riempie una batteria ogni 2 s. Consente 2 Caldaie e 2 Frantoi vicino. Il suo terreno ha una riserva di minerale per i frantoi (esaurita, non rendono nulla) e le sue Caldaie ne condividono il carbone (finito quello non riempiono batterie). Espanditi su nuovo carbone e minerale.
+
+> Spring Tower
+it Torre a Molla
+
+> 10 more supply. Keeps nearby constructs wound up.
+it 10 rifornimenti in più. Tiene carichi i costrutti vicini.
+
+> Assembly Works
+it Officina di Assemblaggio
+
+> Assembles the line: Wind-up Soldiers, Threshers, and (with a Boiler) Bulwarks and Arc Throwers. Faster with blue energy.
+it Assembla la linea: Soldatini a carica, Trebbiatrici e (con una Caldaia) Baluardi e Lanciafulmini. Più veloce con l'energia blu.
+
+> Engine Hall
+it Sala Macchine
+
+> Builds the big engines: Steam Walkers, and (with a Charging Pylon) Tesla Carts, Stormcallers and Ornithopters. They cost energy (stored batteries) too. Needs an Assembly Works and a Boiler.
+it Costruisce le grandi macchine: Camminatori a vapore e (con un Pilone di Ricarica) Carri Tesla, Evocatempeste e Ornitotteri. Costano anche energia (batterie in riserva). Richiede un'Officina di Assemblaggio e una Caldaia.
+
+> Farm
+it Fattoria
+
+> Ripens into a 380-gold harvest about every 40 s with a full crew. Up to 8 labourers make it grow faster, each as much as the next. Harvests draw on its Town Hall's soil: spent soil pays nothing (barren).
+it Matura in un raccolto da 380 oro circa ogni 40 s con la squadra al completo. Fino a 8 manovali la fanno crescere più in fretta, ognuno quanto il successivo. I raccolti attingono al suolo del suo Municipio: il suolo esaurito non rende nulla (sterile).
+
+> Powder Mill
+it Polverificio
+
+> Up to 6 labourers grind its Town Hall's saltpetre into black powder for the bank: it buys musketeers and wagons and pays for refilling soldiers' powder. Once that saltpetre is spent it grinds nothing. Soldiers and wagons nearby refill here.
+it Fino a 6 manovali macinano il salnitro del suo Municipio in polvere nera per la riserva: compra moschettieri e carri e paga il rifornimento di polvere dei soldati. Finito quel salnitro non macina nulla. Soldati e carri vicini si riforniscono qui.
+
+> Horse Breeder
+it Allevamento
+
+> Church
+it Chiesa
+
+> Sends out one Missionary. Needs a Barracks.
+it Manda un Missionario. Richiede una Caserma.
+
+> Feeding Pit
+it Fossa del Cibo
+
+> Grubs haul food from here to the capital (6, and one more for every 4 tiles beyond 6, up to 12). Farther from the capital pays more per grub (best from about 18 to 22 tiles). Each pit has its own ground (3,000 biomass) in a circle 5 tiles round it: spent ground yields nothing, and your pits' circles may not overlap. A pit raised over old ground takes over what was left there. Needs swamp joined to the capital's.
+it Le larve trasportano il cibo da qui alla capitale (6, e una in più ogni 4 caselle oltre le 6, fino a 12). Più è lontana dalla capitale, più rende ogni larva (meglio fra circa 18 e 22 caselle). Ogni fossa ha il suo terreno (3.000 di biomassa) in un cerchio di 5 caselle attorno: il terreno esaurito non rende nulla e i cerchi delle tue fosse non possono sovrapporsi. Una fossa costruita su terreno vecchio prende ciò che vi era rimasto. Richiede palude unita a quella della capitale.
+
+> Brood Pen
+it Recinto della Covata
+
+> SACRIFICE: Brood creatures brought here are offered up for spoils (35% of their biomass cost: 9 a Raptor). The fallen give spoils too: grubs wrap the bodies on the field and carry them home.
+it SACRIFICIO: le creature della Covata portate qui vengono offerte in cambio di spoglie (35% del loro costo in biomassa: 9 per un Raptor). Anche i caduti danno spoglie: le larve avvolgono i corpi sul campo e li portano a casa.
+
+> Roost
+it Posatoio
+
+> Lets your Burrows hatch Skywings. Needs a Spawning Den.
+it Permette alle tue Tane di far nascere Alacielo. Richiede un Covo di Schiusa.
+
+> Boiler
+it Caldaia
+
+> Fills a battery every second by itself, burning its Clocktower's coal (spent coal: it stops). Up to 7 Winders carry them to Ore Crushers. Constructs that stand by it a while get overcharged. Unlocks Bulwarks, Arc Throwers and the Engine Hall.
+it Riempie da sola una batteria al secondo, bruciando il carbone della sua Torre dell'Orologio (carbone esaurito: si ferma). Fino a 7 Caricatori le portano ai Frantoi. I costrutti che le restano accanto per un po' si sovraccaricano. Sblocca Baluardi, Lanciafulmini e la Sala Macchine.
+
+> Ore Crusher
+it Frantoio
+
+> Winders bring batteries here and the charge becomes ore, drawn from its Clocktower's ore; once that's spent it pays nothing. The farther a battery travelled, the more it holds.
+it I Caricatori portano qui le batterie e la carica diventa minerale, preso dal minerale della sua Torre dell'Orologio; finito quello non rende nulla. Più strada ha fatto una batteria, più carica contiene.
+
+> Capacitor Works
+it Officina dei Condensatori
+
+> Blue energy: every source fills blue batteries, with more charge and more time before they overload. Needs an Assembly Works.
+it Energia blu: ogni fonte riempie batterie blu, con più carica e più tempo prima del sovraccarico. Richiede un'Officina di Assemblaggio.
+
+> Charging Pylon
+it Pilone di Ricarica
+
+> Winds up and slowly mends constructs nearby (they get overcharged after a while in its field). Unlocks the Tesla Cart, the Stormcaller and the Ornithopter.
+it Dà la carica e ripara lentamente i costrutti vicini (dopo un po' nel suo campo si sovraccaricano). Sblocca il Carro Tesla, l'Evocatempeste e l'Ornitottero.
+
+> Breastplates, morions and cuirasses: unlocks the ARMOUR refit for Musketeers (they become Guardsmen: +1 armour, +20 health; 12 gold + 4 powder a man) and Horsemen (they become Cuirassiers: +1 armour, +30 health, a little slower; 30 gold). The Barracks can then train both armoured.
+it Pettorali, morioni e corazze: sblocca il riequipaggiamento ARMATURA per i Moschettieri (diventano Guardie: +1 armatura, +20 salute; 12 oro + 4 polvere a testa) e i Cavalieri (diventano Corazzieri: +1 armatura, +30 salute, un po' più lenti; 30 oro). La Caserma può poi addestrare entrambi già corazzati.
+
+> Matchlock
+it Acciarino a miccia
+
+> Better matchlocks: unlocks the refit (reload 10% faster, powder burns faster), 8 gold a man. New Musketeers come out with it.
+it Acciarini a miccia migliori: sblocca il riequipaggiamento (ricarica 10% più veloce, la polvere brucia più in fretta), 8 oro a testa. I nuovi Moschettieri escono già con esso.
+
+> Flintlock
+it Acciarino a pietra focaia
+
+> Flintlocks: unlocks the refit (reload 20% faster than at the start), 12 gold a man. New Musketeers come out with it.
+it Acciarini a pietra focaia: sblocca il riequipaggiamento (ricarica 20% più veloce che all'inizio), 12 oro a testa. I nuovi Moschettieri escono già con esso.
+
+> Caplock
+it Acciarino a percussione
+
+> Percussion caps: unlocks the refit (reload 30% faster than at the start), 16 gold a man. New Musketeers come out with it.
+it Capsule a percussione: sblocca il riequipaggiamento (ricarica 30% più veloce che all'inizio), 16 oro a testa. I nuovi Moschettieri escono già con esso.
+
+> A socket bayonet that leaves the muzzle free: unlocks the refit (bayonet +6 damage, thrusts 15% faster), 3 gold a man. New Musketeers come out with it.
+it Una baionetta a ghiera che lascia libera la bocca della canna: sblocca il riequipaggiamento (baionetta +6 danni, affondi 15% più rapidi), 3 oro a testa. I nuovi Moschettieri escono già con essa.
+
+> A bigger shot pouch: unlocks the refit (he carries 20 shots instead of 10), 5 gold a man. Every musket soldier: Musketeers, Guardsmen and Dragoons. Recruits don't come with it.
+it Una giberna più grande: sblocca il riequipaggiamento (porta 20 colpi invece di 10), 5 oro a testa. Per ogni soldato con moschetto: Moschettieri, Guardie e Dragoni. Le reclute non escono con essa.
+
+> Prepared Charges
+it Cariche preparate
+
+> CHARGES
+it CARICHE
+
+> Powder in ready-made bags: every Field Cannon and Mortar reloads 20% faster.
+it Polvere in sacchetti già pronti: ogni Cannone da campagna e Mortaio ricarica il 20% più in fretta.
+
+> Gunner's Quadrant
+it Quadrante del cannoniere
+
+> QUADRANT
+it QUADRANTE
+
+> Laying the guns by the quadrant: every Field Cannon and Mortar reaches 1 tile further.
+it Puntare i pezzi con il quadrante: ogni Cannone da campagna e Mortaio arriva 1 casella più lontano.
+
+> Cavalry Charge
+it Carica di cavalleria
+
+> CHARGE
+it CARICA
+
+> The Crown
+it La Corona
+
+> Musketeers, cannons and mortars, and horses for them. Farms ripen into big harvests; Horse Breeders sell the horses that cavalry and guns need; Powder Mills grind each Town Hall's saltpetre into powder for muskets and cannons. Slow and strong when dug in.
+it Moschettieri, cannoni e mortai, e i cavalli per loro. Le Fattorie maturano in grandi raccolti; gli Allevamenti vendono i cavalli che servono a cavalleria e cannoni; i Polverifici macinano il salnitro di ogni Municipio in polvere per moschetti e cannoni. Lenta e forte quando è trincerata.
+
+> The Brood
+it La Covata
+
+> A swarm of cheap lizards. Grubs haul food from pits to the Burrow: the longer the haul, the richer the food, and each Burrow's ground runs out in time. Upgrade it to a Warren, then a Broodmound, for more eggs. Spoils come from the fallen and from offerings at the Brood Pen. Supply cap 200.
+it Uno sciame di lucertole economiche. Le larve trasportano il cibo dalle fosse alla Tana: più lungo il tragitto, più ricco il cibo, e il terreno di ogni Tana col tempo si esaurisce. Potenziala in Cunicolo, poi in Grande Tumulo, per avere più uova. Le spoglie vengono dai caduti e dalle offerte al Recinto della Covata. Limite di rifornimenti 200.
+
+> The Clockwork
+it Il Meccanismo
+
+> Constructs that run on wind and batteries. The Clocktower and Boilers fill batteries; Winders carry them to Ore Crushers (a battery fades on the road), and the batteries left waiting are your Energy. Each Clocktower's ore and coal run out in time. Supply cap 200.
+it Costrutti che vanno a carica e a batterie. La Torre dell'Orologio e le Caldaie riempiono batterie; i Caricatori le portano ai Frantoi (una batteria si scarica per strada), e le batterie rimaste in attesa sono la tua Energia. Il minerale e il carbone di ogni Torre dell'Orologio col tempo si esauriscono. Limite di rifornimenti 200.
+
+> Warren
+it Cunicolo
+
+> WARREN
+it CUNICOLO
+
+> Upgrade to Warren: up to 10 eggs, more health (2000). The hall keeps laying eggs and hatching meanwhile.
+it Potenzia in Cunicolo: fino a 10 uova, più salute (2000). Nel frattempo la sede continua a deporre uova e a farle schiudere.
+
+> Broodmound
+it Grande Tumulo
+
+> BROODMOUND
+it GRANDE TUMULO
+
+> Upgrade to Broodmound: up to 15 eggs, more health (2600) and armour 2. The hall keeps laying eggs and hatching meanwhile.
+it Potenzia in Grande Tumulo: fino a 15 uova, più salute (2600) e armatura 2. Nel frattempo la sede continua a deporre uova e a farle schiudere.
+
+> Guardsman
+it Guardia
+
+> Armoured line infantry: a Musketeer in morion and breastplate (+1 armour, +20 health). Fires at range and stabs with the bayonet up close.
+it Fanteria di linea corazzata: un Moschettiere con morione e pettorale (+1 armatura, +20 salute). Spara a distanza e colpisce con la baionetta da vicino.
+
+> Cuirassier
+it Corazziere
+
+> Fast armoured horseman with a pistol and a sabre: a Horseman in helmet and cuirass (+1 armour, +30 health, a little slower). Bayonets hurt him.
+it Cavaliere corazzato veloce con pistola e sciabola: un Cavaliere con elmo e corazza (+1 armatura, +30 salute, un po' più lento). Le baionette lo feriscono.
+
+> Armoured Dragoon
+it Dragone corazzato
+
+> A Guardsman on a horse: rides fast, dismounts to fire as a Guardsman and remounts to move on.
+it Una Guardia a cavallo: va veloce, smonta per sparare come una Guardia e rimonta per ripartire.
+
+> Armoured Officer
+it Ufficiale corazzato
+
+> A Cuirassier on foot: pistol and sabre, in his cuirass; he reloads the pistol by himself on foot. MOUNT a horse and he rides as a Cuirassier.
+it Un Corazziere a piedi: pistola e sciabola, con la sua corazza; a piedi ricarica la pistola da solo. Monta a CAVALLO e diventa un Corazziere.
+
+> Works Farms and Powder Mills, builds and repairs. Weak in a fight.
+it Lavora nelle Fattorie e nei Polverifici, costruisce e ripara. Debole in combattimento.
+
+> Light line infantry: 10 shots (1 powder each, paid when he comes out: no powder, bayonet only), a long reload, the bayonet up close. Hits flyers. Refills near a Mill, Barracks, Hall or Wagon. MOUNT a horse: a Dragoon.
+it Fanteria di linea leggera: 10 colpi (1 di polvere ciascuno, pagati all'uscita: senza polvere, solo baionetta), ricarica lenta, baionetta da vicino. Colpisce i volanti. Si rifornisce vicino a Polverificio, Caserma, Municipio o Carro. Monta a CAVALLO: un Dragone.
+
+> Each man takes up to 3 of your free horses nearby by the reins; they follow at his side. (Right-click a horse with Labourers: they lead it.)
+it Ogni uomo prende per le redini fino a 3 dei tuoi cavalli liberi vicini; lo seguono al fianco. (Clic destro su un cavallo con dei Manovali: lo guidano.)
+
+> Let go of the reins: the horses stay where they stand and graze. Unattended, an enemy man can steal them.
+it Lascia le redini: i cavalli restano dove sono e pascolano. Incustoditi, un nemico può rubarli.
+
+> Each man walks to the nearest free horse and gets on (1.5 s): Labourer to Messenger, Musketeer to Dragoon, Guardsman to Armoured Dragoon, Missionary to Mounted Missionary, Officer to Horseman (his pistol as it is). (Right-click a horse with soldiers: they mount it.)
+it Ogni uomo va al cavallo libero più vicino e monta (1,5 s): Manovale in Messaggero, Moschettiere in Dragone, Guardia in Dragone corazzato, Missionario in Missionario a cavallo, Ufficiale in Cavaliere (con la pistola com'è). (Clic destro su un cavallo con dei soldati: lo montano.)
+
+> Get off (1 s): the horse stands beside him, unled. He can lead it or remount it; left alone, it can be stolen.
+it Scendi (1 s): il cavallo resta accanto a lui, non guidato. Può guidarlo o rimontarlo; lasciato solo, può essere rubato.
+
+> Your nearest free horse walks over and is hitched: one more each time, up to 4 in a team, each beyond the first +12% speed. (Or right-click the gun with a horse selected or led.)
+it Il tuo cavallo libero più vicino arriva e viene attaccato: uno in più ogni volta, fino a 4 in una pariglia, ognuno oltre il primo +12% di velocità. (Oppure clic destro sul cannone con un cavallo selezionato o guidato.)
+
+> Armoured line infantry (+1 armour, +20 health): a Musketeer in morion and breastplate. Needs Armour.
+it Fanteria di linea corazzata (+1 armatura, +20 salute): un Moschettiere con morione e pettorale. Richiede l'Armatura.
+
+> Long-range artillery (it needs a horse: one click finds or buys it). HARNESS up to 4 horses: +12% speed each. UNLIMBER to fire: round shot ploughs through lines, canister shreds light units and flyers. Needs spotters.
+it Artiglieria a lunga gittata (richiede un cavallo: un clic lo trova o lo compra). ATTACCA fino a 4 cavalli: +12% di velocità ciascuno. SGANCIA per sparare: la palla piena sfonda le linee, la mitraglia fa a pezzi unità leggere e volanti. Ha bisogno di vedette.
+
+> Siege mortar: DEPLOY, then it lobs shells over walls 5 to 11 tiles away. The splash hurts friends too. Can't hit flyers.
+it Mortaio da assedio: SCHIERALO, poi lancia granate oltre le mura da 5 a 11 caselle. L'esplosione ferisce anche gli alleati. Non colpisce i volanti.
+
+> Carries 120 shots of powder for the soldiers near it. No weapon, and it blows up when destroyed.
+it Porta 120 colpi di polvere per i soldati vicini. Nessun'arma, ed esplode quando viene distrutto.
+
+> Fast armoured horseman (+1 armour, +30 health): a Horseman in helmet and cuirass, pistol and sabre. Needs Armour; his horse comes with him (one click). Bayonets hurt him.
+it Cavaliere corazzato veloce (+1 armatura, +30 salute): un Cavaliere con elmo e corazza, pistola e sciabola. Richiede l'Armatura; il suo cavallo arriva con lui (un clic). Le baionette lo feriscono.
+
+> Bought at a Horse Breeder (40 gold, 15 s). LEAD it, MOUNT it, harness it to a gun or wagon, or bring it to a Barracks or Foundry: cavalry and guns need one each. Left alone near an enemy man, it's stolen.
+it Si compra a un Allevamento (40 oro, 15 s). GUIDALO, MONTALO, attaccalo a un cannone o a un carro, o portalo a una Caserma o Fonderia: cavalleria e cannoni ne richiedono uno ciascuno. Lasciato solo vicino a un nemico, viene rubato.
+
+> A Labourer on a horse: very fast, unarmed, sees far. A scout. He can lead horses too.
+it Un Manovale a cavallo: velocissimo, disarmato, vede lontano. Un esploratore. Sa anche condurre cavalli.
+
+> A Missionary on a horse: fast and unarmed. Gets off to bandage (and back on after) and to raise the fallen.
+it Un Missionario a cavallo: veloce e disarmato. Smonta per bendare (e poi rimonta) e per rialzare i caduti.
+
+> A Musketeer on a horse: rides fast, dismounts to fire (0.8 s), remounts to move. His reload waits while he rides. Needs a Horse Breeder; powder buys his 10 shots; one click trains him and his horse (40 more without a spare).
+it Un Moschettiere a cavallo: cavalca veloce, smonta per sparare (0.8 s), rimonta per muoversi. Ricarica solo quando non cavalca. Serve un Allevamento; la polvere compra i suoi 10 colpi; un clic addestra lui e il suo cavallo (40 in più senza un cavallo di riserva).
+
+> A Guardsman on a horse: rides fast, dismounts to fire, remounts to move. Needs Armour; his horse comes with him (one click).
+it Una Guardia a cavallo: cavalca veloce, smonta per sparare, rimonta per muoversi. Serve l'Armatura; il cavallo arriva con lui (un clic).
+
+> Officer: a Horseman on foot. One pistol shot (30 damage, 110 reach), then the sabre; he reloads the pistol by himself on foot (4 s, a charge of powder). Powder buys his pistol (5); no Horse Breeder needed. MOUNT a horse: a Horseman.
+it Ufficiale: un Cavaliere a piedi. Un colpo di pistola (30 danni, gittata 110), poi la sciabola; ricarica la pistola da solo a piedi (4 s, una carica di polvere). La polvere compra la sua pistola (5); non serve l'Allevamento. Sali a cavallo: un Cavaliere.
+
+> Armoured Officer: a Cuirassier on foot, pistol and sabre, in his cuirass; reloads on foot. Needs Armour. MOUNT a horse: a Cuirassier.
+it Ufficiale corazzato: un Corazziere a piedi, pistola e sciabola, con la sua corazza; ricarica a piedi. Serve l'Armatura. Sali a cavallo: un Corazziere.
+
+> Carries 4 Musketeers or Labourers anywhere, over cliffs too. Musketeers aboard shoot 35% further. Slow and fragile.
+it Trasporta 4 Moschettieri o Manovali ovunque, anche oltre i dirupi. I Moschettieri a bordo sparano il 35% più lontano. Lento e fragile.
+
+> Bandages the wounded and raises fallen Crown soldiers. Can't be hurt away from enemy buildings. One per Church.
+it Benda i feriti e rialza i soldati caduti della Corona. Non può essere ferito lontano dagli edifici nemici. Uno per Chiesa.
+
+> Hauls food from Feeding Pits to a Burrow (longer hauls pay more) and turns into buildings.
+it Porta il cibo dalle Fosse di Nutrimento a una Tana (i tragitti lunghi rendono di più) e si trasforma in edifici.
+
+> Spits acid that burns and strips armour. Two hatch from each egg.
+it Sputa acido che brucia e toglie armatura. Ne nascono due da ogni uovo.
+
+> Huge horned tank: charges in, knocks enemies back and batters down walls and gates.
+it Enorme carro armato cornuto: carica, respinge i nemici e abbatte mura e porte.
+
+> ROOT her to lob splashing spit blobs and spread swamp; MIASMA heals the Brood. Can't attack while walking.
+it RADICALA per lanciare grumi di sputo ad area e spargere palude; MIASMA cura la Covata. Non attacca mentre cammina.
+
+> Floating acid sac: spits from afar until its gas runs out. On HOLD GAS it drifts in to burst as a huge acid bomb.
+it Sacca d'acido volante: sputa da lontano finché ha gas. Con TRATTIENI GAS si avvicina per scoppiare come un'enorme bomba d'acido.
+
+> Flying, it hunts flyers with spines. LAND it to bite ground units (then anything can hit it). Retired: no longer laid.
+it In volo caccia i volanti con le spine. FALLO ATTERRARE per mordere le unità di terra (allora chiunque può colpirlo). Ritirato: non viene più deposto.
+
+> Swamp caster. FOG makes shots miss half the time; TONGUE drags an enemy to its feet; MIASMA heals the Brood in its cloud. Weak in a fight.
+it Lanciatore della palude. NEBBIA fa mancare metà dei colpi; LINGUA trascina un nemico ai suoi piedi; MIASMA cura la Covata nella sua nube. Debole in combattimento.
+
+> Trains Labourers. Allows 2 Farms and 1 Powder Mill nearby; its soil and saltpetre run out in time.
+it Addestra Manovali. Permette 2 Fattorie e 1 Polverificio vicini; il suo suolo e il suo salnitro col tempo si esauriscono.
+
+> Houses 8 more supply. The first one unlocks the Barracks and the palisade.
+it Dà 8 rifornimenti in più. Il primo sblocca la Caserma e la palizzata.
+
+> Palisade: blocks the way. Lay it in a line: pick the start, then the end. Needs a Cottage.
+it Palizzata: blocca il passaggio. Posala in linea: scegli l'inizio, poi la fine. Serve un Casolare.
+
+> A palisade piece that opens for your side only. Lay it onto your own palisade to swap a piece. Needs a Cottage.
+it Un tratto di palizzata che si apre solo per la tua parte. Posala sulla tua palizzata per sostituirne un tratto. Serve un Casolare.
+
+> Trains Musketeers and Officers, Horsemen and Dragoons (need a Horse Breeder), and with Armour the armoured ones. Powder buys their shots as they come out (ARM WITH POWDER). Refits soldiers. Needs a Cottage. Two openings: Powder Mill first for armed Musketeers, or Horse Breeder first for a Horseman rush.
+it Addestra Moschettieri e Ufficiali, Cavalieri e Dragoni (serve un Allevamento) e, con l'Armatura, quelli corazzati. La polvere compra i loro colpi quando escono (ARMA CON POLVERE). Riequipaggia i soldati. Serve un Casolare. Due aperture: prima il Polverificio per Moschettieri armati, o prima l'Allevamento per un rush di Cavalieri.
+
+> Casts cannons and mortars, rigs balloons, builds powder wagons (each needs a horse: one standing here, else a Town Hall hauler leads one over from the Horse Breeder, or with none free a gun crewman comes out and leads it over; a horse never walks over alone).
+it Fonde cannoni e mortai, allestisce palloni, costruisce carri della polvere (ognuno vuole un cavallo: uno fermo qui, altrimenti un conducente del Municipio ne porta uno dall'Allevamento, o se nessuno è libero esce un artigliere a prenderlo; un cavallo non va mai da solo).
+
+> Ripens into a 380-gold harvest about every 40 s with a full crew (up to 8 Labourers).
+it Matura in un raccolto da 380 oro circa ogni 40 s con la squadra al completo (fino a 8 Manovali).
+
+> Up to 6 Labourers grind the Hall's saltpetre into powder (you start with none). Unlocks Musketeers. Soldiers and wagons nearby refill here.
+it Fino a 6 Manovali macinano il salnitro del Municipio in polvere (all'inizio non ne hai). Sblocca i Moschettieri. Soldati e carri vicini si riforniscono qui.
+
+> Sends out one Missionary.
+it Invia un Missionario.
+
+> Lays eggs (up to 5): every Brood unit hatches here. The first Burrow is the capital: the only one grubs unload at. Allows 1 Brood Pen each. Upgrades to a Warren (10 eggs), then a Broodmound (15).
+it Depone uova (fino a 5): ogni unità della Covata nasce qui. La prima Tana è la capitale: l'unica dove le larve scaricano. Permette 1 Recinto della Covata ciascuna. Si evolve in Cunicolo (10 uova), poi in Tumulo Madre (15).
+
+> 12 more supply. Spreads swamp far around it (10 tiles; plant it forward, on swamp joined to a Burrow's); if it falls, the swamp only it held shrinks back. Each makes Burrows lay eggs 10% faster (up to 3).
+it 12 rifornimenti in più. Spande palude tutt'intorno (10 caselle; piantalo avanti, su palude unita a quella di una Tana); se cade, la palude tenuta solo da lui si ritira. Ognuno fa deporre le Tane il 10% più in fretta (fino a 3).
+
+> Lets your Burrows hatch Brutes, Spore Mothers and Mist Toads; a Warren can grow into a Broodmound.
+it Permette alle tue Tane di schiudere Bruti, Madri delle Spore e Rospi della Nebbia; un Cunicolo può crescere in Tumulo Madre.
+
+> Up to 6 grubs haul food from here to the Burrow. Farther from the Burrow pays more (best 18 to 22 tiles). Its own ground (3,000 biomass) lies in a 5-tile circle round it; your pits' circles may not overlap.
+it Fino a 6 larve portano il cibo da qui alla Tana. Più lontano dalla Tana rende di più (meglio da 18 a 22 caselle). Il suo terreno (3,000 di biomassa) sta in un cerchio di 5 caselle intorno; i cerchi delle tue fosse non possono sovrapporsi.
+
+> SACRIFICE Brood creatures here for spoils (35% of their biomass cost).
+it SACRIFICA qui le creature della Covata per avere spoglie (35% del loro costo in biomassa).
+
+> Lets your Burrows hatch Skywings and Bloaters.
+it Permette alle tue Tane di schiudere Alacielo e Gonfiori.
+
+> Unlocks the ARMOUR refit (Guardsman: +1 armour, +20 health; Cuirassier: +1 armour, +30 health) and the armoured recruits.
+it Sblocca il riequipaggiamento ARMATURA (Guardia: +1 armatura, +20 salute; Corazziere: +1 armatura, +30 salute) e le reclute corazzate.
+
+> Unlocks the Matchlock refit: reload 10% faster. New Musketeers come out with it.
+it Sblocca l'Acciarino a miccia: ricarica il 10% più veloce. I nuovi Moschettieri escono già con esso.
+
+> Unlocks the Flintlock refit: reload 20% faster than at the start.
+it Sblocca l'Acciarino a pietra focaia: ricarica il 20% più veloce che all'inizio.
+
+> Unlocks the Caplock refit: reload 30% faster than at the start.
+it Sblocca l'Acciarino a percussione: ricarica il 30% più veloce che all'inizio.
+
+> Unlocks the Socket Bayonet refit: bayonet +6 damage, thrusts 15% faster. New Musketeers come out with it.
+it Sblocca la Baionetta a ghiera: baionetta +6 danni, affondi il 15% più veloci. I nuovi Moschettieri escono già con essa.
+
+> Unlocks the Shot Pouch refit: a musket soldier carries 20 shots instead of 10. Recruits don't come with it.
+it Sblocca la Giberna: un soldato col moschetto porta 20 colpi invece di 10. Le reclute non escono con essa.
+
+> Every Field Cannon and Mortar reloads 20% faster.
+it Ogni Cannone da campagna e Mortaio ricarica il 20% più veloce.
+
+> Every Field Cannon and Mortar reaches 1 tile further.
+it Ogni Cannone da campagna e Mortaio arriva 1 casella più lontano.
+
+> Shot, shell and black powder
+it Palla, granata e polvere nera
+
+> Swarm, swamp and hunger
+it Sciame, palude e fame
+
+> Gears, steam and lightning
+it Ingranaggi, vapore e fulmini
+
+> A broad river cuts the moor corner to corner; three fords.
+it Un largo fiume taglia la brughiera da un angolo all'altro; tre guadi.
+
+> Small and quick: a hill in the middle with a ramp from each side.
+it Piccola e rapida: una collina al centro con una rampa da ogni lato.
+
+> Walls of pine with gaps: a maze of lanes, easy to ambush.
+it Muri di pini con varchi: un labirinto di viottoli, facile per le imboscate.
+
+> A tall canyon: cliff walls leave narrow passes across the middle.
+it Un alto canyon: le pareti di roccia lasciano passaggi stretti al centro.
+
+> Four islands joined by coral shallows; the far two hold expansions.
+it Quattro isole unite da secche di corallo; le due lontane hanno espansioni.
+
+> A dark wood of glowing caps; ruins and still pools in the middle.
+it Un bosco scuro di funghi luminosi; rovine e pozze immobili al centro.
+
+> A frozen mere across the middle: three ice fords.
+it Un lago ghiacciato attraversa il centro: tre guadi di ghiaccio.
+
+> Tiny and hot: a lava flow with three basalt crossings.
+it Piccolissima e rovente: una colata di lava con tre attraversamenti di basalto.
+
+> A wide fen: a reedy channel, pools and plenty of room to expand.
+it Un'ampia palude di canne: un canale, pozze e tanto spazio per espandersi.
+
+> A long valley in autumn: a stream, two lookout hills, many bases.
+it Una lunga valle d'autunno: un ruscello, due colli di vedetta, molte basi.
+
+> Old kingdoms on a moor: allies side by side, a crowned hill between.
+it Antichi regni su una brughiera: alleati fianco a fianco, una collina coronata in mezzo.
+
+> Thick jungle and a winding river with five fords.
+it Giungla fitta e un fiume tortuoso con cinque guadi.
+
+> A coast broken into islands; shallows link them.
+it Una costa spezzata in isole; le secche le collegano.
+
+> Two lava flows make three lanes around a black mesa.
+it Due colate di lava formano tre corsie intorno a un altopiano nero.
+
+> A mountain wall down the middle: three passes, one of them narrow.
+it Una muraglia di montagne nel mezzo: tre passi, uno stretto.
+
+> Farmland and hedgerows, villages and a hill in the middle.
+it Campi e siepi, villaggi e una collina al centro.
+
+> Three abreast against three: walls of pine and a river with five fords.
+it Tre contro tre fianco a fianco: muri di pini e un fiume con cinque guadi.
+
+> Gigantic: two realms of four, a great river and a burnt heartland.
+it Gigantesca: due regni da quattro, un grande fiume e un cuore bruciato.

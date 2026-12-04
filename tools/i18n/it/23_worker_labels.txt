@@ -1,0 +1,115 @@
+# Italian for tools/i18n/23_worker_labels.txt (see docs/more_languages.md)
+
+> HAULERS
+it CONDUCENTI
+
+> FARMERS
+it CONTADINI
+
+> POWDER MAKERS
+it POLVERISTI
+
+> Farmers
+it Contadini
+
+> Powder makers
+it Polveristi
+
+> Drive
+it Spinta
+
+> Efficiency
+it Efficienza
+
+> Haulers: %d assigned, %d needed
+it Conducenti: %d assegnati, %d necessari
+
+> %d of %d at work
+it %d di %d al lavoro
+
+> soil left %d%%
+it suolo rimasto %d%%
+
+> saltpetre left %d%%
+it salnitro rimasto %d%%
+
+> ground left %d%%
+it terreno rimasto %d%%
+
+> %d tiles from the capital
+it %d caselle dalla capitale
+
+> %d tiles from the Mother
+it %d caselle dalla Madre
+
+> %d food left
+it %d cibo rimasto
+
+> %d food in it, %d in its ground
+it %d cibo dentro, %d nel suo terreno
+
+> %d of %d free  ·  this base can use %d (up to %d)
+it %d di %d liberi  ·  questa base ne può usare %d (fino a %d)
+
+> Nothing to haul yet: build a Horse Breeder, or put a Powder Wagon on SUPPLY.
+it Ancora niente da trasportare: costruisci un Allevamento, o metti un Carro della polvere su RIFORNIMENTO.
+
+> More haulers than needed: the spare Labourers could be farming.
+it Più conducenti del necessario: i Manovali in più potrebbero lavorare nei campi.
+
+> Labourers working the Farm. With all %d it ripens a %d-gold harvest every %d s; with nobody it grows at %d%% of that speed, and each farmer adds the same share: about %d gold a minute each. Harvests draw on the Town Hall's soil: once it is spent the Farm pays nothing.
+it Manovali che lavorano la Fattoria. Con tutti e %d matura un raccolto da %d oro ogni %d s; senza nessuno cresce al %d%% di quella velocità, e ogni contadino aggiunge la stessa quota: circa %d oro al minuto ciascuno. I raccolti attingono al suolo del Municipio: una volta esaurito, la Fattoria non rende nulla.
+
+> Labourers grinding the Town Hall's saltpetre into black powder, about %d powder a minute each (%d with all %d). Powder buys Musketeers and Powder Wagons and refills your soldiers' shots. Once the saltpetre is spent the Mill grinds nothing.
+it Manovali che macinano il salnitro del Municipio in polvere nera, circa %d polvere al minuto ciascuno (%d con tutti e %d). La polvere compra Moschettieri e Carri della polvere e ricarica i colpi dei tuoi soldati. Esaurito il salnitro, il Polverificio non macina più nulla.
+
+> Grubs carry food from this pit's ground to the Burrow. A trip from here pays about %d food, about %d a minute for each grub: the farther the pit, the more a trip pays (best about %d to %d tiles out). It takes %d grubs, one more for every %d tiles beyond %d, up to %d.
+it Le Larve portano il cibo dal terreno di questa fossa alla Tana. Un viaggio da qui rende circa %d cibo, circa %d al minuto per ogni Larva: più lontana la fossa, più rende un viaggio (al meglio circa da %d a %d caselle). Servono %d Larve, una in più ogni %d caselle oltre %d, fino a %d.
+
+> Food spilled on the ground by an uprooted Rootmaw (or a hauling one killed). Up to %d grubs carry it to the Brood Mother; a trip from here pays about %d food. It rots slowly.
+it Cibo sparso a terra da una Fauceradice sradicata (o uccisa mentre trasportava). Fino a %d Larve lo portano alla Madre della Covata; un viaggio da qui rende circa %d cibo. Marcisce lentamente.
+
+> Grubs carry the food this Rootmaw draws from its ground to the Brood Mother. A trip from here pays about %d food, about %d a minute for each grub: the farther from her, the more a trip pays. It takes %d grubs, one more for every %d tiles beyond %d from her, up to %d.
+it Le Larve portano alla Madre della Covata il cibo che questa Fauceradice trae dal suo terreno. Un viaggio da qui rende circa %d cibo, circa %d al minuto per ogni Larva: più è lontana da lei, più rende un viaggio. Servono %d Larve, una in più ogni %d caselle oltre %d da lei, fino a %d.
+
+> The % is how hard it works now: its Winders' share x its DRIVE (100% when its ring meshes with the Clocktower's or a Mainspring's, 90, 80, 70% for each ring farther out; 0 unlinked)
+it La % indica quanto lavora ora: la quota dei suoi Caricatori x la sua SPINTA (100% quando il suo anello si ingrana con quello della Torre dell'Orologio o di una Molla Motrice, 90, 80, 70% per ogni anello più lontano; 0 se scollegato)
+
+> x the brass (a quarter once it is spent).
+it x l'ottone (un quarto una volta esaurito).
+
+> Winders winding the Cog Press: it presses cogs from the Clocktower's brass, %.1f a second with all %d; alone it makes %d%% of that and each Winder adds the same share, about %.2f a second.
+it Caricatori che caricano la Pressa: produce ingranaggi dall'ottone della Torre dell'Orologio, %.1f al secondo con tutti e %d; da sola ne fa il %d%% e ogni Caricatore aggiunge la stessa quota, circa %.2f al secondo.
+
+> Winders cranking the Mainspring: it winds Tension, %.1f a second with all %d; alone it makes %d%% of that and each Winder adds the same share, about %.2f a second. Winding stops when you hold what your Mainsprings store.
+it Caricatori che girano la Molla Motrice: carica Tensione, %.1f al secondo con tutti e %d; da sola ne fa il %d%% e ogni Caricatore aggiunge la stessa quota, circa %.2f al secondo. La carica si ferma quando hai quanto le tue Molle Motrici possono contenere.
+
+> How fast it works now: 100% when its gear ring meshes with the Clocktower's or a Mainspring's, 90%, 80%, 70% for each ring farther out, 0 when it is not linked to the gear field.
+it Quanto lavora ora: 100% quando il suo anello di ingranaggi si ingrana con quello della Torre dell'Orologio o di una Molla Motrice, 90%, 80%, 70% per ogni anello più lontano, 0 quando non è collegato al campo di ingranaggi.
+
+> How hard it works now: the share of its crew at work x what is left of the reserve it draws on.
+it Quanto lavora ora: la quota della sua squadra al lavoro x ciò che resta della riserva a cui attinge.
+
+> Winders carry the batteries it fills to an Ore Crusher, where the charge becomes ore: the farther a battery travels, the more it holds.
+it I Caricatori portano le batterie che riempie a un Frantoio di minerale, dove la carica diventa minerale: più lontano viaggia una batteria, più contiene.
+
+> %d for the Horse Breeder(s)
+it %d per l'Allevamento (o gli Allevamenti)
+
+> %d for powder: %d wagon(s) about %d tiles from a Powder Mill, using about 1 keg every %s s
+it %d per la polvere: %d carri a circa %d caselle da un Polverificio, che usano circa 1 barile ogni %s s
+
+> Needed %d: %s.
+it Necessari %d: %s.
+
+> The base could use more than %d: build another Town Hall nearer the fighting.
+it La base potrebbe usarne più di %d: costruisci un altro Municipio più vicino ai combattimenti.
+
+> Haulers are Labourers you right-click onto the Town Hall. They lead new horses from the Horse Breeder to the Barracks or Foundry, bring spare horses to guns and wagons short of a team, and carry powder kegs from a Powder Mill to Powder Wagons on SUPPLY. The base can use 1 for each Horse Breeder, and for each wagon on SUPPLY that is being drawn from as many as keep its kegs coming: the kegs it uses a second x the walk from the Mill and back (at least 1). A hauler who finds the wagon full waits by it, following it with his keg, and hands it over when there is room. Up to %d in all.
+it I conducenti sono Manovali che mandi sul Municipio con il clic destro. Portano i cavalli nuovi dall'Allevamento alla Caserma o alla Fonderia, portano cavalli di scorta ai cannoni e ai carri a cui manca la pariglia, e trasportano i barili di polvere da un Polverificio ai Carri della polvere su RIFORNIMENTO. La base può usarne 1 per ogni Allevamento e, per ogni carro su RIFORNIMENTO da cui si attinge, quanti bastano a fargli arrivare i barili: i barili che usa al secondo x il tragitto dal Polverificio e ritorno (almeno 1). Un conducente che trova il carro pieno aspetta accanto, lo segue con il suo barile e lo consegna quando c'è posto. Fino a %d in tutto.
+
+> Hauler: waiting by the wagon for room (keg in hand; it blows up if he's killed!)
+it Conducente: aspetta accanto al carro che ci sia posto (barile in mano; esplode se viene ucciso!)
+
+> Hauler: picking up a dropped powder keg.
+it Conducente: raccoglie un barile di polvere caduto.

@@ -1,0 +1,19 @@
+# Italian for tools/i18n/52_crown_siege.txt (see docs/more_languages.md)
+
+> Siege push
+it Avanzata d'assedio
+
+> How this computer player plays. Air rush and Extreme rush are Brood only, Springer timing is Clockwork only, Siege push is Crown only (others play Balanced).
+it Come gioca questo giocatore computer. Rush aereo e Rush estremo sono solo per la Covata, Tempismo Saltatori solo per il Meccanismo, Avanzata d'assedio solo per la Corona (gli altri giocano Equilibrato).
+
+> %s's siege push goes out: %s supply, %s guns behind a line of Musketeers.
+it L'avanzata d'assedio di %s parte: %s di rifornimenti, %s cannoni dietro una linea di Moschettieri.
+
+> %s's line stands and its guns unlimber behind it, against the enemy's %s.
+it La linea di %s si ferma e i cannoni vengono sganciati dietro di essa, contro: %s del nemico.
+
+> %s's siege push falls back: the guns limber and go home first.
+it L'avanzata d'assedio di %s ripiega: prima i cannoni si agganciano e tornano a casa.
+
+> %s holds its siege push back: the enemy army it knows is bigger.
+it %s trattiene la sua avanzata d'assedio: l'esercito nemico che conosce è più grande.

@@ -1,0 +1,76 @@
+# Italian for tools/i18n/32_egg_tooltips.txt (see docs/more_languages.md)
+
+> The Brood Mother's eggs
+it Le uova della Madre della Covata
+
+> %d eggs of %d
+it %d uova su %d
+
+> next egg in %s
+it prossimo uovo tra %s
+
+> clutch full in %s
+it nidiata piena tra %s
+
+> Laying x%.2f: %.1f eggs a minute, one every %.1f s.
+it Deposizione x%.2f: %.1f uova al minuto, uno ogni %.1f s.
+
+> The numbers over her: eggs she holds / her clutch's size, then the time to her next egg (tenths of a second under 10 s) and the time until her clutch is full, at her laying now.
+it I numeri sopra di lei: uova che contiene / dimensione della nidiata, poi il tempo al prossimo uovo (in decimi di secondo sotto i 10 s) e il tempo finché la nidiata è piena, al ritmo di deposizione attuale.
+
+> stage %d: %d
+it stadio %d: %d
+
+> Her clutch holds %d at stage %d; GROW raises it (%s).
+it La sua nidiata ne contiene %d allo stadio %d; CRESCI la aumenta (%s).
+
+> At stage 1 with no lever she lays one egg every %d s. Four levers make it faster:
+it Allo stadio 1 senza leve depone un uovo ogni %d s. Quattro leve la rendono più rapida:
+
+> Her stage %d: x%.1f.
+it Il suo stadio %d: x%.1f.
+
+> Sires near her (within %d tiles), their pheromones: %s: +%d%%.
+it Sire vicino a lei (entro %d caselle), i loro feromoni: %s: +%d%%.
+
+> Sires near her: none (each Sire within %d tiles: +%d%%).
+it Sire vicino a lei: nessuno (ogni Sire entro %d caselle: +%d%%).
+
+> Mound Turtles on new ground (%d tiles or more from her and from each other): %d of %d: +%d%%.
+it Tartarughe Tumulo su terreno nuovo (a %d caselle o più da lei e l'una dall'altra): %d su %d: +%d%%.
+
+> %d rooted nearer count for nothing.
+it %d radicate più vicino non contano.
+
+> Her veterancy %d of %d (1 for each harvest a grub brings her): +%d%%.
+it La sua esperienza %d su %d (1 per ogni raccolta che una larva le porta): +%d%%.
+
+> In all: x%.1f x (1 + %.2f) = x%.2f.
+it In tutto: x%.1f x (1 + %.2f) = x%.2f.
+
+> NOW: she is growing, and lays at half speed until she is done.
+it ORA: sta crescendo e depone a metà velocità finché non ha finito.
+
+> NOW: her clutch is full: she lays again when an egg is used.
+it ORA: la sua nidiata è piena: depone di nuovo quando un uovo viene usato.
+
+> NOW: the %s is researching: he fathers no eggs of his line meanwhile (her laying goes on).
+it ORA: il %s fa ricerca: nel frattempo non feconda uova della sua linea (la deposizione continua).
+
+> Laying stops while she grows and while her clutch is full. A Sire who researches fathers no eggs of his line meanwhile; she keeps laying while she researches.
+it La deposizione si ferma mentre cresce e mentre la nidiata è piena. Un Sire che fa ricerca nel frattempo non feconda uova della sua linea; lei continua a deporre mentre fa ricerca.
+
+> Grubs bringing her food
+it Larve che le portano cibo
+
+> %d grubs at work on %d Rootmaws and food piles, %d carrying food now
+it %d larve al lavoro su %d Fauceradici e mucchi di cibo, %d che portano cibo ora
+
+> %d food stored
+it %d cibo in riserva
+
+> Grubs carry food from the Rootmaws and the food piles to the Brood Mother: she keeps it as the Brood's food, the green figure at the top. The farther a Rootmaw from her, the more a trip pays; each Rootmaw takes more grubs the farther it is. Select a Rootmaw (or rest the mouse on its GRUBS label) for its own numbers.
+it Le larve portano il cibo dalle Fauceradici e dai mucchi di cibo alla Madre della Covata: lei lo conserva come cibo della Covata, la cifra verde in alto. Più una Fauceradice è lontana da lei, più rende ogni viaggio; ogni Fauceradice accoglie più larve quanto più è lontana. Seleziona una Fauceradice (o tieni il mouse sulla sua etichetta LARVE) per vederne i numeri.
+
+> Eggs: %d/%d
+it Uova: %d/%d

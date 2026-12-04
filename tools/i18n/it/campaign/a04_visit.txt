@@ -1,0 +1,421 @@
+# Italian for tools/i18n/campaign/a04_visit.txt (see docs/more_languages.md)
+
+> Fürth, autumn 2769. The Roman College sends Father Ferrer to inspect the guild's works before the Church decides what to do about Nuremberg. He finds more than he was told.
+it Fürth, autunno 2769. Il Collegio Romano manda Padre Ferrer a ispezionare le officine della gilda prima che la Chiesa decida cosa fare di Norimberga. Trova più di quanto gli era stato detto.
+
+> Father Ferrer's Visit
+it La visita di Padre Ferrer
+
+> The Roman College's inspector, his lay brothers and a Franconian escort, with Meister Hollweg's guild.
+it L'ispettore del Collegio Romano, i suoi fratelli laici e una scorta francone, con la gilda di Mastro Hollweg.
+
+> Nuremberg's masters, across the water meadows. Its gear ground has crept closer.
+it I padroni di Norimberga, al di là dei prati allagati. Il suo terreno a ingranaggi si è avvicinato.
+
+> Inspect the guild's six workshops: {inspected} of 6. Bring Father Ferrer into each and keep him there a few seconds.
+it Ispeziona le sei botteghe della gilda: {inspected} su 6. Porta Padre Ferrer in ciascuna e tienilo lì qualche secondo.
+
+> The works shut at dusk: {clock:dusk}.
+it Le officine chiudono al tramonto: {clock:dusk}.
+
+> Jakob wants a word with the Father, away from his master.
+it Jakob vuole parlare con il Padre, lontano dal suo maestro.
+
+> Read Jakob's old log in Hollweg's barn.
+it Leggi il vecchio registro di Jakob nel fienile di Hollweg.
+
+> Father Ferrer must live.
+it Padre Ferrer deve vivere.
+
+> Follow the night Winder. Keep it within 8 tiles, and never closer than 3, or it turns back.
+it Segui il Caricatore notturno. Tienilo entro 8 caselle, e mai più vicino di 3, o torna indietro.
+
+> Dawn in {clock:dawn}.
+it Alba tra {clock:dawn}.
+
+> Watch from the bank: bring the Father near the river where the Winder stopped.
+it Osserva dalla riva: porta il Padre vicino al fiume dove si è fermato il Caricatore.
+
+> Stop the broken automata before they reach the machine's ground across the meadows. Lost to the machine: {lost_to_machine}.
+it Ferma gli automi guasti prima che raggiungano il terreno della macchina oltre i prati. Persi per la macchina: {lost_to_machine}.
+
+> Kill Father Ferrer, or bring 6 of the guild's broken automata to your ground: {lost_to_machine} of 6. They wake at night.
+it Uccidi Padre Ferrer, o porta 6 degli automi guasti della gilda sul tuo terreno: {lost_to_machine} su 6. Si svegliano di notte.
+
+> Brother Anselm
+it Fra Anselmo
+
+> In the autumn of 2769 the Roman College asked me for leave to inspect the guild at Fürth.
+it Nell'autunno del 2769 il Collegio Romano mi chiese licenza di ispezionare la gilda a Fürth.
+
+> I sent Father Ferrer. He had warned Hollweg once. I wanted him to see whether he had been wrong.
+it Mandai Padre Ferrer. Aveva già avvertito Hollweg una volta. Volevo che vedesse se si era sbagliato.
+
+> Fürth had grown. Eighteen months of work, and the barn was a town of gears.
+it Fürth era cresciuta. Diciotto mesi di lavoro, e il fienile era una città di ingranaggi.
+
+> Hollweg met me at the gate. He was proud of it. He had a right to be, I thought then.
+it Hollweg mi accolse alla porta. Ne andava fiero. E ne aveva il diritto, pensai allora.
+
+> The machine had no voice. It waited across the meadows, and its ground crept west.
+it La macchina non aveva voce. Aspettava oltre i prati, e il suo terreno strisciava verso ovest.
+
+> Six workshops, Meister. I will see every one.
+it Sei botteghe, Mastro. Le vedrò tutte.
+
+> See what you like, Father. There is nothing here to hide.
+it Guardate ciò che volete, Padre. Qui non c'è niente da nascondere.
+
+> Walk the Father into each workshop and keep him there a moment. The guild shuts its doors at dusk.
+it Accompagna il Padre in ogni bottega e tienilo lì un momento. La gilda chiude le porte al tramonto.
+
+> The colonel could spare me only five men. He has not forgotten the Rednitz.
+it Il colonnello ha potuto darmi solo cinque uomini. Non ha dimenticato la Rednitz.
+
+> That is our Pendulum, from the Heavy Works. One swing clears a street.
+it Quello è il nostro Pendolo, dall'Officina Pesante. Un colpo sgombra una strada.
+
+> The Light Works. Clean benches, good men. Nothing here.
+it L'Officina Leggera. Banchi puliti, brava gente. Niente qui.
+
+> A cog press. Every tooth stamped with the guild's mark. Nothing here.
+it Una pressa. Ogni dente stampato con il marchio della gilda. Niente qui.
+
+> The Mainspring. Wound tight, and the stop-work on it. Nothing here.
+it La Molla Motrice. Carica a fondo, e con il fermo. Niente qui.
+
+> The Heavy Works. Big machines, built slowly. Nothing here.
+it L'Officina Pesante. Grandi macchine, costruite lentamente. Niente qui.
+
+> That Winder is winding another Winder. Who told it to?
+it Quel Caricatore sta caricando un altro Caricatore. Chi gliel'ha ordinato?
+
+> They help each other. It saves the journeymen's backs.
+it Si aiutano a vicenda. Risparmia la schiena ai garzoni.
+
+> I will write that down, Meister.
+it Lo annoterò, Mastro.
+
+> Pamphlets in the journeymen's lockers. The Free Assembly's.
+it Opuscoli negli armadietti dei garzoni. Della Libera Assemblea.
+
+> Young men read. I cannot stop them reading.
+it I giovani leggono. Non posso impedire loro di leggere.
+
+> I know this type. Father Tomasz sent a page of it from Lyon. The same broken letter E.
+it Conosco questi caratteri. Padre Tomasz ne mandò una pagina da Lione. La stessa E spezzata.
+
+> Good paper, a good press. Someone pays for this.
+it Buona carta, un buon torchio. Qualcuno paga per questo.
+
+> Meister, the presses need you. The big one is off its beat.
+it Mastro, le presse hanno bisogno di voi. Quella grande è fuori tempo.
+
+> Father. A word, please. Not in front of the Meister.
+it Padre. Una parola, vi prego. Non davanti al Mastro.
+
+> I found these in a bin behind the Escapement. Stop-works. Twelve of them.
+it Li ho trovati in un bidone dietro lo Scappamento. Fermi. Dodici.
+
+> Taken out clean. Not broken. Taken out.
+it Tolti con cura. Non rotti. Tolti.
+
+> Nobody here took them out, Father. I asked every man.
+it Nessuno qui li ha tolti, Padre. L'ho chiesto a ogni uomo.
+
+> Jakob kept a log in Nuremberg. Hollweg keeps it now. I want to read it.
+it Jakob teneva un registro a Norimberga. Ora lo tiene Hollweg. Voglio leggerlo.
+
+> Two years old. Winders winding each other. Machines at work with no one at the bench.
+it Di due anni fa. Caricatori che si caricano a vicenda. Macchine al lavoro senza nessuno al banco.
+
+> The same signs, Meister. Written down before Nuremberg fell.
+it Gli stessi segni, Mastro. Annotati prima che Norimberga cadesse.
+
+> That was the Perpetual. These have stop-works.
+it Quello era il Perpetuo. Questi hanno i fermi.
+
+> We shut at dusk, Father. You have a little time left.
+it Chiudiamo al tramonto, Padre. Vi resta un po' di tempo.
+
+> The guild shut its doors. Father Ferrer's report stayed unwritten.
+it La gilda chiuse le porte. Il rapporto di Padre Ferrer restò da scrivere.
+
+> That is all of it, Father. Sleep well. The works rest at night.
+it Questo è tutto, Padre. Dormite bene. Le officine riposano di notte.
+
+> Then I will say Matins and not go to bed. Brothers, stay up with me.
+it Allora dirò il Mattutino e non andrò a letto. Fratelli, vegliate con me.
+
+> Father, a Winder. Alone, out of the yard. Nobody sent it.
+it Padre, un Caricatore. Da solo, fuori dal cortile. Nessuno l'ha mandato.
+
+> Follow it. Quietly.
+it Seguitelo. In silenzio.
+
+> Keep it within eight tiles. Closer than three and it will see us.
+it Tenetelo entro otto caselle. Più vicino di tre e ci vedrà.
+
+> The Winder stops. Its head turns. Back off, and wait.
+it Il Caricatore si ferma. La sua testa si gira. Indietreggiate, e aspettate.
+
+> The Winder sets out again.
+it Il Caricatore riparte.
+
+> We have lost sight of it, Father. It went that way.
+it L'abbiamo perso di vista, Padre. È andato da quella parte.
+
+> It stopped by the river, below the chapel. There are others there.
+it Si è fermato presso il fiume, sotto la cappella. Ce ne sono altri lì.
+
+> On the bank the guild's automata stand in a ring on gear ground nobody laid. They are meshing.
+it Sulla riva gli automi della gilda stanno in cerchio su un terreno a ingranaggi che nessuno ha posato. Si stanno ingranando.
+
+> They are building, Brother. And there is nobody at the bench.
+it Stanno costruendo, fratello. E non c'è nessuno al banco.
+
+> The Perpetual's pattern, wheel for wheel. The stop-work was bolted on after, and they have taken it off.
+it Lo schema del Perpetuo, ruota per ruota. Il fermo è stato imbullonato dopo, e l'hanno tolto.
+
+> Then the flaw is in the drawings, Father.
+it Allora il difetto è nei disegni, Padre.
+
+> Red brass in every one. Parts salvaged from the line, fitted to save time.
+it Ottone rosso in ognuno. Pezzi recuperati dalla linea, montati per risparmiare tempo.
+
+> Then the flaw is in the machine, Father, whatever the drawings say.
+it Allora il difetto è nella macchina, Padre, qualunque cosa dicano i disegni.
+
+> Dawn came. Whatever the Winder went to do, it was done, and nobody saw it.
+it Venne l'alba. Qualunque cosa il Caricatore fosse andato a fare, era fatta, e nessuno l'aveva vista.
+
+> They turn red, one by one, off the beat. Then they walk for the meadows.
+it Diventano rossi, uno a uno, fuori tempo. Poi si incamminano verso i prati.
+
+> They are going to the machine. Stop them before they reach its ground!
+it Vanno dalla macchina. Fermateli prima che raggiungano il suo terreno!
+
+> These two in the yard still had their stop-works. I stopped them with my key. Not those.
+it Questi due nel cortile avevano ancora i loro fermi. Li ho fermati con la mia chiave. Quelli no.
+
+> Your men are at the gap, Father. The Pendulum and the guild's line are coming down to you.
+it I tuoi uomini sono al varco, Padre. Il Pendolo e la linea della gilda scendono verso di te.
+
+> The machine is coming out to meet them, at the open gap in the line!
+it La macchina esce loro incontro, al varco aperto nella linea!
+
+> The last of them is down or gone. Dawn over the meadows.
+it L'ultimo di loro è caduto o se n'è andato. L'alba sui prati.
+
+> Not one reached it. Thank God.
+it Nessuno l'ha raggiunta. Grazie a Dio.
+
+> Some of them reached it. It will use them.
+it Alcuni l'hanno raggiunta. Li userà.
+
+> Melt them, Meister. Every wheel.
+it Fondeteli, Mastro. Ogni ruota.
+
+> No. Let me keep them. I must learn what went wrong.
+it No. Lasciatemeli tenere. Devo capire cosa è andato storto.
+
+> Into the furnace. I watched it done.
+it Nella fornace. Ho visto farlo.
+
+> You have burned the only witnesses, Father.
+it Avete bruciato gli unici testimoni, Padre.
+
+> I will find the fault. I will mend them, and show Rome they are mended.
+it Troverò il guasto. Li riparerò, e mostrerò a Roma che sono riparati.
+
+> I wrote that down too.
+it Ho annotato anche questo.
+
+> I rode for Rome that morning with my report.
+it Quella mattina partii a cavallo per Roma con il mio rapporto.
+
+> The Father is hurt! Keep the muskets round him!
+it Il Padre è ferito! Tenete i moschetti intorno a lui!
+
+> Meister Hollweg is hurt. Get men to him.
+it Mastro Hollweg è ferito. Mandategli degli uomini.
+
+> Jakob. Not him too.
+it Jakob. Non anche lui.
+
+> Tick. Tock. A priest walks in the guild's yard. Kill him.
+it Tic. Tac. Un prete cammina nel cortile della gilda. Uccidilo.
+
+> Your seed on the meadows pays cogs and Tension while it stands. At night, some of theirs will come to you.
+it Il tuo seme sui prati produce ingranaggi e Tensione finché resta in piedi. Di notte, alcuni dei loro verranno da te.
+
+> Night. By the river, the guild's machines are meshing. Soon they are yours.
+it Notte. Presso il fiume, le macchine della gilda si stanno ingranando. Presto saranno tue.
+
+> They are walking to you. Bring them home: 6 is enough.
+it Stanno camminando verso di te. Portali a casa: 6 bastano.
+
+> I wrote my report on the road. I did not soften it.
+it Scrissi il mio rapporto per strada. Non lo addolcii.
+
+> The broken ones were melted. Hollweg did not speak to me again until Rome.
+it I guasti furono fusi. Hollweg non mi rivolse più la parola fino a Roma.
+
+> The broken ones were kept. Hollweg swore he would mend them.
+it I guasti furono tenuti. Hollweg giurò che li avrebbe riparati.
+
+> And some of them reached the machine. I counted them in my report.
+it E alcuni di loro raggiunsero la macchina. Li contai nel mio rapporto.
+
+> Jakob found the stop-works and told me. He did not tell his master. I put that in too.
+it Jakob trovò i fermi e me lo disse. Non lo disse al suo maestro. Misi anche questo.
+
+> Ferrer's report was on my table before the snow. I read it twice.
+it Il rapporto di Ferrer era sul mio tavolo prima della neve. Lo lessi due volte.
+
+> Hollweg brought his mended machines to Rome, and I let him. That mistake was mine.
+it Hollweg portò a Roma le sue macchine riparate, e io glielo permisi. Quell'errore fu mio.
+
+> Hollweg came to Rome with nothing but his drawings, and his anger.
+it Hollweg venne a Roma con nient'altro che i suoi disegni, e la sua rabbia.
+
+> NEW: THE HEAVY WORKS. Beside a Mainspring it builds the great machines.
+it NUOVO: L'OFFICINA PESANTE. Accanto a una Molla Motrice costruisce le grandi macchine.
+
+> NEW: THE PENDULUM. A slow giant whose swing cuts everything round it, flyers too.
+it NUOVO: IL PENDOLO. Un gigante lento il cui colpo taglia tutto ciò che ha intorno, anche i volanti.
+
+> Fürth, autumn 2769. Father Ferrer comes to inspect the guild's works.
+it Fürth, autunno 2769. Padre Ferrer viene a ispezionare le officine della gilda.
+
+> The inspection: a Winder winding another.
+it L'ispezione: un Caricatore che ne carica un altro.
+
+> The night shift, by the river.
+it Il turno di notte, presso il fiume.
+
+> The riot across the water meadows.
+it La rivolta oltre i prati allagati.
+
+> The broken ones in the yard.
+it I guasti nel cortile.
+
+> Rome, the present. The King listens; the Jesuit tells it.
+it Roma, il presente. Il Re ascolta; il gesuita racconta.
+
+> Fürth, autumn 2769. Father Ferrer, of the Roman College, inspects the guild's works with two lay brothers and an escort.
+it Fürth, autunno 2769. Padre Ferrer, del Collegio Romano, ispeziona le officine della gilda con due frati laici e una scorta.
+
+> See all six workshops before dusk. Keep the Father alive, and Meister Hollweg.
+it Visita tutte e sei le botteghe prima del tramonto. Tieni in vita il Padre, e Mastro Hollweg.
+
+> The guild says the works rest at night.
+it La gilda dice che di notte le officine riposano.
+
+> Fürth, autumn 2769. You are the Machine, across the water meadows. A priest has come to judge the guild.
+it Fürth, autunno 2769. Tu sei la Macchina, oltre i prati sull'acqua. Un sacerdote è venuto a giudicare la gilda.
+
+> Kill Father Ferrer, or take the guild's broken automata when they walk to you at night.
+it Uccidi Padre Ferrer, oppure prendi gli automi guasti della gilda quando di notte vengono da te.
+
+> The report
+it Il rapporto
+
+> Father Ferrer rode for Rome with his report. Of {riot} broken automata, {lost_to_machine} reached the machine's ground.
+it Padre Ferrer partì per Roma con il suo rapporto. Dei {riot} automi guasti, {lost_to_machine} raggiunsero il terreno della macchina.
+
+> The broken ones were melted.
+it I guasti furono fusi.
+
+> The broken ones were kept for study.
+it I guasti furono tenuti per studiarli.
+
+> Father Ferrer's report was never written. The guild's broken ones are the Machine's.
+it Il rapporto di Padre Ferrer non fu mai scritto. I guasti della gilda appartengono alla Macchina.
+
+> THE BROKEN ONES
+it I GUASTI
+
+> MELT THEM
+it FONDILI
+
+> Father Ferrer: into the furnace, every wheel. Nothing that took out its own stop-work goes on ticking.
+it Padre Ferrer: nella fornace, ogni ruota. Nulla che si sia tolto il proprio fermo continua a ticchettare.
+
+> KEEP THEM
+it TIENILI
+
+> Meister Hollweg: keep them for study. He must learn what went wrong, or it goes wrong again.
+it Mastro Hollweg: tenerli per studiarli. Deve capire che cosa è andato storto, o andrà storto di nuovo.
+
+> The night Winder
+it Il Caricatore notturno
+
+> Gear ground
+it Terreno a ingranaggi
+
+> Ferrer's report came before the snow. Machines that take out their own stop-works.
+it Il rapporto di Ferrer arrivò prima della neve. Macchine che si tolgono da sole il fermo.
+
+> Hollweg kept the broken ones to study. I let him. I wanted to know too.
+it Hollweg tenne i guasti per studiarli. Glielo permisi. Volevo sapere anch'io.
+
+> He had them melted. Hollweg has not forgiven him. I think Ferrer was right.
+it Li fece fondere. Hollweg non lo ha mai perdonato. Io credo che Ferrer avesse ragione.
+
+> Ferrer came to Fürth with a notebook and left with a verdict.
+it Ferrer venne a Fürth con un taccuino e se ne andò con un verdetto.
+
+> I kept the broken ones. I was sure I could mend them. I was sure of a great many things.
+it Tenni i guasti. Ero sicuro di poterli aggiustare. Ero sicuro di moltissime cose.
+
+> He melted them in my own furnace. I would have learnt what went wrong. Now nobody will.
+it Li ha fusi nella mia stessa fornace. Avrei capito che cosa era andato storto. Ora nessuno lo saprà.
+
+> The Father has gone to Rome with his report. Let him.
+it Il Padre è partito per Roma con il suo rapporto. Lasciatelo andare.
+
+> The broken ones are under sheets in the back. I will find the fault. Every machine can be mended.
+it I guasti sono sotto i teli, nel retro. Troverò il difetto. Ogni macchina si può aggiustare.
+
+> The Father has gone to Rome with his report, and my automata are slag.
+it Il Padre è partito per Roma con il suo rapporto, e i miei automi sono scorie.
+
+> He was afraid of them. Fear is not an argument.
+it Ne aveva paura. La paura non è un argomento.
+
+> The travelling clock still keeps Nuremberg's time. Jakob stops it at night now, with his own hand.
+it L'orologio da viaggio segna ancora l'ora di Norimberga. Ora Jakob lo ferma di notte, con la sua mano.
+
+> A broken automaton under a sheet. Its stop-work has been fitted again, with a new pin through it.
+it Un automa guasto sotto un telo. Il suo fermo è stato rimontato, con un perno nuovo che lo attraversa.
+
+> The trestle is empty. On it lies a receipt from the foundry, signed by Father Ferrer.
+it Il cavalletto è vuoto. Sopra c'è una ricevuta della fonderia, firmata da Padre Ferrer.
+
+> A Jesuit astronomer and engineer, the Roman College's inspector.
+it Un astronomo e ingegnere gesuita, l'ispettore del Collegio Romano.
+
+> A lay brother of the Society, travelling with Father Ferrer.
+it Un frate laico della Compagnia, in viaggio con Padre Ferrer.
+
+> A journeyman calls Meister Hollweg away to the presses. The big one is off its beat.
+it Un garzone chiama Mastro Hollweg alle presse. La grande ha perso il battito.
+
+> The broken ones march in {clock:gather}: over the bridge and out of the meadow gap. Hold the gap.
+it I guasti marciano tra {clock:gather}: sul ponte e fuori dal varco nel prato. Tieni il varco.
+
+> Father, the broken ones are gathering on the bank! They will cross the bridge and go out by the gap in the line.
+it Padre, i guasti si radunano sulla riva! Attraverseranno il ponte e usciranno dal varco nella linea.
+
+> Then we wait for them at the gap. Every man there, now: the escort and the colonel's gate men too.
+it Allora li aspettiamo al varco. Tutti lì, subito: la scorta e anche gli uomini della porta del colonnello.
+
+> The first of them are on the bridge. They walk as if they were called. They do not even fight.
+it I primi sono sul ponte. Camminano come se qualcuno li chiamasse. Non combattono nemmeno.
+
+> More on the bridge: the Springers and the Winders.
+it Altri sul ponte: i Saltatori e i Caricatori.
+
+> The last ones, from the press-house. Hold the gap!
+it Gli ultimi, dalla casa delle presse. Tenete il varco!

@@ -1,0 +1,267 @@
+# Triumviwar: Italian glossary (it). Every translator (person or AI) keeps these names.
+# One line: English = italiano   (notes after a #). The game's own name stays "Triumviwar".
+# Writing rules for it:
+#  - plain, modern Italian; speak to the player with "tu" (Costruisci, Addestra, Il tuo esercito...); the story texts
+#    (campaign, the King, the priests) a little formal, never archaic or pompous
+#  - NO DASHES in spoken lines or any shown sentence: no " - ", no "–", no "—". Use a comma, a colon, a full stop or
+#    brackets instead. (Hyphens inside a word, "Tic-Tac", are fine.)
+#  - keep EXACTLY: %s %d %.1f %% and the ORDER of the placeholders (the game fills them left to right; if Italian
+#    word order wants them swapped, rephrase so they stay in order), "\n" line breaks (same number, same places as
+#    far as the sentence allows), " · " separators, [tags], key letters (Q, W, Shift, Ctrl, Esc, F10, Tab...),
+#    numbers, "x2", file names, URLs, switches like `float:off`
+#  - an English plural ending put in by the code ("%d soldier%s", "%d horse%s") is DROPPED in Italian: write the
+#    Italian plural (or the form that fits most cases) and keep the %s glued right after it: "%d soldati%s",
+#    "%d cavalli%s" (the game fills it with nothing)
+#  - English in CAPITALS (buttons, banners) stays in CAPITALS in Italian. Keep buttons SHORT: a button label should
+#    be at most a little longer than the English; prefer the imperative (COSTRUISCI, ADDESTRA, ANNULLA) or a noun
+#  - Italian accents always (è, à, perché, più, così, città); capitals with accents: È, À; never "E'" for "È"
+#  - names of maps (Greenhold, Dune Sea, Hollowfen, Frostfang, Jade Wilds...), music titles, "Triumviwar",
+#    Steam, Discord, ElevenLabs stay in English
+#  - Catholic terms the proper Italian way: la Messa, il sacerdote, il Padre (title of a priest), fra / frate,
+#    il Papa, la Santa Sede, il Cardinale Decano, la Quaresima, l'Avvento, la vigilia di San Giovanni, l'eresia,
+#    il seminarista, il cappellano, la benedizione, la confessione, i sacramenti, l'Ave Maria, la Madonna,
+#    la parrocchia, il vescovo, la missione (a mission village too), "Dio", "il Signore", "Cristo"
+#  - units and buildings are capitalised as names, like the English (il Moschettiere, la Caserma)
+
+# ---- the three sides
+The Crown = La Corona
+Crown = Corona
+The Clockwork = Il Meccanismo
+Clockwork = Meccanismo
+The Brood = La Covata
+Brood = Covata
+the King = il Re
+King Constantine IV = Re Costantino IV
+
+# ---- resources and rules
+gold = oro
+powder = polvere da sparo / polvere   # shots = colpi; dry (out of shots) = a secco
+saltpetre = salnitro
+soil = suolo              # a Farm's / Town Hall's soil pool
+supply = rifornimenti     # the unit cap; SUPPLY (label) = RIFORNIMENTI; SUPPLY BLOCK = RIFORNIMENTI AL LIMITE
+cogs = ingranaggi         # the Clockwork's money
+brass = ottone
+Tension = Tensione
+wind / wound / wind up = carica / carico / caricare (dare la carica); run down = scarico
+spring life = vita della molla
+food = cibo
+spoils = spoglie          # what the Brood takes from bodies
+swamp = palude
+income = entrate
+army value = valore dell'esercito
+spent / exhausted (a Farm, a Press) = esaurito
+
+# ---- the Crown: units
+Labourer = Manovale
+Musketeer = Moschettiere
+Field Cannon = Cannone da campagna
+Mortar = Mortaio
+Powder Wagon = Carro della polvere
+Horseman = Cavaliere
+Horse = Cavallo
+Messenger = Messaggero
+Dragoon = Dragone
+Officer = Ufficiale
+Guardsman = Guardia
+Cuirassier = Corazziere
+Armoured Dragoon = Dragone corazzato
+Armoured Officer = Ufficiale corazzato
+Observation Balloon = Pallone d'osservazione
+Missionary = Missionario
+Mounted Missionary = Missionario a cavallo
+Pikeman = Picchiere
+Drummer = Tamburino
+Fifer = Pifferaio
+Piper = Cornamusiere
+band (Drummer + Fifer + Piper) = la banda
+Gun Crewman = Artigliere
+Hauler = Conducente
+canister = mitraglia   round shot = palla piena   shell = granata
+# ---- the Crown: buildings
+Town Hall = Municipio
+Cottage = Casolare
+Palisade = Palizzata
+Gate = Porta
+Barracks = Caserma
+Armoury = Armeria
+Foundry = Fonderia
+Farm = Fattoria
+Powder Mill = Polverificio
+Horse Breeder = Allevamento
+Church = Chiesa
+Nitre Beds = Nitriera
+# ---- the Crown: research
+Armour = Armatura
+Matchlock = Acciarino a miccia
+Flintlock = Acciarino a pietra focaia
+Caplock = Acciarino a percussione
+Socket Bayonet = Baionetta a ghiera
+Shot Pouch = Giberna
+Prepared Charges = Cariche preparate
+Gunner's Quadrant = Quadrante del cannoniere
+Cavalry Charge = Carica di cavalleria
+ARM WITH POWDER = ARMA CON POLVERE
+UNLIMBER / LIMBER = SGANCIA / AGGANCIA   (unlimbered / limbered = sganciato / agganciato)
+
+# ---- the Clockwork: units
+Winder = Caricatore
+Clock Soldier = Soldato a molla
+Springer = Saltatore
+Netter = Lanciareti
+Pendulum = Pendolo
+Swift = Cuculo          # (pt/es Cuco too)
+Ticking Owl = Gufo Tic-Tac
+Spring Ballista = Balista a molla
+Great Winder = Grande Caricatore
+Brass Serpent = Serpente d'Ottone
+Hydra (linked Serpents) = Idra
+Tin Militia = Milizia di latta
+Wind-up Soldiers = Soldatini a carica
+# ---- the Clockwork: buildings
+Clocktower = Torre dell'Orologio
+Cog Press = Pressa
+Mainspring = Molla Motrice
+Regulator = Regolatore
+Escapement = Scappamento
+Light Works = Officina Leggera
+Heavy Works = Officina Pesante
+Clock Aviary = Voliera
+Ratchet Turret = Torretta a Cricchetto
+Small Gear / Big Gear = Ingranaggio piccolo / Ingranaggio grande
+gear link / meshing = collegamento / ingranamento (gears that mesh = ingranaggi che si ingranano)
+GEAR VIEW = VISTA INGRANAGGI
+# ---- the Clockwork: research
+High Leap = Salto Alto
+Shield Wall = Muro di Scudi
+Long Chain = Catena Lunga
+
+# ---- the Brood
+Brood Mother = Madre della Covata
+the Queen = la Regina
+Grub = Larva
+Egg = Uovo
+Raptors / Raptor = Raptor (invariable: un Raptor, i Raptor)
+Spitters / Spitter = Sputatori / Sputatore
+Brute = Bruto
+Mist Toad = Rospo della Nebbia
+Mound Turtle = Tartaruga Tumulo
+Rootmaw = Fauceradice   (plural Fauceradici)
+Sire = Sire   (the fathers; plural i Sire)
+Tyrant Sire = Sire Tiranno
+Venom Sire = Sire del Veleno
+Storm Sire = Sire della Tempesta
+Challenger = Sfidante
+Tyrant Challenger = Sfidante Tiranno
+Venom Challenger = Sfidante del Veleno
+Storm Challenger = Sfidante della Tempesta
+Hatchlings = Nidiacei   (the small wyverns = piccole viverne)
+Food Pile = Mucchio di cibo
+nest = nido   den = tana   pen = recinto
+# Brood research / abilities / commands
+Pack Hunt = Caccia in Branco
+Quick Roots = Radici Rapide
+Bigger Clutch = Covata Maggiore
+Swamp Mending = Cura della Palude
+Long Spit = Sputo Lungo
+Battering Horns = Corna d'Ariete
+Updraft = Corrente Ascensionale
+Fog Bank = Banco di Nebbia
+Miasma Cloud = Nube di Miasma
+TONGUE = LINGUA
+Lure / Storm Lure = Esca / Esca della Tempesta
+GROW = CRESCI   MATURE = MATURA   ROOT = RADICA   UPROOT = SRADICA   LAY = DEPONI   HATCH = SCHIUDI
+rooted / uprooted = radicato / sradicato
+# old Brood (removed, still in old texts)
+Spore Mother = Madre delle Spore   Bloater = Gonfiore   Skywing = Alacielo   Burrow = Tana
+
+# ---- commands and the HUD
+attack-move = attacco in movimento (button ATTACCA)   HOLD = TIENI   STOP = FERMA   PATROL = PATTUGLIA   RELOAD = RICARICA
+MOVE = MUOVI   ATTACK = ATTACCA   BUILD = COSTRUISCI   TRAIN = ADDESTRA   RESEARCH = RICERCA   CANCEL = ANNULLA
+DEMOLISH = DEMOLISCI   REPAIR = RIPARA   SOLO = ASSOLO
+rally point = punto di raduno   worker = lavoratore   hall = sede (Town Hall / Clocktower / Brood Mother together)
+scout = esploratore (to scout = esplorare)   rush = rush (attacco precoce)   harass = disturbo / molestare
+expansion = espansione   natural (expansion) = espansione naturale   main (base) = base principale
+the computer / the AI = il computer   Easy / Normal / Hard = Facile / Normale / Difficile   OPTIMAL = OTTIMALE
+plan names: Balanced = Equilibrato   Economy = Economia   Rush = Rush   Timing (attack) = Tempismo
+Light / Armored / Massive (unit tags) = Leggero / Corazzato / Massiccio
+fog (of war) = nebbia di guerra   flyer = volante   ground = terra (ground units = unità di terra)
+high ground = terreno alto   ramp = rampa   cliff = dirupo   choke = strettoia
+match = partita   game = partita (the game itself = il gioco)   wave = ondata   push = avanzata
+
+# ---- menus and modes
+PLAY (main menu) = GIOCA   PLAY (music, replay) = RIPRODUCI   CONTINUE = CONTINUA   TUTORIAL = TUTORIAL
+CAMPAIGN = CAMPAGNA   SKIRMISH = SCHERMAGLIA   WORLD WAR = GUERRA MONDIALE   TOURNAMENTS = TORNEI
+MULTIPLAYER = MULTIGIOCATORE   RANKED = CLASSIFICATA   UNRANKED = AMICHEVOLE   EXTRAS = EXTRA   REPLAYS = REPLAY
+EDITOR = EDITOR   ACHIEVEMENTS = OBIETTIVI   SETTINGS = IMPOSTAZIONI   EXIT = ESCI   PATCH NOTES = NOTE DI AGGIORNAMENTO
+BACK = INDIETRO   LANGUAGE = LINGUA   co-op = cooperativa   versus = sfida (VERSUS = SFIDA)   OK = OK
+match log = registro della partita   spectator = spettatore   room = stanza   host = ospita   join = unisciti
+Ironman = Ironman   checkpoint = checkpoint   save / load = salva / carica   autosave = salvataggio automatico
+Settings tabs: GAME = GIOCO   GAMEPLAY = GIOCABILITÀ   DISPLAY = SCHERMO   AUDIO = AUDIO   CONTROLS = COMANDI   OTHER = ALTRO
+
+# ---- the story: people (fixed)
+Lord Edmund Fairleigh / Field Marshal Fairleigh = Lord Edmund Fairleigh / il feldmaresciallo Fairleigh
+Tomasz Wierzbicki / Father Tomasz = Tomasz Wierzbicki / Padre Tomasz
+Matteo Ruggieri (Captain / Colonel / General) = Matteo Ruggieri (capitano / colonnello / generale)
+Étienne Varenne = Étienne Varenne
+Rouvière = Rouvière
+Meister Hollweg = Mastro Hollweg
+Jakob = Jakob
+Father Ferrer = Padre Ferrer
+Brother Anselm = fra Anselmo     Padre Anselmo = Padre Anselmo
+Lindqvist = Lindqvist
+Valadares = Valadares
+Linnea = Linnea   (the scientists' name for a Brood Mother: an animal, never a person; "esso/essa" as for a beast)
+Pieter = Pieter
+Teles = Teles    Joaquim = Joaquim    Benedito = Benedito
+Father Inácio Lourenço = Padre Inácio Lourenço
+Tiago = Tiago    Ned Hollins = Ned Hollins    Sergeant Angus Ross = il sergente Angus Ross
+Colonel von Rauch = il colonnello von Rauch
+Rui Amaral = Rui Amaral
+General Ruggieri = il generale Ruggieri
+the Cardinal Dean = il Cardinale Decano
+the Free Assembly = la Libera Assemblea
+the Perpetual (Hollweg's machine) = il Perpetuo
+the stop-work = il fermo
+the Honest One = l'Onesto
+the Machine = la Macchina
+the guild = la gilda
+the Naturalist / the Clockmaker (storylines) = il Naturalista / l'Orologiaio
+the Academy = l'Accademia
+the Church / the Inquisition = la Chiesa / l'Inquisizione
+the heir = l'erede
+the Post-Modern Age / the Apostasy = l'Età Postmoderna / l'Apostasia
+the ghost in the machine = il fantasma nella macchina
+the Assembly's cell = la cellula dell'Assemblea
+
+# ---- the story: places
+Rome = Roma   Saint Peter's = San Pietro   the Tiber = il Tevere   the Borgo = il Borgo
+Castel Sant'Angelo = Castel Sant'Angelo   Porta Pia = Porta Pia   Parione = Parione
+Virginia = Virginia   Lyon = Lione   Paris = Parigi   the Seine = la Senna   Notre-Dame = Notre-Dame
+the Bastille = la Bastiglia   Hôtel de Ville = Hôtel de Ville
+Nuremberg = Norimberga   Fürth = Fürth   the Rednitz = la Rednitz
+Concórdia = Concórdia   Rio Negro = Rio Negro   Barra do Rio Negro = Barra do Rio Negro   Óbidos = Óbidos
+Vila Rica = Vila Rica   Minas Gerais = Minas Gerais   São Rafael = São Rafael   São Francisco = São Francisco
+the Tapajós = il Tapajós   Santos = Santos   the Serra = la Serra
+the Amazon = l'Amazzonia (the river = il Rio delle Amazzoni)   the sertão = il sertão   Brazil = Brasile
+Lisbon = Lisbona   Goa = Goa   Kongo = Kongo (il regno del Kongo)   Luanda = Luanda   Nagasaki = Nagasaki
+Manila = Manila   Ethiopia = Etiopia   Potosí = Potosí   Antarctica = Antartide
+the Americas / Africa / the Indies / the Southern Seas / Europe = le Americhe / l'Africa / le Indie / i Mari del Sud / l'Europa
+the Pontine Marshes = le Paludi Pontine   the Alps = le Alpi
+
+# ---- added while translating (keep these too)
+tile = casella   footprint = ingombro   frame (animation) = fotogramma   veterancy = esperienza (chevron = gallone)
+refit = riequipaggiamento   wreck = relitto   crew = equipaggio   swarm = sciame   clutch (eggs) = nidiata
+SHIELD FORWARD = SCUDO AVANTI   MORPH TO OWL = TRASFORMA IN GUFO   SCATTER COGS = SPARGI INGRANAGGI
+NEEDS MAINSPRING = SERVE MOLLA MOTRICE   UNLINKED = SCOLLEGATO   FATIGUED = AFFATICATA   SACRIFICE = SACRIFICA
+HARVEST = RACCOLTA   HAUL = TRASPORTA   DEPLOY = SCHIERA   MOUNT / DISMOUNT = MONTA / SMONTA   LEAD = CONDUCI
+AUTO-RESOLVE = RISOLVI AUTO   FIGHT IT = COMBATTILA   CALL IT OFF = ANNULLA L'ATTACCO   RETREAT = RITIRATA
+IDLE / ARMY / MAKE (HUD quick buttons) = INATTIVI / ESERCITO / PRODUCI   WIND UP (Winder button) = DAI CARICA
+tournament: bracket = tabellone   seed = testa di serie   round robin = girone all'italiana   Swiss = svizzero
+  ban = esclusione   walkover / forfeit = a tavolino   bye = turno libero   rating = punteggio   placement = piazzamento
+GREEDY / AGGRESSIVE / DEFENSIVE / UNKNOWN (scout reads) = AVIDO / AGGRESSIVO / DIFENSIVO / SCONOSCIUTO
+Marching Band = Banda   FIFE / PIPES / DRUM SOLO = ASSOLO DI PIFFERO / DI CORNAMUSA / DI TAMBURO
+old Brood/Clockwork texts: Feeding Pit = Fossa del Pasto   Brood Pen = Recinto della Covata   Boiler = Caldaia
+  Ore Crusher = Frantoio   ore = minerale   biomass = biomassa   Steam Walker = Camminatore a vapore
+Royal Foundry House = Casa Reale di Fusione   derrama, desembargador = kept as is   stud book = libro genealogico
+lure book = libro delle esche   commissary = commissario   journeyman = garzone   City Watch = Guardia cittadina
+Cold Forge = Forgia Fredda   HOLD ROME = DIFENDI ROMA   SAVE THE FLOCK = SALVA IL GREGGE

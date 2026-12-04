@@ -1,0 +1,106 @@
+# Italian for tools/i18n/68_band_individuals.txt (see docs/more_languages.md)
+
+> A Drummer: an unarmed musician. His drum always gives your soldiers within 5 tiles +5% movement speed, and his DRUM SOLO +30% for 8 s (then 45 s before he can solo again). With a Fifer and a Piper standing close (each within the others' rings) they make a BAND: +8% each, solos +40% for 10 s, but three men in one spot. Two drummers' rings don't add up.
+it Un Tamburino: un musicista disarmato. Il suo tamburo dà sempre ai tuoi soldati entro 5 caselle +5% di velocità di movimento, e il suo ASSOLO DI TAMBURO +30% per 8 s (poi 45 s prima di poterne fare un altro). Con un Pifferaio e un Cornamusiere vicini (ognuno nei cerchi degli altri) formano una BANDA: +8% ciascuno, assoli +40% per 10 s, ma tre uomini in un solo punto. I cerchi di due tamburini non si sommano.
+
+> A Fifer: an unarmed musician. His fife always gives your soldiers within 5 tiles +5% reload speed (muskets, pistols, cannons, mortars), and his FIFE SOLO +30% for 8 s. With a Drummer and a Piper standing close they make a BAND: +8% each, solos +40% for 10 s. Alone beside a lone musician of another instrument he plays out of step: where their rings meet, only the stronger buff counts.
+it Un Pifferaio: un musicista disarmato. Il suo piffero dà sempre ai tuoi soldati entro 5 caselle +5% di velocità di ricarica (moschetti, pistole, cannoni, mortai), e il suo ASSOLO DI PIFFERO +30% per 8 s. Con un Tamburino e un Cornamusiere vicini formano una BANDA: +8% ciascuno, assoli +40% per 10 s. Da solo accanto a un musicista solitario di un altro strumento suona fuori tempo: dove i loro cerchi si incontrano, conta solo il bonus più forte.
+
+> A Piper: an unarmed musician. His bagpipes always give your soldiers within 5 tiles +5% melee damage (bayonets, sabres), and his PIPES SOLO +30% for 8 s. With a Drummer and a Fifer standing close they make a BAND: +8% each, solos +40% for 10 s. Alone beside a lone musician of another instrument he plays out of step: where their rings meet, only the stronger buff counts.
+it Un Cornamusiere: un musicista disarmato. La sua cornamusa dà sempre ai tuoi soldati entro 5 caselle +5% di danno in mischia (baionette, sciabole), e il suo ASSOLO DI CORNAMUSA +30% per 8 s. Con un Tamburino e un Pifferaio vicini formano una BANDA: +8% ciascuno, assoli +40% per 10 s. Da solo accanto a un musicista solitario di un altro strumento suona fuori tempo: dove i loro cerchi si incontrano, conta solo il bonus più forte.
+
+> Drummer: +5% movement speed to soldiers within 5 tiles; DRUM SOLO +30% for 8 s. With a Fifer and a Piper close by: a BAND (+8%, solos +40%). Unarmed.
+it Tamburino: +5% di velocità di movimento ai soldati entro 5 caselle; ASSOLO DI TAMBURO +30% per 8 s. Con un Pifferaio e un Cornamusiere vicini: una BANDA (+8%, assoli +40%). Disarmato.
+
+> Fifer: +5% reload speed to soldiers within 5 tiles; FIFE SOLO +30% for 8 s. With a Drummer and a Piper close by: a BAND (+8%, solos +40%). Unarmed.
+it Pifferaio: +5% di velocità di ricarica ai soldati entro 5 caselle; ASSOLO DI PIFFERO +30% per 8 s. Con un Tamburino e un Cornamusiere vicini: una BANDA (+8%, assoli +40%). Disarmato.
+
+> Piper: +5% melee damage to soldiers within 5 tiles; PIPES SOLO +30% for 8 s. With a Drummer and a Fifer close by: a BAND (+8%, solos +40%). Unarmed.
+it Cornamusiere: +5% di danno in mischia ai soldati entro 5 caselle; ASSOLO DI CORNAMUSA +30% per 8 s. Con un Tamburino e un Pifferaio vicini: una BANDA (+8%, assoli +40%). Disarmato.
+
+> The drum: +5% speed nearby; with a Fifer and a Piper, a band.
+it Il tamburo: +5% di velocità vicino; con un Pifferaio e un Cornamusiere, una banda.
+
+> The fife: +5% reload nearby; with a Drummer and a Piper, a band.
+it Il piffero: +5% di ricarica vicino; con un Tamburino e un Cornamusiere, una banda.
+
+> The pipes: +5% melee nearby; with a Drummer and a Fifer, a band.
+it La cornamusa: +5% in mischia vicino; con un Tamburino e un Pifferaio, una banda.
+
+> The Marching Band (Armoury, needs a Barracks): three unarmed musicians, each trained on his own: the Drummer (movement speed), the Fifer (reload: muskets, pistols, cannons, mortars; not a man out of shots) and the Piper (melee damage). Each always gives your soldiers and guns within 5 tiles of him +5%, and his SOLO +30% for 8 s, then 45 s before he can solo again (a plain SOLO press: one musician; Ctrl: every selected one). The same instrument never adds up: under two drummers a soldier gets one drum. A Drummer, a Fifer and a Piper standing within each other's rings make a BAND: one gold ring round the three, +8% each and solos +40% for 10 s, one solo at a time, and they march side by side; SELECT BAND picks all three. Lone musicians of different instruments whose rings overlap play out of step: there only the stronger buff counts. Buffed soldiers show an icon and the percentage over their heads (Settings > BAND BUFF MARKS). Kill the musicians and the music stops.
+it La Banda (Armeria, serve una Caserma): tre musicisti disarmati, ognuno addestrato da solo: il Tamburino (velocità di movimento), il Pifferaio (ricarica: moschetti, pistole, cannoni, mortai; non a chi è a secco) e il Cornamusiere (danno in mischia). Ognuno dà sempre ai tuoi soldati e cannoni entro 5 caselle +5%, e il suo ASSOLO +30% per 8 s, poi 45 s prima di poterne fare un altro (ASSOLO semplice: un musicista; Ctrl: tutti quelli selezionati). Lo stesso strumento non si somma mai: sotto due tamburini un soldato riceve un solo tamburo. Un Tamburino, un Pifferaio e un Cornamusiere nei cerchi l'uno dell'altro formano una BANDA: un cerchio d'oro intorno ai tre, +8% ciascuno e assoli +40% per 10 s, un assolo alla volta, e marciano fianco a fianco; SELEZIONA BANDA li prende tutti e tre. Musicisti solitari di strumenti diversi con i cerchi sovrapposti suonano fuori tempo: lì conta solo il bonus più forte. I soldati potenziati mostrano un'icona e la percentuale sopra la testa (Impostazioni > SEGNI BONUS BANDA). Uccidi i musicisti e la musica si ferma.
+
+> BAND!
+it BANDA!
+
+> BAND
+it BANDA
+
+> out of step
+it fuori tempo
+
+> %s, band
+it %s, banda
+
+> %s SOLO
+it ASSOLO %s
+
+> %s (out of step: not counted)
+it %s (fuori tempo: non conta)
+
+> speed
+it velocità
+
+> melee
+it mischia
+
+> reload
+it ricarica
+
+> A musician on his own plays +%d%% %s in his ring. A Drummer, a Fifer and a Piper standing together make a BAND: stronger (+%d%%, solos +%d%%) but in one spot.
+it Un musicista da solo suona +%d%% %s nel suo cerchio. Un Tamburino, un Pifferaio e un Cornamusiere insieme formano una BANDA: più forte (+%d%%, assoli +%d%%) ma in un solo punto.
+
+> Plays: %s
+it Suona: %s
+
+> In a BAND: +%d%% %s (solo +%d%%) · in step · %d tiles
+it In BANDA: +%d%% %s (assolo +%d%%) · a tempo · %d caselle
+
+> Alone: +%d%% %s (solo +%d%%) · %d tiles
+it Da solo: +%d%% %s (assolo +%d%%) · %d caselle
+
+> OUT OF STEP with another musician: only the stronger buff counts where their rings meet
+it FUORI TEMPO con un altro musicista: dove i cerchi si incontrano conta solo il bonus più forte
+
+> SOLO: %d s
+it ASSOLO: %d s
+
+> solo again in %d s
+it di nuovo assolo tra %d s
+
+> One %s plays his solo (Ctrl: every selected %s): %s +%d%% to your soldiers in his ring (%d tiles) for %d s; in a BAND +%d%% for %d s. Then %d s before he can solo again; one solo at a time in a band.
+it Un %s suona il suo assolo (Ctrl: ogni %s selezionato): %s +%d%% ai tuoi soldati nel suo cerchio (%d caselle) per %d s; in una BANDA +%d%% per %d s. Poi %d s prima di poterne fare un altro; un assolo alla volta per banda.
+
+> Select the band
+it Seleziona la banda
+
+> Selects the whole band (its Drummer, Fifer and Piper) of each selected musician, so you can order the three as one. A band forms by itself when a Drummer, a Fifer and a Piper stand within each other's rings.
+it Seleziona l'intera banda (Tamburino, Pifferaio e Cornamusiere) di ogni musicista selezionato, così puoi dare ordini ai tre come uno solo. Una banda si forma da sola quando un Tamburino, un Pifferaio e un Cornamusiere stanno l'uno nei cerchi dell'altro.
+
+> Not in a band: stand a Drummer, a Fifer and a Piper together (each within the others' rings).
+it Non è in una banda: metti insieme un Tamburino, un Pifferaio e un Cornamusiere (ognuno nei cerchi degli altri).
+
+> SELECT BAND
+it SELEZIONA BANDA
+
+> BAND BUFF MARKS
+it SEGNI BONUS BANDA
+
+> SELECTED
+it SELEZIONATI
+
+> The %s is playing his solo.
+it Il %s sta suonando il suo assolo.
+
+> Band
+it Banda

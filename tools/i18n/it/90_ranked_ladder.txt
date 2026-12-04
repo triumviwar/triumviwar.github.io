@@ -1,0 +1,151 @@
+# Italian for tools/i18n/90_ranked_ladder.txt (see docs/more_languages.md)
+
+> Ranked 1v1 on our servers: the match runs on a server, not on either player's device, so neither side can see through the fog or fake a result. Your rating moves with every match (the first 5 are placement matches). If your connection drops, the game joins your match again by itself.
+it 1v1 classificato sui nostri server: la partita gira su un server, non sul dispositivo di uno dei giocatori, quindi nessuno può vedere attraverso la nebbia di guerra o falsificare un risultato. Il tuo punteggio cambia a ogni partita (le prime 5 sono partite di piazzamento). Se la connessione cade, il gioco rientra da solo nella tua partita.
+
+> MY MATCHES
+it LE MIE PARTITE
+
+> SEASONS
+it STAGIONI
+
+> YOUR RANKED MATCH IS STILL GOING
+it LA TUA PARTITA CLASSIFICATA È ANCORA IN CORSO
+
+> REJOIN THE MATCH
+it RIENTRA NELLA PARTITA
+
+> That match is over.
+it Quella partita è finita.
+
+> AUTO
+it AUTO
+
+> %d ms
+it %d ms
+
+> OCEANIA
+it OCEANIA
+
+> After 30 s, also meet players from other regions
+it Dopo 30 s, incontra anche giocatori di altre regioni
+
+> Too many requests: wait a little and try again.
+it Troppe richieste: aspetta un po' e riprova.
+
+> You play %s in %s. A match is found for a rating close to yours; the longer the wait, the wider the search.
+it Giochi con %s in %s. Si cerca una partita con un punteggio vicino al tuo; più a lungo aspetti, più si allarga la ricerca.
+
+> ‹ OLDER
+it ‹ PIÙ VECCHIE
+
+> NEWER ›
+it PIÙ RECENTI ›
+
+> (ended)
+it (terminata)
+
+> A season lasts a few months. When a new one starts, your rating comes halfway back to 1500 and you play again from there; the old leaderboards stay.
+it Una stagione dura qualche mese. Quando ne inizia una nuova, il tuo punteggio torna a metà strada verso 1500 e riparti da lì; le vecchie classifiche restano.
+
+> NOW
+it ORA
+
+> ends %s
+it termina %s
+
+> You did not play this season.
+it Non hai giocato in questa stagione.
+
+> Rating %d · %d matches, %d won, %d lost
+it Punteggio %d · %d partite, %d vinte, %d perse
+
+> #%d
+it #%d
+
+> in placement
+it in piazzamento
+
+> No ranked matches yet.
+it Ancora nessuna partita classificata.
+
+> v
+it contro
+
+> (forfeit)
+it (a tavolino)
+
+> REPORT
+it SEGNALA
+
+> REPORT A PLAYER
+it SEGNALA UN GIOCATORE
+
+> REPORT YOUR OPPONENT IN THIS MATCH
+it SEGNALA IL TUO AVVERSARIO IN QUESTA PARTITA
+
+> CHEATING
+it IMBROGLIO
+
+> ABUSE IN CHAT
+it ABUSI IN CHAT
+
+> DID NOT PLAY
+it NON HA GIOCATO
+
+> SMURF ACCOUNT
+it ACCOUNT SMURF
+
+> What happened? (optional)
+it Cos'è successo? (facoltativo)
+
+> SEND THE REPORT
+it INVIA LA SEGNALAZIONE
+
+> Thank you: a person will look at the match's replay.
+it Grazie: una persona guarderà il replay della partita.
+
+> (the other player left and did not come back: a forfeit)
+it (l'altro giocatore se n'è andato e non è tornato: sconfitta a tavolino)
+
+> (you left and did not come back in time: a forfeit)
+it (te ne sei andato e non sei tornato in tempo: sconfitta a tavolino)
+
+> Connection lost: getting back into the match (%d s)...
+it Connessione persa: rientro nella partita (%d s)...
+
+> Could not get back into the match: it counts as a loss. MENU > QUIT TO MENU to leave.
+it Impossibile rientrare nella partita: conta come sconfitta. MENU > ESCI AL MENU per uscire.
+
+> The match is over: the server no longer holds a seat for you. MENU > QUIT TO MENU to leave.
+it La partita è finita: il server non ti tiene più il posto. MENU > ESCI AL MENU per uscire.
+
+> You are back: the match goes on once your game has loaded.
+it Sei tornato: la partita riprende appena il tuo gioco ha caricato.
+
+> %s lost the connection: waiting %d s for them to come back.
+it %s ha perso la connessione: si attende %d s che torni.
+
+> The match waits for the player who lost the connection.
+it La partita attende il giocatore che ha perso la connessione.
+
+> you are already in a match
+it sei già in una partita
+
+> you already reported that match
+it hai già segnalato quella partita
+
+> you did not play that match
+it non hai giocato quella partita
+
+> that match is too old to report
+it quella partita è troppo vecchia per essere segnalata
+
+> The ranked server is restarting for an update: try again in a few minutes.
+it Il server classificato si sta riavviando per un aggiornamento: riprova fra qualche minuto.
+
+> Loading...
+it Caricamento...
+
+> AFRICA
+it AFRICA

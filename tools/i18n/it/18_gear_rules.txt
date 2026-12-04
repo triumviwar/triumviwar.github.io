@@ -1,0 +1,109 @@
+# Italian for tools/i18n/18_gear_rules.txt (see docs/more_languages.md)
+
+> Heavy Works
+it Officina Pesante
+
+> The Clockwork's barracks for the light machines: a long hall that assembles Clock Soldiers on a hanging line, and Springers and Netters once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension). On its SMALL gear it trains 15% faster, on its BIG gear 15% slower. It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+it La caserma del Meccanismo per le macchine leggere: un lungo capannone che assembla i Soldati a molla su una linea sospesa, e Saltatori e Lanciareti quando uno Scappamento funziona e l'anello di una Molla Motrice si ingrana con il suo (costano Tensione). Sull'ingranaggio PICCOLO addestra il 15% più in fretta, su quello GRANDE il 15% più lentamente. Ricerca MURO DI SCUDI (lo SCUDO AVANTI dei Soldati a molla; anche questo costa Tensione). Deve restare collegata al campo di ingranaggi.
+
+> The yard of the heavy machines: under its gantry crane it assembles Pendulums, Spring Ballistas and Great Winders, and you can watch each one rise in the bay. It sits on a BIG gear only (slow and strong: the heavy torque), and everything it makes costs Tension, so its gear ring must mesh with a Mainspring's ring, else it stands idle (NEEDS MAINSPRING). Needs a working Escapement.
+it Il cantiere delle macchine pesanti: sotto la sua gru a portale assembla Pendoli, Baliste a molla e Grandi Caricatori, e puoi vederli sorgere nella baia. Sta solo su un ingranaggio GRANDE (lento e forte: la coppia pesante), e tutto ciò che produce costa Tensione, quindi il suo anello deve ingranarsi con quello di una Molla Motrice, altrimenti resta ferma (SERVE MOLLA MOTRICE). Richiede uno Scappamento funzionante.
+
+> Static defence: its head turns to the nearest enemy and fires big screws at ground and air alike. SMALL gear: quick light screws. BIG gear: slow heavy screws, better against armour. Each turret claims a circle of ground 4 tiles round it, and two turrets' circles may not overlap: its spring draws every bit of force from the gears under it. Must stay linked to the gear field or it does not fire. Needs a Light Works.
+it Difesa fissa: la testa si gira verso il nemico più vicino e spara grosse viti contro bersagli a terra e in volo. Ingranaggio PICCOLO: viti leggere e rapide. Ingranaggio GRANDE: viti pesanti e lente, migliori contro l'armatura. Ogni torretta occupa un cerchio di terreno di 4 caselle attorno a sé, e i cerchi di due torrette non possono sovrapporsi: la sua molla trae tutta la forza dagli ingranaggi sotto di lei. Deve restare collegata al campo di ingranaggi, altrimenti non spara. Richiede un'Officina Leggera.
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or use abilities for 4 s (it can still attack what is in its reach); a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works. Costs Tension.
+it Un basso tamburo di ferro su quattro zampe corte con un cannone a molla in cima: lancia una RETE di catene zavorrata su un nemico, che per 4 s non può muoversi né usare abilità (può ancora attaccare ciò che ha a portata); un volante catturato scende a terra per quel tempo, dove chiunque può colpirlo. Da solo sceglie il nemico più pericoloso a portata non ancora catturato (clic destro su uno per sceglierlo tu). Ricarica lunga, ed è fragile: tienilo dietro la linea. Prodotto in un'Officina Leggera il cui anello si ingrana con quello di una Molla Motrice, quando uno Scappamento funziona. Costa Tensione.
+
+> A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep low in turn, like scythes at ankle height, and every blow cuts EVERY enemy on the ground in the wide arc in front of it (never your own units), light units hardest. Slow and tough; it cannot reach flyers. Made at the Heavy Works (once an Escapement works). Costs Tension.
+it Un'alta torre dell'orologio su lunghe gambe con due braccia, ognuna un grosso peso con una lama a mezzaluna: falciano basse a turno, come falci all'altezza delle caviglie, e ogni colpo taglia OGNI nemico a terra nell'ampio arco davanti a sé (mai le tue unità), le unità leggere più di tutte. Lento e robusto; non raggiunge i volanti. Prodotto nell'Officina Pesante (quando uno Scappamento funziona). Costa Tensione.
+
+> A bolt thrower on cog wheels: its spring fires a giant screw in a straight line that goes THROUGH its target into one or two behind it. Hard on armoured units and buildings, poor against swarms of light units, and it cannot shoot anything closer than 2 tiles or in the air. No set-up: it fires as soon as it stops, and on the move at what is ahead of it, but the spring is wound again only while it stands (a slow reload). One Winder is built in; up to 4 more can BOARD it: each makes it reload and move 10% faster. They push it and crank it, and they can be shot. Made at the Heavy Works (once an Escapement works). Costs Tension.
+it Un lanciadardi su ruote dentate: la sua molla spara una vite gigante in linea retta che ATTRAVERSA il bersaglio e colpisce uno o due dietro di lui. Forte contro unità corazzate ed edifici, scarso contro sciami di unità leggere, e non può colpire nulla più vicino di 2 caselle né in volo. Nessuna preparazione: spara appena si ferma, e in movimento a ciò che ha davanti, ma la molla si ricarica solo da ferma (ricarica lenta). Ha un Caricatore incorporato; fino ad altri 4 possono SALIRE A BORDO: ognuno la fa ricaricare e muovere il 10% più in fretta. La spingono e la caricano, e possono essere colpiti. Prodotta nell'Officina Pesante (quando uno Scappamento funziona). Costa Tensione.
+
+> Winds TENSION, the Clockwork's second resource: a little by itself, more for every Winder cranking it (SMALL gear: up to 3; BIG gear: up to 6, more in all at 5 or 6). Each Mainspring stores 200 Tension (big: 400): winding stops when you hold what your Mainsprings store. It also DRIVES the rings that mesh with it, like the Clocktower. Anything that costs Tension is made only where a Mainspring's ring meshes: the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters. Must stay linked to the gear field.
+it Carica la TENSIONE, la seconda risorsa del Meccanismo: un po' da sola, di più per ogni Caricatore che gira la manovella (ingranaggio PICCOLO: fino a 3; GRANDE: fino a 6, di più in totale con 5 o 6). Ogni Molla Motrice accumula 200 Tensione (grande: 400): la carica si ferma quando hai quanto le tue Molle Motrici possono accumulare. Inoltre MUOVE gli anelli che si ingranano con lei, come la Torre dell'Orologio. Tutto ciò che costa Tensione si produce solo dove si ingrana l'anello di una Molla Motrice: lo Scappamento, la Voliera, l'Officina Pesante e un'Officina Leggera per i suoi Saltatori e Lanciareti. Deve restare collegata al campo di ingranaggi.
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring. Each Mainspring stores 200 Tension (big gear: 400): winding stops when you hold what your Mainsprings store. It pays for the strong things: the Springer, the Swift, the Netter, the Pendulum, the Spring Ballista, the Clock Aviary and the research. Anything that costs Tension is made only at a building whose gear ring meshes with a Mainspring's: the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters.
+it La seconda risorsa del Meccanismo, caricata dai Caricatori che girano la manovella di una Molla Motrice. Ogni Molla Motrice accumula 200 Tensione (ingranaggio grande: 400): la carica si ferma quando hai quanto le tue Molle Motrici possono accumulare. Paga le cose forti: il Saltatore, il Cuculo, il Lanciareti, il Pendolo, la Balista a molla, la Voliera e le ricerche. Tutto ciò che costa Tensione si produce solo in un edificio il cui anello si ingrana con quello di una Molla Motrice: lo Scappamento, la Voliera, l'Officina Pesante e un'Officina Leggera per i suoi Saltatori e Lanciareti.
+
+> Working: its ring meshes with a Mainspring. Springers and Netters can be made at a Light Works whose ring meshes with a Mainspring, Pendulums and Spring Ballistas at a Heavy Works%s.
+it In funzione: il suo anello si ingrana con una Molla Motrice. Saltatori e Lanciareti si producono in un'Officina Leggera il cui anello si ingrana con una Molla Motrice, Pendoli e Baliste a molla in un'Officina Pesante%s.
+
+> A Pendulum needs the heavy torque of the BIG gear: only the Heavy Works runs on it.
+it Un Pendolo richiede la coppia pesante dell'ingranaggio GRANDE: solo l'Officina Pesante ci funziona.
+
+> The %s runs only on its big gear: the heavy torque.
+it %s funziona solo sul suo ingranaggio grande: la coppia pesante.
+
+> The Heavy Works stands idle: mesh its gear ring with a Mainspring's.
+it L'Officina Pesante è ferma: ingrana il suo anello con quello di una Molla Motrice.
+
+> The Heavy Works is unlinked: its gear ring must mesh with the gear field.
+it L'Officina Pesante è scollegata: il suo anello deve ingranarsi con il campo di ingranaggi.
+
+> Too near a Ratchet Turret: each turret's spring draws all the force from the gears in its circle (4 tiles round it), and two turrets' circles may not overlap.
+it Troppo vicino a una Torretta a Cricchetto: la molla di ogni torretta trae tutta la forza dagli ingranaggi nel suo cerchio (4 caselle attorno), e i cerchi di due torrette non possono sovrapporsi.
+
+> TOO NEAR A TURRET
+it TROPPO VICINO A TORRETTA
+
+> Big gear only: slow and strong, the heavy torque.
+it Solo ingranaggio grande: lento e forte, la coppia pesante.
+
+> Big gear: works %d%% slower, reaches farther.
+it Ingranaggio grande: lavora il %d%% più lentamente, arriva più lontano.
+
+> Small gear: works %d%% faster.
+it Ingranaggio piccolo: lavora il %d%% più in fretta.
+
+> Big gear: slow heavy screws, %d every %.1f s: better against armour.
+it Ingranaggio grande: viti pesanti e lente, %d ogni %.1f s: migliori contro l'armatura.
+
+> Small gear: quick light screws, %d every %.1f s.
+it Ingranaggio piccolo: viti leggere e rapide, %d ogni %.1f s.
+
+> Big gear: up to %d Winders, %.1f cogs a second at full crew.
+it Ingranaggio grande: fino a %d Caricatori, %.1f ingranaggi al secondo a equipaggio pieno.
+
+> Small gear: up to %d Winders, %.1f cogs a second at full crew.
+it Ingranaggio piccolo: fino a %d Caricatori, %.1f ingranaggi al secondo a equipaggio pieno.
+
+> Big gear: up to %d Winders, stores %d Tension.
+it Ingranaggio grande: fino a %d Caricatori, accumula %d Tensione.
+
+> Small gear: up to %d Winders, stores %d Tension.
+it Ingranaggio piccolo: fino a %d Caricatori, accumula %d Tensione.
+
+> Big gear: turns slow and works heavy and strong; a bigger ring that reaches farther.
+it Ingranaggio grande: gira lento e lavora pesante e forte; un anello più grande che arriva più lontano.
+
+> Small gear: turns fast and works quick and light; a smaller ring.
+it Ingranaggio piccolo: gira veloce e lavora rapido e leggero; un anello più piccolo.
+
+> GEAR VIEW
+it VISTA INGRANAGGI
+
+> Gear view
+it Vista ingranaggi
+
+> Shows the whole gear network: the drivers glow gold, every ring is tinted by how well it works (green full speed, lime 90%, yellow 80%, orange 70%, red stopped), each Mainspring's reach is outlined and the turrets' circles are drawn. Key: `
+it Mostra tutta la rete di ingranaggi: i motori brillano d'oro, ogni anello è colorato secondo quanto bene funziona (verde piena velocità, lime 90%, giallo 80%, arancione 70%, rosso fermo), la portata di ogni Molla Motrice è contornata e sono disegnati i cerchi delle torrette. Tasto: `
+
+> GEAR VIEW: green full speed, lime 90%, yellow 80%, orange 70%, red stopped.
+it VISTA INGRANAGGI: verde piena velocità, lime 90%, giallo 80%, arancione 70%, rosso fermo.
+
+> Gear view off.
+it Vista ingranaggi disattivata.
+
+> CLOCKWORK LAB, the GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh, ring to ring, back to the Clocktower's big ring, or it stops (UNLINKED); an idler cog fills a small gap between two rings. Winders crank the Cog Presses for cogs and the Mainspring for Tension. The Light Works trains the army, the Regulator adds supply, the Ratchet Turret shoots at ground and air (each turret claims a circle of ground: no two may overlap). TIER 2: the ESCAPEMENT must mesh with the Mainspring (every Tension user must, or it shows NEEDS MAINSPRING); it unlocks the SPRINGER, which hops, shoots at ground and air and can JUMP (E, then tap a spot; up a cliff you can see only after HIGH LEAP, researched at the Escapement). THE AIR: the CLOCK AVIARY makes SWIFTS, fast flyers that peck other flyers; once TICKING OWL is researched there, a Swift's MORPH TO OWL turns it into a Ticking Owl that swoops on units and bombs buildings. TIER 3: the HEAVY WORKS (always on its big gear, meshing with a Mainspring) assembles PENDULUMS, which cut every enemy in the arc in front of them, and SPRING BALLISTAS; a NETTER's chain net (from the Light Works) stops one enemy for 4 s and brings a flyer down. Press ` or GEAR VIEW on a card to see the whole gear network. New buildings: the ghost shows its ring turning and LINKS / NO LINK / CLASH. SANDBOX, tab CLOCK, spawns the new units. The enemy never attacks.
+it LABORATORIO DEL MECCANISMO, il CAMPO DI INGRANAGGI: ogni edificio del Meccanismo poggia su un anello di ingranaggi a terra che deve ingranarsi, anello dopo anello, fino al grande anello della Torre dell'Orologio, altrimenti si ferma (SCOLLEGATO); un ingranaggio di rinvio colma un piccolo spazio tra due anelli. I Caricatori girano la manovella delle Presse per gli ingranaggi e della Molla Motrice per la Tensione. L'Officina Leggera addestra l'esercito, il Regolatore aggiunge rifornimenti, la Torretta a Cricchetto spara a terra e in volo (ogni torretta occupa un cerchio di terreno: due non possono sovrapporsi). LIVELLO 2: lo SCAPPAMENTO deve ingranarsi con la Molla Motrice (ogni edificio che usa Tensione deve farlo, altrimenti mostra SERVE MOLLA MOTRICE); sblocca il SALTATORE, che saltella, spara a terra e in volo e può SALTARE (E, poi tocca un punto; su un dirupo che puoi vedere solo dopo SALTO ALTO, ricercato allo Scappamento). IL CIELO: la VOLIERA produce i CUCULI, volanti veloci che beccano gli altri volanti; una volta ricercato lì il GUFO TIC-TAC, TRASFORMA IN GUFO muta un Cuculo in un Gufo Tic-Tac che piomba sulle unità e bombarda gli edifici. LIVELLO 3: l'OFFICINA PESANTE (sempre sul suo ingranaggio grande, ingranata con una Molla Motrice) assembla i PENDOLI, che tagliano ogni nemico nell'arco davanti a sé, e le BALISTE A MOLLA; la rete di catene di un LANCIARETI (dall'Officina Leggera) blocca un nemico per 4 s e abbatte un volante. Premi ` o VISTA INGRANAGGI su una scheda per vedere tutta la rete di ingranaggi. Nuovi edifici: la sagoma mostra il suo anello che gira e COLLEGATO / NESSUN COLLEGAMENTO / CONFLITTO. SANDBOX, scheda CLOCK, genera le nuove unità. Il nemico non attacca mai.
+
+> One tap: you as the Clockwork on an open test map against a computer that never attacks, with plenty of cogs, the gear field on show (the Clocktower with two Cog Presses, a Mainspring, a Light Works, a Regulator and a Ratchet Turret meshing round it, an Escapement meshing with the Mainspring, a Clock Aviary, a Heavy Works, four Clock Soldiers, three Springers, two Pendulums, two Netters, three Swifts and a Ticking Owl) and every new experimental unit and building unlocked. Spawn anything from the SANDBOX panel. For trying the gear field and the experimental Clockwork roster.
+it Un tocco: tu come Meccanismo su una mappa di prova aperta contro un computer che non attacca mai, con tanti ingranaggi, il campo di ingranaggi in mostra (la Torre dell'Orologio con due Presse, una Molla Motrice, un'Officina Leggera, un Regolatore e una Torretta a Cricchetto ingranati attorno, uno Scappamento ingranato con la Molla Motrice, una Voliera, un'Officina Pesante, quattro Soldati a molla, tre Saltatori, due Pendoli, due Lanciareti, tre Cuculi e un Gufo Tic-Tac) e ogni nuova unità ed edificio sperimentale sbloccati. Genera qualunque cosa dal pannello SANDBOX. Per provare il campo di ingranaggi e le unità sperimentali del Meccanismo.
+
+> The Clockwork's winding machine on cog wheels, big and slow, with no weapon. It keeps the army around it WOUND: every construct near it (the ring on the ground) slowly winds up, so they do not run down off the gear ground, and run-down ones wake again. MEND: with its key arm it mends hurt Clockwork units one at a time, faster than a Winder (it costs cogs, like a repair). SWEEP: standing idle, it rolls to the Clockwork WRECKS near it (yours, and the enemy's against the Clockwork), sweeps them up with its rollers and turns them into COGS for you (30% of the unit's cog price), then rolls back; it keeps away from wrecks with enemies near them. Both are automatic; press them to switch them off. SCATTER COGS: its hopper flings cogs, bolts and springs onto a spot, and enemies on the ground in the litter move 40% slower for 15 s. Made at the Heavy Works (once an Escapement works). Costs Tension.
+it La macchina caricatrice del Meccanismo su ruote dentate, grande e lenta, senza armi. Tiene CARICO l'esercito attorno a sé: ogni costrutto vicino (l'anello a terra) si carica piano, così non si scarica lontano dal terreno degli ingranaggi, e quelli scarichi si risvegliano. RIPARA: con il braccio a chiave ripara le unità del Meccanismo ferite una alla volta, più in fretta di un Caricatore (costa ingranaggi, come una riparazione). RACCOGLI: quando è inattiva, rotola verso i RELITTI del Meccanismo vicini (i tuoi, e quelli nemici contro il Meccanismo), li raccoglie con i rulli e li trasforma in INGRANAGGI per te (il 30% del costo in ingranaggi dell'unità), poi torna indietro; si tiene lontana dai relitti con nemici vicino. Entrambe sono automatiche; premile per disattivarle. SPARGI INGRANAGGI: la sua tramoggia lancia ingranaggi, bulloni e molle su un punto, e i nemici a terra in mezzo ai rottami si muovono il 40% più lentamente per 15 s. Prodotta nell'Officina Pesante (quando uno Scappamento funziona). Costa Tensione.
+
+> GEAR VIEW (the Clockwork): the ` key (left of 1) shows the whole gear network: the drivers, how well every ring works, each Mainspring's reach and the turret circles. On a phone, tap GEAR VIEW on any Clockwork building's card.
+it VISTA INGRANAGGI (il Meccanismo): il tasto ` (a sinistra dell'1) mostra tutta la rete di ingranaggi: i motori, quanto bene funziona ogni anello, la portata di ogni Molla Motrice e i cerchi delle torrette. Su telefono, tocca VISTA INGRANAGGI sulla scheda di qualsiasi edificio del Meccanismo.

@@ -1,0 +1,31 @@
+# Italian for tools/i18n/36_gear_pick.txt (see docs/more_languages.md)
+
+> BIG GEAR: +%d cogs, +%d s to build, a wider ring.
+it INGRANAGGIO GRANDE: +%d ingranaggi, +%d s di costruzione, anello più ampio.
+
+> SMALL GEAR: its own price, a smaller ring.
+it INGRANAGGIO PICCOLO: il suo prezzo, anello più piccolo.
+
+> Big gear (press for small)
+it Ingranaggio grande (premi per il piccolo)
+
+> Small gear (press for big)
+it Ingranaggio piccolo (premi per il grande)
+
+> Pick the ring it is built on, now and only now: it can't be changed later.
+it Scegli l'anello su cui è costruito, ora e solo ora: non si può cambiare dopo.
+
+> Big gear: a wider ring that reaches farther.
+it Ingranaggio grande: un anello più ampio che arriva più lontano.
+
+> The big ring costs %d cogs more, takes %d s longer to build and needs more room: it may not cut into another ring.
+it L'anello grande costa %d ingranaggi in più, richiede %d s in più per la costruzione e più spazio: non può intersecare un altro anello.
+
+> Small: %d cogs, %d s  ·  Big: %d cogs, %d s
+it Piccolo: %d ingranaggi, %d s  ·  Grande: %d ingranaggi, %d s
+
+> Placed on a SMALL or a BIG gear (G while placing; fixed once placed): the big one costs %d cogs more and takes %d s longer.
+it Posato su un ingranaggio PICCOLO o GRANDE (G durante il posizionamento; fisso una volta posato): il grande costa %d ingranaggi in più e richiede %d s in più.
+
+> THE GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh with your field. You pick its ring when you place it, and only then: SMALL GEAR or BIG GEAR (the G key, or the button on the card while placing; each kind remembers your last pick). A big ring costs 25 cogs more, takes 4 s longer to build and needs more room: it may not cut into another ring. It changes the building: a Cog Press takes up to 8 Winders for 10 cogs a second (small: 5 for 7.2), a Mainspring 6 Winders and stores 400 Tension (small: 3 and 200), a Ratchet Turret fires slow heavy screws, better against armour, and the Light Works, the Escapement and the Clock Aviary work slower (small: faster). The Heavy Works, where the Pendulums and the Spring Ballistas are assembled, always sits on a BIG ring (the heavy torque). Anything that costs Tension is made only where a Mainspring's ring meshes; those buildings stand on a brass floor plate, and a small spring mark over it shows that a Mainspring feeds it Tension (hover the mark to read it). Each Ratchet Turret claims a circle of ground 4 tiles round it: two turrets' circles may not overlap. The ` key, or GEAR VIEW on a Clockwork building's card, shows the whole network.
+it IL CAMPO DI INGRANAGGI: ogni edificio del Meccanismo poggia su un anello di ingranaggi a terra che deve ingranarsi con il tuo campo. Scegli il suo anello quando lo posizioni, e solo allora: INGRANAGGIO PICCOLO o INGRANAGGIO GRANDE (il tasto G, o il pulsante sulla scheda durante il posizionamento; ogni tipo ricorda la tua ultima scelta). Un anello grande costa 25 ingranaggi in più, richiede 4 s in più e più spazio: non può intersecare un altro anello. Cambia l'edificio: una Pressa accoglie fino a 8 Caricatori per 10 ingranaggi al secondo (piccolo: 5 per 7.2), una Molla Motrice 6 Caricatori e accumula 400 Tensione (piccolo: 3 e 200), una Torretta a Cricchetto spara viti pesanti e lente, migliori contro l'armatura, e l'Officina Leggera, lo Scappamento e la Voliera lavorano più lentamente (piccolo: più in fretta). L'Officina Pesante, dove si assemblano i Pendoli e le Baliste a molla, poggia sempre su un anello GRANDE (la coppia pesante). Tutto ciò che costa Tensione si produce solo dove si ingrana l'anello di una Molla Motrice; quegli edifici poggiano su una piastra d'ottone, e un piccolo segno a molla sopra indica che una Molla Motrice li alimenta di Tensione (passa il mouse sul segno per leggerlo). Ogni Torretta a Cricchetto occupa un cerchio di terreno di 4 caselle attorno a sé: i cerchi di due torrette non possono sovrapporsi. Il tasto `, o VISTA INGRANAGGI sulla scheda di un edificio del Meccanismo, mostra tutta la rete.

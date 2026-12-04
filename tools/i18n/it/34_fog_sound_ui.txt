@@ -1,0 +1,52 @@
+# Italian for tools/i18n/34_fog_sound_ui.txt (see docs/more_languages.md)
+
+> The Clockwork's money: everything is bought with cogs. Winders winding a Cog Press press them out of its Clocktower's brass; the Clocktower takes them in at once. A Clocktower's brass runs out, and spent brass pays nothing: build a new Clocktower by fresh brass.
+it La moneta del Meccanismo: tutto si compra con gli ingranaggi. I Caricatori che caricano una Pressa li stampano dall'ottone della sua Torre dell'Orologio; la Torre li incassa subito. L'ottone di una Torre dell'Orologio si esaurisce, e l'ottone esaurito non rende nulla: costruisci una nuova Torre dell'Orologio vicino a ottone fresco.
+
+> Each Clocktower's SPRING LIFE runs down as its Mainspring winds: it winds less and less, and only %d%% once spent (the Mainspring is FATIGUED). A new Clocktower brings full strength back.
+it La VITA DELLA MOLLA di ogni Torre dell'Orologio si consuma man mano che la sua Molla Motrice carica: carica sempre meno, e solo il %d%% una volta esaurita (la Molla Motrice è AFFATICATA). Una nuova Torre dell'Orologio riporta la piena forza.
+
+> Gold pays for everything. Labourers on Farms bring in the harvests from their Town Hall's soil. The soil runs out, and spent soil pays nothing: expand to a fresh Town Hall.
+it L'oro paga tutto. I Manovali nelle Fattorie portano i raccolti dal suolo del loro Municipio. Il suolo si esaurisce, e il suolo esaurito non rende nulla: espanditi verso un nuovo Municipio.
+
+> Black powder: Musketeers, Field Cannons and Mortars cost it, and soldiers refill their shots from it. Labourers grind it at a Powder Mill from its Town Hall's saltpetre: the Mill grinds less as the saltpetre runs down, and only %d%% once it is spent (and only while worked). A new Town Hall brings full strength back.
+it Polvere da sparo: la costano Moschettieri, Cannoni da campagna e Mortai, e i soldati vi ricaricano i colpi. I Manovali la macinano in un Polverificio dal salnitro del suo Municipio: il Polverificio macina meno man mano che il salnitro cala, e solo il %d%% una volta esaurito (e solo se ci si lavora). Un nuovo Municipio riporta la piena forza.
+
+> Food pays for everything. Grubs carry it from the Rootmaws (and food piles) to the Brood Mother: longer trips pay more. A Rootmaw's ground runs out, and spent ground pays nothing: root Rootmaws on fresh ground. Her swamp holds 3 Rootmaws, each rooted Mound Turtle's 2.
+it Il cibo paga tutto. Le larve lo portano dalle Fauceradici (e dai mucchi di cibo) alla Madre della Covata: i viaggi più lunghi rendono di più. Il terreno di una Fauceradice si esaurisce, e il terreno esaurito non rende nulla: radica le Fauceradici su terreno fresco. La sua palude accoglie 3 Fauceradici, quella di ogni Tartaruga Tumulo radicata 2.
+
+> Spoils pay for the big creatures, the fathers and the Mother's growing. Grubs on HARVEST carry bodies (friend or foe) to the Brood Mother, and she devours the creatures offered up (SACRIFICE). Bodies never run out, but they rot after 2 minutes.
+it Le spoglie pagano le grandi creature, i padri e la crescita della Madre. Le larve in RACCOLTA portano i corpi (amici o nemici) alla Madre della Covata, che divora le creature offerte (SACRIFICIO). I corpi non finiscono mai, ma marciscono dopo 2 minuti.
+
+> Income: about %d a minute (over the last minute).
+it Entrate: circa %d al minuto (nell'ultimo minuto).
+
+> %d of them lack it: one click sends ONE of them (Ctrl+click: all): he pays, walks to the nearest Barracks, Armoury or Powder Wagon and gets %s there (%d s). Another order calls it off, paid back.
+it A %d di loro manca: un clic ne manda UNO (Ctrl+clic: tutti): paga, va alla Caserma, all'Armeria o al Carro della polvere più vicini e lì ottiene %s (%d s). Un altro ordine lo annulla, con rimborso.
+
+> One Swift of the selection (Ctrl+click: each one) is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs; CANCEL MORPH pays it back.
+it Un Cuculo della selezione (Ctrl+clic: ciascuno) viene ricostruito in un Gufo Tic-Tac: un volante pesante e lento che piomba sulle unità con gli artigli e bombarda gli edifici (non può colpire i volanti). Resta sospeso sul posto e non può combattere mentre si trasforma; ANNULLA TRASFORMAZIONE lo rimborsa.
+
+> One Swift of the selection (Ctrl+click: each one) is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs. Needs TICKING OWL, researched at a Clock Aviary.
+it Un Cuculo della selezione (Ctrl+clic: ciascuno) viene ricostruito in un Gufo Tic-Tac: un volante pesante e lento che piomba sulle unità con gli artigli e bombarda gli edifici (non può colpire i volanti). Resta sospeso sul posto e non può combattere mentre si trasforma. Richiede GUFO TIC-TAC, ricercato in una Voliera.
+
+> Workers: %d / %d on %d %s
+it Lavoratori: %d / %d su %d %s
+
+> Grubs: %d / %d on %d Rootmaws and food piles
+it Larve: %d / %d su %d Fauceradici e mucchi di cibo
+
+> Grubs harvesting: %d
+it Larve in raccolta: %d
+
+> Farms
+it Fattorie
+
+> Powder Mills
+it Polverifici
+
+> Cog Presses
+it Presse
+
+> Mainsprings
+it Molle Motrici

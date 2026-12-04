@@ -1,0 +1,526 @@
+# Italian for tools/i18n/campaign/d11_siege.txt (see docs/more_languages.md)
+
+> The earthworks
+it I terrapieni
+
+> A gate of Concórdia
+it Una porta di Concórdia
+
+> The wall's scaffolding (unfinished)
+it Le impalcature del muro (incompiuto)
+
+> Concórdia's wall
+it Il muro di Concórdia
+
+> The postern of the old quarter
+it La postierla del quartiere vecchio
+
+> The siege park's magazine
+it La polveriera del parco d'assedio
+
+> The camp's barracks
+it La caserma del campo
+
+> The camp's armoury
+it L'armeria del campo
+
+> The siege train's foundry
+it La fonderia del treno d'assedio
+
+> The camp's horse lines
+it Le scuderie del campo
+
+> The column's tents
+it Le tende della colonna
+
+> The arsenal's tower
+it La torre dell'arsenale
+
+> The siege park's magazine (in the camp) must stand.
+it La polveriera del parco d'assedio (nel campo) deve restare in piedi.
+
+> THE LINES: your pioneers (the Labourers) dig the earthworks marked before the three gates. Select them and right-click a marked palisade. Then set the guns behind the earthworks.
+it LE LINEE: i tuoi zappatori (i Manovali) scavano i terrapieni segnati davanti alle tre porte. Selezionali e fai clic destro su una palizzata segnata. Poi piazza i cannoni dietro i terrapieni.
+
+> Dig the marked earthworks with the pioneers; guns behind them.
+it Scava i terrapieni segnati con gli zappatori; i cannoni dietro.
+
+> The city comes out at nightfall: {clock:dusk}.
+it La città esce al calar della notte: {clock:dusk}.
+
+> At the camp's Armoury (north of the camp) research PREPARED CHARGES, then the GUNNER'S QUADRANT: your guns reload faster and reach farther.
+it All'Armeria del campo (a nord del campo) ricerca CARICHE PREPARATE, poi il QUADRANTE DEL CANNONIERE: i tuoi cannoni ricaricano più in fretta e tirano più lontano.
+
+> Armoury: research PREPARED CHARGES, then the QUADRANT.
+it Armeria: ricerca CARICHE PREPARATE, poi il QUADRANTE.
+
+> Keep Jakob alive: he hears the city's ticking. Nothing will bring him back if he falls.
+it Tieni in vita Jakob: sente il ticchettio della città. Nulla lo riporterà indietro se cade.
+
+> Knock down a gate with the guns. The weak ones are marked (their stop-works were taken out).
+it Abbatti una porta con i cannoni. Quelle deboli sono segnate (i loro fermi sono stati tolti).
+
+> THE SORTIES: the city comes out of its gates at the batteries. Beat each sortie back and keep the guns. Sortie {sortie_n} of 3.
+it LE SORTITE: la città esce dalle porte contro le batterie. Respingi ogni sortita e salva i cannoni. Sortita {sortie_n} di 3.
+
+> Beat back the sorties at the batteries ({sortie_n} of 3).
+it Respingi le sortite alle batterie ({sortie_n} di 3).
+
+> Full day in {clock:dawn}.
+it Giorno pieno tra {clock:dawn}.
+
+> THE MINE: bring at least two pioneers (Labourers) to the old mine's mouth in the north of the camp (pinged). They go down the galleries under the wall to the great spring's tower.
+it LA MINA: porta almeno due zappatori (Manovali) all'imbocco della vecchia miniera, a nord del campo (segnalato). Scendono per le gallerie sotto il muro fino alla torre della grande molla.
+
+> Two pioneers to the old mine's mouth (north of the camp).
+it Due zappatori all'imbocco della vecchia miniera (a nord del campo).
+
+> The pioneers are under the ground. Hold the mine's mouth: they reach the spring in {clock:mine}.
+it Gli zappatori sono sottoterra. Tieni l'imbocco della miniera: raggiungono la molla tra {clock:mine}.
+
+> THE GREAT SORTIE: the city comes out with everything. Hold the camp and the siege park until dusk.
+it LA GRANDE SORTITA: la città esce con tutto ciò che ha. Tieni il campo e il parco d'assedio fino al tramonto.
+
+> Hold the camp and the park until dusk.
+it Tieni il campo e il parco fino al tramonto.
+
+> Dusk in {clock:relief}.
+it Tramonto tra {clock:relief}.
+
+> The city's diggers come up by the siege park in {clock:diggers}, with a mine: have men there.
+it Gli scavatori della città sbucano vicino al parco d'assedio tra {clock:diggers}, con una mina: fatti trovare lì con degli uomini.
+
+> BREAK THE SIEGE: blow the siege park's magazine (in the Crown's camp, west), or bring down Father Ferrer, the old priest. Before the Crown's work is done.
+it ROMPI L'ASSEDIO: fai saltare la polveriera del parco d'assedio (nel campo della Corona, a ovest), o abbatti Padre Ferrer, il vecchio sacerdote. Prima che la Corona finisca il suo lavoro.
+
+> Blow the siege park's magazine or bring down Father Ferrer.
+it Fai saltare la polveriera del parco d'assedio o abbatti Padre Ferrer.
+
+> The southern highlands, 2780. The army's southern column lays siege to the city of gears. Father Ferrer comes with it as Rome's witness.
+it Gli altopiani del sud, 2780. La colonna meridionale dell'esercito pone l'assedio alla città degli ingranaggi. Padre Ferrer la segue come testimone di Roma.
+
+> FRESH: the city fought first. Its wall is not finished and its army is out on the roads: a true siege.
+it FRESCA: la città è stata affrontata per prima. Il suo muro non è finito e il suo esercito è fuori sulle strade: un vero assedio.
+
+> GROWN: the city waited a year. Its wall is finished, the bolt-throwers stand on it, owls fly over the camp.
+it CRESCIUTA: la città ha aspettato un anno. Il suo muro è finito, i lanciadardi vi stanno sopra, i gufi volano sul campo.
+
+> The Southern Column
+it La Colonna Meridionale
+
+> Father Ferrer, Jakob, General Ruggieri's siege train and the army's southern column on the plateau before Concórdia; the valley's militia.
+it Padre Ferrer, Jakob, il treno d'assedio del generale Ruggieri e la colonna meridionale dell'esercito sull'altopiano davanti a Concórdia; la milizia della valle.
+
+> The City
+it La Città
+
+> Concórdia: its wall, its works, its machines, and the great spring that drives them.
+it Concórdia: il suo muro, le sue officine, le sue macchine, e la grande molla che le muove.
+
+> Sergeant Ross
+it Il sergente Ross
+
+> The Siege Lines
+it Le Linee d'Assedio
+
+> Father Ferrer was old by then. Rome sent him to the highlands anyway, to see the city of gears with his own eyes.
+it Padre Ferrer era ormai vecchio. Roma lo mandò comunque sugli altopiani, a vedere la città degli ingranaggi con i propri occhi.
+
+> His report is on my desk still. Ferrer never wrote down a thing he had not seen with his own eyes.
+it Il suo rapporto è ancora sulla mia scrivania. Ferrer non mise mai per iscritto nulla che non avesse visto con i propri occhi.
+
+> Concórdia, 2780. The army's southern column came up onto the plateau in the dry winter. General Ruggieri had the guns. I had Rome's letter.
+it Concórdia, 2780. La colonna meridionale dell'esercito salì sull'altopiano nell'inverno secco. Il generale Ruggieri aveva i cannoni. Io avevo la lettera di Roma.
+
+> We had come early. The city had not finished its wall, and its machines were out on the southern roads.
+it Eravamo arrivati presto. La città non aveva finito il muro, e le sue macchine erano fuori sulle strade del sud.
+
+> We came a year late. The wall was finished, brass on timber, and the great bolt-throwers stood on it.
+it Arrivammo con un anno di ritardo. Il muro era finito, ottone su legname, e i grandi lanciadardi vi stavano sopra.
+
+> Jakob had come with me from Fürth, an old man now. He said he could hear the city ticking from the road.
+it Jakob era venuto con me da Fürth, ormai vecchio. Diceva di sentire la città ticchettare già dalla strada.
+
+> Jakob was not with me. I had his log of Nuremberg, and I read it every night by the lantern.
+it Jakob non era con me. Avevo il suo diario di Norimberga, e lo leggevo ogni notte alla luce della lanterna.
+
+> The jungle front had held. The army came south with the river towns safe behind it.
+it Il fronte della giungla aveva tenuto. L'esercito scese a sud con le città del fiume al sicuro alle spalle.
+
+> The jungle front was thin when the army left it. Nobody spoke of it on the road south.
+it Il fronte della giungla era sguarnito quando l'esercito lo lasciò. Nessuno ne parlò sulla strada verso sud.
+
+> Ferrer tells it from the lines. Here it is from inside the wall, where nobody wrote anything down.
+it Ferrer lo racconta dalle linee. Eccolo da dentro il muro, dove nessuno scrisse nulla.
+
+> The plateau is full of the Crown's tents. The city's works turn day and night. Nobody in the council says who gives the orders.
+it L'altopiano è pieno delle tende della Corona. Le officine della città girano giorno e notte. Nessuno nel consiglio dice chi dà gli ordini.
+
+> Dig in, Father. Three batteries, one before each gate. Nobody walks up to that wall in daylight.
+it Trinceratevi, Padre. Tre batterie, una davanti a ogni porta. Nessuno si avvicina a quel muro alla luce del giorno.
+
+> THE LINES: your pioneers (the Labourers) dig the marked earthworks before the three gates. Select them and right-click a marked palisade. Then bring the guns up behind the earthworks.
+it LE LINEE: i tuoi zappatori (i Manovali) scavano i terrapieni segnati davanti alle tre porte. Selezionali e fai clic destro su una palizzata segnata. Poi porta i cannoni dietro i terrapieni.
+
+> The city's machines come out at nightfall. Get the lines dug before then.
+it Le macchine della città escono al calar della notte. Scava le linee prima di allora.
+
+> The north gate and the south gate, Father. Their stop-works are gone. I hear them run on, a beat too fast. They will break first.
+it La porta nord e la porta sud, Padre. I loro fermi non ci sono più. Le sento andare avanti, un battito troppo veloce. Cederanno per prime.
+
+> Jakob marked the two weak gates (pinged). Your guns knock them down sooner than the others.
+it Jakob ha segnato le due porte deboli (segnalate). I tuoi cannoni le abbattono prima delle altre.
+
+> On the wall by the great spring stood an old man in a master's coat. He was watching our guns.
+it Sul muro, presso la grande molla, stava un vecchio con la giubba da maestro. Osservava i nostri cannoni.
+
+> It is the Meister. He does not see us, Father. He is listening to the city.
+it È il Mastro. Non ci vede, Padre. Sta ascoltando la città.
+
+> I asked to come, Father. I know the city's ways in. Let me show them, and then do with me what Rome asks.
+it Ho chiesto io di venire, Padre. Conosco le vie d'accesso alla città. Lasciate che ve le mostri, e poi fate di me ciò che Roma chiede.
+
+> Stand by me and say what you see. That is all Rome asks of you today.
+it Restate accanto a me e dite ciò che vedete. È tutto ciò che Roma vi chiede oggi.
+
+> The valley is here, Father. We fought that city the day it was founded. We will fight it now.
+it La valle è qui, Padre. Abbiamo combattuto quella città il giorno in cui fu fondata. La combatteremo ora.
+
+> A few of the valley came, Father. The rest gave their word to the city once, and keep it.
+it Della valle sono venuti in pochi, Padre. Gli altri un tempo diedero la loro parola alla città, e la mantengono.
+
+> A few machines come out of the north gate at the diggers.
+it Alcune macchine escono dalla porta nord contro gli scavatori.
+
+> Muskets forward! Cover the diggers!
+it Moschetti avanti! Coprite gli scavatori!
+
+> Machines out of the south gate.
+it Macchine dalla porta sud.
+
+> Machines out of the west gate at the diggers.
+it Macchine dalla porta ovest contro gli scavatori.
+
+> Brass owls over the camp: the city sees everything you do. Muskets at them.
+it Gufi d'ottone sopra il campo: la città vede tutto ciò che fai. Moschetti contro di loro.
+
+> Father, the Armoury. Prepared charges, the powder bagged ready, and the gunner's quadrant. My guns will fire faster and farther.
+it Padre, l'Armeria. Cariche preparate, la polvere già insaccata, e il quadrante del cannoniere. I miei cannoni spareranno più in fretta e più lontano.
+
+> The lines are dug. Set the guns behind the earthworks: at nightfall the city comes out.
+it Le linee sono scavate. Piazza i cannoni dietro i terrapieni: al calar della notte la città esce.
+
+> A convoy comes up the valley road with the army's pay: gold every half minute. The camp's Barracks trains Musketeers, its Foundry guns.
+it Un convoglio risale la strada della valle con la paga dell'esercito: oro ogni mezzo minuto. La Caserma del campo addestra Moschettieri, la sua Fonderia cannoni.
+
+> THE BAND: the camp has a drum, a fife and the pipes. Stand the three together just behind the line: they are a BAND, and every soldier in their rings fights better. Keep them out of the fighting: they carry no weapon.
+it LA BANDA: al campo ci sono un tamburo, un piffero e le cornamuse. Metti i tre insieme appena dietro la linea: sono una BANDA, e ogni soldato nei loro cerchi combatte meglio. Tienili fuori dalla mischia: non portano armi.
+
+> These pipes played for Lord Fairleigh at the farm in Virginia. They will play under this wall.
+it Queste cornamuse suonarono per Lord Fairleigh alla fattoria in Virginia. Suoneranno sotto questo muro.
+
+> The fifer is Ned Hollins, the youngest of the Hollins boys of Virginia. He was a child at the farm. He grew up with the army.
+it Il pifferaio è Ned Hollins, il più giovane dei ragazzi Hollins della Virginia. Era un bambino alla fattoria. È cresciuto con l'esercito.
+
+> The fifer is an orphan of the burnt farm in Virginia. He grew up with the army and its fife.
+it Il pifferaio è un orfano della fattoria bruciata in Virginia. È cresciuto con l'esercito e il suo piffero.
+
+> The machines are at the earthworks. Play a band SOLO now: on each musician's card, SOLO. The drum quickens, the fife loads faster, the pipes put weight behind the bayonet.
+it Le macchine sono ai terrapieni. Suona ora un ASSOLO della banda: sulla scheda di ogni musicista, ASSOLO. Il tamburo accelera, il piffero fa ricaricare più in fretta, le cornamuse danno forza alla baionetta.
+
+> Pipes up, lads! Give them the bayonet!
+it Cornamuse, ragazzi! Dategli la baionetta!
+
+> The heaviest sortie of the night. Every solo now.
+it La sortita più pesante della notte. Ogni assolo, ora.
+
+> At the head of the great sortie: a serpent of brass gears as long as a wagon. Round shot and shells break gears off its tail: every gear lost makes it shorter and weaker.
+it In testa alla grande sortita: un serpente di ingranaggi d'ottone lungo quanto un carro. Palle piene e granate gli staccano ingranaggi dalla coda: ogni ingranaggio perso lo rende più corto e più debole.
+
+> Hollweg had found its drawing in his own tower, three years before, in a hand he did not know. Now the city had built it.
+it Hollweg ne aveva trovato il disegno nella sua stessa torre, tre anni prima, in una grafia che non conosceva. Ora la città l'aveva costruito.
+
+> The Heavy Works sends out a BRASS SERPENT at the head of the sortie. It is yours: GROW it with gears from the Heavy Works.
+it L'Officina Pesante manda un SERPENTE D'OTTONE in testa alla sortita. È tuo: fallo CRESCERE con gli ingranaggi dell'Officina Pesante.
+
+> The guns have their prepared charges.
+it I cannoni hanno le loro cariche preparate.
+
+> Night. The city comes out of its gates. THE SORTIES: beat each one back at the batteries.
+it Notte. La città esce dalle sue porte. LE SORTITE: respingile una per una alle batterie.
+
+> We heard them before we saw them: the ticking under the wall, then the gates.
+it Li sentimmo prima di vederli: il ticchettio sotto il muro, poi le porte.
+
+> Brass owls out of the dark, and machines with chains at the west gate.
+it Gufi d'ottone dal buio, e macchine con catene alla porta ovest.
+
+> Dawn. Clock Soldiers out of the north and the south gates.
+it Alba. Soldati a molla dalle porte nord e sud.
+
+> The last sortie, the heaviest, out of the west gate: a Pendulum among them.
+it L'ultima sortita, la più pesante, dalla porta ovest: tra loro un Pendolo.
+
+> Behind them, a bolt-thrower on its cog wheels. Its screw goes through one man into the next.
+it Dietro di loro, un lanciadardi sulle sue ruote dentate. La sua vite trapassa un uomo e colpisce il successivo.
+
+> I read the log again by the lantern. The west gate: its stop-work was taken out, as at Nuremberg. I marked it for the guns.
+it Rilessi il diario alla luce della lanterna. La porta ovest: il suo fermo era stato tolto, come a Norimberga. La segnai per i cannoni.
+
+> The postern by our old quarter is still ours, Father. It opens for you, and not for them.
+it La postierla presso il nostro vecchio quartiere è ancora nostra, Padre. Si apre per voi, e non per loro.
+
+> A gate is down. The way into the city is open.
+it Una porta è caduta. La via nella città è aperta.
+
+> I'm hit, Father. It is nothing. I'll walk back.
+it Sono colpito, Padre. Non è niente. Torno indietro a piedi.
+
+> Jakob has fallen.
+it Jakob è caduto.
+
+> Jakob had followed me from Fürth across an ocean. I buried him on the plateau, facing the city.
+it Jakob mi aveva seguito da Fürth al di là di un oceano. Lo seppellii sull'altopiano, rivolto verso la città.
+
+> The sorties are beaten back. The city shuts its gates.
+it Le sortite sono respinte. La città chiude le sue porte.
+
+> The machines outside the wall stop waiting. They come at the camp: beat them back and the night is over.
+it Le macchine fuori dal muro smettono di aspettare. Vengono contro il campo: respingile e la notte è finita.
+
+> Full day. The city calls its machines back behind the wall.
+it Giorno pieno. La città richiama le sue macchine dietro il muro.
+
+> THE MINE: bring at least two pioneers to the old mine's mouth in the north of the camp. They go down the old galleries, under the wall, to the great spring's tower.
+it LA MINA: porta almeno due zappatori all'imbocco della vecchia miniera, a nord del campo. Scendono per le vecchie gallerie, sotto il muro, fino alla torre della grande molla.
+
+> The old adits, Father. I hear the spring down there, louder than up here. The galleries go right under its tower.
+it Le vecchie gallerie, Padre. Laggiù sento la molla, più forte che quassù. Le gallerie passano proprio sotto la sua torre.
+
+> I set the spring over the old shaft myself. The galleries run under it. Send your men down.
+it Fui io a porre la molla sopra il vecchio pozzo. Le gallerie le corrono sotto. Mandate giù i vostri uomini.
+
+> Jakob's log had the mine's plan, copied at Fürth from the guild's own papers. The galleries ran under the spring.
+it Il diario di Jakob aveva la pianta della miniera, copiata a Fürth dalle carte della gilda stessa. Le gallerie correvano sotto la molla.
+
+> Your pioneers have all fallen. Three more come up from the baggage at the camp.
+it I tuoi zappatori sono tutti caduti. Altri tre arrivano dalle salmerie del campo.
+
+> The city will not wait for you: its machines come out at the camp. Send the pioneers down the old mine.
+it La città non ti aspetterà: le sue macchine escono contro il campo. Manda gli zappatori giù per la vecchia miniera.
+
+> The pioneers are under the ground. Hold the mine's mouth until they reach the spring.
+it Gli zappatori sono sottoterra. Tieni l'imbocco della miniera finché non raggiungono la molla.
+
+> The city knows. Here they come. Hold the mouth!
+it La città lo sa. Eccoli che arrivano. Tenete l'imbocco!
+
+> The great spring's tower falls into the old shaft. Every machine in Concórdia runs down where it stands.
+it La torre della grande molla crolla nel vecchio pozzo. Ogni macchina di Concórdia si scarica dove si trova.
+
+> The ticking stopped. For the first time in seven years the city was quiet.
+it Il ticchettio cessò. Per la prima volta in sette anni la città era silenziosa.
+
+> We did not go in. Rome's letter said to stop the city, and the city had stopped.
+it Non entrammo. La lettera di Roma diceva di fermare la città, e la città si era fermata.
+
+> The pioneers come back up the gallery.
+it Gli zappatori risalgono dalla galleria.
+
+> Father, under us. Picks, and a spring. They are in the old galleries, coming to the camp.
+it Padre, sotto di noi. Picconi, e una molla. Sono nelle vecchie gallerie, e vengono verso il campo.
+
+> In the night the sentries heard digging under the camp. The galleries were the city's now.
+it Nella notte le sentinelle udirono scavare sotto il campo. Le gallerie ora erano della città.
+
+> The city's machines are digging from the old galleries toward the siege park (pinged). They come up beside it with a mine: have men there when they come up.
+it Le macchine della città scavano dalle vecchie gallerie verso il parco d'assedio (segnalato). Sbucano accanto a esso con una mina: fatti trovare lì con degli uomini quando sbucano.
+
+> They come up beside the siege park!
+it Sbucano accanto al parco d'assedio!
+
+> Another wave out of the gates.
+it Un'altra ondata dalle porte.
+
+> Out of every gate at once, with the bolt-throwers.
+it Da ogni porta insieme, con i lanciadardi.
+
+> Dusk. The city's machines go back behind the wall. The siege holds the road, and nothing more.
+it Tramonto. Le macchine della città tornano dietro il muro. L'assedio tiene la strada, e nulla di più.
+
+> We held the road and they held the wall, and for a year nobody moved.
+it Noi tenevamo la strada e loro il muro, e per un anno nessuno si mosse.
+
+> The siege park's magazine goes up. The column goes back down off the plateau.
+it La polveriera del parco d'assedio salta in aria. La colonna ridiscende dall'altopiano.
+
+> A scratch. I have been hurt by worse things than a machine.
+it Un graffio. Sono stato ferito da cose peggiori di una macchina.
+
+> You are the city: its works, its gates, its machines on the wall. The Crown digs its lines on the plateau. Break the siege: blow the siege park's magazine in the camp, or bring down the old priest, Father Ferrer.
+it Sei la città: le sue officine, le sue porte, le sue macchine sul muro. La Corona scava le sue linee sull'altopiano. Rompi l'assedio: fai saltare la polveriera del parco d'assedio nel campo, o abbatti il vecchio sacerdote, Padre Ferrer.
+
+> The arsenal's Heavy Works makes Spring Ballistas and the BRASS SERPENT; its Escapement teaches the Netters the Long Chain. The plates under the streets keep everything wound.
+it L'Officina Pesante dell'arsenale produce Baliste a molla e il SERPENTE D'OTTONE; il suo Scappamento insegna ai Lanciareti la Catena Lunga. Le piastre sotto le strade tengono tutto carico.
+
+> More machines come out of the works: they are yours.
+it Altre macchine escono dalle officine: sono tue.
+
+> Something moves in the old galleries under the wall, toward the great spring.
+it Qualcosa si muove nelle vecchie gallerie sotto il muro, verso la grande molla.
+
+> The siege park's magazine goes up. The Crown's column goes back down off the plateau.
+it La polveriera del parco d'assedio salta in aria. La colonna della Corona ridiscende dall'altopiano.
+
+> The old priest falls before the wall.
+it Il vecchio sacerdote cade davanti al muro.
+
+> The great spring falls into the shaft. The city runs down.
+it La grande molla cade nel pozzo. La città si scarica.
+
+> Dusk. The siege still holds the road.
+it Tramonto. L'assedio tiene ancora la strada.
+
+> I wrote to Rome that the city was crippled, not taken. Its works still turned, slowly, without their great spring.
+it Scrissi a Roma che la città era mutilata, non presa. Le sue officine giravano ancora, lentamente, senza la loro grande molla.
+
+> I wrote to Rome that the city stood whole behind its wall, and the Crown held only the road.
+it Scrissi a Roma che la città restava intatta dietro il suo muro, e la Corona teneva solo la strada.
+
+> Jakob walked the lines with me every night after. He said the city ticked like a sick man's heart.
+it Da allora Jakob percorse le linee con me ogni notte. Diceva che la città ticchettava come il cuore di un malato.
+
+> I have Jakob's log on my desk. I have written his name at the end of it.
+it Ho il diario di Jakob sulla mia scrivania. In fondo vi ho scritto il suo nome.
+
+> Hollweg stood on his wall to the end. He never looked away from his city.
+it Hollweg rimase sul suo muro fino alla fine. Non distolse mai lo sguardo dalla sua città.
+
+> Hollweg asked to see the lines at the end. He stood there a long time, and then asked me to hear his confession.
+it Alla fine Hollweg chiese di vedere le linee. Rimase lì a lungo, e poi mi chiese di ascoltare la sua confessione.
+
+> Ferrer's report came to Rome in the spring. I read it twice.
+it Il rapporto di Ferrer giunse a Roma in primavera. Lo lessi due volte.
+
+> The city of gears was crippled that year. When the next report came it was still turning, a little slower.
+it Quell'anno la città degli ingranaggi fu mutilata. Quando arrivò il rapporto seguente girava ancora, un po' più lenta.
+
+> The city of gears stood whole behind its wall. We had let it have a year, and its works had not stopped turning once.
+it La città degli ingranaggi restò intatta dietro il suo muro. Le avevamo concesso un anno, e le sue officine non avevano smesso di girare nemmeno una volta.
+
+> And all that year the swarm came down the rivers, while the army was in the south.
+it E per tutto quell'anno lo sciame scese lungo i fiumi, mentre l'esercito era al sud.
+
+> The army went to both fires that year, the swarm first and then the city, and put out neither.
+it Quell'anno l'esercito andò a entrambi i fuochi, prima lo sciame e poi la città, e non ne spense nessuno.
+
+> That is not how it went. The siege held. Hear it again from Ferrer.
+it Non andò così. L'assedio tenne. Ascoltalo di nuovo da Ferrer.
+
+> The siege lines before Concórdia, 2780.
+it Le linee d'assedio davanti a Concórdia, 2780.
+
+> The sortie at dawn.
+it La sortita all'alba.
+
+> On the walls of Concórdia.
+it Sulle mura di Concórdia.
+
+> The southern highlands, 2780. You are the army's southern column before Concórdia: Father Ferrer, Jakob, General Ruggieri's siege train, Musketeers and Guardsmen, Cuirassiers and the pioneers who dig.
+it Gli altopiani del sud, 2780. Sei la colonna meridionale dell'esercito davanti a Concórdia: Padre Ferrer, Jakob, il treno d'assedio del generale Ruggieri, Moschettieri e Guardie, Corazzieri e gli zappatori che scavano.
+
+> Dig the siege lines before the three gates, beat back the city's sorties, and keep the siege park's magazine standing.
+it Scava le linee d'assedio davanti alle tre porte, respingi le sortite della città, e tieni in piedi la polveriera del parco d'assedio.
+
+> If the city was fought first, its wall is unfinished: the old mine runs under it. If it waited a year, hold the road against everything it has.
+it Se la città è stata affrontata per prima, il suo muro è incompiuto: la vecchia miniera vi passa sotto. Se ha aspettato un anno, tieni la strada contro tutto ciò che ha.
+
+> The southern highlands, 2780. You are Concórdia: its wall, its arsenal in the old Nuremberg quarter, its machines and the great spring on the mine hill.
+it Gli altopiani del sud, 2780. Sei Concórdia: il suo muro, il suo arsenale nel vecchio quartiere di Norimberga, le sue macchine e la grande molla sulla collina della miniera.
+
+> Break the siege: blow the siege park's magazine in the Crown's camp, or bring down Father Ferrer, before the Crown's work is done.
+it Rompi l'assedio: fai saltare la polveriera del parco d'assedio nel campo della Corona, o abbatti Padre Ferrer, prima che la Corona finisca il suo lavoro.
+
+> The siege of Concórdia, 2780.
+it L'assedio di Concórdia, 2780.
+
+> The army holds the road, but the city stands whole behind its wall.
+it L'esercito tiene la strada, ma la città resta intatta dietro il suo muro.
+
+> Jakob is not with Father Ferrer.
+it Jakob non è con Padre Ferrer.
+
+> The siege of Concórdia was broken.
+it L'assedio di Concórdia fu rotto.
+
+> NEW: PREPARED CHARGES. Research it at the camp's Armoury (it needs the Foundry): the powder comes in ready-made bags, and every Field Cannon and Mortar reloads a fifth faster. Against plates that must be hit again and again, it is the guns' science.
+it NUOVO: CARICHE PREPARATE. Ricercale all'Armeria del campo (serve la Fonderia): la polvere arriva in sacchetti già pronti, e ogni Cannone da campagna e Mortaio ricarica un quinto più in fretta. Contro piastre da colpire ancora e ancora, è la scienza dei cannoni.
+
+> NEW: THE GUNNER'S QUADRANT. Research it at the Armoury after Prepared Charges: the guns are laid by the quadrant, and every Field Cannon and Mortar reaches a tile farther, from behind the earthworks to the gates.
+it NUOVO: IL QUADRANTE DEL CANNONIERE. Ricercalo all'Armeria dopo le Cariche preparate: i cannoni sono puntati col quadrante, e ogni Cannone da campagna e Mortaio arriva una casella più lontano, da dietro i terrapieni fino alle porte.
+
+> NEW: THE FIFER. Soldiers in his ring load a little faster; his FIFE SOLO makes them load much faster for a few seconds. The camp's Armoury trains more.
+it NUOVO: IL PIFFERAIO. I soldati nel suo cerchio ricaricano un po' più in fretta; il suo ASSOLO DI PIFFERO li fa ricaricare molto più in fretta per qualche secondo. L'Armeria del campo ne addestra altri.
+
+> NEW: THE PIPER. Soldiers in his ring hit harder with the bayonet and the sword; his PIPES SOLO more for a few seconds. With a Drummer and a Fifer standing together they are a BAND: every ring stronger, every solo stronger. Play a SOLO when a sortie hits the earthworks.
+it NUOVO: IL CORNAMUSIERE. I soldati nel suo cerchio colpiscono più forte con la baionetta e la spada; il suo ASSOLO DI CORNAMUSA ancora di più per qualche secondo. Con un Tamburino e un Pifferaio accanto formano una BANDA: ogni cerchio più forte, ogni assolo più forte. Suona un ASSOLO quando una sortita colpisce i terrapieni.
+
+> NEW: THE SPRING BALLISTA. Made at the arsenal's Heavy Works: a bolt thrower on cog wheels whose screw goes through its target into the men behind. Hard on guns and earthworks; it cannot shoot what is close or in the air.
+it NUOVO: LA BALISTA A MOLLA. Prodotta all'Officina Pesante dell'arsenale: un lanciadardi su ruote dentate la cui vite trapassa il bersaglio e colpisce gli uomini dietro. Dura contro cannoni e terrapieni; non può colpire ciò che è vicino o in volo.
+
+> NEW: LONG CHAIN. Research it at the arsenal's Escapement: every Netter throws its net much farther, from behind the Clock Soldiers onto the gunners.
+it NUOVO: CATENA LUNGA. Ricercala allo Scappamento dell'arsenale: ogni Lanciareti lancia la rete molto più lontano, da dietro i Soldati a molla fin sugli artiglieri.
+
+> NEW: THE BRASS SERPENT. Made at the arsenal's Heavy Works: a serpent of linked gears with a biting head. Few gears make it fast and light; the Heavy Works builds more gears, and GROW sends one out to it: longer, tougher and slower. Damage breaks gears off its tail. LINK two Serpents and they are a HYDRA.
+it NUOVO: IL SERPENTE D'OTTONE. Prodotto all'Officina Pesante dell'arsenale: un serpente di ingranaggi collegati con una testa che morde. Pochi ingranaggi lo rendono veloce e leggero; l'Officina Pesante costruisce altri ingranaggi, e CRESCI gliene manda uno: più lungo, più robusto e più lento. I danni gli staccano ingranaggi dalla coda. COLLEGA due Serpenti e diventano un'IDRA.
+
+> Ned Hollins
+it Ned Hollins
+
+> The fifer
+it Il pifferaio
+
+> Sergeant Angus Ross, Lord Fairleigh's old piper, from Virginia to the highlands of Brazil.
+it Il sergente Angus Ross, vecchio cornamusiere di Lord Fairleigh, dalla Virginia agli altopiani del Brasile.
+
+> Ned Hollins, the youngest of the Hollins boys of Virginia, the army's fifer now.
+it Ned Hollins, il più giovane dei ragazzi Hollins della Virginia, ora pifferaio dell'esercito.
+
+> An orphan of the burnt farm in Virginia, who grew up with the army and its fife.
+it Un orfano della fattoria bruciata in Virginia, cresciuto con l'esercito e il suo piffero.
+
+> Father Ferrer, old now, sent by Rome to the siege of Concórdia as its witness.
+it Padre Ferrer, ormai vecchio, mandato da Roma all'assedio di Concórdia come suo testimone.
+
+> Jakob, Hollweg's old journeyman: he hears the city's ticking.
+it Jakob, il vecchio garzone di Hollweg: sente il ticchettio della città.
+
+> A pioneer of the siege train: he digs the earthworks and the mines.
+it Uno zappatore del treno d'assedio: scava i terrapieni e le mine.
+
+> Meister Hollweg, with the Crown's column: a prisoner who asked to come.
+it Mastro Hollweg, con la colonna della Corona: un prigioniero che ha chiesto di venire.
+
+> Meister Hollweg on the wall of his city, by the great spring.
+it Mastro Hollweg sulle mura della sua città, accanto alla grande molla.
+
+> Ferrer blew the great spring from under its own hill. The city limps now. It does not stop.
+it Ferrer fece saltare la grande molla da sotto la sua stessa collina. Ora la città zoppica. Ma non si ferma.
+
+> Ferrer held the road a whole year before that wall. The city stood whole behind it, and grew.
+it Ferrer tenne la strada un anno intero davanti a quelle mura. La città rimase intatta alle loro spalle, e crebbe.
+
+> Concórdia, the siege. The great spring's tower blown from the old mine. The city crippled, not taken.
+it Concórdia, l'assedio. La torre della grande molla fatta saltare dalla vecchia miniera. La città azzoppata, non presa.
+
+> Concórdia, the siege. The great sortie held. The road is ours, the city still its own.
+it Concórdia, l'assedio. La grande sortita respinta. La strada è nostra, la città è ancora sua.
+
+> They brought the Crown's guns up the plateau. I stood on the wall by the spring and listened. The city did not tick any faster. It was not afraid.
+it Portarono i cannoni della Corona su per l'altopiano. Io stavo sulle mura accanto alla molla e ascoltavo. La città non ticchettava più in fretta. Non aveva paura.
+
+> I went up with Father Ferrer to the siege of my own city. I showed them the old shaft. Then I asked him to hear my confession.
+it Salii con Padre Ferrer all'assedio della mia stessa città. Mostrai loro il vecchio pozzo. Poi gli chiesi di ascoltare la mia confessione.
+
+> The city broke the siege's batteries: not how it went.
+it La città distrusse le batterie dell'assedio: non è andata così.

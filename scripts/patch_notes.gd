@@ -10,6 +10,7 @@ const NOTES := [
 		"New language: Russian (Русский), the whole game: menus, the HUD, help, the campaign, the tutorial and these patch notes. Pick it from the language box in the top-right corner of the main menu. Russian titles use the Cormorant SC font. The patch notes are now shown in Chinese too (they stayed in English before).",
 		"New language: French (Français), the whole game: menus, the HUD, help, the campaign, the tutorial and these patch notes. Pick it in the language box in the top-right corner of the main menu or in Settings.",
 		"New language: German (Deutsch), the whole game: menus, the HUD, help, the campaign, the tutorial and these patch notes. Pick it in the language box in the top-right corner of the main menu (or in Settings).",
+		"New language: Italian (Italiano), the whole game: menus, the HUD, help, the campaign, the tutorial, the world war, the map editor and these patch notes. Pick it in the language box in the top-right corner of the main menu.",
 	]},
 	{"v": "0.38.351", "items": [
 		"New language: Simplified Chinese (简体中文), the whole game: menus, the HUD, help, the campaign, the tutorial and these patch notes. The language buttons are now one box in the top-right corner of the main menu (and in Settings): it shows your language's flag; tap it for the list of every language. Chinese text uses the Noto Sans SC font.",

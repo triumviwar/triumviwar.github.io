@@ -1,0 +1,121 @@
+# Italian for tools/i18n/25_sync_0_17.txt (see docs/more_languages.md)
+
+> Tyrant Sire
+it Sire Tiranno
+
+> A FATHER, open from the start: rooted on his nest beside the Brood Mother, he breathes on the eggs of his line (Raptors; Brutes from her stage 3) to fertilise them; an egg no father reaches in time hatches as a grub. Only one at a time. A terrible biter, but away from her no Raptors or Brutes are fathered.
+it Un SIRE, disponibile dall'inizio: radicato sul suo nido accanto alla Madre della Covata, soffia sulle uova della sua stirpe (Raptor; Bruti dal suo stadio 3) per fecondarle; un uovo che nessun padre raggiunge in tempo si schiude come Larva. Uno solo alla volta. Un morditore terribile, ma lontano da lei non vengono fecondati né Raptor né Bruti.
+
+> Pick where it roots (a ghost on the grid, as a building's): it walks there and roots on that spot. Rooted it is a building: armour and a quarter less damage, its footprint blocks the way, it takes no move orders (UPROOT gets it up). A Rootmaw roots only on your swamp, its 8-tile circle clear of another's (the Mother's swamp holds 3, a rooted turtle's 2); a Mound Turtle gives 12 supply and swamp and can close a ramp; a father (the Tyrant Sire, the Venom Sire, the Storm Sire, who lands) nests within %d tiles of the Mother. No rooted creature attacks.
+it Scegli dove radicarsi (un fantasma sulla griglia, come per un edificio): ci cammina e si radica in quel punto. Radicato è un edificio: armatura e un quarto di danni in meno, il suo ingombro blocca il passaggio, non accetta ordini di movimento (SRADICA lo rimette in piedi). Una Fauceradice si radica solo sulla tua palude, con il suo cerchio di 8 caselle libero da quello di un'altra (la palude della Madre ne regge 3, quella di una tartaruga radicata 2); una Tartaruga Tumulo dà 12 rifornimenti e palude e può chiudere una rampa; un padre (il Sire Tiranno, il Sire del Veleno, il Sire della Tempesta, che atterra) fa il nido entro %d caselle dalla Madre. Nessuna creatura radicata attacca.
+
+> THE NEW BROOD (an experiment: pick "The Brood (new, experiment)" in the skirmish setup) has no buildings, only creatures. The Brood Mother is its heart: kill her and that side is out. Only she lays eggs, walking or rooted. Grubs carry food to her from the Rootmaws, swamp lizards that root on fresh ground on your swamp and drink it (the farther from her, the more a trip pays). A grub's BUILD (B) turns it into a Rootmaw, a Mound Turtle (supply and swamp; rooted 15 tiles or more from her it makes her lay faster) or a FATHER, each the father of a line of warriors (the Tyrant Sire: Raptors, and Brutes once she reaches stage 3; the Venom Sire: Spitters, and Mist Toads at her stage 3; the Storm Sire, a flyer, from her stage 2: Skywings at stage 3): rooted beside her, each fertilises the eggs of his line in his nest. Rooted creatures are the new Brood's buildings: armour, a footprint on the ground, a rally point, and they do not attack; UPROOT gets one up. GROW her, rooted, for more eggs and faster laying. From her stage 2 a young warrior MATURES into a Challenger, a young Sire (MATURE on its card: a Raptor into a Tyrant Challenger, a Spitter into a Venom Challenger). The fallen (HARVEST) and the creatures offered up (SACRIFICE) go to her as spoils.
+it LA NUOVA COVATA (un esperimento: scegli "La Covata (nuova, esperimento)" nella configurazione della schermaglia) non ha edifici, solo creature. La Madre della Covata è il suo cuore: uccidila e quella fazione è fuori. Solo lei depone uova, camminando o radicata. Le Larve le portano il cibo dalle Fauceradici, lucertole di palude che si radicano su terreno fresco della tua palude e lo bevono (più lontano da lei, più rende un viaggio). COSTRUISCI (B) di una Larva la trasforma in una Fauceradice, una Tartaruga Tumulo (rifornimenti e palude; radicata a 15 caselle o più da lei la fa deporre più in fretta) o un PADRE, ciascuno padre di una stirpe di guerrieri (il Sire Tiranno: Raptor, e Bruti quando lei raggiunge lo stadio 3; il Sire del Veleno: Sputatori, e Rospi della Nebbia al suo stadio 3; il Sire della Tempesta, un volante, dal suo stadio 2: Alacielo allo stadio 3): radicato accanto a lei, ciascuno feconda nel suo nido le uova della sua stirpe. Le creature radicate sono gli edifici della nuova Covata: armatura, un ingombro sul terreno, un punto di raduno, e non attaccano; SRADICA ne rimette in piedi una. Falla CRESCERE, radicata, per più uova e deposizione più rapida. Dal suo stadio 2 un giovane guerriero MATURA in uno Sfidante, un giovane Sire (MATURA sulla sua scheda: un Raptor in Sfidante Tiranno, uno Sputatore in Sfidante del Veleno). I caduti (RACCOLTA) e le creature offerte (SACRIFICIO) vanno a lei come spoglie.
+
+> YELLOW
+it GIALLO
+
+> HUGE HORNED TANK. CHARGES IN, KNOCKS ENEMIES BACK AND BATTERS DOWN WALLS AND GATES.
+it ENORME CARRO ARMATO CORNUTO. CARICA, RESPINGE I NEMICI E ABBATTE MURA E PORTE.
+
+> HUGE HORNED TANK: CHARGES IN, KNOCKS ENEMIES BACK AND BATTERS DOWN WALLS AND GATES.
+it ENORME CARRO ARMATO CORNUTO: CARICA, RESPINGE I NEMICI E ABBATTE MURA E PORTE.
+
+> TYRANNOSAUR
+it TIRANNOSAURO
+
+> Venom Sire
+it Sire del Veleno
+
+> Storm Sire
+it Sire della Tempesta
+
+> Needs the Brood Mother at stage %d.
+it Serve la Madre della Covata allo stadio %d.
+
+> Unlocks: %s.
+it Sblocca: %s.
+
+> (a grub's BUILD)
+it (COSTRUISCI di una Larva)
+
+> A FATHER, open from the start: rooted on his nest beside the Brood Mother, he fertilises the eggs of his line (Spitters from the start, Mist Toads from her stage 3). Uprooted he walks and SPITS venom from afar (on flyers too), a strong Spitter of his own. Only one at a time.
+it Un SIRE, disponibile dall'inizio: radicato sul suo nido accanto alla Madre della Covata, feconda le uova della sua stirpe (Sputatori dall'inizio, Rospi della Nebbia dal suo stadio 3). Sradicato cammina e SPUTA veleno da lontano (anche sui volanti), uno Sputatore potente a sé. Uno solo alla volta.
+
+> A FLYING FATHER, unlocked when the Brood Mother reaches stage 2. Uprooted he flies and DIVES to bite, on the ground and in the air. ROOT: he lands on a nest beside her and fertilises the eggs of his line (Hatchlings, from her stage 2; they MATURE into Storm Challengers at her stage 3); landed he is a ground creature anything can hit. Only one at a time.
+it Un SIRE VOLANTE, sbloccato quando la Madre della Covata raggiunge lo stadio 2. Sradicato vola e si TUFFA a mordere, a terra e in aria. RADICA: atterra su un nido accanto a lei e feconda le uova della sua stirpe (Nidiacei, dal suo stadio 2; MATURANO in Sfidanti della Tempesta al suo stadio 3); atterrato è una creatura di terra che chiunque può colpire. Uno solo alla volta.
+
+> Tyrant Challenger
+it Sfidante Tiranno
+
+> Venom Challenger
+it Sfidante del Veleno
+
+> MATURE
+it MATURA
+
+> Mature
+it Matura
+
+> VENOM
+it VELENO
+
+> A Raptor grown into a young Tyrant Sire: a medium all-round biter, tougher than a Raptor, lighter and faster than a Brute. Never laid: a Raptor MATURES into it (the Brood Mother at stage 2).
+it Un Raptor cresciuto in un giovane Sire Tiranno: un morditore medio e versatile, più resistente di un Raptor, più leggero e veloce di un Bruto. Mai deposto: un Raptor MATURA in esso (la Madre della Covata allo stadio 2).
+
+> A Spitter grown into a young Venom Sire: a heavier venom glob than a Spitter's, as far, that strips armour and splashes a little round its target; it reaches flyers too. Tougher and slower than a Spitter. Never laid: a Spitter MATURES into it (the Brood Mother at stage 2).
+it Uno Sputatore cresciuto in un giovane Sire del Veleno: un grumo di veleno più pesante di quello di uno Sputatore, alla stessa distanza, che toglie armatura e schizza un po' attorno al bersaglio; raggiunge anche i volanti. Più resistente e più lento di uno Sputatore. Mai deposto: uno Sputatore MATURA in esso (la Madre della Covata allo stadio 2).
+
+> A matured Raptor, a young Tyrant Sire: a medium all-round biter between the Raptor and the Brute.
+it Un Raptor maturato, un giovane Sire Tiranno: un morditore medio e versatile tra il Raptor e il Bruto.
+
+> A matured Spitter, a young Venom Sire: a heavier glob than a Spitter's, a little farther, with a small splash.
+it Uno Sputatore maturato, un giovane Sire del Veleno: un grumo più pesante di quello di uno Sputatore, un po' più lontano, con un piccolo schizzo.
+
+> Each young unit selected grows into its mature form, one into one, as far as the food allows: it pays the mature form's price less its own share of its egg, moults %d s where it stands (it cannot move or fight), then it is the mature unit, its veterancy and wounds kept. Needs the Brood Mother at the mature form's stage.
+it Ogni unità giovane selezionata cresce nella sua forma matura, una per una, finché il cibo basta: paga il prezzo della forma matura meno la sua parte dell'uovo, muta per %d s dove si trova (non può muoversi né combattere), poi è l'unità matura, con veterania e ferite conservate. Serve la Madre della Covata allo stadio della forma matura.
+
+> %s into a %s: %s
+it %s in %s: %s
+
+> They are all moulting.
+it Stanno tutti mutando.
+
+> MOULTING into a %s: %d s left (it cannot move or fight).
+it IN MUTA verso %s: %d s rimasti (non può muoversi né combattere).
+
+> Nothing to mature.
+it Niente da far maturare.
+
+> It has no mature form.
+it Non ha una forma matura.
+
+> It is already moulting.
+it Sta già mutando.
+
+> It is held fast.
+it È bloccato.
+
+> Nothing selected can mature.
+it Nulla di selezionato può maturare.
+
+> A %s has matured.
+it Un %s è maturato.
+
+> (MATURE a %s)
+it (MATURA un %s)
+
+> Its venom strips 2 armour for %.1f s; ground units only.
+it Il suo veleno toglie 2 di armatura per %.1f s; solo unità di terra.
+
+> Its venom strips 2 armour for %.1f s.
+it Il suo veleno toglie 2 di armatura per %.1f s.
+
+> Half the blow splashes on enemies within %.1f tiles of its target.
+it Metà del colpo schizza sui nemici entro %.1f caselle dal bersaglio.
+
+> In the new Brood it grows into a %s (the Brood Mother at stage %d).
+it Nella nuova Covata cresce in %s (la Madre della Covata allo stadio %d).
+
+> Storm Challenger
+it Sfidante della Tempesta

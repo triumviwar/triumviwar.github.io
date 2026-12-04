@@ -1,0 +1,274 @@
+# Italian for tools/i18n/04_misc.txt (see docs/more_languages.md)
+
+> Light
+it Leggero
+
+> Armored
+it Corazzato
+
+> Massive
+it Massiccio
+
+> %s says gg: reply gg to end the match
+it %s dice gg: rispondi gg per chiudere la partita
+
+> Unhitch one horse (the front one of a team first): it stands free. With none left the gun or wagon can't move, but a gun still fires and a wagon still supplies.
+it Sgancia un cavallo (prima quello davanti di una pariglia): resta libero. Senza cavalli il cannone o il carro non si muove, ma un cannone spara ancora e un carro rifornisce ancora.
+
+> Spitter
+it Sputatore
+
+> workers
+it lavoratori
+
+> Workers
+it Lavoratori
+
+> grubs
+it larve
+
+> Grubs
+it Larve
+
+> Powder %d/%d shots
+it Polvere %d/%d colpi
+
+> SUPPLY on
+it RIFORNIMENTO sì
+
+> SUPPLY off
+it RIFORNIMENTO no
+
+> SUPPLY on (%d kegs on the way)
+it RIFORNIMENTO sì (%d barili in arrivo)
+
+> blows up when destroyed
+it esplode quando distrutto
+
+> Play a friend over the internet: web and Android can play together. One of you hosts and tells the other the room code. The host's device runs the match, so the host has no delay; the guest feels the internet's delay.
+it Gioca con un amico via internet: web e Android possono giocare insieme. Uno di voi ospita e dice all'altro il codice della stanza. Il dispositivo di chi ospita esegue la partita, quindi chi ospita non ha ritardo; l'ospite sente il ritardo di internet.
+
+> RELAY ADDRESS
+it INDIRIZZO RELAY
+
+> Set the relay address first (the one `wrangler deploy` printed, see tools/relay/README.md).
+it Imposta prima l'indirizzo del relay (quello stampato da `wrangler deploy`, vedi tools/relay/README.md).
+
+> HOST A GAME
+it OSPITA PARTITA
+
+> ROOM CODE
+it CODICE STANZA
+
+> JOIN
+it UNISCITI
+
+> MODE
+it MODALITÀ
+
+> LEAVE
+it ESCI
+
+> Waiting for your friend to join.
+it In attesa che il tuo amico entri.
+
+> YOU (HOST)
+it TU (OSPITE)
+
+> HOST
+it OSPITE
+
+> FRIEND
+it AMICO
+
+> waiting...
+it in attesa...
+
+> %s COMPUTER
+it %s COMPUTER
+
+> 1 VS 1
+it 1 CONTRO 1
+
+> 2 VS COMPUTER (CO-OP)
+it 2 CONTRO COMPUTER (COOP)
+
+> Could not reach the relay (timed out). Check its address in SETTINGS.
+it Impossibile raggiungere il relay (tempo scaduto). Controlla l'indirizzo nelle IMPOSTAZIONI.
+
+> Could not reach the relay. Check its address in SETTINGS.
+it Impossibile raggiungere il relay. Controlla l'indirizzo nelle IMPOSTAZIONI.
+
+> The connection to the other player was lost.
+it La connessione con l'altro giocatore si è persa.
+
+> The relay refused the connection.
+it Il relay ha rifiutato la connessione.
+
+> The host left the game.
+it Chi ospitava ha lasciato la partita.
+
+> COPIED
+it COPIATO
+
+> ROOM
+it STANZA
+
+> CO-OP
+it COOP
+
+> CUSTOM TEAMS
+it SQUADRE LIBERE
+
+> The host starts the game.
+it Chi ospita avvia la partita.
+
+> That colour is already taken.
+it Quel colore è già preso.
+
+> Same TEAM number = allies.  The host sets the teams, the computer's level and plan, and the map; everyone picks their own faction and colour.
+it Stesso numero di SQUADRA = alleati.  Chi ospita sceglie le squadre, il livello e il piano del computer e la mappa; ognuno sceglie la propria fazione e il colore.
+
+> Same TEAM number = allies.  You pick your own faction and colour; the host sets the teams and the map.
+it Stesso numero di SQUADRA = alleati.  Tu scegli la tua fazione e il colore; chi ospita sceglie le squadre e la mappa.
+
+> Room %s is open. Tell your friend the code.
+it La stanza %s è aperta. Di' il codice al tuo amico.
+
+> A friend joined.
+it Un amico è entrato.
+
+> In the room. The host starts the game.
+it Nella stanza. Chi ospita avvia la partita.
+
+> Joined room %s. Waiting for the host...
+it Sei entrato nella stanza %s. In attesa di chi ospita...
+
+> Your friend left. Waiting for someone to join.
+it Il tuo amico è uscito. In attesa che entri qualcuno.
+
+> Pressure Relay
+it Ripetitore di Pressione
+
+> Stands beside the Line and boosts its pressure back up for the stretch beyond it (it needs at least a quarter of pressure coming in). Place it where the Line is thinning.
+it Sta accanto alla Linea e ne rialza la pressione per il tratto successivo (gli serve almeno un quarto della pressione in arrivo). Mettilo dove la Linea si indebolisce.
+
+> Stands beside the Line and boosts its pressure back up for the stretch
+it Sta accanto alla Linea e ne rialza la pressione per il tratto
+
+> LINE: tap the start, then the end of the run.
+it LINEA: tocca l'inizio, poi la fine del tratto.
+
+> A pipe is in the way.
+it Un tubo è d'intralcio.
+
+> LAY
+it POSA
+
+> LINE
+it LINEA
+
+> PRESSURE
+it PRESSIONE
+
+> Pipes need free ground at both ends.
+it I tubi vogliono terreno libero a entrambe le estremità.
+
+> Pick a second point.
+it Scegli un secondo punto.
+
+> No free route.
+it Nessun percorso libero.
+
+> Too long: lay it in runs of %d.
+it Troppo lungo: posalo a tratti di %d.
+
+> Not enough ore for the pipe.
+it Minerale insufficiente per il tubo.
+
+> The %s has no Line beside it: it will not work. Lay pipe to it (LINE).
+it %s non ha la Linea accanto: non funzionerà. Posa un tubo fino a lì (LINEA).
+
+> Pipes need free ground there.
+it Lì i tubi vogliono terreno libero.
+
+> Pick the end.
+it Scegli la fine.
+
+> Pick the start.
+it Scegli l'inizio.
+
+> Not enough ore.
+it Minerale insufficiente.
+
+> NO LINE
+it NIENTE LINEA
+
+> NO PRESSURE
+it NIENTE PRESSIONE
+
+> new
+it nuovo
+
+> pressure there
+it pressione lì
+
+> Ore Drill
+it Trivella
+
+> Digs its Clocktower's ore into a stock (it must stand beside the Line, and works at the Line's pressure). Ore Trains carry the stock to the Clocktower along the rails; once the ore is spent it digs a quarter. Buy trains at the Clocktower.
+it Scava il minerale della sua Torre dell'Orologio in una scorta (deve stare accanto alla Linea e lavora alla pressione della Linea). I Treni del Minerale portano la scorta alla Torre lungo i binari; finito il minerale scava a un quarto. I treni si comprano alla Torre dell'Orologio.
+
+> Ore Train
+it Treno del Minerale
+
+> Troop Train
+it Treno Truppe
+
+> ORE TRAIN
+it TRENO MINERALE
+
+> TROOP TRAIN
+it TRENO TRUPPE
+
+> RIDE
+it SALI
+
+> Runs on the Line's rails: carries ore from the Drills to the Clocktower; it follows the pressure and is a target for the enemy.
+it Corre sui binari della Linea: porta il minerale dalle Trivelle alla Torre dell'Orologio; segue la pressione ed è un bersaglio per il nemico.
+
+> Runs on the Line's rails: RIDE soldiers along the Line, fast; it is a target, and they climb out hurt if it is lost.
+it Corre sui binari della Linea: con SALI porta i soldati lungo la Linea, veloce; è un bersaglio, e se va perso escono feriti.
+
+> Tap a spot beside the Line: a Troop Train picks them up and takes them there.
+it Tocca un punto accanto alla Linea: un Treno Truppe li carica e li porta lì.
+
+> No such train.
+it Treno inesistente.
+
+> Needs a Clocktower.
+it Serve una Torre dell'Orologio.
+
+> Lay the Line to the Clocktower first.
+it Prima posa la Linea fino alla Torre dell'Orologio.
+
+> Limit reached: %d trains.
+it Limite raggiunto: %d treni.
+
+> Only soldiers can ride a train.
+it Solo i soldati possono salire su un treno.
+
+> No Line near these soldiers.
+it Nessuna Linea vicino a questi soldati.
+
+> Tap a spot beside the Line.
+it Tocca un punto accanto alla Linea.
+
+> No idle Troop Train (buy one at the Clocktower).
+it Nessun Treno Truppe libero (comprane uno alla Torre dell'Orologio).
+
+> incl. loop (trains turn round)
+it anello incluso (i treni fanno inversione)
+
+> no room for a loop: trains back out
+it niente spazio per un anello: i treni tornano indietro

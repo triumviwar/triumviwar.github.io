@@ -1,0 +1,49 @@
+# Italian for tools/i18n/85_ui_access_phone.txt (see docs/more_languages.md)
+
+> COLOUR-BLIND HELP
+it AIUTO PER DALTONICI
+
+> RED-GREEN
+it ROSSO-VERDE
+
+> BLUE-YELLOW
+it BLU-GIALLO
+
+> The game's own colours.
+it I colori originali del gioco.
+
+> RED-GREEN: for protanopia and deuteranopia. Team colours become blue, orange, white, brown, pink, yellow, sky and black; health bars blue, yellow and orange, striped when low; on the maps the machine is orange and the Brood sky blue.
+it ROSSO-VERDE: per protanopia e deuteranopia. I colori delle squadre diventano blu, arancione, bianco, marrone, rosa, giallo, celeste e nero; le barre della salute blu, gialle e arancioni, a righe quando sono basse; sulle mappe la macchina è arancione e la Covata celeste.
+
+> BLUE-YELLOW: for tritanopia. Team colours become blue, red, white, amber, black, brown, cyan and magenta; health bars blue, yellow and orange, striped when low.
+it BLU-GIALLO: per tritanopia. I colori delle squadre diventano blu, rosso, bianco, ambra, nero, marrone, ciano e magenta; le barre della salute blu, gialle e arancioni, a righe quando sono basse.
+
+> TEXT SIZE
+it DIMENSIONE TESTO
+
+> Menus, the campaign and the HUD's words. The HUD's words grow by a part of it; IN-GAME INTERFACE SIZE grows the whole HUD.
+it Menu, campagna e testi dell'interfaccia di gioco. I testi dell'interfaccia crescono solo in parte; DIMENSIONE INTERFACCIA DI GIOCO ingrandisce tutta l'interfaccia.
+
+> White
+it Bianco
+
+> Brown
+it Marrone
+
+> Sky
+it Celeste
+
+> Black
+it Nero
+
+> Amber
+it Ambra
+
+> Cyan
+it Ciano
+
+> Magenta
+it Magenta
+
+> View %d
+it Vista %d

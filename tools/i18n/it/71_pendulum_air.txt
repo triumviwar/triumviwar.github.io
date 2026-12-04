@@ -1,0 +1,22 @@
+# Italian for tools/i18n/71_pendulum_air.txt (see docs/more_languages.md)
+
+> A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep in turn, like scythes, and every blow cuts EVERY enemy in the wide arc in front of it (never your own units), light units hardest. The blades reach up for flyers in the arc too, for three quarters of the blow. Slow and tough. Made at the Heavy Works (once an Escapement works). Costs Tension.
+it Un'alta torre dell'orologio su lunghe gambe con due bracci, ognuno un peso massiccio con una lama a mezzaluna: falciano a turno, come falci, e ogni colpo taglia OGNI nemico nell'ampio arco davanti a sé (mai le tue unità), le unità leggere più di tutte. Le lame si alzano anche contro i volanti nell'arco, per tre quarti del colpo. Lento e resistente. Si costruisce all'Officina Pesante (quando uno Scappamento funziona). Costa Tensione.
+
+> Slow and tough: its blades cut every enemy in its arc, flyers too.
+it Lento e resistente: le sue lame tagliano ogni nemico nel suo arco, anche i volanti.
+
+> Its blades cut every enemy in the arc in front of it (never your own units), flyers for three quarters of the blow.
+it Le sue lame tagliano ogni nemico nell'arco davanti a sé (mai le tue unità), i volanti per tre quarti del colpo.
+
+> Each blow cuts EVERY enemy in the arc in front of it, on the ground or in the air.
+it Ogni colpo taglia OGNI nemico nell'arco davanti a sé, a terra o in volo.
+
+> Hits every enemy within %.1f tiles in a third of a circle; flyers take %d%%.
+it Colpisce ogni nemico entro %.1f caselle in un terzo di cerchio; i volanti subiscono il %d%%.
+
+> Against flyers
+it Contro i volanti
+
+> %d%% of the blow against flyers
+it %d%% del colpo contro i volanti

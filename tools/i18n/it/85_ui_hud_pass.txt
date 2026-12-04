@@ -1,0 +1,76 @@
+# Italian for tools/i18n/85_ui_hud_pass.txt (see docs/more_languages.md)
+
+> Alert %s: %s (%d s ago)
+it Allarme %s: %s (%d s fa)
+
+> %s finished.
+it %s completato.
+
+> %s researched.
+it %s ricercato.
+
+> SUPPLY BLOCKED: production is waiting.
+it RIFORNIMENTI AL LIMITE: la produzione è in attesa.
+
+> No alerts yet.
+it Ancora nessun allarme.
+
+> ALERT
+it ALLARME
+
+> Home
+it Home
+
+> Jump to last alert
+it Vai all'ultimo allarme
+
+> Jump to last alert (Home)
+it Vai all'ultimo allarme (Home)
+
+> Moves the view to the newest alert: under attack, a building finished, a research done. Press again within 4 s for the one before.
+it Porta la visuale all'allarme più recente: un attacco, un edificio completato, una ricerca finita. Premi di nuovo entro 4 s per quello precedente.
+
+> Alerts kept: %d (the last %d).
+it Allarmi conservati: %d (gli ultimi %d).
+
+> A building's button: its key works only when no unit command has it.
+it Il pulsante di un edificio: il suo tasto funziona solo se nessun comando delle unità lo usa.
+
+> +%d a minute in · %d a minute spent (the last minute)
+it +%d al minuto in entrata · %d al minuto spesi (l'ultimo minuto)
+
+> Workers %d · Army %d · In production %d
+it Lavoratori %d · Esercito %d · In produzione %d
+
+> Press SACRIFICE again to offer up all %d (they can't come back).
+it Premi di nuovo SACRIFICA per offrirli tutti e %d (non potranno tornare).
+
+> SHOW APM
+it MOSTRA APM
+
+> Glows while a worker is idle.
+it Si illumina quando un lavoratore è inattivo.
+
+> Glows red while some of your army is fighting.
+it Si illumina di rosso quando parte del tuo esercito combatte.
+
+> Glows blue while every one of them is idle: nothing training or researching.
+it Si illumina di blu quando sono tutti inattivi: niente in addestramento o in ricerca.
+
+> View %d saved.
+it Vista %d salvata.
+
+> View %d is empty: hold the tab to save this view.
+it La vista %d è vuota: tieni premuta la scheda per salvare questa vista.
+
+> View F%d is empty: Shift+F%d saves this view.
+it La vista F%d è vuota: Shift+F%d salva questa vista.
+
+> Researching %s · %d s
+it Ricerca di %s · %d s
+
+> Making %s · %d s
+it Produzione di %s · %d s
+
+> (+%d waiting)
+it (+%d in attesa)

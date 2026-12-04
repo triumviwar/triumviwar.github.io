@@ -1,0 +1,46 @@
+# Italian for tools/i18n/67_reload_command.txt (see docs/more_languages.md)
+
+> RELOAD
+it RICARICA
+
+> Reload
+it Ricarica
+
+> Each one below a full load walks to the nearest powder that can fill it now (a Powder Wagon, a keg, or a Mill, Barracks or Town Hall while the bank has powder), stays until full, then walks back to where it was. Shift: after its other orders.
+it Chi non ha il carico pieno va alla polvere più vicina che può rifornirlo subito (un Carro della polvere, un barile, o un Polverificio, una Caserma o un Municipio finché la riserva ha polvere), resta finché è pieno, poi torna dov'era. Shift: dopo gli altri ordini.
+
+> No powder to reload from now.
+it Ora non c'è polvere da cui ricaricare.
+
+> Nearest powder: %s.
+it Polvere più vicina: %s.
+
+> the Powder Mill
+it il Polverificio
+
+> the Barracks
+it la Caserma
+
+> the Town Hall
+it il Municipio
+
+> the Powder Wagon
+it il Carro della polvere
+
+> a powder keg
+it un barile di polvere
+
+> Off to reload: they come back once full.
+it Vanno a ricaricare: tornano quando sono pieni.
+
+> No Powder Wagon, keg, or Mill, Barracks or Town Hall with powder to reload from.
+it Nessun Carro della polvere, barile, Polverificio, Caserma o Municipio con polvere da cui ricaricare.
+
+> They are all full.
+it Sono tutti pieni.
+
+> Couldn't reach the powder: stopped.
+it Impossibile raggiungere la polvere: fermo.
+
+> No more powder to reload from: the bank and the wagons are empty.
+it Non c'è più polvere da cui ricaricare: la riserva e i carri sono vuoti.

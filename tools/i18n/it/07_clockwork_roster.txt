@@ -1,0 +1,358 @@
+# Italian for tools/i18n/07_clockwork_roster.txt (see docs/more_languages.md)
+
+> Tin Militia
+it Milizia di latta
+
+> Scrapper
+it Rottamaio
+
+> Rail Rifleman
+it Fuciliere della Linea
+
+> Work Car
+it Vagone officina
+
+> Plate Wagon
+it Vagone corazzato
+
+> Heavy Locomotive
+it Locomotiva pesante
+
+> Carrier Car
+it Vagone portaerei
+
+> Tesla Locomotive
+it Locomotiva Tesla
+
+> Storm Engine
+it Macchina della Tempesta
+
+> Rail Yard
+it Scalo ferroviario
+
+> Cheap tin spearmen, four to an order, that fight only within 7 tiles of the Line: orders to go farther are cut short at the edge of that ground, and near the Line they never run down. They climb into a Heavy Locomotive or a Storm Engine as its crew (aboard they stay wound and safe), and when they fall they feed a nearby Scrapper.
+it Lancieri di latta economici, quattro per ordine, che combattono solo entro 7 caselle dalla Linea: gli ordini di andare oltre si fermano al bordo di quel terreno, e vicino alla Linea non si scaricano mai. Salgono su una Locomotiva pesante o una Macchina della Tempesta come equipaggio (a bordo restano carichi e al sicuro) e quando cadono alimentano un Rottamaio vicino.
+
+> A walking scrapheap with a cutting arm. Whenever anything dies near it, friend or foe, it salvages the wreck: up to 5 stacks of +10% damage and +4% speed, one stack lost every 4 s (a fallen Tin Militia counts double). It mends a little while it salvages. Strong where the dead pile up, nothing special in a quiet fight.
+it Un mucchio di rottami che cammina, con un braccio da taglio. Ogni volta che qualcosa muore vicino a lui, amico o nemico, ne recupera il relitto: fino a 5 accumuli di +10% danni e +4% velocità, ne perde uno ogni 4 s (una Milizia di latta caduta conta doppio). Si ripara un po' mentre recupera. Forte dove i morti si ammucchiano, niente di speciale in uno scontro tranquillo.
+
+> Lightning rifle. Standing on or beside the Line (2 tiles) it reaches 30% farther and hits 30% harder, drawing on the pipe. He can ride a Troop Train (RIDE) and shoot from the carriage.
+it Fucile a fulmine. Sulla Linea o accanto a essa (2 caselle) arriva il 30% più lontano e colpisce il 30% più forte, attingendo al condotto. Può salire su un Treno truppe (SALI) e sparare dalla carrozza.
+
+> A rail car with a crew of 3 Winders (4 at most) and the building crates: it replaces the Winder as the Line's builder. Pick it to BUILD (it runs along the Line to the site, crew go out and build), and the crew mend, wind and lay within 6 tiles of it, then walk back aboard. CREW OUT sends them all out, CREW IN calls them back. Lose the car and the crew are stranded, slow on their feet. Rail-bound.
+it Un vagone con un equipaggio di 3 Caricatori (al massimo 4) e le casse da costruzione: sostituisce il Caricatore come costruttore della Linea. Sceglilo per COSTRUIRE (corre lungo la Linea fino al cantiere, l'equipaggio scende e costruisce), e l'equipaggio ripara, carica e posa entro 6 caselle da esso, poi torna a bordo a piedi. EQUIPAGGIO FUORI li fa scendere tutti, EQUIPAGGIO DENTRO li richiama. Perdi il vagone e l'equipaggio resta a piedi, lento. Su rotaia.
+
+> A moving gate: its body blocks the track across 3 tiles and enemy ground units cannot pass it (yours can). PLATES raises side shields for 6 s: wider block, and your units near it take only 40% of ranged hits. Weak to siege: cannons, mortars and heavy hitters do double damage to it. Rail-bound.
+it Un cancello mobile: il suo corpo blocca il binario per 3 caselle e le unità di terra nemiche non possono passarlo (le tue sì). PIASTRE alza scudi laterali per 6 s: blocco più largo, e le tue unità vicine subiscono solo il 40% dei colpi a distanza. Debole contro l'assedio: cannoni, mortai e colpitori pesanti gli fanno danni doppi. Su rotaia.
+
+> Slow armoured train with a cannon turret: full damage on the rails. SET UP takes it off the rails (up to 6 tiles from the Line) as a ground battery, but then it needs Tin Militia aboard to stay steamed: with a full crew of 3 it fires at 60% power, with none it is helpless. BOARD sends the Tin Militia selected with it aboard; they stay wound and safe inside. PACK drives it back to the rails.
+it Treno corazzato lento con una torretta a cannone: danni pieni sulle rotaie. POSTAZIONE lo toglie dalle rotaie (fino a 6 caselle dalla Linea) come batteria a terra, ma allora gli serve la Milizia di latta a bordo per restare sotto pressione: con un equipaggio completo di 3 spara al 60% della potenza, senza nessuno è inerme. IMBARCA fa salire a bordo la Milizia di latta selezionata insieme a lui; dentro resta carica e al sicuro. RIENTRA lo riporta sulle rotaie.
+
+> A rail wagon with a landing deck for 2 Ornithopters (DOCK them on it). Landed flyers are healed, wound up and recharged. A landed Ornithopter can CARRY one small unit (a Winder) and DROP it elsewhere. One per team. Rail-bound.
+it Un vagone con un ponte d'atterraggio per 2 Ornitotteri (ATTRACCA). I volanti atterrati vengono curati, caricati e ricaricati. Un Ornitottero atterrato può TRASPORTARE una piccola unità (un Caricatore) e SBARCARLA altrove. Uno per squadra. Su rotaia.
+
+> Zaps along the Line, flyers too. Its bolts jump to 2 more enemies and then along the pipe to enemies beside the Line; the more pressure under it, the harder it hits, and your constructs it passes are overcharged. Rail-bound.
+it Folgora lungo la Linea, anche i volanti. I suoi fulmini saltano ad altri 2 nemici e poi lungo il condotto ai nemici accanto alla Linea; più pressione ha sotto, più colpisce forte, e i tuoi costrutti che incrocia vengono sovraccaricati. Su rotaia.
+
+> Rail-bound zoning engine. THUNDER raises a big storm for 9 s up to 330 px away: it hurts and slows everything of the enemy inside. SET UP puts it off the rails (6 tiles from the Line), but then it needs Tin Militia aboard and storms at 60% damage and 70% size.
+it Macchina d'interdizione su rotaia. TUONO scatena una grande tempesta per 9 s fino a 330 px di distanza: ferisce e rallenta tutto ciò che è nemico al suo interno. POSTAZIONE la toglie dalle rotaie (6 caselle dalla Linea), ma allora le serve la Milizia di latta a bordo e le tempeste fanno il 60% dei danni e hanno il 70% della dimensione.
+
+> Builds the rail vehicles: Work Cars, Plate Wagons, Heavy Locomotives, Carrier Cars, Tesla Locomotives and Storm Engines. They come out onto the Line beside it, so it must touch the Line (it runs at the Line's pressure). Needs an Assembly Works.
+it Costruisce i veicoli su rotaia: Vagoni officina, Vagoni corazzati, Locomotive pesanti, Vagoni portaerei, Locomotive Tesla e Macchine della Tempesta. Escono sulla Linea accanto allo scalo, quindi deve toccare la Linea (funziona alla pressione della Linea). Richiede un'Officina di Assemblaggio.
+
+> CLOCKWORK LAB
+it LABORATORIO MECCANISMO
+
+> One tap: you as the Clockwork on an open test map against a computer that never attacks, with plenty of ore, a Line, a Rail Yard and every new experimental unit and building unlocked. Spawn anything from the SANDBOX panel. For trying the experimental Clockwork roster.
+it Un tocco: tu come Meccanismo su una mappa di prova aperta contro un computer che non attacca mai, con molto minerale, una Linea, uno Scalo ferroviario e ogni nuova unità e nuovo edificio sperimentale sbloccati. Genera qualsiasi cosa dal pannello SANDBOX. Per provare la formazione sperimentale del Meccanismo.
+
+> CLOCKWORK LAB: open SANDBOX, tab CLOCK, to spawn the new units (rail vehicles land on the Line). The Rail Yard and Assembly Works train them too. The enemy never attacks.
+it LABORATORIO MECCANISMO: apri SANDBOX, scheda CLOCK, per generare le nuove unità (i veicoli su rotaia compaiono sulla Linea). Anche lo Scalo ferroviario e l'Officina di Assemblaggio le addestrano. Il nemico non attacca mai.
+
+> Tap a finished piece of your Line.
+it Tocca un tratto finito della tua Linea.
+
+> There is a siding here already.
+it Qui c'è già un binario di raccordo.
+
+> A siding needs a straight piece with no joint.
+it Un binario di raccordo richiede un tratto dritto senza giunzioni.
+
+> No free ground beside it for the side arm.
+it Nessuno spazio libero accanto per il binario laterale.
+
+> Too close to another siding (%d tiles apart at least).
+it Troppo vicino a un altro binario di raccordo (almeno %d caselle di distanza).
+
+> Only %d %s per side.
+it Solo %d %s per lato.
+
+> It is set up already: PACK it first.
+it È già in postazione: prima fallo RIENTRARE.
+
+> Too far from the Line (%d tiles at most).
+it Troppo lontano dalla Linea (al massimo %d caselle).
+
+> No room to set up there.
+it Non c'è spazio per mettersi in postazione lì.
+
+> The plates are up already.
+it Le piastre sono già alzate.
+
+> The plates are cooling: %d s.
+it Le piastre si raffreddano: %d s.
+
+> It must be landed on a Carrier Car.
+it Deve essere atterrato su un Vagone portaerei.
+
+> It carries one already.
+it Ne trasporta già una.
+
+> No small unit beside the car.
+it Nessuna piccola unità accanto al vagone.
+
+> It carries nothing.
+it Non trasporta niente.
+
+> Recharging: %d s.
+it Si ricarica: %d s.
+
+> Set up first (or pack onto the rails).
+it Prima mettilo in postazione (o rientra sulle rotaie).
+
+> No Tin Militia aboard: it cannot steam.
+it Nessuna Milizia di latta a bordo: non può andare a vapore.
+
+> Aboard a machine: wound and safe.
+it A bordo di una macchina: carico e al sicuro.
+
+> Holds ground within %d tiles of the Line.
+it Tiene il terreno entro %d caselle dalla Linea.
+
+> Salvage x%d of %d: +%d%% damage, +%d%% speed, one stack lost every %d s.
+it Recupero x%d su %d: +%d%% danni, +%d%% velocità, un accumulo perso ogni %d s.
+
+> Beside the Line: +%d%% range, +%d%% damage.
+it Accanto alla Linea: +%d%% gittata, +%d%% danni.
+
+> Too far from the Line for the bonus (+%d%% range, +%d%% damage).
+it Troppo lontano dalla Linea per il bonus (+%d%% gittata, +%d%% danni).
+
+> Crew %d (%d aboard, %d out).
+it Equipaggio %d (%d a bordo, %d fuori).
+
+> Plates up for %d s: ranged hits on your units near it do %d%%.
+it Piastre alzate per %d s: i colpi a distanza sulle tue unità vicine fanno il %d%%.
+
+> Plates cooling: %d s.
+it Piastre in raffreddamento: %d s.
+
+> A gate across the track for enemy ground units.
+it Un cancello sul binario per le unità di terra nemiche.
+
+> On the rails. Crew %d/%d.
+it Sulle rotaie. Equipaggio %d/%d.
+
+> SET UP. Crew %d/%d: power %d%%.
+it IN POSTAZIONE. Equipaggio %d/%d: potenza %d%%.
+
+> Off the rails. Crew %d/%d: power %d%%.
+it Fuori dalle rotaie. Equipaggio %d/%d: potenza %d%%.
+
+> SET UP. Crew %d/%d: helpless without crew.
+it IN POSTAZIONE. Equipaggio %d/%d: inerme senza equipaggio.
+
+> Off the rails. Crew %d/%d: helpless without crew.
+it Fuori dalle rotaie. Equipaggio %d/%d: inerme senza equipaggio.
+
+> Deck: %d of %d seats free.
+it Ponte: %d posti liberi su %d.
+
+> Pressure under it: %d%%.
+it Pressione sotto di esso: %d%%.
+
+> Landed on a Carrier Car: healing, winding up, recharging.
+it Atterrato su un Vagone portaerei: si cura, si carica, si ricarica.
+
+> Carrying a %s.
+it Trasporta: %s.
+
+> SIDING
+it RACCORDO
+
+> CREW OUT
+it SCENDETE
+
+> CREW IN
+it SALITE
+
+> PLATES
+it PIASTRE
+
+> SET UP
+it POSTAZIONE
+
+> BOARD
+it IMBARCA
+
+> THUNDER
+it TUONO
+
+> DOCK
+it ATTRACCA
+
+> CARRY
+it TRASPORTA
+
+> DROP
+it SBARCA
+
+> Siding
+it Binario di raccordo
+
+> Tap a straight piece of your Line to give it (or take away) a side arm where a vehicle waits for another to pass (%d ore; one every %d tiles).
+it Tocca un tratto dritto della tua Linea per dargli (o togliergli) un binario laterale dove un veicolo aspetta che un altro passi (%d di minerale; uno ogni %d caselle).
+
+> Tap a straight piece of the Line.
+it Tocca un tratto dritto della Linea.
+
+> The crew come out and work within %d tiles of the car.
+it L'equipaggio scende e lavora entro %d caselle dal vagone.
+
+> They are out already.
+it Sono già fuori.
+
+> The crew walk back aboard.
+it L'equipaggio torna a bordo a piedi.
+
+> Side plates up for %d s.
+it Piastre laterali alzate per %d s.
+
+> Packing: back onto the rails.
+it Rientro: di nuovo sulle rotaie.
+
+> Tap the ground (up to %d tiles from the Line) to set up. It needs Tin Militia aboard there.
+it Tocca il terreno (fino a %d caselle dalla Linea) per mettersi in postazione. Lì serve la Milizia di latta a bordo.
+
+> %d Tin Militia climb aboard.
+it %d Milizie di latta salgono a bordo.
+
+> Select Tin Militia with it first (they must be within their ground).
+it Prima seleziona insieme a essa della Milizia di latta (deve essere nel suo terreno).
+
+> The crew climb out.
+it L'equipaggio scende.
+
+> Tap where the storm should break (up to %d px away).
+it Tocca dove deve scoppiare la tempesta (fino a %d px di distanza).
+
+> The Carrier Car's deck is full.
+it Il ponte del Vagone portaerei è pieno.
+
+> %d Ornithopter(s) fly to the deck.
+it %d Ornitotteri volano al ponte.
+
+> Land on a Carrier Car first (DOCK).
+it Prima atterra su un Vagone portaerei (ATTRACCA).
+
+> A small unit climbs aboard.
+it Una piccola unità sale a bordo.
+
+> Tap where to set it down.
+it Tocca dove farla scendere.
+
+> Crew out
+it Equipaggio fuori
+
+> Work Car: every Winder comes out and works (builds, mends, winds) near the car. Heavy Locomotive and Storm Engine: the Tin Militia aboard climb down.
+it Vagone officina: ogni Caricatore scende e lavora (costruisce, ripara, carica) vicino al vagone. Locomotiva pesante e Macchina della Tempesta: la Milizia di latta a bordo scende.
+
+> Crew in
+it Equipaggio dentro
+
+> The Winders walk back aboard the car and wait there, safe.
+it I Caricatori tornano a bordo del vagone e aspettano lì, al sicuro.
+
+> Raise the plates
+it Alza le piastre
+
+> Side plates go up for a few seconds: the gate widens and your units near the wagon take far less from ranged fire. Then they cool down.
+it Le piastre laterali si alzano per qualche secondo: il cancello si allarga e le tue unità vicine al vagone subiscono molto meno dal fuoco a distanza. Poi si raffreddano.
+
+> Set up off the rails
+it Postazione fuori dalle rotaie
+
+> Drive off the Line (a few tiles at most) and set up on the ground. Without Tin Militia aboard it is helpless; with a full crew it works at reduced power.
+it Esce dalla Linea (al massimo qualche casella) e si mette in postazione a terra. Senza Milizia di latta a bordo è inerme; con un equipaggio completo funziona a potenza ridotta.
+
+> Board
+it Imbarca
+
+> The Tin Militia selected with the machine climb aboard as its crew. Aboard they are wound and safe.
+it La Milizia di latta selezionata con la macchina sale a bordo come equipaggio. A bordo resta carica e al sicuro.
+
+> Thunder
+it Tuono
+
+> Raise a big thunderstorm at a spot in range: slow damage and slowed movement for the enemy inside. Then it recharges.
+it Scatena un grande temporale in un punto a portata: danni lenti e movimento rallentato per i nemici all'interno. Poi si ricarica.
+
+> Dock
+it Attracca
+
+> The selected Ornithopters fly to the Carrier Car and land: they are healed, rewound and recharged there.
+it Gli Ornitotteri selezionati volano al Vagone portaerei e atterrano: lì vengono curati, ricaricati a molla e ricaricati.
+
+> Carry
+it Trasporta
+
+> A landed Ornithopter takes a small unit standing by the car aboard.
+it Un Ornitottero atterrato prende a bordo una piccola unità che sta accanto al vagone.
+
+> Drop
+it Sbarca
+
+> Fly to a spot and set the passenger down.
+it Vola in un punto e fai scendere il passeggero.
+
+> COUPLE
+it AGGANCIA
+
+> UNCOUPLE
+it SGANCIA
+
+> Couple
+it Aggancia
+
+> Uncouple
+it Sgancia
+
+> Hook the selected rail vehicles (and trains) into one train: the one with a Heavy Locomotive (else another locomotive) leads and waits, the others drive to its last car and hook on. Driving a vehicle into an idle one hooks it on too. A train moves as one at the speed of its slowest car and takes one order; each car keeps its job. A Heavy Locomotive shields the other cars.
+it Unisci i veicoli su rotaia selezionati (e i treni) in un solo treno: quello con una Locomotiva pesante (altrimenti un'altra locomotiva) fa da testa e aspetta, gli altri vanno fino al suo ultimo vagone e si agganciano. Anche un veicolo guidato contro uno fermo si aggancia. Un treno si muove come un tutt'uno alla velocità del suo vagone più lento e riceve un solo ordine; ogni vagone mantiene il suo compito. Una Locomotiva pesante protegge gli altri vagoni.
+
+> Split the train in front of the car you tapped (the last car if you selected the whole train). The rear part becomes a train of its own. A car that dies splits the train too.
+it Dividi il treno davanti al vagone che hai toccato (l'ultimo vagone se hai selezionato tutto il treno). La parte posteriore diventa un treno a sé. Anche un vagone che muore divide il treno.
+
+> Select two or more rail vehicles (or trains) to couple.
+it Seleziona due o più veicoli su rotaia (o treni) da agganciare.
+
+> A train holds %d cars at most.
+it Un treno ha al massimo %d vagoni.
+
+> A vehicle could not reach the train to couple.
+it Un veicolo non è riuscito a raggiungere il treno per agganciarsi.
+
+> The selected vehicles drive to the last car and hook on.
+it I veicoli selezionati vanno fino all'ultimo vagone e si agganciano.
+
+> The train is split in front of the car you tapped (the last car if none).
+it Il treno viene diviso davanti al vagone che hai toccato (l'ultimo se nessuno).
+
+> No train selected.
+it Nessun treno selezionato.
+
+> Train of %d, car %d (%s leads): it goes at the speed of its slowest car.
+it Treno di %d, vagone %d (in testa %s): va alla velocità del suo vagone più lento.
+
+> The Heavy Locomotive shields it: %d%% less damage.
+it La Locomotiva pesante lo protegge: %d%% di danni in meno.

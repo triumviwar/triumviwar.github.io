@@ -1,0 +1,37 @@
+# Italian for tools/i18n/74_escapement_research.txt (see docs/more_languages.md)
+
+> Long Chain
+it Catena Lunga
+
+> LONG CHAIN
+it CATENA LUNGA
+
+> A longer chain and a stronger spring in the net cannon: every Netter throws its net 90 further (from 150 to 240), from well behind the line.
+it Una catena più lunga e una molla più forte nel cannone sparareti: ogni Lanciareti lancia la rete 90 più lontano (da 150 a 240), da ben dietro la linea.
+
+> Long Chain: +%.1f tiles.
+it Catena Lunga: +%.1f caselle.
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or use abilities for 4 s (it can still attack what is in its reach); a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Its net reaches about as far as a Spitter spits; LONG CHAIN, researched at the Escapement, makes it reach further than a Musketeer shoots. Made at a Light Works whose gear network has a Mainspring, once an Escapement works. Costs Tension.
+it Un basso tamburo di ferro su quattro zampe corte con un cannone a molla in cima: spara una RETE di catena appesantita contro un nemico, che poi per 4 s non può muoversi né usare abilità (può ancora attaccare ciò che ha a portata); un volante catturato scende a terra per quel tempo, dove chiunque può colpirlo. Da solo sceglie il nemico più pericoloso a portata non ancora catturato (clic destro su uno per sceglierlo tu). Ricarica lunga e debole di suo: tienilo dietro la linea. La sua rete arriva più o meno quanto lo sputo di uno Sputatore; CATENA LUNGA, ricercata allo Scappamento, la fa arrivare più lontano del tiro di un Moschettiere. Costruito in un'Officina Leggera la cui rete di ingranaggi ha una Molla Motrice, quando uno Scappamento funziona. Costa Tensione.
+
+> The Clockwork's tech building: it unlocks the Springer and holds the Tension research: HIGH LEAP (Springers jump up), SHIELD WALL (the Clock Soldiers' SHIELD FORWARD) and LONG CHAIN (the Netters' reach). It uses Tension, so it needs a Mainspring anywhere in its gear network (Tension flows through every meshed ring), and it must stay linked to the gear field: else it stands idle (NEEDS MAINSPRING). Needs a Light Works.
+it L'edificio tecnologico del Meccanismo: sblocca il Saltatore e contiene le ricerche a Tensione: SALTO ALTO (i Saltatori saltano in alto), MURO DI SCUDI (lo SCUDO AVANTI dei Soldati a molla) e CATENA LUNGA (la gittata dei Lanciareti). Usa Tensione, quindi ha bisogno di una Molla Motrice in qualsiasi punto della sua rete di ingranaggi (la Tensione scorre in ogni anello ingranato) e deve restare collegato al campo di ingranaggi: altrimenti resta fermo (SERVE MOLLA MOTRICE). Richiede un'Officina Leggera.
+
+> The Clockwork's barracks for the light machines: a long hall that assembles Clock Soldiers on a hanging line, and Springers and Netters once an Escapement works and its gear network has a Mainspring (they cost Tension). On its SMALL gear it trains 15% faster, on its BIG gear 15% slower. Must stay linked to the gear field.
+it La caserma del Meccanismo per le macchine leggere: un lungo capannone che assembla Soldati a molla su una catena sospesa, e Saltatori e Lanciareti quando uno Scappamento funziona e la sua rete di ingranaggi ha una Molla Motrice (costano Tensione). Sul suo ingranaggio PICCOLO addestra il 15% più veloce, sul GRANDE il 15% più lento. Deve restare collegata al campo di ingranaggi.
+
+> The machine's plain front-line soldier: a clock-hand sword and a pocket-watch-cover shield. Quick on its feet but light. SHIELD FORWARD (once SHIELD WALL is researched at the Escapement) raises the shield in front: slower, but tougher, and much tougher against shots from the front. Made at the Light Works.
+it Il semplice soldato di prima linea della macchina: una spada a lancetta d'orologio e uno scudo fatto con il coperchio di un orologio da tasca. Svelto di piedi ma leggero. SCUDO AVANTI (dopo aver ricercato MURO DI SCUDI allo Scappamento) alza lo scudo davanti a sé: più lento, ma più resistente, e molto più resistente ai colpi da davanti. Costruito nell'Officina Leggera.
+
+> Research SHIELD WALL at an Escapement first.
+it Prima ricerca MURO DI SCUDI in uno Scappamento.
+
+> (Needs SHIELD WALL at the Escapement.)
+it (Richiede MURO DI SCUDI allo Scappamento.)
+
+> ; HIGH LEAP, SHIELD WALL and LONG CHAIN are researched here
+it ; qui si ricercano SALTO ALTO, MURO DI SCUDI e CATENA LUNGA
+
+> %s researches Long Chain: its %s Netters throw their nets from further back.
+it %s ricerca Catena Lunga: i suoi %s Lanciareti lanciano le reti da più lontano.

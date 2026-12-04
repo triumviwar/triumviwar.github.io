@@ -1,0 +1,115 @@
+# Italian for tools/i18n/28_brood_research.txt (see docs/more_languages.md)
+
+> Bigger Clutch
+it Covata Maggiore
+
+> Pack Hunt
+it Caccia in Branco
+
+> Battering Horns
+it Corna d'Ariete
+
+> Slither
+it Strisciare
+
+> Long Spit
+it Sputo Lungo
+
+> Updraft
+it Corrente Ascensionale
+
+> Quick Roots
+it Radici Rapide
+
+> Swamp Mending
+it Cura della Palude
+
+> Raptors hatch three to an egg instead of two. The egg costs more (75 food for three), so each Raptor costs the same: more Raptors from each egg, not cheaper ones.
+it Da ogni uovo nascono tre Raptor invece di due. L'uovo costa di più (75 cibo per tre), quindi ogni Raptor costa uguale: più Raptor da ogni uovo, non Raptor più economici.
+
+> Raptors, Tyrant Challengers and the Tyrant Sire run faster: a Raptor from 92 to 124 (then it outruns horses), a Tyrant Challenger from 84 to 98, the Tyrant Sire from 64 to 75.
+it Raptor, Sfidanti Tiranni e il Sire Tiranno corrono più veloci: un Raptor da 92 a 124 (e allora supera i cavalli), uno Sfidante Tiranno da 84 a 98, il Sire Tiranno da 64 a 75.
+
+> The Brutes' horns grow into rams: they hit buildings, walls and gates harder (x3.5 instead of x2.5).
+it Le corna dei Bruti diventano arieti: colpiscono più forte edifici, mura e porte (x3.5 invece di x2.5).
+
+> Spitters hatch three to an egg instead of two. The egg costs more (135 food and 8 spoils for three), so each Spitter costs the same: more Spitters from each egg, not cheaper ones.
+it Da ogni uovo nascono tre Sputatori invece di due. L'uovo costa di più (135 cibo e 8 spoglie per tre), quindi ogni Sputatore costa uguale: più Sputatori da ogni uovo, non Sputatori più economici.
+
+> Spitters and Venom Challengers move about 15% faster: a Spitter from 68 to 78, a Venom Challenger from 58 to 67.
+it Sputatori e Sfidanti del Veleno si muovono circa il 15% più veloci: uno Sputatore da 68 a 78, uno Sfidante del Veleno da 58 a 67.
+
+> Spitters and Venom Challengers spit as far as a Musketeer shoots: from 165 to 190.
+it Sputatori e Sfidanti del Veleno sputano lontano quanto spara un Moschettiere: da 165 a 190.
+
+> Hatchlings hatch three to an egg instead of two. The egg costs more (120 food and 15 spoils for three), so each Hatchling costs the same: more Hatchlings from each egg, not cheaper ones.
+it Da ogni uovo nascono tre Nidiacei invece di due. L'uovo costa di più (120 cibo e 15 spoglie per tre), quindi ogni Nidiaceo costa uguale: più Nidiacei da ogni uovo, non Nidiacei più economici.
+
+> Hatchlings, Storm Challengers and the Storm Sire ride the warm air: about 15% faster while flying (Hatchlings from 132 to 152, a Storm Challenger from 120 to 138, the Storm Sire from 110 to 127).
+it Nidiacei, Sfidanti della Tempesta e il Sire della Tempesta sfruttano l'aria calda: circa il 15% più veloci in volo (Nidiacei da 132 a 152, uno Sfidante della Tempesta da 120 a 138, il Sire della Tempesta da 110 a 127).
+
+> Every creature roots and uproots in half the time: the Brood Mother in 2 s instead of 4, the others in 1.25 s instead of 2.5.
+it Ogni creatura radica e si sradica in metà tempo: la Madre della Covata in 2 s invece di 4, le altre in 1.25 s invece di 2.5.
+
+> On your swamp, a creature not hit for 4 s mends faster: 1.2% of its health a second more (at least 1, at most 6), on top of the swamp's own 2.
+it Sulla tua palude, una creatura non colpita da 4 s guarisce più in fretta: l'1.2% della salute in più al secondo (almeno 1, al massimo 6), oltre ai 2 della palude.
+
+> Fast, flimsy claws. Two hatch from each egg (three with the Tyrant Sire's BIGGER CLUTCH); PACK HUNT makes them faster.
+it Artigli veloci e fragili. Da ogni uovo ne nascono due (tre con la COVATA MAGGIORE del Sire Tiranno); CACCIA IN BRANCO li rende più veloci.
+
+> Spit acid at ground units (never at flyers) that burns and strips armour. Two hatch from each egg (three with the Venom Sire's BIGGER CLUTCH).
+it Sputano acido sulle unità di terra (mai sui volanti) che brucia e toglie armatura. Da ogni uovo ne nascono due (tre con la COVATA MAGGIORE del Sire del Veleno).
+
+> Fast, flimsy claws. Two hatch from each egg (three with BIGGER CLUTCH); PACK HUNT lets them outrun horses.
+it Artigli veloci e fragili. Da ogni uovo ne nascono due (tre con COVATA MAGGIORE); CACCIA IN BRANCO li fa correre più dei cavalli.
+
+> Spits acid at ground units (not flyers) that burns and strips armour. Two hatch from each egg (three with BIGGER CLUTCH).
+it Sputa acido sulle unità di terra (non sui volanti) che brucia e toglie armatura. Da ogni uovo ne nascono due (tre con COVATA MAGGIORE).
+
+> She is researching.
+it Sta facendo ricerca.
+
+> Already researching: one at a time.
+it Già in ricerca: una alla volta.
+
+> Already being researched.
+it Già in fase di ricerca.
+
+> She must be rooted to research.
+it Deve essere radicata per fare ricerca.
+
+> He must be rooted on his nest to research.
+it Deve essere radicato sul suo nido per fare ricerca.
+
+> The %s is researching: no eggs of his line until he is done.
+it Il %s fa ricerca: nessun uovo della sua linea finché non ha finito.
+
+> The %s got up: research stopped (%s, paid back).
+it Il %s si è alzato: ricerca interrotta (%s, rimborsata).
+
+> The %s fell: his research is lost (%s, paid back).
+it Il %s è caduto: la sua ricerca è persa (%s, rimborsata).
+
+> Research stopped: %s, paid back.
+it Ricerca interrotta: %s, rimborsata.
+
+> RESEARCHING
+it IN RICERCA
+
+> STOP RESEARCH
+it FERMA RICERCA
+
+> Stop research
+it Ferma la ricerca
+
+> Stop researching %s: all of its price is paid back.
+it Ferma la ricerca di %s: il prezzo viene rimborsato per intero.
+
+> While he researches he fathers no eggs of his line (the Mother can't lay them); getting up stops it (paid back).
+it Mentre fa ricerca non feconda uova della sua linea (la Madre non può deporle); alzarsi la interrompe (con rimborso).
+
+> She keeps laying while she researches; getting up stops it (paid back).
+it Continua a deporre mentre fa ricerca; alzarsi la interrompe (con rimborso).
+
+> Hatchlings
+it Nidiacei

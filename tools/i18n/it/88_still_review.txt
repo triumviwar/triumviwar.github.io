@@ -1,0 +1,139 @@
+# Italian for tools/i18n/88_still_review.txt (see docs/more_languages.md)
+
+> STILLS VIEWER
+it VISORE DEI DIPINTI
+
+> SHOW PICTURE REPORT BUTTON
+it MOSTRA PULSANTE SEGNALAZIONE
+
+> A small flag on the campaign's paintings: report something that looks wrong in the picture in front of you. Your report stays on this device; nothing is sent by itself.
+it Una piccola bandierina sui dipinti della campagna: segnala qualcosa che sembra sbagliato nell'immagine che hai davanti. La segnalazione resta su questo dispositivo; nulla viene inviato da solo.
+
+> Report a problem in this picture
+it Segnala un problema in questa immagine
+
+> Draw round what looks wrong in this picture, pick what kind of problem it is and write what it should be instead. Nothing is sent by itself: you copy the report and post it yourself.
+it Cerchia ciò che sembra sbagliato in questa immagine, scegli che tipo di problema è e scrivi cosa dovrebbe esserci invece. Nulla viene inviato da solo: copi la segnalazione e la pubblichi tu.
+
+> ‹ PREVIOUS
+it ‹ PRECEDENTE
+
+> NEXT ›
+it SUCCESSIVA ›
+
+> DRAW A MARK
+it TRACCIA UN SEGNO
+
+> OVAL
+it OVALE
+
+> LASSO
+it LAZO
+
+> MARKS
+it SEGNI
+
+> EXTRA OR MISSING LIMB
+it ARTO IN PIÙ O MANCANTE
+
+> WRONG HANDS OR FINGERS
+it MANI O DITA SBAGLIATE
+
+> FACE
+it VOLTO
+
+> EXTRA OR MISSING WEAPON
+it ARMA IN PIÙ O MANCANTE
+
+> WRONG UNIFORM OR COLOUR
+it UNIFORME O COLORE SBAGLIATO
+
+> WRONG ERA OR OBJECT
+it EPOCA O OGGETTO SBAGLIATO
+
+> TEXT OR LETTERING
+it TESTO O SCRITTE
+
+> CREATURE ANATOMY
+it ANATOMIA DELLA CREATURA
+
+> PERSPECTIVE OR SCALE
+it PROSPETTIVA O SCALA
+
+> WHAT IT SHOULD BE INSTEAD
+it COSA DOVREBBE ESSERCI INVECE
+
+> For example: two hands on the musket, not three
+it Per esempio: due mani sul moschetto, non tre
+
+> What should it be instead?
+it Cosa dovrebbe esserci invece?
+
+> DELETE THIS MARK
+it ELIMINA QUESTO SEGNO
+
+> SAVE REPORT
+it SALVA SEGNALAZIONE
+
+> OPEN THE DISCORD
+it APRI IL DISCORD
+
+> EXPORT ALL REPORTS
+it ESPORTA TUTTE LE SEGNALAZIONI
+
+> Keys: B box, O oval, L lasso, M move, F fit, Delete removes the chosen mark, Esc closes.
+it Tasti: B riquadro, O ovale, L lazo, M sposta, F adatta, Canc elimina il segno scelto, Esc chiude.
+
+> Nothing marked: nothing kept.
+it Nessun segno: niente salvato.
+
+> Saved: %s
+it Salvato: %s
+
+> Thank you! Your report is kept on this device. Press COPY REPORT, then post it on our Discord with the saved picture.
+it Grazie! La tua segnalazione è salvata su questo dispositivo. Premi COPIA SEGNALAZIONE, poi pubblicala sul nostro Discord con l'immagine salvata.
+
+> The report is copied: paste it where you like.
+it La segnalazione è copiata: incollala dove vuoi.
+
+> Thank you! Paste the report on our Discord with the saved picture.
+it Grazie! Incolla la segnalazione sul nostro Discord con l'immagine salvata.
+
+> %d reports exported to %s (the text of them all is copied too).
+it %d segnalazioni esportate in %s (anche il testo di tutte è copiato).
+
+> No marks yet: pick BOX, OVAL or LASSO and draw round a problem on the picture.
+it Ancora nessun segno: scegli RIQUADRO, OVALE o LAZO e cerchia un problema sull'immagine.
+
+> MARK %d
+it SEGNO %d
+
+> REVIEWED ✓
+it CONTROLLATO ✓
+
+> MARK AS REVIEWED
+it SEGNA COME CONTROLLATO
+
+> This picture is not in the game.
+it Questa immagine non è nel gioco.
+
+> The stills viewer is switched off in this build.
+it Il visore dei dipinti è disattivato in questa versione.
+
+> EXPORT ALL
+it ESPORTA TUTTO
+
+> For the designer only (removed at release). Open a still to mark what the painter got wrong: draw round it, pick the kind of problem and write what you want instead. EXPORT ALL gathers every report for Claude.
+it Solo per il designer (rimosso al rilascio). Apri un dipinto per segnare cosa il pittore ha sbagliato: cerchialo, scegli il tipo di problema e scrivi cosa vuoi invece. ESPORTA TUTTO raccoglie ogni segnalazione per Claude.
+
+> UNMARKED
+it NON SEGNATI
+
+> REVIEWED
+it CONTROLLATI
+
+> %d stills · %d marked · %d reviewed
+it %d dipinti · %d segnati · %d controllati
+
+> No still fits this filter.
+it Nessun dipinto corrisponde a questo filtro.

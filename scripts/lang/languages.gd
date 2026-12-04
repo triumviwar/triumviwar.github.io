@@ -18,7 +18,8 @@ const LIST := [
 	{"code": "ko", "name": "한국어", "flag": "ko", "locale": "ko_KR", "plural_s": false},
 	{"code": "ru", "name": "Русский", "flag": "ru", "locale": "ru_RU", "plural_s": false},
 	{"code": "fr", "name": "Français", "flag": "fr", "locale": "fr_FR"},
-	{"code": "de", "name": "Deutsch", "flag": "de", "locale": "de_DE", "plural_s": false}
+	{"code": "de", "name": "Deutsch", "flag": "de", "locale": "de_DE", "plural_s": false},
+	{"code": "it", "name": "Italiano", "flag": "it", "locale": "it_IT", "plural_s": false}
 # LANGUAGES-END
 ]
 

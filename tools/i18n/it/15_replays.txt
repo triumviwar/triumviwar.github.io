@@ -1,0 +1,151 @@
+# Italian for tools/i18n/15_replays.txt (see docs/more_languages.md)
+
+> REPLAYS
+it REPLAY
+
+> REPLAYS KEPT
+it REPLAY CONSERVATI
+
+> NEWEST %d
+it ULTIMI %d
+
+> Every match you play is recorded: skirmish and online (online, each player gets the host's whole replay at the end). A replay is not a video: move the camera, select units, switch the fog, and change the speed. The newest replays are kept (Settings > REPLAYS KEPT); KEEP one to keep it for good.
+it Ogni partita che giochi viene registrata: schermaglia e online (online, alla fine ogni giocatore riceve il replay completo dell'host). Un replay non è un video: muovi la telecamera, seleziona le unità, cambia la nebbia e la velocità. Si conservano i replay più recenti (Impostazioni > REPLAY CONSERVATI); CONSERVA un replay per tenerlo per sempre.
+
+> IMPORT
+it IMPORTA
+
+> OPEN FOLDER
+it APRI CARTELLA
+
+> No replays yet: play a match.
+it Ancora nessun replay: gioca una partita.
+
+> WATCHED
+it VISTO
+
+> UNFINISHED
+it INCOMPIUTO
+
+> LEFT EARLY
+it USCITO PRIMA
+
+> YOUR VIEW ONLY
+it SOLO LA TUA VISTA
+
+> KEPT
+it CONSERVATO
+
+> KEEP
+it CONSERVA
+
+> UNKEEP
+it RILASCIA
+
+> EXPORT
+it ESPORTA
+
+> SURE?
+it SICURO?
+
+> %s is downloading.
+it Download di %s in corso.
+
+> This phone has no file picker here. The replay is in the game's own folder: %s
+it Questo telefono qui non ha un selettore di file. Il replay è nella cartella del gioco: %s
+
+> Could not write %s.
+it Impossibile scrivere %s.
+
+> Saved as %s.
+it Salvato come %s.
+
+> This phone has no file picker here: put the .hfr file in the game's replays folder.
+it Questo telefono qui non ha un selettore di file: metti il file .hfr nella cartella dei replay del gioco.
+
+> That file is not a replay of this game.
+it Quel file non è un replay di questo gioco.
+
+> Replay imported.
+it Replay importato.
+
+> Can't play it: %s
+it Impossibile riprodurlo: %s
+
+> This replay file is damaged or empty.
+it Questo file di replay è danneggiato o vuoto.
+
+> Its map (%s) is not in this version of the game.
+it La sua mappa (%s) non è in questa versione del gioco.
+
+> A faction in it is not in this version of the game.
+it Una fazione presente non è in questa versione del gioco.
+
+> Recorded on v%s: some things may look different.
+it Registrato con v%s: alcune cose potrebbero apparire diverse.
+
+> income %d/min · army %d · %d workers
+it entrate %d/min · esercito %d · %d lavoratori
+
+> QUIT
+it ESCI
+
+> FOG: ALL
+it NEBBIA: TUTTI
+
+> FOG: P%d
+it NEBBIA: P%d
+
+> CAMERA: P%d
+it CAMERA: P%d
+
+> CAMERA: FREE
+it CAMERA: LIBERA
+
+> Your view only: what your side saw.
+it Solo la tua vista: ciò che ha visto la tua parte.
+
+> The end: %s.
+it Fine: %s.
+
+> %s wins
+it %s vince
+
+> no winner
+it nessun vincitore
+
+> WATCH REPLAY
+it GUARDA REPLAY
+
+> Replay saved: the whole match, every side.
+it Replay salvato: tutta la partita, ogni parte.
+
+> Your view is saved. The host's whole replay is coming: %d%%
+it La tua vista è salvata. Il replay completo dell'host sta arrivando: %d%%
+
+> Replay saved (your view only). The host's whole replay comes in a moment.
+it Replay salvato (solo la tua vista). Il replay completo dell'host arriva tra un momento.
+
+> Replay saved. Sending it to your friend: %d%%
+it Replay salvato. Invio al tuo amico: %d%%
+
+> Replay saved, and sent to your friend.
+it Replay salvato e inviato al tuo amico.
+
+> Replay saved.
+it Replay salvato.
+
+> Every match is recorded: a skirmish, a match you watch, and online. A replay is not a video: it keeps what was on the map a few times a second, so you can move the camera anywhere, select units and buildings to read their health and orders, look through any player's fog, and watch at any speed.
+it Ogni partita viene registrata: una schermaglia, una partita che guardi e l'online. Un replay non è un video: conserva ciò che c'era sulla mappa alcune volte al secondo, così puoi muovere la telecamera ovunque, selezionare unità ed edifici per leggerne salute e ordini, guardare attraverso la nebbia di qualunque giocatore e guardare a qualunque velocità.
+
+> Online, the host's game records every side. When the match ends the host sends the whole replay to each friend; until it arrives (or if you leave early) you keep your own, marked YOUR VIEW ONLY: what your side saw.
+it Online, il gioco dell'host registra ogni parte. Alla fine della partita l'host invia il replay completo a ogni amico; finché non arriva (o se esci prima) tieni il tuo, segnato SOLO LA TUA VISTA: ciò che ha visto la tua parte.
+
+> REPLAYS on the main menu lists them, newest first: WATCH, KEEP (kept ones are never deleted), EXPORT (a file to send or keep), DELETE, and IMPORT for a file a friend sent you. The newest 30 that are not kept stay; Settings > REPLAYS KEPT changes the number.
+it REPLAY nel menu principale li elenca, dal più recente: GUARDA, CONSERVA (quelli conservati non vengono mai cancellati), ESPORTA (un file da inviare o tenere), ELIMINA, e IMPORTA per un file che ti ha mandato un amico. Restano gli ultimi 30 non conservati; Impostazioni > REPLAY CONSERVATI cambia il numero.
+
+> WATCHING: play and pause, half speed to 8x, and the timeline to jump to any moment. FOG switches between everything and one player's view; CAMERA follows the camera of the player who recorded it. Select anything to see its card. On a computer: Space pauses, + and - change the speed, Home goes back to the start. A replay from another version of the game still plays, but some things may look different.
+it VISIONE: riproduci e pausa, da metà velocità a 8x, e la linea del tempo per saltare a qualunque momento. NEBBIA passa da tutto alla vista di un solo giocatore; CAMERA segue la telecamera del giocatore che l'ha registrato. Seleziona qualunque cosa per vederne la scheda. Su computer: Spazio mette in pausa, + e - cambiano la velocità, Home torna all'inizio. Un replay di un'altra versione del gioco si riproduce comunque, ma alcune cose potrebbero apparire diverse.
+
+> P%d %s is out.
+it P%d %s è fuori.
