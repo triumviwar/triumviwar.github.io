@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.363": ["Neue Grafik: Der Netzwerfer trippelt jetzt in allen Richtungen auf seinen sechs Beinen (vorher war nur der Gang auf dich zu gemalt)."],
 	"0.38.362": ["Neue Grafik: Das Gehen des Springers, ein Hüpfen auf seiner Feder, ist in allen Richtungen gemalt: Er federt jetzt wirklich vom Boden ab und schwingt die Arme."],
 	"0.38.361": ["Neue Grafik: Der Sprung des Springers ist in allen Richtungen gemalt: Er drückt seine Feder zusammen, schießt auf ihr lang gestreckt nach oben, die Arme hochgerissen, und landet federnd."],
 	"0.38.360": ["Neue Grafik: Der Aufzieher, der hinter der Armee geht und sie aufzieht, ist in allen Richtungen gemalt: Er schreitet und dreht dabei die Kurbel."],

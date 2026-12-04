@@ -1,4 +1,5 @@
-"""Import the Clockwork's TIER 3 sheets (art/redraws/*, navy background RGB 0,22,48, rows = directions S SE E NE N; the west
+"""AFTER IT run tools/import_netter_walk.py (the Netter's SE/E/NE/N walk is ChatGPT's since 0.38.363).
+Import the Clockwork's TIER 3 sheets (art/redraws/*, navy background RGB 0,22,48, rows = directions S SE E NE N; the west
 views are the east ones mirrored in the game) into the game's unit strips, one canvas per kind:
   assets/units/pendulum/{idle,walk,attack,death}_{s,se,e,ne,n}.png
   assets/units/netter/{idle,walk,attack,death}_{s,se,e,ne,n}.png

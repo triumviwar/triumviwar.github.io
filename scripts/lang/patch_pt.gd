@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.363": ["Arte nova: o Lança-Redes agora corre nas suas seis pernas em todas as direções (antes só o andar na sua direção era pintado)."],
 	"0.38.362": ["Arte nova: o andar do Saltador, um pulinho na mola, foi pintado em todas as direções: agora ele quica de verdade, balançando os braços."],
 	"0.38.361": ["Arte nova: o salto do Saltador foi pintado em todas as direções: ele comprime a mola, dispara para cima com ela esticada, braços para o alto, e aterrissa quicando."],
 	"0.38.360": ["Arte nova: o Enrolador andando atrás do exército enquanto dá corda foi pintado em todas as direções, as pernas dando passos enquanto gira a manivela."],
