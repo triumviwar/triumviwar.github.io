@@ -1,0 +1,115 @@
+# Simplified Chinese for tools/i18n/28_brood_research.txt (see docs/more_languages.md)
+
+> Bigger Clutch
+zh 大窝卵
+
+> Pack Hunt
+zh 群猎
+
+> Battering Horns
+zh 撞角
+
+> Slither
+zh 蜿蜒
+
+> Long Spit
+zh 远喷
+
+> Updraft
+zh 上升气流
+
+> Quick Roots
+zh 速扎根
+
+> Swamp Mending
+zh 沼泽修复
+
+> Raptors hatch three to an egg instead of two. The egg costs more (75 food for three), so each Raptor costs the same: more Raptors from each egg, not cheaper ones.
+zh 每枚卵孵出三只迅猛兽，而不是两只。卵的价格更高（三只 75 食物），所以每只迅猛兽的成本不变：每枚卵产出更多迅猛兽，而不是更便宜。
+
+> Raptors, Tyrant Challengers and the Tyrant Sire run faster: a Raptor from 92 to 124 (then it outruns horses), a Tyrant Challenger from 84 to 98, the Tyrant Sire from 64 to 75.
+zh 迅猛兽、暴君挑战兽和暴君父兽跑得更快：迅猛兽从 92 提升到 124（此时比马更快），暴君挑战兽从 84 提升到 98，暴君父兽从 64 提升到 75。
+
+> The Brutes' horns grow into rams: they hit buildings, walls and gates harder (x3.5 instead of x2.5).
+zh 蛮兽的角长成撞角：对建筑、城墙和栅门的伤害更高（x3.5，原为 x2.5）。
+
+> Spitters hatch three to an egg instead of two. The egg costs more (135 food and 8 spoils for three), so each Spitter costs the same: more Spitters from each egg, not cheaper ones.
+zh 每枚卵孵出三只喷吐兽，而不是两只。卵的价格更高（三只 135 食物和 8 腐肉），所以每只喷吐兽的成本不变：每枚卵产出更多喷吐兽，而不是更便宜。
+
+> Spitters and Venom Challengers move about 15% faster: a Spitter from 68 to 78, a Venom Challenger from 58 to 67.
+zh 喷吐兽和毒液挑战兽移动速度提高约 15%：喷吐兽从 68 提升到 78，毒液挑战兽从 58 提升到 67。
+
+> Spitters and Venom Challengers spit as far as a Musketeer shoots: from 165 to 190.
+zh 喷吐兽和毒液挑战兽的喷射距离与火枪手射程相同：从 165 提升到 190。
+
+> Hatchlings hatch three to an egg instead of two. The egg costs more (120 food and 15 spoils for three), so each Hatchling costs the same: more Hatchlings from each egg, not cheaper ones.
+zh 每枚卵孵出三只幼翼龙，而不是两只。卵的价格更高（三只 120 食物和 15 腐肉），所以每只幼翼龙的成本不变：每枚卵产出更多幼翼龙，而不是更便宜。
+
+> Hatchlings, Storm Challengers and the Storm Sire ride the warm air: about 15% faster while flying (Hatchlings from 132 to 152, a Storm Challenger from 120 to 138, the Storm Sire from 110 to 127).
+zh 幼翼龙、风暴挑战兽和风暴父兽乘着暖气流飞行：飞行时速度提高约 15%（幼翼龙从 132 提升到 152，风暴挑战兽从 120 提升到 138，风暴父兽从 110 提升到 127）。
+
+> Every creature roots and uproots in half the time: the Brood Mother in 2 s instead of 4, the others in 1.25 s instead of 2.5.
+zh 所有生物扎根和拔根的时间减半：巢母从 4 秒缩短到 2 秒，其他生物从 2.5 秒缩短到 1.25 秒。
+
+> On your swamp, a creature not hit for 4 s mends faster: 1.2% of its health a second more (at least 1, at most 6), on top of the swamp's own 2.
+zh 在你的沼泽上，4 秒内未受攻击的生物恢复更快：每秒额外恢复 1.2% 生命值（至少 1，至多 6），叠加在沼泽本身的 2 点之上。
+
+> Fast, flimsy claws. Two hatch from each egg (three with the Tyrant Sire's BIGGER CLUTCH); PACK HUNT makes them faster.
+zh 迅捷而脆弱的利爪。每枚卵孵出两只（有暴君父兽的大窝卵时为三只）；群猎使它们更快。
+
+> Spit acid at ground units (never at flyers) that burns and strips armour. Two hatch from each egg (three with the Venom Sire's BIGGER CLUTCH).
+zh 向地面单位喷吐酸液（从不攻击飞行单位），灼烧并剥除护甲。每枚卵孵出两只（有毒液父兽的大窝卵时为三只）。
+
+> Fast, flimsy claws. Two hatch from each egg (three with BIGGER CLUTCH); PACK HUNT lets them outrun horses.
+zh 迅捷而脆弱的利爪。每枚卵孵出两只（有大窝卵时为三只）；群猎使它们能跑过马。
+
+> Spits acid at ground units (not flyers) that burns and strips armour. Two hatch from each egg (three with BIGGER CLUTCH).
+zh 向地面单位喷吐酸液（不攻击飞行单位），灼烧并剥除护甲。每枚卵孵出两只（有大窝卵时为三只）。
+
+> She is researching.
+zh 它正在研究。
+
+> Already researching: one at a time.
+zh 已在研究中：一次只能研究一项。
+
+> Already being researched.
+zh 已在研究中。
+
+> She must be rooted to research.
+zh 它必须扎根才能研究。
+
+> He must be rooted on his nest to research.
+zh 它必须在巢上扎根才能研究。
+
+> The %s is researching: no eggs of his line until he is done.
+zh %s正在研究：完成之前不会授精它这一系的卵。
+
+> The %s got up: research stopped (%s, paid back).
+zh %s起身了：研究中止（%s，已退款）。
+
+> The %s fell: his research is lost (%s, paid back).
+zh %s倒下了：它的研究丢失（%s，已退款）。
+
+> Research stopped: %s, paid back.
+zh 研究中止：%s，已退款。
+
+> RESEARCHING
+zh 研究中
+
+> STOP RESEARCH
+zh 中止研究
+
+> Stop research
+zh 中止研究
+
+> Stop researching %s: all of its price is paid back.
+zh 中止研究%s：全额退款。
+
+> While he researches he fathers no eggs of his line (the Mother can't lay them); getting up stops it (paid back).
+zh 研究期间它不会授精它这一系的卵（巢母无法产下这些卵）；起身会中止研究（退款）。
+
+> She keeps laying while she researches; getting up stops it (paid back).
+zh 研究期间它仍会继续产卵；起身会中止研究（退款）。
+
+> Hatchlings
+zh 幼翼龙

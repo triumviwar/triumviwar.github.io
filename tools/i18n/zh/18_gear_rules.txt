@@ -1,0 +1,109 @@
+# Simplified Chinese for tools/i18n/18_gear_rules.txt (see docs/more_languages.md)
+
+> Heavy Works
+zh 重工坊
+
+> The Clockwork's barracks for the light machines: a long hall that assembles Clock Soldiers on a hanging line, and Springers and Netters once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension). On its SMALL gear it trains 15% faster, on its BIG gear 15% slower. It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+zh 发条轻型机器的兵营：一座长厅，在吊挂流水线上组装发条兵；擒纵器运作且主发条齿圈与其齿圈啮合后，也能组装弹跳兵和撒网兵（它们消耗张力）。使用小齿轮时训练快 15%，使用大齿轮时慢 15%。它研究盾墙（发条兵的举盾向前；同样消耗张力）。必须与齿轮场保持联动。
+
+> The yard of the heavy machines: under its gantry crane it assembles Pendulums, Spring Ballistas and Great Winders, and you can watch each one rise in the bay. It sits on a BIG gear only (slow and strong: the heavy torque), and everything it makes costs Tension, so its gear ring must mesh with a Mainspring's ring, else it stands idle (NEEDS MAINSPRING). Needs a working Escapement.
+zh 重型机器的工场：在龙门吊下组装钟摆、弹簧弩炮和巨型上弦机，你可以看着每台机器在工位中立起。它只使用大齿轮（缓慢而强劲：重扭矩），制造的一切都消耗张力，因此其齿圈必须与主发条的齿圈啮合，否则会闲置（需要主发条）。需要一座运作中的擒纵器。
+
+> Static defence: its head turns to the nearest enemy and fires big screws at ground and air alike. SMALL gear: quick light screws. BIG gear: slow heavy screws, better against armour. Each turret claims a circle of ground 4 tiles round it, and two turrets' circles may not overlap: its spring draws every bit of force from the gears under it. Must stay linked to the gear field or it does not fire. Needs a Light Works.
+zh 固定防御：炮头转向最近的敌人，向地面和空中发射大螺钉。小齿轮：快速的轻型螺钉。大齿轮：缓慢的重型螺钉，对重甲更强。每座炮塔占据周围 4 格的一圈地面，两座炮塔的范围不能重叠：它的弹簧会抽取下方齿轮的全部力量。必须与齿轮场保持联动，否则无法开火。需要轻工坊。
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or use abilities for 4 s (it can still attack what is in its reach); a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works. Costs Tension.
+zh 四条短腿撑着一个矮铁鼓，顶上装着弹簧炮：它向一个敌人发射加重的铁链网，使其 4 秒内无法移动或使用技能（仍可攻击射程内的目标）；被网住的飞行单位会在这段时间内落到地面，任何单位都能攻击它。它会自动挑选射程内尚未被网住的最危险敌人（右键可指定）。装填时间长，自身脆弱：让它待在战线后方。擒纵器运作后，在齿圈与主发条齿圈啮合的轻工坊制造。消耗张力。
+
+> A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep low in turn, like scythes at ankle height, and every blow cuts EVERY enemy on the ground in the wide arc in front of it (never your own units), light units hardest. Slow and tough; it cannot reach flyers. Made at the Heavy Works (once an Escapement works). Costs Tension.
+zh 一座长腿高钟楼，两条手臂各挂一个带新月刃的重锤：它们轮流低扫，如同齐踝挥动的镰刀，每一击都会砍中前方宽弧内的所有地面敌人（从不伤及己方单位），对轻型单位伤害最大。缓慢而坚固；打不到飞行单位。在重工坊制造（需擒纵器运作）。消耗张力。
+
+> A bolt thrower on cog wheels: its spring fires a giant screw in a straight line that goes THROUGH its target into one or two behind it. Hard on armoured units and buildings, poor against swarms of light units, and it cannot shoot anything closer than 2 tiles or in the air. No set-up: it fires as soon as it stops, and on the move at what is ahead of it, but the spring is wound again only while it stands (a slow reload). One Winder is built in; up to 4 more can BOARD it: each makes it reload and move 10% faster. They push it and crank it, and they can be shot. Made at the Heavy Works (once an Escapement works). Costs Tension.
+zh 装在齿轮轮子上的弩炮：弹簧沿直线射出一根巨型螺钉，穿透目标再击中后面一两个敌人。对重甲单位和建筑威力大，对成群的轻型单位效果差，无法射击 2 格以内或空中的目标。无需架设：一停下就开火，移动中也会射击前方目标，但只有静止时才会重新上紧弹簧（装填缓慢）。自带一名上弦工；最多还能登上 4 名：每名使装填和移动速度提高 10%。他们推车、摇柄，也会被射中。在重工坊制造（需擒纵器运作）。消耗张力。
+
+> Winds TENSION, the Clockwork's second resource: a little by itself, more for every Winder cranking it (SMALL gear: up to 3; BIG gear: up to 6, more in all at 5 or 6). Each Mainspring stores 200 Tension (big: 400): winding stops when you hold what your Mainsprings store. It also DRIVES the rings that mesh with it, like the Clocktower. Anything that costs Tension is made only where a Mainspring's ring meshes: the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters. Must stay linked to the gear field.
+zh 为发条的第二种资源张力上弦：自身缓慢产出，每多一名上弦工摇动就更多（小齿轮：最多 3 名；大齿轮：最多 6 名，5 或 6 名时总产量更高）。每座主发条储存 200 张力（大齿轮：400）：持有量达到所有主发条的储量时停止上弦。它也像钟楼一样驱动与它啮合的齿圈。任何消耗张力的东西，只能在与主发条齿圈啮合的地方制造：擒纵器、发条鸟舍、重工坊，以及制造弹跳兵和撒网兵的轻工坊。必须与齿轮场保持联动。
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring. Each Mainspring stores 200 Tension (big gear: 400): winding stops when you hold what your Mainsprings store. It pays for the strong things: the Springer, the Swift, the Netter, the Pendulum, the Spring Ballista, the Clock Aviary and the research. Anything that costs Tension is made only at a building whose gear ring meshes with a Mainspring's: the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters.
+zh 发条的第二种资源，由上弦工摇动主发条产生。每座主发条储存 200 张力（大齿轮：400）：持有量达到所有主发条的储量时停止上弦。它用来支付强大的东西：弹跳兵、雨燕、撒网兵、钟摆、弹簧弩炮、发条鸟舍和研究。任何消耗张力的东西，只能在齿圈与主发条齿圈啮合的建筑中制造：擒纵器、发条鸟舍、重工坊，以及制造弹跳兵和撒网兵的轻工坊。
+
+> Working: its ring meshes with a Mainspring. Springers and Netters can be made at a Light Works whose ring meshes with a Mainspring, Pendulums and Spring Ballistas at a Heavy Works%s.
+zh 运作中：它的齿圈与主发条啮合。可在齿圈与主发条啮合的轻工坊制造弹跳兵和撒网兵，在重工坊制造钟摆和弹簧弩炮%s。
+
+> A Pendulum needs the heavy torque of the BIG gear: only the Heavy Works runs on it.
+zh 钟摆需要大齿轮的重扭矩：只有重工坊使用大齿轮。
+
+> The %s runs only on its big gear: the heavy torque.
+zh %s只使用大齿轮：重扭矩。
+
+> The Heavy Works stands idle: mesh its gear ring with a Mainspring's.
+zh 重工坊闲置中：让它的齿圈与主发条的齿圈啮合。
+
+> The Heavy Works is unlinked: its gear ring must mesh with the gear field.
+zh 重工坊未联动：它的齿圈必须与齿轮场啮合。
+
+> Too near a Ratchet Turret: each turret's spring draws all the force from the gears in its circle (4 tiles round it), and two turrets' circles may not overlap.
+zh 离棘轮炮塔太近：每座炮塔的弹簧会抽取其范围（周围 4 格）内齿轮的全部力量，两座炮塔的范围不能重叠。
+
+> TOO NEAR A TURRET
+zh 离炮塔太近
+
+> Big gear only: slow and strong, the heavy torque.
+zh 仅大齿轮：缓慢而强劲，重扭矩。
+
+> Big gear: works %d%% slower, reaches farther.
+zh 大齿轮：运作慢 %d%%，范围更远。
+
+> Small gear: works %d%% faster.
+zh 小齿轮：运作快 %d%%。
+
+> Big gear: slow heavy screws, %d every %.1f s: better against armour.
+zh 大齿轮：缓慢的重型螺钉，%d 发 / %.1f 秒：对重甲更强。
+
+> Small gear: quick light screws, %d every %.1f s.
+zh 小齿轮：快速的轻型螺钉，%d 发 / %.1f 秒。
+
+> Big gear: up to %d Winders, %.1f cogs a second at full crew.
+zh 大齿轮：最多 %d 名上弦工，满员时每秒 %.1f 齿轮。
+
+> Small gear: up to %d Winders, %.1f cogs a second at full crew.
+zh 小齿轮：最多 %d 名上弦工，满员时每秒 %.1f 齿轮。
+
+> Big gear: up to %d Winders, stores %d Tension.
+zh 大齿轮：最多 %d 名上弦工，储存 %d 张力。
+
+> Small gear: up to %d Winders, stores %d Tension.
+zh 小齿轮：最多 %d 名上弦工，储存 %d 张力。
+
+> Big gear: turns slow and works heavy and strong; a bigger ring that reaches farther.
+zh 大齿轮：转得慢，运作沉重有力；齿圈更大，覆盖更远。
+
+> Small gear: turns fast and works quick and light; a smaller ring.
+zh 小齿轮：转得快，运作轻快；齿圈更小。
+
+> GEAR VIEW
+zh 齿轮视图
+
+> Gear view
+zh 齿轮视图
+
+> Shows the whole gear network: the drivers glow gold, every ring is tinted by how well it works (green full speed, lime 90%, yellow 80%, orange 70%, red stopped), each Mainspring's reach is outlined and the turrets' circles are drawn. Key: `
+zh 显示整个齿轮网络：驱动源发金光，每个齿圈按运作效率着色（绿色全速，黄绿 90%，黄色 80%，橙色 70%，红色停转），标出每座主发条的覆盖范围，并画出炮塔的范围圈。快捷键：`
+
+> GEAR VIEW: green full speed, lime 90%, yellow 80%, orange 70%, red stopped.
+zh 齿轮视图：绿色全速，黄绿 90%，黄色 80%，橙色 70%，红色停转。
+
+> Gear view off.
+zh 齿轮视图已关闭。
+
+> CLOCKWORK LAB, the GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh, ring to ring, back to the Clocktower's big ring, or it stops (UNLINKED); an idler cog fills a small gap between two rings. Winders crank the Cog Presses for cogs and the Mainspring for Tension. The Light Works trains the army, the Regulator adds supply, the Ratchet Turret shoots at ground and air (each turret claims a circle of ground: no two may overlap). TIER 2: the ESCAPEMENT must mesh with the Mainspring (every Tension user must, or it shows NEEDS MAINSPRING); it unlocks the SPRINGER, which hops, shoots at ground and air and can JUMP (E, then tap a spot; up a cliff you can see only after HIGH LEAP, researched at the Escapement). THE AIR: the CLOCK AVIARY makes SWIFTS, fast flyers that peck other flyers; once TICKING OWL is researched there, a Swift's MORPH TO OWL turns it into a Ticking Owl that swoops on units and bombs buildings. TIER 3: the HEAVY WORKS (always on its big gear, meshing with a Mainspring) assembles PENDULUMS, which cut every enemy in the arc in front of them, and SPRING BALLISTAS; a NETTER's chain net (from the Light Works) stops one enemy for 4 s and brings a flyer down. Press ` or GEAR VIEW on a card to see the whole gear network. New buildings: the ghost shows its ring turning and LINKS / NO LINK / CLASH. SANDBOX, tab CLOCK, spawns the new units. The enemy never attacks.
+zh 发条实验室，齿轮场：每座发条建筑都坐落在一圈地面齿轮上，齿圈必须一圈接一圈地啮合回钟楼的大齿圈，否则就会停转（未联动）；惰轮可以填补两个齿圈之间的小空隙。上弦工摇动齿轮压机获得齿轮，摇动主发条获得张力。轻工坊训练军队，调节器增加补给，棘轮炮塔攻击地面和空中（每座炮塔占据一圈地面：不能重叠）。二级：擒纵器必须与主发条啮合（所有消耗张力的建筑都必须如此，否则显示「需要主发条」）；它解锁弹跳兵，能蹦跳、攻击地面和空中，还能跳跃（按 E，再点击位置；只有在擒纵器研究高跃后才能跳上看得见的悬崖）。空中：发条鸟舍制造雨燕，一种啄击其他飞行单位的快速飞行单位；在那里研究滴答猫头鹰后，雨燕的「变形为猫头鹰」能把它变成俯冲攻击单位、轰炸建筑的滴答猫头鹰。三级：重工坊（始终使用大齿轮，与主发条啮合）组装钟摆和弹簧弩炮，钟摆能砍中前方弧内的所有敌人；撒网兵（来自轻工坊）的链网能让一个敌人停住 4 秒，并把飞行单位拽到地面。按 ` 或信息卡上的「齿轮视图」查看整个齿轮网络。新建筑：虚影会显示齿圈转动，以及「联动 / 未联动 / 冲突」。沙盒的「发条」页可生成新单位。敌人从不进攻。
+
+> One tap: you as the Clockwork on an open test map against a computer that never attacks, with plenty of cogs, the gear field on show (the Clocktower with two Cog Presses, a Mainspring, a Light Works, a Regulator and a Ratchet Turret meshing round it, an Escapement meshing with the Mainspring, a Clock Aviary, a Heavy Works, four Clock Soldiers, three Springers, two Pendulums, two Netters, three Swifts and a Ticking Owl) and every new experimental unit and building unlocked. Spawn anything from the SANDBOX panel. For trying the gear field and the experimental Clockwork roster.
+zh 一键开始：你扮演发条，在开阔的测试地图上对阵一个从不进攻的电脑，齿轮充足，齿轮场一览无余（钟楼带两台齿轮压机、一座主发条、一座轻工坊、一座调节器和一座棘轮炮塔环绕啮合，一座擒纵器与主发条啮合，一座发条鸟舍、一座重工坊，四个发条兵、三个弹跳兵、两个钟摆、两个撒网兵、三只雨燕和一只滴答猫头鹰），所有新的实验性单位和建筑均已解锁。可在沙盒面板中生成任何东西。用于试玩齿轮场和实验性的发条阵容。
+
+> The Clockwork's winding machine on cog wheels, big and slow, with no weapon. It keeps the army around it WOUND: every construct near it (the ring on the ground) slowly winds up, so they do not run down off the gear ground, and run-down ones wake again. MEND: with its key arm it mends hurt Clockwork units one at a time, faster than a Winder (it costs cogs, like a repair). SWEEP: standing idle, it rolls to the Clockwork WRECKS near it (yours, and the enemy's against the Clockwork), sweeps them up with its rollers and turns them into COGS for you (30% of the unit's cog price), then rolls back; it keeps away from wrecks with enemies near them. Both are automatic; press them to switch them off. SCATTER COGS: its hopper flings cogs, bolts and springs onto a spot, and enemies on the ground in the litter move 40% slower for 15 s. Made at the Heavy Works (once an Escapement works). Costs Tension.
+zh 发条一方的上弦机器，装在齿轮轮子上，体型巨大、行动缓慢，没有武器。它让周围的军队保持上紧发条：附近每个机械体（地上的圆环内）都会慢慢上弦，离开齿轮地面也不会停摆，已停摆的也会重新苏醒。修复：用钥匙臂逐个修复受伤的发条单位，比上弦工更快（像维修一样消耗齿轮）。清扫：闲置时它会滚向附近的发条残骸（你的，以及对抗发条时敌方的），用滚筒清扫起来并转化为你的齿轮（该单位齿轮价格的 30%），然后滚回原处；有敌人在旁的残骸它会避开。两者都是自动的；按下即可关闭。撒齿轮：料斗把齿轮、螺栓和弹簧抛到一处，踩在碎屑中的地面敌人移动速度降低 40%，持续 15 秒。在重工坊制造（需擒纵器运转后）。消耗张力。
+
+> GEAR VIEW (the Clockwork): the ` key (left of 1) shows the whole gear network: the drivers, how well every ring works, each Mainspring's reach and the turret circles. On a phone, tap GEAR VIEW on any Clockwork building's card.
+zh 齿轮视图（发条）：按 ` 键（1 的左边）显示整个齿轮网络：驱动源、每个齿圈的运转情况、每个主发条的范围以及炮塔圆圈。在手机上，点击任意发条建筑卡片上的“齿轮视图”。

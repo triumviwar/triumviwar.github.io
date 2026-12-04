@@ -1,6 +1,6 @@
 class_name LocTranslation
 extends Translation
-## Registered with the TranslationServer for pt_BR and es_ES: every Label, Button and tooltip
+## Registered with the TranslationServer for every locale of the language list (Languages.LIST) but English: every Label, Button and tooltip
 ## then gets its text from Loc.t (exact entries and %s/%d patterns alike).
 
 

@@ -1,0 +1,652 @@
+# Simplified Chinese for tools/i18n/03_defs.txt (see docs/more_languages.md)
+
+> Labourer
+zh 劳工
+
+> Builds and repairs (buildings and the guns and wagons), and works the Farms and the Powder Mills. Right-clicked onto a Town Hall he becomes a hauler: he leads horses to the Barracks and Foundry (with none free, a Foundry sends a gun crewman for its gun's horse) and carries powder kegs to the Wagons. MOUNT a horse and he rides as a Messenger. Weak in a fight.
+zh 建造与修理（建筑以及火炮和马车），并在农场和火药磨坊工作。右键派往市政厅后成为运马工：把马匹牵到兵营和铸炮厂（没有空闲运马工时，铸炮厂会派一名炮手去牵火炮的马），并把火药桶运到火药车。骑上马即成为信使。不擅战斗。
+
+> Musketeer
+zh 火枪手
+
+> Light line infantry: fires at range and, by itself, stabs with the bayonet when the enemy closes in (or when its 10 shots run dry, 20 with the Shot Pouch; it refills near a Mill, Barracks, Town Hall or Powder Wagon, 1 powder a shot). Long reload. Powder buys his shots: with 10 powder in the bank he comes out with all 10, with less fewer, with none (or ARM WITH POWDER off) he comes out with the bayonet only. The Armoury researches Armour (he becomes a Guardsman), better locks, the socket bayonet and the shot pouch for him. MOUNT a horse and he rides as a Dragoon.
+zh 轻型线列步兵：远程射击，敌人逼近时（或 10 发弹药用尽时，有弹药袋则为 20 发）会自行用刺刀突刺；在磨坊、兵营、市政厅或火药车附近补充弹药，每发 1 火药。装填时间长。火药决定他的弹药：库存有 10 火药时出厂满 10 发，少则发数减少，没有火药（或关闭「配发火药」）时只带刺刀出厂。军械库可为他研究盔甲（成为近卫兵）、更好的枪机、套管刺刀和弹药袋。骑上马即成为龙骑兵。
+
+> Field Cannon
+zh 野战炮
+
+> Artillery. Limbered, the horse tows it; unlimber (2.5 s) to fire. Round shot reaches further than it can see: other units must spot for it. Canister also hits flyers. Carries 8 shots; refills near a Mill, Barracks, Town Hall or Powder Wagon.
+zh 火炮。挂车时由马拖动；卸架（2.5 秒）后开火。实心弹的射程比它的视野更远：需要其他单位为它侦察。霰弹也能击中飞行单位。携带 8 发弹药；在磨坊、兵营、市政厅或火药车附近补充。
+
+> Mortar
+zh 臼炮
+
+> Siege mortar. Packed it rolls; DEPLOY it (3 s) to fire. It lobs a shell high over men and walls (5 to 11 tiles away) that bursts where it lands: 30 damage over a wide area, friends too. Can't hit flyers. Carries 6 shells; refills near a Mill, Barracks, Town Hall or Powder Wagon.
+zh 攻城臼炮。收起时可移动；展开（3 秒）后开火。它把榴弹高高抛过人群和城墙（5 到 11 格外），落地爆炸：对大范围造成 30 点伤害，友军也会受伤。无法击中飞行单位。携带 6 发榴弹；在磨坊、兵营、市政厅或火药车附近补充。
+
+> Powder Wagon
+zh 火药车
+
+> Carries 120 shots of powder for the army: musketeers and cannons within 3 tiles refill from it. Fills up near a Mill, Barracks or Town Hall (1 powder a shot); SUPPLY (on from the start; G turns it off) has your Town Hall's haulers bring kegs from the Powder Mill when it's out in the field (assign Labourers to the Town Hall; nobody is taken off a farm or mill). No weapon, and when it's destroyed it blows up (more powder, bigger blast; friends too): guard it.
+zh 为军队携带 120 发火药：3 格内的火枪手和火炮可从中补充。在磨坊、兵营或市政厅附近装满（每发 1 火药）；补给（开局即开启，按 G 关闭）会让市政厅的运马工在马车外出时从火药磨坊运来火药桶（把劳工派往市政厅；不会从农场或磨坊抽人）。没有武器，被摧毁时会爆炸（火药越多爆炸越大；友军也会受伤）：要好好守护。
+
+> Horseman
+zh 骑手
+
+> Horse
+zh 马
+
+> Bought at a Horse Breeder (40 gold). Lead it by the reins (LEAD), ride it (MOUNT), harness it to a gun or wagon, or bring it to a Barracks or Foundry for cavalry and guns. Left alone with an enemy man beside it, it's stolen.
+zh 在养马场购买（40 金币）。可牵着缰绳（牵马）、骑乘（上马）、套到火炮或马车上，或带到兵营或铸炮厂用于骑兵和火炮。若无人看管而旁边有敌人，就会被偷走。
+
+> Messenger
+zh 信使
+
+> A Labourer on a horse: the fastest thing on the ground, unarmed, a scout. He can still lead horses. DISMOUNT to work again.
+zh 骑马的劳工：地面上最快的单位，无武装，用于侦察。他仍然可以牵马。下马后可重新工作。
+
+> Dragoon
+zh 龙骑兵
+
+> A Musketeer on a horse: rides fast but can't fight in the saddle. Trained at the Barracks with his horse in one click, for the Musketeer's price (a free horse at a breeder, else the breeder trains one: 40 more); he comes out on foot and rides off on it. Told to attack, he dismounts (0.8 s), fires as a Musketeer (reloading a third slower), and remounts by himself to move on. His reload waits while he rides.
+zh 骑马的火枪手：骑行迅速，但无法在马背上作战。在兵营一键连人带马训练，价格同火枪手（用养马场的空闲马，否则由养马场训练一匹：另加 40）；他步行出厂，然后骑马离开。下令攻击时，他会下马（0.8 秒），以火枪手身份开火（装填慢三分之一），然后自行上马继续前进。骑行时装填暂停。
+
+> Officer
+zh 军官
+
+> A Horseman on foot: his flintlock pistol (one shot, 30 damage, a little over half a musket's reach) and the same sabre as in the saddle up close (about a plain bayonet's match). On foot he reloads the pistol by himself (4 s, a charge of his powder: his charges refill like a Musketeer's, 1 powder each). Needs no Horse Breeder: without a horse he walks. Powder buys his pistol (5 powder: the loaded shot and 4 charges); with none he comes out with the sabre only. MOUNT a horse and he rides as a Horseman.
+zh 下马的骑手：使用燧发手枪（一发，30 点伤害，射程略超过火枪的一半），近身时使用与马背上相同的马刀（约与普通刺刀相当）。步行时会自行装填手枪（4 秒，消耗一份火药：补充方式与火枪手相同，每份 1 火药）。不需要养马场：没有马就步行。火药决定他的手枪（5 火药：装好的一发和 4 份药）；没有火药则只带马刀出厂。骑上马即成为骑手。
+
+> Observation Balloon
+zh 观测气球
+
+> A pilot and a basket for 4 Musketeers or Labourers: LOAD them and UNLOAD them anywhere, even over cliffs. Musketeers aboard shoot from the basket (at the ground or at flyers) and reach 35% further from up there, and refill from its 48-shot powder store; hover it within 2 tiles of a Powder Wagon, Mill, Barracks or Town Hall and the pilot hauls up kegs (RESTOCK). Sees 14 tiles. Slow and fragile; the pilot doesn't fight.
+zh 一名驾驶员和一个可载 4 名火枪手或劳工的吊篮：让他们登乘，并在任何地方卸下，甚至越过悬崖。吊篮中的火枪手可从篮内射击（地面或飞行单位），在高处射程增加 35%，并可从其 48 发的火药储备补充；悬停在火药车、磨坊、兵营或市政厅 2 格内时，驾驶员会吊起火药桶（补给）。视野 14 格。速度慢且脆弱；驾驶员不参战。
+
+> Grub
+zh 幼虫
+
+> Hauls food from Feeding Pits to a Burrow (longer hauls pay more). Turns into buildings.
+zh 把食物从进食坑运到地穴（运得越远收益越高）。可变成建筑。
+
+> Raptors
+zh 迅猛兽
+
+> Fast, flimsy claws. Three hatch from each egg.
+zh 迅捷、脆弱的利爪。每颗卵孵出三只。
+
+> Spitters
+zh 喷吐兽
+
+> Spit acid that burns and strips armour. Two hatch from each egg.
+zh 喷出灼烧并剥除护甲的酸液。每颗卵孵出两只。
+
+> Brute
+zh 蛮兽
+
+> Huge horned tank. Charges in, knocks enemies back and batters down walls and gates.
+zh 长角的巨型坦克。冲锋陷阵，击退敌人，撞毁城墙和栅门。
+
+> Spore Mother
+zh 孢子母
+
+> Walking, she can't attack. ROOT her (2.5 s): she lobs big spit blobs that splash a whole area, and spreads swamp. Casts MIASMA, a cloud that heals the Brood.
+zh 行走时无法攻击。让她扎根（2.5 秒）：她会抛射大团唾液，溅射整片区域，并扩散沼泽。可释放瘴气，一团为巢群疗伤的云雾。
+
+> Bloater
+zh 胀囊兽
+
+> A floating gas sac full of acid. It spits acid from afar, but every glob uses up gas; out of gas it deflates (slower, harmless) and slowly fills up again, faster on swamp. On HOLD GAS it keeps it all and drifts in to burst as a huge acid bomb. Used up when it bursts.
+zh 漂浮的酸液气囊。它能远距离喷吐酸液，但每一团都会消耗气体；气体耗尽后它会瘪下去（变慢，无法伤人），再慢慢充回，在沼泽上更快。开启「保留气体」时它会存满气体，飘近目标炸成一枚巨大的酸液炸弹。爆炸后即消失。
+
+> Winder
+zh 上弦工
+
+> Cranks Boilers for energy and repairs constructs and buildings. To start a building he fetches a crate from the nearest Clocktower and carries it to the site, where it unfolds and builds itself; killed or sent elsewhere on the way, he drops it for another Winder to carry on.
+zh 摇动锅炉获取能量，并修理机械体和建筑。开工时，他会从最近的钟楼取一只箱子运到工地，箱子在那里展开并自行建造；若他在途中被杀或被派往别处，箱子会掉在原地，由另一名上弦工接着运。
+
+> Wind-up Soldiers
+zh 发条士兵
+
+> Cheap tin spearmen, three to an order. They run on a spring, not a battery: about 50 s away from a field and they run down and freeze until a Winder cranks them up again (or a field reaches them).
+zh 廉价的锡制长矛兵，一次训练三名。它们靠发条而非电池驱动：离开力场约 50 秒就会耗尽并僵住，直到上弦工重新上弦（或力场覆盖到它们）。
+
+> Thresher
+zh 脱粒机
+
+> Saw-armed brute. Its saws SPIN UP while it keeps cutting: from 40% to 160% damage over 3 s, and every blow bites the enemies round its target too. Strong against swarms that stand and fight, weak against anything that runs. A battery junkie: it runs down fast, faster still while spinning.
+zh 双臂装锯的蛮横机械。持续切割时锯片会加速转动：3 秒内伤害从 40% 升到 160%，每一击还会伤及目标周围的敌人。克制原地缠斗的虫群，对付会跑的目标很吃力。耗电大户：电量消耗极快，锯片转动时更快。
+
+> Bulwark
+zh 壁垒
+
+> A tower shield on legs, with a weak piston lance. BRACE plants the shield (holding it up burns its battery 2.5x as fast): it can't move, and musket balls, spit, arc balls and spines aimed at your units behind it hit the shield instead.
+zh 长着腿的塔盾，配一支孱弱的活塞长枪。「架盾」会把盾牌立稳（举盾时电量消耗速度为 2.5 倍）：此时无法移动，射向其身后友军的火枪弹丸、喷吐、电弧球和尖刺都会打在盾上。
+
+> Arc Thrower
+zh 电弧投手
+
+> Throws balls of lightning at one enemy, ground or air. Every throw takes a good bite of its own wind: it runs down fast in a long fight away from a field.
+zh 向一名敌人投掷闪电球，可打地面和空中。每投一次都会消耗大量发条：远离力场打持久战时很快耗尽。
+
+> Steam Walker
+zh 蒸汽步行者
+
+> Scalding steam hits everything in front of it. Melts swarms and buildings. A battery junkie: it runs down fast away from a field.
+zh 滚烫的蒸汽伤及前方所有目标，能熔化虫群和建筑。耗电大户：离开力场后电量消耗极快。
+
+> Stormcaller
+zh 唤暴者
+
+> Fragile lightning caster. STORM stuns everything inside it for 2.5 s, friends too, but does no damage; it burns 2 stored batteries. Its charge only fills inside a Clockwork field.
+zh 脆弱的闪电施法者。「风暴」使范围内所有单位眩晕 2.5 秒，友军也不例外，但不造成伤害；消耗 2 块储存的电池。它的充能只在发条力场内恢复。
+
+> Missionary
+zh 传教士
+
+> Bandages wounded soldiers back to full health, and by himself raises fallen Crown soldiers from their bodies (6 s): back at half health under the cross for 30 s. One who falls again under the cross is gone for good. Can't be hurt within 20 tiles of one of your Churches (unless near enemy buildings); away from them he can be killed. One per Church. MOUNT a horse to ride as a Mounted Missionary.
+zh 为伤兵包扎，使其恢复满血；还能独自将倒下的王冠士兵从遗体中复活（6 秒）：复活后以一半生命值在十字架下坚持 30 秒。在十字架下再次倒下的人将永远离去。在己方教堂 20 格内无法受伤（靠近敌方建筑时除外）；离开教堂范围则可被杀死。每座教堂一名。「上马」后成为骑马传教士。
+
+> Mounted Missionary
+zh 骑马传教士
+
+> A Missionary on a horse: as fast as a Messenger, unarmed. He gets off to bandage the wounded (and back on after); to raise the fallen he gets off by himself (and stays on foot). Can't be hurt within 20 tiles of one of your Churches (unless near enemy buildings); away from them he can be killed.
+zh 骑在马上的传教士：速度与信使相当，不带武器。他会下马为伤员包扎（之后再上马）；复活倒下的人时他会自行下马（并保持步行）。在己方教堂 20 格内无法受伤（靠近敌方建筑时除外）；离开教堂范围则可被杀死。
+
+> Skywing
+zh 天翼兽
+
+> Flying, it hunts other flyers with volleys of spines (it can't touch the ground). LAND it (1.2 s) to fight on the ground with its bite: then it walks, can't cross cliffs, and anything can hit it. Costs spoils. (Retired in 0.21.0: the Storm Sire fathers Hatchlings now; Skywings in older saves still fight.)
+zh 飞行时以成串的尖刺猎杀其他飞行单位（无法攻击地面）。「降落」（1.2 秒）后用撕咬在地面作战：此时它步行，无法越过悬崖，任何单位都能攻击它。消耗腐肉。（0.21.0 起已退役：现在由风暴父兽繁育幼翼龙；旧存档中的天翼兽仍可作战。）
+
+> Mist Toad
+zh 雾蟾
+
+> Slow, fragile swamp caster with only a weak lick. Its energy (fills over time, faster on swamp) pays for three spells. FOG lays a swamp fog bank: shots fired from or into it miss half the time, and units inside see only 2 tiles. TONGUE marks one enemy for 3 s (they see the crosshair), then drags it to the Toad's feet, a flyer too (through the air, to just over the Toad); heavy engines, field guns and mortars, the Brood Mother and the fathers are only staggered (stunned 2.5 s). MIASMA lays a green cloud for 8 s: the Brood inside heal up to 30% of their health.
+zh 行动缓慢、身体脆弱的沼泽施法者，只有一记微弱的舔击。它的能量（随时间恢复，在沼泽上更快）用于三种法术。「雾气」布下一片沼泽雾墙：从雾中射出或射入雾中的攻击有一半会落空，雾中单位视野只有 2 格。「长舌」标记一名敌人 3 秒（对方能看到准星），然后把它拖到雾蟾脚下，飞行单位也不例外（从空中拖到雾蟾正上方）；重型机械、野战炮、臼炮、巢母和父兽只会被拉得踉跄（眩晕 2.5 秒）。「瘴气」布下一片持续 8 秒的绿色毒云：其中的巢群单位可恢复最多 30% 的生命值。
+
+> Ornithopter
+zh 扑翼机
+
+> Fast clockwork flyer with a lightning gun, deadliest against other flyers. On COURIER it fetches charged batteries and winds up stranded constructs; OVERLOAD dumps its battery into one construct (faster, harder hitting for 12 s). Like every construct it winds down away from a field.
+zh 快速的发条飞行器，装有闪电枪，对付其他飞行单位最为致命。「信使」模式下它会取来充满的电池，为抛锚的机械体上弦；「过载」将自身电池全部灌入一台机械体（12 秒内更快、更猛）。和所有机械体一样，离开力场就会逐渐停摆。
+
+> Tesla Cart
+zh 特斯拉车
+
+> Mobile power: rolls packed; deploy it (3 s) to wind up (and overcharge) the constructs around it. Its lightning hits flyers too and jumps to one more enemy. Costs 2 energy.
+zh 移动电源：收起时可行进；展开（3 秒）后为周围的机械体上弦（并使其过载）。它的闪电也能打飞行单位，并会跳到另一名敌人身上。消耗 2 点能量。
+
+> Town Hall
+zh 市政厅
+
+> Trains labourers. Right-click Labourers onto it to make them haulers: they lead horses to the Barracks and Foundry (with none free, a Foundry sends a gun crewman for its gun's horse) and carry powder kegs to the Wagons. Each Town Hall allows 2 Farms and 1 Powder Mill nearby. Its farmland holds a reserve of gold (once the farms have drawn it out they pay nothing) and its ground a reserve of saltpetre for the Mill (spent, the Mill grinds nothing). Expand to fresh land.
+zh 训练劳工。右键将劳工指派到市政厅，他们就成为运马工：把马牵到兵营和铸炮厂（若无空闲运马工，铸炮厂会派出炮手去牵炮马），并把火药桶运给火药车。每座市政厅允许在附近建 2 座农场和 1 座火药磨坊。它的农田蕴藏一定量的金币（农场取尽后便不再产出），地下蕴藏供磨坊使用的硝石（用尽后磨坊无法再磨）。请向新的土地扩张。
+
+> Cottage
+zh 农舍
+
+> Houses 8 more supply. The first one unlocks the Barracks and the palisade and gates.
+zh 提供 8 点补给。建成第一座后解锁兵营、木栅和栅门。
+
+> Palisade
+zh 木栅
+
+> A wooden palisade: blocks the way. Lay it in a line: pick where it starts, then where it ends; the stakes join up with your other palisade and gates. Wall off your ramp and keep a gate.
+zh 木制栅栏：阻挡通行。按直线铺设：先选起点，再选终点；木桩会与你的其他木栅和栅门相连。用它封住坡道，并留一道栅门。
+
+> Gate
+zh 栅门
+
+> A piece of palisade that opens for your own side and your allies, and stays shut to the enemy. Lay it straight onto your own palisade to swap a piece for a gate. Gates turn to match the palisade they're placed in; R (ROTATE) turns one by hand: while placing, for where the palisade doesn't say; once built, for good.
+zh 一段只为己方和盟友打开、对敌人紧闭的木栅。直接铺在自己的木栅上，可把其中一段换成栅门。栅门会自动随所在木栅转向；R（旋转）可手动转向：放置时用于木栅无法判断方向的地方；建成后则永久生效。
+
+> Barracks
+zh 兵营
+
+> Trains Musketeers and Officers, Horsemen and Dragoons (with a Horse Breeder: a rider's horse comes in the same click); with Armour, the armoured ones too. Powder buys their shots when they come out (ARM WITH POWDER, on: with none in the bank they come out with bayonet or sabre only, and refill later). Refits soldiers. Needs a Cottage. Two openings: Powder Mill first for armed Musketeers, or Horse Breeder first for a Horseman rush.
+zh 训练火枪手和军官、骑手和龙骑兵（需养马场：骑兵的马匹一键同时购得）；有了盔甲后，还能训练重甲型。出营时用火药购买弹药（「配发火药」开启时：火药库存为零则只带刺刀或马刀出营，之后再补充）。可为士兵换装。需要农舍。两种开局：先建火药磨坊出全副武装的火枪手，或先建养马场打骑手速攻。
+
+> Armoury
+zh 军械库
+
+> Foundry
+zh 铸炮厂
+
+> Casts field cannons and mortars, rigs observation balloons and builds powder wagons (each cannon, mortar and wagon needs a horse: one at the Foundry, else a free one at a breeder is kept for it, else a breeder trains one; a Town Hall hauler leads it over, or with none free a gun crewman comes out and fetches it on the leash; the gun waits for it). Needs a Barracks.
+zh 铸造野战炮和臼炮，装配观测气球，制造火药车（每门炮、每门臼炮、每辆车都需要一匹马：优先用铸炮厂处的马，否则为其预留养马场的一匹空闲马，再否则由养马场训练一匹；由市政厅的运马工牵来，若无空闲运马工，则由炮手出来用缰绳牵回；炮会等马到位）。需要兵营。
+
+> Lays eggs (up to 5); every Brood unit hatches here. Your FIRST Burrow is the capital (the Queen's seat): the only one grubs unload at. It has no ground of its own: every Feeding Pit has its own, in a circle round it. The others only lay eggs. If the capital falls, the next oldest takes over. Allows 1 Brood Pen each; Feeding Pits go on your swamp, as far from the capital as it reaches; plant Clutch Mounds forward to push the swamp out. Upgrades to a Warren (10 eggs), then a Broodmound (15 eggs).
+zh 产卵（最多 5 枚）；所有巢群单位都在此孵化。你的第一座地穴是首都（巢后的居所）：幼虫只在这里卸货。它本身没有地力：每个觅食坑在自身周围一圈都有各自的地力。其余地穴只负责产卵。首都陷落时，由次老的地穴接替。每座允许建 1 座巢栏；觅食坑建在你的沼泽上，可远至首都所及范围；在前方种下卵丘可把沼泽推出去。可升级为兽窟（10 枚卵），再升级为巢丘（15 枚卵）。
+
+> Clutch Mound
+zh 卵丘
+
+> 12 more supply. Its swamp spreads far around it (10 tiles), so plant it forward and guard it: it must stand on swamp joined to a Burrow's. If it falls, the swamp only it held shrinks back. Each one makes your Burrows lay eggs 10% faster (up to 3).
+zh 提供 12 点补给。其沼泽向四周蔓延很远（10 格），所以要种在前方并加以守护：它必须立在与地穴沼泽相连的沼泽上。它被毁后，只由它维持的沼泽会缩回。每座使你的地穴产卵加快 10%（最多 3 座）。
+
+> Spawning Den
+zh 孵化穴
+
+> Lets your Burrows hatch Raptors and Spitters.
+zh 让你的地穴能孵化迅猛兽和喷吐兽。
+
+> Gorge Pit
+zh 饕餮坑
+
+> Lets your Burrows hatch Brutes, Spore Mothers and Mist Toads, and a Warren grow into a Broodmound. Needs a Spawning Den.
+zh 让你的地穴能孵化蛮兽、孢子母和雾蟾，并让兽窟能成长为巢丘。需要孵化穴。
+
+> Clocktower
+zh 钟楼
+
+> Builds Winders and fills a battery every 2 s. Allows 2 Boilers and 2 Ore Crushers nearby. Its ground holds a reserve of ore for its crushers (spent, they pay nothing), and its Boilers share its coal (once that's burnt they fill no batteries). Expand to fresh coal and ore.
+zh 建造上弦工，每 2 秒充满一块电池。允许在附近建 2 座锅炉和 2 座碎矿机。其地下蕴藏供碎矿机使用的矿石（用尽后不再产出），锅炉共用它的煤（烧完后不再充电池）。请向新的煤矿和矿区扩张。
+
+> Spring Tower
+zh 发条塔
+
+> 10 more supply. Keeps nearby constructs wound up.
+zh 提供 10 点补给。为附近的机械体保持上弦。
+
+> Assembly Works
+zh 装配工坊
+
+> Assembles the line: Wind-up Soldiers, Threshers, and (with a Boiler) Bulwarks and Arc Throwers. Faster with blue energy.
+zh 装配常规部队：发条士兵、脱粒机，以及（有锅炉时）壁垒和电弧投手。使用蓝色能量时更快。
+
+> Engine Hall
+zh 机械大厅
+
+> Builds the big engines: Steam Walkers, and (with a Charging Pylon) Tesla Carts, Stormcallers and Ornithopters. They cost energy (stored batteries) too. Needs an Assembly Works and a Boiler.
+zh 建造大型机械：蒸汽步行者，以及（有充电塔时）特斯拉车、唤暴者和扑翼机。它们还需消耗能量（储存的电池）。需要装配工坊和锅炉。
+
+> Farm
+zh 农场
+
+> Ripens into a 380-gold harvest about every 40 s with a full crew. Up to 8 labourers make it grow faster, each as much as the next. Harvests draw on its Town Hall's soil: spent soil pays nothing (barren).
+zh 满员时约每 40 秒成熟一次，收获 380 金币。最多 8 名劳工，每多一人生长同样加快一分。收成取自所属市政厅的地力：地力耗尽则颗粒无收（荒芜）。
+
+> Powder Mill
+zh 火药磨坊
+
+> Up to 6 labourers grind its Town Hall's saltpetre into black powder for the bank: it buys musketeers and wagons and pays for refilling soldiers' powder. Once that saltpetre is spent it grinds nothing. Soldiers and wagons nearby refill here.
+zh 最多 6 名劳工将所属市政厅的硝石磨成黑火药存入库存：用来购买火枪手和火药车，并支付士兵补充弹药的火药。硝石用尽后便无法再磨。附近的士兵和火药车可在此补充。
+
+> Horse Breeder
+zh 养马场
+
+> Church
+zh 教堂
+
+> Sends out one Missionary. Needs a Barracks.
+zh 派出一名传教士。需要兵营。
+
+> Feeding Pit
+zh 觅食坑
+
+> Grubs haul food from here to the capital (6, and one more for every 4 tiles beyond 6, up to 12). Farther from the capital pays more per grub (best from about 18 to 22 tiles). Each pit has its own ground (3,000 biomass) in a circle 5 tiles round it: spent ground yields nothing, and your pits' circles may not overlap. A pit raised over old ground takes over what was left there. Needs swamp joined to the capital's.
+zh 幼虫从这里把食物运到首都（6 只，距离超过 6 格后每多 4 格加 1 只，最多 12 只）。离首都越远，每只幼虫运得越多（约 18 到 22 格最佳）。每个坑周围 5 格的圆内都有各自的地力（3,000 生物质）：耗尽的地面不再产出，且你的各个坑的圆不可重叠。在旧地面上新建的坑会接管那里剩余的地力。需要与首都相连的沼泽。
+
+> Brood Pen
+zh 巢栏
+
+> SACRIFICE: Brood creatures brought here are offered up for spoils (35% of their biomass cost: 9 a Raptor). The fallen give spoils too: grubs wrap the bodies on the field and carry them home.
+zh 献祭：带到这里的巢群生物会被献祭换取腐肉（其生物质造价的 35%：一只迅猛兽 9 点）。倒下的单位也能提供腐肉：幼虫会在战场上把遗体裹好运回家。
+
+> Roost
+zh 栖巢
+
+> Lets your Burrows hatch Skywings. Needs a Spawning Den.
+zh 让你的地穴能孵化天翼兽。需要孵化穴。
+
+> Boiler
+zh 锅炉
+
+> Fills a battery every second by itself, burning its Clocktower's coal (spent coal: it stops). Up to 7 Winders carry them to Ore Crushers. Constructs that stand by it a while get overcharged. Unlocks Bulwarks, Arc Throwers and the Engine Hall.
+zh 燃烧所属钟楼的煤，每秒自行充满一块电池（煤用尽则停止）。最多 7 名上弦工把电池运往碎矿机。在它旁边停留一段时间的机械体会过载。解锁壁垒、电弧投手和机械大厅。
+
+> Ore Crusher
+zh 碎矿机
+
+> Winders bring batteries here and the charge becomes ore, drawn from its Clocktower's ore; once that's spent it pays nothing. The farther a battery travelled, the more it holds.
+zh 上弦工把电池运到这里，电量转化为矿石，取自所属钟楼的矿藏；矿藏用尽后不再产出。电池运送距离越远，储电越多。
+
+> Capacitor Works
+zh 电容工坊
+
+> Blue energy: every source fills blue batteries, with more charge and more time before they overload. Needs an Assembly Works.
+zh 蓝色能量：所有能源都改为充入蓝色电池，电量更多，过载前可坚持更久。需要装配工坊。
+
+> Charging Pylon
+zh 充电塔
+
+> Winds up and slowly mends constructs nearby (they get overcharged after a while in its field). Unlocks the Tesla Cart, the Stormcaller and the Ornithopter.
+zh 为附近的机械体上弦并缓慢修复（在其力场中停留一段时间后会过载）。解锁特斯拉车、唤暴者和扑翼机。
+
+> Breastplates, morions and cuirasses: unlocks the ARMOUR refit for Musketeers (they become Guardsmen: +1 armour, +20 health; 12 gold + 4 powder a man) and Horsemen (they become Cuirassiers: +1 armour, +30 health, a little slower; 30 gold). The Barracks can then train both armoured.
+zh 胸甲、高顶盔和护甲：为火枪手解锁「盔甲」换装（成为近卫兵：护甲 +1，生命 +20；每人 12 金币 + 4 火药），也为骑手解锁（成为胸甲骑兵：护甲 +1，生命 +30，略慢；30 金币）。之后兵营可直接训练这两种重甲兵。
+
+> Matchlock
+zh 火绳枪
+
+> Better matchlocks: unlocks the refit (reload 10% faster, powder burns faster), 8 gold a man. New Musketeers come out with it.
+zh 更好的火绳枪：解锁换装（装填快 10%，火药燃烧更快），每人 8 金币。新火枪手出营即配备。
+
+> Flintlock
+zh 燧发枪
+
+> Flintlocks: unlocks the refit (reload 20% faster than at the start), 12 gold a man. New Musketeers come out with it.
+zh 燧发枪：解锁换装（装填比初始快 20%），每人 12 金币。新火枪手出营即配备。
+
+> Caplock
+zh 击发枪
+
+> Percussion caps: unlocks the refit (reload 30% faster than at the start), 16 gold a man. New Musketeers come out with it.
+zh 火帽击发：解锁换装（装填比初始快 30%），每人 16 金币。新火枪手出营即配备。
+
+> A socket bayonet that leaves the muzzle free: unlocks the refit (bayonet +6 damage, thrusts 15% faster), 3 gold a man. New Musketeers come out with it.
+zh 不堵枪口的套管刺刀：解锁换装（刺刀伤害 +6，突刺快 15%），每人 3 金币。新火枪手出营即配备。
+
+> A bigger shot pouch: unlocks the refit (he carries 20 shots instead of 10), 5 gold a man. Every musket soldier: Musketeers, Guardsmen and Dragoons. Recruits don't come with it.
+zh 更大的弹药袋：解锁换装（携弹 20 发而非 10 发），每人 5 金币。适用于所有持火枪的士兵：火枪手、近卫兵和龙骑兵。新兵不自带。
+
+> Prepared Charges
+zh 预制药包
+
+> CHARGES
+zh 药包
+
+> Powder in ready-made bags: every Field Cannon and Mortar reloads 20% faster.
+zh 火药装入现成的药包：所有野战炮和臼炮装填快 20%。
+
+> Gunner's Quadrant
+zh 炮手象限仪
+
+> QUADRANT
+zh 象限仪
+
+> Laying the guns by the quadrant: every Field Cannon and Mortar reaches 1 tile further.
+zh 用象限仪瞄准火炮：所有野战炮和臼炮射程增加 1 格。
+
+> Cavalry Charge
+zh 骑兵冲锋
+
+> CHARGE
+zh 冲锋
+
+> The Crown
+zh 王冠
+
+> Musketeers, cannons and mortars, and horses for them. Farms ripen into big harvests; Horse Breeders sell the horses that cavalry and guns need; Powder Mills grind each Town Hall's saltpetre into powder for muskets and cannons. Slow and strong when dug in.
+zh 火枪手、加农炮和臼炮，以及拉动它们的马匹。农场成熟后收获丰厚；养马场出售骑兵和火炮所需的马匹；火药磨坊把每座市政厅的硝石磨成火枪和火炮用的火药。行动迟缓，但据守时十分强大。
+
+> The Brood
+zh 巢群
+
+> A swarm of cheap lizards. Grubs haul food from pits to the Burrow: the longer the haul, the richer the food, and each Burrow's ground runs out in time. Upgrade it to a Warren, then a Broodmound, for more eggs. Spoils come from the fallen and from offerings at the Brood Pen. Supply cap 200.
+zh 一群廉价的蜥蜴。幼虫把食物从坑里运到地穴：运得越远，食物越丰富，而每座地穴的地力终会耗尽。将其升级为兽窟，再升级为巢丘，可产更多卵。腐肉来自倒下的单位和巢栏的献祭。补给上限 200。
+
+> The Clockwork
+zh 发条
+
+> Constructs that run on wind and batteries. The Clocktower and Boilers fill batteries; Winders carry them to Ore Crushers (a battery fades on the road), and the batteries left waiting are your Energy. Each Clocktower's ore and coal run out in time. Supply cap 200.
+zh 依靠发条和电池运转的机械体。钟楼和锅炉为电池充电；上弦工把电池运到碎矿机（电池在路上会衰减），留在原地待用的电池就是你的能量。每座钟楼的矿石和煤终会耗尽。补给上限 200。
+
+> Warren
+zh 兽窟
+
+> WARREN
+zh 兽窟
+
+> Upgrade to Warren: up to 10 eggs, more health (2000). The hall keeps laying eggs and hatching meanwhile.
+zh 升级为兽窟：最多 10 枚卵，生命值提高（2000）。升级期间主基地照常产卵和孵化。
+
+> Broodmound
+zh 巢丘
+
+> BROODMOUND
+zh 巢丘
+
+> Upgrade to Broodmound: up to 15 eggs, more health (2600) and armour 2. The hall keeps laying eggs and hatching meanwhile.
+zh 升级为巢丘：最多 15 枚卵，生命值提高（2600），护甲 2。升级期间主基地照常产卵和孵化。
+
+> Guardsman
+zh 近卫兵
+
+> Armoured line infantry: a Musketeer in morion and breastplate (+1 armour, +20 health). Fires at range and stabs with the bayonet up close.
+zh 重甲战列步兵：戴高顶盔、穿胸甲的火枪手（护甲 +1，生命 +20）。远距离射击，近身用刺刀突刺。
+
+> Cuirassier
+zh 胸甲骑兵
+
+> Fast armoured horseman with a pistol and a sabre: a Horseman in helmet and cuirass (+1 armour, +30 health, a little slower). Bayonets hurt him.
+zh 快速的重甲骑兵，配手枪和马刀：戴头盔、穿胸甲的骑手（护甲 +1，生命 +30，略慢）。怕刺刀。
+
+> Armoured Dragoon
+zh 重甲龙骑兵
+
+> A Guardsman on a horse: rides fast, dismounts to fire as a Guardsman and remounts to move on.
+zh 骑马的近卫兵：骑行快速，下马后作为近卫兵射击，再上马继续前进。
+
+> Armoured Officer
+zh 重甲军官
+
+> A Cuirassier on foot: pistol and sabre, in his cuirass; he reloads the pistol by himself on foot. MOUNT a horse and he rides as a Cuirassier.
+zh 步行的胸甲骑兵：手枪加马刀，身披胸甲；步行时可自行装填手枪。「上马」后作为胸甲骑兵骑行。
+
+> Works Farms and Powder Mills, builds and repairs. Weak in a fight.
+zh 在农场和火药磨坊劳作，负责建造和维修。不善战斗。
+
+> Light line infantry: 10 shots (1 powder each, paid when he comes out: no powder, bayonet only), a long reload, the bayonet up close. Hits flyers. Refills near a Mill, Barracks, Hall or Wagon. MOUNT a horse: a Dragoon.
+zh 轻型战列步兵：10 发弹药（每发 1 火药，出营时支付：没有火药则只有刺刀），装填时间长，近身用刺刀。可攻击飞行单位。在磨坊、兵营、主基地或火药车附近补充弹药。「上马」后成为龙骑兵。
+
+> Each man takes up to 3 of your free horses nearby by the reins; they follow at his side. (Right-click a horse with Labourers: they lead it.)
+zh 每人最多牵起附近 3 匹你的空闲马匹的缰绳，马跟在身旁。（选中劳工后右键点马：他们会牵着它。）
+
+> Let go of the reins: the horses stay where they stand and graze. Unattended, an enemy man can steal them.
+zh 松开缰绳：马匹原地站着吃草。无人看管时，敌方人员可将其偷走。
+
+> Each man walks to the nearest free horse and gets on (1.5 s): Labourer to Messenger, Musketeer to Dragoon, Guardsman to Armoured Dragoon, Missionary to Mounted Missionary, Officer to Horseman (his pistol as it is). (Right-click a horse with soldiers: they mount it.)
+zh 每人走到最近的空闲马匹旁上马（1.5 秒）：劳工变为信使，火枪手变为龙骑兵，近卫兵变为重甲龙骑兵，传教士变为骑马传教士，军官变为骑手（手枪保持原状态）。（选中士兵后右键点马：他们会骑上去。）
+
+> Get off (1 s): the horse stands beside him, unled. He can lead it or remount it; left alone, it can be stolen.
+zh 下马（1 秒）：马站在他身旁，无人牵引。他可以牵着它或重新骑上；单独留下可能被偷。
+
+> Your nearest free horse walks over and is hitched: one more each time, up to 4 in a team, each beyond the first +12% speed. (Or right-click the gun with a horse selected or led.)
+zh 你最近的空闲马匹走过来套上车：每次多套一匹，一组最多 4 匹，第一匹之外每匹速度 +12%。（也可在选中或牵着马时右键点击火炮。）
+
+> Armoured line infantry (+1 armour, +20 health): a Musketeer in morion and breastplate. Needs Armour.
+zh 重甲战列步兵（护甲 +1，生命 +20）：戴高顶盔、穿胸甲的火枪手。需要盔甲。
+
+> Long-range artillery (it needs a horse: one click finds or buys it). HARNESS up to 4 horses: +12% speed each. UNLIMBER to fire: round shot ploughs through lines, canister shreds light units and flyers. Needs spotters.
+zh 远程火炮（需要一匹马：一键自动找马或买马）。「套马」最多 4 匹：每匹速度 +12%。「卸架」后开火：实心弹能贯穿队列，霰弹能撕碎轻型单位和飞行单位。需要侦察提供视野。
+
+> Siege mortar: DEPLOY, then it lobs shells over walls 5 to 11 tiles away. The splash hurts friends too. Can't hit flyers.
+zh 攻城臼炮：「展开」后可越过城墙向 5 到 11 格外抛射榴弹。爆炸也会伤及友军。无法攻击飞行单位。
+
+> Carries 120 shots of powder for the soldiers near it. No weapon, and it blows up when destroyed.
+zh 为附近士兵携带 120 发弹药的火药。没有武器，被摧毁时会爆炸。
+
+> Fast armoured horseman (+1 armour, +30 health): a Horseman in helmet and cuirass, pistol and sabre. Needs Armour; his horse comes with him (one click). Bayonets hurt him.
+zh 快速的重甲骑兵（护甲 +1，生命 +30）：戴头盔、穿胸甲的骑手，配手枪和马刀。需要盔甲；马匹随他一同购得（一键）。怕刺刀。
+
+> Bought at a Horse Breeder (40 gold, 15 s). LEAD it, MOUNT it, harness it to a gun or wagon, or bring it to a Barracks or Foundry: cavalry and guns need one each. Left alone near an enemy man, it's stolen.
+zh 在养马场购买（40 金币，15 秒）。可以「牵马」「上马」、套到火炮或火药车上，或带到兵营或铸炮厂：骑兵和火炮各需一匹。在敌方人员附近无人看管时会被偷走。
+
+> A Labourer on a horse: very fast, unarmed, sees far. A scout. He can lead horses too.
+zh 骑马的劳工：速度极快，不带武器，视野很远。侦察兵。他也能牵马。
+
+> A Missionary on a horse: fast and unarmed. Gets off to bandage (and back on after) and to raise the fallen.
+zh 骑马的传教士：速度快，不带武器。下马包扎（之后再上马）和复活倒下的人。
+
+> A Musketeer on a horse: rides fast, dismounts to fire (0.8 s), remounts to move. His reload waits while he rides. Needs a Horse Breeder; powder buys his 10 shots; one click trains him and his horse (40 more without a spare).
+zh 骑马的火枪手：骑行快速，下马射击（0.8 秒），上马移动。骑行时暂停装填。需要养马场；火药购买他的 10 发弹药；一键同时训练他和他的马（没有空闲马匹时多付 40）。
+
+> A Guardsman on a horse: rides fast, dismounts to fire, remounts to move. Needs Armour; his horse comes with him (one click).
+zh 骑马的近卫兵：骑行快速，下马射击，上马移动。需要盔甲；马匹随他一同购得（一键）。
+
+> Officer: a Horseman on foot. One pistol shot (30 damage, 110 reach), then the sabre; he reloads the pistol by himself on foot (4 s, a charge of powder). Powder buys his pistol (5); no Horse Breeder needed. MOUNT a horse: a Horseman.
+zh 军官：步行的骑手。一发手枪射击（伤害 30，射程 110），之后用马刀；步行时自行装填手枪（4 秒，一份火药）。用火药购买手枪弹药（5）；无需养马场。「上马」后成为骑手。
+
+> Armoured Officer: a Cuirassier on foot, pistol and sabre, in his cuirass; reloads on foot. Needs Armour. MOUNT a horse: a Cuirassier.
+zh 重甲军官：步行的胸甲骑兵，配手枪和马刀，身披胸甲；步行时装填。需要盔甲。「上马」后成为胸甲骑兵。
+
+> Carries 4 Musketeers or Labourers anywhere, over cliffs too. Musketeers aboard shoot 35% further. Slow and fragile.
+zh 可载 4 名火枪手或劳工前往任何地方，也能越过悬崖。乘坐其中的火枪手射程增加 35%。速度慢且脆弱。
+
+> Bandages the wounded and raises fallen Crown soldiers. Can't be hurt away from enemy buildings. One per Church.
+zh 为伤员包扎并复活倒下的王冠士兵。远离敌方建筑时无法受伤。每座教堂一名。
+
+> Hauls food from Feeding Pits to a Burrow (longer hauls pay more) and turns into buildings.
+zh 把食物从觅食坑运到地穴（运得越远收益越高），并可变形为建筑。
+
+> Spits acid that burns and strips armour. Two hatch from each egg.
+zh 喷吐能灼烧并削减护甲的酸液。每枚卵孵出两只。
+
+> Huge horned tank: charges in, knocks enemies back and batters down walls and gates.
+zh 长角的巨型坦克：冲入敌阵，击退敌人，撞毁城墙和栅门。
+
+> ROOT her to lob splashing spit blobs and spread swamp; MIASMA heals the Brood. Can't attack while walking.
+zh 让她「扎根」后可抛射溅射的唾液团并扩散沼泽；「瘴气」可治疗巢群。行走时无法攻击。
+
+> Floating acid sac: spits from afar until its gas runs out. On HOLD GAS it drifts in to burst as a huge acid bomb.
+zh 漂浮的酸液囊：远距离喷吐，直到气体耗尽。开启「保留气体」时会飘近目标炸成一枚巨大的酸液炸弹。
+
+> Flying, it hunts flyers with spines. LAND it to bite ground units (then anything can hit it). Retired: no longer laid.
+zh 飞行时用尖刺猎杀飞行单位。「降落」后可撕咬地面单位（此时任何单位都能攻击它）。已退役：不再产出。
+
+> Swamp caster. FOG makes shots miss half the time; TONGUE drags an enemy to its feet; MIASMA heals the Brood in its cloud. Weak in a fight.
+zh 沼泽施法者。「雾气」使射击一半落空；「长舌」把敌人拖到它脚下；「瘴气」治疗云中的巢群。不善战斗。
+
+> Trains Labourers. Allows 2 Farms and 1 Powder Mill nearby; its soil and saltpetre run out in time.
+zh 训练劳工。允许在附近建 2 座农场和 1 座火药磨坊；其地力和硝石终会耗尽。
+
+> Houses 8 more supply. The first one unlocks the Barracks and the palisade.
+zh 提供 8 点补给。建成第一座后解锁兵营和木栅。
+
+> Palisade: blocks the way. Lay it in a line: pick the start, then the end. Needs a Cottage.
+zh 木栅：阻挡通行。按直线铺设：先选起点，再选终点。需要农舍。
+
+> A palisade piece that opens for your side only. Lay it onto your own palisade to swap a piece. Needs a Cottage.
+zh 只为己方打开的一段木栅。铺在自己的木栅上可替换其中一段。需要农舍。
+
+> Trains Musketeers and Officers, Horsemen and Dragoons (need a Horse Breeder), and with Armour the armoured ones. Powder buys their shots as they come out (ARM WITH POWDER). Refits soldiers. Needs a Cottage. Two openings: Powder Mill first for armed Musketeers, or Horse Breeder first for a Horseman rush.
+zh 训练火枪手和军官、骑手和龙骑兵（需养马场），有了盔甲后还能训练重甲型。出营时用火药购买弹药（「配发火药」）。可为士兵换装。需要农舍。两种开局：先建火药磨坊出全副武装的火枪手，或先建养马场打骑手速攻。
+
+> Casts cannons and mortars, rigs balloons, builds powder wagons (each needs a horse: one standing here, else a Town Hall hauler leads one over from the Horse Breeder, or with none free a gun crewman comes out and leads it over; a horse never walks over alone).
+zh 铸造加农炮和臼炮，装配气球，制造火药车（每项都需要一匹马：优先用停在这里的马，否则由市政厅的运马工从养马场牵来，若无空闲运马工，则由炮手出来牵回；马从不独自走过来）。
+
+> Ripens into a 380-gold harvest about every 40 s with a full crew (up to 8 Labourers).
+zh 满员（最多 8 名劳工）时约每 40 秒成熟一次，收获 380 金币。
+
+> Up to 6 Labourers grind the Hall's saltpetre into powder (you start with none). Unlocks Musketeers. Soldiers and wagons nearby refill here.
+zh 最多 6 名劳工将主基地的硝石磨成火药（开局时没有火药）。解锁火枪手。附近的士兵和火药车可在此补充。
+
+> Sends out one Missionary.
+zh 派出一名传教士。
+
+> Lays eggs (up to 5): every Brood unit hatches here. The first Burrow is the capital: the only one grubs unload at. Allows 1 Brood Pen each. Upgrades to a Warren (10 eggs), then a Broodmound (15).
+zh 产卵（最多 5 枚）：所有巢群单位都在此孵化。第一座地穴是首都：幼虫只在这里卸货。每座允许建 1 座巢栏。可升级为兽窟（10 枚卵），再升级为巢丘（15 枚）。
+
+> 12 more supply. Spreads swamp far around it (10 tiles; plant it forward, on swamp joined to a Burrow's); if it falls, the swamp only it held shrinks back. Each makes Burrows lay eggs 10% faster (up to 3).
+zh 提供 12 点补给。向四周远远扩散沼泽（10 格；种在前方，立在与地穴沼泽相连的沼泽上）；它被毁后，只由它维持的沼泽会缩回。每座使地穴产卵加快 10%（最多 3 座）。
+
+> Lets your Burrows hatch Brutes, Spore Mothers and Mist Toads; a Warren can grow into a Broodmound.
+zh 让你的地穴能孵化蛮兽、孢子母和雾蟾；兽窟可成长为巢丘。
+
+> Up to 6 grubs haul food from here to the Burrow. Farther from the Burrow pays more (best 18 to 22 tiles). Its own ground (3,000 biomass) lies in a 5-tile circle round it; your pits' circles may not overlap.
+zh 最多 6 只幼虫从这里把食物运到地穴。离地穴越远收益越高（18 到 22 格最佳）。它自身的地力（3,000 生物质）位于周围 5 格的圆内；你的各个坑的圆不可重叠。
+
+> SACRIFICE Brood creatures here for spoils (35% of their biomass cost).
+zh 在此献祭巢群生物换取腐肉（其生物质造价的 35%）。
+
+> Lets your Burrows hatch Skywings and Bloaters.
+zh 让你的地穴能孵化天翼兽和胀囊兽。
+
+> Unlocks the ARMOUR refit (Guardsman: +1 armour, +20 health; Cuirassier: +1 armour, +30 health) and the armoured recruits.
+zh 解锁「盔甲」换装（近卫兵：护甲 +1，生命 +20；胸甲骑兵：护甲 +1，生命 +30）以及重甲新兵。
+
+> Unlocks the Matchlock refit: reload 10% faster. New Musketeers come out with it.
+zh 解锁火绳枪换装：装填快 10%。新火枪手出营即配备。
+
+> Unlocks the Flintlock refit: reload 20% faster than at the start.
+zh 解锁燧发枪换装：装填比初始快 20%。
+
+> Unlocks the Caplock refit: reload 30% faster than at the start.
+zh 解锁击发枪换装：装填比初始快 30%。
+
+> Unlocks the Socket Bayonet refit: bayonet +6 damage, thrusts 15% faster. New Musketeers come out with it.
+zh 解锁套管刺刀换装：刺刀伤害 +6，突刺快 15%。新火枪手出营即配备。
+
+> Unlocks the Shot Pouch refit: a musket soldier carries 20 shots instead of 10. Recruits don't come with it.
+zh 解锁弹药袋换装：持火枪的士兵携弹 20 发而非 10 发。新兵不自带。
+
+> Every Field Cannon and Mortar reloads 20% faster.
+zh 所有野战炮和臼炮装填快 20%。
+
+> Every Field Cannon and Mortar reaches 1 tile further.
+zh 所有野战炮和臼炮射程增加 1 格。
+
+> Shot, shell and black powder
+zh 实心弹、榴弹与黑火药
+
+> Swarm, swamp and hunger
+zh 虫群、沼泽与饥饿
+
+> Gears, steam and lightning
+zh 齿轮、蒸汽与闪电
+
+> A broad river cuts the moor corner to corner; three fords.
+zh 一条宽阔的河流斜穿荒原；三处浅滩。
+
+> Small and quick: a hill in the middle with a ramp from each side.
+zh 小而快：中央一座山丘，每侧各有一条坡道。
+
+> Walls of pine with gaps: a maze of lanes, easy to ambush.
+zh 松林间留有缺口：小道纵横如迷宫，易于伏击。
+
+> A tall canyon: cliff walls leave narrow passes across the middle.
+zh 高耸的峡谷：崖壁之间只留下横穿中央的狭窄通道。
+
+> Four islands joined by coral shallows; the far two hold expansions.
+zh 四座岛屿由珊瑚浅滩相连；较远的两座有分基地。
+
+> A dark wood of glowing caps; ruins and still pools in the middle.
+zh 一片长满发光菌伞的幽暗森林；中央有废墟和静水池。
+
+> A frozen mere across the middle: three ice fords.
+zh 一片冰封湖泊横贯中央：三处冰面浅滩。
+
+> Tiny and hot: a lava flow with three basalt crossings.
+zh 小而炽热：一道熔岩流，三处玄武岩通道。
+
+> A wide fen: a reedy channel, pools and plenty of room to expand.
+zh 一片广阔的沼泽：芦苇水道、水塘，扩张空间充足。
+
+> A long valley in autumn: a stream, two lookout hills, many bases.
+zh 秋日的狭长山谷：一条溪流，两座瞭望丘，众多基地。
+
+> Old kingdoms on a moor: allies side by side, a crowned hill between.
+zh 荒原上的古老王国：盟友并肩而立，中间一座王冠之丘。
+
+> Thick jungle and a winding river with five fords.
+zh 茂密的丛林和一条蜿蜒的河流，五处浅滩。
+
+> A coast broken into islands; shallows link them.
+zh 被分割成座座岛屿的海岸；浅滩将它们相连。
+
+> Two lava flows make three lanes around a black mesa.
+zh 两道熔岩流围绕一座黑色台地形成三条通道。
+
+> A mountain wall down the middle: three passes, one of them narrow.
+zh 一道山墙纵贯中央：三处山口，其中一处狭窄。
+
+> Farmland and hedgerows, villages and a hill in the middle.
+zh 农田与树篱，村庄，中央一座山丘。
+
+> Three abreast against three: walls of pine and a river with five fords.
+zh 三对三并肩作战：松林屏障和一条有五处浅滩的河流。
+
+> Gigantic: two realms of four, a great river and a burnt heartland.
+zh 巨型地图：两个各有四人的王国，一条大河和一片焦土腹地。

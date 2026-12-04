@@ -1,0 +1,76 @@
+# Simplified Chinese for tools/i18n/32_egg_tooltips.txt (see docs/more_languages.md)
+
+> The Brood Mother's eggs
+zh 巢母的卵
+
+> %d eggs of %d
+zh %d 枚卵，共 %d
+
+> next egg in %s
+zh 下一枚卵：%s
+
+> clutch full in %s
+zh %s后窝满
+
+> Laying x%.2f: %.1f eggs a minute, one every %.1f s.
+zh 产卵 x%.2f：每分钟 %.1f 枚，每 %.1f 秒一枚。
+
+> The numbers over her: eggs she holds / her clutch's size, then the time to her next egg (tenths of a second under 10 s) and the time until her clutch is full, at her laying now.
+zh 它上方的数字：持有的卵 / 窝容量，然后是距下一枚卵的时间（10 秒以下精确到十分之一秒），以及按当前产卵速度窝满所需的时间。
+
+> stage %d: %d
+zh 第 %d 阶段：%d
+
+> Her clutch holds %d at stage %d; GROW raises it (%s).
+zh 在第 %d 阶段它的窝可容纳 %d 枚；成长可提高容量（%s）。
+
+> At stage 1 with no lever she lays one egg every %d s. Four levers make it faster:
+zh 第 1 阶段且没有任何加成时，它每 %d 秒产一枚卵。有四个因素能加快速度：
+
+> Her stage %d: x%.1f.
+zh 它的第 %d 阶段：x%.1f。
+
+> Sires near her (within %d tiles), their pheromones: %s: +%d%%.
+zh 它附近的父兽（%d 格内）及其信息素：%s：+%d%%。
+
+> Sires near her: none (each Sire within %d tiles: +%d%%).
+zh 它附近的父兽：无（%d 格内每只父兽：+%d%%）。
+
+> Mound Turtles on new ground (%d tiles or more from her and from each other): %d of %d: +%d%%.
+zh 新地盘上的丘龟（距它和彼此 %d 格以上）：%d / %d：+%d%%。
+
+> %d rooted nearer count for nothing.
+zh %d 只扎根较近，不计入。
+
+> Her veterancy %d of %d (1 for each harvest a grub brings her): +%d%%.
+zh 它的老练 %d / %d（幼虫每带来一次收割得 1 点）：+%d%%。
+
+> In all: x%.1f x (1 + %.2f) = x%.2f.
+zh 总计：x%.1f x (1 + %.2f) = x%.2f。
+
+> NOW: she is growing, and lays at half speed until she is done.
+zh 当前：它正在成长，完成前产卵速度减半。
+
+> NOW: her clutch is full: she lays again when an egg is used.
+zh 当前：它的窝已满：用掉一枚卵后才会再产卵。
+
+> NOW: the %s is researching: he fathers no eggs of his line meanwhile (her laying goes on).
+zh 当前：%s正在研究：期间不会授精它这一系的卵（它照常产卵）。
+
+> Laying stops while she grows and while her clutch is full. A Sire who researches fathers no eggs of his line meanwhile; she keeps laying while she researches.
+zh 它成长时和窝满时停止产卵。研究中的父兽在此期间不会授精它这一系的卵；它自己研究时仍会继续产卵。
+
+> Grubs bringing her food
+zh 为它运送食物的幼虫
+
+> %d grubs at work on %d Rootmaws and food piles, %d carrying food now
+zh %d 只幼虫在 %d 处根颚兽和食物堆劳作，%d 只正在运送食物
+
+> %d food stored
+zh 已储存 %d 食物
+
+> Grubs carry food from the Rootmaws and the food piles to the Brood Mother: she keeps it as the Brood's food, the green figure at the top. The farther a Rootmaw from her, the more a trip pays; each Rootmaw takes more grubs the farther it is. Select a Rootmaw (or rest the mouse on its GRUBS label) for its own numbers.
+zh 幼虫把食物从根颚兽和食物堆运到巢母处：它将其存为巢群的食物，即顶部的绿色数字。根颚兽离它越远，每趟收益越多；越远的根颚兽需要的幼虫越多。选中一只根颚兽（或把鼠标停在其“幼虫”标签上）可查看它自己的数据。
+
+> Eggs: %d/%d
+zh 卵：%d/%d

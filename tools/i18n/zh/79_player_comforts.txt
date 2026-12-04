@@ -1,0 +1,61 @@
+# Simplified Chinese for tools/i18n/79_player_comforts.txt (see docs/more_languages.md)
+
+> QUIT TO CAMPAIGN
+zh 退出到战役
+
+> YES, LOAD
+zh 是，载入
+
+> YES, QUIT
+zh 是，退出
+
+> Quit the game?
+zh 退出游戏？
+
+> Nothing saved yet: SAVE first.
+zh 尚无存档：请先保存。
+
+> Load your save? What happened since then is lost.
+zh 载入存档？之后发生的一切将会丢失。
+
+> Leave the mission? It is saved: CONTINUE is on its card.
+zh 离开任务？已保存：任务卡片上有“继续”。
+
+> Leave? This starts again next time.
+zh 离开？下次将重新开始。
+
+> Leave the match? CONTINUE on the main menu brings it back.
+zh 离开对局？主菜单上的“继续”可以回来。
+
+> Saved.
+zh 已保存。
+
+> This can't be saved.
+zh 此处无法保存。
+
+> Checkpoint.
+zh 检查点。
+
+> Nothing saved to load.
+zh 没有可载入的存档。
+
+> CONTINUE  (%s)
+zh 继续  （%s）
+
+> LOAD SAVE  (%s)
+zh 载入存档  （%s）
+
+> FROM CHECKPOINT  (%s)
+zh 从检查点  （%s）
+
+> RETRY FROM CHECKPOINT
+zh 从检查点重试
+
+> RESTART MISSION
+zh 重新开始任务
+
+> Your mission was saved: CONTINUE is on its card in the CAMPAIGN.
+zh 你的任务已保存：战役中该任务卡片上有“继续”。
+
+> LOAD SAVE
+zh 载入存档

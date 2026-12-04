@@ -1,0 +1,37 @@
+# Simplified Chinese for tools/i18n/15_shield.txt (see docs/more_languages.md)
+
+> The machine's plain front-line soldier: a clock-hand sword and a pocket-watch-cover shield. Quick on its feet but light. SHIELD FORWARD (once SHIELD WALL is researched at the Light Works) raises the shield in front: slower, but tougher, and much tougher against shots from the front. Made at the Light Works.
+zh 机器的普通前线士兵：一把钟针剑，一面怀表盖盾牌。行动迅速但身板轻。举盾向前（在轻工坊研究盾墙后）把盾牌举在身前：速度变慢，但更坚固，面对正面射击时坚固得多。在轻工坊制造。
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Netters and Pendulums once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension; a Pendulum only while the Works runs on its BIG gear). It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+zh 发条的兵营：一座长厅，在吊挂流水线上组装发条兵；擒纵器运作且主发条齿圈与其齿圈啮合后，也能组装弹跳兵、撒网兵和钟摆（它们消耗张力；钟摆仅在工坊使用大齿轮时）。它研究盾墙（发条兵的举盾向前；同样消耗张力）。必须与齿轮场保持联动。
+
+> Shield Wall
+zh 盾墙
+
+> SHIELD WALL
+zh 盾墙
+
+> Drilled to hold the shield in front: every Clock Soldier gets 10 more health and SHIELD FORWARD. Raised, it walks 40% slower and swings a little slower, but has 1 more armour and takes half the damage from shots coming from the front (a fifth less from blows from the front).
+zh 训练持盾于前：每个发条兵生命值 +10，并获得举盾向前。举盾时移动慢 40%，挥击稍慢，但护甲 +1，受到的正面射击伤害减半（正面近战伤害减少五分之一）。
+
+> SHIELD FORWARD
+zh 举盾向前
+
+> Shield forward
+zh 举盾向前
+
+> The Clock Soldiers raise their shields in front (%.1f s to switch, standing still): %d%% slower, +%d armour, %d%% less from shots and %d%% less from blows coming from the front; they still fight, a little slower. Nothing against blows from the side or behind, nor against splash. Press again to lower the shields.
+zh 发条兵把盾牌举在身前（原地切换需 %.1f 秒）：慢 %d%%，护甲 +%d，正面射击伤害减少 %d%%，正面近战伤害减少 %d%%；仍可作战，只是稍慢。对侧面或背后的攻击及溅射伤害无效。再按一次放下盾牌。
+
+> Research SHIELD WALL at a Light Works first.
+zh 请先在轻工坊研究盾墙。
+
+> Only Clock Soldiers.
+zh 仅限发条兵。
+
+> SHIELD FORWARD: raising the shield...
+zh 举盾向前：正在举盾……
+
+> SHIELD FORWARD: %d%% slower, armour %d, %d%% less from shots in front.
+zh 举盾向前：慢 %d%%，护甲 %d，正面射击伤害减少 %d%%。

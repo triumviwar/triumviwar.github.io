@@ -1,0 +1,145 @@
+# Simplified Chinese for tools/i18n/84_tournament_formats.txt (see docs/more_languages.md)
+
+> TYPE
+zh 类型
+
+> TEAMS
+zh 队伍
+
+> Type
+zh 类型
+
+> 1 v 1
+zh 1 v 1
+
+> 2 v 2
+zh 2 v 2
+
+> 3 v 3
+zh 3 v 3
+
+> 4 v 4
+zh 4 v 4
+
+> 2 v 2 (teams of two)
+zh 2 v 2（两人一队）
+
+> 3 v 3 (teams of three)
+zh 3 v 3（三人一队）
+
+> 4 v 4 (teams of four)
+zh 4 v 4（四人一队）
+
+> Fixed teams (players join a team by its name)
+zh 固定队伍（玩家按队名加入）
+
+> Drawn by the organiser at the start
+zh 开始时由组织者抽签分队
+
+> Teams: a team's score at the time limit is its players' added together. In a team tournament every player keeps the faction it joined with.
+zh 队伍：时间到时，队伍得分为其所有玩家得分之和。在团队锦标赛中，每名玩家保持加入时的阵营。
+
+> SEARCH A MAP
+zh 搜索地图
+
+> FIND
+zh 查找
+
+> 2 PLAYERS
+zh 2名玩家
+
+> 4 PLAYERS
+zh 4名玩家
+
+> 6-8 PLAYERS
+zh 6-8名玩家
+
+> BUILT-IN
+zh 内置
+
+> CLASSIC
+zh 经典
+
+> ADD ALL SHOWN
+zh 添加所有显示的
+
+> CLEAR THE POOL
+zh 清空地图池
+
+> 2-PLAYER MAPS
+zh 2人地图
+
+> 4-PLAYER MAPS
+zh 4人地图
+
+> MAPS FOR 6-8 PLAYERS
+zh 6-8人地图
+
+> No map matches these filters.
+zh 没有符合这些筛选条件的地图。
+
+> %d maps in the pool. A %s tournament needs maps that hold %d players; a bigger map uses only the start spots it needs.
+zh 地图池中有%d张地图。%s锦标赛需要可容纳%d名玩家的地图；更大的地图只使用所需的出生点。
+
+> built-in
+zh 内置
+
+> classic
+zh 经典
+
+> your map
+zh 你的地图
+
+> online: your maps can't be sent
+zh 在线：无法发送你的地图
+
+> holds %d players
+zh 可容纳%d名玩家
+
+> TEAM (team tournaments)
+zh 队伍（团队锦标赛）
+
+> teams
+zh 队伍
+
+> TEAMS (%d of %d)
+zh 队伍（%d / %d）
+
+> A %s tournament: %d players a team. Players join a team by typing its name when they join (the first one makes it).
+zh %s锦标赛：每队%d名玩家。玩家加入时输入队名即可加入该队（第一个输入者创建该队）。
+
+> A %s tournament with drawn teams: everyone signs up alone; the teams of %d are drawn when the tournament starts.
+zh 抽签分队的%s锦标赛：所有人单独报名；锦标赛开始时抽签组成%d人队伍。
+
+> YOUR TEAM
+zh 你的队伍
+
+> That team is full, or its name is taken.
+zh 该队伍已满，或队名已被使用。
+
+> TEAM NAME
+zh 队名
+
+> PLAYER %d
+zh 玩家%d
+
+> ADD THE TEAM
+zh 添加队伍
+
+> ADD A COMPUTER TEAM
+zh 添加电脑队伍
+
+> FILL WITH A FIELD OF 8 TEAMS
+zh 填满8支队伍
+
+> Team %d
+zh 队伍%d
+
+> You host the room %s: your team-mates and the other team join it from here.
+zh 你创建房间%s：你的队友和对方队伍从这里加入。
+
+> %s's first player hosts the room %s: you join it from here, in your own seat (wait until the host is in it).
+zh %s的第一名玩家创建房间%s：你从这里加入，坐在自己的位置上（请等主机进入房间）。
+
+> Type your team's name (the same for everyone in the team).
+zh 输入你的队名（同队所有人相同）。

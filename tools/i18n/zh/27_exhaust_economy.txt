@@ -1,0 +1,118 @@
+# Simplified Chinese for tools/i18n/27_exhaust_economy.txt (see docs/more_languages.md)
+
+> A spreading machine of gears. Every building sits in a ring of ground gears that must mesh with the Clocktower's: unlinked buildings stop. Winders wind the Cog Presses for COGS, the money, and the Mainspring for TENSION. Each Clocktower's brass and spring life run out in time. Supply cap 200.
+zh 一台不断扩张的齿轮机器。每座建筑都坐落在一圈地面齿轮上，必须与钟楼的齿轮啮合：未联动的建筑会停工。上弦工为齿轮压机上弦，产出货币齿轮；为主发条上弦，产出张力。每座钟楼的黄铜和弹簧寿命终会耗尽。补给上限 200。
+
+> Presses COGS from its Clocktower's brass: nothing by itself, and every Winder winding it adds the same share (SMALL gear: up to 5 Winders; BIG gear: less per Winder but up to 8, and more in all from 6). It works at full speed when its gear ring meshes with the Clocktower's or a Mainspring's, less farther out. Spent brass pays nothing: expand to a new Clocktower. 2 per Clocktower. Must stay linked to the gear field.
+zh 用所属钟楼的黄铜压制齿轮：本身不产出，每名上弦工为其上弦都增加相同的份额（小齿轮：最多 5 名上弦工；大齿轮：每人产出较少，但最多 8 人，6 人以上总产量更高）。齿轮环与钟楼或主发条的齿轮环啮合时全速运转，离得越远越慢。黄铜耗尽后不再产出：请扩张到新的钟楼。每座钟楼 2 座。必须与齿轮场保持联动。
+
+> FATIGUED
+zh 疲劳
+
+> Spring life %d / %d
+zh 弹簧寿命 %d / %d
+
+> Spring life
+zh 弹簧寿命
+
+> spring life
+zh 弹簧寿命
+
+> The %s at your %s is spent: %s. Expand to fresh %s.
+zh %s（位于你的%s）已耗尽：%s。请扩张到新的%s。
+
+> its presses yield nothing
+zh 其压机不再产出
+
+> its crushers pay nothing
+zh 其碾机不再产出
+
+> The spring life at your Clocktower is running low (%d%% left): plan a new Clocktower for fresh Tension.
+zh 你钟楼的弹簧寿命即将耗尽（剩余 %d%%）：请规划新的钟楼以获得新的张力。
+
+> Barren: its Town Hall's soil is spent, it grows nothing. Expand to fresh land.
+zh 贫瘠：所属市政厅的地力已耗尽，不再产出。请扩张到新的土地。
+
+> Nobody works it: it grows nothing (+%d gold a harvest with a crew)
+zh 无人耕作：不产出（有人耕作时每次收成 +%d 金币）
+
+> Harvest in %ds · +%d gold
+zh %d秒后收获 · +%d 金币
+
+> spent: its farms pay nothing
+zh 已耗尽：其农场不再产出
+
+> Brass: %d left%s · Spring life: %d left%s · allows 2 Cog Presses and 1 Mainspring nearby
+zh 黄铜：剩余 %d%s · 弹簧寿命：剩余 %d%s · 附近可建 2 座齿轮压机和 1 座主发条
+
+> Spring life: %d left%s
+zh 弹簧寿命：剩余 %d%s
+
+> allows 2 Cog Presses and 1 Mainspring nearby
+zh 附近可建 2 座齿轮压机和 1 座主发条
+
+> (spent: its presses yield nothing; expand)
+zh （已耗尽：其压机不再产出；请扩张）
+
+> (spent: its Mainspring is FATIGUED; expand)
+zh （已耗尽：其主发条已疲劳；请扩张）
+
+> brass spent: it presses nothing; expand to a new Clocktower
+zh 黄铜已耗尽：不再压制；请扩张到新的钟楼
+
+> x the brass (nothing once it is spent).
+zh x 黄铜（耗尽后为零）。
+
+> Winders winding the Cog Press: it presses cogs from the Clocktower's brass, %.1f a second with all %d; with nobody on it, nothing, and each Winder adds the same share, about %.2f a second.
+zh 为齿轮压机上弦的上弦工：它用钟楼的黄铜压制齿轮，每秒 %.1f（满员 %d 人时）；无人时不产出，每名上弦工增加相同的份额，约每秒 %.2f。
+
+> Labourers working the Farm. With all %d it ripens a %d-gold harvest every %d s; with nobody it grows nothing, and each farmer adds the same share: about %d gold a minute each. Harvests draw on the Town Hall's soil: once it is spent the Farm pays nothing.
+zh 在农场劳作的劳工。满员 %d 人时，可产出价值 %d 金币的收成，每 %d 秒一次；无人时不产出，每名农夫增加相同的份额：每人约每分钟 %d 金币。收成取自市政厅的地力：耗尽后农场不再产出。
+
+> Soil: each Town Hall's farmland holds 9,000 gold that its farms draw out harvest by harvest (shown as "Soil: %" on the hall and its farms). Spent soil turns the fields yellow-brown and they pay nothing (and a Farm with nobody working it grows nothing): expand, and a new Town Hall brings fresh land.
+zh 地力：每座市政厅的农田蕴含 9,000 金币，农场逐次收获将其取出（在主基地和农场上显示为“地力 %”）。地力耗尽后田地变为黄褐色，不再产出（无人耕作的农场也不产出）：扩张吧，新的市政厅会带来新的土地。
+
+> COGS AND TENSION: Winders wind the Cog Presses (2 per Clocktower) for COGS, the money: a press with nobody on it presses nothing, and each Winder adds the same share (up to 5 Winders, 7.2 cogs a second). They crank the Mainspring (1 per Clocktower) for TENSION, the second resource (up to 3 Winders, 2 a second). Winders also repair (repairs cost cogs) and go with the army.
+zh 齿轮与张力：上弦工为齿轮压机（每座钟楼 2 座）上弦，产出货币齿轮：无人的压机不产出，每名上弦工增加相同的份额（最多 5 名上弦工，每秒 7.2 齿轮）。他们转动主发条（每座钟楼 1 座）产出第二种资源张力（最多 3 名上弦工，每秒 2）。上弦工还能修理（修理消耗齿轮）并随军行动。
+
+> Winds TENSION, the Clockwork's second resource: nothing by itself, more for every Winder cranking it (SMALL gear: up to 3; BIG gear: up to 6, more in all at 5 or 6). It draws its Clocktower's SPRING LIFE (1,320 Tension): it winds less as that runs down, and spent, the spring is FATIGUED (it has taken a set) and winds at 5%: expand to a new Clocktower for full strength. 1 per Clocktower. Each Mainspring stores 200 Tension (big: 400): winding stops when you hold what your Mainsprings store. It also DRIVES the rings that mesh with it, like the Clocktower. Anything that costs Tension is made only where a Mainspring's ring meshes: the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters. Must stay linked to the gear field.
+zh 产出发条的第二种资源张力：本身不产出，每多一名上弦工转动就多一份（小齿轮：最多 3 人；大齿轮：最多 6 人，5 或 6 人时总产量更高）。它消耗所属钟楼的弹簧寿命（1,320 张力）：越接近耗尽产出越少，耗尽后弹簧疲劳（已经定型），只能以 5% 的效率上弦：扩张到新的钟楼以恢复全力。每座钟楼 1 座。每座主发条可储存 200 张力（大齿轮：400）：持有量达到主发条储量上限时停止上弦。它也像钟楼一样驱动与其啮合的齿轮环。凡是消耗张力的东西，只能在主发条齿轮环啮合之处制造：擒纵器、发条鸟舍、重工坊，以及轻工坊的弹跳兵和撒网兵。必须与齿轮场保持联动。
+
+> The blueprint of the machine: builds Winders, takes in the cogs and unlocks the other buildings. Its gear ring is the biggest: every building must mesh with it, directly or through others, or it stops. Allows 2 Cog Presses and 1 Mainspring nearby. Its ground holds 9,000 raw brass for its presses (spent, they yield nothing) and 1,320 SPRING LIFE for its Mainspring (it winds less as that runs down, 5% once spent). A new Clocktower brings fresh brass and spring life and starts its own gear field.
+zh 机器的蓝图：建造上弦工，接收齿轮并解锁其他建筑。它的齿轮环最大：每座建筑都必须直接或间接与之啮合，否则停工。附近可建 2 座齿轮压机和 1 座主发条。其地下蕴含 9,000 原黄铜供压机使用（耗尽后不再产出），以及 1,320 弹簧寿命供主发条使用（越接近耗尽产出越少，耗尽后为 5%）。新的钟楼带来新的黄铜和弹簧寿命，并开辟自己的齿轮场。
+
+> Up to 6 labourers grind its Town Hall's saltpetre into black powder for the bank: it buys musketeers and wagons and pays for refilling soldiers' powder. It grinds less as that saltpetre runs down, and 15% once it is spent. Soldiers and wagons nearby refill here.
+zh 最多 6 名劳工将所属市政厅的硝石研磨成黑火药存入库中：用于训练火枪手、制造火药车，以及为士兵补充火药。硝石越少研磨越慢，耗尽后为 15%。附近的士兵和火药车在此补给。
+
+> Trains labourers. Right-click Labourers onto it to make them haulers: they lead horses to the Barracks and Foundry (with none free, a Foundry sends a gun crewman for its gun's horse) and carry powder kegs to the Wagons. Each Town Hall allows 2 Farms and 1 Powder Mill nearby. Its farmland holds a reserve of gold (once the farms have drawn it out they pay nothing) and its ground a reserve of saltpetre for the Mill (spent, the Mill grinds at 15%). Expand to fresh land.
+zh 训练劳工。右键将劳工派到此处，使其成为运马工：他们把马牵到兵营和铸炮厂（没有空闲运马工时，铸炮厂会派炮手去牵炮马），并把火药桶运到火药车。每座市政厅附近可建 2 座农场和 1 座火药磨坊。其农田蕴含一定的金币储量（农场取尽后不再产出），地下蕴含供磨坊使用的硝石储量（耗尽后磨坊效率为 15%）。请扩张到新的土地。
+
+> FATIGUED: the spring has taken a set (its Clocktower's spring life is spent): it winds at %d%%. A Mainspring by a new Clocktower winds at full strength.
+zh 疲劳：弹簧已经定型（所属钟楼的弹簧寿命已耗尽）：上弦效率为 %d%%。新钟楼旁的主发条可全力上弦。
+
+> its Mill grinds at %d%%
+zh 其磨坊效率为 %d%%
+
+> The spring life at your Clocktower is spent: its Mainspring is FATIGUED (it has taken a set) and winds at %d%% from now on. A Mainspring by a new Clocktower winds at full strength.
+zh 你钟楼的弹簧寿命已耗尽：其主发条已疲劳（已经定型），今后上弦效率为 %d%%。新钟楼旁的主发条可全力上弦。
+
+> spent: the Mill grinds at %d%%
+zh 已耗尽：磨坊效率为 %d%%
+
+> saltpetre spent: it grinds at %d%%; expand to a new Town Hall
+zh 硝石已耗尽：研磨效率为 %d%%；请扩张到新的市政厅
+
+> Labourers grinding the Town Hall's saltpetre into black powder, about %d powder a minute each (%d with all %d). Powder buys Musketeers and Powder Wagons and refills your soldiers' shots. It grinds less as the saltpetre runs down, and %d%% of that once it is spent.
+zh 劳工将市政厅的硝石研磨成黑火药，每人约每分钟 %d 火药（满员 %d 人时每分钟 %d）。火药用于训练火枪手、制造火药车并为士兵补充弹药。硝石越少研磨越慢，耗尽后为原来的 %d%%。
+
+> Winders cranking the Mainspring: it winds Tension from its Clocktower's spring life, %.1f a second with all %d; with nobody on it, nothing, and each Winder adds the same share, about %.2f a second. Winding stops when you hold what your Mainsprings store. It winds less as the spring life runs down; once it is spent the spring is FATIGUED (it has taken a set) and winds at %d%%.
+zh 转动主发条的上弦工：它用钟楼的弹簧寿命产出张力，每秒 %.1f（满员 %d 人时）；无人时不产出，每名上弦工增加相同的份额，约每秒 %.2f。持有量达到主发条储量上限时停止上弦。弹簧寿命越少上弦越慢；耗尽后弹簧疲劳（已经定型），效率为 %d%%。
+
+> Saltpetre: each Town Hall's ground also holds 1,320 powder's worth of saltpetre for its Mill, about 11 minutes of a fully worked Mill (about 120 powder a minute; "saltpetre %" on the Mill and the hall). The Mill grinds less as it runs down, and 15% once it is spent (it never stops while worked: you can always shoot). A new Town Hall brings fresh saltpetre: build a Mill there for full strength.
+zh 硝石：每座市政厅的地下还蕴含相当于 1,320 火药的硝石供其磨坊使用，满员磨坊约可研磨 11 分钟（约每分钟 120 火药；磨坊和主基地上显示“硝石 %”）。硝石越少研磨越慢，耗尽后为 15%（只要有人劳作就不会停：你总能开火）。新的市政厅带来新的硝石：在那里建一座磨坊即可全力生产。
+
+> Brass and spring life: each Clocktower's ground holds 9,000 raw brass for its presses (about 10 minutes of two full presses; "Brass %" on the presses) and 1,320 SPRING LIFE for its Mainspring (about 11 minutes of a full Mainspring; "Spring life %"). Spent brass pays nothing. The Mainspring winds less as its spring life runs down; spent, it is FATIGUED (the spring has taken a set: it winds at 5%, still drives its rings and stores Tension). A new Clocktower brings fresh brass and spring life: expand.
+zh 黄铜与弹簧寿命：每座钟楼的地下蕴含 9,000 原黄铜供压机使用（两座满员压机约 10 分钟；压机上显示“黄铜 %”），以及 1,320 弹簧寿命供主发条使用（满员主发条约 11 分钟；显示“弹簧寿命 %”）。黄铜耗尽后不再产出。弹簧寿命越少主发条上弦越慢；耗尽后即疲劳（弹簧已经定型：效率为 5%，但仍驱动齿轮环并储存张力）。新的钟楼带来新的黄铜和弹簧寿命：扩张吧。
+
+> Efficiency: over each of your economy buildings a small bar shows how well it's working right now, as a %: its workers against its full crew, times what's left of its base's reserve (soil, saltpetre, brass or spring life: 100% fresh; spent soil and brass pay nothing, spent saltpetre 15% and spring life 5%). Green is 80% or more, then yellow, then red. Select the building to see the breakdown.
+zh 效率：每座经济建筑上方有一条小进度条，以 % 显示其当前工作状况：工人数与满员之比，乘以所属基地剩余储量（地力、硝石、黄铜或弹簧寿命：全新为 100%；地力和黄铜耗尽后为零，硝石耗尽后为 15%，弹簧寿命耗尽后为 5%）。80% 及以上为绿色，其次黄色，然后红色。选中建筑可查看详情。

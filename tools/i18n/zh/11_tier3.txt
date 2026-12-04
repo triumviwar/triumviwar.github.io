@@ -1,0 +1,46 @@
+# Simplified Chinese for tools/i18n/11_tier3.txt (see docs/more_languages.md)
+
+> Pendulum
+zh 钟摆
+
+> Netter
+zh 撒网兵
+
+> A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep low in turn, like scythes at ankle height, and every blow cuts EVERY enemy on the ground in the wide arc in front of it (never your own units), light units hardest. Slow and tough; it cannot reach flyers. Made at the Light Works once an Escapement works, and only while the Works runs on its BIG gear (the heavy torque). Costs Tension.
+zh 一座长腿高钟楼，两条手臂各挂一个带新月刃的重锤：它们轮流低扫，如同齐踝挥动的镰刀，每一击都会砍中前方宽弧内的所有地面敌人（从不伤及己方单位），对轻型单位伤害最大。缓慢而坚固；打不到飞行单位。擒纵器运作后在轻工坊制造，且工坊必须使用大齿轮（重扭矩）。消耗张力。
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or fight for 4 s; a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at the Light Works once an Escapement works. Costs Tension.
+zh 四条短腿撑着一个矮铁鼓，顶上装着弹簧炮：它向一个敌人发射加重的铁链网，使其 4 秒内无法移动或作战；被网住的飞行单位会在这段时间内落到地面，任何单位都能攻击它。它会自动挑选射程内尚未被网住的最危险敌人（右键可指定）。装填时间长，自身脆弱：让它待在战线后方。擒纵器运作后在轻工坊制造。消耗张力。
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Netters and Pendulums once an Escapement works (a Pendulum only while the Works runs on its BIG gear). Must stay linked to the gear field.
+zh 发条的兵营：一座长厅，在吊挂流水线上组装发条兵；擒纵器运作后也能组装弹跳兵、撒网兵和钟摆（钟摆仅在工坊使用大齿轮时）。必须与齿轮场保持联动。
+
+> A Pendulum needs the heavy torque of the BIG gear: swap this Light Works to its big gear first.
+zh 钟摆需要大齿轮的重扭矩：先把这座轻工坊换成大齿轮。
+
+> A Pendulum is being made here: it needs the big gear. Cancel it (or let it finish) before going back to the small gear.
+zh 这里正在制造钟摆：它需要大齿轮。先取消（或等它完成）再换回小齿轮。
+
+> Firing its net.
+zh 正在发射铁网。
+
+> NET in %d s (the spring cannon is winding).
+zh %d 秒后可撒网（弹簧炮正在上紧）。
+
+> NET ready: it fires at the most dangerous enemy in reach that is not caught.
+zh 铁网就绪：它会射向射程内尚未被网住的最危险敌人。
+
+> Its blade cuts every enemy in the arc in front of it (never your own units). It cannot reach flyers.
+zh 它的刀刃会砍中前方弧内的所有敌人（从不伤及己方单位）。打不到飞行单位。
+
+> CAUGHT IN A NET: %d s (it cannot move or use abilities, but it can still attack)
+zh 被网住：%d 秒（无法移动或使用技能，但仍可攻击）
+
+> It is caught in a net.
+zh 它被网住了。
+
+> CLOCKWORK LAB, the GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh, ring to ring, back to the Clocktower's big ring, or it stops (UNLINKED); an idler cog fills a small gap between two rings. Winders crank the Cog Presses for cogs and the Mainspring for Tension. The Light Works trains the army, the Regulator adds supply, the Ratchet Turret shoots at ground and air. TIER 2: the ESCAPEMENT must mesh with the Mainspring (every Tension user must, or it shows NEEDS MAINSPRING); it unlocks the SPRINGER, which hops, shoots at ground and air and can JUMP (E, then tap a spot; up a cliff you can see only after HIGH LEAP, researched at the Escapement). THE AIR: the CLOCK AVIARY makes SWIFTS, fast flyers that peck other flyers; once TICKING OWL is researched there, a Swift's MORPH TO OWL turns it into a Ticking Owl that swoops on units and bombs buildings. TIER 3: PENDULUMS (only from a Light Works on its BIG gear, as here; a Works' gear is swapped on its card) cut every enemy in the arc in front of them; a NETTER's chain net stops one enemy for 4 s and brings a flyer down. New buildings: the ghost shows its ring turning and LINKS / NO LINK / CLASH. SANDBOX, tab CLOCK, spawns the new units. The enemy never attacks.
+zh 发条实验室，齿轮场：每座发条建筑都坐落在一圈地面齿轮上，齿圈必须一圈接一圈地啮合回钟楼的大齿圈，否则就会停转（未联动）；惰轮可以填补两个齿圈之间的小空隙。上弦工摇动齿轮压机获得齿轮，摇动主发条获得张力。轻工坊训练军队，调节器增加补给，棘轮炮塔攻击地面和空中。二级：擒纵器必须与主发条啮合（所有消耗张力的建筑都必须如此，否则显示「需要主发条」）；它解锁弹跳兵，能蹦跳、攻击地面和空中，还能跳跃（按 E，再点击位置；只有在擒纵器研究高跃后才能跳上看得见的悬崖）。空中：发条鸟舍制造雨燕，一种啄击其他飞行单位的快速飞行单位；在那里研究滴答猫头鹰后，雨燕的「变形为猫头鹰」能把它变成俯冲攻击单位、轰炸建筑的滴答猫头鹰。三级：钟摆（只能由使用大齿轮的轻工坊制造，如此处；工坊的齿轮在其信息卡上更换）砍中前方弧内的所有敌人；撒网兵的链网能让一个敌人停住 4 秒，并把飞行单位拽到地面。新建筑：虚影会显示齿圈转动，以及「联动 / 未联动 / 冲突」。沙盒的「发条」页可生成新单位。敌人从不进攻。
+
+> One tap: you as the Clockwork on an open test map against a computer that never attacks, with plenty of cogs, the gear field on show (the Clocktower with two Cog Presses, a Mainspring, a Light Works on its big gear, a Regulator and a Ratchet Turret meshing round it, an Escapement meshing with the Mainspring, a Clock Aviary, four Clock Soldiers, three Springers, two Pendulums, two Netters, three Swifts and a Ticking Owl) and every new experimental unit and building unlocked. Spawn anything from the SANDBOX panel. For trying the gear field and the experimental Clockwork roster.
+zh 一键开始：你扮演发条，在开阔的测试地图上对阵一个从不进攻的电脑，齿轮充足，齿轮场一览无余（钟楼带两台齿轮压机、一座主发条、一座使用大齿轮的轻工坊、一座调节器和一座棘轮炮塔环绕啮合，一座擒纵器与主发条啮合，一座发条鸟舍，四个发条兵、三个弹跳兵、两个钟摆、两个撒网兵、三只雨燕和一只滴答猫头鹰），所有新的实验性单位和建筑均已解锁。可在沙盒面板中生成任何东西。用于试玩齿轮场和实验性的发条阵容。

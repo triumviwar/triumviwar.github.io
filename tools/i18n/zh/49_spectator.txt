@@ -1,0 +1,454 @@
+# Simplified Chinese for tools/i18n/49_spectator.txt (see docs/more_languages.md)
+
+> ARMY & STRUCTURES
+zh 军队与建筑
+
+> AI STORY
+zh 电脑思路
+
+> All players
+zh 所有玩家
+
+> All AIs
+zh 所有电脑
+
+> ... more
+zh ……更多
+
+> Structures
+zh 建筑
+
+> army %d · supply %d/%d
+zh 军队 %d · 补给 %d/%d
+
+> No computers in this match.
+zh 本局没有电脑。
+
+> This replay has no AI story (it was recorded before 0.27.0).
+zh 这段录像没有电脑思路（录制于 0.27.0 之前）。
+
+> No voice for this language here: text only.
+zh 此处没有该语言的语音：仅显示文字。
+
+> The computers are thinking...
+zh 电脑正在思考……
+
+> Narrator on
+zh 解说已开启
+
+> Narrator muted
+zh 解说已静音
+
+> Player %d
+zh 玩家 %d
+
+> SPECTATOR NARRATOR
+zh 观战解说
+
+> NARRATOR VOLUME
+zh 解说音量
+
+> NARRATOR SPEED
+zh 解说语速
+
+> The narrator reads the computers' big decisions out loud while you watch them play (the AI STORY panel; N or its speaker mutes it). It uses your system's voices: without one for your language the story is text only.
+zh 观看电脑对战时，解说会朗读电脑的重大决策（电脑思路面板；按 N 或点击其扬声器可静音）。它使用系统自带的语音：若没有你所用语言的语音，则仅显示文字。
+
+> easy
+zh 简单
+
+> normal
+zh 普通
+
+> hard
+zh 困难
+
+> brutal
+zh 残酷
+
+> rush
+zh 速攻
+
+> economy
+zh 经济
+
+> balanced
+zh 均衡
+
+> timing attack
+zh 时机进攻
+
+> air rush
+zh 空中速攻
+
+> extreme rush
+zh 极限速攻
+
+> land
+zh 地面
+
+> the riders are dead
+zh 骑手已全部阵亡
+
+> the defenders are worth more than the riders
+zh 防守方价值高于骑手
+
+> out of time
+zh 时间耗尽
+
+> the raiding party was cut down
+zh 突袭队被歼灭
+
+> the wave is gone
+zh 这一波已覆灭
+
+> greedy economy
+zh 贪经济
+
+> standard opening
+zh 标准开局
+
+> uncertain
+zh 不确定
+
+> %s: %s
+zh %s：%s
+
+> %s (%s) plays a balanced game: economy, tech and an army in steady waves.
+zh %s（%s）打均衡局：经济、科技并重，军队稳定地一波波出击。
+
+> %s (%s) plans a rush: an early attack with a small army, expanding late.
+zh %s（%s）计划速攻：用小股部队早早进攻，较晚才扩张。
+
+> %s (%s) plays greedy: many workers and bases first, a big army later.
+zh %s（%s）打贪局：先大量工人和基地，晚些再出大军。
+
+> %s (%s) plans a timing attack: it builds up and strikes once, in force, at about 4:30.
+zh %s（%s）计划时机进攻：积蓄力量，在约 4:30 集中全力一击。
+
+> %s (%s) plans an air rush: fliers early, before the enemy can shoot them down.
+zh %s（%s）计划空中速攻：在敌人能击落之前早早出动飞行单位。
+
+> %s (%s) gambles on an extreme rush: everything on Raptors, the first wave as soon as they hatch.
+zh %s（%s）孤注一掷打极限速攻：全出迅猛兽，一孵化就发起第一波。
+
+> %s opens with a Horse Breeder: it plans an early Horseman rush.
+zh %s开局建造养马场：计划早期骑手速攻。
+
+> %s opens with a Powder Mill: Musketeers first, a steady line of fire.
+zh %s开局建造火药磨坊：先出火枪手，组成稳定的火力线。
+
+> %s starts a new base (base %s).
+zh %s开始建造新基地（第 %s 个基地）。
+
+> %s starts its first %s: new tech.
+zh %s开始建造第一座%s：新科技。
+
+> %s starts its first %s, to make %s.
+zh %s开始建造第一座%s，用于制造%s。
+
+> %s's scout saw a rush coming: it switches to defence, army and walls first, then a counter-attack.
+zh %s的侦察发现速攻来袭：转入防守，先出军队和城墙，再行反击。
+
+> %s's scout saw a greedy enemy: it plans one big attack at %s with %s supply.
+zh %s的侦察发现敌人在贪经济：计划在%s以%s补给发动一次大规模进攻。
+
+> %s's scout saw %s: it keeps to its %s plan.
+zh %s的侦察看到%s：继续执行其%s计划。
+
+> %s could not see the enemy: it plays safe, army and walls before greed, and will look again.
+zh %s没能看到敌人：稳妥行事，先军队和城墙再贪经济，稍后再去侦察。
+
+> %s spots an enemy %s: a sign of a %s rush.
+zh %s发现敌方的%s：这是%s速攻的迹象。
+
+> %s spots an enemy %s: a normal opening, no rush yet.
+zh %s发现敌方的%s：正常开局，暂无速攻。
+
+> %s sends a %s to scout.
+zh %s派出一个%s去侦察。
+
+> %s's scout plays safe and will look again.
+zh %s的侦察稳妥行事，稍后再去查看。
+
+> %s posts a %s at the foot of the enemy's ramp to keep watch.
+zh %s在敌方坡道脚下布置一个%s放哨。
+
+> %s's rush rides out: %s Horsemen together.
+zh %s的速攻出发：%s名骑手一同出击。
+
+> %s's rush has failed (%s): it builds up and will attack only with a proper force.
+zh %s的速攻失败（%s）：转而积蓄力量，只有兵力充足时才会进攻。
+
+> %s's rush worked: the riders regroup to finish the job together.
+zh %s的速攻得手：骑手重新集结，一起收拾残局。
+
+> %s's rush worked: only %s enemy workers are left.
+zh %s的速攻得手：敌方只剩 %s 名工人。
+
+> %s's %s failed: it falls back on economy and tech, and will return in force.
+zh %s的%s失败：转回经济和科技，之后会全力卷土重来。
+
+> %s held the enemy (its army %s against %s): it counter-attacks now with everything, %s supply.
+zh %s挡住了敌人（己方军队 %s 对 %s）：现在倾巢反击，%s补给。
+
+> %s held the enemy (its army %s against %s): it expands now while its army covers the new base.
+zh %s挡住了敌人（己方军队 %s 对 %s）：趁军队掩护新基地，现在扩张。
+
+> %s held the enemy (its army %s against %s): back to economy and tech; the next attack waits for %s supply.
+zh %s挡住了敌人（己方军队 %s 对 %s）：回到经济和科技；下一次进攻要等到%s补给。
+
+> %s sends out its first attack: %s supply, %s of them Horsemen.
+zh %s发起第一次进攻：%s补给，其中%s是骑手。
+
+> %s attacks again: wave %s goes out with %s supply; the next one waits for %s.
+zh %s再次进攻：第 %s 波以%s补给出击；下一波要等到%s。
+
+> %s is at the supply cap or far ahead (%s supply): it attacks again.
+zh %s已达补给上限或遥遥领先（%s补给）：再次进攻。
+
+> %s pulls its army back: it lost %s for only %s, a bad trade.
+zh %s撤回军队：损失%s却只换掉%s，亏本交换。
+
+> %s breaks through at the enemy's %s.
+zh %s在敌方的%s处突破。
+
+> %s pulls back from the enemy's %s: the fire there is too strong.
+zh %s从敌方的%s处后撤：那里火力太猛。
+
+> %s drops %s Musketeers from a balloon behind the enemy lines!
+zh %s用气球把%s名火枪手空投到敌后！
+
+> %s sends its Great Winder along with the army, to mend it in the field.
+zh %s让巨型上弦机随军出征，在战场上修复部队。
+
+> %s sends %s soldiers home to refit.
+zh %s把%s名士兵送回家整补。
+
+> %s's raiders are through the wall and after the workers.
+zh %s的突袭队已越过城墙，正追杀工人。
+
+> %s's raiders break the %s in their way.
+zh %s的突袭队打破了挡路的%s。
+
+> %s's raiders find the workers walled off and look elsewhere.
+zh %s的突袭队发现工人已被城墙围住，转向别处。
+
+> %s's %s goes after the enemy workers.
+zh %s的%s去追杀敌方工人。
+
+> %s's %s comes home.
+zh %s的%s返回基地。
+
+> %s's %s keeps away from a %s.
+zh %s的%s避开一个%s。
+
+> %s holds the top of its ramp: against the force below (%s) its army (%s) goes down only at %s.
+zh %s守住坡道顶端：面对下方的部队（%s），其军队（%s）要到%s才会下坡。
+
+> %s holds the gate of its walled natural: against the force outside (%s) its army (%s) goes out only at %s.
+zh %s守住门口分基地的城门：面对外面的部队（%s），其军队（%s）要到%s才会出城。
+
+> %s holds the top of its ramp: the force below (%s) is more than its army (%s) can beat.
+zh %s守住坡道顶端：下方的部队（%s）超出其军队（%s）能击败的程度。
+
+> %s holds the gate of its walled natural: the force outside (%s) is too strong to go out and meet with its army (%s).
+zh %s守住门口分基地的城门：外面的部队（%s）太强，其军队（%s）无法出城迎战。
+
+> %s posts its army down at its natural's gate: room for %s Musketeers behind the palisade and %s guns behind them.
+zh %s把军队布置在门口分基地的城门处：木栅后可容 %s 名火枪手，其后可放 %s 门炮。
+
+> %s moves its army along the palisade to where it is attacked (a line of %s behind the wall).
+zh %s沿木栅调动军队，前往遭到攻击的地方（墙后排成%s的横队）。
+
+> %s moves its musket line to the cliff edge above its %s.
+zh %s把火枪横队移到%s上方的悬崖边。
+
+> %s looks for another spot for its %s: the first one stayed blocked.
+zh %s为其%s另找位置：原先的位置一直被堵住。
+
+> %s goes down its ramp with its army.
+zh %s率军走下坡道。
+
+> %s holds behind its wall: the enemy wave (%s) is bigger than its army (%s).
+zh %s守在城墙后：敌方这一波（%s）比其军队（%s）更强。
+
+> %s keeps its army home: the enemy's army (%s) is bigger than its own (%s).
+zh %s把军队留在家里：敌方军队（%s）比己方（%s）更大。
+
+> %s posts %s Clock Soldiers at the top of its ramp against the riders.
+zh %s在坡道顶端布置%s名发条兵对付骑手。
+
+> %s gathers its Winders to fight the riders together.
+zh %s集合上弦工，一起对付骑手。
+
+> %s sends its Clock Soldiers as one group to guard its Winders.
+zh %s派发条兵编成一队守护上弦工。
+
+> %s thinks the game is lost.
+zh %s认为大势已去。
+
+> %s resigns: good game.
+zh %s认输：gg。
+
+> %s walls its ramp in a hurry, %s pieces: it fears a rush.
+zh %s匆忙在坡道筑墙，%s段：担心遭到速攻。
+
+> %s walls off its ramp: %s pieces.
+zh %s封住坡道：%s段城墙。
+
+> %s's ramp wall is up.
+zh %s的坡道城墙已建成。
+
+> %s plans a walled expansion.
+zh %s计划建造有城墙的分基地。
+
+> %s walls in its new hall: %s pieces.
+zh %s给新主基地筑墙：%s段。
+
+> %s expands while its base is still rich: more %s, %s tiles out.
+zh %s趁主基地资源尚丰时扩张：更多%s，在%s格外。
+
+> %s's riders are chased off the grubs there: they pull back and come again at another Rootmaw.
+zh %s的骑手被赶离那里的幼虫：撤退后再去袭击另一处根颚兽。
+
+> %s's rush is over: it hands over to its Economy plan, labourers to two halls and a walled natural.
+zh %s的速攻结束：转入经济计划，劳工分到两个主基地，并建造有城墙的门口分基地。
+
+> %s's rush is over: it hands over to its Siege push, guns first, then a push on the Brood's rooted ground.
+zh %s的速攻结束：转入攻城推进，先出炮，再推向巢群扎根之地。
+
+> %s puts its musket line before more buildings (%s of Musketeers and guns against the %s it wants by now).
+zh %s把火枪横队置于更多建筑之前（火枪手和炮共%s，而此时它想要%s）。
+
+> %s goes out at once with %s of army: the Brood's wave just died at its line.
+zh %s立即带着%s的军队出击：巢群的一波刚刚死在它的阵线前。
+
+> %s goes out at once with %s of army: its army is far bigger than the Brood army it saw lately.
+zh %s立即带着%s的军队出击：其军队远大于它最近见到的巢群军队。
+
+> %s turns from its natural's gate to the enemy inside its wall (%s against %s).
+zh %s从门口分基地的城门转身，对付已进入城墙内的敌人（%s 对 %s）。
+
+> %s lost a base: it keeps off that ground until it is clear of enemies.
+zh %s失去一个基地：在敌人清除前不再踏足那片土地。
+
+> %s expands to fresh %s: its best base has only %s%% left, so it goes %s tiles out.
+zh %s向新的%s扩张：最好的基地只剩 %s%%，因此前往%s格外。
+
+> %s's economy is full on %s bases: it needs a new one to grow.
+zh %s在%s个基地上的经济已满：需要新基地才能增长。
+
+> %s puts its expansion off: it must answer the swarm first.
+zh %s推迟扩张：必须先应对虫潮。
+
+> %s puts its next base off until its army can hold it.
+zh %s推迟下一个基地，直到军队能守住它。
+
+> %s stops at %s workers: the army comes first.
+zh %s停在%s名工人：军队优先。
+
+> %s pulls down a spent %s.
+zh %s拆除一座已耗尽的%s。
+
+> %s researches Shield Wall: it has met %s enemy shooters.
+zh %s研究盾墙：它已遇到%s名敌方射手。
+
+> %s researches High Leap for its %s Springers, to jump the enemy's cliffs and walls.
+zh %s为其%s名弹跳兵研究高跃，以便跳过敌人的悬崖和城墙。
+
+> %s sees a swarm of %s light fighters: it answers with a Heavy Works, Pendulums and another turret.
+zh %s看到一大群%s名轻型战士：以重工坊、钟摆和再一座炮塔应对。
+
+> %s lays down a Heavy Works, for Pendulums and Spring Ballistas.
+zh %s建造重工坊，用于制造钟摆和弹簧弩炮。
+
+> %s builds a Mainspring by its Light Works, so it can make Springers.
+zh %s在轻工坊旁建造主发条，以便制造弹跳兵。
+
+> %s builds a Mainspring by a fresh Clocktower: its old springs are worn out.
+zh %s在新钟楼旁建造主发条：旧的弹簧已经磨损。
+
+> %s sends %s Winders to crew its Spring Ballista.
+zh %s派%s名上弦工操作弹簧弩炮。
+
+> %s's %s shells %s bodies so the Brood cannot feed on them.
+zh %s的%s炮击%s具尸体，不让巢群以之为食。
+
+> %s sounds the alarm: an enemy army of %s is on the move. Warriors gather, grubs pull back.
+zh %s拉响警报：一支价值%s的敌军正在移动。战士集结，幼虫后撤。
+
+> %s gets a Mound Turtle up to root in front of its natural.
+zh %s让一只丘龟起身，到门口分基地前扎根。
+
+> %s sees signs of a rush: it keeps its army home and lays warriors.
+zh %s察觉速攻迹象：把军队留在家里并产下战士。
+
+> %s attacks with %s supply.
+zh %s以%s补给发起进攻。
+
+> %s pulls its wave back: only %s of %s is left.
+zh %s撤回这一波：只剩%s（原有%s）。
+
+> %s's wave moves on to the next target.
+zh %s的这一波转向下一个目标。
+
+> %s calls its wave home: the Mother is under attack.
+zh %s召回这一波：巢母遭到攻击。
+
+> %s's rush failed: it builds up and will return in force.
+zh %s的速攻失败：积蓄力量，之后会全力卷土重来。
+
+> %s defends its Mother with %s against %s.
+zh %s以%s保卫巢母，对抗%s。
+
+> %s defends its home with %s against %s.
+zh %s以%s保卫家园，对抗%s。
+
+> %s pulls its defenders back to the Mother.
+zh %s把守军撤回巢母身边。
+
+> %s turns its wave to meet an enemy army of %s heading for its Mother.
+zh %s调转这一波，迎击一支扑向其巢母、价值%s的敌军。
+
+> %s's wave goes for the enemy Mother with %s creatures.
+zh %s的这一波以%s只生物扑向敌方巢母。
+
+> %s's wave closes up before it meets an enemy army of %s.
+zh %s的这一波在遭遇价值%s的敌军前收拢队形。
+
+> %s grows its Mother to stage %s.
+zh %s让巢母成长到第 %s 阶段。
+
+> %s researches %s.
+zh %s研究%s。
+
+> %s takes new ground: a Mound Turtle roots %s tiles out.
+zh %s占领新地盘：一只丘龟在%s格外扎根。
+
+> %s sends a grub to grow a %s.
+zh %s派一只幼虫去长成%s。
+
+> %s roots a Mound Turtle in front of its natural.
+zh %s让一只丘龟在门口分基地前扎根。
+
+> %s's grubs gang up on a %s.
+zh %s的幼虫围攻一个%s。
+
+> SPECTATOR PANELS\nWatching computers or a replay, a column down the right has three panels, each opened and closed by its title and each with its own player list (All players or one player), apart from VIEW and from each other: PRODUCTION (what each player is making, with progress bars), ARMY & STRUCTURES (each player's army value, supply, resources, its units with counts, army and workers apart, and its buildings, the ones going up dimmer with a bar) and AI STORY (each computer's plan at the start and its decisions with their reasons, newest first: attacks, expansions, defence, tech, walls, raids; big decisions bright, details dim; the mouse wheel or a tap pages back). The narrator reads the big decisions out loud with your system's voice; the speaker on the AI STORY panel or the N key mutes it, and Settings > SOUND has its volume and speed. Without a voice for your language the story is text only. None of this exists in a match you play.
+zh 观战面板\n观看电脑对战或录像时，右侧一列有三个面板，各自点标题展开或收起，各有独立的玩家列表（所有玩家或某一名玩家），与视角及彼此互不影响：生产（每名玩家正在制造什么，带进度条）、军队与建筑（每名玩家的军队价值、补给、资源，其单位及数量，军队与工人分开，以及建筑，在建的较暗并带进度条）和电脑思路（每个电脑开局的计划及其决策和理由，最新的在前：进攻、扩张、防守、科技、城墙、突袭；重大决策高亮，细节暗淡；鼠标滚轮或点击可往回翻页）。解说会用你系统的语音朗读重大决策；电脑思路面板上的扬声器或 N 键可静音，设置 > 声音中可调音量和语速。若没有你所用语言的语音，则仅显示文字。你亲自参与的对局中没有这些面板。
+
+> %s's wave was strung out on the march: its %s men close up before they go on.
+zh %s的这一波在行军中拉得太长：%s名士兵收拢后再继续前进。
+
+> %s's wave forms up before the enemy army ahead (%s): %s men close up before they fight.
+zh %s的这一波在前方敌军（%s）前列阵：%s名士兵收拢后再交战。
+
+> %s trains Musketeers first (%s): enemy soldiers (%s) are at its labourers and too few of its own meet them.
+zh %s优先训练火枪手（%s）：敌方士兵（%s）正在攻击其劳工，而己方迎击的兵力太少。
+
+> %s brings its guns up to shell the enemy's Town Hall over its wall.
+zh %s把炮推上前，隔着城墙炮击敌方市政厅。
+
+> %s holds its musket line out of reach and shells the enemy's Town Hall with %s guns.
+zh %s让火枪横队留在射程外，用%s门炮轰击敌方市政厅。

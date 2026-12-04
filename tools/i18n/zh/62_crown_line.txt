@@ -1,0 +1,22 @@
+# Simplified Chinese for tools/i18n/62_crown_line.txt (see docs/more_languages.md)
+
+> %s's wave forms its musket line before the enemy army ahead (%s): %s muskets in %s rank(s), %s gun(s) behind them.
+zh %s的这一波在前方敌军（%s）前列成火枪横队：%s支火枪排成%s列，%s门炮在后。
+
+> %s's wave meets the enemy before its line is formed: %s muskets deploy into a line under fire.
+zh %s的这一波在横队成形前就遭遇敌人：%s支火枪在火力下展开成横队。
+
+> %s's musket line has won the field: it forms up again and goes on.
+zh %s的火枪横队赢得了战场：重新列队后继续前进。
+
+> %s's musket line is losing the fight (%s lost for %s): it falls back toward its guns in order.
+zh %s的火枪横队战况不利（损失%s，歼敌%s）：有序地向炮兵阵地后撤。
+
+> %s meets the force at its buildings with a musket line: %s muskets facing it, %s gun(s) behind them.
+zh %s以火枪横队在建筑旁迎击来犯之敌：%s支火枪面对敌人，%s门炮在后。
+
+> %s's wave forms its musket line before the enemy's %s: %s muskets in %s rank(s), %s gun(s) behind them to break it.
+zh %s的这一波在敌方%s前列成火枪横队：%s支火枪排成%s列，%s门炮在后负责将其击破。
+
+> %s's wave halts out of reach of the enemy's base and forms its musket line: %s muskets in %s rank(s), %s gun(s) behind them.
+zh %s的这一波停在敌方基地射程之外并列成火枪横队：%s支火枪排成%s列，%s门炮在后。

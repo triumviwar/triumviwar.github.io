@@ -1,0 +1,79 @@
+# Simplified Chinese for tools/i18n/74_online_spectators.txt (see docs/more_languages.md)
+
+> Join as a SPECTATOR: watch every side, give no orders. Also joins a match already under way.
+zh 以观战者身份加入：观看所有阵营，不能下令。也可加入已开始的对局。
+
+> You are a SPECTATOR: you will see every side and give no orders. Pick a faction under SPECTATORS to take a free seat.
+zh 你是观战者：可以看到所有阵营，不能下令。在“观战者”下选择一个阵营即可占用空位。
+
+> SPECTATOR in your FACTION list: watch instead of playing.
+zh 在你的阵营列表中选择观战者：观看而不参战。
+
+> SPECTATORS TALK TO PLAYERS: ON
+zh 观战者可与玩家交谈：开
+
+> SPECTATORS TALK TO PLAYERS: OFF
+zh 观战者可与玩家交谈：关
+
+> Off: spectators chat among themselves only. They see every side, so their words could help a player.
+zh 关闭：观战者只能彼此聊天。他们能看到所有阵营，所以他们的话可能会帮到某位玩家。
+
+> SPECTATOR (WATCH)
+zh 观战者（观看）
+
+> SPECTATORS (%d)
+zh 观战者（%d）
+
+> watching: every side, no orders
+zh 观战中：所有阵营，不能下令
+
+> YOU (SPECTATOR)
+zh 你（观战者）
+
+> SPECTATOR %d
+zh 观战者 %d
+
+> SPECTATOR
+zh 观战者
+
+> ping %d ms
+zh 延迟 %d ms
+
+> TAKE A SEAT
+zh 入座
+
+> Pick a faction to play in the free seat.
+zh 选择一个阵营，在空位上参战。
+
+> A spectator joined.
+zh 一名观战者加入了。
+
+> A spectator left.
+zh 一名观战者离开了。
+
+> A friend watches as a spectator.
+zh 一位好友以观战者身份观看。
+
+> A spectator took a seat.
+zh 一名观战者入座了。
+
+> Every spectator's place is taken.
+zh 观战者位置已满。
+
+> No free seat: every player's place is taken.
+zh 没有空位：玩家位置已满。
+
+> This match is already over.
+zh 这场对局已经结束。
+
+> The match has begun and every spectator's place is taken.
+zh 对局已经开始，观战者位置已满。
+
+> You are watching: spectators give no orders.
+zh 你正在观战：观战者不能下令。
+
+> WATCHING ONLINE\nIn a friend's room pick SPECTATOR in your FACTION list, or press WATCH instead of JOIN (it also joins a match already under way): you leave the players' seats and are listed apart, under SPECTATORS (up to 4; they don't count as players). In the match you see every side with VIEW, PRODUCTION and ARMY & STRUCTURES, give no orders, and chat with the other spectators only, unless the host turns on SPECTATORS TALK TO PLAYERS. A spectator leaving changes nothing for the players. After the end you get the host's whole replay, as the players do.
+zh 在线观战\n在好友的房间里，在你的阵营列表中选择“观战者”，或按“观看”代替“加入”（也可加入已开始的对局）：你会离开玩家座位，另列在“观战者”之下（最多4人；不计为玩家）。对局中你可以通过“视野”、“生产”和“军队与建筑”看到所有阵营，不能下令，只能与其他观战者聊天，除非主机开启“观战者可与玩家交谈”。观战者离开对玩家没有任何影响。对局结束后，你会和玩家一样收到主机的完整录像。
+
+> A player paused the match: a player resumes it.
+zh 一名玩家暂停了对局：由玩家恢复。

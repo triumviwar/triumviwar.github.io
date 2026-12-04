@@ -31,6 +31,7 @@ static func title_font() -> Font:
 	if _title == null:
 		var base: FontFile = load("res://assets/fonts/Cinzel.ttf")
 		_with_symbols(base)
+		_with_cjk(base, false)
 		var v := FontVariation.new()
 		v.base_font = base
 		v.variation_opentype = {"wght": 700}
@@ -50,10 +51,25 @@ static func _with_symbols(f: Font) -> void:
 		f.fallbacks = fb
 
 
+## Chinese (and later Japanese / Korean) characters: Noto Sans CJK SC cut down to the characters the translations use
+## (assets/fonts/CJKFallback-*.otf, made by tools/make_cjk_font.py: rerun it when the translations change), after the
+## symbols. Every game font is one of these three, so the CJK text shows everywhere (more-languages, 0.38.350).
+static func _with_cjk(f: Font, bold: bool) -> void:
+	var path := "res://assets/fonts/CJKFallback-%s.otf" % ("Bold" if bold else "Regular")
+	if f == null or not ResourceLoader.exists(path):
+		return
+	var cjk: Font = load(path)
+	if cjk != null and not f.fallbacks.has(cjk):
+		var fb := f.fallbacks.duplicate()
+		fb.append(cjk)
+		f.fallbacks = fb
+
+
 static func body_font() -> Font:
 	if _body == null:
 		_body = load("res://assets/fonts/AlegreyaSans-Medium.ttf")
 		_with_symbols(_body)
+		_with_cjk(_body, false)
 	return _body
 
 
@@ -61,6 +77,7 @@ static func bold_font() -> Font:
 	if _bold == null:
 		_bold = load("res://assets/fonts/AlegreyaSans-Bold.ttf")
 		_with_symbols(_bold)
+		_with_cjk(_bold, true)
 	return _bold
 
 

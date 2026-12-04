@@ -6,8 +6,12 @@ extends SceneTree
 ## 3. every name / description / tip in Defs, every help paragraph and every map description
 ##    has a translation in both languages;
 ## 4. switching the language changes the text (Loc.t and a Label) and back to English restores it.
+## Every language of the list (scripts/lang/languages.gd, Loc.LANGS) is checked: pt and es (FULL) must be complete;
+## the newer ones need only their keys to be keys of the base tables and their placeholders in the same order
+## (their coverage is printed).
 ## Prints PASS or FAIL lines; exit code 1 on a failure.
 const KEYS := ["name", "about", "label", "tip", "desc", "title", "tag"]
+const FULL := ["pt", "es"]
 var fails := 0
 var missing := 0
 var re := RegEx.new()
@@ -31,6 +35,21 @@ func _initialize() -> void:
 			if String(d[k]).strip_edges() == "":
 				_fail("%s empty translation: %s" % [code, String(k).left(60)])
 	print("tables: %d pt, %d es entries" % [pt.size(), es.size()])
+	# the other languages of the list
+	if Loc.LANGS != Languages.codes() or not Loc.LANGS.has("en") or Loc.LANGS[0] != "en":
+		_fail("Loc.LANGS is not the language list")
+	for code: String in Loc.LANGS:
+		if code == "en" or code in FULL:
+			continue
+		var d: Dictionary = Loc.table(code)
+		for k in d:
+			if not pt.has(k):
+				_fail("%s key not in the base tables: %s" % [code, String(k).left(60)])
+			elif _phs_ordered(String(k)) != _phs_ordered(String(d[k])):
+				_fail("%s placeholders differ or moved: %s" % [code, String(k).left(60)])
+		print("%s: %d of %d entries translated (%.1f%%)" % [code, d.size(), pt.size(), 100.0 * d.size() / maxf(1.0, pt.size())])
+		var pn: Dictionary = Loc.lang_const(code, "patch", "N")
+		print("%s: patch notes of %d of %d versions" % [code, pn.size(), PatchNotes.NOTES.size()])
 
 	# coverage of the data tables and the help pages
 	var texts: Array = []
@@ -108,6 +127,13 @@ func _initialize() -> void:
 	Loc.set_lang("en")
 	print("FAIL (%d)" % fails if fails > 0 else "PASS")
 	quit(1 if fails > 0 else 0)
+
+
+func _phs_ordered(s: String) -> Array:
+	var out: Array = []
+	for m in re.search_all(s):
+		out.append(m.get_string())
+	return out
 
 
 func _phs(s: String) -> Array:

@@ -1,0 +1,22 @@
+# Simplified Chinese for tools/i18n/13_ground.txt (see docs/more_languages.md)
+
+> ATTACK GROUND
+zh 攻击地面
+
+> Attack ground
+zh 攻击地面
+
+> Then click a spot on the ground (in the fog too), or hold and drag a line to share it out among them: they keep attacking it until you give another order. Bodies have health and rot, faster the longer they lie; hitting them speeds that up, and a body brought to 0 is torn up: the Brood can't harvest it, a Missionary can't raise it (yours too). Guns, mortars and Spore Mothers blast them; shooters shoot along the line; melee units and workers walk up and strike them (workers slowly).
+zh 然后单击地面上的一点（迷雾中也可），或按住拖出一条线分配给它们：它们会持续攻击，直到你下达其他命令。尸体有生命值并会腐烂，躺得越久烂得越快；攻击会加速腐烂，尸体被打到 0 就会被撕碎：巢群无法收获它，传教士也无法复活它（你自己的也一样）。火炮、臼炮和孢子母会轰击尸体；射手沿线射击；近战单位和工人走上前去砍击（工人很慢）。
+
+> Tap the spot to attack, or drag a line to share out: they keep at it until another order
+zh 点击要攻击的位置，或拖出一条线分配：它们会持续攻击直到下一个命令
+
+> Click the spot to attack, or drag a line to share out: they keep at it until another order
+zh 单击要攻击的位置，或拖出一条线分配：它们会持续攻击直到下一个命令
+
+> None of them can attack the ground.
+zh 它们都无法攻击地面。
+
+> +%s spoils
+zh +%s 腐肉

@@ -205,7 +205,7 @@ func careful() -> void:
 	await to_menu("settings")
 	# the flags on the main menu: Portuguese, Spanish, back to the start
 	for code in ["pt", "es", lang]:
-		var fl := find_flag(code)
+		var fl: Control = await find_flag(code)
 		if fl == null:
 			find("BUG", "menu", "no flag " + code)
 			continue
@@ -223,9 +223,17 @@ func find_by_name(n: String) -> Control:
 	return null
 
 
+## A language's row in the LANGUAGE PICKER (more-languages: one drop-down box instead of a row of flags): the picker
+## is opened first; its rows' tooltips name the language.
 func find_flag(code: String) -> Control:
 	for b in buttons():
-		if b.tooltip_text == Loc.NATIVE[code]:
+		if b is LangPicker and b.is_visible_in_tree():
+			if not (b as LangPicker).is_open():
+				await tap(b)
+				await wait(0.2)
+			break
+	for b in buttons():
+		if String(b.name).begins_with("Lang_") and b.tooltip_text == Loc.NATIVE[code]:
 			return b
 	return null
 
@@ -478,11 +486,11 @@ func fast() -> void:
 	await to_menu("fast tabs")
 	# the flags hammered
 	for i in 6:
-		var fl := find_flag(["pt", "es", "en"][i % 3])
+		var fl: Control = await find_flag(["pt", "es", "en"][i % 3])
 		if fl != null:
 			await tap(fl)
 	await look("fast_flags")
-	var fl2 := find_flag(lang)
+	var fl2: Control = await find_flag(lang)
 	if fl2 != null:
 		await tap(fl2)
 

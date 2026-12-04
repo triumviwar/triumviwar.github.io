@@ -1,0 +1,226 @@
+# Simplified Chinese for tools/i18n/55_ai_optimal.txt (see docs/more_languages.md)
+
+> Optimal
+zh 最优
+
+> OPTIMAL plays the best it can: scouts and picks from all its builds.
+zh 最优打法尽其所能：侦察后从所有打法中挑选。
+
+> %s (%s) plays OPTIMAL: a common opening and an early scout, then it picks its build from what it sees.
+zh %s（%s）打最优：通用开局并早早侦察，再根据所见选择打法。
+
+> GREEDY
+zh 贪婪
+
+> NORMAL
+zh 普通
+
+> AGGRESSIVE
+zh 激进
+
+> DEFENSIVE
+zh 防守
+
+> UNKNOWN
+zh 未知
+
+> %s leans to %s before it scouts: %s.
+zh %s在侦察前倾向于%s：%s。
+
+> %s reads the enemy as %s (%s) and picks %s: %s.
+zh %s判断敌人为%s（%s），选择%s：%s。
+
+> %s reads the enemy as %s (%s) but keeps %s: it has switched once this stage already, %s waits.
+zh %s判断敌人为%s（%s），但保持%s：本阶段已切换过一次，%s需等待。
+
+> %s reads the enemy as %s (%s) and keeps %s: %s cannot be played from here.
+zh %s判断敌人为%s（%s），保持%s：从当前局面无法改打%s。
+
+> %s reads the enemy as %s (%s) and keeps %s: %s.
+zh %s判断敌人为%s（%s），保持%s：%s。
+
+> %s now plays the %s from where it stands.
+zh %s现在从当前局面改打%s。
+
+> %s reads the enemy as %s (%s).
+zh %s判断敌人为%s（%s）。
+
+> %s reads the enemy as %s (%s): it is all economy, so it switches to a timing attack at %s with %s supply.
+zh %s判断敌人为%s（%s）：对方全力发展经济，因此转为在%s以%s补给发动时机进攻。
+
+> %s reads the enemy as %s (%s): it is all economy, so its Economy plan races it, more bases sooner.
+zh %s判断敌人为%s（%s）：对方全力发展经济，因此以经济计划与之竞速，更早开更多基地。
+
+> %s reads the enemy as %s (%s): it is all economy, and it keeps to its %s plan.
+zh %s判断敌人为%s（%s）：对方全力发展经济，它继续执行其%s计划。
+
+> %s reads the enemy as %s (%s): a rush is coming, so it defends first, then counter-attacks.
+zh %s判断敌人为%s（%s）：速攻即将来袭，因此先防守，再反击。
+
+> %s reads the enemy as %s (%s): it turtles, so it out-expands it and techs up.
+zh %s判断敌人为%s（%s）：对方龟缩，因此扩张多过对方并攀升科技。
+
+> %s reads the enemy as %s (%s): it turtles, and it keeps to its %s plan.
+zh %s判断敌人为%s（%s）：对方龟缩，它继续执行其%s计划。
+
+> %s reads the enemy as %s (%s): it keeps to its %s plan.
+zh %s判断敌人为%s（%s）：继续执行其%s计划。
+
+> %s's scout saw too little (%s): that proves nothing, so it builds no army for it and looks again soon.
+zh %s的侦察所见太少（%s）：这说明不了什么，因此不为此出兵，稍后再去查看。
+
+> %s's scout backs away from a guarded spot (%s) and keeps looking.
+zh %s的侦察避开一处有守卫的地方（%s），继续侦察。
+
+> %s's scout was stopped before it saw anything; it will look again soon.
+zh %s的侦察还没看到任何东西就被拦住；稍后会再去查看。
+
+> %s spots an enemy %s: fast raiders to watch for.
+zh %s发现敌方的%s：需提防的快速突袭者。
+
+> no army and no production at its base
+zh 基地里没有军队也没有生产
+
+> a second base and little army
+zh 第二个基地，军队很少
+
+> a full economy and no military building
+zh 经济全开，没有军事建筑
+
+> a standard opening
+zh 标准开局
+
+> fast rush units early
+zh 早期出快速速攻单位
+
+> a big early army
+zh 早期大军
+
+> production buildings and a thin economy
+zh 生产建筑多，经济薄弱
+
+> two Light Works very early
+zh 很早就建了两座轻工坊
+
+> a production building very early
+zh 很早就建了生产建筑
+
+> turrets or rooted defenders
+zh 炮塔或扎根的防守者
+
+> walls all round one base
+zh 一个基地四周都是城墙
+
+> a walled ramp that kept the scout out
+zh 封墙的坡道挡住了侦察
+
+> too little of its base
+zh 看到的基地太少
+
+> the scout was killed
+zh 侦察被击杀
+
+> the scout was blocked
+zh 侦察被挡住
+
+> the scout was driven off
+zh 侦察被赶走
+
+> the scout was turned back
+zh 侦察被逼退
+
+> no scout got out
+zh 没有侦察能出去
+
+> an army near its home
+zh 家附近有一支军队
+
+> its army on the move early
+zh 军队很早就在移动
+
+> a new base by its natural
+zh 门口分基地旁有新基地
+
+> no read yet
+zh 尚无判断
+
+> defend against the rush before it counter-attacks
+zh 先挡住速攻再反击
+
+> out-expand and tech up before a siege
+zh 先扩张多过对方并攀升科技，再攻城
+
+> a siege to break its defences
+zh 攻城以突破其防线
+
+> an economic race
+zh 经济竞速
+
+> a timing attack
+zh 时机进攻
+
+> raids on its workers
+zh 突袭其工人
+
+> the Pendulums answer its swarm
+zh 用钟摆应对其兽群
+
+> an early rush
+zh 早期速攻
+
+> a normal game
+zh 正常对局
+
+> punish the greed before its army is up
+zh 在其军队成型前惩罚贪经济
+
+> Horsemen are no answer to Musketeers: a timing attack
+zh 骑手克制不了火枪手：时机进攻
+
+> a timing attack before its economy pays off
+zh 在其经济见效前发动时机进攻
+
+> too late to punish: out-expand it
+zh 惩罚为时已晚：扩张多过对方
+
+> what it plays already answers it
+zh 现有打法已能应对
+
+> Horsemen are good against the Brood's grubs
+zh 骑手克制巢群的幼虫
+
+> the common opening
+zh 通用开局
+
+> %s opens with its economy: the second base before any Barracks, Musketeers when there is a reason.
+zh %s以经济开局：先开第二个基地再建兵营，有理由时才出火枪手。
+
+> %s reads the enemy as %s (%s): an attack is coming, so it defends first, then counter-attacks.
+zh %s判断敌人为%s（%s）：进攻即将来袭，因此先防守，再反击。
+
+> steady waves punish the greed
+zh 持续的波次进攻惩罚贪经济
+
+> the riders would come too late: a siege push
+zh 骑手来得太晚：攻城推进
+
+> punish the greed: the Horse Breeder at once, the riders before its army
+zh 惩罚贪经济：立即建养马场，在其军队成型前出骑手
+
+> %s's riders are out: it lays its second base right behind the raid.
+zh %s的骑手已出动：紧随突袭在后方建造第二个基地。
+
+> too late for the riders: out-expand it
+zh 骑手已来不及：扩张多过对方
+
+> out-expand it
+zh 扩张多过对方
+
+> out-expand it: its early ground is its usual opening
+zh 扩张多过对方：其早期地盘只是常规开局
+
+> %s reads the enemy as %s (%s): an economy opening, so its Economy plan races it, more bases sooner.
+zh %s判断敌人为%s（%s）：经济开局，因此以经济计划与之竞速，更早开更多基地。
+
+> Horsemen are no answer to Musketeers: a line and guns
+zh 骑手克制不了火枪手：横队加炮

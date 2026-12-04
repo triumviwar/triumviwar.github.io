@@ -1,0 +1,442 @@
+# Simplified Chinese for tools/i18n/22_unit_stats.txt (see docs/more_languages.md)
+
+> Melee attack
+zh 近战攻击
+
+> Ranged attack
+zh 远程攻击
+
+> Area attack
+zh 范围攻击
+
+> Attack speed
+zh 攻击速度
+
+> Damage a second
+zh 每秒伤害
+
+> Range
+zh 射程
+
+> Hits flyers
+zh 可攻击飞行单位
+
+> Sight
+zh 视野
+
+> Cannot attack now
+zh 当前无法攻击
+
+> Cannot attack
+zh 无法攻击
+
+> Health
+zh 生命值
+
+> Speed
+zh 速度
+
+> Supply
+zh 补给
+
+> Bonus vs armoured
+zh 对重甲加成
+
+> Bonus vs buildings
+zh 对建筑加成
+
+> Bonus vs light
+zh 对轻型加成
+
+> Bonus vs flyers
+zh 对飞行单位加成
+
+> Bonus damage
+zh 额外伤害
+
+> Special attacks and abilities
+zh 特殊攻击与能力
+
+> air
+zh 空中
+
+> buildings
+zh 建筑
+
+> %d damage a screw · every %.1f s · %.1f a second
+zh 每颗螺钉 %d 伤害 · 每 %.1f 秒 · 每秒 %.1f
+
+> Big screws at ground and air alike. SMALL gear: quick light screws; BIG gear: slow heavy ones, better against armour.
+zh 向地面和空中发射大螺钉。小齿轮：轻型螺钉，射速快；大齿轮：重型螺钉，射速慢，对护甲更有效。
+
+> %.1f tiles
+zh %.1f 格
+
+> It can hit flyers.
+zh 可以攻击飞行单位。
+
+> %d tiles
+zh %d 格
+
+> How far it sees.
+zh 能看多远。
+
+> %s: reload x%.2f
+zh %s：装填 x%.2f
+
+> a Dragoon on foot: reload x%.1f
+zh 下马的龙骑兵：装填 x%.1f
+
+> Prepared Charges: reload x%.1f
+zh 预制药包：装填 x%.1f
+
+> OVERLOADED: reload x%.2f
+zh 过载：装填 x%.2f
+
+> SHIELD FORWARD: reload x%.2f
+zh 盾牌向前：装填 x%.2f
+
+> veterancy +%d%% (%d kills)
+zh 老兵加成 +%d%%（%d 击杀）
+
+> wound %d%%: x%.2f
+zh 发条 %d%%：x%.2f
+
+> OVERLOADED x%.1f
+zh 过载 x%.1f
+
+> OVERCHARGED x%.2f
+zh 超充 x%.2f
+
+> %s damage a hit
+zh 每击 %s 伤害
+
+> trained: %s
+zh 已训练：%s
+
+> Now: %s.
+zh 当前：%s。
+
+> Hits: %s.
+zh 攻击目标：%s。
+
+> ROOTED
+zh 已扎根
+
+> When it fights: %s damage a hit, every %.1f s (%.1f a second), %.1f tiles.
+zh 战斗时：每击 %s 伤害，每 %.1f 秒一次（每秒 %.1f），射程 %.1f 格。
+
+> Aim %.2f s + blow %.2f s + reload %.2f s: %.2f attacks a second.
+zh 瞄准 %.2f 秒 + 出击 %.2f 秒 + 装填 %.2f 秒：每秒 %.2f 次攻击。
+
+> One attack every %.1f s
+zh 每 %.1f 秒攻击一次
+
+> trained: %.1f s
+zh 已训练：%.1f 秒
+
+> DPS %s
+zh DPS %s
+
+> %.1f damage a second
+zh 每秒 %.1f 伤害
+
+> Damage a hit / time between attacks, on one target with no armour (armour takes its value off every hit).
+zh 每击伤害 / 攻击间隔，针对一个无护甲目标（护甲会从每一击中扣除其数值）。
+
+> Every enemy in its blow takes this.
+zh 攻击范围内的每个敌人都会受到此伤害。
+
+> Nothing closer than %.1f tiles.
+zh %.1f 格以内无法攻击。
+
+> Gunner's Quadrant: +%.1f tiles.
+zh 炮手象限仪：+%.1f 格。
+
+> Melee: it must close in.
+zh 近战：必须近身。
+
+> %.1f tiles (%d px)
+zh %.1f 格（%d 像素）
+
+> Canister only: round shot cannot hit flyers.
+zh 仅限霰弹：实心弹无法击中飞行单位。
+
+> No weapon.
+zh 没有武器。
+
+> No weapon: he heals.
+zh 没有武器：他负责治疗。
+
+> Trained: %d.
+zh 已训练：%d。
+
+> %d px a second (a tile is %d px).
+zh 每秒 %d 像素（一格为 %d 像素）。
+
+> SHIELD FORWARD: x%.1f.
+zh 盾牌向前：x%.1f。
+
+> Rooted: it cannot move.
+zh 已扎根：无法移动。
+
+> Uprooted: %.1f tiles a second.
+zh 已拔根：每秒 %.1f 格。
+
+> %.1f tiles a second
+zh 每秒 %.1f 格
+
+> Rooted, it gives %d supply.
+zh 扎根时提供 %d 补给。
+
+> She gives %d supply.
+zh 她提供 %d 补给。
+
+> %d hatch from one egg: the numbers are for each one.
+zh 一枚卵孵出 %d 只：数值为每只的数值。
+
+> Takes %d supply
+zh 占用 %d 补给
+
+> Every hit loses this much damage (a hit always does at least 1).
+zh 每一击减少这么多伤害（每击至少造成 1 点）。
+
+> Rooted: +%d armour, then a quarter less damage.
+zh 已扎根：+%d 护甲，再减少四分之一伤害。
+
+> Armour %s
+zh 护甲 %s
+
+> Armour refit +%d
+zh 护甲改装 +%d
+
+> rooted +%d, and it takes %d%% of each hit
+zh 扎根 +%d，每击承受 %d%%
+
+> SHIELD FORWARD +%d, half from shots in front
+zh 盾牌向前 +%d，正面射击伤害减半
+
+> acid -2
+zh 酸蚀 -2
+
+> x%s damage against armoured units
+zh 对重甲单位伤害 x%s
+
+> x%s damage against buildings
+zh 对建筑伤害 x%s
+
+> x%s light
+zh 对轻型 x%s
+
+> x%s damage against light units
+zh 对轻型单位伤害 x%s
+
+> x%s damage against flyers
+zh 对飞行单位伤害 x%s
+
+> x%s against %s
+zh x%s 对%s
+
+> A musket ball at one enemy, ground or air.
+zh 向一个地面或空中敌人发射一颗火枪弹。
+
+> He gets off his horse to fire, and back on to move.
+zh 他下马开火，再上马移动。
+
+> The sabre.
+zh 马刀。
+
+> Round shot: the ball goes on through the line behind where it lands, with a little splash.
+zh 实心弹：炮弹落地后继续穿过后方的队列，并有少量溅射。
+
+> A shell lobbed high over men and walls: it bursts where it lands, friends too.
+zh 榴弹高高抛过士兵和城墙：在落点爆炸，友军也会受伤。
+
+> A big spit blob that splashes a whole area.
+zh 一大团喷吐物，溅射整片区域。
+
+> Scalding steam: everything in front of it.
+zh 滚烫蒸汽：前方的一切。
+
+> Each blow cuts EVERY enemy on the ground in the arc in front of it.
+zh 每一击都会砍中前方弧形内的每个地面敌人。
+
+> A giant screw bolt in a straight line.
+zh 一支巨型螺栓直线射出。
+
+> A weighted chain net at one enemy unit.
+zh 向一个敌方单位抛出带配重的锁链网。
+
+> Up close (and when his powder runs dry): %s damage every %.1f s; x2 against cannons, x1.5 against Cuirassiers. Not at flyers.
+zh 近身时（以及火药用尽时）：造成 %s 伤害，每 %.1f 秒一次；对火炮 x2，对胸甲骑兵 x1.5。不能攻击飞行单位。
+
+> Carries %d shots (%d with the Shot Pouch); refills near a Mill, Barracks, Town Hall or Powder Wagon.
+zh 携带 %d 发弹药（有弹药袋时 %d 发）；在磨坊、兵营、市政厅或火药车附近补充。
+
+> One loaded shot: %d damage at %.1f tiles, ground units only. He reloads on foot (%d s).
+zh 一发已装填的弹药：造成 %d 伤害，射程 %.1f 格，仅限地面单位。他下马装填（%d 秒）。
+
+> After about %d s at the gallop his next blow hits x%d and throws the enemy back.
+zh 疾驰约 %d 秒后，他的下一击伤害 x%d 并把敌人击退。
+
+> (Needs the Cavalry Charge at the Armoury.)
+zh （需要在军械库研究骑兵冲锋。）
+
+> He strikes in passing, on the move.
+zh 他在移动中顺势出击。
+
+> Close range: %d damage to everything in a cone up to %.1f tiles, every %.1f s; x%s against light units; also hits flyers.
+zh 近距离：造成 %d 伤害，作用于锥形范围内的一切，最远 %.1f 格，每 %.1f 秒一次；对轻型单位 x%s；也能攻击飞行单位。
+
+> It fires only set up (%.1f s); limbered, the horse tows it.
+zh 只有架设后才能开火（%.1f 秒）；挂车时由马牵引。
+
+> Bursts over %.1f tiles round where it lands; friends are hurt too.
+zh 在落点周围 %.1f 格内爆炸；友军也会受伤。
+
+> It fires only deployed (%.1f s).
+zh 只有展开后才能开火（%.1f 秒）。
+
+> Its acid burns and strips 2 armour for %d s.
+zh 它的酸液灼烧目标，%d 秒内削减 2 点护甲。
+
+> Every blow throws the enemy back.
+zh 每一击都会击退敌人。
+
+> She fires only rooted; walking she cannot attack.
+zh 她只在扎根时开火；行走时无法攻击。
+
+> Spell: a cloud that heals the Brood (%d spoils, every %d s).
+zh 法术：一片治疗巢群的云雾（%d 腐肉，每 %d 秒）。
+
+> Every spit uses %d gas; out of gas it deflates and cannot attack.
+zh 每次喷吐消耗 %d 气体；气体耗尽后它会瘪下去，无法攻击。
+
+> It bursts as an acid bomb (up to %d damage and a cloud), and is used up.
+zh 它会化作酸液炸弹爆开（最多 %d 伤害并留下一片云雾），随后消耗掉。
+
+> Flying it hits only flyers; LANDED it bites ground units (and anything can hit it).
+zh 飞行时只攻击飞行单位；降落后撕咬地面单位（任何单位都能攻击它）。
+
+> Spell (%d energy): shots from or into the fog miss half the time.
+zh 法术（%d 能量）：从雾中射出或射入雾中的攻击有一半会落空。
+
+> Spell (%d energy): marks one enemy (a flyer too) for %d s, then drags it to the Toad; heavy units, the Brood Mother and the fathers are only staggered.
+zh 法术（%d 能量）：标记一个敌人（飞行单位也可）%d 秒，然后把它拖到雾蟾身边；重型单位、巢母和父兽只会被拖得踉跄。
+
+> Spell: stuns everything inside for %.1f s, friends too; no damage.
+zh 法术：范围内的一切眩晕 %.1f 秒，友军也会受影响；不造成伤害。
+
+> Its saws spin up while it cuts: from %d%% to %d%% damage over %d s.
+zh 切割时锯片逐渐加速：伤害从 %d%% 升至 %d%%，历时 %d 秒。
+
+> Each blow bites %d enemies round its target too (%d%%).
+zh 每一击还会咬中目标周围的 %d 个敌人（%d%%）。
+
+> Its bolt jumps to %d more enemy at %d%%.
+zh 它的螺栓会再跳向 %d 个敌人，伤害 %d%%。
+
+> A leap of up to %.1f tiles (it cannot shoot in the air).
+zh 最远跃出 %.1f 格（空中无法射击）。
+
+> On buildings it drops its weight: %d damage over a small area.
+zh 对建筑会砸下重物：在小范围内造成 %d 伤害。
+
+> Caught, it cannot move or use abilities for %d s (it can still attack); a flyer comes down to the ground.
+zh 被网住后 %d 秒内无法移动或使用能力（仍可攻击）；飞行单位会坠到地面。
+
+> The bolt goes on through: the next enemies in line take 50% and 30%.
+zh 螺栓会继续贯穿：后方一线的敌人分别受到 50% 和 30% 伤害。
+
+> Each Winder aboard: +%d%% reload and speed.
+zh 每有一名上弦工在车上：装填与速度 +%d%%。
+
+> Hits every enemy on the ground within %.1f tiles in a third of a circle.
+zh 击中 %.1f 格内三分之一圆弧中的每个地面敌人。
+
+> +%d armour, half damage from shots in front, slower.
+zh +%d 护甲，正面射击伤害减半，速度变慢。
+
+> (Needs SHIELD WALL at the Light Works.)
+zh （需要在轻工坊研究盾墙。）
+
+> No weapon: it winds, mends and sweeps wrecks into cogs.
+zh 没有武器：它负责上弦、修复，并把残骸清扫为齿轮。
+
+> Rooted: +%d armour, it takes %d%% of each hit, and it cannot attack.
+zh 已扎根：+%d 护甲，每击承受 %d%%，且无法攻击。
+
+> Its blows weaken to 70% as it runs down.
+zh 随着发条松弛，它的攻击会减弱至 70%。
+
+> Rooted: it cannot attack. UPROOT it to fight.
+zh 已扎根：无法攻击。拔根后才能战斗。
+
+> Walking: she cannot attack. ROOT her to lob spit blobs.
+zh 行走中：她无法攻击。让她扎根才能抛射喷吐团。
+
+> Landing or taking off: it cannot attack.
+zh 降落或起飞中：无法攻击。
+
+> Limbered: UNLIMBER to fire.
+zh 已挂车：卸架后才能开火。
+
+> Packed: DEPLOY to fire.
+zh 已收起：展开后才能开火。
+
+> Packed: DEPLOY to fight.
+zh 已收起：展开后才能战斗。
+
+> POWDER
+zh 火药
+
+> PISTOL
+zh 手枪
+
+> RIDE BY
+zh 掠击
+
+> SHELL
+zh 榴弹
+
+> ACID
+zh 酸液
+
+> KNOCKBACK
+zh 击退
+
+> GAS
+zh 气体
+
+> BURST
+zh 爆裂
+
+> SPINES / BITE
+zh 棘刺 / 撕咬
+
+> SPIN UP
+zh 加速
+
+> CLEAVE
+zh 横扫
+
+> CHAIN
+zh 连锁
+
+> BOMB
+zh 炸弹
+
+> NET
+zh 网
+
+> PIERCE
+zh 贯穿
+
+> CREW
+zh 乘员
+
+> WIND / MEND / SWEEP
+zh 上弦 / 修复 / 清扫
+
+> WIND
+zh 上弦

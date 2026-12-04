@@ -1,0 +1,34 @@
+# Simplified Chinese for tools/i18n/79_brood_linger.txt (see docs/more_languages.md)
+
+> The Brood Mother is up: her swamp lingers %d s. The Rootmaws on it wait (no food) until she roots on it again.
+zh 巢母已起身：她的沼泽残留%d秒。其上的根颚兽会等待（不产食物），直到她再次在此扎根。
+
+> waiting
+zh 等待中
+
+> WAITING: THE MOTHER IS UP
+zh 等待中：巢母已起身
+
+> HER SWAMP LINGERS
+zh 她的沼泽残留中
+
+> A Rootmaw roots again on its own spot.
+zh 一只根颚兽在自己的位置重新扎根。
+
+> The Brood Mother is up: her swamp fades over %d s. The Rootmaws on it drink less and less until she roots on it again.
+zh 巢母已起身：她的沼泽在%d秒内逐渐消退。其上的根颚兽吸取越来越少，直到她再次在此扎根。
+
+> A Mound Turtle is up: its swamp fades over %d s.
+zh 一只丘龟已起身：它的沼泽在%d秒内逐渐消退。
+
+> fading
+zh 消退中
+
+> SWAMP FADING: DRINKS LESS
+zh 沼泽消退：吸取减少
+
+> HER SWAMP FADES
+zh 她的沼泽在消退
+
+> ITS SWAMP FADES
+zh 它的沼泽在消退

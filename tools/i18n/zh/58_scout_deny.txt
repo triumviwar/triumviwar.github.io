@@ -1,0 +1,28 @@
+# Simplified Chinese for tools/i18n/58_scout_deny.txt (see docs/more_languages.md)
+
+> %s sends %s hunters after the %s's scouting %s.
+zh %s派%s名猎手追击%s的侦察%s。
+
+> %s kills the %s's scouting %s at %s: that scout reports nothing more.
+zh %s击杀了%s的侦察%s（%s）：那名侦察再也报告不了什么。
+
+> %s lets the %s's scouting %s go (%s).
+zh %s放走了%s的侦察%s（%s）。
+
+> the chase took too long
+zh 追击时间太长
+
+> away past the leash
+zh 追出了范围
+
+> out of sight
+zh 离开了视野
+
+> its friends are near
+zh 其友军就在附近
+
+> its hunters fell
+zh 猎手阵亡
+
+> it got away
+zh 它逃掉了

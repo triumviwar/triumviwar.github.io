@@ -1,0 +1,199 @@
+# Simplified Chinese for tools/i18n/achievements.txt (see docs/more_languages.md)
+
+> ACHIEVEMENTS
+zh 成就
+
+> ACHIEVEMENT EARNED
+zh 获得成就
+
+> %d of %d earned
+zh 已获得 %d / %d
+
+> %d of %d
+zh %d / %d
+
+> %d OF %d
+zh %d / %d
+
+> EARNED %04d-%02d-%02d
+zh 获得于 %04d-%02d-%02d
+
+> A hidden achievement: it shows itself when you earn it.
+zh 隐藏成就：获得时才会显示。
+
+> The 29 achievements: hard feats in the campaign, against the computer, in the world war and online, with your progress.
+zh 29 项成就：战役、对抗电脑、世界大战和在线对战中的艰难壮举，附带你的进度。
+
+> The Iron Crown
+zh 铁之王冠
+
+> Finish every mission of the campaign on HARD in IRONMAN.
+zh 在铁人模式下以困难难度完成战役的每个任务。
+
+> Every Road Taken
+zh 踏遍每条道路
+
+> See all the campaign's pictures. They hang on different choices, versions and sides.
+zh 看过战役的所有插画。它们取决于不同的选择、版本和阵营。
+
+> Between Two Fires, Twice
+zh 两度身处两火之间
+
+> Win the Siege of Concórdia and the Jungle Front in both their FRESH and GROWN versions.
+zh 在「新生」与「壮大」两个版本中都赢得康科迪亚之围和丛林前线。
+
+> That Is Not How It Went
+zh 事情并非如此
+
+> Win a mirror mission the King says never happened (the Fürth Line as the Machine, the Specimens as the creatures), on HARD.
+zh 在困难难度下赢得一个国王说从未发生过的镜像任务（以机器身份打菲尔特防线，以生物身份打标本）。
+
+> Not One Left Behind
+zh 一个不落
+
+> In the Thirteenth Hour, bring every townsman out of Nuremberg and Jakob's drawings with them, on HARD.
+zh 在「第十三时」中，以困难难度将每位市民撤出纽伦堡，并带上雅各布的图纸。
+
+> Thirty Seconds at the Quay
+zh 码头上的三十秒
+
+> In Paris, take Varenne before he reaches the boat, without burning Notre-Dame, on HARD.
+zh 在巴黎，于瓦雷讷登船前将其抓获，且不烧毁巴黎圣母院，困难难度。
+
+> No Stone Thrown
+zh 不扔一块石头
+
+> In the City of Gears, hold the night without striking a single townsman and with the valley's temper never past half.
+zh 在「齿轮之城」中守住黑夜，不伤及任何一位市民，且山谷的怒气始终不超过一半。
+
+> Walk Softly
+zh 轻手轻脚
+
+> In the Specimens, cage every young creature and take the eggs without waking the nest once.
+zh 在「标本」中，将每只幼年生物关入笼中并取走卵，全程一次都不惊醒巢穴。
+
+> Rome Holds
+zh 罗马屹立
+
+> Win the last mission by HOLDING ROME on HARD.
+zh 以困难难度通过「守住罗马」赢得最后一个任务。
+
+> Nine Thrones
+zh 九王座
+
+> Beat the HARD OPTIMAL computer with every faction against every faction: all nine matchups.
+zh 用每个阵营对阵每个阵营，击败困难难度的最优电脑：全部九种对阵。
+
+> Two Against One
+zh 以一敌二
+
+> Win a 1 v 2 against two HARD computers.
+zh 在 1 v 2 中战胜两个困难电脑。
+
+> Not a Stone Lost
+zh 寸土未失
+
+> Beat the HARD computer without losing a single building.
+zh 在不损失任何建筑的情况下击败困难电脑。
+
+> Kill the Queen
+zh 斩杀巢后
+
+> Beat a HARD Brood computer by killing its Brood Mother before 9:00.
+zh 在 9:00 前击杀巢母，击败困难难度的巢群电脑。
+
+> Surrender Accepted
+zh 接受投降
+
+> Make a HARD computer say gg and leave before 10:00.
+zh 让困难电脑在 10:00 前说出 gg 并离开。
+
+> Greed Is Good
+zh 贪婪是好事
+
+> Beat the HARD computer with four halls up before your first army unit is trained.
+zh 在训练出第一个军队单位前建起四座主基地，并击败困难电脑。
+
+> Canister!
+zh 霰弹！
+
+> Kill 40 enemies with canister shot in one match.
+zh 在一场对局中用霰弹击杀 40 名敌人。
+
+> The Gun Line
+zh 炮兵阵线
+
+> Set your guns before contact in ten separate fights in one match.
+zh 在一场对局中，有十场独立战斗在接敌前架好火炮。
+
+> Play Them Home
+zh 奏乐凯旋
+
+> Win with a full band (Drummer, Fifer, Piper) that never lost a man, playing a solo in the last fight.
+zh 以一支从未损失一人的完整军乐队（鼓手、横笛手、风笛手）获胜，并在最后一战中演奏独奏。
+
+> The Hydra
+zh 九头蛇
+
+> Link a three-headed Brass Serpent and kill 30 enemies with it in one match.
+zh 连接一条三头黄铜巨蛇，并在一场对局中用它击杀 30 名敌人。
+
+> Never Run Down
+zh 永不停摆
+
+> Win as the Clockwork without a single unit running out of wind.
+zh 以发条获胜，且没有任何单位耗尽发条。
+
+> The Old Man of the Forest
+zh 森林老者
+
+> As the Brood, have your Tyrant Sire kill 50 enemies in one match and live.
+zh 以巢群一方，让你的暴君父兽在一场对局中击杀 50 名敌人并存活。
+
+> Nothing Wasted
+zh 物尽其用
+
+> As the Clockwork, sweep 3,000 cogs of wrecks with Great Winders in one match.
+zh 以发条一方，在一场对局中用巨型上弦机回收价值 3,000 齿轮的残骸。
+
+> Dry Powder
+zh 火药常干
+
+> As the Crown, win without a single musket man ever standing empty of powder.
+zh 以王冠一方获胜，且没有任何一名火枪兵出现过火药耗尽。
+
+> The World Is Ours
+zh 世界属于我们
+
+> Win a three-side World War on HARD by taking both enemy capitals, once with each faction.
+zh 以困难难度赢得一场三方世界大战，攻占两个敌方首都，每个阵营各一次。
+
+> Not One Capital
+zh 一座首都也不丢
+
+> Win a three-side World War on HARD without ever losing a region you started with.
+zh 以困难难度赢得一场三方世界大战，且从未失去任何一个初始地区。
+
+> From the Losers' Bracket
+zh 从败者组杀出
+
+> Win a double-elimination tournament of 8 or more human players after losing a match on the way.
+zh 在一场 8 名或更多真人玩家参加的双败淘汰锦标赛中，途中输掉一场对局后夺冠。
+
+> Three Banners
+zh 三面旗帜
+
+> Win online against human players with all three factions, five wins each.
+zh 用全部三个阵营在线战胜真人玩家，每个阵营五胜。
+
+> The Last Stroke
+zh 最后一击
+
+> In the Thirteenth Hour, still be holding the west gate with Hollweg alive when the countdown reaches its very last second.
+zh 在「第十三时」中，倒计时走到最后一秒时，仍守住西门且霍尔韦格存活。
+
+> The King's Pipe
+zh 国王的烟斗
+
+> Hear every one of the King's corrections: win every mission's mistaken version, the side the King says it did not go that way.
+zh 听完国王的每一次纠正：赢得每个任务的错误版本，即国王说事情并非如此的那一方。

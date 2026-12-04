@@ -1,0 +1,70 @@
+# Simplified Chinese for tools/i18n/26_brood_replace.txt (see docs/more_languages.md)
+
+> A swarm of reptiles with no buildings. The Brood Mother lays every egg and is the Brood's life: kill her and it is out. Grubs carry food from Rootmaws to her (the farther, the richer) and turn into rooting creatures: Rootmaws, Mound Turtles for supply and the Sires that father her warriors. Rooted creatures are its buildings; uprooted they walk. Spoils come from the fallen and from offerings. Supply cap 200.
+zh 一群没有建筑的爬行兽。巢母产下所有的卵，是巢群的命脉：杀死她，巢群即出局。幼虫从根颚兽那里为她运来食物（越远收益越高），还能变成会扎根的生物：根颚兽、提供补给的丘龟，以及为她的战士授精的父兽。扎根的生物就是它的建筑；拔根后即可行走。腐肉来自阵亡者和献祭。补给上限 200。
+
+> Carries food from Rootmaws (and food piles) to the Brood Mother: the farther the trip, the more it pays. BUILD (B): it turns into a Rootmaw, a Mound Turtle or a Sire where you pick (the grub is used up). HARVEST: it wraps bodies and carries them to her as spoils.
+zh 把食物从根颚兽（及食物堆）运给巢母：路程越远，报酬越高。建造（B）：在你选定的地点变为根颚兽、丘龟或父兽（消耗该幼虫）。收割：包裹尸体并作为腐肉运给巢母。
+
+> Carries food from Rootmaws and food piles to the Brood Mother (longer trips pay more). BUILD turns it into a Rootmaw, a Mound Turtle or a Sire.
+zh 把食物从根颚兽和食物堆运给巢母（路程越远报酬越高）。建造可将其变为根颚兽、丘龟或父兽。
+
+> The heart of the Brood: if she dies, you lose. Only she lays eggs, walking or rooted: every unit hatches from them. Grubs bring her the food. ROOT her for armour and less damage, swamp around her and faster healing; rooted she cannot attack. GROW her (rooted) for more eggs and faster laying; Sires near her and Mound Turtles on new ground make her lay faster too.
+zh 巢群的核心：她一死，你就输了。只有她能产卵，行走或扎根时皆可：所有单位都从卵中孵化。幼虫为她运来食物。让她扎根可获得护甲和减伤，周围生出沼泽并加快恢复；扎根时无法攻击。让她（扎根时）成长可获得更多卵、更快产卵；她身边的父兽以及在新地盘上扎根的丘龟也能加快她的产卵。
+
+> Not in the Brood yet.
+zh 巢群尚无此项。
+
+> It grows into a %s (MATURE: the Brood Mother at stage %d).
+zh 它会长成%s（成熟：巢母处于阶段 %d）。
+
+> It has the old Brood in it (before v0.18.0), which is no longer in the game.
+zh 其中含有旧版巢群（v0.18.0 之前），该版本已不在游戏中。
+
+> Your saved match can't be continued.
+zh 你保存的对局无法继续。
+
+> Tap where new workers go to work
+zh 点击设置新工人的工作地点
+
+> Then pick where new workers go to work.
+zh 然后选择新工人的工作地点。
+
+> Destroy every enemy building to win (the Brood has none: kill its Brood Mother).
+zh 摧毁所有敌方建筑即可获胜（巢群没有建筑：杀死它的巢母）。
+
+> Each faction builds its own economy. Every Town Hall or Clocktower allows only so many economy structures nearby, and every faction's land runs out in time, so expanding to a new hall spot (for the Brood, new ground for its Rootmaws) is how you grow, and the expansions are what you fight over.
+zh 每个阵营各自建设经济。每座市政厅或钟楼附近只允许建造一定数量的经济建筑，而每个阵营的土地终会耗尽，因此扩张到新的主基地位置（巢群则是为根颚兽寻找新地块）才是发展之道，分基地也正是双方争夺的焦点。
+
+> Efficiency: over each of your economy buildings a small bar shows how well it's working right now, as a %: its workers against its full crew, times what's left of its base's reserve (soil, saltpetre or ore: 100% fresh, down to what spent land still pays). Green is 80% or more, then yellow, then red. Select the building to see the breakdown.
+zh 效率：你的每座经济建筑上方都有一条小条，以 % 显示它当前的运转情况：工人数相对满员的比例，乘以所在基地储量（地力、硝石或矿石：新鲜时为 100%，降至耗尽土地仍能产出的水平）的剩余比例。80% 及以上为绿色，其次黄色，然后红色。选中建筑可查看明细。
+
+> Bodies: the fallen lie where they fell with the health they had in life (a rider's with his horse's) and rot away, slowly at first and twice as fast with every minute they lie: a Raptor about 1:20, a Musketeer 2 minutes, a Brute 3:30. ATTACK GROUND (Ctrl+A, then a spot, or hold and drag a line to share it out) sets every unit that can attack on them until another order: guns and mortars blast them, shooters shoot along the line, melee units and workers walk up and strike them (workers slowly). A body brought to 0 is torn up: the Brood can't harvest it and a Missionary can't raise it (your own too). Ordinary fire at enemies leaves the bodies alone.
+zh 尸体：阵亡者倒在原地，保留生前的生命值（骑手的尸体带着他的马的生命值），并逐渐腐烂，起初很慢，每多躺一分钟腐烂速度翻倍：迅猛兽约 1:20，火枪手 2 分钟，蛮兽 3:30。攻击地面（Ctrl+A 再点一处，或按住拖出一条线来分配）会让每个能攻击的单位持续攻击尸体，直到下达其他命令：火炮和臼炮轰击，射手沿线射击，近战单位和工人走上前去砍打（工人较慢）。被打到 0 的尸体会被撕碎：巢群无法收割，传教士也无法复活（你自己的也一样）。对敌人的普通射击不会波及尸体。
+
+> Ghost sites: a placed building is a see-through ghost until it starts (Labourers begin, the crate lands). Anyone walks through it, it can't be attacked, and the enemy can't see it. When it starts, your units on it step aside; enemy units standing there block it, and after about 5 s it fails with all of its cost back ("Can't build there: the spot is blocked."). A Clockwork ghost whose Winder is no longer coming (sent elsewhere, stopped, killed, or it can't get there) goes too, all of its cost back; a Clockwork crate dropped on the way keeps its site.
+zh 虚影工地：放置的建筑在开工前是半透明的虚影（劳工开始施工、或箱子落地）。任何人都能穿过它，它无法被攻击，敌人也看不见。开工时，站在上面的你方单位会让开；站在那里的敌方单位会阻挡施工，约 5 秒后施工失败并全额退还费用（“无法在此建造：位置被阻挡。”）。若发条的虚影所等待的上弦工不再前来（被派往别处、停下、被杀或无法到达），虚影也会消失并全额退款；途中掉落的发条箱子会保留其工地。
+
+> Skirmish: up to four players. Each computer player has a PLAN (Balanced, Rush, Economy, Timing attack, Air rush or Extreme rush for the Brood, or Random). Give players the same TEAM number to make them allies. BRUTAL AI never stops, micro-manages every fight and cheats (+50% income).
+zh 遭遇战：最多四名玩家。每个电脑玩家都有一个计划（均衡、速攻、经济、时机进攻，巢群还有空中速攻或极限速攻，或随机）。给玩家设置相同的队伍编号即可结盟。残暴电脑从不停歇，微操每场战斗，并且作弊（+50% 收入）。
+
+> The Brood has no buildings, only creatures. The Brood Mother is its heart: kill her and that side is out. Only she lays eggs, walking or rooted: pick a creature on her card. ROOT her for armour, less damage, healing and swamp round her; rooted she cannot attack, so get her up (UPROOT) to fight off a raid. GROW her, rooted, for more eggs and faster laying (stage 2, then stage 3).
+zh 巢群没有建筑，只有生物。巢母是它的核心：杀死她，该方即出局。只有她能产卵，行走或扎根时皆可：在她的卡片上选择生物。让她扎根可获得护甲、减伤、恢复，周围生出沼泽；扎根时无法攻击，所以遇到袭扰要让她起身（拔根）迎战。让扎根的她成长，可获得更多卵、更快产卵（阶段 2，然后阶段 3）。
+
+> Rooted creatures are the Brood's buildings: armour, a footprint on the ground like a building's, a rally point, and they do not attack; UPROOT gets one up to walk (and fight). A grub's BUILD (B) turns it into one of them where you pick, like placing a building: it walks there, pays and morphs in its cocoon.
+zh 扎根的生物就是巢群的建筑：有护甲，在地上像建筑一样占地，有集结点，且不会攻击；拔根可让它起身行走（和战斗）。幼虫的建造（B）可在你选定的地点把它变成其中之一，就像放置建筑：它走过去，付费后在茧中变态。
+
+> Food: grubs carry food to the Mother from the Rootmaws, swamp lizards that root on fresh ground on your swamp and drink it (3,000 food in a circle 8 tiles round each; two circles may not overlap; her swamp holds 3 Rootmaws, each rooted Mound Turtle's 2, and gold marks show the best spots). The farther a Rootmaw is from her, the richer its food (up to two and a half times at 24 tiles or more): each trip pays more, it drinks its ground faster and it takes more grubs, so a far Rootmaw pays out its 3,000 sooner (and is harder to guard). UPROOT spills its food as a pile the grubs still collect; HAUL carries it, slowly, to new ground.
+zh 食物：幼虫从根颚兽那里为巢母运来食物，根颚兽是一种在你沼泽的新地块上扎根并吸食土地的沼泽蜥蜴（每只周围 8 格圆圈内有 3,000 食物；两个圆圈不能重叠；她的沼泽容纳 3 只根颚兽，每只扎根丘龟的沼泽容纳 2 只，金色标记指示最佳位置）。根颚兽离她越远，食物越丰富（24 格及以上最多两倍半）：每趟收益更高，吸食土地更快，需要的幼虫也更多，因此远处的根颚兽更快产出它的 3,000 食物（也更难守护）。拔根会把食物洒成一堆，幼虫仍可收集；拖运则会带着食物慢慢走向新地块。
+
+> Supply and swamp: the Mother gives 16 supply and each ROOTED Mound Turtle 12 more, up to 200. A rooted turtle spreads swamp round it (a Rootmaw may root on any of your swamp, even far from home) and closes a ramp like a wall; rooted 15 tiles or more from her it makes her lay faster. Swamp heals and speeds the Brood.
+zh 补给与沼泽：巢母提供 16 补给，每只已扎根的丘龟再提供 12，上限 200。扎根的丘龟会在周围扩展沼泽（根颚兽可以在你任何沼泽上扎根，哪怕远离家园），并像城墙一样堵住坡道；在距她 15 格以上处扎根可让她产卵更快。沼泽能治疗巢群并为其加速。
+
+> The Sires: a grub becomes a Sire, the father of a line of warriors: the Tyrant Sire (Raptors, then Brutes at her stage 3), the Venom Sire (Spitters, then Mist Toads at stage 3) and the Storm Sire, a flyer, from her stage 2 (Hatchlings, little flyers that bite only flyers). Rooted beside her, each fertilises the eggs of his line in his nest; an egg he never reaches hatches as a grub. One of each at a time. From her stage 2 a young warrior MATURES into a Challenger (a Raptor into a Tyrant Challenger, a Spitter into a Venom Challenger); from her stage 3 a Hatchling into a Storm Challenger, a flyer that swoops on the ground too.
+zh 父兽：幼虫可变成父兽，即一系战士之父：暴君父兽（迅猛兽，她到阶段 3 后还有蛮兽）、毒液父兽（喷吐兽，阶段 3 后还有雾蟾），以及从她的阶段 2 起可用的飞行单位风暴父兽（幼翼龙，只撕咬飞行单位的小型飞行兽）。在她身旁扎根后，每只父兽都在自己巢中让自己一系的卵受精；父兽始终够不到的卵会孵化为幼虫。每种同一时间只能有一只。从她的阶段 2 起，年轻战士可成熟为挑战兽（迅猛兽变为暴君挑战兽，喷吐兽变为毒液挑战兽）；从阶段 3 起，幼翼龙可成熟为风暴挑战兽，一种也会俯冲攻击地面的飞行单位。
+
+> Spoils: grubs on HARVEST wrap the fallen, friend or foe, and carry them to the Mother (2 spoils for each point of a body's supply, plus 1 for each kill it made, up to 50); SACRIFICE (C) sends the selected creatures (not grubs) to her to be devoured: spoils, and one egg at once if her clutch has room. Spoils pay for her stage 3, the Storm Sire and the big creatures.
+zh 腐肉：处于收割状态的幼虫会包裹阵亡者（无论敌我）并运给巢母（尸体每点补给 2 腐肉，加上其每次击杀 1 点，最多 50）；献祭（C）会把选中的生物（幼虫除外）送去让她吞食：获得腐肉，若卵窝有空位还会立即产下一枚卵。腐肉用于支付她的阶段 3、风暴父兽和大型生物。
+
+> The Mist Toad is a slow, fragile caster whose energy (faster on swamp) pays for FOG (F: a fog bank for 12 s; shots fired from or into it miss half the time, and units inside see 2 tiles) and TONGUE (T: marks one enemy for 3 s, they see the crosshair, then drags it to the Toad's feet, a flyer too; heavy engines like the Steam Walker, the Brood Mother and the Sires are only staggered). Hatchlings, two or three to an egg, are a fast flock that bites only flyers; a Storm Challenger swoops on flyers and the ground alike. Supply cap 200.
+zh 雾蟾是一种缓慢而脆弱的施法者，其能量（在沼泽上恢复更快）用于施放雾墙（F：一片持续 12 秒的雾；从雾中射出或射入雾中的攻击有一半落空，雾中单位视野只有 2 格）和长舌（T：标记一个敌人 3 秒，对方能看到准星，然后把它拖到雾蟾脚下，飞行单位也可；蒸汽行者、巢母和父兽这类重型单位只会被拖得踉跄）。幼翼龙一枚卵孵出两三只，是只撕咬飞行单位的快速兽群；风暴挑战兽对飞行单位和地面都能俯冲攻击。补给上限 200。

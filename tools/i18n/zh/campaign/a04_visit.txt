@@ -1,0 +1,421 @@
+# Simplified Chinese for tools/i18n/campaign/a04_visit.txt (see docs/more_languages.md)
+
+> Fürth, autumn 2769. The Roman College sends Father Ferrer to inspect the guild's works before the Church decides what to do about Nuremberg. He finds more than he was told.
+zh 菲尔特，2769年秋。罗马学院派费雷尔神父视察行会的工坊，以便教会决定如何处置纽伦堡之事。他发现的远比别人告诉他的多。
+
+> Father Ferrer's Visit
+zh 费雷尔神父的视察
+
+> The Roman College's inspector, his lay brothers and a Franconian escort, with Meister Hollweg's guild.
+zh 罗马学院的视察员、他的平信徒修士和一支弗兰肯护卫，与霍尔韦格大师的行会同行。
+
+> Nuremberg's masters, across the water meadows. Its gear ground has crept closer.
+zh 纽伦堡的主宰者，位于水草地对岸。它的齿轮地面已经蔓延得更近了。
+
+> Inspect the guild's six workshops: {inspected} of 6. Bring Father Ferrer into each and keep him there a few seconds.
+zh 视察行会的六座工坊：{inspected} / 6。带费雷尔神父进入每一座工坊，并让他停留几秒。
+
+> The works shut at dusk: {clock:dusk}.
+zh 工坊在黄昏关门：{clock:dusk}。
+
+> Jakob wants a word with the Father, away from his master.
+zh 雅各布想避开他的师父，和神父说句话。
+
+> Read Jakob's old log in Hollweg's barn.
+zh 在霍尔韦格的谷仓里阅读雅各布的旧日志。
+
+> Father Ferrer must live.
+zh 费雷尔神父必须活下来。
+
+> Follow the night Winder. Keep it within 8 tiles, and never closer than 3, or it turns back.
+zh 跟踪夜间的上弦工。保持在8格之内，但不要近于3格，否则它会折返。
+
+> Dawn in {clock:dawn}.
+zh {clock:dawn} 后天亮。
+
+> Watch from the bank: bring the Father near the river where the Winder stopped.
+zh 在河岸观察：带神父到上弦工停下的河边附近。
+
+> Stop the broken automata before they reach the machine's ground across the meadows. Lost to the machine: {lost_to_machine}.
+zh 在失控的自动机抵达水草地对岸机器的地盘之前拦住它们。落入机器之手：{lost_to_machine}。
+
+> Kill Father Ferrer, or bring 6 of the guild's broken automata to your ground: {lost_to_machine} of 6. They wake at night.
+zh 杀死费雷尔神父，或将行会的6台失控自动机带到你的地盘：{lost_to_machine} / 6。它们会在夜里苏醒。
+
+> Brother Anselm
+zh 安塞姆修士
+
+> In the autumn of 2769 the Roman College asked me for leave to inspect the guild at Fürth.
+zh 2769年秋，罗马学院请求我准许他们视察菲尔特的行会。
+
+> I sent Father Ferrer. He had warned Hollweg once. I wanted him to see whether he had been wrong.
+zh 我派了费雷尔神父去。他曾警告过霍尔韦格一次。我想让他亲眼看看，自己当初是否错了。
+
+> Fürth had grown. Eighteen months of work, and the barn was a town of gears.
+zh 菲尔特已经扩张了。十八个月的劳作，那座谷仓已变成一座齿轮之城。
+
+> Hollweg met me at the gate. He was proud of it. He had a right to be, I thought then.
+zh 霍尔韦格在门口迎接我。他为此自豪。我当时想，他也有权自豪。
+
+> The machine had no voice. It waited across the meadows, and its ground crept west.
+zh 机器没有声音。它在水草地对岸等待，它的地盘向西蔓延。
+
+> Six workshops, Meister. I will see every one.
+zh 六座工坊，大师。我每一座都要看。
+
+> See what you like, Father. There is nothing here to hide.
+zh 您想看什么就看什么，神父。这里没有什么要隐瞒的。
+
+> Walk the Father into each workshop and keep him there a moment. The guild shuts its doors at dusk.
+zh 带神父走进每一座工坊，让他停留片刻。行会在黄昏关门。
+
+> The colonel could spare me only five men. He has not forgotten the Rednitz.
+zh 上校只能分给我五个人。他还没忘记雷德尼茨河的事。
+
+> That is our Pendulum, from the Heavy Works. One swing clears a street.
+zh 那是我们的钟摆，出自重工坊。一摆就能扫清一条街。
+
+> The Light Works. Clean benches, good men. Nothing here.
+zh 轻工坊。干净的工作台，可靠的人手。这里没有问题。
+
+> A cog press. Every tooth stamped with the guild's mark. Nothing here.
+zh 一台齿轮压机。每个齿上都盖着行会的印记。这里没有问题。
+
+> The Mainspring. Wound tight, and the stop-work on it. Nothing here.
+zh 主发条。上得很紧，装着止动器。这里没有问题。
+
+> The Heavy Works. Big machines, built slowly. Nothing here.
+zh 重工坊。大型机器，慢工细作。这里没有问题。
+
+> That Winder is winding another Winder. Who told it to?
+zh 那个上弦工在给另一个上弦工上弦。是谁让它这么做的？
+
+> They help each other. It saves the journeymen's backs.
+zh 它们互相帮忙。省得学徒们腰酸背痛。
+
+> I will write that down, Meister.
+zh 我会把这记下来，大师。
+
+> Pamphlets in the journeymen's lockers. The Free Assembly's.
+zh 学徒的柜子里有传单。自由议会的。
+
+> Young men read. I cannot stop them reading.
+zh 年轻人总要读书。我拦不住他们。
+
+> I know this type. Father Tomasz sent a page of it from Lyon. The same broken letter E.
+zh 我认得这种字模。托马什神父从里昂寄过一页来。同样残缺的字母 E。
+
+> Good paper, a good press. Someone pays for this.
+zh 好纸，好印刷机。有人在为此出钱。
+
+> Meister, the presses need you. The big one is off its beat.
+zh 大师，压机那边需要您。最大的那台走乱了节拍。
+
+> Father. A word, please. Not in front of the Meister.
+zh 神父，借一步说话。别当着大师的面。
+
+> I found these in a bin behind the Escapement. Stop-works. Twelve of them.
+zh 我在擒纵器后面的废料箱里找到了这些。止动器，十二个。
+
+> Taken out clean. Not broken. Taken out.
+zh 拆得干干净净。不是坏了，是被拆下来的。
+
+> Nobody here took them out, Father. I asked every man.
+zh 这里没有人拆过它们，神父。我挨个问过了。
+
+> Jakob kept a log in Nuremberg. Hollweg keeps it now. I want to read it.
+zh 雅各布在纽伦堡记过一本日志。如今在霍尔韦格手里。我要读一读。
+
+> Two years old. Winders winding each other. Machines at work with no one at the bench.
+zh 两年前的记录。上弦工互相上弦。工作台前无人，机器却在运转。
+
+> The same signs, Meister. Written down before Nuremberg fell.
+zh 同样的征兆，大师。早在纽伦堡陷落之前就记下了。
+
+> That was the Perpetual. These have stop-works.
+zh 那是永动机。这些装了止动器。
+
+> We shut at dusk, Father. You have a little time left.
+zh 我们黄昏关门，神父。您的时间不多了。
+
+> The guild shut its doors. Father Ferrer's report stayed unwritten.
+zh 行会关上了大门。费雷尔神父的报告没能写成。
+
+> That is all of it, Father. Sleep well. The works rest at night.
+zh 全都看过了，神父。睡个好觉。工坊夜里歇工。
+
+> Then I will say Matins and not go to bed. Brothers, stay up with me.
+zh 那我就念晨祷，不睡了。修士们，陪我守夜。
+
+> Father, a Winder. Alone, out of the yard. Nobody sent it.
+zh 神父，有个上弦工。独自出了院子。没人派它。
+
+> Follow it. Quietly.
+zh 跟上去。悄悄地。
+
+> Keep it within eight tiles. Closer than three and it will see us.
+zh 保持在八格之内。近于三格它就会发现我们。
+
+> The Winder stops. Its head turns. Back off, and wait.
+zh 上弦工停下了。它转过头来。后退，等着。
+
+> The Winder sets out again.
+zh 上弦工又动身了。
+
+> We have lost sight of it, Father. It went that way.
+zh 我们跟丢了，神父。它往那边去了。
+
+> It stopped by the river, below the chapel. There are others there.
+zh 它停在河边，小教堂下方。那里还有别的。
+
+> On the bank the guild's automata stand in a ring on gear ground nobody laid. They are meshing.
+zh 河岸上，行会的自动机围成一圈，站在一片无人铺设的齿轮地面上。它们正在啮合。
+
+> They are building, Brother. And there is nobody at the bench.
+zh 它们在建造，修士。而工作台前空无一人。
+
+> The Perpetual's pattern, wheel for wheel. The stop-work was bolted on after, and they have taken it off.
+zh 永动机的图样，一轮不差。止动器是后来才装上的，它们已经把它拆了。
+
+> Then the flaw is in the drawings, Father.
+zh 那么缺陷出在图纸上，神父。
+
+> Red brass in every one. Parts salvaged from the line, fitted to save time.
+zh 每一台里都有红铜。从战线上回收的零件，为了省时间装了进去。
+
+> Then the flaw is in the machine, Father, whatever the drawings say.
+zh 那么缺陷出在机器本身，神父，不管图纸上怎么写。
+
+> Dawn came. Whatever the Winder went to do, it was done, and nobody saw it.
+zh 天亮了。不论那个上弦工去做了什么，都已经做完了，没有人看见。
+
+> They turn red, one by one, off the beat. Then they walk for the meadows.
+zh 它们一台接一台变红，走乱了节拍。然后朝水草地走去。
+
+> They are going to the machine. Stop them before they reach its ground!
+zh 它们要去投奔机器。在它们抵达它的地盘之前拦住它们！
+
+> These two in the yard still had their stop-works. I stopped them with my key. Not those.
+zh 院子里这两台的止动器还在。我用钥匙把它们停住了。那些不行。
+
+> Your men are at the gap, Father. The Pendulum and the guild's line are coming down to you.
+zh 您的人已经守在缺口了，神父。钟摆和行会的队伍正下来接应您。
+
+> The machine is coming out to meet them, at the open gap in the line!
+zh 机器出来接应它们了，就在防线的缺口处！
+
+> The last of them is down or gone. Dawn over the meadows.
+zh 最后一台也倒下或走掉了。水草地上天已破晓。
+
+> Not one reached it. Thank God.
+zh 一台都没走到。感谢天主。
+
+> Some of them reached it. It will use them.
+zh 有一些走到了。它会利用它们。
+
+> Melt them, Meister. Every wheel.
+zh 熔掉它们，大师。每一个齿轮都熔掉。
+
+> No. Let me keep them. I must learn what went wrong.
+zh 不。让我留着它们。我必须弄清楚哪里出了错。
+
+> Into the furnace. I watched it done.
+zh 扔进熔炉。我亲眼看着熔掉的。
+
+> You have burned the only witnesses, Father.
+zh 您烧掉了唯一的证人，神父。
+
+> I will find the fault. I will mend them, and show Rome they are mended.
+zh 我会找到毛病。我会修好它们，向罗马证明它们修好了。
+
+> I wrote that down too.
+zh 这一句我也记下了。
+
+> I rode for Rome that morning with my report.
+zh 那天早晨，我带着报告骑马奔赴罗马。
+
+> The Father is hurt! Keep the muskets round him!
+zh 神父受伤了！火枪手护住他！
+
+> Meister Hollweg is hurt. Get men to him.
+zh 霍尔韦格大师受伤了。派人过去。
+
+> Jakob. Not him too.
+zh 雅各布。别连他也……
+
+> Tick. Tock. A priest walks in the guild's yard. Kill him.
+zh 滴答。滴答。一个神父走进了行会的院子。杀了他。
+
+> Your seed on the meadows pays cogs and Tension while it stands. At night, some of theirs will come to you.
+zh 你在水草地上的种子只要还在，就会产出齿轮和张力。到了夜里，他们的一些机器会来投奔你。
+
+> Night. By the river, the guild's machines are meshing. Soon they are yours.
+zh 夜。河边，行会的机器正在啮合。它们很快就是你的了。
+
+> They are walking to you. Bring them home: 6 is enough.
+zh 它们正朝你走来。把它们带回家：6台就够了。
+
+> I wrote my report on the road. I did not soften it.
+zh 我在路上写了报告。我没有措辞委婉。
+
+> The broken ones were melted. Hollweg did not speak to me again until Rome.
+zh 失控的机器被熔掉了。直到罗马之前，霍尔韦格再没同我说过话。
+
+> The broken ones were kept. Hollweg swore he would mend them.
+zh 失控的机器被留了下来。霍尔韦格发誓要修好它们。
+
+> And some of them reached the machine. I counted them in my report.
+zh 还有一些走到了机器那里。我在报告里清点了数目。
+
+> Jakob found the stop-works and told me. He did not tell his master. I put that in too.
+zh 雅各布发现了那些止动器并告诉了我。他没有告诉他的师父。这一点我也写了进去。
+
+> Ferrer's report was on my table before the snow. I read it twice.
+zh 下雪之前，费雷尔的报告就放在了我的桌上。我读了两遍。
+
+> Hollweg brought his mended machines to Rome, and I let him. That mistake was mine.
+zh 霍尔韦格把他修好的机器带到了罗马，我准许了。那是我的过错。
+
+> Hollweg came to Rome with nothing but his drawings, and his anger.
+zh 霍尔韦格来到罗马时，除了图纸和满腔怒火，一无所有。
+
+> NEW: THE HEAVY WORKS. Beside a Mainspring it builds the great machines.
+zh 新建筑：重工坊。建在主发条旁边，可建造大型机器。
+
+> NEW: THE PENDULUM. A slow giant whose swing cuts everything round it, flyers too.
+zh 新单位：钟摆。一个缓慢的巨人，一摆便扫过周围一切，飞行单位也不例外。
+
+> Fürth, autumn 2769. Father Ferrer comes to inspect the guild's works.
+zh 菲尔特，2769年秋。费雷尔神父前来视察行会的工坊。
+
+> The inspection: a Winder winding another.
+zh 视察：一个上弦工在给另一个上弦。
+
+> The night shift, by the river.
+zh 夜班，在河边。
+
+> The riot across the water meadows.
+zh 水草地对岸的暴动。
+
+> The broken ones in the yard.
+zh 院子里的失控机器。
+
+> Rome, the present. The King listens; the Jesuit tells it.
+zh 罗马，现今。国王聆听；耶稣会士讲述。
+
+> Fürth, autumn 2769. Father Ferrer, of the Roman College, inspects the guild's works with two lay brothers and an escort.
+zh 菲尔特，2769年秋。罗马学院的费雷尔神父带着两名平信徒修士和一支护卫，视察行会的工坊。
+
+> See all six workshops before dusk. Keep the Father alive, and Meister Hollweg.
+zh 在黄昏前看完全部六座工坊。保住神父和霍尔韦格大师的性命。
+
+> The guild says the works rest at night.
+zh 行会说工坊夜里歇工。
+
+> Fürth, autumn 2769. You are the Machine, across the water meadows. A priest has come to judge the guild.
+zh 菲尔特，2769年秋。你是机器，位于水草地对岸。一个神父来审判行会了。
+
+> Kill Father Ferrer, or take the guild's broken automata when they walk to you at night.
+zh 杀死费雷尔神父，或在夜里行会的失控自动机走向你时将它们收入囊中。
+
+> The report
+zh 报告
+
+> Father Ferrer rode for Rome with his report. Of {riot} broken automata, {lost_to_machine} reached the machine's ground.
+zh 费雷尔神父带着报告骑马奔赴罗马。{riot} 台失控自动机中，有 {lost_to_machine} 台抵达了机器的地盘。
+
+> The broken ones were melted.
+zh 失控的机器被熔掉了。
+
+> The broken ones were kept for study.
+zh 失控的机器被留下来研究。
+
+> Father Ferrer's report was never written. The guild's broken ones are the Machine's.
+zh 费雷尔神父的报告始终没能写成。行会的失控机器归了机器。
+
+> THE BROKEN ONES
+zh 失控的机器
+
+> MELT THEM
+zh 熔掉
+
+> Father Ferrer: into the furnace, every wheel. Nothing that took out its own stop-work goes on ticking.
+zh 费雷尔神父：每个齿轮都扔进熔炉。凡是自己拆掉止动器的东西，都不能再走下去。
+
+> KEEP THEM
+zh 留下
+
+> Meister Hollweg: keep them for study. He must learn what went wrong, or it goes wrong again.
+zh 霍尔韦格大师：留着研究。他必须弄清哪里出了错，否则还会再出错。
+
+> The night Winder
+zh 夜间的上弦工
+
+> Gear ground
+zh 齿轮地面
+
+> Ferrer's report came before the snow. Machines that take out their own stop-works.
+zh 下雪之前费雷尔的报告到了。会自己拆掉止动器的机器。
+
+> Hollweg kept the broken ones to study. I let him. I wanted to know too.
+zh 霍尔韦格留下了失控的机器去研究。我准许了。我也想知道。
+
+> He had them melted. Hollweg has not forgiven him. I think Ferrer was right.
+zh 他把它们熔掉了。霍尔韦格至今没有原谅他。我认为费雷尔是对的。
+
+> Ferrer came to Fürth with a notebook and left with a verdict.
+zh 费雷尔带着笔记本来到菲尔特，离开时带走了一份裁决。
+
+> I kept the broken ones. I was sure I could mend them. I was sure of a great many things.
+zh 我留下了失控的机器。我确信能修好它们。我确信的事情可多了。
+
+> He melted them in my own furnace. I would have learnt what went wrong. Now nobody will.
+zh 他在我自己的熔炉里熔掉了它们。我本可以弄清哪里出了错。如今谁也不会知道了。
+
+> The Father has gone to Rome with his report. Let him.
+zh 神父带着报告去罗马了。随他去吧。
+
+> The broken ones are under sheets in the back. I will find the fault. Every machine can be mended.
+zh 失控的机器盖着布放在后面。我会找到毛病。每台机器都能修好。
+
+> The Father has gone to Rome with his report, and my automata are slag.
+zh 神父带着报告去罗马了，而我的自动机成了熔渣。
+
+> He was afraid of them. Fear is not an argument.
+zh 他害怕它们。恐惧不是论据。
+
+> The travelling clock still keeps Nuremberg's time. Jakob stops it at night now, with his own hand.
+zh 那座旅行钟仍走着纽伦堡的时间。如今每到夜里，雅各布都亲手让它停下。
+
+> A broken automaton under a sheet. Its stop-work has been fitted again, with a new pin through it.
+zh 一台盖着布的失控自动机。它的止动器又装了回去，还插了一根新销子。
+
+> The trestle is empty. On it lies a receipt from the foundry, signed by Father Ferrer.
+zh 支架上空空如也。上面放着一张铸造厂的收据，有费雷尔神父的签名。
+
+> A Jesuit astronomer and engineer, the Roman College's inspector.
+zh 一位耶稣会天文学家兼工程师，罗马学院的视察员。
+
+> A lay brother of the Society, travelling with Father Ferrer.
+zh 耶稣会的一名平信徒修士，随费雷尔神父同行。
+
+> A journeyman calls Meister Hollweg away to the presses. The big one is off its beat.
+zh 一名学徒把霍尔韦格大师叫去压机那边。最大的那台走乱了节拍。
+
+> The broken ones march in {clock:gather}: over the bridge and out of the meadow gap. Hold the gap.
+zh 失控的机器将在 {clock:gather} 后出发：过桥，从水草地的缺口出去。守住缺口。
+
+> Father, the broken ones are gathering on the bank! They will cross the bridge and go out by the gap in the line.
+zh 神父，失控的机器正在河岸上集结！它们会过桥，从防线的缺口出去。
+
+> Then we wait for them at the gap. Every man there, now: the escort and the colonel's gate men too.
+zh 那我们就在缺口等着它们。所有人都过去，马上：护卫，还有上校的守门人。
+
+> The first of them are on the bridge. They walk as if they were called. They do not even fight.
+zh 第一批已经上桥了。它们走得像是被召唤一样。连打都不打。
+
+> More on the bridge: the Springers and the Winders.
+zh 桥上又来了一批：弹跳兵和上弦工。
+
+> The last ones, from the press-house. Hold the gap!
+zh 最后一批，从压机房出来了。守住缺口！

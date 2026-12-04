@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.351", "items": [
+		"New language: Simplified Chinese (简体中文), the whole game: menus, the HUD, help, the campaign, the tutorial and these patch notes. The language buttons are now one box in the top-right corner of the main menu (and in Settings): it shows your language's flag; tap it for the list of every language. Chinese text uses the Noto Sans SC font.",
+	]},
 	{"v": "0.38.350", "items": [
 		"The Tyrant Sire's nest is cleared for him in every game now, not only while food piles up. The Naturalist's maps are redrawn in black ink on old paper. New painted art: Clockwork ability icons, two stat icons, language flags, the Guardsman's walk and the Labourer carrying a sack or a keg.",
 	]},

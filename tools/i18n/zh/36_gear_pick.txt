@@ -1,0 +1,31 @@
+# Simplified Chinese for tools/i18n/36_gear_pick.txt (see docs/more_languages.md)
+
+> BIG GEAR: +%d cogs, +%d s to build, a wider ring.
+zh 大齿轮：+%d 齿轮，建造时间 +%d 秒，齿轮环更大。
+
+> SMALL GEAR: its own price, a smaller ring.
+zh 小齿轮：原价，齿轮环较小。
+
+> Big gear (press for small)
+zh 大齿轮（按下切换为小）
+
+> Small gear (press for big)
+zh 小齿轮（按下切换为大）
+
+> Pick the ring it is built on, now and only now: it can't be changed later.
+zh 选择建造所用的齿轮环，仅此一次：之后无法更改。
+
+> Big gear: a wider ring that reaches farther.
+zh 大齿轮：更大的齿轮环，覆盖更远。
+
+> The big ring costs %d cogs more, takes %d s longer to build and needs more room: it may not cut into another ring.
+zh 大齿轮环多花 %d 齿轮，建造多用 %d 秒，且需要更多空间：不能切入其他齿轮环。
+
+> Small: %d cogs, %d s  ·  Big: %d cogs, %d s
+zh 小：%d 齿轮，%d 秒  ·  大：%d 齿轮，%d 秒
+
+> Placed on a SMALL or a BIG gear (G while placing; fixed once placed): the big one costs %d cogs more and takes %d s longer.
+zh 建在小齿轮或大齿轮上（放置时按 G；放置后固定）：大齿轮多花 %d 齿轮，建造多用 %d 秒。
+
+> THE GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh with your field. You pick its ring when you place it, and only then: SMALL GEAR or BIG GEAR (the G key, or the button on the card while placing; each kind remembers your last pick). A big ring costs 25 cogs more, takes 4 s longer to build and needs more room: it may not cut into another ring. It changes the building: a Cog Press takes up to 8 Winders for 10 cogs a second (small: 5 for 7.2), a Mainspring 6 Winders and stores 400 Tension (small: 3 and 200), a Ratchet Turret fires slow heavy screws, better against armour, and the Light Works, the Escapement and the Clock Aviary work slower (small: faster). The Heavy Works, where the Pendulums and the Spring Ballistas are assembled, always sits on a BIG ring (the heavy torque). Anything that costs Tension is made only where a Mainspring's ring meshes; those buildings stand on a brass floor plate, and a small spring mark over it shows that a Mainspring feeds it Tension (hover the mark to read it). Each Ratchet Turret claims a circle of ground 4 tiles round it: two turrets' circles may not overlap. The ` key, or GEAR VIEW on a Clockwork building's card, shows the whole network.
+zh 齿轮场：每座发条建筑都坐落在一圈地面齿轮上，必须与你的齿轮场啮合。齿轮环在放置时选择，仅此一次：小齿轮或大齿轮（按 G 键，或放置时点击卡片上的按钮；每种建筑会记住你上次的选择）。大齿轮环多花 25 齿轮，建造多用 4 秒，且需要更多空间：不能切入其他齿轮环。它会改变建筑：齿轮压机最多容纳 8 名上弦工，每秒 10 齿轮（小：5 人，7.2），主发条容纳 6 名上弦工并储存 400 张力（小：3 人，200），棘轮炮塔发射缓慢的重型螺钉，更克制重甲，轻工坊、擒纵器和发条鸟舍的工作更慢（小：更快）。组装钟摆和弹簧弩炮的重工坊总是建在大齿轮环上（需要强大的扭矩）。凡是消耗张力的东西，只能在主发条齿轮环啮合之处制造；这些建筑立于黄铜底板上，上方的小弹簧标记表示有主发条为其提供张力（鼠标悬停可查看）。每座棘轮炮塔占据周围 4 格的圆形区域：两座炮塔的区域不能重叠。` 键或发条建筑卡片上的齿轮视图可显示整个网络。

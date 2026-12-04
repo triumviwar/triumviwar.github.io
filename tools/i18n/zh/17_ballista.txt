@@ -1,0 +1,64 @@
+# Simplified Chinese for tools/i18n/17_ballista.txt (see docs/more_languages.md)
+
+> Spring Ballista
+zh 弹簧弩炮
+
+> A bolt thrower on cog wheels: its spring fires a giant screw in a straight line that goes THROUGH its target into one or two behind it. Hard on armoured units and buildings, poor against swarms of light units, and it cannot shoot anything closer than 2 tiles or in the air. No set-up: it fires as soon as it stops, and on the move at what is ahead of it, but the spring is wound again only while it stands (a slow reload). One Winder is built in; up to 4 more can BOARD it: each makes it reload and move 10% faster. They push it and crank it, and they can be shot. Made at the Light Works once an Escapement works. Costs Tension.
+zh 装在齿轮轮子上的弩炮：弹簧沿直线射出一根巨型螺钉，穿透目标再击中后面一两个敌人。对重甲单位和建筑威力大，对成群的轻型单位效果差，无法射击 2 格以内或空中的目标。无需架设：一停下就开火，移动中也会射击前方目标，但只有静止时才会重新上紧弹簧（装填缓慢）。自带一名上弦工；最多还能登上 4 名：每名使装填和移动速度提高 10%。他们推车、摇柄，也会被射中。擒纵器运作后在轻工坊制造。消耗张力。
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Spring Ballistas, Great Winders, Netters and Pendulums once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension; a Pendulum only while the Works runs on its BIG gear). It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+zh 发条的兵营：一座长厅，在吊挂流水线上组装发条兵；擒纵器运作且主发条齿圈与其齿圈啮合后，也能组装弹跳兵、弹簧弩炮、巨型上弦机、撒网兵和钟摆（它们消耗张力；钟摆仅在工坊使用大齿轮时）。它研究盾墙（发条兵的举盾向前；同样消耗张力）。必须与齿轮场保持联动。
+
+> LOAD CREW
+zh 装载人员
+
+> UNLOAD CREW
+zh 卸下人员
+
+> Then tap Winders (4 at most): they crew the Spring Ballista, each +10% reload and move speed. Winders selected with it climb on at once.
+zh 然后点击上弦工（最多 4 名）：他们为弹簧弩炮操作，每名使装填和移动速度 +10%。与它一同选中的上弦工会立即登上。
+
+> Its crew step off where they stand (its own built-in Winder stays).
+zh 操作人员原地下车（自带的上弦工留下）。
+
+> These Winders crew your nearest Spring Ballista with room: they push it and crank it (each +10% reload and move speed), and can be shot.
+zh 这些上弦工登上离你最近、有空位的弹簧弩炮：推车、摇柄（每名使装填和移动速度 +10%），也会被射中。
+
+> The Winders walk over and take their places: each pushes and cranks.
+zh 上弦工走过去就位：每人推车、摇柄。
+
+> Tap the Winders to take on as crew.
+zh 点击要登车操作的上弦工。
+
+> The crew is full.
+zh 人员已满。
+
+> No crew aboard (only its own man).
+zh 车上没有操作人员（只有自带的那名）。
+
+> They crew your nearest Spring Ballista.
+zh 他们登上离你最近的弹簧弩炮。
+
+> Every Ballista's crew is full.
+zh 所有弩炮的人员都已满。
+
+> Only Winders crew a Spring Ballista.
+zh 只有上弦工能操作弹簧弩炮。
+
+> The Ballista's crew is full (%d Winders and its own).
+zh 弩炮人员已满（%d 名上弦工加自带的一名）。
+
+> They can't reach the Ballista.
+zh 他们无法到达弩炮。
+
+> Loaded. Crew %d of %d (+%d%% reload and speed).
+zh 已装填。人员 %d / %d（装填和速度 +%d%%）。
+
+> Winding stops while it moves (%d s left). Crew %d of %d (+%d%% reload and speed).
+zh 移动时停止上弦（剩余 %d 秒）。人员 %d / %d（装填和速度 +%d%%）。
+
+> Winding the spring: %d s. Crew %d of %d (+%d%% reload and speed).
+zh 正在上紧弹簧：%d 秒。人员 %d / %d（装填和速度 +%d%%）。
+
+> crew %d
+zh 人员 %d

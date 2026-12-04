@@ -1,0 +1,16 @@
+# Simplified Chinese for tools/i18n/51_replay_rate.txt (see docs/more_languages.md)
+
+> REPLAY RECORDING
+zh 录像录制
+
+> LIGHT
+zh 轻量
+
+> 5 pictures a second: the smoothest replays.
+zh 每秒 5 帧：录像最流畅。
+
+> 2 pictures a second: lighter for a phone late in a match; replays still glide.
+zh 每秒 2 帧：对局后期对手机更轻松；录像依然顺滑。
+
+> No replays of your own matches (online games still record).
+zh 不录制你自己对局的录像（在线对局仍会录制）。

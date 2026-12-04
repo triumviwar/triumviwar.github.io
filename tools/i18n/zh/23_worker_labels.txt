@@ -1,0 +1,115 @@
+# Simplified Chinese for tools/i18n/23_worker_labels.txt (see docs/more_languages.md)
+
+> HAULERS
+zh 运马工
+
+> FARMERS
+zh 农夫
+
+> POWDER MAKERS
+zh 火药工
+
+> Farmers
+zh 农夫
+
+> Powder makers
+zh 火药工
+
+> Drive
+zh 驱动
+
+> Efficiency
+zh 效率
+
+> Haulers: %d assigned, %d needed
+zh 运马工：已分配 %d，需要 %d
+
+> %d of %d at work
+zh %d / %d 在工作
+
+> soil left %d%%
+zh 剩余地力 %d%%
+
+> saltpetre left %d%%
+zh 剩余硝石 %d%%
+
+> ground left %d%%
+zh 剩余土地 %d%%
+
+> %d tiles from the capital
+zh 距主城 %d 格
+
+> %d tiles from the Mother
+zh 距巢母 %d 格
+
+> %d food left
+zh 剩余 %d 食物
+
+> %d food in it, %d in its ground
+zh 体内 %d 食物，土地中 %d
+
+> %d of %d free  ·  this base can use %d (up to %d)
+zh 空闲 %d / %d  ·  该基地可用 %d（最多 %d）
+
+> Nothing to haul yet: build a Horse Breeder, or put a Powder Wagon on SUPPLY.
+zh 暂时没有可运送的：建造养马场，或让火药车处于补给状态。
+
+> More haulers than needed: the spare Labourers could be farming.
+zh 运马工多于所需：多余的劳工可以去种田。
+
+> Labourers working the Farm. With all %d it ripens a %d-gold harvest every %d s; with nobody it grows at %d%% of that speed, and each farmer adds the same share: about %d gold a minute each. Harvests draw on the Town Hall's soil: once it is spent the Farm pays nothing.
+zh 在农场劳作的劳工。满员 %d 人时，每次收获 %d 金币，每 %d 秒一次；无人时生长速度为其 %d%%，每名农夫增加相同份额：每人每分钟约 %d 金币。收获消耗市政厅的地力：地力耗尽后农场不再产出。
+
+> Labourers grinding the Town Hall's saltpetre into black powder, about %d powder a minute each (%d with all %d). Powder buys Musketeers and Powder Wagons and refills your soldiers' shots. Once the saltpetre is spent the Mill grinds nothing.
+zh 把市政厅的硝石磨成黑火药的劳工，每人每分钟约 %d 火药（满员时为 %d，共 %d 人）。火药用于训练火枪手和火药车，并为士兵补充弹药。硝石耗尽后磨坊不再产出。
+
+> Grubs carry food from this pit's ground to the Burrow. A trip from here pays about %d food, about %d a minute for each grub: the farther the pit, the more a trip pays (best about %d to %d tiles out). It takes %d grubs, one more for every %d tiles beyond %d, up to %d.
+zh 幼虫把这个坑的土地中的食物运到地穴。从这里运一趟约得 %d 食物，每只幼虫每分钟约 %d：坑越远，每趟收益越高（最佳约在 %d 到 %d 格外）。需要 %d 只幼虫，超出 %d 格后每 %d 格多一只，最多 %d 只。
+
+> Food spilled on the ground by an uprooted Rootmaw (or a hauling one killed). Up to %d grubs carry it to the Brood Mother; a trip from here pays about %d food. It rots slowly.
+zh 被拔根的根颚兽（或拖运中被杀的根颚兽）洒在地上的食物。最多 %d 只幼虫把它运给巢母；从这里运一趟约得 %d 食物。它会慢慢腐烂。
+
+> Grubs carry the food this Rootmaw draws from its ground to the Brood Mother. A trip from here pays about %d food, about %d a minute for each grub: the farther from her, the more a trip pays. It takes %d grubs, one more for every %d tiles beyond %d from her, up to %d.
+zh 幼虫把这只根颚兽从土地中吸取的食物运给巢母。从这里运一趟约得 %d 食物，每只幼虫每分钟约 %d：离她越远，每趟收益越高。需要 %d 只幼虫，距她超出 %d 格后每 %d 格多一只，最多 %d 只。
+
+> The % is how hard it works now: its Winders' share x its DRIVE (100% when its ring meshes with the Clocktower's or a Mainspring's, 90, 80, 70% for each ring farther out; 0 unlinked)
+zh 这个 % 表示它当前的工作强度：上弦工比例 x 驱动（齿圈与钟楼或主发条啮合时为 100%，每往外一圈依次为 90、80、70%；未联动为 0）
+
+> x the brass (a quarter once it is spent).
+zh x 黄铜（耗尽后为四分之一）。
+
+> Winders winding the Cog Press: it presses cogs from the Clocktower's brass, %.1f a second with all %d; alone it makes %d%% of that and each Winder adds the same share, about %.2f a second.
+zh 为齿轮压机上弦的上弦工：它用钟楼的黄铜压制齿轮，每秒 %.1f（满员 %d 人时）；单独运转时为其 %d%%，每名上弦工增加相同份额，约每秒 %.2f。
+
+> Winders cranking the Mainspring: it winds Tension, %.1f a second with all %d; alone it makes %d%% of that and each Winder adds the same share, about %.2f a second. Winding stops when you hold what your Mainsprings store.
+zh 为主发条摇柄的上弦工：它积蓄张力，每秒 %.1f（满员 %d 人时）；单独运转时为其 %d%%，每名上弦工增加相同份额，约每秒 %.2f。张力达到主发条的储量上限时停止上弦。
+
+> How fast it works now: 100% when its gear ring meshes with the Clocktower's or a Mainspring's, 90%, 80%, 70% for each ring farther out, 0 when it is not linked to the gear field.
+zh 当前运转速度：齿圈与钟楼或主发条的齿圈啮合时为 100%，每往外一圈依次为 90%、80%、70%，未连入齿轮网时为 0。
+
+> How hard it works now: the share of its crew at work x what is left of the reserve it draws on.
+zh 当前工作强度：在岗人员比例 x 所依赖储量的剩余比例。
+
+> Winders carry the batteries it fills to an Ore Crusher, where the charge becomes ore: the farther a battery travels, the more it holds.
+zh 上弦工把它充满的电池运到碎矿机，电量在那里变成矿石：电池运得越远，储量越多。
+
+> %d for the Horse Breeder(s)
+zh %d 给养马场
+
+> %d for powder: %d wagon(s) about %d tiles from a Powder Mill, using about 1 keg every %s s
+zh %d 用于火药：%d 辆火药车，距火药磨坊约 %d 格，约每 %s 秒消耗 1 桶
+
+> Needed %d: %s.
+zh 需要 %d：%s。
+
+> The base could use more than %d: build another Town Hall nearer the fighting.
+zh 该基地可用超过 %d：在离战场更近处再建一座市政厅。
+
+> Haulers are Labourers you right-click onto the Town Hall. They lead new horses from the Horse Breeder to the Barracks or Foundry, bring spare horses to guns and wagons short of a team, and carry powder kegs from a Powder Mill to Powder Wagons on SUPPLY. The base can use 1 for each Horse Breeder, and for each wagon on SUPPLY that is being drawn from as many as keep its kegs coming: the kegs it uses a second x the walk from the Mill and back (at least 1). A hauler who finds the wagon full waits by it, following it with his keg, and hands it over when there is room. Up to %d in all.
+zh 运马工是你右键派到市政厅的劳工。他们把新马从养马场牵到兵营或铸炮厂，把备用马送给缺马的火炮和火药车，并把火药桶从火药磨坊运到处于补给状态的火药车。每座养马场可用 1 名；每辆正被取用的补给火药车，按维持火药桶供应所需配给：每秒消耗的桶数 x 往返磨坊的路程（至少 1 名）。发现火药车已满的运马工会在旁等候，带着火药桶跟着车走，有空位时再交付。总计最多 %d 名。
+
+> Hauler: waiting by the wagon for room (keg in hand; it blows up if he's killed!)
+zh 运马工：在火药车旁等空位（手里拿着火药桶；他被杀就会爆炸！）
+
+> Hauler: picking up a dropped powder keg.
+zh 运马工：正在捡起掉落的火药桶。

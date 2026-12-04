@@ -1,0 +1,76 @@
+# Simplified Chinese for tools/i18n/85_ui_hud_pass.txt (see docs/more_languages.md)
+
+> Alert %s: %s (%d s ago)
+zh 警报%s：%s（%d秒前）
+
+> %s finished.
+zh %s已完成。
+
+> %s researched.
+zh %s研究完成。
+
+> SUPPLY BLOCKED: production is waiting.
+zh 补给不足：生产正在等待。
+
+> No alerts yet.
+zh 暂无警报。
+
+> ALERT
+zh 警报
+
+> Home
+zh Home
+
+> Jump to last alert
+zh 跳到最近警报
+
+> Jump to last alert (Home)
+zh 跳到最近警报（Home）
+
+> Moves the view to the newest alert: under attack, a building finished, a research done. Press again within 4 s for the one before.
+zh 将视角移到最新的警报：遭受攻击、建筑完工、研究完成。4秒内再按一次可跳到前一个。
+
+> Alerts kept: %d (the last %d).
+zh 保留的警报：%d（最近%d条）。
+
+> A building's button: its key works only when no unit command has it.
+zh 建筑的按钮：只有在没有单位指令占用该快捷键时才生效。
+
+> +%d a minute in · %d a minute spent (the last minute)
+zh 每分钟收入+%d · 每分钟支出%d（最近一分钟）
+
+> Workers %d · Army %d · In production %d
+zh 工人 %d · 军队 %d · 生产中 %d
+
+> Press SACRIFICE again to offer up all %d (they can't come back).
+zh 再按一次「献祭」即可献出全部%d个（它们无法回来）。
+
+> SHOW APM
+zh 显示APM
+
+> Glows while a worker is idle.
+zh 有工人空闲时发光。
+
+> Glows red while some of your army is fighting.
+zh 部分军队正在战斗时发红光。
+
+> Glows blue while every one of them is idle: nothing training or researching.
+zh 所有建筑都空闲时发蓝光：没有在训练或研究。
+
+> View %d saved.
+zh 视角%d已保存。
+
+> View %d is empty: hold the tab to save this view.
+zh 视角%d为空：长按标签即可保存当前视角。
+
+> View F%d is empty: Shift+F%d saves this view.
+zh 视角F%d为空：按Shift+F%d保存当前视角。
+
+> Researching %s · %d s
+zh 正在研究%s · %d秒
+
+> Making %s · %d s
+zh 正在制造%s · %d秒
+
+> (+%d waiting)
+zh （另有%d个等待中）

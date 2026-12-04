@@ -1,0 +1,19 @@
+# Simplified Chinese for tools/i18n/52_crown_siege.txt (see docs/more_languages.md)
+
+> Siege push
+zh 攻城推进
+
+> How this computer player plays. Air rush and Extreme rush are Brood only, Springer timing is Clockwork only, Siege push is Crown only (others play Balanced).
+zh 这个电脑玩家的打法。空中速攻和极限速攻仅限巢群，弹跳兵时机进攻仅限发条，攻城推进仅限王冠（其他阵营打均衡）。
+
+> %s's siege push goes out: %s supply, %s guns behind a line of Musketeers.
+zh %s的攻城推进出发：%s补给，%s门炮跟在火枪手横队后面。
+
+> %s's line stands and its guns unlimber behind it, against the enemy's %s.
+zh %s的横队站定，炮在其后卸架，对准敌方的%s。
+
+> %s's siege push falls back: the guns limber and go home first.
+zh %s的攻城推进后撤：炮先挂车回家。
+
+> %s holds its siege push back: the enemy army it knows is bigger.
+zh %s暂缓攻城推进：它所知的敌军更强。

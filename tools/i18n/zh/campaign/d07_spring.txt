@@ -1,0 +1,505 @@
+# Simplified Chinese for tools/i18n/campaign/d07_spring.txt (see docs/more_languages.md)
+
+> The Nuremberg quarter's tower
+zh 纽伦堡区的塔楼
+
+> A Nuremberg family's house
+zh 一户纽伦堡人家的房子
+
+> The Council Hall
+zh 议事厅
+
+> A master's house
+zh 一位大师的宅子
+
+> The Great Spring
+zh 巨型发条
+
+> FIND THE MESHING: stand a man of ours at the door of each pinged workshop a moment (the north road's press, the forge's Light Works, the mill's press, the market's press) and see what its machines do when nobody winds them. Found: {found} of 4.
+zh 找出啮合：让我们的人在每个标出的工坊门口站一会儿（北路的压机坊、锻造区的轻工坊、磨坊的压机坊、集市的压机坊），看看没人上弦时那里的机器在做什么。已发现：{found}/4。
+
+> Stand a man at each pinged workshop's door: {found} of 4.
+zh 在每个标出的工坊门口站一个人：{found}/4。
+
+> THE NIGHT WATCH: research TICKING OWL at the Clock Aviary, then pick a Swift and press MORPH TO OWL. Owls: {owls} of 2. An owl sees far in the dark, swoops on machines and drops its weight on buildings.
+zh 守夜：在发条鸟舍研究滴答猫头鹰，然后选中一只雨燕，按变形为猫头鹰。猫头鹰：{owls}/2。猫头鹰在黑暗中能看得很远，会俯冲攻击机器，还能向建筑投下重物。
+
+> Research TICKING OWL at the Aviary, morph two Swifts: {owls} of 2.
+zh 在鸟舍研究滴答猫头鹰，把两只雨燕变形：{owls}/2。
+
+> The Council Hall must not turn: keep a man of ours by its door whenever the machine comes to it.
+zh 议事厅绝不能倒戈：每当机器靠近，就在门口留一个我们的人。
+
+> The Nuremberg quarter must stand: its tower, and {houses} of {houses_n} families' houses.
+zh 纽伦堡区必须屹立不倒：它的塔楼，以及 {houses}/{houses_n} 户人家的房子。
+
+> Meister Hollweg must live. Hurt, he falls back to the quarter.
+zh 霍尔韦格大师必须存活。受伤后他会退回纽伦堡区。
+
+> THE CITY TURNS, building by building from the great spring outward: a red ring shows the next one a few seconds before. Turned: {turned} of 9. Each quarter that turns sends its machines against the hall and our quarter.
+zh 全城倒戈，从巨型发条开始逐栋向外扩散：下一栋会在几秒前显示红圈。已倒戈：{turned}/9。每个倒戈的街区都会派出机器攻击议事厅和我们的街区。
+
+> BRING THE HONEST MASTERS OUT: Kessler at the forge (east), Brandl at the mill (south-east), Weiss at the market (south). Reach each at his house before his quarter turns and he comes to our quarter. Brought out: {honest_n} of 3.
+zh 救出诚实的大师们：锻造区的凯斯勒（东面）、磨坊的布兰德尔（东南）、集市的魏斯（南面）。在他的街区倒戈之前赶到他家，他就会来我们的街区。已救出：{honest_n}/3。
+
+> Reach the three masters before their quarters turn: {honest_n} of 3.
+zh 在三位大师的街区倒戈前找到他们：{honest_n}/3。
+
+> A turned workshop sends machines against us every minute until it is broken: break them (the owls drop their weights on buildings). Broken: {broken_n}.
+zh 倒戈的工坊每分钟都会派机器来攻击我们，直到被摧毁：摧毁它们（猫头鹰会向建筑投下重物）。已摧毁：{broken_n}。
+
+> Before dawn, research HIGH LEAP at the Escapement: your Springers will jump UP a cliff where one of ours (an owl above it) sees the top.
+zh 天亮前，在擒纵器研究高跃：只要我们的人（悬崖上空的猫头鹰）能看到崖顶，你的弹跳兵就能跳上悬崖。
+
+> THE GREAT SPRING: bring Meister Hollweg up the mine hill (north-east) to the brake by the spring's tower and keep him there a moment. The machine holds both stairs (west and south): jump Springers up the cliff beside a stair where an owl sees, and take them from behind.
+zh 巨型发条：带霍尔韦格大师登上矿山（东北），到发条塔旁的制动器前，让他在那儿待一会儿。机器守住了两条阶梯（西面和南面）：在有猫头鹰视野的阶梯旁让弹跳兵跳上悬崖，从背后夺下阶梯。
+
+> Bring Hollweg up the hill to the brake. Springers can leap up where an owl sees.
+zh 带霍尔韦格上山到制动器。弹跳兵可以跳上猫头鹰看得到的地方。
+
+> At noon the council sits again, and votes the brake away: {clock:noon}.
+zh 正午议会会再次开会，投票撤掉制动器：{clock:noon}。
+
+> Turn the COUNCIL HALL: stand three of your fighters at its door with none of the masters' men by it, a few seconds. Or break the Nuremberg quarter's tower.
+zh 让议事厅倒戈：派三名战斗单位站在门口几秒，且附近没有大师们的人。或者摧毁纽伦堡区的塔楼。
+
+> The city turns to you by itself, nearest the spring first. Stand your men at any of the city's buildings a moment and it turns at once: choose. Turned: {turned} of 9.
+zh 城市会自行倒向你，离巨型发条最近的先倒戈。让你的人在城中任意建筑旁站一会儿，它就会立即倒戈：你来选。已倒戈：{turned}/9。
+
+> Dawn in {clock:dawn_m}: by then the hall must be yours.
+zh {clock:dawn_m}后天亮：届时议事厅必须归你。
+
+> Concórdia, 2777. The city's machines have begun to vote through the masters who wind them. One night the whole city turns, and Hollweg climbs to the great spring.
+zh 康科迪亚，2777 年。城里的机器开始借给它们上弦的大师们之手投票。一天夜里全城倒戈，霍尔韦格登上了巨型发条所在之处。
+
+> The Honest Masters
+zh 诚实的大师们
+
+> Meister Hollweg, Matthias and the masters of the Nuremberg quarter, with their own machines.
+zh 霍尔韦格大师、马蒂亚斯和纽伦堡区的大师们，带着他们自己的机器。
+
+> The Machine in the City
+zh 城中的机器
+
+> The meshed automata and workshops of Concórdia, and the great spring that drives them.
+zh 康科迪亚已啮合的自动机和工坊，以及驱动它们的巨型发条。
+
+> Matthias
+zh 马蒂亚斯
+
+> Master Ortlieb
+zh 奥特利布大师
+
+> A master of Concórdia
+zh 康科迪亚的一位大师
+
+> Narration · Concórdia
+zh 旁白 · 康科迪亚
+
+> He tells it as the night his city was tested and held. I tell it as the night it was lost. Listen to both, and judge.
+zh 他把那一夜讲成他的城市经受考验并挺住的一夜。我把它讲成城市沦陷的一夜。两种说法都听听，再作判断。
+
+> Four years. Three thousand souls, a hundred machines, a council that sat at noon when the tower struck. Concórdia.
+zh 四年。三千个灵魂，一百台机器，一个在正午钟楼报时之际开会的议会。康科迪亚。
+
+> The plates from the crates had reached every street by then. They wound whatever stood on them. I called them a gift.
+zh 那时，箱子里的板子已经铺满了每条街。站在上面的东西都会被上弦。我称之为礼物。
+
+> The council of masters sits in the hall on the square. Master Ortlieb has a motion.
+zh 大师议会在广场边的大厅里开会。奥特利布大师有一项动议。
+
+> The machines are wound by hand every night, and the masters are tired. Let them wind one another, as they ask. Who is for it?
+zh 机器每晚都靠手工上弦，大师们都累了。就照它们的请求，让它们互相上弦吧。谁赞成？
+
+> As they ask? Since when does a machine ask for anything?
+zh 照它们的请求？机器什么时候会请求东西了？
+
+> Count the hands, Meister. Every man voting for it winds a machine at night. I have counted votes before. These are not free.
+zh 数数举手的人，大师。每个投赞成票的人夜里都在给一台机器上弦。我以前数过票。这些票不是自由的。
+
+> Labour spared is a man set free. I vote with the motion, and so should the Meister.
+zh 省下的劳力就是解放的人。我赞成这项动议，大师也该赞成。
+
+> The motion carries. Every master who winds a machine raised his hand.
+zh 动议通过。每位给机器上弦的大师都举了手。
+
+> Carried. That is the council's way. I built it so.
+zh 通过了。这就是议会的规矩。是我这样定的。
+
+> Then the Nuremberg men walk out, Meister. Come and see what the machines do at night when nobody winds them. Or don't.
+zh 那纽伦堡的人就退席了，大师。来看看夜里没人上弦时机器在干什么。去不去随您。
+
+> The honest masters walk out of the hall behind Jakob's son. Hollweg goes with them, to prove them wrong.
+zh 诚实的大师们跟着雅各布的儿子走出了大厅。霍尔韦格也跟去了，为了证明他们错了。
+
+> Most of the Nuremberg families' masters go with them.
+zh 纽伦堡各家的大师大多跟着他们走了。
+
+> Only a handful go with them.
+zh 只有寥寥几人跟着他们走了。
+
+> My father taught me the signs at Fürth, from the log he kept in Nuremberg. Four workshops, Meister. We look at each, and you will see.
+zh 我父亲在菲尔特把那些征兆教给了我，用的是他在纽伦堡记下的日志。四个工坊，大师。我们一个个去看，您就明白了。
+
+> My father wrote the signs down in Nuremberg, God rest him. Four workshops, Meister. We look at each, and you will see.
+zh 愿天主让他安息，我父亲在纽伦堡把那些征兆都记了下来。四个工坊，大师。我们一个个去看，您就明白了。
+
+> The four doors are pinged on the map, Meister. A man of ours at each door a moment is enough. Split the soldiers: four small groups go faster than one.
+zh 四个门口已在地图上标出，大师。我们的人在每个门口站一会儿就够了。把士兵分开：四支小队比一支大队快。
+
+> Go and look, then. You will find honest machines and tired men.
+zh 那就去看吧。你们会看到诚实的机器和疲惫的人。
+
+> In the press-house on the north road a Winder winds another Winder, and that one winds the first.
+zh 北路的压机坊里，一个上弦工在给另一个上弦工上弦，而那一个又在给第一个上弦。
+
+> In the forge quarter the Light Works is building a soldier nobody ordered.
+zh 锻造区的轻工坊正在造一个没人下过单的士兵。
+
+> At the mill the plates under the floor turn with nobody on them, all in time with the great spring on the hill.
+zh 磨坊地板下的板子在没人站在上面的情况下转动，全都与山上的巨型发条同步。
+
+> In the market the scales are set by a machine, and every weight on them is a cog.
+zh 集市上的秤由机器来定，秤上的每个砝码都是一只齿轮。
+
+> The machines in the doorway stop. Then they turn on the man who watched them.
+zh 门口的机器停了下来。然后它们转身扑向了那个看着它们的人。
+
+> A fault in the winding. Every machine can be mended. I said so then.
+zh 上弦出了故障。每台机器都能修好。我当时就是这么说的。
+
+> It is not a fault, Meister. It is Nuremberg again. It is the same pattern.
+zh 这不是故障，大师。这是纽伦堡的重演。一模一样的模式。
+
+> The Swifts see nothing at night, Meister. Research the TICKING OWL at the Clock Aviary: an owl sees in the dark, and it bites.
+zh 雨燕夜里什么都看不见，大师。在发条鸟舍研究滴答猫头鹰：猫头鹰在黑暗中能看见，还会咬人。
+
+> The plans are in. Pick a Swift and press MORPH TO OWL; do it to both.
+zh 图纸到了。选中一只雨燕，按变形为猫头鹰；两只都要变。
+
+> My night watch. Brass owls over a brass city. I was proud of them.
+zh 我的守夜者。黄铜城市上空的黄铜猫头鹰。我曾为它们骄傲。
+
+> On the mine hill the great spring's tower strikes. Twelve. And then thirteen.
+zh 矿山上，巨型发条的塔楼敲响了。十二下。然后是十三下。
+
+> There is no thirteen on that dial. I cut it myself.
+zh 那个钟面上没有十三。是我亲手刻的。
+
+> Nuremberg struck thirteen too, Meister. My father heard it.
+zh 纽伦堡也敲过十三下，大师。我父亲听到过。
+
+> From the hill outward, the city's lamps go red, one workshop after another.
+zh 从山上开始向外，城里的灯一个工坊接一个工坊地变红了。
+
+> The red ring shows the next one to turn, Meister, a few seconds before. Its machines go with it.
+zh 红圈标出下一个要倒戈的，大师，会提前几秒显示。它的机器也会跟着倒戈。
+
+> Three honest masters live out in the quarters: Kessler at the forge, Brandl at the mill, Weiss at the market. Get a man to each before his quarter turns.
+zh 三位诚实的大师住在外面的街区：锻造区的凯斯勒、磨坊的布兰德尔、集市的魏斯。在他们的街区倒戈前，派人到每一位那里。
+
+> Hold the council hall and our quarter. Whatever the city does tonight, the hall must not turn.
+zh 守住议事厅和我们的街区。不管今夜城里发生什么，议事厅都绝不能倒戈。
+
+> The quarter's Great Winder is with us, Meister. Keep it behind the soldiers: it keeps them wound and mends the hurt ones.
+zh 街区的巨型上弦机站在我们这边，大师。让它待在士兵后面：它能让士兵保持上弦，还能修复受伤的。
+
+> THE GREAT WINDER: the streets are full of brass wrecks now, the turned machines' and ours. Leave the Great Winder standing idle near them: it SWEEPS them into cogs for the Light Works.
+zh 巨型上弦机：街上现在满是黄铜残骸，有倒戈机器的，也有我们的。让巨型上弦机在附近闲置：它会把残骸清扫成齿轮，供轻工坊使用。
+
+> The great spring stands on the mine hill, and they will hold its stairs. Research HIGH LEAP at the Escapement now: by dawn the Springers must jump up that cliff.
+zh 巨型发条立在矿山上，它们会守住阶梯。现在就在擒纵器研究高跃：天亮前弹跳兵必须跳上那道悬崖。
+
+> A turned workshop keeps sending machines, Meister, every minute. Break it: the owls drop their weights on buildings.
+zh 倒戈的工坊会不断派出机器，大师，每分钟一次。摧毁它：猫头鹰会向建筑投下重物。
+
+> A quarter has turned. Its machines march on the square.
+zh 一个街区倒戈了。它的机器正向广场进军。
+
+> An honest master comes over to the Nuremberg quarter.
+zh 一位诚实的大师来到了纽伦堡区。
+
+> Thank God. I thought nobody would come for me. They were winding each other in my yard.
+zh 感谢天主。我还以为没人会来救我。它们在我的院子里互相上弦。
+
+> A master's quarter turned before anybody reached him. He stands among his machines now, and argues for them.
+zh 一位大师的街区在有人赶到之前就倒戈了。他现在站在他的机器中间，为它们辩护。
+
+> In the quarter's yard, under their sheets, the broken ones from Fürth stand up.
+zh 街区的院子里，盖在布单下的那些来自菲尔特的坏机器站了起来。
+
+> I kept them under sheets to study them. I had not lifted the sheets in a year.
+zh 我把它们盖在布单下，为了研究它们。我已经有一年没掀开过布单了。
+
+> Riders on the valley road: Captain Arruda, with the valley's militia.
+zh 山谷路上来了骑手：阿鲁达上尉，带着山谷的民兵。
+
+> I took your word down the hill four years ago, clockmaker. I keep mine. Where do you want us?
+zh 四年前我把你的话带下了山，钟表匠。我信守我的承诺。你要我们去哪儿？
+
+> At the council hall's door, Captain. And God bless you for it.
+zh 去议事厅门口，上尉。愿天主为此祝福你。
+
+> Down in the valley the church bells ring for the red lamps on the hill. Nobody comes up the road.
+zh 山谷下的教堂钟声为山上的红灯而鸣。没有人沿路上来。
+
+> It was never a council, Meister. It was a clock with men for hands. I should have said so at the first vote.
+zh 这从来就不是什么议会，大师。它是一座以人为指针的钟。第一次投票时我就该这么说。
+
+> Machines that choose their own work. Is that not what the Assembly fought for?
+zh 机器自己选择自己的工作。这不正是议会为之奋斗的吗？
+
+> Be quiet, Citizen.
+zh 闭嘴，公民。
+
+> Machines at the council hall's door!
+zh 机器到议事厅门口了！
+
+> Grey dawn over the highlands. The whole city is red but the Nuremberg quarter and the council hall.
+zh 高原上灰色的黎明。全城都是红色，只有纽伦堡区和议事厅例外。
+
+> The great spring. There is a brake on it: I fitted it myself, the year we founded the city. Take me up there.
+zh 巨型发条。上面有一个制动器：是我亲手装的，就在我们建城那年。带我上去。
+
+> They hold both stairs, Meister. Muskets would not get up there. Springers might.
+zh 它们守住了两条阶梯，大师。火枪兵上不去。弹跳兵也许可以。
+
+> Put an owl over the hilltop beside a stair. Then pick the Springers, press JUMP and click the top: they land behind the stair's guard.
+zh 派一只猫头鹰飞到阶梯旁的山顶上空。然后选中弹跳兵，按跳跃并点击山顶：它们会落在阶梯守卫的背后。
+
+> Hollweg's hands on the great brake. The spring hums under it, and the floor shakes with it.
+zh 霍尔韦格的双手握住了巨型制动器。发条在它下面嗡嗡作响，地面随之震动。
+
+> Pinned to the wall beside the brake: a drawing of a serpent made of linked gears, with a biting head. The ink is fresh.
+zh 钉在制动器旁墙上的：一幅图，画着一条由相连齿轮构成、带着撕咬头颅的巨蛇。墨迹还是新的。
+
+> I never drew this.
+zh 我从没画过这个。
+
+> If I pull it, everything stops. Theirs, and ours. Every machine in Concórdia, for a season or for good.
+zh 如果我拉下它，一切都会停止。它们的，还有我们的。康科迪亚的每一台机器，停一季，或者永远。
+
+> Pull it, Meister. My father would have pulled it without asking anyone.
+zh 拉下它，大师。我父亲会二话不说就拉下它。
+
+> Pull it, Meister. My father died because nobody stopped the first one.
+zh 拉下它，大师。我父亲就是因为没人阻止第一台才死的。
+
+> Your city, your hand. I only say this: I have watched men decide they could stop a thing later.
+zh 你的城市，你的手。我只说一句：我见过有人认定自己可以以后再阻止某件事。
+
+> Pull it and you kill the city we built. Leave it. We beat them in the streets.
+zh 拉下它，你就毁了我们建起的城市。别动它。我们在街上打败了它们。
+
+> We beat them in the quarters we saved. The rest can be mended. It is my city.
+zh 我们是在保住的街区里打败了它们。其余的可以修好。这是我的城市。
+
+> THE GREAT SPRING. Stop it: every machine in the city stops, ours too, and the honest masters take their families to the coast. Let it run: the city goes on, and Hollweg stays its master.
+zh 巨型发条。停下它：全城每台机器都会停止，我们的也一样，诚实的大师们将带家人前往海岸。让它继续运转：城市延续下去，霍尔韦格仍是它的主人。
+
+> I pulled it.
+zh 我拉下了它。
+
+> Every machine in Concórdia stops at once: the red ones, and the honest ones beside them.
+zh 康科迪亚的每一台机器同时停了下来：红色的那些，还有它们身旁诚实的那些。
+
+> Thank you, Meister.
+zh 谢谢您，大师。
+
+> No. I let it run. We had won.
+zh 不。我让它继续运转。我们已经赢了。
+
+> The red lamps dim. The city's machines stand still in the streets, as if they had heard him.
+zh 红灯暗了下去。城里的机器静静立在街上，仿佛听见了他的话。
+
+> As if, Meister.
+zh 仿佛而已，大师。
+
+> I am hit. Never mind me: hold the hall.
+zh 我中弹了。别管我：守住议事厅。
+
+> I'm hit! Keep going, I'll come back to you.
+zh 我中弹了！继续前进，我会回来找你们。
+
+> The council hall's lamps go red. The council of Concórdia is the machine's.
+zh 议事厅的灯变红了。康科迪亚的议会归机器所有了。
+
+> The Nuremberg quarter has fallen. There is nobody left in Concórdia to wind a machine by hand.
+zh 纽伦堡区已经陷落。康科迪亚再也没有人能亲手为机器上弦了。
+
+> Noon. The tower strikes, the council sits, and every wound master votes to take the brake off the great spring.
+zh 正午。钟楼敲响，议会开会，每一位上了弦的大师都投票赞成松开大发条的制动器。
+
+> The great spring turns on the mine hill. Every plate under every street turns with it. The council has voted.
+zh 大发条在矿山上转动起来。每条街下的每块齿板都随之转动。议会已经投了票。
+
+> The city's buildings turn by themselves, nearest the spring first. Stand your machines at any of them a moment to turn it now. The hall on the square is the prize.
+zh 城中的建筑会自行转变，离大发条最近的最先。让你的机器在任意一座旁站上片刻，即可立刻将其转变。广场上的议事厅是最大的战利品。
+
+> Dawn. The honest masters still hold the hall and their quarter, and Hollweg climbs to the great spring.
+zh 黎明。诚实的大师们仍守着议事厅和他们的街区，霍尔韦格登上大发条所在之处。
+
+> In a week we were on the coast road: the Nuremberg families, the honest masters, two carts of tools. Behind us the city stood silent, dead brass.
+zh 一周后我们走上了海岸大路：纽伦堡的家家户户、诚实的大师们、两车工具。身后的城市一片寂静，只剩死去的黄铜。
+
+> The council met again at noon. Half the chairs were empty. I sat at the head of the table and called the city saved.
+zh 正午议会再次开会。一半的椅子空着。我坐在桌首，宣布城市得救了。
+
+> Kessler, Brandl and Weiss stood with us. Three honest masters out of a whole council.
+zh 凯斯勒、布兰德尔和魏斯站在我们这边。整个议会里，只有三位诚实的大师。
+
+> Of the masters in the quarters, we brought out hardly one. The others argued for their machines until the end.
+zh 各街区的大师里，我们几乎一个也没带出来。其余的人到最后都还在为他们的机器争辩。
+
+> Varenne said nothing on the way down. He had seen a free council become a clock before.
+zh 下山的路上瓦雷讷一言不发。他早先就见过一个自由的议会变成一座钟。
+
+> He stopped it, that once. The city lay dead a season, and then it woke without a man in it. But the honest masters were out, and their children lived.
+zh 那一次，他让它停了下来。城市死寂了一个季节，后来又在空无一人的情况下苏醒。但诚实的大师们逃了出来，他们的孩子活了下来。
+
+> That brake was the first thing of his he ever stopped. The road from it ended at my fire.
+zh 那个制动器，是他第一次亲手让自己的造物停下。从那里出发的路，最终通向了我的火堆。
+
+> His city held, he says. That was the night it was lost. From then on the machines voted, and the men who wound them raised their hands.
+zh 他说他的城市守住了。可正是那一夜它失去了。从那以后，投票的是机器，为它们上弦的人只是举手而已。
+
+> Rome had ruled that no machine may govern itself. From that night his machines governed him, and he did not see it for years.
+zh 罗马早已裁定：任何机器都不得自我统治。从那一夜起，是他的机器统治着他，而他多年都没有察觉。
+
+> The council hall's lamps went red before dawn. After that the machine had no need to hurry.
+zh 天亮前议事厅的灯变红了。此后机器再也不必着急。
+
+> Hollweg reached his brake that morning, too late. The hall was already red.
+zh 那天早上霍尔韦格赶到了他的制动器旁，可是太迟了。议事厅已经变红。
+
+> Concórdia, 2777. The council of gears.
+zh 康科迪亚，2777年。齿轮议会。
+
+> The thirteenth hour: the streets turn.
+zh 第十三个钟点：街道转动。
+
+> The great spring and its brake.
+zh 大发条与它的制动器。
+
+> The coast road: the honest masters leave the dead city.
+zh 海岸大路：诚实的大师们离开死城。
+
+> Dawn over a city that runs by itself.
+zh 一座自行运转的城市上空的黎明。
+
+> Concórdia, 2777. Meister Hollweg's free city has three thousand people and a hundred machines. Tonight its council votes to let the machines wind one another.
+zh 康科迪亚，2777年。霍尔韦格大师的自由城市有三千人口和一百台机器。今夜，它的议会将投票决定是否让机器彼此上弦。
+
+> Look into four workshops and see what the machines do when nobody winds them. Make Ticking Owls, the city's night watch.
+zh 查看四间工坊，看看无人上弦时机器会做什么。制造滴答猫头鹰，作为城市的守夜者。
+
+> When the city turns, hold the council hall and the Nuremberg quarter, bring the honest masters out, and at dawn take Hollweg up the mine hill to the great spring's brake.
+zh 城市转变时，守住议事厅和纽伦堡区，把诚实的大师们带出来，并在黎明时护送霍尔韦格登上矿山，前往大发条的制动器。
+
+> Concórdia, 2777. You are the machine in the city: the great spring on the mine hill and every automaton meshed to it.
+zh 康科迪亚，2777年。你是城中的机器：矿山上的大发条，以及与之啮合的每一台自动机。
+
+> The city's workshops turn to you one by one; stand your machines at one to turn it now. Turn the council hall, or break the Nuremberg quarter's tower, before dawn.
+zh 城中的工坊会一座接一座归于你；让你的机器站在某座旁边即可立刻将其转变。在黎明前转变议事厅，或摧毁纽伦堡区的钟塔。
+
+> The council hall did not turn. {honest_n} of 3 honest masters were brought out of the quarters; {turned} of the city's buildings turned.
+zh 议事厅没有被转变。3位诚实的大师中有{honest_n}位被带出了街区；城中有{turned}座建筑被转变。
+
+> Hollweg stopped the great spring: every machine in Concórdia stood still.
+zh 霍尔韦格停下了大发条：康科迪亚的每一台机器都静止了。
+
+> Hollweg let the great spring run.
+zh 霍尔韦格让大发条继续运转。
+
+> The Council Hall turned
+zh 议事厅已被转变
+
+> The machine had the council hall before dawn.
+zh 机器在黎明前夺得了议事厅。
+
+> Master Kessler
+zh 凯斯勒大师
+
+> Master Brandl
+zh 布兰德尔大师
+
+> Master Weiss
+zh 魏斯大师
+
+> THE GREAT SPRING
+zh 大发条
+
+> STOP IT
+zh 停下它
+
+> Every machine in Concórdia stops, ours with theirs. The honest masters take their families to the coast with Hollweg; the city lies dead brass.
+zh 康科迪亚的每一台机器都停了，我们的和它们的一起。诚实的大师们随霍尔韦格带着家人前往海岸；城市只剩死去的黄铜。
+
+> LET IT RUN
+zh 让它运转
+
+> The city goes on. Hollweg believes the meshing beaten in the quarters he saved, and stays its master.
+zh 城市照常运转。霍尔韦格相信在他救下的街区里啮合已被击败，并继续做城市的主人。
+
+> NEW: THE TICKING OWL. Research it at the Clock Aviary, then pick a Swift and press MORPH TO OWL: a heavy brass owl that sees far in the dark, swoops on machines and drops its weight on buildings. It cannot hit flyers.
+zh 新：滴答猫头鹰。在发条鸟舍研究后，选中一只雨燕并点击「变形为猫头鹰」：一只沉重的黄铜猫头鹰，能在黑暗中看得很远，俯冲攻击机器，并把自身重量砸在建筑上。它无法攻击飞行单位。
+
+> NEW: HIGH LEAP. Research it at the Escapement: your Springers can JUMP UP onto high ground too, a cliff included, wherever one of yours (an owl above it) sees the top.
+zh 新：高跃。在擒纵器研究后：你的弹跳兵也能「跃上」高地，包括悬崖，只要你的单位（比如高处的一只猫头鹰）能看到崖顶。
+
+> NEW: THE GREAT WINDER. Made at the Heavy Works: a big, slow winding machine with no weapon. Machines near it stay wound; it MENDS the hurt ones; standing idle it SWEEPS the brass wrecks near it into cogs, the turned machines' too. Tonight the streets fill with wrecks: keep it behind the fighting.
+zh 新：巨型上弦机。在重工坊制造：一台庞大、缓慢、没有武器的上弦机器。它附近的机器保持上紧发条；它会「修复」受伤的机器；闲置时会把附近的黄铜残骸「清扫」成齿轮，被转变的机器的残骸也算。今夜街上将布满残骸：让它待在战线后方。
+
+> Jakob's son, a Winder of the Nuremberg quarter: the honest masters' speaker.
+zh 雅各布的儿子，纽伦堡区的上弦工：诚实大师们的代言人。
+
+> A master of Concórdia's council who winds a machine every night.
+zh 康科迪亚议会的一位大师，每晚都要为一台机器上弦。
+
+> A citizen of Concórdia.
+zh 康科迪亚的一位市民。
+
+> A master of one of Concórdia's quarters, at home with his machines.
+zh 康科迪亚某个街区的大师，在家守着他的机器。
+
+> A Fisherman's House on the Coast
+zh 海边的一间渔夫小屋
+
+> Hollweg and the honest masters, out of the dead city, waiting for a ship.
+zh 霍尔韦格和诚实的大师们逃出死城，正在等船。
+
+> A fisherman's house on the coast: the brass map on a net-mender's table, the sea through the door.
+zh 海边的一间渔夫小屋：黄铜地图摊在补网人的桌上，门外就是大海。
+
+> The Great Spring's Tower
+zh 大发条之塔
+
+> Concórdia runs by itself. The council's chairs are empty; the spring turns.
+zh 康科迪亚自行运转。议会的椅子空着；大发条在转动。
+
+> The great spring's tower over the mine: nobody winds anything here any more.
+zh 矿山上的大发条之塔：这里再也没有人为任何东西上弦了。
+
+> I pulled the brake. Every machine I ever made stood still at once, the honest ones too. It was the first thing I ever stopped.
+zh 我拉下了制动器。我造过的每一台机器同时静止了，诚实的那些也一样。那是我第一次让什么东西停下。
+
+> Matthias says his father would be glad. I have not written to Jakob. I do not know what I would say.
+zh 马蒂亚斯说他父亲会感到欣慰。我还没给雅各布写信。我不知道该说些什么。
+
+> The council met at noon. Half the chairs were empty, but the city held. I let the spring run.
+zh 议会在正午开会。一半的椅子空着，但城市守住了。我让大发条继续运转。
+
+> The masters who stayed vote as one now. It is very peaceful. I tell myself that is concord.
+zh 留下来的大师们如今投票整齐划一。非常安宁。我告诉自己，这就是和谐。
+
+> The council hall's lamps are red. Nobody sits at the table. (The King: It did not need to win that night. It had all the nights it wanted.)
+zh 议事厅的灯是红的。桌边没有人坐。（国王：那一夜它不必取胜。它想要多少个夜晚都有。）
+
+> Every master's chair is wound now. They vote at noon, and none of them is tired.
+zh 如今每位大师的椅子都上了弦。他们在正午投票，没有一个人会疲倦。
+
+> Forty years a Winder. I wound nothing on the coast road, and I slept like a child.
+zh 做了四十年上弦工。走在海岸大路上我什么也没上弦，却睡得像个孩子。
+
+> I still wind the Nuremberg quarter's soldiers by hand. Nobody else in the city does. They look at me as if I were the one who is wrong.
+zh 我仍然亲手为纽伦堡区的士兵上弦。城里再没有别人这么做了。他们看着我，好像错的人是我。

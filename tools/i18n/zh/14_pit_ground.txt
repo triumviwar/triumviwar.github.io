@@ -1,0 +1,37 @@
+# Simplified Chinese for tools/i18n/14_pit_ground.txt (see docs/more_languages.md)
+
+> Too close to another Feeding Pit: their grounds would overlap.
+zh 离另一个进食坑太近：它们的地面会重叠。
+
+> Too close: the grounds would overlap
+zh 太近：地面会重叠
+
+> Fresh ground: %d biomass
+zh 新鲜地面：%d 生物质
+
+> Old ground: %d biomass left
+zh 旧地面：剩余 %d 生物质
+
+> Old ground, spent: this pit would yield nothing
+zh 旧地面，已耗尽：这个坑不会有任何产出
+
+> Old ground: %d%%
+zh 旧地面：%d%%
+
+> Old ground: spent
+zh 旧地面：已耗尽
+
+> Ground: %d%%
+zh 地面：%d%%
+
+> Ground: %d%% (%d biomass)%s · each load is worth %.1f
+zh 地面：%d%%（%d 生物质）%s · 每份价值 %.1f
+
+> spent: it yields nothing, grow a new pit on fresh ground
+zh 已耗尽：不再产出，请在新鲜地面上培育新坑
+
+> A Feeding Pit's ground is spent: it yields nothing. Grow a new pit on fresh ground, outside the old circles.
+zh 一个进食坑的地面已耗尽：不再产出。在旧圈之外的新鲜地面上培育新坑。
+
+> A Feeding Pit's ground is running low (%d%% left): plan a new pit on fresh ground.
+zh 一个进食坑的地面即将耗尽（剩余 %d%%）：计划在新鲜地面上建新坑。

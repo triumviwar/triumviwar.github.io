@@ -1,0 +1,349 @@
+# Simplified Chinese for tools/i18n/campaign/e01_brazil.txt (see docs/more_languages.md)
+
+> The harbour fort
+zh 港口要塞
+
+> The harbour's Barracks
+zh 港口兵营
+
+> BRAZIL'S PEOPLE: bring them to the ships ({aboard} of {people_n} aboard). If fewer than two in five are aboard when the ships sail, the army has failed them.
+zh 巴西的百姓：把他们送上船（已登船 {aboard}/{people_n}）。若开船时登船者不足五分之二，军队便辜负了他们。
+
+> People aboard: {aboard} of {people_n}.
+zh 已登船：{aboard}/{people_n}。
+
+> The harbour fort at the port must stand: the ships load under its guns.
+zh 港口要塞必须屹立：船只在它的炮火掩护下装载。
+
+> THE FORD: hold the ford with the line and the guns. The outposts on the far side are falling back across it. The front breaks in {clock:front}.
+zh 渡口：用战线和大炮守住渡口。对岸的前哨正从渡口撤回。战线将在 {clock:front} 后崩溃。
+
+> Hold the ford: the front breaks in {clock:front}.
+zh 守住渡口：战线将在 {clock:front} 后崩溃。
+
+> Cover the outposts' families as they come over the ford: {g1_in} of {g1_n} across.
+zh 掩护前哨的家眷渡过渡口：已渡过 {g1_in}/{g1_n}。
+
+> THE COLUMN: the people walk to the coast by themselves, in three groups. Alone a group only walks; with your DRUMMER beside it (six tiles) it keeps the army's pace. Move him from group to group, and keep the line between them and the forest.
+zh 队伍：百姓分成三群，自行走向海岸。单独一群只会慢走；你的鼓手在旁（六格内）时，便能跟上军队的步伐。让他在各群之间来回，并让战线挡在他们与森林之间。
+
+> Walk the Drummer beside a group: it keeps the army's pace.
+zh 让鼓手走在一群人旁边：他们便能跟上军队的步伐。
+
+> THE REARGUARD: they come down the road behind the column. Leave a few men and a gun at the back.
+zh 后卫：敌人沿大路从队伍后方追来。在队尾留几个人和一门炮。
+
+> THE PASS: more of them are in the pass on the road ahead ({amb_left} left). The people stop before it: clear it and they go on. They will not wait for ever.
+zh 山口：前方路上的山口里还有更多敌人（剩余 {amb_left}）。百姓会在山口前停下：清理干净他们才会继续走。他们不会永远等下去。
+
+> Clear the pass ahead: {amb_left} left.
+zh 清理前方山口：剩余 {amb_left}。
+
+> THE SHIPS sail in {clock:ships}. Hold the bluff before the quay; every group must be on the quay before then. The harbour's Barracks trains for you.
+zh 船只将在 {clock:ships} 后起航。守住码头前的高崖；每一群人都必须在此之前到达码头。港口兵营会为你训练士兵。
+
+> CATCH THEM ON THE ROAD: keep more than half of the people from the ships ({aboard} of {people_n} aboard so far), or break the harbour fort. More of yours come out every minute at the edge.
+zh 在路上截住他们：让过半百姓上不了船（目前已登船 {aboard}/{people_n}），或摧毁港口要塞。每分钟都会有更多你的部队从地图边缘出现。
+
+> Keep half of them from the ships: {aboard} of {people_n} aboard.
+zh 让半数百姓上不了船：已登船 {aboard}/{people_n}。
+
+> The ships sail in {clock:ships}.
+zh 船只将在 {clock:ships} 后起航。
+
+> Brazil After the Fires
+zh 烈火之后的巴西
+
+> Brazil, 2781. The front fought second has grown past holding. General Ruggieri brings the colonists out to the ships.
+zh 巴西，2781年。后打的那条战线已经守不住了。鲁杰里将军要把殖民者送上船。
+
+> THE SOUTHERN ROAD: at the crossing the swarm was fought first, so the city had a year. Its machines come down the highlands.
+zh 南方大道：在渡口先打的是兽群，于是城市有了一年时间。它的机器从高地上下来了。
+
+> THE RIVER ROAD: at the crossing the city was fought first, so the swarm had a year. It comes down the rivers.
+zh 河流大道：在渡口先打的是城市，于是兽群有了一年时间。它顺着河流下来了。
+
+> General Ruggieri and the army of Brazil: the line, the riders, two guns, the Powder Wagon and a Drummer; the militia; three groups of Brazil's people.
+zh 鲁杰里将军与巴西军：战线、骑手、两门炮、火药车和一名鼓手；民兵；三群巴西百姓。
+
+> The Fire Fought Second
+zh 后打的那场火
+
+> What the army fought second at the crossing: the swarm on the river road, or the city's machines on the southern road.
+zh 军队在渡口后打的是哪一方：河流大道上的兽群，或南方大道上城市的机器。
+
+> Brazil
+zh 巴西
+
+> The Road
+zh 大路
+
+> It left Brazil in our own ships, in crates with our seal on them. But first Brazil itself.
+zh 它是乘着我们自己的船、装在盖着我们印章的箱子里离开巴西的。但首先是巴西本身。
+
+> At the São Francisco you chose which fire to fight first. The other one did not wait for us.
+zh 在圣弗朗西斯科河，你选择了先打哪一场火。另一场并没有等我们。
+
+> The city had a year behind its walls. Ruggieri wrote to me from the southern road.
+zh 城市在城墙后有了一年。鲁杰里从南方大道上给我写信。
+
+> The swarm had a year on the rivers. Ruggieri wrote to me from the river road.
+zh 兽群在河流上有了一年。鲁杰里从河流大道上给我写信。
+
+> Brazil, 2781. I have commanded this army for eleven years. This was the first order I gave to go backwards.
+zh 巴西，2781年。我统率这支军队十一年了。这是我下达的第一道后退的命令。
+
+> The machines came out of Concórdia in the spring. The valley's people had one road, down the highlands to Santos.
+zh 机器在春天从康科迪亚出来了。山谷的百姓只有一条路：下高地，去桑托斯。
+
+> The swarm came down the rivers with the flood. The river towns' people had one road, down the Amazon to Belém.
+zh 兽群随洪水顺河而下。沿河城镇的百姓只有一条路：沿亚马孙河而下，去贝伦。
+
+> Ruggieri wrote this down as it happened. Here is how it would have gone if the road had been theirs.
+zh 鲁杰里把事情发生时的经过都写了下来。这里是假如那条路归了它们，事情会是什么样子。
+
+> Brazil, 2781. A column of the Crown on the one road to the sea, with the people of a whole country walking in it.
+zh 巴西，2781年。一支王冠的队伍走在通往大海的唯一道路上，一整个国家的百姓走在其中。
+
+> We are a year too late for this country. We can still get its people to the ships.
+zh 对这个国家来说，我们晚了一年。但我们还能把它的百姓送上船。
+
+> Hold the ford with the line and the guns. The outposts on the far side are falling back across it with their families. There is no base here: the Powder Wagon refills the muskets.
+zh 用战线和大炮守住渡口。对岸的前哨正带着家眷从渡口撤回。这里没有基地：由火药车为火枪补充弹药。
+
+> The outposts fall back toward the ford. Their families walk ahead of the soldiers.
+zh 前哨向渡口撤退。他们的家眷走在士兵前面。
+
+> General! The creek post is coming in. They are right behind us.
+zh 将军！溪边哨所正在撤回。敌人就在我们身后。
+
+> General! The batteries are coming in. The machines are out of the gates behind them.
+zh 将军！炮台正在撤回。机器已经从它们身后的城门出来了。
+
+> They come after the outposts' families. Send riders over the ford to cover them.
+zh 它们在追前哨的家眷。派骑手过渡口去掩护他们。
+
+> Volunteers, at the water. Let the women and the little ones through first.
+zh 志愿兵，到水边去。先让妇女和孩子过去。
+
+> The outposts' families are over the ford.
+zh 前哨的家眷已经渡过渡口。
+
+> They come at the ford.
+zh 它们冲向渡口了。
+
+> Canister. Let them come to the water.
+zh 霰弹。让它们走到水边。
+
+> Fort Constantine's men are with you, General. We held one fort; we can walk one road.
+zh 君士坦丁堡垒的人与您同在，将军。我们守住过一座堡垒；我们也走得完一条路。
+
+> The Virginia Volunteers, General. My father's farm was saved by your guns. We owe you a road.
+zh 弗吉尼亚志愿兵，将军。我父亲的农场是您的大炮救下的。我们欠您一条路。
+
+> Boy, keep the drum going. They walk to it better than they walk to me.
+zh 孩子，鼓别停。他们跟着鼓走，比跟着我走得好。
+
+> Father Tomasz left São Rafael's fields standing. Its people walk with us now, and they still sing at Vespers.
+zh 托马什神父留下了圣拉斐尔的田地。那里的百姓如今与我们同行，晚祷时他们仍在歌唱。
+
+> São Rafael's fields were burned in '76. There is nobody from there left to walk with us.
+zh 圣拉斐尔的田地在76年被烧了。那里已经没有人能与我们同行了。
+
+> Some of their nests outlived the rains at Óbidos. Everything they laid since is on this river with us.
+zh 它们有些巢穴在奥比杜斯熬过了雨季。之后产下的一切，如今都和我们在同一条河上。
+
+> We only held Concórdia off last year. Its works never stopped. There are more of them than I left at its gates.
+zh 去年我们只是挡住了康科迪亚。它的工坊从未停工。如今它们比我留在城门外时更多。
+
+> We blew its great spring last year. Whatever comes out of Concórdia now comes without its great engines.
+zh 去年我们炸掉了它的大发条。如今从康科迪亚出来的东西，都没有了它的大型机械。
+
+> The Barra's lower town burned in '78. What garrison is left came down with Nazaré's people.
+zh 河口镇的下城在78年被烧毁。残存的守军随纳扎雷的百姓一起下来了。
+
+> The valley stood with you once against the machines, General. It walks with you now.
+zh 将军，山谷曾与您一同抵抗机器。如今它与您同行。
+
+> Most of the valley stayed in their houses. They did not believe the machines would come down. A few of us came.
+zh 山谷里大多数人留在了家中。他们不相信机器会下来。我们只来了几个人。
+
+> The front breaks. Leave the ford: the people set out for the coast in three groups.
+zh 战线崩溃了。离开渡口：百姓分三群出发前往海岸。
+
+> That is enough. Guns limber up. Everybody walks.
+zh 够了。火炮挂车。所有人上路。
+
+> Alone a group of people only walks. Walk your Drummer beside a group and it keeps the army's pace. Move him from group to group.
+zh 单独一群百姓只会慢走。让鼓手走在一群人旁边，他们便能跟上军队的步伐。让他在各群之间来回。
+
+> The drum sets the pace: the group beside it walks with the army.
+zh 鼓声定下步伐：鼓手身旁的那群人跟着军队走。
+
+> Without the drum the group falls back to a walk.
+zh 没有鼓声，那群人又慢了下来。
+
+> Keep the drum where the children are.
+zh 让鼓手待在孩子们身边。
+
+> A raid out of the forest on the column. They go for the people.
+zh 森林里冲出一队敌人袭击队伍。它们冲着百姓去了。
+
+> Riders to the flank! Do not chase them into the trees.
+zh 骑手去侧翼！不要追进树林。
+
+> More come down the road behind the column.
+zh 更多敌人沿大路从队伍后方追来。
+
+> A group reaches the port and goes down to the quay.
+zh 一群人到达港口，走下码头。
+
+> One of the groups is gone. Nobody of it reached the ships.
+zh 有一群人没了。他们中没有一个人到达船上。
+
+> There are more of them in the pass on the road ahead. The people stop before it and wait until it is clear.
+zh 前方路上的山口里还有更多敌人。百姓在山口前停下，等它被清理干净。
+
+> Line, forward through the people. Clear the pass, or they walk into it.
+zh 战线，穿过人群向前。清理山口，否则他们会走进去。
+
+> The pass is clear. The people go on through it.
+zh 山口已清理。百姓继续穿过山口。
+
+> The people will not wait any longer with the pursuit behind them. They go into the pass.
+zh 追兵就在身后，百姓不肯再等了。他们走进了山口。
+
+> The port. The ships lie off the quay. Hold the bluff before it until they sail; every group must be down on the quay by then.
+zh 港口到了。船只停在码头外。守住码头前的高崖直到船只起航；在那之前每一群人都必须下到码头。
+
+> Guns on the bluff. The harbour's Barracks is ours: spend the treasury on men, it will not sail with us.
+zh 大炮上高崖。港口兵营归我们了：把国库花在人手上，它不会跟我们一起上船。
+
+> They come at the bluff.
+zh 它们冲向高崖了。
+
+> Count them aboard. All of them. I want the number for the King, not a guess.
+zh 清点上船的人数。所有人。我要给国王一个数字，不是猜测。
+
+> Every group still walking is aboard. The last boats wait for the army: hold the bluff a little longer.
+zh 还在路上的每一群人都已登船。最后几艘小船在等军队：再守一会儿高崖。
+
+> The ships sail. The army goes down to the boats last, the guns spiked on the bluff.
+zh 船只起航。军队最后一批登上小船，高崖上的大炮已钉死炮门。
+
+> The harbour fort is broken. No ship can load under the fire on the quay.
+zh 港口要塞被摧毁了。码头处在炮火之下，没有船能装载。
+
+> The ships sail with too few aboard. Most of Brazil's people are still on the road.
+zh 船只起航时登船的人太少。巴西的大多数百姓还在路上。
+
+> It is nothing. Help me onto the gun carriage and keep walking.
+zh 没什么。扶我上炮车，继续走。
+
+> Yours come out at the edge. The army holds the ford; its outposts are falling back across it with their families.
+zh 你的部队从地图边缘出现。军队守着渡口；它的前哨正带着家眷从渡口撤回。
+
+> When the front breaks the people walk to the ships in three groups. Catch them on the road.
+zh 战线崩溃时，百姓会分三群走向船只。在路上截住他们。
+
+> More of yours come out at the edge.
+zh 更多你的部队从地图边缘出现。
+
+> The front breaks. The column leaves the ford for the coast.
+zh 战线崩溃了。队伍离开渡口，前往海岸。
+
+> The first of them reach the port. The ships sail before long.
+zh 第一批人到达了港口。船只很快就要起航。
+
+> The ships sail half empty. The people are still on the road.
+zh 船只半空着起航。百姓还在路上。
+
+> The ships sail full. The road to the sea is empty.
+zh 船只满载起航。通往大海的路空了。
+
+> We brought most of them out. I have the number in my hand: {aboard} of {people_n}.
+zh 我们把大多数人带了出来。数字就在我手上：{aboard}/{people_n}。
+
+> We brought some of them out. The rest are on that road still. I wrote the number down: {aboard} of {people_n}.
+zh 我们带出了一部分人。其余的人还在那条路上。我把数字写了下来：{aboard}/{people_n}。
+
+> We brought too few of them out. I will carry that number to my grave: {aboard} of {people_n}.
+zh 我们带出来的人太少了。这个数字我会带进坟墓：{aboard}/{people_n}。
+
+> From the deck the coast looked as it always had. Green to the water. You would not have known.
+zh 从甲板上看，海岸还是老样子。绿色一直延伸到水边。你根本看不出来。
+
+> That was Brazil. We had held it for three hundred years, and we left it in a season.
+zh 那就是巴西。我们守了它三百年，却在一个季节里离开了它。
+
+> And by then it was already in the ships' holds, on its way to the rest of the world.
+zh 而那时，它已经在船舱里，正驶向世界的其他地方。
+
+> That is not how it went. Ruggieri brought them to the ships. But I have kept this page.
+zh 事情并非如此。鲁杰里把他们送上了船。但我留着这一页。
+
+> The ships sailed half empty, and the road to the sea stayed full.
+zh 船只半空着起航，通往大海的路上依然满是人。
+
+> Rome, the present. The King at the war map.
+zh 罗马，现在。国王站在战争地图前。
+
+> The column to the coast, 2781.
+zh 前往海岸的队伍，2781年。
+
+> The ford, the front breaking.
+zh 渡口，战线正在崩溃。
+
+> The last bluff over the harbour.
+zh 港口上方最后的高崖。
+
+> The ships at the quay.
+zh 码头边的船只。
+
+> Brazil, 2781. You are General Ruggieri and the army of Brazil: the line, the riders, two guns, a Powder Wagon and a Drummer. The front fought second at the crossing has grown past holding: bring the people out to the ships.
+zh 巴西，2781年。你是鲁杰里将军与巴西军：战线、骑手、两门炮、一辆火药车和一名鼓手。在渡口后打的那条战线已经守不住了：把百姓送上船。
+
+> First hold the ford while the outposts fall back. Then walk the people down the road to the port in three groups: a group keeps the army's pace with the Drummer beside it. Last, hold the bluff before the quay until the ships sail.
+zh 先在前哨撤退时守住渡口。然后让百姓分三群沿路走到港口：有鼓手在旁的一群能跟上军队的步伐。最后，守住码头前的高崖直到船只起航。
+
+> At least two in five of the people must be aboard, and the harbour fort must stand.
+zh 至少五分之二的百姓必须登船，且港口要塞必须屹立。
+
+> Brazil, 2781. You are what the army fought second at the crossing: the swarm on the river road, or the city's machines on the southern road.
+zh 巴西，2781年。你是军队在渡口后打的那一方：河流大道上的兽群，或南方大道上城市的机器。
+
+> A column of the Crown walks the people of a whole country to the ships. Keep more than half of them from the ships, or break the harbour fort.
+zh 一支王冠的队伍正护送一整个国家的百姓走向船只。让过半百姓上不了船，或摧毁港口要塞。
+
+> The Ships Sail
+zh 船只起航
+
+> {aboard} of Brazil's {people_n} people aboard.
+zh 已有 {aboard} 人登船（巴西百姓共 {people_n} 人）。
+
+> Most of them came out.
+zh 大多数人出来了。
+
+> Some of them came out.
+zh 一部分人出来了。
+
+> Too few came out.
+zh 出来的人太少了。
+
+> The Road Stays Full
+zh 路上依然满是人
+
+> Only {aboard} of {people_n} reached the ships.
+zh 只有 {aboard}/{people_n} 人到达了船上。
+
+> Ruggieri brought most of Brazil's people to the ships. He sent me the number, not a guess.
+zh 鲁杰里把巴西的大多数百姓送上了船。他寄给我的是数字，不是猜测。
+
+> Ruggieri brought some of Brazil's people out. The rest are on that road still.
+zh 鲁杰里带出了巴西的一部分百姓。其余的人还在那条路上。
+
+> Ruggieri brought too few of Brazil's people out. He has not forgiven himself, and I have not asked him to.
+zh 鲁杰里带出的巴西百姓太少了。他没有原谅自己，我也没有要求他原谅。
+
+> Aboard, off the coast of Brazil. The army is at sea with the people it could carry. The guns are spiked on the bluff.
+zh 船上，巴西海岸外。军队带着它能载走的百姓出海了。高崖上的大炮已钉死炮门。

@@ -1,0 +1,22 @@
+# Simplified Chinese for tools/i18n/31_grub_sacrifice.txt (see docs/more_languages.md)
+
+> %s. Four things make the Brood Mother lay faster, and they add up: her growth STAGE; every FATHER near her (as in some real lizards, the males' presence speeds the female's eggs: +%d%% each); every Mound Turtle rooted on NEW GROUND, %d tiles or more from her and from the other counted ones (their chimneys pump scent into the swamp water: she tastes new territory and lays more: +%d%% each, up to %d); and her VETERANCY: every harvest a grub brings her is 1 veterancy, +%d%% each, up to %d. Turtles at home give supply and swamp only.
+zh %s。有四个因素让巢母产卵更快，且可叠加：它的成长阶段；它附近的每只父兽（与某些真实的蜥蜴一样，雄性在场会加快雌性产卵：每只 +%d%%）；每只扎根于新地盘的丘龟，距它和其他已计入的丘龟 %d 格以上（它们的烟囱把气味泵入沼泽水中：它尝到新领地的味道，产卵更多：每只 +%d%%，最多 %d 只）；以及它的老练：幼虫每带来一次收割就是 1 点老练，每点 +%d%%，最多 %d 点。留在家中的丘龟只提供补给和沼泽。
+
+> veterancy %d
+zh 老练 %d
+
+> VETERANCY %d · EGGS +%d%%
+zh 老练 %d · 卵 +%d%%
+
+> Her veterancy
+zh 它的老练
+
+> Every harvest a grub delivers to the Brood Mother (a body of either side, wrapped on the field) gives her 1 veterancy: she lays %d%% faster for each, up to %d (+%d%%). She has %d. It adds to her other levers.
+zh 幼虫每向巢母送来一次收割（战场上包裹的任一方尸体），它就获得 1 点老练：每点产卵加快 %d%%，最多 %d 点（+%d%%）。它现有 %d 点。与其他因素叠加。
+
+> Her laying is +%d%% from harvests.
+zh 收割使它的产卵速度 +%d%%。
+
+> The grubs wrap every body nearby (friend or foe) in a cocoon and carry it to the Brood Mother as spoils (4 for each point of its supply, 2 for each kill it made); each harvest makes her lay 1% faster (up to 50%). Bodies rot after 2 minutes.
+zh 幼虫把附近每具尸体（敌我皆可）包进茧中，作为腐肉运到巢母处（尸体每点补给 4，它每次击杀 2）；每次收割使它产卵加快 1%（最多 50%）。尸体 2 分钟后腐烂。

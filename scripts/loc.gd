@@ -14,10 +14,18 @@ class_name Loc
 ## again when the language changes. Text drawn by hand (draw_string) must go through Loc.t.
 ## Voice lines and music stay English except where assets/voice_<code>/ exists (Sfx).
 
-const LANGS := ["en", "pt", "es"]
-const LOCALE := {"en": "en", "pt": "pt_BR", "es": "es_ES"}
+## The languages, from the one list scripts/lang/languages.gd (Languages.LIST).
+static var LANGS: Array = Languages.codes()
+static var LOCALE: Dictionary = _map("locale")
 ## Each language's own name (shown as is; never translated).
-const NATIVE := {"en": "English", "pt": "Português", "es": "Español"}
+static var NATIVE: Dictionary = _map("name")
+
+
+static func _map(field: String) -> Dictionary:
+	var d := {}
+	for e: Dictionary in Languages.LIST:
+		d[e["code"]] = e[field]
+	return d
 
 static var lang := "en"
 static var _dict := {}
@@ -35,13 +43,19 @@ static var misses := {}
 static func table(code: String) -> Dictionary:
 	if _tables.has(code):
 		return _tables[code]
+	_tables[code] = lang_const(code, "lang", "T")
+	return _tables[code]
+
+
+## A generated table of one language: scripts/lang/<kind>_<code>.gd's constant `name` ({} when there is none:
+## English, or a language without that file yet).
+static func lang_const(code: String, kind: String, name: String) -> Dictionary:
 	var d := {}
-	match code:
-		"pt":
-			d = LangPt.T
-		"es":
-			d = LangEs.T
-	_tables[code] = d
+	var path := "res://scripts/lang/%s_%s.gd" % [kind, code]
+	if code != "en" and ResourceLoader.exists(path):
+		var sc: Script = load(path)
+		if sc != null:
+			d = sc.get_script_constant_map().get(name, {})
 	return d
 
 
@@ -50,16 +64,19 @@ static func set_lang(code: String) -> void:
 	if not LANGS.has(code):
 		code = "en"
 	lang = code
+	_plural_s = Languages.plural_s(code)
 	_dict = table(code)
 	_cache.clear()
 	_build_patterns()
 	if _trans == null:
-		_trans = LocTranslation.new()
-		_trans.locale = "pt_BR"
-		TranslationServer.add_translation(_trans)
-		var t2 := LocTranslation.new()
-		t2.locale = "es_ES"
-		TranslationServer.add_translation(t2)
+		for c: String in LANGS:
+			if c == "en":
+				continue
+			var tr := LocTranslation.new()
+			tr.locale = LOCALE[c]
+			TranslationServer.add_translation(tr)
+			if _trans == null:
+				_trans = tr
 	TranslationServer.set_locale(LOCALE[code])
 
 
@@ -171,6 +188,7 @@ static func _t(s: String) -> String:
 
 
 static var _ph: RegEx = null
+static var _plural_s := true
 
 
 static func _pattern(s: String) -> String:
@@ -265,6 +283,8 @@ static func _fill(tpl: String, kinds: Array, m: RegExMatch) -> String:
 		out += tpl.substr(at, pm.get_start() - at).replace("%%", "%")
 		if n < kinds.size():
 			var piece := m.get_string(n + 1)
+			if kinds[n] == "s" and (piece == "s" or piece == "es") and not _plural_s:
+				piece = ""          # (no plural endings in this language: "问题s" was shown, more-languages)
 			out += t(piece) if kinds[n] == "s" else piece
 		n += 1
 		at = pm.get_end()

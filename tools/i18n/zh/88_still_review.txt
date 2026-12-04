@@ -1,0 +1,139 @@
+# Simplified Chinese for tools/i18n/88_still_review.txt (see docs/more_languages.md)
+
+> STILLS VIEWER
+zh 插画查看器
+
+> SHOW PICTURE REPORT BUTTON
+zh 显示图片报告按钮
+
+> A small flag on the campaign's paintings: report something that looks wrong in the picture in front of you. Your report stays on this device; nothing is sent by itself.
+zh 战役插画上的一面小旗：报告你眼前画面中看起来不对的地方。报告只保存在本设备上，不会自动发送。
+
+> Report a problem in this picture
+zh 报告这幅图中的问题
+
+> Draw round what looks wrong in this picture, pick what kind of problem it is and write what it should be instead. Nothing is sent by itself: you copy the report and post it yourself.
+zh 在这幅图中圈出看起来不对的地方，选择问题类型，并写下应该是什么样。不会自动发送：你复制报告后自行发布。
+
+> ‹ PREVIOUS
+zh ‹ 上一张
+
+> NEXT ›
+zh 下一张 ›
+
+> DRAW A MARK
+zh 画标记
+
+> OVAL
+zh 椭圆
+
+> LASSO
+zh 套索
+
+> MARKS
+zh 标记
+
+> EXTRA OR MISSING LIMB
+zh 肢体多余或缺失
+
+> WRONG HANDS OR FINGERS
+zh 手或手指错误
+
+> FACE
+zh 面部
+
+> EXTRA OR MISSING WEAPON
+zh 武器多余或缺失
+
+> WRONG UNIFORM OR COLOUR
+zh 制服或颜色错误
+
+> WRONG ERA OR OBJECT
+zh 时代或物件错误
+
+> TEXT OR LETTERING
+zh 文字或字样
+
+> CREATURE ANATOMY
+zh 生物结构
+
+> PERSPECTIVE OR SCALE
+zh 透视或比例
+
+> WHAT IT SHOULD BE INSTEAD
+zh 应该是什么样
+
+> For example: two hands on the musket, not three
+zh 例如：双手握火枪，而不是三只手
+
+> What should it be instead?
+zh 应该是什么样？
+
+> DELETE THIS MARK
+zh 删除此标记
+
+> SAVE REPORT
+zh 保存报告
+
+> OPEN THE DISCORD
+zh 打开 Discord
+
+> EXPORT ALL REPORTS
+zh 导出全部报告
+
+> Keys: B box, O oval, L lasso, M move, F fit, Delete removes the chosen mark, Esc closes.
+zh 按键：B 方框，O 椭圆，L 套索，M 移动，F 适应，Delete 删除所选标记，Esc 关闭。
+
+> Nothing marked: nothing kept.
+zh 没有标记：未保存任何内容。
+
+> Saved: %s
+zh 已保存：%s
+
+> Thank you! Your report is kept on this device. Press COPY REPORT, then post it on our Discord with the saved picture.
+zh 谢谢！你的报告已保存在本设备上。按「复制报告」，然后将其与保存的图片一起发到我们的 Discord。
+
+> The report is copied: paste it where you like.
+zh 报告已复制：可粘贴到任意位置。
+
+> Thank you! Paste the report on our Discord with the saved picture.
+zh 谢谢！请将报告与保存的图片一起粘贴到我们的 Discord。
+
+> %d reports exported to %s (the text of them all is copied too).
+zh 已导出 %d 份报告至 %s（所有报告的文字也已复制）。
+
+> No marks yet: pick BOX, OVAL or LASSO and draw round a problem on the picture.
+zh 尚无标记：选择方框、椭圆或套索，在图片上圈出问题。
+
+> MARK %d
+zh 标记 %d
+
+> REVIEWED ✓
+zh 已审阅 ✓
+
+> MARK AS REVIEWED
+zh 标为已审阅
+
+> This picture is not in the game.
+zh 这幅图不在游戏中。
+
+> The stills viewer is switched off in this build.
+zh 此版本已关闭插画查看器。
+
+> EXPORT ALL
+zh 全部导出
+
+> For the designer only (removed at release). Open a still to mark what the painter got wrong: draw round it, pick the kind of problem and write what you want instead. EXPORT ALL gathers every report for Claude.
+zh 仅供设计者使用（发布时移除）。打开一幅插画，标出画师画错的地方：圈出它，选择问题类型，写下你想要的样子。「全部导出」会为 Claude 汇总所有报告。
+
+> UNMARKED
+zh 未标记
+
+> REVIEWED
+zh 已审阅
+
+> %d stills · %d marked · %d reviewed
+zh %d 幅插画 · %d 已标记 · %d 已审阅
+
+> No still fits this filter.
+zh 没有符合此筛选的插画。

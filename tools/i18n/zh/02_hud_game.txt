@@ -1,0 +1,2101 @@
+# Simplified Chinese for tools/i18n/02_hud_game.txt (see docs/more_languages.md)
+
+> Get ready
+zh 准备
+
+> map view
+zh 地图视图
+
+> command card
+zh 命令面板
+
+> One-finger drag now %s.
+zh 单指拖动现在：%s。
+
+> moves the view
+zh 移动视角
+
+> PRODUCTION
+zh 生产
+
+> (nothing in production)
+zh （没有正在生产的项目）
+
+> VIEW
+zh 视角
+
+> (out)
+zh （离开）
+
+> PLACE
+zh 放置
+
+> END
+zh 终点
+
+> ROTATE
+zh 旋转
+
+> Gates now face %s.
+zh 栅门现在朝向%s。
+
+> Gates face %s off the palisade; this one follows its line.
+zh 栅门朝木栅外的%s方向；这一扇沿其线条朝向。
+
+> CANCEL
+zh 取消
+
+> DROP HERE
+zh 在此放下
+
+> Not enough %s.
+zh %s不足。
+
+> Limit reached: one Brood Pen per Burrow; raise another Burrow.
+zh 已达上限：每个地穴只能有一个巢栏；请再建一个地穴。
+
+> Limit reached: expand with another %s.
+zh 已达上限：请再建一个%s来扩张。
+
+> MORE
+zh 更多
+
+> MOVE
+zh 移动
+
+> ATTACK
+zh 攻击
+
+> STOP
+zh 停止
+
+> PATROL
+zh 巡逻
+
+> BUILD
+zh 建造
+
+> REPAIR
+zh 修理
+
+> Automatic repair on: idle workers fix damaged buildings nearby by themselves, before going back to work.
+zh 自动修理已开启：空闲工人会自行修理附近受损的建筑，然后再回去工作。
+
+> Automatic repair off.
+zh 自动修理已关闭。
+
+> Tap a damaged building (or wall) to repair it.
+zh 点按受损的建筑（或城墙）进行修理。
+
+> HOLD
+zh 坚守
+
+> WORK
+zh 工作
+
+> Workers go back to work on their own.
+zh 工人会自行回去工作。
+
+> Automatic work off: these workers wait for orders.
+zh 自动工作已关闭：这些工人会等待命令。
+
+> HARVEST
+zh 收集
+
+> Harvesting: these grubs gather the fallen around here and carry them home as spoils.
+zh 收集中：这些幼虫会收集附近的尸体，作为腐肉运回家。
+
+> SACRIFICE
+zh 献祭
+
+> %d offered up: they go to the nearest Brood Pen (+%d spoils).
+zh 已献祭 %d 只：它们前往最近的巢栏（+%d 腐肉）。
+
+> Needs a Brood Pen.
+zh 需要巢栏。
+
+> UNLIMBER
+zh 卸架
+
+> LIMBER
+zh 挂车
+
+> ROOT
+zh 扎根
+
+> UPROOT
+zh 拔根
+
+> DEPLOY
+zh 展开
+
+> PACK
+zh 收起
+
+> UNLOCK
+zh 解锁
+
+> LOCK
+zh 锁定
+
+> Gate unlocked: your units pass again.
+zh 栅门已解锁：你的单位可以再次通过。
+
+> Gate locked: nobody can pass, yours included, until you unlock it.
+zh 栅门已锁定：任何人都无法通过，包括你的单位，直到你解锁为止。
+
+> Gate turned. It stays this way.
+zh 栅门已转向，将保持此朝向。
+
+> ABANDON
+zh 放弃
+
+> DEMOLISH
+zh 拆除
+
+> Press DEMOLISH again to pull it down.
+zh 再按一次「拆除」即可拆掉它。
+
+> STOP UPGRADE
+zh 停止升级
+
+> Stop growing into a %s
+zh 停止成长为%s
+
+> Stop the upgrade: all of its price is paid back.
+zh 停止升级：全额退还费用。
+
+> Upgrade to %s cancelled: paid back.
+zh 升级为%s已取消：费用已退还。
+
+> Upgrade to %s
+zh 升级为%s
+
+> Your %s is growing into a %s.
+zh 你的%s正在成长为%s。
+
+> Training %s automatically.
+zh 正在自动训练%s。
+
+> Automatic training off.
+zh 自动训练已关闭。
+
+> RALLY
+zh 集结
+
+> GRUBS
+zh 幼虫
+
+> %s research cancelled: paid back.
+zh %s研究已取消：费用已退还。
+
+> Needs a Barracks, an Armoury or a Powder Wagon to refit at.
+zh 需要兵营、军械库或火药车才能换装。
+
+> reload %d%% faster than a plain musket
+zh 装填速度比普通火枪快 %d%%
+
+> %s: +%d armour, +%d health (%s)
+zh %s：+%d 护甲，+%d 生命（%s）
+
+> armour (
+zh 护甲（
+
+> by kind
+zh 按种类
+
+> the socket bayonet (+%d bayonet damage, thrusts %d%% faster)
+zh 套管刺刀（刺刀伤害 +%d，突刺快 %d%%）
+
+> the shot pouch (%d shots instead of %d; he fills it at any powder source)
+zh 弹药袋（%d 发弹药，原为 %d；可在任意火药来源补充）
+
+> Refit: %s   (%s a man)
+zh 换装：%s   （每人 %s）
+
+> %d of them lack it: each pays, walks to the nearest Barracks, Armoury or Powder Wagon and gets %s there (%d s). Another order calls it off, paid back.
+zh 其中 %d 人尚未具备：每人付费后前往最近的兵营、军械库或火药车，在那里获得%s（%d 秒）。下达其他命令即取消，费用退还。
+
+> Queued: they get refitted after their current orders (%s).
+zh 已排队：他们会在完成当前命令后换装（%s）。
+
+> %d soldier%s off to be refitted: %s.
+zh %d 名士兵%s前去换装：%s。
+
+> AUTO REFIT
+zh 自动换装
+
+> Auto refit (glowing = on)
+zh 自动换装（发光 = 开启）
+
+> Idle soldiers within %d tiles of it get the upgrades researched that they lack, each paying the fee (if you can afford it).
+zh 其周围 %d 格内的空闲士兵会获得已研究但尚未具备的升级，各自支付费用（若负担得起）。
+
+> Auto refit on: idle soldiers nearby get their upgrades here, paying the fees.
+zh 自动换装已开启：附近的空闲士兵会在此获得升级并支付费用。
+
+> Auto refit off.
+zh 自动换装已关闭。
+
+> LOAD
+zh 登乘
+
+> Climbing in: the balloon comes down and holds still until they're aboard.
+zh 正在登乘：气球会降下并保持不动，直到他们登上。
+
+> Tap the Musketeers or Labourers to take aboard.
+zh 点按要登乘的火枪手或劳工。
+
+> The basket is full.
+zh 吊篮已满。
+
+> UNLOAD
+zh 卸下
+
+> Tap where to let them off (or DROP HERE).
+zh 点按卸下的位置（或点「在此放下」）。
+
+> Nobody aboard.
+zh 没有人在上面。
+
+> RESTOCK
+zh 补给
+
+> Flying to the nearest powder: the pilot hauls kegs up on a rope until the store is full.
+zh 飞往最近的火药处：驾驶员用绳索吊起火药桶，直到储备装满。
+
+> No Powder Wagon, Mill, Barracks or Town Hall to restock from.
+zh 没有可补给的火药车、磨坊、兵营或市政厅。
+
+> The powder store is full.
+zh 火药储备已满。
+
+> STORM
+zh 风暴
+
+> Not enough charge: recharge inside a Clockwork field.
+zh 电量不足：请在发条力场内充电。
+
+> Miasma isn't ready yet.
+zh 瘴气尚未就绪。
+
+> Not enough spoils.
+zh 腐肉不足。
+
+> MIASMA
+zh 瘴气
+
+> FOG
+zh 雾
+
+> Not enough energy: FOG needs %d.
+zh 能量不足：雾需要 %d。
+
+> TONGUE
+zh 长舌
+
+> Not enough energy: TONGUE needs %d.
+zh 能量不足：长舌需要 %d。
+
+> HOLD FIRE
+zh 停火
+
+> Hold fire: they keep their pistols loaded.
+zh 停火：他们保留已装填的手枪。
+
+> Pistols free: they fire by themselves.
+zh 自由开枪：他们会自行开火。
+
+> Hold fire: they shoot only at what you order them to attack.
+zh 停火：只射击你下令攻击的目标。
+
+> Fire at will: they shoot by themselves.
+zh 自由开火：他们会自行射击。
+
+> HOLD GAS
+zh 憋气
+
+> SPIT
+zh 喷吐
+
+> COURIER
+zh 信使
+
+> Courier: idle Ornithopters fetch batteries and wind up constructs that ran down.
+zh 信使：空闲的扑翼机会去取电池，为耗尽的构造体上弦。
+
+> Courier off.
+zh 信使已关闭。
+
+> OVERLOAD
+zh 超载
+
+> No battery: an Ornithopter on COURIER fetches one from an energy building.
+zh 没有电池：处于信使模式的扑翼机会从能源建筑取一块。
+
+> BRACE
+zh 架盾
+
+> ~ BRACE
+zh ~ 架盾
+
+> LAND
+zh 降落
+
+> TAKE OFF
+zh 起飞
+
+> SUPPLY
+zh 补给
+
+> The Town Hall's haulers bring kegs from the Powder Mill while the wagon has room.
+zh 只要马车还有空间，市政厅的运马工就会从火药磨坊运来火药桶。
+
+> Supply off: no more keg runs.
+zh 补给已关闭：不再运送火药桶。
+
+> Keeps %d horse%s: the Town Hall's haulers bring spares.
+zh 保留 %d 匹马%s：市政厅的运马工会带来备用马。
+
+> Keeps no spare horses.
+zh 不保留备用马。
+
+> CANISTER
+zh 霰弹
+
+> ROUND SHOT
+zh 实心弹
+
+> ADVANCED
+zh 高级
+
+> ARMOUR
+zh 盔甲
+
+> MATCHLOCK
+zh 火绳枪
+
+> FLINTLOCK
+zh 燧发枪
+
+> CAPLOCK
+zh 击发枪
+
+> BAYONET
+zh 刺刀
+
+> POUCH
+zh 弹药袋
+
+> LEAD
+zh 牵马
+
+> RELEASE
+zh 放开
+
+> MOUNT
+zh 上马
+
+> DISMOUNT
+zh 下马
+
+> RELEASE HORSE
+zh 放开马匹
+
+> HARNESS
+zh 套马
+
+> Can't train that here.
+zh 无法在此训练。
+
+> Training %s automatically in every building that can.
+zh 正在所有可训练的建筑中自动训练%s。
+
+> Not enough gold.
+zh 金币不足。
+
+> Each grub becomes one building: every selected grub already has one.
+zh 每只幼虫变成一座建筑：所选幼虫都已分配了建筑。
+
+> Now pick where it ends (the same spot for a single piece).
+zh 然后选择终点（单段则选同一位置）。
+
+> Nothing could be placed there.
+zh 那里无法放置任何东西。
+
+> RESUME
+zh 继续
+
+> MINIMAP
+zh 小地图
+
+> SURRENDER
+zh 投降
+
+> QUIT TO MENU
+zh 退出到菜单
+
+> type, Enter sends, Esc cancels
+zh 输入，Enter 发送，Esc 取消
+
+> QUICK CHAT
+zh 快捷聊天
+
+> %d energy (%s batteries stored)
+zh %d 能量（存有 %s 块电池）
+
+> P%d %s   %d %s · %d %s · %d/%d supply
+zh P%d %s   %d %s · %d %s · %d/%d 补给
+
+> APM %d
+zh APM %d
+
+> DRAG
+zh 拖动
+
+> BOX
+zh 框选
+
+> PAN
+zh 平移
+
+> Tap where to move
+zh 点按要移动的位置
+
+> Tap a target or place to attack-move
+zh 点按目标或位置进行攻击移动
+
+> Tap the rally point
+zh 点按集结点
+
+> Tap the enemy to lash with the tongue
+zh 点按敌人用长舌抽打
+
+> Tap where to cast the %s
+zh 点按释放%s的位置
+
+> storm (it stuns your own units too)
+zh 风暴（也会击晕你自己的单位）
+
+> fog (shots from or into it miss half the time, yours too)
+zh 雾（从雾中或向雾中射击有一半会落空，你的也一样）
+
+> healing miasma
+zh 治疗瘴气
+
+> Tap where new soldiers gather
+zh 点按新士兵的集结位置
+
+> Tap a Feeding Pit (or a spot) for new grubs
+zh 点按进食坑（或某处）作为新幼虫的去处
+
+> Tap
+zh 点按
+
+> Click
+zh 点击
+
+> (right-click or Esc cancels)
+zh （右键或 Esc 取消）
+
+> Click to build (Shift-click: queue more), right-click or Esc cancels
+zh 点击建造（Shift 点击：排队更多），右键或 Esc 取消
+
+> Drag to position, tap again or PLACE to build
+zh 拖到合适位置，再点一次或点「放置」建造
+
+> Click where the wall starts
+zh 点击城墙起点
+
+> Click where it ends
+zh 点击终点
+
+> Drag to where the wall starts, then START
+zh 拖到城墙起点，然后点「开始」
+
+> Drag to where it ends, then END
+zh 拖到终点，然后点「终点」
+
+> Tap anything to see what it is  (? again: cancel)
+zh 点按任何东西查看它是什么  （再按 ? 取消）
+
+> PAUSED
+zh 已暂停
+
+> (loose)
+zh （无主）
+
+> %d/%d horse%s%s
+zh %d/%d 匹马%s%s
+
+> +%d%% speed
+zh 速度 +%d%%
+
+> Seasoned horse (rank %d)
+zh 老练的马（等级 %d）
+
+> Working at the %s.
+zh 正在%s工作。
+
+> Hauling food worth %d to the %s.
+zh 正在把价值 %d 的食物运往%s。
+
+> Burrow
+zh 地穴
+
+> Feeding at the pit: takes half damage.
+zh 在坑边进食：受到的伤害减半。
+
+> Bandaging a soldier.
+zh 正在为士兵包扎。
+
+> Raising a fallen soldier...
+zh 正在救起倒下的士兵……
+
+> Going to raise a fallen soldier.
+zh 前去救起倒下的士兵。
+
+> Under the cross for %d s: no bandage or raising meanwhile, and if he falls now he's gone for good.
+zh 十字架下 %d 秒：期间无法包扎或救人；若此时倒下，他将永远离去。
+
+> Packed: it rolls, can't fire. DEPLOY to fire.
+zh 已收起：可移动，不能开火。展开后才能开火。
+
+> Deploying...
+zh 正在展开……
+
+> Set up: lobs shells 5 to 11 tiles (over walls) at anything your side can see.
+zh 已架设：向你方可见的任何目标抛射 5 到 11 格的榴弹（可越过城墙）。
+
+> Packing up...
+zh 正在收起……
+
+> Shells %d/%d%s
+zh 榴弹 %d/%d%s
+
+> (OUT: refill at a Mill, Barracks, Hall or Wagon)
+zh （耗尽：到磨坊、兵营、主基地或火药车补充）
+
+> Limbered: the horse tows it. UNLIMBER to fire.
+zh 已挂车：由马拖动。卸架后才能开火。
+
+> Unlimbering...
+zh 正在卸架……
+
+> Set up: %s loaded. Fires at anything your side can see.
+zh 已架设：装填%s。向你方可见的任何目标开火。
+
+> round shot
+zh 实心弹
+
+> Limbering up...
+zh 正在挂车……
+
+> Powder %d/%d%s
+zh 火药 %d/%d%s
+
+> Loose: nobody's horse. A man who can lead horses takes it by walking up; the Brood can kill it.
+zh 无主：没人的马。能牵马的人走过去即可牵走；巢群可以杀死它。
+
+> A %s is coming for it.
+zh 一名%s正前来牵它。
+
+> Led by a %s.
+zh 由一名%s牵着。
+
+> Going to the %s, to be hitched there.
+zh 前往%s，在那里拴好。
+
+> Hitched at the %s till its rider or gun comes out: it can't be hurt or taken.
+zh 拴在%s，等骑手或火炮出来：期间不会受伤，也不会被夺走。
+
+> Going to be harnessed to the %s.
+zh 即将套到%s上。
+
+> Grazing, unattended: keep a man by it, or an enemy man can steal it.
+zh 无人看管地吃草：让人守在旁边，否则敌人可能把它偷走。
+
+> Seasoning %d/%d tiles. Heals by itself.
+zh 磨练 %d/%d 格。会自行恢复。
+
+> Fully seasoned. Heals by itself.
+zh 已完全磨练。会自行恢复。
+
+> NO HORSE: it can't move (HARNESS one).
+zh 没有马：无法移动（套一匹马）。
+
+> Fires from where it stands.
+zh 在原地开火。
+
+> It still supplies.
+zh 仍可提供补给。
+
+> Rides fast; dismounts to fire. Powder %d/%d · reload %s (waits while he rides)
+zh 骑行迅速；下马开火。火药 %d/%d · 装填 %s（骑行时暂停）
+
+> %.1f s left
+zh 剩余 %.1f 秒
+
+> Unarmed scout: very fast, sees far.
+zh 无武装的侦察兵：速度极快，视野很远。
+
+> Reload %.1f s
+zh 装填 %.1f 秒
+
+> Reload %.1f/%.1f s
+zh 装填 %.1f/%.1f 秒
+
+> Powder 0/%d OUT: bayonet only · %s
+zh 火药 0/%d 耗尽：只能用刺刀 · %s
+
+> Powder %d/%d · %s
+zh 火药 %d/%d · %s
+
+> Powder %d/%d shots · SUPPLY %s%s · blows up when destroyed
+zh 火药 %d/%d 发 · 补给 %s%s · 被摧毁时会爆炸
+
+> (%d kegs on the way)
+zh （%d 桶在路上）
+
+> Walking: can't attack. ROOT her to lob spit blobs.
+zh 行走中：无法攻击。让她扎根才能抛射唾液团。
+
+> Rooting...
+zh 正在扎根……
+
+> Rooted: lobs spit blobs and spreads swamp.
+zh 已扎根：抛射唾液团并扩散沼泽。
+
+> Uprooting...
+zh 正在拔根……
+
+> Miasma ready in %ds.
+zh 瘴气 %d 秒后就绪。
+
+> Energy %d / %d (FOG %d, TONGUE %d, MIASMA %d) · fills %s
+zh 能量 %d / %d（雾 %d，长舌 %d，瘴气 %d）· 恢复%s
+
+> twice as fast on swamp (now)
+zh 在沼泽上快一倍（当前）
+
+> faster on swamp
+zh 在沼泽上更快
+
+> Aiming its tongue: %.1f s (don't move it!)
+zh 正在瞄准舌头：%.1f 秒（别移动它！）
+
+> Charge %d / %d (a storm costs %d). %s
+zh 电量 %d / %d（一次风暴消耗 %d）。%s
+
+> Recharging in the field.
+zh 正在力场中充电。
+
+> Full.
+zh 已满。
+
+> Bring it into a Clockwork field to recharge.
+zh 将其带入发条力场充电。
+
+> No charge yet: the Armoury drills the Cavalry Charge.
+zh 尚无冲锋：军械库可训练骑兵冲锋。
+
+> Charge ready: the next blow hits double and throws the enemy back.
+zh 冲锋就绪：下一击造成双倍伤害并击退敌人。
+
+> Gallop about 2 s and the next blow is a charge.
+zh 疾驰约 2 秒，下一击即为冲锋。
+
+> Sabre up close. MOUNT a horse to ride.
+zh 近身用马刀。上马即可骑行。
+
+> Packed: rolls, can't fire. DEPLOY to fight.
+zh 已收起：可移动，不能开火。展开后才能作战。
+
+> Deployed: powers constructs nearby and zaps enemies.
+zh 已展开：为附近的构造体供能并电击敌人。
+
+> Powder store %d/%d
+zh 火药储备 %d/%d
+
+> coming down: %d climbing in
+zh 正在下降：%d 人登乘中
+
+> hauling a keg up (%.1f s)
+zh 正在吊起火药桶（%.1f 秒）
+
+> off to restock
+zh 前去补给
+
+> pilot only: LOAD Musketeers to fight
+zh 仅有驾驶员：登乘火枪手才能作战
+
+> low: RESTOCK at a Wagon, Mill, Barracks or Hall
+zh 不足：到火药车、磨坊、兵营或主基地补给
+
+> %d/%d aboard
+zh 已登乘 %d/%d
+
+> Flying: hunts flyers with spines. LAND to fight on the ground.
+zh 飞行中：用尖刺猎杀飞行单位。降落后可在地面作战。
+
+> Looking for open ground to land on...
+zh 正在寻找可降落的空地……
+
+> Landing...
+zh 正在降落……
+
+> Landed: walks and bites ground units; anything can hit it. TAKE OFF to fly.
+zh 已降落：行走并撕咬地面单位；任何单位都能攻击它。起飞后可飞行。
+
+> Taking off...
+zh 正在起飞……
+
+> Out of gas: deflated, slower and harmless. Gas %d / 100 (fills faster on swamp).
+zh 气体耗尽：瘪掉了，变慢且无害。气体 %d / 100（在沼泽上恢复更快）。
+
+> %d + %d s cloud
+zh %d + %d 秒云雾
+
+> Gas %d/100 · HOLD GAS: bursts for %s
+zh 气体 %d/100 · 憋气：爆裂造成%s
+
+> Gas %d/100 · burst %s · %d spit%s left
+zh 气体 %d/100 · 爆裂 %s · 剩余 %d 次喷吐%s
+
+> Carrying a %s battery: OVERLOAD a construct with it, or it winds one up on COURIER.
+zh 携带%s电池：用它让构造体超载，或在信使模式下为构造体上弦。
+
+> Courier: fetching batteries for constructs that run down.
+zh 信使：为耗尽的构造体取电池。
+
+> RUN DOWN: frozen until a Winder cranks it up again (or a field reaches it).
+zh 已停摆：冻结不动，直到上弦工重新上弦（或进入力场）。
+
+> Spring %d%%%s: about 50 s away from a field and it runs down.
+zh 弹簧 %d%%%s：离开力场约 50 秒后会停摆。
+
+> (being cranked)
+zh （正在上弦）
+
+> BRACED: can't move; armour 7; shots at your units behind the shield hit it instead. Charge %d%%.
+zh 架盾：无法移动；护甲 7；射向盾后己方单位的攻击会打在盾上。电量 %d%%。
+
+> Saws %d%% spun up (x%.1f damage) · Charge %d%%: spinning drains it fast.
+zh 锯片转速 %d%%（伤害 x%.1f）· 电量 %d%%：旋转耗电很快。
+
+> Winding its own spring (%d s).
+zh 正在为自己的弹簧上弦（%d 秒）。
+
+> OVERCHARGED: +15%% damage while it stays here. Charge %d%%.
+zh 过充：停留在此时伤害 +15%%。电量 %d%%。
+
+> OVERLOADED for %d s: +50%% damage, +30%% speed. Burns out to 25%% charge.
+zh 超载 %d 秒：伤害 +50%%，速度 +30%%。结束后电量降至 25%%。
+
+> In danger near enemy buildings!
+zh 靠近敌方建筑，有危险！
+
+> Can't be hurt here. Bandages wounded soldiers.
+zh 在此不会受伤。为受伤的士兵包扎。
+
+> OUT OF CHARGE: shut down. A field (tower, pylon, deployed Tesla Cart) or a Winder brings it back.
+zh 电量耗尽：已停机。力场（塔、电塔、展开的特斯拉车）或上弦工可将其恢复。
+
+> Charge %d%%: it runs down away from a field and shuts down when empty.
+zh 电量 %d%%：离开力场会逐渐耗尽，耗空后停机。
+
+> Leading %d horse%s
+zh 牵着 %d 匹马%s
+
+> Dragoon on foot (remounts to move)
+zh 下马的龙骑兵（上马后移动）
+
+> refitting: %s...
+zh 换装中：%s……
+
+> off to be refitted: %s
+zh 前去换装：%s
+
+> Plain musket
+zh 普通火枪
+
+> No armour
+zh 无盔甲
+
+> Waiting for its crate: a Winder fetches it from a Clocktower.
+zh 等待木箱：上弦工会从钟楼取来。
+
+> Its crate is on the way, on a Winder's back.
+zh 木箱正在路上，由上弦工背着。
+
+> Its crate was dropped on the way: send a Winder onto it (destroyed, the building is cancelled).
+zh 木箱在途中掉落了：派一名上弦工去捡（若被摧毁，建筑将被取消）。
+
+> Waiting for a %s.
+zh 等待%s。
+
+> Winder to start it
+zh 上弦工来启动
+
+> grub to turn into it
+zh 幼虫来变成它
+
+> Growing
+zh 成长中
+
+> Under construction
+zh 建造中
+
+> tired soil: expand
+zh 地力疲乏：请扩张
+
+> spent: farms pay a third
+zh 耗尽：农场收益只有三分之一
+
+> running low
+zh 即将耗尽
+
+> spent: the Mill grinds at a quarter
+zh 耗尽：磨坊只以四分之一速度研磨
+
+> (spent: its crushers pay a quarter; expand)
+zh （耗尽：其粉碎机收益只有四分之一；请扩张）
+
+> (running low)
+zh （即将耗尽）
+
+> (spent: its Boilers fill at a third)
+zh （耗尽：其锅炉只以三分之一速度充能）
+
+> +%.1f powder/s%s
+zh +%.1f 火药/秒%s
+
+> saltpetre spent: a quarter; expand to a new Town Hall
+zh 硝石耗尽：四分之一；请扩张到新的市政厅
+
+> saltpetre running low
+zh 硝石即将耗尽
+
+> Each load is worth %.1f%s
+zh 每趟价值 %.1f%s
+
+> spent ground: a third; grow a Burrow on fresh ground
+zh 土地耗尽：三分之一；在新的土地上长出地穴
+
+> %d/%d batteries ready (one every %.1f s)%s
+zh %d/%d 块电池就绪（每 %.1f 秒一块）%s
+
+> coal spent: a third as fast
+zh 煤炭耗尽：速度只有三分之一
+
+> coal running low
+zh 煤炭即将耗尽
+
+> %s batteries: %d ore; after %d s on the road they lose %d%% a second%s
+zh %s电池：%d 矿石；在路上 %d 秒后每秒损失 %d%%%s
+
+> ore spent: a quarter
+zh 矿石耗尽：四分之一
+
+> ore running low
+zh 矿石即将耗尽
+
+> SACRIFICE Brood creatures here: %d%% of their biomass as spoils (a Raptor: %d).
+zh 在此献祭巢群生物：获得其生物质的 %d%% 作为腐肉（一只迅猛兽：%d）。
+
+> (next in %ds)
+zh （下一个 %d 秒后）
+
+> spent: pits yield a third, grow a Burrow on fresh ground
+zh 耗尽：坑的产量只有三分之一，在新的土地上长出地穴
+
+> Growing into a %s: %d s left
+zh 正在成长为%s：剩余 %d 秒
+
+> base Winders
+zh 基础上弦工
+
+> Winders
+zh 上弦工
+
+> (enemy)
+zh （敌方）
+
+> Veteran
+zh 老兵
+
+> %d kills +%d%%
+zh %d 击杀 +%d%%
+
+> Friendly fire: %d of ours killed.
+zh 误伤：我方 %d 人阵亡。
+
+> Armour %d/%d
+zh 盔甲 %d/%d
+
+> Bayonet %d/%d
+zh 刺刀 %d/%d
+
+> Pouch %d/%d
+zh 弹药袋 %d/%d
+
+> no lock %d
+zh 无枪机 %d
+
+> refitting %d
+zh 换装中 %d
+
+> Pistol LOADED
+zh 手枪已装填
+
+> Pistol EMPTY
+zh 手枪已空
+
+> reloads on foot
+zh 下马装填
+
+> no powder to reload
+zh 没有火药装填
+
+> reloading %.1f s
+zh 装填中 %.1f 秒
+
+> reloads when out of the fight
+zh 脱离战斗后装填
+
+> (HOLD FIRE)
+zh （停火）
+
+> Fetching %d horse%s by the reins.
+zh 正牵着缰绳去取 %d 匹马%s。
+
+> No free horse nearby.
+zh 附近没有空闲的马。
+
+> No free horse of yours within %d tiles.
+zh %d 格内没有你的空闲马匹。
+
+> Released: the horses graze where they stand.
+zh 已放开：马匹在原地吃草。
+
+> ARMOURED
+zh 重甲
+
+> ARM.
+zh 甲
+
+> Then pick where to go: they walk there without stopping to fight.
+zh 然后选择目的地：他们会一路前往，途中不停下战斗。
+
+> Then pick a target, or a place: they walk there fighting everything they meet.
+zh 然后选择目标或位置：他们会一路前往，与遇到的一切交战。
+
+> Drop every order and stand.
+zh 放弃所有命令，原地站立。
+
+> Stand here and fight whatever comes in reach, without chasing.
+zh 站在这里，与进入攻击范围的敌人交战，不追击。
+
+> Then pick a place: they walk there and back, again and again, fighting whatever they meet on the way.
+zh 然后选择一个位置：他们会在两地之间反复往返，与途中遇到的一切交战。
+
+> Every building this worker can put up.
+zh 这名工人能建造的所有建筑。
+
+> Then pick where new units gather when they come out.
+zh 然后选择新单位出来后的集结位置。
+
+> Then pick a Feeding Pit (or a spot) for new grubs.
+zh 然后选择进食坑（或某处）作为新幼虫的去处。
+
+> Back to the orders.
+zh 返回命令。
+
+> The next page of buttons.
+zh 下一页按钮。
+
+> Pull the building down: press twice. Nothing comes back.
+zh 拆除建筑：按两次。不会返还任何资源。
+
+> Cancel the building: three quarters of its cost come back (all of it if work never began).
+zh 取消建筑：返还四分之三的费用（若尚未开工则全额返还）。
+
+> Build it at the marked spot.
+zh 在标记的位置建造。
+
+> Mark where the wall starts.
+zh 标记城墙的起点。
+
+> Mark where the wall ends (the same spot for a single piece).
+zh 标记城墙的终点（单段则选同一位置）。
+
+> Turn the gate the other way. It stays that way.
+zh 将栅门转向另一边，并保持该朝向。
+
+> Keg runs (glowing = on): while the wagon has room, the Town Hall's haulers (right-click Labourers onto the Town Hall) carry kegs to it from the nearest Powder Mill. A Labourer killed with a keg blows up.
+zh 运送火药桶（发光 = 开启）：只要马车还有空间，市政厅的运马工（右键将劳工派往市政厅）就会从最近的火药磨坊运来火药桶。背着火药桶被杀的劳工会爆炸。
+
+> Set the gun up to fire (2.5 s). It can't move until it limbers again.
+zh 架炮准备开火（2.5 秒）。重新挂车前无法移动。
+
+> Hitch the gun to the horse to move it (2.5 s). It can't fire while limbered.
+zh 把炮挂到马上以便移动（2.5 秒）。挂车时无法开火。
+
+> Set it up to fire (3 s). It can't move until it packs up.
+zh 架设准备开火（3 秒）。收起前无法移动。
+
+> Pack it up to move (3 s). It can't fire while packed.
+zh 收起以便移动（3 秒）。收起时无法开火。
+
+> Short range, a cone of musket balls: big damage, +50% against Light units, and it hits flyers.
+zh 射程短，锥形散射的铅弹：伤害高，对轻型单位 +50%，还能击中飞行单位。
+
+> The longest range in the game. The ball ploughs through a line of men, YOUR OWN TOO, and smashes buildings. Can't hit flyers.
+zh 全游戏射程最远。炮弹会贯穿一排士兵，包括你自己的，并能摧毁建筑。无法击中飞行单位。
+
+> The grubs wrap every body nearby (friend or foe) in a cocoon and carry it to a Burrow (or Warren, Broodmound) as spoils. Bodies rot after 2 minutes.
+zh 幼虫会把附近的每一具尸体（无论敌我）裹进茧中，作为腐肉运到地穴（或兽窝、巢丘）。尸体 2 分钟后腐烂。
+
+> The selected creatures (not grubs) go to the nearest Brood Pen and are offered up: 12% of their biomass cost as spoils.
+zh 所选生物（幼虫除外）会前往最近的巢栏献祭：获得其生物质费用的 12% 作为腐肉。
+
+> Stop spitting and keep the sac full: the Bloater drifts in and bursts as a huge acid bomb.
+zh 停止喷吐，保持气囊充满：胀囊兽会飘过去，爆炸成一枚巨大的酸液炸弹。
+
+> Pistols (glowing = on): Horsemen, Cuirassiers and Officers keep their one pistol shot and fight with the sabre only, until you turn it off. (HOLD is still stand-ground.)
+zh 手枪（发光 = 开启）：骑手、胸甲骑兵和军官保留手枪里的一发子弹，只用马刀作战，直到你关闭此项。（坚守仍为原地坚守。）
+
+> Lob acid from range. Every glob uses gas, so the final burst gets smaller.
+zh 远程抛射酸液。每团酸液都会消耗气体，最终的爆裂会变小。
+
+> 50 energy: a fog bank on a spot for 12 s. Shots fired from or into it miss half the time (yours too); units inside see 2 tiles.
+zh 50 能量：在某处制造持续 12 秒的雾墙。从雾中或向雾中射击有一半会落空（你的也一样）；雾中单位视野只有 2 格。
+
+> 75 energy: mark an enemy on the ground for 3 s, then drag it to the Toad's feet. Heavy engines are only staggered.
+zh 75 能量：标记一个地面敌人 3 秒，然后把它拖到雾蟾脚下。重型机械只会被拉得踉跄。
+
+> 30 spoils: a green cloud for 8 s. Brood inside heal up to 30% of their health. Then 18 s to recover.
+zh 30 腐肉：一团持续 8 秒的绿色云雾。其中的巢群最多恢复其生命的 30%。之后需 18 秒恢复。
+
+> Dig in (2.5 s): she lobs splashing spit blobs and spreads swamp, but can't move.
+zh 扎根（2.5 秒）：她会抛射飞溅的唾液团并扩散沼泽，但无法移动。
+
+> Walk again (2.5 s). Walking, she can't attack.
+zh 重新行走（2.5 秒）。行走时她无法攻击。
+
+> Land (1.2 s) to bite ground units. Landed, anything can hit it, and it can't touch flyers.
+zh 降落（1.2 秒）以撕咬地面单位。降落后任何单位都能攻击它，而它无法攻击飞行单位。
+
+> Fly again (1.2 s) and hunt flyers with spines.
+zh 重新起飞（1.2 秒），用尖刺猎杀飞行单位。
+
+> Then tap Musketeers or Labourers (4 at most): they climb in. Men selected with the balloon climb in at once.
+zh 然后点按火枪手或劳工（最多 4 人）：他们会登上吊篮。与气球一同选中的人会立即登乘。
+
+> Then pick where to drop them: the balloon flies there and lets everyone off.
+zh 然后选择放下他们的位置：气球飞过去让所有人下来。
+
+> Let everyone off right below the balloon.
+zh 让所有人在气球正下方下来。
+
+> Fly to the nearest powder (Wagon, Mill, Barracks or Hall) and haul kegs up until the 40-shot store is full.
+zh 飞往最近的火药处（火药车、磨坊、兵营或主基地），吊起火药桶，直到 40 发的储备装满。
+
+> Research: %s
+zh 研究：%s
+
+> Queued like a unit; CANCEL takes it back out (paid back).
+zh 像单位一样排队；取消即可移出（费用退还）。
+
+> %s  ·  %d s  ·  %d supply%s
+zh %s  ·  %d 秒  ·  %d 补给%s
+
+> %d an egg
+zh 每颗卵 %d
+
+> Armour
+zh 盔甲
+
+> the Socket Bayonet
+zh 套管刺刀
+
+> Comes out with %s (the refit fees are in the price).
+zh 出厂即配备%s（换装费用已计入价格）。
+
+> Right-click
+zh 右键
+
+> Hold
+zh 长按
+
+> train it automatically (glows while on).
+zh 自动训练（开启时发光）。
+
+> +%d supply
+zh +%d 补给
+
+> %d built  ·  reach %d tiles from the capital
+zh 已建 %d 座  ·  距首都可达 %d 格
+
+> %d of %d here
+zh 此处 %d / %d
+
+> Automatic work (glowing = on): idle workers go back to their posts by themselves. Press to switch it off, to scout or keep a builder free.
+zh 自动工作（发光 = 开启）：空闲工人会自行回到岗位。按下可关闭，便于侦察或留出一名空闲建造者。
+
+> Then pick a damaged building or wall: they fix it (a full repair costs a quarter of its price).
+zh 然后选择受损的建筑或城墙：他们会修理（完全修复需其造价的四分之一）。
+
+> automatic repair (glows while on).
+zh 自动修理（开启时发光）。
+
+> Take the last thing in the queue back out (paid back).
+zh 把队列中最后一项移出（费用退还）。
+
+> Back out of this without doing it.
+zh 不执行，直接返回。
+
+> %d / %d health
+zh %d / %d 生命
+
+> armour %d
+zh 护甲 %d
+
+> %d%% built
+zh 已建造 %d%%
+
+> %s, %d led
+zh %s，牵着 %d 匹
+
+> Your free horses (riders' and guns' horses aren't counted); reserved ones are kept for a recruit in a queue. Horse Breeders sell them (40 gold each). Training a Horseman, Cuirassier, Field Cannon, Mortar or Powder Wagon takes a horse standing at its building, else a free one at a breeder, else a breeder trains one for it (40 gold more): one click does both. Any man can MOUNT a free horse. Left alone near an enemy man, a horse is stolen.
+zh 你的空闲马匹（骑手和火炮的马不计入）；预留的马会留给队列中的新兵。养马场出售马匹（每匹 40 金币）。训练骑手、胸甲骑兵、野战炮、臼炮或火药车需要一匹站在该建筑旁的马，否则用养马场的空闲马，再否则由养马场为其训练一匹（另加 40 金币）：一次点击即可同时完成。任何人都可以骑上空闲的马。马在敌人附近无人看管就会被偷走。
+
+> Supply: %d of %d used
+zh 补给：已用 %d / %d
+
+> Workers %d · Army %d · In production %d.\nEvery unit takes supply. Each %s and %s raises the cap, up to %d.
+zh 工人 %d · 军队 %d · 生产中 %d。\n每个单位都占用补给。每座%s和%s都会提高上限，最高 %d。
+
+> Pays for everything. Labourers on Farms bring in the harvests; a Town Hall's soil runs out in time.
+zh 支付一切开销。劳工在农场收获庄稼；市政厅的地力终会耗尽。
+
+> Black powder for muskets, cannons and mortars, and for refilling soldiers. Labourers grind it at the Powder Mill.
+zh 用于火枪、火炮和臼炮的黑火药，也用于为士兵补充弹药。劳工在火药磨坊研磨火药。
+
+> Pays for everything. Grubs haul food from Feeding Pits to a Burrow: longer hauls pay more.
+zh 支付一切开销。幼虫把食物从进食坑运到地穴：运得越远收益越高。
+
+> Bodies falling near a Brood Pen, grubs on HARVEST, and SACRIFICE at the Pen. Pays for the big creatures.
+zh 来源：巢栏附近倒下的尸体、处于收集模式的幼虫，以及在巢栏献祭。用于孵化大型生物。
+
+> Nothing to explain there.
+zh 那里没什么需要说明的。
+
+> behind the hall
+zh 在主基地后方
+
+> about even
+zh 大致持平
+
+> ECONOMY
+zh 经济
+
+> Only a built gate can be locked.
+zh 只有建好的栅门才能锁定。
+
+> Something is in the gateway.
+zh 栅门口有东西挡着。
+
+> Not enough gold for the whole wall.
+zh 金币不足以建造整段城墙。
+
+> its Mill grinds
+zh 磨坊研磨
+
+> its crushers pay
+zh 粉碎机产出
+
+> The %s at your %s is spent: %s at a quarter. Expand to fresh %s.
+zh %s（位于你的%s）已耗尽：%s只有四分之一。请扩张到新的%s。
+
+> The %s at your %s is running low (%d%% left): expand to fresh %s soon.
+zh %s（位于你的%s）即将耗尽（剩余 %d%%）：请尽快扩张到新的%s。
+
+> Harvest in %ds
+zh %d 秒后收获
+
+> +%d gold%s
+zh +%d 金币%s
+
+> Haulers %d/%d
+zh 运马工 %d/%d
+
+> Soil: %d%% (%d gold)%s
+zh 地力：%d%%（%d 金币）%s
+
+> Saltpetre: %d%% (%d powder)%s
+zh 硝石：%d%%（%d 火药）%s
+
+> allows 2 Farms and 1 Powder Mill nearby
+zh 允许在附近建 2 座农场和 1 座火药磨坊
+
+> Ore: %d left%s
+zh 矿石：剩余 %d%s
+
+> Coal: %d%%%s
+zh 煤炭：%d%%%s
+
+> allows 2 Boilers and 2 Ore Crushers nearby
+zh 允许在附近建 2 座锅炉和 2 台矿石粉碎机
+
+> Horses here: %d (Horsemen, Dragoons, cannons, mortars and wagons need one each)
+zh 此处马匹：%d（骑手、龙骑兵、火炮、臼炮和马车各需一匹）
+
+> Eggs: %d / %d%s
+zh 卵：%d / %d%s
+
+> Ground: %d%% (%d biomass)%s
+zh 土地：%d%%（%d 生物质）%s
+
+> Efficiency %d%%: %d/%d %s
+zh 效率 %d%%：%d/%d %s
+
+> %s %d%%
+zh %s %d%%
+
+> %s%d kill%s
+zh %s%d 击杀%s
+
+> +%d%% damage
+zh 伤害 +%d%%
+
+> soil
+zh 地力
+
+> saltpetre
+zh 硝石
+
+> ore
+zh 矿石
+
+> coal
+zh 煤炭
+
+> ground
+zh 土地
+
+> gold
+zh 金币
+
+> powder
+zh 火药
+
+> spoils
+zh 腐肉
+
+> biomass
+zh 生物质
+
+> energy
+zh 能量
+
+> %d gold
+zh %d 金币
+
+> %d powder
+zh %d 火药
+
+> %d spoils
+zh %d 腐肉
+
+> %d biomass
+zh %d 生物质
+
+> %d ore
+zh %d 矿石
+
+> %d energy
+zh %d 能量
+
+> Your Boilers' coal is spent: they fill no more batteries. Build a Clocktower on fresh ground.
+zh 你的锅炉煤炭已耗尽：不再为电池充能。请在新的土地上建造钟楼。
+
+> Your Boilers' coal is running low (%d%% left): expand to fresh ground soon.
+zh 你的锅炉煤炭即将耗尽（剩余 %d%%）：请尽快扩张到新的土地。
+
+> The ground around your %s is spent: barren, its pits yield nothing. Grow a Burrow on fresh ground.
+zh 你的%s周围的土地已耗尽：一片贫瘠，其坑毫无产出。请在新的土地上长出地穴。
+
+> The ground around your %s is running low (%d%% left): grow a Burrow on fresh ground soon.
+zh 你的%s周围的土地即将耗尽（剩余 %d%%）：请尽快在新的土地上长出地穴。
+
+> The soil around your Town Hall is barren: its farms pay nothing. Expand to fresh land.
+zh 你的市政厅周围的地力已枯竭：农场毫无收益。请扩张到新的土地。
+
+> The soil around your Town Hall is running low (%d%% left): expand to fresh land soon.
+zh 你的市政厅周围的地力即将耗尽（剩余 %d%%）：请尽快扩张到新的土地。
+
+> Your capital has fallen: the next Burrow is the new capital.
+zh 你的首都已陷落：下一个地穴成为新的首都。
+
+> Must stand on swamp joined to a Burrow's swamp.
+zh 必须位于与地穴沼泽相连的沼泽上。
+
+> Needs a finished Burrow (your capital) first.
+zh 需要先有一个已建成的地穴（你的首都）。
+
+> Too far from your capital (reach %d tiles): spread your swamp (plant a Clutch Mound) to reach farther.
+zh 距离首都太远（可达 %d 格）：扩散你的沼泽（种下一座卵丘）以到达更远处。
+
+> Must stand on swamp joined to your capital's.
+zh 必须位于与首都沼泽相连的沼泽上。
+
+> Powder bank empty: man your Powder Mills.
+zh 火药储备已空：请派人到火药磨坊工作。
+
+> Powder bank empty: refills wait. Man your Powder Mills.
+zh 火药储备已空：补充需等待。请派人到火药磨坊工作。
+
+> Out of powder!
+zh 火药耗尽！
+
+> Musketeers
+zh 火枪手
+
+> Cannons
+zh 火炮
+
+> Mortars
+zh 臼炮
+
+> Men
+zh 士兵
+
+> %s out of powder: bring them to a Mill, Barracks, Hall or Powder Wagon.
+zh %s火药耗尽：把他们带到磨坊、兵营、主基地或火药车。
+
+> Can't build there: the spot is blocked.
+zh 无法在那里建造：位置被挡住了。
+
+> Can't build there: it can't be reached.
+zh 无法在那里建造：无法到达。
+
+> the spot was blocked
+zh 位置被挡住了
+
+> it couldn't be reached
+zh 无法到达
+
+> nobody was coming to start it
+zh 没有人来开工
+
+> +%d spoils
+zh +%d 腐肉
+
+> Research Armour at the Armoury first.
+zh 请先在军械库研究盔甲。
+
+> Coming soon.
+zh 即将推出。
+
+> Research %s at the %s first.
+zh 请先研究%s（在%s）。
+
+> Needs a %s first.
+zh 需要先有%s。
+
+> No eggs ready.
+zh 没有就绪的卵。
+
+> Queue is full.
+zh 队列已满。
+
+> Needs a horse: build a Horse Breeder.
+zh 需要马：请建造养马场。
+
+> The Horse Breeders' queues are full.
+zh 养马场的队列已满。
+
+> Not enough %s for its horse (%d more).
+zh %s不足以购买它的马（还差 %d）。
+
+> Only one %s per %s.
+zh %s每个%s只能有一个。
+
+> Supply is maxed out.
+zh 补给已达上限。
+
+> Need more supply: build a %s.
+zh 补给不足：请建造%s。
+
+> Can't research that here.
+zh 无法在此研究。
+
+> Already done.
+zh 已完成。
+
+> Already in the queue.
+zh 已在队列中。
+
+> Research %s first.
+zh 请先研究%s。
+
+> %s unlocked.
+zh %s已解锁。
+
+> %s researched: %s
+zh %s研究完成：%s
+
+> Can't upgrade that.
+zh 无法升级。
+
+> Already a %s.
+zh 已经是%s。
+
+> Already upgrading.
+zh 正在升级。
+
+> Your %s has grown into a %s: up to %d eggs.
+zh 你的%s已成长为%s：最多 %d 颗卵。
+
+> No Barracks, Armoury or Powder Wagon to refit at.
+zh 没有可换装的兵营、军械库或火药车。
+
+> Can't build on a ramp: build at the top or the bottom of it.
+zh 不能在坡道上建造：请建在坡顶或坡底。
+
+> Blocked.
+zh 被挡住了。
+
+> Blocked: a building is planned there.
+zh 被挡住了：那里已规划了一座建筑。
+
+> Brood structures must grow on your swamp.
+zh 巢群建筑必须长在你的沼泽上。
+
+> Keep the ramp clear.
+zh 请保持坡道畅通。
+
+> Too close to your other %s: it needs its own ground.
+zh 离你的另一座%s太近：它需要自己的土地。
+
+> Each Burrow allows one Brood Pen: raise another Burrow at home for more.
+zh 每个地穴允许一个巢栏：在家中再建一个地穴以获得更多。
+
+> Each %s allows %d %s. Expand for more.
+zh 每个%s允许 %d 个%s。请扩张以获得更多。
+
+> Must be near your %s.
+zh 必须靠近你的%s。
+
+> Not enough energy: FOG needs %d (it fills over time, faster on swamp).
+zh 能量不足：雾需要 %d（会随时间恢复，在沼泽上更快）。
+
+> Not enough charge: the Stormcaller recharges inside a Clockwork field.
+zh 电量不足：唤雷者在发条力场内充电。
+
+> Not enough energy: a storm burns %d stored batteries.
+zh 能量不足：一次风暴消耗 %d 块储存的电池。
+
+> Miasma isn't ready yet (%ds).
+zh 瘴气尚未就绪（%d 秒）。
+
+> The balloon must hover over open ground to take men aboard.
+zh 气球必须悬停在空地上方才能载人。
+
+> Only Musketeers and Labourers fit in the basket.
+zh 吊篮只能容纳火枪手和劳工。
+
+> The basket is full (%d men).
+zh 吊篮已满（%d 人）。
+
+> Pick one of your constructs to overload.
+zh 选择一个你的构造体进行超载。
+
+> No Ornithopter here carries a battery.
+zh 这里没有扑翼机携带电池。
+
+> Nobody here can cast that.
+zh 这里没有人能施放它。
+
+> Pick an enemy unit (on the ground or a flyer; not a building).
+zh 选择一个敌方单位（地面或飞行单位均可；不能是建筑）。
+
+> A Mist Toad is aiming its tongue at your %s: move it away or stun the Toad!
+zh 一只雾蟾正用舌头瞄准你的%s：把它移开或击晕雾蟾！
+
+> Tongue!
+zh 长舌！
+
+> Tongue! (staggered)
+zh 长舌！（踉跄）
+
+> %s is defeated!
+zh %s 被击败了！
+
+> Your forces are under attack!
+zh 你的部队正遭受攻击！
+
+> Our allies are under attack!
+zh 我们的盟友正遭受攻击！
+
+> Your base is under attack!
+zh 你的基地正遭受攻击！
+
+> Your workers are under attack!
+zh 你的工人正遭受攻击！
+
+> Horses: %d%s
+zh 马匹：%d%s
+
+> (%d reserved)
+zh （预留 %d）
+
+> loose horse caught
+zh 抓到了无主的马
+
+> A horse was stolen!
+zh 一匹马被偷了！
+
+> horse taken
+zh 马被夺走
+
+> loose horse
+zh 无主的马
+
+> Socket Bayonet
+zh 套管刺刀
+
+> Shot Pouch
+zh 弹药袋
+
+> Refit called off: the place is gone. Paid back.
+zh 换装取消：地点已不复存在。费用已退还。
+
+> A %s couldn't reach the place to be refitted. Paid back.
+zh 一名%s无法到达换装地点。费用已退还。
+
+> seasoned horse (rank %d)
+zh 老练的马（等级 %d）
+
+> a horse fell
+zh 一匹马倒下了
+
+> +%d shots
+zh +%d 发弹药
+
+> battery burst!
+zh 电池爆裂！
+
+> No horse: HARNESS one to move it.
+zh 没有马：先套一匹马才能移动。
+
+> out of reach
+zh 超出范围
+
+> tongue broken
+zh 舌头被打断
+
+> No horse to limber up: HARNESS one first.
+zh 没有马可以挂车：先套一匹马。
+
+> That Town Hall has all its haulers.
+zh 那座市政厅的运马工已满。
+
+> That %s is fully crewed.
+zh 那座%s的人手已满。
+
+> They can't reach the balloon: it must hover over ground they can walk to.
+zh 他们无法到达气球：气球必须悬停在他们能走到的地面上方。
+
+> survived the fall
+zh 摔落后幸存
+
+> out of gas
+zh 气体耗尽
+
+> OVERLOAD!
+zh 超载！
+
+> wound up
+zh 已上弦
+
+> burnt out
+zh 已烧毁
+
+> Holding fire: own men where it lands
+zh 停火：落点有己方士兵
+
+> Holding fire: own men in the blast
+zh 停火：爆炸范围内有己方士兵
+
+> Not enough ore to repair.
+zh 矿石不足，无法修理。
+
+> No Brood Pen to offer them at.
+zh 没有可献祭的巢栏。
+
+> Hauler: waiting at the Town Hall for a horse or a keg to fetch.
+zh 运马工：在市政厅等待需要取的马或火药桶。
+
+> Hauler: carrying a powder keg to the wagon (it blows up if he's killed!)
+zh 运马工：正把火药桶运往马车（他若被杀，火药桶会爆炸！）
+
+> Hauler: fetching a powder keg from the Powder Mill.
+zh 运马工：正从火药磨坊取火药桶。
+
+> Hauler: bringing horses to a gun.
+zh 运马工：正把马匹带给火炮。
+
+> Hauler: leading %d horse%s to the buildings that need them.
+zh 运马工：正把 %d 匹马%s牵往需要的建筑。
+
+> Hauler: going for a horse.
+zh 运马工：正去牵马。
+
+> risen!
+zh 复活了！
+
+> crate dropped
+zh 木箱掉落
+
+> Your Powder Wagon blew up!
+zh 你的火药车爆炸了！
+
+> Pack
+zh 收起
+
+> %d horses
+zh %d 匹马
+
+> +%d harvest
+zh +%d 收成
+
+> CAPITAL
+zh 首都
+
+> THANKS
+zh 谢谢
+
+> OOPS
+zh 抱歉
+
+> WAIT
+zh 等等
+
+> ATTACK?
+zh 进攻？
+
+> Nothing damaged there to repair.
+zh 那里没有需要修理的东西。
+
+> crate lost
+zh 木箱丢失
+
+> IDLE
+zh 空闲
+
+> ARMY
+zh 军队
+
+> MAKE
+zh 生产
+
+> Group %d set (%d).
+zh 编队 %d 已设定（%d）。
+
+> Group %d cleared.
+zh 编队 %d 已清空。
+
+> Select something to add to group %d.
+zh 选择要加入编队 %d 的单位。
+
+> Added %d to group %d (now %d).
+zh 已加入 %d 个到编队 %d（现有 %d）。
+
+> Group %d is empty.
+zh 编队 %d 为空。
+
+> Group %d is empty: Ctrl+%d sets it from the selection.
+zh 编队 %d 为空：按 Ctrl+%d 用当前选择设定。
+
+> Group %d is empty: select something and hold the button.
+zh 编队 %d 为空：选中单位后长按按钮。
+
+> No idle workers.
+zh 没有空闲工人。
+
+> No army yet.
+zh 还没有军队。
+
+> No buildings that make anything yet.
+zh 还没有能生产的建筑。
+
+> View F%d saved.
+zh 视角 F%d 已保存。
+
+> View F%d is empty: %s saves this view.
+zh 视角 F%d 为空：%s 可保存当前视角。
+
+> Shift+F%d
+zh Shift+F%d
+
+> hold the tab
+zh 长按标签
+
+> View F%d
+zh 视角 F%d
+
+> F%d: jump to the saved view. Shift+F%d: save this view here.
+zh F%d：跳到保存的视角。Shift+F%d：在此保存当前视角。
+
+> Tap: jump to the saved view (an empty one saves this view). Hold: save this view here.
+zh 点按：跳到保存的视角（空的会保存当前视角）。长按：在此保存当前视角。
+
+> Idle workers
+zh 空闲工人
+
+> Select every idle worker and jump to the first.
+zh 选中所有空闲工人并跳到第一个。
+
+> Army
+zh 军队
+
+> Select every soldier you have.
+zh 选中你所有的士兵。
+
+> Make
+zh 生产
+
+> Select every building that makes something (the Town Hall too), to train from all of them at once.
+zh 选中所有能生产的建筑（包括市政厅），一次从所有建筑训练。
+
+> Group %d
+zh 编队 %d
+
+> %d: select it (twice: jump to it). Ctrl+%d: set it to the selection. Shift+%d: add the selection to it. Alt+%d: set it and take those units out of every other group (Shift+Alt+%d: add them and take them out). To drop a unit: select the group, Shift+click the unit off, Ctrl+%d.
+zh %d：选中编队（按两次：跳过去）。Ctrl+%d：设为当前选择。Shift+%d：把当前选择加入编队。Alt+%d：设定编队并把这些单位从其他编队移出（Shift+Alt+%d：加入并移出）。要移除一个单位：选中编队，Shift+点击该单位取消选择，再按 Ctrl+%d。
+
+> Tap: select it (twice: jump to it). Hold: keep the selection here.
+zh 点按：选中编队（按两次：跳过去）。长按：把当前选择存到这里。
+
+> Income
+zh 收入
+
+> Spent
+zh 支出
+
+> Units trained
+zh 训练单位
+
+> Structures built
+zh 建造建筑
+
+> Units killed
+zh 击杀单位
+
+> Units lost
+zh 损失单位
+
+> Structures razed
+zh 摧毁建筑
+
+> Structures lost
+zh 损失建筑
+
+> Damage dealt
+zh 造成伤害
+
+> Value destroyed
+zh 摧毁价值
+
+> Peak army value
+zh 军队价值峰值
+
+> %s WINS
+zh %s 获胜
+
+> DRAW
+zh 平局
+
+> VICTORY
+zh 胜利
+
+> DEFEAT
+zh 失败
+
+> Easy
+zh 简单
+
+> Normal
+zh 普通
+
+> Hard
+zh 困难
+
+> Brutal
+zh 残酷
+
+> %s   ·   %d:%02d   ·   %s AI   ·   %d players
+zh %s   ·   %d:%02d   ·   %s电脑   ·   %d 名玩家
+
+> Top killers
+zh 击杀排行
+
+> INCOME
+zh 收入
+
+> WORKERS
+zh 工人
+
+> PLAY AGAIN
+zh 再来一局
+
+> VIEW MAP
+zh 查看地图
+
+> COPY LOG
+zh 复制日志
+
+> You (%s)
+zh 你（%s）
+
+> The
+zh The
+
+> SANDBOX <
+zh 沙盒 <
+
+> SANDBOX >
+zh 沙盒 >
+
+> CONTROL
+zh 控制
+
+> AI: OFF
+zh 电脑：关
+
+> FOG: OFF
+zh 迷雾：关
+
+> FOG: ON
+zh 迷雾：开
+
+> SPEED x%d
+zh 速度 x%d
+
+> CLOCK
+zh 时间
+
+> DELETE
+zh 删除
+
+> KILL ALL OF P%d
+zh 消灭 P%d 全部
+
+> Click the map to place it (Shift: keep placing).
+zh 点击地图放置（Shift：连续放置）。
+
+> Tap the map to place it.
+zh 点按地图放置。
+
+> %s for player %d: %s
+zh %s（玩家 %d）：%s
+
+> Click anything to remove it.
+zh 点击任何东西将其移除。
+
+> Tap anything to remove it.
+zh 点按任何东西将其移除。
+
+> Pick something to place.
+zh 选择要放置的东西。
+
+> No room there.
+zh 那里没有空间。
+
+> Free · all vision
+zh 自由 · 全部视野
+
+> Follow
+zh 跟随
+
+> Free · %s vision
+zh 自由 · %s视野
+
+> P%d is out.
+zh P%d 已出局。
+
+> Free camera · P%d's vision (pick Follow again to resume)
+zh 自由镜头 · P%d 的视野（再次选择「跟随」以恢复）
+
+> P%d is out: back to all vision.
+zh P%d 已出局：恢复全部视野。
+
+> STANDARD
+zh 标准
+
+> MINIMAP TOP RIGHT
+zh 小地图在右上
+
+> CUSTOM 1
+zh 自定义 1
+
+> CUSTOM 2
+zh 自定义 2
+
+> CUSTOM 3
+zh 自定义 3
+
+> HOTKEY BAR
+zh 快捷栏
+
+> SELECTION
+zh 选择
+
+> COMMANDS
+zh 命令
+
+> USE THIS LAYOUT
+zh 使用此布局
+
+> » IN USE
+zh » 使用中
+
+> POSITIONS
+zh 位置
+
+> HOTKEYS
+zh 快捷键
+
+> START FROM
+zh 起始布局
+
+> SELECTION −
+zh 选择 −
+
+> SELECTION +
+zh 选择 +
+
+> RESET
+zh 重置
+
+> press a key…
+zh 请按一个键…
+
+> Built-in layouts can't be changed: pick a CUSTOM slot.
+zh 内置布局无法修改：请选择一个自定义栏位。
+
+> Drag the boxes to move them. Saved as you go.
+zh 拖动方框来移动它们。改动会自动保存。
+
+> Built-in layout. Pick a CUSTOM slot to make your own.
+zh 内置布局。选择一个自定义栏位来制作你自己的布局。
+
+> (Enter: chat)
+zh （Enter：聊天）
+
+> Cuts off a route
+zh 切断一条路线
+
+> Narrows a path
+zh 收窄一条通道
+
+> blue
+zh 蓝
+
+> yellow
+zh 黄
+
+> That %s's ground is spent: it yields nothing. Work fresh land.
+zh 那座%s的土地已耗尽：毫无产出。请开发新的土地。
+
+> spent
+zh 耗尽
+
+> Waiting for the other player...
+zh 正在等待另一名玩家……
+
+> Online: the match keeps running.
+zh 在线：对局仍在进行。
+
+> NO
+zh 否
+
+> NEXT
+zh 下一步
+
+> YES, SURRENDER
+zh 是，投降
+
+> YES, LEAVE
+zh 是，离开
+
+> BACK TO THE MATCH
+zh 返回对局
+
+> Give up this match? Your buildings fall.
+zh 放弃这局吗？你的建筑将会倒塌。
+
+> Leave the match? It ends for your friend too.
+zh 离开对局吗？好友那边的对局也会结束。
+
+> Leave the match? A computer plays your side.
+zh 离开对局吗？将由电脑接管你的一方。
+
+> PAUSE  (%d LEFT)
+zh 暂停（剩余 %d 次）
+
+> No pauses left.
+zh 暂停次数已用完。
+
+> The host's game is in the background: the match goes on when it is back.
+zh 主机的游戏已切到后台：回来后对局继续。
+
+> Waiting for the host...
+zh 正在等待主机……
+
+> (nothing playing)
+zh （没有播放）
+
+> %s resumed the match.
+zh %s 继续了对局。
+
+> The pause ran out: the match goes on.
+zh 暂停时间已到：对局继续。
+
+> The host's game is in the background: the match waits.
+zh 主机的游戏已切到后台：对局等待中。
+
+> The host's game is in the background.
+zh 主机的游戏已切到后台。
+
+> Your game was in the background.
+zh 你的游戏曾切到后台。
+
+> Paused by %s
+zh %s 暂停了游戏
+
+> %s's game went to the background.
+zh %s 的游戏切到了后台。
+
+> %s left the game. A computer plays on.
+zh %s 离开了游戏。由电脑继续。
+
+> That order was refused: it is not yours (any more).
+zh 该命令被拒绝：它（已经）不属于你。
+
+> That order was refused: its target is gone.
+zh 该命令被拒绝：目标已不存在。
+
+> That order was refused by the host.
+zh 该命令被主机拒绝。
+
+> That order can't be given online yet.
+zh 该命令暂时无法在线下达。
+
+> That order can't be sent online.
+zh 该命令无法在线发送。
+
+> Can't build that yet.
+zh 暂时还无法建造。

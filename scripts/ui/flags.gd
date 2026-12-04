@@ -1,11 +1,20 @@
 class_name FlagIcon
 extends Control
-## A national flag: "en" the United States, "pt" Brazil, "es" Spain. The painted flags (assets/ui/flags/<code>.png,
-## ChatGPT 2026-12-04, the art queue's item 7) when they are there, else drawn in code.
-## Used by the language buttons on the main menu and in Settings. Proportions follow the real
-## flags (US 19:10, Brazil 10:7, Spain 3:2), fitted into the control's rect and centred.
+## A language's flag (the language picker, scripts/ui/lang_picker.gd). The painted flag
+## assets/ui/flags/<code>.png when there is one (its aspect kept); else drawn in code: "en" the United States,
+## "pt" Brazil, "es" Spain, "zh" China; any other code a grey plate with its letters. Proportions follow the
+## real flags (US 19:10, Brazil 10:7, Spain and China 3:2), fitted into the control's rect and centred.
 
 var code := "en"
+static var _painted := {}
+
+
+## The painted flag of a code (null when there is none).
+static func painted(c: String) -> Texture2D:
+	if not _painted.has(c):
+		var path := "res://assets/ui/flags/%s.png" % c
+		_painted[c] = load(path) if ResourceLoader.exists(path) else null
+	return _painted[c]
 
 
 static func make(c: String, size: Vector2) -> FlagIcon:
@@ -17,31 +26,29 @@ static func make(c: String, size: Vector2) -> FlagIcon:
 
 
 func _draw() -> void:
-	var p := "res://assets/ui/flags/%s.png" % code
-	if ResourceLoader.exists(p):
-		var tex: Texture2D = load(p)
-		var tr := float(tex.get_width()) / float(tex.get_height())
-		var tw := size.x
-		var th := tw / tr
-		if th > size.y:
-			th = size.y
-			tw = th * tr
-		draw_texture_rect(tex, Rect2((size - Vector2(tw, th)) * 0.5, Vector2(tw, th)), false)
-		return
-	var ratio := {"en": 1.9, "pt": 10.0 / 7.0, "es": 1.5}[code] as float
+	var tex := painted(code)
+	var ratio: float = (tex.get_width() / float(maxi(1, tex.get_height()))) if tex != null else {"en": 1.9, "pt": 10.0 / 7.0}.get(code, 1.5)
 	var w := size.x
 	var h := w / ratio
 	if h > size.y:
 		h = size.y
 		w = h * ratio
 	var r := Rect2((size - Vector2(w, h)) * 0.5, Vector2(w, h))
+	if tex != null:
+		draw_texture_rect(tex, r, false)
+		draw_rect(r, Color(0, 0, 0, 0.55), false, 1.0)
+		return
 	match code:
 		"en":
 			_us(r)
 		"pt":
 			_brazil(r)
-		_:
+		"es":
 			_spain(r)
+		"zh":
+			_china(r)
+		_:
+			_plain(r)
 	draw_rect(r, Color(0, 0, 0, 0.55), false, 1.0)
 
 
@@ -135,3 +142,34 @@ func _spain(r: Rect2) -> void:
 	for sx in [-1.0, 1.0]:
 		draw_rect(Rect2(cx + sx * sw * 1.9 - sw * 0.2, cy - sh * 0.35, sw * 0.4, sh * 0.85), Color("#f4f0e6"))
 		draw_rect(Rect2(cx + sx * sw * 1.9 - sw * 0.2, cy - sh * 0.35, sw * 0.4, sh * 0.85), Color("#7a1015"), false, 1.0)
+
+
+## China: red, one big gold star and four small ones turned toward it (the flag's 30 x 20 grid).
+func _china(r: Rect2) -> void:
+	draw_rect(r, Color("#de2910"))
+	var gold := Color("#ffde00")
+	var u := r.size.x / 30.0
+	_star_at(r.position + Vector2(5, 5) * u, 3.0 * u, gold, Vector2.ZERO)
+	for p in [Vector2(10, 2), Vector2(12, 4), Vector2(12, 7), Vector2(10, 9)]:
+		var c: Vector2 = r.position + p * u
+		_star_at(c, maxf(0.8, u), gold, (r.position + Vector2(5, 5) * u) - c)
+
+
+## A five-pointed star whose top point faces `toward` (zero: straight up).
+func _star_at(c: Vector2, rad: float, col: Color, toward: Vector2) -> void:
+	var a0 := -PI / 2.0 if toward == Vector2.ZERO else toward.angle()
+	var pts := PackedVector2Array()
+	for i in 10:
+		var a := a0 + i * PI / 5.0
+		pts.append(c + Vector2(cos(a), sin(a)) * (rad if i % 2 == 0 else rad * 0.38))
+	draw_colored_polygon(pts, col)
+
+
+## Any other language without a flag yet: a grey plate with its code.
+func _plain(r: Rect2) -> void:
+	draw_rect(r, Color(0.42, 0.42, 0.44))
+	var f := UiStyle.bold_font()
+	var fs := int(maxf(8.0, r.size.y * 0.55))
+	var t := code.to_upper()
+	var w := f.get_string_size(t, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
+	draw_string(f, Vector2(r.get_center().x - w * 0.5, r.get_center().y + fs * 0.36), t, HORIZONTAL_ALIGNMENT_LEFT, -1, fs, Color.WHITE)

@@ -1,0 +1,268 @@
+# Simplified Chinese for tools/i18n/22_brood_fixes_2.txt (see docs/more_languages.md)
+
+> Carries food from Rootmaws (and food piles) to the Brood Mother: the farther the trip, the more it pays. BUILD (B): it turns into a Rootmaw, a Mound Turtle or a father where you pick (the grub is used up). HARVEST: it wraps bodies and carries them to her as spoils.
+zh 把食物从根颚兽（及食物堆）运给巢母：路程越远，报酬越高。建造（B）：在你选定的地点变为根颚兽、丘龟或父兽（消耗该幼虫）。收割：包裹尸体并作为腐肉运给巢母。
+
+> Carries food from Rootmaws and food piles to the Brood Mother (longer trips pay more). BUILD turns it into a Rootmaw, a Mound Turtle or a father.
+zh 把食物从根颚兽和食物堆运给巢母（路程越远报酬越高）。建造可将其变为根颚兽、丘龟或父兽。
+
+> The creatures a grub turns into: the Rootmaw, the Mound Turtle and the fathers. Pick one, then where it roots: a grub walks there, pays and morphs in its cocoon.
+zh 幼虫可变成的生物：根颚兽、丘龟和父兽。先选一种，再选扎根地点：一只幼虫走过去，付费后在茧中变态。
+
+> Build
+zh 建造
+
+> Harvest
+zh 收割
+
+> The grubs wrap every body nearby (friend or foe) in a cocoon and carry it to the Brood Mother as spoils. Bodies rot after 2 minutes.
+zh 幼虫把附近的每具尸体（无论敌我）包进茧里，作为腐肉运给巢母。尸体 2 分钟后腐烂。
+
+> Sacrifice
+zh 献祭
+
+> The selected creatures (not grubs) walk to the Brood Mother and she devours them: spoils for each, and one egg at once if her clutch has room.
+zh 选中的生物（幼虫除外）走向巢母并被她吞食：每只提供腐肉，若卵窝有空位还会立即产下一枚卵。
+
+> %d offered up: they go to the Brood Mother to be devoured (+%d spoils).
+zh 已献上 %d 只：它们前往巢母被吞食（+%d 腐肉）。
+
+> No Brood Mother to offer them to.
+zh 没有可献祭的巢母。
+
+> Carrying food worth %d to the Brood Mother.
+zh 正把价值 %d 的食物运给巢母。
+
+> Taking food at the Rootmaw's flank: takes half damage.
+zh 在根颚兽侧腹取食：受到的伤害减半。
+
+> Workers %d · Army %d · In production %d.\nEvery unit takes supply. The Brood Mother gives %d and each ROOTED Mound Turtle %d more, up to %d.
+zh 工人 %d · 军队 %d · 生产中 %d。\n每个单位都占用补给。巢母提供 %d，每只已扎根的丘龟再提供 %d，上限 %d。
+
+> Pays for everything. Grubs carry food from the Rootmaws (and food piles) to the Brood Mother: longer trips pay more.
+zh 支付一切开销。幼虫把食物从根颚兽（及食物堆）运给巢母：路程越远报酬越高。
+
+> Grubs on HARVEST carry bodies to the Brood Mother, and she devours the creatures offered up (SACRIFICE). Pays for the big creatures and her growing.
+zh 处于收割状态的幼虫把尸体运给巢母，她也会吞食献上的生物（献祭）。用于支付大型生物和她的成长。
+
+> Your Brood Mother is under attack!
+zh 你的巢母正遭受攻击！
+
+> Your rooted creatures are under attack!
+zh 你扎根的生物正遭受攻击！
+
+> STOP GROWING
+zh 停止成长
+
+> Stop growing
+zh 停止成长
+
+> Stop her growing: all of its price is paid back.
+zh 中止她的成长：全额退还费用。
+
+> Growing stopped: paid back.
+zh 成长已中止：已退还。
+
+> GROWING · STAGE %d
+zh 成长中 · 阶段 %d
+
+> MORPHING
+zh 变态中
+
+> MORPHING %ds
+zh 变态中 %d秒
+
+> ROOTING
+zh 扎根中
+
+> UPROOTING
+zh 拔根中
+
+> FERTILISING
+zh 受精中
+
+> HATCHING
+zh 孵化中
+
+> WAITING FOR THE FATHER
+zh 等待父兽
+
+> WAITING FOR THE FATHER %ds
+zh 等待父兽 %d秒
+
+> FERTILISED %ds
+zh 已受精 %d秒
+
+> Egg: %s
+zh 卵：%s
+
+> It hatches in %d s%s.
+zh %d 秒后孵化%s。
+
+> It hatches in %d s (fertilised by the father).
+zh %d 秒后孵化（已由父兽受精）。
+
+> It hatches in %d s.
+zh %d 秒后孵化。
+
+> Right-click (or RALLY) sets where the hatchling goes.
+zh 右键（或集结）设置幼兽的去向。
+
+> Not fertilised yet: the %s must breathe on it (rooted within %d tiles of the Mother). In %d s it hatches as a grub (the difference paid back).
+zh 尚未受精：需要%s对它吐息（在距巢母 %d 格内扎根）。%d 秒后将孵化为幼虫（差价退还）。
+
+> A grub is turning into a %s: it comes out rooted in %d s.
+zh 一只幼虫正在变成%s：%d 秒后以扎根状态出现。
+
+> Turn a grub into a %s
+zh 把一只幼虫变成%s
+
+> Pick where it roots: a grub walks there, pays and morphs in its cocoon (%d s), then it is rooted.
+zh 选择扎根地点：一只幼虫走过去，付费后在茧中变态（%d 秒），然后扎根。
+
+> Pick where it roots: a grub walks there and turns into it.
+zh 选择扎根地点：一只幼虫走过去变成它。
+
+> Pick where it roots.
+zh 选择扎根地点。
+
+> No grub selected.
+zh 未选中幼虫。
+
+> None of them can root now.
+zh 它们现在都无法扎根。
+
+> Pull up the roots and walk: a unit again (its footprint freed). A Rootmaw spills its food as a pile on the ground (grubs still collect it; it rots slowly) and walks off thin and quick.
+zh 拔起根须行走：重新成为单位（释放其占地）。根颚兽会把食物洒在地上成为一堆（幼虫仍可收集；会慢慢腐烂），然后瘦身快步离开。
+
+> Uproot the Rootmaw full: it walks at half speed carrying its food and keeps it when it roots again. Killed while hauling, all of it bursts out as a pile.
+zh 满载拔根根颚兽：它带着食物以一半速度行走，再次扎根时食物仍在。拖运时被杀，食物会全部爆出成一堆。
+
+> Rally point
+zh 集结点
+
+> Tap where the hatchlings go.
+zh 点击设置幼兽的去向。
+
+> Her laying
+zh 她的产卵
+
+> Grow (stage %d)
+zh 成长（阶段 %d）
+
+> Unlocks the second father, when one exists: nothing yet.
+zh 解锁第二种父兽（待其存在时）：暂无。
+
+> Unlocks the third father, when one exists: nothing yet.
+zh 解锁第三种父兽（待其存在时）：暂无。
+
+> She grows bigger: up to %d eggs, laying %d%% faster (stage x%.1f), but a bigger, slower target with a wider swamp. Rooted only; %d s, and she lays at half speed meanwhile (uprooting stops it and pays it back). %s
+zh 她变得更大：最多 %d 枚卵，产卵加快 %d%%（阶段 x%.1f），但成为更大、更慢的目标，沼泽也更宽。仅限扎根时；耗时 %d 秒，期间产卵速度减半（拔根会中止并退还）。%s
+
+> %s. Three things make the Brood Mother lay faster, and they add up: her growth STAGE; every FATHER near her (as in some real lizards, the males' presence speeds the female's eggs: +%d%% each); every Mound Turtle rooted on NEW GROUND, %d tiles or more from her and from the other counted ones (their chimneys pump scent into the swamp water: she tastes new territory and lays more: +%d%% each, up to %d). Turtles at home give supply and swamp only.
+zh %s。有三样东西能加快巢母产卵，且效果叠加：她的成长阶段；她身边的每只父兽（如同某些真实的蜥蜴，雄性在场会加快雌性产卵：每只 +%d%%）；每只在新地盘上扎根的丘龟，距她及其他已计入的丘龟 %d 格以上（它们的烟囱把气味泵入沼泽水中：她尝到新领地的味道便产更多卵：每只 +%d%%，最多 %d 只）。家中的丘龟只提供补给和沼泽。
+
+> stage %d
+zh 阶段 %d
+
+> %s near
+zh %s在旁
+
+> %d fathers
+zh %d 只父兽
+
+> 1 expansion
+zh 1 个分基地
+
+> %d expansions
+zh %d 个分基地
+
+> Laying +%d%%: %s
+zh 产卵 +%d%%：%s
+
+> Laying: no lever yet
+zh 产卵：尚无加成
+
+> A grub turns into it now: pick it on a grub's card.
+zh 现在由幼虫变成它：在幼虫的卡片上选择。
+
+> %d eggs
+zh %d 枚卵
+
+> too far from the Mother
+zh 离巢母太远
+
+> dry
+zh 干涸
+
+> FATHER RANGE
+zh 父兽范围
+
+> IN RANGE
+zh 在范围内
+
+> OUT OF RANGE
+zh 超出范围
+
+> ROOT HERE
+zh 在此扎根
+
+> Off the map.
+zh 超出地图。
+
+> A cliff is in the way.
+zh 有悬崖阻挡。
+
+> Blocked: trees, rocks or water.
+zh 受阻：树木、岩石或水域。
+
+> Blocked: a building or a rooted creature is in the way.
+zh 受阻：有建筑或已扎根的生物挡路。
+
+> Not on a ramp (only a Mound Turtle roots across one).
+zh 不能在坡道上（只有丘龟能横跨坡道扎根）。
+
+> Uneven ground: it needs level ground.
+zh 地面不平：需要平坦的地面。
+
+> Blocked: another creature roots there.
+zh 受阻：另一只生物要在那里扎根。
+
+> No swamp here: a Rootmaw roots only on your swamp (root a Mound Turtle to spread it).
+zh 这里没有沼泽：根颚兽只能在你的沼泽上扎根（让丘龟扎根来扩展沼泽）。
+
+> Too close to another Rootmaw's planned ground.
+zh 离另一只根颚兽计划中的地盘太近。
+
+> Out of range: he must nest within %d tiles of the Brood Mother.
+zh 超出范围：他必须在距巢母 %d 格内筑巢。
+
+> The %s can't root there: %s
+zh %s无法在那里扎根：%s
+
+> The %s can't get to that spot.
+zh %s无法到达那个地点。
+
+> A grub can't turn into that.
+zh 幼虫无法变成那个。
+
+> The grub can't turn into a %s: %s
+zh 幼虫无法变成%s：%s
+
+> The grub can't get to that spot.
+zh 幼虫无法到达那个地点。
+
+> A %s has grown from its cocoon, rooted.
+zh 一只%s已从茧中长成，处于扎根状态。
+
+> OPTIMAL EXPANSION SPOT
+zh 最佳分基地位置
+
+> EXPANSION SPOT
+zh 分基地位置
+
+> A Rootmaw's ground is spent: UPROOT it and root it on fresh ground, outside the old circles.
+zh 一只根颚兽的土地已耗尽：将它拔根，在旧圆圈之外的新地块上重新扎根。
+
+> A Rootmaw's ground is running low (%d%% left): plan fresh ground for it.
+zh 一只根颚兽的土地即将耗尽（剩余 %d%%）：为它规划新地块。

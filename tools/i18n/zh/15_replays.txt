@@ -1,0 +1,151 @@
+# Simplified Chinese for tools/i18n/15_replays.txt (see docs/more_languages.md)
+
+> REPLAYS
+zh 录像
+
+> REPLAYS KEPT
+zh 保留录像数
+
+> NEWEST %d
+zh 最新 %d 个
+
+> Every match you play is recorded: skirmish and online (online, each player gets the host's whole replay at the end). A replay is not a video: move the camera, select units, switch the fog, and change the speed. The newest replays are kept (Settings > REPLAYS KEPT); KEEP one to keep it for good.
+zh 你打的每场对局都会被录制：遭遇战和在线对局（在线时，每位玩家会在结束时收到主机的完整录像）。录像不是视频：你可以移动镜头、选择单位、切换迷雾、改变速度。系统会保留最新的录像（设置 > 保留录像数）；点「保留」可永久保存某个录像。
+
+> IMPORT
+zh 导入
+
+> OPEN FOLDER
+zh 打开文件夹
+
+> No replays yet: play a match.
+zh 还没有录像：先打一场吧。
+
+> WATCHED
+zh 已观看
+
+> UNFINISHED
+zh 未完成
+
+> LEFT EARLY
+zh 提前离开
+
+> YOUR VIEW ONLY
+zh 仅你的视角
+
+> KEPT
+zh 已保留
+
+> KEEP
+zh 保留
+
+> UNKEEP
+zh 取消保留
+
+> EXPORT
+zh 导出
+
+> SURE?
+zh 确定？
+
+> %s is downloading.
+zh %s 正在下载。
+
+> This phone has no file picker here. The replay is in the game's own folder: %s
+zh 这台手机在此处没有文件选择器。录像在游戏自己的文件夹中：%s
+
+> Could not write %s.
+zh 无法写入 %s。
+
+> Saved as %s.
+zh 已保存为 %s。
+
+> This phone has no file picker here: put the .hfr file in the game's replays folder.
+zh 这台手机在此处没有文件选择器：请把 .hfr 文件放进游戏的录像文件夹。
+
+> That file is not a replay of this game.
+zh 该文件不是本游戏的录像。
+
+> Replay imported.
+zh 录像已导入。
+
+> Can't play it: %s
+zh 无法播放：%s
+
+> This replay file is damaged or empty.
+zh 该录像文件已损坏或为空。
+
+> Its map (%s) is not in this version of the game.
+zh 它的地图（%s）不在此版本的游戏中。
+
+> A faction in it is not in this version of the game.
+zh 其中的一个阵营不在此版本的游戏中。
+
+> Recorded on v%s: some things may look different.
+zh 录制于 v%s：部分内容可能显示不同。
+
+> income %d/min · army %d · %d workers
+zh 收入 %d/分钟 · 军队 %d · %d 名工人
+
+> QUIT
+zh 退出
+
+> FOG: ALL
+zh 迷雾：全部
+
+> FOG: P%d
+zh 迷雾：P%d
+
+> CAMERA: P%d
+zh 镜头：P%d
+
+> CAMERA: FREE
+zh 镜头：自由
+
+> Your view only: what your side saw.
+zh 仅你的视角：你这一方看到的内容。
+
+> The end: %s.
+zh 结束：%s。
+
+> %s wins
+zh %s 获胜
+
+> no winner
+zh 无胜者
+
+> WATCH REPLAY
+zh 观看录像
+
+> Replay saved: the whole match, every side.
+zh 录像已保存：完整对局，所有阵营。
+
+> Your view is saved. The host's whole replay is coming: %d%%
+zh 你的视角已保存。主机的完整录像正在传来：%d%%
+
+> Replay saved (your view only). The host's whole replay comes in a moment.
+zh 录像已保存（仅你的视角）。主机的完整录像稍后送达。
+
+> Replay saved. Sending it to your friend: %d%%
+zh 录像已保存。正在发送给你的好友：%d%%
+
+> Replay saved, and sent to your friend.
+zh 录像已保存，并已发送给你的好友。
+
+> Replay saved.
+zh 录像已保存。
+
+> Every match is recorded: a skirmish, a match you watch, and online. A replay is not a video: it keeps what was on the map a few times a second, so you can move the camera anywhere, select units and buildings to read their health and orders, look through any player's fog, and watch at any speed.
+zh 每场对局都会被录制：遭遇战、你观看的对局以及在线对局。录像不是视频：它每秒记录几次地图上的情况，所以你可以把镜头移到任何地方，选择单位和建筑查看生命值和命令，透过任意玩家的迷雾观看，并以任意速度播放。
+
+> Online, the host's game records every side. When the match ends the host sends the whole replay to each friend; until it arrives (or if you leave early) you keep your own, marked YOUR VIEW ONLY: what your side saw.
+zh 在线对局中，主机的游戏会录制所有阵营。对局结束时，主机把完整录像发给每位好友；在收到之前（或如果你提前离开），你会保留自己的录像，标为「仅你的视角」：你这一方看到的内容。
+
+> REPLAYS on the main menu lists them, newest first: WATCH, KEEP (kept ones are never deleted), EXPORT (a file to send or keep), DELETE, and IMPORT for a file a friend sent you. The newest 30 that are not kept stay; Settings > REPLAYS KEPT changes the number.
+zh 主菜单的「录像」按从新到旧列出它们：观看、保留（已保留的永不删除）、导出（生成一个文件以便发送或保存）、删除，以及导入好友发来的文件。未保留的录像只留最新 30 个；可在设置 > 保留录像数中更改。
+
+> WATCHING: play and pause, half speed to 8x, and the timeline to jump to any moment. FOG switches between everything and one player's view; CAMERA follows the camera of the player who recorded it. Select anything to see its card. On a computer: Space pauses, + and - change the speed, Home goes back to the start. A replay from another version of the game still plays, but some things may look different.
+zh 观看：播放和暂停，半速到 8x，用时间轴跳到任意时刻。「迷雾」可在全图和某位玩家的视野之间切换；「镜头」跟随录制者的镜头。选择任何东西都能查看其信息卡。电脑上：Space 暂停，+ 和 - 调整速度，Home 回到开头。其他版本游戏的录像仍可播放，但部分内容可能显示不同。
+
+> P%d %s is out.
+zh P%d %s 出局。

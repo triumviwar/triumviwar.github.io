@@ -1,0 +1,556 @@
+# Simplified Chinese for tools/i18n/01_menus.txt (see docs/more_languages.md)
+
+> Where are you playing?
+zh 你在哪种设备上玩？
+
+> COMPUTER
+zh 电脑
+
+> MOBILE
+zh 手机
+
+> Mouse and keyboard.\nClick, drag to select, right-click\nto command, letter hotkeys.
+zh 鼠标和键盘。\n点击、拖动框选、右键\n下达命令，字母快捷键。
+
+> Touch.\nTap, drag, pinch to zoom.\nPlayed with the phone sideways.
+zh 触屏。\n点按、拖动、双指缩放。\n横屏游玩。
+
+> You can change this later in Settings.
+zh 之后可以在设置中更改。
+
+> THE GAME CLOSED UNEXPECTEDLY
+zh 游戏意外关闭
+
+> Last time the game didn't close normally (a crash, or the phone shut it). COPY the report and paste it to the developer.
+zh 上次游戏没有正常关闭（崩溃，或被手机关掉了）。请复制报告并发给开发者。
+
+> Your match was autosaved: CONTINUE is on the menu.
+zh 你的对局已自动保存：可从菜单中继续。
+
+> COPY REPORT
+zh 复制报告
+
+> COPIED!
+zh 已复制！
+
+> COPY
+zh 复制
+
+> MENU
+zh 菜单
+
+> CONTINUE  (%s, %d:%02d)
+zh 继续（%s，%d:%02d）
+
+> Crown
+zh 王冠
+
+> Brood
+zh 巢群
+
+> Clockwork
+zh 发条
+
+> Random
+zh 随机
+
+> Fits map
+zh 适配地图
+
+>  vs 
+zh 对
+
+> EDITOR
+zh 编辑器
+
+> HOW TO PLAY
+zh 玩法说明
+
+> SKIRMISH
+zh 遭遇战
+
+> SETTINGS
+zh 设置
+
+> MATCH LOGS
+zh 对局日志
+
+> playing on computer
+zh 在电脑上游玩
+
+> playing on mobile
+zh 在手机上游玩
+
+> COPY puts a match's log on the clipboard, ready to paste.
+zh 「复制」会把一局的日志放到剪贴板，可直接粘贴。
+
+> No logs yet: play a match.
+zh 还没有日志：先打一局吧。
+
+> Unfinished or closed match
+zh 未完成或已关闭的对局
+
+> BACK
+zh 返回
+
+> SANDBOX
+zh 沙盒
+
+> Set up any match, then spawn any unit or building for any player, hand out resources, lift the fog, take control of any side, switch AIs off and speed up time.
+zh 设置任意对局，然后为任意玩家生成任何单位或建筑、发放资源、驱散迷雾、操控任意一方、关闭电脑并加快时间。
+
+> MAP EDITOR
+zh 地图编辑器
+
+> Maps of any size, 1v1 to 4v4: paint high ground, ramps, water or lava, fords, trees and rocks in any biome, place decorations and start and hall spots with their teams, mirror it all for fairness, CHECK it, then save and play it in Skirmish.
+zh 任意大小的地图，1v1 到 4v4：在任意地貌中绘制高地、坡道、水域或岩浆、浅滩、树木和岩石，放置装饰物以及出生点和主基地点并分配队伍，一键镜像确保公平，检查无误后保存，即可在遭遇战中游玩。
+
+> LANGUAGE
+zh 语言
+
+> MUSIC
+zh 音乐
+
+> MUSIC LEVEL
+zh 音乐音量
+
+> SOUND
+zh 音效
+
+> SOUND LEVEL
+zh 音效音量
+
+> AMBIENCE
+zh 环境音
+
+> AMBIENCE LEVEL
+zh 环境音音量
+
+> MINIMAP SOLIDITY
+zh 小地图不透明度
+
+> MUSIC PLAYER
+zh 音乐播放器
+
+> PATCH NOTES
+zh 更新日志
+
+> ANIMATION VIEWER
+zh 动画查看器
+
+> INTERFACE LAYOUT & HOTKEYS
+zh 界面布局与快捷键
+
+> PLAYING ON: %s
+zh 游玩设备：%s
+
+> IN-GAME INTERFACE SIZE
+zh 游戏内界面大小
+
+> AUTO (%d%%)
+zh 自动（%d%%）
+
+> FULL SCREEN
+zh 全屏
+
+> ON
+zh 开
+
+> OFF
+zh 关
+
+> COMMAND KEYS
+zh 命令按键
+
+> GRID (QWER/ASDF/ZXCV)
+zh 网格（QWER/ASDF/ZXCV）
+
+> BY NAME
+zh 按名称
+
+> TOOLTIPS
+zh 提示框
+
+> BUILD GRID
+zh 建造网格
+
+> ONE-FINGER DRAG
+zh 单指拖动
+
+> BOX-SELECTS
+zh 框选
+
+> MOVES THE VIEW
+zh 移动视角
+
+> VERSION %s%s
+zh 版本 %s%s
+
+>   (THIS VERSION)
+zh （当前版本）
+
+> IN A MATCH PLAY
+zh 对局中播放
+
+> YOUR FACTION + A LITTLE OF THE ENEMY
+zh 本阵营 + 少量敌方
+
+> YOUR FACTION ONLY
+zh 仅本阵营
+
+> EVERYTHING, SHUFFLED
+zh 全部随机
+
+> ONLY THE TICKED PIECES
+zh 仅勾选的曲目
+
+> Now playing: 
+zh 正在播放：
+
+> Tap a piece to listen.
+zh 点按曲目即可收听。
+
+> THE CROWN
+zh 王冠
+
+> THE BROOD
+zh 巢群
+
+> THE CLOCKWORK
+zh 发条
+
+> OVERTURES
+zh 序曲
+
+> PLAY
+zh 播放
+
+> PAUSE
+zh 暂停
+
+> Battle
+zh 战斗
+
+> Main menu
+zh 主菜单
+
+> Calm
+zh 平静
+
+> BASICS
+zh 基础
+
+> CROWN
+zh 王冠
+
+> BROOD
+zh 巢群
+
+> CLOCKWORK
+zh 发条
+
+> CONTROLS
+zh 操作
+
+> PLAYER
+zh 玩家
+
+> FACTION
+zh 阵营
+
+> COLOUR
+zh 颜色
+
+> PLAN
+zh 战术
+
+> TEAM
+zh 队伍
+
+> TEAM %d
+zh 队伍 %d
+
+> +  ADD PLAYER
+zh +  添加玩家
+
+> Same TEAM number = allies.  BRUTAL AI cheats (+50% income) and never lets up.
+zh 队伍编号相同即为盟友。  残酷电脑会作弊（收入 +50%），而且从不手软。
+
+> No YOU in the match: the computer plays every side and you watch.
+zh 对局中没有「你」：电脑操控所有阵营，你来观战。
+
+> MAP
+zh 地图
+
+> - YOUR OWN MAPS -
+zh - 你的自制地图 -
+
+> START
+zh 开始
+
+> WATCH
+zh 观战
+
+> YOU
+zh 你
+
+> EASY AI
+zh 简单电脑
+
+> NORMAL AI
+zh 普通电脑
+
+> HARD AI
+zh 困难电脑
+
+> BRUTAL AI
+zh 残酷电脑
+
+> RANDOM
+zh 随机
+
+> RANDOM PLAN
+zh 随机战术
+
+> How this computer player plays. Air rush and Extreme rush are Brood only (others play Balanced).
+zh 这名电脑玩家的打法。空中速攻和极限速攻仅限巢群（其他阵营会按均衡打法）。
+
+> Balanced
+zh 均衡
+
+> Rush
+zh 速攻
+
+> Economy
+zh 经济
+
+> Timing attack
+zh 时机进攻
+
+> Air rush
+zh 空中速攻
+
+> Extreme rush
+zh 极限速攻
+
+> Blue
+zh 蓝
+
+> Red
+zh 红
+
+> Green
+zh 绿
+
+> Yellow
+zh 黄
+
+> Purple
+zh 紫
+
+> Orange
+zh 橙
+
+> Teal
+zh 青
+
+> Pink
+zh 粉
+
+> One of %d maps that hold %d players, picked when the match starts.
+zh 从 %d 张可容纳 %d 名玩家的地图中随机一张，开局时选定。
+
+> The only map that holds %d players: %s.
+zh 唯一可容纳 %d 名玩家的地图：%s。
+
+> Your map: %s, %dx%d, %d start spots.  %s.  %s
+zh 你的地图：%s，%dx%d，%d 个出生点。  %s。  %s
+
+> Passed the editor's CHECK.
+zh 已通过编辑器的检查。
+
+> Not checked, or CHECK found problems.
+zh 未检查，或检查发现了问题。
+
+> %s, %dx%d, up to %d players. %s  %s.
+zh %s，%dx%d，最多 %d 名玩家。%s  %s。
+
+> Open ground around a central hill.
+zh 中央山丘周围的开阔地。
+
+> Main bases on high ground, one ramp down.
+zh 主基地位于高地，一条坡道通往下方。
+
+> Rivers you can only cross at the fords.
+zh 河流只能从浅滩渡过。
+
+>   84x60, up to 4 players.  
+zh 84x60，最多 4 名玩家。
+
+> Grass
+zh 草原
+
+> Autumn
+zh 秋林
+
+> Desert
+zh 沙漠
+
+> Snow
+zh 雪原
+
+> Volcanic
+zh 火山
+
+> Marsh
+zh 沼泽
+
+> Heath
+zh 荒原
+
+> Jungle
+zh 丛林
+
+> Canyon
+zh 峡谷
+
+> Tundra
+zh 冻原
+
+> Ashland
+zh 灰烬地
+
+> Pinewood
+zh 松林
+
+> Steppe
+zh 草原带
+
+> Coast
+zh 海岸
+
+> Oldkingdom
+zh 古王国
+
+> Bog
+zh 泥沼
+
+> Glowwood
+zh 荧光林
+
+> Fall
+zh 秋季
+
+> Badlands
+zh 恶地
+
+> Várzea
+zh 泛滥林
+
+> Highlands
+zh 高原
+
+> Sertão
+zh 腹地荒原
+
+> This map has %d start spots.
+zh 这张地图有 %d 个出生点。
+
+> No map in this pool holds %d players.
+zh 此地图池中没有可容纳 %d 名玩家的地图。
+
+> %s holds %d players.
+zh %s 可容纳 %d 名玩家。
+
+> Everyone is on one team.
+zh 所有人都在同一队伍。
+
+> Random 1v1 maps
+zh 随机 1v1 地图
+
+> Random 2v2 maps
+zh 随机 2v2 地图
+
+> Random 1v1+2v2 maps
+zh 随机 1v1+2v2 地图
+
+> Random 3v3 maps
+zh 随机 3v3 地图
+
+> Random 1v1+2v2+3v3 maps
+zh 随机 1v1+2v2+3v3 地图
+
+> Random 4v4 maps
+zh 随机 4v4 地图
+
+> Random all maps
+zh 随机全部地图
+
+> %s (your map, %s, %dx%d)
+zh %s（你的地图，%s，%dx%d）
+
+> Turn your phone sideways
+zh 请将手机横过来
+
+> This game plays in landscape.
+zh 本游戏需横屏游玩。
+
+> Press F11 to go full screen, and F11 again to leave it
+zh 按 F11 进入全屏，再按 F11 退出
+
+> BATTLE REPORT
+zh 战报
+
+> SAME DELAY FOR BOTH PLAYERS: ON
+zh 双方延迟一致：开
+
+> SAME DELAY FOR BOTH PLAYERS: OFF
+zh 双方延迟一致：关
+
+> On: the host's own orders wait as long as the friend's take to arrive over the internet, so neither side reacts faster.
+zh 开启后：主机自己的命令也会等待与好友命令经网络传来相同的时间，任何一方都不会反应更快。
+
+> Ping to your friend: %d ms
+zh 与好友的延迟：%d ms
+
+> Ping to the host: %d ms
+zh 与主机的延迟：%d ms
+
+> No answer from the host yet. Check the room code, and that the host's room is still open. Still trying...
+zh 主机尚未响应。请检查房间代码，并确认主机的房间仍然开放。正在重试……
+
+> PLAY ONLY THE TICKED PIECES:
+zh 仅播放勾选的曲目：
+
+> Every ElevenLabs piece and the best of the rest
+zh 所有 ElevenLabs 曲目及其余精选
+
+> Every piece
+zh 所有曲目
+
+> Untick everything, then tick the pieces you want
+zh 先全部取消勾选，再勾选想听的曲目
+
+> RECOMMENDED
+zh 推荐
+
+> MAIN MENU PICTURE
+zh 主菜单背景图
+
+> %d of %d campaign pictures seen
+zh 已看过 %d / %d 张战役图片
+
+> Pick the picture behind the main menu. Pictures from the campaign open as you see them in its missions.
+zh 选择主菜单背后的图片。战役中的图片会在你于任务中看到后解锁。
+
+> PLAY THE CAMPAIGN
+zh 游玩战役
+
+> A NEW ONE EACH TIME THE GAME STARTS
+zh 每次启动随机一张
+
+> Play the campaign to see this picture.
+zh 游玩战役即可看到这张图片。
+
+> DEFAULT
+zh 默认

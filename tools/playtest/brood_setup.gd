@@ -52,8 +52,14 @@ func _run() -> void:
 	await pt.shot("device_page")
 	if lang != "en":
 		# the language flags in the corner (their tooltips name the language)
+		# (the language picker: open it, then the language's row)
 		for b in pt.all_buttons(main.menu):
-			if String(b.tooltip_text) == Loc.NATIVE[lang]:
+			if b is LangPicker:
+				await pt.click_control(b)
+				await pt.frames(4)
+				break
+		for b in pt.all_buttons(main.get_tree().root):
+			if String(b.name) == "Lang_" + lang:
 				await pt.click_control(b)
 				break
 		await pt.frames(5)

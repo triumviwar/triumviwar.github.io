@@ -1,0 +1,274 @@
+# Simplified Chinese for tools/i18n/04_misc.txt (see docs/more_languages.md)
+
+> Light
+zh 轻型
+
+> Armored
+zh 重甲
+
+> Massive
+zh 巨型
+
+> %s says gg: reply gg to end the match
+zh %s 说 gg：回复 gg 即可结束对局
+
+> Unhitch one horse (the front one of a team first): it stands free. With none left the gun or wagon can't move, but a gun still fires and a wagon still supplies.
+zh 卸下一匹马（先卸马队最前面那匹）：它会自由站立。马全部卸下后火炮或火药车无法移动，但火炮仍可开火，火药车仍可补给。
+
+> Spitter
+zh 喷吐兽
+
+> workers
+zh 工人
+
+> Workers
+zh 工人
+
+> grubs
+zh 幼虫
+
+> Grubs
+zh 幼虫
+
+> Powder %d/%d shots
+zh 火药 %d/%d 发
+
+> SUPPLY on
+zh 补给 开
+
+> SUPPLY off
+zh 补给 关
+
+> SUPPLY on (%d kegs on the way)
+zh 补给 开（%d 桶在途）
+
+> blows up when destroyed
+zh 被摧毁时爆炸
+
+> Play a friend over the internet: web and Android can play together. One of you hosts and tells the other the room code. The host's device runs the match, so the host has no delay; the guest feels the internet's delay.
+zh 通过互联网与好友对战：网页版和安卓版可以一起玩。一人创建房间，并把房间代码告诉对方。对局在主机的设备上运行，所以主机没有延迟；加入者会感受到网络延迟。
+
+> RELAY ADDRESS
+zh 中继地址
+
+> Set the relay address first (the one `wrangler deploy` printed, see tools/relay/README.md).
+zh 请先设置中继地址（即 `wrangler deploy` 输出的地址，见 tools/relay/README.md）。
+
+> HOST A GAME
+zh 创建游戏
+
+> ROOM CODE
+zh 房间代码
+
+> JOIN
+zh 加入
+
+> MODE
+zh 模式
+
+> LEAVE
+zh 离开
+
+> Waiting for your friend to join.
+zh 等待好友加入。
+
+> YOU (HOST)
+zh 你（主机）
+
+> HOST
+zh 主机
+
+> FRIEND
+zh 好友
+
+> waiting...
+zh 等待中...
+
+> %s COMPUTER
+zh %s 电脑
+
+> 1 VS 1
+zh 1 对 1
+
+> 2 VS COMPUTER (CO-OP)
+zh 2 对电脑（合作）
+
+> Could not reach the relay (timed out). Check its address in SETTINGS.
+zh 无法连接中继（超时）。请在设置中检查地址。
+
+> Could not reach the relay. Check its address in SETTINGS.
+zh 无法连接中继。请在设置中检查地址。
+
+> The connection to the other player was lost.
+zh 与另一名玩家的连接已断开。
+
+> The relay refused the connection.
+zh 中继拒绝了连接。
+
+> The host left the game.
+zh 主机离开了游戏。
+
+> COPIED
+zh 已复制
+
+> ROOM
+zh 房间
+
+> CO-OP
+zh 合作
+
+> CUSTOM TEAMS
+zh 自定队伍
+
+> The host starts the game.
+zh 由主机开始游戏。
+
+> That colour is already taken.
+zh 该颜色已被选用。
+
+> Same TEAM number = allies.  The host sets the teams, the computer's level and plan, and the map; everyone picks their own faction and colour.
+zh 队伍编号相同即为盟友。  主机设置队伍、电脑的难度和战术以及地图；每人自选阵营和颜色。
+
+> Same TEAM number = allies.  You pick your own faction and colour; the host sets the teams and the map.
+zh 队伍编号相同即为盟友。  你自选阵营和颜色；主机设置队伍和地图。
+
+> Room %s is open. Tell your friend the code.
+zh 房间 %s 已开放。把代码告诉你的好友。
+
+> A friend joined.
+zh 一位好友已加入。
+
+> In the room. The host starts the game.
+zh 已进入房间。由主机开始游戏。
+
+> Joined room %s. Waiting for the host...
+zh 已加入房间 %s。等待主机……
+
+> Your friend left. Waiting for someone to join.
+zh 你的好友已离开。等待其他人加入。
+
+> Pressure Relay
+zh 增压站
+
+> Stands beside the Line and boosts its pressure back up for the stretch beyond it (it needs at least a quarter of pressure coming in). Place it where the Line is thinning.
+zh 立在管线旁，为其后方的管段重新提升压力（输入压力至少需要四分之一）。请放在管线压力变弱的地方。
+
+> Stands beside the Line and boosts its pressure back up for the stretch
+zh 立在管线旁，为其后方的管段重新提升压力
+
+> LINE: tap the start, then the end of the run.
+zh 管线：点击起点，再点击终点。
+
+> A pipe is in the way.
+zh 有管道挡路。
+
+> LAY
+zh 铺设
+
+> LINE
+zh 管线
+
+> PRESSURE
+zh 压力
+
+> Pipes need free ground at both ends.
+zh 管道两端都需要空地。
+
+> Pick a second point.
+zh 选择第二个点。
+
+> No free route.
+zh 没有可用路线。
+
+> Too long: lay it in runs of %d.
+zh 太长了：请分段铺设，每段 %d。
+
+> Not enough ore for the pipe.
+zh 矿石不足，无法铺管。
+
+> The %s has no Line beside it: it will not work. Lay pipe to it (LINE).
+zh %s 旁边没有管线：它无法工作。请铺管连到它（管线）。
+
+> Pipes need free ground there.
+zh 那里需要空地才能铺管。
+
+> Pick the end.
+zh 选择终点。
+
+> Pick the start.
+zh 选择起点。
+
+> Not enough ore.
+zh 矿石不足。
+
+> NO LINE
+zh 无管线
+
+> NO PRESSURE
+zh 无压力
+
+> new
+zh 新
+
+> pressure there
+zh 该处压力
+
+> Ore Drill
+zh 矿钻
+
+> Digs its Clocktower's ore into a stock (it must stand beside the Line, and works at the Line's pressure). Ore Trains carry the stock to the Clocktower along the rails; once the ore is spent it digs a quarter. Buy trains at the Clocktower.
+zh 开采所属钟楼的矿石并存成矿堆（必须立在管线旁，按管线的压力工作）。运矿列车沿铁轨把矿堆运到钟楼；矿石用尽后只能开采四分之一。在钟楼购买列车。
+
+> Ore Train
+zh 运矿列车
+
+> Troop Train
+zh 运兵列车
+
+> ORE TRAIN
+zh 运矿列车
+
+> TROOP TRAIN
+zh 运兵列车
+
+> RIDE
+zh 乘车
+
+> Runs on the Line's rails: carries ore from the Drills to the Clocktower; it follows the pressure and is a target for the enemy.
+zh 在管线的铁轨上行驶：把矿石从矿钻运到钟楼；速度随压力变化，会成为敌人的目标。
+
+> Runs on the Line's rails: RIDE soldiers along the Line, fast; it is a target, and they climb out hurt if it is lost.
+zh 在管线的铁轨上行驶：让士兵「乘车」沿管线快速移动；列车是敌人的目标，若被摧毁，士兵会负伤爬出。
+
+> Tap a spot beside the Line: a Troop Train picks them up and takes them there.
+zh 点击管线旁的一处地点：运兵列车会接上他们送到那里。
+
+> No such train.
+zh 没有这种列车。
+
+> Needs a Clocktower.
+zh 需要钟楼。
+
+> Lay the Line to the Clocktower first.
+zh 请先把管线铺到钟楼。
+
+> Limit reached: %d trains.
+zh 已达上限：%d 列列车。
+
+> Only soldiers can ride a train.
+zh 只有士兵能乘坐列车。
+
+> No Line near these soldiers.
+zh 这些士兵附近没有管线。
+
+> Tap a spot beside the Line.
+zh 点击管线旁的一处地点。
+
+> No idle Troop Train (buy one at the Clocktower).
+zh 没有空闲的运兵列车（在钟楼购买一列）。
+
+> incl. loop (trains turn round)
+zh 含环线（列车可掉头）
+
+> no room for a loop: trains back out
+zh 没有空间建环线：列车倒车驶出

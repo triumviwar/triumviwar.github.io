@@ -1,0 +1,97 @@
+# Simplified Chinese for tools/i18n/50_campaign.txt (see docs/more_languages.md)
+
+> SKIP
+zh 跳过
+
+> SOLO
+zh 单人
+
+> VERSUS
+zh 对抗
+
+> BRIEFING
+zh 简报
+
+> OBJECTIVES
+zh 目标
+
+> (optional)
+zh （可选）
+
+> PLACEHOLDER STILL
+zh 占位插图
+
+> OPEN AN ONLINE ROOM
+zh 开设在线房间
+
+> YOU PLAY:
+zh 你扮演：
+
+> You against the computer.
+zh 你对抗电脑。
+
+> You and a friend online on the same side, against the computer.
+zh 你和一位朋友在线同一阵营，对抗电脑。
+
+> You and a friend online on opposite sides: the story follows whoever wins.
+zh 你和一位朋友在线分属对立阵营：故事随胜者发展。
+
+> Opens after: %s
+zh 解锁条件：%s
+
+> The missions are being written.
+zh 任务正在编写中。
+
+> (locked)
+zh （未解锁）
+
+> (won by %s)
+zh （%s获胜）
+
+> You lead: %s
+zh 你率领：%s
+
+> %s WIN
+zh %s获胜
+
+> The story goes on: %s
+zh 故事继续：%s
+
+> New storylines open: %s
+zh 新故事线开启：%s
+
+> The next mission is being written.
+zh 下一个任务正在编写中。
+
+> That is not how it went. To go on with the story, win it as %s.
+zh 事情并非如此。要继续故事，请以%s的身份获胜。
+
+> Try again: the story waits for a victory.
+zh 再试一次：故事在等待一场胜利。
+
+> NEXT MISSION
+zh 下一任务
+
+> WAR TABLE
+zh 作战桌
+
+> GO TO
+zh 前往
+
+> Tell your friend the room code: they join from ONLINE with it.
+zh 把房间代码告诉朋友：他们在“在线”中用它加入。
+
+> The friend's side: %s. The other is played by the computer: %s.
+zh 朋友的阵营：%s。另一方由电脑操控：%s。
+
+> Start here
+zh 从这里开始
+
+> Start here: the story begins with the King in Rome.
+zh 从这里开始：故事始于罗马的国王。
+
+> NEW IN YOUR ARMY
+zh 新加入的部队
+
+> Narration
+zh 旁白

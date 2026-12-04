@@ -1,0 +1,31 @@
+# Simplified Chinese for tools/i18n/58_brood_anti_riders.txt (see docs/more_languages.md)
+
+> a Horse Breeder or riders early
+zh 早期出现养马场或骑手
+
+> %s saw a Horse Breeder at %s and no Powder Mill: riders are coming. Raptors now, its grubs kept beside them.
+zh %s在%s看到养马场却没有火药磨坊：骑手要来了。立即出迅猛兽，幼虫留在它们身边。
+
+> %s sees %s riders leave the enemy's main at %s: Raptors now, its grubs kept beside them.
+zh %s看到%s名骑手在%s离开敌方主基地：立即出迅猛兽，幼虫留在它们身边。
+
+> %s saw a Horseman at %s: riders are coming. Raptors now, its grubs kept beside them.
+zh %s在%s看到一名骑手：骑手要来了。立即出迅猛兽，幼虫留在它们身边。
+
+> %s saw %s horses at %s: riders are coming. Raptors now, its grubs kept beside them.
+zh %s看到%s匹马（%s）：骑手要来了。立即出迅猛兽，幼虫留在它们身边。
+
+> %s finds %s riders in its land at %s: Raptors now, its grubs kept beside them.
+zh %s发现%s名骑手闯入其领地（%s）：立即出迅猛兽，幼虫留在它们身边。
+
+> %s has %s riders in its land: the grubs run to the warriors, who guard them and do not chase.
+zh %s的领地内有%s名骑手：幼虫跑向战士，战士守护它们，不追击。
+
+> %s guards its grubs by the Mother with %s warriors against %s riders, no chase.
+zh %s以%s名战士在巢母旁守护幼虫，对抗%s名骑手，不追击。
+
+> %s guards its grubs where the riders are with %s warriors against %s riders, no chase.
+zh %s以%s名战士在骑手所在处守护幼虫，对抗%s名骑手，不追击。
+
+> %s: the riders are gone. Its grubs go back to work and it goes back to its plan.
+zh %s：骑手已经离开。幼虫回去工作，它也回到原计划。

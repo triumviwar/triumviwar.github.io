@@ -1,0 +1,520 @@
+# Simplified Chinese for tools/i18n/campaign/d01_minas.txt (see docs/more_languages.md)
+
+> ON THE TWO HILLS
+zh 两座山上
+
+> IN THE LOW QUARTERS
+zh 下城区
+
+> THE PILAR AND THE DIGGINGS
+zh 皮拉尔与矿坑
+
+> THE CARMO AND THE ROSÁRIO
+zh 卡尔莫与罗萨里奥
+
+> One on the Pilar's slope, one on the Carmo's.
+zh 一座在皮拉尔的山坡上，一座在卡尔莫的山坡上。
+
+> One in the Rosário, one in the diggings north of the square.
+zh 一座在罗萨里奥，一座在广场北边的矿坑里。
+
+> One low on the Pilar, one in the diggings.
+zh 一座在皮拉尔山脚，一座在矿坑里。
+
+> One low on the Carmo, one in the Rosário.
+zh 一座在卡尔莫山脚，一座在罗萨里奥。
+
+> The Royal Foundry House
+zh 皇家熔金所
+
+> The Pilar
+zh 皮拉尔
+
+> The Carmo
+zh 卡尔莫
+
+> The Rosário
+zh 罗萨里奥
+
+> Santa Efigênia
+zh 圣埃菲热尼亚
+
+> TAKING THE GOLD
+zh 正在夺取黄金
+
+> GOLD TAKEN!
+zh 黄金被夺！
+
+> TAKING IT BACK
+zh 正在夺回
+
+> TAKEN BACK!
+zh 已夺回！
+
+> THE TOWN'S TEMPER: {temper} of {temper_top}. It rises in every quarter nobody has spoken to, and for every agitator who reaches a churchyard or the square. At the top, Vila Rica rises.
+zh 全城民怨：{temper} / {temper_top}。无人前去安抚的每个城区都会让它上升，每个抵达教堂墓地或广场的煽动者也会。达到顶点时，维拉里卡将会起义。
+
+> The town's temper: {temper} of {temper_top}. At the top, Vila Rica rises.
+zh 全城民怨：{temper} / {temper_top}。达到顶点时，维拉里卡将会起义。
+
+> Father Tomasz goes to the people: bring him to each quarter's churchyard (the cross before its church) and keep him there a moment. The Pilar (west hill), the Carmo (east hill), the Rosário (south-west), Santa Efigênia (the diggings, north). Calmed: {calmed} of 4.
+zh 托马什神父走进民众：把他带到每个城区的教堂墓地（教堂前的十字架处），让他停留片刻。皮拉尔（西山）、卡尔莫（东山）、罗萨里奥（西南）、圣埃菲热尼亚（北边的矿坑）。已安抚：{calmed} / 4。
+
+> Bring Father Tomasz to each churchyard a moment: {calmed} of 4.
+zh 把托马什神父带到每个教堂墓地停留片刻：{calmed} / 4。
+
+> Find the conspiracy's two hidden armouries and close them before the signal: {closed} of 2. They look like any house until one of your men stands at its door a moment. The agitators come out of them: your horsemen can ride them down.
+zh 在信号发出前找到密谋者的两座隐秘军械库并将其关闭：{closed} / 2。它们看上去和普通房屋无异，直到你的一名士兵在门口站上片刻。煽动者从中而出：你的骑手可以将他们冲倒。
+
+> Find and close the two hidden armouries: {closed} of 2. A man at a door a moment.
+zh 找到并关闭两座隐秘军械库：{closed} / 2。派一人在门口站上片刻。
+
+> The conspirators' signal is expected tonight: {clock:signal}.
+zh 预计密谋者今晚发出信号：{clock:signal}。
+
+> At the Armoury (the lower town, beside the barracks), research the MATCHLOCK and the SOCKET BAYONET before night, then turn on AUTO REFIT there so your Musketeers are fitted.
+zh 在军械库（下城区，兵营旁）于入夜前研究火绳枪和套管刺刀，然后在那里开启自动换装，让你的火枪手完成换装。
+
+> Armoury: research MATCHLOCK and SOCKET BAYONET, then AUTO REFIT.
+zh 军械库：研究火绳枪和套管刺刀，然后开启自动换装。
+
+> Father Tomasz must live. Hurt, he falls back to the barracks.
+zh 托马什神父必须活着。受伤后他会退回兵营。
+
+> Hold the Royal Foundry House on the square: the gold is in it.
+zh 守住广场上的皇家熔金所：黄金就在里面。
+
+> The rising comes up the stairs to the square, from the Rosário (the Rua Direita), the diggings (the north stair) and the Pilar (the ridge). Hold the stairs with the bayonet: {rising_left} of the rising left.
+zh 起义者会沿台阶登上广场，来自罗萨里奥（直街）、矿坑（北阶梯）和皮拉尔（山脊）。用刺刀守住台阶：起义者剩余 {rising_left}。
+
+> Hold the square's stairs: {rising_left} of the rising left.
+zh 守住广场的台阶：起义者剩余 {rising_left}。
+
+> The miners with picks are no soldiers. Bring Father Tomasz to the Rosário's churchyard (south-west) a moment: the brotherhood's priest may call them home.
+zh 拿着镐的矿工不是士兵。把托马什神父带到罗萨里奥的教堂墓地（西南）停留片刻：兄弟会的神父或许能唤他们回家。
+
+> The second armoury still stands: the conspiracy's papers are kept in it. Close it.
+zh 第二座军械库还在：密谋者的文件藏在里面。关闭它。
+
+> Bring the gold to the coast: {gold_out} of {carts_n} carts arrived. The carts take the road east through the gorge. Keep soldiers by every cart: conspirators who stand round a cart with none of yours by it TAKE it.
+zh 把黄金运到海岸：已抵达 {gold_out} / {carts_n} 辆车。车队沿东路穿过峡谷。每辆车旁都要有士兵：密谋者若围住一辆没有你的人守护的车，就会将它夺走。
+
+> Gold to the coast: {gold_out} of {carts_n}. Soldiers by every cart.
+zh 黄金运往海岸：{gold_out} / {carts_n}。每辆车旁都要有士兵。
+
+> The carts leave the Foundry House in {clock:carts}: put an escort with them.
+zh 车队将在 {clock:carts} 后离开熔金所：派护卫随行。
+
+> Men wait on the two rock ledges over the gorge. Send soldiers up the ledges' stairs (from the road, and from the scrub south of it) and clear them before the carts pass: {ledge_left} up there.
+zh 有人埋伏在峡谷上方的两处岩架上。派士兵登上岩架的台阶（从大路和大路南边的灌木丛上去），在车队经过前清除他们：上面还有 {ledge_left} 人。
+
+> Take Lieutenant Ramos ALIVE: wear him down, then a man of yours beside him.
+zh 活捉拉莫斯中尉：先削弱他，再让你的一名士兵站到他身边。
+
+> Raise Vila Rica: walk your agitators to the churchyards and the square. The town's temper: {temper} of {temper_top}.
+zh 发动维拉里卡起义：让你的煽动者走到教堂墓地和广场。全城民怨：{temper} / {temper_top}。
+
+> Or burn the Royal Foundry House at night, or take its gold on the road.
+zh 或在夜里烧毁皇家熔金所，或在路上夺取黄金。
+
+> Minas Gerais, 2772. On the day of the gold tax the Free Assembly's cell means to seize Vila Rica's Royal Foundry House. Father Tomasz, a missionary in Brazil now, and the garrison stand in its way.
+zh 米纳斯吉拉斯，2772年。在征收黄金税的这一天，自由议会的支部打算夺取维拉里卡的皇家熔金所。如今已是巴西传教士的托马什神父与守军挡在他们面前。
+
+> Captain Meneses' garrison and Father Tomasz, in the gold town of Vila Rica.
+zh 梅内塞斯上尉的守军和托马什神父，身在黄金之城维拉里卡。
+
+> The Conspiracy
+zh 密谋者
+
+> The Free Assembly's cell in the mines: Lieutenant Ramos, his militia and the miners he stirs up.
+zh 自由议会在矿区的支部：拉莫斯中尉、他的民兵以及被他煽动的矿工。
+
+> Captain Meneses
+zh 梅内塞斯上尉
+
+> Lieutenant Ramos
+zh 拉莫斯中尉
+
+> A townsman
+zh 一名市民
+
+> After Rome, Tomasz asked to be sent to Brazil. He said the fire would go there next. He was right, as he usually was, and I let him go.
+zh 罗马之后，托马什请求被派往巴西。他说大火接下来会烧到那里。他说对了，他一向如此，于是我让他去了。
+
+> The gold of the mines paid for my armies. In Vila Rica, the men who dug it had been told that it paid only for my chains.
+zh 矿山的黄金支付了我的军队。而在维拉里卡，挖金的人们被告知，那些黄金只用来为我打造锁链。
+
+> I was thirty, and I thought I had learnt everything in Lyon. Minas taught me the rest.
+zh 那年我三十岁，以为在里昂已经学会了一切。米纳斯教会了我剩下的。
+
+> Vila Rica sits on two hills and a ridge, with a church on every height and gold in every stream. The day I came, the derrama was to be read on the square.
+zh 维拉里卡坐落在两座山丘和一道山脊上，每个高处都有教堂，每条溪流里都有黄金。我到达那天，正要在广场上宣读补缴令。
+
+> The derrama: the gold the town still owed the Crown, collected house by house in one day. I heard it cursed in three languages before I had found my lodging.
+zh 补缴令：全城仍欠王冠的黄金，在一天之内挨家挨户征收。我还没找到住处，就已听到人们用三种语言咒骂它。
+
+> I had seen what Virginia's families became when someone stood by them. I meant to stand by these.
+zh 我见过有人站在弗吉尼亚那些家庭身边后，他们变成了什么样。我打算站在这些人身边。
+
+> I never stopped praying for the road we left them on, in Virginia. I did not mean to leave anyone on a road again.
+zh 我从未停止为我们在弗吉尼亚留下他们的那条路祈祷。我不想再把任何人丢在路上。
+
+> I carried a letter from Lyon in my breviary. Lyon had risen behind us. The Assembly's ink had crossed the sea before I did.
+zh 我的日课经里夹着一封来自里昂的信。我们走后，里昂又起义了。议会的墨迹比我更早渡过了大海。
+
+> On the square the Crown's officer reads the decree of the derrama from the steps of the Foundry House. The crowd listens in silence.
+zh 广场上，王冠的官员站在熔金所的台阶上宣读补缴令。人群沉默地听着。
+
+> Father, I have fourteen muskets and four horses for a town of thirty thousand. If they rise, I hold the Foundry House and nothing else.
+zh 神父，我只有十四支火枪和四匹马，却要守一座三万人的城。要是他们起义，我只能守住熔金所，别的什么也守不住。
+
+> Then let us keep them from rising, Captain. I will go round the churches. Every quarter has its own, and every church its brotherhood.
+zh 那就别让他们起义，上尉。我去走访各座教堂。每个城区都有自己的教堂，每座教堂都有自己的兄弟会。
+
+> And the Assembly's men are somewhere in those houses, with powder. My men will knock on doors. Stand a man at a door and we will know what is behind it.
+zh 议会的人就藏在那些房子里，手里有火药。我的人会去敲门。派一个人站在门口，我们就知道门后有什么。
+
+> Their runners carry the pamphlets from house to house. Ride them down before they reach the churchyards: every one that gets there makes the town angrier.
+zh 他们的信使挨家挨户传送小册子。在他们抵达教堂墓地前把他们冲倒：每有一个到达，全城就更愤怒一分。
+
+> One more thing, Father. The Crown sent us an Armoury this year, and it has not been used. If there is fighting on those stairs tonight, I want better locks and bayonets that can stay fixed.
+zh 还有一件事，神父。王冠今年给我们送来了一座军械库，至今没用过。如果今晚台阶上要开打，我要更好的枪机，还有能一直装着的刺刀。
+
+> Matchlocks and socket bayonets. Now the men must go to the Armoury to be fitted: turn on AUTO REFIT and send them by.
+zh 火绳枪和套管刺刀。现在士兵们得去军械库换装：开启自动换装，派他们过去。
+
+> The pamphlets were printed on the Lyon type. The last of it, the printer swore. The ink was still wet.
+zh 小册子是用里昂的铅字印的。印刷商发誓那是最后一批。墨迹还没干。
+
+> The pamphlets were printed on the Lyon type. Lyon still prints.
+zh 小册子是用里昂的铅字印的。里昂还在印。
+
+> ROME BURNED AND THE CHURCH DID NOT FALL, said the pamphlet. THE NEXT FIRE WILL BE OURS. Half the town had read it.
+zh 「罗马被焚而教会未倒，」小册子上写道，「下一场大火将是我们的。」半座城的人都读过了。
+
+> Varenne's face was on every pamphlet, drawn as a saint. I had asked for his life in Paris. They had made his death into a banner.
+zh 每本小册子上都印着瓦雷讷的脸，画得像个圣人。我曾在巴黎为他求情。他们却把他的死变成了一面旗帜。
+
+> The printer's mark from Lyon was on the pamphlets, and Captain Meneses' men knew it. One house printed nothing but it had the same ink on its step.
+zh 小册子上有里昂印刷商的印记，梅内塞斯上尉的人认得它。有一户人家什么都没印，台阶上却沾着同样的墨。
+
+> The Pilar's people are shopkeepers and clerks. I told them that a tax can be argued, and a rising cannot be taken back. They went home to argue.
+zh 皮拉尔的居民是店主和文书。我告诉他们，税可以争辩，起义却无法收回。他们回家争辩去了。
+
+> At the Carmo the masters of the mines asked me whose side the Church was on. I said: on the side of the souls in this square, all of them.
+zh 在卡尔莫，矿主们问我教会站在哪一边。我说：站在这广场上每一个灵魂的一边。
+
+> The Rosário is the miners' own church, built with their own gold dust. They knew the tax better than any officer. I listened before I spoke.
+zh 罗萨里奥是矿工们自己的教堂，用他们自己的金粉建成。他们比任何官员都更懂这税。我先听，再开口。
+
+> In the diggings they had pamphlets under every stone. I read one aloud to them, slowly, and asked who would pay for it when the soldiers came. Nobody answered.
+zh 在矿坑里，每块石头底下都压着小册子。我慢慢地给他们念了一本，然后问，等士兵来了，谁来付这个代价。没有人回答。
+
+> The quarter is calm. Its temper falls.
+zh 这个城区平静了。民怨下降。
+
+> Four churches, four sermons, and by the last one my voice was a croak. The town was quiet. The Captain said that was what worried him.
+zh 四座教堂，四场布道，到最后一场我嗓子都哑了。城里很安静。上尉说，这正是他担心的。
+
+> A woman of the Rosário came to me after the rosary. Strangers carry powder into a house with its shutters always closed. I sent word to the Captain.
+zh 念完玫瑰经后，罗萨里奥的一位妇人来找我。有陌生人把火药搬进一栋百叶窗总是关着的房子。我派人通知了上尉。
+
+> There, a runner with a bundle of pamphlets! He is making for a churchyard. Ride him down.
+zh 看，有个信使抱着一捆小册子！他正往教堂墓地跑。冲倒他。
+
+> Behind the door: barrels of powder, muskets in straw, and men who reach for them.
+zh 门后：一桶桶火药，稻草里裹着火枪，还有伸手去拿它们的人。
+
+> An armoury! Break it open and burn what is in it.
+zh 一座军械库！砸开它，把里面的东西烧掉。
+
+> An armoury is closed. The muskets in it will not be fired tonight.
+zh 一座军械库已被关闭。里面的火枪今晚不会开火了。
+
+> Father! The house with the shutters always closed: men go in at night and nobody comes out. I have marked it for you.
+zh 神父！那栋百叶窗总关着的房子：夜里有人进去，却没人出来。我已经替您标出来了。
+
+> Shutters close along the Rua Direita. Men gather at the fountains and stop talking when soldiers pass.
+zh 直街两旁的百叶窗纷纷关上。人们聚在泉水边，士兵经过时便不再说话。
+
+> Stones fly at the tax collectors in the lower town. Vila Rica is close to rising.
+zh 下城区的人朝收税官扔石头。维拉里卡就快起义了。
+
+> Father, one more stone and this town goes up. Get to the churches. My riders will see to the runners.
+zh 神父，再扔一块石头，这座城就要炸了。快去教堂。信使交给我的骑手。
+
+> Vila Rica rises. The Assembly's flag goes up over the Rosário and the garrison is driven down to the barracks.
+zh 维拉里卡起义了。议会的旗帜在罗萨里奥上空升起，守军被赶回了兵营。
+
+> Both of their armouries closed! They know they are found. They will give the signal now, tonight. Get the men in hand.
+zh 他们的两座军械库都关了！他们知道自己暴露了。他们现在就会发信号，就在今晚。把人手准备好。
+
+> In the second armoury we found a ledger. The muskets had been paid for in coin from the south, through the agents of a guild of clockmakers. I read the page twice to be sure of it.
+zh 我们在第二座军械库里找到了一本账簿。那些火枪是用南方来的钱币买的，经手的是一个钟表匠行会的代理人。我把那一页读了两遍才确定。
+
+> Concórdia, the ledger said: the clockmakers' city on the southern highlands. Metal went one way and coin came back the other, all entered in a clerk's neat hand.
+zh 账簿上写着：康科迪亚，南部高原上的钟表匠之城。金属从这边运去，钱币从那边运回，全都由一位文书工整地记录在案。
+
+> Night. A bell rings from the wrong church at the wrong hour: the signal.
+zh 夜晚。一座不该响的教堂在不该响的时辰敲响了钟：这就是信号。
+
+> Vila Rica! The gold is yours, not Lisbon's, not Rome's! Up, and take the Foundry House!
+zh 维拉里卡人！黄金是你们的，不是里斯本的，也不是罗马的！起来，夺下熔金所！
+
+> There it is. They will come up the stairs to the square from below and along the ridge. Hold the stairs, bayonets fixed. Not one of them on the square.
+zh 来了。他们会从下面沿台阶登上广场，也会沿山脊过来。守住台阶，上好刺刀。不许一个人踏上广场。
+
+> The miners with them have picks, not muskets. They are not soldiers, Captain. Some of them sang at the Rosário this morning.
+zh 跟着他们的矿工拿的是镐，不是火枪。他们不是士兵，上尉。今天早上他们中有些人还在罗萨里奥唱圣歌。
+
+> Then go and get them back, Father, if you can. My men will hold the stairs either way.
+zh 那就去把他们找回来吧，神父，如果你能做到。无论如何，我的人都会守住台阶。
+
+> More of them along the ridge street, from the Pilar.
+zh 山脊街上又来了一批，从皮拉尔过来。
+
+> I stood in the Rosário's churchyard, rang its own bell at the right hour, and called the brotherhood man by man. Most of them came down.
+zh 我站在罗萨里奥的教堂墓地里，在正确的时辰敲响它自己的钟，一个一个地呼唤兄弟会的人。大多数人都下来了。
+
+> The miners lower their picks and go home behind the brotherhood's banner.
+zh 矿工们放下镐，跟在兄弟会的旗帜后面回家了。
+
+> They have a gun up there! They took it from the militia's store. Get the dragoons onto the ridge before it fires on the square.
+zh 他们在上面有门炮！是从民兵的仓库里抢来的。在它向广场开火前，派龙骑兵登上山脊。
+
+> Once more, up the Rua Direita! Every man who can still stand!
+zh 再来一次，冲上直街！还能站着的人都上！
+
+> Here comes Ramos himself, from the Rosário, up the broad stair. Everyone to the south stair!
+zh 拉莫斯亲自来了，从罗萨里奥沿着宽阶梯上来。所有人去南阶梯！
+
+> Riders behind us, out of the hollow over the east ford! They are after the carts. Keep men by them!
+zh 身后有骑手，从东浅滩那边的洼地里冲出来！他们冲着车队来的。派人守在车旁！
+
+> Bayonets! Hold the top of the stairs, and let them climb to you.
+zh 上刺刀！守住台阶顶端，让他们爬上来送死。
+
+> Enough! Back, back to the gorge! The gold still has to leave this town, and there is only one road.
+zh 够了！撤，撤回峡谷！黄金还得运出这座城，而路只有一条。
+
+> The rising breaks on the stairs. What is left of it runs into the dark.
+zh 起义在台阶上被击溃。残余的人逃进了黑暗。
+
+> The Royal Foundry House burns, and the gold with it.
+zh 皇家熔金所燃起大火，黄金也随之付之一炬。
+
+> I am hit. Do not stop for me, Captain.
+zh 我中弹了。别为我停下，上尉。
+
+> Dawn over the hills. Smoke over the Rosário, and the gold still in the Foundry House.
+zh 群山之上天色破晓。罗萨里奥上空烟雾弥漫，黄金仍在熔金所里。
+
+> The Governor's order: the gold goes to the coast today, before they try again. Four carts, one road, through the gorge.
+zh 总督的命令：趁他们再次动手之前，今天就把黄金运往海岸。四辆车，一条路，穿过峡谷。
+
+> If I were Ramos, I would wait on the rocks above the gorge. Send men up the ledges' stairs before the carts go in, and keep a few by every cart.
+zh 我要是拉莫斯，就会埋伏在峡谷上方的岩石上。在车队进去前派人登上岩架的台阶，再留几个人守在每辆车旁。
+
+> I asked to ride with the gold. The Captain thought I meant to guard it. I meant to bury whoever died on that road.
+zh 我请求随黄金同行。上尉以为我想护送它。其实我是想埋葬在那条路上死去的人。
+
+> The gold carts roll down the Rua Direita and take the road east.
+zh 运金车沿直街驶下，转上东路。
+
+> Now! Off the rocks! Take the carts, never mind the soldiers!
+zh 就是现在！从岩石上下去！抢车，别管士兵！
+
+> There he is, Ramos himself, on the road ahead! Take him alive if you can: the Governor will want his names.
+zh 看，拉莫斯本人，就在前面的路上！能活捉就活捉：总督会想要他供出的名字。
+
+> A gold cart is taken. The conspirators drive it back for the east ford.
+zh 一辆运金车被夺。密谋者正把它驶回东浅滩。
+
+> After it! Get round that cart before it crosses the ford and it is ours again.
+zh 追上去！在它渡过浅滩前围住那辆车，它就又是我们的了。
+
+> The cart is the Crown's again and turns back for the coast.
+zh 车辆重归王冠，掉头驶向海岸。
+
+> A gold cart is through the gorge, on the road to the coast.
+zh 一辆运金车已穿过峡谷，正驶向海岸。
+
+> It is lost here. South, to the free city! They will want a man who knows the mines.
+zh 这里没指望了。往南，去自由之城！他们会需要一个懂矿的人。
+
+> He is running for the hollow beyond the east ford! Catch him before he is across!
+zh 他正往东浅滩那边的洼地跑！在他过河前抓住他！
+
+> Do it quickly, then. The mines will remember me.
+zh 那就快点动手吧。矿山会记住我的。
+
+> He asked me to hear his confession before they took him to the Governor. I heard it sitting on a cart wheel, with a dragoon standing off out of earshot. That is all I will say of it.
+zh 他请求在被押去见总督前向我告解。我坐在一只车轮上听了他的告解，一名龙骑兵站在听不见的地方。关于此事，我只说这么多。
+
+> Ramos is across the ford and gone into the scrub, south.
+zh 拉莫斯渡过浅滩，往南逃进了灌木丛。
+
+> The gold is on the coast road. Vila Rica is the King's.
+zh 黄金已在通往海岸的路上。维拉里卡属于国王。
+
+> Not one cart reached the coast. The gold of Vila Rica will buy muskets for the next rising.
+zh 没有一辆车抵达海岸。维拉里卡的黄金将为下一次起义购买火枪。
+
+> Today they read their derrama on our square. Tonight we ring the bell. Walk the pamphlets to the churchyards; let the town hear it.
+zh 今天他们在我们的广场上宣读补缴令。今晚我们敲钟。把小册子送到教堂墓地；让全城都听到。
+
+> Our armouries hide among the houses until a soldier knocks. Keep them hidden: the agitators come out of them.
+zh 我们的军械库藏身于民宅之间，直到有士兵来敲门。别让它们暴露：煽动者从中而出。
+
+> The gold went down to the coast and across the sea, and Vila Rica paid its derrama. I stayed a year among the miners.
+zh 黄金运下海岸，渡过大海，维拉里卡缴清了补缴令。我在矿工中间待了一年。
+
+> The town stayed quiet after. The brotherhoods remembered who had come to their churches before the bell rang.
+zh 此后城里一直很平静。各兄弟会都记得，在钟声响起之前，是谁来过他们的教堂。
+
+> The town was quiet after, with a dragoon on every corner. The Captain asked the Governor for more men every year after that, and got them.
+zh 此后城里一直很平静，每个街角都站着一名龙骑兵。从那以后，上尉每年都向总督要更多的兵，也都要到了。
+
+> Ramos was tried at Vila Rica. I wrote to the King for his life, as I had for Varenne's.
+zh 拉莫斯在维拉里卡受审。我写信给国王为他求情，就像当年为瓦雷讷求情一样。
+
+> Ramos was never found. Years later I heard his name again, from the south, from the city of gears.
+zh 拉莫斯始终没有找到。多年后我又听到了他的名字，来自南方，来自齿轮之城。
+
+> I baptised forty children in Vila Rica that year, and buried eleven of the men who had come up those stairs.
+zh 那一年我在维拉里卡为四十个孩子施洗，又埋葬了十一个登上那些台阶的人。
+
+> I signed Ramos' sentence and Tomasz' letter lay beside it. I commuted it to exile. You may judge whether I learnt from Paris.
+zh 我签署拉莫斯的判决书时，托马什的信就放在一旁。我把它减为流放。你可以判断我是否从巴黎学到了教训。
+
+> The gold reached Lisbon. Ramos reached the city of gears. I was to hear of both again.
+zh 黄金到了里斯本。拉莫斯到了齿轮之城。这两者我都会再次听说。
+
+> The mines stayed mine. I did not lower the tax, and I have wondered since whether I should have. Tomasz never told me. He sent me the names of the dead instead.
+zh 矿山仍归我所有。我没有减税，此后我一直在想当初是否应该减。托马什从未对我说过。他只是把死者的名单寄给了我。
+
+> Three hundred names. I still have the list.
+zh 三百个名字。那份名单我至今还留着。
+
+> The Assembly took the Foundry House and proclaimed its republic of the mines. That is not how it went. The gold reached the coast.
+zh 议会夺下了熔金所，宣布成立矿山共和国。事情并非如此。黄金运到了海岸。
+
+> For one night Vila Rica belonged to the men who dug it. They will not forget it, whatever comes.
+zh 有那么一夜，维拉里卡属于挖金的人。无论将来如何，他们都不会忘记。
+
+> Rome, the present. The King tells it; the Cardinal remembers.
+zh 罗马，现在。国王讲述；枢机主教回忆。
+
+> Vila Rica, Minas Gerais, 2772: the gold town on its hills.
+zh 维拉里卡，米纳斯吉拉斯，2772年：群山上的黄金之城。
+
+> The derrama read on the square.
+zh 广场上宣读补缴令。
+
+> The night of the signal: the stairs.
+zh 信号之夜：台阶。
+
+> The gold road through the gorge.
+zh 穿过峡谷的运金之路。
+
+> Minas Gerais, 2772. In Vila Rica, the gold town, the Crown reads the derrama today: the gold tax owed, collected in one day. The Free Assembly's cell means to use it.
+zh 米纳斯吉拉斯，2772年。在黄金之城维拉里卡，王冠今天宣读补缴令：所欠的黄金税要在一天之内征齐。自由议会的支部打算借机行事。
+
+> Keep the town's temper down: Father Tomasz goes to each quarter's church, your horsemen ride down the agitators, your men find the two hidden armouries.
+zh 压住全城民怨：托马什神父走访每个城区的教堂，你的骑手冲倒煽动者，你的士兵找出两座隐秘军械库。
+
+> At night hold the Royal Foundry House on the square. At dawn take its gold to the coast through the gorge.
+zh 夜里守住广场上的皇家熔金所。天亮后把黄金经峡谷运往海岸。
+
+> Minas Gerais, 2772. You lead the Free Assembly's cell in Vila Rica under Lieutenant Ramos. Today the Crown reads its derrama on the square.
+zh 米纳斯吉拉斯，2772年。你在拉莫斯中尉麾下领导自由议会在维拉里卡的支部。今天王冠在广场上宣读补缴令。
+
+> Raise the town with your agitators, burn the Royal Foundry House on the night of the signal, or take its gold on the road to the coast.
+zh 用你的煽动者发动全城起义，在信号之夜烧毁皇家熔金所，或在通往海岸的路上夺取黄金。
+
+> The gold of Vila Rica
+zh 维拉里卡的黄金
+
+> Vila Rica held. {gold_out} of {carts_n} gold carts reached the coast; {calmed} of 4 quarters were calmed before the signal.
+zh 维拉里卡守住了。{gold_out} / {carts_n} 辆运金车抵达海岸；信号发出前有 {calmed} / 4 个城区被安抚。
+
+> The mines are quiet.
+zh 矿区平静了。
+
+> The mines are quiet only under the bayonet.
+zh 矿区只在刺刀下保持平静。
+
+> Lieutenant Ramos was taken alive.
+zh 拉莫斯中尉被活捉。
+
+> Lieutenant Ramos escaped south.
+zh 拉莫斯中尉向南逃走了。
+
+> The conspiracy's ledger was read: its muskets were paid with a southern guild's gold.
+zh 密谋者的账簿已被查阅：他们的火枪是用南方一个行会的黄金买的。
+
+> The republic of the mines
+zh 矿山共和国
+
+> The conspiracy took Vila Rica for a night.
+zh 密谋者占领了维拉里卡一夜。
+
+> WHERE THE ARMOURIES HIDE
+zh 军械库藏在哪里
+
+> Hidden armoury
+zh 隐秘军械库
+
+> NEW: THE ARMOURY. The garrison's own, in the lower town: it researches better muskets and bayonets for the Musketeers. Pick it to see what it teaches.
+zh 新：军械库。守军自己的，位于下城区：为火枪手研究更好的火枪和刺刀。选中它看看能研究什么。
+
+> NEW: THE MATCHLOCK. Research it at the Armoury: the Musketeers reload faster. Men already in the ranks get it by a REFIT: turn on AUTO REFIT on the Armoury and idle men near it go to be fitted.
+zh 新：火绳枪。在军械库研究：火枪手装弹更快。已在队列中的士兵通过换装获得：在军械库开启自动换装，附近的空闲士兵会前去换装。
+
+> NEW: THE SOCKET BAYONET. Research it at the Armoury: the bayonet hits harder and quicker, and the musket can still fire with it fixed. On the town's stairs, where the fighting is close, it decides the night.
+zh 新：套管刺刀。在军械库研究：刺刀攻击更重更快，装上后火枪仍能开火。在城中台阶上的近身战斗中，它将决定这一夜的胜负。
+
+> A missionary in Brazil since the Council of Rome, sent to the gold country.
+zh 自罗马会议以来在巴西传教的传教士，被派往黄金之乡。
+
+> Captain Luís de Meneses, of the Governor's dragoons, commanding Vila Rica's garrison.
+zh 总督麾下龙骑兵的路易斯·德·梅内塞斯上尉，统领维拉里卡守军。
+
+> Lieutenant Inácio Ramos, the Free Assembly's man in the mines: an orator with a pistol.
+zh 伊纳西奥·拉莫斯中尉，自由议会在矿区的人：一个带着手枪的演说家。
+
+> A conspirator of the Free Assembly's cell, with a musket paid for in southern gold.
+zh 自由议会支部的一名密谋者，手持用南方黄金买来的火枪。
+
+> One of Varenne's martyrs: he carries the dead orator's face on his sleeve.
+zh 瓦雷讷的殉道者之一：他的袖子上印着那位已故演说家的脸。
+
+> A miner of Vila Rica with a pick, angry at the tax.
+zh 维拉里卡的一名矿工，手持镐头，对税收满怀愤怒。
+
+> An agitator of the Assembly with a bundle of pamphlets.
+zh 议会的一名煽动者，抱着一捆小册子。
+
+> A townsman of Vila Rica.
+zh 维拉里卡的一名市民。
+
+> The militia's field gun, taken by the conspirators from its store.
+zh 民兵的野战炮，被密谋者从仓库中夺走。
+
+> A rider of the mule trains of the mines, gone over to the conspiracy.
+zh 矿区骡队的一名骑手，已倒向密谋者。
+
+> Tomasz wrote from Minas: the gold went down to the coast, and he stayed behind with the miners.
+zh 托马什从米纳斯来信：黄金运往了海岸，他则留下来陪着矿工们。
+
+> He sent me the names of the dead of both sides, and asked me to pray for all of them. I did.
+zh 他把双方死者的名单寄给我，求我为他们所有人祈祷。我照做了。
+
+> The lieutenant who led them went south. Remember the city of gears; we will come back to it.
+zh 率领他们的中尉去了南方。记住齿轮之城；我们还会回到那里。
+
+> In Minas I learnt that a sermon is the easy part. Staying afterwards is the work.
+zh 在米纳斯我学到，布道是容易的部分。留下来才是真正的工作。
+
+> I still have the list of the dead from that night. I read it every year on the feast of the Rosary.
+zh 那一夜的死者名单我至今还留着。每年玫瑰经圣母节我都会读一遍。

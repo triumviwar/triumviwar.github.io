@@ -1,0 +1,454 @@
+# Simplified Chinese for tools/i18n/06_editor.txt (see docs/more_languages.md)
+
+> GROUND
+zh 地面
+
+> HIGH
+zh 高地
+
+> RAMP
+zh 坡道
+
+> WATER
+zh 水
+
+> FORD
+zh 浅滩
+
+> TREES
+zh 树木
+
+> ROCKS
+zh 岩石
+
+> PROPS
+zh 装饰
+
+> HALL
+zh 基地
+
+> REMOVE
+zh 移除
+
+> Low ground (paints over anything: also the eraser for terrain and decorations)
+zh 低地（覆盖一切：也是地形和装饰的橡皮擦）
+
+> High ground: plateaus get cliffs all round, except where a ramp leads down
+zh 高地：高原四周生成悬崖，坡道下行处除外
+
+> Ramp: paint across the edge of high ground; it's squared into a clean rectangle
+zh 坡道：在高地边缘涂抹；它会被规整为干净的矩形
+
+> Water (lava in volcanic lands): impassable
+zh 水（火山地貌中为熔岩）：不可通行
+
+> Ford: shallow water units can cross
+zh 浅滩：单位可涉过的浅水
+
+> Trees: impassable (they keep the height they're painted on)
+zh 树木：不可通行（保持其所涂位置的高度）
+
+> Rocks: impassable
+zh 岩石：不可通行
+
+> Decorations: pick one (or a whole group) on the right, click to place
+zh 装饰：在右侧选一个（或一整组），单击放置
+
+> Start spot: where a player's Town Hall stands (2-8)
+zh 起始点：玩家市政厅所在之处（2-8）
+
+> Hall spot: a place to expand to
+zh 基地点：可扩张的位置
+
+> Click a start spot to change its team
+zh 单击起始点更改其队伍
+
+> Remove start and hall spots
+zh 移除起始点和基地点
+
+> TURN 180
+zh 旋转180
+
+> LEFT | RIGHT
+zh 左 | 右
+
+> TOP | BOTTOM
+zh 上 | 下
+
+> 4-WAY
+zh 四向
+
+> TURN 90
+zh 旋转90
+
+> DIAGONAL
+zh 对角
+
+> PATCHES
+zh 斑块
+
+> MIDDLE
+zh 中间
+
+> tiny 1v1
+zh 迷你 1v1
+
+> small 1v1
+zh 小型 1v1
+
+> wide 1v1
+zh 宽幅 1v1
+
+> tall 1v1
+zh 纵长 1v1
+
+> tall 2v2
+zh 纵长 2v2
+
+> tall 3v3
+zh 纵长 3v3
+
+> Nothing to undo.
+zh 没有可撤销的操作。
+
+> Undone (%d more).
+zh 已撤销（还可撤销 %d 步）。
+
+> Nothing to redo.
+zh 没有可重做的操作。
+
+> Redone.
+zh 已重做。
+
+> The map's name
+zh 地图名称
+
+> Mode (from the start spots' teams) and size in cells
+zh 模式（由起始点的队伍决定）和尺寸（格）
+
+> NEW
+zh 新建
+
+> A new map: pick its size
+zh 新地图：选择尺寸
+
+> Open one of your maps
+zh 打开你的一张地图
+
+> SAVE
+zh 保存
+
+> Save the map (it shows up in Skirmish)
+zh 保存地图（会出现在遭遇战中）
+
+> CHECK
+zh 检查
+
+> Check the map for problems and outline them
+zh 检查地图问题并标出
+
+> UNDO
+zh 撤销
+
+> Undo (Ctrl+Z)
+zh 撤销（Ctrl+Z）
+
+> REDO
+zh 重做
+
+> Redo (Ctrl+Y)
+zh 重做（Ctrl+Y）
+
+> HELP
+zh 帮助
+
+> Save and play it in Skirmish
+zh 保存并在遭遇战中游玩
+
+> DRAG: 
+zh 拖动：
+
+> PAINT
+zh 涂抹
+
+> One finger paints, or moves the map
+zh 单指涂抹或移动地图
+
+> LAVA
+zh 熔岩
+
+> BRUSH
+zh 笔刷
+
+> Brush size %d (%d cells across)
+zh 笔刷大小 %d（宽 %d 格）
+
+> ROUND
+zh 圆形
+
+> SQUARE
+zh 方形
+
+> FILL
+zh 填充
+
+> Round brush
+zh 圆形笔刷
+
+> Square brush
+zh 方形笔刷
+
+> Fill: floods the area of the same terrain you click
+zh 填充：填满所点处的同类地形区域
+
+> MIRROR
+zh 镜像
+
+> What you paint and place is copied for the other players
+zh 你涂抹和放置的内容会为其他玩家复制
+
+> The map's biome
+zh 地图的生物群系
+
+> MIX: 
+zh 混合：
+
+> NONE
+zh 无
+
+> A second biome blended in
+zh 混入的第二种生物群系
+
+> BLEND: 
+zh 过渡：
+
+> How the two biomes share the map
+zh 两种生物群系如何分布在地图上
+
+> OLD KINGDOM
+zh 古老王国
+
+> CLOSE
+zh 关闭
+
+> NEW MAP
+zh 新地图
+
+> Pick a size (cells across x down), or set your own below.
+zh 选择尺寸（宽 x 高，单位为格），或在下方自定。
+
+> WIDTH
+zh 宽度
+
+>    HEIGHT
+zh 高度
+
+> About 64-112 across suits 1v1, 112-136 2v2, 144-168 3v3, 192x160 4v4.
+zh 约 64-112 宽适合 1v1，112-136 适合 2v2，144-168 适合 3v3，192x160 适合 4v4。
+
+> CREATE %dx%d
+zh 创建 %dx%d
+
+> YOUR MAPS
+zh 我的地图
+
+> No saved maps yet.
+zh 还没有保存的地图。
+
+> Delete this map
+zh 删除此地图
+
+> MIX WITH
+zh 混合
+
+> Its water is lava
+zh 其水为熔岩
+
+> Click the map to place the picked decoration
+zh 单击地图放置所选装饰
+
+> ERASE
+zh 擦除
+
+> Click a decoration to remove it (a right click does it too)
+zh 单击装饰将其移除（右键也可以）
+
+> Group: %s (%d pieces)
+zh 组：%s（%d 件）
+
+> blocks like a rock
+zh 像岩石一样阻挡
+
+> walked through
+zh 可穿过
+
+> Red frame: blocks like a rock. Plain: looks only.
+zh 红框：像岩石一样阻挡。无框：仅作装饰。
+
+> GROUPS
+zh 组合
+
+> Place the whole group (as the named maps do)
+zh 放置整组（同命名地图）
+
+> ALL GOOD
+zh 全部正常
+
+> PROBLEM
+zh 问题
+
+> WARNING
+zh 警告
+
+> and 
+zh 和
+
+> Every start can reach the others, each main has a ramp to wall, no decorations in the way, room for every economy.
+zh 每个起始点都能互相到达，每个主基地都有可封墙的坡道，没有装饰挡路，每方都有经济发展空间。
+
+> Give the map a name first.
+zh 请先为地图命名。
+
+> Couldn't save the map.
+zh 无法保存地图。
+
+> Saved "%s", but CHECK found %d problem%s (listed on the right).
+zh 已保存「%s」，但检查发现 %d 个问题%s（列在右侧）。
+
+> Saved "%s" (%s, %dx%d).
+zh 已保存「%s」（%s，%dx%d）。
+
+> Place at least two START spots to play.
+zh 至少放置两个起始点才能游玩。
+
+> Every start must be reachable from start 1 before you can play it.
+zh 所有起始点都必须能从起始点 1 到达才能游玩。
+
+> No room there (not on water, cliffs, ramps, trees or other solid things).
+zh 那里没有空间（不能放在水、悬崖、坡道、树木或其他实体上）。
+
+> There's a spot there already.
+zh 那里已经有一个位置了。
+
+> At most 8 start spots.
+zh 最多 8 个起始点。
+
+> %d start spots: %s.
+zh %d 个起始点：%s。
+
+> Click a start spot to change its team.
+zh 单击起始点更改其队伍。
+
+> Start %d: team %s. The map is %s.
+zh 起始点 %d：队伍 %s。地图为 %s。
+
+> TEAM 
+zh 队伍
+
+> This ramp doesn't join high ground to low ground: paint it across a plateau's edge.
+zh 这条坡道没有连接高地与低地：请在高原边缘涂抹。
+
+> Left click paints · right drag or WASD moves · wheel zooms · 1-8 brush · Ctrl+Z undo
+zh 左键涂抹 · 右键拖动或 WASD 移动 · 滚轮缩放 · 1-8 笔刷 · Ctrl+Z 撤销
+
+> Drag to paint · two fingers move and zoom
+zh 拖动涂抹 · 双指移动和缩放
+
+> Click a decoration to remove it
+zh 单击装饰将其移除
+
+> Click to place · right click removes
+zh 单击放置 · 右键移除
+
+> Tap a decoration to remove it
+zh 点按装饰将其移除
+
+> Tap to place
+zh 点按放置
+
+> Start %d
+zh 起始点 %d
+
+> Hall spot %d
+zh 基地点 %d
+
+> TEAM %s
+zh 队伍 %s
+
+> Place at least two start spots (there are %d).
+zh 至少放置两个起始点（目前有 %d 个）。
+
+> At most eight start spots (there are %d).
+zh 最多八个起始点（目前有 %d 个）。
+
+> %s stands on blocked ground (trees, rocks, water, a ramp or a cliff).
+zh %s 位于受阻地面上（树木、岩石、水、坡道或悬崖）。
+
+> %s sits across the edge of high ground.
+zh %s 横跨高地边缘。
+
+> %s and %s overlap.
+zh %s 和 %s 重叠。
+
+> %s can't be reached on foot from start 1.
+zh 从起始点 1 无法步行到达 %s。
+
+> Start %d isn't on high ground closed by cliffs, so it has no ramp to wall.
+zh 起始点 %d 不在被悬崖围起的高地上，因此没有可封墙的坡道。
+
+> Start %d's high ground has no ramp down.
+zh 起始点 %d 的高地没有下行坡道。
+
+> Start %d's ramp is %d cells wide at the top: too wide to wall (at most %d).
+zh 起始点 %d 的坡道顶部宽 %d 格：太宽，无法封墙（最多 %d 格）。
+
+> Start %d's main has %d ramps (one or two are easier to hold).
+zh 起始点 %d 的主基地有 %d 条坡道（一两条更易防守）。
+
+> A ramp must join high ground to low ground (%d ramp cells don't).
+zh 坡道必须连接高地与低地（有 %d 个坡道格没有）。
+
+> The %s stands on or beside a ramp.
+zh %s 位于坡道上或坡道旁。
+
+> The %s stands on %s's land.
+zh %s 位于 %s 的用地上。
+
+> Start %d has little open ground for its farms and mills (%d cells, about %d needed).
+zh 起始点 %d 用于农场和磨坊的空地很少（%d 格，约需 %d 格）。
+
+> Start %d has no hall spot nearby for an expansion.
+zh 起始点 %d 附近没有可建分基地的基地点。
+
+> %d cells don't match their mirror copies.
+zh 有 %d 个格子与其镜像不一致。
+
+> Some hall spots have no mirror twin (the outlined places).
+zh 部分基地点没有镜像对应（已勾出的位置）。
+
+> START SPOT
+zh 起始点
+
+> LOAD MAP
+zh 载入地图
+
+> PLAY MAP
+zh 游玩地图
+
+> BIOME LAND
+zh 地貌
+
+> MIX
+zh 混合
+
+> BLEND
+zh 过渡
+
+> EXAMPLES
+zh 示例
+
+> Example: %s
+zh 示例：%s
+
+> Opens a copy of this example
+zh 打开此示例的副本

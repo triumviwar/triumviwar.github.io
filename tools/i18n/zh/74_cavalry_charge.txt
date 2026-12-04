@@ -1,0 +1,31 @@
+# Simplified Chinese for tools/i18n/74_cavalry_charge.txt (see docs/more_languages.md)
+
+> Fast light horseman with a pistol and a sabre. Trained with his horse in one click (a free one at a breeder, else the breeder trains one: 40 more); he comes out on foot and rides off on it. He opens with his one loaded pistol shot (30 damage, a little over half a musket's reach), then fights with the sabre; he can only reload on foot (DISMOUNT: he's an Officer then). Powder buys his pistol (5 powder: the loaded shot and 4 charges); with none he comes out with the sabre only. Once the Horse Breeder has drilled the Cavalry Charge, his first sabre blow after a gallop hits double (2.2 times on light units: one charge kills a Raptor) and throws the enemy back. With Armour he becomes a Cuirassier. Bayonets hurt him.
+zh 快速的轻骑手，配手枪和马刀。一次点击即可连马一起训练（养马场有空闲的马就用，否则养马场再训练一匹：多花40）；他步行出来，再骑马离开。开战时先射出手枪里装好的一发（30伤害，射程略超火枪的一半），然后用马刀作战；他只能在下马时装填（下马：此时他是军官）。火药用来给手枪配弹（5火药：装好的一发和4发弹药）；没有火药时他只带马刀出来。养马场训练骑兵冲锋后，他疾驰后的第一次马刀攻击伤害翻倍（对轻型单位2.2倍：一次冲锋即可杀死一只迅猛兽）并击退敌人。获得盔甲后成为胸甲骑兵。刺刀克制他。
+
+> All the Crown's research but the Cavalry Charge (the Horse Breeder's): Armour, the musket locks, the bayonet and the guns' drills. Trains the Marching Band's musicians: the Drummer, the Fifer and the Piper. Refits soldiers. Needs a Barracks.
+zh 王冠除骑兵冲锋（在养马场）外的所有研究：盔甲、火枪击发机构、刺刀和火炮操练。训练军乐队的乐手：鼓手、横笛手和风笛手。为士兵换装。需要兵营。
+
+> Sells horses: HORSE trains one (40 gold, 15 s; no supply). Horses are what cavalry, guns and wagons need. RALLY sends new horses somewhere (a Barracks or Foundry). Unlocks Horsemen and researches the CAVALRY CHARGE (after a gallop a rider's next sabre blow hits double, 2.2 times on light units). Build as many as you like, anywhere.
+zh 出售马匹：“马”训练一匹（40金币，15秒；不占补给）。骑兵、火炮和车辆都需要马。“集结”把新马送往某处（兵营或铸炮厂）。解锁骑手并研究骑兵冲锋（疾驰后骑手的下一次马刀攻击伤害翻倍，对轻型单位2.2倍）。数量不限，可建在任何地方。
+
+> Fast light horseman: one pistol shot (30 damage, 110 reach), then the sabre. Needs a Horse Breeder; one click trains him and his horse (40 more without a spare). He reloads only on foot. With the Cavalry Charge (the Horse Breeder) his first sabre blow after a gallop hits double, 2.2 times on light units. Bayonets hurt him.
+zh 快速的轻骑手：一发手枪（30伤害，射程110），然后用马刀。需要养马场；一次点击即训练他和他的马（没有空闲马时多花40）。他只能在下马时装填。拥有骑兵冲锋（养马场）后，疾驰后的第一次马刀攻击伤害翻倍，对轻型单位2.2倍。刺刀克制他。
+
+> Trains horses: 40 gold and 15 s each, no supply; RALLY sends them on. Unlocks Horsemen and researches the CAVALRY CHARGE; cavalry, guns and wagons need its horses. Build as many as you like, anywhere. Two openings: Powder Mill first for armed Musketeers, or Horse Breeder first for a Horseman rush.
+zh 训练马匹：每匹40金币、15秒，不占补给；“集结”把它们送出。解锁骑手并研究骑兵冲锋；骑兵、火炮和车辆都需要它的马。数量不限，可建在任何地方。两种开局：先建火药磨坊出带枪的火枪手，或先建养马场打骑手速攻。
+
+> Researches Armour, the musket locks, the socket bayonet and the guns' drills. Refits soldiers too.
+zh 研究盔甲、火枪击发机构、套管刺刀和火炮操练。也为士兵换装。
+
+> Horsemen and Cuirassiers charge: after a gallop the first blow hits double (2.2 times on light units) and throws the enemy back.
+zh 骑手和胸甲骑兵冲锋：疾驰后第一次攻击伤害翻倍（对轻型单位2.2倍）并击退敌人。
+
+> Drilled to charge: after about 2 s at the gallop a Horseman's or Cuirassier's next sabre blow hits double (2.2 times on light units: one charge kills a Raptor) and throws the enemy back.
+zh 冲锋操练：疾驰约2秒后，骑手或胸甲骑兵的下一次马刀攻击伤害翻倍（对轻型单位2.2倍：一次冲锋即可杀死一只迅猛兽）并击退敌人。
+
+> Labourers work Farms (up to 8 each, each hoeing his own stretch of the crop rows): a farm ripens into a 380-gold harvest, about every 40 s with a full crew. The Powder Mill (up to 6 labourers) grinds saltpetre into black powder (musketeers, balloons and wagons cost some). Each Town Hall allows 2 Farms and 1 Powder Mill round it: each counts for its nearest Town Hall. The Horse Breeder is no economy building: it trains horses (HORSE: 40 gold, 15 s, no supply; RALLY sends them on) and unlocks Horsemen and researches the CAVALRY CHARGE (without it no horseman charges; with it, after about 2 s at the gallop the next sabre blow hits double, 2.2 times on light units, and throws the enemy back); build as many as you like, anywhere.
+zh 劳工在农场耕作（每座最多8人，各自锄自己那段作物行）：农场成熟后收获380金币，满员时约每40秒一次。火药磨坊（最多6名劳工）把硝石磨成黑火药（火枪手、气球和火药车都要消耗）。每座市政厅周围允许2座农场和1座火药磨坊：每座建筑算在离它最近的市政厅名下。养马场不是经济建筑：它训练马匹（马：40金币，15秒，不占补给；“集结”把它们送出），解锁骑手并研究骑兵冲锋（没有它，骑手不会冲锋；有了它，疾驰约2秒后下一次马刀攻击伤害翻倍，对轻型单位2.2倍，并击退敌人）；数量不限，可建在任何地方。
+
+> Armoury (ADVANCED page, needs a Barracks): all the Crown's research. Armour (needs a Foundry); the locks one after another, Matchlock, Flintlock (needs a Foundry), Caplock (reload 10%, 20%, 30% faster); the Socket Bayonet (bayonet +6 damage, thrusts 15% faster); the Shot Pouch (20 shots instead of 10; recruits don't come with it); Prepared Charges (needs a Foundry: cannons and mortars reload 20% faster) and then the Gunner's Quadrant (they reach 1 tile further). Research goes into the production queue like a unit (CANCEL takes it back out, paid back); the next lock can be queued behind the one before. The guns' drills count for every unit at once. Armour, the locks and the bayonet only unlock an upgrade: each soldier is refitted one by one. Select soldiers and press ARMOUR, the best lock (they skip the ones between) or SOCKET BAYONET: each man who lacks it pays a small fee (Armour 12 gold + 4 powder a Musketeer, 30 gold a Horseman; Matchlock 8, Flintlock 12, Caplock 16 gold; Socket Bayonet 3, Shot Pouch 5) and walks to the nearest Barracks, Armoury or Powder Wagon to be fitted (2 s). Another order calls it off, paid back. AUTO REFIT on a Barracks, an Armoury or a Powder Wagon (glowing = on) refits idle soldiers within 3 tiles of it by itself. New Musketeers come out with the locks and the bayonet researched, the fees added to their price. A selected soldier's card lists his refits (Armour · Flintlock · Socket Bayonet).
+zh 军械库（高级页面，需要兵营）：王冠的所有研究。盔甲（需要铸炮厂）；依次研究击发机构：火绳枪、燧发枪（需要铸炮厂）、击发枪（装填快10%、20%、30%）；套管刺刀（刺刀+6伤害，刺击快15%）；弹药袋（20发而非10发；新兵不自带）；预制药包（需要铸炮厂：火炮和臼炮装填快20%），然后是炮手象限仪（射程远1格）。研究会像单位一样进入生产队列（“取消”可撤出并退款）；下一种击发机构可排在前一种之后。火炮操练对所有单位立即生效。盔甲、击发机构和刺刀只是解锁升级：每名士兵要逐一换装。选中士兵，按“盔甲”、最好的击发机构（会跳过中间的）或“套管刺刀”：每个缺少该装备的士兵支付少量费用（盔甲：火枪手12金币+4火药，骑手30金币；火绳枪8、燧发枪12、击发枪16金币；套管刺刀3，弹药袋5），并走到最近的兵营、军械库或火药车换装（2秒）。其他命令会取消换装并退款。兵营、军械库或火药车上的“自动换装”（发光=开启）会自动为其3格内的空闲士兵换装。新的火枪手出来时就带有已研究的击发机构和刺刀，费用计入其价格。选中士兵的面板会列出他的换装（盔甲 · 燧发枪 · 套管刺刀）。

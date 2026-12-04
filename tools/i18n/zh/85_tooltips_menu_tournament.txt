@@ -1,0 +1,301 @@
+# Simplified Chinese for tools/i18n/85_tooltips_menu_tournament.txt (see docs/more_languages.md)
+
+> Play on this device: the tutorial, the campaign, skirmish against the computer, and the world war.
+zh 在本设备上游戏：教程、战役、对电脑的遭遇战和世界大战。
+
+> Play with other people over the internet: friendly rooms with friends, ranked matches, and tournaments.
+zh 通过互联网与其他人游戏：与好友的友谊房间、排位赛和锦标赛。
+
+> Back to the main menu's first page.
+zh 返回主菜单首页。
+
+> Learn to play step by step: the basics, then each faction (the Crown, the Clockwork, the Brood), then an easy practice game.
+zh 一步步学习游戏：先是基础，然后是各阵营（王冠、发条、巢群），最后是一局简单的练习赛。
+
+> The story told by the King: missions on three storylines, played alone, with a friend, or against a friend from the other side. Choices carry forward.
+zh 由国王讲述的故事：三条故事线上的任务，可单人游戏、与好友合作，或与另一方的好友对抗。你的选择会影响后续。
+
+> A single match on any map against the computer or with computer allies: up to four players, any factions, any level from EASY to BRUTAL.
+zh 在任意地图上与电脑对战或与电脑盟友并肩作战的单场对局：最多四名玩家，任意阵营，难度从简单到残酷。
+
+> Play online: friendly rooms (make one and send its code, or join a friend's), co-op and versus, spectators, and ranked matches.
+zh 在线游戏：友谊房间（创建房间并发送代码，或加入好友的房间）、合作与对抗、观战，以及排位赛。
+
+> How the game works: the controls, the three factions and their economies, the units and buildings, and the keys.
+zh 游戏玩法：操作、三个阵营及其经济、单位和建筑，以及快捷键。
+
+> Watch your recorded matches again, at any speed, from any side.
+zh 重看你录制的对局，可任意调速，可从任意一方的视角观看。
+
+> Make your own maps: the ground, the high ground and ramps, water, the start spots and the resources. Play them in skirmish.
+zh 制作你自己的地图：地面、高地和坡道、水域、出生点和资源。可在遭遇战中游玩。
+
+> Go on with the match you left: same map, same factions, from where it was saved.
+zh 继续你离开时的对局：相同地图、相同阵营，从保存处继续。
+
+> Sound, music, the screen, the interface size, tooltips, the language, the controls and the keys.
+zh 音效、音乐、画面、界面大小、提示、语言、操作和快捷键。
+
+> A war over the whole world map, season by season: march your armies over 60 regions, build, and fight every battle yourself or let it be resolved.
+zh 一场遍及整个世界地图的战争，逐季进行：在60个地区调动军队、修建建筑，每场战斗可亲自指挥或自动结算。
+
+> Run a whole tournament: brackets, best-of series, map bans, faction rules. Online by code, offline with results by hand, or all computer players.
+zh 举办完整的锦标赛：对阵图、多局制系列赛、地图禁用、阵营规则。可通过代码在线进行、离线手动填写结果，或全部由电脑玩家参赛。
+
+> Quit the game. It asks first.
+zh 退出游戏。会先询问确认。
+
+> Go back one page. Nothing you made is lost: tournaments are saved on this device.
+zh 返回上一页。你创建的内容不会丢失：锦标赛保存在本设备上。
+
+> Set up a new tournament: who plays (online, offline or computers), the format, the series length, the maps and the faction rules.
+zh 设置新的锦标赛：参赛者（在线、离线或电脑）、赛制、系列赛长度、地图和阵营规则。
+
+> Make the tournament with the settings below. You can still add players, change the order and start it afterwards.
+zh 按下方设置创建锦标赛。之后仍可添加玩家、调整顺序并开始。
+
+> Join an online tournament with the code the organiser gave you, under your name and faction (and your team's name in a team tournament).
+zh 使用组织者给你的代码，以你的名字和阵营加入在线锦标赛（团队锦标赛中还需你的队名）。
+
+> Follow it as a spectator: see the bracket and the results, and watch the games being played. You don't take a place.
+zh 以观战者身份关注：查看对阵图和结果，观看正在进行的对局。你不占用参赛名额。
+
+> Open a tournament from a file code (TOUR1:...) someone copied for you: the whole tournament, its players, results and bracket.
+zh 从别人为你复制的文件代码（TOUR1:...）打开锦标赛：包括整个锦标赛、其玩家、结果和对阵图。
+
+> Open it to see all of it and act on it.
+zh 打开以查看全部内容并进行操作。
+
+> Delete this tournament from this device. It asks first. Other players keep their own copies.
+zh 从本设备删除这个锦标赛。会先询问确认。其他玩家保留各自的副本。
+
+> Show only the maps whose name has these letters.
+zh 只显示名称包含这些字母的地图。
+
+> Put every map shown in the list into the tournament's pool.
+zh 将列表中显示的所有地图加入锦标赛的地图池。
+
+> Take every map out of the pool. A tournament with an empty pool gets the first fair maps for its type when you make it.
+zh 将所有地图移出地图池。地图池为空的锦标赛在创建时会获得适合其类型的首批公平地图。
+
+> Copy the tournament's code. Send it to the players: they type it on the TOURNAMENTS page to join.
+zh 复制锦标赛代码。发送给玩家：他们在「锦标赛」页面输入即可加入。
+
+> The winner, the final standings and the tournament's story.
+zh 冠军、最终排名以及锦标赛的经过。
+
+> The bracket: every match, who plays whom and how far each player went. Tap a match to open it.
+zh 对阵图：每场比赛、谁对阵谁以及每名玩家走了多远。点击一场比赛即可打开。
+
+> The table: wins, losses, games won and lost, and the tie-breaks, for round robin, Swiss and the groups.
+zh 积分表：胜场、负场、赢局与输局以及附加排名依据，适用于循环赛、瑞士轮和小组赛。
+
+> Every match in the order it is played: the ones ready now first, then those waiting on earlier results.
+zh 按进行顺序列出每场比赛：先是现在可进行的，然后是等待之前结果的。
+
+> Who is in: add players or computers, check in, change the seeding order, start the tournament.
+zh 参赛名单：添加玩家或电脑、签到、调整种子顺序、开始锦标赛。
+
+> The tournament's rules as set: format, series, maps, factions, time limit. Copy its file code here to share it.
+zh 已设定的锦标赛规则：赛制、系列赛、地图、阵营、时间限制。可在此复制其文件代码以分享。
+
+> Zoom the bracket so all of it fits on the screen.
+zh 缩放对阵图，使其完整显示在屏幕上。
+
+> Play every game left between computer players at high speed with the screen covered, one after another, to the champion.
+zh 以高速、遮盖屏幕的方式依次完成电脑玩家之间剩余的所有对局，直到决出冠军。
+
+> Watch the next game between computer players at normal speed.
+zh 以正常速度观看电脑玩家之间的下一局。
+
+> Say you are here and ready. With check-in on, only those who checked in are drawn into the bracket.
+zh 表示你已到场并准备就绪。开启签到时，只有已签到者会被排入对阵图。
+
+> Take the check-in back.
+zh 取消签到。
+
+> Take this player out before the tournament starts.
+zh 在锦标赛开始前移除该玩家。
+
+> Drop this player from a tournament already running: every match left of theirs is lost by walkover.
+zh 将该玩家从进行中的锦标赛中移除：其剩余的每场比赛都判为弃权负。
+
+> Close the sign-up and draw the bracket. No one can join after this.
+zh 截止报名并生成对阵图。此后无人能加入。
+
+> Leave it. Before it starts you are simply taken out; once it runs your matches left are lost by walkover.
+zh 离开锦标赛。开始前离开只会将你移除；开始后离开，你剩余的比赛将判为弃权负。
+
+> Put yourself in the tournament as a player.
+zh 以玩家身份加入锦标赛。
+
+> Add this player (offline: someone playing on this device or by your side, with results entered by hand).
+zh 添加该玩家（离线：在本设备上或在你身边游戏的人，结果手动填写）。
+
+> Add a computer player at the level and plan chosen beside it.
+zh 按旁边选定的难度和方案添加一名电脑玩家。
+
+> Fill the empty places with computer players until there are 16.
+zh 用电脑玩家填满空位，直到16人。
+
+> Fill the empty places with teams of computer players until there are 8 teams.
+zh 用电脑玩家队伍填满空位，直到8支队伍。
+
+> Add this team with its players.
+zh 添加该队伍及其玩家。
+
+> Copy the whole tournament as a code (TOUR1:...). Paste it on another device with OPEN IT to carry it on there.
+zh 将整个锦标赛复制为代码（TOUR1:...）。在另一台设备上粘贴并点「打开」即可在那里继续。
+
+> Close the match and go back to the tournament.
+zh 关闭比赛并返回锦标赛。
+
+> Watch this game's replay.
+zh 观看本局录像。
+
+> Play this game between the computers and watch it at normal speed.
+zh 让电脑进行本局并以正常速度观看。
+
+> Play this game between the computers at high speed with the screen covered. Only the result shows.
+zh 让电脑以高速、遮盖屏幕的方式进行本局。只显示结果。
+
+> Open a game room for this match with your opponent. The game reports the result to the tournament by itself.
+zh 为这场比赛与对手开设游戏房间。游戏会自动将结果上报给锦标赛。
+
+> Report that you won this game (when it was played outside the tournament's own room). Your opponent can dispute it.
+zh 上报你赢了本局（当本局在锦标赛自带房间以外进行时）。你的对手可以提出异议。
+
+> Report that you lost this game. A loser's word is enough: the result goes in at once.
+zh 上报你输了本局。败者的确认即可：结果立即生效。
+
+> Agree with the result the players sent and put it in.
+zh 同意玩家提交的结果并录入。
+
+> The tournament's name, shown on its page and to every player.
+zh 锦标赛的名称，显示在其页面上并向所有玩家展示。
+
+> Who plays and how results come in: online by code, offline with results entered by hand, or computer players only.
+zh 参赛者及结果的录入方式：通过代码在线进行、离线手动填写结果，或仅限电脑玩家。
+
+> Players a side in every match: 1 v 1, or teams of two, three or four. The map pool keeps only maps big enough for it.
+zh 每场比赛每方的玩家数：1 v 1，或两人、三人、四人一队。地图池只保留足够大的地图。
+
+> How the teams are made: players join a team by its name, or they sign up alone and the teams are drawn at the start.
+zh 队伍的组成方式：玩家按队名加入队伍，或单独报名并在开始时抽签分队。
+
+> How the matches are arranged and who goes out when. Open the list and point at a format to read what it means.
+zh 比赛如何安排以及何时淘汰。打开列表并指向某种赛制即可查看其含义。
+
+> How many games make a match. Best of 3: the first to win 2 games wins the match.
+zh 一场比赛包含多少局。三局两胜：先赢2局者赢得比赛。
+
+> How many games the final match has. Often longer than the rest.
+zh 决赛包含多少局。通常比其他比赛更长。
+
+> How the map of each match's first game is chosen.
+zh 每场比赛第一局地图的选择方式。
+
+> How the map of every later game in a series is chosen.
+zh 系列赛中之后每局地图的选择方式。
+
+> When the players choose their faction and how long they must keep it.
+zh 玩家何时选择阵营，以及需要保持多久。
+
+> Who meets whom in the first round. Seeds keep the strongest players apart until late.
+zh 第一轮谁对阵谁。种子排位让最强的玩家直到后期才相遇。
+
+> Whether players must say they are here before the bracket is drawn.
+zh 玩家是否必须在生成对阵图前确认到场。
+
+> How long a game may last. At the bell the side clearly ahead wins (income earned plus twice its army, at least 10% more).
+zh 一局最多持续多久。时间到时明显领先的一方获胜（已赚收入加两倍军队价值，至少高出10%）。
+
+> How many groups, for 'Groups, then playoffs' only.
+zh 小组数量，仅适用于「小组赛后接淘汰赛」。
+
+> How many players of each group go on to the playoffs, for 'Groups, then playoffs' only.
+zh 每组晋级淘汰赛的人数，仅适用于「小组赛后接淘汰赛」。
+
+> Single elimination: lose one match and you are out. The winners meet until one is left. Quick, but one bad match ends your tournament.
+zh 单败淘汰：输一场即被淘汰。胜者不断相遇直到剩下一人。节奏快，但一场失误就会结束你的锦标赛。
+
+> Double elimination: you are out only after losing two matches. A first loss drops you to the losers' bracket, where you can fight back to the grand final. If the player from the losers' bracket wins the grand final, it is played again (a bracket reset), since the other has lost only once then.
+zh 双败淘汰：输掉两场比赛才会被淘汰。首次失利会落入败者组，你仍可一路打回总决赛。若来自败者组的玩家赢得总决赛，则需重赛一次（重置对阵图），因为此时另一方只输过一次。
+
+> Round robin: everyone plays everyone once. The most match wins takes it (ties broken by games won). Fairest, but the number of matches grows fast with players.
+zh 循环赛：每个人与其他所有人各赛一次。比赛胜场最多者夺冠（平局按赢局数决定）。最公平，但比赛数量会随玩家人数迅速增加。
+
+> Swiss: a set number of rounds (enough to find a winner); each round pairs players with the same score, and no one meets the same player twice. No one is knocked out. The best record wins.
+zh 瑞士轮：进行固定轮数（足以决出胜者）；每轮将同分玩家配对，且不会两次遇到同一对手。无人被淘汰。战绩最好者获胜。
+
+> Groups, then playoffs: players are split into groups that play round robin; the best of each group go on to a single elimination bracket.
+zh 小组赛后接淘汰赛：玩家分成若干小组进行循环赛；每组的优胜者进入单败淘汰赛。
+
+> Online: players join from their own devices with the tournament's code. Games are played in rooms the bracket opens, and they report their results themselves.
+zh 在线：玩家使用锦标赛代码从各自设备加入。对局在对阵图开设的房间中进行，并自动上报结果。
+
+> Offline / LAN: players are added by hand and play on this device or side by side; you enter each result.
+zh 离线 / 局域网：手动添加玩家，在本设备上或并排游戏；由你录入每个结果。
+
+> All computer players: watch a whole tournament of computers, or play it out quickly to see who wins.
+zh 全部为电脑玩家：观看一整场电脑锦标赛，或快速打完看看谁获胜。
+
+> Fixed teams: players sign up as a team, or join one by typing its name.
+zh 固定队伍：玩家以队伍报名，或输入队名加入队伍。
+
+> Drawn: players sign up alone; when the tournament starts the organiser's dice put them into teams.
+zh 抽签：玩家单独报名；锦标赛开始时由组织者的骰子将他们分队。
+
+> Random: a map from the pool, by chance.
+zh 随机：从地图池中随机选择一张地图。
+
+> Bans: each player bans one map from the pool, then a random one of the rest is played.
+zh 禁图：每名玩家从地图池中禁用一张地图，然后从剩余地图中随机选择一张进行对局。
+
+> Bans and a pick: each player bans one map, then the higher seed picks the first game's map from the rest.
+zh 禁图加选图：每名玩家禁用一张地图，然后种子较高者从剩余地图中选择第一局的地图。
+
+> Free: each player may pick any faction before every game.
+zh 自由：每局前每名玩家可选择任意阵营。
+
+> Locked for a series: the faction picked for a match's first game is kept for the whole match.
+zh 整个系列赛锁定：比赛第一局所选阵营在整场比赛中保持不变。
+
+> Locked for the whole tournament: each player plays the faction they joined with in every game.
+zh 整个锦标赛锁定：每名玩家在每局都使用加入时的阵营。
+
+> Each faction once in a series: a player may not repeat a faction until they have played all three in that match.
+zh 每个阵营在系列赛中只用一次：在一场比赛中，玩家在用过全部三个阵营之前不能重复使用某个阵营。
+
+> The loser of each game picks the next game's map from the pool.
+zh 每局的败者从地图池中选择下一局的地图。
+
+> Every later game's map is drawn at random from the pool.
+zh 之后每局的地图从地图池中随机抽取。
+
+> Random: the first round is drawn by chance.
+zh 随机：第一轮随机抽签。
+
+> By hand: the players list's order is the seeding (the first is seed 1). Change it with the arrows on the PLAYERS tab.
+zh 手动：玩家列表的顺序即种子排位（第一位为1号种子）。可在「玩家」标签页用箭头调整。
+
+> No check-in: everyone signed up is drawn into the bracket.
+zh 无需签到：所有报名者都会被排入对阵图。
+
+> Check-in: only those who press CHECK IN before the start are drawn in. Good for online tournaments where some don't turn up.
+zh 签到：只有在开始前按下「签到」的人才会被排入。适合部分玩家可能缺席的在线锦标赛。
+
+> The code of an online tournament (5 or 6 letters), from its organiser.
+zh 在线锦标赛的代码（5或6个字母），由组织者提供。
+
+> The name the other players see in the bracket.
+zh 其他玩家在对阵图中看到的名字。
+
+> In a team tournament with fixed teams: your team's name. Type the same name as your friends to join their team; a new name makes a new team.
+zh 在固定队伍的团队锦标赛中：你的队名。输入与好友相同的队名即可加入他们的队伍；新队名会创建新队伍。
+
+> The faction you join with. If the faction rule locks it for the whole tournament, you play it in every game.
+zh 你加入时使用的阵营。若阵营规则将其在整个锦标赛中锁定，你每局都将使用该阵营。
+
+> Paste a whole tournament copied with COPY THE FILE CODE on another device, then press OPEN IT.
+zh 粘贴在另一台设备上用「复制文件代码」复制的整个锦标赛，然后点「打开」。

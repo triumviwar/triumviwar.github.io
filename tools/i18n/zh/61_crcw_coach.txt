@@ -1,0 +1,16 @@
+# Simplified Chinese for tools/i18n/61_crcw_coach.txt (see docs/more_languages.md)
+
+> %s's wave stays out: only scouts are by its buildings at home.
+zh %s的这一波留在外面：家里建筑旁只有侦察单位。
+
+> %s's wave stays out: a raid worth %s at home is left to the soldiers there (the wave is worth %s).
+zh %s的这一波留在外面：家里价值%s的突袭交给那里的士兵处理（这一波价值%s）。
+
+> %s keeps training labourers for its Farms (%s for %s halls, it wants %s) while its army holds half the enemy's.
+zh %s继续为农场训练劳工（%s名，供%s个主基地，它想要%s名），而其军队只有敌方的一半。
+
+> %s holds its %s back: a rush is read, soldiers first.
+zh %s暂缓其%s：判断有速攻，士兵优先。
+
+> %s puts %s idle cogs into %s Clock Soldiers (no step of its build was waiting for them).
+zh %s把%s闲置齿轮投入%s名发条兵（建造顺序中没有步骤在等这些齿轮）。

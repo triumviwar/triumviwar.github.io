@@ -1,0 +1,421 @@
+# Simplified Chinese for tools/i18n/campaign/d10_jungle.txt (see docs/more_languages.md)
+
+> The Fort of Óbidos
+zh 奥比杜斯堡垒
+
+> Óbidos' church
+zh 奥比杜斯教堂
+
+> The column's quarters
+zh 纵队营房
+
+> Óbidos' palisade
+zh 奥比杜斯木栅
+
+> The Fort of Óbidos must stand.
+zh 奥比杜斯堡垒必须屹立不倒。
+
+> THE UPRIVER BATTERY: when the Barra fell, the swarm came down as far as Óbidos' outwork west of the fort. Retake it: kill every creature on the little rise west of the gate ({bat_left} left).
+zh 上游炮台：河口镇陷落时，兽群一直南下到堡垒西面的奥比杜斯外垒。夺回它：消灭城门以西小高地上的所有生物（剩余 {bat_left}）。
+
+> Retake the upriver battery west of the gate: {bat_left} left.
+zh 夺回城门以西的上游炮台：剩余 {bat_left}。
+
+> THE FOG ON THE RIVER: under the canopy the forest is dark, and whatever is in it stays hidden. Send Father Inácio's balloon west over the water to the island (select it, right-click there) and keep it there while he looks: from up there he sees where they root.
+zh 河上的雾：林冠之下森林幽暗，藏在里面的东西一概看不见。派伊纳西奥神父的气球向西飞过水面到达小岛（选中它，在那里右键点击），并在他观察时让它停留在那里：从高处他能看到它们在哪里扎根。
+
+> Fly Father Inácio's balloon west to the island.
+zh 将伊纳西奥神父的气球向西飞到小岛。
+
+> Hold Óbidos meanwhile: creatures come out of the forest at the west gate. The Barracks and the Foundry in the fort are the column's: train there.
+zh 同时守住奥比杜斯：生物会从森林里涌向西门。要塞里的兵营和铸炮厂归纵队使用：在那里训练。
+
+> THE NESTS: break every forward Mother rooted on the river ({fwd_killed} of {fwd_n}). While one stands, what she lays comes down the levee to Óbidos. The balloon spots for the guns: they fire as far as it sees.
+zh 巢穴：摧毁河上扎根的所有前沿巢母（{fwd_killed}/{fwd_n}）。只要还有一只在，她产下的东西就会顺着河堤冲向奥比杜斯。气球为火炮观测：它看到多远，火炮就能打多远。
+
+> Break the forward Mothers: {fwd_killed} of {fwd_n}.
+zh 摧毁前沿巢母：{fwd_killed}/{fwd_n}。
+
+> UPRIVER: Father Inácio saw only so far. More of them root up the west creek and on the upriver bank, still under the fog: fly the balloon west to find them.
+zh 上游：伊纳西奥神父目力所及有限。更多巢母扎根在西溪上游和上游河岸，仍在雾中：让气球向西飞去寻找它们。
+
+> The rains come back in {clock:nests}: then the flood carries what the nests lay down to the river towns.
+zh 雨季将在 {clock:nests} 后回来：届时洪水会把巢穴产下的一切冲到河边城镇。
+
+> THE ISLAND: cross the shallows to Lindqvist's old island and break the swarm's oldest ground on the fazenda's ruins: the old mound and its Rootmaws ({isl_left} left).
+zh 小岛：涉过浅滩，前往林德奎斯特的旧岛，摧毁兽群在庄园废墟上最古老的地盘：老丘及其根颚兽（剩余 {isl_left}）。
+
+> Break the old ground on the island: {isl_left} left.
+zh 摧毁岛上的旧地盘：剩余 {isl_left}。
+
+> THE LAST WAVE: it comes down the levee from upriver, to the island and to Óbidos. Break it, or hold until it ebbs.
+zh 最后一波：它从上游顺河堤而下，冲向小岛和奥比杜斯。击溃它，或坚守到它退去。
+
+> It ebbs in {clock:ebb}.
+zh {clock:ebb} 后退去。
+
+> Bring the swarm's forward Mothers down to one before the dry season ({clock:dry}).
+zh 在旱季（{clock:dry}）之前，把兽群的前沿巢母削减到只剩一只。
+
+> HOLD THE RIVER: keep at least two of your forward Mothers alive until the dry season ({fwd_left} alive). Lay at them; GROW one and lay a Mist Toad, and cover them with FOG when the guns come.
+zh 守住河流：在旱季之前至少保住两只前沿巢母（存活 {fwd_left}）。在她们那里产卵；让一只成长并产下雾蟾，火炮来时用雾墙掩护她们。
+
+> Keep two forward Mothers alive: {fwd_left} alive.
+zh 保住两只前沿巢母：存活 {fwd_left}。
+
+> OR BREAK ÓBIDOS: break the fort's keep on the bluff over the narrows. Brutes break palisades.
+zh 或者摧毁奥比杜斯：摧毁海峡上方峭壁上的堡垒主楼。蛮兽能撞破木栅。
+
+> The dry season in {clock:dry}: the river falls and the column must go home.
+zh {clock:dry} 后旱季到来：河水下降，纵队必须回师。
+
+> Óbidos and the lower Amazon, 2780. The army's jungle column breaks the swarm's nests on the river, Valadares leading it, Father Inácio's balloon above.
+zh 奥比杜斯与亚马孙下游，2780 年。军队的丛林纵队在瓦拉达雷斯率领下摧毁河上的兽巢，伊纳西奥神父的气球在上空。
+
+> FRESH: the swarm first. Its nests are young below the Barra.
+zh 新生：先对付兽群。河口镇下游的巢穴尚且年轻。
+
+> GROWN: the city first. A year on, the swarm has spread down the rivers.
+zh 成长：先对付那座城。一年过去，兽群已沿河扩散。
+
+> The Jungle Column
+zh 丛林纵队
+
+> Valadares and the army's jungle column at Óbidos: the line, the riders, two guns and Father Inácio's balloon; the fort's garrison.
+zh 瓦拉达雷斯与军队的丛林纵队驻于奥比杜斯：步兵线、骑手、两门火炮和伊纳西奥神父的气球；以及堡垒守军。
+
+> The Brood rooted on the lower Amazon: forward Mothers on the banks and the creeks, and what they lay.
+zh 扎根于亚马孙下游的巢群：河岸和溪流边的前沿巢母，以及她们产下的一切。
+
+> Father Inácio
+zh 伊纳西奥神父
+
+> The captain of Óbidos
+zh 奥比杜斯上尉
+
+> The army split at the São Francisco. One column went up the rivers, and Valadares led it.
+zh 大军在圣弗朗西斯科河分兵。一支纵队溯河而上，由瓦拉达雷斯率领。
+
+> We went north first. The swarm was young on the lower river then.
+zh 我们先去了北方。那时下游的兽群还很年轻。
+
+> We went north last. The swarm had a year on the rivers without us.
+zh 我们最后才去北方。兽群在没有我们的河上过了一整年。
+
+> Valadares, you know the rivers. Take the column to Óbidos and break their nests before the rains.
+zh 瓦拉达雷斯，你熟悉这些河流。带纵队去奥比杜斯，在雨季前摧毁它们的巢穴。
+
+> And take the priest with the balloon. He swears he can see the whole river from up there.
+zh 把那个带气球的神父也带上。他发誓能从上面看到整条河。
+
+> Óbidos, on the narrows of the Amazon, 2780. The fog lay on the water every morning.
+zh 奥比杜斯，亚马孙河的狭窄处，2780 年。每天早晨，雾都铺在水面上。
+
+> I had walked those banks for ten years. I could not see a thing under that canopy.
+zh 那些河岸我走了十年。可在那片林冠下，我什么也看不见。
+
+> Valadares wrote this down as it happened. Here is how it would have gone if the river had been theirs.
+zh 这是瓦拉达雷斯当时亲手记下的。假如这条河归了它们，事情本会是这样。
+
+> The lower Amazon. Forward Mothers rooted on the banks and up the creeks; a column of the Crown at Óbidos.
+zh 亚马孙下游。前沿巢母扎根在河岸和溪流上游；王冠的一支纵队驻于奥比杜斯。
+
+> The forest is dark under the canopy. Whatever roots in it, we will not see it from the ground.
+zh 林冠下森林幽暗。无论什么在里面扎根，我们从地面上都看不到。
+
+> Then let me go up, Senhor Valadares. The sky over a river is the clearest map God ever drew.
+zh 那就让我上去吧，瓦拉达雷斯先生。河流上空的天，是上帝画过最清楚的地图。
+
+> Father Inácio's balloon is yours. Select it and send it west over the water to the island: what it flies over is mapped, and the creatures there can be seen.
+zh 伊纳西奥神父的气球归你指挥。选中它，派它向西飞过水面去小岛：它飞过之处都会被绘入地图，那里的生物也会现形。
+
+> Keep the line at the west gate meanwhile. The Barracks and the Foundry in the fort train for the column.
+zh 同时守住西门的防线。要塞里的兵营和铸炮厂为纵队训练士兵。
+
+> I know their road down from the plateau: the east creek. That much I have drawn already.
+zh 我知道它们从高原下来的路：东溪。这一段我已经画好了。
+
+> My map of the plateau is under seal in Rome. I know nothing of their road that the priest cannot see.
+zh 我的高原地图被封存在罗马。它们的路，凡是神父看不到的，我一无所知。
+
+> The Barra's lower town burned two years ago. We rebuilt it on the bluff. I think of it every time I see a roof.
+zh 两年前河口镇的下城烧毁了。我们在峭壁上重建了它。每次看到屋顶我都会想起来。
+
+> Senhor! Something moving in the trees west of the gate. We cannot see what.
+zh 先生！城门以西的树林里有东西在动。看不清是什么。
+
+> Creatures come out of the forest at Óbidos' west gate.
+zh 生物从森林里涌向奥比杜斯西门。
+
+> Line, at the gate. Let them come into the open.
+zh 列队，守在门口。让它们走到空地上来。
+
+> Up we go! Mind the rope, my sons, it is the only one I have.
+zh 升空喽！孩子们，看好绳子，我就这么一根。
+
+> Hold her here a little, the wind is kind. I am counting.
+zh 在这儿稳住一会儿，风很顺。我在数。
+
+> The Mother lays as the column comes: young ones out of the swamp round her.
+zh 纵队一到，巢母就开始产卵：幼兽从她周围的沼泽里钻出来。
+
+> Higher than the herons now. The fog is under me like milk in a bowl.
+zh 现在比苍鹭飞得还高了。雾就在我脚下，像碗里的牛奶。
+
+> Senhor Valadares! Those of us who got out of the Barra. They are on the old battery, west of the gate. They came down after us.
+zh 瓦拉达雷斯先生！我们这些从河口镇逃出来的人看见了，它们占了城门以西的老炮台。它们是追着我们下来的。
+
+> Then we take it back before anything else. The guns there cover the levee.
+zh 那我们先把它夺回来，别的都往后放。那里的火炮能控制河堤。
+
+> The upriver battery is the Crown's again. The Barra's survivors come out of the fort to man it.
+zh 上游炮台重归王冠。河口镇的幸存者走出堡垒，接管了炮位。
+
+> There! I see the river from the narrows to the bend. The island in the middle, and a ruin on it.
+zh 看那边！我看到河流从狭口一直到河湾。中间有座岛，岛上有片废墟。
+
+> On the banks, where the ground is dry, the green has gone bare in rings. Something great lies in each ring.
+zh 河岸上地面干燥的地方，绿色褪成一圈圈秃地。每个圈里都卧着个庞然大物。
+
+> I count them for you, Senhor. Mark them on your map, and God keep the men who go in under those trees.
+zh 先生，我替你数着。把它们标在地图上，愿上帝保佑走进那片树林的人。
+
+> Forward Mothers, rooted where the bank is dry. Every one of them is a wave at our gate.
+zh 前沿巢母，扎根在河岸干燥处。每一只都是冲向我们城门的一波攻势。
+
+> A canoe comes down from the creeks with word of where they root. The column has it now, if not from above.
+zh 一条独木舟从溪流上游下来，带来了它们扎根位置的消息。即便没有空中观察，纵队现在也知道了。
+
+> Break each forward Mother. While one stands, what she lays comes down the levee. The rains come back before long.
+zh 摧毁每一只前沿巢母。只要还有一只在，她产下的东西就会顺河堤冲下来。雨季很快就会回来。
+
+> Riders to the near one on the bank. The guns behind them, under the priest.
+zh 骑手去河岸上最近的那只。火炮跟在后面，听神父指引。
+
+> There is more up the west creek, Senhor, and on the upriver bank. I cannot see through it from here.
+zh 先生，西溪上游还有，上游河岸也有。从这里我看不透。
+
+> From over the west creek the priest sees two more rings on the bank.
+zh 神父从西溪上空又看到河岸上两个圈。
+
+> A wave comes down the levee to the west gate.
+zh 一波攻势顺河堤冲向西门。
+
+> At the gate again, Senhor! Canister!
+zh 又到门口了，先生！霰弹！
+
+> A forward Mother is broken. Her ground stops creeping, and her waves stop.
+zh 一只前沿巢母被摧毁。她的地盘停止蔓延，攻势也停了。
+
+> One less. Mark it, Father.
+zh 少了一只。记下来，神父。
+
+> A Mist Toad by the nest lays a fog bank: shots into it miss half the time. Go in with bayonets, or wait for it to thin.
+zh 巢边的一只雾蟾吐出雾墙：射进雾里的子弹有一半会落空。上刺刀冲进去，或者等雾散。
+
+> Fog out of a toad's throat. I have seen everything now.
+zh 蛤蟆嗓子里喷出雾来。这下我算是什么都见过了。
+
+> I used the old lure once, at the Barra. God forgive me, I kept the recipe. Once more, under our guns.
+zh 我在河口镇用过一次旧诱饵。愿上帝宽恕我，我留着配方。就再用一次，在我们的炮口下。
+
+> The wave turns off the levee toward the lure post, into the open ground under the guns.
+zh 那波攻势离开河堤，转向诱饵桩，冲进炮火下的开阔地。
+
+> Every forward Mother on this river is broken.
+zh 这条河上的每一只前沿巢母都已被摧毁。
+
+> With the rains the nests still rooted send everything they have laid down the levee at once: THE FLOOD comes at Óbidos.
+zh 雨季一到，仍扎根的巢穴就把产下的一切同时顺河堤送下来：洪潮冲向奥比杜斯。
+
+> A boat from Ruggieri's army comes down to Óbidos' landing with the column's pay and powder: train at the Barracks and the Foundry.
+zh 鲁杰里军中的一条船驶到奥比杜斯码头，送来纵队的军饷和火药：在兵营和铸炮厂训练吧。
+
+> The rains come back. The nests still rooted will send their young down with the flood.
+zh 雨季回来了。仍扎根的巢穴会让幼兽随洪水而下。
+
+> Lindqvist's island. Their oldest ground is on the ruins of his house. Over the shallows, and burn it.
+zh 林德奎斯特的岛。它们最古老的地盘就在他房子的废墟上。渡过浅滩，烧掉它。
+
+> Cross either shallows to the island. The old mound and its Rootmaws sit on the fazenda's ruins.
+zh 从任一处浅滩渡到岛上。老丘及其根颚兽盘踞在庄园废墟上。
+
+> I see the ruin plainly now. The ground round it is the colour of a bruise.
+zh 现在我看清那片废墟了。周围的地面是淤青的颜色。
+
+> The old mound is broken. The ruins burn, and the ground round them goes grey.
+zh 老丘被摧毁了。废墟燃烧，周围的地面变成灰色。
+
+> Senhor! Up the levee, out of the west: more than I can count. Coming down to the island and to the town both.
+zh 先生！河堤上游，从西边过来：多得我数不过来。正同时冲向小岛和镇子。
+
+> The last wave comes down the levee from upriver. Break it, or hold until it ebbs.
+zh 最后一波从上游顺河堤而下。击溃它，或坚守到它退去。
+
+> We hold the gate, Senhor! Mind the island!
+zh 我们守住门，先生！小心小岛！
+
+> More come down the levee to the place where the lure was set. They follow the smell of it.
+zh 更多的顺河堤冲向放过诱饵的地方。它们循着气味而来。
+
+> The last wave ebbs. What is left of it goes back up the levee into the fog.
+zh 最后一波退去了。剩下的顺着河堤退回雾中。
+
+> Ring the bell in Óbidos. Then count the men.
+zh 敲响奥比杜斯的钟。然后清点人数。
+
+> From up here the river is quiet. I will say Mass for them all on the island, if you let me land.
+zh 从这里看，河面一片宁静。如果你让我降落，我要在岛上为所有人做弥撒。
+
+> I am hit. It is the arm, it will do. Hold the gate.
+zh 我中弹了。是胳膊，不碍事。守住门。
+
+> They have torn the silk! I am coming down, Senhor, slowly, I hope.
+zh 它们撕破了气囊！我要下去了，先生，但愿是慢慢地。
+
+> The Fort of Óbidos is broken. The narrows are the swarm's.
+zh 奥比杜斯堡垒已被摧毁。狭口归兽群所有。
+
+> Your forward Mothers are rooted on the river's banks and up the creeks. Lay at them; your grubs make Rootmaws on their swamp for food.
+zh 你的前沿巢母扎根在河岸和溪流上游。在她们那里产卵；你的幼虫在她们的沼泽上变成根颚兽来获取食物。
+
+> The Mother at the creek mouth is grown to her third stage, the Venom Sire rooted by her: she can lay Mist Toads. Research FOG on the Sire's card.
+zh 溪口的巢母已成长到第三阶段，毒液父兽在她身旁扎根：她可以产下雾蟾。在父兽的卡片上研究雾墙。
+
+> The column comes out of Óbidos with its guns, the balloon over it.
+zh 纵队带着火炮走出奥比杜斯，气球在上空。
+
+> Boats come up from downriver: more men for Óbidos.
+zh 船只从下游驶来：奥比杜斯得到了更多援兵。
+
+> Riders come out of Óbidos to look at the nearest nest.
+zh 骑手从奥比杜斯出发，去查看最近的巢穴。
+
+> One of your forward Mothers is broken.
+zh 你的一只前沿巢母被摧毁了。
+
+> The dry season comes and the river falls. The column goes home, and the swarm is still rooted on the river.
+zh 旱季来临，河水下降。纵队回师，而兽群仍扎根在河上。
+
+> Only one forward Mother is left on the river. The column has broken the nests.
+zh 河上只剩一只前沿巢母。纵队摧毁了巢穴。
+
+> We broke their ground on the island and burned the ruin over it. Father Inácio said Mass there.
+zh 我们摧毁了它们在岛上的地盘，烧掉了上面的废墟。伊纳西奥神父在那里做了弥撒。
+
+> We did not reach the island in time. Their old ground is still there, under the ruin.
+zh 我们没能及时赶到岛上。它们的旧地盘还在那里，就在废墟下面。
+
+> Every nest on the river was broken before the rains. The towns below Óbidos had a quiet year.
+zh 雨季之前，河上的每个巢穴都被摧毁了。奥比杜斯下游的城镇度过了平静的一年。
+
+> Some of the nests outlived the rains. We held Óbidos; the river above it we only watched.
+zh 有些巢穴熬过了雨季。我们守住了奥比杜斯；上游的河段我们只能远远看着。
+
+> The priest stayed with the army. The men made him their chaplain, and he flew that patched balloon over every camp we made.
+zh 神父留在了军中。士兵们推他做随军神父，我们每扎一处营地，他都会驾着那只补过的气球飞上去。
+
+> That was the jungle front. Valadares held the river, and a priest in a basket showed him where.
+zh 这就是丛林战线。瓦拉达雷斯守住了河流，一位坐在吊篮里的神父为他指明了方向。
+
+> The Queen was never on that map. She was further up, beyond anything we had drawn.
+zh 巢后从未出现在那张地图上。她在更远的上游，超出了我们画过的任何地方。
+
+> That is not how it went. Valadares broke their nests on the river. But I have kept this page.
+zh 事情并非如此。瓦拉达雷斯摧毁了河上的巢穴。但这一页我留下了。
+
+> The column went home with the dry season. The swarm stayed rooted on the lower river.
+zh 纵队随旱季回师。兽群仍扎根在下游河段。
+
+> Óbidos on the narrows of the Amazon, 2780: the fog on the water.
+zh 亚马孙河狭口处的奥比杜斯，2780 年：水上的雾。
+
+> Father Inácio's balloon over the canopy.
+zh 林冠上空伊纳西奥神父的气球。
+
+> The nests burn.
+zh 巢穴在燃烧。
+
+> Mass on the island, at the fazenda's ruins.
+zh 岛上庄园废墟旁的弥撒。
+
+> Óbidos on the lower Amazon, 2780. You are Valadares and the army's jungle column: the line, the riders, two guns, a Powder Wagon and Father Inácio's balloon. Óbidos' garrison holds the fort.
+zh 亚马孙下游的奥比杜斯，2780 年。你是瓦拉达雷斯与军队的丛林纵队：步兵线、骑手、两门火炮、一辆火药车和伊纳西奥神父的气球。奥比杜斯守军坚守堡垒。
+
+> The forest is dark under the fog: send the balloon over the river to find the swarm's forward Mothers, then break each one before the rains. Last, cross to Lindqvist's old island and burn their oldest ground.
+zh 雾下森林幽暗：派气球飞越河流，找到兽群的前沿巢母，然后在雨季前逐一摧毁。最后渡到林德奎斯特的旧岛，烧掉它们最古老的地盘。
+
+> The lower Amazon, 2780. You are the swarm: forward Mothers rooted on the banks and up the creeks, and what they lay.
+zh 亚马孙下游，2780 年。你是兽群：扎根在河岸和溪流上游的前沿巢母，以及她们产下的一切。
+
+> A column of the Crown comes out of Óbidos with guns and a balloon. Keep two of your Mothers alive until the dry season, or break the fort's keep.
+zh 王冠的一支纵队带着火炮和气球走出奥比杜斯。在旱季前保住两只巢母，或摧毁堡垒主楼。
+
+> The River Holds
+zh 河流守住了
+
+> {fwd_killed} of the {fwd_n} forward Mothers broken.
+zh 已摧毁前沿巢母 {fwd_killed}/{fwd_n} 只。
+
+> Every nest was broken before the rains.
+zh 每个巢穴都在雨季前被摧毁。
+
+> Some nests outlived the rains.
+zh 有些巢穴熬过了雨季。
+
+> The swarm's oldest ground on the island was burned.
+zh 兽群在岛上最古老的地盘被烧毁。
+
+> The River Stays Green
+zh 河流依旧翠绿
+
+> {fwd_left} forward Mothers still rooted on the river.
+zh 仍有 {fwd_left} 只前沿巢母扎根在河上。
+
+> NEW: THE OBSERVATION BALLOON. Father Inácio's: it flies over the forest and sees 14 tiles round it, so your Field Cannons can fire as far as they reach at what it sees. Here the land under the canopy stays dark until a balloon has flown over it. The Foundry at Óbidos builds more; it can also carry four men over the flood.
+zh 新内容：观测气球。伊纳西奥神父的气球：它飞越森林，可看到周围 14 格，让你的野战炮能以最大射程轰击它看到的目标。在这里，林冠下的土地在气球飞过之前一直是黑暗的。奥比杜斯的铸炮厂可以建造更多；它还能载四个人飞越洪水。
+
+> NEW: THE MIST TOAD. Laid by a Mother grown to her third stage with the Venom Sire rooted beside her: a slow swamp caster. Its TONGUE drags one enemy to its feet; its spells need research.
+zh 新内容：雾蟾。由成长到第三阶段且身旁扎根着毒液父兽的巢母产下：一种行动缓慢的沼泽施法者。它的长舌能把一个敌人拖到脚下；它的法术需要研究。
+
+> NEW: FOG BANK. Research it on the Venom Sire's card: a Mist Toad lays a fog bank where shots fired from or into it miss half the time. Lay it over your Mothers when the guns come.
+zh 新内容：雾墙。在毒液父兽的卡片上研究：雾蟾吐出一道雾墙，从雾中射出或射入雾中的子弹有一半会落空。火炮来时，把它铺在你的巢母身上。
+
+> NEW: MIASMA. Research it on the Venom Sire's card: a Mist Toad lays a green cloud in which the Brood heal. Lay it where your creatures fight.
+zh 新内容：瘴气。在毒液父兽的卡片上研究：雾蟾吐出一团绿云，巢群在其中会恢复生命。把它放在你的生物作战的地方。
+
+> Father Inácio Lourenço, priest and aeronaut, in his own balloon: he sees over the canopy.
+zh 伊纳西奥·洛伦索神父，神父兼飞行家，乘着他自己的气球：他能看到林冠之上。
+
+> A Brood Mother of the swarm, rooted on the river's bank: what she lays comes down the levee.
+zh 兽群的一只巢母，扎根在河岸上：她产下的东西会顺着河堤冲下来。
+
+> The old mound
+zh 老丘
+
+> The swarm's oldest ground, on the ruins of Lindqvist's fazenda: a great Mound Turtle rooted there for years.
+zh 兽群最古老的地盘，位于林德奎斯特庄园的废墟上：一只巨大的丘龟在那里扎根多年。
+
+> The captain of the fort at Óbidos, on the narrows of the Amazon.
+zh 亚马孙河狭口处奥比杜斯堡垒的上尉。
+
+> The jungle column came home, Highness. Valadares sends you a map drawn from a balloon. I have hung it in the armoury.
+zh 殿下，丛林纵队回来了。瓦拉达雷斯给您送来一张从气球上画的地图。我把它挂在了军械库里。
+
+> Valadares broke every nest on the lower river before the rains. A priest in a basket showed him where.
+zh 瓦拉达雷斯在雨季前摧毁了下游的每个巢穴。一位坐在吊篮里的神父为他指明了方向。
+
+> Valadares held Óbidos. Some of their nests outlived the rains, and the river above it was theirs that year.
+zh 瓦拉达雷斯守住了奥比杜斯。它们有些巢穴熬过了雨季，那一年上游的河段归了它们。
+
+> Óbidos, the lower Amazon. The column's work is done; the priest's balloon has mapped the river from the narrows to the bend.
+zh 奥比杜斯，亚马孙下游。纵队的任务已完成；神父的气球绘出了从狭口到河湾的整条河。
+
+> Father Inácio drew the river from above. My maps are better for it. I tell him so, and he laughs.
+zh 伊纳西奥神父从空中画出了这条河。我的地图因此更好了。我这么告诉他，他就笑。
+
+> We burned the old ground on Lindqvist's island. The ruin is ash. I did not feel what I thought I would.
+zh 我们烧掉了林德奎斯特岛上的旧地盘。废墟成了灰烬。我并没有感受到我以为会有的那种心情。
+
+> In that telling the river stayed green. In mine we broke the nests, and I was there.
+zh 在那个说法里，河流依旧翠绿。在我的经历里，我们摧毁了巢穴，而我就在现场。

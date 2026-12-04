@@ -1,0 +1,16 @@
+# Simplified Chinese for tools/i18n/71_crown_defence.txt (see docs/more_languages.md)
+
+> %s sees a push coming (%s soldiers worth %s, %s tiles out, against %s of its army at home) and gets ready: soldiers first, the balloons stay home.
+zh %s发现敌军来袭（%s名士兵，价值%s，距离%s格，本方留守军队%s），开始备战：先出士兵，气球留守。
+
+> %s: the push it saw coming is gone or held; back to its plan.
+zh %s：发现的来袭敌军已消失或被挡住；回到原计划。
+
+> %s calls its wave home: the push coming (%s) is more than its army at home (%s) can beat, and the wave (%s) meets it at home.
+zh %s召回进攻波次：来袭敌军（%s）超出留守军队（%s）的应对能力，波次（%s）回家迎敌。
+
+> %s gathers its army at its hall, out of reach: the force at its buildings (%s) is more than its army (%s) can beat one by one.
+zh %s在主基地集结军队，避开敌人：建筑旁的敌军（%s）超出己方军队（%s）逐个应对的能力。
+
+> %s's gathered army fights as one at its hall (%s).
+zh %s集结的军队在主基地合力作战（%s）。

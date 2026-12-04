@@ -1,0 +1,79 @@
+# Simplified Chinese for tools/i18n/42_tension_net.txt (see docs/more_languages.md)
+
+> A jack-in-the-box on a coil spring: it hops about and shoots spinning screws from its drill arm, at the ground and up at flyers. JUMP: a short crouch, then a leap of up to 5 tiles (10 s to wind the spring again); flat or down any time, UP onto high ground once HIGH LEAP is researched and you can see the spot. It cannot shoot in the air. Costs Tension. Made at a Light Works whose gear network has a Mainspring, once an Escapement works.
+zh 装在螺旋弹簧上的玩偶盒：四处蹦跳，用钻头手臂发射旋转螺钉，可攻击地面目标和空中的飞行单位。跳跃：短暂蹲伏后跃出至多 5 格（需 10 秒重新上紧弹簧）；平地或向下随时可跳，研究高跃且能看到目标点后可跳上高地。空中无法射击。消耗张力。在齿轮网络中有主发条的轻工坊制造，需要擒纵器运转。
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or use abilities for 4 s (it can still attack what is in its reach); a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at a Light Works whose gear network has a Mainspring, once an Escapement works. Costs Tension.
+zh 四条短腿上的低矮铁鼓，顶部装着弹簧炮：向一名敌人发射加重链网，使其 4 秒内无法移动或使用技能（仍可攻击攻击范围内的目标）；被网住的飞行单位会在此期间落到地面，任何单位都能攻击它。它会自动选择范围内最危险且尚未被网住的敌人（右键可指定）。装填时间长，自身脆弱：请放在战线后方。在齿轮网络中有主发条的轻工坊制造，需要擒纵器运转。消耗张力。
+
+> The Clockwork's barracks for the light machines: a long hall that assembles Clock Soldiers on a hanging line, and Springers and Netters once an Escapement works and its gear network has a Mainspring (they cost Tension). On its SMALL gear it trains 15% faster, on its BIG gear 15% slower. It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+zh 发条用于轻型机器的兵营：一座长厅，在悬挂流水线上组装发条兵；擒纵器运转且齿轮网络中有主发条时，还能组装弹跳兵和撒网兵（消耗张力）。建在小齿轮上训练快 15%，建在大齿轮上慢 15%。可研究盾墙（发条兵的举盾向前；同样消耗张力）。必须与齿轮场保持联动。
+
+> The yard of the heavy machines: under its gantry crane it assembles Pendulums, Spring Ballistas and Great Winders, and you can watch each one rise in the bay. It sits on a BIG gear only (slow and strong: the heavy torque), and everything it makes costs Tension, so it needs a Mainspring anywhere in its gear network (Tension flows through every meshed ring), else it stands idle (NEEDS MAINSPRING). Needs a working Escapement.
+zh 重型机器的工场：在龙门吊下组装钟摆、弹簧弩炮和巨型上弦机，你可以看着每台机器在工位中升起。只能建在大齿轮上（缓慢而强劲：需要强大扭矩），而且它制造的一切都消耗张力，因此齿轮网络中必须有主发条（张力流经每个啮合的齿轮环），否则闲置（需要主发条）。需要一座运转中的擒纵器。
+
+> The Clockwork's tech building: it unlocks the Springer and holds the Tension research (HIGH LEAP). It uses Tension, so it needs a Mainspring anywhere in its gear network (Tension flows through every meshed ring), and it must stay linked to the gear field: else it stands idle (NEEDS MAINSPRING). Needs a Light Works.
+zh 发条的科技建筑：解锁弹跳兵并掌管张力研究（高跃）。它消耗张力，因此齿轮网络中必须有主发条（张力流经每个啮合的齿轮环），且必须与齿轮场保持联动：否则闲置（需要主发条）。需要轻工坊。
+
+> A tall clock tower whose little doors open for brass birds to fly out. It makes the Swift, the Clockwork's flyer, and researches TICKING OWL (then every Swift can be rebuilt into a Ticking Owl). Costs Tension. Needs a working Escapement to be built; everything it makes costs Tension, so it needs a Mainspring anywhere in its gear network, else it stands idle (NEEDS MAINSPRING).
+zh 一座高大的钟楼，小门打开放出黄铜鸟。它制造发条的飞行单位雨燕，并研究滴答猫头鹰（之后每只雨燕都能改造成滴答猫头鹰）。消耗张力。需要一座运转中的擒纵器才能建造；它制造的一切都消耗张力，因此齿轮网络中必须有主发条，否则闲置（需要主发条）。
+
+> Winds TENSION, the Clockwork's second resource: nothing by itself, more for every Winder cranking it (SMALL gear: up to 3; BIG gear: up to 6, more in all at 5 or 6). It draws its Clocktower's SPRING LIFE (1,320 Tension): it winds less as that runs down, and spent, the spring is FATIGUED (it has taken a set) and winds at 5%: expand to a new Clocktower for full strength. 1 per Clocktower. Each Mainspring stores 200 Tension (big: 400): winding stops when you hold what your Mainsprings store. It also DRIVES the rings that mesh with it, like the Clocktower. Its Tension flows through the whole gear network, so it may stand anywhere in your town: every building linked to it by any chain of rings is fed (two Clocktowers whose networks touch share it). Anything that costs Tension is made only at a building so fed: the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters. Must stay linked to the gear field.
+zh 产出发条的第二种资源张力：本身不产出，每多一名上弦工转动就多一份（小齿轮：最多 3 人；大齿轮：最多 6 人，5 或 6 人时总产量更高）。它消耗所属钟楼的弹簧寿命（1,320 张力）：越接近耗尽产出越少，耗尽后弹簧疲劳（已经定型），只能以 5% 的效率上弦：扩张到新的钟楼以恢复全力。每座钟楼 1 座。每座主发条可储存 200 张力（大齿轮：400）：持有量达到主发条储量上限时停止上弦。它也像钟楼一样驱动与其啮合的齿轮环。它的张力流经整个齿轮网络，因此可以放在你城镇的任何地方：通过任意齿轮环链与之相连的建筑都能获得供能（网络相接的两座钟楼共享张力）。凡是消耗张力的东西，只能在这样获得供能的建筑中制造：擒纵器、发条鸟舍、重工坊，以及轻工坊的弹跳兵和撒网兵。必须与齿轮场保持联动。
+
+> NEEDS MAINSPRING: no Mainspring in its gear network, so it stands idle (no research, no Springers). Build a Mainspring anywhere in the network.
+zh 需要主发条：齿轮网络中没有主发条，因此闲置（无法研究，无法制造弹跳兵）。在网络中任意位置建造一座主发条。
+
+> Working: a Mainspring feeds it through the gear network. Springers and Netters can be made at a Light Works fed the same way, Pendulums and Spring Ballistas at a Heavy Works%s.
+zh 运转中：主发条通过齿轮网络为它供能。以同样方式供能的轻工坊可制造弹跳兵和撒网兵，重工坊可制造钟摆和弹簧弩炮%s。
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring. Each Mainspring stores 200 Tension (big gear: 400): winding stops when you hold what your Mainsprings store. It pays for the strong things: the Springer, the Swift, the Netter, the Pendulum, the Spring Ballista, the Clock Aviary and the research. Anything that costs Tension is made only at a building with a Mainspring in its gear network (Tension flows through every meshed ring): the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters.
+zh 发条的第二种资源，由上弦工转动主发条上紧而得。每座主发条储存 200 张力（大齿轮：400）：张力达到主发条的储量上限时停止上弦。它用来支付强力单位和研究：弹跳兵、雨燕、撒网兵、钟摆、弹簧弩炮、发条鸟舍以及各项研究。凡需张力的东西，只能在齿轮网络中有主发条的建筑里制造（张力流经每一个啮合的齿圈）：擒纵器、发条鸟舍、重工坊，以及制造弹跳兵和撒网兵的轻工坊。
+
+> The Clock Aviary stands idle: its gear network has no Mainspring.
+zh 发条鸟舍闲置：其齿轮网络中没有主发条。
+
+> The Heavy Works stands idle: its gear network has no Mainspring.
+zh 重工坊闲置：其齿轮网络中没有主发条。
+
+> The Escapement stands idle: its gear network has no Mainspring.
+zh 擒纵器闲置：其齿轮网络中没有主发条。
+
+> This %s has no Mainspring in its gear network: anything that costs Tension is made only at a building a Mainspring feeds through the network.
+zh 这座%s的齿轮网络中没有主发条：凡需张力的东西，只能在由主发条经网络供能的建筑中制造。
+
+> NEEDS MAINSPRING: no Mainspring in its gear network, so it stands idle. Build a Mainspring anywhere in the network.
+zh 需要主发条：齿轮网络中没有主发条，因此闲置。在网络中任意位置建造一座主发条。
+
+> Working: a Mainspring feeds it through the gear network.
+zh 运转中：主发条通过齿轮网络为它供能。
+
+> Fed by a Mainspring through the gear network: it can make what costs Tension (%s).
+zh 由主发条经齿轮网络供能：可以制造需张力的东西（%s）。
+
+> No Mainspring in its gear network: no %s until one stands anywhere in the network (they cost Tension).
+zh 齿轮网络中没有主发条：网络中任意位置建起一座主发条之前，无法制造%s（需要张力）。
+
+> A Mainspring stands in this building's gear network, so it is fed Tension through the meshed rings: it can work and make what costs Tension. Without a Mainspring in the network, it could not.
+zh 这座建筑的齿轮网络中有一座主发条，张力经啮合的齿圈输送过来：它可以运转并制造需张力的东西。网络中若没有主发条，就无法做到。
+
+> THE GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh with your field. You pick its ring when you place it, and only then: SMALL GEAR or BIG GEAR (the G key, or the button on the card while placing; each kind remembers your last pick). A big ring costs 25 cogs more, takes 4 s longer to build and needs more room: it may not cut into another ring. It changes the building: a Cog Press takes up to 8 Winders for 10 cogs a second (small: 5 for 7.2), a Mainspring 6 Winders and stores 400 Tension (small: 3 and 200), a Ratchet Turret fires slow heavy screws, better against armour, and the Light Works, the Escapement and the Clock Aviary work slower (small: faster). The Heavy Works, where the Pendulums and the Spring Ballistas are assembled, always sits on a BIG ring (the heavy torque). Anything that costs Tension is made only at a building with a Mainspring in its gear network: Tension flows through every meshed ring, so the Mainspring may stand anywhere in your town (two Clocktowers whose networks touch share it). Those buildings stand on a brass floor plate, and a small spring mark over it shows that a Mainspring feeds it Tension (hover the mark to read it). Each Ratchet Turret claims a circle of ground 4 tiles round it: two turrets' circles may not overlap. The ` key, or GEAR VIEW on a Clockwork building's card, shows the whole network.
+zh 齿轮场：每座发条建筑都坐落在一圈地面齿轮上，必须与你的齿轮场啮合。放置时选择齿圈，且只能在此时选择：小齿轮或大齿轮（G 键，或放置时卡片上的按钮；每种建筑会记住你上次的选择）。大齿圈多花 25 齿轮，建造多 4 秒，占地更大：不能切入其他齿圈。它会改变建筑：齿轮压机最多容纳 8 名上弦工，每秒 10 齿轮（小：5 名，7.2）；主发条容纳 6 名上弦工，储存 400 张力（小：3 名，200）；棘轮炮塔发射缓慢的重型螺钉，更克制装甲；轻工坊、擒纵器和发条鸟舍工作更慢（小：更快）。组装钟摆和弹簧弩炮的重工坊总是坐落在大齿圈上（需要强大扭矩）。凡需张力的东西，只能在齿轮网络中有主发条的建筑里制造：张力流经每一个啮合的齿圈，所以主发条可以建在城中任意位置（网络相连的两座钟楼共享它）。这些建筑立在黄铜底板上，上方的小弹簧标记表示有主发条为其供应张力（悬停标记可查看）。每座棘轮炮塔占据周围 4 格的圆形地面：两座炮塔的圆不能重叠。` 键，或发条建筑卡片上的齿轮视图，可显示整个网络。
+
+> CLOCKWORK LAB, the GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh, ring to ring, back to the Clocktower's big ring, or it stops (UNLINKED); an idler cog fills a small gap between two rings. Winders crank the Cog Presses for cogs and the Mainspring for Tension. The Light Works trains the army, the Regulator adds supply, the Ratchet Turret shoots at ground and air (each turret claims a circle of ground: no two may overlap). TIER 2: the ESCAPEMENT needs a Mainspring in its gear network (every Tension user does, or it shows NEEDS MAINSPRING; Tension flows through every meshed ring); it unlocks the SPRINGER, which hops, shoots at ground and air and can JUMP (E, then tap a spot; up a cliff you can see only after HIGH LEAP, researched at the Escapement). THE AIR: the CLOCK AVIARY makes SWIFTS, fast flyers that peck other flyers; once TICKING OWL is researched there, a Swift's MORPH TO OWL turns it into a Ticking Owl that swoops on units and bombs buildings. TIER 3: the HEAVY WORKS (always on its big gear, fed by a Mainspring through the network) assembles PENDULUMS, which cut every enemy in the arc in front of them, and SPRING BALLISTAS; a NETTER's chain net (from the Light Works) stops one enemy for 4 s and brings a flyer down. Press ` or GEAR VIEW on a card to see the whole gear network. New buildings: the ghost shows its ring turning and LINKS / NO LINK / CLASH. SANDBOX, tab CLOCK, spawns the new units. The enemy never attacks.
+zh 发条实验室，齿轮场：每座发条建筑都坐落在一圈地面齿轮上，必须一圈接一圈地啮合回钟楼的大齿圈，否则就会停转（未联动）；惰轮可以填补两个齿圈之间的小缺口。上弦工转动齿轮压机产出齿轮，转动主发条产出张力。轻工坊训练军队，调节器增加补给，棘轮炮塔可攻击地面和空中（每座炮塔占据一圈地面：不能相互重叠）。二级：擒纵器的齿轮网络中需要有主发条（所有使用张力的建筑都是如此，否则显示“需要主发条”；张力流经每一个啮合的齿圈）；它解锁弹跳兵，弹跳兵会蹦跳前进，可攻击地面和空中，还能跳跃（E，再点一个位置；研究擒纵器的高跃后才能跳上只看得见的悬崖）。空中：发条鸟舍制造雨燕，一种啄击其他飞行单位的快速飞行单位；在那里研究滴答猫头鹰后，雨燕的“变形为猫头鹰”可将其变成滴答猫头鹰，俯冲攻击单位并轰炸建筑。三级：重工坊（总在大齿轮上，由主发条经网络供能）组装钟摆和弹簧弩炮，钟摆能斩击前方弧形范围内的所有敌人；撒网兵（出自轻工坊）的链网能定住一名敌人 4 秒，并把飞行单位拽下来。按 ` 或卡片上的齿轮视图可查看整个齿轮网络。新建筑：虚影显示其齿圈转动，以及“联动 / 未联动 / 冲突”。沙盒的“发条”标签页可生成新单位。敌人从不进攻。
+
+> GEAR VIEW (the Clockwork): the ` key (left of 1) shows the whole gear network: the drivers, how well every ring works, the Mainsprings (dashed) and the turret circles. On a phone, tap GEAR VIEW on any Clockwork building's card.
+zh 齿轮视图（发条）：` 键（1 左边）显示整个齿轮网络：驱动源、每个齿圈的运转效率、主发条（虚线）以及炮塔的圆圈。在手机上，点击任意发条建筑卡片上的齿轮视图。
+
+> Winders crank it for TENSION; it feeds its whole gear network.
+zh 上弦工转动它产出张力；它为整个齿轮网络供能。
+
+> Fed by a Mainspring through the gear network
+zh 由主发条经齿轮网络供能
+
+> TENSION FED
+zh 张力供应中
+
+> No Mainspring in its gear network: it will stand idle. Link it to a network that has a Mainspring.
+zh 齿轮网络中没有主发条：它将闲置。把它连入有主发条的网络。

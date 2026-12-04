@@ -1,0 +1,73 @@
+# Simplified Chinese for tools/i18n/10_air.txt (see docs/more_languages.md)
+
+> Swift
+zh 雨燕
+
+> A fast brass bird with a clock in its chest: it hunts other flyers and pecks them with a short lunge (it must close in, and it cannot touch the ground). MORPH TO OWL rebuilds it into a Ticking Owl once TICKING OWL is researched at a Clock Aviary. Costs Tension. Made at the Clock Aviary.
+zh 胸中装着时钟的快速黄铜鸟：它猎杀其他飞行单位，以短促的突刺啄击（必须贴近，且无法攻击地面）。在发条鸟舍研究滴答猫头鹰后，「变形为猫头鹰」可把它改造成滴答猫头鹰。消耗张力。在发条鸟舍制造。
+
+> Ticking Owl
+zh 滴答猫头鹰
+
+> A heavy clockwork owl with a pendulum weight under it: it SWOOPS DOWN on units with its talons and DROPS its weight as a BOMB on buildings (it bursts on impact and hurts the buildings close by). Slow; it cannot hit flyers. Made from a Swift: MORPH TO OWL, once TICKING OWL is researched at a Clock Aviary.
+zh 腹下挂着钟摆重锤的沉重发条猫头鹰：它用利爪俯冲攻击单位，并把重锤当作炸弹投向建筑（落地爆炸，伤及附近建筑）。速度慢；无法攻击飞行单位。由雨燕「变形为猫头鹰」而来，需先在发条鸟舍研究滴答猫头鹰。
+
+> Clock Aviary
+zh 发条鸟舍
+
+> A tall clock tower whose little doors open for brass birds to fly out. It makes the Swift, the Clockwork's flyer, and researches TICKING OWL (then every Swift can be rebuilt into a Ticking Owl). Needs a working Escapement (meshed with a Mainspring) to be built; it must stay linked to the gear field.
+zh 一座高高的钟楼，小门打开放出黄铜鸟。它制造发条的飞行单位雨燕，并研究滴答猫头鹰（之后每只雨燕都能改造成滴答猫头鹰）。建造需要一座运作中的擒纵器（与主发条啮合）；它必须与齿轮场保持联动。
+
+> TICKING OWL
+zh 滴答猫头鹰
+
+> The plans of the Ticking Owl: every Swift gets MORPH TO OWL (100 cogs and 50 Tension, 20 s each), rebuilding it into a heavy owl that swoops on units and bombs buildings.
+zh 滴答猫头鹰的图纸：每只雨燕获得「变形为猫头鹰」（每只 100 齿轮和 50 张力，20 秒），改造成俯冲攻击单位、轰炸建筑的重型猫头鹰。
+
+> MORPH TO OWL
+zh 变形为猫头鹰
+
+> CANCEL MORPH
+zh 取消变形
+
+> Morph to Owl
+zh 变形为猫头鹰
+
+> Each Swift selected is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs; CANCEL MORPH pays it back.
+zh 每只选中的雨燕都会改造成滴答猫头鹰：一种沉重缓慢的飞行单位，用利爪俯冲攻击单位并轰炸建筑（无法攻击飞行单位）。变形期间它悬停原地，无法作战；取消变形会退还花费。
+
+> Each Swift selected is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs. Needs TICKING OWL, researched at a Clock Aviary.
+zh 每只选中的雨燕都会改造成滴答猫头鹰：一种沉重缓慢的飞行单位，用利爪俯冲攻击单位并轰炸建筑（无法攻击飞行单位）。变形期间它悬停原地，无法作战。需要在发条鸟舍研究滴答猫头鹰。
+
+> %d cogs + %d tension  ·  %d s  ·  +%d supply
+zh %d 齿轮 + %d 张力  ·  %d 秒  ·  +%d 补给
+
+> Cancel the morph
+zh 取消变形
+
+> The Swifts turning into Ticking Owls stop and stay Swifts: everything paid comes back.
+zh 正在变成滴答猫头鹰的雨燕停止变形，保持雨燕形态：已付的一切全部退还。
+
+> Turning into a Ticking Owl: %d s left (it cannot move or fight; CANCEL MORPH pays it back).
+zh 正在变成滴答猫头鹰：剩余 %d 秒（无法移动或作战；取消变形会退还花费）。
+
+> Hunts flyers: it pecks them up close; it cannot touch the ground. MORPH TO OWL rebuilds it into a Ticking Owl.
+zh 猎杀飞行单位：近距离啄击；无法攻击地面。「变形为猫头鹰」可把它改造成滴答猫头鹰。
+
+> Hunts flyers: it pecks them up close; it cannot touch the ground. Research TICKING OWL at a Clock Aviary to rebuild it into a Ticking Owl.
+zh 猎杀飞行单位：近距离啄击；无法攻击地面。在发条鸟舍研究滴答猫头鹰后，可把它改造成滴答猫头鹰。
+
+> Swoops on units with its talons; drops its weight as a bomb on buildings. It cannot hit flyers.
+zh 用利爪俯冲攻击单位；把重锤当作炸弹投向建筑。无法攻击飞行单位。
+
+> Only a Swift can be rebuilt into a Ticking Owl.
+zh 只有雨燕能改造成滴答猫头鹰。
+
+> It is already turning into a Ticking Owl.
+zh 它已经在变成滴答猫头鹰了。
+
+> Research TICKING OWL at a Clock Aviary first.
+zh 请先在发条鸟舍研究滴答猫头鹰。
+
+> A Ticking Owl is ready.
+zh 一只滴答猫头鹰已就绪。

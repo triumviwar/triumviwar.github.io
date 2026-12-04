@@ -1,0 +1,49 @@
+# Simplified Chinese for tools/i18n/85_ui_access_phone.txt (see docs/more_languages.md)
+
+> COLOUR-BLIND HELP
+zh 色盲辅助
+
+> RED-GREEN
+zh 红绿色盲
+
+> BLUE-YELLOW
+zh 蓝黄色盲
+
+> The game's own colours.
+zh 游戏原本的颜色。
+
+> RED-GREEN: for protanopia and deuteranopia. Team colours become blue, orange, white, brown, pink, yellow, sky and black; health bars blue, yellow and orange, striped when low; on the maps the machine is orange and the Brood sky blue.
+zh 红绿色盲：适用于红色盲和绿色盲。队伍颜色变为蓝、橙、白、棕、粉、黄、天蓝和黑；生命条为蓝、黄、橙色，血量低时显示条纹；地图上机器为橙色，巢群为天蓝色。
+
+> BLUE-YELLOW: for tritanopia. Team colours become blue, red, white, amber, black, brown, cyan and magenta; health bars blue, yellow and orange, striped when low.
+zh 蓝黄色盲：适用于蓝色盲。队伍颜色变为蓝、红、白、琥珀、黑、棕、青和品红；生命条为蓝、黄、橙色，血量低时显示条纹。
+
+> TEXT SIZE
+zh 文字大小
+
+> Menus, the campaign and the HUD's words. The HUD's words grow by a part of it; IN-GAME INTERFACE SIZE grows the whole HUD.
+zh 菜单、战役和界面中的文字。界面文字只放大一部分；「游戏界面大小」会放大整个界面。
+
+> White
+zh 白
+
+> Brown
+zh 棕
+
+> Sky
+zh 天蓝
+
+> Black
+zh 黑
+
+> Amber
+zh 琥珀
+
+> Cyan
+zh 青
+
+> Magenta
+zh 品红
+
+> View %d
+zh 视角%d

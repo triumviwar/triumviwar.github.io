@@ -1,0 +1,40 @@
+# Simplified Chinese for tools/i18n/34_brood_controls.txt (see docs/more_languages.md)
+
+> Where what comes out goes: the Mother's warriors (also those hatching in a Sire's nest: her rally comes first), an egg's own hatchling. A right-click does the same; it never uproots. The Mother's right-clicks take turns: the first sets her grubs' rally (WORKERS), the next her warriors' (RALLY), and so on; the button the next right-click sets is shown pressed.
+zh 产出单位的去向：巢母的战士（包括在父兽巢中孵化的战士：优先使用巢母的集结点），卵孵出的幼崽。右键效果相同；从不拔根。巢母的右键轮流设置：第一次设置幼虫的集结点（工人），下一次设置战士的集结点（集结），以此类推；下一次右键将设置的按钮显示为按下状态。
+
+> Workers rally
+zh 工人集结点
+
+> Where her new grubs go (drawn gold): on a Rootmaw or a food pile they start gathering there. Her right-clicks take turns: the first sets this one, the next her warriors' rally (green), and so on; the button the next right-click sets is shown pressed. Without it, a new grub finds work by itself.
+zh 新幼虫的去向（金色显示）：设在根颚兽或食物堆上时，它们会在那里开始采集。巢母的右键轮流设置：第一次设置此项，下一次设置战士的集结点（绿色），以此类推；下一次右键将设置的按钮显示为按下状态。未设置时，新幼虫会自己找活干。
+
+> Tap where her new grubs go to work.
+zh 点击新幼虫要去工作的地方。
+
+> Ground
+zh 地面
+
+> Automatic harvest on: an idle grub goes by itself to any body your side can see, harvests it, then goes back to work.
+zh 自动收割已开启：空闲的幼虫会自行前往己方可见的任何尸体进行收割，然后回去工作。
+
+> Automatic harvest off.
+zh 自动收割已关闭。
+
+> A click (or its key) matures ONE of them; Ctrl+click (Ctrl+its key), a right-click or a long press matures ALL that can.
+zh 单击（或其快捷键）让其中一只成熟；Ctrl+单击（Ctrl+快捷键）、右键或长按让所有能成熟的都成熟。
+
+> %d food in the ground
+zh 地下有 %d 食物
+
+> The research queue is full.
+zh 研究队列已满。
+
+> Not enough energy: MIASMA needs %d (it fills over time, faster on swamp).
+zh 能量不足：瘴气需要 %d（能量随时间恢复，在沼泽上更快）。
+
+> Not enough energy: MIASMA needs %d.
+zh 能量不足：瘴气需要 %d。
+
+> 60 energy: a green cloud on a spot for 8 s. The Brood inside heal up to 30% of their health (7 a second; clouds don't stack).
+zh 60 能量：在一处释放绿色云雾，持续 8 秒。其中的巢群单位最多恢复 30% 生命值（每秒 7；云雾不叠加）。

@@ -1,0 +1,31 @@
+# Simplified Chinese for tools/i18n/47_cog_scatter.txt (see docs/more_languages.md)
+
+> SCATTER COGS
+zh 抛撒齿轮
+
+> Scatter cogs
+zh 抛撒齿轮
+
+> Tap a spot within %d tiles (it rolls closer if it must): the key arm winds, then the hopper flings cogs, bolts and springs that litter a circle of %.1f tiles for %d s. Enemies on the ground in the litter move %d%% slower (their attacks are not slowed); flyers and your own units are not slowed. The hopper refills in %d s.
+zh 点击 %d 格内的一个位置（必要时它会滚得更近）：钥匙臂上紧，随后料斗抛出齿轮、螺栓和弹簧，在半径 %.1f 格的圆内散落 %d 秒。处在散落物中的地面敌人移动速度降低 %d%%（攻击不受减缓）；飞行单位和你自己的单位不受减速。料斗 %d 秒后重新装满。
+
+> %d cogs  ·  %d s
+zh %d 齿轮  ·  %d 秒
+
+> Only a Great Winder can SCATTER COGS.
+zh 只有巨型上弦机能抛撒齿轮。
+
+> The hopper is still filling: SCATTER COGS in %d s.
+zh 料斗仍在装填：%d 秒后可抛撒齿轮。
+
+> Not enough cogs: SCATTER COGS needs %d.
+zh 齿轮不足：抛撒齿轮需要 %d。
+
+> Tap where to SCATTER COGS (enemies on the ground in the litter are slowed)
+zh 点击抛撒齿轮的位置（散落物中的地面敌人会被减速）
+
+> Click where to SCATTER COGS (enemies on the ground in the litter are slowed)
+zh 点击抛撒齿轮的位置（散落物中的地面敌人会被减速）
+
+> %d cogs: litters %.1f tiles for %d s; enemies on the ground in it move %d%% slower.
+zh %d 齿轮：散落 %.1f 格，持续 %d 秒；其中的地面敌人移动速度降低 %d%%。

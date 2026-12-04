@@ -1,0 +1,37 @@
+# Simplified Chinese for tools/i18n/56_marching_band_unit.txt (see docs/more_languages.md)
+
+> Plays buffs to your soldiers within 5 tiles; SOLOS for big ones. Unarmed.
+zh 为 5 格内的己方士兵演奏增益；独奏可带来强力增益。无武装。
+
+> FIFER
+zh 横笛手
+
+> PIPER
+zh 风笛手
+
+> Fog Bank
+zh 雾墙
+
+> Miasma Cloud
+zh 瘴气云
+
+> MIASMA CLOUD
+zh 瘴气云
+
+> Every Mist Toad can lay FOG: a swamp fog bank where shots fired from or into it miss half the time and units inside see only 2 tiles.
+zh 每只雾蟾都能布下雾：一片沼泽雾墙，从中射出或射入的攻击有一半落空，其中的单位视野只有 2 格。
+
+> Every Mist Toad can lay MIASMA: a green cloud for 8 s in which the Brood heal up to 30% of their health.
+zh 每只雾蟾都能布下瘴气：一团持续 8 秒的绿色云雾，巢群在其中最多可恢复 30% 生命。
+
+> Research FOG at the Venom Sire first.
+zh 请先在毒液父兽处研究雾。
+
+> Research MIASMA at the Venom Sire first.
+zh 请先在毒液父兽处研究瘴气。
+
+> The %s leads for %d s: %s +%d%% to your soldiers within %d tiles of the band (always +%d%% while it plays). Then %d s before it can solo again; one solo at a time in each band.
+zh %s领奏 %d 秒：%s +%d%%，作用于军乐队 %d 格内的己方士兵（演奏时始终 +%d%%）。之后需 %d 秒才能再次独奏；每支军乐队同一时间只能有一个独奏。
+
+> FOG and MIASMA (a green cloud that heals the Brood inside) are research at the Venom Sire, cheap and quick: a new Mist Toad has only TONGUE until then.
+zh 雾和瘴气（一团能治疗其中巢群的绿色云雾）需在毒液父兽处研究，便宜又快：在此之前，新的雾蟾只有长舌。

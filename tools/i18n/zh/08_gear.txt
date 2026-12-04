@@ -1,0 +1,178 @@
+# Simplified Chinese for tools/i18n/08_gear.txt (see docs/more_languages.md)
+
+> Cog Press
+zh 齿轮压机
+
+> Presses COGS from its Clocktower's brass: a trickle by itself, and every Winder winding it adds the same share (SMALL gear: faster, up to 3 Winders; BIG gear: slower per Winder but up to 6, and more in all at 5 or 6). Spent brass: a quarter. Must stay linked to the gear field.
+zh 用其钟楼的黄铜压制齿轮：自身少量产出，每名为它上弦的上弦工增加同等份额（小齿轮：更快，最多 3 名上弦工；大齿轮：单个上弦工较慢但最多 6 名，5 或 6 人时总产量更高）。黄铜耗尽：产出降为四分之一。必须与齿轮网保持联动。
+
+> The blueprint of the machine: builds Winders, takes in the cogs, unlocks the other buildings and fills a battery every 2 s. Its gear ring is the biggest: every building must mesh with it, directly or through others, or it stops. Allows 2 Boilers and 2 Cog Presses nearby. Its ground holds a reserve of raw brass for its presses (spent, they yield a quarter), and its Boilers share its coal. A new Clocktower starts its own gear field.
+zh 机器的蓝图：建造上弦工，收取齿轮，解锁其他建筑，每 2 秒充满一个电池。它的齿轮环最大：每座建筑都必须直接或间接与它啮合，否则停转。允许在附近建 2 个锅炉和 2 台齿轮压机。其地下储有一批供压机使用的原始黄铜（耗尽后产出降为四分之一），其锅炉共用它的煤。新钟楼会开辟自己的齿轮网。
+
+> Fills a battery every second by itself, burning its Clocktower's coal (spent coal: it stops); the batteries waiting are your Energy. Constructs that stand by it a while get overcharged. Unlocks Bulwarks, Arc Throwers and the Engine Hall.
+zh 每秒自行充满一个电池，燃烧其钟楼的煤（煤耗尽：停止）；等待中的电池就是你的能量。在它旁边停留一段时间的构装体会过载。解锁壁垒兵、电弧投手和引擎大厅。
+
+> The one worker: his job is WINDING. He winds a Cog Press for cogs (send him onto it: up to its crew), builds (he fetches a crate from the nearest Clocktower and carries it to the site, where it unfolds and builds itself; killed or sent elsewhere on the way, he drops it for another Winder to carry on) and repairs. He can fight a little. On the march he winds the walking soldiers too: he walks just behind one, cranking, till it is full, then on to the next (REPAIR on a walking soldier, or by himself while he moves with the army).
+zh 唯一的工人：他的工作是上弦。他为齿轮压机上弦以产出齿轮（派他过去：上限为其乘员数），负责建造（从最近的钟楼取箱子背到工地，箱子在那里展开并自行建造；途中被杀或被派走时，他会丢下箱子让其他上弦工接手）以及修理。他也能打一点仗。行军时他还会给行走的士兵上弦：紧跟在一名士兵身后转动发条直到满弦，再换下一个（对行走的士兵使用「修理」，或随军移动时自动进行）。
+
+> A spreading machine of gears. Every building sits in a ring of ground gears that must mesh with the Clocktower's: unlinked buildings stop. Winders wind the Cog Presses for COGS, the money. Each Clocktower's brass and coal run out in time. Supply cap 200.
+zh 一台不断扩张的齿轮机器。每座建筑都位于一圈地面齿轮中，必须与钟楼的齿轮啮合：未联动的建筑会停转。上弦工为齿轮压机上弦以产出齿轮——即金钱。每座钟楼的黄铜和煤终会耗尽。补给上限 200。
+
+> Cogs
+zh 齿轮
+
+> cogs
+zh 齿轮
+
+> brass
+zh 黄铜
+
+> Its gear ring would clash with the %s's ring: leave room for the gears to mesh.
+zh 它的齿轮环会与%s的齿轮环冲突：给齿轮留出啮合的空间。
+
+> Its gear ring must touch your gear field: mesh it with a linked building's ring.
+zh 它的齿轮环必须接触你的齿轮网：让它与一座已联动建筑的齿轮环啮合。
+
+> Only a Clockwork building's connecting gear can be swapped (not the Clocktower's).
+zh 只有发条建筑的连接齿轮可以更换（钟楼的不行）。
+
+> Wait until it is built.
+zh 等它建好。
+
+> Its gear is already being swapped.
+zh 它的齿轮正在更换中。
+
+> UNLINKED
+zh 未联动
+
+> SWAPPING
+zh 更换中
+
+> LINKS
+zh 联动
+
+> NO LINK
+zh 无联动
+
+> CLASH
+zh 冲突
+
+> NEW FIELD
+zh 新网络
+
+> BIG GEAR
+zh 大齿轮
+
+> SMALL GEAR
+zh 小齿轮
+
+> Swap to the BIG gear
+zh 换成大齿轮
+
+> Swap to the SMALL gear
+zh 换成小齿轮
+
+> Big gear: turns slow, more torque: a bigger ring and a bigger crew (a Cog Press takes 6 Winders), more cogs at full crew.
+zh 大齿轮：转得慢，扭矩更大：齿轮环更大，乘员更多（齿轮压机可容纳 6 名上弦工），满员时产出更多齿轮。
+
+> Small gear: turns fast, works faster per Winder, a smaller ring and a smaller crew (a Cog Press takes 3 Winders).
+zh 小齿轮：转得快，每名上弦工的效率更高，齿圈更小，所需人手也更少（一台齿轮压机需 3 名上弦工）。
+
+> %d cogs
+zh %d 齿轮
+
+> Swapping the gear: the building idles for a few seconds.
+zh 正在更换齿轮：建筑会空转几秒。
+
+> big gear
+zh 大齿轮
+
+> small gear
+zh 小齿轮
+
+> Cogs: %d
+zh 齿轮：%d
+
+> The Clockwork's money. Winders winding a Cog Press press them out of the Clocktower's brass; the Clocktower takes them in at once. Everything is bought with cogs.
+zh 发条的货币。上弦工为齿轮压机上弦，从钟楼的黄铜中压出齿轮，钟楼立即收取。一切都用齿轮购买。
+
+> UNLINKED: its gear ring does not mesh with the field, so it does nothing. Build a linked building beside it, or put it back in reach.
+zh 未联动：它的齿圈没有与齿轮场啮合，因此无法运作。在它旁边建一座已联动的建筑，或把它放回可联动的范围内。
+
+> Swapping its gear (%d s)
+zh 正在更换齿轮（%d 秒）
+
+> +%.1f cogs/s
+zh +%.1f 齿轮/秒
+
+> %d/%d Winders winding
+zh %d/%d 名上弦工在上弦
+
+> BIG gear
+zh 大齿轮
+
+> SMALL gear
+zh 小齿轮
+
+> brass spent: a quarter; expand to a new Clocktower
+zh 黄铜耗尽：产量降为四分之一；扩张到新的钟楼
+
+> brass running low
+zh 黄铜即将耗尽
+
+> %d/%d batteries ready
+zh %d/%d 组电池就绪
+
+> Brass: %d left%s
+zh 黄铜：剩余 %d%s
+
+> allows 2 Boilers and 2 Cog Presses nearby
+zh 允许在附近建 2 座锅炉和 2 台齿轮压机
+
+> (spent: its presses yield a quarter; expand)
+zh （已耗尽：其压机产量降为四分之一；请扩张）
+
+> (spent: its Boilers fill no more)
+zh （已耗尽：其锅炉不再充能）
+
+> its presses yield
+zh 其压机产量
+
+> Mainspring
+zh 主发条
+
+> %d tension
+zh %d 张力
+
+> Tension: %d
+zh 张力：%d
+
+> Light Works
+zh 轻工坊
+
+> Regulator
+zh 调节器
+
+> 10 more supply. Its pendulum keeps the machine's units in time: each Regulator keeps only so many in step.
+zh 补给 +10。它的钟摆让机器的单位保持节拍：每座调节器只能让有限数量的单位保持同步。
+
+> Clock Soldier
+zh 发条兵
+
+> The machine's plain front-line soldier: a clock-hand sword and a pocket-watch-cover shield. Made at the Light Works.
+zh 机器的普通前线士兵：一把钟针剑，一面怀表盖盾牌。在轻工坊制造。
+
+> Ratchet Turret
+zh 棘轮炮塔
+
+> Static defence: its head turns to the nearest enemy and fires big screws at ground and air alike. Must stay linked to the gear field or it does not fire. Needs a Light Works.
+zh 固定防御：炮头转向最近的敌人，向地面和空中发射大螺钉。必须与齿轮场保持联动，否则无法开火。需要轻工坊。
+
+> No power on the gear field.
+zh 齿轮场没有动力。
+
+> allows 2 Cog Presses nearby
+zh 允许在附近建 2 台齿轮压机
+
+> The blueprint of the machine: builds Winders, takes in the cogs and unlocks the other buildings. Its gear ring is the biggest: every building must mesh with it, directly or through others, or it stops. Allows 2 Cog Presses nearby. Its ground holds a reserve of raw brass for its presses (spent, they yield a quarter). A new Clocktower starts its own gear field.
+zh 机器的蓝图：制造上弦工，收取齿轮，并解锁其他建筑。它的齿圈最大：每座建筑都必须直接或经由其他建筑与它啮合，否则就会停转。允许在附近建 2 台齿轮压机。它的地下储有供压机使用的原料黄铜（耗尽后产量降为四分之一）。新的钟楼会开辟自己的齿轮场。
