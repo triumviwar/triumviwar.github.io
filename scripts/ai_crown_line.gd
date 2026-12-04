@@ -630,6 +630,7 @@ func _back_to_guns(ground: Array) -> bool:
 	if ahead < AICrownWaveGuns.LAG:
 		return false
 	var c0 := _c
+	var lag0 := AICrownWaveGuns.lag(self)
 	_c = c
 	if lay(ground, c, _face, false) == 0:
 		_c = c0
@@ -638,7 +639,7 @@ func _back_to_guns(ground: Array) -> bool:
 	_t0 = game.clock
 	_wg_back_t = game.clock
 	AICrownWaveGuns.count(ai.team, "backs")
-	_say("'s line falls back %d px to its guns before the enemy comes on (they were %d px behind their places): it forms there" % [int(ahead), int(AICrownWaveGuns.lag(self))])
+	_say("'s line falls back %d px to its guns before the enemy comes on (they were %d px behind their places): it forms there" % [int(ahead), int(lag0)])
 	return true
 
 
