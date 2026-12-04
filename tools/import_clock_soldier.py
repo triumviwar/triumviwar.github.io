@@ -28,6 +28,8 @@ body tips over: the search turns about the body's own axis, starting from the an
 WALK (0.33.26): the owner's eight ChatGPT walk sheets (WALK_VIEWS), not the walk rows of the sheets above; the SW and NW
 views' sliver of red body between the legs is painted brass (stray_team). Afterwards run tools/anim_audit/fix_clockwork.py
 (the speck clean-up); tools/soldier_guide/shield.py keeps building guard_walk from the old code walk.
+AFTER IT run tools/import_clock_soldier_death_west.py (the west deaths are ChatGPT's since 0.38.357) and
+tools/import_clock_soldier_guard.py (SHIELD FORWARD), which overwrite what this writes for those strips.
   python3 tools/import_clock_soldier.py"""
 import os
 import sys

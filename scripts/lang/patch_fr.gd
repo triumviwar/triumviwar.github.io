@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.357": ["Nouveaux dessins : la mort du Soldat-horloge tourné vers la gauche, en bas à gauche et en haut à gauche est peinte : il tombe à la même taille que dans les autres directions et se disloque, perdant engrenages, ressort et épée."],
 	"0.38.356": ["Nouveaux dessins : le Soldat-horloge MARCHE aussi en BOUCLIER EN AVANT avec un vrai pas peint dans les huit directions (avant, le bouclier était collé sur des jambes qui glissaient)."],
 	"0.38.355": ["Nouveaux dessins : la garde BOUCLIER EN AVANT du Soldat-horloge, à l'arrêt, est maintenant peinte dans les huit directions : le bouclier levé devant le corps, l'épée basse et prête."],
 	"0.38.354": ["L'ordinateur de la Couronne attend ses canons : son armée marche à leur pas, la ligne n'avance qu'une fois les canons placés derrière elle et recule vers eux si l'ennemi arrive le premier. Un canon resté seul près de l'ennemi rejoint ses hommes au lieu de continuer à tirer, et deux canons seuls ne comptent plus comme une attaque. Les ordinateurs de l'Horlogerie et de la Couvée chassent désormais les canons mal gardés près de leur base ou de leur armée, en envoyant d'abord leurs unités les plus rapides."],

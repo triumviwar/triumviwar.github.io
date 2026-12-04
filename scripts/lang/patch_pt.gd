@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.357": ["Arte nova: a morte do Soldado-Relógio virado para a esquerda, para baixo à esquerda e para cima à esquerda foi pintada: ele cai do mesmo tamanho que nas outras direções e se desmancha, soltando engrenagens, uma mola e a espada."],
 	"0.38.356": ["Arte nova: o Soldado-Relógio agora também ANDA com o escudo à frente num passo pintado de verdade nas oito direções (antes era o escudo colado sobre pernas que deslizavam)."],
 	"0.38.355": ["Arte nova: a guarda ESCUDO À FRENTE do Soldado-Relógio, parado, agora é pintada nas oito direções: o escudo erguido à frente do corpo no braço, a espada baixa e pronta."],
 	"0.38.354": ["O computador da Coroa espera pelos seus canhões: o exército marcha junto com eles, a linha só avança quando os canhões estão atrás dela e recua até eles quando o inimigo chega primeiro. Um canhão deixado sozinho perto do inimigo volta para os seus homens em vez de continuar atirando, e dois canhões sozinhos não contam mais como um ataque. Os computadores do Mecanismo e da Ninhada agora caçam canhões com pouca escolta perto da sua base ou do seu exército, as unidades mais rápidas primeiro."],
