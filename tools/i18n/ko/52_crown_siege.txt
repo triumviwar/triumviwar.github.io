@@ -1,0 +1,19 @@
+# Korean for tools/i18n/52_crown_siege.txt (see docs/more_languages.md)
+
+> Siege push
+ko 공성 진격
+
+> How this computer player plays. Air rush and Extreme rush are Brood only, Springer timing is Clockwork only, Siege push is Crown only (others play Balanced).
+ko 이 컴퓨터 플레이어의 운영 방식입니다. 공중 러시와 극단적 러시는 브루드 전용, 스프링병 타이밍은 태엽 전용, 공성 진격은 왕관 전용입니다(다른 진영은 균형으로 플레이).
+
+> %s's siege push goes out: %s supply, %s guns behind a line of Musketeers.
+ko %s의 공성 진격이 출발합니다: 보급 %s, 머스킷병 대열 뒤에 포 %s문.
+
+> %s's line stands and its guns unlimber behind it, against the enemy's %s.
+ko %s의 대열이 멈춰 서고 그 뒤에서 포를 거치합니다. 목표: 적의 %s.
+
+> %s's siege push falls back: the guns limber and go home first.
+ko %s의 공성 진격이 후퇴합니다: 포를 견인해 먼저 본진으로 보냅니다.
+
+> %s holds its siege push back: the enemy army it knows is bigger.
+ko %s: 공성 진격을 보류합니다. 알고 있는 적 군대가 더 큽니다.

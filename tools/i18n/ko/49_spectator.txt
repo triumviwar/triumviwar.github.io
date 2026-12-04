@@ -1,0 +1,454 @@
+# Korean for tools/i18n/49_spectator.txt (see docs/more_languages.md)
+
+> ARMY & STRUCTURES
+ko 군대와 건물
+
+> AI STORY
+ko 컴퓨터 이야기
+
+> All players
+ko 모든 플레이어
+
+> All AIs
+ko 모든 컴퓨터
+
+> ... more
+ko ... 더 보기
+
+> Structures
+ko 건물
+
+> army %d · supply %d/%d
+ko 군대 %d · 보급 %d/%d
+
+> No computers in this match.
+ko 이 경기에는 컴퓨터가 없습니다.
+
+> This replay has no AI story (it was recorded before 0.27.0).
+ko 이 리플레이에는 컴퓨터 이야기가 없습니다(0.27.0 이전에 녹화됨).
+
+> No voice for this language here: text only.
+ko 이 언어의 음성이 없습니다: 글로만 표시합니다.
+
+> The computers are thinking...
+ko 컴퓨터가 생각하는 중...
+
+> Narrator on
+ko 해설 켜짐
+
+> Narrator muted
+ko 해설 꺼짐
+
+> Player %d
+ko 플레이어 %d
+
+> SPECTATOR NARRATOR
+ko 관전 해설
+
+> NARRATOR VOLUME
+ko 해설 음량
+
+> NARRATOR SPEED
+ko 해설 속도
+
+> The narrator reads the computers' big decisions out loud while you watch them play (the AI STORY panel; N or its speaker mutes it). It uses your system's voices: without one for your language the story is text only.
+ko 컴퓨터들의 경기를 보는 동안 해설자가 컴퓨터의 큰 결정을 소리 내어 읽습니다(컴퓨터 이야기 패널; N 키나 패널의 스피커로 끕니다). 시스템의 음성을 사용하므로, 사용하는 언어의 음성이 없으면 이야기는 글로만 표시됩니다.
+
+> easy
+ko 쉬움
+
+> normal
+ko 보통
+
+> hard
+ko 어려움
+
+> brutal
+ko 잔혹
+
+> rush
+ko 러시
+
+> economy
+ko 경제
+
+> balanced
+ko 균형
+
+> timing attack
+ko 타이밍 공격
+
+> air rush
+ko 공중 러시
+
+> extreme rush
+ko 극단적 러시
+
+> land
+ko 지상
+
+> the riders are dead
+ko 기병이 전멸함
+
+> the defenders are worth more than the riders
+ko 수비군이 기병보다 강함
+
+> out of time
+ko 시간 초과
+
+> the raiding party was cut down
+ko 습격대가 섬멸됨
+
+> the wave is gone
+ko 공격대가 사라짐
+
+> greedy economy
+ko 욕심 많은 경제
+
+> standard opening
+ko 표준 초반
+
+> uncertain
+ko 불확실
+
+> %s: %s
+ko %s: %s
+
+> %s (%s) plays a balanced game: economy, tech and an army in steady waves.
+ko %s (%s): 균형 잡힌 운영을 합니다. 경제, 기술, 그리고 꾸준한 공격대의 군대.
+
+> %s (%s) plans a rush: an early attack with a small army, expanding late.
+ko %s (%s): 러시를 계획합니다. 작은 군대로 일찍 공격하고 확장은 늦게 합니다.
+
+> %s (%s) plays greedy: many workers and bases first, a big army later.
+ko %s (%s): 욕심 많게 운영합니다. 일꾼과 기지를 먼저 늘리고 큰 군대는 나중에.
+
+> %s (%s) plans a timing attack: it builds up and strikes once, in force, at about 4:30.
+ko %s (%s): 타이밍 공격을 계획합니다. 힘을 모아 4:30쯤 한 번에 강하게 칩니다.
+
+> %s (%s) plans an air rush: fliers early, before the enemy can shoot them down.
+ko %s (%s): 공중 러시를 계획합니다. 적이 격추할 수 있기 전에 비행 유닛을 일찍 띄웁니다.
+
+> %s (%s) gambles on an extreme rush: everything on Raptors, the first wave as soon as they hatch.
+ko %s (%s): 극단적 러시에 모든 것을 겁니다. 전부 랩터에 투자하고, 부화하자마자 첫 공격대를 보냅니다.
+
+> %s opens with a Horse Breeder: it plans an early Horseman rush.
+ko %s: 말 사육장으로 시작합니다. 초반 기병 러시를 계획합니다.
+
+> %s opens with a Powder Mill: Musketeers first, a steady line of fire.
+ko %s: 화약 방앗간으로 시작합니다. 머스킷병 먼저, 꾸준한 사격 대열.
+
+> %s starts a new base (base %s).
+ko %s: 새 기지를 짓기 시작합니다(기지 %s).
+
+> %s starts its first %s: new tech.
+ko %s: 첫 %s 건설을 시작합니다. 새 기술.
+
+> %s starts its first %s, to make %s.
+ko %s: 첫 %s 건설을 시작합니다. 목적: %s 생산.
+
+> %s's scout saw a rush coming: it switches to defence, army and walls first, then a counter-attack.
+ko %s의 정찰이 러시를 보았습니다: 방어로 전환해 군대와 벽을 먼저 갖추고, 그다음 반격합니다.
+
+> %s's scout saw a greedy enemy: it plans one big attack at %s with %s supply.
+ko %s의 정찰이 욕심 많은 적을 보았습니다: 시각 %s, 보급 %s로 한 번의 큰 공격을 계획합니다.
+
+> %s's scout saw %s: it keeps to its %s plan.
+ko %s의 정찰 결과: %s. %s 계획을 유지합니다.
+
+> %s could not see the enemy: it plays safe, army and walls before greed, and will look again.
+ko %s: 적을 보지 못했습니다. 안전하게 운영해 욕심보다 군대와 벽을 먼저 갖추고, 다시 살펴볼 것입니다.
+
+> %s spots an enemy %s: a sign of a %s rush.
+ko %s: 적의 %s 발견. %s 러시의 징후입니다.
+
+> %s spots an enemy %s: a normal opening, no rush yet.
+ko %s: 적의 %s 발견. 평범한 초반이며 아직 러시는 없습니다.
+
+> %s sends a %s to scout.
+ko %s: 정찰을 보냅니다(%s).
+
+> %s's scout plays safe and will look again.
+ko %s의 정찰이 안전하게 물러나 다시 살펴볼 것입니다.
+
+> %s posts a %s at the foot of the enemy's ramp to keep watch.
+ko %s: 적 경사로 아래에 감시를 세웁니다(%s).
+
+> %s's rush rides out: %s Horsemen together.
+ko %s의 러시가 출격합니다: 기병 %s기가 함께.
+
+> %s's rush has failed (%s): it builds up and will attack only with a proper force.
+ko %s의 러시가 실패했습니다(%s): 힘을 모아 제대로 된 병력으로만 공격할 것입니다.
+
+> %s's rush worked: the riders regroup to finish the job together.
+ko %s의 러시가 통했습니다: 기병들이 다시 모여 함께 마무리합니다.
+
+> %s's rush worked: only %s enemy workers are left.
+ko %s의 러시가 통했습니다: 적 일꾼이 %s명만 남았습니다.
+
+> %s's %s failed: it falls back on economy and tech, and will return in force.
+ko %s의 %s 실패: 경제와 기술로 물러났다가 대군으로 돌아올 것입니다.
+
+> %s held the enemy (its army %s against %s): it counter-attacks now with everything, %s supply.
+ko %s: 적을 막아냈습니다(군대 %s 대 %s). 이제 보급 %s 전부로 반격합니다.
+
+> %s held the enemy (its army %s against %s): it expands now while its army covers the new base.
+ko %s: 적을 막아냈습니다(군대 %s 대 %s). 군대가 새 기지를 지키는 동안 확장합니다.
+
+> %s held the enemy (its army %s against %s): back to economy and tech; the next attack waits for %s supply.
+ko %s: 적을 막아냈습니다(군대 %s 대 %s). 경제와 기술로 돌아갑니다. 다음 공격은 보급 %s까지 기다립니다.
+
+> %s sends out its first attack: %s supply, %s of them Horsemen.
+ko %s: 첫 공격을 보냅니다. 보급 %s, 그중 기병 %s.
+
+> %s attacks again: wave %s goes out with %s supply; the next one waits for %s.
+ko %s: 다시 공격합니다. 공격대 %s(이)가 보급 %s로 출격하고, 다음 공격대는 %s까지 기다립니다.
+
+> %s is at the supply cap or far ahead (%s supply): it attacks again.
+ko %s: 보급 한도에 이르렀거나 크게 앞서 있습니다(보급 %s). 다시 공격합니다.
+
+> %s pulls its army back: it lost %s for only %s, a bad trade.
+ko %s: 군대를 물립니다. %s(을)를 잃고 %s밖에 못 얻은 나쁜 교환이었습니다.
+
+> %s breaks through at the enemy's %s.
+ko %s: 적의 %s에서 돌파합니다.
+
+> %s pulls back from the enemy's %s: the fire there is too strong.
+ko %s: 적의 %s에서 물러납니다. 그곳의 화력이 너무 강합니다.
+
+> %s drops %s Musketeers from a balloon behind the enemy lines!
+ko %s: 기구에서 머스킷병 %s명을 적진 뒤에 내려보냅니다!
+
+> %s sends its Great Winder along with the army, to mend it in the field.
+ko %s: 거대 태엽기를 군대와 함께 보내 전장에서 수리하게 합니다.
+
+> %s sends %s soldiers home to refit.
+ko %s: 병사 %s명을 정비하러 본진으로 보냅니다.
+
+> %s's raiders are through the wall and after the workers.
+ko %s의 습격대가 벽을 넘어 일꾼을 노립니다.
+
+> %s's raiders break the %s in their way.
+ko %s의 습격대가 길을 막는 %s(을)를 부숩니다.
+
+> %s's raiders find the workers walled off and look elsewhere.
+ko %s의 습격대가 일꾼이 벽으로 막혀 있음을 보고 다른 곳을 찾습니다.
+
+> %s's %s goes after the enemy workers.
+ko %s의 %s(이)가 적 일꾼을 쫓습니다.
+
+> %s's %s comes home.
+ko %s의 %s(이)가 귀환합니다.
+
+> %s's %s keeps away from a %s.
+ko %s의 %s(이)가 %s(을)를 피합니다.
+
+> %s holds the top of its ramp: against the force below (%s) its army (%s) goes down only at %s.
+ko %s: 경사로 위를 지킵니다. 아래의 병력(%s)에 맞서 군대(%s)는 %s일 때만 내려갑니다.
+
+> %s holds the gate of its walled natural: against the force outside (%s) its army (%s) goes out only at %s.
+ko %s: 벽으로 두른 앞마당의 목책문을 지킵니다. 바깥 병력(%s)에 맞서 군대(%s)는 %s일 때만 나갑니다.
+
+> %s holds the top of its ramp: the force below (%s) is more than its army (%s) can beat.
+ko %s: 경사로 위를 지킵니다. 아래의 병력(%s)은 군대(%s)로 이길 수 없습니다.
+
+> %s holds the gate of its walled natural: the force outside (%s) is too strong to go out and meet with its army (%s).
+ko %s: 벽으로 두른 앞마당의 목책문을 지킵니다. 바깥 병력(%s)이 너무 강해 군대(%s)로 나가 맞설 수 없습니다.
+
+> %s posts its army down at its natural's gate: room for %s Musketeers behind the palisade and %s guns behind them.
+ko %s: 군대를 앞마당 목책문 아래에 배치합니다. 목책 뒤에 머스킷병 %s명, 그 뒤에 포 %s문의 자리.
+
+> %s moves its army along the palisade to where it is attacked (a line of %s behind the wall).
+ko %s: 군대를 목책을 따라 공격받는 곳으로 옮깁니다(벽 뒤에 %s의 대열).
+
+> %s moves its musket line to the cliff edge above its %s.
+ko %s: 머스킷 대열을 %s 위의 절벽 끝으로 옮깁니다.
+
+> %s looks for another spot for its %s: the first one stayed blocked.
+ko %s: %s의 다른 자리를 찾습니다. 첫 자리가 계속 막혀 있었습니다.
+
+> %s goes down its ramp with its army.
+ko %s: 군대를 이끌고 경사로를 내려갑니다.
+
+> %s holds behind its wall: the enemy wave (%s) is bigger than its army (%s).
+ko %s: 벽 뒤에서 버팁니다. 적 공격대(%s)가 아군(%s)보다 큽니다.
+
+> %s keeps its army home: the enemy's army (%s) is bigger than its own (%s).
+ko %s: 군대를 본진에 둡니다. 적 군대(%s)가 아군(%s)보다 큽니다.
+
+> %s posts %s Clock Soldiers at the top of its ramp against the riders.
+ko %s: 기병에 맞서 경사로 위에 태엽병 %s기를 배치합니다.
+
+> %s gathers its Winders to fight the riders together.
+ko %s: 태엽공을 모아 함께 기병과 싸웁니다.
+
+> %s sends its Clock Soldiers as one group to guard its Winders.
+ko %s: 태엽병을 한 무리로 보내 태엽공을 지킵니다.
+
+> %s thinks the game is lost.
+ko %s: 게임이 졌다고 판단합니다.
+
+> %s resigns: good game.
+ko %s: 항복합니다. 좋은 경기였습니다.
+
+> %s walls its ramp in a hurry, %s pieces: it fears a rush.
+ko %s: 경사로를 서둘러 막습니다(%s조각). 러시를 두려워합니다.
+
+> %s walls off its ramp: %s pieces.
+ko %s: 경사로를 벽으로 막습니다. %s조각.
+
+> %s's ramp wall is up.
+ko %s의 경사로 벽이 완성되었습니다.
+
+> %s plans a walled expansion.
+ko %s: 벽을 두른 확장 기지를 계획합니다.
+
+> %s walls in its new hall: %s pieces.
+ko %s: 새 본진 건물을 벽으로 두릅니다. %s조각.
+
+> %s expands while its base is still rich: more %s, %s tiles out.
+ko %s: 기지가 아직 넉넉할 때 확장합니다. %s 추가, %s타일 거리.
+
+> %s's riders are chased off the grubs there: they pull back and come again at another Rootmaw.
+ko %s의 기병이 그곳 유충에게서 쫓겨났습니다: 물러났다가 다른 뿌리아귀로 다시 옵니다.
+
+> %s's rush is over: it hands over to its Economy plan, labourers to two halls and a walled natural.
+ko %s의 러시가 끝났습니다: 경제 계획으로 넘어가 일꾼을 두 본진 건물과 벽을 두른 앞마당에 둡니다.
+
+> %s's rush is over: it hands over to its Siege push, guns first, then a push on the Brood's rooted ground.
+ko %s의 러시가 끝났습니다: 공성 진격으로 넘어가 포를 먼저 갖추고, 브루드가 뿌리내린 땅으로 진격합니다.
+
+> %s puts its musket line before more buildings (%s of Musketeers and guns against the %s it wants by now).
+ko %s: 건물보다 머스킷 대열을 먼저 갖춥니다(머스킷병과 포 %s, 지금쯤 원하는 양은 %s).
+
+> %s goes out at once with %s of army: the Brood's wave just died at its line.
+ko %s: 군대 %s(으)로 즉시 출격합니다. 브루드 공격대가 방금 대열 앞에서 전멸했습니다.
+
+> %s goes out at once with %s of army: its army is far bigger than the Brood army it saw lately.
+ko %s: 군대 %s(으)로 즉시 출격합니다. 최근 본 브루드 군대보다 훨씬 큽니다.
+
+> %s turns from its natural's gate to the enemy inside its wall (%s against %s).
+ko %s: 앞마당 목책문에서 벽 안의 적에게로 돌아섭니다(%s 대 %s).
+
+> %s lost a base: it keeps off that ground until it is clear of enemies.
+ko %s: 기지를 잃었습니다. 적이 사라질 때까지 그 땅을 피합니다.
+
+> %s expands to fresh %s: its best base has only %s%% left, so it goes %s tiles out.
+ko %s: 새 %s(으)로 확장합니다. 가장 좋은 기지가 %s%%만 남아 %s타일 밖으로 나갑니다.
+
+> %s's economy is full on %s bases: it needs a new one to grow.
+ko %s의 경제가 기지 %s곳에서 꽉 찼습니다: 성장하려면 새 기지가 필요합니다.
+
+> %s puts its expansion off: it must answer the swarm first.
+ko %s: 확장을 미룹니다. 먼저 떼거리에 대응해야 합니다.
+
+> %s puts its next base off until its army can hold it.
+ko %s: 군대가 지킬 수 있을 때까지 다음 기지를 미룹니다.
+
+> %s stops at %s workers: the army comes first.
+ko %s: 일꾼 %s명에서 멈춥니다. 군대가 먼저입니다.
+
+> %s pulls down a spent %s.
+ko %s: 고갈된 %s(을)를 철거합니다.
+
+> %s researches Shield Wall: it has met %s enemy shooters.
+ko %s: 방패벽을 연구합니다. 적 사격 유닛 %s기를 만났습니다.
+
+> %s researches High Leap for its %s Springers, to jump the enemy's cliffs and walls.
+ko %s: 스프링병 %s기를 위해 높이뛰기를 연구합니다. 적의 절벽과 벽을 뛰어넘기 위해서입니다.
+
+> %s sees a swarm of %s light fighters: it answers with a Heavy Works, Pendulums and another turret.
+ko %s: 경장갑 전투 유닛 %s기의 떼거리를 봅니다. 중공방, 진자, 포탑 하나 더로 대응합니다.
+
+> %s lays down a Heavy Works, for Pendulums and Spring Ballistas.
+ko %s: 진자와 스프링 노포를 위해 중공방을 짓습니다.
+
+> %s builds a Mainspring by its Light Works, so it can make Springers.
+ko %s: 스프링병을 만들 수 있도록 경공방 옆에 주태엽을 짓습니다.
+
+> %s builds a Mainspring by a fresh Clocktower: its old springs are worn out.
+ko %s: 새 시계탑 옆에 주태엽을 짓습니다. 옛 태엽은 다 닳았습니다.
+
+> %s sends %s Winders to crew its Spring Ballista.
+ko %s: 태엽공 %s기를 보내 스프링 노포를 운용하게 합니다.
+
+> %s's %s shells %s bodies so the Brood cannot feed on them.
+ko %s의 %s(이)가 시체 %s구를 포격해 브루드가 먹지 못하게 합니다.
+
+> %s sounds the alarm: an enemy army of %s is on the move. Warriors gather, grubs pull back.
+ko %s: 경보를 울립니다. 적 군대 %s(이)가 움직입니다. 전사들은 모이고, 유충은 물러납니다.
+
+> %s gets a Mound Turtle up to root in front of its natural.
+ko %s: 둔덕거북을 앞마당 앞에 뿌리내리게 보냅니다.
+
+> %s sees signs of a rush: it keeps its army home and lays warriors.
+ko %s: 러시의 징후를 봅니다. 군대를 본진에 두고 전사를 산란합니다.
+
+> %s attacks with %s supply.
+ko %s: 보급 %s(으)로 공격합니다.
+
+> %s pulls its wave back: only %s of %s is left.
+ko %s: 공격대를 물립니다. %s / %s만 남았습니다.
+
+> %s's wave moves on to the next target.
+ko %s의 공격대가 다음 목표로 이동합니다.
+
+> %s calls its wave home: the Mother is under attack.
+ko %s: 공격대를 불러들입니다. 둥지어미가 공격받고 있습니다.
+
+> %s's rush failed: it builds up and will return in force.
+ko %s의 러시가 실패했습니다: 힘을 모아 대군으로 돌아올 것입니다.
+
+> %s defends its Mother with %s against %s.
+ko %s: %s(으)로 %s에 맞서 둥지어미를 지킵니다.
+
+> %s defends its home with %s against %s.
+ko %s: %s(으)로 %s에 맞서 본진을 지킵니다.
+
+> %s pulls its defenders back to the Mother.
+ko %s: 수비군을 둥지어미에게로 물립니다.
+
+> %s turns its wave to meet an enemy army of %s heading for its Mother.
+ko %s: 공격대를 돌려 둥지어미로 향하는 적 군대 %s에 맞섭니다.
+
+> %s's wave goes for the enemy Mother with %s creatures.
+ko %s의 공격대가 생물 %s마리로 적 둥지어미를 노립니다.
+
+> %s's wave closes up before it meets an enemy army of %s.
+ko %s의 공격대가 적 군대 %s(와)과 마주치기 전에 대열을 좁힙니다.
+
+> %s grows its Mother to stage %s.
+ko %s: 둥지어미를 %s단계로 성장시킵니다.
+
+> %s researches %s.
+ko %s: %s 연구.
+
+> %s takes new ground: a Mound Turtle roots %s tiles out.
+ko %s: 새 땅을 차지합니다. 둔덕거북이 %s타일 밖에 뿌리내립니다.
+
+> %s sends a grub to grow a %s.
+ko %s: 유충을 보내 %s(으)로 자라게 합니다.
+
+> %s roots a Mound Turtle in front of its natural.
+ko %s: 앞마당 앞에 둔덕거북을 뿌리내립니다.
+
+> %s's grubs gang up on a %s.
+ko %s의 유충들이 %s(을)를 함께 공격합니다.
+
+> SPECTATOR PANELS\nWatching computers or a replay, a column down the right has three panels, each opened and closed by its title and each with its own player list (All players or one player), apart from VIEW and from each other: PRODUCTION (what each player is making, with progress bars), ARMY & STRUCTURES (each player's army value, supply, resources, its units with counts, army and workers apart, and its buildings, the ones going up dimmer with a bar) and AI STORY (each computer's plan at the start and its decisions with their reasons, newest first: attacks, expansions, defence, tech, walls, raids; big decisions bright, details dim; the mouse wheel or a tap pages back). The narrator reads the big decisions out loud with your system's voice; the speaker on the AI STORY panel or the N key mutes it, and Settings > SOUND has its volume and speed. Without a voice for your language the story is text only. None of this exists in a match you play.
+ko 관전 패널\n컴퓨터들의 경기나 리플레이를 볼 때 오른쪽 세로 열에 패널 세 개가 있습니다. 각각 제목을 눌러 열고 닫으며, 시점(VIEW)과도 서로와도 별개로 자기 플레이어 목록(모든 플레이어 또는 한 명)을 가집니다: 생산(각 플레이어가 만드는 것과 진행 막대), 군대와 건물(각 플레이어의 군대 가치, 보급, 자원, 유닛 수(군대와 일꾼 따로), 건물; 짓는 중인 건물은 흐리게 막대와 함께), 컴퓨터 이야기(각 컴퓨터의 시작 계획과 결정 및 그 이유, 최신순: 공격, 확장, 방어, 기술, 벽, 습격; 큰 결정은 밝게, 세부는 흐리게; 마우스 휠이나 누르기로 이전 페이지). 해설자가 시스템 음성으로 큰 결정을 소리 내어 읽습니다. 컴퓨터 이야기 패널의 스피커나 N 키로 끄며, 설정 > 소리에서 음량과 속도를 정합니다. 사용하는 언어의 음성이 없으면 이야기는 글로만 표시됩니다. 직접 플레이하는 경기에는 이 패널들이 없습니다.
+
+> %s's wave was strung out on the march: its %s men close up before they go on.
+ko %s의 공격대가 행군 중 길게 늘어졌습니다: 병력 %s(이)가 대열을 좁힌 뒤 나아갑니다.
+
+> %s's wave forms up before the enemy army ahead (%s): %s men close up before they fight.
+ko %s의 공격대가 앞의 적 군대(%s) 앞에서 대형을 갖춥니다: 병력 %s(이)가 싸우기 전에 대열을 좁힙니다.
+
+> %s trains Musketeers first (%s): enemy soldiers (%s) are at its labourers and too few of its own meet them.
+ko %s: 머스킷병을 먼저 훈련합니다(%s). 적 병사(%s)가 일꾼을 공격하는데 맞설 아군이 너무 적습니다.
+
+> %s brings its guns up to shell the enemy's Town Hall over its wall.
+ko %s: 포를 끌어올려 벽 너머 적 시청을 포격합니다.
+
+> %s holds its musket line out of reach and shells the enemy's Town Hall with %s guns.
+ko %s: 머스킷 대열을 사거리 밖에 두고 포 %s문으로 적 시청을 포격합니다.

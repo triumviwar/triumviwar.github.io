@@ -1,0 +1,22 @@
+# Korean for tools/i18n/50_crown_ai.txt (see docs/more_languages.md)
+
+> %s follows its own %s build order: %s steps, then its milestones.
+ko %s: 자체 %s 빌드 순서를 따릅니다. %s단계 후 이정표로.
+
+> %s's build order: %s.
+ko %s의 빌드 순서: %s.
+
+> %s's opening is over: its milestones and its doctrine take over.
+ko %s의 초반이 끝났습니다: 이정표와 교리가 이어받습니다.
+
+> %s puts up its next milestone: %s.
+ko %s: 다음 이정표를 세웁니다. %s.
+
+> %s holds its wave back: the enemy army it knows is bigger.
+ko %s: 공격대를 붙잡아 둡니다. 알고 있는 적 군대가 더 큽니다.
+
+> %s holds its timing attack: its army (%s) is not clearly bigger than the %s it reckons the enemy has.
+ko %s: 타이밍 공격을 보류합니다. 아군(%s)이 적이 가졌다고 추정하는 %s보다 확실히 크지 않습니다.
+
+> %s keeps training labourers (%s for %s halls) though its army is far behind the enemy's: more soldiers alone cannot catch up.
+ko %s: 군대가 적보다 크게 뒤처졌지만 일꾼을 계속 훈련합니다(일꾼 %s, 본진 건물 %s개). 병사만 늘려서는 따라잡을 수 없습니다.

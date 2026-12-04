@@ -1,0 +1,31 @@
+# Korean for tools/i18n/36_gear_pick.txt (see docs/more_languages.md)
+
+> BIG GEAR: +%d cogs, +%d s to build, a wider ring.
+ko 큰 톱니바퀴: 톱니 +%d, 건설 시간 +%d초, 더 넓은 톱니바퀴.
+
+> SMALL GEAR: its own price, a smaller ring.
+ko 작은 톱니바퀴: 기본 가격, 더 작은 톱니바퀴.
+
+> Big gear (press for small)
+ko 큰 톱니바퀴 (누르면 작은 것)
+
+> Small gear (press for big)
+ko 작은 톱니바퀴 (누르면 큰 것)
+
+> Pick the ring it is built on, now and only now: it can't be changed later.
+ko 건물을 올릴 톱니바퀴를 지금 고르세요. 지금만 고를 수 있으며 나중에는 바꿀 수 없습니다.
+
+> Big gear: a wider ring that reaches farther.
+ko 큰 톱니바퀴: 더 멀리 닿는 넓은 톱니바퀴입니다.
+
+> The big ring costs %d cogs more, takes %d s longer to build and needs more room: it may not cut into another ring.
+ko 큰 톱니바퀴는 톱니가 %d 더 들고, 건설에 %d초 더 걸리며, 자리도 더 필요합니다: 다른 톱니바퀴를 침범할 수 없습니다.
+
+> Small: %d cogs, %d s  ·  Big: %d cogs, %d s
+ko 작은 것: 톱니 %d, %d초  ·  큰 것: 톱니 %d, %d초
+
+> Placed on a SMALL or a BIG gear (G while placing; fixed once placed): the big one costs %d cogs more and takes %d s longer.
+ko 작은 톱니바퀴나 큰 톱니바퀴 위에 놓입니다 (배치 중 G, 놓은 뒤에는 고정): 큰 것은 톱니가 %d 더 들고 %d초 더 걸립니다.
+
+> THE GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh with your field. You pick its ring when you place it, and only then: SMALL GEAR or BIG GEAR (the G key, or the button on the card while placing; each kind remembers your last pick). A big ring costs 25 cogs more, takes 4 s longer to build and needs more room: it may not cut into another ring. It changes the building: a Cog Press takes up to 8 Winders for 10 cogs a second (small: 5 for 7.2), a Mainspring 6 Winders and stores 400 Tension (small: 3 and 200), a Ratchet Turret fires slow heavy screws, better against armour, and the Light Works, the Escapement and the Clock Aviary work slower (small: faster). The Heavy Works, where the Pendulums and the Spring Ballistas are assembled, always sits on a BIG ring (the heavy torque). Anything that costs Tension is made only where a Mainspring's ring meshes; those buildings stand on a brass floor plate, and a small spring mark over it shows that a Mainspring feeds it Tension (hover the mark to read it). Each Ratchet Turret claims a circle of ground 4 tiles round it: two turrets' circles may not overlap. The ` key, or GEAR VIEW on a Clockwork building's card, shows the whole network.
+ko 톱니바퀴 지대: 모든 태엽 건물은 지면 톱니바퀴 위에 서며, 그 톱니바퀴는 지대와 맞물려야 합니다. 톱니바퀴는 배치할 때, 그때만 고릅니다: 작은 톱니바퀴 또는 큰 톱니바퀴 (배치 중 G 키 또는 명령 카드의 버튼. 건물 종류마다 마지막 선택을 기억합니다). 큰 톱니바퀴는 톱니가 25 더 들고, 건설에 4초 더 걸리며, 자리도 더 필요합니다: 다른 톱니바퀴를 침범할 수 없습니다. 건물도 달라집니다: 톱니 압착기는 태엽공을 8명까지 받아 초당 톱니 10을 내고 (작은 것: 5명, 7.2), 주태엽은 태엽공 6명을 받고 장력 400을 저장하며 (작은 것: 3명, 200), 래칫 포탑은 느리고 묵직한 나사를 쏘아 갑옷에 더 강하고, 경공방, 탈진기, 태엽 새장은 더 느리게 일합니다 (작은 것: 더 빠름). 진자와 스프링 노포를 조립하는 중공방은 언제나 큰 톱니바퀴 위에 섭니다 (무거운 회전력). 장력이 드는 것은 주태엽의 톱니바퀴가 맞물리는 곳에서만 만들어집니다. 그런 건물은 황동 바닥판 위에 서며, 그 위의 작은 태엽 표시는 주태엽이 장력을 공급한다는 뜻입니다 (표시에 마우스를 올리면 설명이 나옵니다). 래칫 포탑은 각각 주변 4칸의 원을 차지합니다: 두 포탑의 원은 겹칠 수 없습니다. ` 키 또는 태엽 건물 명령 카드의 톱니 보기로 전체 연결망을 볼 수 있습니다.

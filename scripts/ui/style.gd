@@ -96,6 +96,20 @@ static func _apply_cjk(f: Font, bold: bool) -> void:
 	fb.append_array(_cjk_chain(bold))
 	if fb != f.fallbacks:
 		f.fallbacks = fb
+	_with_kr(f, bold)
+
+
+## Korean Hangul (lang-ko): Noto Sans CJK KR cut down to the Hangul the Korean texts use
+## (assets/fonts/CJKFallbackKR-*.otf, made by tools/make_cjk_font.py), behind the SC fallback (which has no Hangul).
+static func _with_kr(f: Font, bold: bool) -> void:
+	var path := "res://assets/fonts/CJKFallbackKR-%s.otf" % ("Bold" if bold else "Regular")
+	if f == null or not ResourceLoader.exists(path):
+		return
+	var kr: Font = load(path)
+	if kr != null and not f.fallbacks.has(kr):
+		var fb := f.fallbacks.duplicate()
+		fb.append(kr)
+		f.fallbacks = fb
 
 
 ## The language whose own CJK glyph forms come first ("" or a language without a local-forms file: Chinese forms).

@@ -1,0 +1,40 @@
+# Korean for tools/i18n/34_brood_controls.txt (see docs/more_languages.md)
+
+> Where what comes out goes: the Mother's warriors (also those hatching in a Sire's nest: her rally comes first), an egg's own hatchling. A right-click does the same; it never uproots. The Mother's right-clicks take turns: the first sets her grubs' rally (WORKERS), the next her warriors' (RALLY), and so on; the button the next right-click sets is shown pressed.
+ko 나온 것이 갈 곳: 어미의 전사(아비의 둥지에서 부화하는 전사도 포함, 어미의 집결지가 우선), 알에서 나온 새끼. 우클릭도 같으며, 뿌리를 뽑지 않습니다. 어미의 우클릭은 번갈아 적용됩니다. 첫 번째는 유충의 집결지(일꾼), 다음은 전사의 집결지(집결지) 순입니다. 다음 우클릭이 정할 버튼이 눌린 상태로 표시됩니다.
+
+> Workers rally
+ko 일꾼 집결지
+
+> Where her new grubs go (drawn gold): on a Rootmaw or a food pile they start gathering there. Her right-clicks take turns: the first sets this one, the next her warriors' rally (green), and so on; the button the next right-click sets is shown pressed. Without it, a new grub finds work by itself.
+ko 새 유충이 갈 곳(금색 표시): 뿌리아귀나 먹이 더미 위라면 그곳에서 채집을 시작합니다. 어미의 우클릭은 번갈아 적용됩니다. 첫 번째는 이것, 다음은 전사의 집결지(초록) 순입니다. 다음 우클릭이 정할 버튼이 눌린 상태로 표시됩니다. 정하지 않으면 새 유충이 스스로 일을 찾습니다.
+
+> Tap where her new grubs go to work.
+ko 새 유충이 일하러 갈 곳을 누르세요.
+
+> Ground
+ko 지상
+
+> Automatic harvest on: an idle grub goes by itself to any body your side can see, harvests it, then goes back to work.
+ko 자동 수확 켬: 쉬고 있는 유충이 아군 시야의 시체로 스스로 가서 수확한 뒤 일터로 돌아갑니다.
+
+> Automatic harvest off.
+ko 자동 수확 끔.
+
+> A click (or its key) matures ONE of them; Ctrl+click (Ctrl+its key), a right-click or a long press matures ALL that can.
+ko 클릭(또는 해당 키)은 하나만 성숙시킵니다. Ctrl+클릭(Ctrl+해당 키), 우클릭 또는 길게 누르면 가능한 모두를 성숙시킵니다.
+
+> %d food in the ground
+ko 땅속 먹이 %d
+
+> The research queue is full.
+ko 연구 대기열이 가득 찼습니다.
+
+> Not enough energy: MIASMA needs %d (it fills over time, faster on swamp).
+ko 기력 부족: 독기에는 %d 필요합니다(시간이 지나면 차며, 늪 위에서 더 빨리 찹니다).
+
+> Not enough energy: MIASMA needs %d.
+ko 기력 부족: 독기에는 %d 필요합니다.
+
+> 60 energy: a green cloud on a spot for 8 s. The Brood inside heal up to 30% of their health (7 a second; clouds don't stack).
+ko 기력 60: 한 지점에 8초 동안 초록 구름을 만듭니다. 안에 있는 브루드는 체력의 30%까지 회복합니다(초당 7, 구름은 중첩되지 않습니다).

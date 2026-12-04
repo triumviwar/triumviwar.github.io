@@ -1,0 +1,520 @@
+# Korean for tools/i18n/campaign/d01_minas.txt (see docs/more_languages.md)
+
+> ON THE TWO HILLS
+ko 두 언덕 위
+
+> IN THE LOW QUARTERS
+ko 아래 구역
+
+> THE PILAR AND THE DIGGINGS
+ko 필라르와 채굴장
+
+> THE CARMO AND THE ROSÁRIO
+ko 카르무와 호자리우
+
+> One on the Pilar's slope, one on the Carmo's.
+ko 하나는 필라르 비탈에, 하나는 카르무 비탈에.
+
+> One in the Rosário, one in the diggings north of the square.
+ko 하나는 호자리우에, 하나는 광장 북쪽 채굴장에.
+
+> One low on the Pilar, one in the diggings.
+ko 하나는 필라르 아래쪽에, 하나는 채굴장에.
+
+> One low on the Carmo, one in the Rosário.
+ko 하나는 카르무 아래쪽에, 하나는 호자리우에.
+
+> The Royal Foundry House
+ko 왕립 주조소
+
+> The Pilar
+ko 필라르
+
+> The Carmo
+ko 카르무
+
+> The Rosário
+ko 호자리우
+
+> Santa Efigênia
+ko 산타 에피제니아
+
+> TAKING THE GOLD
+ko 금 탈취 중
+
+> GOLD TAKEN!
+ko 금 탈취!
+
+> TAKING IT BACK
+ko 탈환 중
+
+> TAKEN BACK!
+ko 탈환!
+
+> THE TOWN'S TEMPER: {temper} of {temper_top}. It rises in every quarter nobody has spoken to, and for every agitator who reaches a churchyard or the square. At the top, Vila Rica rises.
+ko 마을의 민심: {temper} / {temper_top}. 아무도 말을 걸지 않은 구역마다, 그리고 교회 마당이나 광장에 닿는 선동가마다 올라갑니다. 끝까지 차면 빌라 히카가 봉기합니다.
+
+> The town's temper: {temper} of {temper_top}. At the top, Vila Rica rises.
+ko 마을의 민심: {temper} / {temper_top}. 끝까지 차면 빌라 히카가 봉기합니다.
+
+> Father Tomasz goes to the people: bring him to each quarter's churchyard (the cross before its church) and keep him there a moment. The Pilar (west hill), the Carmo (east hill), the Rosário (south-west), Santa Efigênia (the diggings, north). Calmed: {calmed} of 4.
+ko 토마시 신부가 사람들에게 갑니다: 그를 각 구역의 교회 마당(교회 앞 십자가)으로 데려가 잠시 머물게 하세요. 필라르(서쪽 언덕), 카르무(동쪽 언덕), 호자리우(남서쪽), 산타 에피제니아(북쪽 채굴장). 진정: {calmed} / 4.
+
+> Bring Father Tomasz to each churchyard a moment: {calmed} of 4.
+ko 토마시 신부를 각 교회 마당에 잠시 데려가십시오: {calmed}/4.
+
+> Find the conspiracy's two hidden armouries and close them before the signal: {closed} of 2. They look like any house until one of your men stands at its door a moment. The agitators come out of them: your horsemen can ride them down.
+ko 신호 전에 음모단의 숨겨진 무기고 두 곳을 찾아 폐쇄하십시오: {closed}/2. 아군 병사가 문 앞에 잠시 서기 전까지는 평범한 집처럼 보입니다. 선동가들이 그곳에서 나옵니다: 기병으로 추격해 쓰러뜨릴 수 있습니다.
+
+> Find and close the two hidden armouries: {closed} of 2. A man at a door a moment.
+ko 숨겨진 무기고 두 곳을 찾아 폐쇄: {closed}/2. 문 앞에 병사 한 명을 잠시 세우십시오.
+
+> The conspirators' signal is expected tonight: {clock:signal}.
+ko 음모자들의 신호는 오늘 밤으로 예상됩니다: {clock:signal}.
+
+> At the Armoury (the lower town, beside the barracks), research the MATCHLOCK and the SOCKET BAYONET before night, then turn on AUTO REFIT there so your Musketeers are fitted.
+ko 밤이 되기 전에 병기고(아랫마을, 병영 옆)에서 화승총과 소켓 총검을 연구한 뒤, 그곳의 자동 재무장을 켜서 머스킷병들이 장비를 갖추게 하십시오.
+
+> Armoury: research MATCHLOCK and SOCKET BAYONET, then AUTO REFIT.
+ko 병기고: 화승총과 소켓 총검 연구, 그다음 자동 재무장.
+
+> Father Tomasz must live. Hurt, he falls back to the barracks.
+ko 토마시 신부는 살아야 합니다. 부상을 입으면 병영으로 물러납니다.
+
+> Hold the Royal Foundry House on the square: the gold is in it.
+ko 광장의 왕립 주조소를 지키십시오: 금이 그 안에 있습니다.
+
+> The rising comes up the stairs to the square, from the Rosário (the Rua Direita), the diggings (the north stair) and the Pilar (the ridge). Hold the stairs with the bayonet: {rising_left} of the rising left.
+ko 봉기 세력이 호자리우(후아 지레이타), 채굴장(북쪽 계단), 필라르(능선)에서 광장으로 이어지는 계단을 올라옵니다. 총검으로 계단을 지키십시오: 남은 봉기 세력 {rising_left}.
+
+> Hold the square's stairs: {rising_left} of the rising left.
+ko 광장 계단 사수: 남은 봉기 세력 {rising_left}.
+
+> The miners with picks are no soldiers. Bring Father Tomasz to the Rosário's churchyard (south-west) a moment: the brotherhood's priest may call them home.
+ko 곡괭이를 든 광부들은 군인이 아닙니다. 토마시 신부를 호자리우 교회 마당(남서쪽)에 잠시 데려가십시오: 형제회의 사제라면 그들을 집으로 돌려보낼 수 있을지도 모릅니다.
+
+> The second armoury still stands: the conspiracy's papers are kept in it. Close it.
+ko 두 번째 무기고가 아직 남아 있습니다: 음모단의 문서가 그 안에 있습니다. 폐쇄하십시오.
+
+> Bring the gold to the coast: {gold_out} of {carts_n} carts arrived. The carts take the road east through the gorge. Keep soldiers by every cart: conspirators who stand round a cart with none of yours by it TAKE it.
+ko 금을 해안으로 옮기십시오: 수레 {carts_n}대 중 {gold_out}대 도착. 수레는 협곡을 지나 동쪽 길로 갑니다. 모든 수레 곁에 병사를 두십시오: 아군이 아무도 없는 수레를 음모자들이 둘러싸면 수레를 빼앗아 갑니다.
+
+> Gold to the coast: {gold_out} of {carts_n}. Soldiers by every cart.
+ko 금을 해안으로: {gold_out}/{carts_n}. 모든 수레 곁에 병사를.
+
+> The carts leave the Foundry House in {clock:carts}: put an escort with them.
+ko 수레가 {clock:carts} 뒤 주조소를 떠납니다: 호위를 붙이십시오.
+
+> Men wait on the two rock ledges over the gorge. Send soldiers up the ledges' stairs (from the road, and from the scrub south of it) and clear them before the carts pass: {ledge_left} up there.
+ko 협곡 위 두 바위 턱에 적이 매복해 있습니다. 수레가 지나가기 전에 바위 턱의 계단(길에서, 그리고 길 남쪽 덤불에서)으로 병사를 올려 보내 소탕하십시오: 위에 {ledge_left}.
+
+> Take Lieutenant Ramos ALIVE: wear him down, then a man of yours beside him.
+ko 하무스 중위를 생포하십시오: 기력을 꺾은 뒤 아군 병사를 그 곁에 세우십시오.
+
+> Raise Vila Rica: walk your agitators to the churchyards and the square. The town's temper: {temper} of {temper_top}.
+ko 빌라 히카를 봉기시키십시오: 선동가들을 교회 마당과 광장으로 보내십시오. 마을의 민심: {temper}/{temper_top}.
+
+> Or burn the Royal Foundry House at night, or take its gold on the road.
+ko 또는 밤에 왕립 주조소를 불태우거나, 길에서 그 금을 빼앗으십시오.
+
+> Minas Gerais, 2772. On the day of the gold tax the Free Assembly's cell means to seize Vila Rica's Royal Foundry House. Father Tomasz, a missionary in Brazil now, and the garrison stand in its way.
+ko 미나스제라이스, 2772년. 금 세금을 걷는 날, 자유 의회의 세포 조직이 빌라 히카의 왕립 주조소를 장악하려 합니다. 이제 브라질의 선교사가 된 토마시 신부와 수비대가 그 앞을 막아섭니다.
+
+> Captain Meneses' garrison and Father Tomasz, in the gold town of Vila Rica.
+ko 금광 마을 빌라 히카의 메네지스 대위 수비대와 토마시 신부.
+
+> The Conspiracy
+ko 음모단
+
+> The Free Assembly's cell in the mines: Lieutenant Ramos, his militia and the miners he stirs up.
+ko 광산의 자유 의회 세포 조직: 하무스 중위, 그의 민병대, 그리고 그가 선동한 광부들.
+
+> Captain Meneses
+ko 메네지스 대위
+
+> Lieutenant Ramos
+ko 하무스 중위
+
+> A townsman
+ko 마을 주민
+
+> After Rome, Tomasz asked to be sent to Brazil. He said the fire would go there next. He was right, as he usually was, and I let him go.
+ko 로마 이후 토마시는 브라질로 보내 달라고 청했소. 다음 불길은 그곳으로 번질 거라 했지. 늘 그렇듯 그가 옳았고, 나는 그를 보냈소.
+
+> The gold of the mines paid for my armies. In Vila Rica, the men who dug it had been told that it paid only for my chains.
+ko 광산의 금은 내 군대의 값을 치렀소. 빌라 히카에서 그 금을 캔 자들은, 그것이 오직 자신들을 묶을 사슬의 값일 뿐이라는 말을 들었지.
+
+> I was thirty, and I thought I had learnt everything in Lyon. Minas taught me the rest.
+ko 저는 서른이었고, 리옹에서 모든 것을 배웠다고 생각했습니다. 나머지는 미나스가 가르쳐 주었지요.
+
+> Vila Rica sits on two hills and a ridge, with a church on every height and gold in every stream. The day I came, the derrama was to be read on the square.
+ko 빌라 히카는 두 언덕과 한 능선 위에 있습니다. 높은 곳마다 교회가 있고, 개울마다 금이 있지요. 제가 도착한 날, 광장에서 데하마가 낭독될 예정이었습니다.
+
+> The derrama: the gold the town still owed the Crown, collected house by house in one day. I heard it cursed in three languages before I had found my lodging.
+ko 데하마란 마을이 아직 왕관에 빚진 금을 하루 만에 집집마다 걷어 가는 것입니다. 숙소를 찾기도 전에 세 가지 말로 그것을 저주하는 소리를 들었습니다.
+
+> I had seen what Virginia's families became when someone stood by them. I meant to stand by these.
+ko 누군가 곁을 지켜 줄 때 버지니아의 가족들이 어떻게 되었는지 저는 보았습니다. 이 사람들의 곁도 지킬 작정이었습니다.
+
+> I never stopped praying for the road we left them on, in Virginia. I did not mean to leave anyone on a road again.
+ko 버지니아에서 그들을 남겨 두고 떠난 그 길을 위해 저는 기도를 멈춘 적이 없습니다. 다시는 누구도 길 위에 남겨 두지 않으려 했습니다.
+
+> I carried a letter from Lyon in my breviary. Lyon had risen behind us. The Assembly's ink had crossed the sea before I did.
+ko 제 성무일도서 안에는 리옹에서 온 편지가 있었습니다. 우리가 떠난 뒤 리옹이 봉기했지요. 의회의 잉크는 저보다 먼저 바다를 건넜습니다.
+
+> On the square the Crown's officer reads the decree of the derrama from the steps of the Foundry House. The crowd listens in silence.
+ko 광장에서 왕관의 관리가 주조소 계단 위에서 데하마 칙령을 낭독합니다. 군중은 말없이 듣고 있습니다.
+
+> Father, I have fourteen muskets and four horses for a town of thirty thousand. If they rise, I hold the Foundry House and nothing else.
+ko 신부님, 삼만 명 마을에 제가 가진 건 머스킷 열네 자루와 말 네 필뿐입니다. 저들이 봉기하면 주조소 말고는 아무것도 지킬 수 없습니다.
+
+> Then let us keep them from rising, Captain. I will go round the churches. Every quarter has its own, and every church its brotherhood.
+ko 그렇다면 봉기하지 않게 막읍시다, 대위님. 제가 교회들을 돌겠습니다. 구역마다 교회가 있고, 교회마다 형제회가 있으니까요.
+
+> And the Assembly's men are somewhere in those houses, with powder. My men will knock on doors. Stand a man at a door and we will know what is behind it.
+ko 그리고 의회 놈들이 화약을 들고 저 집들 어딘가에 있습니다. 제 부하들이 문을 두드리겠습니다. 문 앞에 한 명만 세우면 안에 뭐가 있는지 알 수 있지요.
+
+> Their runners carry the pamphlets from house to house. Ride them down before they reach the churchyards: every one that gets there makes the town angrier.
+ko 놈들의 전령이 집집마다 전단을 돌립니다. 교회 마당에 닿기 전에 추격해 쓰러뜨리십시오: 한 놈이 닿을 때마다 마을이 더 분노합니다.
+
+> One more thing, Father. The Crown sent us an Armoury this year, and it has not been used. If there is fighting on those stairs tonight, I want better locks and bayonets that can stay fixed.
+ko 한 가지 더 있습니다, 신부님. 올해 왕관에서 병기고를 보내 주었는데 아직 쓰지 않았습니다. 오늘 밤 저 계단에서 싸움이 벌어진다면, 더 나은 격발 장치와 꽂은 채로 쓸 수 있는 총검이 필요합니다.
+
+> Matchlocks and socket bayonets. Now the men must go to the Armoury to be fitted: turn on AUTO REFIT and send them by.
+ko 화승총과 소켓 총검입니다. 이제 병사들이 병기고에 가서 장비를 받아야 합니다: 자동 재무장을 켜고 그쪽으로 보내십시오.
+
+> The pamphlets were printed on the Lyon type. The last of it, the printer swore. The ink was still wet.
+ko 전단은 리옹의 활자로 찍혀 있었습니다. 인쇄공은 그게 마지막이라고 맹세했지요. 잉크가 아직 마르지도 않았습니다.
+
+> The pamphlets were printed on the Lyon type. Lyon still prints.
+ko 전단은 리옹의 활자로 찍혀 있었습니다. 리옹은 아직도 찍어 내고 있었습니다.
+
+> ROME BURNED AND THE CHURCH DID NOT FALL, said the pamphlet. THE NEXT FIRE WILL BE OURS. Half the town had read it.
+ko 전단에는 "로마는 불탔으나 교회는 무너지지 않았다. 다음 불길은 우리의 것이다."라고 적혀 있었습니다. 마을 사람 절반이 그것을 읽었지요.
+
+> Varenne's face was on every pamphlet, drawn as a saint. I had asked for his life in Paris. They had made his death into a banner.
+ko 전단마다 바렌의 얼굴이 성인처럼 그려져 있었습니다. 저는 파리에서 그의 목숨을 청했었지요. 그들은 그의 죽음을 깃발로 삼았습니다.
+
+> The printer's mark from Lyon was on the pamphlets, and Captain Meneses' men knew it. One house printed nothing but it had the same ink on its step.
+ko 전단에는 리옹 인쇄소의 표식이 있었고, 메네지스 대위의 부하들은 그것을 알아보았습니다. 아무것도 인쇄하지 않는 어느 집 문턱에 같은 잉크가 묻어 있었지요.
+
+> The Pilar's people are shopkeepers and clerks. I told them that a tax can be argued, and a rising cannot be taken back. They went home to argue.
+ko 필라르 사람들은 상인과 서기들입니다. 세금은 따질 수 있지만 봉기는 되돌릴 수 없다고 말했지요. 그들은 따지러 집으로 돌아갔습니다.
+
+> At the Carmo the masters of the mines asked me whose side the Church was on. I said: on the side of the souls in this square, all of them.
+ko 카르무에서 광산 주인들이 교회는 누구 편이냐고 물었습니다. 저는 답했지요. 이 광장에 있는 모든 영혼의 편이라고.
+
+> The Rosário is the miners' own church, built with their own gold dust. They knew the tax better than any officer. I listened before I spoke.
+ko 호자리우는 광부들이 자기 사금으로 지은 그들만의 교회입니다. 그들은 어느 관리보다도 세금을 잘 알았지요. 저는 말하기 전에 먼저 들었습니다.
+
+> In the diggings they had pamphlets under every stone. I read one aloud to them, slowly, and asked who would pay for it when the soldiers came. Nobody answered.
+ko 채굴장에는 돌마다 그 밑에 전단이 있었습니다. 저는 한 장을 천천히 소리 내어 읽고, 군인들이 오면 그 대가는 누가 치르겠느냐고 물었습니다. 아무도 대답하지 않았습니다.
+
+> The quarter is calm. Its temper falls.
+ko 구역이 진정되었습니다. 민심이 가라앉습니다.
+
+> Four churches, four sermons, and by the last one my voice was a croak. The town was quiet. The Captain said that was what worried him.
+ko 교회 네 곳, 강론 네 번. 마지막에는 목소리가 갈라졌습니다. 마을은 조용했지요. 대위는 바로 그게 걱정이라고 했습니다.
+
+> A woman of the Rosário came to me after the rosary. Strangers carry powder into a house with its shutters always closed. I sent word to the Captain.
+ko 묵주기도가 끝난 뒤 호자리우의 한 여인이 찾아왔습니다. 낯선 자들이 늘 덧문이 닫혀 있는 집으로 화약을 나른다고 했지요. 저는 대위에게 전갈을 보냈습니다.
+
+> There, a runner with a bundle of pamphlets! He is making for a churchyard. Ride him down.
+ko 저기, 전단 뭉치를 든 전령이다! 교회 마당으로 가고 있다. 추격해서 쓰러뜨려라.
+
+> Behind the door: barrels of powder, muskets in straw, and men who reach for them.
+ko 문 뒤에는 화약통, 짚 속의 머스킷, 그리고 그것을 집어 드는 사내들이 있습니다.
+
+> An armoury! Break it open and burn what is in it.
+ko 무기고다! 부수고 들어가서 안에 있는 걸 불태워라.
+
+> An armoury is closed. The muskets in it will not be fired tonight.
+ko 무기고 하나가 폐쇄되었습니다. 그 안의 머스킷은 오늘 밤 발사되지 않을 것입니다.
+
+> Father! The house with the shutters always closed: men go in at night and nobody comes out. I have marked it for you.
+ko 신부님! 늘 덧문이 닫힌 그 집 말입니다. 밤에 사람들이 들어가는데 나오는 사람이 없습니다. 표시해 두었습니다.
+
+> Shutters close along the Rua Direita. Men gather at the fountains and stop talking when soldiers pass.
+ko 후아 지레이타를 따라 덧문들이 닫힙니다. 샘가에 사내들이 모여 있다가 군인이 지나가면 말을 멈춥니다.
+
+> Stones fly at the tax collectors in the lower town. Vila Rica is close to rising.
+ko 아랫마을에서 세리들에게 돌이 날아듭니다. 빌라 히카가 봉기 직전입니다.
+
+> Father, one more stone and this town goes up. Get to the churches. My riders will see to the runners.
+ko 신부님, 돌 하나만 더 날아오면 이 마을은 터집니다. 교회로 가십시오. 전령들은 제 기병들이 맡겠습니다.
+
+> Vila Rica rises. The Assembly's flag goes up over the Rosário and the garrison is driven down to the barracks.
+ko 빌라 히카가 봉기합니다. 호자리우 위로 의회의 깃발이 오르고, 수비대는 병영까지 밀려납니다.
+
+> Both of their armouries closed! They know they are found. They will give the signal now, tonight. Get the men in hand.
+ko 놈들의 무기고 두 곳을 다 막았습니다! 들킨 걸 알 겁니다. 이제 오늘 밤 신호를 보낼 겁니다. 병사들을 단단히 챙기십시오.
+
+> In the second armoury we found a ledger. The muskets had been paid for in coin from the south, through the agents of a guild of clockmakers. I read the page twice to be sure of it.
+ko 두 번째 무기고에서 장부 하나를 찾았습니다. 머스킷 값은 남쪽에서 온 돈으로, 시계 장인 길드의 대리인들을 통해 치러져 있었습니다. 확인하려고 그 쪽을 두 번 읽었습니다.
+
+> Concórdia, the ledger said: the clockmakers' city on the southern highlands. Metal went one way and coin came back the other, all entered in a clerk's neat hand.
+ko 장부에는 콩코르지아라고 적혀 있었습니다. 남쪽 고원에 있는 시계 장인들의 도시였지요. 금속이 한쪽으로 가고 돈이 다른 쪽으로 돌아왔는데, 모두 서기의 단정한 글씨로 기록되어 있었습니다.
+
+> Night. A bell rings from the wrong church at the wrong hour: the signal.
+ko 밤. 엉뚱한 교회에서 엉뚱한 시각에 종이 울립니다: 신호입니다.
+
+> Vila Rica! The gold is yours, not Lisbon's, not Rome's! Up, and take the Foundry House!
+ko 빌라 히카여! 금은 리스본의 것도, 로마의 것도 아닌 너희의 것이다! 일어나 주조소를 차지하라!
+
+> There it is. They will come up the stairs to the square from below and along the ridge. Hold the stairs, bayonets fixed. Not one of them on the square.
+ko 시작이다. 놈들은 아래에서 광장 계단을 타고, 그리고 능선을 따라 올라올 거다. 착검하고 계단을 지켜라. 한 놈도 광장에 들이지 마라.
+
+> The miners with them have picks, not muskets. They are not soldiers, Captain. Some of them sang at the Rosário this morning.
+ko 저들과 함께 온 광부들은 머스킷이 아니라 곡괭이를 들었습니다. 군인이 아닙니다, 대위님. 그중 몇은 오늘 아침 호자리우에서 노래를 불렀지요.
+
+> Then go and get them back, Father, if you can. My men will hold the stairs either way.
+ko 그럼 가서 데려오십시오, 신부님, 할 수 있다면요. 어느 쪽이든 제 부하들은 계단을 지킬 겁니다.
+
+> More of them along the ridge street, from the Pilar.
+ko 필라르 쪽에서 능선 길을 따라 더 온다.
+
+> I stood in the Rosário's churchyard, rang its own bell at the right hour, and called the brotherhood man by man. Most of them came down.
+ko 저는 호자리우 교회 마당에 서서 그 교회의 종을 제 시각에 울리고, 형제회 사람들을 한 명씩 불렀습니다. 대부분이 내려왔습니다.
+
+> The miners lower their picks and go home behind the brotherhood's banner.
+ko 광부들이 곡괭이를 내리고 형제회 깃발을 따라 집으로 돌아갑니다.
+
+> They have a gun up there! They took it from the militia's store. Get the dragoons onto the ridge before it fires on the square.
+ko 저 위에 놈들이 포를 갖고 있다! 민병대 창고에서 가져갔군. 광장에 포를 쏘기 전에 용기병을 능선으로 올려 보내라.
+
+> Once more, up the Rua Direita! Every man who can still stand!
+ko 한 번 더, 후아 지레이타로 올라가라! 아직 설 수 있는 자는 전부!
+
+> Here comes Ramos himself, from the Rosário, up the broad stair. Everyone to the south stair!
+ko 하무스가 직접 온다, 호자리우에서 넓은 계단으로! 모두 남쪽 계단으로!
+
+> Riders behind us, out of the hollow over the east ford! They are after the carts. Keep men by them!
+ko 뒤에 기병이다, 동쪽 여울 너머 분지에서 나왔다! 수레를 노린다. 수레 곁에 병사를 둬라!
+
+> Bayonets! Hold the top of the stairs, and let them climb to you.
+ko 착검! 계단 꼭대기를 지키고 놈들이 올라오게 놔둬라.
+
+> Enough! Back, back to the gorge! The gold still has to leave this town, and there is only one road.
+ko 됐다! 후퇴, 협곡으로 후퇴! 금은 아직 이 마을을 떠나야 하고, 길은 하나뿐이다.
+
+> The rising breaks on the stairs. What is left of it runs into the dark.
+ko 봉기가 계단에서 무너집니다. 남은 자들은 어둠 속으로 달아납니다.
+
+> The Royal Foundry House burns, and the gold with it.
+ko 왕립 주조소가 불타고, 금도 함께 사라집니다.
+
+> I am hit. Do not stop for me, Captain.
+ko 맞았습니다. 저 때문에 멈추지 마십시오, 대위님.
+
+> Dawn over the hills. Smoke over the Rosário, and the gold still in the Foundry House.
+ko 언덕 위로 새벽이 밝습니다. 호자리우 위로 연기가 피어오르고, 금은 아직 주조소에 있습니다.
+
+> The Governor's order: the gold goes to the coast today, before they try again. Four carts, one road, through the gorge.
+ko 총독의 명령입니다. 놈들이 다시 시도하기 전에 금은 오늘 해안으로 갑니다. 수레 네 대, 길 하나, 협곡을 지나서.
+
+> If I were Ramos, I would wait on the rocks above the gorge. Send men up the ledges' stairs before the carts go in, and keep a few by every cart.
+ko 내가 하무스라면 협곡 위 바위에서 기다리겠습니다. 수레가 들어가기 전에 바위 턱 계단으로 병사를 올려 보내고, 수레마다 몇 명씩 붙여 두십시오.
+
+> I asked to ride with the gold. The Captain thought I meant to guard it. I meant to bury whoever died on that road.
+ko 저는 금과 함께 가겠다고 청했습니다. 대위는 제가 금을 지키려는 줄 알았지요. 저는 그 길에서 죽는 누구든 묻어 주려 했던 것입니다.
+
+> The gold carts roll down the Rua Direita and take the road east.
+ko 금 수레가 후아 지레이타를 굴러 내려가 동쪽 길로 들어섭니다.
+
+> Now! Off the rocks! Take the carts, never mind the soldiers!
+ko 지금이다! 바위에서 내려가라! 군인은 신경 쓰지 말고 수레를 빼앗아라!
+
+> There he is, Ramos himself, on the road ahead! Take him alive if you can: the Governor will want his names.
+ko 저기다, 하무스가 직접 앞길에 있다! 할 수 있으면 생포해라: 총독께서 그놈이 아는 이름들을 원하실 거다.
+
+> A gold cart is taken. The conspirators drive it back for the east ford.
+ko 금 수레 한 대를 빼앗겼습니다. 음모자들이 그 수레를 몰고 동쪽 여울로 돌아갑니다.
+
+> After it! Get round that cart before it crosses the ford and it is ours again.
+ko 쫓아라! 여울을 건너기 전에 저 수레를 둘러싸면 다시 우리 것이다.
+
+> The cart is the Crown's again and turns back for the coast.
+ko 수레가 다시 왕관의 것이 되어 해안으로 방향을 돌립니다.
+
+> A gold cart is through the gorge, on the road to the coast.
+ko 금 수레 한 대가 협곡을 지나 해안으로 가는 길에 올랐습니다.
+
+> It is lost here. South, to the free city! They will want a man who knows the mines.
+ko 여기선 끝났다. 남쪽으로, 자유 도시로! 거기선 광산을 아는 사내를 원할 거다.
+
+> He is running for the hollow beyond the east ford! Catch him before he is across!
+ko 동쪽 여울 너머 분지로 달아난다! 건너가기 전에 잡아라!
+
+> Do it quickly, then. The mines will remember me.
+ko 그럼 빨리 해치워라. 광산은 나를 기억할 거다.
+
+> He asked me to hear his confession before they took him to the Governor. I heard it sitting on a cart wheel, with a dragoon standing off out of earshot. That is all I will say of it.
+ko 총독에게 끌려가기 전에 그는 고해성사를 청했습니다. 저는 수레바퀴에 걸터앉아 그것을 들었고, 용기병 한 명이 들리지 않을 만큼 떨어져 서 있었지요. 그에 대해서는 그것이 제가 할 수 있는 말의 전부입니다.
+
+> Ramos is across the ford and gone into the scrub, south.
+ko 하무스가 여울을 건너 남쪽 덤불 속으로 사라졌습니다.
+
+> The gold is on the coast road. Vila Rica is the King's.
+ko 금은 해안 길에 올랐습니다. 빌라 히카는 국왕의 것입니다.
+
+> Not one cart reached the coast. The gold of Vila Rica will buy muskets for the next rising.
+ko 해안에 닿은 수레는 한 대도 없습니다. 빌라 히카의 금은 다음 봉기를 위한 머스킷을 사게 될 것입니다.
+
+> Today they read their derrama on our square. Tonight we ring the bell. Walk the pamphlets to the churchyards; let the town hear it.
+ko 오늘 놈들이 우리 광장에서 데하마를 읽었다. 오늘 밤 우리는 종을 울린다. 전단을 교회 마당으로 날라라. 마을이 듣게 하라.
+
+> Our armouries hide among the houses until a soldier knocks. Keep them hidden: the agitators come out of them.
+ko 우리 무기고는 군인이 문을 두드리기 전까지 집들 사이에 숨어 있다. 계속 숨겨 둬라: 선동가들이 거기서 나온다.
+
+> The gold went down to the coast and across the sea, and Vila Rica paid its derrama. I stayed a year among the miners.
+ko 금은 해안으로 내려가 바다를 건넜고, 빌라 히카는 데하마를 냈습니다. 저는 광부들 사이에서 한 해를 머물렀습니다.
+
+> The town stayed quiet after. The brotherhoods remembered who had come to their churches before the bell rang.
+ko 그 뒤로 마을은 조용했습니다. 형제회들은 종이 울리기 전에 누가 자기네 교회를 찾아왔는지 기억했지요.
+
+> The town was quiet after, with a dragoon on every corner. The Captain asked the Governor for more men every year after that, and got them.
+ko 그 뒤로 마을은 조용했지만, 길모퉁이마다 용기병이 서 있었습니다. 대위는 해마다 총독에게 병력을 더 청했고, 받아 냈지요.
+
+> Ramos was tried at Vila Rica. I wrote to the King for his life, as I had for Varenne's.
+ko 하무스는 빌라 히카에서 재판을 받았습니다. 저는 바렌 때처럼 국왕께 그의 목숨을 청하는 편지를 썼습니다.
+
+> Ramos was never found. Years later I heard his name again, from the south, from the city of gears.
+ko 하무스는 끝내 찾지 못했습니다. 몇 해 뒤, 남쪽의 톱니바퀴 도시에서 그의 이름을 다시 들었습니다.
+
+> I baptised forty children in Vila Rica that year, and buried eleven of the men who had come up those stairs.
+ko 그해 저는 빌라 히카에서 아이 마흔 명에게 세례를 주었고, 그 계단을 올라왔던 사내 열한 명을 묻었습니다.
+
+> I signed Ramos' sentence and Tomasz' letter lay beside it. I commuted it to exile. You may judge whether I learnt from Paris.
+ko 하무스의 판결문에 서명할 때 그 곁에는 토마시의 편지가 놓여 있었소. 나는 형을 추방으로 감했지. 내가 파리에서 무언가를 배웠는지는 그대가 판단하시오.
+
+> The gold reached Lisbon. Ramos reached the city of gears. I was to hear of both again.
+ko 금은 리스본에 닿았고, 하무스는 톱니바퀴 도시에 닿았소. 나는 둘 다에 대해 다시 듣게 될 터였지.
+
+> The mines stayed mine. I did not lower the tax, and I have wondered since whether I should have. Tomasz never told me. He sent me the names of the dead instead.
+ko 광산은 내 것으로 남았소. 나는 세금을 낮추지 않았고, 그 뒤로 그래야 했는지 줄곧 생각해 왔소. 토마시는 끝내 말해 주지 않았지. 대신 죽은 이들의 이름을 보내왔소.
+
+> Three hundred names. I still have the list.
+ko 삼백 명의 이름. 그 명단을 나는 아직 가지고 있소.
+
+> The Assembly took the Foundry House and proclaimed its republic of the mines. That is not how it went. The gold reached the coast.
+ko 의회가 주조소를 차지하고 광산 공화국을 선포했다고? 그렇게 흘러가지 않았소. 금은 해안에 닿았소.
+
+> For one night Vila Rica belonged to the men who dug it. They will not forget it, whatever comes.
+ko 하룻밤 동안 빌라 히카는 금을 캔 사람들의 것이었다. 무슨 일이 닥치든 그들은 그 밤을 잊지 않을 것이다.
+
+> Rome, the present. The King tells it; the Cardinal remembers.
+ko 로마, 현재. 국왕이 이야기하고, 추기경이 회고합니다.
+
+> Vila Rica, Minas Gerais, 2772: the gold town on its hills.
+ko 빌라 히카, 미나스제라이스, 2772년: 언덕 위의 금광 마을.
+
+> The derrama read on the square.
+ko 광장에서 낭독되는 데하마.
+
+> The night of the signal: the stairs.
+ko 신호의 밤: 계단.
+
+> The gold road through the gorge.
+ko 협곡을 지나는 금의 길.
+
+> Minas Gerais, 2772. In Vila Rica, the gold town, the Crown reads the derrama today: the gold tax owed, collected in one day. The Free Assembly's cell means to use it.
+ko 미나스제라이스, 2772년. 금광 마을 빌라 히카에서 오늘 왕관이 데하마를 낭독합니다: 밀린 금 세금을 하루 만에 걷는 것입니다. 자유 의회의 세포 조직이 이를 이용하려 합니다.
+
+> Keep the town's temper down: Father Tomasz goes to each quarter's church, your horsemen ride down the agitators, your men find the two hidden armouries.
+ko 마을의 민심을 가라앉히십시오: 토마시 신부는 각 구역의 교회를 찾고, 기병은 선동가를 추격하고, 병사들은 숨겨진 무기고 두 곳을 찾습니다.
+
+> At night hold the Royal Foundry House on the square. At dawn take its gold to the coast through the gorge.
+ko 밤에는 광장의 왕립 주조소를 지키십시오. 새벽에는 그 금을 협곡을 지나 해안으로 옮기십시오.
+
+> Minas Gerais, 2772. You lead the Free Assembly's cell in Vila Rica under Lieutenant Ramos. Today the Crown reads its derrama on the square.
+ko 미나스제라이스, 2772년. 당신은 하무스 중위 아래에서 빌라 히카의 자유 의회 세포 조직을 이끕니다. 오늘 왕관이 광장에서 데하마를 낭독합니다.
+
+> Raise the town with your agitators, burn the Royal Foundry House on the night of the signal, or take its gold on the road to the coast.
+ko 선동가들로 마을을 봉기시키거나, 신호의 밤에 왕립 주조소를 불태우거나, 해안으로 가는 길에서 금을 빼앗으십시오.
+
+> The gold of Vila Rica
+ko 빌라 히카의 금
+
+> Vila Rica held. {gold_out} of {carts_n} gold carts reached the coast; {calmed} of 4 quarters were calmed before the signal.
+ko 빌라 히카를 지켰습니다. 금 수레 {carts_n}대 중 {gold_out}대가 해안에 닿았고, 신호 전에 4개 구역 중 {calmed}곳이 진정되었습니다.
+
+> The mines are quiet.
+ko 광산은 평온합니다.
+
+> The mines are quiet only under the bayonet.
+ko 광산은 총검 아래에서만 평온합니다.
+
+> Lieutenant Ramos was taken alive.
+ko 하무스 중위를 생포했습니다.
+
+> Lieutenant Ramos escaped south.
+ko 하무스 중위는 남쪽으로 달아났습니다.
+
+> The conspiracy's ledger was read: its muskets were paid with a southern guild's gold.
+ko 음모단의 장부를 읽었습니다: 그들의 머스킷은 남쪽 길드의 금으로 치러졌습니다.
+
+> The republic of the mines
+ko 광산 공화국
+
+> The conspiracy took Vila Rica for a night.
+ko 음모단이 하룻밤 동안 빌라 히카를 차지했습니다.
+
+> WHERE THE ARMOURIES HIDE
+ko 무기고가 숨은 곳
+
+> Hidden armoury
+ko 숨겨진 무기고
+
+> NEW: THE ARMOURY. The garrison's own, in the lower town: it researches better muskets and bayonets for the Musketeers. Pick it to see what it teaches.
+ko 새로운 요소: 병기고. 아랫마을에 있는 수비대 소유 건물로, 머스킷병을 위한 더 나은 머스킷과 총검을 연구합니다. 선택하면 무엇을 연구할 수 있는지 볼 수 있습니다.
+
+> NEW: THE MATCHLOCK. Research it at the Armoury: the Musketeers reload faster. Men already in the ranks get it by a REFIT: turn on AUTO REFIT on the Armoury and idle men near it go to be fitted.
+ko 새로운 요소: 화승총. 병기고에서 연구하면 머스킷병의 재장전이 빨라집니다. 이미 대열에 있는 병사는 재무장으로 받습니다: 병기고의 자동 재무장을 켜면 근처의 쉬고 있는 병사가 장비를 받으러 갑니다.
+
+> NEW: THE SOCKET BAYONET. Research it at the Armoury: the bayonet hits harder and quicker, and the musket can still fire with it fixed. On the town's stairs, where the fighting is close, it decides the night.
+ko 새로운 요소: 소켓 총검. 병기고에서 연구하면 총검이 더 세고 빠르게 찌르며, 착검한 채로도 머스킷을 쏠 수 있습니다. 근접전이 벌어지는 마을 계단에서는 이것이 밤의 승부를 가릅니다.
+
+> A missionary in Brazil since the Council of Rome, sent to the gold country.
+ko 로마 공의회 이후 브라질에서 활동하는 선교사로, 금광 지대로 파견되었습니다.
+
+> Captain Luís de Meneses, of the Governor's dragoons, commanding Vila Rica's garrison.
+ko 총독 휘하 용기병 소속 루이스 지 메네지스 대위로, 빌라 히카 수비대를 지휘합니다.
+
+> Lieutenant Inácio Ramos, the Free Assembly's man in the mines: an orator with a pistol.
+ko 광산의 자유 의회 요원 이나시우 하무스 중위: 권총을 든 웅변가입니다.
+
+> A conspirator of the Free Assembly's cell, with a musket paid for in southern gold.
+ko 남쪽의 금으로 산 머스킷을 든 자유 의회 세포 조직의 음모자입니다.
+
+> One of Varenne's martyrs: he carries the dead orator's face on his sleeve.
+ko 바렌의 순교자 중 하나로, 죽은 웅변가의 얼굴을 소매에 달고 다닙니다.
+
+> A miner of Vila Rica with a pick, angry at the tax.
+ko 세금에 분노한, 곡괭이를 든 빌라 히카의 광부입니다.
+
+> An agitator of the Assembly with a bundle of pamphlets.
+ko 전단 뭉치를 든 의회의 선동가입니다.
+
+> A townsman of Vila Rica.
+ko 빌라 히카의 마을 주민입니다.
+
+> The militia's field gun, taken by the conspirators from its store.
+ko 음모자들이 창고에서 빼앗은 민병대의 야포입니다.
+
+> A rider of the mule trains of the mines, gone over to the conspiracy.
+ko 음모단에 가담한 광산 노새 수송대의 기수입니다.
+
+> Tomasz wrote from Minas: the gold went down to the coast, and he stayed behind with the miners.
+ko 토마시가 미나스에서 편지를 보냈소. 금은 해안으로 내려갔고, 그는 광부들과 함께 남았다고.
+
+> He sent me the names of the dead of both sides, and asked me to pray for all of them. I did.
+ko 그는 양쪽 전사자의 이름을 보내며 그 모두를 위해 기도해 달라고 청했소. 나는 그리했소.
+
+> The lieutenant who led them went south. Remember the city of gears; we will come back to it.
+ko 그들을 이끈 중위는 남쪽으로 갔소. 톱니바퀴 도시를 기억해 두시오. 다시 이야기하게 될 테니.
+
+> In Minas I learnt that a sermon is the easy part. Staying afterwards is the work.
+ko 미나스에서 저는 강론이 쉬운 부분이라는 걸 배웠습니다. 진짜 일은 그 뒤에 남아 있는 것이지요.
+
+> I still have the list of the dead from that night. I read it every year on the feast of the Rosary.
+ko 그날 밤 죽은 이들의 명단을 저는 아직 가지고 있습니다. 해마다 묵주기도의 동정 성모 축일에 그것을 읽습니다.

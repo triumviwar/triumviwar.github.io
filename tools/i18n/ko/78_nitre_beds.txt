@@ -1,0 +1,13 @@
+# Korean for tools/i18n/78_nitre_beds.txt (see docs/more_languages.md)
+
+> Nitre Beds
+ko 초석밭
+
+> A STUDY BUILDING (crown-powder-study, on only with the match switch powder:nitre). Beds of dung and earth that grow saltpetre: it turns gold into powder slowly by itself (3 gold a powder, 40 powder a minute), never as fast as a fresh Mill. It must stand by a Farm or a Horse Breeder and near a Town Hall; one per Town Hall. It rests while 400 powder are banked.
+ko 연구용 건물(crown-powder-study, 경기 스위치 powder:nitre가 켜졌을 때만). 거름과 흙으로 초석을 기르는 밭입니다: 스스로 금을 천천히 화약으로 바꾸며(화약 1당 금 3, 분당 화약 40), 새 방앗간만큼 빠르지는 않습니다. 농장이나 말 사육장 옆, 시청 근처에 지어야 하며 시청마다 하나입니다. 화약이 400 쌓여 있는 동안은 쉽니다.
+
+> Turns gold into powder slowly (3 gold a powder, 40 a minute). By a Farm or Horse Breeder; one per Town Hall.
+ko 금을 천천히 화약으로 바꿉니다(화약 1당 금 3, 분당 40). 농장이나 말 사육장 옆, 시청마다 하나.
+
+> Turns gold into powder slowly. By a Farm or Horse Breeder.
+ko 금을 천천히 화약으로 바꿉니다. 농장이나 말 사육장 옆.

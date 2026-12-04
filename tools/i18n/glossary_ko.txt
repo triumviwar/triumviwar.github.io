@@ -1,0 +1,262 @@
+# Triumviwar: Korean glossary (ko). Every translator (person or AI) keeps these names.
+# One line: English = 한국어   (notes after a #). The game's own name stays "Triumviwar" in Latin letters.
+# Writing rules for ko:
+#  - natural, modern standard Korean (표준어). UI explanations, tooltips, help and patch notes in the polite formal
+#    style (~합니다 / ~입니다 / ~하세요); very short hints may end in a noun (~ 가능, ~ 필요).
+#  - story texts (campaign, the King, the priests, the narrators): natural spoken Korean that fits the speaker;
+#    the King speaks with calm dignity (~하오/~하네 are fine for him and old churchmen, never archaic Middle Korean);
+#    soldiers plain and short. Keep it readable, not flowery.
+#  - Korean uses Western punctuation (. , ! ? : ; ' " ( )) and spaces between words (띄어쓰기). Keep in place exactly:
+#    %s %d %.1f %% and THE ORDER of the placeholders (the game fills them left to right: if Korean word order
+#    wants them reversed, rebuild the sentence so they still come in the same order), "\n" line breaks (same number
+#    where possible), " · " separators, [tags], key letters (Q, W, Shift, Esc, F10...), numbers, "x2", file names, URLs
+#  - English in CAPITALS on buttons: plain Korean (Korean has no capitals); keep buttons SHORT, not longer than the
+#    English (most 2-6 syllables): nouns, no ~하기/~합니다 on a button ("ATTACK" = 공격, "BUILD FARM" = 농장 건설)
+#  - no plural endings: an English "s" filled into %s by the code is dropped by the game (plural_s false);
+#    "%d unit%s" = "유닛 %d기%s" style: keep the %s in the same place, it will be empty
+#  - particles after a placeholder (%s은/는, %s이/가, %s을/를): the filled word is unknown, so write both forms
+#    "%s(을)를", "%s(이)가", "%s(은)는", "%s(으)로", or rephrase to avoid the particle (e.g. "%s: 완료", "%s 획득")
+#  - counters: units 기 or 명 (people: 명; machines/creatures: 기 / 마리 when natural), buildings 개/채, seconds 초,
+#    minutes 분 ("2:00" stays as is)
+#  - proper names below are fixed; a name not listed: the usual Korean transliteration (외래어 표기법), the same
+#    everywhere
+
+# ---- the three sides
+The Crown = 왕관        # the faction (in a sentence: 왕관 / 왕관 측)
+Crown = 왕관
+The Clockwork = 태엽
+Clockwork = 태엽         # (Clockwork army = 태엽 군대; Clockwork building = 태엽 건물)
+The Brood = 브루드
+Brood = 브루드
+the King = 국왕
+King Constantine IV = 콘스탄티누스 4세 국왕
+
+# ---- resources and rules
+gold = 금
+powder = 화약            # black powder; shots / ammunition = 탄약
+saltpetre = 초석
+soil = 지력              # a Farm's / Town Hall's soil pool
+supply = 보급            # the unit cap (SUPPLY BLOCK = 보급 부족)
+cogs = 톱니              # the Clockwork's money
+brass = 황동
+Tension = 장력
+wind / wound / wind up = 태엽 / 태엽이 감긴 / 태엽 감기
+run down (out of wind) = 태엽이 풀린
+spring life = 태엽 수명
+food = 먹이
+spoils = 사체            # what the Brood takes from bodies
+swamp = 늪
+income = 수입
+army value = 군대 가치
+
+# ---- the Crown: units
+Labourer = 일꾼
+Musketeer = 머스킷병
+Field Cannon = 야포
+Mortar = 박격포
+Powder Wagon = 화약 마차
+Horseman = 기병
+Horse = 말
+Messenger = 전령
+Dragoon = 용기병
+Officer = 장교
+Guardsman = 근위병
+Cuirassier = 흉갑기병
+Armoured Dragoon = 중장 용기병
+Armoured Officer = 중장 장교
+Observation Balloon = 관측 기구
+Missionary = 선교사
+Mounted Missionary = 기마 선교사
+Pikeman = 창병
+Drummer = 고수
+Fifer = 피리수
+Piper = 백파이프수
+band (Drummer + Fifer + Piper) = 군악대
+SOLO = 독주
+Gun Crewman = 포수
+Hauler = 말몰이꾼
+canister = 산탄   round shot = 구형탄   shell = 유탄
+# ---- the Crown: buildings
+Town Hall = 시청
+Cottage = 오두막
+Palisade = 목책
+Gate = 목책문
+Barracks = 병영
+Armoury = 병기고
+Foundry = 주조소
+Farm = 농장
+Powder Mill = 화약 방앗간
+Horse Breeder = 말 사육장
+Church = 교회
+Nitre Beds = 초석밭
+# ---- the Crown: research
+Armour = 갑옷
+Matchlock = 화승총
+Flintlock = 수발총
+Caplock = 뇌관총
+Socket Bayonet = 소켓 총검
+Shot Pouch = 탄약 주머니
+Prepared Charges = 종이 탄약포
+Gunner's Quadrant = 포수 사분의
+Cavalry Charge = 기병 돌격
+ARM WITH POWDER = 화약 지급
+UNLIMBER / LIMBER = 포 거치 / 포 견인
+
+# ---- the Clockwork: units
+Winder = 태엽공
+Clock Soldier = 태엽병
+Springer = 스프링병
+Netter = 그물병
+Pendulum = 진자
+Swift = 칼새
+Ticking Owl = 째깍 올빼미
+Spring Ballista = 스프링 노포
+Great Winder = 거대 태엽기
+Brass Serpent = 황동 뱀
+Hydra (linked Serpents) = 히드라
+Tin Militia = 양철 민병대
+Wind-up Soldiers = 태엽 병사
+Jack (old name of a Clockwork unit) = 잭
+# ---- the Clockwork: buildings
+Clocktower = 시계탑
+Cog Press = 톱니 압착기
+Mainspring = 주태엽
+Regulator = 조속기
+Escapement = 탈진기
+Light Works = 경공방
+Heavy Works = 중공방
+Movement Works (old name of the Light Works) = 무브먼트 공방
+Clock Aviary = 태엽 새장
+Ratchet Turret = 래칫 포탑
+Small Gear / Big Gear = 작은 톱니바퀴 / 큰 톱니바퀴
+gear (a building's wheel) = 톱니바퀴
+gear link / meshing = 톱니 연결 / 맞물림
+idler cog = 유동 톱니
+# ---- the Clockwork: research
+High Leap = 높이뛰기
+Shield Wall = 방패벽
+Long Chain = 긴 사슬
+
+# ---- the Brood
+Brood Mother = 둥지어미
+the Queen = 여왕
+Grub = 유충
+Egg = 알
+Raptors / Raptor = 랩터
+Spitters / Spitter = 침뱉이
+Brute = 야수
+Mist Toad = 안개두꺼비
+Mound Turtle = 둔덕거북
+Rootmaw = 뿌리아귀
+Sire = 아비   (the fathers)
+Tyrant Sire = 폭군 아비
+Venom Sire = 독 아비
+Storm Sire = 폭풍 아비
+Challenger = 도전자
+Tyrant Challenger = 폭군 도전자
+Venom Challenger = 독 도전자
+Storm Challenger = 폭풍 도전자
+Hatchlings = 새끼 와이번   (the small wyverns)
+Food Pile = 먹이 더미
+Feeding Pit = 먹이 구덩이
+biomass = 생체량
+# Brood research / abilities / commands
+Pack Hunt = 무리 사냥
+Quick Roots = 빠른 뿌리
+Bigger Clutch = 큰 산란
+Swamp Mending = 늪 재생
+Long Spit = 원거리 침
+Battering Horns = 충각
+Updraft = 상승 기류
+Fog Bank = 안개 장벽
+Miasma Cloud = 독기 구름
+TONGUE = 혀
+Lure / Storm Lure = 유인 / 폭풍 유인
+GROW = 성장   MATURE = 성숙   ROOT = 뿌리내리기   UPROOT = 뿌리 뽑기   LAY = 산란   HATCH = 부화
+rooted / uprooted = 뿌리내린 / 뿌리 뽑힌
+# old Brood (removed, still in old texts)
+Spore Mother = 포자 어미   Bloater = 부풀이   Skywing = 하늘날개   Burrow = 굴   Boiler = 보일러
+
+# ---- commands and the HUD
+attack-move = 공격 이동   HOLD = 위치 사수   STOP = 정지   PATROL = 순찰   RELOAD = 재장전
+rally point = 집결지   worker = 일꾼   hall = 본진 건물 (Town Hall / Clocktower / Brood Mother together)
+scout = 정찰   rush = 러시   harass = 견제   expansion = 확장 기지   natural (expansion) = 앞마당
+the computer / the AI = 컴퓨터   Easy / Normal / Hard = 쉬움 / 보통 / 어려움   OPTIMAL = 최적
+plan names: Balanced = 균형   Economy = 경제   Rush = 러시   Timing (attack) = 타이밍 공격
+Light / Armored / Massive (unit tags) = 경장갑 / 중장갑 / 거대
+fog (of war) = 전장의 안개   flyer = 비행 유닛   ground = 지상
+hotkey = 단축키   tooltip = 툴팁   card (command card) = 명령 카드   minimap = 미니맵
+SANDBOX = 샌드박스   LINKS / NO LINK / CLASH (gear ghost) = 연결 / 연결 없음 / 충돌
+
+# ---- menus and modes
+PLAY = 게임 시작   CONTINUE = 이어하기   TUTORIAL = 튜토리얼   CAMPAIGN = 캠페인   SKIRMISH = 스커미시
+WORLD WAR = 세계 대전   TOURNAMENTS = 토너먼트   MULTIPLAYER = 멀티플레이   RANKED = 랭크   UNRANKED = 일반
+EXTRAS = 부가 기능   REPLAYS = 리플레이   EDITOR = 에디터   ACHIEVEMENTS = 업적   SETTINGS = 설정   EXIT = 종료
+PATCH NOTES = 패치 노트   BACK = 뒤로   LANGUAGE = 언어   co-op = 협동   versus = 대전
+match log = 경기 기록   spectator = 관전자   room = 방   host = 방 만들기 / 호스트   join = 참가
+Ironman = 아이언맨   checkpoint = 체크포인트   save / load = 저장 / 불러오기
+war map = 전쟁 지도   briefing = 브리핑   mission = 임무   objective = 목표   hub = 거점
+
+# ---- the story: people (fixed)
+Lord Edmund Fairleigh / Field Marshal Fairleigh = 에드먼드 페어리 경 / 페어리 원수
+Tomasz Wierzbicki / Father Tomasz = 토마시 비에주비츠키 / 토마시 신부
+Matteo Ruggieri (Captain / Colonel / General) = 마테오 루지에리 (대위 / 대령 / 장군)
+Étienne Varenne = 에티엔 바렌
+Rouvière = 루비에르
+Meister Hollweg = 홀베크 장인
+Jakob = 야코프
+Father Ferrer = 페레르 신부
+Brother Anselm = 안셀름 수사     Padre Anselmo = 안셀무 신부
+Lindqvist = 린드크비스트
+Valadares = 발라다르스
+Linnea = 린네아   (the scientists' name for a Brood Mother: an animal, never a person)
+Pieter = 피터르
+Teles = 텔레스    Joaquim = 조아킹    Benedito = 베네디투
+Father Inácio Lourenço = 이나시우 로렌수 신부
+Tiago = 치아구    Ned Hollins = 네드 홀린스    Sergeant Angus Ross = 앵거스 로스 중사
+Colonel von Rauch = 폰 라우흐 대령
+Rui Amaral = 후이 아마랄
+the Cardinal Dean = 추기경단 단장
+the Free Assembly = 자유 의회
+the Perpetual (Hollweg's machine) = 영구기관
+the stop-work = 정지 장치
+the Honest One = 정직한 자
+the Machine = 기계
+the guild = 길드
+the Naturalist / the Clockmaker (storylines) = 박물학자 / 시계 장인
+the Academy = 학술원
+the Church / the Inquisition = 교회 / 종교재판소
+the heir = 후계자
+the Post-Modern Age / the Apostasy = 포스트모던 시대 / 대배교
+the ghost in the machine = 기계 속의 유령
+
+# ---- the story: places
+Rome = 로마   Saint Peter's = 성 베드로 대성당   the Tiber = 테베레강
+Virginia = 버지니아   Lyon = 리옹   Paris = 파리   Nuremberg = 뉘른베르크   Fürth = 퓌르트
+Concórdia = 콩코르지아   Rio Negro = 네그루강   Barra do Rio Negro = 바하 두 히우 네그루   Óbidos = 오비두스
+Vila Rica = 빌라 히카   Minas Gerais = 미나스제라이스   São Rafael = 상하파엘   São Francisco = 상프란시스쿠강
+the Amazon = 아마존   the sertão = 세르탕   Brazil = 브라질   Lisbon = 리스본   Goa = 고아   Kongo = 콩고
+Nagasaki = 나가사키   Manila = 마닐라   Ethiopia = 에티오피아   Potosí = 포토시
+the Americas / Africa / the Indies / the Southern Seas / Europe = 아메리카 / 아프리카 / 동인도 / 남쪽 바다 / 유럽
+
+# ---- terms added while translating (use these too)
+wave (attack) = 공격대   push = 진격   build order = 빌드 순서   milestone = 이정표   veterancy = 숙련도   chevron = 계급장
+GREEDY / AGGRESSIVE / DEFENSIVE / UNKNOWN (scout reads) = 탐욕 / 공격적 / 방어적 / 알 수 없음
+screen (rider screen) = 척후   picket = 초병   musket line = 머스킷 전열   sabre = 군도   keg = 화약통
+BRUTAL (difficulty / AI) = 잔혹   AI STORY = 컴퓨터 이야기   LEADERBOARD = 순위표   rating = 점수   ladder = 래더
+HARVEST = 수확   SACRIFICE = 희생   FATIGUED = 피로   MORPHING = 변태 중   FERTILISING = 수정 중
+JUMP = 도약   MOUNT / DISMOUNT = 승마 / 하마   LEAD = 끌기   HAUL = 운반   MEND = 수리   SWEEP = 수거
+ATTACK GROUND = 지면 공격   NET = 그물   SHIELD FORWARD = 방패 전방   SCATTER COGS = 톱니 뿌리기
+GEAR VIEW = 톱니 보기   gear field = 톱니바퀴 지대   gear network = 톱니 연결망   LINK / UNLINK = 연결 / 연결 해제
+COLLECT (gears) = 회수   CLOCKWORK LAB = 태엽 실험실   tiles = 칸   energy = 기력   battery = 축전지
+in step / out of step (band) = 박자 맞음 / 박자 어긋남   OVERLAY OPACITY = 표시 불투명도
+old removed units/buildings: Ornithopter = 오니솝터   Ore Crusher = 광석 분쇄기   Tesla Cart = 테슬라 수레
+  Steam Walker = 증기 보행기   Stormcaller = 폭풍 소환기   Assembly Works = 조립 공방   Engine Hall = 기관 공방
+  Warren = 소굴   Broodmound = 브루드 둔덕   Brood Pen = 브루드 우리   Clutch Mound = 산란 둔덕   Roost = 횃대
+  Thresher = 탈곡기   Bulwark = 보루병   Arc Thrower = 아크 투척기   Spring Tower = 태엽탑   ore = 광석
+the Commissary = 감독관   commission (Crown's) = 조사단   Desembargador = 고등판사   fazenda = 파젠다   stud book = 혈통 대장
+automaton / automata = 자동인형   the swarm = 무리   Old Mother = 늙은 어미   forward Mother = 전진 둥지어미   Nazaré = 나자레
+Tapajós = 타파조스강   Duarte Valadares = 두아르트 발라다르스   Ulrich = 울리히   Captain Arruda = 아후다 대장   Croix-Rousse = 크루아루스
+traboules = 트라불   Grève = 그레브 광장   Hôtel de Ville = 시청사   FRESH / GROWN (mission versions) = 초기 / 성장
+tournament: bracket = 대진표   seed = 시드   walkover = 부전승   round robin = 리그전   Swiss = 스위스 방식   organiser = 주최자
+world war: Fort = 요새   Market = 시장   Trade Post = 교역소   FIGHT IT = 직접 전투   AUTO-RESOLVE = 자동 전투   CALL IT OFF = 공격 취소   unrest = 불안

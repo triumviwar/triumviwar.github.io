@@ -1,0 +1,442 @@
+# Korean for tools/i18n/22_unit_stats.txt (see docs/more_languages.md)
+
+> Melee attack
+ko 근접 공격
+
+> Ranged attack
+ko 원거리 공격
+
+> Area attack
+ko 범위 공격
+
+> Attack speed
+ko 공격 속도
+
+> Damage a second
+ko 초당 피해
+
+> Range
+ko 사거리
+
+> Hits flyers
+ko 비행 유닛 공격
+
+> Sight
+ko 시야
+
+> Cannot attack now
+ko 지금 공격 불가
+
+> Cannot attack
+ko 공격 불가
+
+> Health
+ko 체력
+
+> Speed
+ko 속도
+
+> Supply
+ko 보급
+
+> Bonus vs armoured
+ko 중장갑 추가 피해
+
+> Bonus vs buildings
+ko 건물 추가 피해
+
+> Bonus vs light
+ko 경장갑 추가 피해
+
+> Bonus vs flyers
+ko 비행 유닛 추가 피해
+
+> Bonus damage
+ko 추가 피해
+
+> Special attacks and abilities
+ko 특수 공격 및 능력
+
+> air
+ko 공중
+
+> buildings
+ko 건물
+
+> %d damage a screw · every %.1f s · %.1f a second
+ko 나사당 피해 %d · %.1f초마다 · 초당 %.1f
+
+> Big screws at ground and air alike. SMALL gear: quick light screws; BIG gear: slow heavy ones, better against armour.
+ko 지상과 공중 모두에 큰 나사를 쏩니다. 작은 톱니바퀴: 빠르고 가벼운 나사; 큰 톱니바퀴: 느리고 무거운 나사로 갑옷에 더 강합니다.
+
+> %.1f tiles
+ko %.1f타일
+
+> It can hit flyers.
+ko 비행 유닛을 공격할 수 있습니다.
+
+> %d tiles
+ko %d타일
+
+> How far it sees.
+ko 볼 수 있는 거리입니다.
+
+> %s: reload x%.2f
+ko %s: 재장전 x%.2f
+
+> a Dragoon on foot: reload x%.1f
+ko 하마한 용기병: 재장전 x%.1f
+
+> Prepared Charges: reload x%.1f
+ko 종이 탄약포: 재장전 x%.1f
+
+> OVERLOADED: reload x%.2f
+ko 과적재: 재장전 x%.2f
+
+> SHIELD FORWARD: reload x%.2f
+ko 방패 전방: 재장전 x%.2f
+
+> veterancy +%d%% (%d kills)
+ko 숙련도 +%d%% (처치 %d)
+
+> wound %d%%: x%.2f
+ko 태엽 %d%%: x%.2f
+
+> OVERLOADED x%.1f
+ko 과적재 x%.1f
+
+> OVERCHARGED x%.2f
+ko 과충전 x%.2f
+
+> %s damage a hit
+ko 타격당 피해 %s
+
+> trained: %s
+ko 훈련됨: %s
+
+> Now: %s.
+ko 현재: %s.
+
+> Hits: %s.
+ko 공격 대상: %s.
+
+> ROOTED
+ko 뿌리내림
+
+> When it fights: %s damage a hit, every %.1f s (%.1f a second), %.1f tiles.
+ko 전투 시: 타격당 피해 %s, %.1f초마다(초당 %.1f), %.1f타일.
+
+> Aim %.2f s + blow %.2f s + reload %.2f s: %.2f attacks a second.
+ko 조준 %.2f초 + 타격 %.2f초 + 재장전 %.2f초: 초당 공격 %.2f회.
+
+> One attack every %.1f s
+ko %.1f초마다 1회 공격
+
+> trained: %.1f s
+ko 훈련됨: %.1f초
+
+> DPS %s
+ko 초당 피해 %s
+
+> %.1f damage a second
+ko 초당 피해 %.1f
+
+> Damage a hit / time between attacks, on one target with no armour (armour takes its value off every hit).
+ko 타격당 피해 / 공격 간격이며, 갑옷이 없는 단일 대상 기준입니다(갑옷은 매 타격에서 그 수치만큼 피해를 줄입니다).
+
+> Every enemy in its blow takes this.
+ko 타격 범위의 모든 적이 이 피해를 받습니다.
+
+> Nothing closer than %.1f tiles.
+ko %.1f타일보다 가까운 대상은 공격할 수 없습니다.
+
+> Gunner's Quadrant: +%.1f tiles.
+ko 포수 사분의: +%.1f타일.
+
+> Melee: it must close in.
+ko 근접: 가까이 붙어야 합니다.
+
+> %.1f tiles (%d px)
+ko %.1f타일 (%d px)
+
+> Canister only: round shot cannot hit flyers.
+ko 산탄만 가능: 구형탄은 비행 유닛을 맞힐 수 없습니다.
+
+> No weapon.
+ko 무기 없음.
+
+> No weapon: he heals.
+ko 무기 없음: 치료합니다.
+
+> Trained: %d.
+ko 훈련됨: %d.
+
+> %d px a second (a tile is %d px).
+ko 초당 %d px (1타일은 %d px).
+
+> SHIELD FORWARD: x%.1f.
+ko 방패 전방: x%.1f.
+
+> Rooted: it cannot move.
+ko 뿌리내림: 움직일 수 없습니다.
+
+> Uprooted: %.1f tiles a second.
+ko 뿌리 뽑힘: 초당 %.1f타일.
+
+> %.1f tiles a second
+ko 초당 %.1f타일
+
+> Rooted, it gives %d supply.
+ko 뿌리내리면 보급 %d를 제공합니다.
+
+> She gives %d supply.
+ko 보급 %d를 제공합니다.
+
+> %d hatch from one egg: the numbers are for each one.
+ko 알 하나에서 %d마리가 부화합니다: 수치는 한 마리 기준입니다.
+
+> Takes %d supply
+ko 보급 %d 차지
+
+> Every hit loses this much damage (a hit always does at least 1).
+ko 매 타격의 피해가 이만큼 줄어듭니다(타격은 최소 1의 피해를 줍니다).
+
+> Rooted: +%d armour, then a quarter less damage.
+ko 뿌리내림: 갑옷 +%d, 그다음 피해 4분의 1 감소.
+
+> Armour %s
+ko 갑옷 %s
+
+> Armour refit +%d
+ko 갑옷 보강 +%d
+
+> rooted +%d, and it takes %d%% of each hit
+ko 뿌리내림 +%d, 매 타격의 %d%%만 받음
+
+> SHIELD FORWARD +%d, half from shots in front
+ko 방패 전방 +%d, 정면 사격 피해 절반
+
+> acid -2
+ko 산성 -2
+
+> x%s damage against armoured units
+ko 중장갑 유닛에 피해 x%s
+
+> x%s damage against buildings
+ko 건물에 피해 x%s
+
+> x%s light
+ko 경장갑 x%s
+
+> x%s damage against light units
+ko 경장갑 유닛에 피해 x%s
+
+> x%s damage against flyers
+ko 비행 유닛에 피해 x%s
+
+> x%s against %s
+ko x%s 대상: %s
+
+> A musket ball at one enemy, ground or air.
+ko 지상이나 공중의 적 하나에게 머스킷 탄을 쏩니다.
+
+> He gets off his horse to fire, and back on to move.
+ko 사격할 때는 말에서 내리고, 이동할 때는 다시 탑니다.
+
+> The sabre.
+ko 세이버.
+
+> Round shot: the ball goes on through the line behind where it lands, with a little splash.
+ko 구형탄: 포탄이 떨어진 곳 뒤의 대열을 꿰뚫고 나가며, 약간의 범위 피해를 줍니다.
+
+> A shell lobbed high over men and walls: it bursts where it lands, friends too.
+ko 병사와 벽 너머로 높이 쏘아 올린 유탄: 떨어진 곳에서 터지며 아군도 피해를 입습니다.
+
+> A big spit blob that splashes a whole area.
+ko 넓은 지역에 튀는 커다란 침 덩어리.
+
+> Scalding steam: everything in front of it.
+ko 뜨거운 증기: 앞에 있는 모든 것에 피해를 줍니다.
+
+> Each blow cuts EVERY enemy on the ground in the arc in front of it.
+ko 매 타격이 앞쪽 호 안의 모든 지상 적을 벱니다.
+
+> A giant screw bolt in a straight line.
+ko 일직선으로 날아가는 거대한 나사 화살.
+
+> A weighted chain net at one enemy unit.
+ko 적 유닛 하나에게 추를 단 사슬 그물을 던집니다.
+
+> Up close (and when his powder runs dry): %s damage every %.1f s; x2 against cannons, x1.5 against Cuirassiers. Not at flyers.
+ko 근접 시(화약이 떨어졌을 때도): 피해 %s, %.1f초마다; 대포에 x2, 흉갑기병에 x1.5. 비행 유닛은 공격 불가.
+
+> Carries %d shots (%d with the Shot Pouch); refills near a Mill, Barracks, Town Hall or Powder Wagon.
+ko 탄약 %d발 휴대(탄약 주머니 연구 시 %d발); 방앗간, 병영, 시청, 화약 마차 근처에서 보충합니다.
+
+> One loaded shot: %d damage at %.1f tiles, ground units only. He reloads on foot (%d s).
+ko 장전된 한 발: 피해 %d, 사거리 %.1f타일, 지상 유닛만. 내려서 재장전합니다(%d초).
+
+> After about %d s at the gallop his next blow hits x%d and throws the enemy back.
+ko 약 %d초 동안 질주하면 다음 타격이 x%d의 피해를 주고 적을 밀쳐 냅니다.
+
+> (Needs the Cavalry Charge at the Armoury.)
+ko (병기고의 기병 돌격 필요.)
+
+> He strikes in passing, on the move.
+ko 이동하면서 지나치며 공격합니다.
+
+> Close range: %d damage to everything in a cone up to %.1f tiles, every %.1f s; x%s against light units; also hits flyers.
+ko 근거리: 피해 %d, %.1f타일까지의 원뿔 안 모든 대상에, %.1f초마다; 경장갑 유닛에 x%s; 비행 유닛도 공격합니다.
+
+> It fires only set up (%.1f s); limbered, the horse tows it.
+ko 거치한 상태에서만 사격합니다(%.1f초); 견인 상태에서는 말이 끕니다.
+
+> Bursts over %.1f tiles round where it lands; friends are hurt too.
+ko 떨어진 곳 주위 %.1f타일에 터지며 아군도 피해를 입습니다.
+
+> It fires only deployed (%.1f s).
+ko 전개한 상태에서만 사격합니다(%.1f초).
+
+> Its acid burns and strips 2 armour for %d s.
+ko 산성이 태우며 %d초 동안 갑옷을 2 깎습니다.
+
+> Every blow throws the enemy back.
+ko 매 타격이 적을 밀쳐 냅니다.
+
+> She fires only rooted; walking she cannot attack.
+ko 뿌리내린 상태에서만 공격하며, 걷는 동안에는 공격할 수 없습니다.
+
+> Spell: a cloud that heals the Brood (%d spoils, every %d s).
+ko 주문: 브루드를 치료하는 구름(사체 %d, %d초마다).
+
+> Every spit uses %d gas; out of gas it deflates and cannot attack.
+ko 침을 뱉을 때마다 가스 %d를 씁니다; 가스가 떨어지면 쪼그라들어 공격할 수 없습니다.
+
+> It bursts as an acid bomb (up to %d damage and a cloud), and is used up.
+ko 산성 폭탄으로 터지며(최대 피해 %d와 구름) 소모됩니다.
+
+> Flying it hits only flyers; LANDED it bites ground units (and anything can hit it).
+ko 날고 있을 때는 비행 유닛만 공격합니다; 착지하면 지상 유닛을 물어뜯습니다(그리고 무엇이든 이것을 공격할 수 있습니다).
+
+> Spell (%d energy): shots from or into the fog miss half the time.
+ko 주문(기력 %d): 안개에서 쏘거나 안개 속으로 쏘는 사격이 절반의 확률로 빗나갑니다.
+
+> Spell (%d energy): marks one enemy (a flyer too) for %d s, then drags it to the Toad; heavy units, the Brood Mother and the fathers are only staggered.
+ko 주문(기력 %d): 적 하나(비행 유닛 포함)를 %d초 동안 표시한 뒤 두꺼비 쪽으로 끌어옵니다; 무거운 유닛, 둥지어미, 아비들은 비틀거리기만 합니다.
+
+> Spell: stuns everything inside for %.1f s, friends too; no damage.
+ko 주문: 안에 있는 모든 것을 %.1f초 동안 기절시킵니다(아군 포함); 피해 없음.
+
+> Its saws spin up while it cuts: from %d%% to %d%% damage over %d s.
+ko 베는 동안 톱이 빨라집니다: 피해 %d%%에서 %d%%까지, %d초에 걸쳐.
+
+> Each blow bites %d enemies round its target too (%d%%).
+ko 매 타격이 대상 주위의 적 %d명도 물어뜯습니다(%d%%).
+
+> Its bolt jumps to %d more enemy at %d%%.
+ko 화살이 적 %d명에게 더 튀어 %d%%의 피해를 줍니다.
+
+> A leap of up to %.1f tiles (it cannot shoot in the air).
+ko 최대 %.1f타일 도약(공중에서는 쏠 수 없습니다).
+
+> On buildings it drops its weight: %d damage over a small area.
+ko 건물에는 무게를 떨어뜨립니다: 좁은 범위에 피해 %d.
+
+> Caught, it cannot move or use abilities for %d s (it can still attack); a flyer comes down to the ground.
+ko 붙잡히면 %d초 동안 움직이거나 능력을 쓸 수 없습니다(공격은 가능); 비행 유닛은 땅으로 떨어집니다.
+
+> The bolt goes on through: the next enemies in line take 50% and 30%.
+ko 화살이 꿰뚫고 나갑니다: 일직선상의 다음 적들이 50%와 30%의 피해를 받습니다.
+
+> Each Winder aboard: +%d%% reload and speed.
+ko 탑승한 태엽공 1명마다: 재장전 및 속도 +%d%%.
+
+> Hits every enemy on the ground within %.1f tiles in a third of a circle.
+ko %.1f타일 안, 원의 3분의 1 범위에 있는 모든 지상 적을 공격합니다.
+
+> +%d armour, half damage from shots in front, slower.
+ko 갑옷 +%d, 정면 사격 피해 절반, 느려짐.
+
+> (Needs SHIELD WALL at the Light Works.)
+ko (경공방의 방패벽 필요.)
+
+> No weapon: it winds, mends and sweeps wrecks into cogs.
+ko 무기 없음: 태엽을 감고, 수리하고, 잔해를 쓸어 톱니로 바꿉니다.
+
+> Rooted: +%d armour, it takes %d%% of each hit, and it cannot attack.
+ko 뿌리내림: 갑옷 +%d, 매 타격의 %d%%만 받으며 공격할 수 없습니다.
+
+> Its blows weaken to 70% as it runs down.
+ko 태엽이 풀리면 타격이 70%까지 약해집니다.
+
+> Rooted: it cannot attack. UPROOT it to fight.
+ko 뿌리내림: 공격할 수 없습니다. 싸우려면 뿌리 뽑으세요.
+
+> Walking: she cannot attack. ROOT her to lob spit blobs.
+ko 걷는 중: 공격할 수 없습니다. 침 덩어리를 던지려면 뿌리내리세요.
+
+> Landing or taking off: it cannot attack.
+ko 착지 또는 이륙 중: 공격할 수 없습니다.
+
+> Limbered: UNLIMBER to fire.
+ko 견인 상태: 사격하려면 포를 거치하세요.
+
+> Packed: DEPLOY to fire.
+ko 접힌 상태: 사격하려면 전개하세요.
+
+> Packed: DEPLOY to fight.
+ko 접힌 상태: 싸우려면 전개하세요.
+
+> POWDER
+ko 화약
+
+> PISTOL
+ko 권총
+
+> RIDE BY
+ko 기마 공격
+
+> SHELL
+ko 유탄
+
+> ACID
+ko 산성
+
+> KNOCKBACK
+ko 밀쳐내기
+
+> GAS
+ko 가스
+
+> BURST
+ko 폭발
+
+> SPINES / BITE
+ko 가시 / 물기
+
+> SPIN UP
+ko 가속 회전
+
+> CLEAVE
+ko 휩쓸기
+
+> CHAIN
+ko 연쇄
+
+> BOMB
+ko 폭탄
+
+> NET
+ko 그물
+
+> PIERCE
+ko 관통
+
+> CREW
+ko 탑승원
+
+> WIND / MEND / SWEEP
+ko 태엽 감기 / 수리 / 수거
+
+> WIND
+ko 태엽

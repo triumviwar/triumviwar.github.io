@@ -1,0 +1,355 @@
+# Korean for tools/i18n/campaign/d06_queen.txt (see docs/more_languages.md)
+
+> The fazenda's palisade
+ko 파젠다의 목책
+
+> Linnea, your Mother, must live.
+ko 당신의 둥지어미 린네아는 살아남아야 합니다.
+
+> THE FLOOD: bring the young out of the two flooded pens up to the big pen: {in_pen} of {young_n} there. They obey only inside a keeper's green ring, so move them along with the keepers.
+ko 홍수: 물에 잠긴 두 우리의 새끼들을 큰 우리로 올려 보내십시오: {young_n}마리 중 {in_pen}마리 도착. 새끼들은 사육사의 초록 고리 안에서만 따르므로 사육사와 함께 움직이십시오.
+
+> Young to the big pen: {in_pen} of {young_n}. Keep them in a keeper's green ring.
+ko 큰 우리로 간 새끼: {young_n}마리 중 {in_pen}마리. 사육사의 초록 고리 안에 두십시오.
+
+> The water covers the paths in {clock:flood}.
+ko {clock:flood} 뒤 물이 길을 덮습니다.
+
+> THE MOTHERS FIGHT: kill the other two Mothers ({mothers_down} of 2 down). Your creatures obey only inside your Mother's ring: out of it, near another Mother, they go over to her. Take your Mother to the fight.
+ko 둥지어미들의 싸움: 다른 둥지어미 둘을 죽이십시오 (2마리 중 {mothers_down}마리 쓰러짐). 당신의 짐승들은 당신 둥지어미의 고리 안에서만 따릅니다: 고리 밖에서 다른 둥지어미 가까이 가면 그쪽으로 넘어갑니다. 둥지어미를 싸움터로 데려가십시오.
+
+> Kill the other Mothers: {mothers_down} of 2. Fight inside your Mother's ring.
+ko 다른 둥지어미 처치: 2마리 중 {mothers_down}마리. 당신 둥지어미의 고리 안에서 싸우십시오.
+
+> THE QUEEN: root your Mother in the big pen (ROOT on her card) and press GROW. She grows for a minute; lay eggs meanwhile.
+ko 여왕: 큰 우리에서 둥지어미를 뿌리내리게 하고 (카드의 뿌리내리기) 성장을 누르십시오. 1분 동안 자랍니다. 그동안 알을 낳으십시오.
+
+> THE FALL: lay BRUTES on the Queen's card (the Tyrant Sire rooted beside her) and break the palisade, then the big house.
+ko 함락: 여왕의 카드에서 야수를 산란하고 (폭군 아비를 옆에 뿌리내리게 한 채) 목책을, 그다음 큰 집을 부수십시오.
+
+> THE FLOOD: walk your keepers up to the big pen: the animals follow only inside a lure's ring ({in_pen} of {young_n} there).
+ko 홍수: 사육사들을 큰 우리로 걸어 올라가게 하십시오: 짐승들은 유인 고리 안에서만 따라옵니다 ({young_n}마리 중 {in_pen}마리 도착).
+
+> BURN THE PENS before the Queen grows: a keeper or Lindqvist stands 4 seconds in each of the big pen, the north pen and the east pen ({burned} of 3). Sleeping creatures wake 3 steps away: clear them with the guns first.
+ko 여왕이 자라기 전에 우리를 불태우십시오: 사육사나 린드크비스트가 큰 우리, 북쪽 우리, 동쪽 우리에 각각 4초 동안 서 있어야 합니다 (3개 중 {burned}개). 잠든 짐승은 3걸음 앞에서 깨어납니다: 먼저 포로 치우십시오.
+
+> Burn the pens: {burned} of 3. A man stands 4 s in each.
+ko 우리 불태우기: 3개 중 {burned}개. 각 우리에 한 사람이 4초 서 있어야 합니다.
+
+> Then get Lindqvist to the canoes at the landing (Pieter too, with the stud book, if you can).
+ko 그다음 린드크비스트를 선착장의 카누로 데려가십시오 (가능하면 혈통 대장을 든 피터르도).
+
+> The strongest Mother grows into a Queen in {clock:queen}. The Mothers are too big for muskets.
+ko 가장 강한 둥지어미가 {clock:queen} 뒤 여왕으로 자랍니다. 둥지어미들은 머스킷으로 상대하기엔 너무 큽니다.
+
+> The lower Amazon, the wet season 2775. The flood comes to Lindqvist's island; in the pens the Mothers fight, and the strongest grows into a Queen.
+ko 아마존 하류, 2775년 우기. 홍수가 린드크비스트의 섬에 닥칩니다. 우리 안에서 둥지어미들이 싸우고, 가장 강한 쪽이 여왕으로 자랍니다.
+
+> The creatures on Lindqvist's island: one Mother, her Sires and the young of the stock.
+ko 린드크비스트 섬의 짐승들: 둥지어미 하나, 그 아비들, 그리고 사육 개체의 새끼들.
+
+> The Fazenda
+ko 파젠다
+
+> Lindqvist, Pieter and the keepers, with the lures, two swivel guns and the big house.
+ko 린드크비스트, 피터르, 사육사들. 유인 장치, 선회포 두 문, 그리고 큰 집.
+
+> The Wild Mother
+ko 야생 둥지어미
+
+> A wild Brood Mother and her pack, carried onto the island by the flood.
+ko 홍수에 떠밀려 섬에 올라온 야생 둥지어미와 그 무리.
+
+> The East Pen
+ko 동쪽 우리
+
+> Another of Lindqvist's breeding Mothers, fenced in the north-east pen, and the young round her.
+ko 북동쪽 우리에 갇힌 린드크비스트의 또 다른 번식용 둥지어미와 그 주위의 새끼들.
+
+> Three years after the commission the river rose higher than anyone on it could remember.
+ko 조사단이 다녀간 지 3년 뒤, 강물은 그곳 누구도 기억하지 못할 만큼 높이 불어났소.
+
+> Lindqvist still tells that night as a breeding season that went wrong.
+ko 린드크비스트는 지금도 그 밤을 잘못된 번식기쯤으로 이야기하오.
+
+> The wet season of 2775. The water came up into the cane, then into the low pens.
+ko 2775년 우기였습니다. 물이 사탕수수밭까지, 그다음 낮은 우리까지 차올랐습니다.
+
+> I had two breeding Mothers on the island by then. I thought I was a rich man.
+ko 그때 섬에는 번식용 둥지어미가 둘 있었습니다. 저는 제가 부자라고 생각했지요.
+
+> The first from the clutch we carried out of the station. I named her Linnea, after her dam. The second was bred from her.
+ko 첫째는 관측소에서 들고 나온 알 무더기에서 나왔습니다. 어미의 이름을 따서 린네아라 불렀지요. 둘째는 그녀에게서 번식시켰습니다.
+
+> The first netted on the mountain. I named her Linnea, like the one at the station. The second bred from her.
+ko 첫째는 산에서 그물로 잡았습니다. 관측소에 있던 녀석처럼 린네아라 불렀지요. 둘째는 그녀에게서 번식시켰습니다.
+
+> Lindqvist says he burned the pens that night. Listen to how much he burned.
+ko 린드크비스트는 그 밤에 우리를 태웠다고 하오. 얼마나 태웠는지 잘 들어 보시오.
+
+> The water was in the cane. Something was calling from the north shore. I sent for the torches.
+ko 물이 사탕수수밭에 들어와 있었습니다. 북쪽 기슭에서 무언가가 부르고 있었지요. 저는 횃불을 가져오라 일렀습니다.
+
+> The low pens are under water. Pieter, the keepers. Bring the stock up to the big pen. All of it.
+ko 낮은 우리가 물에 잠겼다. 피터르, 사육사들. 짐승들을 큰 우리로 올려라. 전부 다.
+
+> Your creatures obey only inside a keeper's green ring. Select them and move them with the keepers, a little at a time.
+ko 당신의 짐승들은 사육사의 초록 고리 안에서만 따릅니다. 선택해서 사육사와 함께 조금씩 옮기십시오.
+
+> A deep sound comes over the water from the north-west shore. Every head in the pens turns toward it.
+ko 북서쪽 기슭에서 물 위로 낮은 소리가 건너옵니다. 우리 안의 모든 머리가 그쪽으로 돌아갑니다.
+
+> Doctor, the ones outside the rings are walking toward it.
+ko 박사님, 고리 밖에 있는 놈들이 그쪽으로 걸어갑니다.
+
+> A creature out of every ring walks toward the sound. Bring a keeper's ring back over it.
+ko 어느 고리에도 들지 않은 짐승은 소리 쪽으로 걸어갑니다. 사육사의 고리를 다시 씌우십시오.
+
+> They are all up in the big pen, Doctor. Wet, but all there.
+ko 전부 큰 우리에 올라왔습니다, 박사님. 젖었지만 다 있습니다.
+
+> The water is on the paths, Doctor. We cannot wait for the rest.
+ko 물이 길까지 찼습니다, 박사님. 나머지는 기다릴 수 없습니다.
+
+> The flood has carried a wild Mother onto the north-west shore, and a pack with her.
+ko 홍수가 야생 둥지어미 하나를 북서쪽 기슭으로 떠밀어 왔습니다. 무리도 함께입니다.
+
+> A big pack for a wild Mother. A pack off the Rio Negro, perhaps.
+ko 야생 둥지어미치고는 무리가 크군. 네그루강에서 온 무리일지도 모르겠어.
+
+> Leave the lures. Everyone to the house. Shut the gate.
+ko 유인 장치는 두고 와. 모두 집으로. 문을 닫아.
+
+> The keepers are gone. Now your creatures follow only their own Mother: they obey inside her ring. Out of it, near another Mother, they go over to her.
+ko 사육사들이 떠났습니다. 이제 당신의 짐승들은 자기 둥지어미만 따릅니다: 그 고리 안에서 따릅니다. 고리 밖에서 다른 둥지어미 가까이 가면 그쪽으로 넘어갑니다.
+
+> Your Mother can fight. UPROOT her on her card and walk her to the fight; rooted, she only waits.
+ko 당신의 둥지어미도 싸울 수 있습니다. 카드에서 뿌리 뽑기를 눌러 싸움터로 걸어가게 하십시오. 뿌리내린 채로는 기다리기만 합니다.
+
+> In the north-east pen the other bred Mother breaks her fence. The young round her go with her.
+ko 북동쪽 우리에서 또 다른 번식 둥지어미가 울타리를 부숩니다. 주위의 새끼들이 함께 따라갑니다.
+
+> They are fighting each other, Doctor. Mother against Mother.
+ko 서로 싸우고 있습니다, 박사님. 어미끼리요.
+
+> Write it down, Pieter. Every hour of it. Nobody has ever seen this.
+ko 적어 둬, 피터르. 한 시간도 빠짐없이. 이건 아무도 본 적 없는 일이야.
+
+> One of yours strayed out of your Mother's ring and has gone over to another Mother.
+ko 당신의 짐승 하나가 둥지어미의 고리를 벗어나 다른 둥지어미에게 넘어갔습니다.
+
+> The wild Mother is down. Her pack wanders, and turns toward the strongest call left.
+ko 야생 둥지어미가 쓰러졌습니다. 그 무리는 헤매다가 남은 가장 강한 울음 쪽으로 돌아섭니다.
+
+> The east pen's Mother is down. Her young wander, and turn toward the strongest call left.
+ko 동쪽 우리의 둥지어미가 쓰러졌습니다. 그 새끼들은 헤매다가 남은 가장 강한 울음 쪽으로 돌아섭니다.
+
+> Loose creatures of the fallen Mothers come into your Mother's ring and stay.
+ko 쓰러진 둥지어미들의 흩어진 짐승들이 당신 둥지어미의 고리 안으로 들어와 머뭅니다.
+
+> One Mother is left on the island. Root her in the big pen and press GROW on her card.
+ko 섬에는 둥지어미 하나만 남았습니다. 큰 우리에서 뿌리내리게 하고 카드에서 성장을 누르십시오.
+
+> Close the shutters. Load the swivel guns. Pieter, bring the stud book down.
+ko 덧문을 닫아. 선회포를 장전해. 피터르, 혈통 대장을 가지고 내려와.
+
+> Doctor, the big one in the middle is changing. She is getting bigger.
+ko 박사님, 가운데 큰 놈이 변하고 있습니다. 점점 커집니다.
+
+> Keepers! To the big pen. Shoot her. Shoot her now, before it is done.
+ko 사육사들! 큰 우리로. 쏴. 다 끝나기 전에, 지금 쏴.
+
+> She is growing. Lay eggs meanwhile, with the Sires rooted beside her.
+ko 그녀가 자라고 있습니다. 그동안 아비들을 옆에 뿌리내리게 한 채 알을 낳으십시오.
+
+> The flood.
+ko 홍수.
+
+> The pens.
+ko 우리.
+
+> The Queen.
+ko 여왕.
+
+> Every animal on the island turned toward the big pen. I had no lure for that.
+ko 섬의 모든 짐승이 큰 우리 쪽으로 돌아섰습니다. 그걸 막을 유인 장치는 제게 없었습니다.
+
+> Every bred creature on the island turns to the Queen. Lay BRUTES on her card and break the palisade, then the big house.
+ko 섬에서 번식된 모든 짐승이 여왕에게로 돌아섭니다. 그녀의 카드에서 야수를 산란하고 목책을, 그다음 큰 집을 부수십시오.
+
+> Pieter! The canoes. Leave everything.
+ko 피터르! 카누로. 다 두고 와.
+
+> The book, Doctor! The lure book is upstairs!
+ko 책이요, 박사님! 유인 책이 위층에 있어요!
+
+> Leave it!
+ko 두고 와!
+
+> The palisade is open.
+ko 목책이 뚫렸습니다.
+
+> A canoe goes down the river in the dark with two men in it.
+ko 두 사람을 태운 카누 한 척이 어둠 속에서 강을 따라 내려갑니다.
+
+> A canoe goes down the river in the dark with one man in it.
+ko 한 사람을 태운 카누 한 척이 어둠 속에서 강을 따라 내려갑니다.
+
+> The big house falls. The island belongs to the Queen.
+ko 큰 집이 무너집니다. 섬은 여왕의 것이 되었습니다.
+
+> Your Mother is dead. Another will root in the big pen.
+ko 당신의 둥지어미가 죽었습니다. 다른 둥지어미가 큰 우리에 뿌리내릴 것입니다.
+
+> Torches. We burn the pens before they settle it among themselves. Then the canoes.
+ko 횃불. 놈들끼리 결판을 내기 전에 우리를 태운다. 그다음 카누로.
+
+> The guns first, Doctor. They are asleep in the straw, and they wake when you walk up to them.
+ko 포가 먼저입니다, 박사님. 놈들은 짚 속에서 자고 있지만, 다가가면 깨어납니다.
+
+> A pen burns: straw, fences, the troughs.
+ko 우리가 탑니다: 짚, 울타리, 여물통까지.
+
+> The big pen is burning. They will have to settle it somewhere else, and that takes time.
+ko 큰 우리가 타고 있다. 놈들은 다른 데서 결판을 내야 할 테고, 그러려면 시간이 걸리겠지.
+
+> Enough. To the canoes, all of you.
+ko 됐다. 모두 카누로.
+
+> Doctor, the big one in the middle is changing. It is getting bigger.
+ko 박사님, 가운데 큰 놈이 변하고 있습니다. 점점 커집니다.
+
+> Push off, Pieter. Keep to the middle of the channel.
+ko 배를 밀어, 피터르. 물길 한가운데로 가.
+
+> Too late. It is growing. Everything on the island is turning to it.
+ko 늦었다. 자라고 있어. 섬의 모든 것이 그쪽으로 돌아서고 있어.
+
+> I stood up in the canoe and looked back. The whole island was moving.
+ko 저는 카누에서 일어나 뒤를 돌아보았습니다. 섬 전체가 움직이고 있었습니다.
+
+> Every animal I had bred was on that bank. Not one came to the lure.
+ko 제가 번식시킨 짐승이 모두 그 기슭에 있었습니다. 유인에 응한 놈은 하나도 없었지요.
+
+> Half my stock was on that bank. The rest lay dead in the pens.
+ko 제 짐승의 절반이 그 기슭에 있었습니다. 나머지는 우리 안에 죽어 있었지요.
+
+> Few of mine were on that bank. The pens had killed most of them.
+ko 그 기슭에 제 짐승은 얼마 없었습니다. 대부분은 우리 안에서 죽었으니까요.
+
+> He says the flood did it. He bred nothing. He kept animals that were made long ago to become exactly that.
+ko 그는 홍수 탓이라 하오. 그는 아무것도 길러 내지 않았소. 오래전 바로 그렇게 되도록 만들어진 짐승들을 데리고 있었을 뿐이오.
+
+> The Church told him what they were. He still says they evolved.
+ko 교회가 그것들이 무엇인지 일러 주었소. 그런데도 그는 아직 그것들이 진화했다고 말하오.
+
+> We burned three pens and went down the river at first light. I have the stud book. I burned the rest.
+ko 우리는 우리 세 곳을 태우고 동틀 무렵 강을 따라 내려갔습니다. 혈통 대장은 제게 있습니다. 나머지는 태웠습니다.
+
+> He told me he burned them. He burned three pens and ran for the canoes.
+ko 그는 다 태웠다고 내게 말했소. 그가 태운 것은 우리 세 곳뿐이었고, 그러고는 카누로 달아났소.
+
+> My arm. Pieter, the torch.
+ko 내 팔. 피터르, 횃불을.
+
+> The keepers are Assembly men now, paid in sugar.
+ko 사육사들은 이제 설탕으로 품삯을 받는 의회파 사람들입니다.
+
+> Pieter is not on the island any more. Two keepers carry the lures on each side.
+ko 피터르는 더 이상 섬에 없습니다. 양쪽에서 사육사 둘이 유인 장치를 듭니다.
+
+> The Tyrant Sire beside her is the young Sire of the plateau's cages, grown.
+ko 그녀 곁의 폭군 아비는 고원의 우리에 있던 어린 아비가 자란 것입니다.
+
+> The island below Óbidos, the wet season 2775: the flood.
+ko 오비두스 아래의 섬, 2775년 우기: 홍수.
+
+> The Mothers in the pens.
+ko 우리 안의 둥지어미들.
+
+> The Queen in the big pen.
+ko 큰 우리의 여왕.
+
+> The canoes from the burning house.
+ko 불타는 집에서 떠나는 카누.
+
+> The lower Amazon, the wet season 2775. You are the creatures on Lindqvist's island: one Brood Mother, her two Sires and the young of the stock.
+ko 아마존 하류, 2775년 우기. 당신은 린드크비스트 섬의 짐승들입니다: 둥지어미 하나, 그 아비 둘, 그리고 사육 개체의 새끼들입니다.
+
+> First the flood: walk the young up to the big pen inside the keepers' rings. Then the other Mothers come: kill them, keeping your creatures inside your own Mother's ring.
+ko 먼저 홍수: 사육사들의 고리 안에서 새끼들을 큰 우리로 걸어 올라가게 하십시오. 그다음 다른 둥지어미들이 옵니다: 당신의 짐승들을 자기 둥지어미의 고리 안에 둔 채 그들을 죽이십시오.
+
+> Then root her in the big pen and GROW her into the Queen, and break the fazenda.
+ko 그다음 큰 우리에서 뿌리내리게 하고 성장시켜 여왕으로 만든 뒤, 파젠다를 부수십시오.
+
+> The lower Amazon, the wet season 2775. You are Lindqvist's people on the island: Lindqvist, Pieter, the keepers and two swivel guns.
+ko 아마존 하류, 2775년 우기. 당신은 섬에 있는 린드크비스트의 사람들입니다: 린드크비스트, 피터르, 사육사들, 그리고 선회포 두 문입니다.
+
+> The Mothers in the pens are fighting. Burn three pens before the strongest grows into a Queen, then get Lindqvist to the canoes.
+ko 우리 안의 둥지어미들이 싸우고 있습니다. 가장 강한 쪽이 여왕으로 자라기 전에 우리 세 곳을 태우고, 린드크비스트를 카누로 데려가십시오.
+
+> The fazenda fell in a night. Of the {bred_n} bred creatures on the island, {went} ended with the Queen.
+ko 파젠다는 하룻밤 사이에 무너졌습니다. 섬에서 번식된 짐승 {bred_n}마리 가운데 {went}마리가 여왕에게로 갔습니다.
+
+> The lure book was left in the house.
+ko 유인 책은 집에 남겨졌습니다.
+
+> The Canoes
+ko 카누
+
+> Lindqvist burned {burned} pens and went down the river.
+ko 린드크비스트는 우리 {burned}곳을 태우고 강을 따라 내려갔습니다.
+
+> Not on the island: the flood has drowned the ground.
+ko 섬에는 안 됩니다: 홍수가 땅을 삼켰습니다.
+
+> Not now: everything she has goes into growing. GROW her first.
+ko 지금은 안 됩니다: 그녀의 모든 힘이 성장에 쓰입니다. 먼저 성장시키십시오.
+
+> NEW: GROW TO THE THIRD STAGE. Rooted, the Mother grows once more: more eggs, faster laying, and the Brute's eggs. It takes a minute and she must stay rooted.
+ko 새 능력: 3단계 성장. 뿌리내린 둥지어미가 한 번 더 자랍니다: 알이 늘고, 산란이 빨라지며, 야수의 알을 낳습니다. 1분이 걸리며 그동안 뿌리내린 채로 있어야 합니다.
+
+> NEW: THE BRUTE. Laid by the Mother at her third stage with the Tyrant Sire rooted beside her: a huge horned beast that batters down palisades and gates.
+ko 새 유닛: 야수. 3단계 둥지어미가 폭군 아비를 옆에 뿌리내리게 한 채 낳습니다: 목책과 목책문을 들이받아 부수는 거대한 뿔 달린 짐승입니다.
+
+> A Brood Mother of Lindqvist's stock, three years grown, rooted in the big pen.
+ko 큰 우리에 뿌리내린, 3년 자란 린드크비스트의 사육 둥지어미.
+
+> The east pen's Mother
+ko 동쪽 우리의 둥지어미
+
+> Another of Lindqvist's breeding Mothers, younger, fenced in the north-east pen.
+ko 북동쪽 우리에 갇힌, 더 어린 린드크비스트의 또 다른 번식용 둥지어미.
+
+> The wild Mother
+ko 야생 둥지어미
+
+> A wild Brood Mother carried onto the island by the flood.
+ko 홍수에 떠밀려 섬에 올라온 야생 둥지어미.
+
+> The Boat House at Óbidos
+ko 오비두스의 보트 창고
+
+> Lindqvist's refuge after the island: a boat house on the river at Óbidos, a few crates saved, the stud book if Pieter kept it.
+ko 섬 이후 린드크비스트의 피난처: 오비두스 강가의 보트 창고, 건져 낸 상자 몇 개, 그리고 피터르가 지켰다면 혈통 대장.
+
+> A boat house on the river at Óbidos: wet crates, a lamp, the island's smoke far up the river.
+ko 오비두스 강가의 보트 창고: 젖은 상자들, 등불 하나, 그리고 멀리 강 상류에 피어오르는 섬의 연기.
+
+> The flood did it. Something in the water, something from the north shore. I bred them well.
+ko 홍수 탓입니다. 물속의 무언가, 북쪽 기슭에서 온 무언가요. 저는 놈들을 잘 길렀습니다.
+
+> They fought in my pens, Mother against Mother. The one that won grew in a minute what should take a year.
+ko 놈들은 제 우리에서 어미끼리 싸웠습니다. 이긴 놈은 1년 걸려야 할 만큼을 1분 만에 자랐지요.
+
+> The lure book is still in the house. Whoever finds it can call them.
+ko 유인 책은 아직 그 집에 있습니다. 그걸 찾는 자는 누구든 놈들을 부를 수 있습니다.
+
+> I burned three pens and the book went with me. Rome will say I burned too little.
+ko 저는 우리 세 곳을 태웠고 책은 제가 가지고 나왔습니다. 로마는 제가 너무 적게 태웠다고 하겠지요.
+
+> I am alone now. Pieter stayed on the island.
+ko 이제 저 혼자입니다. 피터르는 섬에 남았습니다.
+
+> The stud book is wet through. I dried it page by page by the lamp.
+ko 혈통 대장이 흠뻑 젖었습니다. 등불 곁에서 한 장씩 말렸지요.

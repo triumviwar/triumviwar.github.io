@@ -14,7 +14,8 @@ const LIST := [
 	{"code": "pt", "name": "Português", "flag": "pt", "locale": "pt_BR"},
 	{"code": "es", "name": "Español", "flag": "es", "locale": "es_ES"},
 	{"code": "zh", "name": "简体中文", "flag": "zh", "locale": "zh_CN", "plural_s": false},
-	{"code": "ja", "name": "日本語", "flag": "ja", "locale": "ja_JP", "plural_s": false}
+	{"code": "ja", "name": "日本語", "flag": "ja", "locale": "ja_JP", "plural_s": false},
+	{"code": "ko", "name": "한국어", "flag": "ko", "locale": "ko_KR", "plural_s": false}
 # LANGUAGES-END
 ]
 

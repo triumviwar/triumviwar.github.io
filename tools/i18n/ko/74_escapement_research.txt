@@ -1,0 +1,37 @@
+# Korean for tools/i18n/74_escapement_research.txt (see docs/more_languages.md)
+
+> Long Chain
+ko 긴 사슬
+
+> LONG CHAIN
+ko 긴 사슬
+
+> A longer chain and a stronger spring in the net cannon: every Netter throws its net 90 further (from 150 to 240), from well behind the line.
+ko 그물포에 더 긴 사슬과 더 강한 스프링을 답니다: 모든 그물병이 그물을 90 더 멀리(150에서 240으로), 전열 훨씬 뒤에서 던집니다.
+
+> Long Chain: +%.1f tiles.
+ko 긴 사슬: +%.1f칸.
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or use abilities for 4 s (it can still attack what is in its reach); a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Its net reaches about as far as a Spitter spits; LONG CHAIN, researched at the Escapement, makes it reach further than a Musketeer shoots. Made at a Light Works whose gear network has a Mainspring, once an Escapement works. Costs Tension.
+ko 짧은 다리 네 개 위의 낮은 쇠 드럼통에 스프링포를 얹은 기계입니다: 추를 단 사슬 그물을 적 하나에게 쏘면, 그 적은 4초 동안 움직이거나 능력을 쓸 수 없습니다(사거리 안의 대상은 여전히 공격할 수 있습니다). 붙잡힌 비행 유닛은 그동안 땅으로 내려와 무엇이든 공격할 수 있게 됩니다. 스스로 사거리 안에서 아직 붙잡히지 않은 가장 위험한 적을 고릅니다(우클릭으로 직접 고를 수 있습니다). 재장전이 길고 자신은 약하니 전열 뒤에 두세요. 그물 사거리는 침뱉이의 침과 비슷하며, 탈진기에서 연구하는 긴 사슬을 갖추면 머스킷병의 사격보다 멀리 닿습니다. 탈진기가 가동된 뒤 톱니 연결망에 주태엽이 있는 경공방에서 만듭니다. 장력이 듭니다.
+
+> The Clockwork's tech building: it unlocks the Springer and holds the Tension research: HIGH LEAP (Springers jump up), SHIELD WALL (the Clock Soldiers' SHIELD FORWARD) and LONG CHAIN (the Netters' reach). It uses Tension, so it needs a Mainspring anywhere in its gear network (Tension flows through every meshed ring), and it must stay linked to the gear field: else it stands idle (NEEDS MAINSPRING). Needs a Light Works.
+ko 태엽의 기술 건물: 스프링병을 해금하고 장력 연구를 맡습니다: 높이뛰기(스프링병이 위로 도약), 방패벽(태엽병의 방패 전방), 긴 사슬(그물병의 사거리). 장력을 쓰므로 톱니 연결망 어딘가에 주태엽이 있어야 하며(장력은 맞물린 모든 바퀴를 타고 흐릅니다), 톱니바퀴 지대에 계속 연결되어 있어야 합니다. 그렇지 않으면 멈춰 섭니다(주태엽 필요). 경공방이 필요합니다.
+
+> The Clockwork's barracks for the light machines: a long hall that assembles Clock Soldiers on a hanging line, and Springers and Netters once an Escapement works and its gear network has a Mainspring (they cost Tension). On its SMALL gear it trains 15% faster, on its BIG gear 15% slower. Must stay linked to the gear field.
+ko 가벼운 기계를 만드는 태엽의 병영: 매달린 조립 줄에서 태엽병을 조립하는 긴 공방이며, 탈진기가 가동되고 톱니 연결망에 주태엽이 있으면 스프링병과 그물병도 만듭니다(장력이 듭니다). 작은 톱니바퀴에서는 15% 빨리, 큰 톱니바퀴에서는 15% 느리게 훈련합니다. 톱니바퀴 지대에 계속 연결되어 있어야 합니다.
+
+> The machine's plain front-line soldier: a clock-hand sword and a pocket-watch-cover shield. Quick on its feet but light. SHIELD FORWARD (once SHIELD WALL is researched at the Escapement) raises the shield in front: slower, but tougher, and much tougher against shots from the front. Made at the Light Works.
+ko 기계의 평범한 최전선 병사: 시곗바늘 검과 회중시계 뚜껑 방패를 듭니다. 발이 빠르지만 가볍습니다. 방패 전방(탈진기에서 방패벽 연구 후)으로 방패를 앞으로 들면 느려지지만 더 튼튼해지며, 정면 사격에는 훨씬 튼튼해집니다. 경공방에서 만듭니다.
+
+> Research SHIELD WALL at an Escapement first.
+ko 먼저 탈진기에서 방패벽을 연구하세요.
+
+> (Needs SHIELD WALL at the Escapement.)
+ko (탈진기의 방패벽 필요.)
+
+> ; HIGH LEAP, SHIELD WALL and LONG CHAIN are researched here
+ko ; 높이뛰기, 방패벽, 긴 사슬을 이곳에서 연구합니다
+
+> %s researches Long Chain: its %s Netters throw their nets from further back.
+ko %s: 긴 사슬 연구. 그물병 %s기가 더 뒤에서 그물을 던집니다.

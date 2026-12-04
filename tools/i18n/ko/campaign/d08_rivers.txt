@@ -1,0 +1,415 @@
+# Korean for tools/i18n/campaign/d08_rivers.txt (see docs/more_languages.md)
+
+> The Barra's Town Hall
+ko 바하의 시청
+
+> Our Lady of the Conception
+ko 원죄 없이 잉태되신 성모 성당
+
+> The lower town
+ko 아랫마을
+
+> The Barra's palisade
+ko 바하의 목책
+
+> The church on the bluff must stand.
+ko 절벽 위의 교회가 버텨야 합니다.
+
+> The Barra's Town Hall must stand.
+ko 바하의 시청이 버텨야 합니다.
+
+> NAZARÉ: take the column north up the bank trail to the village. Walk a man up to each group of its people (the chapel, the houses, the fields): they then go to Benedito's canoes on the beach by themselves. {out_n} of {vill_n} away.
+ko 나자레: 대열을 이끌고 강둑 길을 따라 북쪽 마을로 가십시오. 마을 사람들의 각 무리(예배당, 집들, 밭)에 한 명씩 보내십시오. 그러면 그들이 스스로 해변의 베네디투 카누로 갑니다. {out_n} / {vill_n} 탈출.
+
+> Nazaré: a man to each group; they go to the canoes. {out_n} of {vill_n} away.
+ko 나자레: 각 무리에 한 명씩. 그들은 카누로 갑니다. {out_n} / {vill_n} 탈출.
+
+> The forward Mother across the river roots in {clock:nazare}: then the creatures come over the rapids in numbers.
+ko 강 건너 전진 둥지어미가 뿌리내리기까지 {clock:nazare}: 그 뒤로는 짐승들이 떼로 급류를 건너옵니다.
+
+> THE BLUFF: bring the column home down the bank trail. The creatures come over the shallows in waves: hold the lower town by the river and the three gates of the bluff. Train Musketeers at the Barracks; your Labourers mend the palisade.
+ko 절벽: 대열을 강둑 길로 데리고 돌아오십시오. 짐승들이 여울을 건너 차례로 몰려옵니다. 강가의 아랫마을과 절벽의 세 문을 지키십시오. 병영에서 머스킷병을 훈련하고, 일꾼들이 목책을 수리합니다.
+
+> The bluff: hold the lower town and the three gates. Wave {wave_n} of 5.
+ko 절벽: 아랫마을과 세 문을 지키십시오. 공격대 {wave_n} / 5.
+
+> THE FORWARD MOTHERS: two more walk down the far bank to root on it; every one rooted puts more creatures in every wave. Cross a shallows with the Dragoons and kill one while she walks ({fwd_killed} killed, {fwd_rooted} rooted).
+ko 전진 둥지어미: 두 마리가 더 건너편 강둑을 따라 내려와 뿌리내리려 합니다. 하나가 뿌리내릴 때마다 모든 공격대에 짐승이 늘어납니다. 용기병으로 여울을 건너 걸어가는 중에 처치하십시오(처치 {fwd_killed}, 뿌리내림 {fwd_rooted}).
+
+> Kill a forward Mother before she roots: {fwd_killed} killed, {fwd_rooted} rooted.
+ko 전진 둥지어미가 뿌리내리기 전에 처치하십시오: 처치 {fwd_killed}, 뿌리내림 {fwd_rooted}.
+
+> THE GREAT WAVE: it comes over the Barra shallows in the dark. Break it, or hold the bluff until first light.
+ko 대공세: 어둠 속에서 바하 여울을 건너옵니다. 격파하거나 첫 햇빛까지 절벽을 지키십시오.
+
+> First light in {clock:dawn}.
+ko 첫 햇빛까지 {clock:dawn}.
+
+> Hold the church and the Town Hall until the floods fall: {clock:floods}.
+ko 홍수가 물러날 때까지 교회와 시청을 지키십시오: {clock:floods}.
+
+> At least one of your forward Mothers must live.
+ko 전진 둥지어미 중 적어도 하나는 살아남아야 합니다.
+
+> NAZARÉ: the village across the rapids is emptying into Benedito's canoes. Cross the rapids with your Raptors and catch its people before they are away.
+ko 나자레: 급류 건너 마을 사람들이 베네디투의 카누로 빠져나가고 있습니다. 랩터로 급류를 건너 그들이 떠나기 전에 붙잡으십시오.
+
+> THE FAR BANK: walk your second Mother down the far bank and ROOT her in the clearing opposite the Barra (south-west of it, across the Barra shallows). Her swamp then reaches the river.
+ko 건너편 강둑: 두 번째 둥지어미를 건너편 강둑을 따라 걸어 내려가게 해 바하 맞은편 공터(바하 여울 건너 남서쪽)에 뿌리내리게 하십시오. 그러면 그 늪이 강까지 닿습니다.
+
+> BREAK THE BARRA: kill the two guns on the bluff's river edge and break the church ({guns_left} guns left). Brutes break palisades; GROW a Mother to stage 3 for them.
+ko 바하 격파: 절벽 강가의 대포 두 문을 없애고 교회를 부수십시오(남은 대포 {guns_left}). 야수는 목책을 부숩니다. 야수를 얻으려면 둥지어미를 3단계로 성장시키십시오.
+
+> Kill the two guns ({guns_left} left) and break the church.
+ko 대포 두 문(남은 {guns_left})을 없애고 교회를 부수십시오.
+
+> The floods fall in {clock:floods}: then the far bank dries and the Barra holds.
+ko 홍수가 물러나기까지 {clock:floods}: 그러면 건너편 강둑이 마르고 바하는 버팁니다.
+
+> The Rio Negro in the floods of 2778. The swarm comes down the rivers; Valadares brings Nazaré's people out and holds the Barra on its bluff.
+ko 2778년 홍수 속의 네그루강. 무리가 강을 타고 내려옵니다. 발라다르스는 나자레 사람들을 데려 나오고 절벽 위의 바하를 지킵니다.
+
+> Valadares and the Barra do Rio Negro: the column, the garrison on the bluff, two guns, the church; Nazaré's people upriver.
+ko 발라다르스와 바하 두 히우 네그루: 대열, 절벽 위의 수비대, 대포 두 문, 교회. 상류에는 나자레 사람들.
+
+> The Brood coming down the rivers in the floods: forward Mothers rooting on the far bank, and what they lay.
+ko 홍수 속에 강을 타고 내려오는 브루드: 건너편 강둑에 뿌리내리는 전진 둥지어미들과 그들이 낳는 것들.
+
+> The Barra's sergeant
+ko 바하의 중사
+
+> Three years after the island, the floods came higher than the last. The swarm came down with them.
+ko 섬의 일이 있고 3년 뒤, 홍수는 지난번보다 높이 차올랐습니다. 무리도 함께 내려왔지요.
+
+> Valadares held the Barra that season. This is his report, as he wrote it.
+ko 그 철에 발라다르스는 바하를 지켜 냈소. 이것은 그가 쓴 그대로의 보고서요.
+
+> He told me later he had seen the first of them on the plateau, years before. He knew them at once.
+ko 그는 훗날, 몇 해 전 고원에서 그것들의 첫 무리를 보았다고 내게 말했소. 그는 단번에 알아보았지.
+
+> The Rio Negro, the floods of 2778. Every town above the Barra was empty by Lent.
+ko 2778년 홍수 때의 네그루강. 사순절 무렵 바하 위쪽의 마을은 모두 비어 있었습니다.
+
+> Nazaré was the last. Its people had nowhere to go but our canoes.
+ko 나자레가 마지막이었습니다. 그곳 사람들은 우리 카누 말고는 갈 곳이 없었습니다.
+
+> Valadares wrote this down as it happened. Here is how it would have gone if the bluff had fallen.
+ko 발라다르스는 이 일을 일어난 그대로 적어 두었소. 만약 절벽이 함락되었다면 이렇게 흘러갔을 것이오.
+
+> The floods. Forward Mothers root on the far bank, and the ground creeps out from them toward the river.
+ko 홍수. 전진 둥지어미들이 건너편 강둑에 뿌리내리고, 그들의 땅이 강 쪽으로 번져 나옵니다.
+
+> Column, with me. Up the bank trail to Nazaré, and quickly. Benedito has the canoes at the beach.
+ko 종대, 나를 따르라. 강둑 길을 따라 나자레로, 서둘러. 베네디투가 물가에 카누를 대 놓았다.
+
+> Nazaré is north, up the bank trail. Its people are in three groups: by the chapel, in the houses, in the fields. Walk any of your men up to a group and it goes to the canoes by itself.
+ko 나자레는 북쪽, 강둑 길 위에 있습니다. 주민들은 세 무리로 나뉘어 있습니다: 예배당 옆, 집 안, 밭. 아무 병사나 한 무리에게 걸어가면 그 무리는 스스로 카누로 향합니다.
+
+> The Barra is yours as well: Labourers on the Farms, Musketeers from the Barracks. The waves will come here when Nazaré is out.
+ko 바하도 당신이 맡습니다: 농장에는 일꾼을, 병영에서는 머스킷병을. 나자레 주민이 빠져나가면 공격대가 이곳으로 옵니다.
+
+> I drew their road down from the plateau myself. They will cross where the river is shallow: the rapids, the middle, the Barra.
+ko 고원에서 내려오는 그들의 길은 내가 직접 그렸다. 그들은 강이 얕은 곳으로 건널 것이다: 급류, 중간 여울, 바하.
+
+> My map of the plateau is under seal in Rome. I will learn their road the hard way, as they come.
+ko 내 고원 지도는 로마에 봉인되어 있다. 그들이 오는 대로, 그들의 길을 어렵게 배울 수밖에 없겠군.
+
+> Senhor, I am the last of the plateau's party still on the river. Let us not lose anyone else.
+ko 세뇨르, 고원 탐사대 중 아직 이 강에 남은 건 저뿐입니다. 더는 아무도 잃지 맙시다.
+
+> The people by the chapel take up their bundles and go down to the beach.
+ko 예배당 옆 사람들이 보따리를 챙겨 물가로 내려갑니다.
+
+> The families in the houses come out and go down to the beach.
+ko 집 안에 있던 가족들이 나와 물가로 내려갑니다.
+
+> The people in the manioc fields leave their baskets and run for the beach.
+ko 만디오카 밭의 사람들이 바구니를 버리고 물가로 달려갑니다.
+
+> The first are in the canoes, Senhor. I can take them all, if they get here.
+ko 첫 무리가 카누에 탔습니다, 세뇨르. 여기까지만 오면 모두 태울 수 있습니다.
+
+> Creatures come over the rapids from the far bank, after the people. Keep your men between them and the villagers.
+ko 건너편 강둑에서 생물들이 사람들을 쫓아 급류를 건너옵니다. 병사들을 그들과 마을 사람들 사이에 두십시오.
+
+> Across the river the forward Mother roots. Her ground creeps toward the water, and more come over the rapids.
+ko 강 건너에서 전진 둥지어미가 뿌리내립니다. 그 땅이 물가로 번지고, 더 많은 것들이 급류를 건너옵니다.
+
+> I cannot wait much longer, Senhor! Whoever is not on the beach stays.
+ko 더는 오래 못 기다립니다, 세뇨르! 물가에 없는 사람은 남게 됩니다.
+
+> We are away! Down to the Barra, Senhor. Do not stay up here.
+ko 출발합니다! 바하로 내려가십시오, 세뇨르. 여기 머물지 마십시오.
+
+> Some of Nazaré's people did not reach the beach. They went into the forest, and nobody saw them again.
+ko 나자레 주민 일부는 물가에 닿지 못했습니다. 그들은 숲으로 들어갔고, 다시는 아무도 그들을 보지 못했습니다.
+
+> Back to the Barra, all of you. Down the trail. They will be at the shallows before us.
+ko 모두 바하로 돌아간다. 길을 따라 내려가라. 놈들이 우리보다 먼저 여울에 닿을 것이다.
+
+> Senhor Valadares! Creatures on the far bank, opposite the lower town. The guns are loaded.
+ko 발라다르스 세뇨르! 아랫마을 맞은편 강둑에 생물들이 있습니다. 포는 장전되어 있습니다.
+
+> They come in waves, over the Barra shallows into the lower town and over the middle shallows down the bank trail. The guns on the bluff reach the shallows.
+ko 그들은 공격대로 몰려옵니다. 바하 여울을 건너 아랫마을로, 중간 여울을 건너 강둑 길을 따라 내려옵니다. 절벽 위의 포는 여울까지 닿습니다.
+
+> A forward Mother walks down the far bank to root. Rooted, her ground creeps, and every wave grows by what she lays. Cross a shallows with the Dragoons and kill her on the way.
+ko 전진 둥지어미 하나가 뿌리내리려고 건너편 강둑을 따라 내려갑니다. 뿌리내리면 그 땅이 번지고, 공격대마다 그녀가 낳은 만큼 커집니다. 용기병으로 여울을 건너 가는 길에 그녀를 죽이십시오.
+
+> Another forward Mother sets off down the far bank, toward the clearing opposite the Barra.
+ko 또 다른 전진 둥지어미가 건너편 강둑을 따라 바하 맞은편 빈터로 향합니다.
+
+> A forward Mother has rooted on the far bank. More will come in every wave now.
+ko 전진 둥지어미 하나가 건너편 강둑에 뿌리내렸습니다. 이제 공격대마다 더 많이 몰려올 것입니다.
+
+> A forward Mother is dead before she could root. The waves stay smaller.
+ko 전진 둥지어미가 뿌리내리기 전에 죽었습니다. 공격대는 작게 유지됩니다.
+
+> Good. Back over the water before the next wave.
+ko 좋다. 다음 공격대가 오기 전에 물을 건너 돌아와라.
+
+> A wave is coming over the shallows.
+ko 공격대가 여울을 건너옵니다.
+
+> Flyers over the river, straight at the bluff: Storm Challengers, the grown young of the flying Sire. They need no shallows. Muskets up; the guns' canister reaches them too.
+ko 강 위로 비행 유닛이 절벽을 향해 곧장 날아옵니다: 날아다니는 아비의 다 자란 새끼, 폭풍 도전자입니다. 그들에겐 여울이 필요 없습니다. 머스킷을 들어라. 포의 산탄도 그들에게 닿습니다.
+
+> On the plateau the flyers were small. These have grown.
+ko 고원에서는 날짐승들이 작았다. 이것들은 다 자랐군.
+
+> A house in the lower town is burning, Senhor!
+ko 아랫마을의 집 한 채가 불타고 있습니다, 세뇨르!
+
+> Labourers to the palisade. Mend what they break.
+ko 일꾼들은 목책으로. 놈들이 부수는 것을 고쳐라.
+
+> Dusk. On the far bank they are gathering, more than in any wave before.
+ko 해 질 녘. 건너편 강둑에 놈들이 모여듭니다. 어느 공격대보다도 많습니다.
+
+> Senhor. Your men brought this from the fazenda's ruins. The Doctor's lure book.
+ko 세뇨르. 부하들이 파젠다 폐허에서 이것을 가져왔습니다. 박사의 유인 책입니다.
+
+> Senhor. The Doctor left this at the Barra's warehouse for his passage downriver. His lure book.
+ko 세뇨르. 박사가 강을 내려가는 뱃삯 대신 바하 창고에 이것을 두고 갔습니다. 그의 유인 책입니다.
+
+> I know the old lure. A post on the far point, a jar on it, and they turn off their road into the flooded forest.
+ko 그 오래된 유인법은 압니다. 먼 곶에 말뚝을 박고 그 위에 항아리를 두면, 놈들이 길을 벗어나 물에 잠긴 숲으로 들어갑니다.
+
+> Rome ordered every one of these books burned.
+ko 로마는 이런 책을 모두 불태우라고 명했다.
+
+> No man should call them. Not even once. Into the fire with it.
+ko 누구도 놈들을 불러서는 안 된다. 단 한 번도. 불 속에 던져라.
+
+> The book burns. The whole wave will come over the Barra shallows: hold the lower town and the west gate.
+ko 책이 불탑니다. 공격대 전체가 바하 여울을 건너올 것입니다: 아랫마을과 서문을 지키십시오.
+
+> Once, for the town. Then it goes in the fire. Benedito, take two men and the canoe.
+ko 한 번만, 마을을 위해. 그다음엔 불 속에 넣는다. 베네디투, 두 사람과 카누를 데려가라.
+
+> Benedito sets the lure post on the far point. Part of the wave will turn off its road into the flooded forest.
+ko 베네디투가 먼 곶에 유인 말뚝을 세웁니다. 공격대 일부가 길을 벗어나 물에 잠긴 숲으로 들어갈 것입니다.
+
+> Rome ordered the books burned. This one too. We hold the Barra with what we have.
+ko 로마는 책들을 불태우라 명했습니다. 이것도 마찬가지입니다. 우리는 가진 것으로 바하를 지킵니다.
+
+> Night. The great wave comes down to the far bank.
+ko 밤. 거대한 공격대가 건너편 강둑으로 내려옵니다.
+
+> The great wave goes into the water at the Barra shallows.
+ko 거대한 공격대가 바하 여울에서 물로 들어섭니다.
+
+> Half the wave turns toward the far point, past it, into the flooded forest.
+ko 공격대의 절반이 먼 곶 쪽으로 방향을 틀어, 곶을 지나 물에 잠긴 숲으로 들어갑니다.
+
+> The water closes over their road. They do not come out of the flooded forest tonight.
+ko 물이 그들의 길을 덮습니다. 오늘 밤 그들은 물에 잠긴 숲에서 나오지 않습니다.
+
+> Here they come! Canister, at the shallows!
+ko 온다! 산탄, 여울을 겨눠라!
+
+> The great wave is broken. What is left of it goes back into the dark.
+ko 거대한 공격대가 무너졌습니다. 남은 것들은 어둠 속으로 물러갑니다.
+
+> First light. The far bank is quiet; the swarm has gone back into the flooded forest.
+ko 동틀 녘. 건너편 강둑은 조용합니다. 무리는 물에 잠긴 숲으로 돌아갔습니다.
+
+> The Barra stands. Ring the bell, sergeant. Then count the houses.
+ko 바하는 버텼다. 종을 울려라, 중사. 그다음 집들을 세어라.
+
+> I am hit. Keep the line, keep the line.
+ko 맞았다. 전열을 지켜라, 전열을 지켜.
+
+> The bluff is broken. The Barra is lost.
+ko 절벽이 무너졌습니다. 바하를 잃었습니다.
+
+> Your forward Mother is rooted across the rapids from Nazaré, your Sires by her. Lay eggs on her card; the grubs make Rootmaws on her swamp for food.
+ko 전진 둥지어미가 나자레 맞은편 급류 너머에 뿌리내려 있고, 아비들이 그 곁에 있습니다. 둥지어미의 카드에서 알을 낳으십시오. 유충들이 그녀의 늪에 뿌리아귀를 만들어 먹이를 얻습니다.
+
+> Your second Mother waits on the far bank's middle. Walk her south and root her opposite the Barra.
+ko 두 번째 둥지어미가 건너편 강둑 중간에서 기다립니다. 남쪽으로 걸어가 바하 맞은편에 뿌리내리게 하십시오.
+
+> THE STORM CHALLENGER: the Storm Sire is rooted by your Mother. Pick a Hatchling and MATURE it: it moults into a Storm Challenger, a flyer that bites the ground too. It needs no shallows: it flies straight over the river at the guns. UPDRAFT, on the Storm Sire's card, makes every flyer faster.
+ko 폭풍 도전자: 폭풍 아비가 둥지어미 곁에 뿌리내려 있습니다. 새끼 와이번을 골라 성숙시키십시오. 허물을 벗고 폭풍 도전자가 됩니다. 지상도 무는 비행 유닛입니다. 여울이 필요 없이 강 위로 곧장 포를 향해 날아갑니다. 폭풍 아비의 카드에 있는 상승 기류는 모든 비행 유닛을 빠르게 합니다.
+
+> Nazaré's people reach the canoes and are gone down the river.
+ko 나자레 주민들이 카누에 닿아 강을 따라 떠났습니다.
+
+> A Mother roots opposite the Barra. Her swamp reaches the water.
+ko 둥지어미가 바하 맞은편에 뿌리내립니다. 그녀의 늪이 물가까지 닿습니다.
+
+> Canoes come up from downriver: more men for the Barra.
+ko 하류에서 카누들이 올라옵니다: 바하를 위한 증원 병력입니다.
+
+> A gun on the bluff is silent.
+ko 절벽 위의 포 하나가 침묵했습니다.
+
+> The guns are silent and the church is down. The bluff is the swarm's.
+ko 포는 침묵했고 교회는 무너졌습니다. 절벽은 무리의 것이 되었습니다.
+
+> The floods fall. The far bank dries, and the Barra still stands.
+ko 홍수가 물러갑니다. 건너편 강둑은 마르고, 바하는 여전히 버티고 있습니다.
+
+> We held the bluff. Nazaré's people slept in the church, the canoes on the bank below.
+ko 우리는 절벽을 지켰다. 나자레 주민들은 교회에서 잤고, 카누는 아래 강둑에 있었다.
+
+> The lower town stood. Every roof.
+ko 아랫마을은 버텼다. 지붕 하나 빠짐없이.
+
+> The lower town burned. We held only what stood on the bluff.
+ko 아랫마을은 불탔다. 우리는 절벽 위에 선 것만 지켰다.
+
+> I burned the book with my own hand, as Rome ordered.
+ko 로마가 명한 대로, 나는 내 손으로 그 책을 불태웠다.
+
+> I used the book once. Then I burned it. I have confessed it.
+ko 나는 그 책을 한 번 썼다. 그리고 불태웠다. 그 일은 고해했다.
+
+> He held the river for me that year. He did it with muskets, and once, with Lindqvist's book.
+ko 그해 그는 나를 위해 강을 지켰소. 머스킷으로, 그리고 한 번은 린드크비스트의 책으로.
+
+> He held the river for me that year with muskets alone. He never once opened that book.
+ko 그해 그는 오직 머스킷만으로 나를 위해 강을 지켰소. 그 책은 단 한 번도 펼치지 않았지.
+
+> The swarm did not go back up the rivers. It stayed in the flooded forest, and came again with the next floods.
+ko 무리는 강을 거슬러 돌아가지 않았소. 물에 잠긴 숲에 머물렀다가, 다음 홍수와 함께 다시 왔지.
+
+> That is not how it went. Valadares held the bluff. But I have kept this page.
+ko 그렇게 되지는 않았소. 발라다르스는 절벽을 지켰지. 하지만 이 장은 남겨 두었소.
+
+> The church burned on the bluff. The swarm's ground crept over the Barra by the dry season.
+ko 절벽 위의 교회는 불탔소. 건기가 되자 무리의 땅이 바하를 뒤덮었지.
+
+> The Barra do Rio Negro, where the black river meets the brown, the floods of 2778.
+ko 검은 강과 갈색 강이 만나는 바하 두 히우 네그루, 2778년 홍수.
+
+> Nazaré, the canoes.
+ko 나자레, 카누.
+
+> The lure book, by the fire.
+ko 불가의 유인 책.
+
+> The bluff at first light.
+ko 동틀 녘의 절벽.
+
+> The Rio Negro, the floods of 2778. You are Valadares and the Barra do Rio Negro: a column at the north gate, the garrison on the bluff, two guns and the town.
+ko 2778년 홍수 때의 네그루강. 당신은 발라다르스와 바하 두 히우 네그루입니다: 북문의 종대, 절벽 위의 수비대, 포 두 문과 마을.
+
+> First take the column up the bank trail to Nazaré and send its people to Benedito's canoes. Then come home: the swarm crosses the shallows in waves.
+ko 먼저 종대를 이끌고 강둑 길을 따라 나자레로 가서 주민들을 베네디투의 카누로 보내십시오. 그다음 돌아오십시오. 무리가 공격대를 이루어 여울을 건넙니다.
+
+> At dusk you will decide what to do with Lindqvist's lure book. The church and the Town Hall must stand.
+ko 해 질 녘에 린드크비스트의 유인 책을 어떻게 할지 정하게 됩니다. 교회와 시청은 버텨야 합니다.
+
+> The Rio Negro, the floods of 2778. You are the swarm: two forward Mothers on the far bank, their Sires, and what they lay.
+ko 2778년 홍수 때의 네그루강. 당신은 무리입니다: 건너편 강둑의 전진 둥지어미 둘, 그들의 아비들, 그리고 그들이 낳는 것들.
+
+> Catch Nazaré's people before the canoes take them, root a Mother opposite the Barra, and break the Barra: its two guns and its church, before the floods fall.
+ko 카누가 데려가기 전에 나자레 주민들을 잡고, 바하 맞은편에 둥지어미를 뿌리내리고, 홍수가 물러가기 전에 바하의 포 두 문과 교회를 부수십시오.
+
+> The Barra Holds
+ko 바하가 버티다
+
+> Of Nazaré's {vill_n} people, {out_n} came down the river. {q_left} of the lower town's {q_n} houses stand.
+ko 나자레 주민 {vill_n}명 중 {out_n}명이 강을 따라 내려왔습니다. 아랫마을 집 {q_n}채 중 {q_left}채가 남아 있습니다.
+
+> The lure book was used once, then burned.
+ko 유인 책은 한 번 쓰인 뒤 불태워졌습니다.
+
+> The Bluff Falls
+ko 절벽이 함락되다
+
+> The guns are silent and the church is down. Of Nazaré's {vill_n} people, {out_n} got away.
+ko 포는 침묵했고 교회는 무너졌습니다. 나자레 주민 {vill_n}명 중 {out_n}명이 빠져나갔습니다.
+
+> THE LURE BOOK
+ko 유인 책
+
+> BURN IT
+ko 불태운다
+
+> Rome's order. The whole great wave comes over the Barra shallows tonight: the Barra holds by arms.
+ko 로마의 명령입니다. 오늘 밤 거대한 공격대 전체가 바하 여울을 건너옵니다: 바하는 무력으로 버팁니다.
+
+> USE IT ONCE
+ko 한 번만 쓴다
+
+> Benedito sets the old lure on the far point: half the great wave turns into the flooded forest. Then the book burns.
+ko 베네디투가 먼 곶에 오래된 유인물을 설치합니다: 거대한 공격대의 절반이 물에 잠긴 숲으로 방향을 틉니다. 그 뒤 책은 불태워집니다.
+
+> NEW: THE STORM CHALLENGER. MATURE a Hatchling and it moults into a young Storm Sire: a flyer that bites the ground as well as the air. It needs no shallows: it flies straight over the river at the guns. The Storm Sire rooted by a Mother fathers the Hatchlings.
+ko 신규: 폭풍 도전자. 새끼 와이번을 성숙시키면 허물을 벗고 어린 폭풍 아비가 됩니다: 공중뿐 아니라 지상도 무는 비행 유닛입니다. 여울이 필요 없이 강 위로 곧장 포를 향해 날아갑니다. 둥지어미 곁에 뿌리내린 폭풍 아비가 새끼 와이번의 아비가 됩니다.
+
+> NEW: UPDRAFT. Research it on the Storm Sire's card: every flyer of the swarm, the Storm Challengers and the Hatchlings, flies faster. Over the water they are on the bluff before the guns can turn.
+ko 신규: 상승 기류. 폭풍 아비의 카드에서 연구하십시오: 무리의 모든 비행 유닛, 폭풍 도전자와 새끼 와이번이 더 빨리 납니다. 물 위로 날아 포가 돌아서기도 전에 절벽에 닿습니다.
+
+> NEW: PACK HUNT. Research it on the Tyrant Sire's card: Raptors, Tyrant Challengers and the Sire run faster; a Raptor then outruns a horse. Catch the people before the canoes.
+ko 신규: 무리 사냥. 폭군 아비의 카드에서 연구하십시오: 랩터, 폭군 도전자, 아비가 더 빨리 달립니다. 그러면 랩터가 말보다 빠릅니다. 카누보다 먼저 사람들을 잡으십시오.
+
+> A forward Mother
+ko 전진 둥지어미
+
+> A Brood Mother of the swarm, walking down the far bank to root on it.
+ko 건너편 강둑을 따라 내려가 뿌리내리려는 무리의 둥지어미입니다.
+
+> The sergeant of the Barra's garrison, twenty years on the Rio Negro.
+ko 네그루강에서 20년을 보낸 바하 수비대의 중사입니다.
+
+> Valadares' Quarters at the Barra
+ko 바하의 발라다르스 숙소
+
+> After the floods the Naturalist's chart is in a Crown hand: Valadares' quarters in the fort at the Barra, the swarm's spread inked in green.
+ko 홍수가 지난 뒤 박물학자의 해도는 왕관 측의 손에 있습니다: 바하 요새의 발라다르스 숙소, 무리가 번진 곳이 초록 잉크로 그려져 있습니다.
+
+> Valadares' quarters in the fort at the Barra: the chart on the table, the river through the window.
+ko 바하 요새의 발라다르스 숙소: 탁자 위의 해도, 창밖의 강.
+
+> VALADARES
+ko 발라다르스
+
+> The floods are going down. Their ground does not.
+ko 홍수는 물러가고 있소. 놈들의 땅은 그렇지 않지.
+
+> Every forward Mother roots a little nearer each season. A mile a week, in the floods.
+ko 전진 둥지어미들은 철마다 조금씩 더 가까이 뿌리내리오. 홍수 때면 한 주에 1마일씩.
+
+> I burned the book. I would burn it again. I do not sleep well.
+ko 나는 그 책을 불태웠소. 다시라도 불태울 것이오. 잠은 잘 오지 않소.
+
+> I used the book once. The confessor gave me a penance, and I have done it.
+ko 나는 그 책을 한 번 썼소. 고해 신부가 보속을 주었고, 나는 그것을 다 마쳤소.
+
+> Nazaré's people are in the church. All of them. The vicar counts them at every Mass.
+ko 나자레 주민들은 교회에 있소. 전부. 주임 신부가 미사 때마다 그들을 세지.
+
+> Some of Nazaré never reached the beach. I write their names in the report, one by one.
+ko 나자레 사람들 일부는 끝내 물가에 닿지 못했소. 나는 보고서에 그들의 이름을 하나하나 적고 있소.
+
+> The lower town burned. We are rebuilding it on the bluff, inside the palisade.
+ko 아랫마을은 불탔소. 우리는 그것을 절벽 위, 목책 안에 다시 짓고 있소.
+
+> Lindqvist is somewhere downriver. Rome wants him. So do I.
+ko 린드크비스트는 하류 어딘가에 있소. 로마가 그를 원하오. 나도 마찬가지고.
+
+> The bluff fell in that telling. In mine it stood, and I was on it.
+ko 그 이야기에서는 절벽이 무너졌지. 내 이야기에서는 버텼고, 나는 그 위에 있었소.

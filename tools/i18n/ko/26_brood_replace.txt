@@ -1,0 +1,70 @@
+# Korean for tools/i18n/26_brood_replace.txt (see docs/more_languages.md)
+
+> A swarm of reptiles with no buildings. The Brood Mother lays every egg and is the Brood's life: kill her and it is out. Grubs carry food from Rootmaws to her (the farther, the richer) and turn into rooting creatures: Rootmaws, Mound Turtles for supply and the Sires that father her warriors. Rooted creatures are its buildings; uprooted they walk. Spoils come from the fallen and from offerings. Supply cap 200.
+ko 건물이 없는 파충류 무리입니다. 둥지어미가 모든 알을 낳으며 브루드의 생명입니다. 어미가 죽으면 탈락합니다. 유충은 뿌리아귀에게서 먹이를 어미에게 나르고(멀수록 풍부), 뿌리내리는 생물로 변합니다: 뿌리아귀, 보급용 둔덕거북, 어미의 전사들을 수정시키는 아비. 뿌리내린 생물이 건물이며, 뿌리 뽑히면 걸어 다닙니다. 사체는 쓰러진 자와 제물에서 얻습니다. 보급 한도 200.
+
+> Carries food from Rootmaws (and food piles) to the Brood Mother: the farther the trip, the more it pays. BUILD (B): it turns into a Rootmaw, a Mound Turtle or a Sire where you pick (the grub is used up). HARVEST: it wraps bodies and carries them to her as spoils.
+ko 뿌리아귀(와 먹이 더미)에서 둥지어미에게 먹이를 나릅니다. 멀리 나를수록 더 많이 줍니다. 건설(B): 고른 곳에서 뿌리아귀, 둔덕거북 또는 아비로 변합니다(유충은 소모됩니다). 수확: 시체를 감싸 사체로 어미에게 나릅니다.
+
+> Carries food from Rootmaws and food piles to the Brood Mother (longer trips pay more). BUILD turns it into a Rootmaw, a Mound Turtle or a Sire.
+ko 뿌리아귀와 먹이 더미에서 둥지어미에게 먹이를 나릅니다(멀리 나를수록 더 많이 줌). 건설로 뿌리아귀, 둔덕거북 또는 아비로 변합니다.
+
+> The heart of the Brood: if she dies, you lose. Only she lays eggs, walking or rooted: every unit hatches from them. Grubs bring her the food. ROOT her for armour and less damage, swamp around her and faster healing; rooted she cannot attack. GROW her (rooted) for more eggs and faster laying; Sires near her and Mound Turtles on new ground make her lay faster too.
+ko 브루드의 심장입니다. 어미가 죽으면 패배합니다. 알은 어미만 낳으며, 걸을 때도 뿌리내렸을 때도 낳습니다. 모든 유닛이 그 알에서 부화합니다. 유충이 어미에게 먹이를 가져옵니다. 뿌리내리기로 갑옷과 피해 감소, 주변의 늪, 빠른 회복을 얻지만 뿌리내리면 공격할 수 없습니다. (뿌리내린 채) 성장시키면 알이 늘고 산란이 빨라집니다. 곁의 아비들과 새 땅의 둔덕거북도 산란을 빠르게 합니다.
+
+> Not in the Brood yet.
+ko 아직 브루드에 없습니다.
+
+> It grows into a %s (MATURE: the Brood Mother at stage %d).
+ko %s(으)로 자랍니다 (성숙: 둥지어미 %d단계).
+
+> It has the old Brood in it (before v0.18.0), which is no longer in the game.
+ko 이제 게임에 없는 옛 브루드(v0.18.0 이전)가 들어 있습니다.
+
+> Your saved match can't be continued.
+ko 저장된 경기를 이어서 할 수 없습니다.
+
+> Tap where new workers go to work
+ko 새 일꾼이 일하러 갈 곳을 누르세요
+
+> Then pick where new workers go to work.
+ko 그다음 새 일꾼이 일하러 갈 곳을 고르세요.
+
+> Destroy every enemy building to win (the Brood has none: kill its Brood Mother).
+ko 적의 모든 건물을 파괴하면 승리합니다(브루드는 건물이 없으니 둥지어미를 죽이세요).
+
+> Each faction builds its own economy. Every Town Hall or Clocktower allows only so many economy structures nearby, and every faction's land runs out in time, so expanding to a new hall spot (for the Brood, new ground for its Rootmaws) is how you grow, and the expansions are what you fight over.
+ko 진영마다 경제를 다르게 꾸립니다. 시청이나 시계탑마다 주변에 지을 수 있는 경제 건물 수가 정해져 있고, 모든 진영의 땅은 언젠가 바닥납니다. 그래서 새 본진 건물 자리(브루드는 뿌리아귀를 위한 새 땅)로 확장하는 것이 성장하는 길이며, 확장 기지가 바로 싸움의 대상입니다.
+
+> Efficiency: over each of your economy buildings a small bar shows how well it's working right now, as a %: its workers against its full crew, times what's left of its base's reserve (soil, saltpetre or ore: 100% fresh, down to what spent land still pays). Green is 80% or more, then yellow, then red. Select the building to see the breakdown.
+ko 효율: 각 경제 건물 위의 작은 막대가 지금 얼마나 잘 일하는지 %로 보여 줍니다. 정원 대비 일꾼 수에 기지 매장량(지력, 초석 또는 광석: 새 땅 100%, 고갈된 땅이 주는 만큼까지)의 남은 비율을 곱한 값입니다. 80% 이상은 초록, 그다음 노랑, 빨강입니다. 건물을 선택하면 자세한 내역을 볼 수 있습니다.
+
+> Bodies: the fallen lie where they fell with the health they had in life (a rider's with his horse's) and rot away, slowly at first and twice as fast with every minute they lie: a Raptor about 1:20, a Musketeer 2 minutes, a Brute 3:30. ATTACK GROUND (Ctrl+A, then a spot, or hold and drag a line to share it out) sets every unit that can attack on them until another order: guns and mortars blast them, shooters shoot along the line, melee units and workers walk up and strike them (workers slowly). A body brought to 0 is torn up: the Brood can't harvest it and a Missionary can't raise it (your own too). Ordinary fire at enemies leaves the bodies alone.
+ko 시체: 쓰러진 자는 살아 있을 때의 체력(기병은 말의 체력까지)을 지닌 채 그 자리에 누워 썩어 갑니다. 처음엔 천천히, 누워 있는 1분마다 두 배씩 빨라집니다: 랩터 약 1:20, 머스킷병 2분, 야수 3:30. 지면 공격(Ctrl+A 후 지점 선택, 또는 누른 채 선을 그어 나눠 맡기기)은 다른 명령이 있을 때까지 공격 가능한 모든 유닛을 시체에 붙입니다: 포와 박격포는 포격하고, 사격 유닛은 선을 따라 쏘며, 근접 유닛과 일꾼은 다가가 칩니다(일꾼은 느리게). 0이 된 시체는 찢겨 나가 브루드가 수확할 수 없고 선교사도 되살릴 수 없습니다(내 시체도 마찬가지). 적을 향한 일반 사격은 시체를 건드리지 않습니다.
+
+> Ghost sites: a placed building is a see-through ghost until it starts (Labourers begin, the crate lands). Anyone walks through it, it can't be attacked, and the enemy can't see it. When it starts, your units on it step aside; enemy units standing there block it, and after about 5 s it fails with all of its cost back ("Can't build there: the spot is blocked."). A Clockwork ghost whose Winder is no longer coming (sent elsewhere, stopped, killed, or it can't get there) goes too, all of its cost back; a Clockwork crate dropped on the way keeps its site.
+ko 예정지: 배치한 건물은 공사가 시작될 때까지(일꾼이 착수하거나 상자가 내려앉을 때까지) 반투명한 예정지입니다. 누구나 지나다닐 수 있고, 공격받지 않으며, 적은 볼 수 없습니다. 공사가 시작되면 그 위의 내 유닛은 비켜섭니다. 적 유닛이 서 있으면 막히며, 약 5초 뒤 비용을 전부 돌려받고 취소됩니다("그곳에 지을 수 없습니다: 자리가 막혔습니다."). 태엽공이 더는 오지 않는(다른 곳으로 보내졌거나, 멈췄거나, 죽었거나, 갈 수 없는) 태엽 예정지도 비용을 전부 돌려받고 사라집니다. 가는 도중 떨어뜨린 태엽 상자는 예정지를 유지합니다.
+
+> Skirmish: up to four players. Each computer player has a PLAN (Balanced, Rush, Economy, Timing attack, Air rush or Extreme rush for the Brood, or Random). Give players the same TEAM number to make them allies. BRUTAL AI never stops, micro-manages every fight and cheats (+50% income).
+ko 스커미시: 최대 4명. 컴퓨터 플레이어마다 계획이 있습니다(균형, 러시, 경제, 타이밍 공격, 브루드는 공중 러시나 극단 러시, 또는 무작위). 같은 팀 번호를 주면 동맹이 됩니다. 잔혹 컴퓨터는 멈추지 않고, 모든 전투를 세밀하게 조작하며, 부정행위를 합니다(수입 +50%).
+
+> The Brood has no buildings, only creatures. The Brood Mother is its heart: kill her and that side is out. Only she lays eggs, walking or rooted: pick a creature on her card. ROOT her for armour, less damage, healing and swamp round her; rooted she cannot attack, so get her up (UPROOT) to fight off a raid. GROW her, rooted, for more eggs and faster laying (stage 2, then stage 3).
+ko 브루드는 건물이 없고 생물만 있습니다. 둥지어미가 심장입니다. 어미가 죽으면 그 진영은 탈락합니다. 알은 어미만 낳으며, 걸을 때도 뿌리내렸을 때도 낳습니다: 어미의 카드에서 생물을 고르세요. 뿌리내리기로 갑옷, 피해 감소, 회복, 주변의 늪을 얻습니다. 뿌리내리면 공격할 수 없으니 습격을 막으려면 일으키세요(뿌리 뽑기). 뿌리내린 채 성장시키면 알이 늘고 산란이 빨라집니다(2단계, 그다음 3단계).
+
+> Rooted creatures are the Brood's buildings: armour, a footprint on the ground like a building's, a rally point, and they do not attack; UPROOT gets one up to walk (and fight). A grub's BUILD (B) turns it into one of them where you pick, like placing a building: it walks there, pays and morphs in its cocoon.
+ko 뿌리내린 생물이 브루드의 건물입니다: 갑옷, 건물처럼 땅을 차지하는 자리, 집결지가 있으며 공격하지 않습니다. 뿌리 뽑기로 일으키면 걸어 다닙니다(싸우기도 합니다). 유충의 건설(B)은 건물을 배치하듯 고른 곳에서 그중 하나로 바꿉니다: 그곳까지 걸어가 비용을 내고 고치 속에서 변태합니다.
+
+> Food: grubs carry food to the Mother from the Rootmaws, swamp lizards that root on fresh ground on your swamp and drink it (3,000 food in a circle 8 tiles round each; two circles may not overlap; her swamp holds 3 Rootmaws, each rooted Mound Turtle's 2, and gold marks show the best spots). The farther a Rootmaw is from her, the richer its food (up to two and a half times at 24 tiles or more): each trip pays more, it drinks its ground faster and it takes more grubs, so a far Rootmaw pays out its 3,000 sooner (and is harder to guard). UPROOT spills its food as a pile the grubs still collect; HAUL carries it, slowly, to new ground.
+ko 먹이: 유충은 뿌리아귀에게서 어미에게 먹이를 나릅니다. 뿌리아귀는 내 늪의 새 땅에 뿌리내려 그 땅을 빨아들이는 늪 도마뱀입니다(각각 반경 8칸 원에 먹이 3,000. 두 원은 겹칠 수 없습니다. 어미의 늪에 뿌리아귀 3기, 뿌리내린 둔덕거북마다 2기가 들어가며, 금색 표시가 가장 좋은 자리를 알려 줍니다). 뿌리아귀가 어미에게서 멀수록 먹이가 풍부합니다(24칸 이상에서 최대 2.5배). 한 번 나를 때 더 많이 주고, 땅을 더 빨리 빨아들이며, 유충이 더 많이 필요하므로 먼 뿌리아귀는 3,000을 더 빨리 내줍니다(지키기는 더 어렵습니다). 뿌리 뽑기를 하면 먹이가 더미로 쏟아지며 유충이 여전히 모을 수 있습니다. 운반은 그것을 천천히 새 땅으로 옮깁니다.
+
+> Supply and swamp: the Mother gives 16 supply and each ROOTED Mound Turtle 12 more, up to 200. A rooted turtle spreads swamp round it (a Rootmaw may root on any of your swamp, even far from home) and closes a ramp like a wall; rooted 15 tiles or more from her it makes her lay faster. Swamp heals and speeds the Brood.
+ko 보급과 늪: 어미는 보급 16을, 뿌리내린 둔덕거북은 각각 12를 더 주며 최대 200입니다. 뿌리내린 거북은 주변에 늪을 퍼뜨리고(뿌리아귀는 본진에서 멀더라도 내 늪 어디에든 뿌리내릴 수 있습니다) 벽처럼 경사로를 막습니다. 어미에게서 15칸 이상 떨어져 뿌리내리면 어미가 더 빨리 산란합니다. 늪은 브루드를 회복시키고 빠르게 합니다.
+
+> The Sires: a grub becomes a Sire, the father of a line of warriors: the Tyrant Sire (Raptors, then Brutes at her stage 3), the Venom Sire (Spitters, then Mist Toads at stage 3) and the Storm Sire, a flyer, from her stage 2 (Hatchlings, little flyers that bite only flyers). Rooted beside her, each fertilises the eggs of his line in his nest; an egg he never reaches hatches as a grub. One of each at a time. From her stage 2 a young warrior MATURES into a Challenger (a Raptor into a Tyrant Challenger, a Spitter into a Venom Challenger); from her stage 3 a Hatchling into a Storm Challenger, a flyer that swoops on the ground too.
+ko 아비: 유충은 한 계통 전사들의 아비가 됩니다: 폭군 아비(랩터, 어미 3단계에 야수), 독 아비(침뱉이, 3단계에 안개두꺼비), 그리고 어미 2단계부터 비행 유닛인 폭풍 아비(새끼 와이번: 비행 유닛만 무는 작은 비행 생물). 어미 곁에 뿌리내리면 각자 둥지에서 자기 계통의 알을 수정시키며, 아비가 닿지 못한 알은 유충으로 부화합니다. 종류마다 한 번에 하나씩. 어미 2단계부터 어린 전사는 도전자로 성숙합니다(랩터는 폭군 도전자, 침뱉이는 독 도전자로). 어미 3단계부터 새끼 와이번은 지상에도 급강하하는 비행 유닛인 폭풍 도전자로 성숙합니다.
+
+> Spoils: grubs on HARVEST wrap the fallen, friend or foe, and carry them to the Mother (2 spoils for each point of a body's supply, plus 1 for each kill it made, up to 50); SACRIFICE (C) sends the selected creatures (not grubs) to her to be devoured: spoils, and one egg at once if her clutch has room. Spoils pay for her stage 3, the Storm Sire and the big creatures.
+ko 사체: 수확 중인 유충은 아군이든 적이든 쓰러진 자를 감싸 어미에게 나릅니다(시체의 보급 1당 사체 2, 그 유닛의 처치 1당 1 추가, 최대 50). 제물(C)은 선택한 생물(유충 제외)을 어미에게 보내 먹히게 합니다: 사체를 얻고, 알 자리가 있으면 즉시 알 하나를 얻습니다. 사체는 어미의 3단계, 폭풍 아비, 큰 생물들에 쓰입니다.
+
+> The Mist Toad is a slow, fragile caster whose energy (faster on swamp) pays for FOG (F: a fog bank for 12 s; shots fired from or into it miss half the time, and units inside see 2 tiles) and TONGUE (T: marks one enemy for 3 s, they see the crosshair, then drags it to the Toad's feet, a flyer too; heavy engines like the Steam Walker, the Brood Mother and the Sires are only staggered). Hatchlings, two or three to an egg, are a fast flock that bites only flyers; a Storm Challenger swoops on flyers and the ground alike. Supply cap 200.
+ko 안개두꺼비는 느리고 약한 마법 유닛으로, 기력(늪에서 더 빨리 참)으로 안개(F: 12초 동안 안개 장벽; 그 안에서 쏘거나 그 안으로 쏜 사격은 절반이 빗나가고, 안의 유닛은 2칸만 봅니다)와 혀(T: 적 하나를 3초간 표시하면 상대에게 조준선이 보이고, 그다음 두꺼비 발밑으로 끌어옵니다. 비행 유닛도 끌어오지만, 증기 보행기, 둥지어미, 아비 같은 무거운 기계와 생물은 비틀거리기만 합니다)를 씁니다. 새끼 와이번은 알 하나에 두세 마리씩 나오는 빠른 무리로, 비행 유닛만 뭅니다. 폭풍 도전자는 비행 유닛과 지상 모두에 급강하합니다. 보급 한도 200.

@@ -1,0 +1,16 @@
+# Korean for tools/i18n/61_crcw_coach.txt (see docs/more_languages.md)
+
+> %s's wave stays out: only scouts are by its buildings at home.
+ko %s의 공격대는 밖에 머뭅니다. 본진 건물 곁에는 정찰 유닛뿐입니다.
+
+> %s's wave stays out: a raid worth %s at home is left to the soldiers there (the wave is worth %s).
+ko %s의 공격대는 밖에 머뭅니다. 본진의 가치 %s 습격은 그곳 병사에게 맡깁니다 (공격대 가치 %s).
+
+> %s keeps training labourers for its Farms (%s for %s halls, it wants %s) while its army holds half the enemy's.
+ko %s(은)는 군대가 적의 절반을 유지하는 동안 농장을 위해 일꾼을 계속 훈련합니다 (일꾼 %s명, 본진 건물 %s개, 목표 %s).
+
+> %s holds its %s back: a rush is read, soldiers first.
+ko %s(은)는 %s(을)를 미룹니다. 러시를 감지했으니 병사가 먼저입니다.
+
+> %s puts %s idle cogs into %s Clock Soldiers (no step of its build was waiting for them).
+ko %s(은)는 놀고 있는 톱니 %s(을)를 태엽병 %s기에 씁니다 (빌드에서 기다리는 단계가 없었습니다).

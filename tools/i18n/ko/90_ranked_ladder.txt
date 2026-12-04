@@ -1,0 +1,151 @@
+# Korean for tools/i18n/90_ranked_ladder.txt (see docs/more_languages.md)
+
+> Ranked 1v1 on our servers: the match runs on a server, not on either player's device, so neither side can see through the fog or fake a result. Your rating moves with every match (the first 5 are placement matches). If your connection drops, the game joins your match again by itself.
+ko 공식 서버에서 진행하는 랭크 1v1: 경기는 어느 플레이어의 기기도 아닌 서버에서 진행되므로, 어느 쪽도 전장의 안개 너머를 보거나 결과를 조작할 수 없습니다. 점수는 매 경기마다 바뀝니다(처음 5경기는 배치 경기). 연결이 끊기면 게임이 자동으로 경기에 다시 참가합니다.
+
+> MY MATCHES
+ko 내 경기
+
+> SEASONS
+ko 시즌
+
+> YOUR RANKED MATCH IS STILL GOING
+ko 랭크 경기가 아직 진행 중입니다
+
+> REJOIN THE MATCH
+ko 경기 재참가
+
+> That match is over.
+ko 그 경기는 끝났습니다.
+
+> AUTO
+ko 자동
+
+> %d ms
+ko %d ms
+
+> OCEANIA
+ko 오세아니아
+
+> After 30 s, also meet players from other regions
+ko 30초 후에는 다른 지역의 플레이어와도 매칭
+
+> Too many requests: wait a little and try again.
+ko 요청이 너무 많습니다: 잠시 기다린 뒤 다시 시도하세요.
+
+> You play %s in %s. A match is found for a rating close to yours; the longer the wait, the wider the search.
+ko 진영: %s, 지역: %s. 점수가 비슷한 상대를 찾습니다. 오래 기다릴수록 검색 범위가 넓어집니다.
+
+> ‹ OLDER
+ko ‹ 이전
+
+> NEWER ›
+ko 다음 ›
+
+> (ended)
+ko (종료)
+
+> A season lasts a few months. When a new one starts, your rating comes halfway back to 1500 and you play again from there; the old leaderboards stay.
+ko 시즌은 몇 달 동안 이어집니다. 새 시즌이 시작되면 점수가 1500 쪽으로 절반만큼 돌아가고 거기서부터 다시 경기합니다. 지난 순위표는 남아 있습니다.
+
+> NOW
+ko 현재
+
+> ends %s
+ko 종료: %s
+
+> You did not play this season.
+ko 이번 시즌에 경기하지 않았습니다.
+
+> Rating %d · %d matches, %d won, %d lost
+ko 점수 %d · %d경기, %d승, %d패
+
+> #%d
+ko #%d
+
+> in placement
+ko 배치 중
+
+> No ranked matches yet.
+ko 아직 랭크 경기가 없습니다.
+
+> v
+ko 대
+
+> (forfeit)
+ko (기권)
+
+> REPORT
+ko 신고
+
+> REPORT A PLAYER
+ko 플레이어 신고
+
+> REPORT YOUR OPPONENT IN THIS MATCH
+ko 이 경기의 상대 신고
+
+> CHEATING
+ko 부정행위
+
+> ABUSE IN CHAT
+ko 채팅 욕설
+
+> DID NOT PLAY
+ko 플레이 안 함
+
+> SMURF ACCOUNT
+ko 부계정
+
+> What happened? (optional)
+ko 무슨 일이 있었나요? (선택)
+
+> SEND THE REPORT
+ko 신고 보내기
+
+> Thank you: a person will look at the match's replay.
+ko 감사합니다: 담당자가 경기 리플레이를 확인합니다.
+
+> (the other player left and did not come back: a forfeit)
+ko (상대가 나간 뒤 돌아오지 않았습니다: 기권)
+
+> (you left and did not come back in time: a forfeit)
+ko (나간 뒤 제시간에 돌아오지 않았습니다: 기권)
+
+> Connection lost: getting back into the match (%d s)...
+ko 연결 끊김: 경기에 다시 접속하는 중 (%d초)...
+
+> Could not get back into the match: it counts as a loss. MENU > QUIT TO MENU to leave.
+ko 경기에 다시 접속하지 못했습니다: 패배로 처리됩니다. 나가려면 메뉴 > 메뉴로 나가기.
+
+> The match is over: the server no longer holds a seat for you. MENU > QUIT TO MENU to leave.
+ko 경기가 끝났습니다: 서버에 더 이상 자리가 없습니다. 나가려면 메뉴 > 메뉴로 나가기.
+
+> You are back: the match goes on once your game has loaded.
+ko 복귀했습니다: 게임을 다 불러오면 경기가 계속됩니다.
+
+> %s lost the connection: waiting %d s for them to come back.
+ko %s의 연결이 끊겼습니다: 복귀를 %d초 동안 기다립니다.
+
+> The match waits for the player who lost the connection.
+ko 연결이 끊긴 플레이어를 기다리는 중입니다.
+
+> you are already in a match
+ko 이미 경기 중입니다
+
+> you already reported that match
+ko 이미 그 경기를 신고했습니다
+
+> you did not play that match
+ko 그 경기에 참가하지 않았습니다
+
+> that match is too old to report
+ko 너무 오래된 경기라 신고할 수 없습니다
+
+> The ranked server is restarting for an update: try again in a few minutes.
+ko 랭크 서버가 업데이트로 재시작 중입니다: 몇 분 뒤 다시 시도하세요.
+
+> Loading...
+ko 불러오는 중...
+
+> AFRICA
+ko 아프리카

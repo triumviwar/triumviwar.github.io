@@ -1,0 +1,16 @@
+# Korean for tools/i18n/68_vet_chevrons.txt (see docs/more_languages.md)
+
+> Veteran (gold): %d kills, +%d%% damage
+ko 베테랑(금): 처치 %d, 피해 +%d%%
+
+> Veteran (silver): %d kills, +%d%% damage
+ko 베테랑(은): 처치 %d, 피해 +%d%%
+
+> Veteran (bronze): %d kills, +%d%% damage
+ko 베테랑(동): 처치 %d, 피해 +%d%%
+
+> 1 kill, +1% damage
+ko 처치 1, 피해 +1%
+
+> %d kills, +%d%% damage
+ko 처치 %d, 피해 +%d%%

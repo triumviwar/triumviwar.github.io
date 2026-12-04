@@ -1,0 +1,274 @@
+# Korean for tools/i18n/04_misc.txt (see docs/more_languages.md)
+
+> Light
+ko 경장갑
+
+> Armored
+ko 중장갑
+
+> Massive
+ko 거대
+
+> %s says gg: reply gg to end the match
+ko %s: gg. gg로 답하면 경기가 끝납니다
+
+> Unhitch one horse (the front one of a team first): it stands free. With none left the gun or wagon can't move, but a gun still fires and a wagon still supplies.
+ko 말 한 마리를 풉니다(맨 앞의 말부터): 말은 자유롭게 섭니다. 말이 하나도 없으면 포나 마차는 움직일 수 없지만, 포는 여전히 쏘고 마차는 여전히 보급합니다.
+
+> Spitter
+ko 침뱉이
+
+> workers
+ko 일꾼
+
+> Workers
+ko 일꾼
+
+> grubs
+ko 유충
+
+> Grubs
+ko 유충
+
+> Powder %d/%d shots
+ko 화약 %d/%d발
+
+> SUPPLY on
+ko 보급 켜짐
+
+> SUPPLY off
+ko 보급 꺼짐
+
+> SUPPLY on (%d kegs on the way)
+ko 보급 켜짐 (화약통 %d개 이동 중)
+
+> blows up when destroyed
+ko 파괴되면 폭발함
+
+> Play a friend over the internet: web and Android can play together. One of you hosts and tells the other the room code. The host's device runs the match, so the host has no delay; the guest feels the internet's delay.
+ko 인터넷으로 친구와 대전합니다: 웹과 안드로이드끼리도 함께할 수 있습니다. 한 명이 방을 만들고 상대에게 방 코드를 알려 줍니다. 호스트의 기기가 경기를 돌리므로 호스트는 지연이 없고, 게스트는 인터넷 지연을 겪습니다.
+
+> RELAY ADDRESS
+ko 중계 서버 주소
+
+> Set the relay address first (the one `wrangler deploy` printed, see tools/relay/README.md).
+ko 먼저 중계 서버 주소를 설정하세요(`wrangler deploy`가 출력한 주소, tools/relay/README.md 참조).
+
+> HOST A GAME
+ko 방 만들기
+
+> ROOM CODE
+ko 방 코드
+
+> JOIN
+ko 참가
+
+> MODE
+ko 모드
+
+> LEAVE
+ko 나가기
+
+> Waiting for your friend to join.
+ko 친구의 참가를 기다리는 중입니다.
+
+> YOU (HOST)
+ko 나 (호스트)
+
+> HOST
+ko 호스트
+
+> FRIEND
+ko 친구
+
+> waiting...
+ko 대기 중...
+
+> %s COMPUTER
+ko %s 컴퓨터
+
+> 1 VS 1
+ko 1 대 1
+
+> 2 VS COMPUTER (CO-OP)
+ko 2 대 컴퓨터 (협동)
+
+> Could not reach the relay (timed out). Check its address in SETTINGS.
+ko 중계 서버에 연결하지 못했습니다(시간 초과). 설정에서 주소를 확인하세요.
+
+> Could not reach the relay. Check its address in SETTINGS.
+ko 중계 서버에 연결하지 못했습니다. 설정에서 주소를 확인하세요.
+
+> The connection to the other player was lost.
+ko 상대 플레이어와의 연결이 끊겼습니다.
+
+> The relay refused the connection.
+ko 중계 서버가 연결을 거부했습니다.
+
+> The host left the game.
+ko 호스트가 게임을 나갔습니다.
+
+> COPIED
+ko 복사됨
+
+> ROOM
+ko 방
+
+> CO-OP
+ko 협동
+
+> CUSTOM TEAMS
+ko 팀 직접 설정
+
+> The host starts the game.
+ko 호스트가 게임을 시작합니다.
+
+> That colour is already taken.
+ko 이미 사용 중인 색입니다.
+
+> Same TEAM number = allies.  The host sets the teams, the computer's level and plan, and the map; everyone picks their own faction and colour.
+ko 같은 팀 번호 = 동맹.  호스트가 팀, 컴퓨터의 난이도와 계획, 맵을 정하고, 각자 자기 세력과 색을 고릅니다.
+
+> Same TEAM number = allies.  You pick your own faction and colour; the host sets the teams and the map.
+ko 같은 팀 번호 = 동맹.  세력과 색은 직접 고르고, 팀과 맵은 호스트가 정합니다.
+
+> Room %s is open. Tell your friend the code.
+ko 방 %s 개설 완료. 친구에게 코드를 알려 주세요.
+
+> A friend joined.
+ko 친구가 참가했습니다.
+
+> In the room. The host starts the game.
+ko 방에 들어왔습니다. 호스트가 게임을 시작합니다.
+
+> Joined room %s. Waiting for the host...
+ko 방 %s에 참가했습니다. 호스트를 기다리는 중...
+
+> Your friend left. Waiting for someone to join.
+ko 친구가 나갔습니다. 다른 참가자를 기다리는 중입니다.
+
+> Pressure Relay
+ko 압력 중계기
+
+> Stands beside the Line and boosts its pressure back up for the stretch beyond it (it needs at least a quarter of pressure coming in). Place it where the Line is thinning.
+ko 라인 옆에 서서 그 너머 구간의 압력을 다시 끌어올립니다(들어오는 압력이 최소 4분의 1은 되어야 합니다). 라인의 압력이 약해지는 곳에 놓으세요.
+
+> Stands beside the Line and boosts its pressure back up for the stretch
+ko 라인 옆에 서서 그 너머 구간의 압력을 다시 끌어올립니다
+
+> LINE: tap the start, then the end of the run.
+ko 라인: 시작점을 누른 뒤 끝점을 누르세요.
+
+> A pipe is in the way.
+ko 파이프가 가로막고 있습니다.
+
+> LAY
+ko 설치
+
+> LINE
+ko 라인
+
+> PRESSURE
+ko 압력
+
+> Pipes need free ground at both ends.
+ko 파이프는 양 끝에 빈 땅이 필요합니다.
+
+> Pick a second point.
+ko 두 번째 지점을 고르세요.
+
+> No free route.
+ko 비어 있는 경로가 없습니다.
+
+> Too long: lay it in runs of %d.
+ko 너무 깁니다: %d칸씩 나눠 설치하세요.
+
+> Not enough ore for the pipe.
+ko 파이프에 쓸 광석이 부족합니다.
+
+> The %s has no Line beside it: it will not work. Lay pipe to it (LINE).
+ko %s 옆에 라인이 없어 작동하지 않습니다. 파이프를 이어 주세요(라인).
+
+> Pipes need free ground there.
+ko 그곳에는 파이프를 놓을 빈 땅이 필요합니다.
+
+> Pick the end.
+ko 끝점을 고르세요.
+
+> Pick the start.
+ko 시작점을 고르세요.
+
+> Not enough ore.
+ko 광석이 부족합니다.
+
+> NO LINE
+ko 라인 없음
+
+> NO PRESSURE
+ko 압력 없음
+
+> new
+ko 새로
+
+> pressure there
+ko 그곳의 압력
+
+> Ore Drill
+ko 광석 드릴
+
+> Digs its Clocktower's ore into a stock (it must stand beside the Line, and works at the Line's pressure). Ore Trains carry the stock to the Clocktower along the rails; once the ore is spent it digs a quarter. Buy trains at the Clocktower.
+ko 시계탑의 광석을 캐서 쌓아 둡니다(라인 옆에 있어야 하며, 라인의 압력만큼 작동합니다). 광석 열차가 선로를 따라 그것을 시계탑으로 나릅니다. 광석이 고갈되면 4분의 1만 캡니다. 열차는 시계탑에서 삽니다.
+
+> Ore Train
+ko 광석 열차
+
+> Troop Train
+ko 병력 열차
+
+> ORE TRAIN
+ko 광석 열차
+
+> TROOP TRAIN
+ko 병력 열차
+
+> RIDE
+ko 탑승
+
+> Runs on the Line's rails: carries ore from the Drills to the Clocktower; it follows the pressure and is a target for the enemy.
+ko 라인의 선로를 달립니다: 드릴에서 시계탑으로 광석을 나르며, 압력에 따라 움직이고 적의 표적이 됩니다.
+
+> Runs on the Line's rails: RIDE soldiers along the Line, fast; it is a target, and they climb out hurt if it is lost.
+ko 라인의 선로를 달립니다: 병사를 태워 라인을 따라 빠르게 옮깁니다(탑승). 적의 표적이 되며, 열차를 잃으면 병사들은 다친 채 내립니다.
+
+> Tap a spot beside the Line: a Troop Train picks them up and takes them there.
+ko 라인 옆의 지점을 누르세요: 병력 열차가 병사들을 태워 그곳으로 데려갑니다.
+
+> No such train.
+ko 그런 열차가 없습니다.
+
+> Needs a Clocktower.
+ko 시계탑이 필요합니다.
+
+> Lay the Line to the Clocktower first.
+ko 먼저 시계탑까지 라인을 놓으세요.
+
+> Limit reached: %d trains.
+ko 한도 도달: 열차 %d대.
+
+> Only soldiers can ride a train.
+ko 병사만 열차에 탈 수 있습니다.
+
+> No Line near these soldiers.
+ko 이 병사들 근처에 라인이 없습니다.
+
+> Tap a spot beside the Line.
+ko 라인 옆의 지점을 누르세요.
+
+> No idle Troop Train (buy one at the Clocktower).
+ko 대기 중인 병력 열차가 없습니다(시계탑에서 구입하세요).
+
+> incl. loop (trains turn round)
+ko 회차 고리 포함 (열차가 방향을 돌림)
+
+> no room for a loop: trains back out
+ko 회차 고리 공간 없음: 열차가 후진해서 나감

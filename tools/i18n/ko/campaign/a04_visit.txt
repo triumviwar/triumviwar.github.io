@@ -1,0 +1,421 @@
+# Korean for tools/i18n/campaign/a04_visit.txt (see docs/more_languages.md)
+
+> Fürth, autumn 2769. The Roman College sends Father Ferrer to inspect the guild's works before the Church decides what to do about Nuremberg. He finds more than he was told.
+ko 퓌르트, 2769년 가을. 교회가 뉘른베르크 문제를 결정하기 전에, 로마 학원은 길드의 작업장을 조사하도록 페레르 신부를 보냅니다. 그는 들은 것보다 더 많은 것을 발견합니다.
+
+> Father Ferrer's Visit
+ko 페레르 신부의 방문
+
+> The Roman College's inspector, his lay brothers and a Franconian escort, with Meister Hollweg's guild.
+ko 로마 학원의 조사관, 그의 평수사들과 프랑켄 호위대, 그리고 홀베크 장인의 길드.
+
+> Nuremberg's masters, across the water meadows. Its gear ground has crept closer.
+ko 물풀밭 건너편 뉘른베르크의 주인들. 그 톱니바퀴 지대가 더 가까이 다가왔습니다.
+
+> Inspect the guild's six workshops: {inspected} of 6. Bring Father Ferrer into each and keep him there a few seconds.
+ko 길드의 작업장 여섯 곳 조사: {inspected}/6. 페레르 신부를 각 작업장에 데려가 몇 초간 머무르게 하십시오.
+
+> The works shut at dusk: {clock:dusk}.
+ko 작업장은 해 질 녘에 닫힙니다: {clock:dusk}.
+
+> Jakob wants a word with the Father, away from his master.
+ko 야코프가 스승 몰래 신부와 이야기하고 싶어 합니다.
+
+> Read Jakob's old log in Hollweg's barn.
+ko 홀베크의 헛간에서 야코프의 옛 일지를 읽으십시오.
+
+> Father Ferrer must live.
+ko 페레르 신부는 살아야 합니다.
+
+> Follow the night Winder. Keep it within 8 tiles, and never closer than 3, or it turns back.
+ko 밤의 태엽공을 따라가십시오. 8칸 안에 두되 3칸보다 가까이 가지 마십시오. 그러면 되돌아갑니다.
+
+> Dawn in {clock:dawn}.
+ko 새벽까지 {clock:dawn}.
+
+> Watch from the bank: bring the Father near the river where the Winder stopped.
+ko 강둑에서 지켜보십시오: 태엽공이 멈춘 강가 근처로 신부를 데려가십시오.
+
+> Stop the broken automata before they reach the machine's ground across the meadows. Lost to the machine: {lost_to_machine}.
+ko 고장 난 자동인형들이 풀밭 건너 기계의 지대에 닿기 전에 막으십시오. 기계에게 넘어간 수: {lost_to_machine}.
+
+> Kill Father Ferrer, or bring 6 of the guild's broken automata to your ground: {lost_to_machine} of 6. They wake at night.
+ko 페레르 신부를 죽이거나, 길드의 고장 난 자동인형 6기를 당신의 지대로 데려오십시오: {lost_to_machine}/6. 그것들은 밤에 깨어납니다.
+
+> Brother Anselm
+ko 안셀름 수사
+
+> In the autumn of 2769 the Roman College asked me for leave to inspect the guild at Fürth.
+ko 2769년 가을, 로마 학원이 퓌르트의 길드를 조사하게 해 달라고 내게 청했소.
+
+> I sent Father Ferrer. He had warned Hollweg once. I wanted him to see whether he had been wrong.
+ko 나는 페레르 신부를 보냈소. 그는 전에 홀베크에게 경고한 적이 있었지. 그가 틀렸었는지 직접 보게 하고 싶었소.
+
+> Fürth had grown. Eighteen months of work, and the barn was a town of gears.
+ko 퓌르트는 커져 있었습니다. 열여덟 달의 작업으로, 헛간은 톱니바퀴의 마을이 되어 있었지요.
+
+> Hollweg met me at the gate. He was proud of it. He had a right to be, I thought then.
+ko 홀베크가 문에서 저를 맞았습니다. 그는 그것을 자랑스러워했습니다. 그럴 만하다고, 그때는 생각했지요.
+
+> The machine had no voice. It waited across the meadows, and its ground crept west.
+ko 기계에게는 목소리가 없었습니다. 그것은 풀밭 건너편에서 기다렸고, 그 지대는 서쪽으로 스며 왔습니다.
+
+> Six workshops, Meister. I will see every one.
+ko 작업장이 여섯이군요, 장인. 하나도 빠짐없이 보겠습니다.
+
+> See what you like, Father. There is nothing here to hide.
+ko 마음대로 보십시오, 신부님. 여기엔 숨길 것이 없습니다.
+
+> Walk the Father into each workshop and keep him there a moment. The guild shuts its doors at dusk.
+ko 신부를 각 작업장으로 모시고 잠시 머무르게 하십시오. 길드는 해 질 녘에 문을 닫습니다.
+
+> The colonel could spare me only five men. He has not forgotten the Rednitz.
+ko 대령은 제게 다섯 명밖에 내줄 수 없었습니다. 레드니츠의 일을 잊지 않은 거지요.
+
+> That is our Pendulum, from the Heavy Works. One swing clears a street.
+ko 저것이 중공방에서 만든 우리 진자입니다. 한 번 휘두르면 거리 하나가 비지요.
+
+> The Light Works. Clean benches, good men. Nothing here.
+ko 경공방. 깨끗한 작업대, 성실한 일꾼들. 이상 없음.
+
+> A cog press. Every tooth stamped with the guild's mark. Nothing here.
+ko 톱니 압착기. 톱니마다 길드의 표식이 찍혀 있다. 이상 없음.
+
+> The Mainspring. Wound tight, and the stop-work on it. Nothing here.
+ko 주태엽. 단단히 감겨 있고, 정지 장치도 달려 있다. 이상 없음.
+
+> The Heavy Works. Big machines, built slowly. Nothing here.
+ko 중공방. 천천히 만들어지는 큰 기계들. 이상 없음.
+
+> That Winder is winding another Winder. Who told it to?
+ko 저 태엽공이 다른 태엽공의 태엽을 감고 있군요. 누가 그렇게 시켰습니까?
+
+> They help each other. It saves the journeymen's backs.
+ko 서로 돕는 겁니다. 직인들 허리를 덜 쓰게 해 주지요.
+
+> I will write that down, Meister.
+ko 그것도 적어 두겠습니다, 장인.
+
+> Pamphlets in the journeymen's lockers. The Free Assembly's.
+ko 직인들 사물함에 전단이 있군요. 자유 의회의 것입니다.
+
+> Young men read. I cannot stop them reading.
+ko 젊은이들은 읽지요. 읽는 걸 막을 수는 없습니다.
+
+> I know this type. Father Tomasz sent a page of it from Lyon. The same broken letter E.
+ko 이 활자는 압니다. 토마시 신부가 리옹에서 한 장을 보내왔지요. 똑같이 깨진 E 자입니다.
+
+> Good paper, a good press. Someone pays for this.
+ko 좋은 종이, 좋은 인쇄기. 누군가 돈을 대고 있군요.
+
+> Meister, the presses need you. The big one is off its beat.
+ko 장인님, 압착기 쪽에 와 주셔야겠습니다. 큰 것이 박자를 놓쳤습니다.
+
+> Father. A word, please. Not in front of the Meister.
+ko 신부님. 잠깐 말씀 좀. 장인님 앞에서는 말고요.
+
+> I found these in a bin behind the Escapement. Stop-works. Twelve of them.
+ko 탈진기 뒤 통에서 이걸 찾았습니다. 정지 장치예요. 열두 개나요.
+
+> Taken out clean. Not broken. Taken out.
+ko 깨끗하게 빼낸 겁니다. 부서진 게 아니라, 빼낸 거예요.
+
+> Nobody here took them out, Father. I asked every man.
+ko 여기서 그걸 뺀 사람은 없습니다, 신부님. 한 사람도 빠짐없이 물어봤어요.
+
+> Jakob kept a log in Nuremberg. Hollweg keeps it now. I want to read it.
+ko 야코프는 뉘른베르크에서 일지를 썼다. 지금은 홀베크가 그것을 갖고 있다. 그걸 읽어 봐야겠다.
+
+> Two years old. Winders winding each other. Machines at work with no one at the bench.
+ko 2년 전 것이군. 서로 태엽을 감는 태엽공들. 작업대에 아무도 없는데 일하는 기계들.
+
+> The same signs, Meister. Written down before Nuremberg fell.
+ko 같은 징후입니다, 장인. 뉘른베르크가 무너지기 전에 적힌 것이지요.
+
+> That was the Perpetual. These have stop-works.
+ko 그건 영구기관이었습니다. 이것들에는 정지 장치가 있어요.
+
+> We shut at dusk, Father. You have a little time left.
+ko 해 질 녘에 닫습니다, 신부님. 시간이 조금 남았습니다.
+
+> The guild shut its doors. Father Ferrer's report stayed unwritten.
+ko 길드는 문을 닫았습니다. 페레르 신부의 보고서는 쓰이지 못했습니다.
+
+> That is all of it, Father. Sleep well. The works rest at night.
+ko 이게 전부입니다, 신부님. 편히 주무십시오. 작업장은 밤에 쉽니다.
+
+> Then I will say Matins and not go to bed. Brothers, stay up with me.
+ko 그렇다면 저는 조과를 바치고 잠자리에 들지 않겠습니다. 형제들, 나와 함께 깨어 있으시오.
+
+> Father, a Winder. Alone, out of the yard. Nobody sent it.
+ko 신부님, 태엽공입니다. 혼자 마당을 나갑니다. 아무도 보내지 않았어요.
+
+> Follow it. Quietly.
+ko 따라가시오. 조용히.
+
+> Keep it within eight tiles. Closer than three and it will see us.
+ko 여덟 칸 안에 두십시오. 세 칸보다 가까우면 저것이 우리를 봅니다.
+
+> The Winder stops. Its head turns. Back off, and wait.
+ko 태엽공이 멈춘다. 머리를 돌린다. 물러서서 기다려라.
+
+> The Winder sets out again.
+ko 태엽공이 다시 움직인다.
+
+> We have lost sight of it, Father. It went that way.
+ko 놓쳤습니다, 신부님. 저쪽으로 갔어요.
+
+> It stopped by the river, below the chapel. There are others there.
+ko 예배당 아래 강가에서 멈췄습니다. 거기 다른 것들도 있어요.
+
+> On the bank the guild's automata stand in a ring on gear ground nobody laid. They are meshing.
+ko 강둑 위, 아무도 깔지 않은 톱니바퀴 지대에 길드의 자동인형들이 둥글게 서 있다. 서로 맞물리고 있다.
+
+> They are building, Brother. And there is nobody at the bench.
+ko 저것들이 만들고 있소, 형제. 작업대에는 아무도 없는데.
+
+> The Perpetual's pattern, wheel for wheel. The stop-work was bolted on after, and they have taken it off.
+ko 영구기관의 설계 그대로요, 톱니바퀴 하나하나까지. 정지 장치는 나중에 볼트로 붙인 것이고, 저것들이 그걸 떼어 냈소.
+
+> Then the flaw is in the drawings, Father.
+ko 그렇다면 결함은 도면에 있는 겁니다, 신부님.
+
+> Red brass in every one. Parts salvaged from the line, fitted to save time.
+ko 하나같이 붉은 황동이오. 전선에서 건져 온 부품을, 시간을 아끼려고 끼워 넣은 것이지.
+
+> Then the flaw is in the machine, Father, whatever the drawings say.
+ko 그렇다면 도면이 뭐라 하든, 결함은 기계에 있는 겁니다, 신부님.
+
+> Dawn came. Whatever the Winder went to do, it was done, and nobody saw it.
+ko 새벽이 왔습니다. 태엽공이 무엇을 하러 갔든 그 일은 끝났고, 아무도 그것을 보지 못했습니다.
+
+> They turn red, one by one, off the beat. Then they walk for the meadows.
+ko 하나씩 박자를 놓치며 붉게 변한다. 그러고는 풀밭 쪽으로 걸어간다.
+
+> They are going to the machine. Stop them before they reach its ground!
+ko 저것들이 기계에게 가고 있다. 그 지대에 닿기 전에 막아라!
+
+> These two in the yard still had their stop-works. I stopped them with my key. Not those.
+ko 마당의 이 둘은 아직 정지 장치가 있었어요. 제 열쇠로 멈췄습니다. 저것들은 안 됩니다.
+
+> Your men are at the gap, Father. The Pendulum and the guild's line are coming down to you.
+ko 신부님 사람들이 틈에 도착했습니다. 진자와 길드의 전열이 그쪽으로 내려갑니다.
+
+> The machine is coming out to meet them, at the open gap in the line!
+ko 기계가 전선의 열린 틈으로 그것들을 맞으러 나오고 있다!
+
+> The last of them is down or gone. Dawn over the meadows.
+ko 마지막 것까지 쓰러지거나 사라졌다. 풀밭 위로 새벽이 밝는다.
+
+> Not one reached it. Thank God.
+ko 하나도 닿지 못했소. 하느님께 감사를.
+
+> Some of them reached it. It will use them.
+ko 몇은 닿았소. 기계가 그것들을 쓸 것이오.
+
+> Melt them, Meister. Every wheel.
+ko 녹이십시오, 장인. 톱니바퀴 하나까지.
+
+> No. Let me keep them. I must learn what went wrong.
+ko 안 됩니다. 제가 보관하게 해 주십시오. 무엇이 잘못됐는지 알아내야 합니다.
+
+> Into the furnace. I watched it done.
+ko 용광로에 넣었습니다. 저는 끝까지 지켜보았습니다.
+
+> You have burned the only witnesses, Father.
+ko 신부님은 유일한 증인들을 태워 버리셨습니다.
+
+> I will find the fault. I will mend them, and show Rome they are mended.
+ko 결함을 찾겠습니다. 고쳐서, 고쳐졌다는 걸 로마에 보여 드리겠습니다.
+
+> I wrote that down too.
+ko 저는 그것도 적어 두었습니다.
+
+> I rode for Rome that morning with my report.
+ko 저는 그날 아침 보고서를 들고 로마로 말을 달렸습니다.
+
+> The Father is hurt! Keep the muskets round him!
+ko 신부님이 다치셨다! 머스킷병들은 신부님 곁을 지켜라!
+
+> Meister Hollweg is hurt. Get men to him.
+ko 홀베크 장인이 다쳤습니다. 사람을 보내십시오.
+
+> Jakob. Not him too.
+ko 야코프. 그 아이까지는 안 돼.
+
+> Tick. Tock. A priest walks in the guild's yard. Kill him.
+ko 째깍. 째깍. 사제 하나가 길드의 마당을 걷는다. 죽여라.
+
+> Your seed on the meadows pays cogs and Tension while it stands. At night, some of theirs will come to you.
+ko 풀밭 위의 당신의 씨앗은 서 있는 동안 톱니와 장력을 냅니다. 밤이 되면 그들의 것 일부가 당신에게 올 것입니다.
+
+> Night. By the river, the guild's machines are meshing. Soon they are yours.
+ko 밤. 강가에서 길드의 기계들이 맞물리고 있다. 곧 당신의 것이 된다.
+
+> They are walking to you. Bring them home: 6 is enough.
+ko 그것들이 당신에게 걸어오고 있다. 데려오라: 6기면 충분하다.
+
+> I wrote my report on the road. I did not soften it.
+ko 저는 길 위에서 보고서를 썼습니다. 조금도 누그러뜨리지 않았습니다.
+
+> The broken ones were melted. Hollweg did not speak to me again until Rome.
+ko 고장 난 것들은 녹여졌습니다. 홀베크는 로마에 이를 때까지 제게 다시 말을 걸지 않았습니다.
+
+> The broken ones were kept. Hollweg swore he would mend them.
+ko 고장 난 것들은 보관되었습니다. 홀베크는 그것들을 고치겠다고 맹세했습니다.
+
+> And some of them reached the machine. I counted them in my report.
+ko 그리고 그중 몇은 기계에 닿았습니다. 그 수를 보고서에 적었습니다.
+
+> Jakob found the stop-works and told me. He did not tell his master. I put that in too.
+ko 야코프가 정지 장치를 찾아 제게 알렸습니다. 스승에게는 말하지 않았지요. 그것도 적어 넣었습니다.
+
+> Ferrer's report was on my table before the snow. I read it twice.
+ko 페레르의 보고서는 눈이 오기 전에 내 탁자 위에 있었소. 나는 그것을 두 번 읽었소.
+
+> Hollweg brought his mended machines to Rome, and I let him. That mistake was mine.
+ko 홀베크는 고친 기계들을 로마로 가져왔고, 나는 그것을 허락했소. 그 실수는 나의 것이오.
+
+> Hollweg came to Rome with nothing but his drawings, and his anger.
+ko 홀베크는 도면과 분노 말고는 아무것도 없이 로마에 왔소.
+
+> NEW: THE HEAVY WORKS. Beside a Mainspring it builds the great machines.
+ko 신규: 중공방. 주태엽 옆에서 거대한 기계를 만듭니다.
+
+> NEW: THE PENDULUM. A slow giant whose swing cuts everything round it, flyers too.
+ko 신규: 진자. 느린 거인으로, 한 번 휘두르면 비행 유닛까지 주변의 모든 것을 벱니다.
+
+> Fürth, autumn 2769. Father Ferrer comes to inspect the guild's works.
+ko 퓌르트, 2769년 가을. 페레르 신부가 길드의 작업장을 조사하러 온다.
+
+> The inspection: a Winder winding another.
+ko 조사: 다른 태엽공의 태엽을 감는 태엽공.
+
+> The night shift, by the river.
+ko 강가의 야간 작업.
+
+> The riot across the water meadows.
+ko 물풀밭 건너의 폭동.
+
+> The broken ones in the yard.
+ko 마당의 고장 난 것들.
+
+> Rome, the present. The King listens; the Jesuit tells it.
+ko 로마, 현재. 국왕이 듣고, 예수회 신부가 이야기한다.
+
+> Fürth, autumn 2769. Father Ferrer, of the Roman College, inspects the guild's works with two lay brothers and an escort.
+ko 퓌르트, 2769년 가을. 로마 학원의 페레르 신부가 평수사 둘과 호위대를 데리고 길드의 작업장을 조사합니다.
+
+> See all six workshops before dusk. Keep the Father alive, and Meister Hollweg.
+ko 해 질 녘 전에 작업장 여섯 곳을 모두 보십시오. 신부와 홀베크 장인을 살려 두십시오.
+
+> The guild says the works rest at night.
+ko 길드는 작업장이 밤에 쉰다고 말합니다.
+
+> Fürth, autumn 2769. You are the Machine, across the water meadows. A priest has come to judge the guild.
+ko 퓌르트, 2769년 가을. 당신은 물풀밭 건너편의 기계입니다. 사제 하나가 길드를 심판하러 왔습니다.
+
+> Kill Father Ferrer, or take the guild's broken automata when they walk to you at night.
+ko 페레르 신부를 죽이거나, 밤에 당신에게 걸어오는 길드의 고장 난 자동인형들을 차지하십시오.
+
+> The report
+ko 보고서
+
+> Father Ferrer rode for Rome with his report. Of {riot} broken automata, {lost_to_machine} reached the machine's ground.
+ko 페레르 신부는 보고서를 들고 로마로 떠났습니다. 고장 난 자동인형 {riot}기 중 {lost_to_machine}기가 기계의 지대에 닿았습니다.
+
+> The broken ones were melted.
+ko 고장 난 것들은 녹여졌습니다.
+
+> The broken ones were kept for study.
+ko 고장 난 것들은 연구를 위해 보관되었습니다.
+
+> Father Ferrer's report was never written. The guild's broken ones are the Machine's.
+ko 페레르 신부의 보고서는 끝내 쓰이지 못했습니다. 길드의 고장 난 것들은 기계의 것이 되었습니다.
+
+> THE BROKEN ONES
+ko 고장 난 것들
+
+> MELT THEM
+ko 녹인다
+
+> Father Ferrer: into the furnace, every wheel. Nothing that took out its own stop-work goes on ticking.
+ko 페레르 신부: 톱니바퀴 하나까지 용광로에 넣으십시오. 스스로 정지 장치를 빼낸 것은 무엇이든 계속 째깍거려서는 안 됩니다.
+
+> KEEP THEM
+ko 보관한다
+
+> Meister Hollweg: keep them for study. He must learn what went wrong, or it goes wrong again.
+ko 홀베크 장인: 연구를 위해 보관하십시오. 무엇이 잘못됐는지 알아내지 못하면 또다시 잘못될 것입니다.
+
+> The night Winder
+ko 밤의 태엽공
+
+> Gear ground
+ko 톱니바퀴 지대
+
+> Ferrer's report came before the snow. Machines that take out their own stop-works.
+ko 페레르의 보고서가 눈보다 먼저 왔소. 스스로 정지 장치를 빼내는 기계들이라.
+
+> Hollweg kept the broken ones to study. I let him. I wanted to know too.
+ko 홀베크는 고장 난 것들을 연구하려고 보관했소. 나는 허락했지. 나도 알고 싶었으니까.
+
+> He had them melted. Hollweg has not forgiven him. I think Ferrer was right.
+ko 그는 그것들을 녹이게 했소. 홀베크는 그를 용서하지 않았지. 내 생각엔 페레르가 옳았소.
+
+> Ferrer came to Fürth with a notebook and left with a verdict.
+ko 페레르는 공책 한 권을 들고 퓌르트에 왔다가 판결 하나를 들고 떠났소.
+
+> I kept the broken ones. I was sure I could mend them. I was sure of a great many things.
+ko 저는 고장 난 것들을 보관했습니다. 고칠 수 있다고 확신했지요. 저는 참 많은 것을 확신했습니다.
+
+> He melted them in my own furnace. I would have learnt what went wrong. Now nobody will.
+ko 그는 제 용광로에서 그것들을 녹였습니다. 저는 무엇이 잘못됐는지 알아냈을 겁니다. 이제는 아무도 알 수 없지요.
+
+> The Father has gone to Rome with his report. Let him.
+ko 신부는 보고서를 들고 로마로 갔다. 가라지.
+
+> The broken ones are under sheets in the back. I will find the fault. Every machine can be mended.
+ko 고장 난 것들은 뒤편에 천을 덮어 두었다. 결함을 찾고 말겠다. 고칠 수 없는 기계는 없다.
+
+> The Father has gone to Rome with his report, and my automata are slag.
+ko 신부는 보고서를 들고 로마로 갔고, 내 자동인형들은 쇠찌꺼기가 되었다.
+
+> He was afraid of them. Fear is not an argument.
+ko 그는 그것들을 두려워했다. 두려움은 논거가 아니다.
+
+> The travelling clock still keeps Nuremberg's time. Jakob stops it at night now, with his own hand.
+ko 여행용 시계는 아직도 뉘른베르크의 시간을 가리킵니다. 이제 야코프는 밤마다 제 손으로 그것을 멈춥니다.
+
+> A broken automaton under a sheet. Its stop-work has been fitted again, with a new pin through it.
+ko 천 아래의 고장 난 자동인형. 정지 장치가 다시 달렸고, 새 핀이 꽂혀 있습니다.
+
+> The trestle is empty. On it lies a receipt from the foundry, signed by Father Ferrer.
+ko 작업대 받침이 비어 있습니다. 그 위에 페레르 신부가 서명한 주물 공장 영수증이 놓여 있습니다.
+
+> A Jesuit astronomer and engineer, the Roman College's inspector.
+ko 예수회의 천문학자이자 기술자로, 로마 학원의 조사관입니다.
+
+> A lay brother of the Society, travelling with Father Ferrer.
+ko 페레르 신부와 동행하는 예수회의 평수사입니다.
+
+> A journeyman calls Meister Hollweg away to the presses. The big one is off its beat.
+ko 직공 하나가 홀베크 장인을 압착기 쪽으로 불러갑니다. 큰 것이 박자를 놓쳤답니다.
+
+> The broken ones march in {clock:gather}: over the bridge and out of the meadow gap. Hold the gap.
+ko 고장 난 것들이 {clock:gather} 뒤에 행진합니다: 다리를 건너 초원의 틈으로 나갑니다. 틈을 지키십시오.
+
+> Father, the broken ones are gathering on the bank! They will cross the bridge and go out by the gap in the line.
+ko 신부님, 고장 난 것들이 강둑에 모이고 있습니다! 다리를 건너 전선의 틈으로 빠져나갈 겁니다.
+
+> Then we wait for them at the gap. Every man there, now: the escort and the colonel's gate men too.
+ko 그럼 틈에서 기다립시다. 모두 지금 그리로 가시오. 호위대도, 대령의 문지기들도.
+
+> The first of them are on the bridge. They walk as if they were called. They do not even fight.
+ko 첫 무리가 다리 위에 있습니다. 누가 부르기라도 한 듯 걸어갑니다. 싸우지도 않습니다.
+
+> More on the bridge: the Springers and the Winders.
+ko 다리에 더 옵니다: 스프링병과 태엽공입니다.
+
+> The last ones, from the press-house. Hold the gap!
+ko 마지막 무리입니다, 압착소에서 나왔습니다. 틈을 지켜라!

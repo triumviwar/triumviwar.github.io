@@ -1,0 +1,97 @@
+# Korean for tools/i18n/21_brood_new.txt (see docs/more_languages.md)
+
+> Brood Mother
+ko 둥지어미
+
+> Rootmaw
+ko 뿌리아귀
+
+> Egg
+ko 알
+
+> Food Pile
+ko 먹이 더미
+
+> THE BROOD (NEW, EXPERIMENT)
+ko 브루드(신규, 실험)
+
+> The Brood (new, experiment)
+ko 브루드(신규, 실험)
+
+> HAUL
+ko 운반
+
+> Root
+ko 뿌리내리기
+
+> Uproot
+ko 뿌리 뽑기
+
+> Haul
+ko 운반
+
+> No Brood Mother.
+ko 둥지어미가 없습니다.
+
+> Not in the new Brood yet.
+ko 새 브루드에는 아직 없습니다.
+
+> Needs the %s rooted beside the Brood Mother.
+ko 둥지어미 옆에 뿌리내린 %s 필요.
+
+> Only one %s at a time.
+ko %s: 한 번에 하나만 가능.
+
+> Need more supply: root more Mound Turtles.
+ko 보급이 더 필요합니다: 둔덕거북을 더 뿌리내리세요.
+
+> Mound Turtle
+ko 둔덕거북
+
+> Needs the Brood Mother.
+ko 둥지어미가 필요합니다.
+
+> Too close to another Rootmaw's ground: their circles may not overlap.
+ko 다른 뿌리아귀의 땅과 너무 가깝습니다: 원은 겹칠 수 없습니다.
+
+> That Rootmaw must be rooted to be fed from.
+ko 그 뿌리아귀에서 먹이를 얻으려면 뿌리내려 있어야 합니다.
+
+> An egg wasn't fertilised in time: it hatches as a grub (paid back the difference).
+ko 알이 제때 수정되지 않았습니다: 유충으로 부화합니다(차액 환불).
+
+> The heart of the new Brood: if she dies, you lose. Only she lays eggs, walking or rooted: every unit hatches from them. Grubs bring her the food. ROOT her for armour and less damage, swamp around her and faster healing; rooted she cannot attack. GROW her (rooted) for more eggs and faster laying; fathers near her and Mound Turtles on new ground make her lay faster too.
+ko 새 브루드의 심장: 그녀가 죽으면 패배합니다. 걷든 뿌리내렸든 그녀만 알을 낳으며, 모든 유닛은 알에서 부화합니다. 유충이 그녀에게 먹이를 가져옵니다. 뿌리내리면 장갑이 늘고 받는 피해가 줄며, 주변에 늪이 생기고 회복이 빨라집니다. 뿌리내린 상태에서는 공격할 수 없습니다. 뿌리내린 상태에서 성장시키면 알이 늘고 산란이 빨라집니다. 근처의 아비들과 새 땅에 뿌리내린 둔덕거북도 산란을 빠르게 합니다.
+
+> A swamp lizard that feeds the Brood. ROOT it on fresh ground on your swamp (3,000 food in a 8-tile circle; rooted circles may not overlap; the Brood Mother's swamp holds 3, a rooted Mound Turtle's 2): it drinks the ground and swells, and grubs carry the food from its flank to the Brood Mother (the farther from her, the richer: each trip pays more and it drinks faster). Rooted it has more armour. UPROOT spills its food as a pile (grubs still collect it; it rots); HAUL walks off with it, slow and fat (killed hauling, it bursts). It bites.
+ko 브루드를 먹이는 늪 도마뱀. 내 늪의 새 땅에 뿌리내리세요(8타일 원에 먹이 3,000. 뿌리내린 원은 겹칠 수 없음. 둥지어미의 늪에는 3기, 뿌리내린 둔덕거북의 늪에는 2기): 땅을 빨아들여 부풀고, 유충이 옆구리에서 먹이를 둥지어미에게 나릅니다(그녀에게서 멀수록 풍부: 매 운반이 더 많이 벌고 더 빨리 빨아들임). 뿌리내리면 장갑이 늘어납니다. 뿌리 뽑기는 먹이를 더미로 쏟아 놓고(유충이 여전히 수거하지만 썩음), 운반은 먹이를 품은 채 느리고 뚱뚱하게 걸어갑니다(운반 중 죽으면 터짐). 물어뜯습니다.
+
+> One of the Brood Mother's eggs. A warrior's egg waits for the father's breath (it turns red), then hatches.
+ko 둥지어미의 알. 전사의 알은 아비의 숨결을 기다렸다가(붉게 변함) 부화합니다.
+
+> A huge swamp turtle, the Brood's expansion and its tank. ROOT it: it sinks into the mud, gives 12 supply and turns the ground round it to swamp (10 tiles), where Rootmaws can root, even far from home. Rooted on NEW GROUND (15 tiles or more from the Brood Mother and from other such turtles) it makes her lay 15% faster (up to 3). Rooted it is very hard to hurt and wide enough to close a ramp; it does not attack. Uprooted it walks slowly, gives no supply and no swamp. A weak bite.
+ko 거대한 늪 거북으로, 브루드의 확장 기지이자 탱커입니다. 뿌리내리면 진흙에 가라앉아 보급 12를 주고 주변 땅(10타일)을 늪으로 바꾸어, 본진에서 멀리서도 뿌리아귀가 뿌리내릴 수 있게 합니다. 새 땅(둥지어미와 다른 이런 거북에게서 15타일 이상)에 뿌리내리면 둥지어미의 산란이 15% 빨라집니다(최대 3기). 뿌리내리면 매우 단단하고 경사로를 막을 만큼 넓으며, 공격하지 않습니다. 뿌리 뽑히면 느리게 걷고 보급과 늪을 주지 않습니다. 약하게 뭅니다.
+
+> Food spilled by a Rootmaw. Grubs carry it to the Brood Mother; it rots slowly.
+ko 뿌리아귀가 쏟아 놓은 먹이입니다. 유충이 둥지어미에게 나르며, 천천히 썩습니다.
+
+> She is growing: no eggs meanwhile.
+ko 성장 중입니다: 그동안 알을 낳지 않습니다.
+
+> She must be rooted to grow.
+ko 성장하려면 뿌리내려야 합니다.
+
+> She is fully grown.
+ko 완전히 성장했습니다.
+
+> She is growing.
+ko 성장 중입니다.
+
+> The Brood Mother got up: her growing stopped (paid back).
+ko 둥지어미가 일어났습니다: 성장이 중단되었습니다(비용 환불).
+
+> The Brood Mother has grown (stage %d): up to %d eggs, laying faster.
+ko 둥지어미가 성장했습니다(%d단계): 알 최대 %d개, 산란이 빨라집니다.
+
+> GROW
+ko 성장

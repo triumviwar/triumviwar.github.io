@@ -1,0 +1,31 @@
+# Korean for tools/i18n/58_brood_anti_riders.txt (see docs/more_languages.md)
+
+> a Horse Breeder or riders early
+ko 이른 말 사육장이나 기병
+
+> %s saw a Horse Breeder at %s and no Powder Mill: riders are coming. Raptors now, its grubs kept beside them.
+ko %s(은)는 %s에 말 사육장을 보았고 화약 방앗간은 없었습니다. 기병이 옵니다. 지금 랩터를 내고 유충은 그 곁에 둡니다.
+
+> %s sees %s riders leave the enemy's main at %s: Raptors now, its grubs kept beside them.
+ko %s(은)는 기병 %s기가 %s에 적 본진을 떠나는 것을 봅니다. 지금 랩터를 내고 유충은 그 곁에 둡니다.
+
+> %s saw a Horseman at %s: riders are coming. Raptors now, its grubs kept beside them.
+ko %s(은)는 %s에 기병을 보았습니다. 기병이 옵니다. 지금 랩터를 내고 유충은 그 곁에 둡니다.
+
+> %s saw %s horses at %s: riders are coming. Raptors now, its grubs kept beside them.
+ko %s(은)는 말 %s마리를 %s에 보았습니다. 기병이 옵니다. 지금 랩터를 내고 유충은 그 곁에 둡니다.
+
+> %s finds %s riders in its land at %s: Raptors now, its grubs kept beside them.
+ko %s(은)는 자기 땅에서 기병 %s기를 %s에 발견합니다. 지금 랩터를 내고 유충은 그 곁에 둡니다.
+
+> %s has %s riders in its land: the grubs run to the warriors, who guard them and do not chase.
+ko %s의 땅에 기병 %s기가 있습니다. 유충은 전사에게 달려가고, 전사는 유충을 지키며 추격하지 않습니다.
+
+> %s guards its grubs by the Mother with %s warriors against %s riders, no chase.
+ko %s(은)는 어미 곁에서 전사 %s마리로 기병 %s기에 맞서 유충을 지킵니다. 추격하지 않습니다.
+
+> %s guards its grubs where the riders are with %s warriors against %s riders, no chase.
+ko %s(은)는 기병이 있는 곳에서 전사 %s마리로 기병 %s기에 맞서 유충을 지킵니다. 추격하지 않습니다.
+
+> %s: the riders are gone. Its grubs go back to work and it goes back to its plan.
+ko %s: 기병이 사라졌습니다. 유충은 일하러 돌아가고 원래 계획으로 돌아갑니다.

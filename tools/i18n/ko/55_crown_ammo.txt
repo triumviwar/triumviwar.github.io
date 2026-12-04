@@ -1,0 +1,40 @@
+# Korean for tools/i18n/55_crown_ammo.txt (see docs/more_languages.md)
+
+> ARM WITH POWDER
+ko 화약 지급
+
+> Arm with powder (glowing = on)
+ko 화약 지급 (빛남 = 켜짐)
+
+> On: Musketeers, Officers, Horsemen and Dragoons come out with the shots the powder in the bank pays for (1 powder a shot: 10 a Musketeer, 5 an Officer's pistol; less powder, fewer shots). Off: they come out with no shots and fight with bayonet or sabre until they refill at a Mill, Town Hall or Powder Wagon; the powder is kept for the guns, and this Barracks refills nobody.
+ko 켜짐: 머스킷병, 장교, 기병, 용기병이 비축된 화약으로 살 수 있는 만큼 탄약을 가지고 나옵니다 (탄 1발에 화약 1: 머스킷병 10, 장교의 권총 5. 화약이 적으면 탄도 적습니다). 꺼짐: 탄약 없이 나와 화약 방앗간, 시청, 화약 마차에서 보충할 때까지 총검이나 군도로 싸웁니다. 화약은 포를 위해 아껴 두며, 이 병영은 누구에게도 보충해 주지 않습니다.
+
+> Arm with powder off: recruits come out with no shots (bayonet or sabre); the powder is kept for the guns.
+ko 화약 지급 꺼짐: 신병이 탄약 없이 나옵니다 (총검이나 군도). 화약은 포를 위해 아껴 둡니다.
+
+> Arm with powder on: recruits come out with the shots the bank pays for.
+ko 화약 지급 켜짐: 신병이 비축분으로 살 수 있는 만큼 탄약을 가지고 나옵니다.
+
+> ammunition:
+ko 탄약:
+
+> no ammunition (ARM WITH POWDER off)
+ko 탄약 없음 (화약 지급 꺼짐)
+
+> no ammunition (no powder)
+ko 탄약 없음 (화약 없음)
+
+> %d of %d shots (%d powder)
+ko 탄약 %d / %d발 (화약 %d)
+
+> %d powder for %d shots
+ko 화약 %d로 %d발
+
+> NO AMMO
+ko 탄약 없음
+
+> RELOADING
+ko 재장전 중
+
+> reloads on foot or at a Mill, Barracks, Hall or Wagon
+ko 직접, 또는 방앗간, 병영, 시청, 마차에서 재장전

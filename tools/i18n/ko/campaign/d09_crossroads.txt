@@ -1,0 +1,559 @@
+# Korean for tools/i18n/campaign/d09_crossroads.txt (see docs/more_languages.md)
+
+> The army's quarters
+ko 군대 숙영지
+
+> The fort's magazine
+ko 요새 탄약고
+
+> The fort's chapel
+ko 요새 예배당
+
+> The fort's barracks
+ko 요새 병영
+
+> The fort's armoury
+ko 요새 병기고
+
+> The fort's foundry
+ko 요새 주조소
+
+> The fort's horse lines
+ko 요새 마구간
+
+> Fort Constantine's palisade
+ko 콘스탄티누스 요새의 목책
+
+> Fort Constantine's magazine must stand.
+ko 콘스탄티누스 요새의 탄약고는 버텨야 합니다.
+
+> THE ROAD: march the army west along the road to Fort Constantine on the São Francisco. There is no Mill on the road: your powder is in the two wagons.
+ko 행군로: 군대를 이끌고 길을 따라 서쪽, 상프란시스쿠강의 콘스탄티누스 요새로 행군하십시오. 길에는 방앗간이 없습니다: 화약은 마차 두 대에 실려 있습니다.
+
+> March west to Fort Constantine. Your powder is in the wagons.
+ko 서쪽 콘스탄티누스 요새로 행군하십시오. 화약은 마차에 있습니다.
+
+> The fort holds out for {clock:fort}.
+ko 요새는 {clock:fort} 동안 버팁니다.
+
+> THE PEOPLE OF THE ROAD: the two villages' people join the column when your men reach them, and follow Father Tomasz. Keep him with the army, and the Drummer beside them: alone they walk slowly. In the fort {in_fort} of {people_n}.
+ko 길 위의 사람들: 병사들이 두 마을에 닿으면 주민들이 종대에 합류해 토마시 신부를 따릅니다. 신부를 군대와 함께 두고, 고수를 그들 곁에 두십시오. 그들끼리는 느리게 걷습니다. 요새 안: {in_fort}/{people_n}명.
+
+> The villagers follow Father Tomasz: in the fort {in_fort} of {people_n}.
+ko 마을 사람들이 토마시 신부를 따릅니다: 요새 안 {in_fort}/{people_n}명.
+
+> Shoot down the brass owls before they reach the powder wagons.
+ko 황동 올빼미가 화약 마차에 닿기 전에 격추하십시오.
+
+> THE FORT: drive both off: the creatures at the north gate, the machines at the south gate. Split your guns. Round the fort: {siege_left}.
+ko 요새: 둘 다 몰아내십시오. 북문에는 생물, 남문에는 기계입니다. 포를 나누어 배치하십시오. 요새 주변: {siege_left}.
+
+> Drive both off the fort: north gate the creatures, south gate the machines ({siege_left} left).
+ko 요새에서 둘 다 몰아내십시오: 북문은 생물, 남문은 기계 (남은 수 {siege_left}).
+
+> Dusk in {clock:siege}.
+ko 해 질 녘까지 {clock:siege}.
+
+> THE NIGHT: the fire you did not choose strikes the fort first. Hold it until dawn. The fort's Barracks and Foundry are yours: train what the pay chest allows.
+ko 밤: 선택하지 않은 불길이 먼저 요새를 덮칩니다. 새벽까지 버티십시오. 요새의 병영과 주조소는 당신 것입니다: 군자금이 허락하는 만큼 훈련하십시오.
+
+> Hold the fort until dawn.
+ko 새벽까지 요새를 지키십시오.
+
+> THE RAID: break Fort Constantine's magazine (in the fort's middle) before dawn. More of the swarm comes over the north ford as the day goes.
+ko 습격: 새벽 전에 콘스탄티누스 요새의 탄약고(요새 한가운데)를 부수십시오. 날이 갈수록 더 많은 무리가 북쪽 여울을 건너옵니다.
+
+> Break the fort's magazine before dawn.
+ko 새벽 전에 요새의 탄약고를 부수십시오.
+
+> THE RAID: break Fort Constantine's magazine (in the fort's middle) before dawn. More machines come over the south ford as the day goes; they are wound for the road.
+ko 습격: 새벽 전에 콘스탄티누스 요새의 탄약고(요새 한가운데)를 부수십시오. 날이 갈수록 더 많은 기계가 남쪽 여울을 건너옵니다. 그들은 행군할 만큼 태엽이 감겨 있습니다.
+
+> The sertão, the dry season 2780. The army of Brazil marches to the fort at the crossroads of the São Francisco, and both fires find it. The Crown chooses which to fight first.
+ko 2780년 건기의 세르탕. 브라질군이 상프란시스쿠강 교차로의 요새로 행군하고, 두 불길이 모두 그곳을 덮칩니다. 왕관은 어느 쪽과 먼저 싸울지 선택합니다.
+
+> The Army of Brazil
+ko 브라질군
+
+> General Ruggieri, Father Tomasz and the Crown's army of Brazil on the road to the São Francisco; the fort's garrison.
+ko 상프란시스쿠강으로 가는 길 위의 루지에리 장군, 토마시 신부, 왕관의 브라질군. 그리고 요새 수비대.
+
+> The creatures out of the north-west, far from their rivers: Raptors, Spitters, flyers.
+ko 강에서 멀리 떨어져 북서쪽에서 온 생물들: 랩터, 침뱉이, 비행 유닛.
+
+> The Machines
+ko 기계들
+
+> The city's machines on the highlands' road from the south-west: Clock Soldiers, Springers, brass birds.
+ko 남서쪽 고원 길로 온 도시의 기계들: 태엽병, 스프링병, 황동 새.
+
+> General Ruggieri
+ko 루지에리 장군
+
+> Major Teixeira
+ko 테이셰이라 소령
+
+> Sergeant Hollins
+ko 홀린스 중사
+
+> Tiago
+ko 치아구
+
+> The frontier's rider
+ko 변경의 기수
+
+> The Prince
+ko 왕자
+
+> The Sertão
+ko 세르탕
+
+> The Fort
+ko 요새
+
+> The Scrub
+ko 덤불 지대
+
+> The Highlands' Road
+ko 고원 길
+
+> Ten years after Rome, Brazil had two fires in it, and one army.
+ko 로마로부터 십 년 뒤, 브라질에는 불길이 둘, 군대가 하나 있었소.
+
+> Tomasz was the frontier's vicar general by then. He walked beside the guns, as he always had.
+ko 그 무렵 토마시는 변경의 총대리 신부였소. 그는 늘 그랬듯 포 곁을 걸었지.
+
+> The dry season of 2780. We marched out of Salvador into the sertão, where nothing is green until it rains.
+ko 2780년 건기. 우리는 살바도르를 떠나, 비가 오기 전엔 아무것도 푸르지 않은 세르탕으로 행군했습니다.
+
+> General Ruggieri had every gun in Brazil behind him, and no town, no mill, no farm between us and the river.
+ko 루지에리 장군은 브라질의 모든 포를 거느렸지만, 우리와 강 사이에는 마을도, 방앗간도, 농장도 없었습니다.
+
+> The Virginia volunteers marched with us. Hollins was a sergeant now. He had been a boy at his father's farm the night the Governor came.
+ko 버지니아 의용병들이 우리와 함께 행군했습니다. 홀린스는 이제 중사였습니다. 총독이 왔던 그 밤, 그는 아버지의 농장에 있던 소년이었지요.
+
+> Our colours had been blessed at Notre-Dame. The men touched them before we left.
+ko 우리 군기는 노트르담에서 축복을 받았습니다. 병사들은 떠나기 전에 군기를 만졌습니다.
+
+> Word of Rome still ran ahead of me. The villages on the road came out to meet the priest.
+ko 로마의 소식은 여전히 저보다 앞서 퍼졌습니다. 길가의 마을들이 사제를 맞으러 나왔습니다.
+
+> At the crossroads of the São Francisco stood the fort. From there the army could strike either way.
+ko 상프란시스쿠강 교차로에 요새가 서 있었습니다. 그곳에서라면 군대는 어느 쪽으로든 칠 수 있었습니다.
+
+> Tomasz tells it from the road. Here it is from the scrub north of the river, where nobody kept count.
+ko 토마시는 길 위에서 이 이야기를 하오. 여기서는 아무도 수를 세지 않던, 강 북쪽 덤불에서 본 이야기요.
+
+> The dry season. The swarm has come far from the rivers, after the herds. The road smells of horses and powder.
+ko 건기. 무리가 가축 떼를 쫓아 강에서 멀리 나왔습니다. 길에서는 말과 화약 냄새가 납니다.
+
+> Tomasz tells it from the road. Here it is from the highlands' road, where the machines walk at night.
+ko 토마시는 길 위에서 이 이야기를 하오. 여기서는 기계들이 밤에 걷는 고원 길에서 본 이야기요.
+
+> The dry season. The city's machines have come north along the highlands' road. Nobody in the city will say who sent them.
+ko 건기. 도시의 기계들이 고원 길을 따라 북쪽으로 왔습니다. 도시의 누구도 누가 그들을 보냈는지 말하지 않습니다.
+
+> Column of march. Guns in the middle, the wagons behind the guns. We reach the fort before it falls.
+ko 행군 종대. 포는 가운데, 마차는 포 뒤에. 요새가 함락되기 전에 도착한다.
+
+> March the army west along the road to Fort Constantine on the São Francisco. Your men's powder is in the two wagons: there is no Mill on the road.
+ko 군대를 이끌고 길을 따라 서쪽, 상프란시스쿠강의 콘스탄티누스 요새로 행군하십시오. 병사들의 화약은 마차 두 대에 있습니다: 길에는 방앗간이 없습니다.
+
+> Musketeers and guns refill their shot from a powder wagon within 3 tiles. Keep the wagons just behind the line, and guard them: a wagon blows up when it is destroyed.
+ko 머스킷병과 포는 3칸 안의 화약 마차에서 탄약을 보충합니다. 마차를 전열 바로 뒤에 두고 지키십시오: 마차는 파괴되면 폭발합니다.
+
+> Over the road, two kinds of flyers: brass birds from the south-west, small green flyers from the north-west. They go for each other, not for your men.
+ko 길 위로 두 종류의 비행체가 있습니다: 남서쪽에서 온 황동 새, 북서쪽에서 온 작은 초록 날짐승. 그들은 병사들이 아니라 서로를 노립니다.
+
+> I had seen each of them before. Never both in one sky.
+ko 둘 다 전에 본 적이 있습니다. 한 하늘에서 둘을 함께 본 적은 없었지요.
+
+> Let them fight. Keep marching.
+ko 싸우게 내버려 둬라. 계속 행군한다.
+
+> Riacho Seco, the first village. Its people come with you when your men reach them: they follow Father Tomasz.
+ko 첫 마을 히아슈 세쿠. 병사들이 닿으면 주민들이 함께 옵니다: 그들은 토마시 신부를 따릅니다.
+
+> Come with us, all of you. Bring water, leave the rest. The fort is a day's walk.
+ko 모두 우리와 함께 가십시다. 물은 챙기고 나머지는 두고 오십시오. 요새까지는 하루 길입니다.
+
+> A boy of the village has no one left. He walks up to the column and picks up the drum the army carried with no drummer to beat it.
+ko 마을의 한 소년에게는 남은 가족이 없습니다. 소년은 종대로 걸어와, 칠 고수 없이 군대가 지고 다니던 북을 집어 듭니다.
+
+> What is your name, boy? Tiago. Keep the people walking, Tiago. They will follow the noise.
+ko 이름이 뭐니, 얘야? 치아구. 사람들이 계속 걷게 해 주렴, 치아구. 그 소리를 따라올 거란다.
+
+> THE DRUMMER: the people walk slowly alone; beside Tiago and his drum they keep the army's pace. Keep him with them, out of the fighting.
+ko 고수: 사람들은 그들끼리는 느리게 걷지만, 치아구와 그의 북 곁에서는 군대의 속도를 따라갑니다. 그를 사람들과 함께, 싸움에서 떨어뜨려 두십시오.
+
+> Left, right. Left, right. Come on, all of you.
+ko 왼발, 오른발. 왼발, 오른발. 다들 힘내요.
+
+> The drum is too far away: the people fall back to a slow walk. Bring Tiago back beside them.
+ko 북이 너무 멀리 있습니다: 사람들이 다시 느리게 걷습니다. 치아구를 그들 곁으로 데려오십시오.
+
+> The drum is with them again: the people keep the army's pace.
+ko 북이 다시 그들과 함께합니다: 사람들이 군대의 속도를 따라갑니다.
+
+> Out of the scrub to the north: Raptors, going for the village.
+ko 북쪽 덤불에서 랩터가 마을을 향해 나옵니다.
+
+> Lagoa Branca, the second village. Its people join the column too.
+ko 두 번째 마을 라고아 브랑카. 그곳 주민들도 종대에 합류합니다.
+
+> From the south, a column of machines out of the thorns: Clock Soldiers and Springers.
+ko 남쪽 가시덤불에서 기계 종대가 나옵니다: 태엽병과 스프링병.
+
+> Machines, Father? This far north?
+ko 기계라고요, 신부님? 이렇게 북쪽까지요?
+
+> This far from anywhere, Sergeant.
+ko 어디에서든 이렇게 멀리까지요, 중사.
+
+> Two brass owls drop out of the sky on the powder wagons. Shoot them down before they reach them.
+ko 황동 올빼미 두 마리가 하늘에서 화약 마차로 내리꽂힙니다. 닿기 전에 격추하십시오.
+
+> The wagons! Muskets up, at the owls!
+ko 마차다! 머스킷 들어, 올빼미를 쏴라!
+
+> The owls are down.
+ko 올빼미를 격추했습니다.
+
+> Raptors again, between you and the fort, with a big one among them.
+ko 또 랩터입니다. 당신과 요새 사이에, 큰 놈 하나가 섞여 있습니다.
+
+> The machines again, out of a dry wash to the south. Netters among them: their chains hold a man fast while the others strike.
+ko 또 기계입니다. 남쪽 마른 개울에서 나옵니다. 그물병이 섞여 있습니다: 그들의 사슬이 사람을 붙잡아 두는 동안 다른 것들이 공격합니다.
+
+> A powder wagon is lost. Keep the other one close.
+ko 화약 마차 하나를 잃었습니다. 나머지 하나는 가까이 두십시오.
+
+> The fort's guns are firing. The siege has begun without you.
+ko 요새의 포가 불을 뿜고 있습니다. 포위전이 우리 없이 시작되었습니다.
+
+> The first of the road's people are inside the fort.
+ko 길의 사람들 중 첫 무리가 요새 안으로 들어왔습니다.
+
+> Fort Constantine. Both of them are at it: the swarm at the north gate, the machines at the south gate.
+ko 콘스탄티누스 요새. 둘 다 와 있습니다. 무리는 북문에, 기계들은 남문에.
+
+> General! Thank God. They came the same week, from both sides. We have not slept.
+ko 장군님! 하느님 감사합니다. 같은 주에 양쪽에서 몰려왔습니다. 저희는 잠도 못 잤습니다.
+
+> Two sieges at one fort. The north gate is the beasts', the south gate the machines'. Split the guns.
+ko 한 요새에 포위전이 둘이다. 북문은 짐승들, 남문은 기계들 몫이다. 포를 나눠라.
+
+> Drive both off the fort. The fort's magazine, in its middle, must stand: if it goes up, the fort goes with it.
+ko 둘 다 요새에서 몰아내십시오. 요새 한가운데의 화약고는 지켜야 합니다. 화약고가 터지면 요새도 함께 날아갑니다.
+
+> At the ford under the west wall the creatures and the machines meet, and tear at each other.
+ko 서쪽 성벽 아래 여울에서 괴물들과 기계들이 마주쳐 서로를 물어뜯습니다.
+
+> God forgive me, I was glad to see them fight.
+ko 하느님, 용서하소서. 저들이 서로 싸우는 것을 보고 기뻤습니다.
+
+> More come over the fords, at both gates.
+ko 여울을 건너 양쪽 문으로 더 몰려옵니다.
+
+> The fort is relieved. What is left of both draws back over the river.
+ko 요새의 포위가 풀렸습니다. 양쪽의 남은 무리가 강 건너로 물러갑니다.
+
+> The fort is yours, General. Its barracks, its foundry, its powder.
+ko 요새는 장군님의 것입니다. 병영도, 주조소도, 화약도.
+
+> At dusk both draw back over the river. They will be back.
+ko 해 질 녘에 둘 다 강 건너로 물러갑니다. 다시 올 겁니다.
+
+> In the fort your wagons fill again at the Barracks. The Barracks trains armoured men, the Foundry guns and wagons: the army's pay chest came with you.
+ko 요새 안에서는 마차가 병영에서 다시 채워집니다. 병영은 갑옷 입은 병사를, 주조소는 포와 마차를 만듭니다. 군의 군자금 상자가 함께 왔습니다.
+
+> That evening, in the commander's room: General Ruggieri, Father Tomasz, a map of Brazil on the table. Two riders come in within the hour.
+ko 그날 저녁, 지휘관실. 루지에리 장군과 토마시 신부, 탁자 위에는 브라질 지도. 한 시간 안에 전령 둘이 들어옵니다.
+
+> From the Amazon frontier, General. The swarm is on the rivers.
+ko 아마존 변경에서 왔습니다, 장군님. 무리가 강을 타고 있습니다.
+
+> It fed all season on the Tapajós. It is bigger than last year.
+ko 한 철 내내 타파조스강에서 배를 채웠습니다. 작년보다 커졌습니다.
+
+> On the Tapajós it starved where the fields were burned. Everywhere else it fed.
+ko 타파조스강에서는 밭을 태운 곳에서 굶었습니다. 다른 곳에서는 모두 배를 채웠습니다.
+
+> Valadares holds the Barra. He asks for guns before the floods.
+ko 발라다르스가 바하를 지키고 있습니다. 홍수 전에 포를 보내 달라고 합니다.
+
+> Valadares holds the bluff at the Barra. The lower town is ash.
+ko 발라다르스가 바하의 절벽 위를 지키고 있습니다. 아랫마을은 잿더미입니다.
+
+> He says the lure worked once. Now the swarm comes to the smell of it.
+ko 유인이 한 번은 통했다고 합니다. 이제는 무리가 그 냄새를 맡고 몰려온답니다.
+
+> Etienne Varenne, for the free city of Concórdia. I come under a white flag.
+ko 자유 도시 콩코르지아를 대표하는 에티엔 바렌이오. 백기를 들고 왔소.
+
+> The city asks one thing: to be left to govern itself, as it has these seven years.
+ko 도시가 바라는 것은 하나요. 지난 칠 년처럼 스스로 다스리도록 내버려 두는 것.
+
+> Its machines are on my road and at my south gate.
+ko 그 도시의 기계들이 내 길과 내 남문에 와 있소.
+
+> Those are not the city's. The city has not sent anyone. I... do not know whose they are.
+ko 그건 도시의 것이 아니오. 도시는 아무도 보내지 않았소. 나는... 그것들이 누구의 것인지 모르오.
+
+> Since Hollweg stopped the great spring, the city runs without him. It runs very well.
+ko 홀베크가 거대한 태엽을 멈춘 뒤로 도시는 그 없이 돌아가오. 아주 잘 돌아가오.
+
+> Nobody comes from the south. At the ford's post a letter is nailed, unsigned: the free city asks to be left to govern itself.
+ko 남쪽에서는 아무도 오지 않습니다. 여울의 초소에 서명 없는 편지가 못 박혀 있습니다. 자유 도시가 스스로 다스리도록 내버려 두기를 청한다고.
+
+> Most of the honest masters stood with Hollweg that night in Concórdia. The ones who stayed are the city's now.
+ko 정직한 장인들 대부분은 그날 밤 콩코르지아에서 홀베크 편에 섰습니다. 남은 자들은 이제 도시의 사람입니다.
+
+> General, the people under the swarm cannot wait. The city can.
+ko 장군, 무리 아래에 있는 사람들은 기다릴 수 없습니다. 도시는 기다릴 수 있습니다.
+
+> But the city grows while it waits, and machines do not sleep. I do not know which is worse.
+ko 하지만 도시는 기다리는 동안 자라고, 기계는 잠들지 않습니다. 어느 쪽이 더 나쁜지 저도 모르겠습니다.
+
+> I have one army, Father. North up the rivers, or south to the highlands. I cannot march both ways.
+ko 제게는 군대가 하나뿐입니다, 신부님. 북쪽으로 강을 거슬러 오르든, 남쪽 고원으로 가든. 두 길을 다 갈 수는 없습니다.
+
+> Here I stop. I will tell you what we chose. First, tell me what you would choose.
+ko 여기서 멈추겠네. 우리가 무엇을 택했는지 말해 주겠네. 먼저, 그대라면 무엇을 택하겠는지 말해 보게.
+
+> Which fire first? The one you leave strikes the fort tonight, and grows while it waits.
+ko 어느 불부터 끌 것인가? 남겨 둔 쪽은 오늘 밤 요새를 치고, 기다리는 동안 자라납니다.
+
+> The swarm. The people first.
+ko 무리. 사람이 먼저다.
+
+> The city. Before it grows.
+ko 도시. 자라기 전에.
+
+> The swarm first. So Ruggieri chose, before dawn, and so it was.
+ko 무리가 먼저. 루지에리는 동트기 전에 그렇게 택했고, 그렇게 되었네.
+
+> The city first. So Ruggieri chose, before dawn, and so it was.
+ko 도시가 먼저. 루지에리는 동트기 전에 그렇게 택했고, 그렇게 되었네.
+
+> North, then. Up the rivers. Send word to Valadares.
+ko 그럼 북쪽이다. 강을 거슬러 오른다. 발라다르스에게 전갈을 보내라.
+
+> South, then. To the highlands. Send word to Father Ferrer.
+ko 그럼 남쪽이다. 고원으로 간다. 페레르 신부님께 전갈을 보내라.
+
+> The machines did not wait for morning. They come at the south gate in the dark. Hold the fort until dawn.
+ko 기계들은 아침을 기다리지 않았습니다. 어둠 속에서 남문으로 몰려옵니다. 동틀 때까지 요새를 지키십시오.
+
+> The swarm did not wait for morning. It comes at the north gate in the dark. Hold the fort until dawn.
+ko 무리는 아침을 기다리지 않았습니다. 어둠 속에서 북문으로 몰려옵니다. 동틀 때까지 요새를 지키십시오.
+
+> Get the people into the chapel. All of them.
+ko 사람들을 예배당으로 들여보내라. 한 명도 빠짐없이.
+
+> Another wave at the gate.
+ko 문에 공격대가 또 왔다.
+
+> The last of them, and the biggest, before the light.
+ko 날이 밝기 전, 마지막이자 가장 큰 공격대다.
+
+> Dawn over the São Francisco. The fort stands.
+ko 상프란시스쿠강에 동이 틉니다. 요새는 건재합니다.
+
+> Strike the tents. We march at noon.
+ko 천막을 걷어라. 정오에 출발한다.
+
+> The magazine goes up. Fort Constantine burns.
+ko 화약고가 터집니다. 콘스탄티누스 요새가 불탑니다.
+
+> I am hit. Keep them walking, Sergeant.
+ko 맞았다. 사람들을 계속 걷게 하게, 중사.
+
+> A scratch. Mind the guns, not me.
+ko 긁힌 정도다. 나 말고 포나 신경 써라.
+
+> You lead the swarm on the north bank: Raptors, Spitters, a Tyrant Challenger and Hatchlings. More come over the north ford as the day goes. Break the fort's magazine before dawn.
+ko 당신은 북쪽 강둑의 무리를 이끕니다. 랩터, 침뱉이, 폭군 도전자, 새끼 와이번입니다. 날이 저물수록 북쪽 여울을 건너 더 옵니다. 동트기 전에 요새의 화약고를 부수십시오.
+
+> You lead the machines on the south bank: Clock Soldiers, Springers, a Netter and Swifts, wound for the road. More come over the south ford. Break the fort's magazine before dawn.
+ko 당신은 남쪽 강둑의 기계들을 이끕니다. 행군을 위해 태엽이 감긴 태엽병, 스프링병, 그물병, 칼새입니다. 남쪽 여울을 건너 더 옵니다. 동트기 전에 요새의 화약고를 부수십시오.
+
+> More of the swarm comes over the north ford: they are yours.
+ko 북쪽 여울을 건너 무리가 더 옵니다. 당신의 것입니다.
+
+> More machines come over the south ford: they are yours.
+ko 남쪽 여울을 건너 기계가 더 옵니다. 당신의 것입니다.
+
+> The city's machines are on this land too. They go for anything that is not theirs.
+ko 도시의 기계들도 이 땅에 있습니다. 자기 편이 아닌 것은 모두 공격합니다.
+
+> The swarm is on this land too. It goes for anything that moves.
+ko 무리도 이 땅에 있습니다. 움직이는 것은 모두 공격합니다.
+
+> The magazine goes up. Nobody counts what is left.
+ko 화약고가 터집니다. 남은 것을 세는 이는 아무도 없습니다.
+
+> Dawn. The fort still stands.
+ko 새벽. 요새는 아직 서 있습니다.
+
+> We left the fort at noon, with the road's people behind its walls.
+ko 우리는 정오에 요새를 떠났습니다. 길의 사람들을 그 성벽 뒤에 두고서요.
+
+> Most of them had come in. The fort's cook and I gave out bread at the gate until it was dark.
+ko 대부분이 들어와 있었습니다. 요새의 요리사와 저는 어두워질 때까지 문에서 빵을 나눠 주었습니다.
+
+> Some of them had come in. I said the others' names at Mass.
+ko 일부는 들어와 있었습니다. 나머지 사람들의 이름은 미사 때 불렀습니다.
+
+> Few of them had come in. I wrote down the names of their villages in my breviary, to pray for them by name.
+ko 들어온 사람은 얼마 되지 않았습니다. 저는 그들의 마을 이름을 성무일도서에 적어, 이름을 불러 기도했습니다.
+
+> We went north, up the rivers, to the swarm.
+ko 우리는 북쪽으로, 강을 거슬러 무리에게로 갔습니다.
+
+> We went south, to the highlands, to the city.
+ko 우리는 남쪽으로, 고원의 도시로 갔습니다.
+
+> You chose, and the army marched.
+ko 그대가 택했고, 군대는 진군했네.
+
+> Up the rivers it went. The city waited in the highlands, and grew.
+ko 군대는 강을 거슬러 올라갔네. 도시는 고원에서 기다리며 자랐지.
+
+> South it went. The swarm waited on the rivers, and spread.
+ko 군대는 남쪽으로 갔네. 무리는 강에서 기다리며 퍼져 나갔지.
+
+> Ruggieri wrote to me after, to ask if he had chosen right. I told him the truth: I did not know either.
+ko 루지에리는 나중에 제게 편지를 보내, 자기가 옳게 택했는지 물었습니다. 저는 사실대로 말했습니다. 저도 모른다고.
+
+> That is not how it went. The fort stood. Hear it again from Tomasz.
+ko 그렇게 되지 않았네. 요새는 버텼네. 토마시에게서 다시 들어 보게.
+
+> The army of Brazil in the sertão, the dry season 2780.
+ko 세르탕의 브라질 군, 2780년 건기.
+
+> Two skies over the road.
+ko 길 위의 두 하늘.
+
+> The council of war at Fort Constantine.
+ko 콘스탄티누스 요새의 작전 회의.
+
+> The sertão, the dry season 2780. You are the army of Brazil: General Ruggieri, Father Tomasz, Musketeers and Guardsmen, Dragoons and Cuirassiers, two Field Cannons, a Mortar and two powder wagons.
+ko 세르탕, 2780년 건기. 당신은 브라질 군입니다. 루지에리 장군, 토마시 신부, 머스킷병과 근위병, 용기병과 흉갑기병, 야포 두 문, 박격포 한 문, 화약 마차 두 대.
+
+> March west to Fort Constantine on the São Francisco, bringing the road's villagers with you. There is no Mill on the road: keep the wagons with the line. At the fort both the swarm and the city's machines are waiting.
+ko 길의 마을 사람들을 데리고 서쪽 상프란시스쿠강의 콘스탄티누스 요새로 진군하십시오. 길에는 화약 방앗간이 없습니다. 마차를 전열 곁에 두십시오. 요새에는 무리와 도시의 기계들이 모두 기다리고 있습니다.
+
+> Then the council of war: one army, two fires. You choose which the army fights first; the other waits, and grows.
+ko 그다음은 작전 회의입니다. 군대는 하나, 불은 둘. 군대가 먼저 싸울 쪽을 당신이 고릅니다. 다른 쪽은 기다리며 자랍니다.
+
+> The sertão, the dry season 2780. You are the swarm on the north bank of the São Francisco, far from its rivers.
+ko 세르탕, 2780년 건기. 당신은 상프란시스쿠강 북쪽 강둑의 무리로, 자기 강에서 멀리 떨어져 있습니다.
+
+> Break the fort's magazine before dawn. The Crown's army is on the road; the city's machines come from the south and go for you too.
+ko 동트기 전에 요새의 화약고를 부수십시오. 왕관의 군대가 길 위에 있습니다. 도시의 기계들도 남쪽에서 와서 당신을 공격합니다.
+
+> The sertão, the dry season 2780. You are the city's machines on the south bank of the São Francisco, wound for the road.
+ko 세르탕, 2780년 건기. 당신은 상프란시스쿠강 남쪽 강둑의 도시 기계들로, 행군을 위해 태엽이 감겨 있습니다.
+
+> Break the fort's magazine before dawn. The Crown's army is on the road; the swarm comes from the north and goes for you too.
+ko 동트기 전에 요새의 화약고를 부수십시오. 왕관의 군대가 길 위에 있습니다. 무리도 북쪽에서 와서 당신을 공격합니다.
+
+> {in_fort} of the {people_n} people of the road reached the fort.
+ko 길의 사람들 {people_n}명 중 {in_fort}명이 요새에 도착했습니다.
+
+> The army went north first, up the rivers to the swarm. The city waits, and grows: its siege will be harder.
+ko 군대는 먼저 북쪽으로, 강을 거슬러 무리에게 갔습니다. 도시는 기다리며 자랍니다. 그 포위전은 더 어려워질 것입니다.
+
+> The army went south first, to the city of gears. The swarm waits, and spreads: the jungle front will be harder.
+ko 군대는 먼저 남쪽 톱니의 도시로 갔습니다. 무리는 기다리며 퍼집니다. 정글 전선은 더 어려워질 것입니다.
+
+> Fort Constantine's magazine went up before dawn.
+ko 콘스탄티누스 요새의 화약고가 동트기 전에 터졌습니다.
+
+> WHICH FIRE FIRST
+ko 어느 불부터
+
+> THE SWARM FIRST
+ko 무리 먼저
+
+> The army goes north, up the rivers: the jungle front is fought first, while the swarm is fresh. The city waits and grows: its siege comes second, harder. Tonight the machines strike the fort.
+ko 군대는 북쪽으로 강을 거슬러 오릅니다. 무리가 아직 초기일 때 정글 전선을 먼저 싸웁니다. 도시는 기다리며 자라고, 그 포위전은 두 번째로, 더 어렵게 옵니다. 오늘 밤 기계들이 요새를 칩니다.
+
+> THE CITY FIRST
+ko 도시 먼저
+
+> The army goes south, to the highlands: the siege of Concórdia is fought first, while the city is fresh. The swarm waits and spreads: the jungle front comes second, harder. Tonight the swarm strikes the fort.
+ko 군대는 남쪽 고원으로 갑니다. 도시가 아직 초기일 때 콩코르지아 포위전을 먼저 싸웁니다. 무리는 기다리며 퍼지고, 정글 전선은 두 번째로, 더 어렵게 옵니다. 오늘 밤 무리가 요새를 칩니다.
+
+> NEW: ARMOUR. The army of Brazil wears it: your Guardsmen are Musketeers in breastplates, your Cuirassiers Horsemen in cuirasses. They take more before they fall and walk a little slower. The fort's Barracks trains them armoured; its Armoury refits a plain man.
+ko 신규: 갑옷. 브라질 군은 갑옷을 입습니다. 근위병은 흉갑을 두른 머스킷병, 흉갑기병은 흉갑을 입은 기병입니다. 쓰러지기 전에 더 많이 버티지만 조금 느리게 걷습니다. 요새의 병영은 갑옷 입은 병사를 훈련하고, 병기고는 보통 병사에게 갑옷을 입힙니다.
+
+> NEW: THE POWDER WAGON. There is no Mill on the road: the wagons carry the army's powder. Musketeers and guns within 3 tiles of one refill from it, so keep it just behind the line, and guard it: it blows up when it is destroyed. It fills again at a Barracks; the fort's Foundry builds more.
+ko 신규: 화약 마차. 길에는 화약 방앗간이 없으므로 마차가 군의 화약을 나릅니다. 마차에서 3칸 안의 머스킷병과 포는 마차에서 재보급합니다. 전열 바로 뒤에 두고 지키십시오. 파괴되면 폭발합니다. 병영에서 다시 채워지며, 요새의 주조소가 더 만듭니다.
+
+> NEW: THE DRUMMER. At the first village a boy, Tiago, takes up the army's drum: soldiers in his ring (five tiles) march a little faster, and his SOLO quickens them more for a few seconds. Here he does more: the road's people walk slowly alone, but beside the Drummer they keep the army's pace. Keep him with them, away from the fighting: he has no weapon.
+ko 신규: 고수. 첫 마을에서 치아구라는 소년이 군의 북을 잡습니다. 그의 범위(5칸) 안의 병사는 조금 더 빨리 행군하고, 독주는 몇 초 동안 더 빠르게 만듭니다. 여기서는 더 많은 일을 합니다. 길의 사람들은 혼자서는 느리게 걷지만, 고수 곁에서는 군대의 속도를 따라갑니다. 그를 사람들과 함께, 전투에서 떨어뜨려 두십시오. 무기가 없습니다.
+
+> Matteo Ruggieri, General of the army of Brazil, the guns' man since Virginia.
+ko 마테오 루지에리, 브라질 군의 장군. 버지니아 때부터 포병이었습니다.
+
+> Father Tomasz, the frontier's vicar general, with the army of Brazil.
+ko 토마시 신부, 변경의 총대리. 브라질 군과 함께합니다.
+
+> Will Hollins of the Virginia volunteers, a sergeant now.
+ko 버지니아 의용대의 윌 홀린스. 이제는 중사입니다.
+
+> Major Teixeira, commanding Fort Constantine on the São Francisco.
+ko 테이셰이라 소령, 상프란시스쿠강 콘스탄티누스 요새의 지휘관.
+
+> A villager of the sertão, from a village on the road.
+ko 세르탕의 마을 사람. 길가 마을에서 왔습니다.
+
+> Tiago, an orphan boy of the sertão: the army of Brazil gave him its drum.
+ko 치아구, 세르탕의 고아 소년. 브라질 군이 그에게 북을 맡겼습니다.
+
+> You chose the swarm first, as Ruggieri did. Valadares had his guns before the floods.
+ko 그대는 루지에리처럼 무리를 먼저 택했네. 발라다르스는 홍수 전에 포를 받았지.
+
+> And the city of gears had a year it should not have had.
+ko 그리고 톱니의 도시는 가져서는 안 될 한 해를 얻었네.
+
+> You chose the city first, as Ruggieri did. Father Ferrer had his siege lines by the spring.
+ko 그대는 루지에리처럼 도시를 먼저 택했네. 페레르 신부는 봄까지 포위선을 갖추었지.
+
+> And the swarm came down the rivers the whole year we were away.
+ko 그리고 우리가 떠나 있던 한 해 내내 무리는 강을 따라 내려왔네.
+
+> At the São Francisco a general asked me what to do, and I told him I did not know. He chose anyway. That is a general.
+ko 상프란시스쿠강에서 한 장군이 제게 어찌해야 하냐고 물었고, 저는 모른다고 답했습니다. 그래도 그는 택했습니다. 그것이 장군입니다.
+
+> RUGGIERI'S DISPATCH
+ko 루지에리의 보고서
+
+> Ruggieri's dispatch
+ko 루지에리의 보고서
+
+> Fort Constantine, at the crossroads of the São Francisco. Relieved. Both enemies seen at its gates in the same week.
+ko 상프란시스쿠강 교차로의 콘스탄티누스 요새. 포위 해제. 같은 주에 두 적 모두 성문 앞에서 목격됨.
+
+> The army marches north at noon, up the rivers. The southern road is watched, not held.
+ko 군은 정오에 북쪽으로, 강을 거슬러 진군함. 남쪽 길은 감시만 할 뿐 지키지 않음.
+
+> The army marches south at noon, to the highlands. The rivers are watched, not held.
+ko 군은 정오에 남쪽 고원으로 진군함. 강은 감시만 할 뿐 지키지 않음.
+
+> The fort held, Highness. Two sieges in a week and a council in an evening. I chose, and I have not slept well since.
+ko 요새는 버텼습니다, 전하. 한 주에 포위전 둘, 하룻저녁에 회의 하나. 저는 택했고, 그 뒤로 잠을 제대로 자지 못했습니다.
+
+> Varenne went to the São Francisco under a white flag, for the city. He came back and did not speak at the council for a week.
+ko 바렌은 도시를 위해 백기를 들고 상프란시스쿠강에 갔소. 돌아와서는 한 주 동안 회의에서 말 한마디 하지 않았소.
+
+> The Crown's army is at the crossroads. The masters say it will come here. I tell them the city has done nothing. They agree, all of them, at once.
+ko 왕관의 군대가 교차로에 있소. 장인들은 그 군대가 이리로 올 거라 하오. 나는 도시가 아무 짓도 하지 않았다고 말하오. 그들은 모두 한꺼번에 동의하오.
+
+> Ruggieri's rider came up the rivers with the word: the army is coming north. I have kept the Barra for this.
+ko 루지에리의 전령이 강을 거슬러 소식을 가져왔습니다. 군대가 북쪽으로 온다고. 저는 이날을 위해 바하를 지켜 왔습니다.
+
+> Ruggieri's rider came up the rivers with the word: the army has gone south first. I am to hold the Barra a year more, with what I have.
+ko 루지에리의 전령이 강을 거슬러 소식을 가져왔습니다. 군대가 먼저 남쪽으로 갔다고. 저는 가진 것만으로 바하를 한 해 더 지켜야 합니다.

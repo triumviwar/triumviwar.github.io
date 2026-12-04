@@ -1,0 +1,97 @@
+# Korean for tools/i18n/50_campaign.txt (see docs/more_languages.md)
+
+> SKIP
+ko 건너뛰기
+
+> SOLO
+ko 혼자
+
+> VERSUS
+ko 대전
+
+> BRIEFING
+ko 브리핑
+
+> OBJECTIVES
+ko 목표
+
+> (optional)
+ko (선택)
+
+> PLACEHOLDER STILL
+ko 임시 그림
+
+> OPEN AN ONLINE ROOM
+ko 온라인 방 열기
+
+> YOU PLAY:
+ko 플레이 진영:
+
+> You against the computer.
+ko 당신 대 컴퓨터.
+
+> You and a friend online on the same side, against the computer.
+ko 온라인에서 친구와 같은 편이 되어 컴퓨터와 싸웁니다.
+
+> You and a friend online on opposite sides: the story follows whoever wins.
+ko 온라인에서 친구와 서로 반대편에서 싸웁니다: 이야기는 이긴 쪽을 따라갑니다.
+
+> Opens after: %s
+ko 열리는 조건: %s
+
+> The missions are being written.
+ko 임무를 집필하는 중입니다.
+
+> (locked)
+ko (잠김)
+
+> (won by %s)
+ko (승자: %s)
+
+> You lead: %s
+ko 지휘: %s
+
+> %s WIN
+ko %s 승리
+
+> The story goes on: %s
+ko 이야기가 이어집니다: %s
+
+> New storylines open: %s
+ko 새 이야기가 열립니다: %s
+
+> The next mission is being written.
+ko 다음 임무를 집필하는 중입니다.
+
+> That is not how it went. To go on with the story, win it as %s.
+ko 그렇게 흘러가지 않았소. 이야기를 이어가려면 %s(으)로 승리하시오.
+
+> Try again: the story waits for a victory.
+ko 다시 도전하세요: 이야기는 승리를 기다립니다.
+
+> NEXT MISSION
+ko 다음 임무
+
+> WAR TABLE
+ko 작전 탁자
+
+> GO TO
+ko 이동
+
+> Tell your friend the room code: they join from ONLINE with it.
+ko 친구에게 방 코드를 알려주세요: 온라인에서 그 코드로 참가합니다.
+
+> The friend's side: %s. The other is played by the computer: %s.
+ko 친구의 진영: %s. 다른 진영은 컴퓨터가 맡습니다: %s.
+
+> Start here
+ko 여기서 시작
+
+> Start here: the story begins with the King in Rome.
+ko 여기서 시작: 이야기는 로마의 국왕과 함께 시작됩니다.
+
+> NEW IN YOUR ARMY
+ko 군대에 새로 합류
+
+> Narration
+ko 내레이션

@@ -1,0 +1,130 @@
+# Korean for tools/i18n/70_brass_serpent.txt (see docs/more_languages.md)
+
+> Brass Serpent
+ko 황동 뱀
+
+> Small Gear
+ko 작은 톱니바퀴
+
+> Big Gear
+ko 큰 톱니바퀴
+
+> A long serpent of linked brass gears with a biting head. Its gears are its body: few or small gears make it fast, with quick, light bites and little health; many or big gears make it tougher and its bites heavier, but slower. Damage breaks gears off its tail (shorter, faster, weaker; the broken gear lies as a wreck a Great Winder can sweep). The Heavy Works builds gears: COLLECT GEARS sends it back to pick them up, GROW has a Winder carry one out to it. Your Clockwork units standing on its body wind up as on the gear field; enemies crossing it are slowed. LINK two or more Serpents into a HYDRA (a head each, the gears pooled); UNLINK splits it. Made at the Heavy Works (once an Escapement works). Costs Tension.
+ko 황동 톱니바퀴를 이어 만든 긴 뱀으로, 머리로 뭅니다. 톱니바퀴가 곧 몸입니다: 톱니바퀴가 적거나 작으면 빠르고 가볍게 자주 물지만 체력이 적고, 많거나 크면 더 튼튼하고 무는 힘이 세지만 느려집니다. 피해를 입으면 꼬리의 톱니바퀴가 떨어져 나갑니다(짧아지고 빨라지며 약해집니다. 떨어진 톱니바퀴는 거대 태엽기가 쓸어 담을 수 있는 잔해로 남습니다). 중공방이 톱니바퀴를 만듭니다: 톱니바퀴 회수는 뱀을 돌려보내 가져오게 하고, 성장은 태엽공이 하나를 뱀에게 날라 줍니다. 몸 위에 선 아군 태엽 유닛은 톱니바퀴 지대에서처럼 태엽이 감기고, 몸을 지나는 적은 느려집니다. 뱀 둘 이상을 연결하면 히드라가 됩니다(머리는 각자, 톱니바퀴는 공유). 연결 해제로 나눕니다. 중공방에서 만듭니다(탈진기가 작동한 뒤). 장력이 듭니다.
+
+> A small brass gear for a Brass Serpent: +25 health, and it keeps the Serpent quick. Stored at the Heavy Works until a Serpent collects it or a Winder carries it out.
+ko 황동 뱀용 작은 황동 톱니바퀴: 체력 +25, 뱀의 빠르기를 유지합니다. 뱀이 회수하거나 태엽공이 날라 갈 때까지 중공방에 보관됩니다.
+
+> A big brass gear for a Brass Serpent: +55 health and heavier bites, but the Serpent gets slower. Stored at the Heavy Works until a Serpent collects it or a Winder carries it out. Costs Tension.
+ko 황동 뱀용 큰 황동 톱니바퀴: 체력 +55, 무는 힘이 세지지만 뱀이 느려집니다. 뱀이 회수하거나 태엽공이 날라 갈 때까지 중공방에 보관됩니다. 장력이 듭니다.
+
+> Gear serpent: more gears, tougher bites but slower. LINK makes a HYDRA.
+ko 톱니바퀴 뱀: 톱니바퀴가 많을수록 강하게 물지만 느립니다. 연결하면 히드라.
+
+> A small gear for a Brass Serpent: health, and it stays quick.
+ko 황동 뱀용 작은 톱니바퀴: 체력, 빠르기 유지.
+
+> A big gear for a Brass Serpent: more health and bite, but slower.
+ko 황동 뱀용 큰 톱니바퀴: 체력과 무는 힘 증가, 대신 느려짐.
+
+> Makes Pendulums, Ballistas, Great Winders, Serpents and their gears.
+ko 진자, 노포, 거대 태엽기, 뱀과 그 톱니바퀴를 만듭니다.
+
+> The yard of the heavy machines: under its gantry crane it assembles Pendulums, Spring Ballistas, Great Winders and Brass Serpents (and builds the Serpents' gears into its store), and you can watch each one rise in the bay. It sits on a BIG gear only (slow and strong: the heavy torque), and everything it makes costs Tension, so it needs a Mainspring anywhere in its gear network (Tension flows through every meshed ring), else it stands idle (NEEDS MAINSPRING). Needs a working Escapement.
+ko 중장비 작업장: 갠트리 크레인 아래에서 진자, 스프링 노포, 거대 태엽기, 황동 뱀을 조립하고(뱀의 톱니바퀴도 만들어 보관합니다), 각 기계가 작업칸에서 솟아오르는 모습을 볼 수 있습니다. 큰 톱니바퀴 위에만 놓입니다(느리고 강한 묵직한 회전력). 만드는 모든 것에 장력이 들어 톱니바퀴 연결망 어딘가에 주태엽이 있어야 하며(장력은 맞물린 모든 바퀴로 흐릅니다), 없으면 멈춰 있습니다(주태엽 필요). 작동 중인 탈진기가 필요합니다.
+
+> COLLECT
+ko 회수
+
+> LINK
+ko 연결
+
+> UNLINK
+ko 연결 해제
+
+> Collect gears
+ko 톱니바퀴 회수
+
+> Grow
+ko 성장
+
+> Link into a Hydra
+ko 히드라로 연결
+
+> Unlink
+ko 연결 해제
+
+> The Serpent goes back to the nearest Heavy Works with gears in store and takes as many as fit (big ones first): more health and heavier bites, but slower. Right-click a Heavy Works to pick one.
+ko 뱀이 톱니바퀴를 보관 중인 가장 가까운 중공방으로 돌아가 들어가는 만큼 가져옵니다(큰 것부터): 체력과 무는 힘이 늘지만 느려집니다. 중공방을 우클릭해 고를 수 있습니다.
+
+> The nearest free Winder fetches a gear from a Heavy Works' store and carries it out to the Serpent, wherever it is. (A Winder's right-click on a Serpent at full health does the same.)
+ko 가장 가까운 한가한 태엽공이 중공방 보관소에서 톱니바퀴를 가져와 뱀이 어디에 있든 날라 줍니다. (체력이 가득한 뱀을 태엽공으로 우클릭해도 같습니다.)
+
+> The selected Serpents crawl together and join into one HYDRA: one body, a head each (at most %d), the gears pooled; every head bites on its own. Right-click one of your Serpents with others selected to link them to it.
+ko 선택한 뱀들이 함께 기어와 하나의 히드라가 됩니다: 몸은 하나, 머리는 각자(최대 %d개), 톱니바퀴는 공유하며 머리마다 따로 뭅니다. 다른 뱀을 선택한 채 아군 뱀 하나를 우클릭하면 그 뱀에 연결합니다.
+
+> The Hydra splits back into Serpents of one head each, its gears shared out between them.
+ko 히드라가 머리 하나씩의 뱀으로 다시 나뉘고, 톱니바퀴는 그들 사이에 나눠집니다.
+
+> %d small + %d big gears (of %d) · bites %d every %.1f s · speed %d
+ko 작은 톱니바퀴 %d + 큰 톱니바퀴 %d (최대 %d) · 물기 %d (%.1f초마다) · 속도 %d
+
+> HYDRA of %d heads: %d small + %d big gears (of %d) · each head bites %d every %.1f s · speed %d
+ko 머리 %d개의 히드라: 작은 톱니바퀴 %d + 큰 톱니바퀴 %d (최대 %d) · 머리마다 물기 %d (%.1f초마다) · 속도 %d
+
+> Gear store: %d small, %d big (of %d).
+ko 톱니바퀴 보관: 작은 것 %d, 큰 것 %d (최대 %d).
+
+> The gear store is full (%d gears).
+ko 톱니바퀴 보관소가 가득 찼습니다(톱니바퀴 %d개).
+
+> It has all the gears it can carry (%d).
+ko 지닐 수 있는 톱니바퀴를 모두 가졌습니다(%d).
+
+> Not enough supply for another gear.
+ko 톱니바퀴를 더 달 보급이 부족합니다.
+
+> No Heavy Works has gears in store.
+ko 톱니바퀴를 보관 중인 중공방이 없습니다.
+
+> No free Winder to carry a gear.
+ko 톱니바퀴를 나를 한가한 태엽공이 없습니다.
+
+> Pick two or more Brass Serpents to link.
+ko 연결할 황동 뱀을 둘 이상 고르세요.
+
+> A Hydra has at most %d heads.
+ko 히드라의 머리는 최대 %d개입니다.
+
+> HYDRA: %d heads
+ko 히드라: 머리 %d개
+
+> -1 gear
+ko 톱니바퀴 -1
+
+> -%d gears
+ko 톱니바퀴 -%d
+
+> +1 gear
+ko 톱니바퀴 +1
+
+> +%d gears
+ko 톱니바퀴 +%d
+
+> no gears taken
+ko 가져온 톱니바퀴 없음
+
+> +1 small gear
+ko 작은 톱니바퀴 +1
+
+> +1 big gear
+ko 큰 톱니바퀴 +1
+
+> %s builds a Brass Serpent at its Heavy Works.
+ko %s(이)가 중공방에서 황동 뱀을 만듭니다.
+
+> %s's Winder carries a gear out to its Brass Serpent.
+ko %s의 태엽공이 황동 뱀에게 톱니바퀴를 날라 줍니다.
+
+> %s links two Brass Serpents into a Hydra!
+ko %s(이)가 황동 뱀 둘을 히드라로 연결합니다!

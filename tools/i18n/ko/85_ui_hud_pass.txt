@@ -1,0 +1,76 @@
+# Korean for tools/i18n/85_ui_hud_pass.txt (see docs/more_languages.md)
+
+> Alert %s: %s (%d s ago)
+ko 알림 %s: %s (%d초 전)
+
+> %s finished.
+ko %s 완료.
+
+> %s researched.
+ko %s 연구 완료.
+
+> SUPPLY BLOCKED: production is waiting.
+ko 보급 부족: 생산이 대기 중입니다.
+
+> No alerts yet.
+ko 아직 알림이 없습니다.
+
+> ALERT
+ko 알림
+
+> Home
+ko Home
+
+> Jump to last alert
+ko 마지막 알림으로 이동
+
+> Jump to last alert (Home)
+ko 마지막 알림으로 이동 (Home)
+
+> Moves the view to the newest alert: under attack, a building finished, a research done. Press again within 4 s for the one before.
+ko 가장 최근 알림으로 시점을 옮깁니다: 공격받음, 건물 완성, 연구 완료. 4초 안에 다시 누르면 그 전 알림으로 갑니다.
+
+> Alerts kept: %d (the last %d).
+ko 보관된 알림: %d개 (최근 %d개).
+
+> A building's button: its key works only when no unit command has it.
+ko 건물 버튼입니다. 유닛 명령이 같은 키를 쓰지 않을 때만 단축키가 작동합니다.
+
+> +%d a minute in · %d a minute spent (the last minute)
+ko 분당 +%d 수입 · 분당 %d 지출 (최근 1분)
+
+> Workers %d · Army %d · In production %d
+ko 일꾼 %d · 군대 %d · 생산 중 %d
+
+> Press SACRIFICE again to offer up all %d (they can't come back).
+ko 희생을 다시 누르면 %d기 모두를 바칩니다(되돌릴 수 없습니다).
+
+> SHOW APM
+ko APM 표시
+
+> Glows while a worker is idle.
+ko 노는 일꾼이 있으면 빛납니다.
+
+> Glows red while some of your army is fighting.
+ko 군대 일부가 전투 중이면 빨갛게 빛납니다.
+
+> Glows blue while every one of them is idle: nothing training or researching.
+ko 모두가 놀고 있으면 파랗게 빛납니다: 훈련이나 연구 중인 것이 없습니다.
+
+> View %d saved.
+ko 시점 %d 저장됨.
+
+> View %d is empty: hold the tab to save this view.
+ko 시점 %d이(가) 비어 있습니다: 탭을 길게 눌러 현재 시점을 저장하세요.
+
+> View F%d is empty: Shift+F%d saves this view.
+ko 시점 F%d이(가) 비어 있습니다: Shift+F%d(으)로 현재 시점을 저장합니다.
+
+> Researching %s · %d s
+ko %s 연구 중 · %d초
+
+> Making %s · %d s
+ko %s 생산 중 · %d초
+
+> (+%d waiting)
+ko (+%d 대기)

@@ -1,0 +1,109 @@
+# Korean for tools/i18n/18_gear_rules.txt (see docs/more_languages.md)
+
+> Heavy Works
+ko 중공방
+
+> The Clockwork's barracks for the light machines: a long hall that assembles Clock Soldiers on a hanging line, and Springers and Netters once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension). On its SMALL gear it trains 15% faster, on its BIG gear 15% slower. It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+ko 가벼운 기계를 위한 태엽의 병영: 매달린 조립 라인에서 태엽병을 조립하는 긴 공방이며, 탈진기가 작동하고 주태엽의 톱니바퀴 고리가 이 고리와 맞물리면 스프링병과 그물병도 만듭니다(장력 소모). 작은 톱니바퀴에서는 15% 빠르게, 큰 톱니바퀴에서는 15% 느리게 훈련합니다. 방패벽을 연구합니다(태엽병의 방패 전방. 역시 장력 소모). 톱니 연결망에 계속 연결되어 있어야 합니다.
+
+> The yard of the heavy machines: under its gantry crane it assembles Pendulums, Spring Ballistas and Great Winders, and you can watch each one rise in the bay. It sits on a BIG gear only (slow and strong: the heavy torque), and everything it makes costs Tension, so its gear ring must mesh with a Mainspring's ring, else it stands idle (NEEDS MAINSPRING). Needs a working Escapement.
+ko 무거운 기계의 작업장: 갠트리 크레인 아래에서 진자, 스프링 노포, 거대 태엽기를 조립하며, 각 기계가 작업칸에서 일어서는 모습을 볼 수 있습니다. 큰 톱니바퀴 위에만 놓입니다(느리고 강한 회전력). 만드는 모든 것이 장력을 소모하므로 톱니바퀴 고리가 주태엽의 고리와 맞물려야 하며, 그렇지 않으면 멈춰 있습니다(주태엽 필요). 작동하는 탈진기가 필요합니다.
+
+> Static defence: its head turns to the nearest enemy and fires big screws at ground and air alike. SMALL gear: quick light screws. BIG gear: slow heavy screws, better against armour. Each turret claims a circle of ground 4 tiles round it, and two turrets' circles may not overlap: its spring draws every bit of force from the gears under it. Must stay linked to the gear field or it does not fire. Needs a Light Works.
+ko 고정 방어 시설: 머리가 가장 가까운 적을 향해 돌며 지상과 공중 모두에 큰 나사를 쏩니다. 작은 톱니바퀴: 빠르고 가벼운 나사. 큰 톱니바퀴: 느리고 무거운 나사, 중장갑에 더 강함. 포탑마다 주변 4타일의 원형 땅을 차지하며, 두 포탑의 원은 겹칠 수 없습니다: 스프링이 아래 톱니바퀴의 힘을 모두 끌어 씁니다. 톱니 연결망에 연결되어 있어야 발사합니다. 경공방이 필요합니다.
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or use abilities for 4 s (it can still attack what is in its reach); a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works. Costs Tension.
+ko 짧은 다리 넷 위의 낮은 쇠북에 스프링 포를 얹은 기계: 추가 달린 사슬 그물을 적 하나에 쏘며, 맞은 적은 4초 동안 움직이거나 능력을 쓸 수 없습니다(사거리 안의 대상은 여전히 공격 가능). 붙잡힌 비행 유닛은 그동안 땅으로 떨어져 무엇에든 맞을 수 있습니다. 스스로 사거리 안에서 아직 붙잡히지 않은 가장 위험한 적을 고릅니다(오른쪽 클릭으로 직접 선택). 재장전이 길고 자신은 약하므로 전열 뒤에 두세요. 탈진기가 작동하면 톱니바퀴 고리가 주태엽과 맞물린 경공방에서 생산합니다. 장력 소모.
+
+> A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep low in turn, like scythes at ankle height, and every blow cuts EVERY enemy on the ground in the wide arc in front of it (never your own units), light units hardest. Slow and tough; it cannot reach flyers. Made at the Heavy Works (once an Escapement works). Costs Tension.
+ko 긴 다리 위의 높은 시계탑에 팔이 둘 달렸고, 각 팔은 초승달 칼날이 달린 무거운 추입니다: 발목 높이의 낫처럼 번갈아 낮게 휩쓸며, 매 타격이 앞쪽 넓은 호 안의 지상 적 모두를 벱니다(아군은 결코 베지 않음). 경장갑 유닛에 가장 강합니다. 느리고 튼튼하며 비행 유닛에는 닿지 않습니다. 중공방에서 생산합니다(탈진기 작동 후). 장력 소모.
+
+> A bolt thrower on cog wheels: its spring fires a giant screw in a straight line that goes THROUGH its target into one or two behind it. Hard on armoured units and buildings, poor against swarms of light units, and it cannot shoot anything closer than 2 tiles or in the air. No set-up: it fires as soon as it stops, and on the move at what is ahead of it, but the spring is wound again only while it stands (a slow reload). One Winder is built in; up to 4 more can BOARD it: each makes it reload and move 10% faster. They push it and crank it, and they can be shot. Made at the Heavy Works (once an Escapement works). Costs Tension.
+ko 톱니바퀴 위의 노포: 스프링이 거대한 나사를 일직선으로 쏘아 목표를 관통해 뒤의 한두 기까지 맞힙니다. 중장갑 유닛과 건물에 강하고, 경장갑 유닛 무리에는 약하며, 2타일보다 가까운 대상이나 공중은 쏠 수 없습니다. 설치가 필요 없습니다: 멈추자마자 쏘고, 이동 중에도 앞에 있는 대상을 쏘지만, 스프링은 서 있을 때만 다시 감깁니다(느린 재장전). 태엽공 1기가 내장되어 있고, 최대 4기가 더 탑승할 수 있습니다: 1기마다 재장전과 이동이 10% 빨라집니다. 이들은 노포를 밀고 크랭크를 돌리며, 공격받을 수 있습니다. 중공방에서 생산합니다(탈진기 작동 후). 장력 소모.
+
+> Winds TENSION, the Clockwork's second resource: a little by itself, more for every Winder cranking it (SMALL gear: up to 3; BIG gear: up to 6, more in all at 5 or 6). Each Mainspring stores 200 Tension (big: 400): winding stops when you hold what your Mainsprings store. It also DRIVES the rings that mesh with it, like the Clocktower. Anything that costs Tension is made only where a Mainspring's ring meshes: the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters. Must stay linked to the gear field.
+ko 태엽의 두 번째 자원인 장력을 감습니다: 스스로 조금, 크랭크를 돌리는 태엽공마다 더 많이(작은 톱니바퀴: 최대 3기, 큰 톱니바퀴: 최대 6기, 5~6기일 때 총량이 더 많음). 주태엽 하나는 장력 200을 저장합니다(큰 것: 400). 주태엽들의 저장량만큼 가지면 감기가 멈춥니다. 시계탑처럼 맞물린 고리들을 구동하기도 합니다. 장력을 소모하는 것은 주태엽의 고리가 맞물린 곳에서만 만들 수 있습니다: 탈진기, 태엽 새장, 중공방, 그리고 스프링병과 그물병을 위한 경공방. 톱니 연결망에 계속 연결되어 있어야 합니다.
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring. Each Mainspring stores 200 Tension (big gear: 400): winding stops when you hold what your Mainsprings store. It pays for the strong things: the Springer, the Swift, the Netter, the Pendulum, the Spring Ballista, the Clock Aviary and the research. Anything that costs Tension is made only at a building whose gear ring meshes with a Mainspring's: the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters.
+ko 태엽의 두 번째 자원으로, 태엽공이 주태엽의 크랭크를 돌려 감습니다. 주태엽 하나는 장력 200을 저장합니다(큰 톱니바퀴: 400). 주태엽들의 저장량만큼 가지면 감기가 멈춥니다. 강한 것들에 쓰입니다: 스프링병, 칼새, 그물병, 진자, 스프링 노포, 태엽 새장, 연구. 장력을 소모하는 것은 톱니바퀴 고리가 주태엽과 맞물린 건물에서만 만들 수 있습니다: 탈진기, 태엽 새장, 중공방, 그리고 스프링병과 그물병을 위한 경공방.
+
+> Working: its ring meshes with a Mainspring. Springers and Netters can be made at a Light Works whose ring meshes with a Mainspring, Pendulums and Spring Ballistas at a Heavy Works%s.
+ko 작동 중: 고리가 주태엽과 맞물려 있습니다. 스프링병과 그물병은 고리가 주태엽과 맞물린 경공방에서, 진자와 스프링 노포는 중공방%s에서 만들 수 있습니다.
+
+> A Pendulum needs the heavy torque of the BIG gear: only the Heavy Works runs on it.
+ko 진자는 큰 톱니바퀴의 강한 회전력이 필요합니다: 중공방만 큰 톱니바퀴로 돌아갑니다.
+
+> The %s runs only on its big gear: the heavy torque.
+ko %s: 큰 톱니바퀴로만 돌아갑니다(강한 회전력).
+
+> The Heavy Works stands idle: mesh its gear ring with a Mainspring's.
+ko 중공방이 멈춰 있습니다: 톱니바퀴 고리를 주태엽의 고리와 맞물리세요.
+
+> The Heavy Works is unlinked: its gear ring must mesh with the gear field.
+ko 중공방이 연결되지 않았습니다: 톱니바퀴 고리가 톱니 연결망과 맞물려야 합니다.
+
+> Too near a Ratchet Turret: each turret's spring draws all the force from the gears in its circle (4 tiles round it), and two turrets' circles may not overlap.
+ko 래칫 포탑과 너무 가깝습니다: 포탑마다 스프링이 자기 원(주변 4타일) 안 톱니바퀴의 힘을 모두 끌어 쓰므로 두 포탑의 원은 겹칠 수 없습니다.
+
+> TOO NEAR A TURRET
+ko 포탑과 너무 가까움
+
+> Big gear only: slow and strong, the heavy torque.
+ko 큰 톱니바퀴 전용: 느리고 강한 회전력.
+
+> Big gear: works %d%% slower, reaches farther.
+ko 큰 톱니바퀴: %d%% 느리게 작동, 더 멀리 닿음.
+
+> Small gear: works %d%% faster.
+ko 작은 톱니바퀴: %d%% 빠르게 작동.
+
+> Big gear: slow heavy screws, %d every %.1f s: better against armour.
+ko 큰 톱니바퀴: 느리고 무거운 나사, 피해 %d / %.1f초마다: 중장갑에 더 강함.
+
+> Small gear: quick light screws, %d every %.1f s.
+ko 작은 톱니바퀴: 빠르고 가벼운 나사, 피해 %d / %.1f초마다.
+
+> Big gear: up to %d Winders, %.1f cogs a second at full crew.
+ko 큰 톱니바퀴: 태엽공 최대 %d기, 최대 인원 시 초당 톱니 %.1f.
+
+> Small gear: up to %d Winders, %.1f cogs a second at full crew.
+ko 작은 톱니바퀴: 태엽공 최대 %d기, 최대 인원 시 초당 톱니 %.1f.
+
+> Big gear: up to %d Winders, stores %d Tension.
+ko 큰 톱니바퀴: 태엽공 최대 %d기, 장력 %d 저장.
+
+> Small gear: up to %d Winders, stores %d Tension.
+ko 작은 톱니바퀴: 태엽공 최대 %d기, 장력 %d 저장.
+
+> Big gear: turns slow and works heavy and strong; a bigger ring that reaches farther.
+ko 큰 톱니바퀴: 느리게 돌며 무겁고 강하게 작동합니다. 더 멀리 닿는 큰 고리입니다.
+
+> Small gear: turns fast and works quick and light; a smaller ring.
+ko 작은 톱니바퀴: 빠르게 돌며 재빠르고 가볍게 작동합니다. 더 작은 고리입니다.
+
+> GEAR VIEW
+ko 톱니 보기
+
+> Gear view
+ko 톱니 보기
+
+> Shows the whole gear network: the drivers glow gold, every ring is tinted by how well it works (green full speed, lime 90%, yellow 80%, orange 70%, red stopped), each Mainspring's reach is outlined and the turrets' circles are drawn. Key: `
+ko 톱니 연결망 전체를 보여줍니다: 구동원은 금빛으로 빛나고, 모든 고리는 작동 상태에 따라 색이 입혀지며(초록 최고 속도, 연두 90%, 노랑 80%, 주황 70%, 빨강 정지), 각 주태엽의 범위 윤곽과 포탑의 원이 그려집니다. 단축키: `
+
+> GEAR VIEW: green full speed, lime 90%, yellow 80%, orange 70%, red stopped.
+ko 톱니 보기: 초록 최고 속도, 연두 90%, 노랑 80%, 주황 70%, 빨강 정지.
+
+> Gear view off.
+ko 톱니 보기 끔.
+
+> CLOCKWORK LAB, the GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh, ring to ring, back to the Clocktower's big ring, or it stops (UNLINKED); an idler cog fills a small gap between two rings. Winders crank the Cog Presses for cogs and the Mainspring for Tension. The Light Works trains the army, the Regulator adds supply, the Ratchet Turret shoots at ground and air (each turret claims a circle of ground: no two may overlap). TIER 2: the ESCAPEMENT must mesh with the Mainspring (every Tension user must, or it shows NEEDS MAINSPRING); it unlocks the SPRINGER, which hops, shoots at ground and air and can JUMP (E, then tap a spot; up a cliff you can see only after HIGH LEAP, researched at the Escapement). THE AIR: the CLOCK AVIARY makes SWIFTS, fast flyers that peck other flyers; once TICKING OWL is researched there, a Swift's MORPH TO OWL turns it into a Ticking Owl that swoops on units and bombs buildings. TIER 3: the HEAVY WORKS (always on its big gear, meshing with a Mainspring) assembles PENDULUMS, which cut every enemy in the arc in front of them, and SPRING BALLISTAS; a NETTER's chain net (from the Light Works) stops one enemy for 4 s and brings a flyer down. Press ` or GEAR VIEW on a card to see the whole gear network. New buildings: the ghost shows its ring turning and LINKS / NO LINK / CLASH. SANDBOX, tab CLOCK, spawns the new units. The enemy never attacks.
+ko 태엽 실험실, 톱니 연결망: 모든 태엽 건물은 땅 위 톱니바퀴 고리 위에 놓이며, 고리에서 고리로 맞물려 시계탑의 큰 고리까지 이어져야 합니다. 그렇지 않으면 멈춥니다(연결 끊김). 유동 톱니는 두 고리 사이의 작은 틈을 메웁니다. 태엽공은 톱니 압착기의 크랭크를 돌려 톱니를, 주태엽을 돌려 장력을 얻습니다. 경공방은 군대를 훈련하고, 조속기는 보급을 늘리며, 래칫 포탑은 지상과 공중을 쏩니다(포탑마다 원형 땅을 차지하며 서로 겹칠 수 없음). 2단계: 탈진기는 주태엽과 맞물려야 합니다(장력을 쓰는 모든 것이 그래야 하며, 아니면 주태엽 필요가 표시됨). 탈진기는 스프링병을 해금합니다. 스프링병은 깡충 뛰며 지상과 공중을 쏘고 도약할 수 있습니다(E, 그다음 지점 누르기. 탈진기에서 높이뛰기를 연구한 뒤에만 보이는 절벽 위로). 공중: 태엽 새장은 다른 비행 유닛을 쪼는 빠른 비행 유닛인 칼새를 만듭니다. 그곳에서 째깍 올빼미를 연구하면 칼새의 올빼미 변태로 유닛을 덮치고 건물을 폭격하는 째깍 올빼미가 됩니다. 3단계: 중공방(항상 큰 톱니바퀴, 주태엽과 맞물림)은 앞쪽 호 안의 모든 적을 베는 진자와 스프링 노포를 조립합니다. 그물병(경공방)의 사슬 그물은 적 하나를 4초 동안 멈추고 비행 유닛을 떨어뜨립니다. ` 키나 카드의 톱니 보기를 누르면 톱니 연결망 전체를 볼 수 있습니다. 새 건물: 배치 미리보기에 고리가 도는 모습과 연결 / 연결 없음 / 충돌이 표시됩니다. 샌드박스의 시계 탭에서 새 유닛을 소환합니다. 적은 절대 공격하지 않습니다.
+
+> One tap: you as the Clockwork on an open test map against a computer that never attacks, with plenty of cogs, the gear field on show (the Clocktower with two Cog Presses, a Mainspring, a Light Works, a Regulator and a Ratchet Turret meshing round it, an Escapement meshing with the Mainspring, a Clock Aviary, a Heavy Works, four Clock Soldiers, three Springers, two Pendulums, two Netters, three Swifts and a Ticking Owl) and every new experimental unit and building unlocked. Spawn anything from the SANDBOX panel. For trying the gear field and the experimental Clockwork roster.
+ko 한 번만 누르면: 절대 공격하지 않는 컴퓨터를 상대로 열린 시험 지도에서 태엽으로 플레이합니다. 톱니가 넉넉하고 톱니 연결망이 펼쳐져 있으며(톱니 압착기 2개, 주태엽, 경공방, 조속기, 래칫 포탑이 맞물린 시계탑, 주태엽과 맞물린 탈진기, 태엽 새장, 중공방, 태엽병 4기, 스프링병 3기, 진자 2기, 그물병 2기, 칼새 3기, 째깍 올빼미 1기), 새 실험 유닛과 건물이 모두 해금되어 있습니다. 샌드박스 패널에서 무엇이든 소환하세요. 톱니 연결망과 실험적인 태엽 구성을 시험해 보기 위한 모드입니다.
+
+> The Clockwork's winding machine on cog wheels, big and slow, with no weapon. It keeps the army around it WOUND: every construct near it (the ring on the ground) slowly winds up, so they do not run down off the gear ground, and run-down ones wake again. MEND: with its key arm it mends hurt Clockwork units one at a time, faster than a Winder (it costs cogs, like a repair). SWEEP: standing idle, it rolls to the Clockwork WRECKS near it (yours, and the enemy's against the Clockwork), sweeps them up with its rollers and turns them into COGS for you (30% of the unit's cog price), then rolls back; it keeps away from wrecks with enemies near them. Both are automatic; press them to switch them off. SCATTER COGS: its hopper flings cogs, bolts and springs onto a spot, and enemies on the ground in the litter move 40% slower for 15 s. Made at the Heavy Works (once an Escapement works). Costs Tension.
+ko 톱니바퀴 위의 태엽 감는 기계로, 크고 느리며 무기가 없습니다. 주변 군대의 태엽이 감긴 상태를 유지합니다: 근처(땅 위의 고리 안)의 모든 기계가 천천히 태엽이 감겨 톱니 땅 밖에서도 태엽이 풀리지 않고, 태엽이 풀린 기계도 다시 깨어납니다. 수리: 열쇠 팔로 다친 태엽 유닛을 하나씩 태엽공보다 빠르게 고칩니다(수리처럼 톱니 소모). 수거: 대기 중이면 근처의 태엽 잔해(아군 것, 그리고 태엽과 싸우는 적의 것)로 굴러가 롤러로 쓸어 담아 톱니로 바꾸고(유닛 톱니 가격의 30%) 돌아옵니다. 적이 근처에 있는 잔해는 피합니다. 둘 다 자동이며, 누르면 끌 수 있습니다. 톱니 흩뿌리기: 호퍼가 톱니, 볼트, 스프링을 한 지점에 흩뿌리며, 그 잔해 위의 지상 적은 15초 동안 40% 느려집니다. 중공방에서 생산합니다(탈진기 작동 후). 장력 소모.
+
+> GEAR VIEW (the Clockwork): the ` key (left of 1) shows the whole gear network: the drivers, how well every ring works, each Mainspring's reach and the turret circles. On a phone, tap GEAR VIEW on any Clockwork building's card.
+ko 톱니 보기(태엽): ` 키(1의 왼쪽)로 톱니 연결망 전체를 봅니다: 구동원, 각 고리의 작동 상태, 각 주태엽의 범위, 포탑의 원. 휴대폰에서는 태엽 건물 카드의 톱니 보기를 누르세요.

@@ -1,0 +1,358 @@
+# Korean for tools/i18n/07_clockwork_roster.txt (see docs/more_languages.md)
+
+> Tin Militia
+ko 양철 민병대
+
+> Scrapper
+ko 고철꾼
+
+> Rail Rifleman
+ko 철도 소총병
+
+> Work Car
+ko 작업차
+
+> Plate Wagon
+ko 장갑 화차
+
+> Heavy Locomotive
+ko 중기관차
+
+> Carrier Car
+ko 수송차
+
+> Tesla Locomotive
+ko 테슬라 기관차
+
+> Storm Engine
+ko 폭풍 엔진
+
+> Rail Yard
+ko 철도 기지
+
+> Cheap tin spearmen, four to an order, that fight only within 7 tiles of the Line: orders to go farther are cut short at the edge of that ground, and near the Line they never run down. They climb into a Heavy Locomotive or a Storm Engine as its crew (aboard they stay wound and safe), and when they fall they feed a nearby Scrapper.
+ko 한 번에 넷씩 나오는 값싼 양철 창병으로, 선로에서 7칸 안에서만 싸웁니다. 더 멀리 가라는 명령은 그 땅의 가장자리에서 끊기며, 선로 근처에서는 태엽이 풀리지 않습니다. 중기관차나 폭풍 엔진에 승무원으로 올라타며(탑승 중에는 태엽이 감긴 채 안전합니다), 쓰러지면 근처의 고철꾼에게 먹이가 됩니다.
+
+> A walking scrapheap with a cutting arm. Whenever anything dies near it, friend or foe, it salvages the wreck: up to 5 stacks of +10% damage and +4% speed, one stack lost every 4 s (a fallen Tin Militia counts double). It mends a little while it salvages. Strong where the dead pile up, nothing special in a quiet fight.
+ko 절단 팔이 달린 걸어 다니는 고철 더미입니다. 근처에서 아군이든 적이든 무언가 죽을 때마다 잔해를 회수합니다. 최대 5중첩까지 피해 +10%, 속도 +4%를 얻고, 4초마다 1중첩을 잃습니다(쓰러진 양철 민병대는 두 배로 칩니다). 회수하는 동안 조금 수리됩니다. 시체가 쌓이는 곳에서 강하고, 조용한 싸움에서는 평범합니다.
+
+> Lightning rifle. Standing on or beside the Line (2 tiles) it reaches 30% farther and hits 30% harder, drawing on the pipe. He can ride a Troop Train (RIDE) and shoot from the carriage.
+ko 번개 소총입니다. 선로 위나 옆(2칸)에 서 있으면 관에서 힘을 끌어와 사거리가 30% 늘고 30% 더 세게 칩니다. 병력 열차에 탑승(RIDE)해 객차에서 사격할 수 있습니다.
+
+> A rail car with a crew of 3 Winders (4 at most) and the building crates: it replaces the Winder as the Line's builder. Pick it to BUILD (it runs along the Line to the site, crew go out and build), and the crew mend, wind and lay within 6 tiles of it, then walk back aboard. CREW OUT sends them all out, CREW IN calls them back. Lose the car and the crew are stranded, slow on their feet. Rail-bound.
+ko 태엽공 3명(최대 4명)과 건설 상자를 실은 철도 차량으로, 태엽공 대신 선로를 건설합니다. 선택해 건설하면(선로를 따라 현장으로 달려가 승무원이 내려 건설합니다) 승무원이 차량 6칸 안에서 수리하고, 태엽을 감고, 선로를 깐 뒤 다시 걸어서 탑승합니다. 승무원 하차는 모두 내보내고, 승무원 탑승은 다시 불러들입니다. 차량을 잃으면 승무원은 느린 걸음으로 고립됩니다. 선로 전용.
+
+> A moving gate: its body blocks the track across 3 tiles and enemy ground units cannot pass it (yours can). PLATES raises side shields for 6 s: wider block, and your units near it take only 40% of ranged hits. Weak to siege: cannons, mortars and heavy hitters do double damage to it. Rail-bound.
+ko 움직이는 문입니다. 차체가 선로를 3칸에 걸쳐 막아 적 지상 유닛은 지나갈 수 없습니다(아군은 지나갈 수 있습니다). 장갑판은 6초 동안 측면 방패를 올립니다. 막는 폭이 넓어지고 근처 아군 유닛은 원거리 공격 피해를 40%만 받습니다. 공성에 약합니다. 대포, 박격포, 강타 유닛은 두 배의 피해를 줍니다. 선로 전용.
+
+> Slow armoured train with a cannon turret: full damage on the rails. SET UP takes it off the rails (up to 6 tiles from the Line) as a ground battery, but then it needs Tin Militia aboard to stay steamed: with a full crew of 3 it fires at 60% power, with none it is helpless. BOARD sends the Tin Militia selected with it aboard; they stay wound and safe inside. PACK drives it back to the rails.
+ko 포탑을 단 느린 장갑 열차로, 선로 위에서 최대 피해를 줍니다. 설치하면 선로를 벗어나(선로에서 최대 6칸) 지상 포대가 되지만, 증기를 유지하려면 양철 민병대가 타고 있어야 합니다. 승무원 3명이 다 차면 60% 위력으로 사격하고, 아무도 없으면 무력합니다. 탑승은 함께 선택한 양철 민병대를 태우며, 안에서는 태엽이 감긴 채 안전합니다. 철수는 선로로 되돌아갑니다.
+
+> A rail wagon with a landing deck for 2 Ornithopters (DOCK them on it). Landed flyers are healed, wound up and recharged. A landed Ornithopter can CARRY one small unit (a Winder) and DROP it elsewhere. One per team. Rail-bound.
+ko 오니솝터 2기가 착륙할 갑판이 있는 철도 화차입니다(착륙 명령으로 내려앉힙니다). 착륙한 비행 유닛은 치유되고, 태엽이 감기고, 재충전됩니다. 착륙한 오니솝터는 작은 유닛(태엽공) 하나를 운반해 다른 곳에 내려놓을 수 있습니다. 팀당 하나. 선로 전용.
+
+> Zaps along the Line, flyers too. Its bolts jump to 2 more enemies and then along the pipe to enemies beside the Line; the more pressure under it, the harder it hits, and your constructs it passes are overcharged. Rail-bound.
+ko 선로를 따라 비행 유닛까지 감전시킵니다. 번개가 적 2기에게 더 튀고 이어서 관을 따라 선로 옆의 적에게 전해집니다. 아래 압력이 높을수록 더 세게 치며, 지나가는 아군 구조물은 과충전됩니다. 선로 전용.
+
+> Rail-bound zoning engine. THUNDER raises a big storm for 9 s up to 330 px away: it hurts and slows everything of the enemy inside. SET UP puts it off the rails (6 tiles from the Line), but then it needs Tin Militia aboard and storms at 60% damage and 70% size.
+ko 선로 전용 지역 장악 엔진입니다. 천둥은 최대 330 px 떨어진 곳에 9초 동안 큰 폭풍을 일으켜 안에 있는 모든 적에게 피해를 주고 느리게 합니다. 설치하면 선로를 벗어나지만(선로에서 6칸), 양철 민병대가 타고 있어야 하며 폭풍은 피해 60%, 크기 70%가 됩니다.
+
+> Builds the rail vehicles: Work Cars, Plate Wagons, Heavy Locomotives, Carrier Cars, Tesla Locomotives and Storm Engines. They come out onto the Line beside it, so it must touch the Line (it runs at the Line's pressure). Needs an Assembly Works.
+ko 철도 차량을 만듭니다: 작업차, 장갑 화차, 중기관차, 수송차, 테슬라 기관차, 폭풍 엔진. 차량은 옆의 선로로 나오므로 선로에 닿아 있어야 합니다(선로의 압력으로 작동합니다). 조립 공방이 필요합니다.
+
+> CLOCKWORK LAB
+ko 태엽 실험실
+
+> One tap: you as the Clockwork on an open test map against a computer that never attacks, with plenty of ore, a Line, a Rail Yard and every new experimental unit and building unlocked. Spawn anything from the SANDBOX panel. For trying the experimental Clockwork roster.
+ko 한 번 탭하면 공격하지 않는 컴퓨터를 상대로 열린 시험 맵에서 태엽으로 시작합니다. 광석이 넉넉하고, 선로와 철도 기지가 있으며, 새 실험용 유닛과 건물이 모두 해금됩니다. 샌드박스 패널에서 무엇이든 소환하세요. 실험용 태엽 편성을 시험하는 곳입니다.
+
+> CLOCKWORK LAB: open SANDBOX, tab CLOCK, to spawn the new units (rail vehicles land on the Line). The Rail Yard and Assembly Works train them too. The enemy never attacks.
+ko 태엽 실험실: 샌드박스의 CLOCK 탭을 열어 새 유닛을 소환하세요(철도 차량은 선로 위에 놓입니다). 철도 기지와 조립 공방에서도 생산합니다. 적은 공격하지 않습니다.
+
+> Tap a finished piece of your Line.
+ko 완성된 선로 구간을 탭하세요.
+
+> There is a siding here already.
+ko 이곳에는 이미 대피선이 있습니다.
+
+> A siding needs a straight piece with no joint.
+ko 대피선은 이음매 없는 직선 구간이 필요합니다.
+
+> No free ground beside it for the side arm.
+ko 옆에 곁가지 선로를 놓을 빈 땅이 없습니다.
+
+> Too close to another siding (%d tiles apart at least).
+ko 다른 대피선과 너무 가깝습니다 (최소 %d칸 간격).
+
+> Only %d %s per side.
+ko 한쪽당 %d개의 %s만 가능합니다.
+
+> It is set up already: PACK it first.
+ko 이미 설치되어 있습니다. 먼저 철수하세요.
+
+> Too far from the Line (%d tiles at most).
+ko 선로에서 너무 멉니다 (최대 %d칸).
+
+> No room to set up there.
+ko 그곳에는 설치할 공간이 없습니다.
+
+> The plates are up already.
+ko 장갑판이 이미 올라가 있습니다.
+
+> The plates are cooling: %d s.
+ko 장갑판 냉각 중: %d초.
+
+> It must be landed on a Carrier Car.
+ko 수송차에 착륙해 있어야 합니다.
+
+> It carries one already.
+ko 이미 하나를 싣고 있습니다.
+
+> No small unit beside the car.
+ko 차량 옆에 작은 유닛이 없습니다.
+
+> It carries nothing.
+ko 싣고 있는 것이 없습니다.
+
+> Recharging: %d s.
+ko 재충전 중: %d초.
+
+> Set up first (or pack onto the rails).
+ko 먼저 설치하세요 (또는 선로로 철수하세요).
+
+> No Tin Militia aboard: it cannot steam.
+ko 탑승한 양철 민병대가 없어 증기를 낼 수 없습니다.
+
+> Aboard a machine: wound and safe.
+ko 기계에 탑승 중: 태엽이 감긴 채 안전합니다.
+
+> Holds ground within %d tiles of the Line.
+ko 선로에서 %d칸 안의 땅을 지킵니다.
+
+> Salvage x%d of %d: +%d%% damage, +%d%% speed, one stack lost every %d s.
+ko 회수 x%d / %d: 피해 +%d%%, 속도 +%d%%, %d초마다 1중첩 감소.
+
+> Beside the Line: +%d%% range, +%d%% damage.
+ko 선로 옆: 사거리 +%d%%, 피해 +%d%%.
+
+> Too far from the Line for the bonus (+%d%% range, +%d%% damage).
+ko 선로에서 너무 멀어 보너스 없음 (사거리 +%d%%, 피해 +%d%%).
+
+> Crew %d (%d aboard, %d out).
+ko 승무원 %d명 (탑승 %d명, 하차 %d명).
+
+> Plates up for %d s: ranged hits on your units near it do %d%%.
+ko 장갑판 %d초 동안 올림: 근처 아군 유닛이 받는 원거리 피해 %d%%.
+
+> Plates cooling: %d s.
+ko 장갑판 냉각 중: %d초.
+
+> A gate across the track for enemy ground units.
+ko 적 지상 유닛을 막는 선로 위의 문입니다.
+
+> On the rails. Crew %d/%d.
+ko 선로 위. 승무원 %d/%d.
+
+> SET UP. Crew %d/%d: power %d%%.
+ko 설치됨. 승무원 %d/%d: 위력 %d%%.
+
+> Off the rails. Crew %d/%d: power %d%%.
+ko 선로 밖. 승무원 %d/%d: 위력 %d%%.
+
+> SET UP. Crew %d/%d: helpless without crew.
+ko 설치됨. 승무원 %d/%d: 승무원 없이는 무력합니다.
+
+> Off the rails. Crew %d/%d: helpless without crew.
+ko 선로 밖. 승무원 %d/%d: 승무원 없이는 무력합니다.
+
+> Deck: %d of %d seats free.
+ko 갑판: %d / %d 자리 비어 있음.
+
+> Pressure under it: %d%%.
+ko 아래 압력: %d%%.
+
+> Landed on a Carrier Car: healing, winding up, recharging.
+ko 수송차에 착륙: 치유, 태엽 감기, 재충전 중.
+
+> Carrying a %s.
+ko 운반 중: %s.
+
+> SIDING
+ko 대피선
+
+> CREW OUT
+ko 승무원 하차
+
+> CREW IN
+ko 승무원 탑승
+
+> PLATES
+ko 장갑판
+
+> SET UP
+ko 설치
+
+> BOARD
+ko 탑승
+
+> THUNDER
+ko 천둥
+
+> DOCK
+ko 착륙
+
+> CARRY
+ko 운반
+
+> DROP
+ko 내려놓기
+
+> Siding
+ko 대피선
+
+> Tap a straight piece of your Line to give it (or take away) a side arm where a vehicle waits for another to pass (%d ore; one every %d tiles).
+ko 선로의 직선 구간을 탭해 차량이 다른 차량을 비켜 기다리는 곁가지를 놓거나 없앱니다 (광석 %d; %d칸마다 하나).
+
+> Tap a straight piece of the Line.
+ko 선로의 직선 구간을 탭하세요.
+
+> The crew come out and work within %d tiles of the car.
+ko 승무원이 내려 차량 %d칸 안에서 일합니다.
+
+> They are out already.
+ko 이미 내려 있습니다.
+
+> The crew walk back aboard.
+ko 승무원이 걸어서 다시 탑승합니다.
+
+> Side plates up for %d s.
+ko 측면 장갑판 %d초 동안 올림.
+
+> Packing: back onto the rails.
+ko 철수 중: 선로로 돌아갑니다.
+
+> Tap the ground (up to %d tiles from the Line) to set up. It needs Tin Militia aboard there.
+ko 설치할 땅을 탭하세요 (선로에서 최대 %d칸). 그곳에서는 양철 민병대가 타고 있어야 합니다.
+
+> %d Tin Militia climb aboard.
+ko 양철 민병대 %d명이 탑승합니다.
+
+> Select Tin Militia with it first (they must be within their ground).
+ko 먼저 양철 민병대를 함께 선택하세요 (그들의 땅 안에 있어야 합니다).
+
+> The crew climb out.
+ko 승무원이 내립니다.
+
+> Tap where the storm should break (up to %d px away).
+ko 폭풍을 일으킬 곳을 탭하세요 (최대 %d px 거리).
+
+> The Carrier Car's deck is full.
+ko 수송차의 갑판이 가득 찼습니다.
+
+> %d Ornithopter(s) fly to the deck.
+ko 오니솝터 %d기가 갑판으로 날아갑니다.
+
+> Land on a Carrier Car first (DOCK).
+ko 먼저 수송차에 착륙하세요 (착륙).
+
+> A small unit climbs aboard.
+ko 작은 유닛이 탑승합니다.
+
+> Tap where to set it down.
+ko 내려놓을 곳을 탭하세요.
+
+> Crew out
+ko 승무원 하차
+
+> Work Car: every Winder comes out and works (builds, mends, winds) near the car. Heavy Locomotive and Storm Engine: the Tin Militia aboard climb down.
+ko 작업차: 모든 태엽공이 내려 차량 근처에서 일합니다(건설, 수리, 태엽 감기). 중기관차와 폭풍 엔진: 탑승한 양철 민병대가 내립니다.
+
+> Crew in
+ko 승무원 탑승
+
+> The Winders walk back aboard the car and wait there, safe.
+ko 태엽공이 걸어서 차량에 다시 타고 그 안에서 안전하게 기다립니다.
+
+> Raise the plates
+ko 장갑판 올리기
+
+> Side plates go up for a few seconds: the gate widens and your units near the wagon take far less from ranged fire. Then they cool down.
+ko 몇 초 동안 측면 장갑판이 올라갑니다. 문이 넓어지고 화차 근처 아군 유닛이 원거리 공격에서 받는 피해가 크게 줄어듭니다. 그 뒤 냉각됩니다.
+
+> Set up off the rails
+ko 선로 밖에 설치
+
+> Drive off the Line (a few tiles at most) and set up on the ground. Without Tin Militia aboard it is helpless; with a full crew it works at reduced power.
+ko 선로를 벗어나(최대 몇 칸) 지상에 설치합니다. 양철 민병대가 타고 있지 않으면 무력하고, 승무원이 다 차면 줄어든 위력으로 작동합니다.
+
+> Board
+ko 탑승
+
+> The Tin Militia selected with the machine climb aboard as its crew. Aboard they are wound and safe.
+ko 기계와 함께 선택한 양철 민병대가 승무원으로 탑승합니다. 탑승 중에는 태엽이 감긴 채 안전합니다.
+
+> Thunder
+ko 천둥
+
+> Raise a big thunderstorm at a spot in range: slow damage and slowed movement for the enemy inside. Then it recharges.
+ko 사거리 안의 지점에 큰 뇌우를 일으킵니다. 안에 있는 적은 지속 피해를 입고 느려집니다. 그 뒤 재충전합니다.
+
+> Dock
+ko 착륙
+
+> The selected Ornithopters fly to the Carrier Car and land: they are healed, rewound and recharged there.
+ko 선택한 오니솝터가 수송차로 날아가 착륙합니다. 그곳에서 치유되고, 태엽이 다시 감기고, 재충전됩니다.
+
+> Carry
+ko 운반
+
+> A landed Ornithopter takes a small unit standing by the car aboard.
+ko 착륙한 오니솝터가 차량 옆에 선 작은 유닛을 태웁니다.
+
+> Drop
+ko 내려놓기
+
+> Fly to a spot and set the passenger down.
+ko 지점으로 날아가 승객을 내려놓습니다.
+
+> COUPLE
+ko 연결
+
+> UNCOUPLE
+ko 분리
+
+> Couple
+ko 연결
+
+> Uncouple
+ko 분리
+
+> Hook the selected rail vehicles (and trains) into one train: the one with a Heavy Locomotive (else another locomotive) leads and waits, the others drive to its last car and hook on. Driving a vehicle into an idle one hooks it on too. A train moves as one at the speed of its slowest car and takes one order; each car keeps its job. A Heavy Locomotive shields the other cars.
+ko 선택한 철도 차량(과 열차)을 하나의 열차로 연결합니다. 중기관차(없으면 다른 기관차)가 있는 쪽이 선두가 되어 기다리고, 나머지는 그 마지막 차량으로 가서 연결됩니다. 멈춰 있는 차량에 다른 차량을 몰고 들어가도 연결됩니다. 열차는 가장 느린 차량의 속도로 한 몸처럼 움직이며 명령 하나를 받고, 각 차량은 제 역할을 유지합니다. 중기관차는 다른 차량을 보호합니다.
+
+> Split the train in front of the car you tapped (the last car if you selected the whole train). The rear part becomes a train of its own. A car that dies splits the train too.
+ko 탭한 차량 앞에서 열차를 나눕니다(열차 전체를 선택했다면 마지막 차량). 뒷부분은 따로 열차가 됩니다. 차량이 파괴되어도 열차가 나뉩니다.
+
+> Select two or more rail vehicles (or trains) to couple.
+ko 연결할 철도 차량(또는 열차)을 두 개 이상 선택하세요.
+
+> A train holds %d cars at most.
+ko 열차는 최대 %d량입니다.
+
+> A vehicle could not reach the train to couple.
+ko 차량이 열차에 닿지 못해 연결할 수 없었습니다.
+
+> The selected vehicles drive to the last car and hook on.
+ko 선택한 차량이 마지막 차량으로 가서 연결됩니다.
+
+> The train is split in front of the car you tapped (the last car if none).
+ko 탭한 차량 앞에서 열차가 나뉩니다 (없으면 마지막 차량).
+
+> No train selected.
+ko 선택한 열차가 없습니다.
+
+> Train of %d, car %d (%s leads): it goes at the speed of its slowest car.
+ko %d량 열차, %d번째 차량 (선두: %s): 가장 느린 차량의 속도로 움직입니다.
+
+> The Heavy Locomotive shields it: %d%% less damage.
+ko 중기관차가 보호: 받는 피해 %d%% 감소.

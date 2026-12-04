@@ -1,0 +1,718 @@
+# Korean for tools/i18n/82_world_war.txt (see docs/more_languages.md)
+
+> WORLD WAR
+ko 세계 대전
+
+> The Crown, the Clockwork and the Brood fight for the whole world, region by region. One turn is a season: march your armies, raise new ones, build, and fight every battle on the field or let it be decided at once. Not the campaign's story: a war of your own.
+ko 왕관, 태엽, 브루드가 지역 하나하나를 두고 온 세계를 놓고 싸웁니다. 한 턴은 한 계절입니다: 군대를 진군시키고, 새 군대를 모으고, 건물을 짓고, 모든 전투를 직접 싸우거나 즉시 결정되게 하세요. 캠페인의 이야기가 아닌, 당신만의 전쟁입니다.
+
+> YOUR WARS
+ko 나의 전쟁
+
+> %s, season %d
+ko %s, %d번째 계절
+
+> won by %s
+ko 승자: %s
+
+> CONTINUE
+ko 이어하기
+
+> A NEW WAR
+ko 새 전쟁
+
+> HOW TO WIN
+ko 승리 조건
+
+> THE LAST SEASON
+ko 마지막 계절
+
+> STORY HEROES
+ko 이야기 영웅
+
+> A war always ends at its last season: then the side holding the most land wins. Story heroes lead armies: Lord Fairleigh, Captain Ruggieri and Lieutenant Valadares for the Crown, Meister Hollweg for the Clockwork (+10% to the army each leads). The Brood has no heroes: its armies grow back in its swamps.
+ko 전쟁은 언제나 마지막 계절에 끝나며, 그때 가장 많은 땅을 가진 진영이 승리합니다. 이야기 영웅이 군대를 이끕니다: 왕관은 페어리 경, 루지에리 대위, 발라다르스 중위, 태엽은 홀베크 장인(각자 이끄는 군대에 +10%). 브루드에는 영웅이 없습니다: 그 군대는 늪에서 다시 자라납니다.
+
+> START THE WAR
+ko 전쟁 시작
+
+> At least two sides must be in the war.
+ko 전쟁에는 최소 두 진영이 있어야 합니다.
+
+> NO LAST SEASON
+ko 마지막 계절 없음
+
+> %d SEASONS (%d YEARS)
+ko %d계절 (%d년)
+
+> END TURN
+ko 턴 종료
+
+> (season %d of %d)
+ko (계절 %d / %d)
+
+> %s's turn
+ko %s의 턴
+
+> Gold %d  ·  income %d, upkeep %d a season  ·  lands %d, key regions %d
+ko 금 %d  ·  계절당 수입 %d, 유지비 %d  ·  영토 %d, 핵심 지역 %d
+
+> The war is over.
+ko 전쟁이 끝났습니다.
+
+> %s is moving...
+ko %s 이동 중...
+
+> Tap a glowing region to march there (a dotted line is a sea crossing). Tap the army again to let it go.
+ko 빛나는 지역을 누르면 그곳으로 진군합니다(점선은 바다 건너기입니다). 군대를 다시 누르면 선택을 풉니다.
+
+> This army has marched this season. Pick another army, or END TURN.
+ko 이 군대는 이번 계절에 이미 진군했습니다. 다른 군대를 고르거나 턴 종료를 누르세요.
+
+> Your armies are the discs with a gold ring. Tap one, then a glowing region to march. Tap a region of yours to build or raise soldiers. Then END TURN.
+ko 금색 테두리가 있는 원판이 당신의 군대입니다. 하나를 누른 뒤 빛나는 지역을 눌러 진군하세요. 자기 지역을 누르면 건물을 짓거나 병사를 모을 수 있습니다. 그다음 턴 종료를 누르세요.
+
+> capital
+ko 수도
+
+> key region
+ko 핵심 지역
+
+> port
+ko 항구
+
+> Held by: %s
+ko 보유: %s
+
+> Worth %d: %d gold a season to %s.
+ko 가치 %d: 계절마다 금 %d, 받는 쪽: %s.
+
+> Unrest %d of 100 (from 40 it may rise and break free).
+ko 불안 %d / 100 (40부터 봉기하여 독립할 수 있습니다).
+
+> Building: %s.
+ko 건물: %s.
+
+> none
+ko 없음
+
+> Worth %d. Free land, held by its own militia (strength %d).
+ko 가치 %d. 자체 민병대가 지키는 자유 영토입니다(전력 %d).
+
+> BUILD (one a region)
+ko 건설 (지역당 하나)
+
+> %s  (%d gold)
+ko %s  (금 %d)
+
+> RAISE SOLDIERS
+ko 병사 모집
+
+> %d %s, strength %d.
+ko %d %s, 전력 %d.
+
+> Soldiers are raised at your capital and in regions with your %s.
+ko 병사는 수도와 %s(이)가 있는 지역에서 모집합니다.
+
+> %s's army: strength %d
+ko %s의 군대: 전력 %d
+
+> Veterans: +%d%% strength.
+ko 숙련병: 전력 +%d%%.
+
+> Led by %s.
+ko 지휘관: %s.
+
+> It has marched this season.
+ko 이번 계절에 이미 진군했습니다.
+
+> It can march: tap a glowing region.
+ko 진군할 수 있습니다: 빛나는 지역을 누르세요.
+
+> MARCH WITH THIS ARMY
+ko 이 군대로 진군
+
+> SPLIT IN TWO
+ko 둘로 나누기
+
+> Half of each kind of soldier forms a second army here.
+ko 병종마다 절반이 이곳에서 두 번째 군대를 이룹니다.
+
+> soldiers can be raised here
+ko 이곳에서 병사 모집 가능
+
+> +%d to its defence
+ko 방어 +%d
+
+> -%d unrest a season
+ko 계절마다 불안 -%d
+
+> +%d%% income
+ko 수입 +%d%%
+
+> +10% more for each Trade Post next to it
+ko 인접한 교역소마다 +10% 추가
+
+> the land becomes wet: the Clockwork rusts in it
+ko 땅이 축축해져 태엽이 녹습니다
+
+> armies here get back 10% a season
+ko 이곳의 군대는 계절마다 10% 회복합니다
+
+> Pass the device to the player of %s.
+ko %s 플레이어에게 기기를 넘기세요.
+
+> New to this? Press HELP at the top at any time.
+ko 처음이신가요? 언제든 위쪽의 도움말을 누르세요.
+
+> %s: %s's turn
+ko %s: %s의 턴
+
+> %s attacks %s, held by %s.
+ko %s 공격: 대상 %s, 보유 %s.
+
+> Attacker: %s (strength %d with its bonuses).
+ko 공격자: %s (보너스 포함 전력 %d).
+
+> Defender: %s, and the region's guard %d (strength %d with its bonuses).
+ko 방어자: %s, 지역 수비대 %d (보너스 포함 전력 %d).
+
+> If it is decided at once, your side wins about %d times in 100.
+ko 즉시 결정하면 100번 중 약 %d번 승리합니다.
+
+> FIGHT IT: play the battle yourself on a %s map with exactly these armies; the survivors go back to the world map.
+ko 직접 싸우기: %s 맵에서 바로 이 군대들로 전투를 직접 치릅니다. 생존자는 세계 지도로 돌아갑니다.
+
+> BATTLE OF %s
+ko %s 전투
+
+> no army
+ko 군대 없음
+
+> WHAT HAPPENED (newest first)
+ko 지난 일 (최신순)
+
+> %s: %d regions, %d key regions%s.
+ko %s: 지역 %d, 핵심 지역 %d%s.
+
+>  (fallen)
+ko  (함락)
+
+> %s WINS THE WAR
+ko %s 전쟁 승리
+
+> NO ONE WINS THE WAR
+ko 전쟁 승자 없음
+
+> HOW THE WORLD WAR WORKS
+ko 세계 대전 진행 방식
+
+> The war begins: %s.
+ko 전쟁이 시작됩니다: %s.
+
+> A storm at sea: %s's army sailing to %s loses a fifth of its men.
+ko 바다의 폭풍: %s의 군대가 %s(으)로 항해하다가 병력의 5분의 1을 잃었습니다.
+
+> The Brood can't live in the cold: %s is laid waste and left free.
+ko 브루드는 추위 속에서 살 수 없습니다: %s(은)는 황폐해져 주인 없는 땅이 되었습니다.
+
+> The Queen is dead: %s took %s and the Brood is broken.
+ko 여왕이 죽었습니다: %s(이)가 %s(을)를 점령했고 브루드는 무너졌습니다.
+
+> Income %d gold, upkeep of armies and far lands %d.
+ko 수입 금 %d, 군대와 먼 영토의 유지비 %d.
+
+> The treasury is empty: unpaid soldiers desert (each army loses %d%%).
+ko 국고가 비었습니다: 급료를 받지 못한 병사들이 탈영합니다(각 군대가 %d%% 손실).
+
+> Rust: the army at %s loses %d%% of its men.
+ko 녹: %s의 군대가 병력의 %d%%를 잃었습니다.
+
+> The war is over: %s wins.
+ko 전쟁이 끝났습니다: %s 승리.
+
+> Horsemen
+ko 기병
+
+> Field Cannons
+ko 야포
+
+> Clock Soldiers
+ko 태엽병
+
+> Springers
+ko 스프링병
+
+> Brutes
+ko 야수
+
+> Fort
+ko 요새
+
+> Market
+ko 시장
+
+> Works
+ko 공방
+
+> Trade Post
+ko 교역소
+
+> Nest
+ko 둥지
+
+> Swamp
+ko 늪
+
+> Never falls back in disorder: loses only half as much when beaten.
+ko 결코 무질서하게 퇴각하지 않습니다: 패배해도 손실이 절반뿐입니다.
+
+> His guns: +15% more when attacking a region with a building or a capital.
+ko 그의 대포: 건물이나 수도가 있는 지역을 공격할 때 +15%.
+
+> Lieutenant Valadares
+ko 발라다르스 중위
+
+> Knows the sea and the jungle: no storms, no jungle penalty, +10% in the jungle.
+ko 바다와 밀림을 잘 압니다: 폭풍 없음, 밀림 불이익 없음, 밀림에서 +10%.
+
+> His army never rusts, at sea or in the wet.
+ko 그의 군대는 바다에서도 습지에서도 결코 녹슬지 않습니다.
+
+> EASY COMPUTER
+ko 쉬움 컴퓨터
+
+> NORMAL COMPUTER
+ko 보통 컴퓨터
+
+> HARD COMPUTER
+ko 어려움 컴퓨터
+
+> NOT IN THIS WAR
+ko 불참
+
+> TAKE THE ENEMY CAPITALS
+ko 적 수도 점령
+
+> HOLD 8 OF THE 15 KEY REGIONS
+ko 핵심 지역 15곳 중 8곳 장악
+
+> THE MOST LAND AT THE LAST SEASON
+ko 마지막 계절 최대 영토
+
+> Temperate land: good for everyone.
+ko 온대 지역: 모두에게 좋은 땅입니다.
+
+> Cold land: the Brood can't live here (its armies lose 30% a season, more in winter) and can't hold it.
+ko 한랭 지역: 브루드는 이곳에서 살 수 없고(군대가 계절마다 30%를 잃으며 겨울에는 더 잃습니다) 차지할 수도 없습니다.
+
+> Wet land: the Clockwork rusts here (its armies lose 10% a season); the Brood fights well here.
+ko 습지: 태엽은 이곳에서 녹슬며(군대가 계절마다 10%를 잃습니다), 브루드는 이곳에서 잘 싸웁니다.
+
+> Jungle: the Brood's home ground; the Clockwork rusts here.
+ko 밀림: 브루드의 본거지이며, 태엽은 이곳에서 녹습니다.
+
+> Desert: poor land for the Brood.
+ko 사막: 브루드에게 불리한 땅입니다.
+
+> WHAT THIS IS
+ko 개요
+
+> A war for the whole world. Each side holds regions; each turn is one season. On your turn you march your armies, raise soldiers and put up buildings, then press END TURN. The computers then play their turns quickly.
+ko 온 세계를 두고 벌이는 전쟁입니다. 각 세력은 지역을 차지하며, 한 턴은 한 계절입니다. 자기 턴에 군대를 행군시키고 병사를 모집하고 건물을 세운 뒤 턴 종료를 누르세요. 그러면 컴퓨터들이 빠르게 자기 턴을 진행합니다.
+
+> ARMIES
+ko 군대
+
+> An army is a disc on the map in its side's colour; the number is its strength (the worth of its soldiers in gold). A gold ring means it can still march this season. Tap it, then tap a glowing region next to it. A dotted line is a sea lane between two ports: armies may sail along it (one crossing in ten meets a storm and loses a fifth of its men).
+ko 군대는 지도 위에 세력의 색으로 표시된 원판이며, 숫자는 전력(병사들의 가치를 금으로 환산한 값)입니다. 금색 테두리는 이번 계절에 아직 행군할 수 있다는 뜻입니다. 군대를 누른 다음 옆에 빛나는 지역을 누르세요. 점선은 두 항구 사이의 항로이며, 군대는 이를 따라 항해할 수 있습니다(열 번 중 한 번은 폭풍을 만나 병력의 5분의 1을 잃습니다).
+
+> BATTLES
+ko 전투
+
+> Marching into a region held by another side, or by free militia, starts a battle. If both sides have armies and one is yours, you choose: FIGHT IT (play it yourself as a skirmish on a map of that kind of land, with exactly the armies on the world map, and the survivors are carried back) or AUTO-RESOLVE (decided at once: strength against strength, the defender's bonus, the land, a little luck). The loser falls back to a region of its own next door, or is lost. Winners become veterans: +10% strength a rank, up to three.
+ko 다른 세력이나 자유 민병대가 차지한 지역으로 행군하면 전투가 시작됩니다. 양쪽 모두 군대가 있고 그중 하나가 당신의 군대라면 선택할 수 있습니다: 직접 전투(그 지형의 지도에서 세계 지도의 군대 그대로 스커미시를 직접 플레이하며, 살아남은 병력은 다시 돌아옵니다) 또는 자동 전투(전력 대 전력, 방어자 보너스, 지형, 약간의 운으로 즉시 결정). 패자는 인접한 자기 지역으로 퇴각하거나 전멸합니다. 승자는 숙련병이 됩니다: 계급마다 전력 +10%, 최대 3단계.
+
+> DEFENCE
+ko 방어
+
+> A defender gets +20% (+35% at a capital), and the region's own guard: its worth x 250, a capital 1,500 more (less as the war goes on), and a Fort, Works or Nest adds 400. Capitals are hard to take. An army far from its capital fights a little weaker (its supply lines are long).
+ko 방어자는 +20%(수도에서는 +35%)와 지역 자체의 수비대를 얻습니다: 지역 가치 x 250, 수도는 1,500 추가(전쟁이 진행될수록 줄어듭니다), 요새, 공방, 둥지는 400을 더합니다. 수도는 점령하기 어렵습니다. 수도에서 먼 군대는 조금 약하게 싸웁니다(보급선이 길기 때문입니다).
+
+> MONEY
+ko 자금
+
+> Each region pays gold every season (its worth x 50, less where your side lives badly). The more land you hold, the less each new region adds. Armies cost 8% of their worth a season to keep, and regions far from your capital cost more (a sea crossing counts as two steps).
+ko 각 지역은 계절마다 금을 냅니다(지역 가치 x 50, 세력이 살기 힘든 곳에서는 더 적습니다). 땅을 많이 가질수록 새 지역이 더해 주는 몫은 줄어듭니다. 군대는 계절마다 가치의 8%를 유지비로 쓰며, 수도에서 먼 지역은 비용이 더 듭니다(바다 횡단은 두 걸음으로 칩니다).
+
+> UNREST
+ko 불안
+
+> Regions far from your capital (or from your nearest Fort, Works or Nest), or in a climate your side hates, grow restless; a big empire is restless everywhere. Above 40 a region may rise and become free again. An army standing there, a Church, a Regulator or a Nest calm it.
+ko 수도(또는 가장 가까운 요새, 공방, 둥지)에서 먼 지역이나 세력이 싫어하는 기후의 지역은 불안해지며, 큰 제국은 어디서나 불안합니다. 40을 넘으면 지역이 봉기하여 다시 자유를 얻을 수 있습니다. 그곳에 주둔한 군대, 교회, 조속기, 둥지가 불안을 가라앉힙니다.
+
+> THE SIDES
+ko 세력
+
+> THE CROWN (purple) holds Rome; it fights a little better in temperate land and dislikes the jungle and the desert; Churches calm its lands, Forts raise its soldiers. THE CLOCKWORK (red) holds Nuremberg; it fights a little better in temperate land and earns as well in the cold; it RUSTS in wet land and the jungle (10% a season, 5% at each sea crossing), and its Trade Posts earn more side by side. THE BROOD (green) is the creatures of its Queen in the Amazon; it CAN'T LIVE IN THE COLD (30% a season, and it can't hold cold land), it fights well in the jungle and the wetlands, its creatures hunt men well (+25% against the Crown, +5% against the Clockwork) but a tenth die in the ships' holds at each sea crossing, and its Swamps turn land wet.
+ko 왕관(보라)은 로마를 차지합니다. 온대 지역에서 조금 더 잘 싸우고 밀림과 사막을 싫어하며, 교회가 영토를 안정시키고 요새가 병사를 모집합니다. 태엽(빨강)은 뉘른베르크를 차지합니다. 온대 지역에서 조금 더 잘 싸우고 추위 속에서도 똑같이 벌어들이지만, 습지와 밀림에서는 녹슬며(계절마다 10%, 바다를 건널 때마다 5%), 교역소는 나란히 있을수록 더 많이 벌어들입니다. 브루드(초록)는 아마존에 있는 여왕의 생물들입니다. 추위 속에서 살 수 없고(계절마다 30%, 한랭 지역은 차지할 수 없음), 밀림과 습지에서 잘 싸우며, 생물들은 사람을 잘 사냥하지만(왕관 상대 +25%, 태엽 상대 +5%) 바다를 건널 때마다 배 짐칸에서 10분의 1이 죽고, 늪은 땅을 습지로 바꿉니다.
+
+> WINNING
+ko 승리
+
+> A side whose capital is taken is out of the war (for the Brood: the Queen is dead). The war ends when one side is left, or (by the setup) when a side holds 8 of the 15 key regions (the diamonds; capitals are stars), and always at the last season: then the most land wins.
+ko 수도를 빼앗긴 세력은 전쟁에서 탈락합니다(브루드는 여왕이 죽었을 때). 전쟁은 한 세력만 남거나, (설정에 따라) 한 세력이 핵심 지역 15곳(마름모, 수도는 별) 중 8곳을 차지하면 끝나며, 마지막 계절에는 반드시 끝납니다: 그때는 영토가 가장 많은 세력이 승리합니다.
+
+> SAVING
+ko 저장
+
+> The war is saved at the end of every turn. SAVE & LEAVE goes back to your wars; CONTINUE there brings it back.
+ko 전쟁은 매 턴이 끝날 때 저장됩니다. 저장 후 나가기를 누르면 전쟁 목록으로 돌아가며, 그곳에서 이어하기로 다시 불러올 수 있습니다.
+
+> Free lands
+ko 자유 지역
+
+> Spring
+ko 봄
+
+> Summer
+ko 여름
+
+> Winter
+ko 겨울
+
+> %s is wounded and carried back to %s.
+ko %s(이)가 부상을 입고 %s(으)로 후송되었습니다.
+
+> That army can't go there this turn.
+ko 그 군대는 이번 턴에 그곳으로 갈 수 없습니다.
+
+> The army was lost at sea.
+ko 군대가 바다에서 실종되었습니다.
+
+> The armies join.
+ko 군대가 합류합니다.
+
+> %s wins at %s.
+ko %s(이)가 %s에서 승리했습니다.
+
+> %s holds %s against %s.
+ko %s(이)가 %s(을)를 %s(으)로부터 지켜냈습니다.
+
+> %s's army falls back to %s.
+ko %s의 군대가 %s(으)로 퇴각합니다.
+
+> %s's army has nowhere to fall back to and is lost.
+ko %s의 군대는 퇴각할 곳이 없어 전멸했습니다.
+
+> %s has fallen: %s took %s.
+ko %s 함락: %s(이)가 %s(을)를 점령했습니다.
+
+> %s wins the battle of %s.
+ko %s(이)가 %s 전투에서 승리했습니다.
+
+> %s holds %s in the battle against %s.
+ko %s(이)가 %s 전투에서 %s(을)를 막아냈습니다.
+
+> Not one of your buildings.
+ko 당신의 건물이 아닙니다.
+
+> You don't hold this region.
+ko 이 지역을 차지하고 있지 않습니다.
+
+> This region already has a building.
+ko 이 지역에는 이미 건물이 있습니다.
+
+> Something was built here this season.
+ko 이번 계절에 이곳에 이미 무언가를 지었습니다.
+
+> No swamp grows here (too cold or too dry).
+ko 이곳에는 늪이 자라지 않습니다(너무 춥거나 너무 건조합니다).
+
+> An enemy army stands here.
+ko 이곳에 적 군대가 있습니다.
+
+> Not one of your regiments.
+ko 당신의 연대가 아닙니다.
+
+> Armies are raised only at your capital and your %s.
+ko 군대는 수도와 %s에서만 모집할 수 있습니다.
+
+> Cold: the army at %s loses %d%% of its creatures.
+ko 추위: %s의 군대가 생물의 %d%%를 잃었습니다.
+
+> %s is back and leads the army at %s.
+ko %s(이)가 돌아와 %s의 군대를 이끕니다.
+
+> %s rises against %s and is free again.
+ko %s(이)가 %s에 맞서 봉기하여 다시 자유를 얻었습니다.
+
+> A plague year: every army in the jungle or the wetlands loses a tenth.
+ko 역병의 해: 밀림이나 습지에 있는 모든 군대가 10분의 1을 잃습니다.
+
+> A council meets in Rome: the Crown's lands grow calmer this season.
+ko 로마에서 공의회가 열립니다: 이번 계절 왕관의 영토가 안정됩니다.
+
+> A council meets in Rome, but Rome is not the Crown's: nothing comes of it.
+ko 로마에서 공의회가 열리지만 로마는 왕관의 것이 아닙니다: 아무 일도 일어나지 않습니다.
+
+> A season of storms: sea crossings meet storms three times as often.
+ko 폭풍의 계절: 바다를 건널 때 폭풍을 만날 확률이 세 배가 됩니다.
+
+> A good harvest: every side gets 100 gold.
+ko 풍년: 모든 세력이 금 100을 얻습니다.
+
+> %s begins.
+ko %s 시작.
+
+> The war is over: no one is left.
+ko 전쟁이 끝났습니다: 아무도 남지 않았습니다.
+
+> SAVE & LEAVE
+ko 저장 후 나가기
+
+> AUTO-RESOLVE
+ko 자동 전투
+
+> FIGHT IT
+ko 직접 전투
+
+> LOOK AT THE MAP
+ko 지도 보기
+
+> BACK TO THE WARS
+ko 전쟁 목록
+
+> Delete this war for good?
+ko 이 전쟁을 영구히 삭제할까요?
+
+> capital Rome; forts, churches, markets
+ko 수도 로마; 요새, 교회, 시장
+
+> capital Nuremberg; works and trade posts; rusts in the wet
+ko 수도 뉘른베르크; 공방과 교역소; 습지에서 녹슮
+
+> its Queen in the Amazon; nests and swamps; can't live in the cold
+ko 아마존의 여왕; 둥지와 늪; 추위 속에서 살 수 없음
+
+> LOG
+ko 기록
+
+> temperate
+ko 온대
+
+> cold
+ko 한랭
+
+> wet
+ko 습지
+
+> jungle
+ko 밀림
+
+> desert
+ko 사막
+
+> No one
+ko 없음
+
+> no one
+ko 없음
+
+> Naples
+ko 나폴리
+
+> Milan
+ko 밀라노
+
+> Low Countries
+ko 저지대
+
+> Rhineland
+ko 라인란트
+
+> Saxony
+ko 작센
+
+> Vienna
+ko 빈
+
+> Hungary
+ko 헝가리
+
+> Poland
+ko 폴란드
+
+> Muscovy
+ko 모스크바 대공국
+
+> Scandinavia
+ko 스칸디나비아
+
+> London
+ko 런던
+
+> Scotland
+ko 스코틀랜드
+
+> Lisbon
+ko 리스본
+
+> Castile
+ko 카스티야
+
+> Andalusia
+ko 안달루시아
+
+> Constantinople
+ko 콘스탄티노플
+
+> Morocco
+ko 모로코
+
+> Egypt
+ko 이집트
+
+> Sahara
+ko 사하라
+
+> Guinea
+ko 기니
+
+> Kongo
+ko 콩고
+
+> Luanda
+ko 루안다
+
+> Ethiopia
+ko 에티오피아
+
+> Mozambique
+ko 모잠비크
+
+> The Cape
+ko 케이프
+
+> Arabia
+ko 아라비아
+
+> Persia
+ko 페르시아
+
+> Goa
+ko 고아
+
+> Bengal
+ko 벵골
+
+> Malacca
+ko 말라카
+
+> Canton
+ko 광둥
+
+> Manila
+ko 마닐라
+
+> Nagasaki
+ko 나가사키
+
+> Siberia
+ko 시베리아
+
+> Tartary
+ko 타타르
+
+> New Holland
+ko 뉴홀랜드
+
+> Quebec
+ko 퀘벡
+
+> New England
+ko 뉴잉글랜드
+
+> Ohio
+ko 오하이오
+
+> Louisiana
+ko 루이지애나
+
+> Great Plains
+ko 대평원
+
+> New Spain
+ko 누에바에스파냐
+
+> California
+ko 캘리포니아
+
+> Caribbean
+ko 카리브
+
+> New Granada
+ko 누에바그라나다
+
+> Peru
+ko 페루
+
+> The Amazon
+ko 아마존
+
+> Pará
+ko 파라
+
+> Bahia
+ko 바이아
+
+> Minas Gerais
+ko 미나스제라이스
+
+> Rio de Janeiro
+ko 리우데자네이루
+
+> Mato Grosso
+ko 마투그로수
+
+> The Plate
+ko 라플라타
+
+> Patagonia
+ko 파타고니아
+
+> CALL IT OFF
+ko 공격 취소
+
+> RETREAT
+ko 후퇴
+
+> CALL IT OFF: your army turns back and stays in %s; nothing is lost, but its march this season is spent.
+ko 공격 취소: 군대가 돌아서서 %s에 머뭅니다. 잃는 것은 없지만 이번 계절의 행군은 소모됩니다.
+
+> RETREAT: your army falls back to %s and loses %d%% of its men to the rear guard; %s is given up to %s.
+ko 후퇴: 군대가 %s(으)로 물러나며 후위대로 병력의 %d%%를 잃습니다. %s(은)는 %s에게 넘어갑니다.
+
+> %s calls off the attack on %s.
+ko %s(이)가 %s 공격을 취소합니다.
+
+> %s's army retreats from %s to %s; %s takes %s.
+ko %s의 군대가 %s에서 %s(으)로 후퇴하고, %s(이)가 %s(을)를 차지합니다.
+
+> There is no army here to take away.
+ko 이곳에는 빼낼 군대가 없습니다.
+
+> A capital is never given up: its army must stand and fight.
+ko 수도는 결코 내줄 수 없습니다: 그곳의 군대는 버티며 싸워야 합니다.
+
+> NO WAY OUT: no region of your side next door is free of the enemy. Your army must fight.
+ko 퇴로 없음: 인접한 아군 지역 중 적이 없는 곳이 없습니다. 군대는 싸워야 합니다.
+
+> A WAY OUT
+ko 퇴로
+
+> The battle question shows your odds. Attacking, CALL IT OFF turns your army back: it stays where it was and loses nothing, but its march this season is spent. Defending, RETREAT takes your army to the safest region of yours next door, losing a tenth of its men, and gives the region up. A capital is never given up, and with no free region of yours next door there is no way out. A march into a region with no army in it asks first only when you would probably lose. The computers retreat and call off too when it is hopeless.
+ko 전투 질문 창에 승산이 표시됩니다. 공격할 때 공격 취소를 누르면 군대가 돌아섭니다: 원래 자리에 머물며 아무것도 잃지 않지만 이번 계절의 행군은 소모됩니다. 방어할 때 후퇴를 누르면 군대가 인접한 가장 안전한 아군 지역으로 물러나며 병력의 10분의 1을 잃고 그 지역을 내줍니다. 수도는 결코 내줄 수 없으며, 인접한 아군 지역이 모두 막혀 있으면 퇴로가 없습니다. 군대가 없는 지역으로의 행군은 패배할 가능성이 높을 때만 먼저 묻습니다. 컴퓨터도 가망이 없으면 후퇴하거나 공격을 취소합니다.
+
+> %s attacks %s, held by its free militia.
+ko %s(이)가 자유 민병대가 지키는 %s(을)를 공격합니다.

@@ -27,6 +27,13 @@ FACE = "Noto Sans CJK SC"
 LOCAL_FACES = {
     "ja": "Noto Sans CJK JP",
 }
+# Korean (lang-ko): the Hangul goes in its own pair of files from the KR face (Korean glyph shapes), kept OUT of the
+# SC files: assets/fonts/CJKFallbackKR-Regular.otf / -Bold.otf, behind the SC ones (UiStyle._with_cjk).
+KR_FACE = "Noto Sans CJK KR"
+
+
+def is_hangul(cp):
+    return 0xAC00 <= cp <= 0xD7AF or 0x1100 <= cp <= 0x11FF or 0x3130 <= cp <= 0x318F or 0xA960 <= cp <= 0xA97F or 0xD7B0 <= cp <= 0xD7FF
 
 
 def is_cjk(cp):
@@ -91,23 +98,32 @@ def local_forms(tmp):
 def main():
     cs, files = chars()
     print("%d characters from %s" % (len(cs), ", ".join(os.path.relpath(f, ROOT) for f in files)))
+    hangul = set(c for c in cs if is_hangul(c))
+    subset(cs - hangul, FACE, "CJKFallback")
+    if hangul:
+        print("%d Hangul characters -> the KR files" % len(hangul))
+        subset(hangul, KR_FACE, "CJKFallbackKR")
+    with tempfile.TemporaryDirectory() as tmp:
+        local_forms(tmp)
+
+
+def subset(cs, face_name, stem):
     with tempfile.TemporaryDirectory() as tmp:
         uni = os.path.join(tmp, "u.txt")
         open(uni, "w").write(",".join("U+%04X" % c for c in sorted(cs)))
         for weight in ("Regular", "Bold"):
             ttc = os.path.join(SRC, "NotoSansCJK-%s.ttc" % weight)
             coll = TTCollection(ttc)
-            face = [f for f in coll.fonts if f["name"].getDebugName(1) == FACE]
+            face = [f for f in coll.fonts if f["name"].getDebugName(1) == face_name]
             if not face:
-                sys.exit("no %s in %s" % (FACE, ttc))
-            whole = os.path.join(tmp, "sc-%s.otf" % weight)
+                sys.exit("no %s in %s" % (face_name, ttc))
+            whole = os.path.join(tmp, "face-%s.otf" % weight)
             face[0].save(whole)
-            out = os.path.join(ROOT, "assets", "fonts", "CJKFallback-%s.otf" % weight)
+            out = os.path.join(ROOT, "assets", "fonts", "%s-%s.otf" % (stem, weight))
             subprocess.check_call(["pyftsubset", whole, "--unicodes-file=" + uni, "--output-file=" + out,
                                    "--no-hinting", "--layout-features=vert,vrt2,locl,ccmp",
                                    "--name-IDs=0,1,2,3,4,5,6,13,14", "--name-languages=*", "--drop-tables+=VORG,DSIG"])
             print("%s: %.0f KB" % (os.path.relpath(out, ROOT), os.path.getsize(out) / 1024.0))
-        local_forms(tmp)
 
 
 if __name__ == "__main__":

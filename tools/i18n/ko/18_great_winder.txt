@@ -1,0 +1,52 @@
+# Korean for tools/i18n/18_great_winder.txt (see docs/more_languages.md)
+
+> Great Winder
+ko 거대 태엽기
+
+> The Clockwork's winding machine on cog wheels, big and slow, with no weapon. It keeps the army around it WOUND: every construct near it (the ring on the ground) slowly winds up, so they do not run down off the gear ground, and run-down ones wake again. MEND: with its key arm it mends hurt Clockwork units one at a time, faster than a Winder (it costs cogs, like a repair). SWEEP: standing idle, it rolls to the Clockwork WRECKS near it (yours, and the enemy's against the Clockwork), sweeps them up with its rollers and turns them into COGS for you (30% of the unit's cog price), then rolls back; it keeps away from wrecks with enemies near them. Both are automatic; press them to switch them off. Made at the Light Works once an Escapement works. Costs Tension.
+ko 톱니바퀴 위의 태엽 감는 기계로, 크고 느리며 무기가 없습니다. 주변 군대의 태엽이 감긴 상태를 유지합니다: 근처(땅 위의 고리 안)의 모든 기계가 천천히 태엽이 감겨 톱니 땅 밖에서도 태엽이 풀리지 않고, 태엽이 풀린 기계도 다시 깨어납니다. 수리: 열쇠 팔로 다친 태엽 유닛을 하나씩 태엽공보다 빠르게 고칩니다(수리처럼 톱니 소모). 수거: 대기 중이면 근처의 태엽 잔해(아군 것, 그리고 태엽과 싸우는 적의 것)로 굴러가 롤러로 쓸어 담아 톱니로 바꾸고(유닛 톱니 가격의 30%) 돌아옵니다. 적이 근처에 있는 잔해는 피합니다. 둘 다 자동이며, 누르면 끌 수 있습니다. 탈진기가 작동하면 경공방에서 생산합니다. 장력 소모.
+
+> MEND
+ko 수리
+
+> SWEEP
+ko 수거
+
+> Mend (automatic)
+ko 수리(자동)
+
+> Sweep (automatic)
+ko 수거(자동)
+
+> On: standing about, the Great Winder mends the most hurt Clockwork unit near it with its key arm, one at a time, %d%% faster than a Winder (it costs cogs, like a repair), and winds it up. Right-click a hurt unit to send it there. Press to switch it off or on.
+ko 켜짐: 대기 중인 거대 태엽기가 열쇠 팔로 근처에서 가장 많이 다친 태엽 유닛을 하나씩 태엽공보다 %d%% 빠르게 고치고(수리처럼 톱니 소모) 태엽을 감아 줍니다. 다친 유닛을 오른쪽 클릭하면 그쪽으로 보냅니다. 누르면 끄거나 켭니다.
+
+> On: standing idle, the Great Winder rolls to the Clockwork wrecks near it (yours, and the enemy's against the Clockwork), sweeps them up and turns them into cogs for you (%d%% of the unit's cog price), then rolls back. It skips a wreck with enemies near it, and never sweeps Crown or Brood bodies. Press to switch it off or on.
+ko 켜짐: 대기 중인 거대 태엽기가 근처의 태엽 잔해(아군 것, 그리고 태엽과 싸우는 적의 것)로 굴러가 쓸어 담아 톱니로 바꾸고(유닛 톱니 가격의 %d%%) 돌아옵니다. 적이 근처에 있는 잔해는 건너뛰며, 왕관이나 브루드의 시체는 결코 수거하지 않습니다. 누르면 끄거나 켭니다.
+
+> Mending off.
+ko 수리 꺼짐.
+
+> Mending on: it mends the hurt Clockwork units near it.
+ko 수리 켜짐: 근처의 다친 태엽 유닛을 고칩니다.
+
+> Sweeping off.
+ko 수거 꺼짐.
+
+> Sweeping on: it turns the Clockwork wrecks near it into cogs.
+ko 수거 켜짐: 근처의 태엽 잔해를 톱니로 바꿉니다.
+
+> Winds everything within %d tiles · mending.
+ko %d타일 안의 모든 것의 태엽을 감음 · 수리 중.
+
+> Winds everything within %d tiles · sweeping a wreck into cogs.
+ko %d타일 안의 모든 것의 태엽을 감음 · 잔해를 톱니로 수거 중.
+
+> Winds everything within %d tiles.
+ko %d타일 안의 모든 것의 태엽을 감음.
+
+> Not enough cogs to mend.
+ko 수리할 톱니가 부족합니다.
+
+> +%d cogs
+ko +%d 톱니

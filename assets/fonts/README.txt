@@ -12,3 +12,6 @@ CJKFallback-ja-Regular.otf / CJKFallback-ja-Bold.otf (lang-ja, 0.38.352): Noto S
 SIL Open Font License 1.1 (OFL.txt; Reserved Font Name "Source"), from the fonts-noto-cjk package; only the characters
 of the Japanese translation whose Japanese glyph differs from the Chinese one (about 980), put in front of the SC
 fallback while Japanese is on (UiStyle.set_cjk_lang). Made by tools/make_cjk_font.py (LOCAL_FACES).
+CJKFallbackKR-Regular.otf / CJKFallbackKR-Bold.otf (lang-ko): Noto Sans CJK KR (c) Adobe and Google, SIL Open Font
+License 1.1 (OFL.txt), from the fonts-noto-cjk package; the Korean Hangul (Korean glyph shapes), cut down by
+tools/make_cjk_font.py to the ~1,200 syllables the Korean texts use (about 125 KB each), behind the SC fallback.

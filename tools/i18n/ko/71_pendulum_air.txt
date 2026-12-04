@@ -1,0 +1,22 @@
+# Korean for tools/i18n/71_pendulum_air.txt (see docs/more_languages.md)
+
+> A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep in turn, like scythes, and every blow cuts EVERY enemy in the wide arc in front of it (never your own units), light units hardest. The blades reach up for flyers in the arc too, for three quarters of the blow. Slow and tough. Made at the Heavy Works (once an Escapement works). Costs Tension.
+ko 긴 다리 위의 높은 시계탑으로, 두 팔은 각각 초승달 칼날이 달린 무거운 추입니다: 낫처럼 번갈아 휘둘러 앞쪽 넓은 호 안의 모든 적을 벱니다(아군은 베지 않음). 경장갑 유닛에 가장 강합니다. 칼날은 호 안의 비행 유닛에도 닿아 4분의 3의 피해를 줍니다. 느리고 튼튼합니다. 중공방에서 만듭니다(탈진기가 작동한 뒤). 장력이 듭니다.
+
+> Slow and tough: its blades cut every enemy in its arc, flyers too.
+ko 느리고 튼튼함: 칼날이 호 안의 모든 적을 벱니다. 비행 유닛도.
+
+> Its blades cut every enemy in the arc in front of it (never your own units), flyers for three quarters of the blow.
+ko 칼날이 앞쪽 호 안의 모든 적을 벱니다(아군 제외). 비행 유닛에는 4분의 3의 피해.
+
+> Each blow cuts EVERY enemy in the arc in front of it, on the ground or in the air.
+ko 한 번 휘두를 때마다 앞쪽 호 안의 모든 적을 벱니다. 지상이든 공중이든.
+
+> Hits every enemy within %.1f tiles in a third of a circle; flyers take %d%%.
+ko %.1f칸 안, 원의 3분의 1 범위의 모든 적을 칩니다. 비행 유닛은 %d%%.
+
+> Against flyers
+ko 비행 유닛 상대
+
+> %d%% of the blow against flyers
+ko 비행 유닛에 피해 %d%%

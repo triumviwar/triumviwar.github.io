@@ -1,0 +1,526 @@
+# Korean for tools/i18n/campaign/d11_siege.txt (see docs/more_languages.md)
+
+> The earthworks
+ko 토루
+
+> A gate of Concórdia
+ko 콩코르지아의 성문
+
+> The wall's scaffolding (unfinished)
+ko 성벽 비계 (미완성)
+
+> Concórdia's wall
+ko 콩코르지아 성벽
+
+> The postern of the old quarter
+ko 옛 구역의 뒷문
+
+> The siege park's magazine
+ko 공성 포병창의 탄약고
+
+> The camp's barracks
+ko 야영지 병영
+
+> The camp's armoury
+ko 야영지 병기고
+
+> The siege train's foundry
+ko 공성 포대의 주조소
+
+> The camp's horse lines
+ko 야영지 마구간
+
+> The column's tents
+ko 종대의 천막
+
+> The arsenal's tower
+ko 무기고의 탑
+
+> The siege park's magazine (in the camp) must stand.
+ko 공성 포병창의 탄약고(야영지 안)를 지켜야 합니다.
+
+> THE LINES: your pioneers (the Labourers) dig the earthworks marked before the three gates. Select them and right-click a marked palisade. Then set the guns behind the earthworks.
+ko 참호선: 공병(일꾼)이 세 성문 앞에 표시된 토루를 팝니다. 공병을 선택하고 표시된 목책을 우클릭하세요. 그런 다음 토루 뒤에 포를 배치하세요.
+
+> Dig the marked earthworks with the pioneers; guns behind them.
+ko 공병으로 표시된 토루를 파고, 그 뒤에 포를 두세요.
+
+> The city comes out at nightfall: {clock:dusk}.
+ko 해 질 녘에 도시가 나옵니다: {clock:dusk}.
+
+> At the camp's Armoury (north of the camp) research PREPARED CHARGES, then the GUNNER'S QUADRANT: your guns reload faster and reach farther.
+ko 야영지 병기고(야영지 북쪽)에서 종이 탄약포를, 이어서 포수 사분의를 연구하세요: 포가 더 빨리 재장전하고 더 멀리 닿습니다.
+
+> Armoury: research PREPARED CHARGES, then the QUADRANT.
+ko 병기고: 종이 탄약포, 이어서 사분의 연구.
+
+> Keep Jakob alive: he hears the city's ticking. Nothing will bring him back if he falls.
+ko 야코프를 살려 두세요: 그는 도시의 째깍 소리를 듣습니다. 쓰러지면 무엇으로도 되살릴 수 없습니다.
+
+> Knock down a gate with the guns. The weak ones are marked (their stop-works were taken out).
+ko 포로 성문 하나를 부수세요. 약한 문은 표시되어 있습니다(정지 장치가 제거됨).
+
+> THE SORTIES: the city comes out of its gates at the batteries. Beat each sortie back and keep the guns. Sortie {sortie_n} of 3.
+ko 출격: 도시가 성문을 열고 포대로 나옵니다. 출격을 하나씩 물리치고 포를 지키세요. 출격 {sortie_n}/3.
+
+> Beat back the sorties at the batteries ({sortie_n} of 3).
+ko 포대에서 출격을 물리치세요 ({sortie_n}/3).
+
+> Full day in {clock:dawn}.
+ko 날이 밝기까지 {clock:dawn}.
+
+> THE MINE: bring at least two pioneers (Labourers) to the old mine's mouth in the north of the camp (pinged). They go down the galleries under the wall to the great spring's tower.
+ko 갱도: 공병(일꾼) 최소 둘을 야영지 북쪽의 옛 광산 입구(표시됨)로 데려가세요. 그들이 성벽 아래 갱도로 내려가 거대 태엽의 탑까지 갑니다.
+
+> Two pioneers to the old mine's mouth (north of the camp).
+ko 공병 둘을 옛 광산 입구로 (야영지 북쪽).
+
+> The pioneers are under the ground. Hold the mine's mouth: they reach the spring in {clock:mine}.
+ko 공병들이 땅속에 있습니다. 광산 입구를 지키세요: {clock:mine} 후 태엽에 닿습니다.
+
+> THE GREAT SORTIE: the city comes out with everything. Hold the camp and the siege park until dusk.
+ko 대출격: 도시가 모든 것을 이끌고 나옵니다. 해 질 녘까지 야영지와 공성 포병창을 지키세요.
+
+> Hold the camp and the park until dusk.
+ko 해 질 녘까지 야영지와 포병창을 지키세요.
+
+> Dusk in {clock:relief}.
+ko 해 질 녘까지 {clock:relief}.
+
+> The city's diggers come up by the siege park in {clock:diggers}, with a mine: have men there.
+ko {clock:diggers} 후 도시의 굴착꾼들이 폭약을 들고 공성 포병창 옆으로 올라옵니다: 그곳에 병력을 두세요.
+
+> BREAK THE SIEGE: blow the siege park's magazine (in the Crown's camp, west), or bring down Father Ferrer, the old priest. Before the Crown's work is done.
+ko 포위 해제: 공성 포병창의 탄약고(서쪽 왕관 야영지)를 폭파하거나, 늙은 사제 페레르 신부를 쓰러뜨리세요. 왕관의 작업이 끝나기 전에.
+
+> Blow the siege park's magazine or bring down Father Ferrer.
+ko 공성 포병창의 탄약고를 폭파하거나 페레르 신부를 쓰러뜨리세요.
+
+> The southern highlands, 2780. The army's southern column lays siege to the city of gears. Father Ferrer comes with it as Rome's witness.
+ko 남부 고원, 2780년. 군대의 남부 종대가 톱니의 도시를 포위합니다. 페레르 신부가 로마의 증인으로 동행합니다.
+
+> FRESH: the city fought first. Its wall is not finished and its army is out on the roads: a true siege.
+ko 초기: 도시와 먼저 싸웁니다. 성벽은 미완성이고 군대는 길에 나가 있습니다: 진짜 공성전입니다.
+
+> GROWN: the city waited a year. Its wall is finished, the bolt-throwers stand on it, owls fly over the camp.
+ko 성장: 도시는 1년을 기다렸습니다. 성벽은 완성되었고, 그 위에 노포가 서 있으며, 올빼미가 야영지 위를 납니다.
+
+> The Southern Column
+ko 남부 종대
+
+> Father Ferrer, Jakob, General Ruggieri's siege train and the army's southern column on the plateau before Concórdia; the valley's militia.
+ko 콩코르지아 앞 고원의 페레르 신부, 야코프, 루지에리 장군의 공성 포대와 군대의 남부 종대, 그리고 골짜기의 민병대.
+
+> The City
+ko 도시
+
+> Concórdia: its wall, its works, its machines, and the great spring that drives them.
+ko 콩코르지아: 성벽, 공방, 기계들, 그리고 그것들을 움직이는 거대 태엽.
+
+> Sergeant Ross
+ko 로스 중사
+
+> The Siege Lines
+ko 포위선
+
+> Father Ferrer was old by then. Rome sent him to the highlands anyway, to see the city of gears with his own eyes.
+ko 페레르 신부는 그때 이미 늙었소. 그래도 로마는 그를 고원으로 보냈소. 톱니의 도시를 제 눈으로 보도록.
+
+> His report is on my desk still. Ferrer never wrote down a thing he had not seen with his own eyes.
+ko 그의 보고서는 아직 내 책상 위에 있소. 페레르는 제 눈으로 보지 않은 것은 한 줄도 쓰지 않았소.
+
+> Concórdia, 2780. The army's southern column came up onto the plateau in the dry winter. General Ruggieri had the guns. I had Rome's letter.
+ko 콩코르지아, 2780년. 군대의 남부 종대는 건조한 겨울에 고원으로 올라왔습니다. 루지에리 장군에게는 포가, 제게는 로마의 서신이 있었습니다.
+
+> We had come early. The city had not finished its wall, and its machines were out on the southern roads.
+ko 우리는 일찍 왔습니다. 도시는 성벽을 다 쌓지 못했고, 기계들은 남쪽 길에 나가 있었습니다.
+
+> We came a year late. The wall was finished, brass on timber, and the great bolt-throwers stood on it.
+ko 우리는 1년 늦게 왔습니다. 성벽은 목재 위에 황동을 덧대 완성되어 있었고, 그 위에 거대한 노포들이 서 있었습니다.
+
+> Jakob had come with me from Fürth, an old man now. He said he could hear the city ticking from the road.
+ko 야코프는 퓌르트에서부터 저와 함께 왔습니다. 이제는 노인이었지요. 길에서도 도시의 째깍 소리가 들린다고 했습니다.
+
+> Jakob was not with me. I had his log of Nuremberg, and I read it every night by the lantern.
+ko 야코프는 저와 함께 있지 않았습니다. 제게는 그의 뉘른베르크 기록이 있었고, 매일 밤 등불 아래 그것을 읽었습니다.
+
+> The jungle front had held. The army came south with the river towns safe behind it.
+ko 밀림 전선은 버텼습니다. 군대는 강가 마을들을 뒤에 안전히 두고 남쪽으로 왔습니다.
+
+> The jungle front was thin when the army left it. Nobody spoke of it on the road south.
+ko 군대가 떠날 때 밀림 전선은 얇았습니다. 남쪽으로 가는 길에 아무도 그 이야기를 하지 않았습니다.
+
+> Ferrer tells it from the lines. Here it is from inside the wall, where nobody wrote anything down.
+ko 페레르는 포위선에서 본 대로 이야기하오. 여기는 아무도 아무것도 기록하지 않은 성벽 안쪽의 이야기요.
+
+> The plateau is full of the Crown's tents. The city's works turn day and night. Nobody in the council says who gives the orders.
+ko 고원은 왕관의 천막으로 가득합니다. 도시의 공방은 밤낮으로 돌아갑니다. 의회의 누구도 명령을 내리는 자가 누구인지 말하지 않습니다.
+
+> Dig in, Father. Three batteries, one before each gate. Nobody walks up to that wall in daylight.
+ko 참호를 팝시다, 신부님. 포대 셋, 성문마다 하나씩. 대낮에 저 성벽으로 걸어가는 자는 없을 겁니다.
+
+> THE LINES: your pioneers (the Labourers) dig the marked earthworks before the three gates. Select them and right-click a marked palisade. Then bring the guns up behind the earthworks.
+ko 참호선: 공병(일꾼)이 세 성문 앞에 표시된 토루를 팝니다. 공병을 선택하고 표시된 목책을 우클릭하세요. 그런 다음 포를 토루 뒤로 끌어오세요.
+
+> The city's machines come out at nightfall. Get the lines dug before then.
+ko 도시의 기계들은 해 질 녘에 나옵니다. 그 전에 참호선을 파 두세요.
+
+> The north gate and the south gate, Father. Their stop-works are gone. I hear them run on, a beat too fast. They will break first.
+ko 북문과 남문입니다, 신부님. 정지 장치가 없어졌어요. 한 박자 빠르게 돌아가는 소리가 들립니다. 저 문들이 먼저 무너질 겁니다.
+
+> Jakob marked the two weak gates (pinged). Your guns knock them down sooner than the others.
+ko 야코프가 약한 성문 두 곳을 표시했습니다(표시됨). 포로 다른 문보다 빨리 부술 수 있습니다.
+
+> On the wall by the great spring stood an old man in a master's coat. He was watching our guns.
+ko 거대 태엽 옆 성벽 위에 장인의 외투를 입은 노인이 서 있었습니다. 그는 우리 포를 지켜보고 있었습니다.
+
+> It is the Meister. He does not see us, Father. He is listening to the city.
+ko 장인님입니다. 우리를 보는 게 아니에요, 신부님. 도시에 귀를 기울이고 계십니다.
+
+> I asked to come, Father. I know the city's ways in. Let me show them, and then do with me what Rome asks.
+ko 제가 오겠다고 청했습니다, 신부님. 도시로 들어가는 길을 압니다. 그것을 보여 드리게 해 주시고, 그다음엔 로마가 원하는 대로 저를 처분하십시오.
+
+> Stand by me and say what you see. That is all Rome asks of you today.
+ko 내 곁에 서서 보이는 것을 말하시오. 오늘 로마가 그대에게 바라는 건 그뿐이오.
+
+> The valley is here, Father. We fought that city the day it was founded. We will fight it now.
+ko 골짜기 사람들이 왔습니다, 신부님. 우리는 저 도시가 세워진 날 싸웠습니다. 지금도 싸울 겁니다.
+
+> A few of the valley came, Father. The rest gave their word to the city once, and keep it.
+ko 골짜기 사람 몇만 왔습니다, 신부님. 나머지는 한때 도시에 맹세했고, 그 약속을 지키고 있습니다.
+
+> A few machines come out of the north gate at the diggers.
+ko 기계 몇 대가 북문에서 나와 굴착 중인 병사들에게 갑니다.
+
+> Muskets forward! Cover the diggers!
+ko 머스킷 전진! 굴착병을 엄호하라!
+
+> Machines out of the south gate.
+ko 남문에서 기계들이 나옵니다.
+
+> Machines out of the west gate at the diggers.
+ko 서문에서 기계들이 굴착병에게 나옵니다.
+
+> Brass owls over the camp: the city sees everything you do. Muskets at them.
+ko 야영지 위에 황동 올빼미: 도시가 당신의 모든 움직임을 봅니다. 머스킷으로 쏘세요.
+
+> Father, the Armoury. Prepared charges, the powder bagged ready, and the gunner's quadrant. My guns will fire faster and farther.
+ko 신부님, 병기고입니다. 종이 탄약포, 미리 자루에 담은 화약, 그리고 포수 사분의. 제 포가 더 빨리, 더 멀리 쏠 겁니다.
+
+> The lines are dug. Set the guns behind the earthworks: at nightfall the city comes out.
+ko 참호선을 다 팠습니다. 토루 뒤에 포를 배치하세요: 해 질 녘에 도시가 나옵니다.
+
+> A convoy comes up the valley road with the army's pay: gold every half minute. The camp's Barracks trains Musketeers, its Foundry guns.
+ko 수송대가 군대의 급료를 싣고 골짜기 길로 올라옵니다: 30초마다 금. 야영지 병영에서 머스킷병을, 주조소에서 포를 훈련합니다.
+
+> THE BAND: the camp has a drum, a fife and the pipes. Stand the three together just behind the line: they are a BAND, and every soldier in their rings fights better. Keep them out of the fighting: they carry no weapon.
+ko 군악대: 야영지에 북, 피리, 백파이프가 있습니다. 셋을 전열 바로 뒤에 함께 세우면 군악대가 되고, 그 고리 안의 모든 병사가 더 잘 싸웁니다. 무기가 없으니 전투에서 떨어뜨려 두세요.
+
+> These pipes played for Lord Fairleigh at the farm in Virginia. They will play under this wall.
+ko 이 백파이프는 버지니아 농장에서 페어리 경을 위해 울렸습니다. 이 성벽 아래에서도 울릴 겁니다.
+
+> The fifer is Ned Hollins, the youngest of the Hollins boys of Virginia. He was a child at the farm. He grew up with the army.
+ko 피리수는 버지니아 홀린스 집안의 막내, 네드 홀린스입니다. 농장에서는 아이였지요. 그는 군대와 함께 자랐습니다.
+
+> The fifer is an orphan of the burnt farm in Virginia. He grew up with the army and its fife.
+ko 피리수는 불탄 버지니아 농장의 고아입니다. 그는 군대와 그 피리와 함께 자랐습니다.
+
+> The machines are at the earthworks. Play a band SOLO now: on each musician's card, SOLO. The drum quickens, the fife loads faster, the pipes put weight behind the bayonet.
+ko 기계들이 토루에 닿았습니다. 지금 군악대 독주를 하세요: 각 악사의 카드에서 독주. 북은 걸음을 재촉하고, 피리는 장전을 빠르게 하고, 백파이프는 총검에 힘을 싣습니다.
+
+> Pipes up, lads! Give them the bayonet!
+ko 파이프를 울려라, 제군들! 총검을 먹여 줘라!
+
+> The heaviest sortie of the night. Every solo now.
+ko 오늘 밤 가장 무거운 출격입니다. 지금 모두 독주하세요.
+
+> At the head of the great sortie: a serpent of brass gears as long as a wagon. Round shot and shells break gears off its tail: every gear lost makes it shorter and weaker.
+ko 대출격의 선두에: 마차만큼 긴 황동 톱니바퀴 뱀. 구형탄과 유탄이 꼬리의 톱니바퀴를 떼어 냅니다: 톱니바퀴를 잃을 때마다 짧아지고 약해집니다.
+
+> Hollweg had found its drawing in his own tower, three years before, in a hand he did not know. Now the city had built it.
+ko 홀베크는 3년 전 자기 탑에서 모르는 필체로 된 그 설계도를 발견했소. 이제 도시가 그것을 만들어 낸 것이오.
+
+> The Heavy Works sends out a BRASS SERPENT at the head of the sortie. It is yours: GROW it with gears from the Heavy Works.
+ko 중공방이 출격 선두에 황동 뱀을 내보냅니다. 당신의 것입니다: 중공방의 톱니바퀴로 성장시키세요.
+
+> The guns have their prepared charges.
+ko 포에 종이 탄약포가 갖춰졌습니다.
+
+> Night. The city comes out of its gates. THE SORTIES: beat each one back at the batteries.
+ko 밤. 도시가 성문을 열고 나옵니다. 출격: 포대에서 하나씩 물리치세요.
+
+> We heard them before we saw them: the ticking under the wall, then the gates.
+ko 눈에 보이기 전에 소리가 먼저 들렸습니다: 성벽 아래의 째깍 소리, 그리고 성문.
+
+> Brass owls out of the dark, and machines with chains at the west gate.
+ko 어둠 속에서 황동 올빼미들이, 서문에서는 사슬을 든 기계들이.
+
+> Dawn. Clock Soldiers out of the north and the south gates.
+ko 새벽. 북문과 남문에서 태엽병이 나옵니다.
+
+> The last sortie, the heaviest, out of the west gate: a Pendulum among them.
+ko 마지막이자 가장 무거운 출격이 서문에서 나옵니다: 그 사이에 진자가 있습니다.
+
+> Behind them, a bolt-thrower on its cog wheels. Its screw goes through one man into the next.
+ko 그 뒤에 톱니바퀴 위의 노포. 그 나사는 한 사람을 꿰뚫고 다음 사람까지 갑니다.
+
+> I read the log again by the lantern. The west gate: its stop-work was taken out, as at Nuremberg. I marked it for the guns.
+ko 등불 아래 기록을 다시 읽었습니다. 서문: 뉘른베르크에서처럼 정지 장치가 제거되어 있었습니다. 포를 위해 표시해 두었습니다.
+
+> The postern by our old quarter is still ours, Father. It opens for you, and not for them.
+ko 우리 옛 구역의 뒷문은 아직 우리 것입니다, 신부님. 신부님께는 열리고, 놈들에게는 열리지 않습니다.
+
+> A gate is down. The way into the city is open.
+ko 성문 하나가 무너졌습니다. 도시로 가는 길이 열렸습니다.
+
+> I'm hit, Father. It is nothing. I'll walk back.
+ko 맞았습니다, 신부님. 별거 아닙니다. 걸어서 돌아가겠습니다.
+
+> Jakob has fallen.
+ko 야코프가 쓰러졌습니다.
+
+> Jakob had followed me from Fürth across an ocean. I buried him on the plateau, facing the city.
+ko 야코프는 퓌르트에서부터 바다를 건너 저를 따라왔습니다. 저는 그를 고원에, 도시를 바라보게 묻었습니다.
+
+> The sorties are beaten back. The city shuts its gates.
+ko 출격을 모두 물리쳤습니다. 도시가 성문을 닫습니다.
+
+> The machines outside the wall stop waiting. They come at the camp: beat them back and the night is over.
+ko 성벽 밖의 기계들이 더는 기다리지 않습니다. 야영지로 몰려옵니다: 물리치면 밤이 끝납니다.
+
+> Full day. The city calls its machines back behind the wall.
+ko 날이 밝았습니다. 도시가 기계들을 성벽 안으로 불러들입니다.
+
+> THE MINE: bring at least two pioneers to the old mine's mouth in the north of the camp. They go down the old galleries, under the wall, to the great spring's tower.
+ko 갱도: 공병 최소 둘을 야영지 북쪽의 옛 광산 입구로 데려가세요. 그들이 옛 갱도로 내려가 성벽 아래를 지나 거대 태엽의 탑까지 갑니다.
+
+> The old adits, Father. I hear the spring down there, louder than up here. The galleries go right under its tower.
+ko 옛 갱구입니다, 신부님. 저 아래에서 태엽 소리가 들립니다. 여기 위보다 더 크게요. 갱도가 바로 그 탑 밑으로 이어집니다.
+
+> I set the spring over the old shaft myself. The galleries run under it. Send your men down.
+ko 그 태엽을 옛 수갱 위에 앉힌 건 바로 나요. 갱도가 그 아래로 지나가오. 병사들을 내려보내시오.
+
+> Jakob's log had the mine's plan, copied at Fürth from the guild's own papers. The galleries ran under the spring.
+ko 야코프의 기록에는 퓌르트에서 길드 문서를 베껴 둔 광산 도면이 있었습니다. 갱도는 태엽 아래로 지나갔습니다.
+
+> Your pioneers have all fallen. Three more come up from the baggage at the camp.
+ko 공병이 모두 쓰러졌습니다. 진지의 보급대에서 세 명이 더 올라옵니다.
+
+> The city will not wait for you: its machines come out at the camp. Send the pioneers down the old mine.
+ko 도시는 기다려 주지 않습니다. 기계들이 진지로 나옵니다. 공병을 옛 광산으로 내려보내세요.
+
+> The pioneers are under the ground. Hold the mine's mouth until they reach the spring.
+ko 공병이 땅속에 들어갔습니다. 그들이 태엽에 닿을 때까지 광산 입구를 지키세요.
+
+> The city knows. Here they come. Hold the mouth!
+ko 도시가 알아챘다. 놈들이 온다. 입구를 지켜라!
+
+> The great spring's tower falls into the old shaft. Every machine in Concórdia runs down where it stands.
+ko 거대 태엽의 탑이 옛 갱도로 무너집니다. 콩코르지아의 모든 기계가 그 자리에서 태엽이 풀립니다.
+
+> The ticking stopped. For the first time in seven years the city was quiet.
+ko 째깍거림이 멎었소. 칠 년 만에 처음으로 도시가 조용했소.
+
+> We did not go in. Rome's letter said to stop the city, and the city had stopped.
+ko 우리는 들어가지 않았소. 로마의 서신은 도시를 멈추라 했고, 도시는 멈췄으니.
+
+> The pioneers come back up the gallery.
+ko 공병이 갱도를 따라 다시 올라옵니다.
+
+> Father, under us. Picks, and a spring. They are in the old galleries, coming to the camp.
+ko 신부님, 발밑입니다. 곡괭이 소리와 태엽 소리요. 놈들이 옛 갱도에서 진지 쪽으로 오고 있습니다.
+
+> In the night the sentries heard digging under the camp. The galleries were the city's now.
+ko 밤에 보초들이 진지 아래에서 땅 파는 소리를 들었소. 이제 갱도는 도시의 것이었소.
+
+> The city's machines are digging from the old galleries toward the siege park (pinged). They come up beside it with a mine: have men there when they come up.
+ko 도시의 기계들이 옛 갱도에서 공성 진지 쪽으로 파 들어오고 있습니다(표시됨). 놈들은 지뢰를 들고 그 옆으로 올라옵니다. 올라올 때 병력을 그곳에 두세요.
+
+> They come up beside the siege park!
+ko 놈들이 공성 진지 옆으로 올라온다!
+
+> Another wave out of the gates.
+ko 성문에서 또 한 공격대가 나옵니다.
+
+> Out of every gate at once, with the bolt-throwers.
+ko 모든 성문에서 한꺼번에, 노포를 끌고 나옵니다.
+
+> Dusk. The city's machines go back behind the wall. The siege holds the road, and nothing more.
+ko 해 질 녘. 도시의 기계들이 성벽 뒤로 물러갑니다. 포위군은 길을 지켰을 뿐, 그 이상은 없습니다.
+
+> We held the road and they held the wall, and for a year nobody moved.
+ko 우리는 길을, 저들은 성벽을 지켰고, 일 년 동안 아무도 움직이지 않았소.
+
+> The siege park's magazine goes up. The column goes back down off the plateau.
+ko 공성 진지의 화약고가 폭발합니다. 종대가 고원에서 내려갑니다.
+
+> A scratch. I have been hurt by worse things than a machine.
+ko 긁힌 것뿐이오. 기계보다 더한 것에도 다쳐 봤소.
+
+> You are the city: its works, its gates, its machines on the wall. The Crown digs its lines on the plateau. Break the siege: blow the siege park's magazine in the camp, or bring down the old priest, Father Ferrer.
+ko 당신은 도시입니다. 공방, 성문, 성벽 위의 기계들. 왕관이 고원에 참호를 팝니다. 포위를 깨세요. 진지 안 공성 진지의 화약고를 폭파하거나, 늙은 사제 페레르 신부를 쓰러뜨리세요.
+
+> The arsenal's Heavy Works makes Spring Ballistas and the BRASS SERPENT; its Escapement teaches the Netters the Long Chain. The plates under the streets keep everything wound.
+ko 병기창의 중공방은 스프링 노포와 황동 뱀을 만들고, 탈진기는 그물병에게 긴 사슬을 가르칩니다. 거리 밑의 판이 모든 것의 태엽을 감아 둡니다.
+
+> More machines come out of the works: they are yours.
+ko 공방에서 기계가 더 나옵니다. 당신의 것입니다.
+
+> Something moves in the old galleries under the wall, toward the great spring.
+ko 성벽 아래 옛 갱도에서 무언가가 거대 태엽 쪽으로 움직입니다.
+
+> The siege park's magazine goes up. The Crown's column goes back down off the plateau.
+ko 공성 진지의 화약고가 폭발합니다. 왕관의 종대가 고원에서 내려갑니다.
+
+> The old priest falls before the wall.
+ko 늙은 사제가 성벽 앞에서 쓰러집니다.
+
+> The great spring falls into the shaft. The city runs down.
+ko 거대 태엽이 갱도로 무너집니다. 도시의 태엽이 풀립니다.
+
+> Dusk. The siege still holds the road.
+ko 해 질 녘. 포위군은 여전히 길을 지키고 있습니다.
+
+> I wrote to Rome that the city was crippled, not taken. Its works still turned, slowly, without their great spring.
+ko 나는 로마에 도시가 불구가 되었을 뿐 함락되지는 않았다고 썼소. 공방은 거대 태엽 없이도 천천히 여전히 돌아갔소.
+
+> I wrote to Rome that the city stood whole behind its wall, and the Crown held only the road.
+ko 나는 로마에 도시가 성벽 뒤에 온전히 서 있고, 왕관은 길만 쥐고 있다고 썼소.
+
+> Jakob walked the lines with me every night after. He said the city ticked like a sick man's heart.
+ko 그 뒤로 야코프는 밤마다 나와 함께 참호를 걸었소. 도시가 병자의 심장처럼 째깍인다고 했지.
+
+> I have Jakob's log on my desk. I have written his name at the end of it.
+ko 내 책상에 야코프의 일지가 있소. 그 끝에 그의 이름을 적어 두었소.
+
+> Hollweg stood on his wall to the end. He never looked away from his city.
+ko 홀베크는 끝까지 성벽 위에 서 있었소. 자기 도시에서 한 번도 눈을 떼지 않았소.
+
+> Hollweg asked to see the lines at the end. He stood there a long time, and then asked me to hear his confession.
+ko 홀베크는 마지막에 참호를 보고 싶다고 했소. 오래 그곳에 서 있더니, 내게 고해를 들어 달라고 청했소.
+
+> Ferrer's report came to Rome in the spring. I read it twice.
+ko 페레르의 보고는 봄에 로마에 닿았네. 나는 그것을 두 번 읽었네.
+
+> The city of gears was crippled that year. When the next report came it was still turning, a little slower.
+ko 그해 톱니의 도시는 불구가 되었네. 다음 보고가 왔을 때도 그 도시는 조금 느려졌을 뿐 여전히 돌고 있었네.
+
+> The city of gears stood whole behind its wall. We had let it have a year, and its works had not stopped turning once.
+ko 톱니의 도시는 성벽 뒤에 온전히 서 있었네. 우리가 한 해를 내주었고, 그 공방은 단 한 번도 멈추지 않았네.
+
+> And all that year the swarm came down the rivers, while the army was in the south.
+ko 그리고 그 한 해 내내, 군대가 남쪽에 있는 동안 무리는 강을 따라 내려왔네.
+
+> The army went to both fires that year, the swarm first and then the city, and put out neither.
+ko 그해 군대는 두 불길 모두에 갔네. 먼저 무리, 그다음 도시. 그리고 어느 쪽도 끄지 못했네.
+
+> That is not how it went. The siege held. Hear it again from Ferrer.
+ko 그렇게 되지 않았네. 포위는 버텼네. 페레르에게 다시 들어 보게.
+
+> The siege lines before Concórdia, 2780.
+ko 콩코르지아 앞의 포위선, 2780년.
+
+> The sortie at dawn.
+ko 새벽의 출격.
+
+> On the walls of Concórdia.
+ko 콩코르지아의 성벽 위에서.
+
+> The southern highlands, 2780. You are the army's southern column before Concórdia: Father Ferrer, Jakob, General Ruggieri's siege train, Musketeers and Guardsmen, Cuirassiers and the pioneers who dig.
+ko 남부 고원, 2780년. 당신은 콩코르지아 앞에 선 군대의 남쪽 종대입니다. 페레르 신부, 야코프, 루지에리 장군의 공성 포병대, 머스킷병과 근위병, 흉갑기병, 그리고 땅을 파는 공병들.
+
+> Dig the siege lines before the three gates, beat back the city's sorties, and keep the siege park's magazine standing.
+ko 세 성문 앞에 포위선을 파고, 도시의 출격을 물리치고, 공성 진지의 화약고를 지키세요.
+
+> If the city was fought first, its wall is unfinished: the old mine runs under it. If it waited a year, hold the road against everything it has.
+ko 도시와 먼저 싸웠다면 성벽은 미완성이고, 그 아래로 옛 광산이 지나갑니다. 도시가 일 년을 기다렸다면, 도시가 가진 모든 것에 맞서 길을 지키세요.
+
+> The southern highlands, 2780. You are Concórdia: its wall, its arsenal in the old Nuremberg quarter, its machines and the great spring on the mine hill.
+ko 남부 고원, 2780년. 당신은 콩코르지아입니다. 성벽, 옛 뉘른베르크 구역의 병기창, 기계들, 그리고 광산 언덕의 거대 태엽.
+
+> Break the siege: blow the siege park's magazine in the Crown's camp, or bring down Father Ferrer, before the Crown's work is done.
+ko 포위를 깨세요. 왕관의 작업이 끝나기 전에 왕관 진지의 공성 진지 화약고를 폭파하거나, 페레르 신부를 쓰러뜨리세요.
+
+> The siege of Concórdia, 2780.
+ko 콩코르지아 포위전, 2780년.
+
+> The army holds the road, but the city stands whole behind its wall.
+ko 군대는 길을 지키지만, 도시는 성벽 뒤에 온전히 서 있습니다.
+
+> Jakob is not with Father Ferrer.
+ko 야코프가 페레르 신부와 함께 있지 않습니다.
+
+> The siege of Concórdia was broken.
+ko 콩코르지아 포위가 깨졌습니다.
+
+> NEW: PREPARED CHARGES. Research it at the camp's Armoury (it needs the Foundry): the powder comes in ready-made bags, and every Field Cannon and Mortar reloads a fifth faster. Against plates that must be hit again and again, it is the guns' science.
+ko 신규: 종이 탄약포. 진지의 병기고에서 연구합니다(주조소 필요). 화약이 미리 만든 포대에 담겨 오고, 모든 야포와 박격포가 5분의 1 더 빨리 재장전합니다. 몇 번이고 두들겨야 하는 판에 맞서는 포병의 기술입니다.
+
+> NEW: THE GUNNER'S QUADRANT. Research it at the Armoury after Prepared Charges: the guns are laid by the quadrant, and every Field Cannon and Mortar reaches a tile farther, from behind the earthworks to the gates.
+ko 신규: 포수 사분의. 종이 탄약포 다음에 병기고에서 연구합니다. 사분의로 포를 조준하여, 모든 야포와 박격포의 사거리가 1칸 늘어나 흙보루 뒤에서 성문까지 닿습니다.
+
+> NEW: THE FIFER. Soldiers in his ring load a little faster; his FIFE SOLO makes them load much faster for a few seconds. The camp's Armoury trains more.
+ko 신규: 피리수. 그의 범위 안 병사들은 조금 더 빨리 장전합니다. 피리 독주는 몇 초 동안 훨씬 더 빨리 장전하게 합니다. 진지의 병기고에서 더 훈련할 수 있습니다.
+
+> NEW: THE PIPER. Soldiers in his ring hit harder with the bayonet and the sword; his PIPES SOLO more for a few seconds. With a Drummer and a Fifer standing together they are a BAND: every ring stronger, every solo stronger. Play a SOLO when a sortie hits the earthworks.
+ko 신규: 백파이프수. 그의 범위 안 병사들은 총검과 검으로 더 세게 칩니다. 백파이프 독주는 몇 초 동안 더 세게 칩니다. 고수, 피리수와 함께 서면 군악대가 되어 모든 범위와 독주가 강해집니다. 출격이 흙보루를 덮칠 때 독주를 연주하세요.
+
+> NEW: THE SPRING BALLISTA. Made at the arsenal's Heavy Works: a bolt thrower on cog wheels whose screw goes through its target into the men behind. Hard on guns and earthworks; it cannot shoot what is close or in the air.
+ko 신규: 스프링 노포. 병기창의 중공방에서 만듭니다. 톱니바퀴 위의 노포로, 나사 화살이 목표를 꿰뚫고 뒤의 병사까지 맞힙니다. 포와 흙보루에 강하지만, 가까운 적이나 공중은 쏠 수 없습니다.
+
+> NEW: LONG CHAIN. Research it at the arsenal's Escapement: every Netter throws its net much farther, from behind the Clock Soldiers onto the gunners.
+ko 신규: 긴 사슬. 병기창의 탈진기에서 연구합니다. 모든 그물병이 그물을 훨씬 멀리 던져, 태엽병 뒤에서 포수들에게 닿습니다.
+
+> NEW: THE BRASS SERPENT. Made at the arsenal's Heavy Works: a serpent of linked gears with a biting head. Few gears make it fast and light; the Heavy Works builds more gears, and GROW sends one out to it: longer, tougher and slower. Damage breaks gears off its tail. LINK two Serpents and they are a HYDRA.
+ko 신규: 황동 뱀. 병기창의 중공방에서 만듭니다. 무는 머리가 달린, 톱니바퀴를 이은 뱀입니다. 톱니바퀴가 적으면 빠르고 가볍습니다. 중공방이 톱니바퀴를 더 만들고, 성장으로 하나씩 보내면 더 길고, 튼튼하고, 느려집니다. 피해를 입으면 꼬리의 톱니바퀴가 떨어져 나갑니다. 뱀 둘을 연결하면 히드라가 됩니다.
+
+> Ned Hollins
+ko 네드 홀린스
+
+> The fifer
+ko 피리수
+
+> Sergeant Angus Ross, Lord Fairleigh's old piper, from Virginia to the highlands of Brazil.
+ko 앵거스 로스 중사, 페어리 경의 오랜 백파이프수. 버지니아에서 브라질 고원까지.
+
+> Ned Hollins, the youngest of the Hollins boys of Virginia, the army's fifer now.
+ko 네드 홀린스, 버지니아 홀린스 집안의 막내아들. 이제 군대의 피리수.
+
+> An orphan of the burnt farm in Virginia, who grew up with the army and its fife.
+ko 버지니아의 불탄 농장에서 남은 고아. 군대와 그 피리 소리 속에서 자랐습니다.
+
+> Father Ferrer, old now, sent by Rome to the siege of Concórdia as its witness.
+ko 이제 늙은 페레르 신부. 로마가 증인으로 콩코르지아 포위전에 보냈습니다.
+
+> Jakob, Hollweg's old journeyman: he hears the city's ticking.
+ko 야코프, 홀베크의 옛 직공. 그는 도시의 째깍거림을 듣습니다.
+
+> A pioneer of the siege train: he digs the earthworks and the mines.
+ko 공성 포병대의 공병. 흙보루와 갱도를 팝니다.
+
+> Meister Hollweg, with the Crown's column: a prisoner who asked to come.
+ko 왕관의 종대와 함께한 홀베크 장인. 스스로 따라오기를 청한 포로.
+
+> Meister Hollweg on the wall of his city, by the great spring.
+ko 거대 태엽 곁, 자기 도시의 성벽 위에 선 홀베크 장인.
+
+> Ferrer blew the great spring from under its own hill. The city limps now. It does not stop.
+ko 페레르가 거대 태엽을 그 언덕 밑에서 폭파했다. 도시는 이제 절뚝인다. 멈추지는 않는다.
+
+> Ferrer held the road a whole year before that wall. The city stood whole behind it, and grew.
+ko 페레르는 그 성벽 앞에서 꼬박 일 년 길을 지켰다. 도시는 그 뒤에 온전히 서서 자라났다.
+
+> Concórdia, the siege. The great spring's tower blown from the old mine. The city crippled, not taken.
+ko 콩코르지아 포위전. 옛 광산에서 거대 태엽의 탑을 폭파. 도시는 불구가 되었으나 함락되지 않음.
+
+> Concórdia, the siege. The great sortie held. The road is ours, the city still its own.
+ko 콩코르지아 포위전. 대출격을 막아 냄. 길은 우리 것, 도시는 여전히 저들의 것.
+
+> They brought the Crown's guns up the plateau. I stood on the wall by the spring and listened. The city did not tick any faster. It was not afraid.
+ko 그들은 왕관의 포를 고원 위로 끌어올렸소. 나는 태엽 곁의 성벽에 서서 귀를 기울였소. 도시는 조금도 더 빨리 째깍이지 않았소. 두려워하지 않았던 거요.
+
+> I went up with Father Ferrer to the siege of my own city. I showed them the old shaft. Then I asked him to hear my confession.
+ko 나는 페레르 신부와 함께 내 도시를 포위하러 올라갔소. 그들에게 옛 갱도를 보여 주었소. 그러고는 신부께 고해를 들어 달라고 청했소.
+
+> The city broke the siege's batteries: not how it went.
+ko 도시가 포위군의 포대를 깨뜨렸다: 실제로는 그렇지 않았다.

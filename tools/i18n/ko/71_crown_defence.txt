@@ -1,0 +1,16 @@
+# Korean for tools/i18n/71_crown_defence.txt (see docs/more_languages.md)
+
+> %s sees a push coming (%s soldiers worth %s, %s tiles out, against %s of its army at home) and gets ready: soldiers first, the balloons stay home.
+ko %s: 공격이 다가오는 것을 봅니다(병사 %s명, 가치 %s, %s칸 밖, 본진 군대 %s 대비). 대비합니다: 병사 우선, 기구는 본진에 남습니다.
+
+> %s: the push it saw coming is gone or held; back to its plan.
+ko %s: 다가오던 공격이 사라졌거나 막아냈습니다. 계획으로 돌아갑니다.
+
+> %s calls its wave home: the push coming (%s) is more than its army at home (%s) can beat, and the wave (%s) meets it at home.
+ko %s(이)가 공격대를 불러들입니다: 다가오는 공격(%s)은 본진 군대(%s)로 이길 수 없어, 공격대(%s)가 본진에서 맞섭니다.
+
+> %s gathers its army at its hall, out of reach: the force at its buildings (%s) is more than its army (%s) can beat one by one.
+ko %s(이)가 사정거리 밖 본진 건물에 군대를 모읍니다: 건물을 노리는 적(%s)은 군대(%s)가 하나씩 상대해서는 이길 수 없습니다.
+
+> %s's gathered army fights as one at its hall (%s).
+ko %s의 모인 군대가 본진 건물에서 하나로 싸웁니다(%s).

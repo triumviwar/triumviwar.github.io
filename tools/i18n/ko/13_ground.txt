@@ -1,0 +1,22 @@
+# Korean for tools/i18n/13_ground.txt (see docs/more_languages.md)
+
+> ATTACK GROUND
+ko 지면 공격
+
+> Attack ground
+ko 지면 공격
+
+> Then click a spot on the ground (in the fog too), or hold and drag a line to share it out among them: they keep attacking it until you give another order. Bodies have health and rot, faster the longer they lie; hitting them speeds that up, and a body brought to 0 is torn up: the Brood can't harvest it, a Missionary can't raise it (yours too). Guns, mortars and Spore Mothers blast them; shooters shoot along the line; melee units and workers walk up and strike them (workers slowly).
+ko 그런 다음 지면의 한 지점을 클릭하거나(전장의 안개 속도 가능), 누른 채 선을 그어 나누어 맡기세요. 다른 명령을 내릴 때까지 계속 그곳을 공격합니다. 시체에는 체력이 있고 오래 놓여 있을수록 빨리 썩습니다. 공격하면 더 빨라지며, 0이 된 시체는 갈가리 찢겨 브루드가 거둘 수 없고 선교사도 되살릴 수 없습니다(아군 시체도). 대포, 박격포, 포자 어미는 폭격하고, 사격 유닛은 선을 따라 쏘며, 근접 유닛과 일꾼은 다가가 내리칩니다(일꾼은 느리게).
+
+> Tap the spot to attack, or drag a line to share out: they keep at it until another order
+ko 공격할 지점을 누르거나 선을 그어 나누세요: 다른 명령까지 계속 공격합니다
+
+> Click the spot to attack, or drag a line to share out: they keep at it until another order
+ko 공격할 지점을 클릭하거나 선을 그어 나누세요: 다른 명령까지 계속 공격합니다
+
+> None of them can attack the ground.
+ko 지면을 공격할 수 있는 유닛이 없습니다.
+
+> +%s spoils
+ko 사체 +%s

@@ -1,0 +1,556 @@
+# Korean for tools/i18n/01_menus.txt (see docs/more_languages.md)
+
+> Where are you playing?
+ko 어디에서 플레이하시나요?
+
+> COMPUTER
+ko 컴퓨터
+
+> MOBILE
+ko 모바일
+
+> Mouse and keyboard.\nClick, drag to select, right-click\nto command, letter hotkeys.
+ko 마우스와 키보드.\n클릭, 드래그로 선택, 우클릭으로\n명령, 문자 단축키.
+
+> Touch.\nTap, drag, pinch to zoom.\nPlayed with the phone sideways.
+ko 터치.\n탭, 드래그, 핀치로 확대.\n휴대폰을 가로로 들고 플레이합니다.
+
+> You can change this later in Settings.
+ko 나중에 설정에서 바꿀 수 있습니다.
+
+> THE GAME CLOSED UNEXPECTEDLY
+ko 게임이 예기치 않게 종료되었습니다
+
+> Last time the game didn't close normally (a crash, or the phone shut it). COPY the report and paste it to the developer.
+ko 지난번에 게임이 정상적으로 종료되지 않았습니다(충돌 또는 휴대폰이 강제 종료). 보고서를 복사해 개발자에게 붙여 넣어 주세요.
+
+> Your match was autosaved: CONTINUE is on the menu.
+ko 경기가 자동 저장되었습니다: 메뉴에서 이어하기를 누르세요.
+
+> COPY REPORT
+ko 보고서 복사
+
+> COPIED!
+ko 복사됨!
+
+> COPY
+ko 복사
+
+> MENU
+ko 메뉴
+
+> CONTINUE  (%s, %d:%02d)
+ko 이어하기  (%s, %d:%02d)
+
+> Crown
+ko 왕관
+
+> Brood
+ko 브루드
+
+> Clockwork
+ko 태엽
+
+> Random
+ko 무작위
+
+> Fits map
+ko 맵에 맞춤
+
+>  vs 
+ko  대 
+
+> EDITOR
+ko 에디터
+
+> HOW TO PLAY
+ko 게임 방법
+
+> SKIRMISH
+ko 스커미시
+
+> SETTINGS
+ko 설정
+
+> MATCH LOGS
+ko 경기 기록
+
+> playing on computer
+ko 컴퓨터로 플레이 중
+
+> playing on mobile
+ko 모바일로 플레이 중
+
+> COPY puts a match's log on the clipboard, ready to paste.
+ko 복사를 누르면 경기 기록이 클립보드에 담겨 바로 붙여 넣을 수 있습니다.
+
+> No logs yet: play a match.
+ko 아직 기록이 없습니다: 경기를 해 보세요.
+
+> Unfinished or closed match
+ko 끝나지 않았거나 닫힌 경기
+
+> BACK
+ko 뒤로
+
+> SANDBOX
+ko 샌드박스
+
+> Set up any match, then spawn any unit or building for any player, hand out resources, lift the fog, take control of any side, switch AIs off and speed up time.
+ko 원하는 경기를 설정한 뒤, 어느 플레이어에게든 유닛이나 건물을 소환하고, 자원을 나눠 주고, 전장의 안개를 걷고, 어느 진영이든 조종하고, 컴퓨터를 끄고, 시간을 빠르게 할 수 있습니다.
+
+> MAP EDITOR
+ko 맵 에디터
+
+> Maps of any size, 1v1 to 4v4: paint high ground, ramps, water or lava, fords, trees and rocks in any biome, place decorations and start and hall spots with their teams, mirror it all for fairness, CHECK it, then save and play it in Skirmish.
+ko 1v1부터 4v4까지 어떤 크기의 맵이든: 어떤 환경에서든 고지대, 경사로, 물이나 용암, 여울, 나무와 바위를 칠하고, 장식물과 시작 지점, 본진 건물 자리를 팀과 함께 배치하고, 공정하도록 모두 대칭으로 맞추고, 검사한 뒤 저장해 스커미시에서 플레이하세요.
+
+> LANGUAGE
+ko 언어
+
+> MUSIC
+ko 음악
+
+> MUSIC LEVEL
+ko 음악 음량
+
+> SOUND
+ko 효과음
+
+> SOUND LEVEL
+ko 효과음 음량
+
+> AMBIENCE
+ko 환경음
+
+> AMBIENCE LEVEL
+ko 환경음 음량
+
+> MINIMAP SOLIDITY
+ko 미니맵 불투명도
+
+> MUSIC PLAYER
+ko 음악 플레이어
+
+> PATCH NOTES
+ko 패치 노트
+
+> ANIMATION VIEWER
+ko 애니메이션 뷰어
+
+> INTERFACE LAYOUT & HOTKEYS
+ko 인터페이스 배치와 단축키
+
+> PLAYING ON: %s
+ko 플레이 환경: %s
+
+> IN-GAME INTERFACE SIZE
+ko 게임 내 인터페이스 크기
+
+> AUTO (%d%%)
+ko 자동 (%d%%)
+
+> FULL SCREEN
+ko 전체 화면
+
+> ON
+ko 켬
+
+> OFF
+ko 끔
+
+> COMMAND KEYS
+ko 명령 키
+
+> GRID (QWER/ASDF/ZXCV)
+ko 격자 (QWER/ASDF/ZXCV)
+
+> BY NAME
+ko 이름순
+
+> TOOLTIPS
+ko 툴팁
+
+> BUILD GRID
+ko 건설 격자
+
+> ONE-FINGER DRAG
+ko 한 손가락 드래그
+
+> BOX-SELECTS
+ko 박스 선택
+
+> MOVES THE VIEW
+ko 화면 이동
+
+> VERSION %s%s
+ko 버전 %s%s
+
+>   (THIS VERSION)
+ko   (현재 버전)
+
+> IN A MATCH PLAY
+ko 경기 중 재생
+
+> YOUR FACTION + A LITTLE OF THE ENEMY
+ko 내 진영 + 적 진영 약간
+
+> YOUR FACTION ONLY
+ko 내 진영만
+
+> EVERYTHING, SHUFFLED
+ko 전체, 무작위 순서
+
+> ONLY THE TICKED PIECES
+ko 체크한 곡만
+
+> Now playing: 
+ko 재생 중: 
+
+> Tap a piece to listen.
+ko 곡을 탭하면 들을 수 있습니다.
+
+> THE CROWN
+ko 왕관
+
+> THE BROOD
+ko 브루드
+
+> THE CLOCKWORK
+ko 태엽
+
+> OVERTURES
+ko 서곡
+
+> PLAY
+ko 재생
+
+> PAUSE
+ko 일시 정지
+
+> Battle
+ko 전투
+
+> Main menu
+ko 메인 메뉴
+
+> Calm
+ko 평온
+
+> BASICS
+ko 기본
+
+> CROWN
+ko 왕관
+
+> BROOD
+ko 브루드
+
+> CLOCKWORK
+ko 태엽
+
+> CONTROLS
+ko 조작
+
+> PLAYER
+ko 플레이어
+
+> FACTION
+ko 진영
+
+> COLOUR
+ko 색상
+
+> PLAN
+ko 전략
+
+> TEAM
+ko 팀
+
+> TEAM %d
+ko 팀 %d
+
+> +  ADD PLAYER
+ko +  플레이어 추가
+
+> Same TEAM number = allies.  BRUTAL AI cheats (+50% income) and never lets up.
+ko 같은 팀 번호 = 동맹.  잔혹 컴퓨터는 치트를 쓰며(수입 +50%) 결코 봐주지 않습니다.
+
+> No YOU in the match: the computer plays every side and you watch.
+ko 경기에 '나'가 없습니다: 컴퓨터가 모든 진영을 플레이하고 당신은 관전합니다.
+
+> MAP
+ko 맵
+
+> - YOUR OWN MAPS -
+ko - 내 맵 -
+
+> START
+ko 시작
+
+> WATCH
+ko 관전
+
+> YOU
+ko 나
+
+> EASY AI
+ko 쉬움 컴퓨터
+
+> NORMAL AI
+ko 보통 컴퓨터
+
+> HARD AI
+ko 어려움 컴퓨터
+
+> BRUTAL AI
+ko 잔혹 컴퓨터
+
+> RANDOM
+ko 무작위
+
+> RANDOM PLAN
+ko 무작위 전략
+
+> How this computer player plays. Air rush and Extreme rush are Brood only (others play Balanced).
+ko 이 컴퓨터 플레이어의 플레이 방식입니다. 공중 러시와 극단 러시는 브루드 전용입니다(다른 진영은 균형으로 플레이합니다).
+
+> Balanced
+ko 균형
+
+> Rush
+ko 러시
+
+> Economy
+ko 경제
+
+> Timing attack
+ko 타이밍 공격
+
+> Air rush
+ko 공중 러시
+
+> Extreme rush
+ko 극단 러시
+
+> Blue
+ko 파랑
+
+> Red
+ko 빨강
+
+> Green
+ko 초록
+
+> Yellow
+ko 노랑
+
+> Purple
+ko 보라
+
+> Orange
+ko 주황
+
+> Teal
+ko 청록
+
+> Pink
+ko 분홍
+
+> One of %d maps that hold %d players, picked when the match starts.
+ko %d개 맵 중 하나(%d인용)로, 경기가 시작될 때 정해집니다.
+
+> The only map that holds %d players: %s.
+ko %d인용 맵은 이것 하나뿐입니다: %s.
+
+> Your map: %s, %dx%d, %d start spots.  %s.  %s
+ko 내 맵: %s, %dx%d, 시작 지점 %d곳.  %s.  %s
+
+> Passed the editor's CHECK.
+ko 에디터의 검사를 통과했습니다.
+
+> Not checked, or CHECK found problems.
+ko 검사하지 않았거나 검사에서 문제가 발견되었습니다.
+
+> %s, %dx%d, up to %d players. %s  %s.
+ko %s, %dx%d, 최대 %d명. %s  %s.
+
+> Open ground around a central hill.
+ko 중앙 언덕을 둘러싼 개활지.
+
+> Main bases on high ground, one ramp down.
+ko 고지대의 본진, 내려가는 경사로 하나.
+
+> Rivers you can only cross at the fords.
+ko 여울로만 건널 수 있는 강.
+
+>   84x60, up to 4 players.  
+ko   84x60, 최대 4명.  
+
+> Grass
+ko 초원
+
+> Autumn
+ko 가을
+
+> Desert
+ko 사막
+
+> Snow
+ko 눈
+
+> Volcanic
+ko 화산
+
+> Marsh
+ko 습지
+
+> Heath
+ko 황야
+
+> Jungle
+ko 정글
+
+> Canyon
+ko 협곡
+
+> Tundra
+ko 툰드라
+
+> Ashland
+ko 잿빛 땅
+
+> Pinewood
+ko 소나무 숲
+
+> Steppe
+ko 스텝
+
+> Coast
+ko 해안
+
+> Oldkingdom
+ko 옛 왕국
+
+> Bog
+ko 수렁
+
+> Glowwood
+ko 빛나는 숲
+
+> Fall
+ko 늦가을
+
+> Badlands
+ko 황무지
+
+> Várzea
+ko 바르제아
+
+> Highlands
+ko 고원
+
+> Sertão
+ko 세르탕
+
+> This map has %d start spots.
+ko 이 맵의 시작 지점은 %d곳입니다.
+
+> No map in this pool holds %d players.
+ko 이 맵 풀에는 %d인용 맵이 없습니다.
+
+> %s holds %d players.
+ko %s: 최대 %d명.
+
+> Everyone is on one team.
+ko 모두가 한 팀입니다.
+
+> Random 1v1 maps
+ko 무작위 1v1 맵
+
+> Random 2v2 maps
+ko 무작위 2v2 맵
+
+> Random 1v1+2v2 maps
+ko 무작위 1v1+2v2 맵
+
+> Random 3v3 maps
+ko 무작위 3v3 맵
+
+> Random 1v1+2v2+3v3 maps
+ko 무작위 1v1+2v2+3v3 맵
+
+> Random 4v4 maps
+ko 무작위 4v4 맵
+
+> Random all maps
+ko 무작위 전체 맵
+
+> %s (your map, %s, %dx%d)
+ko %s (내 맵, %s, %dx%d)
+
+> Turn your phone sideways
+ko 휴대폰을 가로로 돌려 주세요
+
+> This game plays in landscape.
+ko 이 게임은 가로 화면으로 플레이합니다.
+
+> Press F11 to go full screen, and F11 again to leave it
+ko F11을 누르면 전체 화면, 다시 F11을 누르면 해제됩니다
+
+> BATTLE REPORT
+ko 전투 보고서
+
+> SAME DELAY FOR BOTH PLAYERS: ON
+ko 양쪽 플레이어 동일 지연: 켬
+
+> SAME DELAY FOR BOTH PLAYERS: OFF
+ko 양쪽 플레이어 동일 지연: 끔
+
+> On: the host's own orders wait as long as the friend's take to arrive over the internet, so neither side reacts faster.
+ko 켬: 호스트의 명령도 친구의 명령이 인터넷으로 도착하는 시간만큼 기다리므로, 어느 쪽도 더 빨리 반응하지 않습니다.
+
+> Ping to your friend: %d ms
+ko 친구와의 핑: %d ms
+
+> Ping to the host: %d ms
+ko 호스트와의 핑: %d ms
+
+> No answer from the host yet. Check the room code, and that the host's room is still open. Still trying...
+ko 아직 호스트의 응답이 없습니다. 방 코드와 호스트의 방이 아직 열려 있는지 확인하세요. 계속 시도 중...
+
+> PLAY ONLY THE TICKED PIECES:
+ko 체크한 곡만 재생:
+
+> Every ElevenLabs piece and the best of the rest
+ko ElevenLabs 곡 전부와 나머지 중 좋은 곡
+
+> Every piece
+ko 모든 곡
+
+> Untick everything, then tick the pieces you want
+ko 모두 체크 해제한 뒤 원하는 곡을 체크하세요
+
+> RECOMMENDED
+ko 추천
+
+> MAIN MENU PICTURE
+ko 메인 메뉴 그림
+
+> %d of %d campaign pictures seen
+ko 캠페인 그림 %d / %d장 확인
+
+> Pick the picture behind the main menu. Pictures from the campaign open as you see them in its missions.
+ko 메인 메뉴 배경 그림을 고르세요. 캠페인 그림은 임무에서 보게 되면 열립니다.
+
+> PLAY THE CAMPAIGN
+ko 캠페인 플레이
+
+> A NEW ONE EACH TIME THE GAME STARTS
+ko 게임을 시작할 때마다 새 그림
+
+> Play the campaign to see this picture.
+ko 캠페인을 플레이하면 이 그림을 볼 수 있습니다.
+
+> DEFAULT
+ko 기본값

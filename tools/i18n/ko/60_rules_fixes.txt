@@ -1,0 +1,7 @@
+# Korean for tools/i18n/60_rules_fixes.txt (see docs/more_languages.md)
+
+> A hit on a building: %s damage (%.1f a second).
+ko 건물 타격: 피해 %s (초당 %.1f).
+
+> Nothing left to fight with: train a worker or a soldier within a minute, or the battle is lost.
+ko 싸울 수단이 없습니다. 1분 안에 일꾼이나 병사를 훈련하지 않으면 패배합니다.

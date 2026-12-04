@@ -1,0 +1,25 @@
+# Korean for tools/i18n/72_rootmaw_spots.txt (see docs/more_languages.md)
+
+> ROOTMAWS %d/%d
+ko 뿌리아귀 %d/%d
+
+> Full: the Brood Mother's swamp holds %d Rootmaws (%d/%d). Root a Mound Turtle for more.
+ko 가득 참: 둥지어미의 늪에는 뿌리아귀 %d기가 들어갑니다(%d/%d). 더 두려면 둔덕거북을 뿌리내리세요.
+
+> Full: a Mound Turtle's swamp holds %d Rootmaws (%d/%d). Root another turtle for more.
+ko 가득 참: 둔덕거북의 늪에는 뿌리아귀 %d기가 들어갑니다(%d/%d). 더 두려면 다른 거북을 뿌리내리세요.
+
+> ROOTMAW SPOT
+ko 뿌리아귀 자리
+
+> SHOW ROOTMAW SPOTS
+ko 뿌리아귀 자리 표시
+
+> Rootmaws on this swamp
+ko 이 늪의 뿌리아귀
+
+> The Brood Mother's swamp holds %d Rootmaws, each rooted Mound Turtle's %d (their circles may not overlap). Gold marks on your swamp show where the missing ones fit best (Settings: SHOW ROOTMAW SPOTS).
+ko 둥지어미의 늪에는 뿌리아귀 %d기, 뿌리내린 둔덕거북의 늪에는 각각 %d기가 들어갑니다(원은 서로 겹칠 수 없습니다). 늪 위의 금색 표시는 빈자리를 가장 잘 채울 곳을 보여 줍니다(설정: 뿌리아귀 자리 표시).
+
+> Rootmaws rooted on this swamp, of the most it holds.
+ko 이 늪에 뿌리내린 뿌리아귀 / 최대 수.

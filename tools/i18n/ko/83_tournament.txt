@@ -1,0 +1,646 @@
+# Korean for tools/i18n/83_tournament.txt (see docs/more_languages.md)
+
+> TOURNAMENTS
+ko 토너먼트
+
+> Run a whole tournament inside the game: brackets, best-of series, map vetoes, faction rules, check-in, results reported by the games themselves, replays and spectators. Online, offline or between computer players.
+ko 게임 안에서 토너먼트 전체를 운영합니다: 대진표, 다판제 시리즈, 맵 거부, 진영 규칙, 체크인, 게임이 직접 보고하는 결과, 리플레이와 관전자. 온라인, 오프라인, 또는 컴퓨터 플레이어끼리 진행할 수 있습니다.
+
+> MAKE A TOURNAMENT
+ko 토너먼트 만들기
+
+> JOIN ONE
+ko 참가하기
+
+> TOURNAMENT CODE
+ko 토너먼트 코드
+
+> YOUR NAME
+ko 이름
+
+> Type the code the organiser gave you.
+ko 주최자에게 받은 코드를 입력하세요.
+
+> Type your name.
+ko 이름을 입력하세요.
+
+> Set the relay address on the ONLINE page first.
+ko 먼저 온라인 페이지에서 중계 주소를 설정하세요.
+
+> PASTE A TOURNAMENT FILE CODE (TOUR1:...)
+ko 토너먼트 파일 코드 붙여넣기 (TOUR1:...)
+
+> OPEN IT
+ko 열기
+
+> That is not a tournament code.
+ko 토너먼트 코드가 아닙니다.
+
+> YOUR TOURNAMENTS
+ko 내 토너먼트
+
+> Delete this tournament?
+ko 이 토너먼트를 삭제할까요?
+
+> TOURNAMENTS YOU JOINED
+ko 참가한 토너먼트
+
+> sign-up open
+ko 등록 중
+
+> under way
+ko 진행 중
+
+> over
+ko 종료
+
+> players
+ko 참가자
+
+> champion: %s
+ko 우승자: %s
+
+> My tournament
+ko 내 토너먼트
+
+> NAME
+ko 이름
+
+> KIND
+ko 종류
+
+> FORMAT
+ko 형식
+
+> SERIES
+ko 시리즈
+
+> Best of 1
+ko 단판
+
+> Best of 3
+ko 3판 2선승
+
+> Best of 5
+ko 5판 3선승
+
+> Best of 7
+ko 7판 4선승
+
+> THE FINAL
+ko 결승
+
+> MAPS
+ko 맵
+
+> NEXT MAP
+ko 다음 맵
+
+> The loser of a game picks the next map
+ko 패자가 다음 맵을 고름
+
+> SEEDING
+ko 시드 배정
+
+> By hand (the players' list order)
+ko 수동 (참가자 목록 순서)
+
+> CHECK-IN
+ko 체크인
+
+> Yes: only those who check in play
+ko 예: 체크인한 사람만 참가
+
+> TIME LIMIT
+ko 시간 제한
+
+> 15 minutes
+ko 15분
+
+> 20 minutes
+ko 20분
+
+> 30 minutes
+ko 30분
+
+> 2 groups
+ko 2개 조
+
+> 4 groups
+ko 4개 조
+
+> 8 groups
+ko 8개 조
+
+> OUT OF EACH GROUP
+ko 조별 진출
+
+> Top 1
+ko 1위
+
+> Top 2
+ko 상위 2명
+
+> Top 4
+ko 상위 4명
+
+> The time limit: at the bell, the side clearly ahead (its income earned plus twice its army, at least 10% more than the other's) wins the game; with no clear leader the game is played again (at most twice, then the higher score wins). Groups apply only to 'Groups, then playoffs'.
+ko 시간 제한: 종이 울릴 때 확실히 앞선 쪽(벌어들인 수입에 군대의 두 배를 더한 값이 상대보다 10% 이상 많은 쪽)이 승리합니다. 확실한 선두가 없으면 게임을 다시 치르며(최대 두 번, 그 뒤에는 점수가 높은 쪽이 승리합니다). 조 설정은 '조별 리그 후 플레이오프'에만 적용됩니다.
+
+> MAP POOL
+ko 맵 풀
+
+> MAKE IT
+ko 만들기
+
+> Tournament
+ko 토너먼트
+
+> Calling the desk...
+ko 운영 데스크 호출 중...
+
+> Opening the desk...
+ko 운영 데스크 여는 중...
+
+> The desk is open: players join with the code %s.
+ko 운영 데스크가 열렸습니다: 참가자는 코드 %s(으)로 참가합니다.
+
+> The desk closed (%s). It opens again in a few seconds.
+ko 운영 데스크가 닫혔습니다(%s). 몇 초 뒤 다시 열립니다.
+
+> The desk is busy, waiting a moment...
+ko 운영 데스크가 바쁩니다. 잠시 기다리는 중...
+
+> The desk is busy. Try again in a moment.
+ko 운영 데스크가 바쁩니다. 잠시 후 다시 시도하세요.
+
+> The desk did not answer. Is the organiser's game open?
+ko 운영 데스크가 응답하지 않습니다. 주최자의 게임이 열려 있습니까?
+
+> The tournament has already started.
+ko 토너먼트가 이미 시작되었습니다.
+
+> The tournament is full.
+ko 토너먼트 인원이 가득 찼습니다.
+
+> That name is taken in this tournament.
+ko 이 토너먼트에서 이미 사용 중인 이름입니다.
+
+> You are not in this tournament.
+ko 이 토너먼트의 참가자가 아닙니다.
+
+> No such match.
+ko 해당 경기가 없습니다.
+
+> That is not your match.
+ko 당신의 경기가 아닙니다.
+
+> Not your ban now, or not a map in the pool.
+ko 지금은 당신이 거부할 차례가 아니거나 맵 풀에 없는 맵입니다.
+
+> Not your pick now.
+ko 지금은 당신이 고를 차례가 아닙니다.
+
+> That faction can't be played now.
+ko 지금은 그 진영을 플레이할 수 없습니다.
+
+> At least 2 players are needed.
+ko 최소 2명의 참가자가 필요합니다.
+
+> At least 2 players are needed (checked in).
+ko 체크인한 참가자가 최소 2명 필요합니다.
+
+> Each group needs at least 2 players.
+ko 각 조에는 최소 2명의 참가자가 필요합니다.
+
+> The map pool is empty.
+ko 맵 풀이 비어 있습니다.
+
+> Best of %d
+ko %d판제
+
+> CODE %s
+ko 코드 %s
+
+> COPY CODE
+ko 코드 복사
+
+> YOUR MATCH: against %s  ›
+ko 내 경기: 상대 %s  ›
+
+> BRACKET
+ko 대진표
+
+> STANDINGS
+ko 순위
+
+> SCHEDULE
+ko 일정
+
+> PLAYERS
+ko 참가자
+
+> RULES
+ko 규칙
+
+> THE CHAMPION
+ko 우승자
+
+> The bracket is drawn when the organiser starts the tournament. Until then players join on the PLAYERS tab.
+ko 대진표는 주최자가 토너먼트를 시작할 때 짜입니다. 그때까지 참가자는 참가자 탭에서 참가합니다.
+
+> FIT
+ko 맞춤
+
+> PLAY EVERY GAME QUICKLY
+ko 모든 게임 빠르게 진행
+
+> WATCH THE NEXT GAME
+ko 다음 게임 관전
+
+> Nothing played yet.
+ko 아직 치른 경기가 없습니다.
+
+> GROUP
+ko 조
+
+> THE FACTIONS' GAMES
+ko 진영별 전적
+
+> won
+ko 승
+
+> lost
+ko 패
+
+> WON
+ko 승
+
+> LOST
+ko 패
+
+> GAMES
+ko 게임
+
+> DIFF
+ko 득실
+
+> BUCHHOLZ
+ko 부흐홀츠
+
+> FINAL PLACES
+ko 최종 순위
+
+> KNOCKED OUT SO FAR
+ko 현재까지 탈락
+
+> PLAY NOW
+ko 지금 플레이
+
+> WAITING FOR PLAYERS
+ko 참가자 대기 중
+
+> PLAYED
+ko 완료
+
+> a bye
+ko 부전승
+
+> DISPUTED
+ko 이의 제기됨
+
+> PLAYERS (%d of %d)
+ko 참가자 (%d / %d)
+
+> Players join from TOURNAMENTS > JOIN with the code %s and their name. Keep this page open (or the game running) while they join: your game is the tournament's desk.
+ko 참가자는 토너먼트 > 참가하기에서 코드 %s와(과) 이름으로 참가합니다. 참가하는 동안 이 페이지를 열어 두세요(또는 게임을 실행해 두세요): 당신의 게임이 토너먼트 운영 데스크입니다.
+
+> person
+ko 사람
+
+> checked in
+ko 체크인함
+
+> not checked in
+ko 체크인 안 함
+
+> left
+ko 나감
+
+> CHECK IN
+ko 체크인
+
+> Drop %s? Their matches still to play are lost by walkover.
+ko %s(을)를 제외할까요? 남은 경기는 모두 기권패 처리됩니다.
+
+> START THE TOURNAMENT
+ko 토너먼트 시작
+
+> LEAVE THE TOURNAMENT
+ko 토너먼트 나가기
+
+> ADD A PLAYER
+ko 참가자 추가
+
+> ADD
+ko 추가
+
+> ADD MYSELF
+ko 나 추가
+
+> ADD A COMPUTER
+ko 컴퓨터 추가
+
+> FILL WITH A FIELD OF 16
+ko 16명으로 채우기
+
+> Format
+ko 형식
+
+> Series
+ko 시리즈
+
+> the final best of %d
+ko 결승 %d판제
+
+> Maps
+ko 맵
+
+> the loser picks the next map
+ko 패자가 다음 맵 선택
+
+> Map pool
+ko 맵 풀
+
+> Factions
+ko 진영
+
+> Seeding
+ko 시드 배정
+
+> By hand
+ko 수동
+
+> Check-in
+ko 체크인
+
+> Time limit
+ko 시간 제한
+
+> %d minutes
+ko %d분
+
+> KEEP IT SAFE
+ko 안전하게 보관
+
+> The tournament is saved on this device after every change. Its file code below holds all of it: paste it on TOURNAMENTS to open it again on another device (a new organiser), or keep it as a record.
+ko 토너먼트는 변경할 때마다 이 기기에 저장됩니다. 아래 파일 코드에 모든 내용이 담겨 있습니다. 토너먼트 화면에 붙여 넣으면 다른 기기(새 주최자)에서 다시 열 수 있고, 기록으로 보관할 수도 있습니다.
+
+> COPY THE FILE CODE
+ko 파일 코드 복사
+
+> WHAT HAPPENED
+ko 진행 내역
+
+> winner: %s
+ko 승자: %s
+
+> DISPUTE: 
+ko 이의 제기: 
+
+> %s reported the game; waiting for the other player (or the organiser).
+ko %s 측이 결과를 보고했습니다. 상대 플레이어(또는 주최자)를 기다리는 중입니다.
+
+> Banned: %s
+ko 금지됨: %s
+
+> at the time limit
+ko 시간 제한 도달
+
+> walkover
+ko 부전승
+
+> set by the organiser
+ko 주최자가 지정
+
+> Game %d
+ko %d경기
+
+> (replay on a player's device)
+ko (리플레이는 플레이어 기기에 있음)
+
+> Waiting for the matches before it.
+ko 앞선 경기를 기다리는 중입니다.
+
+> GAME %d
+ko %d경기
+
+> %s bans a map.
+ko %s: 맵 하나를 금지합니다.
+
+> %s picks the map.
+ko %s: 맵을 고릅니다.
+
+> Map: %s
+ko 맵: %s
+
+> %s: choose your faction for this game.
+ko %s: 이번 경기의 진영을 고르세요.
+
+> Waiting for %s to choose a faction (they see it on their own screen).
+ko %s의 진영 선택을 기다리는 중입니다(상대는 자기 화면에서 고릅니다).
+
+> WATCH THIS GAME
+ko 경기 관전
+
+> PLAY IT QUICKLY
+ko 빠른 진행
+
+> Play the game on your own devices (a skirmish or a friendly room), then enter who won.
+ko 각자의 기기에서 경기를 치른 뒤(스커미시 또는 친선 방) 승자를 입력하세요.
+
+> %s WON THIS GAME
+ko %s 승리
+
+> PLAY YOUR MATCH
+ko 내 경기 시작
+
+> You host the room %s: your opponent joins it from here.
+ko 당신이 %s 방을 만듭니다. 상대는 여기서 참가합니다.
+
+> Your opponent hosts the room %s: you join it from here (wait until they are in it).
+ko 상대가 %s 방을 만듭니다. 여기서 참가하세요(상대가 방에 들어올 때까지 기다리세요).
+
+> I WON THIS GAME
+ko 내가 이겼음
+
+> I LOST THIS GAME
+ko 내가 졌음
+
+> ORGANISER
+ko 주최자
+
+> ACCEPT THE REPORT
+ko 보고 승인
+
+> SET %d-%d
+ko %d-%d 지정
+
+> Set %s %d-%d %s?
+ko %s %d-%d %s(으)로 지정하시겠습니까?
+
+> SET
+ko 지정
+
+> A result can't be changed once a match after it has been played.
+ko 다음 경기가 치러진 뒤에는 결과를 바꿀 수 없습니다.
+
+> WALKOVER TO %s
+ko %s 부전승
+
+> No clear leader at the time limit: the game is played again.
+ko 시간 제한까지 확실한 우세가 없어 경기를 다시 치릅니다.
+
+> Your result was sent to the organiser.
+ko 결과를 주최자에게 보냈습니다.
+
+> The game was left before its end: no result was recorded.
+ko 경기가 끝나기 전에 나갔습니다. 결과가 기록되지 않았습니다.
+
+> STOP AFTER THIS GAME
+ko 이번 경기 후 중단
+
+> PLAYING A TOURNAMENT GAME QUICKLY
+ko 토너먼트 경기 빠른 진행 중
+
+> game time
+ko 경기 시간
+
+> CHAMPION
+ko 우승
+
+> THE BRACKET
+ko 대진표
+
+> UPPER BRACKET
+ko 승자조
+
+> LOWER BRACKET
+ko 패자조
+
+> GRAND FINAL
+ko 최종 결승
+
+> PLAYOFFS
+ko 플레이오프
+
+> Round %d
+ko %d라운드
+
+> The bracket is drawn when the tournament starts.
+ko 대진표는 토너먼트가 시작될 때 짜입니다.
+
+> not needed
+ko 필요 없음
+
+> Single elimination
+ko 싱글 엘리미네이션
+
+> Double elimination
+ko 더블 엘리미네이션
+
+> Round robin
+ko 풀리그
+
+> Swiss
+ko 스위스 방식
+
+> Groups, then playoffs
+ko 조별 리그 후 플레이오프
+
+> Free: pick before every game
+ko 자유: 경기마다 선택
+
+> Locked for a series
+ko 시리즈 동안 고정
+
+> Locked for the whole tournament
+ko 토너먼트 내내 고정
+
+> Each faction once in a series
+ko 시리즈에서 진영마다 한 번씩
+
+> Random from the pool
+ko 맵 목록에서 무작위
+
+> Each player bans one, then random
+ko 각자 하나씩 금지 후 무작위
+
+> Each player bans one, the higher seed picks game 1
+ko 각자 하나씩 금지, 1경기는 상위 시드가 선택
+
+> Online (players join by code)
+ko 온라인(코드로 참가)
+
+> Offline / LAN (results by hand)
+ko 오프라인 / LAN(결과 직접 입력)
+
+> All computer players
+ko 모두 컴퓨터 플레이어
+
+> Upper round %d
+ko 승자조 %d라운드
+
+> Upper final
+ko 승자조 결승
+
+> Lower round %d
+ko 패자조 %d라운드
+
+> Lower final
+ko 패자조 결승
+
+> Grand final
+ko 최종 결승
+
+> Grand final (reset)
+ko 최종 결승(리셋)
+
+> Playoff round %d
+ko 플레이오프 %d라운드
+
+> Swiss round %d
+ko 스위스 %d라운드
+
+> Group %s, round %d
+ko %s조 %d라운드
+
+> Final
+ko 결승
+
+> Semi-finals
+ko 준결승
+
+> Quarter-finals
+ko 8강
+
+> The organiser plays version %s: both need the same version.
+ko 주최자의 버전은 %s입니다. 양쪽 버전이 같아야 합니다.
+
+> No
+ko 아니요
+
+> None
+ko 없음
+
+> Yes
+ko 예
+
+> Nobody is out yet.
+ko 아직 탈락자가 없습니다.
+
+> TOURNAMENT MATCH: the map and the factions come from the bracket; the result goes to the organiser when the game ends.
+ko 토너먼트 경기: 맵과 진영은 대진표에 따릅니다. 경기가 끝나면 결과가 주최자에게 전달됩니다.
+
+> COPY LAST GAME'S LOG
+ko 지난 경기 기록 복사

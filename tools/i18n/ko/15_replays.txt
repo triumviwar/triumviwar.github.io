@@ -1,0 +1,151 @@
+# Korean for tools/i18n/15_replays.txt (see docs/more_languages.md)
+
+> REPLAYS
+ko 리플레이
+
+> REPLAYS KEPT
+ko 보관할 리플레이
+
+> NEWEST %d
+ko 최근 %d개
+
+> Every match you play is recorded: skirmish and online (online, each player gets the host's whole replay at the end). A replay is not a video: move the camera, select units, switch the fog, and change the speed. The newest replays are kept (Settings > REPLAYS KEPT); KEEP one to keep it for good.
+ko 플레이한 모든 경기가 기록됩니다: 스커미시와 온라인(온라인에서는 경기가 끝나면 각 플레이어가 호스트의 전체 리플레이를 받습니다). 리플레이는 동영상이 아닙니다: 카메라를 움직이고, 유닛을 선택하고, 전장의 안개를 바꾸고, 속도를 조절할 수 있습니다. 최근 리플레이가 보관됩니다(설정 > 보관할 리플레이). 영구히 남기려면 보관을 누르세요.
+
+> IMPORT
+ko 가져오기
+
+> OPEN FOLDER
+ko 폴더 열기
+
+> No replays yet: play a match.
+ko 아직 리플레이가 없습니다: 경기를 플레이하세요.
+
+> WATCHED
+ko 시청함
+
+> UNFINISHED
+ko 미완료
+
+> LEFT EARLY
+ko 중도 퇴장
+
+> YOUR VIEW ONLY
+ko 내 시야만
+
+> KEPT
+ko 보관됨
+
+> KEEP
+ko 보관
+
+> UNKEEP
+ko 보관 해제
+
+> EXPORT
+ko 내보내기
+
+> SURE?
+ko 확실합니까?
+
+> %s is downloading.
+ko %s 다운로드 중입니다.
+
+> This phone has no file picker here. The replay is in the game's own folder: %s
+ko 이 휴대폰에는 여기서 쓸 파일 선택기가 없습니다. 리플레이는 게임 폴더에 있습니다: %s
+
+> Could not write %s.
+ko %s 파일을 쓸 수 없습니다.
+
+> Saved as %s.
+ko %s(으)로 저장했습니다.
+
+> This phone has no file picker here: put the .hfr file in the game's replays folder.
+ko 이 휴대폰에는 여기서 쓸 파일 선택기가 없습니다: .hfr 파일을 게임의 리플레이 폴더에 넣으세요.
+
+> That file is not a replay of this game.
+ko 이 게임의 리플레이 파일이 아닙니다.
+
+> Replay imported.
+ko 리플레이를 가져왔습니다.
+
+> Can't play it: %s
+ko 재생할 수 없습니다: %s
+
+> This replay file is damaged or empty.
+ko 리플레이 파일이 손상되었거나 비어 있습니다.
+
+> Its map (%s) is not in this version of the game.
+ko 이 리플레이의 지도(%s)가 현재 게임 버전에 없습니다.
+
+> A faction in it is not in this version of the game.
+ko 이 리플레이의 진영 중 하나가 현재 게임 버전에 없습니다.
+
+> Recorded on v%s: some things may look different.
+ko v%s에서 기록됨: 일부가 다르게 보일 수 있습니다.
+
+> income %d/min · army %d · %d workers
+ko 수입 %d/분 · 군대 %d · 일꾼 %d명
+
+> QUIT
+ko 나가기
+
+> FOG: ALL
+ko 안개: 전체
+
+> FOG: P%d
+ko 안개: P%d
+
+> CAMERA: P%d
+ko 카메라: P%d
+
+> CAMERA: FREE
+ko 카메라: 자유
+
+> Your view only: what your side saw.
+ko 내 시야만: 내 편이 본 것만 표시합니다.
+
+> The end: %s.
+ko 종료: %s.
+
+> %s wins
+ko %s 승리
+
+> no winner
+ko 승자 없음
+
+> WATCH REPLAY
+ko 리플레이 보기
+
+> Replay saved: the whole match, every side.
+ko 리플레이 저장됨: 경기 전체, 모든 진영.
+
+> Your view is saved. The host's whole replay is coming: %d%%
+ko 내 시점이 저장되었습니다. 호스트의 전체 리플레이를 받는 중: %d%%
+
+> Replay saved (your view only). The host's whole replay comes in a moment.
+ko 리플레이가 저장되었습니다(내 시점만). 호스트의 전체 리플레이가 곧 도착합니다.
+
+> Replay saved. Sending it to your friend: %d%%
+ko 리플레이가 저장되었습니다. 친구에게 보내는 중: %d%%
+
+> Replay saved, and sent to your friend.
+ko 리플레이를 저장하고 친구에게 보냈습니다.
+
+> Replay saved.
+ko 리플레이가 저장되었습니다.
+
+> Every match is recorded: a skirmish, a match you watch, and online. A replay is not a video: it keeps what was on the map a few times a second, so you can move the camera anywhere, select units and buildings to read their health and orders, look through any player's fog, and watch at any speed.
+ko 모든 경기가 기록됩니다: 스커미시, 관전하는 경기, 온라인 경기 모두. 리플레이는 동영상이 아닙니다: 지도 위의 상황을 1초에 몇 번씩 저장하므로 카메라를 어디로든 옮기고, 유닛과 건물을 선택해 체력과 명령을 확인하고, 어느 플레이어의 전장의 안개로든 보고, 원하는 속도로 볼 수 있습니다.
+
+> Online, the host's game records every side. When the match ends the host sends the whole replay to each friend; until it arrives (or if you leave early) you keep your own, marked YOUR VIEW ONLY: what your side saw.
+ko 온라인에서는 호스트의 게임이 모든 진영을 기록합니다. 경기가 끝나면 호스트가 전체 리플레이를 각 친구에게 보냅니다. 그것이 도착할 때까지(또는 일찍 나가면) 내 시점만이라고 표시된 자신의 리플레이를 가집니다: 내 진영이 본 것입니다.
+
+> REPLAYS on the main menu lists them, newest first: WATCH, KEEP (kept ones are never deleted), EXPORT (a file to send or keep), DELETE, and IMPORT for a file a friend sent you. The newest 30 that are not kept stay; Settings > REPLAYS KEPT changes the number.
+ko 메인 메뉴의 리플레이에 최신순으로 나열됩니다: 보기, 보관(보관한 것은 삭제되지 않음), 내보내기(보내거나 보관할 파일), 삭제, 그리고 친구가 보낸 파일을 위한 가져오기. 보관하지 않은 것 중 최신 30개가 남습니다. 설정 > 보관할 리플레이 수에서 바꿀 수 있습니다.
+
+> WATCHING: play and pause, half speed to 8x, and the timeline to jump to any moment. FOG switches between everything and one player's view; CAMERA follows the camera of the player who recorded it. Select anything to see its card. On a computer: Space pauses, + and - change the speed, Home goes back to the start. A replay from another version of the game still plays, but some things may look different.
+ko 관람: 재생과 일시정지, 절반 속도부터 8x까지, 타임라인으로 원하는 순간으로 이동합니다. 안개는 전체 시야와 한 플레이어의 시점을 전환하고, 카메라는 기록한 플레이어의 카메라를 따라갑니다. 무엇이든 선택하면 카드를 볼 수 있습니다. 컴퓨터에서는: Space 일시정지, + 와 - 속도 변경, Home 처음으로. 다른 버전의 리플레이도 재생되지만 일부가 다르게 보일 수 있습니다.
+
+> P%d %s is out.
+ko P%d %s 탈락.
