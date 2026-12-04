@@ -121,3 +121,33 @@ fr, de, ru, ja, ko, it come from other jobs: each adds its folder, one line in `
 flag picture. ja and ko: rerun `tools/make_cjk_font.py` (it already collects their characters) and set
 `"plural_s": false`; Japanese and Korean need other faces than SC for some glyph shapes (a JP / KR Noto subset, a small
 change in the script).
+
+## Korean (job lang-ko, 0.38.352)
+
+- **Korean (`ko`, 한국어, locale `ko_KR`, `"plural_s": false`), complete**: all 11,542 texts (`tools/i18n/ko/`, the same
+  files and folders as the base) and all 807 versions of the patch notes (`tools/i18n/ko/patch.txt`). The 8,523 unique
+  keys and 1,315 patch items were cut into 62 chunks, translated in parallel against one glossary,
+  `tools/i18n/glossary_ko.txt` (its last section holds the terms the translators added on the way), each chunk checked
+  by machine (every block, placeholders in order, `\n` breaks, no Hanja), then merged.
+- **Style**: UI texts, tooltips, help and patch notes in the polite formal style (~합니다); buttons short nouns; the
+  campaign's people speak naturally (the King and the old churchmen with calm dignity). After a `%s` the particle is
+  written with both forms (`%s(을)를`, `%s(이)가`) since the filled word is unknown. Named campaign counters
+  (`{saved}`, `{townsfolk}`...) are filled by name, so a few lines put the total first ("{townsfolk}명 중 {saved}명").
+- **The font**: the Hangul gets its own pair of files, `assets/fonts/CJKFallbackKR-Regular.otf` / `-Bold.otf`
+  (**Noto Sans CJK KR**, SIL OFL 1.1, credited in `assets/fonts/README.txt`), cut by `tools/make_cjk_font.py` to the
+  1,181 syllables used: about 125 KB each, 250 KB together in the art pack. The script now keeps Hangul out of the SC
+  files and writes it to the KR ones (Korean glyph shapes); `UiStyle._with_kr` puts them behind the SC fallback.
+  `tools/i18n_build.py`'s font check reads both.
+- Pictures: `docs/shots/more_languages/ko_<pc|mobile>_*.jpg`.
+
+Claude's choices for Korean (for the owner to confirm):
+
+1. **브루드 for the Brood**: transliterated, as Korean players already say it ("Brood War" = 브루드 워); a literal
+   word (무리, 떼) read too vague on buttons. **왕관 / 태엽** for the Crown and the Clockwork.
+2. **둥지어미** (nest-mother) for the Brood Mother, **뿌리아귀** for the Rootmaw, **아비** for Sire, **랩터** for
+   Raptors (kept as the familiar word), **침뱉이** for Spitters.
+3. **시청** for the Town Hall, **머스킷병** for the Musketeer, **태엽병 / 태엽공** for the Clock Soldier / Winder.
+4. Map names and music titles were mostly left in Latin letters or transliterated where a translator met them; a native
+   reader may want one rule for them.
+5. As for zh, the translation is by AI and **not read by a native speaker**; a few minor names differ between chunks
+   (e.g. the Commissary 감독관 / 병참관 in older lines).
