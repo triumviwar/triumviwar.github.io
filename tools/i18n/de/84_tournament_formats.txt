@@ -1,0 +1,146 @@
+# German (de) for tools/i18n/84_tournament_formats.txt (glossary: tools/i18n/glossary_de.txt)
+
+> TYPE
+de TYP
+
+> TEAMS
+de TEAMS
+
+> Type
+de Typ
+
+> 1 v 1
+de 1 v 1
+
+> 2 v 2
+de 2 v 2
+
+> 3 v 3
+de 3 v 3
+
+> 4 v 4
+de 4 v 4
+
+> 2 v 2 (teams of two)
+de 2 v 2 (Zweierteams)
+
+> 3 v 3 (teams of three)
+de 3 v 3 (Dreierteams)
+
+> 4 v 4 (teams of four)
+de 4 v 4 (Viererteams)
+
+> Fixed teams (players join a team by its name)
+de Feste Teams (Spieler treten einem Team über seinen Namen bei)
+
+> Drawn by the organiser at the start
+de Vom Veranstalter beim Start gelost
+
+> Teams: a team's score at the time limit is its players' added together. In a team tournament every player keeps the faction it joined with.
+de Teams: Die Punktzahl eines Teams beim Zeitlimit ist die Summe seiner Spieler. In einem Teamturnier behält jeder Spieler die Fraktion, mit der er beigetreten ist.
+
+> SEARCH A MAP
+de KARTE SUCHEN
+
+> FIND
+de SUCHEN
+
+> 2 PLAYERS
+de 2 SPIELER
+
+> 4 PLAYERS
+de 4 SPIELER
+
+> 6-8 PLAYERS
+de 6-8 SPIELER
+
+> BUILT-IN
+de EINGEBAUT
+
+> CLASSIC
+de KLASSISCH
+
+> ADD ALL SHOWN
+de ALLE GEZEIGTEN DAZU
+
+> CLEAR THE POOL
+de POOL LEEREN
+
+> 2-PLAYER MAPS
+de 2-SPIELER-KARTEN
+
+> 4-PLAYER MAPS
+de 4-SPIELER-KARTEN
+
+> MAPS FOR 6-8 PLAYERS
+de KARTEN FÜR 6-8 SPIELER
+
+> No map matches these filters.
+de Keine Karte passt zu diesen Filtern.
+
+> %d maps in the pool. A %s tournament needs maps that hold %d players; a bigger map uses only the start spots it needs.
+de %d Karten im Pool. Ein %s-Turnier braucht Karten für %d Spieler; eine größere Karte nutzt nur die nötigen Startplätze.
+
+> built-in
+de eingebaut
+
+> classic
+de klassisch
+
+> your map
+de deine Karte
+
+> online: your maps can't be sent
+de online: Deine Karten können nicht gesendet werden
+
+> holds %d players
+de für %d Spieler
+
+> TEAM (team tournaments)
+de TEAM (Teamturniere)
+
+> teams
+de Teams
+
+> TEAMS (%d of %d)
+de TEAMS (%d von %d)
+
+> A %s tournament: %d players a team. Players join a team by typing its name when they join (the first one makes it).
+de Ein %s-Turnier: %d Spieler pro Team. Spieler treten einem Team bei, indem sie beim Beitreten seinen Namen eingeben (der Erste gründet es).
+
+> A %s tournament with drawn teams: everyone signs up alone; the teams of %d are drawn when the tournament starts.
+de Ein %s-Turnier mit gelosten Teams: Alle melden sich einzeln an; die Teams zu je %d werden beim Start des Turniers gelost.
+
+> YOUR TEAM
+de DEIN TEAM
+
+> That team is full, or its name is taken.
+de Dieses Team ist voll, oder sein Name ist vergeben.
+
+> TEAM NAME
+de TEAMNAME
+
+> PLAYER %d
+de SPIELER %d
+
+> ADD THE TEAM
+de TEAM HINZUFÜGEN
+
+> ADD A COMPUTER TEAM
+de COMPUTERTEAM HINZUFÜGEN
+
+> FILL WITH A FIELD OF 8 TEAMS
+de AUF 8 TEAMS AUFFÜLLEN
+
+> Team %d
+de Team %d
+
+> You host the room %s: your team-mates and the other team join it from here.
+de Du hostest den Raum %s: Deine Teamkameraden und das andere Team treten ihm von hier bei.
+
+> %s's first player hosts the room %s: you join it from here, in your own seat (wait until the host is in it).
+de Der erste Spieler von %s hostet den Raum %s: Du trittst ihm von hier bei, auf deinem eigenen Platz (warte, bis der Gastgeber drin ist).
+
+> Type your team's name (the same for everyone in the team).
+de Gib den Namen deines Teams ein (für alle im Team derselbe).
+

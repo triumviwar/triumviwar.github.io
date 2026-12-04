@@ -1,0 +1,80 @@
+# German (de) for tools/i18n/74_online_spectators.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Join as a SPECTATOR: watch every side, give no orders. Also joins a match already under way.
+de Als ZUSCHAUER beitreten: alle Seiten sehen, keine Befehle geben. Tritt auch einem schon laufenden Spiel bei.
+
+> You are a SPECTATOR: you will see every side and give no orders. Pick a faction under SPECTATORS to take a free seat.
+de Du bist ZUSCHAUER: Du siehst alle Seiten und gibst keine Befehle. Wähle unter ZUSCHAUER eine Fraktion, um einen freien Platz zu nehmen.
+
+> SPECTATOR in your FACTION list: watch instead of playing.
+de ZUSCHAUER in deiner FRAKTION-Liste: zusehen statt spielen.
+
+> SPECTATORS TALK TO PLAYERS: ON
+de ZUSCHAUER SPRECHEN MIT SPIELERN: AN
+
+> SPECTATORS TALK TO PLAYERS: OFF
+de ZUSCHAUER SPRECHEN MIT SPIELERN: AUS
+
+> Off: spectators chat among themselves only. They see every side, so their words could help a player.
+de Aus: Zuschauer chatten nur untereinander. Sie sehen alle Seiten, ihre Worte könnten also einem Spieler helfen.
+
+> SPECTATOR (WATCH)
+de ZUSCHAUER (ZUSEHEN)
+
+> SPECTATORS (%d)
+de ZUSCHAUER (%d)
+
+> watching: every side, no orders
+de zusehen: alle Seiten, keine Befehle
+
+> YOU (SPECTATOR)
+de DU (ZUSCHAUER)
+
+> SPECTATOR %d
+de ZUSCHAUER %d
+
+> SPECTATOR
+de ZUSCHAUER
+
+> ping %d ms
+de Ping %d ms
+
+> TAKE A SEAT
+de PLATZ NEHMEN
+
+> Pick a faction to play in the free seat.
+de Wähle eine Fraktion, um auf dem freien Platz zu spielen.
+
+> A spectator joined.
+de Ein Zuschauer ist beigetreten.
+
+> A spectator left.
+de Ein Zuschauer ist gegangen.
+
+> A friend watches as a spectator.
+de Ein Freund sieht als Zuschauer zu.
+
+> A spectator took a seat.
+de Ein Zuschauer hat einen Platz genommen.
+
+> Every spectator's place is taken.
+de Alle Zuschauerplätze sind besetzt.
+
+> No free seat: every player's place is taken.
+de Kein freier Platz: Alle Spielerplätze sind besetzt.
+
+> This match is already over.
+de Dieses Spiel ist schon vorbei.
+
+> The match has begun and every spectator's place is taken.
+de Das Spiel hat begonnen und alle Zuschauerplätze sind besetzt.
+
+> You are watching: spectators give no orders.
+de Du siehst zu: Zuschauer geben keine Befehle.
+
+> WATCHING ONLINE\nIn a friend's room pick SPECTATOR in your FACTION list, or press WATCH instead of JOIN (it also joins a match already under way): you leave the players' seats and are listed apart, under SPECTATORS (up to 4; they don't count as players). In the match you see every side with VIEW, PRODUCTION and ARMY & STRUCTURES, give no orders, and chat with the other spectators only, unless the host turns on SPECTATORS TALK TO PLAYERS. A spectator leaving changes nothing for the players. After the end you get the host's whole replay, as the players do.
+de ONLINE ZUSEHEN\nWähle im Raum eines Freundes ZUSCHAUER in deiner FRAKTION-Liste oder drücke ZUSEHEN statt BEITRETEN (das tritt auch einem schon laufenden Spiel bei): Du verlässt die Spielerplätze und wirst getrennt unter ZUSCHAUER aufgeführt (bis zu 4; sie zählen nicht als Spieler). Im Spiel siehst du alle Seiten mit ANSICHT, PRODUKTION und ARMEE & GEBÄUDE, gibst keine Befehle und chattest nur mit den anderen Zuschauern, außer der Gastgeber schaltet ZUSCHAUER SPRECHEN MIT SPIELERN ein. Geht ein Zuschauer, ändert das nichts für die Spieler. Nach dem Ende bekommst du das ganze Replay des Gastgebers, wie die Spieler.
+
+> A player paused the match: a player resumes it.
+de Ein Spieler hat das Spiel pausiert: Ein Spieler setzt es fort.
+

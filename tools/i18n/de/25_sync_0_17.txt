@@ -1,0 +1,122 @@
+# German (de) for tools/i18n/25_sync_0_17.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Tyrant Sire
+de Tyrannenvater
+
+> A FATHER, open from the start: rooted on his nest beside the Brood Mother, he breathes on the eggs of his line (Raptors; Brutes from her stage 3) to fertilise them; an egg no father reaches in time hatches as a grub. Only one at a time. A terrible biter, but away from her no Raptors or Brutes are fathered.
+de Ein VATER, von Anfang an verfügbar: verwurzelt auf seinem Nest neben der Brutmutter haucht er die Eier seiner Linie an (Raptoren; Brecher ab ihrer Stufe 3), um sie zu befruchten; ein Ei, das kein Vater rechtzeitig erreicht, schlüpft als Larve. Nur einer zur Zeit. Ein furchtbarer Beißer, doch fern von ihr werden keine Raptoren oder Brecher gezeugt.
+
+> Pick where it roots (a ghost on the grid, as a building's): it walks there and roots on that spot. Rooted it is a building: armour and a quarter less damage, its footprint blocks the way, it takes no move orders (UPROOT gets it up). A Rootmaw roots only on your swamp, its 8-tile circle clear of another's (the Mother's swamp holds 3, a rooted turtle's 2); a Mound Turtle gives 12 supply and swamp and can close a ramp; a father (the Tyrant Sire, the Venom Sire, the Storm Sire, who lands) nests within %d tiles of the Mother. No rooted creature attacks.
+de Wähle, wo er wurzelt (ein Geist im Raster, wie bei einem Gebäude): er geht dorthin und wurzelt an dieser Stelle. Verwurzelt ist er ein Gebäude: Panzerung und ein Viertel weniger Schaden, seine Grundfläche versperrt den Weg, er nimmt keine Bewegungsbefehle an (ENTWURZELN bringt ihn hoch). Ein Wurzelschlund wurzelt nur auf deinem Sumpf, sein 8-Felder-Kreis frei von einem anderen (der Sumpf der Mutter fasst 3, der einer verwurzelten Schildkröte 2); eine Hügelschildkröte gibt 12 Versorgung und Sumpf und kann eine Rampe schließen; ein Vater (der Tyrannenvater, der Giftvater, der Sturmvater, der landet) nistet höchstens %d Felder von der Mutter entfernt. Keine verwurzelte Kreatur greift an.
+
+> THE NEW BROOD (an experiment: pick "The Brood (new, experiment)" in the skirmish setup) has no buildings, only creatures. The Brood Mother is its heart: kill her and that side is out. Only she lays eggs, walking or rooted. Grubs carry food to her from the Rootmaws, swamp lizards that root on fresh ground on your swamp and drink it (the farther from her, the more a trip pays). A grub's BUILD (B) turns it into a Rootmaw, a Mound Turtle (supply and swamp; rooted 15 tiles or more from her it makes her lay faster) or a FATHER, each the father of a line of warriors (the Tyrant Sire: Raptors, and Brutes once she reaches stage 3; the Venom Sire: Spitters, and Mist Toads at her stage 3; the Storm Sire, a flyer, from her stage 2: Skywings at stage 3): rooted beside her, each fertilises the eggs of his line in his nest. Rooted creatures are the new Brood's buildings: armour, a footprint on the ground, a rally point, and they do not attack; UPROOT gets one up. GROW her, rooted, for more eggs and faster laying. From her stage 2 a young warrior MATURES into a Challenger, a young Sire (MATURE on its card: a Raptor into a Tyrant Challenger, a Spitter into a Venom Challenger). The fallen (HARVEST) and the creatures offered up (SACRIFICE) go to her as spoils.
+de DIE NEUE BRUT (ein Experiment: wähle „Die Brut (neu, Experiment)“ in der Gefechtseinstellung) hat keine Gebäude, nur Kreaturen. Die Brutmutter ist ihr Herz: töte sie, und diese Seite ist raus. Nur sie legt Eier, gehend oder verwurzelt. Larven tragen ihr Nahrung von den Wurzelschlünden zu, Sumpfechsen, die auf frischem Grund auf deinem Sumpf wurzeln und ihn aussaugen (je weiter von ihr entfernt, desto mehr bringt ein Gang). Das BAUEN (B) einer Larve macht sie zu einem Wurzelschlund, einer Hügelschildkröte (Versorgung und Sumpf; 15 Felder oder mehr von ihr entfernt verwurzelt, lässt sie sie schneller legen) oder einem VATER, jeder der Vater einer Kriegerlinie (der Tyrannenvater: Raptoren, und Brecher, sobald sie Stufe 3 erreicht; der Giftvater: Speier, und Nebelkröten ab ihrer Stufe 3; der Sturmvater, ein Flieger, ab ihrer Stufe 2: Himmelsschwingen ab Stufe 3): neben ihr verwurzelt, befruchtet jeder die Eier seiner Linie in seinem Nest. Verwurzelte Kreaturen sind die Gebäude der neuen Brut: Panzerung, eine Grundfläche am Boden, ein Sammelpunkt, und sie greifen nicht an; ENTWURZELN bringt eine hoch. Lass sie verwurzelt WACHSEN für mehr Eier und schnelleres Legen. Ab ihrer Stufe 2 REIFT ein junger Krieger zu einem Herausforderer, einem jungen Vater (REIFEN auf seiner Karte: ein Raptor zum Tyrannen-Herausforderer, ein Speier zum Gift-Herausforderer). Die Gefallenen (ERNTEN) und die dargebrachten Kreaturen (OPFERN) gehen als Beute an sie.
+
+> YELLOW
+de GELB
+
+> HUGE HORNED TANK. CHARGES IN, KNOCKS ENEMIES BACK AND BATTERS DOWN WALLS AND GATES.
+de RIESIGER GEHÖRNTER PANZER. STÜRMT HEREIN, STÖSST FEINDE ZURÜCK UND RAMMT MAUERN UND TORE NIEDER.
+
+> HUGE HORNED TANK: CHARGES IN, KNOCKS ENEMIES BACK AND BATTERS DOWN WALLS AND GATES.
+de RIESIGER GEHÖRNTER PANZER: STÜRMT HEREIN, STÖSST FEINDE ZURÜCK UND RAMMT MAUERN UND TORE NIEDER.
+
+> TYRANNOSAUR
+de TYRANNOSAURUS
+
+> Venom Sire
+de Giftvater
+
+> Storm Sire
+de Sturmvater
+
+> Needs the Brood Mother at stage %d.
+de Braucht die Brutmutter auf Stufe %d.
+
+> Unlocks: %s.
+de Schaltet frei: %s.
+
+> (a grub's BUILD)
+de (BAUEN einer Larve)
+
+> A FATHER, open from the start: rooted on his nest beside the Brood Mother, he fertilises the eggs of his line (Spitters from the start, Mist Toads from her stage 3). Uprooted he walks and SPITS venom from afar (on flyers too), a strong Spitter of his own. Only one at a time.
+de Ein VATER, von Anfang an verfügbar: verwurzelt auf seinem Nest neben der Brutmutter befruchtet er die Eier seiner Linie (Speier von Anfang an, Nebelkröten ab ihrer Stufe 3). Entwurzelt geht er und SPUCKT Gift aus der Ferne (auch auf Flieger), ein starker Speier für sich. Nur einer zur Zeit.
+
+> A FLYING FATHER, unlocked when the Brood Mother reaches stage 2. Uprooted he flies and DIVES to bite, on the ground and in the air. ROOT: he lands on a nest beside her and fertilises the eggs of his line (Hatchlings, from her stage 2; they MATURE into Storm Challengers at her stage 3); landed he is a ground creature anything can hit. Only one at a time.
+de Ein FLIEGENDER VATER, freigeschaltet, wenn die Brutmutter Stufe 2 erreicht. Entwurzelt fliegt er und STÖSST HERAB, um zu beißen, am Boden und in der Luft. WURZELN: er landet auf einem Nest neben ihr und befruchtet die Eier seiner Linie (Schlüpflinge, ab ihrer Stufe 2; sie REIFEN ab ihrer Stufe 3 zu Sturm-Herausforderern); gelandet ist er eine Bodenkreatur, die alles treffen kann. Nur einer zur Zeit.
+
+> Tyrant Challenger
+de Tyrannen-Herausforderer
+
+> Venom Challenger
+de Gift-Herausforderer
+
+> MATURE
+de REIFEN
+
+> Mature
+de Reifen
+
+> VENOM
+de GIFT
+
+> A Raptor grown into a young Tyrant Sire: a medium all-round biter, tougher than a Raptor, lighter and faster than a Brute. Never laid: a Raptor MATURES into it (the Brood Mother at stage 2).
+de Ein zum jungen Tyrannenvater herangewachsener Raptor: ein mittlerer Allround-Beißer, zäher als ein Raptor, leichter und schneller als ein Brecher. Nie gelegt: ein Raptor REIFT zu ihm (die Brutmutter auf Stufe 2).
+
+> A Spitter grown into a young Venom Sire: a heavier venom glob than a Spitter's, as far, that strips armour and splashes a little round its target; it reaches flyers too. Tougher and slower than a Spitter. Never laid: a Spitter MATURES into it (the Brood Mother at stage 2).
+de Ein zum jungen Giftvater herangewachsener Speier: ein schwererer Giftklumpen als der eines Speiers, ebenso weit, der Panzerung abträgt und ein wenig um sein Ziel spritzt; er erreicht auch Flieger. Zäher und langsamer als ein Speier. Nie gelegt: ein Speier REIFT zu ihm (die Brutmutter auf Stufe 2).
+
+> A matured Raptor, a young Tyrant Sire: a medium all-round biter between the Raptor and the Brute.
+de Ein gereifter Raptor, ein junger Tyrannenvater: ein mittlerer Allround-Beißer zwischen Raptor und Brecher.
+
+> A matured Spitter, a young Venom Sire: a heavier glob than a Spitter's, a little farther, with a small splash.
+de Ein gereifter Speier, ein junger Giftvater: ein schwererer Klumpen als der eines Speiers, etwas weiter, mit kleinem Spritzer.
+
+> Each young unit selected grows into its mature form, one into one, as far as the food allows: it pays the mature form's price less its own share of its egg, moults %d s where it stands (it cannot move or fight), then it is the mature unit, its veterancy and wounds kept. Needs the Brood Mother at the mature form's stage.
+de Jede ausgewählte junge Einheit wächst zu ihrer reifen Form heran, eine zu einer, soweit die Nahrung reicht: sie zahlt den Preis der reifen Form abzüglich ihres eigenen Anteils an ihrem Ei, häutet sich %d s an Ort und Stelle (kann sich weder bewegen noch kämpfen) und ist dann die reife Einheit, mit Veteranenstatus und Wunden. Braucht die Brutmutter auf der Stufe der reifen Form.
+
+> %s into a %s: %s
+de %s zu %s: %s
+
+> They are all moulting.
+de Sie häuten sich alle.
+
+> MOULTING into a %s: %d s left (it cannot move or fight).
+de HÄUTUNG zu %s: noch %d s (kann sich weder bewegen noch kämpfen).
+
+> Nothing to mature.
+de Nichts zum Reifen.
+
+> It has no mature form.
+de Es hat keine reife Form.
+
+> It is already moulting.
+de Es häutet sich bereits.
+
+> It is held fast.
+de Es wird festgehalten.
+
+> Nothing selected can mature.
+de Nichts Ausgewähltes kann reifen.
+
+> A %s has matured.
+de Ein %s ist gereift.
+
+> (MATURE a %s)
+de (%s REIFEN)
+
+> Its venom strips 2 armour for %.1f s; ground units only.
+de Sein Gift trägt %.1f s lang 2 Panzerung ab; nur Bodeneinheiten.
+
+> Its venom strips 2 armour for %.1f s.
+de Sein Gift trägt %.1f s lang 2 Panzerung ab.
+
+> Half the blow splashes on enemies within %.1f tiles of its target.
+de Die Hälfte des Schlags spritzt auf Gegner im Umkreis von %.1f Feldern um sein Ziel.
+
+> In the new Brood it grows into a %s (the Brood Mother at stage %d).
+de In der neuen Brut wächst es zu %s heran (die Brutmutter auf Stufe %d).
+
+> Storm Challenger
+de Sturm-Herausforderer
+

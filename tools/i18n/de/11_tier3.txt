@@ -1,0 +1,47 @@
+# German (de) for tools/i18n/11_tier3.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Pendulum
+de Pendel
+
+> Netter
+de Netzwerfer
+
+> A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep low in turn, like scythes at ankle height, and every blow cuts EVERY enemy on the ground in the wide arc in front of it (never your own units), light units hardest. Slow and tough; it cannot reach flyers. Made at the Light Works once an Escapement works, and only while the Works runs on its BIG gear (the heavy torque). Costs Tension.
+de Ein hoher Uhrturm auf langen Beinen mit zwei Armen, jeder ein schweres Gewicht mit einer Sichelklinge: sie schwingen abwechselnd tief, wie Sensen auf Knöchelhöhe, und jeder Hieb trifft JEDEN Feind am Boden im weiten Bogen vor ihm (nie deine eigenen Einheiten), leichte Einheiten am härtesten. Langsam und zäh; Flieger erreicht er nicht. Wird im Leichtwerk gebaut, sobald eine Hemmung arbeitet, und nur solange das Werk auf seinem GROSSEN Zahnrad läuft (das schwere Drehmoment). Kostet Spannung.
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or fight for 4 s; a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at the Light Works once an Escapement works. Costs Tension.
+de Eine niedrige Eisentrommel auf vier kurzen Beinen mit einer Federkanone obendrauf: sie feuert ein beschwertes Kettennetz auf einen Feind, der sich dann 4 s nicht bewegen oder kämpfen kann; ein gefangener Flieger kommt für diese Zeit zu Boden, wo alles ihn treffen kann. Von selbst wählt sie den gefährlichsten Feind in Reichweite, der noch nicht gefangen ist (Rechtsklick auf einen, um zu wählen). Langes Nachladen und selbst schwach: halte sie hinter der Linie. Wird im Leichtwerk gebaut, sobald eine Hemmung arbeitet. Kostet Spannung.
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Netters and Pendulums once an Escapement works (a Pendulum only while the Works runs on its BIG gear). Must stay linked to the gear field.
+de Die Kaserne des Uhrwerks: eine lange Halle, die Uhrwerksoldaten an einem hängenden Band montiert, und Springer, Netzwerfer und Pendel, sobald eine Hemmung arbeitet (ein Pendel nur, solange das Werk auf seinem GROSSEN Zahnrad läuft). Muss mit dem Getriebefeld verbunden bleiben.
+
+> A Pendulum needs the heavy torque of the BIG gear: swap this Light Works to its big gear first.
+de Ein Pendel braucht das schwere Drehmoment des GROSSEN Zahnrads: stelle dieses Leichtwerk zuerst auf sein großes Zahnrad um.
+
+> A Pendulum is being made here: it needs the big gear. Cancel it (or let it finish) before going back to the small gear.
+de Hier wird ein Pendel gebaut: es braucht das große Zahnrad. Brich es ab (oder lass es fertig werden), bevor du zum kleinen Zahnrad zurückwechselst.
+
+> Firing its net.
+de Feuert sein Netz.
+
+> NET in %d s (the spring cannon is winding).
+de NETZ in %d s (die Federkanone wird aufgezogen).
+
+> NET ready: it fires at the most dangerous enemy in reach that is not caught.
+de NETZ bereit: es feuert auf den gefährlichsten Feind in Reichweite, der nicht gefangen ist.
+
+> Its blade cuts every enemy in the arc in front of it (never your own units). It cannot reach flyers.
+de Seine Klinge trifft jeden Feind im Bogen vor ihm (nie deine eigenen Einheiten). Flieger erreicht es nicht.
+
+> CAUGHT IN A NET: %d s (it cannot move or use abilities, but it can still attack)
+de IM NETZ GEFANGEN: %d s (kann sich nicht bewegen oder Fähigkeiten nutzen, aber noch angreifen)
+
+> It is caught in a net.
+de Es ist in einem Netz gefangen.
+
+> CLOCKWORK LAB, the GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh, ring to ring, back to the Clocktower's big ring, or it stops (UNLINKED); an idler cog fills a small gap between two rings. Winders crank the Cog Presses for cogs and the Mainspring for Tension. The Light Works trains the army, the Regulator adds supply, the Ratchet Turret shoots at ground and air. TIER 2: the ESCAPEMENT must mesh with the Mainspring (every Tension user must, or it shows NEEDS MAINSPRING); it unlocks the SPRINGER, which hops, shoots at ground and air and can JUMP (E, then tap a spot; up a cliff you can see only after HIGH LEAP, researched at the Escapement). THE AIR: the CLOCK AVIARY makes SWIFTS, fast flyers that peck other flyers; once TICKING OWL is researched there, a Swift's MORPH TO OWL turns it into a Ticking Owl that swoops on units and bombs buildings. TIER 3: PENDULUMS (only from a Light Works on its BIG gear, as here; a Works' gear is swapped on its card) cut every enemy in the arc in front of them; a NETTER's chain net stops one enemy for 4 s and brings a flyer down. New buildings: the ghost shows its ring turning and LINKS / NO LINK / CLASH. SANDBOX, tab CLOCK, spawns the new units. The enemy never attacks.
+de UHRWERK-LABOR, das GETRIEBEFELD: jedes Uhrwerk-Gebäude sitzt auf einem Ring aus Bodenzahnrädern, der Ring um Ring bis zum großen Ring des Uhrturms ineinandergreifen muss, sonst steht es still (GETRENNT); ein Zwischenrad füllt eine kleine Lücke zwischen zwei Ringen. Aufzieher kurbeln die Zahnradpressen für Zahnräder und die Zugfeder für Spannung. Das Leichtwerk bildet die Armee aus, der Regulator bringt Versorgung, der Ratschenturm schießt auf Boden- und Luftziele. STUFE 2: die HEMMUNG muss in die Zugfeder greifen (jeder Spannungsverbraucher muss das, sonst zeigt er BRAUCHT ZUGFEDER); sie schaltet den SPRINGER frei, der hüpft, auf Boden und Luft schießt und SPRINGEN kann (E, dann auf eine Stelle tippen; eine Klippe hinauf, die du siehst, erst nach HOCHSPRUNG, erforscht in der Hemmung). DIE LUFT: die UHRWERK-VOLIERE baut SEGLER, schnelle Flieger, die andere Flieger picken; ist dort TICKENDE EULE erforscht, macht ZUR EULE UMBAUEN aus einem Segler eine Tickende Eule, die auf Einheiten herabstößt und Gebäude bombardiert. STUFE 3: PENDEL (nur aus einem Leichtwerk auf seinem GROSSEN Zahnrad, wie hier; das Zahnrad eines Werks wird auf seiner Karte getauscht) treffen jeden Feind im Bogen vor ihnen; das Kettennetz eines NETZWERFERS hält einen Feind 4 s fest und holt einen Flieger herunter. Neue Gebäude: der Umriss zeigt seinen Ring drehend und VERBUNDEN / KEINE VERBINDUNG / KONFLIKT. SANDKASTEN, Reiter CLOCK, erzeugt die neuen Einheiten. Der Feind greift nie an.
+
+> One tap: you as the Clockwork on an open test map against a computer that never attacks, with plenty of cogs, the gear field on show (the Clocktower with two Cog Presses, a Mainspring, a Light Works on its big gear, a Regulator and a Ratchet Turret meshing round it, an Escapement meshing with the Mainspring, a Clock Aviary, four Clock Soldiers, three Springers, two Pendulums, two Netters, three Swifts and a Ticking Owl) and every new experimental unit and building unlocked. Spawn anything from the SANDBOX panel. For trying the gear field and the experimental Clockwork roster.
+de Ein Tipp: du als Uhrwerk auf einer offenen Testkarte gegen einen Computer, der nie angreift, mit reichlich Zahnrädern und dem Getriebefeld zur Ansicht (der Uhrturm mit zwei Zahnradpressen, eine Zugfeder, ein Leichtwerk auf seinem großen Zahnrad, ein Regulator und ein Ratschenturm, die rundherum ineinandergreifen, eine Hemmung, die in die Zugfeder greift, eine Uhrwerk-Voliere, vier Uhrwerksoldaten, drei Springer, zwei Pendel, zwei Netzwerfer, drei Segler und eine Tickende Eule), und jede neue experimentelle Einheit und jedes Gebäude freigeschaltet. Erzeuge alles im SANDKASTEN-Feld. Zum Ausprobieren des Getriebefelds und der experimentellen Uhrwerk-Truppen.
+

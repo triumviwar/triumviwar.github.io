@@ -1,0 +1,35 @@
+# German (de) for tools/i18n/90_gear_links.txt (glossary: tools/i18n/glossary_de.txt)
+
+> LINKS BY SHAFT
+de VERBINDUNG PER WELLE
+
+> SHAFT LINKS
+de WELLE VERBUNDEN
+
+> SHAFT WAITS
+de WELLE WARTET
+
+> LINK BROKEN
+de VERBINDUNG GETRENNT
+
+> LINKED +%d%%
+de VERBUNDEN +%d%%
+
+> JOINS %d TOWERS +%d%%
+de VERBINDET %d TÜRME +%d%%
+
+> +%d%% · %d TOWERS LINKED
+de +%d%% · %d TÜRME VERBUNDEN
+
+> 1 TOWER: LINK ANOTHER FOR +%d%%
+de 1 TURM: VERBINDE EINEN WEITEREN FÜR +%d%%
+
+> LINKED +%d%%: %d Clocktowers in its gear network
+de VERBUNDEN +%d%%: %d Uhrtürme in seinem Getriebenetz
+
+> LINKED CLOCKTOWERS: %d Clocktowers in one gear network: everything in it works %d%% faster (at most %d%%).
+de VERBUNDENE UHRTÜRME: %d Uhrtürme in einem Getriebenetz: Alles darin arbeitet %d%% schneller (höchstens %d%%).
+
+> LINKED CLOCKTOWERS: link this gear network to another Clocktower's (a chain of rings, or a shaft down a cliff) and everything in it works %d%% faster.
+de VERBUNDENE UHRTÜRME: Verbinde dieses Getriebenetz mit dem eines anderen Uhrturms (eine Kette von Ringen oder eine Welle eine Klippe hinab), und alles darin arbeitet %d%% schneller.
+

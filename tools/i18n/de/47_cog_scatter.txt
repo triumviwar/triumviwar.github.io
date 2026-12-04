@@ -1,0 +1,32 @@
+# German (de) for tools/i18n/47_cog_scatter.txt (glossary: tools/i18n/glossary_de.txt)
+
+> SCATTER COGS
+de ZAHNRÄDER STREUEN
+
+> Scatter cogs
+de Zahnräder streuen
+
+> Tap a spot within %d tiles (it rolls closer if it must): the key arm winds, then the hopper flings cogs, bolts and springs that litter a circle of %.1f tiles for %d s. Enemies on the ground in the litter move %d%% slower (their attacks are not slowed); flyers and your own units are not slowed. The hopper refills in %d s.
+de Tippe auf eine Stelle innerhalb von %d Feldern (sie rückt näher, wenn nötig): Der Schlüsselarm zieht auf, dann schleudert der Trichter Zahnräder, Bolzen und Federn, die einen Kreis von %.1f Feldern für %d s übersäen. Gegner am Boden im Schrott bewegen sich %d%% langsamer (ihre Angriffe werden nicht verlangsamt); Flieger und deine eigenen Einheiten werden nicht verlangsamt. Der Trichter füllt sich in %d s wieder.
+
+> %d cogs  ·  %d s
+de %d Zahnräder  ·  %d s
+
+> Only a Great Winder can SCATTER COGS.
+de Nur ein Großer Aufzieher kann ZAHNRÄDER STREUEN.
+
+> The hopper is still filling: SCATTER COGS in %d s.
+de Der Trichter füllt sich noch: ZAHNRÄDER STREUEN in %d s.
+
+> Not enough cogs: SCATTER COGS needs %d.
+de Nicht genug Zahnräder: ZAHNRÄDER STREUEN braucht %d.
+
+> Tap where to SCATTER COGS (enemies on the ground in the litter are slowed)
+de Tippe, wohin ZAHNRÄDER GESTREUT werden (Gegner am Boden im Schrott werden verlangsamt)
+
+> Click where to SCATTER COGS (enemies on the ground in the litter are slowed)
+de Klicke, wohin ZAHNRÄDER GESTREUT werden (Gegner am Boden im Schrott werden verlangsamt)
+
+> %d cogs: litters %.1f tiles for %d s; enemies on the ground in it move %d%% slower.
+de %d Zahnräder: übersät %.1f Felder für %d s; Gegner am Boden darin bewegen sich %d%% langsamer.
+

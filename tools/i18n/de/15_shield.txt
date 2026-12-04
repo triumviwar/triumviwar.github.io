@@ -1,0 +1,38 @@
+# German (de) for tools/i18n/15_shield.txt (glossary: tools/i18n/glossary_de.txt)
+
+> The machine's plain front-line soldier: a clock-hand sword and a pocket-watch-cover shield. Quick on its feet but light. SHIELD FORWARD (once SHIELD WALL is researched at the Light Works) raises the shield in front: slower, but tougher, and much tougher against shots from the front. Made at the Light Works.
+de Der einfache Frontsoldat der Maschine: ein Uhrzeigerschwert und ein Schild aus einem Taschenuhrdeckel. Flink, aber leicht. SCHILD VOR (sobald SCHILDWALL im Leichtwerk erforscht ist) hebt den Schild nach vorn: langsamer, aber zäher, und viel zäher gegen Schüsse von vorn. Wird im Leichtwerk gebaut.
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Netters and Pendulums once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension; a Pendulum only while the Works runs on its BIG gear). It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+de Die Kaserne des Uhrwerks: eine lange Halle, die Uhrwerksoldaten an einem hängenden Band montiert, und Springer, Netzwerfer und Pendel, sobald eine Hemmung arbeitet und der Zahnradring einer Zugfeder in ihren Ring greift (sie kosten Spannung; ein Pendel nur, solange das Werk auf seinem GROSSEN Zahnrad läuft). Sie erforscht SCHILDWALL (das SCHILD VOR der Uhrwerksoldaten; ebenfalls Spannung). Muss mit dem Getriebefeld verbunden bleiben.
+
+> Shield Wall
+de Schildwall
+
+> SHIELD WALL
+de SCHILDWALL
+
+> Drilled to hold the shield in front: every Clock Soldier gets 10 more health and SHIELD FORWARD. Raised, it walks 40% slower and swings a little slower, but has 1 more armour and takes half the damage from shots coming from the front (a fifth less from blows from the front).
+de Gedrillt, den Schild vorn zu halten: jeder Uhrwerksoldat erhält 10 Lebenspunkte mehr und SCHILD VOR. Erhoben geht er 40% langsamer und schlägt etwas langsamer zu, hat aber 1 Panzerung mehr und nimmt nur halben Schaden von Schüssen von vorn (ein Fünftel weniger von Hieben von vorn).
+
+> SHIELD FORWARD
+de SCHILD VOR
+
+> Shield forward
+de Schild vor
+
+> The Clock Soldiers raise their shields in front (%.1f s to switch, standing still): %d%% slower, +%d armour, %d%% less from shots and %d%% less from blows coming from the front; they still fight, a little slower. Nothing against blows from the side or behind, nor against splash. Press again to lower the shields.
+de Die Uhrwerksoldaten heben ihre Schilde nach vorn (%.1f s zum Wechseln, im Stehen): %d%% langsamer, +%d Panzerung, %d%% weniger von Schüssen und %d%% weniger von Hieben von vorn; sie kämpfen weiter, etwas langsamer. Nichts gegen Hiebe von der Seite oder von hinten, auch nicht gegen Flächenschaden. Drücke erneut, um die Schilde zu senken.
+
+> Research SHIELD WALL at a Light Works first.
+de Erforsche zuerst SCHILDWALL in einem Leichtwerk.
+
+> Only Clock Soldiers.
+de Nur Uhrwerksoldaten.
+
+> SHIELD FORWARD: raising the shield...
+de SCHILD VOR: Schild wird gehoben...
+
+> SHIELD FORWARD: %d%% slower, armour %d, %d%% less from shots in front.
+de SCHILD VOR: %d%% langsamer, Panzerung %d, %d%% weniger von Schüssen von vorn.
+

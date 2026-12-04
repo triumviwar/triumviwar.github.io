@@ -1,0 +1,23 @@
+# German (de) for tools/i18n/35_clock_charge.txt (glossary: tools/i18n/glossary_de.txt)
+
+> SHOW CHARGE BARS
+de AUFZUGSBALKEN ZEIGEN
+
+> Fully wound
+de Voll aufgezogen
+
+> Winding up: %d%%
+de Wird aufgezogen: %d%%
+
+> RUN DOWN
+de ABGELAUFEN
+
+> Charge %d%%
+de Aufzug %d%%
+
+> It runs down away from the gear field and shuts down when empty.
+de Fern vom Getriebefeld läuft es ab und schaltet sich leer ab.
+
+> It is caught in a net: no spells until it is free.
+de Es ist in einem Netz gefangen: keine Zauber, bis es frei ist.
+

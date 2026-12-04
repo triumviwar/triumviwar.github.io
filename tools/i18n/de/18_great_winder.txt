@@ -1,0 +1,53 @@
+# German (de) for tools/i18n/18_great_winder.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Great Winder
+de Großer Aufzieher
+
+> The Clockwork's winding machine on cog wheels, big and slow, with no weapon. It keeps the army around it WOUND: every construct near it (the ring on the ground) slowly winds up, so they do not run down off the gear ground, and run-down ones wake again. MEND: with its key arm it mends hurt Clockwork units one at a time, faster than a Winder (it costs cogs, like a repair). SWEEP: standing idle, it rolls to the Clockwork WRECKS near it (yours, and the enemy's against the Clockwork), sweeps them up with its rollers and turns them into COGS for you (30% of the unit's cog price), then rolls back; it keeps away from wrecks with enemies near them. Both are automatic; press them to switch them off. Made at the Light Works once an Escapement works. Costs Tension.
+de Die Aufziehmaschine des Uhrwerks auf Zahnrädern, groß und langsam, ohne Waffe. Sie hält die Armee um sich AUFGEZOGEN: Jedes Konstrukt in ihrer Nähe (der Kreis am Boden) wird langsam aufgezogen, sodass es abseits des Getriebebodens nicht abläuft, und abgelaufene erwachen wieder. AUSBESSERN: Mit ihrem Schlüsselarm bessert sie verletzte Uhrwerk-Einheiten einzeln aus, schneller als ein Aufzieher (es kostet Zahnräder, wie eine Reparatur). AUFKEHREN: Untätig rollt sie zu den Uhrwerk-WRACKS in ihrer Nähe (deinen und denen des Feindes gegen das Uhrwerk), kehrt sie mit ihren Walzen auf und macht daraus ZAHNRÄDER für dich (30% des Zahnradpreises der Einheit), dann rollt sie zurück; Wracks mit Feinden in der Nähe meidet sie. Beides läuft automatisch; drücke darauf, um es abzuschalten. Gebaut im Leichtwerk, sobald eine Hemmung arbeitet. Kostet Spannung.
+
+> MEND
+de AUSBESSERN
+
+> SWEEP
+de AUFKEHREN
+
+> Mend (automatic)
+de Ausbessern (automatisch)
+
+> Sweep (automatic)
+de Aufkehren (automatisch)
+
+> On: standing about, the Great Winder mends the most hurt Clockwork unit near it with its key arm, one at a time, %d%% faster than a Winder (it costs cogs, like a repair), and winds it up. Right-click a hurt unit to send it there. Press to switch it off or on.
+de An: Wenn er herumsteht, bessert der Große Aufzieher mit seinem Schlüsselarm die am stärksten verletzte Uhrwerk-Einheit in seiner Nähe aus, eine nach der anderen, %d%% schneller als ein Aufzieher (es kostet Zahnräder, wie eine Reparatur), und zieht sie auf. Rechtsklick auf eine verletzte Einheit schickt ihn dorthin. Drücken schaltet es aus oder ein.
+
+> On: standing idle, the Great Winder rolls to the Clockwork wrecks near it (yours, and the enemy's against the Clockwork), sweeps them up and turns them into cogs for you (%d%% of the unit's cog price), then rolls back. It skips a wreck with enemies near it, and never sweeps Crown or Brood bodies. Press to switch it off or on.
+de An: Untätig rollt der Große Aufzieher zu den Uhrwerk-Wracks in seiner Nähe (deinen und denen des Feindes gegen das Uhrwerk), kehrt sie auf und macht daraus Zahnräder für dich (%d%% des Zahnradpreises der Einheit), dann rollt er zurück. Ein Wrack mit Feinden in der Nähe lässt er aus, und Körper der Krone oder der Brut kehrt er nie auf. Drücken schaltet es aus oder ein.
+
+> Mending off.
+de Ausbessern aus.
+
+> Mending on: it mends the hurt Clockwork units near it.
+de Ausbessern an: Er bessert die verletzten Uhrwerk-Einheiten in seiner Nähe aus.
+
+> Sweeping off.
+de Aufkehren aus.
+
+> Sweeping on: it turns the Clockwork wrecks near it into cogs.
+de Aufkehren an: Er macht die Uhrwerk-Wracks in seiner Nähe zu Zahnrädern.
+
+> Winds everything within %d tiles · mending.
+de Zieht alles im Umkreis von %d Feldern auf · bessert aus.
+
+> Winds everything within %d tiles · sweeping a wreck into cogs.
+de Zieht alles im Umkreis von %d Feldern auf · kehrt ein Wrack zu Zahnrädern auf.
+
+> Winds everything within %d tiles.
+de Zieht alles im Umkreis von %d Feldern auf.
+
+> Not enough cogs to mend.
+de Nicht genug Zahnräder zum Ausbessern.
+
+> +%d cogs
+de +%d Zahnräder
+

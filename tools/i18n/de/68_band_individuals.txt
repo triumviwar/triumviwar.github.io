@@ -1,0 +1,107 @@
+# German (de) for tools/i18n/68_band_individuals.txt (glossary: tools/i18n/glossary_de.txt)
+
+> A Drummer: an unarmed musician. His drum always gives your soldiers within 5 tiles +5% movement speed, and his DRUM SOLO +30% for 8 s (then 45 s before he can solo again). With a Fifer and a Piper standing close (each within the others' rings) they make a BAND: +8% each, solos +40% for 10 s, but three men in one spot. Two drummers' rings don't add up.
+de Ein Trommler: ein unbewaffneter Musiker. Seine Trommel gibt deinen Soldaten im Umkreis von 5 Feldern immer +5% Bewegungstempo und sein TROMMELSOLO +30% für 8 s (dann 45 s, bis er wieder ein Solo spielen kann). Mit einem Pfeifer und einem Dudelsackpfeifer in der Nähe (jeder im Ring der anderen) bilden sie einen SPIELMANNSZUG: je +8%, Solos +40% für 10 s, aber drei Männer an einer Stelle. Die Ringe zweier Trommler addieren sich nicht.
+
+> A Fifer: an unarmed musician. His fife always gives your soldiers within 5 tiles +5% reload speed (muskets, pistols, cannons, mortars), and his FIFE SOLO +30% for 8 s. With a Drummer and a Piper standing close they make a BAND: +8% each, solos +40% for 10 s. Alone beside a lone musician of another instrument he plays out of step: where their rings meet, only the stronger buff counts.
+de Ein Pfeifer: ein unbewaffneter Musiker. Seine Pfeife gibt deinen Soldaten im Umkreis von 5 Feldern immer +5% Nachladetempo (Musketen, Pistolen, Kanonen, Mörser) und sein PFEIFENSOLO +30% für 8 s. Mit einem Trommler und einem Dudelsackpfeifer in der Nähe bilden sie einen SPIELMANNSZUG: je +8%, Solos +40% für 10 s. Allein neben einem einzelnen Musiker mit anderem Instrument spielt er außer Takt: Wo sich ihre Ringe treffen, zählt nur die stärkere Verstärkung.
+
+> A Piper: an unarmed musician. His bagpipes always give your soldiers within 5 tiles +5% melee damage (bayonets, sabres), and his PIPES SOLO +30% for 8 s. With a Drummer and a Fifer standing close they make a BAND: +8% each, solos +40% for 10 s. Alone beside a lone musician of another instrument he plays out of step: where their rings meet, only the stronger buff counts.
+de Ein Dudelsackpfeifer: ein unbewaffneter Musiker. Sein Dudelsack gibt deinen Soldaten im Umkreis von 5 Feldern immer +5% Nahkampfschaden (Bajonette, Säbel) und sein DUDELSACKSOLO +30% für 8 s. Mit einem Trommler und einem Pfeifer in der Nähe bilden sie einen SPIELMANNSZUG: je +8%, Solos +40% für 10 s. Allein neben einem einzelnen Musiker mit anderem Instrument spielt er außer Takt: Wo sich ihre Ringe treffen, zählt nur die stärkere Verstärkung.
+
+> Drummer: +5% movement speed to soldiers within 5 tiles; DRUM SOLO +30% for 8 s. With a Fifer and a Piper close by: a BAND (+8%, solos +40%). Unarmed.
+de Trommler: +5% Bewegungstempo für Soldaten im Umkreis von 5 Feldern; TROMMELSOLO +30% für 8 s. Mit einem Pfeifer und einem Dudelsackpfeifer in der Nähe: ein SPIELMANNSZUG (+8%, Solos +40%). Unbewaffnet.
+
+> Fifer: +5% reload speed to soldiers within 5 tiles; FIFE SOLO +30% for 8 s. With a Drummer and a Piper close by: a BAND (+8%, solos +40%). Unarmed.
+de Pfeifer: +5% Nachladetempo für Soldaten im Umkreis von 5 Feldern; PFEIFENSOLO +30% für 8 s. Mit einem Trommler und einem Dudelsackpfeifer in der Nähe: ein SPIELMANNSZUG (+8%, Solos +40%). Unbewaffnet.
+
+> Piper: +5% melee damage to soldiers within 5 tiles; PIPES SOLO +30% for 8 s. With a Drummer and a Fifer close by: a BAND (+8%, solos +40%). Unarmed.
+de Dudelsackpfeifer: +5% Nahkampfschaden für Soldaten im Umkreis von 5 Feldern; DUDELSACKSOLO +30% für 8 s. Mit einem Trommler und einem Pfeifer in der Nähe: ein SPIELMANNSZUG (+8%, Solos +40%). Unbewaffnet.
+
+> The drum: +5% speed nearby; with a Fifer and a Piper, a band.
+de Die Trommel: +5% Tempo in der Nähe; mit einem Pfeifer und einem Dudelsackpfeifer ein Spielmannszug.
+
+> The fife: +5% reload nearby; with a Drummer and a Piper, a band.
+de Die Pfeife: +5% Nachladen in der Nähe; mit einem Trommler und einem Dudelsackpfeifer ein Spielmannszug.
+
+> The pipes: +5% melee nearby; with a Drummer and a Fifer, a band.
+de Der Dudelsack: +5% Nahkampf in der Nähe; mit einem Trommler und einem Pfeifer ein Spielmannszug.
+
+> The Marching Band (Armoury, needs a Barracks): three unarmed musicians, each trained on his own: the Drummer (movement speed), the Fifer (reload: muskets, pistols, cannons, mortars; not a man out of shots) and the Piper (melee damage). Each always gives your soldiers and guns within 5 tiles of him +5%, and his SOLO +30% for 8 s, then 45 s before he can solo again (a plain SOLO press: one musician; Ctrl: every selected one). The same instrument never adds up: under two drummers a soldier gets one drum. A Drummer, a Fifer and a Piper standing within each other's rings make a BAND: one gold ring round the three, +8% each and solos +40% for 10 s, one solo at a time, and they march side by side; SELECT BAND picks all three. Lone musicians of different instruments whose rings overlap play out of step: there only the stronger buff counts. Buffed soldiers show an icon and the percentage over their heads (Settings > BAND BUFF MARKS). Kill the musicians and the music stops.
+de Der Spielmannszug (Zeughaus, braucht eine Kaserne): drei unbewaffnete Musiker, jeder für sich ausgebildet: der Trommler (Bewegungstempo), der Pfeifer (Nachladen: Musketen, Pistolen, Kanonen, Mörser; nicht für einen Mann ohne Schuss) und der Dudelsackpfeifer (Nahkampfschaden). Jeder gibt deinen Soldaten und Kanonen im Umkreis von 5 Feldern um ihn immer +5% und sein SOLO +30% für 8 s, dann 45 s, bis er wieder ein Solo spielen kann (ein einfacher SOLO-Druck: ein Musiker; Ctrl: jeder ausgewählte). Dasselbe Instrument addiert sich nie: Unter zwei Trommlern erhält ein Soldat eine Trommel. Ein Trommler, ein Pfeifer und ein Dudelsackpfeifer, die in den Ringen der anderen stehen, bilden einen SPIELMANNSZUG: ein goldener Ring um die drei, je +8% und Solos +40% für 10 s, ein Solo zur Zeit, und sie marschieren Seite an Seite; ZUG AUSWÄHLEN wählt alle drei. Einzelne Musiker mit verschiedenen Instrumenten, deren Ringe sich überlappen, spielen außer Takt: Dort zählt nur die stärkere Verstärkung. Verstärkte Soldaten zeigen ein Symbol und den Prozentwert über dem Kopf (Einstellungen > SPIELMANNSZUG-MARKEN). Töte die Musiker, und die Musik verstummt.
+
+> BAND!
+de SPIELMANNSZUG!
+
+> BAND
+de SPIELMANNSZUG
+
+> out of step
+de außer Takt
+
+> %s, band
+de %s, Spielmannszug
+
+> %s SOLO
+de %s-SOLO
+
+> %s (out of step: not counted)
+de %s (außer Takt: zählt nicht)
+
+> speed
+de Tempo
+
+> melee
+de Nahkampf
+
+> reload
+de Nachladen
+
+> A musician on his own plays +%d%% %s in his ring. A Drummer, a Fifer and a Piper standing together make a BAND: stronger (+%d%%, solos +%d%%) but in one spot.
+de Ein Musiker allein spielt +%d%% %s in seinem Ring. Ein Trommler, ein Pfeifer und ein Dudelsackpfeifer zusammen bilden einen SPIELMANNSZUG: stärker (+%d%%, Solos +%d%%), aber an einer Stelle.
+
+> Plays: %s
+de Spielt: %s
+
+> In a BAND: +%d%% %s (solo +%d%%) · in step · %d tiles
+de Im SPIELMANNSZUG: +%d%% %s (Solo +%d%%) · im Takt · %d Felder
+
+> Alone: +%d%% %s (solo +%d%%) · %d tiles
+de Allein: +%d%% %s (Solo +%d%%) · %d Felder
+
+> OUT OF STEP with another musician: only the stronger buff counts where their rings meet
+de AUSSER TAKT mit einem anderen Musiker: Wo sich ihre Ringe treffen, zählt nur die stärkere Verstärkung
+
+> SOLO: %d s
+de SOLO: %d s
+
+> solo again in %d s
+de wieder Solo in %d s
+
+> One %s plays his solo (Ctrl: every selected %s): %s +%d%% to your soldiers in his ring (%d tiles) for %d s; in a BAND +%d%% for %d s. Then %d s before he can solo again; one solo at a time in a band.
+de Ein %s spielt sein Solo (Ctrl: jeder ausgewählte %s): %s +%d%% für deine Soldaten in seinem Ring (%d Felder) für %d s; im SPIELMANNSZUG +%d%% für %d s. Dann %d s, bis er wieder ein Solo spielen kann; ein Solo zur Zeit pro Zug.
+
+> Select the band
+de Spielmannszug auswählen
+
+> Selects the whole band (its Drummer, Fifer and Piper) of each selected musician, so you can order the three as one. A band forms by itself when a Drummer, a Fifer and a Piper stand within each other's rings.
+de Wählt den ganzen Spielmannszug (Trommler, Pfeifer und Dudelsackpfeifer) jedes ausgewählten Musikers aus, damit du die drei wie einen befehligen kannst. Ein Zug bildet sich von selbst, wenn ein Trommler, ein Pfeifer und ein Dudelsackpfeifer in den Ringen der anderen stehen.
+
+> Not in a band: stand a Drummer, a Fifer and a Piper together (each within the others' rings).
+de Nicht in einem Zug: Stelle einen Trommler, einen Pfeifer und einen Dudelsackpfeifer zusammen (jeder im Ring der anderen).
+
+> SELECT BAND
+de ZUG AUSWÄHLEN
+
+> BAND BUFF MARKS
+de SPIELMANNSZUG-MARKEN
+
+> SELECTED
+de AUSGEWÄHLT
+
+> The %s is playing his solo.
+de Der %s spielt sein Solo.
+
+> Band
+de Spielmannszug
+

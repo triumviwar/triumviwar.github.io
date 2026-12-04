@@ -1,0 +1,2102 @@
+# German (de) for tools/i18n/02_hud_game.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Get ready
+de Mach dich bereit
+
+> map view
+de Kartenansicht
+
+> command card
+de Befehlskarte
+
+> One-finger drag now %s.
+de Ziehen mit einem Finger jetzt: %s.
+
+> moves the view
+de bewegt die Ansicht
+
+> PRODUCTION
+de PRODUKTION
+
+> (nothing in production)
+de (nichts in Produktion)
+
+> VIEW
+de ANSICHT
+
+> (out)
+de (weg)
+
+> PLACE
+de SETZEN
+
+> END
+de ENDE
+
+> ROTATE
+de DREHEN
+
+> Gates now face %s.
+de Tore zeigen jetzt nach %s.
+
+> Gates face %s off the palisade; this one follows its line.
+de Tore zeigen nach %s von der Palisade weg; dieses folgt ihrer Linie.
+
+> CANCEL
+de ABBRECHEN
+
+> DROP HERE
+de HIER ABSETZEN
+
+> Not enough %s.
+de Nicht genug %s.
+
+> Limit reached: one Brood Pen per Burrow; raise another Burrow.
+de Limit erreicht: ein Brutpferch pro Bau; errichte einen weiteren Bau.
+
+> Limit reached: expand with another %s.
+de Limit erreicht: erweitere mit einem weiteren %s.
+
+> MORE
+de MEHR
+
+> MOVE
+de BEWEGEN
+
+> ATTACK
+de ANGRIFF
+
+> STOP
+de STOPP
+
+> PATROL
+de PATROUILLE
+
+> BUILD
+de BAUEN
+
+> REPAIR
+de REPARIEREN
+
+> Automatic repair on: idle workers fix damaged buildings nearby by themselves, before going back to work.
+de Automatische Reparatur an: untätige Arbeiter reparieren beschädigte Gebäude in der Nähe von selbst, bevor sie wieder an die Arbeit gehen.
+
+> Automatic repair off.
+de Automatische Reparatur aus.
+
+> Tap a damaged building (or wall) to repair it.
+de Tippe ein beschädigtes Gebäude (oder eine Mauer) an, um es zu reparieren.
+
+> HOLD
+de HALTEN
+
+> WORK
+de ARBEIT
+
+> Workers go back to work on their own.
+de Arbeiter gehen von selbst wieder an die Arbeit.
+
+> Automatic work off: these workers wait for orders.
+de Automatische Arbeit aus: diese Arbeiter warten auf Befehle.
+
+> HARVEST
+de ERNTEN
+
+> Harvesting: these grubs gather the fallen around here and carry them home as spoils.
+de Ernten: diese Larven sammeln die Gefallenen hier ein und tragen sie als Beute heim.
+
+> SACRIFICE
+de OPFERN
+
+> %d offered up: they go to the nearest Brood Pen (+%d spoils).
+de %d geopfert: sie gehen zum nächsten Brutpferch (+%d Beute).
+
+> Needs a Brood Pen.
+de Braucht einen Brutpferch.
+
+> UNLIMBER
+de ABPROTZEN
+
+> LIMBER
+de AUFPROTZEN
+
+> ROOT
+de WURZELN
+
+> UPROOT
+de ENTWURZELN
+
+> DEPLOY
+de AUFSTELLEN
+
+> PACK
+de EINPACKEN
+
+> UNLOCK
+de ENTRIEGELN
+
+> LOCK
+de VERRIEGELN
+
+> Gate unlocked: your units pass again.
+de Tor entriegelt: deine Einheiten kommen wieder durch.
+
+> Gate locked: nobody can pass, yours included, until you unlock it.
+de Tor verriegelt: niemand kommt durch, auch deine nicht, bis du es entriegelst.
+
+> Gate turned. It stays this way.
+de Tor gedreht. Es bleibt so.
+
+> ABANDON
+de AUFGEBEN
+
+> DEMOLISH
+de ABREISSEN
+
+> Press DEMOLISH again to pull it down.
+de Drück nochmal ABREISSEN, um es niederzureißen.
+
+> STOP UPGRADE
+de AUSBAU STOPPEN
+
+> Stop growing into a %s
+de Wachstum zu %s stoppen
+
+> Stop the upgrade: all of its price is paid back.
+de Ausbau stoppen: der ganze Preis wird erstattet.
+
+> Upgrade to %s cancelled: paid back.
+de Ausbau zu %s abgebrochen: erstattet.
+
+> Upgrade to %s
+de Ausbau zu %s
+
+> Your %s is growing into a %s.
+de Dein %s wächst zu %s heran.
+
+> Training %s automatically.
+de %s wird automatisch ausgebildet.
+
+> Automatic training off.
+de Automatische Ausbildung aus.
+
+> RALLY
+de SAMMELN
+
+> GRUBS
+de LARVEN
+
+> %s research cancelled: paid back.
+de Forschung %s abgebrochen: erstattet.
+
+> Needs a Barracks, an Armoury or a Powder Wagon to refit at.
+de Braucht eine Kaserne, ein Zeughaus oder einen Pulverwagen zum Nachrüsten.
+
+> reload %d%% faster than a plain musket
+de lädt %d%% schneller nach als eine einfache Muskete
+
+> %s: +%d armour, +%d health (%s)
+de %s: +%d Panzerung, +%d Leben (%s)
+
+> armour (
+de Panzerung (
+
+> by kind
+de nach Art
+
+> the socket bayonet (+%d bayonet damage, thrusts %d%% faster)
+de das Tüllenbajonett (+%d Bajonettschaden, sticht %d%% schneller)
+
+> the shot pouch (%d shots instead of %d; he fills it at any powder source)
+de der Kugelbeutel (%d Schuss statt %d; er füllt ihn an jeder Pulverquelle)
+
+> Refit: %s   (%s a man)
+de Nachrüsten: %s   (%s pro Mann)
+
+> %d of them lack it: each pays, walks to the nearest Barracks, Armoury or Powder Wagon and gets %s there (%d s). Another order calls it off, paid back.
+de %d davon fehlt es: jeder zahlt, geht zur nächsten Kaserne, zum Zeughaus oder Pulverwagen und bekommt dort %s (%d s). Ein anderer Befehl bricht es ab, erstattet.
+
+> Queued: they get refitted after their current orders (%s).
+de Eingereiht: sie werden nach ihren aktuellen Befehlen nachgerüstet (%s).
+
+> %d soldier%s off to be refitted: %s.
+de %d Soldat(en)%s gehen zum Nachrüsten: %s.
+
+> AUTO REFIT
+de AUTO-NACHRÜSTEN
+
+> Auto refit (glowing = on)
+de Auto-Nachrüsten (leuchtet = an)
+
+> Idle soldiers within %d tiles of it get the upgrades researched that they lack, each paying the fee (if you can afford it).
+de Untätige Soldaten innerhalb von %d Feldern bekommen die erforschten Verbesserungen, die ihnen fehlen, und zahlen jeweils die Gebühr (wenn du sie dir leisten kannst).
+
+> Auto refit on: idle soldiers nearby get their upgrades here, paying the fees.
+de Auto-Nachrüsten an: untätige Soldaten in der Nähe bekommen hier ihre Verbesserungen und zahlen die Gebühren.
+
+> Auto refit off.
+de Auto-Nachrüsten aus.
+
+> LOAD
+de LADEN
+
+> Climbing in: the balloon comes down and holds still until they're aboard.
+de Einsteigen: der Ballon kommt herunter und hält still, bis sie an Bord sind.
+
+> Tap the Musketeers or Labourers to take aboard.
+de Tippe die Musketiere oder Arbeiter an, die an Bord sollen.
+
+> The basket is full.
+de Der Korb ist voll.
+
+> UNLOAD
+de ENTLADEN
+
+> Tap where to let them off (or DROP HERE).
+de Tippe an, wo sie aussteigen sollen (oder HIER ABSETZEN).
+
+> Nobody aboard.
+de Niemand an Bord.
+
+> RESTOCK
+de AUFFÜLLEN
+
+> Flying to the nearest powder: the pilot hauls kegs up on a rope until the store is full.
+de Fliegt zum nächsten Pulver: der Pilot zieht Fässer an einem Seil hoch, bis der Vorrat voll ist.
+
+> No Powder Wagon, Mill, Barracks or Town Hall to restock from.
+de Kein Pulverwagen, keine Mühle, Kaserne oder kein Rathaus zum Auffüllen.
+
+> The powder store is full.
+de Der Pulvervorrat ist voll.
+
+> STORM
+de STURM
+
+> Not enough charge: recharge inside a Clockwork field.
+de Nicht genug Ladung: in einem Uhrwerk-Feld aufladen.
+
+> Miasma isn't ready yet.
+de Miasma ist noch nicht bereit.
+
+> Not enough spoils.
+de Nicht genug Beute.
+
+> MIASMA
+de MIASMA
+
+> FOG
+de NEBEL
+
+> Not enough energy: FOG needs %d.
+de Nicht genug Energie: NEBEL braucht %d.
+
+> TONGUE
+de ZUNGE
+
+> Not enough energy: TONGUE needs %d.
+de Nicht genug Energie: ZUNGE braucht %d.
+
+> HOLD FIRE
+de FEUER HALTEN
+
+> Hold fire: they keep their pistols loaded.
+de Feuer halten: sie behalten ihre Pistolen geladen.
+
+> Pistols free: they fire by themselves.
+de Pistolen frei: sie feuern von selbst.
+
+> Hold fire: they shoot only at what you order them to attack.
+de Feuer halten: sie schießen nur auf das, was du angreifen lässt.
+
+> Fire at will: they shoot by themselves.
+de Feuer frei: sie schießen von selbst.
+
+> HOLD GAS
+de GAS HALTEN
+
+> SPIT
+de SPUCKEN
+
+> COURIER
+de KURIER
+
+> Courier: idle Ornithopters fetch batteries and wind up constructs that ran down.
+de Kurier: untätige Ornithopter holen Batterien und ziehen abgelaufene Konstrukte auf.
+
+> Courier off.
+de Kurier aus.
+
+> OVERLOAD
+de ÜBERLADEN
+
+> No battery: an Ornithopter on COURIER fetches one from an energy building.
+de Keine Batterie: ein Ornithopter auf KURIER holt eine aus einem Energiegebäude.
+
+> BRACE
+de STEMMEN
+
+> ~ BRACE
+de ~ STEMMEN
+
+> LAND
+de LANDEN
+
+> TAKE OFF
+de ABHEBEN
+
+> SUPPLY
+de VERSORGEN
+
+> The Town Hall's haulers bring kegs from the Powder Mill while the wagon has room.
+de Die Pferdeknechte des Rathauses bringen Fässer von der Pulvermühle, solange der Wagen Platz hat.
+
+> Supply off: no more keg runs.
+de Versorgung aus: keine Fassfahrten mehr.
+
+> Keeps %d horse%s: the Town Hall's haulers bring spares.
+de Hält %d Pferd(e)%s: die Pferdeknechte des Rathauses bringen Ersatz.
+
+> Keeps no spare horses.
+de Hält keine Ersatzpferde.
+
+> CANISTER
+de KARTÄTSCHE
+
+> ROUND SHOT
+de VOLLKUGEL
+
+> ADVANCED
+de ERWEITERT
+
+> ARMOUR
+de PANZERUNG
+
+> MATCHLOCK
+de LUNTENSCHLOSS
+
+> FLINTLOCK
+de STEINSCHLOSS
+
+> CAPLOCK
+de PERKUSSION
+
+> BAYONET
+de BAJONETT
+
+> POUCH
+de BEUTEL
+
+> LEAD
+de FÜHREN
+
+> RELEASE
+de FREILASSEN
+
+> MOUNT
+de AUFSITZEN
+
+> DISMOUNT
+de ABSITZEN
+
+> RELEASE HORSE
+de PFERD FREILASSEN
+
+> HARNESS
+de ANSPANNEN
+
+> Can't train that here.
+de Das kann hier nicht ausgebildet werden.
+
+> Training %s automatically in every building that can.
+de %s wird in jedem Gebäude, das es kann, automatisch ausgebildet.
+
+> Not enough gold.
+de Nicht genug Gold.
+
+> Each grub becomes one building: every selected grub already has one.
+de Jede Larve wird zu einem Gebäude: jede ausgewählte Larve hat schon eins.
+
+> Now pick where it ends (the same spot for a single piece).
+de Wähle jetzt, wo es endet (dieselbe Stelle für ein einzelnes Stück).
+
+> Nothing could be placed there.
+de Dort konnte nichts gesetzt werden.
+
+> RESUME
+de WEITER
+
+> MINIMAP
+de MINIKARTE
+
+> SURRENDER
+de AUFGEBEN
+
+> QUIT TO MENU
+de ZUM MENÜ
+
+> type, Enter sends, Esc cancels
+de tippen, Enter sendet, Esc bricht ab
+
+> QUICK CHAT
+de SCHNELLCHAT
+
+> %d energy (%s batteries stored)
+de %d Energie (%s Batterien gespeichert)
+
+> P%d %s   %d %s · %d %s · %d/%d supply
+de P%d %s   %d %s · %d %s · %d/%d Versorgung
+
+> APM %d
+de APM %d
+
+> DRAG
+de ZIEHEN
+
+> BOX
+de RAHMEN
+
+> PAN
+de SCHWENKEN
+
+> Tap where to move
+de Tippe an, wohin
+
+> Tap a target or place to attack-move
+de Tippe ein Ziel oder einen Ort für die Angriffsbewegung an
+
+> Tap the rally point
+de Tippe den Sammelpunkt an
+
+> Tap the enemy to lash with the tongue
+de Tippe den Feind an, um ihn mit der Zunge zu treffen
+
+> Tap where to cast the %s
+de Tippe an, wo %s gewirkt werden soll
+
+> storm (it stuns your own units too)
+de Sturm (betäubt auch deine eigenen Einheiten)
+
+> fog (shots from or into it miss half the time, yours too)
+de Nebel (Schüsse aus ihm oder in ihn verfehlen zur Hälfte, auch deine)
+
+> healing miasma
+de heilendes Miasma
+
+> Tap where new soldiers gather
+de Tippe an, wo sich neue Soldaten sammeln
+
+> Tap a Feeding Pit (or a spot) for new grubs
+de Tippe eine Futtergrube (oder eine Stelle) für neue Larven an
+
+> Tap
+de Tippen
+
+> Click
+de Klicken
+
+> (right-click or Esc cancels)
+de (Rechtsklick oder Esc bricht ab)
+
+> Click to build (Shift-click: queue more), right-click or Esc cancels
+de Klicken zum Bauen (Shift-Klick: mehr einreihen), Rechtsklick oder Esc bricht ab
+
+> Drag to position, tap again or PLACE to build
+de Ziehen zum Platzieren, nochmal tippen oder SETZEN zum Bauen
+
+> Click where the wall starts
+de Klicke, wo die Mauer beginnt
+
+> Click where it ends
+de Klicke, wo sie endet
+
+> Drag to where the wall starts, then START
+de Zieh dorthin, wo die Mauer beginnt, dann START
+
+> Drag to where it ends, then END
+de Zieh dorthin, wo sie endet, dann ENDE
+
+> Tap anything to see what it is  (? again: cancel)
+de Tippe etwas an, um zu sehen, was es ist  (? nochmal: abbrechen)
+
+> PAUSED
+de PAUSIERT
+
+> (loose)
+de (frei)
+
+> %d/%d horse%s%s
+de %d/%d Pferd(e)%s%s
+
+> +%d%% speed
+de +%d%% Tempo
+
+> Seasoned horse (rank %d)
+de Erfahrenes Pferd (Rang %d)
+
+> Working at the %s.
+de Arbeitet bei: %s.
+
+> Hauling food worth %d to the %s.
+de Bringt Nahrung im Wert von %d zu: %s.
+
+> Burrow
+de Bau
+
+> Feeding at the pit: takes half damage.
+de Frisst an der Grube: nimmt halben Schaden.
+
+> Bandaging a soldier.
+de Verbindet einen Soldaten.
+
+> Raising a fallen soldier...
+de Richtet einen gefallenen Soldaten auf...
+
+> Going to raise a fallen soldier.
+de Geht, um einen gefallenen Soldaten aufzurichten.
+
+> Under the cross for %d s: no bandage or raising meanwhile, and if he falls now he's gone for good.
+de Unter dem Kreuz für %d s: kein Verbinden oder Aufrichten so lange, und fällt er jetzt, ist er für immer verloren.
+
+> Packed: it rolls, can't fire. DEPLOY to fire.
+de Eingepackt: es rollt, kann nicht feuern. AUFSTELLEN zum Feuern.
+
+> Deploying...
+de Stellt auf...
+
+> Set up: lobs shells 5 to 11 tiles (over walls) at anything your side can see.
+de Aufgestellt: wirft Granaten 5 bis 11 Felder weit (über Mauern) auf alles, was deine Seite sieht.
+
+> Packing up...
+de Packt ein...
+
+> Shells %d/%d%s
+de Granaten %d/%d%s
+
+> (OUT: refill at a Mill, Barracks, Hall or Wagon)
+de (LEER: auffüllen an Mühle, Kaserne, Rathaus oder Wagen)
+
+> Limbered: the horse tows it. UNLIMBER to fire.
+de Aufgeprotzt: das Pferd zieht sie. ABPROTZEN zum Feuern.
+
+> Unlimbering...
+de Protzt ab...
+
+> Set up: %s loaded. Fires at anything your side can see.
+de Aufgestellt: %s geladen. Feuert auf alles, was deine Seite sieht.
+
+> round shot
+de Vollkugel
+
+> Limbering up...
+de Protzt auf...
+
+> Powder %d/%d%s
+de Pulver %d/%d%s
+
+> Loose: nobody's horse. A man who can lead horses takes it by walking up; the Brood can kill it.
+de Frei: niemandes Pferd. Ein Mann, der Pferde führen kann, nimmt es, wenn er hingeht; die Brut kann es töten.
+
+> A %s is coming for it.
+de Ein %s kommt es holen.
+
+> Led by a %s.
+de Geführt von: %s.
+
+> Going to the %s, to be hitched there.
+de Geht zu: %s, um dort angespannt zu werden.
+
+> Hitched at the %s till its rider or gun comes out: it can't be hurt or taken.
+de Angebunden bei: %s, bis sein Reiter oder Geschütz herauskommt: es kann nicht verletzt oder gestohlen werden.
+
+> Going to be harnessed to the %s.
+de Wird angespannt an: %s.
+
+> Grazing, unattended: keep a man by it, or an enemy man can steal it.
+de Grast unbewacht: lass einen Mann dabei, sonst kann ein feindlicher Mann es stehlen.
+
+> Seasoning %d/%d tiles. Heals by itself.
+de Erfahrung %d/%d Felder. Heilt von selbst.
+
+> Fully seasoned. Heals by itself.
+de Voll erfahren. Heilt von selbst.
+
+> NO HORSE: it can't move (HARNESS one).
+de KEIN PFERD: es kann sich nicht bewegen (eins ANSPANNEN).
+
+> Fires from where it stands.
+de Feuert von dort, wo es steht.
+
+> It still supplies.
+de Es versorgt weiter.
+
+> Rides fast; dismounts to fire. Powder %d/%d · reload %s (waits while he rides)
+de Reitet schnell; sitzt zum Feuern ab. Pulver %d/%d · Nachladen %s (wartet, solange er reitet)
+
+> %.1f s left
+de %.1f s übrig
+
+> Unarmed scout: very fast, sees far.
+de Unbewaffneter Späher: sehr schnell, sieht weit.
+
+> Reload %.1f s
+de Nachladen %.1f s
+
+> Reload %.1f/%.1f s
+de Nachladen %.1f/%.1f s
+
+> Powder 0/%d OUT: bayonet only · %s
+de Pulver 0/%d LEER: nur Bajonett · %s
+
+> Powder %d/%d · %s
+de Pulver %d/%d · %s
+
+> Powder %d/%d shots · SUPPLY %s%s · blows up when destroyed
+de Pulver %d/%d Schuss · VERSORGEN %s%s · explodiert bei Zerstörung
+
+> (%d kegs on the way)
+de (%d Fässer unterwegs)
+
+> Walking: can't attack. ROOT her to lob spit blobs.
+de Läuft: kann nicht angreifen. WURZELN, damit sie Speiklumpen wirft.
+
+> Rooting...
+de Wurzelt...
+
+> Rooted: lobs spit blobs and spreads swamp.
+de Verwurzelt: wirft Speiklumpen und breitet Sumpf aus.
+
+> Uprooting...
+de Entwurzelt...
+
+> Miasma ready in %ds.
+de Miasma bereit in %ds.
+
+> Energy %d / %d (FOG %d, TONGUE %d, MIASMA %d) · fills %s
+de Energie %d / %d (NEBEL %d, ZUNGE %d, MIASMA %d) · füllt sich %s
+
+> twice as fast on swamp (now)
+de doppelt so schnell auf Sumpf (jetzt)
+
+> faster on swamp
+de schneller auf Sumpf
+
+> Aiming its tongue: %.1f s (don't move it!)
+de Zielt mit der Zunge: %.1f s (nicht bewegen!)
+
+> Charge %d / %d (a storm costs %d). %s
+de Ladung %d / %d (ein Sturm kostet %d). %s
+
+> Recharging in the field.
+de Lädt im Feld auf.
+
+> Full.
+de Voll.
+
+> Bring it into a Clockwork field to recharge.
+de Bring es in ein Uhrwerk-Feld zum Aufladen.
+
+> No charge yet: the Armoury drills the Cavalry Charge.
+de Noch keine Attacke: das Zeughaus drillt die Kavallerieattacke.
+
+> Charge ready: the next blow hits double and throws the enemy back.
+de Attacke bereit: der nächste Hieb trifft doppelt und wirft den Feind zurück.
+
+> Gallop about 2 s and the next blow is a charge.
+de Galoppiere etwa 2 s, dann ist der nächste Hieb eine Attacke.
+
+> Sabre up close. MOUNT a horse to ride.
+de Säbel im Nahkampf. Auf ein Pferd AUFSITZEN, um zu reiten.
+
+> Packed: rolls, can't fire. DEPLOY to fight.
+de Eingepackt: rollt, kann nicht feuern. AUFSTELLEN zum Kämpfen.
+
+> Deployed: powers constructs nearby and zaps enemies.
+de Aufgestellt: versorgt Konstrukte in der Nähe mit Energie und schockt Feinde.
+
+> Powder store %d/%d
+de Pulvervorrat %d/%d
+
+> coming down: %d climbing in
+de kommt herunter: %d steigen ein
+
+> hauling a keg up (%.1f s)
+de zieht ein Fass hoch (%.1f s)
+
+> off to restock
+de unterwegs zum Auffüllen
+
+> pilot only: LOAD Musketeers to fight
+de nur Pilot: Musketiere LADEN zum Kämpfen
+
+> low: RESTOCK at a Wagon, Mill, Barracks or Hall
+de knapp: AUFFÜLLEN an Wagen, Mühle, Kaserne oder Rathaus
+
+> %d/%d aboard
+de %d/%d an Bord
+
+> Flying: hunts flyers with spines. LAND to fight on the ground.
+de Fliegt: jagt Flieger mit Stacheln. LANDEN zum Kampf am Boden.
+
+> Looking for open ground to land on...
+de Sucht offenes Gelände zum Landen...
+
+> Landing...
+de Landet...
+
+> Landed: walks and bites ground units; anything can hit it. TAKE OFF to fly.
+de Gelandet: läuft und beißt Bodeneinheiten; alles kann es treffen. ABHEBEN zum Fliegen.
+
+> Taking off...
+de Hebt ab...
+
+> Out of gas: deflated, slower and harmless. Gas %d / 100 (fills faster on swamp).
+de Kein Gas: geschrumpft, langsamer und harmlos. Gas %d / 100 (füllt sich schneller auf Sumpf).
+
+> %d + %d s cloud
+de %d + %d s Wolke
+
+> Gas %d/100 · HOLD GAS: bursts for %s
+de Gas %d/100 · GAS HALTEN: platzt für %s
+
+> Gas %d/100 · burst %s · %d spit%s left
+de Gas %d/100 · Platzen %s · %d Spuckladung(en)%s übrig
+
+> Carrying a %s battery: OVERLOAD a construct with it, or it winds one up on COURIER.
+de Trägt eine %s-Batterie: ein Konstrukt damit ÜBERLADEN, oder auf KURIER zieht es eins auf.
+
+> Courier: fetching batteries for constructs that run down.
+de Kurier: holt Batterien für Konstrukte, die ablaufen.
+
+> RUN DOWN: frozen until a Winder cranks it up again (or a field reaches it).
+de ABGELAUFEN: erstarrt, bis ein Aufzieher es wieder aufzieht (oder ein Feld es erreicht).
+
+> Spring %d%%%s: about 50 s away from a field and it runs down.
+de Feder %d%%%s: etwa 50 s fern von einem Feld, und sie läuft ab.
+
+> (being cranked)
+de (wird aufgezogen)
+
+> BRACED: can't move; armour 7; shots at your units behind the shield hit it instead. Charge %d%%.
+de GESTEMMT: kann sich nicht bewegen; Panzerung 7; Schüsse auf deine Einheiten hinter dem Schild treffen stattdessen ihn. Ladung %d%%.
+
+> Saws %d%% spun up (x%.1f damage) · Charge %d%%: spinning drains it fast.
+de Sägen %d%% angelaufen (x%.1f Schaden) · Ladung %d%%: das Drehen leert sie schnell.
+
+> Winding its own spring (%d s).
+de Zieht die eigene Feder auf (%d s).
+
+> OVERCHARGED: +15%% damage while it stays here. Charge %d%%.
+de ÜBERLADEN: +15%% Schaden, solange es hier bleibt. Ladung %d%%.
+
+> OVERLOADED for %d s: +50%% damage, +30%% speed. Burns out to 25%% charge.
+de ÜBERLADEN für %d s: +50%% Schaden, +30%% Tempo. Brennt auf 25%% Ladung herunter.
+
+> In danger near enemy buildings!
+de In Gefahr nahe feindlicher Gebäude!
+
+> Can't be hurt here. Bandages wounded soldiers.
+de Kann hier nicht verletzt werden. Verbindet verwundete Soldaten.
+
+> OUT OF CHARGE: shut down. A field (tower, pylon, deployed Tesla Cart) or a Winder brings it back.
+de KEINE LADUNG: abgeschaltet. Ein Feld (Turm, Mast, aufgestellter Tesla-Karren) oder ein Aufzieher bringt es zurück.
+
+> Charge %d%%: it runs down away from a field and shuts down when empty.
+de Ladung %d%%: sie läuft fern von einem Feld ab und schaltet sich leer ab.
+
+> Leading %d horse%s
+de Führt %d Pferd(e)%s
+
+> Dragoon on foot (remounts to move)
+de Dragoner zu Fuß (sitzt zum Bewegen auf)
+
+> refitting: %s...
+de rüstet nach: %s...
+
+> off to be refitted: %s
+de unterwegs zum Nachrüsten: %s
+
+> Plain musket
+de Einfache Muskete
+
+> No armour
+de Keine Panzerung
+
+> Waiting for its crate: a Winder fetches it from a Clocktower.
+de Wartet auf seine Kiste: ein Aufzieher holt sie von einem Uhrturm.
+
+> Its crate is on the way, on a Winder's back.
+de Seine Kiste ist unterwegs, auf dem Rücken eines Aufziehers.
+
+> Its crate was dropped on the way: send a Winder onto it (destroyed, the building is cancelled).
+de Seine Kiste wurde unterwegs fallen gelassen: schick einen Aufzieher hin (zerstört, wird das Gebäude abgebrochen).
+
+> Waiting for a %s.
+de Wartet auf: %s.
+
+> Winder to start it
+de Aufzieher zum Starten
+
+> grub to turn into it
+de Larve, die sich hineinverwandelt
+
+> Growing
+de Wächst
+
+> Under construction
+de Im Bau
+
+> tired soil: expand
+de müder Boden: erweitern
+
+> spent: farms pay a third
+de erschöpft: Höfe bringen ein Drittel
+
+> running low
+de wird knapp
+
+> spent: the Mill grinds at a quarter
+de erschöpft: die Mühle mahlt zu einem Viertel
+
+> (spent: its crushers pay a quarter; expand)
+de (erschöpft: seine Brecher bringen ein Viertel; erweitern)
+
+> (running low)
+de (wird knapp)
+
+> (spent: its Boilers fill at a third)
+de (erschöpft: seine Kessel füllen zu einem Drittel)
+
+> +%.1f powder/s%s
+de +%.1f Pulver/s%s
+
+> saltpetre spent: a quarter; expand to a new Town Hall
+de Salpeter erschöpft: ein Viertel; erweitere zu einem neuen Rathaus
+
+> saltpetre running low
+de Salpeter wird knapp
+
+> Each load is worth %.1f%s
+de Jede Ladung ist %.1f%s wert
+
+> spent ground: a third; grow a Burrow on fresh ground
+de Boden erschöpft: ein Drittel; lass einen Bau auf frischem Boden wachsen
+
+> %d/%d batteries ready (one every %.1f s)%s
+de %d/%d Batterien bereit (eine alle %.1f s)%s
+
+> coal spent: a third as fast
+de Kohle erschöpft: ein Drittel so schnell
+
+> coal running low
+de Kohle wird knapp
+
+> %s batteries: %d ore; after %d s on the road they lose %d%% a second%s
+de %s Batterien: %d Erz; nach %d s auf dem Weg verlieren sie %d%% pro Sekunde%s
+
+> ore spent: a quarter
+de Erz erschöpft: ein Viertel
+
+> ore running low
+de Erz wird knapp
+
+> SACRIFICE Brood creatures here: %d%% of their biomass as spoils (a Raptor: %d).
+de OPFERE hier Brut-Kreaturen: %d%% ihrer Biomasse als Beute (ein Raptor: %d).
+
+> (next in %ds)
+de (nächste in %ds)
+
+> spent: pits yield a third, grow a Burrow on fresh ground
+de erschöpft: Gruben bringen ein Drittel, lass einen Bau auf frischem Boden wachsen
+
+> Growing into a %s: %d s left
+de Wächst zu %s heran: %d s übrig
+
+> base Winders
+de Basis-Aufzieher
+
+> Winders
+de Aufzieher
+
+> (enemy)
+de (Feind)
+
+> Veteran
+de Veteran
+
+> %d kills +%d%%
+de %d Abschüsse +%d%%
+
+> Friendly fire: %d of ours killed.
+de Eigenbeschuss: %d von uns getötet.
+
+> Armour %d/%d
+de Panzerung %d/%d
+
+> Bayonet %d/%d
+de Bajonett %d/%d
+
+> Pouch %d/%d
+de Beutel %d/%d
+
+> no lock %d
+de ohne Schloss %d
+
+> refitting %d
+de rüstet nach %d
+
+> Pistol LOADED
+de Pistole GELADEN
+
+> Pistol EMPTY
+de Pistole LEER
+
+> reloads on foot
+de lädt zu Fuß nach
+
+> no powder to reload
+de kein Pulver zum Nachladen
+
+> reloading %.1f s
+de lädt nach %.1f s
+
+> reloads when out of the fight
+de lädt außerhalb des Kampfes nach
+
+> (HOLD FIRE)
+de (FEUER HALTEN)
+
+> Fetching %d horse%s by the reins.
+de Holt %d Pferd(e)%s am Zügel.
+
+> No free horse nearby.
+de Kein freies Pferd in der Nähe.
+
+> No free horse of yours within %d tiles.
+de Kein freies Pferd von dir innerhalb von %d Feldern.
+
+> Released: the horses graze where they stand.
+de Freigelassen: die Pferde grasen, wo sie stehen.
+
+> ARMOURED
+de GEPANZERT
+
+> ARM.
+de GEP.
+
+> Then pick where to go: they walk there without stopping to fight.
+de Dann wähle, wohin: sie gehen dorthin, ohne zum Kämpfen anzuhalten.
+
+> Then pick a target, or a place: they walk there fighting everything they meet.
+de Dann wähle ein Ziel oder einen Ort: sie gehen dorthin und bekämpfen alles, was ihnen begegnet.
+
+> Drop every order and stand.
+de Alle Befehle fallen lassen und stehen bleiben.
+
+> Stand here and fight whatever comes in reach, without chasing.
+de Hier stehen und alles bekämpfen, was in Reichweite kommt, ohne zu verfolgen.
+
+> Then pick a place: they walk there and back, again and again, fighting whatever they meet on the way.
+de Dann wähle einen Ort: sie gehen hin und zurück, immer wieder, und bekämpfen alles, was ihnen unterwegs begegnet.
+
+> Every building this worker can put up.
+de Jedes Gebäude, das dieser Arbeiter errichten kann.
+
+> Then pick where new units gather when they come out.
+de Dann wähle, wo sich neue Einheiten sammeln, wenn sie herauskommen.
+
+> Then pick a Feeding Pit (or a spot) for new grubs.
+de Dann wähle eine Futtergrube (oder eine Stelle) für neue Larven.
+
+> Back to the orders.
+de Zurück zu den Befehlen.
+
+> The next page of buttons.
+de Die nächste Seite mit Knöpfen.
+
+> Pull the building down: press twice. Nothing comes back.
+de Das Gebäude niederreißen: zweimal drücken. Nichts kommt zurück.
+
+> Cancel the building: three quarters of its cost come back (all of it if work never began).
+de Das Gebäude abbrechen: drei Viertel der Kosten kommen zurück (alles, wenn die Arbeit nie begann).
+
+> Build it at the marked spot.
+de An der markierten Stelle bauen.
+
+> Mark where the wall starts.
+de Markiere, wo die Mauer beginnt.
+
+> Mark where the wall ends (the same spot for a single piece).
+de Markiere, wo die Mauer endet (dieselbe Stelle für ein einzelnes Stück).
+
+> Turn the gate the other way. It stays that way.
+de Das Tor andersherum drehen. Es bleibt so.
+
+> Keg runs (glowing = on): while the wagon has room, the Town Hall's haulers (right-click Labourers onto the Town Hall) carry kegs to it from the nearest Powder Mill. A Labourer killed with a keg blows up.
+de Fassfahrten (leuchtet = an): solange der Wagen Platz hat, tragen die Pferdeknechte des Rathauses (Arbeiter per Rechtsklick aufs Rathaus) Fässer von der nächsten Pulvermühle zu ihm. Ein Arbeiter, der mit einem Fass getötet wird, explodiert.
+
+> Set the gun up to fire (2.5 s). It can't move until it limbers again.
+de Das Geschütz zum Feuern aufstellen (2,5 s). Es kann sich nicht bewegen, bis es wieder aufgeprotzt ist.
+
+> Hitch the gun to the horse to move it (2.5 s). It can't fire while limbered.
+de Das Geschütz an das Pferd hängen, um es zu bewegen (2,5 s). Aufgeprotzt kann es nicht feuern.
+
+> Set it up to fire (3 s). It can't move until it packs up.
+de Zum Feuern aufstellen (3 s). Es kann sich nicht bewegen, bis es eingepackt ist.
+
+> Pack it up to move (3 s). It can't fire while packed.
+de Zum Bewegen einpacken (3 s). Eingepackt kann es nicht feuern.
+
+> Short range, a cone of musket balls: big damage, +50% against Light units, and it hits flyers.
+de Kurze Reichweite, ein Kegel aus Musketenkugeln: hoher Schaden, +50% gegen leichte Einheiten, und trifft Flieger.
+
+> The longest range in the game. The ball ploughs through a line of men, YOUR OWN TOO, and smashes buildings. Can't hit flyers.
+de Die größte Reichweite im Spiel. Die Kugel pflügt durch eine Reihe Männer, AUCH DEINE EIGENEN, und zertrümmert Gebäude. Kann keine Flieger treffen.
+
+> The grubs wrap every body nearby (friend or foe) in a cocoon and carry it to a Burrow (or Warren, Broodmound) as spoils. Bodies rot after 2 minutes.
+de Die Larven hüllen jeden Körper in der Nähe (Freund oder Feind) in einen Kokon und tragen ihn als Beute zu einem Bau (oder Gehege, Bruthügel). Körper verrotten nach 2 Minuten.
+
+> The selected creatures (not grubs) go to the nearest Brood Pen and are offered up: 12% of their biomass cost as spoils.
+de Die ausgewählten Kreaturen (keine Larven) gehen zum nächsten Brutpferch und werden geopfert: 12% ihrer Biomassekosten als Beute.
+
+> Stop spitting and keep the sac full: the Bloater drifts in and bursts as a huge acid bomb.
+de Aufhören zu spucken und den Sack voll halten: der Blähling treibt heran und platzt als riesige Säurebombe.
+
+> Pistols (glowing = on): Horsemen, Cuirassiers and Officers keep their one pistol shot and fight with the sabre only, until you turn it off. (HOLD is still stand-ground.)
+de Pistolen (leuchtet = an): Reiter, Kürassiere und Offiziere behalten ihren einen Pistolenschuss und kämpfen nur mit dem Säbel, bis du es ausschaltest. (HALTEN heißt weiter: Stellung halten.)
+
+> Lob acid from range. Every glob uses gas, so the final burst gets smaller.
+de Säure aus der Distanz werfen. Jeder Klumpen verbraucht Gas, also wird das letzte Platzen kleiner.
+
+> 50 energy: a fog bank on a spot for 12 s. Shots fired from or into it miss half the time (yours too); units inside see 2 tiles.
+de 50 Energie: eine Nebelbank auf einer Stelle für 12 s. Schüsse aus ihr oder in sie verfehlen zur Hälfte (auch deine); Einheiten darin sehen 2 Felder weit.
+
+> 75 energy: mark an enemy on the ground for 3 s, then drag it to the Toad's feet. Heavy engines are only staggered.
+de 75 Energie: markiere einen Feind am Boden für 3 s, dann zieh ihn zu den Füßen der Kröte. Schwere Maschinen taumeln nur.
+
+> 30 spoils: a green cloud for 8 s. Brood inside heal up to 30% of their health. Then 18 s to recover.
+de 30 Beute: eine grüne Wolke für 8 s. Brut darin heilt bis zu 30% ihrer Lebenspunkte. Dann 18 s zum Erholen.
+
+> Dig in (2.5 s): she lobs splashing spit blobs and spreads swamp, but can't move.
+de Eingraben (2,5 s): sie wirft spritzende Speiklumpen und breitet Sumpf aus, kann sich aber nicht bewegen.
+
+> Walk again (2.5 s). Walking, she can't attack.
+de Wieder laufen (2,5 s). Beim Laufen kann sie nicht angreifen.
+
+> Land (1.2 s) to bite ground units. Landed, anything can hit it, and it can't touch flyers.
+de Landen (1,2 s), um Bodeneinheiten zu beißen. Gelandet kann alles es treffen, und es erreicht keine Flieger.
+
+> Fly again (1.2 s) and hunt flyers with spines.
+de Wieder fliegen (1,2 s) und Flieger mit Stacheln jagen.
+
+> Then tap Musketeers or Labourers (4 at most): they climb in. Men selected with the balloon climb in at once.
+de Dann tippe Musketiere oder Arbeiter an (höchstens 4): sie steigen ein. Mit dem Ballon ausgewählte Männer steigen sofort ein.
+
+> Then pick where to drop them: the balloon flies there and lets everyone off.
+de Dann wähle, wo sie abgesetzt werden: der Ballon fliegt hin und lässt alle aussteigen.
+
+> Let everyone off right below the balloon.
+de Alle direkt unter dem Ballon aussteigen lassen.
+
+> Fly to the nearest powder (Wagon, Mill, Barracks or Hall) and haul kegs up until the 40-shot store is full.
+de Zum nächsten Pulver fliegen (Wagen, Mühle, Kaserne oder Rathaus) und Fässer hochziehen, bis der 40-Schuss-Vorrat voll ist.
+
+> Research: %s
+de Forschung: %s
+
+> Queued like a unit; CANCEL takes it back out (paid back).
+de Wie eine Einheit eingereiht; ABBRECHEN nimmt es wieder heraus (erstattet).
+
+> %s  ·  %d s  ·  %d supply%s
+de %s  ·  %d s  ·  %d Versorgung%s
+
+> %d an egg
+de %d pro Ei
+
+> Armour
+de Panzerung
+
+> the Socket Bayonet
+de das Tüllenbajonett
+
+> Comes out with %s (the refit fees are in the price).
+de Kommt mit %s heraus (die Nachrüstgebühren sind im Preis).
+
+> Right-click
+de Rechtsklick
+
+> Hold
+de Halten
+
+> train it automatically (glows while on).
+de automatisch ausbilden (leuchtet, solange an).
+
+> +%d supply
+de +%d Versorgung
+
+> %d built  ·  reach %d tiles from the capital
+de %d gebaut  ·  Reichweite %d Felder ab der Hauptstadt
+
+> %d of %d here
+de %d von %d hier
+
+> Automatic work (glowing = on): idle workers go back to their posts by themselves. Press to switch it off, to scout or keep a builder free.
+de Automatische Arbeit (leuchtet = an): untätige Arbeiter gehen von selbst an ihre Posten zurück. Drück zum Ausschalten, um aufzuklären oder einen Bauarbeiter frei zu halten.
+
+> Then pick a damaged building or wall: they fix it (a full repair costs a quarter of its price).
+de Dann wähle ein beschädigtes Gebäude oder eine Mauer: sie reparieren es (eine volle Reparatur kostet ein Viertel des Preises).
+
+> automatic repair (glows while on).
+de automatische Reparatur (leuchtet, solange an).
+
+> Take the last thing in the queue back out (paid back).
+de Das Letzte in der Warteschlange wieder herausnehmen (erstattet).
+
+> Back out of this without doing it.
+de Das hier abbrechen, ohne es auszuführen.
+
+> %d / %d health
+de %d / %d Leben
+
+> armour %d
+de Panzerung %d
+
+> %d%% built
+de %d%% gebaut
+
+> %s, %d led
+de %s, %d geführt
+
+> Your free horses (riders' and guns' horses aren't counted); reserved ones are kept for a recruit in a queue. Horse Breeders sell them (40 gold each). Training a Horseman, Cuirassier, Field Cannon, Mortar or Powder Wagon takes a horse standing at its building, else a free one at a breeder, else a breeder trains one for it (40 gold more): one click does both. Any man can MOUNT a free horse. Left alone near an enemy man, a horse is stolen.
+de Deine freien Pferde (Pferde von Reitern und Geschützen zählen nicht); reservierte werden für einen Rekruten in einer Warteschlange zurückgehalten. Pferdezuchten verkaufen sie (je 40 Gold). Einen Reiter, Kürassier, eine Feldkanone, einen Mörser oder Pulverwagen auszubilden braucht ein Pferd an seinem Gebäude, sonst ein freies bei einer Zucht, sonst bildet eine Zucht eins dafür aus (40 Gold mehr): ein Klick macht beides. Jeder Mann kann auf ein freies Pferd AUFSITZEN. Allein in der Nähe eines feindlichen Mannes wird ein Pferd gestohlen.
+
+> Supply: %d of %d used
+de Versorgung: %d von %d belegt
+
+> Workers %d · Army %d · In production %d.\nEvery unit takes supply. Each %s and %s raises the cap, up to %d.
+de Arbeiter %d · Armee %d · In Produktion %d.\nJede Einheit braucht Versorgung. Jede(s) %s und %s erhöht die Grenze, bis %d.
+
+> Pays for everything. Labourers on Farms bring in the harvests; a Town Hall's soil runs out in time.
+de Bezahlt alles. Arbeiter auf Höfen bringen die Ernten ein; der Boden eines Rathauses geht mit der Zeit zur Neige.
+
+> Black powder for muskets, cannons and mortars, and for refilling soldiers. Labourers grind it at the Powder Mill.
+de Schwarzpulver für Musketen, Kanonen und Mörser, und zum Auffüllen von Soldaten. Arbeiter mahlen es in der Pulvermühle.
+
+> Pays for everything. Grubs haul food from Feeding Pits to a Burrow: longer hauls pay more.
+de Bezahlt alles. Larven tragen Nahrung von Futtergruben zu einem Bau: längere Wege bringen mehr.
+
+> Bodies falling near a Brood Pen, grubs on HARVEST, and SACRIFICE at the Pen. Pays for the big creatures.
+de Körper, die nahe einem Brutpferch fallen, Larven auf ERNTEN, und OPFERN am Pferch. Bezahlt die großen Kreaturen.
+
+> Nothing to explain there.
+de Da gibt es nichts zu erklären.
+
+> behind the hall
+de hinter dem Hauptgebäude
+
+> about even
+de etwa gleich
+
+> ECONOMY
+de WIRTSCHAFT
+
+> Only a built gate can be locked.
+de Nur ein fertiges Tor kann verriegelt werden.
+
+> Something is in the gateway.
+de Etwas steht im Torweg.
+
+> Not enough gold for the whole wall.
+de Nicht genug Gold für die ganze Mauer.
+
+> its Mill grinds
+de seine Mühle mahlt
+
+> its crushers pay
+de seine Brecher bringen
+
+> The %s at your %s is spent: %s at a quarter. Expand to fresh %s.
+de %s bei deinem %s ist erschöpft: %s zu einem Viertel. Erweitere zu frischem %s.
+
+> The %s at your %s is running low (%d%% left): expand to fresh %s soon.
+de %s bei deinem %s wird knapp (%d%% übrig): erweitere bald zu frischem %s.
+
+> Harvest in %ds
+de Ernte in %ds
+
+> +%d gold%s
+de +%d Gold%s
+
+> Haulers %d/%d
+de Pferdeknechte %d/%d
+
+> Soil: %d%% (%d gold)%s
+de Boden: %d%% (%d Gold)%s
+
+> Saltpetre: %d%% (%d powder)%s
+de Salpeter: %d%% (%d Pulver)%s
+
+> allows 2 Farms and 1 Powder Mill nearby
+de erlaubt 2 Höfe und 1 Pulvermühle in der Nähe
+
+> Ore: %d left%s
+de Erz: %d übrig%s
+
+> Coal: %d%%%s
+de Kohle: %d%%%s
+
+> allows 2 Boilers and 2 Ore Crushers nearby
+de erlaubt 2 Kessel und 2 Erzbrecher in der Nähe
+
+> Horses here: %d (Horsemen, Dragoons, cannons, mortars and wagons need one each)
+de Pferde hier: %d (Reiter, Dragoner, Kanonen, Mörser und Wagen brauchen je eins)
+
+> Eggs: %d / %d%s
+de Eier: %d / %d%s
+
+> Ground: %d%% (%d biomass)%s
+de Boden: %d%% (%d Biomasse)%s
+
+> Efficiency %d%%: %d/%d %s
+de Effizienz %d%%: %d/%d %s
+
+> %s %d%%
+de %s %d%%
+
+> %s%d kill%s
+de %s%d Kill%s
+
+> +%d%% damage
+de +%d%% Schaden
+
+> soil
+de Boden
+
+> saltpetre
+de Salpeter
+
+> ore
+de Erz
+
+> coal
+de Kohle
+
+> ground
+de Boden
+
+> gold
+de Gold
+
+> powder
+de Pulver
+
+> spoils
+de Beute
+
+> biomass
+de Biomasse
+
+> energy
+de Energie
+
+> %d gold
+de %d Gold
+
+> %d powder
+de %d Pulver
+
+> %d spoils
+de %d Beute
+
+> %d biomass
+de %d Biomasse
+
+> %d ore
+de %d Erz
+
+> %d energy
+de %d Energie
+
+> Your Boilers' coal is spent: they fill no more batteries. Build a Clocktower on fresh ground.
+de Die Kohle deiner Kessel ist erschöpft: sie füllen keine Batterien mehr. Bau einen Uhrturm auf frischem Boden.
+
+> Your Boilers' coal is running low (%d%% left): expand to fresh ground soon.
+de Die Kohle deiner Kessel wird knapp (%d%% übrig): erweitere bald auf frischen Boden.
+
+> The ground around your %s is spent: barren, its pits yield nothing. Grow a Burrow on fresh ground.
+de Der Boden um deinen %s ist erschöpft: unfruchtbar, seine Gruben bringen nichts. Lass einen Bau auf frischem Boden wachsen.
+
+> The ground around your %s is running low (%d%% left): grow a Burrow on fresh ground soon.
+de Der Boden um deinen %s wird knapp (%d%% übrig): lass bald einen Bau auf frischem Boden wachsen.
+
+> The soil around your Town Hall is barren: its farms pay nothing. Expand to fresh land.
+de Der Boden um dein Rathaus ist unfruchtbar: seine Höfe bringen nichts. Erweitere auf frisches Land.
+
+> The soil around your Town Hall is running low (%d%% left): expand to fresh land soon.
+de Der Boden um dein Rathaus wird knapp (%d%% übrig): erweitere bald auf frisches Land.
+
+> Your capital has fallen: the next Burrow is the new capital.
+de Deine Hauptstadt ist gefallen: der nächste Bau ist die neue Hauptstadt.
+
+> Must stand on swamp joined to a Burrow's swamp.
+de Muss auf Sumpf stehen, der mit dem Sumpf eines Baus verbunden ist.
+
+> Needs a finished Burrow (your capital) first.
+de Braucht zuerst einen fertigen Bau (deine Hauptstadt).
+
+> Too far from your capital (reach %d tiles): spread your swamp (plant a Clutch Mound) to reach farther.
+de Zu weit von deiner Hauptstadt (Reichweite %d Felder): breite deinen Sumpf aus (pflanze einen Gelegehügel), um weiter zu reichen.
+
+> Must stand on swamp joined to your capital's.
+de Muss auf Sumpf stehen, der mit dem deiner Hauptstadt verbunden ist.
+
+> Powder bank empty: man your Powder Mills.
+de Pulvervorrat leer: besetze deine Pulvermühlen.
+
+> Powder bank empty: refills wait. Man your Powder Mills.
+de Pulvervorrat leer: Nachfüllen wartet. Besetze deine Pulvermühlen.
+
+> Out of powder!
+de Kein Pulver mehr!
+
+> Musketeers
+de Musketiere
+
+> Cannons
+de Kanonen
+
+> Mortars
+de Mörser
+
+> Men
+de Männer
+
+> %s out of powder: bring them to a Mill, Barracks, Hall or Powder Wagon.
+de %s ohne Pulver: bring sie zu einer Mühle, Kaserne, einem Rathaus oder Pulverwagen.
+
+> Can't build there: the spot is blocked.
+de Hier kann nicht gebaut werden: die Stelle ist blockiert.
+
+> Can't build there: it can't be reached.
+de Hier kann nicht gebaut werden: sie ist nicht erreichbar.
+
+> the spot was blocked
+de die Stelle war blockiert
+
+> it couldn't be reached
+de sie war nicht erreichbar
+
+> nobody was coming to start it
+de niemand kam, um es zu beginnen
+
+> +%d spoils
+de +%d Beute
+
+> Research Armour at the Armoury first.
+de Erforsche zuerst Panzerung im Zeughaus.
+
+> Coming soon.
+de Kommt bald.
+
+> Research %s at the %s first.
+de Erforsche zuerst %s bei: %s.
+
+> Needs a %s first.
+de Braucht zuerst: %s.
+
+> No eggs ready.
+de Keine Eier bereit.
+
+> Queue is full.
+de Warteschlange ist voll.
+
+> Needs a horse: build a Horse Breeder.
+de Braucht ein Pferd: bau eine Pferdezucht.
+
+> The Horse Breeders' queues are full.
+de Die Warteschlangen der Pferdezuchten sind voll.
+
+> Not enough %s for its horse (%d more).
+de Nicht genug %s für sein Pferd (%d mehr).
+
+> Only one %s per %s.
+de Nur ein(e) %s pro %s.
+
+> Supply is maxed out.
+de Versorgung ist am Maximum.
+
+> Need more supply: build a %s.
+de Mehr Versorgung nötig: bau: %s.
+
+> Can't research that here.
+de Das kann hier nicht erforscht werden.
+
+> Already done.
+de Schon erledigt.
+
+> Already in the queue.
+de Schon in der Warteschlange.
+
+> Research %s first.
+de Erforsche zuerst %s.
+
+> %s unlocked.
+de %s freigeschaltet.
+
+> %s researched: %s
+de %s erforscht: %s
+
+> Can't upgrade that.
+de Das kann nicht ausgebaut werden.
+
+> Already a %s.
+de Schon: %s.
+
+> Already upgrading.
+de Wird schon ausgebaut.
+
+> Your %s has grown into a %s: up to %d eggs.
+de Dein %s ist zu %s herangewachsen: bis zu %d Eier.
+
+> No Barracks, Armoury or Powder Wagon to refit at.
+de Keine Kaserne, kein Zeughaus oder Pulverwagen zum Nachrüsten.
+
+> Can't build on a ramp: build at the top or the bottom of it.
+de Kann nicht auf einer Rampe bauen: bau oben oder unten an ihr.
+
+> Blocked.
+de Blockiert.
+
+> Blocked: a building is planned there.
+de Blockiert: dort ist ein Gebäude geplant.
+
+> Brood structures must grow on your swamp.
+de Brut-Strukturen müssen auf deinem Sumpf wachsen.
+
+> Keep the ramp clear.
+de Halte die Rampe frei.
+
+> Too close to your other %s: it needs its own ground.
+de Zu nah an deinem anderen %s: es braucht eigenen Boden.
+
+> Each Burrow allows one Brood Pen: raise another Burrow at home for more.
+de Jeder Bau erlaubt einen Brutpferch: errichte zuhause einen weiteren Bau für mehr.
+
+> Each %s allows %d %s. Expand for more.
+de Jede(s) %s erlaubt %d %s. Erweitere für mehr.
+
+> Must be near your %s.
+de Muss nahe deinem %s sein.
+
+> Not enough energy: FOG needs %d (it fills over time, faster on swamp).
+de Nicht genug Energie: NEBEL braucht %d (füllt sich mit der Zeit, schneller auf Sumpf).
+
+> Not enough charge: the Stormcaller recharges inside a Clockwork field.
+de Nicht genug Ladung: der Sturmrufer lädt in einem Uhrwerk-Feld auf.
+
+> Not enough energy: a storm burns %d stored batteries.
+de Nicht genug Energie: ein Sturm verbraucht %d gespeicherte Batterien.
+
+> Miasma isn't ready yet (%ds).
+de Miasma ist noch nicht bereit (%ds).
+
+> The balloon must hover over open ground to take men aboard.
+de Der Ballon muss über offenem Gelände schweben, um Männer aufzunehmen.
+
+> Only Musketeers and Labourers fit in the basket.
+de Nur Musketiere und Arbeiter passen in den Korb.
+
+> The basket is full (%d men).
+de Der Korb ist voll (%d Männer).
+
+> Pick one of your constructs to overload.
+de Wähle eines deiner Konstrukte zum Überladen.
+
+> No Ornithopter here carries a battery.
+de Kein Ornithopter hier trägt eine Batterie.
+
+> Nobody here can cast that.
+de Niemand hier kann das wirken.
+
+> Pick an enemy unit (on the ground or a flyer; not a building).
+de Wähle eine feindliche Einheit (am Boden oder einen Flieger; kein Gebäude).
+
+> A Mist Toad is aiming its tongue at your %s: move it away or stun the Toad!
+de Eine Nebelkröte zielt mit der Zunge auf deinen %s: bring ihn weg oder betäube die Kröte!
+
+> Tongue!
+de Zunge!
+
+> Tongue! (staggered)
+de Zunge! (taumelt)
+
+> %s is defeated!
+de %s ist besiegt!
+
+> Your forces are under attack!
+de Deine Truppen werden angegriffen!
+
+> Our allies are under attack!
+de Unsere Verbündeten werden angegriffen!
+
+> Your base is under attack!
+de Deine Basis wird angegriffen!
+
+> Your workers are under attack!
+de Deine Arbeiter werden angegriffen!
+
+> Horses: %d%s
+de Pferde: %d%s
+
+> (%d reserved)
+de (%d reserviert)
+
+> loose horse caught
+de freies Pferd eingefangen
+
+> A horse was stolen!
+de Ein Pferd wurde gestohlen!
+
+> horse taken
+de Pferd genommen
+
+> loose horse
+de freies Pferd
+
+> Socket Bayonet
+de Tüllenbajonett
+
+> Shot Pouch
+de Kugelbeutel
+
+> Refit called off: the place is gone. Paid back.
+de Nachrüsten abgebrochen: der Ort ist weg. Erstattet.
+
+> A %s couldn't reach the place to be refitted. Paid back.
+de Ein %s konnte den Ort zum Nachrüsten nicht erreichen. Erstattet.
+
+> seasoned horse (rank %d)
+de erfahrenes Pferd (Rang %d)
+
+> a horse fell
+de ein Pferd ist gefallen
+
+> +%d shots
+de +%d Schuss
+
+> battery burst!
+de Batterie geplatzt!
+
+> No horse: HARNESS one to move it.
+de Kein Pferd: eins ANSPANNEN, um es zu bewegen.
+
+> out of reach
+de außer Reichweite
+
+> tongue broken
+de Zunge gebrochen
+
+> No horse to limber up: HARNESS one first.
+de Kein Pferd zum Aufprotzen: zuerst eins ANSPANNEN.
+
+> That Town Hall has all its haulers.
+de Dieses Rathaus hat alle seine Pferdeknechte.
+
+> That %s is fully crewed.
+de Dieses %s ist voll besetzt.
+
+> They can't reach the balloon: it must hover over ground they can walk to.
+de Sie erreichen den Ballon nicht: Er muss über Boden schweben, den sie zu Fuß erreichen.
+
+> survived the fall
+de hat den Sturz überlebt
+
+> out of gas
+de kein Gas mehr
+
+> OVERLOAD!
+de ÜBERLADEN!
+
+> wound up
+de aufgezogen
+
+> burnt out
+de ausgebrannt
+
+> Holding fire: own men where it lands
+de Feuer eingestellt: eigene Leute im Zielgebiet
+
+> Holding fire: own men in the blast
+de Feuer eingestellt: eigene Leute im Explosionsradius
+
+> Not enough ore to repair.
+de Nicht genug Erz zum Reparieren.
+
+> No Brood Pen to offer them at.
+de Kein Brutpferch, um sie dort zu opfern.
+
+> Hauler: waiting at the Town Hall for a horse or a keg to fetch.
+de Pferdeknecht: wartet am Rathaus auf ein Pferd oder ein Fass zum Holen.
+
+> Hauler: carrying a powder keg to the wagon (it blows up if he's killed!)
+de Pferdeknecht: trägt ein Pulverfass zum Wagen (es explodiert, wenn er getötet wird!)
+
+> Hauler: fetching a powder keg from the Powder Mill.
+de Pferdeknecht: holt ein Pulverfass aus der Pulvermühle.
+
+> Hauler: bringing horses to a gun.
+de Pferdeknecht: bringt Pferde zu einem Geschütz.
+
+> Hauler: leading %d horse%s to the buildings that need them.
+de Pferdeknecht: führt %d Pferd%s zu den Gebäuden, die sie brauchen.
+
+> Hauler: going for a horse.
+de Pferdeknecht: holt ein Pferd.
+
+> risen!
+de auferstanden!
+
+> crate dropped
+de Kiste abgelegt
+
+> Your Powder Wagon blew up!
+de Dein Pulverwagen ist explodiert!
+
+> Pack
+de Rudel
+
+> %d horses
+de %d Pferde
+
+> +%d harvest
+de +%d Ernte
+
+> CAPITAL
+de HAUPTSTADT
+
+> THANKS
+de DANKE
+
+> OOPS
+de HOPPLA
+
+> WAIT
+de WARTE
+
+> ATTACK?
+de ANGRIFF?
+
+> Nothing damaged there to repair.
+de Dort ist nichts Beschädigtes zu reparieren.
+
+> crate lost
+de Kiste verloren
+
+> IDLE
+de UNTÄTIG
+
+> ARMY
+de ARMEE
+
+> MAKE
+de PRODUKTION
+
+> Group %d set (%d).
+de Gruppe %d gesetzt (%d).
+
+> Group %d cleared.
+de Gruppe %d geleert.
+
+> Select something to add to group %d.
+de Wähle etwas aus, um es zu Gruppe %d hinzuzufügen.
+
+> Added %d to group %d (now %d).
+de %d zu Gruppe %d hinzugefügt (jetzt %d).
+
+> Group %d is empty.
+de Gruppe %d ist leer.
+
+> Group %d is empty: Ctrl+%d sets it from the selection.
+de Gruppe %d ist leer: Ctrl+%d setzt sie aus der Auswahl.
+
+> Group %d is empty: select something and hold the button.
+de Gruppe %d ist leer: Wähle etwas aus und halte die Taste.
+
+> No idle workers.
+de Keine untätigen Arbeiter.
+
+> No army yet.
+de Noch keine Armee.
+
+> No buildings that make anything yet.
+de Noch keine Gebäude, die etwas herstellen.
+
+> View F%d saved.
+de Ansicht F%d gespeichert.
+
+> View F%d is empty: %s saves this view.
+de Ansicht F%d ist leer: %s speichert diese Ansicht.
+
+> Shift+F%d
+de Shift+F%d
+
+> hold the tab
+de Reiter halten
+
+> View F%d
+de Ansicht F%d
+
+> F%d: jump to the saved view. Shift+F%d: save this view here.
+de F%d: zur gespeicherten Ansicht springen. Shift+F%d: diese Ansicht hier speichern.
+
+> Tap: jump to the saved view (an empty one saves this view). Hold: save this view here.
+de Tippen: zur gespeicherten Ansicht springen (eine leere speichert diese Ansicht). Halten: diese Ansicht hier speichern.
+
+> Idle workers
+de Untätige Arbeiter
+
+> Select every idle worker and jump to the first.
+de Wählt alle untätigen Arbeiter aus und springt zum ersten.
+
+> Army
+de Armee
+
+> Select every soldier you have.
+de Wählt alle deine Soldaten aus.
+
+> Make
+de Produktion
+
+> Select every building that makes something (the Town Hall too), to train from all of them at once.
+de Wählt alle Gebäude aus, die etwas herstellen (auch das Rathaus), um aus allen zugleich auszubilden.
+
+> Group %d
+de Gruppe %d
+
+> %d: select it (twice: jump to it). Ctrl+%d: set it to the selection. Shift+%d: add the selection to it. Alt+%d: set it and take those units out of every other group (Shift+Alt+%d: add them and take them out). To drop a unit: select the group, Shift+click the unit off, Ctrl+%d.
+de %d: auswählen (zweimal: hinspringen). Ctrl+%d: auf die Auswahl setzen. Shift+%d: die Auswahl hinzufügen. Alt+%d: setzen und diese Einheiten aus allen anderen Gruppen nehmen (Shift+Alt+%d: hinzufügen und herausnehmen). Eine Einheit entfernen: Gruppe auswählen, die Einheit mit Shift+Klick abwählen, Ctrl+%d.
+
+> Tap: select it (twice: jump to it). Hold: keep the selection here.
+de Tippen: auswählen (zweimal: hinspringen). Halten: die Auswahl hier ablegen.
+
+> Income
+de Einkommen
+
+> Spent
+de Ausgegeben
+
+> Units trained
+de Einheiten ausgebildet
+
+> Structures built
+de Gebäude errichtet
+
+> Units killed
+de Einheiten getötet
+
+> Units lost
+de Einheiten verloren
+
+> Structures razed
+de Gebäude zerstört
+
+> Structures lost
+de Gebäude verloren
+
+> Damage dealt
+de Schaden verursacht
+
+> Value destroyed
+de Wert zerstört
+
+> Peak army value
+de Höchster Armeewert
+
+> %s WINS
+de %s GEWINNT
+
+> DRAW
+de UNENTSCHIEDEN
+
+> VICTORY
+de SIEG
+
+> DEFEAT
+de NIEDERLAGE
+
+> Easy
+de Leicht
+
+> Normal
+de Normal
+
+> Hard
+de Schwer
+
+> Brutal
+de Brutal
+
+> %s   ·   %d:%02d   ·   %s AI   ·   %d players
+de %s   ·   %d:%02d   ·   KI %s   ·   %d Spieler
+
+> Top killers
+de Beste Kämpfer
+
+> INCOME
+de EINKOMMEN
+
+> WORKERS
+de ARBEITER
+
+> PLAY AGAIN
+de NOCHMAL
+
+> VIEW MAP
+de KARTE ZEIGEN
+
+> COPY LOG
+de LOG KOPIEREN
+
+> You (%s)
+de Du (%s)
+
+> The
+de Die
+
+> SANDBOX <
+de SANDBOX <
+
+> SANDBOX >
+de SANDBOX >
+
+> CONTROL
+de STEUERUNG
+
+> AI: OFF
+de KI: AUS
+
+> FOG: OFF
+de NEBEL: AUS
+
+> FOG: ON
+de NEBEL: AN
+
+> SPEED x%d
+de TEMPO x%d
+
+> CLOCK
+de UHR
+
+> DELETE
+de LÖSCHEN
+
+> KILL ALL OF P%d
+de ALLES VON S%d TÖTEN
+
+> Click the map to place it (Shift: keep placing).
+de Klicke auf die Karte, um es zu platzieren (Shift: weiter platzieren).
+
+> Tap the map to place it.
+de Tippe auf die Karte, um es zu platzieren.
+
+> %s for player %d: %s
+de %s für Spieler %d: %s
+
+> Click anything to remove it.
+de Klicke auf etwas, um es zu entfernen.
+
+> Tap anything to remove it.
+de Tippe auf etwas, um es zu entfernen.
+
+> Pick something to place.
+de Wähle etwas zum Platzieren.
+
+> No room there.
+de Dort ist kein Platz.
+
+> Free · all vision
+de Frei · volle Sicht
+
+> Follow
+de Folgen
+
+> Free · %s vision
+de Frei · Sicht von %s
+
+> P%d is out.
+de S%d ist raus.
+
+> Free camera · P%d's vision (pick Follow again to resume)
+de Freie Kamera · Sicht von S%d (wähle wieder Folgen, um fortzusetzen)
+
+> P%d is out: back to all vision.
+de S%d ist raus: zurück zur vollen Sicht.
+
+> STANDARD
+de STANDARD
+
+> MINIMAP TOP RIGHT
+de MINIKARTE OBEN RECHTS
+
+> CUSTOM 1
+de EIGENE 1
+
+> CUSTOM 2
+de EIGENE 2
+
+> CUSTOM 3
+de EIGENE 3
+
+> HOTKEY BAR
+de HOTKEY-LEISTE
+
+> SELECTION
+de AUSWAHL
+
+> COMMANDS
+de BEFEHLE
+
+> USE THIS LAYOUT
+de DIESES LAYOUT NUTZEN
+
+> » IN USE
+de » IN NUTZUNG
+
+> POSITIONS
+de POSITIONEN
+
+> HOTKEYS
+de HOTKEYS
+
+> START FROM
+de BASIS
+
+> SELECTION −
+de AUSWAHL −
+
+> SELECTION +
+de AUSWAHL +
+
+> RESET
+de ZURÜCKSETZEN
+
+> press a key…
+de Taste drücken…
+
+> Built-in layouts can't be changed: pick a CUSTOM slot.
+de Eingebaute Layouts lassen sich nicht ändern: Wähle einen EIGENE-Platz.
+
+> Drag the boxes to move them. Saved as you go.
+de Ziehe die Kästen, um sie zu verschieben. Wird laufend gespeichert.
+
+> Built-in layout. Pick a CUSTOM slot to make your own.
+de Eingebautes Layout. Wähle einen EIGENE-Platz für dein eigenes.
+
+> (Enter: chat)
+de (Enter: Chat)
+
+> Cuts off a route
+de Schneidet einen Weg ab
+
+> Narrows a path
+de Verengt einen Pfad
+
+> blue
+de blau
+
+> yellow
+de gelb
+
+> That %s's ground is spent: it yields nothing. Work fresh land.
+de Der Boden dieses %s ist erschöpft: Er bringt nichts mehr. Bearbeite frisches Land.
+
+> spent
+de erschöpft
+
+> Waiting for the other player...
+de Warte auf den anderen Spieler...
+
+> Online: the match keeps running.
+de Online: Das Spiel läuft weiter.
+
+> NO
+de NEIN
+
+> NEXT
+de WEITER
+
+> YES, SURRENDER
+de JA, AUFGEBEN
+
+> YES, LEAVE
+de JA, VERLASSEN
+
+> BACK TO THE MATCH
+de ZURÜCK ZUM SPIEL
+
+> Give up this match? Your buildings fall.
+de Dieses Spiel aufgeben? Deine Gebäude fallen.
+
+> Leave the match? It ends for your friend too.
+de Das Spiel verlassen? Es endet auch für deinen Freund.
+
+> Leave the match? A computer plays your side.
+de Das Spiel verlassen? Ein Computer übernimmt deine Seite.
+
+> PAUSE  (%d LEFT)
+de PAUSE  (%d ÜBRIG)
+
+> No pauses left.
+de Keine Pausen mehr.
+
+> The host's game is in the background: the match goes on when it is back.
+de Das Spiel des Gastgebers ist im Hintergrund: Es geht weiter, sobald es zurück ist.
+
+> Waiting for the host...
+de Warte auf den Gastgeber...
+
+> (nothing playing)
+de (nichts läuft)
+
+> %s resumed the match.
+de %s hat das Spiel fortgesetzt.
+
+> The pause ran out: the match goes on.
+de Die Pause ist abgelaufen: Das Spiel geht weiter.
+
+> The host's game is in the background: the match waits.
+de Das Spiel des Gastgebers ist im Hintergrund: Das Spiel wartet.
+
+> The host's game is in the background.
+de Das Spiel des Gastgebers ist im Hintergrund.
+
+> Your game was in the background.
+de Dein Spiel war im Hintergrund.
+
+> Paused by %s
+de Pausiert von %s
+
+> %s's game went to the background.
+de Das Spiel von %s ging in den Hintergrund.
+
+> %s left the game. A computer plays on.
+de %s hat das Spiel verlassen. Ein Computer spielt weiter.
+
+> That order was refused: it is not yours (any more).
+de Befehl abgelehnt: Er gehört (nicht mehr) dir.
+
+> That order was refused: its target is gone.
+de Befehl abgelehnt: Sein Ziel ist weg.
+
+> That order was refused by the host.
+de Befehl vom Gastgeber abgelehnt.
+
+> That order can't be given online yet.
+de Dieser Befehl geht online noch nicht.
+
+> That order can't be sent online.
+de Dieser Befehl kann online nicht gesendet werden.
+
+> Can't build that yet.
+de Das kannst du noch nicht bauen.
+

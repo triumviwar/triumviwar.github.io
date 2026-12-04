@@ -1,0 +1,77 @@
+# German (de) for tools/i18n/32_egg_tooltips.txt (glossary: tools/i18n/glossary_de.txt)
+
+> The Brood Mother's eggs
+de Die Eier der Brutmutter
+
+> %d eggs of %d
+de %d Eier von %d
+
+> next egg in %s
+de nächstes Ei in %s
+
+> clutch full in %s
+de Gelege voll in %s
+
+> Laying x%.2f: %.1f eggs a minute, one every %.1f s.
+de Legen x%.2f: %.1f Eier pro Minute, eins alle %.1f s.
+
+> The numbers over her: eggs she holds / her clutch's size, then the time to her next egg (tenths of a second under 10 s) and the time until her clutch is full, at her laying now.
+de Die Zahlen über ihr: Eier, die sie hält / Größe ihres Geleges, dann die Zeit bis zu ihrem nächsten Ei (Zehntelsekunden unter 10 s) und die Zeit, bis ihr Gelege voll ist, bei ihrem jetzigen Legen.
+
+> stage %d: %d
+de Stufe %d: %d
+
+> Her clutch holds %d at stage %d; GROW raises it (%s).
+de Ihr Gelege fasst %d auf Stufe %d; WACHSEN erhöht es (%s).
+
+> At stage 1 with no lever she lays one egg every %d s. Four levers make it faster:
+de Auf Stufe 1 ohne Hebel legt sie alle %d s ein Ei. Vier Hebel machen es schneller:
+
+> Her stage %d: x%.1f.
+de Ihre Stufe %d: x%.1f.
+
+> Sires near her (within %d tiles), their pheromones: %s: +%d%%.
+de Väter in ihrer Nähe (innerhalb %d Felder), ihre Pheromone: %s: +%d%%.
+
+> Sires near her: none (each Sire within %d tiles: +%d%%).
+de Väter in ihrer Nähe: keine (jeder Vater innerhalb %d Felder: +%d%%).
+
+> Mound Turtles on new ground (%d tiles or more from her and from each other): %d of %d: +%d%%.
+de Hügelschildkröten auf neuem Boden (%d Felder oder mehr von ihr und voneinander): %d von %d: +%d%%.
+
+> %d rooted nearer count for nothing.
+de %d näher verwurzelte zählen nicht.
+
+> Her veterancy %d of %d (1 for each harvest a grub brings her): +%d%%.
+de Ihre Veteranenstufe %d von %d (1 für jede Ernte, die eine Larve ihr bringt): +%d%%.
+
+> In all: x%.1f x (1 + %.2f) = x%.2f.
+de Insgesamt: x%.1f x (1 + %.2f) = x%.2f.
+
+> NOW: she is growing, and lays at half speed until she is done.
+de JETZT: Sie wächst und legt mit halber Geschwindigkeit, bis sie fertig ist.
+
+> NOW: her clutch is full: she lays again when an egg is used.
+de JETZT: Ihr Gelege ist voll: Sie legt wieder, wenn ein Ei verbraucht wird.
+
+> NOW: the %s is researching: he fathers no eggs of his line meanwhile (her laying goes on).
+de JETZT: Der %s forscht: Er zeugt solange keine Eier seiner Linie (ihr Legen geht weiter).
+
+> Laying stops while she grows and while her clutch is full. A Sire who researches fathers no eggs of his line meanwhile; she keeps laying while she researches.
+de Das Legen stoppt, während sie wächst und während ihr Gelege voll ist. Ein forschender Vater zeugt solange keine Eier seiner Linie; sie legt weiter, während sie selbst forscht.
+
+> Grubs bringing her food
+de Larven, die ihr Nahrung bringen
+
+> %d grubs at work on %d Rootmaws and food piles, %d carrying food now
+de %d Larven bei der Arbeit an %d Wurzelschlünden und Nahrungshaufen, %d tragen gerade Nahrung
+
+> %d food stored
+de %d Nahrung gelagert
+
+> Grubs carry food from the Rootmaws and the food piles to the Brood Mother: she keeps it as the Brood's food, the green figure at the top. The farther a Rootmaw from her, the more a trip pays; each Rootmaw takes more grubs the farther it is. Select a Rootmaw (or rest the mouse on its GRUBS label) for its own numbers.
+de Larven tragen Nahrung von den Wurzelschlünden und Nahrungshaufen zur Brutmutter: Sie bewahrt sie als Nahrung der Brut auf, die grüne Zahl oben. Je weiter ein Wurzelschlund von ihr entfernt ist, desto mehr bringt ein Gang; jeder Wurzelschlund braucht mehr Larven, je weiter er weg ist. Wähle einen Wurzelschlund aus (oder halte die Maus über sein LARVEN-Feld), um seine eigenen Zahlen zu sehen.
+
+> Eggs: %d/%d
+de Eier: %d/%d
+

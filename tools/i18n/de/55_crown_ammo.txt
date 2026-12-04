@@ -1,0 +1,41 @@
+# German (de) for tools/i18n/55_crown_ammo.txt (glossary: tools/i18n/glossary_de.txt)
+
+> ARM WITH POWDER
+de MIT PULVER AUSRÜSTEN
+
+> Arm with powder (glowing = on)
+de Mit Pulver ausrüsten (leuchtet = an)
+
+> On: Musketeers, Officers, Horsemen and Dragoons come out with the shots the powder in the bank pays for (1 powder a shot: 10 a Musketeer, 5 an Officer's pistol; less powder, fewer shots). Off: they come out with no shots and fight with bayonet or sabre until they refill at a Mill, Town Hall or Powder Wagon; the powder is kept for the guns, and this Barracks refills nobody.
+de An: Musketiere, Offiziere, Reiter und Dragoner kommen mit so viel Schuss heraus, wie das Pulver im Vorrat bezahlt (1 Pulver pro Schuss: 10 für einen Musketier, 5 für die Pistole eines Offiziers; weniger Pulver, weniger Schuss). Aus: Sie kommen ohne Schuss heraus und kämpfen mit Bajonett oder Säbel, bis sie an einer Mühle, einem Rathaus oder einem Pulverwagen nachfüllen; das Pulver bleibt für die Kanonen, und diese Kaserne füllt niemanden nach.
+
+> Arm with powder off: recruits come out with no shots (bayonet or sabre); the powder is kept for the guns.
+de Mit Pulver ausrüsten aus: Rekruten kommen ohne Schuss heraus (Bajonett oder Säbel); das Pulver bleibt für die Kanonen.
+
+> Arm with powder on: recruits come out with the shots the bank pays for.
+de Mit Pulver ausrüsten an: Rekruten kommen mit so viel Schuss heraus, wie der Vorrat bezahlt.
+
+> ammunition:
+de Munition:
+
+> no ammunition (ARM WITH POWDER off)
+de keine Munition (MIT PULVER AUSRÜSTEN aus)
+
+> no ammunition (no powder)
+de keine Munition (kein Pulver)
+
+> %d of %d shots (%d powder)
+de %d von %d Schuss (%d Pulver)
+
+> %d powder for %d shots
+de %d Pulver für %d Schuss
+
+> NO AMMO
+de KEINE MUNITION
+
+> RELOADING
+de LÄDT NACH
+
+> reloads on foot or at a Mill, Barracks, Hall or Wagon
+de lädt zu Fuß nach oder an Mühle, Kaserne, Rathaus oder Wagen
+

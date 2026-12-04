@@ -1,0 +1,98 @@
+# German (de) for tools/i18n/21_brood_new.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Brood Mother
+de Brutmutter
+
+> Rootmaw
+de Wurzelschlund
+
+> Egg
+de Ei
+
+> Food Pile
+de Nahrungshaufen
+
+> THE BROOD (NEW, EXPERIMENT)
+de DIE BRUT (NEU, EXPERIMENT)
+
+> The Brood (new, experiment)
+de Die Brut (neu, Experiment)
+
+> HAUL
+de SCHLEPPEN
+
+> Root
+de Wurzeln
+
+> Uproot
+de Entwurzeln
+
+> Haul
+de Schleppen
+
+> No Brood Mother.
+de Keine Brutmutter.
+
+> Not in the new Brood yet.
+de Noch nicht in der neuen Brut.
+
+> Needs the %s rooted beside the Brood Mother.
+de Braucht: %s, verwurzelt neben der Brutmutter.
+
+> Only one %s at a time.
+de %s: nur einer gleichzeitig.
+
+> Need more supply: root more Mound Turtles.
+de Mehr Versorgung nötig: Verwurzle mehr Hügelschildkröten.
+
+> Mound Turtle
+de Hügelschildkröte
+
+> Needs the Brood Mother.
+de Braucht die Brutmutter.
+
+> Too close to another Rootmaw's ground: their circles may not overlap.
+de Zu nah am Boden eines anderen Wurzelschlunds: Ihre Kreise dürfen sich nicht überschneiden.
+
+> That Rootmaw must be rooted to be fed from.
+de Dieser Wurzelschlund muss verwurzelt sein, um aus ihm zu füttern.
+
+> An egg wasn't fertilised in time: it hatches as a grub (paid back the difference).
+de Ein Ei wurde nicht rechtzeitig befruchtet: Es schlüpft als Larve (die Differenz wird erstattet).
+
+> The heart of the new Brood: if she dies, you lose. Only she lays eggs, walking or rooted: every unit hatches from them. Grubs bring her the food. ROOT her for armour and less damage, swamp around her and faster healing; rooted she cannot attack. GROW her (rooted) for more eggs and faster laying; fathers near her and Mound Turtles on new ground make her lay faster too.
+de Das Herz der neuen Brut: Stirbt sie, verlierst du. Nur sie legt Eier, gehend oder verwurzelt: Jede Einheit schlüpft daraus. Larven bringen ihr die Nahrung. WURZELN gibt ihr Panzerung und weniger Schaden, Sumpf um sie herum und schnellere Heilung; verwurzelt kann sie nicht angreifen. WACHSEN (verwurzelt) bringt mehr Eier und schnelleres Legen; Väter in ihrer Nähe und Hügelschildkröten auf neuem Boden lassen sie ebenfalls schneller legen.
+
+> A swamp lizard that feeds the Brood. ROOT it on fresh ground on your swamp (3,000 food in a 8-tile circle; rooted circles may not overlap; the Brood Mother's swamp holds 3, a rooted Mound Turtle's 2): it drinks the ground and swells, and grubs carry the food from its flank to the Brood Mother (the farther from her, the richer: each trip pays more and it drinks faster). Rooted it has more armour. UPROOT spills its food as a pile (grubs still collect it; it rots); HAUL walks off with it, slow and fat (killed hauling, it bursts). It bites.
+de Eine Sumpfechse, die die Brut ernährt. WURZELN auf frischem Boden in deinem Sumpf (3.000 Nahrung in einem Kreis von 8 Feldern; verwurzelte Kreise dürfen sich nicht überschneiden; der Sumpf der Brutmutter fasst 3, der einer verwurzelten Hügelschildkröte 2): Sie trinkt den Boden und schwillt an, und Larven tragen die Nahrung von ihrer Flanke zur Brutmutter (je weiter von ihr entfernt, desto reicher: Jeder Gang bringt mehr und sie trinkt schneller). Verwurzelt hat sie mehr Panzerung. ENTWURZELN verschüttet ihre Nahrung als Haufen (Larven sammeln ihn noch; er verrottet); SCHLEPPEN geht mit ihr davon, langsam und fett (beim Schleppen getötet, platzt sie). Sie beißt.
+
+> One of the Brood Mother's eggs. A warrior's egg waits for the father's breath (it turns red), then hatches.
+de Eines der Eier der Brutmutter. Das Ei eines Kriegers wartet auf den Atem des Vaters (es wird rot), dann schlüpft es.
+
+> A huge swamp turtle, the Brood's expansion and its tank. ROOT it: it sinks into the mud, gives 12 supply and turns the ground round it to swamp (10 tiles), where Rootmaws can root, even far from home. Rooted on NEW GROUND (15 tiles or more from the Brood Mother and from other such turtles) it makes her lay 15% faster (up to 3). Rooted it is very hard to hurt and wide enough to close a ramp; it does not attack. Uprooted it walks slowly, gives no supply and no swamp. A weak bite.
+de Eine riesige Sumpfschildkröte, die Außenbasis der Brut und ihr Tank. WURZELN: Sie sinkt in den Schlamm, gibt 12 Versorgung und macht den Boden um sich zu Sumpf (10 Felder), wo Wurzelschlünde wurzeln können, auch weit von zu Hause. Auf NEUEM BODEN verwurzelt (15 Felder oder mehr von der Brutmutter und von anderen solchen Schildkröten entfernt) lässt sie sie 15% schneller legen (bis zu 3). Verwurzelt ist sie sehr schwer zu verletzen und breit genug, um eine Rampe zu schließen; sie greift nicht an. Entwurzelt geht sie langsam, gibt keine Versorgung und keinen Sumpf. Ein schwacher Biss.
+
+> Food spilled by a Rootmaw. Grubs carry it to the Brood Mother; it rots slowly.
+de Von einem Wurzelschlund verschüttete Nahrung. Larven tragen sie zur Brutmutter; sie verrottet langsam.
+
+> She is growing: no eggs meanwhile.
+de Sie wächst: so lange keine Eier.
+
+> She must be rooted to grow.
+de Sie muss verwurzelt sein, um zu wachsen.
+
+> She is fully grown.
+de Sie ist ausgewachsen.
+
+> She is growing.
+de Sie wächst.
+
+> The Brood Mother got up: her growing stopped (paid back).
+de Die Brutmutter ist aufgestanden: Ihr Wachsen wurde gestoppt (erstattet).
+
+> The Brood Mother has grown (stage %d): up to %d eggs, laying faster.
+de Die Brutmutter ist gewachsen (Stufe %d): bis zu %d Eier, legt schneller.
+
+> GROW
+de WACHSEN
+

@@ -1,0 +1,38 @@
+# German (de) for tools/i18n/56_marching_band_unit.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Plays buffs to your soldiers within 5 tiles; SOLOS for big ones. Unarmed.
+de Spielt deinen Soldaten im Umkreis von 5 Feldern Verstärkungen vor; SOLOS für große. Unbewaffnet.
+
+> FIFER
+de PFEIFER
+
+> PIPER
+de DUDELSACKPFEIFER
+
+> Fog Bank
+de Nebelbank
+
+> Miasma Cloud
+de Miasmawolke
+
+> MIASMA CLOUD
+de MIASMAWOLKE
+
+> Every Mist Toad can lay FOG: a swamp fog bank where shots fired from or into it miss half the time and units inside see only 2 tiles.
+de Jede Nebelkröte kann NEBEL legen: eine Sumpfnebelbank, in der Schüsse von dort oder dorthin zur Hälfte danebengehen und Einheiten darin nur 2 Felder weit sehen.
+
+> Every Mist Toad can lay MIASMA: a green cloud for 8 s in which the Brood heal up to 30% of their health.
+de Jede Nebelkröte kann MIASMA legen: eine grüne Wolke für 8 s, in der die Brut bis zu 30% ihrer Gesundheit heilt.
+
+> Research FOG at the Venom Sire first.
+de Erforsche zuerst NEBEL beim Giftvater.
+
+> Research MIASMA at the Venom Sire first.
+de Erforsche zuerst MIASMA beim Giftvater.
+
+> The %s leads for %d s: %s +%d%% to your soldiers within %d tiles of the band (always +%d%% while it plays). Then %d s before it can solo again; one solo at a time in each band.
+de Der %s führt für %d s: %s +%d%% für deine Soldaten im Umkreis von %d Feldern um den Spielmannszug (immer +%d%%, solange er spielt). Dann %d s, bis er wieder ein Solo spielen kann; ein Solo zur Zeit in jedem Spielmannszug.
+
+> FOG and MIASMA (a green cloud that heals the Brood inside) are research at the Venom Sire, cheap and quick: a new Mist Toad has only TONGUE until then.
+de NEBEL und MIASMA (eine grüne Wolke, die die Brut darin heilt) sind Forschung beim Giftvater, billig und schnell: Eine neue Nebelkröte hat bis dahin nur ZUNGE.
+

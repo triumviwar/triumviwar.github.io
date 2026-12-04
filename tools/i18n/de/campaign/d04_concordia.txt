@@ -1,0 +1,491 @@
+# German (de) for tools/i18n/campaign/d04_concordia.txt (glossary: tools/i18n/glossary_de.txt)
+
+> A family's house
+de Das Haus einer Familie
+
+> The valley's church
+de Die Kirche des Tals
+
+> TURNING BACK
+de ZURÜCKWEISEN
+
+> TURNED BACK!
+de ZURÜCKGEWIESEN!
+
+> Raise the Clocktower over the mine's old shaft: send your Winders to its site. Everything in the city runs from it.
+de Errichte den Uhrturm über dem alten Schacht der Mine: Schick deine Aufzieher zur Baustelle. Alles in der Stadt läuft von ihm aus.
+
+> Raise the Clocktower: Winders to its site.
+de Errichte den Uhrturm: Aufzieher zur Baustelle.
+
+> Build the Mainspring at its site beside the Escapement. It winds the Tension the Clock Aviary and its Swifts are made with.
+de Baue die Zugfeder an ihrer Baustelle neben der Hemmung. Sie zieht die Spannung auf, mit der die Uhrwerk-Voliere und ihre Segler gebaut werden.
+
+> Build the Cog Press at its site north of the tower: it brings the cogs that pay for soldiers at the Light Works.
+de Baue die Zahnradpresse an ihrer Baustelle nördlich des Turms: Sie liefert die Zahnräder, die im Leichtwerk die Soldaten bezahlen.
+
+> Build the CLOCK AVIARY at its site: the machines' birds fly from it.
+de Baue die UHRWERK-VOLIERE an ihrer Baustelle: Von dort fliegen die Vögel der Maschinen.
+
+> Make two Swifts at the Clock Aviary: {swifts} of 2. Pick the Aviary and press SWIFT.
+de Baue zwei Segler in der Uhrwerk-Voliere: {swifts} von 2. Wähle die Voliere und drücke SEGLER.
+
+> Map the three ways up to the plateau: {mapped} of 3. Fly a Swift over the cart road (west), the pine path (north-west) and the ranch track (south). The land stays dark, and whoever walks on it unseen, until a Swift has flown over it.
+de Kartiere die drei Wege hinauf zum Plateau: {mapped} von 3. Lass einen Segler über die Karrenstraße (Westen), den Kiefernpfad (Nordwesten) und den Ranchweg (Süden) fliegen. Das Land bleibt dunkel, und wer ungesehen darauf geht, ebenso, bis ein Segler darüber geflogen ist.
+
+> Map the three ways up: {mapped} of 3. Fly a Swift over each.
+de Kartiere die drei Wege hinauf: {mapped} von 3. Lass über jeden einen Segler fliegen.
+
+> The valley's captain rides up the cart road in {clock:captain}.
+de Der Hauptmann des Tals reitet in {clock:captain} die Karrenstraße herauf.
+
+> The valley's captain waits on the cart road below the west ramp to talk. Walk Meister Hollweg down to him and keep him there a moment: the council's speaker goes with him.
+de Der Hauptmann des Tals wartet auf der Karrenstraße unterhalb der Westrampe, um zu verhandeln. Führe Meister Hollweg zu ihm hinunter und halte ihn einen Moment dort: Der Sprecher des Rates geht mit ihm.
+
+> The valley's men are on the plateau: drive them off. {raid_left} left.
+de Die Männer des Tals sind auf dem Plateau: Vertreibe sie. Noch {raid_left}.
+
+> The first quarter must stand: {houses} of {houses_n} houses.
+de Das erste Viertel muss stehen bleiben: {houses} von {houses_n} Häusern.
+
+> Meister Hollweg must live. Hurt, he falls back to the tower.
+de Meister Hollweg muss überleben. Verwundet zieht er sich zum Turm zurück.
+
+> The valley's people come up the road with torches. Your machines will strike no man of the valley: TURN THEM BACK (stand fighters round one, none of the militia by him, a moment) and PUT OUT the fires (any of your men by a burning building). Turned back: {turned_back}.
+de Die Leute des Tals kommen mit Fackeln die Straße herauf. Deine Maschinen schlagen keinen Mann des Tals: WEISE SIE ZURÜCK (Kämpfer um einen herum, keine Miliz bei ihm, einen Moment lang) und LÖSCHE die Brände (einer deiner Männer neben einem brennenden Gebäude). Zurückgewiesen: {turned_back}.
+
+> Turn the torch-bearers back (fighters round one) and put out fires. Turned back: {turned_back}.
+de Weise die Fackelträger zurück (Kämpfer um einen herum) und lösche Brände. Zurückgewiesen: {turned_back}.
+
+> The valley's temper: {temper} of {temper_top}. Every fire raises it, a burnt house twice; at the top the militia rides at once.
+de Die Stimmung im Tal: {temper} von {temper_top}. Jedes Feuer heizt sie an, ein abgebranntes Haus doppelt; ganz oben reitet die Miliz sofort los.
+
+> The crates of 2767 lie in the mine's deepest gallery (north-east, behind the spoil heaps). Bring Meister Hollweg there and keep him there a while: only he knows the seal.
+de Die Kisten von 2767 liegen im tiefsten Stollen der Mine (Nordosten, hinter den Abraumhalden). Bring Meister Hollweg dorthin und halte ihn eine Weile dort: Nur er kennt das Siegel.
+
+> The valley's militia attacks at dawn, up all three ways. Hold the city until the attack breaks: {attack_left} of the attackers left.
+de Die Miliz des Tals greift im Morgengrauen an, über alle drei Wege. Halte die Stadt, bis der Angriff bricht: noch {attack_left} Angreifer.
+
+> Hold the city until the attack breaks: {attack_left} left.
+de Halte die Stadt, bis der Angriff bricht: noch {attack_left}.
+
+> The Clocktower must stand.
+de Der Uhrturm muss stehen bleiben.
+
+> Burn the city's first quarter before it takes root: {houses} houses stand. Torches set them alight; muskets do the rest.
+de Brenne das erste Viertel der Stadt nieder, bevor es Wurzeln schlägt: {houses} Häuser stehen. Fackeln setzen sie in Brand; Musketen erledigen den Rest.
+
+> Or bring down the Clocktower, or Meister Hollweg himself.
+de Oder bring den Uhrturm zu Fall, oder Meister Hollweg selbst.
+
+> The southern highlands of Brazil, 2773. Over an old mine Meister Hollweg founds Concórdia, a city that governs itself. The valley below fears it from the first day.
+de Das südliche Hochland Brasiliens, 2773. Über einer alten Mine gründet Meister Hollweg Concórdia, eine Stadt, die sich selbst regiert. Das Tal darunter fürchtet sie vom ersten Tag an.
+
+> Meister Hollweg's guild and its families, founding a city on the southern highlands.
+de Meister Hollwegs Gilde und ihre Familien, die eine Stadt im südlichen Hochland gründen.
+
+> The Valley
+de Das Tal
+
+> The colonists of the valley below: Captain Arruda's militia, the ranchers, the town and its priest.
+de Die Siedler im Tal darunter: Hauptmann Arrudas Miliz, die Viehzüchter, die Stadt und ihr Priester.
+
+> Citizen Morel
+de Bürger Morel
+
+> Captain Arruda
+de Hauptmann Arruda
+
+> Padre Anselmo
+de Padre Anselmo
+
+> He named it for concord. The valley named it otherwise.
+de Er nannte sie nach der Eintracht. Das Tal nannte sie anders.
+
+> Two years after he left my Crown, Hollweg bought a dead mine at the bottom of the world, and built a city on it that answered to nobody.
+de Zwei Jahre nachdem er meiner Krone den Rücken gekehrt hatte, kaufte Hollweg eine tote Mine am Ende der Welt und baute darauf eine Stadt, die niemandem Rechenschaft schuldete.
+
+> A city that governs itself. A council of masters, every voice a wheel, and the wheels in time. That was the plan.
+de Eine Stadt, die sich selbst regiert. Ein Rat der Meister, jede Stimme ein Rad, und die Räder im Takt. Das war der Plan.
+
+> Rome had said those very words were a sin. I said them louder.
+de Rom hatte gesagt, genau diese Worte seien Sünde. Ich sprach sie lauter.
+
+> A ship from Lisbon brought us a man I never thought I would need: Etienne Varenne, the Assembly's orator, whom the King had spared and sent away.
+de Ein Schiff aus Lissabon brachte uns einen Mann, von dem ich nie geglaubt hätte, ihn zu brauchen: Étienne Varenne, den Redner der Versammlung, den der König verschont und fortgeschickt hatte.
+
+> A ship from Lisbon brought us one of the Assembly's men, Citizen Morel. Varenne was dead. Morel had not forgiven anyone for it.
+de Ein Schiff aus Lissabon brachte uns einen Mann der Versammlung, Bürger Morel. Varenne war tot. Morel hatte das niemandem verziehen.
+
+> The tower first. Over the old shaft, where the ground is sound. Everything else turns round it.
+de Zuerst der Turm. Über dem alten Schacht, wo der Boden fest ist. Alles andere dreht sich um ihn.
+
+> The tower's site is marked by the shaft, Meister. Send the Winders; four hands raise it quickly.
+de Die Baustelle des Turms ist durch den Schacht markiert, Meister. Schickt die Aufzieher; vier Hände errichten ihn schnell.
+
+> And look how little we know of this place. Everything off the plateau is dark to us: anyone could walk up those roads and we would not see him.
+de Und seht, wie wenig wir von diesem Ort wissen. Alles abseits des Plateaus ist für uns dunkel: Jeder könnte diese Straßen heraufkommen, und wir sähen ihn nicht.
+
+> The tower stands. Now the spring, then the birds. I want this country mapped from the air, every road, before the first winter.
+de Der Turm steht. Jetzt die Feder, dann die Vögel. Ich will dieses Land aus der Luft kartiert haben, jede Straße, vor dem ersten Winter.
+
+> The tower's gears are turning, Meister. Keep the soldiers on the gear rings round our buildings: there they stay wound. Off the gears they run down in a minute or so.
+de Die Zahnräder des Turms drehen sich, Meister. Haltet die Soldaten auf den Zahnradringen um unsere Gebäude: Dort bleiben sie aufgezogen. Abseits der Zahnräder laufen sie in etwa einer Minute ab.
+
+> The Aviary runs on Tension, Meister, and Tension comes from the Mainspring. Its site is by the Escapement.
+de Die Voliere läuft mit Spannung, Meister, und Spannung kommt von der Zugfeder. Ihre Baustelle ist bei der Hemmung.
+
+> While the Aviary rises: the city has cogs for now, not for ever. The press north of the tower brings more, and the Light Works turns them into soldiers.
+de Während die Voliere entsteht: Die Stadt hat Zahnräder für jetzt, nicht für immer. Die Presse nördlich des Turms bringt mehr, und das Leichtwerk macht Soldaten daraus.
+
+> The spring is wound. Now the Aviary: its site is east of the tower. A Winder or two will raise it.
+de Die Feder ist aufgezogen. Jetzt die Voliere: Ihre Baustelle liegt östlich des Turms. Ein oder zwei Aufzieher errichten sie.
+
+> The Aviary is up. Pick it and make Swifts. Little brass birds: they fight only other birds, but they see a long way.
+de Die Voliere steht. Wähle sie und baue Segler. Kleine Messingvögel: Sie kämpfen nur gegen andere Vögel, aber sie sehen weit.
+
+> Fly them down the three ways: the cart road west, the pine path north-west, the ranch track south. What a bird has seen, the guild knows.
+de Lass sie die drei Wege hinunterfliegen: die Karrenstraße im Westen, den Kiefernpfad im Nordwesten, den Ranchweg im Süden. Was ein Vogel gesehen hat, weiß die Gilde.
+
+> A way up is mapped.
+de Ein Weg hinauf ist kartiert.
+
+> There. The whole country under one eye. Ulrich, have it copied onto the council's table.
+de Da. Das ganze Land unter einem Auge. Ulrich, lass es auf den Tisch des Rates übertragen.
+
+> A city without a lord, Meister. I have heard this sermon before. I preached it, in Virginia and in Paris.
+de Eine Stadt ohne Herrn, Meister. Diese Predigt habe ich schon gehört. Ich habe sie gehalten, in Virginia und in Paris.
+
+> Yours was made of men, Varenne. Mine is made of wheels. Wheels keep time.
+de Eure war aus Menschen gemacht, Varenne. Meine ist aus Rädern gemacht. Räder halten den Takt.
+
+> Paris burned keeping time. I watched it from a boat.
+de Paris brannte, während es den Takt hielt. Ich sah es von einem Boot aus.
+
+> No lord and no bishop. Good. Then let the valley learn it too, Meister, and quickly.
+de Kein Herr und kein Bischof. Gut. Dann soll das Tal es auch lernen, Meister, und zwar schnell.
+
+> The valley can learn what it likes. We did not come here to teach.
+de Das Tal kann lernen, was es will. Wir sind nicht gekommen, um zu lehren.
+
+> Somewhere under us lie the two crates I sent from Nuremberg. They had lain on a quay in the jungle once, I learned later.
+de Irgendwo unter uns liegen die zwei Kisten, die ich aus Nürnberg schickte. Sie hatten einst an einem Kai im Dschungel gelegen, erfuhr ich später.
+
+> No Heavy Works yet. I build it from memory, and memory is slow. The drawings are in Nuremberg, or in the Crown's hands.
+de Noch kein Schwerwerk. Ich baue es aus dem Gedächtnis, und das Gedächtnis ist langsam. Die Zeichnungen sind in Nürnberg, oder in den Händen der Krone.
+
+> Meister, the valley has seen our tents and our machines for days, and no tower up. They will not wait for us to be ready.
+de Meister, das Tal sieht seit Tagen unsere Zelte und unsere Maschinen, und noch steht kein Turm. Sie werden nicht warten, bis wir bereit sind.
+
+> A rider from the valley, Meister. Their captain, coming up the cart road.
+de Ein Reiter aus dem Tal, Meister. Ihr Hauptmann, auf der Karrenstraße herauf.
+
+> I am Bento Arruda, captain of the valley's militia. I will talk with the master of this place. Here, on the road. Not up there among those things.
+de Ich bin Bento Arruda, Hauptmann der Miliz des Tals. Ich will mit dem Herrn dieses Ortes sprechen. Hier, auf der Straße. Nicht dort oben bei diesen Dingern.
+
+> He wants to talk, Meister. Walk down to him: the council's speaker will go with you. We will keep the machines back.
+de Er will verhandeln, Meister. Geht zu ihm hinunter: Der Sprecher des Rates geht mit Euch. Wir halten die Maschinen zurück.
+
+> My people say you raise the devil's own works up here. Clocks that walk. They say it was such things that ended the old world.
+de Meine Leute sagen, Ihr baut hier oben das Werk des Teufels. Uhren, die gehen. Sie sagen, solche Dinge hätten die alte Welt beendet.
+
+> They are tools, Captain. I have ordered them never to raise a hand against a man of your valley. Not one.
+de Es sind Werkzeuge, Hauptmann. Ich habe ihnen befohlen, niemals die Hand gegen einen Mann Eures Tals zu erheben. Nicht einen.
+
+> Captain, I have stood where you stand, at the head of frightened men. Go home. Nobody here wants your land.
+de Hauptmann, ich habe gestanden, wo Sie stehen, an der Spitze verängstigter Männer. Gehen Sie heim. Niemand hier will Ihr Land.
+
+> Your priests have told you to fear us. Ask yourself who profits by your fear, Captain.
+de Eure Priester haben Euch gelehrt, uns zu fürchten. Fragt Euch, wem Eure Furcht nützt, Hauptmann.
+
+> I will take your word down the hill. I cannot promise they will believe it.
+de Ich trage Euer Wort den Hügel hinunter. Ich kann nicht versprechen, dass sie es glauben.
+
+> The captain rides home without a blow struck.
+de Der Hauptmann reitet heim, ohne dass ein Schlag gefallen ist.
+
+> Nobody comes down to talk. So be it.
+de Niemand kommt herunter, um zu verhandeln. So sei es.
+
+> Riders on the cart road, Meister, and muskets! The valley does not mean to talk.
+de Reiter auf der Karrenstraße, Meister, und Musketen! Das Tal will nicht verhandeln.
+
+> I hear horses on the dark roads, Meister, and I cannot see them. The Swifts!
+de Ich höre Pferde auf den dunklen Straßen, Meister, und ich kann sie nicht sehen. Die Segler!
+
+> They have gone back down. Let them. Mend what they broke.
+de Sie sind wieder hinunter. Lasst sie. Repariert, was sie zerbrochen haben.
+
+> The sun is going down over the valley, Meister. There are lights on the road. Many lights.
+de Die Sonne geht über dem Tal unter, Meister. Auf der Straße sind Lichter. Viele Lichter.
+
+> Night. The people of the valley come up the cart road with torches and scythes. No soldiers: farmers, drovers, their wives.
+de Nacht. Die Leute des Tals kommen mit Fackeln und Sensen die Karrenstraße herauf. Keine Soldaten: Bauern, Viehtreiber, ihre Frauen.
+
+> Nobody strikes them. Do you hear me? Not one blow. I saw Rome burn. It will not start again here, and not by my machines.
+de Niemand schlägt sie. Hört ihr mich? Nicht ein Schlag. Ich habe Rom brennen sehen. Hier fängt es nicht wieder an, und nicht durch meine Maschinen.
+
+> Then we stand in their way, Meister. Put fighters round a man with a torch and he will think better of it. Shields up: they throw stones.
+de Dann stellen wir uns ihnen in den Weg, Meister. Stellt Kämpfer um einen Mann mit Fackel, und er überlegt es sich anders. Schilde hoch: Sie werfen Steine.
+
+> A house is burning! Anyone, to the fire: a man of ours beside it puts it out.
+de Ein Haus brennt! Jemand zum Feuer: Ein Mann von uns daneben löscht es.
+
+> More torches on the road.
+de Mehr Fackeln auf der Straße.
+
+> The last of them, and the angriest.
+de Die Letzten, und die Wütendsten.
+
+> Let the machines teach them, Meister. One lesson tonight saves a hundred later.
+de Lasst die Maschinen sie lehren, Meister. Eine Lektion heute Nacht erspart hundert später.
+
+> No, Citizen. I have seen the end of that lesson.
+de Nein, Bürger. Ich habe das Ende dieser Lektion gesehen.
+
+> Hold, Meister. Hold. I have led crowds like this one. Leave them be and they go home to bed. Shoot one and you will have them for ten years.
+de Haltet ein, Meister. Haltet ein. Ich habe Mengen wie diese geführt. Lasst sie in Ruhe, und sie gehen heim ins Bett. Erschießt einen, und Ihr habt sie zehn Jahre lang am Hals.
+
+> The fires are seen from the valley, Meister. Every one makes them angrier.
+de Die Brände sieht man im Tal, Meister. Jeder macht sie zorniger.
+
+> A priest comes up the road alone, in a black cassock, with a lantern.
+de Ein Priester kommt allein die Straße herauf, in schwarzer Soutane, mit einer Laterne.
+
+> Enough! Is this how a Christian keeps the Sabbath, with a torch in his hand on a stranger's hill?
+de Genug! Heiligt so ein Christ den Sabbat, mit einer Fackel in der Hand auf dem Hügel eines Fremden?
+
+> Home, all of you. If these men are wrong, God and the Church will judge them, not your torches.
+de Heim, ihr alle. Wenn diese Männer im Unrecht sind, werden Gott und die Kirche sie richten, nicht eure Fackeln.
+
+> The people of the valley lower their torches and go down the road behind their priest.
+de Die Leute des Tals senken ihre Fackeln und gehen hinter ihrem Priester die Straße hinunter.
+
+> He sent them home with two sentences. My shields had been at it for an hour. I wrote down what he said.
+de Er schickte sie mit zwei Sätzen heim. Meine Schilde waren seit einer Stunde dabei. Ich schrieb auf, was er sagte.
+
+> The valley sees the plateau burning. The bells ring in the town, and the militia saddles at once.
+de Das Tal sieht das Plateau brennen. In der Stadt läuten die Glocken, und die Miliz sattelt sofort.
+
+> They are coming with muskets now. Into the tower's field, all of you. We hold.
+de Jetzt kommen sie mit Musketen. Alle ins Feld des Turms. Wir halten.
+
+> A house of the first quarter has burned down.
+de Ein Haus des ersten Viertels ist niedergebrannt.
+
+> Dawn over the highlands, grey and cold. No smoke rises from the valley's chimneys.
+de Morgengrauen über dem Hochland, grau und kalt. Aus den Schornsteinen des Tals steigt kein Rauch.
+
+> The crates. Before anything else today, I want to see the crates. Ulrich, the lantern.
+de Die Kisten. Vor allem anderen heute will ich die Kisten sehen. Ulrich, die Laterne.
+
+> The deepest gallery is behind the spoil heaps, Meister, north-east. The seal will know your hand.
+de Der tiefste Stollen liegt hinter den Abraumhalden, Meister, im Nordosten. Das Siegel wird Eure Hand erkennen.
+
+> The crates of 2767 are opened. Inside, the guild's best work of Nuremberg, packed in straw, perfect.
+de Die Kisten von 2767 sind geöffnet. Darin das beste Werk der Gilde aus Nürnberg, in Stroh gepackt, vollkommen.
+
+> Two soldiers of a pattern I do not remember drawing. A Winder. And plates, so many plates. My best work. It must have been.
+de Zwei Soldaten einer Bauart, an deren Zeichnung ich mich nicht erinnere. Ein Aufzieher. Und Platten, so viele Platten. Mein bestes Werk. Es muss es gewesen sein.
+
+> The plates are lying across the gallery floor, Meister. I did not see anyone lay them.
+de Die Platten liegen quer über dem Boden des Stollens, Meister. Ich habe niemanden gesehen, der sie gelegt hat.
+
+> They slid out of the straw. Leave them. They wind whatever stands on them: a gift.
+de Sie sind aus dem Stroh gerutscht. Lass sie liegen. Sie ziehen alles auf, was auf ihnen steht: ein Geschenk.
+
+> Jakob would have counted the teeth on those plates before he let them lie. But Jakob was in Fürth.
+de Jakob hätte die Zähne auf diesen Platten gezählt, bevor er sie liegen ließ. Aber Jakob war in Fürth.
+
+> Meister! The militia, up all three roads at once! Riders on the ranch track!
+de Meister! Die Miliz, über alle drei Straßen zugleich! Reiter auf dem Ranchweg!
+
+> For the valley, and for God! Burn the tower!
+de Für das Tal und für Gott! Brennt den Turm nieder!
+
+> I gave them your word, clockmaker. After last night they would not hear it. Forgive me.
+de Ich habe ihnen Euer Wort gebracht, Uhrmacher. Nach der letzten Nacht wollten sie es nicht hören. Verzeiht mir.
+
+> These are soldiers. Defend the city. Shields to the front, the Winders behind.
+de Das sind Soldaten. Verteidigt die Stadt. Schilde nach vorn, die Aufzieher dahinter.
+
+> More of them out of the pines, by the north-west path.
+de Mehr von ihnen aus den Kiefern, über den Nordwestpfad.
+
+> Back! Back down the hill! Enough have died for one morning.
+de Zurück! Zurück den Hügel hinunter! Für einen Morgen sind genug gestorben.
+
+> The militia breaks and goes down the hill. The city stands.
+de Die Miliz bricht und zieht den Hügel hinunter. Die Stadt steht.
+
+> Count our dead, Ulrich. And theirs.
+de Zähl unsere Toten, Ulrich. Und ihre.
+
+> I am hit. Keep them off the tower, never mind me.
+de Ich bin getroffen. Haltet sie vom Turm fern, kümmert euch nicht um mich.
+
+> The Clocktower has fallen. Without it the city is a camp of tents again.
+de Der Uhrturm ist gefallen. Ohne ihn ist die Stadt wieder ein Zeltlager.
+
+> Every house of the first quarter is ash. The families sleep in the tents, and some take the road to the coast.
+de Jedes Haus des ersten Viertels ist Asche. Die Familien schlafen in den Zelten, und manche nehmen die Straße zur Küste.
+
+> There it is, on our hill: the thing the old world died of. Burn their houses before they take root, or bring the tower down.
+de Da ist es, auf unserem Hügel: das Ding, an dem die alte Welt starb. Brennt ihre Häuser nieder, bevor sie Wurzeln schlagen, oder bringt den Turm zu Fall.
+
+> The Barracks in the town and the Horse Breeder at the ranches are ours. The people will go up the road tonight whatever we do.
+de Die Kaserne in der Stadt und die Pferdezucht bei den Ranches gehören uns. Die Leute ziehen heute Nacht die Straße hinauf, was wir auch tun.
+
+> By the first winter the city had a wall of timber, a council and a name. I sat at the head of the council table and called it concord.
+de Bis zum ersten Winter hatte die Stadt eine Mauer aus Holz, einen Rat und einen Namen. Ich saß am Kopf des Ratstisches und nannte sie Eintracht.
+
+> The valley's captain had taken my word down the hill, and for a while the valley kept to it.
+de Der Hauptmann des Tals hatte mein Wort den Hügel hinuntergetragen, und eine Weile hielt sich das Tal daran.
+
+> The valley never forgave us that dawn. Its people crossed themselves when our birds flew over.
+de Das Tal vergab uns diesen Morgen nie. Seine Leute bekreuzigten sich, wenn unsere Vögel darüber flogen.
+
+> Varenne spoke for the city's people in the council. He was the only one of us who was afraid of it. I thought it was the habit of exile.
+de Varenne sprach im Rat für die Leute der Stadt. Er war der Einzige von uns, der Angst vor ihr hatte. Ich hielt es für eine Gewohnheit des Exils.
+
+> Morel spoke for the city's people in the council, and wanted the valley taught. I would not have it. That much I had learned in Rome.
+de Morel sprach im Rat für die Leute der Stadt und wollte das Tal belehrt sehen. Ich ließ es nicht zu. So viel hatte ich in Rom gelernt.
+
+> I kept my machines off the valley's people that year. It never crossed my mind that I might need to keep them off my own.
+de In jenem Jahr hielt ich meine Maschinen von den Leuten des Tals fern. Es kam mir nie in den Sinn, dass ich sie von meinen eigenen fernhalten müsste.
+
+> The plates in that gallery were not his best work. They were the Perpetual's. He had sent them ahead himself, six years before.
+de Die Platten in jenem Stollen waren nicht sein bestes Werk. Sie waren die des Perpetuums. Er hatte sie selbst vorausgeschickt, sechs Jahre zuvor.
+
+> He had left the pattern in Nuremberg. He had already sent it ahead.
+de Das Muster hatte er in Nürnberg zurückgelassen. Er hatte es schon vorausgeschickt.
+
+> A priest of the valley stopped a crowd that night with two sentences. Hollweg wrote them down. He told me, at my fire, that he understood them twenty years later.
+de Ein Priester des Tals hielt in jener Nacht eine Menge mit zwei Sätzen auf. Hollweg schrieb sie nieder. Er sagte mir, an meinem Feuer, dass er sie zwanzig Jahre später verstand.
+
+> The valley burned the city's first houses on its first night. That is not how it went. It stood, and grew.
+de Das Tal brannte in der ersten Nacht die ersten Häuser der Stadt nieder. So ist es nicht gewesen. Sie stand und wuchs.
+
+> We burned it before it took root. The bishop wrote to thank us. I did not sleep well, all the same.
+de Wir brannten sie nieder, bevor sie Wurzeln schlug. Der Bischof schrieb, um uns zu danken. Ich schlief trotzdem schlecht.
+
+> The southern highlands, 2773. The old mine where the guild raises its tower.
+de Das südliche Hochland, 2773. Die alte Mine, wo die Gilde ihren Turm errichtet.
+
+> The valley's fear: the road at night.
+de Die Furcht des Tals: die Straße bei Nacht.
+
+> The crates of 2767.
+de Die Kisten von 2767.
+
+> Concórdia.
+de Concórdia.
+
+> A ship from Lisbon, and a man the King had spared.
+de Ein Schiff aus Lissabon, und ein Mann, den der König verschont hatte.
+
+> The southern highlands of Brazil, 2773. Meister Hollweg's guild has bought an old mine and means to build a city over it: Concórdia, governed by its own council.
+de Das südliche Hochland Brasiliens, 2773. Meister Hollwegs Gilde hat eine alte Mine gekauft und will darüber eine Stadt bauen: Concórdia, regiert von ihrem eigenen Rat.
+
+> Raise the Clocktower, build the CLOCK AVIARY and fly its Swifts over the three ways up: off the plateau the land is dark until a bird has seen it.
+de Errichte den Uhrturm, baue die UHRWERK-VOLIERE und lass ihre Segler über die drei Wege hinauf fliegen: Abseits des Plateaus ist das Land dunkel, bis ein Vogel es gesehen hat.
+
+> The valley below fears the machines. Its people will come at night: turn them back without a blow. Then open the crates of 2767, and hold the city at dawn.
+de Das Tal darunter fürchtet die Maschinen. Seine Leute kommen nachts: Weise sie ohne einen Schlag zurück. Dann öffne die Kisten von 2767 und halte die Stadt im Morgengrauen.
+
+> The southern highlands, 2773. You lead the valley's militia under Captain Arruda. Strangers with walking machines have taken the old mine on the hill.
+de Das südliche Hochland, 2773. Du führst die Miliz des Tals unter Hauptmann Arruda. Fremde mit gehenden Maschinen haben die alte Mine auf dem Hügel genommen.
+
+> Burn their first houses, bring down their tower, or bring down their master, before the city takes root.
+de Brenne ihre ersten Häuser nieder, bring ihren Turm zu Fall oder ihren Meister, bevor die Stadt Wurzeln schlägt.
+
+> The city stands. {houses} of {houses_n} houses of the first quarter stand; {turned_back} of the valley's people were turned back without a blow.
+de Die Stadt steht. {houses} von {houses_n} Häusern des ersten Viertels stehen; {turned_back} Leute des Tals wurden ohne einen Schlag zurückgewiesen.
+
+> The crates of 2767 were opened in the mine.
+de Die Kisten von 2767 wurden in der Mine geöffnet.
+
+> Burned before it took root
+de Niedergebrannt, bevor sie Wurzeln schlug
+
+> The valley's militia drove the guild's city off the hill.
+de Die Miliz des Tals vertrieb die Stadt der Gilde vom Hügel.
+
+> Concórdia's tower
+de Concórdias Turm
+
+> Hollweg is drawing the Heavy Works again from memory: not yet.
+de Hollweg zeichnet das Schwerwerk wieder aus dem Gedächtnis: noch nicht.
+
+> NEW: THE CLOCK AVIARY. A tall clock with little doors: the machines' birds fly from it. It needs a working Escapement, and runs on Tension: a Mainspring in its gear field.
+de NEU: DIE UHRWERK-VOLIERE. Eine hohe Uhr mit kleinen Türen: Von dort fliegen die Vögel der Maschinen. Sie braucht eine arbeitende Hemmung und läuft mit Spannung: eine Zugfeder in ihrem Getriebefeld.
+
+> NEW: THE SWIFT. A fast brass bird made at the Clock Aviary. It fights only other flyers, but it sees far: here the land off the plateau stays dark until a Swift has flown over it.
+de NEU: DER SEGLER. Ein schneller Messingvogel aus der Uhrwerk-Voliere. Er kämpft nur gegen andere Flieger, sieht aber weit: Hier bleibt das Land abseits des Plateaus dunkel, bis ein Segler darüber geflogen ist.
+
+> A settler of the guild: one of the families who came from Fürth.
+de Ein Siedler der Gilde: eine der Familien, die aus Fürth kamen.
+
+> The Free Assembly's orator, spared at Paris and sent into exile: he came to Concórdia on a ship from Lisbon.
+de Der Redner der Freien Versammlung, in Paris verschont und ins Exil geschickt: Er kam auf einem Schiff aus Lissabon nach Concórdia.
+
+> A man of the Free Assembly who came to Concórdia after Varenne's death: he wants the valley taught.
+de Ein Mann der Freien Versammlung, der nach Varennes Tod nach Concórdia kam: Er will das Tal belehrt sehen.
+
+> Captain of the valley's militia, a cattleman of the highlands.
+de Hauptmann der Miliz des Tals, ein Viehzüchter aus dem Hochland.
+
+> A militiaman of the valley: a farmer with his musket.
+de Ein Milizionär des Tals: ein Bauer mit seiner Muskete.
+
+> A rancher of the valley on his working horse.
+de Ein Viehzüchter des Tals auf seinem Arbeitspferd.
+
+> A colonist of the valley: a farmer or a drover of the highlands.
+de Ein Siedler des Tals: ein Bauer oder Viehtreiber aus dem Hochland.
+
+> A colonist of the valley with a torch and a fear of machines.
+de Ein Siedler des Tals mit einer Fackel und einer Furcht vor Maschinen.
+
+> The valley's parish priest.
+de Der Pfarrer des Tals.
+
+> A Clock Soldier from the crates of 2767, of a pattern nobody remembers building.
+de Ein Uhrwerksoldat aus den Kisten von 2767, von einer Bauart, an deren Bau sich niemand erinnert.
+
+> Pattern of 2767
+de Muster von 2767
+
+> Concórdia's Council Hall
+de Concórdias Ratshalle
+
+> The guild's free city on the southern highlands of Brazil. Hollweg sits at the head of its council.
+de Die freie Stadt der Gilde im südlichen Hochland Brasiliens. Hollweg sitzt am Kopf ihres Rates.
+
+> Concórdia's council hall: the brass map on the council table, the guild's clock on the wall, the highlands through the windows.
+de Concórdias Ratshalle: die Messingkarte auf dem Ratstisch, die Uhr der Gilde an der Wand, das Hochland vor den Fenstern.
+
+> The council meets at noon, when the tower strikes. Every master has a voice, and every voice a wheel.
+de Der Rat tagt mittags, wenn der Turm schlägt. Jeder Meister hat eine Stimme, und jede Stimme ein Rad.
+
+> The plates in the gallery have reached the shaft. They wind the soldiers on them better than any Winder. A gift.
+de Die Platten im Stollen haben den Schacht erreicht. Sie ziehen die Soldaten auf ihnen besser auf als jeder Aufzieher. Ein Geschenk.
+
+> The valley burned the first quarter. We sleep in tents again, and the families talk of the coast.
+de Das Tal hat das erste Viertel niedergebrannt. Wir schlafen wieder in Zelten, und die Familien reden von der Küste.
+
+> (The King: That is not how it went. The city stood, and grew.)
+de (Der König: So ist es nicht gewesen. Die Stadt stand und wuchs.)
+
+> The travelling clock stands in the council hall now. It keeps the highlands' time; nobody remembers setting it.
+de Die Reiseuhr steht jetzt in der Ratshalle. Sie hält die Zeit des Hochlands; niemand erinnert sich, sie gestellt zu haben.
+
+> A plate from the gallery's floor lies on the trestle. Its teeth fit nothing in the guild's books.
+de Eine Platte vom Boden des Stollens liegt auf dem Bock. Ihre Zähne passen zu nichts in den Büchern der Gilde.
+
+> Forty years a Winder, and I have never seen plates lay themselves. The Meister says a gift. I wind the soldiers by hand all the same.
+de Vierzig Jahre Aufzieher, und nie habe ich Platten gesehen, die sich selbst legen. Der Meister sagt, ein Geschenk. Ich ziehe die Soldaten trotzdem von Hand auf.
+
+> The Aviary's birds are out every morning. The valley crosses itself when they pass.
+de Die Vögel der Voliere sind jeden Morgen draußen. Das Tal bekreuzigt sich, wenn sie vorbeiziehen.
+

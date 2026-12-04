@@ -298,3 +298,42 @@ Checked: `tools/test_i18n.gd` PASS (fr 11,542 of 11,542, patch notes 807 of 807,
 test_menu_grid, test_egg_tooltips pass; test_settings_tabs (achievements) and test_qa_settings_persist fail the same
 way without French. Pictures `docs/shots/more_languages/fr_<pc|mobile>_*.jpg`: nothing runs off a button, card or the
 HUD at 1600x900 or on a phone held sideways (the long Settings labels and « + TRAVAILLEUR » fit).
+## German (job lang-de, 0.38.352)
+
+German (`de`, "Deutsch", flag `de`, locale `de_DE`) is complete: all 11,542 texts and all 807 versions of the patch
+notes, in `tools/i18n/de/` (one file per base file, same names) and `tools/i18n/de/patch.txt`. Made like zh: the 8,523
+unique English texts (~570,000 characters) and 1,315 patch-note items (~460,000) cut into 47 chunks of ~22,000
+characters, translated in parallel against one glossary (`tools/i18n/glossary_de.txt`), each chunk checked by
+machine (every line, placeholders in order, line breaks, no dashes), then merged. German is about 15% longer than the
+English. The painted flag `assets/ui/flags/de.png` was already there.
+
+The main choices (full list in the glossary):
+
+| | | | |
+|---|---|---|---|
+| The Crown | Die Krone | Musketeer / Field Cannon | Musketier / Feldkanone |
+| The Clockwork | Das Uhrwerk | Town Hall / Barracks / Armoury | Rathaus / Kaserne / Zeughaus |
+| The Brood | Die Brut | Clock Soldier / Winder | Uhrwerksoldat / Aufzieher |
+| gold / powder / saltpetre | Gold / Pulver / Salpeter | Clocktower / Mainspring | Uhrturm / Zugfeder |
+| cogs / brass / Tension | Zahnräder / Messing / Spannung | Light / Heavy Works | Leichtwerk / Schwerwerk |
+| supply | Versorgung | Brood Mother / Queen | Brutmutter / Königin |
+| food / spoils / swamp | Nahrung / Beute / Sumpf | Rootmaw | Wurzelschlund |
+| Raptors / Spitters / Brute | Raptoren / Speier / Brecher | Sire / Challenger | Vater / Herausforderer |
+| UNLIMBER / LIMBER | ABPROTZEN / AUFPROTZEN | the King | König Konstantin IV. |
+| Father Tomasz | Pater Tomasz | Nuremberg / Fürth | Nürnberg / Fürth |
+
+Claude's choices (for the owner to confirm):
+
+1. **"du" for the player** in menus, help and the tutorial (modern German games mostly do); the story's people speak
+   as fits them ("Eure Majestät", "Sie" between officers and strangers).
+2. **Sire = Vater** (Tyrannenvater, Giftvater, Sturmvater), short for buttons; priests are always "Pater", so the two
+   never meet. Challenger = Herausforderer (long: Tyrannen-Herausforderer).
+3. **Brute = Brecher** and **Spitter = Speier** (not real animals: the Brood is engineered).
+4. **Supply = Versorgung**, SUPPLY BLOCK = VERSORGUNG VOLL.
+5. **Mainspring = Zugfeder** (the real watchmaker's word), Escapement = Hemmung, Regulator kept.
+6. **Real artillery words**: abprotzen / aufprotzen, Kartätsche, Vollkugel, Granate.
+7. **`"plural_s": false`** for German too: an English "s" filled into a `%s` ("%d horse%s") is dropped; the German texts
+   write "Pferd(e)" style forms where the English used a filled plural.
+8. A few long button texts were shortened by hand (KÄMPFEN for FIGHT IT, STAND LADEN for LOAD SAVE, BRIEFING kept);
+   see the pictures `docs/shots/more_languages/de_*.jpg`.
+9. Made by AI, **not read by a native speaker** yet; the campaign's English is a placeholder anyway.

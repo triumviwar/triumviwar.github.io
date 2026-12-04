@@ -1,0 +1,131 @@
+# German (de) for tools/i18n/70_brass_serpent.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Brass Serpent
+de Messingschlange
+
+> Small Gear
+de Kleines Zahnrad
+
+> Big Gear
+de Großes Zahnrad
+
+> A long serpent of linked brass gears with a biting head. Its gears are its body: few or small gears make it fast, with quick, light bites and little health; many or big gears make it tougher and its bites heavier, but slower. Damage breaks gears off its tail (shorter, faster, weaker; the broken gear lies as a wreck a Great Winder can sweep). The Heavy Works builds gears: COLLECT GEARS sends it back to pick them up, GROW has a Winder carry one out to it. Your Clockwork units standing on its body wind up as on the gear field; enemies crossing it are slowed. LINK two or more Serpents into a HYDRA (a head each, the gears pooled); UNLINK splits it. Made at the Heavy Works (once an Escapement works). Costs Tension.
+de Eine lange Schlange aus verbundenen Messingzahnrädern mit einem beißenden Kopf. Ihre Zahnräder sind ihr Körper: Wenige oder kleine Zahnräder machen sie schnell, mit raschen, leichten Bissen und wenig Gesundheit; viele oder große Zahnräder machen sie zäher und ihre Bisse schwerer, aber langsamer. Schaden bricht Zahnräder von ihrem Schwanz ab (kürzer, schneller, schwächer; das abgebrochene Zahnrad liegt als Wrack, das ein Großer Aufzieher einsammeln kann). Das Schwerwerk baut Zahnräder: SAMMELN schickt sie zurück, um sie abzuholen, WACHSEN lässt einen Aufzieher eins zu ihr tragen. Deine Uhrwerk-Einheiten, die auf ihrem Körper stehen, werden aufgezogen wie auf dem Zahnradfeld; Gegner, die ihn überqueren, werden verlangsamt. VERBINDEN macht aus zwei oder mehr Schlangen eine HYDRA (je ein Kopf, die Zahnräder zusammengelegt); TRENNEN teilt sie. Wird im Schwerwerk gebaut (sobald eine Hemmung arbeitet). Kostet Spannung.
+
+> A small brass gear for a Brass Serpent: +25 health, and it keeps the Serpent quick. Stored at the Heavy Works until a Serpent collects it or a Winder carries it out.
+de Ein kleines Messingzahnrad für eine Messingschlange: +25 Gesundheit, und die Schlange bleibt schnell. Im Schwerwerk gelagert, bis eine Schlange es abholt oder ein Aufzieher es hinausträgt.
+
+> A big brass gear for a Brass Serpent: +55 health and heavier bites, but the Serpent gets slower. Stored at the Heavy Works until a Serpent collects it or a Winder carries it out. Costs Tension.
+de Ein großes Messingzahnrad für eine Messingschlange: +55 Gesundheit und schwerere Bisse, aber die Schlange wird langsamer. Im Schwerwerk gelagert, bis eine Schlange es abholt oder ein Aufzieher es hinausträgt. Kostet Spannung.
+
+> Gear serpent: more gears, tougher bites but slower. LINK makes a HYDRA.
+de Zahnradschlange: mehr Zahnräder, härtere Bisse, aber langsamer. VERBINDEN macht eine HYDRA.
+
+> A small gear for a Brass Serpent: health, and it stays quick.
+de Ein kleines Zahnrad für eine Messingschlange: Gesundheit, und sie bleibt schnell.
+
+> A big gear for a Brass Serpent: more health and bite, but slower.
+de Ein großes Zahnrad für eine Messingschlange: mehr Gesundheit und Biss, aber langsamer.
+
+> Makes Pendulums, Ballistas, Great Winders, Serpents and their gears.
+de Baut Pendel, Ballisten, Große Aufzieher, Schlangen und deren Zahnräder.
+
+> The yard of the heavy machines: under its gantry crane it assembles Pendulums, Spring Ballistas, Great Winders and Brass Serpents (and builds the Serpents' gears into its store), and you can watch each one rise in the bay. It sits on a BIG gear only (slow and strong: the heavy torque), and everything it makes costs Tension, so it needs a Mainspring anywhere in its gear network (Tension flows through every meshed ring), else it stands idle (NEEDS MAINSPRING). Needs a working Escapement.
+de Der Hof der schweren Maschinen: Unter seinem Portalkran baut es Pendel, Federballisten, Große Aufzieher und Messingschlangen zusammen (und baut die Zahnräder der Schlangen in sein Lager), und du kannst jede in der Halle emporsteigen sehen. Es steht nur auf einem GROSSEN Zahnrad (langsam und stark: das schwere Drehmoment), und alles, was es herstellt, kostet Spannung, also braucht es irgendwo in seinem Getriebenetz eine Zugfeder (Spannung fließt durch jeden eingreifenden Ring), sonst steht es still (BRAUCHT ZUGFEDER). Braucht eine arbeitende Hemmung.
+
+> COLLECT
+de SAMMELN
+
+> LINK
+de VERBINDEN
+
+> UNLINK
+de TRENNEN
+
+> Collect gears
+de Zahnräder sammeln
+
+> Grow
+de Wachsen
+
+> Link into a Hydra
+de Zur Hydra verbinden
+
+> Unlink
+de Trennen
+
+> The Serpent goes back to the nearest Heavy Works with gears in store and takes as many as fit (big ones first): more health and heavier bites, but slower. Right-click a Heavy Works to pick one.
+de Die Schlange kehrt zum nächsten Schwerwerk mit Zahnrädern im Lager zurück und nimmt so viele, wie passen (große zuerst): mehr Gesundheit und schwerere Bisse, aber langsamer. Rechtsklick auf ein Schwerwerk, um eins auszuwählen.
+
+> The nearest free Winder fetches a gear from a Heavy Works' store and carries it out to the Serpent, wherever it is. (A Winder's right-click on a Serpent at full health does the same.)
+de Der nächste freie Aufzieher holt ein Zahnrad aus dem Lager eines Schwerwerks und trägt es zur Schlange, wo immer sie ist. (Ein Rechtsklick eines Aufziehers auf eine Schlange mit voller Gesundheit macht dasselbe.)
+
+> The selected Serpents crawl together and join into one HYDRA: one body, a head each (at most %d), the gears pooled; every head bites on its own. Right-click one of your Serpents with others selected to link them to it.
+de Die ausgewählten Schlangen kriechen zusammen und verbinden sich zu einer HYDRA: ein Körper, je ein Kopf (höchstens %d), die Zahnräder zusammengelegt; jeder Kopf beißt für sich. Rechtsklick auf eine deiner Schlangen, während andere ausgewählt sind, um sie mit ihr zu verbinden.
+
+> The Hydra splits back into Serpents of one head each, its gears shared out between them.
+de Die Hydra teilt sich wieder in Schlangen mit je einem Kopf, ihre Zahnräder werden unter ihnen aufgeteilt.
+
+> %d small + %d big gears (of %d) · bites %d every %.1f s · speed %d
+de %d kleine + %d große Zahnräder (von %d) · Biss %d alle %.1f s · Tempo %d
+
+> HYDRA of %d heads: %d small + %d big gears (of %d) · each head bites %d every %.1f s · speed %d
+de HYDRA mit %d Köpfen: %d kleine + %d große Zahnräder (von %d) · jeder Kopf beißt %d alle %.1f s · Tempo %d
+
+> Gear store: %d small, %d big (of %d).
+de Zahnradlager: %d klein, %d groß (von %d).
+
+> The gear store is full (%d gears).
+de Das Zahnradlager ist voll (%d Zahnräder).
+
+> It has all the gears it can carry (%d).
+de Sie hat alle Zahnräder, die sie tragen kann (%d).
+
+> Not enough supply for another gear.
+de Nicht genug Versorgung für ein weiteres Zahnrad.
+
+> No Heavy Works has gears in store.
+de Kein Schwerwerk hat Zahnräder im Lager.
+
+> No free Winder to carry a gear.
+de Kein freier Aufzieher, um ein Zahnrad zu tragen.
+
+> Pick two or more Brass Serpents to link.
+de Wähle zwei oder mehr Messingschlangen zum Verbinden.
+
+> A Hydra has at most %d heads.
+de Eine Hydra hat höchstens %d Köpfe.
+
+> HYDRA: %d heads
+de HYDRA: %d Köpfe
+
+> -1 gear
+de -1 Zahnrad
+
+> -%d gears
+de -%d Zahnräder
+
+> +1 gear
+de +1 Zahnrad
+
+> +%d gears
+de +%d Zahnräder
+
+> no gears taken
+de keine Zahnräder genommen
+
+> +1 small gear
+de +1 kleines Zahnrad
+
+> +1 big gear
+de +1 großes Zahnrad
+
+> %s builds a Brass Serpent at its Heavy Works.
+de %s baut in seinem Schwerwerk eine Messingschlange.
+
+> %s's Winder carries a gear out to its Brass Serpent.
+de Ein Aufzieher von %s trägt ein Zahnrad zu seiner Messingschlange.
+
+> %s links two Brass Serpents into a Hydra!
+de %s verbindet zwei Messingschlangen zu einer Hydra!
+

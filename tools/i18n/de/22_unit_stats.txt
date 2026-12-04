@@ -1,0 +1,443 @@
+# German (de) for tools/i18n/22_unit_stats.txt (glossary: tools/i18n/glossary_de.txt)
+
+> Melee attack
+de Nahkampfangriff
+
+> Ranged attack
+de Fernangriff
+
+> Area attack
+de Flächenangriff
+
+> Attack speed
+de Angriffstempo
+
+> Damage a second
+de Schaden pro Sekunde
+
+> Range
+de Reichweite
+
+> Hits flyers
+de Trifft Flieger
+
+> Sight
+de Sicht
+
+> Cannot attack now
+de Kann jetzt nicht angreifen
+
+> Cannot attack
+de Kann nicht angreifen
+
+> Health
+de Leben
+
+> Speed
+de Tempo
+
+> Supply
+de Versorgung
+
+> Bonus vs armoured
+de Bonus gg. Gepanzerte
+
+> Bonus vs buildings
+de Bonus gg. Gebäude
+
+> Bonus vs light
+de Bonus gg. Leichte
+
+> Bonus vs flyers
+de Bonus gg. Flieger
+
+> Bonus damage
+de Bonusschaden
+
+> Special attacks and abilities
+de Spezialangriffe und Fähigkeiten
+
+> air
+de Luft
+
+> buildings
+de Gebäude
+
+> %d damage a screw · every %.1f s · %.1f a second
+de %d Schaden pro Schraube · alle %.1f s · %.1f pro Sekunde
+
+> Big screws at ground and air alike. SMALL gear: quick light screws; BIG gear: slow heavy ones, better against armour.
+de Große Schrauben auf Boden und Luft gleichermaßen. KLEINES Zahnrad: schnelle leichte Schrauben; GROSSES Zahnrad: langsame schwere, besser gegen Panzerung.
+
+> %.1f tiles
+de %.1f Felder
+
+> It can hit flyers.
+de Es kann Flieger treffen.
+
+> %d tiles
+de %d Felder
+
+> How far it sees.
+de Wie weit es sieht.
+
+> %s: reload x%.2f
+de %s: Nachladen x%.2f
+
+> a Dragoon on foot: reload x%.1f
+de ein Dragoner zu Fuß: Nachladen x%.1f
+
+> Prepared Charges: reload x%.1f
+de Fertigpatronen: Nachladen x%.1f
+
+> OVERLOADED: reload x%.2f
+de ÜBERLADEN: Nachladen x%.2f
+
+> SHIELD FORWARD: reload x%.2f
+de SCHILD VOR: Nachladen x%.2f
+
+> veterancy +%d%% (%d kills)
+de Veteranenstatus +%d%% (%d Abschüsse)
+
+> wound %d%%: x%.2f
+de Aufzug %d%%: x%.2f
+
+> OVERLOADED x%.1f
+de ÜBERLADEN x%.1f
+
+> OVERCHARGED x%.2f
+de ÜBERSPANNT x%.2f
+
+> %s damage a hit
+de %s Schaden pro Treffer
+
+> trained: %s
+de ausgebildet: %s
+
+> Now: %s.
+de Jetzt: %s.
+
+> Hits: %s.
+de Treffer: %s.
+
+> ROOTED
+de VERWURZELT
+
+> When it fights: %s damage a hit, every %.1f s (%.1f a second), %.1f tiles.
+de Im Kampf: %s Schaden pro Treffer, alle %.1f s (%.1f pro Sekunde), %.1f Felder.
+
+> Aim %.2f s + blow %.2f s + reload %.2f s: %.2f attacks a second.
+de Zielen %.2f s + Hieb %.2f s + Nachladen %.2f s: %.2f Angriffe pro Sekunde.
+
+> One attack every %.1f s
+de Ein Angriff alle %.1f s
+
+> trained: %.1f s
+de ausgebildet: %.1f s
+
+> DPS %s
+de DPS %s
+
+> %.1f damage a second
+de %.1f Schaden pro Sekunde
+
+> Damage a hit / time between attacks, on one target with no armour (armour takes its value off every hit).
+de Schaden pro Treffer / Zeit zwischen Angriffen, auf ein Ziel ohne Panzerung (Panzerung zieht ihren Wert von jedem Treffer ab).
+
+> Every enemy in its blow takes this.
+de Jeder Feind in seinem Hieb erleidet dies.
+
+> Nothing closer than %.1f tiles.
+de Nichts näher als %.1f Felder.
+
+> Gunner's Quadrant: +%.1f tiles.
+de Richtquadrant: +%.1f Felder.
+
+> Melee: it must close in.
+de Nahkampf: Es muss herankommen.
+
+> %.1f tiles (%d px)
+de %.1f Felder (%d px)
+
+> Canister only: round shot cannot hit flyers.
+de Nur Kartätsche: Vollkugeln können keine Flieger treffen.
+
+> No weapon.
+de Keine Waffe.
+
+> No weapon: he heals.
+de Keine Waffe: Er heilt.
+
+> Trained: %d.
+de Ausgebildet: %d.
+
+> %d px a second (a tile is %d px).
+de %d px pro Sekunde (ein Feld hat %d px).
+
+> SHIELD FORWARD: x%.1f.
+de SCHILD VOR: x%.1f.
+
+> Rooted: it cannot move.
+de Verwurzelt: Es kann sich nicht bewegen.
+
+> Uprooted: %.1f tiles a second.
+de Entwurzelt: %.1f Felder pro Sekunde.
+
+> %.1f tiles a second
+de %.1f Felder pro Sekunde
+
+> Rooted, it gives %d supply.
+de Verwurzelt gibt es %d Versorgung.
+
+> She gives %d supply.
+de Sie gibt %d Versorgung.
+
+> %d hatch from one egg: the numbers are for each one.
+de %d schlüpfen aus einem Ei: Die Zahlen gelten für jeden.
+
+> Takes %d supply
+de Braucht %d Versorgung
+
+> Every hit loses this much damage (a hit always does at least 1).
+de Jeder Treffer verliert so viel Schaden (ein Treffer macht immer mindestens 1).
+
+> Rooted: +%d armour, then a quarter less damage.
+de Verwurzelt: +%d Panzerung, dann ein Viertel weniger Schaden.
+
+> Armour %s
+de Panzerung %s
+
+> Armour refit +%d
+de Panzerung nachgerüstet +%d
+
+> rooted +%d, and it takes %d%% of each hit
+de verwurzelt +%d, und es erleidet %d%% jedes Treffers
+
+> SHIELD FORWARD +%d, half from shots in front
+de SCHILD VOR +%d, halber Schaden von Schüssen von vorn
+
+> acid -2
+de Säure -2
+
+> x%s damage against armoured units
+de x%s Schaden gegen gepanzerte Einheiten
+
+> x%s damage against buildings
+de x%s Schaden gegen Gebäude
+
+> x%s light
+de x%s leicht
+
+> x%s damage against light units
+de x%s Schaden gegen leichte Einheiten
+
+> x%s damage against flyers
+de x%s Schaden gegen Flieger
+
+> x%s against %s
+de x%s gegen %s
+
+> A musket ball at one enemy, ground or air.
+de Eine Musketenkugel auf einen Feind, Boden oder Luft.
+
+> He gets off his horse to fire, and back on to move.
+de Er steigt zum Feuern vom Pferd und zum Bewegen wieder auf.
+
+> The sabre.
+de Der Säbel.
+
+> Round shot: the ball goes on through the line behind where it lands, with a little splash.
+de Vollkugel: Die Kugel fliegt durch die Linie hinter dem Einschlag weiter, mit einem kleinen Spritzer.
+
+> A shell lobbed high over men and walls: it bursts where it lands, friends too.
+de Eine Granate, hoch über Männer und Mauern geworfen: Sie platzt, wo sie landet, auch bei Freunden.
+
+> A big spit blob that splashes a whole area.
+de Ein großer Speiklumpen, der eine ganze Fläche bespritzt.
+
+> Scalding steam: everything in front of it.
+de Brühend heißer Dampf: alles vor ihm.
+
+> Each blow cuts EVERY enemy on the ground in the arc in front of it.
+de Jeder Hieb trifft JEDEN Feind am Boden im Bogen vor ihm.
+
+> A giant screw bolt in a straight line.
+de Ein riesiger Schraubenbolzen in gerader Linie.
+
+> A weighted chain net at one enemy unit.
+de Ein beschwertes Kettennetz auf eine feindliche Einheit.
+
+> Up close (and when his powder runs dry): %s damage every %.1f s; x2 against cannons, x1.5 against Cuirassiers. Not at flyers.
+de Aus der Nähe (und wenn sein Pulver ausgeht): %s Schaden alle %.1f s; x2 gegen Kanonen, x1.5 gegen Kürassiere. Nicht gegen Flieger.
+
+> Carries %d shots (%d with the Shot Pouch); refills near a Mill, Barracks, Town Hall or Powder Wagon.
+de Trägt %d Schuss (%d mit dem Kugelbeutel); füllt nach an Mühle, Kaserne, Rathaus oder Pulverwagen.
+
+> One loaded shot: %d damage at %.1f tiles, ground units only. He reloads on foot (%d s).
+de Ein geladener Schuss: %d Schaden auf %.1f Felder, nur Bodeneinheiten. Er lädt zu Fuß nach (%d s).
+
+> After about %d s at the gallop his next blow hits x%d and throws the enemy back.
+de Nach etwa %d s im Galopp trifft sein nächster Hieb x%d und wirft den Feind zurück.
+
+> (Needs the Cavalry Charge at the Armoury.)
+de (Braucht die Kavallerieattacke im Zeughaus.)
+
+> He strikes in passing, on the move.
+de Er schlägt im Vorbeireiten zu, in der Bewegung.
+
+> Close range: %d damage to everything in a cone up to %.1f tiles, every %.1f s; x%s against light units; also hits flyers.
+de Nahbereich: %d Schaden an allem in einem Kegel bis %.1f Felder, alle %.1f s; x%s gegen leichte Einheiten; trifft auch Flieger.
+
+> It fires only set up (%.1f s); limbered, the horse tows it.
+de Sie feuert nur abgeprotzt (%.1f s); aufgeprotzt zieht das Pferd sie.
+
+> Bursts over %.1f tiles round where it lands; friends are hurt too.
+de Platzt über %.1f Felder um den Einschlag; auch Freunde werden verletzt.
+
+> It fires only deployed (%.1f s).
+de Er feuert nur aufgebaut (%.1f s).
+
+> Its acid burns and strips 2 armour for %d s.
+de Seine Säure brennt und nimmt %d s lang 2 Panzerung.
+
+> Every blow throws the enemy back.
+de Jeder Hieb wirft den Feind zurück.
+
+> She fires only rooted; walking she cannot attack.
+de Sie feuert nur verwurzelt; gehend kann sie nicht angreifen.
+
+> Spell: a cloud that heals the Brood (%d spoils, every %d s).
+de Zauber: eine Wolke, die die Brut heilt (%d Beute, alle %d s).
+
+> Every spit uses %d gas; out of gas it deflates and cannot attack.
+de Jeder Spuckangriff verbraucht %d Gas; ohne Gas schrumpft er und kann nicht angreifen.
+
+> It bursts as an acid bomb (up to %d damage and a cloud), and is used up.
+de Er platzt als Säurebombe (bis zu %d Schaden und eine Wolke) und ist verbraucht.
+
+> Flying it hits only flyers; LANDED it bites ground units (and anything can hit it).
+de Fliegend trifft er nur Flieger; GELANDET beißt er Bodeneinheiten (und alles kann ihn treffen).
+
+> Spell (%d energy): shots from or into the fog miss half the time.
+de Zauber (%d Energie): Schüsse aus dem oder in den Nebel gehen zur Hälfte daneben.
+
+> Spell (%d energy): marks one enemy (a flyer too) for %d s, then drags it to the Toad; heavy units, the Brood Mother and the fathers are only staggered.
+de Zauber (%d Energie): markiert einen Feind (auch einen Flieger) für %d s und zieht ihn dann zur Kröte; schwere Einheiten, die Brutmutter und die Väter geraten nur ins Wanken.
+
+> Spell: stuns everything inside for %.1f s, friends too; no damage.
+de Zauber: betäubt alles darin für %.1f s, auch Freunde; kein Schaden.
+
+> Its saws spin up while it cuts: from %d%% to %d%% damage over %d s.
+de Seine Sägen drehen beim Schneiden hoch: von %d%% bis %d%% Schaden über %d s.
+
+> Each blow bites %d enemies round its target too (%d%%).
+de Jeder Hieb beißt auch %d Feinde um sein Ziel (%d%%).
+
+> Its bolt jumps to %d more enemy at %d%%.
+de Sein Blitz springt auf %d weiteren Gegner über, mit %d%%.
+
+> A leap of up to %.1f tiles (it cannot shoot in the air).
+de Ein Sprung von bis zu %.1f Feldern (in der Luft kann er nicht schießen).
+
+> On buildings it drops its weight: %d damage over a small area.
+de Auf Gebäude lässt er sein Gewicht fallen: %d Schaden auf einer kleinen Fläche.
+
+> Caught, it cannot move or use abilities for %d s (it can still attack); a flyer comes down to the ground.
+de Gefangen kann er sich %d s lang nicht bewegen und keine Fähigkeiten nutzen (angreifen kann er noch); ein Flieger stürzt zu Boden.
+
+> The bolt goes on through: the next enemies in line take 50% and 30%.
+de Der Bolzen fliegt weiter: die nächsten Gegner in der Linie erleiden 50% und 30%.
+
+> Each Winder aboard: +%d%% reload and speed.
+de Jeder Aufzieher an Bord: +%d%% Nachladen und Tempo.
+
+> Hits every enemy on the ground within %.1f tiles in a third of a circle.
+de Trifft jeden Gegner am Boden im Umkreis von %.1f Feldern in einem Drittelkreis.
+
+> +%d armour, half damage from shots in front, slower.
+de +%d Panzerung, halber Schaden durch Schüsse von vorn, langsamer.
+
+> (Needs SHIELD WALL at the Light Works.)
+de (Braucht SCHILDWALL im Leichtwerk.)
+
+> No weapon: it winds, mends and sweeps wrecks into cogs.
+de Keine Waffe: zieht auf, repariert und kehrt Wracks zu Zahnrädern.
+
+> Rooted: +%d armour, it takes %d%% of each hit, and it cannot attack.
+de Verwurzelt: +%d Panzerung, nimmt %d%% jedes Treffers und kann nicht angreifen.
+
+> Its blows weaken to 70% as it runs down.
+de Seine Schläge schwächen sich auf 70% ab, während er abläuft.
+
+> Rooted: it cannot attack. UPROOT it to fight.
+de Verwurzelt: kann nicht angreifen. ENTWURZELN, um zu kämpfen.
+
+> Walking: she cannot attack. ROOT her to lob spit blobs.
+de Gehend kann sie nicht angreifen. WURZELN, um Speiklumpen zu schleudern.
+
+> Landing or taking off: it cannot attack.
+de Bei Landung oder Start: kann nicht angreifen.
+
+> Limbered: UNLIMBER to fire.
+de Aufgeprotzt: ABPROTZEN, um zu feuern.
+
+> Packed: DEPLOY to fire.
+de Verpackt: AUFBAUEN, um zu feuern.
+
+> Packed: DEPLOY to fight.
+de Verpackt: AUFBAUEN, um zu kämpfen.
+
+> POWDER
+de PULVER
+
+> PISTOL
+de PISTOLE
+
+> RIDE BY
+de VORBEIREITEN
+
+> SHELL
+de GRANATE
+
+> ACID
+de SÄURE
+
+> KNOCKBACK
+de RÜCKSTOSS
+
+> GAS
+de GAS
+
+> BURST
+de SALVE
+
+> SPINES / BITE
+de STACHELN / BISS
+
+> SPIN UP
+de ANLAUFEN
+
+> CLEAVE
+de SPALTEN
+
+> CHAIN
+de KETTE
+
+> BOMB
+de BOMBE
+
+> NET
+de NETZ
+
+> PIERCE
+de DURCHSCHLAG
+
+> CREW
+de MANNSCHAFT
+
+> WIND / MEND / SWEEP
+de AUFZUG / REPARATUR / KEHREN
+
+> WIND
+de AUFZUG
+

@@ -1,0 +1,137 @@
+# German (de) for tools/i18n/33_marching_band.txt (glossary: tools/i18n/glossary_de.txt)
+
+> MARCHING BAND (experiment)
+de SPIELMANNSZUG (Experiment)
+
+> Marching Band
+de Spielmannszug
+
+> The bandmaster, unarmed, and the musicians you add to him (a drummer, a piper, a fifer). Every instrument plays a small buff to your soldiers within 5 tiles; its SOLO gives the full buff for a few seconds. One band per player. Fragile: kill it and the music stops.
+de Der Tambourmajor, unbewaffnet, und die Musiker, die du ihm hinzufügst (ein Trommler, ein Dudelsackpfeifer, ein Pfeifer). Jedes Instrument spielt deinen Soldaten im Umkreis von 5 Feldern einen kleinen Bonus; sein SOLO gibt für einige Sekunden den vollen Bonus. Ein Spielmannszug pro Spieler. Zerbrechlich: Töte ihn, und die Musik verstummt.
+
+> Marching Band (experiment): drums (speed), pipes (melee damage) and fife (reload). Each instrument plays a small buff within 5 tiles; its SOLO a big one for 8 s. One per player; unarmed and fragile.
+de Spielmannszug (Experiment): Trommeln (Tempo), Dudelsack (Nahkampfschaden) und Pfeife (Nachladen). Jedes Instrument spielt einen kleinen Bonus im Umkreis von 5 Feldern; sein SOLO einen großen für 8 s. Einer pro Spieler; unbewaffnet und zerbrechlich.
+
+> Drummer
+de Trommler
+
+> Piper
+de Dudelsackpfeifer
+
+> Fifer
+de Pfeifer
+
+> drummer
+de Trommler
+
+> piper
+de Dudelsackpfeifer
+
+> fifer
+de Pfeifer
+
+> Drums
+de Trommeln
+
+> Pipes
+de Dudelsack
+
+> Fife
+de Pfeife
+
+> drums
+de Trommeln
+
+> pipes
+de Dudelsack
+
+> fife
+de Pfeife
+
+> movement speed
+de Bewegungstempo
+
+> melee damage
+de Nahkampfschaden
+
+> reload speed
+de Nachladetempo
+
+> Add a drummer
+de Trommler hinzufügen
+
+> Add a piper
+de Dudelsackpfeifer hinzufügen
+
+> Add a fifer
+de Pfeifer hinzufügen
+
+> Drum solo
+de Trommelsolo
+
+> Pipe solo
+de Dudelsacksolo
+
+> Fife solo
+de Pfeifensolo
+
+> ADD DRUMMER
+de + TROMMLER
+
+> ADD PIPER
+de + DUDELSACK
+
+> ADD FIFER
+de + PFEIFER
+
+> DRUMS SOLO
+de TROMMELSOLO
+
+> PIPES SOLO
+de DUDELSACKSOLO
+
+> FIFE SOLO
+de PFEIFENSOLO
+
+> + %s
+de + %s
+
+> The band already has a %s.
+de Der Spielmannszug hat bereits: %s.
+
+> The band is taking on a musician already.
+de Der Spielmannszug nimmt bereits einen Musiker auf.
+
+> No %s in the band yet.
+de Noch kein %s im Spielmannszug.
+
+> The band is already playing a solo.
+de Der Spielmannszug spielt bereits ein Solo.
+
+> The %s can solo again in %d s.
+de %s: wieder Solo in %d s.
+
+> The marching band is an experiment: switch it on in Settings.
+de Der Spielmannszug ist ein Experiment: Schalte ihn in den Einstellungen ein.
+
+> Only one Marching Band per player.
+de Nur ein Spielmannszug pro Spieler.
+
+> The bandmaster alone: ADD a drummer, a piper or a fifer.
+de Der Tambourmajor allein: Füge einen Trommler, Dudelsackpfeifer oder Pfeifer HINZU.
+
+> Plays: %s · %d tiles
+de Spielt: %s · %d Felder
+
+> %s SOLO: %d s
+de %s SOLO: %d s
+
+> a %s joins in %d s
+de %s kommt hinzu in %d s
+
+> Takes on a %s (%d s): the band plays the %s from then on. As a secondary it gives %s +%d%% to your soldiers within %d tiles of the band; its SOLO gives +%d%% for %d s (then %d s before the next). The band gets %d more health.
+de Nimmt %s auf (%d s): Der Spielmannszug spielt von da an %s. Nebenbei gibt es %s +%d%% für deine Soldaten innerhalb %d Felder um den Spielmannszug; sein SOLO gibt +%d%% für %d s (dann %d s bis zum nächsten). Der Spielmannszug erhält %d Lebenspunkte mehr.
+
+> The %s leads for %d s: %s +%d%% to your soldiers within %d tiles of the band (the other instruments keep playing as secondaries). Then %d s before it can solo again; one solo at a time.
+de %s führt %d s lang: %s +%d%% für deine Soldaten innerhalb %d Felder um den Spielmannszug (die anderen Instrumente spielen nebenbei weiter). Dann %d s, bis es wieder ein Solo geben kann; immer nur ein Solo.
+

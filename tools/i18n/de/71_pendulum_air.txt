@@ -1,0 +1,23 @@
+# German (de) for tools/i18n/71_pendulum_air.txt (glossary: tools/i18n/glossary_de.txt)
+
+> A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep in turn, like scythes, and every blow cuts EVERY enemy in the wide arc in front of it (never your own units), light units hardest. The blades reach up for flyers in the arc too, for three quarters of the blow. Slow and tough. Made at the Heavy Works (once an Escapement works). Costs Tension.
+de Ein hoher Uhrturm auf langen Beinen mit zwei Armen, jeder ein schweres Gewicht mit einer Sichelklinge: Sie schwingen abwechselnd wie Sensen, und jeder Schlag trifft JEDEN Gegner im weiten Bogen vor ihm (nie deine eigenen Einheiten), leichte Einheiten am härtesten. Die Klingen reichen im Bogen auch nach oben zu Fliegern, mit drei Vierteln des Schlags. Langsam und zäh. Wird im Schwerwerk gebaut (sobald eine Hemmung arbeitet). Kostet Spannung.
+
+> Slow and tough: its blades cut every enemy in its arc, flyers too.
+de Langsam und zäh: Seine Klingen treffen jeden Gegner in seinem Bogen, auch Flieger.
+
+> Its blades cut every enemy in the arc in front of it (never your own units), flyers for three quarters of the blow.
+de Seine Klingen treffen jeden Gegner im Bogen vor ihm (nie deine eigenen Einheiten), Flieger mit drei Vierteln des Schlags.
+
+> Each blow cuts EVERY enemy in the arc in front of it, on the ground or in the air.
+de Jeder Schlag trifft JEDEN Gegner im Bogen vor ihm, am Boden oder in der Luft.
+
+> Hits every enemy within %.1f tiles in a third of a circle; flyers take %d%%.
+de Trifft jeden Gegner im Umkreis von %.1f Feldern in einem Drittelkreis; Flieger erhalten %d%%.
+
+> Against flyers
+de Gegen Flieger
+
+> %d%% of the blow against flyers
+de %d%% des Schlags gegen Flieger
+
