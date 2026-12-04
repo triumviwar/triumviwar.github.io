@@ -1,0 +1,144 @@
+> TYPE
+fr TYPE
+
+> TEAMS
+fr ÉQUIPES
+
+> Type
+fr Type
+
+> 1 v 1
+fr 1 contre 1
+
+> 2 v 2
+fr 2 contre 2
+
+> 3 v 3
+fr 3 contre 3
+
+> 4 v 4
+fr 4 contre 4
+
+> 2 v 2 (teams of two)
+fr 2 contre 2 (équipes de deux)
+
+> 3 v 3 (teams of three)
+fr 3 contre 3 (équipes de trois)
+
+> 4 v 4 (teams of four)
+fr 4 contre 4 (équipes de quatre)
+
+> Fixed teams (players join a team by its name)
+fr Équipes fixes (les joueurs rejoignent une équipe par son nom)
+
+> Drawn by the organiser at the start
+fr Tirées au sort par l'organisateur au début
+
+> Teams: a team's score at the time limit is its players' added together. In a team tournament every player keeps the faction it joined with.
+fr Équipes : à la limite de temps, le score d'une équipe est la somme de ceux de ses joueurs. Dans un tournoi par équipes, chaque joueur garde la faction avec laquelle il est entré.
+
+> SEARCH A MAP
+fr CHERCHER UNE CARTE
+
+> FIND
+fr CHERCHER
+
+> 2 PLAYERS
+fr 2 JOUEURS
+
+> 4 PLAYERS
+fr 4 JOUEURS
+
+> 6-8 PLAYERS
+fr 6-8 JOUEURS
+
+> BUILT-IN
+fr DU JEU
+
+> CLASSIC
+fr CLASSIQUES
+
+> ADD ALL SHOWN
+fr AJOUTER LES AFFICHÉES
+
+> CLEAR THE POOL
+fr VIDER LA SÉLECTION
+
+> 2-PLAYER MAPS
+fr CARTES 2 JOUEURS
+
+> 4-PLAYER MAPS
+fr CARTES 4 JOUEURS
+
+> MAPS FOR 6-8 PLAYERS
+fr CARTES 6-8 JOUEURS
+
+> No map matches these filters.
+fr Aucune carte ne correspond à ces filtres.
+
+> %d maps in the pool. A %s tournament needs maps that hold %d players; a bigger map uses only the start spots it needs.
+fr %d cartes dans la sélection. Un tournoi %s demande des cartes pour %d joueurs ; une carte plus grande n'utilise que les positions de départ nécessaires.
+
+> built-in
+fr du jeu
+
+> classic
+fr classique
+
+> your map
+fr votre carte
+
+> online: your maps can't be sent
+fr en ligne : vos cartes ne peuvent pas être envoyées
+
+> holds %d players
+fr pour %d joueurs
+
+> TEAM (team tournaments)
+fr ÉQUIPE (tournois par équipes)
+
+> teams
+fr équipes
+
+> TEAMS (%d of %d)
+fr ÉQUIPES (%d sur %d)
+
+> A %s tournament: %d players a team. Players join a team by typing its name when they join (the first one makes it).
+fr Un tournoi %s : %d joueurs par équipe. Les joueurs rejoignent une équipe en tapant son nom en entrant (le premier la crée).
+
+> A %s tournament with drawn teams: everyone signs up alone; the teams of %d are drawn when the tournament starts.
+fr Un tournoi %s à équipes tirées au sort : chacun s'inscrit seul ; les équipes de %d sont tirées au début du tournoi.
+
+> YOUR TEAM
+fr VOTRE ÉQUIPE
+
+> That team is full, or its name is taken.
+fr Cette équipe est complète, ou son nom est déjà pris.
+
+> TEAM NAME
+fr NOM D'ÉQUIPE
+
+> PLAYER %d
+fr JOUEUR %d
+
+> ADD THE TEAM
+fr AJOUTER L'ÉQUIPE
+
+> ADD A COMPUTER TEAM
+fr AJOUTER UNE ÉQUIPE IA
+
+> FILL WITH A FIELD OF 8 TEAMS
+fr REMPLIR AVEC 8 ÉQUIPES
+
+> Team %d
+fr Équipe %d
+
+> You host the room %s: your team-mates and the other team join it from here.
+fr Vous hébergez le salon %s : vos coéquipiers et l'autre équipe le rejoignent d'ici.
+
+> %s's first player hosts the room %s: you join it from here, in your own seat (wait until the host is in it).
+fr Le premier joueur de %s héberge le salon %s : vous le rejoignez d'ici, à votre propre place (attendez que l'hôte y soit).
+
+> Type your team's name (the same for everyone in the team).
+fr Tapez le nom de votre équipe (le même pour tous ses membres).
+

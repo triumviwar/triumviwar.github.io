@@ -1,0 +1,90 @@
+> Efficiency %d%%
+fr Rendement %d %%
+
+> %d/%d Winders
+fr %d/%d Remonteurs
+
+> idle
+fr à l'arrêt
+
+> drive %d%%: %s
+fr entraînement %d %% : %s
+
+> meshes with a Clocktower or Mainspring
+fr engrène avec un Beffroi ou un Grand Ressort
+
+> %d rings from a Clocktower or Mainspring
+fr à %d anneaux d'un Beffroi ou d'un Grand Ressort
+
+> brass spent
+fr laiton épuisé
+
+> Tension full
+fr Tension pleine
+
+> Stores %d of your %d Tension
+fr Stocke %d de vos %d de Tension
+
+> NEEDS MAINSPRING: its ring meshes with no Mainspring, so it stands idle. Build a Mainspring right beside it.
+fr GRAND RESSORT REQUIS : son anneau n'engrène avec aucun Grand Ressort, il reste donc à l'arrêt. Construisez un Grand Ressort juste à côté.
+
+> Working: its ring meshes with a Mainspring.
+fr En marche : son anneau engrène avec un Grand Ressort.
+
+> Meshes with a Mainspring: it can make what costs Tension (%s).
+fr Engrène avec un Grand Ressort : il peut produire ce qui coûte de la Tension (%s).
+
+> No Mainspring meshes with it: no %s until a Mainspring's ring meshes with its ring (they cost Tension).
+fr Aucun Grand Ressort n'engrène avec lui : pas de %s tant que l'anneau d'un Grand Ressort n'engrène pas avec le sien (ils coûtent de la Tension).
+
+> This %s meshes with no Mainspring: anything that costs Tension is made only where a Mainspring's ring meshes with the building's.
+fr %s : aucun Grand Ressort n'y engrène. Ce qui coûte de la Tension n'est produit que là où l'anneau d'un Grand Ressort engrène avec celui du bâtiment.
+
+> FEEDS %d
+fr ALIMENTE %d
+
+> The Clock Aviary stands idle: mesh its gear ring with a Mainspring's.
+fr La Volière mécanique est à l'arrêt : faites engrener son anneau d'engrenages avec celui d'un Grand Ressort.
+
+> The Clock Aviary is unlinked: its gear ring must mesh with the gear field.
+fr La Volière mécanique n'est pas liée : son anneau d'engrenages doit engrener avec le champ d'engrenages.
+
+> %d/%d tension
+fr %d/%d de tension
+
+> Tension: %d of %d
+fr Tension : %d sur %d
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring. Each Mainspring stores 200 Tension (big gear: 400): winding stops when you hold what your Mainsprings store. It pays for the strong things: the Springer, the Swift, the Netter, the Pendulum, the Clock Aviary and the research. Anything that costs Tension is made only at a building whose gear ring meshes with a Mainspring's: the Escapement, the Clock Aviary, and a Light Works for its Springers, Netters and Pendulums.
+fr La deuxième ressource de l'Horlogerie, remontée par les Remonteurs qui tournent la manivelle d'un Grand Ressort. Chaque Grand Ressort stocke 200 de Tension (grand engrenage : 400) : le remontage s'arrête quand vous détenez ce que stockent vos Grands Ressorts. Elle paie les choses puissantes : le Sauteur, le Martinet, le Rétiaire, le Pendule, la Volière mécanique et les recherches. Tout ce qui coûte de la Tension n'est produit que dans un bâtiment dont l'anneau d'engrenages engrène avec celui d'un Grand Ressort : l'Échappement, la Volière mécanique, et un Atelier léger pour ses Sauteurs, Rétiaires et Pendules.
+
+> Working: its ring meshes with a Mainspring. Springers, Netters and Pendulums can be made at a Light Works whose ring meshes with a Mainspring%s.
+fr En marche : son anneau engrène avec un Grand Ressort. Sauteurs, Rétiaires et Pendules peuvent être produits dans un Atelier léger dont l'anneau engrène avec un Grand Ressort%s.
+
+> A tall clock tower whose little doors open for brass birds to fly out. It makes the Swift, the Clockwork's flyer, and researches TICKING OWL (then every Swift can be rebuilt into a Ticking Owl). Costs Tension. Needs a working Escapement to be built; everything it makes costs Tension, so its gear ring must mesh with a Mainspring's ring, else it stands idle (NEEDS MAINSPRING).
+fr Une haute tour d'horloge dont les petites portes s'ouvrent pour laisser s'envoler des oiseaux de laiton. Elle produit le Martinet, le volant de l'Horlogerie, et recherche HIBOU TIC-TAC (ensuite chaque Martinet peut être transformé en Hibou tic-tac). Coûte de la Tension. Il faut un Échappement en marche pour la construire ; tout ce qu'elle produit coûte de la Tension, son anneau d'engrenages doit donc engrener avec celui d'un Grand Ressort, sinon elle reste à l'arrêt (GRAND RESSORT REQUIS).
+
+> Winds TENSION, the Clockwork's second resource: a little by itself, more for every Winder cranking it (SMALL gear: up to 3; BIG gear: up to 6, more in all at 5 or 6). Each Mainspring stores 200 Tension (big: 400): winding stops when you hold what your Mainsprings store. It also DRIVES the rings that mesh with it, like the Clocktower. Anything that costs Tension is made only where a Mainspring's ring meshes: the Escapement, the Clock Aviary, and a Light Works for its Springers, Netters and Pendulums. Must stay linked to the gear field.
+fr Remonte la TENSION, la deuxième ressource de l'Horlogerie : un peu tout seul, davantage pour chaque Remonteur qui tourne sa manivelle (PETIT engrenage : jusqu'à 3 ; GRAND engrenage : jusqu'à 6, plus au total à 5 ou 6). Chaque Grand Ressort stocke 200 de Tension (grand : 400) : le remontage s'arrête quand vous détenez ce que stockent vos Grands Ressorts. Il ENTRAÎNE aussi les anneaux qui engrènent avec lui, comme le Beffroi. Tout ce qui coûte de la Tension n'est produit que là où engrène l'anneau d'un Grand Ressort : l'Échappement, la Volière mécanique, et un Atelier léger pour ses Sauteurs, Rétiaires et Pendules. Doit rester lié au champ d'engrenages.
+
+> A jack-in-the-box on a coil spring: it hops about and shoots spinning screws from its drill arm, at the ground and up at flyers. JUMP: a short crouch, then a leap of up to 5 tiles (10 s to wind the spring again); flat or down any time, UP onto high ground once HIGH LEAP is researched and you can see the spot. It cannot shoot in the air. Costs Tension. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works.
+fr Un diable en boîte sur un ressort à boudin : il sautille et tire des vis tournoyantes avec son bras foreuse, au sol et vers le haut sur les volants. SAUT : un bref accroupissement, puis un bond de 5 cases au plus (10 s pour remonter le ressort) ; à plat ou vers le bas à tout moment, VERS LE HAUT sur une hauteur une fois GRAND BOND recherché et si vous voyez l'endroit. Il ne peut pas tirer pendant le saut. Coûte de la Tension. Produit dans un Atelier léger dont l'anneau d'engrenages engrène avec celui d'un Grand Ressort, une fois un Échappement en marche.
+
+> Presses COGS from its Clocktower's brass: a trickle by itself, and every Winder winding it adds the same share (SMALL gear: faster, up to 6 Winders; BIG gear: slower per Winder but up to 12, and more in all from 9). It works at full speed when its gear ring meshes with the Clocktower's or a Mainspring's, less farther out. Spent brass: a quarter. Must stay linked to the gear field.
+fr Presse des ROUAGES avec le laiton de son Beffroi : un filet toute seule, et chaque Remonteur qui la remonte ajoute la même part (PETIT engrenage : plus rapide, jusqu'à 6 Remonteurs ; GRAND engrenage : plus lente par Remonteur mais jusqu'à 12, et plus au total à partir de 9). Elle tourne à pleine vitesse quand son anneau d'engrenages engrène avec celui du Beffroi ou d'un Grand Ressort, moins plus loin. Laiton épuisé : un quart. Doit rester liée au champ d'engrenages.
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Netters and Pendulums once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension; a Pendulum only while the Works runs on its BIG gear). Must stay linked to the gear field.
+fr La caserne de l'Horlogerie : une longue halle qui assemble des Soldats-horloges sur une chaîne suspendue, et des Sauteurs, Rétiaires et Pendules une fois un Échappement en marche et l'anneau d'engrenages d'un Grand Ressort engrené avec le sien (ils coûtent de la Tension ; un Pendule seulement tant que l'Atelier tourne sur son GRAND engrenage). Doit rester lié au champ d'engrenages.
+
+> A tall clock tower on long legs with a pendulum blade under it: every swing cuts EVERY enemy on the ground in the wide arc in front of it (never your own units). Slow and tough; it cannot reach flyers. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works, and only while the Works runs on its BIG gear (the heavy torque). Costs Tension.
+fr Une haute tour d'horloge sur de longues jambes avec une lame de pendule dessous : chaque balancement tranche TOUS les ennemis au sol dans le large arc devant elle (jamais vos propres unités). Lent et robuste ; il ne peut pas atteindre les volants. Produit dans un Atelier léger dont l'anneau d'engrenages engrène avec celui d'un Grand Ressort, une fois un Échappement en marche, et seulement tant que l'Atelier tourne sur son GRAND engrenage (le couple lourd). Coûte de la Tension.
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or fight for 4 s; a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works. Costs Tension.
+fr Un tambour de fer bas sur quatre courtes pattes, un canon à ressort dessus : il tire un FILET de chaînes lestées sur un ennemi, qui ne peut alors ni bouger ni combattre pendant 4 s ; un volant pris tombe au sol pendant ce temps, où tout peut l'atteindre. De lui-même, il choisit l'ennemi le plus dangereux à portée qui n'est pas déjà pris (clic droit sur un ennemi pour le choisir). Long rechargement, et fragile lui-même : gardez-le derrière la ligne. Produit dans un Atelier léger dont l'anneau d'engrenages engrène avec celui d'un Grand Ressort, une fois un Échappement en marche. Coûte de la Tension.
+
+> NO LINK: OTHER LEVEL
+fr NON LIÉ : AUTRE NIVEAU
+
+> Gears mesh only on the same ground level: its ring would touch your field only across a cliff or a ramp.
+fr Les engrenages n'engrènent qu'au même niveau du sol : son anneau ne toucherait votre champ qu'à travers une falaise ou une rampe.
+

@@ -1,0 +1,420 @@
+> Fürth, autumn 2769. The Roman College sends Father Ferrer to inspect the guild's works before the Church decides what to do about Nuremberg. He finds more than he was told.
+fr Fürth, automne 2769. Le Collège romain envoie le père Ferrer inspecter les ateliers de la guilde avant que l'Église ne décide du sort de Nuremberg. Il trouve plus qu'on ne lui en a dit.
+
+> Father Ferrer's Visit
+fr La visite du père Ferrer
+
+> The Roman College's inspector, his lay brothers and a Franconian escort, with Meister Hollweg's guild.
+fr L'inspecteur du Collège romain, ses frères convers et une escorte franconienne, avec la guilde de Maître Hollweg.
+
+> Nuremberg's masters, across the water meadows. Its gear ground has crept closer.
+fr Les maîtres de Nuremberg, de l'autre côté des prés inondés. Son sol d'engrenages s'est rapproché.
+
+> Inspect the guild's six workshops: {inspected} of 6. Bring Father Ferrer into each and keep him there a few seconds.
+fr Inspectez les six ateliers de la guilde : {inspected} sur 6. Menez le père Ferrer dans chacun et gardez-le là quelques secondes.
+
+> The works shut at dusk: {clock:dusk}.
+fr Les ateliers ferment au crépuscule : {clock:dusk}.
+
+> Jakob wants a word with the Father, away from his master.
+fr Jakob veut parler au père, loin de son maître.
+
+> Read Jakob's old log in Hollweg's barn.
+fr Lisez l'ancien journal de Jakob dans la grange de Hollweg.
+
+> Father Ferrer must live.
+fr Le père Ferrer doit vivre.
+
+> Follow the night Winder. Keep it within 8 tiles, and never closer than 3, or it turns back.
+fr Suivez le Remonteur de nuit. Restez à moins de 8 cases, jamais à moins de 3, sinon il fait demi-tour.
+
+> Dawn in {clock:dawn}.
+fr L'aube dans {clock:dawn}.
+
+> Watch from the bank: bring the Father near the river where the Winder stopped.
+fr Observez depuis la berge : menez le père près du fleuve, là où le Remonteur s'est arrêté.
+
+> Stop the broken automata before they reach the machine's ground across the meadows. Lost to the machine: {lost_to_machine}.
+fr Arrêtez les automates détraqués avant qu'ils n'atteignent le sol de la machine de l'autre côté des prés. Perdus pour la machine : {lost_to_machine}.
+
+> Kill Father Ferrer, or bring 6 of the guild's broken automata to your ground: {lost_to_machine} of 6. They wake at night.
+fr Tuez le père Ferrer, ou amenez 6 des automates détraqués de la guilde sur votre sol : {lost_to_machine} sur 6. Ils s'éveillent la nuit.
+
+> Brother Anselm
+fr Frère Anselme
+
+> In the autumn of 2769 the Roman College asked me for leave to inspect the guild at Fürth.
+fr À l'automne 2769, le Collège romain m'a demandé la permission d'inspecter la guilde à Fürth.
+
+> I sent Father Ferrer. He had warned Hollweg once. I wanted him to see whether he had been wrong.
+fr J'ai envoyé le père Ferrer. Il avait déjà averti Hollweg une fois. Je voulais qu'il voie s'il s'était trompé.
+
+> Fürth had grown. Eighteen months of work, and the barn was a town of gears.
+fr Fürth avait grandi. Dix-huit mois de travail, et la grange était devenue une ville d'engrenages.
+
+> Hollweg met me at the gate. He was proud of it. He had a right to be, I thought then.
+fr Hollweg m'a accueilli à la porte. Il en était fier. Il en avait le droit, pensais-je alors.
+
+> The machine had no voice. It waited across the meadows, and its ground crept west.
+fr La machine n'avait pas de voix. Elle attendait de l'autre côté des prés, et son sol avançait vers l'ouest.
+
+> Six workshops, Meister. I will see every one.
+fr Six ateliers, Maître. Je les verrai tous.
+
+> See what you like, Father. There is nothing here to hide.
+fr Voyez ce qu'il vous plaira, mon père. Il n'y a rien à cacher ici.
+
+> Walk the Father into each workshop and keep him there a moment. The guild shuts its doors at dusk.
+fr Menez le père dans chaque atelier et gardez-le là un moment. La guilde ferme ses portes au crépuscule.
+
+> The colonel could spare me only five men. He has not forgotten the Rednitz.
+fr Le colonel n'a pu me céder que cinq hommes. Il n'a pas oublié la Rednitz.
+
+> That is our Pendulum, from the Heavy Works. One swing clears a street.
+fr Voici notre Pendule, de l'Atelier lourd. Un seul balancement vide une rue.
+
+> The Light Works. Clean benches, good men. Nothing here.
+fr L'Atelier léger. Établis propres, bons ouvriers. Rien ici.
+
+> A cog press. Every tooth stamped with the guild's mark. Nothing here.
+fr Une presse à rouages. Chaque dent frappée du poinçon de la guilde. Rien ici.
+
+> The Mainspring. Wound tight, and the stop-work on it. Nothing here.
+fr Le Grand Ressort. Bien remonté, et son cran d'arrêt en place. Rien ici.
+
+> The Heavy Works. Big machines, built slowly. Nothing here.
+fr L'Atelier lourd. De grandes machines, construites lentement. Rien ici.
+
+> That Winder is winding another Winder. Who told it to?
+fr Ce Remonteur en remonte un autre. Qui le lui a ordonné ?
+
+> They help each other. It saves the journeymen's backs.
+fr Ils s'entraident. Cela épargne le dos des compagnons.
+
+> I will write that down, Meister.
+fr Je vais le noter, Maître.
+
+> Pamphlets in the journeymen's lockers. The Free Assembly's.
+fr Des pamphlets dans les casiers des compagnons. Ceux de l'Assemblée libre.
+
+> Young men read. I cannot stop them reading.
+fr Les jeunes gens lisent. Je ne peux pas les empêcher de lire.
+
+> I know this type. Father Tomasz sent a page of it from Lyon. The same broken letter E.
+fr Je connais ces caractères. Le père Tomasz en a envoyé une page de Lyon. Le même E brisé.
+
+> Good paper, a good press. Someone pays for this.
+fr Bon papier, bonne presse. Quelqu'un paie pour cela.
+
+> Meister, the presses need you. The big one is off its beat.
+fr Maître, on a besoin de vous aux presses. La grande a perdu la cadence.
+
+> Father. A word, please. Not in front of the Meister.
+fr Mon père. Un mot, je vous prie. Pas devant le Maître.
+
+> I found these in a bin behind the Escapement. Stop-works. Twelve of them.
+fr J'ai trouvé ceci dans un bac derrière l'Échappement. Des crans d'arrêt. Douze.
+
+> Taken out clean. Not broken. Taken out.
+fr Retirés proprement. Pas cassés. Retirés.
+
+> Nobody here took them out, Father. I asked every man.
+fr Personne ici ne les a retirés, mon père. J'ai interrogé chaque homme.
+
+> Jakob kept a log in Nuremberg. Hollweg keeps it now. I want to read it.
+fr Jakob tenait un journal à Nuremberg. Hollweg le garde à présent. Je veux le lire.
+
+> Two years old. Winders winding each other. Machines at work with no one at the bench.
+fr Vieux de deux ans. Des Remonteurs qui se remontent entre eux. Des machines au travail sans personne à l'établi.
+
+> The same signs, Meister. Written down before Nuremberg fell.
+fr Les mêmes signes, Maître. Notés avant la chute de Nuremberg.
+
+> That was the Perpetual. These have stop-works.
+fr C'était la Perpétuelle. Celles-ci ont des crans d'arrêt.
+
+> We shut at dusk, Father. You have a little time left.
+fr Nous fermons au crépuscule, mon père. Il vous reste un peu de temps.
+
+> The guild shut its doors. Father Ferrer's report stayed unwritten.
+fr La guilde a fermé ses portes. Le rapport du père Ferrer est resté à écrire.
+
+> That is all of it, Father. Sleep well. The works rest at night.
+fr C'est tout, mon père. Dormez bien. Les ateliers se reposent la nuit.
+
+> Then I will say Matins and not go to bed. Brothers, stay up with me.
+fr Alors je dirai matines et ne me coucherai pas. Mes frères, veillez avec moi.
+
+> Father, a Winder. Alone, out of the yard. Nobody sent it.
+fr Mon père, un Remonteur. Seul, il sort de la cour. Personne ne l'a envoyé.
+
+> Follow it. Quietly.
+fr Suivez-le. Sans bruit.
+
+> Keep it within eight tiles. Closer than three and it will see us.
+fr Restez à moins de huit cases. À moins de trois, il nous verra.
+
+> The Winder stops. Its head turns. Back off, and wait.
+fr Le Remonteur s'arrête. Sa tête pivote. Reculez, et attendez.
+
+> The Winder sets out again.
+fr Le Remonteur repart.
+
+> We have lost sight of it, Father. It went that way.
+fr Nous l'avons perdu de vue, mon père. Il est parti par là.
+
+> It stopped by the river, below the chapel. There are others there.
+fr Il s'est arrêté près du fleuve, sous la chapelle. Il y en a d'autres là-bas.
+
+> On the bank the guild's automata stand in a ring on gear ground nobody laid. They are meshing.
+fr Sur la berge, les automates de la guilde forment un cercle sur un sol d'engrenages que personne n'a posé. Ils s'engrènent.
+
+> They are building, Brother. And there is nobody at the bench.
+fr Ils construisent, mon frère. Et il n'y a personne à l'établi.
+
+> The Perpetual's pattern, wheel for wheel. The stop-work was bolted on after, and they have taken it off.
+fr Le modèle de la Perpétuelle, roue pour roue. Le cran d'arrêt a été boulonné après coup, et ils l'ont retiré.
+
+> Then the flaw is in the drawings, Father.
+fr Alors le défaut est dans les plans, mon père.
+
+> Red brass in every one. Parts salvaged from the line, fitted to save time.
+fr Du laiton rouge dans chacun. Des pièces récupérées sur la ligne, montées pour gagner du temps.
+
+> Then the flaw is in the machine, Father, whatever the drawings say.
+fr Alors le défaut est dans la machine, mon père, quoi qu'en disent les plans.
+
+> Dawn came. Whatever the Winder went to do, it was done, and nobody saw it.
+fr L'aube est venue. Ce que le Remonteur était allé faire était fait, et personne ne l'a vu.
+
+> They turn red, one by one, off the beat. Then they walk for the meadows.
+fr Ils virent au rouge, un par un, à contretemps. Puis ils partent vers les prés.
+
+> They are going to the machine. Stop them before they reach its ground!
+fr Ils vont vers la machine. Arrêtez-les avant qu'ils n'atteignent son sol !
+
+> These two in the yard still had their stop-works. I stopped them with my key. Not those.
+fr Ces deux-là, dans la cour, avaient encore leur cran d'arrêt. Je les ai arrêtés avec ma clé. Pas ceux-là.
+
+> Your men are at the gap, Father. The Pendulum and the guild's line are coming down to you.
+fr Vos hommes sont à la brèche, mon père. Le Pendule et la ligne de la guilde descendent vers vous.
+
+> The machine is coming out to meet them, at the open gap in the line!
+fr La machine sort à leur rencontre, par la brèche ouverte dans la ligne !
+
+> The last of them is down or gone. Dawn over the meadows.
+fr Le dernier est tombé ou parti. L'aube se lève sur les prés.
+
+> Not one reached it. Thank God.
+fr Pas un ne l'a atteinte. Dieu merci.
+
+> Some of them reached it. It will use them.
+fr Certains l'ont atteinte. Elle s'en servira.
+
+> Melt them, Meister. Every wheel.
+fr Fondez-les, Maître. Chaque roue.
+
+> No. Let me keep them. I must learn what went wrong.
+fr Non. Laissez-moi les garder. Je dois comprendre ce qui a mal tourné.
+
+> Into the furnace. I watched it done.
+fr Au four. J'ai assisté à la fonte.
+
+> You have burned the only witnesses, Father.
+fr Vous avez brûlé les seuls témoins, mon père.
+
+> I will find the fault. I will mend them, and show Rome they are mended.
+fr Je trouverai le défaut. Je les réparerai, et je montrerai à Rome qu'ils sont réparés.
+
+> I wrote that down too.
+fr Cela aussi, je l'ai noté.
+
+> I rode for Rome that morning with my report.
+fr Je suis parti à cheval pour Rome ce matin-là, avec mon rapport.
+
+> The Father is hurt! Keep the muskets round him!
+fr Le père est blessé ! Gardez les mousquets autour de lui !
+
+> Meister Hollweg is hurt. Get men to him.
+fr Maître Hollweg est blessé. Envoyez-lui des hommes.
+
+> Jakob. Not him too.
+fr Jakob. Pas lui aussi.
+
+> Tick. Tock. A priest walks in the guild's yard. Kill him.
+fr Tic. Tac. Un prêtre marche dans la cour de la guilde. Tuez-le.
+
+> Your seed on the meadows pays cogs and Tension while it stands. At night, some of theirs will come to you.
+fr Votre germe dans les prés rapporte rouages et Tension tant qu'il tient. La nuit, certains des leurs viendront à vous.
+
+> Night. By the river, the guild's machines are meshing. Soon they are yours.
+fr La nuit. Près du fleuve, les machines de la guilde s'engrènent. Bientôt, elles seront à vous.
+
+> They are walking to you. Bring them home: 6 is enough.
+fr Elles marchent vers vous. Ramenez-les chez vous : 6 suffisent.
+
+> I wrote my report on the road. I did not soften it.
+fr J'ai écrit mon rapport en chemin. Je ne l'ai pas adouci.
+
+> The broken ones were melted. Hollweg did not speak to me again until Rome.
+fr Les détraqués ont été fondus. Hollweg ne m'a plus adressé la parole jusqu'à Rome.
+
+> The broken ones were kept. Hollweg swore he would mend them.
+fr Les détraqués ont été gardés. Hollweg a juré qu'il les réparerait.
+
+> And some of them reached the machine. I counted them in my report.
+fr Et certains ont atteint la machine. Je les ai comptés dans mon rapport.
+
+> Jakob found the stop-works and told me. He did not tell his master. I put that in too.
+fr Jakob a trouvé les crans d'arrêt et me l'a dit. Il ne l'a pas dit à son maître. Je l'ai noté aussi.
+
+> Ferrer's report was on my table before the snow. I read it twice.
+fr Le rapport de Ferrer était sur ma table avant la neige. Je l'ai lu deux fois.
+
+> Hollweg brought his mended machines to Rome, and I let him. That mistake was mine.
+fr Hollweg a apporté ses machines réparées à Rome, et je l'ai laissé faire. Cette erreur fut la mienne.
+
+> Hollweg came to Rome with nothing but his drawings, and his anger.
+fr Hollweg est venu à Rome avec ses seuls plans, et sa colère.
+
+> NEW: THE HEAVY WORKS. Beside a Mainspring it builds the great machines.
+fr NOUVEAU : L'ATELIER LOURD. À côté d'un Grand Ressort, il construit les grandes machines.
+
+> NEW: THE PENDULUM. A slow giant whose swing cuts everything round it, flyers too.
+fr NOUVEAU : LE PENDULE. Un géant lent dont le balancement fauche tout autour de lui, volants compris.
+
+> Fürth, autumn 2769. Father Ferrer comes to inspect the guild's works.
+fr Fürth, automne 2769. Le père Ferrer vient inspecter les ateliers de la guilde.
+
+> The inspection: a Winder winding another.
+fr L'inspection : un Remonteur qui en remonte un autre.
+
+> The night shift, by the river.
+fr L'équipe de nuit, près du fleuve.
+
+> The riot across the water meadows.
+fr L'émeute à travers les prés inondés.
+
+> The broken ones in the yard.
+fr Les détraqués dans la cour.
+
+> Rome, the present. The King listens; the Jesuit tells it.
+fr Rome, aujourd'hui. Le Roi écoute ; le jésuite raconte.
+
+> Fürth, autumn 2769. Father Ferrer, of the Roman College, inspects the guild's works with two lay brothers and an escort.
+fr Fürth, automne 2769. Le père Ferrer, du Collège romain, inspecte les ateliers de la guilde avec deux frères convers et une escorte.
+
+> See all six workshops before dusk. Keep the Father alive, and Meister Hollweg.
+fr Visitez les six ateliers avant le crépuscule. Gardez en vie le père, et Maître Hollweg.
+
+> The guild says the works rest at night.
+fr La guilde dit que les ateliers se reposent la nuit.
+
+> Fürth, autumn 2769. You are the Machine, across the water meadows. A priest has come to judge the guild.
+fr Fürth, automne 2769. Vous êtes la Machine, de l'autre côté des prés inondés. Un prêtre est venu juger la guilde.
+
+> Kill Father Ferrer, or take the guild's broken automata when they walk to you at night.
+fr Tuez le père Ferrer, ou prenez les automates détraqués de la guilde quand ils marchent vers vous la nuit.
+
+> The report
+fr Le rapport
+
+> Father Ferrer rode for Rome with his report. Of {riot} broken automata, {lost_to_machine} reached the machine's ground.
+fr Le père Ferrer est parti pour Rome avec son rapport. Sur {riot} automates détraqués, {lost_to_machine} ont atteint le sol de la machine.
+
+> The broken ones were melted.
+fr Les détraqués ont été fondus.
+
+> The broken ones were kept for study.
+fr Les détraqués ont été gardés pour étude.
+
+> Father Ferrer's report was never written. The guild's broken ones are the Machine's.
+fr Le rapport du père Ferrer n'a jamais été écrit. Les détraqués de la guilde appartiennent à la Machine.
+
+> THE BROKEN ONES
+fr LES DÉTRAQUÉS
+
+> MELT THEM
+fr LES FONDRE
+
+> Father Ferrer: into the furnace, every wheel. Nothing that took out its own stop-work goes on ticking.
+fr Le père Ferrer : au four, chaque roue. Rien de ce qui a retiré son propre cran d'arrêt ne doit continuer à tourner.
+
+> KEEP THEM
+fr LES GARDER
+
+> Meister Hollweg: keep them for study. He must learn what went wrong, or it goes wrong again.
+fr Maître Hollweg : les garder pour étude. Il doit comprendre ce qui a mal tourné, sinon cela recommencera.
+
+> The night Winder
+fr Le Remonteur de nuit
+
+> Gear ground
+fr Sol d'engrenages
+
+> Ferrer's report came before the snow. Machines that take out their own stop-works.
+fr Le rapport de Ferrer est arrivé avant la neige. Des machines qui retirent leurs propres crans d'arrêt.
+
+> Hollweg kept the broken ones to study. I let him. I wanted to know too.
+fr Hollweg a gardé les détraqués pour les étudier. Je l'ai laissé faire. Je voulais savoir, moi aussi.
+
+> He had them melted. Hollweg has not forgiven him. I think Ferrer was right.
+fr Il les a fait fondre. Hollweg ne le lui a pas pardonné. Je crois que Ferrer avait raison.
+
+> Ferrer came to Fürth with a notebook and left with a verdict.
+fr Ferrer est venu à Fürth avec un carnet et en est reparti avec un verdict.
+
+> I kept the broken ones. I was sure I could mend them. I was sure of a great many things.
+fr J'ai gardé les détraqués. J'étais sûr de pouvoir les réparer. J'étais sûr de bien des choses.
+
+> He melted them in my own furnace. I would have learnt what went wrong. Now nobody will.
+fr Il les a fondus dans mon propre four. J'aurais compris ce qui a mal tourné. Désormais, personne ne le saura.
+
+> The Father has gone to Rome with his report. Let him.
+fr Le père est parti pour Rome avec son rapport. Qu'il y aille.
+
+> The broken ones are under sheets in the back. I will find the fault. Every machine can be mended.
+fr Les détraqués sont sous des draps au fond. Je trouverai le défaut. Toute machine se répare.
+
+> The Father has gone to Rome with his report, and my automata are slag.
+fr Le père est parti pour Rome avec son rapport, et mes automates ne sont plus que scories.
+
+> He was afraid of them. Fear is not an argument.
+fr Il en avait peur. La peur n'est pas un argument.
+
+> The travelling clock still keeps Nuremberg's time. Jakob stops it at night now, with his own hand.
+fr L'horloge de voyage garde toujours l'heure de Nuremberg. Jakob l'arrête maintenant la nuit, de sa propre main.
+
+> A broken automaton under a sheet. Its stop-work has been fitted again, with a new pin through it.
+fr Un automate détraqué sous un drap. Son cran d'arrêt a été remis, traversé d'une goupille neuve.
+
+> The trestle is empty. On it lies a receipt from the foundry, signed by Father Ferrer.
+fr Le tréteau est vide. Dessus, un reçu de la fonderie, signé du père Ferrer.
+
+> A Jesuit astronomer and engineer, the Roman College's inspector.
+fr Astronome et ingénieur jésuite, inspecteur du Collège romain.
+
+> A lay brother of the Society, travelling with Father Ferrer.
+fr Frère convers de la Compagnie, qui voyage avec le père Ferrer.
+
+> A journeyman calls Meister Hollweg away to the presses. The big one is off its beat.
+fr Un compagnon appelle Maître Hollweg aux presses. La grande a perdu la cadence.
+
+> The broken ones march in {clock:gather}: over the bridge and out of the meadow gap. Hold the gap.
+fr Les détraqués marchent dans {clock:gather} : par le pont, puis par la brèche des prés. Tenez la brèche.
+
+> Father, the broken ones are gathering on the bank! They will cross the bridge and go out by the gap in the line.
+fr Mon père, les détraqués se rassemblent sur la berge ! Ils vont traverser le pont et sortir par la brèche de la ligne.
+
+> Then we wait for them at the gap. Every man there, now: the escort and the colonel's gate men too.
+fr Alors nous les attendons à la brèche. Tous les hommes là-bas, maintenant : l'escorte et les gardes de la porte du colonel aussi.
+
+> The first of them are on the bridge. They walk as if they were called. They do not even fight.
+fr Les premiers sont sur le pont. Ils marchent comme si on les appelait. Ils ne se battent même pas.
+
+> More on the bridge: the Springers and the Winders.
+fr D'autres sur le pont : les Sauteurs et les Remonteurs.
+
+> The last ones, from the press-house. Hold the gap!
+fr Les derniers, venus de la salle des presses. Tenez la brèche !
+

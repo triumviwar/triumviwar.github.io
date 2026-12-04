@@ -1,0 +1,72 @@
+> Swift
+fr Martinet
+
+> A fast brass bird with a clock in its chest: it hunts other flyers and pecks them with a short lunge (it must close in, and it cannot touch the ground). MORPH TO OWL rebuilds it into a Ticking Owl once TICKING OWL is researched at a Clock Aviary. Costs Tension. Made at the Clock Aviary.
+fr Un oiseau de laiton rapide avec une horloge dans la poitrine : il chasse les autres volants et les pique d'une courte attaque (il doit s'approcher, et ne peut pas toucher le sol). EN HIBOU le reconstruit en Hibou tic-tac une fois HIBOU TIC-TAC recherché dans une Volière mécanique. Coûte de la Tension. Fabriqué à la Volière mécanique.
+
+> Ticking Owl
+fr Hibou tic-tac
+
+> A heavy clockwork owl with a pendulum weight under it: it SWOOPS DOWN on units with its talons and DROPS its weight as a BOMB on buildings (it bursts on impact and hurts the buildings close by). Slow; it cannot hit flyers. Made from a Swift: MORPH TO OWL, once TICKING OWL is researched at a Clock Aviary.
+fr Un lourd hibou mécanique avec un poids de pendule sous lui : il FOND sur les unités avec ses serres et LÂCHE son poids comme une BOMBE sur les bâtiments (elle éclate à l'impact et touche les bâtiments proches). Lent ; il ne peut pas toucher les volants. Fait à partir d'un Martinet : EN HIBOU, une fois HIBOU TIC-TAC recherché dans une Volière mécanique.
+
+> Clock Aviary
+fr Volière mécanique
+
+> A tall clock tower whose little doors open for brass birds to fly out. It makes the Swift, the Clockwork's flyer, and researches TICKING OWL (then every Swift can be rebuilt into a Ticking Owl). Needs a working Escapement (meshed with a Mainspring) to be built; it must stay linked to the gear field.
+fr Une haute tour d'horloge dont les petites portes s'ouvrent pour laisser s'envoler des oiseaux de laiton. Elle fabrique le Martinet, le volant de l'Horlogerie, et recherche HIBOU TIC-TAC (chaque Martinet peut alors être reconstruit en Hibou tic-tac). Il faut un Échappement en marche (engrené à un Grand Ressort) pour la construire ; elle doit rester liée au champ d'engrenages.
+
+> TICKING OWL
+fr HIBOU TIC-TAC
+
+> The plans of the Ticking Owl: every Swift gets MORPH TO OWL (100 cogs and 50 Tension, 20 s each), rebuilding it into a heavy owl that swoops on units and bombs buildings.
+fr Les plans du Hibou tic-tac : chaque Martinet reçoit EN HIBOU (100 rouages et 50 de Tension, 20 s chacun), qui le reconstruit en un lourd hibou qui fond sur les unités et bombarde les bâtiments.
+
+> MORPH TO OWL
+fr EN HIBOU
+
+> CANCEL MORPH
+fr ANNULER
+
+> Morph to Owl
+fr Changer en hibou
+
+> Each Swift selected is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs; CANCEL MORPH pays it back.
+fr Chaque Martinet sélectionné est reconstruit en Hibou tic-tac : un volant lourd et lent qui fond sur les unités avec ses serres et bombarde les bâtiments (il ne peut pas toucher les volants). Il reste sur place en vol et ne peut pas combattre pendant sa transformation ; ANNULER rembourse tout.
+
+> Each Swift selected is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs. Needs TICKING OWL, researched at a Clock Aviary.
+fr Chaque Martinet sélectionné est reconstruit en Hibou tic-tac : un volant lourd et lent qui fond sur les unités avec ses serres et bombarde les bâtiments (il ne peut pas toucher les volants). Il reste sur place en vol et ne peut pas combattre pendant sa transformation. Nécessite HIBOU TIC-TAC, recherché dans une Volière mécanique.
+
+> %d cogs + %d tension  ·  %d s  ·  +%d supply
+fr %d rouages + %d de Tension  ·  %d s  ·  +%d de ravitaillement
+
+> Cancel the morph
+fr Annuler la transformation
+
+> The Swifts turning into Ticking Owls stop and stay Swifts: everything paid comes back.
+fr Les Martinets en train de devenir des Hiboux tic-tac s'arrêtent et restent des Martinets : tout ce qui a été payé est remboursé.
+
+> Turning into a Ticking Owl: %d s left (it cannot move or fight; CANCEL MORPH pays it back).
+fr Transformation en Hibou tic-tac : encore %d s (il ne peut ni bouger ni combattre ; ANNULER rembourse tout).
+
+> Hunts flyers: it pecks them up close; it cannot touch the ground. MORPH TO OWL rebuilds it into a Ticking Owl.
+fr Chasse les volants : il les pique de près ; il ne peut pas toucher le sol. EN HIBOU le reconstruit en Hibou tic-tac.
+
+> Hunts flyers: it pecks them up close; it cannot touch the ground. Research TICKING OWL at a Clock Aviary to rebuild it into a Ticking Owl.
+fr Chasse les volants : il les pique de près ; il ne peut pas toucher le sol. Recherchez HIBOU TIC-TAC dans une Volière mécanique pour le reconstruire en Hibou tic-tac.
+
+> Swoops on units with its talons; drops its weight as a bomb on buildings. It cannot hit flyers.
+fr Fond sur les unités avec ses serres ; lâche son poids comme une bombe sur les bâtiments. Il ne peut pas toucher les volants.
+
+> Only a Swift can be rebuilt into a Ticking Owl.
+fr Seul un Martinet peut être reconstruit en Hibou tic-tac.
+
+> It is already turning into a Ticking Owl.
+fr Il se transforme déjà en Hibou tic-tac.
+
+> Research TICKING OWL at a Clock Aviary first.
+fr Recherchez d'abord HIBOU TIC-TAC dans une Volière mécanique.
+
+> A Ticking Owl is ready.
+fr Un Hibou tic-tac est prêt.
+

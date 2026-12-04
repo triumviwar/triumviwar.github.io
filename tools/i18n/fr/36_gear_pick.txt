@@ -1,0 +1,30 @@
+> BIG GEAR: +%d cogs, +%d s to build, a wider ring.
+fr GRAND ENGRENAGE : +%d rouages, +%d s de construction, un anneau plus large.
+
+> SMALL GEAR: its own price, a smaller ring.
+fr PETIT ENGRENAGE : son prix normal, un anneau plus petit.
+
+> Big gear (press for small)
+fr Grand engrenage (appuyez pour le petit)
+
+> Small gear (press for big)
+fr Petit engrenage (appuyez pour le grand)
+
+> Pick the ring it is built on, now and only now: it can't be changed later.
+fr Choisissez l'anneau sur lequel il est bâti, maintenant et seulement maintenant : il ne pourra plus changer.
+
+> Big gear: a wider ring that reaches farther.
+fr Grand engrenage : un anneau plus large qui porte plus loin.
+
+> The big ring costs %d cogs more, takes %d s longer to build and needs more room: it may not cut into another ring.
+fr Le grand anneau coûte %d rouages de plus, prend %d s de plus à construire et demande plus de place : il ne doit pas empiéter sur un autre anneau.
+
+> Small: %d cogs, %d s  ·  Big: %d cogs, %d s
+fr Petit : %d rouages, %d s  ·  Grand : %d rouages, %d s
+
+> Placed on a SMALL or a BIG gear (G while placing; fixed once placed): the big one costs %d cogs more and takes %d s longer.
+fr Posé sur un PETIT ou un GRAND engrenage (G pendant le placement ; fixé une fois posé) : le grand coûte %d rouages de plus et prend %d s de plus.
+
+> THE GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh with your field. You pick its ring when you place it, and only then: SMALL GEAR or BIG GEAR (the G key, or the button on the card while placing; each kind remembers your last pick). A big ring costs 25 cogs more, takes 4 s longer to build and needs more room: it may not cut into another ring. It changes the building: a Cog Press takes up to 8 Winders for 10 cogs a second (small: 5 for 7.2), a Mainspring 6 Winders and stores 400 Tension (small: 3 and 200), a Ratchet Turret fires slow heavy screws, better against armour, and the Light Works, the Escapement and the Clock Aviary work slower (small: faster). The Heavy Works, where the Pendulums and the Spring Ballistas are assembled, always sits on a BIG ring (the heavy torque). Anything that costs Tension is made only where a Mainspring's ring meshes; those buildings stand on a brass floor plate, and a small spring mark over it shows that a Mainspring feeds it Tension (hover the mark to read it). Each Ratchet Turret claims a circle of ground 4 tiles round it: two turrets' circles may not overlap. The ` key, or GEAR VIEW on a Clockwork building's card, shows the whole network.
+fr LE CHAMP D'ENGRENAGES : chaque bâtiment de l'Horlogerie repose sur un anneau d'engrenages au sol qui doit s'engrener avec votre champ. Vous choisissez son anneau en le posant, et seulement à ce moment : PETIT ENGRENAGE ou GRAND ENGRENAGE (la touche G, ou le bouton de la carte pendant le placement ; chaque type retient votre dernier choix). Un grand anneau coûte 25 rouages de plus, prend 4 s de plus à construire et demande plus de place : il ne doit pas empiéter sur un autre anneau. Il change le bâtiment : une Presse à rouages accueille jusqu'à 8 Remonteurs pour 10 rouages par seconde (petit : 5 pour 7,2), un Grand Ressort 6 Remonteurs et stocke 400 Tension (petit : 3 et 200), une Tourelle à cliquet tire des vis lentes et lourdes, meilleures contre l'armure, et l'Atelier léger, l'Échappement et la Volière mécanique travaillent plus lentement (petit : plus vite). L'Atelier lourd, où s'assemblent les Pendules et les Balistes à ressort, repose toujours sur un GRAND anneau (le couple lourd). Tout ce qui coûte de la Tension ne se fabrique que là où l'anneau d'un Grand Ressort s'engrène ; ces bâtiments reposent sur une plaque de laiton, et une petite marque de ressort au-dessus montre qu'un Grand Ressort lui fournit de la Tension (survolez la marque pour la lire). Chaque Tourelle à cliquet réserve un cercle de sol de 4 cases autour d'elle : les cercles de deux tourelles ne doivent pas se chevaucher. La touche `, ou VUE DES ENGRENAGES sur la carte d'un bâtiment de l'Horlogerie, montre tout le réseau.
+

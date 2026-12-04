@@ -1,0 +1,135 @@
+> MARCHING BAND (experiment)
+fr FANFARE MILITAIRE (expérience)
+
+> Marching Band
+fr Fanfare militaire
+
+> The bandmaster, unarmed, and the musicians you add to him (a drummer, a piper, a fifer). Every instrument plays a small buff to your soldiers within 5 tiles; its SOLO gives the full buff for a few seconds. One band per player. Fragile: kill it and the music stops.
+fr Le chef de fanfare, désarmé, et les musiciens que vous lui ajoutez (un tambour, un cornemuseur, un fifre). Chaque instrument donne un petit bonus à vos soldats à 5 cases ; son SOLO donne le bonus complet pendant quelques secondes. Une fanfare par joueur. Fragile : tuez-la et la musique s'arrête.
+
+> Marching Band (experiment): drums (speed), pipes (melee damage) and fife (reload). Each instrument plays a small buff within 5 tiles; its SOLO a big one for 8 s. One per player; unarmed and fragile.
+fr Fanfare militaire (expérience) : tambours (vitesse), cornemuse (dégâts au corps à corps) et fifre (rechargement). Chaque instrument donne un petit bonus à 5 cases ; son SOLO un gros pendant 8 s. Une par joueur ; désarmée et fragile.
+
+> Drummer
+fr Tambour
+
+> Piper
+fr Cornemuseur
+
+> Fifer
+fr Fifre
+
+> drummer
+fr tambour
+
+> piper
+fr cornemuseur
+
+> fifer
+fr fifre
+
+> Drums
+fr Tambours
+
+> Pipes
+fr Cornemuse
+
+> Fife
+fr Fifre
+
+> drums
+fr tambours
+
+> pipes
+fr cornemuse
+
+> fife
+fr fifre
+
+> movement speed
+fr vitesse de déplacement
+
+> melee damage
+fr dégâts au corps à corps
+
+> reload speed
+fr vitesse de rechargement
+
+> Add a drummer
+fr Ajouter un tambour
+
+> Add a piper
+fr Ajouter un cornemuseur
+
+> Add a fifer
+fr Ajouter un fifre
+
+> Drum solo
+fr Solo de tambour
+
+> Pipe solo
+fr Solo de cornemuse
+
+> Fife solo
+fr Solo de fifre
+
+> ADD DRUMMER
+fr + TAMBOUR
+
+> ADD PIPER
+fr + CORNEMUSEUR
+
+> ADD FIFER
+fr + FIFRE
+
+> DRUMS SOLO
+fr SOLO TAMBOUR
+
+> PIPES SOLO
+fr SOLO CORNEMUSE
+
+> FIFE SOLO
+fr SOLO FIFRE
+
+> + %s
+fr + %s
+
+> The band already has a %s.
+fr La fanfare a déjà un %s.
+
+> The band is taking on a musician already.
+fr La fanfare accueille déjà un musicien.
+
+> No %s in the band yet.
+fr Pas encore de %s dans la fanfare.
+
+> The band is already playing a solo.
+fr La fanfare joue déjà un solo.
+
+> The %s can solo again in %d s.
+fr Le %s pourra rejouer un solo dans %d s.
+
+> The marching band is an experiment: switch it on in Settings.
+fr La fanfare militaire est une expérience : activez-la dans les Options.
+
+> Only one Marching Band per player.
+fr Une seule Fanfare militaire par joueur.
+
+> The bandmaster alone: ADD a drummer, a piper or a fifer.
+fr Le chef de fanfare seul : AJOUTEZ un tambour, un cornemuseur ou un fifre.
+
+> Plays: %s · %d tiles
+fr Joue : %s · %d cases
+
+> %s SOLO: %d s
+fr SOLO %s : %d s
+
+> a %s joins in %d s
+fr un %s rejoint dans %d s
+
+> Takes on a %s (%d s): the band plays the %s from then on. As a secondary it gives %s +%d%% to your soldiers within %d tiles of the band; its SOLO gives +%d%% for %d s (then %d s before the next). The band gets %d more health.
+fr Accueille un %s (%d s) : la fanfare joue ensuite le %s. En second plan, il donne %s +%d%% à vos soldats à %d cases de la fanfare ; son SOLO donne +%d%% pendant %d s (puis %d s avant le suivant). La fanfare gagne %d de vie.
+
+> The %s leads for %d s: %s +%d%% to your soldiers within %d tiles of the band (the other instruments keep playing as secondaries). Then %d s before it can solo again; one solo at a time.
+fr Le %s mène pendant %d s : %s +%d%% à vos soldats à %d cases de la fanfare (les autres instruments continuent en second plan). Puis %d s avant un nouveau solo ; un solo à la fois.
+

@@ -1,0 +1,357 @@
+> Tin Militia
+fr Milice de fer-blanc
+
+> Scrapper
+fr Ferrailleur
+
+> Rail Rifleman
+fr Fusilier du rail
+
+> Work Car
+fr Wagon de chantier
+
+> Plate Wagon
+fr Wagon blindé
+
+> Heavy Locomotive
+fr Locomotive lourde
+
+> Carrier Car
+fr Wagon porte-volants
+
+> Tesla Locomotive
+fr Locomotive Tesla
+
+> Storm Engine
+fr Machine à tempête
+
+> Rail Yard
+fr Gare de triage
+
+> Cheap tin spearmen, four to an order, that fight only within 7 tiles of the Line: orders to go farther are cut short at the edge of that ground, and near the Line they never run down. They climb into a Heavy Locomotive or a Storm Engine as its crew (aboard they stay wound and safe), and when they fall they feed a nearby Scrapper.
+fr Lanciers de fer-blanc bon marché, quatre par ordre, qui ne combattent qu'à moins de 7 cases de la Ligne : les ordres d'aller plus loin s'arrêtent au bord de ce terrain, et près de la Ligne ils ne sont jamais à plat. Ils montent dans une Locomotive lourde ou une Machine à tempête comme équipage (à bord ils restent remontés et à l'abri), et quand ils tombent ils nourrissent un Ferrailleur proche.
+
+> A walking scrapheap with a cutting arm. Whenever anything dies near it, friend or foe, it salvages the wreck: up to 5 stacks of +10% damage and +4% speed, one stack lost every 4 s (a fallen Tin Militia counts double). It mends a little while it salvages. Strong where the dead pile up, nothing special in a quiet fight.
+fr Un tas de ferraille qui marche, avec un bras tranchant. Chaque fois que quelque chose meurt près de lui, ami ou ennemi, il récupère l'épave : jusqu'à 5 cumuls de +10% de dégâts et +4% de vitesse, un cumul perdu toutes les 4 s (une Milice de fer-blanc tombée compte double). Il se répare un peu en récupérant. Fort là où les morts s'entassent, rien de spécial dans un combat calme.
+
+> Lightning rifle. Standing on or beside the Line (2 tiles) it reaches 30% farther and hits 30% harder, drawing on the pipe. He can ride a Troop Train (RIDE) and shoot from the carriage.
+fr Fusil à éclairs. Sur la Ligne ou à côté (2 cases), il porte 30% plus loin et frappe 30% plus fort, en puisant dans la conduite. Il peut monter dans un Train de troupes (MONTER) et tirer depuis le wagon.
+
+> A rail car with a crew of 3 Winders (4 at most) and the building crates: it replaces the Winder as the Line's builder. Pick it to BUILD (it runs along the Line to the site, crew go out and build), and the crew mend, wind and lay within 6 tiles of it, then walk back aboard. CREW OUT sends them all out, CREW IN calls them back. Lose the car and the crew are stranded, slow on their feet. Rail-bound.
+fr Un wagon avec un équipage de 3 Remonteurs (4 au plus) et les caisses de construction : il remplace le Remonteur comme bâtisseur de la Ligne. Sélectionnez-le pour CONSTRUIRE (il roule sur la Ligne jusqu'au chantier, l'équipage sort et construit), et l'équipage répare, remonte et pose la voie à moins de 6 cases de lui, puis remonte à bord. ÉQUIPAGE DEHORS les fait tous sortir, ÉQUIPAGE DEDANS les rappelle. Perdez le wagon et l'équipage est abandonné, lent à pied. Lié aux rails.
+
+> A moving gate: its body blocks the track across 3 tiles and enemy ground units cannot pass it (yours can). PLATES raises side shields for 6 s: wider block, and your units near it take only 40% of ranged hits. Weak to siege: cannons, mortars and heavy hitters do double damage to it. Rail-bound.
+fr Une porte mobile : sa caisse bloque la voie sur 3 cases et les unités terrestres ennemies ne peuvent pas passer (les vôtres, si). PLAQUES lève des boucliers latéraux pendant 6 s : blocage plus large, et vos unités proches ne subissent que 40% des tirs à distance. Faible face au siège : canons, mortiers et frappeurs lourds lui infligent double dégâts. Lié aux rails.
+
+> Slow armoured train with a cannon turret: full damage on the rails. SET UP takes it off the rails (up to 6 tiles from the Line) as a ground battery, but then it needs Tin Militia aboard to stay steamed: with a full crew of 3 it fires at 60% power, with none it is helpless. BOARD sends the Tin Militia selected with it aboard; they stay wound and safe inside. PACK drives it back to the rails.
+fr Train blindé lent avec une tourelle à canon : pleins dégâts sur les rails. INSTALLER le sort des rails (jusqu'à 6 cases de la Ligne) comme batterie au sol, mais il lui faut alors de la Milice de fer-blanc à bord pour garder la pression : avec un équipage complet de 3, il tire à 60% de puissance, sans personne il est sans défense. EMBARQUER fait monter à bord la Milice de fer-blanc sélectionnée avec lui ; elle reste remontée et à l'abri dedans. REPLIER le ramène sur les rails.
+
+> A rail wagon with a landing deck for 2 Ornithopters (DOCK them on it). Landed flyers are healed, wound up and recharged. A landed Ornithopter can CARRY one small unit (a Winder) and DROP it elsewhere. One per team. Rail-bound.
+fr Un wagon avec un pont d'atterrissage pour 2 Ornithoptères (les y AMARRER). Les volants posés sont soignés, remontés et rechargés. Un Ornithoptère posé peut PORTER une petite unité (un Remonteur) et la DÉPOSER ailleurs. Un par équipe. Lié aux rails.
+
+> Zaps along the Line, flyers too. Its bolts jump to 2 more enemies and then along the pipe to enemies beside the Line; the more pressure under it, the harder it hits, and your constructs it passes are overcharged. Rail-bound.
+fr Foudroie le long de la Ligne, volants compris. Ses éclairs sautent sur 2 ennemis de plus puis le long de la conduite jusqu'aux ennemis près de la Ligne ; plus la pression sous lui est forte, plus il frappe fort, et vos machines qu'il croise sont surchargées. Lié aux rails.
+
+> Rail-bound zoning engine. THUNDER raises a big storm for 9 s up to 330 px away: it hurts and slows everything of the enemy inside. SET UP puts it off the rails (6 tiles from the Line), but then it needs Tin Militia aboard and storms at 60% damage and 70% size.
+fr Machine de contrôle de zone liée aux rails. TONNERRE lève une grande tempête pendant 9 s jusqu'à 330 px : elle blesse et ralentit tout ennemi à l'intérieur. INSTALLER la sort des rails (6 cases de la Ligne), mais il lui faut alors de la Milice de fer-blanc à bord et ses tempêtes font 60% des dégâts et 70% de la taille.
+
+> Builds the rail vehicles: Work Cars, Plate Wagons, Heavy Locomotives, Carrier Cars, Tesla Locomotives and Storm Engines. They come out onto the Line beside it, so it must touch the Line (it runs at the Line's pressure). Needs an Assembly Works.
+fr Construit les véhicules sur rails : Wagons de chantier, Wagons blindés, Locomotives lourdes, Wagons porte-volants, Locomotives Tesla et Machines à tempête. Ils sortent sur la Ligne à côté d'elle, elle doit donc toucher la Ligne (elle tourne à la pression de la Ligne). Nécessite un Atelier de montage.
+
+> CLOCKWORK LAB
+fr LABO DE L'HORLOGERIE
+
+> One tap: you as the Clockwork on an open test map against a computer that never attacks, with plenty of ore, a Line, a Rail Yard and every new experimental unit and building unlocked. Spawn anything from the SANDBOX panel. For trying the experimental Clockwork roster.
+fr Une touche : vous jouez l'Horlogerie sur une carte d'essai ouverte contre un ordinateur qui n'attaque jamais, avec beaucoup de minerai, une Ligne, une Gare de triage et toutes les nouvelles unités et bâtiments expérimentaux débloqués. Faites apparaître ce que vous voulez depuis le panneau BAC À SABLE. Pour essayer l'effectif expérimental de l'Horlogerie.
+
+> CLOCKWORK LAB: open SANDBOX, tab CLOCK, to spawn the new units (rail vehicles land on the Line). The Rail Yard and Assembly Works train them too. The enemy never attacks.
+fr LABO DE L'HORLOGERIE : ouvrez BAC À SABLE, onglet HORLOGE, pour faire apparaître les nouvelles unités (les véhicules sur rails arrivent sur la Ligne). La Gare de triage et l'Atelier de montage les forment aussi. L'ennemi n'attaque jamais.
+
+> Tap a finished piece of your Line.
+fr Touchez un tronçon terminé de votre Ligne.
+
+> There is a siding here already.
+fr Il y a déjà une voie de garage ici.
+
+> A siding needs a straight piece with no joint.
+fr Une voie de garage demande un tronçon droit sans jonction.
+
+> No free ground beside it for the side arm.
+fr Pas de terrain libre à côté pour l'embranchement.
+
+> Too close to another siding (%d tiles apart at least).
+fr Trop près d'une autre voie de garage (au moins %d cases d'écart).
+
+> Only %d %s per side.
+fr Seulement %d %s par camp.
+
+> It is set up already: PACK it first.
+fr Déjà installé : REPLIEZ-le d'abord.
+
+> Too far from the Line (%d tiles at most).
+fr Trop loin de la Ligne (%d cases au plus).
+
+> No room to set up there.
+fr Pas de place pour s'installer ici.
+
+> The plates are up already.
+fr Les plaques sont déjà levées.
+
+> The plates are cooling: %d s.
+fr Les plaques refroidissent : %d s.
+
+> It must be landed on a Carrier Car.
+fr Il doit être posé sur un Wagon porte-volants.
+
+> It carries one already.
+fr Il en porte déjà une.
+
+> No small unit beside the car.
+fr Aucune petite unité près du wagon.
+
+> It carries nothing.
+fr Il ne porte rien.
+
+> Recharging: %d s.
+fr Rechargement : %d s.
+
+> Set up first (or pack onto the rails).
+fr Installez-la d'abord (ou repliez-la sur les rails).
+
+> No Tin Militia aboard: it cannot steam.
+fr Pas de Milice de fer-blanc à bord : pas de pression.
+
+> Aboard a machine: wound and safe.
+fr À bord d'une machine : remonté et à l'abri.
+
+> Holds ground within %d tiles of the Line.
+fr Tient le terrain à moins de %d cases de la Ligne.
+
+> Salvage x%d of %d: +%d%% damage, +%d%% speed, one stack lost every %d s.
+fr Récupération x%d sur %d : +%d%% de dégâts, +%d%% de vitesse, un cumul perdu toutes les %d s.
+
+> Beside the Line: +%d%% range, +%d%% damage.
+fr Près de la Ligne : +%d%% de portée, +%d%% de dégâts.
+
+> Too far from the Line for the bonus (+%d%% range, +%d%% damage).
+fr Trop loin de la Ligne pour le bonus (+%d%% de portée, +%d%% de dégâts).
+
+> Crew %d (%d aboard, %d out).
+fr Équipage %d (%d à bord, %d dehors).
+
+> Plates up for %d s: ranged hits on your units near it do %d%%.
+fr Plaques levées pour %d s : les tirs à distance sur vos unités proches font %d%%.
+
+> Plates cooling: %d s.
+fr Plaques en refroidissement : %d s.
+
+> A gate across the track for enemy ground units.
+fr Une porte en travers de la voie contre les unités terrestres ennemies.
+
+> On the rails. Crew %d/%d.
+fr Sur les rails. Équipage %d/%d.
+
+> SET UP. Crew %d/%d: power %d%%.
+fr INSTALLÉ. Équipage %d/%d : puissance %d%%.
+
+> Off the rails. Crew %d/%d: power %d%%.
+fr Hors des rails. Équipage %d/%d : puissance %d%%.
+
+> SET UP. Crew %d/%d: helpless without crew.
+fr INSTALLÉ. Équipage %d/%d : sans défense sans équipage.
+
+> Off the rails. Crew %d/%d: helpless without crew.
+fr Hors des rails. Équipage %d/%d : sans défense sans équipage.
+
+> Deck: %d of %d seats free.
+fr Pont : %d places libres sur %d.
+
+> Pressure under it: %d%%.
+fr Pression sous lui : %d%%.
+
+> Landed on a Carrier Car: healing, winding up, recharging.
+fr Posé sur un Wagon porte-volants : soins, remontage, rechargement.
+
+> Carrying a %s.
+fr Porte : %s.
+
+> SIDING
+fr VOIE DE GARAGE
+
+> CREW OUT
+fr ÉQUIP. DEHORS
+
+> CREW IN
+fr ÉQUIP. DEDANS
+
+> PLATES
+fr PLAQUES
+
+> SET UP
+fr INSTALLER
+
+> BOARD
+fr EMBARQUER
+
+> THUNDER
+fr TONNERRE
+
+> DOCK
+fr AMARRER
+
+> CARRY
+fr PORTER
+
+> DROP
+fr DÉPOSER
+
+> Siding
+fr Voie de garage
+
+> Tap a straight piece of your Line to give it (or take away) a side arm where a vehicle waits for another to pass (%d ore; one every %d tiles).
+fr Touchez un tronçon droit de votre Ligne pour lui ajouter (ou lui retirer) un embranchement où un véhicule attend qu'un autre passe (%d de minerai ; une toutes les %d cases).
+
+> Tap a straight piece of the Line.
+fr Touchez un tronçon droit de la Ligne.
+
+> The crew come out and work within %d tiles of the car.
+fr L'équipage sort et travaille à moins de %d cases du wagon.
+
+> They are out already.
+fr Ils sont déjà dehors.
+
+> The crew walk back aboard.
+fr L'équipage remonte à bord.
+
+> Side plates up for %d s.
+fr Plaques latérales levées pour %d s.
+
+> Packing: back onto the rails.
+fr Repli : retour sur les rails.
+
+> Tap the ground (up to %d tiles from the Line) to set up. It needs Tin Militia aboard there.
+fr Touchez le sol (jusqu'à %d cases de la Ligne) pour l'installer. Là-bas, il lui faut de la Milice de fer-blanc à bord.
+
+> %d Tin Militia climb aboard.
+fr %d Milice(s) de fer-blanc montent à bord.
+
+> Select Tin Militia with it first (they must be within their ground).
+fr Sélectionnez d'abord de la Milice de fer-blanc avec lui (elle doit être sur son terrain).
+
+> The crew climb out.
+fr L'équipage descend.
+
+> Tap where the storm should break (up to %d px away).
+fr Touchez l'endroit où la tempête doit éclater (jusqu'à %d px).
+
+> The Carrier Car's deck is full.
+fr Le pont du Wagon porte-volants est plein.
+
+> %d Ornithopter(s) fly to the deck.
+fr %d Ornithoptère(s) volent vers le pont.
+
+> Land on a Carrier Car first (DOCK).
+fr Posez-vous d'abord sur un Wagon porte-volants (AMARRER).
+
+> A small unit climbs aboard.
+fr Une petite unité monte à bord.
+
+> Tap where to set it down.
+fr Touchez l'endroit où la déposer.
+
+> Crew out
+fr Équipage dehors
+
+> Work Car: every Winder comes out and works (builds, mends, winds) near the car. Heavy Locomotive and Storm Engine: the Tin Militia aboard climb down.
+fr Wagon de chantier : chaque Remonteur sort et travaille (construit, répare, remonte) près du wagon. Locomotive lourde et Machine à tempête : la Milice de fer-blanc à bord descend.
+
+> Crew in
+fr Équipage dedans
+
+> The Winders walk back aboard the car and wait there, safe.
+fr Les Remonteurs remontent à bord du wagon et y attendent, à l'abri.
+
+> Raise the plates
+fr Lever les plaques
+
+> Side plates go up for a few seconds: the gate widens and your units near the wagon take far less from ranged fire. Then they cool down.
+fr Les plaques latérales se lèvent quelques secondes : la porte s'élargit et vos unités près du wagon subissent bien moins les tirs à distance. Puis elles refroidissent.
+
+> Set up off the rails
+fr S'installer hors des rails
+
+> Drive off the Line (a few tiles at most) and set up on the ground. Without Tin Militia aboard it is helpless; with a full crew it works at reduced power.
+fr Quitte la Ligne (de quelques cases au plus) et s'installe au sol. Sans Milice de fer-blanc à bord il est sans défense ; avec un équipage complet il fonctionne à puissance réduite.
+
+> Board
+fr Embarquer
+
+> The Tin Militia selected with the machine climb aboard as its crew. Aboard they are wound and safe.
+fr La Milice de fer-blanc sélectionnée avec la machine monte à bord comme équipage. À bord, elle reste remontée et à l'abri.
+
+> Thunder
+fr Tonnerre
+
+> Raise a big thunderstorm at a spot in range: slow damage and slowed movement for the enemy inside. Then it recharges.
+fr Lève un grand orage à un point à portée : dégâts lents et déplacement ralenti pour l'ennemi à l'intérieur. Puis il se recharge.
+
+> Dock
+fr Amarrer
+
+> The selected Ornithopters fly to the Carrier Car and land: they are healed, rewound and recharged there.
+fr Les Ornithoptères sélectionnés volent vers le Wagon porte-volants et s'y posent : ils y sont soignés, remontés et rechargés.
+
+> Carry
+fr Porter
+
+> A landed Ornithopter takes a small unit standing by the car aboard.
+fr Un Ornithoptère posé prend à bord une petite unité qui se tient près du wagon.
+
+> Drop
+fr Déposer
+
+> Fly to a spot and set the passenger down.
+fr Vole jusqu'à un point et y dépose le passager.
+
+> COUPLE
+fr ATTELER
+
+> UNCOUPLE
+fr DÉTELER
+
+> Couple
+fr Atteler
+
+> Uncouple
+fr Dételer
+
+> Hook the selected rail vehicles (and trains) into one train: the one with a Heavy Locomotive (else another locomotive) leads and waits, the others drive to its last car and hook on. Driving a vehicle into an idle one hooks it on too. A train moves as one at the speed of its slowest car and takes one order; each car keeps its job. A Heavy Locomotive shields the other cars.
+fr Attelle les véhicules sur rails sélectionnés (et les trains) en un seul train : celui qui a une Locomotive lourde (sinon une autre locomotive) mène et attend, les autres vont jusqu'à son dernier wagon et s'y attellent. Conduire un véhicule contre un véhicule à l'arrêt l'attelle aussi. Un train avance d'un bloc à la vitesse de son wagon le plus lent et reçoit un seul ordre ; chaque wagon garde sa fonction. Une Locomotive lourde protège les autres wagons.
+
+> Split the train in front of the car you tapped (the last car if you selected the whole train). The rear part becomes a train of its own. A car that dies splits the train too.
+fr Coupe le train devant le wagon touché (le dernier wagon si vous avez sélectionné tout le train). La partie arrière devient un train à part. Un wagon détruit coupe aussi le train.
+
+> Select two or more rail vehicles (or trains) to couple.
+fr Sélectionnez au moins deux véhicules sur rails (ou trains) à atteler.
+
+> A train holds %d cars at most.
+fr Un train compte au plus %d wagons.
+
+> A vehicle could not reach the train to couple.
+fr Un véhicule n'a pas pu atteindre le train pour s'atteler.
+
+> The selected vehicles drive to the last car and hook on.
+fr Les véhicules sélectionnés vont jusqu'au dernier wagon et s'attellent.
+
+> The train is split in front of the car you tapped (the last car if none).
+fr Le train est coupé devant le wagon touché (le dernier wagon sinon).
+
+> No train selected.
+fr Aucun train sélectionné.
+
+> Train of %d, car %d (%s leads): it goes at the speed of its slowest car.
+fr Train de %d, wagon %d (%s en tête) : il va à la vitesse de son wagon le plus lent.
+
+> The Heavy Locomotive shields it: %d%% less damage.
+fr La Locomotive lourde le protège : %d%% de dégâts en moins.
+

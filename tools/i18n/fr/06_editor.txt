@@ -1,0 +1,453 @@
+> GROUND
+fr SOL
+
+> HIGH
+fr HAUT
+
+> RAMP
+fr RAMPE
+
+> WATER
+fr EAU
+
+> FORD
+fr GUÉ
+
+> TREES
+fr ARBRES
+
+> ROCKS
+fr ROCHERS
+
+> PROPS
+fr DÉCORS
+
+> HALL
+fr BASE
+
+> REMOVE
+fr RETIRER
+
+> Low ground (paints over anything: also the eraser for terrain and decorations)
+fr Terrain bas (peint par-dessus tout : sert aussi de gomme pour le terrain et les décorations)
+
+> High ground: plateaus get cliffs all round, except where a ramp leads down
+fr Hauteur : les plateaux reçoivent des falaises tout autour, sauf là où une rampe descend
+
+> Ramp: paint across the edge of high ground; it's squared into a clean rectangle
+fr Rampe : peignez en travers du bord d'une hauteur ; elle est ajustée en un rectangle net
+
+> Water (lava in volcanic lands): impassable
+fr Eau (lave dans les terres volcaniques) : infranchissable
+
+> Ford: shallow water units can cross
+fr Gué : eau peu profonde que les unités peuvent traverser
+
+> Trees: impassable (they keep the height they're painted on)
+fr Arbres : infranchissables (ils gardent la hauteur où ils sont peints)
+
+> Rocks: impassable
+fr Rochers : infranchissables
+
+> Decorations: pick one (or a whole group) on the right, click to place
+fr Décorations : choisissez-en une (ou un groupe entier) à droite, cliquez pour placer
+
+> Start spot: where a player's Town Hall stands (2-8)
+fr Point de départ : là où se dresse l'Hôtel de ville d'un joueur (2 à 8)
+
+> Hall spot: a place to expand to
+fr Point de base : un lieu où s'étendre
+
+> Click a start spot to change its team
+fr Cliquez sur un point de départ pour changer son équipe
+
+> Remove start and hall spots
+fr Retire les points de départ et de base
+
+> TURN 180
+fr ROTATION 180
+
+> LEFT | RIGHT
+fr GAUCHE | DROITE
+
+> TOP | BOTTOM
+fr HAUT | BAS
+
+> 4-WAY
+fr 4 VOIES
+
+> TURN 90
+fr ROTATION 90
+
+> DIAGONAL
+fr DIAGONALE
+
+> PATCHES
+fr TACHES
+
+> MIDDLE
+fr CENTRE
+
+> tiny 1v1
+fr 1v1 minuscule
+
+> small 1v1
+fr 1v1 petite
+
+> wide 1v1
+fr 1v1 large
+
+> tall 1v1
+fr 1v1 haute
+
+> tall 2v2
+fr 2v2 haute
+
+> tall 3v3
+fr 3v3 haute
+
+> Nothing to undo.
+fr Rien à annuler.
+
+> Undone (%d more).
+fr Annulé (encore %d).
+
+> Nothing to redo.
+fr Rien à rétablir.
+
+> Redone.
+fr Rétabli.
+
+> The map's name
+fr Le nom de la carte
+
+> Mode (from the start spots' teams) and size in cells
+fr Mode (d'après les équipes des points de départ) et taille en cases
+
+> NEW
+fr NOUVEAU
+
+> A new map: pick its size
+fr Une nouvelle carte : choisissez sa taille
+
+> Open one of your maps
+fr Ouvrir une de vos cartes
+
+> SAVE
+fr SAUVER
+
+> Save the map (it shows up in Skirmish)
+fr Sauvegarder la carte (elle apparaît dans Escarmouche)
+
+> CHECK
+fr VÉRIFIER
+
+> Check the map for problems and outline them
+fr Vérifier les problèmes de la carte et les entourer
+
+> UNDO
+fr ANNULER
+
+> Undo (Ctrl+Z)
+fr Annuler (Ctrl+Z)
+
+> REDO
+fr RÉTABLIR
+
+> Redo (Ctrl+Y)
+fr Rétablir (Ctrl+Y)
+
+> HELP
+fr AIDE
+
+> Save and play it in Skirmish
+fr Sauvegarder et la jouer en Escarmouche
+
+> DRAG: 
+fr GLISSER : 
+
+> PAINT
+fr PEINDRE
+
+> One finger paints, or moves the map
+fr Un doigt peint, ou déplace la carte
+
+> LAVA
+fr LAVE
+
+> BRUSH
+fr PINCEAU
+
+> Brush size %d (%d cells across)
+fr Taille du pinceau %d (%d cases de large)
+
+> ROUND
+fr ROND
+
+> SQUARE
+fr CARRÉ
+
+> FILL
+fr REMPLIR
+
+> Round brush
+fr Pinceau rond
+
+> Square brush
+fr Pinceau carré
+
+> Fill: floods the area of the same terrain you click
+fr Remplir : inonde la zone du même terrain que celui où vous cliquez
+
+> MIRROR
+fr MIROIR
+
+> What you paint and place is copied for the other players
+fr Ce que vous peignez et placez est copié pour les autres joueurs
+
+> The map's biome
+fr Le biome de la carte
+
+> MIX: 
+fr MÉLANGE : 
+
+> NONE
+fr AUCUN
+
+> A second biome blended in
+fr Un second biome mêlé
+
+> BLEND: 
+fr FUSION : 
+
+> How the two biomes share the map
+fr Comment les deux biomes se partagent la carte
+
+> OLD KINGDOM
+fr VIEUX ROYAUME
+
+> CLOSE
+fr FERMER
+
+> NEW MAP
+fr NOUVELLE CARTE
+
+> Pick a size (cells across x down), or set your own below.
+fr Choisissez une taille (cases en largeur x hauteur), ou fixez la vôtre ci-dessous.
+
+> WIDTH
+fr LARGEUR
+
+>    HEIGHT
+fr    HAUTEUR
+
+> About 64-112 across suits 1v1, 112-136 2v2, 144-168 3v3, 192x160 4v4.
+fr Environ 64-112 de large conviennent au 1v1, 112-136 au 2v2, 144-168 au 3v3, 192x160 au 4v4.
+
+> CREATE %dx%d
+fr CRÉER %dx%d
+
+> YOUR MAPS
+fr VOS CARTES
+
+> No saved maps yet.
+fr Aucune carte sauvegardée.
+
+> Delete this map
+fr Supprimer cette carte
+
+> MIX WITH
+fr MÊLER À
+
+> Its water is lava
+fr Son eau est de la lave
+
+> Click the map to place the picked decoration
+fr Cliquez sur la carte pour placer la décoration choisie
+
+> ERASE
+fr EFFACER
+
+> Click a decoration to remove it (a right click does it too)
+fr Cliquez sur une décoration pour la retirer (un clic droit le fait aussi)
+
+> Group: %s (%d pieces)
+fr Groupe : %s (%d pièces)
+
+> blocks like a rock
+fr bloque comme un rocher
+
+> walked through
+fr traversable
+
+> Red frame: blocks like a rock. Plain: looks only.
+fr Cadre rouge : bloque comme un rocher. Simple : décoratif.
+
+> GROUPS
+fr GROUPES
+
+> Place the whole group (as the named maps do)
+fr Placer le groupe entier (comme les cartes nommées)
+
+> ALL GOOD
+fr TOUT VA BIEN
+
+> PROBLEM
+fr PROBLÈME
+
+> WARNING
+fr AVERTISSEMENT
+
+> and 
+fr et 
+
+> Every start can reach the others, each main has a ramp to wall, no decorations in the way, room for every economy.
+fr Chaque départ peut atteindre les autres, chaque base de départ a une rampe à murer, aucune décoration ne gêne, de la place pour chaque économie.
+
+> Give the map a name first.
+fr Donnez d'abord un nom à la carte.
+
+> Couldn't save the map.
+fr Impossible de sauvegarder la carte.
+
+> Saved "%s", but CHECK found %d problem%s (listed on the right).
+fr « %s » sauvegardée, mais VÉRIFIER a trouvé %d problème%s (listés à droite).
+
+> Saved "%s" (%s, %dx%d).
+fr « %s » sauvegardée (%s, %dx%d).
+
+> Place at least two START spots to play.
+fr Placez au moins deux points de DÉPART pour jouer.
+
+> Every start must be reachable from start 1 before you can play it.
+fr Chaque départ doit être accessible depuis le départ 1 avant de pouvoir jouer la carte.
+
+> No room there (not on water, cliffs, ramps, trees or other solid things).
+fr Pas de place ici (ni sur l'eau, les falaises, les rampes, les arbres ou d'autres obstacles).
+
+> There's a spot there already.
+fr Il y a déjà un point ici.
+
+> At most 8 start spots.
+fr Au plus 8 points de départ.
+
+> %d start spots: %s.
+fr %d points de départ : %s.
+
+> Click a start spot to change its team.
+fr Cliquez sur un point de départ pour changer son équipe.
+
+> Start %d: team %s. The map is %s.
+fr Départ %d : équipe %s. La carte est en %s.
+
+> TEAM 
+fr ÉQUIPE 
+
+> This ramp doesn't join high ground to low ground: paint it across a plateau's edge.
+fr Cette rampe ne relie pas une hauteur au terrain bas : peignez-la en travers du bord d'un plateau.
+
+> Left click paints · right drag or WASD moves · wheel zooms · 1-8 brush · Ctrl+Z undo
+fr Clic gauche peint · glisser clic droit ou WASD déplace · molette zoome · 1-8 pinceau · Ctrl+Z annule
+
+> Drag to paint · two fingers move and zoom
+fr Glissez pour peindre · deux doigts déplacent et zooment
+
+> Click a decoration to remove it
+fr Cliquez sur une décoration pour la retirer
+
+> Click to place · right click removes
+fr Clic pour placer · clic droit retire
+
+> Tap a decoration to remove it
+fr Touchez une décoration pour la retirer
+
+> Tap to place
+fr Touchez pour placer
+
+> Start %d
+fr Départ %d
+
+> Hall spot %d
+fr Point de base %d
+
+> TEAM %s
+fr ÉQUIPE %s
+
+> Place at least two start spots (there are %d).
+fr Placez au moins deux points de départ (il y en a %d).
+
+> At most eight start spots (there are %d).
+fr Au plus huit points de départ (il y en a %d).
+
+> %s stands on blocked ground (trees, rocks, water, a ramp or a cliff).
+fr %s est sur un terrain bloqué (arbres, rochers, eau, rampe ou falaise).
+
+> %s sits across the edge of high ground.
+fr %s chevauche le bord d'une hauteur.
+
+> %s and %s overlap.
+fr %s et %s se chevauchent.
+
+> %s can't be reached on foot from start 1.
+fr %s n'est pas accessible à pied depuis le départ 1.
+
+> Start %d isn't on high ground closed by cliffs, so it has no ramp to wall.
+fr Le départ %d n'est pas sur une hauteur fermée par des falaises, il n'a donc pas de rampe à murer.
+
+> Start %d's high ground has no ramp down.
+fr La hauteur du départ %d n'a pas de rampe pour descendre.
+
+> Start %d's ramp is %d cells wide at the top: too wide to wall (at most %d).
+fr La rampe du départ %d fait %d cases de large en haut : trop large pour être murée (au plus %d).
+
+> Start %d's main has %d ramps (one or two are easier to hold).
+fr La base du départ %d a %d rampes (une ou deux sont plus faciles à tenir).
+
+> A ramp must join high ground to low ground (%d ramp cells don't).
+fr Une rampe doit relier une hauteur au terrain bas (%d cases de rampe ne le font pas).
+
+> The %s stands on or beside a ramp.
+fr L'élément %s est sur une rampe ou à côté.
+
+> The %s stands on %s's land.
+fr L'élément %s est sur le terrain de %s.
+
+> Start %d has little open ground for its farms and mills (%d cells, about %d needed).
+fr Le départ %d a peu de terrain libre pour ses fermes et moulins (%d cases, il en faut environ %d).
+
+> Start %d has no hall spot nearby for an expansion.
+fr Le départ %d n'a pas de point de base proche pour une expansion.
+
+> %d cells don't match their mirror copies.
+fr %d cases ne correspondent pas à leurs copies miroir.
+
+> Some hall spots have no mirror twin (the outlined places).
+fr Certains points de base n'ont pas de jumeau miroir (les lieux entourés).
+
+> START SPOT
+fr DÉPART
+
+> LOAD MAP
+fr OUVRIR
+
+> PLAY MAP
+fr JOUER
+
+> BIOME LAND
+fr TERRE
+
+> MIX
+fr MÉLANGE
+
+> BLEND
+fr FUSION
+
+> EXAMPLES
+fr EXEMPLES
+
+> Example: %s
+fr Exemple : %s
+
+> Opens a copy of this example
+fr Ouvre une copie de cet exemple
+

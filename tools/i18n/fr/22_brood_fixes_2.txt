@@ -1,0 +1,267 @@
+> Carries food from Rootmaws (and food piles) to the Brood Mother: the farther the trip, the more it pays. BUILD (B): it turns into a Rootmaw, a Mound Turtle or a father where you pick (the grub is used up). HARVEST: it wraps bodies and carries them to her as spoils.
+fr Porte la nourriture des Gueules-racines (et des tas de nourriture) à la Mère de la Couvée : plus le trajet est long, plus il rapporte. CONSTRUIRE (B) : elle se change en Gueule-racine, en Tortue-tertre ou en géniteur là où vous choisissez (la larve est consommée). RÉCOLTER : elle enveloppe les corps et les lui porte comme dépouilles.
+
+> Carries food from Rootmaws and food piles to the Brood Mother (longer trips pay more). BUILD turns it into a Rootmaw, a Mound Turtle or a father.
+fr Porte la nourriture des Gueules-racines et des tas de nourriture à la Mère de la Couvée (les longs trajets rapportent plus). CONSTRUIRE la change en Gueule-racine, en Tortue-tertre ou en géniteur.
+
+> The creatures a grub turns into: the Rootmaw, the Mound Turtle and the fathers. Pick one, then where it roots: a grub walks there, pays and morphs in its cocoon.
+fr Les créatures en lesquelles une larve se change : la Gueule-racine, la Tortue-tertre et les géniteurs. Choisissez-en une, puis l'endroit où elle s'enracine : une larve s'y rend, paie et se transforme dans son cocon.
+
+> Build
+fr Construire
+
+> Harvest
+fr Récolter
+
+> The grubs wrap every body nearby (friend or foe) in a cocoon and carry it to the Brood Mother as spoils. Bodies rot after 2 minutes.
+fr Les larves enveloppent chaque corps proche (ami ou ennemi) dans un cocon et le portent à la Mère de la Couvée comme dépouilles. Les corps pourrissent au bout de 2 minutes.
+
+> Sacrifice
+fr Sacrifier
+
+> The selected creatures (not grubs) walk to the Brood Mother and she devours them: spoils for each, and one egg at once if her clutch has room.
+fr Les créatures choisies (pas les larves) vont jusqu'à la Mère de la Couvée qui les dévore : des dépouilles pour chacune, et un œuf aussitôt si sa ponte a de la place.
+
+> %d offered up: they go to the Brood Mother to be devoured (+%d spoils).
+fr %d offertes : elles vont à la Mère de la Couvée pour être dévorées (+%d dépouilles).
+
+> No Brood Mother to offer them to.
+fr Aucune Mère de la Couvée à qui les offrir.
+
+> Carrying food worth %d to the Brood Mother.
+fr Porte %d de nourriture à la Mère de la Couvée.
+
+> Taking food at the Rootmaw's flank: takes half damage.
+fr Prend de la nourriture au flanc de la Gueule-racine : subit moitié moins de dégâts.
+
+> Workers %d · Army %d · In production %d.\nEvery unit takes supply. The Brood Mother gives %d and each ROOTED Mound Turtle %d more, up to %d.
+fr Travailleurs %d · Armée %d · En production %d.\nChaque unité prend du ravitaillement. La Mère de la Couvée en donne %d et chaque Tortue-tertre ENRACINÉE %d de plus, jusqu'à %d.
+
+> Pays for everything. Grubs carry food from the Rootmaws (and food piles) to the Brood Mother: longer trips pay more.
+fr Paie tout. Les larves portent la nourriture des Gueules-racines (et des tas de nourriture) à la Mère de la Couvée : les longs trajets rapportent plus.
+
+> Grubs on HARVEST carry bodies to the Brood Mother, and she devours the creatures offered up (SACRIFICE). Pays for the big creatures and her growing.
+fr Les larves en RÉCOLTE portent les corps à la Mère de la Couvée, et elle dévore les créatures offertes (SACRIFIER). Paie les grandes créatures et sa croissance.
+
+> Your Brood Mother is under attack!
+fr Votre Mère de la Couvée est attaquée !
+
+> Your rooted creatures are under attack!
+fr Vos créatures enracinées sont attaquées !
+
+> STOP GROWING
+fr ARRÊTER LA CROISSANCE
+
+> Stop growing
+fr Arrêter la croissance
+
+> Stop her growing: all of its price is paid back.
+fr Arrête sa croissance : tout le prix est remboursé.
+
+> Growing stopped: paid back.
+fr Croissance arrêtée : remboursée.
+
+> GROWING · STAGE %d
+fr CROISSANCE · STADE %d
+
+> MORPHING
+fr MUE
+
+> MORPHING %ds
+fr MUE %ds
+
+> ROOTING
+fr ENRACINEMENT
+
+> UPROOTING
+fr DÉRACINEMENT
+
+> FERTILISING
+fr FÉCONDATION
+
+> HATCHING
+fr ÉCLOSION
+
+> WAITING FOR THE FATHER
+fr ATTEND LE PÈRE
+
+> WAITING FOR THE FATHER %ds
+fr ATTEND LE PÈRE %ds
+
+> FERTILISED %ds
+fr FÉCONDÉ %ds
+
+> Egg: %s
+fr Œuf : %s
+
+> It hatches in %d s%s.
+fr Il éclot dans %d s%s.
+
+> It hatches in %d s (fertilised by the father).
+fr Il éclot dans %d s (fécondé par le père).
+
+> It hatches in %d s.
+fr Il éclot dans %d s.
+
+> Right-click (or RALLY) sets where the hatchling goes.
+fr Le clic droit (ou RALLIEMENT) fixe où va le nouveau-né.
+
+> Not fertilised yet: the %s must breathe on it (rooted within %d tiles of the Mother). In %d s it hatches as a grub (the difference paid back).
+fr Pas encore fécondé : le %s doit souffler dessus (enraciné à %d cases au plus de la Mère). Dans %d s, il éclot en larve (la différence remboursée).
+
+> A grub is turning into a %s: it comes out rooted in %d s.
+fr Une larve devient un %s : il sort enraciné dans %d s.
+
+> Turn a grub into a %s
+fr Changer une larve en %s
+
+> Pick where it roots: a grub walks there, pays and morphs in its cocoon (%d s), then it is rooted.
+fr Choisissez où il s'enracine : une larve y va, paie et mue dans son cocon (%d s), puis il est enraciné.
+
+> Pick where it roots: a grub walks there and turns into it.
+fr Choisissez où il s'enracine : une larve y va et se change en lui.
+
+> Pick where it roots.
+fr Choisissez où il s'enracine.
+
+> No grub selected.
+fr Aucune larve choisie.
+
+> None of them can root now.
+fr Aucun ne peut s'enraciner maintenant.
+
+> Pull up the roots and walk: a unit again (its footprint freed). A Rootmaw spills its food as a pile on the ground (grubs still collect it; it rots slowly) and walks off thin and quick.
+fr Arrache ses racines et marche : de nouveau une unité (son emprise libérée). Une Gueule-racine répand sa nourriture en tas sur le sol (les larves la ramassent encore ; elle pourrit lentement) et s'en va maigre et rapide.
+
+> Uproot the Rootmaw full: it walks at half speed carrying its food and keeps it when it roots again. Killed while hauling, all of it bursts out as a pile.
+fr Déraciner la Gueule-racine pleine : elle marche à mi-vitesse avec sa nourriture et la garde en s'enracinant de nouveau. Tuée en route, tout éclate en un tas.
+
+> Rally point
+fr Point de ralliement
+
+> Tap where the hatchlings go.
+fr Touchez l'endroit où vont les nouveau-nés.
+
+> Her laying
+fr Sa ponte
+
+> Grow (stage %d)
+fr Grandir (stade %d)
+
+> Unlocks the second father, when one exists: nothing yet.
+fr Débloque le deuxième père, quand il existera : rien encore.
+
+> Unlocks the third father, when one exists: nothing yet.
+fr Débloque le troisième père, quand il existera : rien encore.
+
+> She grows bigger: up to %d eggs, laying %d%% faster (stage x%.1f), but a bigger, slower target with a wider swamp. Rooted only; %d s, and she lays at half speed meanwhile (uprooting stops it and pays it back). %s
+fr Elle grossit : jusqu'à %d œufs, pond %d%% plus vite (stade x%.1f), mais devient une cible plus grosse et plus lente, au marais plus large. Enracinée seulement ; %d s, et elle pond à mi-vitesse pendant ce temps (déraciner l'arrête et rembourse). %s
+
+> %s. Three things make the Brood Mother lay faster, and they add up: her growth STAGE; every FATHER near her (as in some real lizards, the males' presence speeds the female's eggs: +%d%% each); every Mound Turtle rooted on NEW GROUND, %d tiles or more from her and from the other counted ones (their chimneys pump scent into the swamp water: she tastes new territory and lays more: +%d%% each, up to %d). Turtles at home give supply and swamp only.
+fr %s. Trois choses font pondre la Mère de la Couvée plus vite, et elles s'additionnent : son STADE de croissance ; chaque PÈRE près d'elle (comme chez certains vrais lézards, la présence des mâles accélère les œufs de la femelle : +%d%% chacun) ; chaque Tortue-tertre enracinée sur un NOUVEAU TERRAIN, à %d cases ou plus d'elle et des autres comptées (leurs cheminées pompent une odeur dans l'eau du marais : elle goûte un territoire nouveau et pond davantage : +%d%% chacune, jusqu'à %d). Les tortues à la maison ne donnent que ravitaillement et marais.
+
+> stage %d
+fr stade %d
+
+> %s near
+fr %s proche
+
+> %d fathers
+fr %d pères
+
+> 1 expansion
+fr 1 expansion
+
+> %d expansions
+fr %d expansions
+
+> Laying +%d%%: %s
+fr Ponte +%d%% : %s
+
+> Laying: no lever yet
+fr Ponte : aucun levier encore
+
+> A grub turns into it now: pick it on a grub's card.
+fr Une larve s'y change désormais : choisissez-le sur la carte d'une larve.
+
+> %d eggs
+fr %d œufs
+
+> too far from the Mother
+fr trop loin de la Mère
+
+> dry
+fr à sec
+
+> FATHER RANGE
+fr PORTÉE DU PÈRE
+
+> IN RANGE
+fr À PORTÉE
+
+> OUT OF RANGE
+fr HORS DE PORTÉE
+
+> ROOT HERE
+fr ENRACINER ICI
+
+> Off the map.
+fr Hors de la carte.
+
+> A cliff is in the way.
+fr Une falaise gêne.
+
+> Blocked: trees, rocks or water.
+fr Bloqué : arbres, rochers ou eau.
+
+> Blocked: a building or a rooted creature is in the way.
+fr Bloqué : un bâtiment ou une créature enracinée gêne.
+
+> Not on a ramp (only a Mound Turtle roots across one).
+fr Pas sur une rampe (seule une Tortue-tertre s'enracine en travers).
+
+> Uneven ground: it needs level ground.
+fr Sol inégal : il faut un sol plat.
+
+> Blocked: another creature roots there.
+fr Bloqué : une autre créature s'y enracine.
+
+> No swamp here: a Rootmaw roots only on your swamp (root a Mound Turtle to spread it).
+fr Pas de marais ici : une Gueule-racine ne s'enracine que sur votre marais (enracinez une Tortue-tertre pour l'étendre).
+
+> Too close to another Rootmaw's planned ground.
+fr Trop près du terrain prévu d'une autre Gueule-racine.
+
+> Out of range: he must nest within %d tiles of the Brood Mother.
+fr Hors de portée : il doit nicher à %d cases au plus de la Mère de la Couvée.
+
+> The %s can't root there: %s
+fr Le %s ne peut pas s'enraciner là : %s
+
+> The %s can't get to that spot.
+fr Le %s ne peut pas atteindre cet endroit.
+
+> A grub can't turn into that.
+fr Une larve ne peut pas se changer en cela.
+
+> The grub can't turn into a %s: %s
+fr La larve ne peut pas se changer en %s : %s
+
+> The grub can't get to that spot.
+fr La larve ne peut pas atteindre cet endroit.
+
+> A %s has grown from its cocoon, rooted.
+fr Un %s est sorti de son cocon, enraciné.
+
+> OPTIMAL EXPANSION SPOT
+fr SITE D'EXPANSION OPTIMAL
+
+> EXPANSION SPOT
+fr SITE D'EXPANSION
+
+> A Rootmaw's ground is spent: UPROOT it and root it on fresh ground, outside the old circles.
+fr Le terrain d'une Gueule-racine est épuisé : DÉRACINEZ-la et enracinez-la sur un terrain neuf, hors des anciens cercles.
+
+> A Rootmaw's ground is running low (%d%% left): plan fresh ground for it.
+fr Le terrain d'une Gueule-racine s'épuise (%d%% restants) : prévoyez-lui un terrain neuf.
+

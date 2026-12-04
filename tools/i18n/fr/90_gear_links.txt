@@ -1,0 +1,33 @@
+> LINKS BY SHAFT
+fr LIÉ PAR ARBRE
+
+> SHAFT LINKS
+fr ARBRE LIÉ
+
+> SHAFT WAITS
+fr ARBRE EN ATTENTE
+
+> LINK BROKEN
+fr LIAISON ROMPUE
+
+> LINKED +%d%%
+fr LIÉ +%d%%
+
+> JOINS %d TOWERS +%d%%
+fr RELIE %d BEFFROIS +%d%%
+
+> +%d%% · %d TOWERS LINKED
+fr +%d%% · %d BEFFROIS LIÉS
+
+> 1 TOWER: LINK ANOTHER FOR +%d%%
+fr 1 BEFFROI : LIEZ-EN UN AUTRE POUR +%d%%
+
+> LINKED +%d%%: %d Clocktowers in its gear network
+fr LIÉ +%d%% : %d Beffrois dans son réseau d'engrenages
+
+> LINKED CLOCKTOWERS: %d Clocktowers in one gear network: everything in it works %d%% faster (at most %d%%).
+fr BEFFROIS LIÉS : %d Beffrois dans un seul réseau d'engrenages : tout ce qu'il contient travaille %d%% plus vite (au plus %d%%).
+
+> LINKED CLOCKTOWERS: link this gear network to another Clocktower's (a chain of rings, or a shaft down a cliff) and everything in it works %d%% faster.
+fr BEFFROIS LIÉS : liez ce réseau d'engrenages à celui d'un autre Beffroi (une chaîne d'anneaux, ou un arbre le long d'une falaise) et tout ce qu'il contient travaille %d%% plus vite.
+

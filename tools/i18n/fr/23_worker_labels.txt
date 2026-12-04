@@ -1,0 +1,114 @@
+> HAULERS
+fr CONVOYEURS
+
+> FARMERS
+fr FERMIERS
+
+> POWDER MAKERS
+fr POUDRIERS
+
+> Farmers
+fr Fermiers
+
+> Powder makers
+fr Poudriers
+
+> Drive
+fr Entraînement
+
+> Efficiency
+fr Rendement
+
+> Haulers: %d assigned, %d needed
+fr Convoyeurs : %d affectés, %d nécessaires
+
+> %d of %d at work
+fr %d sur %d au travail
+
+> soil left %d%%
+fr terre restante %d%%
+
+> saltpetre left %d%%
+fr salpêtre restant %d%%
+
+> ground left %d%%
+fr terrain restant %d%%
+
+> %d tiles from the capital
+fr à %d cases de la capitale
+
+> %d tiles from the Mother
+fr à %d cases de la Mère
+
+> %d food left
+fr %d de nourriture restante
+
+> %d food in it, %d in its ground
+fr %d de nourriture dedans, %d dans son terrain
+
+> %d of %d free  ·  this base can use %d (up to %d)
+fr %d sur %d libres  ·  cette base peut en employer %d (jusqu'à %d)
+
+> Nothing to haul yet: build a Horse Breeder, or put a Powder Wagon on SUPPLY.
+fr Rien à convoyer pour l'instant : construisez un Haras, ou mettez un Chariot à poudre sur RAVITAILLER.
+
+> More haulers than needed: the spare Labourers could be farming.
+fr Plus de convoyeurs que nécessaire : les Ouvriers en trop pourraient cultiver.
+
+> Labourers working the Farm. With all %d it ripens a %d-gold harvest every %d s; with nobody it grows at %d%% of that speed, and each farmer adds the same share: about %d gold a minute each. Harvests draw on the Town Hall's soil: once it is spent the Farm pays nothing.
+fr Ouvriers qui travaillent la Ferme. Avec les %d, elle mûrit une récolte de %d or toutes les %d s ; sans personne, elle pousse à %d%% de cette vitesse, et chaque fermier ajoute la même part : environ %d or par minute chacun. Les récoltes puisent dans la terre de l'Hôtel de ville : une fois épuisée, la Ferme ne rapporte rien.
+
+> Labourers grinding the Town Hall's saltpetre into black powder, about %d powder a minute each (%d with all %d). Powder buys Musketeers and Powder Wagons and refills your soldiers' shots. Once the saltpetre is spent the Mill grinds nothing.
+fr Ouvriers qui broient le salpêtre de l'Hôtel de ville en poudre noire, environ %d de poudre par minute chacun (%d avec les %d). La poudre paie les Mousquetaires et les Chariots à poudre et recharge les coups de vos soldats. Une fois le salpêtre épuisé, le Moulin ne broie plus rien.
+
+> Grubs carry food from this pit's ground to the Burrow. A trip from here pays about %d food, about %d a minute for each grub: the farther the pit, the more a trip pays (best about %d to %d tiles out). It takes %d grubs, one more for every %d tiles beyond %d, up to %d.
+fr Les larves portent la nourriture du terrain de cette fosse au Terrier. Un trajet d'ici rapporte environ %d de nourriture, environ %d par minute et par larve : plus la fosse est loin, plus un trajet rapporte (au mieux entre %d et %d cases). Elle prend %d larves, une de plus toutes les %d cases au-delà de %d, jusqu'à %d.
+
+> Food spilled on the ground by an uprooted Rootmaw (or a hauling one killed). Up to %d grubs carry it to the Brood Mother; a trip from here pays about %d food. It rots slowly.
+fr Nourriture répandue au sol par une Gueule-racine déracinée (ou tuée en route). Jusqu'à %d larves la portent à la Mère de la Couvée ; un trajet d'ici rapporte environ %d de nourriture. Elle pourrit lentement.
+
+> Grubs carry the food this Rootmaw draws from its ground to the Brood Mother. A trip from here pays about %d food, about %d a minute for each grub: the farther from her, the more a trip pays. It takes %d grubs, one more for every %d tiles beyond %d from her, up to %d.
+fr Les larves portent à la Mère de la Couvée la nourriture que cette Gueule-racine tire de son terrain. Un trajet d'ici rapporte environ %d de nourriture, environ %d par minute et par larve : plus c'est loin d'elle, plus un trajet rapporte. Elle prend %d larves, une de plus toutes les %d cases au-delà de %d d'elle, jusqu'à %d.
+
+> The % is how hard it works now: its Winders' share x its DRIVE (100% when its ring meshes with the Clocktower's or a Mainspring's, 90, 80, 70% for each ring farther out; 0 unlinked)
+fr Le % indique son effort actuel : la part de ses Remonteurs x son ENTRAÎNEMENT (100% quand son anneau engrène avec celui du Beffroi ou d'un Grand Ressort, 90, 80, 70% pour chaque anneau plus loin ; 0 non lié)
+
+> x the brass (a quarter once it is spent).
+fr x le laiton (un quart une fois épuisé).
+
+> Winders winding the Cog Press: it presses cogs from the Clocktower's brass, %.1f a second with all %d; alone it makes %d%% of that and each Winder adds the same share, about %.2f a second.
+fr Remonteurs qui remontent la Presse à rouages : elle presse des rouages avec le laiton du Beffroi, %.1f par seconde avec les %d ; seule elle en fait %d%%, et chaque Remonteur ajoute la même part, environ %.2f par seconde.
+
+> Winders cranking the Mainspring: it winds Tension, %.1f a second with all %d; alone it makes %d%% of that and each Winder adds the same share, about %.2f a second. Winding stops when you hold what your Mainsprings store.
+fr Remonteurs qui tournent la manivelle du Grand Ressort : il accumule de la Tension, %.1f par seconde avec les %d ; seul il en fait %d%%, et chaque Remonteur ajoute la même part, environ %.2f par seconde. Le remontage s'arrête quand vous avez ce que vos Grands Ressorts peuvent stocker.
+
+> How fast it works now: 100% when its gear ring meshes with the Clocktower's or a Mainspring's, 90%, 80%, 70% for each ring farther out, 0 when it is not linked to the gear field.
+fr Sa vitesse actuelle : 100% quand son anneau d'engrenage engrène avec celui du Beffroi ou d'un Grand Ressort, 90%, 80%, 70% pour chaque anneau plus loin, 0 quand il n'est pas lié au réseau d'engrenages.
+
+> How hard it works now: the share of its crew at work x what is left of the reserve it draws on.
+fr Son effort actuel : la part de son équipe au travail x ce qui reste de la réserve où il puise.
+
+> Winders carry the batteries it fills to an Ore Crusher, where the charge becomes ore: the farther a battery travels, the more it holds.
+fr Les Remonteurs portent les batteries qu'il remplit à un Broyeur de minerai, où la charge devient du minerai : plus une batterie voyage loin, plus elle contient.
+
+> %d for the Horse Breeder(s)
+fr %d pour le(s) Haras
+
+> %d for powder: %d wagon(s) about %d tiles from a Powder Mill, using about 1 keg every %s s
+fr %d pour la poudre : %d chariot(s) à environ %d cases d'un Moulin à poudre, environ 1 baril toutes les %s s
+
+> Needed %d: %s.
+fr Nécessaires %d : %s.
+
+> The base could use more than %d: build another Town Hall nearer the fighting.
+fr La base pourrait en employer plus de %d : construisez un autre Hôtel de ville plus près des combats.
+
+> Haulers are Labourers you right-click onto the Town Hall. They lead new horses from the Horse Breeder to the Barracks or Foundry, bring spare horses to guns and wagons short of a team, and carry powder kegs from a Powder Mill to Powder Wagons on SUPPLY. The base can use 1 for each Horse Breeder, and for each wagon on SUPPLY that is being drawn from as many as keep its kegs coming: the kegs it uses a second x the walk from the Mill and back (at least 1). A hauler who finds the wagon full waits by it, following it with his keg, and hands it over when there is room. Up to %d in all.
+fr Les convoyeurs sont des Ouvriers envoyés sur l'Hôtel de ville d'un clic droit. Ils mènent les nouveaux chevaux du Haras à la Caserne ou à la Fonderie, amènent des chevaux de rechange aux canons et chariots à l'attelage incomplet, et portent des barils de poudre d'un Moulin à poudre aux Chariots à poudre sur RAVITAILLER. La base peut en employer 1 par Haras et, pour chaque chariot sur RAVITAILLER où l'on puise, autant qu'il en faut pour que ses barils continuent d'arriver : les barils qu'il use par seconde x l'aller-retour depuis le Moulin (au moins 1). Un convoyeur qui trouve le chariot plein attend à côté, le suit avec son baril et le donne quand il y a de la place. Jusqu'à %d en tout.
+
+> Hauler: waiting by the wagon for room (keg in hand; it blows up if he's killed!)
+fr Convoyeur : attend une place près du chariot (baril en main ; il explose si on le tue !)
+
+> Hauler: picking up a dropped powder keg.
+fr Convoyeur : ramasse un baril de poudre tombé.
+

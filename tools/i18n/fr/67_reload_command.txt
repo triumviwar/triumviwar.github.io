@@ -1,0 +1,45 @@
+> RELOAD
+fr RECHARGER
+
+> Reload
+fr Recharger
+
+> Each one below a full load walks to the nearest powder that can fill it now (a Powder Wagon, a keg, or a Mill, Barracks or Town Hall while the bank has powder), stays until full, then walks back to where it was. Shift: after its other orders.
+fr Chacun sans charge complète va à la poudre la plus proche qui peut le remplir maintenant (un Chariot à poudre, un baril, ou un Moulin, une Caserne ou un Hôtel de ville tant que la réserve a de la poudre), reste jusqu'à être plein, puis revient là où il était. Shift : après ses autres ordres.
+
+> No powder to reload from now.
+fr Pas de poudre pour recharger pour l'instant.
+
+> Nearest powder: %s.
+fr Poudre la plus proche : %s.
+
+> the Powder Mill
+fr le Moulin à poudre
+
+> the Barracks
+fr la Caserne
+
+> the Town Hall
+fr l'Hôtel de ville
+
+> the Powder Wagon
+fr le Chariot à poudre
+
+> a powder keg
+fr un baril de poudre
+
+> Off to reload: they come back once full.
+fr Partis recharger : ils reviennent une fois pleins.
+
+> No Powder Wagon, keg, or Mill, Barracks or Town Hall with powder to reload from.
+fr Aucun Chariot à poudre, baril, ni Moulin, Caserne ou Hôtel de ville avec de la poudre pour recharger.
+
+> They are all full.
+fr Ils sont tous pleins.
+
+> Couldn't reach the powder: stopped.
+fr Impossible d'atteindre la poudre : arrêt.
+
+> No more powder to reload from: the bank and the wagons are empty.
+fr Plus de poudre pour recharger : la réserve et les chariots sont vides.
+

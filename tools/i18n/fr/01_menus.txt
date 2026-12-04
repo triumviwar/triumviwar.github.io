@@ -1,0 +1,555 @@
+> Where are you playing?
+fr Sur quoi jouez-vous ?
+
+> COMPUTER
+fr ORDINATEUR
+
+> MOBILE
+fr MOBILE
+
+> Mouse and keyboard.\nClick, drag to select, right-click\nto command, letter hotkeys.
+fr Souris et clavier.\nCliquez, glissez pour sélectionner, clic droit\npour donner un ordre, raccourcis par lettre.
+
+> Touch.\nTap, drag, pinch to zoom.\nPlayed with the phone sideways.
+fr Tactile.\nTouchez, glissez, pincez pour zoomer.\nSe joue avec le téléphone à l'horizontale.
+
+> You can change this later in Settings.
+fr Vous pourrez changer cela plus tard dans les Options.
+
+> THE GAME CLOSED UNEXPECTEDLY
+fr LE JEU S'EST FERMÉ DE FAÇON INATTENDUE
+
+> Last time the game didn't close normally (a crash, or the phone shut it). COPY the report and paste it to the developer.
+fr La dernière fois, le jeu ne s'est pas fermé normalement (un plantage, ou le téléphone l'a fermé). COPIEZ le rapport et collez-le pour le développeur.
+
+> Your match was autosaved: CONTINUE is on the menu.
+fr Votre partie a été sauvegardée automatiquement : CONTINUER est dans le menu.
+
+> COPY REPORT
+fr COPIER LE RAPPORT
+
+> COPIED!
+fr COPIÉ !
+
+> COPY
+fr COPIER
+
+> MENU
+fr MENU
+
+> CONTINUE  (%s, %d:%02d)
+fr CONTINUER  (%s, %d:%02d)
+
+> Crown
+fr Couronne
+
+> Brood
+fr Couvée
+
+> Clockwork
+fr Horlogerie
+
+> Random
+fr Aléatoire
+
+> Fits map
+fr Selon la carte
+
+>  vs 
+fr  contre 
+
+> EDITOR
+fr ÉDITEUR
+
+> HOW TO PLAY
+fr COMMENT JOUER
+
+> SKIRMISH
+fr ESCARMOUCHE
+
+> SETTINGS
+fr OPTIONS
+
+> MATCH LOGS
+fr JOURNAUX DE PARTIE
+
+> playing on computer
+fr jeu sur ordinateur
+
+> playing on mobile
+fr jeu sur mobile
+
+> COPY puts a match's log on the clipboard, ready to paste.
+fr COPIER place le journal d'une partie dans le presse-papiers, prêt à coller.
+
+> No logs yet: play a match.
+fr Aucun journal pour l'instant : jouez une partie.
+
+> Unfinished or closed match
+fr Partie inachevée ou fermée
+
+> BACK
+fr RETOUR
+
+> SANDBOX
+fr BAC À SABLE
+
+> Set up any match, then spawn any unit or building for any player, hand out resources, lift the fog, take control of any side, switch AIs off and speed up time.
+fr Préparez n'importe quelle partie, puis faites apparaître n'importe quelle unité ou bâtiment pour n'importe quel joueur, distribuez des ressources, levez le brouillard, prenez le contrôle de n'importe quel camp, coupez les ordinateurs et accélérez le temps.
+
+> MAP EDITOR
+fr ÉDITEUR DE CARTES
+
+> Maps of any size, 1v1 to 4v4: paint high ground, ramps, water or lava, fords, trees and rocks in any biome, place decorations and start and hall spots with their teams, mirror it all for fairness, CHECK it, then save and play it in Skirmish.
+fr Des cartes de toute taille, du 1v1 au 4v4 : peignez hauteurs, rampes, eau ou lave, gués, arbres et rochers dans n'importe quel biome, placez décors, points de départ et emplacements de base avec leurs équipes, mettez tout en miroir pour l'équité, VÉRIFIEZ, puis sauvegardez et jouez en Escarmouche.
+
+> LANGUAGE
+fr LANGUE
+
+> MUSIC
+fr MUSIQUE
+
+> MUSIC LEVEL
+fr VOLUME DE LA MUSIQUE
+
+> SOUND
+fr SON
+
+> SOUND LEVEL
+fr VOLUME DU SON
+
+> AMBIENCE
+fr AMBIANCE
+
+> AMBIENCE LEVEL
+fr VOLUME DE L'AMBIANCE
+
+> MINIMAP SOLIDITY
+fr OPACITÉ DE LA MINICARTE
+
+> MUSIC PLAYER
+fr LECTEUR DE MUSIQUE
+
+> PATCH NOTES
+fr NOTES DE VERSION
+
+> ANIMATION VIEWER
+fr VISIONNEUSE D'ANIMATIONS
+
+> INTERFACE LAYOUT & HOTKEYS
+fr DISPOSITION ET RACCOURCIS
+
+> PLAYING ON: %s
+fr JEU SUR : %s
+
+> IN-GAME INTERFACE SIZE
+fr TAILLE DE L'INTERFACE EN JEU
+
+> AUTO (%d%%)
+fr AUTO (%d%%)
+
+> FULL SCREEN
+fr PLEIN ÉCRAN
+
+> ON
+fr OUI
+
+> OFF
+fr NON
+
+> COMMAND KEYS
+fr TOUCHES D'ORDRE
+
+> GRID (QWER/ASDF/ZXCV)
+fr GRILLE (QWER/ASDF/ZXCV)
+
+> BY NAME
+fr PAR NOM
+
+> TOOLTIPS
+fr INFOBULLES
+
+> BUILD GRID
+fr GRILLE DE CONSTRUCTION
+
+> ONE-FINGER DRAG
+fr GLISSER À UN DOIGT
+
+> BOX-SELECTS
+fr SÉLECTIONNE EN CADRE
+
+> MOVES THE VIEW
+fr DÉPLACE LA VUE
+
+> VERSION %s%s
+fr VERSION %s%s
+
+>   (THIS VERSION)
+fr   (CETTE VERSION)
+
+> IN A MATCH PLAY
+fr EN PARTIE, JOUER
+
+> YOUR FACTION + A LITTLE OF THE ENEMY
+fr VOTRE FACTION + UN PEU DE L'ENNEMI
+
+> YOUR FACTION ONLY
+fr VOTRE FACTION SEULEMENT
+
+> EVERYTHING, SHUFFLED
+fr TOUT, AU HASARD
+
+> ONLY THE TICKED PIECES
+fr SEULEMENT LES MORCEAUX COCHÉS
+
+> Now playing: 
+fr En cours : 
+
+> Tap a piece to listen.
+fr Touchez un morceau pour l'écouter.
+
+> THE CROWN
+fr LA COURONNE
+
+> THE BROOD
+fr LA COUVÉE
+
+> THE CLOCKWORK
+fr L'HORLOGERIE
+
+> OVERTURES
+fr OUVERTURES
+
+> PLAY
+fr LIRE
+
+> PAUSE
+fr PAUSE
+
+> Battle
+fr Bataille
+
+> Main menu
+fr Menu principal
+
+> Calm
+fr Calme
+
+> BASICS
+fr BASES
+
+> CROWN
+fr COURONNE
+
+> BROOD
+fr COUVÉE
+
+> CLOCKWORK
+fr HORLOGERIE
+
+> CONTROLS
+fr COMMANDES
+
+> PLAYER
+fr JOUEUR
+
+> FACTION
+fr FACTION
+
+> COLOUR
+fr COULEUR
+
+> PLAN
+fr PLAN
+
+> TEAM
+fr ÉQUIPE
+
+> TEAM %d
+fr ÉQUIPE %d
+
+> +  ADD PLAYER
+fr +  AJOUTER UN JOUEUR
+
+> Same TEAM number = allies.  BRUTAL AI cheats (+50% income) and never lets up.
+fr Même numéro d'ÉQUIPE = alliés.  L'ordinateur BRUTAL triche (+50% de revenu) et ne lâche jamais.
+
+> No YOU in the match: the computer plays every side and you watch.
+fr Pas de VOUS dans la partie : l'ordinateur joue tous les camps et vous regardez.
+
+> MAP
+fr CARTE
+
+> - YOUR OWN MAPS -
+fr - VOS CARTES -
+
+> START
+fr COMMENCER
+
+> WATCH
+fr REGARDER
+
+> YOU
+fr VOUS
+
+> EASY AI
+fr ORDI FACILE
+
+> NORMAL AI
+fr ORDI NORMAL
+
+> HARD AI
+fr ORDI DIFFICILE
+
+> BRUTAL AI
+fr ORDI BRUTAL
+
+> RANDOM
+fr ALÉATOIRE
+
+> RANDOM PLAN
+fr PLAN ALÉATOIRE
+
+> How this computer player plays. Air rush and Extreme rush are Brood only (others play Balanced).
+fr Comment joue cet ordinateur. Rush aérien et Rush extrême sont réservés à la Couvée (les autres jouent Équilibré).
+
+> Balanced
+fr Équilibré
+
+> Rush
+fr Rush
+
+> Economy
+fr Économie
+
+> Timing attack
+fr Attaque minutée
+
+> Air rush
+fr Rush aérien
+
+> Extreme rush
+fr Rush extrême
+
+> Blue
+fr Bleu
+
+> Red
+fr Rouge
+
+> Green
+fr Vert
+
+> Yellow
+fr Jaune
+
+> Purple
+fr Violet
+
+> Orange
+fr Orange
+
+> Teal
+fr Turquoise
+
+> Pink
+fr Rose
+
+> One of %d maps that hold %d players, picked when the match starts.
+fr Une des %d cartes pour %d joueurs, tirée au début de la partie.
+
+> The only map that holds %d players: %s.
+fr La seule carte pour %d joueurs : %s.
+
+> Your map: %s, %dx%d, %d start spots.  %s.  %s
+fr Votre carte : %s, %dx%d, %d points de départ.  %s.  %s
+
+> Passed the editor's CHECK.
+fr A passé la VÉRIFICATION de l'éditeur.
+
+> Not checked, or CHECK found problems.
+fr Non vérifiée, ou la VÉRIFICATION a trouvé des problèmes.
+
+> %s, %dx%d, up to %d players. %s  %s.
+fr %s, %dx%d, jusqu'à %d joueurs. %s  %s.
+
+> Open ground around a central hill.
+fr Terrain ouvert autour d'une colline centrale.
+
+> Main bases on high ground, one ramp down.
+fr Bases principales en hauteur, une seule rampe pour descendre.
+
+> Rivers you can only cross at the fords.
+fr Des rivières qu'on ne traverse qu'aux gués.
+
+>   84x60, up to 4 players.  
+fr   84x60, jusqu'à 4 joueurs.  
+
+> Grass
+fr Prairie
+
+> Autumn
+fr Automne
+
+> Desert
+fr Désert
+
+> Snow
+fr Neige
+
+> Volcanic
+fr Volcanique
+
+> Marsh
+fr Marécage
+
+> Heath
+fr Lande
+
+> Jungle
+fr Jungle
+
+> Canyon
+fr Canyon
+
+> Tundra
+fr Toundra
+
+> Ashland
+fr Terres de cendre
+
+> Pinewood
+fr Pinède
+
+> Steppe
+fr Steppe
+
+> Coast
+fr Côte
+
+> Oldkingdom
+fr Vieux royaume
+
+> Bog
+fr Tourbière
+
+> Glowwood
+fr Bois luisant
+
+> Fall
+fr Automne
+
+> Badlands
+fr Badlands
+
+> Várzea
+fr Várzea
+
+> Highlands
+fr Hautes terres
+
+> Sertão
+fr Sertão
+
+> This map has %d start spots.
+fr Cette carte a %d points de départ.
+
+> No map in this pool holds %d players.
+fr Aucune carte de cette sélection n'accueille %d joueurs.
+
+> %s holds %d players.
+fr %s accueille %d joueurs.
+
+> Everyone is on one team.
+fr Tout le monde est dans la même équipe.
+
+> Random 1v1 maps
+fr Cartes 1v1 au hasard
+
+> Random 2v2 maps
+fr Cartes 2v2 au hasard
+
+> Random 1v1+2v2 maps
+fr Cartes 1v1+2v2 au hasard
+
+> Random 3v3 maps
+fr Cartes 3v3 au hasard
+
+> Random 1v1+2v2+3v3 maps
+fr Cartes 1v1+2v2+3v3 au hasard
+
+> Random 4v4 maps
+fr Cartes 4v4 au hasard
+
+> Random all maps
+fr Toutes cartes au hasard
+
+> %s (your map, %s, %dx%d)
+fr %s (votre carte, %s, %dx%d)
+
+> Turn your phone sideways
+fr Tournez votre téléphone à l'horizontale
+
+> This game plays in landscape.
+fr Ce jeu se joue en mode paysage.
+
+> Press F11 to go full screen, and F11 again to leave it
+fr Appuyez sur F11 pour le plein écran, et encore sur F11 pour en sortir
+
+> BATTLE REPORT
+fr RAPPORT DE BATAILLE
+
+> SAME DELAY FOR BOTH PLAYERS: ON
+fr MÊME DÉLAI POUR LES DEUX : OUI
+
+> SAME DELAY FOR BOTH PLAYERS: OFF
+fr MÊME DÉLAI POUR LES DEUX : NON
+
+> On: the host's own orders wait as long as the friend's take to arrive over the internet, so neither side reacts faster.
+fr Activé : les ordres de l'hôte attendent aussi longtemps que ceux de l'ami mettent à arriver par Internet, ainsi aucun camp ne réagit plus vite.
+
+> Ping to your friend: %d ms
+fr Ping vers votre ami : %d ms
+
+> Ping to the host: %d ms
+fr Ping vers l'hôte : %d ms
+
+> No answer from the host yet. Check the room code, and that the host's room is still open. Still trying...
+fr Pas encore de réponse de l'hôte. Vérifiez le code du salon, et que le salon de l'hôte est toujours ouvert. Nouvel essai...
+
+> PLAY ONLY THE TICKED PIECES:
+fr NE JOUER QUE LES MORCEAUX COCHÉS :
+
+> Every ElevenLabs piece and the best of the rest
+fr Tous les morceaux ElevenLabs et le meilleur du reste
+
+> Every piece
+fr Tous les morceaux
+
+> Untick everything, then tick the pieces you want
+fr Tout décocher, puis cocher les morceaux voulus
+
+> RECOMMENDED
+fr RECOMMANDÉS
+
+> MAIN MENU PICTURE
+fr IMAGE DU MENU PRINCIPAL
+
+> %d of %d campaign pictures seen
+fr %d images de campagne vues sur %d
+
+> Pick the picture behind the main menu. Pictures from the campaign open as you see them in its missions.
+fr Choisissez l'image derrière le menu principal. Les images de la campagne se débloquent quand vous les voyez dans ses missions.
+
+> PLAY THE CAMPAIGN
+fr JOUEZ LA CAMPAGNE
+
+> A NEW ONE EACH TIME THE GAME STARTS
+fr UNE NOUVELLE À CHAQUE LANCEMENT
+
+> Play the campaign to see this picture.
+fr Jouez la campagne pour voir cette image.
+
+> DEFAULT
+fr PAR DÉFAUT
+

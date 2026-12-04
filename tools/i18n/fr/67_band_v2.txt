@@ -1,0 +1,87 @@
+> Unarmed musicians who march behind your soldiers. A new band is a Drummer; train a Fifer and a Piper at the Armoury and they walk over and join it (one of each a band). Each instrument always gives your soldiers within 5 tiles +5% (drums: speed, fife: reload, pipes: melee damage); its SOLO gives +30% for 8 s. Several bands may play, but their rings don't add up. Fragile: kill it and the music stops.
+fr Des musiciens sans arme qui marchent derrière vos soldats. Une nouvelle fanfare est un Tambour ; formez un Fifre et un Cornemuseur à l'Armurerie et ils vont la rejoindre (un de chaque par fanfare). Chaque instrument donne toujours +5% à vos soldats à 5 cases (tambour : vitesse, fifre : rechargement, cornemuse : dégâts au corps à corps) ; son SOLO donne +30% pendant 8 s. Plusieurs fanfares peuvent jouer, mais leurs cercles ne s'additionnent pas. Fragile : tuez-la et la musique s'arrête.
+
+> A Fifer walks to a Marching Band and joins it (+15 health to the band): the fife always gives soldiers in its ring +5% reload speed (muskets, pistols, cannons, mortars), and its FIFE SOLO +30% for 8 s. One Fifer a band. Right-click a band to send him to it.
+fr Un Fifre va rejoindre une Fanfare (+15 vie pour la fanfare) : le fifre donne toujours aux soldats dans son cercle +5% de vitesse de rechargement (mousquets, pistolets, canons, mortiers), et son SOLO DE FIFRE +30% pendant 8 s. Un Fifre par fanfare. Clic droit sur une fanfare pour l'y envoyer.
+
+> A Piper walks to a Marching Band and joins it (+15 health to the band): the bagpipes always give soldiers in its ring +5% melee damage (bayonets, sabres), and the PIPES SOLO +30% for 8 s. One Piper a band. Right-click a band to send him to it.
+fr Un Cornemuseur va rejoindre une Fanfare (+15 vie pour la fanfare) : la cornemuse donne toujours aux soldats dans son cercle +5% de dégâts au corps à corps (baïonnettes, sabres), et le SOLO DE CORNEMUSE +30% pendant 8 s. Un Cornemuseur par fanfare. Clic droit sur une fanfare pour l'y envoyer.
+
+> Marching Band: a Drummer (speed); train a Fifer (reload) and a Piper (melee damage) at the Armoury and they walk over and join it. Each instrument gives +5% within 5 tiles; its SOLO +30% for 8 s, one solo at a time. Unarmed and fragile.
+fr Fanfare : un Tambour (vitesse) ; formez un Fifre (rechargement) et un Cornemuseur (dégâts au corps à corps) à l'Armurerie et ils vont la rejoindre. Chaque instrument donne +5% à 5 cases ; son SOLO +30% pendant 8 s, un solo à la fois. Sans arme et fragile.
+
+> Fifer: walks to a Marching Band and joins it (one a band): +5% reload speed in its ring, FIFE SOLO +30%. Right-click a band to send him there.
+fr Fifre : va rejoindre une Fanfare (un par fanfare) : +5% de vitesse de rechargement dans son cercle, SOLO DE FIFRE +30%. Clic droit sur une fanfare pour l'y envoyer.
+
+> Piper: walks to a Marching Band and joins it (one a band): +5% melee damage in its ring, PIPES SOLO +30%. Right-click a band to send him there.
+fr Cornemuseur : va rejoindre une Fanfare (un par fanfare) : +5% de dégâts au corps à corps dans son cercle, SOLO DE CORNEMUSE +30%. Clic droit sur une fanfare pour l'y envoyer.
+
+> Walks to a Marching Band and joins it: the fife (reload).
+fr Va rejoindre une Fanfare : le fifre (rechargement).
+
+> Walks to a Marching Band and joins it: the pipes (melee).
+fr Va rejoindre une Fanfare : la cornemuse (corps à corps).
+
+> No %s in the band yet. Train one at the Armoury (RECRUIT on the band's card).
+fr Pas encore de %s dans la fanfare. Formez-en un à l'Armurerie (RECRUTER sur la carte de la fanfare).
+
+> That band has a %s already (or one on his way).
+fr Cette fanfare a déjà un %s (ou un en route).
+
+> This band has its %s.
+fr Cette fanfare a son %s.
+
+> A %s is on his way to this band.
+fr Un %s est en route vers cette fanfare.
+
+> Build an Armoury: the %s is trained there.
+fr Construisez une Armurerie : le %s s'y forme.
+
+> He walks to a band without a %s and joins it; none wants one now, so he waits at the rally point.
+fr Il va rejoindre une fanfare sans %s ; aucune n'en veut pour l'instant, il attend donc au point de ralliement.
+
+> He walks to the nearest band without a %s and joins it (%d want one).
+fr Il va rejoindre la fanfare la plus proche sans %s (%d en veulent un).
+
+> Comes out as a Drummer. Train a Fifer and a Piper here too: they walk to a band and join it.
+fr Sort en Tambour. Formez aussi un Fifre et un Cornemuseur ici : ils vont rejoindre une fanfare.
+
+> Walking to a Marching Band to join it (%s).
+fr En route pour rejoindre une Fanfare (%s).
+
+> No band to join: every band has a %s. Waiting.
+fr Aucune fanfare à rejoindre : chacune a un %s. En attente.
+
+> Off to join a Marching Band.
+fr Part rejoindre une Fanfare.
+
+> JOIN BAND
+fr REJOINDRE
+
+> Join a band
+fr Rejoindre une fanfare
+
+> He walks to the nearest Marching Band of yours without his instrument and joins it (+15 health to the band, his instrument and its solo). Or right-click a band to send him to that one.
+fr Il va rejoindre votre Fanfare la plus proche sans son instrument (+15 vie pour la fanfare, son instrument et son solo). Ou clic droit sur une fanfare pour l'y envoyer.
+
+> No band wants him: every band has one already, or you have none (train a Marching Band at the Armoury).
+fr Aucune fanfare ne veut de lui : chacune en a déjà un, ou vous n'en avez pas (formez une Fanfare à l'Armurerie).
+
+> RECRUIT FIFER
+fr RECRUTER FIFRE
+
+> RECRUIT PIPER
+fr RECRUTER CORNEMUSEUR
+
+> Recruit a %s
+fr Recruter un %s
+
+> A %s is trained at your nearest Armoury (%s, %d s) and walks to THIS band to join it (+15 health to the band, +5%% %s in its ring and the %s SOLO). One %s a band.
+fr Un %s est formé à votre Armurerie la plus proche (%s, %d s) et va rejoindre CETTE fanfare (+15 vie pour la fanfare, +5%% %s dans son cercle et le SOLO %s). Un %s par fanfare.
+
+> %d gold, %d powder
+fr %d or, %d poudre
+
+> The Marching Band (Armoury, needs a Barracks): unarmed musicians who march behind your soldiers. A new band is a Drummer; train a Fifer and a Piper at the Armoury, one at a time: each walks to a band without one and joins it (RECRUIT on a band's card sends him to that band; right-click a band to send one there). Every instrument always gives your soldiers and guns within 5 tiles +5%: drums movement speed, fife reload (muskets, pistols, cannons, mortars; not a man out of shots), pipes melee damage. Its SOLO gives +30% for 8 s, then 45 s before that instrument may solo again; one solo at a time in a band. Several bands may play, but their rings don't add up. The ring changes colour in a solo, so the enemy sees it coming: kill the band and the music stops.
+fr La Fanfare (Armurerie, exige une Caserne) : des musiciens sans arme qui marchent derrière vos soldats. Une nouvelle fanfare est un Tambour ; formez un Fifre et un Cornemuseur à l'Armurerie, un à la fois : chacun va rejoindre une fanfare qui n'en a pas (RECRUTER sur la carte d'une fanfare l'envoie à cette fanfare ; clic droit sur une fanfare pour y en envoyer un). Chaque instrument donne toujours +5% à vos soldats et canons à 5 cases : tambour, vitesse de déplacement ; fifre, rechargement (mousquets, pistolets, canons, mortiers ; pas un homme sans munitions) ; cornemuse, dégâts au corps à corps. Son SOLO donne +30% pendant 8 s, puis 45 s avant que cet instrument puisse rejouer un solo ; un solo à la fois par fanfare. Plusieurs fanfares peuvent jouer, mais leurs cercles ne s'additionnent pas. Le cercle change de couleur pendant un solo, donc l'ennemi le voit venir : tuez la fanfare et la musique s'arrête.
+

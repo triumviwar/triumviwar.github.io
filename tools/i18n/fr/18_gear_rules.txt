@@ -1,0 +1,108 @@
+> Heavy Works
+fr Atelier lourd
+
+> The Clockwork's barracks for the light machines: a long hall that assembles Clock Soldiers on a hanging line, and Springers and Netters once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension). On its SMALL gear it trains 15% faster, on its BIG gear 15% slower. It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+fr La caserne des machines légères de l'Horlogerie : une longue halle qui assemble des Soldats-horloges sur une chaîne suspendue, et des Sauteurs et Rétiaires une fois un Échappement en marche et l'anneau d'engrenages d'un Grand Ressort engrené avec le sien (ils coûtent de la Tension). Sur son PETIT engrenage, il forme 15 % plus vite, sur son GRAND engrenage 15 % plus lentement. Il recherche MUR DE BOUCLIERS (le BOUCLIER EN AVANT des Soldats-horloges ; en Tension aussi). Doit rester lié au champ d'engrenages.
+
+> The yard of the heavy machines: under its gantry crane it assembles Pendulums, Spring Ballistas and Great Winders, and you can watch each one rise in the bay. It sits on a BIG gear only (slow and strong: the heavy torque), and everything it makes costs Tension, so its gear ring must mesh with a Mainspring's ring, else it stands idle (NEEDS MAINSPRING). Needs a working Escapement.
+fr Le chantier des machines lourdes : sous son portique, il assemble Pendules, Balistes à ressort et Grands Remonteurs, et vous pouvez voir chacun s'élever dans la baie. Il ne repose que sur un GRAND engrenage (lent et fort : le couple lourd), et tout ce qu'il produit coûte de la Tension, son anneau d'engrenages doit donc engrener avec celui d'un Grand Ressort, sinon il reste à l'arrêt (GRAND RESSORT REQUIS). Il faut un Échappement en marche.
+
+> Static defence: its head turns to the nearest enemy and fires big screws at ground and air alike. SMALL gear: quick light screws. BIG gear: slow heavy screws, better against armour. Each turret claims a circle of ground 4 tiles round it, and two turrets' circles may not overlap: its spring draws every bit of force from the gears under it. Must stay linked to the gear field or it does not fire. Needs a Light Works.
+fr Défense fixe : sa tête se tourne vers l'ennemi le plus proche et tire de grosses vis au sol comme en l'air. PETIT engrenage : vis légères et rapides. GRAND engrenage : vis lourdes et lentes, meilleures contre le blindage. Chaque tourelle réclame un cercle de sol de 4 cases autour d'elle, et les cercles de deux tourelles ne peuvent pas se chevaucher : son ressort tire toute la force des engrenages sous elle. Doit rester liée au champ d'engrenages, sinon elle ne tire pas. Il faut un Atelier léger.
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or use abilities for 4 s (it can still attack what is in its reach); a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works. Costs Tension.
+fr Un tambour de fer bas sur quatre courtes pattes, un canon à ressort dessus : il tire un FILET de chaînes lestées sur un ennemi, qui ne peut alors ni bouger ni utiliser de capacités pendant 4 s (il peut encore attaquer ce qui est à sa portée) ; un volant pris tombe au sol pendant ce temps, où tout peut l'atteindre. De lui-même, il choisit l'ennemi le plus dangereux à portée qui n'est pas déjà pris (clic droit sur un ennemi pour le choisir). Long rechargement, et fragile lui-même : gardez-le derrière la ligne. Produit dans un Atelier léger dont l'anneau d'engrenages engrène avec celui d'un Grand Ressort, une fois un Échappement en marche. Coûte de la Tension.
+
+> A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep low in turn, like scythes at ankle height, and every blow cuts EVERY enemy on the ground in the wide arc in front of it (never your own units), light units hardest. Slow and tough; it cannot reach flyers. Made at the Heavy Works (once an Escapement works). Costs Tension.
+fr Une haute tour d'horloge sur de longues jambes avec deux bras, chacun un lourd poids à lame en croissant : ils balaient bas tour à tour, comme des faux à hauteur de cheville, et chaque coup tranche TOUS les ennemis au sol dans le large arc devant lui (jamais vos propres unités), les unités légères le plus durement. Lent et robuste ; il ne peut pas atteindre les volants. Produit à l'Atelier lourd (une fois un Échappement en marche). Coûte de la Tension.
+
+> A bolt thrower on cog wheels: its spring fires a giant screw in a straight line that goes THROUGH its target into one or two behind it. Hard on armoured units and buildings, poor against swarms of light units, and it cannot shoot anything closer than 2 tiles or in the air. No set-up: it fires as soon as it stops, and on the move at what is ahead of it, but the spring is wound again only while it stands (a slow reload). One Winder is built in; up to 4 more can BOARD it: each makes it reload and move 10% faster. They push it and crank it, and they can be shot. Made at the Heavy Works (once an Escapement works). Costs Tension.
+fr Un lance-traits sur roues dentées : son ressort tire une vis géante en ligne droite qui TRAVERSE sa cible et frappe une ou deux autres derrière. Redoutable contre les unités blindées et les bâtiments, faible contre les essaims d'unités légères, et elle ne peut rien viser à moins de 2 cases ni en l'air. Pas de mise en batterie : elle tire dès qu'elle s'arrête, et en marche sur ce qui est devant elle, mais le ressort ne se remonte que tant qu'elle est à l'arrêt (rechargement lent). Un Remonteur est intégré ; jusqu'à 4 autres peuvent MONTER À BORD : chacun la fait recharger et avancer 10 % plus vite. Ils la poussent et tournent la manivelle, et on peut leur tirer dessus. Produite à l'Atelier lourd (une fois un Échappement en marche). Coûte de la Tension.
+
+> Winds TENSION, the Clockwork's second resource: a little by itself, more for every Winder cranking it (SMALL gear: up to 3; BIG gear: up to 6, more in all at 5 or 6). Each Mainspring stores 200 Tension (big: 400): winding stops when you hold what your Mainsprings store. It also DRIVES the rings that mesh with it, like the Clocktower. Anything that costs Tension is made only where a Mainspring's ring meshes: the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters. Must stay linked to the gear field.
+fr Remonte la TENSION, la deuxième ressource de l'Horlogerie : un peu tout seul, davantage pour chaque Remonteur qui tourne sa manivelle (PETIT engrenage : jusqu'à 3 ; GRAND engrenage : jusqu'à 6, plus au total à 5 ou 6). Chaque Grand Ressort stocke 200 de Tension (grand : 400) : le remontage s'arrête quand vous détenez ce que stockent vos Grands Ressorts. Il ENTRAÎNE aussi les anneaux qui engrènent avec lui, comme le Beffroi. Tout ce qui coûte de la Tension n'est produit que là où engrène l'anneau d'un Grand Ressort : l'Échappement, la Volière mécanique, l'Atelier lourd, et un Atelier léger pour ses Sauteurs et Rétiaires. Doit rester lié au champ d'engrenages.
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring. Each Mainspring stores 200 Tension (big gear: 400): winding stops when you hold what your Mainsprings store. It pays for the strong things: the Springer, the Swift, the Netter, the Pendulum, the Spring Ballista, the Clock Aviary and the research. Anything that costs Tension is made only at a building whose gear ring meshes with a Mainspring's: the Escapement, the Clock Aviary, the Heavy Works, and a Light Works for its Springers and Netters.
+fr La deuxième ressource de l'Horlogerie, remontée par les Remonteurs qui tournent la manivelle d'un Grand Ressort. Chaque Grand Ressort stocke 200 de Tension (grand engrenage : 400) : le remontage s'arrête quand vous détenez ce que stockent vos Grands Ressorts. Elle paie les choses puissantes : le Sauteur, le Martinet, le Rétiaire, le Pendule, la Baliste à ressort, la Volière mécanique et les recherches. Tout ce qui coûte de la Tension n'est produit que dans un bâtiment dont l'anneau d'engrenages engrène avec celui d'un Grand Ressort : l'Échappement, la Volière mécanique, l'Atelier lourd, et un Atelier léger pour ses Sauteurs et Rétiaires.
+
+> Working: its ring meshes with a Mainspring. Springers and Netters can be made at a Light Works whose ring meshes with a Mainspring, Pendulums and Spring Ballistas at a Heavy Works%s.
+fr En marche : son anneau engrène avec un Grand Ressort. Sauteurs et Rétiaires peuvent être produits dans un Atelier léger dont l'anneau engrène avec un Grand Ressort, Pendules et Balistes à ressort dans un Atelier lourd%s.
+
+> A Pendulum needs the heavy torque of the BIG gear: only the Heavy Works runs on it.
+fr Un Pendule a besoin du couple lourd du GRAND engrenage : seul l'Atelier lourd tourne dessus.
+
+> The %s runs only on its big gear: the heavy torque.
+fr %s : ne tourne que sur son grand engrenage (le couple lourd).
+
+> The Heavy Works stands idle: mesh its gear ring with a Mainspring's.
+fr L'Atelier lourd est à l'arrêt : faites engrener son anneau d'engrenages avec celui d'un Grand Ressort.
+
+> The Heavy Works is unlinked: its gear ring must mesh with the gear field.
+fr L'Atelier lourd n'est pas lié : son anneau d'engrenages doit engrener avec le champ d'engrenages.
+
+> Too near a Ratchet Turret: each turret's spring draws all the force from the gears in its circle (4 tiles round it), and two turrets' circles may not overlap.
+fr Trop près d'une Tourelle à cliquet : le ressort de chaque tourelle tire toute la force des engrenages de son cercle (4 cases autour), et les cercles de deux tourelles ne peuvent pas se chevaucher.
+
+> TOO NEAR A TURRET
+fr TROP PRÈS D'UNE TOURELLE
+
+> Big gear only: slow and strong, the heavy torque.
+fr Grand engrenage seulement : lent et fort, le couple lourd.
+
+> Big gear: works %d%% slower, reaches farther.
+fr Grand engrenage : travaille %d %% plus lentement, porte plus loin.
+
+> Small gear: works %d%% faster.
+fr Petit engrenage : travaille %d %% plus vite.
+
+> Big gear: slow heavy screws, %d every %.1f s: better against armour.
+fr Grand engrenage : vis lourdes et lentes, %d toutes les %.1f s : meilleures contre le blindage.
+
+> Small gear: quick light screws, %d every %.1f s.
+fr Petit engrenage : vis légères et rapides, %d toutes les %.1f s.
+
+> Big gear: up to %d Winders, %.1f cogs a second at full crew.
+fr Grand engrenage : jusqu'à %d Remonteurs, %.1f rouages par seconde à plein effectif.
+
+> Small gear: up to %d Winders, %.1f cogs a second at full crew.
+fr Petit engrenage : jusqu'à %d Remonteurs, %.1f rouages par seconde à plein effectif.
+
+> Big gear: up to %d Winders, stores %d Tension.
+fr Grand engrenage : jusqu'à %d Remonteurs, stocke %d de Tension.
+
+> Small gear: up to %d Winders, stores %d Tension.
+fr Petit engrenage : jusqu'à %d Remonteurs, stocke %d de Tension.
+
+> Big gear: turns slow and works heavy and strong; a bigger ring that reaches farther.
+fr Grand engrenage : tourne lentement, travaille lourd et fort ; un anneau plus grand qui porte plus loin.
+
+> Small gear: turns fast and works quick and light; a smaller ring.
+fr Petit engrenage : tourne vite, travaille vite et léger ; un anneau plus petit.
+
+> GEAR VIEW
+fr VUE DES ENGRENAGES
+
+> Gear view
+fr Vue des engrenages
+
+> Shows the whole gear network: the drivers glow gold, every ring is tinted by how well it works (green full speed, lime 90%, yellow 80%, orange 70%, red stopped), each Mainspring's reach is outlined and the turrets' circles are drawn. Key: `
+fr Montre tout le réseau d'engrenages : les moteurs brillent en or, chaque anneau est teinté selon son rendement (vert pleine vitesse, citron vert 90 %, jaune 80 %, orange 70 %, rouge arrêté), la portée de chaque Grand Ressort est tracée et les cercles des tourelles sont dessinés. Touche : `
+
+> GEAR VIEW: green full speed, lime 90%, yellow 80%, orange 70%, red stopped.
+fr VUE DES ENGRENAGES : vert pleine vitesse, citron vert 90 %, jaune 80 %, orange 70 %, rouge arrêté.
+
+> Gear view off.
+fr Vue des engrenages désactivée.
+
+> CLOCKWORK LAB, the GEAR FIELD: every Clockwork building sits on a ring of ground gears that must mesh, ring to ring, back to the Clocktower's big ring, or it stops (UNLINKED); an idler cog fills a small gap between two rings. Winders crank the Cog Presses for cogs and the Mainspring for Tension. The Light Works trains the army, the Regulator adds supply, the Ratchet Turret shoots at ground and air (each turret claims a circle of ground: no two may overlap). TIER 2: the ESCAPEMENT must mesh with the Mainspring (every Tension user must, or it shows NEEDS MAINSPRING); it unlocks the SPRINGER, which hops, shoots at ground and air and can JUMP (E, then tap a spot; up a cliff you can see only after HIGH LEAP, researched at the Escapement). THE AIR: the CLOCK AVIARY makes SWIFTS, fast flyers that peck other flyers; once TICKING OWL is researched there, a Swift's MORPH TO OWL turns it into a Ticking Owl that swoops on units and bombs buildings. TIER 3: the HEAVY WORKS (always on its big gear, meshing with a Mainspring) assembles PENDULUMS, which cut every enemy in the arc in front of them, and SPRING BALLISTAS; a NETTER's chain net (from the Light Works) stops one enemy for 4 s and brings a flyer down. Press ` or GEAR VIEW on a card to see the whole gear network. New buildings: the ghost shows its ring turning and LINKS / NO LINK / CLASH. SANDBOX, tab CLOCK, spawns the new units. The enemy never attacks.
+fr LABORATOIRE DE L'HORLOGERIE, le CHAMP D'ENGRENAGES : chaque bâtiment de l'Horlogerie repose sur un anneau d'engrenages au sol qui doit engrener, anneau après anneau, jusqu'au grand anneau du Beffroi, sinon il s'arrête (NON LIÉ) ; un pignon fou comble un petit écart entre deux anneaux. Les Remonteurs tournent les Presses à rouages pour les rouages et le Grand Ressort pour la Tension. L'Atelier léger forme l'armée, le Régulateur ajoute du ravitaillement, la Tourelle à cliquet tire au sol et en l'air (chaque tourelle réclame un cercle de sol : deux ne peuvent pas se chevaucher). NIVEAU 2 : l'ÉCHAPPEMENT doit engrener avec le Grand Ressort (tout utilisateur de Tension le doit, sinon il affiche GRAND RESSORT REQUIS) ; il débloque le SAUTEUR, qui sautille, tire au sol et en l'air et peut SAUTER (E, puis touchez un endroit ; en haut d'une falaise que vous voyez seulement après GRAND BOND, recherché à l'Échappement). LES AIRS : la VOLIÈRE MÉCANIQUE produit des MARTINETS, volants rapides qui piquent les autres volants ; une fois HIBOU TIC-TAC recherché là, TRANSFORMER EN HIBOU change un Martinet en Hibou tic-tac qui fond sur les unités et bombarde les bâtiments. NIVEAU 3 : l'ATELIER LOURD (toujours sur son grand engrenage, engrené avec un Grand Ressort) assemble des PENDULES, qui tranchent tous les ennemis dans l'arc devant eux, et des BALISTES À RESSORT ; le filet de chaînes d'un RÉTIAIRE (de l'Atelier léger) arrête un ennemi 4 s et fait tomber un volant. Appuyez sur ` ou VUE DES ENGRENAGES sur une carte pour voir tout le réseau d'engrenages. Nouveaux bâtiments : le fantôme montre son anneau qui tourne et LIÉ / NON LIÉ / CONFLIT. Le BAC À SABLE, onglet HORLOGE, fait apparaître les nouvelles unités. L'ennemi n'attaque jamais.
+
+> One tap: you as the Clockwork on an open test map against a computer that never attacks, with plenty of cogs, the gear field on show (the Clocktower with two Cog Presses, a Mainspring, a Light Works, a Regulator and a Ratchet Turret meshing round it, an Escapement meshing with the Mainspring, a Clock Aviary, a Heavy Works, four Clock Soldiers, three Springers, two Pendulums, two Netters, three Swifts and a Ticking Owl) and every new experimental unit and building unlocked. Spawn anything from the SANDBOX panel. For trying the gear field and the experimental Clockwork roster.
+fr Un seul toucher : vous jouez l'Horlogerie sur une carte d'essai ouverte contre un ordinateur qui n'attaque jamais, avec beaucoup de rouages, le champ d'engrenages en vue (le Beffroi avec deux Presses à rouages, un Grand Ressort, un Atelier léger, un Régulateur et une Tourelle à cliquet engrenés autour, un Échappement engrené avec le Grand Ressort, une Volière mécanique, un Atelier lourd, quatre Soldats-horloges, trois Sauteurs, deux Pendules, deux Rétiaires, trois Martinets et un Hibou tic-tac) et toutes les nouvelles unités et nouveaux bâtiments expérimentaux débloqués. Faites apparaître n'importe quoi depuis le panneau BAC À SABLE. Pour essayer le champ d'engrenages et la liste expérimentale de l'Horlogerie.
+
+> The Clockwork's winding machine on cog wheels, big and slow, with no weapon. It keeps the army around it WOUND: every construct near it (the ring on the ground) slowly winds up, so they do not run down off the gear ground, and run-down ones wake again. MEND: with its key arm it mends hurt Clockwork units one at a time, faster than a Winder (it costs cogs, like a repair). SWEEP: standing idle, it rolls to the Clockwork WRECKS near it (yours, and the enemy's against the Clockwork), sweeps them up with its rollers and turns them into COGS for you (30% of the unit's cog price), then rolls back; it keeps away from wrecks with enemies near them. Both are automatic; press them to switch them off. SCATTER COGS: its hopper flings cogs, bolts and springs onto a spot, and enemies on the ground in the litter move 40% slower for 15 s. Made at the Heavy Works (once an Escapement works). Costs Tension.
+fr La machine à remonter de l'Horlogerie sur roues dentées, grande et lente, sans arme. Elle garde l'armée autour d'elle REMONTÉE : chaque automate près d'elle (l'anneau au sol) se remonte lentement, si bien qu'aucun ne tombe à plat hors du sol d'engrenages, et ceux qui sont à plat se réveillent. RÉPARER : de son bras-clé, elle répare les unités blessées de l'Horlogerie une à une, plus vite qu'un Remonteur (cela coûte des rouages, comme une réparation). BALAYER : à l'arrêt, elle roule jusqu'aux ÉPAVES de l'Horlogerie proches (les vôtres, et celles de l'ennemi contre l'Horlogerie), les ramasse avec ses rouleaux et les change en ROUAGES pour vous (30 % du prix en rouages de l'unité), puis revient ; elle évite les épaves avec des ennemis à proximité. Les deux sont automatiques ; appuyez dessus pour les couper. SEMER DES ROUAGES : sa trémie projette rouages, boulons et ressorts sur un point, et les ennemis au sol dans ces débris avancent 40 % plus lentement pendant 15 s. Produite à l'Atelier lourd (une fois un Échappement en marche). Coûte de la Tension.
+
+> GEAR VIEW (the Clockwork): the ` key (left of 1) shows the whole gear network: the drivers, how well every ring works, each Mainspring's reach and the turret circles. On a phone, tap GEAR VIEW on any Clockwork building's card.
+fr VUE DES ENGRENAGES (l'Horlogerie) : la touche ` (à gauche du 1) montre tout le réseau d'engrenages : les moteurs, le rendement de chaque anneau, la portée de chaque Grand Ressort et les cercles des tourelles. Sur téléphone, touchez VUE DES ENGRENAGES sur la carte de n'importe quel bâtiment de l'Horlogerie.
+

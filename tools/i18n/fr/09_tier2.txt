@@ -1,0 +1,117 @@
+> Escapement
+fr Échappement
+
+> The Clockwork's tech building: it unlocks the Springer and holds the Tension research (HIGH LEAP). It uses Tension, so its gear ring must mesh with a Mainspring's ring (right beside it; an idler between them counts), and it must stay linked to the gear field: else it stands idle (NEEDS MAINSPRING). Needs a Light Works.
+fr Le bâtiment technologique de l'Horlogerie : il débloque le Sauteur et abrite la recherche de Tension (GRAND BOND). Il utilise la Tension, sa couronne d'engrenages doit donc s'engrener avec celle d'un Grand Ressort (juste à côté ; un pignon fou entre eux compte), et il doit rester lié au champ d'engrenages : sinon il reste inactif (GRAND RESSORT REQUIS). Nécessite un Atelier léger.
+
+> Springer
+fr Sauteur
+
+> A jack-in-the-box on a coil spring: it hops about and shoots spinning screws from its drill arm, at the ground and up at flyers. JUMP: a short crouch, then a leap of up to 5 tiles (10 s to wind the spring again); flat or down any time, UP onto high ground once HIGH LEAP is researched and you can see the spot. It cannot shoot in the air. Costs Tension. Made at the Light Works once an Escapement works.
+fr Un diable à ressort sur un ressort hélicoïdal : il sautille et tire des vis tournoyantes avec son bras foreuse, au sol et vers les volants. SAUTER : un bref accroupissement, puis un bond jusqu'à 5 cases (10 s pour remonter le ressort) ; à plat ou vers le bas à tout moment, VERS LE HAUT sur une hauteur une fois GRAND BOND recherché et si vous voyez l'endroit. Il ne peut pas tirer en l'air. Coûte de la Tension. Fabriqué à l'Atelier léger dès qu'un Échappement fonctionne.
+
+> High Leap
+fr Grand Bond
+
+> HIGH LEAP
+fr GRAND BOND
+
+> A stiffer spring: every Springer can JUMP UP onto high ground too (only where you can see).
+fr Un ressort plus raide : chaque Sauteur peut aussi SAUTER VERS LE HAUT sur une hauteur (seulement là où vous voyez).
+
+> Winds TENSION, the Clockwork's second resource: a little by itself, more for every Winder cranking it (up to 3). Must stay linked to the gear field. Tension pays for the Springer and the Escapement's research; a building that uses Tension (the Escapement) must mesh its ring with a Mainspring's.
+fr Remonte la TENSION, la seconde ressource de l'Horlogerie : un peu à lui seul, plus pour chaque Remonteur qui tourne sa manivelle (jusqu'à 3). Doit rester lié au champ d'engrenages. La Tension paie le Sauteur et la recherche de l'Échappement ; un bâtiment qui utilise la Tension (l'Échappement) doit engrener sa couronne avec celle d'un Grand Ressort.
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring that meshes with the gear field. It pays for the strong things: the Springer and the Escapement's research. A building that uses Tension (the Escapement) must mesh its ring with a Mainspring's.
+fr La seconde ressource de l'Horlogerie, remontée par les Remonteurs qui tournent la manivelle d'un Grand Ressort engrené au champ d'engrenages. Elle paie ce qui est puissant : le Sauteur et la recherche de l'Échappement. Un bâtiment qui utilise la Tension (l'Échappement) doit engrener sa couronne avec celle d'un Grand Ressort.
+
+> NEEDS MAINSPRING
+fr GRAND RESSORT REQUIS
+
+> MESHES MAINSPRING
+fr ENGRENÉ AU RESSORT
+
+> Its ring meshes with no Mainspring: it will stand idle. Place it right beside a Mainspring.
+fr Sa couronne ne s'engrène avec aucun Grand Ressort : il restera inactif. Placez-le juste à côté d'un Grand Ressort.
+
+> Not enough Tension: it needs %d. Winders cranking a Mainspring wind more.
+fr Pas assez de Tension : il faut %d. Les Remonteurs qui tournent un Grand Ressort en remontent davantage.
+
+> Needs an Escapement first.
+fr Nécessite d'abord un Échappement.
+
+> The Escapement stands idle: mesh its gear ring with a Mainspring's.
+fr L'Échappement est inactif : engrenez sa couronne avec celle d'un Grand Ressort.
+
+> The Escapement is unlinked: its gear ring must mesh with the gear field.
+fr L'Échappement n'est pas lié : sa couronne d'engrenages doit s'engrener avec le champ d'engrenages.
+
+> Only a Springer can JUMP.
+fr Seul un Sauteur peut SAUTER.
+
+> It is already jumping.
+fr Il saute déjà.
+
+> The spring is still winding back: JUMP in %d s.
+fr Le ressort se remonte encore : SAUTER dans %d s.
+
+> It has run down: wind it up first.
+fr Il est à plat : remontez-le d'abord.
+
+> Jumping UP onto high ground needs HIGH LEAP: research it at the Escapement.
+fr Sauter VERS LE HAUT sur une hauteur demande GRAND BOND : recherchez-le à l'Échappement.
+
+> No room to land there.
+fr Pas de place pour atterrir ici.
+
+> A Springer can only jump up where you can see.
+fr Un Sauteur ne peut sauter vers le haut que là où vous voyez.
+
+> Too close to jump.
+fr Trop près pour sauter.
+
+> JUMP
+fr SAUTER
+
+> Jump
+fr Sauter
+
+> Tap where: after a short crouch the Springer leaps up to %d tiles along an arc (each Springer selected, to its own spot of the group). Flat ground and down a cliff any time; %s Not onto water, cliffs or buildings. It cannot shoot in the air; the spring winds back in %d s.
+fr Touchez l'endroit : après un bref accroupissement, le Sauteur bondit jusqu'à %d cases en arc (chaque Sauteur sélectionné vers sa propre place du groupe). Sur terrain plat et en bas d'une falaise à tout moment ; %s Jamais sur l'eau, les falaises ou les bâtiments. Il ne peut pas tirer en l'air ; le ressort se remonte en %d s.
+
+> UP onto high ground too, where you can see (HIGH LEAP).
+fr VERS LE HAUT sur une hauteur aussi, là où vous voyez (GRAND BOND).
+
+> UP onto high ground once HIGH LEAP is researched at the Escapement (and only where you can see).
+fr VERS LE HAUT sur une hauteur une fois GRAND BOND recherché à l'Échappement (et seulement là où vous voyez).
+
+> Tap where to JUMP (up to 5 tiles; up a cliff only with HIGH LEAP, where you can see)
+fr Touchez où SAUTER (jusqu'à 5 cases ; en haut d'une falaise seulement avec GRAND BOND, là où vous voyez)
+
+> Click where to JUMP (up to 5 tiles; up a cliff only with HIGH LEAP, where you can see)
+fr Cliquez où SAUTER (jusqu'à 5 cases ; en haut d'une falaise seulement avec GRAND BOND, là où vous voyez)
+
+> NEEDS MAINSPRING: its ring meshes with no Mainspring, so it stands idle (no research, no Springers). Build a Mainspring right beside it.
+fr GRAND RESSORT REQUIS : sa couronne ne s'engrène avec aucun Grand Ressort, il reste donc inactif (ni recherche, ni Sauteurs). Construisez un Grand Ressort juste à côté.
+
+> Working: its ring meshes with a Mainspring. Springers can be made at the Light Works%s.
+fr En marche : sa couronne s'engrène avec un Grand Ressort. L'Atelier léger peut fabriquer des Sauteurs%s.
+
+> ; HIGH LEAP can be researched here
+fr  ; GRAND BOND peut être recherché ici
+
+> In the air.
+fr En l'air.
+
+> JUMP ready
+fr SAUT prêt
+
+> JUMP in %d s
+fr SAUT dans %d s
+
+> HIGH LEAP: it can jump up onto high ground it can see.
+fr GRAND BOND : il peut sauter sur une hauteur qu'il voit.
+
+> Flat and down only (HIGH LEAP at the Escapement: up too).
+fr À plat et vers le bas seulement (GRAND BOND à l'Échappement : vers le haut aussi).
+

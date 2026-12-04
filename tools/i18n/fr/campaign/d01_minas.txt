@@ -1,0 +1,519 @@
+> ON THE TWO HILLS
+fr SUR LES DEUX COLLINES
+
+> IN THE LOW QUARTERS
+fr DANS LES BAS QUARTIERS
+
+> THE PILAR AND THE DIGGINGS
+fr LE PILAR ET LES MINES
+
+> THE CARMO AND THE ROSÁRIO
+fr LE CARMO ET LE ROSÁRIO
+
+> One on the Pilar's slope, one on the Carmo's.
+fr L'un sur la pente du Pilar, l'autre sur celle du Carmo.
+
+> One in the Rosário, one in the diggings north of the square.
+fr L'un au Rosário, l'autre dans les mines au nord de la place.
+
+> One low on the Pilar, one in the diggings.
+fr L'un en bas du Pilar, l'autre dans les mines.
+
+> One low on the Carmo, one in the Rosário.
+fr L'un en bas du Carmo, l'autre au Rosário.
+
+> The Royal Foundry House
+fr La Maison royale de la fonte
+
+> The Pilar
+fr Le Pilar
+
+> The Carmo
+fr Le Carmo
+
+> The Rosário
+fr Le Rosário
+
+> Santa Efigênia
+fr Santa Efigênia
+
+> TAKING THE GOLD
+fr VOL DE L'OR
+
+> GOLD TAKEN!
+fr OR VOLÉ !
+
+> TAKING IT BACK
+fr REPRISE
+
+> TAKEN BACK!
+fr REPRIS !
+
+> THE TOWN'S TEMPER: {temper} of {temper_top}. It rises in every quarter nobody has spoken to, and for every agitator who reaches a churchyard or the square. At the top, Vila Rica rises.
+fr L'HUMEUR DE LA VILLE : {temper} sur {temper_top}. Elle monte dans chaque quartier à qui personne n'a parlé, et pour chaque agitateur qui atteint un parvis ou la place. Au sommet, Vila Rica se soulève.
+
+> The town's temper: {temper} of {temper_top}. At the top, Vila Rica rises.
+fr L'humeur de la ville : {temper} sur {temper_top}. Au sommet, Vila Rica se soulève.
+
+> Father Tomasz goes to the people: bring him to each quarter's churchyard (the cross before its church) and keep him there a moment. The Pilar (west hill), the Carmo (east hill), the Rosário (south-west), Santa Efigênia (the diggings, north). Calmed: {calmed} of 4.
+fr Le père Tomasz va vers le peuple : menez-le au parvis de chaque quartier (la croix devant son église) et gardez-l'y un moment. Le Pilar (colline ouest), le Carmo (colline est), le Rosário (sud-ouest), Santa Efigênia (les mines, au nord). Apaisés : {calmed} sur 4.
+
+> Bring Father Tomasz to each churchyard a moment: {calmed} of 4.
+fr Menez le père Tomasz un moment à chaque parvis : {calmed} sur 4.
+
+> Find the conspiracy's two hidden armouries and close them before the signal: {closed} of 2. They look like any house until one of your men stands at its door a moment. The agitators come out of them: your horsemen can ride them down.
+fr Trouvez les deux arsenaux cachés de la conspiration et fermez-les avant le signal : {closed} sur 2. Ils ressemblent à n'importe quelle maison jusqu'à ce qu'un de vos hommes se tienne un moment à la porte. Les agitateurs en sortent : vos cavaliers peuvent les rattraper.
+
+> Find and close the two hidden armouries: {closed} of 2. A man at a door a moment.
+fr Trouvez et fermez les deux arsenaux cachés : {closed} sur 2. Un homme un moment à la porte.
+
+> The conspirators' signal is expected tonight: {clock:signal}.
+fr Le signal des conjurés est attendu cette nuit : {clock:signal}.
+
+> At the Armoury (the lower town, beside the barracks), research the MATCHLOCK and the SOCKET BAYONET before night, then turn on AUTO REFIT there so your Musketeers are fitted.
+fr À l'Armurerie (la ville basse, à côté de la caserne), recherchez le MOUSQUET À MÈCHE et la BAÏONNETTE À DOUILLE avant la nuit, puis activez-y RÉÉQUIP. AUTO pour équiper vos Mousquetaires.
+
+> Armoury: research MATCHLOCK and SOCKET BAYONET, then AUTO REFIT.
+fr Armurerie : recherchez MOUSQUET À MÈCHE et BAÏONNETTE À DOUILLE, puis RÉÉQUIP. AUTO.
+
+> Father Tomasz must live. Hurt, he falls back to the barracks.
+fr Le père Tomasz doit vivre. Blessé, il se replie à la caserne.
+
+> Hold the Royal Foundry House on the square: the gold is in it.
+fr Tenez la Maison royale de la fonte sur la place : l'or est à l'intérieur.
+
+> The rising comes up the stairs to the square, from the Rosário (the Rua Direita), the diggings (the north stair) and the Pilar (the ridge). Hold the stairs with the bayonet: {rising_left} of the rising left.
+fr Le soulèvement monte les escaliers vers la place, depuis le Rosário (la Rua Direita), les mines (l'escalier nord) et le Pilar (la crête). Tenez les escaliers à la baïonnette : il reste {rising_left} insurgés.
+
+> Hold the square's stairs: {rising_left} of the rising left.
+fr Tenez les escaliers de la place : il reste {rising_left} insurgés.
+
+> The miners with picks are no soldiers. Bring Father Tomasz to the Rosário's churchyard (south-west) a moment: the brotherhood's priest may call them home.
+fr Les mineurs armés de pics ne sont pas des soldats. Menez le père Tomasz un moment au parvis du Rosário (sud-ouest) : le prêtre de la confrérie peut les rappeler chez eux.
+
+> The second armoury still stands: the conspiracy's papers are kept in it. Close it.
+fr Le second arsenal est toujours debout : les papiers de la conspiration y sont gardés. Fermez-le.
+
+> Bring the gold to the coast: {gold_out} of {carts_n} carts arrived. The carts take the road east through the gorge. Keep soldiers by every cart: conspirators who stand round a cart with none of yours by it TAKE it.
+fr Amenez l'or à la côte : {gold_out} chariots arrivés sur {carts_n}. Les chariots prennent la route de l'est par la gorge. Gardez des soldats près de chaque chariot : les conjurés qui entourent un chariot sans aucun des vôtres à côté le PRENNENT.
+
+> Gold to the coast: {gold_out} of {carts_n}. Soldiers by every cart.
+fr L'or vers la côte : {gold_out} sur {carts_n}. Des soldats près de chaque chariot.
+
+> The carts leave the Foundry House in {clock:carts}: put an escort with them.
+fr Les chariots quittent la Maison de la fonte dans {clock:carts} : donnez-leur une escorte.
+
+> Men wait on the two rock ledges over the gorge. Send soldiers up the ledges' stairs (from the road, and from the scrub south of it) and clear them before the carts pass: {ledge_left} up there.
+fr Des hommes attendent sur les deux corniches au-dessus de la gorge. Envoyez des soldats par les escaliers des corniches (depuis la route, et depuis les broussailles au sud) et nettoyez-les avant le passage des chariots : {ledge_left} là-haut.
+
+> Take Lieutenant Ramos ALIVE: wear him down, then a man of yours beside him.
+fr Prenez le lieutenant Ramos VIVANT : épuisez-le, puis placez un de vos hommes à côté de lui.
+
+> Raise Vila Rica: walk your agitators to the churchyards and the square. The town's temper: {temper} of {temper_top}.
+fr Soulevez Vila Rica : menez vos agitateurs aux parvis et sur la place. L'humeur de la ville : {temper} sur {temper_top}.
+
+> Or burn the Royal Foundry House at night, or take its gold on the road.
+fr Ou brûlez la Maison royale de la fonte de nuit, ou prenez son or sur la route.
+
+> Minas Gerais, 2772. On the day of the gold tax the Free Assembly's cell means to seize Vila Rica's Royal Foundry House. Father Tomasz, a missionary in Brazil now, and the garrison stand in its way.
+fr Minas Gerais, 2772. Le jour de l'impôt sur l'or, la cellule de l'Assemblée libre compte s'emparer de la Maison royale de la fonte de Vila Rica. Le père Tomasz, désormais missionnaire au Brésil, et la garnison lui barrent la route.
+
+> Captain Meneses' garrison and Father Tomasz, in the gold town of Vila Rica.
+fr La garnison du capitaine Meneses et le père Tomasz, dans la ville de l'or de Vila Rica.
+
+> The Conspiracy
+fr La Conspiration
+
+> The Free Assembly's cell in the mines: Lieutenant Ramos, his militia and the miners he stirs up.
+fr La cellule de l'Assemblée libre dans les mines : le lieutenant Ramos, sa milice et les mineurs qu'il agite.
+
+> Captain Meneses
+fr Capitaine Meneses
+
+> Lieutenant Ramos
+fr Lieutenant Ramos
+
+> A townsman
+fr Un habitant
+
+> After Rome, Tomasz asked to be sent to Brazil. He said the fire would go there next. He was right, as he usually was, and I let him go.
+fr Après Rome, Tomasz a demandé à être envoyé au Brésil. Il disait que le feu irait là ensuite. Il avait raison, comme souvent, et je l'ai laissé partir.
+
+> The gold of the mines paid for my armies. In Vila Rica, the men who dug it had been told that it paid only for my chains.
+fr L'or des mines payait mes armées. À Vila Rica, on avait dit aux hommes qui le creusaient qu'il ne payait que leurs chaînes.
+
+> I was thirty, and I thought I had learnt everything in Lyon. Minas taught me the rest.
+fr J'avais trente ans, et je croyais avoir tout appris à Lyon. Le Minas m'a appris le reste.
+
+> Vila Rica sits on two hills and a ridge, with a church on every height and gold in every stream. The day I came, the derrama was to be read on the square.
+fr Vila Rica s'étend sur deux collines et une crête, avec une église sur chaque hauteur et de l'or dans chaque ruisseau. Le jour de mon arrivée, la derrama devait être lue sur la place.
+
+> The derrama: the gold the town still owed the Crown, collected house by house in one day. I heard it cursed in three languages before I had found my lodging.
+fr La derrama : l'or que la ville devait encore à la Couronne, levé maison par maison en une seule journée. Je l'ai entendue maudire en trois langues avant même d'avoir trouvé où loger.
+
+> I had seen what Virginia's families became when someone stood by them. I meant to stand by these.
+fr J'avais vu ce que devenaient les familles de Virginie quand quelqu'un restait à leurs côtés. Je comptais rester aux côtés de celles-ci.
+
+> I never stopped praying for the road we left them on, in Virginia. I did not mean to leave anyone on a road again.
+fr Je n'ai jamais cessé de prier pour la route où nous les avons laissées, en Virginie. Je ne voulais plus laisser personne sur une route.
+
+> I carried a letter from Lyon in my breviary. Lyon had risen behind us. The Assembly's ink had crossed the sea before I did.
+fr Je portais une lettre de Lyon dans mon bréviaire. Lyon s'était soulevée derrière nous. L'encre de l'Assemblée avait traversé la mer avant moi.
+
+> On the square the Crown's officer reads the decree of the derrama from the steps of the Foundry House. The crowd listens in silence.
+fr Sur la place, l'officier de la Couronne lit le décret de la derrama depuis les marches de la Maison de la fonte. La foule écoute en silence.
+
+> Father, I have fourteen muskets and four horses for a town of thirty thousand. If they rise, I hold the Foundry House and nothing else.
+fr Mon père, j'ai quatorze mousquets et quatre chevaux pour une ville de trente mille âmes. S'ils se soulèvent, je tiens la Maison de la fonte et rien d'autre.
+
+> Then let us keep them from rising, Captain. I will go round the churches. Every quarter has its own, and every church its brotherhood.
+fr Alors empêchons-les de se soulever, capitaine. Je vais faire le tour des églises. Chaque quartier a la sienne, et chaque église sa confrérie.
+
+> And the Assembly's men are somewhere in those houses, with powder. My men will knock on doors. Stand a man at a door and we will know what is behind it.
+fr Et les hommes de l'Assemblée sont quelque part dans ces maisons, avec de la poudre. Mes hommes frapperont aux portes. Postez un homme devant une porte et nous saurons ce qu'il y a derrière.
+
+> Their runners carry the pamphlets from house to house. Ride them down before they reach the churchyards: every one that gets there makes the town angrier.
+fr Leurs coursiers portent les pamphlets de maison en maison. Rattrapez-les avant qu'ils n'atteignent les parvis : chacun qui y parvient met la ville plus en colère.
+
+> One more thing, Father. The Crown sent us an Armoury this year, and it has not been used. If there is fighting on those stairs tonight, I want better locks and bayonets that can stay fixed.
+fr Encore une chose, mon père. La Couronne nous a envoyé une Armurerie cette année, et elle n'a pas servi. S'il y a combat dans ces escaliers cette nuit, je veux de meilleures platines et des baïonnettes qui restent au canon.
+
+> Matchlocks and socket bayonets. Now the men must go to the Armoury to be fitted: turn on AUTO REFIT and send them by.
+fr Mousquets à mèche et baïonnettes à douille. Maintenant, les hommes doivent aller à l'Armurerie pour être équipés : activez RÉÉQUIP. AUTO et faites-les passer.
+
+> The pamphlets were printed on the Lyon type. The last of it, the printer swore. The ink was still wet.
+fr Les pamphlets étaient imprimés avec les caractères de Lyon. Les derniers, avait juré l'imprimeur. L'encre était encore fraîche.
+
+> The pamphlets were printed on the Lyon type. Lyon still prints.
+fr Les pamphlets étaient imprimés avec les caractères de Lyon. Lyon imprime toujours.
+
+> ROME BURNED AND THE CHURCH DID NOT FALL, said the pamphlet. THE NEXT FIRE WILL BE OURS. Half the town had read it.
+fr ROME A BRÛLÉ ET L'ÉGLISE N'EST PAS TOMBÉE, disait le pamphlet. LE PROCHAIN FEU SERA LE NÔTRE. La moitié de la ville l'avait lu.
+
+> Varenne's face was on every pamphlet, drawn as a saint. I had asked for his life in Paris. They had made his death into a banner.
+fr Le visage de Varenne était sur chaque pamphlet, dessiné comme celui d'un saint. J'avais demandé sa vie à Paris. Ils avaient fait de sa mort une bannière.
+
+> The printer's mark from Lyon was on the pamphlets, and Captain Meneses' men knew it. One house printed nothing but it had the same ink on its step.
+fr La marque de l'imprimeur de Lyon figurait sur les pamphlets, et les hommes du capitaine Meneses la connaissaient. Une maison n'imprimait rien, mais elle avait la même encre sur son seuil.
+
+> The Pilar's people are shopkeepers and clerks. I told them that a tax can be argued, and a rising cannot be taken back. They went home to argue.
+fr Les gens du Pilar sont boutiquiers et commis. Je leur ai dit qu'un impôt se discute, et qu'un soulèvement ne se reprend pas. Ils sont rentrés chez eux pour discuter.
+
+> At the Carmo the masters of the mines asked me whose side the Church was on. I said: on the side of the souls in this square, all of them.
+fr Au Carmo, les maîtres des mines m'ont demandé de quel côté était l'Église. J'ai répondu : du côté des âmes sur cette place, toutes.
+
+> The Rosário is the miners' own church, built with their own gold dust. They knew the tax better than any officer. I listened before I spoke.
+fr Le Rosário est l'église des mineurs eux-mêmes, bâtie avec leur propre poussière d'or. Ils connaissaient l'impôt mieux que n'importe quel officier. J'ai écouté avant de parler.
+
+> In the diggings they had pamphlets under every stone. I read one aloud to them, slowly, and asked who would pay for it when the soldiers came. Nobody answered.
+fr Dans les mines, ils avaient des pamphlets sous chaque pierre. Je leur en ai lu un à voix haute, lentement, et j'ai demandé qui le paierait quand viendraient les soldats. Personne n'a répondu.
+
+> The quarter is calm. Its temper falls.
+fr Le quartier est calme. Son humeur retombe.
+
+> Four churches, four sermons, and by the last one my voice was a croak. The town was quiet. The Captain said that was what worried him.
+fr Quatre églises, quatre sermons, et au dernier je n'avais plus qu'un filet de voix. La ville était calme. Le capitaine disait que c'était bien ce qui l'inquiétait.
+
+> A woman of the Rosário came to me after the rosary. Strangers carry powder into a house with its shutters always closed. I sent word to the Captain.
+fr Une femme du Rosário est venue me voir après le chapelet. Des inconnus portent de la poudre dans une maison aux volets toujours fermés. J'ai prévenu le capitaine.
+
+> There, a runner with a bundle of pamphlets! He is making for a churchyard. Ride him down.
+fr Là, un coursier avec une liasse de pamphlets ! Il file vers un parvis. Rattrapez-le.
+
+> Behind the door: barrels of powder, muskets in straw, and men who reach for them.
+fr Derrière la porte : des barils de poudre, des mousquets dans la paille, et des hommes qui s'en saisissent.
+
+> An armoury! Break it open and burn what is in it.
+fr Un arsenal ! Enfoncez-le et brûlez ce qu'il contient.
+
+> An armoury is closed. The muskets in it will not be fired tonight.
+fr Un arsenal est fermé. Ses mousquets ne tireront pas cette nuit.
+
+> Father! The house with the shutters always closed: men go in at night and nobody comes out. I have marked it for you.
+fr Mon père ! La maison aux volets toujours fermés : des hommes y entrent la nuit et personne ne ressort. Je vous l'ai marquée.
+
+> Shutters close along the Rua Direita. Men gather at the fountains and stop talking when soldiers pass.
+fr Les volets se ferment le long de la Rua Direita. Les hommes se rassemblent aux fontaines et se taisent quand passent les soldats.
+
+> Stones fly at the tax collectors in the lower town. Vila Rica is close to rising.
+fr Des pierres volent sur les collecteurs dans la ville basse. Vila Rica est près de se soulever.
+
+> Father, one more stone and this town goes up. Get to the churches. My riders will see to the runners.
+fr Mon père, encore une pierre et cette ville s'embrase. Allez aux églises. Mes cavaliers s'occupent des coursiers.
+
+> Vila Rica rises. The Assembly's flag goes up over the Rosário and the garrison is driven down to the barracks.
+fr Vila Rica se soulève. Le drapeau de l'Assemblée monte sur le Rosário et la garnison est repoussée jusqu'à la caserne.
+
+> Both of their armouries closed! They know they are found. They will give the signal now, tonight. Get the men in hand.
+fr Leurs deux arsenaux sont fermés ! Ils se savent découverts. Ils donneront le signal maintenant, cette nuit. Rassemblez les hommes.
+
+> In the second armoury we found a ledger. The muskets had been paid for in coin from the south, through the agents of a guild of clockmakers. I read the page twice to be sure of it.
+fr Dans le second arsenal, nous avons trouvé un registre. Les mousquets avaient été payés en monnaie du sud, par les agents d'une guilde d'horlogers. J'ai lu la page deux fois pour en être sûr.
+
+> Concórdia, the ledger said: the clockmakers' city on the southern highlands. Metal went one way and coin came back the other, all entered in a clerk's neat hand.
+fr Concórdia, disait le registre : la ville des horlogers sur les hauts plateaux du sud. Le métal partait dans un sens et la monnaie revenait dans l'autre, le tout inscrit de la main soignée d'un commis.
+
+> Night. A bell rings from the wrong church at the wrong hour: the signal.
+fr La nuit. Une cloche sonne à la mauvaise église, à la mauvaise heure : le signal.
+
+> Vila Rica! The gold is yours, not Lisbon's, not Rome's! Up, and take the Foundry House!
+fr Vila Rica ! L'or est à vous, pas à Lisbonne, pas à Rome ! Debout, et prenez la Maison de la fonte !
+
+> There it is. They will come up the stairs to the square from below and along the ridge. Hold the stairs, bayonets fixed. Not one of them on the square.
+fr Le voilà. Ils monteront vers la place par les escaliers d'en bas et le long de la crête. Tenez les escaliers, baïonnette au canon. Pas un seul d'entre eux sur la place.
+
+> The miners with them have picks, not muskets. They are not soldiers, Captain. Some of them sang at the Rosário this morning.
+fr Les mineurs avec eux ont des pics, pas des mousquets. Ce ne sont pas des soldats, capitaine. Certains chantaient au Rosário ce matin.
+
+> Then go and get them back, Father, if you can. My men will hold the stairs either way.
+fr Alors allez les reprendre, mon père, si vous le pouvez. Mes hommes tiendront les escaliers quoi qu'il arrive.
+
+> More of them along the ridge street, from the Pilar.
+fr D'autres arrivent par la rue de la crête, depuis le Pilar.
+
+> I stood in the Rosário's churchyard, rang its own bell at the right hour, and called the brotherhood man by man. Most of them came down.
+fr Je me suis tenu sur le parvis du Rosário, j'ai sonné sa propre cloche à la bonne heure et j'ai appelé la confrérie homme par homme. La plupart sont descendus.
+
+> The miners lower their picks and go home behind the brotherhood's banner.
+fr Les mineurs baissent leurs pics et rentrent chez eux derrière la bannière de la confrérie.
+
+> They have a gun up there! They took it from the militia's store. Get the dragoons onto the ridge before it fires on the square.
+fr Ils ont un canon là-haut ! Ils l'ont pris au dépôt de la milice. Envoyez les dragons sur la crête avant qu'il ne tire sur la place.
+
+> Once more, up the Rua Direita! Every man who can still stand!
+fr Encore une fois, en haut de la Rua Direita ! Tous les hommes qui tiennent encore debout !
+
+> Here comes Ramos himself, from the Rosário, up the broad stair. Everyone to the south stair!
+fr Voici Ramos en personne, depuis le Rosário, par le grand escalier. Tous à l'escalier sud !
+
+> Riders behind us, out of the hollow over the east ford! They are after the carts. Keep men by them!
+fr Des cavaliers derrière nous, sortis du creux au-delà du gué de l'est ! Ils en veulent aux chariots. Gardez des hommes près d'eux !
+
+> Bayonets! Hold the top of the stairs, and let them climb to you.
+fr Baïonnettes ! Tenez le haut des escaliers, et laissez-les monter jusqu'à vous.
+
+> Enough! Back, back to the gorge! The gold still has to leave this town, and there is only one road.
+fr Assez ! En arrière, vers la gorge ! L'or doit encore quitter cette ville, et il n'y a qu'une route.
+
+> The rising breaks on the stairs. What is left of it runs into the dark.
+fr Le soulèvement se brise sur les escaliers. Ce qu'il en reste s'enfuit dans le noir.
+
+> The Royal Foundry House burns, and the gold with it.
+fr La Maison royale de la fonte brûle, et l'or avec elle.
+
+> I am hit. Do not stop for me, Captain.
+fr Je suis touché. Ne vous arrêtez pas pour moi, capitaine.
+
+> Dawn over the hills. Smoke over the Rosário, and the gold still in the Foundry House.
+fr L'aube sur les collines. De la fumée sur le Rosário, et l'or toujours dans la Maison de la fonte.
+
+> The Governor's order: the gold goes to the coast today, before they try again. Four carts, one road, through the gorge.
+fr L'ordre du gouverneur : l'or part pour la côte aujourd'hui, avant qu'ils ne recommencent. Quatre chariots, une route, par la gorge.
+
+> If I were Ramos, I would wait on the rocks above the gorge. Send men up the ledges' stairs before the carts go in, and keep a few by every cart.
+fr Si j'étais Ramos, j'attendrais sur les rochers au-dessus de la gorge. Envoyez des hommes par les escaliers des corniches avant que les chariots n'y entrent, et gardez-en quelques-uns près de chaque chariot.
+
+> I asked to ride with the gold. The Captain thought I meant to guard it. I meant to bury whoever died on that road.
+fr J'ai demandé à accompagner l'or. Le capitaine a cru que je voulais le garder. Je voulais enterrer ceux qui mourraient sur cette route.
+
+> The gold carts roll down the Rua Direita and take the road east.
+fr Les chariots d'or descendent la Rua Direita et prennent la route de l'est.
+
+> Now! Off the rocks! Take the carts, never mind the soldiers!
+fr Maintenant ! Descendez des rochers ! Prenez les chariots, laissez les soldats !
+
+> There he is, Ramos himself, on the road ahead! Take him alive if you can: the Governor will want his names.
+fr Le voilà, Ramos en personne, sur la route devant ! Prenez-le vivant si vous pouvez : le gouverneur voudra ses noms.
+
+> A gold cart is taken. The conspirators drive it back for the east ford.
+fr Un chariot d'or est pris. Les conjurés le ramènent vers le gué de l'est.
+
+> After it! Get round that cart before it crosses the ford and it is ours again.
+fr Après lui ! Encerclez ce chariot avant qu'il ne passe le gué et il sera de nouveau à nous.
+
+> The cart is the Crown's again and turns back for the coast.
+fr Le chariot est de nouveau à la Couronne et repart vers la côte.
+
+> A gold cart is through the gorge, on the road to the coast.
+fr Un chariot d'or a passé la gorge, sur la route de la côte.
+
+> It is lost here. South, to the free city! They will want a man who knows the mines.
+fr Tout est perdu ici. Au sud, vers la ville libre ! Ils voudront un homme qui connaît les mines.
+
+> He is running for the hollow beyond the east ford! Catch him before he is across!
+fr Il court vers le creux au-delà du gué de l'est ! Attrapez-le avant qu'il ne traverse !
+
+> Do it quickly, then. The mines will remember me.
+fr Faites vite, alors. Les mines se souviendront de moi.
+
+> He asked me to hear his confession before they took him to the Governor. I heard it sitting on a cart wheel, with a dragoon standing off out of earshot. That is all I will say of it.
+fr Il m'a demandé de l'entendre en confession avant qu'on ne le mène au gouverneur. Je l'ai entendu assis sur une roue de chariot, un dragon posté assez loin pour ne rien entendre. C'est tout ce que j'en dirai.
+
+> Ramos is across the ford and gone into the scrub, south.
+fr Ramos a passé le gué et disparu dans les broussailles, au sud.
+
+> The gold is on the coast road. Vila Rica is the King's.
+fr L'or est sur la route de la côte. Vila Rica est au Roi.
+
+> Not one cart reached the coast. The gold of Vila Rica will buy muskets for the next rising.
+fr Pas un chariot n'a atteint la côte. L'or de Vila Rica achètera des mousquets pour le prochain soulèvement.
+
+> Today they read their derrama on our square. Tonight we ring the bell. Walk the pamphlets to the churchyards; let the town hear it.
+fr Aujourd'hui ils lisent leur derrama sur notre place. Ce soir nous sonnons la cloche. Portez les pamphlets aux parvis ; que la ville l'entende.
+
+> Our armouries hide among the houses until a soldier knocks. Keep them hidden: the agitators come out of them.
+fr Nos armureries se cachent parmi les maisons jusqu'à ce qu'un soldat frappe. Gardez-les cachées : les agitateurs en sortent.
+
+> The gold went down to the coast and across the sea, and Vila Rica paid its derrama. I stayed a year among the miners.
+fr L'or est descendu jusqu'à la côte puis a traversé la mer, et Vila Rica a payé sa derrama. Je suis resté un an parmi les mineurs.
+
+> The town stayed quiet after. The brotherhoods remembered who had come to their churches before the bell rang.
+fr La ville est restée calme ensuite. Les confréries se souvenaient de qui était venu dans leurs églises avant que la cloche ne sonne.
+
+> The town was quiet after, with a dragoon on every corner. The Captain asked the Governor for more men every year after that, and got them.
+fr La ville est restée calme ensuite, avec un dragon à chaque coin de rue. Le capitaine a demandé chaque année plus d'hommes au gouverneur, et les a obtenus.
+
+> Ramos was tried at Vila Rica. I wrote to the King for his life, as I had for Varenne's.
+fr Ramos fut jugé à Vila Rica. J'ai écrit au Roi pour sa vie, comme je l'avais fait pour celle de Varenne.
+
+> Ramos was never found. Years later I heard his name again, from the south, from the city of gears.
+fr On n'a jamais retrouvé Ramos. Des années plus tard j'ai de nouveau entendu son nom, venu du sud, de la ville des engrenages.
+
+> I baptised forty children in Vila Rica that year, and buried eleven of the men who had come up those stairs.
+fr Cette année-là j'ai baptisé quarante enfants à Vila Rica, et enterré onze des hommes qui avaient monté ces escaliers.
+
+> I signed Ramos' sentence and Tomasz' letter lay beside it. I commuted it to exile. You may judge whether I learnt from Paris.
+fr J'ai signé la sentence de Ramos, la lettre de Tomasz posée à côté. Je l'ai commuée en exil. À vous de juger si Paris m'avait appris quelque chose.
+
+> The gold reached Lisbon. Ramos reached the city of gears. I was to hear of both again.
+fr L'or a atteint Lisbonne. Ramos a atteint la ville des engrenages. Je devais entendre reparler des deux.
+
+> The mines stayed mine. I did not lower the tax, and I have wondered since whether I should have. Tomasz never told me. He sent me the names of the dead instead.
+fr Les mines sont restées miennes. Je n'ai pas baissé l'impôt, et je me suis demandé depuis si j'aurais dû. Tomasz ne me l'a jamais dit. Il m'a plutôt envoyé les noms des morts.
+
+> Three hundred names. I still have the list.
+fr Trois cents noms. J'ai toujours la liste.
+
+> The Assembly took the Foundry House and proclaimed its republic of the mines. That is not how it went. The gold reached the coast.
+fr L'Assemblée a pris la Maison de la fonte et proclamé sa république des mines. Ce n'est pas ainsi que cela s'est passé. L'or a atteint la côte.
+
+> For one night Vila Rica belonged to the men who dug it. They will not forget it, whatever comes.
+fr Pendant une nuit, Vila Rica a appartenu aux hommes qui la creusaient. Ils ne l'oublieront pas, quoi qu'il arrive.
+
+> Rome, the present. The King tells it; the Cardinal remembers.
+fr Rome, aujourd'hui. Le Roi raconte ; le cardinal se souvient.
+
+> Vila Rica, Minas Gerais, 2772: the gold town on its hills.
+fr Vila Rica, Minas Gerais, 2772 : la ville de l'or sur ses collines.
+
+> The derrama read on the square.
+fr La derrama lue sur la place.
+
+> The night of the signal: the stairs.
+fr La nuit du signal : les escaliers.
+
+> The gold road through the gorge.
+fr La route de l'or par la gorge.
+
+> Minas Gerais, 2772. In Vila Rica, the gold town, the Crown reads the derrama today: the gold tax owed, collected in one day. The Free Assembly's cell means to use it.
+fr Minas Gerais, 2772. À Vila Rica, la ville de l'or, la Couronne lit aujourd'hui la derrama : l'impôt sur l'or dû, perçu en un seul jour. La cellule de l'Assemblée libre compte s'en servir.
+
+> Keep the town's temper down: Father Tomasz goes to each quarter's church, your horsemen ride down the agitators, your men find the two hidden armouries.
+fr Gardez la colère de la ville basse : le père Tomasz va à l'église de chaque quartier, vos cavaliers rattrapent les agitateurs, vos hommes trouvent les deux armureries cachées.
+
+> At night hold the Royal Foundry House on the square. At dawn take its gold to the coast through the gorge.
+fr La nuit, tenez la Maison royale de la fonte sur la place. À l'aube, menez son or à la côte par la gorge.
+
+> Minas Gerais, 2772. You lead the Free Assembly's cell in Vila Rica under Lieutenant Ramos. Today the Crown reads its derrama on the square.
+fr Minas Gerais, 2772. Vous menez la cellule de l'Assemblée libre à Vila Rica sous les ordres du lieutenant Ramos. Aujourd'hui la Couronne lit sa derrama sur la place.
+
+> Raise the town with your agitators, burn the Royal Foundry House on the night of the signal, or take its gold on the road to the coast.
+fr Soulevez la ville avec vos agitateurs, brûlez la Maison royale de la fonte la nuit du signal, ou prenez son or sur la route de la côte.
+
+> The gold of Vila Rica
+fr L'or de Vila Rica
+
+> Vila Rica held. {gold_out} of {carts_n} gold carts reached the coast; {calmed} of 4 quarters were calmed before the signal.
+fr Vila Rica a tenu. {gold_out} chariots d'or sur {carts_n} ont atteint la côte ; {calmed} quartiers sur 4 ont été calmés avant le signal.
+
+> The mines are quiet.
+fr Les mines sont calmes.
+
+> The mines are quiet only under the bayonet.
+fr Les mines ne sont calmes que sous la baïonnette.
+
+> Lieutenant Ramos was taken alive.
+fr Le lieutenant Ramos a été pris vivant.
+
+> Lieutenant Ramos escaped south.
+fr Le lieutenant Ramos s'est enfui au sud.
+
+> The conspiracy's ledger was read: its muskets were paid with a southern guild's gold.
+fr Le registre de la conjuration a été lu : ses mousquets étaient payés avec l'or d'une guilde du sud.
+
+> The republic of the mines
+fr La république des mines
+
+> The conspiracy took Vila Rica for a night.
+fr La conjuration a pris Vila Rica pour une nuit.
+
+> WHERE THE ARMOURIES HIDE
+fr OÙ SE CACHENT LES ARMURERIES
+
+> Hidden armoury
+fr Armurerie cachée
+
+> NEW: THE ARMOURY. The garrison's own, in the lower town: it researches better muskets and bayonets for the Musketeers. Pick it to see what it teaches.
+fr NOUVEAU : L'ARMURERIE. Celle de la garnison, dans la ville basse : elle recherche de meilleurs mousquets et baïonnettes pour les Mousquetaires. Sélectionnez-la pour voir ce qu'elle enseigne.
+
+> NEW: THE MATCHLOCK. Research it at the Armoury: the Musketeers reload faster. Men already in the ranks get it by a REFIT: turn on AUTO REFIT on the Armoury and idle men near it go to be fitted.
+fr NOUVEAU : LE MOUSQUET À MÈCHE. Recherchez-le à l'Armurerie : les Mousquetaires rechargent plus vite. Les hommes déjà dans les rangs l'obtiennent par un RÉÉQUIPEMENT : activez RÉÉQUIP. AUTO à l'Armurerie et les hommes inactifs à proximité vont s'y faire équiper.
+
+> NEW: THE SOCKET BAYONET. Research it at the Armoury: the bayonet hits harder and quicker, and the musket can still fire with it fixed. On the town's stairs, where the fighting is close, it decides the night.
+fr NOUVEAU : LA BAÏONNETTE À DOUILLE. Recherchez-la à l'Armurerie : la baïonnette frappe plus fort et plus vite, et le mousquet peut encore tirer avec elle au canon. Dans les escaliers de la ville, où l'on se bat au corps à corps, elle décide de la nuit.
+
+> A missionary in Brazil since the Council of Rome, sent to the gold country.
+fr Missionnaire au Brésil depuis le concile de Rome, envoyé au pays de l'or.
+
+> Captain Luís de Meneses, of the Governor's dragoons, commanding Vila Rica's garrison.
+fr Le capitaine Luís de Meneses, des dragons du gouverneur, commandant la garnison de Vila Rica.
+
+> Lieutenant Inácio Ramos, the Free Assembly's man in the mines: an orator with a pistol.
+fr Le lieutenant Inácio Ramos, l'homme de l'Assemblée libre dans les mines : un orateur armé d'un pistolet.
+
+> A conspirator of the Free Assembly's cell, with a musket paid for in southern gold.
+fr Un conjuré de la cellule de l'Assemblée libre, avec un mousquet payé en or du sud.
+
+> One of Varenne's martyrs: he carries the dead orator's face on his sleeve.
+fr Un des martyrs de Varenne : il porte le visage de l'orateur mort sur sa manche.
+
+> A miner of Vila Rica with a pick, angry at the tax.
+fr Un mineur de Vila Rica avec une pioche, en colère contre l'impôt.
+
+> An agitator of the Assembly with a bundle of pamphlets.
+fr Un agitateur de l'Assemblée avec une liasse de pamphlets.
+
+> A townsman of Vila Rica.
+fr Un habitant de Vila Rica.
+
+> The militia's field gun, taken by the conspirators from its store.
+fr Le canon de campagne de la milice, sorti de son dépôt par les conjurés.
+
+> A rider of the mule trains of the mines, gone over to the conspiracy.
+fr Un muletier des convois des mines, passé à la conjuration.
+
+> Tomasz wrote from Minas: the gold went down to the coast, and he stayed behind with the miners.
+fr Tomasz a écrit du Minas : l'or est descendu jusqu'à la côte, et il est resté avec les mineurs.
+
+> He sent me the names of the dead of both sides, and asked me to pray for all of them. I did.
+fr Il m'a envoyé les noms des morts des deux camps, et m'a demandé de prier pour tous. Je l'ai fait.
+
+> The lieutenant who led them went south. Remember the city of gears; we will come back to it.
+fr Le lieutenant qui les menait est parti au sud. Souvenez-vous de la ville des engrenages ; nous y reviendrons.
+
+> In Minas I learnt that a sermon is the easy part. Staying afterwards is the work.
+fr Dans le Minas, j'ai appris que le sermon est la partie facile. Rester ensuite, voilà le travail.
+
+> I still have the list of the dead from that night. I read it every year on the feast of the Rosary.
+fr J'ai toujours la liste des morts de cette nuit-là. Je la lis chaque année à la fête du Rosaire.
+

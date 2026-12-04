@@ -1,0 +1,63 @@
+> Spring Ballista
+fr Baliste à ressort
+
+> A bolt thrower on cog wheels: its spring fires a giant screw in a straight line that goes THROUGH its target into one or two behind it. Hard on armoured units and buildings, poor against swarms of light units, and it cannot shoot anything closer than 2 tiles or in the air. No set-up: it fires as soon as it stops, and on the move at what is ahead of it, but the spring is wound again only while it stands (a slow reload). One Winder is built in; up to 4 more can BOARD it: each makes it reload and move 10% faster. They push it and crank it, and they can be shot. Made at the Light Works once an Escapement works. Costs Tension.
+fr Un lance-traits sur roues dentées : son ressort tire une vis géante en ligne droite qui TRAVERSE sa cible et frappe une ou deux autres derrière. Redoutable contre les unités blindées et les bâtiments, faible contre les essaims d'unités légères, et elle ne peut rien viser à moins de 2 cases ni en l'air. Pas de mise en batterie : elle tire dès qu'elle s'arrête, et en marche sur ce qui est devant elle, mais le ressort ne se remonte que tant qu'elle est à l'arrêt (rechargement lent). Un Remonteur est intégré ; jusqu'à 4 autres peuvent MONTER À BORD : chacun la fait recharger et avancer 10 % plus vite. Ils la poussent et tournent la manivelle, et on peut leur tirer dessus. Produite à l'Atelier léger une fois un Échappement en marche. Coûte de la Tension.
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Spring Ballistas, Great Winders, Netters and Pendulums once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension; a Pendulum only while the Works runs on its BIG gear). It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+fr La caserne de l'Horlogerie : une longue halle qui assemble des Soldats-horloges sur une chaîne suspendue, et des Sauteurs, Balistes à ressort, Grands Remonteurs, Rétiaires et Pendules une fois un Échappement en marche et l'anneau d'engrenages d'un Grand Ressort engrené avec le sien (ils coûtent de la Tension ; un Pendule seulement tant que l'Atelier tourne sur son GRAND engrenage). Il recherche MUR DE BOUCLIERS (le BOUCLIER EN AVANT des Soldats-horloges ; en Tension aussi). Doit rester lié au champ d'engrenages.
+
+> LOAD CREW
+fr EMBARQUER
+
+> UNLOAD CREW
+fr DÉBARQUER
+
+> Then tap Winders (4 at most): they crew the Spring Ballista, each +10% reload and move speed. Winders selected with it climb on at once.
+fr Touchez ensuite des Remonteurs (4 au plus) : ils servent la Baliste à ressort, chacun +10 % de rechargement et de vitesse. Les Remonteurs sélectionnés avec elle montent aussitôt.
+
+> Its crew step off where they stand (its own built-in Winder stays).
+fr Son équipage descend là où il se trouve (son propre Remonteur intégré reste).
+
+> These Winders crew your nearest Spring Ballista with room: they push it and crank it (each +10% reload and move speed), and can be shot.
+fr Ces Remonteurs servent votre Baliste à ressort la plus proche ayant de la place : ils la poussent et tournent la manivelle (chacun +10 % de rechargement et de vitesse), et on peut leur tirer dessus.
+
+> The Winders walk over and take their places: each pushes and cranks.
+fr Les Remonteurs s'y rendent et prennent leur poste : chacun pousse et tourne la manivelle.
+
+> Tap the Winders to take on as crew.
+fr Touchez les Remonteurs à prendre comme équipage.
+
+> The crew is full.
+fr L'équipage est complet.
+
+> No crew aboard (only its own man).
+fr Personne à bord (seulement son propre homme).
+
+> They crew your nearest Spring Ballista.
+fr Ils servent votre Baliste à ressort la plus proche.
+
+> Every Ballista's crew is full.
+fr L'équipage de chaque Baliste est complet.
+
+> Only Winders crew a Spring Ballista.
+fr Seuls les Remonteurs servent une Baliste à ressort.
+
+> The Ballista's crew is full (%d Winders and its own).
+fr L'équipage de la Baliste est complet (%d Remonteurs et le sien).
+
+> They can't reach the Ballista.
+fr Ils ne peuvent pas atteindre la Baliste.
+
+> Loaded. Crew %d of %d (+%d%% reload and speed).
+fr Chargée. Équipage %d sur %d (+%d %% de rechargement et de vitesse).
+
+> Winding stops while it moves (%d s left). Crew %d of %d (+%d%% reload and speed).
+fr Le remontage s'arrête pendant qu'elle avance (reste %d s). Équipage %d sur %d (+%d %% de rechargement et de vitesse).
+
+> Winding the spring: %d s. Crew %d of %d (+%d%% reload and speed).
+fr Remontage du ressort : %d s. Équipage %d sur %d (+%d %% de rechargement et de vitesse).
+
+> crew %d
+fr équipage %d
+

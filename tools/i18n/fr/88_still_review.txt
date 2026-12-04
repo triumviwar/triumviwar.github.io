@@ -1,0 +1,138 @@
+> STILLS VIEWER
+fr VISIONNEUSE D'IMAGES
+
+> SHOW PICTURE REPORT BUTTON
+fr BOUTON DE SIGNALEMENT D'IMAGE
+
+> A small flag on the campaign's paintings: report something that looks wrong in the picture in front of you. Your report stays on this device; nothing is sent by itself.
+fr Un petit drapeau sur les peintures de la campagne : signalez ce qui semble faux dans l'image devant vous. Votre signalement reste sur cet appareil ; rien n'est envoyé tout seul.
+
+> Report a problem in this picture
+fr Signaler un problème dans cette image
+
+> Draw round what looks wrong in this picture, pick what kind of problem it is and write what it should be instead. Nothing is sent by itself: you copy the report and post it yourself.
+fr Entourez ce qui semble faux dans cette image, choisissez le type de problème et écrivez ce qu'il faudrait à la place. Rien n'est envoyé tout seul : vous copiez le signalement et le publiez vous-même.
+
+> ‹ PREVIOUS
+fr ‹ PRÉCÉDENT
+
+> NEXT ›
+fr SUIVANT ›
+
+> DRAW A MARK
+fr TRACER UNE MARQUE
+
+> OVAL
+fr OVALE
+
+> LASSO
+fr LASSO
+
+> MARKS
+fr MARQUES
+
+> EXTRA OR MISSING LIMB
+fr MEMBRE EN TROP OU MANQUANT
+
+> WRONG HANDS OR FINGERS
+fr MAINS OU DOIGTS FAUX
+
+> FACE
+fr VISAGE
+
+> EXTRA OR MISSING WEAPON
+fr ARME EN TROP OU MANQUANTE
+
+> WRONG UNIFORM OR COLOUR
+fr UNIFORME OU COULEUR FAUX
+
+> WRONG ERA OR OBJECT
+fr ÉPOQUE OU OBJET FAUX
+
+> TEXT OR LETTERING
+fr TEXTE OU LETTRAGE
+
+> CREATURE ANATOMY
+fr ANATOMIE DE CRÉATURE
+
+> PERSPECTIVE OR SCALE
+fr PERSPECTIVE OU ÉCHELLE
+
+> WHAT IT SHOULD BE INSTEAD
+fr CE QU'IL FAUDRAIT À LA PLACE
+
+> For example: two hands on the musket, not three
+fr Par exemple : deux mains sur le mousquet, pas trois
+
+> What should it be instead?
+fr Que faudrait-il à la place ?
+
+> DELETE THIS MARK
+fr SUPPRIMER CETTE MARQUE
+
+> SAVE REPORT
+fr ENREGISTRER
+
+> OPEN THE DISCORD
+fr OUVRIR LE DISCORD
+
+> EXPORT ALL REPORTS
+fr TOUT EXPORTER
+
+> Keys: B box, O oval, L lasso, M move, F fit, Delete removes the chosen mark, Esc closes.
+fr Touches : B cadre, O ovale, L lasso, M déplacer, F ajuster, Suppr retire la marque choisie, Esc ferme.
+
+> Nothing marked: nothing kept.
+fr Rien de marqué : rien de gardé.
+
+> Saved: %s
+fr Sauvegardé : %s
+
+> Thank you! Your report is kept on this device. Press COPY REPORT, then post it on our Discord with the saved picture.
+fr Merci ! Votre signalement est gardé sur cet appareil. Appuyez sur COPIER LE SIGNALEMENT, puis publiez-le sur notre Discord avec l'image sauvegardée.
+
+> The report is copied: paste it where you like.
+fr Le signalement est copié : collez-le où vous voulez.
+
+> Thank you! Paste the report on our Discord with the saved picture.
+fr Merci ! Collez le signalement sur notre Discord avec l'image sauvegardée.
+
+> %d reports exported to %s (the text of them all is copied too).
+fr %d signalements exportés vers %s (le texte de tous est aussi copié).
+
+> No marks yet: pick BOX, OVAL or LASSO and draw round a problem on the picture.
+fr Aucune marque pour l'instant : choisissez CADRE, OVALE ou LASSO et entourez un problème sur l'image.
+
+> MARK %d
+fr MARQUE %d
+
+> REVIEWED ✓
+fr VÉRIFIÉE ✓
+
+> MARK AS REVIEWED
+fr MARQUER VÉRIFIÉE
+
+> This picture is not in the game.
+fr Cette image n'est pas dans le jeu.
+
+> The stills viewer is switched off in this build.
+fr La visionneuse d'images est désactivée dans cette version.
+
+> EXPORT ALL
+fr TOUT EXPORTER
+
+> For the designer only (removed at release). Open a still to mark what the painter got wrong: draw round it, pick the kind of problem and write what you want instead. EXPORT ALL gathers every report for Claude.
+fr Pour le concepteur seulement (retiré à la sortie). Ouvrez une image pour marquer ce que le peintre a raté : entourez-le, choisissez le type de problème et écrivez ce que vous voulez à la place. TOUT EXPORTER rassemble tous les signalements pour Claude.
+
+> UNMARKED
+fr SANS MARQUE
+
+> REVIEWED
+fr VÉRIFIÉES
+
+> %d stills · %d marked · %d reviewed
+fr %d images · %d marquées · %d vérifiées
+
+> No still fits this filter.
+fr Aucune image pour ce filtre.
+

@@ -1,0 +1,114 @@
+> Bigger Clutch
+fr Ponte accrue
+
+> Pack Hunt
+fr Chasse en meute
+
+> Battering Horns
+fr Cornes de bélier
+
+> Slither
+fr Glissement
+
+> Long Spit
+fr Crachat lointain
+
+> Updraft
+fr Courant ascendant
+
+> Quick Roots
+fr Racines rapides
+
+> Swamp Mending
+fr Soin du marais
+
+> Raptors hatch three to an egg instead of two. The egg costs more (75 food for three), so each Raptor costs the same: more Raptors from each egg, not cheaper ones.
+fr Les Raptors éclosent par trois au lieu de deux. L'œuf coûte plus (75 nourriture pour trois), donc chaque Raptor coûte pareil : plus de Raptors par œuf, pas des Raptors moins chers.
+
+> Raptors, Tyrant Challengers and the Tyrant Sire run faster: a Raptor from 92 to 124 (then it outruns horses), a Tyrant Challenger from 84 to 98, the Tyrant Sire from 64 to 75.
+fr Les Raptors, Prétendants tyrans et le Géniteur tyran courent plus vite : un Raptor de 92 à 124 (il distance alors les chevaux), un Prétendant tyran de 84 à 98, le Géniteur tyran de 64 à 75.
+
+> The Brutes' horns grow into rams: they hit buildings, walls and gates harder (x3.5 instead of x2.5).
+fr Les cornes des Brutes deviennent des béliers : elles frappent plus fort bâtiments, murs et portes (x3.5 au lieu de x2.5).
+
+> Spitters hatch three to an egg instead of two. The egg costs more (135 food and 8 spoils for three), so each Spitter costs the same: more Spitters from each egg, not cheaper ones.
+fr Les Cracheurs éclosent par trois au lieu de deux. L'œuf coûte plus (135 nourriture et 8 dépouilles pour trois), donc chaque Cracheur coûte pareil : plus de Cracheurs par œuf, pas des Cracheurs moins chers.
+
+> Spitters and Venom Challengers move about 15% faster: a Spitter from 68 to 78, a Venom Challenger from 58 to 67.
+fr Les Cracheurs et Prétendants venimeux se déplacent environ 15% plus vite : un Cracheur de 68 à 78, un Prétendant venimeux de 58 à 67.
+
+> Spitters and Venom Challengers spit as far as a Musketeer shoots: from 165 to 190.
+fr Les Cracheurs et Prétendants venimeux crachent aussi loin que tire un Mousquetaire : de 165 à 190.
+
+> Hatchlings hatch three to an egg instead of two. The egg costs more (120 food and 15 spoils for three), so each Hatchling costs the same: more Hatchlings from each egg, not cheaper ones.
+fr Les Vouivreaux éclosent par trois au lieu de deux. L'œuf coûte plus (120 nourriture et 15 dépouilles pour trois), donc chaque Vouivreau coûte pareil : plus de Vouivreaux par œuf, pas des Vouivreaux moins chers.
+
+> Hatchlings, Storm Challengers and the Storm Sire ride the warm air: about 15% faster while flying (Hatchlings from 132 to 152, a Storm Challenger from 120 to 138, the Storm Sire from 110 to 127).
+fr Les Vouivreaux, Prétendants des tempêtes et le Géniteur des tempêtes profitent de l'air chaud : environ 15% plus rapides en vol (Vouivreaux de 132 à 152, un Prétendant des tempêtes de 120 à 138, le Géniteur des tempêtes de 110 à 127).
+
+> Every creature roots and uproots in half the time: the Brood Mother in 2 s instead of 4, the others in 1.25 s instead of 2.5.
+fr Chaque créature s'enracine et se déracine en deux fois moins de temps : la Mère de la Couvée en 2 s au lieu de 4, les autres en 1,25 s au lieu de 2,5.
+
+> On your swamp, a creature not hit for 4 s mends faster: 1.2% of its health a second more (at least 1, at most 6), on top of the swamp's own 2.
+fr Sur votre marais, une créature non touchée depuis 4 s guérit plus vite : 1,2% de sa vie par seconde en plus (au moins 1, au plus 6), en plus des 2 du marais.
+
+> Fast, flimsy claws. Two hatch from each egg (three with the Tyrant Sire's BIGGER CLUTCH); PACK HUNT makes them faster.
+fr Griffes rapides et fragiles. Deux éclosent de chaque œuf (trois avec la PONTE ACCRUE du Géniteur tyran) ; la CHASSE EN MEUTE les rend plus rapides.
+
+> Spit acid at ground units (never at flyers) that burns and strips armour. Two hatch from each egg (three with the Venom Sire's BIGGER CLUTCH).
+fr Crachent sur les unités au sol (jamais sur les volants) un acide qui brûle et ronge l'armure. Deux éclosent de chaque œuf (trois avec la PONTE ACCRUE du Géniteur venimeux).
+
+> Fast, flimsy claws. Two hatch from each egg (three with BIGGER CLUTCH); PACK HUNT lets them outrun horses.
+fr Griffes rapides et fragiles. Deux éclosent de chaque œuf (trois avec PONTE ACCRUE) ; la CHASSE EN MEUTE leur fait distancer les chevaux.
+
+> Spits acid at ground units (not flyers) that burns and strips armour. Two hatch from each egg (three with BIGGER CLUTCH).
+fr Crache sur les unités au sol (pas sur les volants) un acide qui brûle et ronge l'armure. Deux éclosent de chaque œuf (trois avec PONTE ACCRUE).
+
+> She is researching.
+fr Elle fait une recherche.
+
+> Already researching: one at a time.
+fr Recherche déjà en cours : une à la fois.
+
+> Already being researched.
+fr Déjà en recherche.
+
+> She must be rooted to research.
+fr Elle doit être enracinée pour faire une recherche.
+
+> He must be rooted on his nest to research.
+fr Il doit être enraciné sur son nid pour faire une recherche.
+
+> The %s is researching: no eggs of his line until he is done.
+fr Le %s fait une recherche : aucun œuf de sa lignée tant qu'il n'a pas fini.
+
+> The %s got up: research stopped (%s, paid back).
+fr Le %s s'est levé : recherche arrêtée (%s, remboursée).
+
+> The %s fell: his research is lost (%s, paid back).
+fr Le %s est tombé : sa recherche est perdue (%s, remboursée).
+
+> Research stopped: %s, paid back.
+fr Recherche arrêtée : %s, remboursée.
+
+> RESEARCHING
+fr EN RECHERCHE
+
+> STOP RESEARCH
+fr ARRÊTER RECH.
+
+> Stop research
+fr Arrêter la recherche
+
+> Stop researching %s: all of its price is paid back.
+fr Arrêter la recherche %s : tout son prix est remboursé.
+
+> While he researches he fathers no eggs of his line (the Mother can't lay them); getting up stops it (paid back).
+fr Pendant sa recherche, il ne féconde aucun œuf de sa lignée (la Mère ne peut pas les pondre) ; se lever l'arrête (remboursée).
+
+> She keeps laying while she researches; getting up stops it (paid back).
+fr Elle continue de pondre pendant sa recherche ; se lever l'arrête (remboursée).
+
+> Hatchlings
+fr Vouivreaux
+
