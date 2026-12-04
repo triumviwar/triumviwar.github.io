@@ -170,3 +170,8 @@ RÉÉQUIP. AUTO, MORPH TO OWL = EN HIBOU, bracket = tableau, seeding = têtes de
 7. Music titles stay in English.
 8. Made by AI, **not read by a native speaker**: expect wording fixes, above all in the campaign (whose English is a
    placeholder anyway).
+
+Checked: `tools/test_i18n.gd` PASS (fr 11,542 of 11,542, patch notes 807 of 807, placeholders clean); test_card_text,
+test_menu_grid, test_egg_tooltips pass; test_settings_tabs (achievements) and test_qa_settings_persist fail the same
+way without French. Pictures `docs/shots/more_languages/fr_<pc|mobile>_*.jpg`: nothing runs off a button, card or the
+HUD at 1600x900 or on a phone held sideways (the long Settings labels and « + TRAVAILLEUR » fit).
