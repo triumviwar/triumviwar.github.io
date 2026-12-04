@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.355", "items": [
+		"New art: the Clock Soldier's SHIELD FORWARD guard, standing, is now painted in all eight directions: the shield raised in front of the body on the arm, the sword held low and ready.",
+	]},
 	{"v": "0.38.354", "items": [
 		"The Crown computer waits for its guns: its army keeps with its cannons on the march, the line steps on only once the guns are behind it, and falls back to them when the enemy comes on first. A cannon left alone by the enemy goes back to its men instead of shelling on, and two cannons alone no longer count as an attack. The Clockwork and Brood computers now hunt cannons standing near their base or army with little guard, fastest units first.",
 	]},

@@ -9,7 +9,8 @@ is wiped off each frame (an ellipse per view, filled from the body pixels next t
 cut-out shield is put back in FRONT of the soldier: over the body when it faces the camera or sideways (S, SE, E, SW, W),
 under the body when it faces away (N, NE, NW: only its rim shows round the shoulders). Side views squash it (seen edge
 on). It follows the body's bob from frame to frame. The sword stays in the RIGHT hand: nothing is done to it.
-Out: assets/units/clock_soldier/guard_<d>.png and guard_walk_<d>.png (same cell 78 x 66, same frame counts),
+Out: assets/units/clock_soldier/guard_walk_<d>.png (the standing guard_<d>.png is ChatGPT's since 0.38.355,
+     tools/import_clock_soldier_guard.py; this script no longer writes it) (same cell 78 x 66, same frame counts),
      art/redraws/clock_soldier_shield_guide.png (8 rows S SE E NE N NW W SW, the idle frames then the walk frames, on navy,
      x4), and the ChatGPT guides art/redraws/clock_soldier_shield_{idle,walk}_{east,west}_guide.png (laid out like the
      painted sheets: 1536 x 1024, navy, east rows S SE E NE N, west rows SW W NW).
@@ -144,7 +145,8 @@ def main():
             sheet = Image.new('RGBA', (CW * len(outs), CH), (0, 0, 0, 0))
             for i, o in enumerate(outs):
                 sheet.alpha_composite(o, (i * CW, 0))
-            sheet.save(D + '%s_%s.png' % (anim, d))
+            if anim == 'guard_walk':     # (the standing guard is ChatGPT's since 0.38.355: tools/import_clock_soldier_guard.py)
+                sheet.save(D + '%s_%s.png' % (anim, d))
             row += outs
         guide_rows.append(row)
     n = max(len(r) for r in guide_rows)

@@ -234,6 +234,11 @@ team key reds). A ChatGPT repaint in these colours would retire each line:
 
 ## Clock Soldier SHIELD FORWARD (code, 0.14.49; docs/clock_soldier_shield.md)
 
+- 0.38.355: the STANDING guard (`guard_<dir>.png`, all eight views) is now ChatGPT's painting, one view at a time
+  (art/redraws/clock_soldier_guard_<dir>_chatgpt.png, tools/import_clock_soldier_guard.py: shrunk to the idle's height,
+  feet and cap on the idle's): the shield raised in front, the sword low in the right hand. What is said below still
+  holds for the WALKING guard (`guard_walk_<dir>.png`), which is still built in code.
+
 - The stance's strips `assets/units/clock_soldier/guard_<dir>.png` (standing) and `guard_walk_<dir>.png` (walking), all
   eight views, are BUILT IN CODE from the painted game strips by `tools/soldier_guide/shield.py` (guide sheet
   `art/redraws/clock_soldier_shield_guide.png`): the painted shield is CUT OUT of the W idle (the one view where it faces

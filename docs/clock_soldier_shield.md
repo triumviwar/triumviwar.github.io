@@ -110,13 +110,11 @@ The stance and its switch are two new synced unit values (`shield_up`, `shield_t
 
 With the shield forward the soldier carries its round shield in front of its body: over the clock-face chest when it faces us, held out ahead edge-on from the side, and with its top showing over the shoulders from behind. At game scale a squad with shields forward reads as a row of round brass shields, a squad without shows its white clock faces. Screenshots in `docs/shots/clock-soldier-shield/`: two rows of eight soldiers facing the eight ways (top row shields forward) standing and walking, at 1x and 3x, and two squads of six side by side (left with shields forward).
 
-These pictures are made in code from the painted strips, by `tools/soldier_guide/shield.py`: the painted shield is cut out of the west-facing idle (the one view where it faces us whole) and pasted in front of the soldier; the shield on its arm is wiped off and the hole filled from the body beside it. It is logged in `docs/art_style_inconsistency.md`.
+Since 0.38.355 the STANDING guard in all eight views is ChatGPT's own painting (one view at a time, the shield raised on the arm, the sword low in the right hand; art/redraws/clock_soldier_guard_<d>_chatgpt.png, imported by `tools/import_clock_soldier_guard.py`). The WALKING guard is still made in code from the painted strips, by `tools/soldier_guide/shield.py`: the painted shield is cut out of the west-facing idle (the one view where it faces us whole) and pasted in front of the soldier; the shield on its arm is wiped off and the hole filled from the body beside it. It is logged in `docs/art_style_inconsistency.md`.
 
 ## What still looks rough
 
-- The shield arm is never redrawn: the shield floats in front without an arm reaching to it.
-- Where the old shield was wiped off, the body is filled by smearing nearby pixels; in the down-left view a smeared stub of the arm sticks out on the right.
-- From behind (up, up-left, up-right) only the top of the shield shows over the shoulders, so those views read as only slightly different from the plain soldier.
+- WALKING only (the standing guard is painted since 0.38.355): the shield arm is never redrawn, the shield floats in front without an arm reaching to it; where the old shield was wiped off, the body is filled by smearing nearby pixels; from behind only the top of the shield shows.
 - While it strikes, the soldier plays its normal attack, with the shield back on its arm for the swing.
 - The walking legs are the code-built walk's, as before.
 - The two command icons are placeholders drawn in code. The owner's `assets/icons/clockwork/ab_shield.png` (the button) and `assets/icons/clockwork/research_shield.png` (the research) will be used as soon as the files are there, with no code change.
