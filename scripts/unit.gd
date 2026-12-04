@@ -7565,7 +7565,7 @@ func _animate(delta: float) -> void:
 	# (a big battle on screen, game.anim_crowd: 10 steps a second; the frames still keep their pace, a fast strip
 	# just shows fewer of them)
 	var tick := 0.033 if (kind == "labourer" and (anim == "build" or velocity.length() > 10.0)) \
-			or (kind == Defs.GREAT_WINDER_KIND and anim == "walk") else (0.1 if game.anim_crowd else 0.066)     # (the Great Winder's 16 fps wheels too)
+			or (kind == Defs.GREAT_WINDER_KIND and anim == "walk") else (0.1 if game.anim_crowd or game.anim_speed else 0.066)     # (the Great Winder's 16 fps wheels too; SPEED, a phone's default: 10 steps a second, game.anim_speed, perf-phone)
 	if _anim_dt < tick and not dead:
 		return
 	if kind == "horse" and not dead:

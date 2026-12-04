@@ -149,6 +149,7 @@ func _ready() -> void:
 	add_child(ui_layer)
 	_make_rotate_overlay()
 	Settings.load_all()
+	PerfMode.apply_render(get_tree())     # (RENDER RESOLUTION: perf-phone)
 	if not OS.has_feature("web"):
 		Settings.apply_window()       # (the desktop program starts full screen if it was left so; a browser needs a click)
 	_load_lobby()
@@ -226,6 +227,9 @@ func show_device() -> void:
 		col.add_child(b)
 		col.add_child(UiStyle.text(opt[2], 16, UiStyle.MUTED))
 		row.add_child(col)
+	if Settings.phone_hw():
+		# (perf-phone: the owner's phone was set to COMPUTER; what the hardware is now shows in the match log either way)
+		v.add_child(UiStyle.text("This is a phone or tablet: MOBILE is made for it.", 16, UiStyle.TRIM))
 	v.add_child(UiStyle.text("You can change this later in Settings.", 15, Color(1, 1, 1, 0.4)))
 	_corner_flags(root, show_device)
 
@@ -1545,6 +1549,21 @@ func settings_rows(tab: String) -> Array:
 				Settings.powder_smoke = (Settings.powder_smoke_level() + 1) % 4     # (off, light, full, thick; in a match: when Settings closes)
 				Settings.save_all()
 				show_settings()), "powder_smoke"))
+			# SPEED OR LOOKS (perf-phone, docs/perf_phone.md): the HUD, the panels and the gear rings drawn less often on a
+			# phone; the game plays out the same. AUTO = SPEED on a phone or tablet, LOOKS on a computer.
+			var pm_names := {"": "AUTO: SPEED" if Settings.phone_hw() else "AUTO: LOOKS", "speed": "SPEED", "looks": "LOOKS"}
+			rows.append(_tag(_choice_row("SPEED OR LOOKS", String(pm_names[Settings.perf_mode]), func() -> void:
+				var order := ["", "speed", "looks"]
+				Settings.perf_mode = order[(order.find(Settings.perf_mode) + 1) % order.size()]
+				Settings.save_all()
+				show_settings()), "perf_mode"))
+			rows.append(_hint("SPEED (a phone's own choice): the top bar, the panels and the gear rings are drawn again less often, and the powder smoke is LIGHT unless you chose it. The game plays out the same."))
+			rows.append(_tag(_choice_row("RENDER RESOLUTION", "REDUCED" if PerfMode.reduced_render() else "FULL", func() -> void:
+				Settings.render_scale = 100 if PerfMode.reduced_render() else 60
+				Settings.save_all()
+				PerfMode.apply_render(get_tree())
+				show_settings()), "render_scale"))
+			rows.append(_hint("REDUCED: the picture is drawn at the game's own size and stretched to the screen: less work for a weak graphics chip, a little softer."))
 			rows.append(_tag(_toggle_row("AREA MARKS", func() -> bool: return Settings.area_marks, func() -> void:
 				Settings.area_marks = not Settings.area_marks
 				Settings.save_all()), "area_marks"))

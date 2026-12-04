@@ -78,6 +78,8 @@ func _process(delta: float) -> void:
 	if _t <= 0.0:
 		# (perf-late-game: zoomed far out, where the units are small and every unit and building is in view, half as often)
 		_t = SCAN * (2.0 if game != null and game.camera != null and game.camera.zoom.x < FAR_ZOOM else 1.0)
+		if PerfMode.speed():
+			_t *= 2.0             # (SPEED, a phone's default: the hidden units looked for 5 times a second; perf-phone)
 		scan()
 		Prof.add("silhouettes/scan", pt)
 	_follow()

@@ -129,7 +129,7 @@ static func tick(u: Unit, want: Vector2, delta: float) -> Vector2:
 	# ---- carried
 	if at_work(u):
 		return want
-	var v := net.carry_at(u.position) * float(k["carry"])
+	var v := net.carry_on(i, u.position) * float(k["carry"])      # (band i is at u.position: carry_at's own lookup)
 	if want.length() > 5.0:
 		v *= float(k["walk"])
 	if v == Vector2.ZERO:

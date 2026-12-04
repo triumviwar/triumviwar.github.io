@@ -22,6 +22,11 @@ static var busy_slow := true
 static var steps_cap_force := -1
 static var show_apm := true           # SHOW APM: the APM counter beside the match clock (ui-hud-pass; the end screen keeps it)
 static var area_marks := true         # area attacks lay their shape on the ground where they strike (GroundMarks)
+## SPEED OR LOOKS (perf-phone, docs/perf_phone.md, PerfMode): "" = by the device (SPEED on a phone or tablet, LOOKS on a
+## computer), "speed", "looks". RENDER SCALE: 100 = the screen's own pixels; 75 / 60 = the world and the HUD drawn smaller and
+## stretched (less for a weak graphics chip to fill; a little softer). 0 = not chosen (100 everywhere).
+static var perf_mode := ""
+static var render_scale := 0
 static var powder_smoke := -1         # black powder smoke (PowderSmoke): -1 = not chosen (THICK for now), 0 off, 1 light, 2 full, 3 thick
 ## AUDIO MIX (job audio-study, docs/audio_study.md): 1 = the study's mix (the missing voice levels, the softened
 ## harshest sounds, a limiter on the sound bus, the fight hushed under campaign dialogue, the announcer never cut by its
@@ -89,6 +94,12 @@ static func load_all() -> void:
 		busy_slow = _bool(cfg, "game", "busy_slow", true)
 		area_marks = _bool(cfg, "ui", "area_marks", true)
 		powder_smoke = clampi(_int(cfg, "ui", "powder_smoke", -1), -1, 3)
+		perf_mode = _str(cfg, "ui", "perf_mode", "")
+		if not perf_mode in ["", "speed", "looks"]:
+			perf_mode = ""
+		render_scale = _int(cfg, "ui", "render_scale", 0)
+		if not render_scale in [0, 100, 75, 60]:
+			render_scale = 0
 		expansion_spots = _bool(cfg, "ui", "expansion_spots", true)
 		audio_mix = clampi(int(_float(cfg, "ui", "audio_mix", 1.0)), 0, 1)
 		rootmaw_spots = _bool(cfg, "ui", "rootmaw_spots", true)
@@ -163,6 +174,8 @@ static func save_all() -> void:
 	cfg.set_value("game", "busy_slow", busy_slow)
 	cfg.set_value("ui", "area_marks", area_marks)
 	cfg.set_value("ui", "powder_smoke", powder_smoke)
+	cfg.set_value("ui", "perf_mode", perf_mode)
+	cfg.set_value("ui", "render_scale", render_scale)
 	cfg.set_value("ui", "expansion_spots", expansion_spots)
 	cfg.set_value("ui", "audio_mix", audio_mix)
 	cfg.set_value("ui", "rootmaw_spots", rootmaw_spots)
@@ -229,7 +242,7 @@ const POWDER_SMOKE_DEFAULT := 3
 static func powder_smoke_level() -> int:
 	if powder_smoke >= 0:
 		return powder_smoke
-	return POWDER_SMOKE_DEFAULT
+	return 1 if PerfMode.speed() else POWDER_SMOKE_DEFAULT      # (SPEED, a phone's default: LIGHT; perf-phone)
 
 
 ## REPLAY RECORDING (docs/replays.md "Lighter recording"): how a match is recorded. FULL: 5 pictures a second (the
@@ -260,6 +273,8 @@ static func reset() -> void:
 	busy_slow = true
 	area_marks = true
 	powder_smoke = -1
+	perf_mode = ""
+	render_scale = 0
 	expansion_spots = true
 	audio_mix = 1
 	rootmaw_spots = true
@@ -312,6 +327,30 @@ static func apply_window() -> void:
 
 static func pc() -> bool:
 	return device == "pc"
+
+
+## THE HARDWARE (perf-phone, docs/perf_phone.md): is this a phone or tablet, whatever controls were picked on the device page
+## (Settings.device is the CONTROLS: a phone set to COMPUTER is still a phone, as the owner's Galaxy A15's match log showed:
+## "Device: computer"). The Android/iOS app, or a browser on a phone/tablet (the web build's web_android / web_ios).
+## Every speed default goes by this, never by pc().
+static func phone_hw() -> bool:
+	return OS.has_feature("mobile") or OS.has_feature("web_android") or OS.has_feature("web_ios") \
+		or OS.get_name() == "Android" or OS.get_name() == "iOS"
+
+
+## The hardware in words for the match log and reports: "phone/tablet (Android app)", "phone/tablet (browser, Android)",
+## "computer (browser)", "computer (Linux)".
+static func hw_text() -> String:
+	if OS.has_feature("web"):
+		if OS.has_feature("web_android"):
+			return "phone/tablet (browser, Android)"
+		if OS.has_feature("web_ios"):
+			return "phone/tablet (browser, iOS)"
+		return "computer (browser)"
+	if phone_hw():
+		var m := OS.get_model_name()
+		return "phone/tablet (%s app%s)" % [OS.get_name(), (", " + m) if m != "" and m != "GenericDevice" else ""]
+	return "computer (%s)" % OS.get_name()
 
 
 ## How many of the game's ticks one frame may run (Engine.max_physics_steps_per_frame), given how long the last frame and

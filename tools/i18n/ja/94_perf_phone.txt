@@ -1,0 +1,31 @@
+# ja for tools/i18n/94_perf_phone.txt (perf-phone)
+
+> SPEED OR LOOKS
+ja 速度か見た目か
+
+> AUTO: SPEED
+ja 自動: 速度
+
+> AUTO: LOOKS
+ja 自動: 見た目
+
+> SPEED
+ja 速度
+
+> LOOKS
+ja 見た目
+
+> SPEED (a phone's own choice): the top bar, the panels and the gear rings are drawn again less often, and the powder smoke is LIGHT unless you chose it. The game plays out the same.
+ja 速度(スマホの既定): 上のバー、パネル、歯車の輪の描き直しを減らし、選んでいなければ硝煙は軽量になります。試合の展開は同じです。
+
+> RENDER RESOLUTION
+ja 描画解像度
+
+> REDUCED
+ja 低め
+
+> REDUCED: the picture is drawn at the game's own size and stretched to the screen: less work for a weak graphics chip, a little softer.
+ja 低め: 画像をゲーム本来の大きさで描き、画面に引き伸ばします。弱いグラフィックチップの負担が減り、少し柔らかく見えます。
+
+> This is a phone or tablet: MOBILE is made for it.
+ja これはスマホかタブレットです: モバイルがそのために作られています。

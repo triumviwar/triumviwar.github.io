@@ -666,13 +666,19 @@ func _build_bands() -> void:
 func band_at(p: Vector2, grow := 0.0) -> int:
 	if bands.is_empty():
 		return -1
-	var g := gpos(p)
-	if not _band_box.grow(maxf(grow, 0.0)).has_point(g):
+	var g := Vector2(p.x, p.y / FY)          # (gpos, written out: asked for every unit near a ring every tick; perf-phone)
+	if grow > 0.0:
+		if not _band_box.grow(grow).has_point(g):
+			return -1
+	elif not _band_box.has_point(g):
 		return -1                 # (nowhere near a ring: most units, most of the time)
 	var cell := Vector2i(floori(g.x / BAND_CELL), floori(g.y / BAND_CELL))
+	var lst = _band_grid.get(cell)
+	if lst == null:
+		return -1
 	var best := -1
 	var bk := INF
-	for i in _band_grid.get(cell, []):
+	for i in lst:
 		var bd: Array = bands[i]
 		var d := g.distance_to(bd[1])
 		var r_in: float = float(bd[2]) - grow
@@ -689,7 +695,7 @@ func band_at(p: Vector2, grow := 0.0) -> int:
 ## Could band_at(p) (no grow) find a band here: inside the box round every band and in a grid cell some band reaches?
 ## (GearTurn.near: units in a big base between its rings ask it every tick; perf-frostfang.)
 func band_maybe(p: Vector2) -> bool:
-	var g := gpos(p)
+	var g := Vector2(p.x, p.y / FY)
 	if not _band_box.has_point(g):
 		return false
 	return _band_grid.has(Vector2i(floori(g.x / BAND_CELL), floori(g.y / BAND_CELL)))
@@ -705,7 +711,12 @@ func band_turning(i: int) -> bool:
 ## (in gear space the ring is a circle: speed = turn rate x distance; back to the screen, y x FIELD_Y). Zero off a band or
 ## on a still one.
 func carry_at(p: Vector2) -> Vector2:
-	var i := band_at(p)
+	return carry_on(band_at(p), p)
+
+
+## carry_at for a band already found at p (band_at(p) == i): GearTurn.tick has it in hand (perf-phone: the same answer,
+## without looking the band up twice).
+func carry_on(i: int, p: Vector2) -> Vector2:
 	if i < 0:
 		return Vector2.ZERO
 	var bd: Array = bands[i]
@@ -1032,11 +1043,27 @@ func tick(delta: float) -> void:
 			ang.erase(b)
 			idler_ang.erase(b)
 	if Defs.gear_mode:
-		queue_redraw()
+		# (SPEED, a phone's default: the rings drawn again every other tick, 15 times a second; perf-phone)
+		_redraw_n += 1
+		if _redraw_n >= (PerfMode.GEAR_REDRAW_TICKS if _speed_on() else 1):
+			_redraw_n = 0
+			queue_redraw()
 	_top_t -= delta
 	if _top_t <= 0.0:
 		_top_t = 0.25
 		_top.queue_redraw()
+
+
+var _redraw_n := 0
+var _speed_t := 0.0
+var _speed := false
+
+
+func _speed_on() -> bool:
+	if _clock >= _speed_t:
+		_speed_t = _clock + 1.0
+		_speed = PerfMode.speed()
+	return _speed
 
 
 ## Turn the gears: a root turns by itself, every other connected gear (and the idler before it) is placed from its parent by
@@ -1076,6 +1103,12 @@ func _spin(delta: float) -> void:
 ## The rings on the ground (this node sits under the buildings and units): every Clockwork building's ring and the idlers
 ## between linked rings; first all the thick edges, then all the faces, so a neighbour's edge never covers a face.
 func _draw() -> void:
+	var p0 := Time.get_ticks_usec()
+	_draw_rings()
+	Prof.add("gear draw", p0)       # (perf-phone: the rings' drawing named in the match log)
+
+
+func _draw_rings() -> void:
 	if game == null or not Defs.gear_mode:
 		return
 	var ft := game.fog_team()

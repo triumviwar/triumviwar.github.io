@@ -22,7 +22,7 @@ func _ready() -> void:
 	# (perf-late-brood: a slow frame's "the rest" split: how long the drawing took on the processor and on the graphics card
 	# (the renderer's own measure of the frame before), so a freeze in the drawing (a shader made the first time, pictures
 	# sent to the graphics card) is told apart from the engine or the system; computers only, as phones pay for the measure)
-	if Settings.pc() and DisplayServer.get_name() != "headless":
+	if not Settings.phone_hw() and DisplayServer.get_name() != "headless":
 		_vp = get_viewport().get_viewport_rid()
 		RenderingServer.viewport_set_measure_render_time(_vp, true)
 
@@ -75,7 +75,9 @@ func begin(levels: Dictionary) -> void:
 		var lv: String = levels.get(t, "")
 		lines.append("  %s  side %d  colour %s%s" % [who(t), int(game.sides[t]) + 1, Defs.PALETTE[int(game.colours[t])][0],
 			("  AI: " + lv) if lv != "" else ""])
-	lines.append("Device: %s" % ("computer" if Settings.pc() else "phone/tablet"))
+	# (perf-phone: the hardware and the controls apart: "Device: computer" on the owner's phone was the controls he picked)
+	lines.append("Device: %s · controls: %s · %s" % [Settings.hw_text(), "computer" if Settings.pc() else "touch",
+		PerfMode.text()])
 	if game.net != null and game.net.watching:
 		lines.append("Watched online as a spectator (every side seen; minutes before joining are missing from this log)")
 	lines.append("")

@@ -49,6 +49,7 @@ var ui_scale := 1.0
 
 
 func _fit() -> void:
+	_speed = PerfMode.speed()
 	ui_scale = _want_scale()
 	set_anchors_preset(Control.PRESET_TOP_LEFT)
 	position = Vector2.ZERO
@@ -287,16 +288,20 @@ func _tick_hud(delta: float) -> void:
 		# (perf-late-game: with a big late game on the map, 10 looks a second instead of 20: a click, a key or a touch is
 		# still answered at once, and a moving mouse still moves the highlights every frame)
 		_redraw_t = 0.05 if game.units.size() < BIG_GAME else 0.1
+		if _speed and game.units.size() >= BIG_GAME:
+			_redraw_t = PerfMode.HUD_LOOK_BIG       # (SPEED, a phone's default: 5 looks a second in a big game; perf-phone)
 		_moved = false
 		if not size.is_equal_approx(get_viewport_rect().size / ui_scale) or ui_scale != _want_scale():
 			_fit()
 		if _full_t <= 0.0:
 			_full_t = 1.0
+			_speed = PerfMode.speed()
 			_sig.clear()      # once a second everything is drawn again, whatever it shows
 			(_layer["minimap"] as CanvasItem).queue_redraw()
 		_tick_n += 1
 		var q := Time.get_ticks_usec()
 		_card_wait -= 1
+		_urgent = _card_fresh            # (a click, a key or a touch since the last look: every layer looked at now)
 		if _card_fresh or (_card_wait <= 0 and (not ticked or _card_wait <= -2)):
 			# (the command card is rebuilt at once after a click, a key or a touch and otherwise
 			# four times a second: it was 20 times, and each build asks the game a lot)
@@ -311,6 +316,7 @@ func _tick_hud(delta: float) -> void:
 		_update_tip()
 		Prof.add("hud/tip check", q2)
 		_check(LAYERS)
+		_urgent = false
 		Prof.add("hud/look", q)
 	elif _card_due and not ticked:
 		# the command card's timed rebuild, put off from a frame with a game tick in it (with an army selected it takes a few
@@ -362,11 +368,23 @@ var _moved_check := false        # checking only for the mouse's sake
 
 
 func _check(names: Array) -> void:
+	var now := Time.get_ticks_msec()
 	for n in names:
+		# (SPEED, perf-phone: the layers whose numbers change every tick are looked at and drawn again at most every
+		# PerfMode.HUD_SLOW_LAYERS s; the mouse moving over them, a click or a touch (_card_fresh) still at once)
+		if _speed and not _moved_check and not _urgent and _sig.has(n) and PerfMode.HUD_SLOW_LAYERS.has(n) \
+				and now - int(_slow_at.get(n, 0)) < int(float(PerfMode.HUD_SLOW_LAYERS[n]) * 1000.0):
+			continue
 		var s: Array = _layer_sig(n)
 		if not _sig.has(n) or _sig[n] != s:
 			_sig[n] = s
+			_slow_at[n] = now
 			(_layer[n] as CanvasItem).queue_redraw()
+
+
+var _urgent := false
+var _slow_at := {}               # (SPEED) layer -> when it was last drawn again (ms)
+var _speed := false              # PerfMode.speed(), read when a match starts (_fit) and once a second
 
 
 func _draw_layer(l: HudLayer) -> void:

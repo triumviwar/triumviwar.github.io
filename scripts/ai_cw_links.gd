@@ -104,37 +104,58 @@ static func find(g: Game, t: int) -> Dictionary:
 	var sd := bd / float(Defs.TILE) - STEP_GAIN
 	var mid := (A.center() + B.center()) * 0.5
 	g.econ_spot_begin(t, Defs.CW_SUPPLY)
+	# (perf-phone: the box held up to 2,500 cells, each asked placement_problem and nets_joined: 100-300 ms in one tick on a
+	# computer, about a second on the owner's phone. The same answer, sooner: the joining spot is the nearest to `mid` (the
+	# first in row order among equals), so the cells are asked nearest first and the first that joins is it; only when none
+	# joins are the stepping stones looked for, over every cell in row order as before, with the answers already asked kept.)
+	var cells: Array = []
 	for y in range(lo.y, hi.y + 1):
 		for x in range(lo.x, hi.x + 1):
-			var c := Vector2i(x, y)
-			if not g.in_map(c) or not g.margin_free(c, size):
+			var c0 := Vector2i(x, y)
+			if not g.in_map(c0) or not g.margin_free(c0, size):
 				continue
-			if g.placement_problem(t, Defs.CW_SUPPLY, c, true) != "":
-				continue
-			var joined := net.nets_joined(t, Defs.CW_SUPPLY, c, false)
-			if joined.has(ida) and joined.has(idb):
-				var dj := (g.cell_center(c)).distance_to(mid)
-				if dj < jd:
-					jd = dj
-					join = c
-				continue
-			if join.x >= 0:
-				continue          # (a joining spot found: no stepping stones looked at)
-			# a stepping stone: linked to one network, its ring (or its shaft's far gear) nearer the other
-			var other: Array = nets[idb] if joined.has(ida) else (nets[ida] if joined.has(idb) else [])
-			if other.is_empty():
-				continue
-			var reach_pt := g.cell_center(c)
-			var st := GearLinks.site(g, Defs.CW_SUPPLY, c, false)
-			var cand_d := INF
-			for o in other:
-				cand_d = minf(cand_d, reach_pt.distance_to((o as Building).center()) / float(Defs.TILE))
-				if not st.is_empty():
-					var f: Vector2 = st["far"]
-					cand_d = minf(cand_d, Vector2(f.x, f.y * Game.FIELD_Y).distance_to((o as Building).center()) / float(Defs.TILE) - 2.0)
-			if cand_d < sd:
-				sd = cand_d
-				step = c
+			cells.append([(g.cell_center(c0)).distance_to(mid), y, x])
+	var by_near := cells.duplicate()
+	by_near.sort_custom(func(p: Array, q: Array) -> bool:
+		if p[0] != q[0]:
+			return p[0] < q[0]
+		if p[1] != q[1]:
+			return p[1] < q[1]
+		return p[2] < q[2])
+	var asked := {}             # cell -> the nets it joins, or null where placement_problem refuses it
+	for e in by_near:
+		var c1 := Vector2i(int(e[2]), int(e[1]))
+		var j1 = null
+		if g.placement_problem(t, Defs.CW_SUPPLY, c1, true) == "":
+			j1 = net.nets_joined(t, Defs.CW_SUPPLY, c1, false)
+		asked[c1] = j1
+		if j1 != null and (j1 as Dictionary).has(ida) and (j1 as Dictionary).has(idb):
+			jd = float(e[0])
+			join = c1
+			break
+	for e in (cells if join.x < 0 else []):
+		var c := Vector2i(int(e[2]), int(e[1]))
+		var jv = asked[c] if asked.has(c) else null
+		if not asked.has(c) and g.placement_problem(t, Defs.CW_SUPPLY, c, true) == "":
+			jv = net.nets_joined(t, Defs.CW_SUPPLY, c, false)
+		if jv == null:
+			continue
+		var joined: Dictionary = jv
+		# a stepping stone: linked to one network, its ring (or its shaft's far gear) nearer the other
+		var other: Array = nets[idb] if joined.has(ida) else (nets[ida] if joined.has(idb) else [])
+		if other.is_empty():
+			continue
+		var reach_pt := g.cell_center(c)
+		var st := GearLinks.site(g, Defs.CW_SUPPLY, c, false)
+		var cand_d := INF
+		for o in other:
+			cand_d = minf(cand_d, reach_pt.distance_to((o as Building).center()) / float(Defs.TILE))
+			if not st.is_empty():
+				var f: Vector2 = st["far"]
+				cand_d = minf(cand_d, Vector2(f.x, f.y * Game.FIELD_Y).distance_to((o as Building).center()) / float(Defs.TILE) - 2.0)
+		if cand_d < sd:
+			sd = cand_d
+			step = c
 	g.econ_spot_end()
 	if join.x >= 0:
 		var via := "by a cliff shaft" if not net.shaft_link(t, Defs.CW_SUPPLY, join, false).is_empty() or not GearLinks.site(g, Defs.CW_SUPPLY, join, false).is_empty() else "ring to ring"

@@ -78,6 +78,10 @@ func _crown_update() -> void:
 			continue
 		if not (game.demo or game.replay != null or (game.human >= 0 and game.allied(t, game.human))):
 			continue
+		if _speed() and (game.demo or game.replay != null or not _placing):
+			continue            # (SPEED, a phone's default: worked out again only while the player places a hall; watching,
+			                    # never: the marks keep the start's rating, taken ones dropped. Working them out stopped the
+			                    # picture 200-640 ms at a time on the owner's phone; perf-phone)
 		var halls: Array = game.halls_of(t, false)
 		var key := ""
 		for h in halls:
@@ -132,6 +136,10 @@ func _clock_update() -> void:
 			continue
 		if not (game.demo or game.replay != null or (game.human >= 0 and game.allied(t, game.human))):
 			continue
+		if _speed() and (game.demo or game.replay != null or not _placing):
+			continue            # (SPEED, a phone's default: worked out again only while the player places a hall; watching,
+			                    # never: the marks keep the start's rating, taken ones dropped. Working them out stopped the
+			                    # picture 200-640 ms at a time on the owner's phone; perf-phone)
 		var halls: Array = game.halls_of(t, false)
 		var key := ""
 		for h in halls:
@@ -152,6 +160,17 @@ func _clock_update() -> void:
 		var check := func(c: Vector2i) -> bool: return game.placement_problem(t, hall, c, true) == ""
 		for s in ClockSites.pick(game, t, mids, PICKS, [], {}, check, ClockSites.rings_of(game)):
 			spots.append(s)
+
+
+var _speed_t := -1.0
+var _speed_v := false
+
+
+func _speed() -> bool:
+	if game.clock >= _speed_t:
+		_speed_t = game.clock + 1.0
+		_speed_v = PerfMode.speed()
+	return _speed_v
 
 
 ## Should the spots show at all, for this viewer.

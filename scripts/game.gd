@@ -10131,9 +10131,15 @@ func update_view_rect() -> void:
 var path_budget_us := 6000
 var anim_steps := 0              # (the units that stepped their pictures this tick: Unit._animate)
 var anim_crowd := false
+var anim_speed := false          # (SPEED, a phone's default: every unit steps its pictures 10 times a second; PerfMode, perf-phone)
+var _anim_speed_t := 0.0
 
 
 func _tick_game(delta: float) -> void:
+	_anim_speed_t -= delta
+	if _anim_speed_t <= 0.0:
+		_anim_speed_t = 1.0
+		anim_speed = PerfMode.speed()
 	# (a big battle on screen: the units step their pictures 10 times a second instead of 15, Unit._animate; it
 	# changes only what is drawn. On over about 160 units in view, off under about 110.)
 	anim_crowd = anim_steps > (55 if anim_crowd else 80)

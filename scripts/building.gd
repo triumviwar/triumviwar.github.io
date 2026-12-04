@@ -1105,8 +1105,8 @@ func _physics_process(delta: float) -> void:
 func _tick_building(delta: float) -> void:
 	_process_flash(delta)
 	_process_acid(delta)
-	if kind == "mainspring" and built and not dead and Defs.gear_mode:
-		_ease_coil(delta)
+	if kind == "mainspring" and built and not dead and Defs.gear_mode and (selected or game.view_rect.intersects(rect())):
+		_ease_coil(delta)      # (the coil gauge's easing, only in view: out of it the bar draws coil_fill itself; perf-phone)
 	if rally_target != null and (not is_instance_valid(rally_target) or rally_target is Unit):
 		# a rally on one of ours follows him (gone: it stays where he was last; freed without dying, e.g. a grub that
 		# became a building: let go too, `is` on a freed object is an error)
