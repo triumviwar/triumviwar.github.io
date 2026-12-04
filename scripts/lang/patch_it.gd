@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.364": ["Nuova grafica: lo sparo del Lanciareti verso il basso a destra e verso destra è dipinto: si puntella, la canna rincula con uno sbuffo di fumo e la macchina ondeggia sulle zampe."],
 	"0.38.363": ["Nuova grafica: il Lanciareti ora zampetta sulle sue sei zampe in tutte le direzioni (prima era dipinta solo la camminata verso di te)."],
 	"0.38.362": ["Nuova grafica: la camminata del Saltatore, un saltello sulla molla, è dipinta in tutte le direzioni: ora rimbalza davvero da terra, dondolando le braccia."],
 	"0.38.361": ["Nuova grafica: il salto del Saltatore è dipinto in tutte le direzioni: comprime la molla, schizza in alto con la molla tutta allungata, le braccia in alto, e atterra rimbalzando."],

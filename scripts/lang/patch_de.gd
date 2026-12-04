@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.364": ["Neue Grafik: Der Schuss des Netzwerfers nach rechts unten und nach rechts ist gemalt: Er stemmt sich ab, das Rohr schlägt mit einer Rauchwolke zurück, und die Maschine wippt auf ihren Beinen."],
 	"0.38.363": ["Neue Grafik: Der Netzwerfer trippelt jetzt in allen Richtungen auf seinen sechs Beinen (vorher war nur der Gang auf dich zu gemalt)."],
 	"0.38.362": ["Neue Grafik: Das Gehen des Springers, ein Hüpfen auf seiner Feder, ist in allen Richtungen gemalt: Er federt jetzt wirklich vom Boden ab und schwingt die Arme."],
 	"0.38.361": ["Neue Grafik: Der Sprung des Springers ist in allen Richtungen gemalt: Er drückt seine Feder zusammen, schießt auf ihr lang gestreckt nach oben, die Arme hochgerissen, und landet federnd."],

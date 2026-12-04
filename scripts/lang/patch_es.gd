@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.364": ["Arte nueva: el disparo del Lanzarredes mirando abajo a la derecha y a la derecha está pintado: se afianza, el cañón retrocede con una bocanada de humo y la máquina se balancea sobre sus patas."],
 	"0.38.363": ["Arte nueva: el Lanzarredes ahora corretea sobre sus seis patas en todas las direcciones (antes solo estaba pintado el andar hacia ti)."],
 	"0.38.362": ["Arte nueva: el andar del Saltador, un saltito sobre su muelle, está pintado en todas las direcciones: ahora rebota de verdad, balanceando los brazos."],
 	"0.38.361": ["Arte nueva: el salto del Saltador está pintado en todas las direcciones: comprime su muelle, sale disparado con él estirado, los brazos en alto, y aterriza rebotando."],
