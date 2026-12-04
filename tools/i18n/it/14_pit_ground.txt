@@ -1,0 +1,37 @@
+# Italian for tools/i18n/14_pit_ground.txt (see docs/more_languages.md)
+
+> Too close to another Feeding Pit: their grounds would overlap.
+it Troppo vicino a un'altra Fossa del Pasto: i loro terreni si sovrapporrebbero.
+
+> Too close: the grounds would overlap
+it Troppo vicino: i terreni si sovrapporrebbero
+
+> Fresh ground: %d biomass
+it Terreno fresco: %d biomassa
+
+> Old ground: %d biomass left
+it Terreno vecchio: %d biomassa rimasta
+
+> Old ground, spent: this pit would yield nothing
+it Terreno vecchio, esaurito: questa fossa non renderebbe nulla
+
+> Old ground: %d%%
+it Terreno vecchio: %d%%
+
+> Old ground: spent
+it Terreno vecchio: esaurito
+
+> Ground: %d%%
+it Terreno: %d%%
+
+> Ground: %d%% (%d biomass)%s · each load is worth %.1f
+it Terreno: %d%% (%d biomassa)%s · ogni carico vale %.1f
+
+> spent: it yields nothing, grow a new pit on fresh ground
+it esaurito: non rende nulla, fai crescere una nuova fossa su terreno fresco
+
+> A Feeding Pit's ground is spent: it yields nothing. Grow a new pit on fresh ground, outside the old circles.
+it Il terreno di una Fossa del Pasto è esaurito: non rende nulla. Fai crescere una nuova fossa su terreno fresco, fuori dai vecchi cerchi.
+
+> A Feeding Pit's ground is running low (%d%% left): plan a new pit on fresh ground.
+it Il terreno di una Fossa del Pasto si sta esaurendo (%d%% rimasto): prepara una nuova fossa su terreno fresco.

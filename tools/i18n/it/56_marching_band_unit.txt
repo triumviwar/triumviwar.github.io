@@ -1,0 +1,37 @@
+# Italian for tools/i18n/56_marching_band_unit.txt (see docs/more_languages.md)
+
+> Plays buffs to your soldiers within 5 tiles; SOLOS for big ones. Unarmed.
+it Suona bonus per i tuoi soldati entro 5 caselle; ASSOLI per bonus grandi. Disarmato.
+
+> FIFER
+it PIFFERAIO
+
+> PIPER
+it CORNAMUSIERE
+
+> Fog Bank
+it Banco di Nebbia
+
+> Miasma Cloud
+it Nube di Miasma
+
+> MIASMA CLOUD
+it NUBE DI MIASMA
+
+> Every Mist Toad can lay FOG: a swamp fog bank where shots fired from or into it miss half the time and units inside see only 2 tiles.
+it Ogni Rospo della Nebbia può stendere la NEBBIA: un banco di nebbia di palude in cui i colpi sparati da dentro o verso l'interno mancano metà delle volte e le unità dentro vedono solo 2 caselle.
+
+> Every Mist Toad can lay MIASMA: a green cloud for 8 s in which the Brood heal up to 30% of their health.
+it Ogni Rospo della Nebbia può stendere il MIASMA: una nube verde per 8 s in cui la Covata recupera fino al 30% della salute.
+
+> Research FOG at the Venom Sire first.
+it Prima ricerca la NEBBIA presso il Sire del Veleno.
+
+> Research MIASMA at the Venom Sire first.
+it Prima ricerca il MIASMA presso il Sire del Veleno.
+
+> The %s leads for %d s: %s +%d%% to your soldiers within %d tiles of the band (always +%d%% while it plays). Then %d s before it can solo again; one solo at a time in each band.
+it Il %s guida per %d s: %s +%d%% ai tuoi soldati entro %d caselle dalla banda (sempre +%d%% mentre suona). Poi %d s prima di poter fare un altro assolo; un assolo alla volta per banda.
+
+> FOG and MIASMA (a green cloud that heals the Brood inside) are research at the Venom Sire, cheap and quick: a new Mist Toad has only TONGUE until then.
+it NEBBIA e MIASMA (una nube verde che cura la Covata al suo interno) si ricercano presso il Sire del Veleno, economici e rapidi: fino ad allora un nuovo Rospo della Nebbia ha solo LINGUA.

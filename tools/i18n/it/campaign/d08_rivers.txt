@@ -1,0 +1,415 @@
+# Italian for tools/i18n/campaign/d08_rivers.txt (see docs/more_languages.md)
+
+> The Barra's Town Hall
+it Il Municipio della Barra
+
+> Our Lady of the Conception
+it Nostra Signora della Concezione
+
+> The lower town
+it La città bassa
+
+> The Barra's palisade
+it La palizzata della Barra
+
+> The church on the bluff must stand.
+it La chiesa sull'altura deve restare in piedi.
+
+> The Barra's Town Hall must stand.
+it Il Municipio della Barra deve restare in piedi.
+
+> NAZARÉ: take the column north up the bank trail to the village. Walk a man up to each group of its people (the chapel, the houses, the fields): they then go to Benedito's canoes on the beach by themselves. {out_n} of {vill_n} away.
+it NAZARÉ: porta la colonna a nord lungo il sentiero della riva fino al villaggio. Manda un uomo da ogni gruppo dei suoi abitanti (la cappella, le case, i campi): poi vanno da soli alle canoe di Benedito sulla spiaggia. {out_n} su {vill_n} in salvo.
+
+> Nazaré: a man to each group; they go to the canoes. {out_n} of {vill_n} away.
+it Nazaré: un uomo per ogni gruppo; vanno alle canoe. {out_n} su {vill_n} in salvo.
+
+> The forward Mother across the river roots in {clock:nazare}: then the creatures come over the rapids in numbers.
+it La Madre avanzata oltre il fiume radica tra {clock:nazare}: allora le creature attraversano le rapide in massa.
+
+> THE BLUFF: bring the column home down the bank trail. The creatures come over the shallows in waves: hold the lower town by the river and the three gates of the bluff. Train Musketeers at the Barracks; your Labourers mend the palisade.
+it L'ALTURA: riporta la colonna a casa lungo il sentiero della riva. Le creature attraversano le secche a ondate: tieni la città bassa sul fiume e le tre porte dell'altura. Addestra Moschettieri alla Caserma; i tuoi Manovali riparano la palizzata.
+
+> The bluff: hold the lower town and the three gates. Wave {wave_n} of 5.
+it L'altura: tieni la città bassa e le tre porte. Ondata {wave_n} di 5.
+
+> THE FORWARD MOTHERS: two more walk down the far bank to root on it; every one rooted puts more creatures in every wave. Cross a shallows with the Dragoons and kill one while she walks ({fwd_killed} killed, {fwd_rooted} rooted).
+it LE MADRI AVANZATE: altre due scendono lungo la riva opposta per radicarvi; ognuna radicata aggiunge creature a ogni ondata. Attraversa una secca con i Dragoni e uccidine una mentre cammina ({fwd_killed} uccise, {fwd_rooted} radicate).
+
+> Kill a forward Mother before she roots: {fwd_killed} killed, {fwd_rooted} rooted.
+it Uccidi una Madre avanzata prima che radichi: {fwd_killed} uccise, {fwd_rooted} radicate.
+
+> THE GREAT WAVE: it comes over the Barra shallows in the dark. Break it, or hold the bluff until first light.
+it LA GRANDE ONDATA: attraversa al buio le secche della Barra. Spezzala, o tieni l'altura fino alle prime luci.
+
+> First light in {clock:dawn}.
+it Prime luci tra {clock:dawn}.
+
+> Hold the church and the Town Hall until the floods fall: {clock:floods}.
+it Tieni la chiesa e il Municipio finché le piene non calano: {clock:floods}.
+
+> At least one of your forward Mothers must live.
+it Almeno una delle tue Madri avanzate deve sopravvivere.
+
+> NAZARÉ: the village across the rapids is emptying into Benedito's canoes. Cross the rapids with your Raptors and catch its people before they are away.
+it NAZARÉ: il villaggio oltre le rapide si svuota nelle canoe di Benedito. Attraversa le rapide con i tuoi Raptor e prendi i suoi abitanti prima che scappino.
+
+> THE FAR BANK: walk your second Mother down the far bank and ROOT her in the clearing opposite the Barra (south-west of it, across the Barra shallows). Her swamp then reaches the river.
+it LA RIVA OPPOSTA: porta la tua seconda Madre lungo la riva opposta e RADICALA nella radura di fronte alla Barra (a sud-ovest, oltre le secche della Barra). La sua palude allora raggiunge il fiume.
+
+> BREAK THE BARRA: kill the two guns on the bluff's river edge and break the church ({guns_left} guns left). Brutes break palisades; GROW a Mother to stage 3 for them.
+it SPEZZA LA BARRA: distruggi i due cannoni sul bordo dell'altura verso il fiume e abbatti la chiesa ({guns_left} cannoni rimasti). I Bruti abbattono le palizzate; FAI CRESCERE una Madre allo stadio 3 per averli.
+
+> Kill the two guns ({guns_left} left) and break the church.
+it Distruggi i due cannoni ({guns_left} rimasti) e abbatti la chiesa.
+
+> The floods fall in {clock:floods}: then the far bank dries and the Barra holds.
+it Le piene calano tra {clock:floods}: allora la riva opposta si asciuga e la Barra regge.
+
+> The Rio Negro in the floods of 2778. The swarm comes down the rivers; Valadares brings Nazaré's people out and holds the Barra on its bluff.
+it Il Rio Negro durante le piene del 2778. Lo sciame scende lungo i fiumi; Valadares porta in salvo gli abitanti di Nazaré e tiene la Barra sulla sua altura.
+
+> Valadares and the Barra do Rio Negro: the column, the garrison on the bluff, two guns, the church; Nazaré's people upriver.
+it Valadares e la Barra do Rio Negro: la colonna, la guarnigione sull'altura, due cannoni, la chiesa; gli abitanti di Nazaré a monte.
+
+> The Brood coming down the rivers in the floods: forward Mothers rooting on the far bank, and what they lay.
+it La Covata che scende lungo i fiumi durante le piene: Madri avanzate che radicano sulla riva opposta, e ciò che depongono.
+
+> The Barra's sergeant
+it Il sergente della Barra
+
+> Three years after the island, the floods came higher than the last. The swarm came down with them.
+it Tre anni dopo l'isola, le piene salirono più dell'ultima volta. Lo sciame scese con loro.
+
+> Valadares held the Barra that season. This is his report, as he wrote it.
+it Valadares tenne la Barra quella stagione. Questo è il suo rapporto, come lo scrisse.
+
+> He told me later he had seen the first of them on the plateau, years before. He knew them at once.
+it Più tardi mi disse di averne visti i primi sull'altopiano, anni prima. Li riconobbe subito.
+
+> The Rio Negro, the floods of 2778. Every town above the Barra was empty by Lent.
+it Il Rio Negro, le piene del 2778. Ogni paese sopra la Barra era vuoto entro la Quaresima.
+
+> Nazaré was the last. Its people had nowhere to go but our canoes.
+it Nazaré era l'ultimo. I suoi abitanti non avevano altro rifugio che le nostre canoe.
+
+> Valadares wrote this down as it happened. Here is how it would have gone if the bluff had fallen.
+it Valadares lo scrisse mentre accadeva. Ecco come sarebbe andata se l'altura fosse caduta.
+
+> The floods. Forward Mothers root on the far bank, and the ground creeps out from them toward the river.
+it Le piene. Le Madri avanzate radicano sulla riva opposta, e il terreno si estende da loro verso il fiume.
+
+> Column, with me. Up the bank trail to Nazaré, and quickly. Benedito has the canoes at the beach.
+it Colonna, con me. Su per il sentiero della riva fino a Nazaré, e in fretta. Benedito ha le canoe sulla spiaggia.
+
+> Nazaré is north, up the bank trail. Its people are in three groups: by the chapel, in the houses, in the fields. Walk any of your men up to a group and it goes to the canoes by itself.
+it Nazaré è a nord, su per il sentiero della riva. I suoi abitanti sono in tre gruppi: presso la cappella, nelle case, nei campi. Manda uno qualsiasi dei tuoi uomini da un gruppo e quello va da solo alle canoe.
+
+> The Barra is yours as well: Labourers on the Farms, Musketeers from the Barracks. The waves will come here when Nazaré is out.
+it Anche la Barra è tua: Manovali alle Fattorie, Moschettieri dalla Caserma. Le ondate arriveranno qui quando Nazaré sarà evacuato.
+
+> I drew their road down from the plateau myself. They will cross where the river is shallow: the rapids, the middle, the Barra.
+it Ho disegnato io stesso la loro strada giù dall'altopiano. Attraverseranno dove il fiume è basso: le rapide, il centro, la Barra.
+
+> My map of the plateau is under seal in Rome. I will learn their road the hard way, as they come.
+it La mia mappa dell'altopiano è sotto sigillo a Roma. Imparerò la loro strada a mie spese, man mano che arrivano.
+
+> Senhor, I am the last of the plateau's party still on the river. Let us not lose anyone else.
+it Senhor, sono l'ultimo della spedizione dell'altopiano ancora sul fiume. Non perdiamo nessun altro.
+
+> The people by the chapel take up their bundles and go down to the beach.
+it La gente presso la cappella prende i fagotti e scende alla spiaggia.
+
+> The families in the houses come out and go down to the beach.
+it Le famiglie escono dalle case e scendono alla spiaggia.
+
+> The people in the manioc fields leave their baskets and run for the beach.
+it La gente nei campi di manioca lascia le ceste e corre verso la spiaggia.
+
+> The first are in the canoes, Senhor. I can take them all, if they get here.
+it I primi sono nelle canoe, Senhor. Posso prenderli tutti, se arrivano fin qui.
+
+> Creatures come over the rapids from the far bank, after the people. Keep your men between them and the villagers.
+it Le creature attraversano le rapide dalla riva opposta, dietro alla gente. Tieni i tuoi uomini tra loro e gli abitanti.
+
+> Across the river the forward Mother roots. Her ground creeps toward the water, and more come over the rapids.
+it Oltre il fiume la Madre avanzata radica. Il suo terreno avanza verso l'acqua, e altre creature attraversano le rapide.
+
+> I cannot wait much longer, Senhor! Whoever is not on the beach stays.
+it Non posso aspettare ancora molto, Senhor! Chi non è sulla spiaggia resta qui.
+
+> We are away! Down to the Barra, Senhor. Do not stay up here.
+it Partiamo! Giù alla Barra, Senhor. Non restate quassù.
+
+> Some of Nazaré's people did not reach the beach. They went into the forest, and nobody saw them again.
+it Alcuni abitanti di Nazaré non raggiunsero la spiaggia. Entrarono nella foresta, e nessuno li vide più.
+
+> Back to the Barra, all of you. Down the trail. They will be at the shallows before us.
+it Tutti alla Barra. Giù per il sentiero. Arriveranno alle secche prima di noi.
+
+> Senhor Valadares! Creatures on the far bank, opposite the lower town. The guns are loaded.
+it Senhor Valadares! Creature sulla riva opposta, di fronte alla città bassa. I cannoni sono carichi.
+
+> They come in waves, over the Barra shallows into the lower town and over the middle shallows down the bank trail. The guns on the bluff reach the shallows.
+it Arrivano a ondate, attraverso le secche della Barra nella città bassa e attraverso le secche di mezzo giù per il sentiero della riva. I cannoni sull'altura arrivano alle secche.
+
+> A forward Mother walks down the far bank to root. Rooted, her ground creeps, and every wave grows by what she lays. Cross a shallows with the Dragoons and kill her on the way.
+it Una Madre avanzata scende lungo la riva opposta per radicare. Una volta radicata, il suo terreno avanza, e ogni ondata cresce di ciò che depone. Attraversa una secca con i Dragoni e uccidila per strada.
+
+> Another forward Mother sets off down the far bank, toward the clearing opposite the Barra.
+it Un'altra Madre avanzata scende lungo la riva opposta, verso la radura di fronte alla Barra.
+
+> A forward Mother has rooted on the far bank. More will come in every wave now.
+it Una Madre avanzata ha radicato sulla riva opposta. Ora ne arriveranno di più a ogni ondata.
+
+> A forward Mother is dead before she could root. The waves stay smaller.
+it Una Madre avanzata è morta prima di radicare. Le ondate restano più piccole.
+
+> Good. Back over the water before the next wave.
+it Bene. Di nuovo oltre l'acqua prima della prossima ondata.
+
+> A wave is coming over the shallows.
+it Un'ondata attraversa le secche.
+
+> Flyers over the river, straight at the bluff: Storm Challengers, the grown young of the flying Sire. They need no shallows. Muskets up; the guns' canister reaches them too.
+it Volanti sopra il fiume, dritti sull'altura: Sfidanti della Tempesta, i giovani cresciuti del Sire volante. Non hanno bisogno di secche. Moschetti in alto; anche la mitraglia dei cannoni li raggiunge.
+
+> On the plateau the flyers were small. These have grown.
+it Sull'altopiano i volanti erano piccoli. Questi sono cresciuti.
+
+> A house in the lower town is burning, Senhor!
+it Una casa della città bassa brucia, Senhor!
+
+> Labourers to the palisade. Mend what they break.
+it Manovali alla palizzata. Riparate ciò che rompono.
+
+> Dusk. On the far bank they are gathering, more than in any wave before.
+it Crepuscolo. Sulla riva opposta si radunano, più che in qualunque ondata precedente.
+
+> Senhor. Your men brought this from the fazenda's ruins. The Doctor's lure book.
+it Senhor. I vostri uomini hanno portato questo dalle rovine della fazenda. Il libro delle esche del Dottore.
+
+> Senhor. The Doctor left this at the Barra's warehouse for his passage downriver. His lure book.
+it Senhor. Il Dottore l'ha lasciato nel magazzino della Barra per il suo viaggio a valle. Il suo libro delle esche.
+
+> I know the old lure. A post on the far point, a jar on it, and they turn off their road into the flooded forest.
+it Conosco la vecchia esca. Un palo sulla punta opposta, un vaso sopra, e lasciano la loro strada per la foresta allagata.
+
+> Rome ordered every one of these books burned.
+it Roma ha ordinato di bruciare ognuno di questi libri.
+
+> No man should call them. Not even once. Into the fire with it.
+it Nessun uomo dovrebbe richiamarli. Nemmeno una volta. Nel fuoco.
+
+> The book burns. The whole wave will come over the Barra shallows: hold the lower town and the west gate.
+it Il libro brucia. Tutta l'ondata attraverserà le secche della Barra: tieni la città bassa e la porta ovest.
+
+> Once, for the town. Then it goes in the fire. Benedito, take two men and the canoe.
+it Una volta, per la città. Poi va nel fuoco. Benedito, prendi due uomini e la canoa.
+
+> Benedito sets the lure post on the far point. Part of the wave will turn off its road into the flooded forest.
+it Benedito pianta il palo dell'esca sulla punta opposta. Parte dell'ondata lascerà la sua strada per la foresta allagata.
+
+> Rome ordered the books burned. This one too. We hold the Barra with what we have.
+it Roma ha ordinato di bruciare i libri. Anche questo. Teniamo la Barra con ciò che abbiamo.
+
+> Night. The great wave comes down to the far bank.
+it Notte. La grande ondata scende fino alla riva opposta.
+
+> The great wave goes into the water at the Barra shallows.
+it La grande ondata entra in acqua alle secche della Barra.
+
+> Half the wave turns toward the far point, past it, into the flooded forest.
+it Metà dell'ondata devia verso la punta opposta, la oltrepassa ed entra nella foresta allagata.
+
+> The water closes over their road. They do not come out of the flooded forest tonight.
+it L'acqua si richiude sulla loro strada. Stanotte non escono dalla foresta allagata.
+
+> Here they come! Canister, at the shallows!
+it Eccoli! Mitraglia, sulle secche!
+
+> The great wave is broken. What is left of it goes back into the dark.
+it La grande ondata è spezzata. Ciò che ne resta torna nel buio.
+
+> First light. The far bank is quiet; the swarm has gone back into the flooded forest.
+it Prime luci. La riva opposta è tranquilla; lo sciame è tornato nella foresta allagata.
+
+> The Barra stands. Ring the bell, sergeant. Then count the houses.
+it La Barra resiste. Suonate la campana, sergente. Poi contate le case.
+
+> I am hit. Keep the line, keep the line.
+it Sono colpito. Tenete la linea, tenete la linea.
+
+> The bluff is broken. The Barra is lost.
+it L'altura è spezzata. La Barra è perduta.
+
+> Your forward Mother is rooted across the rapids from Nazaré, your Sires by her. Lay eggs on her card; the grubs make Rootmaws on her swamp for food.
+it La tua Madre avanzata è radicata oltre le rapide di fronte a Nazaré, i tuoi Sire accanto a lei. Deponi le uova dalla sua scheda; le Larve creano Fauceradici sulla sua palude per il cibo.
+
+> Your second Mother waits on the far bank's middle. Walk her south and root her opposite the Barra.
+it La tua seconda Madre aspetta a metà della riva opposta. Portala a sud e radicala di fronte alla Barra.
+
+> THE STORM CHALLENGER: the Storm Sire is rooted by your Mother. Pick a Hatchling and MATURE it: it moults into a Storm Challenger, a flyer that bites the ground too. It needs no shallows: it flies straight over the river at the guns. UPDRAFT, on the Storm Sire's card, makes every flyer faster.
+it LO SFIDANTE DELLA TEMPESTA: il Sire della Tempesta è radicato accanto alla tua Madre. Seleziona un Nidiaceo e MATURALO: muta in uno Sfidante della Tempesta, un volante che morde anche a terra. Non ha bisogno di secche: vola dritto sopra il fiume contro i cannoni. CORRENTE ASCENSIONALE, sulla scheda del Sire della Tempesta, rende più veloce ogni volante.
+
+> Nazaré's people reach the canoes and are gone down the river.
+it Gli abitanti di Nazaré raggiungono le canoe e scendono lungo il fiume.
+
+> A Mother roots opposite the Barra. Her swamp reaches the water.
+it Una Madre radica di fronte alla Barra. La sua palude raggiunge l'acqua.
+
+> Canoes come up from downriver: more men for the Barra.
+it Canoe risalgono da valle: altri uomini per la Barra.
+
+> A gun on the bluff is silent.
+it Un cannone sull'altura tace.
+
+> The guns are silent and the church is down. The bluff is the swarm's.
+it I cannoni tacciono e la chiesa è abbattuta. L'altura è dello sciame.
+
+> The floods fall. The far bank dries, and the Barra still stands.
+it Le piene calano. La riva opposta si asciuga, e la Barra è ancora in piedi.
+
+> We held the bluff. Nazaré's people slept in the church, the canoes on the bank below.
+it Tenemmo l'altura. Gli abitanti di Nazaré dormirono in chiesa, le canoe sulla riva sotto.
+
+> The lower town stood. Every roof.
+it La città bassa resse. Ogni tetto.
+
+> The lower town burned. We held only what stood on the bluff.
+it La città bassa bruciò. Tenemmo solo ciò che stava sull'altura.
+
+> I burned the book with my own hand, as Rome ordered.
+it Ho bruciato il libro con le mie mani, come Roma aveva ordinato.
+
+> I used the book once. Then I burned it. I have confessed it.
+it Ho usato il libro una volta. Poi l'ho bruciato. Me ne sono confessato.
+
+> He held the river for me that year. He did it with muskets, and once, with Lindqvist's book.
+it Quell'anno tenne il fiume per me. Lo fece con i moschetti, e una volta con il libro di Lindqvist.
+
+> He held the river for me that year with muskets alone. He never once opened that book.
+it Quell'anno tenne il fiume per me con i soli moschetti. Non aprì mai quel libro.
+
+> The swarm did not go back up the rivers. It stayed in the flooded forest, and came again with the next floods.
+it Lo sciame non risalì i fiumi. Restò nella foresta allagata, e tornò con le piene successive.
+
+> That is not how it went. Valadares held the bluff. But I have kept this page.
+it Non è andata così. Valadares tenne l'altura. Ma ho conservato questa pagina.
+
+> The church burned on the bluff. The swarm's ground crept over the Barra by the dry season.
+it La chiesa bruciò sull'altura. Il terreno dello sciame avanzò sulla Barra entro la stagione secca.
+
+> The Barra do Rio Negro, where the black river meets the brown, the floods of 2778.
+it La Barra do Rio Negro, dove il fiume nero incontra quello bruno, le piene del 2778.
+
+> Nazaré, the canoes.
+it Nazaré, le canoe.
+
+> The lure book, by the fire.
+it Il libro delle esche, accanto al fuoco.
+
+> The bluff at first light.
+it L'altura alle prime luci.
+
+> The Rio Negro, the floods of 2778. You are Valadares and the Barra do Rio Negro: a column at the north gate, the garrison on the bluff, two guns and the town.
+it Il Rio Negro, le piene del 2778. Tu sei Valadares e la Barra do Rio Negro: una colonna alla porta nord, la guarnigione sull'altura, due cannoni e la città.
+
+> First take the column up the bank trail to Nazaré and send its people to Benedito's canoes. Then come home: the swarm crosses the shallows in waves.
+it Prima porta la colonna su per il sentiero della riva fino a Nazaré e manda i suoi abitanti alle canoe di Benedito. Poi torna: lo sciame attraversa le secche a ondate.
+
+> At dusk you will decide what to do with Lindqvist's lure book. The church and the Town Hall must stand.
+it Al crepuscolo deciderai cosa fare del libro delle esche di Lindqvist. La chiesa e il Municipio devono restare in piedi.
+
+> The Rio Negro, the floods of 2778. You are the swarm: two forward Mothers on the far bank, their Sires, and what they lay.
+it Il Rio Negro, le piene del 2778. Tu sei lo sciame: due Madri avanzate sulla riva opposta, i loro Sire, e ciò che depongono.
+
+> Catch Nazaré's people before the canoes take them, root a Mother opposite the Barra, and break the Barra: its two guns and its church, before the floods fall.
+it Raggiungi la gente di Nazaré prima che le canoe la portino via, radica una Madre di fronte alla Barra e abbatti la Barra: i suoi due cannoni e la sua chiesa, prima che le piene calino.
+
+> The Barra Holds
+it La Barra resiste
+
+> Of Nazaré's {vill_n} people, {out_n} came down the river. {q_left} of the lower town's {q_n} houses stand.
+it Dei {vill_n} abitanti di Nazaré, {out_n} sono scesi lungo il fiume. Sono ancora in piedi {q_left} delle {q_n} case della città bassa.
+
+> The lure book was used once, then burned.
+it Il libro delle esche fu usato una volta, poi bruciato.
+
+> The Bluff Falls
+it La rupe cade
+
+> The guns are silent and the church is down. Of Nazaré's {vill_n} people, {out_n} got away.
+it I cannoni tacciono e la chiesa è crollata. Dei {vill_n} abitanti di Nazaré, {out_n} si sono salvati.
+
+> THE LURE BOOK
+it IL LIBRO DELLE ESCHE
+
+> BURN IT
+it BRUCIALO
+
+> Rome's order. The whole great wave comes over the Barra shallows tonight: the Barra holds by arms.
+it L'ordine di Roma. Stanotte l'intera grande ondata passa sulle secche della Barra: la Barra resiste con le armi.
+
+> USE IT ONCE
+it USALO UNA VOLTA
+
+> Benedito sets the old lure on the far point: half the great wave turns into the flooded forest. Then the book burns.
+it Benedito piazza la vecchia esca sulla punta lontana: metà della grande ondata devia nella foresta allagata. Poi il libro brucia.
+
+> NEW: THE STORM CHALLENGER. MATURE a Hatchling and it moults into a young Storm Sire: a flyer that bites the ground as well as the air. It needs no shallows: it flies straight over the river at the guns. The Storm Sire rooted by a Mother fathers the Hatchlings.
+it NUOVO: LO SFIDANTE DELLA TEMPESTA. Fai MATURARE un Nidiaceo e muta in un giovane Sire della Tempesta: un volante che morde sia a terra sia in aria. Non gli servono secche: vola dritto sopra il fiume contro i cannoni. Il Sire della Tempesta radicato accanto a una Madre genera i Nidiacei.
+
+> NEW: UPDRAFT. Research it on the Storm Sire's card: every flyer of the swarm, the Storm Challengers and the Hatchlings, flies faster. Over the water they are on the bluff before the guns can turn.
+it NUOVO: CORRENTE ASCENSIONALE. Ricercala dalla scheda del Sire della Tempesta: ogni volante dello sciame, Sfidanti della Tempesta e Nidiacei, vola più veloce. Sopra l'acqua arrivano sulla rupe prima che i cannoni possano girarsi.
+
+> NEW: PACK HUNT. Research it on the Tyrant Sire's card: Raptors, Tyrant Challengers and the Sire run faster; a Raptor then outruns a horse. Catch the people before the canoes.
+it NUOVO: CACCIA IN BRANCO. Ricercala dalla scheda del Sire Tiranno: Raptor, Sfidanti Tiranni e il Sire corrono più veloci; un Raptor allora supera un cavallo. Raggiungi la gente prima delle canoe.
+
+> A forward Mother
+it Una Madre avanzata
+
+> A Brood Mother of the swarm, walking down the far bank to root on it.
+it Una Madre della Covata dello sciame, che scende lungo la riva opposta per radicarvisi.
+
+> The sergeant of the Barra's garrison, twenty years on the Rio Negro.
+it Il sergente della guarnigione della Barra, vent'anni sul Rio Negro.
+
+> Valadares' Quarters at the Barra
+it Gli alloggi di Valadares alla Barra
+
+> After the floods the Naturalist's chart is in a Crown hand: Valadares' quarters in the fort at the Barra, the swarm's spread inked in green.
+it Dopo le piene la carta del Naturalista è in mano alla Corona: gli alloggi di Valadares nel forte della Barra, l'espansione dello sciame segnata in verde.
+
+> Valadares' quarters in the fort at the Barra: the chart on the table, the river through the window.
+it Gli alloggi di Valadares nel forte della Barra: la carta sul tavolo, il fiume oltre la finestra.
+
+> VALADARES
+it VALADARES
+
+> The floods are going down. Their ground does not.
+it Le piene si ritirano. Il loro terreno no.
+
+> Every forward Mother roots a little nearer each season. A mile a week, in the floods.
+it Ogni Madre avanzata radica un po' più vicino a ogni stagione. Un miglio a settimana, con le piene.
+
+> I burned the book. I would burn it again. I do not sleep well.
+it Ho bruciato il libro. Lo brucerei di nuovo. Non dormo bene.
+
+> I used the book once. The confessor gave me a penance, and I have done it.
+it Ho usato il libro una volta. Il confessore mi ha dato una penitenza, e l'ho fatta.
+
+> Nazaré's people are in the church. All of them. The vicar counts them at every Mass.
+it La gente di Nazaré è in chiesa. Tutti quanti. Il vicario li conta a ogni Messa.
+
+> Some of Nazaré never reached the beach. I write their names in the report, one by one.
+it Alcuni di Nazaré non sono mai arrivati alla spiaggia. Scrivo i loro nomi nel rapporto, uno per uno.
+
+> The lower town burned. We are rebuilding it on the bluff, inside the palisade.
+it La città bassa è bruciata. La ricostruiamo sulla rupe, dentro la palizzata.
+
+> Lindqvist is somewhere downriver. Rome wants him. So do I.
+it Lindqvist è da qualche parte a valle. Roma lo vuole. Anch'io.
+
+> The bluff fell in that telling. In mine it stood, and I was on it.
+it In quel racconto la rupe cadde. Nel mio resistette, e io c'ero sopra.

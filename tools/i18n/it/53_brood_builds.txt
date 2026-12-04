@@ -1,0 +1,31 @@
+# Italian for tools/i18n/53_brood_builds.txt (see docs/more_languages.md)
+
+> Spitter timing
+it Tempismo Sputatori
+
+> Brute siege
+it Assedio di Bruti
+
+> %s's Spitter timing goes out: %s supply, %s Spitters behind a pack of Raptors.
+it Il tempismo Sputatori di %s parte: %s di rifornimenti, %s Sputatori dietro un branco di Raptor.
+
+> %s's Raptors go in and its Spitters spit from behind them.
+it I Raptor di %s attaccano e i suoi Sputatori sputano da dietro di loro.
+
+> %s's Brute siege goes out: %s supply, %s Brutes in front to break the way in.
+it L'assedio di Bruti di %s parte: %s di rifornimenti, %s Bruti davanti per aprire un varco.
+
+> %s's Brutes batter the enemy's %s while its Spitters cover them.
+it I Bruti di %s martellano le difese nemiche (%s) mentre gli Sputatori li coprono.
+
+> %s's Brutes break through: the swarm pours in through the gap.
+it I Bruti di %s sfondano: lo sciame si riversa dentro dalla breccia.
+
+> %s's Brute siege falls back: the way in still stands.
+it L'assedio di Bruti di %s ripiega: il varco regge ancora.
+
+> %s (%s) plans a Spitter timing: the Venom Sire early and a Spitter-backed wave at about 6:00, its economy growing behind it.
+it %s (%s) prepara un tempismo Sputatori: presto il Sire del Veleno e un'ondata sostenuta dagli Sputatori verso le 6:00, con l'economia che cresce alle spalle.
+
+> %s (%s) plans a Brute siege: its Mother grows fast for Brutes that break the walls and turrets, the swarm behind them.
+it %s (%s) prepara un assedio di Bruti: la sua Madre cresce in fretta per avere Bruti che abbattono mura e torrette, con lo sciame dietro di loro.

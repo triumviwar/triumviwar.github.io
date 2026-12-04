@@ -1,0 +1,91 @@
+# Italian for tools/i18n/12_econ.txt (see docs/more_languages.md)
+
+> Efficiency %d%%
+it Efficienza %d%%
+
+> %d/%d Winders
+it %d/%d Caricatori
+
+> idle
+it inattivo
+
+> drive %d%%: %s
+it trazione %d%%: %s
+
+> meshes with a Clocktower or Mainspring
+it ingranato con una Torre dell'Orologio o una Molla Motrice
+
+> %d rings from a Clocktower or Mainspring
+it a %d anelli da una Torre dell'Orologio o una Molla Motrice
+
+> brass spent
+it ottone esaurito
+
+> Tension full
+it Tensione piena
+
+> Stores %d of your %d Tension
+it Immagazzina %d dei tuoi %d di Tensione
+
+> NEEDS MAINSPRING: its ring meshes with no Mainspring, so it stands idle. Build a Mainspring right beside it.
+it SERVE MOLLA: il suo anello non si ingrana con nessuna Molla Motrice, quindi resta fermo. Costruisci una Molla Motrice proprio accanto.
+
+> Working: its ring meshes with a Mainspring.
+it Attivo: il suo anello si ingrana con una Molla Motrice.
+
+> Meshes with a Mainspring: it can make what costs Tension (%s).
+it Ingranato con una Molla Motrice: può produrre ciò che costa Tensione (%s).
+
+> No Mainspring meshes with it: no %s until a Mainspring's ring meshes with its ring (they cost Tension).
+it Nessuna Molla Motrice è ingranata: niente %s finché l'anello di una Molla Motrice non si ingrana con il suo (costano Tensione).
+
+> This %s meshes with no Mainspring: anything that costs Tension is made only where a Mainspring's ring meshes with the building's.
+it Questo %s non è ingranato con nessuna Molla Motrice: ciò che costa Tensione si produce solo dove l'anello di una Molla Motrice si ingrana con quello dell'edificio.
+
+> FEEDS %d
+it ALIMENTA %d
+
+> The Clock Aviary stands idle: mesh its gear ring with a Mainspring's.
+it La Voliera è ferma: ingrana il suo anello con quello di una Molla Motrice.
+
+> The Clock Aviary is unlinked: its gear ring must mesh with the gear field.
+it La Voliera è scollegata: il suo anello deve ingranarsi con il campo di ingranaggi.
+
+> %d/%d tension
+it %d/%d tensione
+
+> Tension: %d of %d
+it Tensione: %d di %d
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring. Each Mainspring stores 200 Tension (big gear: 400): winding stops when you hold what your Mainsprings store. It pays for the strong things: the Springer, the Swift, the Netter, the Pendulum, the Clock Aviary and the research. Anything that costs Tension is made only at a building whose gear ring meshes with a Mainspring's: the Escapement, the Clock Aviary, and a Light Works for its Springers, Netters and Pendulums.
+it La seconda risorsa del Meccanismo, caricata dai Caricatori che girano una Molla Motrice. Ogni Molla Motrice immagazzina 200 Tensione (ingranaggio grande: 400): la carica si ferma quando possiedi quanto le tue Molle Motrici contengono. Paga le cose forti: il Saltatore, il Cuculo, il Lanciareti, il Pendolo, la Voliera e la ricerca. Ciò che costa Tensione si produce solo in un edificio il cui anello si ingrana con quello di una Molla Motrice: lo Scappamento, la Voliera, e un'Officina Leggera per i suoi Saltatori, Lanciareti e Pendoli.
+
+> Working: its ring meshes with a Mainspring. Springers, Netters and Pendulums can be made at a Light Works whose ring meshes with a Mainspring%s.
+it Attivo: il suo anello si ingrana con una Molla Motrice. Saltatori, Lanciareti e Pendoli si possono produrre in un'Officina Leggera il cui anello si ingrana con una Molla Motrice%s.
+
+> A tall clock tower whose little doors open for brass birds to fly out. It makes the Swift, the Clockwork's flyer, and researches TICKING OWL (then every Swift can be rebuilt into a Ticking Owl). Costs Tension. Needs a working Escapement to be built; everything it makes costs Tension, so its gear ring must mesh with a Mainspring's ring, else it stands idle (NEEDS MAINSPRING).
+it Un'alta torre dell'orologio le cui porticine si aprono per far uscire uccelli d'ottone. Produce il Cuculo, il volante del Meccanismo, e ricerca GUFO TIC-TAC (poi ogni Cuculo può essere ricostruito in un Gufo Tic-Tac). Costa Tensione. Per costruirla serve uno Scappamento attivo; tutto ciò che produce costa Tensione, quindi il suo anello deve ingranarsi con quello di una Molla Motrice, altrimenti resta ferma (SERVE MOLLA).
+
+> Winds TENSION, the Clockwork's second resource: a little by itself, more for every Winder cranking it (SMALL gear: up to 3; BIG gear: up to 6, more in all at 5 or 6). Each Mainspring stores 200 Tension (big: 400): winding stops when you hold what your Mainsprings store. It also DRIVES the rings that mesh with it, like the Clocktower. Anything that costs Tension is made only where a Mainspring's ring meshes: the Escapement, the Clock Aviary, and a Light Works for its Springers, Netters and Pendulums. Must stay linked to the gear field.
+it Carica la TENSIONE, la seconda risorsa del Meccanismo: un po' da sola, di più per ogni Caricatore che la gira (ingranaggio PICCOLO: fino a 3; GRANDE: fino a 6, di più in totale con 5 o 6). Ogni Molla Motrice immagazzina 200 Tensione (grande: 400): la carica si ferma quando possiedi quanto le tue Molle Motrici contengono. Inoltre MUOVE gli anelli ingranati con essa, come la Torre dell'Orologio. Ciò che costa Tensione si produce solo dove l'anello di una Molla Motrice si ingrana: lo Scappamento, la Voliera, e un'Officina Leggera per i suoi Saltatori, Lanciareti e Pendoli. Deve restare collegata al campo di ingranaggi.
+
+> A jack-in-the-box on a coil spring: it hops about and shoots spinning screws from its drill arm, at the ground and up at flyers. JUMP: a short crouch, then a leap of up to 5 tiles (10 s to wind the spring again); flat or down any time, UP onto high ground once HIGH LEAP is researched and you can see the spot. It cannot shoot in the air. Costs Tension. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works.
+it Un pupazzo a molla su una molla a spirale: saltella qua e là e spara viti rotanti dal suo braccio a trapano, a terra e in alto contro i volanti. SALTA: un breve accovacciamento, poi un balzo fino a 5 caselle (10 s per ricaricare la molla); in piano o in discesa sempre, IN SALITA sul terreno alto una volta ricercato SALTO ALTO e se vedi il punto. Non può sparare in aria. Costa Tensione. Prodotto in un'Officina Leggera il cui anello si ingrana con quello di una Molla Motrice, quando uno Scappamento funziona.
+
+> Presses COGS from its Clocktower's brass: a trickle by itself, and every Winder winding it adds the same share (SMALL gear: faster, up to 6 Winders; BIG gear: slower per Winder but up to 12, and more in all from 9). It works at full speed when its gear ring meshes with the Clocktower's or a Mainspring's, less farther out. Spent brass: a quarter. Must stay linked to the gear field.
+it Stampa INGRANAGGI dall'ottone della sua Torre dell'Orologio: un filo da sola, e ogni Caricatore che la carica aggiunge la stessa quota (ingranaggio PICCOLO: più veloce, fino a 6 Caricatori; GRANDE: più lenta per Caricatore ma fino a 12, e di più in totale da 9). Lavora a piena velocità quando il suo anello si ingrana con quello della Torre dell'Orologio o di una Molla Motrice, meno più lontano. Ottone esaurito: un quarto. Deve restare collegata al campo di ingranaggi.
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Netters and Pendulums once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension; a Pendulum only while the Works runs on its BIG gear). Must stay linked to the gear field.
+it La caserma del Meccanismo: un lungo capannone che assembla Soldati a molla su una catena sospesa, e Saltatori, Lanciareti e Pendoli quando uno Scappamento funziona e l'anello di una Molla Motrice si ingrana con il suo (costano Tensione; un Pendolo solo mentre l'Officina gira sull'ingranaggio GRANDE). Deve restare collegata al campo di ingranaggi.
+
+> A tall clock tower on long legs with a pendulum blade under it: every swing cuts EVERY enemy on the ground in the wide arc in front of it (never your own units). Slow and tough; it cannot reach flyers. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works, and only while the Works runs on its BIG gear (the heavy torque). Costs Tension.
+it Un'alta torre dell'orologio su lunghe gambe con una lama a pendolo sotto: ogni oscillazione taglia OGNI nemico a terra nell'ampio arco davanti (mai le tue unità). Lento e robusto; non raggiunge i volanti. Prodotto in un'Officina Leggera il cui anello si ingrana con quello di una Molla Motrice, quando uno Scappamento funziona, e solo mentre l'Officina gira sull'ingranaggio GRANDE (la coppia pesante). Costa Tensione.
+
+> A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or fight for 4 s; a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Made at a Light Works whose gear ring meshes with a Mainspring's, once an Escapement works. Costs Tension.
+it Un basso tamburo di ferro su quattro gambe corte con un cannone a molla sopra: spara una RETE a catena zavorrata su un nemico, che per 4 s non può muoversi né combattere; un volante catturato scende a terra per quel tempo, dove tutto può colpirlo. Da solo sceglie il nemico più pericoloso a portata non ancora catturato (clic destro su uno per sceglierlo tu). Ricarica lunga, e debole di suo: tienilo dietro la linea. Prodotto in un'Officina Leggera il cui anello si ingrana con quello di una Molla Motrice, quando uno Scappamento funziona. Costa Tensione.
+
+> NO LINK: OTHER LEVEL
+it NESSUN LINK: ALTRO LIVELLO
+
+> Gears mesh only on the same ground level: its ring would touch your field only across a cliff or a ramp.
+it Gli ingranaggi si ingranano solo allo stesso livello del terreno: il suo anello toccherebbe il tuo campo solo attraverso un dirupo o una rampa.

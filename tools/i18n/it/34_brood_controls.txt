@@ -1,0 +1,40 @@
+# Italian for tools/i18n/34_brood_controls.txt (see docs/more_languages.md)
+
+> Where what comes out goes: the Mother's warriors (also those hatching in a Sire's nest: her rally comes first), an egg's own hatchling. A right-click does the same; it never uproots. The Mother's right-clicks take turns: the first sets her grubs' rally (WORKERS), the next her warriors' (RALLY), and so on; the button the next right-click sets is shown pressed.
+it Dove va ciò che esce: i guerrieri della Madre (anche quelli che nascono nel nido di un Sire: il suo raduno ha la precedenza), il piccolo di un uovo. Un clic destro fa lo stesso; non sradica mai. I clic destri della Madre si alternano: il primo fissa il raduno delle sue larve (LAVORATORI), il successivo quello dei suoi guerrieri (RADUNO), e così via; il pulsante che il prossimo clic destro imposterà appare premuto.
+
+> Workers rally
+it Raduno lavoratori
+
+> Where her new grubs go (drawn gold): on a Rootmaw or a food pile they start gathering there. Her right-clicks take turns: the first sets this one, the next her warriors' rally (green), and so on; the button the next right-click sets is shown pressed. Without it, a new grub finds work by itself.
+it Dove vanno le sue nuove larve (in oro): su una Fauceradice o un mucchio di cibo cominciano a raccogliere lì. I suoi clic destri si alternano: il primo fissa questo, il successivo il raduno dei suoi guerrieri (verde), e così via; il pulsante che il prossimo clic destro imposterà appare premuto. Senza di esso, una nuova larva trova lavoro da sola.
+
+> Tap where her new grubs go to work.
+it Tocca dove vanno a lavorare le sue nuove larve.
+
+> Ground
+it Terreno
+
+> Automatic harvest on: an idle grub goes by itself to any body your side can see, harvests it, then goes back to work.
+it Raccolta automatica attiva: una larva inattiva va da sola verso qualsiasi corpo visibile alla tua parte, lo raccoglie e poi torna al lavoro.
+
+> Automatic harvest off.
+it Raccolta automatica disattivata.
+
+> A click (or its key) matures ONE of them; Ctrl+click (Ctrl+its key), a right-click or a long press matures ALL that can.
+it Un clic (o il suo tasto) ne fa maturare UNO; Ctrl+clic (Ctrl+il suo tasto), un clic destro o una pressione lunga fa maturare TUTTI quelli che possono.
+
+> %d food in the ground
+it %d cibo nel terreno
+
+> The research queue is full.
+it La coda delle ricerche è piena.
+
+> Not enough energy: MIASMA needs %d (it fills over time, faster on swamp).
+it Energia insufficiente: MIASMA richiede %d (si ricarica col tempo, più in fretta sulla palude).
+
+> Not enough energy: MIASMA needs %d.
+it Energia insufficiente: MIASMA richiede %d.
+
+> 60 energy: a green cloud on a spot for 8 s. The Brood inside heal up to 30% of their health (7 a second; clouds don't stack).
+it 60 energia: una nube verde su un punto per 8 s. I membri della Covata all'interno guariscono fino al 30% della salute (7 al secondo; le nubi non si sommano).

@@ -1,0 +1,73 @@
+# Italian for tools/i18n/10_air.txt (see docs/more_languages.md)
+
+> Swift
+it Cuculo
+
+> A fast brass bird with a clock in its chest: it hunts other flyers and pecks them with a short lunge (it must close in, and it cannot touch the ground). MORPH TO OWL rebuilds it into a Ticking Owl once TICKING OWL is researched at a Clock Aviary. Costs Tension. Made at the Clock Aviary.
+it Un veloce uccello d'ottone con un orologio nel petto: dà la caccia agli altri volanti e li becca con un breve affondo (deve avvicinarsi, e non può toccare terra). TRASFORMA IN GUFO lo ricostruisce in un Gufo Tic-Tac una volta ricercato GUFO TIC-TAC in una Voliera. Costa Tensione. Prodotto alla Voliera.
+
+> Ticking Owl
+it Gufo Tic-Tac
+
+> A heavy clockwork owl with a pendulum weight under it: it SWOOPS DOWN on units with its talons and DROPS its weight as a BOMB on buildings (it bursts on impact and hurts the buildings close by). Slow; it cannot hit flyers. Made from a Swift: MORPH TO OWL, once TICKING OWL is researched at a Clock Aviary.
+it Un pesante gufo meccanico con un peso a pendolo sotto: PIOMBA sulle unità con gli artigli e SGANCIA il suo peso come BOMBA sugli edifici (esplode all'impatto e danneggia gli edifici vicini). Lento; non può colpire i volanti. Si ottiene da un Cuculo: TRASFORMA IN GUFO, una volta ricercato GUFO TIC-TAC in una Voliera.
+
+> Clock Aviary
+it Voliera
+
+> A tall clock tower whose little doors open for brass birds to fly out. It makes the Swift, the Clockwork's flyer, and researches TICKING OWL (then every Swift can be rebuilt into a Ticking Owl). Needs a working Escapement (meshed with a Mainspring) to be built; it must stay linked to the gear field.
+it Un'alta torre dell'orologio le cui porticine si aprono per far uscire uccelli d'ottone. Produce il Cuculo, il volante del Meccanismo, e ricerca GUFO TIC-TAC (poi ogni Cuculo può essere ricostruito in un Gufo Tic-Tac). Per costruirla serve uno Scappamento attivo (ingranato con una Molla Motrice); deve restare collegata al campo di ingranaggi.
+
+> TICKING OWL
+it GUFO TIC-TAC
+
+> The plans of the Ticking Owl: every Swift gets MORPH TO OWL (100 cogs and 50 Tension, 20 s each), rebuilding it into a heavy owl that swoops on units and bombs buildings.
+it I progetti del Gufo Tic-Tac: ogni Cuculo ottiene TRASFORMA IN GUFO (100 ingranaggi e 50 Tensione, 20 s ciascuno), che lo ricostruisce in un pesante gufo che piomba sulle unità e bombarda gli edifici.
+
+> MORPH TO OWL
+it IN GUFO
+
+> CANCEL MORPH
+it ANNULLA
+
+> Morph to Owl
+it Trasforma in Gufo
+
+> Each Swift selected is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs; CANCEL MORPH pays it back.
+it Ogni Cuculo selezionato viene ricostruito in un Gufo Tic-Tac: un volante pesante e lento che piomba sulle unità con gli artigli e bombarda gli edifici (non può colpire i volanti). Resta sospeso sul posto e non può combattere durante la trasformazione; ANNULLA lo rimborsa.
+
+> Each Swift selected is rebuilt into a Ticking Owl: a heavy, slow flyer that swoops on units with its talons and bombs buildings (it cannot hit flyers). It hovers in place and cannot fight while it morphs. Needs TICKING OWL, researched at a Clock Aviary.
+it Ogni Cuculo selezionato viene ricostruito in un Gufo Tic-Tac: un volante pesante e lento che piomba sulle unità con gli artigli e bombarda gli edifici (non può colpire i volanti). Resta sospeso sul posto e non può combattere durante la trasformazione. Richiede GUFO TIC-TAC, ricercato in una Voliera.
+
+> %d cogs + %d tension  ·  %d s  ·  +%d supply
+it %d ingranaggi + %d tensione  ·  %d s  ·  +%d rifornimenti
+
+> Cancel the morph
+it Annulla la trasformazione
+
+> The Swifts turning into Ticking Owls stop and stay Swifts: everything paid comes back.
+it I Cuculi che stanno diventando Gufi Tic-Tac si fermano e restano Cuculi: tutto il pagato viene restituito.
+
+> Turning into a Ticking Owl: %d s left (it cannot move or fight; CANCEL MORPH pays it back).
+it Diventa un Gufo Tic-Tac: %d s rimasti (non può muoversi né combattere; ANNULLA lo rimborsa).
+
+> Hunts flyers: it pecks them up close; it cannot touch the ground. MORPH TO OWL rebuilds it into a Ticking Owl.
+it Caccia i volanti: li becca da vicino; non può toccare terra. TRASFORMA IN GUFO lo ricostruisce in un Gufo Tic-Tac.
+
+> Hunts flyers: it pecks them up close; it cannot touch the ground. Research TICKING OWL at a Clock Aviary to rebuild it into a Ticking Owl.
+it Caccia i volanti: li becca da vicino; non può toccare terra. Ricerca GUFO TIC-TAC in una Voliera per ricostruirlo in un Gufo Tic-Tac.
+
+> Swoops on units with its talons; drops its weight as a bomb on buildings. It cannot hit flyers.
+it Piomba sulle unità con gli artigli; sgancia il suo peso come bomba sugli edifici. Non può colpire i volanti.
+
+> Only a Swift can be rebuilt into a Ticking Owl.
+it Solo un Cuculo può essere ricostruito in un Gufo Tic-Tac.
+
+> It is already turning into a Ticking Owl.
+it Si sta già trasformando in un Gufo Tic-Tac.
+
+> Research TICKING OWL at a Clock Aviary first.
+it Prima ricerca GUFO TIC-TAC in una Voliera.
+
+> A Ticking Owl is ready.
+it Un Gufo Tic-Tac è pronto.

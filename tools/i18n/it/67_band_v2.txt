@@ -1,0 +1,88 @@
+# Italian for tools/i18n/67_band_v2.txt (see docs/more_languages.md)
+
+> Unarmed musicians who march behind your soldiers. A new band is a Drummer; train a Fifer and a Piper at the Armoury and they walk over and join it (one of each a band). Each instrument always gives your soldiers within 5 tiles +5% (drums: speed, fife: reload, pipes: melee damage); its SOLO gives +30% for 8 s. Several bands may play, but their rings don't add up. Fragile: kill it and the music stops.
+it Musicisti disarmati che marciano dietro i tuoi soldati. Una nuova banda è un Tamburino; addestra un Pifferaio e un Cornamusiere all'Armeria e lo raggiungeranno unendosi a lui (uno di ciascuno per banda). Ogni strumento dà sempre ai tuoi soldati entro 5 caselle +5% (tamburo: velocità, piffero: ricarica, cornamusa: danno in mischia); il suo ASSOLO dà +30% per 8 s. Possono suonare più bande, ma i loro cerchi non si sommano. Fragile: uccidila e la musica si ferma.
+
+> A Fifer walks to a Marching Band and joins it (+15 health to the band): the fife always gives soldiers in its ring +5% reload speed (muskets, pistols, cannons, mortars), and its FIFE SOLO +30% for 8 s. One Fifer a band. Right-click a band to send him to it.
+it Un Pifferaio raggiunge una Banda e si unisce a essa (+15 salute alla banda): il piffero dà sempre ai soldati nel suo cerchio +5% di velocità di ricarica (moschetti, pistole, cannoni, mortai), e il suo ASSOLO DI PIFFERO +30% per 8 s. Un Pifferaio per banda. Clic destro su una banda per mandarlo lì.
+
+> A Piper walks to a Marching Band and joins it (+15 health to the band): the bagpipes always give soldiers in its ring +5% melee damage (bayonets, sabres), and the PIPES SOLO +30% for 8 s. One Piper a band. Right-click a band to send him to it.
+it Un Cornamusiere raggiunge una Banda e si unisce a essa (+15 salute alla banda): la cornamusa dà sempre ai soldati nel suo cerchio +5% di danno in mischia (baionette, sciabole), e l'ASSOLO DI CORNAMUSA +30% per 8 s. Un Cornamusiere per banda. Clic destro su una banda per mandarlo lì.
+
+> Marching Band: a Drummer (speed); train a Fifer (reload) and a Piper (melee damage) at the Armoury and they walk over and join it. Each instrument gives +5% within 5 tiles; its SOLO +30% for 8 s, one solo at a time. Unarmed and fragile.
+it Banda: un Tamburino (velocità); addestra un Pifferaio (ricarica) e un Cornamusiere (danno in mischia) all'Armeria e la raggiungeranno. Ogni strumento dà +5% entro 5 caselle; il suo ASSOLO +30% per 8 s, un assolo alla volta. Disarmata e fragile.
+
+> Fifer: walks to a Marching Band and joins it (one a band): +5% reload speed in its ring, FIFE SOLO +30%. Right-click a band to send him there.
+it Pifferaio: raggiunge una Banda e si unisce a essa (uno per banda): +5% di velocità di ricarica nel suo cerchio, ASSOLO DI PIFFERO +30%. Clic destro su una banda per mandarlo lì.
+
+> Piper: walks to a Marching Band and joins it (one a band): +5% melee damage in its ring, PIPES SOLO +30%. Right-click a band to send him there.
+it Cornamusiere: raggiunge una Banda e si unisce a essa (uno per banda): +5% di danno in mischia nel suo cerchio, ASSOLO DI CORNAMUSA +30%. Clic destro su una banda per mandarlo lì.
+
+> Walks to a Marching Band and joins it: the fife (reload).
+it Raggiunge una Banda e si unisce a essa: il piffero (ricarica).
+
+> Walks to a Marching Band and joins it: the pipes (melee).
+it Raggiunge una Banda e si unisce a essa: la cornamusa (mischia).
+
+> No %s in the band yet. Train one at the Armoury (RECRUIT on the band's card).
+it Ancora nessun %s nella banda. Addestrane uno all'Armeria (RECLUTA sulla scheda della banda).
+
+> That band has a %s already (or one on his way).
+it Quella banda ha già un %s (o uno in arrivo).
+
+> This band has its %s.
+it Questa banda ha il suo %s.
+
+> A %s is on his way to this band.
+it Un %s sta raggiungendo questa banda.
+
+> Build an Armoury: the %s is trained there.
+it Costruisci un'Armeria: il %s si addestra lì.
+
+> He walks to a band without a %s and joins it; none wants one now, so he waits at the rally point.
+it Raggiunge una banda senza %s e si unisce a essa; ora nessuna ne vuole uno, quindi aspetta al punto di raduno.
+
+> He walks to the nearest band without a %s and joins it (%d want one).
+it Raggiunge la banda più vicina senza %s e si unisce a essa (%d ne vogliono uno).
+
+> Comes out as a Drummer. Train a Fifer and a Piper here too: they walk to a band and join it.
+it Esce come Tamburino. Addestra qui anche un Pifferaio e un Cornamusiere: raggiungono una banda e si uniscono a essa.
+
+> Walking to a Marching Band to join it (%s).
+it In cammino verso una Banda per unirsi a essa (%s).
+
+> No band to join: every band has a %s. Waiting.
+it Nessuna banda a cui unirsi: ogni banda ha un %s. In attesa.
+
+> Off to join a Marching Band.
+it In cammino per unirsi a una Banda.
+
+> JOIN BAND
+it UNISCI A BANDA
+
+> Join a band
+it Unisciti a una banda
+
+> He walks to the nearest Marching Band of yours without his instrument and joins it (+15 health to the band, his instrument and its solo). Or right-click a band to send him to that one.
+it Raggiunge la tua Banda più vicina senza il suo strumento e si unisce a essa (+15 salute alla banda, il suo strumento e il suo assolo). Oppure clic destro su una banda per mandarlo a quella.
+
+> No band wants him: every band has one already, or you have none (train a Marching Band at the Armoury).
+it Nessuna banda lo vuole: ogni banda ne ha già uno, o non ne hai (addestra una Banda all'Armeria).
+
+> RECRUIT FIFER
+it RECLUTA PIFFERAIO
+
+> RECRUIT PIPER
+it RECLUTA CORNAMUSIERE
+
+> Recruit a %s
+it Recluta un %s
+
+> A %s is trained at your nearest Armoury (%s, %d s) and walks to THIS band to join it (+15 health to the band, +5%% %s in its ring and the %s SOLO). One %s a band.
+it Un %s viene addestrato nell'Armeria più vicina (%s, %d s) e raggiunge QUESTA banda (+15 salute alla banda, +5%% %s nel suo cerchio e l'ASSOLO %s). Un %s per banda.
+
+> %d gold, %d powder
+it %d oro, %d polvere
+
+> The Marching Band (Armoury, needs a Barracks): unarmed musicians who march behind your soldiers. A new band is a Drummer; train a Fifer and a Piper at the Armoury, one at a time: each walks to a band without one and joins it (RECRUIT on a band's card sends him to that band; right-click a band to send one there). Every instrument always gives your soldiers and guns within 5 tiles +5%: drums movement speed, fife reload (muskets, pistols, cannons, mortars; not a man out of shots), pipes melee damage. Its SOLO gives +30% for 8 s, then 45 s before that instrument may solo again; one solo at a time in a band. Several bands may play, but their rings don't add up. The ring changes colour in a solo, so the enemy sees it coming: kill the band and the music stops.
+it La Banda (Armeria, serve una Caserma): musicisti disarmati che marciano dietro i tuoi soldati. Una nuova banda è un Tamburino; addestra un Pifferaio e un Cornamusiere all'Armeria, uno alla volta: ognuno raggiunge una banda che non ne ha uno e si unisce a essa (RECLUTA sulla scheda di una banda lo manda a quella; clic destro su una banda per mandarne uno lì). Ogni strumento dà sempre ai tuoi soldati e cannoni entro 5 caselle +5%: tamburo velocità di movimento, piffero ricarica (moschetti, pistole, cannoni, mortai; non a chi è a secco), cornamusa danno in mischia. Il suo ASSOLO dà +30% per 8 s, poi 45 s prima che quello strumento possa fare un altro assolo; un assolo alla volta per banda. Possono suonare più bande, ma i loro cerchi non si sommano. Il cerchio cambia colore durante un assolo, così il nemico lo vede arrivare: uccidi la banda e la musica si ferma.

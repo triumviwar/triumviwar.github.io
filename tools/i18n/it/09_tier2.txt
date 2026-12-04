@@ -1,0 +1,118 @@
+# Italian for tools/i18n/09_tier2.txt (see docs/more_languages.md)
+
+> Escapement
+it Scappamento
+
+> The Clockwork's tech building: it unlocks the Springer and holds the Tension research (HIGH LEAP). It uses Tension, so its gear ring must mesh with a Mainspring's ring (right beside it; an idler between them counts), and it must stay linked to the gear field: else it stands idle (NEEDS MAINSPRING). Needs a Light Works.
+it L'edificio tecnologico del Meccanismo: sblocca il Saltatore e ospita la ricerca di Tensione (SALTO ALTO). Usa Tensione, quindi il suo anello di ingranaggi deve ingranarsi con quello di una Molla Motrice (proprio accanto; conta anche un ingranaggio folle in mezzo), e deve restare collegato al campo di ingranaggi: altrimenti resta fermo (SERVE MOLLA). Richiede un'Officina Leggera.
+
+> Springer
+it Saltatore
+
+> A jack-in-the-box on a coil spring: it hops about and shoots spinning screws from its drill arm, at the ground and up at flyers. JUMP: a short crouch, then a leap of up to 5 tiles (10 s to wind the spring again); flat or down any time, UP onto high ground once HIGH LEAP is researched and you can see the spot. It cannot shoot in the air. Costs Tension. Made at the Light Works once an Escapement works.
+it Un pupazzo a molla su una molla a spirale: saltella qua e là e spara viti rotanti dal suo braccio a trapano, a terra e in alto contro i volanti. SALTA: un breve accovacciamento, poi un balzo fino a 5 caselle (10 s per ricaricare la molla); in piano o in discesa sempre, IN SALITA sul terreno alto una volta ricercato SALTO ALTO e se vedi il punto. Non può sparare in aria. Costa Tensione. Prodotto all'Officina Leggera quando uno Scappamento funziona.
+
+> High Leap
+it Salto Alto
+
+> HIGH LEAP
+it SALTO ALTO
+
+> A stiffer spring: every Springer can JUMP UP onto high ground too (only where you can see).
+it Una molla più rigida: ogni Saltatore può anche SALTARE IN SALITA sul terreno alto (solo dove vedi).
+
+> Winds TENSION, the Clockwork's second resource: a little by itself, more for every Winder cranking it (up to 3). Must stay linked to the gear field. Tension pays for the Springer and the Escapement's research; a building that uses Tension (the Escapement) must mesh its ring with a Mainspring's.
+it Carica la TENSIONE, la seconda risorsa del Meccanismo: un po' da sola, di più per ogni Caricatore che la gira (fino a 3). Deve restare collegata al campo di ingranaggi. La Tensione paga il Saltatore e la ricerca dello Scappamento; un edificio che usa Tensione (lo Scappamento) deve ingranare il suo anello con quello di una Molla Motrice.
+
+> The Clockwork's second resource, wound by Winders cranking a Mainspring that meshes with the gear field. It pays for the strong things: the Springer and the Escapement's research. A building that uses Tension (the Escapement) must mesh its ring with a Mainspring's.
+it La seconda risorsa del Meccanismo, caricata dai Caricatori che girano una Molla Motrice ingranata con il campo di ingranaggi. Paga le cose forti: il Saltatore e la ricerca dello Scappamento. Un edificio che usa Tensione (lo Scappamento) deve ingranare il suo anello con quello di una Molla Motrice.
+
+> NEEDS MAINSPRING
+it SERVE MOLLA
+
+> MESHES MAINSPRING
+it INGRANA MOLLA
+
+> Its ring meshes with no Mainspring: it will stand idle. Place it right beside a Mainspring.
+it Il suo anello non si ingrana con nessuna Molla Motrice: resterà fermo. Mettilo proprio accanto a una Molla Motrice.
+
+> Not enough Tension: it needs %d. Winders cranking a Mainspring wind more.
+it Tensione insufficiente: ne servono %d. I Caricatori che girano una Molla Motrice ne caricano di più.
+
+> Needs an Escapement first.
+it Serve prima uno Scappamento.
+
+> The Escapement stands idle: mesh its gear ring with a Mainspring's.
+it Lo Scappamento è fermo: ingrana il suo anello con quello di una Molla Motrice.
+
+> The Escapement is unlinked: its gear ring must mesh with the gear field.
+it Lo Scappamento è scollegato: il suo anello deve ingranarsi con il campo di ingranaggi.
+
+> Only a Springer can JUMP.
+it Solo un Saltatore può SALTARE.
+
+> It is already jumping.
+it Sta già saltando.
+
+> The spring is still winding back: JUMP in %d s.
+it La molla si sta ancora ricaricando: SALTO tra %d s.
+
+> It has run down: wind it up first.
+it È scarico: prima dagli la carica.
+
+> Jumping UP onto high ground needs HIGH LEAP: research it at the Escapement.
+it Saltare in salita sul terreno alto richiede SALTO ALTO: ricercalo allo Scappamento.
+
+> No room to land there.
+it Non c'è spazio per atterrare lì.
+
+> A Springer can only jump up where you can see.
+it Un Saltatore può saltare in salita solo dove vedi.
+
+> Too close to jump.
+it Troppo vicino per saltare.
+
+> JUMP
+it SALTA
+
+> Jump
+it Salta
+
+> Tap where: after a short crouch the Springer leaps up to %d tiles along an arc (each Springer selected, to its own spot of the group). Flat ground and down a cliff any time; %s Not onto water, cliffs or buildings. It cannot shoot in the air; the spring winds back in %d s.
+it Tocca il punto: dopo un breve accovacciamento il Saltatore balza fino a %d caselle lungo un arco (ogni Saltatore selezionato, verso il proprio punto del gruppo). In piano e giù da un dirupo sempre; %s Non sull'acqua, sui dirupi o sugli edifici. Non può sparare in aria; la molla si ricarica in %d s.
+
+> UP onto high ground too, where you can see (HIGH LEAP).
+it IN SALITA anche sul terreno alto, dove vedi (SALTO ALTO).
+
+> UP onto high ground once HIGH LEAP is researched at the Escapement (and only where you can see).
+it IN SALITA sul terreno alto una volta ricercato SALTO ALTO allo Scappamento (e solo dove vedi).
+
+> Tap where to JUMP (up to 5 tiles; up a cliff only with HIGH LEAP, where you can see)
+it Tocca dove SALTARE (fino a 5 caselle; in cima a un dirupo solo con SALTO ALTO, dove vedi)
+
+> Click where to JUMP (up to 5 tiles; up a cliff only with HIGH LEAP, where you can see)
+it Clicca dove SALTARE (fino a 5 caselle; in cima a un dirupo solo con SALTO ALTO, dove vedi)
+
+> NEEDS MAINSPRING: its ring meshes with no Mainspring, so it stands idle (no research, no Springers). Build a Mainspring right beside it.
+it SERVE MOLLA: il suo anello non si ingrana con nessuna Molla Motrice, quindi resta fermo (niente ricerca, niente Saltatori). Costruisci una Molla Motrice proprio accanto.
+
+> Working: its ring meshes with a Mainspring. Springers can be made at the Light Works%s.
+it Attivo: il suo anello si ingrana con una Molla Motrice. I Saltatori si possono produrre all'Officina Leggera%s.
+
+> ; HIGH LEAP can be researched here
+it ; qui si può ricercare SALTO ALTO
+
+> In the air.
+it In aria.
+
+> JUMP ready
+it SALTO pronto
+
+> JUMP in %d s
+it SALTO tra %d s
+
+> HIGH LEAP: it can jump up onto high ground it can see.
+it SALTO ALTO: può saltare sul terreno alto che vede.
+
+> Flat and down only (HIGH LEAP at the Escapement: up too).
+it Solo in piano e in discesa (SALTO ALTO allo Scappamento: anche in salita).

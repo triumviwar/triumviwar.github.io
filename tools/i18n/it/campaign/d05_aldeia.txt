@@ -1,0 +1,448 @@
+# Italian for tools/i18n/campaign/d05_aldeia.txt (see docs/more_languages.md)
+
+> The church of São Rafael
+it La chiesa di São Rafael
+
+> The granary
+it Il granaio
+
+> A house of the mission
+it Una casa della missione
+
+> The mission's fields
+it I campi della missione
+
+> A house of Santa Luzia
+it Una casa di Santa Luzia
+
+> The chapel of Santa Luzia
+it La cappella di Santa Luzia
+
+> The river fort's barracks
+it La Caserma del forte sul fiume
+
+> The river fort's horse breeder
+it L'Allevamento del forte sul fiume
+
+> The river fort's palisade
+it La Palizzata del forte sul fiume
+
+> The church of São Rafael must stand until the people leave it.
+it La chiesa di São Rafael deve resistere finché la gente non l'avrà lasciata.
+
+> THE FIRST NIGHT: the people in the three fields can't hear the bell. Send a soldier or Father Tomasz to each field: its people run for the church when one of yours reaches them. In the churchyard: {sheltered} of {field_n}.
+it LA PRIMA NOTTE: la gente nei tre campi non sente la campana. Manda un soldato o Padre Tomasz in ogni campo: quando uno dei tuoi li raggiunge, corrono verso la chiesa. Nel sagrato: {sheltered} su {field_n}.
+
+> Fetch the people from the three fields: {sheltered} of {field_n} at the church.
+it Vai a prendere la gente nei tre campi: {sheltered} su {field_n} alla chiesa.
+
+> Dawn in {clock:night}.
+it L'alba tra {clock:night}.
+
+> THE HAMLET: ride out along the causeway (west) to Santa Luzia. Drive the Raptors off: its people come out of the chapel and follow your men back to the church ({hamlet_in} of {hamlet_n}).
+it IL BORGO: cavalca lungo la strada rialzata (a ovest) fino a Santa Luzia. Scaccia i Raptor: la gente esce dalla cappella e segue i tuoi uomini fino alla chiesa ({hamlet_in} su {hamlet_n}).
+
+> Santa Luzia (west, the causeway): drive the pack off, bring its people back ({hamlet_in} of {hamlet_n}).
+it Santa Luzia (ovest, la strada rialzata): scaccia il branco, riporta indietro la sua gente ({hamlet_in} su {hamlet_n}).
+
+> The chapel at Santa Luzia holds for {clock:hamlet}.
+it La cappella di Santa Luzia resiste per {clock:hamlet}.
+
+> Drill the CAVALRY CHARGE at the river fort's Horse Breeder (far down the trail: select it on the map). A Horseman's first blow after a gallop then hits more than twice as hard on light creatures.
+it Addestra la CARICA DI CAVALLERIA all'Allevamento del forte sul fiume (in fondo al sentiero: selezionalo sulla mappa). Il primo colpo di un Cavaliere dopo un galoppo colpirà allora più del doppio contro le creature leggere.
+
+> Shoot down the flyers over the village: where they circle, the pack follows ({hatch_left} left).
+it Abbatti i volanti sopra il villaggio: dove girano in cerchio, il branco segue ({hatch_left} rimasti).
+
+> THE ROAD TO THE FORT: the people follow Father Tomasz. Walk him down the trail to the river fort and keep the column covered: at the fort {at_fort} of {people_n}. The flood on both sides is the creatures' road, not yours.
+it LA STRADA PER IL FORTE: la gente segue Padre Tomasz. Accompagnalo lungo il sentiero fino al forte sul fiume e tieni la colonna coperta: al forte {at_fort} su {people_n}. L'acqua alta ai due lati è la strada delle creature, non la tua.
+
+> The people follow Tomasz: walk him to the river fort. At the fort {at_fort} of {people_n}.
+it La gente segue Tomasz: portalo al forte sul fiume. Al forte {at_fort} su {people_n}.
+
+> The fort shuts its gate at dusk: {clock:column}.
+it Il forte chiude la porta al tramonto: {clock:column}.
+
+> A forward Mother has rooted on the mud bank in the north flood. While she lives every wave is bigger. Kill her if you can spare the men.
+it Una Madre avanzata ha radicato sul banco di fango nell'acqua alta a nord. Finché vive, ogni ondata è più grande. Uccidila se puoi risparmiare gli uomini.
+
+> Your Mother must live.
+it La tua Madre deve vivere.
+
+> THE RAID: break the church of São Rafael, or catch more than half of the people before they reach the river fort: caught {dead_p} of {people_n} (more than {half} wins). Lay eggs on your Mother's card; the granary feeds whoever holds it.
+it LA RAZZIA: abbatti la chiesa di São Rafael, o prendi più di metà della gente prima che raggiunga il forte sul fiume: presi {dead_p} su {people_n} (più di {half} per vincere). Deponi uova dalla scheda della tua Madre; il granaio nutre chi lo tiene.
+
+> Break the church, or catch more than {half} of {people_n} people ({dead_p} now).
+it Abbatti la chiesa, o prendi più di {half} persone su {people_n} (ora {dead_p}).
+
+> The Tapajós, the wet season 2776. The swarm comes out of the flooded forest at Father Tomasz's mission village. Bring the people to the river fort.
+it Il Tapajós, la stagione delle piogge del 2776. Lo sciame esce dalla foresta allagata alla missione di Padre Tomasz. Porta la gente al forte sul fiume.
+
+> The Mission
+it La Missione
+
+> Father Tomasz, Brother Tiago and the mission's militia at São Rafael; the river fort down the trail.
+it Padre Tomasz, fra Tiago e la milizia della missione a São Rafael; il forte sul fiume in fondo al sentiero.
+
+> The Swarm
+it Lo Sciame
+
+> The creatures out of the flooded forest: a forward Mother, her Sires, Raptors and flyers.
+it Le creature uscite dalla foresta allagata: una Madre avanzata, i suoi Sire, Raptor e volanti.
+
+> Brother Tiago
+it Fra Tiago
+
+> Captain Sobral
+it Capitano Sobral
+
+> The Flood
+it La Piena
+
+> After Minas, Tomasz asked for the hardest place in Brazil. They sent him up the Tapajós.
+it Dopo Minas, Tomasz chiese il posto più duro del Brasile. Lo mandarono a risalire il Tapajós.
+
+> In the wet season of 2776 he met the swarm, before any of us in Rome knew what it was.
+it Nella stagione delle piogge del 2776 incontrò lo sciame, prima che chiunque di noi a Roma sapesse cosa fosse.
+
+> São Rafael. Thirty families, a church of timber, fields on the dry ground above the flood.
+it São Rafael. Trenta famiglie, una chiesa di legno, i campi sulla terra asciutta sopra la piena.
+
+> Brother Tiago taught the catechism in his own tongue. I taught it in Portuguese, and the children laughed at my accent.
+it Fra Tiago insegnava il catechismo nella sua lingua. Io lo insegnavo in portoghese, e i bambini ridevano del mio accento.
+
+> Word of Rome had come up the river before me. They trusted me before I had earned it.
+it La notizia di Roma aveva risalito il fiume prima di me. Si fidarono di me prima che me lo fossi meritato.
+
+> I had left Minas uneasy. I thought the frontier would be quieter.
+it Avevo lasciato Minas inquieto. Pensavo che la frontiera sarebbe stata più tranquilla.
+
+> Ramos was somewhere in the south by then. I prayed for him on the boat.
+it A quel tempo Ramos era da qualche parte nel sud. Pregai per lui sulla barca.
+
+> That year the river came up into the forest and did not go down.
+it Quell'anno il fiume salì nella foresta e non scese più.
+
+> Tomasz tells that night as a priest. Here it is from the flooded forest, where nobody was keeping count.
+it Tomasz racconta quella notte da sacerdote. Eccola dalla foresta allagata, dove nessuno teneva il conto.
+
+> The wet season. The forest stands in the river. The pack is hungry, and the village smells of grain and smoke.
+it La stagione delle piogge. La foresta sta in mezzo al fiume. Il branco ha fame, e il villaggio sa di grano e di fumo.
+
+> Tiago, the bell! Ring it!
+it Tiago, la campana! Suonala!
+
+> They are out in the fields, Father. In this rain they will not hear it.
+it Sono fuori nei campi, Padre. Con questa pioggia non la sentiranno.
+
+> The people in the three fields can't hear the bell. Send a soldier or Father Tomasz to each field: its people run for the church when one of yours reaches them.
+it La gente nei tre campi non sente la campana. Manda un soldato o Padre Tomasz in ogni campo: quando uno dei tuoi li raggiunge, corrono verso la chiesa.
+
+> Your men wade the flooded forest at half pace. The creatures go through it as fast as on dry ground. Keep to the dry paths.
+it I tuoi uomini guadano la foresta allagata a metà velocità. Le creature la attraversano veloci come sulla terra asciutta. Resta sui sentieri asciutti.
+
+> To the church! All of you! Leave the baskets!
+it Alla chiesa! Tutti! Lasciate i cesti!
+
+> Something comes out of the flood at the west field. Raptors.
+it Qualcosa esce dall'acqua al campo ovest. Raptor.
+
+> Those are not jaguars, Father.
+it Quelli non sono giaguari, Padre.
+
+> More come out of the flood at the north field.
+it Altri escono dall'acqua al campo nord.
+
+> And at the river field, by the landing.
+it E al campo sul fiume, vicino all'approdo.
+
+> Everyone from the fields is in the churchyard, Father. The children too.
+it Tutti quelli dei campi sono nel sagrato, Padre. Anche i bambini.
+
+> They come up the bluff for the churchyard. Hold the line on the bluff.
+it Salgono il dirupo verso il sagrato. Tieni la linea sul dirupo.
+
+> Kneel, all of you, and stay down. Let the men shoot over you.
+it In ginocchio, tutti, e state giù. Lasciate che gli uomini sparino sopra di voi.
+
+> Dawn. I have never been so glad of a grey sky.
+it L'alba. Non sono mai stato così contento di un cielo grigio.
+
+> Dawn. Whoever was still out in the fields runs in now, if they can.
+it L'alba. Chi era ancora fuori nei campi corre dentro adesso, se può.
+
+> Horses on the trail from the south: the relief from the river fort.
+it Cavalli sul sentiero da sud: i rinforzi dal forte sul fiume.
+
+> Captain Sobral, of the river fort. Your canoe reached us yesterday. We rode all night.
+it Capitano Sobral, del forte sul fiume. La vostra canoa ci ha raggiunti ieri. Abbiamo cavalcato tutta la notte.
+
+> The Governor's purse is thin since Minas. I could bring only a few.
+it Dopo Minas la borsa del Governatore è magra. Ho potuto portarne solo pochi.
+
+> Santa Luzia. The hamlet on the causeway. Nobody came in from there.
+it Santa Luzia. Il borgo sulla strada rialzata. Da lì non è arrivato nessuno.
+
+> My sister's family is there. They will have gone into the chapel.
+it Lì c'è la famiglia di mia sorella. Si saranno chiusi nella cappella.
+
+> Ride out along the causeway (west) to Santa Luzia. Drive the Raptors off, and its people come out and follow your men back.
+it Cavalca lungo la strada rialzata (a ovest) fino a Santa Luzia. Scaccia i Raptor, e la sua gente uscirà e seguirà i tuoi uomini indietro.
+
+> My horsemen are drilled for the charge, if the fort gives them the time. A charge breaks the small ones like reeds.
+it I miei cavalieri sono addestrati alla carica, se il forte gliene dà il tempo. Una carica spezza i piccoli come canne.
+
+> Select the river fort's Horse Breeder (down the trail) and press CHARGE: the drill needs nobody there.
+it Seleziona l'Allevamento del forte sul fiume (in fondo al sentiero) e premi CARICA: per l'addestramento non serve nessuno lì.
+
+> The Charge is drilled. Gallop your Horsemen into the light ones.
+it La Carica è addestrata. Lancia al galoppo i tuoi Cavalieri contro quelli leggeri.
+
+> Small flyers circle over the village. Where they circle, the pack follows.
+it Piccoli volanti girano in cerchio sopra il villaggio. Dove girano, il branco segue.
+
+> Shoot those birds down! They are not birds.
+it Abbattete quegli uccelli! Non sono uccelli.
+
+> The flyers are down. The pack comes on blind.
+it I volanti sono abbattuti. Il branco avanza alla cieca.
+
+> The people of Santa Luzia come out of the chapel. They follow your men back along the causeway.
+it La gente di Santa Luzia esce dalla cappella. Segue i tuoi uomini indietro lungo la strada rialzata.
+
+> They hid in the chapel all night. They prayed the whole time, my sister says.
+it Si sono nascosti nella cappella tutta la notte. Hanno pregato tutto il tempo, dice mia sorella.
+
+> The flyers still circle over you: more of the pack comes at the causeway out of the flood.
+it I volanti girano ancora sopra di voi: altri del branco escono dall'acqua verso la strada rialzata.
+
+> A few come up at the village while your riders are away.
+it Alcuni salgono al villaggio mentre i tuoi cavalieri sono lontani.
+
+> The chapel at Santa Luzia is broken. Nobody comes out.
+it La cappella di Santa Luzia è sfondata. Non esce nessuno.
+
+> They are in, Father. All we could find.
+it Sono dentro, Padre. Tutti quelli che abbiamo trovato.
+
+> In the north flood a big one has rooted on the mud bank: a forward Mother. While she lives, every wave is bigger than the last.
+it Nell'acqua a nord una grossa ha radicato sul banco di fango: una Madre avanzata. Finché vive, ogni ondata è più grande dell'ultima.
+
+> And that Sire beside her. My men call him the Lindqvist Sire. They say he came out of the doctor's cages.
+it E quel Sire accanto a lei. I miei uomini lo chiamano il Sire di Lindqvist. Dicono che sia uscito dalle gabbie del dottore.
+
+> We cannot hold this, Father. Not with these men. The fort can.
+it Non possiamo tenere questo posto, Padre. Non con questi uomini. Il forte sì.
+
+> Then we go. Everyone. The old ones in the middle.
+it Allora andiamo. Tutti. I vecchi in mezzo.
+
+> The people follow Father Tomasz. Walk him down the trail to the river fort, and keep the column covered.
+it La gente segue Padre Tomasz. Accompagnalo lungo il sentiero fino al forte sul fiume, e tieni la colonna coperta.
+
+> Burn the fields and the granary, Father. Leave them nothing to eat.
+it Bruciate i campi e il granaio, Padre. Non lasciate loro niente da mangiare.
+
+> That is the people's bread for the winter.
+it È il pane della gente per l'inverno.
+
+> They ask you to choose, Father. They will do what you say.
+it Chiedono a voi di scegliere, Padre. Faranno quello che dite.
+
+> Captain Sobral would burn the fields and the granary so the swarm finds nothing to eat. They are the people's bread for the winter.
+it Il capitano Sobral brucerebbe i campi e il granaio perché lo sciame non trovi niente da mangiare. Sono il pane della gente per l'inverno.
+
+> God forgive me. Burn them.
+it Dio mi perdoni. Bruciateli.
+
+> No. It is their bread. We will hold them off with powder.
+it No. È il loro pane. Li terremo lontani con la polvere.
+
+> The fields and the granary burn behind the column.
+it I campi e il granaio bruciano dietro la colonna.
+
+> Behind the column the swarm comes up into the fields and feeds. Its waves come bigger.
+it Dietro la colonna lo sciame sale nei campi e si nutre. Le sue ondate crescono.
+
+> They come out of the flood at the column.
+it Escono dall'acqua verso la colonna.
+
+> The big one in the flood is down! They come slower now.
+it Quella grossa nell'acqua è giù! Ora arrivano più lenti.
+
+> The first of the people reach the river fort.
+it I primi della gente raggiungono il forte sul fiume.
+
+> I am hit. Keep them walking, Tiago.
+it Sono ferito. Falli camminare, Tiago.
+
+> Stay close to me. Do not look into the water.
+it Restate vicino a me. Non guardate nell'acqua.
+
+> Dusk. The river fort shuts its gate. Whoever is still on the trail is left to the flood.
+it Il tramonto. Il forte sul fiume chiude la porta. Chi è ancora sul sentiero è lasciato alla piena.
+
+> The church of São Rafael falls with the people in its yard.
+it La chiesa di São Rafael cade con la gente nel sagrato.
+
+> Nobody of São Rafael is left alive.
+it Di São Rafael non è rimasto vivo nessuno.
+
+> Your Mother is rooted on the mud bank. Lay eggs on her card: Raptors by the Tyrant Sire, flyers by the Storm Sire.
+it La tua Madre è radicata sul banco di fango. Deponi uova dalla sua scheda: Raptor col Sire Tiranno, volanti col Sire della Tempesta.
+
+> The flood is your road: your creatures cross it at full pace, the men wade it slowly. The granary feeds whoever stands round it.
+it La piena è la tua strada: le tue creature la attraversano a piena velocità, gli uomini la guadano lentamente. Il granaio nutre chi gli sta attorno.
+
+> Horses on the trail from the south: the men from the river fort.
+it Cavalli sul sentiero da sud: gli uomini del forte sul fiume.
+
+> The people leave the bluff and go down the trail in a long line.
+it La gente lascia il dirupo e scende il sentiero in una lunga fila.
+
+> The column breaks in the flood. Nobody counts what is left.
+it La colonna si spezza nella piena. Nessuno conta quel che resta.
+
+> The fort's gate shuts on the last of them.
+it La porta del forte si chiude sugli ultimi.
+
+> The Mother is dead. The pack scatters into the flood.
+it La Madre è morta. Il branco si disperde nella piena.
+
+> We came through the fort's gate at dusk, and I counted them.
+it Passammo la porta del forte al tramonto, e li contai.
+
+> Most of them were there. I counted twice to be sure.
+it C'erano quasi tutti. Contai due volte per esserne sicuro.
+
+> Some of them were there. I named the others that night, on my knees.
+it Ce n'erano alcuni. Quella notte, in ginocchio, nominai gli altri.
+
+> Few of them were there. I have their names still.
+it Ce n'erano pochi. Ho ancora i loro nomi.
+
+> Behind us the smoke of the fields stood over the forest all night.
+it Dietro di noi il fumo dei campi rimase sopra la foresta tutta la notte.
+
+> Behind us the fields stood green in the rain. The swarm fed on them all season.
+it Dietro di noi i campi restavano verdi sotto la pioggia. Lo sciame se ne nutrì tutta la stagione.
+
+> A priest, a catechist and a handful of dragoons brought a village through the flood.
+it Un sacerdote, un catechista e una manciata di dragoni portarono un villaggio attraverso la piena.
+
+> He would not burn the poor's bread. My soldiers paid for that bread on the Tapajós for years. I would have done the same.
+it Non volle bruciare il pane dei poveri. I miei soldati pagarono quel pane sul Tapajós per anni. Avrei fatto lo stesso.
+
+> He burned the poor's bread to starve the swarm. He has confessed it every year since. It was a hard thing, and he chose it.
+it Bruciò il pane dei poveri per affamare lo sciame. Da allora lo confessa ogni anno. Fu una cosa dura, e la scelse lui.
+
+> That is not how it went. Tomasz brought them to the fort. Hear it again from him.
+it Non andò così. Tomasz li portò al forte. Ascoltatelo di nuovo da lui.
+
+> Rome, the present. The King tells it.
+it Roma, il presente. Racconta il Re.
+
+> São Rafael, on the Tapajós, the wet season 2776.
+it São Rafael, sul Tapajós, la stagione delle piogge del 2776.
+
+> The bell in the night.
+it La campana nella notte.
+
+> The relief from the river fort.
+it I rinforzi dal forte sul fiume.
+
+> The fields at dusk.
+it I campi al tramonto.
+
+> The Tapajós, the wet season 2776. You are Tomasz's mission village of São Rafael: Father Tomasz, Brother Tiago and the mission's militia.
+it Il Tapajós, la stagione delle piogge del 2776. Tu sei la missione di São Rafael di Tomasz: Padre Tomasz, fra Tiago e la milizia della missione.
+
+> Something hunts in the flooded forest round the village. First bring the people in from the fields to the church; then the relief rides up from the river fort, and the hamlet of Santa Luzia must be fetched.
+it Qualcosa caccia nella foresta allagata attorno al villaggio. Prima porta la gente dai campi alla chiesa; poi i rinforzi arrivano dal forte sul fiume, e bisogna andare a prendere il borgo di Santa Luzia.
+
+> Then lead everyone down the trail to the river fort. Men wade the flood slowly; the creatures do not.
+it Poi guida tutti lungo il sentiero fino al forte sul fiume. Gli uomini guadano la piena lentamente; le creature no.
+
+> The Tapajós, the wet season 2776. You are the swarm in the flooded forest: a forward Mother rooted on a mud bank, her two Sires and a pack.
+it Il Tapajós, la stagione delle piogge del 2776. Tu sei lo sciame nella foresta allagata: una Madre avanzata radicata su un banco di fango, i suoi due Sire e un branco.
+
+> The village on the bluff has grain and people. Break its church, or catch more than half of its people before they reach the river fort down the trail.
+it Il villaggio sul dirupo ha grano e persone. Abbatti la sua chiesa, o prendi più di metà della sua gente prima che raggiunga il forte sul fiume in fondo al sentiero.
+
+> The River Fort
+it Il Forte sul Fiume
+
+> {at_fort} of the {people_n} people of São Rafael reached the river fort.
+it {at_fort} delle {people_n} persone di São Rafael raggiunsero il forte sul fiume.
+
+> The fields and the granary were burned behind them.
+it I campi e il granaio furono bruciati dietro di loro.
+
+> The fields were left standing for their return. The swarm fed on them.
+it I campi furono lasciati in piedi per il loro ritorno. Lo sciame se ne nutrì.
+
+> The forward Mother on the mud bank was killed.
+it La Madre avanzata sul banco di fango fu uccisa.
+
+> Of the {people_n} people of São Rafael, {dead_p} never reached the fort.
+it Delle {people_n} persone di São Rafael, {dead_p} non raggiunsero mai il forte.
+
+> THE FIELDS
+it I CAMPI
+
+> BURN THEM
+it BRUCIALI
+
+> The swarm finds nothing to eat here: its waves come no bigger. The people come home to ashes.
+it Qui lo sciame non trova niente da mangiare: le sue ondate non crescono. La gente torna a casa tra le ceneri.
+
+> LEAVE THEM
+it LASCIALI
+
+> The people's bread for their return. The swarm will feed on it: its waves come bigger.
+it Il pane della gente per il ritorno. Lo sciame se ne nutrirà: le sue ondate crescono.
+
+> NEW: THE DRAGOON. A Musketeer on a horse: he rides fast down the trails and fires on foot. The relief brings four; the river fort's Barracks trains more beside its Horse Breeder.
+it NUOVO: IL DRAGONE. Un Moschettiere a cavallo: corre veloce lungo i sentieri e spara a piedi. I rinforzi ne portano quattro; la Caserma del forte sul fiume ne addestra altri accanto al suo Allevamento.
+
+> NEW: THE CAVALRY CHARGE. Drill it at a Horse Breeder: a Horseman's first blow after a gallop hits more than twice as hard on light creatures, and throws them back.
+it NUOVO: LA CARICA DI CAVALLERIA. Addestrala in un Allevamento: il primo colpo di un Cavaliere dopo un galoppo colpisce più del doppio contro le creature leggere, e le respinge.
+
+> The forward Mother
+it La Madre avanzata
+
+> Father Tomasz at his mission of São Rafael on the Tapajós.
+it Padre Tomasz nella sua missione di São Rafael sul Tapajós.
+
+> The catechist of São Rafael, a son of the village: he teaches in his own tongue.
+it Il catechista di São Rafael, un figlio del villaggio: insegna nella sua lingua.
+
+> A militiaman of the mission, armed by the Crown in 2773.
+it Un miliziano della missione, armato dalla Corona nel 2773.
+
+> A villager of São Rafael.
+it Un abitante di São Rafael.
+
+> Captain Duarte Sobral, commanding the river fort on the Tapajós.
+it Il capitano Duarte Sobral, al comando del forte sul fiume sul Tapajós.
+
+> A Brood Mother rooted on a mud bank in the flooded forest.
+it Una Madre della Covata radicata su un banco di fango nella foresta allagata.
+
+> Not in the flooded forest: nothing stands in the várzea's water.
+it Non nella foresta allagata: nulla si regge nell'acqua della várzea.
+
+> Tomasz wrote from the river fort. He brought them out of São Rafael, and asked me for nothing but a priest for the fort.
+it Tomasz scrisse dal forte sul fiume. Li aveva portati fuori da São Rafael, e non mi chiese nulla se non un sacerdote per il forte.
+
+> He left the fields standing. My soldiers paid for that bread for years. I would have done the same.
+it Lasciò i campi in piedi. I miei soldati pagarono quel pane per anni. Avrei fatto lo stesso.
+
+> He burned the fields behind them. He confesses it every year. It was hard, and it was his to choose.
+it Bruciò i campi dietro di loro. Lo confessa ogni anno. Fu duro, e stava a lui scegliere.
+
+> On the Tapajós I learnt that the swarm does not hate anyone. It eats. That is worse.
+it Sul Tapajós ho imparato che lo sciame non odia nessuno. Mangia. È peggio.
+
+> Tiago still writes to me from the fort. He says the children have stopped looking into the water.
+it Tiago mi scrive ancora dal forte. Dice che i bambini hanno smesso di guardare nell'acqua.

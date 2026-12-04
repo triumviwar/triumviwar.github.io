@@ -1,0 +1,160 @@
+# Italian for tools/i18n/92_ww_online.txt (see docs/more_languages.md)
+
+> WORLD WAR ONLINE
+it GUERRA MONDIALE ONLINE
+
+> Play one world war with friends on other devices, each of you a side. One of you hosts: the war is kept on the host's device and goes on when you meet again. The others join with the room's code. Turns go one side after another; you watch the others' marches on your own map.
+it Gioca una guerra mondiale con amici su altri dispositivi, ognuno con una parte. Uno di voi ospita: la guerra resta sul dispositivo di chi ospita e riprende quando vi ritrovate. Gli altri entrano con il codice della stanza. I turni vanno una parte dopo l'altra; sulla tua mappa vedi le marce degli altri.
+
+> Your name (your friends see it)
+it Il tuo nome (lo vedono i tuoi amici)
+
+> HOST A WAR
+it OSPITA UNA GUERRA
+
+> A PERSON
+it UNA PERSONA
+
+> a person
+it una persona
+
+> YOUR SIDE
+it LA TUA PARTE
+
+> A PERSON is a friend's side (or yours): two or three people. The others are computers, played on the host's device.
+it UNA PERSONA è la parte di un amico (o la tua): due o tre persone. Le altre sono computer, giocati sul dispositivo di chi ospita.
+
+> HOST THIS WAR
+it OSPITA QUESTA GUERRA
+
+> An online war needs at least two people: make a second side A PERSON.
+it Una guerra online richiede almeno due persone: rendi UNA PERSONA una seconda parte.
+
+> JOIN A FRIEND'S WAR
+it UNISCITI ALLA GUERRA DI UN AMICO
+
+> Type the code your friend gave you.
+it Scrivi il codice che ti ha dato il tuo amico.
+
+> YOUR ONLINE WARS (you host them)
+it LE TUE GUERRE ONLINE (le ospiti tu)
+
+> HOST AGAIN
+it OSPITA DI NUOVO
+
+> THE WAR'S ROOM
+it LA STANZA DELLA GUERRA
+
+> ROOM CODE: %s
+it CODICE STANZA: %s
+
+> A war hosted before: %s, season %d. Each friend sits at their old side by their name.
+it Una guerra già ospitata: %s, stagione %d. Ogni amico riprende la sua vecchia parte grazie al nome.
+
+> a friend
+it un amico
+
+> %s (not here yet)
+it %s (non ancora qui)
+
+> waiting for a player
+it in attesa di un giocatore
+
+> TAKE THIS SIDE
+it PRENDI QUESTA PARTE
+
+> GO ON WITH THE WAR
+it CONTINUA LA GUERRA
+
+> Waiting for every person's side to have its player. Tell your friends the code.
+it In attesa che ogni parte di una persona abbia il suo giocatore. Dai il codice ai tuoi amici.
+
+> Not everyone is back yet. You may go on: an absent friend's side waits for them on its turn.
+it Non sono ancora tornati tutti. Puoi continuare: la parte di un amico assente lo aspetta al suo turno.
+
+> The host starts the war. Keep this page open.
+it Chi ospita avvia la guerra. Tieni aperta questa pagina.
+
+> Every person's side needs its player first.
+it Ogni parte di una persona deve prima avere il suo giocatore.
+
+> Opening the room...
+it Apertura della stanza...
+
+> Joining the room...
+it Ingresso nella stanza...
+
+> Room %s is open. Tell your friends the code.
+it La stanza %s è aperta. Dai il codice ai tuoi amici.
+
+> %s left the room.
+it %s ha lasciato la stanza.
+
+> %s joined.
+it %s è entrato.
+
+> In the room. The host starts the war.
+it Nella stanza. Chi ospita avvia la guerra.
+
+> In the room. Pick a free side.
+it Nella stanza. Scegli una parte libera.
+
+> That side is taken.
+it Quella parte è già presa.
+
+> Wait: the host is in a battle.
+it Aspetta: chi ospita è in battaglia.
+
+> Not your turn now.
+it Non è il tuo turno.
+
+> %s is played by the computer from now on.
+it %s è giocata dal computer da ora in poi.
+
+> The battle is over. The host carries the result onto the world map.
+it La battaglia è finita. Chi ospita porta il risultato sulla mappa del mondo.
+
+> The battle of %s is being fought (%s against %s). The war waits for its end.
+it Si combatte la battaglia di %s (%s contro %s). La guerra attende la sua fine.
+
+> the free militia
+it la milizia libera
+
+> Waiting for %s to answer the battle question.
+it In attesa che %s risponda alla domanda sulla battaglia.
+
+> %s is playing their turn. Watch the map.
+it %s sta giocando il suo turno. Guarda la mappa.
+
+> %s has left the room. Their side waits for them.
+it %s ha lasciato la stanza. La sua parte lo aspetta.
+
+> Leave the war? Your side waits for you: join the host's room again with its code to go on.
+it Lasciare la guerra? La tua parte ti aspetta: rientra nella stanza di chi ospita con il suo codice per continuare.
+
+> Save the war and close its room? Your friends go back to their menus; host it again later from ONLINE and they join with the new code.
+it Salvare la guerra e chiudere la sua stanza? I tuoi amici tornano ai loro menu; ospitala di nuovo più tardi da ONLINE ed entreranno con il nuovo codice.
+
+> %s IS AWAY
+it %s È ASSENTE
+
+> It is their turn, but they are not in the room. The war waits for them: tell them the room's code (%s) to come back.
+it È il suo turno, ma non è nella stanza. La guerra lo aspetta: dagli il codice della stanza (%s) per tornare.
+
+> Or the computer plays their side from now on (Normal).
+it Oppure da ora in poi la sua parte la gioca il computer (Normale).
+
+> HAND TO THE COMPUTER
+it AFFIDA AL COMPUTER
+
+> To the battlefield: the battle of %s starts when both players are there.
+it Al campo di battaglia: la battaglia di %s inizia quando entrambi i giocatori sono lì.
+
+> THE WAR'S ROOM CLOSED
+it LA STANZA DELLA GUERRA È CHIUSA
+
+> The war is kept on the host's device. When the host opens its room again, join with the new code: you sit at your side again.
+it La guerra resta sul dispositivo di chi ospita. Quando riapre la stanza, entra con il nuovo codice: riprendi la tua parte.
+
+> The world war with friends on other devices: host a war and tell them its code, or join a friend's.
+it La guerra mondiale con amici su altri dispositivi: ospita una guerra e dai loro il codice, o unisciti a quella di un amico.

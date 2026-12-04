@@ -1,0 +1,349 @@
+# Italian for tools/i18n/campaign/e01_brazil.txt (see docs/more_languages.md)
+
+> The harbour fort
+it Il forte del porto
+
+> The harbour's Barracks
+it La Caserma del porto
+
+> BRAZIL'S PEOPLE: bring them to the ships ({aboard} of {people_n} aboard). If fewer than two in five are aboard when the ships sail, the army has failed them.
+it LA GENTE DEL BRASILE: portala alle navi ({aboard} su {people_n} a bordo). Se quando le navi salpano a bordo ce ne sono meno di due su cinque, l'esercito li ha traditi.
+
+> People aboard: {aboard} of {people_n}.
+it Persone a bordo: {aboard} su {people_n}.
+
+> The harbour fort at the port must stand: the ships load under its guns.
+it Il forte del porto deve reggere: le navi si caricano sotto i suoi cannoni.
+
+> THE FORD: hold the ford with the line and the guns. The outposts on the far side are falling back across it. The front breaks in {clock:front}.
+it IL GUADO: tieni il guado con la linea e i cannoni. Gli avamposti sull'altra sponda stanno ripiegando attraverso il guado. Il fronte cede tra {clock:front}.
+
+> Hold the ford: the front breaks in {clock:front}.
+it Tieni il guado: il fronte cede tra {clock:front}.
+
+> Cover the outposts' families as they come over the ford: {g1_in} of {g1_n} across.
+it Copri le famiglie degli avamposti mentre attraversano il guado: {g1_in} su {g1_n} dall'altra parte.
+
+> THE COLUMN: the people walk to the coast by themselves, in three groups. Alone a group only walks; with your DRUMMER beside it (six tiles) it keeps the army's pace. Move him from group to group, and keep the line between them and the forest.
+it LA COLONNA: la gente cammina da sola verso la costa, in tre gruppi. Da solo un gruppo va al passo; con il tuo TAMBURINO accanto (sei caselle) tiene il ritmo dell'esercito. Spostalo da un gruppo all'altro e tieni la linea tra loro e la foresta.
+
+> Walk the Drummer beside a group: it keeps the army's pace.
+it Porta il Tamburino accanto a un gruppo: terrà il ritmo dell'esercito.
+
+> THE REARGUARD: they come down the road behind the column. Leave a few men and a gun at the back.
+it LA RETROGUARDIA: arrivano lungo la strada alle spalle della colonna. Lascia qualche uomo e un cannone in coda.
+
+> THE PASS: more of them are in the pass on the road ahead ({amb_left} left). The people stop before it: clear it and they go on. They will not wait for ever.
+it IL PASSO: ce ne sono altri nel passo sulla strada davanti ({amb_left} rimasti). La gente si ferma prima di entrarci: sgombralo e ripartirà. Non aspetterà per sempre.
+
+> Clear the pass ahead: {amb_left} left.
+it Sgombra il passo davanti: {amb_left} rimasti.
+
+> THE SHIPS sail in {clock:ships}. Hold the bluff before the quay; every group must be on the quay before then. The harbour's Barracks trains for you.
+it LE NAVI salpano tra {clock:ships}. Tieni l'altura davanti alla banchina; ogni gruppo deve essere sulla banchina prima di allora. La Caserma del porto addestra per te.
+
+> CATCH THEM ON THE ROAD: keep more than half of the people from the ships ({aboard} of {people_n} aboard so far), or break the harbour fort. More of yours come out every minute at the edge.
+it PRENDILI SULLA STRADA: impedisci a più di metà della gente di raggiungere le navi ({aboard} su {people_n} a bordo finora), o distruggi il forte del porto. Ogni minuto ne arrivano altri dei tuoi dal bordo.
+
+> Keep half of them from the ships: {aboard} of {people_n} aboard.
+it Tieni metà di loro lontani dalle navi: {aboard} su {people_n} a bordo.
+
+> The ships sail in {clock:ships}.
+it Le navi salpano tra {clock:ships}.
+
+> Brazil After the Fires
+it Il Brasile dopo i fuochi
+
+> Brazil, 2781. The front fought second has grown past holding. General Ruggieri brings the colonists out to the ships.
+it Brasile, 2781. Il fronte combattuto per secondo è cresciuto oltre ogni difesa. Il generale Ruggieri porta i coloni alle navi.
+
+> THE SOUTHERN ROAD: at the crossing the swarm was fought first, so the city had a year. Its machines come down the highlands.
+it LA STRADA DEL SUD: all'incrocio si combatté prima lo sciame, così la città ebbe un anno. Le sue macchine scendono dagli altipiani.
+
+> THE RIVER ROAD: at the crossing the city was fought first, so the swarm had a year. It comes down the rivers.
+it LA STRADA DEL FIUME: all'incrocio si combatté prima la città, così lo sciame ebbe un anno. Scende lungo i fiumi.
+
+> General Ruggieri and the army of Brazil: the line, the riders, two guns, the Powder Wagon and a Drummer; the militia; three groups of Brazil's people.
+it Il generale Ruggieri e l'esercito del Brasile: la linea, i cavalieri, due cannoni, il Carro della polvere e un Tamburino; la milizia; tre gruppi di gente del Brasile.
+
+> The Fire Fought Second
+it Il fuoco combattuto per secondo
+
+> What the army fought second at the crossing: the swarm on the river road, or the city's machines on the southern road.
+it Ciò che l'esercito combatté per secondo all'incrocio: lo sciame sulla strada del fiume, o le macchine della città sulla strada del sud.
+
+> Brazil
+it Brasile
+
+> The Road
+it La strada
+
+> It left Brazil in our own ships, in crates with our seal on them. But first Brazil itself.
+it Lasciò il Brasile sulle nostre stesse navi, in casse col nostro sigillo. Ma prima, il Brasile stesso.
+
+> At the São Francisco you chose which fire to fight first. The other one did not wait for us.
+it Al São Francisco hai scelto quale fuoco combattere per primo. L'altro non ci ha aspettato.
+
+> The city had a year behind its walls. Ruggieri wrote to me from the southern road.
+it La città ebbe un anno dietro le sue mura. Ruggieri mi scrisse dalla strada del sud.
+
+> The swarm had a year on the rivers. Ruggieri wrote to me from the river road.
+it Lo sciame ebbe un anno sui fiumi. Ruggieri mi scrisse dalla strada del fiume.
+
+> Brazil, 2781. I have commanded this army for eleven years. This was the first order I gave to go backwards.
+it Brasile, 2781. Comando questo esercito da undici anni. Questo fu il primo ordine che diedi di andare indietro.
+
+> The machines came out of Concórdia in the spring. The valley's people had one road, down the highlands to Santos.
+it Le macchine uscirono da Concórdia in primavera. La gente della valle aveva una sola strada, giù dagli altipiani fino a Santos.
+
+> The swarm came down the rivers with the flood. The river towns' people had one road, down the Amazon to Belém.
+it Lo sciame scese lungo i fiumi con la piena. La gente delle città fluviali aveva una sola strada, giù per il Rio delle Amazzoni fino a Belém.
+
+> Ruggieri wrote this down as it happened. Here is how it would have gone if the road had been theirs.
+it Ruggieri scrisse tutto mentre accadeva. Ecco come sarebbe andata se la strada fosse stata loro.
+
+> Brazil, 2781. A column of the Crown on the one road to the sea, with the people of a whole country walking in it.
+it Brasile, 2781. Una colonna della Corona sull'unica strada verso il mare, e dentro di essa cammina la gente di un intero paese.
+
+> We are a year too late for this country. We can still get its people to the ships.
+it Siamo arrivati con un anno di ritardo per questo paese. Possiamo ancora portare la sua gente alle navi.
+
+> Hold the ford with the line and the guns. The outposts on the far side are falling back across it with their families. There is no base here: the Powder Wagon refills the muskets.
+it Tieni il guado con la linea e i cannoni. Gli avamposti sull'altra sponda stanno ripiegando con le loro famiglie. Qui non c'è una base: il Carro della polvere ricarica i moschetti.
+
+> The outposts fall back toward the ford. Their families walk ahead of the soldiers.
+it Gli avamposti ripiegano verso il guado. Le loro famiglie camminano davanti ai soldati.
+
+> General! The creek post is coming in. They are right behind us.
+it Generale! Il posto del torrente sta rientrando. Ce li hanno alle calcagna.
+
+> General! The batteries are coming in. The machines are out of the gates behind them.
+it Generale! Le batterie stanno rientrando. Le macchine sono uscite dalle porte dietro di loro.
+
+> They come after the outposts' families. Send riders over the ford to cover them.
+it Inseguono le famiglie degli avamposti. Manda i cavalieri oltre il guado a coprirle.
+
+> Volunteers, at the water. Let the women and the little ones through first.
+it Volontari, all'acqua. Fate passare prima le donne e i piccoli.
+
+> The outposts' families are over the ford.
+it Le famiglie degli avamposti hanno passato il guado.
+
+> They come at the ford.
+it Attaccano il guado.
+
+> Canister. Let them come to the water.
+it Mitraglia. Lasciateli arrivare all'acqua.
+
+> Fort Constantine's men are with you, General. We held one fort; we can walk one road.
+it Gli uomini di Forte Costantino sono con voi, generale. Abbiamo tenuto un forte; possiamo percorrere una strada.
+
+> The Virginia Volunteers, General. My father's farm was saved by your guns. We owe you a road.
+it I Volontari della Virginia, generale. La fattoria di mio padre fu salvata dai vostri cannoni. Vi dobbiamo una strada.
+
+> Boy, keep the drum going. They walk to it better than they walk to me.
+it Ragazzo, continua col tamburo. Camminano meglio dietro a quello che dietro a me.
+
+> Father Tomasz left São Rafael's fields standing. Its people walk with us now, and they still sing at Vespers.
+it Padre Tomasz lasciò in piedi i campi di São Rafael. La sua gente cammina con noi adesso, e canta ancora ai Vespri.
+
+> São Rafael's fields were burned in '76. There is nobody from there left to walk with us.
+it I campi di São Rafael furono bruciati nel '76. Di là non è rimasto nessuno a camminare con noi.
+
+> Some of their nests outlived the rains at Óbidos. Everything they laid since is on this river with us.
+it Alcuni dei loro nidi sono sopravvissuti alle piogge di Óbidos. Tutto ciò che hanno deposto da allora è su questo fiume con noi.
+
+> We only held Concórdia off last year. Its works never stopped. There are more of them than I left at its gates.
+it L'anno scorso abbiamo solo tenuto a bada Concórdia. Le sue officine non si sono mai fermate. Ce ne sono più di quante ne ho lasciate alle sue porte.
+
+> We blew its great spring last year. Whatever comes out of Concórdia now comes without its great engines.
+it L'anno scorso abbiamo fatto saltare la sua grande molla. Ciò che esce ora da Concórdia esce senza i suoi grandi motori.
+
+> The Barra's lower town burned in '78. What garrison is left came down with Nazaré's people.
+it La città bassa della Barra bruciò nel '78. Quel che resta della guarnigione è sceso con la gente di Nazaré.
+
+> The valley stood with you once against the machines, General. It walks with you now.
+it La valle stette una volta con voi contro le macchine, generale. Ora cammina con voi.
+
+> Most of the valley stayed in their houses. They did not believe the machines would come down. A few of us came.
+it Quasi tutta la valle è rimasta nelle case. Non credevano che le macchine sarebbero scese. Siamo venuti in pochi.
+
+> The front breaks. Leave the ford: the people set out for the coast in three groups.
+it Il fronte cede. Lascia il guado: la gente si avvia verso la costa in tre gruppi.
+
+> That is enough. Guns limber up. Everybody walks.
+it Basta così. Agganciate i cannoni. Si cammina tutti.
+
+> Alone a group of people only walks. Walk your Drummer beside a group and it keeps the army's pace. Move him from group to group.
+it Da solo un gruppo di persone va al passo. Porta il Tamburino accanto a un gruppo e terrà il ritmo dell'esercito. Spostalo da un gruppo all'altro.
+
+> The drum sets the pace: the group beside it walks with the army.
+it Il tamburo dà il ritmo: il gruppo accanto a lui cammina con l'esercito.
+
+> Without the drum the group falls back to a walk.
+it Senza il tamburo il gruppo torna al passo.
+
+> Keep the drum where the children are.
+it Tieni il tamburo dove ci sono i bambini.
+
+> A raid out of the forest on the column. They go for the people.
+it Un assalto dalla foresta contro la colonna. Puntano alla gente.
+
+> Riders to the flank! Do not chase them into the trees.
+it Cavalieri sul fianco! Non inseguiteli tra gli alberi.
+
+> More come down the road behind the column.
+it Altri scendono lungo la strada alle spalle della colonna.
+
+> A group reaches the port and goes down to the quay.
+it Un gruppo raggiunge il porto e scende alla banchina.
+
+> One of the groups is gone. Nobody of it reached the ships.
+it Uno dei gruppi è perduto. Nessuno di loro ha raggiunto le navi.
+
+> There are more of them in the pass on the road ahead. The people stop before it and wait until it is clear.
+it Ce ne sono altri nel passo sulla strada davanti. La gente si ferma prima di entrarci e aspetta che sia sgombro.
+
+> Line, forward through the people. Clear the pass, or they walk into it.
+it Linea, avanti attraverso la gente. Sgombrate il passo, o ci cammineranno dentro.
+
+> The pass is clear. The people go on through it.
+it Il passo è sgombro. La gente lo attraversa.
+
+> The people will not wait any longer with the pursuit behind them. They go into the pass.
+it Con gli inseguitori alle spalle la gente non aspetta più. Entra nel passo.
+
+> The port. The ships lie off the quay. Hold the bluff before it until they sail; every group must be down on the quay by then.
+it Il porto. Le navi sono alla fonda davanti alla banchina. Tieni l'altura davanti finché non salpano; ogni gruppo deve essere giù sulla banchina per allora.
+
+> Guns on the bluff. The harbour's Barracks is ours: spend the treasury on men, it will not sail with us.
+it Cannoni sull'altura. La Caserma del porto è nostra: spendete il tesoro in uomini, tanto non salperà con noi.
+
+> They come at the bluff.
+it Attaccano l'altura.
+
+> Count them aboard. All of them. I want the number for the King, not a guess.
+it Contateli mentre salgono a bordo. Tutti. Voglio il numero per il Re, non una stima.
+
+> Every group still walking is aboard. The last boats wait for the army: hold the bluff a little longer.
+it Ogni gruppo ancora in cammino è a bordo. Le ultime scialuppe aspettano l'esercito: tieni l'altura ancora un poco.
+
+> The ships sail. The army goes down to the boats last, the guns spiked on the bluff.
+it Le navi salpano. L'esercito scende alle scialuppe per ultimo, i cannoni inchiodati sull'altura.
+
+> The harbour fort is broken. No ship can load under the fire on the quay.
+it Il forte del porto è caduto. Nessuna nave può caricare sotto il fuoco sulla banchina.
+
+> The ships sail with too few aboard. Most of Brazil's people are still on the road.
+it Le navi salpano con troppo pochi a bordo. Gran parte della gente del Brasile è ancora sulla strada.
+
+> It is nothing. Help me onto the gun carriage and keep walking.
+it Non è niente. Aiutatemi a salire sull'affusto e continuate a camminare.
+
+> Yours come out at the edge. The army holds the ford; its outposts are falling back across it with their families.
+it I tuoi arrivano dal bordo. L'esercito tiene il guado; i suoi avamposti ripiegano attraverso di esso con le loro famiglie.
+
+> When the front breaks the people walk to the ships in three groups. Catch them on the road.
+it Quando il fronte cede, la gente cammina verso le navi in tre gruppi. Prendili sulla strada.
+
+> More of yours come out at the edge.
+it Arrivano altri dei tuoi dal bordo.
+
+> The front breaks. The column leaves the ford for the coast.
+it Il fronte cede. La colonna lascia il guado verso la costa.
+
+> The first of them reach the port. The ships sail before long.
+it I primi raggiungono il porto. Presto le navi salperanno.
+
+> The ships sail half empty. The people are still on the road.
+it Le navi salpano mezze vuote. La gente è ancora sulla strada.
+
+> The ships sail full. The road to the sea is empty.
+it Le navi salpano piene. La strada verso il mare è vuota.
+
+> We brought most of them out. I have the number in my hand: {aboard} of {people_n}.
+it Ne abbiamo portati fuori la maggior parte. Ho il numero in mano: {aboard} su {people_n}.
+
+> We brought some of them out. The rest are on that road still. I wrote the number down: {aboard} of {people_n}.
+it Ne abbiamo portati fuori alcuni. Gli altri sono ancora su quella strada. Ho scritto il numero: {aboard} su {people_n}.
+
+> We brought too few of them out. I will carry that number to my grave: {aboard} of {people_n}.
+it Ne abbiamo portati fuori troppo pochi. Porterò quel numero nella tomba: {aboard} su {people_n}.
+
+> From the deck the coast looked as it always had. Green to the water. You would not have known.
+it Dal ponte la costa sembrava quella di sempre. Verde fino all'acqua. Non te ne saresti accorto.
+
+> That was Brazil. We had held it for three hundred years, and we left it in a season.
+it Quello era il Brasile. Lo avevamo tenuto per trecento anni, e lo lasciammo in una stagione.
+
+> And by then it was already in the ships' holds, on its way to the rest of the world.
+it E ormai era già nelle stive delle navi, in viaggio verso il resto del mondo.
+
+> That is not how it went. Ruggieri brought them to the ships. But I have kept this page.
+it Non è andata così. Ruggieri li portò alle navi. Ma questa pagina l'ho conservata.
+
+> The ships sailed half empty, and the road to the sea stayed full.
+it Le navi salparono mezze vuote, e la strada verso il mare restò piena.
+
+> Rome, the present. The King at the war map.
+it Roma, il presente. Il Re davanti alla mappa di guerra.
+
+> The column to the coast, 2781.
+it La colonna verso la costa, 2781.
+
+> The ford, the front breaking.
+it Il guado, il fronte che cede.
+
+> The last bluff over the harbour.
+it L'ultima altura sopra il porto.
+
+> The ships at the quay.
+it Le navi alla banchina.
+
+> Brazil, 2781. You are General Ruggieri and the army of Brazil: the line, the riders, two guns, a Powder Wagon and a Drummer. The front fought second at the crossing has grown past holding: bring the people out to the ships.
+it Brasile, 2781. Sei il generale Ruggieri e l'esercito del Brasile: la linea, i cavalieri, due cannoni, un Carro della polvere e un Tamburino. Il fronte combattuto per secondo all'incrocio è cresciuto oltre ogni difesa: porta la gente alle navi.
+
+> First hold the ford while the outposts fall back. Then walk the people down the road to the port in three groups: a group keeps the army's pace with the Drummer beside it. Last, hold the bluff before the quay until the ships sail.
+it Prima tieni il guado mentre gli avamposti ripiegano. Poi accompagna la gente lungo la strada fino al porto, in tre gruppi: un gruppo tiene il ritmo dell'esercito con il Tamburino accanto. Infine tieni l'altura davanti alla banchina finché le navi non salpano.
+
+> At least two in five of the people must be aboard, and the harbour fort must stand.
+it Almeno due persone su cinque devono essere a bordo, e il forte del porto deve reggere.
+
+> Brazil, 2781. You are what the army fought second at the crossing: the swarm on the river road, or the city's machines on the southern road.
+it Brasile, 2781. Sei ciò che l'esercito combatté per secondo all'incrocio: lo sciame sulla strada del fiume, o le macchine della città sulla strada del sud.
+
+> A column of the Crown walks the people of a whole country to the ships. Keep more than half of them from the ships, or break the harbour fort.
+it Una colonna della Corona accompagna alle navi la gente di un intero paese. Impedisci a più di metà di loro di raggiungere le navi, o distruggi il forte del porto.
+
+> The Ships Sail
+it Le navi salpano
+
+> {aboard} of Brazil's {people_n} people aboard.
+it {aboard} dei {people_n} abitanti del Brasile a bordo.
+
+> Most of them came out.
+it Quasi tutti sono usciti.
+
+> Some of them came out.
+it Alcuni sono usciti.
+
+> Too few came out.
+it Ne sono usciti troppo pochi.
+
+> The Road Stays Full
+it La strada resta piena
+
+> Only {aboard} of {people_n} reached the ships.
+it Solo {aboard} su {people_n} hanno raggiunto le navi.
+
+> Ruggieri brought most of Brazil's people to the ships. He sent me the number, not a guess.
+it Ruggieri portò alle navi gran parte della gente del Brasile. Mi mandò il numero, non una stima.
+
+> Ruggieri brought some of Brazil's people out. The rest are on that road still.
+it Ruggieri portò fuori parte della gente del Brasile. Gli altri sono ancora su quella strada.
+
+> Ruggieri brought too few of Brazil's people out. He has not forgiven himself, and I have not asked him to.
+it Ruggieri portò fuori troppo pochi abitanti del Brasile. Non se l'è perdonato, e io non gliel'ho chiesto.
+
+> Aboard, off the coast of Brazil. The army is at sea with the people it could carry. The guns are spiked on the bluff.
+it A bordo, al largo del Brasile. L'esercito è in mare con la gente che ha potuto portare. I cannoni sono inchiodati sull'altura.

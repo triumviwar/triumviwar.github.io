@@ -1,0 +1,40 @@
+# Italian for tools/i18n/55_crown_ammo.txt (see docs/more_languages.md)
+
+> ARM WITH POWDER
+it ARMA CON POLVERE
+
+> Arm with powder (glowing = on)
+it Arma con polvere (illuminato = attivo)
+
+> On: Musketeers, Officers, Horsemen and Dragoons come out with the shots the powder in the bank pays for (1 powder a shot: 10 a Musketeer, 5 an Officer's pistol; less powder, fewer shots). Off: they come out with no shots and fight with bayonet or sabre until they refill at a Mill, Town Hall or Powder Wagon; the powder is kept for the guns, and this Barracks refills nobody.
+it Attivo: Moschettieri, Ufficiali, Cavalieri e Dragoni escono con i colpi che la polvere in riserva può pagare (1 polvere a colpo: 10 per un Moschettiere, 5 per la pistola di un Ufficiale; meno polvere, meno colpi). Disattivo: escono senza colpi e combattono con baionetta o sciabola finché non si riforniscono a un Polverificio, un Municipio o un Carro della polvere; la polvere resta per i cannoni, e questa Caserma non rifornisce nessuno.
+
+> Arm with powder off: recruits come out with no shots (bayonet or sabre); the powder is kept for the guns.
+it Arma con polvere disattivo: le reclute escono senza colpi (baionetta o sciabola); la polvere resta per i cannoni.
+
+> Arm with powder on: recruits come out with the shots the bank pays for.
+it Arma con polvere attivo: le reclute escono con i colpi che la riserva può pagare.
+
+> ammunition:
+it munizioni:
+
+> no ammunition (ARM WITH POWDER off)
+it nessuna munizione (ARMA CON POLVERE disattivo)
+
+> no ammunition (no powder)
+it nessuna munizione (niente polvere)
+
+> %d of %d shots (%d powder)
+it %d di %d colpi (%d polvere)
+
+> %d powder for %d shots
+it %d polvere per %d colpi
+
+> NO AMMO
+it SENZA MUNIZIONI
+
+> RELOADING
+it RICARICA
+
+> reloads on foot or at a Mill, Barracks, Hall or Wagon
+it ricarica a piedi o a un Polverificio, una Caserma, un Municipio o un Carro

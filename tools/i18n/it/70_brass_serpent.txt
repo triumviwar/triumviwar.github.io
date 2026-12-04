@@ -1,0 +1,130 @@
+# Italian for tools/i18n/70_brass_serpent.txt (see docs/more_languages.md)
+
+> Brass Serpent
+it Serpente d'Ottone
+
+> Small Gear
+it Ingranaggio piccolo
+
+> Big Gear
+it Ingranaggio grande
+
+> A long serpent of linked brass gears with a biting head. Its gears are its body: few or small gears make it fast, with quick, light bites and little health; many or big gears make it tougher and its bites heavier, but slower. Damage breaks gears off its tail (shorter, faster, weaker; the broken gear lies as a wreck a Great Winder can sweep). The Heavy Works builds gears: COLLECT GEARS sends it back to pick them up, GROW has a Winder carry one out to it. Your Clockwork units standing on its body wind up as on the gear field; enemies crossing it are slowed. LINK two or more Serpents into a HYDRA (a head each, the gears pooled); UNLINK splits it. Made at the Heavy Works (once an Escapement works). Costs Tension.
+it Un lungo serpente di ingranaggi d'ottone collegati con una testa che morde. I suoi ingranaggi sono il suo corpo: pochi o piccoli lo rendono veloce, con morsi rapidi e leggeri e poca salute; molti o grandi lo rendono più resistente e i suoi morsi più pesanti, ma più lento. I danni staccano ingranaggi dalla coda (più corto, più veloce, più debole; l'ingranaggio rotto resta come rottame che un Grande Caricatore può spazzare). L'Officina Pesante costruisce ingranaggi: RACCOGLI lo rimanda a prenderli, CRESCI fa portare un ingranaggio fino a lui da un Caricatore. Le tue unità del Meccanismo che stanno sul suo corpo si caricano come sul campo di ingranaggi; i nemici che lo attraversano sono rallentati. COLLEGA due o più Serpenti in un'IDRA (una testa ciascuno, ingranaggi in comune); SCOLLEGA la divide. Si costruisce all'Officina Pesante (quando uno Scappamento funziona). Costa Tensione.
+
+> A small brass gear for a Brass Serpent: +25 health, and it keeps the Serpent quick. Stored at the Heavy Works until a Serpent collects it or a Winder carries it out.
+it Un piccolo ingranaggio d'ottone per un Serpente d'Ottone: +25 salute, e mantiene il Serpente rapido. Conservato all'Officina Pesante finché un Serpente non lo raccoglie o un Caricatore non lo porta fuori.
+
+> A big brass gear for a Brass Serpent: +55 health and heavier bites, but the Serpent gets slower. Stored at the Heavy Works until a Serpent collects it or a Winder carries it out. Costs Tension.
+it Un grande ingranaggio d'ottone per un Serpente d'Ottone: +55 salute e morsi più pesanti, ma il Serpente diventa più lento. Conservato all'Officina Pesante finché un Serpente non lo raccoglie o un Caricatore non lo porta fuori. Costa Tensione.
+
+> Gear serpent: more gears, tougher bites but slower. LINK makes a HYDRA.
+it Serpente di ingranaggi: più ingranaggi, morsi più duri ma più lento. COLLEGA forma un'IDRA.
+
+> A small gear for a Brass Serpent: health, and it stays quick.
+it Un piccolo ingranaggio per un Serpente d'Ottone: salute, e resta rapido.
+
+> A big gear for a Brass Serpent: more health and bite, but slower.
+it Un grande ingranaggio per un Serpente d'Ottone: più salute e morso, ma più lento.
+
+> Makes Pendulums, Ballistas, Great Winders, Serpents and their gears.
+it Costruisce Pendoli, Baliste, Grandi Caricatori, Serpenti e i loro ingranaggi.
+
+> The yard of the heavy machines: under its gantry crane it assembles Pendulums, Spring Ballistas, Great Winders and Brass Serpents (and builds the Serpents' gears into its store), and you can watch each one rise in the bay. It sits on a BIG gear only (slow and strong: the heavy torque), and everything it makes costs Tension, so it needs a Mainspring anywhere in its gear network (Tension flows through every meshed ring), else it stands idle (NEEDS MAINSPRING). Needs a working Escapement.
+it Il cantiere delle macchine pesanti: sotto la sua gru a portale assembla Pendoli, Baliste a molla, Grandi Caricatori e Serpenti d'Ottone (e costruisce gli ingranaggi dei Serpenti nel suo deposito), e puoi guardarli sorgere nel vano. Sta solo su un ingranaggio GRANDE (lento e forte: la coppia pesante), e tutto ciò che fa costa Tensione, quindi le serve una Molla Motrice in qualunque punto della sua rete di ingranaggi (la Tensione scorre in ogni anello ingranato), altrimenti resta ferma (SERVE MOLLA MOTRICE). Richiede uno Scappamento funzionante.
+
+> COLLECT
+it RACCOGLI
+
+> LINK
+it COLLEGA
+
+> UNLINK
+it SCOLLEGA
+
+> Collect gears
+it Raccogli ingranaggi
+
+> Grow
+it Cresci
+
+> Link into a Hydra
+it Collega in un'Idra
+
+> Unlink
+it Scollega
+
+> The Serpent goes back to the nearest Heavy Works with gears in store and takes as many as fit (big ones first): more health and heavier bites, but slower. Right-click a Heavy Works to pick one.
+it Il Serpente torna all'Officina Pesante più vicina con ingranaggi in deposito e ne prende quanti ne entrano (prima i grandi): più salute e morsi più pesanti, ma più lento. Clic destro su un'Officina Pesante per sceglierne una.
+
+> The nearest free Winder fetches a gear from a Heavy Works' store and carries it out to the Serpent, wherever it is. (A Winder's right-click on a Serpent at full health does the same.)
+it Il Caricatore libero più vicino prende un ingranaggio dal deposito di un'Officina Pesante e lo porta al Serpente, ovunque sia. (Il clic destro di un Caricatore su un Serpente a piena salute fa lo stesso.)
+
+> The selected Serpents crawl together and join into one HYDRA: one body, a head each (at most %d), the gears pooled; every head bites on its own. Right-click one of your Serpents with others selected to link them to it.
+it I Serpenti selezionati strisciano insieme e si uniscono in un'unica IDRA: un corpo, una testa ciascuno (al massimo %d), ingranaggi in comune; ogni testa morde per conto suo. Clic destro su uno dei tuoi Serpenti con altri selezionati per collegarli a esso.
+
+> The Hydra splits back into Serpents of one head each, its gears shared out between them.
+it L'Idra si divide di nuovo in Serpenti con una testa ciascuno, gli ingranaggi spartiti tra loro.
+
+> %d small + %d big gears (of %d) · bites %d every %.1f s · speed %d
+it %d ingranaggi piccoli + %d grandi (su %d) · morso %d ogni %.1f s · velocità %d
+
+> HYDRA of %d heads: %d small + %d big gears (of %d) · each head bites %d every %.1f s · speed %d
+it IDRA di %d teste: %d ingranaggi piccoli + %d grandi (su %d) · ogni testa morde %d ogni %.1f s · velocità %d
+
+> Gear store: %d small, %d big (of %d).
+it Deposito ingranaggi: %d piccoli, %d grandi (su %d).
+
+> The gear store is full (%d gears).
+it Il deposito ingranaggi è pieno (%d ingranaggi).
+
+> It has all the gears it can carry (%d).
+it Ha tutti gli ingranaggi che può portare (%d).
+
+> Not enough supply for another gear.
+it Rifornimenti insufficienti per un altro ingranaggio.
+
+> No Heavy Works has gears in store.
+it Nessuna Officina Pesante ha ingranaggi in deposito.
+
+> No free Winder to carry a gear.
+it Nessun Caricatore libero per portare un ingranaggio.
+
+> Pick two or more Brass Serpents to link.
+it Scegli due o più Serpenti d'Ottone da collegare.
+
+> A Hydra has at most %d heads.
+it Un'Idra ha al massimo %d teste.
+
+> HYDRA: %d heads
+it IDRA: %d teste
+
+> -1 gear
+it -1 ingranaggio
+
+> -%d gears
+it -%d ingranaggi
+
+> +1 gear
+it +1 ingranaggio
+
+> +%d gears
+it +%d ingranaggi
+
+> no gears taken
+it nessun ingranaggio preso
+
+> +1 small gear
+it +1 ingranaggio piccolo
+
+> +1 big gear
+it +1 ingranaggio grande
+
+> %s builds a Brass Serpent at its Heavy Works.
+it %s costruisce un Serpente d'Ottone nella sua Officina Pesante.
+
+> %s's Winder carries a gear out to its Brass Serpent.
+it Il Caricatore di %s porta un ingranaggio al suo Serpente d'Ottone.
+
+> %s links two Brass Serpents into a Hydra!
+it %s collega due Serpenti d'Ottone in un'Idra!

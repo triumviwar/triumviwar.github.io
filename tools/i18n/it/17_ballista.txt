@@ -1,0 +1,64 @@
+# Italian for tools/i18n/17_ballista.txt (see docs/more_languages.md)
+
+> Spring Ballista
+it Balista a molla
+
+> A bolt thrower on cog wheels: its spring fires a giant screw in a straight line that goes THROUGH its target into one or two behind it. Hard on armoured units and buildings, poor against swarms of light units, and it cannot shoot anything closer than 2 tiles or in the air. No set-up: it fires as soon as it stops, and on the move at what is ahead of it, but the spring is wound again only while it stands (a slow reload). One Winder is built in; up to 4 more can BOARD it: each makes it reload and move 10% faster. They push it and crank it, and they can be shot. Made at the Light Works once an Escapement works. Costs Tension.
+it Un lanciadardi su ruote dentate: la sua molla scaglia una vite gigante in linea retta che TRAPASSA il bersaglio e colpisce uno o due dietro. Forte contro unità corazzate ed edifici, scarsa contro sciami di unità leggere, e non può colpire nulla a meno di 2 caselle né in aria. Nessuna messa in batteria: spara appena si ferma, e in movimento a ciò che ha davanti, ma la molla si ricarica solo da ferma (ricarica lenta). Ha un Caricatore incorporato; fino ad altri 4 possono SALIRE a bordo: ognuno la fa ricaricare e muovere il 10% più veloce. La spingono e la girano, e possono essere colpiti. Prodotta all'Officina Leggera quando uno Scappamento funziona. Costa Tensione.
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Spring Ballistas, Great Winders, Netters and Pendulums once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension; a Pendulum only while the Works runs on its BIG gear). It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+it La caserma del Meccanismo: un lungo capannone che assembla Soldati a molla su una catena sospesa, e Saltatori, Baliste a molla, Grandi Caricatori, Lanciareti e Pendoli quando uno Scappamento funziona e l'anello di una Molla Motrice si ingrana con il suo (costano Tensione; un Pendolo solo mentre l'Officina gira sull'ingranaggio GRANDE). Ricerca MURO DI SCUDI (SCUDI AVANTI dei Soldati a molla; anche questo con Tensione). Deve restare collegata al campo di ingranaggi.
+
+> LOAD CREW
+it CARICA EQUIPAGGIO
+
+> UNLOAD CREW
+it SCARICA EQUIPAGGIO
+
+> Then tap Winders (4 at most): they crew the Spring Ballista, each +10% reload and move speed. Winders selected with it climb on at once.
+it Poi tocca dei Caricatori (4 al massimo): diventano l'equipaggio della Balista a molla, ognuno +10% alla ricarica e alla velocità. I Caricatori selezionati insieme a essa salgono subito.
+
+> Its crew step off where they stand (its own built-in Winder stays).
+it L'equipaggio scende dove si trova (il suo Caricatore incorporato resta).
+
+> These Winders crew your nearest Spring Ballista with room: they push it and crank it (each +10% reload and move speed), and can be shot.
+it Questi Caricatori fanno da equipaggio alla Balista a molla più vicina con posti liberi: la spingono e la caricano (ognuno +10% alla ricarica e alla velocità), e possono essere colpiti.
+
+> The Winders walk over and take their places: each pushes and cranks.
+it I Caricatori la raggiungono e prendono posto: ognuno spinge e carica.
+
+> Tap the Winders to take on as crew.
+it Tocca i Caricatori da prendere come equipaggio.
+
+> The crew is full.
+it L'equipaggio è al completo.
+
+> No crew aboard (only its own man).
+it Nessun equipaggio a bordo (solo il suo uomo).
+
+> They crew your nearest Spring Ballista.
+it Fanno da equipaggio alla Balista a molla più vicina.
+
+> Every Ballista's crew is full.
+it Gli equipaggi di tutte le Baliste sono al completo.
+
+> Only Winders crew a Spring Ballista.
+it Solo i Caricatori possono fare da equipaggio a una Balista a molla.
+
+> The Ballista's crew is full (%d Winders and its own).
+it L'equipaggio della Balista è al completo (%d Caricatori più il suo).
+
+> They can't reach the Ballista.
+it Non riescono a raggiungere la Balista.
+
+> Loaded. Crew %d of %d (+%d%% reload and speed).
+it Carica. Equipaggio %d su %d (+%d%% ricarica e velocità).
+
+> Winding stops while it moves (%d s left). Crew %d of %d (+%d%% reload and speed).
+it La carica si ferma mentre si muove (%d s rimasti). Equipaggio %d su %d (+%d%% ricarica e velocità).
+
+> Winding the spring: %d s. Crew %d of %d (+%d%% reload and speed).
+it Carica della molla: %d s. Equipaggio %d su %d (+%d%% ricarica e velocità).
+
+> crew %d
+it equip. %d

@@ -1,0 +1,226 @@
+# Italian for tools/i18n/55_ai_optimal.txt (see docs/more_languages.md)
+
+> Optimal
+it Ottimale
+
+> OPTIMAL plays the best it can: scouts and picks from all its builds.
+it OTTIMALE gioca al meglio: esplora e sceglie tra tutte le sue strategie.
+
+> %s (%s) plays OPTIMAL: a common opening and an early scout, then it picks its build from what it sees.
+it %s (%s) gioca OTTIMALE: un'apertura comune e un'esplorazione precoce, poi sceglie la strategia in base a ciò che vede.
+
+> GREEDY
+it AVIDO
+
+> NORMAL
+it NORMALE
+
+> AGGRESSIVE
+it AGGRESSIVO
+
+> DEFENSIVE
+it DIFENSIVO
+
+> UNKNOWN
+it SCONOSCIUTO
+
+> %s leans to %s before it scouts: %s.
+it %s tende verso %s prima di esplorare: %s.
+
+> %s reads the enemy as %s (%s) and picks %s: %s.
+it %s giudica il nemico %s (%s) e sceglie %s: %s.
+
+> %s reads the enemy as %s (%s) but keeps %s: it has switched once this stage already, %s waits.
+it %s giudica il nemico %s (%s) ma mantiene %s: ha già cambiato una volta in questa fase, %s aspetta.
+
+> %s reads the enemy as %s (%s) and keeps %s: %s cannot be played from here.
+it %s giudica il nemico %s (%s) e mantiene %s: %s non si può giocare da qui.
+
+> %s reads the enemy as %s (%s) and keeps %s: %s.
+it %s giudica il nemico %s (%s) e mantiene %s: %s.
+
+> %s now plays the %s from where it stands.
+it %s ora gioca %s da dove si trova.
+
+> %s reads the enemy as %s (%s).
+it %s giudica il nemico %s (%s).
+
+> %s reads the enemy as %s (%s): it is all economy, so it switches to a timing attack at %s with %s supply.
+it %s giudica il nemico %s (%s): punta tutto sull'economia, quindi passa a un attacco a tempismo alle %s con %s di rifornimenti.
+
+> %s reads the enemy as %s (%s): it is all economy, so its Economy plan races it, more bases sooner.
+it %s giudica il nemico %s (%s): punta tutto sull'economia, quindi il piano Economia lo sfida in velocità, più basi prima.
+
+> %s reads the enemy as %s (%s): it is all economy, and it keeps to its %s plan.
+it %s giudica il nemico %s (%s): punta tutto sull'economia, e resta fedele al suo piano %s.
+
+> %s reads the enemy as %s (%s): a rush is coming, so it defends first, then counter-attacks.
+it %s giudica il nemico %s (%s): sta arrivando un rush, quindi prima difende, poi contrattacca.
+
+> %s reads the enemy as %s (%s): it turtles, so it out-expands it and techs up.
+it %s giudica il nemico %s (%s): si chiude in difesa, quindi lo supera nelle espansioni e sale di tecnologia.
+
+> %s reads the enemy as %s (%s): it turtles, and it keeps to its %s plan.
+it %s giudica il nemico %s (%s): si chiude in difesa, e resta fedele al suo piano %s.
+
+> %s reads the enemy as %s (%s): it keeps to its %s plan.
+it %s valuta il nemico come %s (%s): mantiene il suo piano %s.
+
+> %s's scout saw too little (%s): that proves nothing, so it builds no army for it and looks again soon.
+it L'esploratore di %s ha visto troppo poco (%s): non prova nulla, quindi non costruisce un esercito per questo e tornerà presto a guardare.
+
+> %s's scout backs away from a guarded spot (%s) and keeps looking.
+it L'esploratore di %s si allontana da un punto sorvegliato (%s) e continua a cercare.
+
+> %s's scout was stopped before it saw anything; it will look again soon.
+it L'esploratore di %s è stato fermato prima di vedere qualcosa; tornerà presto a guardare.
+
+> %s spots an enemy %s: fast raiders to watch for.
+it %s avvista un nemico (%s): incursori veloci da tenere d'occhio.
+
+> no army and no production at its base
+it nessun esercito e nessuna produzione nella sua base
+
+> a second base and little army
+it una seconda base e poco esercito
+
+> a full economy and no military building
+it un'economia piena e nessun edificio militare
+
+> a standard opening
+it un'apertura standard
+
+> fast rush units early
+it unità da rush veloci presto
+
+> a big early army
+it un grosso esercito precoce
+
+> production buildings and a thin economy
+it edifici di produzione e un'economia esile
+
+> two Light Works very early
+it due Officine Leggere molto presto
+
+> a production building very early
+it un edificio di produzione molto presto
+
+> turrets or rooted defenders
+it torrette o difensori radicati
+
+> walls all round one base
+it mura tutto intorno a una base
+
+> a walled ramp that kept the scout out
+it una rampa murata che ha tenuto fuori l'esploratore
+
+> too little of its base
+it troppo poco della sua base
+
+> the scout was killed
+it l'esploratore è stato ucciso
+
+> the scout was blocked
+it l'esploratore è stato bloccato
+
+> the scout was driven off
+it l'esploratore è stato scacciato
+
+> the scout was turned back
+it l'esploratore è stato respinto
+
+> no scout got out
+it nessun esploratore è uscito
+
+> an army near its home
+it un esercito vicino a casa
+
+> its army on the move early
+it il suo esercito in movimento presto
+
+> a new base by its natural
+it una nuova base presso la sua espansione naturale
+
+> no read yet
+it ancora nessuna lettura
+
+> defend against the rush before it counter-attacks
+it difendersi dal rush prima di contrattaccare
+
+> out-expand and tech up before a siege
+it espandersi di più e avanzare in tecnologia prima di un assedio
+
+> a siege to break its defences
+it un assedio per spezzare le sue difese
+
+> an economic race
+it una corsa economica
+
+> a timing attack
+it un attacco a tempo
+
+> raids on its workers
+it incursioni contro i suoi lavoratori
+
+> the Pendulums answer its swarm
+it i Pendoli rispondono al suo sciame
+
+> an early rush
+it un rush precoce
+
+> a normal game
+it una partita normale
+
+> punish the greed before its army is up
+it punire l'avidità prima che il suo esercito sia pronto
+
+> Horsemen are no answer to Musketeers: a timing attack
+it i Cavalieri non sono una risposta ai Moschettieri: un attacco a tempo
+
+> a timing attack before its economy pays off
+it un attacco a tempo prima che la sua economia renda
+
+> too late to punish: out-expand it
+it troppo tardi per punire: espandersi più di lui
+
+> what it plays already answers it
+it ciò che gioca già gli risponde
+
+> Horsemen are good against the Brood's grubs
+it i Cavalieri sono buoni contro le larve della Covata
+
+> the common opening
+it l'apertura comune
+
+> %s opens with its economy: the second base before any Barracks, Musketeers when there is a reason.
+it %s apre con l'economia: la seconda base prima di ogni Caserma, Moschettieri quando c'è un motivo.
+
+> %s reads the enemy as %s (%s): an attack is coming, so it defends first, then counter-attacks.
+it %s valuta il nemico come %s (%s): sta arrivando un attacco, quindi prima si difende, poi contrattacca.
+
+> steady waves punish the greed
+it ondate costanti puniscono l'avidità
+
+> the riders would come too late: a siege push
+it i cavalieri arriverebbero troppo tardi: un'avanzata d'assedio
+
+> punish the greed: the Horse Breeder at once, the riders before its army
+it punire l'avidità: subito l'Allevamento, i cavalieri prima del suo esercito
+
+> %s's riders are out: it lays its second base right behind the raid.
+it I cavalieri di %s sono fuori: posa la seconda base subito dietro l'incursione.
+
+> too late for the riders: out-expand it
+it troppo tardi per i cavalieri: espandersi più di lui
+
+> out-expand it
+it espandersi più di lui
+
+> out-expand it: its early ground is its usual opening
+it espandersi più di lui: il suo terreno precoce è la sua solita apertura
+
+> %s reads the enemy as %s (%s): an economy opening, so its Economy plan races it, more bases sooner.
+it %s valuta il nemico come %s (%s): un'apertura economica, quindi il suo piano Economia gli corre contro, più basi prima.
+
+> Horsemen are no answer to Musketeers: a line and guns
+it i Cavalieri non sono una risposta ai Moschettieri: una linea e cannoni

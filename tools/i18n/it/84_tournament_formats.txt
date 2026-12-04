@@ -1,0 +1,145 @@
+# Italian for tools/i18n/84_tournament_formats.txt (see docs/more_languages.md)
+
+> TYPE
+it TIPO
+
+> TEAMS
+it SQUADRE
+
+> Type
+it Tipo
+
+> 1 v 1
+it 1 v 1
+
+> 2 v 2
+it 2 v 2
+
+> 3 v 3
+it 3 v 3
+
+> 4 v 4
+it 4 v 4
+
+> 2 v 2 (teams of two)
+it 2 v 2 (squadre da due)
+
+> 3 v 3 (teams of three)
+it 3 v 3 (squadre da tre)
+
+> 4 v 4 (teams of four)
+it 4 v 4 (squadre da quattro)
+
+> Fixed teams (players join a team by its name)
+it Squadre fisse (i giocatori entrano in una squadra con il suo nome)
+
+> Drawn by the organiser at the start
+it Sorteggiate dall'organizzatore all'inizio
+
+> Teams: a team's score at the time limit is its players' added together. In a team tournament every player keeps the faction it joined with.
+it Squadre: il punteggio di una squadra al limite di tempo è la somma di quelli dei suoi giocatori. In un torneo a squadre ogni giocatore tiene la fazione con cui è entrato.
+
+> SEARCH A MAP
+it CERCA UNA MAPPA
+
+> FIND
+it TROVA
+
+> 2 PLAYERS
+it 2 GIOCATORI
+
+> 4 PLAYERS
+it 4 GIOCATORI
+
+> 6-8 PLAYERS
+it 6-8 GIOCATORI
+
+> BUILT-IN
+it INCLUSE
+
+> CLASSIC
+it CLASSICHE
+
+> ADD ALL SHOWN
+it AGGIUNGI QUELLE VISIBILI
+
+> CLEAR THE POOL
+it SVUOTA IL POOL
+
+> 2-PLAYER MAPS
+it MAPPE PER 2
+
+> 4-PLAYER MAPS
+it MAPPE PER 4
+
+> MAPS FOR 6-8 PLAYERS
+it MAPPE PER 6-8
+
+> No map matches these filters.
+it Nessuna mappa corrisponde a questi filtri.
+
+> %d maps in the pool. A %s tournament needs maps that hold %d players; a bigger map uses only the start spots it needs.
+it %d mappe nel pool. Un torneo %s ha bisogno di mappe che reggano %d giocatori; una mappa più grande usa solo le posizioni iniziali che servono.
+
+> built-in
+it inclusa
+
+> classic
+it classica
+
+> your map
+it la tua mappa
+
+> online: your maps can't be sent
+it online: le tue mappe non si possono inviare
+
+> holds %d players
+it per %d giocatori
+
+> TEAM (team tournaments)
+it SQUADRA (tornei a squadre)
+
+> teams
+it squadre
+
+> TEAMS (%d of %d)
+it SQUADRE (%d di %d)
+
+> A %s tournament: %d players a team. Players join a team by typing its name when they join (the first one makes it).
+it Un torneo %s: %d giocatori per squadra. I giocatori entrano in una squadra scrivendone il nome quando si iscrivono (il primo la crea).
+
+> A %s tournament with drawn teams: everyone signs up alone; the teams of %d are drawn when the tournament starts.
+it Un torneo %s a squadre sorteggiate: ognuno si iscrive da solo; le squadre da %d si sorteggiano all'avvio del torneo.
+
+> YOUR TEAM
+it LA TUA SQUADRA
+
+> That team is full, or its name is taken.
+it La squadra è al completo, o il suo nome è già preso.
+
+> TEAM NAME
+it NOME SQUADRA
+
+> PLAYER %d
+it GIOCATORE %d
+
+> ADD THE TEAM
+it AGGIUNGI LA SQUADRA
+
+> ADD A COMPUTER TEAM
+it AGGIUNGI SQUADRA COMPUTER
+
+> FILL WITH A FIELD OF 8 TEAMS
+it RIEMPI FINO A 8 SQUADRE
+
+> Team %d
+it Squadra %d
+
+> You host the room %s: your team-mates and the other team join it from here.
+it Ospiti la stanza %s: i tuoi compagni e l'altra squadra vi entrano da qui.
+
+> %s's first player hosts the room %s: you join it from here, in your own seat (wait until the host is in it).
+it Il primo giocatore di %s ospita la stanza %s: entri da qui, nel tuo posto (aspetta che l'host ci sia dentro).
+
+> Type your team's name (the same for everyone in the team).
+it Scrivi il nome della tua squadra (lo stesso per tutti i suoi membri).

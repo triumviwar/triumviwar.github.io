@@ -1,0 +1,490 @@
+# Italian for tools/i18n/campaign/d04_concordia.txt (see docs/more_languages.md)
+
+> A family's house
+it La casa di una famiglia
+
+> The valley's church
+it La chiesa della valle
+
+> TURNING BACK
+it RESPINGENDO
+
+> TURNED BACK!
+it RESPINTO!
+
+> Raise the Clocktower over the mine's old shaft: send your Winders to its site. Everything in the city runs from it.
+it Erigi la Torre dell'Orologio sul vecchio pozzo della miniera: manda i tuoi Caricatori al cantiere. Tutto in città gira intorno a essa.
+
+> Raise the Clocktower: Winders to its site.
+it Erigi la Torre dell'Orologio: Caricatori al cantiere.
+
+> Build the Mainspring at its site beside the Escapement. It winds the Tension the Clock Aviary and its Swifts are made with.
+it Costruisci la Molla Motrice nel suo cantiere accanto allo Scappamento. Carica la Tensione con cui si fanno la Voliera e i suoi Cuculi.
+
+> Build the Cog Press at its site north of the tower: it brings the cogs that pay for soldiers at the Light Works.
+it Costruisci la Pressa nel suo cantiere a nord della torre: porta gli ingranaggi che pagano i soldati all'Officina Leggera.
+
+> Build the CLOCK AVIARY at its site: the machines' birds fly from it.
+it Costruisci la VOLIERA nel suo cantiere: da lì volano gli uccelli delle macchine.
+
+> Make two Swifts at the Clock Aviary: {swifts} of 2. Pick the Aviary and press SWIFT.
+it Fai due Cuculi alla Voliera: {swifts} di 2. Seleziona la Voliera e premi CUCULO.
+
+> Map the three ways up to the plateau: {mapped} of 3. Fly a Swift over the cart road (west), the pine path (north-west) and the ranch track (south). The land stays dark, and whoever walks on it unseen, until a Swift has flown over it.
+it Mappa le tre vie che salgono all'altopiano: {mapped} di 3. Fai volare un Cuculo sulla strada dei carri (ovest), il sentiero dei pini (nord-ovest) e la pista del ranch (sud). La terra resta buia, e chiunque vi cammini resta invisibile, finché un Cuculo non ci è volato sopra.
+
+> Map the three ways up: {mapped} of 3. Fly a Swift over each.
+it Mappa le tre vie di salita: {mapped} di 3. Fai volare un Cuculo su ciascuna.
+
+> The valley's captain rides up the cart road in {clock:captain}.
+it Il capitano della valle sale per la strada dei carri tra {clock:captain}.
+
+> The valley's captain waits on the cart road below the west ramp to talk. Walk Meister Hollweg down to him and keep him there a moment: the council's speaker goes with him.
+it Il capitano della valle aspetta sulla strada dei carri, sotto la rampa ovest, per parlare. Porta giù da lui Mastro Hollweg e tienilo lì un momento: il portavoce del consiglio va con lui.
+
+> The valley's men are on the plateau: drive them off. {raid_left} left.
+it Gli uomini della valle sono sull'altopiano: cacciali. Ne restano {raid_left}.
+
+> The first quarter must stand: {houses} of {houses_n} houses.
+it Il primo quartiere deve resistere: {houses} di {houses_n} case.
+
+> Meister Hollweg must live. Hurt, he falls back to the tower.
+it Mastro Hollweg deve sopravvivere. Ferito, ripiega verso la torre.
+
+> The valley's people come up the road with torches. Your machines will strike no man of the valley: TURN THEM BACK (stand fighters round one, none of the militia by him, a moment) and PUT OUT the fires (any of your men by a burning building). Turned back: {turned_back}.
+it La gente della valle sale per la strada con le torce. Le tue macchine non colpiranno nessun uomo della valle: RESPINGILI (metti dei combattenti intorno a uno, nessun miliziano vicino a lui, per un momento) e SPEGNI gli incendi (uno qualsiasi dei tuoi uomini accanto a un edificio in fiamme). Respinti: {turned_back}.
+
+> Turn the torch-bearers back (fighters round one) and put out fires. Turned back: {turned_back}.
+it Respingi i portatori di torce (combattenti intorno a uno) e spegni gli incendi. Respinti: {turned_back}.
+
+> The valley's temper: {temper} of {temper_top}. Every fire raises it, a burnt house twice; at the top the militia rides at once.
+it L'umore della valle: {temper} di {temper_top}. Ogni incendio lo fa salire, una casa bruciata il doppio; al massimo la milizia parte subito.
+
+> The crates of 2767 lie in the mine's deepest gallery (north-east, behind the spoil heaps). Bring Meister Hollweg there and keep him there a while: only he knows the seal.
+it Le casse del 2767 sono nella galleria più profonda della miniera (nord-est, dietro i cumuli di detriti). Porta lì Mastro Hollweg e tienilo lì per un po': solo lui conosce il sigillo.
+
+> The valley's militia attacks at dawn, up all three ways. Hold the city until the attack breaks: {attack_left} of the attackers left.
+it La milizia della valle attacca all'alba, da tutte e tre le vie. Tieni la città finché l'attacco non si spezza: restano {attack_left} attaccanti.
+
+> Hold the city until the attack breaks: {attack_left} left.
+it Tieni la città finché l'attacco non si spezza: ne restano {attack_left}.
+
+> The Clocktower must stand.
+it La Torre dell'Orologio deve resistere.
+
+> Burn the city's first quarter before it takes root: {houses} houses stand. Torches set them alight; muskets do the rest.
+it Brucia il primo quartiere della città prima che metta radici: {houses} case in piedi. Le torce le incendiano; i moschetti fanno il resto.
+
+> Or bring down the Clocktower, or Meister Hollweg himself.
+it Oppure abbatti la Torre dell'Orologio, o Mastro Hollweg in persona.
+
+> The southern highlands of Brazil, 2773. Over an old mine Meister Hollweg founds Concórdia, a city that governs itself. The valley below fears it from the first day.
+it Gli altopiani meridionali del Brasile, 2773. Su una vecchia miniera Mastro Hollweg fonda Concórdia, una città che si governa da sé. La valle sottostante la teme fin dal primo giorno.
+
+> Meister Hollweg's guild and its families, founding a city on the southern highlands.
+it La gilda di Mastro Hollweg e le sue famiglie, che fondano una città sugli altopiani meridionali.
+
+> The Valley
+it La Valle
+
+> The colonists of the valley below: Captain Arruda's militia, the ranchers, the town and its priest.
+it I coloni della valle sottostante: la milizia del capitano Arruda, gli allevatori, il paese e il suo sacerdote.
+
+> Citizen Morel
+it Cittadino Morel
+
+> Captain Arruda
+it Capitano Arruda
+
+> Padre Anselmo
+it Padre Anselmo
+
+> He named it for concord. The valley named it otherwise.
+it La chiamò così per la concordia. La valle la chiamò in altro modo.
+
+> Two years after he left my Crown, Hollweg bought a dead mine at the bottom of the world, and built a city on it that answered to nobody.
+it Due anni dopo aver lasciato la mia Corona, Hollweg comprò una miniera morta in capo al mondo e vi costruì sopra una città che non rendeva conto a nessuno.
+
+> A city that governs itself. A council of masters, every voice a wheel, and the wheels in time. That was the plan.
+it Una città che si governa da sé. Un consiglio di maestri, ogni voce una ruota, e le ruote a tempo. Questo era il piano.
+
+> Rome had said those very words were a sin. I said them louder.
+it Roma aveva detto che proprio quelle parole erano peccato. Io le dissi più forte.
+
+> A ship from Lisbon brought us a man I never thought I would need: Etienne Varenne, the Assembly's orator, whom the King had spared and sent away.
+it Una nave da Lisbona ci portò un uomo di cui non avrei mai pensato di avere bisogno: Etienne Varenne, l'oratore dell'Assemblea, che il Re aveva risparmiato e mandato via.
+
+> A ship from Lisbon brought us one of the Assembly's men, Citizen Morel. Varenne was dead. Morel had not forgiven anyone for it.
+it Una nave da Lisbona ci portò uno degli uomini dell'Assemblea, il cittadino Morel. Varenne era morto. Morel non lo aveva perdonato a nessuno.
+
+> The tower first. Over the old shaft, where the ground is sound. Everything else turns round it.
+it Prima la torre. Sul vecchio pozzo, dove il terreno è solido. Tutto il resto le gira intorno.
+
+> The tower's site is marked by the shaft, Meister. Send the Winders; four hands raise it quickly.
+it Il cantiere della torre è segnato dal pozzo, Mastro. Mandate i Caricatori; quattro mani la tirano su in fretta.
+
+> And look how little we know of this place. Everything off the plateau is dark to us: anyone could walk up those roads and we would not see him.
+it E guardate quanto poco sappiamo di questo posto. Tutto ciò che è fuori dall'altopiano per noi è buio: chiunque potrebbe salire per quelle strade e non lo vedremmo.
+
+> The tower stands. Now the spring, then the birds. I want this country mapped from the air, every road, before the first winter.
+it La torre è in piedi. Ora la molla, poi gli uccelli. Voglio questo paese mappato dall'alto, ogni strada, prima del primo inverno.
+
+> The tower's gears are turning, Meister. Keep the soldiers on the gear rings round our buildings: there they stay wound. Off the gears they run down in a minute or so.
+it Gli ingranaggi della torre girano, Mastro. Tenete i soldati sugli anelli d'ingranaggio intorno ai nostri edifici: lì restano carichi. Fuori dagli ingranaggi si scaricano in un minuto o giù di lì.
+
+> The Aviary runs on Tension, Meister, and Tension comes from the Mainspring. Its site is by the Escapement.
+it La Voliera va a Tensione, Mastro, e la Tensione viene dalla Molla Motrice. Il suo cantiere è vicino allo Scappamento.
+
+> While the Aviary rises: the city has cogs for now, not for ever. The press north of the tower brings more, and the Light Works turns them into soldiers.
+it Mentre la Voliera sale: la città ha ingranaggi per ora, non per sempre. La pressa a nord della torre ne porta altri, e l'Officina Leggera li trasforma in soldati.
+
+> The spring is wound. Now the Aviary: its site is east of the tower. A Winder or two will raise it.
+it La molla è carica. Ora la Voliera: il suo cantiere è a est della torre. Un Caricatore o due la tireranno su.
+
+> The Aviary is up. Pick it and make Swifts. Little brass birds: they fight only other birds, but they see a long way.
+it La Voliera è in piedi. Selezionala e fai dei Cuculi. Uccellini d'ottone: combattono solo altri uccelli, ma vedono lontano.
+
+> Fly them down the three ways: the cart road west, the pine path north-west, the ranch track south. What a bird has seen, the guild knows.
+it Falli volare lungo le tre vie: la strada dei carri a ovest, il sentiero dei pini a nord-ovest, la pista del ranch a sud. Ciò che un uccello ha visto, la gilda lo sa.
+
+> A way up is mapped.
+it Una via di salita è mappata.
+
+> There. The whole country under one eye. Ulrich, have it copied onto the council's table.
+it Ecco. Tutto il paese sotto un solo occhio. Ulrich, fatelo copiare sul tavolo del consiglio.
+
+> A city without a lord, Meister. I have heard this sermon before. I preached it, in Virginia and in Paris.
+it Una città senza signore, Mastro. Ho già sentito questa predica. L'ho fatta io, in Virginia e a Parigi.
+
+> Yours was made of men, Varenne. Mine is made of wheels. Wheels keep time.
+it La vostra era fatta di uomini, Varenne. La mia è fatta di ruote. Le ruote tengono il tempo.
+
+> Paris burned keeping time. I watched it from a boat.
+it Parigi bruciò tenendo il tempo. Io la guardavo da una barca.
+
+> No lord and no bishop. Good. Then let the valley learn it too, Meister, and quickly.
+it Né signore né vescovo. Bene. Allora che lo impari anche la valle, Mastro, e in fretta.
+
+> The valley can learn what it likes. We did not come here to teach.
+it La valle può imparare quello che vuole. Non siamo venuti qui per insegnare.
+
+> Somewhere under us lie the two crates I sent from Nuremberg. They had lain on a quay in the jungle once, I learned later.
+it Da qualche parte sotto di noi ci sono le due casse che spedii da Norimberga. Un tempo erano rimaste su un molo nella giungla, lo seppi più tardi.
+
+> No Heavy Works yet. I build it from memory, and memory is slow. The drawings are in Nuremberg, or in the Crown's hands.
+it Ancora niente Officina Pesante. La costruisco a memoria, e la memoria è lenta. I disegni sono a Norimberga, o nelle mani della Corona.
+
+> Meister, the valley has seen our tents and our machines for days, and no tower up. They will not wait for us to be ready.
+it Mastro, la valle vede le nostre tende e le nostre macchine da giorni, e nessuna torre in piedi. Non aspetteranno che siamo pronti.
+
+> A rider from the valley, Meister. Their captain, coming up the cart road.
+it Un cavaliere dalla valle, Mastro. Il loro capitano, sale per la strada dei carri.
+
+> I am Bento Arruda, captain of the valley's militia. I will talk with the master of this place. Here, on the road. Not up there among those things.
+it Sono Bento Arruda, capitano della milizia della valle. Parlerò con il padrone di questo posto. Qui, sulla strada. Non lassù tra quelle cose.
+
+> He wants to talk, Meister. Walk down to him: the council's speaker will go with you. We will keep the machines back.
+it Vuole parlare, Mastro. Scendete da lui: il portavoce del consiglio verrà con voi. Terremo indietro le macchine.
+
+> My people say you raise the devil's own works up here. Clocks that walk. They say it was such things that ended the old world.
+it La mia gente dice che quassù tirate su le opere del diavolo in persona. Orologi che camminano. Dicono che furono cose così a porre fine al vecchio mondo.
+
+> They are tools, Captain. I have ordered them never to raise a hand against a man of your valley. Not one.
+it Sono strumenti, capitano. Ho ordinato loro di non alzare mai una mano contro un uomo della vostra valle. Nemmeno uno.
+
+> Captain, I have stood where you stand, at the head of frightened men. Go home. Nobody here wants your land.
+it Capitano, sono stato dove siete voi, alla testa di uomini spaventati. Tornate a casa. Nessuno qui vuole la vostra terra.
+
+> Your priests have told you to fear us. Ask yourself who profits by your fear, Captain.
+it I vostri preti vi hanno detto di temerci. Chiedetevi chi guadagna dalla vostra paura, capitano.
+
+> I will take your word down the hill. I cannot promise they will believe it.
+it Porterò la vostra parola giù dalla collina. Non posso promettere che ci crederanno.
+
+> The captain rides home without a blow struck.
+it Il capitano torna a casa senza che sia stato dato un colpo.
+
+> Nobody comes down to talk. So be it.
+it Nessuno scende a parlare. Così sia.
+
+> Riders on the cart road, Meister, and muskets! The valley does not mean to talk.
+it Cavalieri sulla strada dei carri, Mastro, e moschetti! La valle non intende parlare.
+
+> I hear horses on the dark roads, Meister, and I cannot see them. The Swifts!
+it Sento cavalli sulle strade buie, Mastro, e non li vedo. I Cuculi!
+
+> They have gone back down. Let them. Mend what they broke.
+it Sono tornati giù. Lasciateli andare. Riparate ciò che hanno rotto.
+
+> The sun is going down over the valley, Meister. There are lights on the road. Many lights.
+it Il sole tramonta sulla valle, Mastro. Ci sono luci sulla strada. Molte luci.
+
+> Night. The people of the valley come up the cart road with torches and scythes. No soldiers: farmers, drovers, their wives.
+it Notte. La gente della valle sale per la strada dei carri con torce e falci. Nessun soldato: contadini, mandriani, le loro mogli.
+
+> Nobody strikes them. Do you hear me? Not one blow. I saw Rome burn. It will not start again here, and not by my machines.
+it Nessuno li colpisca. Mi sentite? Nemmeno un colpo. Ho visto bruciare Roma. Qui non ricomincerà, e non per mano delle mie macchine.
+
+> Then we stand in their way, Meister. Put fighters round a man with a torch and he will think better of it. Shields up: they throw stones.
+it Allora ci mettiamo sulla loro strada, Mastro. Mettete dei combattenti intorno a un uomo con una torcia e ci ripenserà. Scudi alzati: tirano pietre.
+
+> A house is burning! Anyone, to the fire: a man of ours beside it puts it out.
+it Una casa brucia! Qualcuno, al fuoco: uno dei nostri accanto lo spegne.
+
+> More torches on the road.
+it Altre torce sulla strada.
+
+> The last of them, and the angriest.
+it Gli ultimi, e i più arrabbiati.
+
+> Let the machines teach them, Meister. One lesson tonight saves a hundred later.
+it Lasciate che le macchine diano loro una lezione, Mastro. Una lezione stanotte ne risparmia cento dopo.
+
+> No, Citizen. I have seen the end of that lesson.
+it No, cittadino. Ho visto come finisce quella lezione.
+
+> Hold, Meister. Hold. I have led crowds like this one. Leave them be and they go home to bed. Shoot one and you will have them for ten years.
+it Fermo, Mastro. Fermo. Ho guidato folle come questa. Lasciatele stare e se ne tornano a letto. Sparate a uno e ve li terrete addosso per dieci anni.
+
+> The fires are seen from the valley, Meister. Every one makes them angrier.
+it Gli incendi si vedono dalla valle, Mastro. Ognuno li rende più furiosi.
+
+> A priest comes up the road alone, in a black cassock, with a lantern.
+it Un sacerdote sale per la strada da solo, con una tonaca nera e una lanterna.
+
+> Enough! Is this how a Christian keeps the Sabbath, with a torch in his hand on a stranger's hill?
+it Basta! È così che un cristiano santifica il giorno del Signore, con una torcia in mano sulla collina di uno straniero?
+
+> Home, all of you. If these men are wrong, God and the Church will judge them, not your torches.
+it A casa, tutti. Se questi uomini sbagliano, li giudicheranno Dio e la Chiesa, non le vostre torce.
+
+> The people of the valley lower their torches and go down the road behind their priest.
+it La gente della valle abbassa le torce e scende per la strada dietro al suo sacerdote.
+
+> He sent them home with two sentences. My shields had been at it for an hour. I wrote down what he said.
+it Li mandò a casa con due frasi. I miei scudi ci provavano da un'ora. Scrissi ciò che disse.
+
+> The valley sees the plateau burning. The bells ring in the town, and the militia saddles at once.
+it La valle vede l'altopiano in fiamme. Le campane suonano in paese, e la milizia sella subito.
+
+> They are coming with muskets now. Into the tower's field, all of you. We hold.
+it Ora vengono con i moschetti. Tutti nel campo della torre. Teniamo duro.
+
+> A house of the first quarter has burned down.
+it Una casa del primo quartiere è bruciata.
+
+> Dawn over the highlands, grey and cold. No smoke rises from the valley's chimneys.
+it Alba sugli altopiani, grigia e fredda. Dai camini della valle non sale fumo.
+
+> The crates. Before anything else today, I want to see the crates. Ulrich, the lantern.
+it Le casse. Prima di ogni altra cosa oggi, voglio vedere le casse. Ulrich, la lanterna.
+
+> The deepest gallery is behind the spoil heaps, Meister, north-east. The seal will know your hand.
+it La galleria più profonda è dietro i cumuli di detriti, Mastro, a nord-est. Il sigillo riconoscerà la vostra mano.
+
+> The crates of 2767 are opened. Inside, the guild's best work of Nuremberg, packed in straw, perfect.
+it Le casse del 2767 sono aperte. Dentro, il lavoro migliore della gilda di Norimberga, imballato nella paglia, perfetto.
+
+> Two soldiers of a pattern I do not remember drawing. A Winder. And plates, so many plates. My best work. It must have been.
+it Due soldati di un modello che non ricordo di aver disegnato. Un Caricatore. E piastre, tante piastre. Il mio lavoro migliore. Doveva esserlo.
+
+> The plates are lying across the gallery floor, Meister. I did not see anyone lay them.
+it Le piastre sono sparse sul pavimento della galleria, Mastro. Non ho visto nessuno posarle.
+
+> They slid out of the straw. Leave them. They wind whatever stands on them: a gift.
+it Sono scivolate fuori dalla paglia. Lasciatele. Caricano qualunque cosa ci stia sopra: un dono.
+
+> Jakob would have counted the teeth on those plates before he let them lie. But Jakob was in Fürth.
+it Jakob avrebbe contato i denti di quelle piastre prima di lasciarle lì. Ma Jakob era a Fürth.
+
+> Meister! The militia, up all three roads at once! Riders on the ranch track!
+it Mastro! La milizia, su per tutte e tre le strade insieme! Cavalieri sulla pista del ranch!
+
+> For the valley, and for God! Burn the tower!
+it Per la valle, e per Dio! Bruciate la torre!
+
+> I gave them your word, clockmaker. After last night they would not hear it. Forgive me.
+it Ho portato loro la vostra parola, orologiaio. Dopo la notte scorsa non hanno voluto sentirla. Perdonatemi.
+
+> These are soldiers. Defend the city. Shields to the front, the Winders behind.
+it Questi sono soldati. Difendete la città. Scudi davanti, i Caricatori dietro.
+
+> More of them out of the pines, by the north-west path.
+it Altri escono dai pini, dal sentiero di nord-ovest.
+
+> Back! Back down the hill! Enough have died for one morning.
+it Indietro! Indietro giù dalla collina! Ne sono morti abbastanza per una mattina.
+
+> The militia breaks and goes down the hill. The city stands.
+it La milizia si sbanda e scende dalla collina. La città resiste.
+
+> Count our dead, Ulrich. And theirs.
+it Conta i nostri morti, Ulrich. E i loro.
+
+> I am hit. Keep them off the tower, never mind me.
+it Sono colpito. Teneteli lontani dalla torre, non badate a me.
+
+> The Clocktower has fallen. Without it the city is a camp of tents again.
+it La Torre dell'Orologio è caduta. Senza di essa la città torna a essere un accampamento di tende.
+
+> Every house of the first quarter is ash. The families sleep in the tents, and some take the road to the coast.
+it Ogni casa del primo quartiere è cenere. Le famiglie dormono nelle tende, e alcune prendono la strada per la costa.
+
+> There it is, on our hill: the thing the old world died of. Burn their houses before they take root, or bring the tower down.
+it Eccola, sulla nostra collina: la cosa di cui è morto il vecchio mondo. Bruciate le loro case prima che mettano radici, o abbattete la torre.
+
+> The Barracks in the town and the Horse Breeder at the ranches are ours. The people will go up the road tonight whatever we do.
+it La Caserma in paese e l'Allevamento ai ranch sono nostri. La gente salirà per la strada stanotte, qualunque cosa facciamo.
+
+> By the first winter the city had a wall of timber, a council and a name. I sat at the head of the council table and called it concord.
+it Al primo inverno la città aveva un muro di legno, un consiglio e un nome. Sedevo a capo del tavolo del consiglio e la chiamavo concordia.
+
+> The valley's captain had taken my word down the hill, and for a while the valley kept to it.
+it Il capitano della valle aveva portato la mia parola giù dalla collina, e per un po' la valle la rispettò.
+
+> The valley never forgave us that dawn. Its people crossed themselves when our birds flew over.
+it La valle non ci perdonò mai quell'alba. La sua gente si faceva il segno della croce quando i nostri uccelli passavano in volo.
+
+> Varenne spoke for the city's people in the council. He was the only one of us who was afraid of it. I thought it was the habit of exile.
+it Varenne parlava in consiglio per la gente della città. Era l'unico di noi ad averne paura. Pensai che fosse l'abitudine dell'esilio.
+
+> Morel spoke for the city's people in the council, and wanted the valley taught. I would not have it. That much I had learned in Rome.
+it Morel parlava in consiglio per la gente della città, e voleva dare una lezione alla valle. Non lo permisi. Questo almeno l'avevo imparato a Roma.
+
+> I kept my machines off the valley's people that year. It never crossed my mind that I might need to keep them off my own.
+it Quell'anno tenni le mie macchine lontane dalla gente della valle. Non mi passò mai per la mente di doverle tenere lontane dalla mia.
+
+> The plates in that gallery were not his best work. They were the Perpetual's. He had sent them ahead himself, six years before.
+it Le piastre in quella galleria non erano il suo lavoro migliore. Erano del Perpetuo. Le aveva mandate avanti lui stesso, sei anni prima.
+
+> He had left the pattern in Nuremberg. He had already sent it ahead.
+it Aveva lasciato il modello a Norimberga. Lo aveva già mandato avanti.
+
+> A priest of the valley stopped a crowd that night with two sentences. Hollweg wrote them down. He told me, at my fire, that he understood them twenty years later.
+it Un sacerdote della valle fermò una folla quella notte con due frasi. Hollweg le scrisse. Mi disse, accanto al mio fuoco, che le aveva capite vent'anni dopo.
+
+> The valley burned the city's first houses on its first night. That is not how it went. It stood, and grew.
+it La valle bruciò le prime case della città la sua prima notte. Non andò così. La città resistette, e crebbe.
+
+> We burned it before it took root. The bishop wrote to thank us. I did not sleep well, all the same.
+it La bruciammo prima che mettesse radici. Il vescovo ci scrisse per ringraziarci. Non dormii bene, lo stesso.
+
+> The southern highlands, 2773. The old mine where the guild raises its tower.
+it Gli altopiani meridionali, 2773. La vecchia miniera dove la gilda innalza la sua torre.
+
+> The valley's fear: the road at night.
+it La paura della valle: la strada di notte.
+
+> The crates of 2767.
+it Le casse del 2767.
+
+> Concórdia.
+it Concórdia.
+
+> A ship from Lisbon, and a man the King had spared.
+it Una nave da Lisbona, e un uomo che il Re aveva risparmiato.
+
+> The southern highlands of Brazil, 2773. Meister Hollweg's guild has bought an old mine and means to build a city over it: Concórdia, governed by its own council.
+it Gli altopiani meridionali del Brasile, 2773. La gilda di Mastro Hollweg ha comprato una vecchia miniera e vuole costruirci sopra una città: Concórdia, governata dal suo stesso consiglio.
+
+> Raise the Clocktower, build the CLOCK AVIARY and fly its Swifts over the three ways up: off the plateau the land is dark until a bird has seen it.
+it Erigi la Torre dell'Orologio, costruisci la VOLIERA e fai volare i suoi Cuculi sulle tre vie di salita: fuori dall'altopiano la terra è buia finché un uccello non l'ha vista.
+
+> The valley below fears the machines. Its people will come at night: turn them back without a blow. Then open the crates of 2767, and hold the city at dawn.
+it La valle sottostante teme le macchine. La sua gente verrà di notte: respingila senza un colpo. Poi apri le casse del 2767, e tieni la città all'alba.
+
+> The southern highlands, 2773. You lead the valley's militia under Captain Arruda. Strangers with walking machines have taken the old mine on the hill.
+it Gli altopiani meridionali, 2773. Guidi la milizia della valle agli ordini del capitano Arruda. Stranieri con macchine che camminano hanno preso la vecchia miniera sulla collina.
+
+> Burn their first houses, bring down their tower, or bring down their master, before the city takes root.
+it Brucia le loro prime case, abbatti la loro torre, o abbatti il loro padrone, prima che la città metta radici.
+
+> The city stands. {houses} of {houses_n} houses of the first quarter stand; {turned_back} of the valley's people were turned back without a blow.
+it La città resiste. Sono in piedi {houses} di {houses_n} case del primo quartiere; {turned_back} persone della valle sono state respinte senza un colpo.
+
+> The crates of 2767 were opened in the mine.
+it Le casse del 2767 furono aperte nella miniera.
+
+> Burned before it took root
+it Bruciata prima che mettesse radici
+
+> The valley's militia drove the guild's city off the hill.
+it La milizia della valle cacciò dalla collina la città della gilda.
+
+> Concórdia's tower
+it La torre di Concórdia
+
+> Hollweg is drawing the Heavy Works again from memory: not yet.
+it Hollweg sta ridisegnando a memoria l'Officina Pesante: non ancora.
+
+> NEW: THE CLOCK AVIARY. A tall clock with little doors: the machines' birds fly from it. It needs a working Escapement, and runs on Tension: a Mainspring in its gear field.
+it NUOVO: LA VOLIERA. Un alto orologio con piccole porte: da lì volano gli uccelli delle macchine. Richiede uno Scappamento funzionante e va a Tensione: una Molla Motrice nel suo campo d'ingranaggi.
+
+> NEW: THE SWIFT. A fast brass bird made at the Clock Aviary. It fights only other flyers, but it sees far: here the land off the plateau stays dark until a Swift has flown over it.
+it NUOVO: IL CUCULO. Un veloce uccello d'ottone fatto alla Voliera. Combatte solo altri volanti, ma vede lontano: qui la terra fuori dall'altopiano resta buia finché un Cuculo non ci è volato sopra.
+
+> A settler of the guild: one of the families who came from Fürth.
+it Un colono della gilda: una delle famiglie venute da Fürth.
+
+> The Free Assembly's orator, spared at Paris and sent into exile: he came to Concórdia on a ship from Lisbon.
+it L'oratore della Libera Assemblea, risparmiato a Parigi e mandato in esilio: è giunto a Concórdia su una nave da Lisbona.
+
+> A man of the Free Assembly who came to Concórdia after Varenne's death: he wants the valley taught.
+it Un uomo della Libera Assemblea giunto a Concórdia dopo la morte di Varenne: vuole dare una lezione alla valle.
+
+> Captain of the valley's militia, a cattleman of the highlands.
+it Capitano della milizia della valle, un allevatore degli altopiani.
+
+> A militiaman of the valley: a farmer with his musket.
+it Un miliziano della valle: un contadino con il suo moschetto.
+
+> A rancher of the valley on his working horse.
+it Un allevatore della valle sul suo cavallo da lavoro.
+
+> A colonist of the valley: a farmer or a drover of the highlands.
+it Un colono della valle: un contadino o un mandriano degli altopiani.
+
+> A colonist of the valley with a torch and a fear of machines.
+it Un colono della valle con una torcia e la paura delle macchine.
+
+> The valley's parish priest.
+it Il parroco della valle.
+
+> A Clock Soldier from the crates of 2767, of a pattern nobody remembers building.
+it Un Soldato a molla dalle casse del 2767, di un modello che nessuno ricorda di aver costruito.
+
+> Pattern of 2767
+it Modello del 2767
+
+> Concórdia's Council Hall
+it La sala del consiglio di Concórdia
+
+> The guild's free city on the southern highlands of Brazil. Hollweg sits at the head of its council.
+it La città libera della gilda sugli altopiani meridionali del Brasile. Hollweg siede a capo del suo consiglio.
+
+> Concórdia's council hall: the brass map on the council table, the guild's clock on the wall, the highlands through the windows.
+it La sala del consiglio di Concórdia: la mappa d'ottone sul tavolo del consiglio, l'orologio della gilda alla parete, gli altopiani dalle finestre.
+
+> The council meets at noon, when the tower strikes. Every master has a voice, and every voice a wheel.
+it Il consiglio si riunisce a mezzogiorno, quando suona la torre. Ogni maestro ha una voce, e ogni voce una ruota.
+
+> The plates in the gallery have reached the shaft. They wind the soldiers on them better than any Winder. A gift.
+it Le piastre della galleria hanno raggiunto il pozzo. Caricano i soldati che ci stanno sopra meglio di qualunque Caricatore. Un dono.
+
+> The valley burned the first quarter. We sleep in tents again, and the families talk of the coast.
+it La valle ha bruciato il primo quartiere. Dormiamo di nuovo nelle tende, e le famiglie parlano della costa.
+
+> (The King: That is not how it went. The city stood, and grew.)
+it (Il Re: Non andò così. La città resistette, e crebbe.)
+
+> The travelling clock stands in the council hall now. It keeps the highlands' time; nobody remembers setting it.
+it L'orologio da viaggio ora sta nella sala del consiglio. Segna l'ora degli altopiani; nessuno ricorda di averlo regolato.
+
+> A plate from the gallery's floor lies on the trestle. Its teeth fit nothing in the guild's books.
+it Una piastra del pavimento della galleria è sul cavalletto. I suoi denti non combaciano con niente nei libri della gilda.
+
+> Forty years a Winder, and I have never seen plates lay themselves. The Meister says a gift. I wind the soldiers by hand all the same.
+it Quarant'anni da Caricatore, e non ho mai visto piastre posarsi da sole. Il Mastro dice che è un dono. Io i soldati li carico a mano lo stesso.
+
+> The Aviary's birds are out every morning. The valley crosses itself when they pass.
+it Gli uccelli della Voliera escono ogni mattina. La valle si fa il segno della croce quando passano.

@@ -1,0 +1,22 @@
+# Italian for tools/i18n/13_ground.txt (see docs/more_languages.md)
+
+> ATTACK GROUND
+it ATTACCA TERRA
+
+> Attack ground
+it Attacca il terreno
+
+> Then click a spot on the ground (in the fog too), or hold and drag a line to share it out among them: they keep attacking it until you give another order. Bodies have health and rot, faster the longer they lie; hitting them speeds that up, and a body brought to 0 is torn up: the Brood can't harvest it, a Missionary can't raise it (yours too). Guns, mortars and Spore Mothers blast them; shooters shoot along the line; melee units and workers walk up and strike them (workers slowly).
+it Poi clicca un punto del terreno (anche nella nebbia), o tieni premuto e trascina una linea per ripartirlo tra loro: continuano ad attaccarlo finché non dai un altro ordine. I corpi hanno salute e marciscono, sempre più in fretta quanto più restano a terra; colpirli accelera la cosa, e un corpo portato a 0 viene fatto a pezzi: la Covata non può raccoglierlo, un Missionario non può rialzarlo (anche i tuoi). Cannoni, mortai e Madri delle Spore li fanno saltare; i tiratori sparano lungo la linea; le unità da mischia e i lavoratori si avvicinano e li colpiscono (i lavoratori lentamente).
+
+> Tap the spot to attack, or drag a line to share out: they keep at it until another order
+it Tocca il punto da attaccare, o trascina una linea per ripartirlo: insistono fino a un altro ordine
+
+> Click the spot to attack, or drag a line to share out: they keep at it until another order
+it Clicca il punto da attaccare, o trascina una linea per ripartirlo: insistono fino a un altro ordine
+
+> None of them can attack the ground.
+it Nessuno di loro può attaccare il terreno.
+
+> +%s spoils
+it +%s spoglie

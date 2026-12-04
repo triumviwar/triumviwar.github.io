@@ -1,0 +1,559 @@
+# Italian for tools/i18n/campaign/d09_crossroads.txt (see docs/more_languages.md)
+
+> The army's quarters
+it Gli alloggi dell'esercito
+
+> The fort's magazine
+it La polveriera del forte
+
+> The fort's chapel
+it La cappella del forte
+
+> The fort's barracks
+it La caserma del forte
+
+> The fort's armoury
+it L'armeria del forte
+
+> The fort's foundry
+it La fonderia del forte
+
+> The fort's horse lines
+it Le scuderie del forte
+
+> Fort Constantine's palisade
+it La palizzata di Forte Costantino
+
+> Fort Constantine's magazine must stand.
+it La polveriera di Forte Costantino deve restare in piedi.
+
+> THE ROAD: march the army west along the road to Fort Constantine on the São Francisco. There is no Mill on the road: your powder is in the two wagons.
+it LA STRADA: fai marciare l'esercito verso ovest lungo la strada fino a Forte Costantino sul São Francisco. Lungo la strada non c'è nessun Polverificio: la tua polvere è nei due carri.
+
+> March west to Fort Constantine. Your powder is in the wagons.
+it Marcia verso ovest fino a Forte Costantino. La tua polvere è nei carri.
+
+> The fort holds out for {clock:fort}.
+it Il forte resiste ancora {clock:fort}.
+
+> THE PEOPLE OF THE ROAD: the two villages' people join the column when your men reach them, and follow Father Tomasz. Keep him with the army, and the Drummer beside them: alone they walk slowly. In the fort {in_fort} of {people_n}.
+it LA GENTE DELLA STRADA: gli abitanti dei due villaggi si uniscono alla colonna quando i tuoi uomini li raggiungono, e seguono Padre Tomasz. Tienilo con l'esercito, e il Tamburino accanto a loro: da soli camminano lenti. Nel forte {in_fort} su {people_n}.
+
+> The villagers follow Father Tomasz: in the fort {in_fort} of {people_n}.
+it Gli abitanti seguono Padre Tomasz: nel forte {in_fort} su {people_n}.
+
+> Shoot down the brass owls before they reach the powder wagons.
+it Abbatti i gufi d'ottone prima che raggiungano i carri della polvere.
+
+> THE FORT: drive both off: the creatures at the north gate, the machines at the south gate. Split your guns. Round the fort: {siege_left}.
+it IL FORTE: respingili entrambi: le creature alla porta nord, le macchine alla porta sud. Dividi i cannoni. Intorno al forte: {siege_left}.
+
+> Drive both off the fort: north gate the creatures, south gate the machines ({siege_left} left).
+it Respingi entrambi dal forte: alla porta nord le creature, alla porta sud le macchine (ne restano {siege_left}).
+
+> Dusk in {clock:siege}.
+it Il tramonto tra {clock:siege}.
+
+> THE NIGHT: the fire you did not choose strikes the fort first. Hold it until dawn. The fort's Barracks and Foundry are yours: train what the pay chest allows.
+it LA NOTTE: il fuoco che non hai scelto colpisce per primo il forte. Tienilo fino all'alba. La Caserma e la Fonderia del forte sono tue: addestra ciò che la cassa della paga consente.
+
+> Hold the fort until dawn.
+it Tieni il forte fino all'alba.
+
+> THE RAID: break Fort Constantine's magazine (in the fort's middle) before dawn. More of the swarm comes over the north ford as the day goes.
+it L'INCURSIONE: distruggi la polveriera di Forte Costantino (al centro del forte) prima dell'alba. Col passare del giorno altro sciame arriva dal guado nord.
+
+> Break the fort's magazine before dawn.
+it Distruggi la polveriera del forte prima dell'alba.
+
+> THE RAID: break Fort Constantine's magazine (in the fort's middle) before dawn. More machines come over the south ford as the day goes; they are wound for the road.
+it L'INCURSIONE: distruggi la polveriera di Forte Costantino (al centro del forte) prima dell'alba. Col passare del giorno altre macchine arrivano dal guado sud; sono cariche per la strada.
+
+> The sertão, the dry season 2780. The army of Brazil marches to the fort at the crossroads of the São Francisco, and both fires find it. The Crown chooses which to fight first.
+it Il sertão, stagione secca del 2780. L'esercito del Brasile marcia verso il forte all'incrocio del São Francisco, e entrambi i fuochi lo trovano. La Corona sceglie quale combattere per primo.
+
+> The Army of Brazil
+it L'esercito del Brasile
+
+> General Ruggieri, Father Tomasz and the Crown's army of Brazil on the road to the São Francisco; the fort's garrison.
+it Il generale Ruggieri, Padre Tomasz e l'esercito della Corona in Brasile sulla strada per il São Francisco; la guarnigione del forte.
+
+> The creatures out of the north-west, far from their rivers: Raptors, Spitters, flyers.
+it Le creature da nord-ovest, lontano dai loro fiumi: Raptor, Sputatori, volanti.
+
+> The Machines
+it Le macchine
+
+> The city's machines on the highlands' road from the south-west: Clock Soldiers, Springers, brass birds.
+it Le macchine della città sulla strada degli altopiani, da sud-ovest: Soldati a molla, Saltatori, uccelli d'ottone.
+
+> General Ruggieri
+it Generale Ruggieri
+
+> Major Teixeira
+it Maggiore Teixeira
+
+> Sergeant Hollins
+it Sergente Hollins
+
+> Tiago
+it Tiago
+
+> The frontier's rider
+it Il cavaliere della frontiera
+
+> The Prince
+it Il Principe
+
+> The Sertão
+it Il sertão
+
+> The Fort
+it Il forte
+
+> The Scrub
+it La boscaglia
+
+> The Highlands' Road
+it La strada degli altopiani
+
+> Ten years after Rome, Brazil had two fires in it, and one army.
+it Dieci anni dopo Roma, il Brasile aveva due fuochi, e un solo esercito.
+
+> Tomasz was the frontier's vicar general by then. He walked beside the guns, as he always had.
+it A quel tempo Tomasz era il vicario generale della frontiera. Camminava accanto ai cannoni, come aveva sempre fatto.
+
+> The dry season of 2780. We marched out of Salvador into the sertão, where nothing is green until it rains.
+it La stagione secca del 2780. Uscimmo da Salvador e marciammo nel sertão, dove nulla è verde finché non piove.
+
+> General Ruggieri had every gun in Brazil behind him, and no town, no mill, no farm between us and the river.
+it Il generale Ruggieri aveva dietro di sé ogni cannone del Brasile, e nessuna città, nessun mulino, nessuna fattoria tra noi e il fiume.
+
+> The Virginia volunteers marched with us. Hollins was a sergeant now. He had been a boy at his father's farm the night the Governor came.
+it Con noi marciavano i volontari della Virginia. Hollins ormai era sergente. Era un ragazzo, nella fattoria di suo padre, la notte in cui arrivò il Governatore.
+
+> Our colours had been blessed at Notre-Dame. The men touched them before we left.
+it Le nostre bandiere erano state benedette a Notre-Dame. Gli uomini le toccarono prima di partire.
+
+> Word of Rome still ran ahead of me. The villages on the road came out to meet the priest.
+it La notizia di Roma mi precedeva ancora. I villaggi sulla strada uscivano incontro al sacerdote.
+
+> At the crossroads of the São Francisco stood the fort. From there the army could strike either way.
+it All'incrocio del São Francisco sorgeva il forte. Da lì l'esercito poteva colpire in entrambe le direzioni.
+
+> Tomasz tells it from the road. Here it is from the scrub north of the river, where nobody kept count.
+it Tomasz lo racconta dalla strada. Eccolo dalla boscaglia a nord del fiume, dove nessuno teneva il conto.
+
+> The dry season. The swarm has come far from the rivers, after the herds. The road smells of horses and powder.
+it La stagione secca. Lo sciame si è spinto lontano dai fiumi, dietro alle mandrie. La strada sa di cavalli e di polvere da sparo.
+
+> Tomasz tells it from the road. Here it is from the highlands' road, where the machines walk at night.
+it Tomasz lo racconta dalla strada. Eccolo dalla strada degli altopiani, dove le macchine camminano di notte.
+
+> The dry season. The city's machines have come north along the highlands' road. Nobody in the city will say who sent them.
+it La stagione secca. Le macchine della città sono salite a nord lungo la strada degli altopiani. In città nessuno vuole dire chi le ha mandate.
+
+> Column of march. Guns in the middle, the wagons behind the guns. We reach the fort before it falls.
+it Colonna di marcia. I cannoni al centro, i carri dietro i cannoni. Arriviamo al forte prima che cada.
+
+> March the army west along the road to Fort Constantine on the São Francisco. Your men's powder is in the two wagons: there is no Mill on the road.
+it Fai marciare l'esercito verso ovest lungo la strada fino a Forte Costantino sul São Francisco. La polvere dei tuoi uomini è nei due carri: lungo la strada non c'è nessun Polverificio.
+
+> Musketeers and guns refill their shot from a powder wagon within 3 tiles. Keep the wagons just behind the line, and guard them: a wagon blows up when it is destroyed.
+it Moschettieri e cannoni si riforniscono di colpi da un carro della polvere entro 3 caselle. Tieni i carri appena dietro la linea e proteggili: un carro esplode quando viene distrutto.
+
+> Over the road, two kinds of flyers: brass birds from the south-west, small green flyers from the north-west. They go for each other, not for your men.
+it Sopra la strada, due tipi di volanti: uccelli d'ottone da sud-ovest, piccoli volanti verdi da nord-ovest. Si attaccano tra loro, non i tuoi uomini.
+
+> I had seen each of them before. Never both in one sky.
+it Li avevo già visti, ciascuno per conto suo. Mai tutti e due nello stesso cielo.
+
+> Let them fight. Keep marching.
+it Lasciateli combattere. Continuate a marciare.
+
+> Riacho Seco, the first village. Its people come with you when your men reach them: they follow Father Tomasz.
+it Riacho Seco, il primo villaggio. I suoi abitanti vengono con te quando i tuoi uomini li raggiungono: seguono Padre Tomasz.
+
+> Come with us, all of you. Bring water, leave the rest. The fort is a day's walk.
+it Venite con noi, tutti quanti. Prendete l'acqua, lasciate il resto. Il forte è a un giorno di cammino.
+
+> A boy of the village has no one left. He walks up to the column and picks up the drum the army carried with no drummer to beat it.
+it Un ragazzo del villaggio non ha più nessuno. Si avvicina alla colonna e raccoglie il tamburo che l'esercito portava senza un tamburino a suonarlo.
+
+> What is your name, boy? Tiago. Keep the people walking, Tiago. They will follow the noise.
+it Come ti chiami, ragazzo? Tiago. Fai camminare la gente, Tiago. Seguiranno il rumore.
+
+> THE DRUMMER: the people walk slowly alone; beside Tiago and his drum they keep the army's pace. Keep him with them, out of the fighting.
+it IL TAMBURINO: da sola la gente cammina lenta; accanto a Tiago e al suo tamburo tiene il passo dell'esercito. Tienilo con loro, lontano dai combattimenti.
+
+> Left, right. Left, right. Come on, all of you.
+it Sinistro, destro. Sinistro, destro. Forza, tutti quanti.
+
+> The drum is too far away: the people fall back to a slow walk. Bring Tiago back beside them.
+it Il tamburo è troppo lontano: la gente torna a camminare lenta. Riporta Tiago accanto a loro.
+
+> The drum is with them again: the people keep the army's pace.
+it Il tamburo è di nuovo con loro: la gente tiene il passo dell'esercito.
+
+> Out of the scrub to the north: Raptors, going for the village.
+it Dalla boscaglia a nord: Raptor, diretti al villaggio.
+
+> Lagoa Branca, the second village. Its people join the column too.
+it Lagoa Branca, il secondo villaggio. Anche i suoi abitanti si uniscono alla colonna.
+
+> From the south, a column of machines out of the thorns: Clock Soldiers and Springers.
+it Da sud, una colonna di macchine esce dai rovi: Soldati a molla e Saltatori.
+
+> Machines, Father? This far north?
+it Macchine, Padre? Così a nord?
+
+> This far from anywhere, Sergeant.
+it Così lontano da tutto, sergente.
+
+> Two brass owls drop out of the sky on the powder wagons. Shoot them down before they reach them.
+it Due gufi d'ottone piombano dal cielo sui carri della polvere. Abbattili prima che li raggiungano.
+
+> The wagons! Muskets up, at the owls!
+it I carri! Moschetti in alto, ai gufi!
+
+> The owls are down.
+it I gufi sono abbattuti.
+
+> Raptors again, between you and the fort, with a big one among them.
+it Di nuovo Raptor, tra te e il forte, con uno grosso in mezzo.
+
+> The machines again, out of a dry wash to the south. Netters among them: their chains hold a man fast while the others strike.
+it Di nuovo le macchine, da un letto di torrente in secca a sud. Tra loro ci sono Lanciareti: le loro catene immobilizzano un uomo mentre gli altri colpiscono.
+
+> A powder wagon is lost. Keep the other one close.
+it Un carro della polvere è perduto. Tieni l'altro vicino.
+
+> The fort's guns are firing. The siege has begun without you.
+it I cannoni del forte sparano. L'assedio è cominciato senza di te.
+
+> The first of the road's people are inside the fort.
+it I primi abitanti della strada sono dentro il forte.
+
+> Fort Constantine. Both of them are at it: the swarm at the north gate, the machines at the south gate.
+it Forte Costantino. Ci sono tutti e due: lo sciame alla porta nord, le macchine alla porta sud.
+
+> General! Thank God. They came the same week, from both sides. We have not slept.
+it Generale! Grazie a Dio. Sono arrivati nella stessa settimana, da entrambi i lati. Non abbiamo dormito.
+
+> Two sieges at one fort. The north gate is the beasts', the south gate the machines'. Split the guns.
+it Due assedi a un solo forte. La porta nord è delle bestie, la porta sud delle macchine. Dividete i cannoni.
+
+> Drive both off the fort. The fort's magazine, in its middle, must stand: if it goes up, the fort goes with it.
+it Respingi entrambi dal forte. La polveriera del forte, al centro, deve restare in piedi: se salta, il forte salta con lei.
+
+> At the ford under the west wall the creatures and the machines meet, and tear at each other.
+it Al guado sotto il muro ovest le creature e le macchine si incontrano, e si sbranano a vicenda.
+
+> God forgive me, I was glad to see them fight.
+it Dio mi perdoni, fui contento di vederli combattere.
+
+> More come over the fords, at both gates.
+it Altri arrivano dai guadi, a entrambe le porte.
+
+> The fort is relieved. What is left of both draws back over the river.
+it Il forte è liberato. Ciò che resta di entrambi si ritira oltre il fiume.
+
+> The fort is yours, General. Its barracks, its foundry, its powder.
+it Il forte è vostro, generale. La sua caserma, la sua fonderia, la sua polvere.
+
+> At dusk both draw back over the river. They will be back.
+it Al tramonto entrambi si ritirano oltre il fiume. Torneranno.
+
+> In the fort your wagons fill again at the Barracks. The Barracks trains armoured men, the Foundry guns and wagons: the army's pay chest came with you.
+it Nel forte i tuoi carri si riempiono di nuovo alla Caserma. La Caserma addestra uomini corazzati, la Fonderia cannoni e carri: la cassa della paga dell'esercito è venuta con te.
+
+> That evening, in the commander's room: General Ruggieri, Father Tomasz, a map of Brazil on the table. Two riders come in within the hour.
+it Quella sera, nella stanza del comandante: il generale Ruggieri, Padre Tomasz, una carta del Brasile sul tavolo. Entro un'ora arrivano due cavalieri.
+
+> From the Amazon frontier, General. The swarm is on the rivers.
+it Dalla frontiera dell'Amazzonia, generale. Lo sciame è sui fiumi.
+
+> It fed all season on the Tapajós. It is bigger than last year.
+it Si è nutrito per tutta la stagione sul Tapajós. È più grande dell'anno scorso.
+
+> On the Tapajós it starved where the fields were burned. Everywhere else it fed.
+it Sul Tapajós è morto di fame dove i campi erano stati bruciati. Ovunque altro si è nutrito.
+
+> Valadares holds the Barra. He asks for guns before the floods.
+it Valadares tiene la Barra. Chiede cannoni prima delle piene.
+
+> Valadares holds the bluff at the Barra. The lower town is ash.
+it Valadares tiene la rupe della Barra. La città bassa è cenere.
+
+> He says the lure worked once. Now the swarm comes to the smell of it.
+it Dice che l'esca ha funzionato una volta. Ora lo sciame viene all'odore.
+
+> Etienne Varenne, for the free city of Concórdia. I come under a white flag.
+it Étienne Varenne, per la libera città di Concórdia. Vengo sotto bandiera bianca.
+
+> The city asks one thing: to be left to govern itself, as it has these seven years.
+it La città chiede una sola cosa: essere lasciata governarsi da sé, come ha fatto in questi sette anni.
+
+> Its machines are on my road and at my south gate.
+it Le sue macchine sono sulla mia strada e alla mia porta sud.
+
+> Those are not the city's. The city has not sent anyone. I... do not know whose they are.
+it Quelle non sono della città. La città non ha mandato nessuno. Io... non so di chi siano.
+
+> Since Hollweg stopped the great spring, the city runs without him. It runs very well.
+it Da quando Hollweg ha fermato la grande molla, la città va avanti senza di lui. Va avanti benissimo.
+
+> Nobody comes from the south. At the ford's post a letter is nailed, unsigned: the free city asks to be left to govern itself.
+it Da sud non arriva nessuno. Al posto di guardia del guado c'è una lettera inchiodata, senza firma: la libera città chiede di essere lasciata governarsi da sé.
+
+> Most of the honest masters stood with Hollweg that night in Concórdia. The ones who stayed are the city's now.
+it Quella notte a Concórdia la maggior parte dei maestri onesti stava con Hollweg. Quelli rimasti ora appartengono alla città.
+
+> General, the people under the swarm cannot wait. The city can.
+it Generale, la gente sotto lo sciame non può aspettare. La città sì.
+
+> But the city grows while it waits, and machines do not sleep. I do not know which is worse.
+it Ma la città cresce mentre aspetta, e le macchine non dormono. Non so quale sia peggio.
+
+> I have one army, Father. North up the rivers, or south to the highlands. I cannot march both ways.
+it Ho un solo esercito, Padre. A nord su per i fiumi, o a sud verso gli altopiani. Non posso marciare da entrambe le parti.
+
+> Here I stop. I will tell you what we chose. First, tell me what you would choose.
+it Qui mi fermo. Ti dirò cosa scegliemmo. Prima dimmi tu cosa sceglieresti.
+
+> Which fire first? The one you leave strikes the fort tonight, and grows while it waits.
+it Quale fuoco per primo? Quello che lasci colpisce il forte stanotte, e cresce mentre aspetta.
+
+> The swarm. The people first.
+it Lo sciame. Prima la gente.
+
+> The city. Before it grows.
+it La città. Prima che cresca.
+
+> The swarm first. So Ruggieri chose, before dawn, and so it was.
+it Prima lo sciame. Così scelse Ruggieri, prima dell'alba, e così fu.
+
+> The city first. So Ruggieri chose, before dawn, and so it was.
+it Prima la città. Così scelse Ruggieri, prima dell'alba, e così fu.
+
+> North, then. Up the rivers. Send word to Valadares.
+it A nord, allora. Su per i fiumi. Mandate notizia a Valadares.
+
+> South, then. To the highlands. Send word to Father Ferrer.
+it A sud, allora. Verso gli altopiani. Mandate notizia a Padre Ferrer.
+
+> The machines did not wait for morning. They come at the south gate in the dark. Hold the fort until dawn.
+it Le macchine non hanno aspettato il mattino. Attaccano la porta sud al buio. Tieni il forte fino all'alba.
+
+> The swarm did not wait for morning. It comes at the north gate in the dark. Hold the fort until dawn.
+it Lo sciame non ha aspettato il mattino. Attacca la porta nord al buio. Tieni il forte fino all'alba.
+
+> Get the people into the chapel. All of them.
+it Portate la gente nella cappella. Tutti quanti.
+
+> Another wave at the gate.
+it Un'altra ondata alla porta.
+
+> The last of them, and the biggest, before the light.
+it L'ultima, e la più grande, prima della luce.
+
+> Dawn over the São Francisco. The fort stands.
+it L'alba sul São Francisco. Il forte resiste.
+
+> Strike the tents. We march at noon.
+it Smontate le tende. Si marcia a mezzogiorno.
+
+> The magazine goes up. Fort Constantine burns.
+it La polveriera salta. Forte Costantino brucia.
+
+> I am hit. Keep them walking, Sergeant.
+it Sono ferito. Fateli camminare, sergente.
+
+> A scratch. Mind the guns, not me.
+it Un graffio. Badate ai cannoni, non a me.
+
+> You lead the swarm on the north bank: Raptors, Spitters, a Tyrant Challenger and Hatchlings. More come over the north ford as the day goes. Break the fort's magazine before dawn.
+it Guidi lo sciame sulla riva nord: Raptor, Sputatori, uno Sfidante Tiranno e Nidiacei. Col passare del giorno altri arrivano dal guado nord. Distruggi la polveriera del forte prima dell'alba.
+
+> You lead the machines on the south bank: Clock Soldiers, Springers, a Netter and Swifts, wound for the road. More come over the south ford. Break the fort's magazine before dawn.
+it Guidi le macchine sulla riva sud: Soldati a molla, Saltatori, un Lanciareti e Cuculi, carichi per la strada. Altri arrivano dal guado sud. Distruggi la polveriera del forte prima dell'alba.
+
+> More of the swarm comes over the north ford: they are yours.
+it Altro sciame arriva dal guado nord: è tuo.
+
+> More machines come over the south ford: they are yours.
+it Altre macchine arrivano dal guado sud: sono tue.
+
+> The city's machines are on this land too. They go for anything that is not theirs.
+it Anche le macchine della città sono su questa terra. Attaccano tutto ciò che non è loro.
+
+> The swarm is on this land too. It goes for anything that moves.
+it Anche lo sciame è su questa terra. Attacca tutto ciò che si muove.
+
+> The magazine goes up. Nobody counts what is left.
+it La polveriera salta. Nessuno conta ciò che resta.
+
+> Dawn. The fort still stands.
+it L'alba. Il forte è ancora in piedi.
+
+> We left the fort at noon, with the road's people behind its walls.
+it Lasciammo il forte a mezzogiorno, con la gente della strada al riparo delle sue mura.
+
+> Most of them had come in. The fort's cook and I gave out bread at the gate until it was dark.
+it Quasi tutti erano entrati. Il cuoco del forte e io distribuimmo pane alla porta fino al buio.
+
+> Some of them had come in. I said the others' names at Mass.
+it Alcuni erano entrati. Dissi i nomi degli altri alla Messa.
+
+> Few of them had come in. I wrote down the names of their villages in my breviary, to pray for them by name.
+it Pochi erano entrati. Scrissi i nomi dei loro villaggi nel mio breviario, per pregare per loro uno per uno.
+
+> We went north, up the rivers, to the swarm.
+it Andammo a nord, su per i fiumi, verso lo sciame.
+
+> We went south, to the highlands, to the city.
+it Andammo a sud, verso gli altopiani, verso la città.
+
+> You chose, and the army marched.
+it Tu scegliesti, e l'esercito marciò.
+
+> Up the rivers it went. The city waited in the highlands, and grew.
+it Risalì i fiumi. La città aspettò sugli altopiani, e crebbe.
+
+> South it went. The swarm waited on the rivers, and spread.
+it Andò a sud. Lo sciame aspettò sui fiumi, e si diffuse.
+
+> Ruggieri wrote to me after, to ask if he had chosen right. I told him the truth: I did not know either.
+it Ruggieri mi scrisse dopo, per chiedermi se avesse scelto bene. Gli dissi la verità: non lo sapevo nemmeno io.
+
+> That is not how it went. The fort stood. Hear it again from Tomasz.
+it Non andò così. Il forte resistette. Riascoltalo da Tomasz.
+
+> The army of Brazil in the sertão, the dry season 2780.
+it L'esercito del Brasile nel sertão, stagione secca del 2780.
+
+> Two skies over the road.
+it Due cieli sopra la strada.
+
+> The council of war at Fort Constantine.
+it Il consiglio di guerra a Forte Costantino.
+
+> The sertão, the dry season 2780. You are the army of Brazil: General Ruggieri, Father Tomasz, Musketeers and Guardsmen, Dragoons and Cuirassiers, two Field Cannons, a Mortar and two powder wagons.
+it Il sertão, stagione secca del 2780. Sei l'esercito del Brasile: il generale Ruggieri, Padre Tomasz, Moschettieri e Guardie, Dragoni e Corazzieri, due Cannoni da campagna, un Mortaio e due carri della polvere.
+
+> March west to Fort Constantine on the São Francisco, bringing the road's villagers with you. There is no Mill on the road: keep the wagons with the line. At the fort both the swarm and the city's machines are waiting.
+it Marcia verso ovest fino a Forte Costantino sul São Francisco, portando con te gli abitanti dei villaggi della strada. Lungo la strada non c'è nessun Polverificio: tieni i carri con la linea. Al forte ti aspettano sia lo sciame sia le macchine della città.
+
+> Then the council of war: one army, two fires. You choose which the army fights first; the other waits, and grows.
+it Poi il consiglio di guerra: un esercito, due fuochi. Scegli quale combatte per primo l'esercito; l'altro aspetta, e cresce.
+
+> The sertão, the dry season 2780. You are the swarm on the north bank of the São Francisco, far from its rivers.
+it Il sertão, stagione secca del 2780. Sei lo sciame sulla riva nord del São Francisco, lontano dai suoi fiumi.
+
+> Break the fort's magazine before dawn. The Crown's army is on the road; the city's machines come from the south and go for you too.
+it Distruggi la polveriera del forte prima dell'alba. L'esercito della Corona è sulla strada; le macchine della città arrivano da sud e attaccano anche te.
+
+> The sertão, the dry season 2780. You are the city's machines on the south bank of the São Francisco, wound for the road.
+it Il sertão, stagione secca del 2780. Sei le macchine della città sulla riva sud del São Francisco, cariche per la strada.
+
+> Break the fort's magazine before dawn. The Crown's army is on the road; the swarm comes from the north and goes for you too.
+it Distruggi la polveriera del forte prima dell'alba. L'esercito della Corona è sulla strada; lo sciame arriva da nord e attacca anche te.
+
+> {in_fort} of the {people_n} people of the road reached the fort.
+it {in_fort} dei {people_n} abitanti della strada hanno raggiunto il forte.
+
+> The army went north first, up the rivers to the swarm. The city waits, and grows: its siege will be harder.
+it L'esercito andò prima a nord, su per i fiumi verso lo sciame. La città aspetta, e cresce: il suo assedio sarà più duro.
+
+> The army went south first, to the city of gears. The swarm waits, and spreads: the jungle front will be harder.
+it L'esercito andò prima a sud, verso la città degli ingranaggi. Lo sciame aspetta, e si diffonde: il fronte della giungla sarà più duro.
+
+> Fort Constantine's magazine went up before dawn.
+it La polveriera di Forte Costantino è saltata prima dell'alba.
+
+> WHICH FIRE FIRST
+it QUALE FUOCO PRIMA
+
+> THE SWARM FIRST
+it PRIMA LO SCIAME
+
+> The army goes north, up the rivers: the jungle front is fought first, while the swarm is fresh. The city waits and grows: its siege comes second, harder. Tonight the machines strike the fort.
+it L'esercito va a nord, su per i fiumi: il fronte della giungla si combatte per primo, finché lo sciame è giovane. La città aspetta e cresce: il suo assedio viene dopo, più duro. Stanotte le macchine attaccano il forte.
+
+> THE CITY FIRST
+it PRIMA LA CITTÀ
+
+> The army goes south, to the highlands: the siege of Concórdia is fought first, while the city is fresh. The swarm waits and spreads: the jungle front comes second, harder. Tonight the swarm strikes the fort.
+it L'esercito va a sud, verso gli altopiani: l'assedio di Concórdia si combatte per primo, finché la città è giovane. Lo sciame aspetta e si diffonde: il fronte della giungla viene dopo, più duro. Stanotte lo sciame attacca il forte.
+
+> NEW: ARMOUR. The army of Brazil wears it: your Guardsmen are Musketeers in breastplates, your Cuirassiers Horsemen in cuirasses. They take more before they fall and walk a little slower. The fort's Barracks trains them armoured; its Armoury refits a plain man.
+it NUOVO: ARMATURA. L'esercito del Brasile la indossa: le tue Guardie sono Moschettieri con la corazza, i tuoi Corazzieri Cavalieri corazzati. Resistono di più prima di cadere e camminano un po' più lenti. La Caserma del forte li addestra già corazzati; la sua Armeria riequipaggia un uomo semplice.
+
+> NEW: THE POWDER WAGON. There is no Mill on the road: the wagons carry the army's powder. Musketeers and guns within 3 tiles of one refill from it, so keep it just behind the line, and guard it: it blows up when it is destroyed. It fills again at a Barracks; the fort's Foundry builds more.
+it NUOVO: IL CARRO DELLA POLVERE. Lungo la strada non c'è nessun Polverificio: i carri trasportano la polvere dell'esercito. Moschettieri e cannoni entro 3 caselle da uno si riforniscono da esso, quindi tienilo appena dietro la linea e proteggilo: esplode quando viene distrutto. Si riempie di nuovo a una Caserma; la Fonderia del forte ne costruisce altri.
+
+> NEW: THE DRUMMER. At the first village a boy, Tiago, takes up the army's drum: soldiers in his ring (five tiles) march a little faster, and his SOLO quickens them more for a few seconds. Here he does more: the road's people walk slowly alone, but beside the Drummer they keep the army's pace. Keep him with them, away from the fighting: he has no weapon.
+it NUOVO: IL TAMBURINO. Al primo villaggio un ragazzo, Tiago, prende il tamburo dell'esercito: i soldati nel suo cerchio (cinque caselle) marciano un po' più veloci, e il suo ASSOLO li accelera di più per qualche secondo. Qui fa di più: da sola la gente della strada cammina lenta, ma accanto al Tamburino tiene il passo dell'esercito. Tienilo con loro, lontano dai combattimenti: non ha armi.
+
+> Matteo Ruggieri, General of the army of Brazil, the guns' man since Virginia.
+it Matteo Ruggieri, generale dell'esercito del Brasile, uomo dei cannoni fin dalla Virginia.
+
+> Father Tomasz, the frontier's vicar general, with the army of Brazil.
+it Padre Tomasz, vicario generale della frontiera, con l'esercito del Brasile.
+
+> Will Hollins of the Virginia volunteers, a sergeant now.
+it Will Hollins dei volontari della Virginia, ora sergente.
+
+> Major Teixeira, commanding Fort Constantine on the São Francisco.
+it Il maggiore Teixeira, comandante di Forte Costantino sul São Francisco.
+
+> A villager of the sertão, from a village on the road.
+it Un abitante del sertão, da un villaggio sulla strada.
+
+> Tiago, an orphan boy of the sertão: the army of Brazil gave him its drum.
+it Tiago, un ragazzo orfano del sertão: l'esercito del Brasile gli ha dato il suo tamburo.
+
+> You chose the swarm first, as Ruggieri did. Valadares had his guns before the floods.
+it Hai scelto prima lo sciame, come fece Ruggieri. Valadares ebbe i suoi cannoni prima delle piene.
+
+> And the city of gears had a year it should not have had.
+it E la città degli ingranaggi ebbe un anno che non avrebbe dovuto avere.
+
+> You chose the city first, as Ruggieri did. Father Ferrer had his siege lines by the spring.
+it Hai scelto prima la città, come fece Ruggieri. Padre Ferrer ebbe le sue linee d'assedio entro la primavera.
+
+> And the swarm came down the rivers the whole year we were away.
+it E lo sciame scese lungo i fiumi per tutto l'anno in cui fummo lontani.
+
+> At the São Francisco a general asked me what to do, and I told him I did not know. He chose anyway. That is a general.
+it Al São Francisco un generale mi chiese cosa fare, e gli dissi che non lo sapevo. Scelse comunque. Questo è un generale.
+
+> RUGGIERI'S DISPATCH
+it IL DISPACCIO DI RUGGIERI
+
+> Ruggieri's dispatch
+it Il dispaccio di Ruggieri
+
+> Fort Constantine, at the crossroads of the São Francisco. Relieved. Both enemies seen at its gates in the same week.
+it Forte Costantino, all'incrocio del São Francisco. Liberato. Entrambi i nemici visti alle sue porte nella stessa settimana.
+
+> The army marches north at noon, up the rivers. The southern road is watched, not held.
+it L'esercito marcia a nord a mezzogiorno, su per i fiumi. La strada del sud è sorvegliata, non presidiata.
+
+> The army marches south at noon, to the highlands. The rivers are watched, not held.
+it L'esercito marcia a sud a mezzogiorno, verso gli altopiani. I fiumi sono sorvegliati, non presidiati.
+
+> The fort held, Highness. Two sieges in a week and a council in an evening. I chose, and I have not slept well since.
+it Il forte ha resistito, Altezza. Due assedi in una settimana e un consiglio in una sera. Ho scelto, e da allora non dormo bene.
+
+> Varenne went to the São Francisco under a white flag, for the city. He came back and did not speak at the council for a week.
+it Varenne andò al São Francisco sotto bandiera bianca, per la città. Tornò e per una settimana non parlò al consiglio.
+
+> The Crown's army is at the crossroads. The masters say it will come here. I tell them the city has done nothing. They agree, all of them, at once.
+it L'esercito della Corona è all'incrocio. I maestri dicono che verrà qui. Dico loro che la città non ha fatto nulla. Sono d'accordo, tutti, all'istante.
+
+> Ruggieri's rider came up the rivers with the word: the army is coming north. I have kept the Barra for this.
+it Il cavaliere di Ruggieri ha risalito i fiumi con la notizia: l'esercito sta venendo a nord. Ho tenuto la Barra per questo.
+
+> Ruggieri's rider came up the rivers with the word: the army has gone south first. I am to hold the Barra a year more, with what I have.
+it Il cavaliere di Ruggieri ha risalito i fiumi con la notizia: l'esercito è andato prima a sud. Devo tenere la Barra un altro anno, con quello che ho.

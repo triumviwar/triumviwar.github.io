@@ -1,0 +1,556 @@
+# Italian for tools/i18n/01_menus.txt (see docs/more_languages.md)
+
+> Where are you playing?
+it Dove stai giocando?
+
+> COMPUTER
+it COMPUTER
+
+> MOBILE
+it MOBILE
+
+> Mouse and keyboard.\nClick, drag to select, right-click\nto command, letter hotkeys.
+it Mouse e tastiera.\nClic, trascina per selezionare, clic destro\nper dare ordini, tasti rapidi a lettere.
+
+> Touch.\nTap, drag, pinch to zoom.\nPlayed with the phone sideways.
+it Touch.\nTocca, trascina, pizzica per lo zoom.\nSi gioca col telefono in orizzontale.
+
+> You can change this later in Settings.
+it Puoi cambiarlo più tardi nelle Impostazioni.
+
+> THE GAME CLOSED UNEXPECTEDLY
+it IL GIOCO SI È CHIUSO INASPETTATAMENTE
+
+> Last time the game didn't close normally (a crash, or the phone shut it). COPY the report and paste it to the developer.
+it L'ultima volta il gioco non si è chiuso normalmente (un crash, o il telefono l'ha chiuso). COPIA il rapporto e incollalo allo sviluppatore.
+
+> Your match was autosaved: CONTINUE is on the menu.
+it La tua partita è stata salvata in automatico: CONTINUA è nel menu.
+
+> COPY REPORT
+it COPIA RAPPORTO
+
+> COPIED!
+it COPIATO!
+
+> COPY
+it COPIA
+
+> MENU
+it MENU
+
+> CONTINUE  (%s, %d:%02d)
+it CONTINUA  (%s, %d:%02d)
+
+> Crown
+it Corona
+
+> Brood
+it Covata
+
+> Clockwork
+it Meccanismo
+
+> Random
+it Casuale
+
+> Fits map
+it Adatto alla mappa
+
+>  vs 
+it  vs 
+
+> EDITOR
+it EDITOR
+
+> HOW TO PLAY
+it COME SI GIOCA
+
+> SKIRMISH
+it SCHERMAGLIA
+
+> SETTINGS
+it IMPOSTAZIONI
+
+> MATCH LOGS
+it REGISTRI PARTITE
+
+> playing on computer
+it si gioca su computer
+
+> playing on mobile
+it si gioca su mobile
+
+> COPY puts a match's log on the clipboard, ready to paste.
+it COPIA mette il registro di una partita negli appunti, pronto da incollare.
+
+> No logs yet: play a match.
+it Ancora nessun registro: gioca una partita.
+
+> Unfinished or closed match
+it Partita incompiuta o chiusa
+
+> BACK
+it INDIETRO
+
+> SANDBOX
+it SANDBOX
+
+> Set up any match, then spawn any unit or building for any player, hand out resources, lift the fog, take control of any side, switch AIs off and speed up time.
+it Prepara una partita qualsiasi, poi genera qualsiasi unità o edificio per qualsiasi giocatore, distribuisci risorse, togli la nebbia, prendi il controllo di qualsiasi schieramento, spegni il computer e accelera il tempo.
+
+> MAP EDITOR
+it EDITOR DI MAPPE
+
+> Maps of any size, 1v1 to 4v4: paint high ground, ramps, water or lava, fords, trees and rocks in any biome, place decorations and start and hall spots with their teams, mirror it all for fairness, CHECK it, then save and play it in Skirmish.
+it Mappe di ogni dimensione, da 1v1 a 4v4: dipingi terreno alto, rampe, acqua o lava, guadi, alberi e rocce in ogni bioma, piazza decorazioni e punti di partenza e di sede con le loro squadre, rendi tutto speculare per equità, fai il CONTROLLO, poi salva e gioca in Schermaglia.
+
+> LANGUAGE
+it LINGUA
+
+> MUSIC
+it MUSICA
+
+> MUSIC LEVEL
+it VOLUME MUSICA
+
+> SOUND
+it SUONI
+
+> SOUND LEVEL
+it VOLUME SUONI
+
+> AMBIENCE
+it AMBIENTE
+
+> AMBIENCE LEVEL
+it VOLUME AMBIENTE
+
+> MINIMAP SOLIDITY
+it OPACITÀ MINIMAPPA
+
+> MUSIC PLAYER
+it LETTORE MUSICALE
+
+> PATCH NOTES
+it NOTE DI AGGIORNAMENTO
+
+> ANIMATION VIEWER
+it VISORE ANIMAZIONI
+
+> INTERFACE LAYOUT & HOTKEYS
+it INTERFACCIA E TASTI RAPIDI
+
+> PLAYING ON: %s
+it SI GIOCA SU: %s
+
+> IN-GAME INTERFACE SIZE
+it DIMENSIONE INTERFACCIA IN GIOCO
+
+> AUTO (%d%%)
+it AUTO (%d%%)
+
+> FULL SCREEN
+it SCHERMO INTERO
+
+> ON
+it SÌ
+
+> OFF
+it NO
+
+> COMMAND KEYS
+it TASTI DEI COMANDI
+
+> GRID (QWER/ASDF/ZXCV)
+it GRIGLIA (QWER/ASDF/ZXCV)
+
+> BY NAME
+it PER NOME
+
+> TOOLTIPS
+it SUGGERIMENTI
+
+> BUILD GRID
+it GRIGLIA COSTRUZIONI
+
+> ONE-FINGER DRAG
+it TRASCINARE CON UN DITO
+
+> BOX-SELECTS
+it SELEZIONA A RIQUADRO
+
+> MOVES THE VIEW
+it SPOSTA LA VISTA
+
+> VERSION %s%s
+it VERSIONE %s%s
+
+>   (THIS VERSION)
+it   (QUESTA VERSIONE)
+
+> IN A MATCH PLAY
+it IN PARTITA RIPRODUCI
+
+> YOUR FACTION + A LITTLE OF THE ENEMY
+it LA TUA FAZIONE + UN PO' DEL NEMICO
+
+> YOUR FACTION ONLY
+it SOLO LA TUA FAZIONE
+
+> EVERYTHING, SHUFFLED
+it TUTTO, MESCOLATO
+
+> ONLY THE TICKED PIECES
+it SOLO I BRANI SPUNTATI
+
+> Now playing: 
+it In riproduzione: 
+
+> Tap a piece to listen.
+it Tocca un brano per ascoltarlo.
+
+> THE CROWN
+it LA CORONA
+
+> THE BROOD
+it LA COVATA
+
+> THE CLOCKWORK
+it IL MECCANISMO
+
+> OVERTURES
+it OUVERTURE
+
+> PLAY
+it RIPRODUCI
+
+> PAUSE
+it PAUSA
+
+> Battle
+it Battaglia
+
+> Main menu
+it Menu principale
+
+> Calm
+it Quiete
+
+> BASICS
+it BASI
+
+> CROWN
+it CORONA
+
+> BROOD
+it COVATA
+
+> CLOCKWORK
+it MECCANISMO
+
+> CONTROLS
+it COMANDI
+
+> PLAYER
+it GIOCATORE
+
+> FACTION
+it FAZIONE
+
+> COLOUR
+it COLORE
+
+> PLAN
+it PIANO
+
+> TEAM
+it SQUADRA
+
+> TEAM %d
+it SQUADRA %d
+
+> +  ADD PLAYER
+it +  AGGIUNGI GIOCATORE
+
+> Same TEAM number = allies.  BRUTAL AI cheats (+50% income) and never lets up.
+it Stesso numero di SQUADRA = alleati.  Il computer BRUTALE bara (+50% di entrate) e non molla mai.
+
+> No YOU in the match: the computer plays every side and you watch.
+it Nessun TU nella partita: il computer gioca ogni schieramento e tu guardi.
+
+> MAP
+it MAPPA
+
+> - YOUR OWN MAPS -
+it - LE TUE MAPPE -
+
+> START
+it INIZIA
+
+> WATCH
+it GUARDA
+
+> YOU
+it TU
+
+> EASY AI
+it PC FACILE
+
+> NORMAL AI
+it PC NORMALE
+
+> HARD AI
+it PC DIFFICILE
+
+> BRUTAL AI
+it PC BRUTALE
+
+> RANDOM
+it CASUALE
+
+> RANDOM PLAN
+it PIANO CASUALE
+
+> How this computer player plays. Air rush and Extreme rush are Brood only (others play Balanced).
+it Come gioca questo giocatore computer. Rush aereo e Rush estremo sono solo per la Covata (gli altri giocano Equilibrato).
+
+> Balanced
+it Equilibrato
+
+> Rush
+it Rush
+
+> Economy
+it Economia
+
+> Timing attack
+it Attacco a tempo
+
+> Air rush
+it Rush aereo
+
+> Extreme rush
+it Rush estremo
+
+> Blue
+it Blu
+
+> Red
+it Rosso
+
+> Green
+it Verde
+
+> Yellow
+it Giallo
+
+> Purple
+it Viola
+
+> Orange
+it Arancione
+
+> Teal
+it Ottanio
+
+> Pink
+it Rosa
+
+> One of %d maps that hold %d players, picked when the match starts.
+it Una di %d mappe che ospitano %d giocatori, scelta all'inizio della partita.
+
+> The only map that holds %d players: %s.
+it L'unica mappa che ospita %d giocatori: %s.
+
+> Your map: %s, %dx%d, %d start spots.  %s.  %s
+it La tua mappa: %s, %dx%d, %d punti di partenza.  %s.  %s
+
+> Passed the editor's CHECK.
+it Ha superato il CONTROLLO dell'editor.
+
+> Not checked, or CHECK found problems.
+it Non controllata, o il CONTROLLO ha trovato problemi.
+
+> %s, %dx%d, up to %d players. %s  %s.
+it %s, %dx%d, fino a %d giocatori. %s  %s.
+
+> Open ground around a central hill.
+it Terreno aperto attorno a una collina centrale.
+
+> Main bases on high ground, one ramp down.
+it Basi principali su terreno alto, una rampa per scendere.
+
+> Rivers you can only cross at the fords.
+it Fiumi che si attraversano solo ai guadi.
+
+>   84x60, up to 4 players.  
+it   84x60, fino a 4 giocatori.  
+
+> Grass
+it Prateria
+
+> Autumn
+it Autunno
+
+> Desert
+it Deserto
+
+> Snow
+it Neve
+
+> Volcanic
+it Vulcanico
+
+> Marsh
+it Acquitrino
+
+> Heath
+it Brughiera
+
+> Jungle
+it Giungla
+
+> Canyon
+it Canyon
+
+> Tundra
+it Tundra
+
+> Ashland
+it Terre di cenere
+
+> Pinewood
+it Pineta
+
+> Steppe
+it Steppa
+
+> Coast
+it Costa
+
+> Oldkingdom
+it Regno antico
+
+> Bog
+it Torbiera
+
+> Glowwood
+it Bosco luminoso
+
+> Fall
+it Autunnale
+
+> Badlands
+it Calanchi
+
+> Várzea
+it Várzea
+
+> Highlands
+it Altopiani
+
+> Sertão
+it Sertão
+
+> This map has %d start spots.
+it Questa mappa ha %d punti di partenza.
+
+> No map in this pool holds %d players.
+it Nessuna mappa di questo gruppo ospita %d giocatori.
+
+> %s holds %d players.
+it %s ospita %d giocatori.
+
+> Everyone is on one team.
+it Sono tutti nella stessa squadra.
+
+> Random 1v1 maps
+it Mappe 1v1 casuali
+
+> Random 2v2 maps
+it Mappe 2v2 casuali
+
+> Random 1v1+2v2 maps
+it Mappe 1v1+2v2 casuali
+
+> Random 3v3 maps
+it Mappe 3v3 casuali
+
+> Random 1v1+2v2+3v3 maps
+it Mappe 1v1+2v2+3v3 casuali
+
+> Random 4v4 maps
+it Mappe 4v4 casuali
+
+> Random all maps
+it Tutte le mappe, casuale
+
+> %s (your map, %s, %dx%d)
+it %s (tua mappa, %s, %dx%d)
+
+> Turn your phone sideways
+it Gira il telefono in orizzontale
+
+> This game plays in landscape.
+it Questo gioco si gioca in orizzontale.
+
+> Press F11 to go full screen, and F11 again to leave it
+it Premi F11 per lo schermo intero, e di nuovo F11 per uscirne
+
+> BATTLE REPORT
+it RAPPORTO DI BATTAGLIA
+
+> SAME DELAY FOR BOTH PLAYERS: ON
+it STESSO RITARDO PER ENTRAMBI: SÌ
+
+> SAME DELAY FOR BOTH PLAYERS: OFF
+it STESSO RITARDO PER ENTRAMBI: NO
+
+> On: the host's own orders wait as long as the friend's take to arrive over the internet, so neither side reacts faster.
+it Sì: gli ordini dell'host attendono quanto quelli dell'amico impiegano ad arrivare via internet, così nessuno reagisce più in fretta.
+
+> Ping to your friend: %d ms
+it Ping verso il tuo amico: %d ms
+
+> Ping to the host: %d ms
+it Ping verso l'host: %d ms
+
+> No answer from the host yet. Check the room code, and that the host's room is still open. Still trying...
+it Ancora nessuna risposta dall'host. Controlla il codice della stanza e che la stanza dell'host sia ancora aperta. Riprovo...
+
+> PLAY ONLY THE TICKED PIECES:
+it RIPRODUCI SOLO I BRANI SPUNTATI:
+
+> Every ElevenLabs piece and the best of the rest
+it Ogni brano ElevenLabs e il meglio del resto
+
+> Every piece
+it Ogni brano
+
+> Untick everything, then tick the pieces you want
+it Togli tutte le spunte, poi spunta i brani che vuoi
+
+> RECOMMENDED
+it CONSIGLIATI
+
+> MAIN MENU PICTURE
+it IMMAGINE DEL MENU PRINCIPALE
+
+> %d of %d campaign pictures seen
+it %d di %d immagini della campagna viste
+
+> Pick the picture behind the main menu. Pictures from the campaign open as you see them in its missions.
+it Scegli l'immagine dietro il menu principale. Le immagini della campagna si sbloccano man mano che le vedi nelle sue missioni.
+
+> PLAY THE CAMPAIGN
+it GIOCA LA CAMPAGNA
+
+> A NEW ONE EACH TIME THE GAME STARTS
+it UNA NUOVA A OGNI AVVIO DEL GIOCO
+
+> Play the campaign to see this picture.
+it Gioca la campagna per vedere questa immagine.
+
+> DEFAULT
+it PREDEFINITA

@@ -1,0 +1,43 @@
+# Italian for tools/i18n/73_econ_limit_local.txt (see docs/more_languages.md)
+
+> This Town Hall already has its Farms (%d/%d). Build near another Town Hall.
+it Questo Municipio ha già le sue Fattorie (%d/%d). Costruisci vicino a un altro Municipio.
+
+> This Town Hall already has its Powder Mill (%d/%d). Build near another Town Hall.
+it Questo Municipio ha già il suo Polverificio (%d/%d). Costruisci vicino a un altro Municipio.
+
+> This Clocktower already has its Cog Presses (%d/%d). Build near another Clocktower.
+it Questa Torre dell'Orologio ha già le sue Presse (%d/%d). Costruisci vicino a un'altra Torre dell'Orologio.
+
+> This Clocktower already has its Mainspring (%d/%d). Build near another Clocktower.
+it Questa Torre dell'Orologio ha già la sua Molla Motrice (%d/%d). Costruisci vicino a un'altra Torre dell'Orologio.
+
+> This %s already has its %s (%d/%d). Build near another %s.
+it Qui %s ha già il suo limite di %s (%d/%d). Costruisci vicino a un'altra sede: %s.
+
+> %d per %s (each counts the ones nearest it)
+it %d per %s (ciascuno conta quelli più vicini)
+
+> FARMS %d/%d
+it FATTORIE %d/%d
+
+> POWDER MILL %d/%d
+it POLVERIFICIO %d/%d
+
+> COG PRESSES %d/%d
+it PRESSE %d/%d
+
+> MAINSPRING %d/%d
+it MOLLA MOTRICE %d/%d
+
+> Trains labourers. Right-click Labourers onto it to make them haulers: they lead horses to the Barracks and Foundry (with none free, a Foundry sends a gun crewman for its gun's horse) and carry powder kegs to the Wagons. Each Town Hall allows 2 Farms and 1 Powder Mill round it: each counts for its nearest Town Hall. Its farmland holds a reserve of gold (once the farms have drawn it out they pay nothing) and its ground a reserve of saltpetre for the Mill (spent, the Mill grinds at 15%). Expand to fresh land.
+it Addestra manovali. Fai clic destro con dei Manovali su di esso per farne conducenti: portano i cavalli alla Caserma e alla Fonderia (se non ce n'è uno libero, una Fonderia manda un artigliere a prendere il cavallo del suo cannone) e portano barili di polvere ai Carri. Ogni Municipio consente 2 Fattorie e 1 Polverificio intorno a sé: ognuno conta per il Municipio più vicino. Le sue terre coltivate hanno una riserva d'oro (quando le fattorie l'hanno esaurita non rendono più nulla) e il suo terreno una riserva di salnitro per il Polverificio (esaurito, il Polverificio macina al 15%). Espanditi su terre nuove.
+
+> Trains Labourers. Allows 2 Farms and 1 Powder Mill round it; its soil and saltpetre run out in time.
+it Addestra Manovali. Consente 2 Fattorie e 1 Polverificio intorno a sé; il suo suolo e il suo salnitro col tempo si esauriscono.
+
+> Trains Labourers and haulers. Allows 2 Farms and 1 Powder Mill round it.
+it Addestra Manovali e conducenti. Consente 2 Fattorie e 1 Polverificio intorno a sé.
+
+> The blueprint of the machine: builds Winders, takes in the cogs and unlocks the other buildings. Its gear ring is the biggest: every building must mesh with it, directly or through others, or it stops. Allows 2 Cog Presses and 1 Mainspring round it: each counts for its nearest Clocktower. Its ground holds 9,000 raw brass for its presses (spent, they yield nothing) and 1,320 SPRING LIFE for its Mainspring (it winds less as that runs down, 5% once spent). A new Clocktower brings fresh brass and spring life and starts its own gear field.
+it Il progetto della macchina: costruisce Caricatori, raccoglie gli ingranaggi e sblocca gli altri edifici. Il suo anello dentato è il più grande: ogni edificio deve ingranarsi con esso, direttamente o tramite altri, altrimenti si ferma. Consente 2 Presse e 1 Molla Motrice intorno a sé: ognuna conta per la Torre dell'Orologio più vicina. Il suo terreno contiene 9.000 di ottone grezzo per le presse (esaurito, non rendono nulla) e 1.320 di VITA DELLA MOLLA per la Molla Motrice (carica di meno man mano che si esaurisce, al 5% una volta esaurita). Una nuova Torre dell'Orologio porta ottone e vita della molla freschi e avvia un proprio campo di ingranaggi.

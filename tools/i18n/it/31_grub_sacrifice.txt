@@ -1,0 +1,22 @@
+# Italian for tools/i18n/31_grub_sacrifice.txt (see docs/more_languages.md)
+
+> %s. Four things make the Brood Mother lay faster, and they add up: her growth STAGE; every FATHER near her (as in some real lizards, the males' presence speeds the female's eggs: +%d%% each); every Mound Turtle rooted on NEW GROUND, %d tiles or more from her and from the other counted ones (their chimneys pump scent into the swamp water: she tastes new territory and lays more: +%d%% each, up to %d); and her VETERANCY: every harvest a grub brings her is 1 veterancy, +%d%% each, up to %d. Turtles at home give supply and swamp only.
+it %s. Quattro fattori fanno deporre più in fretta la Madre della Covata, e si sommano: il suo STADIO di crescita; ogni PADRE vicino a lei (come in certe vere lucertole, la presenza dei maschi accelera le uova della femmina: +%d%% ciascuno); ogni Tartaruga Tumulo radicata su TERRENO NUOVO, a %d caselle o più da lei e dalle altre contate (i loro camini pompano odore nell'acqua della palude: lei sente il sapore di un nuovo territorio e depone di più: +%d%% ciascuna, fino a %d); e la sua ESPERIENZA: ogni raccolta che una larva le porta vale 1 di esperienza, +%d%% ciascuna, fino a %d. Le Tartarughe a casa danno solo rifornimenti e palude.
+
+> veterancy %d
+it esperienza %d
+
+> VETERANCY %d · EGGS +%d%%
+it ESPERIENZA %d · UOVA +%d%%
+
+> Her veterancy
+it La sua esperienza
+
+> Every harvest a grub delivers to the Brood Mother (a body of either side, wrapped on the field) gives her 1 veterancy: she lays %d%% faster for each, up to %d (+%d%%). She has %d. It adds to her other levers.
+it Ogni raccolta che una larva consegna alla Madre della Covata (un corpo di una delle due parti, avvolto sul campo) le dà 1 di esperienza: depone il %d%% più in fretta per ciascuna, fino a %d (+%d%%). Ne ha %d. Si somma alle sue altre leve.
+
+> Her laying is +%d%% from harvests.
+it La sua deposizione è +%d%% grazie alle raccolte.
+
+> The grubs wrap every body nearby (friend or foe) in a cocoon and carry it to the Brood Mother as spoils (4 for each point of its supply, 2 for each kill it made); each harvest makes her lay 1% faster (up to 50%). Bodies rot after 2 minutes.
+it Le larve avvolgono in un bozzolo ogni corpo vicino (amico o nemico) e lo portano alla Madre della Covata come spoglie (4 per ogni punto dei suoi rifornimenti, 2 per ogni uccisione che ha fatto); ogni raccolta la fa deporre l'1% più in fretta (fino al 50%). I corpi marciscono dopo 2 minuti.

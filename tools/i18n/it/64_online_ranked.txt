@@ -1,0 +1,112 @@
+# Italian for tools/i18n/64_online_ranked.txt (see docs/more_languages.md)
+
+> RANKED
+it CLASSIFICATA
+
+> LEADERBOARD
+it CLASSIFICA
+
+> Signing in...
+it Accesso in corso...
+
+> SEARCHING FOR AN OPPONENT
+it RICERCA AVVERSARIO
+
+> MATCH FOUND
+it PARTITA TROVATA
+
+> MATCH FOUND: starting the match server...
+it PARTITA TROVATA: avvio del server della partita...
+
+> Connecting to the match server...
+it Connessione al server della partita...
+
+> FIND A MATCH
+it TROVA PARTITA
+
+> LADDER ADDRESS
+it INDIRIZZO DELLA SCALA
+
+> SIGN IN AGAIN
+it ACCEDI DI NUOVO
+
+> EUROPE
+it EUROPA
+
+> N. AMERICA
+it N. AMERICA
+
+> S. AMERICA
+it S. AMERICA
+
+> ASIA
+it ASIA
+
+> ALL
+it TUTTE
+
+> Ranked 1v1 on our servers: the match runs on a server, not on either player's device, so neither side can see through the fog or fake a result. Your rating moves with every match (the first 5 are placement matches).
+it Classificate 1v1 sui nostri server: la partita gira su un server, non sul dispositivo di uno dei giocatori, quindi nessuno dei due può vedere attraverso la nebbia o falsificare un risultato. Il tuo punteggio cambia a ogni partita (le prime 5 sono partite di piazzamento).
+
+> You play %s. A match is found for a rating close to yours; the wider the wait, the wider the search.
+it Giochi con %s. Si cerca una partita con un punteggio vicino al tuo; più a lungo aspetti, più si allarga la ricerca.
+
+> PLACEMENT: %d matches left
+it PIAZZAMENTO: %d partite rimaste
+
+> RATING %d
+it PUNTEGGIO %d
+
+> %d won, %d lost
+it %d vinte, %d perse
+
+> Against %s (%s, rating %d)
+it Contro %s (%s, punteggio %d)
+
+> You: placement, %d matches left
+it Tu: piazzamento, %d partite rimaste
+
+> You: #%s, rating %d
+it Tu: #%s, punteggio %d
+
+> Nobody has finished their placement matches yet.
+it Nessuno ha ancora finito le partite di piazzamento.
+
+> RANKED: waiting for the server's result...
+it CLASSIFICATA: in attesa del risultato del server...
+
+> RANKED: %s
+it CLASSIFICATA: %s
+
+> NO RESULT
+it NESSUN RISULTATO
+
+> You are banned from ranked play %s: %s. To appeal: %s
+it Sei escluso dalle partite classificate %s: %s. Per fare ricorso: %s
+
+> for good
+it per sempre
+
+> until %s
+it fino al %s
+
+> The match could not start: %s
+it La partita non è potuta iniziare: %s
+
+> Can't reach the ranked server.
+it Impossibile raggiungere il server classificato.
+
+> The ranked server said no (%d).
+it Il server classificato ha rifiutato (%d).
+
+> Something went wrong.
+it Qualcosa è andato storto.
+
+> Too many orders at once: some were dropped.
+it Troppi ordini insieme: alcuni sono stati scartati.
+
+> This ranked match refused you: %s.
+it Questa partita classificata ti ha rifiutato: %s.
+
+> Player %d is in.
+it Il giocatore %d è entrato.

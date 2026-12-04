@@ -1,0 +1,37 @@
+# Italian for tools/i18n/48_crew_breeders.txt (see docs/more_languages.md)
+
+> + WORKER
+it + LAVORATORE
+
+> - WORKER
+it - LAVORATORE
+
+> + Worker
+it + Lavoratore
+
+> - Worker
+it - Lavoratore
+
+> One more worker comes to work here: an idle one first, else the nearest one taken from the least important job (a Farm before a Powder Mill, haulers last).
+it Un lavoratore in più viene a lavorare qui: prima uno inattivo, altrimenti il più vicino tolto dal lavoro meno importante (una Fattoria prima di un Polverificio, i conducenti per ultimi).
+
+> One of its workers leaves for another job with room (a different kind of post first).
+it Uno dei suoi lavoratori va a un altro lavoro con posti liberi (prima un tipo di posto diverso).
+
+> It takes no workers.
+it Non accoglie lavoratori.
+
+> It has all its workers.
+it Ha tutti i suoi lavoratori.
+
+> Its ground is spent: work fresh land.
+it Il suo terreno è esaurito: lavora una terra nuova.
+
+> No worker to spare: train more.
+it Nessun lavoratore disponibile: addestrane altri.
+
+> Nobody works here.
+it Nessuno lavora qui.
+
+> No other work with room for him.
+it Nessun altro lavoro con posti liberi per lui.

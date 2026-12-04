@@ -1,0 +1,34 @@
+# Italian for tools/i18n/90_gear_links.txt (see docs/more_languages.md)
+
+> LINKS BY SHAFT
+it COLLEGAMENTI CON ALBERO
+
+> SHAFT LINKS
+it ALBERO COLLEGA
+
+> SHAFT WAITS
+it ALBERO IN ATTESA
+
+> LINK BROKEN
+it COLLEGAMENTO ROTTO
+
+> LINKED +%d%%
+it COLLEGATO +%d%%
+
+> JOINS %d TOWERS +%d%%
+it UNISCE %d TORRI +%d%%
+
+> +%d%% · %d TOWERS LINKED
+it +%d%% · %d TORRI COLLEGATE
+
+> 1 TOWER: LINK ANOTHER FOR +%d%%
+it 1 TORRE: COLLEGANE UN'ALTRA PER +%d%%
+
+> LINKED +%d%%: %d Clocktowers in its gear network
+it COLLEGATO +%d%%: %d Torri dell'Orologio nella sua rete di ingranaggi
+
+> LINKED CLOCKTOWERS: %d Clocktowers in one gear network: everything in it works %d%% faster (at most %d%%).
+it TORRI DELL'OROLOGIO COLLEGATE: %d Torri dell'Orologio in una sola rete di ingranaggi: tutto ciò che vi si trova lavora il %d%% più veloce (al massimo %d%%).
+
+> LINKED CLOCKTOWERS: link this gear network to another Clocktower's (a chain of rings, or a shaft down a cliff) and everything in it works %d%% faster.
+it TORRI DELL'OROLOGIO COLLEGATE: collega questa rete di ingranaggi a quella di un'altra Torre dell'Orologio (una catena di anelli, o un albero giù da un dirupo) e tutto ciò che vi si trova lavora il %d%% più veloce.

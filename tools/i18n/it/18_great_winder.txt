@@ -1,0 +1,52 @@
+# Italian for tools/i18n/18_great_winder.txt (see docs/more_languages.md)
+
+> Great Winder
+it Grande Caricatore
+
+> The Clockwork's winding machine on cog wheels, big and slow, with no weapon. It keeps the army around it WOUND: every construct near it (the ring on the ground) slowly winds up, so they do not run down off the gear ground, and run-down ones wake again. MEND: with its key arm it mends hurt Clockwork units one at a time, faster than a Winder (it costs cogs, like a repair). SWEEP: standing idle, it rolls to the Clockwork WRECKS near it (yours, and the enemy's against the Clockwork), sweeps them up with its rollers and turns them into COGS for you (30% of the unit's cog price), then rolls back; it keeps away from wrecks with enemies near them. Both are automatic; press them to switch them off. Made at the Light Works once an Escapement works. Costs Tension.
+it La macchina caricatrice del Meccanismo su ruote dentate, grande e lenta, senza armi. Tiene CARICO l'esercito attorno a sé: ogni costrutto vicino (l'anello a terra) si carica piano, così non si scarica lontano dal terreno degli ingranaggi, e quelli scarichi si risvegliano. RIPARA: con il braccio a chiave ripara le unità del Meccanismo ferite una alla volta, più in fretta di un Caricatore (costa ingranaggi, come una riparazione). RACCOGLI: quando è inattiva, rotola verso i RELITTI del Meccanismo vicini (i tuoi, e quelli nemici contro il Meccanismo), li raccoglie con i rulli e li trasforma in INGRANAGGI per te (il 30% del costo in ingranaggi dell'unità), poi torna indietro; si tiene lontana dai relitti con nemici vicino. Entrambe sono automatiche; premile per disattivarle. Prodotta nell'Officina Leggera quando uno Scappamento funziona. Costa Tensione.
+
+> MEND
+it RIPARA
+
+> SWEEP
+it RACCOGLI
+
+> Mend (automatic)
+it Ripara (automatico)
+
+> Sweep (automatic)
+it Raccogli (automatico)
+
+> On: standing about, the Great Winder mends the most hurt Clockwork unit near it with its key arm, one at a time, %d%% faster than a Winder (it costs cogs, like a repair), and winds it up. Right-click a hurt unit to send it there. Press to switch it off or on.
+it Attivo: quando è ferma, il Grande Caricatore ripara con il braccio a chiave l'unità del Meccanismo più ferita vicina, una alla volta, il %d%% più in fretta di un Caricatore (costa ingranaggi, come una riparazione), e la carica. Clic destro su un'unità ferita per mandarlo lì. Premi per disattivarlo o attivarlo.
+
+> On: standing idle, the Great Winder rolls to the Clockwork wrecks near it (yours, and the enemy's against the Clockwork), sweeps them up and turns them into cogs for you (%d%% of the unit's cog price), then rolls back. It skips a wreck with enemies near it, and never sweeps Crown or Brood bodies. Press to switch it off or on.
+it Attivo: quando è inattivo, il Grande Caricatore rotola verso i relitti del Meccanismo vicini (i tuoi, e quelli nemici contro il Meccanismo), li raccoglie e li trasforma in ingranaggi per te (il %d%% del costo in ingranaggi dell'unità), poi torna indietro. Salta i relitti con nemici vicino e non raccoglie mai i corpi della Corona o della Covata. Premi per disattivarlo o attivarlo.
+
+> Mending off.
+it Riparazione disattivata.
+
+> Mending on: it mends the hurt Clockwork units near it.
+it Riparazione attiva: ripara le unità del Meccanismo ferite vicine.
+
+> Sweeping off.
+it Raccolta disattivata.
+
+> Sweeping on: it turns the Clockwork wrecks near it into cogs.
+it Raccolta attiva: trasforma in ingranaggi i relitti del Meccanismo vicini.
+
+> Winds everything within %d tiles · mending.
+it Carica tutto entro %d caselle · in riparazione.
+
+> Winds everything within %d tiles · sweeping a wreck into cogs.
+it Carica tutto entro %d caselle · trasforma un relitto in ingranaggi.
+
+> Winds everything within %d tiles.
+it Carica tutto entro %d caselle.
+
+> Not enough cogs to mend.
+it Non hai abbastanza ingranaggi per riparare.
+
+> +%d cogs
+it +%d ingranaggi

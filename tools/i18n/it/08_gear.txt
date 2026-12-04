@@ -1,0 +1,178 @@
+# Italian for tools/i18n/08_gear.txt (see docs/more_languages.md)
+
+> Cog Press
+it Pressa
+
+> Presses COGS from its Clocktower's brass: a trickle by itself, and every Winder winding it adds the same share (SMALL gear: faster, up to 3 Winders; BIG gear: slower per Winder but up to 6, and more in all at 5 or 6). Spent brass: a quarter. Must stay linked to the gear field.
+it Conia INGRANAGGI dall'ottone della sua Torre dell'Orologio: un filo da sola, e ogni Caricatore che la carica aggiunge la stessa quota (ingranaggio PICCOLO: più veloce, fino a 3 Caricatori; ingranaggio GRANDE: più lento per Caricatore ma fino a 6, e di più in totale con 5 o 6). Ottone esaurito: un quarto. Deve restare collegata al campo di ingranaggi.
+
+> The blueprint of the machine: builds Winders, takes in the cogs, unlocks the other buildings and fills a battery every 2 s. Its gear ring is the biggest: every building must mesh with it, directly or through others, or it stops. Allows 2 Boilers and 2 Cog Presses nearby. Its ground holds a reserve of raw brass for its presses (spent, they yield a quarter), and its Boilers share its coal. A new Clocktower starts its own gear field.
+it Il progetto della macchina: costruisce Caricatori, riceve gli ingranaggi, sblocca gli altri edifici e riempie una batteria ogni 2 s. Il suo anello di ingranaggi è il più grande: ogni edificio deve ingranarsi con esso, direttamente o tramite altri, altrimenti si ferma. Permette 2 Caldaie e 2 Presse nei dintorni. Il suo terreno contiene una riserva di ottone grezzo per le sue presse (esaurita, rendono un quarto) e le sue Caldaie ne condividono il carbone. Una nuova Torre dell'Orologio avvia un proprio campo di ingranaggi.
+
+> Fills a battery every second by itself, burning its Clocktower's coal (spent coal: it stops); the batteries waiting are your Energy. Constructs that stand by it a while get overcharged. Unlocks Bulwarks, Arc Throwers and the Engine Hall.
+it Riempie una batteria ogni secondo da sola, bruciando il carbone della sua Torre dell'Orologio (carbone esaurito: si ferma); le batterie in attesa sono la tua Energia. I costrutti che le restano accanto per un po' vengono sovraccaricati. Sblocca Baluardi, Lanciarchi e la Sala Macchine.
+
+> The one worker: his job is WINDING. He winds a Cog Press for cogs (send him onto it: up to its crew), builds (he fetches a crate from the nearest Clocktower and carries it to the site, where it unfolds and builds itself; killed or sent elsewhere on the way, he drops it for another Winder to carry on) and repairs. He can fight a little. On the march he winds the walking soldiers too: he walks just behind one, cranking, till it is full, then on to the next (REPAIR on a walking soldier, or by himself while he moves with the army).
+it L'unico lavoratore: il suo mestiere è CARICARE. Carica una Pressa per avere ingranaggi (mandalo su di essa: fino al suo equipaggio), costruisce (va a prendere una cassa alla Torre dell'Orologio più vicina e la porta sul cantiere, dove si apre e si costruisce da sola; se viene ucciso o mandato altrove per strada, la lascia cadere perché un altro Caricatore la porti avanti) e ripara. Sa combattere un po'. In marcia carica anche i soldati che camminano: cammina proprio dietro uno, girando la manovella, finché è pieno, poi passa al successivo (RIPARA su un soldato in marcia, oppure da solo mentre si muove con l'esercito).
+
+> A spreading machine of gears. Every building sits in a ring of ground gears that must mesh with the Clocktower's: unlinked buildings stop. Winders wind the Cog Presses for COGS, the money. Each Clocktower's brass and coal run out in time. Supply cap 200.
+it Una macchina di ingranaggi che si espande. Ogni edificio sta in un anello di ingranaggi a terra che deve ingranarsi con quello della Torre dell'Orologio: gli edifici scollegati si fermano. I Caricatori caricano le Presse per gli INGRANAGGI, la moneta. L'ottone e il carbone di ogni Torre dell'Orologio col tempo si esauriscono. Limite di rifornimenti 200.
+
+> Cogs
+it Ingranaggi
+
+> cogs
+it ingranaggi
+
+> brass
+it ottone
+
+> Its gear ring would clash with the %s's ring: leave room for the gears to mesh.
+it Il suo anello di ingranaggi cozzerebbe con quello di %s: lascia spazio perché gli ingranaggi si ingranino.
+
+> Its gear ring must touch your gear field: mesh it with a linked building's ring.
+it Il suo anello di ingranaggi deve toccare il tuo campo di ingranaggi: ingranalo con l'anello di un edificio collegato.
+
+> Only a Clockwork building's connecting gear can be swapped (not the Clocktower's).
+it Si può cambiare solo l'ingranaggio di collegamento di un edificio del Meccanismo (non quello della Torre dell'Orologio).
+
+> Wait until it is built.
+it Aspetta che sia costruito.
+
+> Its gear is already being swapped.
+it Il suo ingranaggio è già in fase di cambio.
+
+> UNLINKED
+it SCOLLEGATO
+
+> SWAPPING
+it CAMBIO
+
+> LINKS
+it COLLEGA
+
+> NO LINK
+it NESSUN LINK
+
+> CLASH
+it COZZA
+
+> NEW FIELD
+it NUOVO CAMPO
+
+> BIG GEAR
+it GRANDE
+
+> SMALL GEAR
+it PICCOLO
+
+> Swap to the BIG gear
+it Passa all'ingranaggio GRANDE
+
+> Swap to the SMALL gear
+it Passa all'ingranaggio PICCOLO
+
+> Big gear: turns slow, more torque: a bigger ring and a bigger crew (a Cog Press takes 6 Winders), more cogs at full crew.
+it Ingranaggio grande: gira lento, più coppia: un anello più grande e una squadra più grande (una Pressa prende 6 Caricatori), più ingranaggi a squadra piena.
+
+> Small gear: turns fast, works faster per Winder, a smaller ring and a smaller crew (a Cog Press takes 3 Winders).
+it Ingranaggio piccolo: gira veloce, lavora più in fretta per Caricatore, un anello più piccolo e una squadra più piccola (una Pressa prende 3 Caricatori).
+
+> %d cogs
+it %d ingranaggi
+
+> Swapping the gear: the building idles for a few seconds.
+it Cambio dell'ingranaggio: l'edificio resta fermo per qualche secondo.
+
+> big gear
+it ingranaggio grande
+
+> small gear
+it ingranaggio piccolo
+
+> Cogs: %d
+it Ingranaggi: %d
+
+> The Clockwork's money. Winders winding a Cog Press press them out of the Clocktower's brass; the Clocktower takes them in at once. Everything is bought with cogs.
+it La moneta del Meccanismo. I Caricatori che caricano una Pressa li stampano dall'ottone della Torre dell'Orologio; la Torre li incassa subito. Tutto si compra con gli ingranaggi.
+
+> UNLINKED: its gear ring does not mesh with the field, so it does nothing. Build a linked building beside it, or put it back in reach.
+it SCOLLEGATO: il suo anello di ingranaggi non si ingrana con il campo, quindi non fa nulla. Costruisci un edificio collegato accanto, o riportalo a portata.
+
+> Swapping its gear (%d s)
+it Cambio dell'ingranaggio (%d s)
+
+> +%.1f cogs/s
+it +%.1f ingranaggi/s
+
+> %d/%d Winders winding
+it %d/%d Caricatori al lavoro
+
+> BIG gear
+it Ingranaggio GRANDE
+
+> SMALL gear
+it Ingranaggio PICCOLO
+
+> brass spent: a quarter; expand to a new Clocktower
+it ottone esaurito: un quarto; espanditi con una nuova Torre dell'Orologio
+
+> brass running low
+it ottone in esaurimento
+
+> %d/%d batteries ready
+it %d/%d batterie pronte
+
+> Brass: %d left%s
+it Ottone: ne restano %d%s
+
+> allows 2 Boilers and 2 Cog Presses nearby
+it consente 2 Caldaie e 2 Presse vicine
+
+> (spent: its presses yield a quarter; expand)
+it (esaurito: le sue Presse rendono un quarto; espanditi)
+
+> (spent: its Boilers fill no more)
+it (esaurito: le sue Caldaie non si riempiono più)
+
+> its presses yield
+it le sue Presse rendono
+
+> Mainspring
+it Molla Motrice
+
+> %d tension
+it %d tensione
+
+> Tension: %d
+it Tensione: %d
+
+> Light Works
+it Officina Leggera
+
+> Regulator
+it Regolatore
+
+> 10 more supply. Its pendulum keeps the machine's units in time: each Regulator keeps only so many in step.
+it 10 rifornimenti in più. Il suo pendolo tiene a tempo le unità della macchina: ogni Regolatore ne tiene al passo solo un certo numero.
+
+> Clock Soldier
+it Soldato a molla
+
+> The machine's plain front-line soldier: a clock-hand sword and a pocket-watch-cover shield. Made at the Light Works.
+it Il semplice soldato di prima linea della macchina: una spada a lancetta d'orologio e uno scudo a coperchio di orologio da tasca. Prodotto all'Officina Leggera.
+
+> Ratchet Turret
+it Torretta a Cricchetto
+
+> Static defence: its head turns to the nearest enemy and fires big screws at ground and air alike. Must stay linked to the gear field or it does not fire. Needs a Light Works.
+it Difesa fissa: la sua testa si gira verso il nemico più vicino e spara grosse viti contro terra e aria. Deve restare collegata al campo di ingranaggi, o non spara. Richiede un'Officina Leggera.
+
+> No power on the gear field.
+it Nessuna forza sul campo di ingranaggi.
+
+> allows 2 Cog Presses nearby
+it consente 2 Presse vicine
+
+> The blueprint of the machine: builds Winders, takes in the cogs and unlocks the other buildings. Its gear ring is the biggest: every building must mesh with it, directly or through others, or it stops. Allows 2 Cog Presses nearby. Its ground holds a reserve of raw brass for its presses (spent, they yield a quarter). A new Clocktower starts its own gear field.
+it Il progetto della macchina: costruisce i Caricatori, incassa gli ingranaggi e sblocca gli altri edifici. Il suo anello di ingranaggi è il più grande: ogni edificio deve ingranarsi con esso, direttamente o tramite altri, o si ferma. Consente 2 Presse vicine. Il suo terreno contiene una riserva di ottone grezzo per le sue Presse (esaurita, rendono un quarto). Una nuova Torre dell'Orologio avvia un proprio campo di ingranaggi.

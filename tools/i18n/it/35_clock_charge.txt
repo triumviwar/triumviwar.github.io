@@ -1,0 +1,22 @@
+# Italian for tools/i18n/35_clock_charge.txt (see docs/more_languages.md)
+
+> SHOW CHARGE BARS
+it MOSTRA BARRE DI CARICA
+
+> Fully wound
+it Carico al massimo
+
+> Winding up: %d%%
+it In carica: %d%%
+
+> RUN DOWN
+it SCARICO
+
+> Charge %d%%
+it Carica %d%%
+
+> It runs down away from the gear field and shuts down when empty.
+it Si scarica lontano dal campo di ingranaggi e si spegne quando è vuoto.
+
+> It is caught in a net: no spells until it is free.
+it È preso in una rete: niente incantesimi finché non è libero.

@@ -1,0 +1,25 @@
+# Italian for tools/i18n/72_rootmaw_spots.txt (see docs/more_languages.md)
+
+> ROOTMAWS %d/%d
+it FAUCERADICI %d/%d
+
+> Full: the Brood Mother's swamp holds %d Rootmaws (%d/%d). Root a Mound Turtle for more.
+it Completo: la palude della Madre della Covata regge %d Fauceradici (%d/%d). Radica una Tartaruga Tumulo per averne altri.
+
+> Full: a Mound Turtle's swamp holds %d Rootmaws (%d/%d). Root another turtle for more.
+it Completo: la palude di una Tartaruga Tumulo regge %d Fauceradici (%d/%d). Radica un'altra tartaruga per averne altri.
+
+> ROOTMAW SPOT
+it POSTO FAUCERADICE
+
+> SHOW ROOTMAW SPOTS
+it MOSTRA POSTI FAUCERADICE
+
+> Rootmaws on this swamp
+it Fauceradici su questa palude
+
+> The Brood Mother's swamp holds %d Rootmaws, each rooted Mound Turtle's %d (their circles may not overlap). Gold marks on your swamp show where the missing ones fit best (Settings: SHOW ROOTMAW SPOTS).
+it La palude della Madre della Covata ospita %d Fauceradici, quella di ogni Tartaruga Tumulo radicata %d (i loro cerchi non possono sovrapporsi). I segni d'oro sulla tua palude mostrano dove stanno meglio quelli che mancano (Impostazioni: MOSTRA POSTI FAUCERADICE).
+
+> Rootmaws rooted on this swamp, of the most it holds.
+it Fauceradici radicate su questa palude, sul massimo che può ospitare.

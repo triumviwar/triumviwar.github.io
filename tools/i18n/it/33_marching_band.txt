@@ -1,0 +1,136 @@
+# Italian for tools/i18n/33_marching_band.txt (see docs/more_languages.md)
+
+> MARCHING BAND (experiment)
+it BANDA MILITARE (esperimento)
+
+> Marching Band
+it Banda militare
+
+> The bandmaster, unarmed, and the musicians you add to him (a drummer, a piper, a fifer). Every instrument plays a small buff to your soldiers within 5 tiles; its SOLO gives the full buff for a few seconds. One band per player. Fragile: kill it and the music stops.
+it Il capobanda, disarmato, e i musicisti che gli aggiungi (un tamburino, un cornamusiere, un pifferaio). Ogni strumento dà un piccolo bonus ai tuoi soldati entro 5 caselle; il suo ASSOLO dà il bonus pieno per qualche secondo. Una banda per giocatore. Fragile: uccidila e la musica si ferma.
+
+> Marching Band (experiment): drums (speed), pipes (melee damage) and fife (reload). Each instrument plays a small buff within 5 tiles; its SOLO a big one for 8 s. One per player; unarmed and fragile.
+it Banda militare (esperimento): tamburi (velocità), cornamuse (danno in mischia) e piffero (ricarica). Ogni strumento dà un piccolo bonus entro 5 caselle; il suo ASSOLO uno grande per 8 s. Una per giocatore; disarmata e fragile.
+
+> Drummer
+it Tamburino
+
+> Piper
+it Cornamusiere
+
+> Fifer
+it Pifferaio
+
+> drummer
+it tamburino
+
+> piper
+it cornamusiere
+
+> fifer
+it pifferaio
+
+> Drums
+it Tamburi
+
+> Pipes
+it Cornamuse
+
+> Fife
+it Piffero
+
+> drums
+it tamburi
+
+> pipes
+it cornamuse
+
+> fife
+it piffero
+
+> movement speed
+it velocità di movimento
+
+> melee damage
+it danno in mischia
+
+> reload speed
+it velocità di ricarica
+
+> Add a drummer
+it Aggiungi un tamburino
+
+> Add a piper
+it Aggiungi un cornamusiere
+
+> Add a fifer
+it Aggiungi un pifferaio
+
+> Drum solo
+it Assolo di tamburi
+
+> Pipe solo
+it Assolo di cornamuse
+
+> Fife solo
+it Assolo di piffero
+
+> ADD DRUMMER
+it AGG. TAMBURINO
+
+> ADD PIPER
+it AGG. CORNAMUSIERE
+
+> ADD FIFER
+it AGG. PIFFERAIO
+
+> DRUMS SOLO
+it ASSOLO TAMBURI
+
+> PIPES SOLO
+it ASSOLO CORNAMUSE
+
+> FIFE SOLO
+it ASSOLO PIFFERO
+
+> + %s
+it + %s
+
+> The band already has a %s.
+it La banda ha già un %s.
+
+> The band is taking on a musician already.
+it La banda sta già accogliendo un musicista.
+
+> No %s in the band yet.
+it Nella banda non c'è ancora un %s.
+
+> The band is already playing a solo.
+it La banda sta già suonando un assolo.
+
+> The %s can solo again in %d s.
+it %s: di nuovo un assolo tra %d s.
+
+> The marching band is an experiment: switch it on in Settings.
+it La banda militare è un esperimento: attivala nelle Impostazioni.
+
+> Only one Marching Band per player.
+it Una sola banda militare per giocatore.
+
+> The bandmaster alone: ADD a drummer, a piper or a fifer.
+it Il capobanda da solo: AGGIUNGI un tamburino, un cornamusiere o un pifferaio.
+
+> Plays: %s · %d tiles
+it Suona: %s · %d caselle
+
+> %s SOLO: %d s
+it ASSOLO %s: %d s
+
+> a %s joins in %d s
+it un %s si unisce tra %d s
+
+> Takes on a %s (%d s): the band plays the %s from then on. As a secondary it gives %s +%d%% to your soldiers within %d tiles of the band; its SOLO gives +%d%% for %d s (then %d s before the next). The band gets %d more health.
+it Accoglie un %s (%d s): da allora la banda ha anche %s. Come secondario dà %s +%d%% ai tuoi soldati entro %d caselle dalla banda; il suo ASSOLO dà +%d%% per %d s (poi %d s prima del successivo). La banda ottiene %d punti di salute in più.
+
+> The %s leads for %d s: %s +%d%% to your soldiers within %d tiles of the band (the other instruments keep playing as secondaries). Then %d s before it can solo again; one solo at a time.
+it %s in testa per %d s: %s +%d%% ai tuoi soldati entro %d caselle dalla banda (gli altri strumenti continuano come secondari). Poi %d s prima di un nuovo assolo; un assolo alla volta.

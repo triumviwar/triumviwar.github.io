@@ -1,0 +1,16 @@
+# Italian for tools/i18n/71_crown_defence.txt (see docs/more_languages.md)
+
+> %s sees a push coming (%s soldiers worth %s, %s tiles out, against %s of its army at home) and gets ready: soldiers first, the balloons stay home.
+it %s vede arrivare un'avanzata (%s soldati per un valore di %s, a %s caselle, contro %s del suo esercito a casa) e si prepara: prima i soldati, i palloni restano a casa.
+
+> %s: the push it saw coming is gone or held; back to its plan.
+it %s: l'avanzata che aveva visto arrivare è sparita o respinta; torna al suo piano.
+
+> %s calls its wave home: the push coming (%s) is more than its army at home (%s) can beat, and the wave (%s) meets it at home.
+it %s richiama l'ondata a casa: l'avanzata in arrivo (%s) è più di quanto il suo esercito a casa (%s) possa battere, e l'ondata (%s) la affronta a casa.
+
+> %s gathers its army at its hall, out of reach: the force at its buildings (%s) is more than its army (%s) can beat one by one.
+it %s raduna l'esercito presso la sua sede, fuori portata: la forza presso i suoi edifici (%s) è più di quanto il suo esercito (%s) possa battere un pezzo alla volta.
+
+> %s's gathered army fights as one at its hall (%s).
+it L'esercito radunato di %s combatte come uno solo presso la sua sede (%s).

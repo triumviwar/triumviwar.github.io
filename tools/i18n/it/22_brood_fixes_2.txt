@@ -1,0 +1,268 @@
+# Italian for tools/i18n/22_brood_fixes_2.txt (see docs/more_languages.md)
+
+> Carries food from Rootmaws (and food piles) to the Brood Mother: the farther the trip, the more it pays. BUILD (B): it turns into a Rootmaw, a Mound Turtle or a father where you pick (the grub is used up). HARVEST: it wraps bodies and carries them to her as spoils.
+it Porta il cibo dalle Fauceradici (e dai mucchi di cibo) alla Madre della Covata: più lungo il viaggio, più rende. COSTRUISCI (B): si trasforma in una Fauceradice, una Tartaruga Tumulo o un Sire nel punto che scegli (la larva viene consumata). RACCOLTA: avvolge i corpi e glieli porta come spoglie.
+
+> Carries food from Rootmaws and food piles to the Brood Mother (longer trips pay more). BUILD turns it into a Rootmaw, a Mound Turtle or a father.
+it Porta il cibo dalle Fauceradici e dai mucchi di cibo alla Madre della Covata (i viaggi lunghi rendono di più). COSTRUISCI la trasforma in una Fauceradice, una Tartaruga Tumulo o un Sire.
+
+> The creatures a grub turns into: the Rootmaw, the Mound Turtle and the fathers. Pick one, then where it roots: a grub walks there, pays and morphs in its cocoon.
+it Le creature in cui si trasforma una larva: la Fauceradice, la Tartaruga Tumulo e i Sire. Scegline una, poi dove radica: una larva va lì, paga e muta nel suo bozzolo.
+
+> Build
+it Costruisci
+
+> Harvest
+it Raccolta
+
+> The grubs wrap every body nearby (friend or foe) in a cocoon and carry it to the Brood Mother as spoils. Bodies rot after 2 minutes.
+it Le larve avvolgono in un bozzolo ogni corpo vicino (amico o nemico) e lo portano alla Madre della Covata come spoglie. I corpi marciscono dopo 2 minuti.
+
+> Sacrifice
+it Sacrificio
+
+> The selected creatures (not grubs) walk to the Brood Mother and she devours them: spoils for each, and one egg at once if her clutch has room.
+it Le creature selezionate (non le larve) vanno dalla Madre della Covata e lei le divora: spoglie per ciascuna, e subito un uovo se la covata ha posto.
+
+> %d offered up: they go to the Brood Mother to be devoured (+%d spoils).
+it %d offerte: vanno dalla Madre della Covata per essere divorate (+%d spoglie).
+
+> No Brood Mother to offer them to.
+it Nessuna Madre della Covata a cui offrirle.
+
+> Carrying food worth %d to the Brood Mother.
+it Porta cibo per %d alla Madre della Covata.
+
+> Taking food at the Rootmaw's flank: takes half damage.
+it Preleva cibo al fianco della Fauceradice: subisce metà dei danni.
+
+> Workers %d · Army %d · In production %d.\nEvery unit takes supply. The Brood Mother gives %d and each ROOTED Mound Turtle %d more, up to %d.
+it Lavoratori %d · Esercito %d · In produzione %d.\nOgni unità occupa rifornimenti. La Madre della Covata ne dà %d e ogni Tartaruga Tumulo RADICATA %d in più, fino a %d.
+
+> Pays for everything. Grubs carry food from the Rootmaws (and food piles) to the Brood Mother: longer trips pay more.
+it Paga tutto. Le larve portano il cibo dalle Fauceradici (e dai mucchi di cibo) alla Madre della Covata: i viaggi più lunghi rendono di più.
+
+> Grubs on HARVEST carry bodies to the Brood Mother, and she devours the creatures offered up (SACRIFICE). Pays for the big creatures and her growing.
+it Le larve in RACCOLTA portano i corpi alla Madre della Covata, e lei divora le creature offerte (SACRIFICIO). Paga le grandi creature e la sua crescita.
+
+> Your Brood Mother is under attack!
+it La tua Madre della Covata è sotto attacco!
+
+> Your rooted creatures are under attack!
+it Le tue creature radicate sono sotto attacco!
+
+> STOP GROWING
+it FERMA CRESCITA
+
+> Stop growing
+it Ferma la crescita
+
+> Stop her growing: all of its price is paid back.
+it Ferma la sua crescita: il prezzo è rimborsato per intero.
+
+> Growing stopped: paid back.
+it Crescita fermata: rimborsata.
+
+> GROWING · STAGE %d
+it IN CRESCITA · STADIO %d
+
+> MORPHING
+it MUTAZIONE
+
+> MORPHING %ds
+it MUTAZIONE %ds
+
+> ROOTING
+it RADICAMENTO
+
+> UPROOTING
+it SRADICAMENTO
+
+> FERTILISING
+it FECONDAZIONE
+
+> HATCHING
+it SCHIUSA
+
+> WAITING FOR THE FATHER
+it ATTENDE IL SIRE
+
+> WAITING FOR THE FATHER %ds
+it ATTENDE IL SIRE %ds
+
+> FERTILISED %ds
+it FECONDATO %ds
+
+> Egg: %s
+it Uovo: %s
+
+> It hatches in %d s%s.
+it Si schiude tra %d s%s.
+
+> It hatches in %d s (fertilised by the father).
+it Si schiude tra %d s (fecondato dal Sire).
+
+> It hatches in %d s.
+it Si schiude tra %d s.
+
+> Right-click (or RALLY) sets where the hatchling goes.
+it Clic destro (o RADUNO) imposta dove va il piccolo appena nato.
+
+> Not fertilised yet: the %s must breathe on it (rooted within %d tiles of the Mother). In %d s it hatches as a grub (the difference paid back).
+it Non ancora fecondato: %s deve soffiarci sopra (radicato entro %d caselle dalla Madre). Tra %d s si schiude come larva (la differenza è rimborsata).
+
+> A grub is turning into a %s: it comes out rooted in %d s.
+it Una larva si sta trasformando in %s: uscirà radicata tra %d s.
+
+> Turn a grub into a %s
+it Trasforma una larva in %s
+
+> Pick where it roots: a grub walks there, pays and morphs in its cocoon (%d s), then it is rooted.
+it Scegli dove radica: una larva va lì, paga e muta nel suo bozzolo (%d s), poi è radicata.
+
+> Pick where it roots: a grub walks there and turns into it.
+it Scegli dove radica: una larva va lì e si trasforma.
+
+> Pick where it roots.
+it Scegli dove radica.
+
+> No grub selected.
+it Nessuna larva selezionata.
+
+> None of them can root now.
+it Nessuna di loro può radicare ora.
+
+> Pull up the roots and walk: a unit again (its footprint freed). A Rootmaw spills its food as a pile on the ground (grubs still collect it; it rots slowly) and walks off thin and quick.
+it Estrai le radici e cammina: torna a essere un'unità (il suo ingombro si libera). Una Fauceradice rovescia il suo cibo in un mucchio a terra (le larve lo raccolgono ancora; marcisce lentamente) e se ne va magra e rapida.
+
+> Uproot the Rootmaw full: it walks at half speed carrying its food and keeps it when it roots again. Killed while hauling, all of it bursts out as a pile.
+it Sradica la Fauceradice piena: cammina a metà velocità portando il suo cibo e lo conserva quando radica di nuovo. Se viene uccisa durante il trasporto, tutto il cibo scoppia fuori in un mucchio.
+
+> Rally point
+it Punto di raduno
+
+> Tap where the hatchlings go.
+it Tocca dove vanno i piccoli appena nati.
+
+> Her laying
+it La sua deposizione
+
+> Grow (stage %d)
+it Cresci (stadio %d)
+
+> Unlocks the second father, when one exists: nothing yet.
+it Sblocca il secondo Sire, quando ne esisterà uno: per ora nulla.
+
+> Unlocks the third father, when one exists: nothing yet.
+it Sblocca il terzo Sire, quando ne esisterà uno: per ora nulla.
+
+> She grows bigger: up to %d eggs, laying %d%% faster (stage x%.1f), but a bigger, slower target with a wider swamp. Rooted only; %d s, and she lays at half speed meanwhile (uprooting stops it and pays it back). %s
+it Cresce: fino a %d uova, depone il %d%% più in fretta (stadio x%.1f), ma diventa un bersaglio più grande e lento con una palude più ampia. Solo radicata; %d s, e intanto depone a metà velocità (sradicarla la ferma e rimborsa). %s
+
+> %s. Three things make the Brood Mother lay faster, and they add up: her growth STAGE; every FATHER near her (as in some real lizards, the males' presence speeds the female's eggs: +%d%% each); every Mound Turtle rooted on NEW GROUND, %d tiles or more from her and from the other counted ones (their chimneys pump scent into the swamp water: she tastes new territory and lays more: +%d%% each, up to %d). Turtles at home give supply and swamp only.
+it %s. Tre cose fanno deporre più in fretta la Madre della Covata, e si sommano: lo STADIO della sua crescita; ogni SIRE vicino a lei (come in alcune lucertole vere, la presenza dei maschi accelera le uova della femmina: +%d%% ciascuno); ogni Tartaruga Tumulo radicata su TERRENO NUOVO, a %d caselle o più da lei e dalle altre già contate (i loro camini pompano odore nell'acqua della palude: lei sente un nuovo territorio e depone di più: +%d%% ciascuna, fino a %d). Le tartarughe vicino a casa danno solo rifornimenti e palude.
+
+> stage %d
+it stadio %d
+
+> %s near
+it %s vicino
+
+> %d fathers
+it %d Sire
+
+> 1 expansion
+it 1 espansione
+
+> %d expansions
+it %d espansioni
+
+> Laying +%d%%: %s
+it Deposizione +%d%%: %s
+
+> Laying: no lever yet
+it Deposizione: ancora nessun bonus
+
+> A grub turns into it now: pick it on a grub's card.
+it Ora una larva si trasforma in questo: sceglilo sulla scheda di una larva.
+
+> %d eggs
+it %d uova
+
+> too far from the Mother
+it troppo lontano dalla Madre
+
+> dry
+it secco
+
+> FATHER RANGE
+it RAGGIO DEL SIRE
+
+> IN RANGE
+it A PORTATA
+
+> OUT OF RANGE
+it FUORI PORTATA
+
+> ROOT HERE
+it RADICA QUI
+
+> Off the map.
+it Fuori dalla mappa.
+
+> A cliff is in the way.
+it C'è un dirupo in mezzo.
+
+> Blocked: trees, rocks or water.
+it Bloccato: alberi, rocce o acqua.
+
+> Blocked: a building or a rooted creature is in the way.
+it Bloccato: c'è in mezzo un edificio o una creatura radicata.
+
+> Not on a ramp (only a Mound Turtle roots across one).
+it Non su una rampa (solo una Tartaruga Tumulo può radicare di traverso).
+
+> Uneven ground: it needs level ground.
+it Terreno irregolare: serve terreno in piano.
+
+> Blocked: another creature roots there.
+it Bloccato: un'altra creatura radica lì.
+
+> No swamp here: a Rootmaw roots only on your swamp (root a Mound Turtle to spread it).
+it Qui non c'è palude: una Fauceradice radica solo nella tua palude (radica una Tartaruga Tumulo per estenderla).
+
+> Too close to another Rootmaw's planned ground.
+it Troppo vicino al terreno previsto per un'altra Fauceradice.
+
+> Out of range: he must nest within %d tiles of the Brood Mother.
+it Fuori portata: deve fare il nido entro %d caselle dalla Madre della Covata.
+
+> The %s can't root there: %s
+it %s non può radicare lì: %s
+
+> The %s can't get to that spot.
+it %s non può raggiungere quel punto.
+
+> A grub can't turn into that.
+it Una larva non può trasformarsi in quello.
+
+> The grub can't turn into a %s: %s
+it La larva non può trasformarsi in %s: %s
+
+> The grub can't get to that spot.
+it La larva non può raggiungere quel punto.
+
+> A %s has grown from its cocoon, rooted.
+it %s è uscito dal bozzolo, già radicato.
+
+> OPTIMAL EXPANSION SPOT
+it PUNTO DI ESPANSIONE OTTIMALE
+
+> EXPANSION SPOT
+it PUNTO DI ESPANSIONE
+
+> A Rootmaw's ground is spent: UPROOT it and root it on fresh ground, outside the old circles.
+it Il terreno di una Fauceradice è esaurito: SRADICALA e radicala su terreno fresco, fuori dai vecchi cerchi.
+
+> A Rootmaw's ground is running low (%d%% left): plan fresh ground for it.
+it Il terreno di una Fauceradice si sta esaurendo (resta il %d%%): prepara del terreno fresco.

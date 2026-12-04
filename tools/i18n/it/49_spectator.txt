@@ -1,0 +1,454 @@
+# Italian for tools/i18n/49_spectator.txt (see docs/more_languages.md)
+
+> ARMY & STRUCTURES
+it ESERCITO E STRUTTURE
+
+> AI STORY
+it STORIA DELL'IA
+
+> All players
+it Tutti i giocatori
+
+> All AIs
+it Tutti i computer
+
+> ... more
+it ... altri
+
+> Structures
+it Strutture
+
+> army %d · supply %d/%d
+it esercito %d · rifornimenti %d/%d
+
+> No computers in this match.
+it Nessun computer in questa partita.
+
+> This replay has no AI story (it was recorded before 0.27.0).
+it Questo replay non ha la storia dell'IA (è stato registrato prima della 0.27.0).
+
+> No voice for this language here: text only.
+it Nessuna voce per questa lingua: solo testo.
+
+> The computers are thinking...
+it I computer stanno pensando...
+
+> Narrator on
+it Narratore attivo
+
+> Narrator muted
+it Narratore muto
+
+> Player %d
+it Giocatore %d
+
+> SPECTATOR NARRATOR
+it NARRATORE SPETTATORE
+
+> NARRATOR VOLUME
+it VOLUME NARRATORE
+
+> NARRATOR SPEED
+it VELOCITÀ NARRATORE
+
+> The narrator reads the computers' big decisions out loud while you watch them play (the AI STORY panel; N or its speaker mutes it). It uses your system's voices: without one for your language the story is text only.
+it Il narratore legge ad alta voce le grandi decisioni dei computer mentre li guardi giocare (il pannello STORIA DELL'IA; N o il suo altoparlante lo silenzia). Usa le voci del tuo sistema: senza una voce per la tua lingua, la storia è solo testo.
+
+> easy
+it facile
+
+> normal
+it normale
+
+> hard
+it difficile
+
+> brutal
+it brutale
+
+> rush
+it rush
+
+> economy
+it economia
+
+> balanced
+it equilibrato
+
+> timing attack
+it attacco a tempismo
+
+> air rush
+it rush aereo
+
+> extreme rush
+it rush estremo
+
+> land
+it terra
+
+> the riders are dead
+it i cavalieri sono morti
+
+> the defenders are worth more than the riders
+it i difensori valgono più dei cavalieri
+
+> out of time
+it tempo scaduto
+
+> the raiding party was cut down
+it la squadra di razzia è stata abbattuta
+
+> the wave is gone
+it l'ondata non c'è più
+
+> greedy economy
+it economia avida
+
+> standard opening
+it apertura standard
+
+> uncertain
+it incerto
+
+> %s: %s
+it %s: %s
+
+> %s (%s) plays a balanced game: economy, tech and an army in steady waves.
+it %s (%s) gioca una partita equilibrata: economia, tecnologia e un esercito in ondate regolari.
+
+> %s (%s) plans a rush: an early attack with a small army, expanding late.
+it %s (%s) prepara un rush: un attacco precoce con un piccolo esercito, espandendosi tardi.
+
+> %s (%s) plays greedy: many workers and bases first, a big army later.
+it %s (%s) gioca avido: prima molti lavoratori e basi, un grande esercito più tardi.
+
+> %s (%s) plans a timing attack: it builds up and strikes once, in force, at about 4:30.
+it %s (%s) prepara un attacco a tempismo: si rafforza e colpisce una volta sola, in forze, verso le 4:30.
+
+> %s (%s) plans an air rush: fliers early, before the enemy can shoot them down.
+it %s (%s) prepara un rush aereo: volanti presto, prima che il nemico possa abbatterli.
+
+> %s (%s) gambles on an extreme rush: everything on Raptors, the first wave as soon as they hatch.
+it %s (%s) scommette su un rush estremo: tutto sui Raptor, la prima ondata appena si schiudono.
+
+> %s opens with a Horse Breeder: it plans an early Horseman rush.
+it %s apre con un Allevamento: prepara un rush precoce di Cavalieri.
+
+> %s opens with a Powder Mill: Musketeers first, a steady line of fire.
+it %s apre con un Polverificio: prima i Moschettieri, una linea di fuoco costante.
+
+> %s starts a new base (base %s).
+it %s avvia una nuova base (base %s).
+
+> %s starts its first %s: new tech.
+it %s avvia il suo primo edificio di tipo %s: nuova tecnologia.
+
+> %s starts its first %s, to make %s.
+it %s avvia il suo primo edificio di tipo %s, per produrre %s.
+
+> %s's scout saw a rush coming: it switches to defence, army and walls first, then a counter-attack.
+it L'esploratore di %s ha visto arrivare un rush: passa alla difesa, prima esercito e mura, poi un contrattacco.
+
+> %s's scout saw a greedy enemy: it plans one big attack at %s with %s supply.
+it L'esploratore di %s ha visto un nemico avido: prepara un unico grande attacco alle %s con %s di rifornimenti.
+
+> %s's scout saw %s: it keeps to its %s plan.
+it L'esploratore di %s ha visto %s: resta fedele al suo piano %s.
+
+> %s could not see the enemy: it plays safe, army and walls before greed, and will look again.
+it %s non è riuscito a vedere il nemico: gioca sul sicuro, esercito e mura prima dell'avidità, e guarderà di nuovo.
+
+> %s spots an enemy %s: a sign of a %s rush.
+it %s avvista un nemico (%s): segno di un rush %s.
+
+> %s spots an enemy %s: a normal opening, no rush yet.
+it %s avvista un nemico (%s): un'apertura normale, ancora nessun rush.
+
+> %s sends a %s to scout.
+it %s manda un %s in esplorazione.
+
+> %s's scout plays safe and will look again.
+it L'esploratore di %s gioca sul sicuro e guarderà di nuovo.
+
+> %s posts a %s at the foot of the enemy's ramp to keep watch.
+it %s piazza un %s ai piedi della rampa nemica per sorvegliarla.
+
+> %s's rush rides out: %s Horsemen together.
+it Il rush di %s parte al galoppo: %s Cavalieri insieme.
+
+> %s's rush has failed (%s): it builds up and will attack only with a proper force.
+it Il rush di %s è fallito (%s): si rafforza e attaccherà solo con una forza adeguata.
+
+> %s's rush worked: the riders regroup to finish the job together.
+it Il rush di %s ha funzionato: i cavalieri si raggruppano per finire il lavoro insieme.
+
+> %s's rush worked: only %s enemy workers are left.
+it Il rush di %s ha funzionato: restano solo %s lavoratori nemici.
+
+> %s's %s failed: it falls back on economy and tech, and will return in force.
+it %s: il suo %s è fallito; ripiega su economia e tecnologia, e tornerà in forze.
+
+> %s held the enemy (its army %s against %s): it counter-attacks now with everything, %s supply.
+it %s ha respinto il nemico (il suo esercito %s contro %s): ora contrattacca con tutto, %s di rifornimenti.
+
+> %s held the enemy (its army %s against %s): it expands now while its army covers the new base.
+it %s ha respinto il nemico (il suo esercito %s contro %s): ora si espande mentre l'esercito copre la nuova base.
+
+> %s held the enemy (its army %s against %s): back to economy and tech; the next attack waits for %s supply.
+it %s ha respinto il nemico (il suo esercito %s contro %s): torna a economia e tecnologia; il prossimo attacco aspetta %s di rifornimenti.
+
+> %s sends out its first attack: %s supply, %s of them Horsemen.
+it %s lancia il suo primo attacco: %s di rifornimenti, di cui %s Cavalieri.
+
+> %s attacks again: wave %s goes out with %s supply; the next one waits for %s.
+it %s attacca di nuovo: l'ondata %s parte con %s di rifornimenti; la prossima aspetta %s.
+
+> %s is at the supply cap or far ahead (%s supply): it attacks again.
+it %s è al limite dei rifornimenti o molto in vantaggio (%s di rifornimenti): attacca di nuovo.
+
+> %s pulls its army back: it lost %s for only %s, a bad trade.
+it %s ritira il suo esercito: ha perso %s per soli %s, un cattivo scambio.
+
+> %s breaks through at the enemy's %s.
+it %s sfonda le difese nemiche: %s.
+
+> %s pulls back from the enemy's %s: the fire there is too strong.
+it %s si ritira dalle difese nemiche (%s): lì il fuoco è troppo forte.
+
+> %s drops %s Musketeers from a balloon behind the enemy lines!
+it %s fa scendere %s Moschettieri da un pallone dietro le linee nemiche!
+
+> %s sends its Great Winder along with the army, to mend it in the field.
+it %s manda il suo Grande Caricatore con l'esercito, per ripararlo sul campo.
+
+> %s sends %s soldiers home to refit.
+it %s rimanda a casa %s soldati per riequipaggiarsi.
+
+> %s's raiders are through the wall and after the workers.
+it I predoni di %s hanno superato il muro e inseguono i lavoratori.
+
+> %s's raiders break the %s in their way.
+it I predoni di %s abbattono l'ostacolo sul loro cammino (%s).
+
+> %s's raiders find the workers walled off and look elsewhere.
+it I predoni di %s trovano i lavoratori protetti da un muro e cercano altrove.
+
+> %s's %s goes after the enemy workers.
+it %s: %s dà la caccia ai lavoratori nemici.
+
+> %s's %s comes home.
+it %s: %s torna alla base.
+
+> %s's %s keeps away from a %s.
+it %s: %s si tiene lontano da %s.
+
+> %s holds the top of its ramp: against the force below (%s) its army (%s) goes down only at %s.
+it %s tiene la cima della sua rampa: contro la forza in basso (%s) il suo esercito (%s) scende solo a %s.
+
+> %s holds the gate of its walled natural: against the force outside (%s) its army (%s) goes out only at %s.
+it %s tiene la porta della sua espansione naturale murata: contro la forza fuori (%s) il suo esercito (%s) esce solo a %s.
+
+> %s holds the top of its ramp: the force below (%s) is more than its army (%s) can beat.
+it %s tiene la cima della sua rampa: la forza in basso (%s) è più di quanto il suo esercito (%s) possa battere.
+
+> %s holds the gate of its walled natural: the force outside (%s) is too strong to go out and meet with its army (%s).
+it %s tiene la porta della sua espansione naturale murata: la forza fuori (%s) è troppo forte per uscire ad affrontarla con il suo esercito (%s).
+
+> %s posts its army down at its natural's gate: room for %s Musketeers behind the palisade and %s guns behind them.
+it %s schiera il suo esercito alla porta della sua espansione naturale: posto per %s Moschettieri dietro la palizzata e %s cannoni dietro di loro.
+
+> %s moves its army along the palisade to where it is attacked (a line of %s behind the wall).
+it %s sposta il suo esercito lungo la palizzata dove viene attaccato (una linea di %s dietro il muro).
+
+> %s moves its musket line to the cliff edge above its %s.
+it %s porta la sua linea di moschetti sul ciglio del dirupo sopra il suo edificio (%s).
+
+> %s looks for another spot for its %s: the first one stayed blocked.
+it %s cerca un altro posto (%s): il primo è rimasto bloccato.
+
+> %s goes down its ramp with its army.
+it %s scende dalla sua rampa con l'esercito.
+
+> %s holds behind its wall: the enemy wave (%s) is bigger than its army (%s).
+it %s resta dietro il suo muro: l'ondata nemica (%s) è più grande del suo esercito (%s).
+
+> %s keeps its army home: the enemy's army (%s) is bigger than its own (%s).
+it %s tiene l'esercito a casa: l'esercito nemico (%s) è più grande del suo (%s).
+
+> %s posts %s Clock Soldiers at the top of its ramp against the riders.
+it %s piazza %s Soldati a molla in cima alla rampa contro i cavalieri.
+
+> %s gathers its Winders to fight the riders together.
+it %s raduna i suoi Caricatori per combattere insieme i cavalieri.
+
+> %s sends its Clock Soldiers as one group to guard its Winders.
+it %s manda i suoi Soldati a molla come un solo gruppo a proteggere i Caricatori.
+
+> %s thinks the game is lost.
+it %s pensa che la partita sia persa.
+
+> %s resigns: good game.
+it %s si arrende: bella partita.
+
+> %s walls its ramp in a hurry, %s pieces: it fears a rush.
+it %s mura in fretta la sua rampa, %s pezzi: teme un rush.
+
+> %s walls off its ramp: %s pieces.
+it %s chiude la sua rampa con un muro: %s pezzi.
+
+> %s's ramp wall is up.
+it Il muro sulla rampa di %s è completo.
+
+> %s plans a walled expansion.
+it %s prepara un'espansione murata.
+
+> %s walls in its new hall: %s pieces.
+it %s cinge di mura la sua nuova sede: %s pezzi.
+
+> %s expands while its base is still rich: more %s, %s tiles out.
+it %s si espande mentre la sua base è ancora ricca: più %s, a %s caselle.
+
+> %s's riders are chased off the grubs there: they pull back and come again at another Rootmaw.
+it I cavalieri di %s vengono scacciati dalle Larve lì: si ritirano e tornano verso un'altra Fauceradice.
+
+> %s's rush is over: it hands over to its Economy plan, labourers to two halls and a walled natural.
+it Il rush di %s è finito: passa al piano Economia, manovali su due sedi e un'espansione naturale murata.
+
+> %s's rush is over: it hands over to its Siege push, guns first, then a push on the Brood's rooted ground.
+it Il rush di %s è finito: passa all'Avanzata d'assedio, prima i cannoni, poi un'avanzata sul terreno radicato della Covata.
+
+> %s puts its musket line before more buildings (%s of Musketeers and guns against the %s it wants by now).
+it %s mette la linea di moschetti prima di altri edifici (%s tra Moschettieri e cannoni contro i %s che vorrebbe avere ormai).
+
+> %s goes out at once with %s of army: the Brood's wave just died at its line.
+it %s esce subito con un esercito di %s: l'ondata della Covata è appena morta contro la sua linea.
+
+> %s goes out at once with %s of army: its army is far bigger than the Brood army it saw lately.
+it %s esce subito con un esercito di %s: il suo esercito è molto più grande di quello della Covata visto di recente.
+
+> %s turns from its natural's gate to the enemy inside its wall (%s against %s).
+it %s si volta dalla porta della sua espansione naturale verso il nemico dentro le sue mura (%s contro %s).
+
+> %s lost a base: it keeps off that ground until it is clear of enemies.
+it %s ha perso una base: si tiene lontano da quel terreno finché non è libero da nemici.
+
+> %s expands to fresh %s: its best base has only %s%% left, so it goes %s tiles out.
+it %s si espande su terreno nuovo (%s): alla sua base migliore resta solo il %s%%, quindi va a %s caselle.
+
+> %s's economy is full on %s bases: it needs a new one to grow.
+it L'economia di %s è al completo su %s basi: per crescere gliene serve una nuova.
+
+> %s puts its expansion off: it must answer the swarm first.
+it %s rimanda l'espansione: prima deve rispondere allo sciame.
+
+> %s puts its next base off until its army can hold it.
+it %s rimanda la prossima base finché il suo esercito non potrà difenderla.
+
+> %s stops at %s workers: the army comes first.
+it %s si ferma a %s lavoratori: prima viene l'esercito.
+
+> %s pulls down a spent %s.
+it %s demolisce un edificio esaurito (%s).
+
+> %s researches Shield Wall: it has met %s enemy shooters.
+it %s ricerca Muro di Scudi: ha incontrato %s tiratori nemici.
+
+> %s researches High Leap for its %s Springers, to jump the enemy's cliffs and walls.
+it %s ricerca Salto Alto per i suoi %s Saltatori, per superare d'un balzo i dirupi e le mura nemiche.
+
+> %s sees a swarm of %s light fighters: it answers with a Heavy Works, Pendulums and another turret.
+it %s vede uno sciame di %s combattenti leggeri: risponde con un'Officina Pesante, Pendoli e un'altra torretta.
+
+> %s lays down a Heavy Works, for Pendulums and Spring Ballistas.
+it %s posa un'Officina Pesante, per Pendoli e Baliste a molla.
+
+> %s builds a Mainspring by its Light Works, so it can make Springers.
+it %s costruisce una Molla Motrice accanto alla sua Officina Leggera, per poter produrre Saltatori.
+
+> %s builds a Mainspring by a fresh Clocktower: its old springs are worn out.
+it %s costruisce una Molla Motrice accanto a una nuova Torre dell'Orologio: le sue vecchie molle sono consumate.
+
+> %s sends %s Winders to crew its Spring Ballista.
+it %s manda %s Caricatori a servire la sua Balista a molla.
+
+> %s's %s shells %s bodies so the Brood cannot feed on them.
+it %s: %s bombarda %s corpi perché la Covata non possa nutrirsene.
+
+> %s sounds the alarm: an enemy army of %s is on the move. Warriors gather, grubs pull back.
+it %s dà l'allarme: un esercito nemico di %s è in movimento. I guerrieri si radunano, le Larve si ritirano.
+
+> %s gets a Mound Turtle up to root in front of its natural.
+it %s fa avanzare una Tartaruga Tumulo per radicarla davanti alla sua espansione naturale.
+
+> %s sees signs of a rush: it keeps its army home and lays warriors.
+it %s vede segni di un rush: tiene l'esercito a casa e depone guerrieri.
+
+> %s attacks with %s supply.
+it %s attacca con %s di rifornimenti.
+
+> %s pulls its wave back: only %s of %s is left.
+it %s ritira la sua ondata: ne resta solo %s su %s.
+
+> %s's wave moves on to the next target.
+it L'ondata di %s passa al bersaglio successivo.
+
+> %s calls its wave home: the Mother is under attack.
+it %s richiama la sua ondata: la Madre è sotto attacco.
+
+> %s's rush failed: it builds up and will return in force.
+it Il rush di %s è fallito: si rafforza e tornerà in forze.
+
+> %s defends its Mother with %s against %s.
+it %s difende la sua Madre con %s contro %s.
+
+> %s defends its home with %s against %s.
+it %s difende la sua base con %s contro %s.
+
+> %s pulls its defenders back to the Mother.
+it %s riporta i suoi difensori dalla Madre.
+
+> %s turns its wave to meet an enemy army of %s heading for its Mother.
+it %s volta la sua ondata contro un esercito nemico di %s diretto verso la sua Madre.
+
+> %s's wave goes for the enemy Mother with %s creatures.
+it L'ondata di %s punta alla Madre nemica con %s creature.
+
+> %s's wave closes up before it meets an enemy army of %s.
+it L'ondata di %s serra le file prima di scontrarsi con un esercito nemico di %s.
+
+> %s grows its Mother to stage %s.
+it %s fa crescere la sua Madre allo stadio %s.
+
+> %s researches %s.
+it %s ricerca %s.
+
+> %s takes new ground: a Mound Turtle roots %s tiles out.
+it %s conquista nuovo terreno: una Tartaruga Tumulo radica a %s caselle.
+
+> %s sends a grub to grow a %s.
+it %s manda una Larva a far crescere: %s.
+
+> %s roots a Mound Turtle in front of its natural.
+it %s radica una Tartaruga Tumulo davanti alla sua espansione naturale.
+
+> %s's grubs gang up on a %s.
+it Le Larve di %s si coalizzano contro: %s.
+
+> SPECTATOR PANELS\nWatching computers or a replay, a column down the right has three panels, each opened and closed by its title and each with its own player list (All players or one player), apart from VIEW and from each other: PRODUCTION (what each player is making, with progress bars), ARMY & STRUCTURES (each player's army value, supply, resources, its units with counts, army and workers apart, and its buildings, the ones going up dimmer with a bar) and AI STORY (each computer's plan at the start and its decisions with their reasons, newest first: attacks, expansions, defence, tech, walls, raids; big decisions bright, details dim; the mouse wheel or a tap pages back). The narrator reads the big decisions out loud with your system's voice; the speaker on the AI STORY panel or the N key mutes it, and Settings > SOUND has its volume and speed. Without a voice for your language the story is text only. None of this exists in a match you play.
+it PANNELLI SPETTATORE\nQuando guardi i computer o un replay, una colonna sulla destra ha tre pannelli, ognuno aperto e chiuso dal suo titolo e ognuno con il proprio elenco di giocatori (Tutti i giocatori o un giocatore), separati da VISTA e tra loro: PRODUZIONE (cosa sta producendo ogni giocatore, con barre di avanzamento), ESERCITO E STRUTTURE (il valore dell'esercito di ogni giocatore, i rifornimenti, le risorse, le sue unità con i numeri, esercito e lavoratori separati, e i suoi edifici, quelli in costruzione più tenui e con una barra) e STORIA DELL'IA (il piano di ogni computer all'inizio e le sue decisioni con i motivi, dalle più recenti: attacchi, espansioni, difesa, tecnologia, mura, razzie; le grandi decisioni in chiaro, i dettagli più tenui; la rotella del mouse o un tocco sfoglia indietro). Il narratore legge ad alta voce le grandi decisioni con la voce del tuo sistema; l'altoparlante sul pannello STORIA DELL'IA o il tasto N lo silenzia, e Impostazioni > AUDIO ha il suo volume e la sua velocità. Senza una voce per la tua lingua, la storia è solo testo. Niente di tutto questo esiste in una partita che giochi tu.
+
+> %s's wave was strung out on the march: its %s men close up before they go on.
+it L'ondata di %s si era allungata in marcia: i suoi %s uomini serrano le file prima di proseguire.
+
+> %s's wave forms up before the enemy army ahead (%s): %s men close up before they fight.
+it L'ondata di %s si schiera davanti all'esercito nemico (%s): %s uomini serrano le file prima di combattere.
+
+> %s trains Musketeers first (%s): enemy soldiers (%s) are at its labourers and too few of its own meet them.
+it %s addestra prima i Moschettieri (%s): soldati nemici (%s) sono tra i suoi manovali e troppo pochi dei suoi li affrontano.
+
+> %s brings its guns up to shell the enemy's Town Hall over its wall.
+it %s porta avanti i cannoni per bombardare il Municipio nemico oltre il muro.
+
+> %s holds its musket line out of reach and shells the enemy's Town Hall with %s guns.
+it %s tiene la linea di moschetti fuori portata e bombarda il Municipio nemico con %s cannoni.

@@ -1,0 +1,28 @@
+# Italian for tools/i18n/58_scout_deny.txt (see docs/more_languages.md)
+
+> %s sends %s hunters after the %s's scouting %s.
+it %s manda %s cacciatori dietro l'esploratore di %s (%s).
+
+> %s kills the %s's scouting %s at %s: that scout reports nothing more.
+it %s uccide l'esploratore di %s (%s) a %s: quell'esploratore non riferirà più nulla.
+
+> %s lets the %s's scouting %s go (%s).
+it %s lascia andare l'esploratore di %s: %s (%s).
+
+> the chase took too long
+it l'inseguimento è durato troppo
+
+> away past the leash
+it troppo lontano, oltre il limite
+
+> out of sight
+it fuori vista
+
+> its friends are near
+it i suoi alleati sono vicini
+
+> its hunters fell
+it i suoi cacciatori sono caduti
+
+> it got away
+it è sfuggito

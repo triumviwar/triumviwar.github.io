@@ -1,0 +1,31 @@
+# Italian for tools/i18n/47_cog_scatter.txt (see docs/more_languages.md)
+
+> SCATTER COGS
+it SPARGI INGRANAGGI
+
+> Scatter cogs
+it Spargi ingranaggi
+
+> Tap a spot within %d tiles (it rolls closer if it must): the key arm winds, then the hopper flings cogs, bolts and springs that litter a circle of %.1f tiles for %d s. Enemies on the ground in the litter move %d%% slower (their attacks are not slowed); flyers and your own units are not slowed. The hopper refills in %d s.
+it Tocca un punto entro %d caselle (se serve, si avvicina rotolando): il braccio a chiave si carica, poi la tramoggia scaglia ingranaggi, bulloni e molle che coprono un cerchio di %.1f caselle per %d s. I nemici di terra tra i rottami si muovono il %d%% più lentamente (i loro attacchi non rallentano); i volanti e le tue unità non vengono rallentati. La tramoggia si ricarica in %d s.
+
+> %d cogs  ·  %d s
+it %d ingranaggi  ·  %d s
+
+> Only a Great Winder can SCATTER COGS.
+it Solo un Grande Caricatore può SPARGERE INGRANAGGI.
+
+> The hopper is still filling: SCATTER COGS in %d s.
+it La tramoggia si sta ancora riempiendo: SPARGI INGRANAGGI tra %d s.
+
+> Not enough cogs: SCATTER COGS needs %d.
+it Ingranaggi insufficienti: SPARGI INGRANAGGI ne richiede %d.
+
+> Tap where to SCATTER COGS (enemies on the ground in the litter are slowed)
+it Tocca dove SPARGERE INGRANAGGI (i nemici di terra tra i rottami vengono rallentati)
+
+> Click where to SCATTER COGS (enemies on the ground in the litter are slowed)
+it Clicca dove SPARGERE INGRANAGGI (i nemici di terra tra i rottami vengono rallentati)
+
+> %d cogs: litters %.1f tiles for %d s; enemies on the ground in it move %d%% slower.
+it %d ingranaggi: copre %.1f caselle per %d s; i nemici di terra al suo interno si muovono il %d%% più lentamente.

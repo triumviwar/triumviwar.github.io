@@ -1,0 +1,37 @@
+# Italian for tools/i18n/15_shield.txt (see docs/more_languages.md)
+
+> The machine's plain front-line soldier: a clock-hand sword and a pocket-watch-cover shield. Quick on its feet but light. SHIELD FORWARD (once SHIELD WALL is researched at the Light Works) raises the shield in front: slower, but tougher, and much tougher against shots from the front. Made at the Light Works.
+it Il semplice soldato di prima linea della macchina: una spada a lancetta d'orologio e uno scudo a coperchio di orologio da tasca. Svelto ma leggero. SCUDI AVANTI (una volta ricercato MURO DI SCUDI all'Officina Leggera) alza lo scudo davanti: più lento, ma più robusto, e molto più robusto contro i colpi frontali. Prodotto all'Officina Leggera.
+
+> The Clockwork's barracks: a long hall that assembles Clock Soldiers on a hanging line, and Springers, Netters and Pendulums once an Escapement works and a Mainspring's gear ring meshes with its ring (they cost Tension; a Pendulum only while the Works runs on its BIG gear). It researches SHIELD WALL (the Clock Soldiers' SHIELD FORWARD; Tension too). Must stay linked to the gear field.
+it La caserma del Meccanismo: un lungo capannone che assembla Soldati a molla su una catena sospesa, e Saltatori, Lanciareti e Pendoli quando uno Scappamento funziona e l'anello di una Molla Motrice si ingrana con il suo (costano Tensione; un Pendolo solo mentre l'Officina gira sull'ingranaggio GRANDE). Ricerca MURO DI SCUDI (SCUDI AVANTI dei Soldati a molla; anche questo con Tensione). Deve restare collegata al campo di ingranaggi.
+
+> Shield Wall
+it Muro di Scudi
+
+> SHIELD WALL
+it MURO DI SCUDI
+
+> Drilled to hold the shield in front: every Clock Soldier gets 10 more health and SHIELD FORWARD. Raised, it walks 40% slower and swings a little slower, but has 1 more armour and takes half the damage from shots coming from the front (a fifth less from blows from the front).
+it Addestrati a tenere lo scudo davanti: ogni Soldato a molla ottiene 10 di salute in più e SCUDI AVANTI. Alzato, cammina il 40% più lento e colpisce un po' più lentamente, ma ha 1 di armatura in più e subisce metà danno dai colpi frontali (un quinto in meno dai fendenti frontali).
+
+> SHIELD FORWARD
+it SCUDI AVANTI
+
+> Shield forward
+it Scudi avanti
+
+> The Clock Soldiers raise their shields in front (%.1f s to switch, standing still): %d%% slower, +%d armour, %d%% less from shots and %d%% less from blows coming from the front; they still fight, a little slower. Nothing against blows from the side or behind, nor against splash. Press again to lower the shields.
+it I Soldati a molla alzano gli scudi davanti (%.1f s per cambiare, da fermi): %d%% più lenti, +%d armatura, %d%% in meno dai colpi e %d%% in meno dai fendenti frontali; combattono ancora, un po' più lenti. Nulla contro i fendenti di lato o da dietro, né contro i danni ad area. Premi di nuovo per abbassare gli scudi.
+
+> Research SHIELD WALL at a Light Works first.
+it Prima ricerca MURO DI SCUDI in un'Officina Leggera.
+
+> Only Clock Soldiers.
+it Solo i Soldati a molla.
+
+> SHIELD FORWARD: raising the shield...
+it SCUDI AVANTI: alza lo scudo...
+
+> SHIELD FORWARD: %d%% slower, armour %d, %d%% less from shots in front.
+it SCUDI AVANTI: %d%% più lento, armatura %d, %d%% in meno dai colpi frontali.

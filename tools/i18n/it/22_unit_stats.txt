@@ -1,0 +1,442 @@
+# Italian for tools/i18n/22_unit_stats.txt (see docs/more_languages.md)
+
+> Melee attack
+it Attacco in mischia
+
+> Ranged attack
+it Attacco a distanza
+
+> Area attack
+it Attacco ad area
+
+> Attack speed
+it Velocità d'attacco
+
+> Damage a second
+it Danni al secondo
+
+> Range
+it Gittata
+
+> Hits flyers
+it Colpisce i volanti
+
+> Sight
+it Vista
+
+> Cannot attack now
+it Ora non può attaccare
+
+> Cannot attack
+it Non può attaccare
+
+> Health
+it Salute
+
+> Speed
+it Velocità
+
+> Supply
+it Rifornimenti
+
+> Bonus vs armoured
+it Bonus contro corazzati
+
+> Bonus vs buildings
+it Bonus contro edifici
+
+> Bonus vs light
+it Bonus contro leggeri
+
+> Bonus vs flyers
+it Bonus contro volanti
+
+> Bonus damage
+it Danni bonus
+
+> Special attacks and abilities
+it Attacchi speciali e abilità
+
+> air
+it aria
+
+> buildings
+it edifici
+
+> %d damage a screw · every %.1f s · %.1f a second
+it %d danni a vite · ogni %.1f s · %.1f al secondo
+
+> Big screws at ground and air alike. SMALL gear: quick light screws; BIG gear: slow heavy ones, better against armour.
+it Grosse viti contro bersagli a terra e in volo. Ingranaggio PICCOLO: viti leggere e rapide; ingranaggio GRANDE: viti pesanti e lente, migliori contro l'armatura.
+
+> %.1f tiles
+it %.1f caselle
+
+> It can hit flyers.
+it Può colpire i volanti.
+
+> %d tiles
+it %d caselle
+
+> How far it sees.
+it Quanto lontano vede.
+
+> %s: reload x%.2f
+it %s: ricarica x%.2f
+
+> a Dragoon on foot: reload x%.1f
+it un Dragone a piedi: ricarica x%.1f
+
+> Prepared Charges: reload x%.1f
+it Cariche preparate: ricarica x%.1f
+
+> OVERLOADED: reload x%.2f
+it SOVRACCARICO: ricarica x%.2f
+
+> SHIELD FORWARD: reload x%.2f
+it SCUDO AVANTI: ricarica x%.2f
+
+> veterancy +%d%% (%d kills)
+it esperienza +%d%% (%d uccisioni)
+
+> wound %d%%: x%.2f
+it carica %d%%: x%.2f
+
+> OVERLOADED x%.1f
+it SOVRACCARICO x%.1f
+
+> OVERCHARGED x%.2f
+it SOVRACCARICATO x%.2f
+
+> %s damage a hit
+it %s danni a colpo
+
+> trained: %s
+it addestrato: %s
+
+> Now: %s.
+it Ora: %s.
+
+> Hits: %s.
+it Colpi: %s.
+
+> ROOTED
+it RADICATO
+
+> When it fights: %s damage a hit, every %.1f s (%.1f a second), %.1f tiles.
+it Quando combatte: %s danni a colpo, ogni %.1f s (%.1f al secondo), %.1f caselle.
+
+> Aim %.2f s + blow %.2f s + reload %.2f s: %.2f attacks a second.
+it Mira %.2f s + colpo %.2f s + ricarica %.2f s: %.2f attacchi al secondo.
+
+> One attack every %.1f s
+it Un attacco ogni %.1f s
+
+> trained: %.1f s
+it addestrato: %.1f s
+
+> DPS %s
+it DPS %s
+
+> %.1f damage a second
+it %.1f danni al secondo
+
+> Damage a hit / time between attacks, on one target with no armour (armour takes its value off every hit).
+it Danni per colpo / tempo tra gli attacchi, su un bersaglio senza armatura (l'armatura toglie il suo valore da ogni colpo).
+
+> Every enemy in its blow takes this.
+it Ogni nemico nel suo colpo subisce questo.
+
+> Nothing closer than %.1f tiles.
+it Niente più vicino di %.1f caselle.
+
+> Gunner's Quadrant: +%.1f tiles.
+it Quadrante del cannoniere: +%.1f caselle.
+
+> Melee: it must close in.
+it Mischia: deve avvicinarsi.
+
+> %.1f tiles (%d px)
+it %.1f caselle (%d px)
+
+> Canister only: round shot cannot hit flyers.
+it Solo mitraglia: la palla piena non può colpire i volanti.
+
+> No weapon.
+it Nessuna arma.
+
+> No weapon: he heals.
+it Nessuna arma: cura.
+
+> Trained: %d.
+it Addestrato: %d.
+
+> %d px a second (a tile is %d px).
+it %d px al secondo (una casella è %d px).
+
+> SHIELD FORWARD: x%.1f.
+it SCUDO AVANTI: x%.1f.
+
+> Rooted: it cannot move.
+it Radicato: non può muoversi.
+
+> Uprooted: %.1f tiles a second.
+it Sradicato: %.1f caselle al secondo.
+
+> %.1f tiles a second
+it %.1f caselle al secondo
+
+> Rooted, it gives %d supply.
+it Radicato, dà %d rifornimenti.
+
+> She gives %d supply.
+it Lei dà %d rifornimenti.
+
+> %d hatch from one egg: the numbers are for each one.
+it Da un uovo ne nascono %d: i valori sono per ciascuno.
+
+> Takes %d supply
+it Occupa %d rifornimenti
+
+> Every hit loses this much damage (a hit always does at least 1).
+it Ogni colpo perde questi danni (un colpo fa sempre almeno 1).
+
+> Rooted: +%d armour, then a quarter less damage.
+it Radicato: +%d armatura, poi un quarto di danni in meno.
+
+> Armour %s
+it Armatura %s
+
+> Armour refit +%d
+it Armatura rinforzata +%d
+
+> rooted +%d, and it takes %d%% of each hit
+it radicato +%d, e subisce il %d%% di ogni colpo
+
+> SHIELD FORWARD +%d, half from shots in front
+it SCUDO AVANTI +%d, metà dai colpi frontali
+
+> acid -2
+it acido -2
+
+> x%s damage against armoured units
+it x%s danni contro unità corazzate
+
+> x%s damage against buildings
+it x%s danni contro edifici
+
+> x%s light
+it x%s leggeri
+
+> x%s damage against light units
+it x%s danni contro unità leggere
+
+> x%s damage against flyers
+it x%s danni contro volanti
+
+> x%s against %s
+it x%s contro %s
+
+> A musket ball at one enemy, ground or air.
+it Una palla di moschetto contro un nemico, a terra o in volo.
+
+> He gets off his horse to fire, and back on to move.
+it Scende da cavallo per sparare, e risale per muoversi.
+
+> The sabre.
+it La sciabola.
+
+> Round shot: the ball goes on through the line behind where it lands, with a little splash.
+it Palla piena: la palla prosegue attraverso la linea dietro il punto d'impatto, con un piccolo schizzo.
+
+> A shell lobbed high over men and walls: it bursts where it lands, friends too.
+it Una granata lanciata alta sopra uomini e mura: esplode dove cade, anche sugli alleati.
+
+> A big spit blob that splashes a whole area.
+it Un grosso grumo di sputo che schizza su tutta un'area.
+
+> Scalding steam: everything in front of it.
+it Vapore bollente: tutto ciò che ha davanti.
+
+> Each blow cuts EVERY enemy on the ground in the arc in front of it.
+it Ogni colpo taglia OGNI nemico a terra nell'arco davanti a sé.
+
+> A giant screw bolt in a straight line.
+it Una vite gigante in linea retta.
+
+> A weighted chain net at one enemy unit.
+it Una rete di catene zavorrata contro un'unità nemica.
+
+> Up close (and when his powder runs dry): %s damage every %.1f s; x2 against cannons, x1.5 against Cuirassiers. Not at flyers.
+it Da vicino (e quando resta a secco): %s danni ogni %.1f s; x2 contro i cannoni, x1.5 contro i Corazzieri. Non contro i volanti.
+
+> Carries %d shots (%d with the Shot Pouch); refills near a Mill, Barracks, Town Hall or Powder Wagon.
+it Porta %d colpi (%d con la Giberna); si rifornisce vicino a un Polverificio, una Caserma, un Municipio o un Carro della polvere.
+
+> One loaded shot: %d damage at %.1f tiles, ground units only. He reloads on foot (%d s).
+it Un colpo carico: %d danni a %.1f caselle, solo unità di terra. Ricarica a piedi (%d s).
+
+> After about %d s at the gallop his next blow hits x%d and throws the enemy back.
+it Dopo circa %d s al galoppo il suo colpo successivo fa x%d e respinge il nemico.
+
+> (Needs the Cavalry Charge at the Armoury.)
+it (Richiede la Carica di cavalleria all'Armeria.)
+
+> He strikes in passing, on the move.
+it Colpisce di passaggio, in movimento.
+
+> Close range: %d damage to everything in a cone up to %.1f tiles, every %.1f s; x%s against light units; also hits flyers.
+it Corta distanza: %d danni a tutto in un cono fino a %.1f caselle, ogni %.1f s; x%s contro unità leggere; colpisce anche i volanti.
+
+> It fires only set up (%.1f s); limbered, the horse tows it.
+it Spara solo sganciato (%.1f s); agganciato, lo traina il cavallo.
+
+> Bursts over %.1f tiles round where it lands; friends are hurt too.
+it Esplode su %.1f caselle attorno al punto d'impatto; ferisce anche gli alleati.
+
+> It fires only deployed (%.1f s).
+it Spara solo schierato (%.1f s).
+
+> Its acid burns and strips 2 armour for %d s.
+it Il suo acido brucia e toglie 2 di armatura per %d s.
+
+> Every blow throws the enemy back.
+it Ogni colpo respinge il nemico.
+
+> She fires only rooted; walking she cannot attack.
+it Spara solo radicata; camminando non può attaccare.
+
+> Spell: a cloud that heals the Brood (%d spoils, every %d s).
+it Incantesimo: una nube che cura la Covata (%d spoglie, ogni %d s).
+
+> Every spit uses %d gas; out of gas it deflates and cannot attack.
+it Ogni sputo usa %d di gas; senza gas si sgonfia e non può attaccare.
+
+> It bursts as an acid bomb (up to %d damage and a cloud), and is used up.
+it Esplode come una bomba acida (fino a %d danni e una nube), e si consuma.
+
+> Flying it hits only flyers; LANDED it bites ground units (and anything can hit it).
+it In volo colpisce solo i volanti; ATTERRATO morde le unità di terra (e chiunque può colpirlo).
+
+> Spell (%d energy): shots from or into the fog miss half the time.
+it Incantesimo (%d energia): i colpi sparati dalla nebbia o dentro di essa mancano metà delle volte.
+
+> Spell (%d energy): marks one enemy (a flyer too) for %d s, then drags it to the Toad; heavy units, the Brood Mother and the fathers are only staggered.
+it Incantesimo (%d energia): marca un nemico (anche un volante) per %d s, poi lo trascina fino al Rospo; le unità pesanti, la Madre della Covata e i Sire vengono solo storditi.
+
+> Spell: stuns everything inside for %.1f s, friends too; no damage.
+it Incantesimo: stordisce tutto ciò che è dentro per %.1f s, alleati compresi; nessun danno.
+
+> Its saws spin up while it cuts: from %d%% to %d%% damage over %d s.
+it Le sue seghe accelerano mentre taglia: dal %d%% al %d%% dei danni in %d s.
+
+> Each blow bites %d enemies round its target too (%d%%).
+it Ogni colpo morde anche %d nemici attorno al bersaglio (%d%%).
+
+> Its bolt jumps to %d more enemy at %d%%.
+it Il suo fulmine salta su altri %d nemici al %d%%.
+
+> A leap of up to %.1f tiles (it cannot shoot in the air).
+it Un balzo fino a %.1f caselle (in aria non può sparare).
+
+> On buildings it drops its weight: %d damage over a small area.
+it Sugli edifici lascia cadere il suo peso: %d danni su una piccola area.
+
+> Caught, it cannot move or use abilities for %d s (it can still attack); a flyer comes down to the ground.
+it Catturato, non può muoversi né usare abilità per %d s (può ancora attaccare); un volante cade a terra.
+
+> The bolt goes on through: the next enemies in line take 50% and 30%.
+it Il dardo passa oltre: i nemici successivi in linea subiscono il 50% e il 30%.
+
+> Each Winder aboard: +%d%% reload and speed.
+it Ogni Caricatore a bordo: +%d%% ricarica e velocità.
+
+> Hits every enemy on the ground within %.1f tiles in a third of a circle.
+it Colpisce ogni nemico a terra entro %.1f caselle in un terzo di cerchio.
+
+> +%d armour, half damage from shots in front, slower.
+it +%d armatura, metà danni dai colpi frontali, più lento.
+
+> (Needs SHIELD WALL at the Light Works.)
+it (Serve MURO DI SCUDI all'Officina Leggera.)
+
+> No weapon: it winds, mends and sweeps wrecks into cogs.
+it Nessuna arma: dà la carica, ripara e raccoglie i rottami in ingranaggi.
+
+> Rooted: +%d armour, it takes %d%% of each hit, and it cannot attack.
+it Radicato: +%d armatura, subisce il %d%% di ogni colpo e non può attaccare.
+
+> Its blows weaken to 70% as it runs down.
+it I suoi colpi calano al 70% man mano che si scarica.
+
+> Rooted: it cannot attack. UPROOT it to fight.
+it Radicato: non può attaccare. SRADICALO per combattere.
+
+> Walking: she cannot attack. ROOT her to lob spit blobs.
+it In cammino: non può attaccare. RADICALA per lanciare grumi di sputo.
+
+> Landing or taking off: it cannot attack.
+it In atterraggio o decollo: non può attaccare.
+
+> Limbered: UNLIMBER to fire.
+it Agganciato: SGANCIA per sparare.
+
+> Packed: DEPLOY to fire.
+it Impacchettato: SCHIERA per sparare.
+
+> Packed: DEPLOY to fight.
+it Impacchettato: SCHIERA per combattere.
+
+> POWDER
+it POLVERE
+
+> PISTOL
+it PISTOLA
+
+> RIDE BY
+it PASSAGGIO
+
+> SHELL
+it GRANATA
+
+> ACID
+it ACIDO
+
+> KNOCKBACK
+it RESPINTA
+
+> GAS
+it GAS
+
+> BURST
+it RAFFICA
+
+> SPINES / BITE
+it ACULEI / MORSO
+
+> SPIN UP
+it AVVIO
+
+> CLEAVE
+it FENDENTE
+
+> CHAIN
+it CATENA
+
+> BOMB
+it BOMBA
+
+> NET
+it RETE
+
+> PIERCE
+it PERFORA
+
+> CREW
+it EQUIPAGGIO
+
+> WIND / MEND / SWEEP
+it CARICA / RIPARA / RACCOGLI
+
+> WIND
+it CARICA
