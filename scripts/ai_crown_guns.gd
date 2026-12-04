@@ -129,6 +129,11 @@ func _init(owner) -> void:
 		def_on = false
 		post_on = false
 		spot_on = false
+		# (crown-wave-guns: the field line forms against the Clockwork too (crown-micro-2 "fieldline"): its guns are kept,
+		# set in time and walked with in every matchup; the owner 2026-12-04: "they didn't wait for the cannons")
+		keep_on = not _args.has("gkeep:off") and AICrownWaveGuns.on("keep")
+		set_on = not _args.has("gset:off") and AICrownWaveGuns.on("set")
+		pace_on = not _args.has("gpace:off") and AICrownWaveGuns.on("pace")
 
 
 func _say(s: String) -> void:
@@ -144,7 +149,7 @@ static func _mmss(c: float) -> String:
 
 ## The wave's shared loop asks before it sends a man on: true = leave him be (a gun of the line while the line stands).
 func keeps(u: Unit) -> bool:
-	if not keep_on or ai.ln == null or not ai.ln.active():
+	if not keep_on or ai.ln == null or not (ai.ln.active() or ai.ln.field()):
 		return false
 	if not AICrownLine.is_gun(u) or ai.ln.st == "":
 		return false

@@ -771,6 +771,8 @@ func _army_one() -> void:
 		harass_.adopt_strays(army.filter(func(u: Unit) -> bool: return not army_g.defenders.has(u) and army_g.phase != "defend"))
 	harass_.tick()
 	army = army.filter(func(u: Unit) -> bool: return not harass_.has(u))
+	_tg("cw/gunhunt")
+	army = gunh().tick(army)        # (crown-wave-guns: enemy guns with a thin guard near the base hunted down)
 	_tg("cw/army")
 	army_g.tick(army)
 

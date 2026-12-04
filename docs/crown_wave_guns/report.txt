@@ -1,0 +1,42 @@
+== ck (optimal v clockwork v optimal)
+  off  games 20 | out fights w/ guns  30: guns  91 set at contact 3% fired 10 s 26% k/l 1.76 | all: set 11% fired 42% k/l 2.34
+       lone gun-s 731 (near the enemy 557) runs near 45, lone guns died 5 of 84 lost | waits 0 backs 0 sent back 0 | enemy hunts 0 killed 0 guns
+       W-led-even-behind-L 0-11-2-7-0  errors 0
+  on   games 20 | out fights w/ guns  30: guns  87 set at contact 15% fired 10 s 47% k/l 2.00 | all: set 15% fired 48% k/l 2.39
+       lone gun-s 955 (near the enemy 820) runs near 43, lone guns died 0 of 65 lost | waits 7 backs 4 sent back 4 | enemy hunts 13 killed 15 guns
+       W-led-even-behind-L 1-10-4-5-0  errors 0
+  nohunt games 10 | out fights w/ guns  15: guns  51 set at contact 25% fired 10 s 55% k/l 2.19 | all: set 18% fired 51% k/l 2.55
+       lone gun-s 480 (near the enemy 289) runs near 37, lone guns died 0 of 34 lost | waits 4 backs 3 sent back 0 | enemy hunts 0 killed 0 guns
+       W-led-even-behind-L 0-4-2-3-1  errors 0
+  paired on-off (the Crown's share): n 20 mean +0.021 t 0.60 better 9 worse 6
+  paired nohunt-off (the Crown's share): n 10 mean -0.049 t -1.09 better 3 worse 6
+  paired on-nohunt (the Crown's share): n 10 mean +0.086 t 1.32 better 6 worse 3
+== cb (optimal v brood v optimal)
+  off  games 20 | out fights w/ guns  22: guns  72 set at contact 39% fired 10 s 58% k/l 1.02 | all: set 49% fired 62% k/l 1.00
+       lone gun-s 166 (near the enemy 163) runs near 17, lone guns died 3 of 97 lost | waits 0 backs 0 sent back 0 | enemy hunts 0 killed 0 guns
+       W-led-even-behind-L 0-2-2-12-4  errors 0
+  on   games 20 | out fights w/ guns  16: guns  45 set at contact 16% fired 10 s 27% k/l 1.05 | all: set 48% fired 58% k/l 1.23
+       lone gun-s 486 (near the enemy 429) runs near 24, lone guns died 12 of 81 lost | waits 0 backs 1 sent back 9 | enemy hunts 7 killed 5 guns
+       W-led-even-behind-L 0-0-2-16-2  errors 0
+  paired on-off (the Crown's share): n 20 mean +0.036 t 0.84 better 8 worse 8
+== cc (optimal v crown v optimal)
+  off  games 12 | out fights w/ guns  35: guns  46 set at contact 35% fired 10 s 43% k/l 1.33 | all: set 30% fired 28% k/l 0.99
+       lone gun-s 521 (near the enemy 498) runs near 32, lone guns died 7 of 20 lost | waits 0 backs 0 sent back 0 | enemy hunts 0 killed 0 guns
+       W-led-even-behind-L 1-4-0-6-1  errors 0
+  on   games 12 | out fights w/ guns  32: guns  48 set at contact 35% fired 10 s 40% k/l 1.22 | all: set 43% fired 35% k/l 1.01
+       lone gun-s 134 (near the enemy 127) runs near 7, lone guns died 3 of 22 lost | waits 6 backs 7 sent back 0 | enemy hunts 0 killed 0 guns
+       W-led-even-behind-L 0-6-0-6-0  errors 0
+  paired on-off (the Crown's share): n 12 mean +0.010 t 0.16 better 4 worse 7
+== kt (timing v clockwork v balanced)
+  off  games 20 | out fights w/ guns  23: guns  42 set at contact 24% fired 10 s 55% k/l 1.30 | all: set 31% fired 58% k/l 1.53
+       lone gun-s 146 (near the enemy 146) runs near 8, lone guns died 4 of 72 lost | waits 0 backs 0 sent back 0 | enemy hunts 0 killed 0 guns
+       W-led-even-behind-L 0-1-0-17-2  errors 0
+  on   games 20 | out fights w/ guns  12: guns  20 set at contact 30% fired 10 s 75% k/l 1.59 | all: set 17% fired 65% k/l 1.57
+       lone gun-s 0 (near the enemy 0) runs near 0, lone guns died 0 of 75 lost | waits 9 backs 6 sent back 0 | enemy hunts 14 killed 16 guns
+       W-led-even-behind-L 0-0-0-18-2  errors 0
+  nohunt games 10 | out fights w/ guns   6: guns  12 set at contact 25% fired 10 s 58% k/l 1.01 | all: set 9% fired 67% k/l 1.33
+       lone gun-s 0 (near the enemy 0) runs near 0, lone guns died 0 of 36 lost | waits 9 backs 6 sent back 0 | enemy hunts 0 killed 0 guns
+       W-led-even-behind-L 0-0-0-9-1  errors 0
+  paired on-off (the Crown's share): n 20 mean -0.013 t -0.30 better 9 worse 10
+  paired nohunt-off (the Crown's share): n 10 mean +0.005 t 0.08 better 4 worse 5
+  paired on-nohunt (the Crown's share): n 10 mean -0.083 t -1.58 better 3 worse 6

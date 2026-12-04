@@ -28,6 +28,20 @@
 
 ## Current work
 
+- CROWN WAVE GUNS (owner 2026-12-04 10:07, Clockwork BALANCED v Crown TIMING on Cinder Steps: "they didn't wait for the
+  cannons... the cannons were by themselves and Clockwork didn't attack the cannons"; job crown-wave-guns, 0.38.354,
+  docs/crown_wave_guns.md, scripts/ai_crown_wave_guns.gd AICrownWaveGuns + scripts/ai_gun_hunt.gd AIGunHunt, watch
+  tools/cwg_watch.gd (result.json "cwg", trace `cwgtrace:<from>-<to>`), study tools/study/crown_wave_guns.py, data
+  docs/crown_wave_guns/data/, test tools/test_crown_wave_guns.gd, films docs/shots/crown_wave_guns/): CAUSES: the guns
+  coach was cut v the Clockwork (crown-rule-cleanup) while the field line formed there; the line stepped on with its
+  guns far behind; the halt before the enemy base reset after 4 s; two guns (8 supply) counted as a wave; guns standing
+  off at 430 px were no raid (330 px ring). FIX (`cwg:off` all): keep/set/pace back on v the Clockwork (`cwgkeep/cwgset/
+  cwgpace:off`), `cwgwait` (the line waits for its guns, falls back to them with the enemy near, the halt walks on in
+  line), `cwglone` (wave strength = fighters; a gun alone by the enemy 4 s goes back to its men or home), `cwghunt`
+  (Clockwork + Brood hunt guns with a thin guard near base/army, fastest first). 164 Hard games to 15:00: v Clockwork
+  guns firing early in fights out 26% -> 47%, trade 1.76 -> 2.00, guns dying alone 5 -> 0; owner's matchup 55% -> 75%,
+  4 -> 0; mirror lone gun-s 498 -> 127; v Brood mixed (more guns die alone sent home across Raptors, fewer lost in all);
+  hunts ~15 guns killed / 20 games; outcomes unchanged beyond noise. 9 Claude's choices.
 - PERF PHONE (owner 2026-12-04 10:50 "It is on the phone, is it possible to get the frames better?", Galaxy A15; job
   perf-phone, 0.38.353, docs/perf_phone.md): Settings.device is the CONTROLS, not the hardware (his phone was on COMPUTER
   controls: "Device: computer"); Settings.phone_hw() is the hardware (mobile feature, web_android / web_ios); every speed

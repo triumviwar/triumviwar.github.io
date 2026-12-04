@@ -1,0 +1,770 @@
+  P1 Crown  side 1  colour Blue  AI: HARD, OPTIMAL
+  P2 Crown  side 2  colour Red  AI: HARD, OPTIMAL
+[00:00] P1 Crown's plan: OPTIMAL: the common opening (the ramp Cottage, the Gate, the Barracks, the second Farm), a scout at once, then it picks its build from what it sees
+[00:00] P2 Crown's plan: OPTIMAL: the common opening (the ramp Cottage, the Gate, the Barracks, the second Farm), a scout at once, then it picks its build from what it sees
+[00:00] P1 Crown's base layout at its main: 12 Cottage spots in 3 blocks at the back, 5 production rows' spots, 1 Farm and 1 Mill spots by the hall
+[00:00] P1 Crown's build order: the ramp Cottage (supply 6, 4 labourers, 100 gold)
+[00:00] P2 Crown's base layout at its main: 12 Cottage spots in 3 blocks at the back, 5 production rows' spots, 1 Farm and 1 Mill spots by the hall
+[00:00] P2 Crown's build order: the ramp Cottage (supply 6, 4 labourers, 100 gold)
+[00:02] P1 Crown sends a Labourer to scout
+[00:02] P2 Crown sends a Labourer to scout
+[00:12] P1 Crown got its first Labourer
+[00:12] P2 Crown got its first Labourer
+[00:23] P1 Crown finished a Cottage
+[00:23] P2 Crown finished a Cottage
+[00:23] P1 Crown walled its ramp with a Cottage (1 pieces, 1 labourers on it)
+[00:23] P1 Crown's build order: the ramp Gate (supply 7, 5 labourers, 0 gold)
+[00:23] P2 Crown walled its ramp with a Cottage (1 pieces, 1 labourers on it)
+[00:23] P2 Crown's build order: the ramp Gate (supply 7, 5 labourers, 0 gold)
+[00:37] P1 Crown's ramp wall stands (1 pieces, 13 s after it was laid)
+[00:37] P2 Crown's ramp wall stands (1 pieces, 13 s after it was laid)
+[00:46] P1 Crown's build order: Farm 2 (supply 9, 7 labourers, 180 gold)
+[00:46] P2 Crown's build order: Farm 2 (supply 9, 7 labourers, 180 gold)
+  P1 Crown: earned 380 gold total, has 130 + 0 powder | supply 10/18 | workers 8 | halls 1 | army (0 value): none | kills +0 (0) losses +0 (0) | soil 96% | saltpetre 100% | efficiency 60%
+  P2 Crown: earned 380 gold total, has 130 + 0 powder | supply 10/18 | workers 8 | halls 1 | army (0 value): none | kills +0 (0) losses +0 (0) | soil 96% | saltpetre 100% | efficiency 60%
+[01:11] P1 Crown finished a Farm
+[01:12] P2 Crown finished a Farm
+[01:35] P1 Crown's build order: Barracks 1 (supply 13, 11 labourers, 110 gold)
+[01:35] P2 Crown's build order: Barracks 1 (supply 13, 11 labourers, 110 gold)
+[01:45] P2 Crown sends 2 Labourers after the Crown's scouting Labourer
+[01:50] P2 Crown could not see the enemy [the scout was killed] (it saw too little of the base): that proves nothing; no army for it, keeps to the common opening and looks again soon
+[01:52] P1 Crown could not see the enemy [the scout was killed] (it saw too little of the base): that proves nothing; no army for it, keeps to the common opening and looks again soon
+[01:52] P2 Crown killed the Crown's scouting Labourer at 1:52
+[01:56] P1 Crown finished a Cottage
+[01:58] P2 Crown finished a Cottage
+  P1 Crown: earned 760 gold total, has 7 + 0 powder | supply 14/26 | workers 12 | halls 1 | army (0 value): none | kills +1 (1) losses +1 (1) | soil 92% | saltpetre 100% | efficiency 57%
+  P2 Crown: earned 760 gold total, has 7 + 0 powder | supply 14/26 | workers 12 | halls 1 | army (0 value): none | kills +1 (1) losses +1 (1) | soil 92% | saltpetre 100% | efficiency 46%
+[02:16] P1 Crown finished a Barracks
+[02:16] P2 Crown finished a Barracks
+[02:25] P2 Crown sends a Labourer to scout again (trip 2)
+[02:27] P1 Crown sends a Labourer to scout again (trip 2)
+[02:36] P2 Crown's plan: Balanced, a build order of 7 steps from here (scripts/ai_crown.gd)
+[02:36] P2 Crown's plan: optimal: reads UNKNOWN [no read yet]: picks Balanced (a normal game)
+[02:36] P2 Crown's build order: the main's Farms are full: the next Town Hall first (the coach) (supply 17, 15 labourers, 237 gold)
+[02:37] P1 Crown's plan: Balloon harass, a build order of 11 steps from here (scripts/ai_crown.gd)
+[02:37] P1 Crown's plan: optimal: reads UNKNOWN [no read yet]: picks Balloon harass (raids on its workers)
+[02:37] P1 Crown's build order: the main's Farms are full: the next Town Hall first (the coach) (supply 17, 15 labourers, 237 gold)
+[02:52] P1 Crown is expanding to fresh land (left at its best hall: 83%), 18 tiles from its main (its build order)
+[02:52] P1 Crown's build order: Town Hall 2 (supply 18, 16 labourers, 167 gold)
+[02:52] P1 Crown's build order: the ramp Cottage (supply 18, 16 labourers, 167 gold)
+[02:52] P1 Crown's build order: the ramp Gate (supply 18, 16 labourers, 167 gold)
+[02:52] P1 Crown's build order: Barracks 1 (supply 18, 16 labourers, 167 gold)
+[02:52] P1 Crown's build order: Powder Mill 1 (supply 18, 16 labourers, 67 gold)
+[02:52] P1 Crown's build order: Musketeers from now on (up to 8 supply) (supply 18, 16 labourers, 67 gold)
+[02:52] P1 Crown's build order: Farm 2 (supply 18, 16 labourers, 67 gold)
+[02:52] P1 Crown plans a walled expansion: 33 ways-in cells (radius 15), 8 building slots, 7 palisade, 2 gate
+[02:55] P2 Crown is expanding to fresh land (left at its best hall: 83%), 18 tiles from its main (its build order)
+[02:55] P2 Crown's build order: Town Hall 2 (supply 18, 16 labourers, 167 gold)
+[02:55] P2 Crown's build order: the ramp Cottage (supply 18, 16 labourers, 167 gold)
+[02:55] P2 Crown's build order: the ramp Gate (supply 18, 16 labourers, 167 gold)
+[02:55] P2 Crown's build order: Farm 2 (supply 18, 16 labourers, 167 gold)
+[02:55] P2 Crown's build order: Barracks 1 (supply 18, 16 labourers, 167 gold)
+[02:55] P2 Crown's build order: Powder Mill 1 (supply 18, 16 labourers, 67 gold)
+[02:55] P2 Crown's build order: Musketeers from now on (up to 8 supply) (supply 18, 16 labourers, 67 gold)
+[02:55] P2 Crown's plan: the opening is over (the build order is done): the milestones take over
+[02:56] P2 Crown plans a walled expansion: 33 ways-in cells (radius 15), 8 building slots, 7 palisade, 2 gate
+  P1 Crown: earned 1520 gold total, has 17 + 0 powder | supply 19/26 | workers 17 | halls 1 | army (0 value): none | kills +0 (1) losses +0 (1) | soil 83% | saltpetre 100% | efficiency 57%
+  P2 Crown: earned 1520 gold total, has 17 + 0 powder | supply 19/26 | workers 17 | halls 1 | army (0 value): none | kills +0 (1) losses +0 (1) | soil 83% | saltpetre 100% | efficiency 57%
+[03:14] P1 Crown's build order: a Cottage (supply 20/26) (supply 20, 18 labourers, 247 gold)
+[03:14] P1 Crown's build order: Foundry 1 (supply 20, 18 labourers, 47 gold)
+[03:23] P1 Crown finished a Powder Mill
+[03:24] P1 Crown finished a Town Hall (expansion)
+[03:25] P1 Crown sends 2 Labourers after the Crown's scouting Labourer
+[03:25] P1 Crown's plan: the army on time: 0 of army (with what trains) against the 60 it wants by now (60% of a Hard Crown's usual army): soldiers before more labourers
+[03:25] P2 Crown's plan: the army on time: 0 of army (with what trains) against the 60 it wants by now (60% of a Hard Crown's usual army): soldiers before more labourers
+[03:26] P2 Crown finished a Powder Mill
+[03:28] P2 Crown finished a Town Hall (expansion)
+[03:29] P2 Crown's base layout at its new hall: 0 Cottage spots in 0 blocks at the back, 2 production rows' spots, 2 Farm and 1 Mill spots by the hall
+[03:34] P1 Crown killed the Crown's scouting Labourer at 3:34
+[03:40] P2 Crown finished a Horse Breeder
+[03:46] P1 Crown finished a Cottage
+[03:48] P2 Crown finished a Cottage
+[03:54] P1 Crown's plan: a Farm at its new hall at once (29 s after it stood)
+[03:58] P1 Crown finished a Foundry
+  P1 Crown: earned 2280 gold total, has 17 + 11 powder | supply 20/44 | workers 19 | halls 2 | army (0 value): none | kills +1 (2) losses +1 (2) | soil 75% 100% | saltpetre 99% 100% | efficiency 43%
+  P2 Crown: earned 2280 gold total, has 24 + 18 powder | supply 25/44 | workers 21 | halls 2 | army (0 value): none | kills +1 (2) losses +1 (2) | soil 75% 100% | saltpetre 99% 100% | efficiency 61%
+[04:07] P2 Crown's plan: the army first: 0 of army against the 67 it reckons the enemy has (it wants 60%): the labourers and the tech wait for the soldiers
+[04:09] P1 Crown got its first Musketeer
+[04:09] P2 Crown's plan: milestone: Foundry 1 (22 labourers, 2 halls, army 0 supply)
+[04:10] P2 Crown sends a Labourer to scout again (trip 3)
+[04:10] P2 Crown's plan: milestone Barracks waits: the army is far behind the enemy's (0 against the 76 it reckons)
+[04:13] P1 Crown sends a Labourer to scout again (trip 3)
+[04:20] P2 Crown finished a Cottage
+[04:23] P1 Crown finished a Cottage
+[04:25] P1 Crown plans palisade for an empty wall slot at its new hall (4 pieces, laid later)
+[04:25] P1 Crown plans palisade for an empty wall slot at its new hall (4 pieces, laid later)
+[04:25] P1 Crown plans palisade for an empty wall slot at its new hall (3 pieces, laid later)
+[04:25] P1 Crown plans palisade for an empty wall slot at its new hall (2 pieces, laid later)
+[04:25] P1 Crown plans palisade for an empty wall slot at its new hall (2 pieces, laid later)
+[04:25] P2 Crown's plan: the army on time: 0 of army (with what trains) against the 115 it wants by now (60% of a Hard Crown's usual army): soldiers before more labourers
+[04:29] P2 Crown plans palisade for an empty wall slot at its new hall (4 pieces, laid later)
+[04:29] P2 Crown plans palisade for an empty wall slot at its new hall (4 pieces, laid later)
+[04:29] P2 Crown plans palisade for an empty wall slot at its new hall (3 pieces, laid later)
+[04:29] P2 Crown plans palisade for an empty wall slot at its new hall (2 pieces, laid later)
+[04:30] P2 Crown finished a Farm
+[04:33] P1 Crown finished a Farm
+[04:34] P1 Crown finished a Barracks
+[04:35] P2 Crown finished a Powder Mill
+[04:40] P2 Crown's plan: milestone: Barracks 2 (25 labourers, 2 halls, army 0 supply)
+[04:42] P2 Crown finished a Foundry
+[04:44] P2 Crown finished a Cottage
+[04:48] P1 Crown's plan: the Foundry rigs a balloon (1 of 1)
+[04:48] P1 Crown's build order: balloon 1 (supply 33, 24 labourers, 82 gold)
+[04:48] P1 Crown's build order: Musketeers from now on (up to 14 supply) (supply 33, 24 labourers, 82 gold)
+[04:51] P2 Crown lays 1 wall pieces at its new hall (2 labourers on it)
+[04:55] P2 Crown got its first Horse
+[04:56] P1 Crown sends 1 Musketeer after the Crown's scouting Labourer
+[04:59] P2 Crown scout under guard (Musketeer), backing out of range
+  P1 Crown: earned 3420 gold total, has 222 + 39 powder | supply 37/52 | workers 24 | halls 2 | army (180 value): 3 Musketeer | kills +0 (2) losses +0 (2) | soil 62% 100% | saltpetre 93% 100% | efficiency 58%
+  P2 Crown: earned 3420 gold total, has 14 + 57 powder | supply 34/60 | workers 27 | halls 2 | army (40 value): 1 Horse | kills +0 (2) losses +0 (2) | soil 62% 100% | saltpetre 96% 100% | efficiency 40%
+[05:01] P1 Crown's build order: a Cottage (supply 39/52) (supply 39, 26 labourers, 22 gold)
+[05:02] P2 Crown got its first Horseman
+[05:07] P2 Crown's plan: the army first: 100 of army against the 217 it reckons the enemy has (it wants 60%): the labourers and the tech wait for the soldiers
+[05:08] P2 Crown sends 1 Labourer after the Crown's scouting Labourer
+[05:09] P2 Crown posts a Labourer at the foot of the walled ramp to keep watch
+[05:10] P2 Crown's plan: milestone Barracks waits: the army is far behind the enemy's (100 against the 227 it reckons)
+[05:10] P2 Crown the sentry backs away from a Musketeer
+[05:11] P1 Crown killed the Crown's scouting Labourer at 5:11
+[05:11] P2 Crown finished a Farm
+[05:12] P2 Crown's first Officer mounted (Horseman)
+[05:12] P2 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[05:12] P2 Crown's scouts know: an enemy army of 60 (seen in the last 120 s), 0 enemy halls, tech barracks
+[05:13] P1 Crown got its first Observation Balloon
+[05:15] P1 Crown's plan: party 1 forms: a balloon and 3 Musketeers
+[05:16] P1 Crown saw an enemy Horseman (fast): raiders to watch for
+[05:17] P1 Crown scout under guard (Horseman), backing out of range
+[05:17] P2 Crown got its first Musketeer
+[05:21] P2 Crown finished a Barracks
+[05:22] P1 Crown finished a Cottage
+[05:22] P1 Crown scout under guard (Horseman), backing out of range
+[05:24] P1 Crown's plan: party 1 flies to the Powder Mill (103 tiles)
+[05:24] P2 Crown's plan: milestone: Barracks 3 (29 labourers, 2 halls, army 4 supply)
+[05:24] P2 Crown killed the Crown's scouting Labourer at 5:24
+[05:24] P1 Crown posts a Labourer at the foot of the walled ramp to keep watch
+[05:25] P2 Crown's plan: the army on time: 120 of army (with what trains) against the 186 it wants by now (60% of a Hard Crown's usual army): soldiers before more labourers
+[05:32] P1 Crown's plan: the Foundry rigs a balloon (2 of 2)
+[05:32] P1 Crown's build order: balloon 2 (supply 43, 29 labourers, 127 gold)
+[05:32] P1 Crown's plan: the opening is over (the build order is done): the milestones take over
+[05:38] P1 Crown's plan: milestone: Horse Breeder 1 (29 labourers, 2 halls, army 6 supply)
+[05:41] P2 Crown's plan: milestone: Armoury 1 (31 labourers, 2 halls, army 4 supply)
+[05:42] P2 Crown sends a Labourer to scout again (trip 4)
+[05:43] P2 Crown lays 2 wall pieces at its new hall (2 labourers on it)
+[05:52] P2 Crown lays 8 wall pieces at its new hall (2 labourers on it)
+[05:58] P1 Crown's plan: party 2 forms: a balloon and 4 Musketeers
+[06:00] P2 Crown's Horseman goes on to harass the workers (the scout found workers)
+[06:00] P2 Crown's scout found workers to hunt: it hands over to the raid
+  P1 Crown: earned 4560 gold total, has 37 + 46 powder | supply 51/60 | workers 33 | halls 2 | army (790 value): 9 Musketeer, 2 Observation Balloon | kills +1 (3) losses +1 (3) | soil 54% 96% | saltpetre 86% 100% | efficiency 46%
+  P2 Crown: earned 4560 gold total, has 9 + 113 powder | supply 43/60 | workers 33 | halls 2 | army (200 value): 1 Horseman, 2 Horse, 1 Musketeer | kills +1 (3) losses +1 (3) | soil 54% 96% | saltpetre 90% 100% | efficiency 37%
+[06:00] P2 Crown's first pistol shot (Horseman)
+[06:00] P2 Crown posts its army at its natural's gate: 6 musket spots behind the palisade, 2 guns behind them (the gate 7 tiles from the foot of its main's ramp)
+[06:02] P1 Crown's plan: meets a raid worth 55 at its workers with 2 soldiers worth 120; the rest of its army plays on
+[06:05] P1 Crown finished a Horse Breeder
+[06:07] P1 Crown's plan: party 2 flies to the Farm (98 tiles)
+[06:07] P2 Crown finished a Barracks
+[06:08] P2 Crown scouted: GREEDY [a second base and little army] (2 halls, 3 economy, 1 military buildings, 2 supply of army): OPTIMAL picks its build from this
+[06:08] P2 Crown's plan: Economy, a build order of 0 steps from here (scripts/ai_crown.gd)
+[06:08] P2 Crown's plan: optimal: reads GREEDY [a second base and little army]: picks Economy (too late to punish: out-expand it)
+[06:10] P2 Crown lays 1 wall pieces at its new hall (2 labourers on it)
+[06:10] P2 Crown sends 1 Musketeer after the Crown's scouting Labourer
+[06:11] P1 Crown sends 2 Musketeers after the Crown's scouting Horseman
+[06:11] P2 Crown's Horseman goes home (hurt)
+[06:11] P1 Crown finished a Cottage
+[06:12] P2 Crown posts a Labourer at the foot of the walled ramp to keep watch
+[06:12] P2 Crown finished a Cottage
+[06:13] P1 Crown's plan: milestone: Armoury 1 (32 labourers, 2 halls, army 8 supply)
+[06:15] P1 Crown sends a Labourer to finish its Farm (nobody was working on it)
+[06:16] P2 Crown finished a Armoury
+[06:16] P2 Crown lets the Crown's scouting Labourer go (out of sight)
+[06:17] P1 Crown sends a Musketeer to scout again (trip 4)
+[06:18] P1 Crown finished a Farm
+[06:19] P1 Crown lets the Crown's scouting Horseman go (out of sight)
+[06:21] P1 Crown sends a Labourer to finish its Armoury (nobody was working on it)
+[06:22] P2 Crown sends 2 Musketeers after the Crown's scouting Observation Balloon
+[06:24] P1 Crown's plan: party 1 backs off: anti-air on the way (180 of it)
+[06:27] P2 Crown's plan: milestone: Barracks 4 (36 labourers, 2 halls, army 7 supply)
+[06:27] P2 Crown lays 8 wall pieces at its new hall (2 labourers on it)
+[06:27] P1 Crown's plan: party 1 pulls back home (the balloon is under fire)
+[06:28] P2 Crown's first horse hauled by a hauler
+[06:28] P2 Crown finished a Cottage
+[06:28] P2 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[06:28] P2 Crown's scouts know: an enemy army of 120 (seen in the last 120 s), 1 enemy hall, tech barracks, foundry
+[06:29] P1 Crown got its first Horse
+[06:29] P2 Crown lays 1 wall pieces at its new hall (2 labourers on it)
+[06:33] P2 Crown lets the Crown's scouting Observation Balloon go (away past the leash)
+[06:33] P1 Crown's fight at 6:09 at home (unformed): 0 guns near, 0 set at contact, 0 fired in its first 10 s; killed 110, lost 0
+[06:39] P1 Crown got its first Horseman
+[06:42] P1 Crown finished a Powder Mill
+[06:43] P2 Crown lays 1 wall pieces at its new hall (2 labourers on it)
+[06:44] P2 Crown's plan: milestone: Church 1 (39 labourers, 2 halls, army 9 supply)
+[06:44] P2 Crown queued research: Socket Bayonet
+[06:46] P2 Crown queued research: Cavalry Charge
+[06:46] P1 Crown's first Officer mounted (Horseman)
+[06:46] P1 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[06:46] P1 Crown's scouts know: an enemy army of 180 (seen in the last 120 s), 0 enemy halls, tech foundry
+[06:48] P2 Crown's first gun crewman went out of a Foundry to fetch a gun's horse (no hauler free)
+[06:55] P1 Crown finished a Barracks
+[06:55] P1 Crown is expanding to fresh land (left at its best hall: 96%), 19 tiles from its main
+[06:56] P1 Crown found no wall plan for its new Town Hall (1 radii too small for its farms, 8 with a way in no palisade may close (e.g. (9, 28): Blocked.))
+  P1 Crown: earned 5700 gold total, has 37 + 75 powder | supply 58/68 | workers 37 | halls 2 | army (1030 value): 12 Musketeer, 2 Observation Balloon, 1 Horseman | kills +3 (6) losses +2 (5) | soil 41% 96% | saltpetre 81% 100% | efficiency 45%
+  P2 Crown: earned 6460 gold total, has 14 + 113 powder | supply 64/76 | workers 41 | halls 2 | army (380 value): 2 Horseman, 2 Horse, 3 Musketeer, 1 Gun Crewman | kills +2 (5) losses +3 (6) | soil 41% 87% | saltpetre 89% 99% | efficiency 47%
+[07:01] P2 Crown finished a Church
+[07:02] P1 Crown finished a Armoury
+[07:04] P2 Crown researched Socket Bayonet
+[07:05] P1 Crown queued research: Armour
+[07:05] P1 Crown queued research: Matchlock
+[07:05] P1 Crown queued research: Socket Bayonet
+[07:07] P2 Crown sends 2 Musketeers after the Crown's scouting Observation Balloon
+[07:08] P2 Crown finished a Cottage
+[07:09] P1 Crown's plan: party 2 hovers over the Farm: the basket fires
+[07:10] P1 Crown's plan: the first strike: party 2 over the Farm
+[07:11] P2 Crown sets a Horseman as a picket on the road 520 px out from its post
+[07:11] P2 Crown researched Cavalry Charge
+[07:11] P2 Crown finished a Barracks
+[07:11] P2 Crown queued research: Armour
+[07:12] P1 Crown's plan: party 2 pulls back home (the balloon is under fire)
+[07:13] P2 Crown's Horseman goes on to harass the workers (the scout found workers)
+[07:13] P2 Crown's scout found workers to hunt: it hands over to the raid
+[07:13] P1 Crown's plan: meets a raid worth 60 at its workers with 2 soldiers worth 120; the rest of its army plays on
+[07:14] P1 Crown goes down to its hall below as one body: the force there (60) razes what it holds, its army at home (60) is worth as much
+[07:17] P1 Crown's plan: party 1 is over (home)
+[07:18] P2 Crown posts a Labourer at the foot of the walled ramp to keep watch
+[07:19] P2 Crown got its first Field Cannon
+[07:21] P1 Crown finished a Town Hall (expansion)
+[07:22] P1 Crown finished a Cottage
+[07:22] P1 Crown's plan: party 3 forms: a balloon and 4 Musketeers
+[07:23] P2 Crown auto-refit: 1 upgrade ordered
+[07:24] P2 Crown scouted: NORMAL [a standard opening] (2 halls, 3 economy, 2 military buildings, 4 supply of army): OPTIMAL picks its build from this
+[07:24] P2 Crown's plan: optimal: reads NORMAL [a standard opening]: keeps Economy (what it plays already answers it)
+[07:25] P1 Crown sends 1 Musketeer after the Crown's scouting Horseman
+[07:26] P2 Crown lets the Crown's scouting Observation Balloon go (its hunters fell)
+[07:27] P2 Crown queued research: Prepared Charges
+[07:30] P2 Crown plans a walled expansion: 47 ways-in cells (radius 12), 7 building slots, 25 palisade, 2 gate
+[07:30] P2 Crown lays 1 wall pieces at its new hall (2 labourers on it)
+[07:31] P2 Crown sends 1 Horseman after the Crown's scouting Horseman
+[07:32] P1 Crown holds the top of its ramp: the force below (56) is more than its army at home (60) can beat, down at 73; the labourers there run up
+[07:32] P2 Crown saw an enemy Horseman (fast): raiders to watch for
+[07:32] P2 Crown moves its army inside the wall of its new hall where it is attacked: 5 musket spots 1-3 tiles behind the palisade, 1 guns behind them
+[07:36] P1 Crown's plan: milestone: Church 1 (38 labourers, 3 halls, army 14 supply)
+[07:36] P1 Crown trains 1 Musketeer first: enemy soldiers (60) at its labourers and too few of its own to meet them
+[07:36] P2 Crown moves its army inside the wall of its new hall where it is attacked: 5 musket spots 1-3 tiles behind the palisade, 1 guns behind them
+[07:38] P2 Crown's Horseman pulls back from Musketeer
+[07:42] P1 Crown lets the Crown's scouting Horseman go (away past the leash)
+[07:42] P2 Crown lets the Crown's scouting Horseman go (away past the leash)
+[07:43] P2 Crown plans palisade for an empty wall slot at its new hall (4 pieces, laid later)
+[07:49] P2 Crown finished a Cottage
+[07:50] P1 Crown moves its musket line to the cliff edge above its Town Hall: 2 spots on the high ground, the nearest 158 px from it
+[07:50] P1 Crown researched Armour
+[07:50] P1 Crown queued research: Shot Pouch
+[07:52] P1 Crown auto-refit: 1 upgrade ordered
+[07:56] P2 Crown researched Armour
+  P1 Crown: earned 7220 gold total, has 14 + 24 powder | supply 67/86 | workers 39 | halls 3 | army (1350 value): 15 Musketeer, 2 Observation Balloon, 1 Horseman, 2 Horse, 1 Guardsman | kills +5 (11) losses +6 (11) | soil 28% 92% 100% | saltpetre 74% 100% 100% | efficiency 22%
+  P2 Crown: earned 7980 gold total, has 1 + 78 powder | supply 68/92 | workers 47 | halls 2 | army (910 value): 3 Horseman, 8 Musketeer, 1 Field Cannon, 2 Horse | kills +6 (11) losses +5 (11) | soil 32% 79% | saltpetre 83% 92% | efficiency 64%
+[08:00] P1 Crown's fight at 7:20 at home (unformed): 0 guns near, 0 set at contact, 0 fired in its first 10 s; killed 60, lost 200
+[08:01] P2 Crown lays 7 wall pieces at its new hall (2 labourers on it)
+[08:02] P1 Crown's scouts know: an enemy army of 350 (seen in the last 120 s), 1 enemy hall, tech foundry
+[08:02] P2 Crown posts a Labourer at the foot of the walled ramp to keep watch
+[08:07] P1 Crown answers 1 of the enemy on its ground with 2
+[08:09] P1 Crown's plan: party 3 is over (too few could board)
+[08:10] P1 Crown's plan: party 4 forms: a balloon and 4 Musketeers
+[08:12] P1 Crown's plan: party 4 flies to the Farm (103 tiles)
+[08:12] P1 Crown finished a Church
+[08:12] P2 Crown's plan: trains a Drummer for its Marching Band (12 soldiers)
+[08:13] P2 Crown lays 8 wall pieces at its new hall (2 labourers on it)
+[08:13] P2 Crown's plan: trains a Fifer for its Marching Band (12 soldiers)
+[08:13] P2 Crown sent 1 soldier back to refit
+[08:13] P2 Crown queued research: Matchlock
+[08:13] P2 Crown: the soil around a Town Hall is running low (under 25%)
+[08:14] P2 Crown's plan: trains a Piper for its Marching Band (12 soldiers)
+[08:14] P2 Crown's Horseman pulls back from Officer
+[08:14] P2 Crown lays 8 wall pieces at its new hall (2 labourers on it)
+[08:15] P2 Crown's Horseman goes home (hurt)
+[08:16] P2 Crown lays 1 wall pieces at its new hall (2 labourers on it)
+[08:17] P1 Crown finished a Farm
+[08:17] P1 Crown: the soil around a Town Hall is running low (under 25%)
+[08:20] P1 Crown researched Matchlock
+[08:23] P1 Crown's plan: party 2 is over (home)
+[08:23] P2 Crown finished a Foundry
+[08:25] P1 Crown sets a Horseman as a picket on the road 520 px out from its post
+[08:27] P1 Crown finished a Powder Mill
+[08:31] P1 Crown auto-refit: 1 upgrade ordered
+[08:31] P2 Crown goes down with its army: no attack for 302 s on two halls and its army (770) is not behind (360)
+[08:34] P1 Crown is expanding to fresh land (left at its best hall: 100%), 18 tiles from its main
+[08:35] P1 Crown found no wall plan for its new Town Hall (8 radii too small for its farms, 1 with a way in no palisade may close (e.g. (32, 13): Blocked.))
+[08:35] P1 Crown's plan: trains a Drummer for its Marching Band (16 soldiers)
+[08:36] P2 Crown researched Prepared Charges
+[08:39] P2 Crown got its first Powder Wagon
+[08:40] P1 Crown researched Socket Bayonet
+[08:45] P1 Crown moves its musket line to the cliff edge above its Town Hall: 5 spots on the high ground, the nearest 158 px from it
+[08:47] P2 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[08:47] P2 Crown's scouts know: an enemy army of 360 (seen in the last 120 s), 2 enemy halls, tech barracks, foundry
+[08:48] P2 Crown's wave goes for the enemy hall at (27, 23) (19 tiles from its main, 0 walls by it)
+[08:48] P2 Crown's first attack goes out (18 supply, 2 Horsemen)
+[08:48] P2 Crown's wave sends 2 Horsemen ahead and to its flanks as a screen (2 out)
+[08:49] P2 Crown's screen rides home (the wave is home)
+[08:49] P1 Crown sends 1 Horseman after the Crown's scouting Labourer
+[08:50] P2 Crown's wave keeps with its guns on the march (6 men wait for them)
+[08:51] P2 Crown got its first Drummer
+[08:55] P1 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[08:55] P1 Crown's first pistol shot (Cuirassier)
+[08:55] P2 Crown finished a Barracks
+[08:56] P2 Crown the sentry backs away from a Horseman
+[08:56] P1 Crown killed the Crown's scouting Labourer at 8:56
+[08:57] P2 Crown finished a Town Hall (expansion)
+[08:57] P2 Crown's base layout at its new hall: 0 Cottage spots in 0 blocks at the back, 6 production rows' spots, 2 Farm and 1 Mill spots by the hall
+[08:57] P2 Crown finished a Cottage
+[08:58] P2 Crown moves its army inside the wall of its new hall where it is attacked: 1 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[08:59] P1 Crown finished a Town Hall (expansion)
+[08:59] P2 Crown's first Field Cannon with a team of 2 horses
+  P1 Crown: earned 8740 gold total, has 30 + 53 powder | supply 84/96 | workers 46 | halls 4 | army (1570 value): 15 Musketeer, 2 Observation Balloon, 1 Horseman, 3 Guardsman, 3 Cuirassier | kills +3 (14) losses +2 (13) | soil 20% 83% 100% 100% | saltpetre 71% 98% 100% 100% | efficiency 43%
+  P2 Crown: earned 10260 gold total, has 381 + 195 powder | supply 81/110 | workers 52 | halls 3 | army (890 value): 2 Cuirassier, 8 Musketeer, 1 Field Cannon, 1 Powder Wagon, 1 Drummer | kills +2 (13) losses +3 (14) | soil 24% 62% 100% | saltpetre 78% 85% 100% | efficiency 42%
+[09:00] P2 Crown lays 6 wall pieces at its new hall (2 labourers on it)
+[09:00] P1 Crown's plan: party 4 backs off: anti-air on the way (420 of it)
+[09:00] P2 Crown queued research: Shot Pouch
+[09:00] P1 Crown auto-refit: 4 upgrades ordered
+[09:00] P1 Crown scout lost on the way: it saw nothing to go on, will look again soon
+[09:00] P1 Crown posts a Labourer at the foot of the walled ramp to keep watch
+[09:04] P1 Crown's plan: party 4 pulls back home (the balloon is under fire)
+[09:05] P1 Crown researched Shot Pouch
+[09:07] P1 Crown's plan: milestone: Foundry 2 (46 labourers, 4 halls, army 30 supply)
+[09:07] P2 Crown finished a Cottage
+[09:08] P2 Crown's screen rider rides back (hurt)
+[09:09] P1 Crown sends 1 Horseman after the Crown's scouting Horseman
+[09:09] P2 Crown got its first Fifer
+[09:09] P1 Crown's plan: party 5 forms: a balloon and 4 Musketeers
+[09:10] P1 Crown moves its musket line to the cliff edge above its Town Hall: 5 spots on the high ground, the nearest 198 px from it
+[09:11] P1 Crown's balloon was shot down: 4 fell, 3 survived the fall
+[09:11] P1 Crown's plan: party 4: its balloon is down (by a musketeer, in its home)
+[09:11] P2 Crown moves its army inside the wall of its new hall where it is attacked: 1 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[09:12] P1 Crown's Musketeer comes home (out alone, too slow to harass)
+[09:12] P1 Crown's fight at 9:11 out (unformed): 0 guns near, 0 set at contact, 0 fired in its first 10 s; killed 0, lost 180
+[09:12] P1 Crown's Horseman goes on to harass the workers (the scout found workers)
+[09:12] P1 Crown's scout found workers to hunt: it hands over to the raid
+[09:13] P2 Crown's Horseman was killed and a horse bolted loose (the first: anyone's to catch)
+[09:13] P1 Crown killed the Crown's scouting Horseman at 9:13
+[09:13] P1 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[09:13] P2 Crown moves its army inside the wall of its new hall where it is attacked: 1 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[09:17] P1 Crown's plan: party 5 flies to the Farm (98 tiles, round the anti-air)
+[09:17] P1 Crown sees a push coming: 8 soldiers worth 480, 30 tiles from its nearest building, against 660 of army at home: it gets ready (soldiers before labourers, the balloons stay home, the army waits at its post)
+[09:17] P2 Crown finished a Cottage
+[09:17] P1 Crown caught a loose horse (its first; by a Labourer)
+[09:18] P1 Crown's scouts know: an enemy army of 650 (seen in the last 120 s), 1 enemy hall, tech foundry
+[09:18] P1 Crown finished a Cottage
+[09:19] P1 Crown's plan: trains a Fifer for its Marching Band (14 soldiers)
+[09:19] P1 Crown sent 1 soldier back to refit
+[09:19] P1 Crown queued research: Flintlock
+[09:19] P1 Crown queued research: Cavalry Charge
+[09:19] P2 Crown's wave sends 1 Horseman ahead and to its flanks as a screen (1 out)
+[09:20] P1 Crown's first gun crewman went out of a Foundry to fetch a gun's horse (no hauler free)
+[09:20] P1 Crown got its first Drummer
+[09:23] P1 Crown auto-refit: 2 upgrades ordered
+[09:23] P2 Crown's screen rider backs off from the enemy (1 near)
+[09:24] P2 Crown answers 2 of the enemy on its ground with 3
+[09:25] P2 Crown finished a Farm
+[09:25] P1 Crown finished a Farm
+[09:27] P2 Crown's plan: meets a raid worth 120 at its workers with 4 soldiers worth 250; the rest of its army plays on
+[09:27] P2 Crown's wave forms its line before the enemy army ahead (300): 11 muskets in 1 rank, 1 gun behind
+[09:28] P1 Crown goes down to its hall below as one body: the force there (436) razes what it holds, its army at home (530) is worth as much
+[09:28] P1 Crown moves its musket line to the cliff edge above its Town Hall: 5 spots on the high ground, the nearest 198 px from it
+[09:28] P2 Crown sends a Labourer to scout again (trip 5)
+[09:29] P2 Crown finished a Powder Mill
+[09:30] P1 Crown's plan: party 5 backs off: anti-air on the way (360 of it)
+[09:31] P1 Crown trains 3 Musketeers first: enemy soldiers (480) at its labourers and too few of its own to meet them
+[09:31] P1 Crown sends 2 labourers to mend its Town Hall under the line's fire
+[09:32] P2 Crown's fight at 9:11 out (unformed): 1 gun near, 0 set at contact, 0 fired in its first 10 s; killed 180, lost 130
+[09:33] P1 Crown's fight at 9:12 at home (unformed): 0 guns near, 0 set at contact, 0 fired in its first 10 s; killed 130, lost 0
+[09:34] P2 Crown's line has lost sight of the enemy it formed for: it marches on
+[09:35] P2 Crown's screen rider backs off from the enemy (1 near)
+[09:35] P2 Crown brings its guns up to shell the enemy hall over its wall
+[09:35] P2 Crown's wave meets the enemy before its line is formed: 9 muskets deploy into a line through the 2 already firing
+[09:36] P1 Crown holds the top of its ramp: the force below (609) is more than its army at home (530) can beat, down at 610; the labourers there run up
+[09:36] P2 Crown's screen pulls back to the line's flanks at contact
+[09:36] P2 Crown's screen rider rides down a worker on the flank
+[09:37] P1 Crown's plan: party 5 flies to the Farm (90 tiles, round the anti-air)
+[09:37] P1 Crown's Horseman pulls back from Horseman
+[09:38] P1 Crown got its first Fifer
+[09:39] P1 Crown moves its musket line to the cliff edge above its Town Hall: 8 spots on the high ground, the nearest 107 px from it
+[09:39] P2 Crown researched Matchlock
+[09:41] P1 Crown moves its musket line to the cliff edge above its Town Hall: 5 spots on the high ground, the nearest 198 px from it
+[09:44] P1 Crown researched Cavalry Charge
+[09:45] P1 Crown's plan: party 5 backs off: anti-air on the way (240 of it)
+[09:45] P2 Crown finished a Barracks
+[09:45] P1 Crown's picket sees a force coming (120: 2 soldiers) and rides back to the post
+[09:46] P1 Crown answers 2 of the enemy on its ground with 3
+[09:46] P1 Crown sends a Labourer to finish its Powder Mill (nobody was working on it)
+[09:46] P1 Crown's Fifer: solo
+[09:48] P1 Crown moves its musket line to the cliff edge above its Town Hall: 9 spots on the high ground, the nearest 170 px from it
+[09:48] P1 Crown's Horseman pulls back from Horseman
+[09:48] P2 Crown scout under guard (Horseman), backing out of range
+[09:49] P2 Crown's plan: trains a Fifer for its Marching Band (14 soldiers)
+[09:49] P2 Crown queued research: Flintlock
+[09:50] P1 Crown's Horseman goes home (hurt)
+[09:51] P2 Crown's screen rider rides back (hurt)
+[09:52] P1 Crown's plan: party 5 flies to the Farm (91 tiles, round the anti-air)
+[09:52] P1 Crown moves its musket line to the cliff edge above its Town Hall: 7 spots on the high ground, the nearest 175 px from it
+[09:54] P1 Crown moves its musket line to the cliff edge above its Town Hall: 10 spots on the high ground, the nearest 152 px from it
+[09:54] P1 Crown finished a Foundry
+[09:56] P1 Crown's scout rides home (chased)
+[09:56] P1 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[09:56] P1 Crown moves its musket line to the cliff edge above its Town Hall: 9 spots on the high ground, the nearest 145 px from it
+[09:57] P2 Crown got its first Piper
+  P1 Crown: earned 10260 gold total, has 1 + 1 powder | supply 89/104 | workers 43 | halls 4 | army (1485 value): 11 Musketeer, 1 Observation Balloon, 4 Guardsman, 2 Horseman, 3 Cuirassier, 1 Gun Crewman, 1 Drummer, 1 Fifer, 1 Horse | kills +6 (20) losses +13 (26) | soil 16% 70% 100% 100% | saltpetre 68% 94% 100% 100% | efficiency 17%
+  P2 Crown: earned 12540 gold total, has 51 + 210 powder | supply 99/126 | workers 62 | halls 3 | army (1105 value): 1 Field Cannon, 4 Musketeer, 2 Cuirassier, 1 Powder Wagon, 1 Drummer, 5 Guardsman, 2 Horse, 1 Piper | kills +13 (26) losses +6 (20) | soil 7% 54% 100% | saltpetre 74% 78% 97% | efficiency 52%
+[10:00] P1 Crown sends 2 Musketeers after the Crown's scouting Labourer
+[10:01] P2 Crown's Drummer: solo
+[10:03] P2 Crown finished a Cottage
+[10:03] P1 Crown moves its musket line to the cliff edge above its Town Hall: 9 spots on the high ground, the nearest 75 px from it
+[10:04] P1 Crown's first horse hauled by a hauler
+[10:04] P1 Crown got its first Powder Wagon
+[10:05] P1 Crown moves its musket line to the cliff edge above its Town Hall: 8 spots on the high ground, the nearest 67 px from it
+[10:05] P1 Crown's Drummer: solo
+[10:06] P1 Crown got its first Missionary
+[10:07] P2 Crown finished a Farm
+[10:07] P1 Crown moves its musket line to the cliff edge above its Town Hall: 8 spots on the high ground, the nearest 133 px from it
+[10:07] P2 Crown's line has won the field: it forms up again and goes on
+[10:08] P2 Crown's wave strung out on the march: 5 men 5.0 tiles apart close up before going on
+[10:09] P2 Crown sends a Musketeer home (units/answer: its time is up)
+[10:10] P2 Crown scout driven off by the enemy's guns: it saw nothing to go on, will look again soon
+[10:10] P2 Crown could not see the enemy [the scout was driven off] (the scout was driven off by the enemy's guns before it saw the base): that proves nothing; no army for it, keeps to Economy and looks again soon
+[10:12] P1 Crown killed the Crown's scouting Labourer at 10:12
+[10:18] P2 Crown's wave goes on together (2.2 tiles apart)
+[10:18] P1 Crown researched Flintlock
+[10:18] P2 Crown finished a Barracks
+[10:19] P1 Crown sends 2 Musketeers after the Crown's scouting Drummer
+[10:19] P1 Crown sends a Horseman to scout again (trip 5)
+[10:19] P1 Crown's wave goes for the enemy hall at (67, 70) (30 tiles from its main, 0 walls by it)
+[10:19] P1 Crown's first attack goes out (18 supply, 2 Horsemen)
+[10:20] P1 Crown's wave sends 2 Horsemen ahead and to its flanks as a screen (2 out)
+[10:20] P1 Crown breaks in at a palisade: down in ~3 s (63 dps on it) against 0 dps of fire, 0 menders
+[10:21] P2 Crown's wave forms its line before the enemy army ahead (840): 7 muskets in 1 rank, 1 gun behind (its screen saw it 399 px off)
+[10:22] P1 Crown lets the Crown's scouting Drummer go (its friends are near)
+[10:22] P2 Crown researched Shot Pouch
+[10:24] P1 Crown's screen rider backs off from the enemy (2 near)
+[10:24] P1 Crown's wave forms its line before the enemy army ahead (120): 10 muskets in 1 rank, 0 guns behind (its screen saw it 708 px off)
+[10:24] P2 Crown's plan: meets a raid worth 60 at its workers with 2 soldiers worth 120; the rest of its army plays on
+[10:25] P2 Crown's fight at 9:46 out (unformed): 1 gun near, 0 set at contact, 1 fired in its first 10 s; killed 170, lost 410
+[10:26] P1 Crown's plan: trains a Piper for its Marching Band (20 soldiers)
+[10:27] P2 Crown moves its army inside the wall of its new hall where it is attacked: 3 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[10:28] P1 Crown's Missionary raised a fallen Musketeer
+[10:29] P2 Crown queued research: Caplock
+[10:31] P1 Crown's Horseman goes on to harass the workers (the scout found workers)
+[10:31] P1 Crown's scout found workers to hunt: it hands over to the raid
+[10:31] P2 Crown moves its army inside the wall of its new hall where it is attacked: 4 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[10:33] P2 Crown moves its army inside the wall of its new hall where it is attacked: 5 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[10:34] P2 Crown's wave sends 1 Horseman ahead and to its flanks as a screen (1 out)
+[10:34] P2 Crown's screen pulls back to the line's flanks at contact
+[10:34] P1 Crown finished a Powder Mill
+[10:34] P2 Crown sends 1 Musketeer after the Crown's scouting Horseman
+[10:35] P1 Crown's Horseman pulls back from Musketeer
+[10:35] P2 Crown moves its army inside the wall of its new hall where it is attacked: 3 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[10:35] P2 Crown moves its army inside the wall of its new hall where it is attacked: 3 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[10:38] P1 Crown's screen pulls back to the line's flanks at contact
+[10:38] P2 Crown moves its army inside the wall of its new hall where it is attacked: 4 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[10:38] P2 Crown sees a push coming: 5 soldiers worth 300, 1 tiles from its nearest building, against 480 of army at home: it gets ready (soldiers before labourers, the balloons stay home, the army waits at its post)
+[10:39] P2 Crown's fight at 10:25 at home (unformed): 1 gun near, 1 set at contact, 0 fired in its first 10 s; killed 0, lost 110
+[10:39] P1 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[10:39] P1 Crown's scouts know: an enemy army of 830 (seen in the last 120 s), 1 enemy hall, tech foundry, barracks
+[10:40] P1 Crown finished a Cottage
+[10:40] P2 Crown moves its army inside the wall of its new hall where it is attacked: 4 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[10:40] P1 Crown scouted: DEFENSIVE [a walled ramp that kept the scout out] (a wall shut the scout out (38 wall pieces seen)): OPTIMAL picks its build from this
+[10:40] P1 Crown's plan: Siege push, a build order of 0 steps from here (scripts/ai_crown.gd)
+[10:40] P1 Crown's plan: optimal: reads DEFENSIVE [a walled ramp that kept the scout out]: picks Siege push (a siege to break its defences)
+[10:40] P1 Crown posts a Labourer at the foot of the walled ramp to keep watch
+[10:42] P2 Crown moves its army inside the wall of its new hall where it is attacked: 4 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[10:44] P1 Crown got its first Piper
+[10:45] P2 Crown sends 2 labourers to mend its Palisade under the line's fire
+[10:46] P1 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[10:47] P2 Crown lets the Crown's scouting Horseman go (away past the leash)
+[10:49] P2 Crown moves its army inside the wall of its new hall where it is attacked: 2 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[10:49] P2 Crown: the soil around a Town Hall is spent (barren: its farms pay nothing)
+[10:50] P1 Crown's fight at 9:42 at home (unformed): 0 guns near, 0 set at contact, 0 fired in its first 10 s; killed 520, lost 230
+[10:50] P2 Crown sends 2 Musketeers after the Crown's scouting Observation Balloon
+[10:51] P1 Crown's plan: party 5 hovers over the Farm: the basket fires
+[10:51] P1 Crown moves its musket line to the cliff edge above its Town Hall: 5 spots on the high ground, the nearest 198 px from it
+[10:51] P2 Crown's wave sends 1 Horseman ahead and to its flanks as a screen (3 out)
+[10:52] P1 Crown's scout rides home (chased)
+[10:52] P1 Crown's picket sees a force coming (360: 6 soldiers) and rides back to the post
+[10:52] P2 Crown's screen rider rides down a Cuirassier on the flank
+[10:53] P1 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[10:53] P1 Crown's scout rides home (chased)
+[10:53] P1 Crown goes down to its hall below as one body: the force there (360) razes what it holds, its army at home (422) is worth as much
+[10:54] P1 Crown's screen rider rides down a Guardsman on the flank
+[10:54] P2 Crown finished a Cottage
+[10:55] P1 Crown's plan: the first kill of the balloon harass: Labourer
+[10:55] P1 Crown holds the top of its ramp: the force below (396) is more than its army at home (357) can beat, down at 397; the labourers there run up
+[10:55] P2 Crown holds its natural's gate: the force outside (257) is too strong to go out to with its army at home (120), out at 335; the labourers run in behind the line
+[10:56] P1 Crown auto-refit: 1 upgrade ordered
+[10:56] P2 Crown moves its army inside the wall of its new hall where it is attacked: 2 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[10:56] P1 Crown's Horseman was killed and a horse bolted loose (the first: anyone's to catch)
+[10:57] P1 Crown's screen rider is lost (1 lost)
+[10:57] P1 Crown's wave sends 1 Horseman ahead and to its flanks as a screen (2 out)
+[10:58] P1 Crown queued research: Caplock
+[10:58] P1 Crown's siege push: trains a Field Cannon
+[10:59] P2 Crown moves its army inside the wall of its new hall where it is attacked: 2 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[10:59] P2 Crown auto-refit: 1 upgrade ordered
+  P1 Crown: earned 11780 gold total, has 46 + 6 powder | supply 96/112 | workers 42 | halls 4 | army (2155 value): 12 Musketeer, 1 Observation Balloon, 7 Guardsman, 5 Cuirassier, 1 Drummer, 1 Fifer, 1 Horseman, 1 Powder Wagon, 1 Missionary, 1 Piper, 1 Armoured Officer, 2 Horse, 1 Gun Crewman | kills +10 (30) losses +6 (32) | soil 16% 58% 100% 96% | saltpetre 63% 87% 100% 100% | efficiency 31%
+  P2 Crown: earned 14700 gold total, has 13 + 170 powder | supply 115/142 | workers 61 | halls 3 | army (1745 value): 1 Field Cannon, 1 Musketeer, 4 Cuirassier, 1 Powder Wagon, 1 Drummer, 15 Guardsman, 3 Horse, 1 Piper, 1 Armoured Officer | kills +6 (32) losses +10 (30) | soil 0% 41% 96% | saltpetre 68% 75% 91% | efficiency 42%
+[11:02] P1 Crown's raid breaks in at the palisade in the way: down in ~6 s (0 menders, 0 dps of fire on it)
+[11:02] P1 Crown's screen rider rides back (hurt)
+[11:02] P1 Crown's Horseman pulls back from Musketeer
+[11:03] P2 Crown auto-refit: 1 upgrade ordered
+[11:03] P1 Crown's raid finds the way to the workers shut (the palisade would take ~13 s (0 menders) under 7 dps of fire): it rides home and comes again later
+[11:04] P1 Crown's Fifer: solo
+[11:05] P1 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[11:05] P1 Crown auto-refit: 1 upgrade ordered
+[11:06] P2 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[11:06] P2 Crown's scouts know: an enemy army of 840 (seen in the last 120 s), 3 enemy halls, tech barracks, foundry
+[11:06] P2 Crown sends 2 labourers to mend its Barracks under the line's fire
+[11:07] P1 Crown's screen rider rides down a hurt Guardsman on the flank
+[11:08] P2 Crown's fight at 10:39 out (unformed): 1 gun near, 1 set at contact, 1 fired in its first 10 s; killed 545, lost 560
+[11:08] P1 Crown's plan: party 5 pulls back home (the balloon is under fire)
+[11:08] P2 Crown's Piper: solo
+[11:11] P2 Crown finished a Cottage
+[11:12] P1 Crown's first Powder Wagon with a team of 2 horses
+[11:13] P1 Crown's screen rider rides back (hurt)
+[11:13] P2 Crown's screen rider rides down a hurt Cuirassier on the flank
+[11:13] P2 Crown sets a Horseman as a picket on the road 520 px out from its post
+[11:13] P2 Crown's picket sees a force coming (300: 5 soldiers) and rides back to the post
+[11:14] P1 Crown's Powder Wagon exploded (119 shots aboard)
+[11:14] P1 Crown's screen rider is lost (2 lost)
+[11:14] P1 Crown's wave sends 1 Horseman ahead and to its flanks as a screen (1 out)
+[11:14] P1 Crown's screen pulls back to the line's flanks at contact
+[11:14] P2 Crown's screen rides home (the wave is home)
+[11:16] P1 Crown's Horseman pulls back from Musketeer
+[11:17] P1 Crown answers 3 of the enemy on its ground with 5
+[11:17] P2 Crown sends 2 labourers to mend its Barracks under the line's fire
+[11:18] P2 Crown auto-refit: 1 upgrade ordered
+[11:20] P1 Crown finished a Cottage
+[11:20] P2 Crown lets the Crown's scouting Observation Balloon go (the chase took too long)
+[11:20] P2 Crown researched Flintlock
+[11:22] P1 Crown's screen rider rides down a Guardsman on the flank
+[11:22] P1 Crown finished a Barracks
+[11:23] P2 Crown answers 4 of the enemy on its ground with 6
+[11:26] P1 Crown's Drummer: solo
+[11:30] P1 Crown's screen rides home (the wave is home)
+[11:32] P1 Crown's Horseman goes home (driven back too often)
+[11:32] P1 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[11:33] P2 Crown auto-refit: 1 upgrade ordered
+[11:34] P1 Crown got its first Field Cannon
+[11:38] P1 Crown's plan: meets a raid worth 53 at its workers with 2 soldiers worth 120; the rest of its army plays on
+[11:38] P1 Crown pulls back from the palisade: down in ~10 s, too dear under 0 dps of fire (21 dps on it)
+[11:39] P2 Crown finished a Barracks
+[11:40] P1 Crown answers 2 of the enemy on its ground with 3
+[11:42] P2 Crown the push it saw coming is gone or held: back to its plan
+[11:43] P2 Crown's plan: meets a raid worth 97 at its workers with 4 soldiers worth 232; the rest of its army plays on
+[11:43] P2 Crown's fight at 11:08 at home (unformed): 0 guns near, 0 set at contact, 0 fired in its first 10 s; killed 480, lost 590
+[11:44] P2 Crown's wave sends 3 Horsemen ahead and to its flanks as a screen (3 out)
+[11:44] P2 Crown's screen pulls back to the line's flanks at contact
+[11:44] P2 Crown holds its natural's gate: the force outside (97) is too strong to go out to with its army at home (47), out at 127; the labourers run in behind the line
+[11:45] P2 Crown's scout rides home (chased)
+[11:46] P1 Crown's siege push: trains a Field Cannon
+[11:46] P2 Crown's screen rider rides down a worker on the flank
+[11:46] P2 Crown moves its army inside the wall of its new hall where it is attacked: 1 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[11:47] P1 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[11:48] P2 Crown plans a walled expansion: 50 ways-in cells (radius 11), 7 building slots, 29 palisade, 1 gate
+[11:48] P1 Crown's siege push: trains a Field Cannon
+[11:48] P1 Crown researched Caplock
+[11:49] P2 Crown lays 6 wall pieces at its new hall (2 labourers on it)
+[11:49] P2 Crown auto-refit: 1 upgrade ordered
+[11:51] P1 Crown the push it saw coming is gone or held: back to its plan
+[11:51] P1 Crown moves its musket line to the cliff edge above its Town Hall: 2 spots on the high ground, the nearest 158 px from it
+[11:54] P2 Crown auto-refit: 8 upgrades ordered
+[11:54] P2 Crown lays 8 wall pieces at its new hall (2 labourers on it)
+[11:54] P1 Crown's scouts know: an enemy army of 1130 (seen in the last 120 s), 1 enemy hall, tech foundry, barracks
+[11:55] P2 Crown lays 7 wall pieces at its new hall (2 labourers on it)
+[11:56] P1 Crown auto-refit: 1 upgrade ordered
+[11:56] P1 Crown scouted: NORMAL [a standard opening] (2 halls, 4 economy, 4 military buildings, 17 supply of army): OPTIMAL picks its build from this
+[11:56] P1 Crown's plan: optimal: reads NORMAL [a standard opening]: keeps Siege push (what it plays already answers it)
+[11:57] P2 Crown moves its army inside the wall of its new hall where it is attacked: 1 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[11:59] P2 Crown moves its army inside the wall of its new hall where it is attacked: 1 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[12:00] P2 Crown sees a push coming: 4 soldiers worth 350, 5 tiles from its nearest building, against 300 of army at home: it gets ready (soldiers before labourers, the balloons stay home, the army waits at its post)
+  P1 Crown: earned 13300 gold total, has 2 + 24 powder | supply 99/120 | workers 40 | halls 4 | army (1875 value): 8 Musketeer, 1 Observation Balloon, 10 Guardsman, 3 Cuirassier, 1 Drummer, 1 Fifer, 2 Horseman, 2 Horse, 1 Field Cannon, 2 Gun Crewman | kills +18 (48) losses +14 (46) | soil 16% 45% 100% 92% | saltpetre 61% 80% 99% 100% | efficiency 27%
+  P2 Crown: earned 16980 gold total, has 6 + 165 powder | supply 117/150 | workers 60 | halls 3 | army (2055 value): 2 Field Cannon, 7 Cuirassier, 1 Powder Wagon, 1 Drummer, 1 Piper, 17 Guardsman, 2 Horse | kills +14 (46) losses +18 (48) | soil 0% 28% 83% | saltpetre 62% 69% 84% | efficiency 46%
+[12:01] P1 Crown's fight at 10:50 out (unformed): 0 guns near, 0 set at contact, 0 fired in its first 10 s; killed 1270, lost 1140
+[12:03] P2 Crown auto-refit: 1 upgrade ordered
+[12:04] P2 Crown moves its army inside the wall of its new hall where it is attacked: 1 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[12:07] P2 Crown's screen rider rides back (hurt)
+[12:08] P2 Crown's wave sends 1 Horseman ahead and to its flanks as a screen (3 out)
+[12:08] P2 Crown's first keg hauled by a hauler
+[12:09] P2 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[12:09] P1 Crown's plan: meets a raid worth 141 at its workers with 4 soldiers worth 230; the rest of its army plays on
+[12:10] P2 Crown researched Caplock
+[12:11] P2 Crown's fight at 11:43 out (unformed): 0 guns near, 0 set at contact, 0 fired in its first 10 s; killed 175, lost 180
+[12:11] P1 Crown moves its musket line to the cliff edge above its Town Hall: 2 spots on the high ground, the nearest 158 px from it
+[12:12] P1 Crown finished a Farm
+[12:12] P1 Crown's plan: party 5 hovers over the attack at home: the basket fires down
+[12:14] P1 Crown holds the top of its ramp: the force below (543) is more than its army at home (499) can beat, down at 544; the labourers there run up
+[12:16] P2 Crown's screen rider rides down a hurt Musketeer on the flank
+[12:17] P2 Crown finished a Cottage
+[12:17] P1 Crown goes down to its hall below as one body: the force there (492) razes what it holds, its army at home (499) is worth as much
+[12:17] P1 Crown musters at its hall: the force at its buildings (492) is more than its army at home (499) can beat one by one; it gathers out of reach and fights there as one
+[12:20] P2 Crown's screen rider rides back (hurt)
+[12:21] P1 Crown fights as one at its hall: 520 gathered (8 of 10 soldiers) against 480
+[12:22] P1 Crown meets the force at its buildings with a line: 5 muskets facing it, 0 guns behind
+[12:22] P1 Crown lost a Farm to P2 Crown (musketeer)
+[12:22] P1 Crown's plan: party 5 is over (home)
+[12:27] P2 Crown's wave sends 1 Horseman ahead and to its flanks as a screen (3 out)
+[12:27] P2 Crown: the soil around a Town Hall is running low (under 25%)
+[12:27] P2 Crown lays 8 wall pieces at its new hall (2 labourers on it)
+[12:27] P2 Crown's plan: trains a Drummer for its Marching Band (23 soldiers)
+[12:27] P2 Crown queued research: Gunner's Quadrant
+[12:29] P2 Crown lays 1 wall pieces at its new hall (2 labourers on it)
+[12:29] P2 Crown's plan: trains a Fifer for its Marching Band (23 soldiers)
+[12:29] P2 Crown's screen rider rides down a Guardsman on the flank
+[12:31] P1 Crown auto-refit: 4 upgrades ordered
+[12:34] P2 Crown finished a Barracks
+[12:35] P2 Crown caught a loose horse (its first; by a Piper)
+[12:35] P1 Crown sees a push coming: 15 soldiers worth 900, 7 tiles from its nearest building, against 1480 of army at home: it gets ready (soldiers before labourers, the balloons stay home, the army waits at its post)
+[12:36] P1 Crown's scout rides home (chased)
+[12:40] P2 Crown's Horseman goes on to harass the workers (out alone)
+[12:40] P2 Crown's Horseman goes home (hurt)
+[12:40] P2 Crown's Piper: solo
+[12:41] P1 Crown's raid breaks in at the palisade in the way: down in ~6 s (0 menders, 0 dps of fire on it)
+[12:44] P1 Crown fights as one at its hall: 860 gathered (10 of 10 soldiers) against 796
+[12:47] P1 Crown lost a Town Hall to P2 Crown (cannon)
+[12:47] P1 Crown lost a Town Hall at (25, 21): that ground waits 240 s and then only with no enemy there
+[12:47] P2 Crown's wave goes for the enemy hall at (29, 3) (18 tiles from its main, 0 walls by it)
+[12:47] P1 Crown meets the force at its buildings with a line: 4 muskets facing it, 0 guns behind
+[12:48] P1 Crown's siege push: stays home: an enemy force (960) is at our buildings
+[12:49] P1 Crown's plan: meets a raid worth 123 at its workers with 5 soldiers worth 273; the rest of its army plays on
+[12:49] P1 Crown auto-refit: 2 upgrades ordered
+[12:49] P1 Crown lost a Farm to P2 Crown (musketeer)
+[12:50] P1 Crown goes down to its hall below as one body: the force there (620) razes what it holds, its army at home (788) is worth as much
+[12:50] P1 Crown moves its musket line to the cliff edge above its Town Hall: 2 spots on the high ground, the nearest 67 px from it
+[12:51] P2 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[12:51] P2 Crown's scouts know: an enemy army of 1360 (seen in the last 120 s), 2 enemy halls, tech barracks, foundry
+[12:51] P2 Crown finished a Town Hall (expansion)
+[12:51] P2 Crown auto-refit: 1 upgrade ordered
+[12:52] P2 Crown's base layout at its new hall: 0 Cottage spots in 0 blocks at the back, 3 production rows' spots, 2 Farm and 1 Mill spots by the hall
+[12:52] P1 Crown moves its musket line to the cliff edge above its Town Hall: 2 spots on the high ground, the nearest 68 px from it
+[12:54] P2 Crown brings its guns up to shell the enemy hall over its wall
+[12:57] P1 Crown moves its musket line to the cliff edge above its Powder Mill: 5 spots on the high ground, the nearest 90 px from it
+[12:58] P1 Crown sends 3 labourers to mend its Powder Mill under the line's fire
+  P1 Crown: earned 14440 gold total, has 0 + 3 powder | supply 103/110 | workers 38 | halls 3 | army (2225 value): 6 Musketeer, 10 Guardsman, 1 Observation Balloon, 2 Cuirassier, 1 Drummer, 1 Fifer, 2 Horseman, 3 Field Cannon, 2 Horse, 1 Powder Wagon, 2 Armoured Officer | kills +10 (58) losses +13 (59) | soil 16% 37% 87% | saltpetre 55% 74% 100% | efficiency 24%
+  P2 Crown: earned 18500 gold total, has 48 + 282 powder | supply 121/168 | workers 63 | halls 4 | army (1975 value): 2 Field Cannon, 1 Powder Wagon, 1 Piper, 13 Guardsman, 4 Cuirassier, 1 Horseman, 2 Musketeer, 3 Horse, 1 Drummer, 2 Armoured Officer | kills +13 (59) losses +10 (58) | soil 0% 20% 75% 100% | saltpetre 56% 62% 77% 100% | efficiency 44%
+[13:01] P1 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[13:05] P1 Crown calls its menders off (2 of its menders died there)
+[13:05] P1 Crown lost a Powder Mill to P2 Crown (musketeer)
+[13:06] P1 Crown plans a walled expansion: 32 ways-in cells (radius 16), 7 building slots, 11 palisade, 2 gate
+[13:06] P1 Crown moves its musket line to the cliff edge above its Farm: 5 spots on the high ground, the nearest 88 px from it
+[13:08] P1 Crown finished a Cottage
+[13:08] P1 Crown moves its musket line to the cliff edge above its Town Hall: 4 spots on the high ground, the nearest 67 px from it
+[13:09] P2 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[13:10] P1 Crown's scouts know: an enemy army of 890 (seen in the last 120 s), 1 enemy hall, tech foundry, barracks
+[13:10] P1 Crown moves its musket line to the cliff edge above its Farm: 4 spots on the high ground, the nearest 88 px from it
+[13:11] P1 Crown dropped a Barracks: nobody was coming to start it (refunded)
+[13:11] P1 Crown auto-refit: 6 upgrades ordered
+[13:11] P1 Crown's raid finds the way to the workers shut (it hardly scratched the palisade in 30 s): it rides home and comes again later
+[13:13] P1 Crown answers 3 of the enemy on its ground with 3
+[13:19] P1 Crown the push it saw coming is gone or held: back to its plan
+[13:22] P1 Crown lost a Cottage to P2 Crown (musketeer)
+[13:22] P1 Crown plans palisade for an empty wall slot at its new hall (2 pieces, laid later)
+[13:22] P2 Crown auto-refit: 2 upgrades ordered
+[13:25] P1 Crown's Fifer: solo
+[13:27] P2 Crown's line has won the field: it forms up again and goes on
+[13:27] P2 Crown researched Gunner's Quadrant
+[13:28] P1 Crown presses its lead: 930 of army against the 710 it reckons the enemy has: the push goes now without its full kit (3 guns)
+[13:28] P2 Crown's wave strung out on the march: 7 men 6.5 tiles apart close up before going on
+[13:33] P2 Crown's Horseman goes on to harass the workers (the scout found workers)
+[13:33] P2 Crown's scout found workers to hunt: it hands over to the raid
+[13:33] P2 Crown's wave goes on together (2.1 tiles apart)
+[13:34] P2 Crown's screen pulls back to the line's flanks at contact
+[13:34] P2 Crown's wave keeps with its guns on the march (7 men wait for them)
+[13:35] P1 Crown sends 2 labourers to mend its Farm under the line's fire
+[13:35] P2 Crown's Horseman goes on to harass the workers (the scout found workers)
+[13:35] P2 Crown's scout found workers to hunt: it hands over to the raid
+[13:36] P2 Crown finished a Cottage
+[13:37] P1 Crown sends a Labourer to finish its Cottage (nobody was working on it)
+[13:38] P2 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[13:39] P2 Crown's Horseman pulls back from Horseman
+[13:39] P2 Crown finished a Farm
+[13:39] P2 Crown's Horseman pulls back from Horseman
+[13:40] P1 Crown answers 1 of the enemy on its ground with 2
+[13:44] P2 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[13:44] P2 Crown auto-refit: 1 upgrade ordered
+[13:49] P2 Crown's plan: trains a Drummer for its Marching Band (30 soldiers)
+[13:50] P2 Crown's plan: trains a Fifer for its Marching Band (30 soldiers)
+[13:50] P2 Crown's Horseman goes home (hurt)
+[13:52] P2 Crown plans palisade for an empty wall slot at its new hall (4 pieces, laid later)
+[13:52] P2 Crown plans palisade for an empty wall slot at its new hall (4 pieces, laid later)
+[13:52] P2 Crown plans palisade for an empty wall slot at its new hall (4 pieces, laid later)
+[13:52] P2 Crown plans palisade for an empty wall slot at its new hall (2 pieces, laid later)
+[13:52] P2 Crown lays 1 wall pieces at its new hall (2 labourers on it)
+[13:52] P2 Crown's screen pulls back to the line's flanks at contact
+[13:52] P2 Crown auto-refit: 1 upgrade ordered
+[13:55] P1 Crown's Missionary raised a fallen Musketeer
+[13:55] P2 Crown finished a Powder Mill
+[13:59] P2 Crown's Horseman pulls back from Horseman
+[14:00] P2 Crown sets a Horseman as a picket on the road 520 px out from its post
+  P1 Crown: earned 14820 gold total, has 13 + 0 powder | supply 101/110 | workers 30 | halls 3 | army (2710 value): 6 Musketeer, 10 Guardsman, 1 Observation Balloon, 6 Cuirassier, 1 Drummer, 1 Fifer, 2 Horseman, 3 Armoured Officer, 3 Field Cannon, 1 Powder Wagon, 1 Missionary, 2 Horse, 1 Officer | kills +11 (69) losses +9 (68) | soil 16% 32% 87% | saltpetre 50% 70% 99% | efficiency 20%
+  P2 Crown: earned 20780 gold total, has 4 + 259 powder | supply 131/176 | workers 63 | halls 4 | army (2385 value): 2 Field Cannon, 1 Powder Wagon, 1 Piper, 7 Cuirassier, 17 Guardsman, 2 Horseman, 2 Musketeer, 1 Drummer, 1 Armoured Officer, 1 Horse, 1 Fifer | kills +9 (68) losses +11 (69) | soil 0% 7% 62% 100% | saltpetre 50% 57% 70% 100% | efficiency 34%
+[14:03] P2 Crown's plan: trains a Piper for its Marching Band (31 soldiers)
+[14:03] P1 Crown answers 1 of the enemy on its ground with 2
+[14:03] P2 Crown lays 8 wall pieces at its new hall (2 labourers on it)
+[14:04] P2 Crown's screen rider backs off from the enemy (3 near)
+[14:04] P2 Crown's wave forms its line before the enemy army ahead (180): 19 muskets in 2 ranks, 2 guns behind (its screen saw it 852 px off)
+[14:05] P2 Crown auto-refit: 1 upgrade ordered
+[14:05] P2 Crown lays 5 wall pieces at its new hall (2 labourers on it)
+[14:06] P1 Crown plans palisade for an empty wall slot at its new hall (4 pieces, laid later)
+[14:06] P1 Crown plans palisade for an empty wall slot at its new hall (4 pieces, laid later)
+[14:06] P1 Crown plans palisade for an empty wall slot at its new hall (3 pieces, laid later)
+[14:06] P1 Crown plans palisade for an empty wall slot at its new hall (2 pieces, laid later)
+[14:06] P1 Crown plans palisade for an empty wall slot at its new hall (2 pieces, laid later)
+[14:06] P1 Crown plans palisade for an empty wall slot at its new hall (2 pieces, laid later)
+[14:06] P2 Crown's scouts know: an enemy army of 1830 (seen in the last 120 s), 2 enemy halls, tech barracks, foundry
+[14:08] P2 Crown's screen pulls back to the line's flanks at contact
+[14:09] P2 Crown's plan: meets a raid worth 120 at its workers with 5 soldiers worth 290; the rest of its army plays on
+[14:09] P2 Crown got its first Missionary
+[14:09] P2 Crown moves its army inside the wall of its new hall where it is attacked: 1 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[14:10] P2 Crown sends 2 labourers to mend its Palisade under the line's fire
+[14:12] P2 Crown's screen rider rides back (hurt)
+[14:12] P2 Crown's wave sends 1 Horseman ahead and to its flanks as a screen (3 out)
+[14:15] P2 Crown finished a Cottage
+[14:15] P1 Crown's scout rides home (chased)
+[14:15] P1 Crown posts a Labourer at the foot of the walled ramp to keep watch
+[14:15] P1 Crown goes down with its army: its army (1835, 42 supply) is worth 2.4 times the enemy army it knows (770)
+[14:16] P1 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[14:16] P1 Crown's plan: party 6 forms: a balloon and 4 Musketeers
+[14:16] P1 Crown presses its lead: 1290 of army against the 770 it reckons the enemy has: the push goes now without its full kit (3 guns)
+[14:16] P1 Crown's siege push: stays home: an enemy force was at our buildings 48 s ago
+[14:16] P2 Crown finished a Farm
+[14:17] P1 Crown's fight at 12:01 at home (unformed): 1 gun near, 0 set at contact, 0 fired in its first 10 s; killed 1360, lost 2000
+[14:18] P2 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[14:19] P1 Crown auto-refit: 1 upgrade ordered
+[14:22] P2 Crown auto-refit: 2 upgrades ordered
+[14:23] P1 Crown's plan: meets a raid worth 28 at its workers with 2 soldiers worth 102; the rest of its army plays on
+[14:23] P1 Crown's plan: party 6 flies to the Farm (80 tiles)
+[14:24] P1 Crown sends 1 Horseman after the Crown's scouting Horseman
+[14:24] P1 Crown's scout rides home (chased)
+[14:25] P1 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[14:26] P1 Crown's scouts know: an enemy army of 830 (seen in the last 120 s), 1 enemy hall, tech foundry, barracks
+[14:28] P1 Crown's raid breaks in at the palisade in the way: down in ~3 s (0 menders, 0 dps of fire on it)
+[14:28] P2 Crown holds its natural's gate: the force outside (126) is too strong to go out to with its army at home (130), out at 165; the labourers run in behind the line
+[14:29] P1 Crown sends a Labourer to finish its Cottage (nobody was working on it)
+[14:29] P2 Crown's screen rider rides down a Cuirassier on the flank
+[14:29] P1 Crown: the soil around a Town Hall is running low (under 25%)
+[14:32] P1 Crown killed the Crown's scouting Horseman at 14:32
+[14:32] P1 Crown's Horseman goes on to harass the workers (out alone)
+[14:32] P1 Crown's Horseman pulls back from Horseman
+[14:34] P1 Crown's Horseman goes on to harass the workers (the scout found workers)
+[14:34] P1 Crown's scout found workers to hunt: it hands over to the raid
+[14:34] P2 Crown moves its army inside the wall of its new hall where it is attacked: 4 musket spots 1-3 tiles behind the palisade, 0 guns behind them
+[14:35] P1 Crown sends 1 Horseman after the Crown's scouting Horseman
+[14:36] P1 Crown sends a Horseman to scout the map (a loop of 10 spots: the hall sites and the foot of the enemy's ramp)
+[14:38] P1 Crown auto-refit: 2 upgrades ordered
+[14:42] P2 Crown's Drummer: solo
+[14:45] P1 Crown auto-refit: 2 upgrades ordered
+[14:46] P2 Crown: a Marching Band forms (Drummer #3)
+[14:46] P2 Crown's Horseman pulls back from Horseman
+[14:46] P2 Crown answers 2 of the enemy on its ground with 3
+[14:47] P1 Crown lets the Crown's scouting Horseman go (its friends are near)
+[14:48] P2 Crown: the soil around a Town Hall is spent (barren: its farms pay nothing)
+[14:51] P2 Crown the push it saw coming is gone or held: back to its plan
+[14:52] P1 Crown's fight at 14:31 at home (unformed): 3 guns near, 0 set at contact, 0 fired in its first 10 s; killed 60, lost 50
+[14:53] P1 Crown sends a Labourer to finish its Cottage (nobody was working on it)
+[14:53] P1 Crown's Horseman pulls back from Musketeer
+[14:53] P1 Crown's Horseman pulls back from Musketeer
+[14:53] P1 Crown's plan: meets a raid worth 168 at its workers with 6 soldiers worth 420; the rest of its army plays on
+[14:54] P2 Crown's Horseman goes home (driven back too often)
+[14:56] P2 Crown's plan: meets a raid worth 240 at its workers with 8 soldiers worth 505; the rest of its army plays on
+[14:58] P2 Crown sees a push coming: 6 soldiers worth 360, 0 tiles from its nearest building, against 300 of army at home: it gets ready (soldiers before labourers, the balloons stay home, the army waits at its post)
+[14:59] P2 Crown meets the force at its buildings with a line: 6 muskets facing it, 1 gun behind

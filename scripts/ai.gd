@@ -652,6 +652,13 @@ func _physics_process(delta: float) -> void:
 
 
 var units_mgr: AIUnits = null
+var _gun_hunt: AIGunHunt = null      # (crown-wave-guns: lone enemy guns hunted down, scripts/ai_gun_hunt.gd)
+
+
+func gunh() -> AIGunHunt:
+	if _gun_hunt == null:
+		_gun_hunt = AIGunHunt.new(self)
+	return _gun_hunt
 
 
 func um() -> AIUnits:
@@ -5739,7 +5746,7 @@ func _army() -> void:
 				if _wave_set.has(u) and not wave.has(u) and AILessons.dragoon(u):
 					wave.append(u)
 		# the wave's own strength (units trained since wait at home: they never trickle in alone)
-		if _army_supply(wave) < 6:
+		if _wave_strength(wave) < 6:
 			_attacking = false
 			_release_escort()
 			if _rush_wave and _rush_state == "ongoing":
@@ -6082,6 +6089,11 @@ func _def_gun(_u: Unit) -> bool:
 ## (crown-guns-coach) the wave's shared loop leaves this man be (AICrown: a gun of its standing line).
 func _line_keeps(_u: Unit) -> bool:
 	return false
+
+
+## A wave's strength in supply (a wave under 6 is over; AICrown: its fighters, not its guns, crown-wave-guns "lone").
+func _wave_strength(wave: Array) -> int:
+	return _army_supply(wave)
 
 
 func _lost_value() -> float:

@@ -3664,6 +3664,10 @@ func _nb_army(q: Unit) -> void:
 		bp = AIBroodPunish.new(self)
 	_tg("brood/punish")
 	army = bp.tick(q, army)          # (brood-punish: a small enemy group on its ground is hunted down: scripts/ai_brood_punish.gd)
+	_tg("brood/gunhunt")
+	gunh().tick(army.filter(func(u: Unit) -> bool: return not (_attacking and _wave.has(u)) and not _def.has(u)))      # (crown-wave-guns: lone enemy guns hunted)
+	if not gunh().hunt.is_empty():
+		army = army.filter(func(u: Unit) -> bool: return not gunh().has(u))
 	if bfin == null:
 		bfin = AIBroodFinishS.new(self)
 	if bfin.active:

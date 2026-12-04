@@ -1,0 +1,373 @@
+{
+ "runs": [
+  {
+   "contact": 40.0,
+   "fired": 3,
+   "formed": false,
+   "gn": {
+    "climbs": 0,
+    "feet": 0,
+    "follows": 0,
+    "leaves": 0,
+    "paces": 2,
+    "sets": 2,
+    "spots": 0,
+    "ups": 0
+   },
+   "guns": 3,
+   "killed": 770,
+   "lost": 0,
+   "run": 0,
+   "said": [
+    [
+     40.8,
+     "'s wave meets the enemy before its line is formed: 11 muskets deploy into a line through the 1 already firing"
+    ]
+   ],
+   "sc": "clock",
+   "set": 0,
+   "st": ""
+  },
+  {
+   "contact": 39.6,
+   "fired": 3,
+   "formed": false,
+   "gn": {
+    "climbs": 0,
+    "feet": 0,
+    "follows": 0,
+    "leaves": 0,
+    "paces": 2,
+    "sets": 2,
+    "spots": 0,
+    "ups": 0
+   },
+   "guns": 3,
+   "killed": 970,
+   "lost": 0,
+   "run": 1,
+   "said": [
+    [
+     40.4,
+     "'s wave meets the enemy before its line is formed: 12 muskets deploy into a line through the 0 already firing"
+    ]
+   ],
+   "sc": "clock",
+   "set": 0,
+   "st": ""
+  },
+  {
+   "contact": 38.8,
+   "fired": 3,
+   "formed": false,
+   "gn": {
+    "climbs": 0,
+    "feet": 0,
+    "follows": 0,
+    "leaves": 0,
+    "paces": 2,
+    "sets": 3,
+    "spots": 0,
+    "ups": 0
+   },
+   "guns": 3,
+   "killed": 1040,
+   "lost": 0,
+   "run": 2,
+   "said": [
+    [
+     39.3,
+     "'s wave meets the enemy before its line is formed: 12 muskets deploy into a line through the 0 already firing"
+    ],
+    [
+     64.9,
+     "'s line has won the field: it forms up again and goes on"
+    ],
+    [
+     67.1,
+     "'s wave strung out on the march: 12 men 6.1 tiles apart close up before going on"
+    ],
+    [
+     71.5,
+     "'s wave meets the enemy before its line is formed: 12 muskets deploy into a line through the 0 already firing"
+    ],
+    [
+     75.2,
+     "'s line has won the field: it forms up again and goes on"
+    ],
+    [
+     75.9,
+     "'s wave halts out of reach of the enemy's base and forms its line: 12 muskets in 2 ranks, 3 guns behind"
+    ]
+   ],
+   "sc": "clock",
+   "set": 0,
+   "st": ""
+  },
+  {
+   "contact": 40.3,
+   "fired": 0,
+   "formed": true,
+   "gn": {
+    "climbs": 0,
+    "feet": 0,
+    "follows": 6,
+    "leaves": 0,
+    "paces": 1,
+    "sets": 4,
+    "spots": 0,
+    "ups": 0
+   },
+   "guns": 3,
+   "killed": 225,
+   "lost": 170,
+   "run": 0,
+   "said": [
+    [
+     35.1,
+     "'s wave forms its line before the enemy army ahead (375): 12 muskets in 1 rank, 3 guns behind (its screen saw it 739 px off)"
+    ],
+    [
+     35.9,
+     "'s line falls back 258 px to its guns before the enemy comes on (they were 71 px behind their places): it forms there"
+    ]
+   ],
+   "sc": "raptor",
+   "set": 0,
+   "st": "step"
+  },
+  {
+   "contact": 39.9,
+   "fired": 3,
+   "formed": true,
+   "gn": {
+    "climbs": 0,
+    "feet": 0,
+    "follows": 2,
+    "leaves": 0,
+    "paces": 1,
+    "sets": 6,
+    "spots": 0,
+    "ups": 0
+   },
+   "guns": 3,
+   "killed": 600,
+   "lost": 50,
+   "run": 1,
+   "said": [
+    [
+     35.5,
+     "'s wave forms its line before the enemy army ahead (150): 12 muskets in 1 rank, 3 guns behind (its screen saw it 707 px off)"
+    ],
+    [
+     36.2,
+     "'s line falls back 240 px to its guns before the enemy comes on (they were 73 px behind their places): it forms there"
+    ],
+    [
+     50.9,
+     "'s line has won the field: it forms up again and goes on"
+    ],
+    [
+     53.1,
+     "'s wave strung out on the march: 17 men 5.2 tiles apart close up before going on"
+    ],
+    [
+     56.0,
+     "'s wave halts out of reach of the enemy's base and forms its line: 12 muskets in 1 rank, 3 guns behind"
+    ]
+   ],
+   "sc": "raptor",
+   "set": 1,
+   "st": "advance"
+  },
+  {
+   "contact": 40.7,
+   "fired": 3,
+   "formed": true,
+   "gn": {
+    "climbs": 0,
+    "feet": 0,
+    "follows": 9,
+    "leaves": 0,
+    "paces": 1,
+    "sets": 5,
+    "spots": 0,
+    "ups": 0
+   },
+   "guns": 3,
+   "killed": 800,
+   "lost": 50,
+   "run": 2,
+   "said": [
+    [
+     34.7,
+     "'s wave forms its line before the enemy army ahead (125): 12 muskets in 1 rank, 3 guns behind (its screen saw it 849 px off)"
+    ],
+    [
+     35.5,
+     "'s line falls back 229 px to its guns before the enemy comes on (they were 91 px behind their places): it forms there"
+    ]
+   ],
+   "sc": "raptor",
+   "set": 2,
+   "st": "advance"
+  },
+  {
+   "contact": 79.0,
+   "fired": 3,
+   "formed": false,
+   "gn": {
+    "climbs": 0,
+    "feet": 0,
+    "follows": 0,
+    "leaves": 0,
+    "paces": 2,
+    "sets": 3,
+    "spots": 1,
+    "ups": 16
+   },
+   "guns": 3,
+   "killed": 870,
+   "lost": 300,
+   "run": 0,
+   "said": [
+    [
+     92.5,
+     "'s wave meets the enemy before its line is formed: 9 muskets deploy into a line through the 0 already firing"
+    ],
+    [
+     106.4,
+     "'s line has won the field: it forms up again and goes on"
+    ],
+    [
+     107.1,
+     "'s wave strung out on the march: 10 men 5.3 tiles apart close up before going on"
+    ],
+    [
+     110.8,
+     "'s wave meets the enemy before its line is formed: 7 muskets deploy into a line through the 0 already firing"
+    ],
+    [
+     113.7,
+     "'s line has won the field: it forms up again and goes on"
+    ],
+    [
+     114.5,
+     "'s wave strung out on the march: 10 men 6.1 tiles apart close up before going on"
+    ]
+   ],
+   "sc": "hold",
+   "set": 0,
+   "st": ""
+  },
+  {
+   "contact": 75.9,
+   "fired": 3,
+   "formed": false,
+   "gn": {
+    "climbs": 0,
+    "feet": 0,
+    "follows": 0,
+    "leaves": 0,
+    "paces": 2,
+    "sets": 5,
+    "spots": 2,
+    "ups": 10
+   },
+   "guns": 3,
+   "killed": 910,
+   "lost": 180,
+   "run": 1,
+   "said": [
+    [
+     46.5,
+     "'s wave forms its line before the enemy army ahead (240): 12 muskets in 1 rank, 3 guns behind (its screen saw it 593 px off)"
+    ],
+    [
+     47.2,
+     "'s line falls back 271 px to its guns before the enemy comes on (they were 116 px behind their places): it forms there"
+    ],
+    [
+     89.8,
+     "'s wave forms its line before the enemy army ahead (420): 10 muskets in 1 rank, 3 guns behind (its screen saw it 310 px off)"
+    ],
+    [
+     100.0,
+     "'s line has won the field: it forms up again and goes on"
+    ],
+    [
+     120.6,
+     "'s wave strung out on the march: 12 men 5.1 tiles apart close up before going on"
+    ]
+   ],
+   "sc": "hold",
+   "set": 0,
+   "st": ""
+  },
+  {
+   "contact": 72.1,
+   "fired": 1,
+   "formed": true,
+   "gn": {
+    "climbs": 0,
+    "feet": 0,
+    "follows": 1,
+    "leaves": 0,
+    "paces": 2,
+    "sets": 8,
+    "spots": 2,
+    "ups": 15
+   },
+   "guns": 3,
+   "killed": 750,
+   "lost": 360,
+   "run": 2,
+   "said": [
+    [
+     46.7,
+     "'s wave forms its line before the enemy army ahead (360): 12 muskets in 1 rank, 3 guns behind (its screen saw it 611 px off)"
+    ],
+    [
+     47.4,
+     "'s line falls back 267 px to its guns before the enemy comes on (they were 92 px behind their places): it forms there"
+    ],
+    [
+     94.3,
+     "'s wave forms its line before the enemy army ahead (360): 6 muskets in 1 rank, 3 guns behind (its screen saw it 209 px off)"
+    ]
+   ],
+   "sc": "hold",
+   "set": 0,
+   "st": "step"
+  }
+ ],
+ "total": {
+  "clock": {
+   "fired": 9,
+   "formed": 0,
+   "guns": 9,
+   "killed": 2780,
+   "lost": 0,
+   "n": 3,
+   "set": 0
+  },
+  "hold": {
+   "fired": 7,
+   "formed": 1,
+   "guns": 9,
+   "killed": 2530,
+   "lost": 840,
+   "n": 3,
+   "set": 0
+  },
+  "raptor": {
+   "fired": 6,
+   "formed": 3,
+   "guns": 9,
+   "killed": 1625,
+   "lost": 270,
+   "n": 3,
+   "set": 3
+  }
+ }
+}
