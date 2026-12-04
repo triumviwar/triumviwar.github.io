@@ -853,7 +853,7 @@ const BASE_UNITS := {
 		"walk_n": 7,
 		"walk_ne": 5,
 		"walk_s": 6,
-		"walk_se": 4,
+		"walk_se": 6,
 	}},
 	"mortar": {"cell": Vector2i(158, 91), "anchor": Vector2(79, 78), "frames": {
 		"death_e": 4,
