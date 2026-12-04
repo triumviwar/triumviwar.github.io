@@ -1,4 +1,6 @@
-"""The new Winder (the Clockwork's one worker) from the owner's ChatGPT sheets in art/redraws/ (navy background, five
+"""AFTER IT run tools/import_winder_crank.py: since 0.38.359 the wind and repair strips are ChatGPT's painted crank
+(it overwrites what this writes with the code crank below).
+The new Winder (the Clockwork's one worker) from the owner's ChatGPT sheets in art/redraws/ (navy background, five
 rows = the views S SE E NE N; the west views are the east ones mirrored by the game), all accepted by the owner:
   winder_idle_v2.png    2 frames a view (the rows the owner picked)
   winder_walk_v2.png    4 frames a view

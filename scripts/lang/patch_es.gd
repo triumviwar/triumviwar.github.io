@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.359": ["Arte nueva: el Dador de cuerda ahora gira de verdad una manivela mientras da cuerda y repara, pintado en todas las direcciones (antes era una manivela diminuta dibujada sobre brazos rígidos)."],
 	"0.38.358": ["Arte nueva: el ataque con espada del Soldado Reloj mirando a la izquierda, abajo a la izquierda y arriba a la izquierda está pintado: la espada alzada sobre la cabeza y bajada en un tajo completo, con el escudo en el brazo."],
 	"0.38.357": ["Arte nueva: la muerte del Soldado Reloj mirando a la izquierda, abajo a la izquierda y arriba a la izquierda está pintada: cae del mismo tamaño que en las otras direcciones y se desarma, soltando engranajes, un muelle y la espada."],
 	"0.38.356": ["Arte nueva: el Soldado Reloj ahora también CAMINA con el escudo al frente con un paso pintado de verdad en las ocho direcciones (antes era el escudo pegado sobre piernas que se deslizaban)."],
