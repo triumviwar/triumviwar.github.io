@@ -106,7 +106,7 @@ The Clockwork and the Brood (scripts/ai_gun_hunt.gd `AIGunHunt`, hooked in AIClo
 switch `cwghunt:off`): LONE GUNS ARE PUNISHED. Enemy Field Cannons and Mortars it sees (or saw in the last 8 s) within 760
 px of its buildings or 900 px of its free army, whose guard (the armed enemy soldiers within 350 px of them, seen now or a
 moment ago) is worth at most the guns' own price, get a hunting squad: the FASTEST free units that can hit them first
-(nearest among equals), until worth 1.6 times the guard plus half the guns (220 at least, 3 units at least; the whole free
+(nearest among equals), until worth 1.6 times the guard plus half the guns (220 at least, 4 units at least; the whole free
 army if that is what it takes); it rushes the guns (AICwGuns.rush: spread over them, a guard in the way cut down first,
 Springers jump in), follows them, and gives up past 1,500 px from its buildings, after 45 s, 8 s out of sight, or when the
 guard it now sees outweighs it (before it reaches the guns: guard x 1.2 more than the squad; at the guns: the squad worth
@@ -196,3 +196,8 @@ two reruns each (flaky, as noted before for test_crown_hold). No script errors.
 8. **The hunt reaches guns 760 px from its buildings** (a Field Cannon shells from 430: the base's raid ring is 330) or
    900 px from its free army; it leaves 1,500 px from its buildings, after 45 s, or 8 s out of sight.
 9. **No balance number changed.** Measured to 15:00 only (the owner's ask); the outcomes are within the noise everywhere.
+10. **After the games, one change to the hunt** (found by the test failing once in five): a squad thinned by canister on
+    its way in turned back from guns with NO guard at all (the "too strong" check counted the guns themselves), and lost
+    what it had sent. Now only a guard can turn a squad back (guns alone: it goes on; turning round in canister is the
+    worst choice), and a squad has at least 4 units (was 3). The 164 games were played before it; test_crown_wave_guns
+    passes 4 runs out of 4 after it.

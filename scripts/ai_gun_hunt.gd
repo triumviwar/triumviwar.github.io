@@ -27,7 +27,7 @@ const GUARD_R := 350.0          # (px) armed enemy soldiers (not guns) this near
 const GUARD_SHARE := 1.0        # the guard worth at most this share of the guns: thin
 const K := 1.6                  # the squad worth this many times the guard + half the guns ...
 const MIN_V := 220.0            # ... and at least this
-const MIN_N := 3                # at least this many units (or all the free army has)
+const MIN_N := 4                # at least this many units (or all the free army has)
 const GIVE_K := 1.2             # the guard (as seen now) worth more than the squad / GIVE_K: it gives up
 const LEASH := 1500.0           # (px) from our buildings
 const CHASE_T := 45.0           # (s)
@@ -252,9 +252,9 @@ func _follow() -> void:
 		why = "past the leash"
 	elif game.clock - float(hunt["t0"]) > CHASE_T:
 		why = "too long"
-	elif (_value(guard) * GIVE_K > _value(by) and not Guns.at_guns(by, guns)) \
-			or _value(by) < Guns.K_CONTACT * (_value(guard) + 0.5 * _value(guns)):
-		why = "their guard is too strong now"
+	elif not guard.is_empty() and ((_value(guard) * GIVE_K > _value(by) and not Guns.at_guns(by, guns)) \
+			or _value(by) < Guns.K_CONTACT * (_value(guard) + 0.5 * _value(guns))):
+		why = "their guard is too strong now"          # (guns alone never: turning round in their canister is the worst)
 	if why != "":
 		n["gave_up"] += 1
 		for o in guns:
@@ -267,6 +267,8 @@ func _follow() -> void:
 func _end(why: String) -> void:
 	var by: Array = hunt.get("by", [])
 	hunt = {}
+	if dbg:
+		print("[gunh %.0f] t%d end: %s" % [game.clock, ai.team, why])
 	if why != "":
 		_say(" gives up its hunt of the enemy guns: %s" % why)
 	var to: Vector2 = ai._post_spot()
