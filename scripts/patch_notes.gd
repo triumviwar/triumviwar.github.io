@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.382", "items": [
+		"The Drummer's death is painted in every view: hit, knees buckling, falling, lying with his drum beside him.",
+	]},
 	{"v": "0.38.381", "items": [
 		"The Light Officer on foot now reloads his pistol in a painted animation (cartridge, powder, ramrod) instead of standing still.",
 	]},

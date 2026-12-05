@@ -4,11 +4,11 @@ class_name BandArt
 
 const ART := {
 	"band": {"cell": Vector2i(44, 46), "anchor": Vector2(22, 44), "frames": {
-		"death_e": 3,
-		"death_n": 3,
-		"death_ne": 3,
-		"death_s": 3,
-		"death_se": 3,
+		"death_e": 5,
+		"death_n": 5,
+		"death_ne": 5,
+		"death_s": 5,
+		"death_se": 5,
 		"idle_e": 4,
 		"idle_n": 4,
 		"idle_ne": 4,
