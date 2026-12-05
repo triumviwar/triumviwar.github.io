@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bn500n46rtad2"
-path="res://.godot/imported/death_e.png-aa5310be168a59401c9fd3d28fcca9bb.ctex"
+uid="uid://blgyduxm35m8c"
+path="res://.godot/imported/officer_death_ne_chatgpt.png-d3b156434d16b159606082ba4347da3d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/redraws/officer_white_src/dismounted/death_e.png"
-dest_files=["res://.godot/imported/death_e.png-aa5310be168a59401c9fd3d28fcca9bb.ctex"]
+source_file="res://art/redraws/officer_death_ne_chatgpt.png"
+dest_files=["res://.godot/imported/officer_death_ne_chatgpt.png-d3b156434d16b159606082ba4347da3d.ctex"]
 
 [params]
 

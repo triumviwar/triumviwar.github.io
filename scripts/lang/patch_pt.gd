@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.375": ["Arte nova: a morte do Oficial a pé foi pintada em todas as direções: atingido, ele cambaleia, deixa cair a pistola, cai de joelhos e fica estendido com o chapéu ao lado."],
 	"0.38.374": ["Arte nova: o Oficial a pé (um Cavaleiro ou Oficial sem cavalo) agora fica parado, mira e dispara a pistola como o mesmo homem robusto da caminhada, pintado em todas as direções, com clarão e fumaça."],
 	"0.38.373": ["Arte nova: a recarga da Balista de Mola agora também foi pintada vista por trás (de costas e de costas à direita): a manivela gira, a corda é puxada e o parafuso desliza para o lugar."],
 	"0.38.372": ["Arte nova: o golpe de sabre do Couraceiro a galope também foi pintado em todas as direções, e o do Cavaleiro ficou melhor no quadro (o sabre erguido não é mais cortado)."],
