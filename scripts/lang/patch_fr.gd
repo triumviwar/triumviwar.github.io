@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.373": ["Nouvel art : le rechargement de la Baliste à ressort est maintenant peint aussi vu de derrière (de dos et de dos à droite) : la manivelle tourne, la corde est tirée et le carreau glisse en place."],
 	"0.38.372": ["Nouvel art : le coup de sabre du Cuirassier au galop est aussi peint dans toutes les directions, et celui du Cavalier tient mieux dans son cadre (le sabre levé n'est plus coupé)."],
 	"0.38.371": ["Nouvel art : le coup de sabre du Cavalier au galop est peint dans toutes les directions : il lève le sabre, taille vers le bas devant le cheval et le relève sans ralentir, à la place de l'arc dessiné. Celui du Cuirassier suit."],
 	"0.38.370": ["Nouvel art : la transformation du Martinet en Hibou tic-tac est peinte dans toutes les directions : sa coque rouge s'ouvre sur ses engrenages, des plaques de laiton glissent, la tête du hibou se déplie et le poids descend au bout de sa chaîne, au rythme de la reconstruction."],

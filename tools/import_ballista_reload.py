@@ -57,6 +57,11 @@ def machines(path):
     return out
 
 
+def width(o):
+    xs = np.nonzero((o[..., 3] > 0).any(0))[0]
+    return xs.max() + 1 - xs.min()
+
+
 def height(o):
     ys = np.nonzero((o[..., 3] > 0).any(1))[0]
     return ys.max() + 1 - ys.min()
@@ -67,7 +72,8 @@ def one(v):
     if v == 's':
         fl = [o[:, ::-1].copy() for o in fl]      # (the crank on the same side as the other views: import_ballista)
     fired = np.array(Image.open(DST + 'idle_%s.png' % v).convert('RGBA'))[:, :CW]
-    s = height(fired) / float(height(fl[-1]))     # (the last frame is the loaded machine: as tall as the game's)
+    s = min(height(fired) / float(height(fl[-1])),     # (the last frame is the loaded machine: as tall as the game's,
+            width(fired) / float(width(fl[-1])))       # and no wider)
     strip = []
     for o in fl:
         ax, ay = B.anchor_of(o)

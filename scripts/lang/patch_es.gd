@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.373": ["Arte nueva: la recarga de la Balista de Resorte ahora también está pintada vista desde atrás (de espaldas y de espaldas a la derecha): la manivela gira, la cuerda se tensa y el perno se desliza a su sitio."],
 	"0.38.372": ["Arte nueva: el golpe de sable del Coracero al galope también está pintado en todas las direcciones, y el del Jinete encaja mejor en su cuadro (el sable alzado ya no se corta)."],
 	"0.38.371": ["Arte nueva: el golpe de sable del Jinete al galope está pintado en todas las direcciones: alza el sable, corta hacia abajo ante el caballo y lo vuelve a subir sin frenar, en lugar del arco dibujado. El del Coracero viene después."],
 	"0.38.370": ["Arte nueva: el Cuco convirtiéndose en Búho Tictac está pintado en todas las direcciones: su caja roja se abre sobre los engranajes, salen placas de latón, se despliega la cabeza del búho y el peso cae en su cadena, al ritmo de la reconstrucción."],

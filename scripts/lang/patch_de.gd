@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.373": ["Neue Grafik: Das Nachladen der Federballiste ist jetzt auch von hinten gemalt (von hinten und von hinten rechts): die Kurbel dreht sich, die Sehne wird gespannt und der Bolzen gleitet hinein."],
 	"0.38.372": ["Neue Grafik: Auch der Säbelhieb des Kürassiers im Galopp ist in allen Richtungen gemalt, und der des Reiters passt besser in seinen Rahmen (der erhobene Säbel wird nicht mehr abgeschnitten)."],
 	"0.38.371": ["Neue Grafik: Der Säbelhieb des Reiters im Galopp ist in allen Richtungen gemalt: er hebt den Säbel, schlägt vor dem Pferd nach unten und holt ihn ohne zu bremsen wieder hoch, statt des gezeichneten Bogens. Der Kürassier folgt."],
 	"0.38.370": ["Neue Grafik: Die Verwandlung des Seglers in eine Tickende Eule ist in allen Richtungen gemalt: das rote Gehäuse öffnet sich über den Zahnrädern, Messingplatten gleiten heraus, der Eulenkopf entfaltet sich und das Gewicht sinkt an seiner Kette herab, im Takt des Umbaus."],
