@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.376": ["Neue Grafik: Der Missionar geht in allen Richtungen mit gemaltem Schritt: die Soutane schwingt, die Schuhe zeigen sich abwechselnd unter dem Saum und die Tasche wippt, statt der steifen gezeichneten Beine."],
 	"0.38.375": ["Neue Grafik: Der Tod des Offiziers zu Fuß ist in allen Richtungen gemalt: getroffen taumelt er, lässt die Pistole fallen, sinkt auf die Knie und bleibt liegen, den Hut neben sich."],
 	"0.38.374": ["Neue Grafik: Der Offizier zu Fuß (ein Reiter oder Offizier ohne Pferd) steht, zielt und feuert seine Pistole jetzt als derselbe kräftige Mann wie beim Gehen, in allen Richtungen gemalt, mit Mündungsfeuer und Rauch."],
 	"0.38.373": ["Neue Grafik: Das Nachladen der Federballiste ist jetzt auch von hinten gemalt (von hinten und von hinten rechts): die Kurbel dreht sich, die Sehne wird gespannt und der Bolzen gleitet hinein."],

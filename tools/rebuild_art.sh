@@ -123,7 +123,8 @@ python3 tools/import_winder_carry.py    # his carry walk and set-down with a bui
                                          # to his art_data entry (after import_winder_v2, which rewrites that entry)
 # Gait passes (tools/gait_lib.py, docs/animation_gait_audit.md): legs rebuilt per frame, one foot after the other;
 # each strip's torso / head / gear kept, pristine sources snapshotted in art/redraws/gait_src/<unit>/ (idempotent)
-python3 tools/import_gait_missionary.py
+# python3 tools/import_gait_missionary.py   # RETIRED 0.38.376: the walk is ChatGPT's own
+python3 tools/import_missionary_walk.py   # the Missionary's walk painted by ChatGPT (0.38.376)
 python3 tools/import_gait_windup_soldier.py
 # RETIRED 2026-10-26: the Winder's code-built walk legs (the new Winder's walk is ChatGPT's own; import_winder_v2.py below)
 # python3 tools/import_gait_winder.py
