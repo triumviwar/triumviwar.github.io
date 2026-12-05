@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.378": ["Neue Grafik: Ruhe und Tod des Missionars sind jetzt auch von hinten gemalt, damit haben alle Richtungen sie."],
 	"0.38.377": ["Neue Grafik: Der Missionar steht jetzt mit gefalteten Händen und stirbt in den meisten Richtungen einen gemalten Tod: getroffen greift er sich an die Brust, sinkt auf die Knie und fällt, sein Hut rollt neben ihn."],
 	"0.38.376": ["Neue Grafik: Der Missionar geht in allen Richtungen mit gemaltem Schritt: die Soutane schwingt, die Schuhe zeigen sich abwechselnd unter dem Saum und die Tasche wippt, statt der steifen gezeichneten Beine."],
 	"0.38.375": ["Neue Grafik: Der Tod des Offiziers zu Fuß ist in allen Richtungen gemalt: getroffen taumelt er, lässt die Pistole fallen, sinkt auf die Knie und bleibt liegen, den Hut neben sich."],

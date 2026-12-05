@@ -151,7 +151,7 @@ const BASE_UNITS := {
 		"walk_se": 4,
 	}},
 	"missionary": {"cell": Vector2i(48, 40), "anchor": Vector2(24, 38), "frames": {
-		"death_n": 4,
+		"death_n": 5,
 		"bandage_e": 1,
 		"bandage_n": 1,
 		"bandage_s": 1,

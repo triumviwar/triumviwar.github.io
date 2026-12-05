@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.378": ["Arte nova: o Missionário parado e a sua morte agora também foram pintados vistos de costas, então todas as direções os têm."],
 	"0.38.377": ["Arte nova: o Missionário agora fica de mãos postas e tem uma morte pintada na maioria das direções: atingido, leva a mão ao peito, cai de joelhos e tomba, com o chapéu rolando ao lado."],
 	"0.38.376": ["Arte nova: o Missionário caminha com passos pintados em todas as direções: a batina balança, os sapatos aparecem sob a barra um de cada vez e a bolsa sacode, no lugar das pernas rígidas desenhadas."],
 	"0.38.375": ["Arte nova: a morte do Oficial a pé foi pintada em todas as direções: atingido, ele cambaleia, deixa cair a pistola, cai de joelhos e fica estendido com o chapéu ao lado."],
