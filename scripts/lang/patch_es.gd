@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.367": ["Arte nueva: el andar del Péndulo está pintado en todas las direcciones: las rodillas suben, el cuerpo se mece como un reloj pesado y las pesas con cuchillas oscilan a cada paso."],
 	"0.38.366": ["Arte nueva: el barrido bajo del Péndulo está pintado en todas las direcciones: echa la hoja muy atrás y corta a la altura de las rodillas."],
 	"0.38.365": ["Arte nueva: el disparo del Lanzarredes mirando arriba a la derecha y de espaldas también está pintado, así que dispara igual en todas las direcciones."],
 	"0.38.364": ["Arte nueva: el disparo del Lanzarredes mirando abajo a la derecha y a la derecha está pintado: se afianza, el cañón retrocede con una bocanada de humo y la máquina se balancea sobre sus patas."],
