@@ -7246,7 +7246,9 @@ func _anim_name() -> String:
 			if phase == "strike":
 				return "fireup" if up else "fire"
 			if cooldown > 0.0 and not moving and target:
-				return _anim_or("reload", "idle")     # (the dismounted Officer has no reload strip yet: idle; rules-fixes 5)
+				return _anim_or("reload", "idle")
+			if kind == "dismounted" and pistol_t > 0.0 and not moving:
+				return "reload"      # (an Officer on foot loading his pistol by himself: tools/import_officer_pistol.py --reload)
 		"mortar":
 			if tesla_mode == "deploying" or tesla_mode == "packing":
 				return "deploy"

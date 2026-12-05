@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.381": ["L’officier léger à pied recharge maintenant son pistolet dans une animation peinte (cartouche, poudre, baguette) au lieu de rester immobile."],
 	"0.38.380": ["Le tir du Sauteur contre les volants est peint : il lève son bras lanceur sous tous les angles (l’ancien bras-pince a disparu)."],
 	"0.38.379": ["Nouvel art : la mort du Jack est peinte dans toutes les directions : il tressaille, son ressort plie, il bascule et s'écrase dans une gerbe d'engrenages, puis gît en fumant. Son bras ne redevient plus l'ancienne pince."],
 	"0.38.378": ["Nouvel art : le Missionnaire au repos et sa mort sont maintenant peints vus de dos aussi, toutes les directions les ont."],

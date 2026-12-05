@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.381": ["O Oficial Leve a pé agora recarrega a pistola numa animação pintada (cartucho, pólvora, vareta) em vez de ficar parado."],
 	"0.38.380": ["O tiro do Saltador contra voadores foi pintado: ele ergue o braço lançador em todas as vistas (o braço de garra antigo sumiu)."],
 	"0.38.379": ["Arte nova: a morte do Jack foi pintada em todas as direções: ele estremece, a mola cede, ele tomba e se espatifa entre engrenagens soltas, depois fica fumegando. O braço não vira mais a garra antiga ao morrer."],
 	"0.38.378": ["Arte nova: o Missionário parado e a sua morte agora também foram pintados vistos de costas, então todas as direções os têm."],

@@ -13,7 +13,11 @@ His DEATH the same way (0.38.375; art/redraws/officer_death_<view>_chatgpt.png: 
 the pistol dropping, kneeling, falling, lying still with the hat beside him): the 5 largest pieces are the man, a
 dropped pistol or hat goes with the nearest; scale from frame 1 (hat to boots = BODY_H); placed "fall" (the middle of
 the man, the lowest of him and what lies by him inside the cell).
-  python3 tools/import_officer_pistol.py [--death] [views...]"""
+His RELOAD (0.38.381; art/redraws/officer_reload_<view>_chatgpt.png: 6 frames: the pistol upright before his chest,
+biting the cartridge, pouring the powder, drawing the ramrod, ramming, cocking): reload_<view> 6 frames, scaled like the
+pistol strips (the median frame hat to boots = BODY_H), pieces more than 8 px from the man dropped (ChatGPT's motion
+marks and loose powder specks). The game shows it while he reloads by himself (Unit.pistol_t; Defs.PISTOL reload).
+  python3 tools/import_officer_pistol.py [--death | --reload] [views...]"""
 import os
 import sys
 import numpy as np
@@ -116,6 +120,30 @@ def death(v, counts):
     print('death %s: scale %.4f' % (v, scale))
 
 
+RELOAD_SRC = 'art/redraws/officer_reload_%s_chatgpt.png'
+
+
+def reload(v, counts):
+    global N
+    N = 6
+    fl = figures(RELOAD_SRC % v)
+    N = 5
+    for f in fl:
+        near = ndimage.binary_dilation(f['man'], iterations=8)
+        m = f['img'][..., 3] > 0
+        lab, n = ndimage.label(m)
+        keep = np.isin(lab, np.unique(lab[near & m]))
+        f['img'][~keep] = 0
+        ys = np.nonzero(keep.any(1))[0]
+        f['low'] = int(ys.max())
+    scale = BODY_H / float(np.median([f['sole'] + 1 - f['top'] for f in fl]))
+    key = 'reload_%s' % v
+    cells = [C.to_cell(f, scale) for f in fl]
+    Image.fromarray(np.concatenate(cells, 1)).save('assets/units/%s/%s.png' % (ART, key))
+    counts[key] = len(cells)
+    print('reload %s: scale %.4f' % (v, scale))
+
+
 C.MAX_LOST = 60      # (the tips of a muzzle flash or smoke out past the cell edge)
 
 
@@ -135,8 +163,9 @@ def one(v, counts):
 
 if __name__ == '__main__':
     counts = {}
-    dead = '--death' in sys.argv
-    args = [a for a in sys.argv[1:] if a != '--death']
-    for v in args or [v for v in VIEWS if os.path.exists((DEATH_SRC if dead else SRC) % v)]:
-        (death if dead else one)(v, counts)
+    mode = 'death' if '--death' in sys.argv else 'reload' if '--reload' in sys.argv else 'pistol'
+    src, fn = {'death': (DEATH_SRC, death), 'reload': (RELOAD_SRC, reload), 'pistol': (SRC, one)}[mode]
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    for v in args or [v for v in VIEWS if os.path.exists(src % v)]:
+        fn(v, counts)
     write_counts(ART, counts)
