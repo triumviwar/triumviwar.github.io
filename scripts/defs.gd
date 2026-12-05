@@ -649,8 +649,9 @@ const SPRINGER_SHOT := {"shot_scale": 0.42, "fly_scale": 0.52, "muzzle_scale": 0
 ## The raised arm (shooting at a FLYER: the "attack_up" strip, tools/jack_guide/attack_up.py): the drill tip on the fire frame per
 ## drawn direction, game px from its feet (tools/import_springer.py prints them), and the raised barrel's direction (the muzzle
 ## burst blows along it).
-const SPRINGER_SHOT_UP := {"tips": {"s": Vector2(-30, -54), "se": Vector2(-22, -52), "e": Vector2(17, -43), "ne": Vector2(24, -48), "n": Vector2(26, -48)},
-	"barrel": {"s": Vector2(-0.686, -0.728), "se": Vector2(-0.442, -0.897), "e": Vector2(0.707, -0.707), "ne": Vector2(0.606, -0.795), "n": Vector2(0.656, -0.754)}}
+## (0.38.380: the painted strips, tools/import_jack_attack_up.py prints them.)
+const SPRINGER_SHOT_UP := {"tips": {"s": Vector2(17, -73), "se": Vector2(12, -69), "e": Vector2(19, -64), "ne": Vector2(12, -63), "n": Vector2(14, -60)},
+	"barrel": {"s": Vector2(0.320, -0.947), "se": Vector2(0.398, -0.917), "e": Vector2(0.856, -0.517), "ne": Vector2(0.514, -0.858), "n": Vector2(0.386, -0.923)}}
 
 
 ## THE CLOCKWORK'S AIR (gear mode; docs/clockwork_ground_up.md "Air: Cuckoo and Ticking Owl"). Display names (owner,

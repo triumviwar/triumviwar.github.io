@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.380": ["El disparo del Saltador contra voladores está pintado: alza el brazo lanzador en todas las vistas (el viejo brazo de garra ya no está)."],
 	"0.38.379": ["Arte nueva: la muerte del Jack está pintada en todas las direcciones: se sacude, el resorte cede, se vuelca y se estrella entre engranajes sueltos, y queda humeando. Su brazo ya no se convierte en la vieja garra al morir."],
 	"0.38.378": ["Arte nueva: el Misionero quieto y su muerte ahora también están pintados vistos de espaldas, así que todas las direcciones los tienen."],
 	"0.38.377": ["Arte nueva: el Misionero ahora está de pie con las manos juntas y tiene una muerte pintada en casi todas las direcciones: herido, se lleva la mano al pecho, cae de rodillas y se desploma, con el sombrero rodando a su lado."],

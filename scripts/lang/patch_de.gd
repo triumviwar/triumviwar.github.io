@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.380": ["Der Schuss des Springers auf Flieger ist neu gemalt: Er hebt in jeder Ansicht seinen Werferarm (der alte Greifarm ist weg)."],
 	"0.38.379": ["Neue Grafik: Der Tod des Jack ist in allen Richtungen gemalt: er zuckt, seine Feder knickt, er kippt und zerschellt in einem Regen aus Zahnrädern und liegt dann rauchend da. Sein Arm wird beim Sterben nicht mehr zur alten Klaue."],
 	"0.38.378": ["Neue Grafik: Ruhe und Tod des Missionars sind jetzt auch von hinten gemalt, damit haben alle Richtungen sie."],
 	"0.38.377": ["Neue Grafik: Der Missionar steht jetzt mit gefalteten Händen und stirbt in den meisten Richtungen einen gemalten Tod: getroffen greift er sich an die Brust, sinkt auf die Knie und fällt, sein Hut rollt neben ihn."],
