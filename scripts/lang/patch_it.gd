@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.369": ["Nuova grafica: la Balista a molla vista di lato ora mostra la ricarica dopo ogni tiro: la manovella gira, la corda viene tirata e il prossimo dardo a vite scivola al suo posto, al ritmo della ricarica. Le altre direzioni arriveranno più avanti."],
 	"0.38.368": ["Nuova grafica: il Pendolo fermo è dipinto in ogni direzione: respira con i piedi ben piantati mentre i pesi con le lame oscillano come pendoli d'orologio. Tutte le animazioni del Pendolo ora sono dipinte."],
 	"0.38.367": ["Nuova grafica: la camminata del Pendolo è dipinta in ogni direzione: alza le ginocchia, il corpo ondeggia come un pesante orologio e i pesi con le lame oscillano a ogni passo."],
 	"0.38.366": ["Nuova grafica: la spazzata bassa del Pendolo è dipinta in tutte le direzioni: porta la lama ben indietro e taglia di traverso all'altezza delle ginocchia."],

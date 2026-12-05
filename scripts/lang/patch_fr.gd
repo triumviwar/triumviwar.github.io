@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.369": ["Nouvel art : la Baliste à ressort, vue de côté, montre maintenant qu'on la remonte après chaque tir : la manivelle tourne, la corde est tirée et le prochain carreau à vis glisse en place, au rythme du rechargement. Les autres directions viendront plus tard."],
 	"0.38.368": ["Nouvel art : le Pendule au repos est peint dans toutes les directions : il respire, les pieds plantés, tandis que ses poids à lames se balancent comme des balanciers d'horloge. Toutes les animations du Pendule sont peintes maintenant."],
 	"0.38.367": ["Nouvel art : la marche du Pendule est peinte dans toutes les directions : il lève les genoux, son corps oscille comme une lourde horloge et ses poids à lames se balancent à chaque pas."],
 	"0.38.366": ["Nouveaux dessins : le balayage bas du Pendule est peint dans toutes les directions : il ramène la lame loin en arrière et tranche à hauteur des genoux."],

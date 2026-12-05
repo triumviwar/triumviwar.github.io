@@ -32,6 +32,7 @@ PALETTE: tools/cw_palette.py (brass + player colour: the red bands are the playe
 keeps its steel).
 CREW: each view scaled so the Winder is as tall as in his walk strip (the crank frames, upright, give the height); the
 four frames of a row placed so their stem (the top of the clock) is still and their feet on the anchor line on average.
+Then tools/import_ballista_reload.py: its painted RELOAD strips replace the 1-frame attack_<v> where they exist.
   python3 tools/import_ballista.py [--preview FILE]"""
 import os
 import re

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.369": ["Arte nueva: la Balista de Resorte ahora muestra a su tripulación dándole cuerda tras cada disparo vista de lado: la manivela gira, la cuerda se tensa y el siguiente perno de rosca se desliza a su sitio, al ritmo de la recarga. Las otras direcciones llegarán después."],
 	"0.38.368": ["Arte nueva: el Péndulo quieto está pintado en todas las direcciones: respira con los pies firmes mientras las pesas con cuchillas se mecen como péndulos de reloj. Todas las animaciones del Péndulo están pintadas ahora."],
 	"0.38.367": ["Arte nueva: el andar del Péndulo está pintado en todas las direcciones: las rodillas suben, el cuerpo se mece como un reloj pesado y las pesas con cuchillas oscilan a cada paso."],
 	"0.38.366": ["Arte nueva: el barrido bajo del Péndulo está pintado en todas las direcciones: echa la hoja muy atrás y corta a la altura de las rodillas."],

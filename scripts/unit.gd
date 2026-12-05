@@ -7745,6 +7745,9 @@ func _animate(delta: float) -> void:
 		shown = n - 1 - frame_i         # lifting the shield plays the brace backwards
 	if anim == "land" and sky == "lifting":
 		shown = n - 1 - frame_i         # taking off plays the landing backwards
+	if anim == "attack" and n > 1 and kind == Defs.BALLISTA_KIND:
+		# its RELOAD strip (tools/import_ballista_reload.py): the frame follows how far the spring is wound
+		shown = clampi(int((1.0 - cooldown / maxf(_cooldown(), 0.01)) * n), 0, n - 1)
 	if anim == "mount":
 		# getting on plays the strip over the mount time; getting off plays it backwards
 		var p := clampf(1.0 - work_t / maxf(_mount_len, 0.01), 0.0, 1.0)
