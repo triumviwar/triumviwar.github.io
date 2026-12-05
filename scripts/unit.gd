@@ -279,6 +279,7 @@ var last_shot: Shot = null      # Springer: its last screw in flight (tests, scr
 var last_tip := Vector2.ZERO    # Springer: where its last screw left from (the drill tip, raised at a flyer; tests)
 var arm := 0                    # Springer: the launcher of the shot under way (0 its right, 1 its left: Springer.ARMS, in turn); Pendulum: the arm of the blow under way (the same, + Pendulum.HIGH for a high swing at a flyer)
 var _springer_t := 0.0              # Springer (the computer's): when it next thinks of jumping away
+var _slash_t := -9.0            # game clock of his last blow struck in passing (the painted slash strip; scripts/ride_by.gd)
 var owl_t := -1.0               # Swift: seconds into turning into a Ticking Owl (-1: not; scripts/cw_air.gd)
 var moult_t := -1.0             # the Brood's young unit: seconds into its MATURE moult (-1: not; scripts/brood_mature.gd)
 var bombs := 0                  # Ticking Owl: bombs let go (tests)
@@ -7215,6 +7216,8 @@ func _anim_name() -> String:
 		return "attack" if phase != "" else ("walk" if moving else "idle")      # (a unit by its data: walk, attack, idle)
 	if crew_of != null:
 		return Ballista.crew_anim(self)        # (a Spring Ballista's crewman: push, crank, idle)
+	if moving and game.clock - _slash_t < RideBy.SLASH_LEN and ArtData.UNITS[art]["frames"].has("slash_s"):
+		return "slash"        # (a blow at the gallop: the rider's painted sabre stroke, tools/import_rider_slash.py)
 	if owl_t >= 0.0 and ArtData.UNITS[art]["frames"].has("morph_s"):
 		return "morph"        # (a Swift being rebuilt into an Owl: tools/import_owl_morph.py; its frame follows the rebuild)
 	if kind == Defs.BALLISTA_KIND:
@@ -7560,6 +7563,7 @@ func _animate(delta: float) -> void:
 		# so a guest and a replay draw it too)
 		if _ride_seen >= 0 and not dead and visible and game.view_rect.has_point(position):
 			RideBy.slash(self)
+			_slash_t = game.clock      # (a painted SLASH strip, tools/import_rider_slash.py: _anim_name plays it)
 		_ride_seen = ride_n
 	_anim_dt += delta
 	# (a walking or hammering Labourer steps at 30 Hz: his frames follow the ground he covers
@@ -7747,6 +7751,8 @@ func _animate(delta: float) -> void:
 		shown = n - 1 - frame_i         # lifting the shield plays the brace backwards
 	if anim == "land" and sky == "lifting":
 		shown = n - 1 - frame_i         # taking off plays the landing backwards
+	if anim == "slash":
+		shown = clampi(int((game.clock - _slash_t) / RideBy.SLASH_LEN * n), 0, n - 1)      # (the stroke, once, over SLASH_LEN)
 	if anim == "morph" and owl_t >= 0.0:
 		shown = clampi(int(CwAir.morph_frac(self) * n), 0, n - 1)      # (the Swift into an Owl, by how far it has gone)
 	if anim == "attack" and n > 1 and kind == Defs.BALLISTA_KIND:

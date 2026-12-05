@@ -274,7 +274,13 @@ static func _ride(u: Unit, want_dir: Vector2, delta: float, turn: float) -> Vect
 
 ## A blow struck in passing: the gallop goes on (his attack strip stands the horse still) and a sabre arc sweeps
 ## across his front, forehand and backhand in turn.
+## How long the painted SLASH strip plays (a rider with slash_<view> strips: no code arc then).
+const SLASH_LEN := 0.5
+
+
 static func slash(u: Unit) -> void:
+	if ArtData.UNITS.has(u.art) and ArtData.UNITS[u.art]["frames"].has("slash_s"):
+		return         # (his painted stroke, Unit._anim_name, instead of the code arc)
 	var s: Slash = u.get_node_or_null("RideSlash")
 	if s == null:
 		s = Slash.new()

@@ -100,7 +100,7 @@ CONFIG = {
     # brown hat and boots fail the grey test by themselves. Thrown in the death frames 2-3.
     "horseman": {
         "test": "grey",
-        "anims": ["idle", "walk", "attack", "death", "mount", "pistol"],
+        "anims": ["idle", "walk", "attack", "death", "mount", "pistol", "slash"],
         "rider_head": {"pad": 4, "below": {"s": 3, "se": 4, "e": 10, "ne": 10, "n": 10},
                        "skip": [("death", 1), ("death", 2), ("death", 3)]},
         "blade_v": 0.5,
