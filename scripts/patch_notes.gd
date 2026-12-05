@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.370", "items": [
+		"New art: a Swift turning into a Ticking Owl is painted in every view: its red case splits open on its gears, brass plates slide out, the owl's head unfolds and the weight drops out on its chain, in step with the rebuild.",
+	]},
 	{"v": "0.38.369", "items": [
 		"New art: the Spring Ballista now shows its crew winding it after each shot when seen from the side: the crank turns, the string is drawn back and the next screw bolt slides in, in step with the reload. The other views come later.",
 	]},

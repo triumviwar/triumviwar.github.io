@@ -3,7 +3,7 @@
 Art requests the owner approved, to make in ChatGPT when he does the next art round. Each request stands alone
 (at most 3 reference pictures).
 
-## The Naturalist's world map as FIELD NOTES (owner 2026-12-03 10:50: "Good idea... save it for the chatgpt work later")
+## The Naturalist's world map as FIELD NOTES (owner 2026-12-03 10:50: "Good idea... save it for the chatgpt work later") DONE: drawn as the Naturalist's five ink maps (art/campaign/warmap_skins/ink_*), already in the game.
 
 Why: the Brood's world war map (campaign/warmap_art/painted_chart_world.jpg) looks too close to the Crown's map. It
 should look like a scientist's working notebook, not a royal chart.

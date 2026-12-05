@@ -34,6 +34,7 @@ snap the team reds to the shader's key reds.
 PALETTE (owner, 2026-10-26; the rule for every Clockwork unit is in tools/cw_palette.py): BRASS + PLAYER COLOUR. The red
 body cases stay player colour; the blue parts become player colour (the Swift's wing-root joints and eyes, the Owl's
 blue-and-white wing-root springs); the brass wings, the white dials and the Owl's iron weight stay as painted.
+AFTER IT run tools/import_owl_morph.py: it pads the Swift strips to the bigger cell the morph needs (scripts/cw_art.gd).
   python3 tools/import_cuckoo.py [preview.png]"""
 import json
 import os

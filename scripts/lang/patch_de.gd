@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.370": ["Neue Grafik: Die Verwandlung des Seglers in eine Tickende Eule ist in allen Richtungen gemalt: das rote Gehäuse öffnet sich über den Zahnrädern, Messingplatten gleiten heraus, der Eulenkopf entfaltet sich und das Gewicht sinkt an seiner Kette herab, im Takt des Umbaus."],
 	"0.38.369": ["Neue Grafik: Die Federballiste zeigt von der Seite jetzt, wie sie nach jedem Schuss aufgezogen wird: die Kurbel dreht sich, die Sehne wird zurückgezogen und der nächste Schraubbolzen gleitet hinein, im Takt des Nachladens. Die anderen Richtungen folgen später."],
 	"0.38.368": ["Neue Grafik: Das ruhende Pendel ist in allen Richtungen gemalt: Es atmet mit festen Füßen, während seine Klingengewichte wie Uhrpendel schwingen. Alle Animationen des Pendels sind jetzt gemalt."],
 	"0.38.367": ["Neue Grafik: Der Gang des Pendels ist in allen Richtungen gemalt: Es hebt die Knie, sein Körper wippt wie eine schwere Uhr und die Klingengewichte schwingen bei jedem Schritt."],

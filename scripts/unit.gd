@@ -7215,6 +7215,8 @@ func _anim_name() -> String:
 		return "attack" if phase != "" else ("walk" if moving else "idle")      # (a unit by its data: walk, attack, idle)
 	if crew_of != null:
 		return Ballista.crew_anim(self)        # (a Spring Ballista's crewman: push, crank, idle)
+	if owl_t >= 0.0 and ArtData.UNITS[art]["frames"].has("morph_s"):
+		return "morph"        # (a Swift being rebuilt into an Owl: tools/import_owl_morph.py; its frame follows the rebuild)
 	if kind == Defs.BALLISTA_KIND:
 		# the machine is a tool, not animated: loaded or fired (its crew move)
 		return ("walk" if moving else "idle") if loaded else "attack"
@@ -7745,6 +7747,8 @@ func _animate(delta: float) -> void:
 		shown = n - 1 - frame_i         # lifting the shield plays the brace backwards
 	if anim == "land" and sky == "lifting":
 		shown = n - 1 - frame_i         # taking off plays the landing backwards
+	if anim == "morph" and owl_t >= 0.0:
+		shown = clampi(int(CwAir.morph_frac(self) * n), 0, n - 1)      # (the Swift into an Owl, by how far it has gone)
 	if anim == "attack" and n > 1 and kind == Defs.BALLISTA_KIND:
 		# its RELOAD strip (tools/import_ballista_reload.py): the frame follows how far the spring is wound
 		shown = clampi(int((1.0 - cooldown / maxf(_cooldown(), 0.01)) * n), 0, n - 1)

@@ -13,8 +13,9 @@ const DIRS := ["s", "se", "e", "ne", "n"]
 ## east ones mirrored (Unit.WEST_OF; the Clock Soldier's sword stays in its right hand).
 const WEST_DIRS := ["sw", "w", "nw"]
 const ANIMS := ["idle", "walk", "attack", "death", "jump", "attack_up", "bomb", "attack_r", "attack_l", "guard", "guard_walk",
-	"wind", "sweep", "attack_hi_r", "attack_hi_l"]   # (guard: the Clock Soldier's SHIELD FORWARD; wind and sweep: the Great Winder's key arm and rollers;
-	# attack_hi_r / _l: the Pendulum's HIGH SWING at a flyer, a taller strip: tools/pendulum_guide/import_high_swing.py)
+	"wind", "sweep", "attack_hi_r", "attack_hi_l", "morph"]   # (guard: the Clock Soldier's SHIELD FORWARD; wind and sweep: the Great Winder's key arm and rollers;
+	# attack_hi_r / _l: the Pendulum's HIGH SWING at a flyer, a taller strip: tools/pendulum_guide/import_high_swing.py;
+	# morph: the Swift turning into an Owl, tools/import_owl_morph.py)
 ## kind -> [cell width, cell height, anchor x, anchor y (the feet)]
 const SHEETS := {
 	"tin_militia": [36, 40, 18, 36],
@@ -33,7 +34,7 @@ const SHEETS := {
 	"springer": [108, 94, 54, 83],   # (14 px more room on top since 0.38.361: the painted jump's long spring)
 	# the air (tools/import_cuckoo.py prints these): the Swift (fly loop as idle and walk, attack, death) and the Ticking Owl
 	# (the same, its swoop as the attack, and the bomb drop)
-	"cuckoo": [74, 55, 37, 44],
+	"cuckoo": [96, 104, 48, 69],      # (padded for the morph strip: tools/import_owl_morph.py)
 	"ticking_owl": [94, 81, 47, 69],
 	# tier 3 (tools/import_tier3.py prints these): the Pendulum (idle sway, walk, the swing as its attack, death) and the
 	# Netter (its walk's first frame as the idle, the trot, the recoil as its attack, death)

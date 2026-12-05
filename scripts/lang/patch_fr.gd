@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.370": ["Nouvel art : la transformation du Martinet en Hibou tic-tac est peinte dans toutes les directions : sa coque rouge s'ouvre sur ses engrenages, des plaques de laiton glissent, la tête du hibou se déplie et le poids descend au bout de sa chaîne, au rythme de la reconstruction."],
 	"0.38.369": ["Nouvel art : la Baliste à ressort, vue de côté, montre maintenant qu'on la remonte après chaque tir : la manivelle tourne, la corde est tirée et le prochain carreau à vis glisse en place, au rythme du rechargement. Les autres directions viendront plus tard."],
 	"0.38.368": ["Nouvel art : le Pendule au repos est peint dans toutes les directions : il respire, les pieds plantés, tandis que ses poids à lames se balancent comme des balanciers d'horloge. Toutes les animations du Pendule sont peintes maintenant."],
 	"0.38.367": ["Nouvel art : la marche du Pendule est peinte dans toutes les directions : il lève les genoux, son corps oscille comme une lourde horloge et ses poids à lames se balancent à chaque pas."],
