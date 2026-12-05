@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.368": ["Neue Grafik: Das ruhende Pendel ist in allen Richtungen gemalt: Es atmet mit festen Füßen, während seine Klingengewichte wie Uhrpendel schwingen. Alle Animationen des Pendels sind jetzt gemalt."],
 	"0.38.367": ["Neue Grafik: Der Gang des Pendels ist in allen Richtungen gemalt: Es hebt die Knie, sein Körper wippt wie eine schwere Uhr und die Klingengewichte schwingen bei jedem Schritt."],
 	"0.38.366": ["Neue Grafik: Der tiefe Schwung des Pendels ist in allen Richtungen gemalt: Es holt die Klinge weit nach hinten aus und schneidet auf Kniehöhe quer durch."],
 	"0.38.365": ["Neue Grafik: Auch der Schuss des Netzwerfers nach rechts oben und von dir weg ist gemalt, er schießt jetzt in allen Richtungen gleich."],

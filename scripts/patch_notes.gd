@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.368", "items": [
+		"New art: the Pendulum's idle is painted in every view: it breathes on planted feet while its bladed weights sway like a clock's pendulums. Every Pendulum strip is painted now.",
+	]},
 	{"v": "0.38.367", "items": [
 		"New art: the Pendulum's walk is painted in every view: its knees lift, its body bobs like a heavy clock and the bladed weights swing as it steps.",
 	]},

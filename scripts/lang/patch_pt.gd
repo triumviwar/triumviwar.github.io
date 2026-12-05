@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.368": ["Arte nova: o Pêndulo parado foi pintado em todas as direções: respira com os pés firmes enquanto os pesos com lâminas balançam como pêndulos de relógio. Todas as animações do Pêndulo estão pintadas agora."],
 	"0.38.367": ["Arte nova: a caminhada do Pêndulo foi pintada em todas as direções: os joelhos sobem, o corpo balança como um relógio pesado e os pesos com lâminas oscilam a cada passo."],
 	"0.38.366": ["Arte nova: o golpe baixo do Pêndulo foi pintado em todas as direções: ele leva a lâmina bem para trás e corta na altura dos joelhos."],
 	"0.38.365": ["Arte nova: o disparo do Lança-Redes virado para cima à direita e para longe de você também foi pintado, então ele atira do mesmo jeito em todas as direções."],
