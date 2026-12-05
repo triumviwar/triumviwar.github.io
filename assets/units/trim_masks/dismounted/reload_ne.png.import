@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://br68ehh312s3v"
-path="res://.godot/imported/idle_se.png-8770a36378a623ece3daf06a61904eb2.ctex"
+uid="uid://cwn3rj3tcit1n"
+path="res://.godot/imported/reload_ne.png-38051470cedceb6093a5a646e51fe4ad.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/redraws/officer_white_src/dismounted/idle_se.png"
-dest_files=["res://.godot/imported/idle_se.png-8770a36378a623ece3daf06a61904eb2.ctex"]
+source_file="res://assets/units/trim_masks/dismounted/reload_ne.png"
+dest_files=["res://.godot/imported/reload_ne.png-38051470cedceb6093a5a646e51fe4ad.ctex"]
 
 [params]
 

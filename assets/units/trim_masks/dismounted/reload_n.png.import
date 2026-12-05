@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dpe8cljky84dv"
-path="res://.godot/imported/aim_se.png-8c3de3a634bf34de5da05520c95ca094.ctex"
+uid="uid://dsc4wt6jku8gl"
+path="res://.godot/imported/reload_n.png-01bc72e736b8e2e9b33c1a93b6e02851.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/redraws/officer_white_src/dismounted/aim_se.png"
-dest_files=["res://.godot/imported/aim_se.png-8c3de3a634bf34de5da05520c95ca094.ctex"]
+source_file="res://assets/units/trim_masks/dismounted/reload_n.png"
+dest_files=["res://.godot/imported/reload_n.png-01bc72e736b8e2e9b33c1a93b6e02851.ctex"]
 
 [params]
 

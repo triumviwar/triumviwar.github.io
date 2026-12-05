@@ -69,6 +69,7 @@ BODY_H = 33                # helmet top to soles, game px (30 in 0.15.21: too sm
 COUNTS = [4, 6, 6]         # figures per row on the sheet
 MELEE_COUNTS = [6, 5]      # the melee and death sheet
 MELEE_H = 48               # the melee strip's height (the old strips' too: the drill draws it the same way)
+MAX_LOST = 2               # pixels a frame may lose over the cell edge (tools/import_officer_pistol.py allows smoke tips)
 HEAD = 9                   # game rows from the helmet's top that are the head (no team or coat colours there)
 COAT_LIGHT = (237, 234, 223)       # tools/recolour_officers.py
 COAT_DARK = (177, 173, 165)
@@ -201,7 +202,7 @@ def to_cell(f, scale, how="body", height=None):
     part = small[sy0:sy0 + hh, sx0:sx0 + ww]
     m = part[..., 3] > 0
     lost = int((small[..., 3] > 0).sum() - m.sum())
-    assert lost <= 2, "%d px cut off the cell" % lost
+    assert lost <= MAX_LOST, "%d px cut off the cell" % lost
     out[dy0:dy0 + hh, dx0:dx0 + ww][m] = part[m]
     own_out[dy0:dy0 + hh, dx0:dx0 + ww] = own[sy0:sy0 + hh, sx0:sx0 + ww] & m
     head_top = int(round(ANCHOR[1] + top_room - (f["sole"] + 1 - f["top"]) * scale))

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.374": ["Nuova grafica: l'Ufficiale a piedi (un Cavaliere o Ufficiale senza cavallo) ora sta fermo, mira e spara con la pistola come lo stesso uomo robusto della camminata, dipinto in ogni direzione, con vampa e fumo."],
 	"0.38.373": ["Nuova grafica: la ricarica della Balista a molla ora è dipinta anche vista da dietro (da dietro e da dietro a destra): la manovella gira, la corda viene tirata e il dardo scivola al suo posto."],
 	"0.38.372": ["Nuova grafica: anche il fendente di sciabola del Corazziere al galoppo è dipinto in ogni direzione, e quello del Cavaliere sta meglio nel riquadro (la sciabola alzata non viene più tagliata)."],
 	"0.38.371": ["Nuova grafica: il fendente di sciabola del Cavaliere al galoppo è dipinto in ogni direzione: alza la sciabola, cala il colpo davanti al cavallo e la rialza senza rallentare, al posto dell'arco disegnato. Quello del Corazziere arriva dopo."],

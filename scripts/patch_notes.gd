@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.374", "items": [
+		"New art: the Officer on foot (a Horseman or Officer without his horse) now stands, aims and fires his pistol as the same broad man as his walk, painted in every view, with a muzzle flash and smoke.",
+	]},
 	{"v": "0.38.373", "items": [
 		"New art: the Spring Ballista's reload is now painted seen from behind too (back and back-right): the crank turns, the string is drawn back and the bolt slides in.",
 	]},
