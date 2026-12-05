@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.377": ["Nuova grafica: il Missionario ora sta in piedi con le mani giunte e ha una morte dipinta in quasi tutte le direzioni: colpito, si porta la mano al petto, cade in ginocchio e crolla, con il cappello che rotola accanto."],
 	"0.38.376": ["Nuova grafica: il Missionario cammina con un passo dipinto in ogni direzione: la tonaca ondeggia, le scarpe spuntano a turno sotto l'orlo e la borsa sobbalza, al posto delle gambe rigide disegnate."],
 	"0.38.375": ["Nuova grafica: la morte dell'Ufficiale a piedi è dipinta in ogni direzione: colpito, barcolla, lascia cadere la pistola, cade in ginocchio e resta a terra con il cappello accanto."],
 	"0.38.374": ["Nuova grafica: l'Ufficiale a piedi (un Cavaliere o Ufficiale senza cavallo) ora sta fermo, mira e spara con la pistola come lo stesso uomo robusto della camminata, dipinto in ogni direzione, con vampa e fumo."],

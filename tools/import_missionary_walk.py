@@ -96,8 +96,90 @@ def one(v, counts):
     print('walk %s: x%.3f, height %d' % (v, k, h))
 
 
+
+
+# ---- his IDLE and DEATH (0.38.377; art/redraws/missionary_idle_death_<view>_chatgpt.png: one row of 7 on navy:
+# 2 idle (hands folded, a breath), then the death: hit, knees buckling, kneeling, falling, lying still with the hat
+# beside him). idle_<view> 2 frames, death_<view> 5 (DEATH_SKIP drops a bad frame: s frame 6 drew a second hat).
+# The pieces: the 7 largest are the man, a fallen hat goes with the nearest; one scale from the idle (its height = the
+# old idle's); idle frames by the hat's middle over the old idle's, the death by the man's middle on the cell's middle;
+# everything's lowest pixel on the feet line.   python3 tools/import_missionary_walk.py --idle-death [views...]
+ID_SRC = 'art/redraws/missionary_idle_death_%s_chatgpt.png'
+DEATH_SKIP = {'s': [5]}
+
+
+def pieces(path, n):
+    rgb = np.array(Image.open(path).convert('RGB')).astype(int)
+    fg = np.abs(rgb - NAVY).sum(2) >= TOL
+    fg = ndimage.binary_opening(fg) | (fg & ndimage.binary_dilation(ndimage.binary_opening(fg), iterations=2))
+    lab, k = ndimage.label(ndimage.binary_dilation(fg, iterations=3))
+    sizes = ndimage.sum(fg, lab, range(1, k + 1))
+    boxes = ndimage.find_objects(lab)
+    men = sorted(np.argsort(sizes)[::-1][:n], key=lambda i: boxes[i][1].start)
+    out = []
+    groups = {j: [j] for j in men}
+    for i in range(k):
+        if i in men or sizes[i] < 30:
+            continue
+        def gap(j):
+            a, b = boxes[i][1], boxes[j][1]
+            return max(0, a.start - b.stop, b.start - a.stop)
+        groups[min(men, key=gap)].append(i)
+    for j in men:
+        m = np.isin(lab, [i + 1 for i in groups[j]]) & fg
+        man = (lab == j + 1) & fg
+        ys, xs = np.nonzero(m)
+        sl = (slice(ys.min(), ys.max() + 1), slice(xs.min(), xs.max() + 1))
+        o = np.zeros((sl[0].stop - sl[0].start, sl[1].stop - sl[1].start, 4), np.uint8)
+        o[..., :3] = rgb[sl]
+        o[..., 3] = m[sl] * 255
+        o[o[..., 3] == 0] = 0
+        out.append((o, man[sl]))
+    return out
+
+
+def place(s, cx, feet):
+    ys, xs = np.nonzero(s[..., 3] > 0)
+    dx, dy = int(round(cx)), int(round(feet - (ys.max() + 1)))
+    yy, xx = ys + dy, xs + dx
+    ok = (yy >= 0) & (yy < CH) & (xx >= 0) & (xx < CW)
+    cell = np.zeros((CH, CW, 4), np.uint8)
+    cell[yy[ok], xx[ok]] = s[ys[ok], xs[ok]]
+    snap_team(cell)
+    return cell, int((~ok).sum())
+
+
+def idle_death(v, counts):
+    old = np.array(Image.open(DST + 'idle_%s.png' % v).convert('RGBA'))[:, :CW]
+    h, feet, hx = fig_h(old), bottom(old), hat_x(old)
+    pc = pieces(ID_SRC % v, 7)
+    k = h / float(np.median([fig_h(o) for o, _ in pc[:2]]))
+    idle = []
+    for o, _ in pc[:2]:
+        s = clean(shrink(o, k))
+        idle.append(place(s, hx - hat_x(s), feet)[0])
+    death = []
+    for i, (o, man) in enumerate(pc[2:]):
+        if i + 2 in DEATH_SKIP.get(v, []):
+            continue
+        s = clean(shrink(o, k))
+        mo = np.zeros(o.shape, np.uint8)
+        mo[..., 3] = man * 255
+        mx = np.nonzero(shrink(mo, k)[..., 3] > 0)[1].mean()
+        cell, lost = place(s, CW / 2.0 - mx, feet)
+        if lost:
+            print('death %s frame %d: %d px off the cell' % (v, i, lost))
+        death.append(cell)
+    for key, cells in (('idle_%s' % v, idle), ('death_%s' % v, death)):
+        Image.fromarray(np.concatenate(cells, 1), 'RGBA').save(DST + key + '.png')
+        counts[key] = len(cells)
+    print('idle/death %s: x%.3f, %d death frames' % (v, k, len(death)))
+
+
 if __name__ == '__main__':
     counts = {}
-    for v in sys.argv[1:] or [v for v in VIEWS if os.path.exists(SRC % v)]:
-        one(v, counts)
+    both = '--idle-death' in sys.argv
+    args = [a for a in sys.argv[1:] if a != '--idle-death']
+    for v in args or [v for v in VIEWS if os.path.exists((ID_SRC if both else SRC) % v)]:
+        (idle_death if both else one)(v, counts)
     write_counts('missionary', counts)
