@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.366": ["Nouveaux dessins : le balayage bas du Pendule est peint dans toutes les directions : il ramène la lame loin en arrière et tranche à hauteur des genoux."],
 	"0.38.365": ["Nouveaux dessins : le tir du Rétiaire vers le haut à droite et de dos est peint aussi, il tire maintenant de la même façon dans toutes les directions."],
 	"0.38.364": ["Nouveaux dessins : le tir du Rétiaire vers le bas à droite et vers la droite est peint : il s'arc-boute, le canon recule dans une bouffée de fumée et la machine tangue sur ses pattes."],
 	"0.38.363": ["Nouveaux dessins : le Rétiaire trottine maintenant sur ses six pattes dans toutes les directions (seule la marche vers vous était peinte avant)."],
