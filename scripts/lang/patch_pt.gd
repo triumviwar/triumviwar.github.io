@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.383": ["A morte do Pífaro foi pintada em todas as vistas: o pífaro voa da boca e ele cai."],
 	"0.38.382": ["A morte do Tambor foi pintada em todas as vistas: atingido, de joelhos, caindo, deitado com o tambor ao lado."],
 	"0.38.381": ["O Oficial Leve a pé agora recarrega a pistola numa animação pintada (cartucho, pólvora, vareta) em vez de ficar parado."],
 	"0.38.380": ["O tiro do Saltador contra voadores foi pintado: ele ergue o braço lançador em todas as vistas (o braço de garra antigo sumiu)."],

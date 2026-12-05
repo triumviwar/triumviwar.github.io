@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.383": ["La morte del Pifferaio è dipinta in ogni vista: il piffero gli vola dalle labbra e cade."],
 	"0.38.382": ["La morte del Tamburino è dipinta in ogni vista: colpito, in ginocchio, cade e giace accanto al suo tamburo."],
 	"0.38.381": ["L’ufficiale leggero a piedi ora ricarica la pistola con un’animazione dipinta (cartuccia, polvere, bacchetta) invece di restare fermo."],
 	"0.38.380": ["Il tiro del Saltatore contro i volanti è dipinto: alza il braccio lanciatore in ogni vista (il vecchio braccio a pinza non c’è più)."],

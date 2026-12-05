@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.383": ["La mort du Fifre est peinte sous tous les angles : le fifre lui échappe des lèvres et il tombe."],
 	"0.38.382": ["La mort du Tambour est peinte sous tous les angles : touché, à genoux, il tombe et gît près de son tambour."],
 	"0.38.381": ["L’officier léger à pied recharge maintenant son pistolet dans une animation peinte (cartouche, poudre, baguette) au lieu de rester immobile."],
 	"0.38.380": ["Le tir du Sauteur contre les volants est peint : il lève son bras lanceur sous tous les angles (l’ancien bras-pince a disparu)."],
