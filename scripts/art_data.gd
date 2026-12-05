@@ -487,6 +487,11 @@ const BASE_UNITS := {
 		"walk_se": 5,
 	}},
 	"cuirassier": {"cell": Vector2i(98, 70), "anchor": Vector2(49, 66), "frames": {
+		"slash_e": 8,
+		"slash_n": 8,
+		"slash_ne": 8,
+		"slash_s": 8,
+		"slash_se": 8,
 		"attack_e": 4,
 		"attack_n": 4,
 		"attack_ne": 4,

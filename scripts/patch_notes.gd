@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.372", "items": [
+		"New art: the Cuirassier's sabre blow at the gallop is painted in every view too, and the Horseman's sits better in its frame (the raised sabre is no longer clipped).",
+	]},
 	{"v": "0.38.371", "items": [
 		"New art: the Horseman's sabre blow at the gallop is painted in every view: he raises the sabre, cuts down across the horse's path and brings it back up without slowing, instead of the drawn arc. The Cuirassier's comes next.",
 	]},

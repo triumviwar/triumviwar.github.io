@@ -75,7 +75,7 @@ NONE5 = (0, 0, 0, 0, [5])       # an empty keep box: no horse in frame 5
 CONFIG = {
     "cuirassier": {
         "test": "grey",
-        "anims": ["idle", "walk", "attack", "death", "mount", "pistol"],
+        "anims": ["idle", "walk", "attack", "death", "mount", "pistol", "slash"],
         # (rows into his coat: side on, his arm reaches the reins over the horse's neck;
         # head on, the horse's head is in front of his chest)
         # (not once he falls: the horse rears and rolls over above the red; a negative

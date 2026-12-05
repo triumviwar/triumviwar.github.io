@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.372": ["Arte nova: o golpe de sabre do Couraceiro a galope também foi pintado em todas as direções, e o do Cavaleiro ficou melhor no quadro (o sabre erguido não é mais cortado)."],
 	"0.38.371": ["Arte nova: o golpe de sabre do Cavaleiro a galope foi pintado em todas as direções: ele ergue o sabre, corta para baixo diante do cavalo e o traz de volta sem diminuir o passo, no lugar do arco desenhado. O do Couraceiro vem a seguir."],
 	"0.38.370": ["Arte nova: o Cuco virando Coruja Tique-Taque foi pintado em todas as direções: a caixa vermelha se abre nas engrenagens, placas de latão deslizam para fora, a cabeça da coruja se desdobra e o peso desce na corrente, no ritmo da reconstrução."],
 	"0.38.369": ["Arte nova: a Balista de Mola agora mostra a tripulação dando corda depois de cada tiro quando vista de lado: a manivela gira, a corda é puxada e o próximo parafuso desliza para o lugar, no ritmo da recarga. As outras direções vêm depois."],

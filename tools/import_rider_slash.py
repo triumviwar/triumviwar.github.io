@@ -8,7 +8,7 @@ The strip is taller than the unit's cell (TOP px more on top, for the raised sab
 they were for a taller strip), the cell's width otherwise.
 Per view: the 8 figures cut at the empty columns (dilated, so a sabre drawn apart joins its rider), keyed off the navy,
 one scale for the row (frames 5-7, the sabre low, as tall as the walk strip, hat to hooves), each frame's horse (the lower 55% of the
-figure) centred where the walk's first frame has it, and the row's median bottom on the walk's feet line; specks
+figure) centred where the walk's first frame has it, and each frame's lowest hoof on the walk's feet line; specks
 cleaned, the coat reds snapped to the team keys (tools/import_cannon2.py).
 Then run tools/import_horse_coats.py (the horse's coat masks for the new strips).
   python3 tools/import_rider_slash.py [unit] [views...]      (unit: horseman, the default)"""
@@ -24,7 +24,7 @@ SRC = 'art/redraws/%s_slash_%s_chatgpt.png'
 NAVY = np.array([0, 22, 48])
 TOL = 46
 CW, CH = 98, 70
-TOP = 24
+TOP = 34
 N = 8
 VIEWS = ['s', 'se', 'e', 'ne', 'n']
 
@@ -93,11 +93,10 @@ def one(unit, v):
     fl = figures(SRC % (unit, v))
     k = float(np.median([fig_h(f) for f in wf])) / float(np.median([fig_h(o) for o in fl[4:7]]))     # (frames 5-7: the sabre low)
     sh = [shrink(o, k) for o in fl]
-    dy = int(round(feet - np.median([bottom(s) for s in sh])))
     ch = CH + TOP
     strip = np.zeros((ch, CW * N, 4), np.uint8)
     for i, s in enumerate(sh):
-        dx = int(round(hx - horse_x(s)))
+        dx, dy = int(round(hx - horse_x(s))), int(round(feet - bottom(s)))
         ys, xs = np.nonzero(s[..., 3] > 0)
         yy, xx = ys + dy, xs + dx
         ok = (yy >= 0) & (yy < ch) & (xx >= 0) & (xx < CW)
