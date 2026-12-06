@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.399": ["Kriegskarten beim Zoomen: Die Kampagnen- und die Weltkriegskarte bleiben glatt statt pixelig, und die gezeichnete Karte bekommt aus der Nähe feinere Küsten, Flüsse und Gradlinien."],
 	"0.38.398": ["Mauern: Nur eine Mauer, die auf ein Gebäude trifft, wird bis zu ihm geschlossen; eine Ein-Feld-Lücke neben einer anderen Mauer, Klippe oder Felsen bleibt eine Lücke."],
 	"0.38.397": ["Mauern: Eine gezogene Mauer schließt an das anvisierte Gebäude, die Mauer, Klippe oder Felsen an (keine Ein-Feld-Löcher mehr an Dächern), und ihr Endstück schließt im Bild ans Gebäude an."],
 	"0.38.396": ["Hauptmenü: Der grüne Knopf ist zuerst die empfohlene Wahl, danach der zuletzt gedrückte in dieser Gruppe (gemerkt)."],

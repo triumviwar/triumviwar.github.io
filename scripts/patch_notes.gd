@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.399", "items": [
+		"War maps zoomed in: the campaign map and the World War map stay smooth instead of turning into squares, and the drawn map gains finer coasts, rivers and degree lines the closer you go.",
+	]},
 	{"v": "0.38.398", "items": [
 		"Walls: only a wall that meets a building is closed up to it; a one-cell gap left beside another wall, a cliff or rocks stays a gap.",
 	]},

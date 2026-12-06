@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.399": ["Mapas de guerra com zoom: o mapa da campanha e o da Guerra Mundial ficam suaves em vez de virarem quadradinhos, e o mapa desenhado ganha costas, rios e linhas de grau mais finos quanto mais perto."],
 	"0.38.398": ["Muralhas: só um muro que encontra um prédio é fechado até ele; uma brecha de uma casa deixada junto a outro muro, penhasco ou rocha continua sendo brecha."],
 	"0.38.397": ["Muralhas: um muro arrastado fecha contra o prédio, muro, penhasco ou rocha visado (sem mais buracos de uma casa junto aos telhados), e a última peça encosta no prédio no desenho."],
 	"0.38.396": ["Menu principal: o botão verde é a escolha sugerida no início, depois a última que você apertou naquele grupo (lembrada)."],

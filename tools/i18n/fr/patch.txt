@@ -1,4 +1,5 @@
 # Patch notes in French: <version>#<item> ;; text (items in the order of scripts/patch_notes.gd)
+0.38.399#0 ;; Cartes de guerre zoomées : la carte de campagne et celle de la Guerre mondiale restent lisses au lieu de pixelliser, et la carte dessinée gagne côtes, rivières et lignes de degrés plus fines de près.
 0.38.398#0 ;; Murs : seul un mur qui rejoint un bâtiment est fermé jusqu'à lui ; un trou d'une case laissé près d'un autre mur, d'une falaise ou de rochers reste un trou.
 0.38.397#0 ;; Murs : un mur tiré se ferme contre le bâtiment, le mur, la falaise ou les rochers visés (plus de trou d'une case près des toits), et sa pièce finale rejoint le bâtiment sur le dessin.
 0.38.396#0 ;; Menu principal : le bouton vert est d'abord le choix suggéré, puis le dernier que vous avez pressé dans ce groupe (mémorisé).
