@@ -261,12 +261,21 @@ func _film_fight() -> void:
 	var prev := PackedByteArray()
 	var rev := 0
 	var nf := 0
-	for f in 120:
-		for i in 3:
+	var el := 0.0
+	var shot := 0.0
+	var kept := 0
+	while kept < 47:
+		# (about 70 puffs a second: once the first ones reach the end of their lives (2.3 s on), puffs fade out and are
+		# removed every frame while new ones are made: the moment the owner saw them come back, 2026-12-06)
+		shot += g.get_process_delta_time() * 24.0
+		while shot >= 1.0:
+			shot -= 1.0
 			ps.puff("musket" if rng.randf() < 0.85 else "cannon", at + Vector2(rng.randf_range(-150, 150), rng.randf_range(-100, 100)), Vector2.from_angle(rng.randf() * TAU))
 		await process_frame
-		if f < 70:
+		el += g.get_process_delta_time()
+		if el < 3.0:
 			continue
+		kept += 1
 		var img: Image = root.get_viewport().get_texture().get_image().get_region(crop)
 		img.convert(Image.FORMAT_L8)
 		img.resize(300, 200, Image.INTERPOLATE_BILINEAR)

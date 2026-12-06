@@ -122,8 +122,6 @@ var _veil: MultiMeshInstance2D
 var _buf := PackedFloat32Array()
 var _mat: ShaderMaterial               # (shared by both layers: "since", the time since the last tick)
 var _since := 0.0
-var _n := 0                            # puffs written into the buffers at the last tick (the haze, the veil)
-var _nv := 0
 var _mmv: MultiMesh                    # the veil's puffs
 var _bufv := PackedFloat32Array()
 var _capv := 0
@@ -371,11 +369,7 @@ func _process(delta: float) -> void:
 		ticks += 1
 	elif _mat and alive > 0:
 		_since = minf(_acc, step)
-		if legacy:
-			_mat.set_shader_parameter("since", _since)
-		else:
-			_carry(_since)
-			tick_us += Time.get_ticks_usec() - _p0
+		_mat.set_shader_parameter("since", _since)
 	Prof.add("powder smoke", _p0)
 
 
@@ -563,9 +557,7 @@ func tick(dt: float) -> void:
 		return
 	# (per instance: transform 8 floats, colour 4, custom 4: the frame, the velocity (x, y) and the alpha's rate)
 	_since = 0.0
-	_n = n
-	_nv = nv
-	if _mat and legacy:
+	if _mat:
 		_mat.set_shader_parameter("since", 0.0)
 	if n > 0:
 		_mm.buffer = _buf
@@ -575,38 +567,6 @@ func tick(dt: float) -> void:
 	if nv > 0:
 		_mmv.buffer = _bufv
 	_mmv.visible_instance_count = nv
-
-
-## Between two ticks: every drawn puff carried on by `since` seconds (its velocity, its alpha's rate, its growth), written
-## into the MultiMesh here, every frame. (smoke-blink, docs/smoke_blink.md: before, the shader did it from a "since"
-## uniform, but the renderer used a material's new value one frame after the MultiMesh's new buffer: on every tick frame
-## the haze was drawn with the new spots and the old since, a step ahead, and the next frame a step back. Filmed (a
-## cannon's puffs, 30 frames a second, 20 ticks): every puff stepped forward 4 px and back 1 px, its brightness up and
-## down, 15 times a second: the "blinking and choppy, like lagging" haze.)
-func _carry(since: float) -> void:
-	if _mm == null:
-		return
-	var b := _buf.duplicate()
-	_carry_buf(b, _n, since)
-	if _n > 0:
-		_mm.buffer = b
-	if _mmv != null and _nv > 0:
-		var bv := _bufv.duplicate()
-		_carry_buf(bv, _nv, since)
-		_mmv.buffer = bv
-
-
-static func _carry_buf(b: PackedFloat32Array, count: int, since: float) -> void:
-	for i in count:
-		var o := i * 16
-		var g := 1.0 + b[o + 10] * 4.0 * since          # (blue: its growth, a share of its size a second / 4)
-		b[o] *= g
-		b[o + 1] *= g
-		b[o + 4] *= g
-		b[o + 5] *= g
-		b[o + 3] += b[o + 13] * since
-		b[o + 7] += b[o + 14] * since
-		b[o + 11] = clampf(b[o + 11] + b[o + 15] * since, 0.0, 1.0)
 
 
 ## Ticks a second.
@@ -686,9 +646,9 @@ varying vec4 tint;
 void vertex() {
 	frame = INSTANCE_CUSTOM.x;
 	tint = vec4(COLOR.r, COLOR.g, COLOR.r * 0.97, clamp(COLOR.a + INSTANCE_CUSTOM.w * since, 0.0, 1.0));
-	// (COLOR.b: how fast it grows, used by the script; the tint's blue is the grey x 0.97. "since" is only set under the old
-	// rules (PowderSmoke.legacy): the script now carries the puffs on itself, docs/smoke_blink.md)
-	VERTEX = (MODEL_MATRIX * vec4(VERTEX, 0.0, 1.0)).xy + INSTANCE_CUSTOM.yz * since;
+	// (COLOR.b: how fast it grows, a share of its size a second / 4: grown on between the ticks too; the tint's blue is
+	// the grey x 0.97)
+	VERTEX = (MODEL_MATRIX * vec4(VERTEX * (1.0 + COLOR.b * 4.0 * since), 0.0, 1.0)).xy + INSTANCE_CUSTOM.yz * since;
 }
 void fragment() {
 	// (the painted frames touch their edges: kept inside the frame, so no line from the next one, and faded to
