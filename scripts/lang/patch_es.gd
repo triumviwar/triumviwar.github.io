@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.393": ["Espectador: cámara y visión son dos opciones (libre o fijada en un jugador; todo o solo lo que ve), teclas L y V; la cámara que sigue solo muestra lo que ese jugador ve; al mirar, el cursor es el de latón neutral; las púas de los cursores de la Nidada son verdes."],
 	"0.38.392": ["Pintura del menú principal: el escudo redondo del soldado de cuerda vuelve a estar entero, con la hoja de la espada cruzando por delante."],
 	"0.38.391": ["El Retador Tirano corriendo de espaldas y el Retador Venenoso caminando hacia el nordeste están pintados de nuevo: las patas dan zancadas y la cola se balancea."],
 	"0.38.390": ["El paso del Escupidor de lado y hacia el nordeste está pintado de nuevo: un andar de acecho de verdad en lugar de arrastrar los pies."],

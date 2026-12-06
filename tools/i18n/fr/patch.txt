@@ -1,4 +1,5 @@
 # Patch notes in French: <version>#<item> ;; text (items in the order of scripts/patch_notes.gd)
+0.38.393#0 ;; Spectateur : la caméra et la vision sont deux choix (libre ou verrouillée sur un joueur ; tout ou seulement ce qu'il voit), touches L et V ; la caméra qui suit ne montre que ce que ce joueur voit ; en observant, le curseur de laiton neutre ; les pointes des curseurs de la Couvée sont vertes.
 0.38.392#0 ;; Tableau du menu principal : le bouclier rond du soldat mécanique est de nouveau entier, la lame passant devant.
 0.38.391#0 ;; Le Challenger tyran qui court de dos et le Challenger venimeux qui marche vers le nord-est sont repeints : les pattes enjambent, la queue balance.
 0.38.390#0 ;; La marche du Cracheur de profil et vers le nord-est est repeinte : une vraie démarche de chasse au lieu d’un pas traînant.
