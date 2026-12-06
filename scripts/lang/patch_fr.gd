@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.397": ["Murs : un mur tiré se ferme contre le bâtiment, le mur, la falaise ou les rochers visés (plus de trou d'une case près des toits), et sa pièce finale rejoint le bâtiment sur le dessin."],
 	"0.38.396": ["Menu principal : le bouton vert est d'abord le choix suggéré, puis le dernier que vous avez pressé dans ce groupe (mémorisé)."],
 	"0.38.395": ["Lecteur de musique en partie : LECTEUR DE MUSIQUE dans le menu de partie et dans Réglages > SON, en jouant, en regardant ou en replay (téléphone aussi) ; PRÉCÉDENT à côté de SUIVANT ; le bouton retour du téléphone recule d'un pas au lieu de demander de quitter."],
 	"0.38.394": ["Menu principal : un groupe ouvert affiche son nom sous le titre (JOUER, MULTIJOUEUR, EXTRAS ; JOUER › CAMPAGNE, JOUER › GUERRE MONDIALE)."],

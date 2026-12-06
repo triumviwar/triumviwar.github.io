@@ -1,4 +1,5 @@
 # Patch notes in German: <version>#<item> ;; text (items in the order of scripts/patch_notes.gd)
+0.38.397#0 ;; Mauern: Eine gezogene Mauer schließt an das anvisierte Gebäude, die Mauer, Klippe oder Felsen an (keine Ein-Feld-Löcher mehr an Dächern), und ihr Endstück schließt im Bild ans Gebäude an.
 0.38.396#0 ;; Hauptmenü: Der grüne Knopf ist zuerst die empfohlene Wahl, danach der zuletzt gedrückte in dieser Gruppe (gemerkt).
 0.38.395#0 ;; Musikspieler im Match: MUSIKSPIELER im Matchmenü und unter Einstellungen > TON, beim Spielen, Zuschauen oder in Wiederholungen (auch am Handy); ZURÜCK neben WEITER; die Zurück-Taste des Handys geht einen Schritt zurück statt nach dem Beenden zu fragen.
 0.38.394#0 ;; Hauptmenü: Eine geöffnete Gruppe zeigt ihren Namen unter dem Titel (SPIELEN, MEHRSPIELER, EXTRAS; SPIELEN › KAMPAGNE, SPIELEN › WELTKRIEG).

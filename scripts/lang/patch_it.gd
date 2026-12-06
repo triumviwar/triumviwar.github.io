@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.397": ["Mura: un muro trascinato si chiude contro l'edificio, il muro, la scogliera o le rocce mirati (niente più buchi di una casella vicino ai tetti), e il pezzo finale si unisce all'edificio nel disegno."],
 	"0.38.396": ["Menu principale: il pulsante verde è all'inizio la scelta consigliata, poi l'ultima premuta in quel gruppo (ricordata)."],
 	"0.38.395": ["Lettore musicale in partita: LETTORE MUSICALE nel menu di partita e in Impostazioni > SUONO, giocando, guardando o nei replay (anche sul telefono); PRECEDENTE accanto a SUCCESSIVO; il tasto indietro del telefono torna di un passo invece di chiedere di uscire."],
 	"0.38.394": ["Menu principale: un gruppo aperto mostra il suo nome sotto il titolo (GIOCA, MULTIGIOCATORE, EXTRA; GIOCA › CAMPAGNA, GIOCA › GUERRA MONDIALE)."],
