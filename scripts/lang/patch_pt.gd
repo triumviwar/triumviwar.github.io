@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.402": ["Mapa da Guerra Mundial: regiões, cidades, estandartes e rotas ficam sobre a terra pintada de cada mapa (Roma na Itália, Lisboa em Portugal; nenhuma cidade no mar)."],
 	"0.38.401": ["A página do projeto (README) ficou curta: onde jogar, o que é o jogo, poucos parágrafos."],
 	"0.38.400": ["Guerra Mundial renovada (guerras novas): povoados que crescem, espaços e cadeias de construções, regimentos recrutados nas construções (Dragões, Morteiros, Redeiros, Balestras de Mola, Desafiantes), a Ninhada enraizando criaturas em vez de construir, muralhas e cerco, dois passos de marcha por estação, estandartes dos exércitos com o alcance desenhado, ícones, painel da região, catálogo de construções e resumo do turno. Guerras antigas mantêm suas regras."],
 	"0.38.399": ["Mapas de guerra com zoom: o mapa da campanha e o da Guerra Mundial ficam suaves em vez de virarem quadradinhos, e o mapa desenhado ganha costas, rios e linhas de grau mais finos quanto mais perto."],
