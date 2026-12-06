@@ -46,6 +46,9 @@ static func step(w: WWWar) -> Dictionary:
 		var to := _target(w, a, margin)
 		if to != "":
 			var res := w.move(String(a["id"]), to)
+			# (MOVEMENT POINTS: an army that walked on through its own land may go on this season)
+			if String(res.get("kind", "")) == "move" and not w.army(String(a["id"])).is_empty() and not bool(a["moved"]):
+				(st["done"] as Array).erase(String(a["id"]))
 			res["kind_move"] = res.get("kind", "")
 			res["kind"] = "move"
 			res["army"] = String(a["id"])
@@ -78,9 +81,7 @@ static func _defence_here(w: WWWar, rid: String, f: String) -> float:
 	var D := 0.0
 	for a in w.armies_at(rid, f):
 		D += w.army_value(a) * (1.0 + w.numf("VET_STEP") * int(a["vet"]))
-	D += WWRules.worth(rid) * w.numf("GUARD") + float(WWRules.building(f, String(w.d["regions"][rid]["build"])).get("defence", 0))
-	if rid == w.capital(f):
-		D += w.capital_guard(f)
+	D += w.region_guard(rid) if w.owner(rid) == f else 0.0
 	return D * (w.numf("DEFEND_CAPITAL") if rid == w.capital(f) else w.numf("DEFEND"))
 
 
@@ -92,6 +93,8 @@ static func _frontier(w: WWWar, rid: String, f: String) -> bool:
 
 
 static func _build_one(w: WWWar, f: String) -> Dictionary:
+	if w.settled():
+		return _build_one4(w, f)
 	var gold := w.gold(f)
 	var reserve := 100
 	var best := ""
@@ -142,6 +145,8 @@ static func _has_muster_near(w: WWWar, f: String, rid: String) -> bool:
 
 
 static func _recruit_one(w: WWWar, f: String, keep_at := -1) -> Dictionary:
+	if w.settled():
+		return _recruit_one4(w, f, keep_at)
 	var regs: Array = WWRules.REGIMENTS[f]
 	# where: the muster place under the most threat, else the one nearest the enemy
 	var best := ""
@@ -324,3 +329,116 @@ static func _leader(w: WWWar, f: String) -> String:
 		if o != f and w.alive(o) and (best == "" or w.land_worth(o) > w.land_worth(best)):
 			best = o
 	return best
+
+
+
+# ------------------------------------------------------------------ the settlements (rules version 4)
+
+## The kind of each side's chains for the computer: its economy, order, defence and first military chain.
+const ECO := {"crown": ["farms", "market"], "clockwork": ["cog_press", "trade_post"], "brood": ["rootmaw"]}
+const ORDER := {"crown": "church", "clockwork": "regulator", "brood": "egg_bed"}
+const DEF := {"crown": "walls", "clockwork": "bastion", "brood": "mound_turtle"}
+const MIL := {"crown": ["barracks", "stables", "foundry"], "clockwork": ["light_works", "heavy_works"], "brood": ["tyrant_sire", "venom_sire"]}
+const SPECIAL := {"crown": "harbour", "clockwork": "mainspring", "brood": "mist_bed"}
+## The army each side aims for (share of its worth by regiment): the computer raises what it lacks most.
+const MIX := {"crown": {"foot": 0.5, "horse": 0.18, "guns": 0.2, "dragoons": 0.06, "mortars": 0.06},
+	"clockwork": {"soldiers": 0.42, "springers": 0.15, "pendulums": 0.25, "netters": 0.06, "ballistas": 0.12},
+	"brood": {"raptors": 0.38, "spitters": 0.3, "brutes": 0.16, "tyrants": 0.1, "venoms": 0.06}}
+
+
+## One construction: the best thing to build in any region of its own with nothing under way.
+static func _build_one4(w: WWWar, f: String) -> Dictionary:
+	var reserve := 100
+	var best := ""
+	var best_b := ""
+	var best_score := 0.0
+	var musters := 0
+	for rid in w.regions_of(f):
+		if w.is_muster(rid, f):
+			musters += 1
+	for rid in w.regions_of(f):
+		var reg: Dictionary = w.d["regions"][rid]
+		if not (reg.get("cons", {}) as Dictionary).is_empty():
+			continue
+		var front := _frontier(w, rid, f)
+		var threat := _threat(w, rid, f)
+		var unrest := float(reg["unrest"])
+		var worth := float(WWRules.worth(rid))
+		var full := (reg["slots"] as Array).size() >= WWBuild.slots_for(w.tier(rid))
+		var cands := {}
+		for e in ECO[f]:
+			cands[e] = 1.0 + worth * 0.6 + w.numf("BIOME_INCOME", f, WWRules.biome(rid), 1.0) - (0.4 if e != ECO[f][0] else 0.0)
+		cands[ORDER[f]] = 4.5 if unrest > 30.0 else (1.5 if unrest > 15.0 else 0.2)
+		cands[DEF[f]] = 3.5 if (front and threat > 0.0 and rid != w.capital(f)) else (1.2 if front else 0.1)
+		var mil: Array = MIL[f]
+		for i in mil.size():
+			var m := String(mil[i])
+			var have := WWBuild.has(reg, m)
+			var sc := 0.3
+			if have > 0:
+				sc = 1.6 if rid == w.capital(f) else 1.0          # (a building raised a tier raises more)
+			elif front and musters < 2 + w.regions_of(f).size() / 6 and i == 0:
+				sc = 3.0          # (a place to raise soldiers near the front)
+			cands[m] = sc
+		cands[SPECIAL[f]] = 0.8
+		cands[WWBuild.main_id(f)] = (2.5 + worth) if full else 0.6 + worth * 0.3
+		for b in cands:
+			if w.build_problem(rid, b) != "":
+				continue
+			var cost := w.build_cost(rid, b)
+			if w.gold(f) - cost < reserve:
+				continue
+			var score := float(cands[b]) - cost / 900.0
+			# (a new slot filled costs a place: in a full-ish settlement prefer raising what stands)
+			if WWBuild.has(reg, b) > 0:
+				score += 0.3
+			if score > best_score:
+				best_score = score
+				best = rid
+				best_b = b
+	if best == "":
+		return {}
+	w.build(best, best_b)
+	return {"kind": "build", "region": best, "build": best_b}
+
+
+static func _recruit_one4(w: WWWar, f: String, keep_at := -1) -> Dictionary:
+	# what the side has, by regiment kind (its share of the army's worth)
+	var have := {}
+	var total := 1.0
+	var unit_reg := {}
+	for r in w.regiments(f):
+		for k in r["units"]:
+			unit_reg[k] = String(r["id"])
+	for a in w.armies_of(f):
+		for k in a["units"]:
+			var v := float(WWRules.UNIT_VALUE.get(k, 0)) * int(a["units"][k])
+			have[unit_reg.get(k, "")] = float(have.get(unit_reg.get(k, ""), 0.0)) + v
+			total += v
+	var best := ""
+	var best_g := ""
+	var best_score := -INF
+	for rid in w.regions_of(f):
+		if not w.is_muster(rid, f):
+			continue
+		var place := _threat(w, rid, f) - _defence_here(w, rid, f) * 0.5
+		if _frontier(w, rid, f):
+			place += 300.0
+		if rid == w.capital(f):
+			place += 100.0
+		var keep := 150 if _threat(w, rid, f) > _defence_here(w, rid, f) else 350
+		if keep_at >= 0:
+			keep = keep_at
+		for g in WWBuild.raises(w.d["regions"][rid], f):
+			if w.recruit_problem(rid, g) != "" or w.gold(f) - w.recruit_cost(rid, g) < keep:
+				continue
+			var lack := float(MIX[f].get(g, 0.05)) - float(have.get(g, 0.0)) / total
+			var score := place / 400.0 + lack * 10.0
+			if score > best_score:
+				best_score = score
+				best = rid
+				best_g = g
+	if best == "":
+		return {}
+	w.recruit(best, best_g)
+	return {"kind": "recruit", "region": best, "regiment": best_g}

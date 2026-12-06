@@ -29,6 +29,8 @@ static func make(setup: Dictionary) -> WWWar:
 	for r in WWRules.region_list():
 		var id := String(r["id"])
 		d_region(w, id)
+		if w.settled():
+			WWBuild.init_region(w.d["regions"][id], id)
 	for f in order:
 		w.d["factions"][f] = {"who": String(players[f]), "gold": int(w.numf("START_GOLD")), "capital": WWRules.CAPITAL[f],
 			"out": false, "income_last": 0, "upkeep_last": 0}
@@ -40,6 +42,8 @@ static func make(setup: Dictionary) -> WWWar:
 		for rid in WWRules.START[f] + extra:
 			w.d["regions"][rid]["owner"] = f
 			w.d["regions"][rid]["unrest"] = 0.0
+			if w.settled():
+				WWBuild.init_start(w.d["regions"][rid], rid, f, rid == WWRules.CAPITAL[f])
 		# (achievements: the regions each side started with, and whether it ever lost one: NOT ONE CAPITAL)
 		if not w.d.has("home"):
 			w.d["home"] = {}
@@ -47,6 +51,7 @@ static func make(setup: Dictionary) -> WWWar:
 			w.d["fell_by"] = {}
 		w.d["home"][f] = (WWRules.START[f] + extra).duplicate()
 		var a := w.new_army(f, WWRules.CAPITAL[f], WWRules.START_ARMY[f].duplicate())
+		a["mp"] = int(w.numf("MOVE_POINTS", null, null, 1.0))
 		if w.d["heroes_on"]:
 			for h in WWRules.HEROES.get(f, []):
 				w.d["heroes"][String(h["id"])] = {"f": f, "army": String(a["id"]), "back": 0}
@@ -109,6 +114,19 @@ static func from_dict(v: Dictionary) -> WWWar:
 		fd["gold"] = int(fd["gold"])
 	for r in w.d["regions"].values():
 		r["guard"] = int(r.get("guard", 0))
+		if r.has("tier"):
+			r["tier"] = int(r["tier"])
+			for sl in r.get("slots", []):
+				sl["t"] = int(sl["t"])
+			var c: Dictionary = r.get("cons", {})
+			if not c.is_empty():
+				c["t"] = int(c["t"])
+				c["left"] = int(c["left"])
+			for k in r.get("raised", {}):
+				r["raised"][k] = int(r["raised"][k])
+	for a in w.d["armies"].values():
+		if a.has("mp"):
+			a["mp"] = int(a["mp"])
 	w.rng.seed = int(w.d.get("seed", 0))
 	if w.d.get("rng") is String:
 		w.rng.state = (w.d["rng"] as String).to_int()
@@ -167,6 +185,53 @@ func numf(k: String, a: Variant = null, b: Variant = null, dflt: Variant = 0.0) 
 ## A rule switch (WWRules: true / false; a tuning override 0 / 1).
 func rule_on(k: String) -> bool:
 	return bool(num(k, null, null, false))
+
+
+## SETTLEMENTS (rules version 4, docs/world_war_revamp.md): building slots and chains, recruitment from buildings,
+## movement points. A war of an older version keeps one building a region (WWRules.BUILDINGS) and one step a season.
+func settled() -> bool:
+	return rule_on("SETTLEMENTS")
+
+
+## The regiments a side may raise in this war (more with the settlements: WWRules.REGIMENTS4).
+func regiments(f: String) -> Array:
+	return WWRules.REGIMENTS4.get(f, []) if settled() else WWRules.REGIMENTS.get(f, [])
+
+
+## A region's settlement tier (1 in an old war).
+func tier(rid: String) -> int:
+	return int(d["regions"][rid].get("tier", 1))
+
+
+## The DEFENCE a region's holder adds to its guard (not its armies): its worth x GUARD, its buildings (walls count
+## less against an army with guns: SIEGE), its settlement's size, a capital's fading guard. Free land: its militia.
+func region_guard(rid: String, siege := 0.0) -> float:
+	var own := owner(rid)
+	var reg: Dictionary = d["regions"][rid]
+	if own == "":
+		return float(reg["guard"])
+	var g := float(WWRules.worth(rid) * numf("GUARD"))
+	if settled():
+		var walls := WWBuild.total(reg, own, "defence")
+		g += walls * maxf(WWBuild.SIEGE_FLOOR, 1.0 - WWBuild.SIEGE_K * siege)
+		g += float(WWBuild.TIER_DEFENCE[clampi(tier(rid), 0, 4)])
+	else:
+		g += float(WWRules.building(own, String(reg["build"])).get("defence", 0))
+	if capital(own) == rid:
+		g += capital_guard(own)
+	return g
+
+
+## The share of an army's worth in siege units (guns, Pendulums, Ballistas, Brutes).
+func siege_share(a: Dictionary) -> float:
+	var v := float(army_value(a))
+	if v <= 0.0:
+		return 0.0
+	var s := 0.0
+	for k in a["units"]:
+		if WWBuild.SIEGE_UNITS.has(k):
+			s += float(WWRules.UNIT_VALUE.get(k, 0)) * int(a["units"][k])
+	return s / v
 
 
 # ------------------------------------------------------------------ reading the war
@@ -261,7 +326,8 @@ func seat_hops(f: String) -> Dictionary:
 		return hops(f)
 	var seats: Array = []
 	for rid in regions_of(f):
-		if is_muster(rid, f):
+		if (settled() and (rid == capital(f) or WWBuild.any_flag(d["regions"][rid], f, "seat"))) \
+				or (not settled() and is_muster(rid, f)):
 			seats.append(rid)
 	if seats.is_empty():
 		return hops(f)
@@ -313,6 +379,8 @@ func capital_guard(_f := "") -> float:
 func is_muster(rid: String, f: String) -> bool:
 	if owner(rid) != f:
 		return false
+	if settled():
+		return not WWBuild.raises(d["regions"][rid], f).is_empty()
 	if rid == capital(f):
 		return true
 	return bool(WWRules.building(f, String(d["regions"][rid]["build"])).get("muster", false))
@@ -328,6 +396,16 @@ func income(f: String) -> Array:
 
 
 func region_income(rid: String, f: String) -> float:
+	if settled():
+		var reg: Dictionary = d["regions"][rid]
+		var base := float(WWRules.worth(rid) * numf("WORTH_GOLD")) * numf("BIOME_INCOME", f, WWRules.biome(rid), 1.0)
+		base *= float(WWBuild.TIER_INCOME[clampi(tier(rid), 0, 4)])
+		var m := 1.0 + WWBuild.total(reg, f, "income")
+		if WWBuild.any_flag(reg, f, "trade"):
+			for n in WWRules.neighbours(rid):
+				if owner(n) == f and WWBuild.any_flag(d["regions"][n], f, "trade"):
+					m += WWBuild.TRADE_LINK
+		return base * m + WWBuild.total(reg, f, "gold")
 	var b := WWRules.building(f, String(d["regions"][rid]["build"]))
 	var bio := WWRules.biome(rid)
 	var g := float(WWRules.worth(rid) * numf("WORTH_GOLD")) * (numf("BIOME_INCOME", f, bio, 1.0))
@@ -342,7 +420,10 @@ func region_income(rid: String, f: String) -> float:
 func upkeep(f: String) -> int:
 	var u := 0.0
 	for a in armies_of(f):
-		u += army_value(a) * (numf("UPKEEP_SIDE", f, null, numf("UPKEEP")) + numf("UPKEEP_VET") * int(a["vet"]))
+		var off := 0.0
+		if settled() and owner(String(a["at"])) == f:
+			off = WWBuild.best(d["regions"][String(a["at"])], f, "upkeep")
+		u += army_value(a) * (numf("UPKEEP_SIDE", f, null, numf("UPKEEP")) + numf("UPKEEP_VET") * int(a["vet"])) * (1.0 - off)
 	var hp := hops(f)
 	for rid in regions_of(f):
 		u += numf("FAR_GOLD") * maxi(0, int(hp.get(rid, 9)) - int(numf("FAR_HOPS")))
@@ -350,6 +431,11 @@ func upkeep(f: String) -> int:
 
 
 func biome_now(rid: String) -> String:
+	if settled():
+		# (the Brood's settlement from a Swamp up makes temperate land wet: the Clockwork rusts in it)
+		if owner(rid) == "brood" and tier(rid) >= 2 and WWRules.biome(rid) == "temperate":
+			return "wet"
+		return WWRules.biome(rid)
 	return WWRules.biome(rid) if String(d["regions"][rid].get("build", "")) != "swamp" else "wet"
 
 
@@ -472,26 +558,97 @@ func split(aid: String) -> Dictionary:
 	var b := new_army(String(a["f"]), String(a["at"]), half)
 	b["vet"] = a["vet"]
 	b["moved"] = a["moved"]
+	if a.has("mp"):
+		b["mp"] = a["mp"]
 	a["peak"] = army_value(a)
 	return b
 
 
-## Where an army may go this turn: [{"to", "sea"}] (its land and sea neighbours; none once it has moved).
+## Where an army may go this turn: [{"to", "sea"}] (its land and sea neighbours; none once it has moved). With the
+## settlements an army has MOVEMENT POINTS (MOVE_POINTS a season): a land step costs 1, a sea crossing SEA_MOVE.
 func moves_for(aid: String) -> Array:
 	var a := army(aid)
 	if a.is_empty() or bool(a["moved"]) or String(a["f"]) != current():
 		return []
+	var mp := mp_of(a)
 	var out: Array = []
 	for n in WWRules.land_nb(String(a["at"])):
-		out.append({"to": n, "sea": false})
+		if mp >= 1:
+			out.append({"to": n, "sea": false})
 	for n in WWRules.sea_nb(String(a["at"])):
-		out.append({"to": n, "sea": true})
+		if mp >= int(numf("SEA_MOVE", null, null, 1.0)) or not settled():
+			out.append({"to": n, "sea": true})
 	return out
+
+
+## An army's movement points left this season (an old war: 1 until it has moved).
+func mp_of(a: Dictionary) -> int:
+	if bool(a.get("moved", false)):
+		return 0
+	return int(a.get("mp", int(numf("MOVE_POINTS", null, null, 1.0))))
+
+
+## THE MOVEMENT RANGE: every region an army can reach this season, {region: {"cost", "prev", "sea", "end"}} ("end":
+## the march stops there: a battle, a region taken, a sea crossing, no points left). It walks on only through its own
+## side's land with no enemy army in it.
+func reach(aid: String) -> Dictionary:
+	var a := army(aid)
+	var out := {}
+	if a.is_empty() or bool(a["moved"]) or String(a["f"]) != current():
+		return out
+	var f := String(a["f"])
+	var mp := mp_of(a)
+	var sea_c := int(numf("SEA_MOVE", null, null, 1.0)) if settled() else 1
+	var start := String(a["at"])
+	var best := {start: 0}
+	var q: Array = [start]
+	while not q.is_empty():
+		var bi := 0
+		for i in q.size():
+			if int(best[q[i]]) < int(best[q[bi]]):
+				bi = i
+		var r: String = q[bi]
+		q.remove_at(bi)
+		if r != start and bool(out[r]["end"]):
+			continue
+		var steps: Array = []
+		for n in WWRules.land_nb(r):
+			steps.append([n, 1, false])
+		for n in WWRules.sea_nb(r):
+			steps.append([n, sea_c, true])
+		for st in steps:
+			var n: String = st[0]
+			var c := int(best[r]) + int(st[1])
+			if c > mp or n == start:
+				continue
+			if best.has(n) and int(best[n]) <= c:
+				continue
+			best[n] = c
+			var foes := armies_at(n).any(func(x) -> bool: return String(x["f"]) != f)
+			var end := bool(st[2]) or foes or owner(n) != f or c >= mp
+			out[n] = {"cost": c, "prev": r, "sea": bool(st[2]), "end": end}
+			q.append(n)
+	return out
+
+
+## The steps of the march to a region in range (each next to the one before), or [].
+func path_to(aid: String, to: String) -> Array:
+	var rc := reach(aid)
+	if not rc.has(to):
+		return []
+	var path: Array = [to]
+	var at := String(army(aid)["at"])
+	while String(path[0]) != at:
+		var pv := String(rc[path[0]]["prev"])
+		if pv == at:
+			break
+		path.push_front(pv)
+	return path
 
 
 ## March (or sail) an army to a neighbouring region. Returns {"kind": "move" | "merge" | "taken" | "fought" | "battle"
 ## | "refused", "text", "battle": {...} (a battle waiting for the player to choose: fight it or auto-resolve), "result"}.
-func move(aid: String, to: String) -> Dictionary:
+func move(aid: String, to: String, passing := false) -> Dictionary:
 	var a := army(aid)
 	var ok := false
 	var sea := false
@@ -503,9 +660,15 @@ func move(aid: String, to: String) -> Dictionary:
 		return {"kind": "refused", "text": "That army can't go there this turn."}
 	var f := String(a["f"])
 	var from := String(a["at"])
+	var mp_left := mp_of(a) - (int(numf("SEA_MOVE", null, null, 1.0)) if sea else 1)
+	if sea or not settled():
+		mp_left = 0
 	a["moved"] = true
+	a["mp"] = 0
 	if sea:
 		var storm := WWRules.STORM * (3.0 if int(d["storms"]) == int(d["season"]) else 1.0)
+		if settled() and owner(from) == f:
+			storm *= WWBuild.storm_mult(d["regions"][from], f)          # (a Harbour knows the weather)
 		if not has_hero(aid, "valadares") and rng.randf() < storm:
 			log_line(["A storm at sea: %s's army sailing to %s loses a fifth of its men.", fname(f), rname(to)])
 			lose(a, WWRules.STORM_LOSS)
@@ -520,7 +683,10 @@ func move(aid: String, to: String) -> Dictionary:
 		# into its own land: join an army there if there is one (and room)
 		var mates: Array = armies_at(to, f)
 		a["at"] = to
-		if not mates.is_empty():
+		if mp_left > 0:
+			a["mp"] = mp_left          # (marching on through its own land: it may go further this season)
+			a["moved"] = false
+		if not mates.is_empty() and not passing:
 			var m: Dictionary = mates[0]
 			if WWRules.units_count(m["units"]) + WWRules.units_count(a["units"]) <= numf("ARMY_CAP"):
 				add_units(m, a["units"])
@@ -739,13 +905,7 @@ func strengths(b: Dictionary) -> Dictionary:
 	var guard := 0.0
 	var own := owner(to)
 	if own == df:
-		if own == "":
-			guard = float(d["regions"][to]["guard"])
-		else:
-			guard = float(WWRules.worth(to) * numf("GUARD"))
-			guard += float(WWRules.building(own, String(d["regions"][to]["build"])).get("defence", 0))
-			if capital(own) == to:
-				guard += capital_guard(own)
+		guard = region_guard(to, siege_share(att) if settled() else 0.0)
 	D = army_part * (1.0 + numf("VET_STEP") * vet_def) * (numf("HERO_BONUS") if hero_def else 1.0) * (supply(df, to) * numf("VS", df, af, 1.0) if df != "" else 1.0) + guard
 	if df != "":
 		D *= (numf("BIOME_FIGHT", df, bio, 1.0))
@@ -834,12 +994,14 @@ func _take(rid: String, f: String) -> void:
 		reg["owner"] = ""
 		reg["build"] = ""
 		reg["guard"] = int(numf("FREE_GUARD_BASE"))
+		_raze_all(rid)
 		log_line(["The Brood can't live in the cold: %s is laid waste and left free.", rname(rid)])
 	else:
 		reg["owner"] = f
 		if old != f:
 			reg["build"] = ""
 			reg["unrest"] = 30.0 if old != "" else 15.0
+			_raze_all(rid)
 	if old != "" and old != f and capital(old) == rid:
 		_fall(old, f)
 
@@ -864,6 +1026,7 @@ func _fall(f: String, by: String) -> void:
 	var spoils := rule_on("SPOILS") and by != "" and alive(by)
 	for rid in regions_of(f):
 		d["regions"][rid]["build"] = ""
+		_raze_all(rid)
 		if spoils and not (by == "brood" and WWRules.biome(rid) == "cold"):
 			d["regions"][rid]["owner"] = by
 			d["regions"][rid]["unrest"] = numf("SPOILS_UNREST")
@@ -957,6 +1120,8 @@ func _cap_kinds(had: Dictionary, now: Dictionary) -> Dictionary:
 
 ## Why a building can't go up there now ("" = it can).
 func build_problem(rid: String, bid: String) -> String:
+	if settled():
+		return _build_problem4(rid, bid)
 	var f := current()
 	var b := WWRules.building(f, bid)
 	if b.is_empty():
@@ -979,6 +1144,8 @@ func build_problem(rid: String, bid: String) -> String:
 func build(rid: String, bid: String) -> bool:
 	if build_problem(rid, bid) != "":
 		return false
+	if settled():
+		return _build4(rid, bid)
 	var f := current()
 	var b := WWRules.building(f, bid)
 	d["factions"][f]["gold"] = gold(f) - int(b["cost"])
@@ -988,6 +1155,8 @@ func build(rid: String, bid: String) -> bool:
 
 
 func recruit_problem(rid: String, reg_id: String) -> String:
+	if settled():
+		return _recruit_problem4(rid, reg_id)
 	var f := current()
 	var r := WWRules.regiment(f, reg_id)
 	if r.is_empty():
@@ -1007,12 +1176,18 @@ func recruit(rid: String, reg_id: String) -> Dictionary:
 		return {}
 	var f := current()
 	var r := WWRules.regiment(f, reg_id)
-	d["factions"][f]["gold"] = gold(f) - WWRules.regiment_cost(r)
+	d["factions"][f]["gold"] = gold(f) - recruit_cost(rid, reg_id)
+	if settled():
+		var ch := String(WWBuild.raises(d["regions"][rid], f).get(reg_id, ""))
+		var rs: Dictionary = d["regions"][rid].get("raised", {})
+		rs[ch] = int(rs.get(ch, 0)) + 1
+		d["regions"][rid]["raised"] = rs
 	# (it joins the army there with room for it; with none, or all full, it is a new army)
 	var mates: Array = armies_at(rid, f).filter(func(x) -> bool: return WWRules.units_count(x["units"]) + WWRules.units_count(r["units"]) <= numf("ARMY_CAP"))
 	if mates.is_empty():
 		var na := new_army(f, rid, (r["units"] as Dictionary).duplicate())
 		na["moved"] = true          # (new soldiers march next season)
+		na["mp"] = 0
 		return na
 	var a: Dictionary = mates[0]
 	var before := army_value(a)
@@ -1020,6 +1195,167 @@ func recruit(rid: String, reg_id: String) -> Dictionary:
 	if WWRules.regiment_cost(r) > before:
 		a["vet"] = maxi(0, int(a["vet"]) - 1)          # (more recruits than veterans: the army's rank thins)
 	return a
+
+
+# ------------------------------------------------------------------ the settlements (rules version 4, WWBuild)
+
+## Why a chain (or the settlement, its MAIN id) can't be built or raised a tier in a region now ("" = it can).
+func _build_problem4(rid: String, bid: String) -> String:
+	var f := current()
+	var reg: Dictionary = d["regions"][rid]
+	if owner(rid) != f:
+		return "You don't hold this region."
+	var cons: Dictionary = reg.get("cons", {})
+	if not cons.is_empty():
+		return "Something is being built here already."
+	if not armies_at(rid).filter(func(x) -> bool: return String(x["f"]) != f).is_empty():
+		return "An enemy army stands here."
+	var t := WWBuild.next_of(reg, f, bid)
+	if bid == WWBuild.main_id(f):
+		if t > WWBuild.max_tier(rid, rid == capital(f)):
+			return "This settlement can grow no bigger here."
+	else:
+		var c := WWBuild.chain(f, bid)
+		if c.is_empty():
+			return "Not one of your buildings."
+		if t == 0:
+			return "Fully built."
+		if t == 1 and (reg.get("slots", []) as Array).size() >= WWBuild.slots_for(tier(rid)):
+			return "No free building slot: grow the settlement or pull a building down."
+		if t > tier(rid):
+			return "Needs a bigger settlement first."
+		if c.has("biomes") and not (c["biomes"] as Array).has(WWRules.biome(rid)):
+			return "It can't be built in this land."
+		if bool(c.get("port", false)) and not bool(WWRules.region(rid).get("port", false)):
+			return "Only in a port."
+	if gold(f) < build_cost(rid, bid):
+		return "Not enough gold."
+	return ""
+
+
+## What the next tier of a chain (or the settlement) costs here.
+func build_cost(rid: String, bid: String) -> int:
+	var f := owner(rid) if owner(rid) != "" else current()
+	return int(WWBuild.tier_of(f, bid, WWBuild.next_of(d["regions"][rid], f, bid)).get("cost", 0))
+
+
+func _build4(rid: String, bid: String) -> bool:
+	var f := current()
+	var reg: Dictionary = d["regions"][rid]
+	var t := WWBuild.next_of(reg, f, bid)
+	var td := WWBuild.tier_of(f, bid, t)
+	d["factions"][f]["gold"] = gold(f) - int(td.get("cost", 0))
+	reg["cons"] = {"b": bid, "t": t, "left": maxi(1, int(td.get("turns", 1)))}
+	return true
+
+
+## PULL A BUILDING DOWN: its slot is free again at once (nothing paid back). Not the one being built.
+func raze_problem(rid: String, bid: String) -> String:
+	var f := current()
+	if owner(rid) != f:
+		return "You don't hold this region."
+	if WWBuild.has(d["regions"][rid], bid) == 0:
+		return "Not here."
+	if String(d["regions"][rid].get("cons", {}).get("b", "")) == bid:
+		return "It is being built."
+	return ""
+
+
+func raze(rid: String, bid: String) -> bool:
+	if not settled() or raze_problem(rid, bid) != "":
+		return false
+	var reg: Dictionary = d["regions"][rid]
+	reg["slots"] = (reg["slots"] as Array).filter(func(x) -> bool: return String(x["b"]) != bid)
+	return true
+
+
+## Every building of a region gone (taken, risen, its side fallen): the settlement one tier smaller.
+func _raze_all(rid: String) -> void:
+	var reg: Dictionary = d["regions"][rid]
+	if not reg.has("tier"):
+		return
+	reg["slots"] = []
+	reg["cons"] = {}
+	reg["raised"] = {}
+	reg["tier"] = maxi(1, int(reg["tier"]) - WWBuild.CAPTURE_DROP)
+
+
+## The start of a side's turn: its constructions go on a season (finished ones stand), its buildings may raise again.
+## Also writes the TURN SUMMARY (d.summary) the page shows.
+func _constructions(f: String, rep: Array) -> void:
+	var built: Array = []
+	var going: Array = []
+	var idle: Array = []
+	var restless: Array = []
+	for rid in regions_of(f):
+		var reg: Dictionary = d["regions"][rid]
+		reg["raised"] = {}
+		var c: Dictionary = reg.get("cons", {})
+		if not c.is_empty():
+			c["left"] = int(c["left"]) - 1
+			if int(c["left"]) <= 0:
+				var bid := String(c["b"])
+				var t := int(c["t"])
+				if bid == WWBuild.main_id(f):
+					reg["tier"] = t
+				else:
+					var found := false
+					for sl in reg["slots"]:
+						if String(sl["b"]) == bid:
+							sl["t"] = t
+							found = true
+					if not found:
+						(reg["slots"] as Array).append({"b": bid, "t": t})
+				reg["cons"] = {}
+				built.append([rid, bid, t])
+				rep.append(["%s: the %s is finished.", rname(rid), WWBuild.tier_of(f, bid, t).get("name", bid)])
+			else:
+				going.append([rid, String(c["b"]), int(c["t"]), int(c["left"])])
+		if (reg.get("cons", {}) as Dictionary).is_empty() and (reg["slots"] as Array).size() < WWBuild.slots_for(tier(rid)):
+			idle.append(rid)
+		if rid != capital(f) and float(reg.get("unrest", 0.0)) >= 30.0:
+			restless.append(rid)
+	d["summary"] = {"f": f, "built": built, "going": going, "idle": idle, "restless": restless}
+
+
+## A regiment's price in a region (a building's last tier raises it cheaper).
+func recruit_cost(rid: String, reg_id: String) -> int:
+	var f := owner(rid) if owner(rid) != "" else current()
+	var c := WWRules.regiment_cost(WWRules.regiment(f, reg_id))
+	if settled():
+		var reg: Dictionary = d["regions"][rid]
+		var ch := String(WWBuild.raises(reg, f).get(reg_id, ""))
+		if ch != "":
+			c = int(round(c * (1.0 - float(WWBuild.tier_of(f, ch, WWBuild.has(reg, ch)).get("cheap", 0.0)))))
+	return c
+
+
+func _recruit_problem4(rid: String, reg_id: String) -> String:
+	var f := current()
+	if not regiments(f).any(func(r) -> bool: return String(r["id"]) == reg_id):
+		return "Not one of your regiments."
+	if owner(rid) != f:
+		return "You don't hold this region."
+	var ch := String(WWBuild.raises(d["regions"][rid], f).get(reg_id, ""))
+	if ch == "":
+		return "No building here raises it."
+	if WWBuild.raise_left(d["regions"][rid], f, ch) <= 0:
+		return "This building has raised all it can this season."
+	if not armies_at(rid).filter(func(x) -> bool: return String(x["f"]) != f).is_empty():
+		return "An enemy army stands here."
+	if gold(f) < recruit_cost(rid, reg_id):
+		return "Not enough gold."
+	return ""
+
+
+## The building of a side that raises a regiment, and the tier it needs: [chain id, tier] (["", 0] for none).
+func raised_by(f: String, reg_id: String) -> Array:
+	for c in WWBuild.chains(f):
+		var ts: Array = c["tiers"]
+		for i in ts.size():
+			if (ts[i].get("raise", []) as Array).has(reg_id):
+				return [String(c["id"]), i + 1]
+	return ["", 0]
 
 
 # ------------------------------------------------------------------ turns and seasons
@@ -1034,6 +1370,9 @@ func begin_turn() -> Array:
 		d["regions"][rid].erase("built_now")
 	for a in armies_of(f):
 		a["moved"] = false
+		a["mp"] = int(numf("MOVE_POINTS", null, null, 1.0))
+	if settled():
+		_constructions(f, rep)
 	var inc: Array = income(f)
 	var up := upkeep(f)
 	var g := gold(f) + int(inc[1]) - up
@@ -1055,6 +1394,8 @@ func begin_turn() -> Array:
 			loss *= numf("WINTER_COLD")
 		if has_hero(String(a["id"]), "hollweg"):
 			loss = 0.0
+		if settled() and owner(String(a["at"])) == f and WWBuild.any_flag(d["regions"][String(a["at"])], f, "norust"):
+			loss = 0.0          # (a Mainspring keeps the army wound)
 		if loss > 0.0:
 			rep.append(["Rust: the army at %s loses %d%% of its men." if f == "clockwork" else "Cold: the army at %s loses %d%% of its creatures.", rname(String(a["at"])), int(round(loss * 100))])
 			lose(a, loss)
@@ -1063,7 +1404,11 @@ func begin_turn() -> Array:
 		var at := String(a["at"])
 		if owner(at) != f:
 			continue
-		if at == capital(f) or (WWRules.MEND_AT[f] as Array).has(String(d["regions"][at]["build"])):
+		if settled():
+			var share := maxf(numf("MEND") if at == capital(f) else 0.0, WWBuild.best(d["regions"][at], f, "mend"))
+			if share > 0.0:
+				grow(a, share)
+		elif at == capital(f) or (WWRules.MEND_AT[f] as Array).has(String(d["regions"][at]["build"])):
 			grow(a, numf("MEND"))
 	# heroes back from their wounds join an army at the capital
 	for hid in d["heroes"]:
@@ -1087,7 +1432,10 @@ func begin_turn() -> Array:
 			u += numf("UNREST_CLIMATE")
 		if not armies_at(rid, f).is_empty():
 			u -= numf("UNREST_ARMY")
-		u -= float(WWRules.building(f, String(reg["build"])).get("calm", 0))
+		if settled():
+			u -= WWBuild.total(reg, f, "calm") + float(WWBuild.TIER_CALM[clampi(tier(rid), 0, 4)])
+		else:
+			u -= float(WWRules.building(f, String(reg["build"])).get("calm", 0))
 		u -= numf("UNREST_FALL")
 		if String(d.get("event", "")) == "council" and f == "crown" and owner("rome") == "crown" and int(d.get("event_s", -1)) == int(d["season"]):
 			u -= 20.0
@@ -1100,8 +1448,12 @@ func begin_turn() -> Array:
 				reg["build"] = ""
 				reg["unrest"] = 0.0
 				reg["guard"] = WWRules.worth(rid) * 150 + numf("FREE_GUARD_BASE")
+				_raze_all(rid)
 				rep.append(["%s rises against %s and is free again.", rname(rid), fname(f)])
 				log_line(["%s rises against %s and is free again.", rname(rid), fname(f)])
+	if settled() and d.has("summary"):
+		d["summary"]["restless"] = regions_of(f).filter(func(r) -> bool: return r != capital(f) and float(d["regions"][r]["unrest"]) >= 30.0)
+		d["summary"]["idle"] = (d["summary"]["idle"] as Array).filter(func(r) -> bool: return owner(r) == f)
 	return rep
 
 

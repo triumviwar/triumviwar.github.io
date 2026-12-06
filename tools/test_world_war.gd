@@ -170,7 +170,7 @@ func _turn_of(w: WWWar, f: String) -> void:
 
 
 func _climate() -> void:
-	var w := _war()
+	var w := _war({"crown": "normal", "clockwork": "normal", "brood": "normal"}, {"rv": 3})          # (the one-building rules)
 	var br: Dictionary = w.armies_of("brood")[0]
 	br["at"] = "patagonia"
 	br["units"] = {"raptor": 100}
@@ -239,7 +239,7 @@ func _tuning() -> void:
 
 
 func _upkeep_unrest() -> void:
-	var w := _war()
+	var w := _war({"crown": "normal", "clockwork": "normal", "brood": "normal"}, {"rv": 3})          # (the one-building rules)
 	var f := "crown"
 	var want := 0.0
 	for a in w.armies_of(f):
@@ -294,7 +294,7 @@ func _upkeep_unrest() -> void:
 
 
 func _battle_rules() -> void:
-	var w := _war()
+	var w := _war({"crown": "normal", "clockwork": "normal", "brood": "normal"}, {"rv": 3})          # (the one-building rules)
 	var cr: Dictionary = w.armies_of("crown")[0]
 	cr["units"] = {"musketeer": 10}
 	var cw: Dictionary = w.armies_of("clockwork")[0]
@@ -460,7 +460,7 @@ func _way_out() -> void:
 	WWAI.play_turn(lo)
 	lo.end_turn()
 	check("an old war (no rules version) loads and plays, its computers without the way out", not lo.rule_on("CALL_OFF_AI") and int(lo.d["season"]) >= 0, lo.d.get("rv"))
-	check("a new war plays with the computers' way out", _war().rule_on("CALL_OFF_AI") and int(_war().d["rv"]) == 3, "")
+	check("a new war plays with the computers' way out", _war().rule_on("CALL_OFF_AI") and int(_war().d["rv"]) >= 3, "")
 
 
 ## The battle question on the page: CALL IT OFF for the attacker, RETREAT (or why not) for the defender; Esc does not
@@ -604,7 +604,7 @@ func _texts() -> void:
 	var re := RegEx.create_from_string("(?:Loc\\.t\\(|_button\\(|heading\\(|UiStyle\\.text\\(|_text\\()\"((?:[^\"\\\\]|\\\\.)+)\"")
 	var re2 := RegEx.create_from_string("\"(?:name|gift)\": \"((?:[^\"\\\\]|\\\\.)+)\"")
 	var keys := {}
-	for fn in ["ww_page.gd", "ww_war.gd", "ww_rules.gd", "ww_map.gd", "ww_battle.gd", "ww_online.gd", "ww_net.gd"]:
+	for fn in ["ww_page.gd", "ww_war.gd", "ww_rules.gd", "ww_map.gd", "ww_battle.gd", "ww_online.gd", "ww_net.gd", "ww_build.gd", "ww_marks.gd"]:
 		var src := FileAccess.get_file_as_string("res://scripts/worldwar/" + fn)
 		for m in re.search_all(src):
 			keys[m.get_string(1).c_unescape()] = true
@@ -620,6 +620,11 @@ func _texts() -> void:
 					if k.contains(" ") and k.strip_edges() != "" and not k.begins_with("res:") and not k.begins_with("user:"):
 						keys[k.c_unescape()] = true
 	for k in WWOnline.WHO_LABEL.values() + WWPage.WHO_LABEL.values() + WWPage.WIN_LABEL.values() + WWPage.BIOME_WORDS.values() + WWRules.NAME.values() + WWRules.UNIT_NAME.values() + WWRules.SEASONS:
+		keys[k] = true
+	for f in WWBuild.MAIN:
+		for nm in WWBuild.MAIN[f]["names"]:
+			keys[nm] = true
+	for k in WWBuild.CAT_NAME.values():
 		keys[k] = true
 	for it in WWPage.HELP:
 		keys[it[0]] = true

@@ -44,10 +44,33 @@ const REGIMENTS := {
 ## two-from-an-egg creatures at half an egg each).
 const UNIT_VALUE := {"musketeer": 60, "cuirassier": 100, "cannon": 170,
 	"clock_soldier": 70, "springer": 100, "pendulum": 200,
-	"raptor": 25, "spitter": 45, "brute": 150}
+	"raptor": 25, "spitter": 45, "brute": 150,
+	# (rules version 4: the regiments the higher tiers of the buildings raise)
+	"dragoon": 100, "mortar": 145, "netter": 125, "ballista": 150, "tyrant_challenger": 100, "venom_challenger": 150}
 const UNIT_NAME := {"musketeer": "Musketeers", "cuirassier": "Horsemen", "cannon": "Field Cannons",
 	"clock_soldier": "Clock Soldiers", "springer": "Springers", "pendulum": "Pendulums",
-	"raptor": "Raptors", "spitter": "Spitters", "brute": "Brutes"}
+	"raptor": "Raptors", "spitter": "Spitters", "brute": "Brutes",
+	"dragoon": "Dragoons", "mortar": "Mortars", "netter": "Netters", "ballista": "Spring Ballistas",
+	"tyrant_challenger": "Tyrant Challengers", "venom_challenger": "Venom Challengers"}
+## THE REGIMENTS OF RULES VERSION 4 (docs/world_war_revamp.md): the first three as before, and one more per military
+## chain's second tier. Where each is raised: WWBuild.CHAINS' "raise" (a region raises only what its buildings raise).
+const REGIMENTS4 := {
+	"crown": [{"id": "foot", "name": "Musketeers", "units": {"musketeer": 6}},
+		{"id": "horse", "name": "Horsemen", "units": {"cuirassier": 3}},
+		{"id": "guns", "name": "Field Cannons", "units": {"cannon": 2}},
+		{"id": "dragoons", "name": "Dragoons", "units": {"dragoon": 3}},
+		{"id": "mortars", "name": "Mortars", "units": {"mortar": 2}}],
+	"clockwork": [{"id": "soldiers", "name": "Clock Soldiers", "units": {"clock_soldier": 6}},
+		{"id": "springers", "name": "Springers", "units": {"springer": 3}},
+		{"id": "pendulums", "name": "Pendulums", "units": {"pendulum": 2}},
+		{"id": "netters", "name": "Netters", "units": {"netter": 2}},
+		{"id": "ballistas", "name": "Spring Ballistas", "units": {"ballista": 2}}],
+	"brood": [{"id": "raptors", "name": "Raptors", "units": {"raptor": 12}},
+		{"id": "spitters", "name": "Spitters", "units": {"spitter": 6}},
+		{"id": "brutes", "name": "Brutes", "units": {"brute": 2}},
+		{"id": "tyrants", "name": "Tyrant Challengers", "units": {"tyrant_challenger": 3}},
+		{"id": "venoms", "name": "Venom Challengers", "units": {"venom_challenger": 2}}],
+}
 ## The army each side starts with at its capital (worth about 1,300 each).
 const START_ARMY := {"crown": {"musketeer": 12, "cuirassier": 3, "cannon": 2},
 	"clockwork": {"clock_soldier": 12, "springer": 3, "pendulum": 1},
@@ -210,8 +233,16 @@ const EVENT_CHANCE := 0.2
 ## computers use CALL IT OFF / RETREAT (docs/ww_call_off.md; V2 keeps them off in older wars). A war
 ## remembers its version (a war saved before the tuning plays on to its end with the old numbers); a new war takes the
 ## newest. WWWar.num() reads every tuned number through this.
-const RULES_VERSION := 3
+## 4 = SETTLEMENTS: building slots and chains, recruitment from buildings, MOVEMENT POINTS (docs/world_war_revamp.md;
+## V3 keeps a war of versions 1-3 on its one building a region and one step a season).
+const RULES_VERSION := 4
 const V2 := {"CALL_OFF_AI": false}
+const V3 := {"SETTLEMENTS": false, "MOVE_POINTS": 1}
+## THE SETTLEMENTS (rules version 4): a switch for the whole system (WWBuild), and how far an army goes in a season.
+## MOVE_POINTS: a land step costs 1, a sea crossing SEA_MOVE (it ends the march), a battle or a region taken ends it.
+const SETTLEMENTS := true
+const MOVE_POINTS := 2
+const SEA_MOVE := 2
 const V1 := {"SEA_HOP": 1, "SUPPLY_STEP": 0.0, "AI_LEADER_REAL": false, "AI_TRUCE": 0.0, "SEATS": false, "FREE_LOSS": 1.0, "START_TWO": {}, "START_THIRD": {"crown": ["lyon"], "clockwork": [], "brood": []}, "AI_BUILD_AT": 1.0, "VS": {}, "SEA_LOSS": {"clockwork": 0.05}, "AI_MARCH": 999999.0, "ABSENT_GUARD": {}, "GUARD": 100, "FREE_GUARD": 250, "UPKEEP_SIDE": {"clockwork": 0.09},
 	"BIOME_FIGHT": {"crown": {"temperate": 1.05}, "brood": {"jungle": 1.15, "wet": 1.1, "temperate": 0.9, "desert": 0.85, "cold": 0.75}, "clockwork": {"wet": 0.85, "jungle": 0.85}},
 	"BIOME_INCOME": {"crown": {"temperate": 1.0, "wet": 1.0, "cold": 0.85, "desert": 0.9, "jungle": 0.8},
@@ -272,7 +303,7 @@ static func key_regions() -> Array:
 
 
 static func regiment(f: String, id: String) -> Dictionary:
-	for r in REGIMENTS.get(f, []):
+	for r in REGIMENTS.get(f, []) + REGIMENTS4.get(f, []):
 		if String(r["id"]) == id:
 			return r
 	return {}
@@ -332,6 +363,8 @@ static func value(k: String, rv: int) -> Variant:
 		return V1[k]
 	if rv < 3 and V2.has(k):
 		return V2[k]
+	if rv < 4 and V3.has(k):
+		return V3[k]
 	if _consts.is_empty():
 		_consts = (WWRules as Script).get_script_constant_map()
 	return _consts.get(k, null)
