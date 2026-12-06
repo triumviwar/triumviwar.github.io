@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.388": ["Der Tod des Pferdes ohne Reiter ist in jeder Ansicht neu gemalt: Es wird getroffen, knickt ein und rollt auf die Seite, statt schon am Boden zu beginnen."],
 	"0.38.387": ["Das grasende Pferd ohne Reiter ist von vorn neu gemalt: Es dreht dir mitten in der Schleife nicht mehr den Rücken zu."],
 	"0.38.386": ["Der Arbeiter, der ein Pulverfass vergräbt, ist von hinten gemalt: Er gräbt, senkt das Fass und schüttet das Loch zu."],
 	"0.38.385": ["Der Tod des Dudelsackspielers ist jetzt auch von hinten gemalt: Jeder Musiker fällt in jeder Ansicht in einer gemalten Animation."],

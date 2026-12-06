@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.388", "items": [
+		"The riderless horse's death is painted in every view: it is hit, its legs buckle and it rolls onto its side, instead of starting already on the ground.",
+	]},
 	{"v": "0.38.387", "items": [
 		"The riderless horse grazing seen from the front is painted: it no longer turns its back to you in the middle of the loop.",
 	]},

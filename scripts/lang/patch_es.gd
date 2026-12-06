@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.388": ["La muerte del caballo sin jinete está pintada en todas las vistas: recibe el golpe, se le doblan las patas y cae de lado, en lugar de empezar ya en el suelo."],
 	"0.38.387": ["El caballo sin jinete pastando visto de frente está pintado: ya no se da la vuelta en medio de la animación."],
 	"0.38.386": ["El Peón enterrando un barril de pólvora está pintado de espaldas: cava, baja el barril y tapa el hoyo."],
 	"0.38.385": ["La muerte del Gaitero ahora también está pintada de espaldas: todos los músicos de la banda caen en una animación pintada en todas las vistas."],
