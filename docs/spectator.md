@@ -11,7 +11,7 @@ node, the panels are never made, N does nothing).
 
 | Panel | Where | Its own dropdown | Shows |
 |---|---|---|---|
-| VIEW (unchanged) | top centre | follow / free / all vision | whose fog and camera |
+| VIEW | top centre | Camera: free / locked on the player · Vision: everything / only what they see · the player | whose fog and camera (see below) |
 | PRODUCTION | right column, top | All players / P1..P4 | one row per player: "P1" and its queue icons with bars (`hud.prod_items`) |
 | ARMY & STRUCTURES | right column, under it | All players / P1..P4 | name, army value, supply; resources with the painted icons (`assets/ui/stats/res_*.png`, tension icon); unit icons with counts (army, then workers) and building icons with counts (going up: dimmer, "+n", the bar of the furthest along) |
 | AI STORY | left column, under the players' resource lines | All AIs / each computer | the story feed, newest first; speaker button = narrator mute |
@@ -24,6 +24,26 @@ node, the panels are never made, N does nothing).
 - AI STORY: the mouse wheel scrolls; on a phone a tap on the feed pages back (and from the oldest to the newest).
 - Code: `scripts/ui/spec_panels.gd` (drawn by `hud.gd` `_draw_rest`, input via `_hud_has` / `_press` / the wheel).
   The old PRODUCTION button beside VIEW is gone (`prod_items` stays in hud.gd).
+
+## Camera and vision (spectator-camera, owner 2026-12-06)
+
+"4 options: free camera see everything, locked camera see only what they see, locked camera see everything, free camera
+see only what they see." `Spectator` (scripts/spectator.gd) keeps three things: `team` (the player), `locked` (the
+director drives the camera to what that player is doing) and `see_all` (no fog, else that player's). The VIEW list has
+two CAMERA rows, two VISION rows and a row per player; a row changes only its own choice and the list stays open (a
+press anywhere else closes it). Keys on a computer: 0 free camera + all vision, 1-8 lock on that player (the same
+number again unlocks), L lock / unlock, V all vision / theirs. Live spectating, computers-only matches and replays.
+
+- LOCKED: drags, edge and arrow pans, minimap and Space jumps, SpecPanels' icon jumps are refused (`user_moved` puts the
+  camera back where the director had it, `_held`; a note every 4 s says how to unlock); zoom works, on the centre. Picking
+  a replay's recorded CAMERA unlocks; locking lets go of the recorded camera.
+- THE DIRECTOR SEES ONLY WHAT THE PLAYER SEES (with either vision; `Spectator.sees` = `Game.side_sees`): its fights
+  count only enemies in that side's sight, raiders at home are its own look (`Spectator._threat`, not `AI._threat`,
+  which counts unseen raiders: it had the camera follow an enemy grub through the fog), the army's look ahead only
+  toward a target in sight.
+- `mode` is still there for old code ("all", "free", "follow" = locked), and `set_mode` still works.
+- The cursor while watching is the menus' neutral one (`Cursors.set_for`), never player 1's faction's.
+- Test: tools/test_spectator_camera.gd; pictures tools/shot_spectator_camera.gd (docs/shots/spectator_camera/).
 
 ## The AI STORY (`scripts/ai_story.gd`, `scripts/ai_story_lines.gd`)
 
