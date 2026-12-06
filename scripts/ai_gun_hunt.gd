@@ -106,7 +106,7 @@ func _free(u: Unit) -> bool:
 
 func _visible_guns() -> Array:
 	var out: Array = []
-	for o in game.units:
+	for o in game.ai_units(ai.team):
 		if o.team < 0 or o.dead or o.off_field or not is_gun(o) or not game.hostile(o.team, ai.team):
 			continue
 		if game.is_visible_to(ai.team, o.position):
@@ -129,7 +129,7 @@ func _gpos(o: Unit) -> Vector2:
 func _guard(guns: Array) -> Array:
 	var out: Array = []
 	for g in guns:
-		for o in game.units_near(_gpos(g), GUARD_R):
+		for o in game.ai_units_near(ai.team, _gpos(g), GUARD_R):
 			if out.has(o) or o.dead or o.off_field or not game.hostile(o.team, ai.team) or is_gun(o) or o.is_worker():
 				continue
 			if not o.has_attack() or not ai._sighted(o):

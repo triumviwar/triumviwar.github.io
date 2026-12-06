@@ -94,7 +94,7 @@ func _warn() -> bool:
 
 func _home_d(p: Vector2) -> float:
 	var best := INF
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.team == ai.team and not b.dead and not b.ghost:
 			best = minf(best, b.center().distance_to(p))
 	return best
@@ -266,7 +266,7 @@ func party_wait() -> bool:
 ## The armed enemies in sight round this soldier.
 func _foes_near(p: Vector2, r: float) -> Array:
 	var out: Array = []
-	for o in game.units_near(p, r):
+	for o in game.ai_units_near(ai.team, p, r):
 		if game.hostile(o.team, ai.team) and not o.dead and not o.off_field and not o.is_air() and ai._armed(o) and ai._sighted(o):
 			out.append(o)
 	return out
@@ -274,7 +274,7 @@ func _foes_near(p: Vector2, r: float) -> Array:
 
 func _value_near(team: int, p: Vector2, r: float) -> float:
 	var v := 0.0
-	for o in game.units_near(p, r):
+	for o in game.ai_units_near(ai.team, p, r):
 		if o.team == team and not o.dead and not o.off_field and ai._armed(o):
 			v += ai._unit_value(o)
 	return v

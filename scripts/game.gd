@@ -9655,17 +9655,32 @@ func _update_vis() -> void:
 	# what your side sees (the explored map was marked as it was seen)
 	var hv: PackedByteArray = (_side_vis[sides[human]] as PackedByteArray).duplicate()
 	_human_vis = hv
-	if demo or (net != null and not puppet):
+	var _known_shown := demo or (net != null and not puppet)
+	if _known_shown or not ais.is_empty():
 		# enemy buildings stay on screen once spotted: remember who has spotted each one
 		# (watching computers: for whose eyes the spectator picks; online, the host: what each
-		# guest knows stands there, knows_building)
+		# guest knows stands there, knows_building; and since ai-fog-check, for every game with a
+		# computer: what each computer knows stands there, ai_buildings)
 		for b in buildings:
 			if not b.dead and not b.ghost:
 				var bi := idx(cell_of(b.rect().get_center()))
 				for t in n_players():
 					if vis[t][bi] == 1 and (b.seen_mask & (1 << t)) == 0:
 						b.seen_mask |= 1 << t
-						_unknown_dirty = true
+						if _known_shown:
+							_unknown_dirty = true
+		# (ai-fog-check: a rooted Brood creature is a building on the ground: once seen it stays known to that side
+		# while it stays rooted where it was seen; uprooted, the knowing goes)
+		for u in units:
+			if u._k_nb and not u.dead:
+				if FogMemory.rooted_like(u):
+					var ui := idx(cell_of(u.position))
+					for t in n_players():
+						if vis[t][ui] == 1:
+							u.seen_mask |= 1 << t
+				elif u.seen_mask != 0:
+					u.seen_mask = 0
+		_ai_note_seen()
 	_swamp_view()
 	if sees_all():
 		fog_sprite.visible = false
@@ -10094,6 +10109,123 @@ func side_sees(t: int, p: Vector2) -> bool:
 		if allied(o, t) and vis[o][i] == 1:
 			return true
 	return false
+
+
+## THE COMPUTERS' EYES (ai-fog-check, scripts/ai_fog.gd, docs/ai_fog_audit.md). What computer t may read of the world:
+## its own and its allies' units always; any other unit only where t's side sees it NOW (a rooted Brood creature once
+## seen while it stays rooted). Kept for the frame (the computers ask many times a tick).
+var _aiu := {}               # team -> [frame, units.size(), Array]
+var _aib := {}               # team -> [frame, buildings.size(), Array]
+var aifog_reads := 0         # (tools/test_ai_fog.gd: how often the computers asked)
+
+
+var ai_queen_seen := {}      # computer team -> {enemy Brood team: where its Mother was last seen}
+var ai_seen_t := {}          # computer team -> {enemy fighter: clock last seen} (the fog update notes them)
+
+
+func _ai_note_seen() -> void:
+	for a in ais:
+		var t: int = a.team
+		if not ai_seen_t.has(t):
+			ai_seen_t[t] = {}
+		var m: Dictionary = ai_seen_t[t]
+		for u in units:
+			if u.team >= 0 and not u.dead and not u.off_field and hostile(u.team, t) and not u.is_worker() and u.kind != "horse" \
+					and side_sees(t, u.position):
+				m[u] = clock
+		for u in m.keys():
+			if not is_instance_valid(u) or u.dead:
+				m.erase(u)
+		for f in enemies_of(t):
+			var q = BroodNew.queen(self, f) if BroodNew.on(self, f) else null
+			if q != null and not q.dead and side_sees(t, q.position):
+				if not ai_queen_seen.has(t):
+					ai_queen_seen[t] = {}
+				ai_queen_seen[t][f] = q.position
+
+
+## Has computer t seen a fighting unit of `foe` in the last `within` s (that is still alive: a small leak, the computer
+## learns at once that a unit it remembers has died elsewhere)? The hunt's "the enemy has no army left".
+func ai_saw_fighter(t: int, foe: int, within: float) -> bool:
+	var m: Dictionary = ai_seen_t.get(t, {})
+	for u in m:
+		if is_instance_valid(u) and not u.dead and u.team == foe and u.armed() and clock - float(m[u]) <= within:
+			return true
+	return false
+
+
+func ai_sees_unit(t: int, u) -> bool:
+	if u.team >= 0 and allied(u.team, t):
+		return true
+	if u.dead or u.off_field:
+		return false
+	if (u.seen_mask & _side_mask(t)) != 0 and u._k_nb and FogMemory.rooted_like(u):
+		return true
+	var sv = _side_vis.get(sides[t]) if t < sides.size() else null
+	var i := idx(cell_of(u.position))
+	if sv != null and (sv as PackedByteArray).size() > i:
+		return sv[i] == 1
+	return side_sees(t, u.position)
+
+
+func ai_knows_building(t: int, b) -> bool:
+	if b.team < 0 or allied(b.team, t):
+		return true
+	if b.ghost:
+		return false
+	return (b.seen_mask & _side_mask(t)) != 0
+
+
+func _side_mask(t: int) -> int:
+	var m := 0
+	for o in n_players():
+		if allied(o, t):
+			m |= 1 << o
+	return m
+
+
+func ai_units(t: int) -> Array:
+	if t < 0 or not AIFog.on(self, "units"):
+		return units
+	aifog_reads += 1
+	var f := Engine.get_physics_frames()
+	var c = _aiu.get(t)
+	if c != null and c[0] == f and c[1] == units.size():
+		return c[2]
+	var out: Array = []
+	for u in units:
+		if ai_sees_unit(t, u):
+			out.append(u)
+	_aiu[t] = [f, units.size(), out]
+	return out
+
+
+func ai_units_near(t: int, p: Vector2, r: float) -> Array:
+	var near := units_near(p, r)
+	if t < 0 or not AIFog.on(self, "units"):
+		return near
+	aifog_reads += 1
+	var out: Array = []
+	for u in near:
+		if ai_sees_unit(t, u):
+			out.append(u)
+	return out
+
+
+func ai_buildings(t: int) -> Array:
+	if t < 0 or not AIFog.on(self, "build"):
+		return buildings
+	aifog_reads += 1
+	var f := Engine.get_physics_frames()
+	var c = _aib.get(t)
+	if c != null and c[0] == f and c[1] == buildings.size():
+		return c[2]
+	var out: Array = []
+	for b in buildings:
+		if ai_knows_building(t, b):
+			out.append(b)
+	_aib[t] = [f, buildings.size(), out]
+	return out
 
 
 func is_visible_to(t: int, p: Vector2) -> bool:

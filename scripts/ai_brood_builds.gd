@@ -198,7 +198,7 @@ func _sp_mid(wave: Array) -> Vector2:
 func _enemy_near(p: Vector2, r: float, soldiers_only := false) -> Vector2:
 	var best := Vector2.INF
 	var bd := INF
-	for u in game.units_near(p, r):
+	for u in game.ai_units_near(ai.team, p, r):
 		if game.hostile(u.team, ai.team) and not u.dead and not u.off_field and u.has_attack() and not u.is_worker() \
 				and game.is_visible_to(ai.team, u.position):
 			var d: float = u.position.distance_to(p)

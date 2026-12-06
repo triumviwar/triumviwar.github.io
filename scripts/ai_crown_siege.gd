@@ -97,8 +97,7 @@ func _c1kb_far_maw(mid: Vector2) -> Vector2:
 	var foe: int = ai._foe()
 	if foe < 0:
 		return Vector2.INF
-	var mother: Unit = BroodNew.queen(game, foe)
-	var mp: Vector2 = mother.position if mother != null else game.start_mid(foe)
+	var mp: Vector2 = AIFog.foe_queen_at(game, ai.team, foe)      # (ai-fog-check: where it last saw her)
 	var best := Vector2.INF
 	var bd := INF
 	for u in ai._maws_seen.keys():
@@ -425,7 +424,7 @@ func _static_target(e) -> bool:
 func _known_buildings() -> Array:
 	var out: Array = []
 	var fe: int = ai._foe()
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.dead or b.ghost or not game.hostile(b.team, ai.team):
 			continue
 		if ai.scout != null and (ai.scout._seen_b.has(b) or game.is_visible_to(ai.team, b.center())):
@@ -437,7 +436,7 @@ func _known_buildings() -> Array:
 
 func _visible_foes(p: Vector2, r: float) -> Array:
 	var out: Array = []
-	for u in game.units_near(p, r):
+	for u in game.ai_units_near(ai.team, p, r):
 		if not u.dead and not u.off_field and game.hostile(u.team, ai.team) and game.is_visible_to(ai.team, u.position):
 			out.append(u)
 	return out
@@ -528,7 +527,7 @@ func _march(line: Array, guns: Array, mid: Vector2) -> void:
 		return                    # (crown-brood-late "guns": a Brood force near and the guns limbered: the push braces)
 	# contact: a defence near, or the enemy army on the line
 	var a = _next_anchor(mid, STOP_D * (CBF.PRESS_STOP if press_mode else (C1KB_QUEEN_STOP if queen_mode else 1.0)))
-	var q: Unit = BroodNew.queen(game, ai._foe()) if queen_mode else null
+	var q: Unit = AIFog.foe_queen(game, ai.team, ai._foe()) if queen_mode else null
 	if q != null and q.position.distance_to(mid) < STOP_D:
 		a = q                     # (crown-1000-brood "queen": the Mother first when she is in reach)
 	if a == null:

@@ -364,7 +364,7 @@ func _anchor(p: Vector2, r: float) -> Building:
 	var best: Building = null
 	var bd := r
 	var halls: Array = ai._halls()
-	for b in ai.game.buildings:
+	for b in ai.game.ai_buildings(ai.team):
 		if b.team != ai.team or b.dead or not b.built or b.crew_max() <= 0 and not halls.has(b):
 			continue
 		var d: float = b.center().distance_to(p)
@@ -452,7 +452,7 @@ func guard_workers(army: Array, spots: Array) -> Array:
 		return taken
 	var g = ai.game
 	for sp in spots:
-		var riders: Array = g.units_near(sp, 300.0).filter(func(o: Unit) -> bool:
+		var riders: Array = g.ai_units_near(ai.team, sp, 300.0).filter(func(o: Unit) -> bool:
 			return g.hostile(o.team, ai.team) and not o.dead and not o.off_field and ai._armed(o) and ai._sighted(o))
 		if riders.is_empty() or not riders.all(func(o: Unit) -> bool: return _rider(o)):
 			continue
@@ -502,7 +502,7 @@ func tick(army: Array) -> void:
 		var e: Dictionary = _guards[u]
 		var at: Vector2 = e["anchor"]
 		var rider_near := false
-		for o in g.units_near(at, ANCHOR_R):
+		for o in g.ai_units_near(ai.team, at, ANCHOR_R):
 			if g.hostile(o.team, ai.team) and not o.dead and not o.off_field and _rider(o):
 				rider_near = true
 				break
@@ -585,7 +585,7 @@ func _ramp_tick(army: Array) -> void:
 	if want > 0:
 		# a real army at the top of the ramp: the post joins the fight
 		var c: Vector2 = spots[0]
-		for o in g.units_near(c, 360.0):
+		for o in g.ai_units_near(ai.team, c, 360.0):
 			if g.hostile(o.team, ai.team) and not o.dead and not o.off_field and ai._armed(o) and not _rider(o):
 				want = 0
 				break

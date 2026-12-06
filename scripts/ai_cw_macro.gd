@@ -49,7 +49,7 @@ func say(key: String, s: String) -> void:
 ## going up (they will need their crew the moment they stand).
 func posts() -> int:
 	var n := 0
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != team or b.dead or b.ghost:
 			continue
 		if b.kind != Defs.GEAR_PRESS and b.kind != "mainspring":
@@ -63,7 +63,7 @@ func posts() -> int:
 ## Posts with nobody on them now (standing, linked, paying).
 func empty_posts() -> int:
 	var n := 0
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != team or b.dead or not b.built or (b.kind != Defs.GEAR_PRESS and b.kind != "mainspring"):
 			continue
 		if b.kind == Defs.GEAR_PRESS and (b.barren() or game.gear_net.speed_mult(b) <= 0.0):

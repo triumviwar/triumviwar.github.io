@@ -344,7 +344,7 @@ func _swarm(u: Unit) -> bool:
 	if c != null and float(c[0]) == game.clock:
 		return bool(c[1])
 	var k := 0
-	for o in game.units_near(u.position, SWARM_R):
+	for o in game.ai_units_near(ai.team, u.position, SWARM_R):
 		if o.dead or o.off_field or o.is_air() or not game.hostile(o.team, ai.team) or not Game.fights_back(o):
 			continue
 		if float(o.d["range"]) < 60.0 and o.has_tag("light") and o.speed >= u.speed * SWARM_SPEED:
@@ -366,7 +366,7 @@ func _wait_charge(u: Unit) -> bool:
 
 ## An enemy gunner (a reach of 100 or more) has it, or will have it within a few strides.
 func _guns(u: Unit) -> bool:
-	for o in game.units_near(u.position, 420.0):
+	for o in game.ai_units_near(ai.team, u.position, 420.0):
 		if o.dead or o.off_field or not game.hostile(o.team, ai.team) or not Game.fights_back(o) or float(o.d["range"]) < 100.0:
 			continue
 		if not o.can_hit(u):
@@ -379,7 +379,7 @@ func _guns(u: Unit) -> bool:
 ## Under fire with a fast biter on it (a Raptor runs nearly as fast as a horse): riding out only gives the guns their
 ## shots, it fights on.
 func _melee_chases(u: Unit) -> bool:
-	for o in game.units_near(u.position, 130.0):
+	for o in game.ai_units_near(ai.team, u.position, 130.0):
 		if o.dead or o.off_field or o.is_air() or not game.hostile(o.team, ai.team) or not Game.fights_back(o):
 			continue
 		if float(o.d["range"]) < 60.0 and o.can_hit(u) and o.speed >= u.speed * 0.75:
@@ -389,7 +389,7 @@ func _melee_chases(u: Unit) -> bool:
 
 ## An enemy gun reaches the spot `o` stands at (a pass on it rides into that fire).
 func _gun_on(o: Unit) -> bool:
-	for q in game.units_near(o.position, 300.0):
+	for q in game.ai_units_near(ai.team, o.position, 300.0):
 		if q.dead or q.off_field or q.team != o.team or not Game.fights_back(q) or float(q.d["range"]) < 100.0:
 			continue
 		if q.position.distance_to(o.position) <= float(q.d["range"]) + 20.0:
@@ -399,7 +399,7 @@ func _gun_on(o: Unit) -> bool:
 
 ## The enemy's answer at hand: a fighter that strikes up close (a reach under 60) by it.
 func _melee_near(u: Unit) -> bool:
-	for o in game.units_near(u.position, 130.0):
+	for o in game.ai_units_near(ai.team, u.position, 130.0):
 		if o.dead or o.off_field or o.is_air() or not game.hostile(o.team, ai.team) or not Game.fights_back(o):
 			continue
 		if float(o.d["range"]) < 60.0 and o.can_hit(u):
@@ -430,7 +430,7 @@ func _pick(u: Unit, s: Dictionary, charging := false) -> Unit:
 	var an: Vector2 = s["anchor"]
 	var shot := _guns(u)
 	var careful := u.hp < u.max_hp * CAREFUL
-	for o in game.units_near(u.position, PICK_R):
+	for o in game.ai_units_near(ai.team, u.position, PICK_R):
 		if o.dead or o.off_field or o.is_air() or not game.hostile(o.team, ai.team) or o.kind == "horse" or not u.can_hit(o) or o.untouchable():
 			continue
 		if o.position.distance_to(an) > LEASH or not game.is_visible_to(ai.team, o.position):
@@ -490,7 +490,7 @@ func _worth(u: Unit, o: Unit) -> float:
 ## The enemy's answer to a pass on `o`: its fighters round it (itself too), the heavy and the horse-killers counting more.
 func _danger(o: Unit) -> float:
 	var dg := 0.0
-	for q in game.units_near(o.position, GUARD_R):
+	for q in game.ai_units_near(ai.team, o.position, GUARD_R):
 		if q.dead or q.off_field or q.team != o.team or not Game.fights_back(q) or q.is_air():
 			continue
 		var w := 1.0 if float(q.d["range"]) < 60.0 else 0.3     # (a gun shoots it wherever it rides: the guard is the blades)
@@ -514,7 +514,7 @@ func _danger(o: Unit) -> float:
 func _foe_near(p: Vector2, r: float, any := false) -> Unit:
 	var best: Unit = null
 	var bd := INF
-	for o in game.units_near(p, r):
+	for o in game.ai_units_near(ai.team, p, r):
 		if o.dead or o.off_field or o.is_air() or not game.hostile(o.team, ai.team) or o.kind == "horse" or AIHarass.is_static(o):
 			continue
 		if not any and not Game.fights_back(o):
@@ -532,7 +532,7 @@ func _foe_near(p: Vector2, r: float, any := false) -> Unit:
 func _foe_middle(u: Unit) -> Vector2:
 	var c := Vector2.ZERO
 	var k := 0
-	for o in game.units_near(u.position, PICK_R):
+	for o in game.ai_units_near(ai.team, u.position, PICK_R):
 		if o.dead or o.off_field or o.is_air() or not game.hostile(o.team, ai.team) or not Game.fights_back(o):
 			continue
 		c += o.position
@@ -544,7 +544,7 @@ func _foe_middle(u: Unit) -> Vector2:
 func _away(u: Unit) -> Vector2:
 	var c := Vector2.ZERO
 	var w := 0.0
-	for o in game.units_near(u.position, 300.0):
+	for o in game.ai_units_near(ai.team, u.position, 300.0):
 		if o.dead or o.off_field or o.is_air() or not game.hostile(o.team, ai.team) or not Game.fights_back(o):
 			continue
 		var k := 1.0 / maxf(30.0, o.position.distance_to(u.position))

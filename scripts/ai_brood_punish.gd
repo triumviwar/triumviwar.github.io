@@ -96,7 +96,7 @@ func _ground_points(q: Unit) -> Array:
 	if AITerritory.on:
 		return Array(AITerritory.of(game).points(ai.team))      # (ai-strays: the territory map's home points; the Mother's
 	var out: Array = []                                         # own 40 tiles still come first in ground_dist)
-	for u in game.units:
+	for u in game.ai_units(ai.team):
 		if u.team == ai.team and not u.dead and BroodNew.ROOTERS.has(u.kind) and u != q and BroodNew.rooted(u):
 			out.append(u.position)
 	return out
@@ -117,7 +117,7 @@ static func _fighter(o: Unit) -> bool:
 
 func _look(q: Unit, army: Array) -> void:
 	var seen: Array = []
-	for o in game.units:
+	for o in game.ai_units(ai.team):
 		if o.team < 0 or not game.hostile(o.team, ai.team) or not _fighter(o):
 			continue
 		if float(cool.get(o, -1.0)) > game.clock or ground_dist(q, o.position) > 0.0 or not game.is_visible_to(ai.team, o.position):
@@ -178,7 +178,7 @@ func _look(q: Unit, army: Array) -> void:
 ## No other enemy fighter seen within LOOSE_R tiles of the group (a walker, not an army's van).
 func _loose(group: Array) -> bool:
 	var at := AIBroodNew._mid(group)
-	for f in game.units_near(at, LOOSE_R * Defs.TILE):
+	for f in game.ai_units_near(ai.team, at, LOOSE_R * Defs.TILE):
 		if f.team >= 0 and game.hostile(f.team, ai.team) and _fighter(f) and not group.has(f) and game.is_visible_to(ai.team, f.position):
 			return false
 	return true
@@ -189,7 +189,7 @@ func _group_of(o: Unit) -> Array:
 	var out: Array = [o]
 	var i := 0
 	while i < out.size() and out.size() < 40:
-		for f in game.units_near((out[i] as Unit).position, GROUP_R * Defs.TILE):
+		for f in game.ai_units_near(ai.team, (out[i] as Unit).position, GROUP_R * Defs.TILE):
 			if f.team == o.team and _fighter(f) and not out.has(f) and game.is_visible_to(ai.team, f.position):
 				out.append(f)
 		i += 1
@@ -240,7 +240,7 @@ func _follow(q: Unit, army: Array) -> void:
 		_end(q)
 		return
 	# (the rest of the group, seen now near it, joins the hunt: the squad's weighing below sends it home if that is too much)
-	for f in game.units_near(hunt["at"], GROUP_R * Defs.TILE):
+	for f in game.ai_units_near(ai.team, hunt["at"], GROUP_R * Defs.TILE):
 		if f.team >= 0 and game.hostile(f.team, ai.team) and _fighter(f) and not foes.has(f) and game.is_visible_to(ai.team, f.position):
 			foes.append(f)
 	var vis := foes.filter(func(o) -> bool: return game.is_visible_to(ai.team, (o as Unit).position))
@@ -267,7 +267,7 @@ func _follow(q: Unit, army: Array) -> void:
 			cool[o] = game.clock + COOL
 		if why == "their friends came":
 			_pause_until = game.clock + PAUSE
-			for f in game.units_near(at, LOOSE_R * Defs.TILE):
+			for f in game.ai_units_near(ai.team, at, LOOSE_R * Defs.TILE):
 				if f.team >= 0 and game.hostile(f.team, ai.team) and _fighter(f):
 					cool[f] = game.clock + COOL * 2.0          # (an army about: not again at once)
 		_say("calls its hunters back (%s)" % why)

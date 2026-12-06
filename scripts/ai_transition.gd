@@ -122,12 +122,12 @@ func _pick(c: String) -> void:
 
 ## An armed enemy unit (not a worker or a scout) near one of our buildings.
 func _armed_near() -> bool:
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.team != ai.team or b.dead or b.ghost:
 			continue
 		if b.kind == "wall" or b.kind == "gate":
 			continue        # (a rider outside the ramp wall is not in the base: the halls and the rest are what count)
-		for u in game.units_near(b.center(), NEAR):
+		for u in game.ai_units_near(ai.team, b.center(), NEAR):
 			if game.hostile(u.team, ai.team) and not u.dead and not u.off_field and not u.is_worker() and u.has_attack():
 				return true
 	return false

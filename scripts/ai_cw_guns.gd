@@ -40,7 +40,7 @@ static func guns_near(game: Game, team: int, p: Vector2, r: float) -> Array:
 static func guard_of(ai, game: Game, team: int, guns: Array) -> Array:
 	var out: Array = []
 	for g in guns:
-		for o in game.units_near(g.position, GUARD_R):
+		for o in game.ai_units_near(ai.team, g.position, GUARD_R):
 			if out.has(o) or o.dead or o.off_field or not game.hostile(o.team, team) or is_gun(o) or o.is_worker():
 				continue
 			if not ai._armed(o) or not game.is_visible_to(team, o.position):

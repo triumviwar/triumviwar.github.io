@@ -51,7 +51,7 @@ static func hunt(ai, foe_t: int) -> bool:
 	var game = ai.game
 	var mine := 0.0
 	var theirs := 0.0
-	for u in game.units:
+	for u in game.ai_units(ai.team):
 		if AIHunt.fighter(u, ai.team):
 			mine += float(Game.unit_value(u))
 		elif AIHunt.fighter(u, foe_t):
@@ -136,7 +136,7 @@ static func _behind(ai) -> void:
 		var known: float = ai.ch.foe_known()
 		if known >= BEHIND_MIN:
 			var mine := 0.0
-			for u in game.units:
+			for u in game.ai_units(ai.team):
 				if AIHunt.fighter(u, ai.team):
 					mine += float(Game.unit_value(u))
 			behind = mine < known * BEHIND_SHARE

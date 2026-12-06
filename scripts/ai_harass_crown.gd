@@ -189,7 +189,7 @@ func small_raid(army: Array, spots: Array) -> bool:
 	if raid > RAID_MAX or raid > home * RAID_SHARE:
 		return false
 	for h in ai._halls():
-		if h.built and float(h.hp) < float(h.max_hp) * 0.5 and game.units_near(h.center(), 260.0).any(func(o: Unit) -> bool: return game.hostile(o.team, team) and not o.dead and not o.is_worker()):
+		if h.built and float(h.hp) < float(h.max_hp) * 0.5 and game.ai_units_near(team, h.center(), 260.0).any(func(o: Unit) -> bool: return game.hostile(o.team, team) and not o.dead and not o.is_worker()):
 			return false        # (a hall about to fall gets the whole answer)
 	_small = true
 	return true
@@ -269,7 +269,7 @@ func defend(army: Array, spots: Array) -> bool:
 func _work_post(spot: Vector2) -> Vector2:
 	var best: Building = null
 	var bd := POST_R
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != team or b.dead or not b.built or b.crew_max() == 0:
 			continue
 		var d: float = b.center().distance_to(spot)
@@ -363,7 +363,7 @@ func repost(fled: Dictionary) -> void:
 func _safe_post(w: Unit) -> Building:
 	var best: Building = null
 	var bd := INF
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != team or b.dead or not b.built or b.crew_max() == 0 or b.haul_cap() > 0 or b.barren():
 			continue
 		if b.crew.size() >= b.crew_max():

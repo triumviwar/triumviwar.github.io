@@ -76,10 +76,10 @@ static func spot(ai: Object, key: String) -> Vector2:
 
 static func _gone(ai: Object, p: Vector2) -> bool:
 	var g = ai.game
-	for b in g.buildings:
+	for b in g.ai_buildings(ai.team):
 		if b.team == ai.team and not b.dead and b.center().distance_to(p) < HOME_R:
 			return false
-	for u in g.units:
+	for u in g.ai_units(ai.team):
 		if u.team == ai.team and not u.dead and BroodNew.rooted(u) and u.position.distance_to(p) < HOME_R:
 			return false          # (the Brood's rooted creatures are its buildings)
 	return true

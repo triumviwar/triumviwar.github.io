@@ -125,7 +125,7 @@ func _cost(u: Unit) -> float:
 ## The armed enemies our side sees within r of p, by value.
 func _foe_near(p: Vector2, r: float) -> float:
 	var v := 0.0
-	for o in game.units_near(p, r):
+	for o in game.ai_units_near(team, p, r):
 		if o.dead or o.off_field or not game.hostile(o.team, team) or not ai._armed(o) or not game.is_visible_to(team, o.position):
 			continue
 		v += ai._unit_value(o)
@@ -304,7 +304,7 @@ func _wall_check(c: Vector2) -> void:
 	# below the prey's ground; the pathfinder's word alone would know walls nobody has seen)
 	walled = false
 	if game.level_of(lead.position) < game.level_of(prey):
-		for b in game.buildings:
+		for b in game.ai_buildings(team):
 			if b.dead or not game.hostile(b.team, team) or not (b.kind == "gate" or b.kind == "wall") or b.center().distance_to(lead.position) > 10.0 * Defs.TILE:
 				continue
 			if game.is_visible_to(team, b.center()):
@@ -317,11 +317,11 @@ func _wall_check(c: Vector2) -> void:
 		return
 	var menders := 0
 	var pieces := 0
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.dead or not game.hostile(b.team, team) or b.center().distance_to(c) > 12.0 * Defs.TILE or not game.is_visible_to(team, b.center()):
 			continue
 		pieces += 1
-	for o in game.units_near(c, 12.0 * Defs.TILE):
+	for o in game.ai_units_near(team, c, 12.0 * Defs.TILE):
 		if not o.dead and o.is_worker() and game.hostile(o.team, team) and o.order == "repair" and o.order_target is Building and game.is_visible_to(team, o.position):
 			menders += 1
 	var defv := _foe_near(c, 360.0)
@@ -346,7 +346,7 @@ func _outside_prey(c: Vector2) -> Array:
 	if party.is_empty():
 		return []
 	var out: Array = []
-	for o in game.units_near(c, 14.0 * Defs.TILE):
+	for o in game.ai_units_near(team, c, 14.0 * Defs.TILE):
 		if o.dead or o.off_field or not o.is_worker() or not game.hostile(o.team, team) or not game.is_visible_to(team, o.position):
 			continue
 		if (party[0] as Unit)._walk_reaches_point(o.position):
@@ -365,7 +365,7 @@ func _hunt(u: Unit, T: float) -> void:
 	var best: Unit = null
 	var bs := INF
 	var c := _centre(party)
-	for o in game.units_near(u.position, HUNT_R * T):
+	for o in game.ai_units_near(team, u.position, HUNT_R * T):
 		if o.dead or o.off_field or not o.is_worker() or not game.hostile(o.team, team) or not u.can_hit(o) or not game.is_visible_to(team, o.position):
 			continue
 		if o.position.distance_to(c) > HUNT_R * T * 1.2:
@@ -425,7 +425,7 @@ func _reach_ok(u: Unit, tgt) -> bool:
 func _near_building(p: Vector2) -> Building:
 	var best: Building = null
 	var bd := INF
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.dead or b.ghost or not game.hostile(b.team, team) or not game.side_sees(team, b.center()):
 			continue
 		var d: float = b.center().distance_to(p)
@@ -517,6 +517,8 @@ func _contain_spot() -> Vector2:
 	var hall: Building = null
 	var hd := INF
 	for b in game.halls_of(foe, true):
+		if not game.ai_knows_building(team, b) and AIFog.on(game, "build"):
+			continue          # (ai-fog-check: only the halls it has seen)
 		var d: float = (b as Building).center().distance_to(_foe_hall())
 		if d < hd:
 			hd = d
@@ -548,7 +550,7 @@ func _contain() -> void:
 			continue
 		var best: Unit = null
 		var bd := 9.0 * T
-		for o in game.units_near(contain_spot, 9.0 * T):
+		for o in game.ai_units_near(team, contain_spot, 9.0 * T):
 			if o.dead or o.off_field or not game.hostile(o.team, team) or not game.is_visible_to(team, o.position) or not u.can_hit(o):
 				continue
 			if not (o.is_worker() or ai._armed(o)):
@@ -813,7 +815,7 @@ func turret_spot(where: String) -> Vector2i:
 ## A cell for a building of `k` meshing with one of our built gear buildings, as near `tgt` as the field allows.
 func _gear_spot(k: String, tgt: Vector2) -> Vector2i:
 	var lv := game.level_of(tgt)
-	var gears: Array = game.buildings.filter(func(b: Building) -> bool: return b.team == team and not b.dead and b.built \
+	var gears: Array = game.ai_buildings(team).filter(func(b: Building) -> bool: return b.team == team and not b.dead and b.built \
 		and GearNet.has_gear(b) and game.level_of(b.center()) == lv)
 	gears.sort_custom(func(a: Building, b: Building) -> bool: return a.center().distance_to(tgt) < b.center().distance_to(tgt))
 	var best := Vector2i(-1, -1)
