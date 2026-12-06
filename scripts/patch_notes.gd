@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.400", "items": [
+		"World War revamp (new wars): settlements that grow, building slots and chains, regiments raised from buildings (Dragoons, Mortars, Netters, Spring Ballistas, Challengers), the Brood rooting creatures instead of buildings, walls and siege, two marching steps a season, army banners with their reach drawn, icons, a region panel, a building browser and a turn summary. Old wars keep their rules.",
+	]},
 	{"v": "0.38.399", "items": [
 		"War maps zoomed in: the campaign map and the World War map stay smooth instead of turning into squares, and the drawn map gains finer coasts, rivers and degree lines the closer you go.",
 	]},

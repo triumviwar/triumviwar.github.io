@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.400": ["Guerra Mundial renovada (guerras nuevas): asentamientos que crecen, huecos y cadenas de edificios, regimientos reclutados en los edificios (Dragones, Morteros, Redeños, Ballestas de Resorte, Retadores), la Nidada enraizando criaturas en vez de construir, murallas y asedio, dos pasos de marcha por estación, estandartes con su alcance dibujado, iconos, panel de región, catálogo de edificios y resumen del turno. Las guerras antiguas conservan sus reglas."],
 	"0.38.399": ["Mapas de guerra con zoom: el mapa de la campaña y el de la Guerra Mundial quedan suaves en vez de pixelarse, y el mapa dibujado gana costas, ríos y líneas de grado más finos cuanto más te acercas."],
 	"0.38.398": ["Muros: solo un muro que llega a un edificio se cierra hasta él; un hueco de una casilla junto a otro muro, un acantilado o rocas sigue siendo un hueco."],
 	"0.38.397": ["Muros: un muro arrastrado se cierra contra el edificio, muro, acantilado o rocas al que apuntaba (sin huecos de una casilla junto a los tejados), y su pieza final se une al edificio en el dibujo."],

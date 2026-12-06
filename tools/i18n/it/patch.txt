@@ -1,4 +1,5 @@
 # Patch notes in Italian: <version>#<item> ;; text (items in the order of scripts/patch_notes.gd)
+0.38.400#0 ;; Guerra mondiale rinnovata (nuove guerre): insediamenti che crescono, spazi e catene di edifici, reggimenti reclutati dagli edifici (dragoni, mortai, lanciareti, baliste a molla, sfidanti), la Covata radica creature invece di costruire, mura e assedio, due passi di marcia a stagione, stendardi degli eserciti con la portata disegnata, icone, pannello della regione, catalogo degli edifici e riepilogo del turno. Le vecchie guerre mantengono le loro regole.
 0.38.399#0 ;; Mappe di guerra ingrandite: la mappa della campagna e quella della Guerra mondiale restano lisce invece di sgranarsi, e la mappa disegnata guadagna coste, fiumi e linee dei gradi più fini da vicino.
 0.38.398#0 ;; Mura: solo un muro che incontra un edificio viene chiuso fino ad esso; un varco di una casella accanto a un altro muro, una scogliera o rocce resta un varco.
 0.38.397#0 ;; Mura: un muro trascinato si chiude contro l'edificio, il muro, la scogliera o le rocce mirati (niente più buchi di una casella vicino ai tetti), e il pezzo finale si unisce all'edificio nel disegno.
