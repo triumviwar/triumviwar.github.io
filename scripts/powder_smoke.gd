@@ -121,6 +121,8 @@ var _veil: MultiMeshInstance2D
 var _buf := PackedFloat32Array()
 var _mat: ShaderMaterial               # (shared by both layers: "since", the time since the last tick)
 var _since := 0.0
+var _n := 0                            # puffs written into the buffers at the last tick (the haze, the veil)
+var _nv := 0
 var _mmv: MultiMesh                    # the veil's puffs
 var _bufv := PackedFloat32Array()
 var _capv := 0
@@ -353,7 +355,11 @@ func _process(delta: float) -> void:
 		ticks += 1
 	elif _mat and alive > 0:
 		_since = minf(_acc, step)
-		_mat.set_shader_parameter("since", _since)
+		if legacy:
+			_mat.set_shader_parameter("since", _since)
+		else:
+			_carry(_since)
+			tick_us += Time.get_ticks_usec() - _p0
 	Prof.add("powder smoke", _p0)
 
 
@@ -501,7 +507,13 @@ func tick(dt: float) -> void:
 					var gr := _grey[j] - 0.12 * x          # (older smoke a little greyer)
 					_buf[o + 8] = gr
 					_buf[o + 9] = gr
-					_buf[o + 10] = gr * 0.97
+					# (blue: how fast it grows, as a share of its size a second / 4: the shader grows it on between the ticks;
+					# the tint's blue is the grey x 0.97 in the shader. Grown only at the ticks, a new puff's edge stepped
+					# out 15 to 20 times a second: measured as the haze's flicker on the screen, docs/smoke_blink.md)
+					var grow := 0.0
+					if not old:
+						grow = (_s1[j] - _s0[j]) * 2.0 * (1.0 - x) * rate / life / maxf(_s0[j] + (_s1[j] - _s0[j]) * g, 0.01)
+					_buf[o + 10] = clampf(grow * 0.25, 0.0, 1.0)
 					_buf[o + 11] = al
 					_buf[o + 12] = _frame[j]
 					# (how it moves and fades till the next tick: the shader carries it on between ticks, so a puff
@@ -535,7 +547,9 @@ func tick(dt: float) -> void:
 		return
 	# (per instance: transform 8 floats, colour 4, custom 4: the frame, the velocity (x, y) and the alpha's rate)
 	_since = 0.0
-	if _mat:
+	_n = n
+	_nv = nv
+	if _mat and legacy:
 		_mat.set_shader_parameter("since", 0.0)
 	if n > 0:
 		_mm.buffer = _buf
@@ -545,6 +559,38 @@ func tick(dt: float) -> void:
 	if nv > 0:
 		_mmv.buffer = _bufv
 	_mmv.visible_instance_count = nv
+
+
+## Between two ticks: every drawn puff carried on by `since` seconds (its velocity, its alpha's rate, its growth), written
+## into the MultiMesh here, every frame. (smoke-blink, docs/smoke_blink.md: before, the shader did it from a "since"
+## uniform, but the renderer used a material's new value one frame after the MultiMesh's new buffer: on every tick frame
+## the haze was drawn with the new spots and the old since, a step ahead, and the next frame a step back. Filmed (a
+## cannon's puffs, 30 frames a second, 20 ticks): every puff stepped forward 4 px and back 1 px, its brightness up and
+## down, 15 times a second: the "blinking and choppy, like lagging" haze.)
+func _carry(since: float) -> void:
+	if _mm == null:
+		return
+	var b := _buf.duplicate()
+	_carry_buf(b, _n, since)
+	if _n > 0:
+		_mm.buffer = b
+	if _mmv != null and _nv > 0:
+		var bv := _bufv.duplicate()
+		_carry_buf(bv, _nv, since)
+		_mmv.buffer = bv
+
+
+static func _carry_buf(b: PackedFloat32Array, count: int, since: float) -> void:
+	for i in count:
+		var o := i * 16
+		var g := 1.0 + b[o + 10] * 4.0 * since          # (blue: its growth, a share of its size a second / 4)
+		b[o] *= g
+		b[o + 1] *= g
+		b[o + 4] *= g
+		b[o + 5] *= g
+		b[o + 3] += b[o + 13] * since
+		b[o + 7] += b[o + 14] * since
+		b[o + 11] = clampf(b[o + 11] + b[o + 15] * since, 0.0, 1.0)
 
 
 ## Ticks a second.
@@ -623,8 +669,9 @@ varying float frame;
 varying vec4 tint;
 void vertex() {
 	frame = INSTANCE_CUSTOM.x;
-	tint = COLOR;
-	tint.a = clamp(COLOR.a + INSTANCE_CUSTOM.w * since, 0.0, 1.0);
+	tint = vec4(COLOR.r, COLOR.g, COLOR.r * 0.97, clamp(COLOR.a + INSTANCE_CUSTOM.w * since, 0.0, 1.0));
+	// (COLOR.b: how fast it grows, used by the script; the tint's blue is the grey x 0.97. "since" is only set under the old
+	// rules (PowderSmoke.legacy): the script now carries the puffs on itself, docs/smoke_blink.md)
 	VERTEX = (MODEL_MATRIX * vec4(VERTEX, 0.0, 1.0)).xy + INSTANCE_CUSTOM.yz * since;
 }
 void fragment() {

@@ -7,7 +7,11 @@ extends SceneTree
 ##   - the cloud over a 64 px square (each puff shared between the nearest squares) thickens and thins (or the other
 ##     way) by over 0.05 and 8% within three frames more than CELLS times a second,
 ##   - a quick puff is removed while it still shows more than VANISH, or steps by more than FX_STEP in one frame.
+##   - FILMED (only with a display): a cannon's puffs on bare ground, no wind, 30 rendered frames: the smoke's middle and
+##     its brightness on the screen must move one way, never a step forward and a step back (the renderer took the
+##     shader's "since" a frame after the MultiMesh's buffer: every tick frame the haze jumped ahead and came back).
 ##   godot --headless --script res://tools/test_smoke_blink.gd [-- legacy]
+##   xvfb-run -a godot --rendering-driver opengl3 --resolution 1280x720 --fixed-fps 30 --script res://tools/test_smoke_blink.gd
 ## (legacy: the rules before smoke-blink; it should fail.)
 var main: Node
 var g: Game
@@ -41,6 +45,8 @@ func _process(delta: float) -> bool:
 	if main.game == null:
 		return false
 	g = main.game
+	if g.hud:
+		g.hud.countdown = 0.0
 	paused = false
 	if not started and t > 1.0:
 		started = true
@@ -64,6 +70,10 @@ func _run() -> void:
 	_heavy()
 	for fps in [60, 24, 15]:
 		_quick(fps)
+	if DisplayServer.get_name() != "headless":
+		await _film()
+	else:
+		print("(no display: the filmed check is skipped; run it under xvfb-run with --rendering-driver opengl3 --fixed-fps 30)")
 	g.reveal = false
 	print("FAILS %d" % fails)
 	quit(1 if fails > 0 else 0)
@@ -175,6 +185,58 @@ func _heavy() -> void:
 	print("HEAVY LIGHT: %d shots, %d made no smoke while the cap had room" % [tried, lost])
 	check(lost <= tried / 50, "a big battle on LIGHT: shots make their smoke while there is room (%d of %d lost)" % [lost, tried])
 	ps.free()
+
+
+## FILMED: the puffs as the screen shows them (see the top).
+func _film() -> void:
+	var ps: PowderSmoke = g.powder_smoke
+	if ps == null or ps.level == 0:
+		check(false, "the match has powder smoke to film")
+		return
+	for c in root.find_children("*", "CanvasLayer", true, false):
+		c.visible = false
+	var at: Vector2 = Vector2(g.starts[0]) * Defs.TILE + Vector2(160, 300)
+	g.camera.position = at
+	g.camera.zoom = Vector2(3, 3)
+	for f in 8:
+		await process_frame
+	var vs: Vector2 = root.get_viewport().get_visible_rect().size
+	var crop := Rect2i(Vector2i(vs * 0.5) - Vector2i(300, 200), Vector2i(600, 400))
+	var bg: Image = root.get_viewport().get_texture().get_image().get_region(crop)
+	ps.clear()
+	ps.wind = Vector2.ZERO
+	ps.puff("cannon", at + Vector2(-60, 0), Vector2.RIGHT)
+	var xs: Array = []
+	var ws: Array = []
+	for f in 30:
+		await process_frame
+		ps.wind = Vector2.ZERO
+		var img: Image = root.get_viewport().get_texture().get_image().get_region(crop)
+		var sx := 0.0
+		var sw := 0.0
+		for y in range(0, 400, 2):
+			for x in range(0, 600, 2):
+				var d := absf(img.get_pixel(x, y).get_luminance() - bg.get_pixel(x, y).get_luminance())
+				sx += d * x
+				sw += d
+		xs.append(sx / maxf(sw, 0.001))
+		ws.append(sw)
+	var back := 0
+	var flick := 0
+	for i in range(4, xs.size() - 1):
+		var d1: float = xs[i] - xs[i - 1]
+		var d2: float = xs[i + 1] - xs[i]
+		if (d1 > 0.3 and d2 < -0.3) or (d1 < -0.3 and d2 > 0.3):
+			back += 1
+		var w1: float = ws[i] - ws[i - 1]
+		var w2: float = ws[i + 1] - ws[i]
+		var lim := 0.004 * float(ws[i])
+		if (w1 > lim and w2 < -lim) or (w1 < -lim and w2 > lim):
+			flick += 1
+	print("FILM a cannon's puffs, 30 frames: steps back %d, brightness up and down %d (made %d)" % [back, flick, ps.made])
+	check(float(ws[ws.size() - 1]) > 100.0, "filmed: the smoke is on the screen (%.0f)" % float(ws[ws.size() - 1]))
+	check(back <= 1, "filmed: the puffs never step forward and back (%d)" % back)
+	check(flick <= 1, "filmed: their brightness never goes up and down frame to frame (%d)" % flick)
 
 
 ## The cloud measured over 64 px squares: each puff's alpha shared between the four nearest squares' centres by how near
