@@ -361,6 +361,6 @@ plain dark background, no text.
 ## The owner's notes for the next stage (2026-12-06, 20:57)
 
 To build when the job resumes (keep each faction's own feel on the war map):
-1. **The Brood's leaders walk the map.** The Tyrant (Sire) and the Brood Mother are pieces on the map that march like armies; the Brood's new armies hatch where they stand, not from buildings.
+1. **The Brood's leaders walk the map.** Every Sire (Tyrant, Venom, Storm and any other father, not only the Tyrant) and the Brood Mother are pieces on the map that march like armies; the Brood's new armies hatch where they stand, not from buildings.
 2. **The Clockwork needs a continuous connection.** Its regions only work properly (income, recruitment) while they are linked in an unbroken chain of Clockwork land, like its gear links in the RTS; a cut chain stalls the regions beyond the break.
 3. **Use the RTS icons.** The World War UI should show the same unit and building icons as the real-time game (the command card's portraits and building icons), not new stand-ins.
