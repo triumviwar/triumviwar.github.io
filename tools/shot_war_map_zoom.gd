@@ -41,12 +41,23 @@ func _snap(name: String, node: CanvasItem, wait := 0.4) -> void:
 
 
 func _zooms(m: Control, at: Vector2, name: String) -> void:
-	for z in ([1.0, 2.0, 4.0, 0.0] if not quick else [1.0, 0.0]):
+	for z in ([1.0, 2.0, 4.0, 0.0] if not quick else [1.0, 4.0, 0.0]):
 		var zz: float = m.max_zoom() if z == 0.0 else m.min_zoom() * z
 		m.zoom = clampf(zz, m.min_zoom(), m.max_zoom())
 		m.center = at
 		m._clamp()
 		m.queue_redraw()
+		# (the drawn map's finer land is read a few tiles a frame in the game; here all at once, so the picture has it)
+		if m.has_method("_fine_tiles"):
+			var vis := Rect2(m.to_mapp(Vector2.ZERO), m.size / m.zoom).grow(2.0)
+			var got := 0
+			for i in 4000:
+				if m.zoom < m.FINE_AT:
+					break
+				got = m._fine_tiles(vis).size()
+				if got > 0:
+					break
+			print("zoom %.1f (fine from %.1f), fine tiles %d" % [m.zoom, m.FINE_AT, got])
 		await _snap("%s_%s" % [name, "max" if z == 0.0 else "%dx" % int(z)], m)
 
 

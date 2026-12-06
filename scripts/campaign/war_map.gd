@@ -676,7 +676,7 @@ func _draw() -> void:
 					draw_line(WarMapData.to_map(l0, lat), WarMapData.to_map(l1, lat), gc, px)
 		# the engraved coast lines out to sea, the nearest darkest (the chart: one pencil line)
 		var ralpha: Array = {"parchment": [0.42, 0.28, 0.16], "brass": [0.55, 0.36, 0.2], "chart": [0.3, 0.0, 0.0]}.get(style, [0.42, 0.28, 0.16])
-		for rp in (_ripples if fine.is_empty() else _fine_items(fine, "ripple")):
+		for rp in (_ripples if fine.is_empty() else _fine_items(fine, "ripple", 24.0)):
 			if float(ralpha[rp[1]]) <= 0.0:
 				continue
 			var pl: PackedVector2Array = rp[0]
@@ -750,7 +750,7 @@ func _draw() -> void:
 					c.append(c[0])
 					coasts.append(c)
 		else:
-			coasts = _fine_items(fine, "coast")
+			coasts = _fine_items(fine, "coast")      # (islets under 3 screen pixels left out)
 		for c in coasts:
 			if style == "brass":
 				# an engraved line: the cut dark, the light catching its lower lip
@@ -760,7 +760,7 @@ func _draw() -> void:
 					cs.append(q - Vector2(0, 0.8 * px))
 				draw_polyline(cs, s["coast"], 1.4 * px, true)
 			else:
-				draw_polyline(c, s["coast"], (1.1 if style == "chart" else 1.4) * px, true)
+				draw_polyline(c, s["coast"], (1.1 if style == "chart" or not fine.is_empty() else 1.4) * px, true)
 	draw_set_transform(Vector2.ZERO)
 	if style == "parchment":
 		_draw_cartouche_text(s)
@@ -836,7 +836,7 @@ func _draw() -> void:
 ## and rivers come from the finer land (FineLand, Natural Earth 1:10m) instead of the 1:50m outline, which turns into
 ## long straight cuts that close. Only the tiles on screen; until all of them are read (a few a frame) the coarse land
 ## stays. Returns the tiles to draw, or [] for the coarse land.
-const FINE_AT := 22.0
+const FINE_AT := 12.0
 const FineLand := preload("res://scripts/campaign/fine_land.gd")
 static var _fine_land: FineLand
 static var fine_on := true
@@ -859,33 +859,47 @@ func _fine_tiles(vis: Rect2) -> Array:
 	return out
 
 
-## Every item of one kind in the tiles; ripples and rivers as [polyline, ring/rank], the rest as polylines.
-func _fine_items(tiles: Array, kind: String) -> Array:
+## Every line of one kind in the tiles big enough to see at this zoom (at least `min_px` across on screen, the
+## thinned copy below FINE_FULL), as [polyline, ring/rank] for ripples and rivers and as polylines for the rest.
+const FINE_FULL := 45.0            # from here the lines keep every point
+func _fine_items(tiles: Array, kind: String, min_px := 3.0) -> Array:
 	var out: Array = []
+	var full := zoom >= FINE_FULL
+	var lim := min_px / zoom
 	for t in tiles:
 		for it in t.get(kind, []):
+			var bx: Rect2 = it[3]
+			if maxf(bx.size.x, bx.size.y) < lim:
+				continue
+			var pl: PackedVector2Array = it[1] if full else it[2]
 			if kind == "ripple" or kind == "rivers":
-				out.append([it[1], it[0]])
+				out.append([pl, it[0]])
 			else:
-				out.append(it)
+				out.append(pl)
 	return out
 
 
-## The finer land's wash, shore band, lakes and rivers (the coarse land's, drawn the same way).
+## The finer land's wash, shore band, lakes and rivers (as the coarse land's, a little lighter: there is far more of
+## it). Islets and lakes too small to see at this zoom are left out.
 func _draw_fine_land(tiles: Array, s: Dictionary, style: String, px: float) -> void:
 	var ci := get_canvas_item()
+	var lim := 3.0 / zoom
 	for t in tiles:
 		for f in t["fill"]:
+			if maxf((f[2] as Rect2).size.x, (f[2] as Rect2).size.y) < lim:
+				continue
 			RenderingServer.canvas_item_add_triangle_array(ci, f[1], f[0], PackedColorArray([s["land"]]))
 			RenderingServer.canvas_item_add_triangle_array(ci, f[1], f[0], PackedColorArray([s["empire"]]))
-	for c in _fine_items(tiles, "coast"):
-		draw_polyline(c, s["shore"], 5.0 * px, true)
+	for c in _fine_items(tiles, "coast", 12.0):
+		draw_polyline(c, s["shore"], 3.5 * px, true)
 	for t in tiles:
 		for f in t["lakes"]:
+			if maxf((f[2] as Rect2).size.x, (f[2] as Rect2).size.y) < 6.0 / zoom:
+				continue
 			RenderingServer.canvas_item_add_triangle_array(ci, f[1], f[0], PackedColorArray([s["sea"]]))
-	for c in _fine_items(tiles, "lake_edge"):
-		draw_polyline(c, Color(s["coast"], 0.55), 0.9 * px, true)
-	for rv in _fine_items(tiles, "rivers"):
+	for c in _fine_items(tiles, "lake_edge", 16.0):
+		draw_polyline(c, Color(s["river"], 0.7), 0.8 * px, true)
+	for rv in _fine_items(tiles, "rivers", 10.0):
 		# (the great rivers a little bolder than the small ones that only show up close)
 		var w := (2.0 if style == "chart" else 1.2) * (1.0 if int(rv[1]) <= 3 else 0.75)
 		draw_polyline(rv[0], s["river"], w * px, true)

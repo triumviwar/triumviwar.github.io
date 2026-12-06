@@ -71,12 +71,28 @@ func want(keys: Array) -> bool:
 	return true
 
 
+const COARSE := 0.07               # map units between kept points in a thinned line
+
+
+static func _thin(pts: PackedVector2Array) -> PackedVector2Array:
+	if pts.size() <= 2:
+		return pts
+	var out := PackedVector2Array([pts[0]])
+	var last := pts[0]
+	for i in range(1, pts.size() - 1):
+		if pts[i].distance_squared_to(last) >= COARSE * COARSE:
+			out.append(pts[i])
+			last = pts[i]
+	out.append(pts[pts.size() - 1])
+	return out
+
+
 func get_tile(k: Vector2i) -> Dictionary:
 	return _built.get(k, {})
 
 
-## A tile: {"fill": [[points, indices]], "coast": [polylines], "ripple": [[ring, polyline]], "lakes": [[points,
-## indices]], "lake_edge": [polylines], "rivers": [[rank, polyline]]}.
+## A tile: {"fill": [[points, indices, box]], "lakes": [[points, indices, box]], and the lines "coast", "ripple",
+## "lake_edge", "rivers": [[ring / rank (0 for the others), points, thinned points, box]]}.
 func _decode(k: Vector2i) -> Dictionary:
 	var e: Array = _index[k]
 	var raw: PackedByteArray = _bytes.slice(int(e[0]), int(e[0]) + int(e[1])).decompress(int(e[2]), FileAccess.COMPRESSION_GZIP)
@@ -105,15 +121,17 @@ func _decode(k: Vector2i) -> Dictionary:
 			o += 4
 			pts[i] = Vector2(x * inv, y * inv)
 		var name: String = names[kind]
+		var bx := Rect2(pts[0] if n > 0 else Vector2.ZERO, Vector2.ZERO)
+		for p in pts:
+			bx = bx.expand(p)
 		if kind == 0 or kind == 3:
 			var idx := PackedInt32Array()
 			idx.resize(m)
 			for i in m:
 				idx[i] = raw.decode_u16(o)
 				o += 2
-			t[name].append([pts, idx])
-		elif kind == 2 or kind == 5:
-			t[name].append([sub, pts])
+			t[name].append([pts, idx, bx])
 		else:
-			t[name].append(pts)
+			# a line keeps a lighter copy for the middle zooms (a point at least COARSE units from the one before)
+			t[name].append([sub, pts, _thin(pts), bx])
 	return t
