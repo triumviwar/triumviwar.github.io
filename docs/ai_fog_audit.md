@@ -24,8 +24,11 @@ asked "is an enemy near here?" they read the whole map:
 - **The enemy Brood Mother's position** was read where she really was, even walking in the fog.
 - **In games of 3 or more players**, which enemy is nearest (its real centre) and smallest (its real supply).
 
-How big: in a test with a DECOY enemy Town Hall put out of sight on the computer's own half, the old computers sent
-**DECOY_OLD** units at it before anyone had seen it; with the new rules none. (Numbers below.)
+How big: in the check below an enemy Town Hall (a DECOY) is put at 5:00 on a free hall spot on the computer's own half,
+where nobody of its side can see it. The old computer's wave target and hunt target became that hall AT ONCE; with the
+new rules neither did, until its units walked by and saw it (5:53). Ordering attacks on single units it could not see
+was rare even before (2 of 106 new attack orders in the old computer's game, both its scout-hunters on a labourer that
+had just stepped into the fog; 0 of 115 after).
 
 ## How vision works (what the audit measured against)
 
@@ -103,7 +106,17 @@ two Hard OPTIMAL computers; every look (8 frames) it notes every computer unit w
 2. THE DECOY: an enemy Town Hall is put on a free hall spot on the computer's own half, out of its sight; before any of
    its units has seen it, no unit (its scout aside) may be ordered at it or within 6 tiles of it.
 
-RESULTS_TEST
+Greenhold, Crown OPTIMAL v Crown OPTIMAL, seed 3, to 10:00, decoy at 5:00 on cell (36, 5):
+
+| | new attack orders checked | at an unseen enemy | wave target = the unseen decoy | hunt target = the unseen decoy | sent at the decoy before seen | decoy first seen |
+|---|---|---|---|---|---|---|
+| old computers (`fogfair:off`) | 106 | 2 (scout-deny on a labourer gone into the fog) | YES | YES | 0 (no wave was out yet) | 5:44 |
+| fog rules (default) | 115 | 0 | no | no | 0 | 5:53 |
+
+A longer run (7:00, no decoy) with the fog rules: 269 new attack orders, 0 at an unseen enemy. The test prints PASS lines
+and ALL PASS (the engine aborts on exit after it, rc 134 as with the other tests; tools/study/run_ai_tests.sh counts
+that as a pass). It runs one match a process (`arm:fair` default; `arm:old` shows the old map hack): two at once ran
+out of memory on this machine.
 
 ## Do the results collapse? (tools/study/ai_fog_check.py)
 
@@ -131,4 +144,123 @@ RESULTS_STUDY
 
 ## Appendix: the functions flagged
 
-APPENDIX
+| where (scripts/) | function | verdict |
+|---|---|---|
+| ai.gd:7798 | _enemy_base | CHEAT (big): every wave's target, the enemy's nearest Town Hall seen or not (fixed) |
+| ai.gd:7848 | _open_target | CHEAT (big): the Clockwork's open target, any enemy building (fixed) |
+| ai_hunt.gd:81 | _target | CHEAT (big, by its own comment): the hunt went to enemy buildings never seen (fixed) |
+| ai.gd:3781 | _raid_line | CHEAT: enemy buildings never seen (fixed) |
+| ai.gd:5435 | _anti_armour | CHEAT: enemy units anywhere (fixed) |
+| ai.gd:5976 | _piece_to_break | CHEAT: enemy buildings never seen (fixed) |
+| ai.gd:6374 | _siege_plan | CHEAT: enemy buildings never seen (fixed) |
+| ai.gd:8334 | _drop_spot | CHEAT: enemy buildings never seen (fixed) |
+| ai.gd:8795 | _loose_horses | CHEAT: enemy units anywhere (fixed) |
+| ai_brood_v_cw.gd:53 | heavy_seen | CHEAT: read the enemy's research list for SHIELD WALL (fixed: a shielded Clock Soldier seen) |
+| ai_clockwork.gd:710 | _cw_hunt | CHEAT: "the enemy has no army left" read off the whole map (fixed: none seen for 60 s) |
+| ai_crown_mirror.gd:191 | bombard | CHEAT: enemy buildings never seen (fixed) |
+| ai_crown_mirror.gd:498 | _only_walled_left | CHEAT: enemy buildings never seen (fixed) |
+| ai_crown_mirror.gd:578 | _open_hall | CHEAT: enemy buildings never seen (fixed) |
+| ai_crown_mirror.gd:602 | wave_target | CHEAT: enemy buildings never seen (fixed) |
+| ai_crown_mirror.gd:87 | guns_at_hall | CHEAT: enemy buildings never seen (fixed) |
+| ai_crown_siege.gd:100 / ai_crown_v_brood.gd:159 | (targets) | CHEAT: the Brood Mother's real position (fixed: where last seen) |
+| ai_cw_builds_a.gd:516 | _contain_spot | CHEAT: every enemy hall (fixed) |
+| ai_cw_push.gd:1250 | _commit_goal | CHEAT: the enemy Brood Mother where she is (fixed) |
+| ai_cw_push.gd:1297 | _hunt_goal | CHEAT: enemy buildings never seen (fixed) |
+| ai_cw_push.gd:1470 | _hunt_parties | CHEAT: enemy buildings never seen (fixed) |
+| ai_dragoon_raid.gd:197 | _site_has_building | CHEAT: enemy buildings never seen (fixed) |
+| ai_dragoon_raid.gd:643 | _stand | CHEAT: the enemy Brood Mother where she is (fixed) |
+| ai_hunt.gd:32 | has_army | CHEAT: "the enemy has no army left" read off the whole map (fixed: none seen for 60 s) |
+| ai_hunt.gd:81 | _target | CHEAT: enemy buildings never seen (fixed) |
+| ai_wr1000_brood_mirror.gd:525 | field_goal | CHEAT: the enemy Brood Mother where she is (fixed) |
+| ai.gd:1815 | _air | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai.gd:3571 | _raid | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai.gd:4011 | _repair_safe | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai.gd:4046 | _repair_keep | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai.gd:6276 | _siege_tick | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai.gd:7012 | _leapt_fight | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai.gd:7032 | _to_spot | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai.gd:7413 | _enemy_near | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai.gd:7777 | _foe | CHEAT (small, games of 3+ players): the nearest enemy by its real centre (fixed) |
+| ai.gd:7932 | _abilities | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai.gd:8072 | _spells | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai.gd:8176 | _skywings | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai.gd:8202 | _braces | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai.gd:8371 | _micro | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai.gd:8492 | _pendulum_aim | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai.gd:8689 | _in_fight | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_brood_micro.gd:239 | _kite | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_brood_new.gd:1428 | _nb_mother_moves | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_brood_new.gd:1498 | _nb_mother_up | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_brood_new.gd:2900 | _armed_foe_near | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_brood_new.gd:3364 | _nb_threat | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_brood_new.gd:3372 | _nb_threat_big | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_brood_new.gd:3383 | _nb_sires_needed | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_brood_new.gd:3468 | _nb_next_goal | CHEAT (small, 3+ players): which enemy is smallest by real supply (fixed) |
+| ai_brood_new.gd:4716 | _nb_maw_guard | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_brood_new.gd:4795 | _maw_foes | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_brood_new.gd:832 | _riders_only_near | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_cav_micro.gd:368 | _guns | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_cav_micro.gd:381 | _melee_chases | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_cav_micro.gd:401 | _melee_near | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_cav_micro.gd:532 | _foe_middle | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_cav_micro.gd:544 | _away | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_crown.gd:4182 | _cc_keep_wave | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_crown_ammo.gd:164 | _foe_near | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_crown_balloon.gd:1071 | _defend | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_crown_hold.gd:505 | _claw_on | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_crown_hold.gd:517 | _hopeless | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_crown_micro.gd:254 | _foes_near | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_crown_screen.gd:537 | _guards | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_crown_screen.gd:559 | _prey | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_cw_brood.gd:263 | amove_near | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_cw_builds_c.gd:224 | _armed_near | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_cw_push.gd:1338 | _break_fixers | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_dragoon_raid.gd:374 | _away | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_harass_crown.gd:166 | small_raid | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_round5.gd:492 | tick | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_transition.gd:124 | _armed_near | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai_units.gd:199 | _foe_in_reach | CHEAT (small): enemy units in the fog near a spot (fixed) |
+| ai.gd:3033 | _last_resort_spot | by design: start and natural spots; seen halls only |
+| ai_brood_new.gd:1123 | _find_foe_foot | by design: start spots |
+| ai_brood_new.gd:1377 | _nb_front_spot | by design: start spots |
+| ai_brood_new.gd:3405 | _nb_stage_raw | by design: start spots |
+| ai_brood_new.gd:3437 | _nb_wave_goal | by design: start spots |
+| ai_brood_v_cw.gd:306 | raid_goal | by design: start spots |
+| ai_crown_balloon.gd:1207 | _watch | by design: start spots |
+| ai_crown_balloon.gd:337 | _targets | by design: start spots |
+| ai_cw_army.gd:351 | _gather_point | by design: start spots |
+| ai_cw_builds_a.gd:725 | _turret_target | by design: start spots |
+| ai_cw_builds_a.gd:96 | _foe_hall | by design: start spots |
+| ai_cw_builds_c.gd:266 | _foe_hall | by design: start spots |
+| ai_cw_push.gd:1204 | _main_goal | by design: start spots |
+| ai_dragoon_raid.gd:208 | pick_site | by design: start spots |
+| ai_dragoon_raid.gd:401 | _waypoint | by design: start spots |
+| ai_expand_wall.gd:1025 | _is_foe_home | by design: start spots |
+| ai_expand_wall.gd:1041 | plan_for | by design: start spots and the ground |
+| ai_expand_wall.gd:643 | _foe_reach_walk | by design: start spots and the ground (gates: see small leaks) |
+| ai_optimal.gd:435 | lean_now | by design: the enemy's faction |
+| ai_springer_raid.gd:128 | _foe_hall | by design: start spots |
+| ai_round5.gd:290 | hold_behind_wall | fair: AI._assess counts only units seen |
+| ai.gd:2026 | _unpark | own side only (no enemy read) |
+| ai.gd:2463 | _tend_sites | own side only (no enemy read) |
+| ai.gd:2784 | _hall_first | own side only (no enemy read) |
+| ai_brood_new.gd:1310 | _nb_safe_for_grubs | own side only (no enemy read) |
+| ai_brood_new.gd:1861 | _maw_need_room | own side only (no enemy read) |
+| ai_brood_new.gd:1942 | _nb_fresh_turtle_spot | own side only (no enemy read) |
+| ai_brood_new.gd:2046 | _far_turtle_coming | own side only (no enemy read) |
+| ai_brood_new.gd:4813 | idle_worker_job | own side only (no enemy read) |
+| ai_crown_ammo.gd:137 | _point_for | own side only (no enemy read) |
+| ai_crown_layout.gd:71 | _plan | own side only (no enemy read) |
+| ai_crown_line.gd:816 | _deploy | own side only (no enemy read) |
+| ai_crown_micro.gd:325 | _friends_in_cone | own side only (no enemy read) |
+| ai_crown_mill_crew.gd:87 | _missing | own side only (no enemy read) |
+| ai_crown_stack.gd:197 | tick | own side only (no enemy read) |
+| ai_crown_stack.gd:329 | _note_sites | own side only (no enemy read) |
+| ai_crown_wave_guns.gd:168 | _send_back | own side only (no enemy read) |
+| ai_cw_army.gd:427 | _gather_home | own side only (no enemy read) |
+| ai_cw_macro.gd:50 | posts | own side only (no enemy read) |
+| ai_cw_macro.gd:64 | empty_posts | own side only (no enemy read) |
+| ai_expand_wall.gd:1437 | _gate_cells | own side only (no enemy read) |
+| ai_harass_crown.gd:269 | _work_post | own side only (no enemy read) |
+| ai_harass_crown.gd:363 | _safe_post | own side only (no enemy read) |
+| ai_round5.gd:363 | _anchor | own side only (no enemy read) |
