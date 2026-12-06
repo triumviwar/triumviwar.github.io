@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+
+(0.38.391: the Tyrant Challenger walk_n and Venom Challenger walk_ne are redrawn: after this script run tools/import_challenger_walk2.py.)
 """Import YOUNG AND MATURE (the owner, 2026-10-29 12:40-14:40; docs/brood_new.md "Young and mature") from the owner's
 ChatGPT sheets in art/redraws/: the TYRANT CHALLENGER (kind "tyrant_challenger", a matured Raptor, a young Tyrant Sire;
 its sheets are named young_tyrant_*), the VENOM CHALLENGER ("venom_challenger", a matured Spitter, a young Venom Sire),

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.391": ["Le Challenger tyran qui court de dos et le Challenger venimeux qui marche vers le nord-est sont repeints : les pattes enjambent, la queue balance."],
 	"0.38.390": ["La marche du Cracheur de profil et vers le nord-est est repeinte : une vraie démarche de chasse au lieu d’un pas traînant."],
 	"0.38.389": ["La marche de la Tortue-Tertre vers vous, de dos et vers le nord-est est repeinte : plus nette, les pattes alternent, et de dos elle n’est plus écrasée."],
 	"0.38.388": ["La mort du cheval sans cavalier est peinte sous tous les angles : touché, ses jambes fléchissent et il roule sur le flanc, au lieu de commencer déjà à terre."],

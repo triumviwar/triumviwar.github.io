@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.391": ["El Retador Tirano corriendo de espaldas y el Retador Venenoso caminando hacia el nordeste están pintados de nuevo: las patas dan zancadas y la cola se balancea."],
 	"0.38.390": ["El paso del Escupidor de lado y hacia el nordeste está pintado de nuevo: un andar de acecho de verdad en lugar de arrastrar los pies."],
 	"0.38.389": ["El paso de la Tortuga Montículo de frente, de espaldas y hacia el nordeste está pintado de nuevo: más nítido, con las patas alternando, y de espaldas ya no está aplastada."],
 	"0.38.388": ["La muerte del caballo sin jinete está pintada en todas las vistas: recibe el golpe, se le doblan las patas y cae de lado, en lugar de empezar ya en el suelo."],
