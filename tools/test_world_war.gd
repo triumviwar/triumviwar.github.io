@@ -46,6 +46,8 @@ func _run() -> void:
 	await _way_out_page()
 	await _fight_it()
 	await _menu()
+	_settlements()
+	await _settlements_page()
 	_texts()
 	WWWar.delete_war("test_war")
 	WWWar.delete_war("test_war2")
@@ -597,6 +599,144 @@ func _menu() -> void:
 	await process_frame
 	check("HELP opens", p.find_child("WW_Help", false, false) != null, "")
 	WWWar.delete_war(name)
+
+
+## THE REVAMP (docs/world_war_revamp.md, rules version 4): settlements, slots, chains over seasons, recruitment from
+## buildings, walls and siege, movement points, capture, an old war on its old rules, saving, the computers.
+func _settlements() -> void:
+	var w := _war()
+	check("a new war has the settlements (rules version 4)", w.settled() and int(w.d["rv"]) == WWRules.RULES_VERSION and WWRules.RULES_VERSION >= 4, w.d["rv"])
+	var rome: Dictionary = w.d["regions"]["rome"]
+	check("Rome starts a Great City with its Barracks, Horse Breeder, Foundry, Farms and Market", w.tier("rome") == 4 and WWBuild.has(rome, "barracks") == 1 and WWBuild.has(rome, "market") == 1 and (rome["slots"] as Array).size() == 5, rome)
+	check("the other capitals a tier 3 with their military buildings", w.tier("nuremberg") == 3 and WWBuild.has(w.d["regions"]["nuremberg"], "heavy_works") == 1 and WWBuild.has(w.d["regions"]["amazon"], "tyrant_sire") == 1, [w.tier("nuremberg"), w.tier("amazon")])
+	check("free land has a settlement of its worth", w.tier("paris") >= 1 and (w.d["regions"]["paris"]["slots"] as Array).is_empty(), w.d["regions"]["paris"])
+	_turn_of(w, "crown")
+	w.d["factions"]["crown"]["gold"] = 5000
+	check("a full settlement has no free slot", w.build_problem("rome", "walls").begins_with("No free building slot"), w.build_problem("rome", "walls"))
+	check("a building's tier can't pass the settlement's", w.tier("milan") == 2 and (func() -> String:
+		w.d["regions"]["milan"]["slots"] = [{"b": "walls", "t": 2}]
+		return w.build_problem("milan", "walls")).call() == "Needs a bigger settlement first.", w.build_problem("milan", "walls"))
+	w.d["regions"]["milan"]["slots"] = [{"b": "farms", "t": 1}]
+	var g0 := w.gold("crown")
+	var i0 := w.region_income("milan", "crown")
+	check("building costs its gold and starts a construction", w.build("milan", "farms") and w.gold("crown") == g0 - 350 and int(w.d["regions"]["milan"]["cons"]["left"]) == 2, w.d["regions"]["milan"]["cons"])
+	check("one construction at a time", w.build_problem("milan", "walls") == "Something is being built here already.", w.build_problem("milan", "walls"))
+	w.begin_turn()
+	check("after one season it is still being built", WWBuild.has(w.d["regions"]["milan"], "farms") == 1 and int(w.d["regions"]["milan"]["cons"]["left"]) == 1, w.d["regions"]["milan"])
+	w.begin_turn()
+	check("after its seasons it stands (Estates), and the region earns more", WWBuild.has(w.d["regions"]["milan"], "farms") == 2 and w.region_income("milan", "crown") > i0 and (w.d["regions"]["milan"]["cons"] as Dictionary).is_empty(), [w.d["regions"]["milan"], i0, w.region_income("milan", "crown")])
+	check("the turn summary says what was finished", (w.d["summary"]["built"] as Array).size() >= 1, w.d["summary"])
+	check("the settlement grows: one more slot", w.build("milan", "town") and (func() -> bool:
+		w.begin_turn()
+		w.begin_turn()
+		return w.tier("milan") == 3).call(), w.tier("milan"))
+	# recruitment from buildings
+	check("Musketeers are raised where a Barracks stands", w.recruit_problem("rome", "foot") == "" and w.recruit_problem("milan", "foot") == "No building here raises it.", w.recruit_problem("milan", "foot"))
+	check("Dragoons need the Stud Farm (tier 2)", w.recruit_problem("rome", "dragoons") == "No building here raises it.", w.recruit_problem("rome", "dragoons"))
+	w.recruit("rome", "foot")
+	check("a Barracks raises one regiment a season", w.recruit_problem("rome", "foot") == "This building has raised all it can this season.", w.recruit_problem("rome", "foot"))
+	for sl in rome["slots"]:
+		if String(sl["b"]) == "stables":
+			sl["t"] = 2
+		if String(sl["b"]) == "barracks":
+			sl["t"] = 3
+	check("a Stud Farm raises Dragoons", w.recruit_problem("rome", "dragoons") == "", w.recruit_problem("rome", "dragoons"))
+	check("a Royal Barracks raises three a season, 15% cheaper", WWBuild.raise_left(rome, "crown", "barracks") == 2 and w.recruit_cost("rome", "foot") == int(round(360 * 0.85)), [WWBuild.raise_left(rome, "crown", "barracks"), w.recruit_cost("rome", "foot")])
+	# walls and siege
+	w.d["regions"]["milan"]["slots"] = [{"b": "walls", "t": 2}]
+	var g_plain := w.region_guard("milan", 0.0)
+	var g_siege := w.region_guard("milan", 0.5)
+	check("walls add to the guard; guns break up to half of them", g_plain - g_siege == 350.0, [g_plain, g_siege])
+	var cw: Dictionary = w.armies_of("clockwork")[0]
+	cw["units"] = {"pendulum": 2, "clock_soldier": 10}
+	check("an army's siege share", is_equal_approx(w.siege_share(cw), 400.0 / 1100.0), w.siege_share(cw))
+	# movement points
+	var w2 := _war()
+	_turn_of(w2, "crown")
+	var cr: Dictionary = w2.armies_of("crown")[0]
+	var rc := w2.reach(String(cr["id"]))
+	check("an army reaches two steps through its own land", rc.has("milan") and rc.has("lyon") and int(rc["lyon"]["cost"]) == 2, rc.keys())
+	check("a march into other land ends there (no step past it)", rc.has("paris") == false or bool(rc.get("paris", {}).get("end", true)), rc.get("paris"))
+	check("a sea crossing costs both steps", rc.has("lisbon") and int(rc["lisbon"]["cost"]) == 2 and bool(rc["lisbon"]["sea"]), rc.get("lisbon"))
+	var path := w2.path_to(String(cr["id"]), "lyon")
+	check("the route to a region two steps away", path.size() == 2 and String(path[1]) == "lyon", path)
+	w2.move(String(cr["id"]), String(path[0]), true)
+	check("after one step through its own land it may still march", not bool(cr["moved"]) and w2.mp_of(cr) == 1, [cr["moved"], cr.get("mp")])
+	w2.move(String(cr["id"]), "lyon")
+	check("after two steps it has marched", bool(cr["moved"]) and String(cr["at"]) == "lyon", cr)
+	# capture
+	var w3 := _war()
+	w3.d["regions"]["milan"]["slots"] = [{"b": "farms", "t": 2}, {"b": "walls", "t": 1}]
+	var cl: Dictionary = w3.armies_of("clockwork")[0]
+	cl["at"] = "lyon"
+	w3.d["regions"]["lyon"]["owner"] = "clockwork"
+	cl["units"] = {"clock_soldier": 70, "pendulum": 10}
+	_turn_of(w3, "clockwork")
+	cl["moved"] = false
+	cl["mp"] = 2
+	w3.move(String(cl["id"]), "milan")
+	check("a region taken loses its buildings and a size", w3.owner("milan") == "clockwork" and (w3.d["regions"]["milan"]["slots"] as Array).is_empty() and w3.tier("milan") == 1, w3.d["regions"]["milan"])
+	# old wars keep their rules
+	var old := _war({"crown": "normal", "clockwork": "normal", "brood": "normal"}, {"rv": 3})
+	var oa: Dictionary = old.armies_of("crown")[0]
+	_turn_of(old, "crown")
+	check("an old war (version 3): no settlements, one step a season, the old buildings", not old.settled() and not old.d["regions"]["rome"].has("tier") and old.reach(String(oa["id"])).values().all(func(x) -> bool: return int(x["cost"]) <= 1) and old.build_problem("milan", "fort") == "", [old.build_problem("milan", "fort")])
+	# saving
+	var l := WWWar.from_dict(JSON.parse_string(JSON.stringify(w.d)))
+	check("the settlements are saved and load as whole numbers", l.tier("milan") == w.tier("milan") and typeof(l.d["regions"]["rome"]["slots"][0]["t"]) == TYPE_INT, l.d["regions"]["rome"]["slots"])
+	# the computers build and use their buildings
+	var w4 := _war()
+	var start_n := {}
+	for f in WWRules.FACTIONS:
+		var n0 := 0
+		for rid in w4.regions_of(f):
+			n0 += (w4.d["regions"][rid]["slots"] as Array).size()
+		start_n[f] = n0
+	for i in 3 * 16:
+		WWAI.play_turn(w4)
+		w4.end_turn()
+	var built := {}
+	for f in WWRules.FACTIONS:
+		var n := 0
+		for rid in w4.regions_of(f):
+			n += (w4.d["regions"][rid]["slots"] as Array).size() + (0 if (w4.d["regions"][rid]["cons"] as Dictionary).is_empty() else 1)
+		built[f] = n
+	check("the computers build (16 seasons: every side has more buildings than at the start)", WWRules.FACTIONS.all(func(f) -> bool: return int(built[f]) > int(start_n[f])), [start_n, built])
+
+
+func _settlements_page() -> void:
+	var w := _war({"crown": "you", "clockwork": "normal", "brood": "normal"})
+	w.d["name"] = "test_war2"
+	var p := WWPage.show_war(main, w)
+	await process_frame
+	await process_frame
+	p._close_overlay()
+	check("the map draws the settlements and banners (its layer)", p.marks != null and p.map.layered, "")
+	p._select("", "milan")
+	await process_frame
+	check("a region of yours: its slots, BUILD... and GROW", p.find_child("WW_Build", true, false) != null and p.find_child("WW_Grow", true, false) != null and p.find_child("WW_Slot_farms", true, false) != null, "")
+	var cr: Dictionary = w.armies_of("crown")[0]
+	p._select(String(cr["id"]), "rome")
+	check("an army picked: its reach is shown (two steps)", p.marks.reach.has("lyon") and p.map.targets.has("lyon"), p.map.targets)
+	p._march(String(cr["id"]), "lyon")
+	check("a march two steps away walks the route", String(w.army(String(cr["id"])).get("at", "")) == "lyon", w.army(String(cr["id"])).get("at"))
+	p._open_browser("milan")
+	await process_frame
+	var bb: Button = p.find_child("WW_BuildBtn_walls", true, false)
+	check("the building browser lists the chains with BUILD", bb != null and p.find_child("WW_Chain_church", true, false) != null, "")
+	var g0 := w.gold("crown")
+	if bb:
+		bb.pressed.emit()
+	check("BUILD in the browser starts the construction", String(w.d["regions"]["milan"]["cons"].get("b", "")) == "walls" and w.gold("crown") < g0, w.d["regions"]["milan"]["cons"])
+	var old := _war({"crown": "you", "clockwork": "normal", "brood": "normal"}, {"rv": 3})
+	old.d["name"] = "test_war2"
+	var po := WWPage.show_war(main, old)
+	await process_frame
+	po._close_overlay()
+	check("an old war's page: no settlement layer", po.marks == null and not po.map.layered, "")
+	for pg in [po, p]:
+		if is_instance_valid(pg):
+			pg.queue_free()
 
 
 ## Every text of the mode has its pt and es lines (the strings in Loc.t("...") and the buttons' and headings' words).

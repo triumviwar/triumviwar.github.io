@@ -27,10 +27,21 @@ func _initialize() -> void:
 				nb += (w.d["regions"][rid].get("slots", []) as Array).size()
 				tiers += w.tier(rid)
 			var k: String = f
+			for rid in w.regions_of(f):
+				for sl in w.d["regions"][rid].get("slots", []):
+					var ck: String = k + ":" + String(sl["b"])
+					tot[ck] = int(tot.get(ck, 0)) + 1
+			for a in w.armies_of(f):
+				for u in a["units"]:
+					var uk: String = k + ":u:" + String(u)
+					tot[uk] = int(tot.get(uk, 0)) + int(WWRules.UNIT_VALUE.get(u, 0)) * int(a["units"][u])
 			var t: Array = tot.get(k, [0, 0, 0, 0, 0, 0])
 			t[0] += av; t[1] += w.income(f)[1]; t[2] += w.regions_of(f).size(); t[3] += nb; t[4] += w.gold(f); t[5] += w.upkeep(f)
 			tot[k] = t
 	for f in tot:
+		if not (tot[f] is Array):
+			print("  %s %.1f" % [f, float(tot[f]) / n])
+			continue
 		var t: Array = tot[f]
 		print("%s army %d income %d regions %.1f buildings %.1f gold %d upkeep %d" % [f, t[0] / n, t[1] / n, float(t[2]) / n, float(t[3]) / n, t[4] / n, t[5] / n])
 	quit()

@@ -31,7 +31,7 @@ const SLOTS_EXTRA := 1                                  # slots = tier + this
 ## How big a settlement may grow: by the region's worth (1-3) and a capital.
 const TIER_MAX := {1: 2, 2: 3, 3: 4}
 const TIER_MAX_CAPITAL := 4
-const CAPITAL_TIER := 3                                 # a side's capital starts this big
+const CAPITAL_TIER := {"crown": 4, "clockwork": 3, "brood": 3}     # a side's capital starts this big (Rome: the empire's capital)
 ## A free region's settlement when the war begins (by worth) and a region left free again.
 const FREE_TIER := {1: 1, 2: 1, 3: 2}
 const CAPTURE_DROP := 1                                 # a region taken (or risen) loses this many tiers (never under 1)
@@ -145,7 +145,7 @@ const TRADE_LINK := 0.1
 
 ## What each side's capital holds when the war begins (so every first regiment can be raised there, as before).
 const CAPITAL_BUILT := {
-	"crown": [["barracks", 1], ["stables", 1], ["foundry", 1], ["farms", 1]],
+	"crown": [["barracks", 1], ["stables", 1], ["foundry", 1], ["farms", 1], ["market", 1]],
 	"clockwork": [["light_works", 1], ["heavy_works", 1], ["cog_press", 1]],
 	"brood": [["tyrant_sire", 1], ["venom_sire", 1], ["rootmaw", 1]],
 }
@@ -179,7 +179,26 @@ static func tier_of(f: String, id: String, t: int) -> Dictionary:
 	var c := chain(f, id)
 	if c.is_empty() or t < 1 or t > (c["tiers"] as Array).size():
 		return {}
+	if not _exp.is_empty() and _exp.has(id):          # (EXPERIMENT: remove)
+		var d2: Dictionary = (c["tiers"][t - 1] as Dictionary).duplicate()
+		for k in _exp[id]:
+			d2[k] = float(d2.get(k, 0.0)) * float(_exp[id][k])
+		return d2
 	return c["tiers"][t - 1]
+
+
+static var _exp: Dictionary = _exp_read()
+
+
+static func _exp_read() -> Dictionary:
+	var out := {}
+	for part in OS.get_environment("WW_EXP").split(",", false):
+		var kv := part.split(":")
+		if kv.size() == 3:
+			if not out.has(kv[0]):
+				out[kv[0]] = {}
+			out[kv[0]][kv[1]] = float(kv[2])
+	return out
 
 
 static func main_name(f: String, t: int) -> String:
@@ -234,7 +253,7 @@ static func init_region(reg: Dictionary, rid: String) -> void:
 ## A side's start region: its capital big and holding its first military buildings, the others a farm-like building.
 static func init_start(reg: Dictionary, rid: String, f: String, is_capital: bool) -> void:
 	if is_capital:
-		reg["tier"] = CAPITAL_TIER
+		reg["tier"] = int(CAPITAL_TIER.get(f, 3))
 		reg["slots"] = []
 		for it in CAPITAL_BUILT.get(f, []):
 			(reg["slots"] as Array).append({"b": String(it[0]), "t": int(it[1])})
