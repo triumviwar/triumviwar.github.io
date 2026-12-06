@@ -11,7 +11,7 @@ extends "res://tools/shot_powder_smoke.gd"
 ##     the other way) by over 6 levels in three rendered frames is a FLICKER; per pixel per second, the scene with the
 ##     smoke OFF is the baseline (the men, the flashes).
 ## A slow device: run it with --fixed-fps 15 (each rendered frame is then 1/15 s of game time, as on a phone at 15 fps).
-##   xvfb-run -a godot --rendering-driver opengl3 --resolution 1280x720 --fixed-fps 30 --script res://tools/smoke_blink_probe.gd -- <outdir> <off|light|full|thick> [frames] [fps=N, matching --fixed-fps] [perfmode:speed]
+##   xvfb-run -a godot --rendering-driver opengl3 --resolution 1280x720 --fixed-fps 30 --script res://tools/smoke_blink_probe.gd -- <outdir> <off|light|full|thick> [frames] [zoom=2] [legacy] [fps=N, matching --fixed-fps] [perfmode:speed]
 ## Prints one "BLINK {...}" line (JSON).
 
 const FIGHT := 30.0
@@ -31,6 +31,9 @@ var _flick := 0
 var _flick_frames := 0
 var _fi := 0
 var _crop := Rect2i()
+var zoom := 1.0
+var _el := 0.0             # seconds of the fight so far
+const FRAMES_FROM := 12.0  # "frames": 45 rendered frames in a row from here are saved (a busy, smoky moment)
 
 
 func _initialize() -> void:
@@ -51,6 +54,8 @@ func _initialize() -> void:
 		if a == "legacy":
 			PowderSmoke.legacy = true
 			Effect.legacy = true
+		if a.begins_with("zoom="):
+			zoom = float(a.substr(5))
 		if a.begins_with("fps="):
 			fps = float(a.substr(4))
 	PowderSmoke.force = lv
@@ -223,10 +228,10 @@ func _measure(delta: float) -> void:
 	# the picture
 	if DisplayServer.get_name() != "headless":
 		var img: Image = root.get_viewport().get_texture().get_image()
-		if frames_out and _fi < 60:
-			var c: Image = img.get_region(_crop)
-			c.save_jpg("%s/f%03d.jpg" % [out, _fi], 0.85)
-		_fi += 1
+		if frames_out and _el >= FRAMES_FROM and _fi < 45:
+			var c: Image = img.get_region(Rect2i(_crop.position + _crop.size / 4, _crop.size / 2))
+			c.save_png("%s/f%03d.png" % [out, _fi])
+			_fi += 1
 		img = img.get_region(_crop)
 		img.convert(Image.FORMAT_L8)
 		img.resize(160, 90, Image.INTERPOLATE_BILINEAR)
@@ -265,8 +270,8 @@ func _run() -> void:
 	for i in 2:
 		guns.append(_shooter("mortar", 0, open + Vector2(-320, -60 + i * 120), Vector2.RIGHT))
 		guns.append(_shooter("mortar", 1, open + Vector2(320, -60 + i * 120), Vector2.LEFT))
-	g.camera.position = open
-	g.camera.zoom = Vector2.ONE
+	g.camera.position = open if zoom <= 1.0 else open + Vector2(-120, -40)     # (close up: the left line's muzzles and smoke)
+	g.camera.zoom = Vector2(zoom, zoom)
 	var vs: Vector2 = root.get_viewport().get_visible_rect().size
 	_crop = Rect2i(Vector2i(vs * 0.5) - Vector2i(560, 315), Vector2i(1120, 630))
 	for f in 20:
@@ -282,6 +287,7 @@ func _run() -> void:
 	while e < FIGHT:
 		await process_frame
 		e += 1.0 / fps
+		_el = e
 		if fmod(e, 1.0) < 1.0 / fps:
 			for u in mine + theirs + guns:
 				if not u.dead and u._pmax > 0.0:

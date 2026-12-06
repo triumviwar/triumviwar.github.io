@@ -41,10 +41,7 @@ const KINDS := {
 }
 const CAP := {3: 960, 2: 720, 1: 260}          # puffs alive at most (thick, full, light)
 const LIFE_K := {3: 1.0, 2: 1.0, 1: 1.0}       # (the owner, 2026-11-03: every puff lives 3 s whatever the level)
-const HZ := {3: 20.0, 2: 20.0, 1: 20.0}         # how often the puffs move and the MultiMesh is refilled (they move a few px a second)
-## (LIGHT was 12 a second before smoke-blink: on a phone at 15 frames a second the shader then carried each puff on for a
-## whole tick between two of them, and the snap back at the next tick stepped a puff's alpha by up to 0.2 in one frame;
-## docs/smoke_blink.md. A LIGHT tick moves at most 260 puffs.)
+const HZ := {3: 20.0, 2: 20.0, 1: 12.0}         # how often the puffs move and the MultiMesh is refilled (they move a few px a second)
 const SOFT := 0.8                      # past this share of the cap the oldest puffs age OVER_RATE x faster (they thin, never vanish at once)
 const OVER_RATE := 3.0
 ## A dense cloud (0.24.2, "clippy, blinky, too long"): the field is cut into DCELL px squares and the puffs in each are
@@ -457,7 +454,12 @@ func tick(dt: float) -> void:
 					sn = maxf(sn - dt * 0.8, 0.0)
 				_seen[j] = sn
 				var x := age / life
-				var env := _env(age, life)
+				# (how much of it shows: _env, written out here twice, now and at the next tick: this loop runs for every puff)
+				var l12 := life - 0.12
+				var fden := 1.0 / (l12 - life * FADE_FROM)
+				var fi := minf(age * (1.0 / FADE_IN), 1.0)
+				var fo := clampf((l12 - age) * fden, 0.0, 1.0)
+				var env := fi * fi * (3.0 - 2.0 * fi) * fo * fo * (3.0 - 2.0 * fo)
 				var al := _a[j] * env * sn * th     # (fading in over half a second, solid, then fraying away)
 				var dal := 0.0
 				if old:
@@ -467,10 +469,15 @@ func tick(dt: float) -> void:
 					# (the rate the shader carries it on with: where it will be at the next tick, worked out the same way,
 					# not how it changed since the last one: that looked back a tick, so a puff fading in or out overshot
 					# and snapped back at every tick, and a new one stood still for a tick, then jumped)
-					var age2 := minf(age + hstep * rate, life)
-					var th2 := th
-					var sn2 := minf(sn + hstep * 1.5, 1.0) if _seen_to[j] > 0 else maxf(sn - hstep * 0.8, 0.0)
-					dal = (_a[j] * _env(age2, life) * sn2 * th2 - al) / hstep
+					var age2 := age + hstep * rate
+					var fi2 := minf(age2 * (1.0 / FADE_IN), 1.0)
+					var fo2 := clampf((l12 - age2) * fden, 0.0, 1.0)
+					var sn2 := sn
+					if _seen_to[j] > 0:
+						sn2 = minf(sn + hstep * 1.5, 1.0)
+					else:
+						sn2 = maxf(sn - hstep * 0.8, 0.0)
+					dal = (_a[j] * fi2 * fi2 * (3.0 - 2.0 * fi2) * fo2 * fo2 * (3.0 - 2.0 * fo2) * sn2 * th - al) * (1.0 / hstep)
 				_al[j] = al
 				_dal[j] = dal
 				# (every live puff the watching side sees is drawn, wherever the camera is: culling by the view made puffs
@@ -540,9 +547,9 @@ func tick(dt: float) -> void:
 	_mmv.visible_instance_count = nv
 
 
-## Ticks a second (LIGHT 12 under the old rules).
+## Ticks a second.
 func hz() -> float:
-	return 12.0 if legacy and level == 1 else float(HZ.get(level, 20.0))
+	return float(HZ.get(level, 20.0))
 
 
 ## How much of a puff shows at this age (0..1): fading in over FADE_IN (smoothstep), solid, then from FADE_FROM of its

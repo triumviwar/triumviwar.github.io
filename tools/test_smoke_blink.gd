@@ -85,6 +85,8 @@ func _haze(lv: int, fps: int) -> void:
 	var cells := 0
 	var e := 0.0
 	var next_vol := 0.0
+	var us := 0
+	var nf := 0
 	while e < 26.0:
 		if e < 20.0:
 			if e >= next_vol:
@@ -96,7 +98,10 @@ func _haze(lv: int, fps: int) -> void:
 					ps.puff("cannon", at + Vector2(-100, -150 + i * 100), Vector2.RIGHT)
 			elif rng.randf() < 12.0 * dt:
 				ps.puff("musket", at + Vector2(rng.randf_range(-30, 290), rng.randf_range(-210, 210)), Vector2.RIGHT)
+		var u0 := Time.get_ticks_usec()
 		ps._process(dt)
+		us += Time.get_ticks_usec() - u0
+		nf += 1
 		e += dt
 		var cl := {}
 		for j in ps.cap:
@@ -137,7 +142,7 @@ func _haze(lv: int, fps: int) -> void:
 		c1 = cl
 	var name := "THICK" if lv == PowderSmoke.THICK else "LIGHT"
 	var cps := float(cells) / 26.0
-	print("HAZE %s %d fps: made %d, biggest step %.3f, dips %d, flickering squares %.2f a second" % [name, fps, ps.made, jump, dips, cps])
+	print("HAZE %s %d fps: made %d, biggest step %.3f, dips %d, flickering squares %.2f a second, smoke work %.3f ms a frame" % [name, fps, ps.made, jump, dips, cps, float(us) / 1000.0 / float(nf)])
 	check(jump <= float(JUMP[fps]), "%s at %d fps: no haze puff steps by more than %.2f in a frame (%.3f)" % [name, fps, JUMP[fps], jump])
 	check(dips <= DIPS, "%s at %d fps: haze puffs don't dip and come back (%d, at most %d)" % [name, fps, dips, DIPS])
 	check(cps <= CELLS, "%s at %d fps: the cloud doesn't flicker square by square (%.2f a second, at most %.1f)" % [name, fps, cps, CELLS])
