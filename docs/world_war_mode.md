@@ -282,3 +282,9 @@ first enemy, unrest grows with size). Wars between computers mostly end at the l
 - The computers could use their heroes and the sea better; the Brood leans a little strong at Normal and in key-region
   wars, weak at Easy (see the simulation): a later tuning pass with the owner's own wars.
 - Sounds for the map (a march, a battle, a season's turn) and the faction music on the map.
+
+## The revamp (job world-war-revamp)
+Since rules version 4 (docs/world_war_revamp.md) a new war has SETTLEMENTS with building slots and three-tier chains
+per side (the Brood's are rooted creatures), recruitment from buildings with six new regiments, walls and siege, two
+marching steps a season with the reach drawn on the map, army banners, code-drawn icons, a region panel, a building
+browser and a turn summary. Wars saved before keep the rules above (WWRules.V3).

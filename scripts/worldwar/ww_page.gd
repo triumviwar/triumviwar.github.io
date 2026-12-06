@@ -990,7 +990,7 @@ func _banner(title: String, lines: Array, col: Color, on_ok: Callable, buttons: 
 	var rows := 0
 	var per := int((pan.custom_minimum_size.x - 40) / (8.5 if Settings.pc() else 9.5))
 	for l in lines:
-		rows += 1 + (String(l[1]) if l is Array else String(l)).length() / maxi(20, per) + (1 if l is Array else 0) / 2
+		rows += 1 + (String(l[1]) if l is Array else String(l)).length() / maxi(20, per) + (1 if l is Array else 0)          # (an icon line is taller)
 	sc.custom_minimum_size = Vector2(0, mini(rows * (24 if Settings.pc() else 27) + 12, int(size.y * 0.55)))
 	sc.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	v.add_child(sc)

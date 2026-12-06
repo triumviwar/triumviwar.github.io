@@ -118,7 +118,7 @@ const ATTRITION := {
 	"brood": {"cold": 0.30},                           # the Brood can't live in the cold (winter: x1.5)
 }
 const WINTER_COLD := 1.5
-const SEA_LOSS := {"clockwork": 0.05, "brood": 0.1}   # an army loses this at each sea crossing (the Clockwork rusts, the Brood dies in the holds)
+const SEA_LOSS := {"clockwork": 0.05, "brood": 0.2}   # an army loses this at each sea crossing (the Clockwork rusts, the Brood dies in the holds)
 const STORM := 0.10                # a sea crossing meets a storm one time in ten...
 const STORM_LOSS := 0.20           # ...and loses a fifth of the army
 ## MENDING: an army on its side's capital or a region with one of these buildings gets back 10% a season (up to the
@@ -135,7 +135,7 @@ const SEATS := true               # ...counted from the nearest SEAT (the capita
 const UNREST_CLIMATE := 8.0
 const UNREST_ARMY := 8.0
 const UNREST_FALL := 4.0
-const UNREST_SIZE := 0.5           # an empire stretched thin: +0.5 a season in every region for each region held past 6
+const UNREST_SIZE := 1.5           # an empire stretched thin: +1.5 (0.5 before rules version 4) a season in every region for each region held past 6
 const UNREST_SIZE_FROM := 6
 const REBEL_FROM := 40.0
 const REBEL_DIV := 120.0
@@ -151,7 +151,7 @@ const VET_STEP := 0.1
 const VET_MAX := 3
 ## ONE SIDE AGAINST ANOTHER: an army of VS[side][enemy] fights at this against that enemy's armies (the Brood's creatures
 ## hunt men: x1.25 against the Crown, x1.05 against the Clockwork's automata). The guard of a region is not touched.
-const VS := {"brood": {"crown": 1.25, "clockwork": 1.05}}
+const VS := {"brood": {"crown": 1.25, "clockwork": 1.3}, "clockwork": {"crown": 1.15}}
 const HERO_BONUS := 1.1
 const GUARD := 250
 const FREE_GUARD := 180
@@ -214,7 +214,7 @@ const AI_INCOME := {"easy": 0.9, "normal": 1.0, "hard": 1.1}
 const AI_WANT_BASE := 1400.0
 const AI_WANT_REGION := 260.0
 const AI_LEADER := 3.0
-const AI_BUILD_AT := 0.7           # it builds once its armies reach this share of what it wants (then raises the rest)
+const AI_BUILD_AT := 0.55          # it builds once its armies reach this share of what it wants (then raises the rest)
 const AI_LEADER_REAL := true       # ...only while that side really holds more land than the one choosing
 ## THE COALITION: while the leader holds AI_TRUCE_GAP times the land of another side, a third side's attack on that one
 ## scores AI_TRUCE less (they leave each other be and turn on the leader; its capital is still fair game).
@@ -237,7 +237,11 @@ const EVENT_CHANCE := 0.2
 ## V3 keeps a war of versions 1-3 on its one building a region and one step a season).
 const RULES_VERSION := 4
 const V2 := {"CALL_OFF_AI": false}
-const V3 := {"SETTLEMENTS": false, "MOVE_POINTS": 1}
+const V3 := {"SETTLEMENTS": false, "MOVE_POINTS": 1, "VS": {"brood": {"crown": 1.25, "clockwork": 1.05}}, "UNREST_SIZE": 0.5,
+	"SEA_LOSS": {"clockwork": 0.05, "brood": 0.1}, "AI_BUILD_AT": 0.7}
+## (rules version 4's own numbers, measured with tools/study/ww_revamp.sh, docs/world_war_revamp.md: the Brood loses a
+## fifth at a sea crossing, the Brood x1.3 against the Clockwork and the Clockwork x1.15 against the Crown, +1.5 unrest
+## a season for each region past 6 (more slots meant calm everywhere).)
 ## THE SETTLEMENTS (rules version 4): a switch for the whole system (WWBuild), and how far an army goes in a season.
 ## MOVE_POINTS: a land step costs 1, a sea crossing SEA_MOVE (it ends the march), a battle or a region taken ends it.
 const SETTLEMENTS := true

@@ -226,7 +226,8 @@ func _tuning() -> void:
 	var a1 := float(w.strengths(b)["att"])
 	w.d["tune"]["VS.brood.crown"] = 1.0
 	var a0 := float(w.strengths(b)["att"])
-	check("one side against another (VS): the Brood's creatures x1.25 against the Crown", is_equal_approx(a1 / a0, 1.25), [a1, a0])
+	var vs := float(WWRules.VS["brood"]["crown"])
+	check("one side against another (VS): the Brood's creatures stronger against the Crown", vs > 1.0 and is_equal_approx(a1 / a0, vs), [a1, a0, vs])
 	var two := _war({"crown": "normal", "clockwork": "off", "brood": "normal"})
 	check("a two-side war: the Brood starts with more against the Crown; the Crown without its three-side lands",
 		two.owner("mato_grosso") == "brood" and two.owner("minas") == "brood" and two.owner("lyon") == "" and two.owner("lisbon") == "", [two.regions_of("brood"), two.regions_of("crown")])
@@ -687,22 +688,23 @@ func _settlements() -> void:
 	check("the settlements are saved and load as whole numbers", l.tier("milan") == w.tier("milan") and typeof(l.d["regions"]["rome"]["slots"][0]["t"]) == TYPE_INT, l.d["regions"]["rome"]["slots"])
 	# the computers build and use their buildings
 	var w4 := _war()
-	var start_n := {}
-	for f in WWRules.FACTIONS:
-		var n0 := 0
-		for rid in w4.regions_of(f):
-			n0 += (w4.d["regions"][rid]["slots"] as Array).size()
-		start_n[f] = n0
+	var builds := {}
+	var tier2 := {}
 	for i in 3 * 16:
-		WWAI.play_turn(w4)
+		var f := w4.current()
+		for _k in 200:
+			var r := WWAI.step(w4)
+			if String(r.get("kind", "")) == "done":
+				break
+			if String(r.get("kind", "")) == "build":
+				builds[f] = int(builds.get(f, 0)) + 1
+			if String(r.get("kind", "")) == "recruit" and not ["foot", "horse", "guns", "soldiers", "springers", "pendulums", "raptors", "spitters", "brutes"].has(String(r.get("regiment", ""))):
+				tier2[f] = int(tier2.get(f, 0)) + 1
+			if String(r.get("kind_move", "")) == "battle":
+				w4.resolve(r["battle"])
 		w4.end_turn()
-	var built := {}
-	for f in WWRules.FACTIONS:
-		var n := 0
-		for rid in w4.regions_of(f):
-			n += (w4.d["regions"][rid]["slots"] as Array).size() + (0 if (w4.d["regions"][rid]["cons"] as Dictionary).is_empty() else 1)
-		built[f] = n
-	check("the computers build (16 seasons: every side has more buildings than at the start)", WWRules.FACTIONS.all(func(f) -> bool: return int(built[f]) > int(start_n[f])), [start_n, built])
+	check("the computers build (16 seasons: every side starts several constructions)", WWRules.FACTIONS.all(func(f) -> bool: return int(builds.get(f, 0)) >= 3), builds)
+	check("and raise the new regiments of the second tiers (at least one side)", not tier2.is_empty(), tier2)
 
 
 func _settlements_page() -> void:

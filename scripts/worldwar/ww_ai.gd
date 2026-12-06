@@ -377,8 +377,8 @@ static func _build_one4(w: WWWar, f: String) -> Dictionary:
 			var sc := 0.3
 			if have > 0:
 				sc = 1.6 if rid == w.capital(f) else 1.0          # (a building raised a tier raises more and a new kind)
-				if int(w.d["season"]) >= 8 and have < 2:
-					sc += 1.0
+				if int(w.d["season"]) >= 6 and have == 1 and (WWBuild.tier_of(f, m, 2).get("raise", []) as Array).size() > (WWBuild.tier_of(f, m, 1).get("raise", []) as Array).size():
+					sc += 3.5          # (a military chain to tier 2 where it brings a new regiment, two a season)
 			elif front and musters < 2 + w.regions_of(f).size() / 6 and i == 0:
 				sc = 3.0          # (a place to raise soldiers near the front)
 			cands[m] = sc

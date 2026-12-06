@@ -77,14 +77,14 @@ does with every number, how the computer wars came out, and the choices the owne
 | tier | the Crown | the Clockwork | the Brood | income x | guard + | calm a season | slots |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Village | Clock Hamlet | Damp Ground | 1.0 | 0 | 0 | 2 |
-| 2 | Town | Works Town | Swamp | 1.15 | 100 | 1 | 3 |
-| 3 | City | Gear City | Deep Swamp | 1.3 | 250 | 2 | 4 |
-| 4 | Great City | Great Mechanism | Brood Mire | 1.45 | 450 | 3 | 5 |
+| 2 | Town | Works Town | Swamp | 1.15 | 50 | 1 | 3 |
+| 3 | City | Gear City | Deep Swamp | 1.3 | 150 | 2 | 4 |
+| 4 | Great City | Great Mechanism | Brood Mire | 1.45 | 250 | 3 | 5 |
 
 - Growing to tier 2 costs 300 gold and 1 season, to 3 600 and 2, to 4 1,000 and 3.
 - How big a settlement may grow: a region of worth 1 to tier 2, worth 2 to tier 3, worth 3 and capitals to tier 4.
 - When the war begins free regions are tier 1 (tier 2 if worth 3); a side's start regions tier 2 with one economy
-  building; the capitals tier 3 (ROME TIER 4) with their first military buildings (below).
+  building; the capitals tier 3 with their first military buildings (below).
 - A region taken, risen or left by a fallen side loses all its buildings and one tier.
 - The Brood's swamp from tier 2 makes temperate land wet (the Clockwork rusts in it), as the old Swamp did.
 
@@ -98,7 +98,7 @@ THE CROWN
 | Barracks (military) | Barracks 200, 1: Musketeers, 1 a season | Drill Yard 400, 2: 2 a season | Royal Barracks 700, 3: 3 a season, 15% cheaper |
 | Horse Breeder (military) | Horse Breeder 200, 1: Horsemen | Stud Farm 400, 2: + Dragoons, 2 | Royal Stud 700, 3: 3, 15% cheaper |
 | Foundry (military) | Foundry 250, 1: Field Cannons | Gun Foundry 450, 2: + Mortars, 2 | Royal Arsenal 750, 3: 3, 15% cheaper |
-| Walls (defence) | Palisade 150, 1: +300, -3 unrest, a seat | Fort 400, 2: +700, -5, mends 10% | Star Fort 750, 3: +1,200, -7, mends 15% |
+| Walls (defence) | Palisade 150, 1: +250, -3 unrest, a seat | Fort 400, 2: +550, -5, mends 10% | Star Fort 750, 3: +900, -7, mends 15% |
 | Church (order) | Chapel 150, 1: -10 unrest, +5% | Church 350, 2: -18, +10%, mends 10% | Cathedral 700, 3: -28, +15%, mends 15% |
 | Harbour (special, ports) | Quay 150, 1: +25 gold | Harbour 350, 2: +50, half the storms from here | Naval Yard 650, 3: +80, no storms |
 
@@ -109,7 +109,7 @@ THE CLOCKWORK
 | Trade Post (economy) | Trade Post 200, 1: +15% and +10% each one next to it | Counting House 400, 2: +30% | Guild Exchange 700, 3: +45% |
 | Light Works (military) | Light Works 200, 1: Clock Soldiers, Springers | Assembly Line 400, 2: + Netters, 2 | Grand Works 700, 3: 3, 15% cheaper |
 | Heavy Works (military) | Heavy Works 250, 1: Pendulums | Machine Hall 450, 2: + Spring Ballistas, 2 | Titan Forge 750, 3: 3, 15% cheaper |
-| Bastion (defence) | Ratchet Turrets 150, 1: +300, a seat | Gear Bastion 400, 2: +700 | Clockwork Citadel 750, 3: +1,200 |
+| Bastion (defence) | Ratchet Turrets 150, 1: +250, a seat | Gear Bastion 400, 2: +550 | Clockwork Citadel 750, 3: +900 |
 | Regulator (order) | Regulator 150, 1: -10, +100 | Escapement Hall 350, 2: -18, +200 | Grand Governor 700, 3: -28, +300 |
 | Mainspring (special) | Mainspring 200, 1: mends 10%, no rust here | Spring Vault 400, 2: 15%, -10% upkeep here | Great Spring 700, 3: 20%, -20% |
 
@@ -120,15 +120,15 @@ THE BROOD (creatures that root; no buildings)
 | Egg Bed (order) | Egg Bed 150, 1: -10, mends 10% | Clutch Field 350, 2: -18, 15% | Great Clutch 650, 3: -26, 20% |
 | Tyrant Sire (military) | Rooted Tyrant Sire 200, 1: Raptors, Brutes | Old Tyrant 400, 2: + Tyrant Challengers, 2 | Tyrant Lair 700, 3: 3, 15% cheaper |
 | Venom Sire (military) | Rooted Venom Sire 200, 1: Spitters | Old Venom 400, 2: + Venom Challengers, 2 | Venom Lair 700, 3: 3, 15% cheaper |
-| Mound Turtle (defence) | Mound Turtle 150, 1: +300, a seat | Turtle Mound 400, 2: +700 | Turtle Shoal 750, 3: +1,200 |
+| Mound Turtle (defence) | Mound Turtle 150, 1: +250, a seat | Turtle Mound 400, 2: +550 | Turtle Shoal 750, 3: +900 |
 | Mist Toads (special; wet, jungle, temperate) | Mist Toads 150, 1: the enemy can't see the strength of armies here, -4 | Fog Marsh 350, 2: -6, +200 | Endless Fog 650, 3: -8, +400 |
 
 - A building's tier can't be higher than the settlement's (a Star Fort needs a City).
 - A SEAT (walls, bastion, turtle): unrest in the regions around counts its distance from the nearest seat (as the
   old Fort, Works and Nest did).
-- The capitals start with: the Crown Barracks, Horse Breeder, Foundry, Farms, Market (Rome is tier 4: 5 slots, all
-  used); the Clockwork Light Works, Heavy Works, Cog Press; the Brood a rooted Tyrant Sire, a rooted Venom Sire and a
-  Rootmaw. So every side raises its first three regiments at its capital, as before.
+- The capitals start with: the Crown Barracks, Horse Breeder, Foundry, Farms (its four slots full: Rome grows or pulls
+  one down); the Clockwork Light Works, Heavy Works, Cog Press; the Brood a rooted Tyrant Sire, a rooted Venom Sire and
+  a Rootmaw. So every side raises its first three regiments at its capital, as before.
 - MENDING: an army at its capital (10%) or where a building mends gets back that share a season (the best one counts).
 
 ### The new regiments
@@ -145,10 +145,19 @@ Each unit's worth is its skirmish gold price (the Dragoon's horse counted). They
 puts them on the field.
 
 ### Walls and siege
-The DEFENCE from buildings is counted x (1 - 1.5 x the attacker's share of siege units), never under half
+The DEFENCE from buildings is counted x (1 - 2 x the attacker's share of siege units), never under a quarter
 (WWBuild.SIEGE_UNITS: Field Cannons, Mortars, Pendulums, Spring Ballistas, Brutes). An army with a fifth of its worth
-in guns breaks 30% of the walls; a third or more breaks half. The region's own guard, its size and a capital's guard
+in guns breaks 40% of the walls; three eighths or more breaks three quarters. The region's own guard, its size and a capital's guard
 are not touched.
+
+### The war's own numbers, changed with the settlements (rules version 4 only)
+| rule | before | now | why |
+| --- | --- | --- | --- |
+| VS: the Brood against the Clockwork | x1.05 | x1.3 | the Clockwork won 21 of 24 one-on-one |
+| VS: the Clockwork against the Crown | none | x1.15 | the Crown won 19-23 of 24 one-on-one |
+| SEA_LOSS: the Brood at a sea crossing | 10% | 20% | it took Lisbon in two wars of three |
+| UNREST_SIZE: unrest a season for each region past 6 | 0.5 | 1.5 | an order building in every region made the old brake do nothing |
+| AI_BUILD_AT: the computer builds once its armies reach | 70% of what it wants | 55% | so it builds and grows its settlements |
 
 ### Movement points
 - MOVE_POINTS 2 a season. A land step costs 1; a sea crossing costs 2 (it ends the march).
@@ -181,7 +190,8 @@ are not touched.
 Pictures (computer 1280x720 and a phone held sideways 1600x720, by `tools/shot_ww_revamp.gd`):
 docs/shots/world_war_revamp/ `<pc|mobile>_1_turn_summary`, `_2_map_banners`, `_3_army_range`, `_4_region_panel`,
 `_5_browser_crown`, `_6_summary_later`, `_7_zoomed_buildings`, `_8_panel_later`, `_9_panel_clockwork`,
-`_10_browser_clockwork`, `_9_panel_brood`, `_10_browser_brood`, `pc_11_icon_sheet` (every icon).
+`_10_browser_clockwork`, `_9_panel_brood`, `_10_browser_brood` (.jpg), `pc_11_icon_sheet.png` (every icon). The
+base map looks blocky when zoomed in: that is the painted sheet itself, which the war-map-zoom job is making sharp.
 
 ### Old wars, online, saving, FIGHT IT
 - RULES VERSION 4 (WWRules.RULES_VERSION). A war saved before keeps its version: WWRules.V3 turns SETTLEMENTS off and
@@ -206,7 +216,61 @@ docs/shots/world_war_revamp/ `<pc|mobile>_1_turn_summary`, `_2_map_banners`, `_3
 
 ## The computer wars (tools/sim_world_war_tune.gd, tools/diag_world_war.gd)
 
-RESULTS_PLACEHOLDER
+`tools/study/ww_revamp.sh` runs 24 computer wars (Normal, take the capitals, 48 seasons, seeds 1000-1023, every battle
+auto-resolved) in each of four setups, two at a time; `tools/diag_world_war.gd` shows each side's army, income, regions,
+buildings and gold at season 24. Fewer wars than the tuning pass (100 a setup): this machine had two cores shared with
+other jobs, a 24-war arm took about 25 minutes. With 24 wars a share is +-10 wins either way by luck alone. Every
+SUMMARY line is in `docs/world_war_revamp/sims.txt`.
+
+### The road (who won, of 24; the first numbers of the three-side war were 40 and 30 wars)
+
+| arm | three sides Crown / Clockwork / Brood | Crown v Clockwork | Crown v Brood | Clockwork v Brood |
+| --- | --- | --- | --- | --- |
+| the old rules (rules version 3), same code | 12 / 5 / 7 (capitals fell in 20 of 24) | | | |
+| first settlements (Rome tier 3, walls 300/700/1200) | 2 / 12 / 26 of 40 | | | |
+| ... with one marching step (MOVE_POINTS 1) | 8 / 22 / 0 of 30 | | | |
+| ... Rome a Great City with Farms and a Market | 2 / 7 / 21 of 30 | 19-5 | 9-15 | 19-5 |
+| ... capitals raise 3 a season for every side | 1 / 5 / 18 | 23-1 | 8-16 | 21-3 |
+| Rome back to tier 3; the Brood x1.1 v the Crown, x1.2 v the Clockwork, the Clockwork x1.15 v the Crown | 0 / 8 / 16 | 15-9 | 10-14 | 18-6 |
+| ... walls 250/550/900, a settlement's guard 50/150/250, siege x2 down to a quarter | 0 / 5 / 19 | 15-9 | 9-15 | 16-8 |
+| ... +1.5 unrest a region past 6 (was 0.5) | 3 / 10 / 11 | 14-10 | 16-8 | 19-5 |
+| ... the Brood x1.15 v the Crown, x1.3 v the Clockwork, the Clockwork x1.1 v the Crown | 0 / 11 / 13 | 18-6 | 16-8 | 17-7 |
+| ... the Brood x1.25 v the Crown, the Clockwork x1.15, the Brood's sea loss 20% | 2 / 11 / 11 | 14-10 | 13-11 | 20-4 |
+| (tried) + Andalusia for the Crown in a three-side war, Mato Grosso and Minas for the Brood v the Clockwork | 1 / 11 / 12 | 14-10 | 13-11 | 23-1 |
+| (tried) the rules now without the Clockwork's x1.15 v the Crown | 4 / 7 / 13 | | | |
+| (tried) the rules now with +1.0 unrest a region | 3 / 11 / 10 | | | |
+| ... the computers build sooner (at 55% of the army they want, was 70%) and raise their military chains to tier 2 from season 6: THE RULES NOW | 3 / 4 / 17 | 10-14 | 16-8 | 19-5 |
+
+The arm before the last on a second seed set (2000-2023), three sides: the Crown 0, the Clockwork 10, the Brood 14
+(regions held at the end 7.0 / 11.8 / 14.3; capitals fell 3): the same picture.
+
+THE RULES NOW, 24 wars a setup: three sides the Crown 3, the Clockwork 4, the Brood 17 (regions held 8.8 / 10.4 /
+14.1); the Crown v the Clockwork 10-14, the Crown v the Brood 16-8, the Clockwork v the Brood 19-5. The goal was 6-9 a
+side in three-side wars and 10-14 in two-side ones: the Crown v the Clockwork is in, the other two are out, and the
+three-side Brood is strong. The last change (the computers building more) was needed so they really use the
+settlements (before it, a computer built 10-13 things in 16 seasons and never a second military tier); it moved the
+three-side war toward the Brood, which was not measured again on top of it.
+
+### Reading it
+- THE SETTLEMENTS MADE WARS SLOWER AND SAFER. On the old rules capitals fell in 20 of 24 three-side wars; with the first
+  settlements in 4 of 40. Walls, a bigger town and a region's own buildings defend it, and a side that builds can hold
+  what it has. That is the Total War feel (sieges are a commitment), but it took away the old way the Crown won: by
+  taking Nuremberg. Walls and the settlements' guard were cut and guns break more of the walls; capitals fall a little
+  more again (8 in 24 in the last arms).
+- MORE SLOTS MEANT CALM EVERYWHERE: with an order building beside every economy building, the old brake on a big empire
+  (+0.5 unrest a season for each region past 6) did nothing; +1.5 brings it back (the biggest side's share of all held
+  land is 0.45, was 0.49).
+- THE THREE-SIDE CROWN IS WEAK: between the Clockwork (it takes Milan and Lyon) and the Brood (it lands at Lisbon and
+  Andalusia) it ends with 6-8 regions and wins 1-4 wars of 24. Every two-side war with the Crown is fair. Nothing tried
+  here fixed the three-side Crown without breaking a two-side war; it is the first thing for a stage 1b (choice 14).
+- THE CLOCKWORK BEATS THE BROOD ONE ON ONE (20-4): the Clockwork's homeland is cold (the Brood can't take it) and worth
+  more; making the Brood stronger against the Clockwork moved it little. Proposed: a different map start for that
+  pairing, as the tuning pass did for the Crown v the Brood.
+- NO RUNAWAY: with no last season (stopped at season 120) no side won any of 16 wars, on the rules now as on the arm
+  before; the biggest side held about half of all held land on average (0.49; the Brood 15.9 regions, the Clockwork
+  12.5, the Crown 7.3). But the Crown's capital fell in 6 of the 16: the same three-side weakness, given time.
+- The computers do build (13-14 buildings a side by season 24), use their second tiers from season 8, raise the new
+  regiments, and spend almost all their gold.
 
 ## Icons: the ChatGPT prompts for the painted sheets
 
@@ -261,11 +325,13 @@ plain dark background, no text.
 5. RECRUITMENT FROM BUILDINGS, ONE REGIMENT A SEASON A BUILDING (2 at tier 2, 3 at tier 3, 15% cheaper at tier 3),
    and ONE NEW REGIMENT PER MILITARY CHAIN AT TIER 2 (Dragoons, Mortars, Netters, Spring Ballistas, Tyrant and Venom
    Challengers). In auto-resolve every unit counts by its worth only; their differences show in FIGHT IT.
-6. THE CAPITALS START WITH THEIR MILITARY BUILDINGS (so the first turn plays as before), AND ROME IS A GREAT CITY with
-   Farms and a Market too: the Crown is the old empire (and the simulation needed it, see the numbers).
+6. THE CAPITALS START WITH THEIR MILITARY BUILDINGS (so the first turn plays as before): three regiments a season at
+   Rome (Barracks, Horse Breeder, Foundry), two at Nuremberg and the Amazon, plus one economy building each. (A Great
+   City Rome was tried for the three-side war and did not help; see the numbers.)
 7. A REGION TAKEN LOSES ITS BUILDINGS AND ONE SIZE (Total War damages them instead; stage 2 could do that).
-8. WALLS AND SIEGE: siege units break up to half the walls (by their share of the army). Guns get a job in
-   auto-resolve without a full unit-type system.
+8. WALLS AND SIEGE: siege units break up to three quarters of the walls (by their share of the army). Guns get a job
+   in auto-resolve without a full unit-type system. Walls and a settlement's size defend less than first built (the
+   first numbers made capitals almost untakeable).
 9. TWO MARCHING STEPS A SEASON through your own land (a sea crossing takes both; entering other land ends the march).
    It lets a side bring armies to a threatened front; it does not let armies run deep into enemy land.
 10. THE TURN SUMMARY replaces the plain "Income ..." line with the treasury and the building news; the rest of the
@@ -274,6 +340,16 @@ plain dark background, no text.
     They are listed in docs/art_style_inconsistency.md as code-drawn art to redraw.
 12. OLD WARS KEEP THEIR RULES (version 3 and older): no settlements, one step a season, the old panel.
 13. NO NEW ONLINE MESSAGE: a two-step march is walked by the host; PULL DOWN is one new order kind.
+14. THE WAR'S NUMBERS FOR RULES VERSION 4 (old wars keep theirs, WWRules.V3): the Brood x1.3 against the Clockwork
+    (was 1.05), the Clockwork x1.15 against the Crown (new), the Brood loses a fifth at a sea crossing (was a tenth),
+    +1.5 unrest a season in every region for each region past 6 (was 0.5), the computers build at 55% (was 70%). The
+    Brood x1.25 against the Crown is unchanged.
+15. THE BALANCE IS NOT FINISHED, and it is said plainly: in three-side computer wars the Brood wins most (17 of 24)
+    and the Crown few (1-4 of 24 in every arm); one on one the Clockwork beats the Brood (19-5) and the Crown beats the
+    Brood (16-8); the Crown v the Clockwork is fair. No runaway. Proposed as a STAGE 1B before stage 2, on a quieter
+    machine with 100 wars an arm: the three-side Brood's free run of the Americas (the computers' coalition against
+    the leader covering free land, or fewer free regions there), the Crown's Iberia and Milan (a Palisade from the
+    start), a different start for the Clockwork v the Brood. A person playing a side changes all of this anyway.
 
 ## What is left
 - Stage 2-4 above.

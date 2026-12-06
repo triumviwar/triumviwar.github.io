@@ -65,8 +65,9 @@ func _run() -> void:
 		WWAI.play_turn(w)
 		w.end_turn()
 	w.d["factions"]["crown"]["who"] = "you"
-	p = WWPage.show_war(main, w, " ")
-	await create_timer(0.8).timeout
+	w.d.erase("seen_crown")
+	p = WWPage.show_war(main, w)
+	await create_timer(1.0).timeout
 	await _snap("%s_6_summary_later" % dev, 0.2)
 	p._close_overlay()
 	p._select("", "")
