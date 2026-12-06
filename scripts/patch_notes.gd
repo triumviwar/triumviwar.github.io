@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.405", "items": [
+		"Smoke no longer blinks: the haze was being blended between two different puffs as puffs ended (the game's motion smoothing), now switched off for the smoke; shot puffs fade from picture to picture and out, thick clouds no longer pulse, fading puffs no longer overshoot, and big volleys always make their smoke.",
+	]},
 	{"v": "0.38.404", "items": [
 		"CONTINUE comes back for matches between computers you were watching: leave to read the match log, then PLAY > CONTINUE (now green) takes you back to it.",
 	]},

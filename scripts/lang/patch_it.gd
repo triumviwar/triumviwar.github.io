@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.405": ["Il fumo non lampeggia più: lo smussamento del movimento del gioco mescolava due sbuffi diversi quando uno finiva, ora è spento per il fumo; gli sbuffi degli spari passano dolcemente da un'immagine all'altra e svaniscono, le nuvole dense non pulsano più, gli sbuffi che svaniscono non sbordano, e le grandi salve fanno sempre il loro fumo."],
 	"0.38.404": ["CONTINUA torna per le partite tra computer che stavi guardando: esci a leggere il registro, poi GIOCA > CONTINUA (ora verde) ti riporta lì."],
 	"0.38.403": ["Nebbia: un'unità nemica nata fuori vista (una creatura che si schiude, una recluta) non lampeggia più un istante sulla minimappa e sulla mappa prima che la nebbia la nasconda."],
 	"0.38.402": ["Mappa della Guerra mondiale: regioni, città, stendardi e rotte stanno sulla terra dipinta di ogni mappa (Roma sull'Italia, Lisbona sul Portogallo; nessuna città in mare)."],

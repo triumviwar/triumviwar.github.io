@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.405": ["Der Rauch blinkt nicht mehr: Die Bewegungsglättung des Spiels mischte beim Ende einer Wolke zwei verschiedene Wolken, sie ist für den Rauch jetzt aus; Schussrauch geht weich von Bild zu Bild und verblasst, dicke Wolken pulsieren nicht mehr, verblassende Wolken schießen nicht über, und große Salven machen immer ihren Rauch."],
 	"0.38.404": ["FORTSETZEN gibt es wieder für Computerpartien, die du zugesehen hast: Verlasse sie für das Matchprotokoll, dann bringt dich SPIELEN > FORTSETZEN (jetzt grün) zurück."],
 	"0.38.403": ["Nebel: Eine außer Sicht entstandene feindliche Einheit (eine schlüpfende Kreatur, ein Rekrut) blitzt nicht mehr kurz auf Minikarte und Karte auf, bevor der Nebel sie verbirgt."],
 	"0.38.402": ["Weltkriegskarte: Regionen, Städte, Banner und Wege liegen auf dem gemalten Land jeder Karte (Rom auf Italien, Lissabon auf Portugal; keine Städte mehr im Meer)."],
