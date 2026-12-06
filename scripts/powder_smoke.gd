@@ -84,6 +84,7 @@ var cap := 720
 var made := 0                          # puffs made so far (tests)
 var refused := 0                       # puffs not made: ground the watching side does not see (tests)
 var merged := 0                        # puffs not made: merged into a dense cloud, or the ring full at the oldest slot (tests)
+var last := -1                         # the slot of the newest puff (tests)
 var blocked := 0                       # (of merged) not made because the ring's next slot was still alive (tests)
 var blocked_free := 0                  # (of blocked) while other slots were free (tests: docs/smoke_blink.md)
 
@@ -112,7 +113,9 @@ var _dnext := PackedFloat32Array()
 var _born := PackedFloat32Array()      # puffs made in each square since the last tick (BORN_W each)
 var _gw := 1
 var _gh := 1
-var _w := 0                            # where the next puff goes (the oldest slot)
+var _w := 0                            # (the old rules) where the next puff goes (the oldest slot)
+var _free := PackedInt32Array()        # free slots (a stack). Slots are drawn in their own order (0 up), never rotated,
+                                       # so two overlapping puffs keep the same order all their lives
 var alive := 0
 
 var _mm: MultiMesh
@@ -155,6 +158,7 @@ func setup(g: Game, lv: int) -> void:
 	_grey.resize(cap)
 	_seen.resize(cap)
 	_life.fill(0.0)
+	_free_all()
 	_seen_to.resize(cap)
 	_th.resize(cap)
 	_al.resize(cap)
@@ -240,15 +244,26 @@ func puff(kind: String, p: Vector2, dir := Vector2.ZERO) -> void:
 	for i in n:
 		# (a dense cloud takes only some of a new shot's puffs; a live puff is never overwritten: no sudden vanish)
 		var cnt := float(_grid[gc])
-		if (cnt >= MERGE and rng.randf() * cnt >= MERGE) or _life[_w] > 0.0:
-			merged += 1
-			if _life[_w] > 0.0 and not (cnt >= MERGE):
-				blocked += 1
-				if alive < cap:
-					blocked_free += 1
-			continue
 		var j := _w
-		_w = (_w + 1) % cap
+		if legacy:
+			if (cnt >= MERGE and rng.randf() * cnt >= MERGE) or _life[_w] > 0.0:
+				merged += 1
+				if _life[_w] > 0.0 and not (cnt >= MERGE):
+					blocked += 1
+					if alive < cap:
+						blocked_free += 1
+				continue
+			_w = (_w + 1) % cap
+		else:
+			# (any free slot: before smoke-blink a new puff waited for the ring's next slot, so one long-lived puff there
+			# stopped every new shot's smoke while slots stood free: in a big battle whole volleys made none, then the
+			# smoke came all at once (measured: 1,800 of 3,700 puffs in 20 s of heavy fire on LIGHT))
+			if (cnt >= MERGE and rng.randf() * cnt >= MERGE) or _free.is_empty():
+				merged += 1
+				continue
+			j = _free[_free.size() - 1]
+			_free.resize(_free.size() - 1)
+		last = j
 		alive += 1
 		_grid[gc] += 1
 		if legacy:
@@ -301,6 +316,12 @@ func sees(p: Vector2) -> bool:
 	return (sv as PackedByteArray)[c.y * game.W + c.x] == 1
 
 
+func _free_all() -> void:
+	_free.resize(cap)
+	for i in cap:
+		_free[i] = cap - 1 - i                       # (slot 0 on top)
+
+
 ## The DCELL square at p (clamped to the field).
 func _cell(p: Vector2) -> int:
 	return clampi(int(p.y / DCELL), 0, _gh - 1) * _gw + clampi(int(p.x / DCELL), 0, _gw - 1)
@@ -314,6 +335,7 @@ func clear() -> void:
 	_grid.fill(0)
 	_dens.fill(0.0)
 	_born.fill(0.0)
+	_free_all()
 	alive = 0
 	if _mm:
 		_mm.visible_instance_count = 0
@@ -355,6 +377,9 @@ func tick(dt: float) -> void:
 	if check:
 		_vis_t = 0.25
 	var over := alive - int(float(cap) * SOFT)      # (near the cap: the oldest fade early)
+	# (now: every puff ages faster the nearer the cap, smoothly, up to OVER_RATE at the cap: the old rule aged "the
+	# oldest" over the line, a set that changed from tick to tick)
+	var over_k := 1.0 + (OVER_RATE - 1.0) * clampf(float(alive - cap * SOFT) / maxf(float(cap) * (1.0 - SOFT), 1.0), 0.0, 1.0)
 	# (the watching side's sight, looked up once a check, not once a puff: sees())
 	var see_all := false
 	var sv_ok := false
@@ -377,7 +402,7 @@ func tick(dt: float) -> void:
 	var old := legacy
 	var n := 0
 	var nv := 0
-	var j := _w                                      # (oldest first)
+	var j := _w if legacy else 0                     # (the old rules: oldest first, from the ring's next slot)
 	for _i in cap:
 		var life := _life[j]
 		if life > 0.0:
@@ -385,15 +410,20 @@ func tick(dt: float) -> void:
 			var c0 := clampi(int(p0.y * ik), 0, gh1) * gw + clampi(int(p0.x * ik), 0, gw1)
 			var cnt := float(_grid[c0])
 			var rate := minf(1.0 + AGE_K * maxf(cnt / DENSE - 1.0, 0.0), RATE_MAX)
-			if over > 0:
-				over -= 1
-				rate = maxf(rate, OVER_RATE)
+			if legacy:
+				if over > 0:
+					over -= 1
+					rate = maxf(rate, OVER_RATE)
+			else:
+				rate *= over_k
 			var age := _age[j] + dt * rate
 			if age >= life:
 				_life[j] = 0.0
 				_al[j] = 0.0
 				_dal[j] = 0.0
 				alive -= 1
+				if not old:
+					_free.append(j)
 			else:
 				_age[j] = age
 				var th := _th[j]

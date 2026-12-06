@@ -61,6 +61,7 @@ func _run() -> void:
 	for lv in [PowderSmoke.THICK, 1]:
 		for fps in [60, 24, 15]:
 			_haze(lv, fps)
+	_heavy()
 	for fps in [60, 24, 15]:
 		_quick(fps)
 	g.reveal = false
@@ -140,6 +141,34 @@ func _haze(lv: int, fps: int) -> void:
 	check(jump <= float(JUMP[fps]), "%s at %d fps: no haze puff steps by more than %.2f in a frame (%.3f)" % [name, fps, JUMP[fps], jump])
 	check(dips <= DIPS, "%s at %d fps: haze puffs don't dip and come back (%d, at most %d)" % [name, fps, dips, DIPS])
 	check(cps <= CELLS, "%s at %d fps: the cloud doesn't flicker square by square (%.2f a second, at most %.1f)" % [name, fps, cps, CELLS])
+	ps.free()
+
+
+## A big battle on LIGHT (the phone's smoke): 80 shots a second (a tenth of them cannons) over the whole field for 20 s. While slots are free every
+## shot makes its puffs (before smoke-blink a new puff waited for the ring's next slot, and one long-lived puff there
+## stopped every shot's smoke: whole volleys made none, then it came all at once).
+func _heavy() -> void:
+	var ps := PowderSmoke.new()
+	ps.setup(g, 1)
+	var at: Vector2 = Vector2(g.starts[0]) * Defs.TILE + Vector2(160, 0)
+	var rng := RandomNumberGenerator.new()
+	rng.seed = 5
+	var dt := 1.0 / 30.0
+	var e := 0.0
+	var tried := 0
+	var lost := 0
+	while e < 20.0:
+		for i in int(80.0 * dt + rng.randf()):
+			var m0 := ps.made
+			var free := ps.alive < ps.cap
+			ps.puff("musket" if rng.randf() < 0.9 else "cannon", at + Vector2(rng.randf_range(-600, 600), rng.randf_range(-400, 400)), Vector2.RIGHT)
+			tried += 1
+			if free and ps.made == m0:
+				lost += 1
+		ps._process(dt)
+		e += dt
+	print("HEAVY LIGHT: %d shots, %d made no smoke while the cap had room" % [tried, lost])
+	check(lost <= tried / 50, "a big battle on LIGHT: shots make their smoke while there is room (%d of %d lost)" % [lost, tried])
 	ps.free()
 
 
