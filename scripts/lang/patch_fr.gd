@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.401": ["La page du projet (README) est courte maintenant : où jouer, ce qu'est le jeu, quelques paragraphes."],
 	"0.38.400": ["Refonte de la Guerre mondiale (nouvelles guerres) : colonies qui grandissent, emplacements et chaînes de bâtiments, régiments levés dans les bâtiments (dragons, mortiers, lanceurs de filets, balistes à ressort, challengers), la Couvée enracine des créatures au lieu de bâtir, murs et siège, deux pas de marche par saison, bannières d'armée avec leur portée tracée, icônes, panneau de région, catalogue des bâtiments et résumé du tour. Les anciennes guerres gardent leurs règles."],
 	"0.38.399": ["Cartes de guerre zoomées : la carte de campagne et celle de la Guerre mondiale restent lisses au lieu de pixelliser, et la carte dessinée gagne côtes, rivières et lignes de degrés plus fines de près."],
 	"0.38.398": ["Murs : seul un mur qui rejoint un bâtiment est fermé jusqu'à lui ; un trou d'une case laissé près d'un autre mur, d'une falaise ou de rochers reste un trou."],

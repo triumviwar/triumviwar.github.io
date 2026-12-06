@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.401", "items": [
+		"The project page (README) is short now: where to play, what the game is, a few paragraphs.",
+	]},
 	{"v": "0.38.400", "items": [
 		"World War revamp (new wars): settlements that grow, building slots and chains, regiments raised from buildings (Dragoons, Mortars, Netters, Spring Ballistas, Challengers), the Brood rooting creatures instead of buildings, walls and siege, two marching steps a season, army banners with their reach drawn, icons, a region panel, a building browser and a turn summary. Old wars keep their rules.",
 	]},

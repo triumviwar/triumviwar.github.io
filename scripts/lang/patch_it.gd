@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.401": ["La pagina del progetto (README) ora è breve: dove giocare, cos'è il gioco, pochi paragrafi."],
 	"0.38.400": ["Guerra mondiale rinnovata (nuove guerre): insediamenti che crescono, spazi e catene di edifici, reggimenti reclutati dagli edifici (dragoni, mortai, lanciareti, baliste a molla, sfidanti), la Covata radica creature invece di costruire, mura e assedio, due passi di marcia a stagione, stendardi degli eserciti con la portata disegnata, icone, pannello della regione, catalogo degli edifici e riepilogo del turno. Le vecchie guerre mantengono le loro regole."],
 	"0.38.399": ["Mappe di guerra ingrandite: la mappa della campagna e quella della Guerra mondiale restano lisce invece di sgranarsi, e la mappa disegnata guadagna coste, fiumi e linee dei gradi più fini da vicino."],
 	"0.38.398": ["Mura: solo un muro che incontra un edificio viene chiuso fino ad esso; un varco di una casella accanto a un altro muro, una scogliera o rocce resta un varco."],

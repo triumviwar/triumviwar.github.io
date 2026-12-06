@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.401": ["Die Projektseite (README) ist jetzt kurz: wo man spielt, was das Spiel ist, ein paar Absätze."],
 	"0.38.400": ["Weltkrieg überarbeitet (neue Kriege): wachsende Siedlungen, Bauplätze und Gebäudeketten, Regimenter aus Gebäuden (Dragoner, Mörser, Netzwerfer, Federballisten, Herausforderer), die Brut wurzelt Kreaturen statt zu bauen, Mauern und Belagerung, zwei Marschschritte pro Saison, Armeebanner mit eingezeichneter Reichweite, Symbole, Regionsfenster, Gebäudekatalog und Rundenübersicht. Alte Kriege behalten ihre Regeln."],
 	"0.38.399": ["Kriegskarten beim Zoomen: Die Kampagnen- und die Weltkriegskarte bleiben glatt statt pixelig, und die gezeichnete Karte bekommt aus der Nähe feinere Küsten, Flüsse und Gradlinien."],
 	"0.38.398": ["Mauern: Nur eine Mauer, die auf ein Gebäude trifft, wird bis zu ihm geschlossen; eine Ein-Feld-Lücke neben einer anderen Mauer, Klippe oder Felsen bleibt eine Lücke."],
