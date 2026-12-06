@@ -1,0 +1,519 @@
+# THE WORLD WAR REVAMP (docs/world_war_revamp.md): settlements, building chains, recruitment from buildings,
+# movement points, the region panel, the building browser, the turn summary. Names: the Brood = a Ninhada / la Nidada;
+# the Clockwork = o Mecanismo / el Mecanismo.
+
+> Tap a glowing region to march there: green your own land (the number: steps), red a battle, blue across the sea. Tap the army again to let it go.
+pt Toque numa região iluminada para marchar até ela: verde é a sua terra (o número: passos), vermelho uma batalha, azul do outro lado do mar. Toque no exército de novo para soltá-lo.
+es Toca una región iluminada para marchar hasta ella: verde es tu tierra (el número: pasos), rojo una batalla, azul al otro lado del mar. Toca el ejército otra vez para soltarlo.
+
+> Your armies are the banners with a gold ring. Tap one, then a glowing region (the number is its steps). Tap a region of yours to build in its slots or raise soldiers. Then END TURN.
+pt Seus exércitos são os estandartes com um anel dourado. Toque num deles e depois numa região iluminada (o número são os passos). Toque numa região sua para construir nos seus espaços ou recrutar soldados. Depois, FIM DO TURNO.
+es Tus ejércitos son los estandartes con un anillo dorado. Toca uno y luego una región iluminada (el número son los pasos). Toca una región tuya para construir en sus huecos o reclutar soldados. Después, FIN DEL TURNO.
+
+> Gold a season from this region.
+pt Ouro por estação desta região.
+es Oro por estación de esta región.
+
+> Unrest (0-100): from 40 it may rise and break free.
+pt Agitação (0-100): a partir de 40 ela pode se rebelar e se libertar.
+es Malestar (0-100): desde 40 puede alzarse y liberarse.
+
+> The region's own guard, before any army: its walls, its size, a capital's guard.
+pt A guarda própria da região, antes de qualquer exército: suas muralhas, seu tamanho, a guarda de uma capital.
+es La guardia propia de la región, antes de cualquier ejército: sus murallas, su tamaño, la guardia de una capital.
+
+> Regiments its buildings can raise a season.
+pt Regimentos que seus edifícios podem recrutar por estação.
+es Regimientos que sus edificios pueden reclutar por estación.
+
+> Armies here get back this share of their men a season.
+pt Exércitos aqui recuperam esta parte dos seus homens por estação.
+es Los ejércitos aquí recuperan esta parte de sus hombres por estación.
+
+> Free land, held by its own militia.
+pt Terra livre, defendida pela sua própria milícia.
+es Tierra libre, defendida por su propia milicia.
+
+> BUILDINGS (%d of %d slots)
+pt EDIFÍCIOS (%d de %d espaços)
+es EDIFICIOS (%d de %d huecos)
+
+> empty
+pt vazio
+es vacío
+
+> Being built: %s, %d season(s) left.
+pt Em construção: %s, falta(m) %d estação(ões).
+es En construcción: %s, queda(n) %d estación(es).
+
+> BUILD...
+pt CONSTRUIR...
+es CONSTRUIR...
+
+> GROW TO %s (%d gold, %d seasons)
+pt CRESCER PARA %s (%d de ouro, %d estações)
+es CRECER A %s (%d de oro, %d estaciones)
+
+> A bigger settlement: one more building slot, more income and defence.
+pt Um povoado maior: mais um espaço de edifício, mais renda e defesa.
+es Un asentamiento mayor: un hueco de edificio más, más ingresos y defensa.
+
+> Raised by the %s (%d more this season).
+pt Recrutado em %s (mais %d nesta estação).
+es Reclutado en %s (%d más esta estación).
+
+> %s: needs a %s here.
+pt %s: precisa de %s aqui.
+es %s: necesita %s aquí.
+
+> +%d gold a season
+pt +%d de ouro por estação
+es +%d de oro por estación
+
+> armies here get back %d%% a season
+pt exércitos aqui recuperam %d%% por estação
+es los ejércitos aquí recuperan un %d%% por estación
+
+> raises %s (%d a season)
+pt recruta %s (%d por estação)
+es recluta %s (%d por estación)
+
+> its regiments cost %d%% less
+pt seus regimentos custam %d%% menos
+es sus regimientos cuestan un %d%% menos
+
+> unrest around is counted from here
+pt a agitação em volta é contada a partir daqui
+es el malestar de alrededor se cuenta desde aquí
+
+> +10% more for each one next to it
+pt +10% a mais por cada um vizinho
+es +10% más por cada uno vecino
+
+> armies here never rust
+pt exércitos aqui nunca enferrujam
+es los ejércitos aquí nunca se oxidan
+
+> armies here cost %d%% less upkeep
+pt exércitos aqui custam %d%% menos de manutenção
+es los ejércitos aquí cuestan un %d%% menos de mantenimiento
+
+> the enemy can't see the strength of armies here
+pt o inimigo não vê a força dos exércitos aqui
+es el enemigo no ve la fuerza de los ejércitos aquí
+
+> no storms at sea from here
+pt nenhuma tempestade no mar saindo daqui
+es ninguna tormenta en el mar saliendo de aquí
+
+> half the storms at sea from here
+pt metade das tempestades no mar saindo daqui
+es la mitad de las tormentas en el mar saliendo de aquí
+
+> BUILD IN %s
+pt CONSTRUIR EM %s
+es CONSTRUIR EN %s
+
+> %s: %d of %d slots used, gold %d. One thing is built at a time; a building's tier can't be higher than the settlement's.
+pt %s: %d de %d espaços usados, ouro %d. Constrói-se uma coisa de cada vez; o nível de um edifício não pode passar o do povoado.
+es %s: %d de %d huecos usados, oro %d. Se construye una cosa a la vez; el nivel de un edificio no puede superar el del asentamiento.
+
+> Next, %s:
+pt A seguir, %s:
+es Siguiente, %s:
+
+> Built in full:
+pt Construído por inteiro:
+es Construido por completo:
+
+> UPGRADE
+pt MELHORAR
+es MEJORAR
+
+> %d season(s)
+pt %d estação(ões)
+es %d estación(es)
+
+> PULL DOWN
+pt DEMOLIR
+es DERRIBAR
+
+> Pull down the %s? Its slot is free at once; nothing is paid back.
+pt Demolir %s? O espaço fica livre na hora; nada é devolvido.
+es ¿Derribar %s? El hueco queda libre al momento; no se devuelve nada.
+
+> Treasury %d gold: %d came in, %d went on armies and far lands.
+pt Tesouro %d de ouro: entraram %d, saíram %d com exércitos e terras distantes.
+es Tesoro %d de oro: entraron %d, salieron %d en ejércitos y tierras lejanas.
+
+> Finished in %s: %s.
+pt Concluído em %s: %s.
+es Terminado en %s: %s.
+
+> Being built in %s: %s, %d season(s) left.
+pt Em construção em %s: %s, falta(m) %d estação(ões).
+es En construcción en %s: %s, queda(n) %d estación(es).
+
+> %d of your regions have an empty building slot and nothing being built: %s.
+pt %d das suas regiões têm um espaço vazio e nada em construção: %s.
+es %d de tus regiones tienen un hueco vacío y nada en construcción: %s.
+
+> Restless (unrest 30 or more): %s. An army there or an order building calms it.
+pt Agitadas (agitação 30 ou mais): %s. Um exército lá ou um edifício de ordem as acalma.
+es Inquietas (malestar 30 o más): %s. Un ejército allí o un edificio de orden las calma.
+
+> Soldiers can be raised in %d of your regions.
+pt Pode-se recrutar soldados em %d das suas regiões.
+es Se pueden reclutar soldados en %d de tus regiones.
+
+> Something is being built here already.
+pt Já há algo sendo construído aqui.
+es Ya se está construyendo algo aquí.
+
+> This settlement can grow no bigger here.
+pt Este povoado não pode crescer mais aqui.
+es Este asentamiento no puede crecer más aquí.
+
+> Fully built.
+pt Construído por inteiro.
+es Construido por completo.
+
+> No free building slot: grow the settlement or pull a building down.
+pt Nenhum espaço livre: faça o povoado crescer ou demola um edifício.
+es Ningún hueco libre: haz crecer el asentamiento o derriba un edificio.
+
+> Needs a bigger settlement first.
+pt Precisa primeiro de um povoado maior.
+es Necesita primero un asentamiento mayor.
+
+> It can't be built in this land.
+pt Não pode ser construído nesta terra.
+es No se puede construir en esta tierra.
+
+> Only in a port.
+pt Só num porto.
+es Solo en un puerto.
+
+> Not here.
+pt Não está aqui.
+es No está aquí.
+
+> It is being built.
+pt Está sendo construído.
+es Se está construyendo.
+
+> %s: the %s is finished.
+pt %s: a obra %s está concluída.
+es %s: la obra %s está terminada.
+
+> No building here raises it.
+pt Nenhum edifício aqui o recruta.
+es Ningún edificio de aquí lo recluta.
+
+> This building has raised all it can this season.
+pt Este edifício já recrutou tudo o que podia nesta estação.
+es Este edificio ya ha reclutado todo lo que podía esta estación.
+
+> Dragoons
+pt Dragões
+es Dragones
+
+> Netters
+pt Lançarredes
+es Lanzarredes
+
+> Spring Ballistas
+pt Balistas de Mola
+es Balistas de Muelle
+
+> Tyrant Challengers
+pt Desafiantes Tiranos
+es Retadores Tiranos
+
+> Venom Challengers
+pt Desafiantes Venenosos
+es Retadores Venenosos
+
+> Estates
+pt Herdades
+es Haciendas
+
+> Great Estates
+pt Grandes Herdades
+es Grandes Haciendas
+
+> Trade Hall
+pt Salão de Comércio
+es Lonja
+
+> Royal Exchange
+pt Bolsa Real
+es Bolsa Real
+
+> Drill Yard
+pt Pátio de Instrução
+es Patio de Instrucción
+
+> Royal Barracks
+pt Quartel Real
+es Cuartel Real
+
+> Stud Farm
+pt Haras
+es Yeguada
+
+> Royal Stud
+pt Haras Real
+es Yeguada Real
+
+> Gun Foundry
+pt Fundição de Canhões
+es Fundición de Cañones
+
+> Royal Arsenal
+pt Arsenal Real
+es Arsenal Real
+
+> Star Fort
+pt Forte Estrelado
+es Fuerte Abaluartado
+
+> Chapel
+pt Capela
+es Capilla
+
+> Cathedral
+pt Catedral
+es Catedral
+
+> Quay
+pt Cais
+es Muelle
+
+> Harbour
+pt Porto
+es Puerto
+
+> Naval Yard
+pt Estaleiro Naval
+es Astillero Naval
+
+> Press Line
+pt Linha de Prensas
+es Línea de Prensas
+
+> Stamping Mill
+pt Moinho de Estampagem
+es Molino de Estampado
+
+> Counting House
+pt Casa de Contas
+es Casa de Cuentas
+
+> Guild Exchange
+pt Bolsa da Guilda
+es Bolsa del Gremio
+
+> Assembly Line
+pt Linha de Montagem
+es Línea de Montaje
+
+> Grand Works
+pt Grande Oficina
+es Gran Taller
+
+> Machine Hall
+pt Salão das Máquinas
+es Sala de Máquinas
+
+> Titan Forge
+pt Forja Titã
+es Forja Titán
+
+> Ratchet Turrets
+pt Torretas de Catraca
+es Torretas de Trinquete
+
+> Gear Bastion
+pt Bastião de Engrenagens
+es Bastión de Engranajes
+
+> Clockwork Citadel
+pt Cidadela do Mecanismo
+es Ciudadela del Mecanismo
+
+> Escapement Hall
+pt Salão do Escape
+es Sala del Escape
+
+> Grand Governor
+pt Grande Regulador
+es Gran Regulador
+
+> Spring Vault
+pt Cofre de Molas
+es Cámara de Muelles
+
+> Great Spring
+pt Grande Mola
+es Gran Muelle
+
+> Rootmaw Pair
+pt Par de Bocarraízes
+es Par de Fauces Raíz
+
+> Rootmaw Grove
+pt Bosque de Bocarraízes
+es Arboleda de Fauces Raíz
+
+> Egg Bed
+pt Leito de Ovos
+es Lecho de Huevos
+
+> Clutch Field
+pt Campo de Ninhadas
+es Campo de Puestas
+
+> Great Clutch
+pt Grande Postura
+es Gran Puesta
+
+> Rooted Tyrant Sire
+pt Pai Tirano Enraizado
+es Padre Tirano Enraizado
+
+> Old Tyrant
+pt Velho Tirano
+es Viejo Tirano
+
+> Tyrant Lair
+pt Covil do Tirano
+es Guarida del Tirano
+
+> Rooted Venom Sire
+pt Pai Venenoso Enraizado
+es Padre Venenoso Enraizado
+
+> Old Venom
+pt Velho Venenoso
+es Viejo Venenoso
+
+> Venom Lair
+pt Covil Venenoso
+es Guarida Venenosa
+
+> Turtle Mound
+pt Monte de Tartarugas
+es Montículo de Tortugas
+
+> Turtle Shoal
+pt Banco de Tartarugas
+es Banco de Tortugas
+
+> Mist Toads
+pt Sapos da Névoa
+es Sapos de Niebla
+
+> Fog Marsh
+pt Brejo de Névoa
+es Marisma de Niebla
+
+> Endless Fog
+pt Névoa sem Fim
+es Niebla sin Fin
+
+> Village
+pt Aldeia
+es Aldea
+
+> Town
+pt Vila
+es Villa
+
+> City
+pt Cidade
+es Ciudad
+
+> Great City
+pt Grande Cidade
+es Gran Ciudad
+
+> Clock Hamlet
+pt Lugarejo do Relógio
+es Aldea del Reloj
+
+> Works Town
+pt Vila das Oficinas
+es Villa de Talleres
+
+> Gear City
+pt Cidade das Engrenagens
+es Ciudad de Engranajes
+
+> Great Mechanism
+pt Grande Mecanismo
+es Gran Mecanismo
+
+> Damp Ground
+pt Terra Úmida
+es Tierra Húmeda
+
+> Deep Swamp
+pt Pântano Fundo
+es Pantano Profundo
+
+> Brood Mire
+pt Lodaçal da Ninhada
+es Cenagal de la Nidada
+
+> Free Village
+pt Aldeia Livre
+es Aldea Libre
+
+> Free Town
+pt Vila Livre
+es Villa Libre
+
+> Free City
+pt Cidade Livre
+es Ciudad Libre
+
+> Military
+pt Militar
+es Militar
+
+> Defence
+pt Defesa
+es Defensa
+
+> Order
+pt Ordem
+es Orden
+
+> Special
+pt Especial
+es Especial
+
+> SETTLEMENTS AND BUILDINGS
+pt POVOADOS E EDIFÍCIOS
+es ASENTAMIENTOS Y EDIFICIOS
+
+> (In wars started since the settlements came.) Every region has a settlement: a village, a town, a city, a great city (the Brood's are swamps). It has building slots, one more than its size. Tap one of your regions, then BUILD...: each building has three tiers (Farms, Estates, Great Estates...), each costs gold and takes seasons, and a region builds one thing at a time. A building's tier can't be higher than the settlement's: GROW the settlement for more slots, more income and a stronger guard. Economy buildings earn, military ones raise soldiers, walls defend (guns, Pendulums, Ballistas and Brutes break walls), order buildings calm. The Brood has no buildings: its creatures root instead (Rootmaws, Mound Turtles, rooted Sires, egg beds, Mist Toads). A region taken loses its buildings and one size.
+pt (Nas guerras começadas desde que os povoados chegaram.) Toda região tem um povoado: uma aldeia, uma vila, uma cidade, uma grande cidade (os da Ninhada são pântanos). Ele tem espaços de edifício, um a mais que o seu tamanho. Toque numa região sua e depois em CONSTRUIR...: cada edifício tem três níveis (Fazendas, Herdades, Grandes Herdades...), cada um custa ouro e leva estações, e uma região constrói uma coisa de cada vez. O nível de um edifício não pode passar o do povoado: faça o povoado CRESCER para ter mais espaços, mais renda e uma guarda mais forte. Edifícios de economia rendem, os militares recrutam soldados, as muralhas defendem (canhões, Pêndulos, Balistas e Brutos derrubam muralhas), os de ordem acalmam. A Ninhada não tem edifícios: suas criaturas se enraízam no lugar (Bocarraízes, Tartarugas-Montículo, Pais enraizados, leitos de ovos, Sapos da Névoa). Uma região tomada perde seus edifícios e um tamanho.
+es (En las guerras empezadas desde que llegaron los asentamientos.) Cada región tiene un asentamiento: una aldea, una villa, una ciudad, una gran ciudad (los de la Nidada son pantanos). Tiene huecos de edificio, uno más que su tamaño. Toca una región tuya y luego CONSTRUIR...: cada edificio tiene tres niveles (Granjas, Haciendas, Grandes Haciendas...), cada uno cuesta oro y lleva estaciones, y una región construye una cosa a la vez. El nivel de un edificio no puede superar el del asentamiento: haz CRECER el asentamiento para tener más huecos, más ingresos y una guardia más fuerte. Los edificios de economía rinden, los militares reclutan soldados, las murallas defienden (cañones, Péndulos, Balistas y Brutos derriban murallas), los de orden calman. La Nidada no tiene edificios: sus criaturas echan raíces en su lugar (Fauces Raíz, Tortugas Montículo, Padres enraizados, lechos de huevos, Sapos de Niebla). Una región tomada pierde sus edificios y un tamaño.
+
+> RAISING SOLDIERS
+pt RECRUTAR SOLDADOS
+es RECLUTAR SOLDADOS
+
+> (Settlement wars.) A regiment is raised only where a building raises it: the Crown's Barracks, Horse Breeder and Foundry; the Clockwork's Light Works and Heavy Works; the Brood's rooted Tyrant and Venom Sires. Each raises one regiment a season (more at its higher tiers, and cheaper at the last), and its second tier raises a new kind (Dragoons, Mortars, Netters, Spring Ballistas, Tyrant and Venom Challengers). The region's panel shows which building each regiment needs.
+pt (Guerras com povoados.) Um regimento só é recrutado onde um edifício o recruta: o Quartel, o Criador de Cavalos e a Fundição da Coroa; a Oficina Leve e a Oficina Pesada do Mecanismo; os Pais Tirano e Venenoso enraizados da Ninhada. Cada um recruta um regimento por estação (mais nos níveis altos, e mais barato no último), e o seu segundo nível recruta um tipo novo (Dragões, Morteiros, Lançarredes, Balistas de Mola, Desafiantes Tiranos e Venenosos). O painel da região mostra de que edifício cada regimento precisa.
+es (Guerras con asentamientos.) Un regimiento solo se recluta donde un edificio lo recluta: el Cuartel, el Criadero de Caballos y la Fundición de la Corona; el Taller Ligero y el Taller Pesado del Mecanismo; los Padres Tirano y Venenoso enraizados de la Nidada. Cada uno recluta un regimiento por estación (más en los niveles altos, y más barato en el último), y su segundo nivel recluta un tipo nuevo (Dragones, Morteros, Lanzarredes, Balistas de Muelle, Retadores Tiranos y Venenosos). El panel de la región muestra qué edificio necesita cada regimiento.
+
+> MARCHING
+pt MARCHAR
+es MARCHAR
+
+> (Settlement wars.) An army has two marching steps a season: tap it and the regions it can reach glow, each with the steps it costs; the route to the one under the pointer is drawn. It walks on only through your own land; marching into another side's or free land ends the march (a battle), and a sea crossing takes both steps.
+pt (Guerras com povoados.) Um exército tem dois passos de marcha por estação: toque nele e as regiões que ele alcança se iluminam, cada uma com os passos que custa; a rota até a que está sob o ponteiro é desenhada. Ele só segue em frente pela sua própria terra; marchar para a terra de outro lado ou terra livre encerra a marcha (uma batalha), e uma travessia por mar gasta os dois passos.
+es (Guerras con asentamientos.) Un ejército tiene dos pasos de marcha por estación: tócalo y las regiones que alcanza se iluminan, cada una con los pasos que cuesta; se dibuja la ruta hasta la que está bajo el puntero. Solo sigue adelante por tu propia tierra; marchar a la tierra de otro bando o tierra libre termina la marcha (una batalla), y una travesía por mar gasta los dos pasos.

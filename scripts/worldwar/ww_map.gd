@@ -45,6 +45,7 @@ var _stripe := STRIPE
 ## (SheetLayer: bicubic + a light sharpen and paper grain when zoomed in), so zooming in no longer shows blocks.
 const SheetLayer := preload("res://scripts/campaign/sheet_layer.gd")
 var _sheet: SheetLayer
+var layered := false               # THE REVAMP (docs/world_war_revamp.md): WWMarks draws the armies and buildings on top
 
 
 func _ready() -> void:
@@ -426,7 +427,7 @@ func _draw() -> void:
 		else:
 			draw_circle(p, 3.2, INK)
 		var bid := String(war.d["regions"][rid]["build"])
-		if bid != "":
+		if bid != "" and not layered:
 			var bp := p + Vector2(-11, 9)
 			draw_circle(bp, 7.0, Color(0.15, 0.12, 0.08, 0.85))
 			draw_string(bold, bp + Vector2(-4, 4), String(Loc.t(String(WWRules.building_any(bid).get("name", "?")))).substr(0, 1),
@@ -439,9 +440,10 @@ func _draw() -> void:
 			draw_string(font, np, nm, HORIZONTAL_ALIGNMENT_LEFT, -1, fs, INK)
 		if o == "" and zoomed:
 			pass
-	# the armies
-	for a in war.d["armies"].values():
-		_draw_army(a, bold)
+	# the armies (with the revamp WWMarks draws them as banners, on top)
+	if not layered:
+		for a in war.d["armies"].values():
+			_draw_army(a, bold)
 
 
 func _army_at(rid: String) -> bool:

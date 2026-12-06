@@ -872,3 +872,10 @@ All drawn IN CODE by GearLinks.draw_shaft (stand-ins; the ChatGPT prompts and re
   and sheared the other way; the E row's hopper and top key laid on unsheared. No pixel is hand-drawn, but the joins
   (the back corner, the slant) are code. A ChatGPT repaint drops in as art/redraws/great_winder_ne_chatgpt.png (the
   prompt and references are in docs/great_winder_ne.md).
+
+- THE WORLD WAR REVAMP's icons and banners (job world-war-revamp, docs/world_war_revamp.md): every building chain's
+  icon (24 chains and 4 settlement kinds), the panel signs (gold, income, upkeep, unrest, order, defence, raise, mend,
+  build, time, move, lock, slot, siege, slots), the three side emblems and the army banners on the map are DRAWN IN CODE
+  (scripts/worldwar/ww_icons.gd WWIcons, scripts/worldwar/ww_marks.gd WWMarks): flat glyphs on rounded tiles in the
+  category colour. Five ChatGPT prompts for the painted sheets are in the doc; once painted, WWIcons.draw should blit
+  the sheet's cell instead of the glyph.

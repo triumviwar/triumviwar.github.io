@@ -2,7 +2,7 @@ extends SceneTree
 ## THE WORLD WAR's tuning simulation (docs/world_war_tune.md): many computer wars on fixed seeds, every battle
 ## auto-resolved, summed up in one line a block (who won, how, when, how much land was left free).
 ##   godot --headless --script res://tools/sim_world_war_tune.gd -- wars=100 sides=crown,clockwork,brood limit=48
-##   [level=normal] [win=capitals] [seasons=48] [seed=1000] [tune=off|<switch>:off,...] [csv=path]
+##   [level=normal] [win=capitals] [seasons=48] [seed=1000] [tune=off|<switch>:off,...] [rv=3] [csv=path]
 ## limit = when the simulation stops (the war's own last season is "seasons"; seasons=0 = no last season).
 ## HOW a war ended: "conquest" (one side left), "keys", "land" (the most land at the last season), "none" (still on).
 var args := {}
@@ -39,6 +39,8 @@ func _initialize() -> void:
 			players[f] = lvl if sides.has(f) else "off"
 		var setup := {"players": players, "win": String(args.get("win", "capitals")), "seed": seed0 + i,
 			"heroes": args.get("heroes", "1") == "1", "seasons": seasons, "name": "sim"}
+		if args.has("rv"):
+			setup["rv"] = int(args["rv"])          # (an older rules version: rv=3 = before the settlements)
 		if tune.begins_with("v1"):
 			setup["rv"] = 1
 			setup["tune"] = tune.substr(3)
