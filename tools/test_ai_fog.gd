@@ -43,11 +43,14 @@ func _run() -> void:
 		var fair: Dictionary = await _match(false)
 		print("fog rules ON : ", fair)
 		check(int(fair["unseen_orders"]) == 0, "no order at an enemy the side could not see (%d orders checked)" % int(fair["checked"]))
+		check(not bool(fair.get("wave_target_is_decoy", false)) and not bool(fair.get("hunt_target_is_decoy", false)),
+				"the unseen decoy hall is not its wave's or hunt's target")
 		check(int(fair["decoy_aimed"]) == 0, "nobody went for the decoy hall before it was seen (seen at %s)" % str(fair["decoy_seen"]))
 	if arm != "fair":
 		var old: Dictionary = await _match(true)
 		print("fog rules OFF: ", old)
-		print("(old computers: %d orders at unseen enemies, %d units sent at the unseen decoy hall)" % [int(old["unseen_orders"]), int(old["decoy_aimed"])])
+		print("(old computers: %d orders at unseen enemies, %d units sent at the unseen decoy hall, wave target = decoy: %s, hunt target = decoy: %s)" % [
+				int(old["unseen_orders"]), int(old["decoy_aimed"]), str(old.get("wave_target_is_decoy")), str(old.get("hunt_target_is_decoy"))])
 	print("ALL PASS" if fails == 0 else "%d FAILED" % fails)
 	print("done")
 	quit(1 if fails > 0 else 0)
@@ -81,6 +84,12 @@ func _match(off: bool) -> Dictionary:
 			out["placed"] = snappedf(t, 1.0)
 			decoy = _place_decoy(g)
 			out["decoy"] = decoy.cell if decoy != null else Vector2i(-1, -1)
+			var a0 = _ai_of(g, 0)
+			if decoy != null and a0 != null:
+				# what the computer's own targeting says the moment the unseen hall stands (its wave target, the hunt's)
+				var near := 4.0 * Defs.TILE
+				out["wave_target_is_decoy"] = a0._enemy_base().distance_to(decoy.center()) < near
+				out["hunt_target_is_decoy"] = AIHunt._target(g, 1, g.start_mid(0), 0).distance_to(decoy.center()) < near
 		var seen_now := {}
 		for u in g.units:
 			if not u.dead and u.team >= 0:
@@ -101,9 +110,13 @@ func _match(off: bool) -> Dictionary:
 			if decoy != null and u.team == 0 and float(out["decoy_seen"]) < 0.0 and not decoy.dead:
 				var ai = _ai_of(g, 0)
 				var scout: bool = ai != null and ai.scout != null and ai.scout.is_scout(u)
-				var at: bool = u.order_target == decoy or (u.order in ["move", "amove", "d_amove"] and u.order_point.distance_to(decoy.center()) < 6.0 * Defs.TILE)
+				# (an attack on it, or an attack-move to it; a plain move there can be its own expansion's guard: the decoy
+				# stands on one of the computer's own free hall spots)
+				var at: bool = u.order_target == decoy or (u.order in ["amove", "d_amove"] and u.order_point.distance_to(decoy.center()) < 6.0 * Defs.TILE)
 				if at and not scout and not u.is_worker():
 					out["decoy_aimed"] = int(out["decoy_aimed"]) + 1
+					if (out["examples"] as Array).size() < 8:
+						(out["examples"] as Array).append("decoy %.0fs %s %s (%s)" % [t, u.kind, u.order, u.src])
 			# 1. a new order at an enemy entity
 			var e = u.order_target
 			if e == null or not is_instance_valid(e) or e.dead or e.team < 0 or not g.hostile(e.team, u.team):
