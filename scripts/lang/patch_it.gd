@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.403": ["Nebbia: un'unità nemica nata fuori vista (una creatura che si schiude, una recluta) non lampeggia più un istante sulla minimappa e sulla mappa prima che la nebbia la nasconda."],
 	"0.38.402": ["Mappa della Guerra mondiale: regioni, città, stendardi e rotte stanno sulla terra dipinta di ogni mappa (Roma sull'Italia, Lisbona sul Portogallo; nessuna città in mare)."],
 	"0.38.401": ["La pagina del progetto (README) ora è breve: dove giocare, cos'è il gioco, pochi paragrafi."],
 	"0.38.400": ["Guerra mondiale rinnovata (nuove guerre): insediamenti che crescono, spazi e catene di edifici, reggimenti reclutati dagli edifici (dragoni, mortai, lanciareti, baliste a molla, sfidanti), la Covata radica creature invece di costruire, mura e assedio, due passi di marcia a stagione, stendardi degli eserciti con la portata disegnata, icone, pannello della regione, catalogo degli edifici e riepilogo del turno. Le vecchie guerre mantengono le loro regole."],

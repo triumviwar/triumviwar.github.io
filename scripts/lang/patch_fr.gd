@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.403": ["Brouillard : une unité ennemie née hors de vue (une créature qui éclot, une recrue) ne clignote plus un instant sur la minicarte et la carte avant que le brouillard la cache."],
 	"0.38.402": ["Carte de la Guerre mondiale : régions, villes, bannières et routes reposent sur la terre peinte de chaque carte (Rome sur l'Italie, Lisbonne sur le Portugal ; plus de villes en mer)."],
 	"0.38.401": ["La page du projet (README) est courte maintenant : où jouer, ce qu'est le jeu, quelques paragraphes."],
 	"0.38.400": ["Refonte de la Guerre mondiale (nouvelles guerres) : colonies qui grandissent, emplacements et chaînes de bâtiments, régiments levés dans les bâtiments (dragons, mortiers, lanceurs de filets, balistes à ressort, challengers), la Couvée enracine des créatures au lieu de bâtir, murs et siège, deux pas de marche par saison, bannières d'armée avec leur portée tracée, icônes, panneau de région, catalogue des bâtiments et résumé du tour. Les anciennes guerres gardent leurs règles."],

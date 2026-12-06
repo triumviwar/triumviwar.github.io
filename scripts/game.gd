@@ -3546,6 +3546,10 @@ func _add_unit(k: String, t: int, pos: Vector2) -> Unit:
 	if mission:
 		HubGrow.on_unit(self, u)      # (the campaign hub's upgrades for this line: scripts/campaign/hub_grow.gd)
 	world.add_child(u)
+	# (the owner's minimap, 2026-12-06: a creature hatched under the fog showed as a dot until the next fog pass; an
+	# enemy unit is born hidden and the fog pass shows it if the watched side sees it)
+	if not sees_all() and not allied(t, fog_team()):
+		u.visible = false
 	units.append(u)
 	ent_ver += 1
 	if Defs.cw_roster:

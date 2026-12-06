@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.403", "items": [
+		"Fog: an enemy unit born out of sight (a creature hatching, a recruit) no longer flashes on the minimap and the map for a moment before the fog hides it.",
+	]},
 	{"v": "0.38.402", "items": [
 		"World War map: the regions, towns, banners and routes sit on the painted land of each sheet (Rome on Italy, Lisbon on Portugal; no towns in the sea).",
 	]},
