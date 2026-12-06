@@ -19,7 +19,8 @@ roughly, so the regions (real geography: campaign/worldwar/regions.json) are fit
      the flood could not reach is sea where the real world has sea; the first fit's land, a little shrunk, is land).
   3. THE REGIONS: each region's real shape is drawn through that mapping, then SNAPPED to the painted land of its
      sheet: painted land next to a region (within REACH px) joins the nearest region, a region's part that lies on
-     painted sea is cut away (the King's sheet only: the others' land is read less surely); the town is moved onto its region's land if it fell into the sea. The result is a polygon per region in
+     painted sea is cut away (the King's sheet only: the others' land is read less surely); the town is moved
+     onto its region's land if it fell into the sea. The result is a polygon per region in
      the sheet's pixels.
 
 Writes campaign/worldwar/painted_regions.json: per sheet prefix ("", "brass_", "chart_") the regions ("at", "shape")
