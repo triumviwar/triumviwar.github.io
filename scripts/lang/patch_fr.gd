@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.404": ["CONTINUER revient pour les parties entre ordinateurs que vous regardiez : sortez lire le journal, puis JOUER > CONTINUER (maintenant vert) vous y ramène."],
 	"0.38.403": ["Brouillard : une unité ennemie née hors de vue (une créature qui éclot, une recrue) ne clignote plus un instant sur la minicarte et la carte avant que le brouillard la cache."],
 	"0.38.402": ["Carte de la Guerre mondiale : régions, villes, bannières et routes reposent sur la terre peinte de chaque carte (Rome sur l'Italie, Lisbonne sur le Portugal ; plus de villes en mer)."],
 	"0.38.401": ["La page du projet (README) est courte maintenant : où jouer, ce qu'est le jeu, quelques paragraphes."],

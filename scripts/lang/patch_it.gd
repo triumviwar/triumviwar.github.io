@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.404": ["CONTINUA torna per le partite tra computer che stavi guardando: esci a leggere il registro, poi GIOCA > CONTINUA (ora verde) ti riporta lì."],
 	"0.38.403": ["Nebbia: un'unità nemica nata fuori vista (una creatura che si schiude, una recluta) non lampeggia più un istante sulla minimappa e sulla mappa prima che la nebbia la nasconda."],
 	"0.38.402": ["Mappa della Guerra mondiale: regioni, città, stendardi e rotte stanno sulla terra dipinta di ogni mappa (Roma sull'Italia, Lisbona sul Portogallo; nessuna città in mare)."],
 	"0.38.401": ["La pagina del progetto (README) ora è breve: dove giocare, cos'è il gioco, pochi paragrafi."],

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.404": ["CONTINUAR vuelve para las partidas entre ordenadores que mirabas: sal a leer el registro y luego JUGAR > CONTINUAR (ahora verde) te devuelve a ella."],
 	"0.38.403": ["Niebla: una unidad enemiga nacida fuera de la vista (una criatura que eclosiona, un recluta) ya no parpadea un instante en el minimapa y el mapa antes de que la niebla la oculte."],
 	"0.38.402": ["Mapa de la Guerra Mundial: regiones, ciudades, estandartes y rutas quedan sobre la tierra pintada de cada mapa (Roma en Italia, Lisboa en Portugal; ninguna ciudad en el mar)."],
 	"0.38.401": ["La página del proyecto (README) ahora es corta: dónde jugar, qué es el juego, unos pocos párrafos."],

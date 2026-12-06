@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.404": ["FORTSETZEN gibt es wieder für Computerpartien, die du zugesehen hast: Verlasse sie für das Matchprotokoll, dann bringt dich SPIELEN > FORTSETZEN (jetzt grün) zurück."],
 	"0.38.403": ["Nebel: Eine außer Sicht entstandene feindliche Einheit (eine schlüpfende Kreatur, ein Rekrut) blitzt nicht mehr kurz auf Minikarte und Karte auf, bevor der Nebel sie verbirgt."],
 	"0.38.402": ["Weltkriegskarte: Regionen, Städte, Banner und Wege liegen auf dem gemalten Land jeder Karte (Rom auf Italien, Lissabon auf Portugal; keine Städte mehr im Meer)."],
 	"0.38.401": ["Die Projektseite (README) ist jetzt kurz: wo man spielt, was das Spiel ist, ein paar Absätze."],

@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.404", "items": [
+		"CONTINUE comes back for matches between computers you were watching: leave to read the match log, then PLAY > CONTINUE (now green) takes you back to it.",
+	]},
 	{"v": "0.38.403", "items": [
 		"Fog: an enemy unit born out of sight (a creature hatching, a recruit) no longer flashes on the minimap and the map for a moment before the fog hides it.",
 	]},
