@@ -1,6 +1,7 @@
 class_name MenuMusic
 extends RefCounted
-## The music player in the in-game MENU (beside its buttons): the piece playing (and how far into it), NEXT, and a
+## The music player in the in-game MENU (beside its buttons): the piece playing (and how far into it), PREVIOUS and
+## NEXT (Music.prev / skip), and a
 ## paged list of the pieces to pick from, as the music setting has it (Music.player_pieces: your faction's, the
 ## enemy's too in the default mode, everything, or only the ticked ones). A picked piece plays to its end, then the
 ## music follows the match again; NEXT hands back at once (Music: PICKED-PIECE RULE). Local only: online each player
@@ -21,7 +22,11 @@ func layout(r: Rect2) -> void:
 	var w := r.size.x - pad * 2.0
 	var y := r.position.y + 64.0
 	var bh := 36.0
-	_add(Rect2(x, y, w, bh), "next", func() -> void:
+	var half := (w - 8.0) * 0.5
+	_add(Rect2(x, y, half, bh), "prev_piece", func() -> void:
+		if Music.me:
+			Music.me.prev())
+	_add(Rect2(x + half + 8.0, y, half, bh), "next", func() -> void:
 		if Music.me:
 			Music.me.skip())
 	y += bh + 10.0
@@ -61,7 +66,7 @@ func press(p: Vector2) -> bool:
 	return true
 
 
-## For tests: the centre of the control with this id ("next", "prev", "more", "row:<stem>").
+## For tests: the centre of the control with this id ("prev_piece", "next", "prev", "more", "row:<stem>").
 func centre_of(id: String) -> Vector2:
 	for h in _hits:
 		if h["id"] == id:
@@ -118,7 +123,7 @@ func draw(hud: Control, ci: CanvasItem, hover: Vector2) -> void:
 				s2 -= 1
 			hud._text(f2, Vector2(hr.position.x + 8, hr.position.y + hr.size.y * 0.5 + 5.0), ("> " if on else "") + t, s2, UiStyle.TRIM if on else UiStyle.TEXT)
 			continue
-		var label: String = {"next": "NEXT", "prev": "<", "more": ">"}.get(id, id)
+		var label: String = {"next": "NEXT", "prev_piece": "PREVIOUS", "prev": "<", "more": ">"}.get(id, id)
 		UiStyle.draw_button(ci, hr, hr.has_point(hover), false, true, 0.45)
 		hud._text(UiStyle.bold_font(), hr.get_center() + Vector2(0, 7), label, 18, UiStyle.TEXT, 1)
 	var list: Array = m.player_pieces()

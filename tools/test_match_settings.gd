@@ -118,7 +118,7 @@ func _run() -> void:
 	await _tab("OTHER")
 	check(_row("reset") == null and _row("anim_viewer") == null, "RESET SETTINGS and the animation viewer are left out in a match")
 	await _tab("SOUND")
-	check(_row("music") != null and _row("music_player") == null, "SOUND: the volumes, no music player page")
+	check(_row("music") != null and _row("music_player") != null, "SOUND: the volumes and the MUSIC PLAYER (tools/test_match_music.gd tests it)")
 	await _shot("5_sound")
 	await _tab("GAMEPLAY")
 	# the layout editor (hotkeys) opens over the match too, and its BACK returns to the overlay
