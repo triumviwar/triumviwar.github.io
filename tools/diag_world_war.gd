@@ -10,11 +10,15 @@ func _initialize() -> void:
 	var n := int(args.get("wars", "6"))
 	var tot := {}
 	for i in n:
-		var setup := {"players": {"crown": "normal", "clockwork": "normal", "brood": "normal"}, "seed": 1000 + i, "name": "sim"}
+		var sides: Array = String(args.get("sides", "crown,clockwork,brood")).split(",")
+		var pl := {}
+		for f in WWRules.FACTIONS:
+			pl[f] = "normal" if sides.has(f) else "off"
+		var setup := {"players": pl, "seed": 1000 + i, "name": "sim"}
 		if args.has("rv"): setup["rv"] = int(args["rv"])
 		if args.has("tune"): setup["tune"] = args["tune"]
 		var w := WWWar.make(setup)
-		for s in 24 * 3:
+		for s in 24 * sides.size():
 			WWAI.play_turn(w)
 			w.end_turn()
 			if String(w.d["winner"]) != "": break

@@ -607,8 +607,8 @@ func _settlements() -> void:
 	var w := _war()
 	check("a new war has the settlements (rules version 4)", w.settled() and int(w.d["rv"]) == WWRules.RULES_VERSION and WWRules.RULES_VERSION >= 4, w.d["rv"])
 	var rome: Dictionary = w.d["regions"]["rome"]
-	check("Rome starts a Great City with its Barracks, Horse Breeder, Foundry, Farms and Market", w.tier("rome") == 4 and WWBuild.has(rome, "barracks") == 1 and WWBuild.has(rome, "market") == 1 and (rome["slots"] as Array).size() == 5, rome)
-	check("the other capitals a tier 3 with their military buildings", w.tier("nuremberg") == 3 and WWBuild.has(w.d["regions"]["nuremberg"], "heavy_works") == 1 and WWBuild.has(w.d["regions"]["amazon"], "tyrant_sire") == 1, [w.tier("nuremberg"), w.tier("amazon")])
+	check("Rome starts a City (tier 3) with its Barracks, Horse Breeder, Foundry and Farms: all four slots", w.tier("rome") == WWBuild.CAPITAL_TIER["crown"] and WWBuild.has(rome, "barracks") == 1 and WWBuild.has(rome, "farms") == 1 and (rome["slots"] as Array).size() == WWBuild.slots_for(w.tier("rome")), rome)
+	check("the other capitals a tier 3 with their military buildings", w.tier("nuremberg") == 3 and WWBuild.has(w.d["regions"]["nuremberg"], "heavy_works") == 1 and WWBuild.has(w.d["regions"]["amazon"], "tyrant_sire") >= 1, [w.tier("nuremberg"), w.tier("amazon")])
 	check("free land has a settlement of its worth", w.tier("paris") >= 1 and (w.d["regions"]["paris"]["slots"] as Array).is_empty(), w.d["regions"]["paris"])
 	_turn_of(w, "crown")
 	w.d["factions"]["crown"]["gold"] = 5000
@@ -646,7 +646,8 @@ func _settlements() -> void:
 	w.d["regions"]["milan"]["slots"] = [{"b": "walls", "t": 2}]
 	var g_plain := w.region_guard("milan", 0.0)
 	var g_siege := w.region_guard("milan", 0.5)
-	check("walls add to the guard; guns break up to half of them", g_plain - g_siege == 350.0, [g_plain, g_siege])
+	var fort := float(WWBuild.tier_of("crown", "walls", 2)["defence"])
+	check("walls add to the guard; guns break part of them", is_equal_approx(g_plain - g_siege, fort * (1.0 - maxf(WWBuild.SIEGE_FLOOR, 1.0 - WWBuild.SIEGE_K * 0.5))) and g_siege < g_plain, [g_plain, g_siege])
 	var cw: Dictionary = w.armies_of("clockwork")[0]
 	cw["units"] = {"pendulum": 2, "clock_soldier": 10}
 	check("an army's siege share", is_equal_approx(w.siege_share(cw), 400.0 / 1100.0), w.siege_share(cw))

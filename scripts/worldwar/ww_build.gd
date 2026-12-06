@@ -25,13 +25,13 @@ const MAIN := {
 const MAIN_COST := [[0, 0], [0, 0], [300, 1], [600, 2], [1000, 3]]
 ## What a settlement's tier gives: its region's income x TIER_INCOME, its guard + TIER_DEFENCE, TIER + 1 slots.
 const TIER_INCOME := [1.0, 1.0, 1.15, 1.3, 1.45]
-const TIER_DEFENCE := [0, 0, 100, 250, 450]
+const TIER_DEFENCE := [0, 0, 50, 150, 250]
 const TIER_CALM := [0.0, 0.0, 1.0, 2.0, 3.0]          # (a bigger town keeps better order)
 const SLOTS_EXTRA := 1                                  # slots = tier + this
 ## How big a settlement may grow: by the region's worth (1-3) and a capital.
 const TIER_MAX := {1: 2, 2: 3, 3: 4}
 const TIER_MAX_CAPITAL := 4
-const CAPITAL_TIER := {"crown": 4, "clockwork": 3, "brood": 3}     # a side's capital starts this big (Rome: the empire's capital)
+const CAPITAL_TIER := {"crown": 3, "clockwork": 3, "brood": 3}     # a side's capital starts this big
 ## A free region's settlement when the war begins (by worth) and a region left free again.
 const FREE_TIER := {1: 1, 2: 1, 3: 2}
 const CAPTURE_DROP := 1                                 # a region taken (or risen) loses this many tiers (never under 1)
@@ -72,9 +72,9 @@ const CHAINS := {
 			{"name": "Gun Foundry", "cost": 450, "turns": 2, "raise": ["guns", "mortars"], "raise_n": 2},
 			{"name": "Royal Arsenal", "cost": 750, "turns": 3, "raise": ["guns", "mortars"], "raise_n": 3, "cheap": 0.15}]},
 		{"id": "walls", "cat": "def", "tiers": [
-			{"name": "Palisade", "cost": 150, "turns": 1, "defence": 300, "calm": 3, "seat": true},
-			{"name": "Fort", "cost": 400, "turns": 2, "defence": 700, "calm": 5, "mend": 0.1, "seat": true},
-			{"name": "Star Fort", "cost": 750, "turns": 3, "defence": 1200, "calm": 7, "mend": 0.15, "seat": true}]},
+			{"name": "Palisade", "cost": 150, "turns": 1, "defence": 250, "calm": 3, "seat": true},
+			{"name": "Fort", "cost": 400, "turns": 2, "defence": 550, "calm": 5, "mend": 0.1, "seat": true},
+			{"name": "Star Fort", "cost": 750, "turns": 3, "defence": 900, "calm": 7, "mend": 0.15, "seat": true}]},
 		{"id": "church", "cat": "order", "tiers": [
 			{"name": "Chapel", "cost": 150, "turns": 1, "calm": 10, "income": 0.05},
 			{"name": "Church", "cost": 350, "turns": 2, "calm": 18, "income": 0.1, "mend": 0.1},
@@ -102,9 +102,9 @@ const CHAINS := {
 			{"name": "Machine Hall", "cost": 450, "turns": 2, "raise": ["pendulums", "ballistas"], "raise_n": 2},
 			{"name": "Titan Forge", "cost": 750, "turns": 3, "raise": ["pendulums", "ballistas"], "raise_n": 3, "cheap": 0.15}]},
 		{"id": "bastion", "cat": "def", "tiers": [
-			{"name": "Ratchet Turrets", "cost": 150, "turns": 1, "defence": 300, "seat": true},
-			{"name": "Gear Bastion", "cost": 400, "turns": 2, "defence": 700, "seat": true},
-			{"name": "Clockwork Citadel", "cost": 750, "turns": 3, "defence": 1200, "seat": true}]},
+			{"name": "Ratchet Turrets", "cost": 150, "turns": 1, "defence": 250, "seat": true},
+			{"name": "Gear Bastion", "cost": 400, "turns": 2, "defence": 550, "seat": true},
+			{"name": "Clockwork Citadel", "cost": 750, "turns": 3, "defence": 900, "seat": true}]},
 		{"id": "regulator", "cat": "order", "tiers": [
 			{"name": "Regulator", "cost": 150, "turns": 1, "calm": 10, "defence": 100},
 			{"name": "Escapement Hall", "cost": 350, "turns": 2, "calm": 18, "defence": 200},
@@ -132,9 +132,9 @@ const CHAINS := {
 			{"name": "Old Venom", "cost": 400, "turns": 2, "raise": ["spitters", "venoms"], "raise_n": 2},
 			{"name": "Venom Lair", "cost": 700, "turns": 3, "raise": ["spitters", "venoms"], "raise_n": 3, "cheap": 0.15}]},
 		{"id": "mound_turtle", "cat": "def", "tiers": [
-			{"name": "Mound Turtle", "cost": 150, "turns": 1, "defence": 300, "seat": true},
-			{"name": "Turtle Mound", "cost": 400, "turns": 2, "defence": 700, "seat": true},
-			{"name": "Turtle Shoal", "cost": 750, "turns": 3, "defence": 1200, "seat": true}]},
+			{"name": "Mound Turtle", "cost": 150, "turns": 1, "defence": 250, "seat": true},
+			{"name": "Turtle Mound", "cost": 400, "turns": 2, "defence": 550, "seat": true},
+			{"name": "Turtle Shoal", "cost": 750, "turns": 3, "defence": 900, "seat": true}]},
 		{"id": "mist_bed", "cat": "special", "biomes": ["wet", "jungle", "temperate"], "tiers": [
 			{"name": "Mist Toads", "cost": 150, "turns": 1, "hide": true, "calm": 4},
 			{"name": "Fog Marsh", "cost": 350, "turns": 2, "hide": true, "calm": 6, "defence": 200},
@@ -145,7 +145,7 @@ const TRADE_LINK := 0.1
 
 ## What each side's capital holds when the war begins (so every first regiment can be raised there, as before).
 const CAPITAL_BUILT := {
-	"crown": [["barracks", 1], ["stables", 1], ["foundry", 1], ["farms", 1], ["market", 1]],
+	"crown": [["barracks", 1], ["stables", 1], ["foundry", 1], ["farms", 1]],
 	"clockwork": [["light_works", 1], ["heavy_works", 1], ["cog_press", 1]],
 	"brood": [["tyrant_sire", 1], ["venom_sire", 1], ["rootmaw", 1]],
 }
@@ -155,8 +155,8 @@ const START_BUILT := {"crown": ["farms", 1], "clockwork": ["cog_press", 1], "bro
 ## SIEGE: an army's guns break walls. The DEFENCE that buildings give is counted x (1 - SIEGE_K x the share of the
 ## attacking army's worth in siege units), never under SIEGE_FLOOR of it.
 const SIEGE_UNITS := ["cannon", "mortar", "pendulum", "ballista", "brute"]
-const SIEGE_K := 1.5
-const SIEGE_FLOOR := 0.5
+const SIEGE_K := 2.0
+const SIEGE_FLOOR := 0.25
 
 
 # ------------------------------------------------------------------ the data
@@ -179,26 +179,8 @@ static func tier_of(f: String, id: String, t: int) -> Dictionary:
 	var c := chain(f, id)
 	if c.is_empty() or t < 1 or t > (c["tiers"] as Array).size():
 		return {}
-	if not _exp.is_empty() and _exp.has(id):          # (EXPERIMENT: remove)
-		var d2: Dictionary = (c["tiers"][t - 1] as Dictionary).duplicate()
-		for k in _exp[id]:
-			d2[k] = float(d2.get(k, 0.0)) * float(_exp[id][k])
-		return d2
 	return c["tiers"][t - 1]
 
-
-static var _exp: Dictionary = _exp_read()
-
-
-static func _exp_read() -> Dictionary:
-	var out := {}
-	for part in OS.get_environment("WW_EXP").split(",", false):
-		var kv := part.split(":")
-		if kv.size() == 3:
-			if not out.has(kv[0]):
-				out[kv[0]] = {}
-			out[kv[0]][kv[1]] = float(kv[2])
-	return out
 
 
 static func main_name(f: String, t: int) -> String:
