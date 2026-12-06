@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.406": ["O Mosqueteiro parado de frente voltou ao desenho antigo (o dono gostava mais)."],
 	"0.38.405": ["A fumaça não pisca mais: a névoa era misturada entre duas baforadas diferentes quando uma acabava (a suavização de movimento do jogo), agora desligada para a fumaça; as baforadas dos tiros passam suavemente de quadro em quadro e somem, nuvens densas não pulsam mais, baforadas sumindo não passam do ponto, e grandes descargas sempre fazem sua fumaça."],
 	"0.38.404": ["CONTINUAR volta para partidas entre computadores que você assistia: saia para ler o registro da partida e depois JOGAR > CONTINUAR (agora verde) leva você de volta."],
 	"0.38.403": ["Névoa: uma unidade inimiga nascida fora da vista (uma criatura chocando, um recruta) não pisca mais no minimapa e no mapa por um instante antes de a névoa escondê-la."],

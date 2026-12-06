@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.406": ["Le Mousquetaire debout face à nous reprend son ancien dessin."],
 	"0.38.405": ["La fumée ne clignote plus : le lissage de mouvement du jeu mélangeait deux bouffées différentes quand l'une finissait, il est désactivé pour la fumée ; les bouffées des tirs passent en douceur d'image en image et s'effacent, les nuages épais ne pulsent plus, les bouffées qui s'effacent ne dépassent plus, et les grandes salves font toujours leur fumée."],
 	"0.38.404": ["CONTINUER revient pour les parties entre ordinateurs que vous regardiez : sortez lire le journal, puis JOUER > CONTINUER (maintenant vert) vous y ramène."],
 	"0.38.403": ["Brouillard : une unité ennemie née hors de vue (une créature qui éclot, une recrue) ne clignote plus un instant sur la minicarte et la carte avant que le brouillard la cache."],
