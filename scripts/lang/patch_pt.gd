@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.392": ["Pintura do menu principal: o escudo redondo do soldado de corda está inteiro de novo, com a lâmina da espada passando na frente."],
 	"0.38.391": ["O Desafiante Tirano correndo de costas e o Desafiante Venenoso andando para o nordeste foram pintados de novo: as pernas dão passadas e a cauda balança."],
 	"0.38.390": ["A caminhada do Cuspidor de lado e para o nordeste foi pintada de novo: um andar de caça de verdade em vez de arrastar os pés."],
 	"0.38.389": ["A caminhada da Tartaruga-Montículo de frente, de costas e para o nordeste foi pintada de novo: mais nítida, as patas alternando, e vista de costas não está mais achatada."],

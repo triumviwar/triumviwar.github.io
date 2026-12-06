@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.392": ["Hauptmenü-Gemälde: Der Rundschild des Uhrwerksoldaten ist wieder ganz, die Klinge kreuzt davor."],
 	"0.38.391": ["Der Tyrann-Herausforderer, der von dir wegrennt, und der Gift-Herausforderer auf dem Weg nach Nordosten sind neu gemalt: Die Beine schreiten, der Schwanz schwingt."],
 	"0.38.390": ["Der Gang des Spuckers zur Seite und nach Nordosten ist neu gemalt: ein echter Pirschgang statt Schlurfen."],
 	"0.38.389": ["Der Gang der Hügelschildkröte auf dich zu, von dir weg und nach Nordosten ist neu gemalt: schärfer, die Beine im Wechsel, und von hinten nicht mehr gestaucht."],

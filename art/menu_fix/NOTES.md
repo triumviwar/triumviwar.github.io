@@ -50,3 +50,8 @@ h1_key (crop h1_key.png -> h1_key_fixed.png), h2_sword (h2_sword.png -> h2_sword
 boxes.json. g3_smoke and g5_sword were dropped from boxes.json.
 - 2026-12-03 later: ChatGPT had also added a big key sticking out of the next soldier's shoulder (not wanted); h1_key's use
   box is now only the red back with the owner's small key ([1332,603,1360,638]). Rebuilt from v0.38.332 + his edits.
+
+## h3_shield (owner 2026-12-06: "the shield is not showing behind the blade, it got cut in editing")
+The h2_sword pass left the Clock Soldier's round shield cut flat where the blade crosses it. ChatGPT repainted the crop
+(h3_shield_crop.png -> h3_shield_fixed.png) with the shield whole and the blade in front; only the shield and the blade
+near it are laid in (boxes.json h3_shield "use"), `python3 tools/menu_fix_composite.py --onto h3_shield`.

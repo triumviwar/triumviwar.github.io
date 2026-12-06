@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.392", "items": [
+		"Main menu painting: the clockwork soldier's round shield is whole again, with the sword blade crossing in front of it.",
+	]},
 	{"v": "0.38.391", "items": [
 		"The Tyrant Challenger running away from you and the Venom Challenger walking away to the north-east are painted again: their legs stride and their tails swing.",
 	]},
