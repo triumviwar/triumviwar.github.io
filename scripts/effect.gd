@@ -62,7 +62,7 @@ func _tick_blend(delta: float) -> void:
 		return
 	t = minf(_age * fps, float(n - 1))
 	var f := mini(int(t), n - 1)
-	var fr := t - float(f)
+	var fr := clampf((t - float(f)) * 2.0 - 1.0, 0.0, 1.0)     # (each painting whole for the first half of its time, then into the next)
 	frame = f
 	if f < n - 1 and fr > 0.0:
 		if _next == null:
