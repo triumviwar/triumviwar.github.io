@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.390": ["Der Gang des Spuckers zur Seite und nach Nordosten ist neu gemalt: ein echter Pirschgang statt Schlurfen."],
 	"0.38.389": ["Der Gang der Hügelschildkröte auf dich zu, von dir weg und nach Nordosten ist neu gemalt: schärfer, die Beine im Wechsel, und von hinten nicht mehr gestaucht."],
 	"0.38.388": ["Der Tod des Pferdes ohne Reiter ist in jeder Ansicht neu gemalt: Es wird getroffen, knickt ein und rollt auf die Seite, statt schon am Boden zu beginnen."],
 	"0.38.387": ["Das grasende Pferd ohne Reiter ist von vorn neu gemalt: Es dreht dir mitten in der Schleife nicht mehr den Rücken zu."],

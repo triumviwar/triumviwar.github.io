@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.390": ["La camminata dello Sputatore di lato e verso nord-est è ridipinta: una vera andatura da caccia invece di strascicare i piedi."],
 	"0.38.389": ["La camminata della Tartaruga Tumulo verso di te, di spalle e verso nord-est è ridipinta: più nitida, le zampe si alternano, e di spalle non è più schiacciata."],
 	"0.38.388": ["La morte del cavallo senza cavaliere è dipinta in ogni vista: colpito, le zampe cedono e rotola sul fianco, invece di partire già a terra."],
 	"0.38.387": ["Il cavallo senza cavaliere che pascola, visto di fronte, è dipinto: non si gira più di spalle a metà animazione."],

@@ -25,10 +25,10 @@ def mid(o):
     return (xs.min() + xs.max() + 1) * 0.5
 
 
-def one(v):
+def one(v, href=None):
     old = np.array(Image.open(DST + 'walk_%s.png' % v).convert('RGBA'))
     of = [old[:, i * CW:(i + 1) * CW] for i in range(old.shape[1] // CW)]
-    h = float(np.median([M.fig_h(f) for f in of]))
+    h = float(np.median([M.fig_h(f) for f in of])) if href is None else float(href)
     feet = int(np.median([M.bottom(f) for f in of]))
     mx = float(np.median([mid(f) for f in of]))
     M.N = N
