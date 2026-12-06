@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.407": ["Träger mit einem Fass an einem vollen Pulverwagen bringen es zum nächsten Wagen mit Platz, statt herumzustehen."],
 	"0.38.406": ["Der Musketier, der zum Betrachter steht, hat wieder die alte Zeichnung."],
 	"0.38.405": ["Der Rauch blinkt nicht mehr: Die Bewegungsglättung des Spiels mischte beim Ende einer Wolke zwei verschiedene Wolken, sie ist für den Rauch jetzt aus; Schussrauch geht weich von Bild zu Bild und verblasst, dicke Wolken pulsieren nicht mehr, verblassende Wolken schießen nicht über, und große Salven machen immer ihren Rauch."],
 	"0.38.404": ["FORTSETZEN gibt es wieder für Computerpartien, die du zugesehen hast: Verlasse sie für das Matchprotokoll, dann bringt dich SPIELEN > FORTSETZEN (jetzt grün) zurück."],

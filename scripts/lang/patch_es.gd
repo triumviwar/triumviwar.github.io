@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.407": ["Los porteadores con un barril junto a un Carro de Pólvora lleno lo llevan a otro carro con sitio, el más cercano primero, en vez de quedarse parados."],
 	"0.38.406": ["El Mosquetero de pie de frente vuelve al dibujo antiguo (al dueño le gustaba más)."],
 	"0.38.405": ["El humo ya no parpadea: la neblina se mezclaba entre dos bocanadas distintas al terminar una (el suavizado de movimiento del juego), ahora apagado para el humo; las bocanadas de los disparos pasan suavemente de cuadro en cuadro y se desvanecen, las nubes densas ya no laten, las bocanadas que se desvanecen ya no se pasan, y las grandes descargas siempre hacen su humo."],
 	"0.38.404": ["CONTINUAR vuelve para las partidas entre ordenadores que mirabas: sal a leer el registro y luego JUGAR > CONTINUAR (ahora verde) te devuelve a ella."],
