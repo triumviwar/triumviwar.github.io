@@ -73,6 +73,7 @@ const FADE_FROM := 0.3                 # a puff starts thinning at this share of
 
 static var force := -1                 # tests and tools: this level in every new match (-1: the setting)
 static var legacy := false             # tools/smoke_blink_probe.gd: the rules before smoke-blink (to measure before and after)
+static var interp_fix := false         # (tools: with legacy, only the interpolation fix, to measure what it does alone)
 
 var game: Game
 var level := 2                         # 0 off, 1 light, 2 full, 3 thick (Settings.powder_smoke_level at the start)
@@ -203,6 +204,7 @@ func setup(g: Game, lv: int) -> void:
 	_under.material = mat
 	_under.z_index = Z_TOP if level == THICK else Z_UNDER
 	_under.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+	_no_interp(_under)
 	add_child(_under)
 	if level == THICK:
 		_capv = 0                                    # (THICK: the one layer is already over everything)
@@ -221,6 +223,7 @@ func setup(g: Game, lv: int) -> void:
 	_veil.material = mat
 	_veil.z_index = Z_VEIL
 	_veil.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+	_no_interp(_veil)
 	add_child(_veil)
 
 
@@ -313,6 +316,19 @@ func sees(p: Vector2) -> bool:
 	if c.x < 0 or c.y < 0 or c.x >= game.W or c.y >= game.H:
 		return false
 	return (sv as PackedByteArray)[c.y * game.W + c.x] == 1
+
+
+## (smoke-blink, docs/smoke_blink.md: THE BLINK.) The project has physics interpolation on (30 ticks a second), and a
+## MultiMeshInstance2D inherits it: the renderer then draws its MultiMesh between the buffer of the last physics tick and
+## the one before, instance by instance. The haze sets a new buffer from _process (not on the physics ticks), and its
+## puffs are packed into the buffer in order, so instance 5 is one puff in one buffer and another puff in the next: the
+## renderer drew halfway between two unrelated puffs, or one buffer's puff for a frame and the other's the next. Whole
+## puffs jumped, came in and went out, more the more puffs were born and died (a big fight) and worst when the frame rate
+## was near but not at 30 (24 frames a second: 6.6 brightness reversals a pixel in 3 s of a firefight, 0.5 at 15). The
+## haze is never interpolated: it draws exactly the buffer it is given.
+func _no_interp(n: Node) -> void:
+	if not legacy or interp_fix:
+		n.physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
 
 
 func _free_all() -> void:

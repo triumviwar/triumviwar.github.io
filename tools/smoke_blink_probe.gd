@@ -54,6 +54,8 @@ func _initialize() -> void:
 		if a == "legacy":
 			PowderSmoke.legacy = true
 			Effect.legacy = true
+		if a == "interp":
+			PowderSmoke.interp_fix = true
 		if a.begins_with("zoom="):
 			zoom = float(a.substr(5))
 		if a.begins_with("fps="):

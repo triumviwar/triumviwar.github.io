@@ -10,6 +10,10 @@ extends SceneTree
 ##   - FILMED (only with a display): a cannon's puffs on bare ground, no wind, 30 rendered frames: the smoke's middle and
 ##     its brightness on the screen must move one way, never a step forward and a step back (the renderer took the
 ##     shader's "since" a frame after the MultiMesh's buffer: every tick frame the haze jumped ahead and came back).
+##   - FILMED FIGHT (only with a display): puffs born and dying all over the screen (as in a big fight) for 45 rendered
+##     frames: a pixel that brightens then darkens (or the other way) by over 12 levels in three frames at most FIGHT_REV
+##     times on average (the MultiMesh was drawn with physics interpolation: between two buffers whose instances were
+##     different puffs: whole puffs came in and went out; 3.5 a pixel at 24 frames a second before, 0.2 after).
 ##   godot --headless --script res://tools/test_smoke_blink.gd [-- legacy]
 ##   xvfb-run -a godot --rendering-driver opengl3 --resolution 1280x720 --fixed-fps 30 --script res://tools/test_smoke_blink.gd
 ## (legacy: the rules before smoke-blink; it should fail.)
@@ -24,12 +28,15 @@ const DIPS := 25
 const CELLS := 3.0
 const VANISH := 0.12
 const FX_STEP := {60: 0.12, 24: 0.25, 15: 0.36}
+const FIGHT_REV := 1.0
 
 
 func _initialize() -> void:
 	if "legacy" in OS.get_cmdline_user_args():
 		PowderSmoke.legacy = true
 		Effect.legacy = true
+	if "interp" in OS.get_cmdline_user_args():
+		PowderSmoke.interp_fix = true
 	PowderSmoke.force = 2
 	main = load("res://scenes/main.tscn").instantiate()
 	root.add_child(main)
@@ -72,6 +79,7 @@ func _run() -> void:
 		_quick(fps)
 	if DisplayServer.get_name() != "headless":
 		await _film()
+		await _film_fight()
 	else:
 		print("(no display: the filmed check is skipped; run it under xvfb-run with --rendering-driver opengl3 --fixed-fps 30)")
 	g.reveal = false
@@ -237,6 +245,45 @@ func _film() -> void:
 	check(float(ws[ws.size() - 1]) > 100.0, "filmed: the smoke is on the screen (%.0f)" % float(ws[ws.size() - 1]))
 	check(back <= 1, "filmed: the puffs never step forward and back (%d)" % back)
 	check(flick <= 1, "filmed: their brightness never goes up and down frame to frame (%d)" % flick)
+
+
+## FILMED FIGHT (see the top).
+func _film_fight() -> void:
+	var ps: PowderSmoke = g.powder_smoke
+	var at: Vector2 = g.camera.position
+	g.camera.zoom = Vector2(2, 2)
+	ps.clear()
+	var rng := RandomNumberGenerator.new()
+	rng.seed = 11
+	var vs: Vector2 = root.get_viewport().get_visible_rect().size
+	var crop := Rect2i(Vector2i(vs * 0.5) - Vector2i(300, 200), Vector2i(600, 400))
+	var prev2 := PackedByteArray()
+	var prev := PackedByteArray()
+	var rev := 0
+	var nf := 0
+	for f in 120:
+		for i in 3:
+			ps.puff("musket" if rng.randf() < 0.85 else "cannon", at + Vector2(rng.randf_range(-150, 150), rng.randf_range(-100, 100)), Vector2.from_angle(rng.randf() * TAU))
+		await process_frame
+		if f < 70:
+			continue
+		var img: Image = root.get_viewport().get_texture().get_image().get_region(crop)
+		img.convert(Image.FORMAT_L8)
+		img.resize(300, 200, Image.INTERPOLATE_BILINEAR)
+		var l := img.get_data()
+		if prev2.size() == l.size():
+			nf += 1
+			for i in l.size():
+				var d1 := int(prev[i]) - int(prev2[i])
+				var d2 := int(l[i]) - int(prev[i])
+				if (d1 > 12 and d2 < -12) or (d1 < -12 and d2 > 12):
+					rev += 1
+		prev2 = prev
+		prev = l
+	var per := float(rev) / (300.0 * 200.0) * 45.0 / maxf(float(nf), 1.0)
+	print("FILM FIGHT %d puffs alive: %.2f brightness reversals a pixel in 45 frames" % [ps.alive, per])
+	check(ps.alive > 100, "filmed fight: a busy cloud (%d puffs)" % ps.alive)
+	check(per <= FIGHT_REV, "filmed fight: puffs don't come in and go out (%.2f reversals a pixel, at most %.1f)" % [per, FIGHT_REV])
 
 
 ## The cloud measured over 64 px squares: each puff's alpha shared between the four nearest squares' centres by how near
