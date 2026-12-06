@@ -41,7 +41,10 @@ const KINDS := {
 }
 const CAP := {3: 960, 2: 720, 1: 260}          # puffs alive at most (thick, full, light)
 const LIFE_K := {3: 1.0, 2: 1.0, 1: 1.0}       # (the owner, 2026-11-03: every puff lives 3 s whatever the level)
-const HZ := {3: 20.0, 2: 20.0, 1: 12.0}         # how often the puffs move and the MultiMesh is refilled (they move a few px a second)
+const HZ := {3: 20.0, 2: 20.0, 1: 20.0}         # how often the puffs move and the MultiMesh is refilled (they move a few px a second)
+## (LIGHT was 12 a second before smoke-blink: on a phone at 15 frames a second the shader then carried each puff on for a
+## whole tick between two of them, and the snap back at the next tick stepped a puff's alpha by up to 0.2 in one frame;
+## docs/smoke_blink.md. A LIGHT tick moves at most 260 puffs.)
 const SOFT := 0.8                      # past this share of the cap the oldest puffs age OVER_RATE x faster (they thin, never vanish at once)
 const OVER_RATE := 3.0
 ## A dense cloud (0.24.2, "clippy, blinky, too long"): the field is cut into DCELL px squares and the puffs in each are
@@ -53,7 +56,16 @@ const DCELL := 96.0
 const DENSE := 8.0
 const MERGE := 14.0                    # (22 before 0.26.5: past 14 a square is drawn at DENSE / count anyway, so more puffs there only cost fill)
 const THIN_MIN := 0.3
-const THIN_RATE := 0.7                 # how fast a puff's thinning follows its square's (per second)
+## (smoke-blink, docs/smoke_blink.md) How thin a puff is drawn is set ONCE, when it is made: DENSE_SHOWN / how much smoke
+## its square shows then (each puff counted by how much of it shows, the puffs made there since the last tick at BORN_W).
+## Before, every puff's thinning followed its square's count all its life, and a volley's new puffs (still invisible)
+## counted at once: every puff already there thinned while the new ones were only fading in, then thickened again as old
+## ones died, so the cloud dipped and came back at every volley (measured: ~390 puffs a 30 s firefight dipped by up to
+## 0.26 and came back). Now a puff only fades in, stays, and frays away. DENSE_SHOWN keeps the cloud as thick as it was
+## (a puff shows about 0.6 of itself over its life: 8 x 0.6; the volley test's thickest square 5.1, was 5.7).
+const DENSE_SHOWN := 5.0
+const BORN_W := 0.6
+const THIN_RATE := 0.7                 # (the old rules: how fast a puff's thinning followed its square's, per second)
 const AGE_K := 0.0                    # extra ageing per DENSE puffs past DENSE in its square (0: a puff lives its 3 s; an ageing jump made it blink)
 const RATE_MAX := 2.2
 const FADE_IN := 0.5                   # seconds a new puff takes to fade in (smoothstep; quicker steps a frame of 20 a second visibly)
@@ -63,6 +75,7 @@ const FADE_FROM := 0.3                 # a puff starts thinning at this share of
 ## average, the owner's short smoke of 2026-11-03 kept) and each puff thins from early on, so a line's smoke frays away.)
 
 static var force := -1                 # tests and tools: this level in every new match (-1: the setting)
+static var legacy := false             # tools/smoke_blink_probe.gd: the rules before smoke-blink (to measure before and after)
 
 var game: Game
 var level := 2                         # 0 off, 1 light, 2 full, 3 thick (Settings.powder_smoke_level at the start)
@@ -71,6 +84,8 @@ var cap := 720
 var made := 0                          # puffs made so far (tests)
 var refused := 0                       # puffs not made: ground the watching side does not see (tests)
 var merged := 0                        # puffs not made: merged into a dense cloud, or the ring full at the oldest slot (tests)
+var blocked := 0                       # (of merged) not made because the ring's next slot was still alive (tests)
+var blocked_free := 0                  # (of blocked) while other slots were free (tests: docs/smoke_blink.md)
 
 # the ring of puffs (struct of arrays, sized once)
 var _pos := PackedVector2Array()
@@ -86,11 +101,15 @@ var _frame := PackedFloat32Array()
 var _grey := PackedFloat32Array()
 var _seen := PackedFloat32Array()      # 0..1: fades out where the watching side stops seeing
 var _seen_to := PackedByteArray()
-var _th := PackedFloat32Array()        # 0..1: drawn thinner in a dense cloud (smoothed)
+var _th := PackedFloat32Array()        # 0..1: drawn thinner in a dense cloud (set when made)
 var _al := PackedFloat32Array()        # the alpha drawn at the last tick (tests: no jumps)
+var _vv := PackedVector2Array()        # the velocity the shader carries it on with till the next tick (tests)
 var _dal := PackedFloat32Array()       # how fast it changed then (per s): the shader carries it on till the next tick
 var _grid := PackedInt32Array()        # puffs per DCELL square, counted at the last tick (+ the ones made since)
 var _gnext := PackedInt32Array()
+var _dens := PackedFloat32Array()      # how much smoke shows per DCELL square at the last tick (puffs weighted by their fade)
+var _dnext := PackedFloat32Array()
+var _born := PackedFloat32Array()      # puffs made in each square since the last tick (BORN_W each)
 var _gw := 1
 var _gh := 1
 var _w := 0                            # where the next puff goes (the oldest slot)
@@ -142,12 +161,19 @@ func setup(g: Game, lv: int) -> void:
 	_al.fill(0.0)
 	_dal.resize(cap)
 	_dal.fill(0.0)
+	_vv.resize(cap)
 	_gw = int(ceil(float(Game.W * Game.T) / DCELL)) + 1
 	_gh = int(ceil(float(Game.H * Game.T) / DCELL)) + 1
 	_grid.resize(_gw * _gh)
 	_grid.fill(0)
 	_gnext.resize(_gw * _gh)
 	_gnext.fill(0)
+	_dens.resize(_gw * _gh)
+	_dens.fill(0.0)
+	_dnext.resize(_gw * _gh)
+	_dnext.fill(0.0)
+	_born.resize(_gw * _gh)
+	_born.fill(0.0)
 	_buf.resize(cap * 16)
 	_buf.fill(0.0)
 	_capv = cap / VEIL_EVERY + 1
@@ -216,12 +242,22 @@ func puff(kind: String, p: Vector2, dir := Vector2.ZERO) -> void:
 		var cnt := float(_grid[gc])
 		if (cnt >= MERGE and rng.randf() * cnt >= MERGE) or _life[_w] > 0.0:
 			merged += 1
+			if _life[_w] > 0.0 and not (cnt >= MERGE):
+				blocked += 1
+				if alive < cap:
+					blocked_free += 1
 			continue
 		var j := _w
 		_w = (_w + 1) % cap
 		alive += 1
 		_grid[gc] += 1
-		_th[j] = clampf(DENSE / maxf(cnt + 1.0, 1.0), THIN_MIN, 1.0)
+		if legacy:
+			_th[j] = clampf(DENSE / maxf(cnt + 1.0, 1.0), THIN_MIN, 1.0)
+		else:
+			# (how thin it is drawn is set once, when it is made, by how much smoke the square already shows (and the puffs
+			# made there since the last tick, at the share of themselves they will show): never changed afterwards)
+			_th[j] = clampf(DENSE_SHOWN / maxf(_dens[gc] + _born[gc], 1.0), THIN_MIN, 1.0)
+			_born[gc] += BORN_W
 		_al[j] = 0.0
 		_dal[j] = 0.0
 		var f := float(i) / maxf(float(n - 1), 1.0)
@@ -276,6 +312,8 @@ func clear() -> void:
 	_al.fill(0.0)
 	_dal.fill(0.0)
 	_grid.fill(0)
+	_dens.fill(0.0)
+	_born.fill(0.0)
 	alive = 0
 	if _mm:
 		_mm.visible_instance_count = 0
@@ -288,7 +326,7 @@ func _process(delta: float) -> void:
 		return
 	var _p0 := Time.get_ticks_usec()
 	_acc += delta
-	var step := 1.0 / float(HZ[level])
+	var step := 1.0 / hz()
 	if _acc >= step:
 		tick(_acc)
 		_acc = 0.0
@@ -335,6 +373,8 @@ func tick(dt: float) -> void:
 	var gw1 := _gw - 1
 	var gh1 := _gh - 1
 	var damp := pow(0.35, dt)                        # (the shot's push dies away in about a second)
+	var hstep := 1.0 / hz()                         # (the next tick, for each puff's alpha rate)
+	var old := legacy
 	var n := 0
 	var nv := 0
 	var j := _w                                      # (oldest first)
@@ -342,7 +382,8 @@ func tick(dt: float) -> void:
 		var life := _life[j]
 		if life > 0.0:
 			var p0 := _pos[j]
-			var cnt := float(_grid[clampi(int(p0.y * ik), 0, gh1) * gw + clampi(int(p0.x * ik), 0, gw1)])
+			var c0 := clampi(int(p0.y * ik), 0, gh1) * gw + clampi(int(p0.x * ik), 0, gw1)
+			var cnt := float(_grid[c0])
 			var rate := minf(1.0 + AGE_K * maxf(cnt / DENSE - 1.0, 0.0), RATE_MAX)
 			if over > 0:
 				over -= 1
@@ -356,14 +397,17 @@ func tick(dt: float) -> void:
 			else:
 				_age[j] = age
 				var th := _th[j]
-				var tt := clampf(DENSE / maxf(cnt, 1.0), THIN_MIN, 1.0)
-				th = minf(th + THIN_RATE * dt, tt) if tt > th else maxf(th - THIN_RATE * dt, tt)
-				_th[j] = th
+				var tt := th
+				if old:
+					tt = clampf(DENSE / maxf(cnt, 1.0), THIN_MIN, 1.0)
+					th = minf(th + THIN_RATE * dt, tt) if tt > th else maxf(th - THIN_RATE * dt, tt)
+					_th[j] = th
 				var v := _vel[j] * damp
 				_vel[j] = v
 				var p := p0 + (v + wind) * dt
 				_pos[j] = p
-				_gnext[clampi(int(p.y * ik), 0, gh1) * gw + clampi(int(p.x * ik), 0, gw1)] += 1
+				var c1 := clampi(int(p.y * ik), 0, gh1) * gw + clampi(int(p.x * ik), 0, gw1)
+				_gnext[c1] += 1
 				_rot[j] += _spin[j] * dt
 				if check:
 					var see := true
@@ -383,12 +427,20 @@ func tick(dt: float) -> void:
 					sn = maxf(sn - dt * 0.8, 0.0)
 				_seen[j] = sn
 				var x := age / life
-				var fi := minf(age / FADE_IN, 1.0)
-				var fs := life * FADE_FROM
-				var fo := clampf((life - 0.12 - age) / (life - 0.12 - fs), 0.0, 1.0)      # (1 till FADE_FROM of its life, then smoothly to 0 a tick or two before it ends: no pop)
-				fo = fo * fo * (3.0 - 2.0 * fo)
-				var al := _a[j] * fi * fi * (3.0 - 2.0 * fi) * fo * sn * th     # (solid for 2 s, then fading over 1 s)
-				var dal := (al - _al[j]) / dt if _al[j] > 0.0 else 0.0
+				var env := _env(age, life)
+				var al := _a[j] * env * sn * th     # (fading in over half a second, solid, then fraying away)
+				var dal := 0.0
+				if old:
+					dal = (al - _al[j]) / dt if _al[j] > 0.0 else 0.0
+				else:
+					_dnext[c1] += env * sn
+					# (the rate the shader carries it on with: where it will be at the next tick, worked out the same way,
+					# not how it changed since the last one: that looked back a tick, so a puff fading in or out overshot
+					# and snapped back at every tick, and a new one stood still for a tick, then jumped)
+					var age2 := minf(age + hstep * rate, life)
+					var th2 := th
+					var sn2 := minf(sn + hstep * 1.5, 1.0) if _seen_to[j] > 0 else maxf(sn - hstep * 0.8, 0.0)
+					dal = (_a[j] * _env(age2, life) * sn2 * th2 - al) / hstep
 				_al[j] = al
 				_dal[j] = dal
 				# (every live puff the watching side sees is drawn, wherever the camera is: culling by the view made puffs
@@ -418,6 +470,7 @@ func tick(dt: float) -> void:
 					# (how it moves and fades till the next tick: the shader carries it on between ticks, so a puff
 					# glides at the screen's rate, not in 20 steps a second)
 					var vv := v * sqrt(damp) + wind
+					_vv[j] = vv
 					_buf[o + 13] = vv.x
 					_buf[o + 14] = vv.y
 					_buf[o + 15] = dal
@@ -436,6 +489,11 @@ func tick(dt: float) -> void:
 	_grid = _gnext
 	_gnext = gt
 	_gnext.fill(0)
+	var dn := _dens
+	_dens = _dnext
+	_dnext = dn
+	_dnext.fill(0.0)
+	_born.fill(0.0)
 	if _mm == null:
 		return
 	# (per instance: transform 8 floats, colour 4, custom 4: the frame, the velocity (x, y) and the alpha's rate)
@@ -450,6 +508,20 @@ func tick(dt: float) -> void:
 	if nv > 0:
 		_mmv.buffer = _bufv
 	_mmv.visible_instance_count = nv
+
+
+## Ticks a second (LIGHT 12 under the old rules).
+func hz() -> float:
+	return 12.0 if legacy and level == 1 else float(HZ.get(level, 20.0))
+
+
+## How much of a puff shows at this age (0..1): fading in over FADE_IN (smoothstep), solid, then from FADE_FROM of its
+## life smoothly to nothing a little before it ends (no pop).
+static func _env(age: float, life: float) -> float:
+	var fi := minf(age / FADE_IN, 1.0)
+	var fs := life * FADE_FROM
+	var fo := clampf((life - 0.12 - age) / (life - 0.12 - fs), 0.0, 1.0)
+	return fi * fi * (3.0 - 2.0 * fi) * fo * fo * (3.0 - 2.0 * fo)
 
 
 ## A 1x1 quad centred on 0 (the transform scales it to the puff), UVs the right way up in 2D.
