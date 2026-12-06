@@ -1109,13 +1109,13 @@ var _sup_game: Game = null
 
 ## Watching computers: the VIEW button under the clock; its list opens below it.
 func view_rect() -> Rect2:
-	return Rect2(_vs().x * 0.5 - 170, 40, 340, 34)
+	return Rect2(_vs().x * 0.5 - 210, 40, 420, 34)
 
 
 func _view_row(i: int) -> Rect2:
 	var r := view_rect()
-	# big rows, a little tighter when four players' worth must fit a short screen
-	var n: int = 1 + 2 * game.n_players()
+	# big rows, a little tighter when four players' worth must fit a short screen (2 camera + 2 vision + the players)
+	var n: int = 4 + game.n_players()
 	var step := clampf((_vs().y - r.end.y - 14.0) / n, 34.0, 46.0)
 	return Rect2(r.position.x, r.end.y + 6 + i * step, r.size.x, step - 4.0)
 
@@ -1126,13 +1126,16 @@ func _view_press(p: Vector2) -> void:
 		spec_panels().drop = ""
 		Sfx.play_any(["ui/click", "click"])
 		return
-	view_open = false
+	# a row changes its own choice (camera, vision or player) and the list stays open for the next; a press anywhere
+	# else (the VIEW button too) closes it
 	var opts: Array = game.spectator.options()
 	for i in opts.size():
-		if _view_row(i).has_point(p) and opts[i][3]:
-			game.spectator.set_mode(opts[i][1], opts[i][2])
-			Sfx.play_any(["ui/click", "click"])
+		if _view_row(i).has_point(p):
+			if opts[i][3]:
+				game.spectator.pick(String(opts[i][1]), int(opts[i][2]))
+				Sfx.play_any(["ui/click", "click"])
 			return
+	view_open = false
 
 
 ## What the mouse is over in VIEW (its button, an open list's row), for the "rest" layer's signature.
@@ -1148,14 +1151,22 @@ func _view_hover(m: Vector2) -> int:
 	return -1
 
 
+## A small padlock (the locked camera), centred on c.
+func _draw_lock(c: Vector2, col: Color) -> void:
+	_ci.draw_arc(c + Vector2(0, -3), 4.5, PI, TAU, 10, col, 2.0)
+	_ci.draw_rect(Rect2(c + Vector2(-6, -3), Vector2(12, 9)), col)
+
+
 func _draw_view(font: Font) -> void:
 	var sp: Spectator = game.spectator
 	var r := view_rect()
 	var hv := _mouse() if Settings.pc() else Vector2(-1, -1)
 	UiStyle.draw_button(_ci, r, r.has_point(hv), view_open)
-	if sp.mode != "all":
+	if sp.locked or not sp.see_all:
 		_ci.draw_rect(Rect2(r.position + Vector2(10, 10), Vector2(14, 14)), game.team_colour(sp.team))
-	_text(UiStyle.bold_font(), r.get_center() + Vector2(6, 6), "VIEW: " + sp.label() + ("  ▲" if view_open else "  ▼"), 16, UiStyle.TEXT, 1)
+	if sp.locked:
+		_draw_lock(Vector2(r.position.x + 34, r.get_center().y), Color(1, 0.85, 0.45))
+	_text(UiStyle.bold_font(), r.get_center() + Vector2(10, 6), Loc.t("VIEW") + ": " + Loc.t(sp.label()) + ("  ▲" if view_open else "  ▼"), 16, UiStyle.TEXT, 1)
 	if not view_open:
 		return
 	var opts: Array = sp.options()
@@ -1164,18 +1175,22 @@ func _draw_view(font: Font) -> void:
 	for i in opts.size():
 		var o: Array = opts[i]
 		var rr := _view_row(i)
-		var cur: bool = o[1] == sp.mode and (o[1] == "all" or int(o[2]) == sp.team)
+		var cur: bool = sp.is_current(o)
 		UiStyle.draw_button(_ci, rr, rr.has_point(hv) and o[3], cur, o[3])
-		if o[1] != "all":
+		if o[1] == "team":
 			_ci.draw_rect(Rect2(rr.position + Vector2(14, rr.size.y * 0.5 - 8), Vector2(16, 16)), game.team_colour(int(o[2])) if o[3] else Color(0.4, 0.4, 0.4))
+		elif o[1] == "cam" and int(o[2]) == 1:
+			_draw_lock(Vector2(rr.position.x + 22, rr.get_center().y), Color(1, 0.85, 0.45) if cur else UiStyle.TEXT)
 		if cur:
 			_ci.draw_circle(Vector2(rr.end.x - 20, rr.get_center().y), 6.0, Color(1, 0.85, 0.45))
 		var key := ""
-		if Settings.pc() and o[1] == "all":
-			key = "[0] "
-		elif Settings.pc() and o[1] == "follow" and int(o[2]) < 8:
+		if Settings.pc() and o[1] == "cam":
+			key = "[L] "
+		elif Settings.pc() and o[1] == "vis":
+			key = "[V] "
+		elif Settings.pc() and o[1] == "team" and int(o[2]) < 8:
 			key = "[%d] " % (int(o[2]) + 1)
-		_text(UiStyle.bold_font(), Vector2(rr.position.x + 42, rr.get_center().y + 7), key + String(o[0]) + ("  (out)" if not o[3] else ""), 19,
+		_text(UiStyle.bold_font(), Vector2(rr.position.x + 42, rr.get_center().y + 7), key + Loc.t(String(o[0])) + (Loc.t("  (out)") if not o[3] else ""), 19,
 			(Color(1, 0.9, 0.55) if cur else UiStyle.TEXT) if o[3] else Color(1, 1, 1, 0.4))
 
 

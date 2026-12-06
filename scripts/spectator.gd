@@ -1,11 +1,19 @@
 class_name Spectator
 extends Node
-## Watching computers play (a demo match: no "you" in the lobby). The VIEW dropdown on
-## the HUD (or the keys 0-4) picks how:
-##   all     free camera, no fog (the default)
-##   free    free camera, one player's fog of war
-##   follow  a director drives the camera to show what that player is doing, under its fog
-## Touching the camera while following drops to "free" with the same player's vision.
+## Watching: computers playing (a demo match: no "you" in the lobby), an online spectator, a replay. Two choices, apart
+## (the owner, 2026-12-06: "4 options: free camera see everything, locked camera see only what they see, locked camera
+## see everything, free camera see only what they see"), and the player they are about:
+##   CAMERA  free    you move it (drag, edges, arrows, minimap)
+##           locked  a director drives it to what that player is doing (its fights, its army on the attack, raiders at
+##                   its base, a building it just placed...); your drags, pans and minimap jumps are refused, zoom works.
+##                   Unlock: L, the same number key again, or Camera: free in the VIEW list.
+##   VISION  all     no fog
+##           theirs  that player's fog of war
+## The VIEW dropdown on the HUD picks them; keys 0 (free camera, all vision), 1-8 (lock on that player; again: unlock),
+## L (lock / unlock), V (all vision / theirs).
+## The director only ever uses what the followed player can see (the owner, 2026-12-06: following a computer it showed an
+## enemy grub walking through that player's fog): its fights count the enemies that player sees, raiders at home are ones
+## it sees, the army's look ahead only toward a target in sight.
 
 const THINK := 1.0          # seconds between looks for a point of interest
 const HOLD := 3.0           # seconds a point is held before the camera may switch
@@ -13,14 +21,24 @@ const FIGHT_R := 300.0      # px: units this close count as one fight
 const FIGHT_KEEP := 450.0   # px: a fight that drifts this far is still the same fight
 const FADE := 0.16          # seconds to fade out (and in) on a long cut
 const QUIET := 3.0          # seconds a watched fight must stay quiet before it's over
+const THREAT_R := 330.0     # px round its buildings where an enemy in sight is a raider (AI._threat_at's ring)
+const LOCK_NOTE := 4.0      # seconds between "the camera is locked" notes
 
-## Remembered for the session: the next demo match opens in the same view.
-static var last_mode := "all"
+## Remembered for the session: the next match watched opens in the same view.
+static var last_locked := false
+static var last_all := true
 static var last_team := 0
 
 var game: Game
-var mode := "all"
-var team := 0
+var team := 0               # the player looked at: the one the camera locks on, whose fog is shown
+var locked := false         # the camera follows `team` by itself; the player can't move it
+var see_all := true         # no fog (else `team`'s fog)
+
+## The old single choice, for the code that still asks: "all" (free camera, all vision), "free" (free camera, a
+## player's vision) or "follow" (the camera locked on a player, with either vision).
+var mode: String:
+	get:
+		return "follow" if locked else ("all" if see_all else "free")
 
 var poi := Vector2.INF      # where the follow camera is heading
 var poi_kind := ""          # fight, attack, defend, build, army, hall
@@ -30,90 +48,169 @@ var fade := 0.0             # 0..1: black over the map during a cut
 var _fade_dir := 0          # 1 fading out, -1 fading in
 var _think_t := 0.0
 var _quiet := 0.0           # how long the watched fight has been quiet
+var _held := Vector2.INF    # locked: where the director put the camera last (a drag or jump puts it back there)
+var _note_t := -99.0        # (ticks in seconds) when the last "locked" note was shown
 
 
 func _ready() -> void:
-	if last_mode != "all" and last_team < game.n_players():
-		set_mode(last_mode, last_team, true)
+	if (last_locked or not last_all) and last_team < game.n_players() and not game.eliminated[last_team]:
+		set_view(last_locked, last_all, last_team, true)
 
 
-func label_for(m: String, t: int) -> String:
-	if m == "all":
-		return "Free · all vision"
-	var who := (Loc.t("P%d") + " %s") % [t + 1, Loc.t(game.faction_of(t).capitalize())]     # (J2 Coroa in pt; QA 2026-11-08)
-	return ("Follow · " + who) if m == "follow" else ("Free · %s vision" % who)
+func _who(t: int) -> String:
+	return (Loc.t("P%d") + " %s") % [t + 1, Loc.t(game.faction_of(t).capitalize())]     # (J2 Coroa in pt; QA 2026-11-08)
+
+
+func label_for(lk: bool, all: bool, t: int) -> String:
+	if not lk:
+		return "Free camera · all vision" if all else "Free camera · %s's vision" % _who(t)
+	return ("Locked on %s · all vision" if all else "Locked on %s · their vision") % _who(t)
 
 
 func label() -> String:
-	return label_for(mode, team)
+	return label_for(locked, see_all, team)
 
 
-## The dropdown's rows: [label, mode, team, enabled].
+## The dropdown's rows: [label, kind ("cam", "vis", "team"), value, enabled]. Picking a row changes only its own choice.
 func options() -> Array:
-	var out: Array = [[label_for("all", 0), "all", 0, true]]
+	var out: Array = [
+		["Camera: free", "cam", 0, true],
+		["Camera: locked on the player", "cam", 1, true],
+		["Vision: everything", "vis", 1, true],
+		["Vision: only what they see", "vis", 0, true],
+	]
 	for t in game.n_players():
-		out.append([label_for("follow", t), "follow", t, not game.eliminated[t]])
-	for t in game.n_players():
-		out.append([label_for("free", t), "free", t, not game.eliminated[t]])
+		out.append([_who(t), "team", t, not game.eliminated[t]])
 	return out
 
 
+## Is this row the choice in force?
+func is_current(o: Array) -> bool:
+	match String(o[1]):
+		"cam":
+			return int(o[2]) == int(locked)
+		"vis":
+			return int(o[2]) == int(see_all)
+		"team":
+			return int(o[2]) == team
+	return false
+
+
+## A row of the dropdown was picked.
+func pick(kind: String, value: int) -> void:
+	match kind:
+		"cam":
+			set_view(value == 1, see_all, team)
+		"vis":
+			set_view(locked, value == 1, team)
+		"team":
+			set_view(locked, see_all, value)
+
+
+## The old way in (kept for the replay and the tests): "all", "free" (team's vision) or "follow" (locked, team's vision).
 func set_mode(m: String, t: int, quiet := false) -> void:
+	match m:
+		"all":
+			set_view(false, true, clampi(t, 0, maxi(game.n_players() - 1, 0)), quiet)
+		"free":
+			set_view(false, false, t, quiet)
+		"follow":
+			set_view(true, false, t, quiet)
+
+
+func set_view(lk: bool, all: bool, t: int, quiet := false) -> void:
 	if not game.demo:
-		return              # (only ever while watching computers: never in a game you play)
-	if m != "all" and (t < 0 or t >= game.n_players()):
+		return              # (only ever while watching: never in a game you play)
+	if t < 0 or t >= game.n_players():
 		return
-	mode = m
+	if (lk or not all) and game.eliminated[t]:
+		return
+	var was_locked := locked
+	var team_changed := t != team
+	locked = lk
+	see_all = all
 	team = t
-	last_mode = m
+	last_locked = lk
+	last_all = all
 	last_team = t
-	game.view_team = -1 if m == "all" else t
+	game.view_team = -1 if all else t
 	game.refresh_fog()
-	if m == "follow":
+	if lk and (not was_locked or team_changed):
 		poi = Vector2.INF
 		poi_kind = ""
 		_think_t = 0.0
+		_held = game.camera.position
+		if game.replay and game.replay.cam_team >= 0:
+			game.replay.follow_camera(-1)        # (a replay's recorded camera and the locked one can't both drive it)
+	if not lk:
+		fade = 0.0
+		_fade_dir = 0
 	if not quiet and game.hud:
 		game.hud.toast(label(), false)
 
 
-## Keys 0-4 (computer): 0 all vision, 1-4 follow that player. True if used.
+## Keys (computer): 0 free camera + all vision; 1-8 lock on that player (the same one again: unlock); L lock / unlock;
+## V all vision / theirs. True if used.
 func hotkey(n: int) -> bool:
 	if n == 0:
-		set_mode("all", 0)
+		set_view(false, true, team)
 		return true
 	if n >= 1 and n <= game.n_players():
 		if game.eliminated[n - 1]:
 			game.hud.toast("P%d is out." % n, false)
+		elif locked and team == n - 1:
+			set_view(false, see_all, team)
 		else:
-			set_mode("follow", n - 1)
+			set_view(true, see_all, n - 1)
 		return true
 	return false
 
 
-## The player moved the camera (drag, edge or arrow pan, minimap, a jump): following stops.
+func key(code: int) -> bool:
+	match code:
+		KEY_L:
+			if game.eliminated[team]:
+				return false
+			set_view(not locked, see_all, team)
+			return true
+		KEY_V:
+			if game.eliminated[team]:
+				return false
+			set_view(locked, not see_all, team)
+			return true
+	return false
+
+
+## Is the camera locked (no drags, pans or jumps of yours)?
+func cam_locked() -> bool:
+	return locked and not game.over
+
+
+## The player moved the camera (drag, edge or arrow pan, minimap, a jump). Locked: it goes back where the director has it
+## (the move is refused; a note says how to unlock). Free: a replay's recorded camera lets go.
 func user_moved() -> void:
+	if cam_locked():
+		if _held.is_finite():
+			game.camera.position = _held
+		var now := Time.get_ticks_msec() / 1000.0
+		if now - _note_t > LOCK_NOTE and game.hud:
+			_note_t = now
+			game.hud.toast("Camera locked on P%d: L or Camera: free in VIEW unlocks it" % (team + 1), false)
+		return
 	if game.replay and game.replay.cam_team >= 0:
 		game.replay.follow_camera(-1)        # (a replay: moving the camera yourself lets go of the recorded one)
-	if mode != "follow":
-		return
-	set_mode("free", team, true)
-	fade = 0.0
-	_fade_dir = 0
-	if game.hud:
-		game.hud.toast("Free camera · P%d's vision (pick Follow again to resume)" % (team + 1), false)
 
 
 func _process(delta: float) -> void:
 	if game == null or game.over:
 		return
-	if mode != "all" and game.eliminated[team]:
+	if (locked or not see_all) and game.eliminated[team]:
 		var gone := team
-		set_mode("all", 0, true)
+		set_view(false, true, team, true)
 		if game.hud:
 			game.hud.toast("P%d is out: back to all vision." % (gone + 1), false)
 		return
-	if mode != "follow":
+	if not locked:
 		return
 	poi_t += delta
 	_think_t -= delta
@@ -121,6 +218,7 @@ func _process(delta: float) -> void:
 		_think_t = THINK
 		_choose()
 	_move(delta)
+	_held = game.camera.position
 
 
 # ------------------------------------------------------------------ the director
@@ -178,13 +276,12 @@ func _candidate() -> Array:
 	if ai and ai._attacking and army.size() >= 2:
 		var mass := _densest(army)
 		var tgt: Vector2 = ai._wave_target
-		if tgt != Vector2.ZERO:
-			mass += (tgt - mass).limit_length(140.0)     # a little ahead, where it's going
+		if tgt != Vector2.ZERO and tgt.is_finite() and sees(tgt):
+			mass += (tgt - mass).limit_length(140.0)     # a little ahead, where it's going (only toward what it sees)
 		return ["attack", mass]
-	if ai:
-		var th: Vector2 = ai._threat()
-		if th != Vector2.INF:
-			return ["defend", th]
+	var th := _threat()
+	if th != Vector2.INF:
+		return ["defend", th]
 	var lp: Dictionary = game.last_placed[team]
 	if not lp.is_empty():
 		var hall := String(lp["kind"]) == game.faction_hall(team)
@@ -205,6 +302,23 @@ func _ai() -> AI:
 	return null
 
 
+## Does the followed player's side see this point? (The director never shows what that player can't see: AI._threat
+## counts raiders it hasn't seen, the Brood's for one.)
+func sees(p: Vector2) -> bool:
+	return game.side_sees(team, p)
+
+
+## Raiders at the followed player's home: an enemy it sees within THREAT_R of one of its buildings (INF: none).
+func _threat() -> Vector2:
+	for b in game.buildings:
+		if b.team != team or b.dead:
+			continue
+		for u in game.units_near(b.center(), THREAT_R):
+			if game.hostile(u.team, team) and not u.dead and not u.off_field and u.aboard == null and sees(u.position):
+				return u.position
+	return Vector2.INF
+
+
 static func _worth(e: Entity) -> float:
 	if e is Unit:
 		var d: Dictionary = (e as Unit).d
@@ -221,8 +335,8 @@ func _fights() -> Array:
 		if u.dead or u.off_field or u.aboard != null:
 			continue
 		var ours: bool = u.team == team
-		if not ours and not game.hostile(u.team, team):
-			continue
+		if not ours and (not game.hostile(u.team, team) or not sees(u.position)):
+			continue          # (an enemy the followed player can't see is no part of its fights)
 		var busy: bool = game.clock - u.hit_clock < 3.0
 		if not busy and u.target != null and is_instance_valid(u.target) and not u.target.dead \
 				and game.hostile(u.target.team, u.team) and u.position.distance_to(u.target.global_position) < FIGHT_R:

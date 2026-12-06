@@ -210,8 +210,8 @@ func cam_teams() -> Array:
 ## Follow player `team`'s recorded camera (-1: the camera is free).
 func follow_camera(team: int) -> void:
 	cam_team = team if cam_teams().has(team) else -1
-	if cam_team >= 0 and game.spectator and game.spectator.mode == "follow":
-		game.spectator.set_mode("free" if game.view_team >= 0 else "all", maxi(game.view_team, 0), true)
+	if cam_team >= 0 and game.spectator and game.spectator.locked:
+		game.spectator.set_view(false, game.spectator.see_all, game.spectator.team, true)      # (the recorded camera: unlocked)
 	changed.emit()
 
 

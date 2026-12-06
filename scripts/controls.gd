@@ -618,7 +618,8 @@ func _zoom_at(screen: Vector2, f: float) -> void:
 	var z := clampf(game.camera.zoom.x * f, 0.55, 2.6)
 	game.camera.zoom = Vector2(z, z)
 	game.camera.force_update_scroll()
-	game.camera.position += before - to_world(screen)
+	if not (game.spectator and game.spectator.cam_locked()):      # (locked on a player: zoom on the centre, the director aims)
+		game.camera.position += before - to_world(screen)
 
 
 func _key(e: InputEventKey) -> void:
@@ -626,6 +627,10 @@ func _key(e: InputEventKey) -> void:
 	# watching computers: 0 all vision, 1-8 follow that player
 	if game.spectating() and not e.ctrl_pressed and not e.shift_pressed and not e.meta_pressed \
 			and e.keycode >= KEY_0 and e.keycode <= KEY_8 and game.spectator.hotkey(int(e.keycode - KEY_0)):
+		return
+	# watching: L locks the camera on the player (or unlocks it), V switches all vision / that player's (spectator.gd)
+	if game.spectating() and not e.ctrl_pressed and not e.shift_pressed and not e.meta_pressed and not e.alt_pressed \
+			and e.keycode in [KEY_L, KEY_V] and game.spectator.key(e.keycode):
 		return
 	# watching: N mutes or unmutes the narrator (the AI STORY read out loud, 0.27.0)
 	if game.spectating() and hud and e.keycode == KEY_N and not e.ctrl_pressed and not e.shift_pressed and not e.meta_pressed and not e.alt_pressed:
@@ -711,6 +716,8 @@ func _process(delta: float) -> void:
 			if mp.y > vs.y - edge: k.y += 1
 	elif Settings.pc() and not _mouse_inside and DisplayServer.window_is_focused() and not _lmb_down and game.hud and not game.hud.paused:
 		k += _exit_dir
+	if game.spectator and game.spectator.cam_locked():
+		k = Vector2.ZERO        # (the camera locked on a player: arrows and the screen's edges don't pan, and say nothing)
 	if k != Vector2.ZERO:
 		game.camera.position += k.normalized() * 700.0 * delta / game.camera.zoom.x
 		_user_cam()
@@ -740,7 +747,8 @@ func _process(delta: float) -> void:
 	_clamp_camera()
 
 
-## The player moved the view: a spectator following a computer lets go (free, same vision).
+## The player moved the view: watching with the camera locked on a player, it goes back (Spectator.user_moved); free,
+## a replay's recorded camera lets go.
 func _user_cam() -> void:
 	if game.spectator:
 		game.spectator.user_moved()

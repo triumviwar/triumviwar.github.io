@@ -66,10 +66,20 @@ func _process(delta: float) -> void:
 		_use("crown")
 		_show("pointer")
 		return
-	_use(game.faction_of(game.human) if _tex.has(game.faction_of(game.human)) else "crown")
+	_use(set_for(game))
 	var hov := _hovered(game, delta)
 	game.hover_target = hov
 	_show(choose(game.controls, game, hov))
+
+
+## Whose cursors a match shows: your faction's; watching (computers, a replay, an online spectator: game.demo) the
+## neutral set of the menus, the brass pointer (the owner, 2026-12-06: "as spectator, neutral watching all sides, we
+## should get a neutral cursor, the same as in the main menu"; it showed player 1's faction's).
+static func set_for(game: Game) -> String:
+	if game == null or game.demo:
+		return "crown"
+	var f := game.faction_of(game.human)
+	return f if f in ["crown", "brood", "clockwork"] else "crown"
 
 
 ## Switch to a faction's set (the cursor on show is redrawn from it).

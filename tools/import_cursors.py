@@ -3,7 +3,8 @@ into nine cursors, keyed (near-magenta and the anti-aliased magenta fringe made 
 edge pixels de-fringed), box-filtered down with one common scale (so the cursors keep their
 relative sizes) and saved as assets/ui/cursors/<name>.png (32 x 32) and <name>_48.png (48 x 48,
 for high-DPI desktop screens). Their hotspots go to scripts/cursor_hotspots.gd (generated).
-Re-runnable (from the repo root).
+Re-runnable (from the repo root). The Brood's red barbs are turned green (brood_green); `--brood-green` does
+only that, on the cursors already in assets/.
 """
 import os
 
@@ -57,6 +58,44 @@ def key(cell, trim=False):
 	rgb = a.copy()
 	rgb[cast] = a[iy[cast], ix[cast]]
 	return rgb, fg
+
+
+# THE BROOD IS GREEN (the faction colours, owner 2026-11-04; the owner 2026-12-06: "these red barbs should be green
+# actually"): the designer's Brood sheet has red barbs and spines; every red pixel of the Brood's cursors is turned to a
+# deep venom green (hue shifted, its light and shade kept), except FORBIDDEN, whose red X means "no" in every set.
+BROOD_GREEN_HUE = 128.0 / 360.0      # deeper than the cursors' own lime rings (about 90 degrees), so the two stay apart
+GREEN_KEEP = ("forbidden",)
+
+
+def brood_green(px):
+	"""px: an H x W x 4 uint8 RGBA array; red pixels (hue within 25 degrees of red, saturated) become venom green."""
+	a = px.astype(float) / 255.0
+	r, g, b = a[..., 0], a[..., 1], a[..., 2]
+	mx, mn = a[..., :3].max(axis=2), a[..., :3].min(axis=2)
+	sat = np.where(mx > 0, (mx - mn) / np.maximum(mx, 1e-6), 0)
+	red = (px[..., 3] > 0) & (r == mx) & (sat > 0.45) & (r > 0.18) & (g < r * 0.62) & (b < r * 0.62)
+	if not red.any():
+		return px
+	import colorsys
+	out = px.copy()
+	ys, xs = np.nonzero(red)
+	for y, x in zip(ys, xs):
+		h, s, v = colorsys.rgb_to_hsv(r[y, x], g[y, x], b[y, x])
+		nr, ng, nb = colorsys.hsv_to_rgb(BROOD_GREEN_HUE, min(1.0, s * 0.95), min(1.0, v * 0.92))
+		out[y, x, :3] = (round(nr * 255), round(ng * 255), round(nb * 255))
+	return out
+
+
+def green_existing(folder="assets/ui/cursors/brood"):
+	"""Recolour the Brood's cut cursors where they are (no sheet needed; running it twice changes nothing more)."""
+	for name, _ in CURSORS:
+		if name in GREEN_KEEP:
+			continue
+		for size in SIZES:
+			f = f"{folder}/{name}{'' if size == 32 else '_%d' % size}.png"
+			im = np.asarray(Image.open(f).convert("RGBA"))
+			Image.fromarray(brood_green(im), "RGBA").save(f)
+			print("green:", f)
 
 
 def downscale(rgb, fg, w, h):
@@ -114,10 +153,10 @@ def hotspot(name, rgb, fg):
 def cut_set(faction):
 	"""Cut one faction's sheet; returns {size: {name: (x, y)}} hotspots."""
 	src, out = SETS[faction]
-	return cut(src, out, faction != "crown")
+	return cut(src, out, faction != "crown", faction == "brood")
 
 
-def cut(SRC, OUT, trim=False):
+def cut(SRC, OUT, trim=False, green=False):
 	sheet = np.asarray(Image.open(SRC).convert("RGB"))
 	H, W = sheet.shape[:2]
 	cuts = []
@@ -140,6 +179,8 @@ def cut(SRC, OUT, trim=False):
 			ox, oy = (0, 0) if anchor == "tl" else ((size - sw) // 2, (size - sh) // 2)
 			canvas = np.zeros((size, size, 4), np.uint8)
 			canvas[oy:oy + sh, ox:ox + sw] = small
+			if green and name not in GREEN_KEEP:
+				canvas = brood_green(canvas)
 			Image.fromarray(canvas, "RGBA").save(f"{OUT}/{name}{'' if size == 32 else '_%d' % size}.png")
 			px = min(size - 1, max(0, int(ox + (hx + 0.5) * sw / w)))
 			py = min(size - 1, max(0, int(oy + (hy + 0.5) * sh / h)))
@@ -166,4 +207,8 @@ def main():
 
 
 if __name__ == "__main__":
-	main()
+	import sys
+	if "--brood-green" in sys.argv:
+		green_existing()       # (only the Brood's recolour, on the cursors already cut: art/ need not be there)
+	else:
+		main()
