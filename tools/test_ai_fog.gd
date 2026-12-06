@@ -6,13 +6,15 @@ extends SceneTree
 ##  2. THE DECOY HALL: an enemy Town Hall is put on a free hall spot on the computer's own half of the map, out of its
 ##     sight. Before any of its units has seen it, no unit of it (its scout aside) may be ordered at it or marched to it.
 ##     With `fogfair:off` (the old computers) the waves go straight for it: printed, not failed, to show the old map hack.
-##   godot --headless --fixed-fps 30 --path . --script res://tools/test_ai_fog.gd [-- end:600 map:greenhold fac:crown]
+##   godot --headless --fixed-fps 30 --path . --script res://tools/test_ai_fog.gd [-- end:540 map:greenhold fac:crown fac2:crown arm:fair|old|both decoy_at:300]
 ## Prints PASS / FAIL lines and "done"; exit code 1 on a FAIL.
 var fails := 0
-var end_t := 540.0
+var end_t := 600.0
 var map := "greenhold"
 var fac := "crown"
 var fac2 := "crown"
+var decoy_at := 300.0         # the decoy hall goes up at this clock (s), on a spot out of sight then
+var arm := "fair"            # fair / old / both (one match a process is lighter on memory; old only shows the old map hack)
 
 
 func check(ok: bool, what: String) -> void:
@@ -31,17 +33,22 @@ func _initialize() -> void:
 			"map": map = kv[1]
 			"fac": fac = kv[1]
 			"fac2": fac2 = kv[1]
+			"arm": arm = kv[1]
+			"decoy_at": decoy_at = float(kv[1])
 	_run.call_deferred()
 
 
 func _run() -> void:
-	var fair: Dictionary = await _match(false)
-	print("fog rules ON : ", fair)
-	check(int(fair["unseen_orders"]) == 0, "no order at an enemy the side could not see (%d orders checked)" % int(fair["checked"]))
-	check(int(fair["decoy_aimed"]) == 0, "nobody went for the decoy hall before it was seen (seen at %s)" % str(fair["decoy_seen"]))
-	var old: Dictionary = await _match(true)
-	print("fog rules OFF: ", old)
-	print("(old computers: %d orders at unseen enemies, %d units sent at the unseen decoy hall)" % [int(old["unseen_orders"]), int(old["decoy_aimed"])])
+	if arm != "old":
+		var fair: Dictionary = await _match(false)
+		print("fog rules ON : ", fair)
+		check(int(fair["unseen_orders"]) == 0, "no order at an enemy the side could not see (%d orders checked)" % int(fair["checked"]))
+		check(int(fair["decoy_aimed"]) == 0, "nobody went for the decoy hall before it was seen (seen at %s)" % str(fair["decoy_seen"]))
+	if arm != "fair":
+		var old: Dictionary = await _match(true)
+		print("fog rules OFF: ", old)
+		print("(old computers: %d orders at unseen enemies, %d units sent at the unseen decoy hall)" % [int(old["unseen_orders"]), int(old["decoy_aimed"])])
+	print("ALL PASS" if fails == 0 else "%d FAILED" % fails)
 	print("done")
 	quit(1 if fails > 0 else 0)
 
@@ -61,30 +68,19 @@ func _match(off: bool) -> Dictionary:
 	if g.hud:
 		g.hud.countdown = 0.0
 	paused = false
-	# the decoy: an enemy (team 1) hall on a free spot nearer team 0's start than team 1's, out of team 0's sight
 	var decoy: Building = null
-	var s0 := g.start_mid(0)
-	var s1 := g.start_mid(1)
-	var best := INF
-	var spot := Vector2i(-1, -1)
-	for c in g.expansions:
-		var p := (Vector2(c) + Vector2(MapGen.HALL) * 0.5) * Defs.TILE
-		var d0 := p.distance_to(s0)
-		if d0 < 22.0 * Defs.TILE or d0 > p.distance_to(s1) or g.side_sees(0, p):
-			continue
-		if d0 < best:
-			best = d0
-			spot = c
-	if spot.x >= 0 and g.faction_of(1) != "brood":
-		decoy = g._add_building(g.faction_hall(1), 1, spot, true)
 	var last := {}            # unit -> [order, order_target]
 	var seen_prev := {}       # enemy unit -> seen at the look before
-	var out := {"unseen_orders": 0, "checked": 0, "decoy_aimed": 0, "decoy_seen": -1.0, "decoy": spot, "examples": []}
+	var out := {"unseen_orders": 0, "checked": 0, "decoy_aimed": 0, "decoy_seen": -1.0, "examples": []}
 	var t := 0.0
 	while t < end_t and not g.over:
 		for i in 8:
 			await physics_frame
 		t = g.clock
+		if decoy == null and t >= decoy_at and not out.has("placed"):
+			out["placed"] = snappedf(t, 1.0)
+			decoy = _place_decoy(g)
+			out["decoy"] = decoy.cell if decoy != null else Vector2i(-1, -1)
 		var seen_now := {}
 		for u in g.units:
 			if not u.dead and u.team >= 0:
@@ -128,6 +124,32 @@ func _match(off: bool) -> Dictionary:
 	await process_frame
 	await process_frame
 	return out
+
+
+## The decoy: an enemy (team 1) Town Hall on a free hall spot nearer team 0's start than team 1's, out of team 0's
+## sight now (the Brood has no hall: none then).
+func _place_decoy(g: Game) -> Building:
+	if g.faction_of(1) == "brood":
+		return null
+	var s0 := g.start_mid(0)
+	var s1 := g.start_mid(1)
+	var best := INF
+	var spot := Vector2i(-1, -1)
+	for c in g.base_sites + g.expansions:
+		if not (c is Vector2i) or c.x < 0:
+			continue
+		var p := (Vector2(c) + Vector2(MapGen.HALL) * 0.5) * Defs.TILE
+		var d0 := p.distance_to(s0)
+		if d0 < 22.0 * Defs.TILE or d0 > p.distance_to(s1) or g.side_sees(0, p):
+			continue
+		if g.buildings.any(func(b: Building) -> bool: return not b.dead and b.center().distance_to(p) < 10.0 * Defs.TILE):
+			continue
+		if d0 < best:
+			best = d0
+			spot = c
+	if spot.x < 0:
+		return null
+	return g._add_building(g.faction_hall(1), 1, spot, true)
 
 
 func _ai_of(g: Game, t: int):
