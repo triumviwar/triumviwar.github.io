@@ -387,6 +387,10 @@ const MENU_GROUPS := {
 	"ww": ["worldwar", "ww_online", "back"],
 }
 ## A group's BACK goes to its parent; the button that opened a group takes the focus there (keyboard).
+## The green button's first choice in each group, before the player has pressed anything there.
+const MENU_SUGGESTED := {"": "g_play", "play": "skirmish", "camp": "campaign", "ww": "worldwar"}
+## Never remembered as the green button (BACK and EXIT stay red, CONTINUE keeps its blue).
+const MENU_NOT_REMEMBERED := ["back", "exit", "continue"]
 const MENU_PARENT := {"play": "", "multi": "", "extras": "", "camp": "play", "ww": "play"}
 const MENU_OPENER := {"play": "g_play", "multi": "g_multi", "extras": "g_extras", "camp": "g_camp", "ww": "g_ww"}
 ## The group shown ("" = the top level; "play", "multi", "extras").
@@ -478,11 +482,21 @@ func show_menu() -> void:
 		_menu_note = old
 	if not MENU_GROUPS.has(menu_group):
 		menu_group = ""
+	# THE GREEN BUTTON (owner 2026-12-06): the suggested choice at first, then the last one pressed in this group
+	var green := String(Settings.menu_last.get(menu_group, MENU_SUGGESTED.get(menu_group, "")))
 	for id in MENU_GROUPS[menu_group]:
 		var b := _menu_button(id, save, pc)
 		if b != null:
 			menu_buttons[id] = b
 			_menu_grid.add_child(b)
+			if id in MENU_NOT_REMEMBERED or b.disabled:
+				continue
+			if id == green:
+				UiStyle.primary(b)
+			var grp := menu_group
+			b.pressed.connect(func() -> void:
+				Settings.menu_last[grp] = id
+				Settings.save_all(), CONNECT_ONE_SHOT)
 	if menu_group != "":
 		_set_back(menu_buttons.get("back"))      # (Esc / the phone's back / the browser's back: up to the top level)
 	if _menu_kbd:
@@ -619,7 +633,6 @@ func _menu_button(id: String, save: Dictionary, pc: bool) -> Button:
 			# key, more-languages)
 			if Loc.lang != "en":
 				b.text = Loc.t("PLAY THE GAME")
-			UiStyle.primary(b)
 			b.set_meta("fs", 24 if pc else 26)
 		"g_multi":
 			b = _button("MULTIPLAYER", func() -> void: _menu_enter("multi"))
@@ -653,10 +666,8 @@ func _menu_button(id: String, save: Dictionary, pc: bool) -> Button:
 			b = _button("PLAY ALONE", func() -> void:
 				CampaignMenu.friend = false
 				show_campaign())
-			UiStyle.primary(b)
 		"skirmish":
 			b = _button("SKIRMISH", func() -> void: show_skirmish())
-			UiStyle.primary(b)
 			b.set_meta("fs", 24 if pc else 26)
 		"online":
 			b = _button("UNRANKED", func() -> void: show_online())
@@ -690,7 +701,6 @@ func _menu_button(id: String, save: Dictionary, pc: bool) -> Button:
 			b = _button("ACHIEVEMENTS", func() -> void: show_achievements())
 		"worldwar":
 			b = _button("ON THIS DEVICE", func() -> void: WWPage.show_setup(self))      # (the world war mode: scripts/worldwar/)
-			UiStyle.primary(b)
 		"tournament":
 			b = _button("TOURNAMENTS", func() -> void: TournamentPage.show_home(self))      # (scripts/tournament/, docs/tournament.md)
 		"exit":

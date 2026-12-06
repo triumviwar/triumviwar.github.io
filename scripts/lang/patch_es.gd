@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.396": ["Menú principal: el botón verde es la opción sugerida al principio, luego la última que pulsaste en ese grupo (se recuerda)."],
 	"0.38.395": ["Reproductor de música en las partidas: REPRODUCTOR DE MÚSICA en el menú de la partida y en Ajustes > SONIDO, jugando, mirando o en una repetición (también en el móvil); ANTERIOR junto a SIGUIENTE; el botón atrás del móvil retrocede un paso en vez de preguntar si salir."],
 	"0.38.394": ["Menú principal: un grupo abierto muestra su nombre bajo el título (JUGAR, MULTIJUGADOR, EXTRAS; JUGAR › CAMPAÑA, JUGAR › GUERRA MUNDIAL)."],
 	"0.38.393": ["Espectador: cámara y visión son dos opciones (libre o fijada en un jugador; todo o solo lo que ve), teclas L y V; la cámara que sigue solo muestra lo que ese jugador ve; al mirar, el cursor es el de latón neutral; las púas de los cursores de la Nidada son verdes."],

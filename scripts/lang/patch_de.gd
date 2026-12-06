@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.396": ["Hauptmenü: Der grüne Knopf ist zuerst die empfohlene Wahl, danach der zuletzt gedrückte in dieser Gruppe (gemerkt)."],
 	"0.38.395": ["Musikspieler im Match: MUSIKSPIELER im Matchmenü und unter Einstellungen > TON, beim Spielen, Zuschauen oder in Wiederholungen (auch am Handy); ZURÜCK neben WEITER; die Zurück-Taste des Handys geht einen Schritt zurück statt nach dem Beenden zu fragen."],
 	"0.38.394": ["Hauptmenü: Eine geöffnete Gruppe zeigt ihren Namen unter dem Titel (SPIELEN, MEHRSPIELER, EXTRAS; SPIELEN › KAMPAGNE, SPIELEN › WELTKRIEG)."],
 	"0.38.393": ["Zuschauen: Kamera und Sicht sind zwei Wahlen (frei oder auf einen Spieler festgelegt; alles oder nur, was er sieht), Tasten L und V; die Folgekamera zeigt nur, was dieser Spieler sieht; beim Zuschauen der neutrale Messingcursor; die Widerhaken der Brut-Cursor sind grün."],

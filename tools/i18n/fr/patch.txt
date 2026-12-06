@@ -1,4 +1,5 @@
 # Patch notes in French: <version>#<item> ;; text (items in the order of scripts/patch_notes.gd)
+0.38.396#0 ;; Menu principal : le bouton vert est d'abord le choix suggéré, puis le dernier que vous avez pressé dans ce groupe (mémorisé).
 0.38.395#0 ;; Lecteur de musique en partie : LECTEUR DE MUSIQUE dans le menu de partie et dans Réglages > SON, en jouant, en regardant ou en replay (téléphone aussi) ; PRÉCÉDENT à côté de SUIVANT ; le bouton retour du téléphone recule d'un pas au lieu de demander de quitter.
 0.38.394#0 ;; Menu principal : un groupe ouvert affiche son nom sous le titre (JOUER, MULTIJOUEUR, EXTRAS ; JOUER › CAMPAGNE, JOUER › GUERRE MONDIALE).
 0.38.393#0 ;; Spectateur : la caméra et la vision sont deux choix (libre ou verrouillée sur un joueur ; tout ou seulement ce qu'il voit), touches L et V ; la caméra qui suit ne montre que ce que ce joueur voit ; en observant, le curseur de laiton neutre ; les pointes des curseurs de la Couvée sont vertes.

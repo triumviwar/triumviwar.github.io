@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.396", "items": [
+		"Main menu: the green button is the suggested choice at first, then the last one you pressed in that group (remembered).",
+	]},
 	{"v": "0.38.395", "items": [
 		"Music player in matches: MUSIC PLAYER in the match menu and in Settings > SOUND, when playing, watching or in a replay (phones too); PREVIOUS beside NEXT; the phone's back button steps back instead of asking to quit.",
 	]},
