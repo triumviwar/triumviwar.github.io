@@ -92,10 +92,16 @@ def report(out):
             if w >= 0:
                 s["decided"] += 1
                 s["fac_w"][facs[w]] = s["fac_w"].get(facs[w], 0) + 1
+            else:
+                # (not decided: the side whose army at the end is 1.5x the other's "led")
+                x0, x1 = h0.get("army", 0) or 0, h1.get("army", 0) or 0
+                if x0 >= 1.5 * max(1, x1) or x1 >= 1.5 * max(1, x0):
+                    k = facs[0] if x0 > x1 else facs[1]
+                    s["fac_w"][k + " led"] = s["fac_w"].get(k + " led", 0) + 1
             s["inc"] += (a0.get("income", 0) or 0) + (a1.get("income", 0) or 0)
             s["army"] += (a0.get("army", 0) or 0) + (a1.get("army", 0) or 0)
             s["lost"] += (h0.get("bld_lost", 0) or 0) + (h1.get("bld_lost", 0) or 0)
-    lines += ["", "| matchup | arm | games | decided | wins by faction | mean income 12:00 (both) | mean army 12:00 (both) | buildings lost / game |",
+    lines += ["", "| matchup | arm | games | decided | won (or led 1.5x at the end) by | mean income 12:00 (both) | mean army 12:00 (both) | buildings lost / game |",
               "|---|---|---|---|---|---|---|---|"]
     for (pair, arm), s in sorted(agg.items()):
         n = max(1, s["n"])
