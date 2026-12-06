@@ -89,6 +89,7 @@ python3 tools/import_redraw_officers.py   # Officer + Armoured Officer: 4-frame 
 # python3 tools/import_redraw_musketeer.py  # Musketeer: 6-frame walk in all 5 directions
 python3 tools/import_redraw_creatures.py  # Raptor + Grub: walk_s / se / ne / n (E kept)
 python3 tools/import_redraw_mounted.py    # Dragoon: walk_ne / se / e / n (Cuirassier kept)
+python3 tools/import_horse_graze_s.py     # the riderless horse grazing seen from the front, painted by ChatGPT (0.38.387)
 python3 tools/import_horse_coats.py     # horse coat masks for every strip with a horse (Cuirassier,
                                          # Field Cannon, Mortar, Powder Wagon): after all their sheets
 python3 tools/recolour_officers.py       # the Officers and the riders (Horseman, Cuirassier, both Officers): white coat,

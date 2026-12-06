@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.387": ["Il cavallo senza cavaliere che pascola, visto di fronte, è dipinto: non si gira più di spalle a metà animazione."],
 	"0.38.386": ["Il Manovale che seppellisce un barile di polvere è dipinto di spalle: scava, cala il barile e riempie la buca."],
 	"0.38.385": ["La morte del Suonatore di cornamusa è ora dipinta anche di spalle: ogni musicista cade con un’animazione dipinta in ogni vista."],
 	"0.38.384": ["La morte del Suonatore di cornamusa è dipinta in quattro viste (sud, sud-est, est, nord-est): cade con la cornamusa accanto."],
