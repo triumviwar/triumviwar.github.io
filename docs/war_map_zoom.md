@@ -47,13 +47,15 @@ the World War's parchment are smooth at any size.
 
 ### The drawn map gains detail as it zooms
 
-- **A finer land past 22 pixels a degree** (about 4x the whole world on a computer): `campaign/warmap_land_fine.bin`
+- **A finer land past 12 game pixels a degree** (about 3x the whole world on a computer, 2.7x on a phone): `campaign/warmap_land_fine.bin`
   (Natural Earth 1:10m, public domain, simplified to about 2 km; made by `tools/campaign/make_warmap_fine.py`, the
   commands are in its header). Coasts, the shore band, the engraved lines out to sea, the land wash, lakes (with a
   faint edge) and many more rivers (Natural Earth rank 0-6; the big ones bolder) all come from it, cut into 10-degree
   tiles. Only the tiles on screen are read, 3 ms a frame at most (`scripts/campaign/fine_land.gd`, FineLand); until
   every tile on screen is ready the old land stays, so there is never a hole. Tiles stay built while the game runs
-  (at most 160).
+  (at most 160). So it reads like an engraving and not like noise: below 45 pixels a degree the lines use a thinned
+  copy (a point every 0.07 degrees), and islets, lakes and rivers too small to see at the zoom are left out (under 3,
+  6 and 10 screen pixels); the coast line is a little finer than the old one (1.1 pixels) and its shore band narrower.
 - **Finer degree lines**: zoomed in, fainter lines every 5 degrees between the 10-degree ones, and every degree when
   very close, only where they show.
 - Lines and text keep their screen size at every zoom (they already did: widths are divided by the zoom).
@@ -69,11 +71,14 @@ the World War's parchment are smooth at any size.
 
 Pictures (1920 x 1080 computer, 2340 x 1080 = the Galaxy A15's screen with phone controls; each skin's world sheet on
 Europe and Europe's sheet on the Alps at 1x, 2x, 4x and the most it zooms, the drawn map the same, the World War's three
-sheets on Rome): `docs/shots/war_map_zoom/` (`before_*` / `after_*`, crops `crop_*` at the screen's own pixels).
+sheets on Rome): `docs/shots/war_map_zoom/`: `before_<view>.jpg` / `after_<view>.jpg` (scaled to two thirds) and
+`crop_<view>_before_after.jpg` (a piece at the screen's own pixels, before on the left, after on the right). The ones
+to look at first: `crop_ww_crown_before_after.jpg` (the World War at 9x), `crop_world_before_after.jpg` and
+`crop_europe_before_after.jpg` (the campaign at 4x), `crop_drawn_4x_before_after.jpg` (Act 3's drawn map, the finer
+land), `crop_phone_world_before_after.jpg` (the A15's screen).
 Made by `tools/shot_war_map_zoom.gd` (`-- <outdir> [pc|mobile] [quick] [camp|ww]`).
 
-- **Blocks**: gone in every painted view (compare `crop_world_before.png` / `crop_world_after.png`,
-  `crop_europe_*`, `crop_ww_*`).
+- **Blocks**: gone in every painted view, every skin, computer and phone sizes.
 - **Memory**: the painted sheets take no extra memory (no bigger textures, no mipmaps: the shader does the work). The
   finer land is 1.1 MB in memory plus the tiles built (a screenful close in is a few hundred KB).
 - **Frame time**: this machine renders in software (llvmpipe, 300-1300 ms a frame for any map view), so its numbers
@@ -98,7 +103,8 @@ Made by `tools/shot_war_map_zoom.gd` (`-- <outdir> [pc|mobile] [quick] [camp|ww]
 
 1. **The paper grain and the light sharpen** on the paintings close up (strength 1). If he prefers the paintings
    exactly as painted, just smooth: `detail` 0 in the shader.
-2. **Where the finer land starts** (22 pixels a degree, about 4x the whole world on a computer, 5x on a phone).
+2. **Where the finer land starts** (12 game pixels a degree, about 3x the whole world on a computer, 2.7x on a phone),
+   and how much of it shows at the middle zooms (thinned lines, small islets and lakes left out).
 3. **Which rivers show close in** (Natural Earth rank 0-6, the great ones bolder).
 4. **The World War's sheet still goes to 9x.** It no longer shows blocks, but the world painting has little to show
    that close (a country is a few dozen painted pixels): it is soft, not detailed. The real fix for detail there is
@@ -116,6 +122,8 @@ Made by `tools/shot_war_map_zoom.gd` (`-- <outdir> [pc|mobile] [quick] [camp|ww]
 - New: `scripts/campaign/sheet_layer.gd`, `scripts/campaign/fine_land.gd`, `shaders/painted_sheet.gdshader`,
   `campaign/warmap_land_fine.bin`, `tools/campaign/make_warmap_fine.py`, `tools/shot_war_map_zoom.gd`,
   `docs/war_map_zoom.md`, `docs/shots/war_map_zoom/`.
+
+- `tools/test_war_map.gd`: three checks at the end (the shader loads, the finer land's file reads, Europe's tiles build).
 
 `tools/test_war_map.gd` and `tools/test_world_war.gd` pass (0 failures each; both end with the same engine abort at
 exit as on main).
