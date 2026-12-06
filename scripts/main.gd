@@ -414,6 +414,9 @@ var _menu_grid: Control
 ## The button Esc / the phone's back / the browser's back presses on this page (null: none, e.g. the main menu).
 var _esc_button: Button
 var _menu_title: Label
+## The open group's name over its buttons ("PLAY", "PLAY › CAMPAIGN"; the owner 2026-12-06: "it would be interesting
+## if we got the name of the menu we are in"). None on the top level.
+var _menu_head: Label
 var _menu_note: Label
 ## A browser: no EXIT (tools/test_menu_grid.gd sets it to check that).
 var menu_web := OS.has_feature("web")
@@ -440,6 +443,22 @@ func show_menu() -> void:
 	title.add_theme_constant_override("shadow_outline_size", 10)
 	root.add_child(title)
 	_menu_title = title
+	_menu_head = null
+	if menu_group != "":
+		var head := UiStyle.heading(menu_heading(menu_group), 28, UiStyle.TRIM)
+		head.name = "MenuHeading"
+		head.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED     # (already translated: menu_heading)
+		head.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
+		head.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+		head.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		head.add_theme_constant_override("outline_size", 6)
+		head.add_theme_color_override("font_outline_color", Color(0.05, 0.04, 0.03, 0.9))
+		head.add_theme_color_override("font_shadow_color", Color(0, 0, 0, 0.75))
+		head.add_theme_constant_override("shadow_offset_x", 2)
+		head.add_theme_constant_override("shadow_offset_y", 3)
+		head.add_theme_constant_override("shadow_outline_size", 8)
+		root.add_child(head)
+		_menu_head = head
 	_menu_grid = Control.new()
 	_menu_grid.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	_menu_grid.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -702,6 +721,17 @@ func _menu_enter(group: String) -> void:
 	show_menu()
 
 
+## A group's name as its heading shows it, translated: its parents first ("PLAY › CAMPAIGN"). The words are the
+## buttons' own that opened it (PLAY is "PLAY THE GAME" in the other languages, as on its button).
+func menu_heading(group: String) -> String:
+	var names := {"play": "PLAY THE GAME", "multi": "MULTIPLAYER", "extras": "EXTRAS", "camp": "CAMPAIGN", "ww": "WORLD WAR"}
+	if not names.has(group):
+		return ""
+	var own := "PLAY" if group == "play" and Loc.lang == "en" else Loc.t(names[group])
+	var parent := String(MENU_PARENT.get(group, ""))
+	return own if parent == "" else menu_heading(parent) + "  ›  " + own
+
+
 ## The main menu's button `id` on screen, its group opened first (tests and playtest drivers: the buttons of
 ## PLAY, MULTIPLAYER and EXTRAS are a level down). Null when there is no such button this time.
 func menu_open(id: String) -> Button:
@@ -835,10 +865,11 @@ func _layout_menu() -> void:
 	var vs := _menu_grid.size
 	if vs.x < 10.0:
 		vs = get_viewport().get_visible_rect().size
+	var head := menu_group != ""
 	var geo := menu_geometry(vs, pc)
 	var bs: Vector2 = geo[0]
 	var gap: Vector2 = geo[1]
-	var o: Vector2 = geo[2]
+	var o: Vector2 = geo[2]           # (the grid's corner without a heading: the title box reaches down to it)
 	# the title: one line filling its box's width (or its height, whichever is tighter)
 	if is_instance_valid(_menu_title):
 		var tr := Rect2(MENU_TITLE.position * vs, MENU_TITLE.size * vs)
@@ -849,11 +880,22 @@ func _layout_menu() -> void:
 		_menu_title.add_theme_font_size_override("font_size", maxi(sz, 16))
 		_menu_title.position = tr.position
 		_menu_title.size = tr.size
+	if head and is_instance_valid(_menu_head):
+		# the group's heading where the first row was, as wide as the grid's four columns (never over the cross: the
+		# cross lies lower), one line, its size fitting the room; the grid moves down under it
+		var hr := Rect2(o, Vector2(MENU_COLS * bs.x + (MENU_COLS - 1) * gap.x, menu_head_h(vs) - gap.y * 0.5))
+		var hf: Font = _menu_head.get_theme_font("font")
+		var hw := hf.get_string_size(_menu_head.text, HORIZONTAL_ALIGNMENT_LEFT, -1, 100).x
+		var hs := int(minf(100.0 * (hr.size.x - 12.0) / maxf(1.0, hw), 100.0 * hr.size.y / hf.get_height(100)))
+		_menu_head.add_theme_font_size_override("font_size", clampi(hs, 12, 44))
+		_menu_head.position = hr.position
+		_menu_head.size = hr.size
+		o.y += menu_head_h(vs)
 	var ids: Array = []
 	for id in MENU_GROUPS.get(menu_group, []):
 		if menu_buttons.has(id):
 			ids.append(id)
-	var cells := menu_cells(vs, pc, ids.size())
+	var cells := menu_cells(vs, pc, ids.size(), head)
 	var bottom := o.y
 	for i in ids.size():
 		var b: Button = menu_buttons[ids[i]]
@@ -886,11 +928,14 @@ static func menu_keepout(vs: Vector2) -> Rect2:
 
 
 ## The corners of the first `n` grid cells in reading order (MENU_COLS a row) that don't touch the cross.
-static func menu_cells(vs: Vector2, pc: bool, n: int) -> Array[Vector2]:
+## `head`: a group's heading sits over the grid, which starts lower (menu_head_h).
+static func menu_cells(vs: Vector2, pc: bool, n: int, head := false) -> Array[Vector2]:
 	var geo := menu_geometry(vs, pc)
 	var bs: Vector2 = geo[0]
 	var gap: Vector2 = geo[1]
 	var o: Vector2 = geo[2]
+	if head:
+		o.y += menu_head_h(vs)
 	var ko := menu_keepout(vs)
 	var out: Array[Vector2] = []
 	var i := 0
@@ -900,6 +945,11 @@ static func menu_cells(vs: Vector2, pc: bool, n: int) -> Array[Vector2]:
 			out.append(p)
 		i += 1
 	return out
+
+
+## How far a group's heading pushes the grid down (6.5% of the screen's height, at least 40: its line and a gap).
+static func menu_head_h(vs: Vector2) -> float:
+	return floorf(maxf(0.065 * vs.y, 40.0))
 
 
 ## The grid on a screen of size `vs`: [button size, gap, first button's corner] (slot i at o + (i % MENU_COLS,

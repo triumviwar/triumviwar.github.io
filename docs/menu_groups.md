@@ -11,6 +11,12 @@ online"; few buttons on the first page, at most two taps to anything):**
 - MULTIPLAYER: RANKED (greyed, "Coming soon", until Identity.available()) · UNRANKED (the rooms page: host, join by code,
   watch; links CAMPAIGN WITH A FRIEND › and ONLINE TOURNAMENT ›) · BACK.
 - EXTRAS: REPLAYS · EDITOR · ACHIEVEMENTS · BACK.
+- THE GROUP'S NAME over its buttons (owner 2026-12-06: "it would be interesting if we got the name of the menu we
+  are in"): PLAY, MULTIPLAYER, EXTRAS, and nested PLAY › CAMPAIGN, PLAY › WORLD WAR, in the title's gold serif, smaller,
+  left-aligned where the first row of buttons was; the grid moves down by `Main.menu_head_h` (6.5% of the screen's height,
+  at least 40) and still flows round the cross. None on the top level. The words are the opening buttons' own, so no new
+  translations (PLAY is "PLAY THE GAME" in the other languages, JOGAR / JUGAR, as on its button). `Main.menu_heading`,
+  `Main._menu_head`; checked in tools/test_menu_grid.gd.
 - Buttons 10.5% of the screen wide again (fewer a page). Tests: tools/test_menu_grid.gd; pictures tools/shot_menu_scheme.gd.
 
 The OFFLINE / ONLINE scheme below is history.
