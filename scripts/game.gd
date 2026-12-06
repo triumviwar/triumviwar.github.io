@@ -11,6 +11,7 @@ signal ended(winner: int)
 static var W := 110
 static var H := 80
 const T := Defs.TILE
+const WallClose := preload("res://scripts/wall_close.gd")      # (walls close up against what they meet: docs/wall_gaps.md)
 const HASH := 64
 
 static var _tex_cache := {}
@@ -515,6 +516,8 @@ var ent_ver := 0
 func _mark(c: Vector2i, size: Vector2i, v: int) -> void:
 	_unknown_dirty = true                 # (what each player knows stands where: worked out again)
 	solid_log.append(Rect2i(c, size))     # (CrownSites' caches drop what lay near it)
+	if size != Vector2i.ONE and (v == 2 or v == 0) and not buildings.is_empty():
+		_relink_round.call_deferred(c, size)      # (wall-gaps: an end piece beside it joins it, or lets go)
 	for y in size.y:
 		for x in size.x:
 			var cc := c + Vector2i(x, y)
@@ -768,13 +771,24 @@ func _links_from(c: Vector2i, kinds: Dictionary) -> int:
 		var k: String = kinds.get(c + LINK_DIRS[i], "")
 		if k == "wall" or (k == "gate" and i % 2 == 1) or (k == "gate_v" and i % 2 == 0):
 			m |= 1 << i
+	# (wall-gaps, docs/wall_gaps.md) a line that runs into a building reaches it: the end piece joins the building's
+	# side the way its line runs (its stakes go on to the footprint's edge instead of stopping at a lone post). Only
+	# along the line: a piece beside a building, its line running past, doesn't join it.
+	for i in 4:
+		if kinds.get(c + LINK_DIRS[i], "") == "bld" and m & (1 << ((i + 2) % 4)):
+			m |= 1 << i
 	for i in 4:
 		var d: Vector2i = LINK_DIAG[i]
-		if kinds.get(c + d, "") == "" or kinds.get(c + Vector2i(d.x, 0), "") != "" \
-				or kinds.get(c + Vector2i(0, d.y), "") != "":
+		if not _line_k(kinds.get(c + d, "")) or _line_k(kinds.get(c + Vector2i(d.x, 0), "")) \
+				or _line_k(kinds.get(c + Vector2i(0, d.y), "")):
 			continue
 		m |= 16 << i
 	return m
+
+
+## A wall or gate in the kinds _line_kinds gives (not a building's cell, "bld").
+static func _line_k(k: String) -> bool:
+	return k != "" and k != "bld"
 
 
 ## The kinds of side t's wall and gate pieces within `r` cells (either way: a square, the
@@ -789,7 +803,23 @@ func _line_kinds(t: int, c: Vector2i, r: int) -> Dictionary:
 		if maxi(absi(dc.x), absi(dc.y)) > r or (b.ghost and hidden_ghost(b, ft)):
 			continue
 		out[b.cell] = "gate_v" if b.kind == "gate" and b.vertical else b.kind
+	# (wall-gaps) the cells of standing buildings round it, which a line's end piece may join (_links_from)
+	for y in range(c.y - r - 1, c.y + r + 2):
+		for x in range(c.x - r - 1, c.x + r + 2):
+			var cc := Vector2i(x, y)
+			if in_map(cc) and solid[idx(cc)] == 2 and not out.has(cc):
+				out[cc] = "bld"
 	return out
+
+
+## (wall-gaps) A building went up or came down: the wall pieces round its footprint pick their pictures again (an end
+## piece joins a building beside it, _links_from).
+func _relink_round(c: Vector2i, size: Vector2i) -> void:
+	if size == Vector2i.ONE:
+		return
+	for b in buildings:
+		if b.kind == "wall" and not b.dead and b.cell.x >= c.x - 1 and b.cell.x <= c.x + size.x and b.cell.y >= c.y - 1 and b.cell.y <= c.y + size.y:
+			b.set_links(_links_from(b.cell, _line_kinds(b.team, b.cell, 1)))
 
 
 func wall_links(t: int, c: Vector2i, plan: Dictionary = {}) -> int:
@@ -834,7 +864,7 @@ func place_line(t: int, k: String, a: Vector2i, b: Vector2i, builders: Array, qu
 		if v is Vector2i:
 			pts.append(v)
 	pts.append(b)
-	var cells := wall_path_cells(pts).slice(0, 400)
+	var cells := WallClose.path_cells(self, t, k, pts).slice(0, 400)      # (walls close up against what they meet: docs/wall_gaps.md)
 	var path := pts.size() > 2
 	var n := 0
 	var first := true
@@ -11589,7 +11619,7 @@ func _draw_overlay_all() -> void:
 		var lk: String = controls.place_kind
 		var gold := int(players[human]["gold"])
 		var lprice := int(Defs.BUILDINGS[lk]["cost"])
-		var cells := wall_path_cells(controls.wall_path())
+		var cells := WallClose.path_cells(self, human, lk, controls.wall_path())      # (the closing cells shown too: docs/wall_gaps.md)
 		var plan := {}
 		var oks := []
 		var shown := []
