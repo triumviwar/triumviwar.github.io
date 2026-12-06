@@ -61,7 +61,10 @@ static func fill(g: Game, t: int, e: Vector2i, d: Vector2i, own: Dictionary) -> 
 	var p := e
 	for i in MAX_FILL + 1:
 		if touches(g, t, p, d, own, unk):
-			return out
+			# (the owner 2026-12-06: "if I leave 1 square gap, it's a gap; what was not supposed to happen is gaps when
+			# 2 buildings meet": only a line that meets a building is closed up; one stopped short of a wall, a cliff,
+			# rocks or the map's edge keeps its gap)
+			return out if out.is_empty() or _faces_building(g, t, p, d) else []
 		if i == MAX_FILL:
 			break
 		var n := p + d
@@ -116,5 +119,27 @@ static func under_roof(g: Game, c: Vector2i) -> bool:
 		var sr: Rect2 = b.sprite_rect()
 		var hit := sr.intersection(cr)
 		if hit.get_area() >= cr.get_area() * 0.5 and not r.intersects(cr.grow(-1.0)):
+			return true
+	return false
+
+
+## Does the cell n (the one a line would add, going d) sit right against a building (or a building of the side's own
+## plan) ahead of it: straight on or at a forward corner. Walls, gates, rocks, cliffs and the map's edge don't count:
+## a one-cell gap left beside those is an opening on purpose.
+static func _faces_building(g: Game, t: int, n: Vector2i, d: Vector2i) -> bool:
+	var ahead: Array
+	if d.x != 0 and d.y != 0:
+		ahead = [n + d, n + Vector2i(d.x, 0), n + Vector2i(0, d.y)]
+	else:
+		var s := Vector2i(d.y, d.x)
+		ahead = [n + d, n + d + s, n + d - s]
+	for c in ahead:
+		for b in g.buildings:
+			if b.dead or b.kind == "wall" or b.kind == "gate":
+				continue
+			if Rect2i(b.cell, b.size).has_point(c):
+				return true
+		var gh := g.side_ghost_at(t, c)
+		if gh != null and not gh.dead and gh.kind != "wall" and gh.kind != "gate":
 			return true
 	return false

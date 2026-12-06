@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.398": ["Mura: solo un muro che incontra un edificio viene chiuso fino ad esso; un varco di una casella accanto a un altro muro, una scogliera o rocce resta un varco."],
 	"0.38.397": ["Mura: un muro trascinato si chiude contro l'edificio, il muro, la scogliera o le rocce mirati (niente più buchi di una casella vicino ai tetti), e il pezzo finale si unisce all'edificio nel disegno."],
 	"0.38.396": ["Menu principale: il pulsante verde è all'inizio la scelta consigliata, poi l'ultima premuta in quel gruppo (ricordata)."],
 	"0.38.395": ["Lettore musicale in partita: LETTORE MUSICALE nel menu di partita e in Impostazioni > SUONO, giocando, guardando o nei replay (anche sul telefono); PRECEDENTE accanto a SUCCESSIVO; il tasto indietro del telefono torna di un passo invece di chiedere di uscire."],

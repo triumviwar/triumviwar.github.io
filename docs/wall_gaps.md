@@ -72,3 +72,11 @@ no corner step through a diagonal, a man shut in a triangle with a diagonal side
 3. **The extra pieces cost gold** like any other piece (the label shows the full count).
 4. **The end piece joins the building in its picture** (stakes to the footprint's edge) but not
    cliffs or rocks.
+
+## The owner's answer (2026-12-06)
+
+"If I leave 1 square gap, it's a gap. It is supposed to be a gap. What was not supposed to happen is gaps when 2
+buildings meet." So a line is only closed up where it meets a BUILDING (or a building the side has planned): the one
+cell between its end and the building, plus the cells under the building's roof. A line stopped one cell short of
+another wall, a gate, a cliff, rocks or the map's edge keeps its gap (choices 1 and 2 above are replaced by this).
+tools/test_wall_drag.gd is back to its 7 pieces.

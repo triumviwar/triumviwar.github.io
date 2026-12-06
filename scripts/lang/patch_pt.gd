@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.398": ["Muralhas: só um muro que encontra um prédio é fechado até ele; uma brecha de uma casa deixada junto a outro muro, penhasco ou rocha continua sendo brecha."],
 	"0.38.397": ["Muralhas: um muro arrastado fecha contra o prédio, muro, penhasco ou rocha visado (sem mais buracos de uma casa junto aos telhados), e a última peça encosta no prédio no desenho."],
 	"0.38.396": ["Menu principal: o botão verde é a escolha sugerida no início, depois a última que você apertou naquele grupo (lembrada)."],
 	"0.38.395": ["Reprodutor de música nas partidas: REPRODUTOR DE MÚSICA no menu da partida e em Configurações > SOM, jogando, assistindo ou num replay (no celular também); ANTERIOR ao lado de PRÓXIMA; o botão voltar do celular volta um passo em vez de perguntar se quer sair."],

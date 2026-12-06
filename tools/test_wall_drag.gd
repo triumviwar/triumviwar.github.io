@@ -274,9 +274,7 @@ func _run() -> void:
 	_btn(s5 + Vector2i(6, -3), true, false)
 	_btn(s5 + Vector2i(6, -3), false, false)
 	got = _new_walls(before)
-	# (+1: its end is one diagonal cell short of path 4's end, so the closing piece goes down too: docs/wall_gaps.md)
-	check(got.size() == 8 and got.has(s5 + Vector2i(6, -3)) and got.has(s5 + Vector2i(5, -2)) and got.has(s5 + Vector2i(7, -4)),
-			"a plain click ends the path: 4 + 3 pieces, and the one that closes it on path 4 (%d)" % got.size())
+	check(got.size() == 7 and got.has(s5 + Vector2i(6, -3)) and got.has(s5 + Vector2i(5, -2)), "a plain click ends the path: 4 + 3 pieces (%d)" % got.size())
 	# 6. gates in a diagonal run: a gate laid on a planned piece still swaps in; a wall dragged past a gate keeps it
 	var gc := s3 + Vector2i(2, 2)
 	c.begin_place("gate")

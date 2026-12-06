@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.398", "items": [
+		"Walls: only a wall that meets a building is closed up to it; a one-cell gap left beside another wall, a cliff or rocks stays a gap.",
+	]},
 	{"v": "0.38.397", "items": [
 		"Walls: a dragged wall closes against the building, wall, cliff or rocks it was aimed at (no more one-cell holes by roofs), and its end piece joins the building in the picture.",
 	]},

@@ -255,12 +255,12 @@ func _run() -> void:
 		for cc in cs[3]:
 			all = all and g._own_wall_at(0, cc) != null
 		check(all == cs[4], "%s: %s" % [cs[0], "closed" if cs[4] else "left as it was"])
-	# a run that ends one short of another wall closes on it; a single piece adds nothing
+	# a run that ends one short of another wall keeps its gap (owner 2026-12-06); a single piece adds nothing
 	g.place_line(0, "wall", a + Vector2i(1, 20), a + Vector2i(8, 20), [])
 	g.place_line(0, "wall", a + Vector2i(10, 22), a + Vector2i(10, 22), [])
 	check(g._own_wall_at(0, a + Vector2i(10, 21)) == null, "a single piece is just that piece")
 	g.place_line(0, "wall", a + Vector2i(12, 20), a + Vector2i(10, 20), [])
-	check(_wall(a + Vector2i(9, 20)), "a run one short of another wall closes on it")
+	check(not _wall(a + Vector2i(9, 20)), "a run one short of another wall keeps its gap (the owner: a one-cell gap is a gap)")
 	# the ghost shows the closing cells before the click
 	c.begin_place("wall")
 	c.line_from = a + Vector2i(16, 2)
