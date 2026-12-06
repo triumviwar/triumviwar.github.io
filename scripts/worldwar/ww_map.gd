@@ -41,11 +41,17 @@ var _y := 1.3
 var skin := "-"                     # the painted sheet's prefix ("" the King's, "brass_", "chart_"); "-" = the drawn map
 var _paint := {}                    # the world painting's fit (empty: the drawn map)
 var _stripe := STRIPE
+## THE PAINTED SHEET UP CLOSE (docs/war_map_zoom.md): the world painting on a layer of its own under the map
+## (SheetLayer: bicubic + a light sharpen and paper grain when zoomed in), so zooming in no longer shows blocks.
+const SheetLayer := preload("res://scripts/campaign/sheet_layer.gd")
+var _sheet: SheetLayer
 
 
 func _ready() -> void:
 	clip_contents = true
 	mouse_filter = Control.MOUSE_FILTER_STOP
+	texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR     # (the project default is NEAREST, for the pixel art)
+	_sheet = SheetLayer.new(self)
 	token_r = 13.0 if Settings.pc() else 17.0
 	if skin == "-" and ResourceLoader.exists(PARCHMENT):
 		_ptex = load(PARCHMENT)
@@ -323,6 +329,11 @@ func town_screen(rid: String) -> Vector2:
 	return to_screen(_regions[rid]["at"]) if _regions.has(rid) else Vector2(-999, -999)
 
 
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_PREDELETE and _sheet:
+		_sheet.free_rid()
+
+
 func _process(dt: float) -> void:
 	_t += dt
 	if is_visible_in_tree() and (not targets.is_empty() or selected_army != ""):
@@ -335,7 +346,12 @@ func _draw() -> void:
 	var font := UiStyle.body_font()
 	var bold := UiStyle.bold_font()
 	var painted := not _paint.is_empty()
-	draw_rect(Rect2(Vector2.ZERO, size), Color(0.8, 0.74, 0.6) if not painted else Color(0.16, 0.13, 0.1))
+	if painted and _sheet:
+		_sheet.draw(size, Color(0.16, 0.13, 0.1), _ptex, Rect2(to_screen(Vector2.ZERO), _ptex.get_size() * zoom))
+	else:
+		if _sheet:
+			_sheet.clear()
+		draw_rect(Rect2(Vector2.ZERO, size), Color(0.8, 0.74, 0.6) if not painted else Color(0.16, 0.13, 0.1))
 	if _ptex and not painted:
 		draw_texture_rect(_ptex, Rect2(Vector2.ZERO, size), false)
 	if not painted:
@@ -343,7 +359,7 @@ func _draw() -> void:
 	var xf := Transform2D(0.0, Vector2(zoom, zoom), 0.0, size * 0.5 - center * zoom)
 	var vis := Rect2(to_mapp(Vector2.ZERO), size / zoom)
 	draw_set_transform_matrix(xf)
-	if painted:
+	if painted and not _sheet:
 		draw_texture_rect(_ptex, world_rect(), false)
 	for it in _land:
 		if (it[2] as Rect2).intersects(vis):

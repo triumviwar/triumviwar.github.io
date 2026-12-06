@@ -126,6 +126,10 @@ static var territory := true
 const STRIPE_W := 14.0                 # a band's width in sheet pixels (every region's bands line up: one pattern)
 var _terr := {}
 var _terr_key := ""
+## THE PAINTED SHEET UP CLOSE (docs/war_map_zoom.md): the painting is drawn on a layer of its own under the map
+## (SheetLayer: bicubic + a light sharpen and paper grain when zoomed in), so zooming in no longer shows blocks.
+const SheetLayer := preload("res://scripts/campaign/sheet_layer.gd")
+var _sheet: SheetLayer
 
 
 static func make(skin_id := "parchment") -> WarMap:
@@ -137,6 +141,10 @@ static func make(skin_id := "parchment") -> WarMap:
 func _ready() -> void:
 	clip_contents = true
 	mouse_filter = Control.MOUSE_FILTER_STOP
+	# (the project's textures default to NEAREST for the pixel art: on the map that turned every scaled picture,
+	# mountains, seals, ships, the paper, into blocks; the painted sheet has its own layer)
+	texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+	_sheet = SheetLayer.new(self)
 	seal_r = 13.0 if Settings.pc() else 18.0
 	act = WarMapData.act()
 	var start := String(pending_cam.get("v", act.get("view", "")))
@@ -596,6 +604,11 @@ func pin_screen(pn: Dictionary) -> Vector2:
 	return to_screen(geo(pn["point"], String(pn["mission"]))) + Vector2(float(nd[0]), float(nd[1])) * k
 
 
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_PREDELETE and _sheet:
+		_sheet.free_rid()
+
+
 func _process(dt: float) -> void:
 	_t += dt
 	if is_visible_in_tree():
@@ -612,6 +625,8 @@ func _draw() -> void:
 	if painted != "" and _ptex:
 		_draw_painted(s, font)
 		return
+	if _sheet:
+		_sheet.clear()
 	draw_rect(Rect2(Vector2.ZERO, size), s["paper"])
 	var paper := _art_file(String(s.get("paper_art", "")))
 	if paper:
@@ -628,6 +643,7 @@ func _draw() -> void:
 	var px := 1.0 / zoom
 	var vis := Rect2(center - size * 0.5 / zoom, size / zoom).grow(2.0)
 	var base_tex: Texture2D = null
+	var fine := _fine_tiles(vis)          # (zoomed in: the finer land, THE WAR MAP UP CLOSE)
 	if String(s.get("base", "")) != "" and ResourceLoader.exists(String(s["base"])):
 		base_tex = load(String(s["base"]))
 	if base_tex:
@@ -643,30 +659,47 @@ func _draw() -> void:
 			draw_line(WarMapData.to_map(float(bd[0]), lat), WarMapData.to_map(float(bd[2]), lat), s["grid"], (2.0 if lat == 0 else 1.0) * px)
 			if style == "brass":
 				draw_line(WarMapData.to_map(float(bd[0]), lat) + Vector2(0, px), WarMapData.to_map(float(bd[2]), lat) + Vector2(0, px), Color(1, 0.9, 0.6, 0.10), px)
+		# zoomed in, finer degree lines between them, fainter (every 5, then every degree), only where they show
+		var minor := 1 if zoom >= 70.0 else 5 if zoom >= 14.0 and gstep > 5 else 0
+		if minor > 0:
+			var gc := Color(s["grid"], float((s["grid"] as Color).a) * 0.55)
+			var l0 := maxf(float(bd[0]), vis.position.x)
+			var l1 := minf(float(bd[2]), vis.end.x)
+			var ys := -WarMapData.to_map(0, 1).y         # (map y = -lat x ys)
+			var la0 := maxf(float(bd[1]), -vis.end.y / ys)
+			var la1 := minf(float(bd[3]), -vis.position.y / ys)
+			for lon in range(int(ceil(l0 / minor)) * minor, int(l1) + 1, minor):
+				if lon % gstep != 0:
+					draw_line(WarMapData.to_map(lon, la0), WarMapData.to_map(lon, la1), gc, px)
+			for lat in range(int(ceil(la0 / minor)) * minor, int(la1) + 1, minor):
+				if lat % gstep != 0:
+					draw_line(WarMapData.to_map(l0, lat), WarMapData.to_map(l1, lat), gc, px)
 		# the engraved coast lines out to sea, the nearest darkest (the chart: one pencil line)
 		var ralpha: Array = {"parchment": [0.42, 0.28, 0.16], "brass": [0.55, 0.36, 0.2], "chart": [0.3, 0.0, 0.0]}.get(style, [0.42, 0.28, 0.16])
-		for rp in _ripples:
+		for rp in (_ripples if fine.is_empty() else _fine_items(fine, "ripple")):
 			if float(ralpha[rp[1]]) <= 0.0:
 				continue
 			var pl: PackedVector2Array = rp[0]
 			var ink: Color = s["ink"]
 			ink.a = ralpha[rp[1]]
 			draw_polyline(pl, ink, 0.8 * px, true)
+		if not fine.is_empty():
+			_draw_fine_land(fine, s, style, px)
 		# the land: a wash on the sheet, a band along the shore
-		for it in _land:
+		for it in (_land if fine.is_empty() else []):
 			if not (it[1] as PackedInt32Array).is_empty():
 				RenderingServer.canvas_item_add_triangle_array(get_canvas_item(), it[1], it[0], PackedColorArray([s["land"]]))
 				RenderingServer.canvas_item_add_triangle_array(get_canvas_item(), it[1], it[0], PackedColorArray([s["empire"]]))
-		for it in _land:
+		for it in (_land if fine.is_empty() else []):
 			if not (it[2] as Rect2).intersects(vis):
 				continue
 			var c: PackedVector2Array = (it[0] as PackedVector2Array).duplicate()
 			c.append(c[0])
 			draw_polyline(c, s["shore"], 5.0 * px, true)
-		for it in _lakes:
+		for it in (_lakes if fine.is_empty() else []):
 			if not (it[1] as PackedInt32Array).is_empty():
 				RenderingServer.canvas_item_add_triangle_array(get_canvas_item(), it[1], it[0], PackedColorArray([s["sea"]]))
-		for r in _rivers:
+		for r in (_rivers if fine.is_empty() else []):
 			draw_polyline(r, s["river"], (2.0 if style == "chart" else 1.2) * px, true)
 		_draw_hills(s, px, vis)
 		if style == "parchment":
@@ -709,11 +742,16 @@ func _draw() -> void:
 			else:
 				draw_polyline(closed, hs["line"], (2.0 if style == "brass" else 1.6) * px, true)
 	if not base_tex:
-		for it in _land:
-			if not (it[2] as Rect2).intersects(vis):
-				continue
-			var c: PackedVector2Array = (it[0] as PackedVector2Array).duplicate()
-			c.append(c[0])
+		var coasts: Array = []
+		if fine.is_empty():
+			for it in _land:
+				if (it[2] as Rect2).intersects(vis):
+					var c: PackedVector2Array = (it[0] as PackedVector2Array).duplicate()
+					c.append(c[0])
+					coasts.append(c)
+		else:
+			coasts = _fine_items(fine, "coast")
+		for c in coasts:
 			if style == "brass":
 				# an engraved line: the cut dark, the light catching its lower lip
 				draw_polyline(c, Color(1, 0.92, 0.65, 0.35), 1.2 * px, true)
@@ -792,6 +830,65 @@ func _draw() -> void:
 		draw_string(font, r.position + Vector2(0, fs * 1.9), t2, HORIZONTAL_ALIGNMENT_CENTER, w, fs - 2, Color(s["ink"], 0.75))
 	_draw_frame(s, style)
 	_draw_clock_plate(s, style, font)
+
+
+## THE WAR MAP UP CLOSE (docs/war_map_zoom.md): past FINE_AT pixels a map unit the drawn map's coasts, shore, lakes
+## and rivers come from the finer land (FineLand, Natural Earth 1:10m) instead of the 1:50m outline, which turns into
+## long straight cuts that close. Only the tiles on screen; until all of them are read (a few a frame) the coarse land
+## stays. Returns the tiles to draw, or [] for the coarse land.
+const FINE_AT := 22.0
+const FineLand := preload("res://scripts/campaign/fine_land.gd")
+static var _fine_land: FineLand
+static var fine_on := true
+
+
+func _fine_tiles(vis: Rect2) -> Array:
+	if not fine_on or zoom < FINE_AT or painted != "":
+		return []
+	if _fine_land == null:
+		_fine_land = FineLand.new()
+	if not _fine_land.ok:
+		return []
+	var keys := _fine_land.keys_in(vis)
+	if not _fine_land.want(keys):
+		queue_redraw.call_deferred()      # (more tiles next frame)
+		return []
+	var out: Array = []
+	for k in keys:
+		out.append(_fine_land.get_tile(k))
+	return out
+
+
+## Every item of one kind in the tiles; ripples and rivers as [polyline, ring/rank], the rest as polylines.
+func _fine_items(tiles: Array, kind: String) -> Array:
+	var out: Array = []
+	for t in tiles:
+		for it in t.get(kind, []):
+			if kind == "ripple" or kind == "rivers":
+				out.append([it[1], it[0]])
+			else:
+				out.append(it)
+	return out
+
+
+## The finer land's wash, shore band, lakes and rivers (the coarse land's, drawn the same way).
+func _draw_fine_land(tiles: Array, s: Dictionary, style: String, px: float) -> void:
+	var ci := get_canvas_item()
+	for t in tiles:
+		for f in t["fill"]:
+			RenderingServer.canvas_item_add_triangle_array(ci, f[1], f[0], PackedColorArray([s["land"]]))
+			RenderingServer.canvas_item_add_triangle_array(ci, f[1], f[0], PackedColorArray([s["empire"]]))
+	for c in _fine_items(tiles, "coast"):
+		draw_polyline(c, s["shore"], 5.0 * px, true)
+	for t in tiles:
+		for f in t["lakes"]:
+			RenderingServer.canvas_item_add_triangle_array(ci, f[1], f[0], PackedColorArray([s["sea"]]))
+	for c in _fine_items(tiles, "lake_edge"):
+		draw_polyline(c, Color(s["coast"], 0.55), 0.9 * px, true)
+	for rv in _fine_items(tiles, "rivers"):
+		# (the great rivers a little bolder than the small ones that only show up close)
+		var w := (2.0 if style == "chart" else 1.2) * (1.0 if int(rv[1]) <= 3 else 0.75)
+		draw_polyline(rv[0], s["river"], w * px, true)
 
 
 ## The sheet under the map when there is no painted paper: the brass plate's brushed sheen, the chart's paper.
@@ -1015,9 +1112,12 @@ func _draw_flag(p: Vector2, h: String, name: String, s: Dictionary, font: Font) 
 
 ## The painted sheet: the painting, its marks and seals, their names, and the act's title in its cartouche.
 func _draw_painted(s: Dictionary, font: Font) -> void:
-	draw_rect(Rect2(Vector2.ZERO, size), Color(0.09, 0.07, 0.05))
 	var r := Rect2(to_screen(Vector2.ZERO), _ptex.get_size() * zoom)
-	draw_texture_rect(_ptex, r, false)
+	if _sheet:
+		_sheet.draw(size, Color(0.09, 0.07, 0.05), _ptex, r)
+	else:
+		draw_rect(Rect2(Vector2.ZERO, size), Color(0.09, 0.07, 0.05))
+		draw_texture_rect(_ptex, r, false)
 	if territory:
 		var tc := _terr_build()
 		draw_set_transform(to_screen(Vector2.ZERO), 0.0, Vector2(zoom, zoom))
