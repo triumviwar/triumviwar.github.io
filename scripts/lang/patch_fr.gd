@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.385": ["La mort du Cornemuseur est maintenant peinte de dos aussi : chaque musicien tombe dans une animation peinte sous tous les angles."],
 	"0.38.384": ["La mort du Cornemuseur est peinte sous quatre angles (sud, sud-est, est, nord-est) : il tombe, sa cornemuse à côté."],
 	"0.38.383": ["La mort du Fifre est peinte sous tous les angles : le fifre lui échappe des lèvres et il tombe."],
 	"0.38.382": ["La mort du Tambour est peinte sous tous les angles : touché, à genoux, il tombe et gît près de son tambour."],

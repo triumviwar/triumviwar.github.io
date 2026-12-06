@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.385": ["A morte do Gaiteiro agora também foi pintada de costas: todos os músicos da banda caem numa animação pintada em todas as vistas."],
 	"0.38.384": ["A morte do Gaiteiro foi pintada em quatro vistas (sul, sudeste, leste, nordeste): ele cai com a gaita de foles ao lado."],
 	"0.38.383": ["A morte do Pífaro foi pintada em todas as vistas: o pífaro voa da boca e ele cai."],
 	"0.38.382": ["A morte do Tambor foi pintada em todas as vistas: atingido, de joelhos, caindo, deitado com o tambor ao lado."],

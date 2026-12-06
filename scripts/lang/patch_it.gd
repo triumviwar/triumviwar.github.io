@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.385": ["La morte del Suonatore di cornamusa è ora dipinta anche di spalle: ogni musicista cade con un’animazione dipinta in ogni vista."],
 	"0.38.384": ["La morte del Suonatore di cornamusa è dipinta in quattro viste (sud, sud-est, est, nord-est): cade con la cornamusa accanto."],
 	"0.38.383": ["La morte del Pifferaio è dipinta in ogni vista: il piffero gli vola dalle labbra e cade."],
 	"0.38.382": ["La morte del Tamburino è dipinta in ogni vista: colpito, in ginocchio, cade e giace accanto al suo tamburo."],
