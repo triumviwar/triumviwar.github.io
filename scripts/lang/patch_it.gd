@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.408": ["Il computer della Covata non fa più avanti e indietro in difesa (esce, torna dalla Madre, riesce ogni pochi secondi): dopo una ritirata aspetta un chiaro vantaggio. Gli aiutanti d'artiglieria non contano più come esercito nel registro."],
 	"0.38.407": ["I portatori con un barile accanto a un carro della polvere pieno lo portano al carro più vicino che ha spazio, invece di restare fermi."],
 	"0.38.406": ["Il Moschettiere in piedi verso lo spettatore torna al vecchio disegno."],
 	"0.38.405": ["Il fumo non lampeggia più: lo smussamento del movimento del gioco mescolava due sbuffi diversi quando uno finiva, ora è spento per il fumo; gli sbuffi degli spari passano dolcemente da un'immagine all'altra e svaniscono, le nuvole dense non pulsano più, gli sbuffi che svaniscono non sbordano, e le grandi salve fanno sempre il loro fumo."],

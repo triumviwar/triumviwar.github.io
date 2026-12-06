@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.408", "items": [
+		"The Brood computer no longer see-saws its defence (out, back to the Mother, out again every few seconds): after pulling back it waits for a clear edge before going out again. Gun Crewmen are no longer counted as army in the match log.",
+	]},
 	{"v": "0.38.407", "items": [
 		"Haulers with a keg by a full Powder Wagon take it to another wagon that has room, nearest first, instead of standing about.",
 	]},

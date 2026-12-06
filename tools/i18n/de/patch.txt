@@ -1,4 +1,5 @@
 # Patch notes in German: <version>#<item> ;; text (items in the order of scripts/patch_notes.gd)
+0.38.408#0 ;; Der Brut-Computer pendelt in der Verteidigung nicht mehr hin und her (raus, zurück zur Mutter, wieder raus alle paar Sekunden): nach einem Rückzug wartet er auf einen klaren Vorteil. Geschützhelfer zählen im Matchprotokoll nicht mehr als Armee.
 0.38.407#0 ;; Träger mit einem Fass an einem vollen Pulverwagen bringen es zum nächsten Wagen mit Platz, statt herumzustehen.
 0.38.406#0 ;; Der Musketier, der zum Betrachter steht, hat wieder die alte Zeichnung.
 0.38.405#0 ;; Der Rauch blinkt nicht mehr: Die Bewegungsglättung des Spiels mischte beim Ende einer Wolke zwei verschiedene Wolken, sie ist für den Rauch jetzt aus; Schussrauch geht weich von Bild zu Bild und verblasst, dicke Wolken pulsieren nicht mehr, verblassende Wolken schießen nicht über, und große Salven machen immer ihren Rauch.

@@ -235,6 +235,8 @@ func snapshot() -> void:
 				continue
 			if u.is_worker():
 				workers += 1
+			elif u.kind == "gun_crewman":
+				continue          # (a helper sent out of a Foundry for a horse, not army: owner 2026-12-06)
 			else:
 				var ck := Defs.train_key(u.kind, u.armoured)     # (Guardsmen and Cuirassiers on their own)
 				counts[ck] = int(counts.get(ck, 0)) + 1
