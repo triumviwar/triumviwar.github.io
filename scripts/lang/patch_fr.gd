@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.389": ["La marche de la Tortue-Tertre vers vous, de dos et vers le nord-est est repeinte : plus nette, les pattes alternent, et de dos elle n’est plus écrasée."],
 	"0.38.388": ["La mort du cheval sans cavalier est peinte sous tous les angles : touché, ses jambes fléchissent et il roule sur le flanc, au lieu de commencer déjà à terre."],
 	"0.38.387": ["Le cheval sans cavalier qui broute, vu de face, est peint : il ne se retourne plus au milieu de l’animation."],
 	"0.38.386": ["L’ouvrier qui enterre un baril de poudre est peint de dos : il creuse, pose le baril et rebouche le trou."],

@@ -146,6 +146,7 @@ GRUB_SHEET_NE = "grub_harvest_ne_chatgpt.png"   # one row: NE
 # background. Their key is taken on a 3x3 median of the sheet (the noise does not pass the tolerance), islands smaller
 # than ISLAND source pixels are dropped (speckle), and the dark navy fringe JPEG leaves round the outline is peeled off
 # (FRINGE passes: an outline pixel that is dark and near the background goes).
+# (0.38.389: the S, NE and N walks are redrawn as PNGs: after this script run tools/import_mound_turtle_walk.py)
 JPEG_SHEETS = {"mound_turtle_s_walk_chatgpt.png", "mound_turtle_ne_walk_chatgpt.png", "mound_turtle_n_walk_chatgpt.png"}
 ISLAND = 60
 FRINGE = 3
