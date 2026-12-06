@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.384": ["Der Tod des Dudelsackspielers ist in vier Ansichten neu gemalt (Süd, Südost, Ost, Nordost): Er fällt, der Dudelsack neben ihm."],
 	"0.38.383": ["Der Tod des Pfeifers ist in jeder Ansicht neu gemalt: Die Pfeife fliegt ihm von den Lippen, und er fällt."],
 	"0.38.382": ["Der Tod des Trommlers ist in jeder Ansicht neu gemalt: getroffen, in die Knie, fallend, neben seiner Trommel liegend."],
 	"0.38.381": ["Der leichte Offizier zu Fuß lädt seine Pistole jetzt in einer gemalten Animation nach (Patrone, Pulver, Ladestock), statt still zu stehen."],
