@@ -129,6 +129,9 @@ func _run() -> void:
 		var foe: Unit = g._add_unit("raptor", 1, spot)
 		await _frames(2)
 		foe.position = spot
+		g.note_move(foe)          # (moved by hand: the unit grid must know, or units_near misses it)
+		await _frames(6)          # (the grid is rebuilt on the game's tick: a new unit is in it only after one)
+		foe.position = spot
 		foe.hit_clock = g.clock          # (busy: as in a fight)
 		g.refresh_fog()
 		check("an enemy by the hall, in sight: a raider", sp.sees(foe.position) and sp._threat() != Vector2.INF)
