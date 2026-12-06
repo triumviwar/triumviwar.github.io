@@ -220,13 +220,6 @@ func _run() -> void:
 			var cells: Array = main.menu_cells(vs, pc, 7)
 			var bad := cells.filter(func(p: Vector2) -> bool: return Rect2(p, bs).intersects(ko))
 			_check("%s %s: 7 cells clear of the cross" % [vs, "pc" if pc else "phone"], bad.is_empty() and cells.size() == 7, cells)
-			# (a group's heading pushes the grid down: still clear of the cross and compact)
-			var hcells: Array = main.menu_cells(vs, pc, 7, true)
-			var hbad := hcells.filter(func(p: Vector2) -> bool: return Rect2(p, bs).intersects(ko))
-			var hfar := Vector2.ZERO
-			for p in hcells:
-				hfar = hfar.max(p + bs)
-			_check("%s %s: 7 cells under a heading clear of the cross and compact" % [vs, "pc" if pc else "phone"], hbad.is_empty() and hcells.size() == 7 and hfar.x <= vs.x * 0.5 and hfar.y <= vs.y * 0.62, hfar / vs)
 			if not pc:
 				_check("%s phone: min size" % vs, bs.x >= main.MENU_MIN_MOBILE.x and bs.y >= main.MENU_MIN_MOBILE.y, bs)
 			var far := Vector2.ZERO

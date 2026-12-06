@@ -403,6 +403,8 @@ const MENU_BTN := Vector2(0.105, 0.085)
 const MENU_ORIGIN := Vector2(0.007, 0.115)
 const MENU_GAP := Vector2(0.008, 0.0225)
 const MENU_TITLE := Rect2(0.005, 0.005, 0.525, 0.09)
+## In a group the title keeps this share of the room above the grid, the group's name the rest (_layout_menu).
+const MENU_HEAD_SPLIT := 0.58
 ## The smallest a menu button may be (a phone: a thumb's size; the grid grows down and right to keep it).
 ## (Four columns since the TUTORIAL, 0.30: a little narrower than the three were, 120 and 150, so the grid still fits
 ## the sky at 1280 wide on a computer and stays compact on a phone; every label shrinks to fit: _fit_button_font.)
@@ -869,33 +871,37 @@ func _layout_menu() -> void:
 	var geo := menu_geometry(vs, pc)
 	var bs: Vector2 = geo[0]
 	var gap: Vector2 = geo[1]
-	var o: Vector2 = geo[2]           # (the grid's corner without a heading: the title box reaches down to it)
-	# the title: one line filling its box's width (or its height, whichever is tighter)
+	var o: Vector2 = geo[2]
+	# the title: one line filling its box's width (or its height, whichever is tighter); in a group it takes the top
+	# 58% of the room above the grid and the group's name the rest, so the grid stays where it is (a heading pushing it
+	# down sent the second row into the cross on 16:9 and BACK alone onto a third row)
 	if is_instance_valid(_menu_title):
 		var tr := Rect2(MENU_TITLE.position * vs, MENU_TITLE.size * vs)
 		tr.size.y = maxf(tr.size.y, o.y - tr.position.y - 6.0)    # (down to the grid when the buttons grew)
+		var hr := Rect2()
+		if head and is_instance_valid(_menu_head):
+			var room := o.y - tr.position.y - 4.0
+			tr.size.y = floorf(room * MENU_HEAD_SPLIT)
+			hr = Rect2(Vector2(tr.position.x + 2.0, tr.end.y), Vector2(MENU_COLS * bs.x + (MENU_COLS - 1) * gap.x, room - tr.size.y))
 		var f: Font = _menu_title.get_theme_font("font")
 		var w100 := f.get_string_size(_menu_title.text, HORIZONTAL_ALIGNMENT_LEFT, -1, 100).x
 		var sz := int(minf(100.0 * (tr.size.x - 12.0) / maxf(1.0, w100), 100.0 * tr.size.y / f.get_height(100)))
 		_menu_title.add_theme_font_size_override("font_size", maxi(sz, 16))
 		_menu_title.position = tr.position
 		_menu_title.size = tr.size
-	if head and is_instance_valid(_menu_head):
-		# the group's heading where the first row was, as wide as the grid's four columns (never over the cross: the
-		# cross lies lower), one line, its size fitting the room; the grid moves down under it
-		var hr := Rect2(o, Vector2(MENU_COLS * bs.x + (MENU_COLS - 1) * gap.x, menu_head_h(vs) - gap.y * 0.5))
-		var hf: Font = _menu_head.get_theme_font("font")
-		var hw := hf.get_string_size(_menu_head.text, HORIZONTAL_ALIGNMENT_LEFT, -1, 100).x
-		var hs := int(minf(100.0 * (hr.size.x - 12.0) / maxf(1.0, hw), 100.0 * hr.size.y / hf.get_height(100)))
-		_menu_head.add_theme_font_size_override("font_size", clampi(hs, 12, 44))
-		_menu_head.position = hr.position
-		_menu_head.size = hr.size
-		o.y += menu_head_h(vs)
+		if hr.size.y > 0.0:
+			# the group's name: one line as wide as the grid's four columns at most, its size fitting the room
+			var hf: Font = _menu_head.get_theme_font("font")
+			var hw := hf.get_string_size(_menu_head.text, HORIZONTAL_ALIGNMENT_LEFT, -1, 100).x
+			var hs := int(minf(100.0 * (hr.size.x - 12.0) / maxf(1.0, hw), 100.0 * hr.size.y / hf.get_height(100)))
+			_menu_head.add_theme_font_size_override("font_size", clampi(hs, 12, 44))
+			_menu_head.position = hr.position
+			_menu_head.size = hr.size
 	var ids: Array = []
 	for id in MENU_GROUPS.get(menu_group, []):
 		if menu_buttons.has(id):
 			ids.append(id)
-	var cells := menu_cells(vs, pc, ids.size(), head)
+	var cells := menu_cells(vs, pc, ids.size())
 	var bottom := o.y
 	for i in ids.size():
 		var b: Button = menu_buttons[ids[i]]
@@ -928,14 +934,11 @@ static func menu_keepout(vs: Vector2) -> Rect2:
 
 
 ## The corners of the first `n` grid cells in reading order (MENU_COLS a row) that don't touch the cross.
-## `head`: a group's heading sits over the grid, which starts lower (menu_head_h).
-static func menu_cells(vs: Vector2, pc: bool, n: int, head := false) -> Array[Vector2]:
+static func menu_cells(vs: Vector2, pc: bool, n: int) -> Array[Vector2]:
 	var geo := menu_geometry(vs, pc)
 	var bs: Vector2 = geo[0]
 	var gap: Vector2 = geo[1]
 	var o: Vector2 = geo[2]
-	if head:
-		o.y += menu_head_h(vs)
 	var ko := menu_keepout(vs)
 	var out: Array[Vector2] = []
 	var i := 0
@@ -945,11 +948,6 @@ static func menu_cells(vs: Vector2, pc: bool, n: int, head := false) -> Array[Ve
 			out.append(p)
 		i += 1
 	return out
-
-
-## How far a group's heading pushes the grid down (6.5% of the screen's height, at least 40: its line and a gap).
-static func menu_head_h(vs: Vector2) -> float:
-	return floorf(maxf(0.065 * vs.y, 40.0))
 
 
 ## The grid on a screen of size `vs`: [button size, gap, first button's corner] (slot i at o + (i % MENU_COLS,

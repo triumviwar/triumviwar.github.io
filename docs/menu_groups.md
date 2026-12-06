@@ -13,9 +13,11 @@ online"; few buttons on the first page, at most two taps to anything):**
 - EXTRAS: REPLAYS · EDITOR · ACHIEVEMENTS · BACK.
 - THE GROUP'S NAME over its buttons (owner 2026-12-06: "it would be interesting if we got the name of the menu we
   are in"): PLAY, MULTIPLAYER, EXTRAS, and nested PLAY › CAMPAIGN, PLAY › WORLD WAR, in the title's gold serif, smaller,
-  left-aligned where the first row of buttons was; the grid moves down by `Main.menu_head_h` (6.5% of the screen's height,
-  at least 40) and still flows round the cross. None on the top level. The words are the opening buttons' own, so no new
-  translations (PLAY is "PLAY THE GAME" in the other languages, JOGAR / JUGAR, as on its button). `Main.menu_heading`,
+  left-aligned between the title and the buttons. In a group the title takes 58% of the room above the grid
+  (`Main.MENU_HEAD_SPLIT`, so it is a little smaller there) and the name the rest: the grid stays exactly where it is
+  (pushing it down sent the second row into the cross on 16:9 and BACK alone onto a third row). None on the top level.
+  The words are the opening buttons' own, so no new translations (PLAY is "PLAY THE GAME" in the other languages,
+  JOGAR / JUGAR, as on its button). `Main.menu_heading`,
   `Main._menu_head`; checked in tools/test_menu_grid.gd.
 - Buttons 10.5% of the screen wide again (fewer a page). Tests: tools/test_menu_grid.gd; pictures tools/shot_menu_scheme.gd.
 
