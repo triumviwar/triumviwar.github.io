@@ -39,11 +39,28 @@ static func make(setup: Dictionary) -> WWWar:
 			for o in order:
 				if o != f:
 					extra = extra + (w.num("START_TWO", f, o, []) as Array)
+		# (a tuning override adds a start region: "START.<sides>.<side>.<region>:1"; the simulations' tune=)
+		for tk in w.d["tune"]:
+			var tp := String(tk).split(".")
+			if tp.size() == 4 and tp[0] == "START" and tp[1] == str(order.size()) and tp[2] == f and not extra.has(tp[3]):
+				extra = extra + [tp[3]]
 		for rid in WWRules.START[f] + extra:
 			w.d["regions"][rid]["owner"] = f
 			w.d["regions"][rid]["unrest"] = 0.0
 			if w.settled():
 				WWBuild.init_start(w.d["regions"][rid], rid, f, rid == WWRules.CAPITAL[f])
+				# (stage 1b: some start regions stand with more built: START_KIT by the number of sides)
+				var kit: Dictionary = w.num("START_KIT", str(order.size()), null, {})
+				var items: Array = (kit.get(rid, []) as Array).duplicate()
+				# (a tuning override names one: "KIT.<sides>.<region>.<chain>:<tier>")
+				for tk in w.d["tune"]:
+					var p := String(tk).split(".")
+					if p.size() == 4 and p[0] == "KIT" and p[1] == str(order.size()) and p[2] == rid:
+						items.append([p[3], int(w.d["tune"][tk])])
+				for it in items:
+					var reg: Dictionary = w.d["regions"][rid]
+					if WWBuild.has(reg, String(it[0])) == 0 and (reg["slots"] as Array).size() < WWBuild.slots_for(w.tier(rid)):
+						(reg["slots"] as Array).append({"b": String(it[0]), "t": int(it[1])})
 		# (achievements: the regions each side started with, and whether it ever lost one: NOT ONE CAPITAL)
 		if not w.d.has("home"):
 			w.d["home"] = {}

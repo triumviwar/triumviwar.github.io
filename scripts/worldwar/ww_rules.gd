@@ -19,6 +19,9 @@ const START_THIRD := {"crown": ["lyon", "lisbon"], "clockwork": ["vienna"], "bro
 ## In a TWO-SIDE war a side may start with more (START_TWO[side][its enemy]): the free land round each start decides a
 ## two-side war, and the Crown's (Europe, Africa, the sea from Lisbon) is the widest (docs/world_war_tune.md).
 const START_TWO := {"brood": {"crown": ["mato_grosso", "minas"]}}
+## STAGE 1B (rules version 4, docs/world_war_revamp.md): start regions that stand with more than their first building,
+## by the number of sides in the war ("3" / "2"): {region: [[chain, tier], ...]} (only where a slot is free).
+const START_KIT := {"3": {}, "2": {}}
 ## A side NOT in the war: its home lands (START) are free countries with ABSENT_GUARD times the usual militia (the
 ## Clockwork's: the free cities of the Empire, walled; the others' homes stand as any free land).
 const ABSENT_GUARD := {"clockwork": 3.0}
