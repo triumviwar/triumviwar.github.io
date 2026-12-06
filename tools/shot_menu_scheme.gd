@@ -11,6 +11,7 @@ func _initialize() -> void:
 	Settings.load_all()
 	if a.size() > 1:
 		Settings.language = a[1]
+		Loc.set_lang(a[1])      # (Settings.apply leaves the words as they were: set them too)
 	Settings.device = a[2] if a.size() > 2 else "pc"
 	Settings.apply()
 	DirAccess.make_dir_recursive_absolute(out)
