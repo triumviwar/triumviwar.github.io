@@ -1271,6 +1271,7 @@ var _reset_armed := false             # RESET SETTINGS pressed once: the next pr
 
 
 func show_settings(tab := "") -> void:
+	_match_music = false
 	if tab != "":
 		settings_tab = tab
 	if not SETTINGS_TABS.has(settings_tab):
@@ -1343,17 +1344,39 @@ func show_settings(tab := "") -> void:
 ## over the match (scripts/ui/hud.gd settings_requested). Single player the match is paused meanwhile (and goes on as it
 ## was when it closes); online it keeps running. BACK or Esc closes it, back to the match's MENU. The rows are the same
 ## (settings_rows); what only a new match picks up is dimmed with "(next match)", and what makes no sense mid-match
-## (RESET SETTINGS, the animation viewer, the patch notes, the music player: the MENU has its own) is left out.
+## (RESET SETTINGS, the animation viewer, the patch notes) is left out. SOUND's MUSIC PLAYER opens the in-match player
+## (show_music) on the same overlay; the MENU's MUSIC PLAYER opens it straight away (open_match_music).
 var _match_settings := false          # the Settings page is open over a match
 var _match_overlay: Control           # its page (over the HUD, under nothing)
 var _match_paused_by_us := false      # opening it paused the match (single player): closing it resumes
 var _match_smoke := -1                # the powder smoke level when it opened (changed: the match's smoke is rebuilt)
+var _match_music := false             # the overlay shows the music player (open_match_music / show_music)
+var _match_music_from := ""           # where its BACK goes: "menu" (the match MENU) or "settings" (Settings > SOUND)
 
 
 func open_match_settings(tab := "") -> void:
-	if game == null or game.hud == null:
+	if not _enter_match_overlay():
 		return
+	show_settings(tab)
+
+
+## The MUSIC PLAYER over a match (the match MENU's MUSIC PLAYER, or Settings > SOUND > MUSIC PLAYER in a match): the
+## same overlay as Settings, so the same rule for pausing (single player paused; online, spectating, a replay or a
+## finished match go on). Local only: online each player hears their own music.
+func open_match_music() -> void:
+	if not _enter_match_overlay():
+		return
+	_match_music_from = "menu"
+	show_music()
+
+
+## Open the overlay over the match (Settings or the music player): the HUD takes no input meanwhile, single player paused.
+func _enter_match_overlay() -> bool:
+	if game == null or game.hud == null:
+		return false
 	var hud = game.hud
+	if _match_settings:
+		return true                     # (already open: Settings -> MUSIC PLAYER)
 	_match_settings = true
 	hud.settings_open = true
 	_match_smoke = Settings.powder_smoke_level()
@@ -1361,7 +1384,7 @@ func open_match_settings(tab := "") -> void:
 	if not hud.paused and game.net == null and game.replay == null and not game.over:
 		hud.set_paused(true)
 		_match_paused_by_us = true
-	show_settings(tab)
+	return true
 
 
 func close_match_settings() -> void:
@@ -1370,6 +1393,8 @@ func close_match_settings() -> void:
 	_match_overlay = null
 	_settings_root = null
 	_match_settings = false
+	_match_music = false
+	_match_music_from = ""
 	_esc_button = null
 	if game == null or game.hud == null:
 		return
@@ -1637,8 +1662,11 @@ func settings_rows(tab: String) -> Array:
 				Settings.save_all()
 				show_settings()), "narrator_rate"))
 			rows.append(_hint("The narrator reads the computers' big decisions out loud while you watch them play (the AI STORY panel; N or its speaker mutes it). It uses your system's voices: without one for your language the story is text only."))
-			if not _match_settings:          # (in a match the MENU has its own music player)
-				rows.append(_tag(_choice_row("MUSIC PLAYER", "OPEN", func() -> void: show_music()), "music_player"))
+			# the music player (in a match too, over the match: playing, spectating, replays; owner 2026-12-06)
+			rows.append(_tag(_choice_row("MUSIC PLAYER", "OPEN", func() -> void:
+				if _match_settings:
+					_match_music_from = "settings"
+				show_music()), "music_player"))
 		"EXPERIMENTAL":
 			rows.append(_hint("Experiments being tried out. They apply from the next match."))
 			rows.append(_tag(_next_match(_toggle_row("TURNING GEARS (experiment)", func() -> bool: return Settings.gear_turn, func() -> void:
@@ -2087,19 +2115,36 @@ func show_menu_pictures() -> void:
 		grid.add_child(b)
 
 
+## The music player. On the main menu: how the match playlist is chosen, the ticks, and every piece to listen to
+## (a preview loops). In a match (open_match_music: over the match, playing, spectating or a replay): the same page with
+## PREVIOUS / NEXT and the music volume; a piece pressed plays as a picked piece (Music: PICKED-PIECE RULE: to its end,
+## then the music follows the match again), the overtures are left out (they belong to the main menu), and BACK goes
+## back where it was opened from. Local only: online each player hears their own music.
+var _music_scroll := 0                # the list's scroll, kept while the page builds itself again (a tick, a piece)
+
+
 func show_music() -> void:
-	var root := _page()
+	var in_match := _match_settings and game != null
+	var keep_scroll := _music_scroll if (_match_music if in_match else _music_page_open()) else 0
+	var root: Control
+	if in_match:
+		root = _settings_page()
+		_match_music = true
+	else:
+		root = _page()
+	var vw := get_viewport().get_visible_rect().size.x
 	var m := MarginContainer.new()
+	m.name = "MusicPlayer"
 	m.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	for side in ["left", "right"]:
-		m.add_theme_constant_override("margin_" + side, 60)
+		m.add_theme_constant_override("margin_" + side, 60 if vw >= 1400.0 else 24)
 	for side in ["top", "bottom"]:
-		m.add_theme_constant_override("margin_" + side, 18)
+		m.add_theme_constant_override("margin_" + side, 18 if not in_match else 12)
 	root.add_child(m)
 	var p := PanelContainer.new()
 	m.add_child(p)
 	var v := VBoxContainer.new()
-	v.add_theme_constant_override("separation", 10)
+	v.add_theme_constant_override("separation", 10 if not in_match else 8)
 	p.add_child(v)
 	var top := HBoxContainer.new()
 	top.add_theme_constant_override("separation", 12)
@@ -2119,17 +2164,51 @@ func show_music() -> void:
 		Sfx.play_any(["ui/click", "click"])
 		show_music())
 	top.add_child(mb)
-	var now := Music.me.now_playing()
-	v.add_child(UiStyle.text((Loc.t("Now playing: ") + now) if now != "" else Loc.t("Tap a piece to listen."), 16, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT))
+	var now_l := UiStyle.text("", 16, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT)
+	now_l.name = "NowPlaying"
+	now_l.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+	var now_text := func() -> String:
+		var now := Music.me.now_playing()
+		if now != "":
+			return Loc.t("Now playing: ") + Loc.t(now)
+		return Loc.t("Nothing playing: press a piece or NEXT.") if in_match else Loc.t("Tap a piece to listen.")
+	now_l.text = now_text.call()
+	v.add_child(now_l)
+	if in_match:
+		# PREVIOUS · play / pause and the bar · NEXT, then the music volume
+		var ctl := HBoxContainer.new()
+		ctl.name = "Controls"
+		ctl.add_theme_constant_override("separation", 10)
+		v.add_child(ctl)
+		var pv := _button("PREVIOUS", func() -> void:
+			Music.me.prev()
+			show_music())
+		pv.name = "Previous"
+		pv.custom_minimum_size = Vector2(150, 46)
+		pv.tooltip_text = "The piece before this one (this one from its start when it has played a while)"
+		ctl.add_child(pv)
+		var bar := _player_bar()
+		bar.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		ctl.add_child(bar)
+		var nx := _button("NEXT", func() -> void:
+			Music.me.skip()
+			show_music())
+		nx.name = "Next"
+		nx.custom_minimum_size = Vector2(150, 46)
+		nx.tooltip_text = "Back to the music that follows the match, with a new piece"
+		ctl.add_child(nx)
+		v.add_child(_tag(_volume_row("MUSIC VOLUME", "music"), "music"))
 	# THE TICKS (owner 2026-11-29): only ticked pieces play; three quick choices
-	var tk := HBoxContainer.new()
-	tk.add_theme_constant_override("separation", 10)
+	var tk := HFlowContainer.new()
+	tk.add_theme_constant_override("h_separation", 10)
+	tk.add_theme_constant_override("v_separation", 6)
 	v.add_child(tk)
 	tk.add_child(UiStyle.text("PLAY ONLY THE TICKED PIECES:", 15, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT, true))
 	for c in [["RECOMMENDED", "default"], ["ALL", "all"], ["NONE", "none"]]:
 		var which: String = c[1]
 		var b := Button.new()
 		b.text = c[0]
+		b.name = "Ticks_" + which
 		b.custom_minimum_size = Vector2(150, 40)
 		b.add_theme_font_size_override("font_size", 15)
 		b.tooltip_text = {"default": "Every ElevenLabs piece and the best of the rest", "all": "Every piece",
@@ -2139,11 +2218,14 @@ func show_music() -> void:
 			Sfx.play_any(["ui/click", "click"])
 			show_music())
 		tk.add_child(b)
-	v.add_child(_player_bar())
+	if not in_match:
+		v.add_child(_player_bar())
 	var scroll := ScrollContainer.new()
+	scroll.name = "List"
 	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	v.add_child(scroll)
+	scroll.get_v_scroll_bar().value_changed.connect(func(x: float) -> void: _music_scroll = int(x))
 	var cols := HBoxContainer.new()
 	cols.add_theme_constant_override("separation", 16)
 	cols.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -2157,26 +2239,57 @@ func show_music() -> void:
 		var fac := "clockwork" if f[0] == "clock" else String(f[0])
 		col.add_child(UiStyle.heading(f[1], 18, UiStyle.accent(fac).lightened(0.35)))
 		for stem in Music.all_pieces(f[0]):
-			col.add_child(_track_row(stem, titles.get(stem, stem), "battle" if String(stem).contains("_battle") else "peace"))
-	var ov := VBoxContainer.new()
-	ov.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	ov.add_theme_constant_override("separation", 6)
-	cols.add_child(ov)
-	ov.add_child(UiStyle.heading("OVERTURES", 18, UiStyle.TRIM))
-	for stem in Music.menu_pieces():
-		ov.add_child(_track_row(stem, titles.get(stem, stem), "menu"))
-	var camp: Array = Music.campaign_pieces()
-	if not camp.is_empty():
-		ov.add_child(UiStyle.heading("CAMPAIGN", 18, UiStyle.TRIM))
-		for stem in camp:
+			col.add_child(_track_row(stem, titles.get(stem, stem), "battle" if String(stem).contains("_battle") else "peace", in_match))
+	if not in_match:
+		var ov := VBoxContainer.new()
+		ov.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		ov.add_theme_constant_override("separation", 6)
+		cols.add_child(ov)
+		ov.add_child(UiStyle.heading("OVERTURES", 18, UiStyle.TRIM))
+		for stem in Music.menu_pieces():
 			ov.add_child(_track_row(stem, titles.get(stem, stem), "menu"))
-	var back := _button("BACK", func() -> void:
-		Music.me.menu()
-		show_settings())
+		var camp: Array = Music.campaign_pieces()
+		if not camp.is_empty():
+			ov.add_child(UiStyle.heading("CAMPAIGN", 18, UiStyle.TRIM))
+			for stem in camp:
+				ov.add_child(_track_row(stem, titles.get(stem, stem), "menu"))
+	var back_text := "BACK"
+	if in_match:
+		back_text = "BACK TO SETTINGS" if _match_music_from == "settings" else "BACK TO THE MATCH"
+	var back := _button(back_text, func() -> void:
+		if not in_match:
+			Music.me.menu()
+			show_settings()
+		elif _match_music_from == "settings":
+			show_settings("SOUND")
+		else:
+			close_match_settings())
+	back.name = "Back"
 	_set_back(back)          # (qa-click-sweep: Esc did nothing here and the phone's back asked to quit the game)
 	back.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
-	back.custom_minimum_size.x = 220
+	back.custom_minimum_size.x = 260
 	v.add_child(back)
+	(func() -> void:
+		if is_instance_valid(scroll):
+			scroll.scroll_vertical = keep_scroll).call_deferred()
+	if in_match:
+		# the piece changes by itself (the fight heats up, a piece ends): the page follows it
+		var seen := [Music.me.current_stem()]
+		var tm := Timer.new()
+		tm.wait_time = 0.5
+		tm.autostart = true
+		tm.timeout.connect(func() -> void:
+			if not is_instance_valid(Music.me) or not _match_music:
+				return
+			if Music.me.current_stem() != seen[0]:
+				seen[0] = Music.me.current_stem()
+				show_music())
+		v.add_child(tm)
+
+
+## The main menu's music page is the one showing (its scroll is kept while it builds itself again).
+func _music_page_open() -> bool:
+	return is_instance_valid(menu) and menu.find_child("MusicPlayer", true, false) != null
 
 
 ## Play / pause and a bar to scrub through the piece that is playing.
@@ -2228,7 +2341,8 @@ func _player_bar() -> Control:
 	return h
 
 
-func _track_row(stem: String, title: String, mood: String) -> Control:
+## One piece of the music player: its name (pressed: plays it) and its tick. in_match: a picked piece of the match.
+func _track_row(stem: String, title: String, mood: String, in_match := false) -> Control:
 	var h := HBoxContainer.new()
 	h.add_theme_constant_override("separation", 6)
 	var play := Button.new()
@@ -2244,7 +2358,10 @@ func _track_row(stem: String, title: String, mood: String) -> Control:
 	if Music.me._current == stem:
 		UiStyle.chosen(play)
 	play.pressed.connect(func() -> void:
-		Music.me.preview(stem)
+		if in_match:
+			Music.me.play_picked(stem)
+		else:
+			Music.me.preview(stem)
 		show_music())
 	h.add_child(play)
 	if Music.tickable().has(stem):
@@ -3402,6 +3519,9 @@ func _notification(what: int) -> void:
 		if ask_open():
 			_ask.queue_free()        # (a question open: back says NO)
 			return
+		if _match_settings and is_instance_valid(_esc_button) and _esc_button.is_visible_in_tree():
+			_esc_button.pressed.emit()        # (Settings or the music player over a match: back to where it came from)
+			return
 		if not menu_back():
 			ask("Quit the game?", "YES, QUIT", func() -> void: quit_game())      # (asked first, the match saved on YES: player-comforts)
 		return
@@ -3673,8 +3793,11 @@ func start(cfg: Dictionary = {}) -> void:
 	game.hud = hud
 	ui_layer.add_child(hud)
 	hud.settings_requested.connect(func() -> void: open_match_settings())
+	hud.music_requested.connect(func() -> void: open_match_music())
 	hud.settings_back.connect(func() -> void:
-		if _match_settings:
+		if _match_music and _match_music_from == "settings":
+			show_settings("SOUND")          # (Esc on the music player opened from Settings: back to Settings > SOUND)
+		elif _match_settings:
 			close_match_settings())
 	hud.quit_requested.connect(func() -> void:
 		if watching:

@@ -8,6 +8,7 @@ signal save_requested              # the menu's SAVE (a campaign mission: Missio
 signal load_requested              # the menu's LOAD, after its question
 signal settings_requested          # the match MENU's SETTINGS (main.gd open_match_settings: the Settings page over the match)
 signal settings_back               # Esc while that page is open: back to the match MENU
+signal music_requested             # the match MENU's MUSIC PLAYER (main.gd open_match_music: the whole player over the match)
 
 const CARD_BTN := 52.0           # mobile: 4 x 3 (x1.5 interface scale: 78 px, still a thumb's width)
 const CARD_BTN_PC := 60.0        # computer: 4 x 3 with letter hotkeys
@@ -3017,7 +3018,8 @@ func _lay_wall_path(k: String, via: Array, end: Vector2i, queued: bool) -> void:
 
 # ------------------------------------------------------------------ menu and pause
 ## MENU (top right) opens the menu over the match, which runs on behind it: PAUSE / RESUME, the volume sliders, the
-## music player (MenuMusic: NEXT and every piece to pick), SURRENDER and QUIT TO MENU (online both asked twice),
+## music player (MenuMusic: PREVIOUS, NEXT and every piece to pick, when the screen is wide enough), MUSIC PLAYER (the
+## whole player over the match: main.gd open_match_music), SURRENDER and QUIT TO MENU (online both asked twice),
 ## BACK. PAUSE stops the match; online either player can pause, for both (NetSession: PAUSES each, PAUSE_MAX seconds
 ## at most, then a 3-2-1). While paused, with the menu closed, a small panel says so (online: who) with RESUME.
 
@@ -3061,6 +3063,7 @@ func _menu_list() -> Array:
 		{"label": "SOUND", "slider": "sound", "cb": func() -> void: pass},
 		{"label": "AMBIENCE", "slider": "ambience", "cb": func() -> void: pass},
 		{"label": "MINIMAP", "slider": "minimap", "cb": func() -> void: pass},
+		{"label": "MUSIC PLAYER", "cb": func() -> void: music_requested.emit()},    # (the whole music player over the match: playing, spectating, replays)
 		{"label": "SETTINGS", "cb": func() -> void: settings_requested.emit()},      # (the whole Settings page over the match)
 	]
 	if MissionSave.can_save(game) and not Campaign.ironman():
