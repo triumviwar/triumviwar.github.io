@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.386": ["Der Arbeiter, der ein Pulverfass vergräbt, ist von hinten gemalt: Er gräbt, senkt das Fass und schüttet das Loch zu."],
 	"0.38.385": ["Der Tod des Dudelsackspielers ist jetzt auch von hinten gemalt: Jeder Musiker fällt in jeder Ansicht in einer gemalten Animation."],
 	"0.38.384": ["Der Tod des Dudelsackspielers ist in vier Ansichten neu gemalt (Süd, Südost, Ost, Nordost): Er fällt, der Dudelsack neben ihm."],
 	"0.38.383": ["Der Tod des Pfeifers ist in jeder Ansicht neu gemalt: Die Pfeife fliegt ihm von den Lippen, und er fällt."],

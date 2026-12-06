@@ -20,6 +20,7 @@ python3 tools/import_labourer_hoe.py   # labourer farm swing: the redraw's picka
 python3 tools/import_labourer_gait.py   # labourer side/diagonal gait (e, se, ne walk / carry / keg): legs rebuilt per frame (after the hoe)
 python3 tools/import_labourer_v2.py     # labourer round 2 (death, keg death, bury, idle, walk): LAST of the labourer passes, the gait
                                          # pass above rewrites walk e/se/ne from its snapshot and this one rebuilds them on the new body
+python3 tools/import_labourer_bury_n.py   # bury from behind painted by ChatGPT (0.38.386), after import_labourer_v2
 # RETIRED 2026-11-03: the s / se walks are the owner's ChatGPT v4 sheets now (import_labourer_v2.py), no squeezed east legs
 # python3 tools/import_labourer_stride.py
 python3 tools/import_labourer_carry_legs.py   # carry / carry_keg: the new walk's legs under the sack / keg bodies (after v2)
