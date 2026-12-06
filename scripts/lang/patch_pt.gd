@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.394": ["Menu principal: um grupo aberto mostra o nome sob o título (JOGAR, MULTIJOGADOR, EXTRAS; JOGAR › CAMPANHA, JOGAR › GUERRA MUNDIAL)."],
 	"0.38.393": ["Espectador: câmera e visão são duas escolhas (livre ou presa num jogador; tudo ou só o que ele vê), teclas L e V; a câmera que segue só mostra o que aquele jogador vê; assistindo, o cursor é o de latão neutro; as farpas dos cursores da Ninhada são verdes."],
 	"0.38.392": ["Pintura do menu principal: o escudo redondo do soldado de corda está inteiro de novo, com a lâmina da espada passando na frente."],
 	"0.38.391": ["O Desafiante Tirano correndo de costas e o Desafiante Venenoso andando para o nordeste foram pintados de novo: as pernas dão passadas e a cauda balança."],

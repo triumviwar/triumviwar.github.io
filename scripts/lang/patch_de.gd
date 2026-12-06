@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.394": ["Hauptmenü: Eine geöffnete Gruppe zeigt ihren Namen unter dem Titel (SPIELEN, MEHRSPIELER, EXTRAS; SPIELEN › KAMPAGNE, SPIELEN › WELTKRIEG)."],
 	"0.38.393": ["Zuschauen: Kamera und Sicht sind zwei Wahlen (frei oder auf einen Spieler festgelegt; alles oder nur, was er sieht), Tasten L und V; die Folgekamera zeigt nur, was dieser Spieler sieht; beim Zuschauen der neutrale Messingcursor; die Widerhaken der Brut-Cursor sind grün."],
 	"0.38.392": ["Hauptmenü-Gemälde: Der Rundschild des Uhrwerksoldaten ist wieder ganz, die Klinge kreuzt davor."],
 	"0.38.391": ["Der Tyrann-Herausforderer, der von dir wegrennt, und der Gift-Herausforderer auf dem Weg nach Nordosten sind neu gemalt: Die Beine schreiten, der Schwanz schwingt."],

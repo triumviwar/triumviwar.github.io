@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.394": ["Menu principale: un gruppo aperto mostra il suo nome sotto il titolo (GIOCA, MULTIGIOCATORE, EXTRA; GIOCA › CAMPAGNA, GIOCA › GUERRA MONDIALE)."],
 	"0.38.393": ["Spettatore: telecamera e visione sono due scelte (libera o bloccata su un giocatore; tutto o solo ciò che vede), tasti L e V; la telecamera che segue mostra solo ciò che quel giocatore vede; guardando, il cursore neutro d'ottone; le punte dei cursori della Covata sono verdi."],
 	"0.38.392": ["Dipinto del menu principale: lo scudo rotondo del soldato a molla è di nuovo intero, con la lama che gli passa davanti."],
 	"0.38.391": ["Lo Sfidante Tiranno che corre di spalle e lo Sfidante Velenoso che cammina verso nord-est sono ridipinti: le zampe avanzano e la coda oscilla."],

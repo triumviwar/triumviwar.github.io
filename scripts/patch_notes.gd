@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.394", "items": [
+		"Main menu: an open group shows its name under the title (PLAY, MULTIPLAYER, EXTRAS; PLAY › CAMPAIGN, PLAY › WORLD WAR).",
+	]},
 	{"v": "0.38.393", "items": [
 		"Spectating: the camera and the vision are two choices now (free or locked on a player; everything or only what they see), keys L and V; the follow camera only shows what that player can see; watching uses the neutral brass cursor; the Brood cursors' barbs are green.",
 	]},
