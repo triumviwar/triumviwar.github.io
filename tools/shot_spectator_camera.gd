@@ -3,7 +3,8 @@ extends SceneTree
 ## seconds, then the four views (free / locked x all vision / theirs), each with the VIEW list open.
 ##   xvfb-run -a godot --rendering-driver opengl3 --resolution 1280x720 --fixed-fps 30 --script res://tools/shot_spectator_camera.gd -- \
 ##       out:/abs/dir [at:300] [lang:en]
-## Writes <out>/view_free_all.png, view_free_theirs.png, view_locked_all.png, view_locked_theirs.png.
+## Writes <out>/view_free_all.png, view_free_theirs.png, view_locked_all.png, view_locked_theirs.png (kept in
+## docs/shots/spectator_camera/ as .jpg, with cursors.png: the Brood cursors before / after and the watching set).
 var main: Node
 var out := "/tmp/spectator_camera_shots"
 var at := 300.0
