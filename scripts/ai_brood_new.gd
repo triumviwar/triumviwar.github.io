@@ -4436,6 +4436,15 @@ const SMALL_HARASS := 250.0         # (value: up to three Clock Soldiers or Musk
 var _def: Array = []                # the defence squad
 var _def_at := Vector2.INF          # where it fights (the group it was sent at)
 var _rally := Vector2.INF           # where the army at home gathers and holds
+## NO SEE-SAW (the owner's game 2026-12-06, Border March: from 10:00 the defence flipped every 2-5 s between "defends
+## with" and "pulls its defenders back", the army walking to and fro): after a pull back, for PULL_HOLD s a new squad
+## away from the Mother only goes out at PULL_EDGE x the enemy (it went back out at 0.8x what it had just left at 1.0x),
+## and an enemy counts as "at the Mother" out to 18 tiles (14 before) so one hovering at the edge stops flipping the rule.
+## Switch `nosee:off`.
+const PULL_HOLD := 15.0
+const PULL_EDGE := 1.3
+var nosee_on := not OS.get_cmdline_user_args().has("nosee:off")
+var _pulled_t := -999.0
 
 
 func _def_on() -> bool:
@@ -4538,7 +4547,7 @@ func _nb_defend(q: Unit, army: Array) -> bool:
 		return _nb_defend_riders(q, army, group)          # (brood-anti-riders: mostly riders: guard the grubs, no chase)
 	var at := _mid(group)
 	var e := _value_of(group)
-	var at_mother := at.distance_to(_qp(q)) < 14.0 * Defs.TILE
+	var at_mother := at.distance_to(_qp(q)) < (18.0 if nosee_on and _def_on() else 14.0) * Defs.TILE
 	var air := group.any(func(f) -> bool: return (f as Unit).is_air())
 	var avail := army.filter(func(u: Unit) -> bool: return u.moult_t < 0.0 and not held.has(u) and (u.kind != "hatchlings" or air))
 	if _def_on():
@@ -4582,6 +4591,7 @@ func _nb_defend(q: Unit, army: Array) -> bool:
 			say("pulls its defenders back to the Mother: %d against %d" % [int(_value_of(_def)), int(e)])
 			_rally = _nb_fallback(q, at)
 			_nb_stand_down(q)
+			_pulled_t = game.clock
 			return true
 		for u in _def:
 			var cu := u as Unit
@@ -4607,7 +4617,7 @@ func _nb_defend(q: Unit, army: Array) -> bool:
 			if f and not BroodRoot.in_cocoon(f) and not BroodResearch.busy(f) and not _wave.has(f) and game.clock - float(_sire_home_t.get(f, -999.0)) > 40.0 \
 					and not _nb_sire_stays(q, f):
 				squad.append(f)       # (the Tyrant Sire: 1,000 health, a terrible bite; he roots again after)
-	elif at_mother or _fight_wins(avail, group, 0.8):
+	elif at_mother or _fight_wins(avail, group, PULL_EDGE if nosee_on and game.clock - _pulled_t < PULL_HOLD else 0.8):
 		squad = avail
 		if at_mother and _nb_sires_needed(q) and not group.all(func(o) -> bool: return is_rider(o)):
 			for fk in BroodNew.FATHERS:

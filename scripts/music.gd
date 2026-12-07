@@ -464,6 +464,10 @@ func play(track: String, loop := false) -> void:
 	if track == _current or track == "":
 		return
 	_current = track
+	if _faction != "" and not _preview and (_history.is_empty() or _history.back() != track):
+		_history.append(track)          # (PREVIOUS in the in-match player)
+		if _history.size() > HISTORY_MAX:
+			_history.pop_front()
 	var stream := _stream(track)
 	if stream == null:
 		# on the web the piece is still downloading: the old one plays on until it arrives
@@ -541,6 +545,36 @@ func play_picked(track: String) -> void:
 	picked = true
 	_current = ""
 	play(track)
+
+
+## PREVIOUS (the in-match music player, ui/menu_music.gd and main.gd show_music): more than PREV_RESTART seconds into
+## the piece, it starts again; otherwise the piece heard before this one in the match plays, as a picked piece
+## (PICKED-PIECE RULE: to its end, then the music follows the match again). True if something happened.
+const HISTORY_MAX := 30
+const PREV_RESTART := 5.0
+var _history: Array = []   # the pieces heard in this match, oldest first (the last one is the one playing)
+
+
+func prev() -> bool:
+	if _faction == "":
+		return false
+	if _a.stream != null and track_pos() > PREV_RESTART:
+		seek_to(0.0)
+		return true
+	var list := player_pieces()
+	var h := _history.duplicate()
+	while h.size() >= 2:
+		h.pop_back()                         # (the piece playing, then any that can't be picked)
+		var p: String = h.back()
+		if list.has(p):
+			h.pop_back()                     # (play_picked puts it back as the newest)
+			_history = h
+			play_picked(p)
+			return true
+	if _a.stream != null:
+		seek_to(0.0)                         # (nothing earlier: this one from its start)
+		return true
+	return false
 
 
 ## NEXT: the automatic music's next piece for the fight as it is (it ends a picked piece too).
@@ -641,6 +675,7 @@ func match_started(faction: String, enemies: Array = [], open := "") -> void:
 	heat = 0.0
 	_current = ""
 	_recent.clear()
+	_history.clear()
 	_skirmish = false
 	play(open if open != "" and has_piece(open) else _next("open"))
 	# on the web: fetch the end-of-match stings and a fighting piece ahead of time

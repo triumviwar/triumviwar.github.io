@@ -387,6 +387,10 @@ const MENU_GROUPS := {
 	"ww": ["worldwar", "ww_online", "back"],
 }
 ## A group's BACK goes to its parent; the button that opened a group takes the focus there (keyboard).
+## The green button's first choice in each group, before the player has pressed anything there.
+const MENU_SUGGESTED := {"": "g_play", "play": "skirmish", "camp": "campaign", "ww": "worldwar"}
+## Never remembered as the green button (BACK and EXIT stay red; CONTINUE, when there is a match to go back to, is the green one itself).
+const MENU_NOT_REMEMBERED := ["back", "exit", "continue"]
 const MENU_PARENT := {"play": "", "multi": "", "extras": "", "camp": "play", "ww": "play"}
 const MENU_OPENER := {"play": "g_play", "multi": "g_multi", "extras": "g_extras", "camp": "g_camp", "ww": "g_ww"}
 ## The group shown ("" = the top level; "play", "multi", "extras").
@@ -403,6 +407,8 @@ const MENU_BTN := Vector2(0.105, 0.085)
 const MENU_ORIGIN := Vector2(0.007, 0.115)
 const MENU_GAP := Vector2(0.008, 0.0225)
 const MENU_TITLE := Rect2(0.005, 0.005, 0.525, 0.09)
+## In a group the title keeps this share of the room above the grid, the group's name the rest (_layout_menu).
+const MENU_HEAD_SPLIT := 0.58
 ## The smallest a menu button may be (a phone: a thumb's size; the grid grows down and right to keep it).
 ## (Four columns since the TUTORIAL, 0.30: a little narrower than the three were, 120 and 150, so the grid still fits
 ## the sky at 1280 wide on a computer and stays compact on a phone; every label shrinks to fit: _fit_button_font.)
@@ -414,6 +420,9 @@ var _menu_grid: Control
 ## The button Esc / the phone's back / the browser's back presses on this page (null: none, e.g. the main menu).
 var _esc_button: Button
 var _menu_title: Label
+## The open group's name over its buttons ("PLAY", "PLAY › CAMPAIGN"; the owner 2026-12-06: "it would be interesting
+## if we got the name of the menu we are in"). None on the top level.
+var _menu_head: Label
 var _menu_note: Label
 ## A browser: no EXIT (tools/test_menu_grid.gd sets it to check that).
 var menu_web := OS.has_feature("web")
@@ -440,6 +449,22 @@ func show_menu() -> void:
 	title.add_theme_constant_override("shadow_outline_size", 10)
 	root.add_child(title)
 	_menu_title = title
+	_menu_head = null
+	if menu_group != "":
+		var head := UiStyle.heading(menu_heading(menu_group), 28, UiStyle.TRIM)
+		head.name = "MenuHeading"
+		head.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED     # (already translated: menu_heading)
+		head.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
+		head.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+		head.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		head.add_theme_constant_override("outline_size", 6)
+		head.add_theme_color_override("font_outline_color", Color(0.05, 0.04, 0.03, 0.9))
+		head.add_theme_color_override("font_shadow_color", Color(0, 0, 0, 0.75))
+		head.add_theme_constant_override("shadow_offset_x", 2)
+		head.add_theme_constant_override("shadow_offset_y", 3)
+		head.add_theme_constant_override("shadow_outline_size", 8)
+		root.add_child(head)
+		_menu_head = head
 	_menu_grid = Control.new()
 	_menu_grid.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	_menu_grid.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -457,11 +482,21 @@ func show_menu() -> void:
 		_menu_note = old
 	if not MENU_GROUPS.has(menu_group):
 		menu_group = ""
+	# THE GREEN BUTTON (owner 2026-12-06): the suggested choice at first, then the last one pressed in this group
+	var green := String(Settings.menu_last.get(menu_group, MENU_SUGGESTED.get(menu_group, "")))
 	for id in MENU_GROUPS[menu_group]:
 		var b := _menu_button(id, save, pc)
 		if b != null:
 			menu_buttons[id] = b
 			_menu_grid.add_child(b)
+			if id in MENU_NOT_REMEMBERED or b.disabled:
+				continue
+			if id == green and not menu_buttons.has("continue"):
+				UiStyle.primary(b)
+			var grp := menu_group
+			b.pressed.connect(func() -> void:
+				Settings.menu_last[grp] = id
+				Settings.save_all(), CONNECT_ONE_SHOT)
 	if menu_group != "":
 		_set_back(menu_buttons.get("back"))      # (Esc / the phone's back / the browser's back: up to the top level)
 	if _menu_kbd:
@@ -598,7 +633,6 @@ func _menu_button(id: String, save: Dictionary, pc: bool) -> Button:
 			# key, more-languages)
 			if Loc.lang != "en":
 				b.text = Loc.t("PLAY THE GAME")
-			UiStyle.primary(b)
 			b.set_meta("fs", 24 if pc else 26)
 		"g_multi":
 			b = _button("MULTIPLAYER", func() -> void: _menu_enter("multi"))
@@ -632,10 +666,8 @@ func _menu_button(id: String, save: Dictionary, pc: bool) -> Button:
 			b = _button("PLAY ALONE", func() -> void:
 				CampaignMenu.friend = false
 				show_campaign())
-			UiStyle.primary(b)
 		"skirmish":
 			b = _button("SKIRMISH", func() -> void: show_skirmish())
-			UiStyle.primary(b)
 			b.set_meta("fs", 24 if pc else 26)
 		"online":
 			b = _button("UNRANKED", func() -> void: show_online())
@@ -660,7 +692,7 @@ func _menu_button(id: String, save: Dictionary, pc: bool) -> Button:
 			b.text = Loc.t("CONTINUE  (%s, %d:%02d)") % [Loc.t(" vs ").join(facs), secs / 60, secs % 60]
 			b.text = b.text.replace("  (", "\n(")
 			b.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
-			UiStyle.primary(b, Color("#2f6a8a"))
+			UiStyle.primary(b)      # (green: a match to go back to is what PLAY offers first, owner 2026-12-06)
 			b.add_theme_font_override("font", UiStyle.bold_font())
 			b.set_meta("fs", 15 if pc else 17)
 		"settings":
@@ -669,7 +701,6 @@ func _menu_button(id: String, save: Dictionary, pc: bool) -> Button:
 			b = _button("ACHIEVEMENTS", func() -> void: show_achievements())
 		"worldwar":
 			b = _button("ON THIS DEVICE", func() -> void: WWPage.show_setup(self))      # (the world war mode: scripts/worldwar/)
-			UiStyle.primary(b)
 		"tournament":
 			b = _button("TOURNAMENTS", func() -> void: TournamentPage.show_home(self))      # (scripts/tournament/, docs/tournament.md)
 		"exit":
@@ -700,6 +731,17 @@ func _menu_enter(group: String) -> void:
 	_menu_from = String(MENU_OPENER.get(menu_group, "")) if MENU_PARENT.has(menu_group) and group == MENU_PARENT[menu_group] else ""
 	menu_group = group
 	show_menu()
+
+
+## A group's name as its heading shows it, translated: its parents first ("PLAY › CAMPAIGN"). The words are the
+## buttons' own that opened it (PLAY is "PLAY THE GAME" in the other languages, as on its button).
+func menu_heading(group: String) -> String:
+	var names := {"play": "PLAY THE GAME", "multi": "MULTIPLAYER", "extras": "EXTRAS", "camp": "CAMPAIGN", "ww": "WORLD WAR"}
+	if not names.has(group):
+		return ""
+	var own := "PLAY" if group == "play" and Loc.lang == "en" else Loc.t(names[group])
+	var parent := String(MENU_PARENT.get(group, ""))
+	return own if parent == "" else menu_heading(parent) + "  ›  " + own
 
 
 ## The main menu's button `id` on screen, its group opened first (tests and playtest drivers: the buttons of
@@ -835,20 +877,36 @@ func _layout_menu() -> void:
 	var vs := _menu_grid.size
 	if vs.x < 10.0:
 		vs = get_viewport().get_visible_rect().size
+	var head := menu_group != ""
 	var geo := menu_geometry(vs, pc)
 	var bs: Vector2 = geo[0]
 	var gap: Vector2 = geo[1]
 	var o: Vector2 = geo[2]
-	# the title: one line filling its box's width (or its height, whichever is tighter)
+	# the title: one line filling its box's width (or its height, whichever is tighter); in a group it takes the top
+	# 58% of the room above the grid and the group's name the rest, so the grid stays where it is (a heading pushing it
+	# down sent the second row into the cross on 16:9 and BACK alone onto a third row)
 	if is_instance_valid(_menu_title):
 		var tr := Rect2(MENU_TITLE.position * vs, MENU_TITLE.size * vs)
 		tr.size.y = maxf(tr.size.y, o.y - tr.position.y - 6.0)    # (down to the grid when the buttons grew)
+		var hr := Rect2()
+		if head and is_instance_valid(_menu_head):
+			var room := o.y - tr.position.y - 4.0
+			tr.size.y = floorf(room * MENU_HEAD_SPLIT)
+			hr = Rect2(Vector2(tr.position.x + 2.0, tr.end.y), Vector2(MENU_COLS * bs.x + (MENU_COLS - 1) * gap.x, room - tr.size.y))
 		var f: Font = _menu_title.get_theme_font("font")
 		var w100 := f.get_string_size(_menu_title.text, HORIZONTAL_ALIGNMENT_LEFT, -1, 100).x
 		var sz := int(minf(100.0 * (tr.size.x - 12.0) / maxf(1.0, w100), 100.0 * tr.size.y / f.get_height(100)))
 		_menu_title.add_theme_font_size_override("font_size", maxi(sz, 16))
 		_menu_title.position = tr.position
 		_menu_title.size = tr.size
+		if hr.size.y > 0.0:
+			# the group's name: one line as wide as the grid's four columns at most, its size fitting the room
+			var hf: Font = _menu_head.get_theme_font("font")
+			var hw := hf.get_string_size(_menu_head.text, HORIZONTAL_ALIGNMENT_LEFT, -1, 100).x
+			var hs := int(minf(100.0 * (hr.size.x - 12.0) / maxf(1.0, hw), 100.0 * hr.size.y / hf.get_height(100)))
+			_menu_head.add_theme_font_size_override("font_size", clampi(hs, 12, 44))
+			_menu_head.position = hr.position
+			_menu_head.size = hr.size
 	var ids: Array = []
 	for id in MENU_GROUPS.get(menu_group, []):
 		if menu_buttons.has(id):
@@ -1271,6 +1329,7 @@ var _reset_armed := false             # RESET SETTINGS pressed once: the next pr
 
 
 func show_settings(tab := "") -> void:
+	_match_music = false
 	if tab != "":
 		settings_tab = tab
 	if not SETTINGS_TABS.has(settings_tab):
@@ -1343,17 +1402,39 @@ func show_settings(tab := "") -> void:
 ## over the match (scripts/ui/hud.gd settings_requested). Single player the match is paused meanwhile (and goes on as it
 ## was when it closes); online it keeps running. BACK or Esc closes it, back to the match's MENU. The rows are the same
 ## (settings_rows); what only a new match picks up is dimmed with "(next match)", and what makes no sense mid-match
-## (RESET SETTINGS, the animation viewer, the patch notes, the music player: the MENU has its own) is left out.
+## (RESET SETTINGS, the animation viewer, the patch notes) is left out. SOUND's MUSIC PLAYER opens the in-match player
+## (show_music) on the same overlay; the MENU's MUSIC PLAYER opens it straight away (open_match_music).
 var _match_settings := false          # the Settings page is open over a match
 var _match_overlay: Control           # its page (over the HUD, under nothing)
 var _match_paused_by_us := false      # opening it paused the match (single player): closing it resumes
 var _match_smoke := -1                # the powder smoke level when it opened (changed: the match's smoke is rebuilt)
+var _match_music := false             # the overlay shows the music player (open_match_music / show_music)
+var _match_music_from := ""           # where its BACK goes: "menu" (the match MENU) or "settings" (Settings > SOUND)
 
 
 func open_match_settings(tab := "") -> void:
-	if game == null or game.hud == null:
+	if not _enter_match_overlay():
 		return
+	show_settings(tab)
+
+
+## The MUSIC PLAYER over a match (the match MENU's MUSIC PLAYER, or Settings > SOUND > MUSIC PLAYER in a match): the
+## same overlay as Settings, so the same rule for pausing (single player paused; online, spectating, a replay or a
+## finished match go on). Local only: online each player hears their own music.
+func open_match_music() -> void:
+	if not _enter_match_overlay():
+		return
+	_match_music_from = "menu"
+	show_music()
+
+
+## Open the overlay over the match (Settings or the music player): the HUD takes no input meanwhile, single player paused.
+func _enter_match_overlay() -> bool:
+	if game == null or game.hud == null:
+		return false
 	var hud = game.hud
+	if _match_settings:
+		return true                     # (already open: Settings -> MUSIC PLAYER)
 	_match_settings = true
 	hud.settings_open = true
 	_match_smoke = Settings.powder_smoke_level()
@@ -1361,7 +1442,7 @@ func open_match_settings(tab := "") -> void:
 	if not hud.paused and game.net == null and game.replay == null and not game.over:
 		hud.set_paused(true)
 		_match_paused_by_us = true
-	show_settings(tab)
+	return true
 
 
 func close_match_settings() -> void:
@@ -1370,6 +1451,8 @@ func close_match_settings() -> void:
 	_match_overlay = null
 	_settings_root = null
 	_match_settings = false
+	_match_music = false
+	_match_music_from = ""
 	_esc_button = null
 	if game == null or game.hud == null:
 		return
@@ -1637,8 +1720,11 @@ func settings_rows(tab: String) -> Array:
 				Settings.save_all()
 				show_settings()), "narrator_rate"))
 			rows.append(_hint("The narrator reads the computers' big decisions out loud while you watch them play (the AI STORY panel; N or its speaker mutes it). It uses your system's voices: without one for your language the story is text only."))
-			if not _match_settings:          # (in a match the MENU has its own music player)
-				rows.append(_tag(_choice_row("MUSIC PLAYER", "OPEN", func() -> void: show_music()), "music_player"))
+			# the music player (in a match too, over the match: playing, spectating, replays; owner 2026-12-06)
+			rows.append(_tag(_choice_row("MUSIC PLAYER", "OPEN", func() -> void:
+				if _match_settings:
+					_match_music_from = "settings"
+				show_music()), "music_player"))
 		"EXPERIMENTAL":
 			rows.append(_hint("Experiments being tried out. They apply from the next match."))
 			rows.append(_tag(_next_match(_toggle_row("TURNING GEARS (experiment)", func() -> bool: return Settings.gear_turn, func() -> void:
@@ -2087,19 +2173,36 @@ func show_menu_pictures() -> void:
 		grid.add_child(b)
 
 
+## The music player. On the main menu: how the match playlist is chosen, the ticks, and every piece to listen to
+## (a preview loops). In a match (open_match_music: over the match, playing, spectating or a replay): the same page with
+## PREVIOUS / NEXT and the music volume; a piece pressed plays as a picked piece (Music: PICKED-PIECE RULE: to its end,
+## then the music follows the match again), the overtures are left out (they belong to the main menu), and BACK goes
+## back where it was opened from. Local only: online each player hears their own music.
+var _music_scroll := 0                # the list's scroll, kept while the page builds itself again (a tick, a piece)
+
+
 func show_music() -> void:
-	var root := _page()
+	var in_match := _match_settings and game != null
+	var keep_scroll := _music_scroll if (_match_music if in_match else _music_page_open()) else 0
+	var root: Control
+	if in_match:
+		root = _settings_page()
+		_match_music = true
+	else:
+		root = _page()
+	var vw := get_viewport().get_visible_rect().size.x
 	var m := MarginContainer.new()
+	m.name = "MusicPlayer"
 	m.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	for side in ["left", "right"]:
-		m.add_theme_constant_override("margin_" + side, 60)
+		m.add_theme_constant_override("margin_" + side, 60 if vw >= 1400.0 else 24)
 	for side in ["top", "bottom"]:
-		m.add_theme_constant_override("margin_" + side, 18)
+		m.add_theme_constant_override("margin_" + side, 18 if not in_match else 12)
 	root.add_child(m)
 	var p := PanelContainer.new()
 	m.add_child(p)
 	var v := VBoxContainer.new()
-	v.add_theme_constant_override("separation", 10)
+	v.add_theme_constant_override("separation", 10 if not in_match else 8)
 	p.add_child(v)
 	var top := HBoxContainer.new()
 	top.add_theme_constant_override("separation", 12)
@@ -2119,17 +2222,51 @@ func show_music() -> void:
 		Sfx.play_any(["ui/click", "click"])
 		show_music())
 	top.add_child(mb)
-	var now := Music.me.now_playing()
-	v.add_child(UiStyle.text((Loc.t("Now playing: ") + now) if now != "" else Loc.t("Tap a piece to listen."), 16, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT))
+	var now_l := UiStyle.text("", 16, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT)
+	now_l.name = "NowPlaying"
+	now_l.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+	var now_text := func() -> String:
+		var now := Music.me.now_playing()
+		if now != "":
+			return Loc.t("Now playing: ") + Loc.t(now)
+		return Loc.t("Nothing playing: press a piece or NEXT.") if in_match else Loc.t("Tap a piece to listen.")
+	now_l.text = now_text.call()
+	v.add_child(now_l)
+	if in_match:
+		# PREVIOUS · play / pause and the bar · NEXT, then the music volume
+		var ctl := HBoxContainer.new()
+		ctl.name = "Controls"
+		ctl.add_theme_constant_override("separation", 10)
+		v.add_child(ctl)
+		var pv := _button("PREVIOUS", func() -> void:
+			Music.me.prev()
+			show_music())
+		pv.name = "Previous"
+		pv.custom_minimum_size = Vector2(150, 46)
+		pv.tooltip_text = "The piece before this one (this one from its start when it has played a while)"
+		ctl.add_child(pv)
+		var bar := _player_bar()
+		bar.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		ctl.add_child(bar)
+		var nx := _button("NEXT", func() -> void:
+			Music.me.skip()
+			show_music())
+		nx.name = "Next"
+		nx.custom_minimum_size = Vector2(150, 46)
+		nx.tooltip_text = "Back to the music that follows the match, with a new piece"
+		ctl.add_child(nx)
+		v.add_child(_tag(_volume_row("MUSIC VOLUME", "music"), "music"))
 	# THE TICKS (owner 2026-11-29): only ticked pieces play; three quick choices
-	var tk := HBoxContainer.new()
-	tk.add_theme_constant_override("separation", 10)
+	var tk := HFlowContainer.new()
+	tk.add_theme_constant_override("h_separation", 10)
+	tk.add_theme_constant_override("v_separation", 6)
 	v.add_child(tk)
 	tk.add_child(UiStyle.text("PLAY ONLY THE TICKED PIECES:", 15, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT, true))
 	for c in [["RECOMMENDED", "default"], ["ALL", "all"], ["NONE", "none"]]:
 		var which: String = c[1]
 		var b := Button.new()
 		b.text = c[0]
+		b.name = "Ticks_" + which
 		b.custom_minimum_size = Vector2(150, 40)
 		b.add_theme_font_size_override("font_size", 15)
 		b.tooltip_text = {"default": "Every ElevenLabs piece and the best of the rest", "all": "Every piece",
@@ -2139,11 +2276,14 @@ func show_music() -> void:
 			Sfx.play_any(["ui/click", "click"])
 			show_music())
 		tk.add_child(b)
-	v.add_child(_player_bar())
+	if not in_match:
+		v.add_child(_player_bar())
 	var scroll := ScrollContainer.new()
+	scroll.name = "List"
 	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	v.add_child(scroll)
+	scroll.get_v_scroll_bar().value_changed.connect(func(x: float) -> void: _music_scroll = int(x))
 	var cols := HBoxContainer.new()
 	cols.add_theme_constant_override("separation", 16)
 	cols.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -2157,26 +2297,57 @@ func show_music() -> void:
 		var fac := "clockwork" if f[0] == "clock" else String(f[0])
 		col.add_child(UiStyle.heading(f[1], 18, UiStyle.accent(fac).lightened(0.35)))
 		for stem in Music.all_pieces(f[0]):
-			col.add_child(_track_row(stem, titles.get(stem, stem), "battle" if String(stem).contains("_battle") else "peace"))
-	var ov := VBoxContainer.new()
-	ov.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	ov.add_theme_constant_override("separation", 6)
-	cols.add_child(ov)
-	ov.add_child(UiStyle.heading("OVERTURES", 18, UiStyle.TRIM))
-	for stem in Music.menu_pieces():
-		ov.add_child(_track_row(stem, titles.get(stem, stem), "menu"))
-	var camp: Array = Music.campaign_pieces()
-	if not camp.is_empty():
-		ov.add_child(UiStyle.heading("CAMPAIGN", 18, UiStyle.TRIM))
-		for stem in camp:
+			col.add_child(_track_row(stem, titles.get(stem, stem), "battle" if String(stem).contains("_battle") else "peace", in_match))
+	if not in_match:
+		var ov := VBoxContainer.new()
+		ov.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		ov.add_theme_constant_override("separation", 6)
+		cols.add_child(ov)
+		ov.add_child(UiStyle.heading("OVERTURES", 18, UiStyle.TRIM))
+		for stem in Music.menu_pieces():
 			ov.add_child(_track_row(stem, titles.get(stem, stem), "menu"))
-	var back := _button("BACK", func() -> void:
-		Music.me.menu()
-		show_settings())
+		var camp: Array = Music.campaign_pieces()
+		if not camp.is_empty():
+			ov.add_child(UiStyle.heading("CAMPAIGN", 18, UiStyle.TRIM))
+			for stem in camp:
+				ov.add_child(_track_row(stem, titles.get(stem, stem), "menu"))
+	var back_text := "BACK"
+	if in_match:
+		back_text = "BACK TO SETTINGS" if _match_music_from == "settings" else "BACK TO THE MATCH"
+	var back := _button(back_text, func() -> void:
+		if not in_match:
+			Music.me.menu()
+			show_settings()
+		elif _match_music_from == "settings":
+			show_settings("SOUND")
+		else:
+			close_match_settings())
+	back.name = "Back"
 	_set_back(back)          # (qa-click-sweep: Esc did nothing here and the phone's back asked to quit the game)
 	back.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
-	back.custom_minimum_size.x = 220
+	back.custom_minimum_size.x = 260
 	v.add_child(back)
+	(func() -> void:
+		if is_instance_valid(scroll):
+			scroll.scroll_vertical = keep_scroll).call_deferred()
+	if in_match:
+		# the piece changes by itself (the fight heats up, a piece ends): the page follows it
+		var seen := [Music.me.current_stem()]
+		var tm := Timer.new()
+		tm.wait_time = 0.5
+		tm.autostart = true
+		tm.timeout.connect(func() -> void:
+			if not is_instance_valid(Music.me) or not _match_music:
+				return
+			if Music.me.current_stem() != seen[0]:
+				seen[0] = Music.me.current_stem()
+				show_music())
+		v.add_child(tm)
+
+
+## The main menu's music page is the one showing (its scroll is kept while it builds itself again).
+func _music_page_open() -> bool:
+	return is_instance_valid(menu) and menu.find_child("MusicPlayer", true, false) != null
 
 
 ## Play / pause and a bar to scrub through the piece that is playing.
@@ -2228,7 +2399,8 @@ func _player_bar() -> Control:
 	return h
 
 
-func _track_row(stem: String, title: String, mood: String) -> Control:
+## One piece of the music player: its name (pressed: plays it) and its tick. in_match: a picked piece of the match.
+func _track_row(stem: String, title: String, mood: String, in_match := false) -> Control:
 	var h := HBoxContainer.new()
 	h.add_theme_constant_override("separation", 6)
 	var play := Button.new()
@@ -2244,7 +2416,10 @@ func _track_row(stem: String, title: String, mood: String) -> Control:
 	if Music.me._current == stem:
 		UiStyle.chosen(play)
 	play.pressed.connect(func() -> void:
-		Music.me.preview(stem)
+		if in_match:
+			Music.me.play_picked(stem)
+		else:
+			Music.me.preview(stem)
 		show_music())
 	h.add_child(play)
 	if Music.tickable().has(stem):
@@ -3336,7 +3511,9 @@ var _f11_t := 0.0
 ## frame, on frames without a game tick when there are some); any other (leaving, the window losing focus) at once.
 func _autosave(steps := false) -> void:
 	_save_job = null                      # (one at once replaces one still being written)
-	if game == null or game.over or game.demo or game.edit_mode or ww_battle != null:
+	# (the owner 2026-12-06: a match between computers you were watching can be CONTINUEd too; not in tool and test runs)
+	var demo_off := game != null and game.demo and (not OS.get_cmdline_user_args().is_empty() or DisplayServer.get_name() == "headless" or game.replay != null or game.net_watch)
+	if game == null or game.over or demo_off or game.edit_mode or ww_battle != null:
 		return                            # (a world war's battle is no skirmish to CONTINUE: the war keeps it, WWBattle)
 	_save_path = SaveGame.PATH
 	if game.mission and MissionSave.can_save(game):
@@ -3401,6 +3578,9 @@ func _notification(what: int) -> void:
 	if what == NOTIFICATION_WM_GO_BACK_REQUEST:
 		if ask_open():
 			_ask.queue_free()        # (a question open: back says NO)
+			return
+		if _match_settings and is_instance_valid(_esc_button) and _esc_button.is_visible_in_tree():
+			_esc_button.pressed.emit()        # (Settings or the music player over a match: back to where it came from)
 			return
 		if not menu_back():
 			ask("Quit the game?", "YES, QUIT", func() -> void: quit_game())      # (asked first, the match saved on YES: player-comforts)
@@ -3673,8 +3853,11 @@ func start(cfg: Dictionary = {}) -> void:
 	game.hud = hud
 	ui_layer.add_child(hud)
 	hud.settings_requested.connect(func() -> void: open_match_settings())
+	hud.music_requested.connect(func() -> void: open_match_music())
 	hud.settings_back.connect(func() -> void:
-		if _match_settings:
+		if _match_music and _match_music_from == "settings":
+			show_settings("SOUND")          # (Esc on the music player opened from Settings: back to Settings > SOUND)
+		elif _match_settings:
 			close_match_settings())
 	hud.quit_requested.connect(func() -> void:
 		if watching:

@@ -44,10 +44,33 @@ const REGIMENTS := {
 ## two-from-an-egg creatures at half an egg each).
 const UNIT_VALUE := {"musketeer": 60, "cuirassier": 100, "cannon": 170,
 	"clock_soldier": 70, "springer": 100, "pendulum": 200,
-	"raptor": 25, "spitter": 45, "brute": 150}
+	"raptor": 25, "spitter": 45, "brute": 150,
+	# (rules version 4: the regiments the higher tiers of the buildings raise)
+	"dragoon": 100, "mortar": 145, "netter": 125, "ballista": 150, "tyrant_challenger": 100, "venom_challenger": 150}
 const UNIT_NAME := {"musketeer": "Musketeers", "cuirassier": "Horsemen", "cannon": "Field Cannons",
 	"clock_soldier": "Clock Soldiers", "springer": "Springers", "pendulum": "Pendulums",
-	"raptor": "Raptors", "spitter": "Spitters", "brute": "Brutes"}
+	"raptor": "Raptors", "spitter": "Spitters", "brute": "Brutes",
+	"dragoon": "Dragoons", "mortar": "Mortars", "netter": "Netters", "ballista": "Spring Ballistas",
+	"tyrant_challenger": "Tyrant Challengers", "venom_challenger": "Venom Challengers"}
+## THE REGIMENTS OF RULES VERSION 4 (docs/world_war_revamp.md): the first three as before, and one more per military
+## chain's second tier. Where each is raised: WWBuild.CHAINS' "raise" (a region raises only what its buildings raise).
+const REGIMENTS4 := {
+	"crown": [{"id": "foot", "name": "Musketeers", "units": {"musketeer": 6}},
+		{"id": "horse", "name": "Horsemen", "units": {"cuirassier": 3}},
+		{"id": "guns", "name": "Field Cannons", "units": {"cannon": 2}},
+		{"id": "dragoons", "name": "Dragoons", "units": {"dragoon": 3}},
+		{"id": "mortars", "name": "Mortars", "units": {"mortar": 2}}],
+	"clockwork": [{"id": "soldiers", "name": "Clock Soldiers", "units": {"clock_soldier": 6}},
+		{"id": "springers", "name": "Springers", "units": {"springer": 3}},
+		{"id": "pendulums", "name": "Pendulums", "units": {"pendulum": 2}},
+		{"id": "netters", "name": "Netters", "units": {"netter": 2}},
+		{"id": "ballistas", "name": "Spring Ballistas", "units": {"ballista": 2}}],
+	"brood": [{"id": "raptors", "name": "Raptors", "units": {"raptor": 12}},
+		{"id": "spitters", "name": "Spitters", "units": {"spitter": 6}},
+		{"id": "brutes", "name": "Brutes", "units": {"brute": 2}},
+		{"id": "tyrants", "name": "Tyrant Challengers", "units": {"tyrant_challenger": 3}},
+		{"id": "venoms", "name": "Venom Challengers", "units": {"venom_challenger": 2}}],
+}
 ## The army each side starts with at its capital (worth about 1,300 each).
 const START_ARMY := {"crown": {"musketeer": 12, "cuirassier": 3, "cannon": 2},
 	"clockwork": {"clock_soldier": 12, "springer": 3, "pendulum": 1},
@@ -95,7 +118,7 @@ const ATTRITION := {
 	"brood": {"cold": 0.30},                           # the Brood can't live in the cold (winter: x1.5)
 }
 const WINTER_COLD := 1.5
-const SEA_LOSS := {"clockwork": 0.05, "brood": 0.1}   # an army loses this at each sea crossing (the Clockwork rusts, the Brood dies in the holds)
+const SEA_LOSS := {"clockwork": 0.05, "brood": 0.2}   # an army loses this at each sea crossing (the Clockwork rusts, the Brood dies in the holds)
 const STORM := 0.10                # a sea crossing meets a storm one time in ten...
 const STORM_LOSS := 0.20           # ...and loses a fifth of the army
 ## MENDING: an army on its side's capital or a region with one of these buildings gets back 10% a season (up to the
@@ -112,7 +135,7 @@ const SEATS := true               # ...counted from the nearest SEAT (the capita
 const UNREST_CLIMATE := 8.0
 const UNREST_ARMY := 8.0
 const UNREST_FALL := 4.0
-const UNREST_SIZE := 0.5           # an empire stretched thin: +0.5 a season in every region for each region held past 6
+const UNREST_SIZE := 1.5           # an empire stretched thin: +1.5 (0.5 before rules version 4) a season in every region for each region held past 6
 const UNREST_SIZE_FROM := 6
 const REBEL_FROM := 40.0
 const REBEL_DIV := 120.0
@@ -128,7 +151,7 @@ const VET_STEP := 0.1
 const VET_MAX := 3
 ## ONE SIDE AGAINST ANOTHER: an army of VS[side][enemy] fights at this against that enemy's armies (the Brood's creatures
 ## hunt men: x1.25 against the Crown, x1.05 against the Clockwork's automata). The guard of a region is not touched.
-const VS := {"brood": {"crown": 1.25, "clockwork": 1.05}}
+const VS := {"brood": {"crown": 1.25, "clockwork": 1.3}, "clockwork": {"crown": 1.15}}
 const HERO_BONUS := 1.1
 const GUARD := 250
 const FREE_GUARD := 180
@@ -191,7 +214,7 @@ const AI_INCOME := {"easy": 0.9, "normal": 1.0, "hard": 1.1}
 const AI_WANT_BASE := 1400.0
 const AI_WANT_REGION := 260.0
 const AI_LEADER := 3.0
-const AI_BUILD_AT := 0.7           # it builds once its armies reach this share of what it wants (then raises the rest)
+const AI_BUILD_AT := 0.55          # it builds once its armies reach this share of what it wants (then raises the rest)
 const AI_LEADER_REAL := true       # ...only while that side really holds more land than the one choosing
 ## THE COALITION: while the leader holds AI_TRUCE_GAP times the land of another side, a third side's attack on that one
 ## scores AI_TRUCE less (they leave each other be and turn on the leader; its capital is still fair game).
@@ -210,8 +233,20 @@ const EVENT_CHANCE := 0.2
 ## computers use CALL IT OFF / RETREAT (docs/ww_call_off.md; V2 keeps them off in older wars). A war
 ## remembers its version (a war saved before the tuning plays on to its end with the old numbers); a new war takes the
 ## newest. WWWar.num() reads every tuned number through this.
-const RULES_VERSION := 3
+## 4 = SETTLEMENTS: building slots and chains, recruitment from buildings, MOVEMENT POINTS (docs/world_war_revamp.md;
+## V3 keeps a war of versions 1-3 on its one building a region and one step a season).
+const RULES_VERSION := 4
 const V2 := {"CALL_OFF_AI": false}
+const V3 := {"SETTLEMENTS": false, "MOVE_POINTS": 1, "VS": {"brood": {"crown": 1.25, "clockwork": 1.05}}, "UNREST_SIZE": 0.5,
+	"SEA_LOSS": {"clockwork": 0.05, "brood": 0.1}, "AI_BUILD_AT": 0.7}
+## (rules version 4's own numbers, measured with tools/study/ww_revamp.sh, docs/world_war_revamp.md: the Brood loses a
+## fifth at a sea crossing, the Brood x1.3 against the Clockwork and the Clockwork x1.15 against the Crown, +1.5 unrest
+## a season for each region past 6 (more slots meant calm everywhere).)
+## THE SETTLEMENTS (rules version 4): a switch for the whole system (WWBuild), and how far an army goes in a season.
+## MOVE_POINTS: a land step costs 1, a sea crossing SEA_MOVE (it ends the march), a battle or a region taken ends it.
+const SETTLEMENTS := true
+const MOVE_POINTS := 2
+const SEA_MOVE := 2
 const V1 := {"SEA_HOP": 1, "SUPPLY_STEP": 0.0, "AI_LEADER_REAL": false, "AI_TRUCE": 0.0, "SEATS": false, "FREE_LOSS": 1.0, "START_TWO": {}, "START_THIRD": {"crown": ["lyon"], "clockwork": [], "brood": []}, "AI_BUILD_AT": 1.0, "VS": {}, "SEA_LOSS": {"clockwork": 0.05}, "AI_MARCH": 999999.0, "ABSENT_GUARD": {}, "GUARD": 100, "FREE_GUARD": 250, "UPKEEP_SIDE": {"clockwork": 0.09},
 	"BIOME_FIGHT": {"crown": {"temperate": 1.05}, "brood": {"jungle": 1.15, "wet": 1.1, "temperate": 0.9, "desert": 0.85, "cold": 0.75}, "clockwork": {"wet": 0.85, "jungle": 0.85}},
 	"BIOME_INCOME": {"crown": {"temperate": 1.0, "wet": 1.0, "cold": 0.85, "desert": 0.9, "jungle": 0.8},
@@ -272,7 +307,7 @@ static func key_regions() -> Array:
 
 
 static func regiment(f: String, id: String) -> Dictionary:
-	for r in REGIMENTS.get(f, []):
+	for r in REGIMENTS.get(f, []) + REGIMENTS4.get(f, []):
 		if String(r["id"]) == id:
 			return r
 	return {}
@@ -332,6 +367,8 @@ static func value(k: String, rv: int) -> Variant:
 		return V1[k]
 	if rv < 3 and V2.has(k):
 		return V2[k]
+	if rv < 4 and V3.has(k):
+		return V3[k]
 	if _consts.is_empty():
 		_consts = (WWRules as Script).get_script_constant_map()
 	return _consts.get(k, null)

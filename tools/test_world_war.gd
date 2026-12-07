@@ -35,6 +35,7 @@ func _war(players := {"crown": "normal", "clockwork": "normal", "brood": "normal
 func _run() -> void:
 	await process_frame
 	_data()
+	await _painted()
 	_setup()
 	_turns()
 	_save_load()
@@ -46,11 +47,88 @@ func _run() -> void:
 	await _way_out_page()
 	await _fight_it()
 	await _menu()
+	_settlements()
+	await _settlements_page()
 	_texts()
 	WWWar.delete_war("test_war")
 	WWWar.delete_war("test_war2")
 	print("world war: %d failures" % fails)
 	quit(1 if fails > 0 else 0)
+
+
+## THE REGIONS ON THE PAINTING (docs/ww_fit.md): on every side's painted sheet each region has a shape that can be
+## filled and its town inside it; on the King's sheet (its land is told from its sea by colour) every town stands on
+## painted land, and the regions cover land, not sea; the map uses the fitted shapes.
+func _painted() -> void:
+	for f in WWMap.SKIN_OF:
+		var pre: String = WWMap.SKIN_OF[f]
+		var fit := WWMap.sheet_fit(pre)
+		check("sheet '%s': fitted regions for every region" % pre, fit.get("regions", {}).size() == WWRules.region_list().size(), fit.get("regions", {}).size())
+		if fit.is_empty():
+			continue
+		var img: Image = (load("res://campaign/warmap_art/painted_%sworld.jpg" % pre) as Texture2D).get_image()
+		var bad_tri := []
+		var town_out := []
+		var on_sea := []
+		var sea_px := 0
+		var all_px := 0
+		for rid in fit["regions"]:
+			var rg: Dictionary = fit["regions"][rid]
+			var at := Vector2(float(rg["at"][0]), float(rg["at"][1]))
+			var inside := false
+			for flat in rg["shape"]:
+				var pts := PackedVector2Array()
+				for i in range(0, flat.size() - 1, 2):
+					pts.append(Vector2(flat[i], flat[i + 1]))
+				if Geometry2D.triangulate_polygon(pts).is_empty():
+					bad_tri.append(rid)
+				if Geometry2D.is_point_in_polygon(at, pts):
+					inside = true
+				if pre == "":
+					# a sample of the region's pixels: how much of it is painted sea
+					var bx := Rect2(pts[0], Vector2.ZERO)
+					for q in pts:
+						bx = bx.expand(q)
+					for y in range(int(bx.position.y), int(bx.end.y) + 1, 2):
+						for x in range(int(bx.position.x), int(bx.end.x) + 1, 2):
+							if Geometry2D.is_point_in_polygon(Vector2(x, y), pts):
+								all_px += 1
+								if not _king_land(img, Vector2(x, y), 0):
+									sea_px += 1
+			if not inside:
+				town_out.append(rid)
+			if pre == "" and not _king_land(img, at, 3):
+				on_sea.append(rid)
+		check("sheet '%s': every region's parts can be filled" % pre, bad_tri.is_empty(), bad_tri)
+		check("sheet '%s': every town inside its region" % pre, town_out.is_empty(), town_out)
+		if pre == "":
+			check("the King's sheet: every town on painted land (3 px)", on_sea.is_empty(), on_sea)
+			check("the King's sheet: the regions lie on painted land (under 4% sea)", all_px > 0 and sea_px * 100 < all_px * 4, "%d of %d" % [sea_px, all_px])
+	# the map uses them: Rome where the fit put it, on the King's sheet
+	var m := WWMap.new()
+	m.war = _war()
+	m.size = Vector2(1280, 720)
+	root.add_child(m)
+	m.set_skin_for("crown")
+	var r: Array = WWMap.sheet_fit("")["regions"]["rome"]["at"]
+	check("the map's Rome is the fitted Rome", m.skin == "" and m.town_screen("rome").distance_to(m.to_screen(Vector2(r[0], r[1]))) < 0.5, m._regions["rome"]["at"])
+	check("the map's to_map follows the fit near Rome (within 6 px)", m.to_map(12.5, 41.9).distance_to(Vector2(r[0], r[1])) < 6.0, m.to_map(12.5, 41.9))
+	m.queue_free()
+	await process_frame
+
+
+## The King's painted land: green or ochre (saturated, warm), the sea pale grey-blue; true if any pixel within `tol` is land.
+func _king_land(img: Image, at: Vector2, tol: int) -> bool:
+	for dy in range(-tol, tol + 1):
+		for dx in range(-tol, tol + 1):
+			var x := int(at.x) + dx
+			var y := int(at.y) + dy
+			if x < 0 or y < 0 or x >= img.get_width() or y >= img.get_height():
+				continue
+			var c := img.get_pixel(x, y)
+			if c.s > 0.29 and (c.h < 0.42 or c.h > 0.95):
+				return true
+	return false
 
 
 func _data() -> void:
@@ -170,7 +248,7 @@ func _turn_of(w: WWWar, f: String) -> void:
 
 
 func _climate() -> void:
-	var w := _war()
+	var w := _war({"crown": "normal", "clockwork": "normal", "brood": "normal"}, {"rv": 3})          # (the one-building rules)
 	var br: Dictionary = w.armies_of("brood")[0]
 	br["at"] = "patagonia"
 	br["units"] = {"raptor": 100}
@@ -224,7 +302,8 @@ func _tuning() -> void:
 	var a1 := float(w.strengths(b)["att"])
 	w.d["tune"]["VS.brood.crown"] = 1.0
 	var a0 := float(w.strengths(b)["att"])
-	check("one side against another (VS): the Brood's creatures x1.25 against the Crown", is_equal_approx(a1 / a0, 1.25), [a1, a0])
+	var vs := float(WWRules.VS["brood"]["crown"])
+	check("one side against another (VS): the Brood's creatures stronger against the Crown", vs > 1.0 and is_equal_approx(a1 / a0, vs), [a1, a0, vs])
 	var two := _war({"crown": "normal", "clockwork": "off", "brood": "normal"})
 	check("a two-side war: the Brood starts with more against the Crown; the Crown without its three-side lands",
 		two.owner("mato_grosso") == "brood" and two.owner("minas") == "brood" and two.owner("lyon") == "" and two.owner("lisbon") == "", [two.regions_of("brood"), two.regions_of("crown")])
@@ -239,7 +318,7 @@ func _tuning() -> void:
 
 
 func _upkeep_unrest() -> void:
-	var w := _war()
+	var w := _war({"crown": "normal", "clockwork": "normal", "brood": "normal"}, {"rv": 3})          # (the one-building rules)
 	var f := "crown"
 	var want := 0.0
 	for a in w.armies_of(f):
@@ -294,7 +373,7 @@ func _upkeep_unrest() -> void:
 
 
 func _battle_rules() -> void:
-	var w := _war()
+	var w := _war({"crown": "normal", "clockwork": "normal", "brood": "normal"}, {"rv": 3})          # (the one-building rules)
 	var cr: Dictionary = w.armies_of("crown")[0]
 	cr["units"] = {"musketeer": 10}
 	var cw: Dictionary = w.armies_of("clockwork")[0]
@@ -460,7 +539,7 @@ func _way_out() -> void:
 	WWAI.play_turn(lo)
 	lo.end_turn()
 	check("an old war (no rules version) loads and plays, its computers without the way out", not lo.rule_on("CALL_OFF_AI") and int(lo.d["season"]) >= 0, lo.d.get("rv"))
-	check("a new war plays with the computers' way out", _war().rule_on("CALL_OFF_AI") and int(_war().d["rv"]) == 3, "")
+	check("a new war plays with the computers' way out", _war().rule_on("CALL_OFF_AI") and int(_war().d["rv"]) >= 3, "")
 
 
 ## The battle question on the page: CALL IT OFF for the attacker, RETREAT (or why not) for the defender; Esc does not
@@ -599,12 +678,152 @@ func _menu() -> void:
 	WWWar.delete_war(name)
 
 
+## THE REVAMP (docs/world_war_revamp.md, rules version 4): settlements, slots, chains over seasons, recruitment from
+## buildings, walls and siege, movement points, capture, an old war on its old rules, saving, the computers.
+func _settlements() -> void:
+	var w := _war()
+	check("a new war has the settlements (rules version 4)", w.settled() and int(w.d["rv"]) == WWRules.RULES_VERSION and WWRules.RULES_VERSION >= 4, w.d["rv"])
+	var rome: Dictionary = w.d["regions"]["rome"]
+	check("Rome starts a City (tier 3) with its Barracks, Horse Breeder, Foundry and Farms: all four slots", w.tier("rome") == WWBuild.CAPITAL_TIER["crown"] and WWBuild.has(rome, "barracks") == 1 and WWBuild.has(rome, "farms") == 1 and (rome["slots"] as Array).size() == WWBuild.slots_for(w.tier("rome")), rome)
+	check("the other capitals a tier 3 with their military buildings", w.tier("nuremberg") == 3 and WWBuild.has(w.d["regions"]["nuremberg"], "heavy_works") == 1 and WWBuild.has(w.d["regions"]["amazon"], "tyrant_sire") >= 1, [w.tier("nuremberg"), w.tier("amazon")])
+	check("free land has a settlement of its worth", w.tier("paris") >= 1 and (w.d["regions"]["paris"]["slots"] as Array).is_empty(), w.d["regions"]["paris"])
+	_turn_of(w, "crown")
+	w.d["factions"]["crown"]["gold"] = 5000
+	check("a full settlement has no free slot", w.build_problem("rome", "walls").begins_with("No free building slot"), w.build_problem("rome", "walls"))
+	check("a building's tier can't pass the settlement's", w.tier("milan") == 2 and (func() -> String:
+		w.d["regions"]["milan"]["slots"] = [{"b": "walls", "t": 2}]
+		return w.build_problem("milan", "walls")).call() == "Needs a bigger settlement first.", w.build_problem("milan", "walls"))
+	w.d["regions"]["milan"]["slots"] = [{"b": "farms", "t": 1}]
+	var g0 := w.gold("crown")
+	var i0 := w.region_income("milan", "crown")
+	check("building costs its gold and starts a construction", w.build("milan", "farms") and w.gold("crown") == g0 - 350 and int(w.d["regions"]["milan"]["cons"]["left"]) == 2, w.d["regions"]["milan"]["cons"])
+	check("one construction at a time", w.build_problem("milan", "walls") == "Something is being built here already.", w.build_problem("milan", "walls"))
+	w.begin_turn()
+	check("after one season it is still being built", WWBuild.has(w.d["regions"]["milan"], "farms") == 1 and int(w.d["regions"]["milan"]["cons"]["left"]) == 1, w.d["regions"]["milan"])
+	w.begin_turn()
+	check("after its seasons it stands (Estates), and the region earns more", WWBuild.has(w.d["regions"]["milan"], "farms") == 2 and w.region_income("milan", "crown") > i0 and (w.d["regions"]["milan"]["cons"] as Dictionary).is_empty(), [w.d["regions"]["milan"], i0, w.region_income("milan", "crown")])
+	check("the turn summary says what was finished", (w.d["summary"]["built"] as Array).size() >= 1, w.d["summary"])
+	check("the settlement grows: one more slot", w.build("milan", "town") and (func() -> bool:
+		w.begin_turn()
+		w.begin_turn()
+		return w.tier("milan") == 3).call(), w.tier("milan"))
+	# recruitment from buildings
+	check("Musketeers are raised where a Barracks stands", w.recruit_problem("rome", "foot") == "" and w.recruit_problem("milan", "foot") == "No building here raises it.", w.recruit_problem("milan", "foot"))
+	check("Dragoons need the Stud Farm (tier 2)", w.recruit_problem("rome", "dragoons") == "No building here raises it.", w.recruit_problem("rome", "dragoons"))
+	w.recruit("rome", "foot")
+	check("a Barracks raises one regiment a season", w.recruit_problem("rome", "foot") == "This building has raised all it can this season.", w.recruit_problem("rome", "foot"))
+	for sl in rome["slots"]:
+		if String(sl["b"]) == "stables":
+			sl["t"] = 2
+		if String(sl["b"]) == "barracks":
+			sl["t"] = 3
+	check("a Stud Farm raises Dragoons", w.recruit_problem("rome", "dragoons") == "", w.recruit_problem("rome", "dragoons"))
+	check("a Royal Barracks raises three a season, 15% cheaper", WWBuild.raise_left(rome, "crown", "barracks") == 2 and w.recruit_cost("rome", "foot") == int(round(360 * 0.85)), [WWBuild.raise_left(rome, "crown", "barracks"), w.recruit_cost("rome", "foot")])
+	# walls and siege
+	w.d["regions"]["milan"]["slots"] = [{"b": "walls", "t": 2}]
+	var g_plain := w.region_guard("milan", 0.0)
+	var g_siege := w.region_guard("milan", 0.5)
+	var fort := float(WWBuild.tier_of("crown", "walls", 2)["defence"])
+	check("walls add to the guard; guns break part of them", is_equal_approx(g_plain - g_siege, fort * (1.0 - maxf(WWBuild.SIEGE_FLOOR, 1.0 - WWBuild.SIEGE_K * 0.5))) and g_siege < g_plain, [g_plain, g_siege])
+	var cw: Dictionary = w.armies_of("clockwork")[0]
+	cw["units"] = {"pendulum": 2, "clock_soldier": 10}
+	check("an army's siege share", is_equal_approx(w.siege_share(cw), 400.0 / 1100.0), w.siege_share(cw))
+	# movement points
+	var w2 := _war()
+	_turn_of(w2, "crown")
+	var cr: Dictionary = w2.armies_of("crown")[0]
+	var rc := w2.reach(String(cr["id"]))
+	check("an army reaches two steps through its own land", rc.has("milan") and rc.has("lyon") and int(rc["lyon"]["cost"]) == 2, rc.keys())
+	check("a march into other land ends there (no step past it)", rc.has("paris") == false or bool(rc.get("paris", {}).get("end", true)), rc.get("paris"))
+	check("a sea crossing costs both steps", rc.has("lisbon") and int(rc["lisbon"]["cost"]) == 2 and bool(rc["lisbon"]["sea"]), rc.get("lisbon"))
+	var path := w2.path_to(String(cr["id"]), "lyon")
+	check("the route to a region two steps away", path.size() == 2 and String(path[1]) == "lyon", path)
+	w2.move(String(cr["id"]), String(path[0]), true)
+	check("after one step through its own land it may still march", not bool(cr["moved"]) and w2.mp_of(cr) == 1, [cr["moved"], cr.get("mp")])
+	w2.move(String(cr["id"]), "lyon")
+	check("after two steps it has marched", bool(cr["moved"]) and String(cr["at"]) == "lyon", cr)
+	# capture
+	var w3 := _war()
+	w3.d["regions"]["milan"]["slots"] = [{"b": "farms", "t": 2}, {"b": "walls", "t": 1}]
+	var cl: Dictionary = w3.armies_of("clockwork")[0]
+	cl["at"] = "lyon"
+	w3.d["regions"]["lyon"]["owner"] = "clockwork"
+	cl["units"] = {"clock_soldier": 70, "pendulum": 10}
+	_turn_of(w3, "clockwork")
+	cl["moved"] = false
+	cl["mp"] = 2
+	w3.move(String(cl["id"]), "milan")
+	check("a region taken loses its buildings and a size", w3.owner("milan") == "clockwork" and (w3.d["regions"]["milan"]["slots"] as Array).is_empty() and w3.tier("milan") == 1, w3.d["regions"]["milan"])
+	# old wars keep their rules
+	var old := _war({"crown": "normal", "clockwork": "normal", "brood": "normal"}, {"rv": 3})
+	var oa: Dictionary = old.armies_of("crown")[0]
+	_turn_of(old, "crown")
+	check("an old war (version 3): no settlements, one step a season, the old buildings", not old.settled() and not old.d["regions"]["rome"].has("tier") and old.reach(String(oa["id"])).values().all(func(x) -> bool: return int(x["cost"]) <= 1) and old.build_problem("milan", "fort") == "", [old.build_problem("milan", "fort")])
+	# saving
+	var l := WWWar.from_dict(JSON.parse_string(JSON.stringify(w.d)))
+	check("the settlements are saved and load as whole numbers", l.tier("milan") == w.tier("milan") and typeof(l.d["regions"]["rome"]["slots"][0]["t"]) == TYPE_INT, l.d["regions"]["rome"]["slots"])
+	# the computers build and use their buildings
+	var w4 := _war()
+	var builds := {}
+	var tier2 := {}
+	for i in 3 * 16:
+		var f := w4.current()
+		for _k in 200:
+			var r := WWAI.step(w4)
+			if String(r.get("kind", "")) == "done":
+				break
+			if String(r.get("kind", "")) == "build":
+				builds[f] = int(builds.get(f, 0)) + 1
+			if String(r.get("kind", "")) == "recruit" and not ["foot", "horse", "guns", "soldiers", "springers", "pendulums", "raptors", "spitters", "brutes"].has(String(r.get("regiment", ""))):
+				tier2[f] = int(tier2.get(f, 0)) + 1
+			if String(r.get("kind_move", "")) == "battle":
+				w4.resolve(r["battle"])
+		w4.end_turn()
+	check("the computers build (16 seasons: every side starts several constructions)", WWRules.FACTIONS.all(func(f) -> bool: return int(builds.get(f, 0)) >= 3), builds)
+	check("and raise the new regiments of the second tiers (at least one side)", not tier2.is_empty(), tier2)
+
+
+func _settlements_page() -> void:
+	var w := _war({"crown": "you", "clockwork": "normal", "brood": "normal"})
+	w.d["name"] = "test_war2"
+	var p := WWPage.show_war(main, w)
+	await process_frame
+	await process_frame
+	p._close_overlay()
+	check("the map draws the settlements and banners (its layer)", p.marks != null and p.map.layered, "")
+	p._select("", "milan")
+	await process_frame
+	check("a region of yours: its slots, BUILD... and GROW", p.find_child("WW_Build", true, false) != null and p.find_child("WW_Grow", true, false) != null and p.find_child("WW_Slot_farms", true, false) != null, "")
+	var cr: Dictionary = w.armies_of("crown")[0]
+	p._select(String(cr["id"]), "rome")
+	check("an army picked: its reach is shown (two steps)", p.marks.reach.has("lyon") and p.map.targets.has("lyon"), p.map.targets)
+	p._march(String(cr["id"]), "lyon")
+	check("a march two steps away walks the route", String(w.army(String(cr["id"])).get("at", "")) == "lyon", w.army(String(cr["id"])).get("at"))
+	p._open_browser("milan")
+	await process_frame
+	var bb: Button = p.find_child("WW_BuildBtn_walls", true, false)
+	check("the building browser lists the chains with BUILD", bb != null and p.find_child("WW_Chain_church", true, false) != null, "")
+	var g0 := w.gold("crown")
+	if bb:
+		bb.pressed.emit()
+	check("BUILD in the browser starts the construction", String(w.d["regions"]["milan"]["cons"].get("b", "")) == "walls" and w.gold("crown") < g0, w.d["regions"]["milan"]["cons"])
+	var old := _war({"crown": "you", "clockwork": "normal", "brood": "normal"}, {"rv": 3})
+	old.d["name"] = "test_war2"
+	var po := WWPage.show_war(main, old)
+	await process_frame
+	po._close_overlay()
+	check("an old war's page: no settlement layer", po.marks == null and not po.map.layered, "")
+	for pg in [po, p]:
+		if is_instance_valid(pg):
+			pg.queue_free()
+
+
 ## Every text of the mode has its pt and es lines (the strings in Loc.t("...") and the buttons' and headings' words).
 func _texts() -> void:
 	var re := RegEx.create_from_string("(?:Loc\\.t\\(|_button\\(|heading\\(|UiStyle\\.text\\(|_text\\()\"((?:[^\"\\\\]|\\\\.)+)\"")
 	var re2 := RegEx.create_from_string("\"(?:name|gift)\": \"((?:[^\"\\\\]|\\\\.)+)\"")
 	var keys := {}
-	for fn in ["ww_page.gd", "ww_war.gd", "ww_rules.gd", "ww_map.gd", "ww_battle.gd", "ww_online.gd", "ww_net.gd"]:
+	for fn in ["ww_page.gd", "ww_war.gd", "ww_rules.gd", "ww_map.gd", "ww_battle.gd", "ww_online.gd", "ww_net.gd", "ww_build.gd", "ww_marks.gd"]:
 		var src := FileAccess.get_file_as_string("res://scripts/worldwar/" + fn)
 		for m in re.search_all(src):
 			keys[m.get_string(1).c_unescape()] = true
@@ -620,6 +839,11 @@ func _texts() -> void:
 					if k.contains(" ") and k.strip_edges() != "" and not k.begins_with("res:") and not k.begins_with("user:"):
 						keys[k.c_unescape()] = true
 	for k in WWOnline.WHO_LABEL.values() + WWPage.WHO_LABEL.values() + WWPage.WIN_LABEL.values() + WWPage.BIOME_WORDS.values() + WWRules.NAME.values() + WWRules.UNIT_NAME.values() + WWRules.SEASONS:
+		keys[k] = true
+	for f in WWBuild.MAIN:
+		for nm in WWBuild.MAIN[f]["names"]:
+			keys[nm] = true
+	for k in WWBuild.CAT_NAME.values():
 		keys[k] = true
 	for it in WWPage.HELP:
 		keys[it[0]] = true

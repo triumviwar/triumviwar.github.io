@@ -4,6 +4,22 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.408": ["Der Brut-Computer pendelt in der Verteidigung nicht mehr hin und her (raus, zurück zur Mutter, wieder raus alle paar Sekunden): nach einem Rückzug wartet er auf einen klaren Vorteil. Geschützhelfer zählen im Matchprotokoll nicht mehr als Armee."],
+	"0.38.407": ["Träger mit einem Fass an einem vollen Pulverwagen bringen es zum nächsten Wagen mit Platz, statt herumzustehen."],
+	"0.38.406": ["Der Musketier, der zum Betrachter steht, hat wieder die alte Zeichnung."],
+	"0.38.405": ["Der Rauch blinkt nicht mehr: Die Bewegungsglättung des Spiels mischte beim Ende einer Wolke zwei verschiedene Wolken, sie ist für den Rauch jetzt aus; Schussrauch geht weich von Bild zu Bild und verblasst, dicke Wolken pulsieren nicht mehr, verblassende Wolken schießen nicht über, und große Salven machen immer ihren Rauch."],
+	"0.38.404": ["FORTSETZEN gibt es wieder für Computerpartien, die du zugesehen hast: Verlasse sie für das Matchprotokoll, dann bringt dich SPIELEN > FORTSETZEN (jetzt grün) zurück."],
+	"0.38.403": ["Nebel: Eine außer Sicht entstandene feindliche Einheit (eine schlüpfende Kreatur, ein Rekrut) blitzt nicht mehr kurz auf Minikarte und Karte auf, bevor der Nebel sie verbirgt."],
+	"0.38.402": ["Weltkriegskarte: Regionen, Städte, Banner und Wege liegen auf dem gemalten Land jeder Karte (Rom auf Italien, Lissabon auf Portugal; keine Städte mehr im Meer)."],
+	"0.38.401": ["Die Projektseite (README) ist jetzt kurz: wo man spielt, was das Spiel ist, ein paar Absätze."],
+	"0.38.400": ["Weltkrieg überarbeitet (neue Kriege): wachsende Siedlungen, Bauplätze und Gebäudeketten, Regimenter aus Gebäuden (Dragoner, Mörser, Netzwerfer, Federballisten, Herausforderer), die Brut wurzelt Kreaturen statt zu bauen, Mauern und Belagerung, zwei Marschschritte pro Saison, Armeebanner mit eingezeichneter Reichweite, Symbole, Regionsfenster, Gebäudekatalog und Rundenübersicht. Alte Kriege behalten ihre Regeln."],
+	"0.38.399": ["Kriegskarten beim Zoomen: Die Kampagnen- und die Weltkriegskarte bleiben glatt statt pixelig, und die gezeichnete Karte bekommt aus der Nähe feinere Küsten, Flüsse und Gradlinien."],
+	"0.38.398": ["Mauern: Nur eine Mauer, die auf ein Gebäude trifft, wird bis zu ihm geschlossen; eine Ein-Feld-Lücke neben einer anderen Mauer, Klippe oder Felsen bleibt eine Lücke."],
+	"0.38.397": ["Mauern: Eine gezogene Mauer schließt an das anvisierte Gebäude, die Mauer, Klippe oder Felsen an (keine Ein-Feld-Löcher mehr an Dächern), und ihr Endstück schließt im Bild ans Gebäude an."],
+	"0.38.396": ["Hauptmenü: Der grüne Knopf ist zuerst die empfohlene Wahl, danach der zuletzt gedrückte in dieser Gruppe (gemerkt)."],
+	"0.38.395": ["Musikspieler im Match: MUSIKSPIELER im Matchmenü und unter Einstellungen > TON, beim Spielen, Zuschauen oder in Wiederholungen (auch am Handy); ZURÜCK neben WEITER; die Zurück-Taste des Handys geht einen Schritt zurück statt nach dem Beenden zu fragen."],
+	"0.38.394": ["Hauptmenü: Eine geöffnete Gruppe zeigt ihren Namen unter dem Titel (SPIELEN, MEHRSPIELER, EXTRAS; SPIELEN › KAMPAGNE, SPIELEN › WELTKRIEG)."],
+	"0.38.393": ["Zuschauen: Kamera und Sicht sind zwei Wahlen (frei oder auf einen Spieler festgelegt; alles oder nur, was er sieht), Tasten L und V; die Folgekamera zeigt nur, was dieser Spieler sieht; beim Zuschauen der neutrale Messingcursor; die Widerhaken der Brut-Cursor sind grün."],
 	"0.38.392": ["Hauptmenü-Gemälde: Der Rundschild des Uhrwerksoldaten ist wieder ganz, die Klinge kreuzt davor."],
 	"0.38.391": ["Der Tyrann-Herausforderer, der von dir wegrennt, und der Gift-Herausforderer auf dem Weg nach Nordosten sind neu gemalt: Die Beine schreiten, der Schwanz schwingt."],
 	"0.38.390": ["Der Gang des Spuckers zur Seite und nach Nordosten ist neu gemalt: ein echter Pirschgang statt Schlurfen."],

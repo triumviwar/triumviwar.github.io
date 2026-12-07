@@ -4,6 +4,54 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.408", "items": [
+		"The Brood computer no longer see-saws its defence (out, back to the Mother, out again every few seconds): after pulling back it waits for a clear edge before going out again. Gun Crewmen are no longer counted as army in the match log.",
+	]},
+	{"v": "0.38.407", "items": [
+		"Haulers with a keg by a full Powder Wagon take it to another wagon that has room, nearest first, instead of standing about.",
+	]},
+	{"v": "0.38.406", "items": [
+		"The Musketeer standing toward the viewer is the older drawing again (the owner liked it better).",
+	]},
+	{"v": "0.38.405", "items": [
+		"Smoke no longer blinks: the haze was being blended between two different puffs as puffs ended (the game's motion smoothing), now switched off for the smoke; shot puffs fade from picture to picture and out, thick clouds no longer pulse, fading puffs no longer overshoot, and big volleys always make their smoke.",
+	]},
+	{"v": "0.38.404", "items": [
+		"CONTINUE comes back for matches between computers you were watching: leave to read the match log, then PLAY > CONTINUE (now green) takes you back to it.",
+	]},
+	{"v": "0.38.403", "items": [
+		"Fog: an enemy unit born out of sight (a creature hatching, a recruit) no longer flashes on the minimap and the map for a moment before the fog hides it.",
+	]},
+	{"v": "0.38.402", "items": [
+		"World War map: the regions, towns, banners and routes sit on the painted land of each sheet (Rome on Italy, Lisbon on Portugal; no towns in the sea).",
+	]},
+	{"v": "0.38.401", "items": [
+		"The project page (README) is short now: where to play, what the game is, a few paragraphs.",
+	]},
+	{"v": "0.38.400", "items": [
+		"World War revamp (new wars): settlements that grow, building slots and chains, regiments raised from buildings (Dragoons, Mortars, Netters, Spring Ballistas, Challengers), the Brood rooting creatures instead of buildings, walls and siege, two marching steps a season, army banners with their reach drawn, icons, a region panel, a building browser and a turn summary. Old wars keep their rules.",
+	]},
+	{"v": "0.38.399", "items": [
+		"War maps zoomed in: the campaign map and the World War map stay smooth instead of turning into squares, and the drawn map gains finer coasts, rivers and degree lines the closer you go.",
+	]},
+	{"v": "0.38.398", "items": [
+		"Walls: only a wall that meets a building is closed up to it; a one-cell gap left beside another wall, a cliff or rocks stays a gap.",
+	]},
+	{"v": "0.38.397", "items": [
+		"Walls: a dragged wall closes against the building, wall, cliff or rocks it was aimed at (no more one-cell holes by roofs), and its end piece joins the building in the picture.",
+	]},
+	{"v": "0.38.396", "items": [
+		"Main menu: the green button is the suggested choice at first, then the last one you pressed in that group (remembered).",
+	]},
+	{"v": "0.38.395", "items": [
+		"Music player in matches: MUSIC PLAYER in the match menu and in Settings > SOUND, when playing, watching or in a replay (phones too); PREVIOUS beside NEXT; the phone's back button steps back instead of asking to quit.",
+	]},
+	{"v": "0.38.394", "items": [
+		"Main menu: an open group shows its name under the title (PLAY, MULTIPLAYER, EXTRAS; PLAY › CAMPAIGN, PLAY › WORLD WAR).",
+	]},
+	{"v": "0.38.393", "items": [
+		"Spectating: the camera and the vision are two choices now (free or locked on a player; everything or only what they see), keys L and V; the follow camera only shows what that player can see; watching uses the neutral brass cursor; the Brood cursors' barbs are green.",
+	]},
 	{"v": "0.38.392", "items": [
 		"Main menu painting: the clockwork soldier's round shield is whole again, with the sword blade crossing in front of it.",
 	]},

@@ -41,6 +41,7 @@ static var gear_turn := true          # TURNING GEARS (experiment, on for now): 
 static var mini_alpha := 0.6          # how solid the minimap is drawn (0.2 to 1)
 const OVERLAY_DEFAULT := 0.6
 static var still_report_btn := true   # SHOW PICTURE REPORT BUTTON (still-review): the flag on a campaign still (StillReportIcon)
+static var menu_last := {}     # the main menu's green button: per group, the last button pressed there (owner 2026-12-06)
 static var menu_picture := ""   # MAIN MENU PICTURE (StillGallery): "" the battle painting, "random", or a seen still
 static var overlay_alpha := OVERLAY_DEFAULT   # OVERLAY OPACITY (docs/overlay_alpha.md): how solid the bars, chevrons and marks over units and buildings are (0.3 to 1; selected and hovered: full)
 static var relay_url := "wss://pocketrts-relay.salgarellius-rts.workers.dev"   # online: the relay (tools/relay/README.md)
@@ -110,6 +111,8 @@ static func load_all() -> void:
 		mini_alpha = clampf(_float(cfg, "input", "mini_alpha", 0.6), 0.2, 1.0)
 		overlay_alpha = clampf(_float(cfg, "ui", "overlay_alpha", OVERLAY_DEFAULT), 0.3, 1.0)
 		menu_picture = _str(cfg, "ui", "menu_picture", "")
+		var ml = cfg.get_value("ui", "menu_last", {})
+		menu_last = ml if ml is Dictionary else {}
 		still_report_btn = _bool(cfg, "ui", "still_report_btn", true)
 		relay_url = _str(cfg, "online", "relay_url", relay_url)
 		if relay_url.contains("YOURNAME") or relay_url.strip_edges() == "":
@@ -186,6 +189,7 @@ static func save_all() -> void:
 	cfg.set_value("input", "mini_alpha", mini_alpha)
 	cfg.set_value("ui", "overlay_alpha", overlay_alpha)
 	cfg.set_value("ui", "menu_picture", menu_picture)
+	cfg.set_value("ui", "menu_last", menu_last)
 	cfg.set_value("ui", "still_report_btn", still_report_btn)
 	cfg.set_value("online", "relay_url", relay_url)
 	cfg.set_value("online", "ladder_url", ladder_url)

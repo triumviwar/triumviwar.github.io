@@ -40,6 +40,7 @@ var _turn_key := ""                # guest: the season and turn last shown (a ne
 var _won_shown := false
 var _asked := false                # guest: the battle question now shown
 var _away_asked := ""              # host: the side whose absent player was asked about
+var marks: WWMarks = null          # THE REVAMP's map layer (settlements, banners, the movement range)
 
 
 # ------------------------------------------------------------------ the setup page
@@ -236,6 +237,12 @@ func _build() -> void:
 	add_child(map)
 	map.region_tapped.connect(_on_region)
 	map.army_tapped.connect(_on_army)
+	if war.settled():
+		map.layered = true
+		marks = WWMarks.new()
+		marks.map = map
+		marks.name = "WW_Marks"
+		map.add_child(marks)
 	# the top bar
 	var top := PanelContainer.new()
 	top.add_theme_stylebox_override("panel", UiStyle.box(UiStyle.PANEL, UiStyle.TRIM_DIM, 1, 0, 6.0))
@@ -370,10 +377,14 @@ func _update_hint() -> void:
 			hint.text = Loc.t("%s has left the room. Their side waits for them.") % net.who_text(f)
 	elif busy or not war.is_human(f):
 		hint.text = Loc.t("%s is moving...") % Loc.t(WWRules.NAME[f])
+	elif map.selected_army != "" and not map.targets.is_empty() and war.settled():
+		hint.text = Loc.t("Tap a glowing region to march there: green your own land (the number: steps), red a battle, blue across the sea. Tap the army again to let it go.")
 	elif map.selected_army != "" and not map.targets.is_empty():
 		hint.text = Loc.t("Tap a glowing region to march there (a dotted line is a sea crossing). Tap the army again to let it go.")
 	elif map.selected_army != "":
 		hint.text = Loc.t("This army has marched this season. Pick another army, or END TURN.")
+	elif war.settled():
+		hint.text = Loc.t("Your armies are the banners with a gold ring. Tap one, then a glowing region (the number is its steps). Tap a region of yours to build in its slots or raise soldiers. Then END TURN.")
 	else:
 		hint.text = Loc.t("Your armies are the discs with a gold ring. Tap one, then a glowing region to march. Tap a region of yours to build or raise soldiers. Then END TURN.")
 
@@ -417,9 +428,18 @@ func _select(aid: String, rid: String) -> void:
 	map.selected_region = rid
 	map.targets = []
 	var a := war.army(aid)
+	if marks:
+		marks.reach = {}
+		marks.hidden_for = _mine() if net else (war.current() if _local(war.current()) else "")
 	if not a.is_empty() and String(a["f"]) == war.current() and _local(war.current()) and not war.d.has("fighting"):
-		for m in war.moves_for(aid):
-			map.targets.append(String(m["to"]))
+		if war.settled():
+			var rc := war.reach(aid)
+			map.targets = rc.keys()
+			if marks:
+				marks.reach = rc
+		else:
+			for m in war.moves_for(aid):
+				map.targets.append(String(m["to"]))
 	_fill_card(rid)
 	refresh()
 	_update_free()
@@ -432,7 +452,19 @@ func _march(aid: String, to: String) -> void:
 		net.send_order({"k": "move", "a": aid, "to": to})
 		_select("", to)
 		return
-	var res := war.move(aid, to)
+	var res := {}
+	var path: Array = war.path_to(aid, to) if war.settled() else []
+	if path.size() > 1:
+		# (THE MOVEMENT RANGE: the march goes step by step through its own land; it stops where something happens)
+		for i in path.size() - 1:
+			var r0 := war.move(aid, String(path[i]), true)
+			if String(r0.get("kind", "")) != "move":
+				res = r0
+				break
+		if res.is_empty() and not war.army(aid).is_empty():
+			res = war.move(aid, to)
+	else:
+		res = war.move(aid, to)
 	match String(res.get("kind", "")):
 		"battle":
 			_ask_battle(res["battle"], func() -> void:
@@ -457,6 +489,10 @@ func _fill_card(rid: String) -> void:
 		c.queue_free()
 	if rid == "":
 		card.visible = false
+		return
+	if war.settled():
+		card.visible = true
+		_fill_card4(rid)
 		return
 	card.visible = true
 	var pc: bool = Settings.pc()
@@ -648,7 +684,11 @@ func _start_turn(banner := true) -> void:
 			humans = 1
 		if humans > 1:
 			lines.append(Loc.t("Pass the device to the player of %s.") % Loc.t(WWRules.NAME[f]))
+		if war.settled():
+			lines += _summary_lines(f)
 		for e in war.d.get("report", []):
+			if war.settled() and e is Array and String(e[0]).begins_with("Income %d gold"):
+				continue          # (the summary has it)
 			lines.append(WWWar.line_text(e))
 		for e in _news():
 			lines.append(e)
@@ -950,7 +990,7 @@ func _banner(title: String, lines: Array, col: Color, on_ok: Callable, buttons: 
 	var rows := 0
 	var per := int((pan.custom_minimum_size.x - 40) / (8.5 if Settings.pc() else 9.5))
 	for l in lines:
-		rows += 1 + String(l).length() / maxi(20, per)
+		rows += 1 + (String(l[1]) if l is Array else String(l)).length() / maxi(20, per) + (1 if l is Array else 0)          # (an icon line is taller)
 	sc.custom_minimum_size = Vector2(0, mini(rows * (24 if Settings.pc() else 27) + 12, int(size.y * 0.55)))
 	sc.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	v.add_child(sc)
@@ -958,10 +998,21 @@ func _banner(title: String, lines: Array, col: Color, on_ok: Callable, buttons: 
 	lv.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	sc.add_child(lv)
 	for l in lines:
-		var lb := UiStyle.text(String(l), 16 if Settings.pc() else 18, UiStyle.TEXT, HORIZONTAL_ALIGNMENT_LEFT)
+		var lb := UiStyle.text(String(l[1]) if l is Array else String(l), 16 if Settings.pc() else 18, UiStyle.TEXT, HORIZONTAL_ALIGNMENT_LEFT)
 		lb.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		lb.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
-		lv.add_child(lb)
+		if l is Array:
+			# (a line with its icon: the turn summary)
+			var hb := HBoxContainer.new()
+			hb.add_theme_constant_override("separation", 8)
+			var ic := WWIcons.Icon.new(String(l[0]), 28.0 if Settings.pc() else 32.0)
+			ic.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+			hb.add_child(ic)
+			lb.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+			hb.add_child(lb)
+			lv.add_child(hb)
+		else:
+			lv.add_child(lb)
 	var row := HBoxContainer.new()
 	row.alignment = BoxContainer.ALIGNMENT_END
 	row.add_theme_constant_override("separation", 10)
@@ -1042,6 +1093,9 @@ const HELP := [
 	["MONEY", "Each region pays gold every season (its worth x 50, less where your side lives badly). The more land you hold, the less each new region adds. Armies cost 8% of their worth a season to keep, and regions far from your capital cost more (a sea crossing counts as two steps)."],
 	["UNREST", "Regions far from your capital (or from your nearest Fort, Works or Nest), or in a climate your side hates, grow restless; a big empire is restless everywhere. Above 40 a region may rise and become free again. An army standing there, a Church, a Regulator or a Nest calm it."],
 	["THE SIDES", "THE CROWN (purple) holds Rome; it fights a little better in temperate land and dislikes the jungle and the desert; Churches calm its lands, Forts raise its soldiers. THE CLOCKWORK (red) holds Nuremberg; it fights a little better in temperate land and earns as well in the cold; it RUSTS in wet land and the jungle (10% a season, 5% at each sea crossing), and its Trade Posts earn more side by side. THE BROOD (green) is the creatures of its Queen in the Amazon; it CAN'T LIVE IN THE COLD (30% a season, and it can't hold cold land), it fights well in the jungle and the wetlands, its creatures hunt men well (+25% against the Crown, +5% against the Clockwork) but a tenth die in the ships' holds at each sea crossing, and its Swamps turn land wet."],
+	["SETTLEMENTS AND BUILDINGS", "(In wars started since the settlements came.) Every region has a settlement: a village, a town, a city, a great city (the Brood's are swamps). It has building slots, one more than its size. Tap one of your regions, then BUILD...: each building has three tiers (Farms, Estates, Great Estates...), each costs gold and takes seasons, and a region builds one thing at a time. A building's tier can't be higher than the settlement's: GROW the settlement for more slots, more income and a stronger guard. Economy buildings earn, military ones raise soldiers, walls defend (guns, Pendulums, Ballistas and Brutes break walls), order buildings calm. The Brood has no buildings: its creatures root instead (Rootmaws, Mound Turtles, rooted Sires, egg beds, Mist Toads). A region taken loses its buildings and one size."],
+	["RAISING SOLDIERS", "(Settlement wars.) A regiment is raised only where a building raises it: the Crown's Barracks, Horse Breeder and Foundry; the Clockwork's Light Works and Heavy Works; the Brood's rooted Tyrant and Venom Sires. Each raises one regiment a season (more at its higher tiers, and cheaper at the last), and its second tier raises a new kind (Dragoons, Mortars, Netters, Spring Ballistas, Tyrant and Venom Challengers). The region's panel shows which building each regiment needs."],
+	["MARCHING", "(Settlement wars.) An army has two marching steps a season: tap it and the regions it can reach glow, each with the steps it costs; the route to the one under the pointer is drawn. It walks on only through your own land; marching into another side's or free land ends the march (a battle), and a sea crossing takes both steps."],
 	["WINNING", "A side whose capital is taken is out of the war (for the Brood: the Queen is dead). The war ends when one side is left, or (by the setup) when a side holds 8 of the 15 key regions (the diamonds; capitals are stars), and always at the last season: then the most land wins."],
 	["SAVING", "The war is saved at the end of every turn. SAVE & LEAVE goes back to your wars; CONTINUE there brings it back."],
 ]
@@ -1169,6 +1223,9 @@ func remote_order(f: String, o: Dictionary) -> void:
 		"recruit":
 			if war.recruit(String(o.get("r", "")), String(o.get("g", ""))).is_empty():
 				_toast(war.recruit_problem(String(o.get("r", "")), String(o.get("g", ""))))
+		"raze":
+			if not war.raze(String(o.get("r", "")), String(o.get("b", ""))):
+				_toast(war.raze_problem(String(o.get("r", "")), String(o.get("b", ""))))
 		"split":
 			var a := war.army(String(o.get("a", "")))
 			if not a.is_empty() and String(a["f"]) == f:
@@ -1277,3 +1334,421 @@ func room_lost(why: String) -> void:
 				net.war.save()
 			net.close()
 		WWOnline.open_page(main))
+
+
+# ------------------------------------------------------------------ THE SETTLEMENTS (rules version 4, docs/world_war_revamp.md)
+
+## The region panel with settlements: the settlement and its numbers, the BUILDING SLOTS (tap one: the building
+## browser), the construction under way, GROW THE SETTLEMENT, RAISE SOLDIERS (each regiment and the building that
+## raises it), and the armies.
+func _fill_card4(rid: String) -> void:
+	var pc: bool = Settings.pc()
+	var fs := 15 if pc else 17
+	var r := WWRules.region(rid)
+	var o := war.owner(rid)
+	var f := war.current()
+	var reg: Dictionary = war.d["regions"][rid]
+	var head := HBoxContainer.new()
+	head.add_theme_constant_override("separation", 8)
+	card_box.add_child(head)
+	var ic := WWIcons.Icon.new(WWBuild.main_id(o), 52.0 if pc else 58.0)
+	ic.pips = war.tier(rid)
+	ic.pips_max = WWBuild.max_tier(rid, o != "" and war.capital(o) == rid)
+	ic.dim = o == ""
+	head.add_child(ic)
+	var hv := VBoxContainer.new()
+	hv.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	hv.add_theme_constant_override("separation", 0)
+	head.add_child(hv)
+	var t := UiStyle.heading(Loc.t(String(r["name"])), 24, UiStyle.TRIM)
+	t.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
+	t.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+	hv.add_child(t)
+	var tags: Array = [Loc.t(WWBuild.main_name(o, war.tier(rid)))]
+	for ff in war.d["factions"]:
+		if war.alive(ff) and war.capital(ff) == rid:
+			tags.append(Loc.t("capital"))
+	if WWRules.is_key(rid):
+		tags.append(Loc.t("key region"))
+	if bool(r.get("port", false)):
+		tags.append(Loc.t("port"))
+	var comma := ", "
+	var sub := UiStyle.text(comma.join(tags) + "  ·  " + Loc.t(WWRules.NAME[o]), fs - 1, WWRules.COLOUR[o].lightened(0.45), HORIZONTAL_ALIGNMENT_LEFT)
+	sub.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+	sub.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	hv.add_child(sub)
+	var x: Button = main._button("X", func() -> void: _select("", ""))
+	x.custom_minimum_size = Vector2(40, 36)
+	x.size_flags_vertical = Control.SIZE_SHRINK_BEGIN
+	head.add_child(x)
+	# the numbers, each with its sign
+	var stats := HFlowContainer.new()
+	stats.add_theme_constant_override("h_separation", 12)
+	card_box.add_child(stats)
+	if o != "":
+		stats.add_child(_stat("income", "+%d" % int(war.region_income(rid, o)), Loc.t("Gold a season from this region.")))
+		if rid != war.capital(o):
+			var u := int(reg["unrest"])
+			stats.add_child(_stat("unrest", str(u), Loc.t("Unrest (0-100): from 40 it may rise and break free."), UiStyle.BAD if u >= 40 else (Color(1, 0.8, 0.4) if u >= 25 else UiStyle.TEXT)))
+		stats.add_child(_stat("defence", str(int(war.region_guard(rid))), Loc.t("The region's own guard, before any army: its walls, its size, a capital's guard.")))
+		var nr := 0
+		for sl in reg.get("slots", []):
+			nr += int(WWBuild.tier_of(o, String(sl["b"]), int(sl["t"])).get("raise_n", 0))
+		if nr > 0:
+			stats.add_child(_stat("raise", str(nr), Loc.t("Regiments its buildings can raise a season.")))
+		var md := maxf(war.numf("MEND") if rid == war.capital(o) else 0.0, WWBuild.best(reg, o, "mend"))
+		if md > 0.0:
+			stats.add_child(_stat("mend", "%d%%" % int(round(md * 100)), Loc.t("Armies here get back this share of their men a season.")))
+	else:
+		stats.add_child(_stat("defence", str(int(reg["guard"])), Loc.t("Free land, held by its own militia.")))
+	var land := UiStyle.text(Loc.t(BIOME_WORDS.get(war.biome_now(rid), "")), fs - 1, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT)
+	land.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	land.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+	card_box.add_child(land)
+	var mine := o == f and _local(f) and not busy and String(war.d["winner"]) == "" and not war.d.has("fighting")
+	# the slots
+	if o != "":
+		var used: Array = reg.get("slots", [])
+		var n := WWBuild.slots_for(war.tier(rid))
+		var nmax := WWBuild.slots_for(WWBuild.max_tier(rid, war.capital(o) == rid))
+		card_box.add_child(UiStyle.heading(Loc.t("BUILDINGS (%d of %d slots)") % [used.size(), n], 18, UiStyle.TRIM))
+		var grid := HFlowContainer.new()
+		grid.add_theme_constant_override("h_separation", 6)
+		grid.add_theme_constant_override("v_separation", 6)
+		card_box.add_child(grid)
+		var cons: Dictionary = reg.get("cons", {})
+		for i in nmax:
+			if i < used.size():
+				var b := String(used[i]["b"])
+				var bt := int(used[i]["t"])
+				var prog := -1.0
+				if String(cons.get("b", "")) == b:
+					prog = 1.0 - float(cons["left"]) / maxf(1.0, float(WWBuild.tier_of(o, b, int(cons["t"])).get("turns", 1)))
+				grid.add_child(_slot(b, bt, Loc.t(String(WWBuild.tier_of(o, b, bt).get("name", b))), prog, mine, func() -> void: _open_browser(rid, b)))
+			elif i == used.size() and String(cons.get("b", "")) != "" and WWBuild.has(reg, String(cons["b"])) == 0 and String(cons["b"]) != WWBuild.main_id(o):
+				var cb := String(cons["b"])
+				grid.add_child(_slot(cb, 0, Loc.t(String(WWBuild.tier_of(o, cb, 1).get("name", cb))), 1.0 - float(cons["left"]) / maxf(1.0, float(WWBuild.tier_of(o, cb, 1).get("turns", 1))), mine, func() -> void: _open_browser(rid, "")))
+			elif i < n:
+				grid.add_child(_slot("slot", 0, Loc.t("empty"), -1.0, mine, func() -> void: _open_browser(rid, "")))
+			else:
+				grid.add_child(_slot("lock", 0, Loc.t(WWBuild.main_name(o, mini(4, war.tier(rid) + (i - n) + 1))), -1.0, false, Callable()))
+		if not cons.is_empty():
+			var td := WWBuild.tier_of(o, String(cons["b"]), int(cons["t"]))
+			var cl := UiStyle.text(Loc.t("Being built: %s, %d season(s) left.") % [Loc.t(String(td.get("name", ""))), int(cons["left"])], fs - 1, Color(1, 0.85, 0.4), HORIZONTAL_ALIGNMENT_LEFT)
+			cl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+			cl.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+			card_box.add_child(cl)
+		if mine:
+			var row := HBoxContainer.new()
+			card_box.add_child(row)
+			var bb: Button = main._button("BUILD...", func() -> void: _open_browser(rid, ""))
+			bb.add_theme_font_size_override("font_size", fs)
+			bb.name = "WW_Build"
+			UiStyle.primary(bb)
+			row.add_child(bb)
+			var nt := war.tier(rid) + 1
+			if nt <= WWBuild.max_tier(rid, war.capital(o) == rid):
+				var mid := WWBuild.main_id(o)
+				var gb: Button = main._button(Loc.t("GROW TO %s (%d gold, %d seasons)") % [Loc.t(WWBuild.main_name(o, nt)).to_upper(), war.build_cost(rid, mid), int(WWBuild.MAIN_COST[nt][1])], func() -> void:
+					if _send({"k": "build", "r": rid, "b": mid}):
+						return
+					war.build(rid, mid)
+					_fill_card(rid)
+					refresh())
+				gb.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+				gb.add_theme_font_size_override("font_size", fs - 1)
+				gb.disabled = war.build_problem(rid, mid) != ""
+				gb.tooltip_text = Loc.t(war.build_problem(rid, mid)) if gb.disabled else Loc.t("A bigger settlement: one more building slot, more income and defence.")
+				gb.name = "WW_Grow"
+				row.add_child(gb)
+	# raising soldiers
+	if mine:
+		var raises := WWBuild.raises(reg, f)
+		card_box.add_child(UiStyle.heading("RAISE SOLDIERS", 18, UiStyle.TRIM))
+		for rg in war.regiments(f):
+			var gid := String(rg["id"])
+			var units: Dictionary = rg["units"]
+			var k0: String = units.keys()[0]
+			var desc := Loc.t("%d %s, strength %d.") % [int(units[k0]), Loc.t(WWRules.UNIT_NAME[k0]), WWRules.regiment_cost(rg)]
+			if raises.has(gid):
+				var ch := String(raises[gid])
+				desc += "  " + Loc.t("Raised by the %s (%d more this season).") % [Loc.t(String(WWBuild.tier_of(f, ch, WWBuild.has(reg, ch)).get("name", ""))), WWBuild.raise_left(reg, f, ch)]
+				card_box.add_child(_action(Loc.t("%s  (%d gold)") % [Loc.t(String(rg["name"])), war.recruit_cost(rid, gid)], desc,
+					war.recruit_problem(rid, gid), func() -> void:
+						if _send({"k": "recruit", "r": rid, "g": gid}):
+							return
+						war.recruit(rid, gid)
+						_select(map.selected_army, rid)))
+			else:
+				var by := war.raised_by(f, gid)
+				var need := UiStyle.text(Loc.t("%s: needs a %s here.") % [Loc.t(String(rg["name"])), Loc.t(String(WWBuild.tier_of(f, String(by[0]), int(by[1])).get("name", "?")))], fs - 2, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT)
+				need.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+				need.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+				card_box.add_child(need)
+	# the armies here
+	for a in war.armies_at(rid):
+		card_box.add_child(_army_box(a, fs))
+
+
+## One number with its sign (and a tooltip).
+func _stat(icon: String, value: String, tip: String, col := UiStyle.TEXT) -> Control:
+	var hb := HBoxContainer.new()
+	hb.add_theme_constant_override("separation", 3)
+	hb.tooltip_text = tip
+	hb.mouse_filter = Control.MOUSE_FILTER_PASS
+	var ic := WWIcons.Icon.new(icon, 22.0 if Settings.pc() else 26.0, false)
+	ic.tooltip_text = tip
+	hb.add_child(ic)
+	var l := UiStyle.text(value, 16 if Settings.pc() else 18, col, HORIZONTAL_ALIGNMENT_LEFT, true)
+	l.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+	hb.add_child(l)
+	return hb
+
+
+## A building slot: its icon with its tier, the name under it; a tap opens the building browser.
+func _slot(id: String, t: int, label: String, progress: float, active: bool, cb: Callable) -> Control:
+	var pc: bool = Settings.pc()
+	var b := Button.new()
+	b.custom_minimum_size = Vector2(62, 78) if pc else Vector2(70, 86)
+	b.flat = true
+	b.disabled = not active
+	b.tooltip_text = label
+	b.name = "WW_Slot_" + id
+	b.focus_mode = Control.FOCUS_NONE
+	if cb.is_valid():
+		b.pressed.connect(func() -> void:
+			Sfx.play_any(["ui/click", "click"])
+			cb.call())
+	var v := VBoxContainer.new()
+	v.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	v.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	v.add_theme_constant_override("separation", 1)
+	b.add_child(v)
+	var ic := WWIcons.Icon.new(id, 50.0 if pc else 56.0, id != "slot" and id != "lock")
+	ic.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	ic.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+	if t > 0 and WWBuild.chain(WWBuild.side_of(id), id).size() > 0:
+		ic.pips = t
+		ic.pips_max = 3
+	ic.progress = progress
+	ic.dim = id == "lock"
+	v.add_child(ic)
+	var l := UiStyle.text(label, 11 if pc else 12, UiStyle.MUTED if id in ["slot", "lock"] else UiStyle.TEXT, HORIZONTAL_ALIGNMENT_CENTER)
+	l.clip_text = true
+	l.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
+	l.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+	l.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	v.add_child(l)
+	return b
+
+
+## What a tier does, in plain words.
+func _tier_words(f: String, td: Dictionary) -> String:
+	var w: Array = []
+	if float(td.get("income", 0.0)) > 0.0:
+		w.append(Loc.t("+%d%% income") % int(round(float(td["income"]) * 100)))
+	if int(td.get("gold", 0)) > 0:
+		w.append(Loc.t("+%d gold a season") % int(td["gold"]))
+	if int(td.get("defence", 0)) > 0:
+		w.append(Loc.t("+%d to its defence") % int(td["defence"]))
+	if float(td.get("calm", 0.0)) > 0.0:
+		w.append(Loc.t("-%d unrest a season") % int(td["calm"]))
+	if float(td.get("mend", 0.0)) > 0.0:
+		w.append(Loc.t("armies here get back %d%% a season") % int(round(float(td["mend"]) * 100)))
+	if not (td.get("raise", []) as Array).is_empty():
+		var names: Array = []
+		for g in td["raise"]:
+			names.append(Loc.t(String(WWRules.regiment(f, String(g)).get("name", g))))
+		w.append(Loc.t("raises %s (%d a season)") % [", ".join(names), int(td.get("raise_n", 1))])
+	if float(td.get("cheap", 0.0)) > 0.0:
+		w.append(Loc.t("its regiments cost %d%% less") % int(round(float(td["cheap"]) * 100)))
+	if bool(td.get("seat", false)):
+		w.append(Loc.t("unrest around is counted from here"))
+	if bool(td.get("trade", false)):
+		w.append(Loc.t("+10% more for each one next to it"))
+	if bool(td.get("norust", false)):
+		w.append(Loc.t("armies here never rust"))
+	if float(td.get("upkeep", 0.0)) > 0.0:
+		w.append(Loc.t("armies here cost %d%% less upkeep") % int(round(float(td["upkeep"]) * 100)))
+	if bool(td.get("hide", false)):
+		w.append(Loc.t("the enemy can't see the strength of armies here"))
+	if td.has("storm"):
+		w.append(Loc.t("no storms at sea from here") if float(td["storm"]) <= 0.0 else Loc.t("half the storms at sea from here"))
+	var txt := ", ".join(w)
+	return (txt.substr(0, 1).to_upper() + txt.substr(1) + ".") if txt != "" else ""
+
+
+## THE BUILDING BROWSER: every chain of the side by category, what its next tier costs and does, its whole ladder,
+## BUILD / UPGRADE (or why not), PULL DOWN for one standing.
+func _open_browser(rid: String, focus := "") -> void:
+	_close_overlay()
+	var f := war.owner(rid)
+	if f == "" or not _local(war.current()) or f != war.current():
+		return
+	var pc: bool = Settings.pc()
+	var reg: Dictionary = war.d["regions"][rid]
+	var shade := ColorRect.new()
+	shade.color = Color(0, 0, 0, 0.55)
+	shade.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	shade.name = "WW_Browser"
+	add_child(shade)
+	overlay = shade
+	var mc := MarginContainer.new()
+	mc.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	for side in ["left", "right", "top", "bottom"]:
+		mc.add_theme_constant_override("margin_" + side, (60 if side in ["left", "right"] else 30) if pc else 10)
+	shade.add_child(mc)
+	var pan := PanelContainer.new()
+	pan.add_theme_stylebox_override("panel", UiStyle.box(UiStyle.PANEL, WWRules.COLOUR[f], 3, 12, 14.0))
+	mc.add_child(pan)
+	var v := VBoxContainer.new()
+	v.add_theme_constant_override("separation", 6)
+	pan.add_child(v)
+	var head := HBoxContainer.new()
+	v.add_child(head)
+	var t := UiStyle.heading(Loc.t("BUILD IN %s") % Loc.t(String(WWRules.region(rid)["name"])).to_upper(), 24, UiStyle.TRIM)
+	t.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	t.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
+	t.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+	head.add_child(t)
+	var close: Button = main._button("CLOSE", func() -> void:
+		_close_overlay()
+		_fill_card(rid))
+	close.custom_minimum_size = Vector2(120, 44)
+	close.name = "WW_BrowserClose"
+	head.add_child(close)
+	var info := UiStyle.text(Loc.t("%s: %d of %d slots used, gold %d. One thing is built at a time; a building's tier can't be higher than the settlement's.") % [
+		Loc.t(WWBuild.main_name(f, war.tier(rid))), (reg["slots"] as Array).size(), WWBuild.slots_for(war.tier(rid)), war.gold(f)], 14 if pc else 16, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT)
+	info.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	info.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+	v.add_child(info)
+	var sc := ScrollContainer.new()
+	sc.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	sc.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	v.add_child(sc)
+	var body := VBoxContainer.new()
+	body.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	body.add_theme_constant_override("separation", 6)
+	sc.add_child(body)
+	var focus_row: Control = null
+	for cat in WWBuild.CATS:
+		var chs: Array = WWBuild.chains(f).filter(func(c) -> bool: return String(c["cat"]) == cat)
+		if chs.is_empty():
+			continue
+		body.add_child(UiStyle.heading(Loc.t(WWBuild.CAT_NAME[cat]).to_upper(), 18, WWBuild.CAT_COLOUR[cat].lightened(0.3)))
+		for c in chs:
+			var row := _browser_row(rid, f, c)
+			body.add_child(row)
+			if String(c["id"]) == focus:
+				focus_row = row
+	if focus_row:
+		(func() -> void:
+			await get_tree().process_frame
+			if is_instance_valid(sc) and is_instance_valid(focus_row):
+				sc.ensure_control_visible(focus_row)).call_deferred()
+
+
+func _browser_row(rid: String, f: String, c: Dictionary) -> Control:
+	var pc: bool = Settings.pc()
+	var reg: Dictionary = war.d["regions"][rid]
+	var bid := String(c["id"])
+	var have := WWBuild.has(reg, bid)
+	var nt := WWBuild.next_of(reg, f, bid)
+	var pan := PanelContainer.new()
+	pan.add_theme_stylebox_override("panel", UiStyle.box(UiStyle.PANEL_LIGHT, WWBuild.CAT_COLOUR[String(c["cat"])].darkened(0.2) if have > 0 else UiStyle.TRIM_DIM, 1, 8, 8.0))
+	pan.name = "WW_Chain_" + bid
+	var hb := HBoxContainer.new()
+	hb.add_theme_constant_override("separation", 10)
+	pan.add_child(hb)
+	var ic := WWIcons.Icon.new(bid, 58.0 if pc else 64.0)
+	ic.pips = have
+	ic.pips_max = (c["tiers"] as Array).size()
+	ic.size_flags_vertical = Control.SIZE_SHRINK_BEGIN
+	hb.add_child(ic)
+	var v := VBoxContainer.new()
+	v.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	v.add_theme_constant_override("separation", 2)
+	hb.add_child(v)
+	# the ladder: Farms > Estates > Great Estates (the ones standing marked)
+	var ladder: Array = []
+	var ts: Array = c["tiers"]
+	for i in ts.size():
+		ladder.append(("✓ " if i < have else "") + Loc.t(String(ts[i]["name"])))
+	var arrow := "  ›  "
+	var lt := UiStyle.text(arrow.join(ladder), 15 if pc else 17, UiStyle.TEXT, HORIZONTAL_ALIGNMENT_LEFT, true)
+	lt.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	lt.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+	v.add_child(lt)
+	var td: Dictionary = ts[mini(maxi(nt, 1), ts.size()) - 1] if nt > 0 else ts[have - 1]
+	var words := UiStyle.text((Loc.t("Next, %s:") % Loc.t(String(td["name"])) if nt > 0 else Loc.t("Built in full:")) + " " + _tier_words(f, td), 13 if pc else 15, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT)
+	words.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	words.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+	v.add_child(words)
+	var prob := war.build_problem(rid, bid) if nt > 0 else ""
+	if prob != "" and nt > 0:
+		var pl := UiStyle.text(Loc.t(prob), 13 if pc else 15, UiStyle.BAD, HORIZONTAL_ALIGNMENT_LEFT)
+		pl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		pl.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+		v.add_child(pl)
+	var bv := VBoxContainer.new()
+	bv.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	hb.add_child(bv)
+	if nt > 0:
+		var label := Loc.t("BUILD") if have == 0 else Loc.t("UPGRADE")
+		var two := "%s\n%d · %s"
+		var b: Button = main._button(two % [label, int(td["cost"]), Loc.t("%d season(s)") % int(td["turns"])], func() -> void:
+			if _send({"k": "build", "r": rid, "b": bid}):
+				_close_overlay()
+				return
+			war.build(rid, bid)
+			_close_overlay()
+			_fill_card(rid)
+			refresh())
+		b.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+		b.custom_minimum_size = Vector2(130 if pc else 140, 56)
+		b.add_theme_font_size_override("font_size", 14 if pc else 16)
+		b.disabled = prob != ""
+		b.name = "WW_BuildBtn_" + bid
+		if not b.disabled:
+			UiStyle.primary(b)
+		bv.add_child(b)
+	if have > 0:
+		var rz: Button = main._button("PULL DOWN", func() -> void:
+			main.ask(Loc.t("Pull down the %s? Its slot is free at once; nothing is paid back.") % Loc.t(String(ts[have - 1]["name"])), "PULL DOWN", func() -> void:
+				if _send({"k": "raze", "r": rid, "b": bid}):
+					_close_overlay()
+					return
+				war.raze(rid, bid)
+				_close_overlay()
+				_fill_card(rid)
+				refresh()))
+		rz.custom_minimum_size = Vector2(130 if pc else 140, 40)
+		rz.add_theme_font_size_override("font_size", 13 if pc else 15)
+		rz.disabled = war.raze_problem(rid, bid) != ""
+		rz.name = "WW_Raze_" + bid
+		bv.add_child(rz)
+	return pan
+
+
+## THE TURN SUMMARY (the turn banner's first lines): the treasury, what was finished and what is still being built,
+## regions with an empty slot and nothing under way, restless regions, where soldiers can be raised.
+func _summary_lines(f: String) -> Array:
+	var out: Array = []
+	var fd: Dictionary = war.d["factions"][f]
+	out.append(["income", Loc.t("Treasury %d gold: %d came in, %d went on armies and far lands.") % [war.gold(f), int(fd.get("income_last", 0)), int(fd.get("upkeep_last", 0))]])
+	var sm: Dictionary = war.d.get("summary", {})
+	if String(sm.get("f", "")) != f:
+		return out
+	for b in sm.get("built", []):
+		out.append([String(b[1]), Loc.t("Finished in %s: %s.") % [Loc.t(String(WWRules.region(String(b[0]))["name"])), Loc.t(String(WWBuild.tier_of(f, String(b[1]), int(b[2])).get("name", "")))]])
+	for g in sm.get("going", []):
+		out.append(["build", Loc.t("Being built in %s: %s, %d season(s) left.") % [Loc.t(String(WWRules.region(String(g[0]))["name"])), Loc.t(String(WWBuild.tier_of(f, String(g[1]), int(g[2])).get("name", ""))), int(g[3])]])
+	var idle: Array = sm.get("idle", [])
+	if not idle.is_empty():
+		out.append(["slot", Loc.t("%d of your regions have an empty building slot and nothing being built: %s.") % [idle.size(), ", ".join(idle.slice(0, 5).map(func(r) -> String: return Loc.t(String(WWRules.region(String(r))["name"]))))]])
+	var rs: Array = sm.get("restless", [])
+	if not rs.is_empty():
+		out.append(["unrest", Loc.t("Restless (unrest 30 or more): %s. An army there or an order building calms it.") % ", ".join(rs.slice(0, 5).map(func(r) -> String: return Loc.t(String(WWRules.region(String(r))["name"]))))])
+	var musters := war.regions_of(f).filter(func(r) -> bool: return war.is_muster(r, f))
+	out.append(["raise", Loc.t("Soldiers can be raised in %d of your regions.") % musters.size()])
+	return out

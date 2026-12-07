@@ -195,7 +195,7 @@ static func _write_file(text: String, path := PATH) -> void:
 ## `replay`: a MIXED replay's keyframe (ReplayMixRecorder): a watched match too, and each unit and building keeps its
 ## id ("nid") and each unit its order ("o": [order, point, target id]) so the viewer can go on from it.
 static func capture(game: Game, cfg: Dictionary, replay := false) -> Dictionary:
-	if game == null or game.edit_mode or ((game.over or game.demo) and not replay):
+	if game == null or game.edit_mode or ((game.over or (game.demo and (game.replay != null or game.net_watch))) and not replay):
 		return {}
 	var d := {"version": ProjectSettings.get_setting("application/config/version", "dev"),
 		"saved_at": Time.get_datetime_string_from_system(false, true), "cfg": cfg, "clock": game.clock,

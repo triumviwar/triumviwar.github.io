@@ -161,10 +161,13 @@ func _run() -> void:
 		g.spectator.set_mode("follow", 0)
 		r = await _watch(g, 300)
 		check("watching (%s) following P1: never to the corner" % dev, not r[1] and not r[2], str(r))
-		# the user pans while following: it lets go and stays
+		# the user pans while the camera is locked on P1: refused, still locked (spectator-camera, owner 2026-12-06)
 		g.controls._user_cam()
+		check("watching (%s) a pan while locked: still locked" % dev, g.spectator.locked)
+		# unlocked (L): the view stays
+		g.spectator.key(KEY_L)
 		r = await _watch(g, 150)
-		check("watching (%s) panned off the follow: the view stays" % dev, float(r[0]) < 2.0 and not r[1] and not r[2], str(r, " ", g.spectator.mode))
+		check("watching (%s) unlocked: the view stays" % dev, float(r[0]) < 2.0 and not r[1] and not r[2] and not g.spectator.locked, str(r, " ", g.spectator.mode))
 		if dev == "phone" and g.rec != null:
 			# ---- a replay of it
 			var path: String = g.rec.finish(-1)

@@ -1,0 +1,37 @@
+# spectator-camera (owner 2026-12-06): watching, CAMERA (free / locked on the player) and VISION (everything / theirs) apart
+
+> Free camera · all vision
+pt Câmera livre · toda a visão
+es Cámara libre · toda la visión
+
+> Free camera · %s's vision
+pt Câmera livre · visão de %s
+es Cámara libre · visión de %s
+
+> Locked on %s · all vision
+pt Travada em %s · toda a visão
+es Fijada en %s · toda la visión
+
+> Locked on %s · their vision
+pt Travada em %s · a visão dele
+es Fijada en %s · su visión
+
+> Camera: free
+pt Câmera: livre
+es Cámara: libre
+
+> Camera: locked on the player
+pt Câmera: travada no jogador
+es Cámara: fijada en el jugador
+
+> Vision: everything
+pt Visão: tudo
+es Visión: todo
+
+> Vision: only what they see
+pt Visão: só o que ele vê
+es Visión: solo lo que ve
+
+> Camera locked on P%d: L or Camera: free in VIEW unlocks it
+pt Câmera travada em J%d: L ou Câmera: livre em VISTA destrava
+es Cámara fijada en J%d: L o Cámara: libre en VISTA la libera

@@ -148,9 +148,9 @@ func _next_fog() -> void:
 	var i := order.find(cur)
 	var nxt: int = order[(i + 1) % order.size()]
 	if nxt < 0:
-		sp.set_mode("all", 0)
+		sp.set_view(sp.locked, true, sp.team)       # (the camera stays as it was, locked or free: spectator.gd)
 	else:
-		sp.set_mode("free", nxt)
+		sp.set_view(sp.locked, false, nxt)
 	_refresh()
 
 

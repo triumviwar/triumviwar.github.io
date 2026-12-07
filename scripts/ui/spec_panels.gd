@@ -776,7 +776,8 @@ func go_to(h: Dictionary) -> void:
 	_cycle[ck] = i
 	game.set_selection(list)
 	var e: Entity = list[i]
-	game.camera.position = e.center() if e is Building else e.position
+	if game.spectator == null or not game.spectator.cam_locked():
+		game.camera.position = e.center() if e is Building else e.position      # (locked on a player: selected, not jumped to)
 
 
 ## The tooltip for an icon: what it is, how many, and what a click does.

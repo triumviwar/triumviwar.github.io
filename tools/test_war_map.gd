@@ -27,7 +27,29 @@ func _initialize() -> void:
 	_run.call_deferred()
 
 
+## THE WAR MAP UP CLOSE (docs/war_map_zoom.md): the painted-sheet shader, the finer land's file and its tiles.
+func _zoom_checks() -> void:
+	var sl = load("res://scripts/campaign/sheet_layer.gd")
+	check("zoom: the painted-sheet shader loads", sl.material() != null and sl.material().shader != null)
+	var fl = load("res://scripts/campaign/fine_land.gd").new()
+	check("zoom: the finer land's file reads", fl.ok and fl._index.size() > 300, "%d tiles" % fl._index.size())
+	var keys: Array = fl.keys_in(Rect2(WarMapData.to_map(-12, 72), WarMapData.to_map(45, 34) - WarMapData.to_map(-12, 72)))
+	var n := 0
+	while not fl.want(keys) and n < 1000:
+		n += 1
+	var pts := 0
+	var fills := 0
+	for k in keys:
+		var t: Dictionary = fl.get_tile(k)
+		for c in t["coast"]:
+			pts += (c[1] as PackedVector2Array).size()
+		fills += (t["fill"] as Array).size()
+	check("zoom: Europe's finer tiles build, with coasts and land", keys.size() > 10 and pts > 5000 and fills > 10,
+		"%d tiles, %d coast points, %d land pieces" % [keys.size(), pts, fills])
+
+
 func _finish() -> void:
+	_zoom_checks()
 	DirAccess.remove_absolute(ProjectSettings.globalize_path(Campaign.PROGRESS))
 	if _kept != "":
 		var f := FileAccess.open(Campaign.PROGRESS, FileAccess.WRITE)

@@ -192,6 +192,25 @@ func _run() -> void:
 	var fo: Control = root.gui_get_focus_owner()
 	var first_id := "continue" if main.menu_buttons.has("continue") else "tutorial"
 	_check("Enter on PLAY: PLAY's first button has the focus", _on_group("play") and fo != null and fo == main.menu_buttons.get(first_id), [main.menu_group, fo])
+	# the group's name over its buttons (the owner 2026-12-06), none on the top level
+	for gg in [["", ""], ["play", "PLAY"], ["multi", "MULTIPLAYER"], ["extras", "EXTRAS"], ["camp", "PLAY  ›  CAMPAIGN"], ["ww", "PLAY  ›  WORLD WAR"]]:
+		main.menu_group = gg[0]
+		main.show_menu()
+		await process_frame
+		await process_frame
+		var hd: Label = main._menu_head
+		if gg[0] == "":
+			_check("no heading on the top level", hd == null, hd)
+			continue
+		var hr := Rect2(hd.position, hd.size) if hd else Rect2()
+		var clear := hd != null and not hr.intersects(main.menu_keepout(main._menu_grid.size)) and not hr.intersects(Rect2(main._menu_title.position, main._menu_title.size))
+		for id in main.menu_buttons:
+			clear = clear and not hr.intersects(Rect2(main.menu_buttons[id].position, main.menu_buttons[id].size))
+		var fits: bool = hd != null and hd.get_theme_font("font").get_string_size(hd.text, HORIZONTAL_ALIGNMENT_LEFT, -1, hd.get_theme_font_size("font_size")).x <= hr.size.x
+		_check("heading of %s: %s, clear of the title, the cross and the buttons, fits" % [gg[0], gg[1]], hd != null and hd.text == gg[1] and clear and fits, [hd.text if hd else null, hr])
+	main.menu_group = "play"
+	main.show_menu()
+	await process_frame
 	# the cross at every screen size: no cell of any group over it
 	for vs in [Vector2(1280, 720), Vector2(1600, 720), Vector2(1707, 720), Vector2(1280, 960), Vector2(1280, 800), Vector2(1440, 720)]:
 		for pc in [true, false]:
