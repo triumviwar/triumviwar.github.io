@@ -4,6 +4,30 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.408", "items": [
+		"The Brood computer no longer see-saws its defence (out, back to the Mother, out again every few seconds): after pulling back it waits for a clear edge before going out again. Gun Crewmen are no longer counted as army in the match log.",
+	]},
+	{"v": "0.38.407", "items": [
+		"Haulers with a keg by a full Powder Wagon take it to another wagon that has room, nearest first, instead of standing about.",
+	]},
+	{"v": "0.38.406", "items": [
+		"The Musketeer standing toward the viewer is the older drawing again (the owner liked it better).",
+	]},
+	{"v": "0.38.405", "items": [
+		"Smoke no longer blinks: the haze was being blended between two different puffs as puffs ended (the game's motion smoothing), now switched off for the smoke; shot puffs fade from picture to picture and out, thick clouds no longer pulse, fading puffs no longer overshoot, and big volleys always make their smoke.",
+	]},
+	{"v": "0.38.404", "items": [
+		"CONTINUE comes back for matches between computers you were watching: leave to read the match log, then PLAY > CONTINUE (now green) takes you back to it.",
+	]},
+	{"v": "0.38.403", "items": [
+		"Fog: an enemy unit born out of sight (a creature hatching, a recruit) no longer flashes on the minimap and the map for a moment before the fog hides it.",
+	]},
+	{"v": "0.38.402", "items": [
+		"World War map: the regions, towns, banners and routes sit on the painted land of each sheet (Rome on Italy, Lisbon on Portugal; no towns in the sea).",
+	]},
+	{"v": "0.38.401", "items": [
+		"The project page (README) is short now: where to play, what the game is, a few paragraphs.",
+	]},
 	{"v": "0.38.400", "items": [
 		"World War revamp (new wars): settlements that grow, building slots and chains, regiments raised from buildings (Dragoons, Mortars, Netters, Spring Ballistas, Challengers), the Brood rooting creatures instead of buildings, walls and siege, two marching steps a season, army banners with their reach drawn, icons, a region panel, a building browser and a turn summary. Old wars keep their rules.",
 	]},

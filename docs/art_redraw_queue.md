@@ -672,3 +672,11 @@ Background: one flat solid navy colour, exactly RGB 0, 22, 48 (#001630), nothing
   docs/art_style_inconsistency.md (CLAUDE.md rules).
 - Stale CLAUDE.md backlog line: "Queen animation (not started; the Queen is a still sprite at the Brood capital)"
   refers to the old Brood removed in 0.18.0.
+
+## Idle animations missing (owner 2026-12-06)
+
+Units whose idle is a single still frame (or none), to be painted with ChatGPT as a short idle loop (breathing, a shift
+of weight, a horse's head toss, a tail flick), one view per request:
+- Crown: Field Cannon (gun and team stand frozen; its horse_team too), Powder Wagon and Mortar (only 2 near-identical frames: the horses should shift, toss a head).
+- Brood: Grub, Spitter, Brood Mother (all 3 stages), Rootmaw, Mound Turtle, the Sires (Tyrannosaur, Dilophosaurus), Tyrant and Venom Challengers; Raptor and Brute in S/SE/NE/N (only E moves); Mist Toad in NE/E/SE.
+- No idle strip at all: the Lures (tyrannosaur, dilophosaurus, pterodactyl), the cocoon and the three moults (these may stay still by design), the Missionary's bandaging cut-outs.

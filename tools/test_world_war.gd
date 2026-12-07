@@ -35,6 +35,7 @@ func _war(players := {"crown": "normal", "clockwork": "normal", "brood": "normal
 func _run() -> void:
 	await process_frame
 	_data()
+	await _painted()
 	_setup()
 	_turns()
 	_save_load()
@@ -53,6 +54,81 @@ func _run() -> void:
 	WWWar.delete_war("test_war2")
 	print("world war: %d failures" % fails)
 	quit(1 if fails > 0 else 0)
+
+
+## THE REGIONS ON THE PAINTING (docs/ww_fit.md): on every side's painted sheet each region has a shape that can be
+## filled and its town inside it; on the King's sheet (its land is told from its sea by colour) every town stands on
+## painted land, and the regions cover land, not sea; the map uses the fitted shapes.
+func _painted() -> void:
+	for f in WWMap.SKIN_OF:
+		var pre: String = WWMap.SKIN_OF[f]
+		var fit := WWMap.sheet_fit(pre)
+		check("sheet '%s': fitted regions for every region" % pre, fit.get("regions", {}).size() == WWRules.region_list().size(), fit.get("regions", {}).size())
+		if fit.is_empty():
+			continue
+		var img: Image = (load("res://campaign/warmap_art/painted_%sworld.jpg" % pre) as Texture2D).get_image()
+		var bad_tri := []
+		var town_out := []
+		var on_sea := []
+		var sea_px := 0
+		var all_px := 0
+		for rid in fit["regions"]:
+			var rg: Dictionary = fit["regions"][rid]
+			var at := Vector2(float(rg["at"][0]), float(rg["at"][1]))
+			var inside := false
+			for flat in rg["shape"]:
+				var pts := PackedVector2Array()
+				for i in range(0, flat.size() - 1, 2):
+					pts.append(Vector2(flat[i], flat[i + 1]))
+				if Geometry2D.triangulate_polygon(pts).is_empty():
+					bad_tri.append(rid)
+				if Geometry2D.is_point_in_polygon(at, pts):
+					inside = true
+				if pre == "":
+					# a sample of the region's pixels: how much of it is painted sea
+					var bx := Rect2(pts[0], Vector2.ZERO)
+					for q in pts:
+						bx = bx.expand(q)
+					for y in range(int(bx.position.y), int(bx.end.y) + 1, 2):
+						for x in range(int(bx.position.x), int(bx.end.x) + 1, 2):
+							if Geometry2D.is_point_in_polygon(Vector2(x, y), pts):
+								all_px += 1
+								if not _king_land(img, Vector2(x, y), 0):
+									sea_px += 1
+			if not inside:
+				town_out.append(rid)
+			if pre == "" and not _king_land(img, at, 3):
+				on_sea.append(rid)
+		check("sheet '%s': every region's parts can be filled" % pre, bad_tri.is_empty(), bad_tri)
+		check("sheet '%s': every town inside its region" % pre, town_out.is_empty(), town_out)
+		if pre == "":
+			check("the King's sheet: every town on painted land (3 px)", on_sea.is_empty(), on_sea)
+			check("the King's sheet: the regions lie on painted land (under 4% sea)", all_px > 0 and sea_px * 100 < all_px * 4, "%d of %d" % [sea_px, all_px])
+	# the map uses them: Rome where the fit put it, on the King's sheet
+	var m := WWMap.new()
+	m.war = _war()
+	m.size = Vector2(1280, 720)
+	root.add_child(m)
+	m.set_skin_for("crown")
+	var r: Array = WWMap.sheet_fit("")["regions"]["rome"]["at"]
+	check("the map's Rome is the fitted Rome", m.skin == "" and m.town_screen("rome").distance_to(m.to_screen(Vector2(r[0], r[1]))) < 0.5, m._regions["rome"]["at"])
+	check("the map's to_map follows the fit near Rome (within 6 px)", m.to_map(12.5, 41.9).distance_to(Vector2(r[0], r[1])) < 6.0, m.to_map(12.5, 41.9))
+	m.queue_free()
+	await process_frame
+
+
+## The King's painted land: green or ochre (saturated, warm), the sea pale grey-blue; true if any pixel within `tol` is land.
+func _king_land(img: Image, at: Vector2, tol: int) -> bool:
+	for dy in range(-tol, tol + 1):
+		for dx in range(-tol, tol + 1):
+			var x := int(at.x) + dx
+			var y := int(at.y) + dy
+			if x < 0 or y < 0 or x >= img.get_width() or y >= img.get_height():
+				continue
+			var c := img.get_pixel(x, y)
+			if c.s > 0.29 and (c.h < 0.42 or c.h > 0.95):
+				return true
+	return false
 
 
 func _data() -> void:

@@ -274,3 +274,10 @@ Now each puff lives 2.3 to 4.1 s (3.2 on average) and thins from 30 % of its lif
 line's smoke frays away puff by puff. The swing is about 8 levels; nothing pops (0 puffs over 0.08 a frame).
 Some pulse stays where whole lines fire volleys together: a volley does make smoke at once.
 If it still reads as blinking, the next step is a longer life (the owner asked for short smoke on 2026-11-03).
+
+## The blink found (smoke-blink, 2026-12-06)
+
+The real cause of the blinking: the haze's MultiMesh was drawn with the project's physics interpolation, between two
+buffers whose instances were different puffs (every puff that ended shifted the rest by one). Interpolation is off for
+it now, with four smaller fixes (quick puffs blend, thinning set at birth, a forward alpha rate, free slots). Measured
+before and after in docs/smoke_blink.md; regression test tools/test_smoke_blink.gd.

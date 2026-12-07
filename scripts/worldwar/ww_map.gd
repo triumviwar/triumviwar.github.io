@@ -18,6 +18,12 @@ const STRIPE := 0.7                 # stripe spacing in map units (degrees)
 ## painted_world.jpg; the Clockmaker's painted_brass_world.jpg; the Naturalist's painted_chart_world.jpg), the same
 ## coasts and the same fit (WarMapData.painted_px), so the map works in the sheet's pixels.
 const SKIN_OF := {"crown": "", "clockwork": "brass_", "brood": "chart_"}
+## THE REGIONS ON THE PAINTING (docs/ww_fit.md): the paintings follow the real coasts only roughly, so every region's
+## shape and town are fitted onto each sheet offline (tools/worldwar/fit_ww_paintings.py: a projection + optical flow
+## onto the painted land, then snapped to its coasts) and kept here in the sheet's pixels, with a lon/lat fit
+## (WarMapData.painted_px's format) for anything else.
+const PAINTED_REGIONS := "res://campaign/worldwar/painted_regions.json"
+static var _fitted_sheets := {}
 
 var war: WWWar
 var selected_region := ""
@@ -40,6 +46,7 @@ var _fitted := false
 var _y := 1.3
 var skin := "-"                     # the painted sheet's prefix ("" the King's, "brass_", "chart_"); "-" = the drawn map
 var _paint := {}                    # the world painting's fit (empty: the drawn map)
+var _sheet_regions := {}            # id -> {"at", "shape"} in the sheet's pixels (docs/ww_fit.md)
 var _stripe := STRIPE
 ## THE PAINTED SHEET UP CLOSE (docs/war_map_zoom.md): the world painting on a layer of its own under the map
 ## (SheetLayer: bicubic + a light sharpen and paper grain when zoomed in), so zooming in no longer shows blocks.
@@ -78,6 +85,11 @@ func set_skin_for(faction: String) -> void:
 		return
 	skin = pre
 	_paint = pt
+	_sheet_regions = {}
+	var fitted := sheet_fit(pre)
+	if not fitted.is_empty():
+		_paint = fitted["fit"]
+		_sheet_regions = fitted["regions"]
 	_ptex = load(f)
 	_stripe = STRIPE * float(_ptex.get_width()) / 335.0      # (0.7 degrees in the sheet's pixels)
 	_land.clear()
@@ -85,6 +97,16 @@ func set_skin_for(faction: String) -> void:
 	_build()
 	_fitted = false
 	_fit()
+
+
+## A sheet's fitted regions (PAINTED_REGIONS) by its prefix: {"fit", "regions"}, or {} when it has none.
+static func sheet_fit(pre: String) -> Dictionary:
+	if _fitted_sheets.is_empty():
+		var f := FileAccess.open(PAINTED_REGIONS, FileAccess.READ)
+		var d: Variant = JSON.parse_string(f.get_as_text()) if f else null
+		_fitted_sheets = d if d is Dictionary else {"-": {}}
+	var e: Variant = _fitted_sheets.get(pre, {})
+	return e if e is Dictionary and e.has("regions") and e.has("fit") else {}
 
 
 func pt(a: Array) -> Vector2:
@@ -114,8 +136,9 @@ func _build() -> void:
 		var stripes: Array = []
 		var bx := Rect2()
 		var first := true
-		for flat in r.get("shape", []):
-			var pts := _ring(flat)
+		var fr: Dictionary = _sheet_regions.get(String(r["id"]), {})
+		for flat in (fr["shape"] if fr.has("shape") else r.get("shape", [])):
+			var pts := _px_ring(flat) if fr.has("shape") else _ring(flat)
 			var closed := pts.duplicate()
 			closed.append(pts[0])
 			parts.append({"pts": pts, "tri": Geometry2D.triangulate_polygon(pts), "closed": closed})
@@ -136,7 +159,15 @@ func _build() -> void:
 				var b := Vector2(c - (bx.position.y - 1.0), bx.position.y - 1.0)
 				for seg in Geometry2D.intersect_polyline_with_polygon(PackedVector2Array([a, b]), part["pts"]):
 					stripes.append(seg)
-		_regions[String(r["id"])] = {"parts": parts, "stripes": stripes, "box": bx, "at": pt(r["at"])}
+		var at: Vector2 = Vector2(float(fr["at"][0]), float(fr["at"][1])) if fr.has("at") else pt(r["at"])
+		_regions[String(r["id"])] = {"parts": parts, "stripes": stripes, "box": bx, "at": at}
+
+
+func _px_ring(flat: Array) -> PackedVector2Array:
+	var out := PackedVector2Array()
+	for i in range(0, flat.size() - 1, 2):
+		out.append(Vector2(float(flat[i]), float(flat[i + 1])))
+	return out
 
 
 func _ring(flat: Array) -> PackedVector2Array:

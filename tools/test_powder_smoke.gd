@@ -120,9 +120,9 @@ func _run() -> void:
 	check(ps.made - m0 == int(PowderSmoke.KINDS["musket"][0]), "a musket shot makes %d puffs (made %d)" % [PowderSmoke.KINDS["musket"][0], ps.made - m0])
 	check(ps.alive == a0 + (ps.made - m0), "they are alive (%d)" % ps.alive)
 	# they drift on the wind and grow; then fade and are removed
-	var p0: Vector2 = ps._pos[(ps._w - 1 + ps.cap) % ps.cap]
+	var p0: Vector2 = ps._pos[ps.last]
 	await wait(3.0)
-	var p1: Vector2 = ps._pos[(ps._w - 1 + ps.cap) % ps.cap]
+	var p1: Vector2 = ps._pos[ps.last]
 	check(p1.distance_to(p0) > 5.0, "the puff drifts (%.0f px in 3 s, wind %.1f px/s)" % [p1.distance_to(p0), ps.wind.length()])
 	check(g.powder_smoke._mm.visible_instance_count > 0, "puffs are drawn (%d)" % g.powder_smoke._mm.visible_instance_count)
 	var gun: Unit = g._add_unit("cannon", 0, at + Vector2(0, -50))
@@ -166,7 +166,7 @@ func _run() -> void:
 	else:
 		check(false, "found a spot your side does not see (%s)" % far)
 	ps.puff("musket", me.position, Vector2.RIGHT)
-	var j := (ps._w - 1 + ps.cap) % ps.cap
+	var j := ps.last
 	ps._pos[j] = far
 	await wait(2.2)          # (0.26.5: it fades only after half a second out of sight, then over 1.25 s)
 	check(ps._life[j] <= 0.0 or ps._seen[j] < 0.2, "a puff that drifts out of sight fades out (%.2f)" % ps._seen[j])
@@ -271,7 +271,7 @@ func _thick(me: Unit) -> void:
 	m0 = th.made
 	th.puff("musket", me.position, Vector2.RIGHT)
 	check(th.made - m0 > int(PowderSmoke.KINDS["musket"][0]), "THICK: a musket shot makes %d puffs (FULL %d)" % [th.made - m0, PowderSmoke.KINDS["musket"][0]])
-	var j := (th._w - 1 + th.cap) % th.cap
+	var j := th.last
 	var full_max := float(PowderSmoke.KINDS["musket"][3])
 	var longest := 0.0
 	var solid := 0.0

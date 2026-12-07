@@ -4,6 +4,14 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.408": ["Der Brut-Computer pendelt in der Verteidigung nicht mehr hin und her (raus, zurück zur Mutter, wieder raus alle paar Sekunden): nach einem Rückzug wartet er auf einen klaren Vorteil. Geschützhelfer zählen im Matchprotokoll nicht mehr als Armee."],
+	"0.38.407": ["Träger mit einem Fass an einem vollen Pulverwagen bringen es zum nächsten Wagen mit Platz, statt herumzustehen."],
+	"0.38.406": ["Der Musketier, der zum Betrachter steht, hat wieder die alte Zeichnung."],
+	"0.38.405": ["Der Rauch blinkt nicht mehr: Die Bewegungsglättung des Spiels mischte beim Ende einer Wolke zwei verschiedene Wolken, sie ist für den Rauch jetzt aus; Schussrauch geht weich von Bild zu Bild und verblasst, dicke Wolken pulsieren nicht mehr, verblassende Wolken schießen nicht über, und große Salven machen immer ihren Rauch."],
+	"0.38.404": ["FORTSETZEN gibt es wieder für Computerpartien, die du zugesehen hast: Verlasse sie für das Matchprotokoll, dann bringt dich SPIELEN > FORTSETZEN (jetzt grün) zurück."],
+	"0.38.403": ["Nebel: Eine außer Sicht entstandene feindliche Einheit (eine schlüpfende Kreatur, ein Rekrut) blitzt nicht mehr kurz auf Minikarte und Karte auf, bevor der Nebel sie verbirgt."],
+	"0.38.402": ["Weltkriegskarte: Regionen, Städte, Banner und Wege liegen auf dem gemalten Land jeder Karte (Rom auf Italien, Lissabon auf Portugal; keine Städte mehr im Meer)."],
+	"0.38.401": ["Die Projektseite (README) ist jetzt kurz: wo man spielt, was das Spiel ist, ein paar Absätze."],
 	"0.38.400": ["Weltkrieg überarbeitet (neue Kriege): wachsende Siedlungen, Bauplätze und Gebäudeketten, Regimenter aus Gebäuden (Dragoner, Mörser, Netzwerfer, Federballisten, Herausforderer), die Brut wurzelt Kreaturen statt zu bauen, Mauern und Belagerung, zwei Marschschritte pro Saison, Armeebanner mit eingezeichneter Reichweite, Symbole, Regionsfenster, Gebäudekatalog und Rundenübersicht. Alte Kriege behalten ihre Regeln."],
 	"0.38.399": ["Kriegskarten beim Zoomen: Die Kampagnen- und die Weltkriegskarte bleiben glatt statt pixelig, und die gezeichnete Karte bekommt aus der Nähe feinere Küsten, Flüsse und Gradlinien."],
 	"0.38.398": ["Mauern: Nur eine Mauer, die auf ein Gebäude trifft, wird bis zu ihm geschlossen; eine Ein-Feld-Lücke neben einer anderen Mauer, Klippe oder Felsen bleibt eine Lücke."],

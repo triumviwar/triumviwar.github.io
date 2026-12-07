@@ -6699,6 +6699,13 @@ func _haul_keg(site: Building, delta: float) -> Vector2:
 					if String(j["ph"]) != "wait_room":
 						j["ph"] = "wait_room"
 						j["since"] = game.clock
+					# (the owner 2026-12-06: haulers stood about with kegs by a full wagon while another wagon was short;
+					# a keg in hand goes to whichever wagon has room for it, nearest first)
+					var other := _wagon_with_room(w)
+					if other != null:
+						j["wagon"] = other
+						j["ph"] = "to_wagon"
+						return Vector2.ZERO
 					path = PackedVector2Array()
 					work = "waiting"
 					return Vector2.ZERO
@@ -6730,6 +6737,22 @@ func _haul_keg(site: Building, delta: float) -> Vector2:
 				path = PackedVector2Array()
 				return Vector2.ZERO
 			return _walk_to(game.approach_point(site, position), delta)
+
+
+## Another Powder Wagon of his side with room for the whole keg he carries (nearest; not `full_one`), or null.
+func _wagon_with_room(full_one: Unit) -> Unit:
+	var best: Unit = null
+	var bd := INF
+	for u in game.units:
+		if u == full_one or u.team != team or u.dead or u.off_field or u.aboard != null or u.kind != "powder_wagon":
+			continue
+		if u.max_powder() - u.powder < keg_shots - 0.01:
+			continue
+		var d := position.distance_squared_to(u.position)
+		if d < bd:
+			bd = d
+			best = u
+	return best
 
 
 ## Of the haulers waiting by wagon w with a keg, is he the one who came first (he unloads first)?

@@ -4,6 +4,14 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.408": ["O computador da Ninhada não fica mais indo e voltando na defesa (sai, volta para a Mãe, sai de novo a cada poucos segundos): depois de recuar, espera uma vantagem clara antes de sair outra vez. Os Artilheiros auxiliares não contam mais como exército no registro da partida."],
+	"0.38.407": ["Carregadores com um barril junto a uma Carroça de Pólvora cheia levam-no a outra carroça com espaço, a mais próxima primeiro, em vez de ficarem parados."],
+	"0.38.406": ["O Mosqueteiro parado de frente voltou ao desenho antigo (o dono gostava mais)."],
+	"0.38.405": ["A fumaça não pisca mais: a névoa era misturada entre duas baforadas diferentes quando uma acabava (a suavização de movimento do jogo), agora desligada para a fumaça; as baforadas dos tiros passam suavemente de quadro em quadro e somem, nuvens densas não pulsam mais, baforadas sumindo não passam do ponto, e grandes descargas sempre fazem sua fumaça."],
+	"0.38.404": ["CONTINUAR volta para partidas entre computadores que você assistia: saia para ler o registro da partida e depois JOGAR > CONTINUAR (agora verde) leva você de volta."],
+	"0.38.403": ["Névoa: uma unidade inimiga nascida fora da vista (uma criatura chocando, um recruta) não pisca mais no minimapa e no mapa por um instante antes de a névoa escondê-la."],
+	"0.38.402": ["Mapa da Guerra Mundial: regiões, cidades, estandartes e rotas ficam sobre a terra pintada de cada mapa (Roma na Itália, Lisboa em Portugal; nenhuma cidade no mar)."],
+	"0.38.401": ["A página do projeto (README) ficou curta: onde jogar, o que é o jogo, poucos parágrafos."],
 	"0.38.400": ["Guerra Mundial renovada (guerras novas): povoados que crescem, espaços e cadeias de construções, regimentos recrutados nas construções (Dragões, Morteiros, Redeiros, Balestras de Mola, Desafiantes), a Ninhada enraizando criaturas em vez de construir, muralhas e cerco, dois passos de marcha por estação, estandartes dos exércitos com o alcance desenhado, ícones, painel da região, catálogo de construções e resumo do turno. Guerras antigas mantêm suas regras."],
 	"0.38.399": ["Mapas de guerra com zoom: o mapa da campanha e o da Guerra Mundial ficam suaves em vez de virarem quadradinhos, e o mapa desenhado ganha costas, rios e linhas de grau mais finos quanto mais perto."],
 	"0.38.398": ["Muralhas: só um muro que encontra um prédio é fechado até ele; uma brecha de uma casa deixada junto a outro muro, penhasco ou rocha continua sendo brecha."],

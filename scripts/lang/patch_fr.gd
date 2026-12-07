@@ -4,6 +4,14 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.408": ["L'ordinateur de la Couvée ne fait plus de va-et-vient en défense (sortie, retour vers la Mère, nouvelle sortie toutes les quelques secondes) : après un repli il attend un net avantage. Les servants ne comptent plus comme armée dans le journal."],
+	"0.38.407": ["Les porteurs avec un tonneau près d'un chariot à poudre plein l'apportent au chariot le plus proche qui a de la place, au lieu d'attendre."],
+	"0.38.406": ["Le Mousquetaire debout face à nous reprend son ancien dessin."],
+	"0.38.405": ["La fumée ne clignote plus : le lissage de mouvement du jeu mélangeait deux bouffées différentes quand l'une finissait, il est désactivé pour la fumée ; les bouffées des tirs passent en douceur d'image en image et s'effacent, les nuages épais ne pulsent plus, les bouffées qui s'effacent ne dépassent plus, et les grandes salves font toujours leur fumée."],
+	"0.38.404": ["CONTINUER revient pour les parties entre ordinateurs que vous regardiez : sortez lire le journal, puis JOUER > CONTINUER (maintenant vert) vous y ramène."],
+	"0.38.403": ["Brouillard : une unité ennemie née hors de vue (une créature qui éclot, une recrue) ne clignote plus un instant sur la minicarte et la carte avant que le brouillard la cache."],
+	"0.38.402": ["Carte de la Guerre mondiale : régions, villes, bannières et routes reposent sur la terre peinte de chaque carte (Rome sur l'Italie, Lisbonne sur le Portugal ; plus de villes en mer)."],
+	"0.38.401": ["La page du projet (README) est courte maintenant : où jouer, ce qu'est le jeu, quelques paragraphes."],
 	"0.38.400": ["Refonte de la Guerre mondiale (nouvelles guerres) : colonies qui grandissent, emplacements et chaînes de bâtiments, régiments levés dans les bâtiments (dragons, mortiers, lanceurs de filets, balistes à ressort, challengers), la Couvée enracine des créatures au lieu de bâtir, murs et siège, deux pas de marche par saison, bannières d'armée avec leur portée tracée, icônes, panneau de région, catalogue des bâtiments et résumé du tour. Les anciennes guerres gardent leurs règles."],
 	"0.38.399": ["Cartes de guerre zoomées : la carte de campagne et celle de la Guerre mondiale restent lisses au lieu de pixelliser, et la carte dessinée gagne côtes, rivières et lignes de degrés plus fines de près."],
 	"0.38.398": ["Murs : seul un mur qui rejoint un bâtiment est fermé jusqu'à lui ; un trou d'une case laissé près d'un autre mur, d'une falaise ou de rochers reste un trou."],

@@ -389,7 +389,7 @@ const MENU_GROUPS := {
 ## A group's BACK goes to its parent; the button that opened a group takes the focus there (keyboard).
 ## The green button's first choice in each group, before the player has pressed anything there.
 const MENU_SUGGESTED := {"": "g_play", "play": "skirmish", "camp": "campaign", "ww": "worldwar"}
-## Never remembered as the green button (BACK and EXIT stay red, CONTINUE keeps its blue).
+## Never remembered as the green button (BACK and EXIT stay red; CONTINUE, when there is a match to go back to, is the green one itself).
 const MENU_NOT_REMEMBERED := ["back", "exit", "continue"]
 const MENU_PARENT := {"play": "", "multi": "", "extras": "", "camp": "play", "ww": "play"}
 const MENU_OPENER := {"play": "g_play", "multi": "g_multi", "extras": "g_extras", "camp": "g_camp", "ww": "g_ww"}
@@ -491,7 +491,7 @@ func show_menu() -> void:
 			_menu_grid.add_child(b)
 			if id in MENU_NOT_REMEMBERED or b.disabled:
 				continue
-			if id == green:
+			if id == green and not menu_buttons.has("continue"):
 				UiStyle.primary(b)
 			var grp := menu_group
 			b.pressed.connect(func() -> void:
@@ -692,7 +692,7 @@ func _menu_button(id: String, save: Dictionary, pc: bool) -> Button:
 			b.text = Loc.t("CONTINUE  (%s, %d:%02d)") % [Loc.t(" vs ").join(facs), secs / 60, secs % 60]
 			b.text = b.text.replace("  (", "\n(")
 			b.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
-			UiStyle.primary(b, Color("#2f6a8a"))
+			UiStyle.primary(b)      # (green: a match to go back to is what PLAY offers first, owner 2026-12-06)
 			b.add_theme_font_override("font", UiStyle.bold_font())
 			b.set_meta("fs", 15 if pc else 17)
 		"settings":
@@ -3511,7 +3511,9 @@ var _f11_t := 0.0
 ## frame, on frames without a game tick when there are some); any other (leaving, the window losing focus) at once.
 func _autosave(steps := false) -> void:
 	_save_job = null                      # (one at once replaces one still being written)
-	if game == null or game.over or game.demo or game.edit_mode or ww_battle != null:
+	# (the owner 2026-12-06: a match between computers you were watching can be CONTINUEd too; not in tool and test runs)
+	var demo_off := game != null and game.demo and (not OS.get_cmdline_user_args().is_empty() or DisplayServer.get_name() == "headless" or game.replay != null or game.net_watch)
+	if game == null or game.over or demo_off or game.edit_mode or ww_battle != null:
 		return                            # (a world war's battle is no skirmish to CONTINUE: the war keeps it, WWBattle)
 	_save_path = SaveGame.PATH
 	if game.mission and MissionSave.can_save(game):
