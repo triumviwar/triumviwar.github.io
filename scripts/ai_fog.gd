@@ -10,7 +10,7 @@ extends RefCounted
 ##  - Game.ai_buildings(t): its own and its allies' buildings, neutral ones, and enemy buildings its side has SEEN
 ##    (Building.seen_mask, kept for every player since this job; enemy sites never);
 ##  - AIFog.foe_center / foe_alive: where the enemy is, from what it knows (its known buildings, else its start).
-## THE SWITCHES (match command line, like the other AI switches): `-- fogfair:off` all of it (the old all-seeing
+## THE SWITCHES (match command line, like the other AI switches): `-- aifog:off` (or the older name `fogfair:off`) all of it (the old all-seeing
 ## computers); `fogunits:off` units only, `fogbuild:off` buildings only, `fogfoe:off` the direct reads (an enemy's
 ## centre, research, supply). In a campaign mission the computers keep the old reads (the missions were tuned with
 ## them) unless `fogfair:mission` is given.
@@ -20,9 +20,9 @@ static var _args: PackedStringArray = OS.get_cmdline_user_args()
 
 ## Is part `name` ("units", "build", "foe") on for this game?
 static func on(g: Game, name: String) -> bool:
-	if _args.has("fogfair:off") or _args.has("fog%s:off" % name):
+	if _args.has("aifog:off") or _args.has("fogfair:off") or _args.has("fog%s:off" % name):
 		return false
-	if g != null and g.mission != null and not _args.has("fogfair:mission"):
+	if g != null and g.mission != null and not (_args.has("fogfair:mission") or _args.has("aifog:mission")):
 		return false
 	return true
 

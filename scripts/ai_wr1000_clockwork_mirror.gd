@@ -106,7 +106,7 @@ static func raze(push) -> bool:
 		return false
 	var hall_kind: String = game.faction_hall(push.foe)
 	var halls: Array = []
-	for b in game.buildings:
+	for b in game.ai_buildings(push.team):
 		if b.team == push.foe and not b.dead and not b.ghost and b.kind == hall_kind:
 			halls.append(b)
 	var front: Array = push.units.filter(func(u: Unit) -> bool: return push._front_kind(u) or push._heavy(u))

@@ -12,7 +12,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 MAPS = ["greenhold", "dune_sea", "frostfang", "ashford_crossing", "hollowfen", "cinder_steps"]
 FAC = {"cr": "crown", "cw": "clockwork", "br": "brood"}
 PAIRS = ["crbr", "crcw", "cwbr", "crcr", "cwcw", "brbr"]
-ARMS = {"fair": [], "old": ["fogfair:off"]}
+ARMS = {"fair": [], "old": ["aifog:off"]}
 
 
 def games(n, pairs):
