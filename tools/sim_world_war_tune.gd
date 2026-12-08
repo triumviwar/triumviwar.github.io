@@ -33,6 +33,12 @@ func _initialize() -> void:
 	var fellby := {}
 	var ownc := {}
 	var ways := {}
+	# (rules version 6, the owner's notes) seasons a Brood Sire led an army / Brood seasons; Clockwork regions cut off
+	var led := 0
+	var brood_s := 0
+	var cut := 0
+	var cw_s := 0
+	var sires_lost := 0
 	for i in wars:
 		var players := {}
 		for f in WWRules.FACTIONS:
@@ -51,8 +57,19 @@ func _initialize() -> void:
 		var alive0 := sides.size()
 		while String(w.d["winner"]) == "" and int(w.d["season"]) < limit and guard < 8000:
 			guard += 1
+			var cur := w.current()
+			var had := w.leaders_of("brood").size() if cur == "brood" else 0
 			WWAI.play_turn(w)
+			if cur == "brood" and w.has_leaders("brood"):
+				brood_s += 1
+				if not w.leaders_leading_any("brood").is_empty():
+					led += 1
+			if cur == "clockwork" and w.link_on() and w.alive("clockwork"):
+				cw_s += 1
+				cut += w.cut_regions("clockwork").size()
 			w.end_turn()
+			if cur == "brood" and w.has_leaders("brood"):
+				sires_lost += maxi(0, had - w.leaders_of("brood").size())
 			for f in w.d["order"]:
 				peak = maxi(peak, w.regions_of(f).size())
 		var alive1 := (w.d["order"] as Array).filter(func(f) -> bool: return w.alive(f)).size()
@@ -102,6 +119,10 @@ func _initialize() -> void:
 		",".join(sides), tune if tune != "" else "-", wars, seasons, limit, wins, how, falls, fellby, ends[ends.size() / 2],
 		float(free_n) / wars, float(free_w) / wars, hl, peak, lead_share / wars,
 		float(ways.get("retreat", 0)) / wars, float(ways.get("call_off", 0)) / wars]
+	if brood_s > 0:
+		line += " | a Sire led an army in %d%% of the Brood's turns, Sires lost %.1f a war" % [int(round(100.0 * led / brood_s)), float(sires_lost) / wars]
+	if cw_s > 0:
+		line += " | Clockwork regions cut off %.2f a turn" % (float(cut) / cw_s)
 	print(line)
 	if args.has("ownlist"):
 		for f in WWRules.FACTIONS:

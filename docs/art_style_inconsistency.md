@@ -879,3 +879,8 @@ All drawn IN CODE by GearLinks.draw_shaft (stand-ins; the ChatGPT prompts and re
   (scripts/worldwar/ww_icons.gd WWIcons, scripts/worldwar/ww_marks.gd WWMarks): flat glyphs on rounded tiles in the
   category colour. Five ChatGPT prompts for the painted sheets are in the doc; once painted, WWIcons.draw should blit
   the sheet's cell instead of the glyph.
+  SINCE 2026-12-08 (the owner's notes) the chains, settlements, regiments and Brood leaders that have a card icon in the
+  match show THAT icon (WWIcons.RTS); still drawn in code: the Crown's Market and Harbour, the Clockwork's Trade Post,
+  the Brood's Egg Bed, the panel signs, the emblems and banners, and two new marks in WWMarks: the Brood leader PIECE
+  (a disc with the RTS portrait, size pips, a gold ring) and the CUT-OFF mark on a Clockwork region (a gear with a red
+  ring and stroke). A painted cut-off seal (a broken brass chain) would suit it.
