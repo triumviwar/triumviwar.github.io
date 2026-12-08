@@ -53,7 +53,7 @@ func wait_for(f: Callable, sec: float) -> bool:
 
 func start(m: String) -> void:
 	main.start({"map": m, "seed": 7, "slots": [
-		{"who": "ai", "faction": "brood", "colour": 0, "side": 0, "difficulty": 2, "strategy": "balanced"},
+		{"who": "hard", "faction": "brood", "colour": 0, "side": 0, "strategy": "balanced"},
 		{"who": "you", "faction": "crown", "colour": 1, "side": 1}]})
 	await process_frame
 	await process_frame
@@ -71,7 +71,7 @@ func brood_ai():
 func riders_at(p: Vector2, k: int) -> Array:
 	var out: Array = []
 	for i in k:
-		var u := g._add_unit("horseman", 1, p + Vector2(i * 20.0, (i % 2) * 20.0))
+		var u := g._add_unit("cuirassier", 1, p + Vector2(i * 20.0, (i % 2) * 20.0))
 		out.append(u)
 	return out
 
@@ -119,19 +119,24 @@ func _run() -> void:
 	for r in rs:
 		if not r.dead:
 			r.die()
-	var out_g: Unit = null
-	for u in g.units:
-		if u.team == 0 and u.kind == "grub" and not u.dead and u != rb.grub and g.region_of(g.cell_of(u.position)) == rin:
-			out_g = u
-			break
-	if out_g != null:
-		out_g.auto_work = false
-		ai.held.append(out_g)
-		out_g.cmd_move(rb.foot + dir * 4.0 * Defs.TILE)
+	var out_g: Unit = g._add_unit("raptor", 0, g.cell_center(rb.inside) + (rb.top - rb.foot).normalized() * 3.0 * Defs.TILE)
+	ai.held.append(out_g)
+	out_g.cmd_move(rb.foot + dir * 4.0 * Defs.TILE)
 	ok = await wait_for(func() -> bool: return not rb.is_shut(), RB.CALM + 40.0)
 	check(ok, "[open] the gate turtle got up (%.1f)" % g.clock)
-	ok = await wait_for(func() -> bool: return out_g != null and g.region_of(g.cell_of(out_g.position)) != rin, 25.0)
-	check(ok, "[open] the grub sent out got out")
+	await wait(3.0)
+	var sc := 0
+	for y in 3:
+		for x in 3:
+			sc += 1 if g.solid[g.idx(rb.cell + Vector2i(x, y))] != 0 else 0
+	print("  after open: solid cells %d, tmode %s, region in %d foot %d" % [sc, rb.turtle.tesla_mode, g.region_of(rb.inside), g.region_of(g.cell_of(rb.foot))])
+	if out_g != null and not out_g.dead:
+		out_g.cmd_move(rb.foot + dir * 4.0 * Defs.TILE)          # (its order ran out at the shut gate: sent again)
+	var goal_out: Vector2 = rb.foot + dir * 4.0 * Defs.TILE
+	ok = await wait_for(func() -> bool: return out_g != null and out_g.position.distance_to(goal_out) < 2.0 * Defs.TILE, 25.0)
+	check(ok, "[open] the Raptor sent out got out")
+	if not ok:
+		print("  raptor: ", "none" if out_g == null else "%s order %s at %s goal %s turtle %s" % [str(out_g.dead), out_g.order, str(g.cell_of(out_g.position)), str(g.cell_of(out_g.path_goal)), str(g.cell_of(rb.turtle.position)) if rb.turtle else "-"])
 	check(rb.turtle != null and rb.turtle.position.distance_to(rb.spot) < 40.0, "[open] the gate turtle stands by its spot, walking")
 	await wait(3.0)
 	var rs2 := riders_at(rb.foot + dir * 3.0 * Defs.TILE, 3)
