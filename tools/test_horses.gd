@@ -219,7 +219,8 @@ func _buying() -> void:
 	check(rallied == 2, "RALLY: the breeder's new horses went there (%d)" % rallied)
 	for x in [b2, b3]:
 		x.queue.clear()
-	var h0: Unit = g.horses_of(0)[0]
+	# (breeder-horses: one bred with no rally waits inside its breeder; a rallied one grazes at the rally)
+	var h0: Unit = g.horses_of(0).filter(func(x: Unit) -> bool: return not x.in_stable())[0]
 	var p0: Vector2 = h0.position
 	await wait(12.0)
 	check(h0.position.distance_to(h0.graze_at) <= float(Defs.HORSES["wander"]) + 12.0, "a horse grazes where it was left")

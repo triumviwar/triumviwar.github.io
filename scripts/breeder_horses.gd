@@ -44,6 +44,7 @@ static func put_in(g: Game, h: Unit, br: Building) -> void:
 	h._graze_goal = Vector2.INF
 	h.position = br.center()
 	h.set_meta("stable_rect", br.rect())
+	h.remove_meta("placed")
 	h.visible = false
 	h.selected = false
 	g.selection.erase(h)
@@ -183,7 +184,7 @@ static func _free(g: Game, h: Unit, steeds: Dictionary) -> bool:
 		return false
 	if h.order != "idle" or h.leader != null or h.into != null or h.hitch_p != Vector2.INF or h.bolt_t > 0.0 or h.selected:
 		return false
-	if steeds.has(h) or Unit._claim_live(h) or Unit.mounting_onto(h) != null:
+	if steeds.has(h) or Unit._claim_live(h) or Unit.mounting_onto(h) != null or h.has_meta("placed"):
 		return false
 	return g.clock - float(h.get_meta("stable_out", -INF)) >= OUT_GRACE
 

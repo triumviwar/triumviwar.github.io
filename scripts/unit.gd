@@ -9248,6 +9248,8 @@ func _horse_tick(delta: float, want: Vector2) -> Vector2:
 	if order == "move":
 		graze_at = order_point
 		_graze_goal = Vector2.INF
+		if not has_meta("placed"):
+			set_meta("placed", true)     # (sent somewhere on purpose: a rally, MOVE; it doesn't go back into a breeder by itself)
 		return want
 	if claimed != null and is_instance_valid(claimed) and not claimed.dead and claimed.is_coming_for(self):
 		return Vector2.ZERO          # stands still for the man coming to take it
