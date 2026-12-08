@@ -4953,6 +4953,13 @@ func _keep_tech() -> void:
 ## room does it go down, and then to the foot of the nearest ramp (a short walk from the hall,
 ## never over a cliff, never in the ramp's way), else anywhere by a hall.
 func _find_spot(kind: String) -> Vector2i:
+	var pz := Time.get_ticks_usec()
+	var r := _find_spot_held(kind)
+	Prof.add("ai/spot search", pz)      # (perf-late: placing a building, its own line in the slow-frame list)
+	return r
+
+
+func _find_spot_held(kind: String) -> Vector2i:
 	if _bad_sites.is_empty():
 		return _find_spot_any(kind)
 	# (crown-hold: the spots that stayed blocked lately are held as terrain while it looks, so it picks another)

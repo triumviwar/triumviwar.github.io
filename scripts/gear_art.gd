@@ -60,9 +60,55 @@ static func ring(kind: String, n: int) -> Array:
 		return _cache[key]
 	var out: Array = []
 	if not disabled:
+		if BAKE_ASYNC:
+			return _ring_async(key, kind, n)
 		out = _bake(kind, n)
 	_cache[key] = out
 	return out
+
+
+## (perf-late, docs/perf_late.md) A NEW RING BAKED OFF THE MAIN THREAD. A ring of a new size (every new idler's tooth count,
+## a Clocktower's big ring) was baked pixel by pixel in the frame that first drew it: 100-500 ms here, 700 on the owner's
+## phone (his "gear draw 719" at 1:36). Now the pixels are worked out on a worker thread; until they are ready (a frame or
+## a few) the ring is drawn the old code-drawn way, then the painted one. Only the picture: nothing in the game waits on it.
+## MEASURING SWITCH `perflatebake:off` (the old way, in the frame).
+static var BAKE_ASYNC := not OS.get_cmdline_user_args().has("perflatebake:off") and (not OS.has_feature("web") or OS.has_feature("threads"))
+static var _tasks := {}             # key -> [task id, holder Array the worker fills: [face bytes, sil bytes, size, R]]
+
+
+static func _ring_async(key: String, kind: String, n: int) -> Array:
+	if _tasks.has(key):
+		var tk: Array = _tasks[key]
+		if not WorkerThreadPool.is_task_completed(int(tk[0])):
+			return []
+		WorkerThreadPool.wait_for_task_completion(int(tk[0]))
+		_tasks.erase(key)
+		var res: Array = tk[1]
+		var out: Array = []
+		if res.size() == 4:
+			out = _textures(res[0], res[1], int(res[2]), float(res[3]))
+		_cache[key] = out
+		return out
+	var tooth := _strip("tooth")          # (the strips load here, on the main thread)
+	var band := _strip("band_" + ("small" if kind == "idler" else kind))
+	if tooth == null or band == null:
+		_cache[key] = []
+		return []
+	var holder: Array = []
+	var id := WorkerThreadPool.add_task(func() -> void: holder.append_array(_bake_px(kind, n, tooth, band)), false, "gear ring")
+	_tasks[key] = [id, holder]
+	return []
+
+
+## Is this ring being baked on a worker thread now?
+static func baking(kind: String, n: int) -> bool:
+	return _tasks.has("%s:%d" % [kind, n])
+
+
+static func _textures(face: PackedByteArray, sil: PackedByteArray, size: int, R: float) -> Array:
+	var fi := Image.create_from_data(size, size, false, Image.FORMAT_RGBA8, face)
+	var si := Image.create_from_data(size, size, false, Image.FORMAT_RGBA8, sil)
+	return [ImageTexture.create_from_image(fi), ImageTexture.create_from_image(si), R, float(size) / (2.0 * BAKE)]
 
 
 static func _bake(kind: String, n: int) -> Array:
@@ -70,6 +116,13 @@ static func _bake(kind: String, n: int) -> Array:
 	var band := _strip("band_" + ("small" if kind == "idler" else kind))
 	if tooth == null or band == null:
 		return []
+	var px := _bake_px(kind, n, tooth, band)
+	return _textures(px[0], px[1], int(px[2]), float(px[3]))
+
+
+## The ring's pixels: [face RGBA8 bytes, silhouette bytes, the texture's side, tip radius]. Touches only its arguments
+## (safe on a worker thread).
+static func _bake_px(kind: String, n: int, tooth: Image, band: Image) -> Array:
 	var pitch := float(Defs.GEAR["pitch"])
 	var rp := float(n) * pitch / TAU
 	var R := tip_r(rp, pitch)
@@ -152,9 +205,7 @@ static func _bake(kind: String, n: int) -> Array:
 				sil[i + 1] = 255
 				sil[i + 2] = 255
 				sil[i + 3] = 255
-	var fi := Image.create_from_data(size, size, false, Image.FORMAT_RGBA8, face)
-	var si := Image.create_from_data(size, size, false, Image.FORMAT_RGBA8, sil)
-	return [ImageTexture.create_from_image(fi), ImageTexture.create_from_image(si), R, float(size) / (2.0 * BAKE)]
+	return [face, sil, size, R]
 
 
 ## The radius (game px) of a ring's inner hole: the band's inner edge, as _bake cuts it.

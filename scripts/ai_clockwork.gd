@@ -520,22 +520,32 @@ func _supply() -> void:
 
 
 func _build_up() -> void:
+	# (perf-late: each part timed on its own for the match log's slow-frame lines: ai/build/<part>)
+	var pt := Time.get_ticks_usec()
 	_air_answer()
+	pt = _lap("ai/build/air", pt)
 	CwLinks.tick(self)          # (clockwork-gear-links: a Regulator to join two Clocktowers' gear networks, from 2:30)
+	pt = _lap("ai/build/cwlinks", pt)
 	WkB.more_works(self)        # (wr1000-clockwork-brood `wkbworks`: the second and third Light Works on time v the Brood)
 	if bo_on and written != "" and _common_due():
 		_common_over()          # (cw-written-openings: before any hand-over can end the common opening)
 	if bo_on and written == "" and _dry_hand_over():
+		_lap("ai/build/shared", pt)
 		return
 	if bo_on and written == "" and _stuck_hand_over():
+		_lap("ai/build/shared", pt)
 		return
 	if bo_on and written == "" and CwBrood.hand_over(self):
+		_lap("ai/build/shared", pt)
 		return              # (clockwork-v-brood-coach-2: against the Brood the shared rules once the new presses are laid)
 	if bo_on:
 		_bo_tick()
+		_lap("ai/build/order", pt)
 	else:
 		super._build_up()
+		pt = _lap("ai/build/shared", pt)
 		CwLate.tick(self)           # (clockwork-late-macro: more Works, Mainsprings, a second Heavy Works, supply ahead)
+		_lap("ai/build/late", pt)
 
 
 ## (clockwork-ai-v2, the qa study's slow air answer: test_cw_air_ai) ENEMY FLYERS SEEN: the Clock Aviary is laid at once and
@@ -1507,7 +1517,9 @@ func _safe_hall_spot() -> Vector2i:
 			if game.hostile(u.team, team) and not u.dead and not u.is_worker() and u.has_attack() and game.is_visible_to(team, u.position):
 				return false
 		return true
+	var pz := Time.get_ticks_usec()
 	var picks: Array = ClockSites.pick(game, team, mids, 1, _ck_steps, avoid, check, ClockSites.rings_of(game))
+	Prof.add("ai/clock sites", pz)      # (perf-late: its own line in the slow-frame list)
 	_ck_t = game.clock
 	_ck_key = key
 	if picks.is_empty():
