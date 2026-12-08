@@ -335,6 +335,23 @@ static func capture(game: Game, cfg: Dictionary, replay := false) -> Dictionary:
 				ud["bomb_ab"] = [_v2(u.gnd_a), _v2(u.gnd_b)]     # (ATTACK GROUND along a stretch of a dragged line)
 		if u.steed and ids.has(u.steed):
 			ud["steed"] = ids[u.steed]
+		# BUILDING GHOSTS (docs/building_ghosts.md): a worker's building jobs (the site he is going to, Shift-queued ones,
+		# the wall pieces still to do), so a PLAN keeps its builder over a load (a plan nobody comes to is dropped)
+		var bw: Array = []
+		if u.order == "build" and u.order_target is Building and bids.has(u.order_target):
+			bw.append(bids[u.order_target])
+		for lb in u.line_rest:
+			if lb is Building and bids.has(lb):
+				bw.append(bids[lb])
+		for o in u.queue:
+			if String(o.get("o", "")) == "build" and o.get("e") is Building and bids.has(o["e"]):
+				bw.append(bids[o["e"]])
+			elif String(o.get("o", "")) == "wall":
+				for lb in o.get("pieces", []):
+					if lb is Building and bids.has(lb):
+						bw.append(bids[lb])
+		if not bw.is_empty():
+			ud["bw"] = bw
 		if u.order == "mount" and u.order_target and ids.has(u.order_target):
 			ud["mt"] = ids[u.order_target]
 		elif u.order == "dismount":
@@ -826,6 +843,14 @@ static func restore(game: Game, d: Dictionary) -> void:
 			for hb in game.buildings:
 				if hb.team == u.team and not hb.dead and hb.haul_cap() > 0 and hb.cell == Vector2i(int(ud["hallc"][0]), int(ud["hallc"][1])):
 					u.cmd_gather(hb)       # (back at his Town Hall: a hauler again, no job)
+		var bw: Array = ud.get("bw", [])
+		if not bw.is_empty() and u.is_worker():
+			var first := true
+			for bi in bw:
+				var tb = made_b[int(bi)] if int(bi) >= 0 and int(bi) < made_b.size() else null
+				if tb is Building and not tb.dead and not tb.built:
+					u.give({"o": "build", "e": tb}, not first)       # (back to his sites: BUILDING GHOSTS)
+					first = false
 	if Defs.cw_roster:
 		CwConsist.restore(game, units_d, made)       # coupled rail trains
 	for a in d.get("ai", []):

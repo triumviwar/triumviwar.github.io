@@ -565,6 +565,17 @@ func _rise(state: String) -> void:
 		sprite.offset = body_offset(kind, t)
 
 
+## BUILDING GHOSTS (owner 2026-12-06, docs/building_ghosts.md): a PLAN is a placed site nobody has started (ghost): the
+## finished building's picture, see-through and a little cold, so it reads as "not there yet"; a started site is the
+## construction picture, nearly solid from its first moment (SITE_ALPHA; it was 0.55, too close to a plan's look).
+const PLAN_TINT := Color(0.86, 0.94, 1.0, 0.55)
+const SITE_ALPHA := 0.85
+
+
+func plan_look() -> bool:
+	return ghost and not built and not dead
+
+
 ## A ghost can't be hurt, shot at or targeted.
 func untouchable() -> bool:
 	return ghost or super()
@@ -1135,7 +1146,7 @@ func _tick_building(delta: float) -> void:
 	if built and not dead and kind == "gate":
 		_gate(delta)
 	_check_use(delta)
-	if sails and sails.visible:
+	if sails and sails.visible and not ghost:
 		_turn_sails(delta)
 	if _mill_state != "":
 		_turn_mill(delta)
@@ -1394,7 +1405,7 @@ func _update_fire() -> void:
 		if _soil_key_t <= 0.0:
 			_soil_key_t = 1.0
 			_soil_key = int(soil_left() * 200.0)
-	var sk := Vector4i(int(dead) + 2 * int(built) + 4 * int(hp < max_hp * 0.5) + 8 * int(seeded) + 16 * int(gate_open) + 32 * int(_swing_t > 0.0) + 64 * int(vertical),
+	var sk := Vector4i(int(dead) + 2 * int(built) + 4 * int(hp < max_hp * 0.5) + 8 * int(seeded) + 16 * int(gate_open) + 32 * int(_swing_t > 0.0) + 64 * int(vertical) + 128 * int(ghost),
 		links, int(progress * 400.0) + (int(unfold_t * 30.0) + 1) * 1000 if unfold_t >= 0.0 else int(progress * 400.0),
 		_soil_key + 1000 * (0 if growth < 0.12 else (1 if growth < 0.6 else 2)))
 	if sk != _sprite_key:
@@ -1494,14 +1505,24 @@ func _update_sprite() -> void:
 		state = "half"
 	elif kind == "gate" and built and not dead and gate_open:
 		state = "open_damaged" if state == "damaged" else "open"
+	# BUILDING GHOSTS (owner 2026-12-06): a plan nobody has started shows the FINISHED building, see-through
+	# (plan_look), not the site's picture; the site's first stage comes when its builder starts it (Game._solidify).
+	var plan := plan_look()
+	var pic := "built" if plan else state
 	var base := String(Defs.TEMP_ART.get(kind, {}).get("building", kind))    # (temporary art: Defs.TEMP_ART)
 	if base != kind and LineArt.has_building(kind):
 		base = kind        # (the real picture has been imported: tools/import_line_art.py)
-	if kind == "gate" and vertical and ResourceLoader.exists("res://assets/buildings/gate_v_%s.png" % state):
+	if kind == "gate" and vertical and ResourceLoader.exists("res://assets/buildings/gate_v_%s.png" % pic):
 		base = "gate_v"
 	if kind == "wall":
-		base = wall_piece(links) if state == "built" else wall_axis(links)
-	var t := farm_body(state) if kind == "farm" else Game.tex("res://assets/buildings/%s_%s.png" % [base, state])
+		base = wall_piece(links) if pic == "built" else wall_axis(links)
+	var t := farm_body(pic) if kind == "farm" else Game.tex("res://assets/buildings/%s_%s.png" % [base, pic])
+	if t == null and plan:
+		plan = false          # (no finished picture on file: the site's picture, as before)
+		pic = state
+		if kind == "wall":
+			base = wall_axis(links)
+		t = farm_body(pic) if kind == "farm" else Game.tex("res://assets/buildings/%s_%s.png" % [base, pic])
 	if sprite.texture != t and t != null:
 		sprite.texture = t
 		sprite.offset = body_offset(kind, t)
@@ -1515,14 +1536,14 @@ func _update_sprite() -> void:
 			sprite.position.y = -MILL_SORT_UP
 			sprite.offset.y += MILL_SORT_UP
 	if kind == "wall" and (links & 0xF0 or not _wall_extra.is_empty()):
-		_wall_extras(state)
-	_rise(state)
+		_wall_extras(pic)
+	_rise(pic)
 	if sails:
-		sails.visible = seeded and Array(FARM_ART["sail_states"]).has(state)
+		sails.visible = (seeded or plan) and Array(FARM_ART["sail_states"]).has(pic)     # (a plan's sails stand still: _process)
 	if _mill_horse:
-		_mill_show(state)
+		_mill_show("" if plan else state)      # (no horse on a plan)
 	if _mill_ground and sprite.texture != null:
-		var gt := Game.tex("res://assets/buildings/%s_%s_ground.png" % [base, state])
+		var gt := Game.tex("res://assets/buildings/%s_%s_ground.png" % [base, pic])
 		if _mill_ground.texture != gt:
 			_mill_ground.texture = gt
 		_mill_ground.position = sprite.position
@@ -1530,16 +1551,21 @@ func _update_sprite() -> void:
 	if life:
 		life.show(state)
 	if turret:
-		turret.head.visible = built and not dead      # (also on an online guest, whose buildings are not ticked)
-	if not seeded and not dead:
+		turret.head.visible = (built or plan) and not dead      # (also on an online guest, whose buildings are not ticked)
+		turret.head.modulate = PLAN_TINT if plan else Color.WHITE      # (a plan shows the whole finished turret, head too)
+		if plan:
+			turret._show()
+	if plan:
+		sprite.modulate = PLAN_TINT
+	elif not seeded and not dead:
 		sprite.modulate = Color(1, 1, 1, 0.3)
 	elif unfold_t >= 0.0 and not dead:
 		# the crate unfolding on the ghost of the site; the scaffold fades in at the end
 		var fade_from := 5.0 * float(Defs.CRATE["unfold"]) + float(Defs.CRATE["hold"])
 		var k := clampf((unfold_t - fade_from) / float(Defs.CRATE["fade"]), 0.0, 1.0)
-		sprite.modulate = Color(1, 1, 1, lerpf(0.0, 0.55 + 0.45 * progress, k))
+		sprite.modulate = Color(1, 1, 1, lerpf(0.0, SITE_ALPHA + (1.0 - SITE_ALPHA) * progress, k))
 	else:
-		sprite.modulate = Color(1, 1, 1, 0.55 + 0.45 * progress) if not built and not dead else Color.WHITE
+		sprite.modulate = Color(1, 1, 1, SITE_ALPHA + (1.0 - SITE_ALPHA) * progress) if not built and not dead else Color.WHITE
 		if kind == "farm" and built and not dead and game:
 			# tired soil: the fields fade toward a dry yellow-brown
 			var tired := clampf(1.0 - soil_left() / Defs.SOIL_LOW, 0.0, 1.0)
