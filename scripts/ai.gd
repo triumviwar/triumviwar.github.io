@@ -1004,6 +1004,12 @@ func _f() -> Dictionary:
 ## first soldiers are paid for (or at once when an enemy is at the door), a second on Normal and Hard later with money in
 ## the bank. They go up near the Clocktower like any gear building (they must link to the field).
 func _turrets() -> void:
+	var pz := Time.get_ticks_usec()
+	_turrets_go()
+	Prof.add("ai/turrets", pz)      # (perf-late: its own line in the slow-frame list)
+
+
+func _turrets_go() -> void:
 	var k := Defs.CW_TURRET
 	if not game.requirement_met(team, k) or _busy_building(k) or _gold() < int(Defs.BUILDINGS[k]["cost"]):
 		return
@@ -1118,6 +1124,12 @@ func _meshed_none() -> bool:
 
 
 func _tier2(t: float) -> void:
+	var pz := Time.get_ticks_usec()
+	_tier2_go(t)
+	Prof.add("ai/tier2", pz)      # (perf-late: its own line in the slow-frame list)
+
+
+func _tier2_go(t: float) -> void:
 	# (the clock, not only the plan's tech factor: a scout report of a "rush" (a Horseman, a Musketeer line at home) put
 	# the tech off by a quarter, and melee alone is what loses to that defence)
 	if _mine(_works()).filter(func(b: Building) -> bool: return b.built).is_empty() or maxf(t, game.clock) < _tier2_at():
@@ -3451,6 +3463,12 @@ func _recycle_spent() -> void:
 ## Take more ground: a new hall at a free spot on our side of the map, 18-30 tiles from one
 ## of ours. `macro`: one more than the plan's limit (money in the bank).
 func _more_halls(macro: bool) -> void:
+	var pz := Time.get_ticks_usec()
+	_more_halls_go(macro)
+	Prof.add("ai/halls", pz)      # (perf-late: its own line in the slow-frame list)
+
+
+func _more_halls_go(macro: bool) -> void:
 	var hall: String = _f()["hall"]
 	if r5.hold_hall():
 		return
@@ -4953,6 +4971,13 @@ func _keep_tech() -> void:
 ## room does it go down, and then to the foot of the nearest ramp (a short walk from the hall,
 ## never over a cliff, never in the ramp's way), else anywhere by a hall.
 func _find_spot(kind: String) -> Vector2i:
+	var pz := Time.get_ticks_usec()
+	var r := _find_spot_held(kind)
+	Prof.add("ai/spot search", pz)      # (perf-late: placing a building, its own line in the slow-frame list)
+	return r
+
+
+func _find_spot_held(kind: String) -> Vector2i:
 	if _bad_sites.is_empty():
 		return _find_spot_any(kind)
 	# (crown-hold: the spots that stayed blocked lately are held as terrain while it looks, so it picks another)

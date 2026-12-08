@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.415": ["Weniger Ruckeln im späten Spiel: das Zahnradnetz wird viel schneller berechnet, Zahnringe werden im Hintergrund gemalt (keine halbsekündigen Hänger mehr), ruhige Einheiten fern der Kamera werden im TEMPO-Modus seltener aktualisiert, und der Brut-Computer verteilt sein Denken auf mehr Bilder."],
 	"0.38.414": ["Die Computer spielen mit ihrem eigenen Kriegsnebel: Angriffe, Überfälle und Jagden gelten nur Feinden und Gebäuden, die ihre Seite gesehen hat."],
 	"0.38.413": ["Werkzeuge: Größenprüfung der Einheiten (verglichen mit Mann und Pferd). Keine Spieländerung."],
 	"0.38.412": ["Weltkrieg: Die Brutmutter und alle Väter laufen über die Karte, und Kreaturen schlüpfen dort, wo sie stehen (ein Vater kann eine Armee führen, 15 % stärker, aber seine Kreaturen schlüpfen solange nicht); Uhrwerk-Regionen, die von Nürnberg oder einer Hauptfeder abgeschnitten sind, bringen und bauen viel weniger; die Karte nutzt die Einheiten- und Gebäudesymbole des Gefechts; gerechtere Startgebiete."],

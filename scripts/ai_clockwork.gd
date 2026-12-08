@@ -520,22 +520,32 @@ func _supply() -> void:
 
 
 func _build_up() -> void:
+	# (perf-late: each part timed on its own for the match log's slow-frame lines: ai/build/<part>)
+	var pt := Time.get_ticks_usec()
 	_air_answer()
+	pt = _lap("ai/build/air", pt)
 	CwLinks.tick(self)          # (clockwork-gear-links: a Regulator to join two Clocktowers' gear networks, from 2:30)
+	pt = _lap("ai/build/cwlinks", pt)
 	WkB.more_works(self)        # (wr1000-clockwork-brood `wkbworks`: the second and third Light Works on time v the Brood)
 	if bo_on and written != "" and _common_due():
 		_common_over()          # (cw-written-openings: before any hand-over can end the common opening)
 	if bo_on and written == "" and _dry_hand_over():
+		_lap("ai/build/shared", pt)
 		return
 	if bo_on and written == "" and _stuck_hand_over():
+		_lap("ai/build/shared", pt)
 		return
 	if bo_on and written == "" and CwBrood.hand_over(self):
+		_lap("ai/build/shared", pt)
 		return              # (clockwork-v-brood-coach-2: against the Brood the shared rules once the new presses are laid)
 	if bo_on:
 		_bo_tick()
+		_lap("ai/build/order", pt)
 	else:
 		super._build_up()
+		pt = _lap("ai/build/shared", pt)
 		CwLate.tick(self)           # (clockwork-late-macro: more Works, Mainsprings, a second Heavy Works, supply ahead)
+		_lap("ai/build/late", pt)
 
 
 ## (clockwork-ai-v2, the qa study's slow air answer: test_cw_air_ai) ENEMY FLYERS SEEN: the Clock Aviary is laid at once and
@@ -1480,15 +1490,22 @@ const CK_CACHE := 4.0           # (s) a pick is kept this long while the halls a
 
 
 func _safe_hall_spot() -> Vector2i:
+	var pz := Time.get_ticks_usec()
+	var r := _safe_hall_spot_go()
+	Prof.add("ai/hall spot", pz)      # (perf-late: its own line in the slow-frame list)
+	return r
+
+
+func _safe_hall_spot_go() -> Vector2i:
 	if not sites_on or not Defs.gear_mode or difficulty < 1:
-		return super()
+		return super._safe_hall_spot()
 	var mids: Array = []
 	var key := ""
 	for h in _halls():
 		mids.append(h.center() / float(Defs.TILE))
 		key += str(h.cell)
 	if mids.is_empty():
-		return super()
+		return super._safe_hall_spot()
 	key += "/%d/%d" % [_hall_bad.size(), _lost_spots.size()]      # (a spot lost lately: worked out again at once)
 	var hall: String = _f()["hall"]
 	if key == _ck_key and game.clock - _ck_t < CK_CACHE and _ck_pick.x >= 0 and game.placement_problem(team, hall, _ck_pick, true) == "" \
@@ -1519,12 +1536,14 @@ func _safe_hall_spot() -> Vector2i:
 			if game.hostile(u.team, team) and not u.dead and not u.is_worker() and u.has_attack() and game.is_visible_to(team, u.position):
 				return false
 		return true
+	var pz := Time.get_ticks_usec()
 	var picks: Array = ClockSites.pick(game, team, mids, 1, _ck_steps, avoid, check, ClockSites.rings_of(game))
+	Prof.add("ai/clock sites", pz)      # (perf-late: its own line in the slow-frame list)
 	_ck_t = game.clock
 	_ck_key = key
 	if picks.is_empty():
 		_ck_pick = Vector2i(-1, -1)
-		return super()
+		return super._safe_hall_spot()
 	_ck_pick = picks[0]["c"]
 	site_picks += 1
 	if game.clock - float(_said_t.get("site", -99.0)) > 30.0:

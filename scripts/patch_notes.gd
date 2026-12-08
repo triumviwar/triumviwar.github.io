@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.415", "items": [
+		"Less late-game lag: the gear network is worked out much faster, gear rings are painted in the background (no more half-second freezes), calm units far from the camera update less often in SPEED mode, and the Brood computer spreads its thinking over more frames.",
+	]},
 	{"v": "0.38.414", "items": [
 		"The computers play by their own fog of war: waves, raids and hunts only go for enemies and buildings their side has seen.",
 	]},

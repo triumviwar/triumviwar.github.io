@@ -439,6 +439,8 @@ static func cog_tex(px: int) -> Texture2D:
 				img.decompress()
 			img.resize(px, px, Image.INTERPOLATE_LANCZOS)
 			t = ImageTexture.create_from_image(img)
+	if t == null and not GearArt.disabled and GearArt.BAKE_ASYNC and GearArt.baking("idler", 8):
+		return null          # (perf-late: the ring is still being baked off the main thread: asked again next frame)
 	_cog_tex[px] = t
 	return t
 

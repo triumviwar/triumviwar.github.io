@@ -375,6 +375,7 @@ func _signature() -> int:
 ## Recompute which buildings are connected (rings touching rings, from the Clocktowers).
 func solve() -> void:
 	_solved_at = _clock
+	_solve_n += 1
 	var was := linked.size()
 	var old_set := linked
 	linked = {}
@@ -386,6 +387,7 @@ func solve() -> void:
 	drive_of = {}
 	bands = []
 	_band_grid = {}
+	_band_fine = {}
 	shafts = []
 	shaft_of = {}
 	towers_of = {}
@@ -415,6 +417,18 @@ func solve() -> void:
 		if extra.has(a) and (extra[a] as Array).has(j):
 			return true
 		return ring_touch.call(a, j)
+	if FAST:
+		_solve_fast(list, gp, rr, lv, extra, ring_touch)
+	else:
+		_solve_old(list, gp, rr, lv, touch, ring_touch)
+	if old_set.size() != was or linked.size() != old_set.size() or not _same(old_set):
+		version += 1
+	_build_bands()
+	_dirty_view()
+
+
+## (perf-late: the connection search as it was, every pair of rings asked through a Callable; `perflategears:off`)
+func _solve_old(list: Array, gp: Array, rr: Array, lv: Array, touch: Callable, ring_touch: Callable) -> void:
 	var q: Array = []
 	for i in list.size():
 		if list[i].kind == "clocktower":
@@ -528,11 +542,198 @@ func solve() -> void:
 		if not _field.has(b.team):
 			_field[b.team] = []
 		_field[b.team].append([gp[i], rr[i]])
-	if old_set.size() != was or linked.size() != old_set.size() or not _same(old_set):
-		version += 1
-	_build_bands()
-	_dirty_view()
 
+
+## (perf-late, docs/perf_late.md) THE CONNECTION SEARCH WITH EVERY MESH ASKED ONCE. The old search (_solve_old) asked
+## "do these two rings mesh?" of every pair of buildings several times over (the links, the networks, the Mainsprings, the
+## drive, the idlers' room), each time through a Callable: with 80 Clockwork buildings some 25,000 calls a solve, twice a
+## second at least. Here only the pairs close enough to mesh are asked (once each way, exactly as before), into a table, and
+## every step walks the table in the order the old loops walked the buildings: the same links, parents, networks,
+## Mainsprings, drives and idlers. MEASURING SWITCH `perflategears:off`.
+static var FAST := not OS.get_cmdline_user_args().has("perflategears:off")
+var _idl_key: Array = []          # (the idlers of the last solve stand while these inputs are the same)
+var _idl_val := {}
+
+
+func _solve_fast(list: Array, gp: Array, rr: Array, lv: Array, extra: Dictionary, ring_touch: Callable) -> void:
+	var n := list.size()
+	var m := PackedByteArray()
+	m.resize(n * n)
+	var slack := float(Defs.GEAR["slack"]) * T
+	var rmax := 0.0
+	for i in n:
+		rmax = maxf(rmax, float(rr[i]))
+	# (the pairs whose centres are within two of the biggest rings and the slack: by x first, then the exact check)
+	var by_x: Array = range(n)
+	by_x.sort_custom(func(a: int, b: int) -> bool: return (gp[a] as Vector2).x < (gp[b] as Vector2).x)
+	var reach := rmax * 2.0 + slack + 1.0
+	for xi in n:
+		var a: int = by_x[xi]
+		var pa: Vector2 = gp[a]
+		for xj in range(xi + 1, n):
+			var j: int = by_x[xj]
+			var pj: Vector2 = gp[j]
+			if pj.x - pa.x > reach:
+				break
+			if absf(pj.y - pa.y) > reach:
+				continue
+			if pa.distance_to(pj) > float(rr[a]) + float(rr[j]) + slack:
+				continue
+			if ring_touch.call(a, j):
+				m[a * n + j] = 1
+			if ring_touch.call(j, a):
+				m[j * n + a] = 1
+	for a in extra:
+		for j in extra[a]:
+			m[int(a) * n + int(j)] = 1
+	var adj: Array = []
+	adj.resize(n)
+	for a in n:
+		var row := PackedInt32Array()
+		var base := a * n
+		for j in n:
+			if m[base + j] == 1:
+				row.append(j)
+		adj[a] = row
+	var q: Array = []
+	for i in n:
+		if list[i].kind == "clocktower":
+			linked[list[i]] = true
+			q.append(i)
+	var deferred := {}
+	var qi := 0
+	while true:
+		while qi < q.size():
+			var a: int = q[qi]
+			qi += 1
+			var ta: int = list[a].team
+			for j in adj[a]:
+				var bj: Building = list[j]
+				if bj.team != ta or linked.has(bj) or deferred.has(j):
+					continue
+				if Defs.TENSION_USERS.has(bj.kind):
+					deferred[j] = a
+					continue
+				linked[bj] = true
+				parent_of[bj] = list[a]
+				if not ring_touch.call(a, j):
+					_via_shaft[bj] = true
+				q.append(j)
+		if deferred.is_empty():
+			break
+		for j in deferred.keys():
+			var par: int = deferred[j]
+			for k in q:
+				if list[k].kind == "mainspring" and list[k].team == list[j].team and m[k * n + j] == 1:
+					par = k
+					break
+			linked[list[j]] = true
+			parent_of[list[j]] = list[par]
+			if not ring_touch.call(par, j):
+				_via_shaft[list[j]] = true
+			q.append(j)
+		deferred.clear()
+	# (the order each building came into q: the searches below walk q's order, as the old loops did)
+	var qpos := PackedInt32Array()
+	qpos.resize(n)
+	qpos.fill(-1)
+	for i in q.size():
+		qpos[q[i]] = i
+	var qadj: Array = []
+	qadj.resize(n)
+	for a in q:
+		var row: Array = []
+		for j in adj[a]:
+			if qpos[j] >= 0:
+				row.append(j)
+		row.sort_custom(func(x: int, y: int) -> bool: return qpos[x] < qpos[y])
+		qadj[a] = row
+	spring_of = {}
+	net_of = {}
+	var nid := 0
+	for s0 in q:
+		if net_of.has(list[s0]):
+			continue
+		net_of[list[s0]] = nid
+		var cq: Array = [s0]
+		var ci := 0
+		while ci < cq.size():
+			var a2: int = cq[ci]
+			ci += 1
+			for j in qadj[a2]:
+				if not net_of.has(list[j]) and list[j].team == list[a2].team:
+					net_of[list[j]] = nid
+					cq.append(j)
+		nid += 1
+	for k in q:
+		if list[k].kind == "clocktower":
+			var nk: int = net_of[list[k]]
+			towers_of[nk] = int(towers_of.get(nk, 0)) + 1
+	var sq: Array = []
+	for k in q:
+		if list[k].kind == "mainspring":
+			spring_of[list[k]] = list[k]
+			sq.append(k)
+	for j in q:
+		if list[j].kind == "mainspring":
+			continue
+		for k in sq:
+			if list[k].team == list[j].team and m[k * n + j] == 1:
+				spring_of[list[j]] = list[k]
+				if parent_of.get(list[j]) == list[k]:
+					break
+	var si := 0
+	var front: Array = []
+	for j in q:
+		if spring_of.has(list[j]) and list[j].kind != "mainspring":
+			front.append(j)
+	sq = front
+	while si < sq.size():
+		var a3: int = sq[si]
+		si += 1
+		for j in qadj[a3]:
+			if not spring_of.has(list[j]) and list[j].team == list[a3].team:
+				spring_of[list[j]] = spring_of[list[a3]]
+				sq.append(j)
+	for k in q:
+		if list[k].kind == "mainspring":
+			spring_of.erase(list[k])
+	drive_of = GearEcon.drive_steps_adj(list, linked, adj, m)
+	# the idlers: the same inputs (the buildings, their rings and levels, the link order and parents) give the same idlers
+	var key: Array = [q.duplicate()]
+	for i in q:
+		var p: Building = parent_of.get(list[i])
+		key.append(list[i].get_instance_id())
+		key.append(gp[i])
+		key.append(rr[i])
+		key.append(lv[i])
+		key.append(p.get_instance_id() if p != null else 0)
+		key.append(_via_shaft.has(list[i]))
+	var same := key == _idl_key
+	if not same:
+		_idl_val = {}
+	idler_of = {}
+	for i in q:
+		var b: Building = list[i]
+		order.append(b)
+		var p: Building = parent_of.get(b)
+		if p != null and not _via_shaft.has(b):
+			var idl: Dictionary
+			if same:
+				idl = _idl_val.get(b, {})
+			else:
+				var others: Array = []
+				for k in q:
+					if k != i and list[k] != p:
+						others.append([gp[k], rr[k]])
+				idl = idler_for(b_c(p), b_r(p), gp[i], rr[i], others, game, int(lv[i]))
+				_idl_val[b] = idl
+			if not idl.is_empty():
+				idler_of[b] = idl
+		if not _field.has(b.team):
+			_field[b.team] = []
+		_field[b.team].append([gp[i], rr[i]])
+	_idl_key = key
 
 ## CLIFF SHAFTS (GearLinks), from solve: every finished building with a shaft site gets its entry in `shafts`: BUILT when a
 ## finished building of its side on the other level reaches the far gear (the nearest; a pair shares one shaft), RISING when
@@ -639,6 +840,7 @@ func in_field(t: int, p: Vector2) -> bool:
 func _build_bands() -> void:
 	bands = []
 	_band_grid = {}
+	_band_fine = {}
 	_band_box = Rect2()
 	var pitch := float(Defs.GEAR["pitch"])
 	for b in order:
@@ -659,6 +861,22 @@ func _build_bands() -> void:
 				if not _band_grid.has(k):
 					_band_grid[k] = []
 				_band_grid[k].append(i)
+		if FAST:
+			# (perf-late: a finer grid for the plain question, every unit near a ring every tick: fewer bands to measure)
+			var lo2 := Vector2i(floori((c.x - r_out) / BAND_FINE), floori((c.y - r_out) / BAND_FINE))
+			var hi2 := Vector2i(floori((c.x + r_out) / BAND_FINE), floori((c.y + r_out) / BAND_FINE))
+			for y in range(lo2.y, hi2.y + 1):
+				for x in range(lo2.x, hi2.x + 1):
+					var k2 := Vector2i(x, y)
+					if not _band_fine.has(k2):
+						_band_fine[k2] = []
+					_band_fine[k2].append(i)
+
+
+## (perf-late) The bands by cells of BAND_FINE px (gear space): band_at without `grow` and band_maybe ask it. A point on a
+## band is inside the band's square, so every band it could be on is listed in its cell, in the same order: the same answers.
+const BAND_FINE := 64.0
+var _band_fine := {}
 
 
 ## The band under world point p: its index in `bands` (the one p is deepest in, where two rings' teeth meet), -1 if none.
@@ -672,8 +890,11 @@ func band_at(p: Vector2, grow := 0.0) -> int:
 			return -1
 	elif not _band_box.has_point(g):
 		return -1                 # (nowhere near a ring: most units, most of the time)
-	var cell := Vector2i(floori(g.x / BAND_CELL), floori(g.y / BAND_CELL))
-	var lst = _band_grid.get(cell)
+	var lst
+	if FAST and grow <= 0.0:
+		lst = _band_fine.get(Vector2i(floori(g.x / BAND_FINE), floori(g.y / BAND_FINE)))
+	else:
+		lst = _band_grid.get(Vector2i(floori(g.x / BAND_CELL), floori(g.y / BAND_CELL)))
 	if lst == null:
 		return -1
 	var best := -1
@@ -698,6 +919,8 @@ func band_maybe(p: Vector2) -> bool:
 	var g := Vector2(p.x, p.y / FY)
 	if not _band_box.has_point(g):
 		return false
+	if FAST:
+		return _band_fine.has(Vector2i(floori(g.x / BAND_FINE), floori(g.y / BAND_FINE)))
 	return _band_grid.has(Vector2i(floori(g.x / BAND_CELL), floori(g.y / BAND_CELL)))
 
 
@@ -1069,6 +1292,9 @@ func _speed_on() -> bool:
 ## Turn the gears: a root turns by itself, every other connected gear (and the idler before it) is placed from its parent by
 ## the mesh rule (mesh_phase), so the teeth interlock exactly.
 func _spin(delta: float) -> void:
+	if FAST:
+		_spin_fast(delta)
+		return
 	var rate := float(Defs.GEAR["teeth_rate"])
 	spin_w = {}
 	for b in order:
@@ -1098,6 +1324,60 @@ func _spin(delta: float) -> void:
 			var ia := mesh_phase(pa, np, (Vector2(idl["pos"]) - b_c(p)).angle(), int(idl["n"]))
 			idler_ang[b] = ia
 			ang[b] = mesh_phase(ia, int(idl["n"]), (b_c(b) - Vector2(idl["pos"])).angle(), nb)
+
+
+## (perf-late) _spin from a plan made once per solve: every ring's turn rate and its fixed angles (the line to its parent,
+## its idler's) worked out by the same expressions as _spin, so the same rates and angles; each tick only turns them.
+var _spin_plan: Array = []
+var _spin_at := -1                # (the solve the plan was made after)
+var _solve_n := 0
+
+
+func _make_spin_plan() -> void:
+	_spin_at = _solve_n
+	_spin_plan = []
+	var rate := float(Defs.GEAR["teeth_rate"])
+	var sw := {}
+	for b in order:
+		var p: Building = parent_of.get(b)
+		var nb := b_n(b)
+		if p == null:
+			var w := TAU * rate / float(nb) * (1.0 + GearLinks.bonus_for(towers_with(b)))
+			sw[b] = w
+			_spin_plan.append([b, 0, w])
+			continue
+		var np := b_n(p)
+		if _via_shaft.has(b):
+			sw[b] = float(sw.get(p, 0.0)) * float(np) / float(nb)
+			_spin_plan.append([b, 0, float(sw[b])])
+			continue
+		var idl: Dictionary = idler_of.get(b, {})
+		sw[b] = float(sw.get(p, 0.0)) * float(np) / float(nb) * (-1.0 if idl.is_empty() else 1.0)
+		if idl.is_empty():
+			_spin_plan.append([b, 1, p, np, (b_c(b) - b_c(p)).angle(), nb])
+		else:
+			_spin_plan.append([b, 2, p, np, (Vector2(idl["pos"]) - b_c(p)).angle(), int(idl["n"]), (b_c(b) - Vector2(idl["pos"])).angle(), nb])
+	_spin_w_plan = sw
+
+
+var _spin_w_plan := {}
+
+
+func _spin_fast(delta: float) -> void:
+	if _spin_at != _solve_n:
+		_make_spin_plan()
+	spin_w = _spin_w_plan.duplicate()
+	for e in _spin_plan:
+		var b: Building = e[0]
+		match int(e[1]):
+			0:
+				ang[b] = fposmod(float(ang.get(b, 0.0)) + float(e[2]) * delta, TAU)
+			1:
+				ang[b] = mesh_phase(float(ang.get(e[2], 0.0)), int(e[3]), float(e[4]), int(e[5]))
+			2:
+				var ia := mesh_phase(float(ang.get(e[2], 0.0)), int(e[3]), float(e[4]), int(e[5]))
+				idler_ang[b] = ia
+				ang[b] = mesh_phase(ia, int(e[5]), float(e[6]), int(e[7]))
 
 
 ## The rings on the ground (this node sits under the buildings and units): every Clockwork building's ring and the idlers
@@ -1216,10 +1496,11 @@ func _draw_turning() -> void:
 	var vr := game.view_rect
 	var tk := float(Time.get_ticks_msec()) * 0.001
 	# the dust at carried units' feet
+	var pup := game.puppet
 	for u in game.units:
+		if not pup and is_instance_valid(u) and u.gt_carry == Vector2.ZERO:
+			continue          # (perf-late: most units are not carried: the cheapest question first, the same picture)
 		if not is_instance_valid(u) or u.dead or not u.visible or not vr.has_point(u.position):
-			continue
-		if not game.puppet and u.gt_carry == Vector2.ZERO:
 			continue
 		if game.puppet and not GearTurn.carriable(u):
 			continue
