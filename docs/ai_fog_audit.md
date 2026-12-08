@@ -60,9 +60,20 @@ Every `game.units`, `game.units_near(` and `game.buildings` in the computers' fi
 the story lines) was rewritten to the doors: 83 `ai_units`, 226 `ai_units_near`, 109 `ai_buildings`. Own-side loops
 are unchanged by it (own units and buildings always pass); enemy loops now see what the side sees.
 
-**Switches** (match command line, like the other AI switches): **`fogfair:off`** = the old all-seeing computers;
-`fogunits:off` units only, `fogbuild:off` buildings only, `fogfoe:off` the direct reads. **In a campaign mission the
-computers keep the old reads unless `fogfair:mission` is given** (the missions were tuned with them: Claude's choice 1).
+**Switches** (match command line, like the other AI switches): **`aifog:off`** = the old all-seeing computers (the
+first name, `fogfair:off`, still works); `fogunits:off` units only, `fogbuild:off` buildings only, `fogfoe:off` the direct
+reads. **In a campaign mission the computers keep the old reads unless `aifog:mission` is given** (the missions were tuned
+with them: Claude's choice 1).
+
+**"The enemy has no army left"** (the hunt, the Clockwork's hunt) = no enemy fighter SEEN in the last minute **and** a hall
+of theirs (or the Brood Mother) in sight at some moment of that minute (`Game.ai_home_seen`). Without the second half the
+computer took "I haven't looked" for "they have nothing": in test_ai_optimal the Crown sent its three riders hunting at
+3:27 against a Brood that had a Tyrant Sire at home, the raid went out 40 s late and its second hall missed 5:00.
+
+**Finished on resuming (2026-12-08):** a last sweep found two enemy reads left: the Clockwork mirror's raze
+(`ai_wr1000_clockwork_mirror.gd`, every enemy hall) now reads only halls it has seen; the rest (`ai_hunt.gd`,
+`ai_clockwork.gd` hunt) were already behind `fogfoe` and only read the whole map with the switch off. Nothing in the table
+is left marked cheating or unknown.
 
 ## The table
 
@@ -95,7 +106,9 @@ WITH a sight check were fair already) is at the end.
 - The path finder (the engine, the same for every player) routes round enemy walls and gates nobody has seen.
 - `seen_mask` marks a building seen when the cell at its middle is seen (a corner seen is not enough: stricter than a
   player).
-- The spectator's director camera and the AI STORY lines are not decisions (the camera is another job).
+- The spectator's director camera and the AI STORY lines are not decisions. The director already looks only at what the
+  followed player sees (`spectator.gd` `sees()`, its fights and raiders; tools/test_spectator_camera.gd checks it); the
+  rest of the camera's work is the separate job ai-camera, which starts after this branch merges.
 
 ## The check (tools/test_ai_fog.gd)
 
@@ -110,10 +123,25 @@ Greenhold, Crown OPTIMAL v Crown OPTIMAL, seed 3, to 10:00, decoy at 5:00 on cel
 
 | | new attack orders checked | at an unseen enemy | wave target = the unseen decoy | hunt target = the unseen decoy | sent at the decoy before seen | decoy first seen |
 |---|---|---|---|---|---|---|
-| old computers (`fogfair:off`) | 106 | 2 (scout-deny on a labourer gone into the fog) | YES | YES | 0 (no wave was out yet) | 5:44 |
+| old computers (`aifog:off`) | 106 | 2 (scout-deny on a labourer gone into the fog) | YES | YES | 0 (no wave was out yet) | 5:44 |
 | fog rules (default) | 115 | 0 | no | no | 0 | 5:53 |
 
-A longer run (7:00, no decoy) with the fog rules: 269 new attack orders, 0 at an unseen enemy. The test prints PASS lines
+A longer run (7:00, no decoy) with the fog rules: 269 new attack orders, 0 at an unseen enemy. Rerun on the merged
+branch (2026-12-08, to 7:00): 82 new attack orders, 0 at an unseen enemy, the decoy first seen at 5:45, ALL PASS.
+
+### The other AI tests (tools/test_ai_*.gd, 27 of them, one at a time)
+
+22 pass with the fog rules. The 5 that failed, run again with `aifog:off`:
+
+| test | fog rules | old computers (`aifog:off`) | verdict |
+|---|---|---|---|
+| test_ai_rush_followup | FAIL (riders far from home, lone soldier) | FAIL (the same) | failed before: known |
+| test_ai_wall_vs_rush | FAIL (Barracks 58 s, Mill 100 s) | FAIL (the same) | failed before: known |
+| test_ai_harass | FAIL once ([raid] riders home from a Sire) | pass | flaky: passed on the rerun with fog on |
+| test_ai_scout_threat | FAIL (a scout "finds the gate blocking it") | pass | TEST: it put the gate down and asked on the same frame, before the fog had looked; now it lets the fog update first (a scout 40 px from a gate sees it). Passes |
+| test_ai_optimal | FAIL (second hall not by 5:00) | pass | REAL: the "no army left" rule above; fixed, passes (hall at 4:19, old 4:16) |
+
+Also run: test_rules_fixes (the hunt's home): the same two `[anim]` failures both ways (art strips missing in this checkout). The test prints PASS lines
 and ALL PASS (the engine aborts on exit after it, rc 134 as with the other tests; tools/study/run_ai_tests.sh counts
 that as a pass). It runs one match a process (`arm:fair` default; `arm:old` shows the old map hack): two at once ran
 out of memory on this machine.
@@ -124,12 +152,12 @@ RESULTS_STUDY
 
 ## Claude's choices for the owner
 
-1. Campaign missions keep the old all-seeing computers (`fogfair:mission` turns the fog rules on there): the missions'
+1. Campaign missions keep the old all-seeing computers (`aifog:mission` turns the fog rules on there): the missions'
    difficulty was tuned with them; turning it on everywhere means rerunning the campaign sims.
 2. The computer still knows both start spots on every map (as a player does on a 2-player map). On a 4-player map a
    player must scout which start is whose; the computer does not. Proposal P1.
-3. "The enemy has no army left" (the hunt) = no enemy fighter SEEN in the last 60 s. Too short and it hunts while an
-   army waits in the fog; too long and it waits.
+3. "The enemy has no army left" (the hunt) = no enemy fighter SEEN in the last 60 s AND their home looked at in that
+   minute. Too short and it hunts while an army waits in the fog; too long and it waits.
 4. The enemy Brood Mother: where she was last seen, else her start.
 5. SHIELD WALL counts as known once a Clock Soldier carrying it has been seen in the last 2 minutes.
 6. Rooted Brood creatures are remembered like buildings (they are buildings on the ground), walking ones are not.
