@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """BROOD RAMP BLOCK (job brood-ramp-block, docs/brood_ramp_block.md). A measuring tool: Hard OPTIMAL v Hard OPTIMAL to
 10:00, the Brood against the Crown (10 games: the Crown opens its Horseman rush v the Brood) and the Clockwork (4 games),
-the six parity maps, the Brood on spot A and B in turn, every game twice: arm `on` (the job) and arm `off` (rampblock:off).
+the six parity maps, the Brood on spot A and B in turn, every game in each arm: `off` (as main), `on` (the grub on post: rampblock:on rampblock:post) and `nopost`
+(rampblock:on: the nearest grub runs to the ramp when riders come; v the Crown only, --cell cr).
     python3 tools/study/brood_ramp_block.py run ARM [--first N] [--cell cr|cw]
     python3 tools/study/brood_ramp_block.py table [on|nopost]
 Data: docs/brood_ramp_block/data/<arm>/<tag>/ (result.json, story.txt).
@@ -14,7 +15,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import qa_matches as qm
 
 DATA = os.path.join(qm.ROOT, "docs/brood_ramp_block/data")
-ARMS = {"on": [], "off": ["rampblock:off"], "nopost": ["rampblock:nopost"]}
+# (the arms as they are switched now: the ramp block is OFF by default; when the data was made it was ON by default,
+# `rampblock:off` the off arm and `rampblock:nopost` the no-post arm: the same three games)
+ARMS = {"on": ["rampblock:on", "rampblock:post"], "off": [], "nopost": ["rampblock:on"]}
 END = 600
 CELL = ""
 CELLS = [("crown", 10), ("clockwork", 4)]

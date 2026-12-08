@@ -98,6 +98,8 @@ func _staged() -> void:
 		g.controls.process_mode = Node.PROCESS_MODE_DISABLED
 	g.reveal = true
 	var ai = brood_ai()
+	RB.on = true
+	RB.no_post = false
 	RB.grub_at = 0.0
 	g.players[0]["gold"] += 600
 	await wait(3.0)
@@ -150,6 +152,7 @@ func _game() -> void:
 	if g.controls:
 		g.controls.process_mode = Node.PROCESS_MODE_DISABLED
 	Engine.time_scale = 4.0
+	RB.on = true
 	var ai = brood_ai()
 	await wait(5.0)
 	var rb = ai.rbk()

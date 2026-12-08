@@ -8,21 +8,26 @@ extends RefCounted
 ##  THE GATE: once a game the computer finds the one spot where a Mound Turtle's footprint shuts its main's ramp (the
 ##    main's ground cut off from the enemy's start). No such spot (a main with two ways up, a ramp too wide, a main on
 ##    the low ground): no ramp block on that map.
-##  THE GRUB ON POST: against a side that has riders (the Crown from grub_at, or anyone once a rider has been seen) a
-##    grub leaves work and waits ON that spot (a walking unit: the ramp stays open, a grub's width narrower).
-##  SHUT: riders seen coming (SEE_R tiles of the ramp's foot or top) and the food for a turtle in hand: the grub turns
-##    into a Mound Turtle right there. Its cocoon takes the footprint AT ONCE (BroodRoot.cocoon: the ground turns solid
+##  THE GRUB: riders seen coming (SEE_R tiles of the ramp's foot or top), its warriors at home too few for them (WEAK)
+##    and no enemy army at the ramp: the nearest grub in the main runs to the spot and turns into a Mound Turtle there.
+##    (`rampblock:post`, the owner's own version: once riders are read a grub leaves work and WAITS on the spot, and turns
+##    into the turtle the moment they are seen; it measured worse: that grub's work is missed from ~3:00 on.)
+##  SHUT: the turtle's cocoon on the spot. Its cocoon takes the footprint AT ONCE (BroodRoot.cocoon: the ground turns solid
 ##    when the cocoon is laid, not when it opens), so the ramp shuts the moment the riders are seen. Rooted it gives its
 ##    12 supply like any turtle.
 ##  OPEN: no rider seen near the ramp for CALM s and one of its own wants through (a creature inside sent out, one outside
-##    sent in, a wave): the turtle uproots (2.5 s) and stands on the spot, walking (it blocks no path: a unit). Riders
-##    seen again: it roots where it stands (no cocoon this time: the footprint is solid at once).
+##    sent in, a wave), or its warriors at home are worth STRONG times the riders, or an enemy army (not riders) is at
+##    the ramp: the turtle uproots (2.5 s) and stands on the spot, walking (it blocks no path: a unit). Riders seen
+##    again: it roots where it stands (no cocoon this time: the footprint is solid at once). While shut its own
+##    fighters by the gate after an enemy outside are pulled back toward the Mother.
 ## The gate turtle and the grub are `held` (AIBroodNew.held: no other part of the computer moves them). While the gate is
 ## shut, the main is no "pocket" for BroodLayout (its creatures are not walked out through the turtle).
-## Normal and up, skirmish only (no campaign mission, no benchmark player). THE SWITCH: `-- rampblock:off`.
+## Normal and up, skirmish only (no campaign mission, no benchmark player). OFF BY DEFAULT: the measure (10 games v the
+## Crown each way) found no gain (docs/brood_ramp_block.md). THE SWITCH: `-- rampblock:on` (+ `rampblock:post` for the
+## grub on post, `rampblock:early` to post it v the Crown from 2:00, `rampblock:keep` to keep the turtle's food).
 
 static var ARGS := OS.get_cmdline_user_args()
-static var on := not ARGS.has("rampblock:off")
+static var on := ARGS.has("rampblock:on")      # (OFF by default: measured, docs/brood_ramp_block.md section 4)
 
 const SEE_R := 40.0             # (tiles) riders seen this near the ramp's foot (or its top) shut it: they are seen where
                                 # its creatures see (a rider covers 3.5 tiles a second)
@@ -31,7 +36,7 @@ const LOST_COOL := 60.0         # (s) after a grub on post is killed, none is se
 const CALM := 25.0              # (s) no rider seen near for this long before it opens
 static var grub_at := 120.0 if ARGS.has("rampblock:early") else 9999.0      # (s) v the Crown the grub takes its post from then on
                                  # even before a rider is seen (`rampblock:early`: from 2:00; a test sets 0)
-static var no_post := ARGS.has("rampblock:nopost")      # (no grub waits on the ramp: riders seen, the nearest grub in the
+static var no_post := not ARGS.has("rampblock:post")      # (no grub waits on the ramp: riders seen, the nearest grub in the
                                                     # main runs there and turns into the turtle; the posted grub cost work)
 static var keep_on := ARGS.has("rampblock:keep")      # (the turtle's food kept from 3:00 while the grub waits: off, it cost eggs)
 const STRONG := 2.0             # its warriors at home worth this many times the riders it sees: no gate (they meet them)

@@ -8,7 +8,8 @@ extends SceneTree
 ##  [pocket]   the shut main is no pocket (BroodLayout: its creatures are not walked out through the turtle)
 ##  [open]     riders gone, CALM s, a grub sent out: the turtle uproots and the grub gets out
 ##  [reshut]   riders again: the gate turtle roots where it stands, at once
-##  [off]      `rampblock:off` (AIBroodRampBlock.on false): no post, no shut
+##  [nopost]   on, as `rampblock:on` plays it: no grub waits; riders come, the nearest grub runs to the ramp and shuts it
+##  [off]      as by default (AIBroodRampBlock.on false; `rampblock:on` turns it on): no post, no shut
 ##   godot --headless --fixed-fps 30 --script res://tools/test_brood_ramp_block.gd -- [map:greenhold]
 const RB := preload("res://scripts/ai_brood_ramp_block.gd")
 var main: Node
@@ -80,6 +81,8 @@ func _run() -> void:
 	await process_frame
 	await start(map)
 	var ai = brood_ai()
+	RB.on = true          # (off by default: rampblock:on)
+	RB.no_post = false    # (the grub on post: rampblock:post)
 	RB.grub_at = 0.0
 	g.players[0]["gold"] += 600
 	await wait(3.0)
@@ -151,7 +154,20 @@ func _run() -> void:
 	await wait(3.0)
 	var rs3 := riders_at(Vector2(g.starts[0]) * Defs.TILE, 1)
 	await wait(6.0)
-	check(ai.rb == null or (ai.rb.grub == null and not ai.rb.is_shut()), "[off] rampblock:off: no post, no shut")
+	check(ai.rb == null or (ai.rb.grub == null and not ai.rb.is_shut()), "[off] by default: no post, no shut")
+	# the default when on: no grub waits; riders come, the nearest grub runs to the ramp and turns into the turtle
+	for r in rs3:
+		if not r.dead:
+			r.die()
 	RB.on = true
+	RB.no_post = true
+	var rb2 = ai.rbk()
+	await wait(1.0)
+	var dir2: Vector2 = (rb2.foot - rb2.top).normalized()
+	check(rb2.grub == null, "[nopost] no grub waits on the ramp before riders come")
+	riders_at(rb2.foot + dir2 * 6.0 * Defs.TILE, 3)
+	var shut2 := await wait_for(func() -> bool: return rb2.is_shut(), 25.0)
+	check(shut2, "[nopost] riders coming: a grub ran to the ramp and shut it (%.1f)" % g.clock)
+	RB.no_post = false
 	print("FAILS %d" % fails)
 	quit(1 if fails > 0 else 0)
