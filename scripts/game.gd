@@ -10155,6 +10155,7 @@ var aifog_reads := 0         # (tools/test_ai_fog.gd: how often the computers as
 
 var ai_queen_seen := {}      # computer team -> {enemy Brood team: where its Mother was last seen}
 var ai_seen_t := {}          # computer team -> {enemy fighter: clock last seen} (the fog update notes them)
+var ai_home_seen := {}       # computer team -> {enemy team: clock it last had a hall (or the Brood Mother) of theirs in sight}
 
 
 func _ai_note_seen() -> void:
@@ -10170,17 +10171,30 @@ func _ai_note_seen() -> void:
 		for u in m.keys():
 			if not is_instance_valid(u) or u.dead:
 				m.erase(u)
+		if not ai_home_seen.has(t):
+			ai_home_seen[t] = {}
 		for f in enemies_of(t):
 			var q = BroodNew.queen(self, f) if BroodNew.on(self, f) else null
 			if q != null and not q.dead and side_sees(t, q.position):
 				if not ai_queen_seen.has(t):
 					ai_queen_seen[t] = {}
 				ai_queen_seen[t][f] = q.position
+				ai_home_seen[t][f] = clock
+			else:
+				var hk := faction_hall(f)
+				for b in buildings:
+					if b.team == f and not b.dead and not b.ghost and b.kind == hk and side_sees(t, b.center()):
+						ai_home_seen[t][f] = clock
+						break
 
 
 ## Has computer t seen a fighting unit of `foe` in the last `within` s (that is still alive: a small leak, the computer
 ## learns at once that a unit it remembers has died elsewhere)? The hunt's "the enemy has no army left".
 func ai_saw_fighter(t: int, foe: int, within: float) -> bool:
+	# (a side that has not looked at the enemy's home in that time has no grounds to think it has no army: the test_ai_optimal
+	# Crown, never having looked, "saw no army" at 3:27 and sent its raid hunting instead)
+	if clock - float(ai_home_seen.get(t, {}).get(foe, -INF)) > within:
+		return true
 	var m: Dictionary = ai_seen_t.get(t, {})
 	for u in m:
 		if is_instance_valid(u) and not u.dead and u.team == foe and u.armed() and clock - float(m[u]) <= within:

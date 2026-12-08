@@ -722,6 +722,11 @@ func _cw_hunt() -> void:
 		for u in mem:
 			if is_instance_valid(u) and AIHunt.fighter(u, foe) and game.clock - float(mem[u]) <= AIHunt.ARMY_MEM:
 				fv += float(_unit_value(u))
+		if fv <= 0.0 and game.ai_saw_fighter(team, foe, AIHunt.ARMY_MEM):
+			# (not looked at the enemy's home lately: no grounds for "no army"; a hunt going on carries on, none starts)
+			if not push.hunt_on:
+				return
+			fv = 0.0
 	else:
 		for u in game.units:
 			if AIHunt.fighter(u, foe):
