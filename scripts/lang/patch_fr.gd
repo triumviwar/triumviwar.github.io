@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.417": ["Ordinateur de la Couvée : il peut fermer la rampe de sa base principale avec une Tortue-Tertre quand viennent des Cavaliers (désactivé par défaut, interrupteur rampblock:on ; sans effet contre l'ordinateur de la Couronne). Les unités sous un nouveau bâtiment ou une tortue vont à un endroit accessible, jamais en haut d'une falaise, et ne traversent plus une créature enracinée ennemie. Les ordinateurs cessent de chasser un éclaireur qu'ils ne voient plus."],
 	"0.38.416": ["Caméra de spectateur verrouillée sur un camp : elle regarde là où regarderait son commandant. Une attaque sur sa base passe aussitôt (la Mère et les créatures enracinées de la Couvée comptent comme base), puis les combats de son armée et ses décisions, et jamais ce que le camp ne voit pas."],
 	"0.38.415": ["Moins de lag en fin de partie : le réseau d'engrenages est calculé bien plus vite, les anneaux sont peints en arrière-plan (plus de gels d'une demi-seconde), les unités calmes loin de la caméra se mettent à jour moins souvent en mode VITESSE, et l'ordinateur de la Couvée répartit sa réflexion sur plus d'images."],
 	"0.38.414": ["Les ordinateurs jouent avec leur propre brouillard de guerre : vagues, raids et chasses ne visent que les ennemis et bâtiments vus par leur camp."],

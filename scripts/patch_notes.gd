@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.417", "items": [
+		"Brood computer: it can shut its main's ramp with a Mound Turtle when Horsemen come (off by default, switch rampblock:on; it did not help against the Crown computer). Units put under a new building or turtle are moved to a spot they can walk to, never up a cliff, and units can't squeeze through an enemy's rooted creature. Computers stop chasing a scout they can no longer see.",
+	]},
 	{"v": "0.38.416", "items": [
 		"Spectator camera locked on a side: it looks where that side's commander would. An attack on its base cuts in at once (the Brood's Mother and rooted creatures count as home), then its army's fights and its own decisions, and never anything the side can't see.",
 	]},

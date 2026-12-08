@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.417": ["Computadora de la Prole: puede cerrar la rampa de su base principal con una Tortuga-Montículo cuando llegan Jinetes (apagado por defecto, interruptor rampblock:on; no ayudó contra la computadora de la Corona). Las unidades bajo un edificio o tortuga nuevos van a un sitio al que pueden caminar, nunca arriba de un acantilado, y no atraviesan una criatura enraizada enemiga. Las computadoras dejan de perseguir a un explorador que ya no ven."],
 	"0.38.416": ["Cámara de espectador fija en un bando: mira donde miraría su comandante. Un ataque a la base aparece al instante (la Madre y las criaturas enraizadas de la Prole cuentan como hogar), luego las peleas de su ejército y sus propias decisiones, y nunca algo que el bando no ve."],
 	"0.38.415": ["Menos lentitud al final: la red de engranajes se calcula mucho más rápido, los anillos se pintan en segundo plano (sin congelones de medio segundo), las unidades tranquilas lejos de la cámara se actualizan menos en modo VELOCIDAD y la computadora de la Prole reparte su pensamiento en más cuadros."],
 	"0.38.414": ["Las computadoras juegan con su propia niebla de guerra: oleadas, incursiones y cacerías solo van tras enemigos y edificios que su bando ha visto."],

@@ -440,8 +440,8 @@ func _follow(o: Unit) -> void:
 		var cu := u as Unit
 		if cu.tesla_mode == "packing":
 			continue                    # (a father getting up: sent once he is up)
-		if cu.order != "attack" or cu.order_target != o:
-			cu.cmd_attack(o)
+		if (cu.order != "attack" or cu.order_target != o) and game.is_visible_to(ai.team, o.position):
+			cu.cmd_attack(o)          # (fog: no new order at a scout gone out of sight; LOST_T lets it go)
 
 
 ## Enemy fighters near the scout, more than the hunters are worth: no chase into an army.
