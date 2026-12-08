@@ -145,7 +145,7 @@ static func tick(g: Game, h: Unit, _delta: float) -> void:
 	if not is_instance_valid(br) or br.dead or not br.built:
 		var c0 := h.position
 		if is_instance_valid(br):
-			c0 = br.center() + Vector2(0, br.rect().size.y)
+			c0 = br.center() + Vector2(randf_range(-0.4, 0.4) * br.rect().size.x, br.rect().size.y)     # (spread along its edge)
 		come_out(g, h, c0)          # (its breeder gone: the horses come out round it)
 		return
 	if h.into != null and is_instance_valid(h.into):

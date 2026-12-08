@@ -671,6 +671,12 @@ func _show_horses() -> void:
 			horses[i].visible = v
 			if not v:
 				_h_mode[i] = 0
+			elif pad_state != "":
+				# (breeder-horses: a horse that comes in stands apart from the others already there)
+				_h_pos[i] = _goal_for(i)
+				_h_goal[i] = _h_pos[i]
+				_h_mode[i] = 0
+				_place_horse(i, true)
 
 
 ## A point inside the paddock's ellipse (`k` of its size).

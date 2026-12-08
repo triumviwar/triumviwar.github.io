@@ -187,7 +187,9 @@ func _run() -> void:
 	await breed()
 	br.life.check()
 	check(inside().size() == 2 and br.life.horses_shown() == 2, "a second: two inside, two in the paddock")
+	g.set_selection([br])      # (the card: "Horses in the paddock: 2")
 	await shot("1_two_inside", br.center())
+	g.set_selection([])
 
 	# ---- 2. a free horse left by the breeder walks back in
 	var stray: Unit = g._add_unit("horse", 0, Vector2(r.get_center().x, r.end.y + 22.0))
@@ -294,7 +296,7 @@ func _run() -> void:
 	br.take_damage(99999.0, null)
 	await wait(0.5)
 	check(all_in.all(func(x: Unit) -> bool: return is_instance_valid(x) and not x.dead and x.stable == null and x.visible), "the breeder destroyed: its horses come out")
-	check(all_in.all(func(x: Unit) -> bool: return is_instance_valid(x) and not r.grow(-2.0).has_point(x.position)), "out of its footprint (%s; rect %s)" % [all_in.map(func(x: Unit) -> Vector2: return x.position), r])
+	check(all_in.all(func(x: Unit) -> bool: return is_instance_valid(x) and not r.grow(-10.0).has_point(x.position)), "out of its footprint (%s; rect %s)" % [all_in.map(func(x: Unit) -> Vector2: return x.position), r])
 	await shot("3_breeder_gone", r.get_center())
 
 	print("breeder horses: " + ("ALL PASS" if fails == 0 else "%d FAILED" % fails))

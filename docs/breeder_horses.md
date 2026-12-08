@@ -73,7 +73,18 @@ The Brood and the Clockwork have no horses: untouched.
   loaded as "stabled" finds its breeder; the breeder destroyed: its horses come out of its footprint.
   `SHOTS=1` under xvfb takes the pictures below.
 
-RESULTS_PLACEHOLDER
+- **Horse and hauler tests on this branch:** test_gun_crew_fetch (its "cancelled" case now also accepts the let-go
+  horse walking back into the breeder it stands by), test_horses (its grazing check now picks a horse standing outside:
+  a horse bred with no rally is inside), test_haulers, test_haul_fallback, test_horse_deliver, test_horse_leash,
+  test_horse_gate, test_limber_gate, test_haul_pocket, test_horse_care, test_loose_horses, test_cliff_horse,
+  test_gate_lock, test_horse_vanish, test_dragoon_remount, test_cav_gate, test_reset_work_freed_horse, test_i18n: ALL PASS.
+- **The Crown computer:** test_crown_siege, test_ai_cw_horse_raid, test_crown_build_order pass. test_crown_dragoon_raid
+  ([plan]), test_dragoon_wave ([kept]) and test_charge_package (Keen Sabres text, a test stub) fail the same way on the
+  base commit (0.38.408) without this change: older than this job.
+- **tools/audit_horses.gd** (Crown computer on the Siege push, 12 minutes): Hollowfen v Brood seed 11: no suspect
+  horse, no stuck leader or gun, no gun waiting, 4 crewmen, 0 ALONE. Greenhold v Clockwork seed 7: first run 1 ALONE
+  (a horse walking to a building by itself over 80 px), a second run 0; the base commit on the same seed had 1 suspect
+  and 1 GUN STUCK, 0 ALONE. The games differ run to run, so the one ALONE is worth watching but I could not reproduce it.
 
 ## Pictures
 
