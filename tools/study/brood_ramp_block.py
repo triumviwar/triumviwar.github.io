@@ -3,7 +3,7 @@
 10:00, the Brood against the Crown (10 games: the Crown opens its Horseman rush v the Brood) and the Clockwork (4 games),
 the six parity maps, the Brood on spot A and B in turn, every game twice: arm `on` (the job) and arm `off` (rampblock:off).
     python3 tools/study/brood_ramp_block.py run ARM [--first N] [--cell cr|cw]
-    python3 tools/study/brood_ramp_block.py table
+    python3 tools/study/brood_ramp_block.py table [on|nopost]
 Data: docs/brood_ramp_block/data/<arm>/<tag>/ (result.json, story.txt).
 Score = income earned + 2 x army at the bell or the defeat (a beaten side's counted a quarter); the Brood's g = log(its
 score / the other's); led = 10% ahead. Grubs lost to riders: the Brood's grubs whose killer was a Horseman / Cuirassier
@@ -14,7 +14,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import qa_matches as qm
 
 DATA = os.path.join(qm.ROOT, "docs/brood_ramp_block/data")
-ARMS = {"on": [], "off": ["rampblock:off"]}
+ARMS = {"on": [], "off": ["rampblock:off"], "nopost": ["rampblock:nopost"]}
 END = 600
 CELL = ""
 CELLS = [("crown", 10), ("clockwork", 4)]
@@ -85,9 +85,9 @@ def run(arm):
         print(qm.run_one(g, out, END, data), flush=True)
 
 
-def table():
+def table(on="on"):
     rows = {}
-    for arm in ("off", "on"):
+    for arm in ("off", on):
         for g in games():
             r = one(os.path.join(DATA, arm, g[0]))
             if r:
@@ -97,9 +97,9 @@ def table():
     by = {}
     for tag in sorted(rows):
         x = rows[tag]
-        if "on" not in x or "off" not in x:
+        if on not in x or "off" not in x:
             continue
-        o, n = x["off"], x["on"]
+        o, n = x["off"], x[on]
         rb = n["rb"]
         sh = "%s at %s, %ss" % (rb.get("shut", 0), rb.get("first_shut", -1), rb.get("shut_s", 0)) if rb else "-"
         print("| %s | %s | %s | %+.2f | %+.2f | %d / %d | %d / %d | %d / %d | %d / %d | %d / %d | %s |" % (tag, o["res"], n["res"], o["g"], n["g"],
@@ -125,7 +125,7 @@ if __name__ == "__main__":
         CELL = sys.argv[sys.argv.index("--cell") + 1] if "--cell" in sys.argv else ""
         run(sys.argv[2])
     elif sys.argv[1] == "table":
-        table()
+        table(sys.argv[2] if len(sys.argv) > 2 else "on")
     elif sys.argv[1] == "list":
         for g in games():
             print(g)

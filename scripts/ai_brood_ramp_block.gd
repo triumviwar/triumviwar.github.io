@@ -31,6 +31,8 @@ const LOST_COOL := 60.0         # (s) after a grub on post is killed, none is se
 const CALM := 25.0              # (s) no rider seen near for this long before it opens
 static var grub_at := 120.0 if ARGS.has("rampblock:early") else 9999.0      # (s) v the Crown the grub takes its post from then on
                                  # even before a rider is seen (`rampblock:early`: from 2:00; a test sets 0)
+static var no_post := ARGS.has("rampblock:nopost")      # (no grub waits on the ramp: riders seen, the nearest grub in the
+                                                    # main runs there and turns into the turtle; the posted grub cost work)
 static var keep_on := ARGS.has("rampblock:keep")      # (the turtle's food kept from 3:00 while the grub waits: off, it cost eggs)
 const STRONG := 2.0             # its warriors at home worth this many times the riders it sees: no gate (they meet them)
 const WEAK := 1.25              # ... and it shuts only while they are worth less than this many times them
@@ -171,6 +173,19 @@ func tick(q: Unit) -> void:
 		_release_grub()
 		return
 	# no gate turtle yet: the grub on post
+	if no_post:
+		if grub != null and grub.order == "nb_morph":
+			return
+		_release_grub()
+		if _shut_wanted(riders) and _post_wanted():
+			var gr := _pick_grub()
+			if gr != null and BroodRoot.morph_problem(game, ai.team, BroodNew.TURTLE, gr) == "":
+				grub = gr
+				ai.held.append(gr)
+				gr.set_meta("ai_gate", true)
+				gr.give({"o": "nb_morph", "k": BroodNew.TURTLE, "p": spot})
+				_shut_now("riders coming (%d): a grub runs to the ramp to turn into a Mound Turtle and shut it" % riders.size())
+		return
 	if not _post_wanted():
 		_release_grub()
 		return
