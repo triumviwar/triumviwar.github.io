@@ -4,6 +4,10 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.412": ["Guerra Mondiale: la Madre della Covata e tutti i Padri camminano sulla mappa e le creature nascono dove si trovano (un Padre può guidare un esercito, più forte del 15%, ma intanto le sue creature non nascono); le regioni Meccaniche tagliate fuori da Norimberga o da una Molla maestra rendono e costruiscono molto meno; la mappa usa le icone di unità ed edifici della partita; terre iniziali più eque."],
+	"0.38.411": ["I cavalli aspettano dentro l'Allevamento: i nuovi restano nel recinto (la scheda li conta) ed escono accanto a chi viene a prenderne uno, dal lato che può raggiungere, così un allevamento circondato da edifici funziona ancora. Clic destro sull'allevamento con soldati per prendere cavalli; i cavalli liberi vicini rientrano da soli."],
+	"0.38.410": ["I progetti di edifici sono fantasmi: un edificio piazzato che nessun costruttore ha ancora raggiunto appare come un'immagine trasparente dell'edificio finito, e le unità lo attraversano. Diventa un cantiere solido quando il costruttore inizia. I salvataggi conservano gli incarichi di costruzione di ogni lavoratore."],
+	"0.38.409": ["I Lanciareti non intrappolano più i grandi: la Madre della Covata, i padri, il Bruto, il Pendolo, un grande Serpente d'ottone (8 ingranaggi o più) e ogni macchina massiccia. La rete li ferisce solo un po'."],
 	"0.38.408": ["Il computer della Covata non fa più avanti e indietro in difesa (esce, torna dalla Madre, riesce ogni pochi secondi): dopo una ritirata aspetta un chiaro vantaggio. Gli aiutanti d'artiglieria non contano più come esercito nel registro."],
 	"0.38.407": ["I portatori con un barile accanto a un carro della polvere pieno lo portano al carro più vicino che ha spazio, invece di restare fermi."],
 	"0.38.406": ["Il Moschettiere in piedi verso lo spettatore torna al vecchio disegno."],

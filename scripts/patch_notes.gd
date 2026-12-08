@@ -4,6 +4,18 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.412", "items": [
+		"World War: the Brood Mother and every Sire walk the map and creatures hatch where they stand (a Sire can lead an army, 15% stronger, but its creatures can't hatch meanwhile); Clockwork regions cut off from Nuremberg or a Mainspring earn and build much less; the map uses the match's own unit and building icons; fairer starting lands.",
+	]},
+	{"v": "0.38.411", "items": [
+		"Horses wait inside the Horse Breeder: new horses stay in its paddock (the card counts them) and come out beside whoever comes for one, on whichever side he can reach, so a breeder boxed in by buildings still works. Right-click the breeder with soldiers to take horses; loose horses near a breeder walk back in.",
+	]},
+	{"v": "0.38.410", "items": [
+		"Building plans are ghosts: a placed building no builder has reached yet shows as a see-through picture of the finished building, and units walk through it. It turns solid, as a building site, when the builder starts. Saves keep each worker's building jobs.",
+	]},
+	{"v": "0.38.409", "items": [
+		"Netters no longer net the big ones: the Brood Mother, the fathers, the Brute, the Pendulum, a big Brass Serpent (8 gears or more) and every massive machine. A net on them only hurts a little.",
+	]},
 	{"v": "0.38.408", "items": [
 		"The Brood computer no longer see-saws its defence (out, back to the Mother, out again every few seconds): after pulling back it waits for a clear edge before going out again. Gun Crewmen are no longer counted as army in the match log.",
 	]},

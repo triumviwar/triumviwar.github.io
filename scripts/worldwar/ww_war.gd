@@ -9,6 +9,8 @@ const DIR := "user://worldwar"
 var d := {}                        # the whole war (saved as is)
 var rng := RandomNumberGenerator.new()
 var _hops := {}                    # faction -> {region: steps from its capital} (worked out once a war)
+var _link_memo := {}               # (while a side's income is summed: its linked regions, worked out once)
+var _link_memo_on := false
 
 
 # ------------------------------------------------------------------ a new war, saving, loading
@@ -39,11 +41,32 @@ static func make(setup: Dictionary) -> WWWar:
 			for o in order:
 				if o != f:
 					extra = extra + (w.num("START_TWO", f, o, []) as Array)
+		# (a tuning override adds a start region: "START.<sides>.<side>.<region>:1"; the simulations' tune=)
+		for tk in w.d["tune"]:
+			var tp := String(tk).split(".")
+			if tp.size() == 4 and tp[0] == "START" and tp[1] == str(order.size()) and tp[2] == f and not extra.has(tp[3]):
+				extra = extra + [tp[3]]
 		for rid in WWRules.START[f] + extra:
 			w.d["regions"][rid]["owner"] = f
 			w.d["regions"][rid]["unrest"] = 0.0
 			if w.settled():
 				WWBuild.init_start(w.d["regions"][rid], rid, f, rid == WWRules.CAPITAL[f])
+				# (stage 1b: some start regions stand with more built: START_KIT by the number of sides)
+				var kit: Dictionary = w.num("START_KIT", str(order.size()), null, {})
+				var items: Array = (kit.get(rid, []) as Array).duplicate()
+				# (a tuning override names one: "KIT.<sides>.<region>.<chain>:<tier>")
+				for tk in w.d["tune"]:
+					var p := String(tk).split(".")
+					if p.size() == 4 and p[0] == "KIT" and p[1] == str(order.size()) and p[2] == rid:
+						items.append([p[3], int(w.d["tune"][tk])])
+				if w.leaders_on() and f == "brood" and rid == WWRules.CAPITAL[f]:
+					w.d["regions"][rid]["slots"] = []
+					for it in WWBuild.CAPITAL_BUILT_LEADERS:
+						(w.d["regions"][rid]["slots"] as Array).append({"b": String(it[0]), "t": int(it[1])})
+				for it in items:
+					var reg: Dictionary = w.d["regions"][rid]
+					if WWBuild.has(reg, String(it[0])) == 0 and (reg["slots"] as Array).size() < WWBuild.slots_for(w.tier(rid)):
+						(reg["slots"] as Array).append({"b": String(it[0]), "t": int(it[1])})
 		# (achievements: the regions each side started with, and whether it ever lost one: NOT ONE CAPITAL)
 		if not w.d.has("home"):
 			w.d["home"] = {}
@@ -52,6 +75,11 @@ static func make(setup: Dictionary) -> WWWar:
 		w.d["home"][f] = (WWRules.START[f] + extra).duplicate()
 		var a := w.new_army(f, WWRules.CAPITAL[f], WWRules.START_ARMY[f].duplicate())
 		a["mp"] = int(w.numf("MOVE_POINTS", null, null, 1.0))
+		# (rules version 6: the Brood Mother and her first Sires stand at the capital as pieces)
+		if w.leaders_on() and f == "brood":
+			w.d["leaders"] = {}
+			for kind in WWBuild.LEADER_START:
+				w.new_leader(f, String(kind), WWRules.CAPITAL[f])
 		if w.d["heroes_on"]:
 			for h in WWRules.HEROES.get(f, []):
 				w.d["heroes"][String(h["id"])] = {"f": f, "army": String(a["id"]), "back": 0}
@@ -127,6 +155,13 @@ static func from_dict(v: Dictionary) -> WWWar:
 	for a in w.d["armies"].values():
 		if a.has("mp"):
 			a["mp"] = int(a["mp"])
+	for l in (w.d.get("leaders", {}) as Dictionary).values():
+		for k in ["t", "mp", "raised"]:
+			l[k] = int(l.get(k, 0))
+		var gr: Dictionary = l.get("grow", {})
+		if not gr.is_empty():
+			gr["t"] = int(gr["t"])
+			gr["left"] = int(gr["left"])
 	w.rng.seed = int(w.d.get("seed", 0))
 	if w.d.get("rng") is String:
 		w.rng.state = (w.d["rng"] as String).to_int()
@@ -215,6 +250,9 @@ func region_guard(rid: String, siege := 0.0) -> float:
 		var walls := WWBuild.total(reg, own, "defence")
 		g += walls * maxf(WWBuild.SIEGE_FLOOR, 1.0 - WWBuild.SIEGE_K * siege)
 		g += float(WWBuild.TIER_DEFENCE[clampi(tier(rid), 0, 4)])
+		# (a Sire standing free here fights for its ground; the Mother's own strength is the capital's guard)
+		if has_leaders(own):
+			g += numf("LEADER_GUARD") * leaders_at(rid, own).filter(func(l) -> bool: return String(l["kind"]) != "mother").size()
 	else:
 		g += float(WWRules.building(own, String(reg["build"])).get("defence", 0))
 	if capital(own) == rid:
@@ -315,7 +353,7 @@ func army_value(a: Dictionary) -> int:
 ## upkeep and unrest grow as far lands' do).
 func hops(f: String) -> Dictionary:
 	if not _hops.has(f):
-		_hops[f] = _steps_from([WWRules.CAPITAL[f]])
+		_hops[f] = _steps_from([capital(f) if d["factions"].has(f) else WWRules.CAPITAL[f]])          # (the Brood Mother may walk)
 	return _hops[f]
 
 
@@ -372,7 +410,10 @@ func supply(f: String, rid: String) -> float:
 
 
 ## A capital's own guard: strong at first, fading as the war goes on (WWRules.CAPITAL_FADE).
-func capital_guard(_f := "") -> float:
+func capital_guard(f := "") -> float:
+	# (the Brood Mother who walked this season has not rooted yet: her guard counts again from her side's next turn)
+	if f != "" and has_leaders(f) and bool(leader_by_kind(f, "mother").get("up", false)):
+		return 0.0
 	return numf("CAPITAL_GUARD") * maxf(numf("CAPITAL_FLOOR"), 1.0 - int(d.get("season", 0)) / numf("CAPITAL_FADE"))
 
 
@@ -380,7 +421,7 @@ func is_muster(rid: String, f: String) -> bool:
 	if owner(rid) != f:
 		return false
 	if settled():
-		return not WWBuild.raises(d["regions"][rid], f).is_empty()
+		return not raises_at(rid, f).is_empty() and not cut_off(rid)
 	if rid == capital(f):
 		return true
 	return bool(WWRules.building(f, String(d["regions"][rid]["build"])).get("muster", false))
@@ -389,8 +430,11 @@ func is_muster(rid: String, f: String) -> bool:
 ## The income a side would get now, before upkeep: [raw, bent (the total)].
 func income(f: String) -> Array:
 	var raw := 0.0
+	_link_memo = linked(f) if link_on() and f == "clockwork" else {}
+	_link_memo_on = true
 	for rid in regions_of(f):
 		raw += region_income(rid, f)
+	_link_memo_on = false
 	var bent := raw * numf("INCOME_K") / (raw + numf("INCOME_K")) if raw > 0 else 0.0
 	return [int(raw), int(round(bent * (numf("AI_INCOME", who(f), null, 1.0))))]
 
@@ -405,7 +449,11 @@ func region_income(rid: String, f: String) -> float:
 			for n in WWRules.neighbours(rid):
 				if owner(n) == f and WWBuild.any_flag(d["regions"][n], f, "trade"):
 					m += WWBuild.TRADE_LINK
-		return base * m + WWBuild.total(reg, f, "gold")
+		var inc := base * m + WWBuild.total(reg, f, "gold")
+		# (THE CLOCKWORK'S CHAIN: a region cut off from the capital and every Mainspring earns little)
+		if link_on() and f == "clockwork" and owner(rid) == f and not (_link_memo if _link_memo_on else linked(f)).has(rid):
+			inc *= numf("CW_CUT_INCOME")
+		return inc
 	var b := WWRules.building(f, String(d["regions"][rid]["build"]))
 	var bio := WWRules.biome(rid)
 	var g := float(WWRules.worth(rid) * numf("WORTH_GOLD")) * (numf("BIOME_INCOME", f, bio, 1.0))
@@ -497,6 +545,8 @@ func remove_army(id: String) -> void:
 		d["heroes"][hid]["army"] = ""
 		d["heroes"][hid]["back"] = int(d["season"]) + WWRules.HERO_BACK
 		log_line(["%s is wounded and carried back to %s.", WWRules.hero(hid).get("name", hid), rname(capital(String(d["heroes"][hid]["f"])))])
+	for l in leaders_leading(id):
+		_leader_lost(l, "The %s falls with the army it led.")
 	d["armies"].erase(id)
 
 
@@ -693,6 +743,7 @@ func move(aid: String, to: String, passing := false) -> Dictionary:
 				m["vet"] = int(a["vet"]) if army_value(a) > army_value(m) else int(m["vet"])
 				for hid in heroes_with(aid):
 					d["heroes"][hid]["army"] = String(m["id"])
+				_leaders_follow(aid, String(m["id"]))
 				d["armies"].erase(aid)
 				return {"kind": "merge", "text": "The armies join.", "army": String(m["id"])}
 		return {"kind": "move", "text": "", "army": aid}
@@ -854,6 +905,7 @@ func retreat(b: Dictionary) -> Dictionary:
 				m["vet"] = maxi(int(m["vet"]), int(da["vet"]))
 				for hid in heroes_with(String(did)):
 					d["heroes"][hid]["army"] = String(m["id"])
+				_leaders_follow(String(did), String(m["id"]))
 				d["armies"].erase(String(did))
 				break
 	var txt := ["%s's army retreats from %s to %s; %s takes %s.", fname(df), rname(to), rname(dest), fname(af), rname(to)]
@@ -888,11 +940,14 @@ func strengths(b: Dictionary) -> Dictionary:
 		A *= 1.1 / (numf("BIOME_FIGHT", af, bio, 1.0))
 	if has_hero(String(att["id"]), "ruggieri") and (String(d["regions"][to]["build"]) != "" or (df != "" and capital(df) == to)):
 		A *= 1.15
+	if not leaders_leading(String(att["id"])).is_empty():
+		A *= numf("LEAD_BONUS")          # (a Sire leads it)
 	A *= supply(af, to)
 	A *= numf("VS", af, df, 1.0)
 	var D := 0.0
 	var army_part := 0.0
 	var hero_def := false
+	var lead_def := false
 	var vet_def := 0
 	for did in b.get("defs", []):
 		var da := army(String(did))
@@ -902,11 +957,13 @@ func strengths(b: Dictionary) -> Dictionary:
 		vet_def = maxi(vet_def, int(da.get("vet", 0)))
 		if not heroes_with(String(did)).is_empty():
 			hero_def = true
+		if not leaders_leading(String(did)).is_empty():
+			lead_def = true
 	var guard := 0.0
 	var own := owner(to)
 	if own == df:
 		guard = region_guard(to, siege_share(att) if settled() else 0.0)
-	D = army_part * (1.0 + numf("VET_STEP") * vet_def) * (numf("HERO_BONUS") if hero_def else 1.0) * (supply(df, to) * numf("VS", df, af, 1.0) if df != "" else 1.0) + guard
+	D = army_part * (1.0 + numf("VET_STEP") * vet_def) * (numf("HERO_BONUS") if hero_def else 1.0) * (numf("LEAD_BONUS") if lead_def else 1.0) * (supply(df, to) * numf("VS", df, af, 1.0) if df != "" else 1.0) + guard
 	if df != "":
 		D *= (numf("BIOME_FIGHT", df, bio, 1.0))
 	D *= numf("DEFEND_CAPITAL") if (own != "" and own == df and capital(own) == to) else numf("DEFEND")
@@ -990,6 +1047,10 @@ func _take(rid: String, f: String) -> void:
 	var reg: Dictionary = d["regions"][rid]
 	if old != "" and old != f:
 		_home_lost(old, rid)
+		# (a Sire standing free in a region that falls is killed; the Mother's region is her side's capital: _fall)
+		if has_leaders(old) and capital(old) != rid:
+			for l in leaders_at(rid, old):
+				_leader_lost(l, "The %s is killed as %s falls.", rname(rid))
 	if f == "brood" and WWRules.biome(rid) == "cold":
 		reg["owner"] = ""
 		reg["build"] = ""
@@ -1035,6 +1096,9 @@ func _fall(f: String, by: String) -> void:
 		d["regions"][rid]["guard"] = WWRules.worth(rid) * numf("GUARD") + numf("FREE_GUARD_BASE")
 	for a in armies_of(f):
 		remove_army(String(a["id"]))
+	for lid in (d.get("leaders", {}) as Dictionary).keys():
+		if String(d["leaders"][lid]["f"]) == f:
+			d["leaders"].erase(lid)
 	for hid in d["heroes"].keys():
 		if String(d["heroes"][hid]["f"]) == f:
 			d["heroes"].erase(hid)
@@ -1178,10 +1242,14 @@ func recruit(rid: String, reg_id: String) -> Dictionary:
 	var r := WWRules.regiment(f, reg_id)
 	d["factions"][f]["gold"] = gold(f) - recruit_cost(rid, reg_id)
 	if settled():
-		var ch := String(WWBuild.raises(d["regions"][rid], f).get(reg_id, ""))
-		var rs: Dictionary = d["regions"][rid].get("raised", {})
-		rs[ch] = int(rs.get(ch, 0)) + 1
-		d["regions"][rid]["raised"] = rs
+		var ch := String(raises_at(rid, f).get(reg_id, ""))
+		if ch.begins_with("@"):
+			var ld := leader(ch.substr(1))
+			ld["raised"] = int(ld.get("raised", 0)) + 1          # (hatched by a leader standing here)
+		else:
+			var rs: Dictionary = d["regions"][rid].get("raised", {})
+			rs[ch] = int(rs.get(ch, 0)) + 1
+			d["regions"][rid]["raised"] = rs
 	# (it joins the army there with room for it; with none, or all full, it is a new army)
 	var mates: Array = armies_at(rid, f).filter(func(x) -> bool: return WWRules.units_count(x["units"]) + WWRules.units_count(r["units"]) <= numf("ARMY_CAP"))
 	if mates.is_empty():
@@ -1218,6 +1286,8 @@ func _build_problem4(rid: String, bid: String) -> String:
 		var c := WWBuild.chain(f, bid)
 		if c.is_empty():
 			return "Not one of your buildings."
+		if has_leaders(f) and WWBuild.WALKING.has(bid):
+			return "The Sires walk the map in this war: they do not root for good."
 		if t == 0:
 			return "Fully built."
 		if t == 1 and (reg.get("slots", []) as Array).size() >= WWBuild.slots_for(tier(rid)):
@@ -1287,11 +1357,18 @@ func _constructions(f: String, rep: Array) -> void:
 	var going: Array = []
 	var idle: Array = []
 	var restless: Array = []
+	var cut_now: Array = cut_regions(f)
+	for rid in cut_now:
+		rep.append(["%s is cut off from the mainspring: its works run slow.", rname(rid)])
 	for rid in regions_of(f):
 		var reg: Dictionary = d["regions"][rid]
 		reg["raised"] = {}
 		var c: Dictionary = reg.get("cons", {})
-		if not c.is_empty():
+		# (THE CLOCKWORK'S CHAIN: cut off, the work goes on only every CW_CUT_BUILD-th season)
+		var stalled := cut_now.has(rid) and int(d["season"]) % maxi(1, int(numf("CW_CUT_BUILD", null, null, 1.0))) != 0
+		if not c.is_empty() and stalled:
+			going.append([rid, String(c["b"]), int(c["t"]), int(c["left"])])
+		elif not c.is_empty():
 			c["left"] = int(c["left"]) - 1
 			if int(c["left"]) <= 0:
 				var bid := String(c["b"])
@@ -1315,7 +1392,7 @@ func _constructions(f: String, rep: Array) -> void:
 			idle.append(rid)
 		if rid != capital(f) and float(reg.get("unrest", 0.0)) >= 30.0:
 			restless.append(rid)
-	d["summary"] = {"f": f, "built": built, "going": going, "idle": idle, "restless": restless}
+	d["summary"] = {"f": f, "built": built, "going": going, "idle": idle, "restless": restless, "cut": cut_now}
 
 
 ## A regiment's price in a region (a building's last tier raises it cheaper).
@@ -1323,10 +1400,9 @@ func recruit_cost(rid: String, reg_id: String) -> int:
 	var f := owner(rid) if owner(rid) != "" else current()
 	var c := WWRules.regiment_cost(WWRules.regiment(f, reg_id))
 	if settled():
-		var reg: Dictionary = d["regions"][rid]
-		var ch := String(WWBuild.raises(reg, f).get(reg_id, ""))
+		var ch := String(raises_at(rid, f).get(reg_id, ""))
 		if ch != "":
-			c = int(round(c * (1.0 - float(WWBuild.tier_of(f, ch, WWBuild.has(reg, ch)).get("cheap", 0.0)))))
+			c = int(round(c * (1.0 - src_cheap(rid, f, ch))))
 	return c
 
 
@@ -1336,11 +1412,23 @@ func _recruit_problem4(rid: String, reg_id: String) -> String:
 		return "Not one of your regiments."
 	if owner(rid) != f:
 		return "You don't hold this region."
-	var ch := String(WWBuild.raises(d["regions"][rid], f).get(reg_id, ""))
-	if ch == "":
-		return "No building here raises it."
-	if WWBuild.raise_left(d["regions"][rid], f, ch) <= 0:
-		return "This building has raised all it can this season."
+	var ch := String(raises_at(rid, f).get(reg_id, ""))
+	if has_leaders(f):
+		if ch == "":
+			var lf := WWBuild.leader_for(reg_id)
+			var ld := leader_by_kind(f, String(lf[0]))
+			if not ld.is_empty() and String(ld.get("army", "")) != "" and String(lf[0]) != "mother":
+				return "Its Sire is away leading an army: its creatures can't be hatched until it comes back."
+			return "The Brood hatches only where the Mother or the right Sire stands."
+		if raise_left_src(rid, f, ch) <= 0:
+			return "It has fathered all it can this season."
+	else:
+		if ch == "":
+			return "No building here raises it."
+		if cut_off(rid):
+			return "This region is cut off from the mainspring: no soldiers are raised here. Join it by land to your capital, or build a Mainspring here."
+		if raise_left_src(rid, f, ch) <= 0:
+			return "This building has raised all it can this season."
 	if not armies_at(rid).filter(func(x) -> bool: return String(x["f"]) != f).is_empty():
 		return "An enemy army stands here."
 	if gold(f) < recruit_cost(rid, reg_id):
@@ -1350,12 +1438,348 @@ func _recruit_problem4(rid: String, reg_id: String) -> String:
 
 ## The building of a side that raises a regiment, and the tier it needs: [chain id, tier] (["", 0] for none).
 func raised_by(f: String, reg_id: String) -> Array:
+	if has_leaders(f):
+		var lf := WWBuild.leader_for(reg_id)
+		return ["@" + String(lf[0]), int(lf[1])]
 	for c in WWBuild.chains(f):
 		var ts: Array = c["tiers"]
 		for i in ts.size():
 			if (ts[i].get("raise", []) as Array).has(reg_id):
 				return [String(c["id"]), i + 1]
 	return ["", 0]
+
+
+# ------------------------------------------------------------------ what a region raises (buildings, or the Brood's leaders)
+
+## The regiments a region raises for its holder now: {regiment id: its source}. A source is a chain id (a building) or
+## "@<leader id>" (rules version 6: the Brood's regiments are hatched only where the Mother or a free Sire stands).
+func raises_at(rid: String, f: String) -> Dictionary:
+	var out := {}
+	if owner(rid) != f:
+		return out
+	if has_leaders(f):
+		for l in leaders_at(rid, f):
+			for g in WWBuild.leader_raise(String(l["kind"]), int(l["t"])):
+				var src := "@" + String(l["id"])
+				if not out.has(g) or raise_left_src(rid, f, String(out[g])) <= 0:
+					out[String(g)] = src
+		return out
+	return WWBuild.raises(d["regions"][rid], f)
+
+
+## How many regiments a source may still raise this season (a leader: as many as its tier).
+func raise_left_src(rid: String, f: String, src: String) -> int:
+	if src.begins_with("@"):
+		var l := leader(src.substr(1))
+		return 0 if l.is_empty() else leader_n(l) - int(l.get("raised", 0))
+	return WWBuild.raise_left(d["regions"][rid], f, src)
+
+
+## A source's name (a building's tier, a leader's).
+func src_name(rid: String, f: String, src: String) -> String:
+	if src.begins_with("@"):
+		return leader_name(leader(src.substr(1)))
+	return String(WWBuild.tier_of(f, src, WWBuild.has(d["regions"][rid], src)).get("name", src))
+
+
+## How much cheaper a source raises (a building's last tier, a fully grown leader).
+func src_cheap(rid: String, f: String, src: String) -> float:
+	if src.begins_with("@"):
+		return WWBuild.LEADER_CHEAP if int(leader(src.substr(1)).get("t", 1)) >= 3 else 0.0
+	return float(WWBuild.tier_of(f, src, WWBuild.has(d["regions"][rid], src)).get("cheap", 0.0))
+
+
+## A side's building chains in this war (with the Brood's leaders its Sires walk: no rooted Sire chains).
+func chains(f: String) -> Array:
+	if has_leaders(f):
+		return WWBuild.chains(f).filter(func(c) -> bool: return not WWBuild.WALKING.has(String(c["id"])))
+	return WWBuild.chains(f)
+
+
+# ------------------------------------------------------------------ THE BROOD'S LEADERS (rules version 6, WWBuild.LEADERS)
+
+func leaders_on() -> bool:
+	return settled() and rule_on("LEADERS")
+
+
+## This side's Mother and Sires are pieces on the map in this war.
+func has_leaders(f: String) -> bool:
+	return f == "brood" and d.has("leaders") and leaders_on()
+
+
+func leader(lid: String) -> Dictionary:
+	return (d.get("leaders", {}) as Dictionary).get(lid, {})
+
+
+func leaders_of(f: String) -> Array:
+	return (d.get("leaders", {}) as Dictionary).values().filter(func(l) -> bool: return String(l["f"]) == f)
+
+
+func leader_by_kind(f: String, kind: String) -> Dictionary:
+	for l in leaders_of(f):
+		if String(l["kind"]) == kind:
+			return l
+	return {}
+
+
+## Where a leader is: with the army it leads, else where it stands.
+func leader_at(l: Dictionary) -> String:
+	var a := army(String(l.get("army", "")))
+	return String(a["at"]) if not a.is_empty() else String(l["at"])
+
+
+## The leaders standing FREE in a region (not leading an army): these hatch there.
+func leaders_at(rid: String, f := "") -> Array:
+	return (d.get("leaders", {}) as Dictionary).values().filter(func(l) -> bool:
+		return String(l.get("army", "")) == "" and String(l["at"]) == rid and (f == "" or String(l["f"]) == f))
+
+
+## The leaders leading an army.
+func leaders_leading(aid: String) -> Array:
+	if aid == "" or not d.has("leaders"):
+		return []
+	return (d["leaders"] as Dictionary).values().filter(func(l) -> bool: return String(l.get("army", "")) == aid)
+
+
+## A side's leaders leading an army.
+func leaders_leading_any(f: String) -> Array:
+	return leaders_of(f).filter(func(l) -> bool: return String(l.get("army", "")) != "")
+
+
+func new_leader(f: String, kind: String, at: String) -> Dictionary:
+	var id := "l%d" % int(d["next_id"])
+	d["next_id"] = int(d["next_id"]) + 1
+	var l := {"id": id, "f": f, "kind": kind, "at": at, "t": 1, "army": "", "mp": int(numf("MOVE_POINTS", null, null, 1.0)),
+		"raised": 0, "grow": {}, "up": false}
+	d["leaders"][id] = l
+	return l
+
+
+## How many regiments a leader hatches a season: its size, plus LEADER_EXTRA for its kind.
+func leader_n(l: Dictionary) -> int:
+	return int(l.get("t", 1)) + int(numf("LEADER_EXTRA", String(l.get("kind", "")), null, 0.0))
+
+
+func leader_name(l: Dictionary) -> String:
+	return WWBuild.leader_name(String(l.get("kind", "")), int(l.get("t", 1)))
+
+
+func _leaders_follow(from_aid: String, to_aid: String) -> void:
+	for l in leaders_leading(from_aid):
+		l["army"] = to_aid
+
+
+func _leader_lost(l: Dictionary, line: String, arg := "") -> void:
+	if arg != "":
+		log_line([line, leader_name(l), arg])
+	else:
+		log_line([line, leader_name(l)])
+	(d["leaders"] as Dictionary).erase(String(l["id"]))
+
+
+## The start of the Brood's turn: its leaders may walk and father again, the ones growing go on a season, the Mother
+## who walked last season has rooted again.
+func _leaders_turn(f: String, rep: Array) -> void:
+	for l in leaders_of(f):
+		l["mp"] = int(numf("MOVE_POINTS", null, null, 1.0))
+		l["raised"] = 0
+		l["up"] = false
+		if String(l.get("army", "")) != "" and army(String(l["army"])).is_empty():
+			l["army"] = ""
+		var gr: Dictionary = l.get("grow", {})
+		if not gr.is_empty():
+			gr["left"] = int(gr["left"]) - 1
+			if int(gr["left"]) <= 0:
+				l["t"] = int(gr["t"])
+				l["grow"] = {}
+				rep.append(["%s has grown into the %s.", rname(String(l["at"])), leader_name(l)])
+
+
+## Where a free leader may walk this season: {region: {"cost", "prev", "sea"}}; only through its own side's land with
+## no enemy army in it (a land step 1, a sea crossing SEA_MOVE).
+func leader_reach(lid: String) -> Dictionary:
+	var l := leader(lid)
+	var out := {}
+	if l.is_empty() or String(l.get("army", "")) != "" or String(l["f"]) != current():
+		return out
+	var f := String(l["f"])
+	var mp := int(l.get("mp", 0))
+	var sea_c := int(numf("SEA_MOVE", null, null, 1.0))
+	var start := String(l["at"])
+	var best := {start: 0}
+	var q: Array = [start]
+	while not q.is_empty():
+		var r: String = q.pop_front()
+		var steps: Array = []
+		for n in WWRules.land_nb(r):
+			steps.append([n, 1, false])
+		for n in WWRules.sea_nb(r):
+			steps.append([n, sea_c, true])
+		for st in steps:
+			var n: String = st[0]
+			var c := int(best[r]) + int(st[1])
+			if c > mp or n == start or owner(n) != f or (best.has(n) and int(best[n]) <= c):
+				continue
+			if armies_at(n).any(func(x) -> bool: return String(x["f"]) != f):
+				continue
+			best[n] = c
+			out[n] = {"cost": c, "prev": r, "sea": bool(st[2])}
+			q.append(n)
+	return out
+
+
+## A free leader walks to a region of its own side in reach. The Brood Mother's region is her side's capital: it goes
+## with her (her guard counts again from her side's next turn, once she has rooted).
+func leader_move(lid: String, to: String) -> bool:
+	var rc := leader_reach(lid)
+	if not rc.has(to):
+		return false
+	var l := leader(lid)
+	l["mp"] = int(l["mp"]) - int(rc[to]["cost"])
+	l["at"] = to
+	if String(l["kind"]) == "mother":
+		d["factions"][String(l["f"])]["capital"] = to
+		_hops.erase(String(l["f"]))
+		l["up"] = true
+		log_line(["The Brood Mother walks to %s.", rname(to)])
+	return true
+
+
+## Why a leader can't LEAD this army ("" = it can): the owner's option, a Sire sent off to command an attack.
+func lead_problem(lid: String, aid: String) -> String:
+	var l := leader(lid)
+	var a := army(aid)
+	if l.is_empty() or a.is_empty() or String(l["f"]) != current() or String(a["f"]) != String(l["f"]):
+		return "Not yours to order."
+	if String(l["kind"]) == "mother":
+		return "The Brood Mother never leads an attack."
+	if String(l.get("army", "")) != "":
+		return "It already leads an army."
+	if String(l["at"]) != String(a["at"]):
+		return "The Sire must stand in the army's region."
+	if not (l.get("grow", {}) as Dictionary).is_empty():
+		return "It is growing: it can't leave now."
+	return ""
+
+
+func lead(lid: String, aid: String) -> bool:
+	if lead_problem(lid, aid) != "":
+		return false
+	var l := leader(lid)
+	l["army"] = aid
+	log_line(["The %s leads an army: its creatures are not hatched while it is away.", leader_name(l)])
+	return true
+
+
+## The Sire leaves the army it leads and stands free again (only in its own side's land).
+func unlead_problem(lid: String) -> String:
+	var l := leader(lid)
+	var a := army(String(l.get("army", "")))
+	if l.is_empty() or a.is_empty() or String(l["f"]) != current():
+		return "It leads no army."
+	if owner(String(a["at"])) != String(l["f"]):
+		return "The Sire can leave its army only in the Brood's own land."
+	return ""
+
+
+func unlead(lid: String) -> bool:
+	if unlead_problem(lid) != "":
+		return false
+	var l := leader(lid)
+	l["at"] = String(army(String(l["army"]))["at"])
+	l["army"] = ""
+	l["mp"] = 0
+	return true
+
+
+## A leader GROWS a tier (it hatches one more regiment a season; new kinds at tier 2; 15% cheaper at tier 3).
+func leader_grow_cost(lid: String) -> int:
+	return int(WWBuild.LEADER_COST[clampi(int(leader(lid).get("t", 1)) + 1, 0, 3)][0])
+
+
+func leader_grow_problem(lid: String) -> String:
+	var l := leader(lid)
+	if l.is_empty() or String(l["f"]) != current():
+		return "Not yours to order."
+	if int(l["t"]) >= 3:
+		return "Fully grown."
+	if not (l.get("grow", {}) as Dictionary).is_empty():
+		return "It is growing already."
+	if String(l.get("army", "")) != "":
+		return "It can't grow while it leads an army."
+	if gold(String(l["f"])) < leader_grow_cost(lid):
+		return "Not enough gold."
+	return ""
+
+
+func leader_grow(lid: String) -> bool:
+	if leader_grow_problem(lid) != "":
+		return false
+	var l := leader(lid)
+	var t := int(l["t"]) + 1
+	d["factions"][String(l["f"])]["gold"] = gold(String(l["f"])) - int(WWBuild.LEADER_COST[t][0])
+	l["grow"] = {"t": t, "left": int(WWBuild.LEADER_COST[t][1])}
+	return true
+
+
+## A NEW SIRE hatched at the Mother (the Storm Sire, or one that was killed): one of each kind.
+func hatch_leader_problem(kind: String) -> String:
+	var f := current()
+	if not has_leaders(f) or not WWBuild.LEADERS.has(kind) or kind == "mother":
+		return "Not one of your Sires."
+	if not leader_by_kind(f, kind).is_empty():
+		return "There is one already: one Sire of each kind."
+	if gold(f) < WWBuild.LEADER_HATCH:
+		return "Not enough gold."
+	return ""
+
+
+func hatch_leader(kind: String) -> Dictionary:
+	if hatch_leader_problem(kind) != "":
+		return {}
+	var f := current()
+	d["factions"][f]["gold"] = gold(f) - WWBuild.LEADER_HATCH
+	var l := new_leader(f, kind, capital(f))
+	l["mp"] = 0
+	l["raised"] = 99          # (it fathers from next season)
+	log_line(["A new %s is hatched at %s.", leader_name(l), rname(capital(f))])
+	return l
+
+
+# ------------------------------------------------------------------ THE CLOCKWORK'S CHAIN (rules version 6)
+
+func link_on() -> bool:
+	return settled() and rule_on("CW_LINK")
+
+
+## The regions of a side joined by an unbroken chain of its own land (land borders only) to a SOURCE: its capital or a
+## region with a Mainspring ("source" in a building's tier): {region: true}.
+func linked(f: String) -> Dictionary:
+	var out := {}
+	var q: Array = []
+	for rid in regions_of(f):
+		if rid == capital(f) or (settled() and WWBuild.any_flag(d["regions"][rid], f, "source")):
+			out[rid] = true
+			q.append(rid)
+	while not q.is_empty():
+		var r: String = q.pop_front()
+		for n in WWRules.land_nb(r):
+			if not out.has(n) and owner(n) == f:
+				out[n] = true
+				q.append(n)
+	return out
+
+
+## A Clockwork region CUT OFF from its chain (it earns little, builds slowly, raises no soldiers).
+func cut_off(rid: String) -> bool:
+	return link_on() and owner(rid) == "clockwork" and not linked("clockwork").has(rid)
+
+
+func cut_regions(f: String) -> Array:
+	if not link_on() or f != "clockwork":
+		return []
+	var ln := linked(f)
+	return regions_of(f).filter(func(r) -> bool: return not ln.has(r))
 
 
 # ------------------------------------------------------------------ turns and seasons
@@ -1373,6 +1797,8 @@ func begin_turn() -> Array:
 		a["mp"] = int(numf("MOVE_POINTS", null, null, 1.0))
 	if settled():
 		_constructions(f, rep)
+	if has_leaders(f):
+		_leaders_turn(f, rep)
 	var inc: Array = income(f)
 	var up := upkeep(f)
 	var g := gold(f) + int(inc[1]) - up
@@ -1449,6 +1875,9 @@ func begin_turn() -> Array:
 				reg["unrest"] = 0.0
 				reg["guard"] = WWRules.worth(rid) * 150 + numf("FREE_GUARD_BASE")
 				_raze_all(rid)
+				# (a Sire standing there walks back to the Mother)
+				for l in leaders_at(rid, f):
+					l["at"] = capital(f)
 				rep.append(["%s rises against %s and is free again.", rname(rid), fname(f)])
 				log_line(["%s rises against %s and is free again.", rname(rid), fname(f)])
 	if settled() and d.has("summary"):

@@ -34,6 +34,19 @@
 
 ## Current work
 
+- QUEUED 2026-12-08 (owner, from a Hard Brood v Hard Clockwork game on his phone): AI CAMERA OVERHAUL (the spectator's
+  "locked on a side" camera stayed on a Pendulum hitting a building while that side's base was under attack: it should
+  look where the side's commander would: threats at home first, its army's fights, its own decisions; never units it
+  can't see; after ai-fog-check merges); LATE-GAME LAG on phones (his A15 log: 14-16 fps from 13:00 with 260 units and
+  100 buildings; per slow frame ai ~55 ms (ai/workers ~15-19, ai/build, ai/brood), units 30-50, game/gears spikes 60 ms,
+  buildings 8-15: spread the computers' thinking over frames, gear network incremental, far units tick less often);
+  SPRINGER ARMS (its ground shot keeps the arms hanging: ChatGPT redraw of attack_r/attack_l per direction, prompts given
+  2026-12-08, import with tools/import_springer.py); PENDULUM v BUILDINGS (measured ~9 dps on a Town Hall: 15 per blow
+  less armour 2, ~1.4 s a blow; SC2's Colossus ~17 dps on a building; owner to choose a building_bonus); BROOD FATHERS AND
+  MOTHER AS SPELL CASTERS (owner's idea: each father a caster; the Mother gains a spell each stage, stage 2 an area auto
+  attack, stage 3 a wider cone: proposal given, waiting); CLOCKWORK AIR (owner's idea: the Owl too like the Brood's air;
+  a research turns the fast air-to-air unit into a pointed dart the Ballista throws, a suicide area blow like SC2's
+  Baneling: proposal given, waiting); TOURNAMENTS/PROFILES/LADDER ON STEAM (answer given; waiting).
 - CROWN WAVE GUNS (owner 2026-12-04 10:07, Clockwork BALANCED v Crown TIMING on Cinder Steps: "they didn't wait for the
   cannons... the cannons were by themselves and Clockwork didn't attack the cannons"; job crown-wave-guns, 0.38.354,
   docs/crown_wave_guns.md, scripts/ai_crown_wave_guns.gd AICrownWaveGuns + scripts/ai_gun_hunt.gd AIGunHunt, watch

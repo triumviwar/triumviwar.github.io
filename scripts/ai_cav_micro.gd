@@ -126,7 +126,7 @@ func _release(u: Unit, s: Dictionary) -> void:
 	st.erase(u)
 	var b: Dictionary = s["back"]
 	var e = b.get("e")
-	if String(b["o"]) == "attack" and e != null and is_instance_valid(e) and not e.dead and u._valid_target(e):
+	if String(b["o"]) == "attack" and e != null and is_instance_valid(e) and not e.dead and u._valid_target(e) and _seen(e):
 		u.cmd_attack(e)
 	elif String(b["o"]) == "amove" and b["p"] != Vector2.INF:
 		u.cmd_move(b["p"], true)
@@ -309,10 +309,19 @@ func _home(u: Unit) -> void:
 	s.clear()
 
 
+## (ai-fog-check) Does our side see this unit now? (Always yes with the fog rules off.)
+func _seen(e) -> bool:
+	return not AIFog.on(game, "units") or game.ai_sees_unit(ai.team, e)
+
+
 ## Its own order again if someone else's crept in (the wave's think re-sends attack-moves every few seconds).
 func _assert(u: Unit, s: Dictionary) -> void:
 	if String(s["o"]) == "attack":
 		var e = s["e"]
+		if e != null and is_instance_valid(e) and not _seen(e):
+			s["o"] = ""                # (ai-fog-check: the prey went into the fog: no more orders at it; the next pick decides)
+			s["e"] = null
+			return
 		if e != null and is_instance_valid(e) and (u.order != "attack" or u.order_target != e):
 			u.cmd_attack(e)
 	elif String(s["o"]) == "move":

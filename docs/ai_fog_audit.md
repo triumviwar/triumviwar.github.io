@@ -72,8 +72,11 @@ computer took "I haven't looked" for "they have nothing": in test_ai_optimal the
 
 **Finished on resuming (2026-12-08):** a last sweep found two enemy reads left: the Clockwork mirror's raze
 (`ai_wr1000_clockwork_mirror.gd`, every enemy hall) now reads only halls it has seen; the rest (`ai_hunt.gd`,
-`ai_clockwork.gd` hunt) were already behind `fogfoe` and only read the whole map with the switch off. Nothing in the table
-is left marked cheating or unknown.
+`ai_clockwork.gd` hunt) were already behind `fogfoe` and only read the whole map with the switch off. After merging main again
+the check caught one more: the Crown's riders (`ai_cav_micro.gd` `_assert` / `_release`) re-sent their old attack order
+at prey that had gone into the fog (a Cuirassier at a labourer, 6:04); they now drop it and pick again from what they
+see. To 10:00 after that: 211 new attack orders, 0 at an unseen enemy; test_cav_micro passes. Nothing in the table is
+left marked cheating or unknown.
 
 ## The table
 
@@ -148,7 +151,54 @@ out of memory on this machine.
 
 ## Do the results collapse? (tools/study/ai_fog_check.py)
 
-RESULTS_STUDY
+8 Hard OPTIMAL v Hard OPTIMAL games to 12:00 (Crown v Brood, Crown v Clockwork, Clockwork v Brood, Brood mirror; Greenhold
+and Dune Sea; sides swapped on the second map), each played twice on the same seed: the fog rules (`fair`) and the old
+all-seeing computers (`aifog:off`, `old`). Branch at 3e6323867. `python3 tools/study/ai_fog_check.py run OUT --games 2
+--jobs 1 --end 720 --pairs crbr,crcw,cwbr,brbr`, then `report OUT`.
+
+**No game was decided by 12:00 in either arm, and nothing swung.** Income at 12:00 by faction, summed over its games:
+
+| faction | fog rules | old | change |
+|---|---|---|---|
+| Crown (4 games) | 65,240 | 68,020 | -4% |
+| Clockwork (4 games) | 80,340 | 79,902 | +0.5% |
+| Brood (8 sides) | 126,148 | 124,861 | +1% |
+
+One thing to watch: the Clockwork's army at 12:00 was smaller with the fog rules in all 4 of its games (mean 3,486 v
+5,040), with the same income. 8 games cannot say whether that is real; a likely cause is that it no longer reacts to
+enemies it cannot see, so it fights and rebuilds at other moments. Worth a look in the next win-rate study. The Crown v
+Brood game on Dune Sea went worse for the Crown with the fog rules (7 buildings lost, 10,260 income v 14,820), the one on
+Greenhold better (15,840 v 12,920): noise of one game each.
+
+| game | arm | factions | winner | army 12:00 (p0/p1) | income 12:00 | halls 12:00 | buildings lost |
+|---|---|---|---|---|---|---|---|
+| brbr_dune_sea_1 | fair | brood v brood | none | 1925 / 1760 | 17613 / 19382 | 4 / 4 | 0 / 0 |
+| brbr_dune_sea_1 | old | brood v brood | none | 1480 / 1325 | 16012 / 15364 | 3 / 4 | 0 / 0 |
+| brbr_greenhold_0 | fair | brood v brood | none | 1095 / 1530 | 18757 / 16854 | 4 / 4 | 0 / 0 |
+| brbr_greenhold_0 | old | brood v brood | none | 2025 / 1025 | 18973 / 16208 | 4 / 4 | 0 / 0 |
+| crbr_dune_sea_1 | fair | brood v crown | none | 2155 / 1555 | 16464 / 10260 | 4 / 3 | 0 / 7 |
+| crbr_dune_sea_1 | old | brood v crown | none | 1400 / 2265 | 15850 / 14820 | 3 / 4 | 0 / 0 |
+| crbr_greenhold_0 | fair | crown v brood | none | 1910 / 865 | 15840 / 10005 | 4 / 3 | 0 / 0 |
+| crbr_greenhold_0 | old | crown v brood | none | 1730 / 1655 | 12920 / 13752 | 4 / 4 | 8 / 0 |
+| crcw_dune_sea_1 | fair | clockwork v crown | none | 3760 / 2410 | 21156 / 19760 | 4 / 5 | 2 / 4 |
+| crcw_dune_sea_1 | old | clockwork v crown | none | 5920 / 2860 | 22215 / 19380 | 4 / 5 | 1 / 4 |
+| crcw_greenhold_0 | fair | crown v clockwork | none | 2250 / 3295 | 19380 / 22182 | 5 / 4 | 2 / 0 |
+| crcw_greenhold_0 | old | crown v clockwork | none | 2795 / 4340 | 20900 / 21002 | 6 / 4 | 1 / 0 |
+| cwbr_dune_sea_1 | fair | brood v clockwork | none | 4645 / 4230 | 14627 / 18236 | 4 / 4 | 0 / 0 |
+| cwbr_dune_sea_1 | old | brood v clockwork | none | 4390 / 5110 | 13659 / 18688 | 4 / 4 | 0 / 0 |
+| cwbr_greenhold_0 | fair | clockwork v brood | none | 2660 / 2825 | 18766 / 12446 | 4 / 4 | 0 / 0 |
+| cwbr_greenhold_0 | old | clockwork v brood | none | 4790 / 1785 | 17997 / 15043 | 4 / 4 | 0 / 0 |
+
+| matchup | arm | games | decided | won (or led 1.5x at the end) by | mean income 12:00 (both) | mean army 12:00 (both) | buildings lost / game |
+|---|---|---|---|---|---|---|---|
+| brbr | fair | 2 | 0 | - | 18152 | 1578 | 0.0 |
+| brbr | old | 2 | 0 | brood led 1 | 16639 | 1464 | 0.0 |
+| crbr | fair | 2 | 0 | crown led 1 | 13142 | 1621 | 3.5 |
+| crbr | old | 2 | 0 | crown led 1 | 14336 | 1762 | 4.0 |
+| crcw | fair | 2 | 0 | clockwork led 1 | 20620 | 2929 | 4.0 |
+| crcw | old | 2 | 0 | clockwork led 2 | 20874 | 3979 | 3.0 |
+| cwbr | fair | 2 | 0 | - | 16019 | 3590 | 0.0 |
+| cwbr | old | 2 | 0 | clockwork led 1 | 16347 | 4019 | 0.0 |
 
 ## Claude's choices for the owner
 
@@ -163,6 +213,10 @@ RESULTS_STUDY
 6. Rooted Brood creatures are remembered like buildings (they are buildings on the ground), walking ones are not.
 7. With no enemy building known at all, a wave goes to the enemy's start (as before when it had none).
 8. The test's decoy is placed by the test only; it is not something the game does.
+9. "Their home" for the no-army rule = any Town Hall / Clocktower of theirs in sight, or the Brood Mother. Seeing only an
+   outlying hall counts as having looked. A stricter rule (their MAIN in sight) would make the hunt start later.
+10. The spectator camera is left to the ai-camera job (the coordinator, 2026-12-08); its director already uses only what
+    the followed player sees.
 
 ## Proposals
 

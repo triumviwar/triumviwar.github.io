@@ -5128,9 +5128,13 @@ func spawn_trained(b: Building, k: String, kit: Dictionary = {}) -> void:
 				var owner: Object = rid_owner(b.team, rid)
 				if owner != null:
 					u.horse_rid = rid
+					if b.kind == "horse_breeder":
+						BreederHorses.put_in(self, u, b)     # (breeder-horses: it waits INSIDE the breeder)
 					continue
 			if b.rally != Vector2.INF:
 				u.cmd_move(b.rally + Vector2(randf_range(-20, 20), randf_range(-20, 20)))
+			elif b.kind == "horse_breeder":
+				BreederHorses.put_in(self, u, b)         # (no rally: it stays inside, in the paddock)
 			continue
 		if is_instance_valid(b.rally_target) and b.rally_target is Unit and not b.rally_target.dead:
 			u.cmd_follow(b.rally_target)
@@ -5955,7 +5959,7 @@ func shown_to_commander(e: Node2D) -> bool:
 	var t := net_cmd_team
 	var et := int(e.get("team")) if e.get("team") != null else -1
 	if et >= 0 and allied(et, t):
-		return not (e is Unit and (e as Unit).off_field)
+		return not (e is Unit and ((e as Unit).off_field or (e as Unit).in_stable()))
 	if e is Building:
 		var mask := 0
 		for o in n_players():
@@ -9721,7 +9725,7 @@ func _update_vis() -> void:
 		if fog_mem and (not fog_mem.mem.is_empty() or not fog_mem.ruins.is_empty()):
 			fog_mem.clear(true)
 		for u in units:
-			u.visible = not u.off_field
+			u.visible = not u.off_field and not u.in_stable()
 		for b in buildings:
 			b.visible = true
 		for c in crates:
@@ -9769,11 +9773,11 @@ func _update_vis() -> void:
 				u.visible = fm.rooted_visible(u, hv)
 				fm_on = true
 			else:
-				u.visible = hv[idx(cell_of(u.position))] == 1 and not u.off_field
+				u.visible = hv[idx(cell_of(u.position))] == 1 and not u.off_field and not u.in_stable()
 				if fm_on:
 					fm.walker(u)
 		elif demo:
-			u.visible = not u.off_field     # (the side looked through before may have been hidden)
+			u.visible = not u.off_field and not u.in_stable()     # (the side looked through before may have been hidden)
 	if mission:
 		mission.after_vis(ft)          # (act2-engine0: hidden units, sappers under the ground)
 	for c in crates:
@@ -10595,6 +10599,8 @@ func set_selection(list: Array) -> void:
 			if not is_instance_valid((e as Unit).fetch_home):
 				continue
 			e = (e as Unit).fetch_home   # (a Gun Crewman is one of his Foundry's crew: picking him picks the Foundry)
+		if e is Unit and (e as Unit).stable != null and is_instance_valid((e as Unit).stable):
+			e = (e as Unit).stable       # (a horse inside its Horse Breeder: picking it picks the breeder, breeder-horses)
 		if is_instance_valid(e) and not e.dead and not e.off_field and not selection.has(e):
 			e.selected = true
 			selection.append(e)
@@ -12160,6 +12166,7 @@ func _horse_res_tick(delta: float) -> void:
 	_res_chk = 2.0
 	for t in players.size():
 		share_breeders(t)
+	BreederHorses.sweep(self)        # (free horses left at a breeder go back inside it)
 	for h in units:
 		if h.kind == "horse" and not h.dead and h.horse_rid != 0 and rid_owner(h.team, h.horse_rid) == null:
 			h.horse_rid = 0
@@ -12264,6 +12271,9 @@ func _horse_command(us: Array, e, p: Vector2, queued: bool) -> bool:
 		if h == null:
 			return false
 		h.walk_into(e)
+		_ping(p, Color(0.9, 0.8, 0.5))
+		return true
+	if e is Building and e.kind == "horse_breeder" and e.team == us[0].team and BreederHorses.take_from(self, us, e, queued):
 		_ping(p, Color(0.9, 0.8, 0.5))
 		return true
 	if e is Building and us.all(func(u: Unit) -> bool: return u.kind == "horse"):

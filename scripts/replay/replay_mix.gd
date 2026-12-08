@@ -448,6 +448,8 @@ func _correct(kd: Dictionary) -> void:
 		var u = _by_nid.get(int(nid))
 		if u is Unit and is_instance_valid(u) and not u.dead:
 			_set_order(u, want_u[nid])
+			if u.kind == "horse":
+				_set_stable(u, want_u[nid])
 	for t in game.n_players():
 		game._recount_supply(t)
 	if changed_b:
@@ -570,6 +572,20 @@ func _set_order(u: Unit, ud: Dictionary) -> void:
 		u.work_t = float(wk[1])
 		u.carrying = int(ud.get("carry", u.carrying))
 		u.load_f = float(ud.get("lf", u.load_f))
+
+
+## A horse inside its Horse Breeder in the keyframe goes in; one out of it comes out where the keyframe has it
+## (breeder-horses).
+func _set_stable(u: Unit, ud: Dictionary) -> void:
+	var want := int(ud.get("stab", 0)) == 1
+	if want and u.stable == null:
+		var br := BreederHorses.holder(game, u)
+		if br != null:
+			BreederHorses.put_in(game, u, br)
+	elif not want and u.in_stable():
+		BreederHorses.leave(game, u)
+		u.position = SaveGame._to_v2(ud["p"])
+		game.note_move(u)
 
 
 ## Give `u` order `ord` (to point p or target tgt) unless it has it already.
