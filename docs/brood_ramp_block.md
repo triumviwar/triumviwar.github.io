@@ -153,7 +153,10 @@ log of the Brood's score over the enemy's.
     `ready_greenhold_4_reshut.png`: riders again, it roots at once.
   - `staged_greenhold_1_post.png`: the grub on post on the ramp (`post`); `2_shut`: riders come, its cocoon shuts the
     ramp; `3_cocoon_killed`: the riders killed the 90-hp cocoon and rode up (the weakness above); `4_open`, `5_reshut`.
-- Existing Brood tests (the ramp block off by default, so only the two engine fixes touch them): see the report.
+- Existing Brood tests (the ramp block off by default, so only the two engine fixes touch them), this branch against
+  main (0.38.411): `test_brood_v_riders` 10 pass / 1 fail on both (the same check: "most grubs survive the raid", 6 of
+  13 lost); `test_brood_new_defence` the same one fail on both (muskets, rooted Mother); `test_ai_brood` 13 pass on main,
+  12 + its stage-3 timing on the first run here and 13 on the second (that check is known to be flaky).
 
 ## 6. Claude's choices (for the owner to confirm)
 
