@@ -349,7 +349,7 @@ func _remember_brood() -> void:
 	_remember_army()
 	if not _vs_brood():
 		return
-	for u in game.units:
+	for u in game.ai_units(team):
 		if u.dead or u.team != foe or u.off_field:
 			continue
 		if not (u.kind == "rootmaw" or u.kind == "mound_turtle" or u.kind == "brood_mother" or u.kind == "grub" or u.kind == "tyrannosaur"):
@@ -421,7 +421,7 @@ func _pick_goal() -> void:
 		if _done_goals.any(func(q: Vector2) -> bool: return q.distance_to(goal) < 200.0):
 			# (nothing seen there any more: the enemy's start, then its other halls the side knows)
 			goal = game.start_mid(foe)
-			for b in game.buildings:
+			for b in game.ai_buildings(team):
 				if b.team == foe and not b.dead and not b.ghost and game.side_sees(team, b.center()) \
 						and not _done_goals.any(func(q: Vector2) -> bool: return q.distance_to(b.center()) < 200.0):
 					goal = b.center()
@@ -541,7 +541,7 @@ func _assault(front: Array) -> void:
 		tgt = goal_e
 	else:
 		var bd := 420.0
-		for b in game.buildings:
+		for b in game.ai_buildings(team):
 			if b.dead or b.ghost or not game.hostile(b.team, team) or not game.side_sees(team, b.center()):
 				continue
 			var dd: float = b.center().distance_to(goal)
@@ -692,7 +692,7 @@ func _order(u: Unit, p: Vector2, amove: bool, tol: float) -> void:
 
 func _foes_near(p: Vector2, r: float) -> Array:
 	var out: Array = []
-	for o in game.units_near(p, r):
+	for o in game.ai_units_near(team, p, r):
 		if o.dead or o.off_field or not game.hostile(o.team, team) or o.is_worker() or not game.is_visible_to(team, o.position):
 			continue
 		if not ai._armed(o) or BroodNew.rooted(o):
@@ -871,7 +871,7 @@ func _piece_ahead() -> Building:
 		return null
 	var best: Building = null
 	var bd := SIEGE_SEE
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		# (a wall, a gate, or a Cottage in the way: the Crown plugs its ramp with one)
 		if b.dead or not b.built or not game.hostile(b.team, team) or not (b.kind == "wall" or b.kind == "gate" or b.kind == "cottage"):
 			continue
@@ -934,7 +934,7 @@ func _should_retreat() -> bool:
 			return true
 		# (ai-followups) A KEY BUILDING ABOUT TO FALL: a hall or a Mainspring under KEY_LOW of its health with armed enemies
 		# at it: home, even for a small raid (a token raid alone never turns the push round: the units at home meet it)
-		for b in game.buildings:
+		for b in game.ai_buildings(team):
 			if b.team != team or b.dead or not b.built or not (b.kind == String(ai._f()["hall"]) or b.kind == "mainspring"):
 				continue
 			if b.hp < b.max_hp * KEY_LOW and not _foes_near(b.center(), 260.0).is_empty():
@@ -1118,7 +1118,7 @@ func _fall_back_fighting(u: Unit, home: Vector2) -> bool:
 	if not back_fight_on or not _vs_brood() or u.kind == Defs.GREAT_WINDER_KIND:
 		return false
 	var chased := false
-	for o in game.units_near(u.position, CHASED):
+	for o in game.ai_units_near(team, u.position, CHASED):
 		if not o.dead and not o.off_field and game.hostile(o.team, team) and not o.is_worker() and ai._armed(o) \
 				and not BroodNew.rooted(o) and game.is_visible_to(team, o.position):
 			chased = true
@@ -1254,13 +1254,13 @@ func _commit_goal() -> bool:
 		var q = BroodNew.queen(game, foe)
 		if q != null and is_instance_valid(q) and not q.dead:
 			goal_e = q
-			goal = (q as Unit).position
+			goal = AIFog.foe_queen_at(game, team, foe)      # (ai-fog-check: where it last saw her)
 			return true
 		return false
 	var best: Building = null
 	var bd := INF
 	var hall_kind: String = game.faction_hall(foe)
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != foe or b.dead or b.ghost or b.kind != hall_kind:
 			continue
 		var dd: float = b.center().distance_to(anchor)
@@ -1298,7 +1298,7 @@ func _hunt_goal() -> bool:
 	var best: Entity = null
 	var bd := INF
 	var hall_kind: String = game.faction_hall(foe)
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != foe or b.dead or b.ghost:
 			continue
 		# (its HALLS first: the Winders work round them and a hall makes new ones; a side is beaten once it has no
@@ -1308,7 +1308,7 @@ func _hunt_goal() -> bool:
 		if dd < bd:
 			bd = dd
 			best = b
-	for u in game.units:
+	for u in game.ai_units(team):
 		if u.team != foe or u.dead or u.off_field:
 			continue
 		# (units only after every building: a side with no building left is out at once, whatever units it has; with
@@ -1344,7 +1344,7 @@ func _break_fixers(tgt: Building, front: Array) -> Dictionary:
 	if not fixers_on or foe < 0 or game.faction_of(foe) != "clockwork":
 		return out
 	var ws: Array = []
-	for o in game.units_near(tgt.center(), BREAK_FIX_R):
+	for o in game.ai_units_near(team, tgt.center(), BREAK_FIX_R):
 		if o.team == foe and not o.dead and not o.off_field and o.is_worker():
 			ws.append(o)
 	if ws.is_empty():
@@ -1475,14 +1475,14 @@ func _hunt_parties() -> bool:
 		return false
 	var hall_kind: String = game.faction_hall(foe)
 	var blds: Array = []
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team == foe and not b.dead and not b.ghost:
 			if b.kind == hall_kind:
 				_party_of.clear()
 				return false
 			blds.append(b)
 	# (the targets: every building left (a side with none left is out at once), then its units, Winders first)
-	var units_left: Array = game.units.filter(func(u: Unit) -> bool: return u.team == foe and not u.dead and not u.off_field)
+	var units_left: Array = game.ai_units(team).filter(func(u: Unit) -> bool: return u.team == foe and not u.dead and not u.off_field)
 	units_left.sort_custom(func(a: Unit, b: Unit) -> bool: return a.is_worker() and not b.is_worker())
 	var prey: Array = blds + units_left
 	var front: Array = units.filter(func(u: Unit) -> bool: return _front_kind(u) or _heavy(u))

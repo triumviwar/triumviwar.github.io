@@ -222,7 +222,7 @@ func _scouts_wanted() -> int:
 
 
 func _armed_near(p: Vector2, r: float) -> bool:
-	for o in game.units_near(p, r):
+	for o in game.ai_units_near(team, p, r):
 		if not o.dead and not o.off_field and game.hostile(o.team, team) and not o.is_worker() and o.has_attack():
 			return true
 	return false
@@ -325,7 +325,7 @@ func tick() -> void:
 func _remember() -> void:
 	if Engine.get_physics_frames() % 3 != 0 and not _aa.is_empty():
 		pass
-	for o in game.units:
+	for o in game.ai_units(team):
 		if o.dead or o.off_field or not game.hostile(o.team, team):
 			continue
 		if not game.is_visible_to(team, o.position):
@@ -344,7 +344,7 @@ func _remember() -> void:
 	for k in _prey_w.keys():
 		if not is_instance_valid(k) or k.dead or game.clock - float(_prey_w[k][1]) > 60.0:
 			_prey_w.erase(k)
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.dead or not game.hostile(b.team, team) or _prey_b.has(b):
 			continue
 		if b.kind in ["farm", "powder_mill", "town_hall", "horse_breeder", "cottage", "church", "barracks", "foundry", "armoury"] \
@@ -408,7 +408,7 @@ func _defend(thr: Vector2) -> void:
 			continue
 		var best: Unit = null
 		var bd := INF
-		for o in game.units_near(thr, 360.0):
+		for o in game.ai_units_near(team, thr, 360.0):
 			if o.dead or o.off_field or not game.hostile(o.team, team) or not u.can_hit(o) or not game.is_visible_to(team, o.position):
 				continue
 			var dd: float = o.position.distance_to(u.position) + (0.0 if ai._armed(o) else 200.0)
@@ -649,7 +649,7 @@ func _out() -> void:
 	# striking: anti-air in reach and weak enough: swoop on it first; then workers in reach; then the building aimed at;
 	# then anything soft by it; nothing: the next target if the wind allows, else home
 	var aa_units: Array = []
-	for o in game.units_near(c, 230.0):
+	for o in game.ai_units_near(team, c, 230.0):
 		if not o.dead and not o.off_field and game.hostile(o.team, team) and _hits_air(o) and not o.is_air() and game.is_visible_to(team, o.position):
 			aa_units.append(o)
 	for u in flock:
@@ -686,7 +686,7 @@ func _out() -> void:
 func _prey_in_reach(p: Vector2, r: float):
 	var best = null
 	var bd := INF
-	for o in game.units_near(p, r):
+	for o in game.ai_units_near(team, p, r):
 		if o.dead or o.off_field or not game.hostile(o.team, team) or o.is_air() or not game.is_visible_to(team, o.position):
 			continue
 		if not (o.is_worker() or o.kind == "rootmaw" or o.kind == "egg"):
@@ -702,7 +702,7 @@ func _prey_in_reach(p: Vector2, r: float):
 func _soft_near(p: Vector2, r: float):
 	var best = null
 	var bh := INF
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.dead or not game.hostile(b.team, team) or b.center().distance_to(p) > r or b.kind in ["wall", "gate"]:
 			continue
 		if not game.is_visible_to(team, b.center()):
@@ -811,7 +811,7 @@ func _scout_point(s: Unit) -> Vector2:
 
 
 func _enemy_flyer_near(p: Vector2, r: float):
-	for o in game.units_near(p, r):
+	for o in game.ai_units_near(team, p, r):
 		if not o.dead and not o.off_field and o.is_air() and game.hostile(o.team, team) and game.is_visible_to(team, o.position):
 			return o
 	return null
@@ -854,10 +854,10 @@ func _top_up() -> void:
 ## Enemies the Owls finished off (the last blow was an Owl's), by value: everything an Owl hit is watched until it dies
 ## or is hit by someone else.
 func _count_kills() -> void:
-	for o in game.units:
+	for o in game.ai_units(team):
 		if not o.dead and o.last_hit_by == Defs.OWL and o.last_hit_team == team and not _seen_dead.has(o) and game.hostile(o.team, team):
 			_seen_dead[o] = [o.kind, int(float(o.d.get("cost", 0)) / maxf(1.0, float(o.d.get("spawn", 1)))), false]
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if not b.dead and b.last_hit_by == Defs.OWL and b.last_hit_team == team and not _seen_dead.has(b) and game.hostile(b.team, team):
 			_seen_dead[b] = [b.kind, int(b.d.get("cost", 0)), true]
 	for k in _seen_dead.keys():
@@ -984,7 +984,7 @@ func _pick_post(urgent := false) -> void:
 				var ds: float = seg.distance_to(p)
 				if ds < 450.0:
 					sc -= (450.0 - ds) / 90.0
-			for bd in game.buildings:
+			for bd in game.ai_buildings(team):
 				if not bd.dead and game.hostile(bd.team, team) and bd.center().distance_to(p) < 450.0 and game.is_visible_to(team, bd.center()) or (_prey_b.has(bd) and (_prey_b[bd] as Vector2).distance_to(p) < 450.0):
 					sc -= 6.0
 			for k in _aa:
@@ -997,7 +997,7 @@ func _pick_post(urgent := false) -> void:
 					if ec.distance_to(fh) < 1500.0 and ec.distance_to(p) < 560.0:
 						sc -= 10.0
 			var seen_foe := false
-			for o in game.units_near(p, POST_DANGER + 120.0):
+			for o in game.ai_units_near(team, p, POST_DANGER + 120.0):
 				if not o.dead and not o.off_field and game.hostile(o.team, team) and ai._armed(o) and game.is_visible_to(team, o.position):
 					seen_foe = true
 					break
@@ -1042,7 +1042,7 @@ func _crank_tick() -> void:
 		return
 	var danger := false
 	var guard: bool = not flock.is_empty() and phase in ["home", "back"] and _centre(flock).distance_to(post) < 500.0
-	for o in game.units_near(post, POST_DANGER):
+	for o in game.ai_units_near(team, post, POST_DANGER):
 		if o.dead or o.off_field or not game.hostile(o.team, team) or not ai._armed(o) or not game.is_visible_to(team, o.position):
 			continue
 		if _hits_air(o) or not guard:
@@ -1120,7 +1120,7 @@ func _crank_tick() -> void:
 func _ground_foe_near(p: Vector2, r: float, u: Unit):
 	var best = null
 	var bd := INF
-	for o in game.units_near(p, r):
+	for o in game.ai_units_near(team, p, r):
 		if o.dead or o.off_field or not game.hostile(o.team, team) or _hits_air(o) or not u.can_hit(o) or not game.is_visible_to(team, o.position):
 			continue
 		if not ai._armed(o) and not o.is_worker():
@@ -1145,7 +1145,7 @@ func _join_tick() -> void:
 ## The armed enemies our side sees within 450 px of p, by value.
 func _attack_value(p: Vector2) -> float:
 	var v := 0.0
-	for o in game.units_near(p, 450.0):
+	for o in game.ai_units_near(team, p, 450.0):
 		if not o.dead and not o.off_field and game.hostile(o.team, team) and ai._armed(o) and game.is_visible_to(team, o.position):
 			v += ai._unit_value(o)
 	return v

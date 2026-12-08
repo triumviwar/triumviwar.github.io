@@ -160,13 +160,13 @@ func foe_halls() -> int:
 		return 0
 	if BroodNew.on(game, fe):
 		var n := 0
-		for u in game.units:
+		for u in game.ai_units(ai.team):
 			if u.team == fe and not u.dead and (u.kind == BroodNew.QUEEN or u.kind == BroodNew.TURTLE and BroodNew.rooted(u)):
 				n += 1
 		return n
 	var hk: String = game.faction_hall(fe)
 	var n2 := 0
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.team == fe and not b.dead and not b.ghost and b.kind == hk:
 			n2 += 1
 	return n2
@@ -380,7 +380,7 @@ func _middle(list: Array) -> Vector2:
 
 func _foes_near(p: Vector2, r: float) -> Array:
 	var out: Array = []
-	for u in game.units_near(p, r):
+	for u in game.ai_units_near(ai.team, p, r):
 		if not u.dead and not u.off_field and game.hostile(u.team, ai.team) and not u.is_worker() and u.has_attack() \
 				and game.is_visible_to(ai.team, u.position):
 			out.append(u)
@@ -398,7 +398,7 @@ func _pick(mid: Vector2):
 	var bd := INF
 	if BroodNew.on(game, fe):
 		var q: Unit = BroodNew.queen(game, fe)
-		for u in game.units:
+		for u in game.ai_units(ai.team):
 			if u.team == fe and not u.dead and not u.off_field and (u.kind == BroodNew.QUEEN or BroodNew.rooted(u) and (u.kind == BroodNew.TURTLE or u.kind == BroodNew.MAW)):
 				var dd: float = u.position.distance_to(mid) * (0.7 if u == q else 1.0)
 				if dd < bd:
@@ -406,7 +406,7 @@ func _pick(mid: Vector2):
 					best = u
 		return best if best != null else q
 	var hk: String = game.faction_hall(fe)
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.team != fe or b.dead or b.ghost:
 			continue
 		if b.kind != hk and (b.d.get("trains", []) as Array).is_empty():
@@ -417,7 +417,7 @@ func _pick(mid: Vector2):
 			best = b
 	if best != null:
 		return best
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.team == fe and not b.dead and not b.ghost:
 			var dd: float = b.center().distance_to(mid)
 			if dd < bd:

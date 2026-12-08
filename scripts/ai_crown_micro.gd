@@ -220,7 +220,7 @@ func tick() -> void:
 	_t = EVERY
 	var t: int = ai.team
 	var mine: Array = []
-	for u in game.units:
+	for u in game.ai_units(ai.team):
 		if u.team == t and not u.dead and not u.off_field and not u.aboard:
 			mine.append(u)
 	if want("brace"):
@@ -253,7 +253,7 @@ func tick() -> void:
 
 func _foes_near(p: Vector2, r: float) -> Array:
 	var o: Array = []
-	for e in game.units_near(p, r):
+	for e in game.ai_units_near(ai.team, p, r):
 		if e.dead or e.off_field or not game.hostile(e.team, ai.team) or e.untouchable() or e.is_air():
 			continue
 		o.append(e)
@@ -323,7 +323,7 @@ func _canister(u: Unit) -> void:
 
 
 func _friends_in_cone(u: Unit, dir: Vector2) -> bool:
-	for o in game.units_near(u.position, CAN_REACH + 20.0):
+	for o in game.ai_units_near(ai.team, u.position, CAN_REACH + 20.0):
 		if o == u or o.dead or o.is_air() or o.team != ai.team:
 			continue
 		var to: Vector2 = o.position - u.position
@@ -417,7 +417,7 @@ func _hurt_tick(mine: Array) -> void:
 		# away from them, toward the friends behind him
 		var fr := Vector2.ZERO
 		var nf := 0
-		for o in game.units_near(u.position, 300.0):
+		for o in game.ai_units_near(ai.team, u.position, 300.0):
 			if o.team == u.team and o != u and not o.dead and o.has_attack():
 				fr += o.position
 				nf += 1

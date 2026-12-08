@@ -716,9 +716,21 @@ func _cw_hunt() -> void:
 		_cw_hunt_set(false, "")
 		return
 	var fv := 0.0
-	for u in game.units:
-		if AIHunt.fighter(u, foe):
-			fv += float(_unit_value(u))
+	if AIFog.on(game, "foe"):
+		# (ai-fog-check: the enemy fighters seen in the last AIHunt.ARMY_MEM s, not every one on the map)
+		var mem: Dictionary = game.ai_seen_t.get(team, {})
+		for u in mem:
+			if is_instance_valid(u) and AIHunt.fighter(u, foe) and game.clock - float(mem[u]) <= AIHunt.ARMY_MEM:
+				fv += float(_unit_value(u))
+		if fv <= 0.0 and game.ai_saw_fighter(team, foe, AIHunt.ARMY_MEM):
+			# (not looked at the enemy's home lately: no grounds for "no army"; a hunt going on carries on, none starts)
+			if not push.hunt_on:
+				return
+			fv = 0.0
+	else:
+		for u in game.units:
+			if AIHunt.fighter(u, foe):
+				fv += float(_unit_value(u))
 	if fv > 0.0:
 		hunt._had_army[foe] = true
 	var mine := 0.0
@@ -801,7 +813,7 @@ func _escort_stays(w: Unit) -> bool:
 		return super._escort_stays(w)
 	if not _escort.has(w) or _home_dist(w.position) <= HOME_AREA:
 		return false
-	for u in game.units_near(w.position, 260.0):
+	for u in game.ai_units_near(team, w.position, 260.0):
 		if u.team == team and not u.dead and not u.is_worker() and _armed(u):
 			return true
 	return false
@@ -1503,7 +1515,7 @@ func _safe_hall_spot() -> Vector2i:
 			if cm.distance_to(fp) < LOST_NEAR:
 				return false            # (by an enemy hall, or where we lost one lately)
 		var cc := cm * float(Defs.TILE)
-		for u in game.units_near(cc, 14.0 * Defs.TILE):
+		for u in game.ai_units_near(team, cc, 14.0 * Defs.TILE):
 			if game.hostile(u.team, team) and not u.dead and not u.is_worker() and u.has_attack() and game.is_visible_to(team, u.position):
 				return false
 		return true

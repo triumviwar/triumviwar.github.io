@@ -138,7 +138,7 @@ func _point_for(u: Unit) -> Vector2:
 	var best := Vector2.INF
 	var bd: float = REARM_R * Defs.TILE
 	if ai._res2() >= 2.0:
-		for b in ai.game.buildings:
+		for b in ai.game.ai_buildings(ai.team):
 			if b.team != ai.team or not b.built or b.dead or not (Defs.POWDER["from"] as Array).has(b.kind):
 				continue
 			if b.kind == "barracks" and not b.arm_powder:
@@ -162,7 +162,7 @@ func _wagon_near(u: Unit) -> bool:
 
 
 func _foe_near(u: Unit) -> bool:
-	for o in ai.game.units_near(u.position, SAFE_R * Defs.TILE):
+	for o in ai.game.ai_units_near(ai.team, u.position, SAFE_R * Defs.TILE):
 		if ai.game.hostile(o.team, ai.team) and not o.dead and not o.off_field and o.has_attack():
 			return true
 	return false

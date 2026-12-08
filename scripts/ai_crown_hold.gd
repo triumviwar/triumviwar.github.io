@@ -302,7 +302,7 @@ func _edge_plan(home: Array, spots: Array) -> void:
 	var best: Building = null
 	var bs := INF
 	var skipped := false
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.team != ai.team or b.dead or game.level_of(b.center()) == _home_h:
 			continue
 		if b.kind == "wall" or b.kind == "gate" or _in_walled_natural(b):
@@ -330,7 +330,7 @@ func _edge_plan(home: Array, spots: Array) -> void:
 	# the spots: the main's cells within a musket's reach of it, nearest the claws at it first (they often hit its far
 	# side: the cells by its corners reach round it), else nearest it
 	var claws: Array = []
-	for o in game.units_near(aim, 330.0):
+	for o in game.ai_units_near(ai.team, aim, 330.0):
 		if game.hostile(o.team, ai.team) and not o.dead and not o.off_field and ai._armed(o) and ai._sighted(o) and not o.is_air():
 			claws.append(o.position)
 	var cands: Array = []
@@ -394,7 +394,7 @@ func _edge_plan(home: Array, spots: Array) -> void:
 
 func _armed_value(p: Vector2, r: float) -> float:
 	var v := 0.0
-	for o in game.units_near(p, r):
+	for o in game.ai_units_near(ai.team, p, r):
 		if game.hostile(o.team, ai.team) and not o.dead and not o.off_field and ai._armed(o) and ai._sighted(o):
 			v += ai._unit_value(o)
 	return v
@@ -503,7 +503,7 @@ func _mend(w: Unit, b: Building) -> void:
 
 ## An enemy claw at a mender: one going for him within 3 times DODGE_R, or any within DODGE_CLOSE.
 func _claw_on(w: Unit) -> Unit:
-	for o in game.units_near(w.position, DODGE_R * 3.0):
+	for o in game.ai_units_near(ai.team, w.position, DODGE_R * 3.0):
 		if not game.hostile(o.team, ai.team) or o.dead or o.off_field or o.is_worker() or not o.has_attack() or o.is_air():
 			continue
 		var d: float = o.position.distance_to(w.position)
@@ -518,7 +518,7 @@ func _hopeless(b: Building) -> String:
 	var foe_v := 0.0
 	var foe_hp := 0.0
 	var foe_dps := 0.0
-	for o in game.units_near(b.center(), 330.0):
+	for o in game.ai_units_near(ai.team, b.center(), 330.0):
 		if not game.hostile(o.team, ai.team) or o.dead or o.off_field or not ai._armed(o) or b.edge_distance(o.position) > 120.0:
 			continue
 		foe_v += ai._unit_value(o)
@@ -712,7 +712,7 @@ func _layout() -> void:
 	# the lane: in front of our gate in the ramp wall, else the ramp's middle
 	var lane_at: Vector2 = _bc
 	var best := INF
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.team == ai.team and not b.dead and b.kind == "gate":
 			var gc: Vector2 = b.center() / T
 			var d: float = gc.distance_to(_bc)
@@ -991,7 +991,7 @@ func force_at(spots: Array) -> float:
 	var v := 0.0
 	var seen_any := false
 	for sp in spots:
-		for o in game.units_near(sp, FORCE_R):
+		for o in game.ai_units_near(ai.team, sp, FORCE_R):
 			if got.has(o) or not game.hostile(o.team, ai.team) or o.dead or o.off_field or not ai._sighted(o):
 				continue
 			seen_any = true
@@ -1244,7 +1244,7 @@ func _ride(u: Unit) -> void:
 	# danger: what can catch it, or shoot it from where it stands
 	var danger := Vector2.ZERO
 	var n_danger := 0
-	for o in game.units_near(u.position, SCOUT_R):
+	for o in game.ai_units_near(ai.team, u.position, SCOUT_R):
 		if not game.hostile(o.team, ai.team) or o.dead or o.off_field or not AIHarass.is_defender(o):
 			continue
 		if not game.is_visible_to(ai.team, o.position):
@@ -1309,7 +1309,7 @@ func _next_wp(e: Dictionary) -> void:
 func _prey(u: Unit) -> Vector2:
 	var c := Vector2.ZERO
 	var n := 0
-	for o in game.units_near(u.position, PREY_R * Defs.TILE):
+	for o in game.ai_units_near(ai.team, u.position, PREY_R * Defs.TILE):
 		if game.hostile(o.team, ai.team) and not o.dead and not o.off_field and o.is_worker() and game.is_visible_to(ai.team, o.position):
 			c += o.position
 			n += 1
@@ -1390,7 +1390,7 @@ func _wall_plan(home: Array, spots: Array) -> bool:
 	# the claws at it (or the threat spots)
 	var claws: Array = []
 	for sp in spots:
-		for o in game.units_near(sp, 330.0):
+		for o in game.ai_units_near(ai.team, sp, 330.0):
 			if game.hostile(o.team, ai.team) and not o.dead and not o.off_field and ai._armed(o) and ai._sighted(o) and not o.is_air():
 				if not claws.has(o.position):
 					claws.append(o.position)
@@ -1458,7 +1458,7 @@ func _wall_plan(home: Array, spots: Array) -> bool:
 		return false
 	# the piece to mend: the most hurt of the stretch's wall, gate or slot building
 	var mend: Building = null
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.team != ai.team or b.dead or b.hp >= b.max_hp - 1.0:
 			continue
 		var bc: Vector2 = b.center()

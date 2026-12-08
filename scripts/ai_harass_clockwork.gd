@@ -136,7 +136,7 @@ static func _count_raids(ai, s: State) -> void:
 		if not h.built:
 			continue
 		var foes := 0
-		for o in g.units_near(h.center(), RAID_R):
+		for o in g.ai_units_near(ai.team, h.center(), RAID_R):
 			if g.hostile(o.team, ai.team) and not o.dead and not o.off_field and not o.is_air() and ai._armed(o) and ai._sighted(o):
 				foes += 1
 		if foes == 0:
@@ -250,10 +250,10 @@ static func _hit_back(ai, s: State) -> void:
 		return
 	var why := ""
 	var door := 0.0
-	for b in g.buildings:
+	for b in g.ai_buildings(ai.team):
 		if b.team != ai.team or b.dead:
 			continue
-		for o in g.units_near(b.center(), 330.0):
+		for o in g.ai_units_near(ai.team, b.center(), 330.0):
 			if g.hostile(o.team, ai.team) and not o.dead and not o.off_field and ai._armed(o) and ai._sighted(o):
 				door += ai._unit_value(o)
 		if door >= HB_DOOR:

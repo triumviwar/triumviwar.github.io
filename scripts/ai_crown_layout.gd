@@ -85,7 +85,7 @@ func _plan(h: Building) -> Dictionary:
 	var per_mill: int = Defs.econ_per_hall("crown", "powder_mill")
 	var farms := 0
 	var mills := 0
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.team != ai.team or b.dead or not (b.kind == "farm" or b.kind == "powder_mill"):
 			continue
 		if game.nearest_hall(b.center(), ai.team) != h:

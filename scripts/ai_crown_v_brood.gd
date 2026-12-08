@@ -156,8 +156,7 @@ func wave_target(me: Vector2) -> Vector2:
 	var foe: int = ai._foe()
 	if foe < 0:
 		return _tgt
-	var mother: Unit = BroodNew.queen(game, foe)
-	var mp: Vector2 = mother.position if mother != null else game.start_mid(foe)
+	var mp: Vector2 = AIFog.foe_queen_at(game, ai.team, foe)      # (ai-fog-check: where it last saw her)
 	var bd := INF
 	for u in ai._maws_seen.keys():
 		if not is_instance_valid(u) or u.dead or not BroodNew.rooted(u):

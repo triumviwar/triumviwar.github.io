@@ -172,7 +172,7 @@ func _close(army: Array) -> void:
 		var bd := CLOSE_R
 		var shot := false
 		var melee_near := false
-		for o in game.units_near(u.position, CLOSE_R):
+		for o in game.ai_units_near(team, u.position, CLOSE_R):
 			if not _hostile_unit(o):
 				continue
 			var dd: float = o.position.distance_to(u.position)
@@ -204,7 +204,7 @@ func _pick(army: Array) -> void:
 		var best: Unit = null
 		var bd := PICK_R
 		var n := 0
-		for o in game.units_near(u.position, PICK_R):
+		for o in game.ai_units_near(team, u.position, PICK_R):
 			if _hostile_unit(o) and _shooter(o) and u.can_hit(o):
 				n += 1
 				var dd: float = o.position.distance_to(u.position)
@@ -260,7 +260,7 @@ func _spring_pick(army: Array) -> void:
 		var rng: float = float(u.d["range"])
 		var best: Unit = null
 		var bs := 0.0
-		for o in game.units_near(u.position, rng + jr):
+		for o in game.ai_units_near(team, u.position, rng + jr):
 			if not _hostile_unit(o):
 				continue
 			var w := 0.0
@@ -282,7 +282,7 @@ func _spring_pick(army: Array) -> void:
 			continue
 		var land: Vector2 = best.position + (u.position - best.position).normalized() * rng * SPRING_LAND
 		var melee := 0
-		for o in game.units_near(land, 90.0):
+		for o in game.ai_units_near(team, land, 90.0):
 			if _hostile_unit(o) and not _shooter(o):
 				melee += 1
 		if melee >= 2:
@@ -441,7 +441,7 @@ func _flank_go() -> void:
 				e["stage"] = 1
 				var best: Unit = null
 				var bd := 520.0
-				for o in game.units_near(u.position, 520.0):
+				for o in game.ai_units_near(team, u.position, 520.0):
 					if _hostile_unit(o) and (_shooter(o) or o.kind in ["cannon", "mortar"]):
 						var dd: float = o.position.distance_to(e["bc"])
 						if dd < bd:
@@ -454,7 +454,7 @@ func _flank_go() -> void:
 		elif u.target == null or not is_instance_valid(u.target) or u.target.dead:
 			var best2: Unit = null
 			var bd2 := 300.0
-			for o in game.units_near(u.position, 300.0):
+			for o in game.ai_units_near(team, u.position, 300.0):
 				if _hostile_unit(o):
 					var dd2: float = o.position.distance_to(u.position) - (120.0 if _shooter(o) else 0.0)
 					if dd2 < bd2:
@@ -472,7 +472,7 @@ const SAFE_STEP := 110.0         # (px) a Winder in reach steps back this far
 
 ## The nearest visible enemy shooter that reaches p (with SAFE_MARGIN), or null.
 func _shot_at(p: Vector2) -> Unit:
-	for e in game.units_near(p, 300.0):
+	for e in game.ai_units_near(team, p, 300.0):
 		if e.dead or e.off_field or not game.hostile(e.team, team) or e.is_worker() or not e.has_attack():
 			continue
 		var r := float(e.d.get("range", 0.0))

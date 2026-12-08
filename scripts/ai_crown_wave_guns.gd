@@ -126,7 +126,7 @@ static func lone_tick(ai) -> void:
 	var st: Dictionary = ai.get_meta("cwg_lone", {})
 	if not ai.has_meta("cwg_lone"):
 		ai.set_meta("cwg_lone", st)
-	for u in game.units:
+	for u in game.ai_units(ai.team):
 		if u.team != ai.team or u.dead or u.off_field or not AICrownLine.is_gun(u):
 			continue
 		if float((st.get("sent", {}) as Dictionary).get(u, -99.0)) > game.clock - SENT_COOL:
@@ -136,7 +136,7 @@ static func lone_tick(ai) -> void:
 			continue
 		var friends := false
 		var foe := false
-		for o in game.units_near(u.position, NEAR_R):
+		for o in game.ai_units_near(ai.team, u.position, NEAR_R):
 			if not fighter(o):
 				continue
 			if o.team == ai.team:
@@ -146,7 +146,7 @@ static func lone_tick(ai) -> void:
 			elif game.hostile(o.team, ai.team) and game.is_visible_to(ai.team, o.position):
 				foe = true
 		if not friends and not foe:
-			for b in game.buildings:
+			for b in game.ai_buildings(ai.team):
 				if not b.dead and b.team >= 0 and game.hostile(b.team, ai.team) and b.center().distance_to(u.position) < BLD_R:
 					foe = true
 					break
@@ -170,12 +170,12 @@ static func _send_back(ai, u: Unit, st: Dictionary) -> void:
 	# its men: the biggest group of its own soldiers within MEN_R (the wave's, else any)
 	var best := Vector2.INF
 	var bn := 0
-	for o in game.units_near(u.position, MEN_R):
+	for o in game.ai_units_near(ai.team, u.position, MEN_R):
 		if o.team != ai.team or not fighter(o):
 			continue
 		var k := 0
 		var c := Vector2.ZERO
-		for p in game.units_near(o.position, 300.0):
+		for p in game.ai_units_near(ai.team, o.position, 300.0):
 			if p.team == ai.team and fighter(p):
 				k += 1
 				c += p.position

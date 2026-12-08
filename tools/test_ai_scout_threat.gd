@@ -68,6 +68,7 @@ func _run() -> void:
 	for kind in ["labourer", "grub"]:
 		var u: Unit = g._add_unit(kind, 0, gate.center() + Vector2(0, 40))
 		sc.unit = u
+		g.refresh_fog()      # (ai-fog-check: the computer knows only buildings its side has seen; let it look first)
 		check(sc._blocker() == gate, "%s scout finds the gate blocking it" % kind)
 		u.cmd_attack(gate)
 		var hp0 := gate.hp

@@ -129,7 +129,7 @@ func tick() -> void:
 	game.ai_src = "units"
 	var mine: Array = []
 	var my_pos := PackedVector2Array()
-	for u in game.units:
+	for u in game.ai_units(ai.team):
 		if u.team == ai.team and AIUnits.fighter(u):
 			mine.append(u)
 			my_pos.append(u.position)
@@ -197,7 +197,7 @@ func _with_army(u: Unit) -> bool:
 
 
 func _foe_in_reach(u: Unit, extra := 48.0) -> bool:
-	for o in game.units_near(u.position, float(u.d.get("range", 40.0)) + u.radius + extra + 40.0):
+	for o in game.ai_units_near(ai.team, u.position, float(u.d.get("range", 40.0)) + u.radius + extra + 40.0):
 		if not o.dead and game.hostile(o.team, ai.team) and not o.off_field and o.edge_distance(u.position) <= float(u.d.get("range", 40.0)) + u.radius + extra:
 			return true
 	return false
@@ -305,7 +305,7 @@ var _foe_seen_v := 0.0
 
 func _intruders(mine: Array, my_pos: PackedVector2Array) -> void:
 	var foes: Array = []
-	for o in game.units:
+	for o in game.ai_units(ai.team):
 		if o.team >= 0 and game.hostile(o.team, ai.team) and AIUnits.fighter(o) and tm.at_home(ai.team, o.position) and game.is_visible_to(ai.team, o.position):
 			foes.append(o)
 	var keep := {}
@@ -369,7 +369,7 @@ func _workers_tick() -> void:
 	if not ai.has_method("idle_worker_job"):
 		return
 	var seen := {}
-	for w in game.units:
+	for w in game.ai_units(ai.team):
 		if w.team != ai.team or w.dead or not w.is_worker() or w.aboard != null or w.order != "idle" or w.velocity.length() >= 6.0:
 			continue
 		if w.src.ends_with("alarm") or w.src.ends_with("safety") or w.src.ends_with("grubs_vs_riders") or _foe_in_reach(w, 200.0):

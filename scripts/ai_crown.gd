@@ -989,10 +989,10 @@ func _posts_threat() -> bool:
 		return false            # (ai-harass-crown "raid")
 	if posts_scout_off:
 		return _threat() != Vector2.INF
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != team or b.dead:
 			continue
-		for u in game.units_near(b.center(), 330.0):
+		for u in game.ai_units_near(team, b.center(), 330.0):
 			if game.hostile(u.team, team) and not u.dead and not u.off_field and not u.is_worker() and u.armed() and _threat_seen(u, b):
 				return true
 	return false
@@ -1052,7 +1052,7 @@ func _raided() -> bool:
 	_raided_t = game.clock
 	_raided_v = false
 	for w in game.workers(team):
-		for o in game.units_near(w.position, RAID_SEEN_R):
+		for o in game.ai_units_near(team, w.position, RAID_SEEN_R):
 			if not o.dead and game.hostile(o.team, team) and not o.is_worker() and o.armed() and not o.off_field \
 					and game.is_visible_to(team, o.position):
 				_raided_v = true
@@ -2237,7 +2237,7 @@ func lost_ground(c: Vector2i) -> bool:
 ## An armed enemy soldier in sight within 14 tiles of a hall spot (the Crown's own pick checks this too).
 func _foe_at_site(c: Vector2i) -> bool:
 	var cc := (Vector2(c) + Vector2(MapGen.HALL) * 0.5) * float(Defs.TILE)
-	for u in game.units_near(cc, 14.0 * Defs.TILE):
+	for u in game.ai_units_near(team, cc, 14.0 * Defs.TILE):
 		if game.hostile(u.team, team) and not u.dead and not u.is_worker() and u.has_attack() and game.is_visible_to(team, u.position):
 			return true
 	return false
@@ -2292,7 +2292,7 @@ func _safe_hall_spot() -> Vector2i:
 		if lost_ground(c):
 			return false        # (crown-ai-v2: ground where a hall of ours was just lost)
 		var cc := (Vector2(c) + Vector2(MapGen.HALL) * 0.5) * float(Defs.TILE)
-		for u in game.units_near(cc, 14.0 * Defs.TILE):
+		for u in game.ai_units_near(team, cc, 14.0 * Defs.TILE):
 			if game.hostile(u.team, team) and not u.dead and not u.is_worker() and u.has_attack() and game.is_visible_to(team, u.position):
 				return false
 		return true
@@ -2534,7 +2534,7 @@ func _finish_sites() -> void:
 	if not on or peaceful or difficulty < 1:
 		return
 	var sent := 0
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != team or b.dead or b.built or b.ghost or Defs.BUILDINGS[b.kind].get("line", false):
 			continue
 		var id: int = b.get_instance_id()
@@ -3261,7 +3261,7 @@ func _prey_spot(from: Vector2) -> Vector2:
 		var their_main: Vector2 = Vector2(game.starts[foe]) * Defs.TILE if foe >= 0 and game.starts.size() > foe else from
 		var best := Vector2.INF
 		var score := -INF
-		for o in game.units:
+		for o in game.ai_units(team):
 			if o.dead or o.off_field or o.team != foe or not o.is_worker() or not game.is_visible_to(team, o.position) or raid_spot_bad(o.position):
 				continue
 			var sc: float = o.position.distance_to(their_main) - o.position.distance_to(from) * 0.5
@@ -3273,7 +3273,7 @@ func _prey_spot(from: Vector2) -> Vector2:
 	if _rush_mode != "hunt" or not _foe_is("brood"):
 		return p
 	var foe := _foe()
-	for o in game.units:
+	for o in game.ai_units(team):
 		if not o.dead and not o.off_field and o.team == foe and o.is_worker() and game.is_visible_to(team, o.position):
 			return p
 	var best := Vector2.INF
@@ -3490,7 +3490,7 @@ func _hunt_answer(party: Array) -> float:
 		c += u.position
 	c /= float(party.size())
 	var v := 0.0
-	for o in game.units_near(c, HUNT_R):
+	for o in game.ai_units_near(team, c, HUNT_R):
 		if o.dead or o.off_field or not game.hostile(o.team, team) or o.is_worker() or not _armed(o) or AIHarass.is_static(o) or not _sighted(o):
 			continue
 		v += _unit_value(o)
@@ -4036,7 +4036,7 @@ const WAGON_GAP := 6.0           # (tiles)
 
 func _wagons() -> Array:
 	var out: Array = []
-	for u in game.units:
+	for u in game.ai_units(team):
 		if u.team == team and not u.dead and u.kind == "powder_wagon":
 			out.append(u)
 	return out
@@ -4194,7 +4194,7 @@ func _cc_keep_wave(army: Array, spots: Array) -> Array:
 	if raid >= wv * CC_RAID_SHARE or raid >= CC_RAID_MAX:
 		return army
 	for h in _halls():
-		if h.built and float(h.hp) < float(h.max_hp) * CC_HALL_LOW and game.units_near(h.center(), 260.0).any(func(o: Unit) -> bool: return game.hostile(o.team, team) and not o.dead and not o.is_worker()):
+		if h.built and float(h.hp) < float(h.max_hp) * CC_HALL_LOW and game.ai_units_near(team, h.center(), 260.0).any(func(o: Unit) -> bool: return game.hostile(o.team, team) and not o.dead and not o.is_worker()):
 			return army
 	cc_wave_kept += 1
 	if game.clock - _cc_wave_said > 60.0:

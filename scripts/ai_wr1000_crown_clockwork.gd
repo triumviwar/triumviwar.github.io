@@ -52,7 +52,7 @@ static func hunt_anyway(ai, foe_t: int, army: Array) -> bool:
 	if not on("finish") or not vs(ai, "crown"):
 		return false
 	var theirs := 0.0
-	for u in ai.game.units:
+	for u in ai.game.ai_units(ai.team):
 		if AIHunt.fighter(u, foe_t):
 			theirs += float(Game.unit_value(u))
 	# (its whole army: the Siege push's men are on an errand and not in `army`; block 2 never hunted for that, the push
@@ -72,7 +72,7 @@ static func hunt_goal(ai, foe_t: int, from: Vector2) -> Vector2:
 	var game: Game = ai.game
 	var best := Vector2.INF
 	var bd := INF
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.team == foe_t and not b.dead and not b.ghost and b.kind == game.faction_hall(foe_t):
 			var d: float = b.center().distance_to(from)
 			if d < bd:
@@ -219,7 +219,7 @@ static func outpost_turret(ai) -> void:
 	for h in ai._halls():
 		if not h.built:
 			continue
-		var presses: Array = game.buildings.filter(func(b: Building) -> bool: return b.team == ai.team and not b.dead and b.built \
+		var presses: Array = game.ai_buildings(ai.team).filter(func(b: Building) -> bool: return b.team == ai.team and not b.dead and b.built \
 			and (b.kind == Defs.GEAR_PRESS or b.kind == "mainspring") and b.center().distance_to(h.center()) < 420.0)
 		if presses.is_empty():
 			continue
@@ -242,7 +242,7 @@ static func outpost_turret(ai) -> void:
 static func _riders_seen(ai) -> bool:
 	if ai.has_meta("wcc_riders"):
 		return true
-	for u in ai.game.units:
+	for u in ai.game.ai_units(ai.team):
 		if u.team != ai.team and not u.dead and ai.game.hostile(u.team, ai.team) and Defs.RIDERS.has(u.kind) and ai.game.is_visible_to(ai.team, u.position):
 			ai.set_meta("wcc_riders", true)
 			return true
@@ -254,7 +254,7 @@ static func _riders_seen(ai) -> bool:
 static func _gear_spot(ai, k: String, tgt: Vector2) -> Vector2i:
 	var game: Game = ai.game
 	var lv := game.level_of(tgt)
-	var gears: Array = game.buildings.filter(func(b: Building) -> bool: return b.team == ai.team and not b.dead and b.built \
+	var gears: Array = game.ai_buildings(ai.team).filter(func(b: Building) -> bool: return b.team == ai.team and not b.dead and b.built \
 		and GearNet.has_gear(b) and game.level_of(b.center()) == lv)
 	gears.sort_custom(func(a: Building, b: Building) -> bool: return a.center().distance_to(tgt) < b.center().distance_to(tgt))
 	var best := Vector2i(-1, -1)
@@ -300,7 +300,7 @@ static func mend_unsafe(ai, o: Unit) -> bool:
 	if not on("mend") or not vs(ai, "clockwork"):
 		return false
 	var game: Game = ai.game
-	for e in game.units_near(o.position, 500.0):
+	for e in game.ai_units_near(ai.team, o.position, 500.0):
 		if e.dead or e.off_field or not game.hostile(e.team, ai.team) or e.is_worker() or not e.has_attack():
 			continue
 		var r := float(e.d.get("range", 0.0))

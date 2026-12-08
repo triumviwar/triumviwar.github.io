@@ -93,7 +93,7 @@ func guns_at_hall(wave: Array, target: Vector2, force := false) -> void:
 		return
 	var hall: Building = null
 	var hd := INF
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if not b.dead and not b.ghost and game.hostile(b.team, ai.team) and b.kind == game.faction_hall(b.team):
 			var d: float = b.center().distance_to(target)
 			if d < hd:
@@ -193,7 +193,7 @@ func bombard(wave: Array, _piece: Building, back: Vector2, target: Vector2) -> b
 	if guns.size() < BOMBARD_GUNS or target == Vector2.INF:
 		return false
 	var hall: Building = null
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if not b.dead and not b.ghost and game.hostile(b.team, ai.team) and b.kind == game.faction_hall(b.team) and b.center().distance_to(target) < 400.0:
 			hall = b
 	if hall == null or game.clock - float(_bomb_last.get(hall, -999.0)) < BOMBARD_COOL:
@@ -251,7 +251,7 @@ const TOKEN_OURS := 1200.0        # (our army at least: not a 6:00 all-in for on
 ## (6) the enemy's army is a token beside ours: the hunt goes on.
 func hunt_anyway(foe_t: int, army: Array) -> bool:
 	var theirs := 0.0
-	for u in game.units:
+	for u in game.ai_units(ai.team):
 		if AIHunt.fighter(u, foe_t):
 			theirs += float(Game.unit_value(u))
 	var mine := _value(army)
@@ -262,18 +262,18 @@ func hunt_anyway(foe_t: int, army: Array) -> bool:
 func hunt_goal(foe_t: int, from: Vector2) -> Vector2:
 	var best := Vector2.INF
 	var bd := INF
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.team == foe_t and not b.dead and not b.ghost and b.kind == game.faction_hall(foe_t):
 			var d: float = b.center().distance_to(from)
 			if d < bd:
 				bd = d
 				best = b.center()
-	return best if best != Vector2.INF else AIHunt._target(game, foe_t, from)
+	return best if best != Vector2.INF else AIHunt._target(game, foe_t, from, ai.team)
 
 
 ## A spot in reach of an enemy shooter we see (a Musketeer on the cliff, a gun), with a margin.
 func _under_fire(p: Vector2) -> bool:
-	for o in game.units_near(p, 300.0):
+	for o in game.ai_units_near(ai.team, p, 300.0):
 		if not o.dead and game.hostile(o.team, ai.team) and not o.is_worker() and o.has_attack() and not o.off_field \
 				and float(o.d.get("range", 0.0)) >= 100.0 and game.is_visible_to(ai.team, o.position) \
 				and o.position.distance_to(p) < float(o.d["range"]) + 50.0:
@@ -302,7 +302,7 @@ func raid_answer() -> void:
 		return
 	var foes := {}
 	for w in game.workers(ai.team):
-		for o in game.units_near(w.position, ANSWER_R):
+		for o in game.ai_units_near(ai.team, w.position, ANSWER_R):
 			if not o.dead and game.hostile(o.team, ai.team) and not o.is_worker() and o.armed() and not o.off_field \
 					and not o.is_air() and game.is_visible_to(ai.team, o.position):
 				foes[o] = true
@@ -501,7 +501,7 @@ func _only_walled_left() -> bool:
 		return false
 	var foe_main: Vector2 = game.start_mid(foe)
 	var any := false
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.team != foe or b.dead or b.ghost or b.kind != game.faction_hall(foe):
 			continue
 		any = true
@@ -577,7 +577,7 @@ func foe_army() -> float:
 ## An enemy hall the wave has not just been beaten at (AI._walled_halls).
 func _open_hall() -> bool:
 	var foe: int = ai._foe()
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.team == foe and not b.dead and not b.ghost and b.kind == game.faction_hall(foe) and float(ai._walled_halls.get(b, 0.0)) <= game.clock:
 			return true
 	return false
@@ -614,7 +614,7 @@ func wave_target(from: Vector2) -> Vector2:
 	var bs := INF
 	var cur_s := INF
 	var foe_main: Vector2 = game.start_mid(foe)
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.team != foe or b.dead or b.ghost or b.kind != game.faction_hall(foe):
 			continue
 		if float(ai._walled_halls.get(b, 0.0)) > game.clock:
@@ -660,7 +660,7 @@ func _hall_cost(b: Building, from: Vector2, foe_main: Vector2) -> float:
 func _walls_by(b: Building) -> int:
 	var n := 0
 	var r: float = WALL_R * Defs.TILE
-	for o in game.buildings:
+	for o in game.ai_buildings(ai.team):
 		if o.team == b.team and not o.dead and o.built and ai._is_piece(o) and o.center().distance_to(b.center()) < r:
 			n += 1
 	return n
@@ -708,7 +708,7 @@ func cohesion(wave: Array, target: Vector2) -> bool:
 		return _end(ground, target, "")
 	# in contact: it fights where it stands
 	for u in ground:
-		for o in game.units_near(u.position, CONTACT_R):
+		for o in game.ai_units_near(ai.team, u.position, CONTACT_R):
 			if not o.dead and game.hostile(o.team, ai.team) and not o.is_worker() and o.has_attack() and not o.off_field \
 					and game.is_visible_to(ai.team, o.position) and o.position.distance_to(u.position) < CONTACT_R:
 				return _end(ground, target, "")
@@ -721,7 +721,7 @@ func cohesion(wave: Array, target: Vector2) -> bool:
 		return false
 	var mine := _value(ground)
 	var ahead := 0.0
-	for o in game.units_near(c, SEE_R):
+	for o in game.ai_units_near(ai.team, c, SEE_R):
 		if not o.dead and game.hostile(o.team, ai.team) and not o.is_worker() and o.has_attack() and not o.off_field \
 				and game.is_visible_to(ai.team, o.position):
 			ahead += float(Game.unit_value(o))

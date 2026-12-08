@@ -160,7 +160,7 @@ func _known(body: Array) -> Array:
 	var foes: Array = []
 	var got := {}
 	for u in body:
-		for o in game.units_near(u.position, SEE_R):
+		for o in game.ai_units_near(ai.team, u.position, SEE_R):
 			if not got.has(o) and _foe_ok(o):
 				got[o] = true
 				foes.append(o)
@@ -174,7 +174,7 @@ func _known(body: Array) -> Array:
 	for e in eyes:
 		if body.is_empty() or (e as Vector2).distance_to(bc) > SCREEN_R:
 			continue
-		for o in game.units_near(e, AICrownScreen.EYE_R):
+		for o in game.ai_units_near(ai.team, e, AICrownScreen.EYE_R):
 			if not _foe_ok(o):
 				continue
 			if not _far.has(o):
@@ -818,7 +818,7 @@ func _deploy(ground: Array) -> void:
 	var fc := Vector2.ZERO
 	var nf := 0
 	for u in shooters:
-		for o in game.units_near(u.position, 420.0):
+		for o in game.ai_units_near(ai.team, u.position, 420.0):
 			if _foe_ok(o):
 				fc += o.position
 				nf += 1

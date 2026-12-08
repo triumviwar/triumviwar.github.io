@@ -5,12 +5,14 @@ extends RefCounted
 ## winner sat at home until the 15:00 draw. Now a computer whose enemy has no fighting unit left (and has had one, or the
 ## game is past HUNT_AFTER) sends its army out to the enemy's buildings, nearest first, then to its last units (the
 ## Brood's Mother), and keeps re-sending the idle ones until the enemy fields an army again. The computer knows where
-## the enemy's buildings are (as _enemy_base does), so no separate scouting is needed. Called from AI._army and
+## the enemy's buildings are (as _enemy_base does), so no separate scouting is needed. (ai-fog-check: no longer: it
+## knows the buildings it has SEEN, and "no army" means none seen for ARMY_MEM s; with none known it goes to the start.) Called from AI._army and
 ## AIBroodNew._nb_army after their defence; true = the army is hunting (the wave logic waits).
 
 const EVERY := 5.0              # s between looks
 const HUNT_AFTER := 480.0       # with no enemy army ever seen, the hunt may start from 8:00
 const MIN_UNITS := 3            # a hunt needs at least this many fighters
+const ARMY_MEM := 60.0         # (ai-fog-check) an enemy fighter seen this recently means it still has an army
 const LEASH := 260.0            # a hunter going somewhere farther than this from the target is re-sent
 
 var ai: AI
@@ -29,7 +31,9 @@ static func fighter(u: Unit, t: int) -> bool:
 	return u.team == t and not u.dead and u.kind != "horse" and not u.is_worker() and u.armed()
 
 
-static func has_army(game: Game, t: int) -> bool:
+static func has_army(game: Game, t: int, viewer := -1) -> bool:
+	if viewer >= 0 and AIFog.on(game, "foe"):
+		return game.ai_saw_fighter(viewer, t, ARMY_MEM)      # (ai-fog-check: an army SEEN in the last ARMY_MEM s)
 	for u in game.units:
 		if fighter(u, t):
 			return true
@@ -44,10 +48,10 @@ func tick(army: Array) -> bool:
 	var foe: int = ai._foe()
 	if foe < 0 or ai.peaceful:
 		return _stop("")
-	if has_army(game, foe) and not ai._hunt_anyway(foe, army):
+	if has_army(game, foe, ai.team) and not ai._hunt_anyway(foe, army):
 		_had_army[foe] = true
 		return _stop("the enemy has an army again")
-	if has_army(game, foe):
+	if has_army(game, foe, ai.team):
 		_had_army[foe] = true          # (crown-v-crown-coach: a hunt on anyway over a token army, AI._hunt_anyway)
 	if not _had_army.has(foe) and game.clock < HUNT_AFTER:
 		return false
@@ -78,10 +82,10 @@ func _stop(why: String) -> bool:
 
 
 ## Where to go: the enemy's nearest building, else its nearest unit (the Brood's Mother, a last worker), else its start.
-static func _target(game: Game, foe: int, from: Vector2) -> Vector2:
+static func _target(game: Game, foe: int, from: Vector2, viewer := -1) -> Vector2:
 	var best := Vector2.INF
 	var bd := INF
-	for b in game.buildings:
+	for b in game.ai_buildings(viewer):          # (ai-fog-check: the enemy buildings it has seen; -1 = all)
 		if b.team == foe and not b.dead and not b.ghost:
 			var dd: float = b.center().distance_to(from)
 			if dd < bd:
@@ -89,7 +93,7 @@ static func _target(game: Game, foe: int, from: Vector2) -> Vector2:
 				best = b.center()
 	if best != Vector2.INF:
 		return best
-	for u in game.units:
+	for u in game.ai_units(viewer):
 		if u.team == foe and not u.dead and not u.off_field and u.kind != "horse":
 			var dd: float = u.position.distance_to(from)
 			if dd < bd:

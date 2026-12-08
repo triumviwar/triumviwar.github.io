@@ -832,7 +832,7 @@ func _muster(home: Array, g: Vector2) -> Dictionary:
 func _to_field(low: Array) -> void:
 	if low.is_empty():
 		return
-	var fields: Array = game.buildings.filter(func(b: Building) -> bool: return b.team == team and not b.dead and b.built and b.d.has("field"))
+	var fields: Array = game.ai_buildings(team).filter(func(b: Building) -> bool: return b.team == team and not b.dead and b.built and b.d.has("field"))
 	if fields.is_empty():
 		return
 	for u in low:

@@ -191,7 +191,7 @@ static func _threat_at(ai, h: Building) -> Array:
 	var mid := Vector2.ZERO
 	var n := 0
 	var mine := 0.0
-	for u in ai.game.units_near(c, EVAC_R * Defs.TILE):
+	for u in ai.game.ai_units_near(ai.team, c, EVAC_R * Defs.TILE):
 		if u.dead or u.off_field or not u.has_attack() or u.is_worker():
 			continue
 		if ai.game.hostile(u.team, ai.team):

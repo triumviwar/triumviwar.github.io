@@ -88,7 +88,7 @@ func _missing() -> void:
 	var miss := 0.0
 	var dry := 0
 	var costs: Dictionary = Defs.POWDER["cost"]
-	for u in game.units:
+	for u in game.ai_units(ai.team):
 		if u.team != ai.team or u.dead or u._pmax <= 0.0 or u.ammo_weapon() == "":
 			continue
 		var c := 1.0

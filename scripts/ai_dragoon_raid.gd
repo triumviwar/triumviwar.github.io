@@ -118,7 +118,7 @@ func _look() -> void:
 	var t: int = ai.team
 	var hall: String = game.faction_hall(foe)
 	# economy buildings and halls seen
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.dead or b.ghost or b.team != foe or not (b.kind == hall or Defs.is_econ(b.kind)):
 			continue
 		if not game.target_seen(t, b, b.center()):
@@ -126,7 +126,7 @@ func _look() -> void:
 		var key := "b%d" % b.get_instance_id()
 		sites[key] = {"p": b.center(), "kind": b.kind, "seen": game.clock, "workers": int(sites.get(key, {}).get("workers", 0)), "guess": false, "e": b}
 	# the Brood's Rootmaws and Mother (its workers haul between them)
-	for o in game.units:
+	for o in game.ai_units(ai.team):
 		if o.dead or o.team != foe or not (o.kind == BroodNew.MAW or o.kind == BroodNew.QUEEN):
 			continue
 		if not game.is_visible_to(t, o.position) and not (ai.scout != null and ai.scout._nb_seen.has(o)):
@@ -157,7 +157,7 @@ func _look() -> void:
 			continue
 		if game.is_visible_to(t, s["p"]):
 			var n := 0
-			for o in game.units_near(s["p"], 420.0):
+			for o in game.ai_units_near(ai.team, s["p"], 420.0):
 				if o.team == foe and not o.dead and o.is_worker():
 					n += 1
 			s["workers"] = n
@@ -165,7 +165,7 @@ func _look() -> void:
 				hot[key] = game.clock + EMPTY_FOR          # (a guess found empty)
 	# workers seen (any of our eyes: scouts, the line, the riders)
 	hands = hands.filter(func(a: Array) -> bool: return game.clock - float(a[0]) < HANDS_MEMORY)
-	for o in game.units:
+	for o in game.ai_units(ai.team):
 		if o.team == foe and not o.dead and not o.off_field and o.is_worker() and game.is_visible_to(t, o.position):
 			hands.append([game.clock, o.position])
 	if hands.size() > 400:
@@ -173,7 +173,7 @@ func _look() -> void:
 	# armies seen (a value at a spot), for the choice of site
 	armies = armies.filter(func(a: Array) -> bool: return game.clock - float(a[0]) < ARMY_MEMORY)
 	var seen_army: Array = []
-	for o in game.units:
+	for o in game.ai_units(ai.team):
 		if o.dead or o.team != foe or not AIHarass.is_defender(o) or not game.is_visible_to(t, o.position):
 			continue
 		seen_army.append(o)
@@ -195,10 +195,10 @@ func _look() -> void:
 
 
 func _site_has_building(p: Vector2, foe: int) -> bool:
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if not b.dead and not b.ghost and b.team == foe and b.center().distance_to(p) < 400.0:
 			return true
-	for o in game.units_near(p, 400.0):
+	for o in game.ai_units_near(ai.team, p, 400.0):
 		if o.team == foe and not o.dead and AIHarass.is_static(o):
 			return true
 	return false
@@ -335,7 +335,7 @@ func _home() -> Vector2:
 ## The danger near the group: "" none, else why it must leave.
 func danger(units: Array, c: Vector2) -> String:
 	var foes: Array = []
-	for o in game.units_near(c, DANGER_R):
+	for o in game.ai_units_near(ai.team, c, DANGER_R):
 		if not game.hostile(o.team, ai.team) or not AIHarass.is_defender(o) or not game.is_visible_to(ai.team, o.position):
 			continue
 		foes.append(o)
@@ -374,7 +374,7 @@ func danger(units: Array, c: Vector2) -> String:
 func _away(c: Vector2) -> Vector2:
 	var foes := Vector2.ZERO
 	var n := 0
-	for o in game.units_near(c, DANGER_R + 100.0):
+	for o in game.ai_units_near(ai.team, c, DANGER_R + 100.0):
 		if game.hostile(o.team, ai.team) and AIHarass.is_defender(o):
 			foes += o.position
 			n += 1
@@ -541,7 +541,7 @@ func _steer(g: Dictionary) -> void:
 			return
 	# strike: each rider shoots the worker it can get, the slow defenders stepped away from
 	var foes: Array = []
-	for o in game.units_near(c, DANGER_R):
+	for o in game.ai_units_near(ai.team, c, DANGER_R):
 		if game.hostile(o.team, ai.team) and AIHarass.is_defender(o) and AIHarass.is_slow(o, units):
 			foes.append(o)
 	var any := false
@@ -618,7 +618,7 @@ const PREY_R := 11.0
 func prey(u: Unit) -> Unit:
 	var best: Unit = null
 	var bs := INF
-	var near: Array = game.units_near(u.position, PREY_R * Defs.TILE + 120.0)
+	var near: Array = game.ai_units_near(ai.team, u.position, PREY_R * Defs.TILE + 120.0)
 	var biters: Array = near.filter(func(o: Unit) -> bool:
 		return game.hostile(o.team, ai.team) and AIHarass.is_defender(o) and o.can_hit(u))
 	for o in near:
@@ -647,12 +647,11 @@ func _stand(key: String, sp: Vector2) -> Vector2:
 		return sp
 	var to := Vector2.INF
 	if String(s["kind"]) == BroodNew.MAW:
-		var q = BroodNew.queen(game, foe)
-		if q != null:
-			to = q.position
+		if BroodNew.queen(game, foe) != null:
+			to = AIFog.foe_queen_at(game, ai.team, foe)      # (ai-fog-check)
 	else:
 		var bd := INF
-		for b in game.buildings:
+		for b in game.ai_buildings(ai.team):
 			if b.team == foe and not b.dead and not b.ghost and b.kind == game.faction_hall(foe) and b.center().distance_to(sp) < bd and b.center().distance_to(sp) > 100.0:
 				bd = b.center().distance_to(sp)
 				to = b.center()
@@ -728,7 +727,7 @@ func _may_go(g: Dictionary) -> bool:
 
 ## Armed enemies on our doorstep (within EXIT_R of the rally point, seen): the group would ride into them.
 func _blocked(p: Vector2) -> bool:
-	for o in game.units_near(p, EXIT_R):
+	for o in game.ai_units_near(ai.team, p, EXIT_R):
 		if game.hostile(o.team, ai.team) and AIHarass.is_defender(o) and game.is_visible_to(ai.team, o.position):
 			return true
 	return false
