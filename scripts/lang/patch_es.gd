@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.409": ["Los Lanzarredes ya no atrapan a los grandes: la Madre de la Nidada, los padres, el Bruto, el Péndulo, una Serpiente de Latón grande (8 engranajes o más) y toda máquina maciza. La red solo les hace un poco de daño."],
 	"0.38.408": ["El ordenador de la Nidada ya no va y viene en su defensa (sale, vuelve a la Madre, sale otra vez cada pocos segundos): tras replegarse espera una ventaja clara antes de volver a salir. Los Artilleros auxiliares ya no cuentan como ejército en el registro."],
 	"0.38.407": ["Los porteadores con un barril junto a un Carro de Pólvora lleno lo llevan a otro carro con sitio, el más cercano primero, en vez de quedarse parados."],
 	"0.38.406": ["El Mosquetero de pie de frente vuelve al dibujo antiguo (al dueño le gustaba más)."],

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.409": ["Netzwerfer fangen die Großen nicht mehr: die Brutmutter, die Väter, den Rohling, das Pendel, eine große Messingschlange (8 Zahnräder oder mehr) und jede massive Maschine. Das Netz verletzt sie nur leicht."],
 	"0.38.408": ["Der Brut-Computer pendelt in der Verteidigung nicht mehr hin und her (raus, zurück zur Mutter, wieder raus alle paar Sekunden): nach einem Rückzug wartet er auf einen klaren Vorteil. Geschützhelfer zählen im Matchprotokoll nicht mehr als Armee."],
 	"0.38.407": ["Träger mit einem Fass an einem vollen Pulverwagen bringen es zum nächsten Wagen mit Platz, statt herumzustehen."],
 	"0.38.406": ["Der Musketier, der zum Betrachter steht, hat wieder die alte Zeichnung."],

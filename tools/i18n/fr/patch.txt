@@ -1,4 +1,5 @@
 # Patch notes in French: <version>#<item> ;; text (items in the order of scripts/patch_notes.gd)
+0.38.409#0 ;; Les Lanceurs de filets ne retiennent plus les gros : la Mère de la Couvée, les pères, la Brute, le Pendule, un grand Serpent de laiton (8 engrenages ou plus) et toute machine massive. Le filet ne fait que les blesser un peu.
 0.38.408#0 ;; L'ordinateur de la Couvée ne fait plus de va-et-vient en défense (sortie, retour vers la Mère, nouvelle sortie toutes les quelques secondes) : après un repli il attend un net avantage. Les servants ne comptent plus comme armée dans le journal.
 0.38.407#0 ;; Les porteurs avec un tonneau près d'un chariot à poudre plein l'apportent au chariot le plus proche qui a de la place, au lieu d'attendre.
 0.38.406#0 ;; Le Mousquetaire debout face à nous reprend son ancien dessin.

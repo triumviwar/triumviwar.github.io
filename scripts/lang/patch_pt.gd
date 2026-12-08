@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.409": ["Os Lançadores de Rede já não prendem os grandes: a Mãe da Ninhada, os pais, o Bruto, o Pêndulo, uma Serpente de Latão grande (8 engrenagens ou mais) e toda máquina maciça. A rede neles só fere um pouco."],
 	"0.38.408": ["O computador da Ninhada não fica mais indo e voltando na defesa (sai, volta para a Mãe, sai de novo a cada poucos segundos): depois de recuar, espera uma vantagem clara antes de sair outra vez. Os Artilheiros auxiliares não contam mais como exército no registro da partida."],
 	"0.38.407": ["Carregadores com um barril junto a uma Carroça de Pólvora cheia levam-no a outra carroça com espaço, a mais próxima primeiro, em vez de ficarem parados."],
 	"0.38.406": ["O Mosqueteiro parado de frente voltou ao desenho antigo (o dono gostava mais)."],

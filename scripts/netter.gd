@@ -34,6 +34,19 @@ static func danger(o: Unit) -> float:
 
 
 ## Is unit o caught (more than a moment left) or about to be (a net flying at it)?
+## Too big for a net (the owner, 2026-12-08): the Brood Mother, the fathers, the Brute, the Pendulum, a big Brass
+## Serpent (BIG_SERPENT gears or more) and anything tagged massive. The Netter never picks them and a net that lands on
+## one only hurts it (no hold).
+const BIG_SERPENT := 8
+const TOO_BIG := ["brood_mother", "brute", "pendulum"]
+
+
+static func too_big(o: Unit) -> bool:
+	if TOO_BIG.has(o.kind) or bool(o.d.get("father", false)) or o.has_tag("massive"):
+		return true
+	return o.kind == "brass_serpent" and BrassSerpent.gears(o).size() >= BIG_SERPENT
+
+
 static func caught(o: Unit) -> bool:
 	return o.net_t > 0.3 or o.nets_in > 0
 
@@ -47,7 +60,7 @@ static func pick(u: Unit, r: float) -> Entity:
 	var bs := -INF
 	var reach := u._range() + u.radius
 	for o in g.units_near(u.position, r):
-		if not g.hostile(o.team, u.team) or o.dead or o.off_field or not u.can_hit(o) or caught(o):
+		if not g.hostile(o.team, u.team) or o.dead or o.off_field or not u.can_hit(o) or caught(o) or too_big(o):
 			continue
 		if not o.is_air() and g.on_high(o.position) and not g.on_high(u.position) and not g.is_visible_to(u.team, o.position):
 			continue
@@ -106,6 +119,9 @@ static func catch(o: Unit, by: Entity, dmg: float) -> void:
 	if o == null or not is_instance_valid(o) or o.dead or o.off_field or o.aboard != null:
 		return
 	var g := o.game
+	if too_big(o):
+		o.take_damage(dmg, by if is_instance_valid(by) else null, Entity.BLOW_RANGED)
+		return
 	var t := float(Defs.NET["time"])
 	var fresh := o.net_t <= 0.0
 	o.net_t = maxf(o.net_t, t)

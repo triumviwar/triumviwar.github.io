@@ -6890,7 +6890,7 @@ func _siege_orders(ground: Array) -> void:
 			if not spots.has(u):
 				spots[u] = _ranged_spot(u, piece, out, flood, spots, gap)
 			var nprey := _siege_prey(u, piece, aimed)
-			if nprey != null and not Netter.caught(nprey):
+			if nprey != null and not Netter.caught(nprey) and not Netter.too_big(nprey):
 				if not (u.order == "attack" and u.order_target == nprey):
 					u.cmd_attack(nprey)
 			elif u.position.distance_to(spots[u]) > 24.0 and (u.order != "move" or u.order_point.distance_to(spots[u]) > 8.0):
@@ -8472,7 +8472,7 @@ func _netter_aim(u: Unit) -> void:
 	var best: Unit = null
 	var bs := 0.0
 	for o in game.units_near(u.position, u._range() + 60.0):
-		if o.dead or o.off_field or o.is_worker() or not o.has_attack() or not game.hostile(o.team, team) or not u.can_hit(o) or Netter.caught(o):
+		if o.dead or o.off_field or o.is_worker() or not o.has_attack() or not game.hostile(o.team, team) or not u.can_hit(o) or Netter.caught(o) or Netter.too_big(o):
 			continue
 		if not game.is_visible_to(team, o.position):
 			continue

@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.409", "items": [
+		"Netters no longer net the big ones: the Brood Mother, the fathers, the Brute, the Pendulum, a big Brass Serpent (8 gears or more) and every massive machine. A net on them only hurts a little.",
+	]},
 	{"v": "0.38.408", "items": [
 		"The Brood computer no longer see-saws its defence (out, back to the Mother, out again every few seconds): after pulling back it waits for a clear edge before going out again. Gun Crewmen are no longer counted as army in the match log.",
 	]},
