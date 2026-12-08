@@ -51,12 +51,15 @@ const UNIT_VALUE := {"musketeer": 60, "cuirassier": 100, "cannon": 170,
 	"clock_soldier": 70, "springer": 100, "pendulum": 200,
 	"raptor": 25, "spitter": 45, "brute": 150,
 	# (rules version 4: the regiments the higher tiers of the buildings raise)
-	"dragoon": 100, "mortar": 145, "netter": 125, "ballista": 150, "tyrant_challenger": 100, "venom_challenger": 150}
+	"dragoon": 100, "mortar": 145, "netter": 125, "ballista": 150, "tyrant_challenger": 100, "venom_challenger": 150,
+	# (rules version 6: the Storm Sire's own creatures)
+	"storm_challenger": 150}
 const UNIT_NAME := {"musketeer": "Musketeers", "cuirassier": "Horsemen", "cannon": "Field Cannons",
 	"clock_soldier": "Clock Soldiers", "springer": "Springers", "pendulum": "Pendulums",
 	"raptor": "Raptors", "spitter": "Spitters", "brute": "Brutes",
 	"dragoon": "Dragoons", "mortar": "Mortars", "netter": "Netters", "ballista": "Spring Ballistas",
-	"tyrant_challenger": "Tyrant Challengers", "venom_challenger": "Venom Challengers"}
+	"tyrant_challenger": "Tyrant Challengers", "venom_challenger": "Venom Challengers",
+	"storm_challenger": "Storm Challengers"}
 ## THE REGIMENTS OF RULES VERSION 4 (docs/world_war_revamp.md): the first three as before, and one more per military
 ## chain's second tier. Where each is raised: WWBuild.CHAINS' "raise" (a region raises only what its buildings raise).
 const REGIMENTS4 := {
@@ -76,6 +79,8 @@ const REGIMENTS4 := {
 		{"id": "tyrants", "name": "Tyrant Challengers", "units": {"tyrant_challenger": 3}},
 		{"id": "venoms", "name": "Venom Challengers", "units": {"venom_challenger": 2}}],
 }
+## (rules version 6, THE BROOD'S LEADERS: the Storm Sire fathers its own regiment; only in a war with the leaders on)
+const REGIMENT_STORM := {"id": "storms", "name": "Storm Challengers", "units": {"storm_challenger": 2}}
 ## The army each side starts with at its capital (worth about 1,300 each).
 const START_ARMY := {"crown": {"musketeer": 12, "cuirassier": 3, "cannon": 2},
 	"clockwork": {"clock_soldier": 12, "springer": 3, "pendulum": 1},
@@ -243,7 +248,11 @@ const EVENT_CHANCE := 0.2
 ## 5 = STAGE 1B (docs/world_war_revamp.md): the start lands measured with 100-war simulations (the Crown's Rio and
 ## Virginia with Palisades in a three-side war, the Brood's Rio against the Crown, the absent Crown's homeland guarded
 ## x2.5). V4 keeps a war of version 4 as it was.
-const RULES_VERSION := 5
+## 6 = THE OWNER'S NOTES (docs/world_war_revamp.md): THE BROOD'S LEADERS walk the map and its armies hatch where they
+## stand (LEADERS), THE CLOCKWORK'S CHAIN (a region cut off from its capital and every Mainspring works badly:
+## CW_LINK). V5 keeps a war of version 5 without them.
+const RULES_VERSION := 6
+const V5 := {"LEADERS": false, "CW_LINK": false}
 const V4 := {"START_THIRD": {"crown": ["lyon", "lisbon"], "clockwork": ["vienna"], "brood": []},
 	"START_TWO": {"brood": {"crown": ["mato_grosso", "minas"]}}, "START_KIT": {"3": {}, "2": {}},
 	"ABSENT_GUARD": {"clockwork": 3.0}}
@@ -256,6 +265,18 @@ const V3 := {"SETTLEMENTS": false, "MOVE_POINTS": 1, "VS": {"brood": {"crown": 1
 ## THE SETTLEMENTS (rules version 4): a switch for the whole system (WWBuild), and how far an army goes in a season.
 ## MOVE_POINTS: a land step costs 1, a sea crossing SEA_MOVE (it ends the march), a battle or a region taken ends it.
 const SETTLEMENTS := true
+## THE BROOD'S LEADERS (rules version 6): the Brood Mother and every Sire are pieces on the map; the Brood's regiments
+## are hatched where they stand (WWBuild.LEADERS). A Sire may LEAD an army (x LEAD_BONUS in battle); while it leads,
+## its creatures can't be hatched. A Sire standing free in a region adds LEADER_GUARD to its guard.
+const LEADERS := true
+const LEAD_BONUS := 1.15
+const LEADER_GUARD := 200
+## THE CLOCKWORK'S CHAIN (rules version 6): a Clockwork region works properly only while an unbroken chain of Clockwork
+## land (by land, not over the sea) joins it to its capital or to a region with a Mainspring. CUT OFF: its income x
+## CW_CUT_INCOME, a construction there goes on only every CW_CUT_BUILD-th season, and no soldiers are raised there.
+const CW_LINK := true
+const CW_CUT_INCOME := 0.4
+const CW_CUT_BUILD := 2
 const MOVE_POINTS := 2
 const SEA_MOVE := 2
 const V1 := {"SEA_HOP": 1, "SUPPLY_STEP": 0.0, "AI_LEADER_REAL": false, "AI_TRUCE": 0.0, "SEATS": false, "FREE_LOSS": 1.0, "START_TWO": {}, "START_THIRD": {"crown": ["lyon"], "clockwork": [], "brood": []}, "AI_BUILD_AT": 1.0, "VS": {}, "SEA_LOSS": {"clockwork": 0.05}, "AI_MARCH": 999999.0, "ABSENT_GUARD": {}, "GUARD": 100, "FREE_GUARD": 250, "UPKEEP_SIDE": {"clockwork": 0.09},
@@ -318,7 +339,7 @@ static func key_regions() -> Array:
 
 
 static func regiment(f: String, id: String) -> Dictionary:
-	for r in REGIMENTS.get(f, []) + REGIMENTS4.get(f, []):
+	for r in REGIMENTS.get(f, []) + REGIMENTS4.get(f, []) + ([REGIMENT_STORM] if f == "brood" else []):
 		if String(r["id"]) == id:
 			return r
 	return {}
@@ -382,6 +403,8 @@ static func value(k: String, rv: int) -> Variant:
 		return V3[k]
 	if rv < 5 and V4.has(k):
 		return V4[k]
+	if rv < 6 and V5.has(k):
+		return V5[k]
 	if _consts.is_empty():
 		_consts = (WWRules as Script).get_script_constant_map()
 	return _consts.get(k, null)

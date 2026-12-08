@@ -62,14 +62,85 @@ static func tile_colour(id: String) -> Color:
 
 
 static func draw(ci: CanvasItem, id: String, c: Vector2, r: float, tile := true, dim := false) -> void:
-	if tile:
+	var tx := rts_tex(id)
+	if tile or tx != null:
 		var bg := tile_colour(id)
 		if dim:
 			bg = bg.darkened(0.55)
 		var rect := Rect2(c - Vector2(r, r), Vector2(r, r) * 2.0)
 		var sb := UiStyle.cached_box(bg.darkened(0.25), bg.lightened(0.35), 2, int(r * 0.3), 0)
 		ci.draw_style_box(sb, rect)
+	if tx != null:
+		# THE RTS's OWN ICON (the owner's note: the same pictures as in a match), inside the tile's frame
+		var k := r * 0.86
+		ci.draw_texture_rect(tx, Rect2(c - Vector2(k, k), Vector2(k, k) * 2.0), false, Color(1, 1, 1, 0.45) if dim else Color.WHITE)
+		return
 	glyph(ci, id, c, r * (0.72 if tile else 1.0), PAPER if not dim else Color(PAPER, 0.45))
+
+
+## THE RTS's ICONS (the owner, 2026-12-06: "the World War UI should show the same unit and building icons as the
+## real-time game"): a world-war id (a chain, a settlement, a regiment, a unit kind, a Brood leader) -> the name of its
+## command-card icon in the match (assets/icons/[<faction>/]<name>.png, as the HUD finds them). Ids with no RTS
+## counterpart (the Crown's Market and Harbour, the Clockwork's Trade Post, the Brood's Egg Bed, the panel signs) keep
+## their drawn glyph.
+const RTS := {
+	# settlements (the hall of each side; the Brood's is its Mother)
+	"town": "town_hall", "clocktower": "clocktower", "swamp": "brood_mother",
+	# the chains
+	"farms": "farm", "barracks": "barracks", "stables": "horse_breeder", "foundry": "foundry", "walls": "wall",
+	"church": "church", "cog_press": "cog_press", "light_works": "movement_works", "heavy_works": "heavy_works",
+	"bastion": "ratchet_turret", "regulator": "regulator", "mainspring": "mainspring", "rootmaw": "rootmaw",
+	"tyrant_sire": "tyrannosaur", "venom_sire": "dilophosaurus", "mound_turtle": "mound_turtle", "mist_bed": "mist_toad",
+	# the regiments (their first unit's portrait)
+	"foot": "musketeer", "horse": "horseman", "guns": "cannon", "dragoons": "dragoon", "mortars": "mortar",
+	"soldiers": "clock_soldier", "springers": "springer", "pendulums": "pendulum", "netters": "netter", "ballistas": "ballista",
+	"raptors": "raptor", "spitters": "spitter", "brutes": "brute", "tyrants": "tyrant_challenger", "venoms": "venom_challenger",
+	"storms": "storm_challenger",
+	# the Brood's leaders (rules version 6)
+	"mother": "brood_mother", "tyrant": "tyrannosaur", "venom": "dilophosaurus", "storm": "pterodactyl",
+	# unit kinds whose portrait has another name
+	"cuirassier": "horseman",
+}
+const UNIT_IDS := ["musketeer", "cannon", "dragoon", "mortar", "clock_soldier", "springer", "pendulum", "netter", "ballista",
+	"raptor", "spitter", "brute", "tyrant_challenger", "venom_challenger", "storm_challenger"]
+static var _tex := {}
+static var rts_on := true             # (false: the drawn glyphs only; the pictures' "before")
+
+
+## The RTS icon for a world-war id, in its side's colour (null: none, the glyph is drawn).
+static func rts_tex(id: String) -> Texture2D:
+	if not rts_on:
+		return null
+	if _tex.has(id):
+		return _tex[id]
+	var name := String(RTS.get(id, id if UNIT_IDS.has(id) else ""))
+	var t: Texture2D = null
+	if name != "":
+		var f := WWBuild.side_of(id)
+		if f == "":
+			f = _side_of_name(id)
+		for path in ["res://assets/icons/%s/%s.png" % [f, name], "res://assets/icons/%s.png" % name,
+				"res://assets/icons/%s.png" % Defs.icon_for(name)]:
+			if f != "" and ResourceLoader.exists(path):
+				t = load(path)
+				break
+		if t == null and f == "clockwork":
+			t = CwArt.icon(name)          # (the Clockwork pieces drawn in code in the match too)
+		if t != null and f != "":
+			t = TeamIcon.of_faction(t, f)
+	_tex[id] = t
+	return t
+
+
+## The side of a regiment, a unit kind or a leader ("" for none).
+static func _side_of_name(id: String) -> String:
+	if WWBuild.LEADERS.has(id):
+		return "brood"
+	for f in WWRules.REGIMENTS4:
+		for r in WWRules.REGIMENTS4[f] + ([WWRules.REGIMENT_STORM] if f == "brood" else []):
+			if String(r["id"]) == id or (r["units"] as Dictionary).has(id):
+				return f
+	return ""
 
 
 static func _gear(ci: CanvasItem, c: Vector2, r: float, col: Color, teeth := 8, hole := 0.35) -> void:

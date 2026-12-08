@@ -9,6 +9,7 @@ extends Control
 var map: WWMap
 var reach := {}                     # the chosen army's range (WWWar.reach), set by the page
 var hidden_for := ""                # the side looking at the map (an army under a Mist Toad fog shows "?" to others)
+var walk_leader := ""               # (rules version 6) the Brood leader being walked: reach is its range
 var _t := 0.0
 
 
@@ -39,12 +40,25 @@ func _draw() -> void:
 			if p.x < -40 or p.y < -40 or p.x > size.x + 40 or p.y > size.y + 40:
 				continue
 			_settlement(w, rid, p, zoom_k, font)
+	# THE CLOCKWORK'S CHAIN (rules version 6): a region cut off from its capital and every Mainspring
+	for rid in w.cut_regions("clockwork"):
+		_cut_mark(map.town_screen(rid))
 	# the movement range
 	if not reach.is_empty():
 		_range(w, font)
 	# the armies
 	for a in w.d["armies"].values():
 		_banner(w, a, font, pc)
+	# THE BROOD'S LEADERS (rules version 6): the Mother and the Sires as pieces (free: by the town; leading: on the banner)
+	if w.has_leaders("brood"):
+		var by_place := {}
+		for l in w.leaders_of("brood"):
+			var aid := String(l.get("army", ""))
+			var key := ("a:" + aid) if aid != "" else ("r:" + String(l["at"]))
+			var k := int(by_place.get(key, 0))
+			by_place[key] = k + 1
+			var base := map.army_screen(w.army(aid)) + Vector2(-16, -26) if aid != "" else map.town_screen(String(l["at"])) + Vector2(14, 10)
+			_leader_piece(w, l, base + Vector2(k * 15, 0), font)
 
 
 func _settlement(w: WWWar, rid: String, p: Vector2, zoom_k: float, font: Font) -> void:
@@ -77,6 +91,9 @@ func _settlement(w: WWWar, rid: String, p: Vector2, zoom_k: float, font: Font) -
 
 func _range(w: WWWar, font: Font) -> void:
 	var a := w.army(map.selected_army)
+	if a.is_empty() and walk_leader != "" and not w.leader(walk_leader).is_empty():
+		_leader_range(w, w.leader(walk_leader), font)
+		return
 	if a.is_empty():
 		return
 	# the target under the pointer (or the chosen region)
@@ -186,3 +203,67 @@ func _star(c: Vector2, r: float) -> void:
 		var ang := -PI / 2 + i * PI / 5
 		pts.append(c + Vector2(cos(ang), sin(ang)) * (r if i % 2 == 0 else r * 0.45))
 	draw_colored_polygon(pts, Color(1, 0.85, 0.3))
+
+
+## A Brood leader as a piece: its RTS portrait in a disc, its tier as pips, a gold ring while it may still walk.
+func _leader_piece(w: WWWar, l: Dictionary, c: Vector2, font: Font) -> void:
+	if c.x < -30 or c.y < -30 or c.x > size.x + 30 or c.y > size.y + 30:
+		return
+	var r := 8.5 if Settings.pc() else 10.0
+	var col: Color = ColourAccess.faction("brood", WWRules.COLOUR["brood"])
+	draw_circle(c + Vector2(2, 2), r, Color(0, 0, 0, 0.35))
+	draw_circle(c, r, col.darkened(0.45))
+	var tx := WWIcons.rts_tex(String(l["kind"]))
+	if tx != null:
+		draw_texture_rect(tx, Rect2(c - Vector2(r, r) * 0.9, Vector2(r, r) * 1.8), false)
+	var ring := Color(0.1, 0.08, 0.06)
+	var may := w.current() == "brood" and w.is_human("brood") and String(l.get("army", "")) == "" and int(l.get("mp", 0)) > 0
+	if String(l["id"]) == walk_leader:
+		ring = Color.WHITE
+	elif may:
+		ring = Color(1, 0.85, 0.25, 0.55 + 0.4 * sin(_t * 3.0))
+	draw_arc(c, r, 0, TAU, 20, ring, 2.0, true)
+	for i in int(l.get("t", 1)):
+		draw_circle(c + Vector2(-r * 0.6 + i * 4.0, r + 2.5), 1.5, Color(1, 0.85, 0.35))
+	if not (l.get("grow", {}) as Dictionary).is_empty():
+		WWIcons.glyph(self, "build", c + Vector2(r * 0.8, -r * 0.8), 4.0, Color(1, 0.9, 0.6))
+
+
+## A region of the Clockwork cut off from its chain: a gear with a red stroke through it.
+func _cut_mark(p: Vector2) -> void:
+	if p.x < -20 or p.y < -20 or p.x > size.x + 20 or p.y > size.y + 20:
+		return
+	var c := p + Vector2(12, -12)
+	draw_circle(c, 7.5, Color(0.12, 0.08, 0.06, 0.9))
+	WWIcons.glyph(self, "cog_press", c, 6.0, Color(0.85, 0.7, 0.45))
+	draw_arc(c, 7.5, 0, TAU, 16, Color(0.9, 0.2, 0.15), 1.8, true)
+	draw_line(c + Vector2(-5.5, 5.5), c + Vector2(5.5, -5.5), Color(0.95, 0.2, 0.15), 2.2, true)
+
+
+## The walking leader's range: each region with its steps, the route to the one under the pointer.
+func _leader_range(w: WWWar, l: Dictionary, font: Font) -> void:
+	var hover := ""
+	var mp := get_local_mouse_position()
+	if Rect2(Vector2.ZERO, size).has_point(mp):
+		var rid := map.region_at(map.to_mapp(mp))
+		if reach.has(rid):
+			hover = rid
+	if hover == "" and reach.has(map.selected_region):
+		hover = map.selected_region
+	for rid in reach:
+		var c := map.town_screen(rid) + Vector2(10, -16)
+		var col := Color(0.25, 0.6, 0.9) if bool(reach[rid]["sea"]) else Color(0.3, 0.7, 0.3)
+		draw_circle(c, 8.0, Color(col, 0.9))
+		draw_arc(c, 8.0, 0, TAU, 16, Color(0.1, 0.08, 0.06), 1.2, true)
+		var s := str(int(reach[rid]["cost"]))
+		var sw := font.get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, 11).x
+		draw_string(font, c + Vector2(-sw * 0.5, 4), s, HORIZONTAL_ALIGNMENT_LEFT, -1, 11, Color.WHITE)
+	if hover != "":
+		var path: Array = [hover]
+		while reach.has(String(path[0])) and String(reach[String(path[0])]["prev"]) != String(l["at"]):
+			path.push_front(String(reach[String(path[0])]["prev"]))
+		var prev := map.town_screen(String(l["at"]))
+		for i in path.size():
+			var nxt := map.town_screen(String(path[i]))
+			_arrow(prev, nxt, Color(0.6, 1, 0.5, 0.95), i == path.size() - 1)
+			prev = nxt

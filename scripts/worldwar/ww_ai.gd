@@ -15,8 +15,14 @@ static func step(w: WWWar) -> Dictionary:
 	var margin := w.numf("AI_MARGIN", lvl, null, 1.25)
 	var st: Dictionary = w.d.get("ai_turn", {})
 	if int(st.get("s", -1)) != int(w.d["season"]) or String(st.get("f", "")) != f:
-		st = {"s": int(w.d["season"]), "f": f, "phase": 0, "done": []}
+		st = {"s": int(w.d["season"]), "f": f, "phase": -1 if w.has_leaders(f) else 0, "done": [], "ldone": []}
 		w.d["ai_turn"] = st
+	# 0. (rules version 6) the Brood's Mother and Sires: hatch a missing Sire, lead or leave an army, grow, walk
+	if int(st["phase"]) == -1:
+		var lo := _leaders_one(w, f, st)
+		if not lo.is_empty():
+			return lo
+		st["phase"] = 0
 	# 1. an army big enough for its lands first, then buildings, then more soldiers with what is left
 	if int(st["phase"]) == 0:
 		var want := w.numf("AI_WANT_BASE") + w.numf("AI_WANT_REGION") * w.regions_of(f).size()
@@ -219,6 +225,7 @@ static func _target(w: WWWar, a: Dictionary, margin: float) -> String:
 	# THE MARCH ON A CAPITAL: a big army (AI_MARCH and more) later in the war heads for the nearest enemy capital
 	var march := mine >= w.numf("AI_MARCH") and int(w.d["season"]) >= int(w.numf("AI_MARCH_FROM"))
 	var cd := _capital_dist(w, f) if march else {}
+	var linked := w.linked(f) if f == "clockwork" and w.link_on() else {}
 	for m in w.moves_for(String(a["id"])):
 		var to := String(m["to"])
 		var own := w.owner(to)
@@ -265,6 +272,12 @@ static func _target(w: WWWar, a: Dictionary, margin: float) -> String:
 						and w.capital(own) != to:
 					score -= w.numf("AI_TRUCE")          # (THE COALITION: while one side runs ahead, the others leave each other be)
 			score -= climate * 8.0
+			# THE CLOCKWORK'S CHAIN (rules version 6): land joined to its chain by land, or that joins a cut-off piece
+			if f == "clockwork" and w.link_on() and (own == "" or w.capital(own) != to):
+				if not _joins(WWRules.land_nb(to), linked):
+					score -= 2.5
+				if WWRules.land_nb(to).any(func(n) -> bool: return w.owner(n) == f and not linked.has(n)):
+					score += 2.0
 			if march and int(cd.get(to, 99)) < int(cd.get(at, 99)):
 				score += 2.0
 			if bool(m["sea"]):
@@ -343,7 +356,7 @@ const SPECIAL := {"crown": "harbour", "clockwork": "mainspring", "brood": "mist_
 ## The army each side aims for (share of its worth by regiment): the computer raises what it lacks most.
 const MIX := {"crown": {"foot": 0.5, "horse": 0.18, "guns": 0.2, "dragoons": 0.06, "mortars": 0.06},
 	"clockwork": {"soldiers": 0.42, "springers": 0.15, "pendulums": 0.25, "netters": 0.06, "ballistas": 0.12},
-	"brood": {"raptors": 0.38, "spitters": 0.3, "brutes": 0.16, "tyrants": 0.1, "venoms": 0.06}}
+	"brood": {"raptors": 0.36, "spitters": 0.28, "brutes": 0.16, "tyrants": 0.1, "venoms": 0.06, "storms": 0.04}}
 
 
 ## One construction: the best thing to build in any region of its own with nothing under way.
@@ -383,6 +396,8 @@ static func _build_one4(w: WWWar, f: String) -> Dictionary:
 				sc = 3.0          # (a place to raise soldiers near the front)
 			cands[m] = sc
 		cands[SPECIAL[f]] = 0.8
+		if w.cut_off(rid):
+			cands[SPECIAL[f]] = 5.0 + worth          # (a Mainspring joins a region cut off from the chain again)
 		cands[WWBuild.main_id(f)] = (2.5 + worth) if full else 0.6 + worth * 0.3
 		for b in cands:
 			if w.build_problem(rid, b) != "":
@@ -431,7 +446,7 @@ static func _recruit_one4(w: WWWar, f: String, keep_at := -1) -> Dictionary:
 		var keep := 150 if _threat(w, rid, f) > _defence_here(w, rid, f) else 350
 		if keep_at >= 0:
 			keep = keep_at
-		for g in WWBuild.raises(w.d["regions"][rid], f):
+		for g in w.raises_at(rid, f):
 			if w.recruit_problem(rid, g) != "" or w.gold(f) - w.recruit_cost(rid, g) < keep:
 				continue
 			var lack := float(MIX[f].get(g, 0.05)) - float(have.get(g, 0.0)) / total
@@ -444,3 +459,91 @@ static func _recruit_one4(w: WWWar, f: String, keep_at := -1) -> Dictionary:
 		return {}
 	w.recruit(best, best_g)
 	return {"kind": "recruit", "region": best, "regiment": best_g}
+
+
+
+static func _joins(regions: Array, linked: Dictionary) -> bool:
+	for n in regions:
+		if linked.has(n):
+			return true
+	return false
+
+
+# ------------------------------------------------------------------ the Brood's leaders (rules version 6)
+
+## One order for the Brood's Mother and Sires, or {}: a missing Sire hatched at the Mother, a Sire leaving an army back
+## home, a Sire leading the big march, a Sire grown, a free Sire walked to where the Brood gathers its armies.
+static func _leaders_one(w: WWWar, f: String, st: Dictionary) -> Dictionary:
+	var season := int(w.d["season"])
+	# a missing Sire (killed, or the Storm Sire later on)
+	for kind in ["tyrant", "venom", "storm"]:
+		var want_gold := WWBuild.LEADER_HATCH + (500 if kind == "storm" else 150)
+		if kind == "storm" and season < 8:
+			continue
+		if w.hatch_leader_problem(kind) == "" and w.gold(f) >= want_gold:
+			var nl := w.hatch_leader(kind)
+			return {"kind": "leader", "what": "hatch", "leader": String(nl["id"])}
+	var done: Array = st["ldone"]
+	var big := 0
+	for a in w.armies_of(f):
+		big = maxi(big, w.army_value(a))
+	for l in w.leaders_of(f):
+		var lid := String(l["id"])
+		if done.has(lid):
+			continue
+		done.append(lid)
+		var aid := String(l.get("army", ""))
+		# leading: it comes home when its army is no longer the big march
+		if aid != "":
+			var a := w.army(aid)
+			if not a.is_empty() and w.army_value(a) < w.numf("AI_MARCH") * 0.6 and w.unlead_problem(lid) == "":
+				w.unlead(lid)
+				return {"kind": "leader", "what": "unlead", "leader": lid}
+			continue
+		if String(l["kind"]) == "mother":
+			if season >= 10 and w.leader_grow_problem(lid) == "" and w.gold(f) >= w.leader_grow_cost(lid) + 500:
+				w.leader_grow(lid)
+				return {"kind": "leader", "what": "grow", "leader": lid}
+			continue
+		# THE OWNER'S OPTION: a Sire leads the big march (only while another fighting Sire stays free to hatch)
+		if season >= int(w.numf("AI_MARCH_FROM")) and w.leaders_leading_any(f).is_empty():
+			var others: Array = w.leaders_of(f).filter(func(x) -> bool: return String(x["id"]) != lid and String(x["kind"]) != "mother" and String(x.get("army", "")) == "")
+			for a in w.armies_at(String(l["at"]), f):
+				if w.army_value(a) >= w.numf("AI_MARCH") and w.army_value(a) >= big and not others.is_empty() and w.lead_problem(lid, String(a["id"])) == "":
+					w.lead(lid, String(a["id"]))
+					return {"kind": "leader", "what": "lead", "leader": lid, "army": String(a["id"])}
+		# grow: one more regiment a season and the new kinds
+		if season >= 6 and w.leader_grow_problem(lid) == "" and w.gold(f) >= w.leader_grow_cost(lid) + 350:
+			w.leader_grow(lid)
+			return {"kind": "leader", "what": "grow", "leader": lid}
+		# walk toward the front: a safe region of its own near the enemy, where its armies gather
+		var to := _leader_spot(w, f, l)
+		if to != "" and w.leader_move(lid, to):
+			return {"kind": "leader", "what": "walk", "leader": lid, "to": to}
+	return {}
+
+
+## Where a free Sire walks this season ("" = it stays): the own region in its range (or where it stands) nearest the
+## enemy that is safe (no enemy next door stronger than what holds it), more so where the Brood's armies stand.
+static func _leader_spot(w: WWWar, f: String, l: Dictionary) -> String:
+	var at := String(l["at"])
+	var ed := _enemy_dist(w, f)
+	var best := at
+	var best_s := _spot_score(w, f, at, ed)
+	for rid in w.leader_reach(String(l["id"])):
+		var sc := _spot_score(w, f, rid, ed)
+		if sc > best_s + 0.5:
+			best_s = sc
+			best = rid
+	return "" if best == at else best
+
+
+static func _spot_score(w: WWWar, f: String, rid: String, ed: Dictionary) -> float:
+	var sc := -float(ed.get(rid, 9))
+	if _threat(w, rid, f) > _defence_here(w, rid, f) * 0.9:
+		sc -= 10.0          # (a Sire left alone where the enemy is stronger is killed)
+	for a in w.armies_at(rid, f):
+		sc += minf(3.0, w.army_value(a) / 800.0)
+	if rid == w.capital(f):
+		sc += 0.5
+	return sc

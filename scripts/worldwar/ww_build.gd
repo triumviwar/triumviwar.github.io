@@ -110,9 +110,9 @@ const CHAINS := {
 			{"name": "Escapement Hall", "cost": 350, "turns": 2, "calm": 18, "defence": 200},
 			{"name": "Grand Governor", "cost": 700, "turns": 3, "calm": 28, "defence": 300}]},
 		{"id": "mainspring", "cat": "special", "tiers": [
-			{"name": "Mainspring", "cost": 200, "turns": 1, "mend": 0.1, "norust": true},
-			{"name": "Spring Vault", "cost": 400, "turns": 2, "mend": 0.15, "norust": true, "upkeep": 0.1},
-			{"name": "Great Spring", "cost": 700, "turns": 3, "mend": 0.2, "norust": true, "upkeep": 0.2}]},
+			{"name": "Mainspring", "cost": 200, "turns": 1, "mend": 0.1, "norust": true, "source": true},
+			{"name": "Spring Vault", "cost": 400, "turns": 2, "mend": 0.15, "norust": true, "upkeep": 0.1, "source": true},
+			{"name": "Great Spring", "cost": 700, "turns": 3, "mend": 0.2, "norust": true, "upkeep": 0.2, "source": true}]},
 	],
 	"brood": [
 		{"id": "rootmaw", "cat": "eco", "biomes": ["temperate", "wet", "jungle", "desert"], "tiers": [
@@ -151,6 +151,33 @@ const CAPITAL_BUILT := {
 }
 ## The other start regions (and the extra ones of a three- or two-side war) hold one of these (by the side, then worth).
 const START_BUILT := {"crown": ["farms", 1], "clockwork": ["cog_press", 1], "brood": ["rootmaw", 1]}
+
+## THE BROOD'S LEADERS (rules version 6, WWRules.LEADERS; docs/world_war_revamp.md): the Brood Mother and the Sires are
+## PIECES that walk the map through the Brood's own land. The Brood's regiments are hatched WHERE THEY STAND: the Mother
+## the basics (Raptors), each Sire its own kind. A leader has a tier (1-3) like a building: it hatches "n" regiments a
+## season, more kinds at tier 2, 15% cheaper at tier 3. "unit": the skirmish unit it is (its portrait; a Sire leading
+## an army fights in FIGHT IT). One of each kind; the Mother and the Tyrant and Venom Sires from the start, the Storm
+## Sire is hatched at the Mother (LEADER_HATCH), as is a Sire that was killed.
+const LEADERS := {
+	"mother": {"unit": "brood_mother", "names": ["Brood Mother", "Great Mother", "Brood Queen"],
+		"raise": [["raptors"], ["raptors"], ["raptors"]]},
+	"tyrant": {"unit": "tyrannosaur", "names": ["Tyrant Sire", "Old Tyrant", "Ancient Tyrant"],
+		"raise": [["raptors", "brutes"], ["raptors", "brutes", "tyrants"], ["raptors", "brutes", "tyrants"]]},
+	"venom": {"unit": "dilophosaurus", "names": ["Venom Sire", "Old Venom", "Ancient Venom"],
+		"raise": [["spitters"], ["spitters", "venoms"], ["spitters", "venoms"]]},
+	"storm": {"unit": "pterodactyl", "names": ["Storm Sire", "Old Storm", "Ancient Storm"],
+		"raise": [["storms"], ["storms"], ["storms"]]},
+}
+const LEADER_ORDER := ["mother", "tyrant", "venom", "storm"]
+const LEADER_START := ["mother", "tyrant", "venom"]
+## A leader growing to tier n: [gold, seasons] (index = the tier it becomes); a new Sire hatched at the Mother.
+const LEADER_COST := [[0, 0], [0, 0], [400, 2], [700, 3]]
+const LEADER_HATCH := 300
+const LEADER_CHEAP := 0.15                              # regiments hatched by a tier-3 leader cost this much less
+## The Brood's chains that are NOT built in a war with the leaders (the Sires walk instead of rooting for good).
+const WALKING := ["tyrant_sire", "venom_sire"]
+## ...and what its capital holds then (its Sires stand there as pieces).
+const CAPITAL_BUILT_LEADERS := [["rootmaw", 1], ["egg_bed", 1]]
 
 ## SIEGE: an army's guns break walls. The DEFENCE that buildings give is counted x (1 - SIEGE_K x the share of the
 ## attacking army's worth in siege units), never under SIEGE_FLOOR of it.
@@ -323,3 +350,24 @@ static func storm_mult(reg: Dictionary, f: String) -> float:
 		if td.has("storm"):
 			m = minf(m, float(td["storm"]))
 	return m
+
+
+# ------------------------------------------------------------------ the Brood's leaders (rules version 6)
+
+static func leader_name(kind: String, t: int) -> String:
+	return String((LEADERS.get(kind, {}).get("names", [kind, kind, kind]) as Array)[clampi(t, 1, 3) - 1])
+
+
+## The regiments a leader of this kind and tier hatches.
+static func leader_raise(kind: String, t: int) -> Array:
+	var r: Array = LEADERS.get(kind, {}).get("raise", [])
+	return r[clampi(t, 1, 3) - 1] if not r.is_empty() else []
+
+
+## The leader that hatches a regiment: [kind, the tier it needs] (["", 0]: none; the Sire first, the Mother last).
+static func leader_for(reg_id: String) -> Array:
+	for kind in ["tyrant", "venom", "storm", "mother"]:
+		for t in [1, 2, 3]:
+			if leader_raise(kind, t).has(reg_id):
+				return [kind, t]
+	return ["", 0]

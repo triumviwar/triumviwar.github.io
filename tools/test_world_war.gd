@@ -48,6 +48,9 @@ func _run() -> void:
 	await _fight_it()
 	await _menu()
 	_settlements()
+	_leaders()
+	_cw_chain()
+	_rts_icons()
 	await _settlements_page()
 	_texts()
 	WWWar.delete_war("test_war")
@@ -686,7 +689,8 @@ func _settlements() -> void:
 	check("a new war has the settlements (rules version 4)", w.settled() and int(w.d["rv"]) == WWRules.RULES_VERSION and WWRules.RULES_VERSION >= 4, w.d["rv"])
 	var rome: Dictionary = w.d["regions"]["rome"]
 	check("Rome starts a City (tier 3) with its Barracks, Horse Breeder, Foundry and Farms: all four slots", w.tier("rome") == WWBuild.CAPITAL_TIER["crown"] and WWBuild.has(rome, "barracks") == 1 and WWBuild.has(rome, "farms") == 1 and (rome["slots"] as Array).size() == WWBuild.slots_for(w.tier("rome")), rome)
-	check("the other capitals a tier 3 with their military buildings", w.tier("nuremberg") == 3 and WWBuild.has(w.d["regions"]["nuremberg"], "heavy_works") == 1 and WWBuild.has(w.d["regions"]["amazon"], "tyrant_sire") >= 1, [w.tier("nuremberg"), w.tier("amazon")])
+	# (rules version 6: the Brood's Sires stand at the Amazon as pieces, not as rooted buildings)
+	check("the other capitals a tier 3 with their military buildings (the Brood's Sires as pieces)", w.tier("nuremberg") == 3 and WWBuild.has(w.d["regions"]["nuremberg"], "heavy_works") == 1 and w.tier("amazon") == 3 and not w.leader_by_kind("brood", "tyrant").is_empty(), [w.tier("nuremberg"), w.tier("amazon")])
 	check("free land has a settlement of its worth", w.tier("paris") >= 1 and (w.d["regions"]["paris"]["slots"] as Array).is_empty(), w.d["regions"]["paris"])
 	_turn_of(w, "crown")
 	w.d["factions"]["crown"]["gold"] = 5000
@@ -846,6 +850,9 @@ func _texts() -> void:
 			keys[nm] = true
 	for k in WWBuild.CAT_NAME.values():
 		keys[k] = true
+	for kind in WWBuild.LEADERS:          # (rules version 6: the Brood's leaders)
+		for nm in WWBuild.LEADERS[kind]["names"]:
+			keys[nm] = true
 	for it in WWPage.HELP:
 		keys[it[0]] = true
 		keys[it[1]] = true
@@ -858,4 +865,139 @@ func _texts() -> void:
 		for lang in ["pt", "es"]:
 			if not Loc.table(lang).has(k) and not miss.has(k):
 				miss.append(k)
-	check("every text of the mode has pt and es (%d texts)" % keys.size(), miss.is_empty(), miss.slice(0, 12))
+	check("every text of the mode has pt and es (%d texts)" % keys.size(), miss.is_empty(), miss.slice(0, 80))
+
+
+
+## THE BROOD'S LEADERS (rules version 6, the owner's notes 2026-12-06): the Mother and every Sire walk the map, the
+## Brood's regiments hatch where they stand, a Sire sent to lead an army can't father its creatures meanwhile.
+func _leaders() -> void:
+	var w := _war()
+	_turn_of(w, "brood")
+	var kinds: Array = w.leaders_of("brood").map(func(l) -> String: return String(l["kind"]))
+	kinds.sort()
+	check("leaders: the Brood Mother and the Tyrant and Venom Sires stand at the Amazon", kinds == ["mother", "tyrant", "venom"] and w.leaders_of("brood").all(func(l) -> bool: return String(l["at"]) == "amazon"), kinds)
+	check("leaders: no rooted Sire buildings, and none can be built", WWBuild.has(w.d["regions"]["amazon"], "tyrant_sire") == 0 and w.build_problem("amazon", "tyrant_sire") != "" and not w.chains("brood").any(func(c) -> bool: return String(c["id"]) == "venom_sire"), w.build_problem("amazon", "tyrant_sire"))
+	var ra := w.raises_at("amazon", "brood")
+	check("leaders: at the Amazon the Mother hatches Raptors, the Tyrant Brutes, the Venom Spitters", ra.has("raptors") and ra.has("brutes") and ra.has("spitters") and not ra.has("storms"), ra.keys())
+	var ty := w.leader_by_kind("brood", "tyrant")
+	var rc := w.leader_reach(String(ty["id"]))
+	var dest := ""
+	for r in rc:
+		if WWRules.land_nb("amazon").has(r):
+			dest = String(r)
+			break
+	check("leaders: a Sire walks only through the Brood's own land", dest != "" and rc.keys().all(func(r) -> bool: return w.owner(String(r)) == "brood"), rc.keys())
+	w.leader_move(String(ty["id"]), dest)
+	var rd := w.raises_at(dest, "brood")
+	check("leaders: the Tyrant Sire hatches where it walked, and no longer at the Amazon", rd.has("raptors") and rd.has("brutes") and not w.raises_at("amazon", "brood").has("brutes"), [dest, rd.keys()])
+	w.d["factions"]["brood"]["gold"] = 5000
+	var reg := w.recruit(dest, "brutes")
+	check("leaders: a regiment hatched by a Sire (one a season at its first tier)", not reg.is_empty() and w.recruit_problem(dest, "raptors") != "", w.recruit_problem(dest, "raptors"))
+	# the owner's option: a Sire leads an army; its line waits
+	var ve := w.leader_by_kind("brood", "venom")
+	var home: Dictionary = w.armies_at("amazon", "brood")[0]
+	var b := {"att": String(home["id"]), "region": "para", "att_f": "brood", "def_f": "", "defs": []}
+	var before := float(w.strengths(b)["att"])
+	check("leaders: the Mother never leads an attack", w.lead_problem(String(w.leader_by_kind("brood", "mother")["id"]), String(home["id"])) != "", "")
+	check("leaders: the Venom Sire leads the army at the Amazon", w.lead(String(ve["id"]), String(home["id"])), w.lead_problem(String(ve["id"]), String(home["id"])))
+	check("leaders: a Sire leading an army: +15% strength", absf(float(w.strengths(b)["att"]) - before * w.numf("LEAD_BONUS")) < 1.0, [before, w.strengths(b)["att"]])
+	check("leaders: while the Venom Sire leads, no Spitters can be hatched (and says why)", not w.raises_at("amazon", "brood").has("spitters") and w.recruit_problem("amazon", "spitters").contains("leading"), w.recruit_problem("amazon", "spitters"))
+	var w2 := WWWar.from_dict(JSON.parse_string(JSON.stringify(w.d)))
+	check("leaders: saved and loaded, the Sire still leads its army", String(w2.leader(String(ve["id"])).get("army", "")) == String(home["id"]) and int(w2.leader(String(ve["id"]))["t"]) == 1, w2.d.get("leaders"))
+	check("leaders: back in its own land the Sire leaves the army, and its creatures hatch again", w.unlead(String(ve["id"])) and w.raises_at("amazon", "brood").has("spitters"), "")
+	w.lead(String(ve["id"]), String(home["id"]))
+	w.remove_army(String(home["id"]))
+	check("leaders: a Sire falls with the army it led", w.leader_by_kind("brood", "venom").is_empty(), "")
+	check("leaders: a new Venom Sire hatched at the Mother (one of each kind)", not w.hatch_leader("venom").is_empty() and w.hatch_leader_problem("venom") != "", w.hatch_leader_problem("venom"))
+	check("leaders: the Storm Sire can be hatched, then fathers Storm Challengers", not w.hatch_leader("storm").is_empty() and WWBuild.leader_raise("storm", 1).has("storms"), "")
+	var ty2 := w.leader_by_kind("brood", "tyrant")
+	check("leaders: a Sire grows (a season's wait, the new kinds at its second tier)", w.leader_grow(String(ty2["id"])) and WWBuild.leader_raise("tyrant", 2).has("tyrants"), w.leader_grow_problem(String(ty2["id"])))
+	# the Mother walks: the capital goes with her, its guard waits until she roots
+	var mo := w.leader_by_kind("brood", "mother")
+	var mr := w.leader_reach(String(mo["id"]))
+	var md := String(mr.keys()[0]) if not mr.is_empty() else ""
+	w.leader_move(String(mo["id"]), md)
+	check("leaders: the Brood Mother walks and her region is the Brood's capital (no guard until she roots)", md != "" and w.capital("brood") == md and w.capital_guard("brood") == 0.0, [md, w.capital("brood")])
+	# a region with a free Sire falls: the Sire is killed
+	var at := String(w.leader_by_kind("brood", "tyrant")["at"])
+	w._take(at, "crown")
+	check("leaders: a Sire standing free in a region that falls is killed", w.leader_by_kind("brood", "tyrant").is_empty() or at == w.capital("brood"), at)
+	# older wars: no leaders
+	var old := _war({"crown": "normal", "clockwork": "normal", "brood": "normal"}, {"rv": 5})
+	check("leaders: a war of rules version 5 keeps its rooted Sires and no pieces", not old.has_leaders("brood") and WWBuild.has(old.d["regions"]["amazon"], "tyrant_sire") == 1, old.d.get("leaders"))
+	# the computer: it hatches, walks and uses its Sires
+	var cw := _war()
+	var away := false
+	var lead := false
+	for _s in 64:
+		WWAI.play_turn(cw)
+		if cw.current() == "brood":
+			for l in cw.leaders_of("brood"):
+				away = away or (String(l["kind"]) != "mother" and String(l["at"]) != cw.capital("brood"))
+				lead = lead or String(l.get("army", "")) != ""
+		cw.end_turn()
+		if String(cw.d["winner"]) != "":
+			break
+	var ks: Array = cw.leaders_of("brood").map(func(l) -> String: return String(l["kind"]))
+	check("leaders: the computer walks its Sires out to its armies and keeps hatching", away and cw.armies_of("brood").size() > 0 and ks.has("mother"), [away, lead, ks, cw.armies_of("brood").size()])
+
+
+## THE CLOCKWORK'S CHAIN (rules version 6, the owner's notes): a region cut off from Nuremberg and every Mainspring
+## earns little, builds at half speed and raises no soldiers.
+func _cw_chain() -> void:
+	var w := _war()
+	check("chain: a new war has no region of the Clockwork cut off", w.cut_regions("clockwork").is_empty() and w.link_on(), w.cut_regions("clockwork"))
+	# a region far away, joined only by sea
+	var far := "egypt"
+	w.d["regions"][far]["owner"] = "clockwork"
+	w.d["regions"][far]["slots"] = [{"b": "light_works", "t": 1}]
+	w.d["regions"][far]["cons"] = {}
+	check("chain: a Clockwork region with no land chain to Nuremberg is cut off", w.cut_off(far) and w.cut_regions("clockwork").has(far), w.linked("clockwork").keys())
+	var cut_inc := w.region_income(far, "clockwork")
+	w.d["tune"]["CW_LINK"] = 0
+	var full := w.region_income(far, "clockwork")
+	w.d["tune"].erase("CW_LINK")
+	check("chain: cut off, it earns 40% of its gold", absf(cut_inc - full * w.numf("CW_CUT_INCOME")) < 0.5, [cut_inc, full])
+	_turn_of(w, "clockwork")
+	w.d["factions"]["clockwork"]["gold"] = 5000
+	check("chain: cut off, no soldiers are raised there (and the card says why)", w.recruit_problem(far, "soldiers").contains("cut off") and not w.is_muster(far, "clockwork"), w.recruit_problem(far, "soldiers"))
+	w.d["regions"][far]["cons"] = {"b": "cog_press", "t": 1, "left": 2}
+	w.d["season"] = 1
+	w._constructions("clockwork", [])
+	var l1 := int(w.d["regions"][far]["cons"]["left"])
+	w.d["season"] = 2
+	w._constructions("clockwork", [])
+	check("chain: cut off, the work goes on only every other season", l1 == 2 and int(w.d["regions"][far].get("cons", {}).get("left", 0)) == 1, [l1, w.d["regions"][far].get("cons")])
+	check("chain: the turn summary names the cut-off regions", (w.d["summary"].get("cut", []) as Array).has(far), w.d["summary"].get("cut"))
+	# the computer builds a Mainspring there
+	w.d["regions"][far]["cons"] = {}
+	var built := ""
+	for _i in 4:
+		var r := WWAI._build_one4(w, "clockwork")
+		if String(r.get("region", "")) == far:
+			built = String(r.get("build", ""))
+			break
+	check("chain: the computer builds a Mainspring in its cut-off region", built == "mainspring", built)
+	(w.d["regions"][far]["slots"] as Array).append({"b": "mainspring", "t": 1})
+	check("chain: a Mainspring joins it again (a source of its own)", not w.cut_off(far) and w.recruit_problem(far, "soldiers") == "", w.recruit_problem(far, "soldiers"))
+	var old := _war({"crown": "normal", "clockwork": "normal", "brood": "normal"}, {"rv": 5})
+	old.d["regions"][far]["owner"] = "clockwork"
+	check("chain: a war of rules version 5 has no chain", not old.cut_off(far) and not old.link_on(), "")
+
+
+## THE RTS's ICONS (the owner's notes): the world war shows the match's own card icons for buildings, units and leaders.
+func _rts_icons() -> void:
+	var miss: Array = []
+	for id in ["town", "clocktower", "swamp", "farms", "barracks", "stables", "foundry", "walls", "church", "cog_press",
+			"light_works", "heavy_works", "bastion", "regulator", "mainspring", "rootmaw", "mound_turtle", "mist_bed",
+			"mother", "tyrant", "venom", "storm"]:
+		if WWIcons.rts_tex(id) == null:
+			miss.append(id)
+	for f in WWRules.REGIMENTS4:
+		for r in WWRules.REGIMENTS4[f] + ([WWRules.REGIMENT_STORM] if f == "brood" else []):
+			if WWIcons.rts_tex(String(r["id"])) == null:
+				miss.append(String(r["id"]))
+	check("icons: every settlement, chain with an RTS counterpart, regiment and leader shows the RTS icon", miss.is_empty(), miss)
+	var bt := WWIcons.rts_tex("barracks")
+	check("icons: the Barracks is the match's Barracks icon, a regiment its unit's portrait", bt != null and (bt.resource_path.contains("barracks") or bt.resource_path == "") and WWIcons.rts_tex("market") == null, bt.resource_path if bt else "")

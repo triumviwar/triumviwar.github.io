@@ -41,6 +41,7 @@ var _won_shown := false
 var _asked := false                # guest: the battle question now shown
 var _away_asked := ""              # host: the side whose absent player was asked about
 var marks: WWMarks = null          # THE REVAMP's map layer (settlements, banners, the movement range)
+var walk_leader := ""              # (rules version 6) the Brood leader being walked: its range glows
 
 
 # ------------------------------------------------------------------ the setup page
@@ -409,6 +410,12 @@ func _on_region(rid: String) -> void:
 	if rid != "" and map.targets.has(rid) and map.selected_army != "":
 		_march(map.selected_army, rid)
 		return
+	if rid != "" and map.targets.has(rid) and walk_leader != "":
+		var lid := walk_leader
+		if not _send({"k": "lmove", "l": lid, "to": rid}):
+			war.leader_move(lid, rid)
+		_select("", rid)
+		return
 	if rid == "":
 		_select("", "")
 		return
@@ -423,13 +430,20 @@ func _on_region(rid: String) -> void:
 	_select(aid, rid)
 
 
-func _select(aid: String, rid: String) -> void:
+func _select(aid: String, rid: String, walk := "") -> void:
 	map.selected_army = aid
 	map.selected_region = rid
 	map.targets = []
+	walk_leader = walk
 	var a := war.army(aid)
 	if marks:
 		marks.reach = {}
+		marks.walk_leader = walk
+	if walk != "" and _local(war.current()) and not war.d.has("fighting"):
+		var lr := war.leader_reach(walk)
+		map.targets = lr.keys()
+		if marks:
+			marks.reach = lr
 		marks.hidden_for = _mine() if net else (war.current() if _local(war.current()) else "")
 	if not a.is_empty() and String(a["f"]) == war.current() and _local(war.current()) and not war.d.has("fighting"):
 		if war.settled():
@@ -590,6 +604,8 @@ func _army_box(a: Dictionary, fs: int) -> Control:
 		body += "\n" + Loc.t("Led by %s.") % ", ".join(heroes)
 		for h in war.heroes_with(String(a["id"])):
 			body += "\n  " + Loc.t(String(WWRules.hero(h).get("gift", "")))
+	for ld in war.leaders_leading(String(a["id"])):
+		body += "\n" + Loc.t("Led by the %s: +%d%% strength; its creatures are not hatched while it leads.") % [Loc.t(war.leader_name(ld)), int(round((war.numf("LEAD_BONUS") - 1.0) * 100))]
 	var mine := f == war.current() and _local(f) and not war.d.has("fighting")
 	if mine:
 		body += "\n" + (Loc.t("It has marched this season.") if bool(a["moved"]) else Loc.t("It can march: tap a glowing region."))
@@ -613,6 +629,31 @@ func _army_box(a: Dictionary, fs: int) -> Control:
 		sp.disabled = WWRules.units_count(a["units"]) < 2
 		sp.tooltip_text = Loc.t("Half of each kind of soldier forms a second army here.")
 		row.add_child(sp)
+		# THE OWNER'S OPTION: a Sire sent to lead an attack (its creatures wait until it comes back)
+		if war.has_leaders(f):
+			for ld in war.leaders_at(String(a["at"]), f):
+				if String(ld["kind"]) == "mother":
+					continue
+				var lid := String(ld["id"])
+				var lb: Button = main._button(Loc.t("%s LEADS IT") % Loc.t(war.leader_name(ld)).to_upper(), func() -> void:
+					if not _send({"k": "lead", "l": lid, "a": String(a["id"])}):
+						war.lead(lid, String(a["id"]))
+					_select(map.selected_army, String(a["at"])))
+				lb.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+				lb.add_theme_font_size_override("font_size", fs)
+				lb.disabled = war.lead_problem(lid, String(a["id"])) != ""
+				lb.tooltip_text = Loc.t("The Sire leads this army: +%d%% strength, but its creatures can't be hatched until it leaves the army in your own land.") % int(round((war.numf("LEAD_BONUS") - 1.0) * 100))
+				row.add_child(lb)
+			for ld in war.leaders_leading(String(a["id"])):
+				var lid2 := String(ld["id"])
+				var ub: Button = main._button("THE SIRE STAYS HERE", func() -> void:
+					if not _send({"k": "unlead", "l": lid2}):
+						war.unlead(lid2)
+					_select(map.selected_army, String(a["at"])))
+				ub.add_theme_font_size_override("font_size", fs)
+				ub.disabled = war.unlead_problem(lid2) != ""
+				ub.tooltip_text = Loc.t(war.unlead_problem(lid2)) if ub.disabled else Loc.t("The Sire leaves the army and stands here: its creatures can be hatched again.")
+				row.add_child(ub)
 	return v
 
 
@@ -1230,6 +1271,16 @@ func remote_order(f: String, o: Dictionary) -> void:
 			var a := war.army(String(o.get("a", "")))
 			if not a.is_empty() and String(a["f"]) == f:
 				war.split(String(a["id"]))
+		"lmove":
+			war.leader_move(String(o.get("l", "")), String(o.get("to", "")))
+		"lead":
+			war.lead(String(o.get("l", "")), String(o.get("a", "")))
+		"unlead":
+			war.unlead(String(o.get("l", "")))
+		"lgrow":
+			war.leader_grow(String(o.get("l", "")))
+		"lhatch":
+			war.hatch_leader(String(o.get("kind", "")))
 		"end":
 			_note_to = ""
 			_select("", "")
@@ -1394,6 +1445,12 @@ func _fill_card4(rid: String) -> void:
 		var nr := 0
 		for sl in reg.get("slots", []):
 			nr += int(WWBuild.tier_of(o, String(sl["b"]), int(sl["t"])).get("raise_n", 0))
+		if war.has_leaders(o):
+			nr = 0
+			for l in war.leaders_at(rid, o):
+				nr += int(l["t"])
+		if war.cut_off(rid):
+			nr = 0
 		if nr > 0:
 			stats.add_child(_stat("raise", str(nr), Loc.t("Regiments its buildings can raise a season.")))
 		var md := maxf(war.numf("MEND") if rid == war.capital(o) else 0.0, WWBuild.best(reg, o, "mend"))
@@ -1401,6 +1458,16 @@ func _fill_card4(rid: String) -> void:
 			stats.add_child(_stat("mend", "%d%%" % int(round(md * 100)), Loc.t("Armies here get back this share of their men a season.")))
 	else:
 		stats.add_child(_stat("defence", str(int(reg["guard"])), Loc.t("Free land, held by its own militia.")))
+	# THE CLOCKWORK'S CHAIN (rules version 6): said plainly where it bites
+	if war.cut_off(rid):
+		var cut := UiStyle.text(Loc.t("CUT OFF FROM THE MAINSPRING: no unbroken chain of Clockwork land joins this region to Nuremberg or to a Mainspring. It earns %d%% of its gold, builds at half speed and raises no soldiers. Take back a region between, or build a Mainspring here.") % int(round(war.numf("CW_CUT_INCOME") * 100)), fs - 1, UiStyle.BAD, HORIZONTAL_ALIGNMENT_LEFT)
+		cut.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		cut.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+		card_box.add_child(cut)
+	elif o == "clockwork" and war.link_on():
+		var lk := UiStyle.text(Loc.t("Linked to the mainspring: its works run in full."), fs - 2, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT)
+		lk.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+		card_box.add_child(lk)
 	var land := UiStyle.text(Loc.t(BIOME_WORDS.get(war.biome_now(rid), "")), fs - 1, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT)
 	land.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	land.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
@@ -1462,17 +1529,19 @@ func _fill_card4(rid: String) -> void:
 				gb.name = "WW_Grow"
 				row.add_child(gb)
 	# raising soldiers
+	if o != "" and war.has_leaders(o):
+		_leaders_box(rid, o, mine, fs)
 	if mine:
-		var raises := WWBuild.raises(reg, f)
-		card_box.add_child(UiStyle.heading("RAISE SOLDIERS", 18, UiStyle.TRIM))
+		var raises := war.raises_at(rid, f)
+		card_box.add_child(UiStyle.heading("HATCH CREATURES" if war.has_leaders(f) else "RAISE SOLDIERS", 18, UiStyle.TRIM))
 		for rg in war.regiments(f):
 			var gid := String(rg["id"])
 			var units: Dictionary = rg["units"]
 			var k0: String = units.keys()[0]
 			var desc := Loc.t("%d %s, strength %d.") % [int(units[k0]), Loc.t(WWRules.UNIT_NAME[k0]), WWRules.regiment_cost(rg)]
-			if raises.has(gid):
+			if raises.has(gid) and not war.cut_off(rid):
 				var ch := String(raises[gid])
-				desc += "  " + Loc.t("Raised by the %s (%d more this season).") % [Loc.t(String(WWBuild.tier_of(f, ch, WWBuild.has(reg, ch)).get("name", ""))), WWBuild.raise_left(reg, f, ch)]
+				desc += "  " + Loc.t("Raised by the %s (%d more this season).") % [Loc.t(war.src_name(rid, f, ch)), war.raise_left_src(rid, f, ch)]
 				card_box.add_child(_action(Loc.t("%s  (%d gold)") % [Loc.t(String(rg["name"])), war.recruit_cost(rid, gid)], desc,
 					war.recruit_problem(rid, gid), func() -> void:
 						if _send({"k": "recruit", "r": rid, "g": gid}):
@@ -1481,7 +1550,13 @@ func _fill_card4(rid: String) -> void:
 						_select(map.selected_army, rid)))
 			else:
 				var by := war.raised_by(f, gid)
-				var need := UiStyle.text(Loc.t("%s: needs a %s here.") % [Loc.t(String(rg["name"])), Loc.t(String(WWBuild.tier_of(f, String(by[0]), int(by[1])).get("name", "?")))], fs - 2, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT)
+				var by_name := WWBuild.leader_name(String(by[0]).substr(1), int(by[1])) if String(by[0]).begins_with("@") else String(WWBuild.tier_of(f, String(by[0]), int(by[1])).get("name", "?"))
+				var why := Loc.t("%s: needs a %s here.") % [Loc.t(String(rg["name"])), Loc.t(by_name)]
+				if war.cut_off(rid):
+					why = Loc.t("%s: none while this region is cut off.") % Loc.t(String(rg["name"]))
+				elif war.has_leaders(f):
+					why = Loc.t(String(rg["name"])) + ": " + Loc.t(war.recruit_problem(rid, gid))
+				var need := UiStyle.text(why, fs - 2, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT)
 				need.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 				need.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
 				card_box.add_child(need)
@@ -1632,7 +1707,7 @@ func _open_browser(rid: String, focus := "") -> void:
 	sc.add_child(body)
 	var focus_row: Control = null
 	for cat in WWBuild.CATS:
-		var chs: Array = WWBuild.chains(f).filter(func(c) -> bool: return String(c["cat"]) == cat)
+		var chs: Array = war.chains(f).filter(func(c) -> bool: return String(c["cat"]) == cat)
 		if chs.is_empty():
 			continue
 		body.add_child(UiStyle.heading(Loc.t(WWBuild.CAT_NAME[cat]).to_upper(), 18, WWBuild.CAT_COLOUR[cat].lightened(0.3)))
@@ -1749,6 +1824,87 @@ func _summary_lines(f: String) -> Array:
 	var rs: Array = sm.get("restless", [])
 	if not rs.is_empty():
 		out.append(["unrest", Loc.t("Restless (unrest 30 or more): %s. An army there or an order building calms it.") % ", ".join(rs.slice(0, 5).map(func(r) -> String: return Loc.t(String(WWRules.region(String(r))["name"]))))])
+	var cut: Array = sm.get("cut", [])
+	if not cut.is_empty():
+		out.append(["cog_press", Loc.t("Cut off from the mainspring (little gold, slow work, no soldiers): %s.") % ", ".join(cut.slice(0, 5).map(func(r) -> String: return Loc.t(String(WWRules.region(String(r))["name"]))))])
 	var musters := war.regions_of(f).filter(func(r) -> bool: return war.is_muster(r, f))
+	if war.has_leaders(f):
+		var away: Array = war.leaders_of(f).filter(func(l) -> bool: return String(l.get("army", "")) != "").map(func(l) -> String: return Loc.t(war.leader_name(l)))
+		out.append(["mother", Loc.t("The Brood hatches where its Mother and Sires stand: %d of your regions.") % musters.size() + ("  " + Loc.t("Away leading armies: %s.") % ", ".join(away) if not away.is_empty() else "")])
+		return out
 	out.append(["raise", Loc.t("Soldiers can be raised in %d of your regions.") % musters.size()])
 	return out
+
+
+## THE BROOD'S LEADERS in a region's card (rules version 6): the Mother and the Sires standing here, what they hatch,
+## WALK, GROW, and at the Mother, HATCH A NEW SIRE.
+func _leaders_box(rid: String, o: String, mine: bool, fs: int) -> void:
+	var here: Array = war.leaders_at(rid, o)
+	var is_mother := rid == war.capital(o)
+	if here.is_empty() and not (mine and is_mother):
+		return
+	card_box.add_child(UiStyle.heading("THE MOTHER AND THE SIRES", 18, UiStyle.TRIM))
+	for l in here:
+		var lid := String(l["id"])
+		var row := HBoxContainer.new()
+		row.add_theme_constant_override("separation", 8)
+		card_box.add_child(row)
+		var ic := WWIcons.Icon.new(String(l["kind"]), 46.0 if Settings.pc() else 52.0)
+		ic.pips = int(l["t"])
+		ic.pips_max = 3
+		if not (l.get("grow", {}) as Dictionary).is_empty():
+			var gr: Dictionary = l["grow"]
+			ic.progress = 1.0 - float(gr["left"]) / maxf(1.0, float(WWBuild.LEADER_COST[int(gr["t"])][1]))
+		row.add_child(ic)
+		var v := VBoxContainer.new()
+		v.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		row.add_child(v)
+		var kinds: Array = WWBuild.leader_raise(String(l["kind"]), int(l["t"])).map(func(g) -> String: return Loc.t(String(WWRules.regiment(o, String(g)).get("name", g))))
+		var words := Loc.t("%s: hatches %s here, %d a season.") % [Loc.t(war.leader_name(l)), ", ".join(kinds), int(l["t"])]
+		if String(l["kind"]) == "mother":
+			words += "  " + Loc.t("Where she stands is the Brood's capital: if she falls, the Brood is broken.")
+		elif String(l["kind"]) != "mother":
+			words += "  " + Loc.t("It guards its ground (+%d) and may lead an army.") % int(war.numf("LEADER_GUARD"))
+		if not (l.get("grow", {}) as Dictionary).is_empty():
+			words += "  " + Loc.t("Growing: %d season(s) left.") % int(l["grow"]["left"])
+		var lt := UiStyle.text(words, fs - 1, UiStyle.TEXT, HORIZONTAL_ALIGNMENT_LEFT)
+		lt.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		lt.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+		v.add_child(lt)
+		if not mine:
+			continue
+		var br := HFlowContainer.new()
+		v.add_child(br)
+		var wb: Button = main._button("WALK", func() -> void: _select("", rid, lid))
+		wb.add_theme_font_size_override("font_size", fs - 1)
+		wb.disabled = war.leader_reach(lid).is_empty()
+		wb.tooltip_text = Loc.t("It walks through your own land (two steps a season): tap a glowing region.") if not wb.disabled else Loc.t("Nowhere to walk this season.")
+		br.add_child(wb)
+		if int(l["t"]) < 3:
+			var nt := int(l["t"]) + 1
+			var gb: Button = main._button(Loc.t("GROW INTO THE %s (%d gold, %d seasons)") % [Loc.t(WWBuild.leader_name(String(l["kind"]), nt)).to_upper(), war.leader_grow_cost(lid), int(WWBuild.LEADER_COST[nt][1])], func() -> void:
+				if not _send({"k": "lgrow", "l": lid}):
+					war.leader_grow(lid)
+				_fill_card(rid)
+				refresh())
+			gb.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+			gb.add_theme_font_size_override("font_size", fs - 1)
+			gb.disabled = war.leader_grow_problem(lid) != ""
+			gb.tooltip_text = Loc.t(war.leader_grow_problem(lid)) if gb.disabled else Loc.t("One more regiment a season; new kinds when grown once, 15% cheaper when grown twice.")
+			br.add_child(gb)
+	# a new Sire (one of each kind) hatched at the Mother
+	if mine and is_mother:
+		for kind in WWBuild.LEADER_ORDER:
+			if kind == "mother" or not war.leader_by_kind(o, kind).is_empty():
+				continue
+			var k := String(kind)
+			var hb: Button = main._button(Loc.t("HATCH A %s (%d gold)") % [Loc.t(WWBuild.leader_name(k, 1)).to_upper(), WWBuild.LEADER_HATCH], func() -> void:
+				if not _send({"k": "lhatch", "kind": k}):
+					war.hatch_leader(k)
+				_fill_card(rid)
+				refresh())
+			hb.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+			hb.add_theme_font_size_override("font_size", fs - 1)
+			hb.disabled = war.hatch_leader_problem(k) != ""
+			hb.tooltip_text = Loc.t(war.hatch_leader_problem(k)) if hb.disabled else Loc.t("A new Sire hatches here at the Mother; it fathers its own creatures wherever it stands, from next season.")
+			card_box.add_child(hb)
