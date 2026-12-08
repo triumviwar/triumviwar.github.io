@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.413", "items": [
+		"Tools: a unit size check (every unit measured against a man and a horse, contact sheets). No game change.",
+	]},
 	{"v": "0.38.412", "items": [
 		"World War: the Brood Mother and every Sire walk the map and creatures hatch where they stand (a Sire can lead an army, 15% stronger, but its creatures can't hatch meanwhile); Clockwork regions cut off from Nuremberg or a Mainspring earn and build much less; the map uses the match's own unit and building icons; fairer starting lands.",
 	]},
