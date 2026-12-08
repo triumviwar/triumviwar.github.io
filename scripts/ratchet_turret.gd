@@ -71,8 +71,8 @@ func armed() -> bool:
 
 
 func tick(delta: float) -> void:
-	head.visible = b.built and not b.dead
-	if not head.visible:
+	head.visible = (b.built or b.plan_look()) and not b.dead
+	if not b.built or b.dead:
 		return
 	cd = maxf(cd - delta, 0.0)
 	if not armed():
