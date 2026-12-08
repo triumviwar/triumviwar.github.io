@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.412": ["Guerra Mundial: la Madre de la Nidada y todos los Padres caminan por el mapa y las criaturas nacen donde están (un Padre puede liderar un ejército, 15% más fuerte, pero sus criaturas no nacen mientras tanto); las regiones Mecánicas cortadas de Núremberg o de un Muelle Real rinden y construyen mucho menos; el mapa usa los iconos de unidades y edificios de la partida; tierras iniciales más justas."],
 	"0.38.411": ["Los caballos esperan dentro del Criadero: los nuevos se quedan en su corral (la tarjeta los cuenta) y salen junto a quien viene por uno, por el lado al que llega, así un criadero rodeado de edificios sigue funcionando. Clic derecho en el criadero con soldados para tomar caballos; los caballos sueltos cerca vuelven a entrar."],
 	"0.38.410": ["Los planos de construcción son fantasmas: un edificio colocado al que ningún constructor ha llegado se ve como un dibujo transparente del edificio terminado, y las unidades lo atraviesan. Se vuelve sólido, como obra, cuando el constructor empieza. Las partidas guardadas conservan las tareas de construcción de cada trabajador."],
 	"0.38.409": ["Los Lanzarredes ya no atrapan a los grandes: la Madre de la Nidada, los padres, el Bruto, el Péndulo, una Serpiente de Latón grande (8 engranajes o más) y toda máquina maciza. La red solo les hace un poco de daño."],

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.412": ["Weltkrieg: Die Brutmutter und alle Väter laufen über die Karte, und Kreaturen schlüpfen dort, wo sie stehen (ein Vater kann eine Armee führen, 15 % stärker, aber seine Kreaturen schlüpfen solange nicht); Uhrwerk-Regionen, die von Nürnberg oder einer Hauptfeder abgeschnitten sind, bringen und bauen viel weniger; die Karte nutzt die Einheiten- und Gebäudesymbole des Gefechts; gerechtere Startgebiete."],
 	"0.38.411": ["Pferde warten in der Pferdezucht: neue bleiben in ihrer Koppel (die Karte zählt sie) und kommen neben dem heraus, der eins holt, auf der Seite, die er erreicht, so funktioniert auch eine von Gebäuden umbaute Zucht. Rechtsklick mit Soldaten auf die Zucht nimmt Pferde; freie Pferde in der Nähe gehen von selbst zurück."],
 	"0.38.410": ["Baupläne sind Geister: Ein gesetztes Gebäude, das noch kein Baumeister erreicht hat, erscheint als durchsichtiges Bild des fertigen Gebäudes, und Einheiten gehen hindurch. Erst wenn der Baumeister beginnt, wird es eine feste Baustelle. Spielstände behalten die Bauaufträge jedes Arbeiters."],
 	"0.38.409": ["Netzwerfer fangen die Großen nicht mehr: die Brutmutter, die Väter, den Rohling, das Pendel, eine große Messingschlange (8 Zahnräder oder mehr) und jede massive Maschine. Das Netz verletzt sie nur leicht."],
