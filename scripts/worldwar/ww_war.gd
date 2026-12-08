@@ -1471,7 +1471,7 @@ func raises_at(rid: String, f: String) -> Dictionary:
 func raise_left_src(rid: String, f: String, src: String) -> int:
 	if src.begins_with("@"):
 		var l := leader(src.substr(1))
-		return 0 if l.is_empty() else int(l["t"]) - int(l.get("raised", 0))
+		return 0 if l.is_empty() else leader_n(l) - int(l.get("raised", 0))
 	return WWBuild.raise_left(d["regions"][rid], f, src)
 
 
@@ -1553,6 +1553,11 @@ func new_leader(f: String, kind: String, at: String) -> Dictionary:
 		"raised": 0, "grow": {}, "up": false}
 	d["leaders"][id] = l
 	return l
+
+
+## How many regiments a leader hatches a season: its size, plus LEADER_EXTRA for its kind.
+func leader_n(l: Dictionary) -> int:
+	return int(l.get("t", 1)) + int(numf("LEADER_EXTRA", String(l.get("kind", "")), null, 0.0))
 
 
 func leader_name(l: Dictionary) -> String:

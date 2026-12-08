@@ -476,6 +476,12 @@ static func _joins(regions: Array, linked: Dictionary) -> bool:
 const LEAD_AT := 1500
 const LEAD_LEAVE := 900
 const LEAD_FROM := 8
+## Its Rootmaws come first: it grows a leader only from GROW_FROM with GROW_SPARE gold left over, and hatches the Storm
+## Sire from STORM_FROM with STORM_SPARE left over (measured: growing early starved its economy against the Clockwork).
+const GROW_FROM := 10
+const GROW_SPARE := 800
+const STORM_FROM := 14
+const STORM_SPARE := 1000
 
 
 ## One order for the Brood's Mother and Sires, or {}: a missing Sire hatched at the Mother, a Sire leaving an army back
@@ -484,8 +490,8 @@ static func _leaders_one(w: WWWar, f: String, st: Dictionary) -> Dictionary:
 	var season := int(w.d["season"])
 	# a missing Sire (killed, or the Storm Sire later on)
 	for kind in ["tyrant", "venom", "storm"]:
-		var want_gold := WWBuild.LEADER_HATCH + (500 if kind == "storm" else 150)
-		if kind == "storm" and season < 8:
+		var want_gold := WWBuild.LEADER_HATCH + (STORM_SPARE if kind == "storm" else 150)
+		if kind == "storm" and season < STORM_FROM:
 			continue
 		if w.hatch_leader_problem(kind) == "" and w.gold(f) >= want_gold:
 			var nl := w.hatch_leader(kind)
@@ -508,7 +514,7 @@ static func _leaders_one(w: WWWar, f: String, st: Dictionary) -> Dictionary:
 				return {"kind": "leader", "what": "unlead", "leader": lid}
 			continue
 		if String(l["kind"]) == "mother":
-			if season >= 10 and w.leader_grow_problem(lid) == "" and w.gold(f) >= w.leader_grow_cost(lid) + 500:
+			if season >= GROW_FROM and w.leader_grow_problem(lid) == "" and w.gold(f) >= w.leader_grow_cost(lid) + GROW_SPARE:
 				w.leader_grow(lid)
 				return {"kind": "leader", "what": "grow", "leader": lid}
 			continue
@@ -520,7 +526,7 @@ static func _leaders_one(w: WWWar, f: String, st: Dictionary) -> Dictionary:
 					w.lead(lid, String(a["id"]))
 					return {"kind": "leader", "what": "lead", "leader": lid, "army": String(a["id"])}
 		# grow: one more regiment a season and the new kinds
-		if season >= 6 and w.leader_grow_problem(lid) == "" and w.gold(f) >= w.leader_grow_cost(lid) + 350:
+		if season >= GROW_FROM and w.leader_grow_problem(lid) == "" and w.gold(f) >= w.leader_grow_cost(lid) + GROW_SPARE:
 			w.leader_grow(lid)
 			return {"kind": "leader", "what": "grow", "leader": lid}
 		# walk toward the front: a safe region of its own near the enemy, where its armies gather

@@ -1448,7 +1448,7 @@ func _fill_card4(rid: String) -> void:
 		if war.has_leaders(o):
 			nr = 0
 			for l in war.leaders_at(rid, o):
-				nr += int(l["t"])
+				nr += war.leader_n(l)
 		if war.cut_off(rid):
 			nr = 0
 		if nr > 0:
@@ -1860,7 +1860,7 @@ func _leaders_box(rid: String, o: String, mine: bool, fs: int) -> void:
 		v.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		row.add_child(v)
 		var kinds: Array = WWBuild.leader_raise(String(l["kind"]), int(l["t"])).map(func(g) -> String: return Loc.t(String(WWRules.regiment(o, String(g)).get("name", g))))
-		var words := Loc.t("%s: hatches %s here, %d a season.") % [Loc.t(war.leader_name(l)), ", ".join(kinds), int(l["t"])]
+		var words := Loc.t("%s: hatches %s here, %d a season.") % [Loc.t(war.leader_name(l)), ", ".join(kinds), war.leader_n(l)]
 		if String(l["kind"]) == "mother":
 			words += "  " + Loc.t("Where she stands is the Brood's capital: if she falls, the Brood is broken.")
 		elif String(l["kind"]) != "mother":

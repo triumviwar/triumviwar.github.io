@@ -271,6 +271,8 @@ const SETTLEMENTS := true
 const LEADERS := true
 const LEAD_BONUS := 1.15
 const LEADER_GUARD := 200
+## ...and each leader hatches its size in regiments a season, plus this for its kind.
+const LEADER_EXTRA := {"mother": 0}
 ## THE CLOCKWORK'S CHAIN (rules version 6): a Clockwork region works properly only while an unbroken chain of Clockwork
 ## land (by land, not over the sea) joins it to its capital or to a region with a Mainspring. CUT OFF: its income x
 ## CW_CUT_INCOME, a construction there goes on only every CW_CUT_BUILD-th season, and no soldiers are raised there.

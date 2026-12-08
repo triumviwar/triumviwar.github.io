@@ -416,11 +416,14 @@ Clockwork (12-36).
 - DANGER: a Sire standing free adds 200 to its region's guard, but dies if the region falls. The Brood Mother's region
   IS the Brood's capital: she can walk (the capital goes with her), but the season she walks her capital's guard is
   not there (she has not rooted), and if her region falls the Brood is broken, as before.
-- THE COMPUTER: hatches a missing Tyrant or Venom Sire at once (when it has 450 gold), the Storm Sire from season 8;
-  walks its Sires to the safe frontier region nearest the enemy where its armies gather; grows them from season 6
-  (the Mother from season 10); from season 8 sends a Sire to lead its biggest frontier army once it is worth 1,500
-  (only while another fighting Sire stays free to hatch), and takes it back when that army falls under 900. The
-  Mother stays home.
+- THE COMPUTER: hatches a missing Tyrant or Venom Sire at once (when it has 450 gold), the Storm Sire from season 14
+  with 1,000 gold to spare; walks its Sires to the safe frontier region nearest the enemy where its armies gather;
+  grows a leader only from season 10 with 800 gold to spare (its Rootmaws come first: growing them early starved its
+  economy, 2.6 Rootmaws by season 24 against 4.5 on version 5); from season 8 sends a Sire to lead its biggest
+  frontier army once it is worth 1,500 (only while another fighting Sire stays free to hatch), and takes it back when
+  that army falls under 900. The Mother stays home. (WWAI.LEAD_AT / LEAD_LEAVE / LEAD_FROM / GROW_FROM / GROW_SPARE /
+  STORM_FROM / STORM_SPARE; WWRules.LEADER_EXTRA, 0, would let a leader hatch more a season: tried for the Mother,
+  +1 changed nothing.)
 
 ### The Clockwork's chain (rules version 6)
 
@@ -448,7 +451,34 @@ drawn glyph: the Crown's Market and Harbour, the Clockwork's Trade Post, the Bro
 
 ### The computer wars on the final rules (rules version 6), 100 wars a setup, seeds 1000-1099
 
-{RESULTS}
+`tools/study/ww_revamp.sh` is the same measure; here run one game at a time (the machine was shared), every battle
+auto-resolved, Normal computers, take the capitals, 48 seasons. Who won, of 100 (with 100 wars a share is about +-5
+either way by luck alone):
+| rules | three sides Crown / Clockwork / Brood | Crown v Clockwork | Crown v Brood | Clockwork v Brood |
+| --- | --- | --- | --- | --- |
+| version 4 (stage 1, before) | 12 / 29 / 59 | 40-60 | 61-39 | 71-29 |
+| version 5 (stage 1b) | 20 / 26 / 54 | 40-60 | 51-49 | 50-50 |
+| version 6, first computer | 17 / 37 / 46 | 36-64 | 55-45 | 73-27 |
+| version 6, the Brood computer's Rootmaws first: THE RULES NOW | 11 / 41 / 48 | 36-64 | 52-48 | 69-31 |
+| (tried) version 6, the Brood x1.45 against the Clockwork | 17 / 33 / 50 | | | 64-36 |
+| (tried) version 6, the Mother hatches one more a season | | | | 73-27 |
+
+How the new rules are used (version 6, the rules now): a Sire led an army in 8-11% of the Brood's turns (3% against
+the Clockwork alone, whose armies stay home in the cold); no Sire was lost in battle in any war (the computer leads
+only its biggest army, and its free Sires stand back from the front); the Clockwork had 0.3 regions cut off on a turn
+on average in wars with the Crown, 0.7 against the Brood alone (it conquers across the sea there).
+
+Reading it:
+- STAGE 1B DID WHAT IT WAS FOR: the three-side Brood no longer runs away (59 -> 54 -> 48), the Crown v the Brood and
+  the Clockwork v the Brood were even on version 5.
+- THE WALKING SIRES COST THE BROOD AGAINST THE CLOCKWORK (50-50 -> 69-31). The Brood can't put a raising place in
+  every region any more; its hatching follows two or three pieces, and against the Clockwork, whose cold homeland it
+  can't take, it falls behind. Making it hatch more did nothing (it is short of gold, not of places); a stronger Brood
+  in battle against the Clockwork helped a little and lifted it in the three-side war. NOT FIXED HERE (choice 25).
+- THE THREE-SIDE CROWN is weak again (11 of 100): between the Clockwork, which now leads the three-side wars it used
+  to lose, and the Brood. Its Rio and Virginia keep it alive (capitals fell 8 of 100) but it does not win. NOT FIXED
+  HERE (choice 25).
+- No runaway: the biggest side holds 0.43 of the held land in a three-side war, as before.
 
 ### Tests and pictures
 
@@ -488,3 +518,9 @@ drawn glyph: the Crown's Market and Harbour, the Clockwork's Trade Post, the Bro
     touched (a cut region still defends itself).
 24. THE ICONS: the RTS's card icons wherever there is one; the drawn glyphs stay for the few ids the match doesn't
     have (Market, Harbour, Trade Post, Egg Bed, the panel signs).
+25. THE BALANCE IS LEFT WHERE THE TABLE SAYS, and said plainly: one on one the Clockwork beats the Brood 69-31 and the
+    Crown 64-36; in three-side wars the Crown wins 11 of 100. Proposed next, one change at a time on 100 wars: a
+    second start region for the Brood against the Clockwork alone (as the Crown's pairing got Rio), the Brood's Sires
+    guarding more (they stand back too much to matter), and for the three-side Crown a Palisade at Lyon or Milan
+    (tried in stage 1b at 48 wars without the leaders: no change) or a cheaper Crown recruit. A person playing a side
+    changes all of this anyway.
