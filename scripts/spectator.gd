@@ -354,7 +354,7 @@ func _same(c: Array) -> bool:
 
 func _switch(c: Array) -> void:
 	_quiet = 0.0
-	if poi_kind == "tour":
+	if poi_kind == "tour" and c[0] != "tour":
 		_tour_i += 1              # (the next tour shot goes to the next base)
 	if poi_kind == "home" and c[0] != "home":
 		_home_left_t = game.clock
@@ -386,7 +386,9 @@ func _shots() -> Array:
 		var mass := _densest(army)
 		var tgt: Vector2 = ai._wave_target
 		if tgt != Vector2.ZERO and tgt.is_finite() and sees(tgt):
-			mass += (tgt - mass).limit_length(140.0)     # a little ahead, where it's going (only toward what it sees)
+			var ahead: Vector2 = mass + (tgt - mass).limit_length(140.0)
+			if sees(ahead):
+				mass = ahead     # a little ahead, where it's going (only toward what it sees)
 		var k := "wave" if game.clock - _wave_t < WAVE_SHOW else "attack"
 		out.append([k, mass, _score(k, army.size() * 2.0)])
 	_note_outposts(terr)

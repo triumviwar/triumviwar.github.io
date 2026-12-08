@@ -127,13 +127,19 @@ func _finish(sp: Spectator) -> void:
 			missed += 1
 	delays.sort()
 	var shots := sp.history.size()
+	var short := 0              # shots that ended before their minimum hold, not for home
+	var h: Array = sp.history
+	for i in range(1, h.size()):
+		var held: float = float(h[i][4]) - float(h[i - 1][4])
+		if held + 0.05 < float(Spectator.SHOTS.get(h[i - 1][1], [0, 0, 0])[1]) and h[i][1] != "home":
+			short += 1
 	var res := {"map": map, "seed": seed_, "slots": slots, "follow": follow, "faction": g.faction_of(follow),
 		"end": g.clock, "seconds": per_s.size(), "share": share, "attacks": attacks.size(), "reached": delays.size(),
 		"missed": missed, "delays": delays, "median_delay": delays[delays.size() / 2] if not delays.is_empty() else -1.0,
-		"shots": shots, "unseen_s": _unseen, "history": sp.history.map(func(h: Array) -> Array: return [snappedf(h[0], 0.1), h[1]])}
+		"shots": shots, "short": short, "unseen_s": _unseen, "history": sp.history.map(func(h: Array) -> Array: return [snappedf(h[0], 0.1), h[1]])}
 	var f := FileAccess.open(out, FileAccess.WRITE)
 	f.store_string(JSON.stringify(res, " "))
 	f.close()
 	print("AICAM ", JSON.stringify({"faction": res.faction, "share": share, "attacks": res.attacks, "reached": res.reached,
-		"median_delay": res.median_delay, "shots": shots, "unseen_s": _unseen}))
+		"median_delay": res.median_delay, "max_delay": delays[-1] if not delays.is_empty() else -1.0, "shots": shots, "short": short, "short": short, "unseen_s": _unseen}))
 	quit(0)
