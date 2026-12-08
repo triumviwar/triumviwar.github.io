@@ -32,7 +32,7 @@ site just begun, so a plan looked like a building site and players treated it as
 
 - `Building.plan_look()` (= ghost, not built, not dead) and `_update_sprite`: a plan shows the FINISHED picture
   (`<kind>_built.png`; walls their joined built piece and extras; a vertical gate its own built picture; a Farm its
-  built body; the Powder Mill its built yard) tinted `Building.PLAN_TINT` (a cold blue-white at 42% alpha). If a kind
+  built body; the Powder Mill its built yard) tinted `Building.PLAN_TINT` (a light blue-white at 55% alpha). If a kind
   has no finished picture on file it falls back to the old construction picture.
 - On a plan: the Farm's sails stand still, the Mill has no horse, the Ratchet Turret shows its head (tinted, not
   turning, never firing: RatchetTurret.tick only works once built).
@@ -57,7 +57,7 @@ No rule, number or AI changed.
    plan is placed. A plan that never starts (the builder sent elsewhere, killed or stopped, the spot blocked for 5 s or
    unreachable) goes and gives ALL of it back; cancelling a plan gives all of it back; a started site cancelled gives
    75% back, as before.
-3. **The look**: the finished building, see-through (42%) and a little blue-white, so it reads as "not there yet" on
+3. **The look**: the finished building, see-through (55%) and a little blue-white, so it reads as "not there yet" on
    every ground. A started site is nearly opaque (85% at once, rising to 100%). Numbers in Building.PLAN_TINT and
    Building.SITE_ALPHA.
 4. **Nothing moves on a plan**: no turning sails, no mill horse, no smoke; the turret head is shown but does not turn.
@@ -82,6 +82,16 @@ No rule, number or AI changed.
   way); the Labourer arrives: the soldier is moved off, the cells turn solid, the construction picture, nearly opaque,
   now attackable, a save keeps it a site; a palisade of 8: every piece a plan, the first started piece solid while the
   rest stay plans, a Musketeer crosses the planned part.
-- `tools/shot_building_ghosts.gd`: pictures in `docs/shots/building_ghosts/` (a Crown Barracks plan with Musketeers
-  walking through it, then started; a Clockwork Light Works the same).
-- Existing tests run before and after: see the report at the end of the branch's last commit.
+- `tools/shot_building_ghosts.gd` (writes PNGs; kept as JPEG): `docs/shots/building_ghosts/bg_1_plan.jpg` (a Crown
+  Barracks plan, Musketeers walking through it), `bg_2_started.jpg` (the Labourer has started it: scaffold, solid),
+  `bg_3_clockwork_plan.jpg` (a Light Works plan, Clock Soldiers walking through it), `bg_4_clockwork_started.jpg`
+  (the crate landed: its first build stage).
+- The test ran with the plan at 42% opacity; after the first pictures it was raised to 55% (faint on bright grass).
+  Its check is "under 60%", so it still holds.
+- Existing tests on the branch (one at a time; every run on this machine ends with exit code 134 at engine shutdown,
+  after its verdict, on main too): test_crown_ghosts, test_ai_abandoned_site, test_gate_on_wall_plan,
+  test_wall_cancel_part, test_wall_diag, test_wall_drag, test_wall_gaps, test_wall_stuck, test_clockwork_build_box,
+  test_ai_placement (all 33 maps) PASS. test_ai_wall_vs_rush: 11 of 12 pass, 1 fails ("Barracks and Powder Mill are
+  laid by 75 s": the Mill at 100 s); the branch point's code fails it the same way with the same numbers (the
+  backlog lists this test as failing before). Not run (too slow on the shared machine, and they only test the
+  computer's wall planning, which this change does not touch): test_cottage_wall_plan, test_xwall_plan.

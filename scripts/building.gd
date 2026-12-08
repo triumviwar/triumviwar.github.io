@@ -568,7 +568,7 @@ func _rise(state: String) -> void:
 ## BUILDING GHOSTS (owner 2026-12-06, docs/building_ghosts.md): a PLAN is a placed site nobody has started (ghost): the
 ## finished building's picture, see-through and a little cold, so it reads as "not there yet"; a started site is the
 ## construction picture, nearly solid from its first moment (SITE_ALPHA; it was 0.55, too close to a plan's look).
-const PLAN_TINT := Color(0.78, 0.9, 1.0, 0.42)
+const PLAN_TINT := Color(0.86, 0.94, 1.0, 0.55)
 const SITE_ALPHA := 0.85
 
 
