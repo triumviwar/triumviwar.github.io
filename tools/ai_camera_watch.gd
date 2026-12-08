@@ -141,5 +141,5 @@ func _finish(sp: Spectator) -> void:
 	f.store_string(JSON.stringify(res, " "))
 	f.close()
 	print("AICAM ", JSON.stringify({"faction": res.faction, "share": share, "attacks": res.attacks, "reached": res.reached,
-		"median_delay": res.median_delay, "max_delay": delays[-1] if not delays.is_empty() else -1.0, "shots": shots, "short": short, "short": short, "unseen_s": _unseen}))
+		"median_delay": res.median_delay, "max_delay": delays[-1] if not delays.is_empty() else -1.0, "shots": shots, "short": short, "unseen_s": _unseen}))
 	quit(0)
