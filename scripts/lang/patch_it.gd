@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.415": ["Meno lag a fine partita: la rete di ingranaggi si calcola molto più in fretta, gli anelli sono dipinti in background (niente più blocchi di mezzo secondo), le unità calme lontane dalla telecamera si aggiornano meno spesso in modalità VELOCITÀ e il computer della Covata distribuisce il suo pensiero su più fotogrammi."],
 	"0.38.414": ["I computer giocano con la propria nebbia di guerra: ondate, incursioni e cacce vanno solo verso nemici ed edifici visti dalla loro parte."],
 	"0.38.413": ["Strumenti: controllo delle dimensioni delle unità (confrontate con un uomo e un cavallo). Nessun cambiamento al gioco."],
 	"0.38.412": ["Guerra Mondiale: la Madre della Covata e tutti i Padri camminano sulla mappa e le creature nascono dove si trovano (un Padre può guidare un esercito, più forte del 15%, ma intanto le sue creature non nascono); le regioni Meccaniche tagliate fuori da Norimberga o da una Molla maestra rendono e costruiscono molto meno; la mappa usa le icone di unità ed edifici della partita; terre iniziali più eque."],

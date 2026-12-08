@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.415": ["Menos lentitud al final: la red de engranajes se calcula mucho más rápido, los anillos se pintan en segundo plano (sin congelones de medio segundo), las unidades tranquilas lejos de la cámara se actualizan menos en modo VELOCIDAD y la computadora de la Prole reparte su pensamiento en más cuadros."],
 	"0.38.414": ["Las computadoras juegan con su propia niebla de guerra: oleadas, incursiones y cacerías solo van tras enemigos y edificios que su bando ha visto."],
 	"0.38.413": ["Herramientas: comprobación del tamaño de las unidades (cada unidad medida contra un hombre y un caballo). Nada cambia en el juego."],
 	"0.38.412": ["Guerra Mundial: la Madre de la Nidada y todos los Padres caminan por el mapa y las criaturas nacen donde están (un Padre puede liderar un ejército, 15% más fuerte, pero sus criaturas no nacen mientras tanto); las regiones Mecánicas cortadas de Núremberg o de un Muelle Real rinden y construyen mucho menos; el mapa usa los iconos de unidades y edificios de la partida; tierras iniciales más justas."],
