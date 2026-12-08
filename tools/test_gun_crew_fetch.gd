@@ -281,7 +281,8 @@ func _run() -> void:
 		check(h.leader == null and h.horse_rid == 0 and h.into == null, "cancelled: the horse is let go where it stands, free")
 		var hp: Vector2 = h.position
 		await wait(3.0)
-		check(h.position.distance_to(hp) < 80.0, "it stays there (grazing)")
+		# (breeder-horses: let go by the breeder it walks back inside; elsewhere it grazes where it was let go)
+		check(h.position.distance_to(hp) < 80.0 or h.stable != null, "it stays there (grazing) or goes back into the breeder")
 		ok = await wait_for(func() -> bool: return crews().is_empty(), 30.0)
 		check(ok, "and he goes back into the Foundry")
 	else:
