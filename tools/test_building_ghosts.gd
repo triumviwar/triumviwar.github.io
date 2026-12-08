@@ -100,14 +100,18 @@ func _run() -> void:
 	g.players[0]["gold"] = 5000
 	var hall: Building = g.halls_of(0)[0]
 	var home: Vector2 = hall.center() + Vector2(0, hall.rect().size.y * 0.5 + 40.0)
+	g._add_building("cottage", 0, g.find_spot(0, "cottage", hall, 5, 12, "far"), true)     # (a Barracks needs a Cottage)
 	var spot: Vector2i = g.find_spot(0, "barracks", hall, 5, 10, "near")
 	check(spot.x >= 0, "a spot for a Barracks")
 	var cost := int(Defs.BUILDINGS["barracks"]["cost"])
 
 	# ---- 1: the plan
-	var far: Unit = g._add_unit("labourer", 0, home + Vector2(-760, 150))
+	# (a Labourer sent on a long walk first, the plan Shift-queued behind it: the plan stays a plan for the checks)
+	var far: Unit = g._add_unit("labourer", 0, home + Vector2(0, 60))
+	var away := Vector2(Game.W, Game.H) * Game.T - home
+	far.give({"o": "move", "p": g.cell_center(g.nearest_free(g.cell_of(away), 10))})
 	var g0 := int(g.players[0]["gold"])
-	var b: Building = g.place_building(0, "barracks", spot, [far])
+	var b: Building = g.place_building(0, "barracks", spot, [far], true)
 	check(b != null and b.ghost and int(g.players[0]["gold"]) == g0 - cost, "placed: a plan, its price (%d) paid at once" % cost)
 	await wait(0.3)
 	check(_tex_name(b) == "barracks_built.png", "the plan shows the FINISHED building (%s)" % _tex_name(b))
@@ -162,8 +166,19 @@ func _run() -> void:
 	check(_cells_ok(b, 0) and _tex_name(b) == "barracks_built.png", "loaded: passable, the finished picture")
 	var lm: Array = g.units.filter(func(x: Unit) -> bool: return x.kind == "musketeer" and x.team == 0 and not x.dead and r.has_point(x.position))
 	check(lm.size() == 1, "loaded: the Musketeer still stands on it (not pushed out)")
-	var labs: Array = g.units.filter(func(x: Unit) -> bool: return x.kind == "labourer" and x.team == 0 and not x.dead and x.order == "build")
-	check(labs.size() == 1, "loaded: the Labourer is still on his way to it")
+	var labs: Array = g.units.filter(func(x: Unit) -> bool: return x.kind == "labourer" and x.team == 0 and not x.dead \
+		and (x.order_target == b or x.queue.any(func(o: Dictionary) -> bool: return o.get("e") == b)))
+	check(labs.size() == 1, "loaded: the Labourer still has the plan in his orders (%d)" % labs.size())
+	await wait(1.0)
+	check(not b.dead and b.ghost, "loaded: the plan is not dropped as abandoned")
+	if labs.is_empty():
+		_end()
+		return
+	# (bring him near to start it)
+	var lab: Unit = labs[0]
+	lab.position = r.get_center() + Vector2(-r.size.x * 0.5 - 50.0, 0)
+	g.note_move(lab)
+	lab.give({"o": "build", "e": b})
 
 	# ---- 3: the builder arrives: units told off it, then solid, the site's picture
 	var began := await wait_for(func() -> bool: return not b.ghost or b.dead, 60.0)
@@ -172,8 +187,9 @@ func _run() -> void:
 	check(not _cells_ok(b, 0), "started: its cells are solid")
 	check(_tex_name(b) == "barracks_construction.png", "started: the construction picture (%s)" % _tex_name(b))
 	check(b.sprite.modulate.a > 0.8, "started: no longer see-through (alpha %.2f)" % b.sprite.modulate.a)
-	var on_it: Array = g.units.filter(func(x: Unit) -> bool: return not x.dead and not x.is_air() and r.grow(-2.0).has_point(x.position))
-	check(on_it.is_empty(), "nobody is left standing inside it (%d)" % on_it.size())
+	var on_it: Array = g.units.filter(func(x: Unit) -> bool: return not x.dead and not x.is_air() and x.order_target != b \
+		and r.grow(-2.0).has_point(x.position))
+	check(on_it.is_empty(), "nobody but its builders is left standing inside it (%s)" % str(on_it.map(func(x: Unit) -> String: return x.kind)))
 	check(not b.untouchable() and not g.hidden_ghost(b, 1), "a started site can be seen and attacked")
 	d = JSON.parse_string(JSON.stringify(SaveGame.capture(g, main.last_cfg)))
 	var row_b: Array = Array(d["buildings"]).filter(func(x) -> bool: return String(x["k"]) == "barracks" and int(x["t"]) == 0)

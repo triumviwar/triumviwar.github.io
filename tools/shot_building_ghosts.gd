@@ -34,6 +34,8 @@ func _wait_for(g, cond: Callable, sec: float) -> bool:
 ## A plan of `kind` near the hall, one worker sent from `far` px away, a file of soldiers walking across it.
 func _plan_and_walkers(g, t: int, kind: String, worker: String, soldier: String, far: float) -> Array:
 	var hall = g.halls_of(t)[0]
+	if kind == "barracks":
+		g._add_building("cottage", t, g.find_spot(t, "cottage", hall, 5, 12, "far"), true)     # (a Barracks needs a Cottage)
 	var spot: Vector2i = g.find_spot(t, kind, hall, 5, 10, "near")
 	var home: Vector2 = hall.center()
 	var w = g._add_unit(worker, t, home + Vector2(-far, 0))

@@ -21,7 +21,9 @@ _solidify / try_start_site / site_failed / sweep_ghosts):
   (Game._solidify, which also pushes out anyone left) or gave it up with a full refund.
 - Palisades and gates laid as a line: every piece is its own ghost until its Labourer starts that piece.
 - Saves ("ghost" per building), mixed and full replays (keyframes are saves; full replays only show what the game
-  shows) and online snapshots (NetSnapshot BLD_PROPS "ghost") already carry the plan state.
+  shows) and online snapshots (NetSnapshot BLD_PROPS "ghost") already carry the plan state. BUT a save keeps no unit
+  orders, so after a load nobody was coming to a plan and Game.sweep_ghosts dropped it at once (refunded): a FAULT,
+  fixed below.
 
 What was WRONG was the picture: a plan was drawn with the CONSTRUCTION picture (scaffold) at 55% alpha, the same as a
 site just begun, so a plan looked like a building site and players treated it as one.
@@ -41,7 +43,11 @@ site just begun, so a plan looked like a building site and players treated it as
   finished building with the plan tint. Once the crate lands (or a Winder starts it by hand) its build box / rise
   takes over as before.
 
-No rule, number, AI or save format changed.
+- SAVES keep a worker's building jobs (SaveGame, unit field "bw": the site he is going to, his Shift-queued sites and
+  the wall pieces still to do, as building numbers); on load he is given them again (the first as his order, the rest
+  Shift-queued), so a plan keeps its builder over a load instead of being dropped. A save without "bw" loads as before.
+
+No rule, number or AI changed.
 
 ## Claude's choices (for the owner to confirm)
 
@@ -60,9 +66,10 @@ No rule, number, AI or save format changed.
    refunded. Enemy units on it are not moved: the plan waits for them, then is dropped.
 6. **The Brood is left alone**: it has no buildings. Its ROOT order already shows a see-through ghost of the rooted
    creature only while placing, and a grub that morphs is a unit until it turns; nothing there is a plan on the ground.
-7. **Saves**: unchanged. A plan saves as a plan (it reloads see-through and walk-through, its builder still on his
-   way); a started site as a site. A save from before plans carried a "ghost" field too; one without it loads every
-   site as a started site.
+7. **Saves**: a plan saves as a plan (it reloads see-through and walk-through) and its builder gets his building jobs
+   back, in order. A started site saves as a site. A save without a "ghost" field loads every site as a started site;
+   one without "bw" loads as before (its plans, with no builder coming, are dropped and refunded). Other orders (a
+   move, an attack) are still not saved, as before.
 8. **Computers**: unchanged. Their wall-off, adopt_site and layout code already counted placed ghosts the way it does
    now (reserved for placement, not solid), so nothing there needed changing.
 
