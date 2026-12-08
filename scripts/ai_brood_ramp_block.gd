@@ -24,9 +24,21 @@ extends RefCounted
 static var ARGS := OS.get_cmdline_user_args()
 static var on := not ARGS.has("rampblock:off")
 
-const SEE_R := 26.0             # (tiles) riders this near the ramp's foot (or its top) shut it
+const SEE_R := 40.0             # (tiles) riders seen this near the ramp's foot (or its top) shut it: they are seen where
+                                # its creatures see (a rider covers 3.5 tiles a second)
+const SAFE_R := 12.0            # (tiles) no grub is sent to its post with an enemy fighter seen this near the spot
+const LOST_COOL := 60.0         # (s) after a grub on post is killed, none is sent for this long
 const CALM := 25.0              # (s) no rider seen near for this long before it opens
-static var grub_at := 120.0      # (s) v the Crown the grub takes its post from 2:00 (a test lowers it)
+static var grub_at := 120.0 if ARGS.has("rampblock:early") else 9999.0      # (s) v the Crown the grub takes its post from then on
+                                 # even before a rider is seen (`rampblock:early`: from 2:00; a test sets 0)
+static var keep_on := ARGS.has("rampblock:keep")      # (the turtle's food kept from 3:00 while the grub waits: off, it cost eggs)
+const STRONG := 2.0             # its warriors at home worth this many times the riders it sees: no gate (they meet them)
+const WEAK := 1.25              # ... and it shuts only while they are worth less than this many times them
+const ARMY_R := 12.0            # (tiles) enemy fighters that are not riders (an army: muskets, guns) this near the ramp:
+                                # it opens (its creatures can't shoot over their own turtle; a wall an army stands
+                                # under helps the army)
+const BACK_R := 9.0             # (tiles) its own fighters this near the shut gate, after an enemy outside, are pulled back
+const KEEP_AT := 180.0          # (s) from 3:00 the turtle's food is kept while the grub waits (the Horseman rush comes ~4:30)
 const EVERY := 0.2              # (s) looked at at most this often
 const BOX := 46                 # (tiles) the seal test's flood stays within this of the main's hall
 
@@ -44,7 +56,11 @@ var shut_t := -1.0              # when it last shut (-1: open)
 var rider_t := -99.0            # last rider seen near the ramp
 var _next := 0.0
 var n := {"spot": false, "posted": 0, "shut": 0, "reshut": 0, "opened": 0, "no_food": 0, "grub_lost": 0,
-	"turtle_lost": 0, "shut_s": 0.0, "first_shut": -1.0, "riders_in": 0}
+	"turtle_lost": 0, "shut_s": 0.0, "first_shut": -1.0, "riders_in": 0, "riders_out": 0, "open_army": 0, "open_strong": 0,
+	"strong": 0, "pulled": 0}
+var _last := -1.0
+var _lost_t := -99.0
+var _counted := true
 var said: Array = []
 
 
@@ -71,7 +87,7 @@ func is_shut() -> bool:
 func keep() -> int:
 	if not active() or spot == Vector2.INF or turtle != null or grub == null:
 		return 0
-	if not (ai._riders_on() or ai.riders_about()):
+	if not keep_on or not (ai._riders_on() or ai.riders_about() or game.clock >= KEEP_AT):
 		return 0
 	return int(game.unit_price(ai.team, BroodNew.TURTLE)[0])
 
@@ -83,6 +99,8 @@ func tick(q: Unit) -> void:
 	if game.clock < _next:
 		return
 	_next = game.clock + EVERY
+	var dt := 0.0 if _last < 0.0 else game.clock - _last
+	_last = game.clock
 	if not found:
 		if game.clock < 2.0:
 			return
@@ -93,6 +111,7 @@ func tick(q: Unit) -> void:
 	if grub != null and (not is_instance_valid(grub) or grub.dead or grub.kind != "grub"):
 		if is_instance_valid(grub) and grub.dead:
 			n["grub_lost"] += 1
+			_lost_t = game.clock
 		_unhold(grub)
 		grub = null
 	if turtle != null and (not is_instance_valid(turtle) or turtle.dead):
@@ -106,20 +125,40 @@ func tick(q: Unit) -> void:
 	if not riders.is_empty():
 		rider_t = game.clock
 	if is_shut():
-		n["shut_s"] = float(n["shut_s"]) + EVERY
+		n["shut_s"] = float(n["shut_s"]) + dt
 		_gate(true)
-		if riders.is_empty() and game.clock - rider_t >= CALM and BroodNew.rooted(turtle) and _wanted_through():
+		if not _counted:
+			# (the measure: riders already up on the main when it shut, and the riders it shut out)
+			_counted = true
+			var rin := game.region_of(inside)
+			for u in riders:
+				if game.region_of(game.cell_of(u.position)) == rin:
+					n["riders_in"] += 1
+				else:
+					n["riders_out"] += 1
+		var why := ""
+		if riders.is_empty() and game.clock - rider_t >= CALM and _wanted_through():
+			why = "no riders near for %d s and its own want through" % int(CALM)
+		elif _army_near():
+			why = "an enemy army at the ramp (its creatures can't fight over their own turtle)"
+			n["open_army"] += 1
+		elif not riders.is_empty() and _home_value() >= STRONG * ai._value_of(riders):
+			why = "its warriors at home are enough for the %d riders" % riders.size()
+			n["open_strong"] += 1
+		if why != "" and BroodNew.rooted(turtle):
 			BroodNew.uproot(turtle, false)
 			shut_t = -1.0
 			n["opened"] += 1
-			_say("the ramp opens: no riders near for %d s and its own want through" % int(CALM))
+			_say("the ramp opens: " + why)
+		elif why == "":
+			_pull_back(q)
 		return
 	_gate(false)
 	if turtle != null:
 		# the gate turtle, uprooted, stands on its spot; riders: it roots where it stands
 		if turtle.tesla_mode != "packed":
 			return          # (getting up or settling)
-		if not riders.is_empty():
+		if _shut_wanted(riders):
 			if turtle.position.distance_to(spot) < 6.0:
 				turtle.cmd_deploy()
 			else:
@@ -136,6 +175,8 @@ func tick(q: Unit) -> void:
 		_release_grub()
 		return
 	if grub == null:
+		if game.clock - _lost_t < LOST_COOL or _foe_near(spot, SAFE_R):
+			return          # (no grub walked onto a ramp the enemy holds)
 		grub = _pick_grub()
 		if grub == null:
 			return
@@ -146,7 +187,7 @@ func tick(q: Unit) -> void:
 		_say("a grub takes its post on the ramp (riders expected)")
 	if grub.order == "nb_morph":
 		return
-	if not riders.is_empty():
+	if _shut_wanted(riders):
 		var why := BroodRoot.morph_problem(game, ai.team, BroodNew.TURTLE, grub)
 		if why == "":
 			grub.give({"o": "nb_morph", "k": BroodNew.TURTLE, "p": spot})
@@ -166,9 +207,72 @@ func tick(q: Unit) -> void:
 func _shut_now(msg: String) -> void:
 	shut_t = game.clock
 	n["shut"] += 1
+	_counted = false
 	if float(n["first_shut"]) < 0.0:
 		n["first_shut"] = snappedf(game.clock, 0.1)
 	_say(msg)
+
+
+## Riders coming, its warriors at home too few for them, and no enemy army at the ramp: shut.
+func _shut_wanted(riders: Array) -> bool:
+	if riders.is_empty() or _army_near():
+		return false
+	if _home_value() >= WEAK * ai._value_of(riders):
+		if game.clock - float(n.get("_st", -99.0)) > 20.0:
+			n["_st"] = game.clock
+			n["strong"] += 1
+		return false
+	return true
+
+
+## Its warriors at home (within 25 tiles of the Mother, not out on a wave).
+func _home_value() -> float:
+	var q := BroodNew.queen(game, ai.team)
+	if q == null:
+		return 0.0
+	var qp: Vector2 = ai._qp(q)
+	var v := 0.0
+	for u in ai._nb_army_units():
+		if u.kind != "hatchlings" and not ai.in_wave(u) and u.position.distance_to(qp) < 25.0 * Defs.TILE:
+			v += float(Game.unit_value(u))
+	return v
+
+
+## Enemy fighters that are not riders seen near the ramp: an army.
+func _army_near() -> bool:
+	for p in [foot, top]:
+		for u in game.units_near(p, ARMY_R * Defs.TILE):
+			if not u.dead and not u.off_field and game.hostile(u.team, ai.team) and u.has_attack() and not u.is_worker() \
+					and not AIBroodNew.is_rider(u) and not u.is_air() and game.is_visible_to(ai.team, u.position):
+				return true
+	return false
+
+
+## While shut: its own fighters by the gate going for an enemy it can't reach (outside) come back toward the Mother
+## (they would stand at their own turtle and be shot or cut down from below).
+func _pull_back(q: Unit) -> void:
+	var rin := game.region_of(inside)
+	if rin < 0:
+		return
+	var home: Vector2 = ai._qp(q)
+	for u in game.units_near(top, BACK_R * Defs.TILE):
+		if u.team != ai.team or u.dead or u.is_air() or u.is_worker() or u._k_nb or not u.has_attack():
+			continue
+		var tg = u.target if u.target != null else u.order_target
+		if tg == null or not (tg is Unit) or not is_instance_valid(tg) or (tg as Unit).dead:
+			continue
+		if game.region_of(game.cell_of((tg as Unit).position)) == rin:
+			continue
+		u.cmd_move(home)
+		n["pulled"] += 1
+
+
+func _foe_near(p: Vector2, tiles: float) -> bool:
+	for u in game.units_near(p, tiles * Defs.TILE):
+		if not u.dead and not u.off_field and game.hostile(u.team, ai.team) and u.has_attack() and not u.is_worker() \
+				and game.is_visible_to(ai.team, u.position):
+			return true
+	return false
 
 
 ## The riders it sees near the ramp (its foot or its top).
