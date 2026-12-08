@@ -35,9 +35,12 @@ Normal and up, skirmish only (no campaign mission, no benchmark player). Hooked 
 (`AIBroodNew._nb_think_stage` part 1, `rbk().tick`).
 
 1. **The gate spot**, found once a game (`static_spot`).
-2. **The grub on post**: once riders are read or seen (the Brood's own rider read, `_riders_on` / `riders_about`), a grub
-   from the main leaves work and waits on the spot. Not while an enemy fighter is seen within 12 tiles of the spot, and
-   not for 60 s after a posted grub was killed (the first build walked a new grub into the riders every 5 s: 18 lost in
+2. **The grub** (three ways were built and measured, section 3). As switched on now (`rampblock:on`): nothing waits;
+   when riders are seen coming (step 3) the nearest grub in the main runs to the spot and turns into the turtle there.
+   The owner's own version (`rampblock:post`): once riders are read or seen (the Brood's own rider read, `_riders_on` /
+   `riders_about`), a grub from the main leaves work and waits on the spot, and turns into the turtle the moment they are
+   seen. Not while an enemy fighter is seen within 12 tiles of the spot, and
+   not for 60 s after a posted grub or the gate turtle was killed (the first build walked a new grub into the riders every 5 s: 18 lost in
    one game).
 3. **Shut**: riders seen within 40 tiles of the ramp, the Brood's warriors at home worth less than 1.25 times those
    riders, and no enemy army (fighters that are not riders) at the ramp: the grub turns into a Mound Turtle on the spot.
@@ -54,14 +57,23 @@ Normal and up, skirmish only (no campaign mission, no benchmark player). Hooked 
 The grub and the gate turtle are `held` (`AIBroodNew.held`): the rest of the computer leaves them alone (the morph
 picker, the grubs-against-riders runs, the harass, the supply turtles, the layout's unstick).
 
-Switches: **`rampblock:on`** turns it on (see the verdict: it is OFF by default); `rampblock:nopost` (no grub waits on the
-ramp: the nearest grub in the main runs there when riders are seen); `rampblock:early` (post a grub v the Crown from 2:00
-even before a rider is read); `rampblock:keep` (keep the turtle's 100 food from 3:00 while the grub waits).
+Switches: **`rampblock:on`** turns it on (it is OFF by default: see the verdict); with it, `rampblock:post` (the grub
+waits on the ramp: the owner's version), `rampblock:ready` (the turtle grown across the ramp as soon as riders are read,
+before they come), `rampblock:early` (post the grub v the Crown from 2:00 even before a rider is read), `rampblock:keep`
+(keep the turtle's 100 food from 3:00 while the grub waits).
+
+**Two engine fixes** came out of the pictures and are ON for everyone (`scripts/game.gd`, `scripts/unit.gd`): a unit
+standing where a building or a rooted creature is put down is moved to the nearest free cell it can WALK to without
+crossing a cliff (`Game.nearest_free_reach`; before, the nearest free cell anywhere, so a unit at a ramp's foot could land
+up on the main); and a unit "squeezing" out of a small pocket (`Game.escape_point`, the last resort for a unit shut in)
+never squeezes through another side's rooted Brood creature (in a staged test Horsemen shut in between the gate turtle and
+another turtle squeezed through the gate onto the main). The second means a unit shut in by enemy creatures stays shut in
+until it breaks one (it can attack them).
 
 ## 3. Measured
 
 `tools/study/brood_ramp_block.py`: Hard OPTIMAL v Hard OPTIMAL to 10:00 on the six parity maps, the Brood on spot A and B
-in turn, every game played twice (with and without the ramp block). 10 games v the Crown (which opens its Horseman rush v
+in turn, every game played in every arm (the same seeds). 10 games v the Crown (which opens its Horseman rush v
 the Brood), 4 v the Clockwork. Data in `docs/brood_ramp_block/data/`. Score as the earlier studies: income + 2 x army; g =
 log of the Brood's score over the enemy's.
 
@@ -85,13 +97,44 @@ log of the Brood's score over the enemy's.
   closes when those warriors are too few, which is seldom.
 - V the Clockwork nothing happens (no riders: no post, no shut); the four games came out the same.
 
-### Without the grub on post (`rampblock:nopost`)
+### The three ways, v the Crown (10 games each, the same games without it as the baseline)
 
-FILLED BELOW.
+| arm | the Brood's g, on minus off | better / worse | won or led (off 2) | grubs lost to riders (off 51) | everything lost to riders (off 140) | workers 4:00 / 6:00 / 8:00 (off 17.8 / 30.9 / 48.0) | income 8:00 / off | games it shut | riders shut out / up already |
+|---|---|---|---|---|---|---|---|---|---|
+| grub on post (`post`) | -0.21 (t -3.2) | 1 / 7 | 0 | 48 | 86 | 16.9 / 28.0 / 43.8 | 0.85 | 8 | 23 / 0 |
+| nearest grub runs (`on`) | 0.00 (t 0.0) | 3 / 4 | 2 | 41 | 132 | 17.7 / 30.1 / 47.5 | 0.97 | 8 | 16 / 0 |
+| turtle grown on the read (`ready`) | -0.29 (t -3.3) | 0 / 9 | 0 | 47 | 101 | 17.0 / 22.0 / 39.3 | 0.79 | 10 | 57 / 2 |
+
+- **The nearest grub runs**: no cost and no gain we can measure: as good as without it (3 better, 4 worse, mean 0.00),
+  fewer grubs to riders (41 against 51) but about as many creatures in all (132 against 140). It shut in 8 games, from
+  5:55 to 8:56, 27 to 60 s; all 16 riders it saw coming were shut out.
+- **The turtle grown on the read**: the worst. It shuts the main from the read (3:10 to 4:20) to the riders' coming and again
+  and again after (2 to 8 shuts a game, 38 to 126 s), so the Brood's own grubs on their way out to new ground and its
+  first waves wait at their own wall: workers at 6:00 22 against 31.
+- In the two arms with a grub waiting or a turtle grown early, the Brood keeps its grubs safer but loses more by its own
+  wall than the riders take. (The `ready` arm also ran with the two engine fixes above, the others without: they touch
+  only units in pockets and units under a new footprint.)
+- **Why it gains so little v the Crown COMPUTER**: the grubs its riders kill are out at the natural and the new ground,
+  outside the main, and the Brood computer already guards its grubs at home against riders (brood-anti-riders, Raptors by
+  3:00, its warriors guard, no chase): with 10-17 warriors at home it seldom needs the wall (`strong`: 2 to 12 times a game
+  the riders came and its warriors were enough), and the riders seldom ride up into the main at all. The owner's game was
+  different: a human's riders go where the grubs are, and the 24 he killed at 4-6 min were in the main.
+- **A weakness of the turtle as a last-moment wall**: a grub's cocoon starts at 15% health (90 hp of 600) and grows 20 hp
+  a second. Riders already at the ramp kill it in a few seconds and ride up (`staged_greenhold_3_cocoon_killed.png`). In
+  the real games it held (shut in time: riders seen 40 tiles out), but against a human rushing straight up the ramp it
+  would not. A walking turtle rooting is a full 600 hp at once, but keeping one ready means the `ready` way's cost.
 
 ## 4. The verdict
 
-FILLED BELOW.
+- **Built, measured, left OFF** (`rampblock:on` turns it on). The wall works (riders shut out every time it shut in time),
+  but against the Crown computer it does not pay: the best way (the nearest grub runs) is a wash, the owner's way (a grub
+  waiting on the ramp) and the early turtle cost the Brood more than the riders take.
+- Against a human it may be worth more (a human's riders go up into the main for the grubs). The owner can try it with
+  `-- rampblock:on` in a skirmish against the Hard Brood and his own Horseman rush; if it should be on, it is one line
+  (`AIBroodRampBlock.on`).
+- If the owner wants the Brood to have a real last-moment wall: the smallest design change would be a gate cocoon that is
+  hard from the start (say a turtle's cocoon laid ON A RAMP starts at full armour or half health), so a grub can close a
+  ramp under the riders' noses. Not built (a balance change: the owner's call).
 
 ## 5. Tests and pictures
 
@@ -99,10 +142,36 @@ FILLED BELOW.
   [spot] the gate spot is found; [post] a grub waits on it; [shut] riders come: the grub turns into a turtle and the 9
   cells are solid; [blocked] riders sent to the Mother don't get onto the main; [pocket] the shut main is no pocket;
   [open] riders gone, a Raptor sent out: the turtle gets up and the Raptor gets out; the turtle stands by its spot;
-  [reshut] riders again: it roots at once; [off] switched off: nothing. All 12 pass.
+  [reshut] riders again: it roots at once; [off] by default: nothing; [nopost] on: no grub waits, riders come, a grub runs
+  to the ramp and shuts it. All 14 pass.
 - `tools/probe_ramp_spots.gd`: the gate spot of both starts of every map.
-- `tools/shot_brood_ramp_block.gd` (under xvfb): pictures in `docs/shots/brood_ramp_block/`.
+- `tools/shot_brood_ramp_block.gd` (under xvfb): pictures in `docs/shots/brood_ramp_block/`, Greenhold, the Brood's
+  main at the top of each picture:
+  - `ready_greenhold_1_ready.png`: the gate turtle grown across the ramp; `ready_greenhold_2_shut.png`: four Horsemen at
+    the foot of the shut ramp, 12 s after they came (none got up; the turtle at 544 of 600); `ready_greenhold_3_open.png`:
+    the riders gone, a Raptor sent out: the turtle got up and stands on the ramp, the Raptor walked out past it;
+    `ready_greenhold_4_reshut.png`: riders again, it roots at once.
+  - `staged_greenhold_1_post.png`: the grub on post on the ramp (`post`); `2_shut`: riders come, its cocoon shuts the
+    ramp; `3_cocoon_killed`: the riders killed the 90-hp cocoon and rode up (the weakness above); `4_open`, `5_reshut`.
+- Existing Brood tests (the ramp block off by default, so only the two engine fixes touch them): see the report.
 
 ## 6. Claude's choices (for the owner to confirm)
 
-FILLED BELOW.
+1. **One Mound Turtle is the whole wall.** The owner pictured a creature narrowing the ramp to one tile and a grub closing
+   the last tile; here one turtle's 3 x 3 footprint closes the whole 3-wide ramp and only a turtle may root on a ramp, so
+   there is no second piece. The "narrowed ramp" is the grub (or the walking turtle) standing on it while it is open.
+2. **OFF by default** (the measure), with the "nearest grub runs" way as what `rampblock:on` plays (no cost); the owner's
+   own way behind `rampblock:post`.
+3. **It shuts only while its warriors at home are too few** (under 1.25 times the riders) and opens when they are twice the
+   riders: a wall that keeps its own army in was worse than none in the first build (its Raptors stood at their own turtle
+   and were cut down from below).
+4. **It opens for an enemy army at the ramp** (muskets, guns): the Brood can't fight over its own turtle; a wall an army
+   stands under helps the army.
+5. **It opens only when its own want through** (a wave, a creature sent out or in) after 25 s with no rider near; while
+   nobody needs out it stays shut (the turtle is a supply turtle then: 12 supply).
+6. **Riders "seen coming" = within 40 tiles of the ramp and seen** (a rider covers 3.5 tiles a second; at 26 tiles the shut
+   came too late).
+7. **No food is kept for it** (`rampblock:keep` keeps 100 from 3:00: it held the eggs back).
+8. **The two engine fixes are on for everyone** (no pushing across a cliff, no squeezing through an enemy's rooted creature).
+   Both are rules any wall needs; a unit shut in by enemy creatures now has to break one to get out.
+9. **Only Normal and up, skirmish only**; Easy never walls.
