@@ -170,7 +170,8 @@ func _setup() -> void:
 	var worth := {}
 	for f in WWRules.FACTIONS:
 		worth[f] = w.land_worth(f)
-	check("the starts are close in worth (7-12: the Crown and the Clockwork more in a three-side war)", worth.values().all(func(v) -> bool: return int(v) >= 7 and int(v) <= 12), worth)
+	# (stage 1b, rules version 5: in a three-side war the Crown, between the other two, also starts with Rio and Virginia)
+	check("the starts are close in worth (7-12; the Crown up to 20 in a three-side war)", worth.keys().all(func(f) -> bool: return int(worth[f]) >= 7 and int(worth[f]) <= (20 if f == "crown" else 12)), worth)
 	check("heroes with the Crown's and the Clockwork's armies, none with the Brood",
 		w.heroes_with(String(w.armies_of("crown")[0]["id"])).size() == 3 and w.heroes_with(String(w.armies_of("clockwork")[0]["id"])) == ["hollweg"]
 		and w.heroes_with(String(w.armies_of("brood")[0]["id"])).is_empty(), "")

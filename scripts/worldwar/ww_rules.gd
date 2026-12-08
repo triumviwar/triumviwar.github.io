@@ -15,16 +15,18 @@ const CAPITAL := {"crown": "rome", "clockwork": "nuremberg", "brood": "amazon"}
 ## (the Crown's fourth region, Lyon, only in a three-side war: it stands between the other two: START_THIRD)
 const START := {"crown": ["rome", "naples", "milan"], "clockwork": ["nuremberg", "saxony", "poland"],
 	"brood": ["amazon", "para", "new_granada"]}
-const START_THIRD := {"crown": ["lyon", "lisbon"], "clockwork": ["vienna"], "brood": []}
+const START_THIRD := {"crown": ["lyon", "lisbon", "rio", "virginia"], "clockwork": ["vienna"], "brood": []}
 ## In a TWO-SIDE war a side may start with more (START_TWO[side][its enemy]): the free land round each start decides a
 ## two-side war, and the Crown's (Europe, Africa, the sea from Lisbon) is the widest (docs/world_war_tune.md).
-const START_TWO := {"brood": {"crown": ["mato_grosso", "minas"]}}
+const START_TWO := {"brood": {"crown": ["mato_grosso", "minas", "rio"]}}
 ## STAGE 1B (rules version 4, docs/world_war_revamp.md): start regions that stand with more than their first building,
 ## by the number of sides in the war ("3" / "2"): {region: [[chain, tier], ...]} (only where a slot is free).
-const START_KIT := {"3": {}, "2": {}}
+## (rules version 5: in a three-side war the Crown's colonies of Rio and Virginia stand with a Palisade: the Crown's
+## foothold in the Americas, between the Brood's swamps and the sea.)
+const START_KIT := {"3": {"rio": [["walls", 1]], "virginia": [["walls", 1]]}, "2": {}}
 ## A side NOT in the war: its home lands (START) are free countries with ABSENT_GUARD times the usual militia (the
 ## Clockwork's: the free cities of the Empire, walled; the others' homes stand as any free land).
-const ABSENT_GUARD := {"clockwork": 3.0}
+const ABSENT_GUARD := {"clockwork": 3.0, "crown": 2.5}
 const START_GOLD := 600
 
 const SEASONS := ["Spring", "Summer", "Autumn", "Winter"]
@@ -238,7 +240,13 @@ const EVENT_CHANCE := 0.2
 ## newest. WWWar.num() reads every tuned number through this.
 ## 4 = SETTLEMENTS: building slots and chains, recruitment from buildings, MOVEMENT POINTS (docs/world_war_revamp.md;
 ## V3 keeps a war of versions 1-3 on its one building a region and one step a season).
-const RULES_VERSION := 4
+## 5 = STAGE 1B (docs/world_war_revamp.md): the start lands measured with 100-war simulations (the Crown's Rio and
+## Virginia with Palisades in a three-side war, the Brood's Rio against the Crown, the absent Crown's homeland guarded
+## x2.5). V4 keeps a war of version 4 as it was.
+const RULES_VERSION := 5
+const V4 := {"START_THIRD": {"crown": ["lyon", "lisbon"], "clockwork": ["vienna"], "brood": []},
+	"START_TWO": {"brood": {"crown": ["mato_grosso", "minas"]}}, "START_KIT": {"3": {}, "2": {}},
+	"ABSENT_GUARD": {"clockwork": 3.0}}
 const V2 := {"CALL_OFF_AI": false}
 const V3 := {"SETTLEMENTS": false, "MOVE_POINTS": 1, "VS": {"brood": {"crown": 1.25, "clockwork": 1.05}}, "UNREST_SIZE": 0.5,
 	"SEA_LOSS": {"clockwork": 0.05, "brood": 0.1}, "AI_BUILD_AT": 0.7}
@@ -372,6 +380,8 @@ static func value(k: String, rv: int) -> Variant:
 		return V2[k]
 	if rv < 4 and V3.has(k):
 		return V3[k]
+	if rv < 5 and V4.has(k):
+		return V4[k]
 	if _consts.is_empty():
 		_consts = (WWRules as Script).get_script_constant_map()
 	return _consts.get(k, null)
