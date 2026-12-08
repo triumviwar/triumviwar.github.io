@@ -614,7 +614,7 @@ func _army_box(a: Dictionary, fs: int) -> Control:
 	l.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
 	v.add_child(l)
 	if mine and not busy:
-		var row := HBoxContainer.new()
+		var row := HFlowContainer.new()          # (wraps: a Sire's LEADS IT buttons join the row)
 		v.add_child(row)
 		if String(a["id"]) != map.selected_army and not bool(a["moved"]):
 			var pick: Button = main._button("MARCH WITH THIS ARMY", func() -> void: _select(String(a["id"]), String(a["at"])))
@@ -1506,7 +1506,7 @@ func _fill_card4(rid: String) -> void:
 			cl.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
 			card_box.add_child(cl)
 		if mine:
-			var row := HBoxContainer.new()
+			var row := HFlowContainer.new()          # (wraps on a narrow card: GROW TO BROOD MIRE is long)
 			card_box.add_child(row)
 			var bb: Button = main._button("BUILD...", func() -> void: _open_browser(rid, ""))
 			bb.add_theme_font_size_override("font_size", fs)
@@ -1867,6 +1867,8 @@ func _leaders_box(rid: String, o: String, mine: bool, fs: int) -> void:
 			words += "  " + Loc.t("It guards its ground (+%d) and may lead an army.") % int(war.numf("LEADER_GUARD"))
 		if not (l.get("grow", {}) as Dictionary).is_empty():
 			words += "  " + Loc.t("Growing: %d season(s) left.") % int(l["grow"]["left"])
+		elif int(l["t"]) < 3:
+			words += "  " + Loc.t("It may grow into the %s.") % Loc.t(WWBuild.leader_name(String(l["kind"]), int(l["t"]) + 1))
 		var lt := UiStyle.text(words, fs - 1, UiStyle.TEXT, HORIZONTAL_ALIGNMENT_LEFT)
 		lt.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		lt.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
@@ -1882,7 +1884,7 @@ func _leaders_box(rid: String, o: String, mine: bool, fs: int) -> void:
 		br.add_child(wb)
 		if int(l["t"]) < 3:
 			var nt := int(l["t"]) + 1
-			var gb: Button = main._button(Loc.t("GROW INTO THE %s (%d gold, %d seasons)") % [Loc.t(WWBuild.leader_name(String(l["kind"]), nt)).to_upper(), war.leader_grow_cost(lid), int(WWBuild.LEADER_COST[nt][1])], func() -> void:
+			var gb: Button = main._button(Loc.t("GROW (%d gold, %d seasons)") % [war.leader_grow_cost(lid), int(WWBuild.LEADER_COST[nt][1])], func() -> void:
 				if not _send({"k": "lgrow", "l": lid}):
 					war.leader_grow(lid)
 				_fill_card(rid)

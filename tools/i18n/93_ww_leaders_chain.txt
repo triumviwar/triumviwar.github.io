@@ -82,9 +82,13 @@ es Camina por tu propia tierra (dos pasos por estación): toca una región ilumi
 pt Nenhum lugar para onde andar nesta estação.
 es Ningún sitio adonde caminar esta estación.
 
-> GROW INTO THE %s (%d gold, %d seasons)
-pt CRESCER PARA %s (%d de ouro, %d estações)
-es CRECER A %s (%d de oro, %d estaciones)
+> GROW (%d gold, %d seasons)
+pt CRESCER (%d de ouro, %d estações)
+es CRECER (%d de oro, %d estaciones)
+
+> It may grow into the %s.
+pt Pode crescer para %s.
+es Puede crecer a %s.
 
 > One more regiment a season; new kinds when grown once, 15% cheaper when grown twice.
 pt Um regimento a mais por estação; novos tipos ao crescer uma vez, 15% mais barato ao crescer duas vezes.
