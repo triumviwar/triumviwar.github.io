@@ -13,8 +13,9 @@ were the computers' searches (ai/build 450 ms, ai/brood/grow 390, ai/brood/army 
   unit, building, resource and fog every 5 s, is the same to the byte); two change it a little, on purpose, and only in
   SPEED (a phone's default) or only in the Brood computer's timing.
 - Measured on this computer with the owner's match from 13:00 to 14:00 (256 units, ~100 buildings), SPEED, everything
-  off against everything on: the game's tick 61 -> 50 ms on average (p95 103 -> 92, p99 149 -> 135, longest 607 -> 389),
-  the units' share 17.5 -> 13.6 ms a frame (-22%), frames over 50 ms 1,335 -> 981, 26.7 -> 32.1 frames a second.
+  off against everything on, two pairs of runs: the game's tick 10-18% shorter on average, the units' share 13-22% less,
+  the gear network 29-38% less, frames over 50 ms down a third, the longest frames (a new gear ring painted: 500-600 ms)
+  gone; 26.7 -> 32.1 and 50.7 -> 55.6 frames a second.
 - On the phone (estimated from his own minute lines, not measured: no phone here): about 15 -> 17 frames a second from
   13:00, the 700 ms "gear draw" freeze and the gear network's 60 ms frames gone, the Brood computer's long thinks split
   in two. 30 frames a second is NOT reached: the units' own work is still most of a frame (see "What is left").
@@ -100,21 +101,42 @@ every other frame; times per frame):
 
 (LOOKS with everything off gave 17.32 / 5.75 / 3.12 and a 61.0 ms tick: SPEED's earlier savings are in the drawing.)
 
-REPEAT_PLACEHOLDER
+The same pair again later, when the machine was less busy (every number about half the first pair's):
+
+| | all off | all on |
+|---|---|---|
+| game tick, ms avg / p95 / p99 / longest | 32.5 / 56.8 / 83.1 / 623 | 29.2 / 50.7 / 78.6 / 187 |
+| units, ms a frame | 9.16 | 7.95 |
+| the gear network (game/gears), ms a frame | 0.28 | 0.20 |
+| drawing the gear rings (gear draw), ms a frame | 0.54 | 0.26 |
+| frames a second / 1% low | 50.7 / 7.8 | 55.6 / 10.6 |
+| frames over 50 ms | 243 | 159 |
+| the longest frame | 625 ms (gear draw 575: a new ring baked) | 189 ms (the Clockwork computer's next Clocktower spot) |
+
+Both pairs together: the units' share -13% to -22%, the game's tick -10% to -18% on average, the gear network -29% to
+-38%, the gear rings' drawing about halved, and the half-second "gear draw" freezes gone.
 
 ### The phone, estimated
 His minute 16 (15 fps): units 399 ms a second, game 133 (gears 66), computers 102, buildings 91, the rest (drawing,
 HUD, engine) about 275. With the measured shares (units 0.78, gears 0.72, the rest of the game 0.95, computers 0.91):
-about 120 ms a second less, so about 17 frames a second where he had 15, and the 1% low no longer set by the gear draw
+about 100-120 ms a second less, so about 16-17 frames a second where he had 15, and the 1% low no longer set by the gear draw
 (700 ms) and the gear network (60 ms). The Clockwork computer's Clocktower search (ai/build 450 ms on the phone) and the
 Brood computer's morphs search (about 120 ms here, ~350 there) are still long single frames.
+
+Data: docs/perf/pl_speed_off.csv and pl_speed_on2.csv (the first pair), pl_speed_off2 / pl_speed_on3 (the second),
+pl_full_off / pl_full_on (the whole games), each with its .md table.
 
 ## The same match
 - Switches 1, 2 and 5: the trace of 13:00-13:30 from the save (every unit's place, health, order, every building, money,
   fog, every 5 s) is byte for byte the same with `perflategears:off perflatebake:off` and with them on.
 - Switches 3 and 4 change the match on purpose: 3 only in SPEED, 4 the Brood computer's timing.
 
-GAMES_PLACEHOLDER
+### A whole game with switches 3 and 4 on
+The owner's match from 0:00 to 10:00 in SPEED, all on against all off (one game each, the same seed): it plays out a
+little differently, as expected, and stays the same kind of game. At 10:00 the Brood had earned 7,633 (on) / 8,109 (off),
+the Clockwork 11,319 / 10,746; armies 2,145 / 3,365 and 2,115 / 2,790 (one game each: the usual spread between two
+games of a seed that drift apart). The game's tick over the 10 minutes: 9.1 against 11.9 ms on average, p99 44.6 against
+50.8, longest 232 against 336; processor time in minute 10 37.1 s against 42.5 s.
 
 ## Tests
 
