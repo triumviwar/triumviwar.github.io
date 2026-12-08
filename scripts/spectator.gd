@@ -269,7 +269,8 @@ var _expand_at := Vector2.INF
 var _expand_t := -999.0
 var _tour_i := 0
 var _rt := 0.0               # seconds the locked camera has run (the holds are in these: the screen's time, not the match's)
-var _home_left_t := -999.0   # when a home shot gave way after its maximum hold (no cut-in back for HOME_REST s)
+var _home_left_t := -999.0   # when a home shot gave way after its maximum hold (home cuts back in once the shot that
+                             # took over has had its minimum hold, or after HOME_REST s)
 const HOME_REST := 8.0
 
 
@@ -312,7 +313,7 @@ func _choose() -> void:
 		return
 	var hold: Array = SHOTS.get(poi_kind, [0.0, HOLD, HOLD * 3.0])
 	# a threat at home cuts in at once (unless home is already on screen)
-	if best[0] == "home" and poi_kind != "home" and game.clock - _home_left_t > HOME_REST:
+	if best[0] == "home" and poi_kind != "home" and (game.clock - _home_left_t > HOME_REST or poi_t >= float(hold[1])):
 		_switch(best)
 		return
 	if not cur.is_empty():
@@ -329,6 +330,8 @@ func _choose() -> void:
 		var other: Array = []
 		for c in cands:
 			var s := float(c[2]) - (SAME_PENALTY if _same(c) else 0.0)
+			if poi_kind == "home" and not (c[0] in ["fight", "wave", "attack"]):
+				continue           # (home gives way only to its army in action, then comes back after that shot's hold)
 			if not _same(c) and (other.is_empty() or s > float(other[2])):
 				other = [c[0], c[1], s]
 		if not other.is_empty() and float(other[2]) >= poi_score - SAME_PENALTY - 25.0:
