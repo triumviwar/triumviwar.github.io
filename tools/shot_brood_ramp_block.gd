@@ -112,16 +112,34 @@ func _staged() -> void:
 	await shot("1_post", mid)
 	var dir: Vector2 = (rb.foot - rb.top).normalized()
 	var rs: Array = []
-	for i in 5:
-		rs.append(g._add_unit("cuirassier", 1, rb.foot + dir * 8.0 * Defs.TILE + Vector2(i * 22.0, (i % 2) * 22.0)))
+	for i in 4:
+		rs.append(g._add_unit("cuirassier", 1, rb.foot + dir * 24.0 * Defs.TILE + Vector2(i * 22.0, (i % 2) * 22.0)))
 	var q := BroodNew.queen(g, 0)
 	for r in rs:
 		r.cmd_move(q.position)
+	var t0 := g.clock
 	await wait_for(func() -> bool: return rb.is_shut(), 8.0)
-	await wait(1.5)
+	print("SHUT after %.2f s, gate cell %s inside %s foot %s" % [g.clock - t0, str(rb.cell), str(rb.inside), str(g.cell_of(rb.foot))])
+	await wait(6.0)
 	await shot("2_shut", mid)
-	await wait(10.0)
+	var lastc := {}
+	for k in 50:
+		await wait(0.2)
+		for r in rs:
+			if r.dead:
+				continue
+			var c := g.cell_of(r.position)
+			if lastc.get(r, Vector2i(-9, -9)) != c:
+				if OS.get_cmdline_user_args().has("trace"):
+					print("TRACE %.1f rider %d cell %s h %d order %s solid %d" % [g.clock, r.get_instance_id() % 1000, str(c), g.height[g.idx(c)], r.order, g.solid[g.idx(c)]])
+				lastc[r] = c
+		if OS.get_cmdline_user_args().has("trace") and k % 5 == 0:
+			print("GATE %.1f shut %s turtle %s mode %s coc %s solid(15,22) %d said %s" % [g.clock, str(rb.is_shut()), str(rb.turtle != null), rb.turtle.tesla_mode if rb.turtle else "-", str(rb.turtle.nb.has("coc")) if rb.turtle else "-", g.solid[g.idx(rb.cell + Vector2i(1, 1))], str(rb.said.slice(-2))])
 	await shot("3_shut_riders_stuck", mid)
+	for r in rs:
+		if not r.dead:
+			var c := g.cell_of(r.position)
+			print("RIDER cell %s h %d ramp %d region %d inside-region %d foot-region %d shut %s" % [str(c), g.height[g.idx(c)], g.ramp[g.idx(c)], g.region_of(c), g.region_of(rb.inside), g.region_of(g.cell_of(rb.foot)), str(rb.is_shut())])
 	for r in rs:
 		if not r.dead:
 			r.die()

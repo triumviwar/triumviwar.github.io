@@ -38,6 +38,8 @@ static var grub_at := 120.0 if ARGS.has("rampblock:early") else 9999.0      # (s
                                  # even before a rider is seen (`rampblock:early`: from 2:00; a test sets 0)
 static var no_post := not ARGS.has("rampblock:post")      # (no grub waits on the ramp: riders seen, the nearest grub in the
                                                     # main runs there and turns into the turtle; the posted grub cost work)
+static var ready := ARGS.has("rampblock:ready")      # (the turtle grown on the spot as soon as riders are read, before
+                                                    # they come: they find a full-health turtle, not a 90-hp cocoon)
 static var keep_on := ARGS.has("rampblock:keep")      # (the turtle's food kept from 3:00 while the grub waits: off, it cost eggs)
 const STRONG := 2.0             # its warriors at home worth this many times the riders it sees: no gate (they meet them)
 const WEAK := 1.25              # ... and it shuts only while they are worth less than this many times them
@@ -123,6 +125,7 @@ func tick(q: Unit) -> void:
 		grub = null
 	if turtle != null and (not is_instance_valid(turtle) or turtle.dead):
 		n["turtle_lost"] += 1
+		_lost_t = game.clock          # (killed: no new grub walks into whoever killed it for a while)
 		_unhold(turtle)
 		turtle = null
 		_gate(false)
@@ -182,6 +185,16 @@ func tick(q: Unit) -> void:
 		if grub != null and grub.order == "nb_morph":
 			return
 		_release_grub()
+		if ready and _post_wanted() and game.clock - _lost_t >= LOST_COOL and not _foe_near(spot, SAFE_R) \
+				and not _army_near():
+			var gr0 := _pick_grub()
+			if gr0 != null and BroodRoot.morph_problem(game, ai.team, BroodNew.TURTLE, gr0) == "":
+				grub = gr0
+				ai.held.append(gr0)
+				gr0.set_meta("ai_gate", true)
+				gr0.give({"o": "nb_morph", "k": BroodNew.TURTLE, "p": spot})
+				_shut_now("riders read: a grub grows a Mound Turtle across the ramp before they come")
+			return
 		if _shut_wanted(riders) and _post_wanted():
 			var gr := _pick_grub()
 			if gr != null and BroodRoot.morph_problem(game, ai.team, BroodNew.TURTLE, gr) == "":

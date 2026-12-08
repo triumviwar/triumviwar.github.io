@@ -3652,7 +3652,7 @@ func _push_units_out(r: Rect2, keep: Array = []) -> void:
 	for u in units:
 		if not u.dead and not u.is_air() and not keep.has(u) and r.grow(u.radius).has_point(u.position) \
 				and not _clear_at(u.position, u.ground_r(), u.team):
-			u.position = cell_center(nearest_free(cell_of(u.position), 8))
+			u.position = cell_center(nearest_free_reach(cell_of(u.position), 8, Rect2i(Vector2i(r.position / T), Vector2i((r.size / T).ceil()))))
 			note_move(u)
 			if u._k_fac == "brood" and BroodNew.on(self, u.team):
 				BroodRoot.start_pass(self, u)      # (put in a pocket between its own rooted creatures: it walks out through them)
@@ -3929,6 +3929,42 @@ func nearest_free_level(c: Vector2i, max_r := 8, team := -1) -> Vector2i:
 	return nearest_free(c, max_r, team)
 
 
+## (brood-ramp-block) The nearest free cell of the open map a unit can get to from c WITHOUT crossing a cliff: a flood
+## over free ground and the cells of `through` (the footprint just put down on it), never cliffs or other solid ground,
+## nearest by steps, within max_r cells either way. A unit standing where a building or a rooted creature has just been put down is put here: the plain
+## nearest_free looked across cliffs, so a Horseman at the foot of a ramp a Mound Turtle shut was put up on the main.
+## Falls back to nearest_free.
+func nearest_free_reach(c: Vector2i, max_r := 8, through := Rect2i()) -> Vector2i:
+	if not in_map(c):
+		return nearest_free(c, max_r)
+	if is_free(c) and in_open_map(c):
+		return c
+	var seen := {c: true}
+	var q: Array = [c]
+	var head := 0
+	var pocket := Vector2i(-1, -1)
+	while head < q.size():
+		var cc: Vector2i = q[head]
+		head += 1
+		if cc != c and is_free(cc):
+			if in_open_map(cc):
+				return cc
+			if pocket.x < 0:
+				pocket = cc          # (shut in where it stood: it stays on its side, in the pocket)
+		for dd in [Vector2i(1, 0), Vector2i(-1, 0), Vector2i(0, 1), Vector2i(0, -1)]:
+			var m: Vector2i = cc + dd
+			if seen.has(m) or not in_map(m) or absi(m.x - c.x) > max_r or absi(m.y - c.y) > max_r:
+				continue
+			seen[m] = true
+			var i := idx(m)
+			if cliff[i] != 0 or (solid[i] != 0 and solid[i] != 5 and not through.has_point(m)):
+				continue
+			q.append(m)
+	if pocket.x >= 0:
+		return pocket
+	return nearest_free(c, max_r)
+
+
 ## Walkable for everyone: open ground or a Farm's crop rows (not gates).
 func open_cell(c: Vector2i) -> bool:
 	return in_map(c) and (solid[idx(c)] == 0 or solid[idx(c)] == 5)
@@ -4026,7 +4062,9 @@ func sealed_in(p: Vector2) -> bool:
 ## Last resort for a unit sealed in a pocket: the nearest cell of the open map it can reach
 ## by walking through buildings (and walls) only, never through cliffs, trees or water.
 ## Vector2.INF when there's none within reach (terrain shuts it in: it stays put).
-func escape_point(p: Vector2) -> Vector2:
+## (brood-ramp-block) team >= 0: never through another side's rooted Brood creature (a Mound Turtle shutting a ramp is a
+## wall: a Horseman shut in a pocket at its foot squeezed through it onto the Brood's main).
+func escape_point(p: Vector2, team := -1) -> Vector2:
 	var start := cell_of(p)
 	var seen := {start: true}
 	var q: Array = [start]
@@ -4042,6 +4080,8 @@ func escape_point(p: Vector2) -> Vector2:
 				continue
 			seen[nc] = true
 			if solid[idx(nc)] != 1:
+				if team >= 0 and solid[idx(nc)] == 2 and int(nb_cells.get(idx(nc), team)) != team:
+					continue
 				q.append(nc)
 	return Vector2.INF
 

@@ -4458,7 +4458,7 @@ func compute_path() -> void:
 		if nex != Vector2.INF:
 			path = PackedVector2Array([nex]) + game.find_path(nex, path_goal, siege, _path_margin(), team)
 	elif game.sealed_in(position) and game.region_of(game.cell_of(path_goal)) != game.region_of(game.cell_of(position)):
-		var out := game.escape_point(position)
+		var out := game.escape_point(position, team)
 		if out != Vector2.INF:
 			squeeze_t = 3.0
 			path = PackedVector2Array([out]) + game.find_path(out, path_goal, siege, _path_margin(), team)
