@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.414": ["Os computadores jogam com a própria névoa de guerra: ondas, ataques e caçadas só vão atrás de inimigos e prédios que o seu lado viu."],
 	"0.38.413": ["Ferramentas: verificação do tamanho das unidades (cada unidade medida contra um homem e um cavalo). Nada muda no jogo."],
 	"0.38.412": ["Guerra Mundial: a Mãe da Ninhada e todos os Pais andam pelo mapa e as criaturas nascem onde eles estão (um Pai pode liderar um exército, 15% mais forte, mas suas criaturas não nascem enquanto isso); regiões Mecânicas cortadas de Nuremberg ou de uma Mola Mestra rendem e constroem bem menos; o mapa usa os ícones de unidades e prédios da partida; terras iniciais mais justas."],
 	"0.38.411": ["Os cavalos esperam dentro do Criador de Cavalos: os novos ficam no cercado (o cartão os conta) e saem ao lado de quem vem buscar, pelo lado que ele alcança, então um criador cercado de prédios ainda funciona. Clique direito no criador com soldados para pegar cavalos; cavalos soltos perto dele voltam para dentro."],

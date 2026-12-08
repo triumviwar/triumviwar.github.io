@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.414", "items": [
+		"The computers play by their own fog of war: waves, raids and hunts only go for enemies and buildings their side has seen.",
+	]},
 	{"v": "0.38.413", "items": [
 		"Tools: a unit size check (every unit measured against a man and a horse, contact sheets). No game change.",
 	]},
