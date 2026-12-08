@@ -4232,7 +4232,8 @@ func _draw_panel(font: Font) -> void:
 						" (spent: its crushers pay a quarter; expand)" if bb.lode <= 0.0 else (" (running low)" if bb.lode_left() < Defs.SOIL_LOW else ""),
 						int(round(coal * 100)), " (spent: its Boilers fill at a third)" if coal <= 0.0 else (" (running low)" if coal < Defs.SOIL_LOW else "")]
 			elif bb.kind == "horse_breeder" and bb.built and (e.team == game.human or game.demo):
-				info = "%s  ·  " % game.horses_text(bb.team) + info
+				# (breeder-horses: the horses waiting inside it, then the side's count)
+				info = Loc.t("Horses in the paddock: %d") % BreederHorses.inside(game, bb).size() + "  ·  %s  ·  " % game.horses_text(bb.team) + info
 			elif (bb.kind == "barracks" or bb.kind == "foundry") and bb.built and (e.team == game.human or game.demo):
 				# (translated before the number goes in: the whole line's Loc.t below split it at ":" and missed it; qa-click-sweep)
 				info = Loc.t("Horses here: %d (Horsemen, Dragoons, cannons, mortars and wagons need one each)") % game.horses_at(bb) + "  ·  " + info

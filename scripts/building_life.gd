@@ -101,7 +101,7 @@ const PADDOCK_ART := {
 	"anchor": Vector2(20.6, 27.7),
 	"states": {"built": {"centre": Vector2(14.2, -35.1), "radius": Vector2(22.0, 5.3)},
 		"damaged": {"centre": Vector2(20.6, -34.0), "radius": Vector2(18.4, 5.0)}},
-	"busy": 2, "idle": 1, "speed": 6.0, "walk_fps": 5.0, "graze_fps": 1.5, "rest": Vector2(1.5, 4.5),
+	"busy": 2, "idle": 1, "max": 5, "speed": 6.0, "walk_fps": 5.0, "graze_fps": 1.5, "rest": Vector2(1.5, 4.5),
 }
 const HORSE_ANIMS := ["idle", "walk", "graze"]
 const HORSE_DIRS := ["s", "se", "e", "ne", "n"]
@@ -348,6 +348,7 @@ func check() -> void:
 			has_breeder = pv
 			_show_prop()
 	if not horses.is_empty():
+		_inside = BreederHorses.inside(b.game, b) if b.built and not b.dead else []
 		_show_horses()
 		_paddock_coats()
 
@@ -597,7 +598,7 @@ func _paddock_setup() -> void:
 		_h_tex.append(tr)
 		_h_mask.append(mr)
 		_h_n.append(nr)
-	var n := maxi(int(PADDOCK_ART["busy"]), int(PADDOCK_ART["idle"]))
+	var n := int(PADDOCK_ART["max"])     # (breeder-horses: up to BreederHorses.SHOWN_MAX horses inside + the one being bred)
 	var shader: Shader = (b.sprite.material as ShaderMaterial).shader
 	# two different coats, by the cell (the same every time)
 	var first := posmod(hash(b.cell), HorseCoat.COATS.size())
@@ -622,24 +623,37 @@ func _paddock_setup() -> void:
 		_h_flip.append(false)
 
 
-## How many horses stand in it now: `busy` while it trains, else `idle`.
+var _inside: Array = []          # (breeder-horses) the horses waiting inside it (BreederHorses.inside, twice a second)
+
+
+## How many horses stand in it now (breeder-horses): the horses inside it (up to BreederHorses.SHOWN_MAX), and the one
+## being bred while it trains one. An empty breeder's paddock is empty.
 func horses_shown() -> int:
 	if pad_state == "":
 		return 0
-	return int(PADDOCK_ART["busy"]) if b._in_use else int(PADDOCK_ART["idle"])
+	var n := mini(_inside.size(), BreederHorses.SHOWN_MAX)
+	if b._in_use and not b.queue.is_empty() and String(b.queue[0]) == "horse":
+		n += 1
+	return mini(n, horses.size())
 
 
 ## The paddock's busy horses wear the coats of the horses queued at the breeder (the first
 ## queued horse's on the first one, ...; the rest, and idle ones, keep the building's own).
 func _paddock_coats() -> void:
+	var k_in := mini(_inside.size(), BreederHorses.SHOWN_MAX)
 	for i in horses.size():
 		var coat := _h_default[i]
-		if b._in_use:
+		if i < k_in:
+			var hu = _inside[i]
+			if is_instance_valid(hu) and HorseCoat.COATS.has(String(hu.coat)):
+				coat = String(hu.coat)          # (a horse inside: its own coat)
+		elif b._in_use:
+			var qi := i - k_in
 			var k := 0
 			for q in b.queue.size():
 				if String(b.queue[q]) != "horse":
 					continue
-				if k == i:
+				if k == qi:
 					if q < b.kits.size() and b.kits[q] is Dictionary and HorseCoat.COATS.has(String(b.kits[q].get("coat", ""))):
 						coat = String(b.kits[q]["coat"])
 					break
@@ -700,14 +714,19 @@ func _paddock(delta: float) -> void:
 					_h_goal[i] = _goal_for(i)
 					_h_mode[i] = 1
 		_place_horse(i, false)
-	# the nearer horse over the farther one
-	if horses.size() >= 2 and horses[0].visible and horses[1].visible:
-		var front0 := _h_pos[0].y > _h_pos[1].y
-		if front0 != (horses[0].get_index() > horses[1].get_index()):
-			var i0 := horses[0].get_index()
-			var i1 := horses[1].get_index()
-			b.move_child(horses[0], i1)
-			b.move_child(horses[1], i0)
+	# the nearer horses over the farther ones (their node slots kept, handed out by depth)
+	var vis: Array = []
+	for i in horses.size():
+		if horses[i].visible:
+			vis.append(i)
+	if vis.size() >= 2:
+		var slots: Array = vis.map(func(i: int) -> int: return horses[i].get_index())
+		slots.sort()
+		var by_y: Array = vis.duplicate()
+		by_y.sort_custom(func(a0: int, a1: int) -> bool: return _h_pos[a0].y < _h_pos[a1].y)
+		for j in by_y.size():
+			if horses[by_y[j]].get_index() != slots[j]:
+				b.move_child(horses[by_y[j]], slots[j])
 
 
 ## Somewhere to walk to: inside the paddock, not where the other horse is going.

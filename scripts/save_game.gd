@@ -300,6 +300,8 @@ static func capture(game: Game, cfg: Dictionary, replay := false) -> Dictionary:
 				ud["lead"] = ids[u.leader]
 			if u.graze_at != Vector2.INF:
 				ud["graze"] = _v2(u.graze_at)
+			if u.in_stable():
+				ud["stab"] = 1          # (inside its Horse Breeder: breeder-horses; it stands at the breeder's middle)
 		if u.is_mounted() or Defs.HARNESSED.has(u.kind):
 			ud["hh"] = snappedf(u.horse_hp, 0.01)
 		if u.horse_miles > 0.0:
@@ -826,6 +828,14 @@ static func restore(game: Game, d: Dictionary) -> void:
 			for hb in game.buildings:
 				if hb.team == u.team and not hb.dead and hb.haul_cap() > 0 and hb.cell == Vector2i(int(ud["hallc"][0]), int(ud["hallc"][1])):
 					u.cmd_gather(hb)       # (back at his Town Hall: a hauler again, no job)
+	# horses inside their Horse Breeder go back in (breeder-horses); an older save's free horses standing at a breeder too
+	for i in units_d.size():
+		var u = made[i]
+		if u != null and u.kind == "horse" and int(units_d[i].get("stab", 0)) == 1:
+			var br := BreederHorses.holder(game, u)
+			if br != null and br.built:
+				BreederHorses.put_in(game, u, br)
+	BreederHorses.sweep(game, true)
 	if Defs.cw_roster:
 		CwConsist.restore(game, units_d, made)       # coupled rail trains
 	for a in d.get("ai", []):
