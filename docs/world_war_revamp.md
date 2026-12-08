@@ -11,8 +11,9 @@ does with every number, how the computer wars came out, and the choices the owne
 SINCE 2026-12-08 (rules version 6, the section "Stage 1b and the owner's notes" at the end): the Brood's Mother and
 Sires WALK THE MAP and its creatures hatch where they stand (a Sire may lead an army, and its creatures wait meanwhile);
 a Clockwork region CUT OFF from Nuremberg and every Mainspring earns 40%, builds at half speed and raises no soldiers;
-the panels and the map show THE RTS's OWN ICONS; and stage 1b's start lands even out the computer wars. Older wars
-keep their rules.
+the panels and the map show THE RTS's OWN ICONS; and stage 1b's start lands (which evened out the one-on-one wars on
+their own) are in. Two pairings are still off balance on the final rules (the numbers at the end). Older wars keep
+their rules.
 
 - Every region now has a SETTLEMENT (a village, a town, a city, a great city; the Brood's are swamps) with BUILDING
   SLOTS, one more than its size.
