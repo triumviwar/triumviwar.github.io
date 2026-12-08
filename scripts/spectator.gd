@@ -15,7 +15,7 @@ extends Node
 ## enemy grub walking through that player's fog): its fights count the enemies that player sees, raiders at home are ones
 ## it sees, the army's look ahead only toward a target in sight.
 
-const THINK := 1.0          # seconds between looks for a point of interest
+const THINK := 0.5          # seconds between looks for a point of interest (a home threat is seen within this)
 const HOLD := 3.0           # seconds a point is held before the camera may switch
 const FIGHT_R := 300.0      # px: units this close count as one fight
 const FIGHT_KEEP := 450.0   # px: a fight that drifts this far is still the same fight
@@ -43,7 +43,7 @@ var mode: String:
 var poi := Vector2.INF      # where the follow camera is heading
 var poi_kind := ""          # fight, attack, defend, build, army, hall
 var poi_t := 0.0            # seconds on this point
-var history: Array = []     # [clock, kind, point, camera] each time the point changes (for tests)
+var history: Array = []     # [clock, kind, point, camera, seconds locked] each time the point changes (for tests)
 var fade := 0.0             # 0..1: black over the map during a cut
 var _fade_dir := 0          # 1 fading out, -1 fading in
 var _think_t := 0.0
@@ -136,9 +136,7 @@ func set_view(lk: bool, all: bool, t: int, quiet := false) -> void:
 	game.view_team = -1 if all else t
 	game.refresh_fog()
 	if lk and (not was_locked or team_changed):
-		poi = Vector2.INF
-		poi_kind = ""
-		_think_t = 0.0
+		_reset_director()
 		_held = game.camera.position
 		if game.replay and game.replay.cam_team >= 0:
 			game.replay.follow_camera(-1)        # (a replay's recorded camera and the locked one can't both drive it)
@@ -213,6 +211,9 @@ func _process(delta: float) -> void:
 	if not locked:
 		return
 	poi_t += delta
+	_rt += delta
+	if poi_kind != "":
+		stats[poi_kind] = float(stats.get(poi_kind, 0.0)) + delta
 	_think_t -= delta
 	if _think_t <= 0.0:
 		_think_t = THINK
@@ -222,77 +223,212 @@ func _process(delta: float) -> void:
 
 
 # ------------------------------------------------------------------ the director
+## THE COMMANDER'S EYE (job ai-camera, docs/ai_camera.md; the owner 2026-12-08: locked on the Brood it stayed on a
+## Pendulum hitting a building while the Brood's own base was under attack). The camera looks where that side's
+## commander would: every think it lists the SHOTS it could take, each with a priority, and keeps the one it has until a
+## shot clearly worth more turns up, its minimum hold is over, or its maximum hold runs out. A threat at home cuts in AT
+## ONCE, whatever is on screen.
+##   home     enemies it sees at its home (buildings, sites, rooted creatures, its Mother) or its own things there hit
+##   fight    its fights away from home (its units or buildings hit, or hitting an enemy it sees)
+##   wave     its army just set out on an attack (the computer's wave starts)
+##   attack   its army out on the attack
+##   expand   a new home point far from the others (a hall placed, a Mound Turtle rooted on new ground)
+##   build    a building it just placed
+##   army     its army, calm
+##   tour     calm: a look round its bases in turn (halls, the Mother, outposts)
+## Before 0.38.415 the watched fight was kept for as long as it went on, the biggest fight beat anything at home, and the
+## "raiders at home" check read buildings only, so the Brood (no buildings) never had a home at all.
+
+## kind -> [priority, minimum hold, maximum hold] (seconds of match time). Past its maximum a shot gives way to the best
+## OTHER shot (the same kind at the same place counts SAME_PENALTY less), so a calm camera alternates army / tour.
+const SHOTS := {
+	"home": [100.0, 2.0, 30.0],
+	"fight": [70.0, 3.0, 25.0],
+	"wave": [58.0, 4.0, 10.0],
+	"attack": [50.0, 3.0, 12.0],
+	"expand": [46.0, 4.0, 8.0],
+	"build": [30.0, 3.0, 6.0],
+	"army": [20.0, 4.0, 9.0],
+	"tour": [12.0, 4.0, 7.0],
+}
+const SWITCH_MARGIN := 15.0  # a shot must beat the one on screen by this much to take over before the maximum hold
+const SAME_PENALTY := 30.0   # past its maximum hold: the same kind at the same place counts this much less
+const WAVE_SHOW := 10.0      # seconds after a wave sets out that it is the "wave" shot (then "attack")
+const EXPAND_SHOW := 12.0    # seconds a new home point stays a shot
+const OUTPOST_R := 18.0      # (tiles) a home point this far from every one before is a new outpost
+const TOUR_R := 12.0         # (tiles) home points this close make one stop on the tour
+const HIT_RECENT := 3.0      # seconds: a thing hit this recently is in a fight
+
+var poi_score := 0.0        # the shot on screen's score when it was last seen
+var stats := {}             # kind -> seconds on screen (tools/ai_camera_watch.gd)
+var _was_attacking := false
+var _wave_t := -999.0
+var _known_pts := PackedVector2Array()
+var _known_init := false
+var _expand_at := Vector2.INF
+var _expand_t := -999.0
+var _tour_i := 0
+var _rt := 0.0               # seconds the locked camera has run (the holds are in these: the screen's time, not the match's)
+var _home_left_t := -999.0   # when a home shot gave way after its maximum hold (no cut-in back for HOME_REST s)
+const HOME_REST := 8.0
+
+
+func _reset_director() -> void:
+	poi = Vector2.INF
+	poi_kind = ""
+	poi_score = 0.0
+	poi_t = 0.0
+	history.clear()           # (a new player followed: a new story)
+	_think_t = 0.0
+	_quiet = 0.0
+	_known_init = false
+	_known_pts = PackedVector2Array()
+	_expand_at = Vector2.INF
+	_was_attacking = false
+	_wave_t = -999.0
+
 
 func _choose() -> void:
-	var c := _candidate()
-	if c.is_empty():
+	var cands := _shots()
+	if cands.is_empty():
 		return
-	var kind: String = c[0]
-	var at: Vector2 = c[1]
-	if poi == Vector2.INF:
-		_switch(kind, at)
-		return
-	if kind == poi_kind and at.distance_to(poi) < FIGHT_KEEP:
-		poi = at        # the same thing, moved on: keep tracking it
-		return
-	# hold every point long enough to watch; a quiet look home waits longer before
-	# taking the camera away from something
-	if poi_t < (HOLD * 2.0 if kind in ["army", "hall"] else HOLD):
-		return
-	_switch(kind, at)
-
-
-func _switch(kind: String, at: Vector2) -> void:
-	_quiet = 0.0
-	poi_kind = kind
-	poi = at
-	poi_t = 0.0
-	history.append([game.clock, kind, at, game.camera.position])
-
-
-## The most interesting thing the followed player is doing: [kind, point], in order:
-## its fight (the biggest, but the one being watched until it ends), its army on the
-## attack, raiders at home, a building it just placed, its army, its hall.
-func _candidate() -> Array:
-	var fights := _fights()
-	if poi_kind == "fight":
-		# stay with the fight being watched while it goes on (a lull between volleys
-		# doesn't end it)
-		for f in fights:
-			if (f[0] as Vector2).distance_to(poi) < FIGHT_KEEP:
-				_quiet = 0.0
-				return ["fight", f[0]]
-		_quiet += THINK
+	var cur: Array = []          # the shot on screen, still there
+	for c in cands:
+		if _kin(c[0], poi_kind) and (c[1] as Vector2).distance_to(poi) < FIGHT_KEEP:
+			if cur.is_empty() or float(c[2]) > float(cur[2]):
+				cur = c
+	if poi_kind == "fight" and cur.is_empty():
+		_quiet += THINK            # (a lull between volleys doesn't end the fight)
 		if _quiet < QUIET:
-			return ["fight", poi]
-	if not fights.is_empty():
-		var best: Array = fights[0]
-		for f in fights:
-			if float(f[1]) > float(best[1]):
-				best = f
-		return ["fight", best[0]]
+			cur = ["fight", poi, poi_score]
+	else:
+		_quiet = 0.0
+	var best: Array = cands[0]
+	for c in cands:
+		if float(c[2]) > float(best[2]):
+			best = c
+	if poi == Vector2.INF:
+		_switch(best)
+		return
+	var hold: Array = SHOTS.get(poi_kind, [0.0, HOLD, HOLD * 3.0])
+	# a threat at home cuts in at once (unless home is already on screen)
+	if best[0] == "home" and poi_kind != "home" and game.clock - _home_left_t > HOME_REST:
+		_switch(best)
+		return
+	if not cur.is_empty():
+		poi = cur[1]               # the same thing, moved on: keep tracking it
+		poi_kind = cur[0]
+		poi_score = float(cur[2])
+		if poi_t < float(hold[1]):
+			return
+		if poi_t < float(hold[2]):
+			if float(best[2]) > poi_score + SWITCH_MARGIN and not _same(best):
+				_switch(best)
+			return
+		# past its maximum: the best other shot (if there is one worth showing)
+		var other: Array = []
+		for c in cands:
+			var s := float(c[2]) - (SAME_PENALTY if _same(c) else 0.0)
+			if not _same(c) and (other.is_empty() or s > float(other[2])):
+				other = [c[0], c[1], s]
+		if not other.is_empty() and float(other[2]) >= poi_score - SAME_PENALTY - 25.0:
+			_switch(other)
+		elif poi_kind == "tour":
+			_tour_i += 1              # (nothing else to show: on to the next base)
+			poi_t = 0.0
+		return
+	# the shot on screen is over
+	if poi_t < float(hold[1]) * 0.5:
+		return
+	_switch(best)
+
+
+## wave and attack are one shot (the wave becomes the attack after WAVE_SHOW)
+static func _kin(a: String, b: String) -> bool:
+	return a == b or (a in ["wave", "attack"] and b in ["wave", "attack"])
+
+
+func _same(c: Array) -> bool:
+	return _kin(c[0], poi_kind) and (c[1] as Vector2).distance_to(poi) < FIGHT_KEEP
+
+
+func _switch(c: Array) -> void:
+	_quiet = 0.0
+	if poi_kind == "tour":
+		_tour_i += 1              # (the next tour shot goes to the next base)
+	if poi_kind == "home" and c[0] != "home":
+		_home_left_t = game.clock
+	poi_kind = c[0]
+	poi = c[1]
+	poi_score = float(c[2])
+	poi_t = 0.0
+	history.append([game.clock, poi_kind, poi, game.camera.position, _rt])
+
+
+## Every shot the followed player offers now: [[kind, point, score]], all of them only from what it can see.
+func _shots() -> Array:
+	var out: Array = []
+	var home := _home_threat()
+	if not home.is_empty():
+		out.append(["home", home[0], _score("home", float(home[1]))])
+	var terr := AITerritory.of(game)
+	for f in _fights():
+		if terr.home_dist(team, f[0], true) <= THREAT_R:
+			continue               # (a fight at home is the home shot)
+		out.append(["fight", f[0], _score("fight", float(f[1]))])
+	var army := game.army(team).filter(func(u: Unit) -> bool: return not u.off_field and not _rooted_home(u))
 	var ai := _ai()
-	var army := game.army(team).filter(func(u: Unit) -> bool: return not u.off_field)
-	if ai and ai._attacking and army.size() >= 2:
+	var attacking: bool = ai != null and ai._attacking and army.size() >= 2
+	if attacking and not _was_attacking:
+		_wave_t = game.clock
+	_was_attacking = attacking
+	if attacking:
 		var mass := _densest(army)
 		var tgt: Vector2 = ai._wave_target
 		if tgt != Vector2.ZERO and tgt.is_finite() and sees(tgt):
 			mass += (tgt - mass).limit_length(140.0)     # a little ahead, where it's going (only toward what it sees)
-		return ["attack", mass]
-	var th := _threat()
-	if th != Vector2.INF:
-		return ["defend", th]
-	var lp: Dictionary = game.last_placed[team]
-	if not lp.is_empty():
-		var hall := String(lp["kind"]) == game.faction_hall(team)
-		if game.clock - float(lp["t"]) < (14.0 if hall else 7.0):
-			return ["build", lp["at"]]
+		var k := "wave" if game.clock - _wave_t < WAVE_SHOW else "attack"
+		out.append([k, mass, _score(k, army.size() * 2.0)])
+	_note_outposts(terr)
+	if _expand_at.is_finite() and game.clock - _expand_t < EXPAND_SHOW:
+		out.append(["expand", _expand_at, _score("expand", 0.0)])
+	if game.last_placed.size() > team:
+		var lp: Dictionary = game.last_placed[team]
+		if not lp.is_empty():
+			var hall := String(lp["kind"]) == game.faction_hall(team)
+			if game.clock - float(lp["t"]) < (14.0 if hall else 7.0):
+				out.append(["expand" if hall else "build", lp["at"], _score("expand" if hall else "build", 0.0)])
 	if army.size() >= 3:
-		return ["army", _densest(army)]
-	var h := game._own_hall(team)
-	if h:
-		return ["hall", h.center()]
-	return []
+		out.append(["army", _densest(army), _score("army", 0.0)])
+	var stop := _tour_stop(terr)
+	if stop.is_finite():
+		out.append(["tour", stop, _score("tour", 0.0)])
+	elif out.is_empty():
+		var h := game._own_hall(team)
+		if h:
+			out.append(["tour", h.center(), _score("tour", 0.0)])
+	return out
+
+
+func _score(kind: String, value: float) -> float:
+	return float(SHOTS[kind][0]) + minf(20.0, value / 60.0)
+
+
+## (a rooted Brood creature is home, not army on the move)
+func _rooted_home(u: Unit) -> bool:
+	return u._k_nb and (u.kind == BroodNew.QUEEN or (BroodNew.ROOTERS.has(u.kind) and BroodNew.rooted(u)))
+
+
+## The candidate the director would take now ([kind, point], empty: none) (kept for the tests).
+func _candidate() -> Array:
+	var cands := _shots()
+	if cands.is_empty():
+		return []
+	var best: Array = cands[0]
+	for c in cands:
+		if float(c[2]) > float(best[2]):
+			best = c
+	return [best[0], best[1]]
 
 
 func _ai() -> AI:
@@ -308,15 +444,128 @@ func sees(p: Vector2) -> bool:
 	return game.side_sees(team, p)
 
 
-## Raiders at the followed player's home: an enemy it sees within THREAT_R of one of its buildings (INF: none).
-func _threat() -> Vector2:
+## Trouble at the followed player's home: [point, value] (empty: none). Home = its buildings and sites, its rooted
+## creatures, its Mother (AITerritory's home points, the same the computers use). Trouble = an enemy soldier it SEES
+## within THREAT_R of one (an unarmed worker only while something of ours by it has been hit), or one of its own things
+## there hit in the last HIT_RECENT s (its own things are always seen).
+func _home_threat() -> Array:
+	var pts := AITerritory.of(game).points(team, true)
+	if pts.is_empty():
+		return []
+	var seen := {}
+	var foes: Array = []
+	var hurt: Array = []
+	var value := 0.0
+	var done: Array[Vector2] = []
+	for p in pts:
+		var near := false
+		for q in done:
+			if q.distance_squared_to(p) < 100.0 * 100.0:
+				near = true
+				break
+		if near:
+			continue               # (a point this close to one looked round already: its ring is covered)
+		done.append(p)
+		for u in game.units_near(p, THREAT_R + 100.0):
+			if u.dead or u.off_field or u.aboard != null or seen.has(u):
+				continue
+			if (u.position as Vector2).distance_to(p) > THREAT_R + 100.0:
+				continue
+			if u.team == team:
+				if game.clock - u.hit_clock < HIT_RECENT:
+					seen[u] = true
+					hurt.append(u)
+				continue
+			if not game.hostile(u.team, team) or not sees(u.position):
+				continue
+			seen[u] = true
+			foes.append(u)
 	for b in game.buildings:
-		if b.team != team or b.dead:
+		if b.team == team and not b.dead and game.clock - b.hit_clock < HIT_RECENT:
+			hurt.append(b)
+	# an enemy counts if it's a soldier near a home point, or any enemy while our things there are being hit
+	var real: Array = []
+	for u in foes:
+		if (u.position as Vector2).distance_to(_nearest(pts, u.position)) > THREAT_R:
 			continue
-		for u in game.units_near(b.center(), THREAT_R):
-			if game.hostile(u.team, team) and not u.dead and not u.off_field and u.aboard == null and sees(u.position):
-				return u.position
-	return Vector2.INF
+		if not u.is_worker() or not hurt.is_empty():
+			real.append(u)
+			value += _worth(u)
+	if real.is_empty() and hurt.is_empty():
+		return []
+	for e in hurt:
+		value += _worth(e) * 0.5
+	var at := _densest(real) if not real.is_empty() else _densest_any(hurt)
+	return [at, value]
+
+
+static func _nearest(pts: PackedVector2Array, p: Vector2) -> Vector2:
+	var best := INF
+	var out := Vector2.INF
+	for q in pts:
+		var d := q.distance_squared_to(p)
+		if d < best:
+			best = d
+			out = q
+	return out
+
+
+## Raiders at the followed player's home: where (INF: none) (kept for the tests and the old callers).
+func _threat() -> Vector2:
+	var h := _home_threat()
+	return Vector2.INF if h.is_empty() else h[0]
+
+
+## A home point far from all the ones known before: a new outpost (a hall placed, a turtle rooted on new ground).
+func _note_outposts(terr: AITerritory) -> void:
+	var pts := terr.points(team, true)
+	if not _known_init:
+		_known_init = true
+		_known_pts = pts.duplicate()
+		return
+	var r2 := (OUTPOST_R * Defs.TILE) * (OUTPOST_R * Defs.TILE)
+	for p in pts:
+		var far := true
+		for q in _known_pts:
+			if q.distance_squared_to(p) < r2:
+				far = false
+				break
+		if far:
+			_expand_at = p
+			_expand_t = game.clock
+			_known_pts.append(p)
+	# (the known points only grow: a lost hall's spot counts as known, so a rebuilt one there is no new outpost)
+	if _known_pts.size() > 400:
+		_known_pts = pts.duplicate()
+
+
+## The tour's stop now: the home points grouped into bases (TOUR_R), the one at _tour_i (INF: no home).
+func _tour_stop(terr: AITerritory) -> Vector2:
+	var pts := terr.points(team)
+	if pts.is_empty():
+		return Vector2.INF
+	var groups: Array = []      # [sum, n, first]
+	var r2 := (TOUR_R * Defs.TILE) * (TOUR_R * Defs.TILE)
+	for p in pts:
+		var put := false
+		for gp in groups:
+			if (gp[2] as Vector2).distance_squared_to(p) < r2:
+				gp[0] += p
+				gp[1] += 1
+				put = true
+				break
+		if not put:
+			groups.append([p, 1, p])
+	groups.sort_custom(func(a: Array, b: Array) -> bool: return int(a[1]) > int(b[1]))      # (the main first)
+	var gsel: Array = groups[_tour_i % groups.size()]
+	return gsel[0] / float(gsel[1])
+
+
+static func _densest_any(list: Array) -> Vector2:
+	var c := Vector2.ZERO
+	for e in list:
+		c += e.center() if e is Building else e.global_position
+	return c / maxf(1.0, list.size())
 
 
 static func _worth(e: Entity) -> float:
