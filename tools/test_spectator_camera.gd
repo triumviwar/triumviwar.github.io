@@ -195,13 +195,20 @@ func _home_first() -> void:
 		fighters.append(g._add_unit("raptor", 1, mid + Vector2(-60 + (i % 5) * 14, (i / 5) * 18)))
 		fighters.append(g._add_unit("clock_soldier", 0, mid + Vector2(60 + (i % 5) * 14, (i / 5) * 18)))
 	var unseen_frames := 0
+	# (looked at once the frame has run, by a node that processes after everything else: SceneTree.process_frame fires
+	# BEFORE the nodes' _process and after the game's physics tick has worked out the fog, so a look there reads this
+	# frame's fog against the director's point of the frame before)
+	var probe := Probe.new()
+	probe.sp = sp
+	probe.process_priority = 100000
+	root.add_child(probe)
 	for f in 30 * 8:
 		for u in fighters:
 			if is_instance_valid(u) and not u.dead:
 				u.hit_clock = g.clock
 		await process_frame
-		if sp.poi.is_finite() and not sp.sees(sp.poi) and sp.poi_kind == "fight":
-			unseen_frames += 1
+	unseen_frames = probe.unseen
+	probe.queue_free()
 	check("home first: watching the fight away from home", sp.poi_kind == "fight" and sp.poi.distance_to(mid) < 450.0,
 			"%s %s" % [sp.poi_kind, sp.poi])
 	# the raid on the Mother (the Brood's army still fighting in the middle)
@@ -230,4 +237,15 @@ func _home_first() -> void:
 		if held + 0.05 < mn * 0.5 and h[i][1] != "home":
 			short += 1       # (a shot that ended on its own may go at half its hold: it was over)
 	check("home first: no shot cut short (but by home)", short == 0, "%d of %d %s" % [short, h.size(), str(h.map(func(x: Array) -> String: return "%.1f/%.1f %s" % [x[0], x[4], x[1]]))])
+
+
+## Counts frames, after every other node has run, where the director's fight shot stands on a point its side can't see.
+class Probe extends Node:
+	var sp: Spectator
+	var unseen := 0
+
+	func _process(_d: float) -> void:
+		if sp and sp.poi.is_finite() and sp.poi_kind == "fight" and not sp.sees(sp.poi):
+			unseen += 1
+			print("UNSEEN clock=%.3f poi=%s" % [sp.game.clock, sp.poi])
 

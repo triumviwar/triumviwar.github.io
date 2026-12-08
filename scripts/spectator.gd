@@ -215,6 +215,8 @@ func _process(delta: float) -> void:
 	if poi_kind != "":
 		stats[poi_kind] = float(stats.get(poi_kind, 0.0)) + delta
 	_think_t -= delta
+	if poi_kind in ["fight", "wave", "attack"] and poi.is_finite() and not sees(poi):
+		_think_t = 0.0        # (the fog moved since the last look: the point is in it now, look again at once)
 	if _think_t <= 0.0:
 		_think_t = THINK
 		_choose()
@@ -300,7 +302,7 @@ func _choose() -> void:
 				cur = c
 	if poi_kind == "fight" and cur.is_empty():
 		_quiet += THINK            # (a lull between volleys doesn't end the fight)
-		if _quiet < QUIET:
+		if _quiet < QUIET and sees(poi):
 			cur = ["fight", poi, poi_score]
 	else:
 		_quiet = 0.0
@@ -378,6 +380,8 @@ func _shots() -> Array:
 	for f in _fights():
 		if terr.home_dist(team, f[0], true) <= THREAT_R:
 			continue               # (a fight at home is the home shot)
+		if not sees(f[0]):
+			continue               # (nothing of it on ground the side sees: never a shot)
 		out.append(["fight", f[0], _score("fight", float(f[1]))])
 	var army := game.army(team).filter(func(u: Unit) -> bool: return not u.off_field and not _rooted_home(u))
 	var ai := _ai()
@@ -610,6 +614,7 @@ func _fights() -> Array:
 		var n := 0
 		var value := 0.0
 		var enemy := false
+		var at: Array[Vector2] = []
 		for e in mine + foes:
 			if used.has(e):
 				continue
@@ -617,13 +622,30 @@ func _fights() -> Array:
 			if p.distance_to(sp) < FIGHT_R:
 				used[e] = true
 				c += p
+				at.append(p)
 				n += 1
 				value += _worth(e)
 				if e.team != team or e is Building:
 					enemy = true
 		if n > 0 and enemy:
-			out.append([c / n, value])
+			out.append([_seen_point(c / n, at), value])
 	return out
+
+
+## The middle of a fight can fall on a cell the side doesn't see (between its men and the enemy it sees, or the fog
+## worked out again since): then the nearest of the fight's own points it does see (none: the middle as it is, for
+## the caller to drop).
+func _seen_point(mid: Vector2, at: Array[Vector2]) -> Vector2:
+	if sees(mid):
+		return mid
+	var best := mid
+	var bd := INF
+	for p in at:
+		var d := p.distance_squared_to(mid)
+		if d < bd and sees(p):
+			bd = d
+			best = p
+	return best
 
 
 ## The centre of the thickest part of a group (not the average of a strung-out line).

@@ -129,3 +129,14 @@ fall on an unseen cell; nothing unseen was the target).
   bigger group by identity would steady it.
 - The tour and the army alternate on fixed holds; a smarter calm camera could prefer bases with something going on
   (workers building, a new Rootmaw).
+
+## After the merge with main (0.38.415 + perf-late)
+
+The test's "never a fight shot on an unseen point" failed one frame a run. Cause: the test looked right after
+`SceneTree.process_frame`, which fires BEFORE the nodes' `_process` but AFTER the game's physics tick has worked the
+fog out again; so it compared this frame's fog with the director's point from the frame before (perf-late's timing
+made that one stale frame land on a fog change). The camera itself never showed anything unseen. Fixed both sides:
+- the test now looks from a probe node that runs after every other node (`Probe`, process_priority 100000);
+- the director: a fight's point that falls on an unseen cell moves to the nearest point of that fight the side sees
+  (`_seen_point`); a fight with no such point is no shot; a fight kept through a lull only while its point is seen;
+  and when the fog closes over the fight/wave/attack point between looks it looks again at once.
