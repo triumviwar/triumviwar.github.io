@@ -203,7 +203,7 @@ func _tick_ai(delta: float) -> void:
 	if not _phased:
 		_nb_think = first_phase([1.6, 1.0, 0.6, 0.4][clampi(difficulty, 0, 3)])      # (brood-spot-study: AI.first_phase)
 	_nb_think -= delta
-	if _nb_stage < NB_STAGES:
+	if _nb_stage < _nb_stages():
 		_nb_think_stage(_nb_stage)      # (a think goes on over the next ticks, a part each: docs/perf_armies.md)
 		_nb_stage += 1
 		return
@@ -217,11 +217,23 @@ func _tick_ai(delta: float) -> void:
 	_nb_stage = 1
 
 
+## (perf-late, docs/perf_late.md) THE THINK IN SEVEN PARTS. Late in a big game the third part (the fathers, the morphs, the
+## laying and the spoils) took 100-160 ms in one tick here and up to 400 on a phone, and the second part's grow search
+## stood alone. With the switch on (`perflatestages:off` puts back the four parts) the parts are: 0 the look round (scout,
+## mother), 1 her growth, 2 the Rootmaws and turtles, 3 the fathers and morphs, 4 the laying and spoils, 5 maturing and
+## research, 6 the army and spells: the same steps in the same order, a tick or two later each.
+static var STAGES_SPLIT := not OS.get_cmdline_user_args().has("perflatestages:off")
+
+
+func _nb_stages() -> int:
+	return 7 if STAGES_SPLIT and bench == null else NB_STAGES
+
+
 ## A think in parts on consecutive physics ticks, as the other computers' (AI._think_stage): in one tick a late-game think
 ## made a long frame every 0.4 s (126 ms a second in the owner's Cinder Steps log, 2026-11-03). Each part sees what the
 ## parts before it did, in the same order as before.
 const NB_STAGES := 4
-var _nb_stage := NB_STAGES
+var _nb_stage := 99             # (perf-late: past the last part, whichever split is on)
 
 
 ## (ai-opponent-review) the benchmark player's look (AI.bench_look): at home her eggs, growth, Rootmaws, turtles and
@@ -242,7 +254,11 @@ func _nb_think_stage(i: int) -> void:
 		_attack_at = mini(aa, _attack_at) if aa > 0 else _attack_at
 	var q := BroodNew.queen(game, team)
 	if q == null:
-		_nb_stage = NB_STAGES
+		_nb_stage = _nb_stages()
+		return
+	if STAGES_SPLIT and bench == null:
+		_nb_split_stage(i, q)
+		Prof.add("ai/brood", _pb)
 		return
 	match i:
 		0:
@@ -283,6 +299,47 @@ func _nb_think_stage(i: int) -> void:
 	Prof.add("ai/brood", _pb)
 
 
+## (perf-late) The seven parts (STAGES_SPLIT): the four parts' steps in the same order, spread over more ticks.
+func _nb_split_stage(i: int, q: Unit) -> void:
+	match i:
+		0:
+			if bench == null:
+				_lap_nb("scout_deny", sdn().tick)
+			_lap_nb("observe", _nb_observe.bind(q))
+			AHB.sharp_turn(self)
+			if int(q.nb.get("eggs", 0)) <= EGG_LOW and float(q.nb.get("grow_t", 0.0)) <= 0.0:
+				_egg_low_t = game.clock
+			_lap_nb("root_watch", _nb_root_watch)
+			if difficulty >= 1:
+				_lap_nb("scout", _nb_scout.bind(q))
+			_lap_nb("mother", _nb_mother.bind(q))
+		1:
+			_lap_nb("grow", _nb_grow.bind(q))
+		2:
+			_lap_nb("maw_guard", _nb_maw_guard.bind(q))
+			_lap_nb("rootmaws", _nb_rootmaws.bind(q))
+			_lap_nb("turtles", _nb_turtles.bind(q))
+			_lap_nb("unstick", _nb_unstick.bind(q))
+			_lap_nb("grubs_vs_riders", _nb_grubs_vs_riders.bind(q))
+			AHB.grubs_vs_raiders(self, q)
+			if _eco():
+				_lap_nb("alarm", _nb_alarm.bind(q))
+		3:
+			_lap_nb("father", _nb_father.bind(q))
+			_lap_nb("morphs", _nb_morphs.bind(q))
+		4:
+			_lap_nb("lay", _nb_lay.bind(q))
+			_lap_nb("essence", _nb_essence.bind(q))
+		5:
+			_lap_nb("mature", _nb_mature.bind(q))
+			_lap_nb("research", _nb_research.bind(q))
+		6:
+			_lap_nb("army", _nb_army.bind(q))
+			if difficulty >= 1 and (bench == null or bench_flags.get("abil", false)):
+				_tg("brood/spells")
+				_spells()
+
+
 ## One part of the think, timed for the match log's lag lines (ai/brood/<part>).
 func _lap_nb(part: String, f: Callable) -> void:
 	var t0 := Time.get_ticks_usec()
@@ -296,7 +353,7 @@ func in_wave(u: Unit) -> bool:
 
 
 func _nb_mine(k: String) -> Array:
-	return game.units.filter(func(u: Unit) -> bool: return u.team == team and not u.dead and u.kind == k)
+	return game.ai_units(team).filter(func(u: Unit) -> bool: return u.team == team and not u.dead and u.kind == k)
 
 
 func _food() -> int:
@@ -385,7 +442,7 @@ func _nb_observe(q: Unit) -> void:
 	var out_r := 22.0 * Defs.TILE
 	if _foot != Vector2.INF and fst != Vector2.INF:
 		out_r = minf(out_r, _foot.distance_to(fst) + 3.0 * Defs.TILE)
-	for u in game.units:
+	for u in game.ai_units(team):
 		if u.dead or u.off_field or u.team < 0 or not game.hostile(u.team, team) or not game.is_visible_to(team, u.position):
 			continue
 		if u.kind == "horse":
@@ -442,7 +499,7 @@ func _nb_observe(q: Unit) -> void:
 		_air_t = game.clock
 	elif game.clock - _air_t > 180.0:
 		seen_air = 0
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.dead or not game.hostile(b.team, team) or b.ghost or _foe_blds.has(b):
 			continue
 		if game.is_visible_to(team, b.center()):
@@ -694,7 +751,7 @@ func _rider_short() -> bool:
 func _in_my_land(q: Unit, p: Vector2) -> bool:
 	if q != null and p.distance_to(_qp(q)) < HOME_R * Defs.TILE:
 		return true
-	for u in game.units_near(p, RIDER_LAND_R * Defs.TILE):
+	for u in game.ai_units_near(team, p, RIDER_LAND_R * Defs.TILE):
 		if u.team == team and not u.dead and (u.kind == "grub" or (u.kind == BroodNew.MAW and BroodNew.rooted(u))):
 			return true          # (its grubs and its Rootmaws: a turtle staking new ground far out is no worker line)
 	return false
@@ -765,7 +822,7 @@ func _nb_defend_riders(q: Unit, army: Array, group: Array) -> bool:
 			_def.erase(u)
 			(u as Unit).cmd_stop()          # (a Sire never catches a rider: back to his nest)
 	var site: Unit = q
-	for u in game.units_near(at, 20.0 * Defs.TILE):
+	for u in game.ai_units_near(team, at, 20.0 * Defs.TILE):
 		if u.team == team and not u.dead and u.kind == BroodNew.MAW and BroodNew.rooted(u) \
 				and u.position.distance_to(at) < site.position.distance_to(at):
 			site = u
@@ -842,7 +899,7 @@ var rider_squads := 0                # (the doc: thinks a squad guarded and the 
 
 ## Every enemy fighter near the Mother (13 tiles) is a rider or an Officer.
 func _riders_only_near(q: Unit) -> bool:
-	for u in game.units_near(_qp(q), 13.0 * Defs.TILE):
+	for u in game.ai_units_near(team, _qp(q), 13.0 * Defs.TILE):
 		if game.hostile(u.team, team) and not u.dead and not u.off_field and u.has_attack() and not u.is_worker() \
 				and not is_rider(u) and u.kind != "dismounted":
 			return false
@@ -850,7 +907,7 @@ func _riders_only_near(q: Unit) -> bool:
 
 
 func _grub_near(p: Vector2, tiles: float) -> bool:
-	for u in game.units_near(p, tiles * Defs.TILE):
+	for u in game.ai_units_near(team, p, tiles * Defs.TILE):
 		if u.team == team and not u.dead and (u.kind == "grub" or u.kind == BroodNew.QUEEN):
 			return true
 	return false
@@ -1066,7 +1123,7 @@ func _nb_watch_scout(q: Unit, foe: int) -> void:
 	# danger: hurt, or soldiers close: home, back to work
 	if not _watch_flee:
 		var close := false
-		for u in game.units_near(_scout.position, 6.5 * Defs.TILE):
+		for u in game.ai_units_near(team, _scout.position, 6.5 * Defs.TILE):
 			if game.hostile(u.team, team) and not u.dead and not u.off_field and u.has_attack() and not u.is_worker() \
 					and game.is_visible_to(team, u.position):
 				close = true
@@ -1086,7 +1143,7 @@ func _nb_watch_scout(q: Unit, foe: int) -> void:
 			return
 	elif _watch_back != Vector2.INF:
 		var threat := false
-		for u in game.units_near(_scout.position, 9.0 * Defs.TILE):
+		for u in game.ai_units_near(team, _scout.position, 9.0 * Defs.TILE):
 			if game.hostile(u.team, team) and not u.dead and not u.off_field and u.has_attack() and not u.is_worker() \
 					and game.is_visible_to(team, u.position):
 				threat = true
@@ -1254,7 +1311,7 @@ var _gang_t := -99.0
 func _nb_grubs_vs_riders(q: Unit) -> void:
 	_nb_pull_back(q)
 	var riders: Array = []
-	for u in game.units_near(_qp(q), (HOME_R + 14.0) * Defs.TILE):
+	for u in game.ai_units_near(team, _qp(q), (HOME_R + 14.0) * Defs.TILE):
 		if game.hostile(u.team, team) and not u.dead and not u.off_field and is_rider(u) and game.is_visible_to(team, u.position):
 			riders.append(u)
 	if riders.is_empty():
@@ -1270,12 +1327,12 @@ func _nb_grubs_vs_riders(q: Unit) -> void:
 			guard_v += float(Game.unit_value(u))
 	for r in riders:
 		var near: Array = []
-		for u in game.units_near(r.position, flee_r):
+		for u in game.ai_units_near(team, r.position, flee_r):
 			if u.team == team and not u.dead and u.kind == "grub" and u != _scout and u.order != "nb_morph" and not u.has_meta("ai_gate"):
 				near.append(u)
 		if raid:
 			# grubs at a Rootmaw the rider is at, even out of its reach yet
-			for m in game.units_near(r.position, RIDER_FLEE * Defs.TILE):
+			for m in game.ai_units_near(team, r.position, RIDER_FLEE * Defs.TILE):
 				if m.team != team or m.dead or m.kind != BroodNew.MAW:
 					continue
 				for u in _nb_mine("grub"):
@@ -1323,7 +1380,7 @@ func _nb_safe_for_grubs(q: Unit, from: Vector2) -> Vector2:
 	if _riders_on():
 		var g2 := _rider_guard if _rider_guard != Vector2.INF and _rider_guard.distance_to(from) > 4.0 * Defs.TILE else _qp(q)
 		var nearby := 0
-		for u in game.units_near(g2, 6.0 * Defs.TILE):
+		for u in game.ai_units_near(team, g2, 6.0 * Defs.TILE):
 			if u.team == team and not u.dead and not u.is_worker() and u.has_attack() and not u._k_nb:
 				nearby += 1
 		if nearby >= 3 or g2 == _qp(q):
@@ -1331,7 +1388,7 @@ func _nb_safe_for_grubs(q: Unit, from: Vector2) -> Vector2:
 		return _qp(q)
 	var best: Vector2 = _qp(q)
 	var bd := _qp(q).distance_to(from) * 1.3
-	for u in game.units_near(from, 16.0 * Defs.TILE):
+	for u in game.ai_units_near(team, from, 16.0 * Defs.TILE):
 		if u.team != team or u.dead:
 			continue
 		var ok: bool = (u.kind == BroodNew.TURTLE and BroodNew.rooted(u)) or (not u.is_worker() and u.has_attack() and not u._k_nb)
@@ -1453,7 +1510,7 @@ func _nb_mother_moves(q: Unit) -> void:
 	var at := 0.0
 	var foes_mid := Vector2.ZERO
 	var nf := 0
-	for u in game.units_near(q.position, 14.0 * Defs.TILE):
+	for u in game.ai_units_near(team, q.position, 14.0 * Defs.TILE):
 		if not game.hostile(u.team, team) or u.dead or u.off_field or u.is_air() or not u.has_attack() or u.is_worker():
 			continue
 		at += float(Game.unit_value(u))
@@ -1511,7 +1568,7 @@ func _nb_mother_up(q: Unit) -> String:
 	var at := 0.0
 	var strikes := false
 	var riders_at := true            # (only riders at her)
-	for u in game.units_near(_qp(q), 14.0 * Defs.TILE):
+	for u in game.ai_units_near(team, _qp(q), 14.0 * Defs.TILE):
 		if not game.hostile(u.team, team) or u.dead or u.off_field or u.is_air() or not u.has_attack():
 			continue
 		if q.edge_distance(u.position) > 8.0 * Defs.TILE and u.target != q:
@@ -1577,7 +1634,7 @@ func _nb_short(by_rate := true) -> bool:
 	if cap >= game.max_supply(team):
 		return false
 	var coming := 0
-	for u in game.units:
+	for u in game.ai_units(team):
 		if u.team == team and not u.dead and ((u.kind == BroodNew.TURTLE and not BroodNew.rooted(u)) \
 				or (u.kind == "grub" and u.order == "nb_morph" and String(u.nb.get("mk", "")) == BroodNew.TURTLE)):
 			coming += int(Defs.NB["turtle_supply"])
@@ -1668,7 +1725,7 @@ func _nb_far_wanted() -> int:
 func _nb_far_have(q: Unit) -> int:
 	var n := 0
 	var far := float(Defs.NB["expansion_tiles"]) * Defs.TILE
-	for u in game.units:
+	for u in game.ai_units(team):
 		if u.team == team and not u.dead and u.kind == BroodNew.TURTLE and u.position.distance_to(_qp(q)) >= far * 0.9:
 			n += 1
 		elif u.team == team and not u.dead and u.kind == "grub" and u.order == "nb_morph" and String(u.nb.get("mk", "")) == BroodNew.TURTLE \
@@ -1688,7 +1745,7 @@ var maw_first_on := not OS.get_cmdline_user_args().has("nbmawfirst:off")
 
 func _morphing_into(k: String) -> int:
 	var n := 0
-	for u in game.units:
+	for u in game.ai_units(team):
 		if u.team == team and not u.dead and u.kind == "grub" and u.order == "nb_morph" and String(u.nb.get("mk", "")) == k:
 			n += 1
 	return n
@@ -1704,7 +1761,7 @@ func _nb_morphs_go(q: Unit) -> void:
 	_morph_keep = rbk().keep() if difficulty >= 1 else 0      # (brood-ramp-block: the gate turtle's food while its grub waits for riders)
 	_exp_once_t = -1.0
 	var walking := 0
-	for u in game.units:
+	for u in game.ai_units(team):
 		if u.team == team and not u.dead and u.kind == "grub" and u.order == "nb_morph":
 			walking += 1
 	# one at a time; a second only with food to spare (brood-eco: with the owner's economy the food came faster than one
@@ -1784,7 +1841,7 @@ func _nb_morphs_go(q: Unit) -> void:
 		return
 	var best: Unit = null
 	var near_to: Vector2 = BroodRoot.sym_feet(game, team, k, spot) if BroodRoot.fair_spot else spot      # (brood-spot-study)
-	for u in game.units:
+	for u in game.ai_units(team):
 		if u.team == team and not u.dead and u.kind == "grub" and u.carrying == 0 and u.cocoon <= 0.0 and u.order != "nb_morph" \
 				and u != _scout and not u.has_meta("ai_gate") and (best == null or u.position.distance_squared_to(near_to) < best.position.distance_squared_to(near_to)):
 			best = u
@@ -1798,7 +1855,7 @@ func _nb_morphs_go(q: Unit) -> void:
 			return
 		spot = alt
 		best = null
-		for u in game.units:
+		for u in game.ai_units(team):
 			if u.team == team and not u.dead and u.kind == "grub" and u.carrying == 0 and u.cocoon <= 0.0 and u.order != "nb_morph" \
 					and u != _scout and not u.has_meta("ai_gate") and (best == null or u.position.distance_squared_to(spot) < best.position.distance_squared_to(spot)):
 				best = u
@@ -1883,7 +1940,7 @@ func _maw_need_room(q: Unit) -> Array:
 			room += 1
 	var coming := 0
 	var far := float(Defs.NB["expansion_tiles"]) * Defs.TILE * 0.9
-	for u in game.units:
+	for u in game.ai_units(team):
 		if u.team != team or u.dead:
 			continue
 		if u.kind == "grub" and u.order == "nb_morph" and String(u.nb.get("mk", "")) == BroodNew.TURTLE and u.order_point.distance_to(_qp(q)) >= far:
@@ -1967,7 +2024,7 @@ func _nb_fresh_turtle_spot(q: Unit, reach := 40.0):
 	var turtles: Array = []
 	for t in _nb_mine(BroodNew.TURTLE):
 		turtles.append(t.order_point if t.order == "nb_root" else t.position)
-	for u in game.units:
+	for u in game.ai_units(team):
 		if u.team == team and not u.dead and u.kind == "grub" and u.order == "nb_morph":
 			turtles.append(u.order_point)
 	var qk := BroodRoot.feet_k(game, team, q)
@@ -2057,7 +2114,7 @@ func _rush_short_peek() -> bool:
 ## A turtle on its way to new ground (a grub walking there, or the turtle not yet rooted out there).
 func _far_turtle_coming(q: Unit) -> bool:
 	var far := float(Defs.NB["expansion_tiles"]) * Defs.TILE * 0.9
-	for u in game.units:
+	for u in game.ai_units(team):
 		if u.team != team or u.dead:
 			continue
 		if u.kind == "grub" and u.order == "nb_morph" and String(u.nb.get("mk", "")) == BroodNew.TURTLE and u.order_point.distance_to(_qp(q)) >= far:
@@ -2134,7 +2191,7 @@ func _nb_eco_sites(q: Unit) -> Array:
 		if _qp(q).distance_to(fm) < far or counted.any(func(o: Unit) -> bool: return o.position.distance_to(feet) < far):
 			continue
 		var taken := false
-		for u in game.units_near(feet, 7.0 * Defs.TILE):
+		for u in game.ai_units_near(team, feet, 7.0 * Defs.TILE):
 			if u.team == team and u.kind == BroodNew.TURTLE and not u.dead and u.tesla_mode != "packed":
 				taken = true
 		if taken or es._taken(s["c"]) or BroodRoot.place_problem(game, team, BroodNew.TURTLE, feet).begins_with("Blocked"):
@@ -2151,7 +2208,7 @@ func _nb_eco_sites(q: Unit) -> Array:
 
 
 func _foe_near(p: Vector2, r: float) -> bool:
-	for u in game.units_near(p, r):
+	for u in game.ai_units_near(team, p, r):
 		if game.hostile(u.team, team) and not u.dead and not u.off_field and u.has_attack() and not u.is_worker() and game.is_visible_to(team, u.position):
 			return true
 	return false
@@ -2419,7 +2476,7 @@ var _root_since := {}           # creature id -> [spot, clock first seen on its 
 
 func _nb_root_watch() -> void:
 	var seen := {}
-	for u in game.units:
+	for u in game.ai_units(team):
 		if u.team != team or u.dead or u.order != "nb_root":
 			continue
 		var id: int = u.get_instance_id()
@@ -2910,7 +2967,7 @@ const HARVEST_NEAR := true
 
 
 func _armed_foe_near(p: Vector2, r: float) -> bool:
-	for u in game.units_near(p, r):
+	for u in game.ai_units_near(team, p, r):
 		if game.hostile(u.team, team) and not u.dead and not u.off_field and u.has_attack():
 			return true
 	return false
@@ -3352,7 +3409,7 @@ func _nb_research(q: Unit) -> void:
 # ------------------------------------------------------------------ the army
 
 func _nb_army_units() -> Array:
-	return game.units.filter(func(u: Unit) -> bool: return u.team == team and not u.dead and not u.is_worker() \
+	return game.ai_units(team).filter(func(u: Unit) -> bool: return u.team == team and not u.dead and not u.is_worker() \
 		and not BroodNew.is_nb(u.kind) and u.kind != "horse" and not bench_raider(u))
 
 
@@ -3374,7 +3431,7 @@ func _value_of(list: Array) -> float:
 
 ## An enemy near the Mother (13 tiles), or Vector2.INF.
 func _nb_threat(q: Unit) -> Vector2:
-	for u in game.units_near(_qp(q), 13.0 * Defs.TILE):
+	for u in game.ai_units_near(team, _qp(q), 13.0 * Defs.TILE):
 		if game.hostile(u.team, team) and not u.dead and not u.off_field:
 			return u.position
 	return Vector2.INF
@@ -3383,7 +3440,7 @@ func _nb_threat(q: Unit) -> Vector2:
 ## The attack at her is more than a scout or a lone rider (its Sires get up for it).
 func _nb_threat_big(q: Unit) -> bool:
 	var v := 0.0
-	for u in game.units_near(_qp(q), 14.0 * Defs.TILE):
+	for u in game.ai_units_near(team, _qp(q), 14.0 * Defs.TILE):
 		if game.hostile(u.team, team) and not u.dead and not u.off_field and u.has_attack() and not u.is_worker():
 			v += float(Game.unit_value(u))
 	return v >= 120.0
@@ -3398,7 +3455,7 @@ func _nb_sires_needed(q: Unit) -> bool:
 	if not _nb_threat_big(q):
 		return false
 	var v := 0.0
-	for u in game.units_near(_qp(q), 14.0 * Defs.TILE):
+	for u in game.ai_units_near(team, _qp(q), 14.0 * Defs.TILE):
 		if game.hostile(u.team, team) and not u.dead and not u.off_field and u.has_attack() and not u.is_worker() and not is_rider(u):
 			v += float(Game.unit_value(u))
 	return v >= 120.0 and _foe_near_home > _value_of(_nb_army_units()) * 0.8
@@ -3484,7 +3541,7 @@ func _nb_next_goal(q: Unit, from: Vector2) -> Vector2:
 	var foes: Array = game.enemies_of(team).filter(func(t: int) -> bool: return game.center_of_team(t) != Vector2.ZERO or game.supply_used(t) > 0)
 	if foes.is_empty():
 		return Vector2.INF
-	foes.sort_custom(func(a: int, b: int) -> bool: return game.supply_used(a) < game.supply_used(b))
+	foes.sort_custom(func(a: int, b: int) -> bool: return AIFog.foe_size(game, team, a) < AIFog.foe_size(game, team, b))
 	for f in foes:
 		var best := Vector2.INF
 		var bd := INF
@@ -3851,7 +3908,7 @@ func _nb_wave_tick(q: Unit, army: Array) -> void:
 		mid += u.position
 	if not _wave.is_empty():
 		mid /= _wave.size()
-		for u in game.units_near(mid, 12.0 * Defs.TILE):
+		for u in game.ai_units_near(team, mid, 12.0 * Defs.TILE):
 			if game.hostile(u.team, team) and not u.dead and not u.off_field and u.has_attack() and not u.is_worker() and game.is_visible_to(team, u.position):
 				ahead += float(Game.unit_value(u))
 				if not u.is_air():
@@ -4006,7 +4063,7 @@ func _nb_wave_no_chase(mid: Vector2) -> void:
 	if not no_chase_on or _wave.is_empty() or _foe_is("brood") or _nb_hunting:
 		return
 	var riders: Array = []
-	for u in game.units_near(mid, 16.0 * Defs.TILE):
+	for u in game.ai_units_near(team, mid, 16.0 * Defs.TILE):
 		if game.hostile(u.team, team) and not u.dead and not u.off_field and is_rider(u) and game.is_visible_to(team, u.position):
 			riders.append(u)
 	if riders.is_empty():
@@ -4014,7 +4071,7 @@ func _nb_wave_no_chase(mid: Vector2) -> void:
 	# the raid's spot: the enemy building nearest the pack's middle (the creatures sent back go to it or a piece beside it,
 	# so the pack stays in one place: a rider who comes to strike one meets them all)
 	var site := Vector2.INF
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if not b.dead and not b.ghost and game.hostile(b.team, team) and b.edge_distance(mid) < RAID_SITE * Defs.TILE \
 				and (site == Vector2.INF or b.edge_distance(mid) < site.distance_to(mid)):
 			site = b.center()
@@ -4072,14 +4129,14 @@ func _nb_wave_no_chase(mid: Vector2) -> void:
 func _raid_prey(u: Unit, site: Vector2) -> Entity:
 	var best: Entity = null
 	var bd := INF
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.dead or b.ghost or not game.hostile(b.team, team) or b.edge_distance(site) > RAID_FOCUS * Defs.TILE:
 			continue
 		var d: float = b.edge_distance(u.position)
 		if d < bd:
 			bd = d
 			best = b
-	for w in game.units_near(u.position, 6.0 * Defs.TILE):
+	for w in game.ai_units_near(team, u.position, 6.0 * Defs.TILE):
 		if w.dead or w.off_field or not game.hostile(w.team, team) or not w.is_worker() or not game.is_visible_to(team, w.position):
 			continue
 		var d: float = w.edge_distance(u.position) - 16.0          # (a worker a little before a building as near)
@@ -4125,7 +4182,7 @@ func _nb_close_ranks() -> bool:
 	ds.sort()
 	if ld < CLOSE_GOAL * Defs.TILE:
 		return _nb_close_release("")
-	for o in game.units_near(lead.position, CLOSE_SEE * Defs.TILE):
+	for o in game.ai_units_near(team, lead.position, CLOSE_SEE * Defs.TILE):
 		if game.hostile(o.team, team) and not o.dead and not o.off_field and o.has_attack() and not o.is_worker() and game.is_visible_to(team, o.position):
 			return _nb_close_release("meets the enemy")
 	if _foe_bld_near(lead.position, CLOSE_SEE * Defs.TILE):
@@ -4170,7 +4227,7 @@ func _nb_meet_army(q: Unit, mid: Vector2, left: float) -> bool:
 		return false
 	var my_d := mid.distance_to(q.position)
 	var foes: Array = []
-	for u in game.units_near(q.position, my_d + 6.0 * Defs.TILE):
+	for u in game.ai_units_near(team, q.position, my_d + 6.0 * Defs.TILE):
 		if u.dead or u.off_field or u.team < 0 or not game.hostile(u.team, team) or not u.has_attack() or u.is_worker():
 			continue
 		if u._k_nb or u.is_air() or not game.is_visible_to(team, u.position):
@@ -4236,7 +4293,7 @@ func _nb_wave_gather(mid: Vector2, left: float) -> bool:
 		return false
 	# the wave's head: its creature nearest the enemy army it sees
 	var foes: Array = []
-	for u in game.units_near(mid, (GATHER_SEE + 12.0) * Defs.TILE):
+	for u in game.ai_units_near(team, mid, (GATHER_SEE + 12.0) * Defs.TILE):
 		if u.dead or u.off_field or u.team < 0 or not game.hostile(u.team, team) or not u.has_attack() or u.is_worker() or u._k_nb or u.is_air():
 			continue
 		if game.is_visible_to(team, u.position):
@@ -4296,7 +4353,7 @@ func _nb_queen_hunt(mid: Vector2, left: float) -> void:
 	if near.size() < 4:
 		return
 	var guard := 0.0
-	for u in game.units_near(fq.position, QH_NEAR * Defs.TILE):
+	for u in game.ai_units_near(team, fq.position, QH_NEAR * Defs.TILE):
 		if u.team == fq.team and not u.dead and u != fq and u.has_attack() and not u.is_worker() and not u._k_nb:
 			guard += float(Game.unit_value(u))
 	if guard >= left * QH_SHARE and fq.hp >= fq.max_hp * 0.5:
@@ -4466,12 +4523,12 @@ func _def_on() -> bool:
 ## The enemies at home its creatures see (fighters only; flyers only when it has Hatchlings to hit them).
 func _nb_home_foes(q: Unit) -> Array:
 	var sites: Array = [_qp(q)]
-	for u in game.units:
+	for u in game.ai_units(team):
 		if u.team == team and not u.dead and BroodNew.ROOTERS.has(u.kind) and BroodNew.rooted(u) and u != q:
 			sites.append(u.position)
 	var anti_air := BroodNew.count_of(game, team, "hatchlings") > 0
 	var out: Array = []
-	for u in game.units_near(_qp(q), (HOME_R + 40.0) * Defs.TILE):
+	for u in game.ai_units_near(team, _qp(q), (HOME_R + 40.0) * Defs.TILE):
 		if u.dead or u.off_field or u.team < 0 or not game.hostile(u.team, team) or not u.has_attack() or u.is_worker():
 			continue
 		if u.kind == BroodNew.EGG or (u.is_air() and not anti_air) or not game.is_visible_to(team, u.position):
@@ -4743,7 +4800,7 @@ func _nb_maw_guard(q: Unit) -> void:
 			continue
 		if game.clock - m.hit_clock > 2.0:
 			var grub_hit := false
-			for u in game.units_near(m.position, 4.0 * Defs.TILE):
+			for u in game.ai_units_near(team, m.position, 4.0 * Defs.TILE):
 				if game.hostile(u.team, team) and not u.dead and is_instance_valid(u.target) and u.target is Unit \
 						and (u.target as Unit).team == team and (u.target as Unit).kind == "grub":
 					grub_hit = true
@@ -4771,7 +4828,7 @@ func _nb_maw_guard(q: Unit) -> void:
 		var spot: Vector2 = s["spot"]
 		var foes := _maw_foes(m)
 		var near_spot := false
-		for u in game.units_near(spot, 7.0 * Defs.TILE):
+		for u in game.ai_units_near(team, spot, 7.0 * Defs.TILE):
 			if game.hostile(u.team, team) and not u.dead and not u.off_field and u.has_attack() and not u.is_air() and not u.is_worker():
 				near_spot = true
 				break
@@ -4816,7 +4873,7 @@ func _nb_maw_guard(q: Unit) -> void:
 ## The enemies about a Rootmaw (ground fighters within 6 tiles).
 func _maw_foes(m: Unit) -> Array:
 	var out: Array = []
-	for u in game.units_near(m.position, 6.0 * Defs.TILE):
+	for u in game.ai_units_near(team, m.position, 6.0 * Defs.TILE):
 		if game.hostile(u.team, team) and not u.dead and not u.off_field and u.has_attack() and not u.is_air() and not u.is_worker():
 			out.append(u)
 	return out
@@ -4837,7 +4894,7 @@ func idle_worker_job(w: Unit) -> bool:
 		return false
 	var best: Unit = null
 	var bd := INF
-	for m in game.units:
+	for m in game.ai_units(team):
 		if m.team != team or m.dead or m.kind != BroodNew.MAW or not BroodNew.rooted(m):
 			continue
 		if BroodNew.crew(game, m) >= BroodNew.crew_max(game, m):

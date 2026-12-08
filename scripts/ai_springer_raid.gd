@@ -230,7 +230,7 @@ func _decoy_spot() -> Vector2:
 
 ## What our side sees of the enemy: its armed units (where the guns are) and its economy buildings.
 func _remember() -> void:
-	for o in game.units_near(_foe_hall(), float(SCAN + 8) * Defs.TILE):
+	for o in game.ai_units_near(team, _foe_hall(), float(SCAN + 8) * Defs.TILE):
 		if o.dead or o.off_field or o.team != foe or o.is_worker() or not ai._armed(o):
 			continue
 		if game.is_visible_to(team, o.position):
@@ -238,7 +238,7 @@ func _remember() -> void:
 	for k in _guns.keys():
 		if not is_instance_valid(k) or k.dead or game.clock - float(_guns[k][1]) > 60.0:
 			_guns.erase(k)
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != foe or b.dead or _econ.has(b):
 			continue
 		if b.kind in ["farm", "powder_mill", "town_hall", "horse_breeder", "barracks", "cottage", "church"] and game.is_visible_to(team, b.center()):
@@ -296,7 +296,7 @@ func _guns_near(p: Vector2, r: float) -> float:
 ## The armed enemies our side sees within r of p, by value.
 func _foe_near(p: Vector2, r: float) -> float:
 	var v := 0.0
-	for o in game.units_near(p, r):
+	for o in game.ai_units_near(team, p, r):
 		if o.dead or o.off_field or not game.hostile(o.team, team) or not ai._armed(o) or not game.is_visible_to(team, o.position):
 			continue
 		v += ai._unit_value(o)
@@ -510,7 +510,7 @@ const ECON_KINDS := ["farm", "powder_mill", "horse_breeder"]
 func _shoot(u: Unit) -> bool:
 	var best: Entity = null
 	var bs := INF
-	for o in game.units_near(u.position, u._range() + 120.0):
+	for o in game.ai_units_near(team, u.position, u._range() + 120.0):
 		if o.dead or o.off_field or o.is_air() or not game.hostile(o.team, team) or not u.can_hit(o):
 			continue
 		if not game.is_visible_to(team, o.position):
@@ -529,7 +529,7 @@ func _shoot(u: Unit) -> bool:
 			bs = sc
 			best = o
 	if best == null:
-		for b in game.buildings:
+		for b in game.ai_buildings(team):
 			if b.team != foe or b.dead or not game.hostile(b.team, team) or b.kind in ["wall", "gate"]:
 				continue
 			var dl: float = b.edge_distance(land)
@@ -767,7 +767,7 @@ func _pick_spot(quiet := false) -> bool:
 			g0 += (g0 - rc).normalized() * 160.0
 		targets.append(g0)
 	var walls: Array = []
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != foe or b.dead or not (b.kind in ["wall", "gate"]):
 			continue
 		if game.side_sees(team, b.center()) or (ai.scout != null and ai.scout._seen_b.has(b)):

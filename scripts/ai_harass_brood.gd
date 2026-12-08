@@ -154,7 +154,7 @@ static func _note_raid(ai, at: Vector2, e: float, short: bool) -> void:
 		st["short_t"] = g.clock
 	# the site: the rooted Rootmaw or turtle nearest the raid
 	var site: Unit = null
-	for u in g.units_near(at, SITE_R * Defs.TILE):
+	for u in g.ai_units_near(ai.team, at, SITE_R * Defs.TILE):
 		if u.team == ai.team and not u.dead and u.kind in [BroodNew.MAW, BroodNew.TURTLE] and BroodNew.rooted(u):
 			if site == null or u.position.distance_to(at) < site.position.distance_to(at):
 				site = u
@@ -205,7 +205,7 @@ static func grubs_vs_raiders(ai, q: Unit) -> void:
 	var g: Game = ai.game
 	var home: Vector2 = ai._qp(q)
 	var raiders: Array = []
-	for u in g.units_near(home, 40.0 * Defs.TILE):
+	for u in g.ai_units_near(ai.team, home, 40.0 * Defs.TILE):
 		if g.hostile(u.team, ai.team) and not u.dead and not u.off_field and u.has_attack() and not u.is_worker() and not u.is_air() \
 				and not ai.is_rider(u) and g.is_visible_to(ai.team, u.position):
 			raiders.append(u)
@@ -213,14 +213,14 @@ static func grubs_vs_raiders(ai, q: Unit) -> void:
 		return          # (none, or an army: the alarm's pull-back answers an army)
 	for r in raiders:
 		var guarded := false
-		for o in g.units_near(r.position, 3.0 * Defs.TILE):
+		for o in g.ai_units_near(ai.team, r.position, 3.0 * Defs.TILE):
 			if o.team == ai.team and not o.dead and not o.is_worker() and o.has_attack() and not o._k_nb:
 				guarded = true
 				break
 		if guarded:
 			continue
 		var safe: Vector2 = ai._nb_safe_for_grubs(q, r.position)
-		for u in g.units_near(r.position, FLEE_R * Defs.TILE):
+		for u in g.ai_units_near(ai.team, r.position, FLEE_R * Defs.TILE):
 			if u.team != ai.team or u.dead or u.kind != "grub" or u == ai._scout or u.order == "nb_morph" or u.has_meta("ai_gate"):
 				continue
 			if ai._pulled.has(u) and u.order == "move":
@@ -317,7 +317,7 @@ static func fresh_ok(ai, fresh: Array) -> bool:
 	mid /= wave.size()
 	var g: Game = ai.game
 	var ahead := 0.0
-	for u in g.units_near(mid, 12.0 * Defs.TILE):
+	for u in g.ai_units_near(ai.team, mid, 12.0 * Defs.TILE):
 		if g.hostile(u.team, ai.team) and not u.dead and u.has_attack() and not u.is_worker() and g.is_visible_to(ai.team, u.position):
 			ahead += float(Game.unit_value(u))
 	if ahead <= 0.0:
@@ -344,7 +344,7 @@ const PUNISH_K := 0.5             # weak: the enemy army it saw lately under thi
 static func _armed_near(ai, p: Vector2, r: float) -> float:
 	var g: Game = ai.game
 	var v := 0.0
-	for o in g.units_near(p, r):
+	for o in g.ai_units_near(ai.team, p, r):
 		if g.hostile(o.team, ai.team) and not o.dead and o.has_attack() and not o.is_worker() and g.is_visible_to(ai.team, o.position):
 			v += float(Game.unit_value(o))
 	return v
@@ -458,7 +458,7 @@ static func hitback_tick(ai, q: Unit, army: Array) -> Array:
 					continue
 				var best: Unit = null
 				var bd := HB_PREY * Defs.TILE
-				for o in g.units_near(u.position, HB_PREY * Defs.TILE):
+				for o in g.ai_units_near(ai.team, u.position, HB_PREY * Defs.TILE):
 					if g.hostile(o.team, ai.team) and not o.dead and o.is_worker() and g.is_visible_to(ai.team, o.position):
 						var d: float = o.position.distance_to(u.position)
 						if d < bd and _armed_near(ai, o.position, HB_GUARD_R * Defs.TILE) < HB_GUARDED:

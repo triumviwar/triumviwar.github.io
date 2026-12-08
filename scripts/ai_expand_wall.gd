@@ -198,7 +198,7 @@ func _fill_slot(p: Dictionary, s: Dictionary) -> void:
 
 
 func _building_at(c: Vector2i, size: Vector2i) -> Building:
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.team == ai.team and not b.dead and b.cell == c and b.size == size:
 			return b
 	return null
@@ -317,7 +317,7 @@ func _tend(p: Dictionary) -> void:
 		var b: Building = game._own_gate_at(ai.team, c) if e[0] == "gate" else game._own_wall_at(ai.team, c)
 		if b == null or b.built:
 			continue
-		var served: bool = game.units.any(func(u: Unit) -> bool:
+		var served: bool = game.ai_units(ai.team).any(func(u: Unit) -> bool:
 			return u.team == ai.team and not u.dead and ((u.order == "build" and u.order_target == b) or u.line_rest.has(b)))
 		if served:
 			continue

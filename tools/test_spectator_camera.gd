@@ -136,12 +136,20 @@ func _run() -> void:
 		g.refresh_fog()
 		check("an enemy by the hall, in sight: a raider", sp.sees(foe.position) and sp._threat() != Vector2.INF)
 		# blind P1 for this look (the fog is worked out again a quarter second later)
+		# (our own things the raptor already bit are hit "by something unseen" only because the test blinds P1: in a
+		# real game a unit always sees what bites it; clear them so the look is only about the unseen enemy)
+		for u0 in g.units:
+			if u0.team == 0:
+				u0.hit_clock = -99.0
+		for b0 in g.buildings:
+			if b0.team == 0:
+				b0.hit_clock = -99.0
 		var keep: PackedByteArray = g.vis[0]
 		var blind := PackedByteArray()
 		blind.resize(keep.size())
 		g.vis[0] = blind
 		check("blinded: the enemy is not seen", not sp.sees(foe.position))
-		check("blinded: no raider for the director", sp._threat() == Vector2.INF, str(sp._threat()))
+		check("blinded: no raider for the director", sp._threat() == Vector2.INF, str(sp._threat(), " foe ", foe.position, " hurt ", sp._home_threat()))
 		var c: Array = sp._candidate()
 		check("blinded: the director doesn't go to the unseen enemy", c.is_empty() or (c[1] as Vector2).distance_to(foe.position) > 60.0, str(c))
 		var hits := sp._fights().filter(func(f: Array) -> bool: return (f[0] as Vector2).distance_to(foe.position) < 80.0)
@@ -149,7 +157,95 @@ func _run() -> void:
 		g.vis[0] = keep
 	main._to_menu()
 	await _frames(3)
+	await _home_first()
+	main._to_menu()
+	await _frames(3)
 	Spectator.last_locked = false
 	Spectator.last_all = true
 	print("RESULT %s (%d failed)" % ["PASS" if fails == 0 else "FAIL", fails])
 	quit(1 if fails else 0)
+
+
+## THE COMMANDER'S EYE (job ai-camera, docs/ai_camera.md; the owner 2026-12-08: locked on the Brood the camera stayed
+## on a Pendulum hitting a building while the Brood's own base was under attack). Locked on the Brood: its army fights
+## in the middle of the map; then Clock Soldiers walk in on its Mother. The camera must be home within 2 s, it must never
+## sit on an enemy the Brood can't see, and no shot may end before its minimum hold unless home cut in.
+func _home_first() -> void:
+	main.start({"map": "twin_crowns", "seed": 7, "slots": [
+		{"who": "hard", "faction": "clockwork", "colour": 0, "side": 0, "strategy": "balanced"},
+		{"who": "hard", "faction": "brood", "colour": 1, "side": 1, "strategy": "balanced"}]})
+	await _frames(3)
+	var g: Game = main.game
+	paused = false
+	var sp: Spectator = g.spectator
+	await _frames(20)
+	var mother: Unit = null
+	for u in g.units:
+		if u.team == 1 and u.kind == BroodNew.QUEEN:
+			mother = u
+	var cw_hall: Building = g._own_hall(0)
+	check("home first: the Brood has a Mother and the Clockwork a hall", mother != null and cw_hall != null)
+	if mother == null or cw_hall == null:
+		return
+	sp.set_view(true, false, 1, true)
+	# a fight away from home: halfway between the bases
+	var mid: Vector2 = (mother.position + cw_hall.center()) * 0.5
+	var fighters: Array = []
+	for i in 10:
+		fighters.append(g._add_unit("raptor", 1, mid + Vector2(-60 + (i % 5) * 14, (i / 5) * 18)))
+		fighters.append(g._add_unit("clock_soldier", 0, mid + Vector2(60 + (i % 5) * 14, (i / 5) * 18)))
+	var unseen_frames := 0
+	# (looked at once the frame has run, by a node that processes after everything else: SceneTree.process_frame fires
+	# BEFORE the nodes' _process and after the game's physics tick has worked out the fog, so a look there reads this
+	# frame's fog against the director's point of the frame before)
+	var probe := Probe.new()
+	probe.sp = sp
+	probe.process_priority = 100000
+	root.add_child(probe)
+	for f in 30 * 8:
+		for u in fighters:
+			if is_instance_valid(u) and not u.dead:
+				u.hit_clock = g.clock
+		await process_frame
+	unseen_frames = probe.unseen
+	probe.queue_free()
+	check("home first: watching the fight away from home", sp.poi_kind == "fight" and sp.poi.distance_to(mid) < 450.0,
+			"%s %s" % [sp.poi_kind, sp.poi])
+	# the raid on the Mother (the Brood's army still fighting in the middle)
+	var raid_at: Vector2 = mother.position + (cw_hall.center() - mother.position).normalized() * 150.0
+	var raiders: Array = []
+	for i in 5:
+		raiders.append(g._add_unit("clock_soldier", 0, raid_at + Vector2(i * 16, 0)))
+	var t0: float = g.clock
+	var reached := -1.0
+	for f in 30 * 4:
+		for u in fighters:
+			if is_instance_valid(u) and not u.dead:
+				u.hit_clock = g.clock
+		await process_frame
+		if reached < 0.0 and sp.poi_kind == "home" and g.camera.position.distance_to(raid_at) < 500.0:
+			reached = g.clock - t0
+	check("home first: the camera is home within 2 s of the raid", reached >= 0.0 and reached <= 2.0, "%.2f s" % reached)
+	check("home first: never a fight shot on an unseen point", unseen_frames == 0, str(unseen_frames))
+	# no shot shorter than its minimum hold, except when home cut in
+	var short := 0
+	var h: Array = sp.history
+	for i in range(1, h.size()):
+		var kind: String = h[i - 1][1]
+		var held: float = float(h[i][4]) - float(h[i - 1][4])
+		var mn: float = float(Spectator.SHOTS.get(kind, [0, 0, 0])[1])
+		if held + 0.05 < mn * 0.5 and h[i][1] != "home":
+			short += 1       # (a shot that ended on its own may go at half its hold: it was over)
+	check("home first: no shot cut short (but by home)", short == 0, "%d of %d %s" % [short, h.size(), str(h.map(func(x: Array) -> String: return "%.1f/%.1f %s" % [x[0], x[4], x[1]]))])
+
+
+## Counts frames, after every other node has run, where the director's fight shot stands on a point its side can't see.
+class Probe extends Node:
+	var sp: Spectator
+	var unseen := 0
+
+	func _process(_d: float) -> void:
+		if sp and sp.poi.is_finite() and sp.poi_kind == "fight" and not sp.sees(sp.poi):
+			unseen += 1
+			print("UNSEEN clock=%.3f poi=%s" % [sp.game.clock, sp.poi])
+

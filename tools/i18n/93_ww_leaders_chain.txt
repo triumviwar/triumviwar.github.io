@@ -1,0 +1,227 @@
+# THE WORLD WAR, the owner's notes (docs/world_war_revamp.md, rules version 6): the Brood's Mother and Sires walk the
+# map and its creatures hatch where they stand; the Clockwork's chain (a region cut off from the mainspring).
+# Names: the Brood = a Ninhada / la Nidada; Sire = Sire / Señor; Mainspring = Mola Real / Muelle Real.
+
+> Led by the %s: +%d%% strength; its creatures are not hatched while it leads.
+pt Liderado pelo %s: +%d%% de força; as suas criaturas não chocam enquanto ele lidera.
+es Dirigido por el %s: +%d%% de fuerza; sus criaturas no eclosionan mientras dirige.
+
+> %s LEADS IT
+pt O %s O LIDERA
+es EL %s LO DIRIGE
+
+> The Sire leads this army: +%d%% strength, but its creatures can't be hatched until it leaves the army in your own land.
+pt O Sire lidera este exército: +%d%% de força, mas as suas criaturas não podem chocar até ele deixar o exército na sua própria terra.
+es El Señor dirige este ejército: +%d%% de fuerza, pero sus criaturas no pueden eclosionar hasta que deje el ejército en tu propia tierra.
+
+> THE SIRE STAYS HERE
+pt O SIRE FICA AQUI
+es EL SEÑOR SE QUEDA AQUÍ
+
+> The Sire leaves the army and stands here: its creatures can be hatched again.
+pt O Sire deixa o exército e fica aqui: as suas criaturas podem chocar de novo.
+es El Señor deja el ejército y se queda aquí: sus criaturas pueden eclosionar otra vez.
+
+> CUT OFF FROM THE MAINSPRING: no unbroken chain of Clockwork land joins this region to Nuremberg or to a Mainspring. It earns %d%% of its gold, builds at half speed and raises no soldiers. Take back a region between, or build a Mainspring here.
+pt CORTADA DA MOLA REAL: nenhuma corrente contínua de terras do Mecanismo liga esta região a Nuremberg ou a uma Mola Real. Ela rende %d%% do seu ouro, constrói à metade da velocidade e não recruta soldados. Retome uma região no caminho, ou construa uma Mola Real aqui.
+es CORTADA DEL MUELLE REAL: ninguna cadena continua de tierras del Mecanismo une esta región a Núremberg o a un Muelle Real. Rinde el %d%% de su oro, construye a media velocidad y no recluta soldados. Recupera una región intermedia, o construye un Muelle Real aquí.
+
+> Linked to the mainspring: its works run in full.
+pt Ligada à mola real: as suas oficinas trabalham por completo.
+es Unida al muelle real: sus talleres funcionan del todo.
+
+> HATCH CREATURES
+pt CHOCAR CRIATURAS
+es ECLOSIONAR CRIATURAS
+
+> %s: none while this region is cut off.
+pt %s: nenhum enquanto esta região estiver cortada.
+es %s: ninguno mientras esta región esté cortada.
+
+> Cut off from the mainspring (little gold, slow work, no soldiers): %s.
+pt Cortadas da mola real (pouco ouro, obras lentas, sem soldados): %s.
+es Cortadas del muelle real (poco oro, obras lentas, sin soldados): %s.
+
+> The Brood hatches where its Mother and Sires stand: %d of your regions.
+pt A Ninhada choca onde estão a sua Mãe e os seus Sires: %d das suas regiões.
+es La Nidada eclosiona donde están su Madre y sus Señores: %d de tus regiones.
+
+> Away leading armies: %s.
+pt Longe, liderando exércitos: %s.
+es Fuera, dirigiendo ejércitos: %s.
+
+> THE MOTHER AND THE SIRES
+pt A MÃE E OS SIRES
+es LA MADRE Y LOS SEÑORES
+
+> %s: hatches %s here, %d a season.
+pt %s: choca %s aqui, %d por estação.
+es %s: eclosiona %s aquí, %d por estación.
+
+> Where she stands is the Brood's capital: if she falls, the Brood is broken.
+pt Onde ela está é a capital da Ninhada: se ela cair, a Ninhada está acabada.
+es Donde ella está es la capital de la Nidada: si cae, la Nidada queda rota.
+
+> It guards its ground (+%d) and may lead an army.
+pt Ele guarda o seu chão (+%d) e pode liderar um exército.
+es Guarda su terreno (+%d) y puede dirigir un ejército.
+
+> Growing: %d season(s) left.
+pt Crescendo: falta(m) %d estação(ões).
+es Creciendo: queda(n) %d estación(es).
+
+> WALK
+pt ANDAR
+es CAMINAR
+
+> It walks through your own land (two steps a season): tap a glowing region.
+pt Ele anda pela sua própria terra (dois passos por estação): toque numa região iluminada.
+es Camina por tu propia tierra (dos pasos por estación): toca una región iluminada.
+
+> Nowhere to walk this season.
+pt Nenhum lugar para onde andar nesta estação.
+es Ningún sitio adonde caminar esta estación.
+
+> GROW (%d gold, %d seasons)
+pt CRESCER (%d de ouro, %d estações)
+es CRECER (%d de oro, %d estaciones)
+
+> It may grow into the %s.
+pt Pode crescer para %s.
+es Puede crecer a %s.
+
+> One more regiment a season; new kinds when grown once, 15% cheaper when grown twice.
+pt Um regimento a mais por estação; novos tipos ao crescer uma vez, 15% mais barato ao crescer duas vezes.
+es Un regimiento más por estación; nuevos tipos al crecer una vez, un 15% más barato al crecer dos veces.
+
+> HATCH A %s (%d gold)
+pt CHOCAR UM %s (%d de ouro)
+es ECLOSIONAR UN %s (%d de oro)
+
+> A new Sire hatches here at the Mother; it fathers its own creatures wherever it stands, from next season.
+pt Um novo Sire choca aqui junto à Mãe; ele gera as suas próprias criaturas onde quer que esteja, a partir da próxima estação.
+es Un nuevo Señor eclosiona aquí junto a la Madre; engendra sus propias criaturas dondequiera que esté, desde la próxima estación.
+
+> The %s falls with the army it led.
+pt O %s cai com o exército que liderava.
+es El %s cae con el ejército que dirigía.
+
+> The %s is killed as %s falls.
+pt O %s é morto quando %s cai.
+es El %s muere cuando cae %s.
+
+> The Sires walk the map in this war: they do not root for good.
+pt Nesta guerra os Sires andam pelo mapa: não se enraízam de vez.
+es En esta guerra los Señores caminan por el mapa: no arraigan para siempre.
+
+> %s is cut off from the mainspring: its works run slow.
+pt %s está cortada da mola real: as suas obras andam devagar.
+es %s está cortada del muelle real: sus obras van despacio.
+
+> Its Sire is away leading an army: its creatures can't be hatched until it comes back.
+pt O seu Sire está longe, liderando um exército: as suas criaturas não podem chocar até ele voltar.
+es Su Señor está fuera dirigiendo un ejército: sus criaturas no pueden eclosionar hasta que vuelva.
+
+> The Brood hatches only where the Mother or the right Sire stands.
+pt A Ninhada só choca onde estão a Mãe ou o Sire certo.
+es La Nidada solo eclosiona donde están la Madre o el Señor adecuado.
+
+> It has fathered all it can this season.
+pt Já gerou tudo o que podia nesta estação.
+es Ya ha engendrado todo lo que podía esta estación.
+
+> This region is cut off from the mainspring: no soldiers are raised here. Join it by land to your capital, or build a Mainspring here.
+pt Esta região está cortada da mola real: aqui não se recrutam soldados. Ligue-a por terra à sua capital, ou construa uma Mola Real aqui.
+es Esta región está cortada del muelle real: aquí no se reclutan soldados. Únela por tierra a tu capital, o construye un Muelle Real aquí.
+
+> %s has grown into the %s.
+pt Em %s, cresceu o %s.
+es En %s, ha crecido el %s.
+
+> The Brood Mother walks to %s.
+pt A Mãe da Ninhada anda até %s.
+es La Madre de la Nidada camina hasta %s.
+
+> Not yours to order.
+pt Não é seu para dar ordens.
+es No es tuyo para dar órdenes.
+
+> The Brood Mother never leads an attack.
+pt A Mãe da Ninhada nunca lidera um ataque.
+es La Madre de la Nidada nunca dirige un ataque.
+
+> It already leads an army.
+pt Ele já lidera um exército.
+es Ya dirige un ejército.
+
+> The Sire must stand in the army's region.
+pt O Sire precisa estar na região do exército.
+es El Señor tiene que estar en la región del ejército.
+
+> It is growing: it can't leave now.
+pt Está crescendo: não pode sair agora.
+es Está creciendo: no puede irse ahora.
+
+> The %s leads an army: its creatures are not hatched while it is away.
+pt O %s lidera um exército: as suas criaturas não chocam enquanto ele estiver longe.
+es El %s dirige un ejército: sus criaturas no eclosionan mientras esté fuera.
+
+> It leads no army.
+pt Ele não lidera nenhum exército.
+es No dirige ningún ejército.
+
+> The Sire can leave its army only in the Brood's own land.
+pt O Sire só pode deixar o exército na própria terra da Ninhada.
+es El Señor solo puede dejar su ejército en la propia tierra de la Nidada.
+
+> Fully grown.
+pt Já cresceu por completo.
+es Ya ha crecido del todo.
+
+> It is growing already.
+pt Já está crescendo.
+es Ya está creciendo.
+
+> It can't grow while it leads an army.
+pt Não pode crescer enquanto lidera um exército.
+es No puede crecer mientras dirige un ejército.
+
+> Not one of your Sires.
+pt Não é um dos seus Sires.
+es No es uno de tus Señores.
+
+> There is one already: one Sire of each kind.
+pt Já existe um: um Sire de cada tipo.
+es Ya hay uno: un Señor de cada tipo.
+
+> A new %s is hatched at %s.
+pt Um novo %s choca em %s.
+es Un nuevo %s eclosiona en %s.
+
+> Storm Challengers
+pt Desafiantes da Tempestade
+es Retadores de la Tormenta
+
+> Great Mother
+pt Grande Mãe
+es Gran Madre
+
+> Brood Queen
+pt Rainha da Ninhada
+es Reina de la Nidada
+
+> Ancient Tyrant
+pt Tirano Ancestral
+es Tirano Ancestral
+
+> Ancient Venom
+pt Venenoso Ancestral
+es Venenoso Ancestral
+
+> Old Storm
+pt Velha Tempestade
+es Vieja Tormenta
+
+> Ancient Storm
+pt Tempestade Ancestral
+es Tormenta Ancestral

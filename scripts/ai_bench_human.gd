@@ -100,20 +100,20 @@ func tick(ai: AI, delta: float) -> void:
 func _attack_at(ai: AI) -> bool:
 	var g := ai.game
 	var v := 0.0
-	for u in g.units:
+	for u in g.ai_units(ai.team):
 		if u.dead or u.off_field or not g.hostile(u.team, ai.team) or u.is_worker() or not u.has_attack():
 			continue
 		if not g.is_visible_to(ai.team, u.position):
 			continue
-		for b in g.units_near(u.position, 300.0):
+		for b in g.ai_units_near(ai.team, u.position, 300.0):
 			if b.team == ai.team and not b.dead and (b.is_worker() or b.kind == BroodNew.QUEEN or BroodNew.rooted(b)):
 				v += float(Game.unit_value(u))
 				break
 		if v >= 100.0:
 			return true
-	for b in g.buildings:
+	for b in g.ai_buildings(ai.team):
 		if b.team == ai.team and not b.dead and b.built and b.last_hit_team >= 0 and g.hostile(b.last_hit_team, ai.team) and b.hp < b.max_hp:
-			for u in g.units_near(b.center(), 330.0):
+			for u in g.ai_units_near(ai.team, b.center(), 330.0):
 				if not u.dead and g.hostile(u.team, ai.team) and u.has_attack():
 					return true
 	return v >= 100.0

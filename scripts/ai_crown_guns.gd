@@ -408,7 +408,7 @@ func _top_reckon(top: Vector2, target: Vector2) -> float:
 			here += float(e[2])
 		else:
 			elsewhere += float(e[2])
-	for o in game.units_near(top, TOP_R):
+	for o in game.ai_units_near(ai.team, top, TOP_R):
 		if not seen.has(o) and game.hostile(o.team, ai.team) and not o.dead and not o.is_worker() and o.has_attack() \
 				and game.is_visible_to(ai.team, o.position):
 			here += float(Game.unit_value(o))
@@ -564,7 +564,7 @@ func def_gun(u: Unit) -> bool:
 		return u.tesla_mode != "packing"
 	var rng := float(u.d.get("range", 430))
 	var min_r := float(u.d.get("min_range", 0))
-	for o in game.units_near(u.position, rng + 250.0):
+	for o in game.ai_units_near(ai.team, u.position, rng + 250.0):
 		if o.dead or o.off_field or not game.hostile(o.team, ai.team) or o.is_worker() or not o.has_attack():
 			continue
 		if not game.is_visible_to(ai.team, o.position):
@@ -595,7 +595,7 @@ func post_gun(u: Unit, spot: Vector2) -> bool:
 ## An armed enemy in sight within the gun's reach (or coming into it while it would set up).
 func _foe_near(u: Unit) -> bool:
 	var rng := float(u.d.get("range", 430))
-	for o in game.units_near(u.position, rng + 250.0):
+	for o in game.ai_units_near(ai.team, u.position, rng + 250.0):
 		if o.dead or o.off_field or not game.hostile(o.team, ai.team) or o.is_worker() or not o.has_attack():
 			continue
 		if not game.is_visible_to(ai.team, o.position):
@@ -627,7 +627,7 @@ func tick() -> void:
 			continue
 		if AICrownLine.is_gun(u) or u.is_mounted():
 			continue          # (riders skirmishing out ahead, the screen, a raid's riders: not the army's fight)
-		for o in game.units_near(u.position, CONTACT):
+		for o in game.ai_units_near(ai.team, u.position, CONTACT):
 			if o.dead or o.off_field or not game.hostile(o.team, ai.team) or o.is_worker() or not o.has_attack():
 				continue
 			if not game.is_visible_to(ai.team, o.position):

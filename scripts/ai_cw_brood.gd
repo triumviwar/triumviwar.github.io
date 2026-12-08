@@ -264,7 +264,7 @@ static func amove_near(ai, u) -> bool:
 	if off("cvbamove") or not vs_brood(ai) or u.is_air():
 		return false
 	var f: int = ai._foe()
-	for o in ai.game.units_near(u.position, NEAR_R):
+	for o in ai.game.ai_units_near(ai.team, u.position, NEAR_R):
 		if o.team == f and not o.dead and not o.off_field and not o.is_air() and ai._armed(o) and not BroodNew.rooted(o):
 			return true
 	return false

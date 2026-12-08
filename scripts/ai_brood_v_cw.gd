@@ -51,7 +51,22 @@ static func on(ai) -> bool:
 
 ## Has it seen what makes Raptors die: a Pendulum, or SHIELD WALL? (a Pendulum sweeps light units for x1.5)
 static func heavy_seen(ai) -> bool:
-	return int(ai.seen_pend) > 0 or (ai.game.has_tech(ai._foe(), "shield_wall") and ai.game.clock >= 480.0)
+	return int(ai.seen_pend) > 0 or (_shield_seen(ai) and ai.game.clock >= 480.0)
+
+
+## (ai-fog-check) SHIELD WALL is known when a Clock Soldier carrying it has been seen lately (the shield shows), not by
+## reading the enemy's research list.
+static func _shield_seen(ai) -> bool:
+	var g: Game = ai.game
+	if not g.has_tech(ai._foe(), "shield_wall"):
+		return false
+	if not AIFog.on(g, "foe"):
+		return true
+	var m: Dictionary = g.ai_seen_t.get(ai.team, {})
+	for u in m:
+		if is_instance_valid(u) and u.kind == ShieldWall.KIND and u.team == ai._foe() and g.clock - float(m[u]) < 120.0:
+			return true
+	return false
 
 
 # ------------------------------------------------------------------ the plan (bvcwave, bvcsire)
@@ -204,7 +219,7 @@ const RAID_GUARD_R := 6.0
 static func guarded(ai, p: Vector2) -> float:
 	var g = ai.game
 	var v := 0.0
-	for o in g.units_near(p, RAID_GUARD_R * Defs.TILE):
+	for o in g.ai_units_near(ai.team, p, RAID_GUARD_R * Defs.TILE):
 		if g.hostile(o.team, ai.team) and not o.dead and o.has_attack() and not o.is_worker() and g.is_visible_to(ai.team, o.position):
 			v += float(Game.unit_value(o))
 	return v
@@ -232,7 +247,7 @@ static func raid_tick(ai, q: Unit, army: Array) -> void:
 			mid += u.position
 		mid /= pack.size()
 		var armed := 0.0
-		for o in g.units_near(mid, 9.0 * Defs.TILE):
+		for o in g.ai_units_near(ai.team, mid, 9.0 * Defs.TILE):
 			if g.hostile(o.team, ai.team) and not o.dead and o.has_attack() and not o.is_worker() and g.is_visible_to(ai.team, o.position):
 				armed += float(Game.unit_value(o))
 		var home: bool = r.get("home", false)
@@ -265,7 +280,7 @@ static func raid_tick(ai, q: Unit, army: Array) -> void:
 				continue
 			var best: Unit = null
 			var bd := RAID_PREY * Defs.TILE
-			for o in g.units_near(u.position, RAID_PREY * Defs.TILE):
+			for o in g.ai_units_near(ai.team, u.position, RAID_PREY * Defs.TILE):
 				if g.hostile(o.team, ai.team) and not o.dead and o.is_worker() and g.is_visible_to(ai.team, o.position):
 					var d: float = o.position.distance_to(u.position)
 					if d < bd and guarded(ai, o.position) < RAID_GUARDED:

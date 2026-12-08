@@ -41,6 +41,8 @@ number again unlocks), L lock / unlock, V all vision / theirs. Live spectating, 
   count only enemies in that side's sight, raiders at home are its own look (`Spectator._threat`, not `AI._threat`,
   which counts unseen raiders: it had the camera follow an enemy grub through the fog), the army's look ahead only
   toward a target in sight.
+- THE COMMANDER'S EYE (ai-camera, 2026-12-08, docs/ai_camera.md): the director scores SHOTS (home, fight, wave,
+  attack, expand, build, army, tour) with minimum and maximum holds; trouble at home cuts in at once.
 - `mode` is still there for old code ("all", "free", "follow" = locked), and `set_mode` still works.
 - The cursor while watching is the menus' neutral one (`Cursors.set_for`), never player 1's faction's.
 - Test: tools/test_spectator_camera.gd; pictures tools/shot_spectator_camera.gd (docs/shots/spectator_camera/).

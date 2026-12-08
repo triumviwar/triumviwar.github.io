@@ -122,7 +122,7 @@ static func _producers(ai) -> Array:
 	var out: Array = []
 	var g = ai.game
 	var hall: String = ai._f().get("hall", "")
-	for b in g.buildings:
+	for b in g.ai_buildings(ai.team):
 		if b.team != ai.team or b.dead or b.ghost or b.kind == hall:
 			continue
 		var tr: Array = Defs.BUILDINGS[b.kind].get("trains", [])

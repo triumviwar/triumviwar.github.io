@@ -121,7 +121,7 @@ func strength(party: Array) -> float:
 ## The armed enemies on their feet near `c` it can see (or that just hit one of the party).
 func defenders_near(c: Vector2, party: Array) -> Array:
 	var out: Array = []
-	for o in game.units_near(c, DANGER_R):
+	for o in game.ai_units_near(ai.team, c, DANGER_R):
 		if not game.hostile(o.team, ai.team) or not is_defender(o) or not game.is_visible_to(ai.team, o.position):
 			continue
 		if party.any(func(u: Unit) -> bool: return o.can_hit(u)):
@@ -165,13 +165,13 @@ func pressing() -> bool:
 	if foe < 0:
 		return false
 	var seen := 0
-	for o in game.units:
+	for o in game.ai_units(ai.team):
 		if o.team == foe and not o.dead and o.is_worker() and game.is_visible_to(ai.team, o.position):
 			seen += 1
 	if ai.scout != null:
 		seen = maxi(seen, ai.scout._workers_seen)
 	var mine := 0
-	for o in game.units:
+	for o in game.ai_units(ai.team):
 		if o.team == ai.team and not o.dead and o.is_worker():
 			mine += 1
 	return seen >= mine * 1.3 + 3
@@ -222,7 +222,7 @@ func kite_from(u: Unit, slows: Array, toward: Vector2) -> bool:
 func pick_prey(u: Unit) -> Unit:
 	var best: Unit = null
 	var bs := INF
-	var near: Array = game.units_near(u.position, PREY_R * Defs.TILE + 120.0)
+	var near: Array = game.ai_units_near(ai.team, u.position, PREY_R * Defs.TILE + 120.0)
 	var biters: Array = near.filter(func(o: Unit) -> bool:
 		return game.hostile(o.team, ai.team) and is_defender(o) and o.can_hit(u))
 	for o in near:
@@ -259,12 +259,12 @@ func work_line(from: Vector2) -> Vector2:
 		var bd := INF
 		var best_q := false
 		var seen_worker := false
-		for o in game.units:
+		for o in game.ai_units(ai.team):
 			if o.team == foe and not o.dead and o.is_worker() and game.is_visible_to(ai.team, o.position) and not ai.raid_spot_bad(o.position):
 				seen_worker = true
 				break
 		if not seen_worker:
-			for o in game.units:
+			for o in game.ai_units(ai.team):
 				if o.team != foe or o.dead or not (o.kind == BroodNew.MAW or o.kind == BroodNew.QUEEN):
 					continue
 				if not game.is_visible_to(ai.team, o.position) and not (ai.scout != null and ai.scout._nb_seen.has(o)):
@@ -451,7 +451,7 @@ func adopt_strays(army: Array) -> void:
 
 ## No friend of its army within 400 px.
 func _alone(u: Unit) -> bool:
-	for o in game.units_near(u.position, 400.0):
+	for o in game.ai_units_near(ai.team, u.position, 400.0):
 		if o != u and o.team == ai.team and not o.dead and not o.is_worker() and o.has_attack():
 			return false
 	return true
@@ -459,7 +459,7 @@ func _alone(u: Unit) -> bool:
 
 ## No armed enemy on its feet seen within 15 tiles.
 func _clearly_safe(u: Unit) -> bool:
-	for o in game.units_near(u.position, 15.0 * Defs.TILE):
+	for o in game.ai_units_near(ai.team, u.position, 15.0 * Defs.TILE):
 		if game.hostile(o.team, ai.team) and is_defender(o) and game.is_visible_to(ai.team, o.position):
 			return false
 	return true

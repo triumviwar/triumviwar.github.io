@@ -97,7 +97,7 @@ static func _look(ai) -> Dictionary:
 		s["t"] = g.clock + 3.0
 		var sp := 0
 		var aa := 0
-		for u in g.units:
+		for u in g.ai_units(ai.team):
 			if u.dead or not g.hostile(u.team, ai.team) or not g.is_visible_to(ai.team, u.position):
 				continue
 			if u.kind == "spitter":
@@ -206,7 +206,7 @@ static func sire_room(ai, q: Unit, f: Unit, force := false) -> void:
 	var qk: Vector2 = BroodRoot.feet_k(g, ai.team, q)
 	var best: Unit = null
 	var bd := INF
-	for t in g.units:
+	for t in g.ai_units(ai.team):
 		if t.dead or t.team != ai.team or t.kind != BroodNew.TURTLE or not BroodNew.rooted(t) or ai.held.has(t):
 			continue
 		var d: float = BroodRoot.feet_k(g, ai.team, t).distance_to(qk)

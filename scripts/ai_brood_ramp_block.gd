@@ -274,7 +274,7 @@ func _home_value() -> float:
 ## Enemy fighters that are not riders seen near the ramp: an army.
 func _army_near() -> bool:
 	for p in [foot, top]:
-		for u in game.units_near(p, ARMY_R * Defs.TILE):
+		for u in game.ai_units_near(ai.team, p, ARMY_R * Defs.TILE):
 			if not u.dead and not u.off_field and game.hostile(u.team, ai.team) and u.has_attack() and not u.is_worker() \
 					and not AIBroodNew.is_rider(u) and not u.is_air() and game.is_visible_to(ai.team, u.position):
 				return true
@@ -288,7 +288,7 @@ func _pull_back(q: Unit) -> void:
 	if rin < 0:
 		return
 	var home: Vector2 = ai._qp(q)
-	for u in game.units_near(top, BACK_R * Defs.TILE):
+	for u in game.ai_units_near(ai.team, top, BACK_R * Defs.TILE):
 		if u.team != ai.team or u.dead or u.is_air() or u.is_worker() or u._k_nb or not u.has_attack():
 			continue
 		var tg = u.target if u.target != null else u.order_target
@@ -301,7 +301,7 @@ func _pull_back(q: Unit) -> void:
 
 
 func _foe_near(p: Vector2, tiles: float) -> bool:
-	for u in game.units_near(p, tiles * Defs.TILE):
+	for u in game.ai_units_near(ai.team, p, tiles * Defs.TILE):
 		if not u.dead and not u.off_field and game.hostile(u.team, ai.team) and u.has_attack() and not u.is_worker() \
 				and game.is_visible_to(ai.team, u.position):
 			return true
@@ -313,7 +313,7 @@ func _riders() -> Array:
 	var out: Array = []
 	var seen := {}
 	for p in [foot, top]:
-		for u in game.units_near(p, SEE_R * Defs.TILE):
+		for u in game.ai_units_near(ai.team, p, SEE_R * Defs.TILE):
 			if seen.has(u) or u.dead or u.off_field or not game.hostile(u.team, ai.team) or not AIBroodNew.is_rider(u):
 				continue
 			if not game.is_visible_to(ai.team, u.position):
@@ -339,7 +339,7 @@ func _wanted_through() -> bool:
 	var rin := game.region_of(inside)
 	if rin < 0:
 		return false
-	for u in game.units:
+	for u in game.ai_units(ai.team):
 		if u.team != ai.team or u.dead or u.is_air() or u._k_still or u.off_field or u == turtle or BroodRoot.has_fp(u):
 			continue
 		if not (u.order in ["move", "amove", "gather", "nb_root", "nb_morph", "attack", "return"]):
@@ -357,7 +357,7 @@ func _wanted_through() -> bool:
 func _pick_grub() -> Unit:
 	var best: Unit = null
 	var bd := INF
-	for u in game.units:
+	for u in game.ai_units(ai.team):
 		if u.team != ai.team or u.dead or u.kind != "grub" or u.carrying != 0 or u.cocoon > 0.0 or u.order == "nb_morph" \
 				or u == ai._scout or ai.held.has(u) or u.has_meta("ai_scout"):
 			continue
@@ -391,7 +391,7 @@ func _unhold(u) -> void:
 
 ## The turtle on the spot (the cocoon its grub turned into, or a turtle already rooted there) becomes the gate turtle.
 func _adopt() -> void:
-	for u in game.units_near(spot, 2.0 * Defs.TILE):
+	for u in game.ai_units_near(ai.team, spot, 2.0 * Defs.TILE):
 		if u.team == ai.team and not u.dead and u.kind == BroodNew.TURTLE and BroodRoot.has_fp(u) \
 				and BroodRoot.cell_for(BroodNew.TURTLE, u.position) == cell:
 			turtle = u

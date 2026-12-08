@@ -4,6 +4,11 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.416": ["Câmera de espectador presa a um lado: olha onde o comandante daquele lado olharia. Um ataque à base aparece na hora (a Mãe e as criaturas enraizadas da Ninhada contam como casa), depois as lutas do exército e as próprias decisões, e nunca algo que o lado não vê."],
+	"0.38.415": ["Menos lentidão no fim de jogo: a rede de engrenagens é calculada muito mais rápido, os anéis de engrenagem são pintados em segundo plano (sem travadas de meio segundo), unidades calmas longe da câmera atualizam menos no modo VELOCIDADE e o computador da Ninhada divide o raciocínio em mais quadros."],
+	"0.38.414": ["Os computadores jogam com a própria névoa de guerra: ondas, ataques e caçadas só vão atrás de inimigos e prédios que o seu lado viu."],
+	"0.38.413": ["Ferramentas: verificação do tamanho das unidades (cada unidade medida contra um homem e um cavalo). Nada muda no jogo."],
+	"0.38.412": ["Guerra Mundial: a Mãe da Ninhada e todos os Pais andam pelo mapa e as criaturas nascem onde eles estão (um Pai pode liderar um exército, 15% mais forte, mas suas criaturas não nascem enquanto isso); regiões Mecânicas cortadas de Nuremberg ou de uma Mola Mestra rendem e constroem bem menos; o mapa usa os ícones de unidades e prédios da partida; terras iniciais mais justas."],
 	"0.38.411": ["Os cavalos esperam dentro do Criador de Cavalos: os novos ficam no cercado (o cartão os conta) e saem ao lado de quem vem buscar, pelo lado que ele alcança, então um criador cercado de prédios ainda funciona. Clique direito no criador com soldados para pegar cavalos; cavalos soltos perto dele voltam para dentro."],
 	"0.38.410": ["Planos de construção são fantasmas: um prédio colocado que nenhum construtor alcançou aparece como um desenho transparente do prédio pronto, e as unidades passam por ele. Ele fica sólido, como canteiro de obras, quando o construtor começa. Os saves guardam as tarefas de construção de cada trabalhador."],
 	"0.38.409": ["Os Lançadores de Rede já não prendem os grandes: a Mãe da Ninhada, os pais, o Bruto, o Pêndulo, uma Serpente de Latão grande (8 engrenagens ou mais) e toda máquina maciça. A rede neles só fere um pouco."],

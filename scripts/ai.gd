@@ -831,14 +831,14 @@ func gg_view(dt := 0.0) -> Dictionary:
 	_workers_peak = maxi(_workers_peak, workers)
 	# the enemy army it can see right now (its own fog of war), remembered while out of sight
 	var seen := 0.0
-	for u in game.units:
+	for u in game.ai_units(team):
 		if u.dead or u.off_field or u.is_worker() or not game.hostile(u.team, team):
 			continue
 		if game.is_visible_to(team, u.position):
 			seen += Game.unit_value(u)
 	_enemy_mem = maxf(seen, _enemy_mem - _enemy_mem * dt / AIResign.MEMORY_SECS)
 	var production := 0
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team == team and b.built and not b.dead and not b.ghost:
 			for k in Defs.BUILDINGS[b.kind].get("trains", []):
 				if not Defs.is_worker(String(k)):
@@ -912,7 +912,7 @@ func _resign(reply: bool) -> void:
 		game.chat.post(team, "gg wp")
 	if game.mlog:
 		game.mlog.add("%s resigned after gg (%s)" % [game.mlog.who(team), game.standing_text(team)])
-	for b in game.buildings.duplicate():
+	for b in game.ai_buildings(team).duplicate():
 		if b.team == team:
 			b.take_damage(99999, null)
 
@@ -973,7 +973,7 @@ func _mine(kind: String) -> Array:
 func _mine_list(kind: String) -> Array:
 	# (a plain loop: the same buildings in the same order as a filter with a lambda, cheaper)
 	var out: Array = []
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team == team and b.kind == kind and not b.dead:
 			out.append(b)
 	return out
@@ -1004,6 +1004,12 @@ func _f() -> Dictionary:
 ## first soldiers are paid for (or at once when an enemy is at the door), a second on Normal and Hard later with money in
 ## the bank. They go up near the Clocktower like any gear building (they must link to the field).
 func _turrets() -> void:
+	var pz := Time.get_ticks_usec()
+	_turrets_go()
+	Prof.add("ai/turrets", pz)      # (perf-late: its own line in the slow-frame list)
+
+
+func _turrets_go() -> void:
 	var k := Defs.CW_TURRET
 	if not game.requirement_met(team, k) or _busy_building(k) or _gold() < int(Defs.BUILDINGS[k]["cost"]):
 		return
@@ -1118,6 +1124,12 @@ func _meshed_none() -> bool:
 
 
 func _tier2(t: float) -> void:
+	var pz := Time.get_ticks_usec()
+	_tier2_go(t)
+	Prof.add("ai/tier2", pz)      # (perf-late: its own line in the slow-frame list)
+
+
+func _tier2_go(t: float) -> void:
 	# (the clock, not only the plan's tech factor: a scout report of a "rush" (a Horseman, a Musketeer line at home) put
 	# the tech off by a quarter, and melee alone is what loses to that defence)
 	if _mine(_works()).filter(func(b: Building) -> bool: return b.built).is_empty() or maxf(t, game.clock) < _tier2_at():
@@ -1348,7 +1360,7 @@ func _shield_research() -> void:
 	if game.has_tech(team, ShieldWall.TECH) or game.researching(team, ShieldWall.TECH):
 		return
 	var n := 0
-	for u in game.units:
+	for u in game.ai_units(team):
 		if game.hostile(u.team, team) and ShieldWall.shooter(u) and game.side_sees(team, u.position):
 			n += 1
 	if n > 0:
@@ -1610,7 +1622,7 @@ func _unkeep(kind: String) -> void:
 ## should crowd its circle).
 func _gear_neighbours() -> Array:
 	var out: Array = _halls() + _mine(_works())
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team == team and not b.dead and b.built and GearNet.has_gear(b) and b.kind != Defs.CW_TURRET and not out.has(b):
 			out.append(b)
 	return out.filter(func(b: Building) -> bool: return b.built and not b.dead)
@@ -1701,7 +1713,7 @@ func _spring_spot(spare := false) -> Vector2i:
 	if fall.x < 0:
 		# (a cramped corner base: by any building of ours on the field, with room for the Escapement; 0.14.73 Kestrel
 		# Rise waited nine minutes for one)
-		for b in game.buildings:
+		for b in game.ai_buildings(team):
 			if fall.x >= 0:
 				break
 			if b.team == team and b.built and not b.dead and b.kind != "mainspring" and GearEcon.uses_drive(b.kind):
@@ -1798,7 +1810,7 @@ var _air_seen_t := -999.0
 ## Enemy flyers this side sees now, the most seen at once remembered for 90 s.
 func _foe_air() -> int:
 	var n := 0
-	for u in game.units:
+	for u in game.ai_units(team):
 		if not u.dead and not u.off_field and u.is_air() and game.hostile(u.team, team) and game.side_sees(team, u.position):
 			n += 1
 	if n > 0:
@@ -1856,7 +1868,7 @@ func _air(t: float) -> void:
 				or _on_errand(u):          # (a plan's own Swift, the Springer raid's scout: not turned into an Owl, cw-builds-c)
 			continue
 		var unsafe := false
-		for o in game.units_near(u.position, 10.0 * Defs.TILE):
+		for o in game.ai_units_near(team, u.position, 10.0 * Defs.TILE):
 			if not o.dead and game.hostile(o.team, team) and not o.is_worker() and o.has_attack():
 				unsafe = true
 				break
@@ -1927,7 +1939,7 @@ func _want_big_gear(kind: String) -> bool:
 	if kind != Defs.GEAR_PRESS or not Defs.gear_mode:
 		return false
 	var posts := 0
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team == team and not b.dead and b.crew_max() > 0:
 			if b.kind == Defs.GEAR_PRESS and b.lode_left() <= 0.0:
 				continue
@@ -1939,7 +1951,7 @@ func _want_big_gear(kind: String) -> bool:
 func _workers() -> void:
 	var labs := game.workers(team)
 	var cap := 0
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team == team and not b.dead and b.crew_max() > 0:
 			if (b.kind == "farm" and b.soil_left() <= 0.0) or (b.kind == Defs.GEAR_PRESS and b.lode_left() <= 0.0):
 				continue        # (spent land has no posts: no hands are trained for it, ai-expand)
@@ -2025,7 +2037,7 @@ var haul_need_on := not OS.get_cmdline_user_args().has("haulkeep:old")
 
 func _unpark() -> void:
 	var waiting := {}           # hall -> its waiting haulers
-	for u in game.units:        # (Game.workers leaves haulers out)
+	for u in game.ai_units(team):        # (Game.workers leaves haulers out)
 		if u.team != team or u.dead or not u.is_worker() or u.aboard != null:
 			continue
 		var h = u.home_mine
@@ -2124,7 +2136,7 @@ func _worker_safety() -> void:
 	var labs: Array = game.workers(team).filter(func(w: Unit) -> bool: return scout == null or not scout.is_scout(w) or _shooter_near(w))
 	var foes := {}
 	for w in labs:
-		for o in game.units_near(w.position, FLEE_R + 100.0):
+		for o in game.ai_units_near(team, w.position, FLEE_R + 100.0):
 			if not foes.has(o) and game.hostile(o.team, team) and not o.dead and not o.off_field and _armed(o) and _sighted(o):
 				foes[o] = true
 	_danger_pts = []
@@ -2152,7 +2164,7 @@ func _worker_safety() -> void:
 	if clusters.is_empty() and game.army(team).size() < 3:
 		var spot := _threat()
 		if spot != Vector2.INF:
-			var intr: Array = game.units_near(spot, 260.0).filter(func(o: Unit) -> bool: return game.hostile(o.team, team) and not o.dead and not o.off_field and not o.is_air() and game.is_visible_to(team, o.position))
+			var intr: Array = game.ai_units_near(team, spot, 260.0).filter(func(o: Unit) -> bool: return game.hostile(o.team, team) and not o.dead and not o.off_field and not o.is_air() and game.is_visible_to(team, o.position))
 			if not intr.is_empty():
 				var hands: Array = labs.filter(func(w: Unit) -> bool: return (_fighters.has(w) or w.order == "gather") and w.position.distance_to(spot) < 260.0 and not w.keg)
 				hands.sort_custom(func(a: Unit, b: Unit) -> bool: return (not _fighters.has(a) and _fighters.has(b)) if _fighters.has(a) != _fighters.has(b) else a.position.distance_to(spot) < b.position.distance_to(spot))
@@ -2461,10 +2473,10 @@ func _balance_mill(labs: Array) -> void:
 ## Clockwork: a site nobody is starting (its Winder was killed or pulled away, dropping the
 ## crate on the way): the nearest Winder that isn't building goes to fetch or carry its crate.
 func _tend_sites(labs: Array) -> void:
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != team or b.dead or b.built or b.seeded or b.d["faction"] != "clockwork":
 			continue
-		if game.units.any(func(u: Unit) -> bool: return u.team == team and not u.dead and u.order == "build" and u.order_target == b):
+		if game.ai_units(team).any(func(u: Unit) -> bool: return u.team == team and not u.dead and u.order == "build" and u.order_target == b):
 			continue
 		var at: Vector2 = b.crate_obj.position if b.crate == "ground" and b.crate_obj else b.center()
 		var best: Unit = null
@@ -2983,7 +2995,7 @@ func doctrine() -> bool:
 
 func _posts() -> int:
 	var cap := 0
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team == team and not b.dead and b.crew_max() > 0:
 			if b.kind == "farm" and b.soil_left() <= 0.0:
 				continue
@@ -3088,7 +3100,7 @@ const EXPAND_SEEN := 20.0       # tiles
 
 func _foe_army_near(site: Vector2) -> float:
 	var v := 0.0
-	for u in game.units_near(site, EXPAND_SEEN * Defs.TILE):
+	for u in game.ai_units_near(team, site, EXPAND_SEEN * Defs.TILE):
 		if game.hostile(u.team, team) and not u.dead and _armed(u) and game.is_visible_to(team, u.position):
 			v += _unit_value(u)
 	return v
@@ -3155,7 +3167,7 @@ func _foe_ground(lost := true) -> Array:
 			var hk_o: String = game.faction_hall(o)
 			var hs: Vector2i = Defs.BUILDINGS[hk_o]["size"] if Defs.BUILDINGS.has(hk_o) else BroodNew.START_SIZE
 			pts.append(Vector2(game.expansions[o]) + Vector2(hs) * 0.5)
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.dead or b.team < 0 or not game.hostile(team, b.team) or b.kind != game.faction_hall(b.team):
 			continue
 		if scout._seen_b.has(b) or game.is_visible_to(team, b.center()):
@@ -3234,7 +3246,7 @@ func _safe_hall_spot() -> Vector2i:
 			real_d = minf(real_d, cc.distance_to(fp))
 		if real_d < own_d:
 			score += 900.0
-		for u in game.units_near(cc * Defs.TILE, 14.0 * Defs.TILE):
+		for u in game.ai_units_near(team, cc * Defs.TILE, 14.0 * Defs.TILE):
 			if game.hostile(u.team, team) and not u.dead and not u.is_worker() and game.is_visible_to(team, u.position):
 				score += float(u.d["supply"]) * 3.0
 		if c == ex:
@@ -3334,7 +3346,7 @@ func _enemy_side(c: Vector2i) -> bool:
 		foe = minf(foe, _walk_d(game.starts[o], c))
 		if game.expansions.size() > o and game.expansions[o].x >= 0:
 			foe = minf(foe, _walk_d(game.expansions[o], c))
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.dead or b.team < 0 or not game.hostile(team, b.team) or b.kind != game.faction_hall(b.team):
 			continue
 		if scout._seen_b.has(b) or game.is_visible_to(team, b.center()):
@@ -3451,6 +3463,12 @@ func _recycle_spent() -> void:
 ## Take more ground: a new hall at a free spot on our side of the map, 18-30 tiles from one
 ## of ours. `macro`: one more than the plan's limit (money in the bank).
 func _more_halls(macro: bool) -> void:
+	var pz := Time.get_ticks_usec()
+	_more_halls_go(macro)
+	Prof.add("ai/halls", pz)      # (perf-late: its own line in the slow-frame list)
+
+
+func _more_halls_go(macro: bool) -> void:
 	var hall: String = _f()["hall"]
 	if r5.hold_hall():
 		return
@@ -3631,7 +3649,7 @@ func _raid() -> void:
 	var hz_ := hz()
 	var press := hz_.pressing()
 	var danger := 0
-	for o in game.units_near(c, 260.0):
+	for o in game.ai_units_near(team, c, 260.0):
 		if game.hostile(o.team, team) and not o.dead and AIHarass.is_defender(o) and not AIHarass.is_slow(o, _raiders):
 			danger += int(o.d["supply"])
 	var foes_ := hz_.defenders_near(c, _raiders)
@@ -3780,7 +3798,7 @@ func _raid_wall(prey: Vector2) -> Vector2:
 ## faces for the rest, and bringing the Cottage down opens the way as well).
 func _raid_line(piece: Building) -> Array:
 	var line: Array = [piece]
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b == piece or b.dead or not b.built or b.ghost or not game.hostile(b.team, team):
 			continue
 		if b.kind == "wall" or b.kind == "gate":
@@ -3812,7 +3830,7 @@ func _raid_weigh(piece: Building, party: Array) -> Dictionary:
 	var rep := 0.0
 	var inc := 0.0
 	var kill_hp := 0.0
-	for o in game.units_near(piece.center(), 360.0):
+	for o in game.ai_units_near(team, piece.center(), 360.0):
 		if o.dead or o.off_field or not game.hostile(o.team, team):
 			continue
 		if o.is_worker():
@@ -3863,11 +3881,11 @@ func _open_prey(rep: Unit, shut: Vector2) -> Vector2:
 		return Vector2.INF
 	var their_main: Vector2 = game.start_mid(foe) if game.starts.size() > foe else rep.position
 	var spots: Array = []
-	for o in game.units:
+	for o in game.ai_units(team):
 		if o.dead or o.off_field or not game.hostile(o.team, team) or not o.is_worker() or not game.is_visible_to(team, o.position):
 			continue
 		spots.append([o.position.distance_to(their_main) - o.position.distance_to(rep.position) * 0.5, o.position])
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.dead or b.ghost or not game.hostile(b.team, team) or not Defs.is_econ(b.kind):
 			continue
 		spots.append([b.center().distance_to(their_main) - b.center().distance_to(rep.position) * 0.5 - 200.0, b.center()])
@@ -3895,7 +3913,7 @@ func _prey_spot(from: Vector2) -> Vector2:
 	var their_main: Vector2 = game.start_mid(foe) if game.starts.size() > foe else from
 	var best := Vector2.INF
 	var score := -INF
-	for o in game.units:
+	for o in game.ai_units(team):
 		if o.dead or o.off_field or not game.hostile(o.team, team) or not o.is_worker() or not game.is_visible_to(team, o.position):
 			continue
 		var s: float = o.position.distance_to(their_main) - o.position.distance_to(from) * 0.5
@@ -3903,7 +3921,7 @@ func _prey_spot(from: Vector2) -> Vector2:
 			score = s
 			best = o.position
 	if best == Vector2.INF:
-		for b in game.buildings:
+		for b in game.ai_buildings(team):
 			if b.dead or b.ghost or not game.hostile(b.team, team) or not Defs.is_econ(b.kind):
 				continue
 			var s: float = b.center().distance_to(their_main) - b.center().distance_to(from) * 0.5
@@ -3922,7 +3940,7 @@ func _prey_spot(from: Vector2) -> Vector2:
 ## which would stop at every building) and only attack-moves once it's there.
 ## An enemy that fights back, seen, within the unit's reach and a little more.
 func _fighter_near(u: Unit) -> bool:
-	for o in game.units_near(u.position, float(u.d["range"]) + u.radius + 3.0 * Defs.TILE):
+	for o in game.ai_units_near(team, u.position, float(u.d["range"]) + u.radius + 3.0 * Defs.TILE):
 		if Game.fights_back(o) and not o.off_field and game.hostile(o.team, team) and u.can_hit(o) and game.is_visible_to(team, o.position) \
 				and not AIHarass.is_static(o):
 			return true          # (a rooted Mound Turtle or Rootmaw does not chase: ridden past)
@@ -3935,7 +3953,7 @@ func _hunt(u: Unit, prey: Vector2) -> void:
 	var T := Defs.TILE
 	var w: Unit = null
 	var wd := 10.0 * T
-	for o in game.units_near(u.position, wd):
+	for o in game.ai_units_near(team, u.position, wd):
 		if o.dead or o.off_field or not o.is_worker() or not game.hostile(o.team, team) or not u.can_hit(o) or not game.is_visible_to(team, o.position):
 			continue
 		var dd: float = o.position.distance_to(u.position)
@@ -3980,7 +3998,7 @@ func _hunt(u: Unit, prey: Vector2) -> void:
 func _party_prey(u: Unit, w: Unit) -> Unit:
 	if w == null:
 		return w
-	for o in game.units_near(u.position, 300.0):
+	for o in game.ai_units_near(team, u.position, 300.0):
 		if o == u or o.team != team or o.kind != "cuirassier" or o.dead or o.order != "attack":
 			continue
 		var p = o.order_target
@@ -4015,7 +4033,7 @@ func _repair_safe(b: Building) -> bool:
 	for u in game.army(team):
 		if not u.dead and u.position.distance_to(b.center()) < 300.0:
 			cover += 1
-	for o in game.units_near(b.center(), 320.0):
+	for o in game.ai_units_near(team, b.center(), 320.0):
 		if not game.hostile(o.team, team) or o.dead or o.off_field or not _armed(o):
 			continue
 		var rng := float(o.d.get("range", 0))
@@ -4050,10 +4068,10 @@ func _repair_keep() -> int:
 		return _rk
 	_rk_t = game.clock
 	_rk = 0
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != team or b.dead or not b.built or not _wall_piece(b) or b.hp >= b.max_hp * REPAIR_BELOW:
 			continue
-		for u in game.units_near(b.center(), REPAIR_FOE):
+		for u in game.ai_units_near(team, b.center(), REPAIR_FOE):
 			if game.hostile(u.team, team) and not u.dead and u.has_attack() and not u.is_worker():
 				_rk = REPAIR_KEEP
 				return _rk
@@ -4072,7 +4090,7 @@ func _repair_wall() -> void:
 			w.cmd_stop()          # (the flight logic of _worker_safety takes him from here)
 	if _gold() + _rk < 2:          # (_rk: the menders' own gold, hidden from the rest of the think)
 		return
-	var hurt: Array = game.buildings.filter(func(b: Building) -> bool:
+	var hurt: Array = game.ai_buildings(team).filter(func(b: Building) -> bool:
 		return b.team == team and b.built and not b.dead and _wall_piece(b) and b.hp < b.max_hp * REPAIR_BELOW)
 	if hurt.is_empty() or _repairers.size() >= REPAIR_HANDS:
 		return
@@ -4811,7 +4829,7 @@ func _tend_wall() -> void:
 		alive += 1
 		if not b.built:
 			open += 1
-			var served := game.units.any(func(u: Unit) -> bool:
+			var served := game.ai_units(team).any(func(u: Unit) -> bool:
 				return u.team == team and not u.dead and ((u.order == "build" and u.order_target == b) or u.line_rest.has(b)))
 			if not served:
 				adopt_site(b)
@@ -4953,6 +4971,13 @@ func _keep_tech() -> void:
 ## room does it go down, and then to the foot of the nearest ramp (a short walk from the hall,
 ## never over a cliff, never in the ramp's way), else anywhere by a hall.
 func _find_spot(kind: String) -> Vector2i:
+	var pz := Time.get_ticks_usec()
+	var r := _find_spot_held(kind)
+	Prof.add("ai/spot search", pz)      # (perf-late: placing a building, its own line in the slow-frame list)
+	return r
+
+
+func _find_spot_held(kind: String) -> Vector2i:
 	if _bad_sites.is_empty():
 		return _find_spot_any(kind)
 	# (crown-hold: the spots that stayed blocked lately are held as terrain while it looks, so it picks another)
@@ -5438,7 +5463,7 @@ func _anti_armour() -> float:
 	_aa_t = game.clock
 	var all := 0.0
 	var anti := 0.0
-	for u in game.units:
+	for u in game.ai_units(team):
 		if u.dead or u.team < 0 or not game.hostile(u.team, team) or u.is_worker() or not u.has_attack():
 			continue
 		var w := float(u.d["supply"])
@@ -5547,7 +5572,7 @@ func _army_supply(list: Array) -> int:
 
 ## Crown: our Powder Wagon (there's only ever one).
 func _wagon() -> Unit:
-	for u in game.units:
+	for u in game.ai_units(team):
 		if u.team == team and not u.dead and u.kind == "powder_wagon":
 			return u
 	return null
@@ -5576,7 +5601,7 @@ func _tend_wagon() -> void:
 		if w._powder_building() == null and w.order != "move":
 			var best: Building = null
 			var bd := INF
-			for b in game.buildings:
+			for b in game.ai_buildings(team):
 				if b.team == team and b.built and not b.dead and (Defs.POWDER["from"] as Array).has(b.kind):
 					var dd: float = b.edge_distance(w.position)
 					if dd < bd:
@@ -5675,7 +5700,7 @@ func _army() -> void:
 		return
 	# Clockwork: constructs running low on charge go back into a field first
 	if _clock():
-		var fields: Array = game.buildings.filter(func(b: Building) -> bool: return b.team == team and not b.dead and b.built and b.d.has("field"))
+		var fields: Array = game.ai_buildings(team).filter(func(b: Building) -> bool: return b.team == team and not b.dead and b.built and b.d.has("field"))
 		for u in army:
 			if u.wind < 0.2 and not u.runs_on_spring() and not u._in_field and not u.powered_down() and u.order != "move" and not fields.is_empty():
 				var best: Building = fields[0]
@@ -5897,7 +5922,7 @@ func _hunt_anyway(_foe_t: int, _army: Array) -> bool:
 
 
 func _hunt_goal(foe_t: int, from: Vector2) -> Vector2:
-	return AIHunt._target(game, foe_t, from)
+	return AIHunt._target(game, foe_t, from, team)
 
 
 ## Gear mode's Clockwork against a walled enemy: the first attack waits for its kit, the Springers that shoot the menders
@@ -5993,7 +6018,7 @@ func _piece_to_break(wave: Array, c: Vector2) -> Building:
 		return null
 	var best: Building = null
 	var bd := 1800.0
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.dead or not b.built or not (b.kind == "wall" or b.kind == "gate") or not game.hostile(b.team, team):
 			continue
 		var dd: float = b.center().distance_to(c)
@@ -6319,7 +6344,7 @@ func _siege_tick(wave: Array) -> bool:
 		# the guns behind the wall (canister, shells) are what kill a crowd in the gap: the
 		# melee dive on them first, split between them, then go on after the rest
 		var guns: Array = []
-		for o in game.units_near(at, 340.0):
+		for o in game.ai_units_near(team, at, 340.0):
 			if not o.dead and game.hostile(o.team, team) and not o.is_air() and SPLASH_KINDS.has(o.kind) \
 					and inner[game.idx(game.cell_of(o.position))] == 1:
 				guns.append(o)
@@ -6398,7 +6423,7 @@ func _siege_plan(ground: Array, wave: Array) -> bool:
 	# the enemy walls and gates we can stand against that open the way
 	var pieces: Array = []
 	var touching: Array = []
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.dead or not b.built or not _is_piece(b) or not game.hostile(b.team, team):
 			continue
 		var out_side := false
@@ -6525,7 +6550,7 @@ func _say(kind: String, msg: String) -> void:
 
 
 func _hall_at(p: Vector2) -> Building:
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if not b.dead and b.kind == game.faction_hall(b.team) and b.center().distance_to(p) < 8.0:
 			return b
 	return null
@@ -6590,7 +6615,7 @@ func _siege_sim(piece: Building, ground: Array, flood: PackedByteArray, centre: 
 	var all_spray := 0.0
 	var splash := false
 	var seen_out := 0.0          # how far out past the wall they see (their guns fire on what they see)
-	for o in game.units_near(pc, 520.0):
+	for o in game.ai_units_near(team, pc, 520.0):
 		if o.dead or o.off_field or not game.hostile(o.team, team) or o.is_worker() or not o.has_attack():
 			continue
 		if o.d.get("air_only", false):
@@ -6637,7 +6662,7 @@ func _siege_sim(piece: Building, ground: Array, flood: PackedByteArray, centre: 
 	# starts (at 60%, for the walk): a gate that looked bare at the first look had a dozen Musketeers on it 20 s later
 	# (0.14.73 Kestrel Rise: "0 dps of fire", the wave died in 45 s)
 	if _clock() and Defs.gear_mode:
-		for o in game.units_near(pc, 1000.0):
+		for o in game.ai_units_near(team, pc, 1000.0):
 			if o.dead or o.off_field or not game.hostile(o.team, team) or o.is_worker() or not o.has_attack() or o.is_air():
 				continue
 			var d2: float = o.position.distance_to(pc)
@@ -6714,7 +6739,7 @@ func _siege_sim(piece: Building, ground: Array, flood: PackedByteArray, centre: 
 	var rate := maxf(float(Defs.REPAIR_RATE), piece.max_hp / maxf(float(piece.d.get("time", 10.0)), 1.0))
 	var reps: Array = []          # [hp, share of the time at work] of each mender
 	var spare_hands := 0
-	for o in game.units_near(pc, 700.0):
+	for o in game.ai_units_near(team, pc, 700.0):
 		if o.dead or not game.hostile(o.team, team) or not o.is_worker() or o.off_field:
 			continue
 		if o.position.distance_to(pc) < 220.0 and (o.kind == "labourer" or o.kind == "winder"):
@@ -6985,7 +7010,7 @@ func _siege_prey(u: Unit, piece: Building, aimed: Dictionary) -> Unit:
 	var reach: float = u._range() + u.radius - 2.0
 	var best: Unit = null
 	var bs := INF
-	for o in game.units_near(u.position, reach + 24.0):
+	for o in game.ai_units_near(team, u.position, reach + 24.0):
 		if o.dead or o.off_field or o.is_air() or not game.hostile(o.team, team) or not u.can_hit(o) or o.untouchable():
 			continue
 		if o.edge_distance(u.position) > reach or not game.is_visible_to(team, o.position):
@@ -7015,7 +7040,7 @@ func _leapt_fight(u: Unit) -> void:
 		return
 	var best: Unit = null
 	var bs := INF
-	for o in game.units_near(u.position, u._range() + 40.0):
+	for o in game.ai_units_near(team, u.position, u._range() + 40.0):
 		if o.dead or o.off_field or o.is_air() or not game.hostile(o.team, team) or not u.can_hit(o):
 			continue
 		var sc: float = o.position.distance_to(u.position) + (0.0 if o.is_worker() else (150.0 if float(o.d.get("range", 0.0)) >= 100.0 else 300.0))
@@ -7036,7 +7061,7 @@ func _to_spot(u: Unit, pt: Vector2, spread: float) -> void:
 		if u.order == "attack" and is_instance_valid(u.order_target) and u.order_target is Unit and not u.order_target.dead \
 				and u.order_target.position.distance_to(u.position) < 220.0:
 			return
-		for o in game.units_near(u.position, 150.0):
+		for o in game.ai_units_near(team, u.position, 150.0):
 			if o.dead or o.off_field or o.is_air() or not game.hostile(o.team, team) or not _armed(o) or not u.can_hit(o):
 				continue
 			if game.level_of(o.position) == game.level_of(u.position) and game.line_clear(u.position, o.center()):
@@ -7133,7 +7158,7 @@ func _springer_leaps(wave: Array) -> void:
 	var best_w := false
 	var seen := {}
 	for j in ready:
-		for o in game.units_near(j.position, reach):
+		for o in game.ai_units_near(team, j.position, reach):
 			if seen.has(o) or o.dead or o.off_field or o.is_air() or not game.hostile(o.team, team) or not game.on_high(o.position):
 				continue
 			seen[o] = true
@@ -7163,7 +7188,7 @@ func _springer_leaps(wave: Array) -> void:
 	for j in group:
 		mine += _unit_value(j)
 	var theirs := 0.0
-	for o in game.units_near(land, 230.0):
+	for o in game.ai_units_near(team, land, 230.0):
 		if not o.dead and game.hostile(o.team, team) and _armed(o) and not o.off_field:
 			theirs += _unit_value(o)
 	if theirs * 1.1 > mine:
@@ -7225,7 +7250,7 @@ func _follow_with_escort(army: Array) -> void:
 		_escort_wind(army, c)
 		return
 	# run-down Wind-up Soldiers first: the escort cranks them back up
-	var down: Array = game.units.filter(func(o: Unit) -> bool: return o.team == team and not o.dead and o.runs_on_spring() and o.powered_down())
+	var down: Array = game.ai_units(team).filter(func(o: Unit) -> bool: return o.team == team and not o.dead and o.runs_on_spring() and o.powered_down())
 	for u in _escort:
 		if u.order == "repair":
 			continue
@@ -7233,7 +7258,7 @@ func _follow_with_escort(army: Array) -> void:
 		var cd := 700.0
 		for o in down:
 			var dd: float = o.position.distance_to(u.position)
-			if dd < cd and not game.units.any(func(x: Unit) -> bool: return x != u and x.order == "repair" and x.order_target == o):
+			if dd < cd and not game.ai_units(team).any(func(x: Unit) -> bool: return x != u and x.order == "repair" and x.order_target == o):
 				cd = dd
 				crank = o
 		if crank:
@@ -7267,7 +7292,7 @@ func _escort_wind(army: Array, c: Vector2) -> void:
 	for x in _escort:
 		if x.order == "repair" and is_instance_valid(x.order_target):
 			taken[x.order_target] = true
-	for o in game.units:
+	for o in game.ai_units(team):
 		if o.team != team or o.dead or o.off_field or o.is_worker() or o.is_air() or String(o.d["faction"]) != "clockwork" or taken.has(o):
 			continue
 		var dc: float = o.position.distance_to(c)
@@ -7328,7 +7353,7 @@ func _ballista_want() -> int:
 		return 0
 	var n := 0
 	var walls := false
-	for u in game.units:
+	for u in game.ai_units(team):
 		if not u.dead and not u.off_field and not u.is_air() and u.has_tag("armored") and game.hostile(u.team, team) \
 				and game.side_sees(team, u.position):
 			n += 1
@@ -7337,7 +7362,7 @@ func _ballista_want() -> int:
 		_armour_seen_t = game.clock
 	elif game.clock - _armour_seen_t > 120.0:
 		_armour_seen = 0
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if (b.kind == "wall" or b.kind == "gate") and not b.dead and game.hostile(b.team, team) and game.side_sees(team, b.center()):
 			walls = true
 			break
@@ -7375,7 +7400,7 @@ func _great_winder_due(w: Building, have: int, others: int, keep: float) -> bool
 
 ## Our Great Winders.
 func _great_winders() -> Array:
-	return game.units.filter(func(u: Unit) -> bool: return u.team == team and not u.dead and u.kind == Defs.GREAT_WINDER_KIND)
+	return game.ai_units(team).filter(func(u: Unit) -> bool: return u.team == team and not u.dead and u.kind == Defs.GREAT_WINDER_KIND)
 
 
 ## The escort's base size (`base` Winders) less GREAT_WINDER_ESCORT for each Great Winder we have, at least one.
@@ -7411,7 +7436,7 @@ func _great_winder_follow(c: Vector2) -> void:
 
 ## An enemy (not a worker) within r of p.
 func _enemy_near(p: Vector2, r: float) -> bool:
-	for o in game.units_near(p, r):
+	for o in game.ai_units_near(team, p, r):
 		if not o.dead and game.hostile(o.team, team) and not o.is_worker():
 			return true
 	return false
@@ -7434,7 +7459,7 @@ func _release_escort() -> void:
 func _escort_stays(w: Unit) -> bool:
 	if not _sw() or not _escort.has(w) or _home_dist(w.position) <= HOME_AREA:
 		return false
-	for u in game.units_near(w.position, 260.0):
+	for u in game.ai_units_near(team, w.position, 260.0):
 		if u.team == team and not u.dead and not u.is_worker() and _armed(u):
 			return true
 	return false
@@ -7483,7 +7508,7 @@ func _is_gun(u: Unit) -> bool:
 
 ## The visible enemies around a raid spot, as numbers.
 func _assess(spot: Vector2) -> Dictionary:
-	var foes: Array = game.units_near(spot, 300.0).filter(func(o: Unit) -> bool: return game.hostile(o.team, team) and not o.dead and not o.off_field)
+	var foes: Array = game.ai_units_near(team, spot, 300.0).filter(func(o: Unit) -> bool: return game.hostile(o.team, team) and not o.dead and not o.off_field)
 	var seen: Array = foes.filter(func(o: Unit) -> bool: return _sighted(o))
 	var armed: Array = seen.filter(func(o: Unit) -> bool: return _armed(o))
 	var a := {"spot": spot, "value": 0.0, "count": armed.size(), "lone": false, "speed": 0.0, "guns": false,
@@ -7518,7 +7543,7 @@ func _home_dist(p: Vector2) -> float:
 	if AITerritory.on:
 		return AITerritory.of(game).home_dist(team, p)      # (ai-strays: the one territory map every computer reads)
 	var best := INF
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team == team and not b.dead and not b.ghost:
 			best = minf(best, b.center().distance_to(p))
 	return best
@@ -7530,14 +7555,14 @@ func _note_guns() -> void:
 		var e: Dictionary = _known_guns[id]
 		if not is_instance_valid(e["u"]) or e["u"].dead or game.clock - float(e["t"]) > 90.0:
 			_known_guns.erase(id)
-	for o in game.units:
+	for o in game.ai_units(team):
 		if o.team != team and game.hostile(o.team, team) and not o.dead and _is_gun(o) and o.order == "idle" and game.is_visible_to(team, o.position):
 			_known_guns[o.get_instance_id()] = {"u": o, "p": o.position, "t": game.clock}
 
 
 ## A shooter (range 100 px or more) of the enemy's in sight within its range and a margin of this worker.
 func _shooter_near(w: Unit) -> bool:
-	for o in game.units_near(w.position, 520.0):
+	for o in game.ai_units_near(team, w.position, 520.0):
 		if game.hostile(o.team, team) and not o.dead and not o.off_field and not o.is_worker() and float(o.d.get("range", 0)) >= 100.0 \
 				and o.position.distance_to(w.position) < float(o.d.get("range", 0)) + 160.0 and game.is_visible_to(team, o.position):
 			return true
@@ -7721,10 +7746,10 @@ func _threats() -> Array:
 
 func _threats_list() -> Array:
 	var out: Array = []
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != team or b.dead:
 			continue
-		for u in game.units_near(b.center(), 330.0):
+		for u in game.ai_units_near(team, b.center(), 330.0):
 			if game.hostile(u.team, team) and not u.dead and not u.off_field and _threat_seen(u, b) and not _scout_hunted(u):
 				if out.all(func(p: Vector2) -> bool: return p.distance_to(u.position) > 300.0):
 					out.append(u.position)
@@ -7744,10 +7769,10 @@ func _threat() -> Vector2:
 
 
 func _threat_at() -> Vector2:
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != team or b.dead:
 			continue
-		for u in game.units_near(b.center(), 330.0):
+		for u in game.ai_units_near(team, b.center(), 330.0):
 			if game.hostile(u.team, team) and not u.dead and not u.off_field and _threat_seen(u, b) and not _scout_hunted(u):
 				return u.position
 	return Vector2.INF
@@ -7788,7 +7813,7 @@ func _foe() -> int:
 	var best: int = foes[0]
 	var bd := INF
 	for f in foes:
-		var dd: float = game.center_of_team(f).distance_to(me)
+		var dd: float = AIFog.foe_center(game, team, f).distance_to(me)
 		if dd < bd:
 			bd = dd
 			best = f
@@ -7810,10 +7835,10 @@ func _enemy_base() -> Vector2:
 	# the army fights whatever is in the way on the walk there. A hall walled too strongly
 	# for the last wave is left be for a while, if there's another one.
 	var open_hall := false
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team == enemy and not b.dead and not b.ghost and b.kind == game.faction_hall(enemy) and float(_walled_halls.get(b, 0.0)) <= game.clock:
 			open_hall = true
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team == enemy and not b.dead and not b.ghost and b.kind == game.faction_hall(enemy):
 			if open_hall and float(_walled_halls.get(b, 0.0)) > game.clock:
 				continue
@@ -7823,7 +7848,7 @@ func _enemy_base() -> Vector2:
 				best = b.center()
 	if best != Vector2.INF:
 		return best
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team == enemy and not b.dead and not b.ghost:
 			var dd: float = b.center().distance_to(me)
 			if dd < bd:
@@ -7861,13 +7886,13 @@ func _open_target(enemy: int) -> Vector2:
 		from = game.nearest_free(from, 4)
 	var flood := _flood_from([from], team)
 	var pieces: Array = []
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if not b.dead and b.built and _is_piece(b) and game.hostile(b.team, team):
 			pieces.append(b.center())
 	var me: Vector2 = (hall[0] as Building).center()
 	var best: Building = null
 	var bs := INF
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != enemy or b.dead or b.ghost or _is_piece(b):
 			continue
 		var bc: Vector2 = b.center()
@@ -7943,7 +7968,7 @@ func _abilities() -> void:
 		if u.kind == "cannon":
 			var crowd := 0
 			var flyers := 0
-			for o in game.units_near(u.position, Defs.CANISTER["range"] + 20.0):
+			for o in game.ai_units_near(team, u.position, Defs.CANISTER["range"] + 20.0):
 				if game.hostile(o.team, team) and not o.dead:
 					crowd += 1
 					if o.is_air():
@@ -8003,7 +8028,7 @@ func _region_at(p: Vector2) -> int:
 
 ## An armed enemy in sight (or seen a moment ago) within SHELL.clear of p.
 func _foes_near(p: Vector2) -> bool:
-	for o in game.units_near(p, float(SHELL["clear"])):
+	for o in game.ai_units_near(team, p, float(SHELL["clear"])):
 		if game.hostile(o.team, team) and not o.dead and not o.off_field and _armed(o) and _sighted(o):
 			return true
 	return false
@@ -8032,7 +8057,7 @@ func _shell_bodies() -> void:
 		return
 	# where the Brood's ground units can walk: the regions they stand in
 	var reach := {}
-	for o in game.units:
+	for o in game.ai_units(team):
 		if not o.dead and game.hostile(o.team, team) and game.faction_of(o.team) == "brood" and not o.is_air():
 			reach[_region_at(o.position)] = true
 	for g in game.army(team):
@@ -8053,7 +8078,7 @@ func _shell_bodies() -> void:
 				continue
 			if _shell.values().any(func(j: Dictionary) -> bool: return (j["p"] as Vector2).distance_to(c.position) < r * 1.5):
 				continue        # (another gun is on it)
-			if game.units_near(c.position, float(SHELL["own_near"]) + r).any(func(o: Unit) -> bool: return not o.dead and game.allied(o.team, team) and not o.is_air()):
+			if game.ai_units_near(team, c.position, float(SHELL["own_near"]) + r).any(func(o: Unit) -> bool: return not o.dead and game.allied(o.team, team) and not o.is_air()):
 				continue        # (our own men would be hit)
 			if _foes_near(c.position) or _foes_near(g.position):
 				continue
@@ -8079,11 +8104,11 @@ func _spells() -> void:
 			var best := Vector2.INF
 			var score := 3.5 if difficulty >= 2 else 4.5
 			var r: float = Defs.STORM["radius"]
-			for e in game.units_near(u.position, float(Defs.STORM["range"]) + 60.0):
+			for e in game.ai_units_near(team, u.position, float(Defs.STORM["range"]) + 60.0):
 				if not game.hostile(e.team, team) or e.dead or e.off_field:
 					continue
 				var s := 0.0
-				for o in game.units_near(e.position, r):
+				for o in game.ai_units_near(team, e.position, r):
 					if o.dead or o.off_field:
 						continue
 					if game.hostile(o.team, team):
@@ -8094,7 +8119,7 @@ func _spells() -> void:
 					score = s
 					best = e.position
 			# the storm only stuns: worth it when our own army is there to hit them meanwhile
-			if best != Vector2.INF and game.units_near(best, r + 160.0).any(func(f: Unit) -> bool: return f.team == team and not f.dead and not f.is_worker() and f.kind != "stormcaller" and f.position.distance_to(best) > r):
+			if best != Vector2.INF and game.ai_units_near(team, best, r + 160.0).any(func(f: Unit) -> bool: return f.team == team and not f.dead and not f.is_worker() and f.kind != "stormcaller" and f.position.distance_to(best) > r):
 				u.cmd_cast("storm", best)
 
 
@@ -8118,9 +8143,9 @@ func _toad(u: Unit) -> void:
 				taken[o.order_target] = true
 			if o.order == "cast":
 				fogging = true
-	var near: Array = game.units_near(u.position, float(Defs.TONGUE["range"]) + 120.0)
+	var near: Array = game.ai_units_near(team, u.position, float(Defs.TONGUE["range"]) + 120.0)
 	var friends := 0
-	for f in game.units_near(u.position, 220.0):
+	for f in game.ai_units_near(team, u.position, 220.0):
 		if f.team == team and not f.dead and not f.is_worker() and f != u:
 			friends += 1
 	# TONGUE: the best prize in reach (round to it if it's just out of range)
@@ -8144,13 +8169,13 @@ func _toad(u: Unit) -> void:
 	var best := Vector2.INF
 	var score := 2.5
 	var r := float(Defs.FOG["radius"])
-	for e in game.units_near(u.position, float(Defs.FOG["range"]) + r):
+	for e in game.ai_units_near(team, u.position, float(Defs.FOG["range"]) + r):
 		if not game.hostile(e.team, team) or e.dead or e.off_field or e.is_worker() or float(e.d["range"]) < 100.0:
 			continue
 		if game.in_fog(e.position):
 			continue
 		var s := 0.0
-		for o in game.units_near(e.position, r):
+		for o in game.ai_units_near(team, e.position, r):
 			if o.dead or o.off_field or o.is_worker():
 				continue
 			if game.hostile(o.team, team):
@@ -8163,7 +8188,7 @@ func _toad(u: Unit) -> void:
 	if best == Vector2.INF:
 		return
 	# only while our army engages them: someone of ours fighting close by
-	var engaged := game.units_near(best, r + 200.0).any(func(f: Unit) -> bool: return f.team == team and not f.dead and not f.is_worker() and f.kind != "mist_toad" and (f.target != null or f.position.distance_to(best) < r + 60.0))
+	var engaged := game.ai_units_near(team, best, r + 200.0).any(func(f: Unit) -> bool: return f.team == team and not f.dead and not f.is_worker() and f.kind != "mist_toad" and (f.target != null or f.position.distance_to(best) < r + 60.0))
 	if engaged:
 		var at := best
 		if at.distance_to(u.position) > float(Defs.FOG["range"]):
@@ -8179,7 +8204,7 @@ func _skywings() -> void:
 			continue
 		var flyers := 0
 		var ground := 0
-		for o in game.units_near(u.position, 380.0):
+		for o in game.ai_units_near(team, u.position, 380.0):
 			if not game.hostile(o.team, team) or o.dead or o.off_field:
 				continue
 			if o.is_air():
@@ -8206,7 +8231,7 @@ func _braces() -> void:
 		var shooters := 0
 		var melee := 0
 		var at := Vector2.ZERO
-		for o in game.units_near(u.position, 340.0):
+		for o in game.ai_units_near(team, u.position, 340.0):
 			if not game.hostile(o.team, team) or o.dead or o.off_field or o.is_worker():
 				continue
 			if float(o.d["range"]) >= 100.0 and o.kind != "cannon":
@@ -8215,7 +8240,7 @@ func _braces() -> void:
 			elif o.position.distance_to(u.position) < 70.0:
 				melee += 1
 		var friends := 0
-		for f in game.units_near(u.position, float(Defs.BRACE["reach"])):
+		for f in game.ai_units_near(team, u.position, float(Defs.BRACE["reach"])):
 			if f != u and f.team == team and not f.dead and not f.is_air() and f.kind != "bulwark":
 				friends += 1
 		if not u.braced:
@@ -8335,10 +8360,10 @@ func _drop_spot() -> Vector2:
 	var foe := _foe()
 	if foe < 0:
 		return Vector2.INF
-	var foes_army: Array = game.army(foe)
+	var foes_army: Array = game.army(foe).filter(func(o: Unit) -> bool: return not AIFog.on(game, "units") or game.ai_sees_unit(team, o))      # (ai-fog-check)
 	var best := Vector2.INF
 	var score := -INF
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != foe or b.dead or b.ghost or not (Defs.is_econ(b.kind) or b.kind == game.faction_hall(foe)):
 			continue
 		var guard := 0
@@ -8352,7 +8377,7 @@ func _drop_spot() -> Vector2:
 	if best == Vector2.INF:
 		return Vector2.INF
 	# beside it, on the side away from the enemy's base centre
-	var away: Vector2 = (best - game.center_of_team(foe)).normalized()
+	var away: Vector2 = (best - AIFog.foe_center(game, team, foe)).normalized()
 	return best + (away if away != Vector2.ZERO else Vector2.RIGHT) * 70.0
 
 
@@ -8383,7 +8408,7 @@ func _micro() -> void:
 			mine += _value(u)
 		c /= army.size()
 		var theirs := 0.0
-		for o in game.units_near(c, 380.0):
+		for o in game.ai_units_near(team, c, 380.0):
 			if game.hostile(o.team, team) and not o.dead and not o.is_worker() and not o.off_field:
 				theirs += _value(o)
 		if theirs > mine * 1.5 and theirs > 300.0:
@@ -8420,7 +8445,7 @@ func _micro() -> void:
 		if brutal and float(u.d["range"]) >= 100.0 and u.cooldown > 0.4 and not u.is_air() and u.kind != "musketeer":
 			var close: Unit = null
 			var cd := 70.0
-			for o in game.units_near(u.position, 70.0):
+			for o in game.ai_units_near(team, u.position, 70.0):
 				if game.hostile(o.team, team) and not o.dead and float(o.d["range"]) < 50.0 and o.can_hit(u):
 					var dd: float = o.position.distance_to(u.position)
 					if dd < cd:
@@ -8444,7 +8469,7 @@ func _micro() -> void:
 		if u.order in ["idle", "amove", "hold"] and u.target:
 			var best: Entity = null
 			var bh := INF
-			for o in game.units_near(u.position, reach):
+			for o in game.ai_units_near(team, u.position, reach):
 				if game.hostile(o.team, team) and not o.dead and not o.off_field and u.can_hit(o) and not o.untouchable():
 					var h: float = o.hp - (200.0 if o.d.get("medic", false) else 0.0) - (40.0 if float(o.d["damage"]) > 20.0 else 0.0)
 					if h < bh:
@@ -8471,7 +8496,7 @@ func _netter_aim(u: Unit) -> void:
 		return
 	var best: Unit = null
 	var bs := 0.0
-	for o in game.units_near(u.position, u._range() + 60.0):
+	for o in game.ai_units_near(team, u.position, u._range() + 60.0):
 		if o.dead or o.off_field or o.is_worker() or not o.has_attack() or not game.hostile(o.team, team) or not u.can_hit(o) or Netter.caught(o) or Netter.too_big(o):
 			continue
 		if not game.is_visible_to(team, o.position):
@@ -8498,7 +8523,7 @@ func _pendulum_aim(u: Unit) -> bool:
 	var best: Unit = null
 	var bn := 2
 	# (pendulum-air: flyers too, a knot of Hatchlings over the fight; they take 3/4 of the blow, so they count for it)
-	var near: Array = game.units_near(u.position, 240.0).filter(func(o: Unit) -> bool: return not o.dead and not o.off_field \
+	var near: Array = game.ai_units_near(team, u.position, 240.0).filter(func(o: Unit) -> bool: return not o.dead and not o.off_field \
 			and game.hostile(o.team, team) and not o.is_worker() and (o.is_air() or game.level_of(o.position) == lv) and u.can_hit(o))
 	for o in near:
 		var n := 0
@@ -8590,11 +8615,11 @@ func _horses() -> void:
 		if h.leader != null or h.into != null or h.order != "idle" or keep.has(h):
 			continue
 		var near_home := false
-		for b in game.buildings:
+		for b in game.ai_buildings(team):
 			if b.team == team and not b.dead and b.edge_distance(h.position) < 8.0 * Defs.TILE:
 				near_home = true
 				break
-		if not near_home and not game.units_near(h.position, 80.0).any(func(o: Unit) -> bool: return o.team == team and o.kind != "horse"):
+		if not near_home and not game.ai_units_near(team, h.position, 80.0).any(func(o: Unit) -> bool: return o.team == team and o.kind != "horse"):
 			var hb: Building = homes[0]
 			for b in homes:
 				if b.center().distance_to(h.position) < hb.center().distance_to(h.position):
@@ -8689,7 +8714,7 @@ func _wants_horse(u: Unit) -> bool:
 func _in_fight(u: Unit) -> bool:
 	if u.target != null and is_instance_valid(u.target) and not u.target.dead and game.hostile(u.target.team, team):
 		return true
-	for o in game.units_near(u.position, 7.0 * Defs.TILE):
+	for o in game.ai_units_near(team, u.position, 7.0 * Defs.TILE):
 		if not o.dead and game.hostile(o.team, team) and not o.is_worker() and o.kind != "horse" and o.has_attack():
 			return true
 	return false
@@ -8775,7 +8800,7 @@ func _spares_home(horses: Array, keep: Dictionary) -> void:
 		if bars.any(func(b: Building) -> bool: return b.edge_distance(h.position) <= at + h.radius):
 			continue
 		# (a Dragoon's horse while he fights on foot, a rider of ours close by who'll take it: it stays)
-		if game.units_near(h.position, 6.0 * Defs.TILE).any(func(o: Unit) -> bool: return o.team == team and not o.dead and _wants_horse(o)):
+		if game.ai_units_near(team, h.position, 6.0 * Defs.TILE).any(func(o: Unit) -> bool: return o.team == team and not o.dead and _wants_horse(o)):
 			continue
 		var hb: Building = brs[0]
 		for b in brs:
@@ -8810,12 +8835,12 @@ func _loose_horses() -> void:
 	if fac != "crown" and fac != "clockwork":
 		return
 	var T := Defs.TILE
-	for h in game.units:
+	for h in game.ai_units(team):
 		if not Game.loose_horse(h) or h.off_field or h.bolt_t > 0.0:
 			continue
 		if h.claimed and is_instance_valid(h.claimed) and not h.claimed.dead and h.claimed.is_coming_for(h):
 			continue                     # (someone's on his way to it)
-		var near: Array = game.units_near(h.position, 9.0 * T)
+		var near: Array = game.ai_units_near(team, h.position, 9.0 * T)
 		if near.any(func(o: Unit) -> bool: return not o.dead and game.hostile(o.team, team) and o.kind != "horse" \
 				and o.position.distance_to(h.position) < 6.0 * T):
 			continue                     # enemies there: not worth it
@@ -8823,14 +8848,14 @@ func _loose_horses() -> void:
 		var reach := 6.0 * T
 		if fac == "crown":
 			reach = 16.0 * T
-			var home := game.buildings.any(func(b: Building) -> bool: return b.team == team and not b.dead and b.edge_distance(h.position) < 12.0 * T)
+			var home := game.ai_buildings(team).any(func(b: Building) -> bool: return b.team == team and not b.dead and b.edge_distance(h.position) < 12.0 * T)
 			var by_army := near.any(func(o: Unit) -> bool: return o.team == team and not o.dead and not o.is_worker() and o.kind != "horse" \
 				and o.position.distance_to(h.position) < 8.0 * T)
 			if not home and not by_army:
 				continue
 		var best: Unit = null
 		var bd2 := reach
-		for o in game.units_near(h.position, reach):
+		for o in game.ai_units_near(team, h.position, reach):
 			if o.team != team or o.dead or not o.can_lead() or o.is_hauler() or o.lead_count() > 0 or o.target != null \
 					or o.keg or o.order == "keg" or _on_errand(o) or _catchers.has(o) or not Unit.horse_free_for(h, o):
 				continue

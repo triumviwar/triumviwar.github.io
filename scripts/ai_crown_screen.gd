@@ -258,7 +258,7 @@ func _muskets_fight(wave: Array, ln: AICrownLine) -> bool:
 	for u in wave:
 		if not _ok(u) or not AICrownLine.shooter(u):
 			continue
-		for o in game.units_near(u.position, 260.0):
+		for o in game.ai_units_near(ai.team, u.position, 260.0):
 			if not o.dead and game.hostile(o.team, ai.team) and o.has_attack() and game.side_sees(ai.team, o.position):
 				return true
 	return false
@@ -388,7 +388,7 @@ func _danger(u: Unit, at: Vector2 = Vector2.INF) -> Array:
 	var p: Vector2 = u.position if at == Vector2.INF else at
 	var c := Vector2.ZERO
 	var n := 0
-	for o in game.units_near(p, DANGER_R):
+	for o in game.ai_units_near(ai.team, p, DANGER_R):
 		if not game.hostile(o.team, ai.team) or o.dead or o.off_field or not Game.fights_back(o):
 			continue
 		if not game.is_visible_to(ai.team, o.position):
@@ -401,7 +401,7 @@ func _danger(u: Unit, at: Vector2 = Vector2.INF) -> Array:
 		if catches or shoots or close:
 			c += o.position
 			n += 1
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.dead or not b.built or b.kind != Defs.CW_TURRET or not game.hostile(b.team, ai.team):
 			continue
 		if b.center().distance_to(p) < float(Defs.TURRET["range"]) + 110.0 and game.is_visible_to(ai.team, b.center()):
@@ -536,7 +536,7 @@ func _in_fire(p: Vector2, ln: AICrownLine, depth := 260.0) -> bool:
 
 func _guards(u: Unit, o: Unit) -> int:
 	var n := 0
-	for g in game.units_near(o.position, 200.0):
+	for g in game.ai_units_near(ai.team, o.position, 200.0):
 		if g == o or not game.hostile(g.team, ai.team) or g.dead or g.off_field or not Game.fights_back(g):
 			continue
 		var rng := float(g.d.get("range", 0))
@@ -560,7 +560,7 @@ func _prey(u: Unit, post: Vector2, ln: AICrownLine) -> Unit:
 	var guns: Array = ln._spot.keys().filter(func(g) -> bool: return _ok(g) and AICrownLine.is_gun(g))
 	var best: Unit = null
 	var bs := -INF
-	for o in game.units_near(post, FLANK_R):
+	for o in game.ai_units_near(ai.team, post, FLANK_R):
 		if not _prey_ok(u, o, ln):
 			continue
 		var s := 0.0
@@ -577,7 +577,7 @@ func _prey(u: Unit, post: Vector2, ln: AICrownLine) -> Unit:
 				s = 2.5          # (the hurt and the fleeing)
 			if s == 0.0:
 				var alone := true
-				for o2 in game.units_near(o.position, 220.0):
+				for o2 in game.ai_units_near(ai.team, o.position, 220.0):
 					if o2 != o and game.hostile(o2.team, ai.team) and Game.fights_back(o2) and not o2.dead:
 						alone = false
 						break
@@ -677,7 +677,7 @@ func _picket_tick() -> void:
 	# what it sees: an armed force coming
 	var v := 0.0
 	var n := 0
-	for o in game.units_near(u.position, EYE_R + 60.0):
+	for o in game.ai_units_near(ai.team, u.position, EYE_R + 60.0):
 		if not game.hostile(o.team, ai.team) or o.dead or o.off_field or o.is_worker() or not o.has_attack() or o.is_air():
 			continue
 		if AIHarass.is_static(o) or o.kind in ["horse", "powder_wagon"] or not game.is_visible_to(ai.team, o.position):

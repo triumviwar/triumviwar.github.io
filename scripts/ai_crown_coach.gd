@@ -113,10 +113,10 @@ func free_posts() -> int:
 
 ## An armed enemy at our buildings now (a scout or a worker is none).
 func _armed_threat() -> bool:
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != team or b.dead:
 			continue
-		for u in game.units_near(b.center(), 330.0):
+		for u in game.ai_units_near(team, b.center(), 330.0):
 			if game.hostile(u.team, team) and not u.dead and not u.off_field and not u.is_worker() and u.armed() \
 					and ai._threat_seen(u, b):
 				return true

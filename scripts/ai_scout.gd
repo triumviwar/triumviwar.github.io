@@ -430,7 +430,7 @@ func _blocker() -> Building:
 		return null
 	var best: Building = null
 	var bd := 170.0
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.team != _foe or b.dead or not b.built or not unit.can_hit(b) or not (b.kind in ["gate", "palisade", "wall", "stone_wall"] or b.d.get("wall", false)):
 			continue
 		var dd: float = b.center().distance_to(unit.position)
@@ -518,7 +518,7 @@ func _observe() -> void:
 		return
 	var t := ai.team
 	var hall_kind: String = game.faction_hall(_foe)
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.team != _foe or b.dead or b.ghost:
 			continue
 		if game.is_visible_to(t, b.center()):
@@ -538,7 +538,7 @@ func _observe() -> void:
 	var workers := 0
 	var st: Vector2 = game.start_mid(_foe)
 	var rush_now := {}
-	for u in game.units:
+	for u in game.ai_units(ai.team):
 		if u.team != _foe or u.dead or u.off_field or u.aboard != null:
 			continue
 		if not game.is_visible_to(t, u.position):
@@ -650,7 +650,7 @@ func rush_units_seen() -> int:
 func rush_evidence() -> String:
 	# (a Light Works up by 1:40 is every Clockwork's ordinary opening, not a rush: two of them by 2:30 is)
 	var works_early := 0
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.team == _foe and not b.dead and not b.ghost and b.kind == "movement_works" and _seen_b.has(b):
 			works_early += 1
 	if works_early >= 2 and game.clock <= 150.0:
@@ -735,7 +735,7 @@ func _learn(u: Unit) -> void:
 			# (one fast rider after 2:30 is a rider scout, not a rush: rush_evidence wants two then; the coached games told
 			# "a sign of a Crown rush" for the Crown's rider scout at 3:30)
 			var pack := 0
-			for o in game.units_near(u.position, 400.0):
+			for o in game.ai_units_near(ai.team, u.position, 400.0):
 				if o.team == u.team and o.kind == u.kind and not o.dead and game.is_visible_to(ai.team, o.position):
 					pack += 1
 			if game.clock <= HOME_RUSH_BY or (game.clock <= EARLY_RUSH_BY and pack >= 2):
@@ -758,7 +758,7 @@ func _threats() -> Array:
 	var out: Array = []
 	if unit == null or not is_instance_valid(unit) or unit.dead:
 		return out
-	var cands: Array = game.units_near(unit.position, 520.0)
+	var cands: Array = game.ai_units_near(ai.team, unit.position, 520.0)
 	if is_instance_valid(unit.last_hitter) and unit.last_hitter is Unit and game.clock - unit.hit_clock < 3.0 and not cands.has(unit.last_hitter):
 		cands.append(unit.last_hitter)
 	for e in cands:
@@ -1473,7 +1473,7 @@ func _sentry_peek() -> bool:
 ## An armed enemy soldier the side sees within the sentry's sight.
 func _sentry_sees_armed() -> bool:
 	var r := float(sentry.d["sight"]) * Defs.TILE
-	for e in game.units_near(sentry.position, r):
+	for e in game.ai_units_near(ai.team, sentry.position, r):
 		if e is Unit and not e.dead and not e.off_field and game.hostile(e.team, ai.team) and e.has_attack() and not e.is_worker() \
 				and game.is_visible_to(ai.team, e.position):
 			return true
@@ -1487,7 +1487,7 @@ func _sentry_log(what: String) -> void:
 ## Armed enemy units that can reach the sentry soon (weapon range plus a margin).
 func _sentry_threats() -> Array:
 	var out: Array = []
-	for e in game.units_near(sentry.position, 520.0):
+	for e in game.ai_units_near(ai.team, sentry.position, 520.0):
 		if not (e is Unit) or e.dead or e.off_field or e.aboard != null or not game.hostile(e.team, ai.team):
 			continue
 		if (not e.has_attack() and not _worker_after(e, sentry)) or e.kind == "horse" or not e.can_hit(sentry) or not game.is_visible_to(ai.team, e.position):

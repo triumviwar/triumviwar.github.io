@@ -149,7 +149,7 @@ static func _spread(ai, u: Unit, mem: Dictionary) -> void:
 		return
 	var best: Unit = null
 	var bs := INF
-	for o in ai.game.units_near(u.position, reach + SPREAD_R + 30.0):
+	for o in ai.game.ai_units_near(ai.team, u.position, reach + SPREAD_R + 30.0):
 		if o == t or not _foe_ok(ai, u, o):
 			continue
 		var dd: float = o.edge_distance(u.position)
@@ -167,7 +167,7 @@ static func _spread(ai, u: Unit, mem: Dictionary) -> void:
 
 static func _biters(ai, o: Unit) -> int:
 	var n := 0
-	for f in ai.game.units_near(o.position, 60.0):
+	for f in ai.game.ai_units_near(ai.team, o.position, 60.0):
 		if f.team == ai.team and not f.dead and f.target == o:
 			n += 1
 	return n
@@ -182,7 +182,7 @@ static func _focus(ai, u: Unit, melee: bool) -> bool:
 	var reach: float = float(u.d["range"]) + u.radius + (4.0 if melee else 0.0)
 	var best: Unit = null
 	var bh := INF
-	for o in ai.game.units_near(u.position, reach + 40.0):
+	for o in ai.game.ai_units_near(ai.team, u.position, reach + 40.0):
 		if not _foe_ok(ai, u, o):
 			continue
 		if o.edge_distance(u.position) > reach:
@@ -215,7 +215,7 @@ static func _guns(ai, u: Unit) -> bool:
 		return false
 	var best: Unit = null
 	var bd := GUNS_R
-	for o in ai.game.units_near(u.position, GUNS_R + 30.0):
+	for o in ai.game.ai_units_near(ai.team, u.position, GUNS_R + 30.0):
 		if not GUNS.has(o.kind) or not _foe_ok(ai, u, o):
 			continue
 		var dd: float = o.edge_distance(u.position)
@@ -241,7 +241,7 @@ static func _kite(ai, u: Unit, mem: Dictionary) -> bool:
 		return false
 	var close: Unit = null
 	var cd := KITE_R
-	for o in ai.game.units_near(u.position, KITE_R + 30.0):
+	for o in ai.game.ai_units_near(ai.team, u.position, KITE_R + 30.0):
 		if not (o is Unit) or o.dead or o.off_field or not ai.game.hostile(o.team, ai.team) or float(o.d["range"]) >= 50.0:
 			continue
 		if not o.can_hit(u) or o.speed >= u.speed * 0.95:
@@ -290,7 +290,7 @@ static func _hurt(ai, u: Unit) -> bool:
 		return false
 	var c := Vector2.ZERO
 	var n := 0
-	for f in ai.game.units_near(u.position, 300.0):
+	for f in ai.game.ai_units_near(ai.team, u.position, 300.0):
 		if f.team == ai.team and not f.dead and not f.is_worker() and f != u:
 			c += f.position
 			n += 1
@@ -354,7 +354,7 @@ static func _pack_tick(ai) -> void:
 		for u in wave:
 			if u.order == "hold" and u.has_meta("bmic_pack"):
 				pass
-			for o in g.units_near(u.position, float(u.d["range"]) + u.radius + 140.0):
+			for o in g.ai_units_near(ai.team, u.position, float(u.d["range"]) + u.radius + 140.0):
 				if o.team >= 0 and not o.dead and not o.off_field and g.hostile(o.team, tm) and o.has_attack() and not o.is_worker() 						and g.is_visible_to(tm, o.position):
 					contact = true
 					break

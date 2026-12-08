@@ -212,7 +212,7 @@ func tick() -> void:
 	var few := labs.size() < PULL_LABS and _early_careful()
 	var left := SEND_MAX
 	var sites: Array = []
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != team or b.dead or b.built or not WANT.has(b.kind) or (b.kind != "gate" and Defs.BUILDINGS[b.kind].get("line", false)):
 			continue
 		if b.ghost or ai._unsafe(b.center()):
@@ -296,7 +296,7 @@ func _wall_help(labs: Array, taken: Dictionary, n: int) -> void:
 	if on_wall >= WALL_HELP * 2:
 		return
 	var pieces: Array = []
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team == team and not b.dead and not b.built and not b.ghost and b.kind == "wall" and not ai._unsafe(b.center()) and builders(b).is_empty():
 			pieces.append(b)
 	if pieces.is_empty():
@@ -327,7 +327,7 @@ func _wall_help(labs: Array, taken: Dictionary, n: int) -> void:
 
 ## Every site of a WANT kind is watched (both arms: the report's build times).
 func _note_sites() -> void:
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != team or b.dead or b.built or not WANT.has(b.kind):
 			continue
 		var id: int = b.get_instance_id()

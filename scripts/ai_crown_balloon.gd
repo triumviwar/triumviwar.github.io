@@ -150,7 +150,7 @@ func aboard_supply() -> int:
 
 
 func balloons() -> Array:
-	return game.units.filter(func(u: Unit) -> bool: return u.team == team and not u.dead and u.kind == "balloon")
+	return game.ai_units(team).filter(func(u: Unit) -> bool: return u.team == team and not u.dead and u.kind == "balloon")
 
 
 func queued() -> int:
@@ -211,7 +211,7 @@ func _look() -> void:
 	var foe := _foe()
 	if foe < 0:
 		return
-	for u in game.units:
+	for u in game.ai_units(team):
 		if u.team != foe or u.dead or u.off_field:
 			continue
 		if not game.side_sees(team, u.position):
@@ -225,7 +225,7 @@ func _look() -> void:
 			army_seen[u] = [u.position, game.clock, float(Game.unit_value(u))]
 		elif BroodNew.is_nb(u.kind) and (u.kind == BroodNew.MAW or u.kind == BroodNew.QUEEN):
 			econ[u] = [u.position, game.clock, u.kind]
-	for b in game.buildings:
+	for b in game.ai_buildings(team):
 		if b.team != foe or b.dead or b.ghost:
 			continue
 		if not game.side_sees(team, b.center()):
@@ -289,7 +289,7 @@ func aa_line(a: Vector2, b: Vector2) -> float:
 func army_at(p: Vector2, r := 420.0) -> float:
 	var foe := _foe()
 	var v := 0.0
-	for u in game.units_near(p, r):
+	for u in game.ai_units_near(team, p, r):
 		if u.team == foe and not u.dead and not u.off_field and not u.is_worker() and u.has_attack() and not u.d.get("air_only", false) \
 				and game.side_sees(team, u.position) and not AIHarass.is_static(u):
 			v += float(Game.unit_value(u))
@@ -829,7 +829,7 @@ func _hover_at(p: Dictionary, prey: Array) -> Vector2:
 	var b: Unit = p["b"]
 	var foe := _foe()
 	var others: Array = []
-	for u in game.units_near(b.position, BASKET_R + 500.0):
+	for u in game.ai_units_near(team, b.position, BASKET_R + 500.0):
 		if u.team == foe and not u.dead and not u.off_field and not u.is_worker() and not u.is_air() and game.side_sees(team, u.position):
 			others.append(u.position)
 	var best: Vector2 = (prey[0] as Unit).position
@@ -856,7 +856,7 @@ func _hover_at(p: Dictionary, prey: Array) -> Vector2:
 func _prey(at: Vector2, r := 520.0) -> Array:
 	var foe := _foe()
 	var out: Array = []
-	for u in game.units_near(at, r):
+	for u in game.ai_units_near(team, at, r):
 		if u.team == foe and not u.dead and not u.off_field and u.is_worker() and game.side_sees(team, u.position):
 			out.append(u)
 	return out
@@ -1080,7 +1080,7 @@ func _defend(p: Dictionary) -> void:
 	var q: Vector2 = thr + (_home() - thr).normalized() * 110.0
 	if b.position.distance_to(q) > 50.0 and (b.order != "move" or (b.order_point as Vector2).distance_to(q) > 80.0):
 		b.cmd_move(q)
-	for u in game.units_near(b.position, BASKET_R):
+	for u in game.ai_units_near(team, b.position, BASKET_R):
 		if game.hostile(u.team, team) and not u.dead:
 			watched[u] = true
 

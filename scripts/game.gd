@@ -7108,6 +7108,21 @@ func _near_foe(u: Unit, r: float, foe: PackedByteArray, held: bool, min_r: float
 	return [best, bd]
 
 
+## (perf-late) Anyone hostile to t (a unit) in the blocks of the map within r of p, by the grid's block counts (cheap; a
+## block is SUPER cells, so it answers yes a little farther out too). Units only: buildings never move.
+func foe_block_near(t: int, p: Vector2, r: float) -> bool:
+	if _super_slots <= 0:
+		return true
+	var x0 := maxi(int(p.x - r) / HASH, 0)
+	var y0 := maxi(int(p.y - r) / HASH, 0)
+	var x1 := mini(int(p.x + r) / HASH, _grid_w - 1)
+	var y1 := mini(int(p.y + r) / HASH, _grid_h - 1)
+	for o in sides.size():
+		if hostile(o, t) and _slot_in(o + 1, x0, y0, x1, y1):
+			return true
+	return false
+
+
 ## Does anyone of slot `slot` (team + 1) stand in the cells x0..x1, y0..y1 (or near them: by blocks)?
 func _slot_in(slot: int, x0: int, y0: int, x1: int, y1: int) -> bool:
 	if slot >= _super_slots:
@@ -9733,17 +9748,32 @@ func _update_vis() -> void:
 	# what your side sees (the explored map was marked as it was seen)
 	var hv: PackedByteArray = (_side_vis[sides[human]] as PackedByteArray).duplicate()
 	_human_vis = hv
-	if demo or (net != null and not puppet):
+	var _known_shown := demo or (net != null and not puppet)
+	if _known_shown or not ais.is_empty():
 		# enemy buildings stay on screen once spotted: remember who has spotted each one
 		# (watching computers: for whose eyes the spectator picks; online, the host: what each
-		# guest knows stands there, knows_building)
+		# guest knows stands there, knows_building; and since ai-fog-check, for every game with a
+		# computer: what each computer knows stands there, ai_buildings)
 		for b in buildings:
 			if not b.dead and not b.ghost:
 				var bi := idx(cell_of(b.rect().get_center()))
 				for t in n_players():
 					if vis[t][bi] == 1 and (b.seen_mask & (1 << t)) == 0:
 						b.seen_mask |= 1 << t
-						_unknown_dirty = true
+						if _known_shown:
+							_unknown_dirty = true
+		# (ai-fog-check: a rooted Brood creature is a building on the ground: once seen it stays known to that side
+		# while it stays rooted where it was seen; uprooted, the knowing goes)
+		for u in units:
+			if u._k_nb and not u.dead:
+				if FogMemory.rooted_like(u):
+					var ui := idx(cell_of(u.position))
+					for t in n_players():
+						if vis[t][ui] == 1:
+							u.seen_mask |= 1 << t
+				elif u.seen_mask != 0:
+					u.seen_mask = 0
+		_ai_note_seen()
 	_swamp_view()
 	if sees_all():
 		fog_sprite.visible = false
@@ -10174,6 +10204,137 @@ func side_sees(t: int, p: Vector2) -> bool:
 	return false
 
 
+## THE COMPUTERS' EYES (ai-fog-check, scripts/ai_fog.gd, docs/ai_fog_audit.md). What computer t may read of the world:
+## its own and its allies' units always; any other unit only where t's side sees it NOW (a rooted Brood creature once
+## seen while it stays rooted). Kept for the frame (the computers ask many times a tick).
+var _aiu := {}               # team -> [frame, units.size(), Array]
+var _aib := {}               # team -> [frame, buildings.size(), Array]
+var aifog_reads := 0         # (tools/test_ai_fog.gd: how often the computers asked)
+
+
+var ai_queen_seen := {}      # computer team -> {enemy Brood team: where its Mother was last seen}
+var ai_seen_t := {}          # computer team -> {enemy fighter: clock last seen} (the fog update notes them)
+var ai_home_seen := {}       # computer team -> {enemy team: clock it last had a hall (or the Brood Mother) of theirs in sight}
+
+
+func _ai_note_seen() -> void:
+	for a in ais:
+		var t: int = a.team
+		if not ai_seen_t.has(t):
+			ai_seen_t[t] = {}
+		var m: Dictionary = ai_seen_t[t]
+		for u in units:
+			if u.team >= 0 and not u.dead and not u.off_field and hostile(u.team, t) and not u.is_worker() and u.kind != "horse" \
+					and side_sees(t, u.position):
+				m[u] = clock
+		for u in m.keys():
+			if not is_instance_valid(u) or u.dead:
+				m.erase(u)
+		if not ai_home_seen.has(t):
+			ai_home_seen[t] = {}
+		for f in enemies_of(t):
+			var q = BroodNew.queen(self, f) if BroodNew.on(self, f) else null
+			if q != null and not q.dead and side_sees(t, q.position):
+				if not ai_queen_seen.has(t):
+					ai_queen_seen[t] = {}
+				ai_queen_seen[t][f] = q.position
+				ai_home_seen[t][f] = clock
+			else:
+				var hk := faction_hall(f)
+				for b in buildings:
+					if b.team == f and not b.dead and not b.ghost and b.kind == hk and side_sees(t, b.center()):
+						ai_home_seen[t][f] = clock
+						break
+
+
+## Has computer t seen a fighting unit of `foe` in the last `within` s (that is still alive: a small leak, the computer
+## learns at once that a unit it remembers has died elsewhere)? The hunt's "the enemy has no army left".
+func ai_saw_fighter(t: int, foe: int, within: float) -> bool:
+	# (a side that has not looked at the enemy's home in that time has no grounds to think it has no army: the test_ai_optimal
+	# Crown, never having looked, "saw no army" at 3:27 and sent its raid hunting instead)
+	if clock - float(ai_home_seen.get(t, {}).get(foe, -INF)) > within:
+		return true
+	var m: Dictionary = ai_seen_t.get(t, {})
+	for u in m:
+		if is_instance_valid(u) and not u.dead and u.team == foe and u.armed() and clock - float(m[u]) <= within:
+			return true
+	return false
+
+
+func ai_sees_unit(t: int, u) -> bool:
+	if u.team >= 0 and allied(u.team, t):
+		return true
+	if u.dead or u.off_field:
+		return false
+	if (u.seen_mask & _side_mask(t)) != 0 and u._k_nb and FogMemory.rooted_like(u):
+		return true
+	var sv = _side_vis.get(sides[t]) if t < sides.size() else null
+	var i := idx(cell_of(u.position))
+	if sv != null and (sv as PackedByteArray).size() > i:
+		return sv[i] == 1
+	return side_sees(t, u.position)
+
+
+func ai_knows_building(t: int, b) -> bool:
+	if b.team < 0 or allied(b.team, t):
+		return true
+	if b.ghost:
+		return false
+	return (b.seen_mask & _side_mask(t)) != 0
+
+
+func _side_mask(t: int) -> int:
+	var m := 0
+	for o in n_players():
+		if allied(o, t):
+			m |= 1 << o
+	return m
+
+
+func ai_units(t: int) -> Array:
+	if t < 0 or not AIFog.on(self, "units"):
+		return units
+	aifog_reads += 1
+	var f := Engine.get_physics_frames()
+	var c = _aiu.get(t)
+	if c != null and c[0] == f and c[1] == units.size():
+		return c[2]
+	var out: Array = []
+	for u in units:
+		if ai_sees_unit(t, u):
+			out.append(u)
+	_aiu[t] = [f, units.size(), out]
+	return out
+
+
+func ai_units_near(t: int, p: Vector2, r: float) -> Array:
+	var near := units_near(p, r)
+	if t < 0 or not AIFog.on(self, "units"):
+		return near
+	aifog_reads += 1
+	var out: Array = []
+	for u in near:
+		if ai_sees_unit(t, u):
+			out.append(u)
+	return out
+
+
+func ai_buildings(t: int) -> Array:
+	if t < 0 or not AIFog.on(self, "build"):
+		return buildings
+	aifog_reads += 1
+	var f := Engine.get_physics_frames()
+	var c = _aib.get(t)
+	if c != null and c[0] == f and c[1] == buildings.size():
+		return c[2]
+	var out: Array = []
+	for b in buildings:
+		if ai_knows_building(t, b):
+			out.append(b)
+	_aib[t] = [f, buildings.size(), out]
+	return out
+
+
 func is_visible_to(t: int, p: Vector2) -> bool:
 	if t == human and not _human_vis.is_empty():
 		return _human_vis[idx(cell_of(p))] == 1
@@ -10186,6 +10347,10 @@ func _physics_process(delta: float) -> void:
 	var _p0 := Time.get_ticks_usec()
 	_tick_game(delta)
 	Prof.add("game", _p0)
+
+
+func _exit_tree() -> void:
+	GearArt.finish_tasks()          # (perf-late: rings still being baked on a worker thread are waited for)
 
 
 var cw_gates: Array = []                 # Plate Wagons (blocking the track against the enemy's ground units)
@@ -10213,11 +10378,24 @@ var anim_speed := false          # (SPEED, a phone's default: every unit steps i
 var _anim_speed_t := 0.0
 
 
+## (perf-late, docs/perf_late.md) CALM UNITS TICK EVERY OTHER TICK: in SPEED (a phone's default), a unit off the screen
+## with nothing to fight near it (Unit._lod_calm: standing, working, walking, rooted; no target, no enemy in its block of
+## the map, not hit lately) runs its tick on every second game tick with both ticks' time, half of them on even ticks and
+## half on odd. Fights, anything on screen, a selected unit and online matches keep every tick. The match plays out a
+## little differently in SPEED than in LOOKS (a step of 1/15 s instead of 1/30 for those units). `perflatelod:off`.
+static var LOD_ON := not OS.get_cmdline_user_args().has("perflatelod:off")
+var lod := false                 # (on now: SPEED, not online)
+var lod_tick := 0                # (the game ticks so far: which half of the calm units ticks now)
+var lod_skipped := 0             # (calm ticks skipped since the last minute's log line: tools)
+
+
 func _tick_game(delta: float) -> void:
 	_anim_speed_t -= delta
+	lod_tick += 1
 	if _anim_speed_t <= 0.0:
 		_anim_speed_t = 1.0
 		anim_speed = PerfMode.speed()
+		lod = LOD_ON and anim_speed and net == null and not puppet
 	# (a big battle on screen: the units step their pictures 10 times a second instead of 15, Unit._animate; it
 	# changes only what is drawn. On over about 160 units in view, off under about 110.)
 	anim_crowd = anim_steps > (55 if anim_crowd else 80)

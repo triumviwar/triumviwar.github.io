@@ -156,10 +156,10 @@ func _base_points() -> Array:
 		var q := BroodNew.queen(game, ai.team)
 		if q != null:
 			out.append(q.position)
-		for u in game.units:
+		for u in game.ai_units(ai.team):
 			if u.team == ai.team and not u.dead and BroodNew.ROOTERS.has(u.kind) and u.kind != BroodNew.QUEEN and BroodNew.rooted(u):
 				out.append(u.position)
-	for b in game.buildings:
+	for b in game.ai_buildings(ai.team):
 		if b.team == ai.team and not b.dead:
 			out.append(b.center())
 	return out
@@ -185,7 +185,7 @@ func _armed(o: Unit) -> bool:
 func _scouts() -> Array:
 	var out: Array = []
 	var raid := -1              # (-1 not looked yet, 0 no, 1 yes: enemy fighters in our base that are no scouts)
-	for o in game.units:
+	for o in game.ai_units(ai.team):
 		if o.dead or o.off_field or o.team < 0 or o.aboard != null or not game.hostile(o.team, ai.team):
 			continue
 		if not is_scout(o):
@@ -226,7 +226,7 @@ func is_scout(o: Unit) -> bool:
 ## Enemy fighters in or by our base that are no scout (an attack, a raid: then no armed unit is taken for a scout).
 func _raid_on() -> bool:
 	var n_armed := 0
-	for o in game.units:
+	for o in game.ai_units(ai.team):
 		if o.dead or o.off_field or o.team < 0 or o.aboard != null or not game.hostile(o.team, ai.team) or not _armed(o):
 			continue
 		if base_dist(o.position) > LEASH * Defs.TILE or not game.is_visible_to(ai.team, o.position):
@@ -239,7 +239,7 @@ func _raid_on() -> bool:
 
 ## No armed friend of the scout near it (else it is a raid: the defence's).
 func _lone(o: Unit, r := LONE_R) -> bool:
-	for f in game.units_near(o.position, r * Defs.TILE):
+	for f in game.ai_units_near(ai.team, o.position, r * Defs.TILE):
 		if f != o and f.team == o.team and not f.dead and not f.off_field and _armed(f):
 			return false
 	return true
@@ -447,7 +447,7 @@ func _follow(o: Unit) -> void:
 ## Enemy fighters near the scout, more than the hunters are worth: no chase into an army.
 func _guarded(o: Unit, by: Array) -> bool:
 	var theirs := 0.0
-	for f in game.units_near(o.position, LONE_R * Defs.TILE):
+	for f in game.ai_units_near(ai.team, o.position, LONE_R * Defs.TILE):
 		if f != o and f.team == o.team and not f.dead and not f.off_field and _armed(f):
 			theirs += float(Game.unit_value(f))
 	if theirs <= 0.0:

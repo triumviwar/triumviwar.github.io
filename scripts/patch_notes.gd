@@ -4,6 +4,21 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.416", "items": [
+		"Spectator camera locked on a side: it looks where that side's commander would. An attack on its base cuts in at once (the Brood's Mother and rooted creatures count as home), then its army's fights and its own decisions, and never anything the side can't see.",
+	]},
+	{"v": "0.38.415", "items": [
+		"Less late-game lag: the gear network is worked out much faster, gear rings are painted in the background (no more half-second freezes), calm units far from the camera update less often in SPEED mode, and the Brood computer spreads its thinking over more frames.",
+	]},
+	{"v": "0.38.414", "items": [
+		"The computers play by their own fog of war: waves, raids and hunts only go for enemies and buildings their side has seen.",
+	]},
+	{"v": "0.38.413", "items": [
+		"Tools: a unit size check (every unit measured against a man and a horse, contact sheets). No game change.",
+	]},
+	{"v": "0.38.412", "items": [
+		"World War: the Brood Mother and every Sire walk the map and creatures hatch where they stand (a Sire can lead an army, 15% stronger, but its creatures can't hatch meanwhile); Clockwork regions cut off from Nuremberg or a Mainspring earn and build much less; the map uses the match's own unit and building icons; fairer starting lands.",
+	]},
 	{"v": "0.38.411", "items": [
 		"Horses wait inside the Horse Breeder: new horses stay in its paddock (the card counts them) and come out beside whoever comes for one, on whichever side he can reach, so a breeder boxed in by buildings still works. Right-click the breeder with soldiers to take horses; loose horses near a breeder walk back in.",
 	]},

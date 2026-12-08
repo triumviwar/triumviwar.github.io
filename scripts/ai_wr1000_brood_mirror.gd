@@ -52,7 +52,7 @@ static func note(ai) -> void:
 	if on("field"):
 		# (the field: the biggest enemy army seen at once in the last FIELD_SEEN s)
 		var v := 0.0
-		for u in ai.game.units:
+		for u in ai.game.ai_units(ai.team):
 			if u.dead or u.off_field or u.team < 0 or not ai.game.hostile(u.team, ai.team) or not u.has_attack() or u.is_worker():
 				continue
 			if u._k_nb or not ai.game.is_visible_to(ai.team, u.position):
@@ -152,8 +152,7 @@ static func outer_goal(ai, q, from: Vector2) -> Vector2:
 	var foe: int = ai._foe()
 	if foe < 0:
 		return Vector2.INF
-	var fq: Unit = BroodNew.queen(ai.game, foe)
-	var fqp: Vector2 = fq.position if fq != null else (Vector2(ai.game.starts[foe]) + Vector2(2.5, 2.0)) * Defs.TILE
+	var fqp: Vector2 = AIFog.foe_queen_at(ai.game, ai.team, foe)      # (ai-fog-check)
 	var mine: Vector2 = ai._qp(q)
 	var best := Vector2.INF
 	var bs := -INF
@@ -189,7 +188,7 @@ static func _foes_near(ai, q) -> Array:
 	var c: Vector2 = ai._qp(q)
 	var v := 0.0
 	var m := Vector2.ZERO
-	for u in ai.game.units_near(c, CHASE_SEE * Defs.TILE):
+	for u in ai.game.ai_units_near(ai.team, c, CHASE_SEE * Defs.TILE):
 		if u.dead or u.off_field or u.team < 0 or not ai.game.hostile(u.team, ai.team) or not u.has_attack() or u.is_worker():
 			continue
 		if u._k_nb or u.is_air() or not ai.game.is_visible_to(ai.team, u.position):
@@ -239,10 +238,10 @@ static func chase_tick(ai, q, mid: Vector2) -> bool:
 		return false
 	var w: Dictionary = ai.wbm
 	var foe: int = ai._foe()
-	var fq: Unit = BroodNew.queen(ai.game, foe) if foe >= 0 else null
+	var fq: Unit = AIFog.foe_queen(ai.game, ai.team, foe) if foe >= 0 else null
 	var near_her: bool = fq != null and mid.distance_to(fq.position) < CHASE_STOP * Defs.TILE
 	var best: Unit = null
-	for u in ai.game.units_near(mid, 16.0 * Defs.TILE):
+	for u in ai.game.ai_units_near(ai.team, mid, 16.0 * Defs.TILE):
 		if u.dead or u.off_field or u.team < 0 or not ai.game.hostile(u.team, ai.team) or not u.has_attack() or u.is_worker():
 			continue
 		if u._k_nb or u.is_air() or not ai.game.is_visible_to(ai.team, u.position):
@@ -461,7 +460,7 @@ static func sire_snipe(ai, mid: Vector2) -> void:
 		return
 	w["sire_t"] = ai.game.clock
 	var foe: int = ai._foe()
-	var fq: Unit = BroodNew.queen(ai.game, foe) if foe >= 0 else null
+	var fq: Unit = AIFog.foe_queen(ai.game, ai.team, foe) if foe >= 0 else null
 	if fq == null or mid.distance_to(fq.position) > SIRE_R * Defs.TILE:
 		return
 	var best: Unit = null
@@ -528,8 +527,7 @@ static func field_goal(ai, q) -> Vector2:
 	var foe: int = ai._foe()
 	if foe < 0:
 		return Vector2.INF
-	var fq: Unit = BroodNew.queen(ai.game, foe)
-	var to: Vector2 = fq.position if fq != null else (Vector2(ai.game.starts[foe]) + Vector2(2.5, 2.0)) * Defs.TILE
+	var to: Vector2 = AIFog.foe_queen_at(ai.game, ai.team, foe)      # (ai-fog-check)
 	var from: Vector2 = ai._qp(q)
 	var p: Vector2 = from.lerp(to, FIELD_K)
 	var c: Vector2i = ai.game.cell_of(p)
@@ -555,7 +553,7 @@ static func field_tick(ai, q, mid: Vector2) -> bool:
 		return false
 	var left: float = ai._value_of(ai._wave)
 	var ahead := 0.0
-	for u in ai.game.units_near(mid, 14.0 * Defs.TILE):
+	for u in ai.game.ai_units_near(ai.team, mid, 14.0 * Defs.TILE):
 		if u.dead or u.off_field or u.team < 0 or not ai.game.hostile(u.team, ai.team) or not u.has_attack() or u.is_worker():
 			continue
 		if u._k_nb or not ai.game.is_visible_to(ai.team, u.position):
@@ -570,8 +568,7 @@ static func field_tick(ai, q, mid: Vector2) -> bool:
 	if left >= foe_v * FIELD_PUSH or (out > FIELD_MAX and not bool(w.get("field_fought", false))):
 		w["field"] = false
 		var foe: int = ai._foe()
-		var fq: Unit = BroodNew.queen(ai.game, foe) if foe >= 0 else null
-		var goal: Vector2 = fq.position if fq != null else (Vector2(ai.game.starts[foe]) + Vector2(2.5, 2.0)) * Defs.TILE
+		var goal: Vector2 = AIFog.foe_queen_at(ai.game, ai.team, foe)      # (ai-fog-check)
 		ai._wave_target = goal
 		for u in ai._wave:
 			if u.target == null or u.order != "attack":
