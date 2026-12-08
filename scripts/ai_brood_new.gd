@@ -321,6 +321,8 @@ func _nb_split_stage(i: int, q: Unit) -> void:
 			_lap_nb("turtles", _nb_turtles.bind(q))
 			_lap_nb("unstick", _nb_unstick.bind(q))
 			_lap_nb("grubs_vs_riders", _nb_grubs_vs_riders.bind(q))
+			if difficulty >= 1:
+				_lap_nb("ramp_block", rbk().tick.bind(q))      # (brood-ramp-block)
 			AHB.grubs_vs_raiders(self, q)
 			if _eco():
 				_lap_nb("alarm", _nb_alarm.bind(q))
