@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.416": ["Cámara de espectador fija en un bando: mira donde miraría su comandante. Un ataque a la base aparece al instante (la Madre y las criaturas enraizadas de la Prole cuentan como hogar), luego las peleas de su ejército y sus propias decisiones, y nunca algo que el bando no ve."],
 	"0.38.415": ["Menos lentitud al final: la red de engranajes se calcula mucho más rápido, los anillos se pintan en segundo plano (sin congelones de medio segundo), las unidades tranquilas lejos de la cámara se actualizan menos en modo VELOCIDAD y la computadora de la Prole reparte su pensamiento en más cuadros."],
 	"0.38.414": ["Las computadoras juegan con su propia niebla de guerra: oleadas, incursiones y cacerías solo van tras enemigos y edificios que su bando ha visto."],
 	"0.38.413": ["Herramientas: comprobación del tamaño de las unidades (cada unidad medida contra un hombre y un caballo). Nada cambia en el juego."],

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.416": ["Zuschauerkamera auf eine Seite festgelegt: sie schaut, wohin deren Befehlshaber schauen würde. Ein Angriff auf die Basis kommt sofort ins Bild (die Mutter und verwurzelte Kreaturen der Brut zählen als Basis), dann die Kämpfe ihrer Armee und ihre eigenen Entscheidungen, und nie etwas, das die Seite nicht sieht."],
 	"0.38.415": ["Weniger Ruckeln im späten Spiel: das Zahnradnetz wird viel schneller berechnet, Zahnringe werden im Hintergrund gemalt (keine halbsekündigen Hänger mehr), ruhige Einheiten fern der Kamera werden im TEMPO-Modus seltener aktualisiert, und der Brut-Computer verteilt sein Denken auf mehr Bilder."],
 	"0.38.414": ["Die Computer spielen mit ihrem eigenen Kriegsnebel: Angriffe, Überfälle und Jagden gelten nur Feinden und Gebäuden, die ihre Seite gesehen hat."],
 	"0.38.413": ["Werkzeuge: Größenprüfung der Einheiten (verglichen mit Mann und Pferd). Keine Spieländerung."],

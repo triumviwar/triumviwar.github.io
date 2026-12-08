@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.416", "items": [
+		"Spectator camera locked on a side: it looks where that side's commander would. An attack on its base cuts in at once (the Brood's Mother and rooted creatures count as home), then its army's fights and its own decisions, and never anything the side can't see.",
+	]},
 	{"v": "0.38.415", "items": [
 		"Less late-game lag: the gear network is worked out much faster, gear rings are painted in the background (no more half-second freezes), calm units far from the camera update less often in SPEED mode, and the Brood computer spreads its thinking over more frames.",
 	]},

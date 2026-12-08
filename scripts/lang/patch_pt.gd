@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.416": ["Câmera de espectador presa a um lado: olha onde o comandante daquele lado olharia. Um ataque à base aparece na hora (a Mãe e as criaturas enraizadas da Ninhada contam como casa), depois as lutas do exército e as próprias decisões, e nunca algo que o lado não vê."],
 	"0.38.415": ["Menos lentidão no fim de jogo: a rede de engrenagens é calculada muito mais rápido, os anéis de engrenagem são pintados em segundo plano (sem travadas de meio segundo), unidades calmas longe da câmera atualizam menos no modo VELOCIDADE e o computador da Ninhada divide o raciocínio em mais quadros."],
 	"0.38.414": ["Os computadores jogam com a própria névoa de guerra: ondas, ataques e caçadas só vão atrás de inimigos e prédios que o seu lado viu."],
 	"0.38.413": ["Ferramentas: verificação do tamanho das unidades (cada unidade medida contra um homem e um cavalo). Nada muda no jogo."],
