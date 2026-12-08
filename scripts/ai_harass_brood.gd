@@ -221,7 +221,7 @@ static func grubs_vs_raiders(ai, q: Unit) -> void:
 			continue
 		var safe: Vector2 = ai._nb_safe_for_grubs(q, r.position)
 		for u in g.units_near(r.position, FLEE_R * Defs.TILE):
-			if u.team != ai.team or u.dead or u.kind != "grub" or u == ai._scout or u.order == "nb_morph":
+			if u.team != ai.team or u.dead or u.kind != "grub" or u == ai._scout or u.order == "nb_morph" or u.has_meta("ai_gate"):
 				continue
 			if ai._pulled.has(u) and u.order == "move":
 				continue

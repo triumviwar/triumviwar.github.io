@@ -578,11 +578,12 @@ static func pockets(g: Game, t: int) -> Dictionary:
 	var main := main_region(g)
 	var out := {}
 	var by_region := {}
+	var gr := gate_region(g, t)
 	for u in g.units:
 		if not walker(u, t):
 			continue
 		var r := g.region_of(g.cell_of(u.position))
-		if r < 0 or r == main:
+		if r < 0 or r == main or r == gr:
 			continue
 		if not by_region.has(r):
 			by_region[r] = []
@@ -601,9 +602,33 @@ static func own_pocket(g: Game, c: Vector2i, t: int) -> bool:
 	if off:
 		return false
 	var r := g.region_of(c)
-	if r < 0 or r == main_region(g):
+	if r < 0 or r == main_region(g) or r == gate_region(g, t):
 		return false
 	return _touching(g, t).has(r)
+
+
+## THE RAMP GATE (brood-ramp-block, scripts/ai_brood_ramp_block.gd): the Mound Turtle a side's computer roots across its
+## main's ramp on purpose to shut riders out. While it stands there the main it shuts is no pocket: its creatures there
+## are not walked out through it (a hatchling, a unit pushed aside) and it is not uprooted to let them out.
+static var _gates := {}          # team -> [Game, Unit, inside cell]
+
+
+static func set_gate(g: Game, t: int, u: Unit, inside: Vector2i) -> void:
+	if u == null:
+		_gates.erase(t)
+	else:
+		_gates[t] = [g, u, inside]
+
+
+## The region the side's shut ramp gate keeps (-1: none).
+static func gate_region(g: Game, t: int) -> int:
+	var e = _gates.get(t)
+	if e == null or e[0] != g:
+		return -1
+	var u = e[1]
+	if not is_instance_valid(u) or (u as Unit).dead or not BroodRoot.has_fp(u):
+		return -1
+	return g.region_of(e[2])
 
 
 ## Out on the open map for a unit of side t walking out through its own creatures (BroodRoot.pass_move, exit_point).

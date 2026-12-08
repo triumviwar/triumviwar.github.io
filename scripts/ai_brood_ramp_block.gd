@@ -1,0 +1,423 @@
+class_name AIBroodRampBlock
+extends RefCounted
+## THE RAMP BLOCK (job brood-ramp-block, docs/brood_ramp_block.md; the owner's idea 2026-12-06, from his 13-minute game
+## v a Hard OPTIMAL Brood on Border March: his Horsemen rode up into the Brood's main at 4-6 min and killed 24 grubs and
+## creatures for one loss). The Brood has no buildings to wall with, but a Mound Turtle rooted across a ramp IS a wall
+## (Defs.NB "fp": its 3 x 3 footprint is "wide enough to close a 3-wide ramp either way", and only a turtle may root on a
+## ramp: BroodRoot._place_problem). So, like a Zerg or Protoss wall-off:
+##  THE GATE: once a game the computer finds the one spot where a Mound Turtle's footprint shuts its main's ramp (the
+##    main's ground cut off from the enemy's start). No such spot (a main with two ways up, a ramp too wide, a main on
+##    the low ground): no ramp block on that map.
+##  THE GRUB ON POST: against a side that has riders (the Crown from grub_at, or anyone once a rider has been seen) a
+##    grub leaves work and waits ON that spot (a walking unit: the ramp stays open, a grub's width narrower).
+##  SHUT: riders seen coming (SEE_R tiles of the ramp's foot or top) and the food for a turtle in hand: the grub turns
+##    into a Mound Turtle right there. Its cocoon takes the footprint AT ONCE (BroodRoot.cocoon: the ground turns solid
+##    when the cocoon is laid, not when it opens), so the ramp shuts the moment the riders are seen. Rooted it gives its
+##    12 supply like any turtle.
+##  OPEN: no rider seen near the ramp for CALM s and one of its own wants through (a creature inside sent out, one outside
+##    sent in, a wave): the turtle uproots (2.5 s) and stands on the spot, walking (it blocks no path: a unit). Riders
+##    seen again: it roots where it stands (no cocoon this time: the footprint is solid at once).
+## The gate turtle and the grub are `held` (AIBroodNew.held: no other part of the computer moves them). While the gate is
+## shut, the main is no "pocket" for BroodLayout (its creatures are not walked out through the turtle).
+## Normal and up, skirmish only (no campaign mission, no benchmark player). THE SWITCH: `-- rampblock:off`.
+
+static var ARGS := OS.get_cmdline_user_args()
+static var on := not ARGS.has("rampblock:off")
+
+const SEE_R := 26.0             # (tiles) riders this near the ramp's foot (or its top) shut it
+const CALM := 25.0              # (s) no rider seen near for this long before it opens
+static var grub_at := 120.0      # (s) v the Crown the grub takes its post from 2:00 (a test lowers it)
+const EVERY := 0.2              # (s) looked at at most this often
+const BOX := 46                 # (tiles) the seal test's flood stays within this of the main's hall
+
+var ai = null                   # AIBroodNew
+var game: Game = null
+var spot := Vector2.INF         # the gate turtle's feet (BroodRoot.feet_at of the sealing footprint), INF: none
+var cell := Vector2i(-1, -1)    # the footprint's top-left cell
+var inside := Vector2i(-1, -1)  # a cell of the main's side (the ramp's top)
+var foot := Vector2.INF         # the ramp's foot and top (px)
+var top := Vector2.INF
+var found := false              # looked for (once)
+var grub: Unit = null
+var turtle: Unit = null
+var shut_t := -1.0              # when it last shut (-1: open)
+var rider_t := -99.0            # last rider seen near the ramp
+var _next := 0.0
+var n := {"spot": false, "posted": 0, "shut": 0, "reshut": 0, "opened": 0, "no_food": 0, "grub_lost": 0,
+	"turtle_lost": 0, "shut_s": 0.0, "first_shut": -1.0, "riders_in": 0}
+var said: Array = []
+
+
+func _init(a) -> void:
+	ai = a
+	game = a.game
+
+
+func active() -> bool:
+	return on and ai != null and game != null and ai.difficulty >= 1 and not ai.peaceful and ai.bench == null \
+		and game.mission == null
+
+
+func has(u: Unit) -> bool:
+	return u != null and (u == grub or u == turtle)
+
+
+## Is the gate shut now (its turtle rooted or in its cocoon across the ramp)?
+func is_shut() -> bool:
+	return turtle != null and is_instance_valid(turtle) and not turtle.dead and BroodRoot.has_fp(turtle)
+
+
+## Food it keeps for the turtle while its grub waits and riders are expected (AIBroodNew._nb_morphs adds it to its keep).
+func keep() -> int:
+	if not active() or spot == Vector2.INF or turtle != null or grub == null:
+		return 0
+	if not (ai._riders_on() or ai.riders_about()):
+		return 0
+	return int(game.unit_price(ai.team, BroodNew.TURTLE)[0])
+
+
+## Each think (AIBroodNew stage 1).
+func tick(q: Unit) -> void:
+	if not active() or game.over:
+		return
+	if game.clock < _next:
+		return
+	_next = game.clock + EVERY
+	if not found:
+		if game.clock < 2.0:
+			return
+		found = true
+		_find()
+	if spot == Vector2.INF:
+		return
+	if grub != null and (not is_instance_valid(grub) or grub.dead or grub.kind != "grub"):
+		if is_instance_valid(grub) and grub.dead:
+			n["grub_lost"] += 1
+		_unhold(grub)
+		grub = null
+	if turtle != null and (not is_instance_valid(turtle) or turtle.dead):
+		n["turtle_lost"] += 1
+		_unhold(turtle)
+		turtle = null
+		_gate(false)
+	if turtle == null:
+		_adopt()
+	var riders := _riders()
+	if not riders.is_empty():
+		rider_t = game.clock
+	if is_shut():
+		n["shut_s"] = float(n["shut_s"]) + EVERY
+		_gate(true)
+		if riders.is_empty() and game.clock - rider_t >= CALM and BroodNew.rooted(turtle) and _wanted_through():
+			BroodNew.uproot(turtle, false)
+			shut_t = -1.0
+			n["opened"] += 1
+			_say("the ramp opens: no riders near for %d s and its own want through" % int(CALM))
+		return
+	_gate(false)
+	if turtle != null:
+		# the gate turtle, uprooted, stands on its spot; riders: it roots where it stands
+		if turtle.tesla_mode != "packed":
+			return          # (getting up or settling)
+		if not riders.is_empty():
+			if turtle.position.distance_to(spot) < 6.0:
+				turtle.cmd_deploy()
+			else:
+				turtle.give({"o": "nb_root", "p": spot})
+			if BroodRoot.has_fp(turtle) or turtle.order == "nb_root":
+				n["reshut"] += 1
+				_shut_now("the gate turtle roots across the ramp again: %d riders coming" % riders.size())
+		elif turtle.position.distance_to(spot) > 6.0 and turtle.order != "move":
+			turtle.cmd_move(spot)
+		_release_grub()
+		return
+	# no gate turtle yet: the grub on post
+	if not _post_wanted():
+		_release_grub()
+		return
+	if grub == null:
+		grub = _pick_grub()
+		if grub == null:
+			return
+		ai.held.append(grub)
+		grub.set_meta("ai_gate", true)
+		grub.auto_work = false
+		n["posted"] += 1
+		_say("a grub takes its post on the ramp (riders expected)")
+	if grub.order == "nb_morph":
+		return
+	if not riders.is_empty():
+		var why := BroodRoot.morph_problem(game, ai.team, BroodNew.TURTLE, grub)
+		if why == "":
+			grub.give({"o": "nb_morph", "k": BroodNew.TURTLE, "p": spot})
+			_shut_now("riders coming (%d): the grub on the ramp turns into a Mound Turtle and shuts it" % riders.size())
+			return
+		if game.clock - float(n.get("_nf", -99.0)) > 10.0:
+			n["_nf"] = game.clock
+			n["no_food"] += 1
+			_say("riders coming but the grub can't shut the ramp: %s" % why)
+	if grub.position.distance_to(spot) > 8.0:
+		if grub.order != "move" or grub.path_goal.distance_to(spot) > 4.0:
+			grub.cmd_move(spot)
+	elif grub.order != "hold":
+		grub.cmd_hold()
+
+
+func _shut_now(msg: String) -> void:
+	shut_t = game.clock
+	n["shut"] += 1
+	if float(n["first_shut"]) < 0.0:
+		n["first_shut"] = snappedf(game.clock, 0.1)
+	_say(msg)
+
+
+## The riders it sees near the ramp (its foot or its top).
+func _riders() -> Array:
+	var out: Array = []
+	var seen := {}
+	for p in [foot, top]:
+		for u in game.units_near(p, SEE_R * Defs.TILE):
+			if seen.has(u) or u.dead or u.off_field or not game.hostile(u.team, ai.team) or not AIBroodNew.is_rider(u):
+				continue
+			if not game.is_visible_to(ai.team, u.position):
+				continue
+			seen[u] = true
+			out.append(u)
+	return out
+
+
+## Against a side with riders: the Crown from grub_at, anyone once riders have been seen or read.
+func _post_wanted() -> bool:
+	if ai._riders_on() or ai.riders_about() or int(ai.riders_n) > 0:
+		return true
+	var foe: int = ai._foe()
+	return foe >= 0 and game.faction_of(foe) == "crown" and game.clock >= grub_at
+
+
+## One of its own wants through the shut gate: a walker inside with its goal outside, one outside with its goal inside,
+## or a wave out or going.
+func _wanted_through() -> bool:
+	if ai._attacking:
+		return true
+	var rin := game.region_of(inside)
+	if rin < 0:
+		return false
+	for u in game.units:
+		if u.team != ai.team or u.dead or u.is_air() or u._k_still or u.off_field or u == turtle or BroodRoot.has_fp(u):
+			continue
+		if not (u.order in ["move", "amove", "gather", "nb_root", "nb_morph", "attack", "return"]):
+			continue
+		var goal: Vector2 = u.order_point if u.order in ["nb_root", "nb_morph"] else u.path_goal
+		if goal == Vector2.INF:
+			continue
+		var a := game.region_of(game.cell_of(u.position)) == rin
+		var b := game.region_of(game.cell_of(goal)) == rin
+		if a != b:
+			return true
+	return false
+
+
+func _pick_grub() -> Unit:
+	var best: Unit = null
+	var bd := INF
+	for u in game.units:
+		if u.team != ai.team or u.dead or u.kind != "grub" or u.carrying != 0 or u.cocoon > 0.0 or u.order == "nb_morph" \
+				or u == ai._scout or ai.held.has(u) or u.has_meta("ai_scout"):
+			continue
+		if game.region_of(game.cell_of(u.position)) != game.region_of(game.cell_of(top)):
+			continue          # (one in the main: not one out at the natural, which would walk in past the riders)
+		var d: float = u.position.distance_squared_to(spot)
+		if d < bd:
+			bd = d
+			best = u
+	return best
+
+
+func _release_grub() -> void:
+	if grub == null:
+		return
+	_unhold(grub)
+	if is_instance_valid(grub) and not grub.dead:
+		grub.auto_work = true
+		if grub.order == "hold" or grub.order == "move":
+			grub.cmd_stop()
+			ai.idle_worker_job(grub)
+	grub = null
+
+
+func _unhold(u) -> void:
+	if u != null:
+		ai.held.erase(u)
+		if is_instance_valid(u):
+			(u as Unit).remove_meta("ai_gate")
+
+
+## The turtle on the spot (the cocoon its grub turned into, or a turtle already rooted there) becomes the gate turtle.
+func _adopt() -> void:
+	for u in game.units_near(spot, 2.0 * Defs.TILE):
+		if u.team == ai.team and not u.dead and u.kind == BroodNew.TURTLE and BroodRoot.has_fp(u) \
+				and BroodRoot.cell_for(BroodNew.TURTLE, u.position) == cell:
+			turtle = u
+			if not ai.held.has(u):
+				ai.held.append(u)
+			u.set_meta("ai_gate", true)
+			if grub != null and (not is_instance_valid(grub) or grub.dead or grub.order != "nb_morph"):
+				_unhold(grub)
+				grub = null
+			return
+
+
+## The gate registered with BroodLayout while it is shut (the main it shuts is no pocket).
+func _gate(shut: bool) -> void:
+	if shut and is_shut():
+		BroodLayout.set_gate(game, ai.team, turtle, inside)
+	else:
+		BroodLayout.set_gate(game, ai.team, null, inside)
+
+
+func _say(s: String) -> void:
+	said.append([snappedf(game.clock, 0.1), s])
+	ai.say("RAMP BLOCK: " + s)
+
+
+func report() -> Dictionary:
+	var r := {}
+	for k in n:
+		if not String(k).begins_with("_"):
+			r[k] = n[k]
+	r["shut_s"] = snappedf(float(n["shut_s"]), 0.1)
+	r["cell"] = [cell.x, cell.y]
+	r["said"] = said.slice(0, 40)
+	return r
+
+
+# ------------------------------------------------------------------ the spot
+
+## The one footprint of a Mound Turtle that shuts the main's ramp, found once a game (static_spot).
+func _find() -> void:
+	var s := static_spot(game, ai.team)
+	if s.is_empty():
+		_say("no ramp block on this map: its main's ramp can't be shut by one turtle")
+		return
+	cell = s["cell"]
+	spot = s["feet"]
+	inside = s["inside"]
+	foot = s["foot"]
+	top = s["top"]
+	n["spot"] = true
+	_say("the gate spot: cell %s (%d ramp cells under it)" % [str(cell), int(s["on_ramp"])])
+
+
+## {"cell", "feet", "inside", "foot", "top", "on_ramp"} for side t, or {} when no single Mound Turtle footprint shuts its
+## main from the rest of the map (a legal footprint, on the main's ramp, that leaves the main's ground without a way to
+## the ramp's foot within BOX tiles of the hall).
+static func static_spot(g: Game, t: int) -> Dictionary:
+	var r := CrownSites.ramp_of(g, t)
+	if r.is_empty():
+		return {}
+	var feet: Array = r["feet"]
+	var top_c := Vector2i(floori((r["top"] as Vector2).x), floori((r["top"] as Vector2).y))
+	# the ramp's cells: those joined to the cells above its feet
+	var ramp := {}
+	var q: Array = []
+	for f in feet:
+		for dd in [Vector2i(1, 0), Vector2i(-1, 0), Vector2i(0, 1), Vector2i(0, -1)]:
+			var c: Vector2i = f + dd
+			if g.in_map(c) and g.ramp[g.idx(c)] == 1 and not ramp.has(c):
+				ramp[c] = true
+				q.append(c)
+	while not q.is_empty():
+		var c: Vector2i = q.pop_back()
+		for dd in [Vector2i(1, 0), Vector2i(-1, 0), Vector2i(0, 1), Vector2i(0, -1)]:
+			var m: Vector2i = c + dd
+			if g.in_map(m) and g.ramp[g.idx(m)] == 1 and not ramp.has(m):
+				ramp[m] = true
+				q.append(m)
+	if ramp.is_empty() or ramp.size() > 40:
+		return {}
+	var lo := Vector2i(9999, 9999)
+	var hi := Vector2i(-9999, -9999)
+	var mid := Vector2.ZERO
+	for c in ramp:
+		lo = Vector2i(mini(lo.x, c.x), mini(lo.y, c.y))
+		hi = Vector2i(maxi(hi.x, c.x), maxi(hi.y, c.y))
+		mid += Vector2(c) + Vector2(0.5, 0.5)
+	mid /= ramp.size()
+	var hall: Vector2i = g.starts[t] + Vector2i(2, 2)
+	var best := {}
+	var bs := -INF
+	var sz: Vector2i = BroodRoot.fp(BroodNew.TURTLE)[0]
+	for y in range(lo.y - sz.y + 1, hi.y + 1):
+		for x in range(lo.x - sz.x + 1, hi.x + 1):
+			var c := Vector2i(x, y)
+			var on := 0
+			var ok := true
+			var cells := {}
+			for yy in sz.y:
+				for xx in sz.x:
+					var cc := c + Vector2i(xx, yy)
+					if not g.in_map(cc) or g.cliff[g.idx(cc)] != 0 or g.solid[g.idx(cc)] != 0:
+						ok = false
+						break
+					cells[cc] = true
+					if ramp.has(cc):
+						on += 1
+				if not ok:
+					break
+			if not ok or on == 0:
+				continue
+			var fp := BroodRoot.feet_at(BroodNew.TURTLE, c)
+			if BroodRoot.cell_for(BroodNew.TURTLE, BroodRoot.snap(BroodNew.TURTLE, fp)) != c:
+				continue
+			if BroodRoot.place_problem(g, t, BroodNew.TURTLE, fp, null, false) != "":
+				continue
+			# the inside: the ramp's top if free, else a free plateau cell next to the footprint on the hall's side
+			var ins := top_c
+			if cells.has(ins) or not g._walkable(ins):
+				ins = Vector2i(-1, -1)
+				for cc in cells:
+					for dd in [Vector2i(1, 0), Vector2i(-1, 0), Vector2i(0, 1), Vector2i(0, -1)]:
+						var m: Vector2i = cc + dd
+						if not cells.has(m) and g._walkable(m) and g.ramp[g.idx(m)] == 0 and int(g.height[g.idx(m)]) == int(g.height[g.idx(top_c)]):
+							ins = m
+				if ins.x < 0:
+					continue
+			if not _seals(g, ins, feet, cells, hall):
+				continue
+			var s := float(on) * 10.0 - (Vector2(c) + Vector2(sz) * 0.5).distance_to(mid)
+			if s > bs:
+				bs = s
+				best = {"cell": c, "feet": fp, "inside": ins, "on_ramp": on,
+					"foot": (r["foot"] as Vector2) * Defs.TILE, "top": (r["top"] as Vector2) * Defs.TILE}
+	return best
+
+
+## Shut: from `from` (inside), over walkable ground less the footprint's cells, no foot cell is reached and the flood
+## never gets BOX tiles from the hall (a second way down).
+static func _seals(g: Game, from: Vector2i, feet: Array, cells: Dictionary, hall: Vector2i) -> bool:
+	var goal := {}
+	for f in feet:
+		goal[f] = true
+	var seen := {from: true}
+	var q: Array = [from]
+	var head := 0
+	var n_in := 0
+	while head < q.size():
+		var c: Vector2i = q[head]
+		head += 1
+		n_in += 1
+		if goal.has(c):
+			return false
+		if absi(c.x - hall.x) > BOX or absi(c.y - hall.y) > BOX:
+			return false
+		for dd in [Vector2i(1, 0), Vector2i(-1, 0), Vector2i(0, 1), Vector2i(0, -1)]:
+			var m: Vector2i = c + dd
+			if seen.has(m) or cells.has(m) or not g.in_map(m):
+				continue
+			seen[m] = true
+			var i := g.idx(m)
+			# (any ground a walker crosses: free, or a building or rooted creature standing there now, which may leave)
+			if g.cliff[i] != 0 or g.solid[i] == 1:
+				continue
+			q.append(m)
+	return n_in > 60

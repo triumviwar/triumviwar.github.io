@@ -774,6 +774,8 @@ func _finish() -> void:
 			e["deny"] = a.sd.report()
 		if "bp" in a and a.bp != null:
 			e["punish"] = a.bp.report()          # (brood-punish: the hunts of small groups on its ground)
+		if "rb" in a and a.rb != null:
+			e["rampblock"] = a.rb.report()       # (brood-ramp-block: its gate on the main's ramp)
 		scouting[str(tm)] = e
 	var res := {"map": map, "seed": seed_, "scouting": scouting, "version": ProjectSettings.get_setting("application/config/version", ""),
 		"crown_ai": _crown_counters(),

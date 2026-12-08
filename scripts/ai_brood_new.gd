@@ -36,6 +36,16 @@ var note: Array = []             # [clock, text] of what it decided (tests and t
 var held: Array = []             # creatures it leaves alone (a coach's hand orders: tools/play_brood_3.gd)
 var bmic_off := false            # (brood-micro: this computer without the fight micro: the bench's mirror)
 var wbm := {}                    # (wr1000-brood-mirror: its own state, scripts/ai_wr1000_brood_mirror.gd)
+const AIBroodRampBlockS := preload("res://scripts/ai_brood_ramp_block.gd")
+var rb = null     # (brood-ramp-block: the Mound Turtle that shuts its main's ramp on riders, scripts/ai_brood_ramp_block.gd)
+
+
+func rbk():
+	if rb == null:
+		rb = AIBroodRampBlockS.new(self)
+	return rb
+
+
 var bp: AIBroodPunish = null     # (brood-punish: the hunt for a small enemy group on its ground, scripts/ai_brood_punish.gd)
 var ahbr := {}                   # (ai-harass-brood: its own state, scripts/ai_harass_brood.gd)
 const AHB := preload("res://scripts/ai_harass_brood.gd")
@@ -253,6 +263,8 @@ func _nb_think_stage(i: int) -> void:
 			_lap_nb("turtles", _nb_turtles.bind(q))
 			_lap_nb("unstick", _nb_unstick.bind(q))
 			_lap_nb("grubs_vs_riders", _nb_grubs_vs_riders.bind(q))
+			if difficulty >= 1:
+				_lap_nb("ramp_block", rbk().tick.bind(q))      # (brood-ramp-block: a Mound Turtle shuts its main's ramp on riders, scripts/ai_brood_ramp_block.gd)
 			AHB.grubs_vs_raiders(self, q)          # (ai-harass-brood "raid": grubs right at a raider run to cover)
 			if _eco():
 				_lap_nb("alarm", _nb_alarm.bind(q))
@@ -1259,7 +1271,7 @@ func _nb_grubs_vs_riders(q: Unit) -> void:
 	for r in riders:
 		var near: Array = []
 		for u in game.units_near(r.position, flee_r):
-			if u.team == team and not u.dead and u.kind == "grub" and u != _scout and u.order != "nb_morph":
+			if u.team == team and not u.dead and u.kind == "grub" and u != _scout and u.order != "nb_morph" and not u.has_meta("ai_gate"):
 				near.append(u)
 		if raid:
 			# grubs at a Rootmaw the rider is at, even out of its reach yet
@@ -1267,7 +1279,7 @@ func _nb_grubs_vs_riders(q: Unit) -> void:
 				if m.team != team or m.dead or m.kind != BroodNew.MAW:
 					continue
 				for u in _nb_mine("grub"):
-					if u.home_mine == m and not near.has(u) and u != _scout and u.order != "nb_morph" and u.position.distance_to(m.position) < 6.0 * Defs.TILE:
+					if u.home_mine == m and not near.has(u) and u != _scout and u.order != "nb_morph" and not u.has_meta("ai_gate") and u.position.distance_to(m.position) < 6.0 * Defs.TILE:
 						near.append(u)
 		if raid and guard_v >= 200.0:
 			# (grubs working by the warriors' guard are covered: only a rider right at them makes them run)
@@ -1689,7 +1701,7 @@ func _nb_morphs(q: Unit) -> void:
 
 
 func _nb_morphs_go(q: Unit) -> void:
-	_morph_keep = 0
+	_morph_keep = rbk().keep() if difficulty >= 1 else 0      # (brood-ramp-block: the gate turtle's food while its grub waits for riders)
 	_exp_once_t = -1.0
 	var walking := 0
 	for u in game.units:
@@ -1774,7 +1786,7 @@ func _nb_morphs_go(q: Unit) -> void:
 	var near_to: Vector2 = BroodRoot.sym_feet(game, team, k, spot) if BroodRoot.fair_spot else spot      # (brood-spot-study)
 	for u in game.units:
 		if u.team == team and not u.dead and u.kind == "grub" and u.carrying == 0 and u.cocoon <= 0.0 and u.order != "nb_morph" \
-				and u != _scout and (best == null or u.position.distance_squared_to(near_to) < best.position.distance_squared_to(near_to)):
+				and u != _scout and not u.has_meta("ai_gate") and (best == null or u.position.distance_squared_to(near_to) < best.position.distance_squared_to(near_to)):
 			best = u
 	if best != null and not _layout_ok(k, spot, null):
 		if not (maweco_on and k == BroodNew.TURTLE and near_to.distance_to(_qp(q)) < float(Defs.NB["expansion_tiles"]) * Defs.TILE * 0.9):
@@ -1788,7 +1800,7 @@ func _nb_morphs_go(q: Unit) -> void:
 		best = null
 		for u in game.units:
 			if u.team == team and not u.dead and u.kind == "grub" and u.carrying == 0 and u.cocoon <= 0.0 and u.order != "nb_morph" \
-					and u != _scout and (best == null or u.position.distance_squared_to(spot) < best.position.distance_squared_to(spot)):
+					and u != _scout and not u.has_meta("ai_gate") and (best == null or u.position.distance_squared_to(spot) < best.position.distance_squared_to(spot)):
 				best = u
 	if best != null:
 		BroodRoot.memo_end()
