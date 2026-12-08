@@ -10159,6 +10159,10 @@ func _physics_process(delta: float) -> void:
 	Prof.add("game", _p0)
 
 
+func _exit_tree() -> void:
+	GearArt.finish_tasks()          # (perf-late: rings still being baked on a worker thread are waited for)
+
+
 var cw_gates: Array = []                 # Plate Wagons (blocking the track against the enemy's ground units)
 var cw_storms: Array = []                # Storm Engine storms in the field
 var cw_fx: Node2D = null

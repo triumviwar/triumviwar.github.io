@@ -100,6 +100,14 @@ static func _ring_async(key: String, kind: String, n: int) -> Array:
 	return []
 
 
+## (perf-late) Wait for every bake still on a worker thread (the match ends, the game quits: Godot wants each task
+## waited for, else it aborts at exit). Their pictures are thrown away.
+static func finish_tasks() -> void:
+	for key in _tasks.keys():
+		WorkerThreadPool.wait_for_task_completion(int(_tasks[key][0]))
+	_tasks.clear()
+
+
 ## Is this ring being baked on a worker thread now?
 static func baking(kind: String, n: int) -> bool:
 	return _tasks.has("%s:%d" % [kind, n])
