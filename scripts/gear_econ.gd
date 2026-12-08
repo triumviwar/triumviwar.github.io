@@ -63,6 +63,43 @@ static func drive_steps(list: Array, linked: Dictionary, touch: Callable) -> Dic
 	return out
 
 
+
+## (perf-late) drive_steps from GearNet._solve_fast's table: `adj` each building's meshing rings (ascending), `m` the n x n
+## table (m[i * n + j] == 1: touch(i, j)). The same neighbour lists as drive_steps builds, so the same answers.
+static func drive_steps_adj(list: Array, linked: Dictionary, adj: Array, m: PackedByteArray) -> Dictionary:
+	var n := list.size()
+	var nb: Array = []
+	for i in n:
+		nb.append([])
+	for i in n:
+		if not linked.has(list[i]):
+			continue
+		for j in adj[i]:
+			if j <= i or m[i * n + j] != 1 or not linked.has(list[j]) or list[j].team != list[i].team:
+				continue
+			nb[i].append(j)
+			nb[j].append(i)
+	var drivers: Array = []
+	for i in n:
+		if linked.has(list[i]) and _drives(list[i].kind):
+			drivers.append(i)
+	var out := {}
+	var d := _bfs(nb, drivers, -1)
+	for i in n:
+		if linked.has(list[i]) and list[i].kind != "clocktower" and not _drives(list[i].kind) and d[i] >= 0:
+			out[list[i]] = d[i]
+	for s in drivers:
+		if list[s].kind == "clocktower":
+			continue
+		var others: Array = drivers.filter(func(x: int) -> bool: return x != s)
+		var ds := _bfs(nb, others, s)
+		var best := -1
+		for j in nb[s]:
+			if ds[j] >= 0 and (best < 0 or ds[j] + 1 < best):
+				best = ds[j] + 1
+		out[list[s]] = maxi(1, best) if best >= 0 else 1
+	return out
+
 static func _drives(kind: String) -> bool:
 	return kind == "clocktower" or kind == "mainspring"
 
