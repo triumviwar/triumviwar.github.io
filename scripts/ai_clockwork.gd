@@ -1478,15 +1478,22 @@ const CK_CACHE := 4.0           # (s) a pick is kept this long while the halls a
 
 
 func _safe_hall_spot() -> Vector2i:
+	var pz := Time.get_ticks_usec()
+	var r := _safe_hall_spot_go()
+	Prof.add("ai/hall spot", pz)      # (perf-late: its own line in the slow-frame list)
+	return r
+
+
+func _safe_hall_spot_go() -> Vector2i:
 	if not sites_on or not Defs.gear_mode or difficulty < 1:
-		return super()
+		return super._safe_hall_spot()
 	var mids: Array = []
 	var key := ""
 	for h in _halls():
 		mids.append(h.center() / float(Defs.TILE))
 		key += str(h.cell)
 	if mids.is_empty():
-		return super()
+		return super._safe_hall_spot()
 	key += "/%d/%d" % [_hall_bad.size(), _lost_spots.size()]      # (a spot lost lately: worked out again at once)
 	var hall: String = _f()["hall"]
 	if key == _ck_key and game.clock - _ck_t < CK_CACHE and _ck_pick.x >= 0 and game.placement_problem(team, hall, _ck_pick, true) == "" \
@@ -1524,7 +1531,7 @@ func _safe_hall_spot() -> Vector2i:
 	_ck_key = key
 	if picks.is_empty():
 		_ck_pick = Vector2i(-1, -1)
-		return super()
+		return super._safe_hall_spot()
 	_ck_pick = picks[0]["c"]
 	site_picks += 1
 	if game.clock - float(_said_t.get("site", -99.0)) > 30.0:

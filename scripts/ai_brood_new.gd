@@ -193,7 +193,7 @@ func _tick_ai(delta: float) -> void:
 	if not _phased:
 		_nb_think = first_phase([1.6, 1.0, 0.6, 0.4][clampi(difficulty, 0, 3)])      # (brood-spot-study: AI.first_phase)
 	_nb_think -= delta
-	if _nb_stage < NB_STAGES:
+	if _nb_stage < _nb_stages():
 		_nb_think_stage(_nb_stage)      # (a think goes on over the next ticks, a part each: docs/perf_armies.md)
 		_nb_stage += 1
 		return
@@ -207,11 +207,23 @@ func _tick_ai(delta: float) -> void:
 	_nb_stage = 1
 
 
+## (perf-late, docs/perf_late.md) THE THINK IN SEVEN PARTS. Late in a big game the third part (the fathers, the morphs, the
+## laying and the spoils) took 100-160 ms in one tick here and up to 400 on a phone, and the second part's grow search
+## stood alone. With the switch on (`perflatestages:off` puts back the four parts) the parts are: 0 the look round (scout,
+## mother), 1 her growth, 2 the Rootmaws and turtles, 3 the fathers and morphs, 4 the laying and spoils, 5 maturing and
+## research, 6 the army and spells: the same steps in the same order, a tick or two later each.
+static var STAGES_SPLIT := not OS.get_cmdline_user_args().has("perflatestages:off")
+
+
+func _nb_stages() -> int:
+	return 7 if STAGES_SPLIT and bench == null else NB_STAGES
+
+
 ## A think in parts on consecutive physics ticks, as the other computers' (AI._think_stage): in one tick a late-game think
 ## made a long frame every 0.4 s (126 ms a second in the owner's Cinder Steps log, 2026-11-03). Each part sees what the
 ## parts before it did, in the same order as before.
 const NB_STAGES := 4
-var _nb_stage := NB_STAGES
+var _nb_stage := 99             # (perf-late: past the last part, whichever split is on)
 
 
 ## (ai-opponent-review) the benchmark player's look (AI.bench_look): at home her eggs, growth, Rootmaws, turtles and
@@ -232,7 +244,11 @@ func _nb_think_stage(i: int) -> void:
 		_attack_at = mini(aa, _attack_at) if aa > 0 else _attack_at
 	var q := BroodNew.queen(game, team)
 	if q == null:
-		_nb_stage = NB_STAGES
+		_nb_stage = _nb_stages()
+		return
+	if STAGES_SPLIT and bench == null:
+		_nb_split_stage(i, q)
+		Prof.add("ai/brood", _pb)
 		return
 	match i:
 		0:
@@ -269,6 +285,47 @@ func _nb_think_stage(i: int) -> void:
 				_tg("brood/spells")
 				_spells()           # (the Mist Toads' FOG and TONGUE, as the old Brood's computer: AI._toad)
 	Prof.add("ai/brood", _pb)
+
+
+## (perf-late) The seven parts (STAGES_SPLIT): the four parts' steps in the same order, spread over more ticks.
+func _nb_split_stage(i: int, q: Unit) -> void:
+	match i:
+		0:
+			if bench == null:
+				_lap_nb("scout_deny", sdn().tick)
+			_lap_nb("observe", _nb_observe.bind(q))
+			AHB.sharp_turn(self)
+			if int(q.nb.get("eggs", 0)) <= EGG_LOW and float(q.nb.get("grow_t", 0.0)) <= 0.0:
+				_egg_low_t = game.clock
+			_lap_nb("root_watch", _nb_root_watch)
+			if difficulty >= 1:
+				_lap_nb("scout", _nb_scout.bind(q))
+			_lap_nb("mother", _nb_mother.bind(q))
+		1:
+			_lap_nb("grow", _nb_grow.bind(q))
+		2:
+			_lap_nb("maw_guard", _nb_maw_guard.bind(q))
+			_lap_nb("rootmaws", _nb_rootmaws.bind(q))
+			_lap_nb("turtles", _nb_turtles.bind(q))
+			_lap_nb("unstick", _nb_unstick.bind(q))
+			_lap_nb("grubs_vs_riders", _nb_grubs_vs_riders.bind(q))
+			AHB.grubs_vs_raiders(self, q)
+			if _eco():
+				_lap_nb("alarm", _nb_alarm.bind(q))
+		3:
+			_lap_nb("father", _nb_father.bind(q))
+			_lap_nb("morphs", _nb_morphs.bind(q))
+		4:
+			_lap_nb("lay", _nb_lay.bind(q))
+			_lap_nb("essence", _nb_essence.bind(q))
+		5:
+			_lap_nb("mature", _nb_mature.bind(q))
+			_lap_nb("research", _nb_research.bind(q))
+		6:
+			_lap_nb("army", _nb_army.bind(q))
+			if difficulty >= 1 and (bench == null or bench_flags.get("abil", false)):
+				_tg("brood/spells")
+				_spells()
 
 
 ## One part of the think, timed for the match log's lag lines (ai/brood/<part>).

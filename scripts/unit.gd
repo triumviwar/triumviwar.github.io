@@ -3727,7 +3727,14 @@ func _physics_process(delta: float) -> void:
 	if game.puppet:
 		return NetPuppet.tick_unit(self, delta)      # (online guest: shown from snapshots, not simulated)
 	var _p0 := Time.get_ticks_usec()
-	_tick_unit(delta)
+	if game.lod and _lod_calm():
+		if ((game.lod_tick + serial) & 1) == 1:
+			_lod_dt += delta          # (perf-late: a calm unit's other tick; its time comes with the next one)
+			game.lod_skipped += 1
+			return
+	var dt := delta + _lod_dt
+	_lod_dt = 0.0
+	_tick_unit(dt)
 	if _grid_p.x != INF:
 		var moved := position.distance_squared_to(_grid_p)
 		if moved > Game.GRID_SLACK * Game.GRID_SLACK:
@@ -3747,6 +3754,36 @@ func _physics_process(delta: float) -> void:
 	if _du > Prof.slow_unit_us:
 		Prof.slow_unit_us = _du
 		Prof.slow_unit = self
+
+
+## (perf-late, Game.LOD_ON) The time of the tick a calm unit skipped, given to its next one.
+var _lod_dt := 0.0
+var _lod_quiet := false          # (no enemy in its block of the map at the last look)
+var _lod_look := -99.0           # (the match clock of that look)
+const LOD_CALM_ORDERS := {"idle": true, "gather": true, "move": true, "amove": true, "build": true, "repair": true}
+const LOD_FOE_R := 640.0         # (px) no enemy in the blocks of the map within this of it (Game.foe_block_near)
+
+
+## Is it calm enough to tick every other tick (Game.lod)? Off the screen, not selected, standing, working, walking or
+## rooted with no target, not swinging, leaping, stunned, hit in the last 4 s, carrying or leading anything, and no enemy
+## in its blocks of the map (looked at every 0.5 s). Anything else ticks every tick.
+func _lod_calm() -> bool:
+	if dead or off_field or selected or target != null or phase != "" or war or stun_t > 0.0 or net_t > 0.0:
+		return false
+	if not LOD_CALM_ORDERS.has(order) or not jump.is_empty() or owl_t >= 0.0 or moult_t >= 0.0 or overclock_t > 0.0:
+		return false
+	if acid_t > 0.0 or slow_t > 0.0 or flash > 0.0 or game.clock - hit_clock < 4.0:
+		return false
+	if _k_serp or _k_band or _k_mounted or kind == Defs.BALLISTA_KIND or kind == Defs.GREAT_WINDER_KIND or kind == "balloon":
+		return false
+	if not passengers.is_empty() or not led.is_empty() or not team_horses.is_empty() or (harnessed and _k_harness) or crew_of != null or fetch_home != null:
+		return false
+	if game.view_rect.grow(160.0).has_point(position):
+		return false
+	if game.clock - _lod_look >= 0.5:
+		_lod_look = game.clock
+		_lod_quiet = not game.foe_block_near(team, position, LOD_FOE_R)
+	return _lod_quiet
 
 
 func _tick_unit(delta: float) -> void:

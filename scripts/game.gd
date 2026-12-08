@@ -7064,6 +7064,21 @@ func _near_foe(u: Unit, r: float, foe: PackedByteArray, held: bool, min_r: float
 	return [best, bd]
 
 
+## (perf-late) Anyone hostile to t (a unit) in the blocks of the map within r of p, by the grid's block counts (cheap; a
+## block is SUPER cells, so it answers yes a little farther out too). Units only: buildings never move.
+func foe_block_near(t: int, p: Vector2, r: float) -> bool:
+	if _super_slots <= 0:
+		return true
+	var x0 := maxi(int(p.x - r) / HASH, 0)
+	var y0 := maxi(int(p.y - r) / HASH, 0)
+	var x1 := mini(int(p.x + r) / HASH, _grid_w - 1)
+	var y1 := mini(int(p.y + r) / HASH, _grid_h - 1)
+	for o in sides.size():
+		if hostile(o, t) and _slot_in(o + 1, x0, y0, x1, y1):
+			return true
+	return false
+
+
 ## Does anyone of slot `slot` (team + 1) stand in the cells x0..x1, y0..y1 (or near them: by blocks)?
 func _slot_in(slot: int, x0: int, y0: int, x1: int, y1: int) -> bool:
 	if slot >= _super_slots:
@@ -10169,11 +10184,24 @@ var anim_speed := false          # (SPEED, a phone's default: every unit steps i
 var _anim_speed_t := 0.0
 
 
+## (perf-late, docs/perf_late.md) CALM UNITS TICK EVERY OTHER TICK: in SPEED (a phone's default), a unit off the screen
+## with nothing to fight near it (Unit._lod_calm: standing, working, walking, rooted; no target, no enemy in its block of
+## the map, not hit lately) runs its tick on every second game tick with both ticks' time, half of them on even ticks and
+## half on odd. Fights, anything on screen, a selected unit and online matches keep every tick. The match plays out a
+## little differently in SPEED than in LOOKS (a step of 1/15 s instead of 1/30 for those units). `perflatelod:off`.
+static var LOD_ON := not OS.get_cmdline_user_args().has("perflatelod:off")
+var lod := false                 # (on now: SPEED, not online)
+var lod_tick := 0                # (the game ticks so far: which half of the calm units ticks now)
+var lod_skipped := 0             # (calm ticks skipped since the last minute's log line: tools)
+
+
 func _tick_game(delta: float) -> void:
 	_anim_speed_t -= delta
+	lod_tick += 1
 	if _anim_speed_t <= 0.0:
 		_anim_speed_t = 1.0
 		anim_speed = PerfMode.speed()
+		lod = LOD_ON and anim_speed and net == null and not puppet
 	# (a big battle on screen: the units step their pictures 10 times a second instead of 15, Unit._animate; it
 	# changes only what is drawn. On over about 160 units in view, off under about 110.)
 	anim_crowd = anim_steps > (55 if anim_crowd else 80)

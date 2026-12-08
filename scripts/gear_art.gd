@@ -234,6 +234,20 @@ static func plate(d: int, brass := false) -> Texture2D:
 		if src != null:
 			var img := src.duplicate() as Image
 			var side := maxi(8, int(round(float(d) * BAKE)))
+			if BAKE_ASYNC:
+				# (perf-late: the resize on a worker thread too; no plate drawn until it is ready, a frame or a few)
+				if _tasks.has(key):
+					var tk: Array = _tasks[key]
+					if not WorkerThreadPool.is_task_completed(int(tk[0])):
+						return null
+					WorkerThreadPool.wait_for_task_completion(int(tk[0]))
+					_tasks.erase(key)
+					out = ImageTexture.create_from_image(tk[1])
+					_cache[key] = out
+					return out
+				var id := WorkerThreadPool.add_task(func() -> void: img.resize(side, side, Image.INTERPOLATE_LANCZOS), false, "gear plate")
+				_tasks[key] = [id, img]
+				return null
 			img.resize(side, side, Image.INTERPOLATE_LANCZOS)
 			out = ImageTexture.create_from_image(img)
 	_cache[key] = out
