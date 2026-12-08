@@ -1653,7 +1653,7 @@ const BUILDINGS := {
 	"horse_breeder": {
 		"name": "Horse Breeder", "hp": 500, "armor": 1, "cost": 100, "time": 25.0, "size": Vector2i(4, 3),
 		"supply": 0, "sight": 6, "trains": ["horse"], "faction": "crown",
-		"about": "Sells horses: HORSE trains one (40 gold, 15 s; no supply). Horses are what cavalry, guns and wagons need. RALLY sends new horses somewhere (a Barracks or Foundry). Unlocks Horsemen and researches the CAVALRY CHARGE (after a gallop a rider's next sabre blow hits double, 2.2 times on light units). Build as many as you like, anywhere.",
+		"about": "Sells horses: HORSE trains one (40 gold, 15 s; no supply). Horses are what cavalry, guns and wagons need. New horses wait INSIDE it, in the paddock; whoever comes for one (a hauler, a gun crewman, a rider) takes it out at the side he reaches. RALLY sends new horses out somewhere (a Barracks or Foundry). Unlocks Horsemen and researches the CAVALRY CHARGE (after a gallop a rider's next sabre blow hits double, 2.2 times on light units). Build as many as you like, anywhere.",
 	},
 	"church": {
 		"name": "Church", "hp": 900, "armor": 2, "cost": 150, "time": 35.0, "size": Vector2i(3, 3),

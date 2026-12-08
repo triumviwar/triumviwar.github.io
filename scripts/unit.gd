@@ -411,6 +411,13 @@ var _into_t := 0.0
 var hitch_p := Vector2.INF       # (a horse) its spot beside that building, where it stands hitched for its recruit or gun (INF: not hitched)
 var _hitch_t := 0.0
 var graze_at := Vector2.INF      # (a horse) where it was left: it grazes round here
+var stable: Building = null      # (a horse) the Horse Breeder it stands inside (breeder-horses: hidden in the paddock, order "stabled")
+
+
+## (a horse) inside a Horse Breeder: hidden in its paddock (the host knows the breeder; an online guest or a replay only
+## sees the order "stabled").
+func in_stable() -> bool:
+	return stable != null or order == "stabled"
 var _graze_goal := Vector2.INF
 var _graze_t := 0.0
 var _steal_t := 0.0
@@ -3756,6 +3763,10 @@ func _tick_unit(delta: float) -> void:
 		_process_flash(delta)
 	if off_field:
 		return
+	if (stable != null or order == "stabled") and not dead:
+		BreederHorses.tick(game, self, delta)     # (a horse inside its Horse Breeder: scripts/breeder_horses.gd)
+		if stable != null or dead:
+			return
 	if not dead and work != "":
 		_work_sound(delta)
 	cross_t = maxf(cross_t - delta, 0.0)
@@ -6504,10 +6515,12 @@ func _haul_horses(site: Building, delta: float) -> Vector2:
 				take_reins(h)               # (the leash: he now leads it; the claim is lifted)
 				want.erase(h)
 				return Vector2.ZERO
+			if h.stable != null:
+				bd = BreederHorses.dist(h, position)     # (inside its breeder: he goes to its edge, the horse comes out to him)
 			if _haul_stuck(bd, delta) == 2:
 				h._snap_to_leader(position)  # (cannot get to it: the horse is brought to his side)
 				return Vector2.ZERO
-			return _walk_to(h.position, delta)
+			return _walk_to(BreederHorses.goal(game, h, position), delta)
 		"deliver":
 			var goal_e: Entity = null
 			var pick: Unit = null
@@ -8731,7 +8744,7 @@ func _lead_run(delta: float) -> Vector2:
 		path = PackedVector2Array()
 		_face_reins(h, 1.0)
 		return Vector2.ZERO
-	return _walk_to(h.position, delta)
+	return _walk_to(BreederHorses.goal(game, h, position), delta)
 
 
 ## Taking the reins: he turns to the horse's head, the horse turns its head to him.
@@ -8936,7 +8949,7 @@ func _mount_run(delta: float) -> Vector2:
 			_mount_face = side_on(Vector2(1.0 if position.x <= h.position.x else -1.0, hf.y))
 		facing = _mount_face
 		return Vector2.ZERO
-	return _walk_to(h.position, delta)
+	return _walk_to(BreederHorses.goal(game, h, position), delta)
 
 
 ## On the horse: he becomes the mounted unit (Defs.MOUNTS), riding that horse's coat.
@@ -9235,6 +9248,8 @@ func _horse_tick(delta: float, want: Vector2) -> Vector2:
 	if order == "move":
 		graze_at = order_point
 		_graze_goal = Vector2.INF
+		if not has_meta("placed"):
+			set_meta("placed", true)     # (sent somewhere on purpose: a rally, MOVE; it doesn't go back into a breeder by itself)
 		return want
 	if claimed != null and is_instance_valid(claimed) and not claimed.dead and claimed.is_coming_for(self):
 		return Vector2.ZERO          # stands still for the man coming to take it
@@ -9322,6 +9337,8 @@ var _lead_last := Vector2.ZERO
 
 ## Put a led horse back beside its leader on the nearest clear spot.
 func _snap_to_leader(goal: Vector2) -> void:
+	if stable != null:
+		BreederHorses.leave(game, self)       # (brought out of its breeder to him: no longer inside)
 	var best := Vector2.INF
 	for r in [0.0, 20.0, 36.0, 52.0, 72.0]:
 		for k in 8:
@@ -9413,7 +9430,7 @@ func _unhitch() -> void:
 
 ## A horse hitched for a recruit can't be hurt or taken (it was safe inside the building before).
 func untouchable() -> bool:
-	return (hitch_p != Vector2.INF and into != null) or super()
+	return (hitch_p != Vector2.INF and into != null) or stable != null or super()
 
 
 ## Taken for a recruit or a gun at this building: it walks over and stands hitched beside it
@@ -9685,7 +9702,7 @@ func _wait_horse() -> void:
 	var h: Unit = game.reserved_horse(team, horse_rid)
 	if h:
 		# (with haulers about the horse is brought to him: he gets on once it stands beside him)
-		if horse_free_for(h, self) and (h.position.distance_to(position) < 100.0 or not game.hauler_serves_rid(team, horse_rid)):
+		if horse_free_for(h, self) and (BreederHorses.dist(h, position) < 100.0 or not game.hauler_serves_rid(team, horse_rid)):
 			_res_walk = false
 			cmd_mount(h, {"o": "amove", "p": rally_after} if rally_after != Vector2.INF else {})
 		return
