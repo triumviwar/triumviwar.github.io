@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.411": ["Les chevaux attendent dans l'Élevage : les nouveaux restent dans l'enclos (la carte les compte) et sortent à côté de celui qui vient en chercher un, du côté qu'il peut atteindre, donc un élevage entouré de bâtiments fonctionne encore. Clic droit sur l'élevage avec des soldats pour prendre des chevaux ; les chevaux libres près de lui rentrent seuls."],
 	"0.38.410": ["Les plans de bâtiments sont des fantômes : un bâtiment placé qu'aucun bâtisseur n'a encore atteint apparaît comme une image transparente du bâtiment fini, et les unités le traversent. Il devient un chantier solide quand le bâtisseur commence. Les sauvegardes gardent les tâches de construction de chaque ouvrier."],
 	"0.38.409": ["Les Lanceurs de filets ne retiennent plus les gros : la Mère de la Couvée, les pères, la Brute, le Pendule, un grand Serpent de laiton (8 engrenages ou plus) et toute machine massive. Le filet ne fait que les blesser un peu."],
 	"0.38.408": ["L'ordinateur de la Couvée ne fait plus de va-et-vient en défense (sortie, retour vers la Mère, nouvelle sortie toutes les quelques secondes) : après un repli il attend un net avantage. Les servants ne comptent plus comme armée dans le journal."],

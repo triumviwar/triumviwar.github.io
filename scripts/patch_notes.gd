@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.411", "items": [
+		"Horses wait inside the Horse Breeder: new horses stay in its paddock (the card counts them) and come out beside whoever comes for one, on whichever side he can reach, so a breeder boxed in by buildings still works. Right-click the breeder with soldiers to take horses; loose horses near a breeder walk back in.",
+	]},
 	{"v": "0.38.410", "items": [
 		"Building plans are ghosts: a placed building no builder has reached yet shows as a see-through picture of the finished building, and units walk through it. It turns solid, as a building site, when the builder starts. Saves keep each worker's building jobs.",
 	]},
