@@ -471,6 +471,13 @@ static func _joins(regions: Array, linked: Dictionary) -> bool:
 
 # ------------------------------------------------------------------ the Brood's leaders (rules version 6)
 
+## A Sire leads the Brood's biggest army on a frontier once it is worth LEAD_AT (from season LEAD_FROM), and leaves it
+## when it falls under LEAD_LEAVE (lower, so it does not flip every season).
+const LEAD_AT := 1500
+const LEAD_LEAVE := 900
+const LEAD_FROM := 8
+
+
 ## One order for the Brood's Mother and Sires, or {}: a missing Sire hatched at the Mother, a Sire leaving an army back
 ## home, a Sire leading the big march, a Sire grown, a free Sire walked to where the Brood gathers its armies.
 static func _leaders_one(w: WWWar, f: String, st: Dictionary) -> Dictionary:
@@ -496,7 +503,7 @@ static func _leaders_one(w: WWWar, f: String, st: Dictionary) -> Dictionary:
 		# leading: it comes home when its army is no longer the big march
 		if aid != "":
 			var a := w.army(aid)
-			if not a.is_empty() and w.army_value(a) < w.numf("AI_MARCH") * 0.6 and w.unlead_problem(lid) == "":
+			if not a.is_empty() and w.army_value(a) < LEAD_LEAVE and w.unlead_problem(lid) == "":
 				w.unlead(lid)
 				return {"kind": "leader", "what": "unlead", "leader": lid}
 			continue
@@ -506,10 +513,10 @@ static func _leaders_one(w: WWWar, f: String, st: Dictionary) -> Dictionary:
 				return {"kind": "leader", "what": "grow", "leader": lid}
 			continue
 		# THE OWNER'S OPTION: a Sire leads the big march (only while another fighting Sire stays free to hatch)
-		if season >= int(w.numf("AI_MARCH_FROM")) and w.leaders_leading_any(f).is_empty():
+		if season >= LEAD_FROM and w.leaders_leading_any(f).is_empty() and _frontier(w, String(l["at"]), f):
 			var others: Array = w.leaders_of(f).filter(func(x) -> bool: return String(x["id"]) != lid and String(x["kind"]) != "mother" and String(x.get("army", "")) == "")
 			for a in w.armies_at(String(l["at"]), f):
-				if w.army_value(a) >= w.numf("AI_MARCH") and w.army_value(a) >= big and not others.is_empty() and w.lead_problem(lid, String(a["id"])) == "":
+				if w.army_value(a) >= LEAD_AT and w.army_value(a) >= big and not others.is_empty() and w.lead_problem(lid, String(a["id"])) == "":
 					w.lead(lid, String(a["id"]))
 					return {"kind": "leader", "what": "lead", "leader": lid, "army": String(a["id"])}
 		# grow: one more regiment a season and the new kinds
