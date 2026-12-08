@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.410", "items": [
+		"Building plans are ghosts: a placed building no builder has reached yet shows as a see-through picture of the finished building, and units walk through it. It turns solid, as a building site, when the builder starts. Saves keep each worker's building jobs.",
+	]},
 	{"v": "0.38.409", "items": [
 		"Netters no longer net the big ones: the Brood Mother, the fathers, the Brute, the Pendulum, a big Brass Serpent (8 gears or more) and every massive machine. A net on them only hurts a little.",
 	]},

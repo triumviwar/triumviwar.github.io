@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.410": ["I progetti di edifici sono fantasmi: un edificio piazzato che nessun costruttore ha ancora raggiunto appare come un'immagine trasparente dell'edificio finito, e le unità lo attraversano. Diventa un cantiere solido quando il costruttore inizia. I salvataggi conservano gli incarichi di costruzione di ogni lavoratore."],
 	"0.38.409": ["I Lanciareti non intrappolano più i grandi: la Madre della Covata, i padri, il Bruto, il Pendolo, un grande Serpente d'ottone (8 ingranaggi o più) e ogni macchina massiccia. La rete li ferisce solo un po'."],
 	"0.38.408": ["Il computer della Covata non fa più avanti e indietro in difesa (esce, torna dalla Madre, riesce ogni pochi secondi): dopo una ritirata aspetta un chiaro vantaggio. Gli aiutanti d'artiglieria non contano più come esercito nel registro."],
 	"0.38.407": ["I portatori con un barile accanto a un carro della polvere pieno lo portano al carro più vicino che ha spazio, invece di restare fermi."],
