@@ -8,6 +8,12 @@ does with every number, how the computer wars came out, and the choices the owne
 
 ## In short
 
+SINCE 2026-12-08 (rules version 6, the section "Stage 1b and the owner's notes" at the end): the Brood's Mother and
+Sires WALK THE MAP and its creatures hatch where they stand (a Sire may lead an army, and its creatures wait meanwhile);
+a Clockwork region CUT OFF from Nuremberg and every Mainspring earns 40%, builds at half speed and raises no soldiers;
+the panels and the map show THE RTS's OWN ICONS; and stage 1b's start lands even out the computer wars. Older wars
+keep their rules.
+
 - Every region now has a SETTLEMENT (a village, a town, a city, a great city; the Brood's are swamps) with BUILDING
   SLOTS, one more than its size.
 - Each side has its own BUILDING CHAINS: three tiers each (Farms, Estates, Great Estates...), built over seasons, one
@@ -274,6 +280,10 @@ three-side war toward the Brood, which was not measured again on top of it.
 
 ## Icons: the ChatGPT prompts for the painted sheets
 
+(Since 2026-12-08 the panels and the map show the RTS's own card icons for every settlement, building, regiment and
+Brood leader that has one: `WWIcons.RTS`. The sheets below are now needed only for what the match has no icon for: the
+Crown's Market and Harbour, the Clockwork's Trade Post, the Brood's Egg Bed, and the panel signs.)
+
 The code icons are stand-ins (clean, sharp at any size). For the final art, one request each; every request stands
 alone (no more than 3 reference pictures each: attach `docs/shots/world_war_revamp/pc_11_icon_sheet.png` as the
 layout reference, and the side's own art as named). Each sheet: a 4 x 3 grid of square icons, 256 px each, on a
@@ -358,10 +368,123 @@ plain dark background, no text.
   WWMap; WWMap.layered stops its own army discs and building letters).
 - A human-played war was not measured: a player who builds and grows well will out-earn the computers.
 
-## The owner's notes for the next stage (2026-12-06, 20:57)
+## The owner's notes (2026-12-06, 20:57), as he gave them
 
-To build when the job resumes (keep each faction's own feel on the war map):
 1. **The Brood's leaders walk the map.** Every Sire (Tyrant, Venom, Storm and any other father, not only the Tyrant) and the Brood Mother are pieces on the map that march like armies; the Brood's new armies hatch where they stand, not from buildings.
    - Option (owner): a Sire can be sent off to command an attack, leading an army in the field; while it is away from the Mother, the creatures that Sire fathers can't be hatched (its line waits until it comes back), as in the RTS where a father must be near the Queen.
 2. **The Clockwork needs a continuous connection.** Its regions only work properly (income, recruitment) while they are linked in an unbroken chain of Clockwork land, like its gear links in the RTS; a cut chain stalls the regions beyond the break.
 3. **Use the RTS icons.** The World War UI should show the same unit and building icons as the real-time game (the command card's portraits and building icons), not new stand-ins.
+
+## Stage 1b and the owner's notes (built 2026-12-08)
+
+Two new rules versions. A war keeps the version it was started with, so nothing changes under a war already going.
+- RULES VERSION 5 = STAGE 1B: the start lands below (WWRules.V4 keeps a version-4 war as it was).
+- RULES VERSION 6 = THE OWNER'S NOTES: the Brood's leaders and the Clockwork's chain (WWRules.V5 keeps a version-5 war
+  without them). New wars are version 6.
+
+### Stage 1b: the start lands (measured with 100-war simulations before the notes were built)
+
+On rules version 4, 100 wars a setup: three sides the Crown 12, the Clockwork 29, the Brood 59; the Crown v the
+Clockwork 40-60; the Crown v the Brood 61-39; the Clockwork v the Brood 71-29. Tried in 48-war arms, one change at a
+time, and kept:
+| change | why | before -> after (48 wars) |
+| --- | --- | --- |
+| Three sides: the Crown also starts with RIO and VIRGINIA, each with a Palisade (START_THIRD, START_KIT) | the Crown, squeezed between the other two in Europe, gets a foothold in the Americas that also stands between the Brood and the free land it ran through | Crown / Clockwork / Brood 4 / 15 / 29 with Rio alone, 10 / 17 / 21 with both |
+| The Crown v the Brood: the Brood also starts with RIO (START_TWO) | the Brood's corner of the Americas was too small against the Crown's Europe | 23-25 (was 61-39 on 100) |
+| The Clockwork v the Brood: the absent Crown's homeland stands as strong free cities, x2.5 militia (ABSENT_GUARD, as the absent Clockwork's already did, x3) | the Clockwork walked through an empty Italy and France for free | 29-19 (was 71-29 on 100) |
+Tried and not kept: Palisades at Lisbon and Milan (4 / 11 / 33), the Brood weaker everywhere (5 / 12 / 31), the Brood
+stronger against the Crown one on one (x1.4: 28-20, x1.5: 18-30, too swingy), Rio and Minas for the Brood against the
+Clockwork (12-36).
+
+### The Brood's leaders (rules version 6)
+
+- THE PIECES: the Brood Mother and the Tyrant and Venom Sires stand at the Amazon when the war begins; the Storm Sire
+  is HATCHED at the Mother later (300 gold), and so is a Sire that was killed. One of each kind. On the map each is a
+  disc with its RTS portrait beside the region's settlement, its size as pips, a gold ring while it may still walk;
+  a Sire leading an army rides on the army's banner.
+- THEY WALK: a free leader walks like an army (two steps a season), but only through the Brood's own land with no
+  enemy army in it. WALK on its line in the region panel lights the regions it can reach and draws the route.
+- THE BROOD HATCHES WHERE THEY STAND: no building raises the Brood's regiments any more; the Mother hatches Raptors,
+  the Tyrant Sire Raptors and Brutes, the Venom Sire Spitters, the Storm Sire Storm Challengers (a new regiment, 2 for
+  300). A leader hatches as many regiments a season as its size (1-3). GROW (400 gold, 2 seasons; then 700, 3): the
+  second size brings the new kinds (Tyrant and Venom Challengers), the third 15% cheaper. The rooted Tyrant and Venom
+  Sire chains are gone from the building browser in these wars; the Amazon starts with a Rootmaw and an Egg Bed.
+- THE OWNER'S OPTION, A SIRE LEADS AN ARMY: on an army's box, "<SIRE> LEADS IT" (the Sire must stand in the army's
+  region). The army fights at +15%; the Sire walks with it; its creatures can't be hatched anywhere while it leads
+  (the panel says why: "Its Sire is away leading an army"). THE SIRE STAYS HERE takes it out again, only in the Brood's
+  own land. The army destroyed = the Sire dies with it. The Mother never leads.
+- DANGER: a Sire standing free adds 200 to its region's guard, but dies if the region falls. The Brood Mother's region
+  IS the Brood's capital: she can walk (the capital goes with her), but the season she walks her capital's guard is
+  not there (she has not rooted), and if her region falls the Brood is broken, as before.
+- THE COMPUTER: hatches a missing Tyrant or Venom Sire at once (when it has 450 gold), the Storm Sire from season 8;
+  walks its Sires to the safe frontier region nearest the enemy where its armies gather; grows them from season 6
+  (the Mother from season 10); from season 8 sends a Sire to lead its biggest frontier army once it is worth 1,500
+  (only while another fighting Sire stays free to hatch), and takes it back when that army falls under 900. The
+  Mother stays home.
+
+### The Clockwork's chain (rules version 6)
+
+- A Clockwork region is LINKED while an unbroken chain of Clockwork land (land borders, not the sea) joins it to
+  Nuremberg or to a region with a MAINSPRING (any tier: each is a source of its own).
+- CUT OFF: its income x0.4, a construction there goes on only every other season, and no soldiers are raised there.
+- SHOWN: a red broken-gear mark on the map over every cut region; the region panel says in red what is wrong and how to
+  mend it ("Take back a region between, or build a Mainspring here"), a linked region says it runs in full; the
+  RAISE SOLDIERS lines say "none while this region is cut off"; the turn summary lists the cut regions; the season's
+  report says which regions are cut off.
+- THE COMPUTER: builds a Mainspring first in a cut region; when it attacks it takes land that joins its chain by land
+  (a region it could not link scores 2.5 less) and prefers a region that joins a cut piece back (+2).
+
+### The RTS icons
+
+`WWIcons.RTS` maps every world-war id to its command-card icon in the match (the same files and the same lookup as the
+HUD: the faction's own folder first, then the shared icons, then the stand-ins and the Clockwork's code-drawn pieces),
+tinted in the side's colour (TeamIcon). Settlements: Town Hall, Clocktower, Brood Mother. Buildings: Farm, Barracks,
+Horse Breeder, Foundry, Wall, Church, Cog Press, Light Works, Heavy Works, Ratchet Turret, Regulator, Mainspring,
+Rootmaw, Mound Turtle, Mist Toad. Regiments: their unit's portrait. Leaders: Brood Mother, Tyrannosaur,
+Dilophosaurus, Pterodactyl. They show everywhere WWIcons draws: the region panel, the slots, the building browser,
+the settlements and buildings on the map, the turn summary, the leader pieces. Ids with no RTS counterpart keep their
+drawn glyph: the Crown's Market and Harbour, the Clockwork's Trade Post, the Brood's Egg Bed, and the panel signs
+(gold, unrest, defence...).
+
+### The computer wars on the final rules (rules version 6), 100 wars a setup, seeds 1000-1099
+
+{RESULTS}
+
+### Tests and pictures
+
+- tools/test_world_war.gd: 31 new checks (leaders 20, chain 9, icons 2: the start, hatching where they stand, walking
+  only in own land, leading +15% and the line waiting, saving a led army, a Sire falling with its army or its region,
+  hatching a new one, growing, the Mother's walk moving the capital, a version-5 war without leaders; a cut region at
+  40%, no soldiers, half-speed work, the summary, the computer's Mainspring, a Mainspring joining it back, a version-5
+  war without the chain; every icon found). All pass. One check, "no skirmish CONTINUE save is left by the battle",
+  fails while ANOTHER agent's game runs at the same moment: every Godot on this machine shares the user folder
+  (Pocket RTS/autosave.json), so a skirmish test elsewhere writes the file the world war test looks for. Not a fault
+  of the world war.
+- NOT RUN: tools/test_online.sh ww (the online world war end to end) needs a host and a guest game at once, and this
+  job ran only one game at a time on the shared machine. The new orders (a leader's walk, lead, leave, grow, hatch)
+  go through the same host path as every other order (WWPage.remote_order); worth one run before release.
+- Pictures, computer (1280x720) and phone held sideways (1600x720), by tools/shot_ww_revamp2.gd:
+  docs/shots/world_war/revamp2/ `<pc|mobile>_1_brood_leaders_panel`, `_2_sire_walk_range`,
+  `_3_sire_hatches_where_it_stands`, `_4_army_led_by_a_sire`, `_5_summary_cut_off`, `_6_cut_off_panel`,
+  `_7_browser_rts_icons` (.jpg).
+
+### Claude's choices (for the owner to confirm), the owner's notes
+
+16. START LANDS (stage 1b): Rio and Virginia for the Crown with Palisades in a three-side war; Rio for the Brood
+    against the Crown; the absent Crown's homeland guarded x2.5. Measured, one change at a time.
+17. THE BROOD MOTHER WALKS TOO (the note says "the Sires and the Mother are pieces"), and her region is the capital.
+    The computer keeps her home; a player who walks her risks the war on it.
+18. A LEADER HATCHES AS MANY REGIMENTS A SEASON AS ITS SIZE (1-3), as a building's tiers did; GROW costs 400 / 700
+    gold and 2 / 3 seasons; the Storm Sire and a killed Sire are hatched at the Mother for 300.
+19. A SIRE LEADING AN ARMY: +15% strength (the creatures fight better with their father), its line waits, it dies
+    with the army, it can leave the army only in the Brood's land. In FIGHT IT the Sire is not on the field (the army
+    is exactly its units); it could be added later.
+20. A FREE SIRE GUARDS ITS GROUND (+200) and dies if the region falls: walking it to the front is a real risk.
+21. THE ROOTED SIRE CHAINS ARE GONE from the Brood's buildings in these wars (the Sires walk instead); the Brood keeps
+    its Rootmaws, Egg Beds, Mound Turtles and Mist Toads, and the Amazon starts with an Egg Bed in the Sires' slots.
+22. THE CHAIN IS BY LAND ONLY (a sea lane does not carry it) and A MAINSPRING IS A SOURCE OF ITS OWN, so an overseas
+    Clockwork colony can work properly with one.
+23. CUT OFF = 40% of the gold, half-speed work, no soldiers; its own guard, its walls and the armies in it are not
+    touched (a cut region still defends itself).
+24. THE ICONS: the RTS's card icons wherever there is one; the drawn glyphs stay for the few ids the match doesn't
+    have (Market, Harbour, Trade Post, Egg Bed, the panel signs).
