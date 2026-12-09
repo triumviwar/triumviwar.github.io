@@ -1,0 +1,143 @@
+# SWIFT DARTS (cw-dart, the owner 2026-12-09; scripts/swift_dart.gd, docs/cw_dart.md): the Clock Aviary's research, the
+# Spring Ballista's LOAD / THROW / UNLOAD / AUTO DART. Terms as before: Swift = Cuco, Spring Ballista = Balista de Mola /
+# Balista de Resorte, Clock Aviary = Casa do Cuco / Casa del Cuco, Heavy Works = Oficina Pesada / Taller Pesado.
+
+> Swift Darts
+pt Dardos de Cuco
+es Dardos de Cuco
+
+> SWIFT DARTS
+pt DARDOS DE CUCO
+es DARDOS DE CUCO
+
+> The Swifts' wings fold flat and a striker goes in the beak: a Spring Ballista can LOAD DART (a Swift flies to it and lies in its bow) and THROW DART, flinging the Swift like a bolt. It bursts where it lands and hurts every enemy close by, light units most; the Swift is spent. Needs a Heavy Works.
+pt As asas dos Cucos se dobram rente ao corpo e um percussor vai no bico: uma Balista de Mola pode CARREGAR DARDO (um Cuco voa até ela e se deita no arco) e LANÇAR DARDO, arremessando o Cuco como um virote. Ele explode onde cai e fere todos os inimigos por perto, mais as unidades leves; o Cuco é gasto. Precisa de uma Oficina Pesada.
+es Las alas de los Cucos se pliegan contra el cuerpo y un percutor va en el pico: una Balista de Resorte puede CARGAR DARDO (un Cuco vuela hasta ella y se tiende en el arco) y LANZAR DARDO, arrojando el Cuco como un virote. Estalla donde cae y daña a todos los enemigos cercanos, más a las unidades ligeras; el Cuco se gasta. Necesita un Taller Pesado.
+
+> LOAD DART
+pt CARREGAR DARDO
+es CARGAR DARDO
+
+> THROW DART
+pt LANÇAR DARDO
+es LANZAR DARDO
+
+> UNLOAD DART
+pt SOLTAR DARDO
+es SOLTAR DARDO
+
+> AUTO DART
+pt DARDO AUTOMÁTICO
+es DARDO AUTOMÁTICO
+
+> Load dart
+pt Carregar dardo
+es Cargar dardo
+
+> Throw dart
+pt Lançar dardo
+es Lanzar dardo
+
+> Unload dart
+pt Soltar dardo
+es Soltar dardo
+
+> Auto dart (automatic)
+pt Dardo automático (automático)
+es Dardo automático (automático)
+
+> A Swift flies to the Spring Ballista, folds its wings and lies in its bow as a dart (one a Ballista). Swifts selected with it go first; otherwise the nearest free Swift within %d tiles comes.
+pt Um Cuco voa até a Balista de Mola, dobra as asas e se deita no arco como dardo (um por Balista). Os Cucos selecionados com ela vão primeiro; senão vem o Cuco livre mais perto, a até %d casas.
+es Un Cuco vuela hasta la Balista de Resorte, pliega las alas y se tiende en el arco como dardo (uno por Balista). Los Cucos seleccionados con ella van primero; si no, viene el Cuco libre más cercano, a hasta %d casillas.
+
+> Each Swift selected flies to your nearest Spring Ballista without a dart and lies in its bow as a dart.
+pt Cada Cuco selecionado voa até a sua Balista de Mola mais perto que não tenha dardo e se deita no arco como dardo.
+es Cada Cuco seleccionado vuela hasta tu Balista de Resorte más cercana sin dardo y se tiende en el arco como dardo.
+
+> Tap a spot within %d tiles: the spring flings the Swift beak first and it bursts where it lands, hurting every enemy within %.1f tiles (light units most, flyers half, buildings a little; never your own). The Swift is spent, and the spring must be wound again.
+pt Toque num ponto a até %d casas: a mola arremessa o Cuco de bico à frente e ele explode onde cai, ferindo todos os inimigos a até %.1f casas (mais as unidades leves, metade os voadores, pouco as construções; nunca as suas). O Cuco é gasto, e a mola precisa ser enrolada de novo.
+es Toca un punto a hasta %d casillas: el resorte arroja el Cuco con el pico por delante y estalla donde cae, dañando a todos los enemigos a hasta %.1f casillas (más a las unidades ligeras, la mitad a los voladores, poco a los edificios; nunca a las tuyas). El Cuco se gasta, y hay que tensar el resorte de nuevo.
+
+> The Swift in its bow flies out again, a Swift as before.
+pt O Cuco que está no arco sai voando de novo, um Cuco como antes.
+es El Cuco del arco sale volando de nuevo, un Cuco como antes.
+
+> On: a loaded Ballista throws its dart by itself instead of a bolt when the enemy it is shooting at stands with %d or more others on the ground round it. Press to switch it off or on.
+pt Ligado: uma Balista carregada lança o dardo sozinha em vez de um virote quando o inimigo em que atira está com %d ou mais outros em terra ao redor. Aperte para desligar ou ligar.
+es Activado: una Balista cargada lanza el dardo por sí sola en vez de un virote cuando el enemigo al que dispara está con %d o más en tierra a su alrededor. Pulsa para desactivarlo o activarlo.
+
+> A Swift flies over to be loaded.
+pt Um Cuco voa até lá para ser carregado.
+es Un Cuco vuela hasta allí para ser cargado.
+
+> Auto dart off: it throws only when you say.
+pt Dardo automático desligado: ela só lança quando você mandar.
+es Dardo automático desactivado: solo lanza cuando tú lo digas.
+
+> Auto dart on: it throws at clumps by itself.
+pt Dardo automático ligado: ela lança sozinha em grupos juntos.
+es Dardo automático activado: lanza sola contra grupos apiñados.
+
+> Only a Spring Ballista throws darts.
+pt Só uma Balista de Mola lança dardos.
+es Solo una Balista de Resorte lanza dardos.
+
+> Research SWIFT DARTS at a Clock Aviary first.
+pt Pesquise DARDOS DE CUCO numa Casa do Cuco primeiro.
+es Investiga DARDOS DE CUCO en una Casa del Cuco primero.
+
+> A dart is loaded already.
+pt Já há um dardo carregado.
+es Ya hay un dardo cargado.
+
+> A Swift is on its way to it.
+pt Um Cuco já está a caminho.
+es Un Cuco ya va de camino.
+
+> No dart loaded: press LOAD DART and a Swift flies to it.
+pt Nenhum dardo carregado: aperte CARREGAR DARDO e um Cuco voa até ela.
+es Ningún dardo cargado: pulsa CARGAR DARDO y un Cuco vuela hasta ella.
+
+> Select a Spring Ballista or a Swift.
+pt Selecione uma Balista de Mola ou um Cuco.
+es Selecciona una Balista de Resorte o un Cuco.
+
+> No Spring Ballista to load.
+pt Nenhuma Balista de Mola para carregar.
+es Ninguna Balista de Resorte que cargar.
+
+> No free Swift within %d tiles: make one at a Clock Aviary.
+pt Nenhum Cuco livre a até %d casas: faça um numa Casa do Cuco.
+es Ningún Cuco libre a hasta %d casillas: haz uno en una Casa del Cuco.
+
+> The Swift can't reach the Spring Ballista.
+pt O Cuco não consegue chegar à Balista de Mola.
+es El Cuco no puede llegar a la Balista de Resorte.
+
+> It is loaded as a dart in a Spring Ballista.
+pt Está carregado como dardo numa Balista de Mola.
+es Está cargado como dardo en una Balista de Resorte.
+
+> dart loaded
+pt dardo carregado
+es dardo cargado
+
+> Tap where to THROW THE DART (it bursts where it lands)
+pt Toque onde LANÇAR O DARDO (ele explode onde cai)
+es Toca dónde LANZAR EL DARDO (estalla donde cae)
+
+> Click where to THROW THE DART (it bursts where it lands)
+pt Clique onde LANÇAR O DARDO (ele explode onde cai)
+es Haz clic dónde LANZAR EL DARDO (estalla donde cae)
+
+> A Swift dart lies in its bow.
+pt Um dardo de Cuco está no arco.
+es Un dardo de Cuco está en el arco.
+
+> Flying to a Spring Ballista to be loaded as a dart.
+pt Voando até uma Balista de Mola para ser carregado como dardo.
+es Volando hasta una Balista de Resorte para ser cargado como dardo.
+
+> LOAD DART: a Spring Ballista can throw it.
+pt CARREGAR DARDO: uma Balista de Mola pode lançá-lo.
+es CARGAR DARDO: una Balista de Resorte puede lanzarlo.
