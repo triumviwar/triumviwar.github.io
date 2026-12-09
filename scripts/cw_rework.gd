@@ -233,7 +233,7 @@ static func _wall_between(g: Game, t: int, a: Vector2, b: Vector2) -> bool:
 # ------------------------------------------------------------------ 2b. the Netter
 
 static func is_fast(o: Unit) -> bool:
-	return float(o.d.get("speed", 0.0)) >= float(NET_JOB["fast"]) and not o.is_worker()
+	return float(o.d.get("speed", 0.0)) >= float(NET_JOB["fast"]) and not o.is_worker() and not bool(o.d.get("air", false))      # (ground runners: riders, Raptors; a flyer brought down is held the usual time)
 
 
 ## How long a net holds unit o (Netter.catch).
@@ -259,7 +259,7 @@ static func net_spread(o: Unit) -> Unit:
 	for o2 in g.units_near(o.position, bd + 20.0):
 		if o2 == o or o2.dead or o2.off_field or o2.is_air() or o2.team != o.team or o2.untouchable():
 			continue
-		if o2.net_t > 0.3 or Netter.too_big(o2) or o2.aboard != null:
+		if o2.net_t > 0.3 or Netter.too_big(o2) or o2.aboard != null or o2.is_worker():
 			continue
 		var dd: float = o2.position.distance_to(o.position) - o2.radius
 		if dd < bd:
@@ -544,60 +544,3 @@ static func army_pendulum(ai, cap: int, pends: int) -> int:
 	if ai.game.tension(ai.team) >= float(ARMY["pend_tension"]) and ai._gold() >= int(ARMY["pend_cogs"]):
 		return maxi(cap, pends + 1)
 	return cap
-
-
-# ------------------------------------------------------------------ the computer: a careful counter against the Brood
-## (the coordinator, the owner's game 2026-12-09: after its defence killed 1,515 the Clockwork counter-attacked with 2,550
-## against "the 463 it had seen alive lately", headed for the Brood Mother deep in her base, ran down off its gears, met
-## the whole Brood army (2,160) and came home with 1,455 having killed 145.) Switch `cwrwcounter:off`. Against the Brood the
-## COUNTER-PUSH (AICwArmy._counter_ok) also needs: worth COUNTER["peak_k"] times the biggest Brood army it has seen in the
-## last COUNTER["peak_t"] s (the wave that just died was that army: the Brood hatches it again in under a minute), and a
-## goal OUT of her base: a rooted Rootmaw or Mound Turtle seen at least COUNTER["away"] px from the Brood Mother (else the
-## counter would walk into her nest). Without them it waits for the ordinary push rule (clearly ahead).
-const COUNTER := {"peak_k": 1.25, "peak_t": 180.0, "away": 700.0}
-
-
-static func counter_on() -> bool:
-	on()
-	if not _sw.has("counter"):
-		_sw["counter"] = bool(_sw[""]) and not OS.get_cmdline_user_args().has("cwrwcounter:off")
-	return bool(_sw["counter"])
-
-
-## Every army think (AICwArmy._held_note): the biggest enemy army the push remembers, kept COUNTER["peak_t"] s.
-static func note_peak(army) -> void:
-	if not counter_on() or army.ai.push == null:
-		return
-	var g: Game = army.game
-	var v: float = army.ai.push.foe_mem()
-	var pk: float = float(army.get_meta("cwrw_peak", 0.0))
-	if v >= pk or g.clock - float(army.get_meta("cwrw_peak_t", -999.0)) > float(COUNTER["peak_t"]):
-		army.set_meta("cwrw_peak", v)
-		army.set_meta("cwrw_peak_t", g.clock)
-
-
-## AICwArmy._counter_ok against the Brood: should the counter wait? (and says why)
-static func counter_waits(army, mine: float) -> bool:
-	if not counter_on() or army.ai.push == null:
-		return false
-	var g: Game = army.game
-	var peak: float = float(army.get_meta("cwrw_peak", 0.0))
-	if mine < peak * float(COUNTER["peak_k"]):
-		army.say("no counter: worth %d, the Brood's army was %d a moment ago and hatches again fast (it goes at %d)" % [int(mine), int(peak), int(peak * float(COUNTER["peak_k"]))], "cwrwpeak", 30.0)
-		g.stat_add(army.ai.team, "cwrw_counter_held", 1)
-		return true
-	var mother: Vector2 = Vector2.INF
-	for id in army.ai.push._brood_seen:
-		var e: Dictionary = army.ai.push._brood_seen[id]
-		if e["kind"] == "brood_mother":
-			mother = e["p"]
-	if mother == Vector2.INF:
-		return false
-	for id in army.ai.push._brood_seen:
-		var e2: Dictionary = army.ai.push._brood_seen[id]
-		if (e2["kind"] == "rootmaw" or e2["kind"] == "mound_turtle") and is_instance_valid(e2["u"]) and not e2["u"].dead \
-				and (e2["p"] as Vector2).distance_to(mother) >= float(COUNTER["away"]):
-			return false
-	army.say("no counter: nothing of the Brood's seen outside her base, and her nest is no place for it", "cwrwnest", 30.0)
-	g.stat_add(army.ai.team, "cwrw_counter_held", 1)
-	return true

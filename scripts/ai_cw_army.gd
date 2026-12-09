@@ -271,7 +271,6 @@ func _wave_at_door() -> bool:
 
 
 func _held_note() -> void:
-	CwRework.note_peak(self)       # (clockwork-rework: the biggest enemy army seen lately, for the counter)
 	var vk := float(game.stats[team]["value_killed"])
 	if phase == "defend":
 		if _def_vk < 0.0:
@@ -297,8 +296,6 @@ func _counter_ok(mine: float) -> bool:
 	var tab: Array = TABLES.get("clockwork" if wkm else "brood", [])
 	if mine < maxf(maxf(COUNTER_MIN, seen * COUNTER_K), table_at(tab, game.clock) * COUNTER_TAB):
 		return false
-	if game.faction_of(foe) == "brood" and CwRework.counter_waits(self, mine):
-		return false          # (clockwork-rework: the counter against the Brood counts its last army, and not into her nest)
 	_held_t = -999.0
 	_fail_v = 0.0
 	counters += 1
