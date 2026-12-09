@@ -141,6 +141,7 @@ Key F. Cooldown 30 s. Like StarCraft's stim pack, paid in flesh instead of healt
   health) and frenzies in a fight on the HURT Raptor beside it, not the whole one (not with no fight near, never on a
   Venom Challenger, never on a Raptor at full health); [keys] Q and F on
   a Challenger's card, WORKERS keeps K on the Mother's; [switch] devour:off / frenzy:off.
+- After the final FRENZY rule: test_brood_devour (51/51), test_brood_casters and test_ai_brood pass again.
 - Run with it, all passing: test_brood_casters, test_ai_brood, test_card_text, test_pendulum_v2, test_raptor_rider_fight,
   test_stun_mark, test_sire_reach, test_brood_controls (after the Mother's key fix; it caught WORKERS losing its letter).
 - Failing, and failing the same way on main's code (checked with main's scripts in this tree): test_brood_new (2: the
