@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.438", "items": [
+		"Clockwork: five new researches (Tempered Springs, Master Keys, Tight Winding, Long Arms, Heavy Weights). The Springer lands with a stunning Spring Shock and shoots harder after it; the Netter holds fast units longer and they take more damage while caught; the Brass Serpent shields Clockwork units beside it and takes less from shots and blasts. The Ticking Owl is a slow, tougher bomber that hits buildings and tight groups. The Clockwork computer rebuilds its army before extra buildings when it is behind.",
+	]},
 	{"v": "0.38.437", "items": [
 		"Notes: new drawn idle animations are in the art folder, waiting to be put into the game: the Mortar, the Grub, the Spitter and the Brood Mother at all three stages.",
 	]},
