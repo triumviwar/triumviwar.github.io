@@ -254,3 +254,10 @@ Piece 3, right: the tower's crown, 48 pixels wide: a small iron gearbox with a b
 4. The tower always stands straight up on screen with an arm and a drop shaft to the top cog (rather than a frame leaning along the crossing): the terrain is drawn without height, so a frame along a diagonal crossing looked bent and read as a crane; upright with an arm it reads as a winding tower in every direction.
 5. The rising tower climbs with the receiving building's construction progress (up the tower, then along the arm, then down the drop).
 6. The arm and the drop shaft stay code-drawn even when the painted pieces come in (they change length with every crossing); prompt T1 paints only the repeating tower stretch, the foot and the crown.
+
+### Tests run on the branch (gear-link-tower)
+
+- tools/test_gear_links.gd: 0 failures, with the new tower checks (cogs' pitch circles touch their rings' to 0.00 px, mesh error 0.000 teeth at two moments, the rings' pitch, the top cog on the high ring, the cog's turn against its ring).
+- test_gear_mesh, test_gear_graph, test_gear_levels, test_gear_placement, test_gear_rules, test_gear_save, test_gear_unlinked, test_gear_turn, test_gear_econ, test_gear_press, test_gear_winddown: all pass. test_gear_ai: ALL PASS (the process then aborts at exit on a texture freed after the renderer: a headless teardown message, it draws no link there).
+- Drawing every state raises no error; tools/shot_gear_tower.gd also ran with stand-in painted pieces (`art=<dir>`) to check the painted path: the frame repeats up the tower, foot, crown and stub sit right.
+- test_gear_turn_match (AI matches) ran out of its 20-minute time on this crowded machine with no failure printed; not judged.
