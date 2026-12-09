@@ -115,11 +115,29 @@ Key F. Cooldown 30 s. Like StarCraft's stim pack, paid in flesh instead of healt
 9. An eaten creature is not counted as a loss to the enemy (like the Swarm Call's Raptors withering).
 10. The computer eats only young worth 50 or less, only near a fight; devours only when the meal is not wasted.
 11. Stand-in icons and no eating strip (docs/art_style_inconsistency.md); the frenzy shown as a red tint only.
-12. Keys: DEVOUR Q, FRENZY F (free on these cards; the Mother's F is MEND, so on her card DEVOUR keeps Q).
+12. Keys: DEVOUR Q, FRENZY F on the Challengers' and Sires' cards. The Brood Mother's own card was already full (with
+    DEVOUR it holds 27 commands, the alphabet has 26), so her DEVOUR is a click only, no letter (`Hud.MOTHER_NO_KEY`);
+    otherwise WORKERS lost its letter. If the owner wants a key for hers, some other command on her card must give one up.
 
 ## 7. Tests
 
-MEASURED_TESTS
+- `tools/test_brood_devour.gd` (new), all 50 checks pass: [tags] young light, mature armoured, `matarmor:off`; [devour] a
+  hurt Tyrant Challenger heals by the body (1.5 x its 70 left, capped at 45), the body leaves the harvest list, the pause,
+  the cooldown, the count; [reach] a body 260 px away is too far on foot; [air] a Storm Challenger lands on a body 120 px
+  away and eats it; [mother] the Mother and a Tyrant Sire devour, a Raptor cannot; [frenzy] the Raptor is picked before a
+  Spitter, it is gone with no body, speed x1.15 and damage x1.19 for 6.1 s from a Raptor, more from a Spitter (x1.28 /
+  x1.35 / 7.1 s), capped for a Brute (x1.40 / x1.50 / 12 s), the red tint, a bite 17.8 against 15.0, the walking speed
+  97 against 84, it wears off with its tint; [limits] no prey among a grub, a flyer and a Sire, the reason on the button,
+  the cooldown, no FRENZY for the Venom Challenger or the Mother; [ai] the computer devours when hurt (not at full
+  health) and frenzies before a fight on a Raptor (not with no fight near, never on a Venom Challenger); [keys] Q and F on
+  a Challenger's card, WORKERS keeps K on the Mother's; [switch] devour:off / frenzy:off.
+- Run with it, all passing: test_brood_casters, test_ai_brood, test_card_text, test_pendulum_v2, test_raptor_rider_fight,
+  test_stun_mark, test_sire_reach, test_brood_controls (after the Mother's key fix; it caught WORKERS losing its letter).
+- Failing, and failing the same way on main's code (checked with main's scripts in this tree): test_brood_new (2: the
+  Brutes' building bonus numbers from 0.38.425), test_charge_package (Keen Sabres words left in pt/es; a stub missing
+  `_foe`), test_ballista (3 online checks), test_content_all (the armoured Musketeer's melee strip size; the Crown rebels
+  match's index error). Godot ends most test runs with an abort at exit (code 134) on this machine, after the result line,
+  on main too.
 
 ## 8. Measured
 
