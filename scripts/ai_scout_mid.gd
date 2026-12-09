@@ -108,6 +108,7 @@ func _say(s: String) -> void:
 func report() -> Dictionary:
 	var r := n.duplicate()
 	r["calls"] = calls.duplicate()
+	r["pushes"] = push_log.duplicate()
 	r["reckon_end"] = int(reckon())
 	r["mem_end"] = int(alive())
 	return r
@@ -124,12 +125,39 @@ func tick(delta: float) -> void:
 	if foe < 0:
 		return
 	_remember()
+	_count_pushes()
 	if looks_on:
 		var src: String = game.ai_src
 		game.ai_src = "scout"
 		_trip_tick()
 		_watch_tick()
 		game.ai_src = src
+
+
+## (measuring) every push out: what it killed and lost while out, kept in
+## `push_log` [start, end, killed, lost]; read by tools/qa_match.gd in both arms.
+var _push_on := false
+var _push0 := [0.0, 0.0, 0.0]
+var push_log: Array = []
+
+
+func _out_now() -> bool:
+	if ai._attacking:
+		return true
+	var push = ai.get("push")
+	return push != null and String(push.phase) in ["march", "fight", "siege"]
+
+
+func _count_pushes() -> void:
+	var out := _out_now()
+	var k := float(game.stats[team]["value_killed"])
+	var l := float(game.stats[foe]["value_killed"])
+	if out and not _push_on:
+		_push_on = true
+		_push0 = [game.clock, k, l]
+	elif not out and _push_on:
+		_push_on = false
+		push_log.append([int(_push0[0]), int(game.clock), int(k - float(_push0[1])), int(l - float(_push0[2]))])
 
 
 func has(u) -> bool:
