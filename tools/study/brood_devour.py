@@ -13,7 +13,7 @@ import qa_matches as qm
 
 SCR = os.environ.get("BD_SCR", "/tmp/brood_devour")
 DATA = os.path.join(SCR, "data")
-ARMS = {"on": [], "off": ["devour:off", "frenzy:off", "matarmor:off"]}
+ARMS = {"on": ["rec:off"], "off": ["devour:off", "frenzy:off", "matarmor:off", "rec:off"]}      # (rec:off: no replay kept, less memory)
 END = 900
 CELLS = [("crown", 8), ("clockwork", 8)]
 
