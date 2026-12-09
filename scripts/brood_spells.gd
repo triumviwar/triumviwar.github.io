@@ -163,7 +163,7 @@ static func cast(g: Game, u: Unit, s: String) -> void:
 				var at := p + Vector2.from_angle(TAU * float(i) / float(k) + randf() * 0.3) * (u.radius + 14.0)
 				at = g.resolve_terrain(at, p, 7.0, u.team)
 				var r4 := g._add_unit("raptor", u.team, at)
-				r4.nb["sw"] = g.clock + float(d["life"])
+				r4.nb["swl"] = g.clock + float(d["life"])
 				r4.facing = (at - p).normalized()
 				BroodRoot.start_pass(g, r4)       # (out through her own footprint and her rooted creatures)
 			if seen:
@@ -220,7 +220,7 @@ static func tick_acid(g: Game, z: Dictionary, delta: float) -> void:
 ## A frightened unit falls back, a gale carries a flyer, a called Raptor withers. True: its tick is used up.
 static func unit_tick(u: Unit, delta: float) -> bool:
 	var g := u.game
-	if u.nb.has("sw") and g.clock >= float(u.nb["sw"]):
+	if u.nb.has("swl") and g.clock >= float(u.nb["swl"]):
 		if u.visible and g.view_rect.has_point(u.position):
 			g.spawn_effect("dust", u.position, 1.0).scale = Vector2(0.5, 0.5)
 		g.consume_unit(u)          # (withers away: no body, no loss)

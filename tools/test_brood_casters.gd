@@ -145,7 +145,7 @@ func _run() -> void:
 	var sup := g.supply_used(0)
 	var before := g.units.filter(func(u: Unit) -> bool: return u.team == 0 and u.kind == "raptor" and not u.dead).size()
 	BroodSpells.cast(g, q, "swarm")
-	var called := g.units.filter(func(u: Unit) -> bool: return u.team == 0 and u.kind == "raptor" and not u.dead and u.nb.has("sw"))
+	var called := g.units.filter(func(u: Unit) -> bool: return u.team == 0 and u.kind == "raptor" and not u.dead and u.nb.has("swl"))
 	check(called.size() == 6 and g.units.filter(func(u: Unit) -> bool: return u.team == 0 and u.kind == "raptor" and not u.dead).size() == before + 6, "[swarm] 6 Raptors burst out")
 	check(g.supply_used(0) == sup, "[swarm] they take no supply")
 	# ---- [bite] (stage 2: a splash)

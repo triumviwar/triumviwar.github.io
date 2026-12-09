@@ -4316,7 +4316,7 @@ func supply_used(t: int) -> int:
 	var n := 0
 	for u in units:
 		if u.team == t and not u.dead:
-			if u._k_fac == "brood" and u.nb.has("sw"):
+			if u._k_fac == "brood" and u.nb.has("swl"):
 				continue         # (a Raptor of the Mother's SWARM CALL: no supply, it withers: BroodSpells)
 			n += int(u.d["supply"])
 			if u._k_still and u.kind == BroodNew.EGG and not u.nb.has("out"):

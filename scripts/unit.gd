@@ -4036,7 +4036,7 @@ func _tick_unit(delta: float) -> void:
 		if visible and game.view_rect.has_point(position):
 			queue_redraw()       # (the shimmer and the bar)
 		return
-	if fear_t > 0.0 or gale_t > 0.0 or (_k_fac == "brood" and nb.has("sw")):
+	if fear_t > 0.0 or gale_t > 0.0 or (_k_fac == "brood" and nb.has("swl")):
 		# (brood-casters: a frightened unit falls back, a gale carries a flyer, a called Raptor withers: BroodSpells)
 		if BroodSpells.unit_tick(self, delta):
 			if not dead:
