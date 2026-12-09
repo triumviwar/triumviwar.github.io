@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.435": ["Ninhada: toda criatura madura agora é blindada (os Desafiantes Tirano e da Tempestade eram leves); os jovens continuam leves. DEVORAR (Q): os Desafiantes, os três Patriarcas e a Mãe da Ninhada comem um corpo ao lado e se curam; o corpo some para larvas e Missionários. FRENESI (F): o Desafiante Tirano come um dos próprios filhotes ao lado e corre mais rápido e morde mais forte por um tempo, mais com uma refeição maior. O computador da Ninhada usa os dois."],
 	"0.38.434": ["Arte: a ligação de penhasco do Relógio agora é uma pequena torre de engrenagens em vez de uma barra: uma engrenagem no alto engrena dente a dente com o anel de cima e outra embaixo com o anel de baixo, girando contra eles. Sobe em andaimes enquanto o prédio do outro lado é construído e quebra com a engrenagem de cima caída quando a ligação se rompe."],
 	"0.38.433": ["Correção: uma partida retomada também mantém a abertura do computador da Coroa onde estava (ele podia recomeçar a ordem de construção)."],
 	"0.38.432": ["Correção: uma partida retomada depois que o celular fechou o jogo não faz mais o computador da Engrenagem recomeçar sua abertura (ele construía Reguladores e Oficinas em vez de refazer o exército). Arte: as engrenagens dos eixos de penhasco agora têm o mesmo latão dos anéis."],

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.435": ["Camada: toda criatura madura ahora está blindada (los Desafiantes Tirano y de la Tormenta eran ligeros); las crías siguen ligeras. DEVORAR (Q): los Desafiantes, los tres Patriarcas y la Madre de la Camada comen un cuerpo a su lado y se curan; el cuerpo desaparece para larvas y Misioneros. FRENESÍ (F): el Desafiante Tirano se come a una de sus propias crías a su lado y corre más rápido y muerde más fuerte un tiempo, más con una comida mayor. La computadora de la Camada usa ambos."],
 	"0.38.434": ["Arte: el enlace de acantilado del Reloj ahora es una pequeña torre de engranajes en lugar de una barra: un engranaje arriba engrana diente a diente con el anillo de arriba y otro abajo con el anillo de abajo, girando contra ellos. Sube en andamios mientras se construye el edificio del otro lado y se parte con el engranaje de arriba caído cuando el enlace se rompe."],
 	"0.38.433": ["Corrección: una partida reanudada también mantiene la apertura del ordenador de la Corona donde estaba (podía empezar otra vez su orden de construcción)."],
 	"0.38.432": ["Corrección: una partida reanudada después de que el móvil cerrara el juego ya no hace que el ordenador del Engranaje empiece otra vez su apertura (construía Reguladores y Talleres en vez de rehacer su ejército). Arte: los engranajes de los ejes de acantilado tienen ahora el mismo latón que los anillos."],
