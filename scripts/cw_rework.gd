@@ -273,9 +273,11 @@ static func net_spread(o: Unit) -> Unit:
 ## A blow on Clockwork unit u (Unit.take_damage, before its armour): a Serpent of its side beside it takes its share.
 ## Returns what u itself still takes.
 static func soak(u: Unit, amount: float, from: Entity, blow: String) -> float:
-	if amount <= 0.0 or u._k_serp or u.is_air() or u.dead or not on("jobs"):
+	if amount <= 0.0 or u._k_serp or u.is_air() or u.dead or u.is_worker() or not on("jobs"):
 		return amount
 	var g := u.game
+	if from == null or not is_instance_valid(from) or not g.hostile(from.team, u.team):
+		return amount           # (only an enemy's blow: no source, or friendly fire, is not soaked)
 	if not g.has_meta("serpents"):
 		return amount
 	var best: Unit = null
@@ -463,3 +465,139 @@ static func ai_netter_cap(ai, cap: int) -> Array:
 	if not on("jobs") or ai_fast_seen(ai) < 4:
 		return [cap, false]
 	return [maxi(cap, NET_AI_CAP), true]
+
+
+# ------------------------------------------------------------------ the computer: the army first when behind
+## (the coordinator, from the owner's phone game 2026-12-09, Hard OPTIMAL Clockwork v Hard Brood Spitter timing on
+## Hollowfen: from 8:00 its army never recovered while its cogs went into buildings: Regulators far ahead of supply, extra
+## Regulators to join networks, 6+ Light Works, turrets; Tension banked unused.) Switch `cwrwarmy:off`.
+## From ARMY["from"] s, with its army worth under ARMY["behind"] of the biggest enemy army its side has seen lately (that
+## fades ARMY["fade"] a second, at least ARMY["min_seen"]), the Clockwork computer builds no Regulator while its supply
+## room is ARMY["room"] or more, no Ratchet Turret, no Light Works past ARMY["works"], no second Heavy Works or Clock Aviary;
+## halls, presses and Mainsprings still go up. And it makes a Pendulum more whenever its Tension and cogs allow.
+const ARMY := {"from": 360.0, "behind": 0.75, "min_seen": 600.0, "fade": 1.0, "room": 14, "works": 3,
+	"pend_tension": 150.0, "pend_cogs": 220}
+
+
+static func army_on() -> bool:
+	on()
+	if not _sw.has("army"):
+		_sw["army"] = bool(_sw[""]) and not OS.get_cmdline_user_args().has("cwrwarmy:off")
+	return bool(_sw["army"])
+
+
+## The biggest enemy army (value) the computer's side has seen lately, fading (looked at every 2 s).
+static func ai_seen_army(ai) -> float:
+	var g: Game = ai.game
+	var last := float(ai.get_meta("cwrw_seen_t", -99.0))
+	if g.clock - last < 2.0:
+		return float(ai.get_meta("cwrw_seen", 0.0))
+	var v := 0.0
+	for u in g.ai_units(ai.team):
+		if g.hostile(u.team, ai.team) and not u.dead and not u.is_worker() and u.has_attack() and g.side_sees(ai.team, u.position):
+			v += float(g.unit_value(u))
+	var old := maxf(0.0, float(ai.get_meta("cwrw_seen", 0.0)) - float(ARMY["fade"]) * (g.clock - last))
+	ai.set_meta("cwrw_seen", maxf(v, old))
+	ai.set_meta("cwrw_seen_t", g.clock)
+	return float(ai.get_meta("cwrw_seen"))
+
+
+## Is the Clockwork computer's army well under the enemy's?
+static func army_behind(ai) -> bool:
+	if not army_on() or ai.difficulty < 1 or ai.game.faction_of(ai.team) != "clockwork" or ai.game.clock < float(ARMY["from"]):
+		return false
+	var seen := ai_seen_army(ai)
+	if seen < float(ARMY["min_seen"]):
+		return false
+	return float(ai.game.army_value(ai.team)) < seen * float(ARMY["behind"])
+
+
+## AI._construct: should this building wait while the army is behind?
+static func army_first_refuses(ai, kind: String) -> bool:
+	if not army_behind(ai):
+		return false
+	var g: Game = ai.game
+	var t: int = ai.team
+	var why := ""
+	match kind:
+		Defs.CW_SUPPLY:
+			if int(g.players[t]["cap"]) - g.supply_used(t) >= int(ARMY["room"]):
+				why = "supply room"
+		Defs.CW_TURRET:
+			why = "turret"
+		Defs.CW_WORKS:
+			if ai._mine(Defs.CW_WORKS).size() >= int(ARMY["works"]):
+				why = "works"
+		Defs.CW_HEAVY, Defs.CW_AIR:
+			if not ai._mine(kind).is_empty():
+				why = "second"
+	if why != "":
+		g.stat_add(t, "cwrw_army_held", 1)
+		return true
+	return false
+
+
+## AI._produce: one Pendulum more while behind, its Tension banked and the cogs there.
+static func army_pendulum(ai, cap: int, pends: int) -> int:
+	if not army_behind(ai):
+		return cap
+	if ai.game.tension(ai.team) >= float(ARMY["pend_tension"]) and ai._gold() >= int(ARMY["pend_cogs"]):
+		return maxi(cap, pends + 1)
+	return cap
+
+
+# ------------------------------------------------------------------ the computer: a careful counter against the Brood
+## (the coordinator, the owner's game 2026-12-09: after its defence killed 1,515 the Clockwork counter-attacked with 2,550
+## against "the 463 it had seen alive lately", headed for the Brood Mother deep in her base, ran down off its gears, met
+## the whole Brood army (2,160) and came home with 1,455 having killed 145.) Switch `cwrwcounter:off`. Against the Brood the
+## COUNTER-PUSH (AICwArmy._counter_ok) also needs: worth COUNTER["peak_k"] times the biggest Brood army it has seen in the
+## last COUNTER["peak_t"] s (the wave that just died was that army: the Brood hatches it again in under a minute), and a
+## goal OUT of her base: a rooted Rootmaw or Mound Turtle seen at least COUNTER["away"] px from the Brood Mother (else the
+## counter would walk into her nest). Without them it waits for the ordinary push rule (clearly ahead).
+const COUNTER := {"peak_k": 1.25, "peak_t": 180.0, "away": 700.0}
+
+
+static func counter_on() -> bool:
+	on()
+	if not _sw.has("counter"):
+		_sw["counter"] = bool(_sw[""]) and not OS.get_cmdline_user_args().has("cwrwcounter:off")
+	return bool(_sw["counter"])
+
+
+## Every army think (AICwArmy._held_note): the biggest enemy army the push remembers, kept COUNTER["peak_t"] s.
+static func note_peak(army) -> void:
+	if not counter_on() or army.ai.push == null:
+		return
+	var g: Game = army.game
+	var v: float = army.ai.push.foe_mem()
+	var pk: float = float(army.get_meta("cwrw_peak", 0.0))
+	if v >= pk or g.clock - float(army.get_meta("cwrw_peak_t", -999.0)) > float(COUNTER["peak_t"]):
+		army.set_meta("cwrw_peak", v)
+		army.set_meta("cwrw_peak_t", g.clock)
+
+
+## AICwArmy._counter_ok against the Brood: should the counter wait? (and says why)
+static func counter_waits(army, mine: float) -> bool:
+	if not counter_on() or army.ai.push == null:
+		return false
+	var g: Game = army.game
+	var peak: float = float(army.get_meta("cwrw_peak", 0.0))
+	if mine < peak * float(COUNTER["peak_k"]):
+		army.say("no counter: worth %d, the Brood's army was %d a moment ago and hatches again fast (it goes at %d)" % [int(mine), int(peak), int(peak * float(COUNTER["peak_k"]))], "cwrwpeak", 30.0)
+		g.stat_add(army.ai.team, "cwrw_counter_held", 1)
+		return true
+	var mother: Vector2 = Vector2.INF
+	for id in army.ai.push._brood_seen:
+		var e: Dictionary = army.ai.push._brood_seen[id]
+		if e["kind"] == "brood_mother":
+			mother = e["p"]
+	if mother == Vector2.INF:
+		return false
+	for id in army.ai.push._brood_seen:
+		var e2: Dictionary = army.ai.push._brood_seen[id]
+		if (e2["kind"] == "rootmaw" or e2["kind"] == "mound_turtle") and is_instance_valid(e2["u"]) and not e2["u"].dead \
+				and (e2["p"] as Vector2).distance_to(mother) >= float(COUNTER["away"]):
+			return false
+	army.say("no counter: nothing of the Brood's seen outside her base, and her nest is no place for it", "cwrwnest", 30.0)
+	g.stat_add(army.ai.team, "cwrw_counter_held", 1)
+	return true

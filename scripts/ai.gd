@@ -4892,6 +4892,8 @@ func site_failed(b: Building, why := "blocked") -> void:
 func _construct(kind: String, at := Vector2i(-1, -1)) -> void:
 	if _gold() < int(Defs.BUILDINGS[kind]["cost"]):
 		return
+	if CwRework.army_first_refuses(self, kind):
+		return          # (clockwork-rework: the army first while it is well behind, `cwrwarmy:off`)
 	if GearNet.pickable(kind):
 		# GEAR PICK (the owner, 2026-10-30): the computer picks the ring before it looks for a spot, so the spot search and
 		# the placement check use that ring. A BIG Cog Press when it has the spare Winders to fill one and the cogs, if a
@@ -5106,6 +5108,10 @@ func _produce() -> void:
 			pend_cap = AILessons.cw_pend_cap(self, pend_cap, others)      # (ai-lessons: the Pendulums, its real fighters)
 			want_p = pends < pend_cap
 		if swarm_p:
+			want_p = pends < pend_cap
+		var pc2 := CwRework.army_pendulum(self, pend_cap, pends)      # (clockwork-rework: banked Tension into Pendulums while behind)
+		if pc2 > pend_cap:
+			pend_cap = pc2
 			want_p = pends < pend_cap
 		var keep0 := 0.0
 		if _want_aviary:

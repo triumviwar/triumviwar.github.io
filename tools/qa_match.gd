@@ -175,7 +175,7 @@ func _cwrw_counters() -> Dictionary:
 	var o := {}
 	for tm in n:
 		var d := {}
-		for k in ["cwrw_shocks", "cwrw_shocked", "cwrw_ai_jumps", "cwrw_fast_nets", "cwrw_spread", "cwrw_soaked", "cwrw_owl_bombs"]:
+		for k in ["cwrw_shocks", "cwrw_shocked", "cwrw_ai_jumps", "cwrw_fast_nets", "cwrw_spread", "cwrw_soaked", "cwrw_owl_bombs", "cwrw_army_held", "cwrw_counter_held"]:
 			d[k] = int(g.stats[tm].get(k, 0))
 		for k in CwRework.NEW_RESEARCH:
 			d["has_" + k] = g.has_tech(tm, k)

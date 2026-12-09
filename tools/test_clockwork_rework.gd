@@ -226,5 +226,21 @@ func _run() -> void:
 	CwRework.ai_research(ai)
 	var why := g.research_problem(hw, "long_arms") if hw != null else "no works"
 	check("two Pendulums: the computer researches LONG ARMS (or waits on the Tension rule)", g.researching(0, "long_arms") or why.find("Mainspring") >= 0, why)
+	# ---- the army first while behind (cwrwarmy)
+	g.clock = 500.0
+	ai.set_meta("cwrw_seen", 5000.0)
+	ai.set_meta("cwrw_seen_t", g.clock)
+	check("behind: an army of %d against 5,000 seen" % g.army_value(0), CwRework.army_behind(ai))
+	g.players[0]["cap"] = g.supply_used(0) + 40
+	check("behind with 40 supply room: no Regulator", CwRework.army_first_refuses(ai, Defs.CW_SUPPLY))
+	check("behind: no Ratchet Turret", CwRework.army_first_refuses(ai, Defs.CW_TURRET))
+	check("behind: a Cog Press and a Clocktower still go up", not CwRework.army_first_refuses(ai, Defs.GEAR_PRESS) and not CwRework.army_first_refuses(ai, "clocktower"))
+	g.players[0]["cap"] = g.supply_used(0) + 4
+	check("behind with 4 supply room: a Regulator goes up", not CwRework.army_first_refuses(ai, Defs.CW_SUPPLY))
+	g.players[0]["tension"] = 400.0
+	check("behind with Tension banked: one Pendulum more", CwRework.army_pendulum(ai, 2, 2) == 3)
+	ai.set_meta("cwrw_seen", 100.0)
+	ai.set_meta("cwrw_seen_t", g.clock)
+	check("not behind: nothing held", not CwRework.army_behind(ai) and not CwRework.army_first_refuses(ai, Defs.CW_TURRET))
 	print("ALL PASS" if fails == 0 else "%d FAILED" % fails)
 	quit(1 if fails > 0 else 0)

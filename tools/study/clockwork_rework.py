@@ -77,11 +77,11 @@ def score(r, me):
 
 def table(cells):
     out = []
-    keys = ["cwrw_shocks", "cwrw_shocked", "cwrw_ai_jumps", "cwrw_fast_nets", "cwrw_spread", "cwrw_soaked", "cwrw_owl_bombs"]
+    keys = ["cwrw_shocks", "cwrw_shocked", "cwrw_ai_jumps", "cwrw_fast_nets", "cwrw_spread", "cwrw_soaked", "cwrw_owl_bombs", "cwrw_army_held", "cwrw_counter_held"]
     for cell in cells:
         out.append("\n## %s\n" % cell)
-        out.append("| game | arm | result | our army 10:00 / 15:00 | their army 15:00 | income 15:00 | shocks (men) / jumps in | fast nets / spread | soaked | owl bombs on groups |")
-        out.append("|---|---|---|---|---|---|---|---|---|---|")
+        out.append("| game | arm | result | our army 10:00 / 15:00 | their army 15:00 | income 15:00 | shocks (men) / jumps in | fast nets / spread | soaked | owl bombs on groups | builds held / counters held |")
+        out.append("|---|---|---|---|---|---|---|---|---|---|---|")
         sums = {"on": {}, "off": {}}
         for arm in ("on", "off"):
             for dd in sorted(glob.glob(os.path.join(DATA, arm, cell, "*", "result.json"))):
@@ -97,10 +97,10 @@ def table(cells):
                         if k2 in keys:
                             ai[k2] = ai.get(k2, 0) + v2
                 res = ("WON" if s == 1.0 else "LOST" if s == -1.0 else "lead %+.2f" % s)
-                out.append("| %s | %s | %s | %d / %d | %d | %d | %d (%d) / %d | %d / %d | %d | %d |" % (
+                out.append("| %s | %s | %s | %d / %d | %d | %d | %d (%d) / %d | %d / %d | %d | %d | %d / %d |" % (
                     tag, arm, res, _at(r, me, 600).get("army", 0), _at(r, me, CUT).get("army", 0), _at(r, 1 - me, CUT).get("army", 0),
                     _at(r, me, CUT).get("income", 0), ai.get("cwrw_shocks", 0), ai.get("cwrw_shocked", 0), ai.get("cwrw_ai_jumps", 0),
-                    ai.get("cwrw_fast_nets", 0), ai.get("cwrw_spread", 0), ai.get("cwrw_soaked", 0), ai.get("cwrw_owl_bombs", 0)))
+                    ai.get("cwrw_fast_nets", 0), ai.get("cwrw_spread", 0), ai.get("cwrw_soaked", 0), ai.get("cwrw_owl_bombs", 0), ai.get("cwrw_army_held", 0), ai.get("cwrw_counter_held", 0)))
         for arm in ("on", "off"):
             v = list(sums[arm].values())
             if v:
