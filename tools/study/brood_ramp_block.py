@@ -19,7 +19,8 @@ DATA = os.path.join(qm.ROOT, "docs/brood_ramp_block/data")
 # (the arms as they are switched now: the ramp block is OFF by default; when the data was made it was ON by default,
 # `rampblock:off` the off arm and `rampblock:nopost` the no-post arm: the same three games)
 ARMS = {"on": ["rampblock:on", "rampblock:post"], "off": [], "nopost": ["rampblock:on"], "ready": ["rampblock:on", "rampblock:ready"],
-        "scout": ["rampblock:on", "rampblock:scout"]}
+        "scout": ["rampblock:on", "rampblock:scout"], "late": ["rampblock:on", "rampblock:scout", "rampblock:late"],
+        "watch": ["rampblock:on", "rampblock:scout", "rampblock:watch"]}
 # (rampblock-scout, 2026-12-09: the code had moved on since the first data (fog rules 0.38.414 and more), so off, nopost and
 # scout were all played again on 0.38.419 into DATA2 with `--fresh`, plus the harass practice player and the mirror)
 DATA2 = os.path.join(qm.ROOT, "docs/brood_ramp_block/scout_data")

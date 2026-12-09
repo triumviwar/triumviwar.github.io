@@ -47,6 +47,10 @@ static var keep_on := ARGS.has("rampblock:keep")      # (the turtle's food kept 
 ## ramp shuts at once, a ride ahead of them (the cocoon grows meanwhile instead of being met at 90 hp).
 static var scout_on := ARGS.has("rampblock:scout")
 static var scout_at := 150.0    # (s) v the Crown its scout goes out from 2:30 (the Horseman rush leaves ~3:30-4:30)
+static var late := ARGS.has("rampblock:late")      # (the warning only sends a grub to stand by on the gate spot; it shuts
+                                                  # once the warned riders are LATE_GROW s away or seen near: measured)
+static var watch_only := ARGS.has("rampblock:watch")      # (the scout posted, its warnings never shut: its own cost, measured)
+const LATE_GROW := 20.0         # (s) the cocoon's head start: it grows 20 hp a second from 90
 const SCOUT_LOST_MAX := 3       # scouts lost in a game: no more after this
 const SCOUT_COOL := 45.0        # (s) after a scout is lost, none for this long
 const SCOUT_FLEE := 5.0         # (tiles) an enemy fighter this near: it backs off toward home and comes back
@@ -89,6 +93,8 @@ var _scout_lost_t := -99.0
 var _scout_back_t := -1.0       # backing off since (-1: on watch)
 var _track := {}                # enemy rider -> [first seen this sighting (s), its distance to our ramp then, last seen]
 var _warned := {}               # enemy rider -> the clock its warning runs out
+var _eta := {}                  # enemy rider -> when it should reach our ramp (from its last sighting at its pace)
+var standby := false            # (late) the grub stands by on the gate spot for warned riders
 var _warn_t := -1.0             # the last warning (for the lead: warning to the riders seen near)
 
 
@@ -158,7 +164,14 @@ func tick(q: Unit) -> void:
 			n["lead_n"] += 1          # (the lead: from the warning to the riders seen near the ramp)
 			n["lead_s"] = float(n["lead_s"]) + game.clock - _warn_t
 			_warn_t = -1.0
-		for u in _warn_tick():
+		var warned := _warn_tick()
+		standby = false
+		for u in warned:
+			if watch_only:
+				break
+			if late and float(_eta.get(u, 0.0)) - game.clock > LATE_GROW:
+				standby = true          # (not yet: a grub waits on the spot)
+				continue
 			if not riders.has(u):
 				riders.append(u)
 	if not riders.is_empty():
@@ -213,7 +226,11 @@ func tick(q: Unit) -> void:
 	if no_post:
 		if grub != null and grub.order == "nb_morph":
 			return
-		_release_grub()
+		if standby and not _shut_wanted(riders):
+			_standby_grub()
+			return
+		if not (standby and grub != null):
+			_release_grub()
 		if ready and _post_wanted() and game.clock - _lost_t >= LOST_COOL and not _foe_near(spot, SAFE_R) \
 				and not _army_near():
 			var gr0 := _pick_grub()
@@ -225,10 +242,11 @@ func tick(q: Unit) -> void:
 				_shut_now("riders read: a grub grows a Mound Turtle across the ramp before they come")
 			return
 		if _shut_wanted(riders) and _post_wanted():
-			var gr := _pick_grub()
+			var gr: Unit = grub if grub != null and is_instance_valid(grub) and not grub.dead else _pick_grub()      # (late: the one standing by)
 			if gr != null and BroodRoot.morph_problem(game, ai.team, BroodNew.TURTLE, gr) == "":
 				grub = gr
-				ai.held.append(gr)
+				if not ai.held.has(gr):
+					ai.held.append(gr)
 				gr.set_meta("ai_gate", true)
 				gr.give({"o": "nb_morph", "k": BroodNew.TURTLE, "p": spot})
 				if _warn_t >= 0.0:
@@ -441,11 +459,14 @@ func _warn_tick() -> Array:
 					n["_ws"] = game.clock
 					_say("WARNED: riders out of the enemy's main, coming (%d tiles from the ramp)" % int(d / Defs.TILE))
 			_warned[u] = until
+		if _warned.has(u):
+			_eta[u] = game.clock + d / maxf(40.0, float(u.d.get("speed", 112)))
 	var out: Array = []
 	for u in _warned.keys():
 		if not is_instance_valid(u) or u.dead or float(_warned[u]) < game.clock:
 			_warned.erase(u)
 			_track.erase(u)
+			_eta.erase(u)
 			continue
 		out.append(u)
 	for u in _track.keys():
@@ -585,6 +606,26 @@ func _pick_grub() -> Unit:
 			bd = d
 			best = u
 	return best
+
+
+## (late) a grub from the main waits on the gate spot while warned riders are on the road.
+func _standby_grub() -> void:
+	if grub == null:
+		if game.clock - _lost_t < LOST_COOL:
+			return
+		grub = _pick_grub()
+		if grub == null:
+			return
+		ai.held.append(grub)
+		grub.set_meta("ai_gate", true)
+		grub.auto_work = false
+		n["standby"] = int(n.get("standby", 0)) + 1
+		_say("riders on the road: a grub stands by on the ramp")
+	if grub.position.distance_to(spot) > 8.0:
+		if grub.order != "move" or grub.path_goal.distance_to(spot) > 4.0:
+			grub.cmd_move(spot)
+	elif grub.order != "hold":
+		grub.cmd_hold()
 
 
 func _release_grub() -> void:
