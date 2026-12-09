@@ -34,6 +34,7 @@
 
 ## Current work
 
+- OWNER 2026-12-09: Pendulum building bonus 2 DONE (0.38.419); YES to Brood casters (job brood-casters), the Clockwork Swift dart (job cw-dart), the Powder Wagon/Springer art import (job art-wagon-springer); STEAM TOURNAMENTS/PROFILES/LADDER = YES BUT LATER (not now); ramp block: NO tougher cocoon, instead a grub scouts the foot of the Crown's ramp (job rampblock-scout). Then do every ChatGPT task in the backlog (docs/chatgpt_later.md, the sprite audit R1-R11, ...).
 - QUEUED 2026-12-08 (owner, from a Hard Brood v Hard Clockwork game on his phone): AI CAMERA OVERHAUL (the spectator's
   "locked on a side" camera stayed on a Pendulum hitting a building while that side's base was under attack: it should
   look where the side's commander would: threats at home first, its army's fights, its own decisions; never units it
