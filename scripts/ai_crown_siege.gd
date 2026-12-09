@@ -278,6 +278,9 @@ func _stay(why: String) -> void:
 
 
 func _go(home: Array, value: float, press := false) -> void:
+	if AI.AIScoutMid.on_for(ai) and game.supply_used(ai.team) < game.max_supply(ai.team) - 8 \
+			and not ai.smid().go_ok("siege push", value, ai.smid()._main_pt(), 0.0, home, false):
+		return          # (ai-scouting: a look at its target first; called off when the look sees too much)
 	men.clear()
 	if _brood() and C1kB.on("guard"):
 		home = _c1kb_guard(home)

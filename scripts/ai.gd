@@ -643,6 +643,8 @@ func _physics_process(delta: float) -> void:
 		_tick_ai(delta)
 		if AIUnits.on_for(self) and game != null and not game.over:
 			um().tick()             # (ai-strays: THE UNIT MANAGER, every unit one job with an end: scripts/ai_units.gd)
+		if AIScoutMid.on_for(self):
+			smid().tick(delta)      # (ai-scouting: looks through the game, the reckoning, a look before a push: scripts/ai_scout_mid.gd)
 	if game and game.mlog:
 		game.mlog.ai_team = -1
 	_in_tick = false
@@ -659,6 +661,30 @@ func gunh() -> AIGunHunt:
 	if _gun_hunt == null:
 		_gun_hunt = AIGunHunt.new(self)
 	return _gun_hunt
+
+
+## SCOUTING THROUGH THE WHOLE GAME (ai-scouting, scripts/ai_scout_mid.gd, docs/ai_scouting.md): made on first use.
+const AIScoutMid := preload("res://scripts/ai_scout_mid.gd")
+var smid_part = null
+
+
+func smid():
+	if smid_part == null:
+		smid_part = AIScoutMid.new(self)
+	return smid_part
+
+
+## (ai-scouting) the gate before a wave of the shared computer (the Crown's and the Clockwork's waves): a look first, called
+## off or re-aimed by what it sees. Not a rush's first wave, not at the supply cap.
+func _smid_wave_ok(ready: Array) -> bool:
+	if difficulty < 1 or not AIScoutMid.on_for(self) or game.supply_used(team) >= game.max_supply(team) - 8:
+		return true
+	if not _first_wave and strategy in ["rush", "air", "xrush"]:
+		return true
+	var v := 0.0
+	for u in ready:
+		v += _unit_value(u)
+	return smid().go_ok("wave", v, _enemy_base(), 0.0, ready, true)
 
 
 func um() -> AIUnits:
@@ -5555,6 +5581,8 @@ func _on_errand(u: Unit) -> bool:
 		return true             # (crown-rider-screen: a rider on the line's screen or the picket, scripts/ai_crown_screen.gd)
 	if sd != null and sd.has(u):
 		return true             # (scout-deny: a hunter after an enemy scout, scripts/ai_scout_deny.gd)
+	if smid_part != null and smid_part.has(u):
+		return true             # (ai-scouting: a scout or a watcher, scripts/ai_scout_mid.gd)
 	return ch.is_scout(u)       # (a rider scout on its loop: scripts/ai_crown_hold.gd)
 
 
@@ -5752,9 +5780,11 @@ func _army() -> void:
 		_attack_at = _army_supply(ready)
 		if game.mlog:
 			game.mlog.add("%s's army is at the supply cap or far ahead (%d supply): it goes out again" % [game.mlog.who(team), _army_supply(ready)])
-	if not _attacking and _army_supply(ready) >= _attack_at and ((not regrouping and _timing_ok(ready) and _kit_ready(ready) and r5.attack_ok(ready) and _wave_worth(ready) and not (_sw() and swm().hold_attack())) or _press_go(ready)):
+	if not _attacking and _army_supply(ready) >= _attack_at and ((not regrouping and _timing_ok(ready) and _kit_ready(ready) and r5.attack_ok(ready) and _wave_worth(ready) and not (_sw() and swm().hold_attack()) and _smid_wave_ok(ready)) or _press_go(ready)):
 		_attacking = true
 		_wave_target = _enemy_base()
+		if smid_part != null:
+			_wave_target = smid_part.aim("wave", _wave_target)      # (ai-scouting: its look re-aimed it at an outlying hall)
 		_attack_at = mini(_attack_at + int(_s("step")), 70)
 		_wave_start(ready)
 		_wave_set.clear()

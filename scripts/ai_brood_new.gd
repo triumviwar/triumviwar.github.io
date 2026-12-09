@@ -3414,7 +3414,7 @@ func _nb_research(q: Unit) -> void:
 
 func _nb_army_units() -> Array:
 	return game.ai_units(team).filter(func(u: Unit) -> bool: return u.team == team and not u.dead and not u.is_worker() \
-		and not BroodNew.is_nb(u.kind) and u.kind != "horse" and not bench_raider(u))
+		and not BroodNew.is_nb(u.kind) and u.kind != "horse" and not bench_raider(u) and not (smid_part != null and smid_part.has(u)))
 
 
 func _army_supply_now() -> int:
@@ -3857,6 +3857,12 @@ func _nb_army(q: Unit) -> void:
 	var goal := _nb_wave_goal(q)
 	if goal == Vector2.INF:
 		return
+	if not first_rush and not capped and not punish and AIScoutMid.on_for(self):
+		# (ai-scouting: the reckoning (seen + what the enemy can have rebuilt since its last look) at the plan's edge, and a
+		# look where it goes first; called off, or re-aimed at an outlying hall the strong army is far from)
+		if not smid().go_ok("wave", mine_v, goal, float(plan.get("edge", 0.6)), army, true):
+			return
+		goal = smid().aim("wave", goal)
 	_wave_target = goal
 	_wave = army.filter(func(u: Unit) -> bool: return (u.kind != "hatchlings" or seen_air > 0) and u.moult_t < 0.0)
 	if _bvc():

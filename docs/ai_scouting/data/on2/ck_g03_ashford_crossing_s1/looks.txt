@@ -1,0 +1,88 @@
+[02:43] P1 Clockwork could not see the enemy [too little of its base] (it saw too little of the base): that proves nothing; no army for it, keeps to Balanced and looks again soon
+[02:54] P2 Crown's plan: optimal: reads GREEDY [no army and no production at its base]: keeps Timing attack (it switched once this stage already; Siege push waits)
+[03:30] P1 Clockwork's Clockwork: sends a Winder to look at the enemy (a regular look; 3 stops)
+[03:30] P2 Crown's plan: sends a Labourer to look at the enemy (a regular look; 3 stops)
+[04:45] P1 Clockwork holds its push: 420 of 560 of its army has gathered, it waits for the rest
+[04:49] P1 Clockwork's Clockwork: looks before its push goes: a scout goes ahead to the enemy's main
+[05:00] P1 Clockwork's Clockwork: posts a Winder to watch outside the enemy's natural
+[05:00] P1 Clockwork's Clockwork: posts a Winder to watch the way into its base
+[05:00] P2 Crown's plan: posts a Labourer to watch outside the enemy's natural
+[05:09] P1 Clockwork's Clockwork: push: push 1 goes out: 9 units, 9 supply, 630 value { "clock_soldier": 9 }
+[05:10] P1 Clockwork's Clockwork: push: heads for the enemy's base at (106, 81)
+[05:20] P2 Crown scout killed: it saw nothing to go on, will look again soon
+[05:20] P2 Crown could not see the enemy [the scout was killed] (the scout was killed before it saw the base): that proves nothing; no army for it, keeps to Timing attack and looks again soon
+[05:49] P2 Crown's plan: sends a Labourer to look at the enemy (a regular look; 2 stops)
+[05:58] P1 Clockwork's Clockwork: push: is at its goal (106, 81): the front goes in
+[06:01] P1 Clockwork's Clockwork: push: meets 1 armed enemies (60 value) at (98, 78)
+[06:16] P2 Crown scout killed: it saw nothing to go on, will look again soon
+[06:19] P1 Clockwork's Clockwork: push: 3 fresh units walk out to join it (6 supply)
+[06:20] P1 Clockwork's Clockwork: push: pulls back (it has lost 420 of the 630 that went out and joined): 210 value left of 630, killed 170 since it went out
+[06:26] P1 Clockwork's Clockwork: push: is home again: it gathers for the next push (it waits for 4 more supply)
+[06:56] P1 Clockwork's Clockwork: looks before its push goes: a scout goes ahead to the enemy's main
+[07:01] P1 Clockwork scout driven off by the enemy's guns: it saw nothing to go on, will look again soon
+[07:01] P1 Clockwork posts a Winder at the foot of the walled ramp to keep watch
+[07:04] P1 Clockwork holds its push: 735 of 955 of its army has gathered, it waits for the rest
+[07:09] P1 Clockwork's Clockwork: push: push 2 goes out: 10 units, 17 supply, 1155 value { "netter": 1, "springer": 4, "clock_soldier": 4, "ballista": 1 }
+[07:10] P1 Clockwork's Clockwork: push: heads for the enemy's base at (93, 84)
+[07:25] P2 Crown's plan: sends a Labourer to look at the enemy (a regular look; 3 stops)
+[07:51] P1 Clockwork's Clockwork: push: 6 fresh units walk out to join it (6 supply)
+[07:51] P2 Crown scout killed: it saw nothing to go on, will look again soon
+[08:05] P1 Clockwork's Clockwork: push: meets 9 armed enemies (540 value) at (56, 59)
+[08:08] P1 Clockwork's Clockwork: push: 3 fresh units walk out to join it (6 supply)
+[08:20] P1 Clockwork scout killed: it saw nothing to go on, will look again soon
+[08:23] P1 Clockwork posts a Winder at the foot of the walled ramp to keep watch
+[08:23] P1 Clockwork's Clockwork: push: pulls back (it has lost 985 of the 1575 that went out and joined): 590 value left of 1155, killed 230 since it went out
+[08:23] P1 Clockwork's Clockwork: posts a Winder to watch outside the enemy's natural
+[08:28] P1 Clockwork's Clockwork: sends a Winder to look at the enemy (a regular look; 3 stops)
+[08:54] P1 Clockwork's Clockwork: push: is home again: it gathers for the next push (it waits for 8 more supply)
+[08:55] P1 Clockwork's Clockwork: army: holds at its gathering point: its last push (1575) had to pull back; the next goes worth 1968 (it has 1310)
+[09:01] P1 Clockwork holds its push: 1035 of 1325 of its army has gathered, it waits for the rest
+[09:08] P1 Clockwork scout killed: it saw nothing to go on, will look again soon
+[09:26] P1 Clockwork's Clockwork: looks before its push goes: a scout goes ahead to the enemy's main
+[09:27] P2 Crown scout killed: it saw nothing to go on, will look again soon
+[09:27] P2 Crown could not see the enemy [the scout was killed] (the scout was killed before it saw the base): that proves nothing; no army for it, keeps to Timing attack and looks again soon
+[09:46] P1 Clockwork's Clockwork: push: push 3 goes out: 24 units, 41 supply, 2780 value { "ballista": 3, "clock_soldier": 14, "great_winder": 1, "springer": 4, "pendulum": 1, "netter": 1 }
+[09:47] P1 Clockwork's Clockwork: push: is clearly ahead (worth 2780, the enemy army seen lately 547, reckoned 804): it presses on to the enemy's halls to finish
+[09:47] P1 Clockwork's Clockwork: push: heads for Town Hall at (93, 84)
+[09:57] P1 Clockwork's Clockwork: push: 2 fast riders (120 value) round it: it does not chase them, the march goes on
+[09:58] P1 Clockwork's Clockwork: push: meets 5 armed enemies (300 value) at (35, 44)
+[10:00] P1 Clockwork's Clockwork: push: rushes 2 enemy guns (340 value) guarded by 10 (600 value) with all it has (2530): close in fast, never stand off
+[10:11] P1 Clockwork posts a Winder at the foot of the walled ramp to keep watch
+[10:17] P1 Clockwork's Clockwork: push: 5 fresh units walk out to join it (8 supply)
+[10:18] P1 Clockwork's Clockwork: push: is no longer clearly ahead (worth 1025 against 540): it marches on with care
+[10:20] P1 Clockwork's Clockwork: push: is clearly ahead (worth 1295, the enemy army seen lately 480, reckoned 586): it presses on to the enemy's halls to finish
+[10:22] P1 Clockwork's Clockwork: push: 3 fresh units walk out to join it (6 supply)
+[10:28] P1 Clockwork's Clockwork: push: the guns are gone: the push goes on
+[10:29] P1 Clockwork's Clockwork: push: has lost a lot but still wins here (worth 1235 against 240 it knows of near it): it finishes the job
+[10:29] P1 Clockwork's Clockwork: push: 3 fast riders (180 value) round it: it does not chase them, the march goes on
+[10:31] P1 Clockwork's Clockwork: push: pulls back (it has lost 2130 of the 3365 that went out and joined): 1235 value left of 2780, killed 1340 since it went out
+[10:32] P1 Clockwork's Clockwork: posts a Winder to watch outside the enemy's natural
+[11:20] P1 Clockwork posts a Winder at the foot of the walled ramp to keep watch
+[11:23] P1 Clockwork's Clockwork: push: is home again: it gathers for the next push (it waits for 12 more supply)
+[11:24] P1 Clockwork's Clockwork: army: holds at its gathering point: its last push (3365) had to pull back; the next goes worth 4206 (it has 3705)
+[11:40] P1 Clockwork's Clockwork: looks before its push goes: a scout goes ahead to the enemy's main
+[12:01] P1 Clockwork's Clockwork: push: push 1 goes out: 50 units, 78 supply, 5255 value { "ballista": 6, "great_winder": 1, "clock_soldier": 34, "springer": 7, "pendulum": 2 }
+[12:01] P1 Clockwork's Clockwork: push: is clearly ahead (worth 5255, the enemy army seen lately 900, reckoned 900): it presses on to the enemy's halls to finish
+[12:01] P1 Clockwork's Clockwork: push: heads for Town Hall at (93, 84)
+[12:02] P1 Clockwork's Clockwork: push: 3 fast riders (180 value) round it: it does not chase them, the march goes on
+[12:03] P1 Clockwork's Clockwork: push: meets 9 armed enemies (540 value) at (37, 41)
+[12:20] P1 Clockwork's Clockwork: push: rushes 2 enemy guns (340 value) guarded by 11 (660 value) with all it has (4095): close in fast, never stand off
+[12:34] P1 Clockwork's Clockwork: push: 9 fresh units walk out to join it (12 supply)
+[12:40] P1 Clockwork's Clockwork: push: the guns are gone: the push goes on
+[13:03] P1 Clockwork's Clockwork: push: 11 fresh units walk out to join it (16 supply)
+[13:31] P1 Clockwork's Clockwork: push: 1 fast rider (60 value) round it: it does not chase them, the march goes on
+[13:32] P1 Clockwork's Clockwork: push: meets 5 armed enemies (300 value) at (82, 76)
+[13:36] P1 Clockwork's Clockwork: push: rushes 1 enemy gun (145 value) guarded by 28 (1680 value) with all it has (4485): close in fast, never stand off
+[13:37] P1 Clockwork's Clockwork: push: 15 fresh units walk out to join it (18 supply)
+[13:40] P1 Clockwork's Clockwork: push: is no longer clearly ahead (worth 3550 against 2235): it marches on with care
+[13:45] P1 Clockwork's Clockwork: push: 4 fresh units walk out to join it (10 supply)
+[13:46] P1 Clockwork's Clockwork: push: stops rushing the guns: worth 1890 against a guard of 1980 and 3 guns (460)
+[13:46] P1 Clockwork's Clockwork: push: an enemy reaches a Spring Ballista: it rolls back, the front meets it
+[13:46] P1 Clockwork's Clockwork: push: pulls back (it has lost 5245 of the 7135 that went out and joined): 1890 value left of 5255, killed 2795 since it went out
+[14:18] P1 Clockwork's Clockwork: push: is home again: it gathers for the next push (it waits for 4 more supply)
+[14:19] P1 Clockwork's Clockwork: army: holds at its gathering point: its last push (3365) had to pull back; the next goes worth 4206 (it has 3850)
+[14:35] P1 Clockwork's Clockwork: sends a Swift to look at the enemy (a look before a push; 1 stops)
+[14:35] P1 Clockwork's Clockwork: looks before its push goes: a scout goes ahead to the enemy's main
+[14:56] P1 Clockwork's Clockwork: push: push 2 goes out: 51 units, 81 supply, 5435 value { "great_winder": 1, "clock_soldier": 33, "pendulum": 4, "springer": 11, "ballista": 2 }
+[14:57] P1 Clockwork's Clockwork: push: is clearly ahead (worth 5435, the enemy army seen lately 1788, reckoned 1788): it presses on to the enemy's halls to finish
+[14:57] P1 Clockwork's Clockwork: push: heads for Town Hall at (93, 84)

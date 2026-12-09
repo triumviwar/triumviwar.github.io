@@ -88,6 +88,8 @@ func _initialize() -> void:
 	if rec_mode != "":
 		Settings.replay_rec = rec_mode
 	Settings.device = "pc"
+	if OS.get_cmdline_user_args().has("replay:off"):
+		Settings.replay_rec = "off"      # (ai-scouting: no replay in memory, for a busy machine; the match plays the same)
 	Settings.apply()
 	main = load("res://scenes/main.tscn").instantiate()
 	root.add_child(main)
@@ -791,6 +793,8 @@ func _finish() -> void:
 			e["trips"] = a.scout_log.duplicate()
 		if a.sd != null:
 			e["deny"] = a.sd.report()
+		if a.get("smid_part") != null:
+			e["mid"] = a.smid_part.report()      # (ai-scouting: looks, watchers, the gate's calls, the reckoning)
 		if "bp" in a and a.bp != null:
 			e["punish"] = a.bp.report()          # (brood-punish: the hunts of small groups on its ground)
 		if "rb" in a and a.rb != null:

@@ -1,0 +1,67 @@
+[03:30] P1 Brood's Brood: sends a Raptors to look at the enemy (a regular look; 3 stops)
+[03:30] P2 Crown's plan: sends a Horseman to look at the enemy (a regular look; 3 stops)
+[04:00] P2 Crown's plan: the army floor (a look at the Brood's army) waits for a fresh scout report: no enemy soldier seen for the whole game and its main not looked at for the whole game
+[05:00] P1 Brood's Brood: posts a Raptors to watch outside the enemy's natural
+[05:00] P1 Brood's Brood: posts a Raptors to watch the way into its base
+[05:00] P2 Crown's plan: posts a Horseman to watch outside the enemy's natural
+[05:28] P2 Crown's plan: sends a Horseman to look at the enemy (a regular look; 2 stops)
+[05:31] P1 Brood's Brood: sends a Raptors to look at the enemy (a regular look; 2 stops)
+[06:33] P1 Brood's Brood: posts a Raptors to watch the way into its base
+[06:52] P1 Brood's Brood: sends a Raptors to look at the enemy (a regular look; 3 stops)
+[07:07] P2 Crown's plan: Siege push, a build order of 0 steps from here (scripts/ai_crown.gd)
+[07:07] P2 Crown's plan: the rush is over (succeeded): rush hands it to the Siege push (guns, then a push on its rooted ground)
+[07:37] P2 Crown's siege push: trains a Field Cannon
+[08:06] P1 Brood's Brood: calls its hunters back (the defence at home needs them)
+[08:09] P2 Crown's siege push: the press waits for its guns: 1 at home, it wants 2
+[08:12] P1 Brood's Brood: sends a Grub to look at the enemy (a regular look; 3 stops)
+[08:13] P2 Crown sees a push coming: 11 soldiers worth 275, 56 tiles from its nearest building, against 350 of army at home: it gets ready (soldiers before labourers, the balloons stay home, the army waits at its post)
+[08:16] P2 Crown's siege push: trains a Field Cannon
+[08:29] P2 Crown's siege push: trains a Field Cannon
+[08:43] P2 Crown the push it saw coming is gone or held: back to its plan
+[08:51] P2 Crown's siege push: presses its lead on the Brood: 1300 of army against the 430 of Brood seen lately: the whole army goes for the Brood Mother
+[08:51] P2 Crown's plan: sends a Horseman to look at the enemy (a look before a push; 1 stops)
+[08:51] P2 Crown's plan: looks before its siege push goes: a scout goes ahead to the enemy's main
+[08:53] P2 Crown's siege push: presses its lead on the Brood: 1660 of army against the 430 of Brood seen lately: the whole army goes for the Brood Mother
+[08:54] P1 Brood's Brood: posts a Grub to watch outside the enemy's natural
+[09:01] P1 Brood's Brood: posts a Grub to watch the way into its base
+[09:13] P2 Crown's siege push: trains a Field Cannon
+[09:13] P2 Crown's siege push: goes out: 35 supply (3 guns, 21 in the line), worth 2025
+[09:13] P2 Crown's siege push: braces: a Brood force (355) 431 px off and its guns limbered: the line halts, the guns set up
+[09:16] P2 Crown's siege push: sets up against the Spitters (444 px off)
+[09:18] P2 Crown's siege push: goes on in bounds: the Brood is near, the guns stand set and the line keeps within their cover
+[09:19] P2 Crown's siege push: 8 supply joins it
+[09:22] P2 Crown's siege push: sets up against the Mound Turtle (299 px off)
+[09:30] P2 Crown's siege push: is over (the finisher takes the army): killed 365, lost 240, broke {  }
+[09:31] P2 Crown scout killed: it saw nothing to go on, will look again soon
+[09:31] P2 Crown could not see the enemy [the scout was killed] (the scout was killed before it saw the base): that proves nothing; no army for it, keeps to Siege push and looks again soon
+[10:16] P1 Brood's Brood: sends a Raptors to look at the enemy (a regular look; 3 stops)
+[10:58] P2 Crown's plan: sends a Horseman to look at the enemy (a regular look; 3 stops)
+[11:04] P2 Crown scout killed: it saw nothing to go on, will look again soon
+[11:04] P2 Crown's plan: optimal: reads NORMAL [a standard opening]: keeps Siege push (what it plays already answers it)
+[11:11] P2 Crown sees a push coming: 27 soldiers worth 1065, 42 tiles from its nearest building, against 1605 of army at home: it gets ready (soldiers before labourers, the balloons stay home, the army waits at its post)
+[11:31] P1 Brood's Brood: sends a Raptors to look at the enemy (a look before a push; 1 stops)
+[11:31] P1 Brood's Brood: looks before its wave goes: a scout goes ahead to (88, 57)
+[11:40] P1 Brood's Brood: calls its hunters back (the defence at home needs them)
+[11:50] P2 Crown's siege push: trains a Mortar
+[11:50] P2 Crown the push it saw coming is gone or held: back to its plan
+[11:59] P2 Crown's siege push: waits: 1897 of army against the 1880 it knows (it wants 1.5 times)
+[12:08] P1 Brood's Brood: posts a Raptors to watch the way into its base
+[12:08] P1 Brood's Brood: attacks with 46 supply (4 venom_challenger, 17 spitter, 7 tyrant_challenger, 7 raptor)
+[12:08] P1 Brood's Brood attacks with 46 supply
+[12:09] P2 Crown scout killed: it saw nothing to go on, will look again soon
+[12:44] P2 Crown scouted: AGGRESSIVE [fast rush units early] (3 fast Raptors seen at 4:09): an attack is coming; switching to a defensive build: defends first, army and walls, then a counter-attack
+[12:44] P2 Crown's plan: optimal: reads AGGRESSIVE [fast rush units early]: keeps Siege push (what it plays already answers it)
+[12:48] P2 Crown holds its natural's gate: the force outside (1050) is too strong to go out to with its army at home (964), out at 1050; the labourers run in behind the line
+[12:50] P2 Crown sees a push coming: 33 soldiers worth 2245, 3 tiles from its nearest building, against 2470 of army at home: it gets ready (soldiers before labourers, the balloons stay home, the army waits at its post)
+[13:03] P2 Crown's siege push: waits: 2437 of army against the 2715 it knows (it wants 1.5 times)
+[13:20] P2 Crown's siege push: trains a Mortar
+[13:22] P1 Brood's Brood: posts a Raptors to watch the way into its base
+[13:48] P1 Brood's Brood: sends a Raptors to look at the enemy (a regular look; 3 stops)
+[13:51] P2 Crown's plan: sends a Musketeer to look at the enemy (a look before a push; 1 stops)
+[13:51] P2 Crown's plan: looks before its siege push goes: a scout goes ahead to the enemy's main
+[14:02] P1 Brood's Brood: looks before its wave goes: a scout goes ahead to (85, 51)
+[14:04] P1 Brood's Brood: attacks with 80 supply (3 venom_challenger, 20 spitter, 5 tyrant_challenger, 44 raptor)
+[14:04] P1 Brood's Brood attacks with 80 supply
+[14:13] P2 Crown's siege push: stays home: an enemy force (275) is at our buildings
+[14:18] P2 Crown the push it saw coming is gone or held: back to its plan
+[14:31] P1 Brood's Brood: calls its hunters back (away past the leash)
