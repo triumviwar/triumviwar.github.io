@@ -1611,6 +1611,8 @@ func take_damage(amount: float, from: Entity, blow := "") -> void:
 			queue_redraw()
 			if team == game.human:
 				game.float_text(position + Vector2(0, -44), "a horse fell", Color(1.0, 0.6, 0.5))
+	if amount > 0.0 and (_k_fac == "clockwork" or net_t > 0.0):
+		amount = CwRework.soak(self, amount, from, blow)     # (the Brass Serpent's SOAK and COIL ARMOUR, a netted fast unit TANGLED: clockwork-rework)
 	super.take_damage(amount, from, blow)
 	if _k_serp:
 		BrassSerpent.after_hit(self)       # (its health past the tail gear's share: the gear breaks off)
@@ -5206,6 +5208,8 @@ func _any_enemy_wall() -> bool:
 ## to what it sees (men standing behind a wall or a shut gate) goes for the wall or gate in
 ## the way instead, rather than pushing at the wall trying to reach them.
 func _pick_target(r: float) -> Entity:
+	if kind == Defs.OWL and CwRework.owl_bomber(self):
+		return CwRework.owl_pick(self, r)     # (the bomber: buildings and tight groups only, clockwork-rework)
 	if kind == Defs.NETTER:
 		return Netter.pick(self, r)      # (the most dangerous enemy not caught already: scripts/netter.gd)
 	if kind == Defs.BALLISTA_KIND:
@@ -5412,7 +5416,11 @@ func _attack_cycle(e: Entity, delta: float) -> void:
 			if order != "hold":
 				target = null
 			return
-		_owl_bomb = kind == Defs.OWL and e is Building      # (the Owl: a bomb on a building, the talons on a unit)
+		if kind == Defs.OWL and order != "attack" and not CwRework.owl_worth(self, e):
+			cooldown = 0.3       # (the Owl as a bomber, clockwork-rework: a lone unit is not worth a bomb; only an ordered one)
+			target = null
+			return
+		_owl_bomb = kind == Defs.OWL and (e is Building or CwRework.owl_bomber(self))      # (the Owl: a bomb on a building, the talons on a unit; the bomber bombs units too)
 		if kind == Defs.SPRINGER:
 			arm = shots % 2          # (its two launchers fire in turn: scripts/springer.gd)
 		elif kind == Defs.PENDULUM:
@@ -5560,7 +5568,7 @@ func _strike(e: Entity) -> void:
 			else:
 				Ballista.fire(self, e, dmg)    # (the bolt through it and the line behind: scripts/ballista.gd)
 		"ticking_owl":
-			if e is Building:
+			if e is Building or CwRework.owl_bomber(self):
 				CwAir.drop_bomb(self, e)       # (the weight falls onto it: the damage is the bomb's, where it lands)
 			else:
 				e.take_damage(dmg, self, BLOW_MELEE)      # the talons, swooping down
@@ -5676,7 +5684,8 @@ func _repair_step(e: Entity, delta: float) -> bool:
 	# like StarCraft: a full repair takes about as long as building it (never slower than
 	# REPAIR_RATE hp/s) and costs a quarter of its price
 	var bt: float = maxf(1.0, float(e.d.get("time", 30.0)))
-	var rate := maxf(Defs.REPAIR_RATE, e.max_hp / bt)
+	var wk := CwRework.wind_k(self)       # (MASTER KEYS: a Winder winds and mends faster, clockwork-rework)
+	var rate := maxf(Defs.REPAIR_RATE, e.max_hp / bt) * wk
 	var heal := minf(rate * delta, e.max_hp - e.hp)
 	var cost := heal * float(e.d.get("cost", 0)) * Defs.REPAIR_COST / maxf(e.max_hp, 1.0)
 	if game.players[team]["gold"] < 1:
@@ -5697,7 +5706,7 @@ func _repair_step(e: Entity, delta: float) -> bool:
 			eu.wind = minf(1.0, eu.wind + float(Defs.SPRING["crank"]) * delta)
 			eu.cranked_t = 0.3
 		else:
-			eu.wind = minf(1.0, eu.wind + 0.15 * delta)     # and winds it up
+			eu.wind = minf(1.0, eu.wind + 0.15 * wk * delta)     # and winds it up
 			eu.cranked_t = 0.3          # (its card and bar say "Winding up": charge_winding; streamed to guests)
 	return true
 

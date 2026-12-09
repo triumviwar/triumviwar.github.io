@@ -1162,6 +1162,7 @@ func _tier2_go(t: float) -> void:
 		_shield_research()
 		_leap_research()
 		_chain_research()
+		CwRework.ai_research(self)      # (clockwork-rework: TEMPERED SPRINGS, MASTER KEYS, TIGHT WINDING, LONG ARMS, HEAVY WEIGHTS)
 		_research_keep = maxf(_research_keep, SwiftDart.ai_keep(self))      # (SWIFT DARTS wanted: its Tension kept, scripts/swift_dart.gd)
 	if game.clock < _tier2_t:
 		return
@@ -4891,6 +4892,8 @@ func site_failed(b: Building, why := "blocked") -> void:
 func _construct(kind: String, at := Vector2i(-1, -1)) -> void:
 	if _gold() < int(Defs.BUILDINGS[kind]["cost"]):
 		return
+	if CwRework.army_first_refuses(self, kind):
+		return          # (clockwork-rework: the army first while it is well behind, `cwrwarmy:off`)
 	if GearNet.pickable(kind):
 		# GEAR PICK (the owner, 2026-10-30): the computer picks the ring before it looks for a spot, so the spot search and
 		# the placement check use that ring. A BIG Cog Press when it has the spare Winders to fill one and the cogs, if a
@@ -5106,6 +5109,10 @@ func _produce() -> void:
 			want_p = pends < pend_cap
 		if swarm_p:
 			want_p = pends < pend_cap
+		var pc2 := CwRework.army_pendulum(self, pend_cap, pends)      # (clockwork-rework: banked Tension into Pendulums while behind)
+		if pc2 > pend_cap:
+			pend_cap = pc2
+			want_p = pends < pend_cap
 		var keep0 := 0.0
 		if _want_aviary:
 			keep0 += float(Defs.tension_cost(Defs.BUILDINGS[Defs.CW_AIR]))       # (the Aviary's Tension price is kept too)
@@ -5159,9 +5166,10 @@ func _produce() -> void:
 			if w.built and w.queue.size() < (3 if _gold() > 600 else 2):
 				var k := "clock_soldier"
 				var keep := keep0 + heavy_keep
+				var net_cap: Array = CwRework.ai_netter_cap(self, AILessons.cw_netters(self, mini(3, others / 7)))      # (clockwork-rework: v riders and Raptors)
 				if army.size() >= 8 and netters == 0 and others >= 7 and _tension_ok(w, Defs.NETTER, keep):
 					k = Defs.NETTER          # (the first Netter before the rest: one stopper with the army early)
-				elif army.size() >= 8 and netters < AILessons.cw_netters(self, mini(3, others / 7)) and springers >= 4 and _tension_ok(w, Defs.NETTER, keep):
+				elif army.size() >= 8 and netters < int(net_cap[0]) and (springers >= 4 or bool(net_cap[1])) and _tension_ok(w, Defs.NETTER, keep):
 					k = Defs.NETTER
 				elif AILessons.cw_springer(self, springers, soldiers, springers * 3 < soldiers * 2 + 3 or flush) and _tension_ok(w, Defs.SPRINGER, keep):
 					k = Defs.SPRINGER

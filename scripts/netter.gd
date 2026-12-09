@@ -30,7 +30,7 @@ static func danger(o: Unit) -> float:
 		v *= 1.3
 	if o.d.get("air", false):
 		v += 60.0
-	return v * (1.0 + minf(float(o.kills) * 0.05, 1.0))
+	return v * (1.0 + minf(float(o.kills) * 0.05, 1.0)) * CwRework.net_pick_k(o)     # (fast units first: clockwork-rework)
 
 
 ## Is unit o caught (more than a moment left) or about to be (a net flying at it)?
@@ -115,14 +115,17 @@ static func fire(u: Unit, e: Entity) -> ChainNet:
 ## it stops where it is and cannot move (Unit._move holds it while net_t lasts) nor cast a spell or use an ability (a
 ## spell it was casting is lost), but it can still attack whatever is in its reach; a flyer comes down to the ground; the
 ## weights hurt a little (`dmg`). Not a stun: no stun_t, no stars (StunMark).
-static func catch(o: Unit, by: Entity, dmg: float) -> void:
+static func catch(o: Unit, by: Entity, dmg: float, spread := true) -> void:
 	if o == null or not is_instance_valid(o) or o.dead or o.off_field or o.aboard != null:
 		return
 	var g := o.game
 	if too_big(o):
 		o.take_damage(dmg, by if is_instance_valid(by) else null, Entity.BLOW_RANGED)
 		return
-	var t := float(Defs.NET["time"])
+	var t := CwRework.net_time(o)       # (a FAST unit is held longer: clockwork-rework)
+	if by != null and is_instance_valid(by) and t > float(Defs.NET["time"]):
+		g.stat_add(by.team, "cwrw_fast_nets", 1)
+		CwRework.net_rewind(by)       # (a fast unit caught: the next net sooner, clockwork-rework)
 	var fresh := o.net_t <= 0.0
 	o.net_t = maxf(o.net_t, t)
 	if o.phase == "cast":
@@ -140,6 +143,12 @@ static func catch(o: Unit, by: Entity, dmg: float) -> void:
 		fx.scale = Vector2(0.5, 0.4)
 	if fresh and g.mlog and by != null and (by.team == g.human or o.team == g.human):
 		g.mlog.add("%s's Netter caught %s's %s" % [g.mlog.who(by.team), g.mlog.who(o.team), String(o.d["name"])])
+	if spread and not o.dead:
+		var o2 := CwRework.net_spread(o)       # (the net spreads onto a second enemy beside it: clockwork-rework)
+		if o2 != null:
+			if by != null:
+				g.stat_add(by.team, "cwrw_spread", 1)
+			catch(o2, by, dmg, false)
 
 
 ## Where the spread net sits over caught unit u (local px from its feet): its body, a flyer's on the ground.

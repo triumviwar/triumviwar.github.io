@@ -36,6 +36,7 @@ func step(g: Game, secs: float) -> void:
 
 
 func _run() -> void:
+	CwRework.force("owl", false)      # (the Owl's old talons are tested here; the bomber in tools/test_clockwork_rework.gd)
 	var g := U.make(root)
 	await process_frame
 	await process_frame

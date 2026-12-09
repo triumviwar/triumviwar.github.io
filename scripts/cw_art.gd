@@ -387,7 +387,7 @@ static func icon(name: String) -> Texture2D:
 		var oy := 60 - big.get_height()
 		img.blend_rect(big, Rect2i(0, 0, big.get_width(), big.get_height()), Vector2i(ox, oy))
 		t = ImageTexture.create_from_image(img)
-	elif name.begins_with("ab_cw_") or name == "ab_siding" or name == "ab_shield" or name == "research_shield" or name == "research_long_chain" or name == "ab_gear_view" or name.ends_with("_dart"):
+	elif name.begins_with("ab_cw_") or name == "ab_siding" or name == "ab_shield" or name == "research_shield" or name == "research_long_chain" or CwRework.NEW_ICONS.has(name) or name == "ab_gear_view" or name.ends_with("_dart"):
 		# (ab_shield / research_shield: placeholders until assets/icons/clockwork/ab_shield.png and research_shield.png are
 		# drawn; the HUD takes those files first, with no code)
 		var img2 := Image.create(64, 64, false, Image.FORMAT_RGBA8)
@@ -465,6 +465,67 @@ static func _ability_glyph(img: Image, name: String) -> void:
 				var a4 := TAU * float(k) / 7.0 + 0.3
 				_disc(img, 46 + int(round(cos(a4) * 10.0)), 19 + int(round(sin(a4) * 10.0)), 2.0, Color(1.0, 0.9, 0.55))
 			_disc(img, 46, 19, 3.5, INK)
+		"research_tempered_springs":
+			# TEMPERED SPRINGS (clockwork-rework; a stand-in, docs/art_style_inconsistency.md): a clock-hand sword over a
+			# coiled spring, three speed lines behind the blade
+			for k in 5:
+				_disc(img, 20 + k * 6, 46 + (2 if k % 2 == 0 else -2), 5.0, INK)
+			for k in 5:
+				_disc(img, 20 + k * 6, 46 + (2 if k % 2 == 0 else -2), 3.0, BRASS)
+			_ln(img, Vector2(14, 38), Vector2(50, 8), INK, 7)
+			_ln(img, Vector2(14, 38), Vector2(50, 8), TIN, 3)
+			_ln(img, Vector2(10, 30), Vector2(22, 42), BRASS, 4)
+			for k in 3:
+				_ln(img, Vector2(52 + k * 3, 18 + k * 7), Vector2(60, 16 + k * 7), SPARK, 2)
+		"research_master_keys":
+			# MASTER KEYS: a big winding key, its bow a ring, two turn arrows round its shaft
+			_disc(img, 20, 22, 12.0, INK)
+			_disc(img, 20, 22, 10.0, BRASS)
+			_disc(img, 20, 22, 5.0, Color(0.16, 0.15, 0.17))
+			_ln(img, Vector2(28, 30), Vector2(52, 54), INK, 7)
+			_ln(img, Vector2(28, 30), Vector2(52, 54), BRASS, 3)
+			_ln(img, Vector2(46, 48), Vector2(40, 54), BRASS, 4)
+			_ln(img, Vector2(50, 44), Vector2(56, 38), BRASS, 4)
+			for k in 7:
+				var a := -1.2 + float(k) * 0.35
+				_disc(img, 40 + int(round(cos(a) * 14.0)), 34 + int(round(sin(a) * 14.0)), 1.6, SPARK)
+		"research_tight_winding":
+			# TIGHT WINDING: a ratchet wheel with its pawl, a bolt flying off it
+			for k in 10:
+				var a2 := TAU * float(k) / 10.0
+				_disc(img, 24 + int(round(cos(a2) * 15.0)), 38 + int(round(sin(a2) * 15.0)), 3.5, INK)
+			_disc(img, 24, 38, 14.0, INK)
+			_disc(img, 24, 38, 12.0, STEEL)
+			_disc(img, 24, 38, 4.0, BRASS)
+			_ln(img, Vector2(40, 22), Vector2(30, 26), TIN, 3)
+			_ln(img, Vector2(34, 12), Vector2(60, 12), INK, 6)
+			_ln(img, Vector2(34, 12), Vector2(60, 12), BRASS, 2)
+			_ln(img, Vector2(54, 7), Vector2(60, 12), SPARK, 2)
+			_ln(img, Vector2(54, 17), Vector2(60, 12), SPARK, 2)
+		"research_long_arms":
+			# LONG ARMS: a long rod with a crescent blade at its end, an arrow along it
+			_ln(img, Vector2(10, 10), Vector2(40, 46), INK, 6)
+			_ln(img, Vector2(10, 10), Vector2(40, 46), TIN, 2)
+			_disc(img, 10, 10, 4.0, BRASS)
+			for k in 9:
+				var a3 := 0.2 + float(k) * 0.2
+				_disc(img, 40 + int(round(cos(a3) * 12.0)), 46 + int(round(sin(a3) * 12.0)) - 6, 3.0, INK)
+			for k in 9:
+				var a4 := 0.2 + float(k) * 0.2
+				_disc(img, 40 + int(round(cos(a4) * 12.0)), 46 + int(round(sin(a4) * 12.0)) - 6, 1.8, STEEL)
+			_ln(img, Vector2(30, 8), Vector2(56, 34), SPARK, 2)
+			_ln(img, Vector2(56, 26), Vector2(56, 34), SPARK, 2)
+			_ln(img, Vector2(48, 34), Vector2(56, 34), SPARK, 2)
+		"research_heavy_weights":
+			# HEAVY WEIGHTS: the Owl's pendulum weight, dark and heavy, falling onto a burst
+			_ln(img, Vector2(32, 4), Vector2(32, 16), TIN, 2)
+			_disc(img, 32, 26, 11.0, INK)
+			_disc(img, 32, 26, 9.0, Color(0.30, 0.30, 0.34))
+			_disc(img, 32, 26, 3.0, Color(0.9, 0.2, 0.15))
+			for k in 8:
+				var a5 := PI + float(k) * PI / 7.0
+				_ln(img, Vector2(32, 54), Vector2(32, 54) + Vector2.from_angle(a5) * 12.0, Color(1.0, 0.6, 0.2), 3)
+			_disc(img, 32, 54, 5.0, Color(1.0, 0.85, 0.4))
 		"research_long_chain":
 			# LONG CHAIN (escapement-research, 0.38.19; a stand-in until assets/icons/clockwork/research_long_chain.png is
 			# painted, docs/art_style_inconsistency.md): a chain net flung far, its weights at the corners, a long arrow under it

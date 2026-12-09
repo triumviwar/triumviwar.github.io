@@ -940,3 +940,13 @@ Painted by ChatGPT, put together in code:
   the body was (the torn-body puff); a flyer jumps straight down onto the body. An "eat" strip (head down, tearing) per
   creature would read far better. A FRENZY is shown only as a pulsing red tint of the Tyrant Challenger's sprite
   (self_modulate) and a red splash where the eaten one stood.
+## The Clockwork rework's five research icons (code, clockwork-rework; docs/clockwork_rework.md)
+- Placeholder command icons drawn in code (CwArt._ability_glyph, names in CwRework.NEW_ICONS): `research_tempered_springs`
+  (a clock-hand sword over a coiled spring, speed lines), `research_master_keys` (a big winding key, turn marks round its
+  shaft), `research_tight_winding` (a ratchet wheel and pawl, a bolt flying off), `research_long_arms` (a long pendulum rod
+  with a crescent blade, an arrow along it), `research_heavy_weights` (the Owl's dark pendulum weight falling onto a burst).
+- To paint: one 64 x 64 icon each in the style of `assets/icons/clockwork/research_long_chain.png` (brass and dark
+  steel on the dark Clockwork card); a file `assets/icons/clockwork/<name>.png` drops in with no code (the HUD takes the
+  file first). ChatGPT prompts in docs/clockwork_rework.md.
+- The SPRING SHOCK ring (a brass ground ring where a Springer lands, Game.area_mark) and the bomber Owl's bigger burst
+  (the owl_blast effect scaled up) reuse existing art: nothing new drawn.

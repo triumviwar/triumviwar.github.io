@@ -23,7 +23,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 GODOT = os.environ.get("GODOT", "/home/claude/godot/godot")
 CROWN = ["M", "MC", "MCH", "MMo", "MCMo", "MH", "H", "D", "MD", "MO", "MB", "MMi", "CH"]
 BROOD = ["R", "R3S1", "R1S1", "R1S3", "S", "B", "RSB", "TC", "TCS", "VC", "StC", "RSTd", "RSy"]
-CLOCKWORK = ["K", "KW", "KN", "KP", "P", "Sp", "KSp", "KB", "Se", "KSe", "O", "CW", "KGW", "KPN"]
+CLOCKWORK = ["K", "KW", "KN", "KP", "P", "Sp", "KSp", "KB", "Se", "KSe", "O", "CW", "KGW", "KPN", "PN", "SeP", "KSp2"]
 COMPS = {"crown": CROWN, "brood": BROOD, "clockwork": CLOCKWORK}
 CROWN_NAMES = {
     "M": "Musketeers", "MC": "Musketeers + Field Cannons", "MCH": "the computer's wave (Musketeers, Cannons, Horsemen)",

@@ -35,7 +35,7 @@ func _run() -> void:
 			at_works.append(k)
 	at_esc.sort()
 	check("the Escapement holds 3 researches: HIGH LEAP, LONG CHAIN, SHIELD WALL", at_esc == ["high_leap", "long_chain", "shield_wall"], str(at_esc))
-	check("the Light Works researches nothing now", at_works.is_empty(), str(at_works))
+	check("the Light Works researches only TEMPERED SPRINGS (clockwork-rework)", at_works == ["tempered_springs"], str(at_works))
 	check("LONG CHAIN exists, a drill on Netters, costs cogs and Tension", not lc.is_empty() and bool(lc.get("drill", false)) and Array(lc.get("kinds", [])) == [Defs.NETTER] \
 			and int(lc.get("cost", 0)) > 0 and Defs.tension_cost(lc) > 0)
 	var base := float(Defs.UNITS[Defs.NETTER]["range"])

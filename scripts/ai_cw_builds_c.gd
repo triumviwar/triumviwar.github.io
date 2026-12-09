@@ -416,7 +416,7 @@ func _defend(thr: Vector2) -> void:
 				bd = dd
 				best = o
 		if best != null:
-			u.cmd_attack(best)
+			CwRework.ai_owl_attack(u, best)
 		else:
 			u.cmd_move(thr, true)
 
@@ -443,7 +443,7 @@ func _at_home() -> void:
 			if u.target == null or not is_instance_valid(u.target) or u.target.dead:
 				var foe_u = _ground_foe_near(cc, 330.0, u)
 				if foe_u != null:
-					u.cmd_attack(foe_u)
+					CwRework.ai_owl_attack(u, foe_u)
 				else:
 					# (a little ahead of the cranks toward the post: a crank winding an Owl on the move follows it)
 					var lead := cc + (post - cc).normalized() * minf(70.0, cc.distance_to(post))
@@ -669,7 +669,7 @@ func _out() -> void:
 		if cur == pick or (cur != null and cur is Unit and pick is Building):
 			continue
 		if u.can_hit(pick):
-			u.cmd_attack(pick)
+			CwRework.ai_owl_attack(u, pick)
 	var busy := flock.any(func(u: Unit) -> bool: return u.target != null and is_instance_valid(u.target) and not u.target.dead)
 	if not busy and game.clock - since > 4.0:
 		# done here: the next target, if the wind and the flock allow
@@ -1051,7 +1051,7 @@ func _crank_tick() -> void:
 		# (ground-only enemies with the flock by the post: the Owls see them off, the cranks keep winding)
 		for u in flock:
 			if (u.target == null or not is_instance_valid(u.target) or u.target.dead) and u.can_hit(o):
-				u.cmd_attack(o)
+				CwRework.ai_owl_attack(u, o)
 	if danger and game.clock - _post_bad_t > 40.0:
 		_lost_at[Vector2i(int(post.x / 256.0), int(post.y / 256.0))] = true
 		var was := post

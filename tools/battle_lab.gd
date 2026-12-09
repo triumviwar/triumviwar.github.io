@@ -91,16 +91,20 @@ const CLOCKWORK := {
 	"CW": {"clock_soldier": 0.35, "pendulum": 0.2, "ballista": 0.15, "netter": 0.1, "springer": 0.05, "winder": 0.15},   # (the computer's usual push)
 	"KGW": {"clock_soldier": 0.7, "great_winder": 0.3},                     # the Great Winder instead of Winders
 	"KPN": {"clock_soldier": 0.4, "pendulum": 0.25, "netter": 0.2, "winder": 0.15},
+	# (clockwork-rework: the comps each weak unit's new job should win)
+	"PN": {"pendulum": 0.5, "netter": 0.35, "winder": 0.15},                # Netters + Pendulums (v riders, Raptors)
+	"SeP": {"brass_serpent": 0.4, "pendulum": 0.45, "winder": 0.15},        # the Serpent tanking in front of the Pendulums
+	"KSp2": {"clock_soldier": 0.35, "springer": 0.5, "winder": 0.15},       # Springers over the wall, Clock Soldiers at it
 }
 const COMPS := {"crown": CROWN, "brood": BROOD, "clockwork": CLOCKWORK}
 ## what each side has researched by then
 const TECH := {
 	"early": {"crown": ["bayonet"], "brood": [], "clockwork": []},
 	"mid": {"crown": ["bayonet", "matchlock", "charge", "charges", "pouch"], "brood": ["nb_pack_hunt", "nb_long_spit"],
-		"clockwork": ["shield_wall", "high_leap"]},
+		"clockwork": ["shield_wall", "high_leap", "tempered_springs", "tight_winding", "master_keys"]},
 	"late": {"crown": ["bayonet", "matchlock", "flintlock", "charge", "charges", "pouch", "armour", "quadrant"],
 		"brood": ["nb_pack_hunt", "nb_long_spit", "nb_slither", "nb_battering_horns", "nb_fog", "nb_miasma", "nb_updraft"],
-		"clockwork": ["shield_wall", "high_leap", "long_chain", "owl_morph"]},
+		"clockwork": ["shield_wall", "high_leap", "long_chain", "owl_morph", "tempered_springs", "tight_winding", "master_keys", "long_arms", "heavy_weights"]},
 }
 const FRONT := ["brute", "tyrant_challenger", "raptor", "storm_challenger", "tyrannosaur", "cuirassier", "dragoon", "dismounted", "musketeer"]
 const GUNS := ["cannon", "mortar"]
@@ -412,6 +416,19 @@ func _make_choke(mid: Vector2, dir: Vector2) -> void:
 		g._pq_cache.clear()
 
 
+## (clockwork-rework) A palisade row of side A's walls across `dir` at `at`, 26 tiles long (no gate).
+func _make_palisade(at: Vector2, dir: Vector2) -> void:
+	var c0: Vector2i = g.cell_of(at)
+	var dv := Vector2i(int(round(dir.x)), int(round(dir.y)))
+	var perp := Vector2i(-dv.y, dv.x)
+	for s in range(-13, 14):
+		var cc: Vector2i = c0 + perp * s
+		if g.in_map(cc) and g.solid[g.idx(cc)] == 0 and g.cliff[g.idx(cc)] == 0 and g.water[g.idx(cc)] == 0:
+			g._add_building("wall", 0, cc, true)
+	if "_pq_cache" in g:
+		g._pq_cache.clear()
+
+
 ## THE RAMP: the ramp nearest the map's middle with flat room above it and below it. [top spot, bottom spot, up direction]
 func _ramp() -> Array:
 	var key := g.map_name if "map_name" in g else "m"
@@ -607,6 +624,16 @@ func _fight(cc: String, bc: String, size: int, ground: String, sd: int) -> Dicti
 			c_dir = dir
 			hold = c_at
 			holder = 0
+		"wall":
+			# (clockwork-rework) THE WALLED LINE: as "set", with a palisade row two and a half tiles in front of side A
+			# (its own, built), right across the way side B comes: Springers jump it, the rest must break it
+			_wide = true
+			c_at = mid - dir * 12.0 * Defs.TILE
+			b_at = mid + dir * 22.0 * Defs.TILE
+			c_dir = dir
+			hold = c_at
+			holder = 0
+			_make_palisade(c_at + dir * 2.5 * Defs.TILE, dir)
 		"choke":
 			_make_choke(mid, dir)
 			_wide = true

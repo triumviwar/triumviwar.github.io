@@ -176,6 +176,19 @@ func _wcc_counters() -> Dictionary:
 	return o
 
 
+## (clockwork-rework) what the rework's parts did, by team (Game.stats "cwrw_*"; scripts/cw_rework.gd). Read only.
+func _cwrw_counters() -> Dictionary:
+	var o := {}
+	for tm in n:
+		var d := {}
+		for k in ["cwrw_shocks", "cwrw_shocked", "cwrw_ai_jumps", "cwrw_fast_nets", "cwrw_spread", "cwrw_soaked", "cwrw_owl_bombs", "cwrw_army_held"]:
+			d[k] = int(g.stats[tm].get(k, 0))
+		for k in CwRework.NEW_RESEARCH:
+			d["has_" + k] = g.has_tech(tm, k)
+		o[str(tm)] = d
+	return o
+
+
 func _crown_counters() -> Dictionary:
 	var o := {}
 	for tm in n:
@@ -785,6 +798,7 @@ func _finish() -> void:
 		scouting[str(tm)] = e
 	var res := {"map": map, "seed": seed_, "scouting": scouting, "version": ProjectSettings.get_setting("application/config/version", ""),
 		"crown_ai": _crown_counters(),
+		"cwrw": _cwrw_counters(),
 		"cw_micro": {"0": AICwMicro.counters(0), "1": AICwMicro.counters(1)},      # (clockwork-micro: its parts' counters, a team each)
 		"wcc": _wcc_counters(),     # (wr1000-crown-clockwork: how often each AIWccr change acted, a side each)
 		"brood_linger": _linger_counters(),

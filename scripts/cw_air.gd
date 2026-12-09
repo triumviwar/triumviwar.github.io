@@ -205,7 +205,10 @@ static func drop_point(u: Unit) -> Vector2:
 
 
 ## Where a bomb let go by unit u over building b lands: the point of b's footprint nearest u's ground point, `inside` px in.
-static func impact_point(u: Unit, b: Building) -> Vector2:
+static func impact_point(u: Unit, e: Entity) -> Vector2:
+	if not (e is Building):
+		return e.position          # (the bomber: on a unit's feet; it can step out while the weight falls)
+	var b := e as Building
 	var r := b.rect()
 	var near := u.position.clamp(r.position, r.end)
 	var inward := (r.get_center() - near)
@@ -216,7 +219,7 @@ static func impact_point(u: Unit, b: Building) -> Vector2:
 
 ## The weight is let go: a real bomb falls from where it hung onto the building and bursts there (the damage is the
 ## bomb's, when it lands: Game.owl_bomb_land).
-static func drop_bomb(u: Unit, b: Building) -> OwlBomb:
+static func drop_bomb(u: Unit, b: Entity) -> OwlBomb:
 	var g := u.game
 	var ob: Dictionary = Defs.OWL_BOMB
 	var bomb := OwlBomb.new()
@@ -225,12 +228,14 @@ static func drop_bomb(u: Unit, b: Building) -> OwlBomb:
 	bomb.to = impact_point(u, b)
 	bomb.ground_from = Vector2(bomb.from.x, u.position.y)
 	bomb.duration = float(ob["fall"]) + float(ob["fall_per"]) * bomb.ground_from.distance_to(bomb.to)
-	bomb.damage = float(ob["damage"]) * (1.0 + minf(u.kills * float(Defs.VET["per_kill"]), float(Defs.VET["max"])))
+	bomb.damage = float(CwRework.bomb_numbers(g, u.team)[0]) * (1.0 + minf(u.kills * float(Defs.VET["per_kill"]), float(Defs.VET["max"])))
 	bomb.team = u.team
 	bomb.shooter = u
 	g.add_child(bomb)
-	g.area_mark("ring", u.team, bomb.to, Vector2.ZERO, float(ob["radius"]), 0.0, "brass", bomb.duration, true)     # (where it will land)
+	g.area_mark("ring", u.team, bomb.to, Vector2.ZERO, float(CwRework.bomb_numbers(g, u.team)[1 if b is Building else 3]), 0.0, "brass", bomb.duration, true)     # (where it will land)
 	u.bombs += 1
+	if not (b is Building):
+		g.stat_add(u.team, "cwrw_owl_bombs", 1)      # (the bomber on a group, clockwork-rework)
 	u.last_bomb = bomb
 	if g.net != null and not g.puppet:
 		g.net.note_bomb(bomb)          # (online host: the guest sees it fall and burst)
