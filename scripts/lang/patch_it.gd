@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.419": ["Bilanciamento: il Pendolo colpisce più forte gli edifici (bonus contro edifici da 1,25 a 2): circa 15 danni al secondo su un Municipio, vicino a un Colosso di StarCraft 2."],
 	"0.38.418": ["Grafica: nuovi fogli ChatGPT del Molla che alza il braccio per sparare (cinque direzioni) e di un Carro della polvere a grandezza reale (non ancora nel gioco)."],
 	"0.38.417": ["Computer della Covata: può chiudere la rampa della base principale con una Tartaruga-Tumulo quando arrivano i Cavalieri (spento per impostazione, interruttore rampblock:on; non ha aiutato contro il computer della Corona). Le unità sotto un nuovo edificio o tartaruga vanno in un punto raggiungibile, mai su una scogliera, e non passano attraverso una creatura radicata nemica. I computer smettono di inseguire un esploratore che non vedono più."],
 	"0.38.416": ["Telecamera da spettatore bloccata su una fazione: guarda dove guarderebbe il suo comandante. Un attacco alla base entra subito (la Madre e le creature radicate della Covata contano come base), poi le battaglie dell'esercito e le sue decisioni, e mai ciò che la fazione non vede."],

@@ -1179,7 +1179,7 @@ const UNITS := {
 		"tags": ["armored", "massive"],
 		"name": "Pendulum", "hp": 340, "armor": 2, "speed": 46, "cost": 200, "tension": 75, "time": 35.0, "supply": 4,
 		"sight": 8, "range": 32, "damage": 12, "cooldown": 0.76, "aim": 0.35, "radius": 20, "from": "heavy_works",
-		"building_bonus": 1.25, "requires": "escapement", "big_gear": true, "anti_air": true, "faction": "clockwork",
+		"building_bonus": 2.0, "requires": "escapement", "big_gear": true, "anti_air": true, "faction": "clockwork",
 		"art_scale": 1.3,      # (drawn 30% bigger: owner 2026-11-13 "too small currently"; its body radius unchanged)
 		"about": "A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep in turn, like scythes, and every blow cuts EVERY enemy in the wide arc in front of it (never your own units), light units hardest. The blades reach up for flyers in the arc too, for three quarters of the blow. Slow and tough. Made at the Heavy Works (once an Escapement works). Costs Tension.",
 	},

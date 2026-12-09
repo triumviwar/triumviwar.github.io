@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.419", "items": [
+		"Balance: the Pendulum hits buildings harder (building bonus 1.25 to 2): about 15 damage a second on a Town Hall, close to a StarCraft 2 Colossus.",
+	]},
 	{"v": "0.38.418", "items": [
 		"Art: new ChatGPT sheets for the Springer raising its arm to shoot (five directions) and a full-size Powder Wagon (not in the game yet).",
 	]},
