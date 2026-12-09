@@ -1593,6 +1593,28 @@ func _bo_log(text: String) -> void:
 		game.mlog.add("%s's build order: %s (supply %d, %d labourers, %d gold)" % [game.mlog.who(team), text, game.supply_used(team), game.workers(team).size(), _gold()])
 
 
+## The opening's state for a save (SaveGame.capture): its steps, the next one, over or not (owner's game 2026-12-09:
+## a resumed match began the Clockwork's opening again; the Crown's had the same hole).
+func bo_state() -> Dictionary:
+	return {"plan": _bo_plan.duplicate(true), "i": bo_i, "done": bo_done, "why": bo_why, "army": bo_army,
+		"army_cap": bo_army_cap, "lab_cap": bo_lab_cap, "army_first": bo_army_first}
+
+
+## A resumed match (SaveGame.restore) goes on with its opening where it was, or with it over.
+func bo_restore(st: Dictionary) -> void:
+	if st.get("plan") is Array:
+		_bo_plan = (st["plan"] as Array).duplicate(true)
+	bo_i = int(st.get("i", bo_i))
+	bo_army = bool(st.get("army", bo_army))
+	bo_army_cap = int(st.get("army_cap", bo_army_cap))
+	bo_lab_cap = int(st.get("lab_cap", bo_lab_cap))
+	bo_army_first = bool(st.get("army_first", bo_army_first))
+	if bool(st.get("done", false)):
+		bo_done = true
+		bo_why = String(st.get("why", "resumed"))
+		bo_reserve = 0
+
+
 func _bo_end(why: String) -> void:
 	if bo_done:
 		return

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.433": ["Correctif : une partie reprise garde aussi l'ouverture de l'ordinateur Couronne là où elle en était (il pouvait recommencer son ordre de construction)."],
 	"0.38.432": ["Correctif : une partie reprise après que le téléphone a mis le jeu en veille ne fait plus recommencer l'ouverture à l'ordinateur Rouage (il posait des Régulateurs et des Ateliers au lieu de refaire son armée). Graphismes : les engrenages des arbres de falaise ont maintenant le même laiton que les anneaux."],
 	"0.38.431": ["Graphismes : la Mère de la Couvée ne se cabre plus en pondant ; elle reste couchée sur son nid et l'œuf apparaît."],
 	"0.38.430": ["Notes : la pose de ponte de la Mère de la Couvée est sur la liste des tâches artistiques, à redessiner de zéro."],

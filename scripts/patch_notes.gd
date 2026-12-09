@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.433", "items": [
+		"Fix: a resumed match also keeps the Crown computer's opening where it was (it could start its build order again).",
+	]},
 	{"v": "0.38.432", "items": [
 		"Fix: a match resumed after the phone put the game away no longer makes the Clockwork computer start its opening build again (it used to lay Regulators and Works instead of rebuilding its army). Art: the cliff shafts' gears are now the same brass as the gear rings.",
 	]},

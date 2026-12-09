@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.433": ["Correzione: una partita ripresa mantiene anche l'apertura del computer della Corona dov'era (poteva ricominciare l'ordine di costruzione)."],
 	"0.38.432": ["Correzione: una partita ripresa dopo che il telefono ha messo via il gioco non fa più ricominciare l'apertura al computer Ingranaggio (costruiva Regolatori e Officine invece di rifare l'esercito). Grafica: gli ingranaggi degli alberi di scogliera ora hanno lo stesso ottone degli anelli."],
 	"0.38.431": ["Grafica: la Madre della Covata non si impenna più quando depone un uovo; resta sdraiata sul nido e l'uovo appare."],
 	"0.38.430": ["Note: la posa di deposizione della Madre della Covata è nella lista dei lavori grafici, da ridisegnare da zero."],
