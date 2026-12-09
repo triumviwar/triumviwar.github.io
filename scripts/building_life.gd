@@ -42,7 +42,7 @@ const BELL_VOLUME := -14.0
 ## flashes the ripped one for `flash` s when it is hit) and, while its side has a built Horse
 ## Breeder, a wooden vaulting-horse PROP stands on the yard's patch (checked twice a second).
 ## While it trains, the man being trained (the queue's first entry, his own sprites, team-coloured,
-## shrunk to the building) drills there, a round of `every` s at least, looping, and the drill
+## shrunk to 0.85 of a real man: owner 2026-12-09, was 0.72) drills there, a round of `every` s at least, looping, and the drill
 ## switches at once when the first entry changes (DRILL_MEN, _drill_plan):
 ##  - "shoot" (Musketeer, Guardsman: musket; Officer, Armoured Officer: pistol): he stands on the
 ##    patch facing the dummy (`feet`; `feet_prop` with the prop up, out of its way) and aims,
@@ -60,7 +60,7 @@ const BELL_VOLUME := -14.0
 ## foot, `target` what the shots hit. Only drawn while the building is on screen and seen,
 ## nothing is allocated per frame.
 const DRILL_ART := {
-	"strip": "res://assets/buildings/drill_%s/%s.png", "anchor": Vector2(32.4, 24.5), "floor": Vector2(42, 56),
+	"strip": "res://assets/buildings/drill_%s/%s.png", "anchor": Vector2(38.25, 28.9), "floor": Vector2(50, 66),
 	"prop": "res://assets/buildings/barracks_props/horse_prop.png",
 	"dummy": ["res://assets/buildings/barracks_props/dummy_intact.png", "res://assets/buildings/barracks_props/dummy_damaged.png"],
 	"states": {
@@ -75,9 +75,9 @@ const DRILL_ART := {
 ## "art_a" / "foot_a"). "art": the strips of the man himself; "foot": the man on foot he is
 ## with no prop.
 const DRILL_MEN := {
-	"musketeer": {"act": "shoot", "art": "musketeer", "art_a": "musketeer_armoured", "muzzle": Vector2(22, -15),
+	"musketeer": {"act": "shoot", "art": "musketeer", "art_a": "musketeer_armoured", "muzzle": Vector2(26, -18),
 		"anims": [["aim_e", 0.25], ["fire_e", 0.15], ["reload_e", 0.2], ["idle_e", 0.35]]},
-	"dismounted": {"act": "shoot", "art": "dismounted", "art_a": "dismounted_armoured", "muzzle": Vector2(9, -14), "muzzle_a": Vector2(12, -19),
+	"dismounted": {"act": "shoot", "art": "dismounted", "art_a": "dismounted_armoured", "muzzle": Vector2(11, -17), "muzzle_a": Vector2(14, -22),
 		"anims": [["aim_e", 0.55], ["fire_e", 0.15], ["idle_e", 0.35]]},
 	"cuirassier": {"act": "sabre", "art": "horseman", "art_a": "cuirassier", "foot": "dismounted", "foot_a": "dismounted_armoured"},
 	"dragoon": {"act": "mount", "art": "dragoon", "art_a": "dragoon_armoured", "foot": "musketeer", "foot_a": "musketeer_armoured"},

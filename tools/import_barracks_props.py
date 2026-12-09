@@ -42,12 +42,12 @@ from import_art import snap_team  # noqa: E402
 from import_cannon2 import defringe  # noqa: E402
 from import_horse_units import load, shrink  # noqa: E402
 
-MAN_SCALE = 0.72           # same as the Musketeer drill (tools/import_buildings_v2.py)
-DUMMY_H = 27               # game px: the dummy's height (a man is about 20, with his hat)
+MAN_SCALE = 0.85           # same as the Musketeer drill (was 0.72, owner 2026-12-09) (tools/import_buildings_v2.py)
+DUMMY_H = 32               # game px: the dummy's height (a man is about 28, with his hat)
 PROP_LEN = 1.0            # the prop's height, in horses' heights at the building's scale (cell px 41 tall)
 HORSE_H = 41.0             # the riderless horse's height in the mount strips' cells (the mask)
-MOUNT_CELL = (84, 62)      # game px: the mounted men's strips' cell
-MOUNT_FLOOR = (42, 56)     # where the horse's hooves' middle (the prop's floor middle) is in it
+MOUNT_CELL = (100, 74)     # game px: the mounted men's strips' cell
+MOUNT_FLOOR = (50, 66)     # where the horse's hooves' middle (the prop's floor middle) is in it
 FOOT_CELL = (90, 36)
 MEN = {
     "musketeer_armoured": ["aim_e", "fire_e", "reload_e", "idle_e"],

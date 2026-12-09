@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.426": ["Graphismes : les hommes à l'exercice dans la cour de la Caserne (et leur mannequin de paille et leur cheval de bois) sont plus grands, 0,85 d'un vrai soldat (contre 0,72), plus proches des soldats qui en sortent."],
 	"0.38.425": ["Équilibrage : chaque unité frappe désormais les bâtiments 60 % plus fort, donc les soldats ordinaires abattent les bâtiments plus vite (un Mousquetaire seul rase un Hôtel de ville en moins de 4 minutes, contre 6,5). Les unités de siège sont entre leurs anciens temps et ceux de StarCraft II : Mortier 55 s (contre 2,5 min), Brute 32 s, Père Tyran 39 s, Pères Venimeux et de la Tempête environ 1 min, Mère de la Couvée 47 s, Baliste à ressort 55 s, Pendule 79 s ; le Canon de campagne reste à 35 s."],
 	"0.38.424": ["Outils : un test qui mesure le temps que met chaque unité de siège pour abattre seule un Hôtel de ville (pour comparer avec StarCraft II)."],
 	"0.38.423": ["Ordinateur de la Couvée : essai d'une larve qui guette la route sous la rampe de la Couronne et signale les cavaliers pour fermer la rampe à temps. Mesuré moins bon, donc désactivé (rampblock:scout)."],

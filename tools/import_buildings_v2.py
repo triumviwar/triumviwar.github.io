@@ -89,7 +89,7 @@ YOKE_OVER = 4         # sheet px: the yoke a little wider than the opening (its 
 # Barracks: where the drilling Musketeer's feet stand and the target's middle (sheet px)
 DRILL = {"built": {"feet": (250, 447), "target": (357, 392)},
          "damaged": {"feet": (1000, 447), "target": (1100, 393)}}
-MAN_SCALE = 0.72      # of the Musketeer (34 px cell: about 20 px tall at the barracks)
+MAN_SCALE = 0.85      # of the Musketeer (34 px cell: about 28 px tall at the barracks; was 0.72, owner 2026-12-09)
 MAN_ANIMS = ["aim_e", "fire_e", "reload_e", "idle_e"]
 
 # Horse Breeder: the part of the paddock the horses walk (an ellipse on the ground, sheet px:

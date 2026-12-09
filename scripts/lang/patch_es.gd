@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.426": ["Arte: los hombres que entrenan en el patio del Cuartel (y su muñeco de paja y caballo de madera) son más grandes, 0,85 de un soldado real (antes 0,72), y se parecen más a los soldados que salen."],
 	"0.38.425": ["Equilibrio: toda unidad golpea ahora los edificios un 60% más fuerte, así que los soldados comunes derriban edificios más rápido (un Mosquetero solo derriba un Ayuntamiento en menos de 4 minutos, antes 6,5). Las unidades de asedio quedan entre sus tiempos antiguos y los de StarCraft II: Mortero 55 s (antes 2,5 min), Bruto 32 s, Padre Tirano 39 s, Padres Venenoso y de la Tormenta cerca de 1 min, Madre de la Camada 47 s, Balista de Resorte 55 s, Péndulo 79 s; el Cañón de Campaña sigue en 35 s."],
 	"0.38.424": ["Herramientas: una prueba que mide cuánto tarda cada unidad de asedio en derribar sola un Ayuntamiento (para comparar con StarCraft II)."],
 	"0.38.423": ["Ordenador de la Camada: prueba de una larva que vigila el camino bajo la rampa de la Corona y avisa de los jinetes, para cerrar la rampa a tiempo. Midió peor, así que queda apagado (rampblock:scout)."],

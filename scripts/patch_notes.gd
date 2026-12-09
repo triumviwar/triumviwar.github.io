@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.426", "items": [
+		"Art: the men drilling in the Barracks yard (and their straw dummy and wooden horse) are bigger, 0.85 of a real soldier (were 0.72), so they look closer to the soldiers walking out.",
+	]},
 	{"v": "0.38.425", "items": [
 		"Balance: every unit now hits buildings 60% harder, so ordinary soldiers break buildings faster (a Musketeer alone takes a Town Hall in under 4 minutes, was 6.5). Siege units set between their old times and StarCraft II's: Mortar 55 s (was 2.5 min), Brute 32 s, Tyrant Sire 39 s, Venom and Storm Sires about 1 min, Brood Mother 47 s, Spring Ballista 55 s, Pendulum 79 s; the Field Cannon unchanged at 35 s.",
 	]},
