@@ -1876,6 +1876,56 @@ func _ballista_buttons(list: Array, units: Array) -> void:
 		toast("They crew your nearest Spring Ballista."), free, "Every Ballista's crew is full.", ""])
 
 
+## SWIFT DARTS (scripts/swift_dart.gd, Defs.DART), once researched: with Ballistas selected LOAD DART (each calls a free
+## Swift, or the Swifts selected with them fly over), THROW DART (a spot: the nearest loaded one throws), UNLOAD DART and
+## AUTO DART (on: it throws by itself at a clump round its target); with only Swifts selected, LOAD DART sends each to the
+## nearest Ballista without a dart.
+func _dart_buttons(list: Array, units: Array) -> void:
+	if not SwiftDart.researched(game, game.human):
+		return
+	var D: Dictionary = Defs.DART
+	var bals := units.filter(func(u: Unit) -> bool: return u.kind == Defs.BALLISTA_KIND and u.team == game.human)
+	var swifts := units.filter(func(u: Unit) -> bool: return u.kind == Defs.CUCKOO and u.team == game.human)
+	if bals.is_empty() and swifts.is_empty():
+		return
+	var tiles := int(round(float(D["radius"]) / Defs.TILE * 10.0)) / 10.0
+	var load_tip := Loc.t("A Swift flies to the Spring Ballista, folds its wings and lies in its bow as a dart (one a Ballista). Swifts selected with it go first; otherwise the nearest free Swift within %d tiles comes.") % int(round(float(D["call"]) / Defs.TILE))
+	if bals.is_empty():
+		_tip_for["LOAD DART"] = ["Load dart", Loc.t("Each Swift selected flies to your nearest Spring Ballista without a dart and lies in its bow as a dart.")]
+		list.append(["ab_load_dart", "LOAD DART", func() -> void:
+			var w := game.dart_load_order(game.selected_units())
+			if w != "":
+				toast(w), true, "", ""])
+		return
+	var loaded := bals.filter(func(b: Unit) -> bool: return SwiftDart.has_dart(b)).size()
+	var lwhy := ""
+	for b in bals:
+		lwhy = SwiftDart.load_problem(b)
+		if lwhy == "":
+			break
+	_tip_for["LOAD DART"] = ["Load dart", load_tip]
+	list.append(["ab_load_dart", "LOAD DART", func() -> void:
+		var w := game.dart_load_order(game.selected_units())
+		if w != "":
+			toast(w)
+		else:
+			toast("A Swift flies over to be loaded."), lwhy == "", lwhy, "%d/%d" % [loaded, bals.size()]])
+	_tip_for["THROW DART"] = ["Throw dart", Loc.t("Tap a spot within %d tiles: the spring flings the Swift beak first and it bursts where it lands, hurting every enemy within %.1f tiles (light units most, flyers half, buildings a little; never your own). The Swift is spent, and the spring must be wound again.") % [int(round(float(D["range"]) / Defs.TILE)), tiles]]
+	list.append(["ab_throw_dart", "THROW DART", func() -> void:
+		controls.mode = "cast"
+		controls.cast_spell = SwiftDart.SPELL, loaded > 0, "No dart loaded: press LOAD DART and a Swift flies to it.", ""])
+	if loaded > 0:
+		_tip_for["UNLOAD DART"] = ["Unload dart", Loc.t("The Swift in its bow flies out again, a Swift as before.")]
+		list.append(["ab_unload_dart", "UNLOAD DART", func() -> void: game.dart_unload_order(game.selected_units()), true, "", ""])
+	var auto_on: bool = bals.all(func(b: Unit) -> bool: return b.auto_work)
+	_tip_for["AUTO DART"] = ["Auto dart (automatic)", Loc.t("On: a loaded Ballista throws its dart by itself instead of a bolt when the enemy it is shooting at stands with %d or more others on the ground round it. Press to switch it off or on.") % (int(D["auto_min"]) - 1)]
+	list.append(["ab_auto_dart", ("~ " if auto_on else "") + "AUTO DART", func() -> void:
+		for o in game.selected_units():
+			if o.kind == Defs.BALLISTA_KIND:
+				game.net_set(o, "auto_work", not auto_on)
+		toast("Auto dart off: it throws only when you say." if auto_on else "Auto dart on: it throws at clumps by itself."), true, "", ""])
+
+
 ## Left edge of the i-th of n passenger icons on a balloon's card (top right, clear of the
 ## close button).
 func _pass_icon_x(r: Rect2, n: int, i: int) -> float:
@@ -2162,6 +2212,7 @@ func _nb_build_page(list: Array) -> void:
 func _ability_buttons(list: Array, units: Array) -> void:
 	_balloon_buttons(list, units)
 	_ballista_buttons(list, units)
+	_dart_buttons(list, units)              # SWIFT DARTS: LOAD / THROW / UNLOAD DART, AUTO DART (scripts/swift_dart.gd)
 	GreatWinder.card(self, list, units)     # a Great Winder's MEND and SWEEP autocasts (scripts/great_winder.gd)
 	BrassSerpent.card(self, list, units)    # a Brass Serpent's COLLECT GEARS, GROW, LINK, UNLINK (scripts/brass_serpent.gd)
 	MarchingBand.card(self, list, units)    # the Marching Band: each instrument's SOLO (scripts/marching_band.gd)
@@ -2343,6 +2394,7 @@ const FIXED_KEYS := {"MOVE": "V", "ATTACK": "A", "STOP": "S", "HOLD": "H", "PATR
 	"CANISTER": "C", "ROUND SHOT": "C",
 	"UNLIMBER": "D", "LIMBER": "D", "ROOT": "D", "UPROOT": "D", "STORM": "T", "FOG": "F", "TONGUE": "T", "MIASMA": "Q", "HARVEST": "Q", "SACRIFICE": "C", "START": "F", "END": "F",
 	"JUMP": "E", "HIGH LEAP": "E", "SCATTER COGS": "C","MORPH TO OWL": "E", "CANCEL MORPH": "X", "TICKING OWL": "E",
+	"LOAD DART": "Q", "THROW DART": "E", "UNLOAD DART": "W", "AUTO DART": "Z", "SWIFT DARTS": "D",      # (SWIFT DARTS, scripts/swift_dart.gd)
 	"LOAD": "F", "UNLOAD": "G", "DROP HERE": "G", "RESTOCK": "E", "RELOAD": "R", "COURIER": "C", "OVERLOAD": "V", "BRACE": "E", "SHIELD FORWARD": "F", "LAND": "D", "TAKE OFF": "D", "SUPPLY": "G",
 	"ARMOUR": "E", "MATCHLOCK": "F", "FLINTLOCK": "F", "CAPLOCK": "F", "BAYONET": "W", "AUTO REFIT": "Q", "POUCH": "T",
 	"LEAD": "Q", "RELEASE": "W", "MOUNT": "T", "DISMOUNT": "T", "RELEASE HORSE": "W", "HARNESS": "Q",
@@ -3741,8 +3793,8 @@ func _draw_rest(font: Font) -> void:
 	if controls.mode in ["move", "attack", "rally", "rally_army", "rally_worker", "cast", "bombard"]:
 		var t: String = {"move": "Tap where to move", "attack": "Tap a target or place to attack-move", "rally": "Tap the rally point",
 			"bombard": "Tap the spot to attack, or drag a line to share out: they keep at it until another order",
-			"cast": "Tap the enemy to lash with the tongue" if controls.cast_spell == "tongue" else ("Tap where to JUMP (up to 5 tiles; up a cliff only with HIGH LEAP, where you can see)" if controls.cast_spell == "jump" else ("Tap where to SCATTER COGS (enemies on the ground in the litter are slowed)" if controls.cast_spell == "scatter" else "Tap where to cast the %s" % {"storm": "storm (it stuns your own units too)",
-				"fog": "fog (shots from or into it miss half the time, yours too)"}.get(controls.cast_spell, controls.cast_spell))),
+			"cast": "Tap the enemy to lash with the tongue" if controls.cast_spell == "tongue" else ("Tap where to JUMP (up to 5 tiles; up a cliff only with HIGH LEAP, where you can see)" if controls.cast_spell == "jump" else ("Tap where to SCATTER COGS (enemies on the ground in the litter are slowed)" if controls.cast_spell == "scatter" else ("Tap where to THROW THE DART (it bursts where it lands)" if controls.cast_spell == "dart" else "Tap where to cast the %s" % {"storm": "storm (it stuns your own units too)",
+				"fog": "fog (shots from or into it miss half the time, yours too)"}.get(controls.cast_spell, controls.cast_spell)))),
 			"rally_army": "Tap where new soldiers gather", "rally_worker": "Tap where new workers go to work"}[controls.mode]
 		if Settings.pc():
 			t = t.replace("Tap", "Click") + "  (right-click or Esc cancels)"
@@ -4107,6 +4159,10 @@ func _draw_panel(font: Font) -> void:
 					info = "Hunts flyers: it pecks them up close; it cannot touch the ground. MORPH TO OWL rebuilds it into a Ticking Owl."
 				else:
 					info = "Hunts flyers: it pecks them up close; it cannot touch the ground. Research TICKING OWL at a Clock Aviary to rebuild it into a Ticking Owl."
+				if uu.order == "dart_load":
+					info = "Flying to a Spring Ballista to be loaded as a dart."
+				elif SwiftDart.researched(game, uu.team):
+					info += " · LOAD DART: a Spring Ballista can throw it."
 			elif uu.kind == Defs.OWL:
 				info = "Swoops on units with its talons; drops its weight as a bomb on buildings. It cannot hit flyers."
 			elif uu.kind == Defs.SPRINGER:
@@ -4116,6 +4172,8 @@ func _draw_panel(font: Font) -> void:
 				info = Netter.card_line(uu)
 			elif uu.kind == Defs.BALLISTA_KIND:
 				info = Ballista.card_line(uu)
+				if SwiftDart.has_dart(uu):
+					info += " · A Swift dart lies in its bow."      # (SWIFT DARTS: scripts/swift_dart.gd)
 			elif uu.kind == Defs.GREAT_WINDER_KIND:
 				info = GreatWinder.card_line(uu)
 			elif uu._k_serp:

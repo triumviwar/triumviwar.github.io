@@ -2321,6 +2321,9 @@ func _cast(delta: float) -> Vector2:
 	if position.distance_to(cast_at) <= _spell_range():
 		if tesla_mode == "deploying" or tesla_mode == "packing":
 			return Vector2.ZERO
+		if cast_spell == SwiftDart.SPELL and not loaded:
+			path = PackedVector2Array()
+			return Vector2.ZERO        # (THROW DART: in reach, it waits for its spring to be wound)
 		path = PackedVector2Array()
 		phase = "cast"
 		phase_t = float(Game.spell_info(cast_spell)["cast"])
@@ -3354,6 +3357,9 @@ func _board(delta: float) -> Vector2:
 ## (a balloon) a man climbs into the basket: off the field until he's let off.
 func take_aboard(u: Unit) -> void:
 	if kind == Defs.BALLISTA_KIND:
+		if u.kind == Defs.CUCKOO:
+			SwiftDart.dock(self, u)      # (a Swift loaded as its dart: scripts/swift_dart.gd)
+			return
 		Ballista.take_crew(self, u)      # (its crew stay on the field, in their spots: scripts/ballista.gd)
 		return
 	incoming.erase(u)
@@ -3833,6 +3839,7 @@ func _tick_unit(delta: float) -> void:
 		return
 	if kind == Defs.BALLISTA_KIND:
 		Ballista.wind(self, delta)                 # (its spring is wound only while it stands, faster with crew)
+		SwiftDart.tick(self)                       # (its loaded dart rides with it: scripts/swift_dart.gd)
 	elif kind != "dragoon":
 		cooldown = maxf(cooldown - delta * (band_mul.z if band_until > game.clock and mode != "bayonet" and (not _k_ammo or ammo_shots() > 0) else 1.0), 0.0)     # (a Dragoon's reload waits while he rides; the band's FIFE: MarchingBand)
 	jump_cd = maxf(jump_cd - delta, 0.0)
@@ -4302,6 +4309,8 @@ func _tick_unit(delta: float) -> void:
 			want = _lead_run(delta)
 		"crew":
 			Ballista.crew_tick(self, delta)     # (a Spring Ballista's crewman: in his spot by it, not walking himself)
+		"dart_load":
+			want = SwiftDart.load_tick(self, delta)     # (a Swift flying to a Spring Ballista to be loaded as a dart: scripts/swift_dart.gd)
 	if kind == Defs.BALLISTA_KIND and order == "move":
 		Ballista.drive_by(self)                 # (no set-up: it shoots on the move at what is ahead)
 	if kind == "horse":
@@ -5517,7 +5526,11 @@ func _strike(e: Entity) -> void:
 		"ballista":
 			if e.is_building():
 				dmg /= float(d.get("building_bonus", 1.0))     # (Ballista.line_shot gives each building its bonus)
-			Ballista.fire(self, e, dmg)    # (the bolt through it and the line behind: scripts/ballista.gd)
+			var dart_at := SwiftDart.auto_spot(self, e)       # (AUTO DART: a clump round its target: the dart instead, scripts/swift_dart.gd)
+			if dart_at != Vector2.INF:
+				SwiftDart.throw(game, self, dart_at)
+			else:
+				Ballista.fire(self, e, dmg)    # (the bolt through it and the line behind: scripts/ballista.gd)
 		"ticking_owl":
 			if e is Building:
 				CwAir.drop_bomb(self, e)       # (the weight falls onto it: the damage is the bomb's, where it lands)

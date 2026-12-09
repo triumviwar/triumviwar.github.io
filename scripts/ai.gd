@@ -1827,10 +1827,11 @@ var _want_aviary := false           # (its Tension price is kept: no Springers e
 func _air(t: float) -> void:
 	t = WkB.air_t(self, t)          # (wr1000-clockwork-brood `wkbowls`: the Owls against the Brood's Spitters)
 	var av := _mine(Defs.CW_AIR)
-	_want_aviary = av.is_empty() and (_foe_air() > 0 or t > _lv([1300.0, 780.0, 660.0])) and game.requirement_met(team, Defs.CW_AIR)
+	var dart_av := SwiftDart.ai_want_aviary(self, t)       # (SWIFT DARTS: the Aviary sooner once it has a Ballista, scripts/swift_dart.gd)
+	_want_aviary = av.is_empty() and (_foe_air() > 0 or dart_av or t > _lv([1300.0, 780.0, 660.0])) and game.requirement_met(team, Defs.CW_AIR)
 	if av.is_empty():
 		var cost := int(Defs.BUILDINGS[Defs.CW_AIR]["cost"])
-		if (_foe_air() > 0 or t > _lv([1300.0, 780.0, 660.0])) and _gold() >= cost + 20 and game.requirement_met(team, Defs.CW_AIR) \
+		if (_foe_air() > 0 or dart_av or t > _lv([1300.0, 780.0, 660.0])) and _gold() >= cost + 20 and game.requirement_met(team, Defs.CW_AIR) \
 				and game.tension(team) >= float(Defs.tension_cost(Defs.BUILDINGS[Defs.CW_AIR])):
 			# (all it makes costs Tension: its ring must mesh with a Mainspring's; no room by one, a second Mainspring first)
 			var spot := Vector2i(-1, -1)
@@ -1848,6 +1849,8 @@ func _air(t: float) -> void:
 	if built.is_empty():
 		return
 	var home: Building = built[0]
+	if SwiftDart.ai_research(self, home):
+		return          # (SWIFT DARTS first, then the Owl: scripts/swift_dart.gd)
 	if not game.has_tech(team, "owl_morph"):
 		if t > _lv([1500.0, 900.0, 780.0]) and not home.queue.has("@owl_morph") and game.tension(team) >= float(Defs.RESEARCH["owl_morph"]["tension"]) + 25.0 \
 				and game.research_problem(home, "owl_morph") == "":
@@ -1855,6 +1858,8 @@ func _air(t: float) -> void:
 		return
 	if _foe_air() > 0 or _threat() != Vector2.INF or game.tension(team) < float(Defs.OWL_MORPH["tension"]) + 25.0:
 		return          # (Swifts are needed as they are; or no Tension to spare)
+	if SwiftDart.ai_wants(self):
+		return          # (the Ballistas want their darts first: scripts/swift_dart.gd)
 	var army := game.army(team)
 	if army.any(func(u: Unit) -> bool: return u.owl_t >= 0.0):
 		return          # (one at a time)
@@ -5178,6 +5183,7 @@ func _produce() -> void:
 				var fa := _foe_air()
 				var want := mini(6, fa + 1) if fa > 0 else (2 if game.has_tech(team, "owl_morph") else 0)
 				want = WkB.swift_want(self, want, swifts)       # (wr1000-clockwork-brood `wkbowls`)
+				want += SwiftDart.ai_swifts(self)               # (SWIFT DARTS: a Swift for each Ballista without one, scripts/swift_dart.gd)
 				if fa > 0 and pends > 0:
 					# (pendulum-air: a Pendulum cuts flyers in its arc too; it counts as half a Swift (it is slow and only
 					# reaches what comes to it), and two Swifts stay to chase what keeps away)
@@ -5530,7 +5536,7 @@ func scout_from_army() -> Unit:
 func _on_errand(u: Unit) -> bool:
 	if bench_raider(u):
 		return true             # (bench-harass: the harass player's raid squad, scripts/bench_raid.gd)
-	if u.order in ["courier", "overload", "board", "unload", "heal", "revive", "refit", "restock"]:
+	if u.order in ["courier", "overload", "board", "unload", "heal", "revive", "refit", "restock", "dart_load"]:      # (dart_load: a Swift flying to a Ballista, scripts/swift_dart.gd)
 		return true
 	if am.rearming.has(u):
 		return true             # (crown-ammo: walking to a reloading point, AICrownAmmo)
@@ -7961,6 +7967,7 @@ func _abilities() -> void:
 		_braces()
 		ShieldWall.think(game, team)       # (Clock Soldiers: shields up in ranged fire, down to chase or fall back)
 		CogScatter.ai_tick(game, team)     # (a Great Winder's SCATTER COGS on charging or fleeing clumps: scripts/cog_scatter.gd)
+		SwiftDart.ai_tick(self)            # (SWIFT DARTS: Ballistas call a Swift each, AUTO DART on: scripts/swift_dart.gd)
 	if not _crown():
 		return
 	MarchingBand.ai_tick(game, team)         # (its place behind the line and its solos: scripts/marching_band.gd)

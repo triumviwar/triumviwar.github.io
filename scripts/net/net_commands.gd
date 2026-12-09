@@ -17,7 +17,7 @@ const GAME := {
 	"mount_order": {"own": [0]}, "lead_order": {"own": [0]}, "harness_order": {"own": [0]},
 	"unload_order": {"own": [0]}, "load_order": {"own": [0, 1]}, "overload_order": {"own": [0]},
 	"cast_order": {"own": [0]}, "tongue_order": {"own": [0]}, "line_move": {"own": [0]},
-	"morph_order": {"own": [0]}, "cancel_morph": {"own": [0]}, "mature_order": {"own": [0]},
+	"morph_order": {"own": [0]}, "cancel_morph": {"own": [0]}, "dart_load_order": {"own": [0]}, "dart_unload_order": {"own": [0]}, "mature_order": {"own": [0]},
 	"bombard_order": {"own": [0]}, "ground_order": {"own": [0]},
 	"lay_line": {"team": 0, "own": [2]}, "buy_train": {"team": 0}, "ride_order": {"own": [0]}, "set_split": {"team": 0},
 	"player_surrender": {"team": 0}, "serpent_order": {"own": [0]}, "buy_powder": {"team": 0}, "wind_up_order": {"own": [0, 1]},      # (the Brass Serpent's card: scripts/brass_serpent.gd)
@@ -30,7 +30,7 @@ const ENTITY := ["cmd_gather", "cmd_harvest", "cmd_sacrifice", "cmd_deploy", "cm
 	"cmd_nb_rally", "cmd_nb_research_cancel", "set_canister", "cmd_rotate", "cmd_release"]      # (0.25.1: the Mother's WORKER / ARMY rally keys, a research taken off the queue, a cannon's CANISTER, a gate's ROTATE)      # (the Brood: the Mother lays an egg; UPROOT / HAUL; GROW and STOP GROWING; a creature's RESEARCH and STOP RESEARCH)
 
 ## Settings flipped by the command card (a property of an entity the guest owns).
-const PROPS := ["auto_repair", "auto_train", "auto_refit", "supplying", "courier", "team_want", "auto_sweep", "auto_harvest", "arm_powder"]      # (auto_sweep: a Great Winder's SWEEP; auto_harvest: a grub's HARVEST autocast)
+const PROPS := ["auto_repair", "auto_train", "auto_refit", "supplying", "courier", "team_want", "auto_sweep", "auto_harvest", "arm_powder", "auto_work"]      # (auto_sweep: a Great Winder's SWEEP; auto_harvest: a grub's HARVEST autocast)
 
 
 ## Guest side: send this call to the host. True: it was taken (the caller returns).

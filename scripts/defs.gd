@@ -754,6 +754,27 @@ const BALLISTA := {"crew": 4, "per_crew": 0.1, "board": 40.0, "line": 90.0, "wid
 	"vs_armored": 1.75, "speed": 620.0, "move_cone": 0.6, "still": 8.0,
 	"mouth": {"s": Vector2(0, -16), "se": Vector2(42, -28), "e": Vector2(62, -38), "ne": Vector2(56, -78), "n": Vector2(0, -87)}}
 const BALLISTA_KIND := "ballista"
+## SWIFT DARTS (cw-dart, the owner 2026-12-09: "the Ticking Owl is too like the Brood's air"; scripts/swift_dart.gd,
+## docs/cw_dart.md): once SWIFT DARTS is researched at a Clock Aviary (with a Heavy Works standing), a Spring Ballista can
+## LOAD a Swift as a DART: the bird flies to it, folds its wings flat and lies in the bow (one at a time; it is off the
+## field, still counted in supply, and comes out alive if the Ballista dies or UNLOAD DART). THROW DART (a spot within
+## `range` px) or, with AUTO DART on, by itself when the target it is about to bolt has `auto_min` or more enemies on the
+## ground within `radius` px of it: the spring flings the Swift beak first along a low arc (`arc` of the distance,
+## `speed` px/s; it lands where it was aimed, so units can step out of it) and it BURSTS on impact, the Swift spent:
+## `damage` to every ENEMY within `radius` px (full within `core`, falling to `edge` of it at the rim), x `vs_light` on a
+## light unit, x `air` on a flyer in the blast, x `buildings` on a building (edge distance); armour counts as usual.
+## No friendly fire (`friendly` false: the Clockwork's own units and allies are never hurt; a guess like the Ballista's
+## bolt). The throw spends the Ballista's spring: a full reload (its UNITS cooldown, wound only while it stands) before
+## the next bolt or dart. `cast`: s the bow is laid before the throw; `call`: px the nearest free Swift answers LOAD DART
+## from; `dock`: px from the Ballista a Swift lands; `give_up`: s a Swift tries to reach it. Guesses (design_principles
+## 1): a Swift is 75 cogs + 15 Tension, 2 supply; one dart kills a Raptor or a grub near its middle, leaves a Musketeer
+## at ~10, a clump of 6 light units loses ~300 health (a Baneling's job, from a crossbow); against armour poor.
+const DART := {"research": "swift_dart", "range": 384.0, "radius": 56.0, "core": 18.0, "edge": 0.5, "damage": 40.0,
+	"vs_light": 1.5, "air": 0.5, "buildings": 0.75, "friendly": false, "speed": 520.0, "arc": 0.18, "cast": 0.35,
+	"call": 640.0, "dock": 30.0, "give_up": 25.0, "auto_min": 3,
+	# the computer (SwiftDart.ai_*; `-- cwdart:off` switches it all off): research once it has a Ballista or is making one,
+	# a Swift for every Ballista it keeps (up to `ai_max`), AUTO DART on
+	"ai_max": 3, "ai_aviary": 420.0}
 
 
 ## The GREAT WINDER (gear mode's Clockwork tier 2, the owner's unit, 2026-10-26/27; scripts/great_winder.gd,
@@ -1780,6 +1801,13 @@ const RESEARCH := {
 	"owl_morph": {"name": "Ticking Owl", "label": "TICKING OWL", "at": "cuckoo_house", "faction": "clockwork", "cost": 150, "cost2": 0, "tension": 150,
 		"time": 60.0, "icon": "research_ticking_owl",
 		"about": "The plans of the Ticking Owl: every Swift gets MORPH TO OWL (100 cogs and 50 Tension, 20 s each), rebuilding it into a heavy owl that swoops on units and bombs buildings."},
+	# SWIFT DARTS (cw-dart, the owner 2026-12-09; Defs.DART, scripts/swift_dart.gd): then a Spring Ballista can load a Swift
+	# and throw it as a dart that bursts on impact. At the CLOCK AVIARY (it rebuilds its own birds: the wings fold flat and
+	# a striker goes in the beak) and only with a HEAVY WORKS standing (the Ballista's maker: the dart is for its bow).
+	# Price and time: Claude's guesses (a TICKING OWL is 150 + 150 Tension, 60 s).
+	"swift_dart": {"name": "Swift Darts", "label": "SWIFT DARTS", "at": "cuckoo_house", "faction": "clockwork", "cost": 100, "cost2": 0, "tension": 100,
+		"time": 45.0, "icon": "research_swift_dart", "needs": "heavy_works",
+		"about": "The Swifts' wings fold flat and a striker goes in the beak: a Spring Ballista can LOAD DART (a Swift flies to it and lies in its bow) and THROW DART, flinging the Swift like a bolt. It bursts where it lands and hurts every enemy close by, light units most; the Swift is spent. Needs a Heavy Works."},
 	# THE BROOD'S RESEARCH (the owner, 2026-10-29 18:31 and 18:59; scripts/brood_research.gd, docs/brood_research.md). No
 	# buildings: "at" is the CREATURE that researches it, ROOTED: each Sire his own line's upgrades, the Brood Mother the
 	# Brood-wide ones. One at a time each; a Sire researching fathers no eggs of his line (his loop keeps playing), the

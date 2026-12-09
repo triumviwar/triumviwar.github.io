@@ -498,6 +498,12 @@ func note_bomb(b: OwlBomb) -> void:
 		fx.append(["b", "", b.from, b.to, b.ground_from, b.duration])
 
 
+## A Spring Ballista threw a Swift dart (SwiftDart.throw): the guest sees it fly and burst (the host's dart does the damage).
+func note_dart(d: SwiftDart) -> void:
+	if fx.size() < fx_max:
+		fx.append(["d", "", d.from, d.to, d.duration, d.team])
+
+
 ## A Netter's net left the muzzle (Netter.fire): the guest sees it fly at its copy of the target (the host's net catches).
 func note_net(cn: ChainNet) -> void:
 	if fx.size() < fx_max and cn.target != null and is_instance_valid(cn.target):
@@ -564,6 +570,15 @@ func play_fx(list: Array) -> void:
 			ob.ground_from = f[4]
 			ob.duration = float(f[5])
 			game.add_child(ob)
+		elif f[0] == "d":
+			var sd := SwiftDart.new()     # (the dart in flight, as a picture: it bursts where it lands)
+			sd.game = game
+			sd.view = true
+			sd.from = p
+			sd.to = f[3]
+			sd.duration = float(f[4])
+			sd.tint = game.team_colour(int(f[5]))
+			game.add_child(sd)
 		elif f[0] == "n":
 			var tg = by_id.get(int(f[3]))
 			if not is_instance_valid(tg) or not (tg is Unit):
