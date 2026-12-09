@@ -1,0 +1,98 @@
+[01:33] P1 Crown's plan: Siege push, a build order of 9 steps from here (scripts/ai_crown.gd)
+[01:33] P1 Crown's plan: optimal: reads NORMAL [a standard opening]: picks Siege push (a siege to break its defences)
+[02:48] P1 Crown's plan: optimal: reads GREEDY [no army and no production at its base]: keeps Siege push (a siege to break its defences)
+[02:51] P2 Clockwork's Clockwork: plays the Heavy Works push from here: the opening build (18 steps, 6 done already)
+[02:51] P2 Clockwork's Clockwork: optimal: reads NORMAL [a standard opening]: picks Heavy Works push (a siege to break its defences)
+[03:30] P1 Crown's plan: sends a Labourer to look at the enemy (a regular look; 3 stops)
+[03:30] P2 Clockwork's Clockwork: sends a Winder to look at the enemy (a regular look; 3 stops)
+[04:06] P1 Crown's plan: optimal: reads NORMAL [a standard opening]: keeps Siege push (what it plays already answers it)
+[05:00] P1 Crown's plan: posts a Labourer to watch outside the enemy's natural
+[05:00] P2 Clockwork's Clockwork: posts a Winder to watch outside the enemy's natural
+[05:00] P2 Clockwork's Clockwork: posts a Winder to watch the way into its base
+[05:01] P1 Crown scout killed: it saw nothing to go on, will look again soon
+[05:37] P2 Clockwork's Clockwork: the opening build is over (its end step) at 50 supply: the computer plays on (Heavy Works push numbers)
+[06:13] P1 Crown scout killed: it saw nothing to go on, will look again soon
+[06:13] P1 Crown could not see the enemy [the scout was killed] (the scout was killed before it saw the base): that proves nothing; no army for it, keeps to Siege push and looks again soon
+[06:15] P1 Crown's plan: sends a Labourer to look at the enemy (a regular look; 3 stops)
+[06:25] P2 Clockwork's Clockwork: looks before its push goes: a scout goes ahead to the enemy's main
+[06:28] P2 Clockwork scout killed: it saw nothing to go on, will look again soon
+[06:28] P2 Clockwork could not see the enemy [the scout was killed] (the scout was killed before it saw the base): that proves nothing; no army for it, keeps to Heavy Works push and looks again soon
+[06:44] P2 Clockwork's Clockwork: sends a Winder to look at the enemy (a regular look; 3 stops)
+[06:45] P2 Clockwork's Clockwork: push: push 1 goes out: 13 units, 20 supply, 1350 value { "clock_soldier": 10, "ballista": 2, "great_winder": 1 }
+[06:46] P2 Clockwork's Clockwork: push: heads for the enemy's base at (12, 10)
+[06:56] P1 Crown's siege push: trains a Field Cannon
+[07:02] P2 Clockwork's Clockwork: push: 4 fresh units walk out to join it (6 supply)
+[07:03] P2 Clockwork's Clockwork: push: 1 fast rider (60 value) round it: it does not chase them, the march goes on
+[07:05] P1 Crown scout killed: it saw nothing to go on, will look again soon
+[07:17] P2 Clockwork's Clockwork: push: heads for the enemy's base at (26, 23)
+[07:17] P2 Clockwork's Clockwork: lost its scout
+[07:19] P1 Crown's siege push: trains a Field Cannon
+[07:19] P2 Clockwork's Clockwork: push: holds short of the enemy's main: worth 1350, the enemy's army seen lately 480
+[07:29] P1 Crown's plan: optimal: reads NORMAL [a standard opening]: keeps Siege push (what it plays already answers it)
+[07:37] P2 Clockwork's Clockwork: push: meets 1 armed enemies (60 value) at (40, 29)
+[07:40] P1 Crown's siege push: trains a Field Cannon
+[07:50] P2 Clockwork scout killed: it saw nothing to go on, will look again soon
+[07:57] P2 Clockwork's Clockwork: push: 6 fresh units walk out to join it (6 supply)
+[07:59] P1 Crown scout killed: it saw nothing to go on, will look again soon
+[07:59] P2 Clockwork's Clockwork: push: holds short of the enemy's main: worth 1140, the enemy's army seen lately 592
+[08:02] P2 Clockwork's Clockwork: push: 1 fast rider (60 value) round it: it does not chase them, the march goes on
+[08:02] P1 Crown's siege push: trains a Mortar
+[08:05] P1 Crown's plan: sends a Labourer to look at the enemy (a regular look; 3 stops)
+[08:10] P2 Clockwork's Clockwork: push: meets 1 armed enemies (60 value) at (35, 25)
+[08:40] P2 Clockwork's Clockwork: push: holds short of the enemy's main: worth 1550, the enemy's army seen lately 634
+[08:55] P2 Clockwork scout killed: it saw nothing to go on, will look again soon
+[08:55] P2 Clockwork's Clockwork: optimal: reads NORMAL [a standard opening]: keeps Heavy Works push (what it plays already answers it)
+[08:58] P2 Clockwork's Clockwork: push: 6 fresh units walk out to join it (7 supply)
+[09:06] P1 Crown's plan: sends a Officer to look at the enemy (a look before a push; 1 stops)
+[09:06] P1 Crown's plan: looks before its siege push goes: a scout goes ahead to the enemy's main
+[09:08] P2 Clockwork's Clockwork: push: 3 fresh units walk out to join it (7 supply)
+[09:20] P2 Clockwork's Clockwork: push: meets 1 armed enemies (60 value) at (41, 30)
+[09:22] P1 Crown's plan: posts a Labourer to watch outside the enemy's natural
+[09:24] P2 Clockwork's Clockwork: push: holds short of the enemy's main: worth 2025, the enemy's army seen lately 1381
+[09:28] P1 Crown's siege push: goes out: 50 supply (4 guns, 19 in the line), worth 2122
+[09:38] P2 Clockwork's Clockwork: push: 1 fast rider (60 value) round it: it does not chase them, the march goes on
+[09:48] P2 Clockwork's Clockwork: push: 4 fresh units walk out to join it (10 supply)
+[09:52] P1 Crown's siege push: sets up against the Clock Soldier (243 px off)
+[09:55] P2 Clockwork's Clockwork: push: meets 6 armed enemies (360 value) at (38, 30)
+[09:56] P1 Crown's siege push: sets up against the Pendulum (113 px off)
+[10:00] P1 Crown's siege push: 6 supply joins it
+[10:04] P1 Crown's siege push: sets up against the Clock Soldier (217 px off)
+[10:09] P1 Crown's siege push: trains a Field Cannon
+[10:09] P2 Clockwork's Clockwork: push: pulls back (it has lost 2150 of the 3550 that went out and joined): 1400 value left of 1350, killed 770 since it went out
+[10:10] P2 Clockwork's Clockwork: posts a Winder to watch the way into its base
+[10:30] P1 Crown's siege push: trains a Mortar
+[10:31] P1 Crown's plan: posts a Labourer to watch outside the enemy's natural
+[10:36] P1 Crown's siege push: 6 supply joins it
+[10:44] P1 Crown's siege push: sets up against the Clock Soldier (306 px off)
+[10:47] P2 Clockwork's Clockwork: push: is home again: it gathers for the next push (it waits for 4 more supply)
+[10:50] P1 Crown's siege push: sets up against the Springer (321 px off)
+[10:51] P1 Crown's siege push: 7 supply joins it
+[10:51] P1 Crown's siege push: sets up against the Clock Soldier (321 px off)
+[10:59] P2 Clockwork's Clockwork: army: holds at its gathering point: its last push (3550) had to pull back; the next goes worth 4437 (it has 2430)
+[11:01] P1 Crown's siege push: sets up against the Springer (250 px off)
+[11:03] P1 Crown's siege push: sets up against the Clock Soldier (166 px off)
+[11:09] P1 Crown's siege push: 7 supply joins it
+[11:17] P1 Crown's siege push: 6 supply joins it
+[11:23] P1 Crown's siege push: 8 supply joins it
+[11:31] P1 Crown's siege push: 6 supply joins it
+[11:42] P1 Crown's siege push: 6 supply joins it
+[11:45] P2 Clockwork's Clockwork: army: holds at its gathering point: its last push (3550) had to pull back; the next goes worth 4437 (it has 2800)
+[12:00] P1 Crown's siege push: is over (the finisher takes the army): killed 4305, lost 1710, broke {  }
+[12:01] P1 Crown's plan: optimal: reads DEFENSIVE [turrets or rooted defenders]: keeps Siege push (a siege to break its defences)
+[12:14] P1 Crown's siege push: trains a Mortar
+[12:46] P2 Clockwork's Clockwork: army: holds at its gathering point: its last push (3550) had to pull back; the next goes worth 4437 (it has 2785)
+[13:52] P1 Crown's siege push: goes out: 34 supply (3 guns, 17 in the line), worth 1747
+[13:55] P1 Crown's siege push: sets up against the Clock Soldier (168 px off)
+[13:56] P2 Clockwork's Clockwork: posts a Winder to watch outside the enemy's natural
+[14:03] P1 Crown's siege push: 6 supply joins it
+[14:05] P1 Crown's siege push: 6 supply joins it
+[14:07] P1 Crown's siege push: 8 supply joins it
+[14:09] P1 Crown's siege push: 10 supply joins it
+[14:12] P2 Clockwork's Clockwork: army: holds at its gathering point: its last push (3550) had to pull back; the next goes worth 4437 (it has 2555)
+[14:16] P1 Crown's siege push: 6 supply joins it
+[14:17] P2 Clockwork holds its push: 1617 of 2157 of its army has gathered, it waits for the rest
+[14:23] P1 Crown's siege push: 7 supply joins it
+[14:23] P2 Clockwork's Clockwork: sends a Swift to look at the enemy (a regular look; 3 stops)
+[14:40] P1 Crown's siege push: 6 supply joins it
+[14:46] P1 Crown's siege push: 9 supply joins it
+[14:57] P2 Clockwork's Clockwork: army: holds at its gathering point: its last push (3550) had to pull back; the next goes worth 4437 (it has 3525)
