@@ -221,6 +221,8 @@ func may_launch(list: Array) -> bool:
 		_ask_look()
 		say("waits for a fresh scout report before it goes (worth %d, the enemy army it reckons %d)" % [int(mine), int(rk)], "fresh", 45.0)
 		return false
+	if not _smid_ok("push", mine, 0.0):
+		return false            # (ai-scouting: what its look saw where it goes)
 	say("goes out: worth %d against the %d it reckons (a report %d s old)" % [int(mine), int(rk), int(game.clock - maxf(_seen_t, _base_t))])
 	return true
 
@@ -296,11 +298,30 @@ func _counter_ok(mine: float) -> bool:
 	var tab: Array = TABLES.get("clockwork" if wkm else "brood", [])
 	if mine < maxf(maxf(COUNTER_MIN, seen * COUNTER_K), table_at(tab, game.clock) * COUNTER_TAB):
 		return false
+	if not _smid_ok("counter", mine, SMID_COUNTER_K):
+		return false            # (ai-scouting: the reckoning (seen + rebuilt since its last look) and a look first)
 	_held_t = -999.0
 	_fail_v = 0.0
 	counters += 1
 	say("counter-attacks: its defence killed %d, it goes out worth %d against the %d it has seen alive lately" % [int(_held_v), int(mine), int(seen)])
 	return true
+
+
+## (ai-scouting, scripts/ai_scout_mid.gd) the shared gate: the counter-attack needs SMID_COUNTER_K times the reckoning
+## (what it has seen alive in the last 5 minutes plus what the enemy can have rebuilt since its last good look), and a look
+## at the enemy's base first. The owner's game, 2026-12-09: a counter of 2,550 against "463 seen alive lately" met 2,160 the
+## Brood had hatched meanwhile.
+const SMID_COUNTER_K := 1.1
+
+
+func _smid_ok(key: String, mine: float, k: float) -> bool:
+	if not AI.AIScoutMid.on_for(ai):
+		return true
+	var foe := _foe()
+	if foe < 0:
+		return true
+	var target: Vector2 = ai.smid()._main_pt()
+	return ai.smid().go_ok(key, mine, target, k, [], false)
 
 
 ## A push that had to pull back is news about the enemy too: the next one goes only bigger than it (AFTER_FAIL times what

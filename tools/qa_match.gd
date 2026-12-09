@@ -772,6 +772,8 @@ func _finish() -> void:
 			e["trips"] = a.scout_log.duplicate()
 		if a.sd != null:
 			e["deny"] = a.sd.report()
+		if a.get("smid_part") != null:
+			e["mid"] = a.smid_part.report()      # (ai-scouting: looks, watchers, the gate's calls, the reckoning)
 		if "bp" in a and a.bp != null:
 			e["punish"] = a.bp.report()          # (brood-punish: the hunts of small groups on its ground)
 		if "rb" in a and a.rb != null:
