@@ -26,6 +26,7 @@ func _process(delta: float) -> bool:
 	if main.game == null:
 		return false
 	g = main.game
+	paused = false
 	if g.hud:
 		g.hud.countdown = 0.0
 	if not started and t > 1.5:
@@ -34,6 +35,12 @@ func _process(delta: float) -> bool:
 			a.process_mode = Node.PROCESS_MODE_DISABLED
 		_run()
 	return false
+
+
+func _look(p: Vector2) -> void:
+	g.camera.position = p
+	g.camera.reset_smoothing()
+	g.camera.force_update_scroll()
 
 
 func _snap(name: String, wait := 0.4) -> void:
@@ -46,9 +53,9 @@ func _run() -> void:
 	var q: Unit = BroodNew.queen(g, 0)
 	q.nb["stage"] = 2
 	BroodNew.apply_stage(q)
-	var mid := g.cell_center(g.nearest_free(g.cell_of(q.position + Vector2(520, 160)), 20))
+	var mid := g.cell_center(g.nearest_free(g.cell_of(q.position + Vector2(1100, 700)), 20))
 	# the Mother's card
-	g.camera.position = q.position
+	_look(q.position)
 	g.set_selection([q])
 	await _snap("mother_card", 0.8)
 	# SWARM CALL
@@ -66,7 +73,7 @@ func _run() -> void:
 	for i in 8:
 		var m: Unit = g._add_unit("musketeer", 1, mid + Vector2(80 + (i % 4) * 18, -40 + (i / 4) * 30))
 		m.hold_fire = true
-	g.camera.position = mid
+	_look(mid)
 	g.set_selection([sire])
 	await create_timer(0.4).timeout
 	await _snap("tyrant_card", 0.1)
@@ -79,7 +86,7 @@ func _run() -> void:
 	for i in 6:
 		var m2: Unit = g._add_unit("musketeer", 1, p2 + Vector2(190 + (i % 3) * 16, -20 + (i / 3) * 24))
 		m2.hold_fire = true
-	g.camera.position = p2 + Vector2(100, 0)
+	_look(p2 + Vector2(100, 0))
 	await create_timer(0.3).timeout
 	g.cast_order([dilo], "acid", p2 + Vector2(205, 0))
 	await _snap("acid_cloud", 2.0)
@@ -88,7 +95,7 @@ func _run() -> void:
 	var ptero: Unit = g._add_unit(BroodNew.PTERO, 0, p3)
 	for i in 4:
 		g._add_unit("balloon", 1, p3 + Vector2(60 + i * 20, -30 + i * 10))
-	g.camera.position = p3
+	_look(p3)
 	await create_timer(0.3).timeout
 	BroodSpells.cast(g, ptero, "gale")
 	await _snap("gale", 0.4)

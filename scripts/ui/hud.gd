@@ -2348,7 +2348,7 @@ const FIXED_KEYS := {"MOVE": "V", "ATTACK": "A", "STOP": "S", "HOLD": "H", "PATR
 	"ARMOUR": "E", "MATCHLOCK": "F", "FLINTLOCK": "F", "CAPLOCK": "F", "BAYONET": "W", "AUTO REFIT": "Q", "POUCH": "T",
 	"LEAD": "Q", "RELEASE": "W", "MOUNT": "T", "DISMOUNT": "T", "RELEASE HORSE": "W", "HARNESS": "Q",
 	"HOLD FIRE": "F", "WIND UP": "W",
-	"ROAR": "E", "ACID CLOUD": "E", "GALE": "E", "MEND": "E", "SWARM CALL": "W", "QUAKE": "Q",      # (brood-casters)
+	"ROAR": "E", "ACID CLOUD": "E", "GALE": "E",      # (brood-casters; the Mother's spells: MOTHER_KEYS)
 	"SIDING": "N", "COUPLE": "C", "UNCOUPLE": "U", "CREW OUT": "O", "CREW IN": "I", "PLATES": "E", "SET UP": "D", "BOARD": "G", "THUNDER": "T", "DOCK": "Q", "CARRY": "F"}
 ## Keys the left hand reaches without leaving the group numbers: names only take letters
 ## from here (H for HOLD is the one fixed key outside it).
@@ -2606,7 +2606,7 @@ var _res_ids := {}             # "<icon>|<label>" of a research (or refit) butto
 ## THE MOTHER'S S (the owner, 2026-10-31: "I want the standard worker hotkey for brood to be S"): on a card of the Brood
 ## Mother alone (rooted or not, any research) GRUB takes S, StarCraft's worker key, and STOP takes G (the letter GRUB
 ## had), kept the same uprooted and rooted. A selection mixing her with other units is an army card: STOP keeps S there.
-const MOTHER_KEYS := {"GRUB": "S", "STOP": "G"}
+const MOTHER_KEYS := {"GRUB": "S", "STOP": "G", "MEND": "F", "SWARM CALL": "G", "QUAKE": "Z"}      # (brood-casters: her spells)
 var _keys_mother := false      # the letters being worked out are for a card of the Brood Mother alone
 
 

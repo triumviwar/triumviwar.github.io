@@ -198,8 +198,17 @@ static func acid_start(g: Game, u: Unit, z: Dictionary) -> void:
 	Sfx.play_any(["acid", "combat/spitter_attack"], z["pos"])
 
 
+const ACID_PULSE := 0.5
+
+
 static func tick_acid(g: Game, z: Dictionary, delta: float) -> void:
 	var d := info("acid")
+	# (in pulses of ACID_PULSE s, not a sliver every tick: each hit flashes the unit)
+	z["pulse"] = float(z.get("pulse", 0.0)) + delta
+	if float(z["pulse"]) < ACID_PULSE:
+		return
+	delta = float(z["pulse"])
+	z["pulse"] = 0.0
 	var p: Vector2 = z["pos"]
 	var r: float = z["r"]
 	var c = z["caster"]
@@ -284,6 +293,8 @@ static func card(hud, list: Array, units: Array) -> void:
 		var mine := units.filter(func(o) -> bool: return o is Unit and o.kind == String(d["who"]) and o.team == g.human and not o.dead)
 		if mine.is_empty():
 			continue
+		if d.has("stage") and not hud._full_card and mine.all(func(o: Unit) -> bool: return BroodNew.stage(o) < int(d["stage"])):
+			continue          # (the Mother's spell of a later stage: on her card once she has grown to it)
 		var free := mine.filter(func(o: Unit) -> bool: return problem(g, o, s) == "")
 		var u0: Unit = free[0] if not free.is_empty() else mine[0]
 		var why := "" if not free.is_empty() else problem(g, u0, s)
