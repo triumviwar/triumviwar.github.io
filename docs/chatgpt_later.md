@@ -23,6 +23,12 @@ strip of the same animation to keep the design).
 After each comes back: import it over the strip (the unit's importer in tools/, same frame size and feet), look at
 it in the animation viewer, and cross the item off here.
 
+4. **Brood Mother laying, the rearing-up pose** (`assets/units/brood_mother/lay_*.png` and its stage 2 and 3 versions, with
+   the glow strips `glow_lay_*`): the owner doesn't like the drawing. Make a NEW one FROM SCRATCH: do NOT attach the
+   current laying strip as a reference (ChatGPT copies what it is shown). Attach only her idle or walk strip so the
+   body, colours and markings match, and describe the laying in words (she crouches low over the nest and lays, the
+   body pulsing, no rearing up unless the owner asks for it). Check every stage's laying strip.
+
 ## The Naturalist's world map as FIELD NOTES (owner 2026-12-03 10:50: "Good idea... save it for the chatgpt work later") DONE: drawn as the Naturalist's five ink maps (art/campaign/warmap_skins/ink_*), already in the game.
 
 Why: the Brood's world war map (campaign/warmap_art/painted_chart_world.jpg) looks too close to the Crown's map. It
