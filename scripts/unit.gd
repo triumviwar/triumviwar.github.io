@@ -2313,7 +2313,8 @@ func _cast(delta: float) -> Vector2:
 		return Vector2.ZERO
 	var why := game.spell_problem(self, cast_spell)
 	if why != "":
-		game.tell(team, why)
+		if cast_spell != SwiftDart.SPELL:
+			game.tell(team, why)      # (THROW DART with the dart gone: AUTO DART threw it first; nothing to say)
 		cmd_stop()
 		return Vector2.ZERO
 	if net_t > 0.0:

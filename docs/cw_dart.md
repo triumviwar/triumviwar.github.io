@@ -136,7 +136,32 @@ Owner to choose; B or A each need a short job with a measure of Clockwork v Broo
 
 ## Measured
 
-RESULTS
+`tools/study/cw_dart.py`: Hard OPTIMAL v Hard OPTIMAL to 13:00 on the parity maps (Greenhold, Dune Sea, Frostfang,
+Ashford Crossing), 4 games a matchup, each played with the computer's darts ON and OFF (`-- cwdart:off`) on the same seed:
+24 games. Full table: `docs/cw_dart/tables.md`; data `docs/cw_dart/data/`. "Score": +1 won, -1 lost, else the lead at
+the bell by army and income (-0.5 to +0.5).
+
+| matchup | darts thrown (in 4 games) | enemies hit / damage / kills | SWIFT DARTS done at | score on / off | paired change |
+|---|---|---|---|---|---|
+| Clockwork v Crown | 11 | 52 / 1,744 / 7 | 9:35-10:00 | +0.06 / +0.03 | +0.03 (t 0.5), 2 better, 2 worse |
+| Clockwork mirror (both sides) | 17 | 153 / 5,694 / 31 | 9:30-10:30 | -0.11 / -0.19 | +0.08 (t 0.8), 2 better, 2 worse |
+| Clockwork v Brood | 0 | none | never | +0.53 / +0.26 | +0.27 (t 1.6): NOISE, see below |
+
+What it says, plainly:
+
+- The computer uses darts sensibly where it has Ballistas: about 5 enemies hit and 330 damage a dart in the mirror
+  (Clock Soldiers bunch up), about 5 hits and 160 damage a dart against the Crown (Musketeers stand in looser lines).
+  Most throws are aimed (the clump search), a few by AUTO DART.
+- No change in who wins could be seen: darts arrive at about 9:30-10:30, only 3 minutes before the bell, and 4 pairs are
+  far too few for a small effect.
+- Against the Brood the Clockwork computer makes NO Spring Ballistas (it builds Pendulums and Owls there), so it never
+  researched darts and never threw one. Those 8 games are a free noise check: the same code twice moved the score by
+  +0.27, so differences of that size in this study mean nothing.
+- Nothing broke: no script errors in any of the 24 games.
+
+Proposals: (1) if the owner wants darts against the Brood (light Raptors and Spitters in clumps are the perfect target),
+the Clockwork computer must first make a Ballista or two there; (2) a real balance read needs ~20 games a matchup to
+16-20 minutes, once the Owl's future is decided.
 
 ## Tests
 

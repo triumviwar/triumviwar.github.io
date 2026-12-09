@@ -90,7 +90,11 @@ def table(cells):
                 r = json.load(open(dd))
                 s = score(r, me)
                 sums[arm].append(s)
-                dk = r.get("darts", {}).get(str(me), {})
+                dk = dict(r.get("darts", {}).get(str(me), {}))
+                if cell == "clock_mirror":
+                    # (the mirror: both sides throw darts: the columns count both)
+                    for k2, v2 in r.get("darts", {}).get(str(1 - me), {}).items():
+                        dk[k2] = dk.get(k2, 0) + v2
                 ta = r.get("tech_at", {}).get("%d:swift_dart" % me, None)
                 res = ("WON" if s == 1.0 else "LOST" if s == -1.0 else "lead %+.2f" % s)
                 out.append("| %s | %s | %s | %d / %d | %d | %d | %d / %d (%d) / %d | %d / %d / %d | %s |" % (
