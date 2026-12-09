@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.420", "items": [
+		"Art: the Springer raises its arm to shoot at the ground; the Powder Wagon is now full size (its horse as big as the cannon's, a true side view, radius 22), and the campaign carts grew with it. New ChatGPT idle sheets for the Field Cannon, its horse and the Mortar (not in the game yet).",
+	]},
 	{"v": "0.38.419", "items": [
 		"Balance: the Pendulum hits buildings harder (building bonus 1.25 to 2): about 15 damage a second on a Town Hall, close to a StarCraft 2 Colossus.",
 	]},

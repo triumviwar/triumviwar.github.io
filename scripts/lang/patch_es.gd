@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.420": ["Arte: el Saltador levanta el brazo para disparar al suelo; el Carro de Pólvora ahora es de tamaño real (su caballo como el del cañón, vista lateral verdadera, radio 22), y los carros de la campaña crecieron con él. Nuevas hojas de reposo de ChatGPT para el Cañón, su caballo y el Mortero (aún fuera del juego)."],
 	"0.38.419": ["Balance: el Péndulo golpea más fuerte a los edificios (bonificación contra edificios de 1,25 a 2): unos 15 de daño por segundo a un Ayuntamiento, cerca de un Coloso de StarCraft 2."],
 	"0.38.418": ["Arte: nuevas hojas de ChatGPT del Saltador levantando el brazo para disparar (cinco direcciones) y un Carro de Pólvora a tamaño real (aún fuera del juego)."],
 	"0.38.417": ["Computadora de la Prole: puede cerrar la rampa de su base principal con una Tortuga-Montículo cuando llegan Jinetes (apagado por defecto, interruptor rampblock:on; no ayudó contra la computadora de la Corona). Las unidades bajo un edificio o tortuga nuevos van a un sitio al que pueden caminar, nunca arriba de un acantilado, y no atraviesan una criatura enraizada enemiga. Las computadoras dejan de perseguir a un explorador que ya no ven."],

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.420": ["Arte: o Saltador ergue o braço para atirar no chão; a Carroça de Pólvora agora tem tamanho real (o cavalo do tamanho do do canhão, vista lateral de verdade, raio 22), e as carroças da campanha cresceram junto. Novas folhas de parado do ChatGPT para o Canhão, seu cavalo e o Morteiro (ainda fora do jogo)."],
 	"0.38.419": ["Balanceamento: o Pêndulo bate mais forte em prédios (bônus contra prédios de 1,25 para 2): cerca de 15 de dano por segundo numa Prefeitura, perto de um Colosso de StarCraft 2."],
 	"0.38.418": ["Arte: novas folhas do ChatGPT para o Saltador erguendo o braço para atirar (cinco direções) e uma Carroça de Pólvora em tamanho real (ainda fora do jogo)."],
 	"0.38.417": ["Computador da Ninhada: pode fechar a rampa da base principal com uma Tartaruga-Montanha quando vêm Cavaleiros (desligado por padrão, chave rampblock:on; não ajudou contra o computador da Coroa). Unidades embaixo de um prédio ou tartaruga novos vão para um lugar alcançável, nunca para cima de um penhasco, e não passam através de uma criatura enraizada inimiga. Os computadores param de perseguir um batedor que não veem mais."],

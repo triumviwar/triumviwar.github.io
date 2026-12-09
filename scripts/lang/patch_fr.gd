@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.420": ["Graphismes : le Ressort lève le bras pour tirer au sol ; le Chariot à poudre est en taille réelle (son cheval comme celui du canon, vraie vue de côté, rayon 22), les chariots de campagne grandissent avec lui. Nouvelles planches d'attente ChatGPT pour le canon, son cheval et le mortier (pas encore en jeu)."],
 	"0.38.419": ["Équilibrage : le Pendule frappe plus fort les bâtiments (bonus contre bâtiments 1,25 → 2) : environ 15 dégâts par seconde sur un Hôtel de ville, proche d'un Colosse de StarCraft 2."],
 	"0.38.418": ["Graphismes : nouvelles planches ChatGPT du Ressort levant le bras pour tirer (cinq directions) et d'un Chariot à poudre en taille réelle (pas encore en jeu)."],
 	"0.38.417": ["Ordinateur de la Couvée : il peut fermer la rampe de sa base principale avec une Tortue-Tertre quand viennent des Cavaliers (désactivé par défaut, interrupteur rampblock:on ; sans effet contre l'ordinateur de la Couronne). Les unités sous un nouveau bâtiment ou une tortue vont à un endroit accessible, jamais en haut d'une falaise, et ne traversent plus une créature enracinée ennemie. Les ordinateurs cessent de chasser un éclaireur qu'ils ne voient plus."],
