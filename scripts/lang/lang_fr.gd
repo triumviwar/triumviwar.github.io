@@ -4386,6 +4386,8 @@ const T := {
 	"REDUCED": "RÉDUITE",
 	"REDUCED: the picture is drawn at the game's own size and stretched to the screen: less work for a weak graphics chip, a little softer.": "RÉDUITE : l'image est dessinée à la taille propre du jeu puis étirée à l'écran : moins de travail pour une puce graphique faible, un peu plus douce.",
 	"This is a phone or tablet: MOBILE is made for it.": "C'est un téléphone ou une tablette : MOBILE est fait pour lui.",
+	"Idle horses: %d": "Chevaux inoccupés : %d",
+	"Horses standing idle: no rider, not hitched to a gun or wagon, not kept for a recruit and not led (shown only while there are some). Horse Breeders sell them (40 gold each). Training a Horseman, Cuirassier, Field Cannon, Mortar or Powder Wagon takes a horse standing at its building, else a free one at a breeder, else a breeder trains one for it (40 gold more): one click does both. Any man can MOUNT a free horse. Left alone near an enemy man, a horse is stolen.": "Chevaux inoccupés : sans cavalier, non attelés à un canon ou un chariot, non réservés pour une recrue et non menés (affiché seulement s'il y en a). Les Haras les vendent (40 or chacun). Former un Cavalier, un Cuirassier, un Canon de campagne, un Mortier ou un Chariot à poudre prend un cheval présent à son bâtiment, sinon un cheval libre à un haras, sinon un haras en élève un pour lui (40 or de plus) : un seul clic fait les deux. Tout homme peut MONTER un cheval libre. Laissé seul près d'un ennemi, un cheval est volé.",
 	"ACHIEVEMENTS": "SUCCÈS",
 	"ACHIEVEMENT EARNED": "SUCCÈS OBTENU",
 	"%d of %d earned": "%d sur %d obtenus",

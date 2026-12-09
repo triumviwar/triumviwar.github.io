@@ -445,7 +445,7 @@ func _layer_sig(n: String) -> Array:
 				if game.faction_of(shown) == "clockwork":
 					vals.append_array([int(game.energy[shown]), game.blue_energy(shown), int(float(pl.get("tension", 0.0))), int(GearEcon.tension_cap(game, shown))])
 				if game.faction_of(shown) == "crown":
-					vals.append(game.horses_text(shown))
+					vals.append(game.idle_horses(shown).size())
 			else:
 				for t in game.players.size():
 					if not game.eliminated[t]:
@@ -3644,7 +3644,10 @@ func _res_pills(font: Font, t: int, x: float) -> float:
 			_ci.draw_rect(Rect2(x2, 5, x - 8 - x2, 28), Color(1, 0.15, 0.1, 0.25))
 	var x3 := x
 	if fac == "crown":
-		x = _pill(font, x, Color(0.55, 0.42, 0.3), game.horses_text(t), UiStyle.TEXT, false, false, UnitStats.texture("res_horses"))
+		# (horses aren't a resource: the pill shows only while some stand idle, no rider, not hitched)
+		var idle := game.idle_horses(t).size()
+		if idle > 0:
+			x = _pill(font, x, Color(0.55, 0.42, 0.3), Loc.t("Idle horses: %d") % idle, UiStyle.TEXT, false, false, UnitStats.texture("res_horses"))
 	if t == game.human and not game.spectating():
 		# (for their tooltips)
 		_pill_rects = [[Rect2(x0, 4, x1 - 8 - x0, 30), 0], [Rect2(x1, 4, x2 - 8 - x1, 30), 1], [Rect2(x2, 4, x3 - 8 - x2, 30), 2]]
@@ -5863,10 +5866,8 @@ func _res_tip_base(i: int) -> Dictionary:
 		if i != 2:
 			return {}
 	if i == 3:
-		var hs: Array = game.horses_of(game.human)
-		var led := hs.filter(func(h: Unit) -> bool: return h.leader != null).size()
-		return {"title": "%s, %d led" % [game.horses_text(game.human), led],
-			"body": "Your free horses (riders' and guns' horses aren't counted); reserved ones are kept for a recruit in a queue. Horse Breeders sell them (40 gold each). Training a Horseman, Cuirassier, Field Cannon, Mortar or Powder Wagon takes a horse standing at its building, else a free one at a breeder, else a breeder trains one for it (40 gold more): one click does both. Any man can MOUNT a free horse. Left alone near an enemy man, a horse is stolen."}
+		return {"title": Loc.t("Idle horses: %d") % game.idle_horses(game.human).size(),
+			"body": "Horses standing idle: no rider, not hitched to a gun or wagon, not kept for a recruit and not led (shown only while there are some). Horse Breeders sell them (40 gold each). Training a Horseman, Cuirassier, Field Cannon, Mortar or Powder Wagon takes a horse standing at its building, else a free one at a breeder, else a breeder trains one for it (40 gold more): one click does both. Any man can MOUNT a free horse. Left alone near an enemy man, a horse is stolen."}
 	if i == 2:
 		var sp := _supply_split(game.human)
 		if BroodNew.on(game, game.human):

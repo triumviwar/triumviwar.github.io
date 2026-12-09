@@ -11440,6 +11440,12 @@ func horses_text(t: int) -> String:
 	return "Horses: %d%s" % [hs.size(), (" (%d reserved)" % r) if r > 0 else ""]
 
 
+## Free horses doing nothing: no rider, not hitched, not reserved for a recruit or gun, not on a
+## leash (the top bar shows them only while there are some).
+func idle_horses(t: int) -> Array:
+	return horses_of(t).filter(func(h: Unit) -> bool: return h.horse_rid == 0 and h.into == null and h.leader == null)
+
+
 func labourers(t: int) -> Array:
 	return workers(t)
 

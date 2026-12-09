@@ -4386,6 +4386,8 @@ const T := {
 	"REDUCED": "낮춤",
 	"REDUCED: the picture is drawn at the game's own size and stretched to the screen: less work for a weak graphics chip, a little softer.": "낮춤: 화면을 게임 본래 크기로 그린 뒤 화면에 맞게 늘립니다. 약한 그래픽 칩의 부담이 줄고 조금 부드러워 보입니다.",
 	"This is a phone or tablet: MOBILE is made for it.": "이 기기는 휴대폰이나 태블릿입니다: 모바일이 이를 위해 만들어졌습니다.",
+	"Idle horses: %d": "놀고 있는 말: %d",
+	"Horses standing idle: no rider, not hitched to a gun or wagon, not kept for a recruit and not led (shown only while there are some). Horse Breeders sell them (40 gold each). Training a Horseman, Cuirassier, Field Cannon, Mortar or Powder Wagon takes a horse standing at its building, else a free one at a breeder, else a breeder trains one for it (40 gold more): one click does both. Any man can MOUNT a free horse. Left alone near an enemy man, a horse is stolen.": "놀고 있는 말: 기수가 없고, 대포나 마차에 매이지 않았으며, 신병용으로 예약되지 않았고, 끌려가지도 않는 말(있을 때만 표시). 말 사육장에서 팝니다 (마리당 금 40). 기병, 흉갑기병, 야포, 박격포, 화약 마차를 훈련하려면 그 건물에 있는 말이, 없으면 사육장의 남는 말이, 그것도 없으면 사육장이 새로 기른 말(금 40 추가)이 필요합니다: 한 번 클릭으로 둘 다 처리됩니다. 누구든 남는 말에 승마할 수 있습니다. 적 근처에 홀로 두면 말을 도둑맞습니다.",
 	"ACHIEVEMENTS": "업적",
 	"ACHIEVEMENT EARNED": "업적 달성",
 	"%d of %d earned": "%d / %d 달성",

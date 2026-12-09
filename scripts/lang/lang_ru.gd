@@ -4386,6 +4386,8 @@ const T := {
 	"REDUCED": "СНИЖЕННОЕ",
 	"REDUCED: the picture is drawn at the game's own size and stretched to the screen: less work for a weak graphics chip, a little softer.": "СНИЖЕННОЕ: картинка рисуется в собственном размере игры и растягивается на экран: меньше работы для слабого графического чипа, чуть мягче.",
 	"This is a phone or tablet: MOBILE is made for it.": "Это телефон или планшет: ТЕЛЕФОН сделан для него.",
+	"Idle horses: %d": "Свободные лошади: %d",
+	"Horses standing idle: no rider, not hitched to a gun or wagon, not kept for a recruit and not led (shown only while there are some). Horse Breeders sell them (40 gold each). Training a Horseman, Cuirassier, Field Cannon, Mortar or Powder Wagon takes a horse standing at its building, else a free one at a breeder, else a breeder trains one for it (40 gold more): one click does both. Any man can MOUNT a free horse. Left alone near an enemy man, a horse is stolen.": "Свободные лошади: без всадника, не запряжены в пушку или фургон, не оставлены для рекрута и не ведутся на поводу (видно, только когда они есть). Конюшни продают их (40 золота за каждую). Для обучения Всадника, Кирасира, Полевой пушки, Мортиры или Пороховой повозки нужна лошадь у здания, иначе свободная у конюшни, иначе конюшня обучит её (ещё 40 золота): одним щелчком. Любой человек может сесть В СЕДЛО свободной лошади. Оставленную рядом с врагом лошадь угоняют.",
 	"ACHIEVEMENTS": "ДОСТИЖЕНИЯ",
 	"ACHIEVEMENT EARNED": "ДОСТИЖЕНИЕ ПОЛУЧЕНО",
 	"%d of %d earned": "Получено: %d из %d",

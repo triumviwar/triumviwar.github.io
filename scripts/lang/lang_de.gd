@@ -4386,6 +4386,8 @@ const T := {
 	"REDUCED": "VERRINGERT",
 	"REDUCED: the picture is drawn at the game's own size and stretched to the screen: less work for a weak graphics chip, a little softer.": "VERRINGERT: das Bild wird in der eigenen Größe des Spiels gezeichnet und auf den Bildschirm gestreckt: weniger Arbeit für einen schwachen Grafikchip, etwas weicher.",
 	"This is a phone or tablet: MOBILE is made for it.": "Dies ist ein Handy oder Tablet: MOBIL ist dafür gemacht.",
+	"Idle horses: %d": "Untätige Pferde: %d",
+	"Horses standing idle: no rider, not hitched to a gun or wagon, not kept for a recruit and not led (shown only while there are some). Horse Breeders sell them (40 gold each). Training a Horseman, Cuirassier, Field Cannon, Mortar or Powder Wagon takes a horse standing at its building, else a free one at a breeder, else a breeder trains one for it (40 gold more): one click does both. Any man can MOUNT a free horse. Left alone near an enemy man, a horse is stolen.": "Untätige Pferde: ohne Reiter, nicht vor ein Geschütz oder einen Wagen gespannt, nicht für einen Rekruten reserviert und nicht geführt (nur sichtbar, wenn es welche gibt). Pferdezuchten verkaufen sie (je 40 Gold). Einen Reiter, Kürassier, eine Feldkanone, einen Mörser oder Pulverwagen auszubilden braucht ein Pferd an seinem Gebäude, sonst ein freies bei einer Zucht, sonst bildet eine Zucht eins dafür aus (40 Gold mehr): ein Klick macht beides. Jeder Mann kann auf ein freies Pferd AUFSITZEN. Allein in der Nähe eines feindlichen Mannes wird ein Pferd gestohlen.",
 	"ACHIEVEMENTS": "ERFOLGE",
 	"ACHIEVEMENT EARNED": "ERFOLG ERRUNGEN",
 	"%d of %d earned": "%d von %d errungen",

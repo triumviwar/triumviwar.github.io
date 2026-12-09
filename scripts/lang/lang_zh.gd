@@ -4386,6 +4386,8 @@ const T := {
 	"REDUCED": "降低",
 	"REDUCED: the picture is drawn at the game's own size and stretched to the screen: less work for a weak graphics chip, a little softer.": "降低: 画面按游戏自身的尺寸绘制再拉伸到屏幕: 弱显卡的负担更小, 画面稍柔和。",
 	"This is a phone or tablet: MOBILE is made for it.": "这是手机或平板: 手机模式正是为它而做。",
+	"Idle horses: %d": "闲置马匹：%d",
+	"Horses standing idle: no rider, not hitched to a gun or wagon, not kept for a recruit and not led (shown only while there are some). Horse Breeders sell them (40 gold each). Training a Horseman, Cuirassier, Field Cannon, Mortar or Powder Wagon takes a horse standing at its building, else a free one at a breeder, else a breeder trains one for it (40 gold more): one click does both. Any man can MOUNT a free horse. Left alone near an enemy man, a horse is stolen.": "闲置马匹：无人骑乘、未套在火炮或马车上、未为新兵预留、也无人牵引（只在有闲置马匹时显示）。养马场出售马匹（每匹 40 金币）。训练骑手、胸甲骑兵、野战炮、臼炮或火药车需要一匹站在该建筑旁的马，否则用养马场的空闲马，再否则由养马场为其训练一匹（另加 40 金币）：一次点击即可同时完成。任何人都可以骑上空闲的马。马在敌人附近无人看管就会被偷走。",
 	"ACHIEVEMENTS": "成就",
 	"ACHIEVEMENT EARNED": "获得成就",
 	"%d of %d earned": "已获得 %d / %d",
