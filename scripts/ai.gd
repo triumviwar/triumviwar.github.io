@@ -1162,6 +1162,7 @@ func _tier2_go(t: float) -> void:
 		_shield_research()
 		_leap_research()
 		_chain_research()
+		_research_keep = maxf(_research_keep, SwiftDart.ai_keep(self))      # (SWIFT DARTS wanted: its Tension kept, scripts/swift_dart.gd)
 	if game.clock < _tier2_t:
 		return
 	_tier2_t = game.clock + 3.0
@@ -5536,7 +5537,7 @@ func scout_from_army() -> Unit:
 func _on_errand(u: Unit) -> bool:
 	if bench_raider(u):
 		return true             # (bench-harass: the harass player's raid squad, scripts/bench_raid.gd)
-	if u.order in ["courier", "overload", "board", "unload", "heal", "revive", "refit", "restock", "dart_load"]:      # (dart_load: a Swift flying to a Ballista, scripts/swift_dart.gd)
+	if u.order in ["courier", "overload", "board", "unload", "heal", "revive", "refit", "restock", "dart_load", "cast"]:      # (dart_load: a Swift flying to a Ballista, scripts/swift_dart.gd)
 		return true
 	if am.rearming.has(u):
 		return true             # (crown-ammo: walking to a reloading point, AICrownAmmo)

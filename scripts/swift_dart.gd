@@ -533,12 +533,29 @@ static func ai_research(ai, home: Building) -> bool:
 			bals += w.queue.count(Defs.BALLISTA_KIND)
 	if bals <= 0:
 		return false
-	if g.tension(t) >= float(Defs.tension_cost(Defs.RESEARCH[key])) + 25.0 and g.research_problem(home, key) == "":
+	if g.research_problem(home, key) == "":
 		g.start_research(home, key)
 		if g.mlog:
 			g.mlog.add("%s researches SWIFT DARTS for its Spring Ballistas" % g.mlog.who(t))
 		return true
 	return true          # (saving up for it: the Owl waits)
+
+
+## The Tension to keep for SWIFT DARTS (AI._research_keep: the Springers don't eat into it): its price while it is wanted
+## (a Ballista out or queued, a built Aviary, not yet researched nor queued), else 0.
+static func ai_keep(ai) -> float:
+	if not ai_on(ai):
+		return 0.0
+	var g: Game = ai.game
+	var t: int = ai.team
+	var key := String(D["research"])
+	if researched(g, t) or g.researching(t, key):
+		return 0.0
+	if not g.buildings.any(func(b: Building) -> bool: return b.team == t and b.kind == Defs.CW_AIR and b.built and not b.dead):
+		return 0.0
+	if _ballistas(g, t).is_empty():
+		return 0.0
+	return float(Defs.tension_cost(Defs.RESEARCH[key])) + 10.0
 
 
 ## How many more Swifts the Aviary should keep for darts: one for every Ballista without a dart (and none on its way),
@@ -585,6 +602,7 @@ static func ai_tick(ai) -> void:
 		b.auto_work = true
 		if has_dart(b):
 			loaded += 1
+			ai_aim(g, b)
 	for b in bals:
 		if swifts.size() <= keep or loaded >= int(D["ai_max"]):
 			break
@@ -602,6 +620,40 @@ static func ai_tick(ai) -> void:
 		send(best, b)
 		swifts.erase(best)
 		loaded += 1
+
+
+## A loaded, wound computer's Ballista not already throwing: the best clump of enemies on the ground its side can see within
+## "range" (at least "auto_min" within "radius" of one of them; the most there) gets the dart: THROW DART at its middle.
+static func ai_aim(g: Game, b: Unit) -> void:
+	if not b.loaded or b.order == "cast" or b.net_t > 0.0 or b.stun_t > 0.0:
+		return
+	var r := float(D["radius"])
+	var reach := float(D["range"])
+	var best := Vector2.INF
+	var bn := int(D["auto_min"]) - 1
+	var foes: Array = []
+	for o in g.ai_units_near(b.team, b.position, reach + r):
+		if o.dead or o.off_field or o.is_air() or not g.hostile(o.team, b.team) or o.untouchable():
+			continue
+		if o.position.distance_to(b.position) <= reach + r and g.side_sees(b.team, o.position):
+			foes.append(o)
+	if foes.size() < int(D["auto_min"]):
+		return
+	for o in foes:
+		var c := Vector2.ZERO
+		var n := 0
+		for x in foes:
+			if x.position.distance_to(o.position) <= r:
+				c += x.position
+				n += 1
+		if n > bn:
+			c /= float(n)
+			if c.distance_to(b.position) <= reach:
+				bn = n
+				best = c
+	if best != Vector2.INF:
+		b.cmd_cast(SPELL, best)
+		count(g, b.team, "aimed", 1.0)
 
 
 static func _ballistas(g: Game, t: int) -> Array:
