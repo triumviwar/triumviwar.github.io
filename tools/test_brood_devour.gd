@@ -12,6 +12,7 @@ extends SceneTree
 ##  [limits]  no FRENZY on the Mother, a Sire, a grub, a rooted creature or a flyer; on its cooldown; a Venom Challenger
 ##            has no FRENZY
 ##  [ai]      the Brood computer DEVOURs when hurt by a body, FRENZYs before a fight eating a cheap young one
+##  [keys]    DEVOUR Q and FRENZY F on a Challenger's card; the Mother's full card keeps WORKERS keyed
 ##  [switch]  `devour:off` / `frenzy:off` take the abilities away
 ##   godot --headless --fixed-fps 30 --script res://tools/test_brood_devour.gd
 var main: Node
@@ -244,6 +245,21 @@ func _run() -> void:
 	check(not BroodSpells.frenzied(calm), "[ai] no FRENZY with no fight near")
 	check(not BroodSpells.frenzied(calm2), "[ai] the computer won't eat a Venom Challenger")
 	full.hp = full.max_hp
+
+	# ---- [keys] DEVOUR Q and FRENZY F on a Challenger's card; on the Mother's full card DEVOUR is a click and WORKERS keeps K
+	g.set_selection([calm])
+	var keyed: Array = g.hud._with_keys(g.hud._build_card())
+	var ks := {}
+	for it in keyed:
+		ks[String(it[1])] = String(it.back())
+	check(ks.get("DEVOUR", "") == "Q" and ks.get("FRENZY", "") == "F", "[keys] a Tyrant Challenger: DEVOUR %s, FRENZY %s" % [ks.get("DEVOUR", "-"), ks.get("FRENZY", "-")])
+	g.set_selection([q])
+	keyed = g.hud._with_keys(g.hud._build_card())
+	ks = {}
+	for it in keyed:
+		ks[String(it[1]).trim_prefix("> ")] = String(it.back())
+	check(ks.has("DEVOUR") and ks.get("WORKERS", "") != "", "[keys] the Mother: DEVOUR on her card (key '%s'), WORKERS keeps a key (%s)" % [ks.get("DEVOUR", "-"), ks.get("WORKERS", "-")])
+	g.set_selection([])
 
 	# ---- [switch]
 	BroodSpells.DEVOUR_ON = false

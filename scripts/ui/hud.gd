@@ -2660,6 +2660,8 @@ var _res_ids := {}             # "<icon>|<label>" of a research (or refit) butto
 ## Mother alone (rooted or not, any research) GRUB takes S, StarCraft's worker key, and STOP takes G (the letter GRUB
 ## had), kept the same uprooted and rooted. A selection mixing her with other units is an army card: STOP keeps S there.
 const MOTHER_KEYS := {"GRUB": "S", "STOP": "G", "MEND": "F", "SWARM CALL": "G", "QUAKE": "Z"}      # (brood-casters: her spells)
+## Commands with no letter on the Mother's own card (her card holds more commands than there are letters).
+const MOTHER_NO_KEY := ["DEVOUR"]
 var _keys_mother := false      # the letters being worked out are for a card of the Brood Mother alone
 
 
@@ -2801,6 +2803,8 @@ func _assign_keys(items: Array, used: Dictionary) -> Dictionary:
 			if chosen.has(i):
 				continue
 			var it: Array = items[i]
+			if _keys_mother and MOTHER_NO_KEY.has(lab_of.call(it)):
+				continue          # (brood-devour: her card is full, 27 commands for 26 letters: her DEVOUR is a click only)
 			var key := ""
 			if pass_i == 1:
 				var fk: String = String(FIXED_KEYS.get(lab_of.call(it), ""))
