@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.437": ["Notes : de nouvelles animations d'attente dessinées sont dans le dossier des graphismes, en attente d'intégration : le Mortier, la Larve, le Cracheur et la Mère de la Couvée à ses trois stades."],
 	"0.38.436": ["Interface : les chevaux de la barre du haut ne sont plus affichés comme une ressource. L'indicateur n'apparaît que lorsque vous avez des chevaux inoccupés (sans cavalier, non attelés, non réservés pour une recrue, non menés) et ne compte que ceux-là."],
 	"0.38.435": ["Couvée : toutes les créatures adultes sont désormais blindées (les Prétendants Tyran et Tempête étaient légers) ; les jeunes restent légers. DÉVORER (Q) : les Prétendants, les trois Pères et la Mère de la Couvée mangent un corps à côté d'eux et se soignent ; le corps disparaît pour les larves et les Missionnaires. FRÉNÉSIE (F) : le Prétendant Tyran dévore un de ses propres jeunes à côté et court plus vite et mord plus fort un moment, davantage pour un plus gros repas. L'ordinateur de la Couvée utilise les deux."],
 	"0.38.434": ["Graphismes : la liaison de falaise des Horlogers est désormais une petite tour d'engrenages au lieu d'une barre : un pignon en haut s'engrène dent pour dent avec l'anneau du plateau, un en bas avec l'anneau d'en dessous, en tournant contre eux. Elle monte dans un échafaudage pendant la construction du bâtiment d'en face et se brise, pignon du haut tombé, quand la liaison se rompt."],

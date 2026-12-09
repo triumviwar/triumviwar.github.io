@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.437", "items": [
+		"Notes: new drawn idle animations are in the art folder, waiting to be put into the game: the Mortar, the Grub, the Spitter and the Brood Mother at all three stages.",
+	]},
 	{"v": "0.38.436", "items": [
 		"Interface: the horses in the top bar are no longer shown as a resource. The pill appears only while you have idle horses (no rider, not hitched, not kept for a recruit, not led) and counts just those.",
 	]},
