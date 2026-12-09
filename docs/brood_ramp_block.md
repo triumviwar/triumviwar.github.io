@@ -255,6 +255,12 @@ What happened in the games:
 - What might make a scout pay (not built): a scout that sees without standing on the road (a Brood flyer high over it, or a
   rooted creature with long sight off the path), or a warning only for riders already past our natural.
 
+### Tests
+
+`tools/test_brood_ramp_block.gd`: all 20 pass (the 14 old + [scout], [warn] x4, [lost]). `tools/test_ai_brood`: 13 pass.
+`tools/test_ai_fog`: its "no order at an unseen enemy" check failed once (Crown v Crown, where the ramp block never runs)
+and passed on three more runs, with this branch and with main's ramp block: flaky, not from this job.
+
 ### Claude's choices (for the owner to confirm)
 
 10. **The post is by the road, not at the foot itself**: 9 tiles along the path from the foot of the Crown's ramp, to the
