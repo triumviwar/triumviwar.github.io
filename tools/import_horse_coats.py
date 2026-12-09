@@ -190,18 +190,24 @@ CONFIG = {
     "powder_wagon": {
         "test": "dark_brown",
         "anims": ["idle", "walk", "unload", "death"],
-        # the horse in front of the wagon (ne is e); in death frames 2 and 3 the wagon has
-        # blown up and the horse is gone
+        # the full-size wagon (tools/import_powder_wagon_big.py, cell 114 x 114): the horse in front of the wagon
+        # (from the north only its head over the canopy and its hooves under the bed). Deaths: S and N frames 0-1 are
+        # the walk drawing on fire; SE / E / NE draw the horse up and to the right in frames 0-2; the wrecks (3) have none.
         "keep": {
-            "*_e": [(33, 46, 58, 78)], "*_ne": [(33, 46, 58, 78)],
-            "*_se": [(28, 44, 58, 78)],
-            "*_s": [(18, 46, 44, 78)],
-            "*_n": [(20, 52, 42, 78)],
+            "walk_s": [(44, 62, 72, 113)], "idle_s": [(44, 62, 72, 113)], "unload_s": [(44, 62, 72, 113)],
+            "walk_se": [(52, 58, 104, 110)], "idle_se": [(52, 58, 104, 110)], "unload_se": [(52, 58, 104, 110)],
+            "walk_e": [(60, 50, 106, 104)], "idle_e": [(60, 50, 106, 104)], "unload_e": [(60, 50, 106, 104)],
+            "walk_ne": [(60, 40, 92, 94)], "idle_ne": [(60, 40, 92, 94)], "unload_ne": [(60, 40, 92, 94)],
+            "walk_n": [(44, 26, 66, 44), (48, 98, 66, 108)], "idle_n": [(44, 26, 66, 44), (48, 98, 66, 108)],
+            "unload_n": [(44, 26, 66, 44), (48, 98, 66, 108)],
+            "death_s": [(44, 62, 72, 113, [0, 1]), (80, 34, 104, 70, [2])],
+            "death_n": [(44, 26, 66, 44, [0, 1]), (48, 98, 66, 108, [0, 1])],
+            "death_se": [(60, 18, 110, 72, [0, 1, 2])],
+            "death_e": [(60, 22, 110, 76, [0, 1, 2])],
+            "death_ne": [(68, 28, 110, 76, [0, 1, 2])],
         },
-        # (and the kegs being unloaded in front of it)
-        "drop": {"death_*": [(0, 0, 60, 80, [2, 3])],
-                 "unload_s": [(36, 48, 48, 74), (24, 46, 38, 60)],
-                 "unload_n": [(40, 56, 56, 76)]},
+        # (the fire of the blast frames stays fire)
+        "drop": {},
     },
     "mortar": {
         "test": "brown",

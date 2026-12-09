@@ -9613,8 +9613,9 @@ const TEAM_LOOK := {
 	"mortar": {"scale": 0.82, "view": {},
 		"own": {"walk": {"s": Vector2(0, 10), "se": Vector2(15, 10), "e": Vector2(24, -3), "ne": Vector2(15, -8), "n": Vector2(-2, 3)},
 			"idle_packed": {"s": Vector2(2, -2), "se": Vector2(-2, -3), "e": Vector2(6, -1), "ne": Vector2(6, -8), "n": Vector2(-2, -17)}}},
-	"powder_wagon": {"scale": 0.62, "view": {"ne": "e"},
-		"own": {"walk": {"s": Vector2(4, 7), "se": Vector2(6, 7), "e": Vector2(12, 5), "n": Vector2(-6, -50)}}},
+	# (the full-size wagon since the art-wagon-springer job, 2026-12-09: its horse is a full horse, its NE its own view)
+	"powder_wagon": {"scale": 1.0, "view": {},
+		"own": {"walk": {"s": Vector2(2, 14), "se": Vector2(20, 10), "e": Vector2(26, 5), "ne": Vector2(18, -5), "n": Vector2(0, -50)}}},
 }
 ## Per strip direction (unflipped, at the team horse's full size): one horse length ahead in
 ## the direction of travel, and from a horse to its pair-mate on its right.
