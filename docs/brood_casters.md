@@ -65,7 +65,29 @@ Switch `broodspells:off` stops the computer casting (for measuring); the player'
 
 ## Measured
 
-MEASUREMENTS
+24 Hard OPTIMAL games to 12:00 (`tools/study/brood_casters.py`, data kept outside the repo): 12 games with the spells
+(`on`) and the same 12 seeds with the computer not casting (`off`, `broodspells:off`); the Brood against the Crown (4),
+the Clockwork (4) and itself (4), the six parity maps, the Brood on spot A and B in turn. Score = income earned + 2 x
+army at the bell (a beaten side counted a quarter); g = log of the Brood's score over the other's (the mirror: player 1's);
+"won or led" = won, or 10% ahead at the bell.
+
+| v | games | g on minus off (t) | better / worse | won or led off / on | lost off / on |
+|---|---|---|---|---|---|
+| Crown | 4 | +0.19 (t 1.4) | 3 / 1 | 3 / 4 | 1 / 0 |
+| Clockwork | 4 | -0.30 (t -0.4) | 2 / 2 | 0 / 0 | 3 / 3 |
+| Brood mirror | 4 | +0.12 (t 0.5) | 2 / 2 | 2 / 2 | 1 / 1 |
+
+No swing beyond the noise in any matchup (every |t| under 1.5; four games a cell sees only big effects). One Clockwork game
+lost harder with the spells (frostfang: beaten in both arms, g -0.48 -> -2.66, the Brood beaten earlier) and another
+lost softer (greenhold, -2.57 -> -1.24): the same game with a small change in it goes very differently, so neither is a
+sign.
+
+Casts in the 12 games with spells (both sides counted in the mirror): ROAR 21, ACID CLOUD 13, MEND 7, SWARM CALL 7,
+QUAKE 2, GALE 0. The spells are seldom cast in the first 12 minutes against the Crown (2 casts in 4 games): the fathers
+sit rooted on their nests by the Mother and the Crown rarely reaches her before 12:00. They come out where fights reach
+the Brood's home: against the Clockwork's pushes and in the mirror. GALE was never cast: by 12:00 the Storm Sire is
+seldom made and the enemy hardly ever flies over him (the test shows the rule works when it does). QUAKE needs her
+stage 3, which comes late.
 
 ## Tests
 
@@ -77,7 +99,10 @@ MEASUREMENTS
 - `tools/test_brood_new.gd`: 0 failures. `tools/test_ai_brood.gd`: 0 failures. (While building, a clash between the
   SWARM CALL Raptors' save key and every unit's self-wind key made every Brood creature wither on load: found by
   test_brood_new, fixed.)
-- `tools/test_ai_fog.gd`: FOGTEST
+- `tools/test_ai_fog.gd`: one FAIL in both runs, neither from this job. As written (Crown v Crown, no Brood in the game)
+  it fails the "no order at an unseen enemy" check. Run with the Brood (`fac:brood fac2:crown`), the Brood computer gave no
+  order at an unseen enemy in 360 orders checked. The one unseen order was a Crown Cuirassier's (AICavMicro's tick_micro,
+  191 s, at a grub). The decoy-hall checks pass. The spells read only `Game.ai_units_near`.
 - Pictures: `tools/shot_brood_casters.gd` (xvfb) makes the Mother's card, SWARM CALL, QUAKE, ROAR, ACID CLOUD and GALE.
 
 ## Claude's choices (for the owner to confirm)
