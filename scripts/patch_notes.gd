@@ -4,6 +4,11 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"Clockwork: five new researches. TEMPERED SPRINGS at the Light Works (Clock Soldiers swing 20% faster), MASTER KEYS at the Clocktower (Winders wind and mend half again as fast), TIGHT WINDING at the Heavy Works (the Spring Ballista reloads in 5 s, was 7), LONG ARMS at the Heavy Works (the Pendulum's blades reach 80, was 62), HEAVY WEIGHTS at the Clock Aviary (the Ticking Owl's bombs hit 35% harder and burst a quarter wider). The Clockwork computer researches them when it has the units for them.",
+		"Clockwork: a job for each weak unit. The SPRINGER lands from a jump with a SPRING SHOCK that hurts and stuns the enemies round it, and shoots harder for 4 s after: jump it over a palisade or up a cliff among the men behind it (the computer does). The NETTER holds fast units (riders, Raptors) 7 s instead of 4, picks them first, and its net spreads onto a second enemy beside the first. The BRASS SERPENT is a tank: its coils take a share of the blows aimed at Clockwork machines beside it (a fifth, up to almost half with many gears), at three quarters.",
+		"Clockwork: the TICKING OWL is a slow bomber. It bombs buildings and tight groups of enemies on the ground (three or more), harder and wider than before, and leaves lone units alone unless ordered; no more talons. Slower (44, was 56) and a little tougher (240 health, was 220); it still cannot hit flyers and is still made from a Swift.",
+	]},
 	{"v": "0.38.431", "items": [
 		"Art: the Brood Mother no longer rears up when she lays an egg; she stays lying on her nest and the egg appears.",
 	]},

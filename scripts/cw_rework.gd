@@ -154,8 +154,8 @@ static func springer_land(u: Unit) -> void:
 			o.stun(float(LAND["stun"]))
 		n += 1
 	u.set_meta("top_t", g.clock + float(LAND["top"]))
-	u.set_meta("shocks", int(u.get_meta("shocks", 0)) + 1)
-	u.set_meta("shocked", int(u.get_meta("shocked", 0)) + n)
+	g.stat_add(u.team, "cwrw_shocks", 1)
+	g.stat_add(u.team, "cwrw_shocked", n)
 	if u.visible and g.view_rect.has_point(u.position):
 		g.area_mark("ring", u.team, u.position, Vector2.ZERO, r, 0.0, "brass")
 		if n > 0:
@@ -211,7 +211,7 @@ static func ai_jump(u: Unit) -> bool:
 	if not l.has("at") or (l["at"] as Vector2).distance_to(best) > r * 0.8:
 		return false
 	Springer.start(u, l["at"])
-	u.set_meta("ai_jumps", int(u.get_meta("ai_jumps", 0)) + 1)
+	g.stat_add(u.team, "cwrw_ai_jumps", 1)
 	return true
 
 
@@ -293,7 +293,7 @@ static func soak(u: Unit, amount: float, from: Entity, blow: String) -> float:
 		return amount
 	var share := minf(float(SOAK["base"]) + float(SOAK["per_gear"]) * float(BrassSerpent.gears(best).size()), float(SOAK["max"]))
 	var taken := amount * share
-	best.set_meta("soaked", float(best.get_meta("soaked", 0.0)) + taken * float(SOAK["k"]))
+	g.stat_add(u.team, "cwrw_soaked", taken * float(SOAK["k"]))
 	best.take_damage(taken * float(SOAK["k"]), from, blow)
 	return amount - taken
 
@@ -435,3 +435,31 @@ static func ai_research(ai) -> void:
 			if g.mlog:
 				g.mlog.add("%s researches %s (%d %s)" % [g.mlog.who(t), String(info["label"]), n, String(Defs.UNITS[w[2][0]]["name"])])
 		return           # (one wanted at a time)
+
+
+## The computer's Netters (AI._produce): with 4 or more fast enemies (riders, Raptors) seen lately it keeps up to
+## NET_AI_CAP Netters whatever its Springers (its own cap otherwise): the Netter is the answer to them now.
+const NET_AI_CAP := 4
+
+
+static func ai_fast_seen(ai) -> int:
+	var g: Game = ai.game
+	if float(ai.get_meta("cwrw_fast_t", -99.0)) + 5.0 > g.clock:
+		return int(ai.get_meta("cwrw_fast_n", 0))
+	var n := 0
+	for u in g.ai_units(ai.team):
+		if g.hostile(u.team, ai.team) and not u.dead and not u.is_air() and is_fast(u) and u.has_attack() and g.side_sees(ai.team, u.position):
+			n += 1
+	var keep := int(ai.get_meta("cwrw_fast_n", 0)) if g.clock - float(ai.get_meta("cwrw_fast_seen", -999.0)) < 90.0 else 0
+	if n > 0:
+		ai.set_meta("cwrw_fast_seen", g.clock)
+	ai.set_meta("cwrw_fast_n", maxi(n, keep))
+	ai.set_meta("cwrw_fast_t", g.clock)
+	return int(ai.get_meta("cwrw_fast_n"))
+
+
+## [the Netter cap, whether the cap ignores the Springer count]
+static func ai_netter_cap(ai, cap: int) -> Array:
+	if not on("jobs") or ai_fast_seen(ai) < 4:
+		return [cap, false]
+	return [maxi(cap, NET_AI_CAP), true]

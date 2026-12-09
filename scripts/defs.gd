@@ -1160,7 +1160,7 @@ const UNITS := {
 		"name": "Springer", "hp": 90, "armor": 1, "speed": 70, "cost": 100, "tension": 25, "time": 25.0, "supply": 2,
 		"sight": 8, "range": 170, "damage": 10, "cooldown": 0.95, "aim": 0.11, "radius": 12, "from": "movement_works",
 		"requires": "escapement", "anti_air": true, "faction": "clockwork",
-		"about": "A jack-in-the-box on a coil spring: it hops about and shoots spinning screws from its drill arm, at the ground and up at flyers. JUMP: a short crouch, then a leap of up to 5 tiles (10 s to wind the spring again); flat or down any time, UP onto high ground once HIGH LEAP is researched and you can see the spot. It cannot shoot in the air. Costs Tension. Made at a Light Works whose gear network has a Mainspring, once an Escapement works.",
+		"about": "A jack-in-the-box on a coil spring: it hops about and shoots spinning screws from its drill arm, at the ground and up at flyers. JUMP: a short crouch, then a leap of up to 5 tiles (10 s to wind the spring again); flat or down any time, UP onto high ground once HIGH LEAP is researched and you can see the spot. It cannot shoot in the air. Where it lands from a jump its spring hits the ground: a SPRING SHOCK hurts and stuns the enemies round it for a moment, and for 4 s after it shoots harder: jump it over a palisade or up a cliff among the men behind it. Costs Tension. Made at a Light Works whose gear network has a Mainspring, once an Escapement works.",
 	},
 	# THE AIR (gear mode; Defs.CW_AIR): the SWIFT (id cuckoo), an air-to-air flyer from the Clock Aviary, and the TICKING OWL
 	# each Swift can be morphed into (Defs.OWL_MORPH). Guesses (design_principles 1): the Swift is the Skywing's match in
@@ -1185,7 +1185,7 @@ const UNITS := {
 		"name": "Ticking Owl", "hp": 220, "armor": 1, "speed": 56, "cost": 175, "tension": 65, "time": 20.0, "supply": 4,
 		"sight": 9, "range": 28, "damage": 20, "cooldown": 1.32, "aim": 0.33, "radius": 18, "from": "",
 		"air": true, "ground_only": true, "faction": "clockwork",
-		"about": "A heavy clockwork owl with a pendulum weight under it: it SWOOPS DOWN on units with its talons and DROPS its weight as a BOMB on buildings (it bursts on impact and hurts the buildings close by). Slow; it cannot hit flyers. Made from a Swift: MORPH TO OWL, once TICKING OWL is researched at a Clock Aviary.",
+		"about": "A slow, heavy clockwork owl, a bomber: it DROPS its pendulum weight as a BOMB on buildings and on TIGHT GROUPS of enemies on the ground (three or more close together); it bursts where it lands and hurts everything close by. It leaves a lone unit alone unless you order it to attack it, and it cannot hit flyers: anything that shoots up at it catches it easily. HEAVY WEIGHTS, researched at a Clock Aviary, makes its bombs hit harder and wider. Made from a Swift: MORPH TO OWL, once TICKING OWL is researched at a Clock Aviary.",
 	},
 	# TIER 3 (gear mode; Defs.PENDULUM_SWING): the PENDULUM, the melee AREA DAMAGE: a tall, slow, tough clock tower on long
 	# legs whose two bladed arms cut, in turn, through everything in the arc in front of it. Guesses (design_principles 1):
@@ -1219,7 +1219,7 @@ const UNITS := {
 		"name": "Netter", "hp": 120, "armor": 1, "speed": 54, "cost": 125, "tension": 50, "time": 28.0, "supply": 2,
 		"sight": 9, "range": 150, "damage": 4, "cooldown": 14.0, "aim": 0.11, "radius": 16, "from": "movement_works",
 		"requires": "escapement", "anti_air": true, "faction": "clockwork",
-		"about": "A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or use abilities for 4 s (it can still attack what is in its reach); a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Its net reaches about as far as a Spitter spits; LONG CHAIN, researched at the Escapement, makes it reach further than a Musketeer shoots. Made at a Light Works whose gear network has a Mainspring, once an Escapement works. Costs Tension.",
+		"about": "A low iron drum on four short legs with a spring cannon on top: it fires a weighted chain NET at one enemy, which then cannot move or use abilities for 4 s (it can still attack what is in its reach); a flyer it catches comes down to the ground for that time, where anything can hit it. By itself it picks the most dangerous enemy in reach that is not caught already (right-click one to choose). A long reload, and weak itself: keep it behind the line. Its net is made for fast units: it holds riders, Raptors and anything as quick for 7 s, it picks them first, and the net spreads onto a second enemy standing beside the first. Its net reaches about as far as a Spitter spits; LONG CHAIN, researched at the Escapement, makes it reach further than a Musketeer shoots. Made at a Light Works whose gear network has a Mainspring, once an Escapement works. Costs Tension.",
 	},
 	# TIER 2 (gear mode; Defs.BALLISTA, scripts/ballista.gd, docs/ballista.md): the SPRING BALLISTA, the owner's unit
 	# (2026-10-27): against ARMOUR and BUILDINGS. Guesses (design_principles 1): a heavy screw bolt, 45 damage (x1.75 on an
@@ -1263,7 +1263,7 @@ const UNITS := {
 		"name": "Brass Serpent", "hp": 310, "armor": 1, "speed": 77, "cost": 165, "tension": 25, "time": 30.0, "supply": 3,
 		"sight": 8, "range": 24, "damage": 16, "cooldown": 0.8, "aim": 0.25, "radius": 12, "from": "heavy_works",
 		"requires": "escapement", "ground_only": true, "faction": "clockwork",
-		"about": "A long serpent of linked brass gears with a biting head. Its gears are its body: few or small gears make it fast, with quick, light bites and little health; many or big gears make it tougher and its bites heavier, but slower. Damage breaks gears off its tail (shorter, faster, weaker; the broken gear lies as a wreck a Great Winder can sweep). The Heavy Works builds gears: COLLECT GEARS sends it back to pick them up, GROW has a Winder carry one out to it. Your Clockwork units standing on its body wind up as on the gear field; enemies crossing it are slowed. LINK two or more Serpents into a HYDRA (a head each, the gears pooled); UNLINK splits it. Made at the Heavy Works (once an Escapement works). Costs Tension.",
+		"about": "A long serpent of linked brass gears with a biting head. Its gears are its body: few or small gears make it fast, with quick, light bites and little health; many or big gears make it tougher and its bites heavier, but slower. Damage breaks gears off its tail (shorter, faster, weaker; the broken gear lies as a wreck a Great Winder can sweep). The Heavy Works builds gears: COLLECT GEARS sends it back to pick them up, GROW has a Winder carry one out to it. Your Clockwork units standing on its body wind up as on the gear field; enemies crossing it are slowed. It is a TANK: its coils take a share of every blow aimed at your Clockwork machines standing beside its body (a fifth, more with every gear, up to almost half), and take it at three quarters: keep it in front of your Pendulums. LINK two or more Serpents into a HYDRA (a head each, the gears pooled); UNLINK splits it. Made at the Heavy Works (once an Escapement works). Costs Tension.",
 	},
 	# the Serpent's GEARS, built at the Heavy Works into its store (items, not units: "item"; BrassSerpent.item_done); a gear
 	# broken off a Serpent lies as a wreck of this kind (the Great Winder's SWEEP gives back its share of the cogs).
@@ -1801,7 +1801,7 @@ const RESEARCH := {
 	# (id owl_morph: the unit is ticking_owl)
 	"owl_morph": {"name": "Ticking Owl", "label": "TICKING OWL", "at": "cuckoo_house", "faction": "clockwork", "cost": 150, "cost2": 0, "tension": 150,
 		"time": 60.0, "icon": "research_ticking_owl",
-		"about": "The plans of the Ticking Owl: every Swift gets MORPH TO OWL (100 cogs and 50 Tension, 20 s each), rebuilding it into a heavy owl that swoops on units and bombs buildings."},
+		"about": "The plans of the Ticking Owl: every Swift gets MORPH TO OWL (100 cogs and 50 Tension, 20 s each), rebuilding it into a slow heavy owl that bombs buildings and tight groups of enemies on the ground."},
 	# SWIFT DARTS (cw-dart, the owner 2026-12-09; Defs.DART, scripts/swift_dart.gd): then a Spring Ballista can load a Swift
 	# and throw it as a dart that bursts on impact. At the CLOCK AVIARY (it rebuilds its own birds: the wings fold flat and
 	# a striker goes in the beak) and only with a HEAVY WORKS standing (the Ballista's maker: the dart is for its bow).

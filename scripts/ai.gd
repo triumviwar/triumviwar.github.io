@@ -5160,9 +5160,10 @@ func _produce() -> void:
 			if w.built and w.queue.size() < (3 if _gold() > 600 else 2):
 				var k := "clock_soldier"
 				var keep := keep0 + heavy_keep
+				var net_cap: Array = CwRework.ai_netter_cap(self, AILessons.cw_netters(self, mini(3, others / 7)))      # (clockwork-rework: v riders and Raptors)
 				if army.size() >= 8 and netters == 0 and others >= 7 and _tension_ok(w, Defs.NETTER, keep):
 					k = Defs.NETTER          # (the first Netter before the rest: one stopper with the army early)
-				elif army.size() >= 8 and netters < AILessons.cw_netters(self, mini(3, others / 7)) and springers >= 4 and _tension_ok(w, Defs.NETTER, keep):
+				elif army.size() >= 8 and netters < int(net_cap[0]) and (springers >= 4 or bool(net_cap[1])) and _tension_ok(w, Defs.NETTER, keep):
 					k = Defs.NETTER
 				elif AILessons.cw_springer(self, springers, soldiers, springers * 3 < soldiers * 2 + 3 or flush) and _tension_ok(w, Defs.SPRINGER, keep):
 					k = Defs.SPRINGER

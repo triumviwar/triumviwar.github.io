@@ -234,6 +234,8 @@ static func drop_bomb(u: Unit, b: Entity) -> OwlBomb:
 	g.add_child(bomb)
 	g.area_mark("ring", u.team, bomb.to, Vector2.ZERO, float(CwRework.bomb_numbers(g, u.team)[1 if b is Building else 3]), 0.0, "brass", bomb.duration, true)     # (where it will land)
 	u.bombs += 1
+	if not (b is Building):
+		g.stat_add(u.team, "cwrw_owl_bombs", 1)      # (the bomber on a group, clockwork-rework)
 	u.last_bomb = bomb
 	if g.net != null and not g.puppet:
 		g.net.note_bomb(bomb)          # (online host: the guest sees it fall and burst)

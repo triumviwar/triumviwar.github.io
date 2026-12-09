@@ -123,6 +123,8 @@ static func catch(o: Unit, by: Entity, dmg: float, spread := true) -> void:
 		o.take_damage(dmg, by if is_instance_valid(by) else null, Entity.BLOW_RANGED)
 		return
 	var t := CwRework.net_time(o)       # (a FAST unit is held longer: clockwork-rework)
+	if by != null and is_instance_valid(by) and t > float(Defs.NET["time"]):
+		g.stat_add(by.team, "cwrw_fast_nets", 1)
 	var fresh := o.net_t <= 0.0
 	o.net_t = maxf(o.net_t, t)
 	if o.phase == "cast":
@@ -143,10 +145,8 @@ static func catch(o: Unit, by: Entity, dmg: float, spread := true) -> void:
 	if spread and not o.dead:
 		var o2 := CwRework.net_spread(o)       # (the net spreads onto a second enemy beside it: clockwork-rework)
 		if o2 != null:
-			if by != null and by.has_meta("spread"):
-				by.set_meta("spread", int(by.get_meta("spread")) + 1)
-			elif by != null:
-				by.set_meta("spread", 1)
+			if by != null:
+				g.stat_add(by.team, "cwrw_spread", 1)
 			catch(o2, by, dmg, false)
 
 
