@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.422", "items": [
+		"Clockwork SWIFT DARTS (research at the Clock Aviary, needs a Heavy Works): a Spring Ballista loads a Swift (LOAD DART) and throws it up to 12 tiles; it bursts where it lands, strong on light units. AUTO DART throws at groups. The Clockwork computer uses them.",
+	]},
 	{"v": "0.38.421", "items": [
 		"Brood fathers and Mother cast spells: the Tyrant Sire's ROAR frightens enemies, the Venom Sire's ACID CLOUD, the Storm Sire's GALE blows flyers away; the Mother gains MEND, then SWARM CALL and a splash bite at stage 2, QUAKE and a sweeping bite at stage 3. The Brood computer casts them.",
 	]},
