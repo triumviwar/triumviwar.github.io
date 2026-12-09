@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.423", "items": [
+		"Brood computer: a test of a grub that watches the road below the Crown's ramp and warns of riders, so the ramp can be closed in time. Measured worse, so it stays off (switch rampblock:scout).",
+	]},
 	{"v": "0.38.422", "items": [
 		"Clockwork SWIFT DARTS (research at the Clock Aviary, needs a Heavy Works): a Spring Ballista loads a Swift (LOAD DART) and throws it up to 12 tiles; it bursts where it lands, strong on light units. AUTO DART throws at groups. The Clockwork computer uses them.",
 	]},

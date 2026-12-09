@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.423": ["Computer della Covata: prova di una larva che sorveglia la strada sotto la rampa della Corona e avvisa dei cavalieri per chiudere la rampa in tempo. Misurato peggiore, quindi resta spento (rampblock:scout)."],
 	"0.38.422": ["DARDI RONDONE meccanici (ricerca alla Voliera, richiede l'Officina pesante): la Balista a molla carica un Rondone (CARICA DARDO) e lo lancia fino a 12 caselle; esplode dove cade, forte contro le unità leggere. DARDO AUTO colpisce i gruppi. Il computer meccanico li usa."],
 	"0.38.421": ["I padri e la Madre della Covata lanciano incantesimi: il RUGGITO del Sire Tiranno spaventa i nemici, la NUBE ACIDA del Sire Velenoso, la RAFFICA del Sire della Tempesta allontana i volanti; la Madre ottiene CURA, poi RICHIAMO DELLO SCIAME e un morso ad area allo stadio 2, TERREMOTO e un morso a ventaglio allo stadio 3. Il computer della Covata li usa."],
 	"0.38.420": ["Grafica: il Molla alza il braccio per sparare al suolo; il Carro della polvere è ora a grandezza reale (cavallo grande come quello del cannone, vera vista laterale, raggio 22), i carri della campagna crescono con lui. Nuovi fogli di riposo ChatGPT per il cannone, il suo cavallo e il mortaio (non ancora nel gioco)."],
