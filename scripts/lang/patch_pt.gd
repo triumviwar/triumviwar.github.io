@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.439": ["Os computadores exploram o jogo todo: uma unidade rápida olha as bases inimigas a cada um ou dois minutos, vigias ficam fora da expansão inimiga, e o computador conta o que o inimigo pode ter reconstruído desde a última olhada, não só o que viu há pouco. Antes de um ataque ele manda olhar primeiro e cancela se o alvo estiver bem guardado demais."],
 	"0.38.438": ["Relógio: cinco novas pesquisas (Molas Temperadas, Chaves Mestras, Corda Apertada, Braços Longos, Pesos Pesados). O Saltador aterrissa com um Choque de Mola que atordoa e atira mais forte depois; o Redeiro segura unidades rápidas por mais tempo e elas sofrem mais dano presas; a Serpente de Latão protege as unidades do Relógio ao lado e sofre menos com tiros e explosões. A Coruja Tique-Taque é um bombardeiro lento e mais resistente que atinge prédios e grupos juntos. O computador do Relógio refaz o exército antes de prédios extras quando está atrás."],
 	"0.38.437": ["Notas: novas animações de espera desenhadas estão na pasta de arte, esperando para entrar no jogo: o Morteiro, a Larva, o Cuspidor e a Mãe da Ninhada nos três estágios."],
 	"0.38.436": ["Interface: os cavalos na barra de cima não aparecem mais como recurso. O indicador só surge quando há cavalos parados (sem cavaleiro, não atrelados, não reservados para um recruta, não puxados) e conta só esses."],

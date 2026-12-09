@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.439", "items": [
+		"Computer opponents scout all game: a fast unit looks at the enemy's bases every minute or two, watchers stand outside the enemy's natural, and the computer counts what the enemy could have rebuilt since it last looked instead of only what it saw lately. Before a push it sends a look first and calls the push off if the target is too well guarded.",
+	]},
 	{"v": "0.38.438", "items": [
 		"Clockwork: five new researches (Tempered Springs, Master Keys, Tight Winding, Long Arms, Heavy Weights). The Springer lands with a stunning Spring Shock and shoots harder after it; the Netter holds fast units longer and they take more damage while caught; the Brass Serpent shields Clockwork units beside it and takes less from shots and blasts. The Ticking Owl is a slow, tougher bomber that hits buildings and tight groups. The Clockwork computer rebuilds its army before extra buildings when it is behind.",
 	]},
