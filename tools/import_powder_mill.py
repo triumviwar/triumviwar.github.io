@@ -55,7 +55,7 @@ from import_round12 import write_building_size  # noqa: E402
 
 STATES = ["built", "construction", "damaged", "destroyed"]
 WIDTH = 124          # the built mill's width in the game (footprint 96 px, the old mill 112)
-HORSE_SCALE = 0.44   # of the team horse (46 px tall: about 20 px at the mill, a little under a man)
+HORSE_SCALE = 0.62   # of the team horse (46 px tall: about 28 px at the mill, near a man's height; owner 2026-12-09: 0.44 looked too small)
 DIRS = ["s", "se", "e", "ne", "n"]
 TEAM_CELL = (112, 70)
 TEAM_ANCHOR = (56, 66)

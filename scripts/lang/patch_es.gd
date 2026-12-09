@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.440": ["El caballo que mueve el Molino de Pólvora es más grande (más o menos de la altura de un hombre), así que ya no parece un poni. Nuevas hojas de animación en reposo de ChatGPT guardadas para revisión."],
 	"0.38.439": ["Las computadoras exploran toda la partida: una unidad rápida mira las bases enemigas cada uno o dos minutos, vigías esperan fuera de la expansión enemiga, y la computadora cuenta lo que el enemigo pudo reconstruir desde la última mirada, no solo lo que vio hace poco. Antes de un ataque manda mirar primero y lo cancela si el objetivo está demasiado bien guardado."],
 	"0.38.438": ["Reloj: cinco nuevas investigaciones (Muelles Templados, Llaves Maestras, Cuerda Apretada, Brazos Largos, Pesas Pesadas). El Saltador aterriza con un Choque de Muelle que aturde y después dispara más fuerte; el Redero retiene más tiempo a las unidades rápidas y reciben más daño atrapadas; la Serpiente de Latón protege a las unidades del Reloj a su lado y recibe menos de disparos y explosiones. El Búho de Tictac es un bombardero lento y más resistente que golpea edificios y grupos juntos. La computadora del Reloj rehace su ejército antes que edificios extra cuando va por detrás."],
 	"0.38.437": ["Notas: nuevas animaciones de espera dibujadas están en la carpeta de arte, esperando entrar al juego: el Mortero, la Larva, el Escupidor y la Madre de la Camada en sus tres etapas."],

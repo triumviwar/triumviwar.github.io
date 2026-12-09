@@ -180,7 +180,7 @@ static func mill_yard_rect(r: Rect2) -> Rect2:
 ## on the near half the horse is in front of both. One lap every `lap` s, walk frames at `fps`;
 ## it eases into its walk and to a halt over `ease` s.
 const MILL_ART := {
-	"horse": "res://assets/buildings/mill_horse/walk_%s.png", "frames": 6, "anchor": Vector2(24, 29),
+	"horse": "res://assets/buildings/mill_horse/walk_%s.png", "frames": 6, "anchor": Vector2(35, 41),
 	"stone": "res://assets/buildings/powder_mill_stone_%s.png",
 	"states": {
 		"built": {"centre": Vector2(31, -24), "radius": Vector2(18.5, 9.5), "post": Vector2(31, -33)},

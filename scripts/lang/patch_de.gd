@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.440": ["Das Pferd, das die Pulvermühle dreht, ist größer (etwa mannshoch) und sieht nicht mehr wie ein Pony aus. Neue Ruhe-Animationsbögen von ChatGPT zur Prüfung gespeichert."],
 	"0.38.439": ["Die Computer spähen das ganze Spiel über: Eine schnelle Einheit sieht alle ein bis zwei Minuten nach den gegnerischen Basen, Wachen stehen vor der gegnerischen Expansion, und der Computer rechnet mit dem, was der Gegner seit dem letzten Blick neu aufstellen konnte, nicht nur mit dem zuletzt Gesehenen. Vor einem Angriff schickt er zuerst einen Späher und bricht ab, wenn das Ziel zu gut bewacht ist."],
 	"0.38.438": ["Uhrwerker: fünf neue Forschungen (Gehärtete Federn, Hauptschlüssel, Straffes Aufziehen, Lange Arme, Schwere Gewichte). Der Springer landet mit einem betäubenden Federstoß und schießt danach stärker; der Netzwerfer hält schnelle Einheiten länger fest, und Gefangene nehmen mehr Schaden; die Messingschlange schützt Uhrwerk-Einheiten neben sich und nimmt weniger Schaden von Schüssen und Explosionen. Die Tickende Eule ist ein langsamer, zäherer Bomber, der Gebäude und dichte Gruppen trifft. Der Uhrwerk-Computer baut, wenn er zurückliegt, zuerst seine Armee wieder auf statt zusätzlicher Gebäude."],
 	"0.38.437": ["Notizen: Neu gezeichnete Leerlauf-Animationen liegen im Grafikordner und warten auf den Einbau: der Mörser, die Larve, der Spucker und die Brutmutter in allen drei Stufen."],
