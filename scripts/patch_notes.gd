@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"Art: the Clockwork's cliff link is now a small brass-and-iron gear tower against the cliff instead of a bar: a cog at the top meshes tooth for tooth with the ring on the high ground, a cog at the bottom with the ring below, both with the rings' own teeth and turning against them. It climbs in scaffold while the building at the other end is going up, and snaps with its top cog fallen when the link breaks.",
+	]},
 	{"v": "0.38.432", "items": [
 		"Fix: a match resumed after the phone put the game away no longer makes the Clockwork computer start its opening build again (it used to lay Regulators and Works instead of rebuilding its army). Art: the cliff shafts' gears are now the same brass as the gear rings.",
 	]},
