@@ -114,11 +114,128 @@ Works, turrets.
 
 ## Measured
 
-(filled in below)
+### 1. The battle lab, before and after (`tools/battle_lab.gd`, `tools/study/battle_lab.py`)
+
+Equal-value armies, each side its own Hard computer's fighting, no economy, no retreat (docs/battle_matrix_all.md). The
+Clockwork army against a Crown or Brood army; "share" is the Clockwork's share of the value lost (50 = an even trade, above
+50 the Clockwork traded better), averaged over 6 seeds; "off" = `cwrw:off` (the game before this job), "on" = the rework;
+the change is paired fight by fight (t over 2 is beyond the noise). Sizes 1,500 (mid, mid research) and 4,000 (late, all
+research, the new ones included). Grounds: open field, and the new WALL ground (`wall`: the Crown set in a line two deep
+behind its own palisade row, the Clockwork comes at it). New comps: PN (Pendulums 50%, Netters 35%, Winders), SeP
+(Serpents 40%, Pendulums 45%, Winders), KSp2 (Clock Soldiers 35%, Springers 50%, Winders); the old ones in
+docs/battle_matrix_all.md. The PN, KPN and SeP rows are from the final code (with TANGLED and COIL ARMOUR); the rest from
+the first pass (the code is the same for them). 466 fights in all (data and tables in `docs/clockwork_rework/lab/`;
+`python3 tools/study/clockwork_rework_lab.py docs/clockwork_rework/lab rows_on2.jsonl`).
+
+| Clockwork army | against | size | ground | share off | share on | change (paired) | Clockwork won off / on |
+|---|---|---|---|---|---|---|---|
+| CW | brood R1S1 | 1500 | open | 37 | 47 | +9 (t 2.4) | 0/5 / 1/6 |
+| CW | brood R1S1 | 4000 | open | 41 | 49 | +9 (t 4.7) | 0/6 / 1/6 |
+| CW | crown MCH | 1500 | open | 12 | 14 | +2 (t 1.6) | 0/6 / 0/6 |
+| CW | crown MCH | 4000 | open | 23 | 26 | +3 (t 1.2) | 1/6 / 2/6 |
+| KSp2 | crown M | 1500 | open | 11 | 27 | +16 (t 2.3) | 0/6 / 2/6 |
+| KSp2 | crown M | 1500 | wall | 42 | 40 | -1 (t -0.4) | 2/6 / 1/6 |
+| KSp2 | crown M | 4000 | open | 7 | 13 | +6 (t 6.3) | 0/6 / 0/6 |
+| KSp2 | crown M | 4000 | wall | 46 | 40 | -7 (t -3.1) | 1/6 / 0/6 |
+| O | brood R1S1 | 1500 | open | 50 | 41 | -9 (t -0.5) | 0/6 / 0/6 |
+| O | brood R1S1 | 4000 | open | 18 | 29 | +11 (t 2.9) | 0/6 / 0/6 |
+| O | crown M | 1500 | open | 7 | 47 | +40 (t 10.3) | 0/6 / 1/6 |
+| O | crown M | 4000 | open | 2 | 39 | +37 (t 11.3) | 0/6 / 0/6 |
+| O | crown MC | 1500 | open | 26 | 53 | +27 (t 3.2) | 1/6 / 0/6 |
+| O | crown MC | 4000 | open | 7 | 61 | +54 (t 23.6) | 0/6 / 1/6 |
+| Sp | crown M | 1500 | open | 10 | 20 | +11 (t 4.1) | 0/6 / 0/6 |
+| Sp | crown M | 1500 | wall | 36 | 59 | +22 (t 2.7) | 0/6 / 3/6 |
+| Sp | crown M | 4000 | open | 12 | 26 | +15 (t 4.8) | 0/6 / 0/6 |
+| Sp | crown M | 4000 | wall | 40 | 43 | +3 (t 2.3) | 0/6 / 0/6 |
+| KPN | brood R | 1500 | open | 60 | 62 | +2 (t 1.6) | 6/6 / 6/6 |
+| KPN | brood R | 4000 | open | 60 | 78 | +18 (t 5.1) | 6/6 / 6/6 |
+| KPN | crown H | 1500 | open | 6 | 5 | -1 (t -0.4) | 0/6 / 0/6 |
+| KPN | crown H | 4000 | open | 3 | 6 | +3 (t 1.7) | 0/6 / 0/6 |
+| PN | brood R | 1500 | open | 97 | 95 | -3 (t -1.0) | 6/6 / 6/6 |
+| PN | brood R | 4000 | open | 89 | 94 | +5 (t 2.5) | 6/6 / 6/6 |
+| PN | crown H | 1500 | open | 16 | 69 | +51 (t 7.0) | 0/5 / 5/6 |
+| PN | crown H | 4000 | open | 0 | 28 | +28 (t 3.5) | 0/6 / 1/6 |
+| SeP | brood R1S1 | 1500 | open | 41 | 42 | +1 (t 0.9) | 0/6 / 0/6 |
+| SeP | brood R1S1 | 4000 | open | 48 | 84 | +36 (t 19.9) | 1/6 / 6/6 |
+| SeP | crown M | 1500 | open | 14 | 25 | +11 (t 3.8) | 0/6 / 0/6 |
+| SeP | crown M | 4000 | open | 2 | 4 | +3 (t 2.3) | 0/6 / 0/6 |
+| SeP | crown MC | 1500 | open | 16 | 17 | +1 (t 0.9) | 0/6 / 0/6 |
+| SeP | crown MC | 4000 | open | 13 | 28 | +15 (t 4.6) | 0/6 / 0/6 |
+
+What it says, plainly:
+
+- **The Owl bomber is the big change.** Against Musketeers it went from 2-7 to 39-47, against Musketeers + Cannons from
+  7-26 to 53-61 (it wins the trade at 1,500 and 4,000), against the Brood's Raptors + Spitters late 18 -> 29 (at mid
+  about even, 50 -> 41, within the noise). Tight blocks of men are exactly what a bomb wants.
+- **Netters + Pendulums now beat riders at mid size**: 16 -> 69, 5 wins of 6 (the first pass, without TANGLED, gave 46,
+  1 of 6). Late (4,000) they still lose to a mass of riders, but less (0 -> 24). Against Raptors they already won (95-97).
+  KPN (Clock Soldiers in front) still loses to riders: the job wants the Pendulums with the Netters, not the soldiers.
+- **The Serpent tanks for the Pendulums against the Brood late**: 48 -> 87 (4 wins of 4). Against the Crown's muskets it
+  is still poor (14 -> 25 at mid, 2 -> 4 late; with Cannons 13 -> 28): COIL ARMOUR helps, but a small Serpent (the lab's
+  are new 6-gear ones) still melts before the line. It is the weakest of the three jobs; a grown Serpent was not tested.
+- **The Springer over a wall**: Springers alone at the walled line 36 -> 59 at mid (3 wins of 6, none before), 40 -> 43
+  late; in the open 10-12 -> 20-26. Mixed with Clock Soldiers at the wall (KSp2) no gain (42 -> 40, 46 -> 40 late, t
+  -3.1: slightly worse): the soldiers hack at the palisade while the Springers jump in alone and are shot.
+- **The computer's usual push (CW)** against the Brood +9 at both sizes (t 2.4 and 4.7); against the Crown's wave no
+  change (12 -> 14, 23 -> 26).
+
+### 2. Real games
+
+`tools/study/clockwork_rework.py`: Hard OPTIMAL v Hard OPTIMAL on the parity maps, game i = seed 1209501 + i, map
+PARITY_MAPS[i % 6], the Clockwork on spot A or B by turns; each game played with everything ON and with `cwrw:off` on the
+same seed. The cut is 13:00, not 15-20: this machine was shared with two other jobs and ran out of memory and CPU (games
+were killed by the out-of-memory killer until the load fell), so a 15:00 game took 30-90 minutes; 13:00 bought more pairs.
+"Score": +1 won, -1 lost, else the lead at the bell by army and income (-0.5..+0.5). 60 games, 29 usable pairs.
+Per-game rows: `docs/clockwork_rework/games_table.md`; data `docs/clockwork_rework/data/<arm>/<cell>/<tag>/`.
+
+| matchup | games (pairs) | mean score off -> on | won or led off -> on | paired change |
+|---|---|---|---|---|
+| Clockwork v Crown | 11 + 11 (11) | -0.13 -> +0.10 | 3 -> 7 of 11 (won 0 -> 1; lost 1 -> 0) | +0.24 (t 2.0), 9 better / 2 worse |
+| Clockwork v Brood | 9 off + 11 on (9) | -0.00 -> +0.08 | 5 of 9 -> 6 of 11 (won 1 / 1) | +0.12 (t 0.6), 6 better / 3 worse |
+| Clockwork mirror (slot 0; both sides have it or neither) | 9 + 9 (9) | -0.13 -> +0.29 | decided 3 -> 3 of 9 | a mirror: the spot, not the rework; within the noise |
+
+What the parts did in the games ON (a Clockwork side's mean a game):
+
+| matchup | Spring shocks (men hit) | AI jump-ins | fast nets / spread nets | Serpent soaked | Owl bombs on groups | builds held while behind | researched (games) |
+|---|---|---|---|---|---|---|---|
+| v Crown | 25 (37) | 8 | 0.9 / 3.7 | 0 | 0 | 15 | TEMPERED 11/11, MASTER KEYS 11/11, LONG ARMS 7, TIGHT WINDING 5, HEAVY WEIGHTS 0 |
+| v Brood | 43 (160) | 21 | 6.7 / 10.9 | 138 | 0 | 12 | TEMPERED 10/11, MASTER KEYS 11/11, LONG ARMS 10, TIGHT WINDING 0, HEAVY WEIGHTS 0 |
+| mirror (each side) | 48 (117) | 25 | 1.3 / 15.6 | 279 | 0 | 21 | TEMPERED 18/18, MASTER KEYS 18/18, TIGHT WINDING 8, LONG ARMS 4 |
+
+What it says, plainly:
+
+- **Against the Crown the Clockwork does better, just about beyond the noise**: 9 of 11 pairs better, mean +0.24 (t 2.0);
+  it won or led 7 of 11 (3 before). Nothing decisive by 13:00 (one win each way). This is the matchup the Clockwork lost
+  (docs/winrate_2026_11_26.md: the Crown won or led 24 of 26).
+- **Against the Brood: within the noise** (+0.12, t 0.6). The shocks and the Netters' long hold fire a lot there (160 men
+  stunned a game, 7 fast nets), the Serpents soak, but the result did not move measurably in 9 pairs.
+- **The mirror** cannot say better or worse (both sides change); no side ran away (3 decided of 9 both ways).
+- **The computer researches**: TEMPERED SPRINGS and MASTER KEYS nearly every game, LONG ARMS in most, TIGHT WINDING only
+  where it builds Ballistas (none v the Brood), HEAVY WEIGHTS never.
+- **The Owl bomber was never seen in these games**: the OPTIMAL Clockwork made no Owls by 13:00 in any of them (it picks
+  the Owl raids rarely, and the Owls v Spitters rule fires late). So the bomber's game effect is unmeasured; the lab says
+  it is now strong against close formations.
+- **Army first while behind** held 12-21 building orders a game (Regulators with room, extra Works, turrets).
+- 9-11 pairs on the same seeds is a small sample: t 2.0 is a "probably", not proof. No script errors in any game.
 
 ## Tests
 
-(filled in below)
+- `tools/test_clockwork_rework.gd` (new): ALL PASS. The 5 researches (price, place, icons), each one on a unit, the switch
+  `cwrwup:off`, the Springer's shock (4 of 4 hurt and stunned, TOP OF THE SPRING for 4 s), the computer's jump-in, the
+  Netter (fast pick, 7 s, spread, TANGLED x1.5, rewind 7 s, `cwrwjobs:off`), the Serpent's soak and coil armour, the
+  bomber (speed, health, no flyers, a lone unit left alone, a group of 4 picked and bombed), `owlbomber:off`, the
+  computer's LONG ARMS, the army first while behind (Regulators and turrets held; presses and halls not; one Pendulum more).
+- Pass: test_card_keys clockwork (the letters stay put), test_escapement_research (its "the Light Works researches
+  nothing" check updated: TEMPERED SPRINGS is there now), test_cw_dart, test_brass_serpent, test_netter_big,
+  test_pendulum_air, test_pendulum_v2, test_springer_arms, test_springer_compat, test_winder_walk, test_winder_escort,
+  test_cw_air (it now forces `owlbomber:off`: it tests the old talons), test_cw_tier2, test_cw_tier3_ai, test_cw_army,
+  test_clockwork_army, test_clockwork_owls.
+- Fail on main too (run here with `cwrw:off`, the same failures): test_ballista (3 online checks), test_ballista_ai ("its
+  escort Winders crew it"), test_great_winder (2 online checks), test_cw_tier3 (the Brute pick, since Netters leave big
+  units alone in 0.38.409, and 3 online checks), test_cw_air_ai ("researches TICKING OWL late"), test_cw_ai ("the roster
+  is on", known), test_cw_heavy (known on main).
+- Not finished here: test_clockwork_home (killed twice by the out-of-memory killer), test_clockwork_eco and
+  test_clockwork_springer_timing (timed out under the load).
 
 ## Claude's choices (for the owner to confirm)
 
@@ -134,6 +251,26 @@ Works, turrets.
 7. The bomber: a "tight group" = 3 enemies in a 46 px burst; 60/26 damage; speed 44, 240 health; a lone unit only when
    ordered.
 8. The computer's Netter cap 4 against fast units (over the ai-lessons cap of 1 v the Crown).
+9. TANGLED x1.5 and the 7 s rewind (only for fast units held), COIL ARMOUR 30% (shots and blasts, not melee): added after
+   the first lab pass, to make the jobs win; the strongest single numbers here.
+10. The computer's Springers jump IN at groups of 3+ (behind walls and up cliffs first). In the lab the pure Springer army
+    gained most at the wall; mixed with Clock Soldiers at the wall it did not gain (the soldiers stay at the palisade).
+11. Army first while behind: 75% of the biggest enemy army seen lately (fading 60 a minute, from 600), from 6:00; 14
+    supply of room; 3 Light Works; one Heavy Works and one Aviary; one Pendulum more with 150 Tension and 220 cogs.
+12. The Owl is still made from a Swift (MORPH TO OWL): the Swift is the bird, the Owl its heavy refit, and the campaign's
+    K6 keeps its piece. Its art is unchanged (it already had a bomb drop); the talon swoop is simply not used.
+13. The counter-attack reckoning against the Brood (the owner's 8:27 push) is left to the ai-scouting job, as the
+    coordinator asked.
+
+## What is left (proposals)
+
+- The Serpent against the Crown is still a poor trade at equal value (25 at mid, 4 late): test grown Serpents (the lab's
+  `serpgears`) and, if still poor, a bigger soak share or more coil armour.
+- Springers with Clock Soldiers at a wall: teach the computer to send the Springers in first and the soldiers after the
+  shock (today the soldiers hack at the palisade while the Springers land alone).
+- The Owl bomber in real games: the OPTIMAL Clockwork hardly makes Owls; measure games to 20:00 or with the Owl raid plan
+  forced, and consider Owls against walled Crown bases (siege from the sky).
+- More pairs: v the Brood and the mirror need 20-30 pairs to tell a small effect from the noise.
 
 ## ChatGPT prompts for the new art
 

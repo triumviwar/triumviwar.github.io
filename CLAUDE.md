@@ -36,6 +36,17 @@
 
 ## Current work
 
+- CLOCKWORK REWORK (owner 2026-12-09; job clockwork-rework, branch clockwork-rework, docs/clockwork_rework.md,
+  scripts/cw_rework.gd CwRework, tools/test_clockwork_rework.gd, lab data docs/clockwork_rework/lab/, games
+  docs/clockwork_rework/data/, tools/study/clockwork_rework.py + clockwork_rework_lab.py): 5 new researches (TEMPERED
+  SPRINGS Light Works, MASTER KEYS Clocktower, TIGHT WINDING + LONG ARMS Heavy Works, HEAVY WEIGHTS Aviary; 10 in all), a
+  job each: the Springer's SPRING SHOCK + TOP OF THE SPRING and the computer's jump-ins, the Netter v fast units (7 s,
+  TANGLED x1.5, rewind 7 s, spread net), the Serpent's SOAK + COIL ARMOUR; the Ticking Owl a slow bomber (buildings and
+  groups of 3+, 44 speed, 240 hp); the Clockwork computer's army first while behind. Switches cwrw:off, cwrwup:off,
+  cwrwjobs:off, owlbomber:off, cwrwarmy:off. Lab: Owls v Musketeers 7 -> 47, PN v Horsemen 16 -> 69, Serpent+Pendulums v
+  Brood late 48 -> 87, Springers at a wall 36 -> 59; Serpent v Crown still poor. Games to 13:00: v Crown +0.24 (t 2.0),
+  won or led 3 -> 7 of 11; v Brood within noise; the OPTIMAL computer made no Owls by 13:00. 13 Claude's choices.
+
 - OWNER 2026-12-09: Pendulum building bonus 2 DONE (0.38.419); YES to Brood casters (job brood-casters), the Clockwork Swift dart (job cw-dart), the Powder Wagon/Springer art import (job art-wagon-springer); STEAM TOURNAMENTS/PROFILES/LADDER = YES BUT LATER (not now); ramp block: NO tougher cocoon, instead a grub scouts the foot of the Crown's ramp (job rampblock-scout). Then do every ChatGPT task in the backlog (docs/chatgpt_later.md, the sprite audit R1-R11, ...).
 - QUEUED 2026-12-08 (owner, from a Hard Brood v Hard Clockwork game on his phone): AI CAMERA OVERHAUL (the spectator's
   "locked on a side" camera stayed on a Pendulum hitting a building while that side's base was under attack: it should

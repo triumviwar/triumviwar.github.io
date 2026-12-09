@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """THE CLOCKWORK REWORK, the measure (job clockwork-rework, docs/clockwork_rework.md). A measuring tool: it changes no rule.
-Hard OPTIMAL v Hard OPTIMAL to 15:00 on the parity maps, the rework on (the default) and off (`-- cwrw:off`), the same
+Hard OPTIMAL v Hard OPTIMAL to 13:00 on the parity maps, the rework on (the default) and off (`-- cwrw:off`), the same
 seeds both arms: game i = seed 1209501 + i, map PARITY_MAPS[i % 6], the Clockwork on spot (i // 2) % 2 ... so a block of
 4 puts it twice on each spot. In the mirror BOTH Clockworks have the rework (on) or neither (off).
     python3 tools/study/clockwork_rework.py run ARM CELL[,CELL] [--games 0-3]       (ARM on | off)
@@ -17,7 +17,7 @@ ROOT = qm.ROOT
 DATA = os.path.join(ROOT, "docs/clockwork_rework/data")
 GODOT = os.environ.get("GODOT", "godot")
 CELLS = {"crown_clock": "crown", "clock_brood": "brood", "clock_mirror": "clockwork"}
-CUT = 900
+CUT = 780
 
 
 def game(cell, i):
@@ -83,7 +83,7 @@ def table(cells):
     keys = ["cwrw_shocks", "cwrw_shocked", "cwrw_ai_jumps", "cwrw_fast_nets", "cwrw_spread", "cwrw_soaked", "cwrw_owl_bombs", "cwrw_army_held"]
     for cell in cells:
         out.append("\n## %s\n" % cell)
-        out.append("| game | arm | result | our army 10:00 / 15:00 | their army 15:00 | income 15:00 | shocks (men) / jumps in | fast nets / spread | soaked | owl bombs on groups | builds held |")
+        out.append("| game | arm | result | our army 10:00 / 13:00 | their army 13:00 | income 13:00 | shocks (men) / jumps in | fast nets / spread | soaked | owl bombs on groups | builds held |")
         out.append("|---|---|---|---|---|---|---|---|---|---|---|")
         sums = {"on": {}, "off": {}}
         for arm in ("on", "off"):
