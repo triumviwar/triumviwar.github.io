@@ -163,14 +163,17 @@ func _case_gate() -> void:
 	check(not ok and not sm.trip.is_empty() and sm.trip["u"] == u, "no fresh look: the wave waits and a Horseman goes to look")
 	g.clock += SM.LOOK_WAIT + 1.0
 	ok = sm.go_ok("wave", 1500.0, target, 0.0, [], true)
-	check(ok and sm.n["look_timeouts"] == 1, "the look takes too long: the wave goes after %d s" % int(SM.LOOK_WAIT))
+	check(not ok, "the scout is still on its way after %d s: the wave still waits" % int(SM.LOOK_WAIT))
+	g.clock += SM.LOOK_WAIT_MAX - SM.LOOK_WAIT
+	ok = sm.go_ok("wave", 1500.0, target, 0.0, [], true)
+	check(ok and sm.n["look_timeouts"] == 1, "the look takes too long: the wave goes after %d s (nothing known guards it)" % int(SM.LOOK_WAIT_MAX))
 	# a fresh look that saw a big army there: called off
 	sm.main_seen = g.clock
 	for i in 12:
 		var e: Unit = g._add_unit("clock_soldier", 0, target + Vector2(20 * i, 0))
 		sm._mem[e.get_instance_id()] = [e, 150.0, g.clock, e.position]
 	ok = sm.go_ok("wave", 1000.0, target, 0.0, [], false)
-	check(not ok and sm.n["calloffs"] == 1, "the look saw %d at the target against 1000: called off" % int(sm.seen_near(target, SM.NEAR_R, SM.SEEN_FOR)))
+	check(not ok and sm.n["calloffs"] == 1, "the look saw %d at the target against 1000: called off" % int(sm.guard_of(target)))
 	ok = sm.go_ok("wave", 1100.0, target, 0.0, [], false)
 	check(not ok, "called off: not again at once with about the same army")
 	# re-aim: an outlying hall far from that army

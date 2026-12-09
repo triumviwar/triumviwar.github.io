@@ -51,7 +51,11 @@ const WATCH_BACK := 40.0         # (s) a watcher driven off comes back after thi
 const WATCH_LOSSES := 3          # a post lost this often is given up
 # ---- look first
 const LOOK_FRESH := 35.0         # (s) a look at the target this fresh will do
-const LOOK_WAIT := 20.0          # (s) a push waits for its look this long at most
+const LOOK_WAIT := 20.0          # (s) a push waits for its look this long ...
+const LOOK_WAIT_MAX := 45.0      # (s) ... or this long while the scout is still on its way there (study round 1: most looks
+                                 # came in after 20 s, so the gate was mostly a 20 s wait)
+const AWAY_K := 0.5              # (the guard) an enemy unit last seen elsewhere over AWAY_T s ago counts this share at its home
+const AWAY_T := 60.0
 const NEAR_R := 20.0             # (tiles) the enemy army seen this near the target guards it
 const SEEN_FOR := 45.0           # (s) ... seen this lately
 const TOO_STRONG := 1.0          # seen there worth this share of the push or more: off (or elsewhere)
@@ -699,6 +703,32 @@ func seen_near(p: Vector2, r_tiles: float, secs: float) -> float:
 	return v
 
 
+## THE GUARD at a target: the enemy army remembered (alive) last seen within NEAR_R of it, plus AWAY_K of what was last seen
+## anywhere else over AWAY_T s ago (it has had time to go home).
+func guard_of(p: Vector2) -> float:
+	var v := 0.0
+	for id in _mem:
+		var e: Array = _mem[id]
+		if not is_instance_valid(e[0]) or e[0].dead:
+			continue
+		if (e[3] as Vector2).distance_to(p) < NEAR_R * Defs.TILE:
+			v += float(e[1])
+		elif game.clock - float(e[2]) > AWAY_T:
+			v += float(e[1]) * AWAY_K
+	return v
+
+
+## The scout sent for this look is alive and still on its way to it.
+func _look_on_way(target: Vector2) -> bool:
+	if trip.is_empty() or trip.get("why", "") != "a look before a push":
+		return false
+	var u = trip.get("u")
+	if not is_instance_valid(u) or u.dead or int(trip.get("i", 0)) != 0:
+		return false
+	var wps: Array = trip.get("wps", [])
+	return not wps.is_empty() and (wps[0] as Vector2).distance_to(target) < 12.0 * Defs.TILE
+
+
 ## Ask for a look at `target` now: the trip scout turns there, else a new scout, else the push's fastest unit (a probe).
 func ask_look(target: Vector2, list: Array = []) -> void:
 	var wps := _route(target)
@@ -756,15 +786,24 @@ func go_ok(key: String, mine: float, target: Vector2, reckon_k := 0.0, list: Arr
 			n["looks_asked"] += 1
 			ask_look(target, list)
 			_say("looks before its %s goes: a scout goes ahead to %s" % [key, _where(target)])
-		if game.clock - float(_ask[key]) < LOOK_WAIT:
+		var waited := game.clock - float(_ask[key])
+		if waited < LOOK_WAIT or (waited < LOOK_WAIT_MAX and _look_on_way(target)):
 			return false
 		_ask.erase(key)
 		n["look_timeouts"] += 1
+		var g0 := guard_of(target)       # (no look in time: what it knows stands in for it)
+		var k0 := TOO_STRONG_MAIN if target.distance_to(_main_pt()) < 16.0 * Defs.TILE else TOO_STRONG
+		if g0 >= mine * k0 and g0 >= 200.0:
+			_off[key] = [game.clock + OFF_FOR, mine]
+			n["calloffs"] += 1
+			_note(key, "off_known", mine, g0)
+			_say("calls its %s off: no look in time, and the %d it knows guards %s is too much for its %d" % [key, int(g0), _where(target), int(mine)])
+			return false
 		n["gate_go"] += 1
-		_note(key, "timeout", mine, 0.0)
+		_note(key, "timeout", mine, g0)
 		return true
 	_ask.erase(key)
-	var seen := seen_near(target, NEAR_R, SEEN_FOR)
+	var seen := guard_of(target)
 	var k := TOO_STRONG_MAIN if target.distance_to(_main_pt()) < 16.0 * Defs.TILE else TOO_STRONG
 	if seen >= mine * k and seen >= 200.0:
 		if reaim:

@@ -12,14 +12,14 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../.."))
 MAPS = ["greenhold", "dune_sea", "frostfang", "ashford_crossing", "hollowfen", "cinder_steps"]
 PAIRS = {"cb": ("crown", "brood"), "ck": ("crown", "clockwork"), "kb": ("clockwork", "brood")}
-ARMS = {"on": [], "off": ["scoutmid:off", "reckon:off", "lookfirst:off"]}
+ARMS = {"on": [], "off": ["scoutmid:off", "reckon:off", "lookfirst:off"], "on2": []}   # (on2: round 2 of the code, same seeds)
 
 
-def queue(n, pairs):
+def queue(n, pairs, arms=("on", "off")):
     q = []
     for i in range(n):
         for pk in pairs:
-            for arm in ("on", "off"):
+            for arm in arms:
                 q.append((arm, pk, i))
     return q
 
@@ -83,7 +83,7 @@ def tstat(v):
 def report(data):
     out = []
     rows = {}
-    for arm in ("on", "off"):
+    for arm in ("on", "off", "on2"):
         for d in sorted(glob.glob(os.path.join(data, arm, "*"))):
             x = one(d)
             if x:
@@ -91,7 +91,7 @@ def report(data):
     out.append("| pairing | arm | games | first won | first led | even | second led | second won | mean g |")
     out.append("|---|---|---|---|---|---|---|---|---|")
     for pk, (a, b) in PAIRS.items():
-        for arm in ("on", "off"):
+        for arm in ("on", "on2", "off"):
             xs = [x for (ar, t), x in rows.items() if ar == arm and x["pk"] == pk]
             if not xs:
                 continue
@@ -99,21 +99,22 @@ def report(data):
             out.append("| %s v %s | %s | %d | %d | %d | %d | %d | %d | %+.2f |" % (a, b, arm, len(xs), c["W"], c["w"], c["="], c["l"], c["L"],
                        sum(x["g"] for x in xs) / len(xs)))
     out.append("")
-    out.append("Paired (same seed, ON minus OFF, g of the first faction):")
-    for pk, (a, b) in PAIRS.items():
-        dg = []
-        for (arm, t), x in rows.items():
-            if arm == "on" and x["pk"] == pk and ("off", t) in rows:
-                dg.append(x["g"] - rows[("off", t)]["g"])
-        if dg:
-            out.append("- %s v %s: %d pairs, mean %+.2f, t %.1f, better %d / worse %d" % (a, b, len(dg), sum(dg) / len(dg), tstat(dg),
-                       sum(1 for v in dg if v > 0.05), sum(1 for v in dg if v < -0.05)))
+    for on_arm in ("on", "on2"):
+        out.append("Paired (same seed, %s minus OFF, g of the first faction):" % on_arm.upper())
+        for pk, (a, b) in PAIRS.items():
+            dg = []
+            for (arm, t), x in rows.items():
+                if arm == on_arm and x["pk"] == pk and ("off", t) in rows:
+                    dg.append(x["g"] - rows[("off", t)]["g"])
+            if dg:
+                out.append("- %s v %s: %d pairs, mean %+.2f, t %.1f, better %d / worse %d" % (a, b, len(dg), sum(dg) / len(dg), tstat(dg),
+                           sum(1 for v in dg if v > 0.05), sum(1 for v in dg if v < -0.05)))
     out.append("")
     out.append("Per computer side and game (ON arm unless said): looks, scouts lost, watchers, gate, pushes and their trade:")
     out.append("| faction | arm | sides | trips | trips/10min | scouts lost | watcher posts | watchers lost | looks asked | timeouts | called off | re-aimed | reckon holds | pushes | killed in pushes | lost in pushes | trade |")
     out.append("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
     for fac in ("crown", "clockwork", "brood"):
-        for arm in ("on", "off"):
+        for arm in ("on", "on2", "off"):
             agg = {}
             sides = 0
             mins = 0.0
@@ -141,11 +142,13 @@ def report(data):
                        10.0 * agg.get("trips", 0) / max(1.0, mins), f("scouts_lost"), f("watch_posts"), f("watchers_lost"), f("looks_asked"),
                        f("look_timeouts"), f("calloffs"), f("reaims"), f("reckon_holds"), pk_ / sides, kl / sides, ls / sides, kl / max(1, ls)))
     out.append("")
-    out.append("Games (ON / OFF result of the first faction):")
+    out.append("Games (result of the first faction):")
     for (arm, t), x in sorted(rows.items(), key=lambda kv: kv[0][1]):
         if arm == "on":
             o = rows.get(("off", t))
-            out.append("- %s: %s (g %+.2f) / %s" % (t, x["res"], x["g"], ("%s (g %+.2f)" % (o["res"], o["g"])) if o else "-"))
+            o2 = rows.get(("on2", t))
+            out.append("- %s: ON %s (g %+.2f) / ON2 %s / OFF %s" % (t, x["res"], x["g"], ("%s (g %+.2f)" % (o2["res"], o2["g"])) if o2 else "-",
+                       ("%s (g %+.2f)" % (o["res"], o["g"])) if o else "-"))
     return "\n".join(out)
 
 
@@ -158,7 +161,7 @@ if __name__ == "__main__":
     if sys.argv[1] == "report":
         print(report(data))
         sys.exit(0)
-    q = queue(int(arg("--n", "6")), arg("--pairs", "cb,ck,kb").split(","))
+    q = queue(int(arg("--n", "6")), arg("--pairs", "cb,ck,kb").split(","), arg("--arms", "on,off").split(","))
     with ThreadPoolExecutor(int(arg("--jobs", "2"))) as ex:
         for r in ex.map(lambda j: run(j, data, int(arg("--end", "900"))), q):
             print(r, flush=True)
