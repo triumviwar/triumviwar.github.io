@@ -793,6 +793,7 @@ func _finish() -> void:
 		"cwg": cwg.report() if cwg != null else {},
 		"gunhunt": _gunhunt(),
 		"strays": sw.report() if sw != null else {},
+		"darts": (g.get_meta("darts") as Dictionary).duplicate(true) if g.has_meta("darts") else {},      # (cw-dart: SwiftDart.count, a side each)
 		"units_mgr": _units_mgr(),
 		"slots": slots, "end": int(round(g.clock)), "over": g.over,
 		"winner": g.winner if g.over else -1, "winner_side": (g.sides[g.winner] if g.over and g.winner >= 0 else -1),

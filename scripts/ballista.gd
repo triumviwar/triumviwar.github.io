@@ -118,6 +118,7 @@ static func unload(b: Unit) -> void:
 
 ## The ballista is destroyed: its crew step off where they stand (and fight on as Winders).
 static func on_death(b: Unit) -> void:
+	SwiftDart.release(b)       # (its loaded dart flies out alive: scripts/swift_dart.gd)
 	for w in b.crew.duplicate():
 		if is_instance_valid(w) and not w.dead:
 			leave(w)
@@ -222,6 +223,7 @@ static func look(b: Unit, delta: float) -> void:
 		b.add_child(s)
 		b.set_meta("own_crew", s)
 		b.set_meta("own_crew_t", 0.0)
+	SwiftDart.look(b)          # (a loaded dart lying in its bow: scripts/swift_dart.gd)
 	if b.dead or not b.visible:
 		s.visible = false
 		return

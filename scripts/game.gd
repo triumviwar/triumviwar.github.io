@@ -6150,7 +6150,7 @@ func _draw_fields() -> void:
 			draw_ring.call(e.position, Defs.TESLA_FIELD * T * field_mult(e.team), 0.9)
 	if controls and controls.mode == "cast" and controls.cast_spell != "tongue" and controls.cast_spell != "jump":
 		var info: Dictionary = spell_info(controls.cast_spell)
-		var col: Color = {"storm": Color(0.55, 0.8, 1.0, 0.9), "fog": Color(0.75, 0.85, 0.8, 0.9), "acid": Color(0.75, 1.0, 0.3, 0.9), "scatter": Color(0.95, 0.75, 0.35, 0.9)}.get(controls.cast_spell, Color(0.6, 1.0, 0.35, 0.9))
+		var col: Color = {"storm": Color(0.55, 0.8, 1.0, 0.9), "fog": Color(0.75, 0.85, 0.8, 0.9), "acid": Color(0.75, 1.0, 0.3, 0.9), "scatter": Color(0.95, 0.75, 0.35, 0.9), "dart": Color(1.0, 0.55, 0.25, 0.9)}.get(controls.cast_spell, Color(0.6, 1.0, 0.35, 0.9))
 		var at: Vector2 = get_global_mouse_position() if Settings.pc() else camera.get_screen_center_position()
 		field_layer.draw_set_transform(at, 0.0, Vector2(1.0, FIELD_Y))
 		field_layer.draw_circle(Vector2.ZERO, float(info["radius"]), Color(col.r, col.g, col.b, 0.12))
@@ -8212,6 +8212,19 @@ func mature_order(list: Array) -> String:
 	return BroodMature.order(self, list)
 
 
+## LOAD DART (SWIFT DARTS, scripts/swift_dart.gd): the Ballistas in the list call a Swift each (or the Swifts in it fly to
+## the nearest Ballista). "" or why none.
+func dart_load_order(list: Array) -> String:
+	if net_forward(self, "dart_load_order", [list]): return ""
+	return SwiftDart.load_order(self, list)
+
+
+## UNLOAD DART: the Ballistas in the list let their Swifts out.
+func dart_unload_order(list: Array) -> void:
+	if net_forward(self, "dart_unload_order", [list]): return
+	SwiftDart.unload_order(self, list)
+
+
 ## CANCEL MORPH: the selected Swifts that are turning into Owls stop, paid back.
 func cancel_morph(list: Array) -> void:
 	if net_forward(self, "cancel_morph", [list]): return
@@ -8224,10 +8237,10 @@ var zones: Array = []
 
 ## A spell's numbers (range, radius, cast time...) and who casts it.
 static func spell_info(spell: String) -> Dictionary:
-	return {"storm": Defs.STORM, "fog": Defs.FOG, "miasma": Defs.MIASMA, "scatter": Defs.COG_SCATTER, "acid": Defs.BROOD_SPELLS["acid"]}.get(spell, Defs.FOG)
+	return {"storm": Defs.STORM, "fog": Defs.FOG, "miasma": Defs.MIASMA, "scatter": Defs.COG_SCATTER, "acid": Defs.BROOD_SPELLS["acid"], "dart": Defs.DART}.get(spell, Defs.FOG)
 
 
-const CASTERS := {"storm": "stormcaller", "fog": "mist_toad", "miasma": "mist_toad", "scatter": "great_winder", "acid": "dilophosaurus"}      # (scatter: the Great Winder's SCATTER COGS, scripts/cog_scatter.gd)
+const CASTERS := {"storm": "stormcaller", "fog": "mist_toad", "miasma": "mist_toad", "scatter": "great_winder", "acid": "dilophosaurus", "dart": "ballista"}      # (scatter: the Great Winder's SCATTER COGS, scripts/cog_scatter.gd; dart: a Spring Ballista's THROW DART, scripts/swift_dart.gd)
 
 
 ## The research a spell needs ("" none): the Mist Toad's FOG and MIASMA (Defs.RESEARCH "spell").
@@ -8260,6 +8273,8 @@ func spell_problem(u: Unit, spell: String) -> String:
 		return CogScatter.problem(u)
 	elif spell == "acid":
 		return BroodSpells.problem(self, u, "acid")      # (the Venom Sire's ACID CLOUD: its cooldown, scripts/brood_spells.gd)
+	elif spell == SwiftDart.SPELL:
+		return SwiftDart.problem(u)
 	elif not CASTERS.has(spell):
 		return "Nobody here can cast that."
 	return ""
@@ -8443,6 +8458,9 @@ func cast_spell(u: Unit, spell: String, p: Vector2) -> void:
 		return
 	if spell == "scatter":
 		CogScatter.throw(self, u, p)        # (the Great Winder's SCATTER COGS: its own zone and looks)
+		return
+	if spell == SwiftDart.SPELL:
+		SwiftDart.throw(self, u, p)         # (a Spring Ballista's THROW DART: scripts/swift_dart.gd)
 		return
 	var z := {"kind": spell, "pos": p, "team": u.team, "age": 0.0, "fx": null, "stage": "", "caster": u}
 	if spell == "miasma":

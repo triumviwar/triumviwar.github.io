@@ -904,3 +904,9 @@ Painted by ChatGPT, put together in code:
 - Their effects reuse what is there: coloured ground rings (GroundMarks "roar", "gale", "mend", "quake"), the miasma cloud
   tinted yellow-green for ACID CLOUD, dust puffs for QUAKE. A frightened unit has no mark of its own yet (it just falls
   back); a small fear mark over its head would read better.
+
+- SWIFT DARTS (job cw-dart, docs/cw_dart.md): the Swift folded into a DART is DRAWN IN CODE (SwiftDart.paint in
+  scripts/swift_dart.gd: a brass spindle, the wings swept flat along it, a steel needle on the beak, the team colour on the
+  forked tail), both in flight (SwiftDart node) and lying in the Spring Ballista's bow (SwiftDart.DartMark); its five
+  command icons (ab_load_dart, ab_throw_dart, ab_unload_dart, ab_auto_dart, research_swift_dart) are stand-ins drawn by
+  CwArt._dart_glyph. The burst reuses the Owl's owl_blast. Three standalone ChatGPT requests are in docs/cw_dart.md.

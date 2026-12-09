@@ -387,7 +387,7 @@ static func icon(name: String) -> Texture2D:
 		var oy := 60 - big.get_height()
 		img.blend_rect(big, Rect2i(0, 0, big.get_width(), big.get_height()), Vector2i(ox, oy))
 		t = ImageTexture.create_from_image(img)
-	elif name.begins_with("ab_cw_") or name == "ab_siding" or name == "ab_shield" or name == "research_shield" or name == "research_long_chain" or name == "ab_gear_view":
+	elif name.begins_with("ab_cw_") or name == "ab_siding" or name == "ab_shield" or name == "research_shield" or name == "research_long_chain" or name == "ab_gear_view" or name.ends_with("_dart"):
 		# (ab_shield / research_shield: placeholders until assets/icons/clockwork/ab_shield.png and research_shield.png are
 		# drawn; the HUD takes those files first, with no code)
 		var img2 := Image.create(64, 64, false, Image.FORMAT_RGBA8)
@@ -400,7 +400,48 @@ static func icon(name: String) -> Texture2D:
 	return t
 
 
+## SWIFT DARTS' stand-in icons (cw-dart; docs/cw_dart.md has the ChatGPT prompts for the real ones): the folded Swift as
+## a dart, pointing up-right, and a sign for the command.
+static func _dart_glyph(img: Image, name: String) -> void:
+	var a := Vector2(12, 50)
+	var b := Vector2(50, 14)
+	_ln(img, a, b, INK, 9)
+	_ln(img, a, b, BRASS, 5)
+	_ln(img, a + Vector2(6, -2), b + Vector2(-10, 4), Color(0.55, 0.40, 0.14), 2)
+	_ln(img, b, b + Vector2(9, -9), INK, 4)
+	_ln(img, b, b + Vector2(9, -9), TIN, 2)
+	_ln(img, a, a + Vector2(-6, -2), TEAM, 4)
+	_ln(img, a, a + Vector2(2, 6), TEAM, 4)
+	_disc(img, 30, 32, 3.0, Color(0.95, 0.92, 0.82))
+	match name:
+		"ab_load_dart":
+			_ln(img, Vector2(48, 36), Vector2(48, 58), SPARK, 3)
+			_ln(img, Vector2(42, 52), Vector2(48, 58), SPARK, 3)
+			_ln(img, Vector2(54, 52), Vector2(48, 58), SPARK, 3)
+		"ab_unload_dart":
+			_ln(img, Vector2(48, 58), Vector2(48, 36), SPARK, 3)
+			_ln(img, Vector2(42, 42), Vector2(48, 36), SPARK, 3)
+			_ln(img, Vector2(54, 42), Vector2(48, 36), SPARK, 3)
+		"ab_throw_dart":
+			for k in 4:
+				_disc(img, 58, 6 + k * 3, 2.0 - k * 0.3, Color(1.0, 0.6, 0.2))
+			_disc(img, 56, 8, 5.0, Color(1.0, 0.55, 0.2, 0.6))
+		"ab_auto_dart":
+			for k in 10:
+				var ang := TAU * float(k) / 12.0
+				_disc(img, 48 + int(round(cos(ang) * 9.0)), 48 + int(round(sin(ang) * 9.0)), 1.6, SPARK)
+		"research_swift_dart":
+			for k in 7:
+				var a2 := TAU * float(k) / 7.0
+				_disc(img, 50 + int(round(cos(a2) * 8.0)), 50 + int(round(sin(a2) * 8.0)), 2.5, INK)
+			_disc(img, 50, 50, 8.0, BRASS)
+			_disc(img, 50, 50, 3.0, INK)
+
+
 static func _ability_glyph(img: Image, name: String) -> void:
+	if name.ends_with("_dart"):
+		_dart_glyph(img, name)
+		return
 	match name:
 		"ab_gear_view":
 			# THE GEAR VIEW (0.14.94): two meshing gears, the big one washed green (works at full speed), the small one

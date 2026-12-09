@@ -539,7 +539,7 @@ func _clear_world() -> void:
 		if (n is Unit or n is Building or n is Crate) and not n.is_queued_for_deletion():
 			n.queue_free()       # (bodies and rubble too)
 	for n in g.get_children():
-		if n is Effect or n is Shot or n is OwlBomb or n is ChainNet:
+		if n is Effect or n is Shot or n is OwlBomb or n is ChainNet or n is SwiftDart:
 			n.queue_free()
 	g.units.clear()
 	g.buildings.clear()

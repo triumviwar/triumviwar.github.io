@@ -17,6 +17,8 @@ static func morph_problem(u: Unit) -> String:
 		return "Only a Swift can be rebuilt into a Ticking Owl."
 	if u.owl_t >= 0.0:
 		return "It is already turning into a Ticking Owl."
+	if u.aboard != null or u.order == "dart_load":
+		return "It is loaded as a dart in a Spring Ballista."
 	if u.net_t > 0.0:
 		return "It is caught in a net."
 	var g := u.game

@@ -756,7 +756,7 @@ static func restore(game: Game, d: Dictionary) -> void:
 				u.cmd_take_off()
 		for pd in ud.get("pass", []):
 			var pk := _kind(String(pd.get("k", "")))
-			if u.kind != "balloon" or not Defs.UNITS.has(pk):
+			if (u.kind != "balloon" and u.kind != Defs.BALLISTA_KIND) or not Defs.UNITS.has(pk):      # (a Ballista's: its Swift dart, scripts/swift_dart.gd)
 				continue
 			var p := game._add_unit(pk, u.team, u.position)
 			if Defs.ARMOURED.has(pk):
