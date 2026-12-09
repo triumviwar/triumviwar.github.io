@@ -1,5 +1,6 @@
 extends SceneTree
-## Screenshots of GEAR LINKS (docs/clockwork_gear_links.md): a skirmish on Ashford Crossing, the Clockwork the player's.
+## Screenshots of GEAR LINKS (THE GEAR TOWER since 2026-12-09: shaft_*_close / _far / _closest at three zooms; reference crops
+## docs/redraw_refs/gear_links/ref_tower_*.png for the tower's ChatGPT prompts) (docs/clockwork_gear_links.md): a skirmish on Ashford Crossing, the Clockwork the player's.
 ## A Regulator's ghost at the main's cliff edge with nothing below (its shaft WAITS, a dashed far gear) and with a building
 ## below (green, SHAFT LINKS); the shaft built and turning; rising (the building below still a site); the ghost of a
 ## building below taking a waiting shaft (LINKS BY SHAFT); a broken shaft (LINK BROKEN); two Clocktowers linked in the GEAR
@@ -107,7 +108,7 @@ func _run() -> void:
 	g.controls.begin_place(REG)
 	g.controls.ghost_cell = hc
 	await _snap("ghost_shaft_waits")
-	await _crop("docs/redraw_refs/gear_links/ref_ghost_waits", mid, Vector2(260, 220))
+	await _crop("docs/redraw_refs/gear_links/ref_tower_ghost_waits", mid, Vector2(260, 220))
 	var hi := g._add_building(REG, g.human, hc, true)
 	net.solve()
 	g.controls.begin_place(REG)
@@ -118,6 +119,10 @@ func _run() -> void:
 	var site := g._add_building(REG, g.human, lc, false)
 	net.solve()
 	await _snap("shaft_rising")
+	_look(mid, 2.4)
+	await _snap("shaft_rising_close")
+	await _crop("docs/redraw_refs/gear_links/ref_tower_rising", mid, Vector2(200, 200))
+	_look(mid, 1.5)
 	site.hp = 0.0
 	site.die()
 	var lo := g._add_building(REG, g.human, lc, true)
@@ -125,7 +130,11 @@ func _run() -> void:
 	await _snap("shaft_built", 45)
 	_look(mid, 2.4)
 	await _snap("shaft_built_close", 45)
-	await _crop("docs/redraw_refs/gear_links/ref_shaft_built", mid, Vector2(200, 200))
+	await _crop("docs/redraw_refs/gear_links/ref_tower_built", mid, Vector2(200, 200))
+	_look(mid, 1.0)
+	await _snap("shaft_built_far", 30)
+	_look(mid, 3.5)
+	await _snap("shaft_built_closest", 30)
 	_look(mid, 1.5)
 	# the ghost of the same building on the high ground with one below: SHAFT LINKS (green)
 	g._remove_quietly(hi)
@@ -133,6 +142,9 @@ func _run() -> void:
 	g.controls.begin_place(REG)
 	g.controls.ghost_cell = hc
 	await _snap("ghost_shaft_links")
+	_look(mid, 2.4)
+	await _snap("ghost_shaft_links_close")
+	_look(mid, 1.5)
 	g.controls.cancel_mode()
 	hi = g._add_building(REG, g.human, hc, true)
 	net.solve()
@@ -159,7 +171,9 @@ func _run() -> void:
 	net.solve()
 	_look(mid, 1.6)
 	await _snap("link_broken", 20)
-	await _crop("docs/redraw_refs/gear_links/ref_broken", mid, Vector2(200, 200))
+	_look(mid, 2.4)
+	await _snap("link_broken_close", 10)
+	await _crop("docs/redraw_refs/gear_links/ref_tower_broken", mid, Vector2(200, 200))
 	quit(0)
 
 

@@ -768,7 +768,7 @@ func _solve_shafts(list: Array) -> Dictionary:
 			var key := "%d|%d" % [mini(b.serial, recv.serial), maxi(b.serial, recv.serial)]
 			if pairs.has(key):
 				continue          # (the pair already meshes through the other's shaft: one shaft between two buildings)
-			pairs[key] = [st["rim"], GearLinks.far_draw(st, recv), b.team]
+			pairs[key] = [st["rim"], GearLinks.far_draw(st, recv), b.team, int(st["lv"]) > int(st["flv"])]
 			e["state"] = "built"
 			var j: int = idx[recv]
 			if not extra.has(i):
@@ -792,7 +792,8 @@ func _solve_shafts(list: Array) -> Dictionary:
 			continue
 		var v: Array = _built_pairs[key]
 		if not _both_alive(String(key)):
-			broken.append({"rim": v[0], "far": v[1], "team": v[2], "until": _clock + float(Defs.GEAR_LINK["broken_t"])})
+			broken.append({"rim": v[0], "far": v[1], "team": v[2], "hi": bool(v[3]) if v.size() > 3 else true,
+				"until": _clock + float(Defs.GEAR_LINK["broken_t"])})
 			if game.mlog:
 				game.mlog.add("%s a cliff shaft broke [gearlinks]" % game.mlog.who(int(v[2])))
 	_built_pairs = pairs
@@ -1453,19 +1454,31 @@ func _draw_shafts(ports: bool) -> void:
 		if not mine and not all and ft >= 0 and not b.visible:
 			continue
 		var rot := float(ang.get(b, 0.0)) * float(b_n(b)) / float(Defs.GEAR_LINK["teeth"])
+		# THE GEAR TOWER's cogs mesh with the two rings (GearLinks.cogs): each ring's centre, pitch radius, teeth, angle
+		var r: Building = e["r"] if is_instance_valid(e["r"]) else null
+		var mesh := {"a": ring_of(b), "hi": int(st["lv"]) > int(st["flv"])}
+		if r != null:
+			mesh["b"] = ring_of(r)
 		match String(e["state"]):
 			"built":
-				GearLinks.draw_shaft(self, rim, GearLinks.far_draw(st, e["r"] if is_instance_valid(e["r"]) else null), "built", rot)
+				GearLinks.draw_shaft(self, rim, GearLinks.far_draw(st, r), "built", rot, Color(1, 1, 1, 1), mesh)
 			"rising":
-				GearLinks.draw_shaft(self, rim, st["far"], "rising", 0.0)
+				mesh["prog"] = r.progress if r != null else 0.3
+				GearLinks.draw_shaft(self, rim, GearLinks.far_draw(st, r), "rising", rot, Color(1, 1, 1, 1), mesh)
 			"port":
 				if mine and (ports or view) and linked.has(b):
-					GearLinks.draw_shaft(self, rim, st["far"], "port", rot)
+					mesh.erase("b")
+					GearLinks.draw_shaft(self, rim, st["far"], "port", rot, Color(1, 1, 1, 1), mesh)
 	for x in broken:
 		var rim2: Vector2 = x["rim"]
 		if vr.has_point(Vector2(rim2.x, rim2.y * FY)) and (me < 0 or game.allied(me, int(x["team"])) or all):
-			GearLinks.draw_shaft(self, rim2, x["far"], "broken", 0.0)
+			GearLinks.draw_shaft(self, rim2, x["far"], "broken", 0.0, Color(1, 1, 1, 1), {"hi": bool(x.get("hi", true))})
 	draw_set_transform(Vector2.ZERO)
+
+
+## [centre, pitch radius, teeth, angle] of b's ring (gear space): what a GEAR TOWER's cog meshes with (GearLinks.cogs).
+func ring_of(b: Building) -> Array:
+	return [b_c(b), b_r(b), b_n(b), float(ang.get(b, 0.0))]
 
 
 ## A building's ring (and its idler) as _draw draws them: [kind, teeth, centre, angle, scale, tint, brass plate]. Also
@@ -1760,13 +1773,13 @@ func draw_ghost(ci: CanvasItem, t: int, k: String, c: Vector2i, big := false) ->
 	ci.draw_set_transform(Vector2.ZERO)
 	draw_contacts(ci, t, k, c, big)
 	_draw_will_connect(ci, t, k, c, big)
-	_draw_ghost_shaft(ci, t, k, c, big, st)
+	_draw_ghost_shaft(ci, t, k, c, big, st, n, rot)
 
 
 ## CLIFF SHAFTS on the placing ghost (GearLinks): its own shaft site, drawn up/down the cliff: bright (green) when a
 ## building of yours on the other level would receive it, waiting (amber, dashed far gear) when none does yet; and the
 ## waiting shaft its ring would take, lit.
-func _draw_ghost_shaft(ci: CanvasItem, t: int, k: String, c: Vector2i, big: bool, cand: Dictionary) -> void:
+func _draw_ghost_shaft(ci: CanvasItem, t: int, k: String, c: Vector2i, big: bool, cand: Dictionary, n := 0, rot := 0.0) -> void:
 	if not GearLinks.on():
 		return
 	var st := GearLinks.site(game, k, c, big)
@@ -1777,15 +1790,26 @@ func _draw_ghost_shaft(ci: CanvasItem, t: int, k: String, c: Vector2i, big: bool
 				recv = b
 				break
 		var col: Color = Defs.GEAR["col"]["ok"] if recv != null else Color(1.0, 0.75, 0.3)
+		# (the ghost's own ring: its centre, pitch radius, teeth and the angle draw_ghost turned it by)
+		var size: Vector2i = Defs.BUILDINGS[k]["size"]
+		var gring := [gpos(Vector2(c) * T + Vector2(size) * T * 0.5), radius_of_teeth(n), n, rot] if n > 0 else []
+		var mesh := {"a": gring, "hi": int(st["lv"]) > int(st["flv"])}
 		if recv != null:
-			GearLinks.draw_shaft(ci, st["rim"], GearLinks.far_draw(st, recv), "ghost", float(_clock), col)
+			mesh["b"] = ring_of(recv)
+			GearLinks.draw_shaft(ci, st["rim"], GearLinks.far_draw(st, recv), "ghost", float(_clock), col, mesh)
 		else:
-			GearLinks.draw_shaft(ci, st["rim"], st["far"], "ghost", float(_clock) * 0.5, Color(col.r, col.g, col.b, 0.55))
-			GearLinks.draw_shaft(ci, st["rim"], st["far"], "port", float(_clock) * 0.5, Color(1, 1, 1, 1))
+			GearLinks.draw_shaft(ci, st["rim"], st["far"], "ghost", float(_clock) * 0.5, Color(col.r, col.g, col.b, 0.55), mesh)
+			GearLinks.draw_shaft(ci, st["rim"], st["far"], "port", float(_clock) * 0.5, Color(1, 1, 1, 1), mesh)
 	var via: Dictionary = cand.get("shaft", {})
 	if not via.is_empty() and not bool(via.get("own", false)):
 		var st2: Dictionary = via["st"]
-		GearLinks.draw_shaft(ci, st2["rim"], st2["far"], "ghost", float(_clock), Defs.GEAR["col"]["ok"])
+		var size2: Vector2i = Defs.BUILDINGS[k]["size"]
+		var mesh2 := {"hi": int(st2["lv"]) > int(st2["flv"])}
+		if via.get("with") is Building and is_instance_valid(via["with"]):
+			mesh2["a"] = ring_of(via["with"])
+		if n > 0:
+			mesh2["b"] = [gpos(Vector2(c) * T + Vector2(size2) * T * 0.5), radius_of_teeth(n), n, rot]
+		GearLinks.draw_shaft(ci, st2["rim"], st2["far"], "ghost", float(_clock), Defs.GEAR["col"]["ok"], mesh2)
 
 
 ## WILL CONNECT (the owner's playtest, 2026-10-31: "the off building doesn't show that it's going to connect"): while a

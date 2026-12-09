@@ -847,6 +847,28 @@ Drawn in code in scripts/tournament/tournament_page.gd (class Trophy) and script
   bowl, transparent background, about 512 x 512) would replace it.
 - The bracket's match boxes, lines and headings: plain panels (UI, not art; listed for completeness).
 
+## The cliff GEAR TOWER (code, job gear-link-tower 2026-12-09; scripts/gear_links.gd, docs/clockwork_gear_links.md "The gear tower")
+
+The owner (2026-12-09): the cliff link was "too simple, just a bar". It is now a tower; drawn IN CODE by GearLinks.draw_shaft /
+_tower / _foot / _cap (stand-ins until the painted pieces of prompt T1 come in through tools/clockwork/import_link_tower.py):
+- THE COGS are NOT code: they are the painted gear rings (GearArt "idler", 9 teeth, the rings' own tooth strip and pitch), so
+  their teeth match the rings'. Nothing to redraw there.
+- THE TOWER: two iron rails (dark outline 5 px, colour 3 px, a 1 px light edge), alternating cross braces, rungs every 13 px
+  with brass rivets, the brass drive shaft up the middle with dark collars sliding as it turns; tapering 25 -> 17 px wide;
+  it stands straight up from the bottom cog's hub (at least 46 px). Wanted: link_tower_frame.png (a repeating stretch of
+  painted lattice).
+- THE ARM and THE DROP SHAFT (when the top cog is not right above the bottom one): a low lattice girder across from the
+  crown, a second gearbox, a brass shaft in an iron sleeve down into the top cog's hub bearing. Stays code (its length
+  changes with every crossing).
+- THE FOOT: a riveted iron plinth with a brass bearing on the bottom cog's hub (code rects). Wanted: link_tower_foot.png.
+- THE CAP: an iron gearbox with a brass dome on the top cog's hub (code rects). Wanted: link_tower_cap.png.
+- RISING: the tower drawn up to the receiver's build progress, two wooden scaffold poles the whole height, a plank at the
+  top of the work, dashed rails above it. BROKEN: a third of the tower standing, jagged rail tips, a bent girder, sparks;
+  the top cog fallen (the painted link_gear_fallen.png). PORT: the cog turning in its ring, the painted socket, the tower's
+  dashed outline (UI-like, may stay code).
+- The old painted shaft (link_shaft.png) and its 12-tooth gear frames (link_gear_0..3.png) and the stump (link_stump.png)
+  are no longer drawn (their teeth did not match the rings'); the files stay in assets/gear for now.
+
 ## Cliff shafts and linked Clocktowers (code, job clockwork-gear-links; scripts/gear_links.gd, docs/clockwork_gear_links.md)
 
 All drawn IN CODE by GearLinks.draw_shaft (stand-ins; the ChatGPT prompts and references are in docs/clockwork_gear_links.md

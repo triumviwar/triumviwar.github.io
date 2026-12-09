@@ -20,6 +20,38 @@ func check(name: String, ok: bool, detail := "") -> void:
 		fails += 1
 
 
+## THE GEAR TOWER (2026-12-09): each cog's pitch circle touches its ring's, its teeth sit in the ring's gaps (GearNet.mesh_error
+## ~0), its teeth are the rings' (Defs.GEAR "pitch"), the high end's cog meshes with the high ring, and both cogs turn the
+## other way round from their rings at the rings' rim speed.
+func _check_tower_mesh(g: Game, net: GearNet, b: Building, r: Building) -> void:
+	var e: Dictionary = net.shaft_of[b]
+	var st: Dictionary = e["st"]
+	var mesh := {"a": net.ring_of(b), "b": net.ring_of(r), "hi": int(st["lv"]) > int(st["flv"])}
+	var cg := GearLinks.cogs(st["rim"], GearLinks.far_draw(st, r), 0.0, mesh)
+	var n := int(Defs.GEAR_LINK["teeth"])
+	var rs := GearLinks.shaft_r()
+	check("tower: the cogs have the rings' teeth (pitch %.0f px)" % float(Defs.GEAR["pitch"]), is_equal_approx(rs, GearNet.radius_of_teeth(n)))
+	for end in [["a", b], ["b", r]]:
+		var ring: Building = end[1]
+		var c: Vector2 = cg[end[0]]
+		var ph := float(cg["p" + String(end[0])])
+		var d := c.distance_to(GearNet.b_c(ring)) - GearNet.b_r(ring) - rs
+		var err := GearNet.mesh_error(float(net.ang.get(ring, 0.0)), GearNet.b_n(ring), ph, n, (c - GearNet.b_c(ring)).angle())
+		check("tower: the %s cog's pitch circle touches its ring's (%.2f px) and its teeth sit in the gaps (%.3f teeth)" % [end[0], d, err],
+			absf(d) < 0.01 and err < 0.01)
+	var hi_b: Building = b if GearNet.b_level(b) > GearNet.b_level(r) else r
+	var top_ring: Building = b if cg["top"] == "a" else r
+	check("tower: the TOP cog meshes with the ring on the high ground", top_ring == hi_b)
+	var w_ring := float(net.spin_w.get(b, 0.0))
+	# (the cog's angle follows the ring's by the mesh rule: the ring turned by dt, the cog by -dt x ring teeth / cog teeth)
+	var a0 := float(net.ang.get(b, 0.0))
+	var dt := 0.01
+	var u := (st["rim"] as Vector2 - GearNet.b_c(b)).angle()
+	var dc := angle_difference(GearNet.mesh_phase(a0, GearNet.b_n(b), u, n), GearNet.mesh_phase(a0 + dt, GearNet.b_n(b), u, n))
+	check("tower: the cog turns against its ring at the ring's rim speed (%.4f v %.4f)" % [dc, -dt * float(GearNet.b_n(b)) / float(n)],
+		absf(w_ring) > 0.0 and absf(dc + dt * float(GearNet.b_n(b)) / float(n)) < 0.0001)
+
+
 func _initialize() -> void:
 	_run.call_deferred()
 
@@ -64,6 +96,9 @@ func _run() -> void:
 	check("no idler drawn across the cliff for it", not net.idler_of.has(low))
 	U.step(g, 1.0)
 	check("its ring turns (driven through the shaft)", absf(float(net.spin_w.get(low, 0.0))) > 0.0)
+	_check_tower_mesh(g, net, tw, low)
+	U.step(g, 0.7)
+	_check_tower_mesh(g, net, tw, low)
 	# kill the Regulator: the shaft breaks and waits again
 	low.hp = 0.0
 	low.die()
