@@ -10,7 +10,7 @@ extends RefCounted
 ##     the enemy's natural and on the path into its own base. A scout backs off from what can catch or shoot it (the enemy's
 ##     scout-deny hunts scouts: it does not stay to be killed); a lost scout makes the next trip wait longer.
 ##  2. THE RECKONING (`reckon:off`): every armed enemy unit seen is remembered for MEM_FOR s (alive: our kills strike it off),
-##     with what the enemy can have REBUILT since the last good look: its income seen (Farms, Cog Presses, Rootmaws) and its
+##     with what the enemy can have REBUILT since the last look at its main (its production in sight): its income seen (Farms, Cog Presses, Rootmaws) and its
 ##     production seen (Barracks, Foundry, Works; the Brood is bounded by its food only), at most REBUILD_MAX s of it.
 ##     A counter-attack and a Brood wave weigh that, not only "seen alive lately".
 ##  3. LOOK BEFORE A PUSH (`lookfirst:off`): a push with no fresh look at where it goes sends a scout (or its fastest unit)
@@ -32,7 +32,6 @@ const ECON_RATE := 400.0         # value a minute one worked economy building pa
 const ARMY_SHARE := 0.55         # the share of its income an enemy puts into its army
 const PROD_RATE := 260.0         # value a minute one production building turns out while busy
 const REBUILD_MAX := 180.0       # (s) the rebuild since the last good look counts this long at most
-const BIG_LOOK := 0.5            # an army in sight worth this share of what is remembered (and 200+) is a good look
 const NEAR_MAIN := 22.0          # (tiles) a production building this near the enemy's start, in sight: a look at its main
 const ECON := ["farm", "cog_press", "rootmaw"]
 const PROD := ["barracks", "foundry", "horse_breeder", "movement_works", "heavy_works", "cuckoo_house", "escapement", "assembly_works"]
@@ -56,6 +55,7 @@ const LOOK_WAIT := 20.0          # (s) a push waits for its look this long at mo
 const NEAR_R := 20.0             # (tiles) the enemy army seen this near the target guards it
 const SEEN_FOR := 45.0           # (s) ... seen this lately
 const TOO_STRONG := 1.0          # seen there worth this share of the push or more: off (or elsewhere)
+const TOO_STRONG_MAIN := 0.8     # ... at the enemy's main (the defender's advantage: rooted creatures, walls, its production)
 const ALT_WEAK := 0.5            # an outlying target with less than this share of the push seen near it
 const ALT_FAR := 25.0            # (tiles) ... and this far from the target
 const OFF_FOR := 45.0            # (s) a push called off waits this long (unless 25% bigger)
@@ -217,8 +217,8 @@ func _remember() -> void:
 		if not is_instance_valid(e2[0]) or e2[0].dead or e2[0].team != foe:
 			_bld.erase(id)
 	var a := alive()
-	if seen_now >= 200.0 and seen_now >= a * BIG_LOOK:
-		last_look = game.clock
+	# (an army seen at OUR door is no look at what hatches / trains at THEIR home: only their main's production resets the
+	# rebuild; the army seen is in alive() already)
 	if a > peak or game.clock - peak_t > MEM_FOR:
 		peak = a
 		peak_t = game.clock
@@ -759,7 +759,8 @@ func go_ok(key: String, mine: float, target: Vector2, reckon_k := 0.0, list: Arr
 		return true
 	_ask.erase(key)
 	var seen := seen_near(target, NEAR_R, SEEN_FOR)
-	if seen >= mine * TOO_STRONG and seen >= 200.0:
+	var k := TOO_STRONG_MAIN if target.distance_to(_main_pt()) < 16.0 * Defs.TILE else TOO_STRONG
+	if seen >= mine * k and seen >= 200.0:
 		if reaim:
 			var alt := _outlying(target, mine)
 			if alt != Vector2.INF:
