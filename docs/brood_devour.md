@@ -61,17 +61,22 @@ Key F. Cooldown 30 s. Like StarCraft's stim pack, paid in flesh instead of healt
   Toads, Tyrant or Venom Challengers. Never the Mother, a Sire, a grub, a Rootmaw or Mound Turtle, a rooted creature, an
   egg, a flyer (Hatchlings, Storm Challengers), a creature in its cocoon or moulting. The eaten one is gone whole: no body,
   not counted as a loss to the enemy.
-- The frenzy, from the eaten one's health h at that moment:
-  - speed x (1 + 0.004 h), at most +40%
-  - damage x (1 + 0.005 h), at most +50%
-  - lasts 5 + 0.03 h seconds, at most 12 s
-  - a full Raptor (38): +15% speed, +19% damage, 6.1 s; a Spitter (70): +28%, +35%, 7.1 s; a Brute (240): +40%, +50%, 12 s
-    (capped). A hurt meal gives less.
+- The frenzy goes by the size of the meal: m = the eaten one's health at that moment as a share of the Challenger's full
+  health (130), so "a % of the eaten unit's health" in the owner's words:
+  - speed x (1 + m), at most +50%
+  - damage x (1 + 1.5 m), at most +75%
+  - lasts 6 + 15 m seconds, at most 14 s
+  - a full Raptor (38, m 0.29): +29% speed, +44% damage, 10.4 s; a Spitter (70, m 0.54) and anything bigger hit the caps:
+    +50%, +75%, 14 s. A hurt meal gives less (a Raptor at 40%: +12%, +18%, 7.8 s).
+- (The first numbers were per health point, +0.4% speed and +0.5% damage a point, 5 s + 0.03 s a point: a Raptor gave
+  only +15% / +19% for 6 s. The battle lab showed them losing fights: see Measured.)
 - A second frenzy while one runs keeps the stronger numbers and the later end (the cooldown makes this rare).
 - Shown: a pulsing red tint on the Challenger's sprite while it lasts, "FRENZY!" over it and a red splash where the meal
   stood; the tint goes when it ends.
 - The computer: frenzies when 2 or more armed enemies on the ground are within 6 tiles (or 1 while it already has a
-  target), eating only young worth 50 food or less (a Raptor 25, a Spitter 45; never a Challenger, Brute or Mist Toad).
+  target), eating only a young one worth 50 food or less (a Raptor 25, a Spitter 45; never a Challenger, Brute or Mist
+  Toad) that is already under 60% of its health: one about to die anyway gives its last life to the frenzy. (At first it
+  ate whole Raptors at contact; that lost fights, see Measured.)
 
 ## 4. Switches (for studies)
 
@@ -107,29 +112,34 @@ Key F. Cooldown 30 s. Like StarCraft's stim pack, paid in flesh instead of healt
 4. A flyer lands on the body (its position jumps there); a rooted creature eats only beside it.
 5. FRENZY prey list: young ground creatures and the two ground Challengers; never Sires, the Mother, grubs, economy
    creatures (Rootmaw, Mound Turtle), rooted creatures, flyers, moulting or cocooned ones.
-6. FRENZY numbers: +0.4% speed and +0.5% damage per health point eaten, capped +40% / +50%, 5 s + 0.03 s a point, at most
-   12 s, cooldown 30 s. The meal's CURRENT health counts (a hurt Raptor is a smaller meal).
+6. FRENZY numbers: m = meal's health now / the eater's full health; speed +m (cap +50%), damage +1.5 m (cap +75%),
+   6 + 15 m s (cap 14 s), cooldown 30 s. The meal's CURRENT health counts (a hurt Raptor is a smaller meal).
 7. FRENZY picks the cheapest prey automatically (no targeting click): one button like a stim pack. A player who wants it
    to eat a Spitter instead keeps the Raptors away.
 8. FRENZY raises damage, not attack speed (the owner's "attack"; attack speed would need the cooldown code of every kind).
 9. An eaten creature is not counted as a loss to the enemy (like the Swarm Call's Raptors withering).
-10. The computer eats only young worth 50 or less, only near a fight; devours only when the meal is not wasted.
+10. The computer eats only young worth 50 or less, under 60% health, only in a fight; devours only when the meal is not
+    wasted.
 11. Stand-in icons and no eating strip (docs/art_style_inconsistency.md); the frenzy shown as a red tint only.
 12. Keys: DEVOUR Q, FRENZY F on the Challengers' and Sires' cards. The Brood Mother's own card was already full (with
     DEVOUR it holds 27 commands, the alphabet has 26), so her DEVOUR is a click only, no letter (`Hud.MOTHER_NO_KEY`);
     otherwise WORKERS lost its letter. If the owner wants a key for hers, some other command on her card must give one up.
+13. No number was changed after the battle lab for DEVOUR; its strongest user (the Venom Challenger, +0.12 to +0.26 of a
+    fight's value against the Crown in the lab) is flagged for the owner rather than nerfed blind, since full games
+    could not be measured here.
 
 ## 7. Tests
 
-- `tools/test_brood_devour.gd` (new), all 50 checks pass: [tags] young light, mature armoured, `matarmor:off`; [devour] a
+- `tools/test_brood_devour.gd` (new), all 51 checks pass: [tags] young light, mature armoured, `matarmor:off`; [devour] a
   hurt Tyrant Challenger heals by the body (1.5 x its 70 left, capped at 45), the body leaves the harvest list, the pause,
   the cooldown, the count; [reach] a body 260 px away is too far on foot; [air] a Storm Challenger lands on a body 120 px
   away and eats it; [mother] the Mother and a Tyrant Sire devour, a Raptor cannot; [frenzy] the Raptor is picked before a
-  Spitter, it is gone with no body, speed x1.15 and damage x1.19 for 6.1 s from a Raptor, more from a Spitter (x1.28 /
-  x1.35 / 7.1 s), capped for a Brute (x1.40 / x1.50 / 12 s), the red tint, a bite 17.8 against 15.0, the walking speed
-  97 against 84, it wears off with its tint; [limits] no prey among a grub, a flyer and a Sire, the reason on the button,
+  Spitter, it is gone with no body, speed x1.29 and damage x1.44 for 10.4 s from a Raptor, more from a Spitter (the caps
+  x1.50 / x1.75 / 14 s), capped for a Brute, the red tint, a bite 21.6 against 15.0, the walking speed 109 against 84, it
+  wears off with its tint; [limits] no prey among a grub, a flyer and a Sire, the reason on the button,
   the cooldown, no FRENZY for the Venom Challenger or the Mother; [ai] the computer devours when hurt (not at full
-  health) and frenzies before a fight on a Raptor (not with no fight near, never on a Venom Challenger); [keys] Q and F on
+  health) and frenzies in a fight on the HURT Raptor beside it, not the whole one (not with no fight near, never on a
+  Venom Challenger, never on a Raptor at full health); [keys] Q and F on
   a Challenger's card, WORKERS keeps K on the Mother's; [switch] devour:off / frenzy:off.
 - Run with it, all passing: test_brood_casters, test_ai_brood, test_card_text, test_pendulum_v2, test_raptor_rider_fight,
   test_stun_mark, test_sire_reach, test_brood_controls (after the Mother's key fix; it caught WORKERS losing its letter).
@@ -141,4 +151,64 @@ Key F. Cooldown 30 s. Like StarCraft's stim pack, paid in flesh instead of healt
 
 ## 8. Measured
 
-MEASURED_GAMES
+### Full games: not done (the machine ran out of memory)
+
+The plan was about 8 Hard OPTIMAL games each for the Brood v the Crown and v the Clockwork to 15:00, every game twice
+(`on` as the branch, `off` with `devour:off frenzy:off matarmor:off`): `tools/study/brood_devour.py` (16 games an arm,
+the parity maps, the Brood on spot A and B in turn, seeds 1209501+; `rec:off`, a new qa_match switch, keeps no replay to
+save memory). On this machine the game processes share one memory limit with other jobs' tests and studies running at
+the same time (five to seven Godot processes of about 0.9 GB each), and the kernel killed the match process every time
+before 15:00 (the first game, greenhold, was tried five times, with and without its replay; never one result). So there
+are NO full-game numbers: nothing here says whether these change who wins real games. The tool is ready for a quieter
+machine: `PATH=<godot dir>:$PATH python3 tools/study/brood_devour.py run on` (and `run off`, then `table`).
+
+### The battle lab instead (equal-value fights, no economy)
+
+`tools/battle_lab.gd` (the battle-matrix lab; each side its own Hard computer, no retreat): the Brood's mature armies
+against the Crown's computer wave (MCH: Musketeers, Field Cannons, a rider screen), Musketeers with riders (MH) and the
+Clockwork's usual push (CW), 1,500 and 3,000 food a side, open ground, 2 seeds: 48 fights an arm. New lab army TCR
+(Tyrant Challengers 60% + Raptors 40%: young beside them to FRENZY on). The lab rows now carry the Brood's casts and
+meals (`spells`, `devour`). Brood share = 1 - the lab's score (the share of the fight's value the Brood comes out with).
+Data kept outside the repo; `tools/study/brood_devour_lab.py <dir>` makes the table.
+
+How often it fired: 297 DEVOURs (16,839 health healed) and 154 FRENZIES in the 48 `on` fights (first numbers); with the
+final FRENZY rule 108 frenzies in the 12 TCR fights.
+
+Armies without FRENZY (DEVOUR and the armour tag only; StC and VC; the Venom Challenger was armoured already, so for it
+only DEVOUR changed):
+
+| enemy | Brood army | fights | Brood share off | on | on - off (t) | Brood won off / on | devours | healed |
+|---|---|---|---|---|---|---|---|---|
+| Crown MCH | Storm Challengers | 4 | 0.18 | 0.35 | +0.18 (t 1.5) | 0 / 1 | 18 | 945 |
+| Crown MCH | Venom Challengers | 4 | 0.11 | 0.37 | +0.26 (t 1.8) | 0 / 2 | 37 | 2,849 |
+| Crown MH | Storm Challengers | 4 | 0.02 | 0.03 | +0.02 (t 1.0) | 0 / 0 | 4 | 210 |
+| Crown MH | Venom Challengers | 4 | 0.25 | 0.37 | +0.12 (t 1.2) | 0 / 1 | 42 | 3,304 |
+| Clockwork CW | Storm Challengers | 4 | 0.75 | 0.81 | +0.06 (t 1.2) | 4 / 4 | 29 | 1,522 |
+| Clockwork CW | Venom Challengers | 4 | 0.93 | 0.95 | +0.03 (t 0.8) | 4 / 4 | 13 | 1,001 |
+
+All 24 together: +0.11 of the fight's value to the Brood (t 3.0), the one effect here clearly beyond the noise. DEVOUR
+is worth most to the VENOM CHALLENGERS: they fight from range, so they stand by the bodies and eat while they shoot (77
+health a meal, every 20 s). Against the Crown's two waves the Brood won 0 of these 16 fights without it and 4 with it (the Venom Challengers 3 of 8). Worth watching (owner's call):
+if the Venom Challenger with DEVOUR feels too strong, the knobs are its cap (35% of the eater's health) and the cooldown.
+
+Tyrant Challengers + Spitters (TCS, few frenzies: the Spitters stand behind) moved nowhere: 0.49 -> 0.48.
+
+Tyrant Challengers + Raptors (TCR), where FRENZY fires, 12 fights, Brood share (mean of the same 12):
+
+| arm | Brood share | v off | Brood won |
+|---|---|---|---|
+| off (no DEVOUR, no FRENZY, Challengers light) | 0.52 | | 6 |
+| DEVOUR and armour, no FRENZY (`frenzy:off`) | 0.54 | +0.02 (t 0.9) | 6 |
+| first FRENZY (per health point; the computer ate whole Raptors at contact) | 0.43 | -0.09 (t -3.3) | 6 |
+| final FRENZY (sized by the meal against its own health; only hurt Raptors) | 0.51 | -0.01 (t -0.3) | 7 |
+
+The first FRENZY lost fights clearly: every Challenger ate a whole Raptor the moment the enemy came near, for +15% speed
+and +19% damage over 6 s, worth about 13 damage, while a living Raptor bites 6.7 a second. So the numbers were raised and
+measured against the eater's own health, and the computer now eats only a Raptor already under 60% health. That brought
+it back to even: the final FRENZY against no FRENZY at all is -0.035 (t -1.2, 4 better / 6 worse), within the noise. As
+the computer plays it, FRENZY is about neutral in a straight fight; its value is in a player's hands (to catch a fleeing
+gun or rider, or to finish a fight), which the lab cannot show.
+
+What the armour tag does alone was not split out (no `matarmor:off`-only arm); in the fights above it is folded into
+"DEVOUR and armour".
+
