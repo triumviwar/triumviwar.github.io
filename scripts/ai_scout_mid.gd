@@ -109,6 +109,9 @@ func report() -> Dictionary:
 	var r := n.duplicate()
 	r["calls"] = calls.duplicate()
 	r["pushes"] = push_log.duplicate()
+	if _push_on and foe >= 0:          # (a push still out at the end counts to the end)
+		(r["pushes"] as Array).append([int(_push0[0]), int(game.clock), int(float(game.stats[team]["value_killed"]) - float(_push0[1])),
+				int(float(game.stats[foe]["value_killed"]) - float(_push0[2]))])
 	r["reckon_end"] = int(reckon())
 	r["mem_end"] = int(alive())
 	return r
@@ -145,7 +148,10 @@ func _out_now() -> bool:
 	if ai._attacking:
 		return true
 	var push = ai.get("push")
-	return push != null and String(push.phase) in ["march", "fight", "siege"]
+	if push != null and String(push.phase) in ["march", "fight", "siege"]:
+		return true
+	var sg = ai.get("siege")
+	return sg != null and String(sg.state) in ["march", "set"]
 
 
 func _count_pushes() -> void:

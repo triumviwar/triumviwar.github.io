@@ -34,14 +34,14 @@ def run(job, data, end):
     os.makedirs(d, exist_ok=True)
     slots = ("%s/optimal/0,%s/optimal/1" % (a, b)) if spot == 0 else ("%s/optimal/0,%s/optimal/1" % (b, a))
     cmd = ["timeout", "5400", "godot", "--headless", "--fixed-fps", "30", "--path", ROOT, "--script",
-           "res://tools/qa_match.gd", "--", "map:" + m, "seed:%d" % seed, "end:%d" % end, "out:" + d, "slots:" + slots] + ARMS[arm]
+           "res://tools/qa_match.gd", "--", "map:" + m, "seed:%d" % seed, "end:%d" % end, "out:" + d, "slots:" + slots, "replay:off"] + ARMS[arm]
     with open(os.path.join(d, "run.out"), "wb") as f:
         rc = subprocess.call(cmd, stdout=f, stderr=subprocess.STDOUT)
     log = os.path.join(d, "log.txt")
     if os.path.exists(log):           # keep only the lines about looks, calls and pushes (the full log is big)
         with open(log, errors="replace") as f, open(os.path.join(d, "looks.txt"), "w") as o:
             for l in f:
-                if any(k in l for k in ("look", "calls its", "holds its", "posts a", "lost its scout", "attacks", "push", "counter")):
+                if "slow frame" not in l and "busy with" not in l and any(k in l for k in ("look", "calls its", "holds its", "posts a", "lost its scout", "attacks", "push", "counter")):
                     o.write(l)
         os.remove(log)
     return "%s rc %d" % (d, rc)

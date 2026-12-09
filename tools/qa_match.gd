@@ -82,6 +82,8 @@ func _initialize() -> void:
 	DirAccess.make_dir_recursive_absolute(out)
 	Settings.load_all()
 	Settings.device = "pc"
+	if OS.get_cmdline_user_args().has("replay:off"):
+		Settings.replay_rec = "off"      # (ai-scouting: no replay in memory, for a busy machine; the match plays the same)
 	Settings.apply()
 	main = load("res://scenes/main.tscn").instantiate()
 	root.add_child(main)
