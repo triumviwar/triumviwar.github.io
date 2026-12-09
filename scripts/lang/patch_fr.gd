@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.424": ["Outils : un test qui mesure le temps que met chaque unité de siège pour abattre seule un Hôtel de ville (pour comparer avec StarCraft II)."],
 	"0.38.423": ["Ordinateur de la Couvée : essai d'une larve qui guette la route sous la rampe de la Couronne et signale les cavaliers pour fermer la rampe à temps. Mesuré moins bon, donc désactivé (rampblock:scout)."],
 	"0.38.422": ["FLÉCHETTES MARTINET mécaniques (recherche à la Volière, nécessite l'Atelier lourd) : la Baliste à ressort charge un Martinet (CHARGER LA FLÉCHETTE) et le lance jusqu'à 12 cases ; il éclate à l'impact, fort contre les unités légères. FLÉCHETTE AUTO vise les groupes. L'ordinateur mécanique les utilise."],
 	"0.38.421": ["Les pères et la Mère de la Couvée lancent des sorts : le RUGISSEMENT du Sire Tyran effraie l'ennemi, le NUAGE ACIDE du Sire Venimeux, la BOURRASQUE du Sire des Tempêtes repousse les volants ; la Mère gagne SOIN, puis APPEL DE L'ESSAIM et une morsure de zone au stade 2, SÉISME et une morsure en éventail au stade 3. L'ordinateur de la Couvée les utilise."],

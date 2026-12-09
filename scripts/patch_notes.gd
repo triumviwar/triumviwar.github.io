@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.424", "items": [
+		"Tools: a test that times how long each siege unit takes to knock down a Town Hall alone (for comparing with StarCraft II).",
+	]},
 	{"v": "0.38.423", "items": [
 		"Brood computer: a test of a grub that watches the road below the Crown's ramp and warns of riders, so the ramp can be closed in time. Measured worse, so it stays off (switch rampblock:scout).",
 	]},

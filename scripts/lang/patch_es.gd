@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.424": ["Herramientas: una prueba que mide cuánto tarda cada unidad de asedio en derribar sola un Ayuntamiento (para comparar con StarCraft II)."],
 	"0.38.423": ["Ordenador de la Camada: prueba de una larva que vigila el camino bajo la rampa de la Corona y avisa de los jinetes, para cerrar la rampa a tiempo. Midió peor, así que queda apagado (rampblock:scout)."],
 	"0.38.422": ["DARDOS VENCEJO del Reloj (investigación en el Aviario, requiere el Taller Pesado): la Balista de Resorte carga un Vencejo (CARGAR DARDO) y lo lanza hasta 12 casillas; estalla donde cae, fuerte contra unidades ligeras. DARDO AUTOMÁTICO lanza a grupos. La computadora del Reloj los usa."],
 	"0.38.421": ["Los padres y la Madre de la Prole lanzan hechizos: el RUGIDO del Señor Tirano asusta enemigos, la NUBE ÁCIDA del Señor Venenoso, el VENDAVAL del Señor de la Tormenta aleja voladores; la Madre gana REMENDAR, luego LLAMADA DEL ENJAMBRE y mordida en área en la etapa 2, TEMBLOR y mordida en abanico en la etapa 3. La computadora de la Prole los usa."],
