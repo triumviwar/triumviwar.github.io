@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.427": ["Note: tre problemi di sprite aggiunti alla lista dei lavori grafici (le camminate in diagonale della Larva e dello Sfidante Tiranno, il colpo in diagonale del Pendolo)."],
 	"0.38.426": ["Grafica: gli uomini che si addestrano nel cortile della Caserma (e il loro fantoccio di paglia e cavallo di legno) sono più grandi, 0,85 di un soldato vero (prima 0,72), più simili ai soldati che ne escono."],
 	"0.38.425": ["Bilanciamento: ogni unità ora colpisce gli edifici il 60% più forte, quindi i soldati comuni abbattono gli edifici più in fretta (un Moschettiere da solo abbatte un Municipio in meno di 4 minuti, prima 6,5). Le unità d'assedio stanno tra i vecchi tempi e quelli di StarCraft II: Mortaio 55 s (prima 2,5 min), Bruto 32 s, Padre Tiranno 39 s, Padri Velenoso e della Tempesta circa 1 min, Madre della Covata 47 s, Balista a molla 55 s, Pendolo 79 s; il Cannone da campo resta a 35 s."],
 	"0.38.424": ["Strumenti: un test che misura quanto impiega ogni unità d'assedio a distruggere da sola un Municipio (per il confronto con StarCraft II)."],

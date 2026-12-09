@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.427", "items": [
+		"Notes: three sprite problems put on the art to-do list (the Grub's and the Tyrant Challenger's diagonal walks, the Pendulum's diagonal swing).",
+	]},
 	{"v": "0.38.426", "items": [
 		"Art: the men drilling in the Barracks yard (and their straw dummy and wooden horse) are bigger, 0.85 of a real soldier (were 0.72), so they look closer to the soldiers walking out.",
 	]},

@@ -3,6 +3,26 @@
 Art requests the owner approved, to make in ChatGPT when he does the next art round. Each request stands alone
 (at most 3 reference pictures).
 
+## Sprite fixes from the owner's look (2026-12-09), TO DO
+
+Each is a redraw of one strip (the "diagonally down" view = south-east, `_se`; the game mirrors it for south-west).
+Write each request to stand alone, with the strip itself and at most two other references (the unit's south or east
+strip of the same animation to keep the design).
+
+1. **Grub walk, south-east** (`assets/units/grub/walk_se.png`, 6 frames of 42 x 29): the legs hardly move, so it
+   slides rather than walks; and the head is too wide in this view (wider than in walk_s / walk_e). Redraw with a
+   clear leg cycle (the legs on each side stepping in turn) and the head as narrow as in the other views.
+2. **Tyrant Challenger walk, south-east** (`assets/units/tyrant_challenger/walk_se.png`, 6 frames of 88 x 64): the
+   legs are hallucinated (extra or merged toes and shins that change from frame to frame). Redraw with two clean
+   legs in a run cycle, the same body, crest and colours as the strip.
+3. **Pendulum attack, south-east** (`assets/units/pendulum/attack_r_se.png` and `attack_l_se.png`, 6 frames of
+   130 x 91): during the swing (frames 2 to 5) it shows THREE arms: the swinging arm is added while both resting
+   arms stay drawn. It has only two arms: the arm that swings must leave its resting place. The high swing
+   (`attack_hi_r_se` / `attack_hi_l_se`) is drawn right and can be the reference for how the swinging arm leaves.
+
+After each comes back: import it over the strip (the unit's importer in tools/, same frame size and feet), look at
+it in the animation viewer, and cross the item off here.
+
 ## The Naturalist's world map as FIELD NOTES (owner 2026-12-03 10:50: "Good idea... save it for the chatgpt work later") DONE: drawn as the Naturalist's five ink maps (art/campaign/warmap_skins/ink_*), already in the game.
 
 Why: the Brood's world war map (campaign/warmap_art/painted_chart_world.jpg) looks too close to the Crown's map. It

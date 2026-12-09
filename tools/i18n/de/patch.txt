@@ -1,4 +1,5 @@
 # Patch notes in German: <version>#<item> ;; text (items in the order of scripts/patch_notes.gd)
+0.38.427#0 ;; Notizen: drei Sprite-Probleme auf die Kunst-Aufgabenliste gesetzt (die diagonalen Gänge der Larve und des Tyrannen-Herausforderers, der diagonale Schwung des Pendels).
 0.38.426#0 ;; Grafik: Die im Hof der Kaserne übenden Männer (und ihre Strohpuppe und ihr Holzpferd) sind größer, 0,85 eines echten Soldaten (vorher 0,72), und wirken näher an den herauskommenden Soldaten.
 0.38.425#0 ;; Balance: Jede Einheit trifft Gebäude jetzt 60 % stärker, gewöhnliche Soldaten reißen Gebäude also schneller ab (ein Musketier allein schafft ein Rathaus in unter 4 Minuten, vorher 6,5). Belagerungseinheiten liegen zwischen ihren alten Zeiten und StarCraft II: Mörser 55 s (vorher 2,5 min), Bestie 32 s, Tyrannenvater 39 s, Gift- und Sturmvater etwa 1 min, Brutmutter 47 s, Federballiste 55 s, Pendel 79 s; die Feldkanone bleibt bei 35 s.
 0.38.424#0 ;; Werkzeuge: ein Test, der misst, wie lange jede Belagerungseinheit allein braucht, um ein Rathaus zu zerstören (zum Vergleich mit StarCraft II).
