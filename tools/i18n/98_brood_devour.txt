@@ -1,0 +1,45 @@
+# brood-devour (owner 2026-12-09): every mature Brood creature's DEVOUR, the Tyrant Challenger's FRENZY (scripts/brood_spells.gd)
+
+> DEVOUR
+pt DEVORAR
+es DEVORAR
+
+> FRENZY
+pt FRENESI
+es FRENESÍ
+
+> Devour
+pt Devorar
+es Devorar
+
+> Frenzy
+pt Frenesi
+es Frenesí
+
+> DEVOUR!
+pt DEVORA!
+es ¡DEVORA!
+
+> FRENZY!
+pt FRENESI!
+es ¡FRENESÍ!
+
+> It is moulting.
+pt Está trocando de pele.
+es Está mudando la piel.
+
+> No body close enough to eat.
+pt Nenhum corpo perto o bastante para comer.
+es Ningún cuerpo lo bastante cerca para comer.
+
+> No young creature beside it to eat.
+pt Nenhuma criatura jovem ao lado para comer.
+es Ninguna criatura joven al lado para comer.
+
+> It eats a body lying beside it (a flyer swoops down onto one within %d tiles) and heals %d%% of the health the body had left, at most %d%% of its own. The body is gone: no grub can wrap it, no Missionary raise it.
+pt Come um corpo caído ao seu lado (um voador mergulha sobre um a até %d casas) e cura %d%% da vida que restava ao corpo, no máximo %d%% da sua. O corpo some: nenhuma larva pode embrulhá-lo, nenhum Missionário pode erguê-lo.
+es Come un cuerpo caído a su lado (un volador se lanza sobre uno a hasta %d casillas) y cura el %d%% de la vida que le quedaba al cuerpo, como mucho el %d%% de la suya. El cuerpo desaparece: ninguna larva puede envolverlo, ningún Misionero levantarlo.
+
+> It eats the cheapest of its own young creatures beside it (Raptors, Spitters, Brutes, Mist Toads or Challengers; never a Sire, the Mother, a grub or a rooted creature) and goes into a FRENZY: faster and harder biting, more the more health the eaten one had (up to +%d%% speed, +%d%% damage, %d s). Nothing is left of the eaten one.
+pt Come a mais barata das suas criaturas jovens ao lado (Raptores, Cuspidores, Brutos, Sapos da Névoa ou Desafiantes; nunca um Pai, a Mãe, uma larva ou uma criatura enraizada) e entra em FRENESI: mais rápido e mordendo mais forte, tanto mais quanto mais vida tinha a comida (até +%d%% de velocidade, +%d%% de dano, %d s). Nada sobra da criatura comida.
+es Se come la más barata de sus criaturas jóvenes a su lado (Raptores, Escupidores, Brutos, Sapos de Niebla o Retadores; nunca un Padre, la Madre, una larva o una criatura enraizada) y entra en FRENESÍ: más rápido y mordiendo más fuerte, tanto más cuanta más vida tenía la comida (hasta +%d%% de velocidad, +%d%% de daño, %d s). No queda nada de la criatura comida.

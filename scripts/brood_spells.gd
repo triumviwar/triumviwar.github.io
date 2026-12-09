@@ -8,13 +8,26 @@ class_name BroodSpells
 ##   The Mother, a spell a stage: MEND (stage 1: her creatures round her heal), SWARM CALL (stage 2: Raptors burst from
 ##   her, no supply, they wither), QUAKE (stage 3: the enemies on the ground round her are slowed). Her BITE splashes
 ##   from stage 2 and sweeps a cone from stage 3 (mother_bite).
+##   DEVOUR (brood-devour, the owner 2026-12-09; every MATURE creature: the three Challengers, the three Sires, the
+##     Mother): it eats a body lying beside it (a flyer swoops down and lands on it) and heals by what the body had left;
+##     the body is gone (no grub wraps it, no Missionary raises it). `devour:off` takes it away (a measuring switch).
+##   FRENZY (the Tyrant Challenger only, like StarCraft's stim pack): it eats a friendly Brood creature beside it (no
+##     body) and runs faster and bites harder for a while, more the more health the eaten one had. `frenzy:off`.
 ## A spell's cooldown is kept in the caster's Brood state (u.nb "sp:<spell>": the clock it is ready again), so it is saved
 ## and sent online with the rest of it. The computer (AIBroodNew) casts them through ai_tick; `broodspells:off` stops it
 ## (for measuring; a player's buttons stay).
 
-const ORDER := ["roar", "acid", "gale", "mend", "swarm", "quake"]
-const LABEL := {"roar": "ROAR", "acid": "ACID CLOUD", "gale": "GALE", "mend": "MEND", "swarm": "SWARM CALL", "quake": "QUAKE"}
-const TITLE := {"roar": "Roar", "acid": "Acid Cloud", "gale": "Gale", "mend": "Mend", "swarm": "Swarm Call", "quake": "Quake"}
+const ORDER := ["roar", "acid", "gale", "mend", "swarm", "quake", "devour", "frenzy"]
+const LABEL := {"roar": "ROAR", "acid": "ACID CLOUD", "gale": "GALE", "mend": "MEND", "swarm": "SWARM CALL", "quake": "QUAKE",
+	"devour": "DEVOUR", "frenzy": "FRENZY"}
+const TITLE := {"roar": "Roar", "acid": "Acid Cloud", "gale": "Gale", "mend": "Mend", "swarm": "Swarm Call", "quake": "Quake",
+	"devour": "Devour", "frenzy": "Frenzy"}
+## brood-devour's measuring switches: `devour:off` / `frenzy:off` take the ability away (button and computer alike).
+static var DEVOUR_ON := not OS.get_cmdline_user_args().has("devour:off")
+static var FRENZY_ON := not OS.get_cmdline_user_args().has("frenzy:off")
+## Bodies eaten and health won back, a side each: {team: {"bodies": n, "healed": hp, "prey": n, "prey_hp": hp}} (tests,
+## tools/qa_match.gd).
+static var devoured := {}
 ## The computer's casting (`broodspells:off`: it never casts; a measuring switch).
 static var AI_ON := not OS.get_cmdline_user_args().has("broodspells:off")
 ## Casts so far, a side each: {team: {spell: n}} (read by tools/qa_match.gd and the tests).
@@ -27,11 +40,19 @@ static func info(s: String) -> Dictionary:
 	return Defs.BROOD_SPELLS[s]
 
 
+## Does a creature of this kind have spell `s`? ("who": one kind, or a list of them for DEVOUR)
+static func has_spell(s: String, kind: String) -> bool:
+	if s == "devour" and not DEVOUR_ON or s == "frenzy" and not FRENZY_ON:
+		return false
+	var w = info(s)["who"]
+	return (w as Array).has(kind) if w is Array else String(w) == kind
+
+
 ## The spells this creature has (the Mother's by her stage too: the locked ones are on her card, greyed).
 static func spells_of(u: Unit) -> Array:
 	var out: Array = []
 	for s in ORDER:
-		if String(info(s)["who"]) == u.kind:
+		if has_spell(s, u.kind):
 			out.append(s)
 	return out
 
@@ -43,7 +64,7 @@ static func ready_left(g: Game, u: Unit, s: String) -> float:
 ## Why `u` can't cast `s` now ("" = it can).
 static func problem(g: Game, u: Unit, s: String) -> String:
 	var d := info(s)
-	if u == null or u.kind != String(d["who"]):
+	if u == null or not has_spell(s, u.kind):
 		return "Nobody here can cast that."
 	if u.dead or u.off_field:
 		return "It can't cast now."
@@ -53,9 +74,15 @@ static func problem(g: Game, u: Unit, s: String) -> String:
 		return "Not out of its cocoon yet."
 	if d.has("stage") and BroodNew.stage(u) < int(d["stage"]):
 		return Loc.t("Needs the Brood Mother at stage %d (GROW her).") % (int(d["stage"]) + 1)
+	if u.moult_t >= 0.0:
+		return "It is moulting."
 	var left := ready_left(g, u, s)
 	if left > 0.0:
 		return Loc.t("Not ready yet: %d s.") % int(ceil(left))
+	if s == "devour" and devour_body(g, u) == null:
+		return "No body close enough to eat."
+	if s == "frenzy" and frenzy_prey(g, u) == null:
+		return "No young creature beside it to eat."
 	return ""
 
 
@@ -76,7 +103,7 @@ static func _spent(g: Game, u: Unit, s: String) -> void:
 static func order(g: Game, list: Array, s: String) -> void:
 	var why := "Nobody here can cast that."
 	for u in list:
-		if not (u is Unit) or u.dead or u.kind != String(info(s)["who"]):
+		if not (u is Unit) or u.dead or not has_spell(s, u.kind):
 			continue
 		var w := problem(g, u, s)
 		if w == "":
@@ -104,6 +131,12 @@ static func shrugs(o: Unit) -> bool:
 ## The instant spells (every one but ACID CLOUD, which is cast on a spot).
 static func cast(g: Game, u: Unit, s: String) -> void:
 	if s == "acid":
+		return
+	if s == "devour":
+		devour(g, u)
+		return
+	if s == "frenzy":
+		frenzy(g, u)
 		return
 	var d := info(s)
 	var p := u.position
@@ -229,6 +262,13 @@ static func tick_acid(g: Game, z: Dictionary, delta: float) -> void:
 ## A frightened unit falls back, a gale carries a flyer, a called Raptor withers. True: its tick is used up.
 static func unit_tick(u: Unit, delta: float) -> bool:
 	var g := u.game
+	if u.nb.has("eat"):
+		if g.clock < float(u.nb["eat"]):
+			u.velocity = Vector2.ZERO
+			u.target = null
+			u.phase = ""
+			return true          # (DEVOUR: it eats where it stands)
+		u.nb.erase("eat")
 	if u.nb.has("swl") and g.clock >= float(u.nb["swl"]):
 		if u.visible and g.view_rect.has_point(u.position):
 			g.spawn_effect("dust", u.position, 1.0).scale = Vector2(0.5, 0.5)
@@ -290,7 +330,7 @@ static func card(hud, list: Array, units: Array) -> void:
 	var g: Game = hud.game
 	for s in ORDER:
 		var d := info(s)
-		var mine := units.filter(func(o) -> bool: return o is Unit and o.kind == String(d["who"]) and o.team == g.human and not o.dead)
+		var mine := units.filter(func(o) -> bool: return o is Unit and has_spell(s, o.kind) and o.team == g.human and not o.dead)
 		if mine.is_empty():
 			continue
 		if d.has("stage") and not hud._full_card and mine.all(func(o: Unit) -> bool: return BroodNew.stage(o) < int(d["stage"])):
@@ -324,6 +364,10 @@ static func tip(s: String) -> String:
 			return Loc.t("Her creatures within %d tiles (not herself) heal %d%% of their health at once.") % [int(round(float(d["r"]) / Defs.TILE)), int(round(float(d["share"]) * 100.0))]
 		"swarm":
 			return Loc.t("Stage 2: %d Raptors burst from her at once. They need no supply and wither after %d s. From stage 2 her bite also splashes the enemies round its target.") % [int(d["n"]), int(d["life"])]
+		"devour":
+			return Loc.t("It eats a body lying beside it (a flyer swoops down onto one within %d tiles) and heals %d%% of the health the body had left, at most %d%% of its own. The body is gone: no grub can wrap it, no Missionary raise it.") % [int(round(float(d["air_reach"]) / Defs.TILE)), int(round(float(d["share"]) * 100.0)), int(round(float(d["cap"]) * 100.0))]
+		"frenzy":
+			return Loc.t("It eats the cheapest of its own young creatures beside it (Raptors, Spitters, Brutes, Mist Toads or Challengers; never a Sire, the Mother, a grub or a rooted creature) and goes into a FRENZY: faster and harder biting, more the more health the eaten one had (up to +%d%% speed, +%d%% damage, %d s). Nothing is left of the eaten one.") % [int(round(float(d["speed_max"]) * 100.0)), int(round(float(d["dmg_max"]) * 100.0)), int(d["t_max"])]
 		"quake":
 			return Loc.t("Stage 3: she shakes the ground: enemies on the ground within %d tiles are slowed for %d s. From stage 3 her bite sweeps a wide cone in front of her.") % [int(round(float(d["r"]) / Defs.TILE)), int(d["slow"])]
 	return ""
@@ -371,6 +415,23 @@ static func icon(name: String) -> Texture2D:
 				var a2 := TAU * k / 6.0
 				_disc(img, 32 + int(cos(a2) * 18.0), 32 + int(sin(a2) * 18.0), 5.0, Color(0.95, 0.8, 0.35))
 			_disc(img, 32, 32, 9.0, Color(0.85, 0.8, 0.65))
+		"devour":
+			# open jaws over a bone
+			_rect(img, 14, 44, 36, 6, Color(0.92, 0.88, 0.75))
+			_disc(img, 14, 44, 5.0, Color(0.92, 0.88, 0.75))
+			_disc(img, 14, 50, 5.0, Color(0.92, 0.88, 0.75))
+			_disc(img, 50, 44, 5.0, Color(0.92, 0.88, 0.75))
+			_disc(img, 50, 50, 5.0, Color(0.92, 0.88, 0.75))
+			_ring(img, 32, 30, 18.0, 5.0, Color(0.6, 0.35, 0.22), -PI, 0.0)
+			for k2 in 5:
+				_rect(img, 18 + k2 * 6, 14, 3, 6, Color(0.95, 0.95, 0.85))
+		"frenzy":
+			# a red eye with speed streaks
+			for k3 in 4:
+				_rect(img, 6, 20 + k3 * 8, 18 - k3 * 3, 3, Color(1.0, 0.45, 0.3, 0.9 - k3 * 0.15))
+			_disc(img, 38, 32, 14.0, Color(0.85, 0.15, 0.1))
+			_disc(img, 38, 32, 6.0, Color(1.0, 0.85, 0.2))
+			_rect(img, 36, 22, 4, 20, Color(0.1, 0.02, 0.02))
 		"quake":
 			_rect(img, 6, 44, 52, 6, Color(0.55, 0.42, 0.28))
 			for k in 5:
@@ -414,7 +475,7 @@ static func ai_tick(ai, delta: float) -> void:
 	var g: Game = ai.game
 	var tm: int = ai.team
 	for u in g.units:
-		if u.team != tm or u.dead or not u._k_nb:
+		if u.team != tm or u.dead or not (u._k_nb or Defs.MAT_ARMOR_KINDS.has(u.kind) or u.kind == "venom_challenger"):
 			continue
 		for s in spells_of(u):
 			if problem(g, u, s) != "":
@@ -425,7 +486,10 @@ static func ai_tick(ai, delta: float) -> void:
 					if at != Vector2.INF:
 						u.cmd_cast("acid", at)
 			elif _ai_wants(g, tm, u, s):
-				cast(g, u, s)
+				if s == "frenzy":
+					frenzy(g, u, frenzy_prey(g, u, float(info("frenzy")["ai_hurt"])))
+				else:
+					cast(g, u, s)
 
 
 static func _ai_wants(g: Game, tm: int, u: Unit, s: String) -> bool:
@@ -465,6 +529,20 @@ static func _ai_wants(g: Game, tm: int, u: Unit, s: String) -> bool:
 				if g.hostile(o.team, tm) and not o.is_air() and not o.dead:
 					n2 += 1
 			return n2 >= 5 or (n2 >= 3 and u.hp < u.max_hp * 0.6)
+		"devour":
+			# hurt enough that the meal is not wasted
+			var b := devour_body(g, u)
+			return b != null and u.max_hp - u.hp >= minf(devour_heal(u, b), u.max_hp * 0.15)
+		"frenzy":
+			# a fight is on and the meal is cheap: a young one (not a Challenger) already hurt, about to die anyway
+			var prey := frenzy_prey(g, u, float(d["ai_hurt"]))
+			if prey == null or value_of(prey) > float(AI_PREY_MAX):
+				return false
+			var foes := 0
+			for o in g.ai_units_near(tm, u.position, 6.0 * Defs.TILE):
+				if g.hostile(o.team, tm) and not o.dead and not o.is_worker() and o.armed() and not o.is_air():
+					foes += 1
+			return foes >= 2 or (foes >= 1 and u.target != null)
 	return false
 
 
@@ -496,3 +574,150 @@ static func _ai_acid_spot(g: Game, tm: int, u: Unit) -> Vector2:
 			score = sc
 			best = at
 	return best
+
+
+# ------------------------------------------------------------------ DEVOUR and FRENZY (brood-devour)
+
+## The computer eats only young ones worth this much or less (a Raptor 25, a Spitter 45, a Mist Toad more).
+const AI_PREY_MAX := 50
+
+
+## The food one creature of this kind is worth (an egg's young share it).
+static func value_of(o: Unit) -> float:
+	return float(o.d.get("cost", 50)) / maxf(1.0, float(o.d.get("spawn", 1)))
+
+
+## The nearest body this creature can eat now (null: none). A flyer reaches farther: it swoops down onto it.
+static func devour_body(g: Game, u: Unit) -> Unit:
+	var d := info("devour")
+	var reach := float(d["air_reach"]) if u.is_air() and u.tesla_mode == "packed" else float(d["reach"])
+	reach += float(u.radius)
+	var best: Unit = null
+	var bd := reach
+	for c in g.corpses:
+		if not is_instance_valid(c) or not c.dead or c.torn:
+			continue
+		var dd: float = c.position.distance_to(u.position)
+		if dd <= bd and c.body_left() > 0.0:
+			bd = dd
+			best = c
+	return best
+
+
+## What eating body `b` gives back.
+static func devour_heal(u: Unit, b: Unit) -> float:
+	var d := info("devour")
+	return minf(b.body_left() * float(d["share"]), u.max_hp * float(d["cap"]))
+
+
+static func _note(t: int, key: String, v: float) -> void:
+	if not devoured.has(t):
+		devoured[t] = {"bodies": 0, "healed": 0.0, "prey": 0, "prey_hp": 0.0}
+	devoured[t][key] = float(devoured[t][key]) + v
+
+
+static func devour(g: Game, u: Unit) -> void:
+	var b := devour_body(g, u)
+	if b == null:
+		return
+	var d := info("devour")
+	var heal := devour_heal(u, b)
+	var at := b.position
+	if u.is_air() and u.tesla_mode == "packed":
+		u.position = at + Vector2(0, -2)      # (it swoops down and lands on the body)
+		g.note_move(u)
+	u.facing = (at - u.position).normalized() if at.distance_to(u.position) > 1.0 else u.facing
+	u.hp = minf(u.max_hp, u.hp + heal)
+	u.nb["eat"] = g.clock + float(d["eat"])
+	g.sweep_body(b)                 # (gone: off the harvest and revive lists, online and in replays too)
+	g.bodies_swept -= 1             # (the Great Winder's counter stays its own)
+	_note(u.team, "bodies", 1.0)
+	_note(u.team, "healed", heal)
+	if (u.visible or u.team == g.human) and g.view_rect.has_point(at):
+		g.spawn_effect("acid_splash", at, 0.9).modulate = Color(0.85, 0.25, 0.2, 0.8)
+		g.float_text(u.position + Vector2(0, -56), "DEVOUR!", Color(0.95, 0.45, 0.35))
+		g.float_text(u.position + Vector2(0, -40), "+%d" % int(round(heal)), Color(0.55, 1.0, 0.6))
+	Sfx.play_any(["combat/brute_attack", "bite"], at, -2.0)
+	_spent(g, u, "devour")
+
+
+## The friendly creature a Tyrant Challenger would eat: the cheapest beside it (null: none). `hurt`: only one under that
+## share of its health (the computer's pick).
+static func frenzy_prey(g: Game, u: Unit, hurt := 1.01) -> Unit:
+	var d := info("frenzy")
+	var kinds: Array = d["prey"]
+	var best: Unit = null
+	var bv := INF
+	for o in g.units_near(u.position, float(u.radius) + float(d["reach"]) + 30.0):
+		if o == u or o.team != u.team or o.dead or o.off_field or o.aboard or o.is_air() or not kinds.has(o.kind):
+			continue
+		if o.moult_t >= 0.0 or BroodRoot.in_cocoon(o) or (o._k_nb and o.tesla_mode != "packed") or o.hp >= o.max_hp * hurt:
+			continue
+		if o.position.distance_to(u.position) > float(u.radius) + float(o.radius) + float(d["reach"]):
+			continue
+		var v: float = value_of(o) + o.position.distance_to(u.position) * 0.01
+		if v < bv:
+			bv = v
+			best = o
+	return best
+
+
+## The frenzy a meal of `hp` health gives an eater of `eater_hp` full health: [speed x, damage x, seconds].
+static func frenzy_of(hp: float, eater_hp: float) -> Array:
+	var d := info("frenzy")
+	var m := hp / maxf(1.0, eater_hp)
+	return [1.0 + minf(float(d["speed_max"]), m * float(d["speed"])),
+		1.0 + minf(float(d["dmg_max"]), m * float(d["dmg"])),
+		minf(float(d["t_max"]), float(d["t0"]) + m * float(d["t_per"]))]
+
+
+static func frenzy(g: Game, u: Unit, prey: Unit = null) -> void:
+	if prey == null or prey.dead:
+		prey = frenzy_prey(g, u)
+	if prey == null:
+		return
+	var hp := prey.hp
+	var f := frenzy_of(hp, u.max_hp)
+	var on := frenzied(u)
+	u.nb["fz_s"] = maxf(float(f[0]), float(u.nb.get("fz_s", 1.0)) if on else 1.0)
+	u.nb["fz_d"] = maxf(float(f[1]), float(u.nb.get("fz_d", 1.0)) if on else 1.0)
+	u.nb["fz_t"] = maxf(g.clock + float(f[2]), float(u.nb.get("fz_t", 0.0)))
+	u.facing = (prey.position - u.position).normalized() if prey.position.distance_to(u.position) > 1.0 else u.facing
+	var at := prey.position
+	g.consume_unit(prey)            # (eaten whole: no body, no loss to the enemy's count)
+	_note(u.team, "prey", 1.0)
+	_note(u.team, "prey_hp", hp)
+	if (u.visible or u.team == g.human) and g.view_rect.has_point(at):
+		g.spawn_effect("acid_splash", at, 0.9).modulate = Color(0.9, 0.2, 0.15, 0.85)
+		g.float_text(u.position + Vector2(0, -44), "FRENZY!", Color(1.0, 0.35, 0.25))
+	Sfx.play_any(["combat/brute_attack", "bite", "roar"], at, -1.0)
+	if g.mlog:
+		g.mlog.add("%s's Tyrant Challenger ate a %s: FRENZY +%d%% speed, +%d%% damage for %d s" % [g.mlog.who(u.team), String(prey.d["name"]), int(round((float(f[0]) - 1.0) * 100.0)), int(round((float(f[1]) - 1.0) * 100.0)), int(f[2])])
+	_spent(g, u, "frenzy")
+
+
+static func frenzied(u: Unit) -> bool:
+	return u.nb.has("fz_t") and u.game != null and u.game.clock < float(u.nb["fz_t"])
+
+
+## Its speed (Unit's tick) and its bite (Unit._strike) while in a frenzy (1.0 when not).
+static func frenzy_speed(u: Unit) -> float:
+	return float(u.nb["fz_s"]) if frenzied(u) else 1.0
+
+
+static func frenzy_dmg(u: Unit) -> float:
+	return float(u.nb["fz_d"]) if frenzied(u) else 1.0
+
+
+## The look (Unit._animate): a red pulse while the frenzy lasts, white again after.
+static func frenzy_look(u: Unit) -> void:
+	if u.sprite == null:
+		return
+	if frenzied(u) and not u.dead:
+		var k := 0.5 + 0.5 * sin(u.game.clock * 9.0)
+		u.sprite.self_modulate = Color(1.35, 0.75, 0.65).lerp(Color(1.6, 0.55, 0.45), k)
+	else:
+		u.sprite.self_modulate = Color.WHITE
+		u.nb.erase("fz_t")
+		u.nb.erase("fz_s")
+		u.nb.erase("fz_d")

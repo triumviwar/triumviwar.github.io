@@ -812,7 +812,16 @@ func set_pouch() -> void:
 
 
 ## Light or armoured, and the rest of its tags (a Guardsman or Cuirassier is "armored").
+## Its tags as shown (the `matarmor:off` switch applied).
+func tags() -> Array:
+	if not Defs.mat_armor and Defs.MAT_ARMOR_KINDS.has(kind):
+		return ["light"]
+	return d.get("tags", [])
+
+
 func has_tag(tag: String) -> bool:
+	if not Defs.mat_armor and Defs.MAT_ARMOR_KINDS.has(kind):
+		return tag == "light"          # (brood-devour's `matarmor:off`: the two Challengers light again)
 	return (d.get("tags", []) as Array).has(tag)
 
 
@@ -3896,6 +3905,8 @@ func _tick_unit(delta: float) -> void:
 	if slow_t > 0.0:
 		slow_t -= delta
 		speed *= Defs.ACID_SLOW
+	if _k_fac == "brood" and nb.has("fz_t"):
+		speed *= BroodSpells.frenzy_speed(self)      # (brood-devour: a Tyrant Challenger's FRENZY)
 	if game.mission != null and game.mission.wade < 1.0 and not _air_k and not game.mission.wade_free.has(_k_fac):
 		# (d05's VÁRZEA: men and horses wade the flooded forest's shallow water slowly; the creatures don't)
 		var wi := clampi(int(position.y / Game.T), 0, Game.H - 1) * Game.W + clampi(int(position.x / Game.T), 0, Game.W - 1)
@@ -4044,7 +4055,7 @@ func _tick_unit(delta: float) -> void:
 		if visible and game.view_rect.has_point(position):
 			queue_redraw()       # (the shimmer and the bar)
 		return
-	if fear_t > 0.0 or gale_t > 0.0 or (_k_fac == "brood" and nb.has("swl")):
+	if fear_t > 0.0 or gale_t > 0.0 or (_k_fac == "brood" and (nb.has("swl") or nb.has("eat"))):
 		# (brood-casters: a frightened unit falls back, a gale carries a flyer, a called Raptor withers: BroodSpells)
 		if BroodSpells.unit_tick(self, delta):
 			if not dead:
@@ -5445,6 +5456,8 @@ func _strike(e: Entity) -> void:
 		dmg *= lerpf(0.7, 1.0, wind)
 	if band_until > game.clock and _range() < 60.0:
 		dmg *= band_mul.y                  # (the band's PIPES on a blow up close: scripts/marching_band.gd)
+	if _k_fac == "brood" and nb.has("fz_t"):
+		dmg *= BroodSpells.frenzy_dmg(self)          # (brood-devour: a Tyrant Challenger's FRENZY)
 	if Defs.cw_roster and CwUnits.on(kind) and CwUnits.strike(self, e, dmg):
 		return
 	if overclock_t > 0.0:
@@ -7661,6 +7674,8 @@ func refresh_pose() -> void:
 
 
 func _animate(delta: float) -> void:
+	if _k_fac == "brood" and nb.has("fz_t"):
+		BroodSpells.frenzy_look(self)       # (brood-devour: the FRENZY's red pulse)
 	if _k_serp and not dead:
 		BrassSerpent.animate(self)       # (its body follows the head here too: an online guest and a replay)
 	if ride_n != _ride_seen:

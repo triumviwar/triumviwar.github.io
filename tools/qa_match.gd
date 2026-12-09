@@ -49,6 +49,9 @@ var _riders_seen: Dictionary = {}     # (balance-raptor-horseman) every Horseman
 var _roots_seen: Dictionary = {}     # (brood-spot-study) Rootmaw / Mound Turtle instance id -> true (its "root" event logged)
 var _tech_at: Dictionary = {}        # (keen-sabres-test) "team:research" -> the clock it was first seen done
 
+var rec_mode := ""
+
+
 func _initialize() -> void:
 	var spec := "crown/optimal/0,brood/optimal/1"
 	for a in OS.get_cmdline_user_args():
@@ -62,6 +65,7 @@ func _initialize() -> void:
 			"out": out = kv[1]
 			"diff": diff = kv[1]
 			"slots": spec = kv[1]
+			"rec": rec_mode = kv[1]      # (brood-devour: `rec:off` records no replay, for a machine short of memory)
 	for s in spec.split(","):
 		var p := s.split("/")
 		slots.append([p[0], p[1] if p.size() > 1 else "optimal", int(p[2]) if p.size() > 2 else slots.size(), p[3] if p.size() > 3 else ""])
@@ -81,6 +85,8 @@ func _initialize() -> void:
 		_float.append(AIFloat.count_new())
 	DirAccess.make_dir_recursive_absolute(out)
 	Settings.load_all()
+	if rec_mode != "":
+		Settings.replay_rec = rec_mode
 	Settings.device = "pc"
 	Settings.apply()
 	main = load("res://scenes/main.tscn").instantiate()
@@ -783,7 +789,8 @@ func _finish() -> void:
 		"wcc": _wcc_counters(),     # (wr1000-crown-clockwork: how often each AIWccr change acted, a side each)
 		"brood_linger": _linger_counters(),
 		"brood_micro": AIBroodMicro.counts.duplicate(true),
-		"brood_spells": BroodSpells.counts.duplicate(true),      # (brood-casters: casts, a side each)      # (brood-micro: its parts' counters, a side each)
+		"brood_spells": BroodSpells.counts.duplicate(true),
+		"brood_devour": BroodSpells.devoured.duplicate(true),      # (brood-devour: bodies eaten, health won, prey eaten)      # (brood-casters: casts, a side each)      # (brood-micro: its parts' counters, a side each)
 		"bench": _bench_report(),
 		"float": _float,                                  # (ai-float-posts: the float counter, a side each)
 		"posts": range(n).map(func(tm: int) -> Dictionary: return AIPosts.report(_ai(tm))),      # (ai-float-posts: post changes)
