@@ -176,6 +176,7 @@ static func tick(u: Unit, delta: float) -> void:
 				var fx := u.game.spawn_effect("dust", u.position + Vector2(0, -2), 1.6)
 				fx.scale = Vector2(0.55, 0.45)
 				Sfx.play_any(["combat/springer_land", "gear_hit"], u.position, -8.0)
+			CwRework.springer_land(u)      # (clockwork-rework: the SPRING SHOCK where it lands)
 		if t >= c + a + l:
 			u.jump = {}
 			u.leash_from = u.position
@@ -295,6 +296,7 @@ static func barrel_up(u: Unit) -> Vector2:
 static func shoot(u: Unit, e: Entity, dmg: float) -> void:
 	var js: Dictionary = Defs.SPRINGER_SHOT
 	var up: bool = e != null and e.is_air() and ArtData.UNITS[u.art]["frames"].has("attack_up_s")
+	dmg *= CwRework.springer_shot_k(u)      # (TOP OF THE SPRING: harder for a few seconds after landing, clockwork-rework)
 	u.shots += 1
 	u.last_shot = u.game.screw_shot(u, e, dmg, tip(u, up), [], float(js["shot_scale"]), float(js["muzzle_scale"]), float(js["speed"]),
 		barrel_up(u) if up else Vector2.ZERO)
@@ -309,6 +311,9 @@ static func shoot(u: Unit, e: Entity, dmg: float) -> void:
 ## A computer's Springer, a few times a second: low on health with an enemy that fights hand to hand close by, it jumps away
 ## from it (back toward its own side), on flat ground or down.
 static func ai_tick(u: Unit) -> void:
+	if u.hp > u.max_hp * float(Defs.SPRINGER_JUMP["ai_low"]) and ready_problem(u) == "":
+		CwRework.ai_jump(u)       # (clockwork-rework: healthy, it jumps IN among an enemy group, behind walls and up cliffs first)
+		return
 	if u.hp > u.max_hp * float(Defs.SPRINGER_JUMP["ai_low"]) or ready_problem(u) != "":
 		return
 	var near: Unit = null

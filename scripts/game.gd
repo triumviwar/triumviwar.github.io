@@ -4599,6 +4599,8 @@ func research_problem(b: Building, key: String) -> String:
 		return "Already done."
 	if mission and mission.denied(b.team, key):
 		return "Not in this mission."      # (the roster ladder: docs/campaign_roster_ladder.md)
+	if not CwRework.allowed(key):
+		return "Not in this match."        # (clockwork-rework's new researches, `cwrwup:off`)
 	if researching(b.team, key):
 		return "Already in the queue."
 	if b.queue.size() >= 5:
@@ -4700,6 +4702,8 @@ func apply_drills(u: Unit) -> void:
 	if u._k_fac == "brood":
 		BroodResearch.apply(self, u)       # (the Brood's LONG SPIT and BATTERING HORNS, scripts/brood_research.gd)
 		return
+	if u.kind in ["clock_soldier", "ballista", "pendulum", "ticking_owl"]:
+		CwRework.apply(self, u)            # (clockwork-rework: TEMPERED SPRINGS, TIGHT WINDING, LONG ARMS, the Owl as a bomber)
 	if u.kind == "clock_soldier" and u.team >= 0 and u.team < players.size():
 		# SHIELD WALL also makes him tougher: +10 health (the owner, 2026-11-05: "clock soldiers are not that tough")
 		var want := float(Defs.UNITS["clock_soldier"]["hp"]) + (float(Defs.RESEARCH["shield_wall"]["hp"]) if has_tech(u.team, "shield_wall") else 0.0)
@@ -7836,13 +7840,15 @@ func mortar_land(p: Vector2, dmg: float, splash: float, t: int, shooter: Entity,
 ## distance) takes `dmg`, enemy ground units within "unit_radius" px a little ("unit_damage", in step with dmg); the
 ## explosion plays there (its strip has the impact point in the middle of every cell).
 func owl_bomb_land(p: Vector2, dmg: float, t: int, shooter: Entity) -> void:
-	var ob: Dictionary = Defs.OWL_BOMB
+	var bn: Array = CwRework.bomb_numbers(self, t)      # (the bomber's and HEAVY WEIGHTS' numbers, clockwork-rework)
 	var fx := spawn_effect("owl_blast" if ArtData.EFFECTS.has("owl_blast") else "explosion", p, 1.0)
 	fx.z_index = 6
+	if float(bn[1]) > float(Defs.OWL_BOMB["radius"]) + 1.0:
+		fx.scale *= float(bn[1]) / float(Defs.OWL_BOMB["radius"])
 	Sfx.play_any(["combat/owl_bomb", "combat/mortar_hit", "combat/cannon_hit", "boom"], p)
-	var ud := float(ob["unit_damage"]) * dmg / maxf(float(ob["damage"]), 1.0)
-	var ur := float(ob["unit_radius"])
-	area_mark("ring", t, p, Vector2.ZERO, float(ob["radius"]), 0.0, "brass")
+	var ud := float(bn[2]) * dmg / maxf(float(bn[0]), 1.0)
+	var ur := float(bn[3])
+	area_mark("ring", t, p, Vector2.ZERO, float(bn[1]), 0.0, "brass")
 	blast_bodies(p, ur, false)          # (ordinary fire: tears bodies only with a Defs.BODY_BLAST combat share above 0)
 	for u in units_near(p, ur + 30.0):
 		if u.dead or u.off_field or u.is_air() or not hostile(u.team, t):
@@ -7850,7 +7856,7 @@ func owl_bomb_land(p: Vector2, dmg: float, t: int, shooter: Entity) -> void:
 		if u.position.distance_to(p) <= ur + u.radius:
 			u.take_damage(ud, shooter)
 	for b in buildings.duplicate():
-		if not b.dead and hostile(b.team, t) and b.edge_distance(p) <= float(ob["radius"]):
+		if not b.dead and hostile(b.team, t) and b.edge_distance(p) <= float(bn[1]):
 			b.take_damage(dmg, shooter)
 	bombs_landed += 1
 

@@ -1162,6 +1162,7 @@ func _tier2_go(t: float) -> void:
 		_shield_research()
 		_leap_research()
 		_chain_research()
+		CwRework.ai_research(self)      # (clockwork-rework: TEMPERED SPRINGS, MASTER KEYS, TIGHT WINDING, LONG ARMS, HEAVY WEIGHTS)
 		_research_keep = maxf(_research_keep, SwiftDart.ai_keep(self))      # (SWIFT DARTS wanted: its Tension kept, scripts/swift_dart.gd)
 	if game.clock < _tier2_t:
 		return

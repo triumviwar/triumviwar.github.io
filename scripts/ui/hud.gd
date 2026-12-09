@@ -1593,7 +1593,7 @@ func _research_buttons(list: Array, b: Building, group: Array = []) -> void:
 		var rkk: String = rk
 		var info: Dictionary = Defs.RESEARCH[rk]
 		# done, or already in a queue (it shows there, with its progress): no button
-		if Defs.research_at(rk) != b.kind or _mission_hides(rk):
+		if Defs.research_at(rk) != b.kind or _mission_hides(rk) or not CwRework.allowed(rk):
 			continue
 		if not _full_card and (game.has_tech(game.human, rk) or game.researching(game.human, rk)):
 			continue

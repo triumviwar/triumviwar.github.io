@@ -79,7 +79,7 @@ static func in_arc(u: Unit, o: Unit, dir: Vector2) -> bool:
 	var ps: Dictionary = Defs.PENDULUM_SWING
 	var to: Vector2 = o.position - u.position
 	var dist := to.length()
-	if dist - o.radius > float(ps["reach"]):
+	if dist - o.radius > CwRework.pendulum_reach(u):
 		return false
 	if dist <= o.radius + 4.0:
 		return true
@@ -102,13 +102,13 @@ static func blow_k(o: Unit) -> float:
 static func victims(u: Unit, dir: Vector2) -> Array:
 	var g := u.game
 	var out: Array = []
-	for o in g.units_near(u.position, float(Defs.PENDULUM_SWING["reach"]) + 40.0):
+	for o in g.units_near(u.position, CwRework.pendulum_reach(u) + 40.0):
 		if o == u or o.dead or o.off_field or (not air_on and o.is_air()) or o.untouchable() or not g.hostile(o.team, u.team) or o._k_serp:
 			continue
 		if in_arc(u, o, dir):
 			out.append(o)
 	# (a Brass Serpent: caught if any of its gears is in the arc, scripts/brass_serpent.gd)
-	for sh in BrassSerpent.cone(g, u.position, dir, float(Defs.PENDULUM_SWING["reach"]), cos(deg_to_rad(float(Defs.PENDULUM_SWING["arc"]))), u):
+	for sh in BrassSerpent.cone(g, u.position, dir, CwRework.pendulum_reach(u), cos(deg_to_rad(float(Defs.PENDULUM_SWING["arc"]))), u):
 		if g.hostile(sh[0].team, u.team) and not out.has(sh[0]):
 			out.append(sh[0])
 	return out
@@ -125,7 +125,7 @@ static func swing(u: Unit, e: Entity, dmg: float) -> int:
 	# the arc it cuts, laid on the ground, and the blade's smear along its low sweep (docs/aoe_show.md)
 	var ps: Dictionary = Defs.PENDULUM_SWING
 	# (a HIGH SWING at a flyer: the arc on the ground, no blade smear along the ground: the blade went over its head)
-	g.area_mark("wedge", u.team, u.position, dir, float(ps["reach"]), deg_to_rad(float(ps["arc"])), "steel", GroundMarks.STRIKE, false, false, u.arm % 2, u.arm < HIGH)
+	g.area_mark("wedge", u.team, u.position, dir, CwRework.pendulum_reach(u), deg_to_rad(float(ps["arc"])), "steel", GroundMarks.STRIKE, false, false, u.arm % 2, u.arm < HIGH)
 	var on_units := dmg / float(u.d.get("building_bonus", 1.0)) if e is Building else dmg
 	u.last_air_hits = hit.filter(func(o: Unit) -> bool: return o.is_air()).size()
 	for o in hit:

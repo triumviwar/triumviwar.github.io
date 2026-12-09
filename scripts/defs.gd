@@ -1809,6 +1809,24 @@ const RESEARCH := {
 	"swift_dart": {"name": "Swift Darts", "label": "SWIFT DARTS", "at": "cuckoo_house", "faction": "clockwork", "cost": 100, "cost2": 0, "tension": 100,
 		"time": 45.0, "icon": "research_swift_dart", "needs": "heavy_works",
 		"about": "The Swifts' wings fold flat and a striker goes in the beak: a Spring Ballista can LOAD DART (a Swift flies to it and lies in its bow) and THROW DART, flinging the Swift like a bolt. It bursts where it lands and hurts every enemy close by, light units most; the Swift is spent. Needs a Heavy Works."},
+	# THE CLOCKWORK REWORK's new researches (clockwork-rework, the owner 2026-12-09: "more upgrades... spread over its
+	# buildings, each with a clear visible effect"; scripts/cw_rework.gd, its numbers in CwRework.UP; `cwrwup:off` hides
+	# them). Prices and times Claude's guesses in line with the others (100-150 cogs + 25-75 Tension, 40-50 s).
+	"tempered_springs": {"name": "Tempered Springs", "label": "TEMPERED SPRINGS", "at": "movement_works", "faction": "clockwork", "cost": 100, "cost2": 0,
+		"tension": 25, "time": 40.0, "icon": "research_tempered_springs", "drill": true, "kinds": ["clock_soldier"],
+		"about": "Hardened mainsprings in the sword arm: every Clock Soldier swings 20% faster."},
+	"master_keys": {"name": "Master Keys", "label": "MASTER KEYS", "at": "clocktower", "faction": "clockwork", "cost": 100, "cost2": 0,
+		"tension": 25, "time": 40.0, "icon": "research_master_keys",
+		"about": "Longer, finer winding keys: every Winder winds and mends Clockwork units and buildings half again as fast."},
+	"tight_winding": {"name": "Tight Winding", "label": "TIGHT WINDING", "at": "heavy_works", "faction": "clockwork", "cost": 125, "cost2": 0,
+		"tension": 50, "time": 45.0, "icon": "research_tight_winding", "drill": true, "kinds": ["ballista"],
+		"about": "A ratchet on the bow's spring: every Spring Ballista reloads in 5 s instead of 7."},
+	"long_arms": {"name": "Long Arms", "label": "LONG ARMS", "at": "heavy_works", "faction": "clockwork", "cost": 150, "cost2": 0,
+		"tension": 75, "time": 50.0, "icon": "research_long_arms", "drill": true, "kinds": ["pendulum"],
+		"about": "Longer pendulum rods: every Pendulum's blades reach 18 further (from 62 to 80) and it starts its swing from further off."},
+	"heavy_weights": {"name": "Heavy Weights", "label": "HEAVY WEIGHTS", "at": "cuckoo_house", "faction": "clockwork", "cost": 125, "cost2": 0,
+		"tension": 75, "time": 45.0, "icon": "research_heavy_weights", "requires": "owl_morph",
+		"about": "Lead-filled pendulum weights: every Ticking Owl's bomb hits 35% harder and bursts a quarter wider."},
 	# THE BROOD'S RESEARCH (the owner, 2026-10-29 18:31 and 18:59; scripts/brood_research.gd, docs/brood_research.md). No
 	# buildings: "at" is the CREATURE that researches it, ROOTED: each Sire his own line's upgrades, the Brood Mother the
 	# Brood-wide ones. One at a time each; a Sire researching fathers no eggs of his line (his loop keeps playing), the
