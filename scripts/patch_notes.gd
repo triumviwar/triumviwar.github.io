@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.418", "items": [
+		"Art: new ChatGPT sheets for the Springer raising its arm to shoot (five directions) and a full-size Powder Wagon (not in the game yet).",
+	]},
 	{"v": "0.38.417", "items": [
 		"Brood computer: it can shut its main's ramp with a Mound Turtle when Horsemen come (off by default, switch rampblock:on; it did not help against the Crown computer). Units put under a new building or turtle are moved to a spot they can walk to, never up a cliff, and units can't squeeze through an enemy's rooted creature. Computers stop chasing a scout they can no longer see.",
 	]},
