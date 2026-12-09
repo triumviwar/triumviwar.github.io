@@ -2350,6 +2350,30 @@ const FOG := {"cost": 50.0, "range": 224.0, "radius": 96.0, "time": 12.0, "miss"
 ## air to just over the Toad (`over` px from its middle) and stays in the air. The energy is spent when the windup starts.
 const TONGUE := {"cost": 75.0, "range": 224.0, "windup": 3.0, "break": 1.5, "moved": 12.0, "lash": 0.15,
 	"pull": 0.6, "after": 0.3, "stagger": 2.5, "heavy": 5, "no_pull": ["brood_mother", "tyrannosaur", "dilophosaurus", "pterodactyl", "cannon", "mortar"], "over": 6.0}      # (the owner, 2026-10-29: the guns are only staggered, and a stagger lasts 2.5 s; docs/crown_turtle_study.md)
+## THE BROOD'S SPELLCASTERS (brood-casters, the owner 2026-12-09; scripts/brood_spells.gd, docs/brood_casters.md): the three
+## fathers and the Brood Mother each have spells on COOLDOWNS (`cd` s), not energy (the Mist Toad keeps its energy: it is
+## the Brood's caster by trade; the big creatures' spells are instinct, a roar or a shake, like a musician's solo). `r`:
+## the radius (px) round the caster (or round the spot, for ACID CLOUD); the Mother's spells come with her stages
+## (`stage`, 0 = stage 1). Numbers: Claude's choice, moderate.
+## ROAR (Tyrant Sire): enemies on the ground within `r` are FRIGHTENED for `fear` s: they fall back from him and cannot
+##   attack (heavy engines, guns, Sires, the Mother and rooted creatures shrug it off).
+## ACID CLOUD (Venom Sire): a ground cloud on a spot within `range` for `time` s: `dps` to enemies on the ground inside,
+##   x `light` on light units, x `worker` on workers.
+## GALE (Storm Sire): enemy flyers within `r` are blown `push` px away over `push_t` s and staggered `stun` s.
+## MEND (the Mother, stage 1): her creatures within `r` (not herself, not eggs) heal `share` of their health at once.
+## SWARM CALL (stage 2): `n` Raptors burst from her at once; they need no supply and wither after `life` s.
+## QUAKE (stage 3): enemies on the ground within `r` are slowed (x Defs.ACID_SLOW) for `slow` s.
+## HER BITE: from stage 2 it splashes (`splash` px round the target, x `splash_k`); from stage 3 a cone in front of her
+## (`cone_reach` px from her middle, half-angle `cone_deg`, x `cone_k`, at most `cone_n` more).
+const BROOD_SPELLS := {
+	"roar": {"who": "tyrannosaur", "cd": 35.0, "r": 170.0, "fear": 3.0},
+	"acid": {"who": "dilophosaurus", "cd": 25.0, "range": 220.0, "radius": 80.0, "time": 8.0, "dps": 5.0, "light": 1.5, "worker": 2.0, "cast": 0.5},
+	"gale": {"who": "pterodactyl", "cd": 30.0, "r": 220.0, "push": 180.0, "push_t": 0.6, "stun": 1.5},
+	"mend": {"who": "brood_mother", "stage": 0, "cd": 40.0, "r": 220.0, "share": 0.25},
+	"swarm": {"who": "brood_mother", "stage": 1, "cd": 60.0, "n": 6, "life": 25.0},
+	"quake": {"who": "brood_mother", "stage": 2, "cd": 45.0, "r": 240.0, "slow": 5.0},
+}
+const MOTHER_BITE := {"splash": 44.0, "splash_k": 0.5, "cone_reach": 140.0, "cone_deg": 55.0, "cone_k": 0.6, "cone_n": 6}
 const CANISTER := {"range": 150.0, "damage": 18.0, "cooldown": 3.6, "cone": 0.82, "vs_light": 1.5}
 ## Round shot: the ball tears through a line of men past where it lands (bonus against
 ## armour); only a little splash where it hits.

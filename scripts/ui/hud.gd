@@ -2017,6 +2017,7 @@ func _nb_buttons(list: Array, units: Array) -> void:
 						if u.kind == BroodNew.MAW and u.tesla_mode == "deployed":
 							u.cmd_uproot(false), true, "", ""])
 	_nb_research_buttons(list, units)
+	BroodSpells.card(self, list, units)      # the fathers' and the Mother's spells (brood-casters, scripts/brood_spells.gd)
 	# MATURE (YOUNG AND MATURE, the owner 2026-10-29 12:40; scripts/brood_mature.gd): each selected young unit that can
 	# moults into its mature form, paying for itself, as far as the food allows
 	var young := units.filter(func(u: Unit) -> bool: return u.team == game.human and BroodMature.mature_of(u.kind) != "" and BroodNew.on(game, u.team))
@@ -2347,6 +2348,7 @@ const FIXED_KEYS := {"MOVE": "V", "ATTACK": "A", "STOP": "S", "HOLD": "H", "PATR
 	"ARMOUR": "E", "MATCHLOCK": "F", "FLINTLOCK": "F", "CAPLOCK": "F", "BAYONET": "W", "AUTO REFIT": "Q", "POUCH": "T",
 	"LEAD": "Q", "RELEASE": "W", "MOUNT": "T", "DISMOUNT": "T", "RELEASE HORSE": "W", "HARNESS": "Q",
 	"HOLD FIRE": "F", "WIND UP": "W",
+	"ROAR": "E", "ACID CLOUD": "E", "GALE": "E", "MEND": "E", "SWARM CALL": "W", "QUAKE": "Q",      # (brood-casters)
 	"SIDING": "N", "COUPLE": "C", "UNCOUPLE": "U", "CREW OUT": "O", "CREW IN": "I", "PLATES": "E", "SET UP": "D", "BOARD": "G", "THUNDER": "T", "DOCK": "Q", "CARRY": "F"}
 ## Keys the left hand reaches without leaving the group numbers: names only take letters
 ## from here (H for HOLD is the one fixed key outside it).
@@ -3742,7 +3744,7 @@ func _draw_rest(font: Font) -> void:
 		var t: String = {"move": "Tap where to move", "attack": "Tap a target or place to attack-move", "rally": "Tap the rally point",
 			"bombard": "Tap the spot to attack, or drag a line to share out: they keep at it until another order",
 			"cast": "Tap the enemy to lash with the tongue" if controls.cast_spell == "tongue" else ("Tap where to JUMP (up to 5 tiles; up a cliff only with HIGH LEAP, where you can see)" if controls.cast_spell == "jump" else ("Tap where to SCATTER COGS (enemies on the ground in the litter are slowed)" if controls.cast_spell == "scatter" else "Tap where to cast the %s" % {"storm": "storm (it stuns your own units too)",
-				"fog": "fog (shots from or into it miss half the time, yours too)"}.get(controls.cast_spell, controls.cast_spell))),
+				"fog": "fog (shots from or into it miss half the time, yours too)", "acid": "acid cloud (it eats at the enemies on the ground inside)"}.get(controls.cast_spell, controls.cast_spell))),
 			"rally_army": "Tap where new soldiers gather", "rally_worker": "Tap where new workers go to work"}[controls.mode]
 		if Settings.pc():
 			t = t.replace("Tap", "Click") + "  (right-click or Esc cancels)"
@@ -6207,6 +6209,8 @@ func _icon(name: String) -> Texture2D:
 		ic = _icon_file(Defs.icon_for(name))       # (temporary art: Defs.TEMP_ART)
 	if ic == null:
 		ic = CwArt.icon(name)                      # (the Clockwork roster prototype: drawn in code)
+	if ic == null:
+		ic = BroodSpells.icon(name)                # (the Brood's spells, brood-casters: stand-ins drawn in code)
 	_icon_memo[key] = ic
 	return ic
 
