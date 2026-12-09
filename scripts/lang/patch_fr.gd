@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.434": ["Graphismes : la liaison de falaise des Horlogers est désormais une petite tour d'engrenages au lieu d'une barre : un pignon en haut s'engrène dent pour dent avec l'anneau du plateau, un en bas avec l'anneau d'en dessous, en tournant contre eux. Elle monte dans un échafaudage pendant la construction du bâtiment d'en face et se brise, pignon du haut tombé, quand la liaison se rompt."],
 	"0.38.433": ["Correctif : une partie reprise garde aussi l'ouverture de l'ordinateur Couronne là où elle en était (il pouvait recommencer son ordre de construction)."],
 	"0.38.432": ["Correctif : une partie reprise après que le téléphone a mis le jeu en veille ne fait plus recommencer l'ouverture à l'ordinateur Rouage (il posait des Régulateurs et des Ateliers au lieu de refaire son armée). Graphismes : les engrenages des arbres de falaise ont maintenant le même laiton que les anneaux."],
 	"0.38.431": ["Graphismes : la Mère de la Couvée ne se cabre plus en pondant ; elle reste couchée sur son nid et l'œuf apparaît."],

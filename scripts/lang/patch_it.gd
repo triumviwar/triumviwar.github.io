@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.434": ["Grafica: il collegamento di scogliera degli Orologiai ora è una piccola torre di ingranaggi invece di una barra: un ingranaggio in alto ingrana dente per dente con l'anello sull'altura, uno in basso con l'anello di sotto, girando contro di essi. Sale tra le impalcature mentre si costruisce l'edificio dall'altra parte e si spezza, con l'ingranaggio in alto caduto, quando il collegamento si rompe."],
 	"0.38.433": ["Correzione: una partita ripresa mantiene anche l'apertura del computer della Corona dov'era (poteva ricominciare l'ordine di costruzione)."],
 	"0.38.432": ["Correzione: una partita ripresa dopo che il telefono ha messo via il gioco non fa più ricominciare l'apertura al computer Ingranaggio (costruiva Regolatori e Officine invece di rifare l'esercito). Grafica: gli ingranaggi degli alberi di scogliera ora hanno lo stesso ottone degli anelli."],
 	"0.38.431": ["Grafica: la Madre della Covata non si impenna più quando depone un uovo; resta sdraiata sul nido e l'uovo appare."],

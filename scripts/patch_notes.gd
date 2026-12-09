@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.434", "items": [
+		"Art: the Clockwork's cliff link is now a small gear tower instead of a bar: a cog at the top meshes tooth for tooth with the ring on the high ground and a cog at the bottom with the ring below, turning against them. It climbs in scaffolding while the far building goes up, and snaps with its top cog fallen when the link breaks.",
+	]},
 	{"v": "0.38.433", "items": [
 		"Fix: a resumed match also keeps the Crown computer's opening where it was (it could start its build order again).",
 	]},

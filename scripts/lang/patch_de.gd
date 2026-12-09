@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.434": ["Grafik: Die Klippenverbindung der Uhrwerker ist jetzt ein kleiner Zahnradturm statt einer Stange: Ein Zahnrad oben greift Zahn um Zahn in den Ring auf der Anhöhe, eines unten in den Ring darunter, gegenläufig. Während das Gebäude am anderen Ende entsteht, wächst er im Gerüst, und bricht die Verbindung, knickt er ein und das obere Zahnrad fällt."],
 	"0.38.433": ["Fehlerbehebung: Eine fortgesetzte Partie behält auch die Eröffnung des Kronen-Computers bei (er konnte seine Bauordnung neu beginnen)."],
 	"0.38.432": ["Fehlerbehebung: Eine fortgesetzte Partie, nachdem das Handy das Spiel weggelegt hat, lässt den Uhrwerk-Computer nicht mehr seine Eröffnung neu beginnen (er baute Regler und Werkstätten statt seiner Armee). Grafik: Die Zahnräder der Klippenwellen haben jetzt dasselbe Messing wie die Zahnringe."],
 	"0.38.431": ["Grafik: Die Brutmutter bäumt sich beim Eierlegen nicht mehr auf; sie bleibt im Nest liegen, und das Ei erscheint."],
