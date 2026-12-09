@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.428", "items": [
+		"Groundwork: the Horse Breeder's paddock can now show its horses standing in a row, heads up and down by turns (not switched on yet).",
+	]},
 	{"v": "0.38.427", "items": [
 		"Notes: three sprite problems put on the art to-do list (the Grub's and the Tyrant Challenger's diagonal walks, the Pendulum's diagonal swing).",
 	]},

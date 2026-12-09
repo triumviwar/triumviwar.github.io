@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.428": ["Preparação: o curral do Criador de Cavalos agora pode mostrar os cavalos em fila, levantando e abaixando a cabeça (ainda não ligado)."],
 	"0.38.427": ["Notas: três problemas de sprites na lista de arte a fazer (as caminhadas na diagonal da Larva e do Desafiante Tirano, o golpe na diagonal do Pêndulo)."],
 	"0.38.426": ["Arte: os homens treinando no pátio do Quartel (e o boneco de palha e o cavalo de madeira) estão maiores, 0,85 de um soldado real (antes 0,72), parecendo mais com os soldados que saem dele."],
 	"0.38.425": ["Equilíbrio: toda unidade agora acerta construções 60% mais forte, então soldados comuns derrubam construções mais rápido (um Mosqueteiro sozinho derruba uma Prefeitura em menos de 4 minutos, antes 6,5). Unidades de cerco ficaram entre os tempos antigos e os de StarCraft II: Morteiro 55 s (antes 2,5 min), Bruto 32 s, Pai Tirano 39 s, Pais Venenoso e da Tempestade cerca de 1 min, Mãe da Ninhada 47 s, Balista de Mola 55 s, Pêndulo 79 s; o Canhão de Campanha continua com 35 s."],

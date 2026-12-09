@@ -194,6 +194,7 @@ var horses: Array[Sprite2D] = []
 var pad_state := ""
 var _pad_c := Vector2.ZERO
 var _pad_r := Vector2.ONE
+var _pad_line := Vector2.ZERO      # (lined up) half the row: the horses stand from centre - this to centre + this
 var _h_pos := PackedVector2Array()
 var _h_goal := PackedVector2Array()
 var _h_mode := PackedInt32Array()      # 0 standing, 1 walking, 2 grazing
@@ -299,8 +300,9 @@ func show(state: String) -> void:
 			if ps != "":
 				_pad_c = PADDOCK_ART["states"][ps]["centre"]
 				_pad_r = PADDOCK_ART["states"][ps]["radius"]
+				_pad_line = PADDOCK_ART["states"][ps].get("line", Vector2.ZERO)
 				for i in horses.size():
-					_h_pos[i] = _in_paddock(0.8)
+					_h_pos[i] = _slot(i) if _lined() else _in_paddock(0.8)
 					_h_goal[i] = _h_pos[i]
 					_h_mode[i] = 0
 					_h_wait[i] = rng.randf_range(0.0, 2.0)
@@ -673,7 +675,7 @@ func _show_horses() -> void:
 				_h_mode[i] = 0
 			elif pad_state != "":
 				# (breeder-horses: a horse that comes in stands apart from the others already there)
-				_h_pos[i] = _goal_for(i)
+				_h_pos[i] = _slot(i) if _lined() else _goal_for(i)
 				_h_goal[i] = _h_pos[i]
 				_h_mode[i] = 0
 				_place_horse(i, true)
@@ -693,6 +695,18 @@ func _paddock(delta: float) -> void:
 	var spd := float(PADDOCK_ART["speed"])
 	for i in horses.size():
 		if not horses[i].visible:
+			continue
+		if _lined():
+			# LINED UP (owner 2026-12-09): each stands on its own place in the row, head up or head down by turns
+			_h_pos[i] = _slot(i)
+			_h_wait[i] -= delta
+			if _h_wait[i] <= 0.0:
+				_h_mode[i] = 0 if _h_mode[i] == 2 else 2
+				_h_wait[i] = rng.randf_range(PADDOCK_ART["rest"].x, PADDOCK_ART["rest"].y)
+				_h_f[i] = 0.0
+			if _h_mode[i] == 2:
+				_h_f[i] += delta * float(PADDOCK_ART["graze_fps"])
+			_place_horse(i, false)
 			continue
 		if not busy:
 			# idle: it stands still where it is
@@ -735,6 +749,20 @@ func _paddock(delta: float) -> void:
 				b.move_child(horses[by_y[j]], slots[j])
 
 
+## The horses stand in a row (the paddock's "line"), not walking about.
+func _lined() -> bool:
+	return _pad_line != Vector2.ZERO
+
+
+## Horse i's place in the row: the first ones in the middle, the rest to either side.
+const LINE_ORDER := [2, 1, 3, 0, 4]
+func _slot(i: int) -> Vector2:
+	var n := int(PADDOCK_ART["max"])
+	var k: int = LINE_ORDER[i] if i < LINE_ORDER.size() and n == 5 else i
+	var t := (float(k) / float(maxi(n - 1, 1))) * 2.0 - 1.0
+	return _pad_c + _pad_line * t
+
+
 ## Somewhere to walk to: inside the paddock, not where the other horse is going.
 func _goal_for(i: int) -> Vector2:
 	var p := _in_paddock(0.9)
@@ -756,6 +784,8 @@ func _place_horse(i: int, still: bool) -> void:
 	var anim := 1 if mode == 1 else (2 if mode == 2 else 0)
 	var key := _h_key[i]
 	var o := key % 8 if key >= 0 else (2 if rng.randf() < 0.5 else 6)      # (first: side on)
+	if _lined():
+		o = int(PADDOCK_ART.get("face", 3))      # (lined up: all face the same way)
 	if mode == 1:
 		var v := _h_goal[i] - _h_pos[i]
 		if v.length_squared() > 0.01:
