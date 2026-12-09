@@ -68,7 +68,7 @@ def main():
     s = s.crop(s.getbbox())
     k = SHAFT_W / float(s.width)
     s.resize((SHAFT_W, max(1, round(s.height * k))), Image.LANCZOS).save(os.path.join(out, "link_shaft.png"))
-    print("wrote link_gear_0..3 and link_shaft")
+    print("wrote link_gear_0..3 and link_shaft; now run tools/clockwork/match_link_brass.py (the rings' brass)")
 
 
 if __name__ == "__main__":

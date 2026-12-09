@@ -1,4 +1,5 @@
 # Patch notes in German: <version>#<item> ;; text (items in the order of scripts/patch_notes.gd)
+0.38.432#0 ;; Fehlerbehebung: Eine fortgesetzte Partie, nachdem das Handy das Spiel weggelegt hat, lässt den Uhrwerk-Computer nicht mehr seine Eröffnung neu beginnen (er baute Regler und Werkstätten statt seiner Armee). Grafik: Die Zahnräder der Klippenwellen haben jetzt dasselbe Messing wie die Zahnringe.
 0.38.431#0 ;; Grafik: Die Brutmutter bäumt sich beim Eierlegen nicht mehr auf; sie bleibt im Nest liegen, und das Ei erscheint.
 0.38.430#0 ;; Notizen: Die Legehaltung der Brutmutter steht auf der Kunst-Aufgabenliste, um neu gezeichnet zu werden.
 0.38.429#0 ;; Grafik: Die Pferde der Pferdezucht sind größer (0,85 eines echten Pferdes, vorher 0,42) und stehen in einer diagonalen Reihe nach Südosten, heben und senken abwechselnd den Kopf, statt herumzulaufen.

@@ -211,6 +211,8 @@ static func capture(game: Game, cfg: Dictionary, replay := false) -> Dictionary:
 		d["ai"].append({"team": ai.team, "walled": ai._walled, "attack_at": ai._attack_at, "strategy": ai.strategy,
 			"failed": ai._failed, "regroup": ai._regroup_until, "opening": ai.opening,
 			"opt": {"picks": ai.opt.picks, "switched": ai.opt.switched.keys()} if ai.opt != null else {}})
+		if ai.has_method("bo_state"):
+			d["ai"][-1]["bo"] = ai.bo_state()        # (the Clockwork's written opening: where it got to, so a resumed match goes on)
 	var bids := {}            # (a campaign mission: each saved building's number, for the mission's lists)
 	for b in game.buildings:
 		if b.dead:
@@ -878,6 +880,10 @@ static func restore(game: Game, d: Dictionary) -> void:
 				ai._failed = int(a.get("failed", 0))
 				ai._regroup_until = float(a.get("regroup", 0.0))
 				ai.opening = String(a.get("opening", ai.opening))
+				# (the owner's game 2026-12-09: the phone put the game away at 11:38 and the resumed Clockwork computer began
+				# its whole opening build again at 73 supply, laying Regulators and Light Works instead of an army)
+				if a.get("bo") is Dictionary and ai.has_method("bo_restore"):
+					ai.bo_restore(a["bo"])
 				var od: Dictionary = a.get("opt", {}) if a.get("opt") is Dictionary else {}
 				if ai.opt != null and not od.is_empty():
 					# (OPTIMAL: the build it plays and the stages it switched in, so a loaded game does not pick again)

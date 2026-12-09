@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.432": ["Correção: uma partida retomada depois que o celular fechou o jogo não faz mais o computador da Engrenagem recomeçar sua abertura (ele construía Reguladores e Oficinas em vez de refazer o exército). Arte: as engrenagens dos eixos de penhasco agora têm o mesmo latão dos anéis."],
 	"0.38.431": ["Arte: a Mãe da Ninhada não se levanta mais ao botar um ovo; ela fica deitada no ninho e o ovo aparece."],
 	"0.38.430": ["Notas: a pose de botar ovos da Mãe da Ninhada está na lista de arte para ser redesenhada do zero."],
 	"0.38.429": ["Arte: os cavalos do Criador de Cavalos estão maiores (0,85 de um cavalo real, antes 0,42) e ficam numa fila diagonal virados para sudeste, levantando e abaixando a cabeça em vez de andar."],

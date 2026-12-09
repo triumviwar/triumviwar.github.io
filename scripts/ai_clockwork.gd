@@ -949,6 +949,26 @@ func _bo_mass() -> void:
 var _massing := false
 
 
+## The written opening's state for a save (SaveGame.capture): running or over, which steps are done.
+func bo_state() -> Dictionary:
+	return {"on": bo_on, "done": done.duplicate(), "massing": _massing}
+
+
+## A resumed match (SaveGame.restore): an opening build that was over stays over; one under way keeps its done steps.
+func bo_restore(st: Dictionary) -> void:
+	_massing = bool(st.get("massing", _massing))
+	if bool(st.get("on", bo_on)):
+		var dn: Array = st.get("done", [])
+		if dn.size() == done.size():
+			for i in dn.size():
+				done[i] = bool(dn[i])
+		return
+	if bo_on:
+		bo_on = false
+		if scout != null:
+			scout.enabled = difficulty >= 1 and not peaceful
+
+
 func _end_build(why: String) -> void:
 	bo_on = false
 	if scout != null:
