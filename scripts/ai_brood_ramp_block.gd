@@ -41,6 +41,17 @@ static var no_post := not ARGS.has("rampblock:post")      # (no grub waits on th
 static var ready := ARGS.has("rampblock:ready")      # (the turtle grown on the spot as soon as riders are read, before
                                                     # they come: they find a full-health turtle, not a 90-hp cocoon)
 static var keep_on := ARGS.has("rampblock:keep")      # (the turtle's food kept from 3:00 while the grub waits: off, it cost eggs)
+## THE SCOUT (rampblock-scout, the owner's answer 2026-12-09: "a grub should be scouting the base of crown ramp and see
+## the riders coming giving enough time for walling"): while riders are expected, a grub watches the foot of the ENEMY's
+## ramp (its watching grub already there counts); riders seen leaving their main and coming this way WARN it, and the
+## ramp shuts at once, a ride ahead of them (the cocoon grows meanwhile instead of being met at 90 hp).
+static var scout_on := ARGS.has("rampblock:scout")
+static var scout_at := 150.0    # (s) v the Crown its scout goes out from 2:30 (the Horseman rush leaves ~3:30-4:30)
+const SCOUT_LOST_MAX := 3       # scouts lost in a game: no more after this
+const SCOUT_COOL := 45.0        # (s) after a scout is lost, none for this long
+const SCOUT_FLEE := 5.0         # (tiles) an enemy fighter this near: it backs off toward home and comes back
+const WARN_GAIN := 2.0          # (tiles) a rider out of its main that came this much nearer our ramp while seen: coming
+const WARN_EXTRA := 20.0        # (s) a warning lasts the ride (its distance at the rider's pace) and this much more
 const STRONG := 2.0             # its warriors at home worth this many times the riders it sees: no gate (they meet them)
 const WEAK := 1.25              # ... and it shuts only while they are worth less than this many times them
 const ARMY_R := 12.0            # (tiles) enemy fighters that are not riders (an army: muskets, guns) this near the ramp:
@@ -66,11 +77,19 @@ var rider_t := -99.0            # last rider seen near the ramp
 var _next := 0.0
 var n := {"spot": false, "posted": 0, "shut": 0, "reshut": 0, "opened": 0, "no_food": 0, "grub_lost": 0,
 	"turtle_lost": 0, "shut_s": 0.0, "first_shut": -1.0, "riders_in": 0, "riders_out": 0, "open_army": 0, "open_strong": 0,
-	"strong": 0, "pulled": 0}
+	"strong": 0, "pulled": 0, "scout_posted": 0, "scout_lost": 0, "scout_s": 0.0, "watcher_s": 0.0, "warned": 0,
+	"warn_shut": 0, "lead_n": 0, "lead_s": 0.0, "first_warn": -1.0}
 var _last := -1.0
 var _lost_t := -99.0
 var _counted := true
 var said: Array = []
+var scout: Unit = null          # its own grub on watch at the enemy's ramp (null: none, or the watching grub is there)
+var post := Vector2.INF         # its watch post
+var _scout_lost_t := -99.0
+var _scout_back_t := -1.0       # backing off since (-1: on watch)
+var _track := {}                # enemy rider -> [first seen this sighting (s), its distance to our ramp then, last seen]
+var _warned := {}               # enemy rider -> the clock its warning runs out
+var _warn_t := -1.0             # the last warning (for the lead: warning to the riders seen near)
 
 
 func _init(a) -> void:
@@ -132,6 +151,16 @@ func tick(q: Unit) -> void:
 	if turtle == null:
 		_adopt()
 	var riders := _riders()
+	if scout_on:
+		_scout_tick(q, dt)
+		var near_n := riders.size()
+		if near_n > 0 and _warn_t >= 0.0:
+			n["lead_n"] += 1          # (the lead: from the warning to the riders seen near the ramp)
+			n["lead_s"] = float(n["lead_s"]) + game.clock - _warn_t
+			_warn_t = -1.0
+		for u in _warn_tick():
+			if not riders.has(u):
+				riders.append(u)
 	if not riders.is_empty():
 		rider_t = game.clock
 	if is_shut():
@@ -202,6 +231,8 @@ func tick(q: Unit) -> void:
 				ai.held.append(gr)
 				gr.set_meta("ai_gate", true)
 				gr.give({"o": "nb_morph", "k": BroodNew.TURTLE, "p": spot})
+				if _warn_t >= 0.0:
+					n["warn_shut"] += 1
 				_shut_now("riders coming (%d): a grub runs to the ramp to turn into a Mound Turtle and shut it" % riders.size())
 		return
 	if not _post_wanted():
@@ -235,6 +266,192 @@ func tick(q: Unit) -> void:
 			grub.cmd_move(spot)
 	elif grub.order != "hold":
 		grub.cmd_hold()
+
+
+# ------------------------------------------------------------------ the scout (rampblock-scout)
+
+## Its grub on watch at the foot of the enemy's ramp while riders are expected. The Brood's own watching grub there
+## (AIBroodNew._nb_watch_scout, the owner's build) is the scout when it is on watch: no second grub then.
+func _scout_tick(q: Unit, dt: float) -> void:
+	if scout != null and (not is_instance_valid(scout) or scout.dead or scout.kind != "grub"):
+		if is_instance_valid(scout) and scout.dead:
+			n["scout_lost"] += 1
+			_scout_lost_t = game.clock
+			_say("its scout at the enemy's ramp was killed (%d lost)" % int(n["scout_lost"]))
+		_unhold(scout)
+		scout = null
+	if not _scout_wanted():
+		_release_scout()
+		return
+	if post == Vector2.INF and not _find_post(q):
+		return
+	var w = ai._scout
+	if w != null and is_instance_valid(w) and not w.dead and w.kind == "grub" and not ai._watch_flee \
+			and w.position.distance_to(post) < 14.0 * Defs.TILE:
+		n["watcher_s"] = float(n["watcher_s"]) + dt
+		_release_scout()          # (the watching grub is on watch there: it is the scout)
+		return
+	if scout == null:
+		if int(n["scout_lost"]) >= SCOUT_LOST_MAX or game.clock - _scout_lost_t < SCOUT_COOL:
+			return
+		scout = _pick_scout()
+		if scout == null:
+			return
+		ai.held.append(scout)
+		scout.set_meta("ai_gate", true)
+		scout.auto_work = false
+		_scout_back_t = -1.0
+		n["scout_posted"] += 1
+		scout.cmd_move(post)
+		_say("a grub goes to watch the foot of the enemy's ramp for riders")
+		return
+	n["scout_s"] = float(n["scout_s"]) + dt
+	var home: Vector2 = ai._qp(q)
+	var threat := _foe_near(scout.position, SCOUT_FLEE)
+	if threat:
+		if _scout_back_t < 0.0 or scout.order != "move":
+			_scout_back_t = game.clock
+			scout.cmd_move(scout.position + (home - scout.position).normalized() * 9.0 * Defs.TILE)
+		return
+	if _scout_back_t >= 0.0:
+		if game.clock - _scout_back_t < 6.0 and scout.order == "move":
+			return          # (backing off: a moment longer, then back to its post)
+		_scout_back_t = -1.0
+	if scout.position.distance_to(post) > 1.5 * Defs.TILE:
+		if scout.order != "move" or scout.path_goal.distance_to(post) > 2.0 * Defs.TILE:
+			scout.cmd_move(post)
+	elif scout.order != "hold":
+		scout.cmd_hold()
+
+
+## Riders expected: v the Crown from SCOUT_AT, or riders read or seen (any foe). Not once the enemy's main is gone.
+func _scout_wanted() -> bool:
+	if ai._riders_on() or ai.riders_about() or int(ai.riders_n) > 0:
+		return true
+	var foe: int = ai._foe()
+	return foe >= 0 and game.faction_of(foe) == "crown" and game.clock >= scout_at
+
+
+## The watch post: by the road the riders take from the foot of the enemy's ramp toward our ramp (the walk path, about
+## POST_OUT tiles along it), a little to the side of it (a grub sees 6 tiles: they pass within its sight, not over it).
+const POST_OUT := 9.0
+const POST_SIDE := 2.5
+
+
+func _find_post(q: Unit) -> bool:
+	var foe: int = ai._foe()
+	if foe < 0:
+		return false
+	if ai._foot == Vector2.INF:
+		ai._find_foe_foot(foe, q)
+	if ai._foot == Vector2.INF:
+		return false
+	var f: Vector2 = ai._foot
+	var aim: Vector2 = foot if foot != Vector2.INF else ai._qp(q)
+	var at := f
+	var dir: Vector2 = ai._foot_dir
+	var path := game.find_path(f, aim)
+	var walked := 0.0
+	var prev := f
+	for p in path:
+		walked += prev.distance_to(p)
+		if walked >= POST_OUT * Defs.TILE:
+			dir = (p - prev).normalized()
+			at = prev + dir * (POST_OUT * Defs.TILE - (walked - prev.distance_to(p)))
+			break
+		prev = p
+		at = p
+	if dir == Vector2.ZERO:
+		dir = (aim - f).normalized()
+	var side := dir.orthogonal()
+	var hall := (Vector2(game.starts[foe]) + Vector2(2.5, 2.0)) * Defs.TILE
+	if side.dot(hall - at) > 0.0:
+		side = -side          # (the side away from the enemy's main)
+	for k in [POST_SIDE, POST_SIDE * 0.5, 0.0, -POST_SIDE * 0.5, -POST_SIDE]:
+		var p: Vector2 = at + side * float(k) * Defs.TILE
+		var cc := game.cell_of(p)
+		if game.in_map(cc) and game._walkable(cc):
+			post = p
+			_say("its scout's post: by the road from the foot of the enemy's ramp, at %s" % str(cc))
+			return true
+	return false
+
+
+func _pick_scout() -> Unit:
+	var best: Unit = null
+	var bd := INF
+	for u in game.ai_units(ai.team):
+		if u.team != ai.team or u.dead or u.kind != "grub" or u.carrying != 0 or u.cocoon > 0.0 or u.order == "nb_morph" \
+				or u == ai._scout or ai.held.has(u) or u.has_meta("ai_scout") or u.has_meta("ai_gate"):
+			continue
+		var d: float = u.position.distance_squared_to(post)
+		if d < bd:
+			bd = d
+			best = u
+	return best
+
+
+func _release_scout() -> void:
+	if scout == null:
+		return
+	_unhold(scout)
+	if is_instance_valid(scout) and not scout.dead:
+		scout.auto_work = true
+		scout.cmd_stop()
+		ai.idle_worker_job(scout)
+	scout = null
+
+
+## Riders seen (by anything of its own) out of the enemy's main and coming nearer our ramp: warned for the ride and
+## WARN_EXTRA s. Returns the riders it is warned of now (alive; seen or not since).
+func _warn_tick() -> Array:
+	var foe: int = ai._foe()
+	var fst := Vector2.INF
+	var main_r := 22.0 * Defs.TILE
+	if foe >= 0:
+		fst = (Vector2(game.starts[foe]) + Vector2(2.5, 2.0)) * Defs.TILE
+		if ai._foot != Vector2.INF:
+			main_r = minf(main_r, ai._foot.distance_to(fst) + 1.0 * Defs.TILE)
+	var aim: Vector2 = foot if foot != Vector2.INF else spot
+	for u in game.ai_units(ai.team):
+		if u.dead or u.off_field or not game.hostile(u.team, ai.team) or not AIBroodNew.is_rider(u):
+			continue
+		if not game.is_visible_to(ai.team, u.position):
+			continue
+		var d: float = u.position.distance_to(aim)
+		var tr = _track.get(u)
+		if tr == null or game.clock - float(tr[2]) > 5.0:
+			_track[u] = [game.clock, d, game.clock]
+			continue
+		tr[2] = game.clock
+		if fst != Vector2.INF and u.position.distance_to(fst) <= main_r:
+			tr[0] = game.clock          # (still in its own main: no warning yet)
+			tr[1] = d
+			continue
+		if d <= float(tr[1]) - WARN_GAIN * Defs.TILE:
+			var speed := maxf(40.0, float(u.d.get("speed", 112)))
+			var until := game.clock + d / speed + WARN_EXTRA
+			if not _warned.has(u) or float(_warned[u]) < game.clock:
+				n["warned"] += 1
+				if _warn_t < 0.0:
+					_warn_t = game.clock
+				if float(n["first_warn"]) < 0.0:
+					n["first_warn"] = snappedf(game.clock, 0.1)
+				if game.clock - float(n.get("_ws", -99.0)) > 20.0:
+					n["_ws"] = game.clock
+					_say("WARNED: riders out of the enemy's main, coming (%d tiles from the ramp)" % int(d / Defs.TILE))
+			_warned[u] = until
+	var out: Array = []
+	for u in _warned.keys():
+		if not is_instance_valid(u) or u.dead or float(_warned[u]) < game.clock:
+			_warned.erase(u)
+			_track.erase(u)
+			continue
+		out.append(u)
+	for u in _track.keys():
+		if not is_instance_valid(u) or u.dead:
+			_track.erase(u)
+	return out
 
 
 func _shut_now(msg: String) -> void:
@@ -423,6 +640,9 @@ func report() -> Dictionary:
 		if not String(k).begins_with("_"):
 			r[k] = n[k]
 	r["shut_s"] = snappedf(float(n["shut_s"]), 0.1)
+	r["scout_s"] = snappedf(float(n["scout_s"]), 0.1)
+	r["watcher_s"] = snappedf(float(n["watcher_s"]), 0.1)
+	r["lead_s"] = snappedf(float(n["lead_s"]), 0.1)
 	r["cell"] = [cell.x, cell.y]
 	r["said"] = said.slice(0, 40)
 	return r
