@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.442", "items": [
+		"One more redrawn Dragoon picture (standing, seen from behind) saved for review.",
+	]},
 	{"v": "0.38.441", "items": [
 		"New redrawn Dragoon pictures from ChatGPT (south and south-east walk, standing in south-east, east and north-east) and more idle animation sheets saved for review; they go into the game after the owner checks them.",
 	]},

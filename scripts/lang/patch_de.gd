@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.442": ["Ein weiteres neu gezeichnetes Dragonerbild (stehend, von hinten) zur Prüfung gespeichert."],
 	"0.38.441": ["Neue von ChatGPT neu gezeichnete Dragonerbilder (Schritt Süd und Südost, Stand Südost, Ost und Nordost) und weitere Ruhe-Animationsbögen zur Prüfung gespeichert; sie kommen nach der Prüfung ins Spiel."],
 	"0.38.440": ["Das Pferd, das die Pulvermühle dreht, ist größer (etwa mannshoch) und sieht nicht mehr wie ein Pony aus. Neue Ruhe-Animationsbögen von ChatGPT zur Prüfung gespeichert."],
 	"0.38.439": ["Die Computer spähen das ganze Spiel über: Eine schnelle Einheit sieht alle ein bis zwei Minuten nach den gegnerischen Basen, Wachen stehen vor der gegnerischen Expansion, und der Computer rechnet mit dem, was der Gegner seit dem letzten Blick neu aufstellen konnte, nicht nur mit dem zuletzt Gesehenen. Vor einem Angriff schickt er zuerst einen Späher und bricht ab, wenn das Ziel zu gut bewacht ist."],

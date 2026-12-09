@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.442": ["Un'altra immagine del Dragone ridisegnata (fermo, visto da dietro) salvata per la revisione."],
 	"0.38.441": ["Nuove immagini del Dragone ridisegnate da ChatGPT (passo sud e sud-est, fermo a sud-est, est e nord-est) e altri fogli di animazione a riposo salvati per la revisione; entreranno nel gioco dopo il controllo."],
 	"0.38.440": ["Il cavallo che fa girare il Mulino della polvere è più grande (più o meno alto come un uomo), così non sembra più un pony. Nuovi fogli di animazione a riposo di ChatGPT salvati per la revisione."],
 	"0.38.439": ["I computer esplorano per tutta la partita: un'unità veloce controlla le basi nemiche ogni uno o due minuti, delle sentinelle stanno fuori dall'espansione nemica, e il computer conta ciò che il nemico può aver ricostruito dall'ultima occhiata, non solo ciò che ha visto di recente. Prima di un attacco manda prima un esploratore e lo annulla se il bersaglio è troppo ben difeso."],
