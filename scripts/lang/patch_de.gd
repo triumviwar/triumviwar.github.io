@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.421": ["Die Väter und die Mutter der Brut wirken Zauber: das BRÜLLEN des Tyrannenvaters verängstigt Feinde, die SÄUREWOLKE des Giftvaters, die BÖE des Sturmvaters weht Flieger fort; die Mutter erhält HEILEN, dann SCHWARMRUF und einen Flächenbiss in Stufe 2, BEBEN und einen Fächerbiss in Stufe 3. Der Brut-Computer nutzt sie."],
 	"0.38.420": ["Grafik: Der Springer hebt den Arm zum Schuss auf den Boden; der Pulverwagen hat jetzt volle Größe (sein Pferd so groß wie das der Kanone, echte Seitenansicht, Radius 22), die Kampagnenkarren wuchsen mit. Neue ChatGPT-Ruheblätter für Kanone, ihr Pferd und den Mörser (noch nicht im Spiel)."],
 	"0.38.419": ["Balance: Das Pendel trifft Gebäude härter (Gebäudebonus 1,25 → 2): etwa 15 Schaden pro Sekunde an einem Rathaus, nahe an einem Koloss aus StarCraft 2."],
 	"0.38.418": ["Grafik: neue ChatGPT-Blätter für den Springer, der zum Schießen den Arm hebt (fünf Richtungen), und einen Pulverwagen in voller Größe (noch nicht im Spiel)."],

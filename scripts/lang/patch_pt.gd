@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.421": ["Os pais e a Mãe da Ninhada lançam magias: o RUGIDO do Senhor Tirano assusta inimigos, a NUVEM ÁCIDA do Senhor Venenoso, o VENDAVAL do Senhor da Tempestade afasta voadores; a Mãe ganha REMENDAR, depois CHAMADO DO ENXAME e mordida em área no estágio 2, TREMOR e mordida em leque no estágio 3. O computador da Ninhada as usa."],
 	"0.38.420": ["Arte: o Saltador ergue o braço para atirar no chão; a Carroça de Pólvora agora tem tamanho real (o cavalo do tamanho do do canhão, vista lateral de verdade, raio 22), e as carroças da campanha cresceram junto. Novas folhas de parado do ChatGPT para o Canhão, seu cavalo e o Morteiro (ainda fora do jogo)."],
 	"0.38.419": ["Balanceamento: o Pêndulo bate mais forte em prédios (bônus contra prédios de 1,25 para 2): cerca de 15 de dano por segundo numa Prefeitura, perto de um Colosso de StarCraft 2."],
 	"0.38.418": ["Arte: novas folhas do ChatGPT para o Saltador erguendo o braço para atirar (cinco direções) e uma Carroça de Pólvora em tamanho real (ainda fora do jogo)."],

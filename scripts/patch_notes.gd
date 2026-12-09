@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.421", "items": [
+		"Brood fathers and Mother cast spells: the Tyrant Sire's ROAR frightens enemies, the Venom Sire's ACID CLOUD, the Storm Sire's GALE blows flyers away; the Mother gains MEND, then SWARM CALL and a splash bite at stage 2, QUAKE and a sweeping bite at stage 3. The Brood computer casts them.",
+	]},
 	{"v": "0.38.420", "items": [
 		"Art: the Springer raises its arm to shoot at the ground; the Powder Wagon is now full size (its horse as big as the cannon's, a true side view, radius 22), and the campaign carts grew with it. New ChatGPT idle sheets for the Field Cannon, its horse and the Mortar (not in the game yet).",
 	]},

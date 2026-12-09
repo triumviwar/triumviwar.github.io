@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.421": ["I padri e la Madre della Covata lanciano incantesimi: il RUGGITO del Sire Tiranno spaventa i nemici, la NUBE ACIDA del Sire Velenoso, la RAFFICA del Sire della Tempesta allontana i volanti; la Madre ottiene CURA, poi RICHIAMO DELLO SCIAME e un morso ad area allo stadio 2, TERREMOTO e un morso a ventaglio allo stadio 3. Il computer della Covata li usa."],
 	"0.38.420": ["Grafica: il Molla alza il braccio per sparare al suolo; il Carro della polvere è ora a grandezza reale (cavallo grande come quello del cannone, vera vista laterale, raggio 22), i carri della campagna crescono con lui. Nuovi fogli di riposo ChatGPT per il cannone, il suo cavallo e il mortaio (non ancora nel gioco)."],
 	"0.38.419": ["Bilanciamento: il Pendolo colpisce più forte gli edifici (bonus contro edifici da 1,25 a 2): circa 15 danni al secondo su un Municipio, vicino a un Colosso di StarCraft 2."],
 	"0.38.418": ["Grafica: nuovi fogli ChatGPT del Molla che alza il braccio per sparare (cinque direzioni) e di un Carro della polvere a grandezza reale (non ancora nel gioco)."],
