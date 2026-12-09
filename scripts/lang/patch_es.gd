@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.431": ["Arte: la Madre de la Camada ya no se alza al poner un huevo; se queda tumbada en el nido y el huevo aparece."],
 	"0.38.430": ["Notas: la pose de puesta de la Madre de la Camada está en la lista de arte para redibujarla desde cero."],
 	"0.38.429": ["Arte: los caballos del Criador de Caballos son más grandes (0,85 de un caballo real, antes 0,42) y forman una fila diagonal mirando al sureste, subiendo y bajando la cabeza en vez de pasear."],
 	"0.38.428": ["Preparación: el corral del Criador de Caballos ahora puede mostrar los caballos en fila, subiendo y bajando la cabeza (aún no activado)."],

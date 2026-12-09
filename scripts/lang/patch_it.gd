@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.431": ["Grafica: la Madre della Covata non si impenna più quando depone un uovo; resta sdraiata sul nido e l'uovo appare."],
 	"0.38.430": ["Note: la posa di deposizione della Madre della Covata è nella lista dei lavori grafici, da ridisegnare da zero."],
 	"0.38.429": ["Grafica: i cavalli dell'Allevamento sono più grandi (0,85 di un cavallo vero, prima 0,42) e stanno in una fila diagonale rivolti a sud-est, alzando e abbassando la testa a turno invece di girare."],
 	"0.38.428": ["Preparazione: il recinto dell'Allevamento di cavalli ora può mostrare i cavalli in fila, a testa alta e bassa a turno (non ancora attivo)."],

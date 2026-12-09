@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.431": ["Graphismes : la Mère de la Couvée ne se cabre plus en pondant ; elle reste couchée sur son nid et l'œuf apparaît."],
 	"0.38.430": ["Notes : la pose de ponte de la Mère de la Couvée est sur la liste des tâches artistiques, à redessiner de zéro."],
 	"0.38.429": ["Graphismes : les chevaux de l'Élevage sont plus grands (0,85 d'un vrai cheval, contre 0,42) et se tiennent en rang diagonal tournés vers le sud-est, levant et baissant la tête tour à tour au lieu de se promener."],
 	"0.38.428": ["Préparation : l'enclos de l'Élevage de chevaux peut désormais montrer ses chevaux en rang, tête levée ou baissée tour à tour (pas encore activé)."],

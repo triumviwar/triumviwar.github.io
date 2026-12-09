@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.431": ["Grafik: Die Brutmutter bäumt sich beim Eierlegen nicht mehr auf; sie bleibt im Nest liegen, und das Ei erscheint."],
 	"0.38.430": ["Notizen: Die Legehaltung der Brutmutter steht auf der Kunst-Aufgabenliste, um neu gezeichnet zu werden."],
 	"0.38.429": ["Grafik: Die Pferde der Pferdezucht sind größer (0,85 eines echten Pferdes, vorher 0,42) und stehen in einer diagonalen Reihe nach Südosten, heben und senken abwechselnd den Kopf, statt herumzulaufen."],
 	"0.38.428": ["Vorbereitung: Die Koppel der Pferdezucht kann ihre Pferde jetzt in einer Reihe zeigen, abwechselnd mit erhobenem und gesenktem Kopf (noch nicht eingeschaltet)."],

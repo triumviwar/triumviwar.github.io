@@ -23,11 +23,12 @@ strip of the same animation to keep the design).
 After each comes back: import it over the strip (the unit's importer in tools/, same frame size and feet), look at
 it in the animation viewer, and cross the item off here.
 
-4. **Brood Mother laying, the rearing-up pose** (`assets/units/brood_mother/lay_*.png` and its stage 2 and 3 versions, with
-   the glow strips `glow_lay_*`): the owner doesn't like the drawing. Make a NEW one FROM SCRATCH: do NOT attach the
-   current laying strip as a reference (ChatGPT copies what it is shown). Attach only her idle or walk strip so the
-   body, colours and markings match, and describe the laying in words (she crouches low over the nest and lays, the
-   body pulsing, no rearing up unless the owner asks for it). Check every stage's laying strip.
+4. **Brood Mother laying, the rearing-up pose**: DONE WITHOUT CHATGPT (0.38.431, owner 2026-12-09: "the only image I
+   don't like is when she is rearing up the moment she pops an egg; I like when she is just laying down"). Her stage 1
+   laying strip (`assets/units/brood_mother/lay_se.png` and `glow_lay_se.png`) now plays frames 0, 1, 1, 4, 4, 5 of the
+   old strip: the two rearing frames are gone, she stays down and the egg simply appears. Stages 2 and 3 only lift the
+   head a little and were left alone. Only if a real "pop" pose is wanted later: redraw from scratch, without the old
+   strip as a reference.
 
 ## The Naturalist's world map as FIELD NOTES (owner 2026-12-03 10:50: "Good idea... save it for the chatgpt work later") DONE: drawn as the Naturalist's five ink maps (art/campaign/warmap_skins/ink_*), already in the game.
 

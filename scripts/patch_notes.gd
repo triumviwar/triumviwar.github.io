@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.431", "items": [
+		"Art: the Brood Mother no longer rears up when she lays an egg; she stays lying on her nest and the egg appears.",
+	]},
 	{"v": "0.38.430", "items": [
 		"Notes: the Brood Mother's laying pose is on the art to-do list for a redraw from scratch.",
 	]},
