@@ -70,10 +70,27 @@ Now: a 114 x 114 cell, anchor (57, 98), the horse a full horse, east a true side
   this wagon and grow with it. The caged creature still rides at the unit's middle, which on the bigger wagon is between
   the bed and the horse (see Claude's choices).
 
-## Tests run
+## Measured in the game (tools/shot_unit_sizes.gd ids:musketeer,horse,powder_wagon,cannon,cage_cart + unit_sizes_measure.py)
 
-See the report at the end of the job (tools/test_*): Springer arms and compat, Springer timing, the horse, limber, keg,
-powder, reload, hauler, gun crew tests, and the campaign tests that use carts.
+| unit | east: long x tall | top above the feet | south: wide | south-east: wide |
+|---|---|---|---|---|
+| Powder Wagon (was 45 x 51) | 94 x 69 (flag included) | 64 (canopy about 51) | 45 | 90 |
+| Cage cart (the same art) | 94 x 69 | 64 | 45 | 90 |
+| Field Cannon, limbered | 127 x 49 | 49 | 67 | 127 |
+| Horse (riderless) | 47 x 44 | 44 | 21 | 48 |
+| Musketeer | 19 x 34 | 32 | 16 | 15 |
+
+The wagon's own horse is 49 px tall in its strip (the riderless horse 44-46). Picture: `pair_wagon_v_cannon_after.jpg`
+(the size study's pair sheet: Musketeer, horse, wagon, cannon limbered and set, mortar); the numbers in
+`unit_sizes_wagon.tsv`.
+
+## Tests run (all pass)
+
+test_springer_arms, test_springer_compat, test_clockwork_springer_timing, test_horses, test_horse_gate,
+test_horse_leash, test_horse_deliver, test_horse_vanish, test_horse_care, test_limber_gate, test_kegs,
+test_crown_powder, test_reload_command, test_haulers, test_gun_crew_fetch, test_loose_horses, test_breeder_horses,
+test_campaign_a05 (cage carts), test_campaign_d02 (family carts). (Godot aborts on quitting after most of them, exit
+134, after the results are printed: the engine's teardown, not a test failure.)
 
 ## Claude's choices (for the owner to confirm)
 
