@@ -3830,7 +3830,7 @@ func _raid_weigh(piece: Building, party: Array) -> Dictionary:
 	var hp := 0.0
 	for u in party:
 		if u.has_attack() and u.can_hit(piece):
-			dps += maxf(1.0, float(u.d["damage"]) * float(u.d.get("building_bonus", 1.0)) - piece.armor) / maxf(float(u.d["cooldown"]), 0.1)
+			dps += maxf(1.0, float(u.d["damage"]) * float(u.d.get("building_bonus", 1.0)) * Defs.BUILDING_HIT - piece.armor) / maxf(float(u.d["cooldown"]), 0.1)
 		hp += u.hp
 	var menders: Array = []
 	var rep := 0.0
@@ -6699,7 +6699,7 @@ func _siege_sim(piece: Building, ground: Array, flood: PackedByteArray, centre: 
 	for u in ground:
 		if not u.has_attack() or not u.can_hit(piece):
 			continue
-		var dmg := float(u.d["damage"]) * float(u.d.get("building_bonus", 1.0))
+		var dmg := float(u.d["damage"]) * float(u.d.get("building_bonus", 1.0)) * Defs.BUILDING_HIT
 		var wd := maxf(1.0, dmg - arm) / _cycle(u)
 		if u.deploys():
 			wd *= 0.8            # (it has to set up)
@@ -7097,7 +7097,7 @@ func _piece_armor(piece: Building, ground: Array) -> float:
 ## How good a wall-breaker a melee unit is: damage on the piece per second, for the room it
 ## takes at the face, for how long it lasts there (canister shreds light troops).
 func _breaker_value(u: Unit, piece: Building, arm: float) -> float:
-	var dmg := float(u.d["damage"]) * float(u.d.get("building_bonus", 1.0))
+	var dmg := float(u.d["damage"]) * float(u.d.get("building_bonus", 1.0)) * Defs.BUILDING_HIT
 	var wd := maxf(1.0, dmg - arm) / _cycle(u)
 	var side: float = u.radius * 2.0 + 4.0
 	var lasts: float = u.hp / (float(Defs.CANISTER["vs_light"]) if u.has_tag("light") else 1.0)

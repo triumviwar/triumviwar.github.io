@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.425": ["Equilíbrio: toda unidade agora acerta construções 60% mais forte, então soldados comuns derrubam construções mais rápido (um Mosqueteiro sozinho derruba uma Prefeitura em menos de 4 minutos, antes 6,5). Unidades de cerco ficaram entre os tempos antigos e os de StarCraft II: Morteiro 55 s (antes 2,5 min), Bruto 32 s, Pai Tirano 39 s, Pais Venenoso e da Tempestade cerca de 1 min, Mãe da Ninhada 47 s, Balista de Mola 55 s, Pêndulo 79 s; o Canhão de Campanha continua com 35 s."],
 	"0.38.424": ["Ferramentas: um teste que mede quanto tempo cada unidade de cerco leva para derrubar sozinha uma Prefeitura (para comparar com StarCraft II)."],
 	"0.38.423": ["Computador da Ninhada: teste de uma larva que vigia a estrada abaixo da rampa da Coroa e avisa dos cavaleiros, para fechar a rampa a tempo. Mediu pior, por isso fica desligado (rampblock:scout)."],
 	"0.38.422": ["DARDOS ANDORINHA do Relógio (pesquisa no Aviário, precisa da Oficina Pesada): a Balista de Mola carrega uma Andorinha (CARREGAR DARDO) e a lança a até 12 casas; ela explode onde cai, forte contra unidades leves. DARDO AUTOMÁTICO lança em grupos. O computador do Relógio os usa."],

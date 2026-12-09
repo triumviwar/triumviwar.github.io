@@ -5064,7 +5064,7 @@ func _wall_watch(delta: float) -> void:
 	var hack_dps := 0.0
 	var hack_hp := 0.0
 	for h in hackers:
-		hack_dps += maxf(1.0, float(h.d["damage"]) * float(h.d.get("building_bonus", 1.0)) - wall.armor) / maxf(float(h.d["cooldown"]), 0.1)
+		hack_dps += maxf(1.0, float(h.d["damage"]) * float(h.d.get("building_bonus", 1.0)) * Defs.BUILDING_HIT - wall.armor) / maxf(float(h.d["cooldown"]), 0.1)
 		hack_hp += h.hp
 	var shoot_dps := 0.0
 	for o in shooters:

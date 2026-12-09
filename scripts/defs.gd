@@ -1007,14 +1007,14 @@ const UNITS := {
 		"tags": ["armored"],
 		"name": "Field Cannon", "hp": 140, "armor": 1, "speed": 38, "cost": 170, "time": 32.0, "supply": 4,
 		"sight": 8, "range": 430, "min_range": 80, "damage": 32, "splash": 46, "cooldown": 4.5, "aim": 0.6,
-		"radius": 22, "from": "foundry", "building_bonus": 6.25, "faction": "crown", "needs_horse": true,
+		"radius": 22, "from": "foundry", "building_bonus": 3.9, "faction": "crown", "needs_horse": true,
 		"about": "Artillery. Limbered, the horse tows it; unlimber (2.5 s) to fire. Round shot reaches further than it can see: other units must spot for it. Canister also hits flyers. Carries 8 shots; refills near a Mill, Barracks, Town Hall or Powder Wagon.",
 	},
 	"mortar": {
 		"tags": ["armored"],
 		"name": "Mortar", "hp": 120, "armor": 1, "speed": 38, "cost": 145, "cost2": 20, "time": 30.0, "supply": 3,
 		"sight": 8, "range": 352, "min_range": 160, "damage": 30, "splash": 48, "cooldown": 5.0, "aim": 0.6,
-		"radius": 18, "from": "foundry", "building_bonus": 2.25, "ground_only": true, "faction": "crown", "needs_horse": true,
+		"radius": 18, "from": "foundry", "building_bonus": 3.4, "ground_only": true, "faction": "crown", "needs_horse": true,
 		"about": "Siege mortar. Packed it rolls; DEPLOY it (3 s) to fire. It lobs a shell high over men and walls (5 to 11 tiles away) that bursts where it lands: 30 damage over a wide area, friends too. Can't hit flyers. Carries 6 shells; refills near a Mill, Barracks, Town Hall or Powder Wagon.",
 	},
 	"powder_wagon": {
@@ -1126,7 +1126,7 @@ const UNITS := {
 		"tags": ["armored"],
 		"name": "Brute", "hp": 240, "armor": 2, "speed": 56, "cost": 150, "time": 22.0, "supply": 3,
 		"sight": 7, "range": 28, "damage": 26, "cooldown": 1.8, "aim": 0.25, "radius": 24, "from": "",
-		"art_scale": 1.2, "building_bonus": 2.5, "cost2": 20, "faction": "brood",
+		"art_scale": 1.2, "building_bonus": 2.9, "cost2": 20, "faction": "brood",
 		"about": "Huge horned tank. Charges in, knocks enemies back and batters down walls and gates.",
 	},
 	"winder": {
@@ -1201,7 +1201,7 @@ const UNITS := {
 		"tags": ["armored", "massive"],
 		"name": "Pendulum", "hp": 340, "armor": 2, "speed": 46, "cost": 200, "tension": 75, "time": 35.0, "supply": 4,
 		"sight": 8, "range": 32, "damage": 12, "cooldown": 0.76, "aim": 0.35, "radius": 20, "from": "heavy_works",
-		"building_bonus": 2.0, "requires": "escapement", "big_gear": true, "anti_air": true, "faction": "clockwork",
+		"building_bonus": 1.6, "requires": "escapement", "big_gear": true, "anti_air": true, "faction": "clockwork",
 		"art_scale": 1.3,      # (drawn 30% bigger: owner 2026-11-13 "too small currently"; its body radius unchanged)
 		"about": "A tall clock tower on long legs with two arms, each a heavy weight with a crescent blade: they sweep in turn, like scythes, and every blow cuts EVERY enemy in the wide arc in front of it (never your own units), light units hardest. The blades reach up for flyers in the arc too, for three quarters of the blow. Slow and tough. Made at the Heavy Works (once an Escapement works). Costs Tension.",
 	},
@@ -1233,7 +1233,7 @@ const UNITS := {
 		"tags": ["armored"],
 		"name": "Spring Ballista", "hp": 210, "armor": 1, "speed": 34, "cost": 150, "tension": 50, "time": 30.0, "supply": 3,
 		"sight": 9, "range": 300, "min_range": 64, "damage": 45, "cooldown": 7.0, "aim": 0.3, "radius": 24, "from": "heavy_works",
-		"building_bonus": 2.0, "requires": "escapement", "ground_only": true, "faction": "clockwork",
+		"building_bonus": 2.9, "requires": "escapement", "ground_only": true, "faction": "clockwork",
 		"about": "A bolt thrower on cog wheels: its spring fires a giant screw in a straight line that goes THROUGH its target into one or two behind it. Hard on armoured units and buildings, poor against swarms of light units, and it cannot shoot anything closer than 2 tiles or in the air. No set-up: it fires as soon as it stops, and on the move at what is ahead of it, but the spring is wound again only while it stands (a slow reload). One Winder is built in; up to 4 more can BOARD it: each makes it reload and move 10% faster. They push it and crank it, and they can be shot. Made at the Heavy Works (once an Escapement works). Costs Tension.",
 	},
 	# TIER 2 (gear mode; Defs.GREAT_WINDER, scripts/great_winder.gd, docs/great_winder.md): the GREAT WINDER, the owner's
@@ -1373,7 +1373,7 @@ const UNITS := {
 		"tags": ["armored"],
 		"name": "Brood Mother", "hp": 2400, "armor": 1, "speed": 24, "cost": 0, "time": 0.0, "supply": 0,
 		"sight": 10, "range": 50, "damage": 40, "cooldown": 2.4, "aim": 0.5, "radius": 40, "from": "",
-		"building_bonus": 1.2, "faction": "brood", "new_brood": true,
+		"building_bonus": 1.7, "faction": "brood", "new_brood": true,
 		"about": "The heart of the Brood: if she dies, you lose. Only she lays eggs, walking or rooted: every unit hatches from them. Grubs bring her the food. ROOT her for armour and less damage, swamp around her and faster healing; rooted she cannot attack. GROW her (rooted) for more eggs and faster laying; Sires near her and Mound Turtles on new ground make her lay faster too.",
 	},
 	"rootmaw": {
@@ -1390,7 +1390,7 @@ const UNITS := {
 		"tags": ["armored"],
 		"name": "Tyrant Sire", "hp": 1000, "armor": 2, "speed": 64, "cost": 150, "time": 30.0, "supply": 4,
 		"sight": 9, "range": 40, "damage": 42, "cooldown": 1.9, "aim": 0.35, "radius": 30, "from": "brood_mother",
-		"building_bonus": 1.4, "faction": "brood", "new_brood": true, "father": true,
+		"building_bonus": 1.45, "faction": "brood", "new_brood": true, "father": true,
 		"about": "A FATHER, open from the start: rooted on his nest beside the Brood Mother, he breathes on the eggs of his line (Raptors; Brutes from her stage 3) to fertilise them; an egg no father reaches in time hatches as a grub. Only one at a time. A terrible biter, but away from her no Raptors or Brutes are fathered.",
 	},
 	# THE SECOND AND THIRD FATHERS (the owner, 2026-10-29 11:10: the father lines; numbers: Claude's choice, docs/brood_new.md)
@@ -1399,14 +1399,14 @@ const UNITS := {
 		# vs_air 1.5 (owner 2026-12-03): 30 a glob on a flyer, so a Swift (90) falls in 3 and the acid slows it under his pace
 		"name": "Venom Sire", "hp": 650, "armor": 1, "speed": 78, "cost": 200, "cost2": 25, "time": 35.0, "supply": 4,
 		"sight": 9, "range": 140, "damage": 20, "cooldown": 1.6, "aim": 0.4, "radius": 22, "from": "brood_mother",
-		"acid": 4.0, "anti_air": true, "vs_air": 1.5, "building_bonus": 1.2, "faction": "brood", "new_brood": true, "father": true,
+		"acid": 4.0, "anti_air": true, "vs_air": 1.5, "building_bonus": 1.5, "faction": "brood", "new_brood": true, "father": true,
 		"about": "A FATHER, open from the start: rooted on his nest beside the Brood Mother, he fertilises the eggs of his line (Spitters from the start, Mist Toads from her stage 3). Uprooted he walks and SPITS venom from afar (on flyers too), a strong Spitter of his own. Only one at a time.",
 	},
 	"pterodactyl": {
 		"tags": ["armored"],
 		"name": "Storm Sire", "hp": 700, "armor": 1, "speed": 110, "cost": 200, "cost2": 50, "time": 40.0, "supply": 4,
 		"sight": 10, "range": 30, "damage": 30, "cooldown": 1.7, "aim": 0.3, "radius": 26, "from": "brood_mother",
-		"air": true, "anti_air": true, "faction": "brood", "new_brood": true, "father": true,
+		"air": true, "anti_air": true, "building_bonus": 1.25, "faction": "brood", "new_brood": true, "father": true,
 		"about": "A FLYING FATHER, unlocked when the Brood Mother reaches stage 2. Uprooted he flies and DIVES to bite, on the ground and in the air. ROOT: he lands on a nest beside her and fertilises the eggs of his line (Hatchlings, from her stage 2; they MATURE into Storm Challengers at her stage 3); landed he is a ground creature anything can hit. Only one at a time.",
 	},
 	# YOUNG AND MATURE (the owner, 2026-10-29 12:40-14:40; scripts/brood_mature.gd, docs/brood_new.md "Young and mature";
@@ -1824,7 +1824,7 @@ const RESEARCH := {
 		"time": 35.0, "stage": 0, "icon": "nbr_pack_hunt", "speed": {"raptor": 32.0, "tyrant_challenger": 14.0, "tyrannosaur": 11.0},
 		"about": "Raptors, Tyrant Challengers and the Tyrant Sire run faster: a Raptor from 92 to 124 (then it outruns horses), a Tyrant Challenger from 84 to 98, the Tyrant Sire from 64 to 75."},
 	"nb_battering_horns": {"name": "Battering Horns", "label": "BATTERING HORNS", "at": "tyrannosaur", "faction": "brood", "cost": 125, "cost2": 40,
-		"time": 50.0, "stage": 2, "icon": "nbr_battering_horns", "bonus": {"brute": 3.5},
+		"time": 50.0, "stage": 2, "icon": "nbr_battering_horns", "bonus": {"brute": 4.05},
 		"about": "The Brutes' horns grow into rams: they hit buildings, walls and gates harder (x3.5 instead of x2.5)."},
 	"nb_clutch_spitter": {"name": "Bigger Clutch", "label": "BIGGER CLUTCH", "at": "dilophosaurus", "faction": "brood", "cost": 100, "cost2": 15,
 		"time": 40.0, "stage": 0, "icon": "nbr_clutch_spitter", "young": "spitter",
@@ -2105,6 +2105,12 @@ static func is_worker(kind: String) -> bool:
 const BAYONET := {"range": 26.0, "close": 30.0, "damage": 18.0, "cooldown": 1.0, "aim": 0.2,
 	"bonus": {"cannon": 2.0, "spitter": 1.3, "cuirassier": 1.5}}
 const CANNON_SWITCH := 2.5       # limber / unlimber
+## EVERY UNIT HITS BUILDINGS HARDER (the owner, 2026-12-09, after comparing knock-down times with StarCraft II): an enemy
+## unit's blow on a building is x this before the building's armour (Entity.take_damage), so ordinary soldiers break
+## buildings faster too (a Musketeer alone takes a Town Hall in ~4 min, was 6.5). The siege units' building_bonus
+## values were set with it in mind (tools/bench_building_kill.gd times each one against a Town Hall).
+const BUILDING_HIT := 1.6
+
 const MORTAR_SWITCH := 3.0       # deploy / pack
 ## Mortar shell: lobbed high (`arc`: the top of its flight as a share of the distance, at
 ## `speed` px a second along the ground) and bursting where it lands: every ground unit

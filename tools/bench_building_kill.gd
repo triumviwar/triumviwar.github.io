@@ -20,9 +20,9 @@ var faction := "brood"
 
 ## kind: faction. "mother@N" = the Brood Mother at stage N (0, 1, 2).
 const KINDS := {
-	"cannon": "crown", "mortar": "crown", "musketeer": "crown",
-	"brute": "brood", "tyrannosaur": "brood", "dilophosaurus": "brood", "pterodactyl": "brood",
-	"mother@0": "brood", "mother@1": "brood", "mother@2": "brood", "raptor": "brood",
+	"cannon": "crown", "mortar": "crown", "musketeer": "crown", "cuirassier": "crown",
+	"brute": "brood", "tyrannosaur": "brood", "dilophosaurus": "brood", "pterodactyl": "brood", "raptor": "brood",
+	"spitter": "brood", "mother@0": "brood",      # (the Mother last: she stays out by the hall afterwards)
 	"ballista": "clockwork", "pendulum": "clockwork", "clock_soldier": "clockwork",
 }
 

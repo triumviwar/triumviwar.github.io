@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.425": ["Balance: Jede Einheit trifft Gebäude jetzt 60 % stärker, gewöhnliche Soldaten reißen Gebäude also schneller ab (ein Musketier allein schafft ein Rathaus in unter 4 Minuten, vorher 6,5). Belagerungseinheiten liegen zwischen ihren alten Zeiten und StarCraft II: Mörser 55 s (vorher 2,5 min), Bestie 32 s, Tyrannenvater 39 s, Gift- und Sturmvater etwa 1 min, Brutmutter 47 s, Federballiste 55 s, Pendel 79 s; die Feldkanone bleibt bei 35 s."],
 	"0.38.424": ["Werkzeuge: ein Test, der misst, wie lange jede Belagerungseinheit allein braucht, um ein Rathaus zu zerstören (zum Vergleich mit StarCraft II)."],
 	"0.38.423": ["Brut-Computer: Test einer Larve, die die Straße unter der Rampe der Krone beobachtet und vor Reitern warnt, damit die Rampe rechtzeitig geschlossen wird. Schlechter gemessen, daher aus (rampblock:scout)."],
 	"0.38.422": ["Uhrwerk-SEGLERPFEILE (Forschung in der Voliere, braucht die Schwere Werkstatt): die Federballiste lädt einen Segler (PFEIL LADEN) und wirft ihn bis zu 12 Felder; er zerplatzt beim Aufschlag, stark gegen leichte Einheiten. AUTO-PFEIL wirft auf Gruppen. Der Uhrwerk-Computer nutzt sie."],
