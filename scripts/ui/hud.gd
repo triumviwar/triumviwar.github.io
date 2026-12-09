@@ -2401,6 +2401,7 @@ const FIXED_KEYS := {"MOVE": "V", "ATTACK": "A", "STOP": "S", "HOLD": "H", "PATR
 	"LEAD": "Q", "RELEASE": "W", "MOUNT": "T", "DISMOUNT": "T", "RELEASE HORSE": "W", "HARNESS": "Q",
 	"HOLD FIRE": "F", "WIND UP": "W",
 	"ROAR": "E", "ACID CLOUD": "E", "GALE": "E",      # (brood-casters; the Mother's spells: MOTHER_KEYS)
+	"DEVOUR": "Q", "FRENZY": "F",      # (brood-devour: every mature creature's DEVOUR, the Tyrant Challenger's FRENZY)
 	"SIDING": "N", "COUPLE": "C", "UNCOUPLE": "U", "CREW OUT": "O", "CREW IN": "I", "PLATES": "E", "SET UP": "D", "BOARD": "G", "THUNDER": "T", "DOCK": "Q", "CARRY": "F"}
 ## Keys the left hand reaches without leaving the group numbers: names only take letters
 ## from here (H for HOLD is the one fixed key outside it).
@@ -4054,7 +4055,7 @@ func _draw_panel(font: Font) -> void:
 				name = BroodRoot.lure_name((e as Unit).kind)       # (a Sire's lure: he hasn't come yet)
 			if Game.loose_horse(e):
 				name += " (loose)"
-			var tags: Array = (e as Unit).d.get("tags", [])
+			var tags: Array = (e as Unit).tags()
 			if not tags.is_empty():
 				name += "  ·  " + " ".join(tags.map(func(x: String) -> String: return x.capitalize()))
 			info = Defs.short_of((e as Unit).kind, (e as Unit).armoured)      # (the card's one line; the full text: the portrait's tooltip)
@@ -5737,7 +5738,7 @@ func _card_tip(it: Array) -> Dictionary:
 		var al := game.ammo_line(game.human, k, b if b != null and b.kind == "barracks" else null)
 		if al != "":
 			t["stats"] = "%s  ·  %s  ·  %d s  ·  %d supply" % [_cost_text(price[0], price[1]), Loc.t("ammunition:") + " " + Loc.t(al), int(u["time"]), int(u["supply"])]      # (crown-ammo: the powder for his shots)
-		var tg: Array = ["armored"] if arm else u.get("tags", [])
+		var tg: Array = ["armored"] if arm else (Defs.tags_of(k) if Defs.MAT_ARMOR_KINDS.has(k) else u.get("tags", []))
 		# (each piece translated on its own: the whole "[Light] Light line infantry: ..." found no entry and came out half
 		# English in pt/es, playtest 2026-11-21)
 		t["body"] = ("[%s] " % " ".join(tg.map(func(x: String) -> String: return Loc.t(x.capitalize()))) if not tg.is_empty() else "") + Loc.t(Defs.tip(k))
@@ -5813,7 +5814,7 @@ func _entity_tip(e: Entity) -> Dictionary:
 	var st := "%d / %d health" % [int(ceil(e.hp)), int(e.max_hp)]
 	if int(d.get("armor", 0)) > 0:
 		st += "  ·  armour %d" % int(d["armor"])
-	var tg: Array = d.get("tags", [])
+	var tg: Array = (e as Unit).tags() if e is Unit else d.get("tags", [])
 	if not tg.is_empty():
 		st += "  ·  " + " ".join(tg.map(func(x: String) -> String: return x.capitalize()))
 	if e is Building and not (e as Building).built:

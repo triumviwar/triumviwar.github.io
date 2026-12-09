@@ -473,7 +473,7 @@ func _pick(u: Unit, s: Dictionary, charging := false) -> Unit:
 ## nearly dead).
 func _worth(u: Unit, o: Unit) -> float:
 	var frac := o.hp / maxf(1.0, o.max_hp)
-	var tags: Array = o.d.get("tags", [])
+	var tags: Array = Defs.tags_of(o.kind)
 	var heavy := tags.has("armored") or tags.has("massive") or float(o.d["hp"]) >= 300.0
 	var bon := float(u.d.get("bonus", {}).get(o.kind, 1.0))
 	if bon > 1.0:
@@ -504,7 +504,7 @@ func _danger(o: Unit) -> float:
 			continue
 		var w := 1.0 if float(q.d["range"]) < 60.0 else 0.3     # (a gun shoots it wherever it rides: the guard is the blades)
 		w *= clampf(q.hp / 60.0, 0.4, 1.5)          # (two sabre blows kill a Raptor: a light biter is less of an answer)
-		var tags: Array = q.d.get("tags", [])
+		var tags: Array = Defs.tags_of(q.kind)
 		if tags.has("armored") or tags.has("massive"):
 			w = 2.0
 		if float(q.d.get("bonus", {}).get("cuirassier", 1.0)) > 1.0:

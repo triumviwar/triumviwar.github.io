@@ -1413,7 +1413,7 @@ const UNITS := {
 	# numbers: Claude's choice): a young unit MATURES on its card (MATURE) into its mature form, a young Sire (a
 	# CHALLENGER): the Raptor into the TYRANT CHALLENGER, the Spitter into the VENOM CHALLENGER. Never laid.
 	"tyrant_challenger": {
-		"tags": ["light"],
+		"tags": ["armored"],      # (brood-devour, the owner 2026-12-09: every MATURE Brood unit is armoured; the young stay light)
 		"name": "Tyrant Challenger", "hp": 130, "armor": 1, "speed": 84, "cost": 100, "cost2": 10, "time": 18.0, "supply": 2,
 		"sight": 7, "range": 26, "damage": 15, "cooldown": 1.3, "aim": 0.2, "radius": 14, "from": "brood_mother",
 		"building_bonus": 1.3, "faction": "brood", "mature": true, "plain_attack": true,
@@ -1445,7 +1445,7 @@ const UNITS := {
 	# (8.5 a second: a Tyrant Challenger's 8.1), speed 120 (a Skywing's 118). Flying over cliffs and water is its strength,
 	# so its blow is not the strongest; anything that shoots flyers answers it.
 	"storm_challenger": {
-		"tags": ["light"],
+		"tags": ["armored"],      # (brood-devour: mature = armoured)
 		"name": "Storm Challenger", "hp": 150, "armor": 0, "speed": 120, "cost": 150, "cost2": 30, "time": 20.0, "supply": 2,
 		"sight": 9, "range": 28, "damage": 16, "cooldown": 1.2, "aim": 0.33, "radius": 15, "from": "brood_mother",
 		"air": true, "anti_air": true, "plain_attack": true, "faction": "brood", "mature": true,
@@ -2407,6 +2407,18 @@ const BROOD_SPELLS := {
 	"mend": {"who": "brood_mother", "stage": 0, "cd": 40.0, "r": 220.0, "share": 0.25},
 	"swarm": {"who": "brood_mother", "stage": 1, "cd": 60.0, "n": 6, "life": 25.0},
 	"quake": {"who": "brood_mother", "stage": 2, "cd": 45.0, "r": 240.0, "slow": 5.0},
+## DEVOUR (brood-devour, the owner 2026-12-09; scripts/brood_spells.gd): every MATURE creature (the three Challengers, the
+## three Sires, the Brood Mother) eats a BODY lying within `reach` px of its edge (`air_reach` for a flyer: it swoops down
+## and lands on it) and heals `share` x the health the body has left, at most `cap` of its own health. The body is gone
+## (no grub can wrap it, no Missionary raise it). It stands still `eat` s while it eats. Numbers: Claude's choice.
+## FRENZY (the Tyrant Challenger only): it eats a friendly young or Challenger creature beside it (within `reach` px of
+## the two edges; kinds `prey`) and goes into a frenzy: speed + `speed` x the eaten one's health (at most `speed_max`),
+## damage + `dmg` x it (at most `dmg_max`), for `t0` + `t_per` x it s (at most `t_max`). The eaten one is gone, no body.
+	"devour": {"who": ["tyrant_challenger", "venom_challenger", "storm_challenger", "tyrannosaur", "dilophosaurus", "pterodactyl", "brood_mother"],
+		"cd": 20.0, "reach": 64.0, "air_reach": 160.0, "share": 1.5, "cap": 0.35, "eat": 0.8},
+	"frenzy": {"who": "tyrant_challenger", "cd": 30.0, "reach": 40.0, "speed": 0.004, "speed_max": 0.4, "dmg": 0.005,
+		"dmg_max": 0.5, "t0": 5.0, "t_per": 0.03, "t_max": 12.0,
+		"prey": ["raptor", "spitter", "brute", "mist_toad", "tyrant_challenger", "venom_challenger"]},
 }
 const MOTHER_BITE := {"splash": 44.0, "splash_k": 0.5, "cone_reach": 140.0, "cone_deg": 55.0, "cone_k": 0.6, "cone_n": 6}
 const CANISTER := {"range": 150.0, "damage": 18.0, "cooldown": 3.6, "cone": 0.82, "vs_light": 1.5}
@@ -2441,7 +2453,21 @@ const BODY_BLAST := {"combat": 0.0, "body": 10.0}
 
 
 static func has_tag(kind: String, tag: String) -> bool:
-	return UNITS.has(kind) and (UNITS[kind].get("tags", []) as Array).has(tag)
+	return UNITS.has(kind) and tags_of(kind).has(tag)
+
+
+## ARMOUR AS THE SWITCH (brood-devour, the owner 2026-12-09): the Brood's young (Raptors, Spitters, Hatchlings) are
+## light, every MATURE unit is armoured (the Tyrant and Storm Challengers became armoured; the Venom Challenger already
+## was). `matarmor:off` (a measuring switch) puts the two back to light.
+static var mat_armor := not OS.get_cmdline_user_args().has("matarmor:off")
+const MAT_ARMOR_KINDS := ["tyrant_challenger", "storm_challenger"]
+
+
+## A unit kind's tags (UNITS "tags", with the matarmor:off switch applied).
+static func tags_of(kind: String) -> Array:
+	if not mat_armor and MAT_ARMOR_KINDS.has(kind):
+		return ["light"]
+	return UNITS[kind].get("tags", []) if UNITS.has(kind) else []
 
 const ADVANCED := ["barracks", "horse_breeder", "armoury", "foundry", "church", "assembly_works", "engine_hall", "charging_pylon", "capacitor_works", "rail_yard"]
 

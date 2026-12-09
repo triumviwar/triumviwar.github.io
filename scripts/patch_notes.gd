@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"Brood: every mature creature is now ARMOURED (the Tyrant and Storm Challengers were light); the young (Raptors, Spitters, Hatchlings) stay light. DEVOUR (Q): the Challengers, the three Sires and the Brood Mother eat a body beside them and heal (flyers swoop down onto it); the body is gone for grubs and Missionaries. FRENZY (F): the Tyrant Challenger eats one of its own young beside it and runs faster and bites harder for a while, more for a bigger meal. The Brood computer uses both.",
+	]},
 	{"v": "0.38.429", "items": [
 		"Art: the Horse Breeder's horses are bigger (0.85 of a real horse, were 0.42) and stand in a diagonal row facing south-east, raising and lowering their heads by turns instead of walking about.",
 	]},

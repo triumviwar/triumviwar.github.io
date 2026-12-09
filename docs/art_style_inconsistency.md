@@ -910,3 +910,11 @@ Painted by ChatGPT, put together in code:
   forked tail), both in flight (SwiftDart node) and lying in the Spring Ballista's bow (SwiftDart.DartMark); its five
   command icons (ab_load_dart, ab_throw_dart, ab_unload_dart, ab_auto_dart, research_swift_dart) are stand-ins drawn by
   CwArt._dart_glyph. The burst reuses the Owl's owl_blast. Three standalone ChatGPT requests are in docs/cw_dart.md.
+
+## DEVOUR and FRENZY (brood-devour, 2026-12-09, docs/brood_devour.md)
+- Two more stand-in icons drawn in code (BroodSpells.icon): ab_bs_devour (open jaws over a bone) and ab_bs_frenzy (a red
+  eye with speed streaks). A painted pair at assets/icons/brood/ab_bs_devour.png / ab_bs_frenzy.png replaces them.
+- No eating strip: a creature that DEVOURs just stands still 0.8 s over the body with a red acid splash and a puff where
+  the body was (the torn-body puff); a flyer jumps straight down onto the body. An "eat" strip (head down, tearing) per
+  creature would read far better. A FRENZY is shown only as a pulsing red tint of the Tyrant Challenger's sprite
+  (self_modulate) and a red splash where the eaten one stood.

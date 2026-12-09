@@ -489,7 +489,7 @@ func _gunpick(u: Unit) -> void:
 			continue
 		var s := 0.0
 		if u.kind == "cannon":
-			var arm: bool = e.armor >= 1.0 if _foe_f == "brood" else (e.d.get("tags", []) as Array).has("armored")
+			var arm: bool = e.armor >= 1.0 if _foe_f == "brood" else e.has_tag("armored")
 			s = 1.0 + (1.2 if arm else 0.0) + (0.8 if e.kind == "brute" else 0.0)
 			# (the ball tears through the line behind it)
 			var dir: Vector2 = (e.position - u.position).normalized()
