@@ -44,7 +44,8 @@ static var keep_on := ARGS.has("rampblock:keep")      # (the turtle's food kept 
 ## THE SCOUT (rampblock-scout, the owner's answer 2026-12-09: "a grub should be scouting the base of crown ramp and see
 ## the riders coming giving enough time for walling"): while riders are expected, a grub watches the foot of the ENEMY's
 ## ramp (its watching grub already there counts); riders seen leaving their main and coming this way WARN it, and the
-## ramp shuts at once, a ride ahead of them (the cocoon grows meanwhile instead of being met at 90 hp).
+## ramp shuts at once, a ride ahead of them (the cocoon grows meanwhile instead of being met at 90 hp). OFF (measured
+## clearly worse: the scout dies every game, the warning shuts the Brood in too often; docs/brood_ramp_block.md section 7).
 static var scout_on := ARGS.has("rampblock:scout")
 static var scout_at := 150.0    # (s) v the Crown its scout goes out from 2:30 (the Horseman rush leaves ~3:30-4:30)
 static var late := ARGS.has("rampblock:late")      # (the warning only sends a grub to stand by on the gate spot; it shuts
