@@ -138,7 +138,7 @@ log of the Brood's score over the enemy's.
 
 ## 5. Tests and pictures
 
-- `tools/test_brood_ramp_block.gd` (`godot --headless --fixed-fps 30 --script res://tools/test_brood_ramp_block.gd`):
+- `tools/test_brood_ramp_block.gd` (`godot --headless --fixed-fps 30 --script res://tools/test_brood_ramp_block.gd`; since rampblock-scout also [scout] a grub watches the Crown's road, [warn] riders leaving are warned of, the ramp shuts 10+ s before they reach it, they find a grown cocoon, none gets up, [lost] a lost scout is counted and not replaced at once):
   [spot] the gate spot is found; [post] a grub waits on it; [shut] riders come: the grub turns into a turtle and the 9
   cells are solid; [blocked] riders sent to the Mother don't get onto the main; [pocket] the shut main is no pocket;
   [open] riders gone, a Raptor sent out: the turtle gets up and the Raptor gets out; the turtle stands by its spot;
@@ -178,3 +178,97 @@ log of the Brood's score over the enemy's.
 8. **The two engine fixes are on for everyone** (no pushing across a cliff, no squeezing through an enemy's rooted creature).
    Both are rules any wall needs; a unit shut in by enemy creatures now has to break one to get out.
 9. **Only Normal and up, skirmish only**; Easy never walls.
+
+
+## 7. The scout at the Crown's ramp (job rampblock-scout, 2026-12-09)
+
+The owner's answer to the weak cocoon (2026-12-09): no tougher cocoon; "a grub should be scouting the base of crown ramp
+and see the riders coming giving enough time for walling."
+
+### What was built (all behind switches, OFF by default)
+
+- **`rampblock:scout`** (with `rampblock:on`): while riders are expected (v the Crown from 2:30, or once riders are read or
+  seen against anyone) a grub WATCHES the road below the enemy's ramp: its post is 9 tiles along the walking path from
+  the foot of the enemy's ramp toward ours, 2.5 tiles to the side away from the enemy's main (a grub sees 6 tiles, so
+  riders pass inside its sight). The Brood's own watching grub (the owner's build, `_nb_watch_scout`) counts as the scout
+  when it is on watch there: no second grub then. An enemy fighter within 5 tiles: it backs off 9 tiles toward home,
+  then comes back. Killed: a new one after 45 s, at most 3 lost a game.
+- **THE WARNING**: any rider its side sees (fog rules: only what it sees) that has left the enemy's main and come 2 tiles
+  nearer our ramp while seen is "coming"; the warning lasts its ride at its pace plus 20 s. The warned riders count as
+  riders at the ramp: the nearest grub in the main runs to the gate spot and turns into the turtle at once, a ride ahead
+  (the old trigger was riders within 40 tiles of our ramp).
+- **`rampblock:late`**: the warning only sends a grub to STAND BY on the gate spot; it shuts when the warned riders are
+  20 s away (a cocoon's head start: 90 + 20 hp a second) or seen near.
+- **`rampblock:watch`**: the scout is posted but its warnings never shut anything (what the scout alone costs).
+
+The staged test (Greenhold, 4 Horsemen leaving the Crown's main for the Mother): warned 21 s before they reached the ramp's
+foot, the ramp shut at the warning, the riders found a 450-hp cocoon (not 90), none got up.
+
+### Measured (0.38.419, the same seeds in every arm)
+
+Hard OPTIMAL Brood to 10:00 on the six parity maps, the Brood on spot A and B in turn: 12 games v the Crown OPTIMAL, 6 v
+the harass practice player (a Crown that raids the workers like a person, docs/bench_harass.md). Every arm was played on
+this version again (the old data was from before the fog rules). Data `docs/brood_ramp_block/scout_data/`, tables
+`python3 tools/study/brood_ramp_block.py table <arm> --fresh`.
+
+| arm, against | the Brood's g, arm minus off | better / worse | won or led (off / arm) | grubs lost to riders (off / arm) | income 8:00, arm / off |
+|---|---|---|---|---|---|
+| nearest grub runs (`on`), Crown | +0.01 (t 0.3) | 5 / 3 | 3 / 1 | 62 / 60 | 1.03 |
+| nearest grub runs (`on`), harass | +0.08 (t 0.8) | 3 / 2 | 6 / 5 | 25 / 23 | 0.97 |
+| scout + shut on the warning (`scout`), Crown | -0.40 (t -5.8) | 1 / 11 | 3 / 0 | 62 / 100 | 0.78 |
+| scout + shut on the warning, harass | -0.47 (t -5.0) | 0 / 6 | 6 / 3 | 25 / 43 | 0.83 |
+| scout + stand by, shut late (`late`), Crown | -0.30 (t -3.0) | 1 / 8 | 3 / 0 | 62 / 88 | 0.77 |
+| scout + stand by, shut late, harass | -0.65 (t -5.2) | 0 / 6 | 6 / 2 | 25 / 40 | 0.76 |
+| scout only, never shuts (`watch`), Crown | -0.17 (t -2.3) | 3 / 9 | 3 / 0 | 62 / 97 | 0.84 |
+
+| scout + stand by, shut late (`late`), Clockwork (4) | -0.04 (t -0.1) | 2 / 2 | 0 / 0 | 0 / 0 | 1.04 |
+| scout + stand by, shut late (`late`), Brood mirror (4, both Broods with it) | +0.13 (t 1.1) | 2 / 0 | 0 / 1 | 0 / 0 | 1.00 |
+
+What happened in the games:
+
+- **The scout always dies.** Against the Crown computer 36 of 36 scouts were killed (3 a game, the cap, mostly by 6:00);
+  against the harass player 18 of 18. The Crown computer hunts a lone scout at its base (scout-deny, 0.38.62) and its
+  Horsemen ride straight over the road the scout watches; a grub (68 speed, 46 hp) can't outrun a rider (112). The extra
+  grubs lost to riders in the scout arms (+35 to +38 against the Crown) are almost exactly those 36 scouts.
+- **That alone costs more than the wall saves.** The scout that never shuts (`watch`) already leaves the Brood 16% poorer
+  at 8:00: three grubs lost between 3:00 and 6:00, plus a grub off work while it watches, compound.
+- **The warning works, but shuts too often.** 175 warnings in 12 games v the Crown; with them the ramp shut from about
+  4:10 (was 7:30) and stood shut 105 s a game (was 22 s), 3 to 9 times a game, while the Crown's riders mostly went for
+  the natural and the new ground, not up the ramp. No rider was ever inside when it shut. Standing by instead of shutting
+  (`late`) shut no less often (the riders do come within 20 s of the ramp; they ride on to the natural).
+- **The Brood's warriors were enough anyway** 120 to 145 times (the existing rule: no shut while its home army is worth
+  1.25 times the riders): against the computer's riders the main seldom needs a wall.
+
+- **Against the Clockwork and in the mirror nothing happens**: no riders, so no scout goes out (one grub posted once in 8
+  games) and nothing shuts; the small differences are the noise of the same seeds played twice. (One error line in the
+  harass `off` game g21, `ai_expand_wall.gd:472` "previously freed instance", is the Crown computer's and not from this
+  job.)
+
+### Verdict
+
+- **Leave it OFF.** No form of the scout helps the Brood against the Crown computer or the harass player; every one is
+  clearly worse (t -2.3 to -5.8), because a grub on the enemy's road is a dead grub and the warning shuts the Brood in
+  for nothing more often than it shuts a raid out. The plain ramp block (`rampblock:on`, the nearest grub runs when riders
+  are seen within 40 tiles) is still a wash (+0.01 v the Crown, +0.08 v the harass player).
+- Kept in the code for the owner to try: `-- rampblock:on rampblock:scout` (or `+ rampblock:late`). Against a human whose
+  riders do ride up into the main it may still be worth trying in his own games.
+- What might make a scout pay (not built): a scout that sees without standing on the road (a Brood flyer high over it, or a
+  rooted creature with long sight off the path), or a warning only for riders already past our natural.
+
+### Tests
+
+`tools/test_brood_ramp_block.gd`: all 20 pass (the 14 old + [scout], [warn] x4, [lost]). `tools/test_ai_brood`: 13 pass.
+`tools/test_ai_fog`: its "no order at an unseen enemy" check failed once (Crown v Crown, where the ramp block never runs)
+and passed on three more runs, with this branch and with main's ramp block: flaky, not from this job.
+
+### Claude's choices (for the owner to confirm)
+
+10. **The post is by the road, not at the foot itself**: 9 tiles along the path from the foot of the Crown's ramp, to the
+    side; at the foot (as the watching grub stands) it saw riders only after they had turned away (first test: warned 7 s
+    before they arrived).
+11. **"Coming" = out of their main and 2 tiles nearer our ramp while seen**; riders at a picket before their own base,
+    standing, warn nothing.
+12. **At most 3 scouts lost a game, 45 s between them**; the watching grub, when on watch, is the scout (no second grub).
+13. **The warned riders count like riders at the ramp for every other rule** (its warriors at home weigh against them; an
+    enemy army at the ramp still opens it).
+14. **Default unchanged: OFF**, for all of it (measured clearly worse, not flipped).

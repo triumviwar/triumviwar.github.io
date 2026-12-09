@@ -156,7 +156,7 @@ def run_one(g, out, end, data, extra=None):
         return tag + " (had)"
     d = os.path.join(out, tag)
     os.makedirs(d, exist_ok=True)
-    spec = ",".join("%s/%s/%d" % s for s in slots)
+    spec = ",".join("/".join(str(x) for x in s) for s in slots)      # (a 4th part: the slot's level or benchmark player)
     cmd = ["timeout", str(TIMEOUT), "godot", "--headless", "--fixed-fps", "30", "--path", RUN_ROOT, "--script",
            "res://tools/qa_match.gd", "--", "map:" + m, "seed:%d" % seed, "end:%d" % end, "out:" + d, "slots:" + spec] + EXTRA + (extra or [])
     with open(os.path.join(d, "run.out"), "wb") as f:
