@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.436", "items": [
+		"Interface: the horses in the top bar are no longer shown as a resource. The pill appears only while you have idle horses (no rider, not hitched, not kept for a recruit, not led) and counts just those.",
+	]},
 	{"v": "0.38.435", "items": [
 		"Brood: every mature creature is now armoured (the Tyrant and Storm Challengers were light); the young stay light. DEVOUR (Q): the Challengers, the three Sires and the Brood Mother eat a body beside them and heal; the body is gone for grubs and Missionaries. FRENZY (F): the Tyrant Challenger eats one of its own young beside it and runs faster and bites harder for a while, more for a bigger meal. The Brood computer uses both.",
 	]},
