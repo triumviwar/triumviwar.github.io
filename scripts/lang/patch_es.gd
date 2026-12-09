@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.443": ["El Dragón ya mira hacia donde debe: nueva caminata sur y sureste y nuevas imágenes quieto en sureste, este, noreste y norte (el jinete miraba al jugador aunque el caballo se diera la vuelta)."],
 	"0.38.442": ["Una imagen más del Dragón redibujada (quieto, visto de espaldas) guardada para revisión."],
 	"0.38.441": ["Nuevas imágenes redibujadas del Dragón por ChatGPT (caminata sur y sureste, quieto en sureste, este y noreste) y más hojas de animación en reposo guardadas para revisión; entran al juego cuando el dueño las revise."],
 	"0.38.440": ["El caballo que mueve el Molino de Pólvora es más grande (más o menos de la altura de un hombre), así que ya no parece un poni. Nuevas hojas de animación en reposo de ChatGPT guardadas para revisión."],
