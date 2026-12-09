@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.999": ["Las computadoras (Normal o más) exploran toda la partida, no solo la apertura: una unidad rápida o barata mira las bases, expansiones y el ejército del enemigo más o menos cada minuto (retrocediendo de lo que puede alcanzarla), y vigías esperan fuera de la natural del enemigo y en el camino a su propia base. Antes de un avance o un contraataque calculan el ejército enemigo como lo que han visto más lo que puede haber rehecho desde su última mirada a su base, mandan una mirada por delante y cancelan el avance (o lo desvían a una base apartada) cuando la mirada ve demasiado (interruptores scoutmid:off, reckon:off, lookfirst:off)."],
 	"0.38.433": ["Corrección: una partida reanudada también mantiene la apertura del ordenador de la Corona donde estaba (podía empezar otra vez su orden de construcción)."],
 	"0.38.432": ["Corrección: una partida reanudada después de que el móvil cerrara el juego ya no hace que el ordenador del Engranaje empiece otra vez su apertura (construía Reguladores y Talleres en vez de rehacer su ejército). Arte: los engranajes de los ejes de acantilado tienen ahora el mismo latón que los anillos."],
 	"0.38.431": ["Arte: la Madre de la Camada ya no se alza al poner un huevo; se queda tumbada en el nido y el huevo aparece."],

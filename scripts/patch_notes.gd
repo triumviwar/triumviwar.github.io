@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"Computers (Normal and up) scout through the whole game, not only the opening: a fast or cheap unit looks at the enemy's bases, expansions and army every minute or so (backing off from what can catch it), and watchers stand outside the enemy's natural and on the way into their own base. Before a push or a counter-attack they reckon the enemy's army as what they have seen plus what it can have rebuilt since their last look at its base, send a look ahead, and call the push off (or turn it on an outlying hall) when the look sees too much (switches scoutmid:off, reckon:off, lookfirst:off).",
+	]},
 	{"v": "0.38.433", "items": [
 		"Fix: a resumed match also keeps the Crown computer's opening where it was (it could start its build order again).",
 	]},

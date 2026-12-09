@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.999": ["Computadores (Normal ou mais) exploram o jogo todo, não só a abertura: uma unidade rápida ou barata olha as bases, expansões e o exército do inimigo mais ou menos a cada minuto (recuando do que pode alcançá-la), e vigias ficam fora da natural do inimigo e no caminho para a própria base. Antes de um avanço ou contra-ataque eles calculam o exército inimigo como o que já viram mais o que ele pode ter refeito desde a última olhada na base, mandam uma olhada à frente e cancelam o avanço (ou o desviam para uma base afastada) quando a olhada vê demais (chaves scoutmid:off, reckon:off, lookfirst:off)."],
 	"0.38.433": ["Correção: uma partida retomada também mantém a abertura do computador da Coroa onde estava (ele podia recomeçar a ordem de construção)."],
 	"0.38.432": ["Correção: uma partida retomada depois que o celular fechou o jogo não faz mais o computador da Engrenagem recomeçar sua abertura (ele construía Reguladores e Oficinas em vez de refazer o exército). Arte: as engrenagens dos eixos de penhasco agora têm o mesmo latão dos anéis."],
 	"0.38.431": ["Arte: a Mãe da Ninhada não se levanta mais ao botar um ovo; ela fica deitada no ninho e o ovo aparece."],
