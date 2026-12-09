@@ -187,9 +187,70 @@ Run on the branch at the end (with the links on, the default):
 
 ## 8. Where it lives in the code
 
-- scripts/gear_links.gd, class GearLinks: the shaft site (site, from the height map, cached a match), reaches and ring_reaches, far_draw, bonus_for, and the stand-in drawing (draw_shaft).
+- scripts/gear_links.gd, class GearLinks: the shaft site (site, from the height map, cached a match), reaches and ring_reaches, far_draw, bonus_for, and the drawing: THE GEAR TOWER (since 2026-12-09, section 9: cogs() places and turns the two cogs on the rings, draw_shaft draws every state, _tower / _frame / _foot / _cap / _scaffold the code-drawn tower, _load_art the painted pieces).
 - scripts/gear.gd, class GearNet: solve builds the shafts (_solve_shafts: built, rising, port, broken) and adds a built shaft as a mesh; towers_of counts each network's Clocktowers; link_bonus and towers_with; speed_mult multiplies the bonus; _spin turns a linked network faster and a ring hung through a shaft; candidate and shaft_link let a building link through a shaft; nets_joined, towers_joined and link_note for the ghost; _draw_shafts, _draw_ghost_shaft and _draw_top_links draw it.
 - scripts/gear_econ.gd: the efficiency leaves the bonus out; card_text and card_info say it.
 - scripts/defs.gd: Defs.gear_links and Defs.GEAR_LINK (step, max, teeth, reach, broken_t).
 - scripts/main.gd and scripts/net/net_lobby.gd: the match's cfg "gear_links".
 - scripts/ai_cw_links.gd, AICwLinks, called from AIClockwork._build_up.
+
+## 9. The gear tower (job gear-link-tower, 2026-12-09)
+
+The owner (2026-12-09): the cliff link "is too simple, just a bar. Maybe a tower should be better. The cogs should meet the teeth, so maybe a cog on top of the tower and one at the bottom, and the cog size to match the teeth of the other". Only the drawing changed: the shaft site, the reach, the rules and the bonus are as before.
+
+### What it looks like
+
+- **The tower** stands STRAIGHT UP from the bottom cog's hub, like a mine's winding tower: two iron rails (the left one lit, the right one in shadow), alternating cross braces, rungs every 13 px with brass rivets, the brass drive shaft up the middle with collars that slide as it turns, a riveted iron plinth at the foot, a shadow on the ground to the lower right. It tapers (25 px wide at the foot, 17 at the crown) and stands at least 46 px over the bottom cog's hub and 20 px over the top cog's, with an iron **gearbox** and a brass dome on its crown. When the top cog is not right above the bottom one (most crossings are diagonal), a low lattice **arm** runs across from the crown to over the top cog, a second gearbox at its end, and a brass **drop shaft** in an iron sleeve goes down into the top cog's hub bearing. So each flat cog sits on an upright shaft, as a flat gear must, and the tower always reads as a tower (GearLinks._path).
+- **The two cogs** lie flat on the ground, one at each end, and the tower is drawn over them (it stands; they lie). They are not new art: they are the painted gear rings themselves (GearArt's "idler" kind, the same tooth strip as every ring, at Defs.GEAR "pitch" 25 px a tooth), with Defs.GEAR_LINK "teeth" 9 teeth, so their teeth are exactly the rings' teeth in size, shape and brass.
+- **States**: built (turning); rising (the building at the other end is a site: the tower climbs to its build progress inside a wooden scaffold, the rest dashed, the cogs dimmed); port (a waiting shaft, shown while placing or in the gear view: the building's own cog turning in its ring, the painted empty socket at the other end, the tower's dashed outline); ghost (all of it tinted green or amber); broken (the bottom cog, a third of the tower standing with jagged rail tips, a bent girder and sparks, the top cog fallen beside it: the painted link_gear_fallen.png).
+- A sideways crossing (a cliff running north-south) makes a gantry: the tower on the low cog, the arm across the top, the drop into the cog on the plateau. A crossing straight down a south-facing wall is the tower alone, the top cog round its middle.
+
+### How the meshing is made to match
+
+- **Where each cog sits**: its pitch circle touches its ring's: centre = the ring's centre + (the ring's pitch radius + the cog's) along the line from the ring's centre through the shaft site (GearLinks.cogs). The top cog meshes with the ring on the high ground, the bottom cog with the ring on the low ground (the site's "lv" / "flv" say which end is high, so a shaft owned by the low building draws the same way up).
+- **How each cog turns**: every frame its angle is worked out from its own ring's angle by THE MESH RULE (GearNet.mesh_phase, the rule the rings and idlers already mesh by): at the contact point a tooth of the cog sits in a gap of the ring. So it turns the other way round at the ring's rim speed (ring angle change x ring teeth / 9), and both cogs on the shaft turn at the same rate (the two rings share their rim speed through the shaft).
+- Checked by tools/test_gear_links.gd (_check_tower_mesh, twice, 0.7 s apart): both cogs' pitch circles touch their rings' (0.00 px), their teeth sit in the gaps (mesh error 0.000 teeth), the cogs' pitch is the rings', the top cog meshes with the high ring, and the cog turns against its ring by the ring's teeth / 9 of the ring's own turn (the same rim speed).
+- GearNet.ring_of(b) gives [centre, pitch radius, teeth, angle] of a ring; GearNet._draw_shafts and _draw_ghost_shaft pass the two rings to GearLinks.draw_shaft (its new `mesh` argument); without a ring (old callers, the broken stump) the cog sits on the given point.
+
+### Pictures
+
+- docs/shots/clockwork_gear_links/tower_sheet.jpg and tower_sheet_later.jpg (1.6 s later: the cogs and rings have turned): tools/shot_gear_tower.gd, a light contact sheet with no match (a match needs ~0.9 GB): two Regulator rings across a cliff band, the tower built at x1.0 / x1.5 / x3.0, sideways, rising, ghost, port, broken.
+- In a match (tools/shot_gear_links.gd on Ashford Crossing, now also shaft_rising_close, ghost_shaft_links_close, shaft_built_far (x1.0), shaft_built_closest (x3.5), link_broken_close; reference crops ref_tower_*.png).
+
+### The art to paint: the tower
+
+The cogs need no painting (they are the rings' own art). The tower's frame, foot, gearbox and the broken stub are code-drawn stand-ins (docs/art_style_inconsistency.md "The cliff GEAR TOWER"). The references are in docs/redraw_refs/gear_links/:
+
+- ref_tower_built.png: the code-drawn tower in a game, built and turning, between a Regulator's ring on the plateau and one below the cliff wall.
+- ref_tower_cogs_closeup.png: the tower and its two cogs close up (x3, from tools/shot_gear_tower.gd), the cogs' teeth in the rings' teeth.
+- ref_tower_broken.png: the broken tower in a game.
+- ref_style_buildings.png: two of the painted Clockwork buildings, for the style.
+
+Each prompt stands alone (paste it into a fresh chat with its pictures; at most three pictures each).
+
+#### Prompt T1: the tower's pieces (attach ref_tower_built.png, ref_tower_cogs_closeup.png, ref_style_buildings.png)
+
+"Paint three game sprite pieces in the same hand-painted style as the attached Clockwork buildings: brass, dark iron and rivets, warm light from the upper left, a thin dark outline, a three-quarter top-down view, crisp pixel-art edges. They make a small gear tower that stands against a cliff face and carries a drive shaft from the low ground up to the top of the cliff (the second picture shows my code-drawn stand-in, which you are replacing; the tower stands between two flat gears, which you do NOT paint). Put the three pieces side by side on one flat, plain light-grey background, with clear empty space between them, nothing touching, no shadows on the background, no text.
+Piece 1, left: one straight stretch of the tower's lattice frame standing upright, 48 pixels wide and 96 pixels tall: two dark iron rails at the sides (the left rail catching the light, the right rail in shadow), riveted iron cross braces in an X pattern, horizontal rungs with small brass rivets where they meet the rails, and a polished brass drive shaft running straight up the middle behind the braces. The top edge and the bottom edge must join seamlessly when the piece is stacked on itself, like a tile that repeats upward.
+Piece 2, middle: the tower's foot, 56 pixels wide: a squat riveted iron plinth seen from three-quarter top-down, with a round brass bearing collar on top where the shaft comes out.
+Piece 3, right: the tower's crown, 48 pixels wide: a small iron gearbox with a brass dome cap and four rivets, a short brass spire on top."
+
+#### Prompt T2: the broken tower (attach ref_tower_broken.png and ref_style_buildings.png)
+
+"Paint one game sprite in the same hand-painted Clockwork style as the attached buildings: brass, dark iron, rivets, warm light from the upper left, a thin dark outline, three-quarter top-down view, crisp pixel-art edges. The subject: a small iron lattice gear tower snapped about a third of the way up. Only its lower part still stands on its riveted iron plinth: two iron rails with X braces ending in jagged, bent, torn metal at the top, one girder hanging loose, the brass drive shaft inside snapped with a splintered end, a few orange sparks and a wisp of grey smoke. About 56 pixels wide and 70 pixels tall. Do NOT paint the fallen gear (the game draws it). One flat, plain light-grey background, nothing else in the picture, no text."
+
+#### Bringing them in
+
+- Save T1's picture as art/redraws/gear_links/link_tower_chatgpt.png and run `python3 tools/clockwork/import_link_tower.py art/redraws/gear_links/link_tower_chatgpt.png` (add `--rows y0,y1` when the frame's top and bottom do not join: two rows on matching rungs). It writes assets/gear/link_tower_frame.png, link_tower_foot.png, link_tower_cap.png.
+- Save T2's picture as art/redraws/gear_links/link_tower_broken_chatgpt.png and run `python3 tools/clockwork/import_link_tower.py --stub art/redraws/gear_links/link_tower_broken_chatgpt.png` (writes link_tower_stub.png).
+- Then `godot --headless --import --path .` and look with tools/shot_gear_tower.gd. GearLinks._load_art picks the files up by themselves (the frame repeats up the tower, the foot and crown sit on the hubs, the stub replaces the code-drawn broken tower); delete them to go back to the code drawing.
+- The old painted shaft (link_shaft.png), its 12-tooth turning gear (link_gear_0..3.png) and the stump (link_stump.png) are no longer drawn (their teeth did not match the rings'); the waiting socket and the fallen gear still are.
+
+### Claude's choices
+
+1. The cogs are the rings' own painted art (GearArt "idler") rather than a new painting: the only way their teeth are guaranteed to be the rings' teeth.
+2. 9 teeth kept (Defs.GEAR_LINK "teeth"), so the shaft site, reach and placement rules do not move. A 9-tooth cog is ~84 px across, so on a narrow cliff the two cogs overlap on screen (one is on the plateau, one below); the tower is drawn over both and always stands at least 46 px tall, so it still reads as a tower.
+3. The tower is drawn over the cogs and under the buildings and units (it stays in the gear field's layer), so it never hides a unit.
+4. The tower always stands straight up on screen with an arm and a drop shaft to the top cog (rather than a frame leaning along the crossing): the terrain is drawn without height, so a frame along a diagonal crossing looked bent and read as a crane; upright with an arm it reads as a winding tower in every direction.
+5. The rising tower climbs with the receiving building's construction progress (up the tower, then along the arm, then down the drop).
+6. The arm and the drop shaft stay code-drawn even when the painted pieces come in (they change length with every crossing); prompt T1 paints only the repeating tower stretch, the foot and the crown.

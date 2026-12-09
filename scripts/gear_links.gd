@@ -315,13 +315,11 @@ static func draw_shaft(ci: CanvasItem, rim: Vector2, far: Vector2, state: String
 		prog = clampf(float(mesh.get("prog", 0.35)), 0.15, 1.0)
 	var pt := float(cg["pa"]) if cg["top"] == "a" else float(cg["pb"])
 	var pb := float(cg["pb"]) if cg["bot"] == "b" else float(cg["pa"])
-	# both cogs lie flat on the ground; the tower STANDS, so it is drawn over them (from the bottom cog's hub up to the top
-	# cog's hub), then the gearbox on top
+	# both cogs lie flat on the ground; the tower STANDS, so it is drawn over them: up from the bottom cog's hub, across, and
+	# down into the top cog's hub (_path)
 	_cog(ci, bot, pb, mod, true)
 	_cog(ci, top, pt, Color(mod.r, mod.g, mod.b, mod.a * (0.75 if state == "rising" else 1.0)), true)
-	var crown := _tower(ci, bot, top, state, pt, frame_mod, prog)
-	if state != "rising" or prog >= 0.999:
-		_cap(ci, crown, true, frame_mod)
+	_tower(ci, bot, top, state, pt, frame_mod, prog)
 
 
 ## A flat cog of the link: the painted ring of Defs.GEAR_LINK "teeth" teeth (GearArt "idler": the rings' own teeth), its
@@ -334,34 +332,99 @@ static func _cog(ci: CanvasItem, c: Vector2, rot: float, mod: Color, edge: bool)
 	ci.draw_set_transform(Vector2.ZERO)
 
 
-## The tower from `bot` to `top` (world px), and its HEADFRAME: the frame goes on straight up (screen up) past the top cog
-## so the tower always stands at least HEAD_MIN px tall over the bottom cog's hub, the gearbox on its crown (like a mine's
-## winding tower). state "built" / "ghost" / "rising" (only `prog` of it up, in scaffold) / "broken" (only `prog` of it,
-## snapped). `ph`: the shaft's angle (its collars slide as it turns). Returns the crown (where the gearbox goes).
-static func _tower(ci: CanvasItem, bot: Vector2, top: Vector2, state: String, ph: float, mod: Color, prog := 1.0) -> Vector2:
-	var head := maxf(HEAD_MIN - maxf(0.0, bot.y - top.y), 10.0)
-	var crown := top + Vector2.UP * head
+## THE TOWER'S PATH (world px): it stands STRAIGHT UP from the bottom cog's hub (`bot`) to its crown, at least HEAD_MIN over
+## the hub and ARM_OVER over the top cog's hub (`top`); when the top cog is not right above it, an arm runs across from the
+## crown to over the top cog and a brass drop shaft goes down into the top cog's hub (each cog sits on an upright shaft, as a
+## flat gear must). [crown, corner (over the top hub; = crown with no arm), top].
+static func _path(bot: Vector2, top: Vector2) -> Array:
+	var cy := minf(bot.y - HEAD_MIN, top.y - ARM_OVER)
+	var crown := Vector2(bot.x, cy)
+	var corner := Vector2(top.x, cy) if absf(top.x - bot.x) > TOWER_W else crown
+	return [crown, corner, top]
+
+
+const HEAD_MIN := 46.0              # px: the least the tower stands over its bottom cog's hub (screen height)
+const ARM_OVER := 20.0              # px: the arm runs at least this high over the top cog's hub
+
+
+## The whole tower: the lattice from the bottom hub to the crown (tapering), the arm across and the drop shaft into the top
+## cog, the gearboxes. state "built" / "ghost" / "rising" (only `prog` of the way up, in scaffold) / "broken" (snapped at
+## `prog` of its height). `ph`: the shaft's angle (its collars slide as it turns).
+static func _tower(ci: CanvasItem, bot: Vector2, top: Vector2, state: String, ph: float, mod: Color, prog := 1.0) -> void:
+	var pth := _path(bot, top)
+	var crown: Vector2 = pth[0]
+	var corner: Vector2 = pth[1]
+	var h := bot.y - crown.y
+	var arm := crown.distance_to(corner)
+	var drop := corner.distance_to(top)
 	if state == "broken":
-		_frame(ci, bot, top, state, ph, mod, prog, TOWER_W + 3.0, TOWER_W, true)
-		return crown
-	if state == "rising" and prog < 0.999:
-		# (the climb: the frame up to `prog` of the whole height, the headframe last)
-		var total := bot.distance_to(top) + head
-		var up := total * prog
-		var L := bot.distance_to(top)
-		if up <= L:
-			_frame(ci, bot, bot.move_toward(top, up), state, 0.0, mod, 1.0, TOWER_W + 3.0, lerpf(TOWER_W + 3.0, TOWER_W, up / maxf(L, 1.0)), true)
-		else:
-			_frame(ci, bot, top, state, 0.0, mod, 1.0, TOWER_W + 3.0, TOWER_W, true)
-			_frame(ci, top, top + Vector2.UP * (up - L), state, 0.0, mod, 1.0, TOWER_W, TOWER_W - 1.0, false)
-		_scaffold(ci, bot, crown, bot.move_toward(top, up) if up <= L else top + Vector2.UP * (up - L), mod)
-		return crown
-	_frame(ci, bot, top, state, ph, mod, 1.0, TOWER_W + 3.0, TOWER_W, true)
-	_frame(ci, top, crown, state, ph, mod, 1.0, TOWER_W, TOWER_W - 1.5, false)
-	return crown
+		_frame(ci, bot, crown, state, 0.0, mod, prog, TOWER_W + 3.0, TOWER_W - 1.0, true)
+		return
+	var total := h + arm + drop
+	var done := total * (prog if state == "rising" else 1.0)
+	var sph := ph if state == "built" else 0.0
+	# the tower
+	_frame(ci, bot, crown, state, sph, mod, clampf(done / h, 0.0, 1.0), TOWER_W + 3.0, TOWER_W - 1.0, true)
+	if done >= h and arm > 0.5:
+		var reach := minf(done - h, arm)
+		_arm(ci, crown, crown.move_toward(corner, reach), sph, mod)
+	if done >= h + arm and drop > 0.5:
+		var reach2 := minf(done - h - arm, drop)
+		_drop(ci, corner, corner.move_toward(top, reach2), sph, mod)
+	if state == "rising":
+		var work := bot + Vector2.UP * minf(done, h)
+		if done > h:
+			work = crown.move_toward(corner, minf(done - h, arm))
+		_scaffold(ci, bot, crown, corner, work, mod)
+	if done >= total - 0.5:
+		_cap(ci, crown, true, mod)
+		if corner != crown:
+			_cap(ci, corner, true, mod)
+		_hub(ci, top, mod)
 
 
-const HEAD_MIN := 46.0              # px: the least a tower stands over its bottom cog's hub (screen height)
+## The arm across the top: a low lattice girder carrying the shaft over to the top cog.
+static func _arm(ci: CanvasItem, a: Vector2, b: Vector2, ph: float, mod: Color) -> void:
+	var L := a.distance_to(b)
+	if L < 1.0:
+		return
+	var dir := (b - a) / L
+	var up := Vector2.UP * 5.0
+	var sh := Vector2(4, 6)
+	ci.draw_colored_polygon(PackedVector2Array([a + up + sh, b + up + sh, b - up + sh, a - up + sh]), Color(0, 0, 0, 0.22 * mod.a))
+	_rail(ci, a + up, b + up, IRON_LIT, mod)
+	_shaft(ci, a, b, dir, Vector2.UP, ph, mod)
+	var k := 0.0
+	var flip := false
+	while k + 10.0 <= L + 0.5:
+		var p0 := a + dir * k
+		var p1 := a + dir * (k + 10.0)
+		_ln(ci, p0 + (up if flip else -up), p1 + (-up if flip else up), IRON, mod, 1.5)
+		flip = not flip
+		k += 10.0
+	_rail(ci, a - up, b - up, IRON_DARK, mod)
+
+
+## The drop shaft from the arm's end down into the top cog's hub: brass in an iron sleeve.
+static func _drop(ci: CanvasItem, a: Vector2, b: Vector2, ph: float, mod: Color) -> void:
+	var L := a.distance_to(b)
+	if L < 1.0:
+		return
+	var dir := (b - a) / L
+	var perp := Vector2.LEFT
+	ci.draw_line(a + Vector2(4, 3), b + Vector2(4, 3), Color(0, 0, 0, 0.22 * mod.a), 5.0, false)
+	ci.draw_line(a, b, _m(OUTLINE, mod), 9.0, false)
+	ci.draw_line(a, b, _m(IRON, mod), 7.0, false)
+	ci.draw_line(a + perp * 2.5, b + perp * 2.5, _m(IRON_LIT, mod), 1.0, false)
+	_shaft(ci, a, b, dir, perp, ph, mod)
+
+
+## The bearing on the top cog's hub where the drop shaft (or the tower) goes in.
+static func _hub(ci: CanvasItem, c: Vector2, mod: Color) -> void:
+	_ellipse(ci, c, 6.0, _m(OUTLINE, mod))
+	_ellipse(ci, c, 4.8, _m(IRON, mod))
+	_ellipse(ci, c, 3.0, _m(BRASS, mod))
+	_ellipse(ci, c + Vector2(-0.8, -0.6), 1.4, _m(BRASS_LIT, mod))
 
 
 ## One straight stretch of the lattice from `bot` to `top`, `wb` / `wt` half-wide at each end (a tower tapers); its foot when
@@ -420,16 +483,27 @@ static func _frame(ci: CanvasItem, bot: Vector2, top: Vector2, state: String, ph
 		_foot(ci, bot, mod)
 
 
-## The scaffold round a rising tower: two wooden poles from the foot to the crown, a plank across where the work has got to,
-## the rest of the tower dashed.
-static func _scaffold(ci: CanvasItem, bot: Vector2, crown: Vector2, work: Vector2, mod: Color) -> void:
+## The scaffold round a rising tower: two wooden poles from the foot to the crown (and along the arm), a plank across
+## where the work has got to, the rest of the path dashed.
+static func _scaffold(ci: CanvasItem, bot: Vector2, crown: Vector2, corner: Vector2, work: Vector2, mod: Color) -> void:
 	var w := TOWER_W + 6.0
+	var wood := Color(1, 1, 1, 0.85 * mod.a)
 	for sgn in [-1.0, 1.0]:
 		var off := Vector2(w * sgn, 0)
-		_ln(ci, bot + off, crown + off, WOOD, Color(1, 1, 1, 0.85 * mod.a), 2.0)
-		_dashed_line(ci, work + Vector2((TOWER_W - 1.0) * sgn, 0), crown + Vector2((TOWER_W - 1.0) * sgn, 0), Color(1.0, 0.85, 0.45, 0.5 * mod.a))
-	_ln(ci, work + Vector2(w + 3.0, 0), work - Vector2(w + 3.0, 0), WOOD, Color(1, 1, 1, 0.9 * mod.a), 3.0)
-	_ln(ci, crown + Vector2(w, 0), crown - Vector2(w, 0), WOOD, Color(1, 1, 1, 0.8 * mod.a), 2.0)
+		_ln(ci, bot + off, crown + off + Vector2.UP * 6.0, WOOD, wood, 2.0)
+	if corner != crown:
+		_ln(ci, crown + Vector2.UP * 6.0, corner + Vector2.UP * 6.0, WOOD, wood, 2.0)
+		_ln(ci, corner + Vector2.UP * 6.0, corner + Vector2(0, 14), WOOD, wood, 2.0)
+	var dash := Color(1.0, 0.85, 0.45, 0.5 * mod.a)
+	_dashed_line(ci, work, crown, dash)
+	if corner != crown:
+		_dashed_line(ci, crown if work.y > crown.y + 0.5 else work, corner, dash)
+	var horiz := absf(work.y - crown.y) < 0.5 and corner != crown
+	if horiz:
+		_ln(ci, work + Vector2(0, -9), work + Vector2(0, 9), WOOD, wood, 3.0)
+	else:
+		_ln(ci, work + Vector2(w + 3.0, 0), work - Vector2(w + 3.0, 0), WOOD, wood, 3.0)
+	_ln(ci, crown + Vector2(w, -6), crown + Vector2(-w, -6), WOOD, Color(1, 1, 1, 0.8 * mod.a), 2.0)
 
 
 ## One rail: a dark outline, its colour, a light edge on its lit side.
@@ -493,14 +567,16 @@ static func _cap(ci: CanvasItem, c: Vector2, box: bool, mod: Color) -> void:
 	_ellipse(ci, c + Vector2(-0.8, -0.7), 1.6, _m(BRASS_LIT, mod))
 
 
-## The dashed outline of the tower a waiting site would raise.
+## The dashed outline of the tower a waiting site would raise (its _path: up, across, down).
 static func _tower_outline(ci: CanvasItem, bot: Vector2, top: Vector2, col: Color) -> void:
-	var d := top - bot
-	if d.length() < 2.0:
-		return
-	var perp := d.normalized().orthogonal() * TOWER_W
-	_dashed_line(ci, bot + perp, top + perp, col)
-	_dashed_line(ci, bot - perp, top - perp, col)
+	var pth := _path(bot, top)
+	var crown: Vector2 = pth[0]
+	var corner: Vector2 = pth[1]
+	for sgn in [-1.0, 1.0]:
+		_dashed_line(ci, bot + Vector2(TOWER_W * sgn, 0), crown + Vector2(TOWER_W * sgn, 0), col)
+	if corner != crown:
+		_dashed_line(ci, crown, corner, col)
+		_dashed_line(ci, corner, top, col)
 
 
 static func _ln(ci: CanvasItem, a: Vector2, b: Vector2, col: Color, mod: Color, wdt: float) -> void:
