@@ -884,3 +884,15 @@ All drawn IN CODE by GearLinks.draw_shaft (stand-ins; the ChatGPT prompts and re
   the Brood's Egg Bed, the panel signs, the emblems and banners, and two new marks in WWMarks: the Brood leader PIECE
   (a disc with the RTS portrait, size pips, a gold ring) and the CUT-OFF mark on a Clockwork region (a gear with a red
   ring and stroke). A painted cut-off seal (a broken brass chain) would suit it.
+
+## The full-size Powder Wagon and the Springer's raised arm (art-wagon-springer, 2026-12-09; docs/art_wagon_springer.md)
+
+Painted by ChatGPT, put together in code:
+- The Powder Wagon's UNLOAD (tools/import_powder_wagon_big.py): the walking wagon's first frame with a keg man laid beside
+  its tail; the man is cut from the unload/death sheet's last NORTH picture and scaled to a Musketeer. Wanted: an unload
+  row drawn from the same five views as the walk, the horse still hitched, a man handing a keg down at the tail.
+- The Powder Wagon's SOUTH and NORTH DEATHS: frames 1-2 are the walking wagon with the side-view death's flames laid over
+  it; frames 3-4 (the blast and the wreck) are drawn from the side whatever the view. Wanted: deaths per view.
+- The Springer's ground shot (tools/import_springer_shoot.py): the sheets' frames reordered so the arm is all the way out
+  on the shot frame. In south-east, north-east and north the second arm is raised sideways (away from where the robot
+  faces). Wanted: those three rows redrawn with both arms pointing the way it faces.
