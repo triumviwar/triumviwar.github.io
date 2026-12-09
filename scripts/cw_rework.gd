@@ -39,11 +39,15 @@ const AI_JUMP := {"min_n": 3, "walled_k": 1.6, "hp": 0.45, "look": 1.0}
 ## The NETTER: a FAST unit (its base speed `fast` px/s or more) is held `fast_time` s; the net spreads onto the nearest
 ## other enemy on the ground within `spread` px of the first (not one too big, nor caught already); it picks fast units
 ## first (danger x `fast_pick`).
-const NET_JOB := {"fast": 85.0, "fast_time": 7.0, "spread": 48.0, "fast_pick": 1.8}
+## TANGLED: while a net holds a fast unit it takes `tangled` x the damage (a rider or a Raptor caught in chains is cut down),
+## and the Netter that caught it winds its spring again in at most `rewind` s (the next net comes quickly).
+const NET_JOB := {"fast": 85.0, "fast_time": 7.0, "spread": 48.0, "fast_pick": 1.8, "tangled": 1.5, "rewind": 7.0}
 ## The BRASS SERPENT's SOAK: a Clockwork ground machine within `reach` px of a Serpent's body (to the body's edge) has
 ## `base` + `per_gear` x the Serpent's gears (at most `max`) of every blow taken off it; the Serpent takes that share x
 ## `k` (the coils spread it), with its own armour.
-const SOAK := {"reach": 30.0, "base": 0.2, "per_gear": 0.015, "max": 0.45, "k": 0.75}
+## COIL ARMOUR: the Serpent itself takes `coil` x the damage of shots and blasts (BLOW_RANGED and area blows; its brass
+## coils turn musket balls and shot), blows in melee as before.
+const SOAK := {"reach": 30.0, "base": 0.2, "per_gear": 0.015, "max": 0.45, "k": 0.75, "coil": 0.7}
 
 # ---- 3. the bomber
 ## The OWL as a bomber: its numbers (in place of Defs.UNITS "ticking_owl" and Defs.OWL_BOMB where they differ). `group`:
@@ -248,6 +252,12 @@ static func net_pick_k(o: Unit) -> float:
 	return float(NET_JOB["fast_pick"]) if on("jobs") and is_fast(o) else 1.0
 
 
+## A net held a fast unit: its Netter winds its spring again sooner (Netter.catch).
+static func net_rewind(by) -> void:
+	if on("jobs") and by is Unit and is_instance_valid(by) and by.kind == Defs.NETTER:
+		by.cooldown = minf(by.cooldown, float(NET_JOB["rewind"]))
+
+
 ## The net spreads onto a second enemy beside the first (Netter.catch, after the first is caught): the nearest one on the
 ## ground within NET_JOB "spread" px that is not caught already nor too big. Null for none.
 static func net_spread(o: Unit) -> Unit:
@@ -273,7 +283,11 @@ static func net_spread(o: Unit) -> Unit:
 ## A blow on Clockwork unit u (Unit.take_damage, before its armour): a Serpent of its side beside it takes its share.
 ## Returns what u itself still takes.
 static func soak(u: Unit, amount: float, from: Entity, blow: String) -> float:
-	if amount <= 0.0 or u._k_serp or u.is_air() or u.dead or u.is_worker() or not on("jobs"):
+	if amount > 0.0 and u.net_t > 0.0 and on("jobs") and is_fast(u):
+		amount *= float(NET_JOB["tangled"])      # (TANGLED: held in a net, a fast unit is cut down)
+	if u._k_serp and on("jobs") and blow != Entity.BLOW_MELEE and blow != Entity.BLOW_BROOD:
+		return amount * float(SOAK["coil"])      # (COIL ARMOUR: shots and blasts)
+	if amount <= 0.0 or u._k_fac != "clockwork" or u._k_serp or u.is_air() or u.dead or u.is_worker() or not on("jobs"):
 		return amount
 	var g := u.game
 	if from == null or not is_instance_valid(from) or not g.hostile(from.team, u.team):

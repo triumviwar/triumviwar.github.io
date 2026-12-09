@@ -145,6 +145,10 @@ func _run() -> void:
 	Netter.catch(rider, net, 4.0)
 	check("a rider is held 7 s (fast unit)", is_equal_approx(rider.net_t, 7.0), "%.1f" % rider.net_t)
 	check("the net spreads onto the Musketeer beside him (held 4 s)", is_equal_approx(musk.net_t, 4.0), "%.1f" % musk.net_t)
+	check("the Netter winds again sooner after a fast catch (7 s at most)", net.cooldown <= 7.0, "%.1f" % net.cooldown)
+	var r0 := rider.hp
+	rider.take_damage(20.0, net, Entity.BLOW_MELEE)
+	check("TANGLED: the netted rider takes 1.5x (20 -> 30, less armour)", is_equal_approx(r0 - rider.hp, 30.0 - rider.armor), "%.1f" % (r0 - rider.hp))
 	CwRework.force("jobs", false)
 	rider.net_t = 0.0
 	musk.net_t = 0.0
@@ -164,7 +168,10 @@ func _run() -> void:
 	var took := p0 - pen2.hp
 	var soaked := s0 - serp.hp
 	check("SOAK: a Pendulum beside the Serpent takes less of a 100 hit", took < 90.0, "%.1f" % took)
-	check("SOAK: the Serpent takes its share", soaked > 15.0, "%.1f" % soaked)
+	check("SOAK: the Serpent takes its share (at 3/4, then its coil armour)", soaked > 10.0, "%.1f" % soaked)
+	var sv := serp.hp
+	serp.take_damage(100.0, shooter, Entity.BLOW_RANGED)
+	check("COIL ARMOUR: a shot of 100 does 70 to the Serpent (less armour)", is_equal_approx(sv - serp.hp, 70.0 - serp.armor), "%.1f" % (sv - serp.hp))
 	var f0 := far.hp
 	far.take_damage(100.0, shooter, Entity.BLOW_RANGED)
 	check("SOAK: a Pendulum far from it takes the whole hit (less armour)", is_equal_approx(f0 - far.hp, 98.0), "%.1f" % (f0 - far.hp))

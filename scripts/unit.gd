@@ -1602,8 +1602,8 @@ func take_damage(amount: float, from: Entity, blow := "") -> void:
 			queue_redraw()
 			if team == game.human:
 				game.float_text(position + Vector2(0, -44), "a horse fell", Color(1.0, 0.6, 0.5))
-	if _k_fac == "clockwork" and amount > 0.0:
-		amount = CwRework.soak(self, amount, from, blow)     # (the Brass Serpent's SOAK, clockwork-rework)
+	if amount > 0.0 and (_k_fac == "clockwork" or net_t > 0.0):
+		amount = CwRework.soak(self, amount, from, blow)     # (the Brass Serpent's SOAK and COIL ARMOUR, a netted fast unit TANGLED: clockwork-rework)
 	super.take_damage(amount, from, blow)
 	if _k_serp:
 		BrassSerpent.after_hit(self)       # (its health past the tail gear's share: the gear breaks off)

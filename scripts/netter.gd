@@ -125,6 +125,7 @@ static func catch(o: Unit, by: Entity, dmg: float, spread := true) -> void:
 	var t := CwRework.net_time(o)       # (a FAST unit is held longer: clockwork-rework)
 	if by != null and is_instance_valid(by) and t > float(Defs.NET["time"]):
 		g.stat_add(by.team, "cwrw_fast_nets", 1)
+		CwRework.net_rewind(by)       # (a fast unit caught: the next net sooner, clockwork-rework)
 	var fresh := o.net_t <= 0.0
 	o.net_t = maxf(o.net_t, t)
 	if o.phase == "cast":

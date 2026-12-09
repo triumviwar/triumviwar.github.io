@@ -40,7 +40,7 @@ def run_one(cell, arm, i):
     os.makedirs(d, exist_ok=True)
     spec = ",".join("%s/%s/%d" % s for s in slots)
     extra = ["cwrw:off"] if arm == "off" else []
-    cmd = ["timeout", "3000", GODOT, "--headless", "--fixed-fps", "30", "--path", ROOT, "--script", "res://tools/qa_match.gd",
+    cmd = ["timeout", "10000", GODOT, "--headless", "--fixed-fps", "30", "--path", ROOT, "--script", "res://tools/qa_match.gd",
            "--", "map:" + m, "seed:%d" % seed, "end:%d" % CUT, "out:" + d, "slots:" + spec, "diff:hard"] + extra
     with open(os.path.join(d, "run.out"), "wb") as f:
         subprocess.run(cmd, stdout=f, stderr=subprocess.STDOUT)
