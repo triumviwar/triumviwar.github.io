@@ -884,3 +884,9 @@ All drawn IN CODE by GearLinks.draw_shaft (stand-ins; the ChatGPT prompts and re
   the Brood's Egg Bed, the panel signs, the emblems and banners, and two new marks in WWMarks: the Brood leader PIECE
   (a disc with the RTS portrait, size pips, a gold ring) and the CUT-OFF mark on a Clockwork region (a gear with a red
   ring and stroke). A painted cut-off seal (a broken brass chain) would suit it.
+
+- SWIFT DARTS (job cw-dart, docs/cw_dart.md): the Swift folded into a DART is DRAWN IN CODE (SwiftDart.paint in
+  scripts/swift_dart.gd: a brass spindle, the wings swept flat along it, a steel needle on the beak, the team colour on the
+  forked tail), both in flight (SwiftDart node) and lying in the Spring Ballista's bow (SwiftDart.DartMark); its five
+  command icons (ab_load_dart, ab_throw_dart, ab_unload_dart, ab_auto_dart, research_swift_dart) are stand-ins drawn by
+  CwArt._dart_glyph. The burst reuses the Owl's owl_blast. Three standalone ChatGPT requests are in docs/cw_dart.md.

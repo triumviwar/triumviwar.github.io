@@ -5528,7 +5528,7 @@ func _strike(e: Entity) -> void:
 				dmg /= float(d.get("building_bonus", 1.0))     # (Ballista.line_shot gives each building its bonus)
 			var dart_at := SwiftDart.auto_spot(self, e)       # (AUTO DART: a clump round its target: the dart instead, scripts/swift_dart.gd)
 			if dart_at != Vector2.INF:
-				SwiftDart.throw(game, self, dart_at)
+				SwiftDart.throw(game, self, dart_at, true)
 			else:
 				Ballista.fire(self, e, dmg)    # (the bolt through it and the line behind: scripts/ballista.gd)
 		"ticking_owl":

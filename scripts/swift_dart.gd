@@ -207,6 +207,7 @@ static func dock(b: Unit, s: Unit) -> void:
 	s.position = b.position
 	g.note_move(s)
 	b.passengers.append(s)
+	count(g, b.team, "loaded", 1.0)
 	if b.has_meta("dart_in") and b.get_meta("dart_in") == s:
 		b.remove_meta("dart_in")
 	if b.visible and g.view_rect.has_point(b.position):
@@ -256,6 +257,17 @@ static func tick(b: Unit) -> void:
 			p.position = b.position
 
 
+## The match's dart counters, a side each (tools/qa_match.gd result.json "darts"): loaded, thrown, auto, landed, hits, dmg,
+## kills.
+static func count(g: Game, t: int, key: String, n: float) -> void:
+	var all: Dictionary = g.get_meta("darts") if g.has_meta("darts") else {}
+	var k := str(t)
+	if not all.has(k):
+		all[k] = {}
+	all[k][key] = float(all[k].get(key, 0.0)) + n
+	g.set_meta("darts", all)
+
+
 # ------------------------------------------------------------------ the throw
 
 ## AUTO DART (the Ballista's auto_work, on from the start): about to bolt `e`, a loaded Ballista throws its dart instead
@@ -284,7 +296,7 @@ static func auto_spot(b: Unit, e: Entity) -> Vector2:
 
 
 ## Ballista b flings its dart at p (the cast, or AUTO DART): the Swift is spent, the dart flies and bursts there.
-static func throw(g: Game, b: Unit, p: Vector2) -> SwiftDart:
+static func throw(g: Game, b: Unit, p: Vector2, auto_throw := false) -> SwiftDart:
 	var s := dart_of(b)
 	if s == null:
 		return null
@@ -309,6 +321,9 @@ static func throw(g: Game, b: Unit, p: Vector2) -> SwiftDart:
 	b.loaded = false
 	b.set_meta("darts_thrown", int(b.get_meta("darts_thrown", 0)) + 1)
 	g.set_meta("darts_thrown", int(g.get_meta("darts_thrown", 0)) + 1)
+	count(g, b.team, "thrown", 1.0)
+	if dn.duration > 0.0 and auto_throw:
+		count(g, b.team, "auto", 1.0)
 	g.area_mark("ring", b.team, p, Vector2.ZERO, float(D["radius"]), 0.0, "brass", dn.duration, true)      # (where it will burst)
 	if g.net != null and not g.puppet:
 		g.net.note_dart(dn)          # (online host: the guest sees it fly and burst)
@@ -347,8 +362,12 @@ static func land(g: Game, p: Vector2, dmg: float, t: int, shooter: Entity) -> in
 			amount *= float(D["vs_light"])
 		if u.is_air():
 			amount *= float(D["air"])
+		var was: float = u.hp
 		u.take_damage(amount, shooter if is_instance_valid(shooter) else null)
 		hit += 1
+		count(g, t, "dmg", maxf(was - maxf(u.hp, 0.0), 0.0))
+		if u.dead:
+			count(g, t, "kills", 1.0)
 	for sh in BrassSerpent.area(g, p, r, t, shooter if is_instance_valid(shooter) else null):
 		sh[0].take_damage(dmg * BrassSerpent.split_mult(int(sh[2])), shooter if is_instance_valid(shooter) else null)
 		hit += 1
@@ -357,6 +376,8 @@ static func land(g: Game, p: Vector2, dmg: float, t: int, shooter: Entity) -> in
 			b.take_damage(dmg * float(D["buildings"]), shooter if is_instance_valid(shooter) else null)
 			hit += 1
 	g.set_meta("darts_landed", int(g.get_meta("darts_landed", 0)) + 1)
+	count(g, t, "landed", 1.0)
+	count(g, t, "hits", float(hit))
 	g.set_meta("dart_hits", int(g.get_meta("dart_hits", 0)) + hit)
 	return hit
 
