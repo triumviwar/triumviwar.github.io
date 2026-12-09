@@ -69,6 +69,7 @@ const BROOD := {
 	"RSB": {"raptor": 0.35, "spitter": 0.45, "brute": 0.2},
 	"TC": {"tyrant_challenger": 1.0},
 	"TCS": {"tyrant_challenger": 0.4, "spitter": 0.6},
+	"TCR": {"tyrant_challenger": 0.6, "raptor": 0.4},                     # (brood-devour: Challengers with young to FRENZY on)
 	"VC": {"venom_challenger": 1.0},
 	"StC": {"storm_challenger": 1.0},
 	"RSTd": {"raptor": 0.4, "spitter": 0.45, "mist_toad": 0.15},
@@ -858,6 +859,11 @@ func _fight(cc: String, bc: String, size: int, ground: String, sd: int) -> Dicti
 		r["wind0"] = float(args["wind"])
 	if not serp.is_empty():
 		r["serp"] = _serp_sum(serp, contact, t0)
+	# (brood-devour: the Brood's casts, bodies eaten and frenzies in this fight, then cleared for the next)
+	r["spells"] = BroodSpells.counts.duplicate(true)
+	r["devour"] = BroodSpells.devoured.duplicate(true)
+	BroodSpells.counts.clear()
+	BroodSpells.devoured.clear()
 	r["map"] = map
 	r["wall_s"] = snappedf((Time.get_ticks_msec() - wall0) / 1000.0, 0.1)
 	r["ver"] = String(ProjectSettings.get_setting("application/config/version", ""))

@@ -11,7 +11,7 @@ extends SceneTree
 ##            body; speed and damage up for a while; a bigger meal gives a stronger, longer frenzy; it wears off
 ##  [limits]  no FRENZY on the Mother, a Sire, a grub, a rooted creature or a flyer; on its cooldown; a Venom Challenger
 ##            has no FRENZY
-##  [ai]      the Brood computer DEVOURs when hurt by a body, FRENZYs before a fight eating a cheap young one
+##  [ai]      the Brood computer DEVOURs when hurt by a body, FRENZYs in a fight eating a cheap young one already hurt
 ##  [keys]    DEVOUR Q and FRENZY F on a Challenger's card; the Mother's full card keeps WORKERS keyed
 ##  [switch]  `devour:off` / `frenzy:off` take the abilities away
 ##   godot --headless --fixed-fps 30 --script res://tools/test_brood_devour.gd
@@ -154,11 +154,11 @@ func _run() -> void:
 	var rhp := rap.hp
 	g.brood_spell([fc], "frenzy")
 	check(rap.dead and not g.units.has(rap) and g.corpses.size() == bodies0, "[frenzy] the Raptor is eaten whole: gone, no body")
-	var f1 := BroodSpells.frenzy_of(rhp)
+	var f1 := BroodSpells.frenzy_of(rhp, fc.max_hp)
 	check(BroodSpells.frenzied(fc) and absf(BroodSpells.frenzy_speed(fc) - float(f1[0])) < 0.001 and BroodSpells.frenzy_dmg(fc) > 1.05,
 			"[frenzy] frenzied: speed x%.2f, damage x%.2f for %.1f s" % [f1[0], f1[1], f1[2]])
-	var f2 := BroodSpells.frenzy_of(spit.hp)
-	var f3 := BroodSpells.frenzy_of(240.0)
+	var f2 := BroodSpells.frenzy_of(spit.hp, fc.max_hp)
+	var f3 := BroodSpells.frenzy_of(240.0, fc.max_hp)
 	check(float(f2[0]) > float(f1[0]) and float(f2[1]) > float(f1[1]) and float(f2[2]) > float(f1[2]), "[frenzy] a Spitter (more health) gives more: x%.2f / x%.2f / %.1f s" % f2)
 	check(float(f3[0]) <= 1.0 + float(Defs.BROOD_SPELLS["frenzy"]["speed_max"]) + 0.001 and float(f3[2]) <= float(Defs.BROOD_SPELLS["frenzy"]["t_max"]) + 0.001, "[frenzy] capped: a Brute gives x%.2f / x%.2f / %.1f s" % f3)
 	await wait(0.2)
@@ -212,7 +212,9 @@ func _run() -> void:
 	hurt.hp = 40.0
 	body_at(ap + Vector2(25, 0))
 	var fight := spawn("tyrant_challenger", 0, ap + Vector2(0, -120))
-	spawn("raptor", 0, ap + Vector2(22, -120))
+	var whole := spawn("raptor", 0, ap + Vector2(-22, -120))
+	var hurt_r := spawn("raptor", 0, ap + Vector2(22, -120))
+	hurt_r.hp = hurt_r.max_hp * 0.4
 	for i in 3:
 		var m := spawn("musketeer", 1, ap + Vector2(-60 + i * 30, -250))
 		m.hold_fire = true
@@ -221,7 +223,7 @@ func _run() -> void:
 	BroodSpells.ai_tick(ai, 1.0)
 	var c: Dictionary = BroodSpells.counts.get(0, {})
 	check(int(c.get("devour", 0)) >= 1, "[ai] the computer's hurt Challenger DEVOURs the body beside it")
-	check(int(c.get("frenzy", 0)) >= 1 and BroodSpells.frenzied(fight), "[ai] the computer FRENZYs before the fight, eating the Raptor")
+	check(int(c.get("frenzy", 0)) >= 1 and BroodSpells.frenzied(fight) and hurt_r.dead and not whole.dead, "[ai] the computer FRENZYs in a fight, eating the hurt Raptor (not the whole one)")
 	# a full-health creature by a body: no DEVOUR
 	BroodSpells.counts.clear()
 	var full := spawn("tyrant_challenger", 0, ap + Vector2(-200, 150))
@@ -232,7 +234,8 @@ func _run() -> void:
 	check(int(BroodSpells.counts.get(0, {}).get("devour", 0)) == 0, "[ai] not when it is not hurt")
 	# no FRENZY without enemies near, and never on a costly creature
 	var calm := spawn("tyrant_challenger", 0, ap + Vector2(400, 300))
-	spawn("raptor", 0, ap + Vector2(422, 300))
+	var cr := spawn("raptor", 0, ap + Vector2(422, 300))
+	cr.hp = cr.max_hp * 0.4
 	var calm2 := spawn("tyrant_challenger", 0, ap + Vector2(400, -100))
 	spawn("venom_challenger", 0, ap + Vector2(424, -100))
 	for i in 3:
@@ -244,6 +247,15 @@ func _run() -> void:
 	BroodSpells.ai_tick(ai, 1.0)
 	check(not BroodSpells.frenzied(calm), "[ai] no FRENZY with no fight near")
 	check(not BroodSpells.frenzied(calm2), "[ai] the computer won't eat a Venom Challenger")
+	var only_whole := spawn("tyrant_challenger", 0, ap + Vector2(400, 150))
+	spawn("raptor", 0, ap + Vector2(422, 150))
+	for i in 3:
+		var m3 := spawn("musketeer", 1, ap + Vector2(380 + i * 30, 60))
+		m3.hold_fire = true
+	await wait(0.3)
+	ai.set_meta("bsp_t", 0.0)
+	BroodSpells.ai_tick(ai, 1.0)
+	check(not BroodSpells.frenzied(only_whole), "[ai] nor a Raptor at full health")
 	full.hp = full.max_hp
 
 	# ---- [keys] DEVOUR Q and FRENZY F on a Challenger's card; on the Mother's full card DEVOUR is a click and WORKERS keeps K

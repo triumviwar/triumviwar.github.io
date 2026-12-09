@@ -486,7 +486,10 @@ static func ai_tick(ai, delta: float) -> void:
 					if at != Vector2.INF:
 						u.cmd_cast("acid", at)
 			elif _ai_wants(g, tm, u, s):
-				cast(g, u, s)
+				if s == "frenzy":
+					frenzy(g, u, frenzy_prey(g, u, float(info("frenzy")["ai_hurt"])))
+				else:
+					cast(g, u, s)
 
 
 static func _ai_wants(g: Game, tm: int, u: Unit, s: String) -> bool:
@@ -531,8 +534,8 @@ static func _ai_wants(g: Game, tm: int, u: Unit, s: String) -> bool:
 			var b := devour_body(g, u)
 			return b != null and u.max_hp - u.hp >= minf(devour_heal(u, b), u.max_hp * 0.15)
 		"frenzy":
-			# a fight is on (or about to be) and the meal is cheap: a young one, not a Challenger
-			var prey := frenzy_prey(g, u)
+			# a fight is on and the meal is cheap: a young one (not a Challenger) already hurt, about to die anyway
+			var prey := frenzy_prey(g, u, float(d["ai_hurt"]))
 			if prey == null or value_of(prey) > float(AI_PREY_MAX):
 				return false
 			var foes := 0
@@ -638,8 +641,9 @@ static func devour(g: Game, u: Unit) -> void:
 	_spent(g, u, "devour")
 
 
-## The friendly creature a Tyrant Challenger would eat: the cheapest beside it (null: none).
-static func frenzy_prey(g: Game, u: Unit) -> Unit:
+## The friendly creature a Tyrant Challenger would eat: the cheapest beside it (null: none). `hurt`: only one under that
+## share of its health (the computer's pick).
+static func frenzy_prey(g: Game, u: Unit, hurt := 1.01) -> Unit:
 	var d := info("frenzy")
 	var kinds: Array = d["prey"]
 	var best: Unit = null
@@ -647,7 +651,7 @@ static func frenzy_prey(g: Game, u: Unit) -> Unit:
 	for o in g.units_near(u.position, float(u.radius) + float(d["reach"]) + 30.0):
 		if o == u or o.team != u.team or o.dead or o.off_field or o.aboard or o.is_air() or not kinds.has(o.kind):
 			continue
-		if o.moult_t >= 0.0 or BroodRoot.in_cocoon(o) or (o._k_nb and o.tesla_mode != "packed"):
+		if o.moult_t >= 0.0 or BroodRoot.in_cocoon(o) or (o._k_nb and o.tesla_mode != "packed") or o.hp >= o.max_hp * hurt:
 			continue
 		if o.position.distance_to(u.position) > float(u.radius) + float(o.radius) + float(d["reach"]):
 			continue
@@ -658,20 +662,22 @@ static func frenzy_prey(g: Game, u: Unit) -> Unit:
 	return best
 
 
-## The frenzy a meal of `hp` health gives: [speed x, damage x, seconds].
-static func frenzy_of(hp: float) -> Array:
+## The frenzy a meal of `hp` health gives an eater of `eater_hp` full health: [speed x, damage x, seconds].
+static func frenzy_of(hp: float, eater_hp: float) -> Array:
 	var d := info("frenzy")
-	return [1.0 + minf(float(d["speed_max"]), hp * float(d["speed"])),
-		1.0 + minf(float(d["dmg_max"]), hp * float(d["dmg"])),
-		minf(float(d["t_max"]), float(d["t0"]) + hp * float(d["t_per"]))]
+	var m := hp / maxf(1.0, eater_hp)
+	return [1.0 + minf(float(d["speed_max"]), m * float(d["speed"])),
+		1.0 + minf(float(d["dmg_max"]), m * float(d["dmg"])),
+		minf(float(d["t_max"]), float(d["t0"]) + m * float(d["t_per"]))]
 
 
-static func frenzy(g: Game, u: Unit) -> void:
-	var prey := frenzy_prey(g, u)
+static func frenzy(g: Game, u: Unit, prey: Unit = null) -> void:
+	if prey == null or prey.dead:
+		prey = frenzy_prey(g, u)
 	if prey == null:
 		return
 	var hp := prey.hp
-	var f := frenzy_of(hp)
+	var f := frenzy_of(hp, u.max_hp)
 	var on := frenzied(u)
 	u.nb["fz_s"] = maxf(float(f[0]), float(u.nb.get("fz_s", 1.0)) if on else 1.0)
 	u.nb["fz_d"] = maxf(float(f[1]), float(u.nb.get("fz_d", 1.0)) if on else 1.0)

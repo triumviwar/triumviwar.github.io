@@ -2412,12 +2412,14 @@ const BROOD_SPELLS := {
 ## and lands on it) and heals `share` x the health the body has left, at most `cap` of its own health. The body is gone
 ## (no grub can wrap it, no Missionary raise it). It stands still `eat` s while it eats. Numbers: Claude's choice.
 ## FRENZY (the Tyrant Challenger only): it eats a friendly young or Challenger creature beside it (within `reach` px of
-## the two edges; kinds `prey`) and goes into a frenzy: speed + `speed` x the eaten one's health (at most `speed_max`),
-## damage + `dmg` x it (at most `dmg_max`), for `t0` + `t_per` x it s (at most `t_max`). The eaten one is gone, no body.
+## the two edges; kinds `prey`) and goes into a frenzy. Its size goes by the meal: m = the eaten one's health now as a share
+## of the eater's full health (a full Raptor 38 / 130 = 0.29): speed + `speed` x m (at most `speed_max`), damage + `dmg` x m
+## (at most `dmg_max`), for `t0` + `t_per` x m s (at most `t_max`). The eaten one is gone, no body. The computer eats only
+## a young one under `ai_hurt` of its health (it would die soon anyway: its last life goes into the frenzy).
 	"devour": {"who": ["tyrant_challenger", "venom_challenger", "storm_challenger", "tyrannosaur", "dilophosaurus", "pterodactyl", "brood_mother"],
 		"cd": 20.0, "reach": 64.0, "air_reach": 160.0, "share": 1.5, "cap": 0.35, "eat": 0.8},
-	"frenzy": {"who": "tyrant_challenger", "cd": 30.0, "reach": 40.0, "speed": 0.004, "speed_max": 0.4, "dmg": 0.005,
-		"dmg_max": 0.5, "t0": 5.0, "t_per": 0.03, "t_max": 12.0,
+	"frenzy": {"who": "tyrant_challenger", "cd": 30.0, "reach": 40.0, "speed": 1.0, "speed_max": 0.5, "dmg": 1.5,
+		"dmg_max": 0.75, "t0": 6.0, "t_per": 15.0, "t_max": 14.0, "ai_hurt": 0.6,
 		"prey": ["raptor", "spitter", "brute", "mist_toad", "tyrant_challenger", "venom_challenger"]},
 }
 const MOTHER_BITE := {"splash": 44.0, "splash_k": 0.5, "cone_reach": 140.0, "cone_deg": 55.0, "cone_k": 0.6, "cone_n": 6}
