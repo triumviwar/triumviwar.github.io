@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.429": ["Arte: os cavalos do Criador de Cavalos estão maiores (0,85 de um cavalo real, antes 0,42) e ficam numa fila diagonal virados para sudeste, levantando e abaixando a cabeça em vez de andar."],
 	"0.38.428": ["Preparação: o curral do Criador de Cavalos agora pode mostrar os cavalos em fila, levantando e abaixando a cabeça (ainda não ligado)."],
 	"0.38.427": ["Notas: três problemas de sprites na lista de arte a fazer (as caminhadas na diagonal da Larva e do Desafiante Tirano, o golpe na diagonal do Pêndulo)."],
 	"0.38.426": ["Arte: os homens treinando no pátio do Quartel (e o boneco de palha e o cavalo de madeira) estão maiores, 0,85 de um soldado real (antes 0,72), parecendo mais com os soldados que saem dele."],

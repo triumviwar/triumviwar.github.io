@@ -320,9 +320,10 @@ func _paddock() -> void:
 		for d in [d0, d1]:
 			if pow(d.x / (L._pad_r.x * 1.02), 2.0) + pow(d.y / (L._pad_r.y * 1.02), 2.0) > 1.0:
 				inside = false
-		moved = moved or L._h_pos[0] != p0
+		moved = moved or L._h_pos[0] != p0 or L._h_mode[0] == 2
 		await physics_frame
-	check(moved, "training: a horse walks about")
+	# (owner 2026-12-09: lined up, they stand in their row and graze by turns instead of walking)
+	check(moved, "training: a horse walks about" if not L._lined() else "training: a horse grazes in its row")
 	check(inside, "they keep to the paddock")
 	hb.die()
 	check(L.pad_state == "" and L.horses_shown() == 0, "destroyed: no horses")

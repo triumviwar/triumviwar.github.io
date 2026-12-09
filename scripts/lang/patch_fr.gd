@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.429": ["Graphismes : les chevaux de l'Élevage sont plus grands (0,85 d'un vrai cheval, contre 0,42) et se tiennent en rang diagonal tournés vers le sud-est, levant et baissant la tête tour à tour au lieu de se promener."],
 	"0.38.428": ["Préparation : l'enclos de l'Élevage de chevaux peut désormais montrer ses chevaux en rang, tête levée ou baissée tour à tour (pas encore activé)."],
 	"0.38.427": ["Notes : trois problèmes de sprites ajoutés à la liste des tâches artistiques (les marches en diagonale de la Larve et du Challenger Tyran, le coup en diagonale du Pendule)."],
 	"0.38.426": ["Graphismes : les hommes à l'exercice dans la cour de la Caserne (et leur mannequin de paille et leur cheval de bois) sont plus grands, 0,85 d'un vrai soldat (contre 0,72), plus proches des soldats qui en sortent."],

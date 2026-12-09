@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.429": ["Grafica: i cavalli dell'Allevamento sono più grandi (0,85 di un cavallo vero, prima 0,42) e stanno in una fila diagonale rivolti a sud-est, alzando e abbassando la testa a turno invece di girare."],
 	"0.38.428": ["Preparazione: il recinto dell'Allevamento di cavalli ora può mostrare i cavalli in fila, a testa alta e bassa a turno (non ancora attivo)."],
 	"0.38.427": ["Note: tre problemi di sprite aggiunti alla lista dei lavori grafici (le camminate in diagonale della Larva e dello Sfidante Tiranno, il colpo in diagonale del Pendolo)."],
 	"0.38.426": ["Grafica: gli uomini che si addestrano nel cortile della Caserma (e il loro fantoccio di paglia e cavallo di legno) sono più grandi, 0,85 di un soldato vero (prima 0,72), più simili ai soldati che ne escono."],

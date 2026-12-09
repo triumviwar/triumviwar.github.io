@@ -95,7 +95,7 @@ MAN_ANIMS = ["aim_e", "fire_e", "reload_e", "idle_e"]
 # Horse Breeder: the part of the paddock the horses walk (an ellipse on the ground, sheet px:
 # centre, radii), behind the fences' top rails and clear of the trough
 PADDOCK = {"built": ((243, 466), (62, 15)), "damaged": ((1022, 466), (52, 14))}
-HORSE_SCALE = 0.42    # of the riderless horse (98x70 cell)
+HORSE_SCALE = 0.85    # of the riderless horse (98x70 cell; was 0.42, owner 2026-12-09)
 HORSE_ANIMS = ["idle", "walk", "graze"]
 DIRS = ["s", "se", "e", "ne", "n"]
 

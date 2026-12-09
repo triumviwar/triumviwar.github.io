@@ -90,7 +90,9 @@ const PLACE_MOUNT := 1      # the mounted man's cell on the prop
 const PLACE_SIDE := 2       # next to the prop
 const PLACE_SABRE := 3      # beside the dummy
 
-## The Horse Breeder's paddock: `busy` horses walk slowly about it while it trains, stopping now
+## The Horse Breeder's paddock (owner 2026-12-09: the horses at 0.85 of a real horse, LINED UP in a diagonal row
+## facing south-east (`line`, `face`), head up or grazing by turns, never walking; with no `line` they walk as below):
+## `busy` horses walk slowly about it while it trains, stopping now
 ## and then to stand or graze (`rest` s, from .. to); idle, `idle` of them stands still. They
 ## keep to an ellipse on the ground (`centre`, `radius`, from the base point) behind the fences'
 ## top rails, so nothing of the stable is in front of them. Loose horses, nobody's: the riderless
@@ -98,10 +100,10 @@ const PLACE_SABRE := 3      # beside the dummy
 ## in a coat picked by the building's cell. `anchor`: the hooves in the strip's cell.
 const PADDOCK_ART := {
 	"strip": "res://assets/buildings/paddock_horse/%s_%s.png", "mask": "res://assets/buildings/paddock_horse/mask/%s_%s.png",
-	"anchor": Vector2(20.6, 27.7),
-	"states": {"built": {"centre": Vector2(14.2, -35.1), "radius": Vector2(22.0, 5.3)},
-		"damaged": {"centre": Vector2(20.6, -34.0), "radius": Vector2(18.4, 5.0)}},
-	"busy": 2, "idle": 1, "max": 5, "speed": 6.0, "walk_fps": 5.0, "graze_fps": 1.5, "rest": Vector2(1.5, 4.5),
+	"anchor": Vector2(41.65, 56.1),
+	"states": {"built": {"centre": Vector2(14, -24), "radius": Vector2(30, 8), "line": Vector2(22, -8)},
+		"damaged": {"centre": Vector2(19, -23), "radius": Vector2(26, 7), "line": Vector2(20, -7)}},
+	"busy": 2, "idle": 1, "max": 5, "face": 1, "speed": 6.0, "walk_fps": 5.0, "graze_fps": 1.5, "rest": Vector2(1.5, 4.5),
 }
 const HORSE_ANIMS := ["idle", "walk", "graze"]
 const HORSE_DIRS := ["s", "se", "e", "ne", "n"]
