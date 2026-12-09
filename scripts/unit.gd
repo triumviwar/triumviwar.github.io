@@ -180,6 +180,10 @@ var auto_repair := false        # REPAIR autocast: idle, it fixes damaged buildi
 var _cold := false
 var cw := {}                 # Clockwork roster prototype state (scripts/cw_units.gd)
 var slow_t := 0.0              # slowed (acid clouds: the Storm Engine's)
+var fear_t := 0.0              # frightened by a Tyrant Sire's ROAR: falls back, no attacking (scripts/brood_spells.gd)
+var fear_from := Vector2.ZERO   # where the roar came from
+var gale_t := 0.0              # a flyer blown by a Storm Sire's GALE: s of the push left
+var gale_v := Vector2.ZERO      # its push (px a second)
 var kills := 0:                 # veterancy: enemy kills only (a chevron over it from bronze: VetChevrons)
 	set(v):
 		kills = v
@@ -2328,6 +2332,10 @@ func _cast(delta: float) -> Vector2:
 		frame_i = 0
 		anim_t = 0.0
 		return Vector2.ZERO
+	if _k_nb and tesla_mode != "packed":
+		game.tell(team, "Rooted, he spits only within his reach: uproot him or pick a nearer spot.")
+		cmd_stop()
+		return Vector2.ZERO
 	if deploys() and tesla_mode != "packed":
 		if tesla_mode == "deployed":
 			tesla_mode = "packing"
@@ -4028,6 +4036,12 @@ func _tick_unit(delta: float) -> void:
 		if visible and game.view_rect.has_point(position):
 			queue_redraw()       # (the shimmer and the bar)
 		return
+	if fear_t > 0.0 or gale_t > 0.0 or (_k_fac == "brood" and nb.has("swl")):
+		# (brood-casters: a frightened unit falls back, a gale carries a flyer, a called Raptor withers: BroodSpells)
+		if BroodSpells.unit_tick(self, delta):
+			if not dead:
+				_animate(delta)
+			return
 	if kind == Defs.SPRINGER and jump_cd <= 0.0:
 		_springer_t -= delta
 		if _springer_t <= 0.0:
@@ -5584,6 +5598,8 @@ func _strike(e: Entity) -> void:
 				game.spawn_effect("dust", e.position, 1.4).scale = Vector2(0.6, 0.6)
 			Sfx.play_any(["combat/%s_attack" % kind, {"raptor": "bite", "brute": "bite", "grub": "bite", "thresher": "gear_hit", "bulwark": "gear_hit", "windup_soldier": "clash", "winder": "gear_hit"}.get(kind, "clash")], position)
 			game.spawn_effect("hit", e.center() + Vector2(randf_range(-4, 4), randf_range(-4, 4)), 0.6)
+			if kind == "brood_mother":
+				BroodSpells.mother_bite(self, e, dmg)      # (brood-casters: from stage 2 her bite splashes, from stage 3 a cone)
 			if kind == "brute" and e is Unit and not e.dead:
 				var push: Vector2 = (e.position - position).normalized() * 26.0
 				e.position = game.resolve_terrain(e.position + push, e.position, e.ground_r(), e.team)

@@ -200,6 +200,8 @@ func _tick_ai(delta: float) -> void:
 		return
 	_tg("brood/micro")
 	AIBroodMicro.tick(self, delta)          # (brood-micro: the creatures' fight micro, scripts/ai_brood_micro.gd)
+	_tg("brood/spells")
+	BroodSpells.ai_tick(self, delta)        # (brood-casters: the fathers' and the Mother's spells; `broodspells:off`)
 	if not _phased:
 		_nb_think = first_phase([1.6, 1.0, 0.6, 0.4][clampi(difficulty, 0, 3)])      # (brood-spot-study: AI.first_phase)
 	_nb_think -= delta

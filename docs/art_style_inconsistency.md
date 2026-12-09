@@ -896,3 +896,11 @@ Painted by ChatGPT, put together in code:
 - The Springer's ground shot (tools/import_springer_shoot.py): the sheets' frames reordered so the arm is all the way out
   on the shot frame. In south-east, north-east and north the second arm is raised sideways (away from where the robot
   faces). Wanted: those three rows redrawn with both arms pointing the way it faces.
+
+## The Brood's spell icons and effects (brood-casters, 2026-12-09, docs/brood_casters.md)
+- The six spell buttons (ROAR, ACID CLOUD, GALE, MEND, SWARM CALL, QUAKE) are stand-in icons drawn in code
+  (BroodSpells.icon, names ab_bs_<spell>): flat shapes on a dark green square. A painted set in the Brood icon style
+  (assets/icons/brood/ab_bs_<spell>.png) replaces them with no code change.
+- Their effects reuse what is there: coloured ground rings (GroundMarks "roar", "gale", "mend", "quake"), the miasma cloud
+  tinted yellow-green for ACID CLOUD, dust puffs for QUAKE. A frightened unit has no mark of its own yet (it just falls
+  back); a small fear mark over its head would read better.

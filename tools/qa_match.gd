@@ -782,7 +782,8 @@ func _finish() -> void:
 		"cw_micro": {"0": AICwMicro.counters(0), "1": AICwMicro.counters(1)},      # (clockwork-micro: its parts' counters, a team each)
 		"wcc": _wcc_counters(),     # (wr1000-crown-clockwork: how often each AIWccr change acted, a side each)
 		"brood_linger": _linger_counters(),
-		"brood_micro": AIBroodMicro.counts.duplicate(true),      # (brood-micro: its parts' counters, a side each)
+		"brood_micro": AIBroodMicro.counts.duplicate(true),
+		"brood_spells": BroodSpells.counts.duplicate(true),      # (brood-casters: casts, a side each)      # (brood-micro: its parts' counters, a side each)
 		"bench": _bench_report(),
 		"float": _float,                                  # (ai-float-posts: the float counter, a side each)
 		"posts": range(n).map(func(tm: int) -> Dictionary: return AIPosts.report(_ai(tm))),      # (ai-float-posts: post changes)

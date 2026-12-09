@@ -4316,6 +4316,8 @@ func supply_used(t: int) -> int:
 	var n := 0
 	for u in units:
 		if u.team == t and not u.dead:
+			if u._k_fac == "brood" and u.nb.has("swl"):
+				continue         # (a Raptor of the Mother's SWARM CALL: no supply, it withers: BroodSpells)
 			n += int(u.d["supply"])
 			if u._k_still and u.kind == BroodNew.EGG and not u.nb.has("out"):
 				var ek := String(u.nb.get("k", "grub"))      # (a Brood egg holds its creature's supply)
@@ -6148,7 +6150,7 @@ func _draw_fields() -> void:
 			draw_ring.call(e.position, Defs.TESLA_FIELD * T * field_mult(e.team), 0.9)
 	if controls and controls.mode == "cast" and controls.cast_spell != "tongue" and controls.cast_spell != "jump":
 		var info: Dictionary = spell_info(controls.cast_spell)
-		var col: Color = {"storm": Color(0.55, 0.8, 1.0, 0.9), "fog": Color(0.75, 0.85, 0.8, 0.9), "scatter": Color(0.95, 0.75, 0.35, 0.9)}.get(controls.cast_spell, Color(0.6, 1.0, 0.35, 0.9))
+		var col: Color = {"storm": Color(0.55, 0.8, 1.0, 0.9), "fog": Color(0.75, 0.85, 0.8, 0.9), "acid": Color(0.75, 1.0, 0.3, 0.9), "scatter": Color(0.95, 0.75, 0.35, 0.9)}.get(controls.cast_spell, Color(0.6, 1.0, 0.35, 0.9))
 		var at: Vector2 = get_global_mouse_position() if Settings.pc() else camera.get_screen_center_position()
 		field_layer.draw_set_transform(at, 0.0, Vector2(1.0, FIELD_Y))
 		field_layer.draw_circle(Vector2.ZERO, float(info["radius"]), Color(col.r, col.g, col.b, 0.12))
@@ -8222,10 +8224,10 @@ var zones: Array = []
 
 ## A spell's numbers (range, radius, cast time...) and who casts it.
 static func spell_info(spell: String) -> Dictionary:
-	return {"storm": Defs.STORM, "fog": Defs.FOG, "miasma": Defs.MIASMA, "scatter": Defs.COG_SCATTER}.get(spell, Defs.FOG)
+	return {"storm": Defs.STORM, "fog": Defs.FOG, "miasma": Defs.MIASMA, "scatter": Defs.COG_SCATTER, "acid": Defs.BROOD_SPELLS["acid"]}.get(spell, Defs.FOG)
 
 
-const CASTERS := {"storm": "stormcaller", "fog": "mist_toad", "miasma": "mist_toad", "scatter": "great_winder"}      # (scatter: the Great Winder's SCATTER COGS, scripts/cog_scatter.gd)
+const CASTERS := {"storm": "stormcaller", "fog": "mist_toad", "miasma": "mist_toad", "scatter": "great_winder", "acid": "dilophosaurus"}      # (scatter: the Great Winder's SCATTER COGS, scripts/cog_scatter.gd)
 
 
 ## The research a spell needs ("" none): the Mist Toad's FOG and MIASMA (Defs.RESEARCH "spell").
@@ -8256,6 +8258,8 @@ func spell_problem(u: Unit, spell: String) -> String:
 			return "Not enough energy: a storm burns %d stored batteries." % int(Defs.STORM["cost2"])
 	elif spell == "scatter":
 		return CogScatter.problem(u)
+	elif spell == "acid":
+		return BroodSpells.problem(self, u, "acid")      # (the Venom Sire's ACID CLOUD: its cooldown, scripts/brood_spells.gd)
 	elif not CASTERS.has(spell):
 		return "Nobody here can cast that."
 	return ""
@@ -8425,6 +8429,13 @@ func cast_order(list: Array, spell: String, p: Vector2) -> void:
 		tell(list[0].team, why)
 
 
+## THE BROOD'S SPELLS (brood-casters): the selected father or Mother casts an instant spell (ROAR, GALE, MEND, SWARM CALL,
+## QUAKE; ACID CLOUD goes by cast_order): scripts/brood_spells.gd.
+func brood_spell(list: Array, spell: String) -> void:
+	if net_forward(self, "brood_spell", [list, spell]): return
+	BroodSpells.order(self, list, spell)
+
+
 func cast_spell(u: Unit, spell: String, p: Vector2) -> void:
 	var w := spell_problem(u, spell)
 	if w != "":
@@ -8452,9 +8463,11 @@ func cast_spell(u: Unit, spell: String, p: Vector2) -> void:
 		z["r"] = float(Defs.STORM["radius"])
 		z["t"] = float(Defs.STORM["time"])
 		Sfx.play_any(["combat/tesla_attack", "zap"], p)
+	elif spell == "acid":
+		BroodSpells.acid_start(self, u, z)
 	zones.append(z)
 	_zone_fx(z, "in")
-	area_mark("oval", u.team, p, Vector2.ZERO, float(z["r"]), 0.0, {"storm": "storm", "fog": "fog", "miasma": "miasma"}.get(spell, "fog"), float(z["t"]), false, true)
+	area_mark("oval", u.team, p, Vector2.ZERO, float(z["r"]), 0.0, {"storm": "storm", "fog": "fog", "miasma": "miasma", "acid": "acid"}.get(spell, "fog"), float(z["t"]), false, true)
 	if mlog:
 		var inside := 0
 		for o in units_near(p, float(z["r"])):
@@ -8468,7 +8481,7 @@ func cast_spell(u: Unit, spell: String, p: Vector2) -> void:
 func _zone_fx(z: Dictionary, stage: String) -> void:
 	if z["kind"] == "scatter":
 		return           # (SCATTER COGS draws its own litter: CogScatter, Game.cog_layer)
-	var name: String = ("miasma_" if z["kind"] == "miasma" else "storm_") + stage
+	var name: String = ("miasma_" if z["kind"] == "miasma" or z["kind"] == "acid" else "storm_") + stage
 	if z["kind"] == "fog":
 		_fog_fx(z, stage)
 		return
@@ -8486,6 +8499,9 @@ func _zone_fx(z: Dictionary, stage: String) -> void:
 	# the storm lies on the ground under the units it stuns; the cloud drifts over them
 	fx.z_index = -1 if z["kind"] == "storm" else 2
 	fx.modulate.a = 0.85 if z["kind"] == "storm" else 0.65
+	if z["kind"] == "acid":
+		fx.modulate = Color(0.75, 1.0, 0.3, 0.6)      # (the Venom Sire's ACID CLOUD: the miasma cloud turned acid yellow-green)
+		fx.z_index = -1
 	z["fx"] = fx
 	z["in_t"] = float(info["frames"]) / 14.0
 
@@ -8759,6 +8775,9 @@ func _tick_zones(delta: float) -> void:
 			_zone_fx(z, "loop")
 		if z["kind"] == "fog":
 			_drift_fog(z, delta)
+			continue
+		if z["kind"] == "acid":
+			BroodSpells.tick_acid(self, z, delta)      # (the Venom Sire's ACID CLOUD)
 			continue
 		if z["kind"] == "scatter":
 			CogScatter.tick_zone(self, z, delta)      # (SCATTER COGS: enemies in the litter are slowed)

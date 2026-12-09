@@ -1,0 +1,106 @@
+# brood-casters (owner 2026-12-09): the three fathers' and the Brood Mother's spells (scripts/brood_spells.gd)
+# (MEND is already in 18_great_winder.txt)
+
+> ROAR
+pt RUGIDO
+es RUGIDO
+
+> ACID CLOUD
+pt NUVEM ÁCIDA
+es NUBE ÁCIDA
+
+> GALE
+pt VENDAVAL
+es VENDAVAL
+
+> SWARM CALL
+pt CHAMADO DO ENXAME
+es LLAMADA DEL ENJAMBRE
+
+> QUAKE
+pt TREMOR
+es TEMBLOR
+
+> Roar
+pt Rugido
+es Rugido
+
+> Acid Cloud
+pt Nuvem Ácida
+es Nube Ácida
+
+> Gale
+pt Vendaval
+es Vendaval
+
+> Mend
+pt Curar
+es Sanar
+
+> Swarm Call
+pt Chamado do Enxame
+es Llamada del Enjambre
+
+> Quake
+pt Tremor
+es Temblor
+
+> ROAR!
+pt RUGIDO!
+es ¡RUGIDO!
+
+> GALE!
+pt VENDAVAL!
+es ¡VENDAVAL!
+
+> Cooldown %d s
+pt Recarga %d s
+es Recarga %d s
+
+> Needs the Brood Mother at stage %d (GROW her).
+pt Precisa da Mãe da Ninhada no estágio %d (faça-a CRESCER).
+es Necesita a la Madre de la Nidada en la etapa %d (hazla CRECER).
+
+> Not ready yet: %d s.
+pt Ainda não está pronto: %d s.
+es Aún no está listo: %d s.
+
+> It can't cast now.
+pt Não pode lançar agora.
+es No puede lanzarlo ahora.
+
+> Not out of its cocoon yet.
+pt Ainda não saiu do casulo.
+es Aún no ha salido del capullo.
+
+> Rooted, he spits only within his reach: uproot him or pick a nearer spot.
+pt Enraizado, ele só cospe ao seu alcance: desenraíze-o ou escolha um lugar mais perto.
+es Enraizado, solo escupe a su alcance: desenráizalo o elige un sitio más cerca.
+
+> acid cloud (it eats at the enemies on the ground inside)
+pt nuvem ácida (corrói os inimigos no chão dentro dela)
+es nube ácida (corroe a los enemigos en el suelo dentro de ella)
+
+> He roars: enemies on the ground within %d tiles are frightened for %d s. They fall back from him and cannot attack. Heavy engines, guns, the Sires and the Brood Mother shrug it off.
+pt Ele ruge: os inimigos no chão a até %d casas ficam assustados por %d s. Recuam para longe dele e não podem atacar. Máquinas pesadas, canhões, os Pais e a Mãe da Ninhada não se abalam.
+es Ruge: los enemigos en el suelo a menos de %d casillas quedan asustados %d s. Retroceden lejos de él y no pueden atacar. Las máquinas pesadas, los cañones, los Padres y la Madre de la Nidada no se inmutan.
+
+> Pick a spot within %d tiles: an acid cloud lies there for %d s and eats %d health a second from every enemy on the ground inside, x%.1f on light units and x%.1f on workers. Rooted, he spits it only within his reach.
+pt Escolha um lugar a até %d casas: uma nuvem ácida fica ali por %d s e tira %d de vida por segundo de cada inimigo no chão dentro dela, x%.1f em unidades leves e x%.1f em trabalhadores. Enraizado, ele só a cospe ao seu alcance.
+es Elige un sitio a menos de %d casillas: una nube ácida queda ahí %d s y quita %d de vida por segundo a cada enemigo en el suelo dentro de ella, x%.1f a las unidades ligeras y x%.1f a los trabajadores. Enraizado, solo la escupe a su alcance.
+
+> He beats his wings: enemy flyers within %d tiles are blown about %d tiles away and staggered for %.1f s.
+pt Ele bate as asas: os voadores inimigos a até %d casas são soprados uns %d casas para longe e ficam atordoados por %.1f s.
+es Bate las alas: los voladores enemigos a menos de %d casillas salen despedidos unas %d casillas y quedan aturdidos %.1f s.
+
+> Her creatures within %d tiles (not herself) heal %d%% of their health at once.
+pt Suas criaturas a até %d casas (não ela mesma) recuperam %d%% da vida de uma vez.
+es Sus criaturas a menos de %d casillas (no ella misma) recuperan el %d%% de su vida de golpe.
+
+> Stage 2: %d Raptors burst from her at once. They need no supply and wither after %d s. From stage 2 her bite also splashes the enemies round its target.
+pt Estágio 2: %d Raptores saem dela de uma vez. Não precisam de suprimento e murcham depois de %d s. A partir do estágio 2 a mordida dela também atinge os inimigos em volta do alvo.
+es Etapa 2: %d Raptores brotan de ella de golpe. No necesitan suministro y se marchitan tras %d s. Desde la etapa 2 su mordisco también alcanza a los enemigos alrededor del objetivo.
+
+> Stage 3: she shakes the ground: enemies on the ground within %d tiles are slowed for %d s. From stage 3 her bite sweeps a wide cone in front of her.
+pt Estágio 3: ela sacode o chão: os inimigos no chão a até %d casas ficam mais lentos por %d s. A partir do estágio 3 a mordida dela varre um cone largo à sua frente.
+es Etapa 3: sacude el suelo: los enemigos en el suelo a menos de %d casillas quedan ralentizados %d s. Desde la etapa 3 su mordisco barre un cono ancho delante de ella.
