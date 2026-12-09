@@ -18,24 +18,37 @@ import qa_matches as qm
 DATA = os.path.join(qm.ROOT, "docs/brood_ramp_block/data")
 # (the arms as they are switched now: the ramp block is OFF by default; when the data was made it was ON by default,
 # `rampblock:off` the off arm and `rampblock:nopost` the no-post arm: the same three games)
-ARMS = {"on": ["rampblock:on", "rampblock:post"], "off": [], "nopost": ["rampblock:on"], "ready": ["rampblock:on", "rampblock:ready"]}
+ARMS = {"on": ["rampblock:on", "rampblock:post"], "off": [], "nopost": ["rampblock:on"], "ready": ["rampblock:on", "rampblock:ready"],
+        "scout": ["rampblock:on", "rampblock:scout"]}
+# (rampblock-scout, 2026-12-09: the code had moved on since the first data (fog rules 0.38.414 and more), so off, nopost and
+# scout were all played again on 0.38.419 into DATA2 with `--fresh`, plus the harass practice player and the mirror)
+DATA2 = os.path.join(qm.ROOT, "docs/brood_ramp_block/scout_data")
 END = 600
 CELL = ""
 CELLS = [("crown", 10), ("clockwork", 4)]
+CELLS2 = [("crown", 12), ("clockwork", 4), ("brood", 4), ("harass", 6)]
+FRESH = False
 RIDERS = ("cuirassier", "dragoon")
 
 
 def games():
     out = []
     i = 0
-    for foe, k in CELLS:
+    for foe, k in (CELLS2 if FRESH else CELLS):
         for j in range(k):
-            m = qm.PARITY_MAPS[i % 6]
+            m = qm.PARITY_MAPS[i % 6] if not FRESH else qm.PARITY_MAPS[j % 6]
             spot = j % 2
-            seed = 1208001 + i
-            me, op = ("brood", "optimal"), (foe, "optimal")
-            s1, s2 = (me, op) if spot == 0 else (op, me)
-            out.append(("g%02d_br_%s_%s_s%d" % (i, qm.SHORT[foe], m, spot), m, seed, [(s1[0], s1[1], 0), (s2[0], s2[1], 1)]))
+            seed = (1208001 if not FRESH else 1209001) + i
+            me = ("brood", "optimal")
+            if foe == "harass":
+                # (the harass practice player, docs/bench_harass.md: a Crown that rides into the main like a person)
+                s1 = (me[0], me[1], 0) if spot == 0 else ("crown", "balanced", 0, "harass")
+                s2 = ("crown", "balanced", 1, "harass") if spot == 0 else (me[0], me[1], 1)
+                out.append(("g%02d_br_hz_%s_s%d" % (i, m, spot), m, seed, [s1, s2]))
+            else:
+                op = (foe, "optimal")
+                s1, s2 = (me, op) if spot == 0 else (op, me)
+                out.append(("g%02d_br_%s_%s_s%d" % (i, qm.SHORT[foe], m, spot), m, seed, [(s1[0], s1[1], 0), (s2[0], s2[1], 1)]))
             i += 1
     return out
 
@@ -81,7 +94,7 @@ def one(d):
 def run(arm):
     qm.EXTRA = ARMS[arm]
     out = "/tmp/claude-0/-home-claude/3bf5c283-94b1-59fe-b83b-7f9d81ecfc35/scratchpad/rb/run/" + arm
-    data = os.path.join(DATA, arm)
+    data = os.path.join(DATA2 if FRESH else DATA, arm)
     gl = games()
     if CELL:
         gl = [g for g in gl if g[0].split("_")[2] == CELL]
@@ -93,7 +106,7 @@ def table(on="on"):
     rows = {}
     for arm in ("off", on):
         for g in games():
-            r = one(os.path.join(DATA, arm, g[0]))
+            r = one(os.path.join(DATA2 if FRESH else DATA, arm, g[0]))
             if r:
                 rows.setdefault(g[0], {})[arm] = r
     print("| game | off | on | g off | g on | grubs to riders off / on | all lost to riders off / on | riders killed off / on | income 6:00 off / on | income 8:00 off / on | shut (first, s shut) |")
@@ -125,6 +138,7 @@ def table(on="on"):
 
 
 if __name__ == "__main__":
+    FRESH = "--fresh" in sys.argv
     if sys.argv[1] == "run":
         CELL = sys.argv[sys.argv.index("--cell") + 1] if "--cell" in sys.argv else ""
         run(sys.argv[2])
