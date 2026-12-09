@@ -796,7 +796,7 @@ const BASE_UNITS := {
 		"ne": [Vector2(89, 180), Vector2(89, 180)],
 		"n": [Vector2(89, 180), Vector2(89, 180)],
 	}, "gunner_cell": Vector2i(54, 49), "gunner_anchor": Vector2(13, 31), "gunner_frames": {"idle": 2, "down": 3, "up": 3}},
-	"powder_wagon": {"cell": Vector2i(60, 80), "anchor": Vector2(30, 69), "frames": {
+	"powder_wagon": {"cell": Vector2i(114, 114), "anchor": Vector2(57, 98), "frames": {
 		"death_e": 4,
 		"death_n": 4,
 		"death_ne": 4,
@@ -812,11 +812,11 @@ const BASE_UNITS := {
 		"unload_ne": 1,
 		"unload_s": 1,
 		"unload_se": 1,
-		"walk_e": 6,
-		"walk_n": 6,
-		"walk_ne": 6,
-		"walk_s": 6,
-		"walk_se": 6,
+		"walk_e": 8,
+		"walk_n": 8,
+		"walk_ne": 8,
+		"walk_s": 8,
+		"walk_se": 8,
 	}},
 	"musketeer_armoured": {"cell": Vector2i(90, 36), "anchor": Vector2(45, 34), "frames": {
 		"fireup_n": 2,

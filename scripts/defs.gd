@@ -642,8 +642,9 @@ const TENSION_USERS := ["escapement", "cuckoo_house", "heavy_works"]
 const SPRINGER_JUMP := {"range": 160.0, "crouch": 0.35, "land": 0.2, "air": 0.3, "air_speed": 520.0, "peak": 20.0, "peak_per": 0.22,
 	"cooldown": 10.0, "search": 2, "ai_low": 0.4}
 const SPRINGER_SHOT := {"shot_scale": 0.42, "fly_scale": 0.52, "muzzle_scale": 0.5, "speed": 520.0,
-	"tips": {"r": {"s": Vector2(-28, -13), "se": Vector2(-22, -11), "e": Vector2(24, -15), "ne": Vector2(25, -13), "n": Vector2(25, -11)},
-		"l": {"s": Vector2(27, -13), "se": Vector2(24, -12), "e": Vector2(22, -21), "ne": Vector2(-24, -18), "n": Vector2(-25, -12)}}}
+	"tips": {"r": {"s": Vector2(-23, -40), "se": Vector2(-23, -29), "e": Vector2(31, -37), "ne": Vector2(27, -45), "n": Vector2(17, -34)},
+		"l": {"s": Vector2(20, -41), "se": Vector2(26, -31), "e": Vector2(31, -42), "ne": Vector2(-25, -35), "n": Vector2(-20, -33)}}}
+## (2026-12-09: the arm RAISED for the ground shot, ChatGPT's sheets: tools/import_springer_shoot.py prints these tips.)
 
 
 ## The raised arm (shooting at a FLYER: the "attack_up" strip, tools/jack_guide/attack_up.py): the drill tip on the fire frame per
@@ -998,7 +999,7 @@ const UNITS := {
 	"powder_wagon": {
 		"tags": ["armored"],
 		"name": "Powder Wagon", "hp": 220, "armor": 1, "speed": 38, "cost": 70, "cost2": 30, "time": 25.0, "supply": 2,
-		"sight": 7, "range": 0, "damage": 0, "cooldown": 1.0, "radius": 16, "from": "foundry",
+		"sight": 7, "range": 0, "damage": 0, "cooldown": 1.0, "radius": 22, "from": "foundry",
 		"no_attack": true, "faction": "crown", "needs_horse": true,
 		"about": "Carries 120 shots of powder for the army: musketeers and cannons within 3 tiles refill from it. Fills up near a Mill, Barracks or Town Hall (1 powder a shot); SUPPLY (on from the start; G turns it off) has your Town Hall's haulers bring kegs from the Powder Mill when it's out in the field (assign Labourers to the Town Hall; nobody is taken off a farm or mill). No weapon, and when it's destroyed it blows up (more powder, bigger blast; friends too): guard it.",
 	},
