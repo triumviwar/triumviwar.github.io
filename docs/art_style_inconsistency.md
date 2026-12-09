@@ -884,3 +884,11 @@ All drawn IN CODE by GearLinks.draw_shaft (stand-ins; the ChatGPT prompts and re
   the Brood's Egg Bed, the panel signs, the emblems and banners, and two new marks in WWMarks: the Brood leader PIECE
   (a disc with the RTS portrait, size pips, a gold ring) and the CUT-OFF mark on a Clockwork region (a gear with a red
   ring and stroke). A painted cut-off seal (a broken brass chain) would suit it.
+
+## The Brood's spell icons and effects (brood-casters, 2026-12-09, docs/brood_casters.md)
+- The six spell buttons (ROAR, ACID CLOUD, GALE, MEND, SWARM CALL, QUAKE) are stand-in icons drawn in code
+  (BroodSpells.icon, names ab_bs_<spell>): flat shapes on a dark green square. A painted set in the Brood icon style
+  (assets/icons/brood/ab_bs_<spell>.png) replaces them with no code change.
+- Their effects reuse what is there: coloured ground rings (GroundMarks "roar", "gale", "mend", "quake"), the miasma cloud
+  tinted yellow-green for ACID CLOUD, dust puffs for QUAKE. A frightened unit has no mark of its own yet (it just falls
+  back); a small fear mark over its head would read better.
