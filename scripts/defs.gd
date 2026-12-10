@@ -2537,7 +2537,7 @@ const BIOME_AVOID := {
 	"heath": ["Green", "Purple", "Pink"], "jungle": ["Green", "Teal"], "canyon": ["Orange", "Red"],
 	"tundra": ["Blue", "Teal"], "ashland": ["Red", "Orange"], "pinewood": ["Green", "Orange"],
 	"steppe": ["Yellow", "Orange"], "coast": ["Teal", "Yellow"], "oldkingdom": ["Green"], "bog": ["Green"],
-	"glowwood": ["Teal", "Blue"], "fall": ["Orange", "Yellow", "Red"], "badlands": ["Yellow"],
+	"glowwood": ["Green"], "fall": ["Orange", "Yellow", "Red"], "badlands": ["Yellow"],
 	"varzea": ["Green", "Orange"], "highlands": ["Green", "Yellow"], "sertao": ["Orange", "Red", "Yellow"],
 	"savanna": ["Yellow", "Orange", "Red"], "monsoon": ["Green", "Red"], "mangrove": ["Green", "Teal"],
 	"ice": ["Blue", "Teal"],

@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.459", "items": [
+		"GLIMMERDEEP is an Earth forest now: its glowing blue-teal fungus ground looked like another planet; it is a dark old peat wood of moss and bog (like Ireland's bog woods or the Black Forest). The layout is unchanged. The story is on Earth, and no map may look alien.",
+	]},
 	{"v": "0.38.458", "items": [
 		"Campaign: WATCH on a mission's briefing lets the computer play your side while you watch (nothing is recorded). In a mission, the menu has LET THE COMPUTER PLAY and TAKE CONTROL to hand your side over and back. Online campaign rooms can give any seat to the computer, so you and a friend can also just watch.",
 	]},

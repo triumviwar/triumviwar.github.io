@@ -122,9 +122,11 @@ const BIOMES := {
 		"tree_art": ["dead_tree", "oak"], "bush_art": ["grass_tall", "shrub_dark"],
 		"scatter": ["reeds", "grass_reed", "log_moss", "mushroom", "stump_moss", "grass_tall"],
 		"kits": ["shrine", "lumber"]},
-	"glowwood": {"low": ["glow", "cinder"], "patches": true, "base": "bog", "high": "roots",
+	# "glowwood" = a dark old peat forest (Earth: like the bog woods of Ireland or the Black Forest). It was a glowing
+	# blue-teal fungus ground, which looked alien; the story is on Earth, so no biome may look like another planet.
+	"glowwood": {"low": ["moss", "bog"], "patches": true, "base": "bog", "high": "roots",
 		"face": "roots_face", "ramp": "forest_ramp", "water": "deep", "ford": "rapids",
-		"trees": 0.85, "tint": Color(0.6, 0.75, 0.85), "amb": "marsh",
+		"trees": 0.85, "tint": Color(0.82, 0.9, 0.8), "amb": "marsh",
 		"tree_art": ["dead_tree", "oak", "pine"], "bush_art": ["shrub_dark", "brambles"],
 		"scatter": ["mushroom", "mushroom_red", "log_moss", "stump_moss", "rocks_moss", "grass_b"],
 		"kits": ["ruins", "shrine"]},
