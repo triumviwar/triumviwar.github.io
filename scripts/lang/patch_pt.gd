@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.447": ["O ícone de Lançar Dardo foi redesenhado: a besta agora aponta para onde o dardo voa. A Carroça de Pólvora parada na vista sul também tem o condutor menor."],
 	"0.38.446": ["Carroça de Pólvora: o condutor na vista sul agora tem tamanho normal (era tão largo quanto o cavalo). Também corrigida a nova caminhada sul e leste do Dragão Blindado, que tinha o número errado de quadros."],
 	"0.38.445": ["Ícones pintados para as cinco novas pesquisas do Mecanismo, os cinco botões do Dardo Andorinha, os seis feitiços da Ninhada e Devorar e Frenesi (substituem as formas simples provisórias)."],
 	"0.38.444": ["O Dragão Blindado agora olha para o lado certo: nova caminhada sul e leste e novas imagens paradas em leste e nordeste."],

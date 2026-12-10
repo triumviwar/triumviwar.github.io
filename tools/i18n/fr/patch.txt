@@ -1,4 +1,5 @@
 # Patch notes in French: <version>#<item> ;; text (items in the order of scripts/patch_notes.gd)
+0.38.447#0 ;; L'icône Lancer la fléchette est redessinée : l'arbalète pointe maintenant dans la direction du vol. Le Chariot à poudre à l'arrêt vu du sud a aussi le conducteur plus petit.
 0.38.446#0 ;; Chariot à poudre : le conducteur vu du sud a maintenant une taille normale (il était aussi large que le cheval). Correction aussi des nouvelles marches sud et est du Dragon cuirassé, qui avaient un mauvais nombre d'images.
 0.38.445#0 ;; Icônes peintes pour les cinq nouvelles recherches de l'Horlogerie, les cinq boutons de la Fléchette martinet, les six sorts de la Couvée, Dévorer et Frénésie (elles remplacent les formes provisoires).
 0.38.444#0 ;; Le Dragon cuirassé regarde enfin dans la bonne direction : nouvelle marche sud et est, nouvelles poses à l'arrêt est et nord-est.

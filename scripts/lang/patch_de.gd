@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.447": ["Das Symbol „Pfeil werfen“ ist neu gezeichnet: Die Armbrust zeigt jetzt dorthin, wohin der Pfeil fliegt. Der stehende Pulverwagen in der Südansicht hat ebenfalls den kleineren Kutscher."],
 	"0.38.446": ["Pulverwagen: Der Kutscher in der Südansicht ist jetzt normal groß (er war so breit wie das Pferd). Außerdem die neuen Süd- und Ostschritte des gepanzerten Dragoners mit falscher Bildanzahl korrigiert."],
 	"0.38.445": ["Gemalte Symbole für die fünf neuen Forschungen des Uhrwerks, die fünf Knöpfe des Seglerpfeils, die sechs Zauber der Brut sowie Verschlingen und Raserei (sie ersetzen die einfachen Platzhalter)."],
 	"0.38.444": ["Der gepanzerte Dragoner schaut jetzt in die richtige Richtung: neuer Schritt nach Süden und Osten und neue Standbilder für Ost und Nordost."],
