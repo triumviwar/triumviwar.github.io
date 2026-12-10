@@ -1016,7 +1016,7 @@ Lines to record once each mission's text is written (the owner rewrites the dial
   village elder: NEW VOICE), A06b The Paris Pulpits (Tomasz preaching in the squares, Fairleigh, Varenne, a Paris
   market woman: NEW VOICE), A07b The Porta Pia (the King, Ferrer, Hollweg, Lindqvist, the Cardinal Dean).
 - The VERSIONS: one or two lines each that name what changed (about 36 versions, mostly the King and the line's teller).
-- FERRER'S MARTYRDOM at the bridge (if the owner confirms him as the martyr): his last words, Tomasz's and the King's
+- FERRER'S MARTYRDOM at the bridge (confirmed 2026-12-10): his last words, Tomasz's and the King's
   lines about him; later remembered in Acts 2 and 3.
 - Both-goods rewording of the old choices (p01, c01, a03, a04, a06): the arguments for each side re-recorded.
 
