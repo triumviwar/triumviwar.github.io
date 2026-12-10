@@ -23,23 +23,6 @@ func think(g: Game, r: MissionRun) -> void:
 		_play_column(g, r)
 
 
-## The progress as if everything up to d09 was won (with these flags); GROWN: d11 won too (the city first).
-static func progress_for(fst: String, f_b01: Dictionary, f_a03: Dictionary, f_d05: Dictionary, f_d06: Dictionary, f_d08: Dictionary,
-		dif := "normal", broken := false) -> Dictionary:
-	var p := {"reached": ["d10_jungle"], "done": {"p01_leaf": {"won_by": "crown", "flags": {"families": "save"}}}, "difficulty": dif}
-	p["done"]["b01_specimen"] = {"won_by": "sire", "side": "sire", "flags": f_b01}
-	p["done"]["a03_plateau"] = {"won_by": "party", "side": "party", "flags": f_a03}
-	p["done"]["a07_council"] = {"won_by": "crown", "side": "crown", "flags": {"rome": "some", "people": "some", "hollweg": "defied", "lindqvist": "defied"}}
-	p["done"]["d05_aldeia"] = {"won_by": "crown", "side": "crown", "flags": f_d05}
-	p["done"]["d06_queen"] = {"won_by": "brood", "side": "brood", "flags": f_d06}
-	p["done"]["d07_spring"] = {"won_by": "guild", "side": "guild", "flags": {"spring": "running", "honest": "some"}}
-	p["done"]["d08_rivers"] = {"won_by": "swarm" if broken else "barra", "side": "swarm" if broken else "barra", "flags": f_d08}
-	p["done"]["d09_crossroads"] = {"won_by": "crown", "side": "crown", "flags": {"first": fst, "fort": "held", "sertao": "many"}}
-	if fst == "clockwork":
-		p["done"]["d11_siege"] = {"won_by": "crown", "side": "crown", "flags": {"siege": "close", "jakob": "alive"}}
-	return p
-
-
 func _hp(r: MissionRun, tag: String) -> String:
 	var l: Array = r.tagged(tag)
 	return "-" if l.is_empty() else "%d" % int(l[0].hp)

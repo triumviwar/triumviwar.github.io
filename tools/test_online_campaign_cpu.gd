@@ -126,8 +126,6 @@ func _host() -> void:
 			if step_t < 1.0:
 				return
 			g = main.game
-			if g.hud:
-				g.hud.countdown = 0.0
 			var r: MissionRun = g.mission
 			check("host_side_is_computer", g.autopilot and r.autopilot and r.watch_start)
 			var other := CampaignAutopilot.of(g, "machine")
@@ -140,7 +138,7 @@ func _host() -> void:
 				var r: MissionRun = g.mission
 				check("guild_moved", _moved.has(r.team_index("guild")), str(_moved))
 				check("machine_moved", _moved.has(r.team_index("machine")), str(_moved))
-				check("still_not_counting", not r.counts(), "pilot %.0f s" % r.pilot_secs)
+				check("still_not_counting", not r.counts(), "pilot %.0f s clock %.1f paused %s over %s hud_paused %s" % [r.pilot_secs, g.clock, paused, g.over, g.hud.paused if g.hud else "-"])
 				_finish()
 
 

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.999": ["Campagne : REGARDER dans le briefing d'une mission laisse l'ordinateur jouer votre camp pendant que vous regardez (rien n'est enregistré). En mission, le menu propose LAISSER JOUER L'ORDINATEUR et REPRENDRE LA MAIN pour céder votre camp et le reprendre. Les salons de campagne en ligne peuvent confier n'importe quelle place à l'ordinateur : vous et un ami pouvez aussi simplement regarder."],
 	"0.38.455": ["Corrigé : l'outil de signalement sur les images de campagne dessine maintenant à la souris sur ordinateur (cadre, ovale et lasso ; DÉPLACER fait aussi glisser les marques). Avant, il ne marchait qu'au doigt."],
 	"0.38.454": ["Placer une Porte n'avertit plus « Coupe une route » : vos unités la traversent, elle affiche désormais « Ferme la voie à l'ennemi » en vert."],
 	"0.38.453": ["La mise à jour du site a plus de temps pour se charger, pour ne plus échouer les jours lents."],

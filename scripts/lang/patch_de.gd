@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.999": ["Kampagne: ZUSCHAUEN im Briefing einer Mission lässt den Computer deine Seite spielen, während du zuschaust (nichts wird gespeichert). In einer Mission hat das Menü DEN COMPUTER SPIELEN LASSEN und KONTROLLE ÜBERNEHMEN, um deine Seite abzugeben und zurückzuholen. Online-Kampagnenräume können jeden Platz dem Computer geben, so könnt du und ein Freund auch einfach zuschauen."],
 	"0.38.455": ["Behoben: Das Markierwerkzeug auf Kampagnenbildern zeichnet jetzt am Computer mit der Maus (Rahmen, Oval, Lasso; VERSCHIEBEN zieht auch Markierungen). Vorher ging es nur mit dem Finger."],
 	"0.38.454": ["Beim Setzen eines Tors erscheint nicht mehr „Schneidet einen Weg ab“: deine Einheiten gehen hindurch, daher steht jetzt grün „Sperrt Feinde aus“."],
 	"0.38.453": ["Das Website-Update hat mehr Zeit zum Hochladen und scheitert an langsamen Tagen nicht mehr."],
