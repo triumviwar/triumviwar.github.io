@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.455": ["Corregido: la herramienta de marcas en las imágenes de la campaña ahora dibuja con el ratón en el ordenador (caja, óvalo y lazo; MOVER también arrastra las marcas). Antes solo funcionaba con el dedo."],
 	"0.38.454": ["Colocar una Puerta ya no avisa \"Corta una ruta\": tus unidades pasan por ella, así que ahora dice \"Cierra el paso al enemigo\" en verde."],
 	"0.38.453": ["La actualización del sitio tiene más tiempo para subirse, para no fallar en días lentos."],
 	"0.38.452": ["Nuevos dibujos de reposo del Raptor, Bruto, Tyrant Challenger y Venom Challenger guardados para revisión (aún no están en el juego)."],

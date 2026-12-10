@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.455": ["Corrigido: a ferramenta de marcação nas imagens da campanha agora desenha com o mouse no computador (caixa, oval e laço; MOVER também arrasta as marcas). Antes só funcionava com o dedo."],
 	"0.38.454": ["Colocar um Portão não avisa mais \"Corta uma rota\": suas tropas passam por ele, então agora diz \"Barra os inimigos\" em verde."],
 	"0.38.453": ["A atualização do site tem mais tempo para enviar, para não falhar em dias lentos."],
 	"0.38.452": ["Novos desenhos de espera do Raptor, Brutamontes, Tyrant Challenger e Venom Challenger guardados para revisão (ainda não estão no jogo)."],

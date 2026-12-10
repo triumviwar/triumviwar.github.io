@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.455", "items": [
+		"Fixed: the flag tool on campaign pictures now draws with the mouse on a computer (box, oval and lasso; MOVE drags marks too). Before, it only worked with a finger.",
+	]},
 	{"v": "0.38.454", "items": [
 		"Placing a Gate no longer warns \"Cuts off a route\": your own units pass through it, so it now says \"Shuts out enemies\" in green.",
 	]},

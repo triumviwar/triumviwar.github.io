@@ -66,6 +66,31 @@ func _run() -> void:
 	var mk := StillMarker.open(id0, [id0, id1], false)
 	await _frames(3)
 	check(mk.tex != null and mk.zoom > 0.0, "the marker shows the still (zoom %.2f)" % mk.zoom)
+	# a left-button drag on the picture draws a box (on a computer no click becomes a touch)
+	var was_em := Input.is_emulating_touch_from_mouse()
+	Input.emulate_touch_from_mouse = false
+	mk.set_tool("box")
+	var cg := mk._canvas.get_global_transform_with_canvas()
+	var a := cg * (mk._canvas.size * 0.3)
+	var b := cg * (mk._canvas.size * 0.5)
+	var ev := InputEventMouseButton.new()
+	ev.button_index = MOUSE_BUTTON_LEFT
+	ev.pressed = true
+	ev.position = a
+	mk._input(ev)
+	for k in 5:
+		var mm := InputEventMouseMotion.new()
+		mm.position = a.lerp(b, (k + 1) / 5.0)
+		mm.button_mask = MOUSE_BUTTON_MASK_LEFT
+		mk._input(mm)
+	var up := InputEventMouseButton.new()
+	up.button_index = MOUSE_BUTTON_LEFT
+	up.pressed = false
+	up.position = b
+	mk._input(up)
+	Input.emulate_touch_from_mouse = was_em
+	check(mk.marks().size() == 1 and String(mk.marks()[0]["shape"]) == "box", "a mouse drag draws a box (%d marks)" % mk.marks().size())
+	mk.delete_mark(0)
 	mk.add_mark("box", Rect2(100, 120, 220, 160))
 	mk.set_kind("limb")
 	mk.set_note("two arms, not three")

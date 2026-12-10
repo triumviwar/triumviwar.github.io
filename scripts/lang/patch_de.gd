@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.455": ["Behoben: Das Markierwerkzeug auf Kampagnenbildern zeichnet jetzt am Computer mit der Maus (Rahmen, Oval, Lasso; VERSCHIEBEN zieht auch Markierungen). Vorher ging es nur mit dem Finger."],
 	"0.38.454": ["Beim Setzen eines Tors erscheint nicht mehr „Schneidet einen Weg ab“: deine Einheiten gehen hindurch, daher steht jetzt grün „Sperrt Feinde aus“."],
 	"0.38.453": ["Das Website-Update hat mehr Zeit zum Hochladen und scheitert an langsamen Tagen nicht mehr."],
 	"0.38.452": ["Neue Ruhe-Zeichnungen für Raptor, Brute, Tyrant Challenger und Venom Challenger zur Prüfung gespeichert (noch nicht im Spiel)."],

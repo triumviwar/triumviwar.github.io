@@ -16,7 +16,8 @@ signal moved(id: String)      # (the viewer: PREVIOUS / NEXT went to another sti
 const TOOLS := [["box", "BOX"], ["ellipse", "OVAL"], ["lasso", "LASSO"], ["select", "MOVE"]]
 const ZOOM_MIN := 0.05
 const ZOOM_MAX := 12.0
-const TAP := 9.0                 # a press that moves less than this (screen px) is a tap, not a drag
+const MOUSE_ID := -100           # the gesture id of a left-button drag (touches use their finger index)
+const TAP := 9.0                # a press that moves less than this (screen px) is a tap, not a drag
 
 var player := false              # opened from the campaign: one still, COPY REPORT and the Discord link
 var ids: Array = []              # (the viewer) the stills PREVIOUS / NEXT step through
@@ -535,9 +536,23 @@ func _input(e: InputEvent) -> void:
 			get_viewport().set_input_as_handled()
 		elif mb.button_index == MOUSE_BUTTON_RIGHT or mb.button_index == MOUSE_BUTTON_MIDDLE:
 			_mouse_pan = mb.pressed and _in_canvas(lp)
+		elif mb.button_index == MOUSE_BUTTON_LEFT and not Input.is_emulating_touch_from_mouse():
+			# the left button draws, moves and pans like a finger (on a computer the game turns no clicks
+			# into touches: Settings sets emulate_touch_from_mouse only on phones)
+			if mb.pressed:
+				if _in_canvas(lp) and _touches.is_empty():
+					get_viewport().gui_release_focus()
+					_begin(lp, MOUSE_ID)
+					get_viewport().set_input_as_handled()
+			elif _g_id == MOUSE_ID:
+				_end(lp)
+				get_viewport().set_input_as_handled()
 	elif e is InputEventMouseMotion and _mouse_pan:
 		pan += (e as InputEventMouseMotion).relative
 		_canvas.queue_redraw()
+	elif e is InputEventMouseMotion and _g_id == MOUSE_ID:
+		_drag(_local((e as InputEventMouseMotion).position))
+		get_viewport().set_input_as_handled()
 
 
 func _notification(what: int) -> void:
