@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.458": ["Campanha: ASSISTIR no briefing de uma missão deixa o computador jogar pelo seu lado enquanto você assiste (nada é registrado). Numa missão, o menu tem DEIXAR O COMPUTADOR JOGAR e ASSUMIR O CONTROLE para passar o seu lado e pegá-lo de volta. Salas online de campanha podem dar qualquer lugar ao computador, então você e um amigo também podem só assistir."],
 	"0.38.457": ["Escaramuça: agora você pode remover o último adversário do computador e jogar sozinho, para treinar uma ordem de construção. A partida continua até você sair."],
 	"0.38.456": ["No mapa da campanha, as missões de outra história continuam visíveis, mas o cartão agora leva ao quartel dessa história em vez de ir direto ao briefing. As missões onde as histórias se cruzam jogam-se de qualquer quartel."],
 	"0.38.455": ["Corrigido: a ferramenta de marcação nas imagens da campanha agora desenha com o mouse no computador (caixa, oval e laço; MOVER também arrasta as marcas). Antes só funcionava com o dedo."],

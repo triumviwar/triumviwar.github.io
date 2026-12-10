@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.458": ["Kampagne: ZUSCHAUEN im Briefing einer Mission lässt den Computer deine Seite spielen, während du zuschaust (nichts wird gespeichert). In einer Mission hat das Menü DEN COMPUTER SPIELEN LASSEN und KONTROLLE ÜBERNEHMEN, um deine Seite abzugeben und zurückzuholen. Online-Kampagnenräume können jeden Platz dem Computer geben, so könnt du und ein Freund auch einfach zuschauen."],
 	"0.38.457": ["Gefecht: Du kannst jetzt den letzten Computergegner entfernen und allein spielen, um eine Bauabfolge zu üben. Die Partie läuft weiter, bis du sie verlässt."],
 	"0.38.456": ["Auf der Kampagnenkarte bleiben Missionen anderer Handlungsstränge sichtbar, ihre Karte führt jetzt aber zum Quartier dieses Strangs statt direkt zur Einsatzbesprechung. Missionen, in denen sich die Geschichten kreuzen, spielt man von jedem Quartier aus."],
 	"0.38.455": ["Behoben: Das Markierwerkzeug auf Kampagnenbildern zeichnet jetzt am Computer mit der Maus (Rahmen, Oval, Lasso; VERSCHIEBEN zieht auch Markierungen). Vorher ging es nur mit dem Finger."],

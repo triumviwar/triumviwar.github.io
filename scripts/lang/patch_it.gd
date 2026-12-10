@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.458": ["Campagna: GUARDA nel briefing di una missione lascia che il computer giochi la tua parte mentre guardi (non viene registrato nulla). In missione, il menu ha LASCIA GIOCARE IL COMPUTER e PRENDI IL CONTROLLO per cedere la tua parte e riprenderla. Le stanze di campagna online possono dare qualsiasi posto al computer, così tu e un amico potete anche solo guardare."],
 	"0.38.457": ["Schermaglia: ora puoi togliere l'ultimo avversario del computer e giocare da solo, per allenare un ordine di costruzione. La partita continua finché non esci."],
 	"0.38.456": ["Sulla mappa della campagna le missioni di un'altra storia restano visibili, ma la loro scheda ora porta al quartiere di quella storia invece che direttamente al briefing. Le missioni dove le storie si incrociano si giocano da qualsiasi quartiere."],
 	"0.38.455": ["Corretto: lo strumento di segnalazione sulle immagini della campagna ora disegna col mouse sul computer (riquadro, ovale e lazo; SPOSTA trascina anche i segni). Prima funzionava solo col dito."],
