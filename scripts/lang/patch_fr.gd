@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.463": ["Entre deux feux : les hiboux bombardiers sont expliqués et annoncés par un avertissement et un signal sur la carte ; en Facile et Normal, perdre la poudrière du fort vide sa poudre au lieu de faire échouer la mission (Difficile garde la défaite immédiate)."],
 	"0.38.999": ["Entre deux feux : les hiboux de laiton sont désormais des bombardiers, et la mission le dit. Quand ils s'envolent, on vous dit ce qu'ils sont, qu'ils volent vers la poudrière du fort (la réserve de poudre de l'armée) et que mousquets et canons à mitraille les abattent ; la minicarte signale d'où ils partent et une flèche les suit. En Facile et Normal, perdre la poudrière ne fait plus perdre la mission : la poudre de l'armée est perdue, les hommes tirent ce qu'ils portent et se rechargent aux chariots à poudre, et des chariots de réserve sortent près de la chapelle (le fort peut encore être submergé). En Difficile, perdre la poudrière fait toujours perdre la mission."],
 	"0.38.462": ["Campagne en mode REGARDER : l'ordinateur termine désormais le prologue, la première mission de la Couvée, Entre deux feux et le siège de Concórdia ; ses mousquetaires et canons tirent d'abord sur les hiboux bombardiers."],
 	"0.38.461": ["Plan de campagne : le père Ferrer confirmé martyr de l'acte 1 ; l'arbre de l'histoire de l'acte 1 approuvé."],
