@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.452", "items": [
+		"New idle drawings for the Raptor, Brute, Tyrant Challenger and Venom Challenger saved for review (not in the game yet).",
+	]},
 	{"v": "0.38.451", "items": [
 		"Throw Dart icon from the owner's layout: the crossbow at the back, the dart shooting out toward the bottom left, beak first.",
 	]},

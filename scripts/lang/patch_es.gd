@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.452": ["Nuevos dibujos de reposo del Raptor, Bruto, Tyrant Challenger y Venom Challenger guardados para revisión (aún no están en el juego)."],
 	"0.38.451": ["Icono de Lanzar Dardo a partir del boceto del dueño: la ballesta al fondo y el dardo saliendo hacia abajo a la izquierda, con el pico primero."],
 	"0.38.450": ["Icono de Lanzar Dardo otra vez: la ballesta queda pequeña al fondo y el dardo vuela recto hacia delante, con el pico primero."],
 	"0.38.449": ["El icono de Lanzar Dardo se rehízo: la ballesta apunta hacia arriba y el dardo sale por delante, con el pico primero."],

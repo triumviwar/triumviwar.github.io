@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.452": ["Nuovi disegni di attesa per Raptor, Bruto, Tyrant Challenger e Venom Challenger salvati per la revisione (non ancora nel gioco)."],
 	"0.38.451": ["Icona Lancia dardo dallo schizzo dell'autore: balestra dietro, il dardo parte verso il basso a sinistra, becco per primo."],
 	"0.38.450": ["Di nuovo l'icona Lancia dardo: la balestra è piccola dietro e il dardo vola dritto in avanti, becco per primo."],
 	"0.38.449": ["L'icona Lancia dardo è rifatta: la balestra punta in alto e il dardo esce davanti, col becco in avanti."],
