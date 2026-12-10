@@ -4,6 +4,7 @@
 # Needs godot on the PATH and node. Prints the CHECK lines and the LAG lines; exit code 1 if any failed.
 # LAG_MS=40 JITTER_MS=20 tools/test_online.sh ...: the relay holds every frame 40 ms each way, plus up to 20 ms at random
 # (a real connection's round trip and its unevenness).
+#   tools/test_online.sh campaign_cpu: computer seats in a campaign room (tools/test_online_campaign_cpu.gd, docs/campaign_watch.md).
 #   tools/test_online.sh spectators: a host, a guest who plays and two spectators (one joins the match under way, then
 #   leaves): tools/test_online_spectators.gd (docs/online_spectators.md). SHOTS=<dir> takes pictures (xvfb-run).
 #   The upload in a real fight: HOST_ARGS=ai GUEST_ARGS=match:300 SPEC2_AFTER=220 SPEC2_ARGS=stay:60 tools/test_online.sh spectators
@@ -44,6 +45,27 @@ if [ "$1" = "ww" ]; then
 	HOST=$!
 	sleep 4
 	$RUN role:guest relay:ws://127.0.0.1:$PORT code:WTEST code2:WTST2 $EXTRA $2 > "$OUT/guest.log" 2>&1 &
+	GUEST=$!
+	wait $GUEST
+	wait $HOST
+	kill $RELAY 2>/dev/null
+	grep -h "CHECK\|ALL OK\|SOME FAILED\|TIMEOUT\|SCRIPT ERROR" "$OUT/host.log" "$OUT/guest.log"
+	echo "(full logs in $OUT)"
+	! grep -q "SOME FAILED\|TIMEOUT\|SCRIPT ERROR\| FAIL " "$OUT/host.log" "$OUT/guest.log"
+	exit $?
+fi
+if [ "$1" = "campaign_cpu" ]; then
+	# COMPUTER SEATS IN A CAMPAIGN ROOM (docs/campaign_watch.md): a host and a friend; both seats go to the computer and both watch
+	PORT=${PORT:-8796}
+	OUT=${TMPDIR:-/tmp}/triumviwar_campaign_cpu_$$
+	mkdir -p "$OUT"
+	node tools/relay/local_relay.mjs $PORT > "$OUT/relay.log" 2>&1 &
+	RELAY=$!
+	sleep 1
+	godot --headless --script res://tools/test_online_campaign_cpu.gd -- role:host relay:ws://127.0.0.1:$PORT > "$OUT/host.log" 2>&1 &
+	HOST=$!
+	sleep 3
+	godot --headless --script res://tools/test_online_campaign_cpu.gd -- role:guest relay:ws://127.0.0.1:$PORT > "$OUT/guest.log" 2>&1 &
 	GUEST=$!
 	wait $GUEST
 	wait $HOST

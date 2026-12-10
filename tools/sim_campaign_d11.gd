@@ -1,5 +1,7 @@
 extends SceneTree
 const SimSave = preload("res://tools/sim_save_hook.gd")
+const Pilot = preload("res://scripts/campaign/pilots/d11_siege.gd")
+var pilot = Pilot.new()      # (campaign-watch: the play is the game's own pilot, docs/campaign_watch.md)
 ## Plays Act 2's "The Siege of Concórdia" (docs/campaign_d11_build.md) as the southern column with a simple bot and prints,
 ## every 30 seconds, how it goes: the part, the column, the earthworks dug, the city's men outside the wall, the sorties,
 ## the mine or the great sortie, the clocks. A balance check (the owner's three rules: NO WAITING is measured):
@@ -25,8 +27,6 @@ var shots := ""
 var _shot_n := 0
 var _shot_done := {}
 var _saved_progress := ""
-var _trained := 0
-var _solos := 0           # (campaign-units-earlier: the band's solos played)
 var fl := {
 	"c01_thirteenth": ["guild", {"jakob": "alive", "bells": "quiet", "saved": "some", "gate": "pattern"}],
 	"a04_visit": ["visit", {"broken": "kept", "stopworks": "found", "jakob": "alive"}],
@@ -100,143 +100,24 @@ func _run() -> void:
 			await _shots(g, r)
 		if active and not lazy and g.clock >= think:
 			think = g.clock + 0.75
-			_play(g, r)
+			pilot.think(g, r)      # (campaign-watch: the pilot's one look)
 		if g.clock >= next:
 			next += float(OS.get_environment("SIMSTEP")) if OS.get_environment("SIMSTEP") != "" else 30.0
 			var part := "1" if not r.fired.has("part2") else ("2" if not r.fired.has("part3") else "3")
 			var dug := r.tagged("earthworks").filter(func(b): return not b.dead and b.built).size()
 			print("SIM t=%4d part=%s version=%s column=%d hp=%d dug=%d/12 city_out=%d sortie=%d park=%s spring=%s jakob=%s dusk=%s dawn=%s mine=%s relief=%s gold=%d tech=%s" % [
-				g.clock, part, str(r.flags.get("version", "-")), _team(g, r, "column").size(), _team_hp(g, r, "column"), dug, int(r.counters.get("out_n", 0)),
-				int(r.counters.get("sortie_n", 0)), _hp(r, "park"), _hp(r, "spring"), "yes" if not r.tagged("jakob").filter(func(u): return not u.dead).is_empty() else "no",
-				_left(g, r, "dusk"), _left(g, r, "dawn"), _left(g, r, "mine"), _left(g, r, "relief"), int(g.players[r.team_index("column")]["gold"]),
+				g.clock, part, str(r.flags.get("version", "-")), pilot._team(g, r, "column").size(), pilot._team_hp(g, r, "column"), dug, int(r.counters.get("out_n", 0)),
+				int(r.counters.get("sortie_n", 0)), pilot._hp(r, "park"), pilot._hp(r, "spring"), "yes" if not r.tagged("jakob").filter(func(u): return not u.dead).is_empty() else "no",
+				pilot._left(g, r, "dusk"), pilot._left(g, r, "dawn"), pilot._left(g, r, "mine"), pilot._left(g, r, "relief"), int(g.players[r.team_index("column")]["gold"]),
 				"charges" if g.has_tech(r.team_index("column"), "charges") else "-"])
 	var idle: Dictionary = r.longest_idle()
 	print("SIM end t=%d over=%s winner=%s flags=%s counters=%s objectives=%s" % [g.clock, g.over, r.winner_side, r.flags, r.counters, r.obj])
-	print("SIM band solos %d" % _solos)
+	print("SIM band solos %d" % pilot._solos)
 	print("SIM longest_idle %d s (from %d s)%s" % [int(idle.get("secs", 0.0)), int(idle.get("from", 0.0)), "" if float(idle.get("secs", 0.0)) < 45.0 else "  OVER 45 s"])
 	if _saved_progress != "":
 		var f := FileAccess.open(Campaign.PROGRESS, FileAccess.WRITE)
 		f.store_string(_saved_progress)
 	quit()
-
-
-func _hp(r: MissionRun, tag: String) -> String:
-	var l: Array = r.tagged(tag).filter(func(e): return not e.dead)
-	return "-" if l.is_empty() else "%d" % int(l[0].hp)
-
-
-func _team(g: Game, r: MissionRun, team: String) -> Array:
-	var t := r.team_index(team)
-	return g.units.filter(func(u): return not u.dead and u.team == t and u.kind != "horse" and not u.off_field)
-
-
-func _team_hp(g: Game, r: MissionRun, team: String) -> int:
-	var s := 0.0
-	for u in _team(g, r, team):
-		s += u.hp
-	return int(s)
-
-
-func _left(g: Game, r: MissionRun, cn: String) -> String:
-	return "%ds" % int(float(r.clocks[cn]) - g.clock) if r.clocks.has(cn) else "-"
-
-
-func _mid(r: MissionRun, area: String) -> Vector2:
-	return r.area_rect(area).get_center()
-
-
-func _go(g: Game, u: Unit, p: Vector2, attack := false) -> void:
-	if u.velocity.length() < 5.0 or u.order_point.distance_to(p) > 48.0:
-		g.group_move([u], p, attack)
-
-
-func _nearest_foe(g: Game, t: int, p: Vector2, reach: float) -> Entity:
-	var best: Entity = null
-	var bd := reach
-	for e in g.units:
-		if e.dead or e.off_field or not g.hostile(e.team, t) or e.untouchable() or e.kind == "horse":
-			continue
-		var d: float = e.position.distance_to(p)
-		if d < bd:
-			bd = d
-			best = e
-	return best
-
-
-func _fight_or_go(g: Game, u: Unit, t: int, p: Vector2, reach := 7.0) -> void:
-	if u.kind == "powder_wagon" or u.kind == "missionary" or u.kind == "labourer" or MarchingBand.is_musician(u):   # (the band: never in the fight)
-		if u.position.distance_to(p) > 2.0 * Defs.TILE:
-			_go(g, u, p)
-		return
-	var foe := _nearest_foe(g, t, u.position, reach * Defs.TILE)
-	if foe:
-		if u.target == null or not is_instance_valid(u.target) or u.target.dead:
-			u.cmd_attack(foe)
-	elif u.position.distance_to(p) > 2.5 * Defs.TILE:
-		_go(g, u, p, true)
-
-
-## The column's player.
-func _play(g: Game, r: MissionRun) -> void:
-	var t := r.team_index("column")
-	var men: Array = _team(g, r, "column")
-	if men.is_empty():
-		return
-	# the Armoury: the charges, then the quadrant; the Barracks: Musketeers with what is left over
-	for b in r.tagged("c_armoury"):
-		if b.dead:
-			continue
-		for k in ["charges", "quadrant"]:
-			if not g.has_tech(t, k) and not g.researching(t, k):
-				g.start_research(b, k)
-	if int(g.players[t]["gold"]) >= 150 and _trained < 16:
-		for b in r.tagged("c_barracks"):
-			if not b.dead and g.train(b, "musketeer") == "":
-				_trained += 1
-	var sites: Array = r.tagged("earthworks").filter(func(b): return not b.dead and not b.built)
-	var pios: Array = r.tagged("pioneers").filter(func(u): return not u.dead and not u.off_field)
-	var p3 := r.fired.has("part3")
-	var fresh := str(r.flags.get("version", "")) == "fresh"
-	var mouth := _mid(r, "mine_mouth")
-	var i := 0
-	for u in pios:
-		if p3 and fresh and not r.fired.has("sap_said"):
-			_go(g, u, mouth + Vector2((i % 2) * 20 - 10, 0))
-		elif not sites.is_empty() and not p3:
-			var s: Building = sites[i % sites.size()]
-			if u.target != s:
-				u.cmd_build(s)
-		elif u.position.distance_to(_mid(r, "camp_mid")) > 3 * Defs.TILE:
-			_go(g, u, _mid(r, "camp_mid"))
-		i += 1
-	# the army: the west battery (two thirds) and the north; Part 3: the mine's mouth (FRESH) or the camp (GROWN)
-	var bat_w := _mid(r, "bat_w") + Vector2(-2 * Defs.TILE, 0)
-	var bat_n := _mid(r, "bat_n") + Vector2(-2 * Defs.TILE, 0)
-	var bat_s := _mid(r, "bat_s") + Vector2(-2 * Defs.TILE, 0)
-	var j := 0
-	for u in men:
-		if u.kind == "labourer":
-			continue
-		var goal := bat_w if j % 3 != 0 else (bat_n if j % 2 == 0 else bat_s)
-		if u.kind == "missionary" or u.kind == "dismounted":
-			goal = _mid(r, "camp_mid")
-		elif MarchingBand.is_musician(u):
-			# THE BAND (campaign-units-earlier): together just behind the west battery (Part 3 behind the army), and a SOLO
-			# each when the city's machines come within 8 tiles
-			goal = (bat_w + Vector2(-3 * Defs.TILE, 0)) if not p3 else (_mid(r, "camp_mid") + Vector2(3 * Defs.TILE, 0))
-			if _nearest_foe(g, t, u.position, 8.0 * Defs.TILE) != null and MarchingBand.solo_problem(u) == "":
-				MarchingBand.solo(u)
-				_solos += 1
-			_fight_or_go(g, u, t, goal + Vector2(0, (j % 3) * 16 - 16), 0.0)
-			j += 1
-			continue
-		elif p3 and fresh and not r.fired.has("spring_down"):
-			goal = mouth + Vector2(4 * Defs.TILE, 2 * Defs.TILE)
-		elif p3 and not fresh:
-			goal = _mid(r, "park_near") if j % 3 == 0 and not r.fired.has("dig_up") else _mid(r, "camp_mid") + Vector2(6 * Defs.TILE, 0)
-		var off := Vector2(cos(j * 1.3), sin(j * 1.3)) * (1.0 + float(j % 3)) * Defs.TILE
-		_fight_or_go(g, u, t, goal + off, 9.0)
-		j += 1
 
 
 ## CHECK THE FEEL: pictures of each part (docs/shots/d11_siege/).
@@ -253,23 +134,23 @@ func _shots(g: Game, r: MissionRun) -> void:
 		var at := Vector2.INF
 		match k:
 			"start", "owls", "great":
-				at = _mid(r, "camp_mid") + Vector2(6 * Defs.TILE, 0)
+				at = pilot._mid(r, "camp_mid") + Vector2(6 * Defs.TILE, 0)
 			"lines", "dug":
-				at = _mid(r, "bat_w") + Vector2(2 * Defs.TILE, 0)
+				at = pilot._mid(r, "bat_w") + Vector2(2 * Defs.TILE, 0)
 			"probe":
-				at = _mid(r, "bat_n") + Vector2(3 * Defs.TILE, 0)
+				at = pilot._mid(r, "bat_n") + Vector2(3 * Defs.TILE, 0)
 			"hollweg", "spring":
-				at = _mid(r, "spring_top")
+				at = pilot._mid(r, "spring_top")
 			"night", "sortie3":
-				at = _mid(r, "west_out")
+				at = pilot._mid(r, "west_out")
 			"dawn":
-				at = _mid(r, "north_out")
+				at = pilot._mid(r, "north_out")
 			"diggers":
-				at = _mid(r, "park_near")
+				at = pilot._mid(r, "park_near")
 			"mine", "under":
-				at = _mid(r, "mine_mouth") + Vector2(4 * Defs.TILE, 2 * Defs.TILE)
+				at = pilot._mid(r, "mine_mouth") + Vector2(4 * Defs.TILE, 2 * Defs.TILE)
 			"big", "dusk":
-				at = _mid(r, "camp_mid") + Vector2(8 * Defs.TILE, 0)
+				at = pilot._mid(r, "camp_mid") + Vector2(8 * Defs.TILE, 0)
 		g.camera.position = at
 		for i in 4:
 			await process_frame

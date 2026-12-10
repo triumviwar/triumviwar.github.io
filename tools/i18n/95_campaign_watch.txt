@@ -1,0 +1,69 @@
+# campaign-watch (docs/campaign_watch.md): WATCH, the computer playing your side, computer seats in campaign rooms
+
+> The computer plays your side and you watch. Nothing is recorded: no win, no unlock, no achievements.
+pt O computador joga pelo seu lado e você assiste. Nada é registrado: nem vitória, nem desbloqueio, nem conquistas.
+es La computadora juega tu bando y tú miras. No se registra nada: ni victoria, ni desbloqueo, ni logros.
+
+> The computer may not finish this mission's tasks.
+pt O computador pode não cumprir as tarefas desta missão.
+es Puede que la computadora no cumpla las tareas de esta misión.
+
+> IRONMAN: no WATCH. Every run is played by you.
+pt IRONMAN: sem ASSISTIR. Toda partida é jogada por você.
+es IRONMAN: sin OBSERVAR. Cada partida la juegas tú.
+
+> THE COMPUTER IS PLAYING YOUR SIDE  ·  L: free the camera
+pt O COMPUTADOR ESTÁ JOGANDO PELO SEU LADO  ·  L: soltar a câmera
+es LA COMPUTADORA ESTÁ JUGANDO TU BANDO  ·  L: soltar la cámara
+
+> TAKE CONTROL
+pt ASSUMIR O CONTROLE
+es TOMAR EL CONTROL
+
+> LET THE COMPUTER PLAY
+pt DEIXAR O COMPUTADOR JOGAR
+es DEJAR JUGAR A LA COMPUTADORA
+
+> YES, LET IT PLAY
+pt SIM, DEIXAR ELE JOGAR
+es SÍ, QUE JUEGUE
+
+> Let the computer play your side? TAKE CONTROL gives it back. If it plays a quarter of the mission or finishes it, the mission doesn't count.
+pt Deixar o computador jogar pelo seu lado? ASSUMIR O CONTROLE devolve. Se ele jogar um quarto da missão ou terminá-la, a missão não conta.
+es ¿Dejar que la computadora juegue tu bando? TOMAR EL CONTROL te lo devuelve. Si juega una cuarta parte de la misión o la termina, la misión no cuenta.
+
+> Watched: the computer played this run, so nothing was recorded.
+pt Assistida: o computador jogou esta partida, então nada foi registrado.
+es Vista: la computadora jugó esta partida, así que no se registró nada.
+
+> The computer finished this run, so nothing was recorded.
+pt O computador terminou esta partida, então nada foi registrado.
+es La computadora terminó esta partida, así que no se registró nada.
+
+> The computer played a quarter or more of this run, so nothing was recorded.
+pt O computador jogou um quarto ou mais desta partida, então nada foi registrado.
+es La computadora jugó una cuarta parte o más de esta partida, así que no se registró nada.
+
+> A PERSON PLAYS
+pt UMA PESSOA JOGA
+es JUEGA UNA PERSONA
+
+> COMPUTER PLAYS
+pt O COMPUTADOR JOGA
+es JUEGA LA COMPUTADORA
+
+> The computer plays this seat. A side only the computer played earns nobody credit.
+pt O computador joga este lugar. Um lado que só o computador jogou não dá crédito a ninguém.
+es La computadora juega este puesto. Un bando que solo jugó la computadora no da mérito a nadie.
+
+> Watching: %d
+pt Assistindo: %d
+es Mirando: %d
+
+> A computer plays a seat: whoever has no seat watches.
+pt Um computador joga um lugar: quem não tem lugar assiste.
+es Una computadora juega un puesto: quien no tiene puesto mira.
+
+> The computer plays your friend's seat: they watch.
+pt O computador joga o lugar do seu amigo: ele assiste.
+es La computadora juega el puesto de tu amigo: él mira.

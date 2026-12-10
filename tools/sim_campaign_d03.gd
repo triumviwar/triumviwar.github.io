@@ -1,5 +1,7 @@
 extends SceneTree
 const SimSave = preload("res://tools/sim_save_hook.gd")
+const Pilot = preload("res://scripts/campaign/pilots/d03_fazenda.gd")
+var pilot = Pilot.new()      # (campaign-watch: the play is the game's own pilot, docs/campaign_watch.md)
 ## Plays Act 2's "The Island" (docs/campaign_d03_build.md) from either side with a simple bot and prints, every 30
 ## seconds, how it goes: the part, the young in the deep forest, loose, found, the commission's men, the clocks. A
 ## balance check (the owner's three rules: NO WAITING is measured): the stock's player who plays it walks the stock into
@@ -15,7 +17,6 @@ const SimSave = preload("res://tools/sim_save_hook.gd")
 var main: Node
 var until := 1800.0
 var active := false
-var lazy := false
 var side := "stock"
 var diff := "normal"
 var b01 := {"clutch": "saved", "eggs": "left", "pieter": "alive", "rival": "standing", "teles": "quiet", "saved": "some"}
@@ -27,10 +28,6 @@ var _saved_progress := ""
 var shots := ""
 var _shot_n := 0
 var _shot_done := {}
-var _groups := {}          # lure unit -> [creatures]
-var _target := {}          # lure unit -> pen area
-var _home := {}            # creature -> its spot in its pen
-var _stage := 0
 var _seen_found := {}
 
 
@@ -39,7 +36,7 @@ func _initialize() -> void:
 		if a == "active":
 			active = true
 		elif a == "lazy":
-			lazy = true
+			pilot.lazy = true
 		elif a.begins_with("shots="):
 			shots = a.substr(6)
 		elif a == "none":
@@ -101,13 +98,13 @@ func _run() -> void:
 		if SimSave.due(g):
 			g = await SimSave.reload(self, main)      # (save_at=: player-comforts)
 			r = g.mission
-			_groups = {}
-			_home = {}
+			pilot._groups = {}
+			pilot._home = {}
 		if shots != "":
 			await _shots(g, r)
 		if OS.get_cmdline_user_args().has("debug") and r.fired.has("part2"):
 			for u in r.tagged("young"):
-				if _alive(u) and not r.a2.is_hidden(u) and not _seen_found.has(u):
+				if pilot._alive(u) and not r.a2.is_hidden(u) and not _seen_found.has(u):
 					_seen_found[u] = true
 					var bd := INF
 					var bu: Unit = null
@@ -118,10 +115,7 @@ func _run() -> void:
 					print("  FOUND t=%d %s at %s vel=%d order=%s nearest %s at %.1f tiles target=%s" % [g.clock, u.kind, str(g.cell_of(u.position)), int(u.velocity.length()), u.order, bu.kind if bu else "-", bd / Defs.TILE, str(u.target.kind) if u.target and is_instance_valid(u.target) else "-"])
 		if active and g.clock >= think:
 			think = g.clock + 0.75
-			if side == "commission":
-				_play_commission(g, r)
-			else:
-				_play_stock(g, r)
+			pilot.think(g, r)      # (campaign-watch: the pilot's one look)
 		if g.clock >= next:
 			next += 30.0
 			var part := "1" if not r.fired.has("part2") else ("2" if not r.fired.has("part3") else "3")
@@ -133,11 +127,11 @@ func _run() -> void:
 				g.units.filter(func(u): return not u.dead and u.team == st and u.kind == "hatchlings").size(),
 				str(r.cond({"rooted": {"tag": "mother"}})), str(r.cond({"rooted": {"tag": "storm_sire"}})),
 				g.units.filter(func(u): return not u.dead and u.team == ct).size(),
-				_left(g, r, "boat"), _left(g, r, "dusk"), _left(g, r, "dawn"),
+				pilot._left(g, r, "boat"), pilot._left(g, r, "dusk"), pilot._left(g, r, "dawn"),
 				str(r.tagged("restless").map(func(u): return "%s %s %s->%s p%.2f" % [u.kind, g.cell_of(u.position), u.order, g.cell_of(u.order_point), u.m_pace])), int(g.players[st]["gold"])])
 			if OS.get_cmdline_user_args().has("debug"):
 				for u in r.tagged("young") + r.tagged("lindqvist") + r.tagged("keeper"):
-					if _alive(u):
+					if pilot._alive(u):
 						if u.kind == "brood_mother" or u.kind == "pterodactyl":
 							print("   place: ", BroodRoot.place_problem(g, u.team, u.kind, u.position if u.kind == "brood_mother" else u.position, u, false, BroodRoot.scale_of(u)))
 						print("  %s %s order=%s rooted=%s loose=%s hidden=%s low=%s sp=%s" % [u.kind, str(g.cell_of(u.position)), u.order, BroodNew.rooted(u) if u.kind in BroodNew.ROOTERS else "-", u.has_meta("leash_loose"), r.a2.is_hidden(u), r.a2.lies_low(u), str(int(u.velocity.length()))])
@@ -148,184 +142,6 @@ func _run() -> void:
 		var f := FileAccess.open(Campaign.PROGRESS, FileAccess.WRITE)
 		f.store_string(_saved_progress)
 	quit()
-
-
-func _left(g: Game, r: MissionRun, cn: String) -> String:
-	return "%ds" % int(float(r.clocks[cn]) - g.clock) if r.clocks.has(cn) else "-"
-
-
-func _go(g: Game, u: Unit, p: Vector2, attack := false) -> void:
-	if u.velocity.length() < 5.0 or u.order_point.distance_to(p) > 48.0:
-		g.group_move([u], p, attack)
-
-
-func _alive(u) -> bool:
-	return u != null and is_instance_valid(u) and not u.dead
-
-
-## The stock's groups: each lure (a keeper, Lindqvist) leads its share of the young to its pen; Lindqvist takes the
-## Mother (and the Storm Sire) to the nest; Pieter is kept free for the decoy.
-func _make_groups(g: Game, r: MissionRun) -> void:
-	_groups = {}
-	_target = {}
-	var lures: Array = r.tagged("keeper").filter(func(u): return _alive(u))
-	var lq: Array = r.tagged("lindqvist")
-	var pens := ["pen_5", "pen_2", "pen_3", "pen_4", "pen_1"]
-	for i in lures.size():
-		_groups[lures[i]] = []
-		_target[lures[i]] = pens[i % pens.size()]
-	if not lq.is_empty():
-		_groups[lq[0]] = r.tagged("mother").duplicate()
-		_target[lq[0]] = "nest"
-	var young: Array = r.tagged("young").filter(func(u): return _alive(u) and u.kind != "brood_mother" and u.kind != "pterodactyl")
-	if r.fired.has("part2"):
-		# (a game loaded during the search: every one stays where it lies, with the lure nearest it; nobody walks
-		# across the island in front of the searchers)
-		for l in lures:
-			var best := "pen_5"
-			for pn in pens:
-				if r.area_rect(pn).get_center().distance_to(l.position) < r.area_rect(best).get_center().distance_to(l.position):
-					best = pn
-			_target[l] = best
-		for u in young:
-			var near: Unit = lq[0] if not lq.is_empty() else null
-			for l in lures:
-				if near == null or l.position.distance_to(u.position) < near.position.distance_to(u.position):
-					near = l
-			if near:
-				_groups[near].append(u)
-			_home[u] = u.position
-		return
-	var i := 0
-	for u in young:
-		if lures.is_empty():
-			_groups[lq[0]].append(u)
-		else:
-			_groups[lures[i % lures.size()]].append(u)
-		i += 1
-
-
-func _spot(r: MissionRun, u: Unit, pen: String, k: int) -> Vector2:
-	if not _home.has(u):
-		var c := r.area_rect(pen).get_center()
-		var a := float(k) * 2.1 + 0.5
-		_home[u] = c + Vector2(cos(a), sin(a) * 0.7) * (4.3 + 0.8 * float(k % 2)) * Defs.TILE
-	return _home[u]
-
-
-func _play_stock(g: Game, r: MissionRun) -> void:
-	if _groups.is_empty():
-		_make_groups(g, r)
-	var st := r.team_index("stock")
-	var storm: Array = r.tagged("storm_sire").filter(func(u): return _alive(u))
-	var lq: Array = r.tagged("lindqvist")
-	var mother: Array = r.tagged("mother").filter(func(u): return _alive(u))
-	if not storm.is_empty() and not lq.is_empty() and not (_groups[lq[0]] as Array).has(storm[0]):
-		_groups[lq[0]].append(storm[0])
-	# PART 3: the restless one
-	var rest: Array = r.tagged("restless").filter(func(u): return _alive(u))
-	if r.fired.has("restless") and not r.fired.has("restless_back") and not rest.is_empty() and not lazy:
-		var ru: Unit = rest[0]
-		var best: Unit = null
-		for l in _groups:
-			if _alive(l) and (best == null or l.position.distance_to(ru.position) < best.position.distance_to(ru.position)):
-				best = l
-		if best:
-			if best.position.distance_to(ru.position) > 2.0 * Defs.TILE and not r.fired.has("restless_held"):
-				_go(g, best, ru.position)
-			elif r.fired.has("restless_held"):
-				var to := r.area_rect(String(_target.get(best, "pen_5"))).get_center()
-				if best.position.distance_to(ru.position) > 2.0 * Defs.TILE:
-					_go(g, best, ru.position)
-				else:
-					_go(g, best, to)
-					_go(g, ru, best.position)
-			return
-	var in2 := r.fired.has("part2")
-	for l in _groups:
-		if not _alive(l):
-			continue
-		var pen := String(_target[l])
-		var at := r.area_rect(pen).get_center()
-		var grp: Array = (_groups[l] as Array).filter(func(u): return _alive(u))
-		# (Lindqvist's errand: the dinner, once his Mother is rooted)
-		if l == (lq[0] if not lq.is_empty() else null) and r.obj.get("dinner", "") == "active" and not mother.is_empty() and BroodNew.rooted(mother[0]) \
-				and (storm.is_empty() or BroodNew.rooted(storm[0])):
-			_go(g, l, r.area_rect("house_door").get_center())
-			continue
-		if l == (lq[0] if not lq.is_empty() else null) and r.fired.has("dinner") and l.position.distance_to(at) > 3.0 * Defs.TILE:
-			_go(g, l, at)
-			continue
-		var behind := false
-		for u in grp:
-			if u.position.distance_to(l.position) > 5.0 * Defs.TILE and not BroodNew.rooted(u):
-				behind = true
-		var there: bool = l.position.distance_to(at) < 2.5 * Defs.TILE
-		if not there and not behind:
-			_go(g, l, at)
-		elif behind and l.velocity.length() > 5.0:
-			l.cmd_stop()
-		var k := 0
-		for u in grp:
-			k += 1
-			if lazy and rest.has(u):
-				continue          # (the lazy player leaves the restless one be)
-			if u.kind == "brood_mother":
-				if there and not BroodNew.rooted(u) and u.order != "nb_root" and u.position.distance_to(at) < 4.0 * Defs.TILE:
-					BroodRoot.start_root(u, at + Vector2(0, -24))
-				elif not BroodNew.rooted(u) and u.order != "nb_root" and u.position.distance_to(l.position) > 2.0 * Defs.TILE:
-					_go(g, u, l.position)
-				continue
-			if u.kind == "pterodactyl":
-				if not BroodNew.rooted(u) and u.order != "nb_root" and not mother.is_empty() and BroodNew.rooted(mother[0]):
-					for off in [Vector2(130, 0), Vector2(-130, 0), Vector2(0, 110), Vector2(0, -110), Vector2(160, 60), Vector2(-160, 60), Vector2(110, -90)]:
-						var pp: Vector2 = mother[0].position + off
-						if BroodRoot.place_problem(g, u.team, u.kind, pp, u, false, BroodRoot.scale_of(u)) == "":
-							BroodRoot.start_root(u, pp)
-							break
-				elif not BroodNew.rooted(u) and u.order != "nb_root" and u.position.distance_to(l.position) > 2.0 * Defs.TILE:
-					_go(g, u, l.position)
-				continue
-			if there:
-				var sp := _spot(r, u, pen, k)
-				if u.position.distance_to(sp) > 1.0 * Defs.TILE and not (in2 and u.velocity.length() < 5.0 and u.position.distance_to(at) < 5.0 * Defs.TILE):
-					_go(g, u, sp)
-			elif u.position.distance_to(l.position) > 2.0 * Defs.TILE:
-				_go(g, u, l.position)
-	# the Hatchlings: laid as soon as she can; then they fly over the forest
-	if not mother.is_empty() and r.obj.get("storm", "") == "active":
-		BroodNew.lay(g, mother[0], "hatchlings")
-	# Pieter: the decoy at the chapel
-	var pt: Array = r.tagged("pieter").filter(func(u): return _alive(u))
-	if not pt.is_empty() and r.obj.get("decoy", "") == "active":
-		_go(g, pt[0], r.area_rect("chapel").get_center())
-
-
-## The commission's player: the three parties walk the deep pens in turn; Valadares and the riders with the middle one;
-## whatever is found and awake is shot.
-func _play_commission(g: Game, r: MissionRun) -> void:
-	var ct := r.team_index("commission")
-	var men: Array = g.units.filter(func(u): return not u.dead and u.team == ct and u.has_attack())
-	if men.is_empty():
-		return
-	var pens := ["pen_5", "pen_1", "pen_2", "pen_6", "pen_3", "pen_4"]
-	_stage = int(g.clock / 40.0)
-	var i := 0
-	for u in men:
-		var grp := i % 3
-		i += 1
-		var pen: String = pens[(_stage + grp * 2) % pens.size()]
-		var target: Unit = null
-		for e in g.units:
-			if e.dead or e.team == ct or not g.hostile(e.team, ct) or e.untouchable() or e.kind == "horse":
-				continue
-			if e.position.distance_to(u.position) < 9.0 * Defs.TILE:
-				target = e
-				break
-		if target and (u.target == null or not is_instance_valid(u.target) or u.target.dead):
-			u.cmd_attack(target)
-		elif target == null:
-			_go(g, u, r.area_rect(pen).get_center(), true)
 
 
 ## CHECK THE FEEL: pictures of each part, the camera on what matters then (docs/shots/d03_fazenda/).

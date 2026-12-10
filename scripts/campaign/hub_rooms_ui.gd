@@ -296,7 +296,7 @@ static func end_line(game: Game, won: bool) -> String:
 		return String(game.get_meta("hub_award"))
 	var run := game.mission
 	var out := ""
-	if run != null and game.net == null:
+	if run != null and game.net == null and run.counts():      # (campaign-watch: a run the computer played earns nothing)
 		var a := HubGrow.award(run.id, run.my_side(), won, HubGrow.optional_done(run, run.my_side()), run.mode)
 		if not a.is_empty():
 			out = Loc.t("+%d %s (best run of this mission: %d)") % [int(a["new"]), Loc.t(String(a["currency"])), int(a["got"])]

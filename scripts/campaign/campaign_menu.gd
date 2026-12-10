@@ -428,6 +428,22 @@ static func briefing(main: Node, mid: String) -> void:
 	go.add_theme_font_size_override("font_size", 28)
 	UiStyle.primary(go)
 	row.add_child(go)
+	# WATCH (campaign-watch, docs/campaign_watch.md): the computer plays your side and you watch; nothing is recorded
+	# (no win, unlock, flags, achievements or saves). Not in IRONMAN (only one run there, and it must be yours).
+	if not Campaign.ironman():
+		var wb: Button = main._button("WATCH", func() -> void:
+			Sfx.play_any(["ui/start_match"])
+			var cfg := Campaign.make_cfg(mid, "solo", "p1", false, side)
+			cfg["campaign"]["watch"] = true
+			opening_then_start(main, mid, cfg))
+		wb.name = "Briefing_Watch"
+		wb.custom_minimum_size = Vector2(200, 60)
+		wb.tooltip_text = Loc.t("The computer plays your side and you watch. Nothing is recorded: no win, no unlock, no achievements.")
+		row.add_child(wb)
+		if not CampaignPilot.has_pilot(mid, side):
+			box.add_child(_wrap(Loc.t("The computer may not finish this mission's tasks."), 14, UiStyle.MUTED))
+	else:
+		box.add_child(_wrap(Loc.t("IRONMAN: no WATCH. Every run is played by you."), 14, UiStyle.MUTED))
 	var iron_why := ironman_lock(mid)
 	if iron_why != "":
 		# IRONMAN: a mission won is not played again, a mission begun goes on from where you left it (CONTINUE)
@@ -521,9 +537,12 @@ static func mission_end(main: Node, game: Game, winner: int, rp_path: String) ->
 	var mid := run.id
 	var win_side := run.winner_side_of(winner) if winner >= 0 else ""
 	var mine := run.my_side()
-	var nxt := Campaign.record(mid, run.mode, win_side, mine, run.flags)
+	# (campaign-watch: a run the computer played doesn't count: nothing recorded, no achievements, no hub purse)
+	var counted := run.counts()
+	var nxt := Campaign.record(mid, run.mode, win_side, mine, run.flags) if counted else ""
 	var won := win_side != "" and win_side == mine
-	Achievements.mission_end(game, run, won)      # (the campaign's achievements: scripts/achievements.gd)
+	if counted:
+		Achievements.mission_end(game, run, won)      # (the campaign's achievements: scripts/achievements.gd)
 	# the mission's ENDING for the side that won (its stills and lines: StillShow), then this screen
 	var ending := run.pages_now(Campaign.show_pages(m, "ending", win_side))      # (lines with an "if" said only when it holds)
 	# (act3-engine0: the campaign's last mission, "credits": true: THE CREDITS roll after its ending, before this screen)
@@ -626,6 +645,8 @@ static func _end_panel(main: Node, game: Game, winner: int, rp_path: String, nxt
 						break
 	else:
 		story = Loc.t("Try again: the story waits for a victory.")
+	if not run.counts():
+		story = Loc.t(run.why_not_counted())      # (campaign-watch: nothing recorded)
 	v.add_child(_wrap(story, int(17 * k), UiStyle.TRIM))
 	var earned := HubRoomsUi.end_line(game, won)      # (the line's purse for the hub's rooms: hubs-grow)
 	if earned != "":

@@ -104,6 +104,7 @@ var _swamp_t := 0.0
 var _notify_t := 0
 var difficulty := 1
 var demo := false                        # AI controls both sides
+var autopilot := false                   # campaign-watch: the computer plays this machine's side of a mission (CampaignAutopilot): your clicks order nothing
 var watched := false                     # a computers-only match a person is watching (not a study tool): they may give up
 var dedicated := false                   # a dedicated match host (tools/server/match_server.gd): no player here, every side a guest (demo too)
 var start_edge_layout := true            # the starting economy buildings hug the edge of the main (false: the old "behind the hall" spot; tests compare)
@@ -3494,6 +3495,8 @@ func _own_hall(t: int) -> Building:
 ## Online guest: send this call to the host instead of running it (true: it was sent, the caller
 ## returns). Everywhere else (the host, single player) false and the call runs as always.
 func net_forward(who: Object, fn: String, args: Array) -> bool:
+	if autopilot and input_cmd:
+		return true          # (campaign-watch: the computer has your side: a click orders nothing; TAKE CONTROL gives it back)
 	if net == null:
 		if replay != null:
 			if input_cmd:
@@ -3514,6 +3517,8 @@ func net_forward(who: Object, fn: String, args: Array) -> bool:
 ## Set a command-card setting (auto repair, auto training ...) on something of yours; an online
 ## guest asks the host too.
 func net_set(e: Object, prop: String, v) -> void:
+	if autopilot and input_cmd:
+		return                   # (campaign-watch: the computer has your side)
 	if puppet and net != null and net.predict != null and net.predict.on:
 		NetCommands.forward(net, e, "@" + prop, [v])     # (shown at once by the click's prediction, taken back if refused)
 		return
@@ -10778,7 +10783,7 @@ func spectating() -> bool:
 ## The team your orders go to: none while watching computers play (you can select and
 ## read anything, but never command it).
 func controlled_team() -> int:
-	return -1 if demo else human
+	return -1 if demo or autopilot else human
 
 
 func selected_units() -> Array:

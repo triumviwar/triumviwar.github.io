@@ -21,6 +21,13 @@ var mode := "solo"
 var remote := false                  # online guest: the host runs the triggers
 var team_ids: Array = []             # team index -> the mission's team id
 var player_teams := {}               # team index -> true: a person plays it (never given scripted orders)
+# THE COMPUTER PLAYS (campaign-watch, docs/campaign_watch.md): WATCH on the briefing, LET THE COMPUTER PLAY / TAKE CONTROL
+# in the match menu. A run begun with WATCH never counts; one the computer played for a quarter of its time or more, or
+# that ends with the computer in control, doesn't either (counts()).
+var watch_start := false              # begun with WATCH
+var autopilot := false                # the computer has this machine's side now (CampaignAutopilot)
+var pilot_secs := 0.0                 # match seconds the computer had it
+const PILOT_SHARE := 0.25             # the most of a run the computer may play and the run still count
 var tags := {}                       # tag -> [Entity, ...] (dead ones stay: "all dead" needs them)
 var obj := {}                        # objective id -> "hidden" | "active" | "done" | "failed"
 var fired := {}                      # trigger id -> game clock when it fired
@@ -115,7 +122,7 @@ func setup(m: Dictionary, md: String, cfg: Dictionary, guest := false) -> void:
 	team_ids = (m.get("teams", []) as Array).map(func(t: Dictionary) -> String: return String(t["id"]))
 	var slots: Array = cfg.get("slots", [])
 	for i in slots.size():
-		if String(slots[i].get("who", "")) in ["you", "remote"]:
+		if String(slots[i].get("who", "")) in ["you", "remote", "pilot"]:      # ("pilot": a computer seat, CampaignAutopilot)
 			player_teams[i] = true
 	for o in m.get("objectives", []):
 		obj[String(o["id"])] = "hidden" if bool(o.get("hidden", false)) else "active"
@@ -1162,7 +1169,8 @@ func offer_choice(ch: Dictionary) -> void:
 	if ch.has("line"):
 		say([String(ch["line"])])
 	var side := String(ch.get("side", ""))
-	if side != "" and side != my_side():
+	if (side != "" and side != my_side()) or autopilot:
+		# (the computer plays this side: the story's own answer, the default: campaign-watch)
 		choose(String(ch["id"]), String(ch.get("default", "")))
 		return
 	choice_open = ch.duplicate()
@@ -2661,7 +2669,7 @@ func stamp_reveals() -> void:
 const SAVE_KEYS := ["obj", "fired", "_met", "reveals", "said_ids", "winner_side", "_side_had", "flags", "choice_open",
 	"light_name", "counters", "clocks", "deny", "_next", "_times", "_turning", "_caged", "_burning", "out_sides", "fires_out",
 	"_stay", "route_done", "_routes", "_follows", "sleeping", "woke", "mist_sight", "mist_teams", "captured", "weather_name",
-	"_disguised", "unmasked", "_carts", "tags", "checkpoints", "act2", "act3"]
+	"_disguised", "unmasked", "_carts", "tags", "checkpoints", "act2", "act3", "pilot_secs"]
 ## The metas the mission puts on a unit or building that a save keeps (object metas, "on_cart" / "cage_cargo", come back
 ## from the carts' list).
 const SAVE_METAS := ["mission_tag", "mission_name", "rebel_role", "torch_burning", "torch_t", "disguise_team", "disguise",
@@ -2675,7 +2683,26 @@ var _cp_due := ""                           # a checkpoint asked for, taken at t
 ## May this mission be saved? Solo, not a lesson, not a guest's or a replay's copy.
 func saveable() -> bool:
 	return mode == "solo" and not remote and not bool(data.get("tutorial", false)) and game != null \
-		and game.net == null and game.replay == null and not game.demo
+		and game.net == null and game.replay == null and not game.demo and not watch_start and not autopilot
+
+
+## Does this run count for the campaign (progress, flags, unlocks, achievements, the hub's purse)? Not when begun with
+## WATCH, not when the computer has the side at the end, not when it played PILOT_SHARE of the run or more (campaign-watch).
+func counts() -> bool:
+	if game and game.demo:
+		return false          # (a watcher's copy of an online mission: nobody here played a side)
+	return not watch_start and not autopilot and pilot_secs < PILOT_SHARE * maxf(game.clock if game else 0.0, 1.0)
+
+
+## Why it doesn't count ("" when it does), for the end panel.
+func why_not_counted() -> String:
+	if watch_start:
+		return "Watched: the computer played this run, so nothing was recorded."
+	if autopilot:
+		return "The computer finished this run, so nothing was recorded."
+	if not counts():
+		return "The computer played a quarter or more of this run, so nothing was recorded."
+	return ""
 
 
 ## The state as text (var_to_str), entities as their numbers in the save's lists (`uid`: unit -> n, `bid`: building -> n).

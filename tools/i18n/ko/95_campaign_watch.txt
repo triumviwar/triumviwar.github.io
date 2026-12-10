@@ -1,0 +1,52 @@
+# ko for tools/i18n/95_campaign_watch.txt
+
+> The computer plays your side and you watch. Nothing is recorded: no win, no unlock, no achievements.
+ko 컴퓨터가 당신의 진영을 플레이하고 당신은 관전합니다. 아무것도 기록되지 않습니다: 승리, 해금, 업적 없음.
+
+> The computer may not finish this mission's tasks.
+ko 컴퓨터가 이 임무의 과제를 완수하지 못할 수도 있습니다.
+
+> IRONMAN: no WATCH. Every run is played by you.
+ko 아이언맨: 관전 없음. 모든 판은 직접 플레이합니다.
+
+> THE COMPUTER IS PLAYING YOUR SIDE  ·  L: free the camera
+ko 컴퓨터가 당신의 진영을 플레이 중  ·  L: 카메라 풀기
+
+> TAKE CONTROL
+ko 조종 되찾기
+
+> LET THE COMPUTER PLAY
+ko 컴퓨터에게 맡기기
+
+> YES, LET IT PLAY
+ko 예, 맡기기
+
+> Let the computer play your side? TAKE CONTROL gives it back. If it plays a quarter of the mission or finishes it, the mission doesn't count.
+ko 컴퓨터에게 당신의 진영을 맡길까요? 조종 되찾기로 돌려받을 수 있습니다. 컴퓨터가 임무의 4분의 1 이상을 플레이하거나 끝내면 그 임무는 인정되지 않습니다.
+
+> Watched: the computer played this run, so nothing was recorded.
+ko 관전: 이 판은 컴퓨터가 플레이해서 아무것도 기록되지 않았습니다.
+
+> The computer finished this run, so nothing was recorded.
+ko 이 판은 컴퓨터가 끝내서 아무것도 기록되지 않았습니다.
+
+> The computer played a quarter or more of this run, so nothing was recorded.
+ko 이 판의 4분의 1 이상을 컴퓨터가 플레이해서 아무것도 기록되지 않았습니다.
+
+> A PERSON PLAYS
+ko 사람이 플레이
+
+> COMPUTER PLAYS
+ko 컴퓨터가 플레이
+
+> The computer plays this seat. A side only the computer played earns nobody credit.
+ko 이 자리는 컴퓨터가 플레이합니다. 컴퓨터만 플레이한 진영은 누구의 기록도 되지 않습니다.
+
+> Watching: %d
+ko 관전 중: %d
+
+> A computer plays a seat: whoever has no seat watches.
+ko 컴퓨터가 한 자리를 맡습니다: 자리가 없는 사람은 관전합니다.
+
+> The computer plays your friend's seat: they watch.
+ko 친구의 자리는 컴퓨터가 플레이합니다: 친구는 관전합니다.

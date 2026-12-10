@@ -1,5 +1,7 @@
 extends SceneTree
 const SimSave = preload("res://tools/sim_save_hook.gd")
+const Pilot = preload("res://scripts/campaign/pilots/d04_concordia.gd")
+var pilot = Pilot.new()      # (campaign-watch: the play is the game's own pilot, docs/campaign_watch.md)
 ## Plays Act 2's "The City of Gears" (docs/campaign_d04_build.md) with a simple bot and prints, every 30 seconds, how
 ## it goes: the part, the buildings raised, the Swifts and the ways mapped, the raid or the parley, the crowds turned
 ## back, the fires and the valley's temper, the crates, the dawn attack, Hollweg's health. A balance check (the owner's
@@ -22,8 +24,6 @@ var a04 := {"broken": "kept", "lost_to_machine": 0, "stopworks": "found", "jakob
 var a06 := {"varenne": "spared", "paris": "stood"}
 var d02 := {"exodus": "some", "drawings": "carried", "jakob": "stayed"}
 var no_flags := false
-var careless := false
-var noparley := false
 var _saved_progress := ""
 var shots := ""
 var _shot_n := 0
@@ -36,9 +36,9 @@ func _initialize() -> void:
 		if a == "active":
 			active = true
 		elif a == "careless":
-			careless = true
+			pilot.careless = true
 		elif a == "noparley":
-			noparley = true
+			pilot.noparley = true
 		elif a == "none":
 			no_flags = true
 		elif a.begins_with("shots="):
@@ -81,7 +81,7 @@ func _run() -> void:
 	var r: MissionRun = g.mission
 	var next := 0.0
 	var think := 1.0
-	print("SIM diff=%s c01=%s a04=%s a06=%s d02=%s active=%s careless=%s" % [diff, "none" if no_flags else str(c01), str(a04), str(a06), str(d02), active, careless])
+	print("SIM diff=%s c01=%s a04=%s a06=%s d02=%s active=%s careless=%s" % [diff, "none" if no_flags else str(c01), str(a04), str(a06), str(d02), active, pilot.careless])
 	while g.clock < until and not g.over:
 		await physics_frame
 		if SimSave.due(g):
@@ -93,19 +93,19 @@ func _run() -> void:
 			await _shots(g, r)
 		if active and g.clock >= think:
 			think = g.clock + 0.75
-			_play(g, r)
+			pilot.think(g, r)      # (campaign-watch: the pilot's one look)
 		if g.clock >= next:
 			next += 30.0
 			var part := "1" if not r.fired.has("part2") else ("2" if not r.fired.has("part3") else "3")
 			var hw: Array = r.tagged("hollweg")
 			var gt := r.team_index("guild")
 			print("SIM t=%4d part=%s gold=%d tension=%d built=%s swifts=%d mapped=%d raid=%d houses=%d/%d mob=%d turned=%d home=%d temper=%d fires=%d attack=%d guild=%d hollweg=%s hp=%d clocks=%s" % [
-				g.clock, part, int(g.players[gt]["gold"]), int(g.players[gt].get("tension", 0)), str(_built(r)),
+				g.clock, part, int(g.players[gt]["gold"]), int(g.players[gt].get("tension", 0)), str(pilot._built(r)),
 				int(r.counters.get("swifts", 0)), int(r.counters.get("mapped", 0)), int(r.counters.get("raid_left", 0)),
 				int(r.counters.get("houses", 0)), int(r.counters.get("houses_n", 0)), r.tagged("mob").filter(func(u): return u.team == r.team_index("town")).size(),
 				int(r.counters.get("turned_back", 0)), int(r.counters.get("home_n", 0)), int(r.counters.get("temper", 0)), r.burning_count("city"),
-				int(r.counters.get("attack_left", 0)), _men(g, gt).size(), str(g.cell_of(hw[0].position)) if not hw.is_empty() else "-",
-				int(hw[0].hp) if not hw.is_empty() else 0, _clocks(g, r)])
+				int(r.counters.get("attack_left", 0)), pilot._men(g, gt).size(), str(g.cell_of(hw[0].position)) if not hw.is_empty() else "-",
+				int(hw[0].hp) if not hw.is_empty() else 0, pilot._clocks(g, r)])
 			if OS.get_cmdline_user_args().has("debug"):
 				print("  winds ", g.units.filter(func(u): return not u.dead and u.team == gt).map(func(u): return "%s%.2f%s hp%d %s" % [u.kind.substr(0, 3), u.wind, str(g.cell_of(u.position)), int(u.hp), u.order]))
 				print("  foes ", g.units.filter(func(u): return not u.dead and u.team == r.team_index("militia")).map(func(u): return "%s%s hp%d %s" % [u.kind.substr(0, 3), str(g.cell_of(u.position)), int(u.hp), u.order]))
@@ -117,134 +117,6 @@ func _run() -> void:
 		var f := FileAccess.open(Campaign.PROGRESS, FileAccess.WRITE)
 		f.store_string(_saved_progress)
 	quit()
-
-
-func _built(r: MissionRun) -> String:
-	var out := ""
-	for t in ["tower", "spring", "aviary", "heavy"]:
-		var bs: Array = r.tagged(t)
-		out += t.substr(0, 2) + ("+" if not bs.is_empty() and bs[0].built else ("." if not bs.is_empty() else "-"))
-	return out
-
-
-func _clocks(g: Game, r: MissionRun) -> String:
-	var out := []
-	for cn in r.clocks:
-		var left := float(r.clocks[cn]) - g.clock
-		if left > 0:
-			out.append("%s:%d" % [cn, int(left)])
-	return ",".join(out)
-
-
-func _men(g: Game, t: int) -> Array:
-	return g.units.filter(func(u): return not u.dead and u.team == t and u.has_attack())
-
-
-func _nearest_foe(g: Game, p: Vector2, me: int, reach: float) -> Unit:
-	var best: Unit = null
-	var bd := reach
-	for f in g.units:
-		if f.dead or f.kind == "horse" or f.spared or g.allied(f.team, me) or not f.has_attack():
-			continue
-		var d := p.distance_to(f.position)
-		if d < bd:
-			bd = d
-			best = f
-	return best
-
-
-func _go(g: Game, u: Unit, p: Vector2, attack := false) -> void:
-	if u.velocity.length() < 5.0 or u.order_point.distance_to(p) > 48.0:
-		g.group_move([u], p, attack)
-
-
-func _busy(u: Unit) -> bool:
-	return u.target != null and is_instance_valid(u.target) and not u.target.dead
-
-
-## The player: the Winders raise every site there is; the Aviary makes two Swifts and each flies one of the three ways;
-## the fighters hold by the quarter and the tower and fight what comes; with a parley Hollweg walks down to the captain;
-## at night every free fighter pair stands by a torch-bearer (TURN THEM BACK) and the Winders put out fires; at dawn
-## Hollweg walks to the gallery and the fighters hold the tower.
-func _play(g: Game, r: MissionRun) -> void:
-	var gt := r.team_index("guild")
-	var men: Array = g.units.filter(func(u): return not u.dead and u.team == gt)
-	var fighters: Array = men.filter(func(u): return u.kind in ["clock_soldier", "springer", "netter", "pendulum"])
-	var winders: Array = men.filter(func(u): return u.kind == "winder")
-	var swifts: Array = men.filter(func(u): return u.kind == "cuckoo")
-	var hw: Array = r.tagged("hollweg")
-	# the Winders: sites, then fires
-	var sites: Array = []
-	for t in ["tower", "spring", "aviary", "press", "heavy"]:
-		for b in r.tagged(t):
-			if b is Building and not b.built and not b.dead:
-				sites.append(b)
-	var fires: Array = r.tagged("city").filter(func(b): return not b.dead and r.is_burning(b))
-	for i in winders.size():
-		var w: Unit = winders[i]
-		if not fires.is_empty() and i % 2 == 0:
-			var fb: Building = fires[i / 2 % fires.size()]
-			if w.position.distance_to(fb.center()) > 2.5 * Defs.TILE:
-				_go(g, w, fb.center())
-		elif not sites.is_empty():
-			if w.order != "build":
-				w.cmd_build(sites[i % sites.size()])
-		elif w.position.distance_to(r.area_rect("west_field").get_center()) > 4 * Defs.TILE:
-			_go(g, w, r.area_rect("west_field").get_center() + Vector2(0, 30))
-	# the Aviary: two Swifts
-	for b in r.tagged("aviary"):
-		if b is Building and b.built and swifts.size() < 2 and b.queue.size() < 1:
-			var why := g.train(b, "cuckoo")
-			if OS.get_cmdline_user_args().has("debug") and why != "":
-				print("SIM train: ", why)
-	# spare cogs: Clock Soldiers at the Light Works (a player who reads the cards does)
-	if swifts.size() >= 2 or r.fired.has("part2"):
-		for b in g.buildings:
-			if b.team == gt and b.kind == "movement_works" and b.built and b.queue.size() < 1 and int(g.players[gt]["gold"]) >= 100:
-				g.train(b, "clock_soldier")
-	# the Swifts: one way each, then home
-	var ways := ["way_road", "way_path", "way_track"]
-	for i in swifts.size():
-		var s: Unit = swifts[i]
-		var left: Array = ways.filter(func(w): return r.a2.chart_share(w) < 0.6)
-		if left.is_empty():
-			_go(g, s, r.area_rect("west_field").get_center())
-			continue
-		var w: String = left[i % left.size()]
-		_go(g, s, r.area_rect(w).get_center())
-	# Hollweg
-	if not hw.is_empty():
-		var h: Unit = hw[0]
-		if r.obj.get("parley", "") == "active" and not noparley:
-			_go(g, h, r.area_rect("parley").get_center())
-		elif r.obj.get("crates", "") == "active":
-			_go(g, h, r.area_rect("gallery").get_center())
-		elif h.position.distance_to(r.area_rect("west_field").get_center()) > 4 * Defs.TILE:
-			_go(g, h, r.area_rect("west_field").get_center())
-	# the fighters
-	var mob: Array = r.tagged("mob").filter(func(u): return not u.dead and u.team == r.team_index("town"))
-	var night := r.fired.has("part2") and not r.fired.has("part3")
-	var hold := r.area_rect("west_field").get_center()
-	if r.obj.get("raid", "") == "active" or night or r.fired.has("attack"):
-		hold = g.cell_center(Vector2i(73, 20))     # (by the houses, on the field's west edge: the Regulators' rings)
-	for i in fighters.size():
-		var u: Unit = fighters[i]
-		if u.kind == "clock_soldier" and ShieldWall.can(u) and not u.shield_up and r.fired.has("attack"):
-			ShieldWall.set_up(u, true)
-		if night and not careless and not mob.is_empty():
-			# two by each torch-bearer, nearest the quarter first
-			mob.sort_custom(func(a, b): return a.position.distance_to(hold) < b.position.distance_to(hold))
-			var m: Unit = mob[(i / 2) % mob.size()]
-			if u.position.distance_to(m.position) > 1.2 * Defs.TILE:
-				_go(g, u, m.position)
-			continue
-		var f := _nearest_foe(g, hold, gt, 9.0 * Defs.TILE)
-		if f == null:
-			f = _nearest_foe(g, u.position, gt, 6.0 * Defs.TILE)
-		if f and not _busy(u):
-			u.cmd_attack(f)
-		elif f == null and u.position.distance_to(hold) > 4 * Defs.TILE:
-			_go(g, u, hold + Vector2(randf_range(-50, 50), randf_range(-50, 50)))
 
 
 ## CHECK THE FEEL: pictures of each part, the camera on what matters then (docs/shots/d04_concordia/).

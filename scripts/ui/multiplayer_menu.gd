@@ -605,13 +605,30 @@ func _draw_campaign_room(l: NetLobby) -> void:
 			continue
 		var mine := (host and who == "you") or (not host and i == l.my_slot)
 		var here: bool = who == "you" or ((int(s.get("peer", -1)) >= 0) if host else bool(s.get("here", false)))
-		var nm := ("YOU" if mine else ("HOST" if who == "you" else "FRIEND")) if here else "waiting..."
+		var cpu := bool(s.get("cpu", false))
+		var nm := "COMPUTER" if cpu else ((("YOU" if mine else ("HOST" if who == "you" else "FRIEND")) if here else "waiting..."))
 		var side_id := ""
 		for tm in m.get("teams", []):
 			if String(tm["id"]) == String(s.get("team_id", "")):
 				side_id = String(tm["side"])
+		var srow := HBoxContainer.new()
+		srow.add_theme_constant_override("separation", 10)
+		pv.add_child(srow)
 		var row := UiStyle.text(Loc.t(nm) + "  ·  " + Loc.t(Campaign.side_name(m, side_id)), 20, Defs.colour_of(int(s.get("colour", 0))).lightened(0.35), HORIZONTAL_ALIGNMENT_LEFT, true)
-		pv.add_child(row)
+		row.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		srow.add_child(row)
+		if host:
+			# COMPUTER SEATS (campaign-watch, docs/campaign_watch.md): any seat may be played by the computer
+			var ii := i
+			var cb: Button = main._button("A PERSON PLAYS" if cpu else "COMPUTER PLAYS", func() -> void: l.set_cpu(ii, not cpu))
+			cb.name = "Seat_%d_Cpu" % i
+			cb.custom_minimum_size = Vector2(190, 40)
+			cb.tooltip_text = Loc.t("The computer plays this seat. A side only the computer played earns nobody credit.")
+			srow.add_child(cb)
+	if l.cpu_room():
+		var sn := UiStyle.text(Loc.t("Watching: %d") % l.specs.size() if host else Loc.t("A computer plays a seat: whoever has no seat watches."), 15, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT)
+		sn.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		pv.add_child(sn)
 	var st := UiStyle.text(l.status, 15, UiStyle.BAD if l.refused != "" or not l.online else UiStyle.TEXT, HORIZONTAL_ALIGNMENT_LEFT)
 	st.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	pv.add_child(st)
