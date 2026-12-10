@@ -657,7 +657,8 @@ line for Kessler, Brandl or Weiss (any older German master's voice).
 
 Line ids are the mission's (`campaign/voice/d09/<id>.ogg`). The feeling is how the line should sound. The narrator's
 41 lines ("The Sertão", "The Fort", and "The Scrub" / "The Highlands' Road" for the versus friend's sides) and the two
-NEW cards can stay as text. The strongest lines have a preset in tools/voice_clone/emotions.json (`d09__<id>`). Tomasz is
+NEW cards can stay as text (d09-owls added the narrator's n_owls_near, n_owls_night, n_mag_gone, n_overrun, n_relief and
+rewrote n_owls). The strongest lines have a preset in tools/voice_clone/emotions.json (`d09__<id>`). Tomasz is
 the grown Tomasz of d01 / d05 (about forty now); Ruggieri and Varenne have their refs (older by ten years: pitch a
 little down); Major Teixeira (the fort's commander, a Portuguese-Brazilian officer in his fifties, worn out) and the
 frontier's rider (a young dragoon, breathless) are new voices to design or reused officers; Sergeant Hollins is Will
@@ -681,7 +682,9 @@ Hollins grown (thirties, a Virginian); the prince's two lines only if the owner 
 | t_join | Father Tomasz* | Come with us, all of you. Bring water, leave the rest. The fort is a day's walk. | kind, urgent |
 | h_m1 | Sergeant Hollins* | Machines, Father? This far north? | startled |
 | t_m1 | Father Tomasz* | This far from anywhere, Sergeant. | grim, quiet |
-| r_owls | General Ruggieri | The wagons! Muskets up, at the owls! | shouting, alarmed |
+| r_owls_mag | General Ruggieri | Owls, going for the magazine! Dragoons, ride for the fort and shoot them down! | shouting, alarmed, orders (d09-owls: replaces r_owls, whose recording is now unused) |
+| r_mag_gone | General Ruggieri | Keep the men by the powder wagons. Major, the reserve kegs, where are they? | shaken, then steadying himself (d09-owls, EASY/NORMAL only) |
+| c_mag_gone | Major Teixeira* | In the chapel's crypt, General. We are loading a wagon now. | breathless, already moving (d09-owls, EASY/NORMAL only) |
 | c_arrive | Major Teixeira* | General! Thank God. They came the same week, from both sides. We have not slept. | exhausted relief, close to tears |
 | r_arrive | General Ruggieri | Two sieges at one fort. The north gate is the beasts', the south gate the machines'. Split the guns. | cool, a gunner's arithmetic |
 | t_ford | Father Tomasz* | God forgive me, I was glad to see them fight. | ashamed of a small gladness |

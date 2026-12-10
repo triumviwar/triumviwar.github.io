@@ -3022,7 +3022,7 @@
 				{
 					"say": [
 						"n_owls",
-						"r_owls"
+						"r_owls_mag"
 					]
 				},
 				{
@@ -7814,7 +7814,7 @@
 			"to": "crown",
 			"until": "part2"
 		},
-		"r_owls": {
+		"r_owls_mag": {
 			"who": "ruggieri",
 			"text": "Owls, going for the magazine! Dragoons, ride for the fort and shoot them down!",
 			"to": "crown",

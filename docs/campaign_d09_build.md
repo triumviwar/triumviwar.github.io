@@ -86,7 +86,7 @@ and THE POWDER WAGON, both explained by their NEW card.
 - THE NIGHT (2:05, the same on every difficulty): the fire NOT chosen strikes the fort first, four waves at its gate (the
   swarm at the north gate with Spitters, Tyrant Challengers and at last a BRUTE; the machines at the south gate with
   Springers, Netters, owls on the buildings, a Pendulum and at last a SPRING BALLISTA). DAWN: WON, with the flags.
-- LOST: the fort's MAGAZINE blown (at any time).
+- LOST: the fort's MAGAZINE blown (at any time) on HARD; on EASY and NORMAL see "The owls and the magazine" below.
 
 ## Co-op and versus
 
@@ -181,6 +181,61 @@ Every line of text (en, pt, es). The three stills (drawn in code). The people's 
 Hollins the volunteer's, Major Teixeira a plain Officer, the villagers Nazaré's. The fort's magazine is a Powder Mill, its
 chapel a Church, the army's quarters Cottages. The machines' raiders are kept wound by the mission (the city's plates far
 off: no Winders on the road).
+
+## The owls and the magazine (job d09-owls, the owner 2026-12-10)
+
+Since the clockwork-rework the Ticking Owl is a slow BOMBER that bombs buildings: the road's two owls, told to hunt the
+powder wagons, flew to the fort and bombed its MAGAZINE (600 hp, ~95 a bomb) in about two minutes, and the mission was
+lost with no warning. The owner's three decisions, built:
+
+1. THE GOAL SAYS IT PLAINLY. The `owls` objective: "THE OWLS: brass owls are bombers. They fly to the fort and bomb its
+   magazine, the army's powder store. Musketeers and cannon firing canister can shoot them down: meet them before they get
+   there." (phone: a short form). The owls are now ordered at the magazine (`hunt` prey `magazine`), so the words and the
+   flight agree.
+2. A WARNING AS EACH WAVE TAKES OFF (every difficulty). The road's owls (0:16 after the machines at Lagoa Branca):
+   `n_owls` (what they are, where they go, what shoots them down) and Ruggieri's `r_owls_mag` ("Dragoons, ride for the
+   fort"), the minimap pinged where they rise (`sky_sw`) and at the magazine, the POINTER (the tutorial's gold ring and
+   arrow, at the screen's edge when they are out of view) on them until they are down. They fly ~85 tiles: about a minute
+   before the first bomb (the sims: 59-60 s), well over the 20 s asked. Over the fort (14 tiles) the fort says so again
+   (`n_owls_near`). THE NIGHT'S OWLS (NORMAL and HARD, the machines' second wave, the swarm chosen first) are their own
+   trigger now: `n_owls_night`, the south ford pinged, the pointer on them; ~30 s of flight. They come only while the
+   magazine stands.
+3. LOSING THE MAGAZINE BY THE DIFFICULTY. Two objectives, one shown by the difficulty: `magazine` (HARD, BRUTAL and
+   versus: primary, "must stand: if it goes up, the mission is lost", as before) and `magazine_e` (EASY and NORMAL: not
+   primary, "it is the army's powder store. If it goes up, your powder goes with it"). On EASY / NORMAL the magazine lost
+   (`mag_gone`): the army's and the fort's powder banks to 0 (engine: `{"give": {"team", "powder_to": 0}}`), the
+   Barracks has none to give and the wagons can't fill at it; the fort says what happened (`n_mag_gone`), Ruggieri and
+   Major Teixeira say what to do (`r_mag_gone`, `c_mag_gone`), a new objective `dry` explains (fire what they carry,
+   refill at a Powder Wagon, hold the fort), and THE CRYPT'S RESERVE: a full Powder Wagon (120 shots) comes out by the
+   chapel 0:20 later and every minute after, three at most (`relief`, area `crypt`, pointed at and pinged). The Foundry
+   can't build a wagon with the bank empty (30 powder), so these are the way to resupply. Without the magazine the fort
+   can still fall: OVERRUN (`overrun`) when five or more of either enemy stand inside the palisade and not one man of the
+   Crown's is left in it (else a player who does nothing would win at dawn). Versus is unchanged (the friend wins by the
+   magazine).
+
+The pilot: `shoot_owls` as before, and while an owl is up the Dragoons ride back to the magazine (as Ruggieri says).
+The sim (tools/sim_campaign_d09.gd) prints the owls' take-off, each hit on the magazine, the magazine lost and each crypt
+wagon; new arguments `ignore_owls` (the pilot never answers the owls) and `late=<s>` (it starts playing only then: a
+person's slower march).
+
+| run (0.38.462 + this branch) | result |
+| --- | --- |
+| active first=brood (NORMAL) | WON 4:59, the magazine untouched (owls off at 0:38, both waves shot down) |
+| active diff=hard first=brood | WON 4:56 |
+| active diff=easy first=clockwork | WON 4:52 |
+| active late=90 first=brood (NORMAL) | WON 6:21: the Dragoons ride back, the magazine stands |
+| active ignore_owls first=brood (NORMAL) | WON 5:04: the army reaches the fort first; one bomb lands (505 hp left) |
+| active ignore_owls late=90 first=brood (NORMAL) | WON 6:15: the owls off at 2:06, the magazine gone at 3:14 (60 s of flight, 7 s of bombs), the powder to 0, three crypt wagons, the night held, sertao some |
+| active ignore_owls late=90 diff=hard first=brood | LOST at 3:16 (the magazine) |
+| lazy (NORMAL) | LOST at 6:07: the magazine gone at 3:14, then the fort overrun |
+| watched (test_campaign_watch full strict, seeds 101-103) | 3 of 3 won (5:05-5:08) |
+
+Claude's choices: the HARD rule also holds for BRUTAL (it reads HARD); the crypt wagons (a story reason for the powder to
+come back: the Foundry can't build one with an empty bank and the army has no Mill on its story roster); the overrun rule
+(so the mission can still be lost on EASY / NORMAL); Ruggieri's line now has the id `r_owls_mag` (the old `r_owls`
+recording says "The wagons!", which is wrong now: it stays in campaign/voice/d09/ unused until the owner records the
+new line); the night's owls only while the magazine stands; the pointer (MissionRun `point`, the tutorial's) for the
+"path/arrow".
 
 ## Claude's choices for the owner
 

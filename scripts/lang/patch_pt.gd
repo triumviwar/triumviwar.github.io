@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.999": ["Entre Dois Fogos: as corujas de latão agora são bombardeiros, e a missão diz isso. Quando levantam voo você fica sabendo o que são, que voam para o paiol do forte (o armazém de pólvora do exército) e que mosquetes e canhões com metralha as abatem; o minimapa marca de onde sobem e uma seta as segue. No Fácil e no Normal perder o paiol já não perde a missão: a pólvora do exército se vai, os homens disparam o que levam e reabastecem nas Carroças de Pólvora, e carroças de reserva saem junto à capela (o forte ainda pode ser tomado). No Difícil perder o paiol ainda perde a missão."],
 	"0.38.462": ["ASSISTIR na campanha: o computador agora termina o prólogo, a primeira missão da Ninhada, Entre Dois Fogos e o Cerco de Concórdia; seus mosqueteiros e canhões atiram primeiro nas corujas bombardeiras."],
 	"0.38.461": ["Plano da campanha: Padre Ferrer confirmado como mártir do Ato 1; a árvore de história do Ato 1 aprovada."],
 	"0.38.460": ["Nos bastidores: as listas de falas a gravar e de pinturas da campanha a fazer agora incluem a árvore de história planejada do Ato 1 (novas missões, escolhas e personagens)."],

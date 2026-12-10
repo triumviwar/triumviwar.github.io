@@ -434,7 +434,7 @@ line("t_m1", "tomasz", "This far from anywhere, Sergeant.", "Tão longe de tudo,
 line("n_owls", "narrator", "Two brass owls take off over the southern scrub. They are bombers, flying for the fort's magazine, the army's powder store. Muskets and cannon firing canister can bring them down.",
      "Duas corujas de latão levantam voo sobre o mato do sul. São bombardeiros e voam para o paiol do forte, o armazém de pólvora do exército. Mosquetes e canhões com metralha podem abatê-las.",
      "Dos búhos de latón alzan el vuelo sobre el matorral del sur. Son bombarderos y vuelan hacia el polvorín del fuerte, el almacén de pólvora del ejército. Mosquetes y cañones con metralla pueden derribarlos.", CR)
-line("r_owls", "ruggieri", "Owls, going for the magazine! Dragoons, ride for the fort and shoot them down!",
+line("r_owls_mag", "ruggieri", "Owls, going for the magazine! Dragoons, ride for the fort and shoot them down!",
      "Corujas, a caminho do paiol! Dragões, galopem para o forte e abatam-nas!",
      "¡Búhos, camino del polvorín! ¡Dragones, galopad al fuerte y derribadlos!", CR)
 line("n_owls_near", "fortn", "The owls are over the fort. Every musket at them, now.", "As corujas estão sobre o forte. Todos os mosquetes contra elas, já.",
@@ -606,7 +606,7 @@ line("k_end_s", "king", "That is not how it went. The fort stood. Hear it again 
      "No fue así como pasó. El fuerte siguió en pie. Óyelo otra vez de boca de Tomasz.")
 
 # (a quick player is past the part a chatty line belongs to: those lines are dropped unseen once the next part begins)
-for lid in ["n_wagon", "t_skies", "r_skies", "n_v1", "t_join", "n_r1", "n_v2", "n_m1", "h_m1", "t_m1", "n_owls", "r_owls", "n_owls_down", "n_r2", "n_m2", "n_wagon_lost",
+for lid in ["n_wagon", "t_skies", "r_skies", "n_v1", "t_join", "n_r1", "n_v2", "n_m1", "h_m1", "t_m1", "n_owls", "r_owls_mag", "n_owls_down", "n_r2", "n_m2", "n_wagon_lost",
             "n_in_first"]:
     L[lid]["until"] = "part2"
 for lid in ["n_ford", "t_ford", "n_wave2", "c_relieved", "n_fort_yours"]:
@@ -823,7 +823,7 @@ TR_ += [
     {"id": "owls", "when": {"all": [{"fired": "m1"}, P1, LIVE]}, "delay": 16, "do": [
         {"spawn": {"team": "automata", "kind": "ticking_owl", "count": 2, "at": "sky_sw", "tag": "owls", "tags": ["m_all"], "fixed": True}},
         {"wind": {"team": "automata", "share": 1.0}},
-        {"say": ["n_owls", "r_owls"]}, {"objective": {"id": "owls", "set": "active"}}, {"ping": {"area": "sky_sw"}}, {"ping": {"tag": "magazine"}},
+        {"say": ["n_owls", "r_owls_mag"]}, {"objective": {"id": "owls", "set": "active"}}, {"ping": {"area": "sky_sw"}}, {"ping": {"tag": "magazine"}},
         {"point": {"tag": "owls"}}]},
     {"id": "owls_go", "when": {"all": [{"fired": "owls"}, NO_AUT, {"count": {"tag": "owls", "at_least": 1}}, LIVE]}, "every": 3, "do": [
         {"order": {"tag": "owls", "do": "hunt", "prey": "magazine", "within": 200}}]},

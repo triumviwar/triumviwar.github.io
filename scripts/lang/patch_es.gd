@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.999": ["Entre Dos Fuegos: los búhos de latón ahora son bombarderos, y la misión lo dice. Cuando alzan el vuelo se te dice qué son, que vuelan hacia el polvorín del fuerte (el almacén de pólvora del ejército) y que los mosquetes y los cañones con metralla los derriban; el minimapa marca de dónde salen y una flecha los sigue. En Fácil y Normal perder el polvorín ya no pierde la misión: la pólvora del ejército se pierde, los hombres disparan lo que llevan y recargan en los Carros de Pólvora, y salen carros de reserva junto a la capilla (el fuerte aún puede ser tomado). En Difícil perder el polvorín sigue perdiendo la misión."],
 	"0.38.462": ["VER en la campaña: la computadora ahora termina el prólogo, la primera misión de la Nidada, Entre Dos Fuegos y el Asedio de Concórdia; sus mosqueteros y cañones disparan primero a los búhos bombarderos."],
 	"0.38.461": ["Plan de campaña: el Padre Ferrer confirmado como mártir del Acto 1; el árbol de historia del Acto 1 aprobado."],
 	"0.38.460": ["Entre bastidores: las listas de voces por grabar y de pinturas de campaña por hacer ahora incluyen el árbol de historia planeado del Acto 1 (nuevas misiones, decisiones y personajes)."],

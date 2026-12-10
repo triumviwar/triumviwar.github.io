@@ -366,7 +366,7 @@ func _part1() -> void:
 		ot.contains("bomb") and ot.contains("magazine") and ot.contains("powder store") and ot.contains("Musketeers") and ot.contains("cannon")
 		and ot.contains("shoot them down") and not ot.contains("powder wagons"), ot)
 	check("the owls take off: two, their objective, the warning said (what they are, where they go)", r.tagged("owls").size() == 2
-		and r.obj.get("owls", "") == "active" and _said(r, "n_owls") and _said(r, "r_owls")
+		and r.obj.get("owls", "") == "active" and _said(r, "n_owls") and _said(r, "r_owls_mag")
 		and String(r.line("n_owls").get("text", "")).contains("magazine"))
 	check("... the pointer on them (the minimap pinged where they rise, the magazine)", String(r.pointer.get("tag", "")) == "owls"
 		and (r.data["triggers"] as Array).filter(func(t): return String(t["id"]) == "owls")[0]["do"].any(func(a): return a.has("ping") and String(a["ping"].get("area", "")) == "sky_sw"))

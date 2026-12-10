@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.999", "items": [
+		"Between Two Fires: the brass owls are bombers now, and the mission says so. When they take off you are told what they are, that they fly for the fort's magazine (the army's powder store) and that muskets and cannon firing canister shoot them down; the minimap pings where they rise and an arrow follows them. On Easy and Normal losing the magazine no longer loses the mission: the army's powder is gone, the men fire what they carry and refill at the Powder Wagons, and reserve wagons come out by the chapel (the fort can still be overrun). On Hard losing the magazine still loses the mission.",
+	]},
 	{"v": "0.38.462", "items": [
 		"Campaign WATCH: the computer now finishes the prologue, the Brood's first mission, Between Two Fires and the Siege of Concórdia; its musketeers and guns shoot bombing owls first.",
 	]},

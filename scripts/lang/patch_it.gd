@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.999": ["Tra due fuochi: i gufi d'ottone ora sono bombardieri, e la missione lo dice. Quando si alzano in volo ti viene detto cosa sono, che volano verso la polveriera del forte (il deposito di polvere dell'esercito) e che moschetti e cannoni a mitraglia li abbattono; la minimappa segna da dove partono e una freccia li segue. A Facile e Normale perdere la polveriera non fa più perdere la missione: la polvere dell'esercito è perduta, gli uomini sparano quello che portano e si riforniscono ai carri della polvere, e carri di riserva escono vicino alla cappella (il forte può ancora essere invaso). A Difficile perdere la polveriera fa ancora perdere la missione."],
 	"0.38.462": ["Campagna GUARDA: il computer ora completa il prologo, la prima missione della Covata, Tra due fuochi e l'assedio di Concórdia; i suoi moschettieri e cannoni sparano prima ai gufi bombardieri."],
 	"0.38.461": ["Piano della campagna: padre Ferrer confermato martire dell'Atto 1; l'albero della storia dell'Atto 1 approvato."],
 	"0.38.460": ["Dietro le quinte: gli elenchi di battute da registrare e di dipinti della campagna da fare ora includono l'albero narrativo previsto dell'Atto 1 (nuove missioni, scelte e personaggi)."],
