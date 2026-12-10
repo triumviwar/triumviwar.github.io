@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.464": ["Nuove animazioni a riposo: il Bruto di spalle, il Rospo della nebbia in tre viste e il Lanciareti in tutte e cinque."],
 	"0.38.463": ["Tra due fuochi: i gufi bombardieri vengono spiegati e annunciati con un avviso e un segnale sulla mappa; in Facile e Normale perdere la polveriera del forte svuota la polvere invece di far fallire la missione (Difficile mantiene la sconfitta immediata)."],
 	"0.38.999": ["Tra due fuochi: i gufi d'ottone ora sono bombardieri, e la missione lo dice. Quando si alzano in volo ti viene detto cosa sono, che volano verso la polveriera del forte (il deposito di polvere dell'esercito) e che moschetti e cannoni a mitraglia li abbattono; la minimappa segna da dove partono e una freccia li segue. A Facile e Normale perdere la polveriera non fa più perdere la missione: la polvere dell'esercito è perduta, gli uomini sparano quello che portano e si riforniscono ai carri della polvere, e carri di riserva escono vicino alla cappella (il forte può ancora essere invaso). A Difficile perdere la polveriera fa ancora perdere la missione."],
 	"0.38.462": ["Campagna GUARDA: il computer ora completa il prologo, la prima missione della Covata, Tra due fuochi e l'assedio di Concórdia; i suoi moschettieri e cannoni sparano prima ai gufi bombardieri."],

@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.464", "items": [
+		"New idle animations: the Brute from behind, the Mist Toad in three views and the Netter in all five.",
+	]},
 	{"v": "0.38.463", "items": [
 		"Between Two Fires: the bomber owls are explained and announced with a warning and a map ping; on Easy and Normal losing the fort's magazine empties its powder instead of losing the mission (Hard keeps the instant loss).",
 	]},
