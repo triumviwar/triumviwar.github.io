@@ -109,8 +109,14 @@ func _play(g: Game, r: MissionRun) -> void:
 	var fresh := str(r.flags.get("version", "")) == "fresh"
 	var mouth := _mid(r, "mine_mouth")
 	var i := 0
+	# (pilot-fixes) GROWN: the pioneers mend the siege park's magazine (the diggers' mine takes ~220 off it, then the
+	# sortie's Pendulums chew it): a player's first thought, and the pilot never did it
+	var park_hurt: Array = r.tagged("park").filter(func(b): return not b.dead and b.hp < b.max_hp - 1.0)
 	for u in pios:
-		if p3 and fresh and not r.fired.has("sap_said"):
+		if p3 and not fresh and not park_hurt.is_empty():
+			if u.order != "repair" or u.order_target != park_hurt[0]:
+				u.cmd_repair(park_hurt[0])
+		elif p3 and fresh and not r.fired.has("sap_said"):
 			_go(g, u, mouth + Vector2((i % 2) * 20 - 10, 0))
 		elif not sites.is_empty() and not p3:
 			var s: Building = sites[i % sites.size()]
@@ -152,47 +158,66 @@ func _play(g: Game, r: MissionRun) -> void:
 		j += 1
 
 
-## (pilot-fixes) GROWN, THE GREAT SORTIE: the whole army in one body by the siege park (between it and the camp), the guns
-## set up in it. Each man fights only what comes within 9 tiles of the post: split between the park and the camp's
-## middle and chasing every sortie on its own, the army bled out and the park fell at ~5:40 in 2 runs of 5.
+## (pilot-fixes) GROWN, THE GREAT SORTIE. Measured in watched runs from an empty campaign (docs/campaign_pilot_fixes.md):
+## - THE PENDULUMS FIRST: with its building bonus a Pendulum chews the park's magazine 15 a blow: every musket and rider
+##   shoots the Pendulum nearest the park while one is within 15 tiles of it (then the Serpent);
+## - OUR GUNS NEVER SHELL BESIDE THE PARK: the pilot's attack orders made the mortars fire on sortie men standing at the
+##   magazine and their shells (~220 on a building) finished it: a gun only takes a target 6+ tiles from the park and is
+##   stopped when its target walks up to it;
+## - the men otherwise as before: a third at the park, the rest east of the camp's middle (one tight body by the park
+##   was worse: the Pendulums' sweep and the owls' bombs fall on groups).
 func _hold_park(g: Game, r: MissionRun, t: int, men: Array) -> void:
 	var T := float(Defs.TILE)
-	var post := _mid(r, "park_near") + Vector2(1.0 * T, -1.0 * T)
-	var near: Array = g.units.filter(func(e): return not e.dead and not e.off_field and g.hostile(e.team, t) and not e.untouchable() and e.kind != "horse" and e.position.distance_to(post) < 9.0 * T)
-	# THE PENDULUMS FIRST: with its building bonus (0.38.419) a Pendulum takes the park's magazine from 380 to nothing in
-	# two swings: every man shoots the Pendulum nearest the park while one is within 15 tiles
 	var park: Array = r.tagged("park").filter(func(b): return not b.dead)
-	var pc: Vector2 = park[0].center() if not park.is_empty() else post
+	var pc: Vector2 = park[0].center() if not park.is_empty() else _mid(r, "park_near")
 	var pends: Array = g.units.filter(func(e): return not e.dead and not e.off_field and g.hostile(e.team, t) and e.kind in ["pendulum", "brass_serpent"] and e.position.distance_to(pc) < 15.0 * T)
-	pends.sort_custom(func(a, b): return (0 if a.kind == "pendulum" else 1000000) + a.position.distance_to(pc) < (0 if b.kind == "pendulum" else 1000000) + b.position.distance_to(pc))
+	pends.sort_custom(func(a, b): return (0.0 if a.kind == "pendulum" else 100000.0) + a.position.distance_to(pc) < (0.0 if b.kind == "pendulum" else 100000.0) + b.position.distance_to(pc))
 	var j := 0
 	for u in men:
 		if u.kind == "labourer":
 			continue
-		if u.kind == "missionary" or u.kind == "dismounted" or MarchingBand.is_musician(u):
-			var back := _mid(r, "park_near") + Vector2(-3.0 * T, 0)
-			if MarchingBand.is_musician(u) and not near.is_empty() and MarchingBand.solo_problem(u) == "":
+		if u.kind in ["cannon", "mortar"]:
+			_park_gun(g, r, t, u, pc)
+			continue
+		var goal := _mid(r, "park_near") if j % 3 == 0 and not r.fired.has("dig_up") else _mid(r, "camp_mid") + Vector2(6 * T, 0)
+		if u.kind == "missionary" or u.kind == "dismounted":
+			goal = _mid(r, "camp_mid")
+		elif MarchingBand.is_musician(u):
+			goal = _mid(r, "camp_mid") + Vector2(3 * T, 0)
+			if _nearest_foe(g, t, u.position, 8.0 * T) != null and MarchingBand.solo_problem(u) == "":
 				MarchingBand.solo(u)
 				_solos += 1
-			if u.position.distance_to(back) > 2.0 * T:
-				_go(g, u, back)
+			_fight_or_go(g, u, t, goal + Vector2(0, (j % 3) * 16 - 16), 0.0)
+			j += 1
 			continue
-		var off := Vector2(cos(j * 1.3), sin(j * 1.3)) * (1.0 + float(j % 4) * 0.8) * T
-		j += 1
-		if not pends.is_empty():
+		elif not pends.is_empty() and u.kind in ["musketeer", "musketeer_armoured", "dragoon", "cuirassier"]:
 			if u.target != pends[0]:
 				u.cmd_attack(pends[0])
+			j += 1
 			continue
-		if not near.is_empty():
-			var best: Entity = null
-			var bd := INF
-			for e in near:
-				var d: float = e.position.distance_to(u.position)
-				if d < bd:
-					bd = d
-					best = e
-			if u.target == null or not is_instance_valid(u.target) or u.target.dead or u.target.position.distance_to(post) > 10.0 * T:
-				u.cmd_attack(best)
+		var off := Vector2(cos(j * 1.3), sin(j * 1.3)) * (1.0 + float(j % 3)) * T
+		_fight_or_go(g, u, t, goal + off, 9.0)
+		j += 1
+
+
+func _park_gun(g: Game, r: MissionRun, t: int, u: Unit, pc: Vector2) -> void:
+	var T := float(Defs.TILE)
+	var spot := _mid(r, "camp_mid") + Vector2(2.0 * T, float(u.get_instance_id() % 5 - 2) * 1.5 * T)
+	if u.target != null and is_instance_valid(u.target) and not u.target.dead and u.target.position.distance_to(pc) < 6.0 * T:
+		u.cmd_stop()
+	if u.tesla_mode == "packed" and u.position.distance_to(spot) > 2.0 * T and _nearest_foe(g, t, u.position, 10.0 * T) == null:
+		_go(g, u, spot)
+		return
+	var best: Entity = null
+	var bd := 13.0 * T
+	for e in g.units:
+		if e.dead or e.off_field or not g.hostile(e.team, t) or e.untouchable() or e.kind == "horse":
 			continue
-		if u.position.distance_to(post + off) > 2.0 * T:
-			_go(g, u, post + off, true)
+		if e.position.distance_to(pc) < 6.0 * T:
+			continue
+		var d: float = e.position.distance_to(u.position)
+		if d < bd:
+			bd = d
+			best = e
+	if best and (u.target == null or not is_instance_valid(u.target) or u.target.dead):
+		u.cmd_attack(best)
