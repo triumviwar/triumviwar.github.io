@@ -63,6 +63,25 @@ func step(g: Game, r: MissionRun) -> void:
 		think(g, r)
 
 
+## THE OWLS FIRST (pilot-fixes, docs/campaign_pilot_fixes.md): since clockwork-rework the Ticking Owl is a bomber: it
+## drops its weight on the nearest building, so a mission's owls bomb the magazine or the park the player must keep.
+## Every shooter in `men` within `reach` tiles of an enemy owl shoots it (at most `per` on each owl; guns on canister,
+## which hits flyers). Gives back the units it used, for the caller to leave alone this look.
+static func shoot_owls(g: Game, team: int, men: Array, reach := 12.0, per := 8) -> Array:
+	var busy: Array = []
+	var owls: Array = g.units.filter(func(u): return not u.dead and not u.off_field and u.kind == Defs.OWL and g.hostile(u.team, team))
+	for o in owls:
+		var near := men.filter(func(u): return u.kind in ["musketeer", "dragoon", "cannon", "dismounted", "musketeer_armoured"] and not busy.has(u) and u.position.distance_to(o.position) < reach * Defs.TILE)
+		near.sort_custom(func(a, b): return a.position.distance_to(o.position) < b.position.distance_to(o.position))
+		for u in near.slice(0, per):
+			busy.append(u)
+			if u.kind == "cannon":
+				u.set_canister(true)
+			if u.target != o:
+				u.cmd_attack(o)
+	return busy
+
+
 ## The pilot of a mission (null when it has none).
 static func for_mission(mid: String) -> CampaignPilot:
 	var path := DIR + mid + ".gd"

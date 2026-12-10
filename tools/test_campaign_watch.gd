@@ -16,6 +16,7 @@ var only: Array = []
 var runs := 1          # (pilot-fixes: runs=<n> watches each mission n times, seeds seed, seed+1, ...)
 var seed0 := 0         # (seed=<s>: the first run's match seed; 0 = a random one)
 var _seed := 0
+var trace := ""        # (trace=<tag>: print that tag's health every 15 s of a watched run)
 var fails := 0
 var results: Array = []
 ## Missions whose watched run is not expected to win yet (said, not failed): why.
@@ -34,6 +35,8 @@ func _initialize() -> void:
 			until = float(a.substr(6))
 		elif a.begins_with("runs="):
 			runs = maxi(1, int(a.substr(5)))
+		elif a.begins_with("trace="):
+			trace = a.substr(6)
 		elif a.begins_with("seed="):
 			seed0 = int(a.substr(5))
 		elif a.begins_with("only="):
@@ -141,8 +144,26 @@ func _watch(mid: String, ach_path: String) -> void:
 	var orders := 0
 	var seen := {}
 	var lim := minf(until, 600.0) if (full and KNOWN.has(mid)) else until
+	var hp_was := {}
 	while g.clock < lim and not g.over:
 		await physics_frame
+		if trace != "":
+			for e in r.tagged(trace):
+				var k: int = e.get_instance_id()
+				if not e.dead and hp_was.has(k) and e.hp < float(hp_was[k]) - 0.5:
+					var near := {}
+					for u in g.units:
+						if not u.dead and g.hostile(u.team, e.team) and u.position.distance_to(e.position) < 8.0 * Defs.TILE:
+							near[u.kind] = int(near.get(u.kind, 0)) + 1
+					print("   t=%d %s hit %d -> %d, enemies within 8 tiles %s" % [int(g.clock), trace, int(hp_was[k]), int(e.hp), str(near)])
+				hp_was[k] = e.hp
+		if trace != "" and int(g.clock) % 15 == 0 and not seen.has(-int(g.clock) - 1):
+			seen[-int(g.clock) - 1] = true
+			var hp := 0.0
+			for e in r.tagged(trace):
+				if not e.dead:
+					hp += e.hp
+			print("   t=%d %s=%d units=%d" % [int(g.clock), trace, int(hp), g.units.filter(func(u): return not u.dead and u.team == g.human).size()])
 		if int(g.clock) % 20 == 0 and not seen.has(int(g.clock)):
 			seen[int(g.clock)] = true
 			for u in g.units:
@@ -161,7 +182,7 @@ func _watch(mid: String, ach_path: String) -> void:
 	elif full and strict:
 		_check(won, "%s: the pilot wins the mission" % mid)
 	elif full and not won:
-		print("NOTE %s: the pilot lost this run (winner %s)" % [mid, r.winner_side])
+		print("NOTE %s: the pilot lost this run (winner %s) objectives %s" % [mid, r.winner_side, r.obj])
 	# let the end panel run (CampaignMenu.mission_end), then nothing may have been written
 	for i in 8:
 		await process_frame
