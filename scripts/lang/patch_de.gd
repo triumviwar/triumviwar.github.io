@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.467": ["Neue Zeichnungen zur Prüfung (noch nicht im Spiel): der Gift-Herausforderer auf zwei Beinen, Kriegsbanner, ein Siegel, ein Pokal und mehr."],
 	"0.38.466": ["Der Tyrann-Herausforderer wurde in allen Ansichten neu gezeichnet: Er steht und läuft jetzt auf zwei Beinen, die kurzen Arme vor der Brust, statt auf allen vieren zu rennen."],
 	"0.38.465": ["Neue Ruheanimationen für den Pulverwagen in allen fünf Ansichten (das Pferd tritt und wirft den Kopf); die neuen Ruheanimationen von Brocken und Nebelkröte laufen jetzt im Spiel."],
 	"0.38.464": ["Neue Ruheanimationen: der Brocken von hinten, die Nebelkröte in drei Ansichten und der Netzwerfer in allen fünf."],

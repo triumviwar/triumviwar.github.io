@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.467": ["Nuova grafica da revisionare (non ancora nel gioco): lo Sfidante Velenoso su due zampe, stendardi di guerra, un sigillo, un trofeo e altro."],
 	"0.38.466": ["Lo Sfidante Tiranno è stato ridisegnato in tutte le visuali: ora sta in piedi e corre su due zampe, con le braccine raccolte al petto, invece di correre a quattro zampe."],
 	"0.38.465": ["Nuove animazioni a riposo del Carro della polvere in tutte e cinque le viste (il cavallo si muove e scuote la testa); le nuove animazioni del Bruto e del Rospo della nebbia ora si muovono nel gioco."],
 	"0.38.464": ["Nuove animazioni a riposo: il Bruto di spalle, il Rospo della nebbia in tre viste e il Lanciareti in tutte e cinque."],

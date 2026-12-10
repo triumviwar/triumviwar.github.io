@@ -105,3 +105,9 @@ written with each mission's build doc; this is the list so none is forgotten:
 - The four new choices' stills: Lyon's presses burning OR stacked with catechisms; the Fürth river line OR the barges
   leaving; the convoy's night camp; Rome's two bridges at night.
 - Ferrer's martyrdom at the bridge (confirmed 2026-12-10), and a later still of his grave / church in Brazil (Act 2).
+
+## Arms drawn as legs (found 2026-12-10, owner: "What happened to Tyrant Challenger arms? It only has legs")
+The Tyrant Challenger was redrawn on two legs in 0.38.466 (every strip). The same fault (short arms drawn as front legs, the creature on all fours) is in:
+- VENOM CHALLENGER: started. art/redraws/venom_challenger_walk_e_arms_chatgpt.png (run, side) and venom_challenger_idle_all_arms_chatgpt.png (idle, five views S SE E NE N) are drawn, NOT imported. Still to draw, in the same ChatGPT chat style as the Tyrant Challenger's ("Draw Tyrant Run Cycle"): runs SE S NE N, bites in five views, deaths in five views. The new drawing leans toward the Tyrant Challenger's body: check that the Venom Challenger keeps its own slimmer look before importing.
+- TYRANT SIRE (tyrannosaur) and VENOM SIRE (dilophosaurus): both concepts are two-legged (art/redraws/dilophosaurus_concept_chatgpt.png); their walks, idles and attacks run on all fours. Their root / rooted / lay / nest strips crouch on the ground and may be fine.
+Import like the Tyrant Challenger: tools/import_sa_strip.py with SA_BY=width at one scale for every strip of the unit (docs/art_style_inconsistency.md).

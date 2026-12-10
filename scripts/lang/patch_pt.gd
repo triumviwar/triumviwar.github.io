@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.467": ["Nova arte desenhada para revisão (ainda fora do jogo): o Desafiante Venenoso sobre duas pernas, estandartes de guerra, um selo, um troféu e mais."],
 	"0.38.466": ["O Desafiante Tirano foi redesenhado em todas as vistas: agora fica de pé e corre sobre duas pernas, com os bracinhos erguidos junto ao peito, em vez de correr de quatro."],
 	"0.38.465": ["Novas animações paradas da Carroça de Pólvora nas cinco vistas (o cavalo se mexe e sacode a cabeça); as novas animações paradas do Bruto e do Sapo da Névoa agora se movem no jogo."],
 	"0.38.464": ["Novas animações paradas: o Bruto visto de trás, o Sapo da Névoa em três vistas e o Redeiro nas cinco."],
