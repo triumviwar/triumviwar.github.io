@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.465": ["Neue Ruheanimationen für den Pulverwagen in allen fünf Ansichten (das Pferd tritt und wirft den Kopf); die neuen Ruheanimationen von Brocken und Nebelkröte laufen jetzt im Spiel."],
 	"0.38.464": ["Neue Ruheanimationen: der Brocken von hinten, die Nebelkröte in drei Ansichten und der Netzwerfer in allen fünf."],
 	"0.38.463": ["Zwischen zwei Feuern: Die Bombereulen werden erklärt und mit Warnung und Kartenmarkierung angekündigt; auf Leicht und Normal leert der Verlust des Pulvermagazins das Pulver, statt die Mission zu beenden (Schwer bleibt bei der sofortigen Niederlage)."],
 	"0.38.999": ["Zwischen zwei Feuern: Die Messingeulen sind jetzt Bomber, und die Mission sagt es. Wenn sie aufsteigen, erfährst du, was sie sind, dass sie zum Magazin des Forts fliegen (dem Pulverlager der Armee) und dass Musketen und Kanonen mit Kartätschen sie abschießen; die Minikarte markiert, wo sie aufsteigen, und ein Pfeil folgt ihnen. Auf Leicht und Normal kostet der Verlust des Magazins nicht mehr die Mission: Das Pulver der Armee ist weg, die Männer feuern, was sie tragen, und laden an den Pulverwagen nach, und Reservewagen kommen bei der Kapelle heraus (das Fort kann noch überrannt werden). Auf Schwer kostet der Verlust des Magazins weiterhin die Mission."],

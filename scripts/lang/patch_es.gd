@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.465": ["Nuevas animaciones de reposo del Carro de Pólvora en las cinco vistas (el caballo se mueve y sacude la cabeza); las nuevas animaciones del Bruto y del Sapo de Niebla ahora se mueven en el juego."],
 	"0.38.464": ["Nuevas animaciones de reposo: el Bruto visto de espaldas, el Sapo de Niebla en tres vistas y el Redero en las cinco."],
 	"0.38.463": ["Entre Dos Fuegos: los búhos bombarderos se explican y se anuncian con un aviso y una señal en el mapa; en Fácil y Normal perder el polvorín del fuerte vacía su pólvora en vez de perder la misión (Difícil mantiene la derrota inmediata)."],
 	"0.38.999": ["Entre Dos Fuegos: los búhos de latón ahora son bombarderos, y la misión lo dice. Cuando alzan el vuelo se te dice qué son, que vuelan hacia el polvorín del fuerte (el almacén de pólvora del ejército) y que los mosquetes y los cañones con metralla los derriban; el minimapa marca de dónde salen y una flecha los sigue. En Fácil y Normal perder el polvorín ya no pierde la misión: la pólvora del ejército se pierde, los hombres disparan lo que llevan y recargan en los Carros de Pólvora, y salen carros de reserva junto a la capilla (el fuerte aún puede ser tomado). En Difícil perder el polvorín sigue perdiendo la misión."],

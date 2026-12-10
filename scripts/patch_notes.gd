@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.465", "items": [
+		"New idle animations for the Powder Wagon in all five views (the horse shifts and tosses its head); the new Brute and Mist Toad idles now animate in the game.",
+	]},
 	{"v": "0.38.464", "items": [
 		"New idle animations: the Brute from behind, the Mist Toad in three views and the Netter in all five.",
 	]},

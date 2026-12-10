@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.465": ["Novas animações paradas da Carroça de Pólvora nas cinco vistas (o cavalo se mexe e sacode a cabeça); as novas animações paradas do Bruto e do Sapo da Névoa agora se movem no jogo."],
 	"0.38.464": ["Novas animações paradas: o Bruto visto de trás, o Sapo da Névoa em três vistas e o Redeiro nas cinco."],
 	"0.38.463": ["Entre Dois Fogos: as corujas bombardeiras são explicadas e anunciadas com um aviso e um sinal no mapa; no Fácil e no Normal, perder o paiol do forte esvazia a pólvora em vez de perder a missão (o Difícil mantém a derrota imediata)."],
 	"0.38.999": ["Entre Dois Fogos: as corujas de latão agora são bombardeiros, e a missão diz isso. Quando levantam voo você fica sabendo o que são, que voam para o paiol do forte (o armazém de pólvora do exército) e que mosquetes e canhões com metralha as abatem; o minimapa marca de onde sobem e uma seta as segue. No Fácil e no Normal perder o paiol já não perde a missão: a pólvora do exército se vai, os homens disparam o que levam e reabastecem nas Carroças de Pólvora, e carroças de reserva saem junto à capela (o forte ainda pode ser tomado). No Difícil perder o paiol ainda perde a missão."],
