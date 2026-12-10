@@ -2591,7 +2591,7 @@ func show_skirmish() -> void:
 		l.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		l.size_flags_stretch_ratio = col[1] / 100.0
 		hdr.add_child(l)
-	if lobby["slots"].size() > 2:
+	if lobby["slots"].size() >= 2:
 		var gap := Control.new()
 		gap.custom_minimum_size.x = 46
 		hdr.add_child(gap)
@@ -2792,13 +2792,18 @@ func _slot_row(i: int) -> Control:
 	var tb := _dropdown(str(int(sl["side"]) + 1), 80, team_opts, func(v) -> void: sl["side"] = v)
 	tb.add_theme_font_size_override("font_size", 22)      # (the bold font: it has the arrow)
 	h.add_child(tb)
-	if lobby["slots"].size() > 2:
+	# (PRACTICE ALONE, owner 2026-12-10: the last computer can go too, leaving you on your own to train a build order)
+	if lobby["slots"].size() > 2 or (lobby["slots"].size() == 2 and sl["who"] != "you"):
 		var x := _button("×", func() -> void:
 			lobby["slots"].remove_at(i)
 			_fit_map_to_slots()
 			show_skirmish())
 		x.custom_minimum_size = Vector2(46, 58)
 		h.add_child(x)
+	elif lobby["slots"].size() >= 2:
+		var xg := Control.new()
+		xg.custom_minimum_size.x = 46      # (your row, with no ×: the columns stay lined up)
+		h.add_child(xg)
 	return h
 
 
@@ -3095,6 +3100,8 @@ func _lobby_problem() -> String:
 	var distinct := {}
 	for s in lobby["slots"]:
 		distinct[int(s["side"])] = true
+	if lobby["slots"].size() == 1 and String(lobby["slots"][0]["who"]) == "you":
+		return ""          # PRACTICE ALONE: you and no one else (the match ends when you leave it)
 	if distinct.size() < 2:
 		return "Everyone is on one team."
 	return ""
@@ -3104,7 +3111,7 @@ func _load_lobby() -> void:
 	var cfg := ConfigFile.new()
 	if cfg.load(Settings.PATH) == OK and cfg.has_section_key("lobby", "setup"):
 		var l: Variant = cfg.get_value("lobby", "setup")
-		if l is Dictionary and l.has("slots") and (l["slots"] as Array).size() >= 2:
+		if l is Dictionary and l.has("slots") and (l["slots"] as Array).size() >= 1:
 			lobby = l
 			if String(lobby.get("map", "")) == "random":
 				lobby["map"] = _preset_pool(_current_preset())    # (the old default: all maps)

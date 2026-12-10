@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.457", "items": [
+		"Skirmish: you can now remove the last computer opponent and play alone, to practise a build order. The match keeps going until you leave it.",
+	]},
 	{"v": "0.38.456", "items": [
 		"On a campaign map, another storyline's missions still show, but their card now sends you to that storyline's hub instead of straight into the briefing. Missions where the stories cross play from any hub.",
 	]},

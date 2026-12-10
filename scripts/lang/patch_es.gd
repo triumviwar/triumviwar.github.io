@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.457": ["Escaramuza: ahora puedes quitar al último rival del ordenador y jugar solo, para practicar un orden de construcción. La partida sigue hasta que salgas."],
 	"0.38.456": ["En el mapa de campaña, las misiones de otra historia siguen visibles, pero su tarjeta ahora te lleva al cuartel de esa historia en lugar de ir directo a la sesión informativa. Las misiones donde las historias se cruzan se juegan desde cualquier cuartel."],
 	"0.38.455": ["Corregido: la herramienta de marcas en las imágenes de la campaña ahora dibuja con el ratón en el ordenador (caja, óvalo y lazo; MOVER también arrastra las marcas). Antes solo funcionaba con el dedo."],
 	"0.38.454": ["Colocar una Puerta ya no avisa \"Corta una ruta\": tus unidades pasan por ella, así que ahora dice \"Cierra el paso al enemigo\" en verde."],

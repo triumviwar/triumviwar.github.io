@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.457": ["Gefecht: Du kannst jetzt den letzten Computergegner entfernen und allein spielen, um eine Bauabfolge zu üben. Die Partie läuft weiter, bis du sie verlässt."],
 	"0.38.456": ["Auf der Kampagnenkarte bleiben Missionen anderer Handlungsstränge sichtbar, ihre Karte führt jetzt aber zum Quartier dieses Strangs statt direkt zur Einsatzbesprechung. Missionen, in denen sich die Geschichten kreuzen, spielt man von jedem Quartier aus."],
 	"0.38.455": ["Behoben: Das Markierwerkzeug auf Kampagnenbildern zeichnet jetzt am Computer mit der Maus (Rahmen, Oval, Lasso; VERSCHIEBEN zieht auch Markierungen). Vorher ging es nur mit dem Finger."],
 	"0.38.454": ["Beim Setzen eines Tors erscheint nicht mehr „Schneidet einen Weg ab“: deine Einheiten gehen hindurch, daher steht jetzt grün „Sperrt Feinde aus“."],

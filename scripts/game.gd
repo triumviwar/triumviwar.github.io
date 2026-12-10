@@ -6205,6 +6205,8 @@ func _swamp_material() -> ShaderMaterial:
 
 
 func _draw_swamp(team: int) -> void:
+	if team >= swamp.size():
+		return                   # (PRACTICE ALONE: one side, no second swamp)
 	var layer: Node2D = swamp_layer if team == 0 else swamp_layer_b
 	(layer.material as ShaderMaterial).set_shader_parameter("team_col", Vector3(team_colour(team).r, team_colour(team).g, team_colour(team).b))
 	var t: Texture2D = tex("res://assets/tiles/swamp.png")
@@ -10614,6 +10616,11 @@ func helpless(t: int) -> bool:
 
 ## A player with no buildings left is out; the match ends when one side is left
 ## (or, when you're playing, when you're out).
+## PRACTICE ALONE (owner 2026-12-10): a skirmish with you and no one else, to train a build order.
+func practice_alone() -> bool:
+	return n_players() == 1 and not demo and mission == null and net == null
+
+
 func _check_end() -> void:
 	if mission:
 		mission.check_end()          # (a campaign mission ends by its objectives: MissionRun.check_end)
@@ -10648,6 +10655,8 @@ func _check_end() -> void:
 		if not eliminated[t]:
 			sides_left[sides[t]] = t
 	var human_out: bool = not demo and eliminated[human] and (net == null or net.humans_out())     # (online: while a friend still plays, the match goes on)
+	if practice_alone() and not human_out:
+		return                   # PRACTICE ALONE: no opponent to beat; it ends when you leave (or lose everything)
 	if sides_left.size() <= 1 or human_out:
 		over = true
 		winner = -1
