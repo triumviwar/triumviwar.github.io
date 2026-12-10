@@ -4,7 +4,8 @@ extends CampaignPilot
 ## drives it too (one copy). think() is called every `every` seconds of match time.
 
 var _trained := 0
-var _solos := 0           # (campaign-units-earlier: the band's solos played)
+var _solos := 0
+var _bat := "bat_w"       # (pilot-fixes) GROWN, Part 2: the battery the whole army stands at           # (campaign-units-earlier: the band's solos played)
 
 
 func _init() -> void:
@@ -132,11 +133,39 @@ func _play(g: Game, r: MissionRun) -> void:
 	if p3 and not fresh:
 		_hold_park(g, r, t, men)
 		return
+	# (pilot-fixes) GROWN, THE SORTIES: one body, not three. Split two thirds / a sixth / a sixth, the small parties at the
+	# north and south batteries were run over by their sorties and the west one bombed by the six owls of the first: the
+	# army fell from ~37 to ~15 before the great sortie, which then took the park. The whole army stands at one battery:
+	# the west one, or the one with clearly more of the city's men at it.
+	var one_body := not fresh and r.fired.has("part2") and not p3
+	if one_body:
+		var cnt := {}
+		for k in ["bat_w", "bat_n", "bat_s"]:
+			var c := _mid(r, k)
+			cnt[k] = g.units.filter(func(e): return not e.dead and not e.off_field and g.hostile(e.team, t) and not e.is_air() and e.position.distance_to(c) < 12.0 * Defs.TILE).size()
+		for k in cnt:
+			if int(cnt[k]) >= int(cnt[_bat]) + 3 or (int(cnt[_bat]) == 0 and int(cnt[k]) >= 2):
+				_bat = k
+	var focus: Entity = null
+	var pend: Entity = null
+	if one_body:
+		var body := men.filter(func(u): return u.kind in ["musketeer", "musketeer_armoured", "dragoon", "cuirassier", "cannon", "mortar"])
+		if not body.is_empty():
+			var c := Vector2.ZERO
+			for u in body:
+				c += u.position
+			c /= body.size()
+			focus = _nearest_foe(g, t, c, 10.0 * Defs.TILE)
+			var ps: Array = g.units.filter(func(e): return not e.dead and not e.off_field and e.kind == "pendulum" and g.hostile(e.team, t) and e.position.distance_to(c) < 13.0 * Defs.TILE)
+			if not ps.is_empty():
+				pend = ps[0]
 	var j := 0
 	for u in men:
 		if u.kind == "labourer":
 			continue
 		var goal := bat_w if j % 3 != 0 else (bat_n if j % 2 == 0 else bat_s)
+		if one_body:
+			goal = _mid(r, _bat) + Vector2(-2 * Defs.TILE, 0)
 		if u.kind == "missionary" or u.kind == "dismounted":
 			goal = _mid(r, "camp_mid")
 		elif MarchingBand.is_musician(u):
@@ -153,7 +182,14 @@ func _play(g: Game, r: MissionRun) -> void:
 			goal = mouth + Vector2(4 * Defs.TILE, 2 * Defs.TILE)
 		elif p3 and not fresh:
 			goal = _mid(r, "park_near") if j % 3 == 0 and not r.fired.has("dig_up") else _mid(r, "camp_mid") + Vector2(6 * Defs.TILE, 0)
-		var off := Vector2(cos(j * 1.3), sin(j * 1.3)) * (1.0 + float(j % 3)) * Defs.TILE
+		var off := _spread(j)
+		if one_body and focus != null and u.kind != "powder_wagon" and u.position.distance_to(focus.position) < 11.0 * Defs.TILE:
+			# (one body, one target: the enemy nearest the body's middle; a cannon takes a Pendulum first)
+			var tg: Entity = pend if (u.kind == "cannon" and pend != null) else focus
+			if u.target != tg:
+				u.cmd_attack(tg)
+			j += 1
+			continue
 		_fight_or_go(g, u, t, goal + off, 9.0)
 		j += 1
 
@@ -195,7 +231,7 @@ func _hold_park(g: Game, r: MissionRun, t: int, men: Array) -> void:
 				u.cmd_attack(pends[0])
 			j += 1
 			continue
-		var off := Vector2(cos(j * 1.3), sin(j * 1.3)) * (1.0 + float(j % 3)) * T
+		var off := _spread(j)
 		_fight_or_go(g, u, t, goal + off, 9.0)
 		j += 1
 
@@ -203,7 +239,9 @@ func _hold_park(g: Game, r: MissionRun, t: int, men: Array) -> void:
 func _park_gun(g: Game, r: MissionRun, t: int, u: Unit, pc: Vector2) -> void:
 	var T := float(Defs.TILE)
 	var spot := _mid(r, "camp_mid") + Vector2(2.0 * T, float(u.get_instance_id() % 5 - 2) * 1.5 * T)
-	if u.target != null and is_instance_valid(u.target) and not u.target.dead and u.target.position.distance_to(pc) < 6.0 * T:
+	# (a cannon's round shot may take a Pendulum anywhere: it flies on through it, not into the park's walls)
+	var big: bool = u.kind == "cannon" and u.target is Unit and u.target.kind == "pendulum"
+	if not big and u.target != null and is_instance_valid(u.target) and not u.target.dead and u.target.position.distance_to(pc) < 6.0 * T:
 		u.cmd_stop()
 	if u.tesla_mode == "packed" and u.position.distance_to(spot) > 2.0 * T and _nearest_foe(g, t, u.position, 10.0 * T) == null:
 		_go(g, u, spot)
@@ -213,11 +251,18 @@ func _park_gun(g: Game, r: MissionRun, t: int, u: Unit, pc: Vector2) -> void:
 	for e in g.units:
 		if e.dead or e.off_field or not g.hostile(e.team, t) or e.untouchable() or e.kind == "horse":
 			continue
-		if e.position.distance_to(pc) < 6.0 * T:
+		if e.position.distance_to(pc) < 6.0 * T and not (u.kind == "cannon" and e.kind == "pendulum"):
 			continue
-		var d: float = e.position.distance_to(u.position)
+		var d: float = e.position.distance_to(u.position) * (0.5 if e.kind == "pendulum" and u.kind == "cannon" else 1.0)
 		if d < bd:
 			bd = d
 			best = e
-	if best and (u.target == null or not is_instance_valid(u.target) or u.target.dead):
+	if best and (u.target == null or not is_instance_valid(u.target) or u.target.dead or (best.kind == "pendulum" and u.target != best)):
 		u.cmd_attack(best)
+
+
+## (pilot-fixes) A man's place round his post: a grid two tiles apart. The bomber owls (six in the first sortie) drop
+## their weight on any three men within 46 px of one another; the old spiral packed them one tile apart.
+func _spread(j: int) -> Vector2:
+	var k := j / 3      # (the posts take every third man in turn)
+	return Vector2(float(k % 4) - 1.5, float((k / 4) % 4) - 1.5) * 2.0 * Defs.TILE
