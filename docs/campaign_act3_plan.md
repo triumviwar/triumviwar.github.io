@@ -336,7 +336,7 @@ Each one is a still, a line in the ending, or a name on the war map. They work i
 | Valadares | alive (he leads the relief from the sea, or the rearguard on the road) | fixed (owner question 9: may fall in FALLS) |
 | Fairleigh | his banner (rode out) or himself (rode with) | e03 |
 | Ruggieri | his Brazil battery (colonists many) or a line about the guns he lost | e01 |
-| Ferrer | always dead since the night at Goa; his report is read by the King | e17 |
+| Ferrer | always dead since Rome (a07, the martyr); remembered (his breviary, his cause) | a07 |
 | Jakob | alive: he hears Rome's bells and smiles at the beat; lost: Matthias in his place | d11 |
 | Varenne | pardoned and spared: he dies holding the Porta Pia (his side chosen at last); executed or canister: Morel's torches in the city | a06, e12 |
 | Father Inácio | his balloon over Rome at dawn (HOLDS) or over the fleet (FALLS) | d10 |
@@ -712,15 +712,17 @@ The crates' port of 2767. Ships from Brazil and the Indies unload both dangers a
 ### e17_goa: GOA (the night)
 
 The east's capital, the tomb of Saint Francis Xavier. The monsoon has not come: the Machine is at its strongest.
-FERRER'S LAST NIGHT.
+FERRER'S LAST NIGHT. CHANGED 2026-12-10: Ferrer is the martyr of Act 1 (a07, owner confirmed); Goa's death is
+now JAKOB, Hollweg's old apprentice (Claude's choice: the man Hollweg once left at a gate now holds one for him; if c01
+`jakob` was left behind, a guild journeyman he trained in his place). Tomasz reads the report.
 
 - TELLER: Hollweg (in the present). SIDES: the guild's last hands and the Viceroy's men; the seats.
 - PART 1: the arsenal's machines (by e08) wake again; the Brood from a ship in the river.
 - PART 2: the Bom Jesus basilica (the saint's tomb): bring the people in.
-- PART 3: Ferrer holds the basilica's door with the people inside while Hollweg rings the stop-work (by e09 `stopwork`
-  kept: the machines stop for a minute; rung: no, fight it out). FERRER FALLS at dawn (scripted, always: his report ends;
-  the King reads its last page). The two old men, side by side at the end.
-- SETS: `goa_night` held / lost, `ferrer` fallen (always).
+- PART 3: Jakob holds the basilica's door with the people inside while Hollweg rings the stop-work (by e09 `stopwork`
+  kept: the machines stop for a minute; rung: no, fight it out). JAKOB FALLS at dawn (scripted, always; Tomasz's report
+  ends; the King reads its last page). Master and apprentice, side by side at the end.
+- SETS: `goa_night` held / lost, `jakob` fallen (always).
 - THE STOP-WORK (by e09 `stopwork` kept): at Goa it is a SMALL ringing (the basilica's bell only: a small circle). The
   great ringing, with all the bells, is saved for Rome (e20). Claude's choice 14.
 
@@ -806,7 +808,7 @@ first a distant gun on the window's sound, then smoke on the horizon in the wind
 | A THEATRE OPENS | at each theatre's first mission | the King names the teller (Tomasz the bishop, Valadares, Hollweg from the next room, Ruggieri's dispatch, Fairleigh's last letter) |
 | THE KING ASKS | before each Act 3 choice (e03, e06, e09, e12) | as at d09: "First tell me what you would choose." The player's button IS the answer and the history: in Act 3 there is no canon. The King: "So it was." |
 | THE NIGHT | before the crossing | the King quiet: "You can tell me that night better than I can. You were in Lisbon." (the heir was a boy at Lisbon) |
-| FERRER'S LAST PAGE | after e17 | the King reads the last page of Ferrer's report; Hollweg listens from the doorway |
+| JAKOB'S LAST PAGE | after e17 | the King reads Tomasz's report of the night; Hollweg listens from the doorway |
 | THE BOOK CLOSES | before e19 | the King: "That is all of it. I have nothing left to tell you. Tomorrow you ride." The heir steps out of the shadow: his face for the first time (a still) |
 | THE LAST COUNSEL | in e20, before the final choice | the King's lessons, short, chosen by the listener's answers (below) |
 | THE END | after the ending | ROME HOLDS: the King on the loggia, the pipe lit. FALLS: the King on the bridge; the heir at sea |
@@ -857,7 +859,7 @@ the owner to keep, change or throw away. No creature and no machine speaks; nobo
 | e09, the choice | Hollweg | "If we ring it now, the lower town lives and the machine learns the tune. If we keep it, the lower town burns." |
 | e12, the King asks | the King | "Fairleigh fired canister into a crowd in Virginia, and the county was quiet for twenty years. Was he right?" |
 | e16, the cathedral | Tomasz | "Everyone inside. Bar the door after the last child, not before." |
-| e17, Ferrer at the door | Ferrer | "Ring it, Meister. I will hold the door. I have been standing at your doors since Nuremberg." |
+| e17, Jakob at the door | Jakob | "Ring it, Meister. I will hold the door. You left me at one once. I came back." |
 | e17, Ferrer's last page (stop-work kept) | the King (reading) | "...and Hollweg rang it, and the machines stood still, and he wept, and I let him. It is dawn. My hand is tired." |
 | e19, the first command | the heir | "Line on the bridge. Guns behind it. Nobody fires until I do." |
 | e20, before the choice | Tomasz (old) | "Whatever you choose, I will say Mass tomorrow. Tell me where." |

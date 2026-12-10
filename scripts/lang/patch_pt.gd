@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.461": ["Plano da campanha: Padre Ferrer confirmado como mártir do Ato 1; a árvore de história do Ato 1 aprovada."],
 	"0.38.460": ["Nos bastidores: as listas de falas a gravar e de pinturas da campanha a fazer agora incluem a árvore de história planejada do Ato 1 (novas missões, escolhas e personagens)."],
 	"0.38.459": ["GLIMMERDEEP agora é uma floresta da Terra: o chão de fungo azul-esverdeado brilhante parecia outro planeta; virou um bosque antigo e escuro de turfa, musgo e brejo (como os bosques de turfa da Irlanda ou a Floresta Negra). O mapa não mudou. A história se passa na Terra, e nenhum mapa pode parecer alienígena."],
 	"0.38.458": ["Campanha: ASSISTIR no briefing de uma missão deixa o computador jogar pelo seu lado enquanto você assiste (nada é registrado). Numa missão, o menu tem DEIXAR O COMPUTADOR JOGAR e ASSUMIR O CONTROLE para passar o seu lado e pegá-lo de volta. Salas online de campanha podem dar qualquer lugar ao computador, então você e um amigo também podem só assistir."],

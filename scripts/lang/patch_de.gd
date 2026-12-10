@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.461": ["Kampagnenplan: Pater Ferrer als Märtyrer von Akt 1 bestätigt; der Story-Baum von Akt 1 genehmigt."],
 	"0.38.460": ["Hinter den Kulissen: Die Listen der noch aufzunehmenden Sprachzeilen und Kampagnenbilder enthalten jetzt den geplanten Story-Baum von Akt 1 (neue Missionen, Entscheidungen und Figuren)."],
 	"0.38.459": ["GLIMMERDEEP ist jetzt ein Wald der Erde: Sein leuchtender blaugrüner Pilzboden wirkte wie ein anderer Planet; jetzt ist es ein dunkler alter Torfwald aus Moos und Moor (wie Irlands Moorwälder oder der Schwarzwald). Die Karte selbst bleibt gleich. Die Geschichte spielt auf der Erde, und keine Karte darf außerirdisch aussehen."],
 	"0.38.458": ["Kampagne: ZUSCHAUEN im Briefing einer Mission lässt den Computer deine Seite spielen, während du zuschaust (nichts wird gespeichert). In einer Mission hat das Menü DEN COMPUTER SPIELEN LASSEN und KONTROLLE ÜBERNEHMEN, um deine Seite abzugeben und zurückzuholen. Online-Kampagnenräume können jeden Platz dem Computer geben, so könnt du und ein Freund auch einfach zuschauen."],

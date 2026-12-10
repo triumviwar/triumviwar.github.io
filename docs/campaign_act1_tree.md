@@ -6,7 +6,7 @@ variation each time." Also: every choice is between TWO GOODS ("I would rather b
 choose"); choices change as much as possible; redemption is a choice the CHARACTER makes, not a rescue.
 
 Nothing here is built yet. The missions already built (p01, b01, c01, a01-a07) each become ONE branch of their slot.
-ALL TEXT PLACEHOLDER. Plan written by Claude; the owner checks it.
+ALL TEXT PLACEHOLDER. Plan written by Claude; APPROVED by the owner 2026-12-10 ("Yes").
 
 ## The shape
 
@@ -104,10 +104,11 @@ p01 The Leaf and the Fire, b01 Specimen One, c01 The Thirteenth Hour, as built. 
 - Versions by a06 `varenne` (a small divided cell / the cell that burns Rome "for Varenne") x a03 `map` (the Crown
   knows the plateau's danger / is taken by surprise).
 - Choice: THE BRIDGES (Sant'Angelo / Sisto).
-- PROPOSED MARTYR (owner to confirm): Father Ferrer dies at the bridge, holding it so the last people reach Saint
-  Peter's, between the machines and the beasts that both men made. Remembered in Acts 2 and 3 (his breviary, a cause
-  for sainthood, a church named after him). If confirmed, Tomasz takes over Ferrer's later telling (the d02 mirror,
-  d11) and Act 3 needs another death at Goa.
+- THE MARTYR (owner CONFIRMED 2026-12-10): Father Ferrer dies at the bridge, holding it so the last people reach
+  Saint Peter's, between the machines and the beasts that both men made. Always, in every version (scripted).
+  Remembered in Acts 2 and 3 (his breviary, a cause for sainthood, a church named after him). Tomasz takes over
+  Ferrer's later tellings (the d02 mirror, d11, e17's report). Goa's death in Act 3 is now JAKOB's (see
+  docs/campaign_act3_plan.md e17).
 
 ## Redemption seeds in Act 1
 

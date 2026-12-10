@@ -104,4 +104,4 @@ written with each mission's build doc; this is the list so none is forgotten:
 - A07b The Porta Pia: Clockwork machines pouring through the Porta Pia, fire on the walls.
 - The four new choices' stills: Lyon's presses burning OR stacked with catechisms; the Fürth river line OR the barges
   leaving; the convoy's night camp; Rome's two bridges at night.
-- Ferrer's martyrdom at the bridge (if confirmed), and a later still of his grave / church in Brazil (Act 2).
+- Ferrer's martyrdom at the bridge (confirmed 2026-12-10), and a later still of his grave / church in Brazil (Act 2).

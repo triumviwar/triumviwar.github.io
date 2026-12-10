@@ -38,7 +38,7 @@
 
 - LISTS FOR LATER (owner 2026-12-10): every new or planned mission, choice or speaker adds its voice lines to
   docs/chatterbox_todo.md and its painting stills to docs/chatgpt_later.md (or docs/stills_to_improve.md for redos).
-  Act 1 story tree: docs/campaign_act1_tree.md (about 53 missions, 10 a playthrough; every choice two goods).
+  Act 1 story tree: docs/campaign_act1_tree.md (APPROVED 2026-12-10; Ferrer CONFIRMED as Act 1's martyr at a07, Goa's death in Act 3 is now Jakob's) (about 53 missions, 10 a playthrough; every choice two goods).
 
 - CAMPAIGN PILOTS (job campaign-watch, docs/campaign_watch.md): EVERY NEW MISSION NEEDS ITS PILOT,
   scripts/campaign/pilots/<mission id>.gd (extends CampaignPilot; its sim tools/sim_campaign_<x>.gd drives the same pilot via
