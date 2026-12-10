@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.450": ["Di nuovo l'icona Lancia dardo: la balestra è piccola dietro e il dardo vola dritto in avanti, becco per primo."],
 	"0.38.449": ["L'icona Lancia dardo è rifatta: la balestra punta in alto e il dardo esce davanti, col becco in avanti."],
 	"0.38.448": ["Anche il Carro della polvere che scarica nella vista sud ha il conducente più piccolo."],
 	"0.38.447": ["L'icona Lancia dardo è stata ridisegnata: la balestra ora punta dove vola il dardo. Anche il Carro della polvere fermo nella vista sud ha il conducente più piccolo."],

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.450": ["Ícone de Lançar Dardo de novo: a besta fica pequena ao fundo e o dardo voa reto para a frente, de bico primeiro."],
 	"0.38.449": ["O ícone de Lançar Dardo foi refeito: a besta aponta para cima e o dardo sai pela frente, de bico para a frente."],
 	"0.38.448": ["A Carroça de Pólvora descarregando na vista sul também tem o condutor menor."],
 	"0.38.447": ["O ícone de Lançar Dardo foi redesenhado: a besta agora aponta para onde o dardo voa. A Carroça de Pólvora parada na vista sul também tem o condutor menor."],
