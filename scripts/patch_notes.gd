@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.453", "items": [
+		"The website update is given more time to upload, so it stops failing on slow days.",
+	]},
 	{"v": "0.38.452", "items": [
 		"New idle drawings for the Raptor, Brute, Tyrant Challenger and Venom Challenger saved for review (not in the game yet).",
 	]},

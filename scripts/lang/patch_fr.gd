@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.453": ["La mise à jour du site a plus de temps pour se charger, pour ne plus échouer les jours lents."],
 	"0.38.452": ["Nouveaux dessins d'attente du Raptor, de la Brute, du Tyrant Challenger et du Venom Challenger enregistrés pour relecture (pas encore en jeu)."],
 	"0.38.451": ["Icône Lancer la fléchette d'après l'esquisse de l'auteur : l'arbalète à l'arrière, la fléchette part vers le bas à gauche, bec en avant."],
 	"0.38.450": ["Encore l'icône Lancer la fléchette : l'arbalète est petite à l'arrière et la fléchette file tout droit, bec en avant."],

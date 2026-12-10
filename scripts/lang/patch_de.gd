@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.453": ["Das Website-Update hat mehr Zeit zum Hochladen und scheitert an langsamen Tagen nicht mehr."],
 	"0.38.452": ["Neue Ruhe-Zeichnungen für Raptor, Brute, Tyrant Challenger und Venom Challenger zur Prüfung gespeichert (noch nicht im Spiel)."],
 	"0.38.451": ["Symbol „Pfeil werfen“ nach der Skizze des Autors: Armbrust hinten, der Pfeil schießt nach links unten, Schnabel voran."],
 	"0.38.450": ["Noch einmal das Symbol „Pfeil werfen“: die Armbrust klein hinten, der Pfeil fliegt geradeaus nach vorn, Schnabel voran."],
