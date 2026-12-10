@@ -85,12 +85,34 @@ func _cell(g: Game, c: Vector2i) -> Vector2:
 	return g.cell_center(c)
 
 
+## THE OWLS FIRST (pilot-fixes, docs/campaign_pilot_fixes.md): the Ticking Owl is a bomber now (clockwork-rework): it
+## drops its weight on the nearest building, so over the fort it bombs the magazine (600 hp, ~95 a bomb) and the mission
+## was lost at ~1:57. Every musket and gun within reach of an owl shoots it before anything else.
+func _owls(g: Game, r: MissionRun, at: int, men: Array) -> Array:
+	var owls: Array = g.units.filter(func(u): return not u.dead and u.kind == Defs.OWL and g.hostile(u.team, at))
+	var busy: Array = []
+	if owls.is_empty():
+		return busy
+	for o in owls:
+		var near := men.filter(func(u): return u.kind in ["musketeer", "dragoon", "cannon", "dismounted"] and not busy.has(u) and u.position.distance_to(o.position) < 12.0 * Defs.TILE)
+		near.sort_custom(func(a, b): return a.position.distance_to(o.position) < b.position.distance_to(o.position))
+		for u in near.slice(0, 8):
+			busy.append(u)
+			if u.kind == "cannon":
+				u.set_canister(true)
+			if u.target != o:
+				u.cmd_attack(o)
+	return busy
+
+
 ## The army's player.
 func _play(g: Game, r: MissionRun) -> void:
 	var at := r.team_index("army")
 	var men: Array = _army(g, r)
 	if men.is_empty():
 		return
+	var on_owls := _owls(g, r, at, men)
+	men = men.filter(func(u): return not on_owls.has(u))
 	var sum := Vector2.ZERO
 	for u in men:
 		sum += u.position
