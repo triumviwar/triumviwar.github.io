@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.449": ["El icono de Lanzar Dardo se rehízo: la ballesta apunta hacia arriba y el dardo sale por delante, con el pico primero."],
 	"0.38.448": ["El Carro de Pólvora descargando en la vista sur también tiene el conductor más pequeño."],
 	"0.38.447": ["El icono de Lanzar Dardo se redibujó: la ballesta ahora apunta hacia donde vuela el dardo. El Carro de Pólvora quieto en la vista sur también tiene el conductor más pequeño."],
 	"0.38.446": ["Carro de Pólvora: el conductor en la vista sur ya tiene un tamaño normal (era tan ancho como el caballo). También se corrigieron las nuevas caminatas sur y este del Dragón Acorazado, que tenían un número de fotogramas equivocado."],

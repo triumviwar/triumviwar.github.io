@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.449": ["Das Symbol „Pfeil werfen“ ist neu: Die Armbrust zeigt nach oben und der Pfeil fliegt mit dem Schnabel voran nach vorn heraus."],
 	"0.38.448": ["Der abladende Pulverwagen in der Südansicht hat ebenfalls den kleineren Kutscher."],
 	"0.38.447": ["Das Symbol „Pfeil werfen“ ist neu gezeichnet: Die Armbrust zeigt jetzt dorthin, wohin der Pfeil fliegt. Der stehende Pulverwagen in der Südansicht hat ebenfalls den kleineren Kutscher."],
 	"0.38.446": ["Pulverwagen: Der Kutscher in der Südansicht ist jetzt normal groß (er war so breit wie das Pferd). Außerdem die neuen Süd- und Ostschritte des gepanzerten Dragoners mit falscher Bildanzahl korrigiert."],
