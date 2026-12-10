@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.446", "items": [
+		"Powder Wagon: the driver in the south view is a normal-sized man now (he was as wide as the horse). Also fixed the Armoured Dragoon's new south and east walks, which had the wrong number of frames.",
+	]},
 	{"v": "0.38.445", "items": [
 		"Painted icons for the Clockwork's five new researches, the Swift Dart's five buttons, the Brood's six spells, and Devour and Frenzy (they replace the simple stand-in shapes).",
 	]},

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.446": ["Carro della polvere: il conducente nella vista sud ora ha una taglia normale (era largo quanto il cavallo). Corrette anche le nuove camminate sud ed est del Dragone corazzato, che avevano il numero di fotogrammi sbagliato."],
 	"0.38.445": ["Icone dipinte per le cinque nuove ricerche dell'Orologeria, i cinque pulsanti del Dardo rondone, i sei incantesimi della Covata e Divorare e Frenesia (sostituiscono le forme provvisorie)."],
 	"0.38.444": ["Il Dragone corazzato ora guarda nella direzione giusta: nuovo passo a sud e a est e nuove pose da fermo a est e nord-est."],
 	"0.38.443": ["Il Dragone ora guarda nella direzione giusta: nuovo passo a sud e sud-est e nuove pose da fermo a sud-est, est, nord-est e nord (il cavaliere guardava il giocatore anche quando il cavallo si girava)."],

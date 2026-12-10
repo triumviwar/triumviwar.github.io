@@ -1,4 +1,5 @@
 # Patch notes in German: <version>#<item> ;; text (items in the order of scripts/patch_notes.gd)
+0.38.446#0 ;; Pulverwagen: Der Kutscher in der Südansicht ist jetzt normal groß (er war so breit wie das Pferd). Außerdem die neuen Süd- und Ostschritte des gepanzerten Dragoners mit falscher Bildanzahl korrigiert.
 0.38.445#0 ;; Gemalte Symbole für die fünf neuen Forschungen des Uhrwerks, die fünf Knöpfe des Seglerpfeils, die sechs Zauber der Brut sowie Verschlingen und Raserei (sie ersetzen die einfachen Platzhalter).
 0.38.444#0 ;; Der gepanzerte Dragoner schaut jetzt in die richtige Richtung: neuer Schritt nach Süden und Osten und neue Standbilder für Ost und Nordost.
 0.38.443#0 ;; Der Dragoner schaut jetzt in die richtige Richtung: neuer Schritt nach Süden und Südosten und neue Standbilder für Südost, Ost, Nordost und Nord (der Reiter sah den Spieler an, auch wenn das Pferd sich abwandte).
