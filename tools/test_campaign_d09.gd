@@ -9,7 +9,8 @@ extends SceneTree
 ##   - PART 1: the march, the NEW cards, two skies (both sides' flyers), the villages' people join and follow Tomasz, the
 ##     raids, the owls on the wagons, the fort's clock; PART 2: the siege at both gates, the ford where they meet, relieved;
 ##   - PART 3: the council (the rider and the envoy by the flags), THE CHOICE both ways (and unanswered: the seed picks),
-##     the night's waves from the side NOT chosen, dawn: WON with `first`, `fort`, `sertao`; the magazine blown: LOST;
+##     the night's waves from the side NOT chosen, dawn: WON with `first`, `fort`, `sertao`; the magazine blown: LOST on HARD,
+##     on EASY / NORMAL the powder bank to 0, the crypt's wagons, the overrun rule (d09-owls); the owls said plainly;
 ##   - VERSUS: the friend's side's forces, his magazine win; SAVE AND LOAD in Part 2, IRONMAN, the HUBS and the WAR MAP
 ##     after d09; no script error anywhere.
 ##   godot --headless --fixed-fps 30 --script res://tools/test_campaign_d09.gd [-- only=data,flags,part1,part2,part3,...]
@@ -319,7 +320,9 @@ func _part1() -> void:
 	check("the NEW cards for C7 are said", _said(r, "new_armour") and _said(r, "new_powder_wagon") and _said(r, "new_band"))
 	check("the march and its lesson (SAY IT PLAINLY)", _said(r, "r_march") and _said(r, "n_road"))
 	check("the objectives: the march, the fort's clock, the people, the magazine", r.obj.get("march", "") == "active" and r.obj.get("fort_clock", "") == "active"
-		and r.obj.get("people", "") == "active" and r.obj.get("magazine", "") == "active" and r.clocks.has("fort"))
+		and r.obj.get("people", "") == "active" and r.obj.get("magazine_e", "") == "active" and r.clocks.has("fort"))
+	check("NORMAL: the magazine is the powder store, not a must (d09-owls): the HARD objective hidden", r.obj.get("magazine", "") == "hidden"
+		and not bool(r.objective("magazine_e").get("primary", true)))
 	_walk(g, 21.0)
 	check("two skies: the swarm's Hatchlings and the city's Swifts over the road", r.tagged("sky_c").size() >= 3 and r.tagged("sky_m").size() >= 2
 		and _said(r, "n_skies"))
@@ -357,10 +360,29 @@ func _part1() -> void:
 		and r.tagged("m1").size() >= 4)
 	check("... wound full (the city's plates)", r.tagged("m1").all(func(u): return u.wind > 0.9))
 	_walk(g, g.clock + 30.0)
-	check("the owls go for the powder wagons, their objective", r.tagged("owls").size() == 2 and r.obj.get("owls", "") == "active" and _said(r, "n_owls"))
+	# THE OWLS (d09-owls, the owner 2026-12-10): bombers for the magazine, said plainly as they take off
+	var ot := String(r.objective("owls").get("text", ""))
+	check("the owls' objective says plainly: bombers, the fort's magazine (the powder store), muskets and cannon shoot them down",
+		ot.contains("bomb") and ot.contains("magazine") and ot.contains("powder store") and ot.contains("Musketeers") and ot.contains("cannon")
+		and ot.contains("shoot them down") and not ot.contains("powder wagons"), ot)
+	check("the owls take off: two, their objective, the warning said (what they are, where they go)", r.tagged("owls").size() == 2
+		and r.obj.get("owls", "") == "active" and _said(r, "n_owls") and _said(r, "r_owls")
+		and String(r.line("n_owls").get("text", "")).contains("magazine"))
+	check("... the pointer on them (the minimap pinged where they rise, the magazine)", String(r.pointer.get("tag", "")) == "owls"
+		and (r.data["triggers"] as Array).filter(func(t): return String(t["id"]) == "owls")[0]["do"].any(func(a): return a.has("ping") and String(a["ping"].get("area", "")) == "sky_sw"))
+	var mag: Building = r.tagged("magazine")[0]
+	check("... they fly for the magazine (their order)", r.tagged("owls").all(func(u): return u.target == mag), str(r.tagged("owls").map(func(u): return u.target)))
+	var far := 1e9
+	for o in r.tagged("owls"):
+		far = minf(far, o.position.distance_to(mag.center()))
+	check("... a long way off: well over 20 s of flight at the Owl's pace", far / float(Defs.UNITS[Defs.OWL]["speed"]) > 30.0,
+		"%.0f s" % (far / float(Defs.UNITS[Defs.OWL]["speed"])))
+	_put(g, r.tagged("owls"), mag.center() + Vector2(0, -3 * Defs.TILE))
+	_walk(g, g.clock + 1.0)
+	check("... over the fort: told again", _said(r, "n_owls_near"))
 	_kill(r.tagged("owls"))
 	_walk(g, g.clock + 1.0)
-	check("the owls down: done", r.obj.get("owls", "") == "done")
+	check("the owls down: done, the pointer off", r.obj.get("owls", "") == "done" and r.pointer.is_empty())
 	_put(g, _army(g, r).slice(0, 3), _mid(r, "road_west"))
 	_walk(g, g.clock + 1.0)
 	check("RAID 3: Raptors and a big one between the army and the fort", r.tagged("r2").size() >= 4 and r.tagged("r2").any(func(u): return u.kind == "tyrant_challenger"))
@@ -436,6 +458,11 @@ func _part3() -> void:
 		var not_mine := "n_c0" if first == "brood" else "n_m0"
 		check("%s first: the OTHER fire strikes the fort (%s), not the chosen" % [first, mine], r.tagged(mine).size() >= 4 and r.tagged(not_mine).is_empty())
 		_walk(g, float(r.fired["night"]) + 92.0)
+		if first == "brood":
+			check("the night's owls (NORMAL): their own warning as they take off over the south ford, the pointer on them",
+				r.fired.has("night_owls") and r.tagged("owls_n").size() >= 2 and _said(r, "n_owls_night") and r.obj.get("owls", "") == "active"
+				and String(r.pointer.get("tag", "")) == "owls_n")
+			_kill(r.tagged("owls_n"))
 		check("the night's last and biggest wave", _said(r, "n_night_big"))
 		_kill(r.tagged("c_wave") + r.tagged("m_wave"))
 		r.clocks["dawn"] = g.clock + 0.5
@@ -473,14 +500,68 @@ func _part3() -> void:
 
 
 func _defeat() -> void:
-	_progress()
+	# HARD (d09-owls: the top difficulty): the magazine must stand; blown: LOST at once
+	_progress({}, "hard")
 	var g: Game = await _start()
 	var r := g.mission
+	_walk(g, 6.0)
+	check("HARD: the magazine must stand (the primary objective shown)", r.obj.get("magazine", "") == "active" and r.obj.get("magazine_e", "") == "hidden")
+	for b in r.tagged("magazine"):
+		b.take_damage(999999.0, null)
+	_walk(g, g.clock + 3.0)
+	check("HARD: the magazine blown: LOST", g.over and r.winner_side != "crown" and _said(r, "n_mag_down"), "%s %s" % [g.over, r.winner_side])
+	# EASY and NORMAL: the magazine lost, the mission goes on without its powder
+	for diff in ["easy", "normal"]:
+		_progress({}, diff)
+		g = await _start()
+		r = g.mission
+		_walk(g, 6.0)
+		var at := r.team_index("army")
+		var ws: int = r.tagged("wagons").size()
+		for b in r.tagged("magazine"):
+			b.take_damage(999999.0, null)
+		_walk(g, g.clock + 3.0)
+		check("%s: the magazine blown: the mission goes on" % diff.to_upper(), not g.over and r.fired.has("mag_gone") and not r.fired.has("lost_mag"))
+		check("... the army's powder (and the fort's) gone: the bank at 0", is_zero_approx(float(g.players[at]["res2"]))
+			and is_zero_approx(float(g.players[r.team_index("fort")]["res2"])), str(g.players[at]["res2"]))
+		check("... said plainly what happened and what to do (the wagons, the crypt)", _said(r, "n_mag_gone") and _said(r, "r_mag_gone")
+			and _said(r, "c_mag_gone") and r.obj.get("dry", "") == "active" and String(r.objective("dry").get("text", "")).contains("Powder Wagon"))
+		_walk(g, g.clock + 21.0)
+		var rel: Array = r.tagged("relief")
+		check("... a reserve Powder Wagon from the crypt, full, by the chapel (told, pointed at)", rel.size() == 1 and rel[0].kind == "powder_wagon"
+			and rel[0].team == at and rel[0].powder >= rel[0].max_powder() - 0.01 and r.tagged("wagons").size() == ws + 1 and _said(r, "n_relief")
+			and String(r.pointer.get("tag", "")) == "relief")
+		# a dry musketeer refills from it: the men can resupply
+		var mu: Array = _army(g, r).filter(func(u): return u.kind == "musketeer")
+		var m0: Unit = mu[0]
+		m0.powder = 0.0
+		_put(g, [m0], rel[0].position + Vector2(40, 0))
+		var p0: float = rel[0].powder
+		for i in 8:
+			m0._powder_tick(0.5)
+		check("... a dry musketeer beside it refills from its store", m0.powder > 0.0 and rel[0].powder < p0, "%.1f %.1f" % [m0.powder, rel[0].powder])
+		_walk(g, g.clock + 61.0)
+		check("... and another a minute later (three at most)", r.tagged("relief").size() == 2)
+	# the fort can still fall: overrun (the enemy fill it, none of the Crown's inside)
+	_progress()
+	g = await _start()
+	r = g.mission
 	_walk(g, 6.0)
 	for b in r.tagged("magazine"):
 		b.take_damage(999999.0, null)
 	_walk(g, g.clock + 3.0)
-	check("the magazine blown: LOST", g.over and r.winner_side != "crown" and _said(r, "n_mag_down"), "%s %s" % [g.over, r.winner_side])
+	var fort_c := _mid(r, "fort")
+	for u in g.units.filter(func(u): return not u.dead and r.side_of_team(u.team) == "crown" and r.area_rect("fort").has_point(u.position)):
+		u.position = _mid(r, "road_start")
+	g._rebuild_hash()
+	_walk(g, g.clock + 1.0)
+	check("NORMAL, no magazine: the fort empty of enemies is not lost", not g.over)
+	for i in 6:
+		var rp: Unit = g._add_unit("raptor", r.team_index("creatures"), fort_c + Vector2(i * 12, 0))
+		rp.cmd_hold()
+	_walk(g, g.clock + 1.0)
+	check("NORMAL, no magazine: the enemy fill the fort, none of the Crown's inside: LOST (overrun)", g.over and r.winner_side != "crown"
+		and _said(r, "n_overrun"), "%s %s" % [g.over, r.winner_side])
 
 
 # ================================================================== VERSUS: the friend leads the creatures or the automata

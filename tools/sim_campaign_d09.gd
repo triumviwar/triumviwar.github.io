@@ -14,7 +14,7 @@ var pilot = Pilot.new()      # (campaign-watch: the play is the game's own pilot
 ## At the end: the mission's longest stretch with nothing to do (target under 45 s).
 ##   godot --headless --fixed-fps 30 --script res://tools/sim_campaign_d09.gd -- [active] [lazy] [diff=easy|normal|hard]
 ##        [first=brood|clockwork] [families=save|leave] [fields=left|burned] [spring=running|stopped] [brood_n=few|some|all]
-##        [varenne=spared|executed] [until=<s>] [save_at=<s>] [shots=<dir>] [ignore_owls]
+##        [varenne=spared|executed] [until=<s>] [save_at=<s>] [shots=<dir>] [ignore_owls] [late=<s>]
 ## The earlier missions' flags are written into the progress file for the run (and the player's own progress put back).
 var main: Node
 var until := 1500.0
@@ -27,6 +27,7 @@ var _shot_n := 0
 var _shot_done := {}
 var _saved_progress := ""
 var _events := {}
+var late := 0.0
 var fl := {
 	"p01_leaf": ["crown", {"families": "save"}],
 	"a06_barricades": ["crown", {"varenne": "spared", "paris": "stood"}],
@@ -43,6 +44,8 @@ func _initialize() -> void:
 			active = true
 		elif a == "lazy":
 			lazy = true
+		elif a.begins_with("late="):
+			late = float(a.substr(5))      # (d09-owls: the player starts playing only then: a slower march, as a person's)
 		elif a == "ignore_owls":
 			pilot.ignore_owls = true      # (d09-owls: plays everything but never answers the owls)
 		elif a.begins_with("shots="):
@@ -111,7 +114,7 @@ func _run() -> void:
 			r = g.mission
 		if shots != "":
 			await _shots(g, r)
-		if active and not lazy and g.clock >= think:
+		if active and not lazy and g.clock >= think and g.clock >= late:
 			think = g.clock + 0.75
 			pilot.think(g, r)      # (campaign-watch: the pilot's one look)
 		if first != "" and not r.choice_open.is_empty() and String(r.choice_open.get("id", "")) == "first":
