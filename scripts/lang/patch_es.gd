@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.999": ["Campaña: al OBSERVAR, el ordenador ahora juega el Prólogo hasta el final y gana tres misiones más con mucha más frecuencia: derriba primero a los búhos bombarderos, repara lo que debe seguir en pie y deja una guardia en casa."],
 	"0.38.458": ["Campaña: OBSERVAR en el informe de una misión deja que la computadora juegue tu bando mientras miras (no se registra nada). En una misión, el menú tiene DEJAR JUGAR A LA COMPUTADORA y TOMAR EL CONTROL para pasar tu bando y recuperarlo. Las salas de campaña en línea pueden dar cualquier puesto a la computadora, así que tú y un amigo también pueden solo mirar."],
 	"0.38.457": ["Escaramuza: ahora puedes quitar al último rival del ordenador y jugar solo, para practicar un orden de construcción. La partida sigue hasta que salgas."],
 	"0.38.456": ["En el mapa de campaña, las misiones de otra historia siguen visibles, pero su tarjeta ahora te lleva al cuartel de esa historia en lugar de ir directo a la sesión informativa. Las misiones donde las historias se cruzan se juegan desde cualquier cuartel."],
