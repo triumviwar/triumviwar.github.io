@@ -119,8 +119,11 @@ func set_mode(m: String, t: int, quiet := false) -> void:
 
 
 func set_view(lk: bool, all: bool, t: int, quiet := false) -> void:
-	if not game.demo:
-		return              # (only ever while watching: never in a game you play)
+	if not game.demo and not game.autopilot:
+		return              # (only ever while watching: never in a game you play; campaign-watch: the computer plays yours)
+	if game.autopilot:
+		all = false         # (watching your own side in a mission: its own eyes, never the whole map)
+		t = game.human
 	if t < 0 or t >= game.n_players():
 		return
 	if (lk or not all) and game.eliminated[t]:

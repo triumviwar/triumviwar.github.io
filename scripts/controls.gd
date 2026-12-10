@@ -629,7 +629,7 @@ func _key(e: InputEventKey) -> void:
 			and e.keycode >= KEY_0 and e.keycode <= KEY_8 and game.spectator.hotkey(int(e.keycode - KEY_0)):
 		return
 	# watching: L locks the camera on the player (or unlocks it), V switches all vision / that player's (spectator.gd)
-	if game.spectating() and not e.ctrl_pressed and not e.shift_pressed and not e.meta_pressed and not e.alt_pressed \
+	if (game.spectating() or (game.autopilot and game.spectator != null and e.keycode == KEY_L)) and not e.ctrl_pressed and not e.shift_pressed and not e.meta_pressed and not e.alt_pressed \
 			and e.keycode in [KEY_L, KEY_V] and game.spectator.key(e.keycode):
 		return
 	# watching: N mutes or unmutes the narrator (the AI STORY read out loud, 0.27.0)

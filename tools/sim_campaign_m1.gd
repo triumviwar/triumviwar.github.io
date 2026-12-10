@@ -1,5 +1,7 @@
 extends SceneTree
 const SimSave = preload("res://tools/sim_save_hook.gd")
+const Pilot = preload("res://scripts/campaign/pilots/p01_leaf.gd")
+var pilot = Pilot.new()      # (campaign-watch: the play is the game's own pilot, docs/campaign_watch.md)
 ## Plays mission 1's night (docs/campaign_m1_build.md) with a passive player (his men only fire back where they stand)
 ## and prints, every minute, what is left: barns, the manor, the Crown's men, the rebels in the field. A balance check:
 ## the night must hurt a player who does nothing, and not more than a player who fights can mend.
@@ -42,7 +44,7 @@ func _run() -> void:
 			r = g.mission
 		if active and g.clock >= think:
 			think = g.clock + 1.5
-			_play(g, r, gov, reb)
+			pilot.think(g, r)      # (campaign-watch: the pilot's one look)
 		var bl: Array = r.tags.get("barns", [])
 		for k in bl.size():
 			var gone: bool = not is_instance_valid(bl[k]) or bl[k].dead
@@ -59,22 +61,3 @@ func _run() -> void:
 	print("SIM end t=%d over=%s winner=%s barns=%d dawn=%s flags=%s" % [g.clock, g.over, r.winner_side, r.tagged("barns").size(), r.obj.get("dawn"), r.flags])
 	quit()
 
-
-func _play(g: Game, r: MissionRun, gov: int, reb: int) -> void:
-	var zone := r.area_rect("plantation").grow(6 * Defs.TILE)
-	var foes: Array = g.units.filter(func(u): return not u.dead and u.team == reb and zone.has_point(u.position))
-	var army: Array = g.units.filter(func(u): return not u.dead and u.team == gov and u.kind in ["musketeer", "dismounted"])
-	if not foes.is_empty():
-		for u in army:
-			var best: Unit = null
-			var bd := INF
-			for f in foes:
-				var dd: float = u.position.distance_to(f.position) * (0.4 if f.has_meta("torch") else 1.0)
-				if dd < bd:
-					bd = dd
-					best = f
-			if best and (u.target == null or not is_instance_valid(u.target) or u.target.dead or (best.has_meta("torch") and u.target != best)):
-				u.cmd_attack(best)
-	for b in g.buildings:
-		if b.team == gov and not b.dead and b.kind == "barracks" and b.queue.size() < 2 and int(g.players[gov]["gold"]) >= 60:
-			g.train(b, "musketeer")

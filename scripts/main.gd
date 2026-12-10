@@ -3796,9 +3796,11 @@ func start(cfg: Dictionary = {}) -> void:
 		mr.game = game
 		mr.setup(Campaign.mission(String(camp.get("mission", ""))), String(camp.get("mode", "solo")), cfg, game.puppet)
 		game.mission = mr
+		mr.watch_start = (bool(camp.get("watch", false)) and mr.mode == "solo" and not cfg.has("net")) \
+			or (bool(camp.get("host_cpu", false)) and cfg.has("net") and not game.puppet)      # (WATCH / the host's computer seat: campaign-watch)
 		if mr.mode == "solo" and not bool(mr.data.get("tutorial", false)) and not cfg.has("net"):
 			mr.checkpoint_wanted.connect(func(_why: String) -> void: mission_checkpoint())
-			if not cfg.has("resume"):
+			if not cfg.has("resume") and not mr.watch_start:      # (WATCH leaves your saves alone: campaign-watch)
 				# (the mission begun again from its start: where you left it and its checkpoints belong to the run before;
 				# your own SAVE stays: player-comforts)
 				MissionSave.clear(mr.id, "auto")
@@ -3818,7 +3820,7 @@ func start(cfg: Dictionary = {}) -> void:
 	sfx.camera = game.camera
 	sfx.game = game
 	for t in slots.size():
-		if t == human or game.puppet or watching or slots[t]["who"] == "remote" or slots[t]["who"] == "script":
+		if t == human or game.puppet or watching or slots[t]["who"] in ["remote", "script", "pilot"]:      # ("pilot": a campaign room's computer seat, CampaignAutopilot)
 			continue         # (a friend online plays that side; a guest's game runs no computers; a campaign's scripted side has none)
 		var ai: AI = AIBroodNew.new() if facs[t] == "brood" else (AIClockwork.new() if facs[t] == "clockwork" else (AICrown.new() if facs[t] == "crown" else AI.new()))      # (each faction's own computer: ai_brood_new.gd, ai_clockwork.gd, ai_crown.gd)
 		ai.game = game
@@ -3892,6 +3894,14 @@ func start(cfg: Dictionary = {}) -> void:
 		mui.game = game
 		mui.run = game.mission
 		ui_layer.add_child(mui)
+		if game.mission.watch_start:
+			CampaignAutopilot.set_mine(game, true)      # (WATCH: the computer plays your side from the start: campaign-watch)
+		if not game.puppet:
+			for t in slots.size():
+				if String(slots[t]["who"]) == "pilot":      # (a campaign room's computer seat on the other side: its pilot)
+					var ap := CampaignAutopilot.of(game, game.mission.side_of_team(t))
+					if ap and not ap.on:
+						ap.set_on(true)
 	if game.sandbox:
 		var sbx := SandboxPanel.new()
 		sbx.game = game
@@ -4060,7 +4070,9 @@ func _on_end(winner: int) -> void:
 	if game.mlog:
 		game.mlog.finish(winner)
 		_save_log(game.mlog.text())
-	if game.mission:
+	if game.mission and game.mission.watch_start:
+		pass      # (WATCH: your own run's saves are left alone: campaign-watch)
+	elif game.mission:
 		# (a campaign mission over: where you left it is gone; a defeat keeps its CHECKPOINT for RETRY FROM CHECKPOINT,
 		# a victory clears it; a skirmish's autosave is not touched: player-comforts)
 		var mid := game.mission.id

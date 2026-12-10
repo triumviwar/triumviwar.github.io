@@ -1,0 +1,52 @@
+# ja for tools/i18n/95_campaign_watch.txt
+
+> The computer plays your side and you watch. Nothing is recorded: no win, no unlock, no achievements.
+ja コンピューターがあなたの陣営をプレイし、あなたは観戦します。記録は残りません：勝利、解放、実績はなし。
+
+> The computer may not finish this mission's tasks.
+ja コンピューターはこのミッションの任務を果たせないかもしれません。
+
+> IRONMAN: no WATCH. Every run is played by you.
+ja アイアンマン：観戦なし。すべての挑戦はあなた自身がプレイします。
+
+> THE COMPUTER IS PLAYING YOUR SIDE  ·  L: free the camera
+ja コンピューターがあなたの陣営をプレイ中  ·  L：カメラを解放
+
+> TAKE CONTROL
+ja 操作を取り戻す
+
+> LET THE COMPUTER PLAY
+ja コンピューターに任せる
+
+> YES, LET IT PLAY
+ja はい、任せる
+
+> Let the computer play your side? TAKE CONTROL gives it back. If it plays a quarter of the mission or finishes it, the mission doesn't count.
+ja コンピューターにあなたの陣営を任せますか？「操作を取り戻す」で戻せます。ミッションの4分の1以上をプレイするか最後まで終えると、そのミッションは記録されません。
+
+> Watched: the computer played this run, so nothing was recorded.
+ja 観戦：この挑戦はコンピューターがプレイしたため、何も記録されませんでした。
+
+> The computer finished this run, so nothing was recorded.
+ja この挑戦はコンピューターが終えたため、何も記録されませんでした。
+
+> The computer played a quarter or more of this run, so nothing was recorded.
+ja この挑戦の4分の1以上をコンピューターがプレイしたため、何も記録されませんでした。
+
+> A PERSON PLAYS
+ja 人がプレイ
+
+> COMPUTER PLAYS
+ja コンピューターがプレイ
+
+> The computer plays this seat. A side only the computer played earns nobody credit.
+ja この席はコンピューターがプレイします。コンピューターだけがプレイした陣営は誰の記録にもなりません。
+
+> Watching: %d
+ja 観戦中：%d
+
+> A computer plays a seat: whoever has no seat watches.
+ja コンピューターが席を一つ使います：席のない人は観戦します。
+
+> The computer plays your friend's seat: they watch.
+ja 友達の席はコンピューターがプレイします：友達は観戦します。

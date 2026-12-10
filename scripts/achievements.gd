@@ -358,6 +358,8 @@ static func real_game(g) -> bool:
 		return false
 	if g.puppet and g.net == null:
 		return false
+	if g.mission != null and g.mission.watch_start:
+		return false      # (campaign-watch: a mission begun with WATCH: the computer plays it)
 	return not cheats()
 
 
@@ -365,6 +367,8 @@ static func real_game(g) -> bool:
 static func _tr(g) -> Dictionary:
 	if g == null or not g.has_meta("ach"):
 		return {}
+	if g.get("mission") != null and g.mission.autopilot:
+		return {}         # (campaign-watch: nothing the computer does while it has the side counts)
 	return g.get_meta("ach")
 
 

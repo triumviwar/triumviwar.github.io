@@ -36,6 +36,12 @@
 
 ## Current work
 
+- CAMPAIGN PILOTS (job campaign-watch, docs/campaign_watch.md): EVERY NEW MISSION NEEDS ITS PILOT,
+  scripts/campaign/pilots/<mission id>.gd (extends CampaignPilot; its sim tools/sim_campaign_<x>.gd drives the same pilot via
+  pilot.think): WATCH on the briefing, LET THE COMPUTER PLAY / TAKE CONTROL and online COMPUTER seats use it; a mirror side
+  it can play goes in its `sides`. A run the computer played (begun with WATCH, ended with it, or a quarter or more of it)
+  records nothing (MissionRun.counts). Test tools/test_campaign_watch.gd.
+
 - CLOCKWORK REWORK (owner 2026-12-09; job clockwork-rework, branch clockwork-rework, docs/clockwork_rework.md,
   scripts/cw_rework.gd CwRework, tools/test_clockwork_rework.gd, lab data docs/clockwork_rework/lab/, games
   docs/clockwork_rework/data/, tools/study/clockwork_rework.py + clockwork_rework_lab.py): 5 new researches (TEMPERED

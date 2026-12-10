@@ -166,6 +166,75 @@ func set_campaign(mission_id: String, md: String, seat := "p1", pick := "") -> v
 	_send_lobby()
 
 
+# ------------------------------------------------------------------ COMPUTER SEATS (campaign-watch, docs/campaign_watch.md)
+## Host, a campaign room: the seat of slot `i` (the host's or the friend's) played by the COMPUTER (on) or by a person.
+## The host's seat: the computer plays it on the host's machine and the host watches (like WATCH). The friend's seat:
+## the friend (if seated) watches as a spectator; in co-op the ally plays as when the mission is played alone (its own
+## script), in versus the other side is played by the mission's pilot when it knows that side, else by the mission's
+## own script or computer, as when played alone.
+func set_cpu(i: int, on: bool) -> void:
+	if not is_host or campaign.is_empty() or started or i < 0 or i >= slots.size():
+		return
+	var s: Dictionary = slots[i]
+	if not (s["who"] in ["you", "remote"]):
+		return
+	s["cpu"] = on
+	if on and s["who"] == "remote" and int(s.get("peer", -1)) >= 0:
+		var pr := int(s["peer"])
+		s["peer"] = -1
+		_add_spec(pr)                     # (the friend who sat there watches now)
+		status = "The computer plays your friend's seat: they watch."
+	elif not on and s["who"] == "remote" and int(s.get("peer", -1)) < 0 and not specs.is_empty():
+		s["peer"] = int(specs[0]["peer"])
+		_drop_spec(int(s["peer"]))        # (a watcher takes the seat back)
+	changed.emit()
+	_send_lobby()
+
+
+## A campaign room with a computer seat (it takes spectators: "watch with a friend").
+func cpu_room() -> bool:
+	return not campaign.is_empty() and slots.any(func(s: Dictionary) -> bool: return bool(s.get("cpu", false)))
+
+
+## The slots the match is made from: a computer seat of the friend gets what drives it (see set_cpu); the host's
+## computer seat stays "you" (the host's machine runs it) and the campaign says so ("host_cpu").
+func _campaign_slots(sl: Array, camp: Dictionary) -> void:
+	var m := Campaign.mission(String(campaign.get("mission", "")))
+	var host_side := ""
+	for s in sl:
+		if s["who"] == "you":
+			host_side = _team_side(m, String(s.get("team_id", "")))
+			if bool(s.get("cpu", false)):
+				camp["host_cpu"] = true
+	for s in sl:
+		if s["who"] != "remote" or not bool(s.get("cpu", false)):
+			continue
+		var tid := String(s.get("team_id", ""))
+		var sd := _team_side(m, tid)
+		s.erase("peer")
+		if sd != host_side and CampaignPilot.has_pilot(String(campaign.get("mission", "")), sd):
+			s["who"] = "pilot"            # (the other side, played by the mission's pilot: Main.start attaches it)
+			continue
+		var tm: Dictionary = {}
+		for t in m.get("teams", []):
+			if String(t["id"]) == tid:
+				tm = t
+		var ctl := Campaign.solo_control(m, tm, host_side)
+		if ctl.begins_with("ai"):
+			var p := ctl.split(":")
+			s["who"] = p[1] if p.size() > 1 and LEVELS.has(p[1]) else "normal"
+			s["strategy"] = p[2] if p.size() > 2 else "balanced"
+		else:
+			s["who"] = "script"
+
+
+static func _team_side(m: Dictionary, tid: String) -> String:
+	for t in m.get("teams", []):
+		if String(t["id"]) == tid:
+			return String(t["side"])
+	return ""
+
+
 func set_mode(m: String) -> void:
 	if not is_host or not MODES.has(m):
 		return
@@ -293,7 +362,7 @@ func problem() -> String:
 ## Everyone who is going to play has arrived.
 func all_seated() -> bool:
 	for s in slots:
-		if s["who"] == "remote" and int(s.get("peer", -1)) < 0:
+		if s["who"] == "remote" and int(s.get("peer", -1)) < 0 and not bool(s.get("cpu", false)):
 			return false
 	return online
 
@@ -380,6 +449,7 @@ func make_cfg() -> Dictionary:
 	var cfg := {"map": map, "slots": sl, "seed": randi(), "net": {"role": "host", "lobby": self, "specs": spec_peers(), "talk": spec_talk}}
 	if not campaign.is_empty():
 		cfg["campaign"] = campaign.duplicate()
+		_campaign_slots(sl, cfg["campaign"])      # (computer seats: campaign-watch)
 	return cfg
 
 
@@ -570,7 +640,7 @@ func _on_message(from: int, m: Dictionary) -> void:
 					return
 			if not bool(m.get("spec", false)):
 				for s in slots:
-					if s["who"] == "remote" and int(s.get("peer", -1)) < 0:
+					if s["who"] == "remote" and int(s.get("peer", -1)) < 0 and not bool(s.get("cpu", false)):
 						s["peer"] = from
 						status = "A friend joined."
 						changed.emit()
@@ -578,7 +648,7 @@ func _on_message(from: int, m: Dictionary) -> void:
 						return
 			# every seat taken (or it asked to watch): it watches, while a spectator's place is free (not in a campaign
 			# room: a mission's story runs for its two players)
-			if campaign.is_empty() and _add_spec(from):
+			if (campaign.is_empty() or cpu_room()) and _add_spec(from):      # (campaign-watch: a computer's seat: the friend watches)
 				status = "A spectator joined."
 				changed.emit()
 				_send_lobby()

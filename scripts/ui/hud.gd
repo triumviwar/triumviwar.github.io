@@ -3124,7 +3124,7 @@ func _music_shown() -> bool:
 
 func _menu_list() -> Array:
 	if _confirm != "":
-		var yes: String = {"surrender": "YES, SURRENDER", "load": "YES, LOAD"}.get(_confirm, "YES, LEAVE")
+		var yes: String = {"surrender": "YES, SURRENDER", "load": "YES, LOAD", "autopilot": "YES, LET IT PLAY"}.get(_confirm, "YES, LEAVE")
 		return [
 			{"label": yes, "bad": true, "cb": func() -> void: _confirm_yes()},
 			{"label": "NO", "cb": func() -> void:
@@ -3149,6 +3149,16 @@ func _menu_list() -> Array:
 		list.append({"label": "LOAD SAVE", "enabled": has_save, "why": "Nothing saved yet: SAVE first.", "cb": func() -> void:
 			_confirm = "load"
 			_sig.erase("pause")})
+	if _can_hand_over():
+		# THE COMPUTER PLAYS (campaign-watch, docs/campaign_watch.md): hand your side over, or take it back, any time
+		if CampaignAutopilot.playing(game):
+			list.append({"label": "TAKE CONTROL", "cb": func() -> void:
+				toggle_menu(false)
+				CampaignAutopilot.set_mine(game, false)})
+		else:
+			list.append({"label": "LET THE COMPUTER PLAY", "cb": func() -> void:
+				_confirm = "autopilot"
+				_sig.erase("pause")})
 	list.append({"label": "SURRENDER", "bad": true, "cb": func() -> void:
 		_confirm = "surrender"
 		_sig.erase("pause")})
@@ -3174,6 +3184,8 @@ func _confirm_yes() -> void:
 	toggle_menu(false)
 	if what == "surrender":
 		game.player_surrender()
+	elif what == "autopilot":
+		CampaignAutopilot.set_mine(game, true)
 	elif what == "load":
 		load_requested.emit()
 	else:
@@ -3197,6 +3209,13 @@ func _wrap_lines(t: String, f: Font, sz: int, w: float) -> PackedStringArray:
 	return out
 
 
+## May this machine's side of a mission be handed to the computer and back? (a campaign mission, not a lesson, not
+## watching computers or a replay, not an online guest, not IRONMAN: campaign-watch)
+func _can_hand_over() -> bool:
+	return game.mission != null and not bool(game.mission.data.get("tutorial", false)) and not game.demo and game.replay == null \
+		and not game.over and not game.puppet and not Campaign.ironman()
+
+
 ## The question the menu asks (over its YES / NO).
 func _confirm_text() -> String:
 	match _confirm:
@@ -3204,6 +3223,8 @@ func _confirm_text() -> String:
 			return "Give up this match? Your buildings fall."
 		"load":
 			return "Load your save? What happened since then is lost."
+		"autopilot":
+			return "Let the computer play your side? TAKE CONTROL gives it back. If it plays a quarter of the mission or finishes it, the mission doesn't count."
 	if _online():
 		return "Leave the match? It ends for your friend too." if game.net.is_host else "Leave the match? A computer plays your side."
 	if game.mission != null:
