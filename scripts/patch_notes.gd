@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.445", "items": [
+		"Painted icons for the Clockwork's five new researches, the Swift Dart's five buttons, the Brood's six spells, and Devour and Frenzy (they replace the simple stand-in shapes).",
+	]},
 	{"v": "0.38.444", "items": [
 		"The Armoured Dragoon faces the right way now: new walk south and east, and new standing pictures for east and north-east.",
 	]},

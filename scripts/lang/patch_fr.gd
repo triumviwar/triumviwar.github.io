@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.445": ["Icônes peintes pour les cinq nouvelles recherches de l'Horlogerie, les cinq boutons de la Fléchette martinet, les six sorts de la Couvée, Dévorer et Frénésie (elles remplacent les formes provisoires)."],
 	"0.38.444": ["Le Dragon cuirassé regarde enfin dans la bonne direction : nouvelle marche sud et est, nouvelles poses à l'arrêt est et nord-est."],
 	"0.38.443": ["Le Dragon regarde enfin dans la bonne direction : nouvelle marche sud et sud-est, nouvelles poses à l'arrêt sud-est, est, nord-est et nord (le cavalier regardait le joueur même quand le cheval tournait le dos)."],
 	"0.38.442": ["Une image du Dragon redessinée de plus (à l'arrêt, vu de dos) enregistrée pour relecture."],

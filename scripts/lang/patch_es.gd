@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.445": ["Iconos pintados para las cinco nuevas investigaciones del Mecanismo, los cinco botones del Dardo Vencejo, los seis hechizos de la Prole y Devorar y Frenesí (sustituyen las formas provisionales)."],
 	"0.38.444": ["El Dragón Acorazado ya mira hacia donde debe: nueva caminata sur y este y nuevas imágenes quieto en este y noreste."],
 	"0.38.443": ["El Dragón ya mira hacia donde debe: nueva caminata sur y sureste y nuevas imágenes quieto en sureste, este, noreste y norte (el jinete miraba al jugador aunque el caballo se diera la vuelta)."],
 	"0.38.442": ["Una imagen más del Dragón redibujada (quieto, visto de espaldas) guardada para revisión."],

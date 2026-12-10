@@ -950,3 +950,6 @@ Painted by ChatGPT, put together in code:
   file first). ChatGPT prompts in docs/clockwork_rework.md.
 - The SPRING SHOCK ring (a brass ground ring where a Springer lands, Game.area_mark) and the bomber Owl's bigger burst
   (the owl_blast effect scaled up) reuse existing art: nothing new drawn.
+- PAINTED 2026-12-10 (ChatGPT, art/redraws/icons_*_chatgpt.png, cut to 64 x 64): the five Clockwork rework research
+  icons, the five Swift Dart icons, the six Brood spell icons and DEVOUR / FRENZY now have files in assets/icons/, so the
+  code-drawn stand-ins above no longer show.
