@@ -8,6 +8,8 @@ var _go_t := -1.0          # (when the pack set off for the station)
 var _maw_sent := false
 var _state := "build"       # build (home, rooted), out (to the edge, the roar), clear (the yard's guns), nest, home
 var _rebuilds := 0
+var _guard := {}           # (pilot-fixes) instance ids of the Raptors left at the den with the Old Mother
+const GUARD := 6
 
 
 func _init() -> void:
@@ -52,6 +54,14 @@ func _play(g: Game, r: MissionRun, me: int) -> void:
 		return
 	var sire: Unit = sire_l[0]
 	var army := _army(g, me).filter(func(u): return u != sire)
+	# (pilot-fixes) THE DEN GUARD: when the pack sets off, six Raptors stay with the Old Mother: the rival's hunters come
+	# at the den the moment the Sire leaves it (hunters_0) and chewed her to death while the pack was away
+	if _state == "build":
+		_guard.clear()
+	else:
+		var guard := army.filter(func(u): return _guard.has(u.get_instance_id()))
+		army = army.filter(func(u): return not _guard.has(u.get_instance_id()))
+		_den_guard(g, me, q, guard)
 	var grubs: Array = g.units.filter(func(u): return not u.dead and u.team == me and u.kind == "grub" and u.order != "nb_morph")
 	var turtles := r.count({"team": "sire", "kind": "mound_turtle"}) + g.units.filter(func(u): return u.team == me and u.order == "nb_morph").size()
 	var den := r.area_rect("den").get_center()
@@ -84,10 +94,15 @@ func _play(g: Game, r: MissionRun, me: int) -> void:
 					sire.give({"o": "nb_root", "p": p}, false)
 			return
 		_go(g, army, den + Vector2(220, 60))
-		if r.fired.has("laid") and (army.size() >= want or g.clock > 1200.0):
+		if r.fired.has("laid") and (army.size() >= want + (GUARD if not rush else 0) or g.clock > 1200.0):
 			_state = "out"
 			if _go_t < 0.0:
 				_go_t = g.clock
+			if not rush:
+				var by_mother := army.duplicate()
+				by_mother.sort_custom(func(a, b): return a.position.distance_to(q.position) < b.position.distance_to(q.position))
+				for u in by_mother.slice(0, mini(GUARD, army.size() - want)):
+					_guard[u.get_instance_id()] = true
 		return
 	# the pack spent: the Sire goes home to rebuild (his nest by the Old Mother) unless she is already out
 	if army.size() < 4 and not r.fired.has("broken") and not (BroodNew.rooted(sire) and int(r.counters.get("eggs", 0)) >= 2):
@@ -142,8 +157,17 @@ func _play(g: Game, r: MissionRun, me: int) -> void:
 				g.group_move([sire], r.area_rect("nest").get_center(), false)
 		var gate: Array = r.tagged("pen_gate")
 		if r.obj.get("gate", "") == "active" and not gate.is_empty():
+			# (pilot-fixes) the gate is one tile on the pen's WEST side: the pack gathers west of it first (sent straight at
+			# it from the nest they crowded the pen's far side and some runs never scratched it), then the near ones bite
+			var gc: Vector2 = gate[0].center()
+			var muster := gc + Vector2(-3.0 * Defs.TILE, 0)
 			for u in army:
-				if u.target != gate[0]:
+				if u.position.distance_to(gc) < 4.0 * Defs.TILE:
+					if u.target != gate[0]:
+						u.cmd_attack(gate[0])
+				elif u.position.distance_to(muster) > 2.0 * Defs.TILE and (u.order_point.distance_to(muster) > Defs.TILE or u.velocity.length() < 5.0):
+					g.group_move([u], muster, false)
+				elif u.target != gate[0]:
 					u.cmd_attack(gate[0])
 		return
 	if _state == "home":
@@ -161,6 +185,20 @@ func _play(g: Game, r: MissionRun, me: int) -> void:
 		if sire.position.x < 40.0 * Defs.TILE and sire.position.y > 40.0 * Defs.TILE:
 			to = Vector2(24, 30) * Defs.TILE if sire.position.y > 32.0 * Defs.TILE else den
 		_lead(g, sire, army, to)
+
+
+## (pilot-fixes) The den guard: anything hostile near the Old Mother first, else stand round her.
+func _den_guard(g: Game, me: int, q: Unit, guard: Array) -> void:
+	if guard.is_empty():
+		return
+	var foes: Array = g.units.filter(func(u): return not u.dead and g.hostile(u.team, me) and not u.spared and u.kind != "brood_egg" and u.position.distance_to(q.position) < 14.0 * Defs.TILE)
+	if not foes.is_empty():
+		foes.sort_custom(func(a, b): return a.position.distance_to(q.position) < b.position.distance_to(q.position))
+		for u in guard:
+			if u.target == null or not is_instance_valid(u.target) or u.target.dead or u.target is Building:
+				u.cmd_attack(foes[0])
+		return
+	_go(g, guard, q.position + Vector2(3.0 * Defs.TILE, 2.0 * Defs.TILE))
 
 
 ## The Sire walks to `to` with the pack round him (attack-moving), waiting for stragglers.
@@ -185,3 +223,4 @@ func _threat(g: Game, u: Unit, me: int, sire: Unit) -> bool:
 	if d < 200.0:
 		return true
 	return u.target != null and is_instance_valid(u.target) and not u.target.dead and u.target.team == me
+

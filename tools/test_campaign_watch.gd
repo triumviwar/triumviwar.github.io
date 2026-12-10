@@ -20,7 +20,6 @@ var fails := 0
 var results: Array = []
 ## Missions whose watched run is not expected to win yet (said, not failed): why.
 const KNOWN := {
-	"b01_specimen": "its own sim loses to the rival pack 2 runs in 3 at NORMAL too",
 }
 
 
