@@ -51,8 +51,8 @@ sim lost the same way on main.
 every musket, Dragoon, Officer and gun within `reach` tiles of an enemy owl shoots it (up to `per` on each owl; guns on
 canister, which hits flyers) before anything else. d09's pilot calls it every look.
 
-**Counts.** Before: 0 of 3 (all lost at 1:53-1:57). After: 3 of 3 (seeds 101-103), then 2 more in the final runs (see
-the end).
+**Counts.** Before: 0 of 3 (all lost at 1:53-1:57). After: 3 of 3 (seeds 101-103, wins 4:54-5:06), 1 of 1 in the final
+full run, and its own sim (`active`) won too: 4 of 4 watched.
 
 ## b01_specimen (Specimen One, played as the Brood): lost most runs
 
@@ -98,7 +98,7 @@ with d09 `first` = clockwork; it was checked by setting just that flag.
 **Counts (GROWN, from empty).** Before: 3 of 5, then 3 of 5 again. Step by step: owls first 3/5, one body by the park 1/5
 (dropped), Pendulums first + guns kept off the park 3/5, + pioneers mend 4/5 then 2/5, + grid spacing 2/5, + one body in
 Part 2 3/5, + one target 4/5, then 4/5 on new seeds: **8 of 10 with the final pilot**. FRESH (d09 `first` = clockwork
-only): 3 of 3 before the Part 2 change and see the end for after.
+only): 3 of 3 before the Part 2 change and 3 of 3 after it (wins 4:25-4:28).
 
 ## d07_spring (reran, as asked)
 
@@ -107,7 +107,36 @@ wins 4 in 5 and the loss is a different part of the mission; worth a look anothe
 
 ## Final runs
 
-FINAL_RESULTS_PLACEHOLDER
+Every mission WATCHED once more from an empty campaign at NORMAL, all in one run
+(`test_campaign_watch.gd -- full seed=901`): **22 of 22 won**, the test PASSED (nothing recorded in any run).
+
+| mission | result | | mission | result |
+|---|---|---|---|---|
+| p01_leaf | won 9:41 | | d02_exodus | won 4:36 |
+| a01_presses | won 6:06 | | d03_fazenda | won 6:48 |
+| a02_furth | won 10:01 | | d04_concordia | won 9:43 |
+| a03_plateau | won 5:45 | | d05_aldeia | won 5:05 |
+| a04_visit | won 5:57 | | d06_queen | won 5:41 |
+| a05_specimens | won 5:43 | | d07_spring | won 6:32 |
+| a06_barricades | won 5:48 | | d08_rivers | won 7:39 |
+| a07_council | won 12:48 | | d09_crossroads | won 4:48 |
+| b01_specimen | won 8:26 | | d10_jungle | won 5:58 |
+| c01_thirteenth | won 17:02 | | d11_siege | won 6:04 |
+| d01_minas | won 9:47 | | e01_brazil | won 5:44 |
+
+The four missions of this job, all watched runs with the final pilots:
+
+| mission | before | after |
+|---|---|---|
+| p01_leaf | 0 of 5 (never over) | 5 of 5, + 1 in the full run |
+| d09_crossroads | 0 of 3 (lost ~1:57) | 3 of 3, + 1 in the full run |
+| b01_specimen | lost 2 of 3 (sim), 2 of 2 (watched) | 5 of 5, + 1 in the full run |
+| d11_siege (GROWN, from empty) | 6 of 10 | 8 of 10, + 1 in the full run |
+| d11_siege (FRESH) | not measured | 3 of 3 |
+
+The missions' own tests and sims after the changes: test_campaign_b01, _d09, _d11 pass; test_campaign_m1 fails only its
+two voice-recording checks (known, not this job: docs/campaign_watch.md). Sims (`active`): m1 holds the night (4 barns
+at 8:10, where the sim stops), b01 won 7:59, d09 won 6:57, d11 won 3 of 4 (the loss at 4:08, GROWN).
 
 ## Claude's choices (for the owner)
 
