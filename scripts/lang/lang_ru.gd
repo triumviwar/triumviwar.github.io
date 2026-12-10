@@ -186,6 +186,8 @@ const T := {
 	"A NEW ONE EACH TIME THE GAME STARTS": "НОВАЯ ПРИ КАЖДОМ ЗАПУСКЕ",
 	"Play the campaign to see this picture.": "Пройдите кампанию, чтобы увидеть эту картину.",
 	"DEFAULT": "ПО УМОЛЧАНИЮ",
+	"This belongs to the story of %s. Go to its hub to play it.": "Это часть истории: %s. Перейдите в её штаб, чтобы сыграть.",
+	"GO TO %s ›": "ПЕРЕЙТИ: %s ›",
 	"Get ready": "Приготовьтесь",
 	"map view": "обзор карты",
 	"command card": "панель команд",

@@ -186,6 +186,8 @@ const T := {
 	"A NEW ONE EACH TIME THE GAME STARTS": "起動ごとに新しい絵",
 	"Play the campaign to see this picture.": "キャンペーンをプレイするとこの絵が見られます。",
 	"DEFAULT": "デフォルト",
+	"This belongs to the story of %s. Go to its hub to play it.": "これは%sの物語の一部です。遊ぶにはその拠点へ行ってください。",
+	"GO TO %s ›": "%sへ ›",
 	"Get ready": "準備せよ",
 	"map view": "マップ表示",
 	"command card": "コマンドカード",

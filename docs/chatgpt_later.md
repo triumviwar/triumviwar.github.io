@@ -54,3 +54,39 @@ Prompt:
 After it comes back: put it in art/campaign/warmap_skins/, then fit it like the other painted sheets
 (tools/campaign/fit_warmap_paintings.py; check the places land on the right coasts with `--check`), and in code give
 the Brood's view pencil cross-hatched regions and pinned specimen labels for armies (WWMap / WarMap skins).
+
+## Painted mission pins for the Clockmaker's and the Naturalist's maps (owner 2026-12-10)
+
+Why: on the King's map every mission is a painted wax seal (campaign/warmap_art/seal_<line>.png), but the Clockmaker's
+brass map and the Naturalist's map still draw their pins in code (WarMap._draw_gear_pin, _draw_tag_pin). Two requests,
+each a sheet laid out exactly like the wax seals: a 4 x 2 grid on flat magenta (#FF00FF), top row whole, bottom row
+the same four damaged (a place lost), left to right: the Crown (purple, a crown), the Clockmaker (amber, a gear), the
+Naturalist (green, a reptile eye), the crossings (gold, a star).
+
+Request 1, THE BRASS MAP'S TOKENS. Attach: art/campaign/warmap_seals_bright_chatgpt.png (the layout and the four signs),
+art/campaign/warmap_skins/brass_world_chatgpt.jpg (the map they sit on).
+
+> Draw a sheet of 8 game map tokens on a flat pure magenta background (#FF00FF), in a 4 by 2 grid like the first
+> picture, each token centred in its cell with plenty of magenta around it, nothing touching. Each token is a small
+> round brass cog medallion, like a clockmaker's gear with teeth round the rim, seen straight from above, with an
+> enamel centre holding a sign: 1 purple enamel with a gold crown, 2 amber enamel with a small gear, 3 green enamel
+> with a reptile eye with a slit pupil, 4 deep blue enamel with a gold star. Polished brass with engraved lines, a
+> little warm shine, a dark outline, matching the brass map in the second picture. Bottom row: the same four, but
+> broken: a cog with two teeth snapped off and a crack across the enamel. No text, no shadows on the background,
+> nothing else in the picture. Square picture.
+
+Request 2, THE NATURALIST'S SPECIMEN TAGS. Attach: art/campaign/warmap_seals_bright_chatgpt.png (the layout and the
+four signs), art/campaign/warmap_skins/ink_world_chatgpt.png (the map they sit on).
+
+> Draw a sheet of 8 game map markers on a flat pure magenta background (#FF00FF), in a 4 by 2 grid like the first
+> picture, each centred in its cell with plenty of magenta around it, nothing touching. Each marker is a naturalist's
+> specimen pin: a round coloured glass pin head stuck through a small cream paper tag with a fine ink border, seen from
+> above, the tag holding a sign drawn in brown ink with a wash of colour: 1 purple pin, a crown, 2 amber pin, a gear,
+> 3 green pin, a reptile eye with a slit pupil, 4 blue pin, a star. Style: iron gall ink and watercolour on old paper,
+> like the notebook map in the second picture. Bottom row: the same four, damaged: the tag torn and singed at one
+> corner, the glass head cracked. No readable words, no shadows on the background, nothing else. Square picture.
+
+After they come back: save as art/campaign/warmap_brass_pins_chatgpt.png and art/campaign/warmap_chart_pins_chatgpt.png,
+cut them like the seals (tools/campaign/import_warmap_art.py: add pin_brass_<line>[_broken].png and
+pin_chart_<line>[_broken].png), and have _draw_gear_pin / _draw_tag_pin draw the painted one when it exists (greyed and
+padlocked when locked, a gold ring when done, the same as the wax seals).

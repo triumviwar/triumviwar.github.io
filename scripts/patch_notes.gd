@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.456", "items": [
+		"On a campaign map, another storyline's missions still show, but their card now sends you to that storyline's hub instead of straight into the briefing. Missions where the stories cross play from any hub.",
+	]},
 	{"v": "0.38.455", "items": [
 		"Fixed: the flag tool on campaign pictures now draws with the mouse on a computer (box, oval and lasso; MOVE drags marks too). Before, it only worked with a finger.",
 	]},

@@ -186,6 +186,8 @@ const T := {
 	"A NEW ONE EACH TIME THE GAME STARTS": "게임을 시작할 때마다 새 그림",
 	"Play the campaign to see this picture.": "캠페인을 플레이하면 이 그림을 볼 수 있습니다.",
 	"DEFAULT": "기본값",
+	"This belongs to the story of %s. Go to its hub to play it.": "이것은 %s의 이야기입니다. 플레이하려면 그 거점으로 가세요.",
+	"GO TO %s ›": "%s(으)로 가기 ›",
 	"Get ready": "준비하세요",
 	"map view": "맵 화면",
 	"command card": "명령 카드",

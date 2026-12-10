@@ -186,6 +186,8 @@ const T := {
 	"A NEW ONE EACH TIME THE GAME STARTS": "UNE NOUVELLE À CHAQUE LANCEMENT",
 	"Play the campaign to see this picture.": "Jouez la campagne pour voir cette image.",
 	"DEFAULT": "PAR DÉFAUT",
+	"This belongs to the story of %s. Go to its hub to play it.": "Ceci appartient à l'histoire de %s. Va à son quartier pour le jouer.",
+	"GO TO %s ›": "ALLER À %s ›",
 	"Get ready": "Préparez-vous",
 	"map view": "la vue de la carte",
 	"command card": "la carte de commandes",

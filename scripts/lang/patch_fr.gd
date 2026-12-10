@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.456": ["Sur la carte de campagne, les missions d'une autre histoire restent visibles, mais leur carte vous envoie désormais au quartier de cette histoire au lieu du briefing. Les missions où les histoires se croisent se jouent depuis n'importe quel quartier."],
 	"0.38.455": ["Corrigé : l'outil de signalement sur les images de campagne dessine maintenant à la souris sur ordinateur (cadre, ovale et lasso ; DÉPLACER fait aussi glisser les marques). Avant, il ne marchait qu'au doigt."],
 	"0.38.454": ["Placer une Porte n'avertit plus « Coupe une route » : vos unités la traversent, elle affiche désormais « Ferme la voie à l'ennemi » en vert."],
 	"0.38.453": ["La mise à jour du site a plus de temps pour se charger, pour ne plus échouer les jours lents."],

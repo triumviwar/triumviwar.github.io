@@ -192,6 +192,8 @@ const T := {
 	"BACK TO SETTINGS": "VOLVER A LOS AJUSTES",
 	"The piece before this one (this one from its start when it has played a while)": "La pieza anterior (esta desde el principio si ya ha sonado un rato)",
 	"Back to the music that follows the match, with a new piece": "Vuelve a la música que sigue la partida, con una pieza nueva",
+	"This belongs to the story of %s. Go to its hub to play it.": "Esto pertenece a la historia de %s. Ve a su cuartel para jugarlo.",
+	"GO TO %s ›": "IR A %s ›",
 	"Get ready": "Preparados",
 	"map view": "vista del mapa",
 	"command card": "tarjeta de órdenes",

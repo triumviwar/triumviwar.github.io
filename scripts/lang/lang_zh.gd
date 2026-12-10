@@ -186,6 +186,8 @@ const T := {
 	"A NEW ONE EACH TIME THE GAME STARTS": "每次启动随机一张",
 	"Play the campaign to see this picture.": "游玩战役即可看到这张图片。",
 	"DEFAULT": "默认",
+	"This belongs to the story of %s. Go to its hub to play it.": "这属于%s的故事。前往其据点来游玩。",
+	"GO TO %s ›": "前往%s ›",
 	"Get ready": "准备",
 	"map view": "地图视图",
 	"command card": "命令面板",

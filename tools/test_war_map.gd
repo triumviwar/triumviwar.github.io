@@ -273,20 +273,24 @@ func _ui() -> void:
 	await process_frame
 	wm.tap(wm.pin_screen(WarMapData.pin_of("a03_plateau")))
 	await process_frame
+	check("another storyline's seal (the plateau, from the King's map): GO TO its hub, no BRIEFING",
+		_find("Card_OtherHub") != null and _find("Card_Briefing") == null and _find("CardOtherLine") != null)
+	wm.tap(wm.pin_screen(WarMapData.pin_of("a01_presses")))
+	await process_frame
 	var br: Button = _find("Card_Briefing")
-	check("the plateau's seal: open, with BRIEFING and CO-OP / VERSUS", br != null and _find("Card_Modes") != null)
+	check("the King's own open seal (Lyon): BRIEFING", br != null)
 	if br == null:
 		return
 	br.pressed.emit()
 	await process_frame
-	check("BRIEFING from the map: the mission's briefing, its line's hub behind", _find("Briefing_Start") != null and CampaignMenu.line == "naturalist" and CampaignMenu.pick == "a03_plateau")
+	check("BRIEFING from the map: the mission's briefing, its line's hub behind", _find("Briefing_Start") != null and CampaignMenu.line == "prologue" and CampaignMenu.pick == "a01_presses")
 	_press_back()
 	await process_frame
 	await process_frame
-	check("BACK from the briefing: the map again, the pin still picked", _wm() != null and CampaignMenu.map_pick == "a03_plateau" and (_find("WarCard") as Control).visible)
+	check("BACK from the briefing: the map again, the pin still picked", _wm() != null and CampaignMenu.map_pick == "a01_presses" and (_find("WarCard") as Control).visible)
 	(_find("WarMap_List") as Button).pressed.emit()
 	await process_frame
-	check("LIST: the war table, with WAR MAP back", _find("Mission_a03_plateau") != null and _find("WarTable_Map") != null)
+	check("LIST: the war table, with WAR MAP back", _find("Mission_a01_presses") != null and _find("WarTable_Map") != null)
 	(_find("WarTable_Map") as Button).pressed.emit()
 	await process_frame
 	check("WAR MAP from the war table", _wm() != null)

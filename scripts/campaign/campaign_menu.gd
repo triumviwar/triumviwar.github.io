@@ -1456,7 +1456,30 @@ static func _pin_card(main: Node, card: PanelContainer, mid: String, stt: Dictio
 	if not pc:
 		bv.custom_minimum_size.x = 260
 	outer.add_child(bv)
-	if state in ["open", "done"] and built:
+	# ANOTHER STORYLINE'S PIN (owner 2026-12-10): seen on every hub's map, but played from its own hub: the card
+	# offers the way there instead of the briefing (the crossings, line "all", play from any hub)
+	var pin_line := String(pn.get("line", ""))
+	var here := "crown" if map_home in ["prologue", ""] else map_home
+	if built and pin_line != "all" and pin_line != "" and pin_line != here:
+		var osl := Campaign.storyline_of(mid)
+		var other := _wrap(Loc.t("This belongs to the story of %s. Go to its hub to play it.") % Loc.t(String(osl.get("title", ""))), 16 if pc else 18, UiStyle.TRIM)
+		other.name = "CardOtherLine"
+		other.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+		v.add_child(other)
+		var hb: Button = main._button(Loc.t("GO TO %s ›") % Loc.t(String(osl.get("title", ""))).to_upper(), func() -> void:
+			map_cam = {}
+			map_pick = ""
+			map_open = false
+			map_home = ""
+			line = String(osl["id"])
+			pick = mid
+			show(main))
+		hb.name = "Card_OtherHub"
+		hb.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+		UiStyle.primary(hb)
+		hb.custom_minimum_size = Vector2(0, 56 if pc else 64)
+		bv.add_child(hb)
+	elif state in ["open", "done"] and built:
 		var sl := Campaign.storyline_of(mid)
 		if MissionSave.has(mid, "auto") or MissionSave.has(mid, "save") or MissionSave.has(mid, "checkpoint"):
 			_save_row(main, bv, mid)      # (the pin's card too: CONTINUE and the rest, player-comforts)
