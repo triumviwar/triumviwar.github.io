@@ -91,6 +91,10 @@ func _play(g: Game, r: MissionRun) -> void:
 	var men: Array = _army(g, r)
 	if men.is_empty():
 		return
+	# THE OWLS FIRST (pilot-fixes): the bomber owls over the fort bombed its magazine (600 hp, ~95 a bomb): the mission was
+	# lost at ~1:57 in every watched run
+	var on_owls := shoot_owls(g, at, men)
+	men = men.filter(func(u): return not on_owls.has(u))
 	var sum := Vector2.ZERO
 	for u in men:
 		sum += u.position
