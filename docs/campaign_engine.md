@@ -611,6 +611,7 @@ counters, `tally` with shares, countdown clocks, `if` by `past` flags and `playi
 | clock `"scale": false` | a countdown the player survives (the night to dawn) is not made longer on EASY nor shorter on HARD (MissionRun.clock_scales already read it) |
 | action `light` (fixed) | a new light now stops the one still on its way (MissionRun._light_tw): before, a slow dusk (240 s) still running kept pulling the colour back while the night came in, so the night never looked dark |
 | roles `ruggieri_general`, `tomasz_vicar`, `hollins_sergeant`, `fort_commander`, `sertanejo` | Rebels.ROLES (stand-ins: Act 1's Ruggieri, Tomasz and volunteer art; a plain Officer; Nazaré's villagers) |
+| `{"give": {"team", "powder_to": n}}` (d09-owls) | sets that team's powder bank to n (never below 0): d09's magazine lost on EASY / NORMAL takes the army's powder with it |
 
 Everything else in Between Two Fires is built from keys already there: more than two sides (a07), THE VERSUS PICK, a
 mid-match `show` with if-lines, `choice` with `"default": "random"` (no canon: the match's seed picks when nobody answers),

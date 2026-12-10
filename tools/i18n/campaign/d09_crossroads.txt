@@ -36,9 +36,21 @@ es Las caballerizas del fuerte
 pt A paliçada do Forte Constantino
 es La empalizada del Fuerte Constantino
 
-> Fort Constantine's magazine must stand.
-pt O paiol do Forte Constantino tem de ficar de pé.
-es El polvorín del Fuerte Constantino debe seguir en pie.
+> Fort Constantine's magazine, the army's powder store, must stand: if it goes up, the mission is lost.
+pt O paiol do Forte Constantino, o armazém de pólvora do exército, tem de ficar de pé: se explodir, a missão está perdida.
+es El polvorín del Fuerte Constantino, el almacén de pólvora del ejército, debe seguir en pie: si estalla, la misión está perdida.
+
+> Keep Fort Constantine's magazine standing: it is the army's powder store. If it goes up, your powder goes with it.
+pt Mantenha de pé o paiol do Forte Constantino: é o armazém de pólvora do exército. Se explodir, a sua pólvora vai com ele.
+es Mantén en pie el polvorín del Fuerte Constantino: es el almacén de pólvora del ejército. Si estalla, tu pólvora se va con él.
+
+> NO POWDER STORE: the magazine is gone and the army's powder with it. Muskets and cannon fire only the shots they carry. Keep them close to a Powder Wagon to refill: the reserve wagons come out by the chapel. Hold the fort: if the enemy fill it with none of your men inside, it falls.
+pt SEM ARMAZÉM DE PÓLVORA: o paiol foi-se e a pólvora do exército com ele. Mosquetes e canhões disparam só os tiros que levam. Mantenha-os perto de uma Carroça de Pólvora para reabastecer: as carroças de reserva saem junto à capela. Segure o forte: se o inimigo o encher sem nenhum dos seus homens lá dentro, ele cai.
+es SIN ALMACÉN DE PÓLVORA: el polvorín se ha perdido y la pólvora del ejército con él. Mosquetes y cañones disparan solo los tiros que llevan. Mantenlos cerca de un Carro de Pólvora para recargar: los carros de reserva salen junto a la capilla. Defiende el fuerte: si el enemigo lo llena sin ninguno de tus hombres dentro, cae.
+
+> The magazine is gone: refill from the Powder Wagons.
+pt O paiol foi-se: reabasteça nas Carroças de Pólvora.
+es El polvorín se ha perdido: recarga en los Carros de Pólvora.
 
 > THE ROAD: march the army west along the road to Fort Constantine on the São Francisco. There is no Mill on the road: your powder is in the two wagons.
 pt A ESTRADA: leve o exército para oeste pela estrada até ao Forte Constantino, no São Francisco. Não há Moinho na estrada: a sua pólvora vai nas duas carroças.
@@ -60,9 +72,13 @@ es EL PUEBLO DEL CAMINO: la gente de las dos aldeas se une a la columna cuando l
 pt Os aldeões seguem o Padre Tomasz: no forte {in_fort} de {people_n}.
 es Los aldeanos siguen al Padre Tomasz: en el fuerte {in_fort} de {people_n}.
 
-> Shoot down the brass owls before they reach the powder wagons.
-pt Abata as corujas de latão antes que cheguem às carroças de pólvora.
-es Derriba a los búhos de latón antes de que lleguen a los carros de pólvora.
+> THE OWLS: brass owls are bombers. They fly to the fort and bomb its magazine, the army's powder store. Musketeers and cannon firing canister can shoot them down: meet them before they get there.
+pt AS CORUJAS: as corujas de latão são bombardeiros. Voam até ao forte e bombardeiam o paiol, o armazém de pólvora do exército. Mosqueteiros e canhões com metralha podem abatê-las: vá ao seu encontro antes que lá cheguem.
+es LOS BÚHOS: los búhos de latón son bombarderos. Vuelan al fuerte y bombardean su polvorín, el almacén de pólvora del ejército. Mosqueteros y cañones con metralla pueden derribarlos: sal a su encuentro antes de que lleguen.
+
+> Shoot down the brass owls before they bomb the fort's magazine (muskets, cannon on canister).
+pt Abata as corujas de latão antes que bombardeiem o paiol do forte (mosquetes, canhões com metralha).
+es Derriba a los búhos de latón antes de que bombardeen el polvorín del fuerte (mosquetes, cañones con metralla).
 
 > THE FORT: drive both off: the creatures at the north gate, the machines at the south gate. Split your guns. Round the fort: {siege_left}.
 pt O FORTE: afaste os dois: as criaturas no portão norte, as máquinas no portão sul. Divida os canhões. À volta do forte: {siege_left}.
@@ -284,13 +300,21 @@ es ¿Máquinas, Padre? ¿Tan al norte?
 pt Tão longe de tudo, Sargento.
 es Tan lejos de todo, Sargento.
 
-> Two brass owls drop out of the sky on the powder wagons. Shoot them down before they reach them.
-pt Duas corujas de latão caem do céu sobre as carroças de pólvora. Abata-as antes que lá cheguem.
-es Dos búhos de latón caen del cielo sobre los carros de pólvora. Derríbalos antes de que lleguen.
+> Two brass owls take off over the southern scrub. They are bombers, flying for the fort's magazine, the army's powder store. Muskets and cannon firing canister can bring them down.
+pt Duas corujas de latão levantam voo sobre o mato do sul. São bombardeiros e voam para o paiol do forte, o armazém de pólvora do exército. Mosquetes e canhões com metralha podem abatê-las.
+es Dos búhos de latón alzan el vuelo sobre el matorral del sur. Son bombarderos y vuelan hacia el polvorín del fuerte, el almacén de pólvora del ejército. Mosquetes y cañones con metralla pueden derribarlos.
 
-> The wagons! Muskets up, at the owls!
-pt As carroças! Mosquetes para cima, às corujas!
-es ¡Los carros! ¡Mosquetes arriba, a los búhos!
+> Owls, going for the magazine! Dragoons, ride for the fort and shoot them down!
+pt Corujas, a caminho do paiol! Dragões, galopem para o forte e abatam-nas!
+es ¡Búhos, camino del polvorín! ¡Dragones, galopad al fuerte y derribadlos!
+
+> The owls are over the fort. Every musket at them, now.
+pt As corujas estão sobre o forte. Todos os mosquetes contra elas, já.
+es Los búhos están sobre el fuerte. Todos los mosquetes contra ellos, ya.
+
+> Brass owls take off over the south ford, flying for the magazine. Shoot them down before they reach it.
+pt Corujas de latão levantam voo sobre o vau do sul, a caminho do paiol. Abata-as antes que lá cheguem.
+es Búhos de latón alzan el vuelo sobre el vado del sur, camino del polvorín. Derríbalos antes de que lleguen.
 
 > The owls are down.
 pt As corujas caíram.
@@ -491,6 +515,26 @@ es Levantad las tiendas. Marchamos a mediodía.
 > The magazine goes up. Fort Constantine burns.
 pt O paiol explode. O Forte Constantino arde.
 es El polvorín estalla. El Fuerte Constantino arde.
+
+> The magazine goes up, and the army's powder with it. Your men fire only the shots they carry now, and the Barracks has none to give.
+pt O paiol explode, e a pólvora do exército com ele. Os seus homens disparam agora só os tiros que levam, e o Quartel não tem nenhuma para dar.
+es El polvorín estalla, y la pólvora del ejército con él. Tus hombres disparan ahora solo los tiros que llevan, y el Cuartel no tiene ninguna que dar.
+
+> Keep the men by the powder wagons. Major, the reserve kegs, where are they?
+pt Mantenham os homens junto às carroças de pólvora. Major, os barris de reserva, onde estão?
+es Mantened a los hombres junto a los carros de pólvora. Mayor, los barriles de reserva, ¿dónde están?
+
+> In the chapel's crypt, General. We are loading a wagon now.
+pt Na cripta da capela, General. Estamos a carregar uma carroça.
+es En la cripta de la capilla, General. Estamos cargando un carro.
+
+> The enemy fill Fort Constantine, and none of your men are left inside. The fort is lost.
+pt O inimigo enche o Forte Constantino, e nenhum dos seus homens ficou lá dentro. O forte está perdido.
+es El enemigo llena el Fuerte Constantino, y no queda dentro ninguno de tus hombres. El fuerte está perdido.
+
+> A powder wagon from the crypt stands by the chapel. Men within three tiles of it refill.
+pt Uma carroça de pólvora da cripta está junto à capela. Os homens a três casas dela reabastecem.
+es Un carro de pólvora de la cripta está junto a la capilla. Los hombres a tres casillas de él recargan.
 
 > I am hit. Keep them walking, Sergeant.
 pt Fui atingido. Mantenha-os a andar, Sargento.

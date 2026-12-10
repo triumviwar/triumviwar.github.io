@@ -24,9 +24,6 @@ de Die Pferdekoppeln des Forts
 > Fort Constantine's palisade
 de Die Palisade von Fort Konstantin
 
-> Fort Constantine's magazine must stand.
-de Das Magazin von Fort Konstantin muss stehen bleiben.
-
 > THE ROAD: march the army west along the road to Fort Constantine on the São Francisco. There is no Mill on the road: your powder is in the two wagons.
 de DIE STRASSE: Marschiere mit der Armee die Straße nach Westen zu Fort Konstantin am São Francisco. Auf der Straße gibt es keine Mühle: Dein Pulver ist in den zwei Wagen.
 
@@ -41,9 +38,6 @@ de DIE LEUTE DER STRASSE: Die Leute der beiden Dörfer schließen sich der Kolon
 
 > The villagers follow Father Tomasz: in the fort {in_fort} of {people_n}.
 de Die Dorfbewohner folgen Pater Tomasz: im Fort {in_fort} von {people_n}.
-
-> Shoot down the brass owls before they reach the powder wagons.
-de Schieß die Messingeulen ab, bevor sie die Pulverwagen erreichen.
 
 > THE FORT: drive both off: the creatures at the north gate, the machines at the south gate. Split your guns. Round the fort: {siege_left}.
 de DAS FORT: Vertreibe beide: die Kreaturen am Nordtor, die Maschinen am Südtor. Teile deine Kanonen auf. Rund um das Fort: {siege_left}.
@@ -209,12 +203,6 @@ de Maschinen, Pater? So weit im Norden?
 
 > This far from anywhere, Sergeant.
 de So weit weg von allem, Feldwebel.
-
-> Two brass owls drop out of the sky on the powder wagons. Shoot them down before they reach them.
-de Zwei Messingeulen stürzen sich vom Himmel auf die Pulverwagen. Schieß sie ab, bevor sie sie erreichen.
-
-> The wagons! Muskets up, at the owls!
-de Die Wagen! Musketen hoch, auf die Eulen!
 
 > The owls are down.
 de Die Eulen sind unten.
@@ -557,4 +545,50 @@ de Ruggieris Reiter kam mit der Nachricht die Flüsse herauf: Die Armee kommt na
 
 > Ruggieri's rider came up the rivers with the word: the army has gone south first. I am to hold the Barra a year more, with what I have.
 de Ruggieris Reiter kam mit der Nachricht die Flüsse herauf: Die Armee ist zuerst nach Süden gezogen. Ich soll die Barra noch ein Jahr halten, mit dem, was ich habe.
+
+# d09-owls (2026-12-10): the owls as bombers, the magazine by the difficulty
+> Fort Constantine's magazine, the army's powder store, must stand: if it goes up, the mission is lost.
+de Das Magazin von Fort Konstantin, das Pulverlager der Armee, muss stehen bleiben: fliegt es in die Luft, ist die Mission verloren.
+
+> Keep Fort Constantine's magazine standing: it is the army's powder store. If it goes up, your powder goes with it.
+de Halte das Magazin von Fort Konstantin stehend: Es ist das Pulverlager der Armee. Fliegt es in die Luft, ist dein Pulver mit ihm fort.
+
+> NO POWDER STORE: the magazine is gone and the army's powder with it. Muskets and cannon fire only the shots they carry. Keep them close to a Powder Wagon to refill: the reserve wagons come out by the chapel. Hold the fort: if the enemy fill it with none of your men inside, it falls.
+de KEIN PULVERLAGER: Das Magazin ist verloren und das Pulver der Armee mit ihm. Musketen und Kanonen feuern nur noch die Schüsse, die sie bei sich tragen. Halte sie nahe an einem Pulverwagen, um nachzuladen: Die Reservewagen kommen bei der Kapelle heraus. Halte das Fort: Füllt der Feind es, ohne dass einer deiner Männer drinnen ist, fällt es.
+
+> The enemy fill Fort Constantine, and none of your men are left inside. The fort is lost.
+de Der Feind füllt Fort Konstantin, und keiner deiner Männer ist mehr drinnen. Das Fort ist verloren.
+
+> The magazine is gone: refill from the Powder Wagons.
+de Das Magazin ist verloren: Lade an den Pulverwagen nach.
+
+> THE OWLS: brass owls are bombers. They fly to the fort and bomb its magazine, the army's powder store. Musketeers and cannon firing canister can shoot them down: meet them before they get there.
+de DIE EULEN: Messingeulen sind Bomber. Sie fliegen zum Fort und bombardieren sein Magazin, das Pulverlager der Armee. Musketiere und Kanonen mit Kartätschen können sie abschießen: Fang sie ab, bevor sie dort ankommen.
+
+> Shoot down the brass owls before they bomb the fort's magazine (muskets, cannon on canister).
+de Schieß die Messingeulen ab, bevor sie das Magazin des Forts bombardieren (Musketen, Kanonen mit Kartätschen).
+
+> Two brass owls take off over the southern scrub. They are bombers, flying for the fort's magazine, the army's powder store. Muskets and cannon firing canister can bring them down.
+de Zwei Messingeulen steigen über dem südlichen Buschland auf. Es sind Bomber, unterwegs zum Magazin des Forts, dem Pulverlager der Armee. Musketen und Kanonen mit Kartätschen können sie herunterholen.
+
+> Owls, going for the magazine! Dragoons, ride for the fort and shoot them down!
+de Eulen, auf dem Weg zum Magazin! Dragoner, reitet zum Fort und schießt sie ab!
+
+> The owls are over the fort. Every musket at them, now.
+de Die Eulen sind über dem Fort. Jede Muskete auf sie, sofort.
+
+> Brass owls take off over the south ford, flying for the magazine. Shoot them down before they reach it.
+de Messingeulen steigen über der Südfurt auf, unterwegs zum Magazin. Schieß sie ab, bevor sie es erreichen.
+
+> The magazine goes up, and the army's powder with it. Your men fire only the shots they carry now, and the Barracks has none to give.
+de Das Magazin fliegt in die Luft und mit ihm das Pulver der Armee. Deine Männer feuern jetzt nur noch die Schüsse, die sie tragen, und die Kaserne hat keine mehr zu vergeben.
+
+> Keep the men by the powder wagons. Major, the reserve kegs, where are they?
+de Haltet die Männer bei den Pulverwagen. Major, die Reservefässer, wo sind sie?
+
+> In the chapel's crypt, General. We are loading a wagon now.
+de In der Krypta der Kapelle, General. Wir beladen gerade einen Wagen.
+
+> A powder wagon from the crypt stands by the chapel. Men within three tiles of it refill.
+de Ein Pulverwagen aus der Krypta steht bei der Kapelle. Männer bis drei Felder um ihn laden nach.
 

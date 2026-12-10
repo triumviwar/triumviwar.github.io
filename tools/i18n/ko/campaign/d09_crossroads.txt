@@ -24,9 +24,6 @@ ko 요새 마구간
 > Fort Constantine's palisade
 ko 콘스탄티누스 요새의 목책
 
-> Fort Constantine's magazine must stand.
-ko 콘스탄티누스 요새의 탄약고는 버텨야 합니다.
-
 > THE ROAD: march the army west along the road to Fort Constantine on the São Francisco. There is no Mill on the road: your powder is in the two wagons.
 ko 행군로: 군대를 이끌고 길을 따라 서쪽, 상프란시스쿠강의 콘스탄티누스 요새로 행군하십시오. 길에는 방앗간이 없습니다: 화약은 마차 두 대에 실려 있습니다.
 
@@ -41,9 +38,6 @@ ko 길 위의 사람들: 병사들이 두 마을에 닿으면 주민들이 종�
 
 > The villagers follow Father Tomasz: in the fort {in_fort} of {people_n}.
 ko 마을 사람들이 토마시 신부를 따릅니다: 요새 안 {in_fort}/{people_n}명.
-
-> Shoot down the brass owls before they reach the powder wagons.
-ko 황동 올빼미가 화약 마차에 닿기 전에 격추하십시오.
 
 > THE FORT: drive both off: the creatures at the north gate, the machines at the south gate. Split your guns. Round the fort: {siege_left}.
 ko 요새: 둘 다 몰아내십시오. 북문에는 생물, 남문에는 기계입니다. 포를 나누어 배치하십시오. 요새 주변: {siege_left}.
@@ -209,12 +203,6 @@ ko 기계라고요, 신부님? 이렇게 북쪽까지요?
 
 > This far from anywhere, Sergeant.
 ko 어디에서든 이렇게 멀리까지요, 중사.
-
-> Two brass owls drop out of the sky on the powder wagons. Shoot them down before they reach them.
-ko 황동 올빼미 두 마리가 하늘에서 화약 마차로 내리꽂힙니다. 닿기 전에 격추하십시오.
-
-> The wagons! Muskets up, at the owls!
-ko 마차다! 머스킷 들어, 올빼미를 쏴라!
 
 > The owls are down.
 ko 올빼미를 격추했습니다.
@@ -557,3 +545,50 @@ ko 루지에리의 전령이 강을 거슬러 소식을 가져왔습니다. 군�
 
 > Ruggieri's rider came up the rivers with the word: the army has gone south first. I am to hold the Barra a year more, with what I have.
 ko 루지에리의 전령이 강을 거슬러 소식을 가져왔습니다. 군대가 먼저 남쪽으로 갔다고. 저는 가진 것만으로 바하를 한 해 더 지켜야 합니다.
+
+# d09-owls (2026-12-10): the owls as bombers, the magazine by the difficulty
+> Fort Constantine's magazine, the army's powder store, must stand: if it goes up, the mission is lost.
+ko 콘스탄티누스 요새의 탄약고는 군의 화약 저장소입니다. 버텨야 합니다. 터지면 임무는 실패합니다.
+
+> Keep Fort Constantine's magazine standing: it is the army's powder store. If it goes up, your powder goes with it.
+ko 콘스탄티누스 요새의 탄약고를 지키십시오. 군의 화약 저장소입니다. 터지면 화약도 함께 사라집니다.
+
+> NO POWDER STORE: the magazine is gone and the army's powder with it. Muskets and cannon fire only the shots they carry. Keep them close to a Powder Wagon to refill: the reserve wagons come out by the chapel. Hold the fort: if the enemy fill it with none of your men inside, it falls.
+ko 화약 저장소 없음: 탄약고를 잃었고 군의 화약도 함께 사라졌습니다. 머스킷과 대포는 지니고 있는 탄만 쏠 수 있습니다. 보급받도록 화약 마차 가까이에 두십시오. 예비 마차는 예배당 옆에서 나옵니다. 요새를 지키십시오. 아군이 하나도 없는 요새를 적이 채우면 요새는 함락됩니다.
+
+> The enemy fill Fort Constantine, and none of your men are left inside. The fort is lost.
+ko 적이 콘스탄티누스 요새를 채웠고, 안에 남은 아군이 없습니다. 요새를 잃었습니다.
+
+> The magazine is gone: refill from the Powder Wagons.
+ko 탄약고를 잃었습니다. 화약 마차에서 보급받으십시오.
+
+> THE OWLS: brass owls are bombers. They fly to the fort and bomb its magazine, the army's powder store. Musketeers and cannon firing canister can shoot them down: meet them before they get there.
+ko 올빼미: 황동 올빼미는 폭격기입니다. 요새로 날아가 군의 화약 저장소인 탄약고를 폭격합니다. 머스킷병과 산탄을 쏘는 대포로 격추할 수 있습니다. 도착하기 전에 맞서십시오.
+
+> Shoot down the brass owls before they bomb the fort's magazine (muskets, cannon on canister).
+ko 황동 올빼미가 요새의 탄약고를 폭격하기 전에 격추하십시오 (머스킷, 산탄 대포).
+
+> Two brass owls take off over the southern scrub. They are bombers, flying for the fort's magazine, the army's powder store. Muskets and cannon firing canister can bring them down.
+ko 황동 올빼미 두 마리가 남쪽 덤불 위로 날아오릅니다. 폭격기이며, 군의 화약 저장소인 요새의 탄약고로 향합니다. 머스킷과 산탄 대포로 떨어뜨릴 수 있습니다.
+
+> Owls, going for the magazine! Dragoons, ride for the fort and shoot them down!
+ko 올빼미가 탄약고로 간다! 용기병, 요새로 달려가 격추하라!
+
+> The owls are over the fort. Every musket at them, now.
+ko 올빼미가 요새 위에 있다. 모든 머스킷을 저쪽으로, 지금.
+
+> Brass owls take off over the south ford, flying for the magazine. Shoot them down before they reach it.
+ko 황동 올빼미가 남쪽 여울 위로 날아올라 탄약고로 향합니다. 닿기 전에 격추하십시오.
+
+> The magazine goes up, and the army's powder with it. Your men fire only the shots they carry now, and the Barracks has none to give.
+ko 탄약고가 터지고 군의 화약도 함께 사라집니다. 이제 병사들은 지니고 있는 탄만 쏠 수 있고, 병영에도 내줄 화약이 없습니다.
+
+> Keep the men by the powder wagons. Major, the reserve kegs, where are they?
+ko 병사들을 화약 마차 곁에 두어라. 소령, 예비 화약통은 어디 있나?
+
+> In the chapel's crypt, General. We are loading a wagon now.
+ko 예배당 지하 묘소에 있습니다, 장군님. 지금 마차에 싣고 있습니다.
+
+> A powder wagon from the crypt stands by the chapel. Men within three tiles of it refill.
+ko 지하 묘소에서 나온 화약 마차가 예배당 옆에 있습니다. 세 칸 안의 병사들이 보급받습니다.
+

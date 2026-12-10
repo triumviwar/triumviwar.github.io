@@ -24,9 +24,6 @@ ja 砦の馬繋ぎ場
 > Fort Constantine's palisade
 ja コンスタンティヌス砦の木柵
 
-> Fort Constantine's magazine must stand.
-ja コンスタンティヌス砦の弾薬庫を守らなければなりません。
-
 > THE ROAD: march the army west along the road to Fort Constantine on the São Francisco. There is no Mill on the road: your powder is in the two wagons.
 ja 街道：軍を率いて街道を西へ進み、サン・フランシスコ川のコンスタンティヌス砦へ向かいます。街道に火薬工場はありません：火薬は2台の馬車にあります。
 
@@ -41,9 +38,6 @@ ja 街道の人々：二つの村の人々は、兵がたどり着くと隊列�
 
 > The villagers follow Father Tomasz: in the fort {in_fort} of {people_n}.
 ja 村人はトマシュ神父について来る：砦に入ったのは{people_n}人中{in_fort}人。
-
-> Shoot down the brass owls before they reach the powder wagons.
-ja 真鍮のフクロウが火薬馬車に届く前に撃ち落とす。
 
 > THE FORT: drive both off: the creatures at the north gate, the machines at the south gate. Split your guns. Round the fort: {siege_left}.
 ja 砦：両方を追い払います：北門の怪物と南門の機械です。砲を分けましょう。砦の周囲：{siege_left}。
@@ -209,12 +203,6 @@ ja 機械ですか、神父様？こんな北まで？
 
 > This far from anywhere, Sergeant.
 ja どこからも遠いこんな所まで、軍曹。
-
-> Two brass owls drop out of the sky on the powder wagons. Shoot them down before they reach them.
-ja 2羽の真鍮のフクロウが空から火薬馬車へ急降下してくる。届く前に撃ち落とせ。
-
-> The wagons! Muskets up, at the owls!
-ja 馬車が！マスケット構え、フクロウを狙え！
 
 > The owls are down.
 ja フクロウは撃ち落とされた。
@@ -557,3 +545,50 @@ ja ルッジェーリの騎手が知らせを持って川をさかのぼって�
 
 > Ruggieri's rider came up the rivers with the word: the army has gone south first. I am to hold the Barra a year more, with what I have.
 ja ルッジェーリの騎手が知らせを持って川をさかのぼってきた：軍は先に南へ向かった。手元にあるものでもう一年、バーハを守らねばならない。
+
+# d09-owls (2026-12-10): the owls as bombers, the magazine by the difficulty
+> Fort Constantine's magazine, the army's powder store, must stand: if it goes up, the mission is lost.
+ja コンスタンティヌス砦の弾薬庫は軍の火薬の貯蔵所です。守り抜いてください。吹き飛べば任務は失敗です。
+
+> Keep Fort Constantine's magazine standing: it is the army's powder store. If it goes up, your powder goes with it.
+ja コンスタンティヌス砦の弾薬庫を守ってください。軍の火薬の貯蔵所です。吹き飛べば、火薬も一緒に失われます。
+
+> NO POWDER STORE: the magazine is gone and the army's powder with it. Muskets and cannon fire only the shots they carry. Keep them close to a Powder Wagon to refill: the reserve wagons come out by the chapel. Hold the fort: if the enemy fill it with none of your men inside, it falls.
+ja 火薬の貯蔵なし：弾薬庫は失われ、軍の火薬も共に消えた。マスケットと大砲は手持ちの弾しか撃てない。補給のために火薬馬車のそばに置いておけ。予備の馬車は礼拝堂のそばに出てくる。砦を守れ。味方が一人もいない砦に敵が満ちれば、砦は落ちる。
+
+> The enemy fill Fort Constantine, and none of your men are left inside. The fort is lost.
+ja 敵がコンスタンティヌス砦を埋め尽くし、中に味方は一人も残っていない。砦は失われた。
+
+> The magazine is gone: refill from the Powder Wagons.
+ja 弾薬庫は失われた。火薬馬車で補給せよ。
+
+> THE OWLS: brass owls are bombers. They fly to the fort and bomb its magazine, the army's powder store. Musketeers and cannon firing canister can shoot them down: meet them before they get there.
+ja フクロウ：真鍮のフクロウは爆撃機だ。砦へ飛んでいき、軍の火薬の貯蔵所である弾薬庫を爆撃する。マスケット兵とぶどう弾を撃つ大砲なら撃ち落とせる。たどり着く前に迎え撃て。
+
+> Shoot down the brass owls before they bomb the fort's magazine (muskets, cannon on canister).
+ja 真鍮のフクロウが砦の弾薬庫を爆撃する前に撃ち落とせ（マスケット、ぶどう弾の大砲）。
+
+> Two brass owls take off over the southern scrub. They are bombers, flying for the fort's magazine, the army's powder store. Muskets and cannon firing canister can bring them down.
+ja 2羽の真鍮のフクロウが南の藪の上から飛び立つ。爆撃機で、軍の火薬の貯蔵所である砦の弾薬庫を目指している。マスケットとぶどう弾の大砲なら撃ち落とせる。
+
+> Owls, going for the magazine! Dragoons, ride for the fort and shoot them down!
+ja フクロウが弾薬庫へ向かっている！竜騎兵、砦へ急げ、撃ち落とせ！
+
+> The owls are over the fort. Every musket at them, now.
+ja フクロウが砦の上空にいる。マスケットを全部そちらへ、今すぐ。
+
+> Brass owls take off over the south ford, flying for the magazine. Shoot them down before they reach it.
+ja 真鍮のフクロウが南の浅瀬の上から飛び立ち、弾薬庫を目指している。たどり着く前に撃ち落とせ。
+
+> The magazine goes up, and the army's powder with it. Your men fire only the shots they carry now, and the Barracks has none to give.
+ja 弾薬庫が吹き飛び、軍の火薬も共に消えた。兵は今や手持ちの弾しか撃てず、兵舎にも渡す火薬はない。
+
+> Keep the men by the powder wagons. Major, the reserve kegs, where are they?
+ja 兵を火薬馬車のそばに置け。少佐、予備の樽はどこだ？
+
+> In the chapel's crypt, General. We are loading a wagon now.
+ja 礼拝堂の地下納骨堂です、将軍。今、馬車に積んでいます。
+
+> A powder wagon from the crypt stands by the chapel. Men within three tiles of it refill.
+ja 地下納骨堂から出した火薬馬車が礼拝堂のそばにある。3マス以内の兵は補給できる。
+

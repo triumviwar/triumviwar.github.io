@@ -24,9 +24,6 @@ zh 要塞马厩
 > Fort Constantine's palisade
 zh 君士坦丁堡垒的木栅
 
-> Fort Constantine's magazine must stand.
-zh 君士坦丁堡垒的弹药库必须屹立不倒。
-
 > THE ROAD: march the army west along the road to Fort Constantine on the São Francisco. There is no Mill on the road: your powder is in the two wagons.
 zh 行军：率军沿大路向西，前往圣弗朗西斯科河畔的君士坦丁堡垒。路上没有火药磨坊：你的火药都在两辆车上。
 
@@ -41,9 +38,6 @@ zh 沿途百姓：你的士兵到达两个村庄后，村民会加入队伍并�
 
 > The villagers follow Father Tomasz: in the fort {in_fort} of {people_n}.
 zh 村民跟随托马什神父：已入要塞 {in_fort} / {people_n}。
-
-> Shoot down the brass owls before they reach the powder wagons.
-zh 在黄铜猫头鹰飞到火药车之前把它们击落。
 
 > THE FORT: drive both off: the creatures at the north gate, the machines at the south gate. Split your guns. Round the fort: {siege_left}.
 zh 要塞：把两方都击退：北栅门是生物，南栅门是机器。分开你的炮。要塞周围：{siege_left}。
@@ -209,12 +203,6 @@ zh 机器，神父？跑到这么北边来了？
 
 > This far from anywhere, Sergeant.
 zh 跑到这么荒僻的地方来了，中士。
-
-> Two brass owls drop out of the sky on the powder wagons. Shoot them down before they reach them.
-zh 两只黄铜猫头鹰从空中俯冲向火药车。在它们扑到之前把它们打下来。
-
-> The wagons! Muskets up, at the owls!
-zh 火药车！举枪，打猫头鹰！
 
 > The owls are down.
 zh 猫头鹰被打下来了。
@@ -557,3 +545,50 @@ zh 鲁杰里的骑手溯河而上带来消息：大军正向北进发。我守�
 
 > Ruggieri's rider came up the rivers with the word: the army has gone south first. I am to hold the Barra a year more, with what I have.
 zh 鲁杰里的骑手溯河而上带来消息：大军先去了南方。我得用手头这点人马，再守河口镇一年。
+
+# d09-owls (2026-12-10): the owls as bombers, the magazine by the difficulty
+> Fort Constantine's magazine, the army's powder store, must stand: if it goes up, the mission is lost.
+zh 君士坦丁堡垒的弹药库是军队的火药仓库，必须屹立不倒：一旦爆炸，任务失败。
+
+> Keep Fort Constantine's magazine standing: it is the army's powder store. If it goes up, your powder goes with it.
+zh 守住君士坦丁堡垒的弹药库：它是军队的火药仓库。一旦爆炸，你的火药也随之而去。
+
+> NO POWDER STORE: the magazine is gone and the army's powder with it. Muskets and cannon fire only the shots they carry. Keep them close to a Powder Wagon to refill: the reserve wagons come out by the chapel. Hold the fort: if the enemy fill it with none of your men inside, it falls.
+zh 没有火药仓库：弹药库没了，军队的火药也跟着没了。火枪和大炮只能打出身上带的弹药。让他们靠近火药车补给：备用火药车会在礼拜堂旁出来。守住要塞：如果敌人占满要塞而里面没有你的一个人，要塞就会陷落。
+
+> The enemy fill Fort Constantine, and none of your men are left inside. The fort is lost.
+zh 敌人占满了君士坦丁堡垒，里面没有剩下你的一个人。要塞失守了。
+
+> The magazine is gone: refill from the Powder Wagons.
+zh 弹药库没了：在火药车补给。
+
+> THE OWLS: brass owls are bombers. They fly to the fort and bomb its magazine, the army's powder store. Musketeers and cannon firing canister can shoot them down: meet them before they get there.
+zh 猫头鹰：黄铜猫头鹰是轰炸机。它们飞到要塞，轰炸军队的火药仓库，也就是弹药库。火枪手和装霰弹的大炮可以把它们打下来：在它们飞到之前迎击。
+
+> Shoot down the brass owls before they bomb the fort's magazine (muskets, cannon on canister).
+zh 在黄铜猫头鹰轰炸要塞弹药库之前把它们打下来（火枪、装霰弹的大炮）。
+
+> Two brass owls take off over the southern scrub. They are bombers, flying for the fort's magazine, the army's powder store. Muskets and cannon firing canister can bring them down.
+zh 两只黄铜猫头鹰从南边的灌木丛上空起飞。它们是轰炸机，正飞向要塞的弹药库，也就是军队的火药仓库。火枪和装霰弹的大炮能把它们打下来。
+
+> Owls, going for the magazine! Dragoons, ride for the fort and shoot them down!
+zh 猫头鹰冲弹药库去了！龙骑兵，快马赶回要塞，把它们打下来！
+
+> The owls are over the fort. Every musket at them, now.
+zh 猫头鹰在要塞上空。所有火枪对准它们，马上。
+
+> Brass owls take off over the south ford, flying for the magazine. Shoot them down before they reach it.
+zh 黄铜猫头鹰从南边浅滩上空起飞，飞向弹药库。在它们飞到之前打下来。
+
+> The magazine goes up, and the army's powder with it. Your men fire only the shots they carry now, and the Barracks has none to give.
+zh 弹药库爆炸了，军队的火药也跟着没了。你的士兵现在只能打出身上带的弹药，兵营也没有火药可发。
+
+> Keep the men by the powder wagons. Major, the reserve kegs, where are they?
+zh 让士兵守在火药车旁。少校，备用火药桶在哪里？
+
+> In the chapel's crypt, General. We are loading a wagon now.
+zh 在礼拜堂的地下墓室，将军。我们正在装车。
+
+> A powder wagon from the crypt stands by the chapel. Men within three tiles of it refill.
+zh 一辆来自地下墓室的火药车停在礼拜堂旁。三格之内的士兵可以补给。
+

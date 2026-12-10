@@ -9,6 +9,8 @@ const ROAD := [Vector2i(146, 47), Vector2i(136, 45), Vector2i(128, 43), Vector2i
 
 var _wp := 0
 var _trained := 0
+## (the sim's `ignore_owls`: a player who never answers the bomber owls, to see how the magazine's loss plays: d09-owls)
+var ignore_owls := false
 
 
 func _init() -> void:
@@ -93,8 +95,19 @@ func _play(g: Game, r: MissionRun) -> void:
 		return
 	# THE OWLS FIRST (pilot-fixes): the bomber owls over the fort bombed its magazine (600 hp, ~95 a bomb): the mission was
 	# lost at ~1:57 in every watched run
-	var on_owls := shoot_owls(g, at, men)
-	men = men.filter(func(u): return not on_owls.has(u))
+	if not ignore_owls:
+		var on_owls := shoot_owls(g, at, men)
+		# (d09-owls: the owls fly for the magazine, far from the road: the Dragoons ride back to it while any owl is up,
+		# as Ruggieri's line says, and shoot_owls takes them on once they are near)
+		var mags: Array = r.tagged("magazine")
+		if not mags.is_empty() and g.units.any(func(o): return not o.dead and not o.off_field and o.kind == Defs.OWL and g.hostile(o.team, at)):
+			var mp: Vector2 = mags[0].center()
+			for u in men:
+				if u.kind == "dragoon" and not on_owls.has(u):
+					on_owls.append(u)
+					if u.position.distance_to(mp) > 3.0 * Defs.TILE:
+						_go(g, u, mp)
+		men = men.filter(func(u): return not on_owls.has(u))
 	var sum := Vector2.ZERO
 	for u in men:
 		sum += u.position

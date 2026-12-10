@@ -829,6 +829,9 @@ func act(a: Dictionary) -> void:
 				if t >= 0:
 					game.players[t]["gold"] = int(game.players[t]["gold"]) + int(v.get("gold", 0))
 					game.players[t]["res2"] = float(game.players[t]["res2"]) + float(v.get("powder", 0))
+					if v.has("powder_to"):
+						# (d09-owls: "powder_to": n sets the bank: the magazine gone, the army's powder with it)
+						game.players[t]["res2"] = maxf(float(v["powder_to"]), 0.0)
 					if v.has("tension"):
 						game.add_tension(t, float(v["tension"]))
 			"mark":

@@ -81,7 +81,7 @@ NO_AUT = {"not": AUT_P}
 FIRST_BROOD = {"flag": {"first": "brood"}}        # the swarm chosen first: the machines strike the fort tonight
 FIRST_CLOCK = {"flag": {"first": "clockwork"}}    # the city chosen first: the swarm strikes the fort tonight
 NAMED = {"heir": "named"}                         # THE FRAME's listener named (campaign.json "heir"; the owner: unseen)
-ENDED = [{"fired": "the_end"}, {"fired": "lost_mag"}, {"fired": "f_won"}]
+ENDED = [{"fired": "the_end"}, {"fired": "lost_mag"}, {"fired": "f_won"}, {"fired": "overrun"}]
 LIVE = {"not": {"any": ENDED}}
 P1 = {"not": {"fired": "part2"}}
 P2 = {"all": [{"fired": "part2"}, {"not": {"fired": "part3"}}]}
@@ -182,12 +182,28 @@ areas = {k: ([v[0] + E] + v[1:] if v[0] >= 50 else v) for k, v in areas.items()}
 areas["fort_approach"] = [48, 40, 18, 16]      # (the ground before the east gate)
 areas["dry_stretch"] = [58, 44, 16, 10]       # (the long dry stretch between Lagoa Branca and the fort)
 areas["south_dry"] = [60, 66, 12, 8]          # (a dry wash south of it: the machines' second raid)
+areas["crypt"] = [31, 49, 4, 3]               # (by the chapel: the crypt's reserve powder wagons come out here, d09-owls)
 
 # ================================================================== the objectives
 objectives = [
     # ---- the army (the Crown)
-    {"id": "magazine", "side": "crown", "primary": True, "kind": "protect", "tag": "magazine",
-     "text": T("Fort Constantine's magazine must stand.", "O paiol do Forte Constantino tem de ficar de pé.", "El polvorín del Fuerte Constantino debe seguir en pie.")},
+    # THE MAGAZINE (d09-owls, the owner 2026-12-10): on HARD (and in versus, where it is the friend's aim) it must stand: if it
+    # goes up the mission is lost. On EASY and NORMAL it is the army's powder store: lost, the powder is gone (the bank to
+    # 0) and the mission goes on; the wagons refill the men. One of the two is shown (the setup triggers, by difficulty)
+    {"id": "magazine", "side": "crown", "primary": True, "kind": "protect", "tag": "magazine", "hidden": True,
+     "text": T("Fort Constantine's magazine, the army's powder store, must stand: if it goes up, the mission is lost.",
+               "O paiol do Forte Constantino, o armazém de pólvora do exército, tem de ficar de pé: se explodir, a missão está perdida.",
+               "El polvorín del Fuerte Constantino, el almacén de pólvora del ejército, debe seguir en pie: si estalla, la misión está perdida.")},
+    {"id": "magazine_e", "side": "crown", "primary": False, "kind": "protect", "tag": "magazine", "hidden": True,
+     "text": T("Keep Fort Constantine's magazine standing: it is the army's powder store. If it goes up, your powder goes with it.",
+               "Mantenha de pé o paiol do Forte Constantino: é o armazém de pólvora do exército. Se explodir, a sua pólvora vai com ele.",
+               "Mantén en pie el polvorín del Fuerte Constantino: es el almacén de pólvora del ejército. Si estalla, tu pólvora se va con él.")},
+    {"id": "dry", "side": "crown", "primary": False, "kind": "manual", "hidden": True,
+     "text": T("NO POWDER STORE: the magazine is gone and the army's powder with it. Muskets and cannon fire only the shots they carry. Keep them close to a Powder Wagon to refill: the reserve wagons come out by the chapel. Hold the fort: if the enemy fill it with none of your men inside, it falls.",
+               "SEM ARMAZÉM DE PÓLVORA: o paiol foi-se e a pólvora do exército com ele. Mosquetes e canhões disparam só os tiros que levam. Mantenha-os perto de uma Carroça de Pólvora para reabastecer: as carroças de reserva saem junto à capela. Segure o forte: se o inimigo o encher sem nenhum dos seus homens lá dentro, ele cai.",
+               "SIN ALMACÉN DE PÓLVORA: el polvorín se ha perdido y la pólvora del ejército con él. Mosquetes y cañones disparan solo los tiros que llevan. Mantenlos cerca de un Carro de Pólvora para recargar: los carros de reserva salen junto a la capilla. Defiende el fuerte: si el enemigo lo llena sin ninguno de tus hombres dentro, cae."),
+     "phone": T("The magazine is gone: refill from the Powder Wagons.", "O paiol foi-se: reabasteça nas Carroças de Pólvora.",
+                "El polvorín se ha perdido: recarga en los Carros de Pólvora.")},
     {"id": "march", "side": "crown", "primary": True, "kind": "manual",
      "text": T("THE ROAD: march the army west along the road to Fort Constantine on the São Francisco. There is no Mill on the road: your powder is in the two wagons.",
                "A ESTRADA: leve o exército para oeste pela estrada até ao Forte Constantino, no São Francisco. Não há Moinho na estrada: a sua pólvora vai nas duas carroças.",
@@ -203,8 +219,12 @@ objectives = [
      "phone": T("The villagers follow Father Tomasz: in the fort {in_fort} of {people_n}.", "Os aldeões seguem o Padre Tomasz: no forte {in_fort} de {people_n}.",
                 "Los aldeanos siguen al Padre Tomasz: en el fuerte {in_fort} de {people_n}.")},
     {"id": "owls", "side": "crown", "primary": False, "kind": "manual", "hidden": True,
-     "text": T("Shoot down the brass owls before they reach the powder wagons.", "Abata as corujas de latão antes que cheguem às carroças de pólvora.",
-               "Derriba a los búhos de latón antes de que lleguen a los carros de pólvora.")},
+     "text": T("THE OWLS: brass owls are bombers. They fly to the fort and bomb its magazine, the army's powder store. Musketeers and cannon firing canister can shoot them down: meet them before they get there.",
+               "AS CORUJAS: as corujas de latão são bombardeiros. Voam até ao forte e bombardeiam o paiol, o armazém de pólvora do exército. Mosqueteiros e canhões com metralha podem abatê-las: vá ao seu encontro antes que lá cheguem.",
+               "LOS BÚHOS: los búhos de latón son bombarderos. Vuelan al fuerte y bombardean su polvorín, el almacén de pólvora del ejército. Mosqueteros y cañones con metralla pueden derribarlos: sal a su encuentro antes de que lleguen."),
+     "phone": T("Shoot down the brass owls before they bomb the fort's magazine (muskets, cannon on canister).",
+                "Abata as corujas de latão antes que bombardeiem o paiol do forte (mosquetes, canhões com metralha).",
+                "Derriba a los búhos de latón antes de que bombardeen el polvorín del fuerte (mosquetes, cañones con metralla).")},
     {"id": "siege", "side": "crown", "primary": True, "kind": "manual", "hidden": True,
      "text": T("THE FORT: drive both off: the creatures at the north gate, the machines at the south gate. Split your guns. Round the fort: {siege_left}.",
                "O FORTE: afaste os dois: as criaturas no portão norte, as máquinas no portão sul. Divida os canhões. À volta do forte: {siege_left}.",
@@ -409,10 +429,19 @@ line("n_m1", "narrator", "From the south, a column of machines out of the thorns
      "Del sur, una columna de máquinas saliendo de los espinos: Soldados de Cuerda y Saltadores.", CR)
 line("h_m1", "hollins", "Machines, Father? This far north?", "Máquinas, Padre? Tão a norte?", "¿Máquinas, Padre? ¿Tan al norte?", CR)
 line("t_m1", "tomasz", "This far from anywhere, Sergeant.", "Tão longe de tudo, Sargento.", "Tan lejos de todo, Sargento.", CR)
-line("n_owls", "narrator", "Two brass owls drop out of the sky on the powder wagons. Shoot them down before they reach them.",
-     "Duas corujas de latão caem do céu sobre as carroças de pólvora. Abata-as antes que lá cheguem.",
-     "Dos búhos de latón caen del cielo sobre los carros de pólvora. Derríbalos antes de que lleguen.", CR)
-line("r_owls", "ruggieri", "The wagons! Muskets up, at the owls!", "As carroças! Mosquetes para cima, às corujas!", "¡Los carros! ¡Mosquetes arriba, a los búhos!", CR)
+# THE OWLS (d09-owls, the owner 2026-12-10): bombers since the clockwork-rework; said plainly as they take off, with the
+# minimap pinged where they rise and the pointer on them (their flight to the fort is long enough to answer)
+line("n_owls", "narrator", "Two brass owls take off over the southern scrub. They are bombers, flying for the fort's magazine, the army's powder store. Muskets and cannon firing canister can bring them down.",
+     "Duas corujas de latão levantam voo sobre o mato do sul. São bombardeiros e voam para o paiol do forte, o armazém de pólvora do exército. Mosquetes e canhões com metralha podem abatê-las.",
+     "Dos búhos de latón alzan el vuelo sobre el matorral del sur. Son bombarderos y vuelan hacia el polvorín del fuerte, el almacén de pólvora del ejército. Mosquetes y cañones con metralla pueden derribarlos.", CR)
+line("r_owls", "ruggieri", "Owls, going for the magazine! Dragoons, ride for the fort and shoot them down!",
+     "Corujas, a caminho do paiol! Dragões, galopem para o forte e abatam-nas!",
+     "¡Búhos, camino del polvorín! ¡Dragones, galopad al fuerte y derribadlos!", CR)
+line("n_owls_near", "fortn", "The owls are over the fort. Every musket at them, now.", "As corujas estão sobre o forte. Todos os mosquetes contra elas, já.",
+     "Los búhos están sobre el fuerte. Todos los mosquetes contra ellos, ya.", CR)
+line("n_owls_night", "fortn", "Brass owls take off over the south ford, flying for the magazine. Shoot them down before they reach it.",
+     "Corujas de latão levantam voo sobre o vau do sul, a caminho do paiol. Abata-as antes que lá cheguem.",
+     "Búhos de latón alzan el vuelo sobre el vado del sur, camino del polvorín. Derríbalos antes de que lleguen.", CR)
 line("n_owls_down", "narrator", "The owls are down.", "As corujas caíram.", "Los búhos han caído.", CR)
 line("n_r2", "narrator", "Raptors again, between you and the fort, with a big one among them.", "Raptores outra vez, entre si e o forte, com um grande entre eles.",
      "Raptores otra vez, entre tú y el fuerte, con uno grande entre ellos.", CR)
@@ -523,6 +552,21 @@ line("n_night_big", "fortn", "The last of them, and the biggest, before the ligh
 line("n_dawn", "fortn", "Dawn over the São Francisco. The fort stands.", "Amanhece sobre o São Francisco. O forte está de pé.", "Amanece sobre el São Francisco. El fuerte sigue en pie.")
 line("r_dawn", "ruggieri", "Strike the tents. We march at noon.", "Levantem as tendas. Marchamos ao meio-dia.", "Levantad las tiendas. Marchamos a mediodía.", CR)
 line("n_mag_down", "fortn", "The magazine goes up. Fort Constantine burns.", "O paiol explode. O Forte Constantino arde.", "El polvorín estalla. El Fuerte Constantino arde.")
+# (EASY and NORMAL: the magazine lost, the mission goes on without its powder: d09-owls)
+line("n_mag_gone", "fortn", "The magazine goes up, and the army's powder with it. Your men fire only the shots they carry now, and the Barracks has none to give.",
+     "O paiol explode, e a pólvora do exército com ele. Os seus homens disparam agora só os tiros que levam, e o Quartel não tem nenhuma para dar.",
+     "El polvorín estalla, y la pólvora del ejército con él. Tus hombres disparan ahora solo los tiros que llevan, y el Cuartel no tiene ninguna que dar.", CR)
+line("r_mag_gone", "ruggieri", "Keep the men by the powder wagons. Major, the reserve kegs, where are they?",
+     "Mantenham os homens junto às carroças de pólvora. Major, os barris de reserva, onde estão?",
+     "Mantened a los hombres junto a los carros de pólvora. Mayor, los barriles de reserva, ¿dónde están?", CR)
+line("c_mag_gone", "commander", "In the chapel's crypt, General. We are loading a wagon now.", "Na cripta da capela, General. Estamos a carregar uma carroça.",
+     "En la cripta de la capilla, General. Estamos cargando un carro.", CR)
+line("n_overrun", "fortn", "The enemy fill Fort Constantine, and none of your men are left inside. The fort is lost.",
+     "O inimigo enche o Forte Constantino, e nenhum dos seus homens ficou lá dentro. O forte está perdido.",
+     "El enemigo llena el Fuerte Constantino, y no queda dentro ninguno de tus hombres. El fuerte está perdido.", CR)
+line("n_relief", "fortn", "A powder wagon from the crypt stands by the chapel. Men within three tiles of it refill.",
+     "Uma carroça de pólvora da cripta está junto à capela. Os homens a três casas dela reabastecem.",
+     "Un carro de pólvora de la cripta está junto a la capilla. Los hombres a tres casillas de él recargan.", CR)
 line("t_hurt", "tomasz", "I am hit. Keep them walking, Sergeant.", "Fui atingido. Mantenha-os a andar, Sargento.", "Me han dado. Que sigan andando, Sargento.", CR)
 line("r_hurt", "ruggieri", "A scratch. Mind the guns, not me.", "Um arranhão. Cuidem dos canhões, não de mim.", "Un rasguño. Cuidad de los cañones, no de mí.", CR)
 # ---- the versus friend's side (no creature and no machine speaks: the land's narrator)
@@ -692,6 +736,11 @@ def m_wave(wid, when, at, to, base, delay=None, every=None, extra=(), line_ids=N
 
 NORMAL_UP = {"difficulty": ["normal", "hard"]}
 HARD = {"difficulty": ["hard"]}
+EASY_NORMAL = {"difficulty": ["easy", "normal"]}
+VERSUS = {"any": [CRE_P, AUT_P]}
+MAG_UP = {"not": {"dead": "magazine"}}
+MAG_MUST = {"any": [HARD, VERSUS]}             # (the magazine must stand: HARD, and versus where it is the friend's aim)
+RELIEF_FIRST, RELIEF_EVERY, RELIEF_TIMES = 20, 60, 3    # EASY / NORMAL, the magazine lost: a crypt wagon at 0:20, then every minute, three
 
 TR_ = M["triggers"]
 TR_ += [
@@ -703,6 +752,9 @@ TR_ += [
         {"order": {"tag": "people", "do": "hold"}},
         {"clock": {"name": "fort", "secs": FORT_SECS}},
         {"wind": {"team": "automata", "share": 1.0}}]},
+    # THE MAGAZINE's objective by the difficulty (d09-owls): must stand on HARD and in versus; on EASY / NORMAL the powder store
+    {"id": "mag_obj", "when": {"all": [{"time": 0.5}, MAG_MUST]}, "do": [{"objective": {"id": "magazine", "set": "active"}}]},
+    {"id": "mag_obj_e", "when": {"all": [{"time": 0.5}, {"not": MAG_MUST}]}, "do": [{"objective": {"id": "magazine_e", "set": "active"}}]},
     # the versus friend's side: its objective, its first lines (none when nobody plays it)
     {"id": "setup_c", "when": {"all": [{"time": 0.6}, CRE_P]}, "do": [
         {"objective": {"id": "c_raid", "set": "active"}}, {"say": ["sc_1", "sc_other"]}, {"ping": {"area": "fort"}}]
@@ -764,14 +816,21 @@ TR_ += [
     m_wave("m1", {"all": [{"any": [{"near": {"team": "army", "to": "folk_v2", "within": 14}}, {"time": 110}]}, P1, LIVE]}, "south_scrub", "lagoa", 4,
            line_ids=["n_m1"], extra=[("springer", 2, None)]),
     {"id": "m1_vol", "when": {"all": [{"fired": "m1"}, VOL]}, "delay": 3, "do": [{"say": ["h_m1", "t_m1"]}]},
-    # OWLS on the wagons, a little after the machines
-    {"id": "owls", "when": {"all": [{"fired": "m1"}, P1, LIVE, {"count": {"tag": "wagons", "at_least": 1}}]}, "delay": 16, "do": [
-        {"spawn": {"team": "automata", "kind": "ticking_owl", "count": 2, "at": "sky_sw", "tag": "owls", "tags": ["m_wave", "m_all"], "fixed": True}},
+    # THE OWLS, a little after the machines (d09-owls, the owner 2026-12-10): bombers since the clockwork-rework, they fly
+    # for the fort's MAGAZINE. As they take off: said plainly (what they are, where they go, what shoots them down), the
+    # minimap pinged where they rise and at the magazine, the pointer on them. Their flight to the fort is a minute (44 a
+    # second over ~85 tiles): the warning comes well before the first bomb on every difficulty
+    {"id": "owls", "when": {"all": [{"fired": "m1"}, P1, LIVE]}, "delay": 16, "do": [
+        {"spawn": {"team": "automata", "kind": "ticking_owl", "count": 2, "at": "sky_sw", "tag": "owls", "tags": ["m_all"], "fixed": True}},
         {"wind": {"team": "automata", "share": 1.0}},
-        {"say": ["n_owls", "r_owls"]}, {"objective": {"id": "owls", "set": "active"}}, {"ping": {"tag": "wagons"}}]},
+        {"say": ["n_owls", "r_owls"]}, {"objective": {"id": "owls", "set": "active"}}, {"ping": {"area": "sky_sw"}}, {"ping": {"tag": "magazine"}},
+        {"point": {"tag": "owls"}}]},
     {"id": "owls_go", "when": {"all": [{"fired": "owls"}, NO_AUT, {"count": {"tag": "owls", "at_least": 1}}, LIVE]}, "every": 3, "do": [
-        {"order": {"tag": "owls", "do": "hunt", "prey": "wagons", "within": 60}}]},
-    {"id": "owls_down", "when": {"all": [{"fired": "owls"}, {"dead": "owls"}]}, "do": [{"objective": {"id": "owls", "set": "done"}}, {"say": ["n_owls_down"]}]},
+        {"order": {"tag": "owls", "do": "hunt", "prey": "magazine", "within": 200}}]},
+    {"id": "owls_near", "when": {"all": [{"fired": "owls"}, {"near": {"tag": "owls", "to": "magazine", "within": 14}}, LIVE]}, "do": [
+        {"say": ["n_owls_near"]}, {"ping": {"tag": "magazine"}}]},
+    {"id": "owls_down", "when": {"all": [{"fired": "owls"}, {"dead": "owls"}]}, "do": [{"objective": {"id": "owls", "set": "done"}}, {"say": ["n_owls_down"]},
+                                                                                       {"point": {}}]},
     {"id": "wagon_lost", "when": {"all": [{"fired": "setup"}, {"count": {"tag": "wagons", "below": 2}}, P1]}, "do": [{"say": ["n_wagon_lost"]}]},
     # RAID 3: Raptors and a Tyrant Challenger between the army and the fort (as it passes the dry pond, or at 3:10)
     c_wave("r2", {"all": [{"any": [{"count": {"team": "army", "area": "road_west", "at_least": 2}}, {"time": 190}]}, P1, LIVE]}, "west_scrub", "road_west", 5,
@@ -794,7 +853,6 @@ TR_ += [
     {"id": "fort_late", "when": {"all": [{"clock_out": "fort"}, P1, LIVE]}, "do": [{"say": ["n_fort_late"]}]},
     {"id": "part2", "when": {"all": [{"any": [{"count": {"team": "army", "area": "fort_approach", "at_least": 10}}, {"clock_out": "fort"}]}, LIVE]}, "do": [
         {"clock": {"name": "fort", "stop": True}}, {"objective": {"id": "fort_clock", "set": "hidden"}},
-        {"objective": {"id": "owls", "set": "hidden"}},
         {"objective": {"id": "siege", "set": "active"}}, {"objective": {"id": "siege_clock", "set": "active"}},
         {"clock": {"name": "siege", "secs": SIEGE_SECS}},
         {"light": {"to": "dusk", "secs": 240}},
@@ -844,7 +902,8 @@ TR_ += [
         {"objective": {"id": "siege", "set": "hidden"}},
         # (what is left of the siege goes back over the river: the night's attack comes fresh)
         {"remove": {"tag": "c_wave"}}, {"remove": {"tag": "m_wave"}}, {"remove": {"tag": "c_ford"}}, {"remove": {"tag": "m_ford"}},
-        {"remove": {"tag": "sky_c"}}, {"remove": {"tag": "sky_m"}},
+        {"remove": {"tag": "sky_c"}}, {"remove": {"tag": "sky_m"}}, {"remove": {"tag": "owls"}}, {"objective": {"id": "owls", "set": "hidden"}},
+        {"point": {}},
         {"light": {"to": "dusk", "secs": 4}},
         # THE COUNCIL as a mid-match show (solo pauses): the frontier's rider, the city's envoy, the counsel, the King's frame
         {"show": {"pages": [
@@ -898,7 +957,7 @@ TR_ += [
            extra=ex, line_ids=lid)
     for i, (at, base, d, ex, lid) in enumerate([
         ("south_out", 6, 6, [("springer", 2, None)], None),
-        ("south_ford", 5, 34, [("netter", 2, None), ("ticking_owl", 2, NORMAL_UP)], ["n_night_w"]),
+        ("south_ford", 5, 34, [("netter", 2, None)], ["n_night_w"]),
         ("south_out", 6, 62, [("springer", 2, None), ("pendulum", 1, HARD)], ["n_night_w"]),
         ("south_ford", 6, 90, [("pendulum", 1, NORMAL_UP), ("ballista", 1, None), ("springer", 1, None)], ["n_night_big"]),
     ])
@@ -907,8 +966,19 @@ TR_ += [
         {"order": {"tag": "c_wave", "do": "attack", "to": "fort_mid", "idle": True}}]},
     {"id": "night_press_m", "when": {"all": [{"fired": "night"}, NO_AUT, LIVE]}, "every": 6, "do": [
         {"order": {"tag": "m_wave", "do": "attack", "to": "fort_mid", "idle": True}}]},
-    {"id": "night_owls", "when": {"all": [{"fired": "night"}, NO_AUT, LIVE]}, "every": 4, "do": [
-        {"order": {"tag": "m_wave", "kind": "ticking_owl", "do": "attack", "to": "fort_mid", "idle": True}}]},
+    # THE NIGHT'S OWLS (NORMAL and HARD, with the machines' second wave; d09-owls): their own spawn, said plainly as they
+    # take off over the south ford (pinged, the pointer on them), straight for the magazine (~30 s of flight)
+    {"id": "night_owls", "when": {"all": [{"fired": "n_m1"}, FIRST_BROOD, NORMAL_UP, MAG_UP, LIVE]}, "do": [
+        {"spawn": {"team": "automata", "kind": "ticking_owl", "count": 2, "at": "south_ford", "tag": "owls_n", "tags": ["m_all"]}},
+        {"wind": {"team": "automata", "share": 1.0}},
+        {"say": ["n_owls_night"]}, {"objective": {"id": "owls", "set": "active"}}, {"ping": {"area": "south_ford"}}, {"ping": {"tag": "magazine"}},
+        {"point": {"tag": "owls_n"}}]},
+    {"id": "night_owls_go", "when": {"all": [{"fired": "night_owls"}, NO_AUT, {"count": {"tag": "owls_n", "at_least": 1}}, LIVE]}, "every": 3, "do": [
+        {"order": {"tag": "owls_n", "do": "hunt", "prey": "magazine", "within": 200}}]},
+    {"id": "night_owls_near", "when": {"all": [{"fired": "night_owls"}, {"near": {"tag": "owls_n", "to": "magazine", "within": 10}}, LIVE]}, "do": [
+        {"say": ["n_owls_near"]}, {"ping": {"tag": "magazine"}}]},
+    {"id": "night_owls_down", "when": {"all": [{"fired": "night_owls"}, {"dead": "owls_n"}]}, "do": [{"objective": {"id": "owls", "set": "done"}},
+                                                                                                   {"say": ["n_owls_down"]}, {"point": {}}]},
     {"id": "hurt_t", "when": {"all": [{"hp": {"tag": "tomasz", "below": 0.5}}, CROWN]}, "every": 60, "times": 2, "do": [{"say": ["t_hurt"]}, {"ping": {"tag": "tomasz"}}]},
     {"id": "hurt_r", "when": {"all": [{"hp": {"tag": "ruggieri", "below": 0.5}}, CROWN]}, "every": 60, "times": 2, "do": [{"say": ["r_hurt"]}, {"ping": {"tag": "ruggieri"}}]},
     # ============================================================ THE END
@@ -916,13 +986,31 @@ TR_ += [
     {"id": "dawn", "when": {"all": [{"clock_out": "dawn"}, {"fired": "night"}, LIVE]}, "do": [
         {"clock": {"name": "dawn", "stop": True}}, {"light": {"to": "dawn", "secs": 6}}, {"say": ["n_dawn", "r_dawn"]},
         {"tally": {"flag": "sertao", "counter": "in_fort", "of": "people_n", "bands": [[0, "few"], [0.4, "some"], [0.7, "many"]]}},
-        {"flag": {"fort": "held"}}]},
+        {"flag": {"fort": "held"}}, {"objective": {"id": "dry", "set": "done", "if": {"fired": "mag_gone"}}}]},
     {"id": "the_end", "when": {"fired": "dawn"}, "delay": 3, "do": [
         {"objective": {"id": "night", "set": "done"}}, {"objective": {"id": "c_raid", "set": "failed"}}, {"objective": {"id": "m_raid", "set": "failed"}},
         {"say": ["f_lost"]}, {"win": "crown"}]},
-    # THE MAGAZINE GOES UP: lost (the friend's win in versus)
-    {"id": "lost_mag", "when": {"all": [{"dead": "magazine"}, {"not": {"fired": "the_end"}}, {"not": {"fired": "f_won"}}, {"not": {"any": [CRE_P, AUT_P]}}]}, "do": [
-        {"say": ["n_mag_down"]}, {"objective": {"id": "magazine", "set": "failed"}}, {"lose": "crown"}]},
+    # THE MAGAZINE GOES UP: on HARD lost (the friend's win in versus)
+    {"id": "lost_mag", "when": {"all": [{"dead": "magazine"}, HARD, {"not": {"fired": "the_end"}}, {"not": {"fired": "f_won"}}, {"not": VERSUS}]}, "do": [
+        {"say": ["n_mag_down"]}, {"objective": {"id": "owls", "set": "failed"}}, {"objective": {"id": "magazine", "set": "failed"}}, {"lose": "crown"}]},
+    # ... on EASY and NORMAL the army's powder goes with it (the bank to 0, the fort's too) and the mission goes on: the men
+    # fire what they carry and refill at the Powder Wagons; the crypt's reserve comes out on new wagons by the chapel
+    {"id": "mag_gone", "when": {"all": [{"dead": "magazine"}, EASY_NORMAL, {"not": VERSUS}, LIVE]}, "do": [
+        {"give": {"team": "army", "powder_to": 0}}, {"give": {"team": "fort", "powder_to": 0}},
+        {"objective": {"id": "owls", "set": "failed"}}, {"objective": {"id": "magazine_e", "set": "failed"}},
+        {"objective": {"id": "dry", "set": "active"}},
+        {"say": ["n_mag_gone", "r_mag_gone", "c_mag_gone"]}, {"ping": {"area": "fort_mid"}}, {"point": {"tag": "wagons"}}]},
+    {"id": "relief", "when": {"all": [{"fired": "mag_gone"}, LIVE]}, "delay": RELIEF_FIRST, "every": RELIEF_EVERY, "times": RELIEF_TIMES, "do": [
+        {"spawn": {"team": "army", "kind": "powder_wagon", "count": 1, "at": "crypt", "tag": "wagons", "tags": ["relief"], "fixed": True}},
+        {"ping": {"area": "crypt"}}, {"point": {"tag": "relief"}}]},
+    {"id": "relief_say", "when": {"fired": "relief"}, "do": [{"say": ["n_relief"]}]},
+    # ... and with the magazine gone the fort can still be OVERRUN (EASY / NORMAL): five or more of either enemy inside its
+    # palisade and not one man of the Crown's left in it: lost (before, the magazine was what the sieges broke)
+    {"id": "overrun", "when": {"all": [{"fired": "mag_gone"}, LIVE, {"not": VERSUS},
+                                        {"any": [{"count": {"side": "creatures", "area": "fort", "at_least": 5}},
+                                                 {"count": {"side": "automata", "area": "fort", "at_least": 5}}]},
+                                        {"count": {"side": "crown", "area": "fort", "below": 1}}]}, "do": [
+        {"say": ["n_overrun"]}, {"objective": {"id": "dry", "set": "failed"}}, {"lose": "crown"}]},
     {"id": "f_won", "when": {"all": [{"dead": "magazine"}, {"any": [CRE_P, AUT_P]}, {"not": {"fired": "the_end"}}]}, "do": [
         {"say": ["f_won"]}, {"objective": {"id": "magazine", "set": "failed"}}, {"flag": {"fort": "fallen"}}]},
     {"id": "f_won_c", "when": {"all": [{"fired": "f_won"}, CRE_P]}, "do": [{"objective": {"id": "c_raid", "set": "done"}}, {"win": "creatures"}]},

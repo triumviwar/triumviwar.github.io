@@ -24,9 +24,6 @@ it Le scuderie del forte
 > Fort Constantine's palisade
 it La palizzata di Forte Costantino
 
-> Fort Constantine's magazine must stand.
-it La polveriera di Forte Costantino deve restare in piedi.
-
 > THE ROAD: march the army west along the road to Fort Constantine on the São Francisco. There is no Mill on the road: your powder is in the two wagons.
 it LA STRADA: fai marciare l'esercito verso ovest lungo la strada fino a Forte Costantino sul São Francisco. Lungo la strada non c'è nessun Polverificio: la tua polvere è nei due carri.
 
@@ -41,9 +38,6 @@ it LA GENTE DELLA STRADA: gli abitanti dei due villaggi si uniscono alla colonna
 
 > The villagers follow Father Tomasz: in the fort {in_fort} of {people_n}.
 it Gli abitanti seguono Padre Tomasz: nel forte {in_fort} su {people_n}.
-
-> Shoot down the brass owls before they reach the powder wagons.
-it Abbatti i gufi d'ottone prima che raggiungano i carri della polvere.
 
 > THE FORT: drive both off: the creatures at the north gate, the machines at the south gate. Split your guns. Round the fort: {siege_left}.
 it IL FORTE: respingili entrambi: le creature alla porta nord, le macchine alla porta sud. Dividi i cannoni. Intorno al forte: {siege_left}.
@@ -209,12 +203,6 @@ it Macchine, Padre? Così a nord?
 
 > This far from anywhere, Sergeant.
 it Così lontano da tutto, sergente.
-
-> Two brass owls drop out of the sky on the powder wagons. Shoot them down before they reach them.
-it Due gufi d'ottone piombano dal cielo sui carri della polvere. Abbattili prima che li raggiungano.
-
-> The wagons! Muskets up, at the owls!
-it I carri! Moschetti in alto, ai gufi!
 
 > The owls are down.
 it I gufi sono abbattuti.
@@ -557,3 +545,50 @@ it Il cavaliere di Ruggieri ha risalito i fiumi con la notizia: l'esercito sta v
 
 > Ruggieri's rider came up the rivers with the word: the army has gone south first. I am to hold the Barra a year more, with what I have.
 it Il cavaliere di Ruggieri ha risalito i fiumi con la notizia: l'esercito è andato prima a sud. Devo tenere la Barra un altro anno, con quello che ho.
+
+# d09-owls (2026-12-10): the owls as bombers, the magazine by the difficulty
+> Fort Constantine's magazine, the army's powder store, must stand: if it goes up, the mission is lost.
+it La polveriera di Forte Costantino, il deposito di polvere dell'esercito, deve restare in piedi: se salta, la missione è perduta.
+
+> Keep Fort Constantine's magazine standing: it is the army's powder store. If it goes up, your powder goes with it.
+it Tieni in piedi la polveriera di Forte Costantino: è il deposito di polvere dell'esercito. Se salta, la tua polvere se ne va con lei.
+
+> NO POWDER STORE: the magazine is gone and the army's powder with it. Muskets and cannon fire only the shots they carry. Keep them close to a Powder Wagon to refill: the reserve wagons come out by the chapel. Hold the fort: if the enemy fill it with none of your men inside, it falls.
+it NIENTE DEPOSITO DI POLVERE: la polveriera è perduta e con lei la polvere dell'esercito. Moschetti e cannoni sparano solo i colpi che portano. Tienili vicino a un Carro della polvere per rifornirsi: i carri di riserva escono vicino alla cappella. Tieni il forte: se il nemico lo riempie senza nessuno dei tuoi uomini dentro, cade.
+
+> The enemy fill Fort Constantine, and none of your men are left inside. The fort is lost.
+it Il nemico riempie Forte Costantino, e dentro non resta nessuno dei tuoi uomini. Il forte è perduto.
+
+> The magazine is gone: refill from the Powder Wagons.
+it La polveriera è perduta: rifornisciti ai Carri della polvere.
+
+> THE OWLS: brass owls are bombers. They fly to the fort and bomb its magazine, the army's powder store. Musketeers and cannon firing canister can shoot them down: meet them before they get there.
+it I GUFI: i gufi d'ottone sono bombardieri. Volano al forte e bombardano la sua polveriera, il deposito di polvere dell'esercito. Moschettieri e cannoni a mitraglia possono abbatterli: affrontali prima che arrivino.
+
+> Shoot down the brass owls before they bomb the fort's magazine (muskets, cannon on canister).
+it Abbatti i gufi d'ottone prima che bombardino la polveriera del forte (moschetti, cannoni a mitraglia).
+
+> Two brass owls take off over the southern scrub. They are bombers, flying for the fort's magazine, the army's powder store. Muskets and cannon firing canister can bring them down.
+it Due gufi d'ottone si alzano in volo sulla boscaglia del sud. Sono bombardieri, diretti alla polveriera del forte, il deposito di polvere dell'esercito. Moschetti e cannoni a mitraglia possono abbatterli.
+
+> Owls, going for the magazine! Dragoons, ride for the fort and shoot them down!
+it Gufi, diretti alla polveriera! Dragoni, al galoppo verso il forte, abbatteteli!
+
+> The owls are over the fort. Every musket at them, now.
+it I gufi sono sopra il forte. Tutti i moschetti su di loro, subito.
+
+> Brass owls take off over the south ford, flying for the magazine. Shoot them down before they reach it.
+it Gufi d'ottone si alzano in volo sul guado del sud, diretti alla polveriera. Abbattili prima che la raggiungano.
+
+> The magazine goes up, and the army's powder with it. Your men fire only the shots they carry now, and the Barracks has none to give.
+it La polveriera salta, e con lei la polvere dell'esercito. Ora i tuoi uomini sparano solo i colpi che portano, e la caserma non ne ha più da dare.
+
+> Keep the men by the powder wagons. Major, the reserve kegs, where are they?
+it Tenete gli uomini vicino ai carri della polvere. Maggiore, i barili di riserva, dove sono?
+
+> In the chapel's crypt, General. We are loading a wagon now.
+it Nella cripta della cappella, Generale. Stiamo caricando un carro.
+
+> A powder wagon from the crypt stands by the chapel. Men within three tiles of it refill.
+it Un carro della polvere dalla cripta è pronto vicino alla cappella. Gli uomini entro tre caselle si riforniscono.
+

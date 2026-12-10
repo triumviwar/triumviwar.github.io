@@ -14,7 +14,7 @@ var pilot = Pilot.new()      # (campaign-watch: the play is the game's own pilot
 ## At the end: the mission's longest stretch with nothing to do (target under 45 s).
 ##   godot --headless --fixed-fps 30 --script res://tools/sim_campaign_d09.gd -- [active] [lazy] [diff=easy|normal|hard]
 ##        [first=brood|clockwork] [families=save|leave] [fields=left|burned] [spring=running|stopped] [brood_n=few|some|all]
-##        [varenne=spared|executed] [until=<s>] [save_at=<s>] [shots=<dir>]
+##        [varenne=spared|executed] [until=<s>] [save_at=<s>] [shots=<dir>] [ignore_owls]
 ## The earlier missions' flags are written into the progress file for the run (and the player's own progress put back).
 var main: Node
 var until := 1500.0
@@ -26,6 +26,7 @@ var shots := ""
 var _shot_n := 0
 var _shot_done := {}
 var _saved_progress := ""
+var _events := {}
 var fl := {
 	"p01_leaf": ["crown", {"families": "save"}],
 	"a06_barricades": ["crown", {"varenne": "spared", "paris": "stood"}],
@@ -42,6 +43,8 @@ func _initialize() -> void:
 			active = true
 		elif a == "lazy":
 			lazy = true
+		elif a == "ignore_owls":
+			pilot.ignore_owls = true      # (d09-owls: plays everything but never answers the owls)
 		elif a.begins_with("shots="):
 			shots = a.substr(6)
 		elif a.begins_with("until="):
@@ -89,8 +92,20 @@ func _run() -> void:
 	var next := 0.0
 	var think := 1.0
 	print("SIM diff=%s first=%s active=%s lazy=%s flags=%s human=%d" % [diff, first, active, lazy, str(fl.values().map(func(x): return x[1])), g.human])
+	var mag_hp := -1.0
 	while g.clock < until and not g.over:
 		await physics_frame
+		# (d09-owls: the owls' flight and the magazine's hits, so the warning's time can be read)
+		for tid in ["owls", "night_owls", "mag_gone", "relief", "lost_mag"]:
+			var key := "%s@%.1f" % [tid, float(r.fired.get(tid, -1.0))]
+			if r.fired.has(tid) and not _events.has(key):
+				_events[key] = true
+				print("SIM event %s t=%.1f" % [tid, float(r.fired[tid])])
+		var mags: Array = r.tagged("magazine")
+		var mh: float = mags[0].hp if not mags.is_empty() else 0.0
+		if mag_hp >= 0.0 and mh < mag_hp - 0.5:
+			print("SIM magazine hit t=%.1f hp=%d" % [g.clock, int(mh)])
+		mag_hp = mh
 		if SimSave.due(g):
 			g = await SimSave.reload(self, main)      # (save_at=: player-comforts)
 			r = g.mission

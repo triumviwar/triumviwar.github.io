@@ -22,9 +22,6 @@ fr Les écuries du fort
 > Fort Constantine's palisade
 fr La palissade du fort Constantin
 
-> Fort Constantine's magazine must stand.
-fr La poudrière du fort Constantin doit tenir.
-
 > THE ROAD: march the army west along the road to Fort Constantine on the São Francisco. There is no Mill on the road: your powder is in the two wagons.
 fr LA ROUTE : menez l'armée vers l'ouest par la route jusqu'au fort Constantin, sur le São Francisco. Il n'y a pas de Moulin sur la route : votre poudre est dans les deux chariots.
 
@@ -39,9 +36,6 @@ fr LES GENS DE LA ROUTE : les habitants des deux villages rejoignent la colonne
 
 > The villagers follow Father Tomasz: in the fort {in_fort} of {people_n}.
 fr Les villageois suivent le père Tomasz : dans le fort, {in_fort} sur {people_n}.
-
-> Shoot down the brass owls before they reach the powder wagons.
-fr Abattez les hiboux de laiton avant qu'ils atteignent les chariots à poudre.
 
 > THE FORT: drive both off: the creatures at the north gate, the machines at the south gate. Split your guns. Round the fort: {siege_left}.
 fr LE FORT : chassez-les tous les deux : les créatures à la porte nord, les machines à la porte sud. Partagez vos canons. Autour du fort : {siege_left}.
@@ -207,12 +201,6 @@ fr Des machines, mon père ? Si loin au nord ?
 
 > This far from anywhere, Sergeant.
 fr Si loin de tout, sergent.
-
-> Two brass owls drop out of the sky on the powder wagons. Shoot them down before they reach them.
-fr Deux hiboux de laiton fondent du ciel sur les chariots à poudre. Abattez-les avant qu'ils les atteignent.
-
-> The wagons! Muskets up, at the owls!
-fr Les chariots ! Mousquets en joue, sur les hiboux !
 
 > The owls are down.
 fr Les hiboux sont abattus.
@@ -555,4 +543,50 @@ fr Le cavalier de Ruggieri a remonté les fleuves avec la nouvelle : l'armée v
 
 > Ruggieri's rider came up the rivers with the word: the army has gone south first. I am to hold the Barra a year more, with what I have.
 fr Le cavalier de Ruggieri a remonté les fleuves avec la nouvelle : l'armée est d'abord partie au sud. Je dois tenir la Barra un an de plus, avec ce que j'ai.
+
+# d09-owls (2026-12-10): the owls as bombers, the magazine by the difficulty
+> Fort Constantine's magazine, the army's powder store, must stand: if it goes up, the mission is lost.
+fr La poudrière du fort Constantin, la réserve de poudre de l'armée, doit tenir : si elle saute, la mission est perdue.
+
+> Keep Fort Constantine's magazine standing: it is the army's powder store. If it goes up, your powder goes with it.
+fr Gardez debout la poudrière du fort Constantin : c'est la réserve de poudre de l'armée. Si elle saute, votre poudre part avec elle.
+
+> NO POWDER STORE: the magazine is gone and the army's powder with it. Muskets and cannon fire only the shots they carry. Keep them close to a Powder Wagon to refill: the reserve wagons come out by the chapel. Hold the fort: if the enemy fill it with none of your men inside, it falls.
+fr PLUS DE RÉSERVE DE POUDRE : la poudrière est perdue, et la poudre de l'armée avec elle. Mousquets et canons ne tirent plus que les coups qu'ils portent. Gardez-les près d'un Chariot à poudre pour se recharger : les chariots de réserve sortent près de la chapelle. Tenez le fort : si l'ennemi le remplit sans qu'un seul de vos hommes y soit, il tombe.
+
+> The enemy fill Fort Constantine, and none of your men are left inside. The fort is lost.
+fr L'ennemi remplit le fort Constantin, et il ne reste aucun de vos hommes à l'intérieur. Le fort est perdu.
+
+> The magazine is gone: refill from the Powder Wagons.
+fr La poudrière est perdue : rechargez aux Chariots à poudre.
+
+> THE OWLS: brass owls are bombers. They fly to the fort and bomb its magazine, the army's powder store. Musketeers and cannon firing canister can shoot them down: meet them before they get there.
+fr LES HIBOUX : les hiboux de laiton sont des bombardiers. Ils volent jusqu'au fort et bombardent sa poudrière, la réserve de poudre de l'armée. Les mousquetaires et les canons à mitraille peuvent les abattre : allez à leur rencontre avant qu'ils y arrivent.
+
+> Shoot down the brass owls before they bomb the fort's magazine (muskets, cannon on canister).
+fr Abattez les hiboux de laiton avant qu'ils bombardent la poudrière du fort (mousquets, canons à mitraille).
+
+> Two brass owls take off over the southern scrub. They are bombers, flying for the fort's magazine, the army's powder store. Muskets and cannon firing canister can bring them down.
+fr Deux hiboux de laiton s'envolent au-dessus des broussailles du sud. Ce sont des bombardiers, en route vers la poudrière du fort, la réserve de poudre de l'armée. Mousquets et canons à mitraille peuvent les abattre.
+
+> Owls, going for the magazine! Dragoons, ride for the fort and shoot them down!
+fr Des hiboux, vers la poudrière ! Dragons, au galop vers le fort, abattez-les !
+
+> The owls are over the fort. Every musket at them, now.
+fr Les hiboux sont au-dessus du fort. Tous les mousquets sur eux, maintenant.
+
+> Brass owls take off over the south ford, flying for the magazine. Shoot them down before they reach it.
+fr Des hiboux de laiton s'envolent au-dessus du gué du sud, vers la poudrière. Abattez-les avant qu'ils l'atteignent.
+
+> The magazine goes up, and the army's powder with it. Your men fire only the shots they carry now, and the Barracks has none to give.
+fr La poudrière saute, et la poudre de l'armée avec elle. Vos hommes ne tirent plus que les coups qu'ils portent, et la caserne n'en a plus à donner.
+
+> Keep the men by the powder wagons. Major, the reserve kegs, where are they?
+fr Gardez les hommes près des chariots à poudre. Major, les barils de réserve, où sont-ils ?
+
+> In the chapel's crypt, General. We are loading a wagon now.
+fr Dans la crypte de la chapelle, mon général. Nous chargeons un chariot.
+
+> A powder wagon from the crypt stands by the chapel. Men within three tiles of it refill.
+fr Un chariot à poudre de la crypte attend près de la chapelle. Les hommes à trois cases de lui se rechargent.
 

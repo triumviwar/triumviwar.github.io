@@ -450,6 +450,12 @@
 			66,
 			12,
 			8
+		],
+		"crypt": [
+			31,
+			49,
+			4,
+			3
 		]
 	},
 	"counters": {
@@ -1566,7 +1572,26 @@
 			"primary": true,
 			"kind": "protect",
 			"tag": "magazine",
-			"text": "Fort Constantine's magazine must stand."
+			"hidden": true,
+			"text": "Fort Constantine's magazine, the army's powder store, must stand: if it goes up, the mission is lost."
+		},
+		{
+			"id": "magazine_e",
+			"side": "crown",
+			"primary": false,
+			"kind": "protect",
+			"tag": "magazine",
+			"hidden": true,
+			"text": "Keep Fort Constantine's magazine standing: it is the army's powder store. If it goes up, your powder goes with it."
+		},
+		{
+			"id": "dry",
+			"side": "crown",
+			"primary": false,
+			"kind": "manual",
+			"hidden": true,
+			"text": "NO POWDER STORE: the magazine is gone and the army's powder with it. Muskets and cannon fire only the shots they carry. Keep them close to a Powder Wagon to refill: the reserve wagons come out by the chapel. Hold the fort: if the enemy fill it with none of your men inside, it falls.",
+			"phone": "The magazine is gone: refill from the Powder Wagons."
 		},
 		{
 			"id": "march",
@@ -1598,7 +1623,8 @@
 			"primary": false,
 			"kind": "manual",
 			"hidden": true,
-			"text": "Shoot down the brass owls before they reach the powder wagons."
+			"text": "THE OWLS: brass owls are bombers. They fly to the fort and bomb its magazine, the army's powder store. Musketeers and cannon firing canister can shoot them down: meet them before they get there.",
+			"phone": "Shoot down the brass owls before they bomb the fort's magazine (muskets, cannon on canister)."
 		},
 		{
 			"id": "siege",
@@ -1692,6 +1718,82 @@
 					"wind": {
 						"team": "automata",
 						"share": 1.0
+					}
+				}
+			]
+		},
+		{
+			"id": "mag_obj",
+			"when": {
+				"all": [
+					{
+						"time": 0.5
+					},
+					{
+						"any": [
+							{
+								"difficulty": [
+									"hard"
+								]
+							},
+							{
+								"any": [
+									{
+										"playing": "creatures"
+									},
+									{
+										"playing": "automata"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "magazine",
+						"set": "active"
+					}
+				}
+			]
+		},
+		{
+			"id": "mag_obj_e",
+			"when": {
+				"all": [
+					{
+						"time": 0.5
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"difficulty": [
+										"hard"
+									]
+								},
+								{
+									"any": [
+										{
+											"playing": "creatures"
+										},
+										{
+											"playing": "automata"
+										}
+									]
+								}
+							]
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "magazine_e",
+						"set": "active"
 					}
 				}
 			]
@@ -1913,6 +2015,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -2035,6 +2140,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -2125,6 +2233,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -2189,6 +2300,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -2283,6 +2397,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -2351,6 +2468,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -2385,6 +2505,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -2432,6 +2555,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -2498,6 +2624,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -2547,6 +2676,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -2591,6 +2723,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -2714,6 +2849,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -2851,14 +2989,11 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
-						}
-					},
-					{
-						"count": {
-							"tag": "wagons",
-							"at_least": 1
 						}
 					}
 				]
@@ -2873,7 +3008,6 @@
 						"at": "sky_sw",
 						"tag": "owls",
 						"tags": [
-							"m_wave",
 							"m_all"
 						],
 						"fixed": true
@@ -2899,7 +3033,17 @@
 				},
 				{
 					"ping": {
-						"tag": "wagons"
+						"area": "sky_sw"
+					}
+				},
+				{
+					"ping": {
+						"tag": "magazine"
+					}
+				},
+				{
+					"point": {
+						"tag": "owls"
 					}
 				}
 			]
@@ -2933,6 +3077,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -2945,8 +3092,55 @@
 					"order": {
 						"tag": "owls",
 						"do": "hunt",
-						"prey": "wagons",
-						"within": 60
+						"prey": "magazine",
+						"within": 200
+					}
+				}
+			]
+		},
+		{
+			"id": "owls_near",
+			"when": {
+				"all": [
+					{
+						"fired": "owls"
+					},
+					{
+						"near": {
+							"tag": "owls",
+							"to": "magazine",
+							"within": 14
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "lost_mag"
+								},
+								{
+									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
+								}
+							]
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_owls_near"
+					]
+				},
+				{
+					"ping": {
+						"tag": "magazine"
 					}
 				}
 			]
@@ -2974,6 +3168,9 @@
 					"say": [
 						"n_owls_down"
 					]
+				},
+				{
+					"point": {}
 				}
 			]
 		},
@@ -3039,6 +3236,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -3184,6 +3384,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -3318,6 +3521,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -3359,6 +3565,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -3400,6 +3609,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -3436,6 +3648,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -3499,6 +3714,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -3542,6 +3760,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -3558,12 +3779,6 @@
 				{
 					"objective": {
 						"id": "fort_clock",
-						"set": "hidden"
-					}
-				},
-				{
-					"objective": {
-						"id": "owls",
 						"set": "hidden"
 					}
 				},
@@ -3637,6 +3852,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -4492,6 +4710,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -4537,6 +4758,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -4589,6 +4813,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -4630,6 +4857,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -4687,6 +4917,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -4744,6 +4977,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -4803,6 +5039,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -4858,6 +5097,20 @@
 					"remove": {
 						"tag": "sky_m"
 					}
+				},
+				{
+					"remove": {
+						"tag": "owls"
+					}
+				},
+				{
+					"objective": {
+						"id": "owls",
+						"set": "hidden"
+					}
+				},
+				{
+					"point": {}
 				},
 				{
 					"light": {
@@ -5145,6 +5398,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -5247,6 +5503,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -5396,6 +5655,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -5550,6 +5812,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -5726,6 +5991,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -5920,6 +6188,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -6027,6 +6298,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -6098,29 +6372,6 @@
 					}
 				},
 				{
-					"spawn": {
-						"team": "automata",
-						"kind": "ticking_owl",
-						"count": 2,
-						"at": "south_ford",
-						"tag": "m_wave",
-						"tags": [
-							"n_m1",
-							"m_all"
-						],
-						"order": {
-							"do": "attack",
-							"to": "south_gate"
-						},
-						"if": {
-							"difficulty": [
-								"normal",
-								"hard"
-							]
-						}
-					}
-				},
-				{
 					"wind": {
 						"team": "automata",
 						"share": 1.0
@@ -6162,6 +6413,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -6296,6 +6550,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -6448,6 +6705,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -6489,6 +6749,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -6512,11 +6775,22 @@
 			"when": {
 				"all": [
 					{
-						"fired": "night"
+						"fired": "n_m1"
+					},
+					{
+						"flag": {
+							"first": "brood"
+						}
+					},
+					{
+						"difficulty": [
+							"normal",
+							"hard"
+						]
 					},
 					{
 						"not": {
-							"playing": "automata"
+							"dead": "magazine"
 						}
 					},
 					{
@@ -6530,22 +6804,185 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
 					}
 				]
 			},
-			"every": 4,
+			"do": [
+				{
+					"spawn": {
+						"team": "automata",
+						"kind": "ticking_owl",
+						"count": 2,
+						"at": "south_ford",
+						"tag": "owls_n",
+						"tags": [
+							"m_all"
+						]
+					}
+				},
+				{
+					"wind": {
+						"team": "automata",
+						"share": 1.0
+					}
+				},
+				{
+					"say": [
+						"n_owls_night"
+					]
+				},
+				{
+					"objective": {
+						"id": "owls",
+						"set": "active"
+					}
+				},
+				{
+					"ping": {
+						"area": "south_ford"
+					}
+				},
+				{
+					"ping": {
+						"tag": "magazine"
+					}
+				},
+				{
+					"point": {
+						"tag": "owls_n"
+					}
+				}
+			]
+		},
+		{
+			"id": "night_owls_go",
+			"when": {
+				"all": [
+					{
+						"fired": "night_owls"
+					},
+					{
+						"not": {
+							"playing": "automata"
+						}
+					},
+					{
+						"count": {
+							"tag": "owls_n",
+							"at_least": 1
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "lost_mag"
+								},
+								{
+									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
+								}
+							]
+						}
+					}
+				]
+			},
+			"every": 3,
 			"do": [
 				{
 					"order": {
-						"tag": "m_wave",
-						"kind": "ticking_owl",
-						"do": "attack",
-						"to": "fort_mid",
-						"idle": true
+						"tag": "owls_n",
+						"do": "hunt",
+						"prey": "magazine",
+						"within": 200
 					}
+				}
+			]
+		},
+		{
+			"id": "night_owls_near",
+			"when": {
+				"all": [
+					{
+						"fired": "night_owls"
+					},
+					{
+						"near": {
+							"tag": "owls_n",
+							"to": "magazine",
+							"within": 10
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "lost_mag"
+								},
+								{
+									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
+								}
+							]
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_owls_near"
+					]
+				},
+				{
+					"ping": {
+						"tag": "magazine"
+					}
+				}
+			]
+		},
+		{
+			"id": "night_owls_down",
+			"when": {
+				"all": [
+					{
+						"fired": "night_owls"
+					},
+					{
+						"dead": "owls_n"
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "owls",
+						"set": "done"
+					}
+				},
+				{
+					"say": [
+						"n_owls_down"
+					]
+				},
+				{
+					"point": {}
 				}
 			]
 		},
@@ -6630,6 +7067,9 @@
 								},
 								{
 									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
 								}
 							]
 						}
@@ -6684,6 +7124,27 @@
 			]
 		},
 		{
+			"id": "if_dawn__0",
+			"when": {
+				"all": [
+					{
+						"fired": "dawn"
+					},
+					{
+						"fired": "mag_gone"
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "dry",
+						"set": "done"
+					}
+				}
+			]
+		},
+		{
 			"id": "the_end",
 			"when": {
 				"fired": "dawn"
@@ -6726,6 +7187,11 @@
 						"dead": "magazine"
 					},
 					{
+						"difficulty": [
+							"hard"
+						]
+					},
+					{
 						"not": {
 							"fired": "the_end"
 						}
@@ -6757,7 +7223,258 @@
 				},
 				{
 					"objective": {
+						"id": "owls",
+						"set": "failed"
+					}
+				},
+				{
+					"objective": {
 						"id": "magazine",
+						"set": "failed"
+					}
+				},
+				{
+					"lose": "crown"
+				}
+			]
+		},
+		{
+			"id": "mag_gone",
+			"when": {
+				"all": [
+					{
+						"dead": "magazine"
+					},
+					{
+						"difficulty": [
+							"easy",
+							"normal"
+						]
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"playing": "creatures"
+								},
+								{
+									"playing": "automata"
+								}
+							]
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "lost_mag"
+								},
+								{
+									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
+								}
+							]
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"give": {
+						"team": "army",
+						"powder_to": 0
+					}
+				},
+				{
+					"give": {
+						"team": "fort",
+						"powder_to": 0
+					}
+				},
+				{
+					"objective": {
+						"id": "owls",
+						"set": "failed"
+					}
+				},
+				{
+					"objective": {
+						"id": "magazine_e",
+						"set": "failed"
+					}
+				},
+				{
+					"objective": {
+						"id": "dry",
+						"set": "active"
+					}
+				},
+				{
+					"say": [
+						"n_mag_gone",
+						"r_mag_gone",
+						"c_mag_gone"
+					]
+				},
+				{
+					"ping": {
+						"area": "fort_mid"
+					}
+				},
+				{
+					"point": {
+						"tag": "wagons"
+					}
+				}
+			]
+		},
+		{
+			"id": "relief",
+			"when": {
+				"all": [
+					{
+						"fired": "mag_gone"
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "lost_mag"
+								},
+								{
+									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
+								}
+							]
+						}
+					}
+				]
+			},
+			"delay": 20,
+			"every": 60,
+			"times": 3,
+			"do": [
+				{
+					"spawn": {
+						"team": "army",
+						"kind": "powder_wagon",
+						"count": 1,
+						"at": "crypt",
+						"tag": "wagons",
+						"tags": [
+							"relief"
+						],
+						"fixed": true
+					}
+				},
+				{
+					"ping": {
+						"area": "crypt"
+					}
+				},
+				{
+					"point": {
+						"tag": "relief"
+					}
+				}
+			]
+		},
+		{
+			"id": "relief_say",
+			"when": {
+				"fired": "relief"
+			},
+			"do": [
+				{
+					"say": [
+						"n_relief"
+					]
+				}
+			]
+		},
+		{
+			"id": "overrun",
+			"when": {
+				"all": [
+					{
+						"fired": "mag_gone"
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "lost_mag"
+								},
+								{
+									"fired": "f_won"
+								},
+								{
+									"fired": "overrun"
+								}
+							]
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"playing": "creatures"
+								},
+								{
+									"playing": "automata"
+								}
+							]
+						}
+					},
+					{
+						"any": [
+							{
+								"count": {
+									"side": "creatures",
+									"area": "fort",
+									"at_least": 5
+								}
+							},
+							{
+								"count": {
+									"side": "automata",
+									"area": "fort",
+									"at_least": 5
+								}
+							}
+						]
+					},
+					{
+						"count": {
+							"side": "crown",
+							"area": "fort",
+							"below": 1
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_overrun"
+					]
+				},
+				{
+					"objective": {
+						"id": "dry",
 						"set": "failed"
 					}
 				},
@@ -7093,15 +7810,25 @@
 		},
 		"n_owls": {
 			"who": "narrator",
-			"text": "Two brass owls drop out of the sky on the powder wagons. Shoot them down before they reach them.",
+			"text": "Two brass owls take off over the southern scrub. They are bombers, flying for the fort's magazine, the army's powder store. Muskets and cannon firing canister can bring them down.",
 			"to": "crown",
 			"until": "part2"
 		},
 		"r_owls": {
 			"who": "ruggieri",
-			"text": "The wagons! Muskets up, at the owls!",
+			"text": "Owls, going for the magazine! Dragoons, ride for the fort and shoot them down!",
 			"to": "crown",
 			"until": "part2"
+		},
+		"n_owls_near": {
+			"who": "fortn",
+			"text": "The owls are over the fort. Every musket at them, now.",
+			"to": "crown"
+		},
+		"n_owls_night": {
+			"who": "fortn",
+			"text": "Brass owls take off over the south ford, flying for the magazine. Shoot them down before they reach it.",
+			"to": "crown"
 		},
 		"n_owls_down": {
 			"who": "narrator",
@@ -7329,6 +8056,31 @@
 		"n_mag_down": {
 			"who": "fortn",
 			"text": "The magazine goes up. Fort Constantine burns."
+		},
+		"n_mag_gone": {
+			"who": "fortn",
+			"text": "The magazine goes up, and the army's powder with it. Your men fire only the shots they carry now, and the Barracks has none to give.",
+			"to": "crown"
+		},
+		"r_mag_gone": {
+			"who": "ruggieri",
+			"text": "Keep the men by the powder wagons. Major, the reserve kegs, where are they?",
+			"to": "crown"
+		},
+		"c_mag_gone": {
+			"who": "commander",
+			"text": "In the chapel's crypt, General. We are loading a wagon now.",
+			"to": "crown"
+		},
+		"n_overrun": {
+			"who": "fortn",
+			"text": "The enemy fill Fort Constantine, and none of your men are left inside. The fort is lost.",
+			"to": "crown"
+		},
+		"n_relief": {
+			"who": "fortn",
+			"text": "A powder wagon from the crypt stands by the chapel. Men within three tiles of it refill.",
+			"to": "crown"
 		},
 		"t_hurt": {
 			"who": "tomasz",

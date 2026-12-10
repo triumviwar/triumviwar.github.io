@@ -24,9 +24,6 @@ ru Коновязь форта
 > Fort Constantine's palisade
 ru Частокол форта Константин
 
-> Fort Constantine's magazine must stand.
-ru Пороховой склад форта Константин должен уцелеть.
-
 > THE ROAD: march the army west along the road to Fort Constantine on the São Francisco. There is no Mill on the road: your powder is in the two wagons.
 ru ДОРОГА: ведите армию на запад по дороге к форту Константин на Сан-Франсиску. На дороге нет Мельницы: ваш порох в двух повозках.
 
@@ -41,9 +38,6 @@ ru ЛЮДИ ДОРОГИ: жители двух деревень присоед�
 
 > The villagers follow Father Tomasz: in the fort {in_fort} of {people_n}.
 ru Жители идут за отцом Томашем: в форте {in_fort} из {people_n}.
-
-> Shoot down the brass owls before they reach the powder wagons.
-ru Собейте латунных сов, пока они не долетели до пороховых повозок.
 
 > THE FORT: drive both off: the creatures at the north gate, the machines at the south gate. Split your guns. Round the fort: {siege_left}.
 ru ФОРТ: отбросьте обоих: тварей у северных ворот, машины у южных. Разделите пушки. Вокруг форта: {siege_left}.
@@ -209,12 +203,6 @@ ru Машины, отче? Так далеко на севере?
 
 > This far from anywhere, Sergeant.
 ru Так далеко от всего на свете, сержант.
-
-> Two brass owls drop out of the sky on the powder wagons. Shoot them down before they reach them.
-ru Две латунные совы падают с неба на пороховые повозки. Собейте их, пока не долетели.
-
-> The wagons! Muskets up, at the owls!
-ru Повозки! Мушкеты вверх, по совам!
 
 > The owls are down.
 ru Совы сбиты.
@@ -557,3 +545,50 @@ ru Гонец Руджери поднялся по рекам с вестью: �
 
 > Ruggieri's rider came up the rivers with the word: the army has gone south first. I am to hold the Barra a year more, with what I have.
 ru Гонец Руджери поднялся по рекам с вестью: армия сначала ушла на юг. Мне держать Барру ещё год, с тем, что есть.
+
+# d09-owls (2026-12-10): the owls as bombers, the magazine by the difficulty
+> Fort Constantine's magazine, the army's powder store, must stand: if it goes up, the mission is lost.
+ru Пороховой склад форта Константин, запас пороха армии, должен уцелеть: если он взорвётся, миссия проиграна.
+
+> Keep Fort Constantine's magazine standing: it is the army's powder store. If it goes up, your powder goes with it.
+ru Сохраните пороховой склад форта Константин: это запас пороха армии. Если он взорвётся, ваш порох пропадёт вместе с ним.
+
+> NO POWDER STORE: the magazine is gone and the army's powder with it. Muskets and cannon fire only the shots they carry. Keep them close to a Powder Wagon to refill: the reserve wagons come out by the chapel. Hold the fort: if the enemy fill it with none of your men inside, it falls.
+ru НЕТ ЗАПАСА ПОРОХА: пороховой склад потерян, а с ним и порох армии. Мушкеты и пушки стреляют только тем, что несут с собой. Держите их у Пороховой повозки, чтобы пополнить запас: резервные повозки выходят у часовни. Удержите форт: если враг заполнит его, а внутри не останется ни одного вашего человека, он падёт.
+
+> The enemy fill Fort Constantine, and none of your men are left inside. The fort is lost.
+ru Враг заполнил форт Константин, и внутри не осталось ни одного вашего человека. Форт потерян.
+
+> The magazine is gone: refill from the Powder Wagons.
+ru Пороховой склад потерян: пополняйтесь у Пороховых повозок.
+
+> THE OWLS: brass owls are bombers. They fly to the fort and bomb its magazine, the army's powder store. Musketeers and cannon firing canister can shoot them down: meet them before they get there.
+ru СОВЫ: латунные совы это бомбардировщики. Они летят к форту и бомбят его пороховой склад, запас пороха армии. Мушкетёры и пушки с картечью могут их сбить: встретьте их, пока они не долетели.
+
+> Shoot down the brass owls before they bomb the fort's magazine (muskets, cannon on canister).
+ru Собейте латунных сов, пока они не разбомбили пороховой склад форта (мушкеты, пушки с картечью).
+
+> Two brass owls take off over the southern scrub. They are bombers, flying for the fort's magazine, the army's powder store. Muskets and cannon firing canister can bring them down.
+ru Две латунные совы взлетают над южным кустарником. Это бомбардировщики, они летят к пороховому складу форта, запасу пороха армии. Мушкеты и пушки с картечью могут их сбить.
+
+> Owls, going for the magazine! Dragoons, ride for the fort and shoot them down!
+ru Совы, летят к складу! Драгуны, скачите к форту и сбейте их!
+
+> The owls are over the fort. Every musket at them, now.
+ru Совы над фортом. Все мушкеты по ним, сейчас же.
+
+> Brass owls take off over the south ford, flying for the magazine. Shoot them down before they reach it.
+ru Латунные совы взлетают над южным бродом и летят к пороховому складу. Собейте их, пока не долетели.
+
+> The magazine goes up, and the army's powder with it. Your men fire only the shots they carry now, and the Barracks has none to give.
+ru Пороховой склад взлетает на воздух, а с ним и порох армии. Теперь ваши люди стреляют только тем, что несут с собой, а казармам нечего им дать.
+
+> Keep the men by the powder wagons. Major, the reserve kegs, where are they?
+ru Держите людей у пороховых повозок. Майор, резервные бочонки, где они?
+
+> In the chapel's crypt, General. We are loading a wagon now.
+ru В склепе часовни, генерал. Мы уже грузим повозку.
+
+> A powder wagon from the crypt stands by the chapel. Men within three tiles of it refill.
+ru Пороховая повозка из склепа стоит у часовни. Люди в трёх клетках от неё пополняют запас.
+
