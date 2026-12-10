@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.462": ["Kampagne ZUSEHEN: Der Computer schafft jetzt den Prolog, die erste Brut-Mission, Zwischen zwei Feuern und die Belagerung von Concórdia; seine Musketiere und Kanonen schießen zuerst auf Bombereulen."],
 	"0.38.461": ["Kampagnenplan: Pater Ferrer als Märtyrer von Akt 1 bestätigt; der Story-Baum von Akt 1 genehmigt."],
 	"0.38.460": ["Hinter den Kulissen: Die Listen der noch aufzunehmenden Sprachzeilen und Kampagnenbilder enthalten jetzt den geplanten Story-Baum von Akt 1 (neue Missionen, Entscheidungen und Figuren)."],
 	"0.38.459": ["GLIMMERDEEP ist jetzt ein Wald der Erde: Sein leuchtender blaugrüner Pilzboden wirkte wie ein anderer Planet; jetzt ist es ein dunkler alter Torfwald aus Moos und Moor (wie Irlands Moorwälder oder der Schwarzwald). Die Karte selbst bleibt gleich. Die Geschichte spielt auf der Erde, und keine Karte darf außerirdisch aussehen."],

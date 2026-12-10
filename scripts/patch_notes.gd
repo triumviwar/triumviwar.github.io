@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.462", "items": [
+		"Campaign WATCH: the computer now finishes the prologue, the Brood's first mission, Between Two Fires and the Siege of Concórdia; its musketeers and guns shoot bombing owls first.",
+	]},
 	{"v": "0.38.461", "items": [
 		"Campaign plan: Father Ferrer confirmed as Act 1's martyr; the Act 1 story tree approved.",
 	]},

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.462": ["VER en la campaña: la computadora ahora termina el prólogo, la primera misión de la Nidada, Entre Dos Fuegos y el Asedio de Concórdia; sus mosqueteros y cañones disparan primero a los búhos bombarderos."],
 	"0.38.461": ["Plan de campaña: el Padre Ferrer confirmado como mártir del Acto 1; el árbol de historia del Acto 1 aprobado."],
 	"0.38.460": ["Entre bastidores: las listas de voces por grabar y de pinturas de campaña por hacer ahora incluyen el árbol de historia planeado del Acto 1 (nuevas misiones, decisiones y personajes)."],
 	"0.38.459": ["GLIMMERDEEP ahora es un bosque de la Tierra: su suelo de hongo azul verdoso brillante parecía otro planeta; ahora es un viejo bosque oscuro de turba, musgo y ciénaga (como los bosques de turbera de Irlanda o la Selva Negra). El mapa no cambia. La historia ocurre en la Tierra y ningún mapa puede parecer alienígena."],
