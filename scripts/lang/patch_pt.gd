@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.444": ["O Dragão Blindado agora olha para o lado certo: nova caminhada sul e leste e novas imagens paradas em leste e nordeste."],
 	"0.38.443": ["O Dragão agora olha para o lado certo: nova caminhada sul e sudeste e novas imagens paradas em sudeste, leste, nordeste e norte (o cavaleiro olhava para quem joga mesmo quando o cavalo virava de costas)."],
 	"0.38.442": ["Mais uma imagem redesenhada do Dragão (parado, visto de trás) guardada para revisão."],
 	"0.38.441": ["Novas imagens redesenhadas do Dragão pelo ChatGPT (caminhada sul e sudeste, parado em sudeste, leste e nordeste) e mais folhas de animação parada guardadas para revisão; entram no jogo depois que o dono conferir."],

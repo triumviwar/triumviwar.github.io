@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.444": ["Il Dragone corazzato ora guarda nella direzione giusta: nuovo passo a sud e a est e nuove pose da fermo a est e nord-est."],
 	"0.38.443": ["Il Dragone ora guarda nella direzione giusta: nuovo passo a sud e sud-est e nuove pose da fermo a sud-est, est, nord-est e nord (il cavaliere guardava il giocatore anche quando il cavallo si girava)."],
 	"0.38.442": ["Un'altra immagine del Dragone ridisegnata (fermo, visto da dietro) salvata per la revisione."],
 	"0.38.441": ["Nuove immagini del Dragone ridisegnate da ChatGPT (passo sud e sud-est, fermo a sud-est, est e nord-est) e altri fogli di animazione a riposo salvati per la revisione; entreranno nel gioco dopo il controllo."],

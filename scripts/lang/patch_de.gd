@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.444": ["Der gepanzerte Dragoner schaut jetzt in die richtige Richtung: neuer Schritt nach Süden und Osten und neue Standbilder für Ost und Nordost."],
 	"0.38.443": ["Der Dragoner schaut jetzt in die richtige Richtung: neuer Schritt nach Süden und Südosten und neue Standbilder für Südost, Ost, Nordost und Nord (der Reiter sah den Spieler an, auch wenn das Pferd sich abwandte)."],
 	"0.38.442": ["Ein weiteres neu gezeichnetes Dragonerbild (stehend, von hinten) zur Prüfung gespeichert."],
 	"0.38.441": ["Neue von ChatGPT neu gezeichnete Dragonerbilder (Schritt Süd und Südost, Stand Südost, Ost und Nordost) und weitere Ruhe-Animationsbögen zur Prüfung gespeichert; sie kommen nach der Prüfung ins Spiel."],
