@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.448": ["Anche il Carro della polvere che scarica nella vista sud ha il conducente più piccolo."],
 	"0.38.447": ["L'icona Lancia dardo è stata ridisegnata: la balestra ora punta dove vola il dardo. Anche il Carro della polvere fermo nella vista sud ha il conducente più piccolo."],
 	"0.38.446": ["Carro della polvere: il conducente nella vista sud ora ha una taglia normale (era largo quanto il cavallo). Corrette anche le nuove camminate sud ed est del Dragone corazzato, che avevano il numero di fotogrammi sbagliato."],
 	"0.38.445": ["Icone dipinte per le cinque nuove ricerche dell'Orologeria, i cinque pulsanti del Dardo rondone, i sei incantesimi della Covata e Divorare e Frenesia (sostituiscono le forme provvisorie)."],

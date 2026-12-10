@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.448": ["Le Chariot à poudre qui décharge, vu du sud, a aussi le conducteur plus petit."],
 	"0.38.447": ["L'icône Lancer la fléchette est redessinée : l'arbalète pointe maintenant dans la direction du vol. Le Chariot à poudre à l'arrêt vu du sud a aussi le conducteur plus petit."],
 	"0.38.446": ["Chariot à poudre : le conducteur vu du sud a maintenant une taille normale (il était aussi large que le cheval). Correction aussi des nouvelles marches sud et est du Dragon cuirassé, qui avaient un mauvais nombre d'images."],
 	"0.38.445": ["Icônes peintes pour les cinq nouvelles recherches de l'Horlogerie, les cinq boutons de la Fléchette martinet, les six sorts de la Couvée, Dévorer et Frénésie (elles remplacent les formes provisoires)."],

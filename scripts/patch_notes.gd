@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.448", "items": [
+		"The Powder Wagon unloading in the south view has the smaller driver too.",
+	]},
 	{"v": "0.38.447", "items": [
 		"The Throw Dart icon is redrawn so the crossbow points the way the dart flies. The Powder Wagon standing in the south view has the smaller driver too.",
 	]},
