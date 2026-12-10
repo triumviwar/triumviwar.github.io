@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.466": ["El Desafiante Tirano se ha redibujado en todas las vistas: ahora se yergue y corre sobre dos patas, con los bracitos recogidos junto al pecho, en vez de correr a cuatro patas."],
 	"0.38.465": ["Nuevas animaciones de reposo del Carro de Pólvora en las cinco vistas (el caballo se mueve y sacude la cabeza); las nuevas animaciones del Bruto y del Sapo de Niebla ahora se mueven en el juego."],
 	"0.38.464": ["Nuevas animaciones de reposo: el Bruto visto de espaldas, el Sapo de Niebla en tres vistas y el Redero en las cinco."],
 	"0.38.463": ["Entre Dos Fuegos: los búhos bombarderos se explican y se anuncian con un aviso y una señal en el mapa; en Fácil y Normal perder el polvorín del fuerte vacía su pólvora en vez de perder la misión (Difícil mantiene la derrota inmediata)."],

@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.466", "items": [
+		"The Tyrant Challenger is redrawn in every view: it now stands and runs on two legs with its short arms held up at the chest, instead of running on all fours.",
+	]},
 	{"v": "0.38.465", "items": [
 		"New idle animations for the Powder Wagon in all five views (the horse shifts and tosses its head); the new Brute and Mist Toad idles now animate in the game.",
 	]},

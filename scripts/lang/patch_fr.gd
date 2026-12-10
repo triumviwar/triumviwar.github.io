@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.466": ["Le Tyran challengeur est redessiné sous tous les angles : il se tient et court désormais sur deux pattes, ses petits bras repliés contre la poitrine, au lieu de courir à quatre pattes."],
 	"0.38.465": ["Nouvelles animations au repos du Chariot de poudre sous les cinq angles (le cheval bouge et secoue la tête) ; les nouvelles animations de la Brute et du Crapaud des brumes bougent maintenant en jeu."],
 	"0.38.464": ["Nouvelles animations au repos : la Brute de dos, le Crapaud des brumes sous trois angles et le Lanceur de filets sous les cinq."],
 	"0.38.463": ["Entre deux feux : les hiboux bombardiers sont expliqués et annoncés par un avertissement et un signal sur la carte ; en Facile et Normal, perdre la poudrière du fort vide sa poudre au lieu de faire échouer la mission (Difficile garde la défaite immédiate)."],
