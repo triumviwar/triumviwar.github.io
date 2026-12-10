@@ -1003,6 +1003,23 @@ in his thirties); d10: Father Inácio Lourenço (the balloonist priest, forties,
 captain of Óbidos (a garrison officer, thirties, steady; or Sobral's voice reused).
 in his thirties); d11: Jakob old (a Franconian journeyman in his sixties, gentle; Act 1's Jakob voice aged by pitch would do).
 
+## 4a. Act 1 as a story tree (planned 2026-12-10, docs/campaign_act1_tree.md; nothing recorded or written yet)
+
+Lines to record once each mission's text is written (the owner rewrites the dialogue first):
+- The four NEW CHOICES in built missions: each needs the choice card's two buttons argued aloud and an ending line per
+  side: a01 THE PRESSES (Tomasz, Fairleigh's captain), a02 THE LINE (Hollweg, von Rauch), a05 THE NIGHT (Lindqvist,
+  Pieter, the porters' headman: NEW VOICE), a07 THE BRIDGES (the King, the Swiss guard's captain: NEW VOICE).
+- The seven NEW DISTINCT MISSIONS, a full table each when built: A01b The Marseille Docks (Tomasz; a harbour master
+  and an Assembly gun-runner: NEW VOICES), A02b The Refugee Road (Hollweg, Jakob, a Nuremberg mother: NEW VOICE),
+  A03b The Smugglers' River (Valadares, a river smuggler: NEW VOICE, Benedito), A04b The Barge Workshops (Ferrer,
+  Hollweg, Brother Anselm, a Bamberg bargeman: NEW VOICE), A05b The Long Way Down (Lindqvist, Pieter, a forest
+  village elder: NEW VOICE), A06b The Paris Pulpits (Tomasz preaching in the squares, Fairleigh, Varenne, a Paris
+  market woman: NEW VOICE), A07b The Porta Pia (the King, Ferrer, Hollweg, Lindqvist, the Cardinal Dean).
+- The VERSIONS: one or two lines each that name what changed (about 36 versions, mostly the King and the line's teller).
+- FERRER'S MARTYRDOM at the bridge (if the owner confirms him as the martyr): his last words, Tomasz's and the King's
+  lines about him; later remembered in Acts 2 and 3.
+- Both-goods rewording of the old choices (p01, c01, a03, a04, a06): the arguments for each side re-recorded.
+
 ## 4. Act 2 (planned, not built)
 
 docs/campaign_act2_plan.md "VOICES" lists Act 2's speakers and the new voices to design (Tomasz grown, Commissary

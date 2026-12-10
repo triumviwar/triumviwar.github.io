@@ -90,3 +90,18 @@ After they come back: save as art/campaign/warmap_brass_pins_chatgpt.png and art
 cut them like the seals (tools/campaign/import_warmap_art.py: add pin_brass_<line>[_broken].png and
 pin_chart_<line>[_broken].png), and have _draw_gear_pin / _draw_tag_pin draw the painted one when it exists (greyed and
 padlocked when locked, a gold ring when done, the same as the wax seals).
+
+## Act 1 story tree stills (planned 2026-12-10, docs/campaign_act1_tree.md; none made yet)
+
+Oil-painting stills in the campaign's style (the existing ones in campaign/stills/ are the reference). Prompts get
+written with each mission's build doc; this is the list so none is forgotten:
+- A01b The Marseille Docks: the port at night, crates of muskets landed under a tarp; Tomasz on the quay.
+- A02b The Refugee Road: Nuremberg's people on the snowy Regnitz road, the guild's carts, the machine's copies in the trees.
+- A03b The Smugglers' River: Valadares in a smugglers' canoe under the plateau's back face, by night.
+- A04b The Barge Workshops: the guild's barges moored at Bamberg, workshops on the decks; Ferrer stepping aboard.
+- A05b The Long Way Down: the cage carts on a forest track round the mountain, a village watching.
+- A06b The Paris Pulpits: Tomasz preaching in a Paris square to a crowd, soldiers at the edges.
+- A07b The Porta Pia: Clockwork machines pouring through the Porta Pia, fire on the walls.
+- The four new choices' stills: Lyon's presses burning OR stacked with catechisms; the Fürth river line OR the barges
+  leaving; the convoy's night camp; Rome's two bridges at night.
+- Ferrer's martyrdom at the bridge (if confirmed), and a later still of his grave / church in Brazil (Act 2).

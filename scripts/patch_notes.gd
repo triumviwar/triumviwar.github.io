@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.460", "items": [
+		"Behind the scenes: the lists of voice lines and campaign paintings still to make now include the planned Act 1 story tree (new missions, new choices, new speakers).",
+	]},
 	{"v": "0.38.459", "items": [
 		"GLIMMERDEEP is an Earth forest now: its glowing blue-teal fungus ground looked like another planet; it is a dark old peat wood of moss and bog (like Ireland's bog woods or the Black Forest). The layout is unchanged. The story is on Earth, and no map may look alien.",
 	]},

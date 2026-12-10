@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.460": ["Dietro le quinte: gli elenchi di battute da registrare e di dipinti della campagna da fare ora includono l'albero narrativo previsto dell'Atto 1 (nuove missioni, scelte e personaggi)."],
 	"0.38.459": ["GLIMMERDEEP ora è una foresta terrestre: il suo terreno di funghi blu-verde luminosi sembrava un altro pianeta; ora è un vecchio bosco scuro di torba, muschio e palude (come i boschi di torbiera d'Irlanda o la Foresta Nera). La disposizione non cambia. La storia è sulla Terra e nessuna mappa deve sembrare aliena."],
 	"0.38.458": ["Campagna: GUARDA nel briefing di una missione lascia che il computer giochi la tua parte mentre guardi (non viene registrato nulla). In missione, il menu ha LASCIA GIOCARE IL COMPUTER e PRENDI IL CONTROLLO per cedere la tua parte e riprenderla. Le stanze di campagna online possono dare qualsiasi posto al computer, così tu e un amico potete anche solo guardare."],
 	"0.38.457": ["Schermaglia: ora puoi togliere l'ultimo avversario del computer e giocare da solo, per allenare un ordine di costruzione. La partita continua finché non esci."],

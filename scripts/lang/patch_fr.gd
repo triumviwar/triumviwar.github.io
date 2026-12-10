@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.460": ["En coulisses : les listes de répliques à enregistrer et de tableaux de campagne à faire incluent maintenant l'arbre d'histoire prévu de l'Acte 1 (nouvelles missions, choix et personnages)."],
 	"0.38.459": ["GLIMMERDEEP est désormais une forêt terrestre : son sol de champignons bleu-vert lumineux ressemblait à une autre planète ; c'est maintenant un vieux bois sombre de tourbe, de mousse et de marais (comme les bois de tourbière d'Irlande ou la Forêt-Noire). La disposition ne change pas. L'histoire se passe sur Terre et aucune carte ne doit sembler extraterrestre."],
 	"0.38.458": ["Campagne : REGARDER dans le briefing d'une mission laisse l'ordinateur jouer votre camp pendant que vous regardez (rien n'est enregistré). En mission, le menu propose LAISSER JOUER L'ORDINATEUR et REPRENDRE LA MAIN pour céder votre camp et le reprendre. Les salons de campagne en ligne peuvent confier n'importe quelle place à l'ordinateur : vous et un ami pouvez aussi simplement regarder."],
 	"0.38.457": ["Escarmouche : vous pouvez maintenant retirer le dernier adversaire ordinateur et jouer seul, pour travailler un ordre de construction. La partie continue jusqu'à ce que vous la quittiez."],
