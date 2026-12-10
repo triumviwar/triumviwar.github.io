@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.454": ["Piazzare un Cancello non avvisa più \"Taglia un percorso\": le tue unità ci passano, quindi ora dice \"Chiude fuori i nemici\" in verde."],
 	"0.38.453": ["L'aggiornamento del sito ha più tempo per caricarsi, così non fallisce nei giorni lenti."],
 	"0.38.452": ["Nuovi disegni di attesa per Raptor, Bruto, Tyrant Challenger e Venom Challenger salvati per la revisione (non ancora nel gioco)."],
 	"0.38.451": ["Icona Lancia dardo dallo schizzo dell'autore: balestra dietro, il dardo parte verso il basso a sinistra, becco per primo."],

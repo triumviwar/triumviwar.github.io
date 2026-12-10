@@ -22,6 +22,7 @@ var choke_after := PackedByteArray()  # 1: a one-tile gap with the ghost standin
 var ring := PackedByteArray()         # 1: open tile touching the ghost
 var sealed := false           # the ghost would cut a route in two
 var narrowed := 0             # tiles that would become one-tile gaps
+var gate_shuts := false       # a gate where a wall would cut a route: open to your side, shut to enemies
 var _key := ""
 var _stamp := -1.0
 var _lines := PackedVector2Array()
@@ -117,6 +118,14 @@ func update(g, kind: String, cell: Vector2i, now: float, force := false) -> void
 				sealed = true
 		else:
 			seen[b] = after[i]
+	# a gate opens for its own side, so it never cuts your route or narrows your path: say
+	# instead that it shuts the way to enemies (where a wall would have cut it)
+	gate_shuts = false
+	if Defs.BUILDINGS[kind].get("gate", false):
+		gate_shuts = sealed
+		sealed = false
+		narrowed = 0
+		choke_after = choke
 	if not sealed:
 		ring.fill(0)
 	_lines_key = ""
@@ -216,9 +225,12 @@ func draw(ci: CanvasItem, g, view: Rect2) -> void:
 			_lines.append(Vector2(x, lo.y) * T)
 			_lines.append(Vector2(x, hi.y) * T)
 	ci.draw_multiline(_lines, Color(1, 1, 1, 0.10), 1.0)
-	if sealed or narrowed > 0:
+	if sealed or narrowed > 0 or gate_shuts:
 		var txt := Loc.t("Cuts off a route") if sealed else Loc.t("Narrows a path")
 		var col2 := Color(1.0, 0.35, 0.3, 0.95) if sealed else Color(1.0, 0.75, 0.25, 0.95)
+		if gate_shuts:
+			txt = Loc.t("Shuts out enemies")
+			col2 = Color(0.45, 1.0, 0.5, 0.95)
 		var font := ThemeDB.fallback_font
 		var pos := Vector2(fp.position.x + fp.size.x * 0.5, fp.position.y) * T + Vector2(-60, -8)
 		ci.draw_string_outline(font, pos, txt, HORIZONTAL_ALIGNMENT_CENTER, 120, 14, 3, Color(0, 0, 0, 0.8))

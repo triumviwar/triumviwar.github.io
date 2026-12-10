@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.454": ["Colocar una Puerta ya no avisa \"Corta una ruta\": tus unidades pasan por ella, así que ahora dice \"Cierra el paso al enemigo\" en verde."],
 	"0.38.453": ["La actualización del sitio tiene más tiempo para subirse, para no fallar en días lentos."],
 	"0.38.452": ["Nuevos dibujos de reposo del Raptor, Bruto, Tyrant Challenger y Venom Challenger guardados para revisión (aún no están en el juego)."],
 	"0.38.451": ["Icono de Lanzar Dardo a partir del boceto del dueño: la ballesta al fondo y el dardo saliendo hacia abajo a la izquierda, con el pico primero."],

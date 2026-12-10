@@ -60,5 +60,8 @@ func _run() -> void:
 	_check(not bg.sealed, "a cottage beside the door leaves the route")
 	bg.update(g, "cottage", o + Vector2i(18, 23), 0.0, true)
 	_check(bg.narrowed >= 0, "narrow count works")
+	# a gate in the doorway opens for your side: it shuts out enemies, it cuts nothing of yours
+	bg.update(g, "gate", o + Vector2i(20, 20), 0.0, true)
+	_check(not bg.sealed and bg.narrowed == 0 and bg.gate_shuts, "a gate in the doorway shuts out enemies, cuts no route")
 	print("ALL PASS" if fails == 0 else "%d FAILED" % fails)
 	quit(1 if fails > 0 else 0)

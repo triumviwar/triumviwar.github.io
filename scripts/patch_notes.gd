@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.454", "items": [
+		"Placing a Gate no longer warns \"Cuts off a route\": your own units pass through it, so it now says \"Shuts out enemies\" in green.",
+	]},
 	{"v": "0.38.453", "items": [
 		"The website update is given more time to upload, so it stops failing on slow days.",
 	]},
