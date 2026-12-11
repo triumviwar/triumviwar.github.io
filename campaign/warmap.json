@@ -2804,6 +2804,121 @@
 			"about": "The siege of Rome, the Machine from the north and the creatures from the marshes. The final choice.",
 			"act": 3,
 			"act3": true
+		},
+		{
+			"mission": "a01b_marseille",
+			"line": "crown",
+			"place": "Marseille",
+			"date": "Spring 2768",
+			"point": [
+				5.37,
+				43.3
+			],
+			"nudge": [
+				0,
+				0
+			],
+			"after": [
+				"p01_leaf"
+			]
+		},
+		{
+			"mission": "a02b_refugee_road",
+			"line": "clockmaker",
+			"place": "The Regnitz road",
+			"date": "March 2768",
+			"point": [
+				11.03,
+				49.55
+			],
+			"nudge": [
+				18,
+				-14
+			]
+		},
+		{
+			"mission": "a03b_smugglers",
+			"line": "naturalist",
+			"place": "The cloud mountain",
+			"date": "September 2767",
+			"point": [
+				-65.9,
+				1.2
+			],
+			"nudge": [
+				14,
+				-14
+			]
+		},
+		{
+			"mission": "a04b_barges",
+			"line": "clockmaker",
+			"place": "Bamberg",
+			"date": "Autumn 2769",
+			"point": [
+				10.89,
+				49.89
+			],
+			"nudge": [
+				0,
+				-10
+			],
+			"after": [
+				"a02_furth"
+			]
+		},
+		{
+			"mission": "a05b_long_way",
+			"line": "naturalist",
+			"place": "The plateau's foot",
+			"date": "Dry season 2769",
+			"point": [
+				-65.0,
+				0.1
+			],
+			"nudge": [
+				24,
+				14
+			],
+			"after": [
+				"a03_plateau"
+			]
+		},
+		{
+			"mission": "a06b_pulpits",
+			"line": "crown",
+			"place": "Paris",
+			"date": "July 2769",
+			"point": [
+				2.35,
+				48.86
+			],
+			"nudge": [
+				18,
+				14
+			],
+			"after": [
+				"a01_presses"
+			]
+		},
+		{
+			"mission": "a07b_porta_pia",
+			"line": "all",
+			"place": "Rome",
+			"date": "Lent 2770",
+			"point": [
+				12.5,
+				41.91
+			],
+			"nudge": [
+				18,
+				-14
+			],
+			"after": [
+				"a04_visit",
+				"a05_specimens",
+				"a06_barricades"
+			]
 		}
 	],
 	"rules": [

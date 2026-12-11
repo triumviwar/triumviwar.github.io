@@ -152,6 +152,8 @@ func _data() -> void:
 		var ms: Array = sl["missions"]
 		var after_ok := ms.has(MID)
 		for i in range(ms.find(MID) + 1, ms.size()):
+			if String(Campaign.mission(String(ms[i])).get("branch_of", "")) != "":
+				continue      # (a branch of an Act 1 slot, Rome's own Porta Pia among them)
 			after_ok = after_ok and (Campaign.mission(String(ms[i])).get("needs", []) as Array).has(MID)
 		check("the %s line reaches Rome (Act 2 after it)" % sl["id"], after_ok)
 	check("Rome listed once among the missions", Campaign.mission_ids().count(MID) == 1)

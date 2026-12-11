@@ -155,7 +155,7 @@ func _data() -> void:
 	Campaign.save_progress({"reached": [], "done": {"p01_leaf": {}}})
 	check("a03 is locked before b01", not Campaign.unlocked(MID))
 	Campaign.record(B01, "solo", "sire", "sire", CANON)
-	check("...and open once b01 is won", Campaign.unlocked(MID))
+	check("...and once b01 is won the canon way (the station kept quiet) the Smugglers' River opens in its place", Campaign.unlocked("a03b_smugglers"))
 	check("solo sides: the party (default) and the nest", Campaign.solo_sides(m) == ["party", "nest"])
 	var c := Campaign.make_cfg(MID, "solo")
 	check("solo as the party: you; the nest and the rest scripted", c["slots"].map(func(s): return s["who"]) == ["you", "script", "script", "script", "script"])

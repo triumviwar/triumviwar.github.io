@@ -188,7 +188,7 @@ func _data() -> void:
 			miss.append(String(t).left(50))
 	check("every text of the mission and the hubs has pt and es", miss.is_empty(), " | ".join(miss))
 	var sl := Campaign.storyline_of(MID)
-	check("the Crown line: p01, a01, then a06", String(sl.get("id", "")) == "prologue" and (sl["missions"] as Array).slice(0, 3) == [P01, A01, MID])
+	check("the Crown line: p01, a01, then a06", String(sl.get("id", "")) == "prologue" and (sl["missions"] as Array).filter(func(x): return not Campaign.mission(String(x)).has("branch_of")).slice(0, 3) == [P01, A01, MID])
 	check("a01 won by the Crown leads to a06 (the Assembly's win nowhere)", Campaign.next_of(A01, "crown") == MID and Campaign.next_of(A01, "assembly") == "")
 	check("a06 won by the crown leads to Rome (a07; it opens only with a04, a05 and a06 all won)", Campaign.next_of(MID, "crown") == "a07_council" and Campaign.next_of(MID, "assembly") == "")
 	Campaign.save_progress({"reached": [], "done": {}})
