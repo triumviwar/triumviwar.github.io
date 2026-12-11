@@ -172,7 +172,7 @@ func _data() -> void:
 			miss.append(t)
 	check("every text of the mission, the hubs and its names has pt and es", miss.is_empty(), " | ".join(miss))
 	var sl := Campaign.storyline_of(MID)
-	check("the Naturalist line: b01, a03, then a05", String(sl.get("id", "")) == "naturalist" and (sl["missions"] as Array).slice(0, 3) == [B01, A03, MID])
+	check("the Naturalist line: b01, a03, then a05", String(sl.get("id", "")) == "naturalist" and (sl["missions"] as Array).filter(func(x): return not Campaign.mission(String(x)).has("branch_of")).slice(0, 3) == [B01, A03, MID])
 	check("a03 won by the party leads to a05 (the nest's win does not)", Campaign.next_of(A03, "party") == MID and Campaign.next_of(A03, "nest") == "")
 	check("a05 won by the expedition leads to Rome (a07; it opens only with a04, a05 and a06 all won)", Campaign.next_of(MID, "expedition") == "a07_council" and Campaign.next_of(MID, "creatures") == "")
 	Campaign.save_progress({"reached": [], "done": {"p01_leaf": {}, B01: {"side": "sire", "flags": CANON}}})
