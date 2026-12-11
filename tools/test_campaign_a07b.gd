@@ -274,7 +274,7 @@ func _dawn() -> void:
 	_step(g, g.clock + 0.25)
 	var dawn := float(r.clocks["dawn"])
 	while g.clock < dawn - 1.0 and not g.over:
-		_walk(g, g.clock + 10.0)
+		_walk(g, minf(g.clock + 10.0, dawn - 1.0))
 		for t in ["cre_wave_a", "cre_wave_b", "aut_wave_a", "aut_wave_b", "cell", "torches", "bridge_cell"]:
 			_kill(r, t)
 		r.act({"douse": {"tag": "houses"}})
