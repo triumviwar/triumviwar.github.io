@@ -764,7 +764,9 @@ TRG += [
     {"id": "road_some", "when": {"all": [{"fired": "count_end"}, {"counter": {"name": "many_margin", "below": 0}}, {"counter": {"name": "end_margin", "at_least": 0}}]}, "do": [{"flag": {"road": "some"}}]},
     {"id": "road_few", "when": {"all": [{"fired": "count_end"}, {"counter": {"name": "end_margin", "below": 0}}]}, "do": [{"flag": {"road": "few"}}]},
     {"id": "jakob_gone", "when": {"all": [{"fired": "count_end"}, {"any": [{"dead": "jakob"}, past("jakob", "lost")]}]}, "do": [{"flag": {"jakob": "lost"}}]},
-    {"id": "people_done", "when": {"fired": "count_end"}, "delay": 1, "do": [{"objective": {"id": "people", "set": "done"}}, {"objective": {"id": "m_catch", "set": "failed"}}]},
+    # (the machine's objective is not failed here: a failed primary of the only other side would end the match before
+    # THE LINE is asked; the guild's win ends it)
+    {"id": "people_done", "when": {"fired": "count_end"}, "delay": 1, "do": [{"objective": {"id": "people", "set": "done"}}]},
     # ---- THE LINE (docs/campaign_act1_tree.md): the same choice as a02 (id, flag, options, default): two goods
     {"id": "line_ask", "when": {"all": [{"fired": "count_end"}, LIVE]}, "delay": 3, "do": [
         {"say": ["col_ask"]},

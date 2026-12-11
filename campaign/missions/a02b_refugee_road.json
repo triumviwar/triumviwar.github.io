@@ -5222,12 +5222,6 @@
 						"id": "people",
 						"set": "done"
 					}
-				},
-				{
-					"objective": {
-						"id": "m_catch",
-						"set": "failed"
-					}
 				}
 			]
 		},

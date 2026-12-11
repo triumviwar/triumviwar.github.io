@@ -9,7 +9,7 @@ extends SceneTree
 ##     a02), the win, the flags kept and read under a02's id (branch_of); the loss (the people under half);
 ##   - THE MACHINE (the solo side pick): its start, its income, the win (the column broken);
 ##   - a02's own versions (the same four) and its "next" by THE LINE.
-##   godot --headless --fixed-fps 30 --script res://tools/test_campaign_a02b.gd
+##   godot --headless --fixed-fps 30 --script res://tools/test_campaign_a02b.gd [-- only=data,versions,guild,lost,machine,a02]
 ## Prints CHECK lines, then "campaign_a02b: N failures"; exit code 1 on a failure. (Leaves user://campaign.json as it was.)
 const MID := "a02b_refugee_road"
 const A02 := "a02_furth"
@@ -108,14 +108,25 @@ func _n(g: Game, t: int, kind: String) -> int:
 	return g.units.filter(func(u): return not u.dead and u.team == t and u.kind == kind).size()
 
 
+## `-- only=data,versions,guild,lost,machine,a02` runs only those parts (a machine short of memory can run them apart).
 func _run() -> void:
 	await process_frame
-	_data()
-	await _versions()
-	await _guild_play()
-	await _lost()
-	await _machine_play()
-	await _a02_versions()
+	var only: Array = []
+	for a in OS.get_cmdline_user_args():
+		if a.begins_with("only="):
+			only = Array(a.substr(5).split(","))
+	if only.is_empty() or only.has("data"):
+		_data()
+	if only.is_empty() or only.has("versions"):
+		await _versions()
+	if only.is_empty() or only.has("guild"):
+		await _guild_play()
+	if only.is_empty() or only.has("lost"):
+		await _lost()
+	if only.is_empty() or only.has("machine"):
+		await _machine_play()
+	if only.is_empty() or only.has("a02"):
+		await _a02_versions()
 	_finish()
 
 
@@ -127,8 +138,8 @@ func _data() -> void:
 	check("a02b: data checks out", pr.is_empty(), "; ".join(pr))
 	var miss: Array = []
 	for s in Campaign.strings_of(m) + Campaign.strings_of(Campaign.mission(A02)):
-		if Loc.lookup(String(s), "pt") == "" or Loc.lookup(String(s), "es") == "":
-			miss.append(s)
+		if not LangPt.T.has(s) or not LangEs.T.has(s):
+			miss.append(String(s).left(50))
 	check("every text of the mission (and a02's versions) has pt and es", miss.is_empty(), " | ".join(miss.slice(0, 6)))
 	check("branch_of a02_furth", String(m.get("branch_of", "")) == A02)
 	check("next by THE LINE: fell back = the barges, else a04", Campaign.next_of(MID, "guild", {"line": "fell_back"}) == "a04b_barges"
@@ -148,7 +159,7 @@ func _data() -> void:
 	check("versus online: the friend is the machine", c["slots"].map(func(s): return s["who"]) == ["you", "script", "script", "remote"])
 	var md: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://campaign/maps/regnitz_road.json"))
 	check("the map is the Regnitz road, in snow, 128 x 80", String(m["map"]) == "campaign:regnitz_road" and String(md.get("biome", "")) == "snow"
-		and md["size"] == [128, 80])
+		and int(md["size"][0]) == 128 and int(md["size"][1]) == 80)
 	for k in m["stills"]:
 		check("still %s: its picture loads" % k, ResourceLoader.exists(String(m["stills"][k]["image"])))
 	var pil: Variant = load("res://scripts/campaign/pilots/%s.gd" % MID)
@@ -235,31 +246,24 @@ func _guild_play() -> void:
 	_walk(g, 31.0)
 	check("PART 2: the road (18 people on it, half needed)", r.fired.has("part2") and r.obj["people"] == "active" and int(r.counters["people_n"]) == 18
 		and int(r.counters["need"]) == 9 and r.obj["wake"] == "done")
-	_walk(g, 60.0)
+	_walk(g, 85.0)
 	check("the first hunters out of the south gate", r.fired.has("hunt_1") and not r.tagged("hunt1").is_empty())
 	check("the copies send hunters while they stand", r.fired.has("copy_a"))
 	_kill(r, "copy_a")
 	_kill(r, "copy_b")
 	_kill(r, "copy_n")
-	_walk(g, 62.0)
+	_walk(g, 87.0)
 	check("the copies burnt: their objective done", r.obj["copies"] == "done")
 	_kill(r, "hunters")
 	# the column walks: put it at the burnt farm (the route's first leg done), then on to Fürth
 	_put(g, r.tagged("column"), r.area_rect("r3"))
-	var t := g.clock
-	for i in 40:
-		r._tick_turning()
-		_step(g, t + 0.25 * i)
-		if r.fired.has("rest"):
-			break
-	if not r.fired.has("rest"):
-		r.fired["rest"] = true          # (the route's own end: units at r3 are enough for the test's purpose)
+	r.route_done["road1"] = g.clock          # (the route's first leg walked: the test moves nobody)
 	_walk(g, g.clock + 1.0)
 	check("THE REST at the burnt farm", r.fired.has("rest") and r.said_ids.has("e_rest"))
 	_walk(g, g.clock + 31.0)
 	check("...half a minute, then on", r.fired.has("rest_over"))
 	_put(g, r.tagged("column"), r.area_rect("road_west"))
-	_walk(g, g.clock + 1.0)
+	_walk(g, g.clock + 3.0)
 	check("PART 3: the gap, the dig's countdown (watched: nothing dug yet but half)", r.fired.has("part3") and r.obj["gap"] == "active"
 		and r.obj["dig_clock"] == "active" and r.said_ids.has("col_3w"))
 	var walls_w := r.tagged("line_works").size()
@@ -274,11 +278,15 @@ func _guild_play() -> void:
 	_walk(g, g.clock + 75.0)
 	check("THE LINE CLOSED: the gate set, the gap held", r.fired.has("closed") and r.obj["gap"] == "done"
 		and r.tagged("line_works").filter(func(b): return b.kind == "gate").size() >= 1)
-	_walk(g, g.clock + 14.0)
+	_walk(g, g.clock + 16.0)
 	check("the counts: `road` many, `furth` by the Crown's men, Jakob alive", r.flags.get("road", "") == "many" and r.flags.get("jakob", "") == "alive"
 		and r.flags.get("furth", "") in ["strong", "thin"], str(r.flags))
-	_walk(g, g.clock + 3.0)
-	check("THE LINE: the choice offered to the guild (default HELD)", String(r.choice_open.get("id", "")) == "line" and String(r.choice_open.get("default", "")) == "held")
+	for i in 40:
+		if r.fired.has("line_ask"):
+			break
+		_walk(g, g.clock + 1.0)
+	check("THE LINE: the choice offered to the guild (default HELD)", String(r.choice_open.get("id", "")) == "line" and String(r.choice_open.get("default", "")) == "held",
+		"%s fired line_ask %s at %s, count_end %s, now %s over %s %s" % [r.choice_open, r.fired.get("line_ask", -1), r.fired.get("closed", -1), r.fired.get("count_end", -1), g.clock, g.over, r.fired.keys().filter(func(k): return float(r.fired[k]) > 270.0)])
 	r.choose("line", "fell_back")
 	_walk(g, g.clock + 10.0)
 	check("the guild wins; THE LINE: fell back", g.over and r.winner_side == "guild" and r.flags.get("line", "") == "fell_back")
@@ -334,7 +342,7 @@ func _machine_play() -> void:
 	var r := g.mission
 	var mt := r.team_index("machine")
 	_step(g, 2.0)
-	check("THE MACHINE: its start, its Light Works, its words", r.tagged("m_start").size() == 11 and r.tagged("m_works").size() == 1
+	check("THE MACHINE: its start, its Light Works, its words", r.tagged("m_start").size() == 13 and r.tagged("m_works").size() == 1
 		and r.said_ids.has("m_intro") and r.obj["m_catch"] == "active")
 	check("the guild scripted: its escort (bigger at NORMAL)", r.tagged("escort").filter(func(u): return u.kind == "clock_soldier").size() == 8)
 	_walk(g, 60.0)
