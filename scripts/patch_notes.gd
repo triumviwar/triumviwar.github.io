@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.470", "items": [
+		"Act 1's story tree: seven new missions, one for each slot's other path (Marseille, the Refugee Road, the Smugglers' River, the Barges at Bamberg, the Long Way Down, the Paris Pulpits, the Porta Pia), and every Act 1 mission now changes with your earlier choices.",
+	]},
 	{"v": "0.38.469", "items": [
 		"Behind the scenes: the campaign can now branch to a different mission depending on a choice.",
 	]},

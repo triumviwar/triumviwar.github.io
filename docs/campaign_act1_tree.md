@@ -5,7 +5,7 @@ in each playthrough would be the same as now, so the length of the campaign woul
 variation each time." Also: every choice is between TWO GOODS ("I would rather both be moral good, but you need to
 choose"); choices change as much as possible; redemption is a choice the CHARACTER makes, not a rescue.
 
-Nothing here is built yet. The missions already built (p01, b01, c01, a01-a07) each become ONE branch of their slot.
+Steps 1-3 are BUILT (0.38.468-0.38.470, see Order). The missions already built (p01, b01, c01, a01-a07) each become ONE branch of their slot.
 ALL TEXT PLACEHOLDER. Plan written by Claude; APPROVED by the owner 2026-12-10 ("Yes").
 
 ## The shape
@@ -153,6 +153,14 @@ one (kept as hidden marks, `grace_hollweg` and `grace_lindqvist`):
      BELLS (quiet: the machine doesn't move first) and THE GATE (the drawings may one day stop it), a03 THE MAP (kept
      back: the mountain's people stay hidden), a06 VARENNE (executed: he never leads his people into the fire again;
      spared: the chance that he changes). b01 and a04 already read as two goods.
-2. The 7 new distinct missions (A01b, A02b, A03b, A04b, A05b, A06b, A07b), one at a time, each with its pilot.
-3. The versions, slot by slot.
+2. DONE (0.38.470): the 7 new distinct missions, each with its pilot, sim, test and build doc
+   (docs/campaign_<id>_build.md): a01b_marseille, a02b_refugee_road, a03b_smugglers, a04b_barges, a05b_long_way,
+   a06b_pulpits, a07b_porta_pia. Wiring: p01 -> a01b on families leave; b01 -> a03b on teles quiet (the canon, so a03
+   is now reached only by older saves); c01 -> a02b on gate people; a01/a01b -> a06b on presses seized; a02/a02b -> a04b
+   on line fell_back; a03/a03b -> a05b on map withheld; a04/a04b -> a07b on broken melted (a07 / a07b `only_if` on it).
+   Every branch in its storylines (a07b in all three), a war map pin each; hubs, hotspots and talks read a branch as
+   its slot (CampaignMenu.hub_now, sides_ok, flags_ok through Campaign.is_done / done_entry).
+3. DONE (0.38.470): the versions in both missions of each slot (version_data, shown on the briefing): a01 by c01
+   saved; a02 by c01 bells x cut; a03 by b01 saved; a04 by c01 jakob x gate (new: Greta Lanz); a05 by b01 clutch /
+   saved; a06 by p01 families x a01 lyon; a07 by a06 varenne x a03 map.
 4. Then the same plan for Act 2 (about 150) and Act 3 (about 300).
