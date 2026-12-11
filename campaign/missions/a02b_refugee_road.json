@@ -1,0 +1,6339 @@
+{
+	"id": "a02b_refugee_road",
+	"branch_of": "a02_furth",
+	"title": "The Refugee Road",
+	"summary": "The Reichswald, March 2768. Nuremberg's people wintered in the forest camps. Now the machine's first copies are hunting them, and the guild walks them to Fürth.",
+	"map": "campaign:regnitz_road",
+	"voice": "a02b",
+	"light": "winter_day",
+	"weather": "snow",
+	"expansion_spots": false,
+	"manual_end": true,
+	"difficulty": {
+		"easy": {
+			"clocks": 1.25,
+			"spawns": 0.75
+		},
+		"hard": {
+			"clocks": 0.9,
+			"spawns": 1.2
+		}
+	},
+	"modes": [
+		"solo",
+		"coop",
+		"versus"
+	],
+	"solo_sides": [
+		"guild",
+		"machine"
+	],
+	"versions": {
+		"pick": [
+			{
+				"if": {
+					"all": [
+						{
+							"past": {
+								"c01_thirteenth.bells": "rung"
+							}
+						},
+						{
+							"past": {
+								"c01_thirteenth.cut": "yes"
+							}
+						}
+					]
+				},
+				"id": "trusted_one"
+			},
+			{
+				"if": {
+					"past": {
+						"c01_thirteenth.bells": "rung"
+					}
+				},
+				"id": "trusted_two"
+			},
+			{
+				"if": {
+					"past": {
+						"c01_thirteenth.cut": "yes"
+					}
+				},
+				"id": "watched_one"
+			}
+		],
+		"default": "watched_two",
+		"labels": {
+			"trusted_one": "TRUSTED, ONE BANK: you rang the bells, so the Crown sends soldiers with you. You cut the links, so the machine comes on one bank.",
+			"trusted_two": "TRUSTED, TWO BANKS: you rang the bells, so the Crown sends soldiers with you. The links stand, so the machine comes on both banks.",
+			"watched_one": "WATCHED, ONE BANK: the bells stayed quiet, so the Crown only watches you. You cut the links, so the machine comes on one bank.",
+			"watched_two": "WATCHED, TWO BANKS: the bells stayed quiet, so the Crown only watches you. The links stand, so the machine comes on both banks."
+		}
+	},
+	"version_data": {
+		"trusted_two": {
+			"areas": {
+				"second_gate": [
+					99,
+					9,
+					8,
+					7
+				]
+			}
+		},
+		"watched_two": {
+			"areas": {
+				"second_gate": [
+					99,
+					9,
+					8,
+					7
+				]
+			}
+		}
+	},
+	"sides": [
+		{
+			"id": "guild",
+			"name": "The Guild and the People",
+			"about": "Meister Hollweg's guild, with Nuremberg's people it saved at the gate, on the road to Fürth."
+		},
+		{
+			"id": "machine",
+			"name": "The Machine",
+			"about": "Nuremberg's new masters, and the first copies they grew in the forest. They hunt."
+		}
+	],
+	"teams": [
+		{
+			"id": "guild",
+			"side": "guild",
+			"faction": "clockwork",
+			"colour": 0,
+			"start": "none",
+			"camera": "guild_start",
+			"gold": 0,
+			"control": {
+				"solo": "p1",
+				"coop": "p1",
+				"versus": "p1",
+				"foe": "script"
+			},
+			"roster": {
+				"allow": [
+					"clocktower",
+					"cog_press",
+					"mainspring",
+					"regulator",
+					"movement_works",
+					"winder",
+					"clock_soldier",
+					"springer",
+					"netter",
+					"escapement"
+				],
+				"new": [
+					"springer",
+					"netter"
+				]
+			}
+		},
+		{
+			"id": "army",
+			"side": "guild",
+			"faction": "crown",
+			"colour": 4,
+			"start": "none",
+			"camera": "muster",
+			"powder": 300,
+			"control": {
+				"solo": "script",
+				"coop": "p2",
+				"versus": "script"
+			}
+		},
+		{
+			"id": "people",
+			"side": "guild",
+			"faction": "crown",
+			"colour": 3,
+			"start": "none",
+			"camera": "muster",
+			"control": {
+				"solo": "script",
+				"coop": "script",
+				"versus": "script"
+			}
+		},
+		{
+			"id": "machine",
+			"side": "machine",
+			"faction": "clockwork",
+			"colour": 1,
+			"start": "none",
+			"camera": "south_gate",
+			"gold": 0,
+			"roster": {
+				"deny": [
+					"cuckoo_house",
+					"cuckoo",
+					"great_winder",
+					"brass_serpent",
+					"serpent_gear_s",
+					"serpent_gear_b",
+					"ballista",
+					"heavy_works",
+					"pendulum",
+					"cog_press",
+					"mainspring",
+					"clocktower"
+				]
+			},
+			"control": {
+				"solo": "script",
+				"coop": "script",
+				"versus": "p2"
+			}
+		}
+	],
+	"areas": {
+		"camp_1": [
+			97,
+			63,
+			6,
+			4
+		],
+		"camp_2": [
+			104,
+			50,
+			6,
+			5
+		],
+		"camp_3": [
+			109,
+			66,
+			6,
+			5
+		],
+		"camp_4": [
+			89,
+			72,
+			6,
+			4
+		],
+		"muster": [
+			94,
+			57,
+			6,
+			5
+		],
+		"guild_start": [
+			96,
+			59,
+			6,
+			4
+		],
+		"r1": [
+			87,
+			55,
+			4,
+			4
+		],
+		"r2": [
+			79,
+			51,
+			4,
+			4
+		],
+		"r3": [
+			71,
+			47,
+			4,
+			4
+		],
+		"r4": [
+			63,
+			43,
+			4,
+			4
+		],
+		"r5": [
+			56,
+			38,
+			4,
+			4
+		],
+		"r6": [
+			50,
+			33,
+			4,
+			4
+		],
+		"line_gate": [
+			43,
+			31,
+			5,
+			6
+		],
+		"furth_in": [
+			31,
+			25,
+			8,
+			6
+		],
+		"road_east": [
+			76,
+			46,
+			26,
+			16
+		],
+		"road_mid": [
+			56,
+			36,
+			22,
+			16
+		],
+		"road_west": [
+			44,
+			28,
+			16,
+			14
+		],
+		"furth": [
+			28,
+			21,
+			17,
+			16
+		],
+		"line": [
+			44,
+			21,
+			5,
+			25
+		],
+		"dig_post": [
+			38,
+			28,
+			6,
+			12
+		],
+		"barges": [
+			24,
+			3,
+			6,
+			9
+		],
+		"church": [
+			35,
+			32,
+			5,
+			4
+		],
+		"south_gate": [
+			111,
+			35,
+			9,
+			5
+		],
+		"west_gate": [
+			99,
+			9,
+			8,
+			7
+		],
+		"city": [
+			110,
+			0,
+			18,
+			32
+		],
+		"copy_a": [
+			96,
+			37,
+			7,
+			6
+		],
+		"copy_b": [
+			77,
+			27,
+			7,
+			6
+		],
+		"copy_n": [
+			63,
+			6,
+			7,
+			6
+		],
+		"north_ford": [
+			60,
+			16,
+			7,
+			6
+		],
+		"north_bank": [
+			50,
+			2,
+			56,
+			14
+		],
+		"second_gate": [
+			111,
+			35,
+			9,
+			5
+		],
+		"flank_e": [
+			100,
+			44,
+			6,
+			6
+		],
+		"flank_m": [
+			70,
+			34,
+			6,
+			6
+		],
+		"flank_w": [
+			56,
+			26,
+			6,
+			5
+		],
+		"behind_line": [
+			26,
+			20,
+			19,
+			26
+		]
+	},
+	"counters": {
+		"woken": {
+			"start": 0
+		},
+		"groups_n": {
+			"start": 0
+		},
+		"people_n": {
+			"start": 0
+		},
+		"safe": {
+			"start": 0
+		},
+		"kept": {
+			"start": 0
+		},
+		"need": {
+			"start": 0
+		},
+		"margin": {
+			"start": 0
+		},
+		"need_many": {
+			"start": 0
+		},
+		"many_margin": {
+			"start": 0
+		},
+		"end_margin": {
+			"start": 0
+		},
+		"army": {
+			"start": 0
+		},
+		"hunts": {
+			"start": 0
+		},
+		"wake_gap": {
+			"start": 0
+		}
+	},
+	"exits": [
+		{
+			"area": "furth_in",
+			"tag": "people",
+			"counter": "safe",
+			"after": "part2"
+		}
+	],
+	"units": [
+		{
+			"team": "guild",
+			"kind": "missionary",
+			"as": "hollweg",
+			"count": 1,
+			"at": "guild_start",
+			"tag": "hollweg"
+		},
+		{
+			"team": "guild",
+			"kind": "labourer",
+			"as": "jakob",
+			"count": 1,
+			"at": "guild_start",
+			"tag": "jakob",
+			"if": {
+				"not": {
+					"past": {
+						"c01_thirteenth.jakob": "lost"
+					}
+				}
+			}
+		},
+		{
+			"team": "people",
+			"kind": "powder_wagon",
+			"as": "spring_cart",
+			"count": 1,
+			"at": "muster",
+			"tag": "spring_cart",
+			"tags": [
+				"column"
+			],
+			"fixed": true
+		},
+		{
+			"team": "guild",
+			"kind": "clock_soldier",
+			"count": 6,
+			"at": "guild_start",
+			"tag": "escort",
+			"fixed": true,
+			"if": {
+				"playing": "guild"
+			}
+		},
+		{
+			"team": "guild",
+			"kind": "springer",
+			"count": 2,
+			"at": "guild_start",
+			"tag": "escort",
+			"fixed": true,
+			"if": {
+				"playing": "guild"
+			}
+		},
+		{
+			"team": "guild",
+			"kind": "netter",
+			"count": 2,
+			"at": "guild_start",
+			"tag": "escort",
+			"fixed": true,
+			"if": {
+				"playing": "guild"
+			}
+		},
+		{
+			"team": "guild",
+			"kind": "winder",
+			"count": 3,
+			"at": "guild_start",
+			"tag": "escort",
+			"fixed": true,
+			"if": {
+				"playing": "guild"
+			}
+		},
+		{
+			"team": "guild",
+			"kind": "clock_soldier",
+			"count": 6,
+			"at": "guild_start",
+			"tag": "escort",
+			"fixed": true,
+			"if": {
+				"not": {
+					"playing": "guild"
+				}
+			}
+		},
+		{
+			"team": "guild",
+			"kind": "springer",
+			"count": 2,
+			"at": "guild_start",
+			"tag": "escort",
+			"fixed": true,
+			"if": {
+				"not": {
+					"playing": "guild"
+				}
+			}
+		},
+		{
+			"team": "guild",
+			"kind": "netter",
+			"count": 1,
+			"at": "guild_start",
+			"tag": "escort",
+			"fixed": true,
+			"if": {
+				"not": {
+					"playing": "guild"
+				}
+			}
+		},
+		{
+			"team": "guild",
+			"kind": "winder",
+			"count": 2,
+			"at": "guild_start",
+			"tag": "escort",
+			"fixed": true,
+			"if": {
+				"not": {
+					"playing": "guild"
+				}
+			}
+		},
+		{
+			"team": "guild",
+			"kind": "clock_soldier",
+			"count": 2,
+			"at": "guild_start",
+			"tag": "escort",
+			"fixed": true,
+			"if": {
+				"all": [
+					{
+						"not": {
+							"playing": "guild"
+						}
+					},
+					{
+						"difficulty": [
+							"normal",
+							"hard"
+						]
+					}
+				]
+			}
+		},
+		{
+			"team": "guild",
+			"kind": "clock_soldier",
+			"count": 2,
+			"at": "guild_start",
+			"tag": "escort",
+			"fixed": true,
+			"if": {
+				"all": [
+					{
+						"not": {
+							"playing": "guild"
+						}
+					},
+					{
+						"difficulty": "hard"
+					}
+				]
+			}
+		},
+		{
+			"team": "guild",
+			"kind": "winder",
+			"count": 4,
+			"at": "muster",
+			"tag": "people_hands",
+			"fixed": true
+		},
+		{
+			"team": "people",
+			"kind": "labourer",
+			"as": "citizen",
+			"count": 6,
+			"at": "camp_1",
+			"tag": "group_1",
+			"tags": [
+				"people",
+				"column"
+			],
+			"order": "hold",
+			"fixed": true
+		},
+		{
+			"team": "people",
+			"kind": "labourer",
+			"as": "citizen",
+			"count": 6,
+			"at": "camp_2",
+			"tag": "group_2",
+			"tags": [
+				"people",
+				"column"
+			],
+			"order": "hold",
+			"fixed": true
+		},
+		{
+			"team": "people",
+			"kind": "labourer",
+			"as": "citizen",
+			"count": 6,
+			"at": "camp_3",
+			"tag": "group_3",
+			"tags": [
+				"people",
+				"column"
+			],
+			"order": "hold",
+			"fixed": true,
+			"if": {
+				"not": {
+					"past": {
+						"c01_thirteenth.saved": "few"
+					}
+				}
+			}
+		},
+		{
+			"team": "people",
+			"kind": "labourer",
+			"as": "citizen",
+			"count": 6,
+			"at": "camp_4",
+			"tag": "group_4",
+			"tags": [
+				"people",
+				"column"
+			],
+			"order": "hold",
+			"fixed": true,
+			"if": {
+				"past": {
+					"c01_thirteenth.saved": "many"
+				}
+			}
+		},
+		{
+			"team": "army",
+			"kind": "dismounted",
+			"count": 1,
+			"at": "muster",
+			"tag": "lieutenant",
+			"tags": [
+				"crown_escort"
+			],
+			"name": "Lieutenant Kessler",
+			"if": {
+				"version": [
+					"trusted_one",
+					"trusted_two"
+				]
+			}
+		},
+		{
+			"team": "army",
+			"kind": "musketeer",
+			"count": 6,
+			"at": "muster",
+			"tag": "crown_escort",
+			"fixed": true,
+			"if": {
+				"version": [
+					"trusted_one",
+					"trusted_two"
+				]
+			}
+		},
+		{
+			"team": "army",
+			"kind": "cuirassier",
+			"count": 2,
+			"at": "muster",
+			"tag": "crown_escort",
+			"fixed": true,
+			"if": {
+				"version": [
+					"trusted_one",
+					"trusted_two"
+				]
+			}
+		},
+		{
+			"team": "army",
+			"kind": "dismounted",
+			"count": 1,
+			"at": "muster",
+			"tag": "commissary",
+			"tags": [
+				"crown_escort"
+			],
+			"name": "The Commissary",
+			"if": {
+				"version": [
+					"watched_one",
+					"watched_two"
+				]
+			}
+		},
+		{
+			"team": "army",
+			"kind": "cuirassier",
+			"count": 2,
+			"at": "muster",
+			"tag": "crown_escort",
+			"fixed": true,
+			"if": {
+				"version": [
+					"watched_one",
+					"watched_two"
+				]
+			}
+		},
+		{
+			"team": "army",
+			"kind": "dismounted",
+			"count": 1,
+			"at": "dig_post",
+			"tag": "colonel",
+			"name": "Colonel von Rauch",
+			"order": "hold"
+		},
+		{
+			"team": "army",
+			"kind": "musketeer",
+			"count": 6,
+			"at": "dig_post",
+			"tag": "line_men",
+			"order": "hold",
+			"fixed": true
+		},
+		{
+			"team": "army",
+			"kind": "musketeer",
+			"count": 4,
+			"at": "dig_post",
+			"tag": "line_men",
+			"order": "hold",
+			"fixed": true,
+			"if": {
+				"version": [
+					"trusted_one",
+					"trusted_two"
+				]
+			}
+		},
+		{
+			"team": "army",
+			"kind": "cannon",
+			"count": 1,
+			"at": "dig_post",
+			"tag": "guns",
+			"order": "hold",
+			"fixed": true,
+			"if": {
+				"version": [
+					"trusted_one",
+					"trusted_two"
+				]
+			}
+		},
+		{
+			"team": "machine",
+			"kind": "clock_soldier",
+			"count": 3,
+			"at": "south_gate",
+			"tag": "gate_guard",
+			"order": "hold",
+			"if": {
+				"not": {
+					"playing": "machine"
+				}
+			}
+		},
+		{
+			"team": "machine",
+			"kind": "clock_soldier",
+			"count": 8,
+			"at": "south_gate",
+			"tag": "m_start",
+			"if": {
+				"playing": "machine"
+			}
+		},
+		{
+			"team": "machine",
+			"kind": "springer",
+			"count": 2,
+			"at": "south_gate",
+			"tag": "m_start",
+			"if": {
+				"playing": "machine"
+			}
+		},
+		{
+			"team": "machine",
+			"kind": "winder",
+			"count": 3,
+			"at": "south_gate",
+			"tag": "m_start",
+			"if": {
+				"playing": "machine"
+			}
+		}
+	],
+	"buildings": [
+		{
+			"team": "machine",
+			"kind": "clocktower",
+			"at": [
+				113,
+				36
+			],
+			"tag": "seed_s",
+			"name": "Nuremberg's seed"
+		},
+		{
+			"team": "machine",
+			"kind": "clocktower",
+			"at": [
+				97,
+				38
+			],
+			"tag": "copy_a",
+			"tags": [
+				"copies"
+			],
+			"name": "A copy"
+		},
+		{
+			"team": "machine",
+			"kind": "clocktower",
+			"at": [
+				78,
+				28
+			],
+			"tag": "copy_b",
+			"tags": [
+				"copies"
+			],
+			"name": "A copy"
+		},
+		{
+			"team": "machine",
+			"kind": "clocktower",
+			"at": [
+				64,
+				7
+			],
+			"tag": "copy_n",
+			"tags": [
+				"copies"
+			],
+			"name": "A copy",
+			"if": {
+				"version": [
+					"trusted_two",
+					"watched_two"
+				]
+			}
+		},
+		{
+			"team": "machine",
+			"kind": "movement_works",
+			"at": [
+				116,
+				42
+			],
+			"tag": "m_works",
+			"if": {
+				"playing": "machine"
+			}
+		}
+	],
+	"objectives": [
+		{
+			"id": "wake",
+			"side": "guild",
+			"primary": true,
+			"kind": "manual",
+			"text": "Wake the camps: {woken} of {groups_n}. Send any of your men into a camp and keep him there a moment: its people get up and go to the muster on the road.",
+			"phone": "Wake the camps: {woken} of {groups_n}. A man in each camp a moment."
+		},
+		{
+			"id": "copies_clock",
+			"side": "guild",
+			"primary": false,
+			"kind": "countdown",
+			"clock": "copies",
+			"text": "The copies start hunting in {clock:copies}. The road sets out then, whoever is ready."
+		},
+		{
+			"id": "hollweg",
+			"side": "guild",
+			"primary": true,
+			"kind": "protect",
+			"tag": "hollweg",
+			"text": "Meister Hollweg must live."
+		},
+		{
+			"id": "jakob",
+			"side": "guild",
+			"primary": false,
+			"kind": "protect",
+			"tag": "jakob",
+			"hidden": true,
+			"text": "Jakob must live."
+		},
+		{
+			"id": "people",
+			"side": "guild",
+			"primary": true,
+			"kind": "manual",
+			"hidden": true,
+			"text": "Bring Nuremberg's people to Fürth: {safe} of {people_n} safe, {kept} living. If fewer than half live, the road is lost. They walk on their own: guard them.",
+			"phone": "People to Fürth: {safe} of {people_n} safe, {kept} living. Half must live."
+		},
+		{
+			"id": "copies",
+			"side": "guild",
+			"primary": false,
+			"kind": "destroy",
+			"tag": "copies",
+			"hidden": true,
+			"text": "Burn the copies in the clearings (the red towers): while one stands it sends two hunters at the road."
+		},
+		{
+			"id": "dig_clock",
+			"side": "guild",
+			"primary": false,
+			"kind": "countdown",
+			"clock": "dig",
+			"hidden": true,
+			"text": "The Crown's line across the road is closed in {clock:dig}."
+		},
+		{
+			"id": "gap",
+			"side": "guild",
+			"primary": true,
+			"kind": "manual",
+			"hidden": true,
+			"text": "Hold the gap in the line, where the road goes through, until the line is closed. If four machines stand inside it, Fürth is lost."
+		},
+		{
+			"id": "m_catch",
+			"side": "machine",
+			"primary": true,
+			"kind": "manual",
+			"text": "Catch Nuremberg's people on the road: bring them under half ({kept} living of {people_n}), kill Meister Hollweg, or get four through the gap at Fürth before the line is closed."
+		},
+		{
+			"id": "m_line",
+			"side": "machine",
+			"primary": false,
+			"kind": "countdown",
+			"clock": "dig",
+			"hidden": true,
+			"text": "Fürth's line is closed in {clock:dig}."
+		}
+	],
+	"triggers": [
+		{
+			"id": "setup",
+			"when": {
+				"time": 0.5
+			},
+			"do": [
+				{
+					"spare": {
+						"tag": "seed_s",
+						"on": true
+					}
+				},
+				{
+					"spare": {
+						"tag": "spring_cart",
+						"on": true
+					}
+				},
+				{
+					"hurt": {
+						"tag": "copies",
+						"amount": 1100
+					}
+				},
+				{
+					"pace": {
+						"tag": "people",
+						"pace": 0.27
+					}
+				},
+				{
+					"pace": {
+						"tag": "spring_cart",
+						"pace": 0.345
+					}
+				},
+				{
+					"max_hp": {
+						"tag": "people",
+						"hp": 90
+					}
+				},
+				{
+					"ground": {
+						"name": "spring",
+						"from": "spring_cart",
+						"kind": "gear",
+						"team": "guild",
+						"r": 6,
+						"max": 6,
+						"wind": 0.08
+					}
+				},
+				{
+					"wind": {
+						"tag": "escort",
+						"share": 0.8
+					}
+				},
+				{
+					"counter": {
+						"name": "groups_n",
+						"set": 2
+					}
+				},
+				{
+					"deny": {
+						"team": "guild",
+						"kind": [
+							"clocktower",
+							"cog_press",
+							"mainspring",
+							"movement_works",
+							"escapement",
+							"heavy_works",
+							"regulator",
+							"winder",
+							"clock_soldier",
+							"springer",
+							"netter",
+							"pendulum"
+						],
+						"why": "On the road: nothing is built or made until Fürth."
+					}
+				}
+			]
+		},
+		{
+			"id": "groups_3",
+			"when": {
+				"all": [
+					{
+						"time": 0.5
+					},
+					{
+						"not": {
+							"past": {
+								"c01_thirteenth.saved": "few"
+							}
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"counter": {
+						"name": "groups_n",
+						"add": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "groups_4",
+			"when": {
+				"all": [
+					{
+						"time": 0.5
+					},
+					{
+						"past": {
+							"c01_thirteenth.saved": "many"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"counter": {
+						"name": "groups_n",
+						"add": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "jakob_obj",
+			"when": {
+				"all": [
+					{
+						"time": 0.5
+					},
+					{
+						"not": {
+							"past": {
+								"c01_thirteenth.jakob": "lost"
+							}
+						}
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "jakob",
+						"set": "active"
+					}
+				}
+			]
+		},
+		{
+			"id": "copies_go",
+			"when": {
+				"time": 1
+			},
+			"do": [
+				{
+					"clock": {
+						"name": "copies",
+						"secs": 180
+					}
+				}
+			]
+		},
+		{
+			"id": "intro",
+			"when": {
+				"all": [
+					{
+						"time": 1.5
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"h_1",
+						"u_tip1"
+					]
+				},
+				{
+					"ping": {
+						"area": "camp_1"
+					}
+				},
+				{
+					"ping": {
+						"area": "camp_2"
+					}
+				},
+				{
+					"ping": {
+						"area": "camp_3"
+					}
+				}
+			]
+		},
+		{
+			"id": "intro_cart",
+			"when": {
+				"fired": "intro"
+			},
+			"delay": 16,
+			"do": [
+				{
+					"say": [
+						"u_tip2"
+					]
+				},
+				{
+					"ping": {
+						"tag": "spring_cart"
+					}
+				}
+			]
+		},
+		{
+			"id": "intro_t",
+			"when": {
+				"all": [
+					{
+						"fired": "intro"
+					},
+					{
+						"version": [
+							"trusted_one",
+							"trusted_two"
+						]
+					}
+				]
+			},
+			"delay": 30,
+			"do": [
+				{
+					"say": [
+						"lt_1",
+						"h_lt"
+					]
+				}
+			]
+		},
+		{
+			"id": "intro_w",
+			"when": {
+				"all": [
+					{
+						"fired": "intro"
+					},
+					{
+						"version": [
+							"watched_one",
+							"watched_two"
+						]
+					}
+				]
+			},
+			"delay": 30,
+			"do": [
+				{
+					"say": [
+						"com_1",
+						"h_com"
+					]
+				}
+			]
+		},
+		{
+			"id": "intro_j",
+			"when": {
+				"all": [
+					{
+						"fired": "intro"
+					},
+					{
+						"not": {
+							"past": {
+								"c01_thirteenth.jakob": "lost"
+							}
+						}
+					}
+				]
+			},
+			"delay": 45,
+			"do": [
+				{
+					"say": [
+						"j_1"
+					]
+				}
+			]
+		},
+		{
+			"id": "intro_j2",
+			"when": {
+				"all": [
+					{
+						"fired": "intro_j"
+					},
+					{
+						"version": [
+							"trusted_two",
+							"watched_two"
+						]
+					}
+				]
+			},
+			"delay": 3,
+			"do": [
+				{
+					"say": [
+						"j_1_two"
+					]
+				},
+				{
+					"ping": {
+						"area": "north_ford"
+					}
+				}
+			]
+		},
+		{
+			"id": "intro_m",
+			"when": {
+				"all": [
+					{
+						"time": 1
+					},
+					{
+						"playing": "machine"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"m_intro",
+						"m_tip"
+					]
+				},
+				{
+					"give": {
+						"team": "machine",
+						"gold": 400,
+						"tension": 150
+					}
+				},
+				{
+					"ping": {
+						"area": "camp_2"
+					}
+				}
+			]
+		},
+		{
+			"id": "crown_walk",
+			"when": {
+				"time": 2
+			},
+			"do": [
+				{
+					"order": {
+						"tag": "crown_escort",
+						"do": "follow",
+						"leader": "spring_cart",
+						"within": 4,
+						"fight": 7
+					}
+				}
+			]
+		},
+		{
+			"id": "m_wound",
+			"when": {
+				"all": [
+					{
+						"time": 5
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"every": 5,
+			"do": [
+				{
+					"wind": {
+						"tag": "hunters",
+						"share": 0.9
+					}
+				}
+			]
+		},
+		{
+			"id": "m_wound_p",
+			"when": {
+				"all": [
+					{
+						"time": 5
+					},
+					{
+						"playing": "machine"
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"every": 5,
+			"do": [
+				{
+					"wind": {
+						"team": "machine",
+						"share": 0.9
+					}
+				}
+			]
+		},
+		{
+			"id": "wake_1",
+			"when": {
+				"all": [
+					{
+						"stay": {
+							"team": "guild",
+							"area": "camp_1",
+							"secs": 3
+						}
+					},
+					{
+						"count": {
+							"tag": "group_1",
+							"at_least": 1
+						}
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"order": {
+						"tag": "group_1",
+						"do": "move",
+						"to": "muster"
+					}
+				},
+				{
+					"counter": {
+						"name": "woken",
+						"add": 1
+					}
+				},
+				{
+					"say": [
+						"n_woken"
+					]
+				}
+			]
+		},
+		{
+			"id": "autowake_1",
+			"when": {
+				"all": [
+					{
+						"time": 20
+					},
+					{
+						"not": {
+							"playing": "guild"
+						}
+					},
+					{
+						"count": {
+							"tag": "group_1",
+							"at_least": 1
+						}
+					},
+					{
+						"not": {
+							"fired": "wake_1"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"order": {
+						"tag": "group_1",
+						"do": "move",
+						"to": "muster"
+					}
+				},
+				{
+					"counter": {
+						"name": "woken",
+						"add": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "hid_1",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"not": {
+							"fired": "wake_1"
+						}
+					},
+					{
+						"not": {
+							"fired": "autowake_1"
+						}
+					},
+					{
+						"count": {
+							"tag": "group_1",
+							"at_least": 1
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"remove": {
+						"tag": "group_1"
+					}
+				}
+			]
+		},
+		{
+			"id": "wake_2",
+			"when": {
+				"all": [
+					{
+						"stay": {
+							"team": "guild",
+							"area": "camp_2",
+							"secs": 3
+						}
+					},
+					{
+						"count": {
+							"tag": "group_2",
+							"at_least": 1
+						}
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"order": {
+						"tag": "group_2",
+						"do": "move",
+						"to": "muster"
+					}
+				},
+				{
+					"counter": {
+						"name": "woken",
+						"add": 1
+					}
+				},
+				{
+					"say": [
+						"n_woken"
+					]
+				}
+			]
+		},
+		{
+			"id": "autowake_2",
+			"when": {
+				"all": [
+					{
+						"time": 32
+					},
+					{
+						"not": {
+							"playing": "guild"
+						}
+					},
+					{
+						"count": {
+							"tag": "group_2",
+							"at_least": 1
+						}
+					},
+					{
+						"not": {
+							"fired": "wake_2"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"order": {
+						"tag": "group_2",
+						"do": "move",
+						"to": "muster"
+					}
+				},
+				{
+					"counter": {
+						"name": "woken",
+						"add": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "hid_2",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"not": {
+							"fired": "wake_2"
+						}
+					},
+					{
+						"not": {
+							"fired": "autowake_2"
+						}
+					},
+					{
+						"count": {
+							"tag": "group_2",
+							"at_least": 1
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"remove": {
+						"tag": "group_2"
+					}
+				}
+			]
+		},
+		{
+			"id": "wake_3",
+			"when": {
+				"all": [
+					{
+						"stay": {
+							"team": "guild",
+							"area": "camp_3",
+							"secs": 3
+						}
+					},
+					{
+						"count": {
+							"tag": "group_3",
+							"at_least": 1
+						}
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"order": {
+						"tag": "group_3",
+						"do": "move",
+						"to": "muster"
+					}
+				},
+				{
+					"counter": {
+						"name": "woken",
+						"add": 1
+					}
+				},
+				{
+					"say": [
+						"n_woken"
+					]
+				}
+			]
+		},
+		{
+			"id": "autowake_3",
+			"when": {
+				"all": [
+					{
+						"time": 44
+					},
+					{
+						"not": {
+							"playing": "guild"
+						}
+					},
+					{
+						"count": {
+							"tag": "group_3",
+							"at_least": 1
+						}
+					},
+					{
+						"not": {
+							"fired": "wake_3"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"order": {
+						"tag": "group_3",
+						"do": "move",
+						"to": "muster"
+					}
+				},
+				{
+					"counter": {
+						"name": "woken",
+						"add": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "hid_3",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"not": {
+							"fired": "wake_3"
+						}
+					},
+					{
+						"not": {
+							"fired": "autowake_3"
+						}
+					},
+					{
+						"count": {
+							"tag": "group_3",
+							"at_least": 1
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"remove": {
+						"tag": "group_3"
+					}
+				}
+			]
+		},
+		{
+			"id": "wake_4",
+			"when": {
+				"all": [
+					{
+						"stay": {
+							"team": "guild",
+							"area": "camp_4",
+							"secs": 3
+						}
+					},
+					{
+						"count": {
+							"tag": "group_4",
+							"at_least": 1
+						}
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"order": {
+						"tag": "group_4",
+						"do": "move",
+						"to": "muster"
+					}
+				},
+				{
+					"counter": {
+						"name": "woken",
+						"add": 1
+					}
+				},
+				{
+					"say": [
+						"n_woken"
+					]
+				}
+			]
+		},
+		{
+			"id": "autowake_4",
+			"when": {
+				"all": [
+					{
+						"time": 56
+					},
+					{
+						"not": {
+							"playing": "guild"
+						}
+					},
+					{
+						"count": {
+							"tag": "group_4",
+							"at_least": 1
+						}
+					},
+					{
+						"not": {
+							"fired": "wake_4"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"order": {
+						"tag": "group_4",
+						"do": "move",
+						"to": "muster"
+					}
+				},
+				{
+					"counter": {
+						"name": "woken",
+						"add": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "hid_4",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"not": {
+							"fired": "wake_4"
+						}
+					},
+					{
+						"not": {
+							"fired": "autowake_4"
+						}
+					},
+					{
+						"count": {
+							"tag": "group_4",
+							"at_least": 1
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"remove": {
+						"tag": "group_4"
+					}
+				}
+			]
+		},
+		{
+			"id": "e_1",
+			"when": {
+				"all": [
+					{
+						"fired": "wake_1"
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"delay": 5,
+			"do": [
+				{
+					"say": [
+						"e_1"
+					]
+				}
+			]
+		},
+		{
+			"id": "first_hunt",
+			"when": {
+				"all": [
+					{
+						"time": 70
+					},
+					{
+						"not": {
+							"playing": "machine"
+						}
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "clock_soldier",
+						"count": 2,
+						"at": "south_gate",
+						"tag": "first",
+						"tags": [
+							"hunters"
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "first",
+						"do": "attack",
+						"to": "camp_2"
+					}
+				},
+				{
+					"counter": {
+						"name": "hunts",
+						"add": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "first_say",
+			"when": {
+				"all": [
+					{
+						"fired": "first_hunt"
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"u_first"
+					]
+				},
+				{
+					"ping": {
+						"area": "camp_2"
+					}
+				}
+			]
+		},
+		{
+			"id": "warn",
+			"when": {
+				"all": [
+					{
+						"clock_left": {
+							"name": "copies",
+							"below": 40
+						}
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"u_warn"
+					]
+				}
+			]
+		},
+		{
+			"id": "woken_all",
+			"when": {
+				"all": [
+					{
+						"time": 3
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"every": 1,
+			"do": [
+				{
+					"counter": {
+						"name": "wake_gap",
+						"set": 0
+					}
+				},
+				{
+					"counter": {
+						"name": "wake_gap",
+						"add_counter": "woken"
+					}
+				},
+				{
+					"counter": {
+						"name": "wake_gap",
+						"sub_counter": "groups_n"
+					}
+				}
+			]
+		},
+		{
+			"id": "ready",
+			"when": {
+				"all": [
+					{
+						"time": 4
+					},
+					{
+						"counter": {
+							"name": "wake_gap",
+							"at_least": 0
+						}
+					},
+					{
+						"counter": {
+							"name": "woken",
+							"at_least": 2
+						}
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					}
+				]
+			},
+			"delay": 18,
+			"do": []
+		},
+		{
+			"id": "part2",
+			"when": {
+				"all": [
+					{
+						"any": [
+							{
+								"fired": "ready"
+							},
+							{
+								"clock_out": "copies"
+							}
+						]
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"delay": 1,
+			"do": [
+				{
+					"clock": {
+						"name": "copies",
+						"stop": true
+					}
+				},
+				{
+					"objective": {
+						"id": "copies_clock",
+						"set": "hidden"
+					}
+				},
+				{
+					"objective": {
+						"id": "wake",
+						"set": "done"
+					}
+				},
+				{
+					"objective": {
+						"id": "people",
+						"set": "active"
+					}
+				},
+				{
+					"objective": {
+						"id": "copies",
+						"set": "active"
+					}
+				},
+				{
+					"order": {
+						"tag": "column",
+						"do": "route",
+						"route": [
+							"r1",
+							"r2",
+							"r3"
+						],
+						"name": "road1"
+					}
+				},
+				{
+					"ping": {
+						"area": "r3"
+					}
+				}
+			]
+		},
+		{
+			"id": "road_count",
+			"when": {
+				"fired": "part2"
+			},
+			"delay": 0.5,
+			"do": [
+				{
+					"counter": {
+						"name": "people_n",
+						"count": {
+							"tag": "people"
+						}
+					}
+				},
+				{
+					"counter": {
+						"name": "need",
+						"share_of": "people_n",
+						"share": 0.5
+					}
+				},
+				{
+					"counter": {
+						"name": "need_many",
+						"share_of": "people_n",
+						"share": 0.8
+					}
+				},
+				{
+					"counter": {
+						"name": "kept",
+						"count": {
+							"tag": "people"
+						}
+					}
+				}
+			]
+		},
+		{
+			"id": "none_out",
+			"when": {
+				"all": [
+					{
+						"fired": "road_count"
+					},
+					{
+						"counter": {
+							"name": "people_n",
+							"below": 1
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_none"
+					]
+				},
+				{
+					"objective": {
+						"id": "people",
+						"set": "failed"
+					}
+				}
+			]
+		},
+		{
+			"id": "part2_say",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"h_2",
+						"u_tip3"
+					]
+				}
+			]
+		},
+		{
+			"id": "part2_hid",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"counter": {
+							"name": "wake_gap",
+							"below": 0
+						}
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"delay": 3,
+			"do": [
+				{
+					"say": [
+						"n_hid"
+					]
+				}
+			]
+		},
+		{
+			"id": "part2_m",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"playing": "machine"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"m_road"
+					]
+				},
+				{
+					"ping": {
+						"area": "r2"
+					}
+				}
+			]
+		},
+		{
+			"id": "g_escort",
+			"when": {
+				"all": [
+					{
+						"time": 2
+					},
+					{
+						"not": {
+							"playing": "guild"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"order": {
+						"tag": "escort",
+						"do": "follow",
+						"leader": "spring_cart",
+						"within": 4,
+						"fight": 7
+					}
+				},
+				{
+					"order": {
+						"tag": "people_hands",
+						"do": "follow",
+						"leader": "spring_cart",
+						"within": 3
+					}
+				},
+				{
+					"order": {
+						"tag": "hollweg",
+						"do": "follow",
+						"leader": "spring_cart",
+						"within": 2
+					}
+				},
+				{
+					"order": {
+						"tag": "jakob",
+						"do": "follow",
+						"leader": "spring_cart",
+						"within": 2
+					}
+				}
+			]
+		},
+		{
+			"id": "count_kept",
+			"when": {
+				"all": [
+					{
+						"fired": "road_count"
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"every": 1,
+			"do": [
+				{
+					"counter": {
+						"name": "kept",
+						"count": {
+							"tag": "people"
+						}
+					}
+				},
+				{
+					"counter": {
+						"name": "kept",
+						"add_counter": "safe"
+					}
+				},
+				{
+					"counter": {
+						"name": "margin",
+						"set": 0
+					}
+				},
+				{
+					"counter": {
+						"name": "margin",
+						"add_counter": "kept"
+					}
+				},
+				{
+					"counter": {
+						"name": "margin",
+						"sub_counter": "need"
+					}
+				}
+			]
+		},
+		{
+			"id": "e_lost",
+			"when": {
+				"all": [
+					{
+						"fired": "count_kept"
+					},
+					{
+						"counter": {
+							"name": "margin",
+							"below": 3
+						}
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"e_lost"
+					]
+				}
+			]
+		},
+		{
+			"id": "lost",
+			"when": {
+				"all": [
+					{
+						"fired": "count_kept"
+					},
+					{
+						"counter": {
+							"name": "margin",
+							"below": 0
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "people",
+						"set": "failed"
+					}
+				},
+				{
+					"objective": {
+						"id": "m_catch",
+						"set": "done"
+					}
+				}
+			]
+		},
+		{
+			"id": "m_won",
+			"when": {
+				"all": [
+					{
+						"playing": "machine"
+					},
+					{
+						"any": [
+							{
+								"fired": "lost"
+							},
+							{
+								"fired": "none_out"
+							},
+							{
+								"dead": "hollweg"
+							}
+						]
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					},
+					{
+						"not": {
+							"fired": "m_gap"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "m_catch",
+						"set": "done"
+					}
+				},
+				{
+					"flag": {
+						"furth": "fallen"
+					}
+				},
+				{
+					"win": "machine"
+				}
+			]
+		},
+		{
+			"id": "hunt_1",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"not": {
+							"playing": "machine"
+						}
+					}
+				]
+			},
+			"delay": 22,
+			"do": [
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "clock_soldier",
+						"count": 3,
+						"at": "south_gate",
+						"tag": "hunt1",
+						"tags": [
+							"hunters"
+						]
+					}
+				},
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "springer",
+						"count": 1,
+						"at": "south_gate",
+						"tag": "hunt1",
+						"tags": [
+							"hunters"
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "hunt1",
+						"do": "route",
+						"route": [
+							"flank_e",
+							"r1",
+							"r2"
+						],
+						"attack": true,
+						"name": "hunt1_way"
+					}
+				},
+				{
+					"counter": {
+						"name": "hunts",
+						"add": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "hunt_2",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"not": {
+							"playing": "machine"
+						}
+					},
+					{
+						"any": [
+							{
+								"route_done": "road1"
+							},
+							{
+								"fired": "hunt_2_late"
+							}
+						]
+					}
+				]
+			},
+			"do": [
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "clock_soldier",
+						"count": 3,
+						"at": "second_gate",
+						"tag": "hunt2",
+						"tags": [
+							"hunters"
+						]
+					}
+				},
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "springer",
+						"count": 1,
+						"at": "second_gate",
+						"tag": "hunt2",
+						"tags": [
+							"hunters"
+						]
+					}
+				},
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "netter",
+						"count": 1,
+						"at": "second_gate",
+						"tag": "hunt2",
+						"tags": [
+							"hunters"
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "hunt2",
+						"do": "route",
+						"route": [
+							"flank_m",
+							"r3"
+						],
+						"attack": true,
+						"name": "hunt2_way"
+					}
+				},
+				{
+					"counter": {
+						"name": "hunts",
+						"add": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "hunt_2_late",
+			"when": {
+				"fired": "part2"
+			},
+			"delay": 110,
+			"do": []
+		},
+		{
+			"id": "hunt_2n",
+			"when": {
+				"all": [
+					{
+						"fired": "hunt_2"
+					},
+					{
+						"version": [
+							"trusted_two",
+							"watched_two"
+						]
+					},
+					{
+						"not": {
+							"playing": "machine"
+						}
+					}
+				]
+			},
+			"delay": 6,
+			"do": [
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "clock_soldier",
+						"count": 3,
+						"at": "copy_n",
+						"tag": "hunt2n",
+						"tags": [
+							"hunters"
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "hunt2n",
+						"do": "route",
+						"route": [
+							"north_ford",
+							"flank_w",
+							"r5"
+						],
+						"attack": true,
+						"name": "hunt2n_way"
+					}
+				},
+				{
+					"counter": {
+						"name": "hunts",
+						"add": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "hunt_3",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"not": {
+							"playing": "machine"
+						}
+					},
+					{
+						"any": [
+							{
+								"count": {
+									"tag": "people",
+									"area": "r5",
+									"at_least": 1
+								}
+							},
+							{
+								"fired": "hunt_3_late"
+							}
+						]
+					}
+				]
+			},
+			"do": [
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "clock_soldier",
+						"count": 3,
+						"at": "copy_b",
+						"tag": "hunt3",
+						"tags": [
+							"hunters"
+						]
+					}
+				},
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "springer",
+						"count": 1,
+						"at": "copy_b",
+						"tag": "hunt3",
+						"tags": [
+							"hunters"
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "hunt3",
+						"do": "route",
+						"route": [
+							"flank_w",
+							"r6"
+						],
+						"attack": true,
+						"name": "hunt3_way"
+					}
+				},
+				{
+					"counter": {
+						"name": "hunts",
+						"add": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "hunt_3_late",
+			"when": {
+				"fired": "part2"
+			},
+			"delay": 200,
+			"do": []
+		},
+		{
+			"id": "tick_1",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"not": {
+							"past": {
+								"c01_thirteenth.jakob": "lost"
+							}
+						}
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"delay": 14,
+			"do": [
+				{
+					"say": [
+						"j_tick"
+					]
+				},
+				{
+					"sound": {
+						"name": "campaign/off_beat"
+					}
+				}
+			]
+		},
+		{
+			"id": "hunt_say",
+			"when": {
+				"all": [
+					{
+						"any": [
+							{
+								"fired": "hunt_1"
+							},
+							{
+								"fired": "hunt_2"
+							},
+							{
+								"fired": "hunt_3"
+							}
+						]
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"every": 30,
+			"times": 3,
+			"do": [
+				{
+					"say": [
+						"u_hunt"
+					]
+				}
+			]
+		},
+		{
+			"id": "hunt_2n_say",
+			"when": {
+				"all": [
+					{
+						"fired": "hunt_2n"
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"j_tick_n",
+						"u_hunt_n"
+					]
+				},
+				{
+					"ping": {
+						"area": "north_ford"
+					}
+				}
+			]
+		},
+		{
+			"id": "copy_a",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"not": {
+							"fired": "part3"
+						}
+					},
+					{
+						"not": {
+							"playing": "machine"
+						}
+					},
+					{
+						"not": {
+							"dead": "copy_a"
+						}
+					},
+					{
+						"count": {
+							"team": "machine",
+							"below": 34
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"delay": 50,
+			"every": 60,
+			"do": [
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "clock_soldier",
+						"count": 1,
+						"at": "copy_a",
+						"tag": "from_a",
+						"tags": [
+							"hunters"
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "from_a",
+						"do": "attack",
+						"to": "r2"
+					}
+				},
+				{
+					"counter": {
+						"name": "hunts",
+						"add": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "copy_b",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"not": {
+							"fired": "part3"
+						}
+					},
+					{
+						"not": {
+							"playing": "machine"
+						}
+					},
+					{
+						"not": {
+							"dead": "copy_b"
+						}
+					},
+					{
+						"count": {
+							"team": "machine",
+							"below": 34
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"delay": 75,
+			"every": 60,
+			"do": [
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "clock_soldier",
+						"count": 1,
+						"at": "copy_b",
+						"tag": "from_b",
+						"tags": [
+							"hunters"
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "from_b",
+						"do": "attack",
+						"to": "r4"
+					}
+				},
+				{
+					"counter": {
+						"name": "hunts",
+						"add": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "copy_n",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"not": {
+							"fired": "part3"
+						}
+					},
+					{
+						"not": {
+							"playing": "machine"
+						}
+					},
+					{
+						"not": {
+							"dead": "copy_n"
+						}
+					},
+					{
+						"count": {
+							"team": "machine",
+							"below": 34
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"delay": 95,
+			"every": 60,
+			"do": [
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "clock_soldier",
+						"count": 1,
+						"at": "copy_n",
+						"tag": "from_n",
+						"tags": [
+							"hunters"
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "from_n",
+						"do": "attack",
+						"to": "flank_w"
+					}
+				},
+				{
+					"counter": {
+						"name": "hunts",
+						"add": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "copy_say",
+			"when": {
+				"fired": "copy_a"
+			},
+			"do": [
+				{
+					"say": [
+						"n_copy",
+						"h_copy"
+					]
+				},
+				{
+					"ping": {
+						"tag": "copy_a"
+					}
+				}
+			]
+		},
+		{
+			"id": "copy_burnt",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"any": [
+							{
+								"dead": "copy_a"
+							},
+							{
+								"dead": "copy_b"
+							}
+						]
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_copy_burnt"
+					]
+				}
+			]
+		},
+		{
+			"id": "hunt",
+			"when": {
+				"all": [
+					{
+						"any": [
+							{
+								"fired": "first_hunt"
+							},
+							{
+								"fired": "part2"
+							}
+						]
+					},
+					{
+						"not": {
+							"playing": "machine"
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"every": 4,
+			"do": [
+				{
+					"order": {
+						"tag": "hunters",
+						"do": "hunt",
+						"prey": "people",
+						"within": 5
+					}
+				},
+				{
+					"order": {
+						"tag": "hunters",
+						"do": "hunt",
+						"prey": "hollweg",
+						"within": 3
+					}
+				}
+			]
+		},
+		{
+			"id": "hunt_on",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"not": {
+							"playing": "machine"
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"every": 8,
+			"do": [
+				{
+					"order": {
+						"tag": "hunters",
+						"do": "attack",
+						"to": "r3",
+						"idle": true,
+						"to_if": [
+							{
+								"if": {
+									"fired": "part3"
+								},
+								"to": "line_gate"
+							},
+							{
+								"if": {
+									"fired": "rest_over"
+								},
+								"to": "r5"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"id": "lt_fight",
+			"when": {
+				"all": [
+					{
+						"fired": "hunt_1"
+					},
+					{
+						"version": [
+							"trusted_one",
+							"trusted_two"
+						]
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"delay": 10,
+			"do": [
+				{
+					"say": [
+						"lt_fight"
+					]
+				}
+			]
+		},
+		{
+			"id": "com_watch",
+			"when": {
+				"all": [
+					{
+						"fired": "hunt_2"
+					},
+					{
+						"version": [
+							"watched_one",
+							"watched_two"
+						]
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"delay": 20,
+			"do": [
+				{
+					"say": [
+						"com_watch"
+					]
+				}
+			]
+		},
+		{
+			"id": "hurt",
+			"when": {
+				"all": [
+					{
+						"hurt": "hollweg"
+					},
+					{
+						"not": {
+							"past": {
+								"c01_thirteenth.jakob": "lost"
+							}
+						}
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"every": 60,
+			"times": 2,
+			"do": [
+				{
+					"say": [
+						"j_hurt"
+					]
+				}
+			]
+		},
+		{
+			"id": "rest",
+			"when": {
+				"all": [
+					{
+						"route_done": "road1"
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"order": {
+						"tag": "column",
+						"do": "hold"
+					}
+				},
+				{
+					"clock": {
+						"name": "rest",
+						"secs": 30,
+						"scale": false
+					}
+				},
+				{
+					"ping": {
+						"area": "r3"
+					}
+				}
+			]
+		},
+		{
+			"id": "rest_say",
+			"when": {
+				"all": [
+					{
+						"fired": "rest"
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_rest",
+						"e_rest",
+						"u_rest"
+					]
+				}
+			]
+		},
+		{
+			"id": "rest_over",
+			"when": {
+				"all": [
+					{
+						"fired": "rest"
+					},
+					{
+						"clock_out": "rest"
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"order": {
+						"tag": "column",
+						"do": "route",
+						"route": [
+							"r4",
+							"r5",
+							"r6",
+							"line_gate",
+							"furth_in"
+						],
+						"name": "road2"
+					}
+				},
+				{
+					"say": [
+						"n_go_on"
+					]
+				}
+			]
+		},
+		{
+			"id": "steeple",
+			"when": {
+				"all": [
+					{
+						"fired": "rest_over"
+					},
+					{
+						"count": {
+							"tag": "people",
+							"area": "r5",
+							"at_least": 1
+						}
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"h_steeple"
+					]
+				}
+			]
+		},
+		{
+			"id": "part3",
+			"when": {
+				"all": [
+					{
+						"fired": "rest_over"
+					},
+					{
+						"any": [
+							{
+								"count": {
+									"tag": "column",
+									"area": "road_west",
+									"at_least": 1
+								}
+							},
+							{
+								"route_done": "road2"
+							}
+						]
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "gap",
+						"set": "active"
+					}
+				},
+				{
+					"objective": {
+						"id": "dig_clock",
+						"set": "active"
+					}
+				},
+				{
+					"objective": {
+						"id": "m_line",
+						"set": "active"
+					}
+				},
+				{
+					"light": {
+						"to": "winter_dusk",
+						"secs": 60
+					}
+				},
+				{
+					"ping": {
+						"area": "line_gate"
+					}
+				}
+			]
+		},
+		{
+			"id": "dig_t",
+			"when": {
+				"all": [
+					{
+						"fired": "part3"
+					},
+					{
+						"version": [
+							"trusted_one",
+							"trusted_two"
+						]
+					}
+				]
+			},
+			"do": [
+				{
+					"clock": {
+						"name": "dig",
+						"secs": 100
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							20
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							21
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							22
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							23
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							24
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							25
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							26
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							27
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							28
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							39
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							40
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							41
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							42
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							43
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							44
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							49
+						],
+						"tag": "line_works"
+					}
+				}
+			]
+		},
+		{
+			"id": "dig_w",
+			"when": {
+				"all": [
+					{
+						"fired": "part3"
+					},
+					{
+						"version": [
+							"watched_one",
+							"watched_two"
+						]
+					}
+				]
+			},
+			"do": [
+				{
+					"clock": {
+						"name": "dig",
+						"secs": 160
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							20
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							21
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							22
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							23
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							24
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							25
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							26
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							27
+						],
+						"tag": "line_works"
+					}
+				}
+			]
+		},
+		{
+			"id": "dig_w2",
+			"when": {
+				"all": [
+					{
+						"fired": "dig_w"
+					},
+					{
+						"clock_left": {
+							"name": "dig",
+							"below": 80
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							28
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							39
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							40
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							41
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							42
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							43
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							44
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							49
+						],
+						"tag": "line_works"
+					}
+				}
+			]
+		},
+		{
+			"id": "dig_near",
+			"when": {
+				"all": [
+					{
+						"fired": "part3"
+					},
+					{
+						"clock_left": {
+							"name": "dig",
+							"below": 30
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							29
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							30
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							31
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							32
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							35
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							36
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							37
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "wall",
+						"at": [
+							46,
+							38
+						],
+						"tag": "line_works"
+					}
+				}
+			]
+		},
+		{
+			"id": "part3_say",
+			"when": {
+				"all": [
+					{
+						"fired": "part3"
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"col_3",
+						"h_3"
+					]
+				}
+			]
+		},
+		{
+			"id": "journeymen",
+			"when": {
+				"all": [
+					{
+						"fired": "part3"
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"delay": 6,
+			"do": [
+				{
+					"spawn": {
+						"team": "guild",
+						"kind": "clock_soldier",
+						"count": 4,
+						"at": "dig_post",
+						"tag": "journeymen",
+						"tags": [
+							"escort"
+						],
+						"fixed": true
+					}
+				},
+				{
+					"spawn": {
+						"team": "guild",
+						"kind": "netter",
+						"count": 1,
+						"at": "dig_post",
+						"tag": "journeymen",
+						"tags": [
+							"escort"
+						],
+						"fixed": true
+					}
+				},
+				{
+					"say": [
+						"u_journeymen"
+					]
+				},
+				{
+					"ping": {
+						"area": "dig_post"
+					}
+				}
+			]
+		},
+		{
+			"id": "cart_stops",
+			"when": {
+				"all": [
+					{
+						"fired": "part3"
+					},
+					{
+						"count": {
+							"tag": "spring_cart",
+							"area": "behind_line",
+							"at_least": 1
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"order": {
+						"tag": "spring_cart",
+						"do": "move",
+						"to": "dig_post"
+					}
+				}
+			]
+		},
+		{
+			"id": "gap_lost",
+			"when": {
+				"all": [
+					{
+						"fired": "part3"
+					},
+					{
+						"not": {
+							"fired": "closed"
+						}
+					},
+					{
+						"stay": {
+							"team": "machine",
+							"area": "behind_line",
+							"count": 4,
+							"secs": 8
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "gap",
+						"set": "failed"
+					}
+				},
+				{
+					"say": [
+						"col_gap_lost"
+					]
+				}
+			]
+		},
+		{
+			"id": "m_gap",
+			"when": {
+				"all": [
+					{
+						"fired": "gap_lost"
+					},
+					{
+						"playing": "machine"
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "m_catch",
+						"set": "done"
+					}
+				},
+				{
+					"flag": {
+						"furth": "fallen"
+					}
+				},
+				{
+					"win": "machine"
+				}
+			]
+		},
+		{
+			"id": "part3_t",
+			"when": {
+				"all": [
+					{
+						"fired": "part3_say"
+					},
+					{
+						"version": [
+							"trusted_one",
+							"trusted_two"
+						]
+					}
+				]
+			},
+			"delay": 2,
+			"do": [
+				{
+					"say": [
+						"col_3t"
+					]
+				}
+			]
+		},
+		{
+			"id": "part3_w",
+			"when": {
+				"all": [
+					{
+						"fired": "part3_say"
+					},
+					{
+						"version": [
+							"watched_one",
+							"watched_two"
+						]
+					}
+				]
+			},
+			"delay": 2,
+			"do": [
+				{
+					"say": [
+						"col_3w"
+					]
+				}
+			]
+		},
+		{
+			"id": "part3_m",
+			"when": {
+				"all": [
+					{
+						"fired": "part3"
+					},
+					{
+						"playing": "machine"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"m_dig"
+					]
+				},
+				{
+					"ping": {
+						"area": "line_gate"
+					}
+				}
+			]
+		},
+		{
+			"id": "gap_hold",
+			"when": {
+				"fired": "part3"
+			},
+			"delay": 10,
+			"do": [
+				{
+					"order": {
+						"tag": "crown_escort",
+						"do": "attack",
+						"to": "line_gate"
+					}
+				}
+			]
+		},
+		{
+			"id": "gap_hold_g",
+			"when": {
+				"all": [
+					{
+						"fired": "part3"
+					},
+					{
+						"not": {
+							"playing": "guild"
+						}
+					}
+				]
+			},
+			"delay": 10,
+			"do": [
+				{
+					"order": {
+						"tag": "escort",
+						"do": "attack",
+						"to": "line_gate"
+					}
+				}
+			]
+		},
+		{
+			"id": "safe_say",
+			"when": {
+				"all": [
+					{
+						"counter": {
+							"name": "safe",
+							"at_least": 1
+						}
+					},
+					{
+						"playing": "guild"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_safe"
+					]
+				}
+			]
+		},
+		{
+			"id": "last_1",
+			"when": {
+				"all": [
+					{
+						"fired": "part3"
+					},
+					{
+						"not": {
+							"playing": "machine"
+						}
+					}
+				]
+			},
+			"delay": 18,
+			"do": [
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "clock_soldier",
+						"count": 4,
+						"at": "copy_b",
+						"tag": "last1",
+						"tags": [
+							"hunters"
+						]
+					}
+				},
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "springer",
+						"count": 1,
+						"at": "copy_b",
+						"tag": "last1",
+						"tags": [
+							"hunters"
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "last1",
+						"do": "attack",
+						"to": "line_gate"
+					}
+				},
+				{
+					"counter": {
+						"name": "hunts",
+						"add": 1
+					}
+				},
+				{
+					"say": [
+						"u_last"
+					]
+				}
+			]
+		},
+		{
+			"id": "last_1n",
+			"when": {
+				"all": [
+					{
+						"fired": "last_1"
+					},
+					{
+						"version": [
+							"trusted_two",
+							"watched_two"
+						]
+					},
+					{
+						"not": {
+							"playing": "machine"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "clock_soldier",
+						"count": 2,
+						"at": "north_ford",
+						"tag": "last1n",
+						"tags": [
+							"hunters"
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "last1n",
+						"do": "attack",
+						"to": "line_gate"
+					}
+				},
+				{
+					"counter": {
+						"name": "hunts",
+						"add": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "last_2",
+			"when": {
+				"all": [
+					{
+						"fired": "part3"
+					},
+					{
+						"not": {
+							"playing": "machine"
+						}
+					}
+				]
+			},
+			"delay": 75,
+			"do": [
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "clock_soldier",
+						"count": 4,
+						"at": "flank_m",
+						"tag": "last2",
+						"tags": [
+							"hunters"
+						]
+					}
+				},
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "netter",
+						"count": 1,
+						"at": "flank_m",
+						"tag": "last2",
+						"tags": [
+							"hunters"
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "last2",
+						"do": "attack",
+						"to": "line_gate"
+					}
+				},
+				{
+					"counter": {
+						"name": "hunts",
+						"add": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "last_3",
+			"when": {
+				"all": [
+					{
+						"fired": "part3"
+					},
+					{
+						"version": [
+							"watched_one",
+							"watched_two"
+						]
+					},
+					{
+						"not": {
+							"playing": "machine"
+						}
+					}
+				]
+			},
+			"delay": 130,
+			"do": [
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "clock_soldier",
+						"count": 3,
+						"at": "flank_m",
+						"tag": "last3",
+						"tags": [
+							"hunters"
+						]
+					}
+				},
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "springer",
+						"count": 1,
+						"at": "flank_m",
+						"tag": "last3",
+						"tags": [
+							"hunters"
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "last3",
+						"do": "attack",
+						"to": "line_gate"
+					}
+				},
+				{
+					"counter": {
+						"name": "hunts",
+						"add": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "closed",
+			"when": {
+				"all": [
+					{
+						"fired": "part3"
+					},
+					{
+						"clock_out": "dig"
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"build": {
+						"team": "army",
+						"kind": "gate",
+						"at": [
+							46,
+							33
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"build": {
+						"team": "army",
+						"kind": "gate",
+						"at": [
+							46,
+							34
+						],
+						"tag": "line_works"
+					}
+				},
+				{
+					"objective": {
+						"id": "gap",
+						"set": "done"
+					}
+				},
+				{
+					"say": [
+						"col_closed"
+					]
+				},
+				{
+					"light": {
+						"to": "winter_night",
+						"secs": 20
+					}
+				},
+				{
+					"order": {
+						"tag": "people",
+						"do": "move",
+						"to": "furth_in"
+					}
+				}
+			]
+		},
+		{
+			"id": "count_end",
+			"when": {
+				"fired": "closed"
+			},
+			"delay": 12,
+			"do": [
+				{
+					"counter": {
+						"name": "army",
+						"count": {
+							"team": "army"
+						}
+					}
+				},
+				{
+					"tally": {
+						"flag": "furth",
+						"counter": "army",
+						"bands": [
+							[
+								0,
+								"thin"
+							],
+							[
+								10,
+								"strong"
+							]
+						]
+					}
+				},
+				{
+					"counter": {
+						"name": "many_margin",
+						"set": 0
+					}
+				},
+				{
+					"counter": {
+						"name": "many_margin",
+						"add_counter": "safe"
+					}
+				},
+				{
+					"counter": {
+						"name": "many_margin",
+						"sub_counter": "need_many"
+					}
+				},
+				{
+					"counter": {
+						"name": "end_margin",
+						"set": 0
+					}
+				},
+				{
+					"counter": {
+						"name": "end_margin",
+						"add_counter": "safe"
+					}
+				},
+				{
+					"counter": {
+						"name": "end_margin",
+						"sub_counter": "need"
+					}
+				},
+				{
+					"tally": {
+						"flag": "road",
+						"counter": "safe",
+						"bands": [
+							[
+								0,
+								"few"
+							]
+						]
+					}
+				},
+				{
+					"flag": {
+						"jakob": "alive"
+					}
+				}
+			]
+		},
+		{
+			"id": "road_many",
+			"when": {
+				"all": [
+					{
+						"fired": "count_end"
+					},
+					{
+						"counter": {
+							"name": "many_margin",
+							"at_least": 0
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"flag": {
+						"road": "many"
+					}
+				}
+			]
+		},
+		{
+			"id": "road_some",
+			"when": {
+				"all": [
+					{
+						"fired": "count_end"
+					},
+					{
+						"counter": {
+							"name": "many_margin",
+							"below": 0
+						}
+					},
+					{
+						"counter": {
+							"name": "end_margin",
+							"at_least": 0
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"flag": {
+						"road": "some"
+					}
+				}
+			]
+		},
+		{
+			"id": "road_few",
+			"when": {
+				"all": [
+					{
+						"fired": "count_end"
+					},
+					{
+						"counter": {
+							"name": "end_margin",
+							"below": 0
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"flag": {
+						"road": "few"
+					}
+				}
+			]
+		},
+		{
+			"id": "jakob_gone",
+			"when": {
+				"all": [
+					{
+						"fired": "count_end"
+					},
+					{
+						"any": [
+							{
+								"dead": "jakob"
+							},
+							{
+								"past": {
+									"c01_thirteenth.jakob": "lost"
+								}
+							}
+						]
+					}
+				]
+			},
+			"do": [
+				{
+					"flag": {
+						"jakob": "lost"
+					}
+				}
+			]
+		},
+		{
+			"id": "people_done",
+			"when": {
+				"fired": "count_end"
+			},
+			"delay": 1,
+			"do": [
+				{
+					"objective": {
+						"id": "people",
+						"set": "done"
+					}
+				}
+			]
+		},
+		{
+			"id": "line_ask",
+			"when": {
+				"all": [
+					{
+						"fired": "count_end"
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"delay": 3,
+			"do": [
+				{
+					"say": [
+						"col_ask"
+					]
+				},
+				{
+					"choice": {
+						"id": "line",
+						"side": "guild",
+						"title": "THE LINE",
+						"line": "h_ask",
+						"default": "held",
+						"time": 120,
+						"options": [
+							{
+								"id": "held",
+								"label": "HOLD THE RIVER LINE",
+								"about": "Colonel von Rauch: dig in on the river. Fürth's houses stand, and the guild works inside his line.",
+								"do": [
+									{
+										"say": [
+											"col_held",
+											"h_held"
+										]
+									}
+								]
+							},
+							{
+								"id": "fell_back",
+								"label": "FALL BACK TO THE BARGES",
+								"about": "The guild's craftsmen and their families go down the river to Bamberg tonight. The town is left to the soldiers.",
+								"do": [
+									{
+										"say": [
+											"h_fell",
+											"col_fell"
+										]
+									}
+								]
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"id": "line_done",
+			"when": {
+				"all": [
+					{
+						"fired": "line_ask"
+					},
+					{
+						"any": [
+							{
+								"flag": {
+									"line": "held"
+								}
+							},
+							{
+								"flag": {
+									"line": "fell_back"
+								}
+							}
+						]
+					}
+				]
+			},
+			"delay": 1,
+			"do": []
+		},
+		{
+			"id": "the_end",
+			"when": {
+				"all": [
+					{
+						"fired": "line_done"
+					},
+					{
+						"not": {
+							"fired": "m_won"
+						}
+					}
+				]
+			},
+			"delay": 7,
+			"do": [
+				{
+					"win": "guild"
+				}
+			]
+		},
+		{
+			"id": "m_income",
+			"when": {
+				"all": [
+					{
+						"time": 30
+					},
+					{
+						"playing": "machine"
+					}
+				]
+			},
+			"every": 30,
+			"do": [
+				{
+					"give": {
+						"team": "machine",
+						"gold": 180,
+						"tension": 20
+					}
+				}
+			]
+		},
+		{
+			"id": "m_copy_income",
+			"when": {
+				"all": [
+					{
+						"time": 30
+					},
+					{
+						"playing": "machine"
+					},
+					{
+						"any": [
+							{
+								"not": {
+									"dead": "copy_a"
+								}
+							},
+							{
+								"not": {
+									"dead": "copy_b"
+								}
+							}
+						]
+					}
+				]
+			},
+			"every": 30,
+			"do": [
+				{
+					"give": {
+						"team": "machine",
+						"gold": 60
+					}
+				}
+			]
+		},
+		{
+			"id": "m_free",
+			"when": {
+				"all": [
+					{
+						"time": 60
+					},
+					{
+						"playing": "machine"
+					},
+					{
+						"count": {
+							"team": "machine",
+							"below": 50
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"every": 40,
+			"do": [
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "clock_soldier",
+						"count": 2,
+						"at": "south_gate",
+						"tag": "m_free",
+						"fixed": true
+					}
+				}
+			]
+		},
+		{
+			"id": "m_free_a",
+			"when": {
+				"all": [
+					{
+						"time": 60
+					},
+					{
+						"playing": "machine"
+					},
+					{
+						"not": {
+							"dead": "copy_a"
+						}
+					},
+					{
+						"count": {
+							"team": "machine",
+							"below": 50
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"every": 40,
+			"do": [
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "clock_soldier",
+						"count": 1,
+						"at": "copy_a",
+						"tag": "m_free",
+						"fixed": true
+					}
+				}
+			]
+		},
+		{
+			"id": "m_free_b",
+			"when": {
+				"all": [
+					{
+						"time": 60
+					},
+					{
+						"playing": "machine"
+					},
+					{
+						"not": {
+							"dead": "copy_b"
+						}
+					},
+					{
+						"count": {
+							"team": "machine",
+							"below": 50
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"every": 40,
+			"do": [
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "clock_soldier",
+						"count": 1,
+						"at": "copy_b",
+						"tag": "m_free",
+						"fixed": true
+					}
+				}
+			]
+		},
+		{
+			"id": "m_free_n",
+			"when": {
+				"all": [
+					{
+						"time": 60
+					},
+					{
+						"playing": "machine"
+					},
+					{
+						"not": {
+							"dead": "copy_n"
+						}
+					},
+					{
+						"count": {
+							"team": "machine",
+							"below": 50
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"every": 40,
+			"do": [
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "clock_soldier",
+						"count": 1,
+						"at": "copy_n",
+						"tag": "m_free",
+						"fixed": true
+					}
+				}
+			]
+		},
+		{
+			"id": "g_answer",
+			"when": {
+				"all": [
+					{
+						"time": 20
+					},
+					{
+						"not": {
+							"playing": "guild"
+						}
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"fired": "the_end"
+								},
+								{
+									"fired": "m_won"
+								},
+								{
+									"fired": "lost"
+								},
+								{
+									"fired": "gap_lost"
+								},
+								{
+									"fired": "none_out"
+								}
+							]
+						}
+					}
+				]
+			},
+			"every": 4,
+			"do": [
+				{
+					"order": {
+						"tag": "escort",
+						"only_team": "guild",
+						"do": "hunt",
+						"prey_team": "machine",
+						"within": 7
+					}
+				}
+			]
+		},
+		{
+			"id": "ladder_new",
+			"when": {
+				"time": 5
+			},
+			"do": [
+				{
+					"say": [
+						"new_springer",
+						"new_netter"
+					]
+				}
+			]
+		}
+	],
+	"heroes": [
+		"hollweg"
+	],
+	"speakers": {
+		"king": {
+			"name": "The King",
+			"side": "guild",
+			"portrait": "res://campaign/hub/rome_king_face.png"
+		},
+		"hollweg": {
+			"name": "Meister Hollweg",
+			"side": "guild",
+			"portrait": "res://campaign/hub/nuremberg_hollweg_face.png"
+		},
+		"jakob": {
+			"name": "Jakob",
+			"side": "guild"
+		},
+		"ulrich": {
+			"name": "Master Ulrich",
+			"side": "guild"
+		},
+		"ebner": {
+			"name": "Frau Ebner",
+			"side": "guild"
+		},
+		"lieutenant": {
+			"name": "Lieutenant Kessler",
+			"side": "guild"
+		},
+		"commissary": {
+			"name": "The Commissary",
+			"side": "guild",
+			"portrait": "res://campaign/portraits/commissary.png"
+		},
+		"colonel": {
+			"name": "Colonel von Rauch",
+			"side": "guild",
+			"portrait": "res://campaign/portraits/colonel.png"
+		},
+		"narrator": {
+			"name": "The Refugee Road",
+			"side": "guild"
+		},
+		"machine": {
+			"name": "The Machine",
+			"side": "machine"
+		},
+		"new": {
+			"name": "NEW IN YOUR ARMY",
+			"side": "guild"
+		}
+	},
+	"lines": {
+		"k_open1": {
+			"who": "king",
+			"text": "Nuremberg fell at Advent. Hollweg chose the people at the gate, and the drawings burned."
+		},
+		"k_open2": {
+			"who": "king",
+			"text": "The people wintered in the forest south of the city. In March the machine went looking for them."
+		},
+		"h_open1": {
+			"who": "hollweg",
+			"text": "Four thousand souls in charcoal huts and tents. We kept them alive on what the Crown sent and what the forest gave."
+		},
+		"h_open2": {
+			"who": "hollweg",
+			"text": "Then the ticking came through the trees. Small towers, grown in the clearings. Copies of the thing I made."
+		},
+		"k_open_m": {
+			"who": "king",
+			"text": "The Machine has no voice and kept no account. We know that March by what it did."
+		},
+		"k_open_m2": {
+			"who": "king",
+			"text": "It grew copies of itself in the forest, and sent them after the people who got away."
+		},
+		"h_1": {
+			"who": "hollweg",
+			"text": "Wake the camps. Everyone to the road. We walk to Fürth today.",
+			"to": "guild"
+		},
+		"u_tip1": {
+			"who": "ulrich",
+			"text": "Send one of ours into each camp, Meister, and keep him there a moment. They will follow him to the road. The camps are marked on the map.",
+			"to": "guild"
+		},
+		"u_tip2": {
+			"who": "ulrich",
+			"text": "And keep the soldiers near your spring cart. Its brass plates wind them. Far from it they run down.",
+			"to": "guild"
+		},
+		"lt_1": {
+			"who": "lieutenant",
+			"text": "Colonel von Rauch sends his compliments, Meister. My men walk with you to Fürth. He is digging a line there.",
+			"to": "guild"
+		},
+		"h_lt": {
+			"who": "hollweg",
+			"text": "Then we owe him for the bells twice over. Thank him for me.",
+			"to": "guild"
+		},
+		"com_1": {
+			"who": "commissary",
+			"text": "I ride with you, Meister. To see where your machines go. The Crown has read Father Ferrer's letter.",
+			"to": "guild"
+		},
+		"h_com": {
+			"who": "hollweg",
+			"text": "Watch the people, then. They are what we are carrying.",
+			"to": "guild"
+		},
+		"j_1": {
+			"who": "jakob",
+			"text": "Meister. The ticking is in the trees east of us. Off the beat. I counted three towers.",
+			"to": "guild"
+		},
+		"j_1_two": {
+			"who": "jakob",
+			"text": "And north, over the Pegnitz. The links you could not cut are still ticking.",
+			"to": "guild"
+		},
+		"n_woken": {
+			"who": "narrator",
+			"text": "A camp gets up. The people take what they can carry and go to the road.",
+			"to": "guild"
+		},
+		"e_1": {
+			"who": "ebner",
+			"text": "We buried my husband by the charcoal pits. Do not let them take the rest of us, Meister.",
+			"to": "guild"
+		},
+		"u_first": {
+			"who": "ulrich",
+			"text": "Two of them at the camp under the walls! They have found the people!",
+			"to": "guild"
+		},
+		"u_warn": {
+			"who": "ulrich",
+			"text": "The ticking is getting louder, Meister. Not long now.",
+			"to": "guild"
+		},
+		"h_2": {
+			"who": "hollweg",
+			"text": "On the road. Walk, all of you. Do not stop for anything.",
+			"to": "guild"
+		},
+		"u_tip3": {
+			"who": "ulrich",
+			"text": "They walk on their own, Meister. Our soldiers must stay with them. The towers in the clearings send hunters while they stand.",
+			"to": "guild"
+		},
+		"n_hid": {
+			"who": "narrator",
+			"text": "The camps nobody woke stay in the forest. Those people hide in the charcoal pits.",
+			"to": "guild"
+		},
+		"n_none": {
+			"who": "narrator",
+			"text": "Nobody came out of the forest. The camps stayed hidden, and the road was never walked.",
+			"to": "guild"
+		},
+		"j_tick": {
+			"who": "jakob",
+			"text": "Listen. Off the beat, to the east. They are coming.",
+			"to": "guild"
+		},
+		"j_tick_n": {
+			"who": "jakob",
+			"text": "And from the north this time, over the ford.",
+			"to": "guild"
+		},
+		"u_hunt": {
+			"who": "ulrich",
+			"text": "Hunters on the road! Get between them and the people!",
+			"to": "guild"
+		},
+		"u_hunt_n": {
+			"who": "ulrich",
+			"text": "Over the north ford! They are coming over the Pegnitz!",
+			"to": "guild"
+		},
+		"n_copy": {
+			"who": "narrator",
+			"text": "A copy in the clearing sends out two more.",
+			"to": "guild"
+		},
+		"h_copy": {
+			"who": "hollweg",
+			"text": "Burn the towers and they stop. But every man who goes to burn one leaves the people.",
+			"to": "guild"
+		},
+		"n_copy_burnt": {
+			"who": "narrator",
+			"text": "A copy is burning. No more hunters from that clearing.",
+			"to": "guild"
+		},
+		"n_rest": {
+			"who": "narrator",
+			"text": "The burnt farm. The old and the children cannot go on without a rest.",
+			"to": "guild"
+		},
+		"e_rest": {
+			"who": "ebner",
+			"text": "Half a minute, Meister. Only half a minute, for the little ones.",
+			"to": "guild"
+		},
+		"u_rest": {
+			"who": "ulrich",
+			"text": "Then we hold here. Everyone round the farm.",
+			"to": "guild"
+		},
+		"n_go_on": {
+			"who": "narrator",
+			"text": "The column gets up and walks on.",
+			"to": "guild"
+		},
+		"e_lost": {
+			"who": "ebner",
+			"text": "They took the Kellers. The whole family.",
+			"to": "guild"
+		},
+		"h_steeple": {
+			"who": "hollweg",
+			"text": "There. Fürth's steeple. Keep walking.",
+			"to": "guild"
+		},
+		"lt_fight": {
+			"who": "lieutenant",
+			"text": "Form on the road! Fire as they come out of the trees!",
+			"to": "guild"
+		},
+		"com_watch": {
+			"who": "commissary",
+			"text": "Your machines fight for the people. I will write that down too, Meister.",
+			"to": "guild"
+		},
+		"j_hurt": {
+			"who": "jakob",
+			"text": "Meister, you are hurt. Stay by the cart.",
+			"to": "guild"
+		},
+		"col_3": {
+			"who": "colonel",
+			"text": "Meister! Bring them through the gap. My men are digging. When the line is closed, nothing gets through.",
+			"to": "guild"
+		},
+		"col_3t": {
+			"who": "colonel",
+			"text": "Half of it is dug already. Your bells bought that, Meister.",
+			"to": "guild"
+		},
+		"col_3w": {
+			"who": "colonel",
+			"text": "Nobody told me you were coming until this morning. We have only begun.",
+			"to": "guild"
+		},
+		"h_3": {
+			"who": "hollweg",
+			"text": "Hold the gap. The people first, then the soldiers, then us.",
+			"to": "guild"
+		},
+		"u_journeymen": {
+			"who": "ulrich",
+			"text": "Meister! We came out from the town. Four soldiers and a net. Where do you want us?",
+			"to": "guild"
+		},
+		"col_gap_lost": {
+			"who": "colonel",
+			"text": "They are through the gap! Fall back, fall back to the church!",
+			"to": "guild"
+		},
+		"u_last": {
+			"who": "ulrich",
+			"text": "Everything it has left, Meister! At the gap!",
+			"to": "guild"
+		},
+		"n_safe": {
+			"who": "narrator",
+			"text": "The people pass the church into Fürth. They are safe.",
+			"to": "guild"
+		},
+		"col_closed": {
+			"who": "colonel",
+			"text": "The line is closed. Fürth is behind it.",
+			"to": "guild"
+		},
+		"col_ask": {
+			"who": "colonel",
+			"text": "The people are in, Meister. I can hold this river all spring if your guild stays and builds for me."
+		},
+		"h_ask": {
+			"who": "hollweg",
+			"text": "The colonel wanted the guild inside his line. My journeymen had their families in that column."
+		},
+		"col_held": {
+			"who": "colonel",
+			"text": "Good. Fürth stands, then, and so do you."
+		},
+		"h_held": {
+			"who": "hollweg",
+			"text": "We stayed. We dug the rest of the line with his soldiers and built behind it."
+		},
+		"h_fell": {
+			"who": "hollweg",
+			"text": "We put the families on the barges that night, and went down the Regnitz to Bamberg."
+		},
+		"col_fell": {
+			"who": "colonel",
+			"text": "Go, then. My soldiers will hold Fürth without you, for as long as they can."
+		},
+		"m_intro": {
+			"who": "machine",
+			"text": "Tick. Tock. The ones who got away are in the forest. Find them before the line at Fürth is closed.",
+			"to": "machine"
+		},
+		"m_tip": {
+			"who": "machine",
+			"text": "Your copies in the clearings keep your constructs wound and send you cogs. Off your ground they run down.",
+			"to": "machine"
+		},
+		"m_road": {
+			"who": "machine",
+			"text": "They are on the road to Fürth. The column is slow.",
+			"to": "machine"
+		},
+		"m_dig": {
+			"who": "machine",
+			"text": "The line at Fürth is being dug. Hurry.",
+			"to": "machine"
+		},
+		"h_end1": {
+			"who": "hollweg",
+			"text": "We brought them in. Not all of them. The ones we brought had a roof by Easter."
+		},
+		"h_end_many": {
+			"who": "hollweg",
+			"text": "Nearly every family came through the gap."
+		},
+		"h_end_some": {
+			"who": "hollweg",
+			"text": "Most of the families came through. I still know the names of the others."
+		},
+		"h_end_few": {
+			"who": "hollweg",
+			"text": "Too few came through. I gave the people the drawings' place at the gate, and then I could not keep them."
+		},
+		"h_end_held": {
+			"who": "hollweg",
+			"text": "The guild stayed in Fürth, inside the colonel's line."
+		},
+		"h_end_fell": {
+			"who": "hollweg",
+			"text": "The guild went down the river. Every family of ours lived."
+		},
+		"h_end_jakob": {
+			"who": "hollweg",
+			"text": "Jakob walked beside the cart all the way, counting the ticking."
+		},
+		"k_end1": {
+			"who": "king",
+			"text": "He chose the people over the drawings. I have never held that against him."
+		},
+		"k_end2": {
+			"who": "king",
+			"text": "But a man who has no drawings must build from memory. Memory leaves things out."
+		},
+		"k_end_m1": {
+			"who": "king",
+			"text": "That is not how it went. Most of the people reached Fürth."
+		},
+		"k_end_m2": {
+			"who": "king",
+			"text": "If the column had broken, there would have been no one left to build Fürth's line."
+		},
+		"new_springer": {
+			"who": "new",
+			"to": "guild",
+			"text": "NEW: THE SPRINGER. Built at the Light Works once an Escapement ticks: it leaps over the line onto what stands behind it.",
+			"portrait": "res://assets/icons/springer.png"
+		},
+		"new_netter": {
+			"who": "new",
+			"to": "guild",
+			"text": "NEW: THE NETTER. Also from the Light Works with an Escapement: its chain and net hold a man fast while the others strike.",
+			"portrait": "res://assets/icons/netter.png"
+		}
+	},
+	"stills": {
+		"camps": {
+			"image": "res://campaign/stills/a02b_01.jpg",
+			"caption": "The Reichswald camps, March 2768."
+		},
+		"copies": {
+			"image": "res://campaign/stills/a02b_02.jpg",
+			"caption": "A copy in a clearing."
+		},
+		"road": {
+			"image": "res://campaign/stills/a02b_03.jpg",
+			"caption": "The road to Fürth."
+		},
+		"line": {
+			"image": "res://campaign/stills/a02b_04.jpg",
+			"caption": "The line is dug across the road."
+		},
+		"barges": {
+			"image": "res://campaign/stills/a02b_05.jpg",
+			"caption": "The barges on the Regnitz."
+		},
+		"rome": {
+			"image": "res://campaign/stills/c01_01.jpg",
+			"caption": "Rome, the present. The King listens; the clockmaker tells it."
+		}
+	},
+	"next": {
+		"guild": [
+			{
+				"if": {
+					"flag": {
+						"line": "fell_back"
+					}
+				},
+				"id": "a04b_barges"
+			},
+			{
+				"id": "a04_visit"
+			}
+		],
+		"machine": ""
+	},
+	"opening": {
+		"guild": [
+			{
+				"still": "rome",
+				"lines": [
+					"k_open1",
+					"k_open2"
+				]
+			},
+			{
+				"still": "camps",
+				"lines": [
+					"h_open1"
+				]
+			},
+			{
+				"still": "copies",
+				"lines": [
+					"h_open2"
+				]
+			}
+		],
+		"machine": [
+			{
+				"still": "rome",
+				"lines": [
+					"k_open_m"
+				]
+			},
+			{
+				"still": "copies",
+				"lines": [
+					"k_open_m2"
+				]
+			}
+		]
+	},
+	"ending": {
+		"guild": [
+			{
+				"still": "road",
+				"lines": [
+					"h_end1",
+					{
+						"id": "h_end_many",
+						"if": {
+							"flag": {
+								"road": "many"
+							}
+						}
+					},
+					{
+						"id": "h_end_some",
+						"if": {
+							"flag": {
+								"road": "some"
+							}
+						}
+					},
+					{
+						"id": "h_end_few",
+						"if": {
+							"flag": {
+								"road": "few"
+							}
+						}
+					},
+					{
+						"id": "h_end_jakob",
+						"if": {
+							"flag": {
+								"jakob": "alive"
+							}
+						}
+					}
+				]
+			},
+			{
+				"still": "line",
+				"lines": [
+					{
+						"id": "h_end_held",
+						"if": {
+							"not": {
+								"flag": {
+									"line": "fell_back"
+								}
+							}
+						}
+					}
+				]
+			},
+			{
+				"still": "barges",
+				"lines": [
+					{
+						"id": "h_end_fell",
+						"if": {
+							"flag": {
+								"line": "fell_back"
+							}
+						}
+					}
+				]
+			},
+			{
+				"still": "rome",
+				"lines": [
+					"k_end1",
+					"k_end2"
+				]
+			}
+		],
+		"machine": [
+			{
+				"still": "copies",
+				"lines": [
+					"k_end_m1"
+				]
+			},
+			{
+				"still": "rome",
+				"lines": [
+					"k_end_m2"
+				]
+			}
+		]
+	},
+	"briefing": {
+		"guild": {
+			"still": "camps",
+			"text": [
+				"The Reichswald, March 2768. Nuremberg's people wintered in the forest camps. The machine's copies are hunting them.",
+				"Wake the camps, then guard the people on the road to Fürth. They walk on their own. Keep your soldiers by them and by the spring cart.",
+				"At least half of the people must live. Meister Hollweg must live."
+			]
+		},
+		"machine": {
+			"still": "copies",
+			"text": [
+				"The Reichswald, March 2768. You are the Machine. The people who got away at Advent are walking to Fürth.",
+				"Bring the column under half, or kill Meister Hollweg, before the Crown closes its line at Fürth."
+			]
+		}
+	},
+	"debrief": {
+		"guild": {
+			"still": "line",
+			"title": "The people are in",
+			"text": "{safe} of {people_n} of Nuremberg's people reached Fürth.",
+			"text_if": [
+				{
+					"if": {
+						"flag": {
+							"furth": "strong"
+						}
+					},
+					"text": "The Crown kept its strength: {army} men on the line."
+				},
+				{
+					"if": {
+						"flag": {
+							"furth": "thin"
+						}
+					},
+					"text": "The Crown is thin: {army} men on the line."
+				},
+				{
+					"if": {
+						"flag": {
+							"jakob": "lost"
+						}
+					},
+					"text": "Jakob is not with the guild."
+				},
+				{
+					"if": {
+						"flag": {
+							"line": "held"
+						}
+					},
+					"text": "The guild stays in Fürth, inside the Crown's line."
+				},
+				{
+					"if": {
+						"flag": {
+							"line": "fell_back"
+						}
+					},
+					"text": "The guild and its families went down the river to Bamberg."
+				}
+			]
+		},
+		"machine": {
+			"still": "copies",
+			"title": "The road is broken",
+			"text": "The column never reached Fürth.",
+			"text_if": [
+				{
+					"if": {
+						"dead": "hollweg"
+					},
+					"text": "Meister Hollweg is dead."
+				}
+			]
+		}
+	}
+}

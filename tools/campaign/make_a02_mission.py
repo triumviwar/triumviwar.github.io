@@ -54,6 +54,12 @@ PEOPLE = past("gate", "people")
 FEW = past("saved", "few")
 MANY = past("saved", "many")
 SOME = {"all": [notpast("saved", "few"), notpast("saved", "many")]}
+# THE VERSIONS (the story tree, docs/campaign_act1_tree.md): c01 `bells` (the Crown TRUSTS the guild, or WATCHES it) x c01
+# `cut` (the sorties on ONE BANK or TWO). The same four as the slot's other branch, a02b_refugee_road.
+TRUSTED = {"version": ["trusted_one", "trusted_two"]}
+WATCHED = {"version": ["watched_one", "watched_two"]}
+ONE = {"version": ["trusted_one", "watched_one"]}
+TWO = {"version": ["trusted_two", "watched_two"]}
 
 DENY = ["cuckoo_house", "cuckoo", "great_winder", "brass_serpent", "serpent_gear_s", "serpent_gear_b", "ballista",
         "heavy_works", "pendulum"]
@@ -139,6 +145,21 @@ M = {
     "difficulty": {"easy": {"clocks": 1.25, "spawns": 0.75}, "hard": {"clocks": 0.9, "spawns": 1.2}},
     "modes": ["solo", "coop", "versus"],
     "solo_sides": ["guild", "machine"],
+    "versions": {
+        "pick": [{"if": {"all": [RUNG, CUT]}, "id": "trusted_one"}, {"if": RUNG, "id": "trusted_two"}, {"if": CUT, "id": "watched_one"}],
+        "default": "watched_two",
+        "labels": {
+            "trusted_one": "TRUSTED, ONE BANK: you rang the bells, so the Crown trusts the guild. You cut the links, so the sorties come on one bank.",
+            "trusted_two": "TRUSTED, TWO BANKS: you rang the bells, so the Crown trusts the guild. The links stand, so the sorties come on both banks.",
+            "watched_one": "WATCHED, ONE BANK: the bells stayed quiet, so the Crown watches the guild. You cut the links, so the sorties come on one bank.",
+            "watched_two": "WATCHED, TWO BANKS: the bells stayed quiet, so the Crown watches the guild. The links stand, so the sorties come on both banks.",
+        },
+    },
+    # (one area name, two places: the colonel's help in Part 3 waits on the south bank on one bank, on the road on two)
+    "version_data": {
+        "trusted_two": {"areas": {"help_at": [50, 15, 6, 8]}},
+        "watched_two": {"areas": {"help_at": [50, 15, 6, 8]}},
+    },
     "sides": [
         {"id": "guild", "name": "The Guild in Exile", "about": "Meister Hollweg's guild, rebuilt at Fürth with what it saved, beside the Crown's Franconian army."},
         {"id": "machine", "name": "The Machine", "about": "Nuremberg's new masters. They tick off the beat and they want Fürth."},
@@ -161,7 +182,7 @@ M = {
         "line_n": [55, 2, 6, 33], "line_s": [55, 40, 6, 17], "road_gate": [55, 15, 7, 8], "meadow_gate": [55, 45, 7, 8],
         "road_mid": [76, 16, 14, 9], "meadow_mid": [76, 42, 14, 10], "mill": [65, 54, 12, 8], "mill_road": [62, 46, 10, 7],
         "link_n": [88, 19, 6, 6], "link_s": [88, 40, 6, 6], "old_bridge": [96, 29, 8, 9],
-        "behind_line": [30, 1, 27, 58], "north_gate": [102, 14, 11, 9], "south_gate": [102, 44, 11, 9], "nuremberg": [104, 1, 23, 78],
+        "behind_line": [30, 1, 27, 58], "help_at": [47, 44, 9, 7], "north_gate": [102, 14, 11, 9], "south_gate": [102, 44, 11, 9], "nuremberg": [104, 1, 23, 78],
     },
     "counters": {"sorties": {"start": 0}, "army": {"start": 0}},
     "units": [
@@ -317,7 +338,7 @@ M = {
         # the waves that reach the line go on at the Honest One (their seeds keep them coming)
         {"id": "push", "when": {"all": [{"fired": "wave_1"}, NO_MACHINE, {"not": {"fired": "the_end"}}]}, "every": 20, "do": [
             {"order": {"tag": t, "do": "attack", "to": "honest_ring", "idle": True}}
-            for t in ["sortie1", "sortie2", "sortie3", "sortie3n", "mach_mill_grow", "mach_gate_grow", "tide"]]},
+            for t in ["sortie1", "sortie2", "sortie3", "sortie3n", "mach_mill_grow", "mach_gate_grow", "tide", "mill_north"]]},
         # stopped at the palisade they break it: those right by it go for the nearest stake (every 12 s)
         {"id": "breach", "when": {"all": [{"fired": "wave_1"}, NO_MACHINE, {"not": {"fired": "the_end"}}]}, "every": 12, "do": [
             {"order": {"team": "machine", "do": "hunt", "prey": "earthworks", "within": 3}}]},
@@ -381,6 +402,24 @@ M = {
         {"id": "hollweg_hurt", "when": {"all": [{"hurt": "hollweg"}, JAKOB, GUILD]}, "every": 60, "times": 2, "do": [{"say": ["j_hurt"]}, {"ping": {"area": "barn"}}]},
         {"id": "hollweg_hurt_c", "when": {"all": [{"hurt": "hollweg"}, {"not": JAKOB}, GUILD]}, "every": 60, "times": 2, "do": [{"say": ["col_hurt"]}, {"ping": {"area": "barn"}}]},
         {"id": "jakob_lost", "when": {"all": [{"time": 2}, {"dead": "jakob"}]}, "do": [{"say": ["h_jakob"]}]},
+        # ---- THE VERSIONS (c01 `bells` x `cut`)
+        # trusted: the colonel lends two riders for the mill (they wait at the help post, then ride with the reserve)
+        {"id": "v_riders", "when": {"all": [{"fired": "part3"}, TRUSTED]}, "delay": 4, "do": [
+            {"spawn": {"team": "army", "kind": "cuirassier", "count": 2, "at": "camp", "tag": "riders_help", "fixed": True, "order": {"do": "attack", "to": "help_at"}}},
+            {"say": ["col_riders"]}]},
+        # watched: the commissary posts two of his own guards (officers on foot) by the guild's barn (they guard Hollweg too)
+        {"id": "v_watch", "when": {"all": [{"fired": "part2"}, WATCHED]}, "delay": 30, "do": [
+            {"spawn": {"team": "army", "kind": "dismounted", "count": 2, "at": "camp", "tag": "watchers", "fixed": True, "order": {"do": "move", "to": "barn"}}},
+            {"say": ["com_watch"]}]},
+        # two banks: while the mill is seeded the north gate sends a party down the road as well
+        {"id": "v_north", "when": {"all": [{"fired": "part3"}, TWO, NO_MACHINE]}, "delay": 40, "do": [
+            {"spawn": {"team": "machine", "kind": "clock_soldier", "count": 3, "at": "north_gate", "tag": "mill_north"}},
+            {"spawn": {"team": "machine", "kind": "springer", "count": 1, "at": "north_gate", "tag": "mill_north"}},
+            {"order": {"tag": "mill_north", "do": "attack", "to": "road_gate"}}, {"say": ["col_north"]}, {"ping": {"area": "road_gate"}}]},
+        # one bank: the road is quiet; the colonel sends two more musketeers to the meadow gate
+        {"id": "v_one", "when": {"all": [{"fired": "part3"}, ONE]}, "delay": 4, "do": [
+            {"spawn": {"team": "army", "kind": "musketeer", "count": 2, "at": "camp", "tag": "reserve_more", "fixed": True, "order": {"do": "move", "to": "help_at"}}},
+            {"say": ["col_one"]}]},
         # ================================================================ THE MACHINE (a person leads it)
         # the seeds' timetable: cogs and Tension while a seed stands, a construct or two out of each gate
         {"id": "m_income", "when": {"all": [{"time": 30}, MACHINE]}, "every": 30, "do": [{"give": {"team": "machine", "gold": 200, "tension": 20}}]},
@@ -466,6 +505,10 @@ M = {
         "h_pattern": {"who": "hollweg", "to": "guild", "text": "I have my drawings. Open the Heavy Works: we will build a Pendulum."},
         "tip_heavy": {"who": "jakob", "to": "guild", "text": "The Heavy Works must stand by a Mainspring, Meister."},
         "h_people": {"who": "hollweg", "to": "guild", "text": "No drawings, so no Pendulum. But the families I brought out lend us their hands: four more Winders."},
+        "col_riders": {"who": "colonel", "to": "guild", "text": "Take two of my riders to the mill, Meister. The bells bought you that."},
+        "com_watch": {"who": "commissary", "to": "guild", "text": "Two of my guards will stand by your barn, Meister. To watch, and to keep you alive."},
+        "col_north": {"who": "colonel", "to": "guild", "text": "The north gate too! They are on the road while the mill burns!"},
+        "col_one": {"who": "colonel", "to": "guild", "text": "The road is quiet tonight. Two more men to the meadow gate."},
         "col_tide": {"who": "colonel", "to": "guild", "text": "The mill is sending a second wave. Burn it, Meister, before there is a third."},
         "col_burnt": {"who": "colonel", "to": "guild", "text": "The mill is burning. The line holds."},
         "h_safe": {"who": "hollweg", "to": "guild", "text": "Safe this time."},
@@ -560,7 +603,8 @@ M = {
                     "text_if": [{"if": {"dead": "honest"}, "text": "The guild's tower is down."},
                                 {"if": {"dead": "hollweg"}, "text": "Meister Hollweg is dead."}]},
     },
-    "next": {"guild": "a04_visit", "machine": ""},
+    # THE STORY TREE (docs/campaign_act1_tree.md): THE LINE decides the next mission: fell back = the barge workshops
+    "next": {"guild": [{"if": {"flag": {"line": "fell_back"}}, "id": "a04b_barges"}, {"id": "a04_visit"}], "machine": ""},
 }
 
 for o in M["objectives"]:

@@ -1,0 +1,440 @@
+# Act 1's mission a02b_refugee_road, "The Refugee Road" (campaign/missions/a02b_refugee_road.json, written with its texts by
+# tools/campaign/make_a02b_mission.py: change the texts THERE and run it again; the plan: docs/campaign_act1_tree.md; what was
+# built: docs/campaign_a02b_refugee_road_build.md). EVERY LINE IS A PLACEHOLDER for the owner. Names as a02: Meister = Mestre /
+# maestro; copy = cópia / copia; the spring cart = a carroça de mola / el carro de muelle.
+
+> Lieutenant Kessler
+pt Tenente Kessler
+es Teniente Kessler
+
+> Nuremberg's seed
+pt A semente de Nuremberg
+es La semilla de Núremberg
+
+> A copy
+pt Uma cópia
+es Una copia
+
+> Wake the camps: {woken} of {groups_n}. Send any of your men into a camp and keep him there a moment: its people get up and go to the muster on the road.
+pt Acorde os acampamentos: {woken} de {groups_n}. Mande qualquer um dos seus homens a um acampamento e mantenha-o lá um momento: o seu povo levanta-se e vai para o ponto de reunião na estrada.
+es Despierta los campamentos: {woken} de {groups_n}. Manda a cualquiera de tus hombres a un campamento y mantenlo allí un momento: su gente se levanta y va al punto de reunión en el camino.
+
+> Wake the camps: {woken} of {groups_n}. A man in each camp a moment.
+pt Acorde os acampamentos: {woken} de {groups_n}. Um homem em cada um, um momento.
+es Despierta los campamentos: {woken} de {groups_n}. Un hombre en cada uno, un momento.
+
+> The copies start hunting in {clock:copies}. The road sets out then, whoever is ready.
+pt As cópias começam a caçar em {clock:copies}. A estrada parte então, com quem estiver pronto.
+es Las copias empiezan a cazar en {clock:copies}. El camino parte entonces, con quien esté listo.
+
+> Bring Nuremberg's people to Fürth: {safe} of {people_n} safe, {kept} living. If fewer than half live, the road is lost. They walk on their own: guard them.
+pt Leve o povo de Nuremberg até Fürth: {safe} de {people_n} a salvo, {kept} vivos. Se menos de metade viver, a estrada está perdida. Eles andam sozinhos: proteja-os.
+es Lleva a la gente de Núremberg a Fürth: {safe} de {people_n} a salvo, {kept} con vida. Si vive menos de la mitad, el camino está perdido. Caminan solos: protégelos.
+
+> People to Fürth: {safe} of {people_n} safe, {kept} living. Half must live.
+pt Povo a Fürth: {safe} de {people_n} a salvo, {kept} vivos. Metade tem de viver.
+es Gente a Fürth: {safe} de {people_n} a salvo, {kept} con vida. La mitad debe vivir.
+
+> Burn the copies in the clearings (the red towers): while one stands it sends two hunters at the road.
+pt Queime as cópias nas clareiras (as torres vermelhas): enquanto uma estiver de pé, manda dois caçadores à estrada.
+es Quema las copias en los claros (las torres rojas): mientras una siga en pie, manda dos cazadores al camino.
+
+> The Crown's line across the road is closed in {clock:dig}.
+pt A linha da Coroa através da estrada fecha em {clock:dig}.
+es La línea de la Corona a través del camino se cierra en {clock:dig}.
+
+> Hold the gap in the line, where the road goes through, until the line is closed. If four machines stand inside it, Fürth is lost.
+pt Segure a brecha na linha, onde passa a estrada, até a linha estar fechada. Se quatro máquinas ficarem lá dentro, Fürth está perdida.
+es Resiste en la brecha de la línea, por donde pasa el camino, hasta que la línea esté cerrada. Si cuatro máquinas se quedan dentro, Fürth está perdida.
+
+> Catch Nuremberg's people on the road: bring them under half ({kept} living of {people_n}), kill Meister Hollweg, or get four through the gap at Fürth before the line is closed.
+pt Apanhe o povo de Nuremberg na estrada: deixe-o abaixo de metade ({kept} vivos de {people_n}), mate o Mestre Hollweg, ou passe quatro pela brecha de Fürth antes de a linha fechar.
+es Atrapa a la gente de Núremberg en el camino: déjala por debajo de la mitad ({kept} con vida de {people_n}), mata al maestro Hollweg, o pasa cuatro por la brecha de Fürth antes de que se cierre la línea.
+
+> Fürth's line is closed in {clock:dig}.
+pt A linha de Fürth fecha em {clock:dig}.
+es La línea de Fürth se cierra en {clock:dig}.
+
+> The Refugee Road
+pt A Estrada dos Refugiados
+es El Camino de los Refugiados
+
+> The Reichswald, March 2768. Nuremberg's people wintered in the forest camps. Now the machine's first copies are hunting them, and the guild walks them to Fürth.
+pt O Reichswald, março de 2768. O povo de Nuremberg passou o inverno nos acampamentos da floresta. Agora as primeiras cópias da máquina caçam-no, e a guilda leva-o a pé até Fürth.
+es El Reichswald, marzo de 2768. La gente de Núremberg pasó el invierno en los campamentos del bosque. Ahora las primeras copias de la máquina la cazan, y el gremio la lleva a pie hasta Fürth.
+
+> TRUSTED, ONE BANK: you rang the bells, so the Crown sends soldiers with you. You cut the links, so the machine comes on one bank.
+pt DE CONFIANÇA, UMA MARGEM: tocou os sinos, por isso a Coroa manda soldados consigo. Cortou as ligações, por isso a máquina vem por uma margem.
+es DE CONFIANZA, UNA ORILLA: tocaste las campanas, así que la Corona manda soldados contigo. Cortaste los enlaces, así que la máquina viene por una orilla.
+
+> TRUSTED, TWO BANKS: you rang the bells, so the Crown sends soldiers with you. The links stand, so the machine comes on both banks.
+pt DE CONFIANÇA, DUAS MARGENS: tocou os sinos, por isso a Coroa manda soldados consigo. As ligações estão de pé, por isso a máquina vem pelas duas margens.
+es DE CONFIANZA, DOS ORILLAS: tocaste las campanas, así que la Corona manda soldados contigo. Los enlaces siguen en pie, así que la máquina viene por las dos orillas.
+
+> WATCHED, ONE BANK: the bells stayed quiet, so the Crown only watches you. You cut the links, so the machine comes on one bank.
+pt VIGIADOS, UMA MARGEM: os sinos ficaram calados, por isso a Coroa só o vigia. Cortou as ligações, por isso a máquina vem por uma margem.
+es VIGILADOS, UNA ORILLA: las campanas callaron, así que la Corona solo te vigila. Cortaste los enlaces, así que la máquina viene por una orilla.
+
+> WATCHED, TWO BANKS: the bells stayed quiet, so the Crown only watches you. The links stand, so the machine comes on both banks.
+pt VIGIADOS, DUAS MARGENS: os sinos ficaram calados, por isso a Coroa só o vigia. As ligações estão de pé, por isso a máquina vem pelas duas margens.
+es VIGILADOS, DOS ORILLAS: las campanas callaron, así que la Corona solo te vigila. Los enlaces siguen en pie, así que la máquina viene por las dos orillas.
+
+> The Guild and the People
+pt A Guilda e o Povo
+es El Gremio y la Gente
+
+> Meister Hollweg's guild, with Nuremberg's people it saved at the gate, on the road to Fürth.
+pt A guilda do Mestre Hollweg, com o povo de Nuremberg que salvou no portão, na estrada para Fürth.
+es El gremio del maestro Hollweg, con la gente de Núremberg que salvó en la puerta, en el camino a Fürth.
+
+> Nuremberg's new masters, and the first copies they grew in the forest. They hunt.
+pt Os novos senhores de Nuremberg, e as primeiras cópias que fizeram crescer na floresta. Caçam.
+es Los nuevos amos de Núremberg, y las primeras copias que hicieron crecer en el bosque. Cazan.
+
+> Frau Ebner
+pt Senhora Ebner
+es Señora Ebner
+
+> Nuremberg fell at Advent. Hollweg chose the people at the gate, and the drawings burned.
+pt Nuremberg caiu no Advento. Hollweg escolheu o povo no portão, e os desenhos arderam.
+es Núremberg cayó en Adviento. Hollweg eligió a la gente en la puerta, y los planos ardieron.
+
+> The people wintered in the forest south of the city. In March the machine went looking for them.
+pt O povo passou o inverno na floresta a sul da cidade. Em março a máquina foi procurá-lo.
+es La gente pasó el invierno en el bosque al sur de la ciudad. En marzo la máquina fue a buscarla.
+
+> Four thousand souls in charcoal huts and tents. We kept them alive on what the Crown sent and what the forest gave.
+pt Quatro mil almas em cabanas de carvoeiros e tendas. Mantivemo-las vivas com o que a Coroa mandava e o que a floresta dava.
+es Cuatro mil almas en chozas de carboneros y tiendas. Las mantuvimos con vida con lo que mandaba la Corona y lo que daba el bosque.
+
+> Then the ticking came through the trees. Small towers, grown in the clearings. Copies of the thing I made.
+pt Depois o tique-taque veio por entre as árvores. Torres pequenas, crescidas nas clareiras. Cópias da coisa que eu fiz.
+es Luego el tictac llegó entre los árboles. Torres pequeñas, crecidas en los claros. Copias de la cosa que yo hice.
+
+> The Machine has no voice and kept no account. We know that March by what it did.
+pt A Máquina não tem voz e não guardou registo. Conhecemos aquele março pelo que fez.
+es La Máquina no tiene voz y no llevó cuentas. Conocemos aquel marzo por lo que hizo.
+
+> It grew copies of itself in the forest, and sent them after the people who got away.
+pt Fez crescer cópias de si na floresta, e mandou-as atrás do povo que fugiu.
+es Hizo crecer copias de sí misma en el bosque, y las mandó tras la gente que escapó.
+
+> Wake the camps. Everyone to the road. We walk to Fürth today.
+pt Acordem os acampamentos. Todos para a estrada. Hoje vamos a pé até Fürth.
+es Despertad los campamentos. Todos al camino. Hoy vamos a pie hasta Fürth.
+
+> Send one of ours into each camp, Meister, and keep him there a moment. They will follow him to the road. The camps are marked on the map.
+pt Mande um dos nossos a cada acampamento, Mestre, e mantenha-o lá um momento. Eles vão segui-lo até a estrada. Os acampamentos estão marcados no mapa.
+es Manda a uno de los nuestros a cada campamento, maestro, y mantenlo allí un momento. Lo seguirán hasta el camino. Los campamentos están marcados en el mapa.
+
+> And keep the soldiers near your spring cart. Its brass plates wind them. Far from it they run down.
+pt E mantenha os soldados perto da sua carroça de mola. As placas de latão dão-lhes corda. Longe dela, param.
+es Y mantén a los soldados cerca de tu carro de muelle. Sus placas de latón les dan cuerda. Lejos de él, se paran.
+
+> Colonel von Rauch sends his compliments, Meister. My men walk with you to Fürth. He is digging a line there.
+pt O Coronel von Rauch manda cumprimentos, Mestre. Os meus homens vão consigo até Fürth. Ele está a cavar uma linha lá.
+es El coronel von Rauch le manda saludos, maestro. Mis hombres van con usted hasta Fürth. Él está cavando una línea allí.
+
+> Then we owe him for the bells twice over. Thank him for me.
+pt Então devemos-lhe pelos sinos duas vezes. Agradeça-lhe por mim.
+es Entonces le debemos por las campanas dos veces. Agradézcaselo de mi parte.
+
+> I ride with you, Meister. To see where your machines go. The Crown has read Father Ferrer's letter.
+pt Eu vou consigo, Mestre. Para ver aonde vão as suas máquinas. A Coroa leu a carta do Padre Ferrer.
+es Voy con usted, maestro. Para ver adónde van sus máquinas. La Corona ha leído la carta del Padre Ferrer.
+
+> Watch the people, then. They are what we are carrying.
+pt Então vigie o povo. É isso que levamos.
+es Entonces vigile a la gente. Es lo que llevamos.
+
+> Meister. The ticking is in the trees east of us. Off the beat. I counted three towers.
+pt Mestre. O tique-taque está nas árvores a leste. Fora do compasso. Contei três torres.
+es Maestro. El tictac está en los árboles al este. Fuera de compás. Conté tres torres.
+
+> And north, over the Pegnitz. The links you could not cut are still ticking.
+pt E a norte, do outro lado do Pegnitz. As ligações que não cortámos ainda batem.
+es Y al norte, al otro lado del Pegnitz. Los enlaces que no cortamos siguen latiendo.
+
+> A camp gets up. The people take what they can carry and go to the road.
+pt Um acampamento levanta-se. O povo leva o que pode carregar e vai para a estrada.
+es Un campamento se levanta. La gente toma lo que puede cargar y va al camino.
+
+> We buried my husband by the charcoal pits. Do not let them take the rest of us, Meister.
+pt Enterrámos o meu marido junto aos fornos de carvão. Não deixe que levem o resto de nós, Mestre.
+es Enterramos a mi marido junto a los hornos de carbón. No deje que se lleven al resto, maestro.
+
+> Two of them at the camp under the walls! They have found the people!
+pt Dois deles no acampamento junto às muralhas! Encontraram o povo!
+es ¡Dos de ellos en el campamento bajo las murallas! ¡Han encontrado a la gente!
+
+> The ticking is getting louder, Meister. Not long now.
+pt O tique-taque está mais alto, Mestre. Falta pouco.
+es El tictac suena más fuerte, maestro. Queda poco.
+
+> On the road. Walk, all of you. Do not stop for anything.
+pt Para a estrada. Andem, todos. Não parem por nada.
+es Al camino. Caminad, todos. No os paréis por nada.
+
+> They walk on their own, Meister. Our soldiers must stay with them. The towers in the clearings send hunters while they stand.
+pt Eles andam sozinhos, Mestre. Os nossos soldados têm de ficar com eles. As torres nas clareiras mandam caçadores enquanto estiverem de pé.
+es Caminan solos, maestro. Nuestros soldados deben quedarse con ellos. Las torres de los claros mandan cazadores mientras sigan en pie.
+
+> The camps nobody woke stay in the forest. Those people hide in the charcoal pits.
+pt Os acampamentos que ninguém acordou ficam na floresta. Esse povo esconde-se nos fornos de carvão.
+es Los campamentos que nadie despertó se quedan en el bosque. Esa gente se esconde en los hornos de carbón.
+
+> Nobody came out of the forest. The camps stayed hidden, and the road was never walked.
+pt Ninguém saiu da floresta. Os acampamentos ficaram escondidos, e a estrada nunca foi percorrida.
+es Nadie salió del bosque. Los campamentos se quedaron escondidos, y el camino nunca se recorrió.
+
+> Listen. Off the beat, to the east. They are coming.
+pt Ouça. Fora do compasso, a leste. Estão a vir.
+es Escuche. Fuera de compás, al este. Vienen.
+
+> And from the north this time, over the ford.
+pt E do norte desta vez, pelo vau.
+es Y del norte esta vez, por el vado.
+
+> Hunters on the road! Get between them and the people!
+pt Caçadores na estrada! Ponham-se entre eles e o povo!
+es ¡Cazadores en el camino! ¡Poneos entre ellos y la gente!
+
+> Over the north ford! They are coming over the Pegnitz!
+pt Pelo vau do norte! Estão a atravessar o Pegnitz!
+es ¡Por el vado del norte! ¡Están cruzando el Pegnitz!
+
+> A copy in the clearing sends out two more.
+pt Uma cópia na clareira manda mais dois.
+es Una copia en el claro manda dos más.
+
+> Burn the towers and they stop. But every man who goes to burn one leaves the people.
+pt Queimem as torres e eles param. Mas cada homem que vai queimar uma deixa o povo.
+es Quemad las torres y se detienen. Pero cada hombre que va a quemar una deja a la gente.
+
+> A copy is burning. No more hunters from that clearing.
+pt Uma cópia está a arder. Não saem mais caçadores daquela clareira.
+es Una copia arde. No saldrán más cazadores de ese claro.
+
+> The burnt farm. The old and the children cannot go on without a rest.
+pt A quinta queimada. Os velhos e as crianças não conseguem continuar sem descansar.
+es La granja quemada. Los viejos y los niños no pueden seguir sin descansar.
+
+> Half a minute, Meister. Only half a minute, for the little ones.
+pt Meio minuto, Mestre. Só meio minuto, pelos pequenos.
+es Medio minuto, maestro. Solo medio minuto, por los pequeños.
+
+> Then we hold here. Everyone round the farm.
+pt Então seguramos aqui. Todos à volta da quinta.
+es Entonces resistimos aquí. Todos alrededor de la granja.
+
+> The column gets up and walks on.
+pt A coluna levanta-se e continua.
+es La columna se levanta y sigue.
+
+> They took the Kellers. The whole family.
+pt Levaram os Keller. A família toda.
+es Se llevaron a los Keller. A toda la familia.
+
+> There. Fürth's steeple. Keep walking.
+pt Ali. A torre de Fürth. Continuem a andar.
+es Allí. El campanario de Fürth. Seguid caminando.
+
+> Form on the road! Fire as they come out of the trees!
+pt Em linha na estrada! Fogo quando saírem das árvores!
+es ¡En línea en el camino! ¡Fuego cuando salgan de los árboles!
+
+> Your machines fight for the people. I will write that down too, Meister.
+pt As suas máquinas lutam pelo povo. Também vou anotar isso, Mestre.
+es Sus máquinas luchan por la gente. También anotaré eso, maestro.
+
+> Meister, you are hurt. Stay by the cart.
+pt Mestre, está ferido. Fique junto à carroça.
+es Maestro, está herido. Quédese junto al carro.
+
+> Meister! Bring them through the gap. My men are digging. When the line is closed, nothing gets through.
+pt Mestre! Tragam-nos pela brecha. Os meus homens estão a cavar. Quando a linha fechar, nada passa.
+es ¡Maestro! Traedlos por la brecha. Mis hombres están cavando. Cuando la línea se cierre, nada pasa.
+
+> Half of it is dug already. Your bells bought that, Meister.
+pt Metade já está cavada. Os seus sinos compraram isso, Mestre.
+es La mitad ya está cavada. Sus campanas compraron eso, maestro.
+
+> Nobody told me you were coming until this morning. We have only begun.
+pt Ninguém me disse que vinham até esta manhã. Só agora começámos.
+es Nadie me dijo que veníais hasta esta mañana. Acabamos de empezar.
+
+> Hold the gap. The people first, then the soldiers, then us.
+pt Segurem a brecha. O povo primeiro, depois os soldados, depois nós.
+es Resistid en la brecha. La gente primero, luego los soldados, luego nosotros.
+
+> Meister! We came out from the town. Four soldiers and a net. Where do you want us?
+pt Mestre! Saímos da cidade. Quatro soldados e uma rede. Onde nos quer?
+es ¡Maestro! Salimos de la ciudad. Cuatro soldados y una red. ¿Dónde nos quiere?
+
+> They are through the gap! Fall back, fall back to the church!
+pt Passaram a brecha! Recuar, recuar para a igreja!
+es ¡Han pasado la brecha! ¡Atrás, atrás a la iglesia!
+
+> Everything it has left, Meister! At the gap!
+pt Tudo o que lhe resta, Mestre! Na brecha!
+es ¡Todo lo que le queda, maestro! ¡En la brecha!
+
+> The people pass the church into Fürth. They are safe.
+pt O povo passa a igreja e entra em Fürth. Está a salvo.
+es La gente pasa la iglesia y entra en Fürth. Está a salvo.
+
+> The line is closed. Fürth is behind it.
+pt A linha está fechada. Fürth está atrás dela.
+es La línea está cerrada. Fürth está detrás.
+
+> The people are in, Meister. I can hold this river all spring if your guild stays and builds for me.
+pt O povo está dentro, Mestre. Posso segurar este rio toda a primavera se a sua guilda ficar e construir para mim.
+es La gente está dentro, maestro. Puedo sostener este río toda la primavera si su gremio se queda y construye para mí.
+
+> The colonel wanted the guild inside his line. My journeymen had their families in that column.
+pt O coronel queria a guilda dentro da sua linha. Os meus oficiais tinham as famílias naquela coluna.
+es El coronel quería al gremio dentro de su línea. Mis oficiales tenían a sus familias en esa columna.
+
+> We stayed. We dug the rest of the line with his soldiers and built behind it.
+pt Ficámos. Cavámos o resto da linha com os soldados dele e construímos atrás dela.
+es Nos quedamos. Cavamos el resto de la línea con sus soldados y construimos detrás.
+
+> We put the families on the barges that night, and went down the Regnitz to Bamberg.
+pt Pusemos as famílias nas barcaças nessa noite, e descemos o Regnitz até Bamberg.
+es Subimos a las familias a las barcazas esa noche, y bajamos por el Regnitz hasta Bamberg.
+
+> Tick. Tock. The ones who got away are in the forest. Find them before the line at Fürth is closed.
+pt Tique. Taque. Os que fugiram estão na floresta. Encontre-os antes de a linha de Fürth fechar.
+es Tic. Tac. Los que escaparon están en el bosque. Encuéntralos antes de que se cierre la línea de Fürth.
+
+> Your copies in the clearings keep your constructs wound and send you cogs. Off your ground they run down.
+pt As suas cópias nas clareiras mantêm os seus construtos com corda e mandam-lhe engrenagens. Longe do seu terreno, param.
+es Tus copias en los claros mantienen a tus constructos con cuerda y te mandan engranajes. Lejos de tu terreno, se paran.
+
+> They are on the road to Fürth. The column is slow.
+pt Estão na estrada para Fürth. A coluna é lenta.
+es Están en el camino a Fürth. La columna es lenta.
+
+> The line at Fürth is being dug. Hurry.
+pt A linha de Fürth está a ser cavada. Depressa.
+es La línea de Fürth se está cavando. Deprisa.
+
+> We brought them in. Not all of them. The ones we brought had a roof by Easter.
+pt Trouxemo-los. Não todos. Os que trouxemos tinham um teto pela Páscoa.
+es Los trajimos. No a todos. Los que trajimos tenían un techo para Pascua.
+
+> Nearly every family came through the gap.
+pt Quase todas as famílias passaram a brecha.
+es Casi todas las familias pasaron la brecha.
+
+> Most of the families came through. I still know the names of the others.
+pt A maior parte das famílias passou. Ainda sei os nomes das outras.
+es La mayoría de las familias pasó. Todavía sé los nombres de las demás.
+
+> Too few came through. I gave the people the drawings' place at the gate, and then I could not keep them.
+pt Passaram muito poucos. Dei ao povo o lugar dos desenhos no portão, e depois não o consegui guardar.
+es Pasaron muy pocos. Le di a la gente el sitio de los planos en la puerta, y luego no pude guardarla.
+
+> The guild stayed in Fürth, inside the colonel's line.
+pt A guilda ficou em Fürth, dentro da linha do coronel.
+es El gremio se quedó en Fürth, dentro de la línea del coronel.
+
+> The guild went down the river. Every family of ours lived.
+pt A guilda desceu o rio. Todas as nossas famílias viveram.
+es El gremio bajó por el río. Todas nuestras familias vivieron.
+
+> Jakob walked beside the cart all the way, counting the ticking.
+pt Jakob andou ao lado da carroça o caminho todo, a contar o tique-taque.
+es Jakob caminó junto al carro todo el camino, contando el tictac.
+
+> He chose the people over the drawings. I have never held that against him.
+pt Ele escolheu o povo em vez dos desenhos. Nunca lho levei a mal.
+es Eligió a la gente antes que los planos. Nunca se lo he reprochado.
+
+> But a man who has no drawings must build from memory. Memory leaves things out.
+pt Mas um homem sem desenhos tem de construir de memória. A memória deixa coisas de fora.
+es Pero un hombre sin planos debe construir de memoria. La memoria deja cosas fuera.
+
+> That is not how it went. Most of the people reached Fürth.
+pt Não foi assim que aconteceu. A maior parte do povo chegou a Fürth.
+es No fue así como ocurrió. La mayoría de la gente llegó a Fürth.
+
+> If the column had broken, there would have been no one left to build Fürth's line.
+pt Se a coluna se tivesse desfeito, não teria ficado ninguém para construir a linha de Fürth.
+es Si la columna se hubiera roto, no habría quedado nadie para construir la línea de Fürth.
+
+> The Reichswald camps, March 2768.
+pt Os acampamentos do Reichswald, março de 2768.
+es Los campamentos del Reichswald, marzo de 2768.
+
+> A copy in a clearing.
+pt Uma cópia numa clareira.
+es Una copia en un claro.
+
+> The road to Fürth.
+pt A estrada para Fürth.
+es El camino a Fürth.
+
+> The line is dug across the road.
+pt A linha é cavada através da estrada.
+es La línea se cava a través del camino.
+
+> The barges on the Regnitz.
+pt As barcaças no Regnitz.
+es Las barcazas en el Regnitz.
+
+> The Reichswald, March 2768. Nuremberg's people wintered in the forest camps. The machine's copies are hunting them.
+pt O Reichswald, março de 2768. O povo de Nuremberg passou o inverno nos acampamentos da floresta. As cópias da máquina caçam-no.
+es El Reichswald, marzo de 2768. La gente de Núremberg pasó el invierno en los campamentos del bosque. Las copias de la máquina la cazan.
+
+> Wake the camps, then guard the people on the road to Fürth. They walk on their own. Keep your soldiers by them and by the spring cart.
+pt Acorde os acampamentos e depois proteja o povo na estrada para Fürth. Eles andam sozinhos. Mantenha os soldados junto a eles e à carroça de mola.
+es Despierta los campamentos y luego protege a la gente en el camino a Fürth. Caminan solos. Mantén a tus soldados junto a ellos y al carro de muelle.
+
+> At least half of the people must live. Meister Hollweg must live.
+pt Pelo menos metade do povo tem de viver. O Mestre Hollweg tem de viver.
+es Al menos la mitad de la gente debe vivir. El maestro Hollweg debe vivir.
+
+> The Reichswald, March 2768. You are the Machine. The people who got away at Advent are walking to Fürth.
+pt O Reichswald, março de 2768. Você é a Máquina. O povo que fugiu no Advento está a caminho de Fürth.
+es El Reichswald, marzo de 2768. Eres la Máquina. La gente que escapó en Adviento camina hacia Fürth.
+
+> Bring the column under half, or kill Meister Hollweg, before the Crown closes its line at Fürth.
+pt Deixe a coluna abaixo de metade, ou mate o Mestre Hollweg, antes que a Coroa feche a sua linha em Fürth.
+es Deja la columna por debajo de la mitad, o mata al maestro Hollweg, antes de que la Corona cierre su línea en Fürth.
+
+> The people are in
+pt O povo está dentro
+es La gente está dentro
+
+> {safe} of {people_n} of Nuremberg's people reached Fürth.
+pt {safe} de {people_n} do povo de Nuremberg chegaram a Fürth.
+es {safe} de {people_n} de la gente de Núremberg llegaron a Fürth.
+
+> The Crown kept its strength: {army} men on the line.
+pt A Coroa manteve as suas forças: {army} homens na linha.
+es La Corona mantuvo sus fuerzas: {army} hombres en la línea.
+
+> The Crown is thin: {army} men on the line.
+pt A Coroa está desfalcada: {army} homens na linha.
+es La Corona está mermada: {army} hombres en la línea.
+
+> The road is broken
+pt A estrada está quebrada
+es El camino está roto
+
+> The column never reached Fürth.
+pt A coluna nunca chegou a Fürth.
+es La columna nunca llegó a Fürth.
+
+> On the road: nothing is built or made until Fürth.
+pt Na estrada: nada se constrói nem se faz até Fürth.
+es En el camino: nada se construye ni se fabrica hasta Fürth.
+
+> Colonel von Rauch: dig in on the river. Fürth's houses stand, and the guild works inside his line.
+pt Coronel von Rauch: entrincheirar-se no rio. As casas de Fürth ficam de pé, e a guilda trabalha dentro da linha dele.
+es Coronel von Rauch: atrincherarse en el río. Las casas de Fürth siguen en pie, y el gremio trabaja dentro de su línea.
+
+> Regnitz road
+pt Estrada do Regnitz
+es Camino del Regnitz
