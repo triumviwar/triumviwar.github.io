@@ -102,7 +102,8 @@ written with each mission's build doc; this is the list so none is forgotten:
 - A03b The Smugglers' River: Valadares in a smugglers' canoe under the plateau's back face, by night. BUILT with stand-ins (campaign/stills/a03b_01..05.jpg); the five prompts are in docs/campaign_a03b_smugglers_build.md "Stills".
 - A04b The Barge Workshops: the guild's barges moored at Bamberg, workshops on the decks; Ferrer stepping aboard.
 - A05b The Long Way Down: the cage carts on a forest track round the mountain, a village watching.
-- A06b The Paris Pulpits: Tomasz preaching in a Paris square to a crowd, soldiers at the edges.
+- A06b The Paris Pulpits: BUILT (act1-a06b_pulpits); three stills a06b_01 THE CATECHISMS, a06b_02 THE PULPIT, a06b_03 THE
+  WALKOUT, prompts in docs/campaign_a06b_pulpits_build.md "Stills" (stand-ins in campaign/stills/ now).
 - A07b The Porta Pia: Clockwork machines pouring through the Porta Pia, fire on the walls.
 - The four new choices' stills: Lyon's presses burning OR stacked with catechisms; the Fürth river line OR the barges
   leaving; the convoy's night camp; Rome's two bridges at night.

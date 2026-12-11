@@ -35,6 +35,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..", "..")
 sys.path.insert(0, HERE)
 import make_paris_map   # noqa: E402
+import a06_versions as VER   # noqa: E402  (the slot's versions, shared with a06b_pulpits)
 
 CITY = make_paris_map.build()
 STILL = "res://campaign/stills/%s.jpg"
@@ -185,6 +186,7 @@ M = {
     ] + [
         # ---- the horses at the Breeder (the guns' teams: the Foundry's next gun takes one)
         {"team": "army", "kind": "horse", "count": 3, "at": [118, 23], "tag": "spare_horses", "fixed": True},
+    ] + VER.watch_units("camp_yard") + [
         # ---- the town: citizens on the parvis
         {"team": "town", "kind": "labourer", "as": "citizen", "count": 3, "at": "parvis", "tag": "townsfolk", "order": "hold", "fixed": True},
     ] + barricade_units() + [
@@ -444,8 +446,8 @@ M = {
         "crown": [
             {"still": "rome", "lines": ["k_open1", "k_open2"]},
             {"still": "barricade", "lines": ["f_open1", {"id": "f_open_printer", "if": PRINTER}, {"id": "f_open_noprinter", "if": {"not": PRINTER}},
-                                            {"id": "f_open_saved", "if": SAVED}]},
-            {"still": "battery", "lines": ["f_open2"]},
+                                            {"id": "f_open_saved", "if": SAVED}, {"id": "f_open_left", "if": VER.V_ALONE}]},
+            {"still": "battery", "lines": ["f_open2", {"id": "f_open_sullen", "if": VER.V_SULLEN}]},
         ],
         "assembly": [
             {"still": "rome", "lines": ["k_open1", "k_open_a"]},
@@ -493,6 +495,7 @@ if __name__ == "__main__":
     out = os.path.join(ROOT, "campaign", "missions", MID + ".json")
     # THE ROSTER LADDER (docs/campaign_roster_ladder.md): C3, the Foundry and the Mortar, for the army and Ruggieri's
     # guns. The story's deny on top: no hall or farms in a siege camp (the King's treasury pays).
+    VER.apply(M)
     import roster_ladder
     roster_ladder.apply(M, MID, story_deny={"army": ["town_hall", "farm"], "guns": ["town_hall", "farm"]})
     with open(out, "w") as f:

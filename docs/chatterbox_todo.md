@@ -117,6 +117,7 @@ every line is in the doc named. Counts are lines per speaker; speakers marked * 
 | a03b_smugglers (the Smugglers' River, a03's other branch) | docs/campaign_a03b_smugglers_build.md | 61 (+2 NEW cards) | Valadares* 37, the King 9, Mendonça* (river smuggler, NEW VOICE) 9, the guide from Nazaré* 3, the Mountain (narrator) 3; a03_plateau's versions add Valadares 1 (v_barra), the guide 1 (g_rounds) |
 | a04_visit (Ferrer's visit) | docs/campaign_a04_build.md | 79 | Ferrer* 35, Hollweg 13, Brother Anselm* 9, the King 6, Jakob* 4 |
 | a06_barricades (Paris) | docs/campaign_a06_build.md | 69 | Fairleigh 28, Tomasz* 10, the King 9, Ruggieri 8, Varenne 3, Will Hollins* 1 |
+| a06b_pulpits (the Paris Pulpits; a06's branch) | docs/campaign_a06b_pulpits_build.md | 42 new incl. the 3 shared version lines (the rest word for word a06's) | Fairleigh 15, Tomasz* 12, the King 6, Paris (narrator) 5, the Free Assembly 2, Ruggieri 1, Will Hollins* 1; the version lines play in both Paris missions |
 | a05_specimens (the Specimens) | docs/campaign_a05_build.md | 58 | Lindqvist 39, the King 8, Benedito* 8, Pieter* 2 |
 | a07_council (the Council of Rome) | docs/campaign_a07_build.md | 49 | the King 28, Tomasz* 7, Hollweg 4, Ferrer* 3, Lindqvist 3, Valadares* 2, the Cardinal Dean* 2 |
 | d02_exodus (the Exodus, Act 2) | this file, "d02_exodus" below; docs/campaign_d02_build.md | 63 (+12 narrator, 2 NEW cards) | Hollweg 25, Ulrich* 16, the King 6, Ferrer 6, Colonel von Rauch* 5, Jakob* 3, Commissary Brandt* 2 |

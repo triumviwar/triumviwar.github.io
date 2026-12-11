@@ -465,3 +465,32 @@ es NUEVO: LA FUNDICIÓN. Funde ahora tus propios Cañones de Campaña, y el Mort
 > NEW: THE MORTAR. It lobs its shell over walls: the barricades are its work, not the line's.
 pt NOVO: O MORTEIRO. Lança a sua granada por cima dos muros: as barricadas são trabalho dele, não da linha.
 es NUEVO: EL MORTERO. Lanza su granada por encima de los muros: las barricadas son trabajo suyo, no de la línea.
+
+# THE VERSIONS of the a06 slot (tools/campaign/a06_versions.py, shared with a06b_pulpits; docs/campaign_a06b_pulpits_build.md)
+> Nobody came over from Virginia this time. The Hollins farm burned the night we marched on.
+pt Desta vez ninguém veio da Virgínia. A fazenda dos Hollins ardeu na noite em que marchamos adiante.
+es Esta vez nadie vino de Virginia. La granja de los Hollins ardió la noche en que seguimos la marcha.
+
+> The powder convoys from Lyon were stopped twice on the road. We came with less than I wanted.
+pt Os comboios de pólvora de Lyon foram detidos duas vezes na estrada. Chegamos com menos do que eu queria.
+es Los convoyes de pólvora de Lyon fueron detenidos dos veces en el camino. Llegamos con menos de lo que yo quería.
+
+> Captain Delorme sent four men of the Lyon Watch. They asked to come.
+pt O capitão Delorme mandou quatro homens da Guarda de Lyon. Pediram para vir.
+es El capitán Delorme envió cuatro hombres de la Guardia de Lyon. Pidieron venir.
+
+> THE VOLUNTEERS, A CALM LYON: the Hollins boys came over from Virginia, and Lyon is behind the Crown.
+pt OS VOLUNTÁRIOS, UMA LYON CALMA: os rapazes Hollins vieram da Virgínia, e Lyon está com a Coroa.
+es LOS VOLUNTARIOS, UNA LYON EN CALMA: los muchachos Hollins vinieron de Virginia, y Lyon está con la Corona.
+
+> THE VOLUNTEERS, A SULLEN LYON: the Hollins boys came over from Virginia, but Lyon men stand with the Assembly.
+pt OS VOLUNTÁRIOS, UMA LYON RESSENTIDA: os rapazes Hollins vieram da Virgínia, mas há homens de Lyon com a Assembleia.
+es LOS VOLUNTARIOS, UNA LYON RESENTIDA: los muchachos Hollins vinieron de Virginia, pero hay hombres de Lyon con la Asamblea.
+
+> ALONE, A CALM LYON: nobody came from Virginia, but Lyon is behind the Crown.
+pt SOZINHOS, UMA LYON CALMA: ninguém veio da Virgínia, mas Lyon está com a Coroa.
+es SOLOS, UNA LYON EN CALMA: nadie vino de Virginia, pero Lyon está con la Corona.
+
+> ALONE, A SULLEN LYON: nobody came from Virginia, and Lyon men stand with the Assembly.
+pt SOZINHOS, UMA LYON RESSENTIDA: ninguém veio da Virgínia, e há homens de Lyon com a Assembleia.
+es SOLOS, UNA LYON RESENTIDA: nadie vino de Virginia, y hay hombres de Lyon con la Asamblea.
