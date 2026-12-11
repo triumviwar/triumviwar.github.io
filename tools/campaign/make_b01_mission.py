@@ -472,7 +472,7 @@ M = {
         "rival": {"still": "eyes", "title": "The pack is broken",
                   "text": "The rival pack held the forest, and Linnea stayed in her pen. Try again: the Old Mother and the Tyrant Sire must live."},
     },
-    "next": {"sire": "a03_plateau", "rival": ""},
+    "next": {"sire": [{"if": {"flag": {"teles": "quiet"}}, "id": "a03b_smugglers"}, {"id": "a03_plateau"}], "rival": ""},
 }
 
 

@@ -961,19 +961,18 @@ static func _hub_ironman(main: Node, list: VBoxContainer) -> void:
 ## "<mission>@<name>" with a "flag" (several versions after one mission: d07_spring).
 static func hub_now(hub: Dictionary, p: Dictionary) -> Dictionary:
 	var out: Dictionary = hub.duplicate()
-	var done: Dictionary = p.get("done", {})
 	for mid in hub.get("after", {}):
 		var af: Dictionary = hub["after"][mid]
 		# (d07-spring: a key "<mission>@<name>" is one of several versions after that mission, told apart by "flag"
 		# {"<mission>.<flag>": value} as a talk entry's: the coast after the great spring stopped, the spring's tower for
 		# the machine's player)
-		if done.has(String(mid).split("@")[0]) and sides_ok(af, p) and flags_ok(af.get("flag", {}), p):
+		if Campaign.is_done(String(mid).split("@")[0], p) and sides_ok(af, p) and flags_ok(af.get("flag", {}), p):      # (a branch counts as its slot)
 			for k in af:
 				if not (k in ["sides", "not_sides", "flag"]):
 					out[k] = af[k]
 	out["hotspots"] = (hub.get("hotspots", []) as Array).filter(func(hs: Dictionary) -> bool:
-		return (String(hs.get("requires", "")) == "" or done.has(String(hs["requires"]))) \
-			and (String(hs.get("until", "")) == "" or not done.has(String(hs["until"]))) and flags_ok(hs.get("flag", {}), p) \
+		return (String(hs.get("requires", "")) == "" or Campaign.is_done(String(hs["requires"]), p)) \
+			and (String(hs.get("until", "")) == "" or not Campaign.is_done(String(hs["until"]), p)) and flags_ok(hs.get("flag", {}), p) \
 			and sides_ok(hs, p))
 	return out
 
@@ -982,12 +981,11 @@ static func hub_now(hub: Dictionary, p: Dictionary) -> Dictionary:
 ## player on that side: Campaign.record's "side") and "not_sides" (not on it). The Fürth Line (a02-furth): a player who
 ## led the Machine keeps the Machine's City as the Clockmaker's hub; the guild's player moves to Fürth.
 static func sides_ok(x: Dictionary, p: Dictionary) -> bool:
-	var done: Dictionary = p.get("done", {})
 	for mid in x.get("sides", {}):
-		if String((done.get(mid, {}) as Dictionary).get("side", "")) != String(x["sides"][mid]):
+		if String(Campaign.done_entry(String(mid), p).get("side", "")) != String(x["sides"][mid]):
 			return false
 	for mid in x.get("not_sides", {}):
-		if String((done.get(mid, {}) as Dictionary).get("side", "")) == String(x["not_sides"][mid]):
+		if String(Campaign.done_entry(String(mid), p).get("side", "")) == String(x["not_sides"][mid]):
 			return false
 	return true
 
@@ -999,7 +997,7 @@ static func flags_ok(f: Dictionary, p: Dictionary) -> bool:
 		var pr := String(fk).split(".")
 		if pr.size() != 2:
 			return false
-		var e: Dictionary = (p.get("done", {}) as Dictionary).get(pr[0], {})
+		var e: Dictionary = Campaign.done_entry(pr[0], p) if p.has("done") else {}      # (a branch's flags count as its slot's)
 		if str(e.get("flags", {}).get(pr[1], null)) != str(f[fk]):
 			return false
 	return true

@@ -3179,7 +3179,19 @@
 		}
 	},
 	"next": {
-		"crown": "a01_presses",
+		"crown": [
+			{
+				"if": {
+					"flag": {
+						"families": "leave"
+					}
+				},
+				"id": "a01b_marseille"
+			},
+			{
+				"id": "a01_presses"
+			}
+		],
 		"rebels": ""
 	},
 	"heroes": [

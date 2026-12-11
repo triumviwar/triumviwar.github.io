@@ -3677,7 +3677,19 @@
 		}
 	},
 	"next": {
-		"guild": "a02_furth",
+		"guild": [
+			{
+				"if": {
+					"flag": {
+						"gate": "people"
+					}
+				},
+				"id": "a02b_refugee_road"
+			},
+			{
+				"id": "a02_furth"
+			}
+		],
 		"machine": ""
 	}
 }

@@ -310,7 +310,7 @@ M = {
         "rebels": {"still": "rebels", "title": "Virginia burns",
                    "text": "The manor fell and the leaf burned. The Free Assembly's fire spread along the coast."},
     },
-    "next": {"crown": "a01_presses", "rebels": ""},
+    "next": {"crown": [{"if": {"flag": {"families": "leave"}}, "id": "a01b_marseille"}, {"id": "a01_presses"}], "rebels": ""},
 }
 
 

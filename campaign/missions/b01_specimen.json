@@ -3343,7 +3343,19 @@
 		}
 	},
 	"next": {
-		"sire": "a03_plateau",
+		"sire": [
+			{
+				"if": {
+					"flag": {
+						"teles": "quiet"
+					}
+				},
+				"id": "a03b_smugglers"
+			},
+			{
+				"id": "a03_plateau"
+			}
+		],
 		"rival": ""
 	}
 }

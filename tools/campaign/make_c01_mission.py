@@ -487,7 +487,7 @@ M = {
                                 {"if": {"fired": "trapped"}, "text": "The thirteenth stroke finds Meister Hollweg inside the walls."}]},
     },
     # (the guild's story goes on at Fürth: Act 1's a02_furth; a machine win is no story to go on from)
-    "next": {"guild": "a02_furth", "machine": ""},
+    "next": {"guild": [{"if": {"flag": {"gate": "people"}}, "id": "a02b_refugee_road"}, {"id": "a02_furth"}], "machine": ""},
 }
 
 # (the reach objective counts the guild's Clock Soldiers in the area; MissionRun's "reach" takes "kind")
