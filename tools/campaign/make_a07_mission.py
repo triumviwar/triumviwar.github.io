@@ -80,7 +80,9 @@ def reserve_at(area):
     return [{"spawn": {"team": "guard", "kind": "musketeer", "count": RESERVE, "at": "castel_yard", "tag": "reserve", "fixed": True}},
             {"spawn": {"team": "guard", "kind": "missionary", "as": "ferrer", "count": 1, "at": "castel_yard", "tag": "ferrer_bridge"}},
             {"order": {"tag": "reserve", "do": "move", "to": area}},
-            {"order": {"tag": "ferrer_bridge", "do": "move", "to": area}}]
+            {"order": {"tag": "ferrer_bridge", "do": "move", "to": area}},
+            # (THE MARTYR is scripted at dawn in every version: nothing in the fight takes him before it)
+            {"spare": {"tag": "ferrer_bridge", "on": True}}]
 
 BRIDGES = ["ponte_ripetta", "ponte_sant_angelo", "ponte_sisto"]
 QUARTERS = make_rome_map.QUARTERS
@@ -109,6 +111,64 @@ WAVE_EVERY = 80                    # seconds between the creatures' waves in Par
 MACHINE_EVERY = 100                # between the automata's (kept only)
 FIRE = {"secs": 90, "spread": {"tag": "houses", "within": 7, "every": 18}, "douse_side": "crown",
         "douse_teams": ["guard", "garrison"], "douse_secs": 14}
+
+
+# ---- THE VERSIONS of the Rome slot (docs/campaign_act1_tree.md "a07": a07_council and its branch a07b_porta_pia share
+# them): by a06 `varenne` (spared: a small DIVIDED cell, two of it turn and help put the fires out / executed: the cell
+# that burns Rome "for Varenne", more torches and its muskets at Sant'Angelo) x a03 `map` (drawn: the Crown knows the
+# plateau's danger, three of Valadares' hunters wait at the Ripetta bridge / withheld: taken by surprise, two more
+# beasts out of the stables nobody watched).
+VER_SD, VER_SW, VER_ED, VER_EW = "spared_drawn", "spared_withheld", "executed_drawn", "executed_withheld"
+V_SPARED = {"version": [VER_SD, VER_SW]}
+V_DRAWN = {"version": [VER_SD, VER_ED]}
+V_WITHHELD = {"version": [VER_SW, VER_EW]}
+HUNTERS = 3
+
+
+def versions_block():
+    return {
+        "pick": [{"if": {"all": [EXECUTED, WITHHELD]}, "id": VER_EW}, {"if": EXECUTED, "id": VER_ED},
+                 {"if": WITHHELD, "id": VER_SW}],
+        "default": VER_SD,
+        "labels": {
+            VER_SD: "A DIVIDED CELL, A WARNED CROWN: Varenne lives in exile and half his cell has walked away; Valadares drew the plateau, so the Crown knows what is in the stables.",
+            VER_SW: "A DIVIDED CELL, A CROWN SURPRISED: Varenne lives in exile and half his cell has walked away; Valadares kept his map back, so nobody knows what is in the stables.",
+            VER_ED: "A CELL FOR VARENNE, A WARNED CROWN: Varenne is dead and his friends burn Rome for him; Valadares drew the plateau, so the Crown knows what is in the stables.",
+            VER_EW: "A CELL FOR VARENNE, A CROWN SURPRISED: Varenne is dead and his friends burn Rome for him; Valadares kept his map back, so nobody knows what is in the stables.",
+        },
+    }
+
+
+def version_units():
+    """The version's forces at the start: Valadares' hunters at the Ripetta bridge when the plateau was drawn."""
+    return [{"team": "guard", "kind": "musketeer", "count": HUNTERS, "at": "ponte_ripetta_w", "tag": "hunters",
+             "fixed": True, "if": V_DRAWN}]
+
+
+def version_triggers(p2, live, crown):
+    return [
+        {"id": "ver_hunters", "when": {"all": [{"fired": "tips"}, V_DRAWN, crown]}, "delay": 4, "do": [
+            {"say": ["k_hunters"]}, {"ping": {"area": "ponte_ripetta_w"}}]},
+        # a divided cell: two of the torch-bearers turn back by their own choice and help put the fires out
+        {"id": "ver_turned", "when": {"all": [p2, live, V_SPARED]}, "delay": 45, "do": [
+            {"spawn": {"team": "garrison", "kind": "musketeer", "as": "militia", "count": 2, "at": "corso_n", "tag": "turned",
+                       "tags": ["garrison"], "fixed": True}},
+            {"order": {"tag": "turned", "do": "move", "to": "navona"}},
+            {"say": ["n_turned", "t_turned"]}, {"ping": {"area": "corso_n"}}]},
+        # taken by surprise: nobody watched the stables' cellars
+        {"id": "ver_surprise", "when": {"all": [{"fired": "loose"}, live, V_WITHHELD]}, "do": [
+            {"spawn": {"team": "creatures", "kind": "raptor", "count": 2, "at": "stables_pen", "tag": "surprise", "tags": ["creatures_all"]}},
+            {"order": {"tag": "surprise", "do": "route", "route": CRE_ROUTES["a"], "attack": True, "idle": True}},
+            {"say": ["k_surprise"]}]},
+    ]
+
+
+VERSION_LINES = {
+    "k_hunters": {"who": "king", "to": "crown", "text": "Valadares had drawn that plateau for me. I knew what lived on it, so three of his hunters waited at the Ripetta bridge."},
+    "k_surprise": {"who": "king", "to": "crown", "text": "Nobody had told the Crown what lived on that mountain. More of them came out of the stables than anyone had counted."},
+    "n_turned": {"who": "narrator", "to": "crown", "text": "Two of the cell throw down their torches. They help the garrison put out the fires in Parione."},
+    "t_turned": {"who": "tomasz", "to": "crown", "text": "Let them help, Majesty. A man may turn back, even on the night he came to burn."},
+}
 
 
 def area_list():
@@ -241,6 +301,10 @@ M = {
     "expansion_spots": False,
     "manual_end": True,
     "needs": ["a04_visit", "a05_specimens", "a06_barricades"],
+    # THE STORY TREE (docs/campaign_act1_tree.md): Rome's slot has two branches by a04's broken ones; this one when they
+    # were KEPT (Hollweg's demonstration), a07b_porta_pia when they were MELTED
+    "only_if": {"not": past("a04_visit.broken", "melted")},
+    "versions": versions_block(),
     "difficulty": {"easy": {"spawns": 0.7, "clocks": 0.8}, "hard": {"spawns": 1.3, "clocks": 1.2}},
     "modes": ["solo", "coop", "versus"],
     "versus_pick": ["creatures", "automata"],
@@ -290,7 +354,7 @@ M = {
         {"team": "town", "kind": "dismounted", "as": "valadares", "count": 1, "at": "hall_floor", "tag": "valadares", "tags": ["council"], "order": "hold"},
         {"team": "town", "kind": "missionary", "as": "hollweg", "count": 1, "at": "hall_floor", "tag": "hollweg", "tags": ["council"], "order": "hold"},
         {"team": "town", "kind": "musketeer", "as": "lindqvist", "count": 1, "at": "hall_floor", "tag": "lindqvist", "tags": ["council"], "order": "hold"},
-    ] + people() + creature_units() + automata_units(),
+    ] + people() + creature_units() + automata_units() + version_units(),
     "buildings": [
         {"team": "guard", "kind": "barracks", "at": "castel", "tag": "barracks", "name": "The Castel Sant'Angelo"},
         {"team": "guard", "kind": "powder_mill", "at": "castel", "tag": "mill"},
@@ -432,7 +496,7 @@ M = {
         {"id": "king_hurt", "when": {"all": [{"hurt": "king"}, CROWN]}, "every": 60, "times": 2, "do": [{"say": ["t_king"]}]},
         {"id": "tomasz_hurt", "when": {"all": [{"hurt": "tomasz"}, CROWN]}, "every": 60, "times": 2, "do": [{"say": ["k_priest"]}]},
         {"id": "first_saved", "when": {"all": [{"counter": {"name": "saved", "at_least": 1}}, CROWN]}, "do": [{"say": ["n_saved"]}]},
-    ] + people_triggers() + torch_triggers() + wave_triggers(),
+    ] + people_triggers() + torch_triggers() + wave_triggers() + version_triggers(P2, LIVE, CROWN),
     "speakers": {
         "king": {"name": "The King", "side": "crown", "portrait": "res://campaign/hub/rome_king_face.png"},
         "cardinal": {"name": "The Cardinal Dean", "side": "crown"},
@@ -527,6 +591,7 @@ M = {
         "k_end2": {"who": "king", "text": "That was the first time I met them both. I would see each of them again, in worse years."},
         "k_end_lost1": {"who": "king", "text": "That is not how it went. They never reached the square."},
         "k_end_lost2": {"who": "king", "text": "If they had, the Swiss would have died on the steps of Saint Peter's, and the people behind them."},
+        **VERSION_LINES,
     },
     "stills": {
         "rome": {"image": STILL % "p01_01", "caption": "Rome, the present. The King."},

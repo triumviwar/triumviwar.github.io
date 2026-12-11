@@ -13,6 +13,57 @@
 		"a05_specimens",
 		"a06_barricades"
 	],
+	"only_if": {
+		"not": {
+			"past": {
+				"a04_visit.broken": "melted"
+			}
+		}
+	},
+	"versions": {
+		"pick": [
+			{
+				"if": {
+					"all": [
+						{
+							"past": {
+								"a06_barricades.varenne": "executed"
+							}
+						},
+						{
+							"past": {
+								"a03_plateau.map": "withheld"
+							}
+						}
+					]
+				},
+				"id": "executed_withheld"
+			},
+			{
+				"if": {
+					"past": {
+						"a06_barricades.varenne": "executed"
+					}
+				},
+				"id": "executed_drawn"
+			},
+			{
+				"if": {
+					"past": {
+						"a03_plateau.map": "withheld"
+					}
+				},
+				"id": "spared_withheld"
+			}
+		],
+		"default": "spared_drawn",
+		"labels": {
+			"spared_drawn": "A DIVIDED CELL, A WARNED CROWN: Varenne lives in exile and half his cell has walked away; Valadares drew the plateau, so the Crown knows what is in the stables.",
+			"spared_withheld": "A DIVIDED CELL, A CROWN SURPRISED: Varenne lives in exile and half his cell has walked away; Valadares kept his map back, so nobody knows what is in the stables.",
+			"executed_drawn": "A CELL FOR VARENNE, A WARNED CROWN: Varenne is dead and his friends burn Rome for him; Valadares drew the plateau, so the Crown knows what is in the stables.",
+			"executed_withheld": "A CELL FOR VARENNE, A CROWN SURPRISED: Varenne is dead and his friends burn Rome for him; Valadares kept his map back, so nobody knows what is in the stables."
+		}
+	},
 	"difficulty": {
 		"easy": {
 			"spawns": 0.7,
@@ -1314,6 +1365,20 @@
 							"a04_visit.lost_to_machine": 30
 						}
 					}
+				]
+			}
+		},
+		{
+			"team": "guard",
+			"kind": "musketeer",
+			"count": 3,
+			"at": "ponte_ripetta_w",
+			"tag": "hunters",
+			"fixed": true,
+			"if": {
+				"version": [
+					"spared_drawn",
+					"executed_drawn"
 				]
 			}
 		}
@@ -2969,6 +3034,12 @@
 											"do": "move",
 											"to": "ponte_sant_angelo_w"
 										}
+									},
+									{
+										"spare": {
+											"tag": "ferrer_bridge",
+											"on": true
+										}
 									}
 								]
 							},
@@ -3014,6 +3085,12 @@
 											"tag": "ferrer_bridge",
 											"do": "move",
 											"to": "ponte_sisto_w"
+										}
+									},
+									{
+										"spare": {
+											"tag": "ferrer_bridge",
+											"on": true
 										}
 									}
 								]
@@ -4870,6 +4947,149 @@
 			]
 		},
 		{
+			"id": "ver_hunters",
+			"when": {
+				"all": [
+					{
+						"fired": "tips"
+					},
+					{
+						"version": [
+							"spared_drawn",
+							"executed_drawn"
+						]
+					},
+					{
+						"playing": "crown"
+					}
+				]
+			},
+			"delay": 4,
+			"do": [
+				{
+					"say": [
+						"k_hunters"
+					]
+				},
+				{
+					"ping": {
+						"area": "ponte_ripetta_w"
+					}
+				}
+			]
+		},
+		{
+			"id": "ver_turned",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					},
+					{
+						"version": [
+							"spared_drawn",
+							"spared_withheld"
+						]
+					}
+				]
+			},
+			"delay": 45,
+			"do": [
+				{
+					"spawn": {
+						"team": "garrison",
+						"kind": "musketeer",
+						"as": "militia",
+						"count": 2,
+						"at": "corso_n",
+						"tag": "turned",
+						"tags": [
+							"garrison"
+						],
+						"fixed": true
+					}
+				},
+				{
+					"order": {
+						"tag": "turned",
+						"do": "move",
+						"to": "navona"
+					}
+				},
+				{
+					"say": [
+						"n_turned",
+						"t_turned"
+					]
+				},
+				{
+					"ping": {
+						"area": "corso_n"
+					}
+				}
+			]
+		},
+		{
+			"id": "ver_surprise",
+			"when": {
+				"all": [
+					{
+						"fired": "loose"
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					},
+					{
+						"version": [
+							"spared_withheld",
+							"executed_withheld"
+						]
+					}
+				]
+			},
+			"do": [
+				{
+					"spawn": {
+						"team": "creatures",
+						"kind": "raptor",
+						"count": 2,
+						"at": "stables_pen",
+						"tag": "surprise",
+						"tags": [
+							"creatures_all"
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "surprise",
+						"do": "route",
+						"route": [
+							"popolo_square",
+							"ponte_ripetta_e",
+							"ponte_ripetta_w",
+							"prati",
+							"piazza_in"
+						],
+						"attack": true,
+						"idle": true
+					}
+				},
+				{
+					"say": [
+						"k_surprise"
+					]
+				}
+			]
+		},
+		{
 			"id": "ladder_new",
 			"when": {
 				"time": 8
@@ -5261,6 +5481,26 @@
 		"k_end_lost2": {
 			"who": "king",
 			"text": "If they had, the Swiss would have died on the steps of Saint Peter's, and the people behind them."
+		},
+		"k_hunters": {
+			"who": "king",
+			"to": "crown",
+			"text": "Valadares had drawn that plateau for me. I knew what lived on it, so three of his hunters waited at the Ripetta bridge."
+		},
+		"k_surprise": {
+			"who": "king",
+			"to": "crown",
+			"text": "Nobody had told the Crown what lived on that mountain. More of them came out of the stables than anyone had counted."
+		},
+		"n_turned": {
+			"who": "narrator",
+			"to": "crown",
+			"text": "Two of the cell throw down their torches. They help the garrison put out the fires in Parione."
+		},
+		"t_turned": {
+			"who": "tomasz",
+			"to": "crown",
+			"text": "Let them help, Majesty. A man may turn back, even on the night he came to burn."
 		},
 		"new_church": {
 			"who": "new",

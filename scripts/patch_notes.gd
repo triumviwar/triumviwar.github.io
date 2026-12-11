@@ -26,6 +26,7 @@ const NOTES := [
 		"Between Two Fires: the bomber owls are explained and announced with a warning and a map ping; on Easy and Normal losing the fort's magazine empties its powder instead of losing the mission (Hard keeps the instant loss).",
 	]},
 	{"v": "0.38.999", "items": [
+		"New Act 1 mission, The Porta Pia: if the broken machines were melted, Rome's night starts at the walls and a hidden batch of machines comes in through the gate; both Rome missions now change with Varenne's fate and Valadares' map.",
 		"Between Two Fires: the brass owls are bombers now, and the mission says so. When they take off you are told what they are, that they fly for the fort's magazine (the army's powder store) and that muskets and cannon firing canister shoot them down; the minimap pings where they rise and an arrow follows them. On Easy and Normal losing the magazine no longer loses the mission: the army's powder is gone, the men fire what they carry and refill at the Powder Wagons, and reserve wagons come out by the chapel (the fort can still be overrun). On Hard losing the magazine still loses the mission.",
 	]},
 	{"v": "0.38.462", "items": [
