@@ -251,7 +251,7 @@ M = {
                              "about": "A mapmaker's duty: the Crown must know what is here, and the way to it.",
                              "do": [{"say": ["v_drawn"]}]},
                             {"id": "withheld", "label": "WITHHOLD IT",
-                             "about": "Only a sealed letter to the Church. No man should come up here for profit.",
+                             "about": "Only a sealed letter to the Church. The people near the mountain stay hidden from those who would come for profit.",
                              "do": [{"say": ["v_withheld"]}]}]}}]},
         {"id": "chosen", "when": {"any": [{"flag": {"map": "drawn"}}, {"flag": {"map": "withheld"}}]}, "do": []},
         # ================================================================ PART 3: THE NEST WAKES
@@ -283,7 +283,7 @@ M = {
                         "title": "THE MAP: what Valadares saw before the nest woke.",
                         "options": [
                             {"id": "drawn", "label": "DRAW IT FOR THE CROWN", "about": "A mapmaker's duty: the Crown must know what is here, and the way to it.", "do": []},
-                            {"id": "withheld", "label": "WITHHOLD IT", "about": "Only a sealed letter to the Church. No man should come up here for profit.", "do": []}]}}]},
+                            {"id": "withheld", "label": "WITHHOLD IT", "about": "Only a sealed letter to the Church. The people near the mountain stay hidden from those who would come for profit.", "do": []}]}}]},
         {"id": "full_survey", "when": {"fired": "surveyed"}, "do": [{"flag": {"survey": "full"}}]},
         {"id": "part3_nest", "when": {"all": [{"fired": "part3"}, NEST]}, "do": [
             {"objective": {"id": "n_sleep", "set": "done"}}, {"objective": {"id": "n_hunt", "set": "active"}},

@@ -1888,6 +1888,178 @@
 			]
 		},
 		{
+			"id": "night_ask",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"counter": {
+							"name": "caged",
+							"at_least": 1
+						}
+					}
+				]
+			},
+			"delay": 1,
+			"do": [
+				{
+					"say": [
+						"pi_night"
+					]
+				},
+				{
+					"choice": {
+						"id": "night",
+						"side": "expedition",
+						"title": "THE NIGHT",
+						"line": "l_night",
+						"default": "pushed",
+						"time": 45,
+						"options": [
+							{
+								"id": "rested",
+								"label": "REST FOR THE WOUNDED",
+								"about": "Pieter: an hour to bind the wounded and water the porters. The nest is waking behind us.",
+								"do": [
+									{
+										"say": [
+											"l_rested"
+										]
+									},
+									{
+										"flag": {
+											"grace_l_rest": "yes"
+										}
+									}
+								]
+							},
+							{
+								"id": "pushed",
+								"label": "PUSH ON",
+								"about": "The carts roll now and reach the river sooner. The porters walk on as they are.",
+								"do": [
+									{
+										"say": [
+											"l_pushed"
+										]
+									}
+								]
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"id": "night_rest",
+			"when": {
+				"flag": {
+					"night": "rested"
+				}
+			},
+			"delay": 40,
+			"do": [
+				{
+					"heal": {
+						"tag": "porters",
+						"share": 1.0
+					}
+				},
+				{
+					"heal": {
+						"tag": "guns",
+						"share": 1.0
+					}
+				},
+				{
+					"heal": {
+						"tag": "lindqvist",
+						"share": 1.0
+					}
+				},
+				{
+					"heal": {
+						"tag": "pieter",
+						"share": 1.0
+					}
+				},
+				{
+					"heal": {
+						"tag": "carts",
+						"share": 1.0
+					}
+				},
+				{
+					"say": [
+						"pi_rested"
+					]
+				}
+			]
+		},
+		{
+			"id": "night_closes",
+			"when": {
+				"all": [
+					{
+						"fired": "night_rest"
+					},
+					{
+						"not": {
+							"playing": "creatures"
+						}
+					}
+				]
+			},
+			"delay": 12,
+			"do": [
+				{
+					"spawn": {
+						"team": "pack",
+						"kind": "raptor",
+						"count": 3,
+						"at": "rs_a",
+						"tag": "raiders",
+						"if": {
+							"not": {
+								"past": {
+									"a03_plateau.map": "withheld"
+								}
+							}
+						}
+					}
+				},
+				{
+					"spawn": {
+						"team": "pack",
+						"kind": "raptor",
+						"count": 3,
+						"at": "rl_a",
+						"tag": "raiders",
+						"if": {
+							"past": {
+								"a03_plateau.map": "withheld"
+							}
+						}
+					}
+				},
+				{
+					"order": {
+						"tag": "raiders",
+						"do": "hunt",
+						"prey": "carts",
+						"within": 45
+					}
+				},
+				{
+					"say": [
+						"l_closes"
+					]
+				}
+			]
+		},
+		{
 			"id": "part2_go",
 			"when": {
 				"all": [
@@ -1899,6 +2071,18 @@
 							"name": "caged",
 							"at_least": 1
 						}
+					},
+					{
+						"any": [
+							{
+								"flag": {
+									"night": "pushed"
+								}
+							},
+							{
+								"fired": "night_rest"
+							}
+						]
 					}
 				]
 			},
@@ -5298,6 +5482,34 @@
 			"to": "expedition",
 			"text": "Nothing. We go down with empty cages."
 		},
+		"pi_night": {
+			"who": "lindqvist",
+			"text": "Pieter came to me at first light. Three of the guns were bleeding, and the porters could hardly stand."
+		},
+		"l_night": {
+			"who": "lindqvist",
+			"text": "Rest an hour and lose the start we had, or roll now with what we had left."
+		},
+		"l_rested": {
+			"who": "lindqvist",
+			"to": "expedition",
+			"text": "An hour, then. Bind them and water the porters. Keep the guns facing the trees."
+		},
+		"pi_rested": {
+			"who": "pieter",
+			"to": "expedition",
+			"text": "They're on their feet, Doctor. Something's moving in the ferns."
+		},
+		"l_closes": {
+			"who": "lindqvist",
+			"to": "expedition",
+			"text": "They found us while we rested. Get the carts moving."
+		},
+		"l_pushed": {
+			"who": "lindqvist",
+			"to": "expedition",
+			"text": "No rest. The carts roll now; the wounded ride on the shafts."
+		},
 		"l_trail": {
 			"who": "lindqvist",
 			"to": "expedition",
@@ -5677,6 +5889,22 @@
 						}
 					},
 					"text": "He carried the eggs himself."
+				},
+				{
+					"if": {
+						"flag": {
+							"night": "rested"
+						}
+					},
+					"text": "He rested an hour at dawn for the wounded."
+				},
+				{
+					"if": {
+						"flag": {
+							"night": "pushed"
+						}
+					},
+					"text": "He pushed on at dawn without resting."
 				}
 			]
 		},

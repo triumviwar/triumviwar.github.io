@@ -328,9 +328,9 @@ M = {
             {"say": ["t_mercy", "f_order"]},
             {"choice": {"id": "varenne", "side": "crown", "title": "VARENNE", "line": "f_order", "default": "spared", "time": 120,
                         "options": [
-                            {"id": "spared", "label": "SPARE HIM: EXILE", "about": "Father Tomasz asks for his life. A ship, and never French ground again.",
+                            {"id": "spared", "label": "SPARE HIM: EXILE", "about": "Father Tomasz asks for his life, and the chance that he changes. A ship, and never French ground again.",
                              "do": [{"say": ["f_spared", "va_spared", "t_spared"]}]},
-                            {"id": "executed", "label": "EXECUTE HIM", "about": "The King's law for the man who burned Virginia and raised Paris. At dawn, on the Grève.",
+                            {"id": "executed", "label": "EXECUTE HIM", "about": "The King's law for the man who burned Virginia and raised Paris: he will never lead his people into the fire again. At dawn, on the Grève.",
                              "do": [{"say": ["f_exec", "va_exec", "t_exec"]}]}]}}]},
         {"id": "verdict_given", "when": {"all": [{"fired": "verdict"}, {"any": [{"flag": {"varenne": "spared"}}, {"flag": {"varenne": "executed"}}]}]},
          "delay": 1, "do": [{"flag": {"paris": "stood"}}]},

@@ -364,7 +364,20 @@ M = {
             {"tally": {"flag": "furth", "counter": "army", "bands": [[0, "thin"], [10, "strong"]]}},
             {"flag": {"jakob": "alive"}}]},
         {"id": "jakob_gone", "when": {"all": [{"fired": "mill_burnt"}, {"any": [{"dead": "jakob"}, past("jakob", "lost")]}]}, "do": [{"flag": {"jakob": "lost"}}]},
-        {"id": "the_end", "when": {"fired": "mill_burnt"}, "delay": 10, "do": [{"win": "guild"}]},
+        # ---- THE LINE (docs/campaign_act1_tree.md): two goods. Hold the river = Fürth's houses stand and the guild works
+        # inside the Crown's line (A04a, Ferrer's visit in Fürth); fall back to the barges = the guild's craftsmen and
+        # families live, the town is given up (A04b, the barge workshops at Bamberg). Default and canon: held.
+        {"id": "line_ask", "when": {"fired": "mill_burnt"}, "delay": 6, "do": [
+            {"say": ["col_ask"]},
+            {"choice": {"id": "line", "side": "guild", "title": "THE LINE", "line": "h_ask", "default": "held", "time": 120,
+                        "options": [
+                            {"id": "held", "label": "HOLD THE RIVER LINE", "about": "Colonel von Rauch: dig in on the Rednitz. Fürth's houses stand, and the guild works inside his line.",
+                             "do": [{"say": ["col_held", "h_held"]}]},
+                            {"id": "fell_back", "label": "FALL BACK TO THE BARGES", "about": "The guild's craftsmen and their families go down the river to Bamberg tonight. The town is left to the soldiers.",
+                             "do": [{"say": ["h_fell", "col_fell"]}]}]}}]},
+        {"id": "line_done", "when": {"all": [{"fired": "line_ask"}, {"any": [{"flag": {"line": "held"}}, {"flag": {"line": "fell_back"}}]}]},
+         "delay": 1, "do": []},
+        {"id": "the_end", "when": {"fired": "line_done"}, "delay": 7, "do": [{"win": "guild"}]},
         {"id": "hollweg_hurt", "when": {"all": [{"hurt": "hollweg"}, JAKOB, GUILD]}, "every": 60, "times": 2, "do": [{"say": ["j_hurt"]}, {"ping": {"area": "barn"}}]},
         {"id": "hollweg_hurt_c", "when": {"all": [{"hurt": "hollweg"}, {"not": JAKOB}, GUILD]}, "every": 60, "times": 2, "do": [{"say": ["col_hurt"]}, {"ping": {"area": "barn"}}]},
         {"id": "jakob_lost", "when": {"all": [{"time": 2}, {"dead": "jakob"}]}, "do": [{"say": ["h_jakob"]}]},
@@ -467,7 +480,14 @@ M = {
         "m_mill_lost": {"who": "machine", "to": "machine", "text": "The mill seed is burnt."},
         "m_warn": {"who": "machine", "to": "machine", "text": "Two minutes. The line is almost closed."},
         # the ending: the guild's
+        "col_ask": {"who": "colonel", "text": "The mill is burned, Meister. I can hold this river all spring if your people stay and build for me."},
+        "h_ask": {"who": "hollweg", "text": "The colonel wanted the guild inside his line. My journeymen had wives and children in that barn."},
+        "col_held": {"who": "colonel", "text": "Good. Fürth stands, then, and so do you."},
+        "h_held": {"who": "hollweg", "text": "We stayed. We dug the line with his soldiers and built behind it."},
+        "h_fell": {"who": "hollweg", "text": "We loaded the barges that night, tools and children together, and went down the Regnitz to Bamberg."},
+        "col_fell": {"who": "colonel", "text": "Go, then. My soldiers will hold Fürth without you, for as long as they can."},
         "h_end1": {"who": "hollweg", "text": "The machine went back behind its walls. The line held all that spring."},
+        "h_end_fell": {"who": "hollweg", "text": "The machine went back behind its walls. We were already on the river. Every family of the guild came through."},
         "h_end_strong": {"who": "hollweg", "text": "The colonel kept most of his men. He let the guild build inside his line after that."},
         "h_end_thin": {"who": "hollweg", "text": "The colonel buried many of his men by the Rednitz. He did not forgive us that."},
         "h_end_jakob": {"who": "hollweg", "text": "Jakob kept his log of the ticking. He wrote down every beat."},
@@ -499,7 +519,8 @@ M = {
     },
     "ending": {
         "guild": [
-            {"still": "held", "lines": ["h_end1",
+            {"still": "held", "lines": [{"id": "h_end1", "if": {"not": {"flag": {"line": "fell_back"}}}},
+                                       {"id": "h_end_fell", "if": {"flag": {"line": "fell_back"}}},
                                        {"id": "h_end_strong", "if": {"flag": {"furth": "strong"}}},
                                        {"id": "h_end_thin", "if": {"flag": {"furth": "thin"}}},
                                        {"id": "h_end_jakob", "if": {"flag": {"jakob": "alive"}}}]},
@@ -531,7 +552,9 @@ M = {
                       {"if": {"not": {"dead": "seed_mill"}}, "text": "Fürth's line was finished before the machine broke through."},
                       {"if": {"flag": {"furth": "strong"}}, "text": "The Franconian army kept its strength: {army} men on the line."},
                       {"if": {"flag": {"furth": "thin"}}, "text": "The Franconian army is thin: {army} men on the line."},
-                      {"if": {"flag": {"jakob": "lost"}}, "text": "Jakob is not with the guild."}]},
+                      {"if": {"flag": {"jakob": "lost"}}, "text": "Jakob is not with the guild."},
+                      {"if": {"flag": {"line": "held"}}, "text": "The guild stays in Fürth, inside the Crown's line."},
+                      {"if": {"flag": {"line": "fell_back"}}, "text": "The guild and its families went down the river to Bamberg."}]},
         "machine": {"still": "sortie", "title": "Fürth burns",
                     "text": "The Machine has the Pegnitz from Nuremberg to the Regnitz.",
                     "text_if": [{"if": {"dead": "honest"}, "text": "The guild's tower is down."},

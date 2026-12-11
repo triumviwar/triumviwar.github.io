@@ -1659,7 +1659,7 @@
 							{
 								"id": "withheld",
 								"label": "WITHHOLD IT",
-								"about": "Only a sealed letter to the Church. No man should come up here for profit.",
+								"about": "Only a sealed letter to the Church. The people near the mountain stay hidden from those who would come for profit.",
 								"do": [
 									{
 										"say": [
@@ -1994,7 +1994,7 @@
 							{
 								"id": "withheld",
 								"label": "WITHHOLD IT",
-								"about": "Only a sealed letter to the Church. No man should come up here for profit.",
+								"about": "Only a sealed letter to the Church. The people near the mountain stay hidden from those who would come for profit.",
 								"do": []
 							}
 						]

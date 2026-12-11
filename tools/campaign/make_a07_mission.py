@@ -72,6 +72,15 @@ AUTOMATA_P = {"playing": "automata"}
 LIVE = {"not": {"fired": "the_end"}}
 P2 = {"fired": "part2"}
 P3 = {"fired": "part3"}
+RESERVE = 4                 # THE BRIDGES: the King's last reserve (musketeers) sent with Ferrer to the chosen bridge
+
+
+def reserve_at(area):
+    """THE BRIDGES: the reserve and Father Ferrer to the chosen bridge's west foot, holding it."""
+    return [{"spawn": {"team": "guard", "kind": "musketeer", "count": RESERVE, "at": "castel_yard", "tag": "reserve", "fixed": True}},
+            {"spawn": {"team": "guard", "kind": "missionary", "as": "ferrer", "count": 1, "at": "castel_yard", "tag": "ferrer_bridge"}},
+            {"order": {"tag": "reserve", "do": "move", "to": area}},
+            {"order": {"tag": "ferrer_bridge", "do": "move", "to": area}}]
 
 BRIDGES = ["ponte_ripetta", "ponte_sant_angelo", "ponte_sisto"]
 QUARTERS = make_rome_map.QUARTERS
@@ -387,6 +396,19 @@ M = {
             {"clock": {"name": "dawn", "secs": DAWN}},
             {"objective": {"id": "bridges", "set": "active"}}, {"objective": {"id": "dawn", "set": "active"}},
             {"say": ["k_3", "t_3"]}, {"ping": {"area": "piazza"}}]},
+        # ---- THE BRIDGES (docs/campaign_act1_tree.md): two goods. The King's last reserve, and Father Ferrer with it, goes
+        # to one bridge: Sant'Angelo (the Vatican quarter and the Borgo's people behind it) or Sisto (Trastevere's poor,
+        # nearest the fire). Default and canon: Sant'Angelo. THE MARTYR (owner, CONFIRMED 2026-12-10): Ferrer holds that
+        # bridge so the last people reach Saint Peter's and dies there at dawn, in every version (scripted: told at dawn
+        # and in the ending, his unit taken off then; heroes are wounded, not killed, in a fight).
+        {"id": "bridges_ask", "when": P3, "delay": 4, "do": [
+            {"say": ["k_reserve"]},
+            {"choice": {"id": "bridge", "side": "crown", "title": "THE BRIDGES", "line": "f_reserve", "default": "sant_angelo", "time": 60,
+                        "options": [
+                            {"id": "sant_angelo", "label": "SANT'ANGELO", "about": "The reserve and Father Ferrer to the bridge under the castle: the Vatican quarter and the Borgo's people behind it.",
+                             "do": [{"say": ["k_angelo"]}] + reserve_at("ponte_sant_angelo_w")},
+                            {"id": "sisto", "label": "PONTE SISTO", "about": "The reserve and Father Ferrer to the south bridge: Trastevere's poor, the nearest to the fire.",
+                             "do": [{"say": ["k_sisto"]}] + reserve_at("ponte_sisto_w")}]}}]},
         {"id": "dawn_near", "when": {"all": [P3, {"clock_left": {"name": "dawn", "below": 90}}, LIVE]}, "do": [
             {"light": {"to": "grey_dawn", "secs": 80}}, {"weather": "rain"}, {"say": ["n_rain"]}]},
         {"id": "crossed", "when": {"all": [LIVE, {"any": [{"done": "c_cross"}, {"done": "m_cross"}]}]}, "do": [
@@ -401,7 +423,8 @@ M = {
         {"id": "dawn_won", "when": {"fired": "dawn_out"}, "delay": 1, "do": [
             {"tally": {"flag": "rome", "counter": "stood", "of": "quarters", "bands": [[0, "few"], [0.5, "some"], [1, "all"]]}},
             {"tally": {"flag": "people", "counter": "saved", "of": "people_total", "bands": [[0, "few"], [0.4, "some"], [0.75, "many"]]}},
-            {"say": ["k_dawn", "t_dawn"]}, {"light": {"to": "dawn", "secs": 10}}]},
+            {"say": ["k_dawn", "t_dawn", "t_martyr"]}, {"light": {"to": "dawn", "secs": 10}}, {"remove": {"tag": "ferrer_bridge"}},
+            {"flag": {"martyr": "ferrer"}}]},
         {"id": "the_end", "when": {"fired": "dawn_won"}, "delay": 6, "do": [{"win": "crown"}]},
         # ================================================================ THE CREATURES' / THE AUTOMATA'S WIN
         {"id": "cre_won", "when": {"done": "c_cross"}, "delay": 1, "do": [{"flag": {"rome": "few", "rome_n": 0}}]},
@@ -475,6 +498,11 @@ M = {
         "n_meet": {"who": "narrator", "to": "crown", "text": "Beasts and machines meet in the streets of Parione, and fall on each other."},
         "k_meet": {"who": "king", "to": "crown", "text": "Let them. Every one they kill is one fewer at my bridges."},
         # ---- part 3: the bridges
+        "k_reserve": {"who": "king", "to": "crown", "text": "I had one company left in the castle, and Father Ferrer asked to go with it."},
+        "f_reserve": {"who": "ferrer", "to": "crown", "text": "Send us where the people are, Majesty. I will stand on whichever bridge you choose."},
+        "k_angelo": {"who": "king", "to": "crown", "text": "Sant'Angelo, under the castle. Behind it the Borgo, and the Holy Father's house."},
+        "k_sisto": {"who": "king", "to": "crown", "text": "Ponte Sisto. Trastevere's poor were nearest the fire, and nobody had come for them."},
+        "t_martyr": {"who": "tomasz", "to": "crown", "text": "Father Ferrer held the bridge until the last of them were across. We found him there at first light."},
         "k_3": {"who": "king", "to": "crown", "text": "Hold the bridges until dawn. Nothing crosses to Saint Peter's."},
         "t_3": {"who": "tomasz", "to": "crown", "text": "The basilica's doors are open, Majesty. Everyone who reaches them is safe."},
         "n_rain": {"who": "narrator", "text": "Rain before dawn. The fires that are left begin to die."},
@@ -487,6 +515,9 @@ M = {
         "cr_1": {"who": "creatures", "to": "creatures", "text": "The pens will open when the fire comes. Cross the river to the great square before the light."},
         "au_1": {"who": "automata", "to": "automata", "text": "The hall's doors will open when the fire comes. Wind each other. Cross the river to the great square before the light."},
         # ---- the endings
+        "k_end_angelo": {"who": "king", "text": "The Borgo stood. The Holy Father said Mass for the city on the steps that morning."},
+        "k_end_sisto": {"who": "king", "text": "Trastevere's poor slept in the colonnade. They had never been so near the Pope."},
+        "k_end_ferrer": {"who": "king", "text": "Father Ferrer died on that bridge, between the beasts and the machines that two clever men had made. Both of them saw it."},
         "k_end1": {"who": "king", "text": "The verdict stood. The machines in the Papal States were stopped, and the specimens we found were destroyed."},
         "k_end_rome_all": {"who": "king", "text": "Every quarter of Rome stood. I was prouder of that than of anything I did that year."},
         "k_end_rome_some": {"who": "king", "text": "Some of Rome burned. We rebuilt it that summer, street by street."},
@@ -536,7 +567,10 @@ M = {
                                           {"id": "k_end_rome_all", "if": {"flag": {"rome": "all"}}},
                                           {"id": "k_end_rome_some", "if": {"flag": {"rome": "some"}}},
                                           {"id": "k_end_rome_few", "if": {"flag": {"rome": "few"}}},
-                                          "t_end_people"]},
+                                          "t_end_people",
+                                          {"id": "k_end_angelo", "if": {"flag": {"bridge": "sant_angelo"}}},
+                                          {"id": "k_end_sisto", "if": {"flag": {"bridge": "sisto"}}},
+                                          "k_end_ferrer"]},
             {"still": "rome", "lines": ["k_end_defiance", "k_end2"]},
         ],
         "creatures": [{"still": "fire", "lines": ["k_end_lost1"]}, {"still": "rome", "lines": ["k_end_lost2"]}],

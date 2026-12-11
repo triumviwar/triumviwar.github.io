@@ -1033,7 +1033,7 @@
 							{
 								"id": "rung",
 								"label": "RING THE BELLS",
-								"about": "Father Ferrer's way. The townsfolk wake and leave early, the Watch comes in force. The guild is disgraced.",
+								"about": "Father Ferrer's way. Every house is warned: the townsfolk leave early and the Watch comes in force. The guild is disgraced.",
 								"do": [
 									{
 										"say": [
@@ -1080,7 +1080,7 @@
 							{
 								"id": "quiet",
 								"label": "KEEP IT QUIET",
-								"about": "Hollweg's way. One hour: the guild gets cogs, Tension and its Pendulum, but the city sleeps on.",
+								"about": "Hollweg's way. One quiet hour: the machine does not move first, and the guild arms itself with cogs, Tension and its Pendulum. The city sleeps on.",
 								"do": [
 									{
 										"say": [
@@ -2671,7 +2671,7 @@
 							{
 								"id": "people",
 								"label": "THE PEOPLE",
-								"about": "The last townsfolk ride out. Hollweg's drawings burn in the workshop.",
+								"about": "The last townsfolk ride out, alive tonight. Hollweg's drawings burn in the workshop.",
 								"do": [
 									{
 										"say": [
@@ -2709,7 +2709,7 @@
 							{
 								"id": "pattern",
 								"label": "THE PATTERN",
-								"about": "The drawings ride out. The last townsfolk do not. The guild can build again from them.",
+								"about": "The drawings ride out: one day they may show how to stop it. The last townsfolk do not.",
 								"do": [
 									{
 										"say": [

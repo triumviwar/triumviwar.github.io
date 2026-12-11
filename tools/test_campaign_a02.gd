@@ -306,8 +306,12 @@ func _guild_play() -> void:
 	_kill(r, "seed_mill")
 	_step(g, t3 + 41.0)
 	check(P + "the mill burnt: the lines, the flags", r.fired.has("mill_burnt") and r.said_ids.has("h_safe") and r.flags.has("furth") and r.flags.get("jakob", "") == "alive")
-	_step(g, t3 + 52.0)
-	check(P + "THE LINE HOLDS: the guild wins", g.over and r.winner_side == "guild")
+	_step(g, t3 + 48.0)
+	check(P + "THE LINE: the choice offered to the guild (default HELD)", String(r.choice_open.get("id", "")) == "line"
+		and String(r.choice_open.get("default", "")) == "held" and not g.over, str(r.choice_open))
+	r.choose("line", "held")
+	_walk(g, t3 + 58.0)
+	check(P + "THE LINE HOLDS: the guild wins", g.over and r.winner_side == "guild" and r.flags.get("line", "") == "held")
 	var army := int(r.counters["army"])
 	check(P + "the army's strength counted into `furth`", r.flags["furth"] == ("strong" if army >= 10 else "thin"), "%d men: %s" % [army, r.flags["furth"]])
 	await create_timer(1.8).timeout
@@ -341,8 +345,11 @@ func _guild_play() -> void:
 	check(P + "...a tide with a Pendulum at 6:00", r.tagged("tide").filter(func(u): return u.kind == "pendulum").size() == 1 and r.said_ids.has("col_tide"))
 	_kill(r, "seed_mill")
 	_step(g, g.clock + 1.0)
-	_step(g, g.clock + 11.0)
-	check(P + "the line holds; Jakob is not with the guild (flag)", g.over and r.winner_side == "guild" and r.flags.get("jakob", "") == "lost")
+	_step(g, g.clock + 7.0)
+	r.choose("line", "fell_back")
+	_walk(g, g.clock + 9.5)
+	check(P + "the line holds; Jakob is not with the guild (flag); FELL BACK to the barges", g.over and r.winner_side == "guild"
+		and r.flags.get("jakob", "") == "lost" and r.flags.get("line", "") == "fell_back" and r.said_ids.has("h_fell"))
 
 
 ## Run B's walk-through (no Jakob: no warnings, and the sorties by the cut links).

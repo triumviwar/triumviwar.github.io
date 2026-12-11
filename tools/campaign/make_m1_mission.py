@@ -171,14 +171,14 @@ M = {
                         "title": "Hollins Farm is burning, and loyal families are trapped there.",
                         "options": [
                             {"id": "save", "label": "SAVE THE FAMILIES",
-                             "about": "March north and drive off the raiders. The rebels will have time to dig in at the fort.",
+                             "about": "The people in front of you: march north and drive off the raiders. The rebels will have time to dig in at the fort.",
                              "do": [{"say": ["f_save"]}, {"objective": {"id": "families", "set": "active"}},
                                     {"spawn": {"team": "rebels", "kind": "musketeer", "as": "militia", "count": 6, "at": "mass", "tag": "mass", "order": "hold"}},
                                     {"spawn": {"team": "rebels", "kind": "pikeman", "as": "pikeman", "count": 4, "at": "mass", "tag": "mass", "order": "hold"}},
                                     {"build": {"team": "rebels", "kind": "wall", "at": [101, 36], "tag": "earthworks"}},
                                     {"build": {"team": "rebels", "kind": "wall", "at": [101, 41], "tag": "earthworks"}}]},
                             {"id": "leave", "label": "MARCH ON",
-                             "about": "Keep to the road and strike the fort before it is ready. Tomasz will remember.",
+                             "about": "Strike the fort before it is ready and stop the raiders before they burn three more farms. Tomasz will remember.",
                              "do": [{"say": ["f_leave"]}]}]}}]},
         {"id": "raiders_go", "when": {"fired": "camp1_down"}, "delay": 6, "do": [{"order": {"tag": "raiders", "do": "attack", "to": "hollins"}}]},
         {"id": "saved", "when": {"all": [{"flag": {"families": "save"}}, {"dead": "raiders"}, {"count": {"tag": "families", "at_least": 1}}]}, "do": [

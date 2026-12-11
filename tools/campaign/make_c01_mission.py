@@ -207,13 +207,13 @@ M = {
                         "title": "The machine is loose on the river. Wake the city?",
                         "options": [
                             {"id": "rung", "label": "RING THE BELLS",
-                             "about": "Father Ferrer's way. The townsfolk wake and leave early, the Watch comes in force. The guild is disgraced.",
+                             "about": "Father Ferrer's way. Every house is warned: the townsfolk leave early and the Watch comes in force. The guild is disgraced.",
                              "do": [{"say": ["f_rung"]}, {"sound": {"name": "campaign/bell_toll"}},
                                     {"spawn": {"team": "watch", "kind": "musketeer", "count": 4, "at": "bridge_w_s", "tag": "watch_w", "order": "hold"}},
                                     {"spawn": {"team": "watch", "kind": "musketeer", "count": 4, "at": "mill_bank", "tag": "watch_m", "order": "hold"}},
                                     {"spawn": {"team": "watch", "kind": "musketeer", "count": 3, "at": "bridge_e_s", "tag": "watch_e", "order": "hold"}}]},
                             {"id": "quiet", "label": "KEEP IT QUIET",
-                             "about": "Hollweg's way. One hour: the guild gets cogs, Tension and its Pendulum, but the city sleeps on.",
+                             "about": "Hollweg's way. One quiet hour: the machine does not move first, and the guild arms itself with cogs, Tension and its Pendulum. The city sleeps on.",
                              "do": [{"say": ["h_quiet"]}, {"give": {"team": "guild", "gold": 500, "tension": 150}},
                                     {"spawn": {"team": "guild", "kind": "pendulum", "count": 1, "at": "workshop", "tag": "showpiece"}}]}]}}]},
         # the seeds grow (part 2): a steady tide, never endless
@@ -310,12 +310,12 @@ M = {
                         "title": "The last cart through the west gate has room for one thing.",
                         "options": [
                             {"id": "people", "label": "THE PEOPLE",
-                             "about": "The last townsfolk ride out. Hollweg's drawings burn in the workshop.",
+                             "about": "The last townsfolk ride out, alive tonight. Hollweg's drawings burn in the workshop.",
                              "do": [{"say": ["h_people"]},
                                     {"spawn": {"team": "town", "kind": "labourer", "as": "citizen", "count": 6, "at": "gate_in", "tag": "folk", "order": {"do": "move", "to": "out_west"}}},
                                     {"counter": {"name": "townsfolk", "add": 6}}, {"name": {"tag": "jakob", "name": "Jakob"}}]},
                             {"id": "pattern", "label": "THE PATTERN",
-                             "about": "The drawings ride out. The last townsfolk do not. The guild can build again from them.",
+                             "about": "The drawings ride out: one day they may show how to stop it. The last townsfolk do not.",
                              "do": [{"say": ["h_pattern"]}]}]}}]},
         {"id": "no_drawings", "when": {"all": [{"clock_left": {"name": "fall", "below": 75}}, {"not": {"fired": "gate_choice"}}]}, "do": [
             {"flag": {"gate": "people"}}]},

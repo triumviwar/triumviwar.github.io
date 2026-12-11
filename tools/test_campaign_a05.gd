@@ -26,6 +26,7 @@ const A03_CANON := {"map": "drawn", "party": "some", "party_n": 4, "survey": "fu
 var main: Node
 var fails := 0
 var _kept := ""
+var night_pick := "pushed"      # THE NIGHT (Act 1 story tree): what the tests answer at once
 
 
 func check(name: String, ok: bool, detail := "") -> void:
@@ -92,6 +93,8 @@ func _step(g: Game, to: float) -> void:
 	r._tick_held()
 	r._tick_routes()
 	r._tick_sleep()
+	if String(r.choice_open.get("id", "")) == "night":
+		r.choose("night", night_pick)
 	if not r.choice_open.is_empty() and g.clock >= float(r.choice_open.get("until", INF)):
 		r.choose(String(r.choice_open["id"]), String(r.choice_open.get("default", "")))
 	r._run_triggers()
@@ -141,6 +144,7 @@ func _run() -> void:
 	await _cart()
 	await _expedition_play()
 	await _long_way()
+	await _night_rested()
 	await _defeats()
 	await _creatures_play()
 	await _difficulty()
@@ -191,7 +195,9 @@ func _data() -> void:
 		func(l): return String(m["lines"][l]["who"]) == "king")) and (m["ending"]["creatures"] as Array).all(func(pg): return (pg["lines"] as Array).all(
 		func(l): return String(m["lines"][l]["who"]) == "king")))
 	check("no line is said to the creatures but the NEW cards", (m["lines"] as Dictionary).values().all(func(l): return String(l.get("to", "")) != "creatures" or String(l["who"]) == "new"))
-	check("NO CHOICE in this mission (the counts carry)", not JSON.stringify(m["triggers"]).contains("\"choice\""))
+	var chs: Array = (m["triggers"] as Array).filter(func(t): return JSON.stringify(t.get("do", [])).contains("\"choice\""))
+	check("ONE CHOICE in this mission: THE NIGHT (rest / push on), default PUSHED", chs.size() == 1 and String(chs[0]["id"]) == "night_ask"
+		and JSON.stringify(chs[0]).contains("\"default\":\"pushed\""))
 	var ros: Dictionary = m["teams"][2].get("roster", {})
 	check("the creatures bound to the ladder's B3: GROW (stage2) and MATURE new; the Sire the story's deny", (ros.get("new", []) as Array) == ["stage2", "tyrant_challenger", "venom_challenger"]
 		and (ros.get("deny", []) as Array) == ["tyrannosaur"])
@@ -345,9 +351,10 @@ func _expedition_play() -> void:
 	var P := "expedition S: "
 	await _taking(g, r, P, ["w", "m", "e"])
 	check(P + "three caged", int(r.counters["caged"]) == 3 and r.objective_text(r.objective("take")).contains("3 of 3"))
-	_walk(g, g.clock + 4.0)
+	_walk(g, g.clock + 6.0)
 	check(P + "PART 2: every young caged: the nest wakes, the carts set off by the short way", r.fired.has("part2") and r.fired.has("part2_go")
-		and r.cond({"awake": "nest"}) and r.flags.get("way", "") == "short" and _route_has(r, "trail", "s3"))
+		and r.cond({"awake": "nest"}) and r.flags.get("way", "") == "short" and _route_has(r, "trail", "s3"),
+		str([r.flags.get("night", "-"), r.choice_open.get("id", "-"), r.fired.has("night_ask"), r.fired.has("part2"), g.clock]))
 	check(P + "the trail's objective, dawn's clock stopped, the mist gone", r.obj["take"] == "done" and r.obj["trail"] == "active"
 		and not r.clocks.has("dawn") and is_equal_approx(r.mist_sight, 1.0))
 	check(P + "three cages on the road", int(r.counters["cages0"]) == 3 and r.cargo_count("carts") == 3)
@@ -440,13 +447,33 @@ func _expedition_play() -> void:
 	await create_timer(1.8).timeout
 
 
+## THE NIGHT answered RESTED: the carts wait while the wounded are seen to, then the pack closes in.
+func _night_rested() -> void:
+	_progress({})
+	night_pick = "rested"
+	var g := await _start()
+	var r: MissionRun = g.mission
+	var P := "night rested: "
+	await _taking(g, r, P, ["w", "m", "e"])
+	_walk(g, g.clock + 4.0)
+	check(P + "PART 2, the choice answered RESTED: the carts wait", r.fired.has("part2") and r.flags.get("night", "") == "rested"
+		and not r.fired.has("part2_go") and r.flags.get("grace_l_rest", "") == "yes" and r.said_ids.has("l_rested"))
+	var tq := float(r.fired.get("night_ask", g.clock))
+	_walk(g, tq + 44.0)
+	check(P + "after the rest everyone is whole and the carts set off", r.fired.has("night_rest") and r.fired.has("part2_go")
+		and r.tagged("porters").all(func(u): return u.hp >= u.max_hp - 0.5))
+	_walk(g, tq + 58.0)
+	check(P + "the pack closes in: raiders hunting the carts", r.fired.has("night_closes") and r.tagged("raiders").size() >= 3)
+	night_pick = "pushed"
+
+
 func _long_way() -> void:
 	_progress({"clutch": "burned"}, {"map": "withheld"})
 	var g := await _start()
 	var r: MissionRun = g.mission
 	var P := "long way: "
 	await _taking(g, r, P, ["w", "e"])
-	_walk(g, g.clock + 4.0)
+	_walk(g, g.clock + 6.0)
 	check(P + "two caged: the carts go by the long way (west along the top, the forest)", r.flags.get("way", "") == "long"
 		and _route_has(r, "trail", "long_top") and _route_has(r, "trail", "l5"))
 	var t0 := float(r.fired["part2_go"])
@@ -463,7 +490,7 @@ func _long_way() -> void:
 	_put(g, r.tagged("cart_w"), Rect2(r.tagged("young_w")[0].position + Vector2(-30, -6), Vector2(4, 4)))
 	_step(g, g.clock + 0.5)
 	_put(g, r.tagged("guns"), r.area_rect("nest_core"))
-	_walk(g, g.clock + 4.0)
+	_walk(g, g.clock + 6.0)
 	check("woken early: the nest awake, walk softly failed, the carts go with one cage", r.cond({"awake": "nest"}) and r.obj["softly"] == "failed"
 		and r.fired.has("part2_go") and int(r.counters["cages0"]) == 1 and r.said_ids.has("l_woke"), "%s %s %s" % [r.obj, r.counters, r.said_ids])
 	check("woken early: the empty carts stay on the mountain", r.tagged("carts").size() == 1 and r.flags.get("eggs", "") == "left" and r.obj["eggs"] == "failed")
@@ -615,7 +642,7 @@ func _difficulty() -> void:
 		check("%s: the expedition never scaled (8 guns)" % d[0], r.tagged("guns").size() == 8)
 		check("%s: the young never scaled (3)" % d[0], r.tagged("young").size() == 3)
 		await _taking(g, r, "%s: " % d[0], ["w", "m", "e"])
-		_walk(g, g.clock + 4.0)
+		_walk(g, g.clock + 6.0)
 		_walk(g, float(r.fired["part2_go"]) + 37.0)
 		check("%s: the first raid scaled (%d Raptors)" % [d[0], d[1]], r.tagged("raiders").size() == int(d[1]), str(r.tagged("raiders").size()))
 		_put(g, [r.tagged("cart_w")[0]], r.area_rect("landing_near"))

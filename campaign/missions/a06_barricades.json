@@ -3530,7 +3530,7 @@
 							{
 								"id": "spared",
 								"label": "SPARE HIM: EXILE",
-								"about": "Father Tomasz asks for his life. A ship, and never French ground again.",
+								"about": "Father Tomasz asks for his life, and the chance that he changes. A ship, and never French ground again.",
 								"do": [
 									{
 										"say": [
@@ -3544,7 +3544,7 @@
 							{
 								"id": "executed",
 								"label": "EXECUTE HIM",
-								"about": "The King's law for the man who burned Virginia and raised Paris. At dawn, on the Grève.",
+								"about": "The King's law for the man who burned Virginia and raised Paris: he will never lead his people into the fire again. At dawn, on the Grève.",
 								"do": [
 									{
 										"say": [

@@ -355,7 +355,20 @@ M = {
             {"say": ["d_won", "t_won"]},
             {"tally": {"flag": "lyon", "counter": "temper", "bands": [[0, "calm"], [CALM_UNDER, "sullen"]]}},
             {"light": {"to": "dawn", "secs": 20}}]},
-        {"id": "the_end", "when": {"fired": "won"}, "delay": 8, "do": [{"win": "crown"}]},
+        # ---- THE PRESSES (docs/campaign_act1_tree.md): two goods. Burn = no word of the Assembly's survives (A06a, the
+        # barricades of Paris); seize = the Church prints its catechisms in Lyon and reaches the poor first (A06b, the
+        # Paris pulpits). Default and canon: burned (the mission as first built).
+        {"id": "presses_ask", "when": {"fired": "won"}, "delay": 6, "do": [
+            {"say": ["d_ask"]},
+            {"choice": {"id": "presses", "side": "crown", "title": "THE PRESSES", "line": "t_ask", "default": "burned", "time": 120,
+                        "options": [
+                            {"id": "burned", "label": "BURN THE PRESSES", "about": "Captain Delorme: no word of the Assembly's is ever printed in Lyon again, by anyone.",
+                             "do": [{"say": ["d_burned", "t_burned"]}]},
+                            {"id": "seized", "label": "SEIZE THEM FOR THE CHURCH", "about": "Father Tomasz: the same type prints catechisms for the weavers. The city hears the Church first.",
+                             "do": [{"say": ["t_seized", "d_seized"]}]}]}}]},
+        {"id": "presses_done", "when": {"all": [{"fired": "presses_ask"}, {"any": [{"flag": {"presses": "burned"}}, {"flag": {"presses": "seized"}}]}]},
+         "delay": 1, "do": []},
+        {"id": "the_end", "when": {"fired": "presses_done"}, "delay": 7, "do": [{"win": "crown"}]},
         # ================================================================ THE DEFEATS / THE ASSEMBLY'S WIN
         {"id": "risen", "when": {"all": [{"counter": {"name": "temper", "at_least": TEMPER_TOP}}, LIVE]}, "do": [
             {"say": ["n_risen"]}, {"objective": {"id": "a_raise", "set": "done"}}, {"flag": {"lyon": "risen"}},
@@ -420,6 +433,12 @@ M = {
         "d_great": {"who": "delorme", "to": "crown", "text": "There it is. A press as big as a church organ."},
         "pr_1": {"who": "printer", "text": "You are too late, Father. Half of France has read us already."},
         "d_early": {"who": "delorme", "to": "crown", "text": "A great press in a yard! We will come back for it with more men."},
+        "d_ask": {"who": "delorme", "to": "crown", "text": "The type and the presses are ours, Father. I say we burn them in the yard tonight, every letter."},
+        "t_ask": {"who": "tomasz", "to": "crown", "text": "The same letters could print the catechism, Captain. The weavers read what is put in their hands."},
+        "d_burned": {"who": "delorme", "to": "crown", "text": "Into the fire, then. Nobody prints Varenne's words from this type again."},
+        "t_burned": {"who": "tomasz", "text": "We burned them in the yard. The lead ran like water between the stones."},
+        "t_seized": {"who": "tomasz", "text": "We carried the type to the cathedral's cellar. By Easter it printed the catechism, a page for every loom."},
+        "d_seized": {"who": "delorme", "to": "crown", "text": "On your head, Father. I will set a guard on that cellar day and night."},
         "pr_taken": {"who": "printer", "text": "Take me, then. The paper comes from Paris. Ask there."},
         "t_taken": {"who": "tomasz", "text": "He said Paris. He said it as if it were a threat."},
         "d_won": {"who": "delorme", "to": "crown", "text": "The great press is broken. Lyon is quiet."},
@@ -434,6 +453,8 @@ M = {
         "a_layout_river": {"who": "assembly", "to": "assembly", "text": "Your presses: " + LAYOUT_ABOUT["river"][0].lower() + LAYOUT_ABOUT["river"][1:]},
         "a_layout_hill": {"who": "assembly", "to": "assembly", "text": "Your presses: " + LAYOUT_ABOUT["hill"][0].lower() + LAYOUT_ABOUT["hill"][1:]},
         # the ending: the Crown's
+        "t_end_burned": {"who": "tomasz", "text": "Nothing the Assembly wrote was printed in Lyon again. Neither was anything else, that year."},
+        "t_end_seized": {"who": "tomasz", "text": "The catechisms went up the hill before the pamphlets could come back. Some of the weavers kept them."},
         "t_end1": {"who": "tomasz", "text": "Rouvière went to Rome in chains. He never named the man who paid him. Only Paris, whenever they asked."},
         "t_end_calm": {"who": "tomasz", "text": "By Pentecost the weavers were back at their looms, and they came to Mass."},
         "t_end_sullen": {"who": "tomasz", "text": "The city stayed quiet. When I crossed a square, the talk stopped until I had gone by."},
@@ -469,7 +490,9 @@ M = {
             {"still": "taken", "lines": ["t_end1",
                                         {"id": "t_end_calm", "if": {"flag": {"lyon": "calm"}}},
                                         {"id": "t_end_sullen", "if": {"flag": {"lyon": "sullen"}}},
-                                        {"id": "t_end_saved", "if": SAVED}]},
+                                        {"id": "t_end_saved", "if": SAVED},
+                                        {"id": "t_end_burned", "if": {"flag": {"presses": "burned"}}},
+                                        {"id": "t_end_seized", "if": {"flag": {"presses": "seized"}}}]},
             {"still": "rome", "lines": ["c_end", "k_end1", "k_end2"]},
         ],
         "assembly": [
@@ -492,7 +515,9 @@ M = {
                   "text_if": [
                       {"if": {"flag": {"lyon": "calm"}}, "text": "The city is calm: its temper {temper} of 20."},
                       {"if": {"flag": {"lyon": "sullen"}}, "text": "The city is sullen: its temper {temper} of 20."},
-                      {"if": {"counter": {"name": "weavers", "at_least": 1}}, "text": "{weavers} weavers followed the Assembly on the hill."}]},
+                      {"if": {"counter": {"name": "weavers", "at_least": 1}}, "text": "{weavers} weavers followed the Assembly on the hill."},
+                      {"if": {"flag": {"presses": "burned"}}, "text": "The presses were burned."},
+                      {"if": {"flag": {"presses": "seized"}}, "text": "The presses print catechisms in the cathedral's cellar."}]},
         "assembly": {"still": "hill", "title": "Lyon rises",
                      "text": "The Assembly's flags fly on the Terreaux. The garrison holds only the east bank."},
     },

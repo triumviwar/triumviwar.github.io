@@ -415,7 +415,13 @@ func _parts23() -> void:
 	_step(g, g.clock + 0.5)
 	_step(g, g.clock + 3.5)
 	check("the great press closed: Lyon is quiet, `lyon` calm (temper 5)", r.fired.has("won") and r.flags.get("lyon", "") == "calm" and int(r.flags.get("lyon_n", -1)) == 5)
-	_step(g, g.clock + 8.5)
+	_step(g, g.clock + 6.5)
+	check("THE PRESSES: the choice offered to the Crown (default BURNED)", String(r.choice_open.get("id", "")) == "presses"
+		and String(r.choice_open.get("default", "")) == "burned" and r.said_ids.has("d_ask"), str(r.choice_open))
+	check("...not over while it waits", not g.over)
+	r.choose("presses", "seized")
+	check("SEIZED: the flag `presses`, Tomasz's line", r.flags.get("presses", "") == "seized" and r.said_ids.has("t_seized"))
+	_walk(g, g.clock + 9.5)
 	check("THE PRESSES ARE SILENT: the Crown wins", g.over and r.winner_side == "crown")
 	await create_timer(1.8).timeout
 	var show: StillShow = null
@@ -427,10 +433,10 @@ func _parts23() -> void:
 		for i in 20:
 			if is_instance_valid(show) and not show.is_queued_for_deletion():
 				show.next()
-		check("the ending's lines by the flags", show.shown_ids == ["t_end1", "t_end_calm", "t_end_saved", "c_end", "k_end1", "k_end2"], str(show.shown_ids))
+		check("the ending's lines by the flags", show.shown_ids == ["t_end1", "t_end_calm", "t_end_saved", "t_end_seized", "c_end", "k_end1", "k_end2"], str(show.shown_ids))
 	var p := Campaign.progress()
 	check("it counts: done, by the Crown, the flags kept", (p["done"] as Dictionary).has(MID) and Campaign.flag(MID, "lyon") == "calm"
-		and Campaign.flag(MID, "printer") == "taken")
+		and Campaign.flag(MID, "printer") == "taken" and Campaign.flag(MID, "presses") == "seized")
 	# ---- sullen: the temper at 6 or more
 	g = await _start_layout("old_town")
 	r = g.mission

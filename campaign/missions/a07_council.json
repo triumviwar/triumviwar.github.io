@@ -2906,6 +2906,124 @@
 			]
 		},
 		{
+			"id": "bridges_ask",
+			"when": {
+				"fired": "part3"
+			},
+			"delay": 4,
+			"do": [
+				{
+					"say": [
+						"k_reserve"
+					]
+				},
+				{
+					"choice": {
+						"id": "bridge",
+						"side": "crown",
+						"title": "THE BRIDGES",
+						"line": "f_reserve",
+						"default": "sant_angelo",
+						"time": 60,
+						"options": [
+							{
+								"id": "sant_angelo",
+								"label": "SANT'ANGELO",
+								"about": "The reserve and Father Ferrer to the bridge under the castle: the Vatican quarter and the Borgo's people behind it.",
+								"do": [
+									{
+										"say": [
+											"k_angelo"
+										]
+									},
+									{
+										"spawn": {
+											"team": "guard",
+											"kind": "musketeer",
+											"count": 4,
+											"at": "castel_yard",
+											"tag": "reserve",
+											"fixed": true
+										}
+									},
+									{
+										"spawn": {
+											"team": "guard",
+											"kind": "missionary",
+											"as": "ferrer",
+											"count": 1,
+											"at": "castel_yard",
+											"tag": "ferrer_bridge"
+										}
+									},
+									{
+										"order": {
+											"tag": "reserve",
+											"do": "move",
+											"to": "ponte_sant_angelo_w"
+										}
+									},
+									{
+										"order": {
+											"tag": "ferrer_bridge",
+											"do": "move",
+											"to": "ponte_sant_angelo_w"
+										}
+									}
+								]
+							},
+							{
+								"id": "sisto",
+								"label": "PONTE SISTO",
+								"about": "The reserve and Father Ferrer to the south bridge: Trastevere's poor, the nearest to the fire.",
+								"do": [
+									{
+										"say": [
+											"k_sisto"
+										]
+									},
+									{
+										"spawn": {
+											"team": "guard",
+											"kind": "musketeer",
+											"count": 4,
+											"at": "castel_yard",
+											"tag": "reserve",
+											"fixed": true
+										}
+									},
+									{
+										"spawn": {
+											"team": "guard",
+											"kind": "missionary",
+											"as": "ferrer",
+											"count": 1,
+											"at": "castel_yard",
+											"tag": "ferrer_bridge"
+										}
+									},
+									{
+										"order": {
+											"tag": "reserve",
+											"do": "move",
+											"to": "ponte_sisto_w"
+										}
+									},
+									{
+										"order": {
+											"tag": "ferrer_bridge",
+											"do": "move",
+											"to": "ponte_sisto_w"
+										}
+									}
+								]
+							}
+						]
+					}
+				}
+			]
+		},
+		{
 			"id": "dawn_near",
 			"when": {
 				"all": [
@@ -3186,13 +3304,24 @@
 				{
 					"say": [
 						"k_dawn",
-						"t_dawn"
+						"t_dawn",
+						"t_martyr"
 					]
 				},
 				{
 					"light": {
 						"to": "dawn",
 						"secs": 10
+					}
+				},
+				{
+					"remove": {
+						"tag": "ferrer_bridge"
+					}
+				},
+				{
+					"flag": {
+						"martyr": "ferrer"
 					}
 				}
 			]
@@ -5012,6 +5141,31 @@
 			"to": "crown",
 			"text": "Let them. Every one they kill is one fewer at my bridges."
 		},
+		"k_reserve": {
+			"who": "king",
+			"to": "crown",
+			"text": "I had one company left in the castle, and Father Ferrer asked to go with it."
+		},
+		"f_reserve": {
+			"who": "ferrer",
+			"to": "crown",
+			"text": "Send us where the people are, Majesty. I will stand on whichever bridge you choose."
+		},
+		"k_angelo": {
+			"who": "king",
+			"to": "crown",
+			"text": "Sant'Angelo, under the castle. Behind it the Borgo, and the Holy Father's house."
+		},
+		"k_sisto": {
+			"who": "king",
+			"to": "crown",
+			"text": "Ponte Sisto. Trastevere's poor were nearest the fire, and nobody had come for them."
+		},
+		"t_martyr": {
+			"who": "tomasz",
+			"to": "crown",
+			"text": "Father Ferrer held the bridge until the last of them were across. We found him there at first light."
+		},
 		"k_3": {
 			"who": "king",
 			"to": "crown",
@@ -5059,6 +5213,18 @@
 			"who": "automata",
 			"to": "automata",
 			"text": "The hall's doors will open when the fire comes. Wind each other. Cross the river to the great square before the light."
+		},
+		"k_end_angelo": {
+			"who": "king",
+			"text": "The Borgo stood. The Holy Father said Mass for the city on the steps that morning."
+		},
+		"k_end_sisto": {
+			"who": "king",
+			"text": "Trastevere's poor slept in the colonnade. They had never been so near the Pope."
+		},
+		"k_end_ferrer": {
+			"who": "king",
+			"text": "Father Ferrer died on that bridge, between the beasts and the machines that two clever men had made. Both of them saw it."
 		},
 		"k_end1": {
 			"who": "king",
@@ -5371,7 +5537,24 @@
 							}
 						}
 					},
-					"t_end_people"
+					"t_end_people",
+					{
+						"id": "k_end_angelo",
+						"if": {
+							"flag": {
+								"bridge": "sant_angelo"
+							}
+						}
+					},
+					{
+						"id": "k_end_sisto",
+						"if": {
+							"flag": {
+								"bridge": "sisto"
+							}
+						}
+					},
+					"k_end_ferrer"
 				]
 			},
 			{

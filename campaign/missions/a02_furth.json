@@ -3259,11 +3259,89 @@
 			]
 		},
 		{
-			"id": "the_end",
+			"id": "line_ask",
 			"when": {
 				"fired": "mill_burnt"
 			},
-			"delay": 10,
+			"delay": 6,
+			"do": [
+				{
+					"say": [
+						"col_ask"
+					]
+				},
+				{
+					"choice": {
+						"id": "line",
+						"side": "guild",
+						"title": "THE LINE",
+						"line": "h_ask",
+						"default": "held",
+						"time": 120,
+						"options": [
+							{
+								"id": "held",
+								"label": "HOLD THE RIVER LINE",
+								"about": "Colonel von Rauch: dig in on the Rednitz. Fürth's houses stand, and the guild works inside his line.",
+								"do": [
+									{
+										"say": [
+											"col_held",
+											"h_held"
+										]
+									}
+								]
+							},
+							{
+								"id": "fell_back",
+								"label": "FALL BACK TO THE BARGES",
+								"about": "The guild's craftsmen and their families go down the river to Bamberg tonight. The town is left to the soldiers.",
+								"do": [
+									{
+										"say": [
+											"h_fell",
+											"col_fell"
+										]
+									}
+								]
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"id": "line_done",
+			"when": {
+				"all": [
+					{
+						"fired": "line_ask"
+					},
+					{
+						"any": [
+							{
+								"flag": {
+									"line": "held"
+								}
+							},
+							{
+								"flag": {
+									"line": "fell_back"
+								}
+							}
+						]
+					}
+				]
+			},
+			"delay": 1,
+			"do": []
+		},
+		{
+			"id": "the_end",
+			"when": {
+				"fired": "line_done"
+			},
+			"delay": 7,
 			"do": [
 				{
 					"win": "guild"
@@ -4061,9 +4139,37 @@
 			"to": "machine",
 			"text": "Two minutes. The line is almost closed."
 		},
+		"col_ask": {
+			"who": "colonel",
+			"text": "The mill is burned, Meister. I can hold this river all spring if your people stay and build for me."
+		},
+		"h_ask": {
+			"who": "hollweg",
+			"text": "The colonel wanted the guild inside his line. My journeymen had wives and children in that barn."
+		},
+		"col_held": {
+			"who": "colonel",
+			"text": "Good. Fürth stands, then, and so do you."
+		},
+		"h_held": {
+			"who": "hollweg",
+			"text": "We stayed. We dug the line with his soldiers and built behind it."
+		},
+		"h_fell": {
+			"who": "hollweg",
+			"text": "We loaded the barges that night, tools and children together, and went down the Regnitz to Bamberg."
+		},
+		"col_fell": {
+			"who": "colonel",
+			"text": "Go, then. My soldiers will hold Fürth without you, for as long as they can."
+		},
 		"h_end1": {
 			"who": "hollweg",
 			"text": "The machine went back behind its walls. The line held all that spring."
+		},
+		"h_end_fell": {
+			"who": "hollweg",
+			"text": "The machine went back behind its walls. We were already on the river. Every family of the guild came through."
 		},
 		"h_end_strong": {
 			"who": "hollweg",
@@ -4178,7 +4284,24 @@
 			{
 				"still": "held",
 				"lines": [
-					"h_end1",
+					{
+						"id": "h_end1",
+						"if": {
+							"not": {
+								"flag": {
+									"line": "fell_back"
+								}
+							}
+						}
+					},
+					{
+						"id": "h_end_fell",
+						"if": {
+							"flag": {
+								"line": "fell_back"
+							}
+						}
+					},
 					{
 						"id": "h_end_strong",
 						"if": {
@@ -4294,6 +4417,22 @@
 						}
 					},
 					"text": "Jakob is not with the guild."
+				},
+				{
+					"if": {
+						"flag": {
+							"line": "held"
+						}
+					},
+					"text": "The guild stays in Fürth, inside the Crown's line."
+				},
+				{
+					"if": {
+						"flag": {
+							"line": "fell_back"
+						}
+					},
+					"text": "The guild and its families went down the river to Bamberg."
 				}
 			]
 		},

@@ -88,6 +88,8 @@ RAID_KIT = [
     [("raptor", 8), ("tyrant_challenger", 4), ("venom_challenger", 2)],
 ]
 BURNED_RAIDS = 0.6          # the raids with b01's clutch burned (a smaller expedition)
+REST_SECS = 40              # THE NIGHT: rested, the carts wait this long while the wounded are seen to
+REST_RAID = 3               # ... and the pack closes in: raptors that come for the carts as they set off
 CART_PACE = 0.4             # the carts' pace (an ox's: 15 px a second)
 
 
@@ -305,7 +307,27 @@ M = {
         # nothing caged when the carts must go: the expedition has failed
         {"id": "empty", "when": {"all": [{"fired": "part2"}, {"counter": {"name": "caged", "below": 1}}]}, "do": [
             {"say": ["l_empty"]}, {"objective": {"id": "take", "set": "failed"}}]},
-        {"id": "part2_go", "when": {"all": [{"fired": "part2"}, {"counter": {"name": "caged", "at_least": 1}}]}, "delay": 1, "do": [
+        # ---- THE NIGHT (docs/campaign_act1_tree.md): two goods. Rest = the wounded and the porters patched up before the
+        # carts roll (more of the expedition lives), while the nest wakes and closes in; push on = the carts leave at
+        # once, safe sooner, the porters worn and the wounded unseen to. Default and canon: pushed (as first built); a
+        # side no one plays (the creatures' game) takes it at once. RESTED is one of Lindqvist's graces (grace_lindqvist).
+        {"id": "night_ask", "when": {"all": [{"fired": "part2"}, {"counter": {"name": "caged", "at_least": 1}}]}, "delay": 1, "do": [
+            {"say": ["pi_night"]},
+            {"choice": {"id": "night", "side": "expedition", "title": "THE NIGHT", "line": "l_night", "default": "pushed", "time": 45,
+                        "options": [
+                            {"id": "rested", "label": "REST FOR THE WOUNDED", "about": "Pieter: an hour to bind the wounded and water the porters. The nest is waking behind us.",
+                             "do": [{"say": ["l_rested"]}, {"flag": {"grace_l_rest": "yes"}}]},
+                            {"id": "pushed", "label": "PUSH ON", "about": "The carts roll now and reach the river sooner. The porters walk on as they are.",
+                             "do": [{"say": ["l_pushed"]}]}]}}]},
+        {"id": "night_rest", "when": {"flag": {"night": "rested"}}, "delay": REST_SECS, "do": [
+            {"heal": {"tag": "porters", "share": 1.0}}, {"heal": {"tag": "guns", "share": 1.0}}, {"heal": {"tag": "lindqvist", "share": 1.0}},
+            {"heal": {"tag": "pieter", "share": 1.0}}, {"heal": {"tag": "carts", "share": 1.0}}, {"say": ["pi_rested"]}]},
+        {"id": "night_closes", "when": {"all": [{"fired": "night_rest"}, NO_CRE]}, "delay": 12, "do": [
+            {"spawn": {"team": "pack", "kind": "raptor", "count": REST_RAID, "at": RAID_AT["short"][0], "tag": "raiders", "if": DRAWN}},
+            {"spawn": {"team": "pack", "kind": "raptor", "count": REST_RAID, "at": RAID_AT["long"][0], "tag": "raiders", "if": WITHHELD}},
+            {"order": {"tag": "raiders", "do": "hunt", "prey": "carts", "within": 45}}, {"say": ["l_closes"]}]},
+        {"id": "part2_go", "when": {"all": [{"fired": "part2"}, {"counter": {"name": "caged", "at_least": 1}},
+                                            {"any": [{"flag": {"night": "pushed"}}, {"fired": "night_rest"}]}]}, "delay": 1, "do": [
             {"objective": {"id": "take", "set": "done"}}, {"objective": {"id": "trail", "set": "active"}},
             {"remove": {"tag": "carts", "empty": True}}, {"carry": {"tag": "carts", "on": True, "pace": CART_PACE}},
             {"light": {"to": "jungle_day", "secs": 60}}]},
@@ -454,6 +476,12 @@ M = {
         "l_woke": {"who": "lindqvist", "to": "expedition", "text": "They are awake! The carts, now! Down the mountain!"},
         "l_empty": {"who": "lindqvist", "to": "expedition", "text": "Nothing. We go down with empty cages."},
         # part 2
+        "pi_night": {"who": "lindqvist", "text": "Pieter came to me at first light. Three of the guns were bleeding, and the porters could hardly stand."},
+        "l_night": {"who": "lindqvist", "text": "Rest an hour and lose the start we had, or roll now with what we had left."},
+        "l_rested": {"who": "lindqvist", "to": "expedition", "text": "An hour, then. Bind them and water the porters. Keep the guns facing the trees."},
+        "pi_rested": {"who": "pieter", "to": "expedition", "text": "They're on their feet, Doctor. Something's moving in the ferns."},
+        "l_closes": {"who": "lindqvist", "to": "expedition", "text": "They found us while we rested. Get the carts moving."},
+        "l_pushed": {"who": "lindqvist", "to": "expedition", "text": "No rest. The carts roll now; the wounded ride on the shafts."},
         "l_trail": {"who": "lindqvist", "to": "expedition", "text": "The carts are rolling. Keep the guns round them."},
         "tip_trail": {"who": "lindqvist", "to": "expedition", "text": "The carts carry our powder too. A man who has fired his shots refills beside one."},
         "l_raid1": {"who": "lindqvist", "to": "expedition", "text": "In the trees! They are coming at the cages!"},
@@ -538,7 +566,9 @@ M = {
                            {"if": {"flag": {"cages": "all"}}, "text": "Every cage came down: {cages} of {cages0}."},
                            {"if": {"flag": {"cages": "some"}}, "text": "{cages} of {cages0} cages came down."},
                            {"if": {"flag": {"cages": "few"}}, "text": "Only {cages} of {cages0} cages came down."},
-                           {"if": {"flag": {"eggs": "taken"}}, "text": "He carried the eggs himself."}]},
+                           {"if": {"flag": {"eggs": "taken"}}, "text": "He carried the eggs himself."},
+                           {"if": {"flag": {"night": "rested"}}, "text": "He rested an hour at dawn for the wounded."},
+                           {"if": {"flag": {"night": "pushed"}}, "text": "He pushed on at dawn without resting."}]},
         "creatures": {"still": "sire", "title": "The cages are broken",
                       "text": "The young went back to the mountain. The doctor's carts came down empty."},
     },

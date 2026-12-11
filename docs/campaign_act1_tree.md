@@ -132,7 +132,21 @@ one (kept as hidden marks, `grace_hollweg` and `grace_lindqvist`):
 
 ## Order
 
-1. The four new choices in the built missions (a01, a02, a05, a07) and the both-goods wording of the old ones.
+1. DONE (0.38.468): the four new choices in the built missions and the both-goods wording of the old ones.
+   - a01 THE PRESSES (flag `presses`: burned / seized; default and canon burned): after the great press, before the win.
+   - a02 THE LINE (flag `line`: held / fell_back; default held): after the mill burns, before the win. The ending says
+     which.
+   - a05 THE NIGHT (flag `night`: rested / pushed; default pushed): at dawn when the carts would set off. Rested = the
+     carts wait 40 s, everyone is healed, then 3 Raptors close in on the carts; pushed = they go at once (as before).
+     Rested also sets the grace mark `grace_l_rest` = yes. The creatures' game takes the default at once.
+   - a07 THE BRIDGES (flag `bridge`: sant_angelo / sisto; default sant_angelo): offered 4 s into Part 3. The King's
+     last reserve (4 musketeers) and Father Ferrer go to that bridge's west foot. THE MARTYR: at dawn Tomasz says Ferrer
+     held the bridge till the last were across and was found there; his unit is taken off and the flag `martyr` =
+     ferrer; the ending names him (scripted, every version).
+   - Reworded as two goods (texts in every language): p01 THE FAMILIES (both options name what they protect), c01 THE
+     BELLS (quiet: the machine doesn't move first) and THE GATE (the drawings may one day stop it), a03 THE MAP (kept
+     back: the mountain's people stay hidden), a06 VARENNE (executed: he never leads his people into the fire again;
+     spared: the chance that he changes). b01 and a04 already read as two goods.
 2. The 7 new distinct missions (A01b, A02b, A03b, A04b, A05b, A06b, A07b), one at a time, each with its pilot.
 3. The versions, slot by slot.
 4. Then the same plan for Act 2 (about 150) and Act 3 (about 300).

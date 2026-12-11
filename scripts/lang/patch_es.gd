@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.468": ["Campaña, Acto 1: cuatro elecciones nuevas. Las Imprentas: quemar las prensas o tomarlas para la Iglesia. La Línea de Fürth: mantener el río o replegarse a las barcazas. Los Especímenes: descansar por los heridos o seguir adelante. El Concilio de Roma: enviar la última reserva y al padre Ferrer al puente de Sant'Angelo o al Ponte Sisto, donde Ferrer cae al amanecer. Las elecciones antiguas ahora dicen el bien que protege cada lado."],
 	"0.38.467": ["Nuevo arte dibujado para revisión (aún fuera del juego): el Desafiante Venenoso sobre dos patas, estandartes de guerra, un sello, un trofeo y más."],
 	"0.38.466": ["El Desafiante Tirano se ha redibujado en todas las vistas: ahora se yergue y corre sobre dos patas, con los bracitos recogidos junto al pecho, en vez de correr a cuatro patas."],
 	"0.38.465": ["Nuevas animaciones de reposo del Carro de Pólvora en las cinco vistas (el caballo se mueve y sacude la cabeza); las nuevas animaciones del Bruto y del Sapo de Niebla ahora se mueven en el juego."],

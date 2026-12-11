@@ -2928,11 +2928,89 @@
 			]
 		},
 		{
-			"id": "the_end",
+			"id": "presses_ask",
 			"when": {
 				"fired": "won"
 			},
-			"delay": 8,
+			"delay": 6,
+			"do": [
+				{
+					"say": [
+						"d_ask"
+					]
+				},
+				{
+					"choice": {
+						"id": "presses",
+						"side": "crown",
+						"title": "THE PRESSES",
+						"line": "t_ask",
+						"default": "burned",
+						"time": 120,
+						"options": [
+							{
+								"id": "burned",
+								"label": "BURN THE PRESSES",
+								"about": "Captain Delorme: no word of the Assembly's is ever printed in Lyon again, by anyone.",
+								"do": [
+									{
+										"say": [
+											"d_burned",
+											"t_burned"
+										]
+									}
+								]
+							},
+							{
+								"id": "seized",
+								"label": "SEIZE THEM FOR THE CHURCH",
+								"about": "Father Tomasz: the same type prints catechisms for the weavers. The city hears the Church first.",
+								"do": [
+									{
+										"say": [
+											"t_seized",
+											"d_seized"
+										]
+									}
+								]
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"id": "presses_done",
+			"when": {
+				"all": [
+					{
+						"fired": "presses_ask"
+					},
+					{
+						"any": [
+							{
+								"flag": {
+									"presses": "burned"
+								}
+							},
+							{
+								"flag": {
+									"presses": "seized"
+								}
+							}
+						]
+					}
+				]
+			},
+			"delay": 1,
+			"do": []
+		},
+		{
+			"id": "the_end",
+			"when": {
+				"fired": "presses_done"
+			},
+			"delay": 7,
 			"do": [
 				{
 					"win": "crown"
@@ -5958,6 +6036,34 @@
 			"to": "crown",
 			"text": "A great press in a yard! We will come back for it with more men."
 		},
+		"d_ask": {
+			"who": "delorme",
+			"to": "crown",
+			"text": "The type and the presses are ours, Father. I say we burn them in the yard tonight, every letter."
+		},
+		"t_ask": {
+			"who": "tomasz",
+			"to": "crown",
+			"text": "The same letters could print the catechism, Captain. The weavers read what is put in their hands."
+		},
+		"d_burned": {
+			"who": "delorme",
+			"to": "crown",
+			"text": "Into the fire, then. Nobody prints Varenne's words from this type again."
+		},
+		"t_burned": {
+			"who": "tomasz",
+			"text": "We burned them in the yard. The lead ran like water between the stones."
+		},
+		"t_seized": {
+			"who": "tomasz",
+			"text": "We carried the type to the cathedral's cellar. By Easter it printed the catechism, a page for every loom."
+		},
+		"d_seized": {
+			"who": "delorme",
+			"to": "crown",
+			"text": "On your head, Father. I will set a guard on that cellar day and night."
+		},
 		"pr_taken": {
 			"who": "printer",
 			"text": "Take me, then. The paper comes from Paris. Ask there."
@@ -6008,6 +6114,14 @@
 			"who": "assembly",
 			"to": "assembly",
 			"text": "Your presses: the hill's west, the slopes, the Presqu'île, Vieux Lyon's north and Guillotière's north."
+		},
+		"t_end_burned": {
+			"who": "tomasz",
+			"text": "Nothing the Assembly wrote was printed in Lyon again. Neither was anything else, that year."
+		},
+		"t_end_seized": {
+			"who": "tomasz",
+			"text": "The catechisms went up the hill before the pamphlets could come back. Some of the weavers kept them."
 		},
 		"t_end1": {
 			"who": "tomasz",
@@ -6170,6 +6284,22 @@
 								"p01_leaf.families": "save"
 							}
 						}
+					},
+					{
+						"id": "t_end_burned",
+						"if": {
+							"flag": {
+								"presses": "burned"
+							}
+						}
+					},
+					{
+						"id": "t_end_seized",
+						"if": {
+							"flag": {
+								"presses": "seized"
+							}
+						}
 					}
 				]
 			},
@@ -6244,6 +6374,22 @@
 						}
 					},
 					"text": "{weavers} weavers followed the Assembly on the hill."
+				},
+				{
+					"if": {
+						"flag": {
+							"presses": "burned"
+						}
+					},
+					"text": "The presses were burned."
+				},
+				{
+					"if": {
+						"flag": {
+							"presses": "seized"
+						}
+					},
+					"text": "The presses print catechisms in the cathedral's cellar."
 				}
 			]
 		},

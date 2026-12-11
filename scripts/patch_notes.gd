@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.468", "items": [
+		"Campaign, Act 1: four new choices. The Printing Houses: burn the presses or seize them for the Church. The Fürth Line: hold the river or fall back to the barges. The Specimens: rest for the wounded or push on. The Council of Rome: send the last reserve and Father Ferrer to the Sant'Angelo bridge or Ponte Sisto, where Ferrer falls at dawn. Older choices now name the good each side protects.",
+	]},
 	{"v": "0.38.467", "items": [
 		"New art drawn for review (not in the game yet): the Venom Challenger on two legs, war banners, a seal, a trophy and more.",
 	]},
