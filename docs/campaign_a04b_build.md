@@ -22,6 +22,7 @@ EVERY LINE OF TEXT IS A PLACEHOLDER for the owner to rewrite (short and plain on
 | the pilot | `scripts/campaign/pilots/a04b_barges.gd` (WATCH, LET THE COMPUTER PLAY, a computer seat) |
 | tests | `tools/test_campaign_a04b.gd` (`-- only=play` (or data, versions, play_greta, play_log, night_rules, defeats, versus, difficulty) runs one part) |
 | balance | `tools/sim_campaign_a04b.gd` (`-- active jakob=alive|lost gate=pattern|people diff=easy|normal|hard broken=melted|kept careless crowd idle3 until=<s>`) |
+| the engine | `scripts/campaign/campaign_menu.gd` `_end_panel`: a side's `next` may be a list (below, Tests run) |
 | a04's versions | `tools/campaign/make_a04_mission.py` / `a04_visit.json` (below), its new texts at the end of `tools/i18n/campaign/a04_visit.txt`, `tools/test_campaign_a04.gd` |
 
 ## The map: Bamberg on the Regnitz (112 x 72, the autumn biome)
@@ -127,22 +128,23 @@ at once. `careless` keeps the party 2 tiles off the Winder; `crowd` brings the w
 
 | run (c01's and a02's canon unless said; a02 `line` fell_back) | version | result | time | lost to the machine |
 | --- | --- | --- | --- | --- |
-| active, NORMAL | jakob_pattern | WON, kept (Jakob told) | 5:33 | 0 of 15 (spotted twice) |
-| active, NORMAL, `gate` people | jakob_people | WON, kept | 6:05 | 0 of 17 |
-| active, NORMAL, Jakob lost | lost_pattern | WON, kept, the log read | 5:58 | 0 of 15 |
-| active, NORMAL, Jakob lost, `gate` people, melted | lost_people | WON, melted (Greta told) | 6:16 | 0 of 17 |
+| active, NORMAL | jakob_pattern | WON, kept (Jakob told) | 5:04 | 0 of 15 |
+| active, NORMAL, Jakob lost, `gate` people, melted | lost_people | WON, melted (Greta told) | 6:39 | 0 of 17 |
 | active, EASY | jakob_pattern | WON | 5:26 | 0 of 10 |
 | active, HARD | jakob_pattern | WON | 5:14 | 0 of 19 |
-| active, HARD, Jakob lost, `gate` people | lost_people | WON | 6:15 | 0 of 21 |
-| active, `crowd` (the whole escort aboard) | jakob_pattern | not one barge counted in 6:40 (the bargemaster's word twice); dusk at 9:00 would lose it | - | - |
-| active, `idle3` (no orders in the riot: only the town watch at the gate) | jakob_pattern | IDLE3_RESULT | | |
+| `idle3` (plays parts 1-2, no orders in the riot: the town watch and the guild's Pendulum alone at the gate) | jakob_pattern | WON (not a defeat: counted) | 5:13 | 8 of 15 |
+| `idle3`, Jakob lost, `gate` people | lost_people | WON | 6:22 | 5 of 17 |
+| active, `crowd` (the whole escort aboard every barge) | jakob_pattern | not one barge counted in 6:40 (the bargemaster's word twice); the dusk at 9:00 would lose it | - | - |
 | passive, NORMAL (tools/test_campaign_a04b.gd) | | LOST at dusk (9:00) | 9:02 | - |
+| (before the drawings' meshing moved to the island: active NORMAL `gate` people 6:05, Jakob lost 5:58 (the log read), HARD Jakob lost + people 6:15; all 0 lost) | | | | |
 
 Reading: Part 1 takes the bot about 2 minutes (six barges at 10 s each, the walks along the piers), Part 2 about 3 (the
 Winder's two bridges, its stops), Part 3 a minute: the bot wins in 5-6 minutes in every version and on every
 difficulty; a human will take 10-15. THE SOUTH GATE IS STRONG: a player who brings his muskets to it in time loses none
 (the bot loses none, where at Fürth it lost 4-6: there the riot ran across open meadows to a wide gap); a player who
-leaves the gate to the watch loses many (`idle3`). Bringing the escort aboard stops the inspection cold (`crowd`). The
+leaves the gate to the watch loses about half (`idle3`: 8 of 15, 5 of 17). (A first tuning had the drawings' meshing on
+the east bank inside the wall: the party watching it stood at the gate already and even `idle3` lost none, so the
+meshing moved to the island's tip, two bridges' walk from the gate.) Bringing the escort aboard stops the inspection cold (`crowd`). The
 careless shadow (2 tiles off the Winder) was not re-run here: the night rules are a04's own (the test checks them). The
 sims ran 5-10x slower than real time on this machine (many jobs at once); headless alone they run about 2x real time.
 
@@ -212,6 +214,12 @@ a04's new lines: f_open_jp, f_open_jn, f_open_lp, f_open_ln, f_gbin, f_end_greta
 7. The war map, the Bamberg hub and campaign.json are left to the merge (the job's rule).
 8. Hollweg's grace mark (`grace_hollweg` for MELTED, the tree's "redemption seeds") is not set: a04 does not set it either
    yet; when it is added to a04's choice it should be added to a04b's the same way.
+9. BALANCE: the south gate is a strong choke; a careful player loses no automaton on any difficulty (a04's bot lost
+   4-6). The riot's threat is being late to the gate (the party watches the meshing two bridges away) and leaving it to
+   the watch. If the owner wants it harder: a bigger machine sortie at the gate (now 6 Clock Soldiers and 2 Springers,
+   scaled by the difficulty) or a shorter warning (35 s).
+10. The scripted guild's line and Pendulum stand on the quay by the gate (on hold) and come into the gate when 8 of the
+   Father's men are inside it, as a04's at the gap.
 
 ## What is placeholder
 
@@ -219,4 +227,16 @@ Every line, the briefing, the labels, the stills, Greta's portrait (initials unt
 
 ## Tests run
 
-TESTS_RUN
+Run one at a time (they share the user:// campaign file), headless, Godot 4.7:
+
+| test | result |
+| --- | --- |
+| `tools/test_campaign_a04b.gd` | 114 checks, 0 failures |
+| `tools/test_campaign_a04.gd` | 0 failures (its parts run alone too: `-- only=difficulty`, `only=hub`; one check changed: "Jakob lost, gate people" is now the Greta version, the log is the new part `_play_log`; the narrator check reads a version's `{"id", "if"}` line) |
+| `tools/test_campaign.gd` | 0 failures |
+| `tools/test_story_tree.gd` | ALL PASSED |
+| `tools/test_campaign_watch.gd -- full only=a04b_barges,a04_visit` | PASSED: WATCH wins a04b at 5:06-5:29, a04 at 5:44 |
+| `tools/test_roster_ladder.gd`, `tools/test_war_map.gd` | 0 failures |
+
+An engine fix found by the watch test: the end panel (`campaign_menu.gd` `_end_panel`, the "win it as the other side"
+line of a mirror) read a side's `next` as a string and stopped on the story tree's list form; it now takes a list too.

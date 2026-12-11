@@ -3,7 +3,7 @@ extends SceneTree
 ##   - the data checks out, every text has pt and es, it stands for a04_visit ("branch_of"), its "next" by THE BROKEN
 ##     ONES (melted: the Porta Pia, kept: the Council) like a04's, the seats, the map (Bamberg) and the stills load, K3;
 ##   - THE VERSIONS (c01 `jakob` x c01 `gate`): who is at the barges (Jakob, Greta Lanz, Nuremberg's people) and where the
-##     meshing is (version_data: the timber quay or the salvage quay);
+##     meshing is (version_data: the timber yard on the island or the salvage quay);
 ##   - PART 1 aboard: the six STAYs, THE CRAMPED DECKS (five aboard: nothing counts), the signs, Hollweg called away,
 ##     Jakob's bilge / Greta's / the log in the cabin, the dusk;
 ##   - PART 2 along the banks: the night Winder's route over the bridges, too close / too far, the reveal by version;
@@ -242,8 +242,8 @@ func _choice(m: Dictionary) -> Array:
 # ================================================================== the versions
 
 func _versions() -> void:
-	for it in [["jakob_pattern", {}, true, false, false, 74], ["jakob_people", {"gate": "people"}, true, false, true, 82],
-			["lost_pattern", {"jakob": "lost"}, false, false, false, 74], ["lost_people", {"jakob": "lost", "gate": "people"}, false, true, true, 82]]:
+	for it in [["jakob_pattern", {}, true, false, false, 45], ["jakob_people", {"gate": "people"}, true, false, true, 82],
+			["lost_pattern", {"jakob": "lost"}, false, false, false, 45], ["lost_people", {"jakob": "lost", "gate": "people"}, false, true, true, 82]]:
 		_progress(it[1])
 		var g := await _start()
 		var r: MissionRun = g.mission
@@ -305,9 +305,9 @@ func _play() -> void:
 	_walk(g, g.clock + 6.5)
 	check("p2: dusk; the dusk clock stopped", r.fired.has("part2") and not r.clocks.has("dusk"))
 	_walk(g, g.clock + 20.5)
-	check("p2: night: 15 broken ones (10 at the timber quay, 5 off the press barge), the night Winder", r.tagged("broken").size() == 15
+	check("p2: night: 15 broken ones (10 in the timber yard, 5 off the press barge), the night Winder", r.tagged("broken").size() == 15
 		and r.tagged("shift").size() == 5 and r.tagged("night_winder").size() == 1)
-	check("p2: the gear ground on the timber quay (the pattern's)", r.tagged("mesh").size() == 1 and r.area_rect("bank").has_point(r.tagged("mesh")[0].center()))
+	check("p2: the gear ground in the timber yard on the island (the pattern's)", r.tagged("mesh").size() == 1 and r.area_rect("bank").has_point(r.tagged("mesh")[0].center()))
 	_put(g, r.tagged("escort") + r.tagged("brothers"), fe.position + Vector2(0, 3 * Defs.TILE))
 	_walk(g, g.clock + 8.5)
 	var w: Array = r.tagged("night_winder")
@@ -318,7 +318,7 @@ func _play() -> void:
 			_step(g, g.clock + 0.25)
 			_step(g, g.clock + 0.25)
 		_walk(g, g.clock + 10.5)
-	check("p2: over the bridge (the brother says), at the timber quay: followed", _said(r, "b_bridge") and r.fired.has("at_bank") and _said(r, "b_bank"),
+	check("p2: over the bridge (the brother says), at the timber yard: followed", _said(r, "b_bridge") and r.fired.has("at_bank") and _said(r, "b_bank"),
 		"%s %s %s %s spotted=%d" % [_said(r, "b_bridge"), r.obj["follow"], _said(r, "b_bank"), r.route_done.keys(), int(r.counters["spotted"])])
 	_put(g, [fe], _mid(r, "bank_watch"))
 	_walk(g, g.clock + 3.5)
