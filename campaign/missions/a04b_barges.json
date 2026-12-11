@@ -148,6 +148,12 @@
 					26,
 					3,
 					3
+				],
+				"riot_b": [
+					83,
+					38,
+					3,
+					3
 				]
 			}
 		},
@@ -204,6 +210,12 @@
 				"riot_a": [
 					83,
 					26,
+					3,
+					3
+				],
+				"riot_b": [
+					83,
+					38,
 					3,
 					3
 				]
@@ -380,38 +392,44 @@
 		],
 		"w_d": [
 			62,
-			41,
-			3,
-			3
-		],
-		"w_e": [
-			67,
-			46,
+			40,
 			3,
 			2
 		],
+		"w_e": [
+			48,
+			40,
+			2,
+			2
+		],
 		"bank": [
-			74,
 			45,
-			8,
+			44,
+			7,
 			5
 		],
 		"mesh_at": [
-			77,
+			48,
 			46,
 			2,
 			2
 		],
 		"bank_watch": [
-			72,
-			42,
-			14,
-			10
+			40,
+			38,
+			16,
+			14
 		],
 		"riot_a": [
-			76,
+			61,
+			45,
+			3,
+			2
+		],
+		"riot_b": [
+			73,
 			46,
-			4,
+			3,
 			3
 		],
 		"town": [
@@ -488,31 +506,37 @@
 		],
 		"meadow_ground": [
 			66,
-			59,
+			58,
 			38,
-			11
+			12
 		],
 		"meadow": [
 			78,
-			61,
+			63,
 			16,
-			8
+			6
+		],
+		"gate_post": [
+			83,
+			48,
+			8,
+			3
 		],
 		"link_w": [
 			74,
-			60,
+			62,
 			2,
 			2
 		],
 		"link_e": [
 			98,
-			60,
+			62,
 			2,
 			2
 		],
 		"link_s": [
 			80,
-			67,
+			68,
 			2,
 			2
 		]
@@ -585,7 +609,7 @@
 			"team": "party",
 			"kind": "musketeer",
 			"count": 4,
-			"at": "gap",
+			"at": "gate_post",
 			"tag": "gap_men",
 			"order": "hold",
 			"fixed": true
@@ -764,7 +788,7 @@
 			"kind": "clocktower",
 			"at": [
 				86,
-				63
+				64
 			],
 			"tag": "seed_meadow"
 		},
@@ -791,7 +815,7 @@
 			"kind": "movement_works",
 			"at": [
 				94,
-				64
+				65
 			],
 			"tag": "m_works",
 			"if": {
@@ -3580,6 +3604,7 @@
 						"do": "route",
 						"route": [
 							"riot_a",
+							"riot_b",
 							"quay_s",
 							"gap",
 							"meadow"
@@ -3612,6 +3637,7 @@
 						"do": "route",
 						"route": [
 							"riot_a",
+							"riot_b",
 							"quay_s",
 							"gap",
 							"meadow"
@@ -4769,7 +4795,7 @@
 		},
 		"b_bank": {
 			"who": "brother",
-			"text": "It stopped on the old timber quay, inside the wall. There are others there.",
+			"text": "It stopped in the old timber yard, on the island's tip. There are others there.",
 			"to": "visit"
 		},
 		"b_bank_s": {
@@ -4833,7 +4859,7 @@
 		},
 		"b_gather": {
 			"who": "brother",
-			"text": "Father, the broken ones are gathering on the quay! They will go out by the south gate.",
+			"text": "Father, the broken ones are gathering! They will go down the quay and out by the south gate.",
 			"to": "visit"
 		},
 		"f_gather": {

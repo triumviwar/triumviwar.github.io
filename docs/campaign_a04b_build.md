@@ -36,7 +36,7 @@ Smaller than Fürth (128 x 80) and cramped; north is up, the river comes in from
 - THE GUILD'S GARDENS (east bank): the Honest One at [92, 22] and its presses (the standard start), gardeners' plots.
 - THE BRIDGES: the upper bridge (east arm, north, rows 5-8), the town hall bridge (west arm), the lower bridge (east arm,
   south, rows 45-48). The night chase crosses them.
-- THE OLD TIMBER QUAY (east bank, south, inside the wall) and THE SALVAGE QUAY (east bank, north): where the night shift
+- THE OLD TIMBER YARD (the island's south tip) and THE SALVAGE QUAY (east bank, north): where the night shift
   meshes, by the version.
 - THE TOWN WALL (rock) across the east bank's south end with ONE gate, THE SOUTH GATE (cells 84-89); the main river cuts
   the west bank off from the valley, so the gate is the only way out. Then THE MEADOWS up the Regnitz valley: the
@@ -52,7 +52,7 @@ Smaller than Fürth (128 x 80) and cramped; north is up, the river comes in from
   word away from his master), Greta Lanz, or Jakob's old log in Hollweg's cabin.
 - PART 2, ALONG THE BANKS (dawn in 7:00): the night Winder steps off the Escapement barge; follow it within 8 tiles and
   never closer than 3 (it stops and turns its head; it goes on once you back off). Its way crosses two bridges and runs
-  along the island's quays; where it ends is the version's ground (version_data): THE OLD TIMBER QUAY (the drawings) or
+  along the island's quays; where it ends is the version's ground (version_data): THE OLD TIMBER YARD (the drawings) or
   THE SALVAGE QUAY (the people). The reveal there as a04: the pattern (the flaw in the drawings) or the red parts salvaged
   off the river (the flaw in the machine).
 - PART 3, THE RIOT: a warning and a 35 s countdown, then the broken ones (a04's numbers: 15 on NORMAL, +2 salvaged in the
@@ -72,14 +72,17 @@ conditions, since `version` is known only once the match is set up).
 
 | version | when | who finds the stop-works | the people | the meshing (a04b: version_data) | the riot |
 | --- | --- | --- | --- | --- | --- |
-| `jakob_pattern` (default, canon) | Jakob alive, gate pattern | Jakob | - | a04: the bank by the chapel; a04b: the old timber quay | as built |
+| `jakob_pattern` (default, canon) | Jakob alive, gate pattern | Jakob | - | a04: the bank by the chapel; a04b: the old timber yard on the island's tip | as built |
 | `jakob_people` | Jakob alive, gate people | Jakob | 4 Nuremberg folk at the works | a04: the bank's east end, by the salvage heap; a04b: the salvage quay (north) | +2 salvaged |
 | `lost_pattern` | Jakob lost, gate pattern | Jakob's old log (a04: the barn; a04b: Hollweg's cabin) | - | as jakob_pattern | as built |
 | `lost_people` | Jakob lost, gate people | GRETA LANZ, a clockmaker's widow from Nuremberg (new, a citizen) | 4 Nuremberg folk | as jakob_people | +2 salvaged |
 
 In every version, if the one who would tell dies before he (or she) can, the log is read instead (as a04 always did).
-In a04b the people's versions also move the riot's start (`riot_a`) to the quay by the piers, so the broken ones walk the
-whole quay past the guild's gardens to the gate; in the drawings' versions they start inside the wall, close to it.
+In a04b the version also sets the riot's way (`riot_a`, `riot_b`): from the timber yard the broken ones come back over
+the lower bridge and down the quay to the gate (the drawings); from the salvage quay they walk the whole quay past the
+piers and the guild's gardens (the people). The night's way changes with it: the drawings' Winder crosses the upper
+bridge to the island and goes down its lanes to the yard; the people's crosses the lower bridge, walks Little Venice on
+the west arm, then the island's length and back over the upper bridge to the salvage quay.
 
 ## The flags read and set
 
@@ -122,7 +125,26 @@ the cabin when asked; at night the party shadows the Winder 5.5 tiles off; at th
 every musket to the south gate (chasing what got past), Ferrer and the brothers back in the gardens; the choice answered
 at once. `careless` keeps the party 2 tiles off the Winder; `crowd` brings the whole escort aboard (the cramped decks).
 
-SIM_RESULTS
+| run (c01's and a02's canon unless said; a02 `line` fell_back) | version | result | time | lost to the machine |
+| --- | --- | --- | --- | --- |
+| active, NORMAL | jakob_pattern | WON, kept (Jakob told) | 5:33 | 0 of 15 (spotted twice) |
+| active, NORMAL, `gate` people | jakob_people | WON, kept | 6:05 | 0 of 17 |
+| active, NORMAL, Jakob lost | lost_pattern | WON, kept, the log read | 5:58 | 0 of 15 |
+| active, NORMAL, Jakob lost, `gate` people, melted | lost_people | WON, melted (Greta told) | 6:16 | 0 of 17 |
+| active, EASY | jakob_pattern | WON | 5:26 | 0 of 10 |
+| active, HARD | jakob_pattern | WON | 5:14 | 0 of 19 |
+| active, HARD, Jakob lost, `gate` people | lost_people | WON | 6:15 | 0 of 21 |
+| active, `crowd` (the whole escort aboard) | jakob_pattern | not one barge counted in 6:40 (the bargemaster's word twice); dusk at 9:00 would lose it | - | - |
+| active, `idle3` (no orders in the riot: only the town watch at the gate) | jakob_pattern | IDLE3_RESULT | | |
+| passive, NORMAL (tools/test_campaign_a04b.gd) | | LOST at dusk (9:00) | 9:02 | - |
+
+Reading: Part 1 takes the bot about 2 minutes (six barges at 10 s each, the walks along the piers), Part 2 about 3 (the
+Winder's two bridges, its stops), Part 3 a minute: the bot wins in 5-6 minutes in every version and on every
+difficulty; a human will take 10-15. THE SOUTH GATE IS STRONG: a player who brings his muskets to it in time loses none
+(the bot loses none, where at Fürth it lost 4-6: there the riot ran across open meadows to a wide gap); a player who
+leaves the gate to the watch loses many (`idle3`). Bringing the escort aboard stops the inspection cold (`crowd`). The
+careless shadow (2 tiles off the Winder) was not re-run here: the night rules are a04's own (the test checks them). The
+sims ran 5-10x slower than real time on this machine (many jobs at once); headless alone they run about 2x real time.
 
 ## Stills: the prompts for the owner (ChatGPT, one request each, at most 3 reference images; each prompt stands alone)
 

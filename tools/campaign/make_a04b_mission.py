@@ -17,8 +17,9 @@ machine (RED; versus p2, else scripted).
     who finds the stop-works taken out is the VERSION: Jakob (alive), Greta Lanz of Nuremberg (Jakob lost, the people
     saved), or Jakob's old log in Hollweg's cabin (Jakob lost, the drawings saved). Before dusk.
   PART 2, ALONG THE BANKS: the night Winder goes over the bridges and along the island's quays; keep it within 8 tiles,
-    never closer than 3. Where it ends (the meshing) is the VERSION's ground (version_data): the old timber quay
-    (the pattern: the flaw in the drawings) or the salvage quay (the people: the red parts salvaged off the river).
+    never closer than 3. Where it ends (the meshing) is the VERSION's ground (version_data): the old timber yard on the
+    island's tip (the pattern: the flaw in the drawings) or the salvage quay (the people: the red parts salvaged off the
+    river).
   PART 3, THE RIOT: the broken ones march for the town's south gate and the machine's ground up the valley; hold the
     gate. THE CHOICE, THE BROKEN ONES: exactly a04's (id "broken", melted / kept, default kept, side visit).
 THE VERSIONS (both a04 and a04b, "versions"): c01 `jakob` (and a02's) alive / lost x c01 `gate` pattern / people.
@@ -87,7 +88,7 @@ LOST_WIN = 6
 GATHER = 35
 WAVE_GAP = 20
 ESCORT = 7                  # the Prince-Bishop's musketeers lent to the Father
-RIOT_ROUTE = ["riot_a", "quay_s", "gap", "meadow"]
+RIOT_ROUTE = ["riot_a", "riot_b", "quay_s", "gap", "meadow"]
 
 
 def ws_area(i):
@@ -136,16 +137,16 @@ def riot_units():
 
 # the night Winder's way and the meshing, by the version (version_data moves the areas: one script, two places)
 AREAS_PATTERN = dict(
-    # leg 1 up the quay and over the upper bridge; leg 2 down the island's east quay; leg 3 over the lower bridge to the
-    # old timber quay (the meshing inside the wall)
-    w_a=[77, 5, 3, 3], w_b=[63, 5, 3, 3], w_c=[66, 24, 3, 3], w_d=[62, 41, 3, 3], w_e=[67, 46, 3, 2],
-    bank=[74, 45, 8, 5], mesh_at=[77, 46, 2, 2], bank_watch=[72, 42, 14, 10], riot_a=[76, 46, 4, 3],
+    # leg 1 up the quay and over the upper bridge; leg 2 down the island's east quay; leg 3 through the lanes to THE OLD
+    # TIMBER YARD on the island's south tip (the meshing): the riot comes back over the lower bridge and down to the gate
+    w_a=[77, 5, 3, 3], w_b=[63, 5, 3, 3], w_c=[66, 24, 3, 3], w_d=[62, 40, 3, 2], w_e=[48, 40, 2, 2],
+    bank=[45, 44, 7, 5], mesh_at=[48, 46, 2, 2], bank_watch=[40, 38, 16, 14], riot_a=[61, 45, 3, 2], riot_b=[73, 46, 3, 3],
 )
 AREAS_PEOPLE = dict(
     # leg 1 down the quay and over the lower bridge; leg 2 along the island's west quay (Little Venice); leg 3 up the
     # island and over the upper bridge to the salvage quay (north)
     w_a=[82, 44, 3, 3], w_b=[62, 46, 3, 3], w_c=[41, 30, 3, 3], w_d=[60, 4, 3, 3], w_e=[77, 6, 2, 2],
-    bank=[82, 2, 7, 5], mesh_at=[86, 5, 2, 2], bank_watch=[78, 1, 14, 10], riot_a=[83, 26, 3, 3],
+    bank=[82, 2, 7, 5], mesh_at=[86, 5, 2, 2], bank_watch=[78, 1, 14, 10], riot_a=[83, 26, 3, 3], riot_b=[83, 38, 3, 3],
 )
 
 M = {
@@ -211,8 +212,8 @@ M = {
         town=[48, 3, 12, 6], yard=[85, 12, 18, 30], cabin=[82, 9, 3, 3], quay=[82, 12, 3, 30],
         w_start=[80, 18, 2, 2], shift=[78, 32, 4, 4],
         lower_bridge=[64, 45, 10, 4], quay_s=[82, 47, 6, 4], gap=[84, 52, 6, 4], gap_post=[76, 43, 20, 10], inside_s=[84, 48, 6, 4],
-        upper_bridge=[76, 4, 4, 4], meadow_ground=[66, 59, 38, 11], meadow=[78, 61, 16, 8],
-        link_w=[74, 60, 2, 2], link_e=[98, 60, 2, 2], link_s=[80, 67, 2, 2],
+        upper_bridge=[76, 4, 4, 4], meadow_ground=[66, 58, 38, 12], meadow=[78, 63, 16, 6], gate_post=[83, 48, 8, 3],
+        link_w=[74, 62, 2, 2], link_e=[98, 62, 2, 2], link_s=[80, 68, 2, 2],
     ),
     "counters": {"inspected": {"start": 0, "of": 6}, "riot": {"start": 0}, "lost_to_machine": {"start": 0}, "dark": {"start": 0},
                  "turning": {"start": 0}, "spotted": {"start": 0}},
@@ -223,7 +224,7 @@ M = {
         {"team": "party", "kind": "missionary", "as": "lay_brother", "count": 2, "at": "town", "tag": "brothers", "tags": ["shadow"], "fixed": True},
         {"team": "party", "kind": "musketeer", "count": ESCORT, "at": "town", "tag": "escort", "tags": ["shadow"], "fixed": True},
         # the town watch: at the south gate and the upper bridge
-        {"team": "party", "kind": "musketeer", "count": 4, "at": "gap", "tag": "gap_men", "order": "hold", "fixed": True},
+        {"team": "party", "kind": "musketeer", "count": 4, "at": "gate_post", "tag": "gap_men", "order": "hold", "fixed": True},
         {"team": "party", "kind": "musketeer", "count": 3, "at": "upper_bridge", "tag": "gate_men", "order": "hold", "fixed": True},
         # ---- the guild (the Honest One, its presses and Winders: the standard start in the gardens)
         {"team": "guild", "kind": "missionary", "as": "hollweg", "count": 1, "at": [82, 6], "tag": "hollweg"},
@@ -244,11 +245,11 @@ M = {
         {"team": "machine", "kind": "winder", "count": 3, "at": "meadow", "tag": "m_start", "if": MACHINE},
     ],
     "buildings": [
-        {"team": "machine", "kind": "clocktower", "at": [86, 63], "tag": "seed_meadow"},
+        {"team": "machine", "kind": "clocktower", "at": [86, 64], "tag": "seed_meadow"},
         {"team": "machine", "kind": "regulator", "at": "link_w", "tag": "links"},
         {"team": "machine", "kind": "regulator", "at": "link_e", "tag": "links"},
         {"team": "machine", "kind": "regulator", "at": "link_s", "tag": "links"},
-        {"team": "machine", "kind": "movement_works", "at": [94, 64], "tag": "m_works", "if": MACHINE},
+        {"team": "machine", "kind": "movement_works", "at": [94, 65], "tag": "m_works", "if": MACHINE},
     ] + [{"team": "guild", "kind": s[0], "at": [75, PIERS[i]], "tag": "shop_%d" % (i + 1), "tags": ["shops"]} for i, s in enumerate(SHOPS)],
     "objectives": [
         {"id": "inspect", "side": "visit", "primary": True, "kind": "manual",
@@ -637,9 +638,9 @@ L("b_lost", "brother", "We have lost sight of it, Father. It went that way.", "P
 L("b_bridge", "brother", "Over the bridge to the island. It knows the town better than we do.",
   "Pela ponte até à ilha. Conhece a cidade melhor do que nós.",
   "Por el puente hasta la isla. Conoce la ciudad mejor que nosotros.")
-L("b_bank", "brother", "It stopped on the old timber quay, inside the wall. There are others there.",
-  "Parou no velho cais das madeiras, dentro da muralha. Há outros lá.",
-  "Se paró en el viejo muelle de la madera, dentro de la muralla. Hay otros allí.")
+L("b_bank", "brother", "It stopped in the old timber yard, on the island's tip. There are others there.",
+  "Parou no velho estaleiro das madeiras, na ponta da ilha. Há outros lá.",
+  "Se paró en el viejo almacén de madera, en la punta de la isla. Hay otros allí.")
 L("b_bank_s", "brother", "It stopped on the salvage quay, by the wrecks they pulled out of the river. There are others there.",
   "Parou no cais dos salvados, junto aos destroços que tiraram do rio. Há outros lá.",
   "Se paró en el muelle del salvamento, junto a los restos que sacaron del río. Hay otros allí.")
@@ -673,9 +674,9 @@ L("h_key", "hollweg", "These two on the barge still had their stop-works. I stop
 L("h_pend", "hollweg", "Your men are at the gate, Father. The Pendulum and the guild's line are coming down the quay to you.",
   "Os seus homens estão na porta, Padre. O Pêndulo e a linha da guilda descem o cais até si.",
   "Sus hombres están en la puerta, Padre. El Péndulo y la línea del gremio bajan por el muelle hacia usted.")
-L("b_gather", "brother", "Father, the broken ones are gathering on the quay! They will go out by the south gate.",
-  "Padre, os quebrados estão a juntar-se no cais! Vão sair pela porta sul.",
-  "¡Padre, los rotos se están juntando en el muelle! Saldrán por la puerta sur.")
+L("b_gather", "brother", "Father, the broken ones are gathering! They will go down the quay and out by the south gate.",
+  "Padre, os quebrados estão a juntar-se! Vão descer o cais e sair pela porta sul.",
+  "¡Padre, los rotos se están juntando! Bajarán por el muelle y saldrán por la puerta sur.")
 L("f_gather", "ferrer", "Then we wait for them at the gate. Every man there, now: the escort and the bishop's watch too.",
   "Então esperamo-los na porta. Todos lá, já: a escolta e a guarda do bispo também.",
   "Entonces los esperamos en la puerta. Todos allí, ya: la escolta y la guardia del obispo también.")

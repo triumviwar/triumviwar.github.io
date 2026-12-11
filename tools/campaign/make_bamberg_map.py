@@ -15,8 +15,8 @@ everywhere. North is up; the Regnitz comes in from the south and splits round th
   - THE GUILD'S GARDENS (east bank, the market gardeners' ground the guild leased): the Honest One and its presses (the
     mission's standard start), the gardeners' plots round it.
   - THE BRIDGES: the upper bridge (east arm, north), the town hall bridge (west arm), the lower bridge (east arm, south).
-  - THE OLD TIMBER QUAY (east bank, south, inside the wall) and THE SALVAGE QUAY (east bank, north): where the night shift
-    goes (which one: the mission's version).
+  - THE OLD TIMBER YARD (the island's south tip) and THE SALVAGE QUAY (east bank, north): where the night shift goes
+    (which one: the mission's version).
   - THE TOWN WALL across the east bank's south end with ONE GATE (the south gate), then THE MEADOWS up the valley where
     the machine's ground has crept down the river (the mission's seed and links).
 """
@@ -137,8 +137,9 @@ CLEAR = [
     (85, 12, 18, 32),           # the guild's gardens round the Honest One (the standard start's presses)
     (74, 43, 16, 10),           # the timber quay and the way to the gate
     (82, 2, 8, 8),              # the salvage quay
-    (66, 55, 38, 15),           # the machine's meadow ground
+    (66, 56, 38, 14),           # the machine's meadow ground
     (48, 2, 14, 8),             # the Dominicans' house (Ferrer's start)
+    (42, 38, 10, 14),           # the old timber yard on the island's tip
 ]
 
 
