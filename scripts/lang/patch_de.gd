@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.471": ["Die chinesische, japanische und koreanische Schrift enthält die Zeichen der neuesten Patchnotizen."],
 	"0.38.470": ["Handlungsbaum von Akt 1: sieben neue Missionen, eine für den anderen Weg jeder Station (Marseille, die Flüchtlingsstraße, der Schmugglerfluss, die Bamberger Lastkähne, der lange Abstieg, die Pariser Kanzeln, die Porta Pia), und jede Mission von Akt 1 ändert sich jetzt mit deinen früheren Entscheidungen."],
 	"0.38.469": ["Hinter den Kulissen: Die Kampagne kann jetzt je nach Entscheidung zu einer anderen Mission abzweigen."],
 	"0.38.468": ["Kampagne, Akt 1: vier neue Entscheidungen. Die Druckereien: die Pressen verbrennen oder für die Kirche beschlagnahmen. Die Fürther Linie: den Fluss halten oder zu den Lastkähnen zurückweichen. Die Exemplare: für die Verwundeten rasten oder weiterziehen. Das Konzil von Rom: die letzte Reserve und Pater Ferrer zur Engelsbrücke oder zum Ponte Sisto schicken, wo Ferrer im Morgengrauen fällt. Ältere Entscheidungen nennen jetzt das Gute, das jede Seite schützt."],

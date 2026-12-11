@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.471": ["Les polices chinoise, japonaise et coréenne contiennent les caractères des dernières notes de mise à jour."],
 	"0.38.470": ["Arbre de l'histoire de l'acte 1 : sept nouvelles missions, une pour l'autre chemin de chaque étape (Marseille, la Route des réfugiés, la Rivière des contrebandiers, les Péniches de Bamberg, la Longue Descente, les Chaires de Paris, la Porta Pia), et chaque mission de l'acte 1 change désormais selon vos choix précédents."],
 	"0.38.469": ["En coulisses : la campagne peut maintenant bifurquer vers une autre mission selon un choix."],
 	"0.38.468": ["Campagne, acte 1 : quatre nouveaux choix. Les Imprimeries : brûler les presses ou les saisir pour l'Église. La Ligne de Fürth : tenir la rivière ou se replier sur les péniches. Les Spécimens : se reposer pour les blessés ou continuer. Le Concile de Rome : envoyer la dernière réserve et le père Ferrer au pont Saint-Ange ou au Ponte Sisto, où Ferrer tombe à l'aube. Les anciens choix nomment désormais le bien que chaque camp protège."],

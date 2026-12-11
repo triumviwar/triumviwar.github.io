@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.471": ["Las fuentes de chino, japonés y coreano incluyen los caracteres de las notas de versión más recientes."],
 	"0.38.470": ["Árbol de la historia del Acto 1: siete misiones nuevas, una para el otro camino de cada etapa (Marsella, el Camino de los Refugiados, el Río de los Contrabandistas, las Barcazas de Bamberg, el Camino Largo, los Púlpitos de París, la Porta Pia), y cada misión del Acto 1 ahora cambia con tus elecciones anteriores."],
 	"0.38.469": ["Entre bastidores: la campaña ahora puede seguir a una misión distinta según una elección."],
 	"0.38.468": ["Campaña, Acto 1: cuatro elecciones nuevas. Las Imprentas: quemar las prensas o tomarlas para la Iglesia. La Línea de Fürth: mantener el río o replegarse a las barcazas. Los Especímenes: descansar por los heridos o seguir adelante. El Concilio de Roma: enviar la última reserva y al padre Ferrer al puente de Sant'Angelo o al Ponte Sisto, donde Ferrer cae al amanecer. Las elecciones antiguas ahora dicen el bien que protege cada lado."],
