@@ -242,4 +242,17 @@ small towers is a working word.
 
 ## Tests run
 
-TESTS_LIST
+Run one at a time (they share the campaign save file), headless, `--fixed-fps 30`; on this machine with
+`XDG_DATA_HOME` set to a folder of its own so other jobs' runs could not touch the save file:
+
+| test | result |
+| --- | --- |
+| tools/test_campaign_a02b.gd (all parts; run as `only=data,versions,lost` and `only=guild,machine,a02` on a machine short of memory) | 0 failures |
+| tools/test_campaign_a02.gd (a02 with its versions and its next list) | 0 failures (the hub's "automaton's talk at Fürth" failed on main since 0.38.469: fixed, see the engine fixes) |
+| tools/test_campaign.gd | 0 failures |
+| tools/test_story_tree.gd | ALL PASSED |
+| tools/test_campaign_watch.gd `only=a02b_refugee_road,a02_furth`, and `full strict only=a02b_refugee_road` | PASSED; WATCH won the whole mission at 5:04, nothing recorded |
+| tools/test_roster_ladder.gd | 0 failures |
+| tools/test_map_previews.gd (the bundled picture of campaign:regnitz_road) | PASS |
+| tools/sim_campaign_a02b.gd | see Balance |
+| tools/sim_campaign_a02.gd `active` (watched, two banks) and `active bells=rung cut=yes` (trusted, one bank) | both WON (10:42, `furth` strong 15; 12:37, strong 24), THE LINE held by default |
