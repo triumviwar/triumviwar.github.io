@@ -57,6 +57,9 @@ const ROLES := {
 	"volunteer": {"kind": "musketeer", "art": "a_volunteer", "about": "A Virginia volunteer: one of the families saved at the Hollins farm."},
 	"lyon_man": {"kind": "musketeer", "art": "rebel_militia", "about": "A Lyon weaver come to the barricades of Paris."},
 	"varenne_hall": {"kind": "dismounted", "art": "rebel_varenne", "name": "Etienne Varenne", "hp": 260, "about": "The Free Assembly's orator, in his hall."},
+	# the a06 slot's other branch, a06b_pulpits (docs/campaign_a06b_pulpits_build.md)
+	"parisian": {"kind": "labourer", "art": "c_citizen", "about": "A Parisian of the poor quarters, a catechism in his pocket."},
+	"square_agitator": {"kind": "musketeer", "art": "rebel_militia", "about": "An agitator of the Free Assembly on a square: a musket and a bundle of pamphlets."},
 	# Act 1's a05_specimens (the plateau's foot, the dry season 2769): the Academy's porters and hired guns, its CAGE CARTS
 	# (a Powder Wagon with a cage on it: "cart" never blows up, MissionRun.cart_bind), the young Sire it cages (a Tyrant
 	# Sire drawn small), Benedito with the canoes

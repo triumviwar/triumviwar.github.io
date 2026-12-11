@@ -296,7 +296,12 @@ CARD_AT = {"p01_leaf": 5, "c01_thirteenth": 5, "b01_specimen": 5, "a02_furth": 5
 SIDE = {"p01_leaf": "crown", "c01_thirteenth": "guild", "b01_specimen": "sire", "a02_furth": "guild", "a03_plateau": "nest", "a01_presses": "crown", "a06_barricades": "crown", "a04_visit": "visit", "a05_specimens": "creatures", "a07_council": "crown", "d02_exodus": "exodus", "d03_fazenda": "stock", "d04_concordia": "guild", "d01_minas": "crown", "d06_queen": "brood", "d05_aldeia": "crown", "d08_rivers": "swarm", "d07_spring": "guild", "d09_crossroads": "crown", "d10_jungle": "column", "d11_siege": "crown", "e01_brazil": "column"}
 
 
+# THE STORY TREE (docs/campaign_act1_tree.md): a slot's other branch stands on the built mission's rung.
+BRANCH = {"a06b_pulpits": "a06_barricades"}
+
+
 def step_of(mission_id, faction=None):
+    mission_id = BRANCH.get(mission_id, mission_id)
     for fac, steps in LADDER.items():
         if faction and fac != faction:
             continue
@@ -366,6 +371,7 @@ def apply(M, mission_id, story_deny=None, at=None, faction=None):
     """Sets the bound teams' roster (the ladder's allow-list, its NEW pieces, the story's own deny on top) and adds the
     NEW card: a speaker "new", a line per new piece, a trigger "ladder_new" that says them, to the ladder side only.
     `faction`: a mission's SECOND ladder (EXTRA_BOUND: d10's swarm): its own speaker "new_<faction>" and trigger."""
+    mission_id = BRANCH.get(mission_id, mission_id)
     fac, i = step_of(mission_id, faction)
     r = roster_of(mission_id, faction)
     extra = faction is not None and faction != BOUND[mission_id][0]

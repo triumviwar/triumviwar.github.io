@@ -355,3 +355,13 @@ Tomasz. "Paris" (the narrator) and "the Free Assembly" (versus only) can stay te
   engine's shutdown here, not a test.
 - Not run: the faction and AI tests (no unit, price or skirmish rule changed; the only script change is five new
   campaign roles). Not played on two devices (co-op, versus).
+
+## The versions (Act 1's story tree, job act1-a06b_pulpits)
+
+The a06 slot now has VERSIONS shared with its other branch, a06b_pulpits (tools/campaign/a06_versions.py; the table and
+the reasons in docs/campaign_a06b_pulpits_build.md "The versions"): p01 `families` x a01 `lyon` pick one of
+volunteers_calm / volunteers_sullen / alone_calm / alone_sullen (flag `version`, its label on the briefing). In a06:
+the alone versions add Fairleigh's line on the burned Hollins farm; the sullen ones start the army with 200 powder (was
+300; `version_data`) and Fairleigh's line on the stopped convoys; a01 played with Lyon calm sends THE LYON WATCH (4
+Musketeers, Tomasz's line at 0:32). Everything above is unchanged; tools/test_campaign_a06.gd has a `_versions` part and
+takes `-- only=<parts>`.

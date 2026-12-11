@@ -40,8 +40,10 @@ RING = [33, 34, 51, 48]                                # the palisade ring round
 NOTRE_DAME = [70, 55]                                  # the cathedral (a Church, 3 x 3) on the island's east end
 
 
-def build():
-    c = City("paris_barricades", W, H, SEED, biome="grass")
+def build(name="paris_barricades", before_houses=None):
+    """The town. `name` and `before_houses` (a function of the City, called before the houses go up) let another map
+    grow from it: a06b_pulpits' Paris (make_paris_pulpits_map.py). With neither, a06's Paris as it always was."""
+    c = City(name, W, H, SEED, biome="grass")
     c.frame(2, "t")
     c.river("seine", SEINE, 6)
     c.river("arm_n", ARM_N, 3)
@@ -102,6 +104,8 @@ def build():
               ["cannonballs", 122, 30], ["cart_b", 124, 40], ["campfire", 118, 40], ["barrel_b", 123, 26]]:
         c.prop(p[0], p[1], p[2])
     c.prop("stall", 21, 86)
+    if before_houses:
+        before_houses(c)
     c.houses()
     c.starts = [[116, 31], [42, 43]]
     return c

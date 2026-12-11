@@ -1,0 +1,230 @@
+# Act 1's mission a06b_pulpits, "The Paris Pulpits" (campaign/missions/a06b_pulpits.json, written by
+# tools/campaign/make_a06b_mission.py; the a06 slot's other branch: docs/campaign_act1_tree.md; what was built:
+# docs/campaign_a06b_pulpits_build.md). EVERY LINE IS A PLACEHOLDER for the owner. Lines it shares with a06 word for
+# word keep a06's translations (tools/i18n/campaign/a06_barricades.txt). Names as a06's file: the Free Assembly = a
+# Assembleia Livre / la Asamblea Libre; the squares keep their French names; to turn (a person, to the Assembly) =
+# virar / ganar.
+
+> The Paris Pulpits
+pt Os Púlpitos de Paris
+es Los Púlpitos de París
+
+> Paris, July 2769. The Church's catechisms reached the poor quarters before the army did. One barricade, three squares to win back, and Varenne in the Hôtel de Ville.
+pt Paris, julho de 2769. Os catecismos da Igreja chegaram aos bairros pobres antes do exército. Uma barricada, três praças para reconquistar e Varenne no Hôtel de Ville.
+es París, julio de 2769. Los catecismos de la Iglesia llegaron a los barrios pobres antes que el ejército. Una barricada, tres plazas que recuperar y Varenne en el Hôtel de Ville.
+
+> Varenne's Paris: one barricade, the agitators in the squares, the hall. Green and black.
+pt A Paris de Varenne: uma barricada, os agitadores nas praças, o paço. Verde e preto.
+es El París de Varenne: una barricada, los agitadores en las plazas, el ayuntamiento. Verde y negro.
+
+> Take the barricade across the faubourg. Break it with the guns: the Mortar lobs over, the cannon's canister sweeps the street.
+pt Tome a barricada que corta o faubourg. Quebre-a com os canhões: o Morteiro lança por cima, a metralha do canhão varre a rua.
+es Toma la barricada que corta el faubourg. Rómpela con los cañones: el Mortero lanza por encima, la metralla del cañón barre la calle.
+
+> The King's patience: {clock:patience} to break into Paris (the barricade).
+pt A paciência do Rei: {clock:patience} para entrar em Paris (a barricada).
+es La paciencia del Rey: {clock:patience} para entrar en París (la barricada).
+
+> Win back the squares: {won} of 3. Clear the agitators, then Father Tomasz stands on the square 30 seconds and speaks.
+pt Reconquiste as praças: {won} de 3. Afaste os agitadores; depois o padre Tomasz fica 30 segundos na praça e fala.
+es Recupera las plazas: {won} de 3. Despeja a los agitadores; luego el padre Tomasz se queda 30 segundos en la plaza y habla.
+
+> People turned by the agitators: {turned} of 12. Keep Father Tomasz on the squares and the agitators off them.
+pt Pessoas viradas pelos agitadores: {turned} de 12. Mantenha o padre Tomasz nas praças e os agitadores longe delas.
+es Personas ganadas por los agitadores: {turned} de 12. Mantén al padre Tomasz en las plazas y a los agitadores fuera de ellas.
+
+> Hold Paris: turn twelve of the people in the squares, bring down the Field Marshal or the priest, or get Varenne out by the river.
+pt Mantenha Paris: vire doze das pessoas nas praças, derrube o marechal de campo ou o padre, ou tire Varenne pelo rio.
+es Conserva París: gana a doce de las personas de las plazas, derriba al mariscal de campo o al sacerdote, o saca a Varenne por el río.
+
+> Paris rose in the summer of 2769. But the Church's little books had got there first.
+pt Paris levantou-se no verão de 2769. Mas os livrinhos da Igreja tinham chegado primeiro.
+es París se alzó en el verano de 2769. Pero los librillos de la Iglesia habían llegado antes.
+
+> We printed the catechism on the Assembly's own type, in Lyon. Fairleigh will tell you what that did.
+pt Imprimimos o catecismo com os próprios tipos da Assembleia, em Lyon. Fairleigh vai te contar o que isso fez.
+es Imprimimos el catecismo con los propios tipos de la Asamblea, en Lyon. Fairleigh te contará lo que hizo.
+
+> They had one barricade across the faubourg. One. The rest of the street had gone home to read.
+pt Tinham uma barricada no faubourg. Uma. O resto da rua tinha ido para casa ler.
+es Tenían una barricada en el faubourg. Una. El resto de la calle se había ido a casa a leer.
+
+> In the poor quarters the people had the catechism in their pockets. The Assembly's men went from square to square to take them back.
+pt Nos bairros pobres o povo tinha o catecismo no bolso. Os homens da Assembleia iam de praça em praça para os reconquistar.
+es En los barrios pobres la gente llevaba el catecismo en el bolsillo. Los hombres de la Asamblea iban de plaza en plaza para recuperarlos.
+
+> Ruggieri had his guns and a new mortar. This time I needed the priest more than the guns.
+pt Ruggieri tinha os seus canhões e um morteiro novo. Desta vez eu precisava mais do padre do que dos canhões.
+es Ruggieri tenía sus cañones y un mortero nuevo. Esta vez necesitaba al sacerdote más que a los cañones.
+
+> The Assembly saw its city slipping. Here is how it meant to hold on.
+pt A Assembleia via a sua cidade escapar. Eis como pretendia segurá-la.
+es La Asamblea veía que su ciudad se le escapaba. Así pensaba retenerla.
+
+> One barricade between us and the Bastille. Break it with the guns, then we go to the squares.
+pt Uma barricada entre nós e a Bastilha. Quebrem-na com os canhões, depois vamos às praças.
+es Una barricada entre nosotros y la Bastilla. Rompedla con los cañones, luego vamos a las plazas.
+
+> The mortar throws over the barricade, Marshal. Set it up five to eleven tiles off, out of their muskets' reach.
+pt O morteiro atira por cima da barricada, marechal. Monte-o a cinco a onze casas, fora do alcance dos mosquetes deles.
+es El mortero tira por encima de la barricada, mariscal. Emplázalo a cinco u once casillas, fuera del alcance de sus mosquetes.
+
+> Keep the guns off the squares, Marshal. The people there have done nothing.
+pt Mantenha os canhões longe das praças, marechal. O povo de lá não fez nada.
+es Mantén los cañones lejos de las plazas, mariscal. La gente de allí no ha hecho nada.
+
+> Father, the Hollins boys will keep by you. All six of us. Wherever you go.
+pt Padre, os rapazes Hollins vão ficar ao seu lado. Os seis. Aonde quer que vá.
+es Padre, los muchachos Hollins se quedarán a su lado. Los seis. Vaya donde vaya.
+
+> Then stay close, Will. And don't fire on anyone with a book in his hand.
+pt Então fique perto, Will. E não atire em ninguém com um livro na mão.
+es Entonces quédate cerca, Will. Y no dispares a nadie con un libro en la mano.
+
+> The barricade is ours. The Bastille is open.
+pt A barricada é nossa. A Bastilha está aberta.
+es La barricada es nuestra. La Bastilla está abierta.
+
+> Now the squares. The Place Royale, the parvis, the Place Maubert. The Assembly's agitators are working the crowds.
+pt Agora as praças. A Place Royale, o parvis, a Place Maubert. Os agitadores da Assembleia estão a trabalhar as multidões.
+es Ahora las plazas. La Place Royale, el parvis, la Place Maubert. Los agitadores de la Asamblea están trabajando a las multitudes.
+
+> Clear the agitators off a square and I will speak to the people there. Give me half a minute on each.
+pt Tirem os agitadores de uma praça e eu falarei ao povo de lá. Deem-me meio minuto em cada uma.
+es Despejad a los agitadores de una plaza y hablaré a la gente de allí. Dadme medio minuto en cada una.
+
+> While an agitator stands on a square and the Father is not there, they turn people. Twelve turned and we have lost the city.
+pt Enquanto houver um agitador numa praça e o padre não estiver lá, eles viram pessoas. Doze viradas e perdemos a cidade.
+es Mientras haya un agitador en una plaza y el padre no esté allí, ganan gente. Doce ganadas y hemos perdido la ciudad.
+
+> Lyon men are among the agitators: weavers who walked from the Croix-Rousse.
+pt Há homens de Lyon entre os agitadores: tecelões que vieram a pé da Croix-Rousse.
+es Hay hombres de Lyon entre los agitadores: tejedores que vinieron a pie desde la Croix-Rousse.
+
+> I know some of those faces. They had the catechism too, once.
+pt Conheço alguns daqueles rostos. Também tiveram o catecismo, uma vez.
+es Conozco algunas de esas caras. También tuvieron el catecismo, una vez.
+
+> On a square with no priest, the agitators shout louder. People drop their books and pick up stones.
+pt Numa praça sem padre, os agitadores gritam mais alto. As pessoas largam os livros e pegam em pedras.
+es En una plaza sin sacerdote, los agitadores gritan más fuerte. La gente suelta los libros y coge piedras.
+
+> They are turning them! Get me to that square, Marshal!
+pt Estão a virá-los! Leve-me àquela praça, marechal!
+es ¡Los están ganando! ¡Lléveme a esa plaza, mariscal!
+
+> A band of the Assembly's men comes from the Grève to the squares.
+pt Um bando de homens da Assembleia vem da Grève para as praças.
+es Una banda de hombres de la Asamblea viene de la Grève hacia las plazas.
+
+> Six people turned already. We cannot lose many more.
+pt Já seis pessoas viradas. Não podemos perder muitas mais.
+es Ya son seis personas ganadas. No podemos perder muchas más.
+
+> The Place Royale listened. They are going home.
+pt A Place Royale escutou. Estão a ir para casa.
+es La Place Royale escuchó. Se van a casa.
+
+> The parvis is quiet. They are opening the cathedral doors.
+pt O parvis está calmo. Estão a abrir as portas da catedral.
+es El parvis está en calma. Están abriendo las puertas de la catedral.
+
+> The Place Maubert is with us. Some of them are crying.
+pt A Place Maubert está conosco. Alguns estão a chorar.
+es La Place Maubert está con nosotros. Algunos lloran.
+
+> One more square won without a shot at the people. Good.
+pt Mais uma praça ganha sem um tiro contra o povo. Bom.
+es Una plaza más ganada sin un disparo contra la gente. Bien.
+
+> All three squares. The city is with us. Now Varenne.
+pt As três praças. A cidade está conosco. Agora Varenne.
+es Las tres plazas. La ciudad está con nosotros. Ahora Varenne.
+
+> Three of the hall's men lay their muskets on the cobbles and walk out through the gate.
+pt Três dos homens do paço pousam os mosquetes nas pedras e saem pelo portão.
+es Tres de los hombres del ayuntamiento dejan los mosquetes en los adoquines y salen por la puerta.
+
+> One of them had a catechism in his coat. Let them go home, Marshal.
+pt Um deles tinha um catecismo no casaco. Deixe-os ir para casa, marechal.
+es Uno de ellos llevaba un catecismo en la casaca. Déjelos ir a casa, mariscal.
+
+> Too many were turned in the squares. The hall's men will fight to the end.
+pt Muitos foram virados nas praças. Os homens do paço vão lutar até o fim.
+es Demasiados fueron ganados en las plazas. Los hombres del ayuntamiento lucharán hasta el final.
+
+> The squares belong to the Assembly now. The crowds build barricades again, and the army cannot shoot them all.
+pt As praças são da Assembleia agora. As multidões erguem barricadas de novo, e o exército não pode atirar em todos.
+es Las plazas son ahora de la Asamblea. Las multitudes levantan barricadas otra vez, y el ejército no puede disparar a todos.
+
+> Hold the barricade. Turn the people in the squares before the priest gets there. Twelve turned wins Paris, or the Field Marshal or the priest down, or Varenne out by the river.
+pt Segure a barricada. Vire o povo das praças antes que o padre chegue. Doze virados ganham Paris, ou o marechal de campo ou o padre abatidos, ou Varenne fora pelo rio.
+es Mantén la barricada. Gana a la gente de las plazas antes de que llegue el sacerdote. Doce ganados te dan París, o el mariscal de campo o el sacerdote abatidos, o Varenne fuera por el río.
+
+> Your agitators turn people while they stand on a square with no priest. Kill the priest's guard first.
+pt Os seus agitadores viram pessoas enquanto estão numa praça sem padre. Mate primeiro a guarda do padre.
+es Tus agitadores ganan gente mientras están en una plaza sin sacerdote. Mata primero a la guardia del sacerdote.
+
+> Paris was quiet by the feast of the Assumption. Fewer windows were broken than I had feared.
+pt Paris estava calma na festa da Assunção. Quebraram-se menos janelas do que eu temia.
+es París estaba en calma para la fiesta de la Asunción. Se rompieron menos ventanas de las que temía.
+
+> The squares stayed with us. Nobody fired on a crowd that summer.
+pt As praças ficaram conosco. Ninguém atirou numa multidão naquele verão.
+es Las plazas se quedaron con nosotros. Nadie disparó contra una multitud aquel verano.
+
+> Some of the people in the squares went with the Assembly. We buried a few of them.
+pt Algumas pessoas das praças foram com a Assembleia. Enterramos algumas delas.
+es Parte de la gente de las plazas se fue con la Asamblea. Enterramos a algunos.
+
+> I said Mass on the parvis the next Sunday. The square was full, and many had the little book.
+pt Rezei a Missa no parvis no domingo seguinte. A praça estava cheia, e muitos tinham o livrinho.
+es Dije Misa en el parvis el domingo siguiente. La plaza estaba llena, y muchos tenían el librillo.
+
+> The Assembly printed pamphlets. We printed the catechism. In the end the people chose which to keep.
+pt A Assembleia imprimia panfletos. Nós imprimimos o catecismo. No fim, o povo escolheu qual guardar.
+es La Asamblea imprimía panfletos. Nosotros imprimimos el catecismo. Al final la gente eligió cuál guardar.
+
+> That is not how it went. The squares did not turn.
+pt Não foi assim que aconteceu. As praças não se viraram.
+es No fue así como ocurrió. Las plazas no se dieron la vuelta.
+
+> But if they had, the little books would have burned with the rest.
+pt Mas, se se tivessem virado, os livrinhos teriam ardido com o resto.
+es Pero si lo hubieran hecho, los librillos habrían ardido con lo demás.
+
+> Paris, July 2769. The catechisms in the poor quarters.
+pt Paris, julho de 2769. Os catecismos nos bairros pobres.
+es París, julio de 2769. Los catecismos en los barrios pobres.
+
+> The one barricade of the faubourg.
+pt A única barricada do faubourg.
+es La única barricada del faubourg.
+
+> Father Tomasz on the squares.
+pt O padre Tomasz nas praças.
+es El padre Tomasz en las plazas.
+
+> Paris, July 2769. The Church's catechisms reached the poor quarters first. The Free Assembly holds one barricade, the squares and the Hôtel de Ville.
+pt Paris, julho de 2769. Os catecismos da Igreja chegaram primeiro aos bairros pobres. A Assembleia Livre detém uma barricada, as praças e o Hôtel de Ville.
+es París, julio de 2769. Los catecismos de la Iglesia llegaron primero a los barrios pobres. La Asamblea Libre tiene una barricada, las plazas y el Hôtel de Ville.
+
+> Break the barricade with your guns. Then clear the agitators from three squares and bring Father Tomasz to speak on each. Then take Varenne alive.
+pt Quebre a barricada com os seus canhões. Depois tire os agitadores de três praças e leve o padre Tomasz a falar em cada uma. Depois capture Varenne vivo.
+es Rompe la barricada con tus cañones. Luego despeja a los agitadores de tres plazas y lleva al padre Tomasz a hablar en cada una. Luego captura vivo a Varenne.
+
+> Field Marshal Fairleigh and Father Tomasz must live. Twelve people turned and the squares are lost.
+pt O marechal de campo Fairleigh e o padre Tomasz têm de viver. Doze pessoas viradas e as praças estão perdidas.
+es El mariscal de campo Fairleigh y el padre Tomasz deben vivir. Doce personas ganadas y las plazas están perdidas.
+
+> Paris, July 2769. You are the Free Assembly. The priest's little books are in every pocket of the poor quarters.
+pt Paris, julho de 2769. Você é a Assembleia Livre. Os livrinhos do padre estão em todos os bolsos dos bairros pobres.
+es París, julio de 2769. Eres la Asamblea Libre. Los librillos del sacerdote están en todos los bolsillos de los barrios pobres.
+
+> Turn twelve people in the squares, bring down the Field Marshal or the priest, or get Varenne out by the river.
+pt Vire doze pessoas nas praças, derrube o marechal de campo ou o padre, ou tire Varenne pelo rio.
+es Gana a doce personas en las plazas, derriba al mariscal de campo o al sacerdote, o saca a Varenne por el río.
+
+> The barricade is down, the squares are won and Varenne is taken. People turned: {turned}.
+pt A barricada caiu, as praças foram ganhas e Varenne foi capturado. Pessoas viradas: {turned}.
+es La barricada ha caído, las plazas están ganadas y Varenne capturado. Personas ganadas: {turned}.

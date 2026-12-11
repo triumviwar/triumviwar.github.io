@@ -148,15 +148,31 @@ func _to_part3(g: Game, r: MissionRun) -> void:
 
 func _run() -> void:
 	await process_frame
-	_data()
-	await _flags()
-	await _part1()
-	await _part2()
-	await _part3()
-	await _defeats()
-	await _versus()
-	await _difficulty()
-	_hub()
+	# (-- only=<parts>: just those parts, comma separated, e.g. only=part3,versus; a busy machine runs out of memory on the whole)
+	var only: Array = []
+	for a in OS.get_cmdline_user_args():
+		if a.begins_with("only="):
+			only = Array(a.substr(5).split(","))
+	if only.is_empty() or only.has("data"):
+		_data()
+	if only.is_empty() or only.has("flags"):
+		await _flags()
+	if only.is_empty() or only.has("versions"):
+		await _versions()
+	if only.is_empty() or only.has("part1"):
+		await _part1()
+	if only.is_empty() or only.has("part2"):
+		await _part2()
+	if only.is_empty() or only.has("part3"):
+		await _part3()
+	if only.is_empty() or only.has("defeats"):
+		await _defeats()
+	if only.is_empty() or only.has("versus"):
+		await _versus()
+	if only.is_empty() or only.has("difficulty"):
+		await _difficulty()
+	if only.is_empty() or only.has("hub"):
+		_hub()
 	_finish()
 
 
@@ -243,6 +259,29 @@ func _flags() -> void:
 		check(P + "the volunteers' lines", _said(r, "v_saved") == (fl[0] == "save"))
 		_step(g, 26.0)
 		check(P + "the NEW cards", _said(r, "new_foundry") and _said(r, "new_mortar"))
+
+
+# ================================================================== the slot's versions (a06_versions.py, shared with a06b)
+
+func _versions() -> void:
+	# [families, lyon, version, Lyon Watch, powder, "left" line, "sullen" line]
+	for v in [["save", "calm", "volunteers_calm", 4, 300], ["save", "sullen", "volunteers_sullen", 0, 200],
+			["leave", "calm", "alone_calm", 4, 300], ["leave", "risen", "alone_sullen", 0, 200], ["", "", "alone_calm", 0, 300]]:
+		_progress(v[0], v[1])
+		var g: Game = await _start()
+		var r: MissionRun = g.mission
+		var P := "version %s: " % v[2]
+		check(P + "picked from the flags", String(r.flags.get("version", "")) == v[2], str(r.flags.get("version", "")))
+		check(P + "the Lyon Watch (%d, a01 calm only)" % v[3], r.tagged("lyon_watch").size() == v[3])
+		var pw := int(g.players[r.team_index("army")]["res2"])
+		check(P + "the army's powder (%d)" % v[4], absi(pw - int(v[4])) <= 5, str(pw))
+		var ids: Array = []
+		for pg in r.pages_now(r.data["opening"]["crown"]):
+			for l in pg["lines"]:
+				ids.append(String(l["id"]) if l is Dictionary else String(l))
+		check(P + "the opening's version lines", ids.has("f_open_left") == (v[0] != "save") and ids.has("f_open_sullen") == String(v[2]).ends_with("sullen"), str(ids))
+		_step(g, 32.0)
+		check(P + "Tomasz names the Lyon Watch", _said(r, "t_watch") == (v[3] > 0))
 
 
 # ================================================================== part 1

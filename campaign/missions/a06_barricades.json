@@ -716,6 +716,62 @@
 			"fixed": true
 		},
 		{
+			"team": "army",
+			"kind": "musketeer",
+			"count": 1,
+			"at": "camp_yard",
+			"tag": "lyon_watch",
+			"name": "Lyon Watch",
+			"if": {
+				"past": {
+					"a01_presses.lyon": "calm"
+				}
+			},
+			"fixed": true
+		},
+		{
+			"team": "army",
+			"kind": "musketeer",
+			"count": 1,
+			"at": "camp_yard",
+			"tag": "lyon_watch",
+			"name": "Lyon Watch",
+			"if": {
+				"past": {
+					"a01_presses.lyon": "calm"
+				}
+			},
+			"fixed": true
+		},
+		{
+			"team": "army",
+			"kind": "musketeer",
+			"count": 1,
+			"at": "camp_yard",
+			"tag": "lyon_watch",
+			"name": "Lyon Watch",
+			"if": {
+				"past": {
+					"a01_presses.lyon": "calm"
+				}
+			},
+			"fixed": true
+		},
+		{
+			"team": "army",
+			"kind": "musketeer",
+			"count": 1,
+			"at": "camp_yard",
+			"tag": "lyon_watch",
+			"name": "Lyon Watch",
+			"if": {
+				"past": {
+					"a01_presses.lyon": "calm"
+				}
+			},
+			"fixed": true
+		},
+		{
 			"team": "town",
 			"kind": "labourer",
 			"as": "citizen",
@@ -4173,6 +4229,29 @@
 			]
 		},
 		{
+			"id": "intro_watch",
+			"when": {
+				"all": [
+					{
+						"fired": "intro"
+					},
+					{
+						"past": {
+							"a01_presses.lyon": "calm"
+						}
+					}
+				]
+			},
+			"delay": 30,
+			"do": [
+				{
+					"say": [
+						"t_watch"
+					]
+				}
+			]
+		},
+		{
 			"id": "ladder_new",
 			"when": {
 				"time": 5
@@ -4540,6 +4619,19 @@
 			"who": "king",
 			"text": "But if it had, the Crown would have had two capitals, and one of them against it."
 		},
+		"f_open_left": {
+			"who": "fairleigh",
+			"text": "Nobody came over from Virginia this time. The Hollins farm burned the night we marched on."
+		},
+		"f_open_sullen": {
+			"who": "fairleigh",
+			"text": "The powder convoys from Lyon were stopped twice on the road. We came with less than I wanted."
+		},
+		"t_watch": {
+			"who": "tomasz",
+			"to": "crown",
+			"text": "Captain Delorme sent four men of the Lyon Watch. They asked to come."
+		},
 		"new_foundry": {
 			"who": "new",
 			"to": "crown",
@@ -4617,13 +4709,31 @@
 								"p01_leaf.families": "save"
 							}
 						}
+					},
+					{
+						"id": "f_open_left",
+						"if": {
+							"version": [
+								"alone_calm",
+								"alone_sullen"
+							]
+						}
 					}
 				]
 			},
 			{
 				"still": "battery",
 				"lines": [
-					"f_open2"
+					"f_open2",
+					{
+						"id": "f_open_sullen",
+						"if": {
+							"version": [
+								"volunteers_sullen",
+								"alone_sullen"
+							]
+						}
+					}
 				]
 			}
 		],
@@ -4784,5 +4894,83 @@
 	"next": {
 		"crown": "a07_council",
 		"assembly": ""
+	},
+	"versions": {
+		"pick": [
+			{
+				"if": {
+					"all": [
+						{
+							"past": {
+								"p01_leaf.families": "save"
+							}
+						},
+						{
+							"any": [
+								{
+									"past": {
+										"a01_presses.lyon": "sullen"
+									}
+								},
+								{
+									"past": {
+										"a01_presses.lyon": "risen"
+									}
+								}
+							]
+						}
+					]
+				},
+				"id": "volunteers_sullen"
+			},
+			{
+				"if": {
+					"past": {
+						"p01_leaf.families": "save"
+					}
+				},
+				"id": "volunteers_calm"
+			},
+			{
+				"if": {
+					"any": [
+						{
+							"past": {
+								"a01_presses.lyon": "sullen"
+							}
+						},
+						{
+							"past": {
+								"a01_presses.lyon": "risen"
+							}
+						}
+					]
+				},
+				"id": "alone_sullen"
+			}
+		],
+		"default": "alone_calm",
+		"labels": {
+			"volunteers_calm": "THE VOLUNTEERS, A CALM LYON: the Hollins boys came over from Virginia, and Lyon is behind the Crown.",
+			"volunteers_sullen": "THE VOLUNTEERS, A SULLEN LYON: the Hollins boys came over from Virginia, but Lyon men stand with the Assembly.",
+			"alone_calm": "ALONE, A CALM LYON: nobody came from Virginia, but Lyon is behind the Crown.",
+			"alone_sullen": "ALONE, A SULLEN LYON: nobody came from Virginia, and Lyon men stand with the Assembly."
+		}
+	},
+	"version_data": {
+		"volunteers_sullen": {
+			"teams": {
+				"army": {
+					"powder": 200
+				}
+			}
+		},
+		"alone_sullen": {
+			"teams": {
+				"army": {
+					"powder": 200
+				}
+			}
+		}
 	}
 }
