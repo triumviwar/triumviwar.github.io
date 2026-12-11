@@ -33,6 +33,32 @@
 		"party",
 		"nest"
 	],
+	"versions": {
+		"pick": [
+			{
+				"if": {
+					"past": {
+						"b01_specimen.saved": "few"
+					}
+				},
+				"id": "no_guide"
+			},
+			{
+				"if": {
+					"past": {
+						"b01_specimen.saved": "many"
+					}
+				},
+				"id": "two_guides"
+			}
+		],
+		"default": "one_guide",
+		"labels": {
+			"no_guide": "No guide from Nazaré",
+			"one_guide": "One guide from Nazaré",
+			"two_guides": "Two guides from Nazaré"
+		}
+	},
 	"sides": [
 		{
 			"id": "party",
@@ -392,11 +418,10 @@
 			"at": "camp",
 			"tag": "guides",
 			"if": {
-				"not": {
-					"past": {
-						"b01_specimen.saved": "few"
-					}
-				}
+				"version": [
+					"one_guide",
+					"two_guides"
+				]
 			},
 			"fixed": true
 		},
@@ -408,9 +433,7 @@
 			"at": "camp",
 			"tag": "guides",
 			"if": {
-				"past": {
-					"b01_specimen.saved": "many"
-				}
+				"version": "two_guides"
 			},
 			"fixed": true
 		},
@@ -425,6 +448,18 @@
 					"b01_specimen.teles": "told"
 				}
 			}
+		},
+		{
+			"team": "party",
+			"kind": "musketeer",
+			"count": 2,
+			"at": "camp",
+			"tag": "barra_men",
+			"name": "Barra man",
+			"if": {
+				"version": "no_guide"
+			},
+			"fixed": true
 		},
 		{
 			"team": "party",
@@ -948,11 +983,10 @@
 						"time": 2
 					},
 					{
-						"not": {
-							"past": {
-								"b01_specimen.saved": "few"
-							}
-						}
+						"version": [
+							"one_guide",
+							"two_guides"
+						]
 					},
 					{
 						"playing": "party"
@@ -987,9 +1021,7 @@
 						"time": 2
 					},
 					{
-						"past": {
-							"b01_specimen.saved": "many"
-						}
+						"version": "two_guides"
 					},
 					{
 						"playing": "party"
@@ -1025,9 +1057,7 @@
 						"time": 2
 					},
 					{
-						"past": {
-							"b01_specimen.saved": "few"
-						}
+						"version": "no_guide"
 					},
 					{
 						"playing": "party"
@@ -1037,8 +1067,71 @@
 			"do": [
 				{
 					"say": [
-						"v_noguide"
+						"v_noguide",
+						"v_barra"
 					]
+				}
+			]
+		},
+		{
+			"id": "guide_rounds",
+			"when": {
+				"all": [
+					{
+						"time": 2
+					},
+					{
+						"version": "two_guides"
+					},
+					{
+						"playing": "party"
+					}
+				]
+			},
+			"delay": 16,
+			"do": [
+				{
+					"say": [
+						"g_rounds"
+					]
+				},
+				{
+					"reveal": {
+						"area": "pw_a",
+						"side": "party",
+						"secs": 120
+					}
+				},
+				{
+					"reveal": {
+						"area": "pw_b",
+						"side": "party",
+						"secs": 120
+					}
+				},
+				{
+					"reveal": {
+						"area": "pe_a",
+						"side": "party",
+						"secs": 120
+					}
+				},
+				{
+					"reveal": {
+						"area": "pe_b",
+						"side": "party",
+						"secs": 120
+					}
+				},
+				{
+					"ping": {
+						"area": "pw_a"
+					}
+				},
+				{
+					"ping": {
+						"area": "pe_a"
+					}
 				}
 			]
 		},
@@ -2711,6 +2804,15 @@
 				},
 				{
 					"order": {
+						"tag": "barra_men",
+						"do": "follow",
+						"leader": "valadares",
+						"within": 3,
+						"fight": 5
+					}
+				},
+				{
+					"order": {
 						"tag": "escort",
 						"do": "follow",
 						"leader": "valadares",
@@ -2883,6 +2985,15 @@
 				},
 				{
 					"order": {
+						"tag": "barra_men",
+						"do": "follow",
+						"leader": "valadares",
+						"within": 3,
+						"fight": 5
+					}
+				},
+				{
+					"order": {
 						"tag": "escort",
 						"do": "follow",
 						"leader": "valadares",
@@ -2955,6 +3066,15 @@
 				{
 					"order": {
 						"tag": "teles_men",
+						"do": "follow",
+						"leader": "valadares",
+						"within": 3,
+						"fight": 5
+					}
+				},
+				{
+					"order": {
+						"tag": "barra_men",
 						"do": "follow",
 						"leader": "valadares",
 						"within": 3,
@@ -3169,6 +3289,13 @@
 				},
 				{
 					"order": {
+						"tag": "barra_men",
+						"do": "move",
+						"to": "landing"
+					}
+				},
+				{
+					"order": {
 						"tag": "guides",
 						"do": "move",
 						"to": "landing"
@@ -3275,6 +3402,16 @@
 			"who": "valadares",
 			"to": "party",
 			"text": "No one from Nazaré would come. We find the way ourselves."
+		},
+		"v_barra": {
+			"who": "valadares",
+			"to": "party",
+			"text": "Instead I hired two more guns at the Barra. They do not know the mountain, but they can shoot."
+		},
+		"g_rounds": {
+			"who": "guide",
+			"to": "party",
+			"text": "The hunters on the top walk rounds, Senhor. There, and there. Wait for them to pass."
 		},
 		"v_teles": {
 			"who": "valadares",
@@ -3737,7 +3874,19 @@
 		}
 	},
 	"next": {
-		"party": "a05_specimens",
+		"party": [
+			{
+				"if": {
+					"flag": {
+						"map": "withheld"
+					}
+				},
+				"id": "a05b_long_way"
+			},
+			{
+				"id": "a05_specimens"
+			}
+		],
 		"nest": ""
 	}
 }

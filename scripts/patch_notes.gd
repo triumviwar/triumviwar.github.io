@@ -27,6 +27,7 @@ const NOTES := [
 	]},
 	{"v": "0.38.999", "items": [
 		"New Clockmaker mission, The Refugee Road (when Nuremberg's people were saved at the gate): wake the forest camps and guard the people on the road to Fürth while the machine's copies hunt them, then hold the gap until the line is dug; it and The Fürth Line now each come in four versions by the bells and the links of The Thirteenth Hour.",
+		"New campaign mission, The Smugglers' River: when the Crown was not told about the station, Valadares pays river smugglers and climbs the back of the cloud mountain by night, past sleeping sentries; the Lost Plateau and this mission now change with how many guides came from Nazaré.",
 		"Between Two Fires: the brass owls are bombers now, and the mission says so. When they take off you are told what they are, that they fly for the fort's magazine (the army's powder store) and that muskets and cannon firing canister shoot them down; the minimap pings where they rise and an arrow follows them. On Easy and Normal losing the magazine no longer loses the mission: the army's powder is gone, the men fire what they carry and refill at the Powder Wagons, and reserve wagons come out by the chapel (the fort can still be overrun). On Hard losing the magazine still loses the mission.",
 		"New Crown mission The Marseille Docks: if the families were left on the road in the prologue, Father Tomasz follows the raiders to Marseille to stop the Free Assembly's guns landing, and both a01 missions now change with how many of Nuremberg's people were saved.",
 	]},

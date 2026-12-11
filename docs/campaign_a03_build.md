@@ -321,3 +321,14 @@ design); THE GUIDE FROM NAZARÉ needs a designed voice; "The Mountain" (the narr
 ## The roster ladder (roster-ladder, 0.38.57)
 
 What the player may build, train, research and grow to here is now the roster ladder's step for this mission (docs/campaign_roster_ladder.md; tools/campaign/roster_ladder.py), with a NEW card a few seconds in. tools/test_roster_ladder.gd checks it.
+
+## The versions (Act 1's story tree, built with a03b_smugglers)
+
+The a03 slot has two branches now (docs/campaign_act1_tree.md "a03"): this mission (b01 `teles` told) and "The
+Smugglers' River" (a03b_smugglers, teles quiet; docs/campaign_a03b_smugglers_build.md). Both have the same three
+VERSIONS by b01 `saved` (the engine's `versions`, flag `version`, the label on the briefing): no_guide (few: no path lit;
+NEW here: two hired men from the Barra, tag barra_men, line v_barra; 8 people), one_guide (some, the canon: as built, 7
+people), two_guides (many: both ways lit; NEW: the second guide shows the patrols' rounds, g_rounds, revealed 2 min).
+The guides' conditions read the version now (same result). "next" is a list by the map: withheld -> a05b_long_way,
+else a05_specimens. tools/test_campaign_a03.gd's "few saved" check now expects the Barra men (8 people, was 6);
+tools/test_campaign_a03b.gd checks all three versions of this mission too.

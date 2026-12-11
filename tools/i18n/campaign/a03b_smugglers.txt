@@ -1,0 +1,273 @@
+# Act 1's mission a03b_smugglers, "The Smugglers' River" (campaign/missions/a03b_smugglers.json, written by
+# tools/campaign/make_a03b_mission.py; what was built: docs/campaign_a03b_smugglers_build.md). The a03 slot's other branch
+# (docs/campaign_act1_tree.md). EVERY LINE IS A PLACEHOLDER for the owner. Texts already translated in a03_plateau.txt are
+# not repeated. Names: the chimney = a chaminé / la chimenea; the ledge = a saliência / la cornisa; the cove = a enseada /
+# la ensenada; a sentry = uma sentinela / un centinela; the watch rock = a pedra da vigia / la roca del vigía.
+
+> The Smugglers' River
+pt O Rio dos Contrabandistas
+es El Río de los Contrabandistas
+
+> The back of the cloud mountain, September 2767. The Crown was not told. The Crown's mapmaker pays river smugglers and climbs the mountain's back face by night, past the creatures' sleeping sentries.
+pt O lado de trás da montanha das nuvens, setembro de 2767. A Coroa não foi avisada. O cartógrafo da Coroa paga contrabandistas do rio e sobe a face de trás da montanha à noite, passando pelas sentinelas adormecidas das criaturas.
+es La cara trasera de la montaña de las nubes, septiembre de 2767. La Corona no fue avisada. El cartógrafo de la Corona paga a contrabandistas del río y sube de noche la cara trasera de la montaña, junto a los centinelas dormidos de las criaturas.
+
+> Valadares' Party
+pt A Expedição de Valadares
+es La Expedición de Valadares
+
+> Valadares, the Crown's mapmaker, with two of his own men, Mendonça's river smugglers and whoever came from Nazaré.
+pt Valadares, o cartógrafo da Coroa, com dois homens seus, os contrabandistas do rio de Mendonça e quem veio de Nazaré.
+es Valadares, el cartógrafo de la Corona, con dos hombres suyos, los contrabandistas del río de Mendonça y quien vino de Nazaré.
+
+> The creatures' home on the cloud mountain: the Mother in her hollow, her hunters and sentries asleep, the Sire away.
+pt O lar das criaturas na montanha das nuvens: a Mãe na sua depressão, os seus caçadores e sentinelas dormindo, o Sire longe.
+es El hogar de las criaturas en la montaña de las nubes: la Madre en su hondonada, sus cazadores y centinelas dormidos, el Señor lejos.
+
+> Smuggler
+pt Contrabandista
+es Contrabandista
+
+> Mendonça
+pt Mendonça
+es Mendonça
+
+> The smugglers' powder
+pt A pólvora dos contrabandistas
+es La pólvora de los contrabandistas
+
+> Dawn comes in {clock:dawn}: Mendonça will not be seen on the river by day.
+pt O dia nasce em {clock:dawn}: Mendonça não vai ser visto no rio de dia.
+es Amanece en {clock:dawn}: Mendonça no quiere que lo vean en el río de día.
+
+> THE BACK FACE: take Valadares up the cliff in the dark (by the chimney or the ledge).
+pt A FACE DE TRÁS: leve Valadares penhasco acima no escuro (pela chaminé ou pela saliência).
+es LA CARA TRASERA: sube a Valadares por el acantilado a oscuras (por la chimenea o por la cornisa).
+
+> THE SURVEY: Valadares stays 40 seconds at each survey mark ({marks} of 3): the cold spring, the nest's rim, the watch rock.
+pt O LEVANTAMENTO: Valadares fica 40 segundos em cada marco ({marks} de 3): a fonte fria, a borda do ninho, a pedra da vigia.
+es EL LEVANTAMIENTO: Valadares se queda 40 segundos en cada hito ({marks} de 3): el manantial frío, el borde del nido, la roca del vigía.
+
+> Walk softly: keep away from the sleeping sentries and the nest.
+pt Pise de leve: fique longe das sentinelas adormecidas e do ninho.
+es Pisa con cuidado: mantente lejos de los centinelas dormidos y del nido.
+
+> A sentry woke: kill it before it cries out (20 seconds).
+pt Uma sentinela acordou: mate-a antes que dê o grito (20 segundos).
+es Un centinela despertó: mátalo antes de que grite (20 segundos).
+
+> Down to Mendonça's cove with Valadares and everyone you can bring ({down} down).
+pt Desça até a enseada de Mendonça com Valadares e todos que puder levar ({down} embaixo).
+es Baja a la ensenada de Mendonça con Valadares y todos los que puedas llevar ({down} abajo).
+
+> Mendonça's boat leaves in {clock:boat}.
+pt O barco de Mendonça parte em {clock:boat}.
+es El bote de Mendonça zarpa en {clock:boat}.
+
+> THE NEST SLEEPS: strangers are climbing the back of the mountain in the dark. Your hunters and sentries sleep until they come close; the Mother, the grubs and the Rootmaws work on. Grow the nest.
+pt O NINHO DORME: estranhos sobem o lado de trás da montanha no escuro. Os seus caçadores e sentinelas dormem até que eles cheguem perto; a Mãe, as larvas e as Bocarraízes continuam a trabalhar. Faça o ninho crescer.
+es EL NIDO DUERME: unos extraños suben de noche por la cara trasera de la montaña. Tus cazadores y centinelas duermen hasta que se acerquen; la Madre, las larvas y las Bocarraíces siguen trabajando. Haz crecer el nido.
+
+> His report did not come to the Crown. It came to me, years later, from his own hand.
+pt O relatório dele não foi para a Coroa. Veio para mim, anos depois, da mão dele.
+es Su informe no llegó a la Corona. Me llegó a mí, años después, de su propia mano.
+
+> No one had told the Crown what came out of that station. So he told no one either, and went himself.
+pt Ninguém tinha contado à Coroa o que saiu daquela estação. Então ele também não contou a ninguém, e foi ele mesmo.
+es Nadie había contado a la Corona lo que salió de aquella estación. Así que él tampoco se lo dijo a nadie, y fue él mismo.
+
+> Majesty. No soldier would go with me without an order, and there was no order.
+pt Majestade. Nenhum soldado iria comigo sem uma ordem, e não havia ordem.
+es Majestad. Ningún soldado vendría conmigo sin una orden, y no había orden.
+
+> So I paid Mendonça. He runs tobacco and salt up the rivers where the Crown's boats do not look.
+pt Então paguei Mendonça. Ele leva fumo e sal rio acima por onde os barcos da Coroa não olham.
+es Así que pagué a Mendonça. Lleva tabaco y sal río arriba por donde los barcos de la Corona no miran.
+
+> He knew the back of the mountain. We went up it at night, so no one on the river would see us.
+pt Ele conhecia o lado de trás da montanha. Subimos à noite, para que ninguém no rio nos visse.
+es Él conocía la cara trasera de la montaña. Subimos de noche, para que nadie en el río nos viera.
+
+> That September strangers came up the back of the mountain in the dark, while the nest slept.
+pt Naquele setembro, estranhos subiram o lado de trás da montanha no escuro, enquanto o ninho dormia.
+es Aquel septiembre unos extraños subieron de noche por la cara trasera de la montaña, mientras el nido dormía.
+
+> Up the back face before dawn. No shots unless we must. Keep together.
+pt Subam a face de trás antes do amanhecer. Nada de tiros, a não ser que seja preciso. Fiquem juntos.
+es Arriba por la cara trasera antes del alba. Nada de disparos salvo que haga falta. Manteneos juntos.
+
+> Two ways up, Senhor. The chimney to the west, the ledge to the east. I wait here with the boat, until dawn.
+pt Dois caminhos para cima, Senhor. A chaminé a oeste, a saliência a leste. Eu espero aqui com o barco, até o amanhecer.
+es Dos caminos para subir, Senhor. La chimenea al oeste, la cornisa al este. Yo espero aquí con el bote, hasta el alba.
+
+> We see little in the dark, and nothing sees us far. Smugglers in front: they know night work.
+pt Vemos pouco no escuro, e nada nos vê de longe. Os contrabandistas na frente: eles conhecem o trabalho noturno.
+es Vemos poco a oscuras, y nada nos ve de lejos. Los contrabandistas delante: conocen el trabajo de noche.
+
+> The chimney. Narrow, but you climb it with your back to one wall. I will show you.
+pt A chaminé. É estreita, mas se sobe de costas contra uma parede. Eu mostro.
+es La chimenea. Es estrecha, pero se sube con la espalda contra una pared. Yo os enseño.
+
+> And the ledge to the east. It runs along the cliff. Do not look down.
+pt E a saliência a leste. Vai ao longo do penhasco. Não olhe para baixo.
+es Y la cornisa al este. Va a lo largo del acantilado. No mire abajo.
+
+> The beasts sleep on two rocks near the top. I have seen them. Go round, not close.
+pt As feras dormem em duas pedras perto do topo. Eu as vi. Dê a volta, não chegue perto.
+es Las bestias duermen sobre dos rocas cerca de la cima. Las he visto. Rodeadlas, no os acerquéis.
+
+> Then take two more of my men. For the same price. I want my boat back whole.
+pt Então leve mais dois dos meus homens. Pelo mesmo preço. Quero o meu barco de volta inteiro.
+es Entonces llévese a dos hombres más de los míos. Por el mismo precio. Quiero mi bote de vuelta entero.
+
+> Red crests in the trees. The other pack. Quiet now, and let them pass.
+pt Cristas vermelhas nas árvores. A outra matilha. Silêncio agora, e deixem passar.
+es Crestas rojas entre los árboles. La otra manada. Silencio ahora, y dejadlos pasar.
+
+> Mendonça's powder is by the boat. A man who has fired his shots refills there.
+pt A pólvora de Mendonça está junto ao barco. Quem gastou os tiros recarrega ali.
+es La pólvora de Mendonça está junto al bote. Quien haya gastado sus tiros recarga allí.
+
+> The top. Black rock, black water, and the cloud on everything.
+pt O topo. Pedra negra, água negra, e a nuvem sobre tudo.
+es La cima. Roca negra, agua negra, y la nube sobre todo.
+
+> Three marks to take: the cold spring, the rim of the hollow, the watch rock on the west edge. I stand at each a while to take my bearings. Keep the men round me.
+pt Três marcos a tomar: a fonte fria, a borda da depressão, a pedra da vigia na beira oeste. Fico um tempo em cada um para tomar as medidas. Mantenham os homens à minha volta.
+es Tres hitos que tomar: el manantial frío, el borde de la hondonada, la roca del vigía en el borde oeste. Me quedo un rato en cada uno para tomar las medidas. Mantened a los hombres a mi alrededor.
+
+> There are beasts asleep up here, on the rocks. Do not walk close to one. If one wakes, kill it fast, before it cries.
+pt Há feras dormindo aqui em cima, nas pedras. Não chegue perto de nenhuma. Se uma acordar, mate-a rápido, antes que grite.
+es Hay bestias dormidas aquí arriba, en las rocas. No os acerquéis a ninguna. Si una despierta, matadla rápido, antes de que grite.
+
+> One is awake! Kill it before it calls the others!
+pt Uma acordou! Matem-na antes que chame as outras!
+es ¡Una está despierta! ¡Matadla antes de que llame a las demás!
+
+> Quiet again. God be thanked. Go on.
+pt Silêncio de novo. Graças a Deus. Adiante.
+es Silencio otra vez. Gracias a Dios. Adelante.
+
+> A cry went across the top, and the hollow answered it.
+pt Um grito atravessou o topo, e a depressão respondeu.
+es Un grito cruzó la cima, y la hondonada le respondió.
+
+> The cold spring. The water runs to the smugglers' river, not to the Rio Negro. Two rivers from one mountain.
+pt A fonte fria. A água corre para o rio dos contrabandistas, não para o Rio Negro. Dois rios de uma só montanha.
+es El manantial frío. El agua corre hacia el río de los contrabandistas, no hacia el Río Negro. Dos ríos de una sola montaña.
+
+> The rim. Below it a hollow, and in the hollow a swamp, and something huge rooted in it.
+pt A borda. Abaixo dela uma depressão, e na depressão um pântano, e algo enorme enraizado nele.
+es El borde. Debajo, una hondonada, y en la hondonada un pantano, y algo enorme enraizado en él.
+
+> I have carried many things up rivers, Senhor. I will not carry those.
+pt Já levei muita coisa rio acima, Senhor. Isso eu não levo.
+es He llevado muchas cosas río arriba, Senhor. Eso no lo llevaré.
+
+> The watch rock. From here I see both ways down, the chimney and the ledge.
+pt A pedra da vigia. Daqui vejo os dois caminhos de descida, a chaminé e a saliência.
+es La roca del vigía. Desde aquí veo los dos caminos de bajada, la chimenea y la cornisa.
+
+> Three marks. I have the mountain on paper now.
+pt Três marcos. Agora tenho a montanha no papel.
+es Tres hitos. Ya tengo la montaña en el papel.
+
+> Below the chimney something roared, and the whole hollow answered it.
+pt Abaixo da chaminé algo rugiu, e a depressão inteira respondeu.
+es Bajo la chimenea algo rugió, y toda la hondonada le respondió.
+
+> He is coming up the chimney behind us! Across the top, down the ledge! To the boat!
+pt Ele está subindo a chaminé atrás de nós! Atravessem o topo, desçam pela saliência! Para o barco!
+es ¡Sube por la chimenea detrás de nosotros! ¡Cruzad la cima, bajad por la cornisa! ¡Al bote!
+
+> On the ledge something roared, and the whole hollow answered it.
+pt Na saliência algo rugiu, e a depressão inteira respondeu.
+es En la cornisa algo rugió, y toda la hondonada le respondió.
+
+> He is on the ledge! Back across the top, down the chimney! To the boat!
+pt Ele está na saliência! Voltem pelo topo, desçam pela chaminé! Para o barco!
+es ¡Está en la cornisa! ¡Volved por la cima, bajad por la chimenea! ¡Al bote!
+
+> They are awake. Leave the survey: down, to the boat!
+pt Estão acordados. Deixem o levantamento: para baixo, para o barco!
+es Están despiertos. Dejad el levantamiento: ¡abajo, al bote!
+
+> Senhor, you are bleeding! Let my men stand between you and them!
+pt Senhor, está sangrando! Deixe os meus homens ficarem entre o senhor e eles!
+es ¡Senhor, está sangrando! ¡Deje que mis hombres se pongan entre usted y ellos!
+
+> It is light, Senhor. The Crown's boats will be on the river. I cannot wait.
+pt Já clareou, Senhor. Os barcos da Coroa vão estar no rio. Não posso esperar.
+es Ya hay luz, Senhor. Los barcos de la Corona estarán en el río. No puedo esperar.
+
+> In! Push off! Row!
+pt Entrem! Empurrem! Remem!
+es ¡Adentro! ¡Empujad! ¡Remad!
+
+> We pushed off as the sky went grey behind the mountain.
+pt Partimos quando o céu ficava cinzento atrás da montanha.
+es Zarpamos cuando el cielo se volvía gris detrás de la montaña.
+
+> I am going, Senhor! I cannot hold the boat!
+pt Estou indo, Senhor! Não consigo segurar o barco!
+es ¡Me voy, Senhor! ¡No puedo sujetar el bote!
+
+> The map is enclosed, Majesty. The way up, the marks, the nest. The Crown should know, even if I went without its leave.
+pt O mapa vai junto, Majestade. O caminho de subida, os marcos, o ninho. A Coroa deve saber, mesmo que eu tenha ido sem a sua licença.
+es El mapa va adjunto, Majestad. El camino de subida, los hitos, el nido. La Corona debe saberlo, aunque yo fuera sin su permiso.
+
+> He went without leave, and paid smugglers. He did it because no one else would go. I do not blame him.
+pt Ele foi sem licença, e pagou contrabandistas. Fez isso porque ninguém mais iria. Não o culpo.
+es Fue sin permiso, y pagó a contrabandistas. Lo hizo porque nadie más iría. No lo culpo.
+
+> His map came to the Crown late, but it came. Others bought copies of it from a clerk. That was not his doing.
+pt O mapa dele chegou à Coroa tarde, mas chegou. Outros compraram cópias dele de um escrivão. Isso não foi culpa dele.
+es Su mapa llegó tarde a la Corona, pero llegó. Otros compraron copias a un escribano. Eso no fue cosa suya.
+
+> The smugglers' river under the back of the cloud mountain, September 2767.
+pt O rio dos contrabandistas sob o lado de trás da montanha das nuvens, setembro de 2767.
+es El río de los contrabandistas bajo la cara trasera de la montaña de las nubes, septiembre de 2767.
+
+> The climb, by the chimney, at night.
+pt A subida, pela chaminé, à noite.
+es La subida, por la chimenea, de noche.
+
+> A sentry asleep on its rock.
+pt Uma sentinela dormindo na sua pedra.
+es Un centinela dormido sobre su roca.
+
+> The map, by a hooded lantern.
+pt O mapa, à luz de uma lanterna coberta.
+es El mapa, a la luz de un farol tapado.
+
+> Down to the boat at dawn.
+pt Descendo para o barco ao amanhecer.
+es Bajando al bote al alba.
+
+> The back of the cloud mountain, September 2767. The Crown was not told. You are Valadares, the Crown's mapmaker, with two of your own men, Mendonça's smugglers and whoever came from Nazaré.
+pt O lado de trás da montanha das nuvens, setembro de 2767. A Coroa não foi avisada. Você é Valadares, o cartógrafo da Coroa, com dois homens seus, os contrabandistas de Mendonça e quem veio de Nazaré.
+es La cara trasera de la montaña de las nubes, septiembre de 2767. La Corona no fue avisada. Eres Valadares, el cartógrafo de la Corona, con dos hombres tuyos, los contrabandistas de Mendonça y quien vino de Nazaré.
+
+> Climb the back face at night, slip past the sleeping sentries, take the three survey marks, decide what becomes of the map, and come down to the boat before dawn.
+pt Suba a face de trás à noite, passe pelas sentinelas adormecidas, tome os três marcos, decida o destino do mapa e desça até o barco antes do amanhecer.
+es Sube de noche por la cara trasera, pasa junto a los centinelas dormidos, toma los tres hitos, decide qué será del mapa y baja al bote antes del alba.
+
+> Valadares must live. If a sentry wakes, kill it fast.
+pt Valadares tem de viver. Se uma sentinela acordar, mate-a rápido.
+es Valadares debe vivir. Si un centinela despierta, mátalo rápido.
+
+> The cloud mountain, September 2767. You are the nest: the Mother in her hollow, her grubs and Rootmaws, her hunters and sentries asleep. The Sire is away.
+pt A montanha das nuvens, setembro de 2767. Você é o ninho: a Mãe na sua depressão, as suas larvas e Bocarraízes, os seus caçadores e sentinelas dormindo. O Sire está longe.
+es La montaña de las nubes, septiembre de 2767. Eres el nido: la Madre en su hondonada, sus larvas y Bocarraíces, sus cazadores y centinelas dormidos. El Señor está lejos.
+
+> Strangers are climbing the back of your mountain in the dark. Let them come. When the Sire is home, hunt them: kill the mapmaker, or bring them under half, before they reach the river.
+pt Estranhos sobem o lado de trás da sua montanha no escuro. Deixe que venham. Quando o Sire voltar, cace-os: mate o cartógrafo, ou reduza-os a menos da metade, antes que cheguem ao rio.
+es Unos extraños suben de noche por la cara trasera de tu montaña. Déjalos venir. Cuando el Señor vuelva, cázalos: mata al cartógrafo, o déjalos en menos de la mitad, antes de que lleguen al río.
+
+> Down the back of the mountain
+pt Pelo lado de trás da montanha
+es Por la cara trasera de la montaña
+
+> Valadares came down the back of the plateau with his survey. The Crown had not sent him. He saw the creature from the pen up there, grown, among the others.
+pt Valadares desceu pelo lado de trás do planalto com o seu levantamento. A Coroa não o tinha enviado. Ele viu lá em cima a criatura do cercado, crescida, entre as outras.
+es Valadares bajó por la cara trasera de la meseta con su levantamiento. La Corona no lo había enviado. Vio allí arriba a la criatura del corral, crecida, entre las demás.
