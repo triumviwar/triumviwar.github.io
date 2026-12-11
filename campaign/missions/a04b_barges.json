@@ -1,0 +1,5372 @@
+{
+	"id": "a04b_barges",
+	"branch_of": "a04_visit",
+	"title": "The Barge Workshops",
+	"summary": "Bamberg, autumn 2769. The guild left Fürth and works on barges in the bishop's harbour. The Roman College sends Father Ferrer, and he comes aboard.",
+	"map": "campaign:bamberg_barges",
+	"voice": "a04b",
+	"light": "day",
+	"expansion_spots": false,
+	"manual_end": true,
+	"difficulty": {
+		"easy": {
+			"clocks": 1.25,
+			"spawns": 0.75
+		},
+		"hard": {
+			"clocks": 0.85,
+			"spawns": 1.25
+		}
+	},
+	"versions": {
+		"pick": [
+			{
+				"if": {
+					"all": [
+						{
+							"not": {
+								"all": [
+									{
+										"not": {
+											"past": {
+												"a02_furth.jakob": "lost"
+											}
+										}
+									},
+									{
+										"not": {
+											"past": {
+												"c01_thirteenth.jakob": "lost"
+											}
+										}
+									}
+								]
+							}
+						},
+						{
+							"past": {
+								"c01_thirteenth.gate": "people"
+							}
+						}
+					]
+				},
+				"id": "lost_people"
+			},
+			{
+				"if": {
+					"not": {
+						"all": [
+							{
+								"not": {
+									"past": {
+										"a02_furth.jakob": "lost"
+									}
+								}
+							},
+							{
+								"not": {
+									"past": {
+										"c01_thirteenth.jakob": "lost"
+									}
+								}
+							}
+						]
+					}
+				},
+				"id": "lost_pattern"
+			},
+			{
+				"if": {
+					"past": {
+						"c01_thirteenth.gate": "people"
+					}
+				},
+				"id": "jakob_people"
+			}
+		],
+		"default": "jakob_pattern",
+		"labels": {
+			"jakob_pattern": "JAKOB AND THE DRAWINGS: Jakob came down the river with the guild, and so did the Perpetual's drawings.",
+			"jakob_people": "JAKOB AND THE PEOPLE: Jakob came down the river, and Nuremberg's people with him. The drawings were left behind.",
+			"lost_pattern": "THE DRAWINGS WITHOUT JAKOB: Jakob is gone. Hollweg keeps the drawings, and Jakob's old log.",
+			"lost_people": "THE PEOPLE WITHOUT JAKOB: Jakob is gone. Nuremberg's people work the barges, and one of them finds what was hidden."
+		}
+	},
+	"version_data": {
+		"jakob_people": {
+			"areas": {
+				"w_a": [
+					82,
+					44,
+					3,
+					3
+				],
+				"w_b": [
+					62,
+					46,
+					3,
+					3
+				],
+				"w_c": [
+					41,
+					30,
+					3,
+					3
+				],
+				"w_d": [
+					60,
+					4,
+					3,
+					3
+				],
+				"w_e": [
+					77,
+					6,
+					2,
+					2
+				],
+				"bank": [
+					82,
+					2,
+					7,
+					5
+				],
+				"mesh_at": [
+					86,
+					5,
+					2,
+					2
+				],
+				"bank_watch": [
+					78,
+					1,
+					14,
+					10
+				],
+				"riot_a": [
+					83,
+					26,
+					3,
+					3
+				],
+				"riot_b": [
+					83,
+					38,
+					3,
+					3
+				]
+			}
+		},
+		"lost_people": {
+			"areas": {
+				"w_a": [
+					82,
+					44,
+					3,
+					3
+				],
+				"w_b": [
+					62,
+					46,
+					3,
+					3
+				],
+				"w_c": [
+					41,
+					30,
+					3,
+					3
+				],
+				"w_d": [
+					60,
+					4,
+					3,
+					3
+				],
+				"w_e": [
+					77,
+					6,
+					2,
+					2
+				],
+				"bank": [
+					82,
+					2,
+					7,
+					5
+				],
+				"mesh_at": [
+					86,
+					5,
+					2,
+					2
+				],
+				"bank_watch": [
+					78,
+					1,
+					14,
+					10
+				],
+				"riot_a": [
+					83,
+					26,
+					3,
+					3
+				],
+				"riot_b": [
+					83,
+					38,
+					3,
+					3
+				]
+			}
+		}
+	},
+	"modes": [
+		"solo",
+		"coop",
+		"versus"
+	],
+	"sides": [
+		{
+			"id": "visit",
+			"name": "Father Ferrer's Visit",
+			"about": "The Roman College's inspector, his lay brothers and the Prince-Bishop's musketeers, with Meister Hollweg's guild on its barges."
+		},
+		{
+			"id": "machine",
+			"name": "The Machine",
+			"about": "Nuremberg's masters. Their gear ground has crept down the Regnitz valley to Bamberg's south gate."
+		}
+	],
+	"teams": [
+		{
+			"id": "party",
+			"side": "visit",
+			"faction": "crown",
+			"colour": 4,
+			"start": "none",
+			"camera": "town",
+			"gold": 0,
+			"powder": 300,
+			"control": {
+				"solo": "p1",
+				"coop": "p1",
+				"versus": "p1"
+			}
+		},
+		{
+			"id": "guild",
+			"side": "visit",
+			"faction": "clockwork",
+			"colour": 0,
+			"start": "standard",
+			"hall": [
+				92,
+				22
+			],
+			"hall_tag": "honest",
+			"camera": "yard",
+			"gold": 300,
+			"control": {
+				"solo": "script",
+				"coop": "p2",
+				"versus": "script"
+			},
+			"roster": {
+				"allow": [
+					"clocktower",
+					"cog_press",
+					"mainspring",
+					"regulator",
+					"movement_works",
+					"winder",
+					"clock_soldier",
+					"springer",
+					"netter",
+					"escapement",
+					"heavy_works",
+					"pendulum"
+				],
+				"new": [
+					"heavy_works",
+					"pendulum"
+				]
+			}
+		},
+		{
+			"id": "works",
+			"side": "visit",
+			"faction": "clockwork",
+			"colour": 6,
+			"start": "none",
+			"camera": "yard",
+			"control": {
+				"solo": "script",
+				"coop": "script",
+				"versus": "script"
+			}
+		},
+		{
+			"id": "machine",
+			"side": "machine",
+			"faction": "clockwork",
+			"colour": 1,
+			"start": "none",
+			"camera": "meadow",
+			"gold": 0,
+			"roster": {
+				"deny": [
+					"cog_press",
+					"mainspring",
+					"cuckoo_house",
+					"cuckoo",
+					"great_winder",
+					"brass_serpent",
+					"serpent_gear_s",
+					"serpent_gear_b",
+					"ballista"
+				]
+			},
+			"control": {
+				"solo": "script",
+				"coop": "script",
+				"versus": "p2"
+			}
+		}
+	],
+	"areas": {
+		"ws_1": [
+			74,
+			12,
+			8,
+			4
+		],
+		"ws_2": [
+			74,
+			17,
+			8,
+			4
+		],
+		"ws_3": [
+			74,
+			22,
+			8,
+			4
+		],
+		"ws_4": [
+			74,
+			27,
+			8,
+			4
+		],
+		"ws_5": [
+			74,
+			32,
+			8,
+			4
+		],
+		"ws_6": [
+			74,
+			37,
+			8,
+			4
+		],
+		"w_a": [
+			77,
+			5,
+			3,
+			3
+		],
+		"w_b": [
+			63,
+			5,
+			3,
+			3
+		],
+		"w_c": [
+			66,
+			24,
+			3,
+			3
+		],
+		"w_d": [
+			62,
+			40,
+			3,
+			2
+		],
+		"w_e": [
+			48,
+			40,
+			2,
+			2
+		],
+		"bank": [
+			45,
+			44,
+			7,
+			5
+		],
+		"mesh_at": [
+			48,
+			46,
+			2,
+			2
+		],
+		"bank_watch": [
+			40,
+			38,
+			16,
+			14
+		],
+		"riot_a": [
+			61,
+			45,
+			3,
+			2
+		],
+		"riot_b": [
+			73,
+			46,
+			3,
+			3
+		],
+		"town": [
+			48,
+			3,
+			12,
+			6
+		],
+		"yard": [
+			85,
+			12,
+			18,
+			30
+		],
+		"cabin": [
+			82,
+			9,
+			3,
+			3
+		],
+		"quay": [
+			82,
+			12,
+			3,
+			30
+		],
+		"w_start": [
+			80,
+			18,
+			2,
+			2
+		],
+		"shift": [
+			78,
+			32,
+			4,
+			4
+		],
+		"lower_bridge": [
+			64,
+			45,
+			10,
+			4
+		],
+		"quay_s": [
+			82,
+			47,
+			6,
+			4
+		],
+		"gap": [
+			84,
+			52,
+			6,
+			4
+		],
+		"gap_post": [
+			76,
+			43,
+			20,
+			10
+		],
+		"inside_s": [
+			84,
+			48,
+			6,
+			4
+		],
+		"upper_bridge": [
+			76,
+			4,
+			4,
+			4
+		],
+		"meadow_ground": [
+			66,
+			58,
+			38,
+			12
+		],
+		"meadow": [
+			78,
+			63,
+			16,
+			6
+		],
+		"gate_post": [
+			83,
+			48,
+			8,
+			3
+		],
+		"link_w": [
+			74,
+			62,
+			2,
+			2
+		],
+		"link_e": [
+			98,
+			62,
+			2,
+			2
+		],
+		"link_s": [
+			80,
+			68,
+			2,
+			2
+		]
+	},
+	"counters": {
+		"inspected": {
+			"start": 0,
+			"of": 6
+		},
+		"riot": {
+			"start": 0
+		},
+		"lost_to_machine": {
+			"start": 0
+		},
+		"dark": {
+			"start": 0
+		},
+		"turning": {
+			"start": 0
+		},
+		"spotted": {
+			"start": 0
+		}
+	},
+	"exits": [
+		{
+			"area": "meadow_ground",
+			"tag": "rioters",
+			"counter": "lost_to_machine",
+			"after": "riot"
+		}
+	],
+	"units": [
+		{
+			"team": "party",
+			"kind": "missionary",
+			"as": "ferrer_visit",
+			"count": 1,
+			"at": "town",
+			"tag": "ferrer",
+			"tags": [
+				"shadow"
+			]
+		},
+		{
+			"team": "party",
+			"kind": "missionary",
+			"as": "lay_brother",
+			"count": 2,
+			"at": "town",
+			"tag": "brothers",
+			"tags": [
+				"shadow"
+			],
+			"fixed": true
+		},
+		{
+			"team": "party",
+			"kind": "musketeer",
+			"count": 7,
+			"at": "town",
+			"tag": "escort",
+			"tags": [
+				"shadow"
+			],
+			"fixed": true
+		},
+		{
+			"team": "party",
+			"kind": "musketeer",
+			"count": 4,
+			"at": "gate_post",
+			"tag": "gap_men",
+			"order": "hold",
+			"fixed": true
+		},
+		{
+			"team": "party",
+			"kind": "musketeer",
+			"count": 3,
+			"at": "upper_bridge",
+			"tag": "gate_men",
+			"order": "hold",
+			"fixed": true
+		},
+		{
+			"team": "guild",
+			"kind": "missionary",
+			"as": "hollweg",
+			"count": 1,
+			"at": [
+				82,
+				6
+			],
+			"tag": "hollweg"
+		},
+		{
+			"team": "guild",
+			"kind": "labourer",
+			"as": "jakob",
+			"count": 1,
+			"at": [
+				83,
+				30
+			],
+			"tag": "jakob",
+			"if": {
+				"version": [
+					"jakob_pattern",
+					"jakob_people"
+				]
+			}
+		},
+		{
+			"team": "guild",
+			"kind": "labourer",
+			"as": "citizen",
+			"name": "Greta Lanz",
+			"count": 1,
+			"at": [
+				84,
+				34
+			],
+			"tag": "greta",
+			"if": {
+				"version": "lost_people"
+			}
+		},
+		{
+			"team": "guild",
+			"kind": "labourer",
+			"as": "citizen",
+			"count": 4,
+			"at": "yard",
+			"tag": "nurembergers",
+			"if": {
+				"version": [
+					"jakob_people",
+					"lost_people"
+				]
+			}
+		},
+		{
+			"team": "guild",
+			"kind": "clock_soldier",
+			"count": 4,
+			"at": "cabin",
+			"tag": "g_guard"
+		},
+		{
+			"team": "guild",
+			"kind": "clock_soldier",
+			"count": 2,
+			"at": [
+				84,
+				42
+			],
+			"tag": "g_line",
+			"order": "hold"
+		},
+		{
+			"team": "guild",
+			"kind": "springer",
+			"count": 2,
+			"at": [
+				84,
+				42
+			],
+			"tag": "g_line",
+			"order": "hold"
+		},
+		{
+			"team": "guild",
+			"kind": "pendulum",
+			"count": 1,
+			"at": [
+				87,
+				42
+			],
+			"tag": "g_pendulum",
+			"order": "hold"
+		},
+		{
+			"team": "works",
+			"kind": "winder",
+			"count": 2,
+			"at": "ws_2",
+			"tag": "pair",
+			"order": "hold",
+			"fixed": true
+		},
+		{
+			"team": "works",
+			"kind": "clock_soldier",
+			"count": 1,
+			"at": "ws_2",
+			"tag": "pair",
+			"order": "hold",
+			"fixed": true
+		},
+		{
+			"team": "machine",
+			"kind": "clock_soldier",
+			"count": 4,
+			"at": "meadow",
+			"tag": "m_guard",
+			"order": "hold",
+			"if": {
+				"not": {
+					"playing": "machine"
+				}
+			}
+		},
+		{
+			"team": "machine",
+			"kind": "clock_soldier",
+			"count": 6,
+			"at": "meadow",
+			"tag": "m_start",
+			"if": {
+				"playing": "machine"
+			}
+		},
+		{
+			"team": "machine",
+			"kind": "springer",
+			"count": 2,
+			"at": "meadow",
+			"tag": "m_start",
+			"if": {
+				"playing": "machine"
+			}
+		},
+		{
+			"team": "machine",
+			"kind": "winder",
+			"count": 3,
+			"at": "meadow",
+			"tag": "m_start",
+			"if": {
+				"playing": "machine"
+			}
+		}
+	],
+	"buildings": [
+		{
+			"team": "machine",
+			"kind": "clocktower",
+			"at": [
+				86,
+				64
+			],
+			"tag": "seed_meadow"
+		},
+		{
+			"team": "machine",
+			"kind": "regulator",
+			"at": "link_w",
+			"tag": "links"
+		},
+		{
+			"team": "machine",
+			"kind": "regulator",
+			"at": "link_e",
+			"tag": "links"
+		},
+		{
+			"team": "machine",
+			"kind": "regulator",
+			"at": "link_s",
+			"tag": "links"
+		},
+		{
+			"team": "machine",
+			"kind": "movement_works",
+			"at": [
+				94,
+				65
+			],
+			"tag": "m_works",
+			"if": {
+				"playing": "machine"
+			}
+		},
+		{
+			"team": "guild",
+			"kind": "movement_works",
+			"at": [
+				75,
+				12
+			],
+			"tag": "shop_1",
+			"tags": [
+				"shops"
+			]
+		},
+		{
+			"team": "guild",
+			"kind": "escapement",
+			"at": [
+				75,
+				17
+			],
+			"tag": "shop_2",
+			"tags": [
+				"shops"
+			]
+		},
+		{
+			"team": "guild",
+			"kind": "cog_press",
+			"at": [
+				75,
+				22
+			],
+			"tag": "shop_3",
+			"tags": [
+				"shops"
+			]
+		},
+		{
+			"team": "guild",
+			"kind": "mainspring",
+			"at": [
+				75,
+				27
+			],
+			"tag": "shop_4",
+			"tags": [
+				"shops"
+			]
+		},
+		{
+			"team": "guild",
+			"kind": "cog_press",
+			"at": [
+				75,
+				32
+			],
+			"tag": "shop_5",
+			"tags": [
+				"shops"
+			]
+		},
+		{
+			"team": "guild",
+			"kind": "heavy_works",
+			"at": [
+				75,
+				37
+			],
+			"tag": "shop_6",
+			"tags": [
+				"shops"
+			]
+		}
+	],
+	"objectives": [
+		{
+			"id": "inspect",
+			"side": "visit",
+			"primary": true,
+			"kind": "manual",
+			"text": "Inspect the six barges: {inspected} of 6. Take Father Ferrer aboard each and keep him there a few seconds. A barge holds him and three more."
+		},
+		{
+			"id": "dusk",
+			"side": "visit",
+			"primary": false,
+			"kind": "countdown",
+			"clock": "dusk",
+			"text": "The guild ties up at dusk: {clock:dusk}."
+		},
+		{
+			"id": "jakob_bin",
+			"side": "visit",
+			"primary": true,
+			"kind": "manual",
+			"hidden": true,
+			"text": "Jakob wants a word with the Father, away from his master."
+		},
+		{
+			"id": "greta_bin",
+			"side": "visit",
+			"primary": true,
+			"kind": "manual",
+			"hidden": true,
+			"text": "Greta Lanz, a clockmaker's widow from Nuremberg, wants a word with the Father."
+		},
+		{
+			"id": "log",
+			"side": "visit",
+			"primary": true,
+			"kind": "reach",
+			"area": "cabin",
+			"tag": "ferrer",
+			"secs": 6,
+			"hidden": true,
+			"text": "Read Jakob's old log in Hollweg's cabin, on the quay's north end."
+		},
+		{
+			"id": "ferrer",
+			"side": "visit",
+			"primary": true,
+			"kind": "protect",
+			"tag": "ferrer",
+			"text": "Father Ferrer must live."
+		},
+		{
+			"id": "hollweg",
+			"side": "visit",
+			"primary": true,
+			"kind": "protect",
+			"tag": "hollweg",
+			"text": "Meister Hollweg must live."
+		},
+		{
+			"id": "jakob",
+			"side": "visit",
+			"primary": false,
+			"kind": "protect",
+			"tag": "jakob",
+			"hidden": true,
+			"text": "Jakob must live."
+		},
+		{
+			"id": "follow",
+			"side": "visit",
+			"primary": true,
+			"kind": "manual",
+			"hidden": true,
+			"text": "Follow the night Winder along the banks. Keep it within 8 tiles, and never closer than 3, or it turns back."
+		},
+		{
+			"id": "dawn",
+			"side": "visit",
+			"primary": false,
+			"kind": "countdown",
+			"clock": "dawn",
+			"hidden": true,
+			"text": "Dawn in {clock:dawn}."
+		},
+		{
+			"id": "watch",
+			"side": "visit",
+			"primary": true,
+			"kind": "manual",
+			"hidden": true,
+			"text": "Watch from the quay: bring the Father near where the Winder stopped."
+		},
+		{
+			"id": "riot",
+			"side": "visit",
+			"primary": false,
+			"kind": "manual",
+			"hidden": true,
+			"text": "Stop the broken automata before they go out of the south gate to the machine's ground. Lost to the machine: {lost_to_machine}."
+		},
+		{
+			"id": "gather",
+			"side": "visit",
+			"primary": false,
+			"kind": "countdown",
+			"clock": "gather",
+			"hidden": true,
+			"text": "The broken ones march in {clock:gather}: down the quay to the south gate. Hold the gate."
+		},
+		{
+			"id": "m_take",
+			"side": "machine",
+			"primary": true,
+			"kind": "manual",
+			"text": "Kill Father Ferrer, or bring 6 of the guild's broken automata out of the south gate to your ground: {lost_to_machine} of 6. They wake at night."
+		}
+	],
+	"triggers": [
+		{
+			"id": "setup",
+			"when": {
+				"time": 0.5
+			},
+			"do": [
+				{
+					"spare": {
+						"tag": "pair",
+						"on": true
+					}
+				},
+				{
+					"spare": {
+						"tag": "shops",
+						"on": true
+					}
+				},
+				{
+					"spare": {
+						"tag": "nurembergers",
+						"on": true
+					}
+				},
+				{
+					"spare": {
+						"tag": "greta",
+						"on": true
+					}
+				}
+			]
+		},
+		{
+			"id": "spare_meadow",
+			"when": {
+				"all": [
+					{
+						"time": 0.5
+					},
+					{
+						"not": {
+							"playing": "machine"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"spare": {
+						"tag": "seed_meadow",
+						"on": true
+					}
+				},
+				{
+					"spare": {
+						"tag": "links",
+						"on": true
+					}
+				}
+			]
+		},
+		{
+			"id": "intro",
+			"when": {
+				"all": [
+					{
+						"time": 1.5
+					},
+					{
+						"playing": "visit"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"f_1",
+						"h_1",
+						"b_tip1"
+					]
+				},
+				{
+					"ping": {
+						"area": "upper_bridge"
+					}
+				},
+				{
+					"ping": {
+						"area": "ws_1"
+					}
+				},
+				{
+					"order": {
+						"tag": "hollweg",
+						"do": "follow",
+						"leader": "ferrer",
+						"within": 3
+					}
+				}
+			]
+		},
+		{
+			"id": "intro_people",
+			"when": {
+				"all": [
+					{
+						"fired": "intro"
+					},
+					{
+						"version": [
+							"jakob_people",
+							"lost_people"
+						]
+					}
+				]
+			},
+			"delay": 14,
+			"do": [
+				{
+					"say": [
+						"f_people0"
+					]
+				}
+			]
+		},
+		{
+			"id": "intro_m",
+			"when": {
+				"all": [
+					{
+						"time": 1.5
+					},
+					{
+						"playing": "machine"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"m_intro",
+						"m_tip"
+					]
+				},
+				{
+					"give": {
+						"team": "machine",
+						"gold": 400,
+						"tension": 150
+					}
+				},
+				{
+					"ping": {
+						"area": "gap"
+					}
+				}
+			]
+		},
+		{
+			"id": "dusk_clock",
+			"when": {
+				"time": 1
+			},
+			"do": [
+				{
+					"clock": {
+						"name": "dusk",
+						"secs": 540
+					}
+				}
+			]
+		},
+		{
+			"id": "tip_pend",
+			"when": {
+				"fired": "intro"
+			},
+			"delay": 30,
+			"do": [
+				{
+					"say": [
+						"h_heavy"
+					]
+				},
+				{
+					"ping": {
+						"tag": "g_pendulum"
+					}
+				}
+			]
+		},
+		{
+			"id": "ws_1",
+			"when": {
+				"all": [
+					{
+						"stay": {
+							"tag": "ferrer",
+							"area": "ws_1",
+							"secs": 10
+						}
+					},
+					{
+						"not": {
+							"count": {
+								"team": "party",
+								"area": "ws_1",
+								"at_least": 5
+							}
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"counter": {
+						"name": "inspected",
+						"add": 1
+					}
+				},
+				{
+					"say": [
+						"f_ws1"
+					]
+				}
+			]
+		},
+		{
+			"id": "crowd_1",
+			"when": {
+				"all": [
+					{
+						"count": {
+							"team": "party",
+							"area": "ws_1",
+							"at_least": 5
+						}
+					},
+					{
+						"not": {
+							"fired": "ws_1"
+						}
+					},
+					{
+						"playing": "visit"
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 20,
+			"times": 2,
+			"do": [
+				{
+					"say": [
+						"b_crowd"
+					]
+				},
+				{
+					"ping": {
+						"area": "ws_1"
+					}
+				}
+			]
+		},
+		{
+			"id": "ws_2",
+			"when": {
+				"all": [
+					{
+						"stay": {
+							"tag": "ferrer",
+							"area": "ws_2",
+							"secs": 10
+						}
+					},
+					{
+						"not": {
+							"count": {
+								"team": "party",
+								"area": "ws_2",
+								"at_least": 5
+							}
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"counter": {
+						"name": "inspected",
+						"add": 1
+					}
+				},
+				{
+					"say": [
+						"f_wind",
+						"h_wind",
+						"f_wind2"
+					]
+				}
+			]
+		},
+		{
+			"id": "crowd_2",
+			"when": {
+				"all": [
+					{
+						"count": {
+							"team": "party",
+							"area": "ws_2",
+							"at_least": 5
+						}
+					},
+					{
+						"not": {
+							"fired": "ws_2"
+						}
+					},
+					{
+						"playing": "visit"
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 20,
+			"times": 2,
+			"do": [
+				{
+					"say": [
+						"b_crowd"
+					]
+				},
+				{
+					"ping": {
+						"area": "ws_2"
+					}
+				}
+			]
+		},
+		{
+			"id": "ws_3",
+			"when": {
+				"all": [
+					{
+						"stay": {
+							"tag": "ferrer",
+							"area": "ws_3",
+							"secs": 10
+						}
+					},
+					{
+						"not": {
+							"count": {
+								"team": "party",
+								"area": "ws_3",
+								"at_least": 5
+							}
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"counter": {
+						"name": "inspected",
+						"add": 1
+					}
+				},
+				{
+					"say": [
+						"f_ws3"
+					]
+				}
+			]
+		},
+		{
+			"id": "crowd_3",
+			"when": {
+				"all": [
+					{
+						"count": {
+							"team": "party",
+							"area": "ws_3",
+							"at_least": 5
+						}
+					},
+					{
+						"not": {
+							"fired": "ws_3"
+						}
+					},
+					{
+						"playing": "visit"
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 20,
+			"times": 2,
+			"do": [
+				{
+					"say": [
+						"b_crowd"
+					]
+				},
+				{
+					"ping": {
+						"area": "ws_3"
+					}
+				}
+			]
+		},
+		{
+			"id": "ws_4",
+			"when": {
+				"all": [
+					{
+						"stay": {
+							"tag": "ferrer",
+							"area": "ws_4",
+							"secs": 10
+						}
+					},
+					{
+						"not": {
+							"count": {
+								"team": "party",
+								"area": "ws_4",
+								"at_least": 5
+							}
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"counter": {
+						"name": "inspected",
+						"add": 1
+					}
+				},
+				{
+					"say": [
+						"f_ws4"
+					]
+				}
+			]
+		},
+		{
+			"id": "crowd_4",
+			"when": {
+				"all": [
+					{
+						"count": {
+							"team": "party",
+							"area": "ws_4",
+							"at_least": 5
+						}
+					},
+					{
+						"not": {
+							"fired": "ws_4"
+						}
+					},
+					{
+						"playing": "visit"
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 20,
+			"times": 2,
+			"do": [
+				{
+					"say": [
+						"b_crowd"
+					]
+				},
+				{
+					"ping": {
+						"area": "ws_4"
+					}
+				}
+			]
+		},
+		{
+			"id": "ws_5",
+			"when": {
+				"all": [
+					{
+						"stay": {
+							"tag": "ferrer",
+							"area": "ws_5",
+							"secs": 10
+						}
+					},
+					{
+						"not": {
+							"count": {
+								"team": "party",
+								"area": "ws_5",
+								"at_least": 5
+							}
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"counter": {
+						"name": "inspected",
+						"add": 1
+					}
+				},
+				{
+					"say": [
+						"f_print",
+						"h_print"
+					]
+				}
+			]
+		},
+		{
+			"id": "crowd_5",
+			"when": {
+				"all": [
+					{
+						"count": {
+							"team": "party",
+							"area": "ws_5",
+							"at_least": 5
+						}
+					},
+					{
+						"not": {
+							"fired": "ws_5"
+						}
+					},
+					{
+						"playing": "visit"
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 20,
+			"times": 2,
+			"do": [
+				{
+					"say": [
+						"b_crowd"
+					]
+				},
+				{
+					"ping": {
+						"area": "ws_5"
+					}
+				}
+			]
+		},
+		{
+			"id": "ws_6",
+			"when": {
+				"all": [
+					{
+						"stay": {
+							"tag": "ferrer",
+							"area": "ws_6",
+							"secs": 10
+						}
+					},
+					{
+						"not": {
+							"count": {
+								"team": "party",
+								"area": "ws_6",
+								"at_least": 5
+							}
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"counter": {
+						"name": "inspected",
+						"add": 1
+					}
+				},
+				{
+					"say": [
+						"f_ws6"
+					]
+				}
+			]
+		},
+		{
+			"id": "crowd_6",
+			"when": {
+				"all": [
+					{
+						"count": {
+							"team": "party",
+							"area": "ws_6",
+							"at_least": 5
+						}
+					},
+					{
+						"not": {
+							"fired": "ws_6"
+						}
+					},
+					{
+						"playing": "visit"
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 20,
+			"times": 2,
+			"do": [
+				{
+					"say": [
+						"b_crowd"
+					]
+				},
+				{
+					"ping": {
+						"area": "ws_6"
+					}
+				}
+			]
+		},
+		{
+			"id": "print_type",
+			"when": {
+				"all": [
+					{
+						"fired": "ws_5"
+					},
+					{
+						"any": [
+							{
+								"past": {
+									"a01_presses.printer": "taken"
+								}
+							},
+							{
+								"past": {
+									"a01_presses.lyon": "calm"
+								}
+							},
+							{
+								"past": {
+									"a01_presses.lyon": "sullen"
+								}
+							},
+							{
+								"past": {
+									"a01_presses.lyon": "risen"
+								}
+							}
+						]
+					}
+				]
+			},
+			"delay": 8,
+			"do": [
+				{
+					"say": [
+						"f_type"
+					]
+				}
+			]
+		},
+		{
+			"id": "print_plain",
+			"when": {
+				"all": [
+					{
+						"fired": "ws_5"
+					},
+					{
+						"not": {
+							"any": [
+								{
+									"past": {
+										"a01_presses.printer": "taken"
+									}
+								},
+								{
+									"past": {
+										"a01_presses.lyon": "calm"
+									}
+								},
+								{
+									"past": {
+										"a01_presses.lyon": "sullen"
+									}
+								},
+								{
+									"past": {
+										"a01_presses.lyon": "risen"
+									}
+								}
+							]
+						}
+					}
+				]
+			},
+			"delay": 8,
+			"do": [
+				{
+					"say": [
+						"f_type_no"
+					]
+				}
+			]
+		},
+		{
+			"id": "called_away",
+			"when": {
+				"all": [
+					{
+						"counter": {
+							"name": "inspected",
+							"at_least": 3
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"order": {
+						"tag": "hollweg",
+						"do": "move",
+						"to": "cabin"
+					}
+				}
+			]
+		},
+		{
+			"id": "call_j",
+			"when": {
+				"all": [
+					{
+						"fired": "called_away"
+					},
+					{
+						"version": [
+							"jakob_pattern",
+							"jakob_people"
+						]
+					},
+					{
+						"not": {
+							"dead": "jakob"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"j_call"
+					]
+				}
+			]
+		},
+		{
+			"id": "call_n",
+			"when": {
+				"all": [
+					{
+						"fired": "called_away"
+					},
+					{
+						"any": [
+							{
+								"version": [
+									"lost_pattern",
+									"lost_people"
+								]
+							},
+							{
+								"dead": "jakob"
+							}
+						]
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_call"
+					]
+				}
+			]
+		},
+		{
+			"id": "jakob_comes",
+			"when": {
+				"all": [
+					{
+						"fired": "called_away"
+					},
+					{
+						"version": [
+							"jakob_pattern",
+							"jakob_people"
+						]
+					},
+					{
+						"not": {
+							"dead": "jakob"
+						}
+					}
+				]
+			},
+			"delay": 4,
+			"do": [
+				{
+					"objective": {
+						"id": "jakob_bin",
+						"set": "active"
+					}
+				},
+				{
+					"say": [
+						"j_word"
+					]
+				},
+				{
+					"order": {
+						"tag": "jakob",
+						"do": "follow",
+						"leader": "ferrer",
+						"within": 1
+					}
+				},
+				{
+					"ping": {
+						"tag": "jakob"
+					}
+				}
+			]
+		},
+		{
+			"id": "jakob_obj",
+			"when": {
+				"all": [
+					{
+						"time": 0.5
+					},
+					{
+						"version": [
+							"jakob_pattern",
+							"jakob_people"
+						]
+					},
+					{
+						"playing": "visit"
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "jakob",
+						"set": "active"
+					}
+				}
+			]
+		},
+		{
+			"id": "jakob_told",
+			"when": {
+				"all": [
+					{
+						"fired": "jakob_comes"
+					},
+					{
+						"near": {
+							"tag": "jakob",
+							"to": "ferrer",
+							"within": 2
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"j_bin",
+						"f_bin",
+						"j_bin2"
+					]
+				},
+				{
+					"objective": {
+						"id": "jakob_bin",
+						"set": "done"
+					}
+				},
+				{
+					"flag": {
+						"stopworks": "found"
+					}
+				},
+				{
+					"order": {
+						"tag": "jakob",
+						"do": "move",
+						"to": "cabin"
+					}
+				}
+			]
+		},
+		{
+			"id": "jakob_gone_p1",
+			"when": {
+				"all": [
+					{
+						"fired": "called_away"
+					},
+					{
+						"version": [
+							"jakob_pattern",
+							"jakob_people"
+						]
+					},
+					{
+						"dead": "jakob"
+					},
+					{
+						"not": {
+							"fired": "jakob_told"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "jakob_bin",
+						"set": "hidden"
+					}
+				}
+			]
+		},
+		{
+			"id": "greta_comes",
+			"when": {
+				"all": [
+					{
+						"fired": "called_away"
+					},
+					{
+						"version": "lost_people"
+					},
+					{
+						"not": {
+							"dead": "greta"
+						}
+					}
+				]
+			},
+			"delay": 4,
+			"do": [
+				{
+					"objective": {
+						"id": "greta_bin",
+						"set": "active"
+					}
+				},
+				{
+					"say": [
+						"g_word"
+					]
+				},
+				{
+					"order": {
+						"tag": "greta",
+						"do": "follow",
+						"leader": "ferrer",
+						"within": 1
+					}
+				},
+				{
+					"ping": {
+						"tag": "greta"
+					}
+				}
+			]
+		},
+		{
+			"id": "greta_told",
+			"when": {
+				"all": [
+					{
+						"fired": "greta_comes"
+					},
+					{
+						"near": {
+							"tag": "greta",
+							"to": "ferrer",
+							"within": 2
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"g_bin",
+						"f_gbin",
+						"g_bin2"
+					]
+				},
+				{
+					"objective": {
+						"id": "greta_bin",
+						"set": "done"
+					}
+				},
+				{
+					"flag": {
+						"stopworks": "found"
+					}
+				},
+				{
+					"order": {
+						"tag": "greta",
+						"do": "move",
+						"to": "yard"
+					}
+				}
+			]
+		},
+		{
+			"id": "greta_gone",
+			"when": {
+				"all": [
+					{
+						"fired": "called_away"
+					},
+					{
+						"version": "lost_people"
+					},
+					{
+						"dead": "greta"
+					},
+					{
+						"not": {
+							"fired": "greta_told"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "greta_bin",
+						"set": "hidden"
+					}
+				}
+			]
+		},
+		{
+			"id": "log_obj",
+			"when": {
+				"all": [
+					{
+						"counter": {
+							"name": "inspected",
+							"at_least": 6
+						}
+					},
+					{
+						"any": [
+							{
+								"version": "lost_pattern"
+							},
+							{
+								"fired": "jakob_gone_p1"
+							},
+							{
+								"fired": "greta_gone"
+							}
+						]
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "log",
+						"set": "active"
+					}
+				},
+				{
+					"say": [
+						"f_log0"
+					]
+				},
+				{
+					"ping": {
+						"area": "cabin"
+					}
+				}
+			]
+		},
+		{
+			"id": "log_read",
+			"when": {
+				"done": "log"
+			},
+			"do": [
+				{
+					"say": [
+						"f_log",
+						"f_log2",
+						"h_log"
+					]
+				},
+				{
+					"flag": {
+						"stopworks": "logged"
+					}
+				}
+			]
+		},
+		{
+			"id": "inspected_all",
+			"when": {
+				"counter": {
+					"name": "inspected",
+					"at_least": 6
+				}
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "inspect",
+						"set": "done"
+					}
+				}
+			]
+		},
+		{
+			"id": "dusk_out",
+			"when": {
+				"all": [
+					{
+						"clock_out": "dusk"
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_dusk"
+					]
+				},
+				{
+					"objective": {
+						"id": "inspect",
+						"set": "failed"
+					}
+				},
+				{
+					"objective": {
+						"id": "m_take",
+						"set": "done"
+					}
+				}
+			]
+		},
+		{
+			"id": "dusk_warn",
+			"when": {
+				"all": [
+					{
+						"clock_left": {
+							"name": "dusk",
+							"below": 90
+						}
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"playing": "visit"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"h_dusk"
+					]
+				}
+			]
+		},
+		{
+			"id": "part2",
+			"when": {
+				"all": [
+					{
+						"fired": "inspected_all"
+					},
+					{
+						"any": [
+							{
+								"fired": "jakob_told"
+							},
+							{
+								"fired": "greta_told"
+							},
+							{
+								"fired": "log_read"
+							}
+						]
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"delay": 6,
+			"do": [
+				{
+					"clock": {
+						"name": "dusk",
+						"stop": true
+					}
+				},
+				{
+					"objective": {
+						"id": "inspect",
+						"set": "hidden"
+					}
+				},
+				{
+					"objective": {
+						"id": "dusk",
+						"set": "hidden"
+					}
+				},
+				{
+					"objective": {
+						"id": "jakob_bin",
+						"set": "hidden"
+					}
+				},
+				{
+					"objective": {
+						"id": "greta_bin",
+						"set": "hidden"
+					}
+				},
+				{
+					"objective": {
+						"id": "log",
+						"set": "hidden"
+					}
+				},
+				{
+					"light": {
+						"to": "dusk",
+						"secs": 20
+					}
+				},
+				{
+					"order": {
+						"tag": "hollweg",
+						"do": "move",
+						"to": "cabin"
+					}
+				},
+				{
+					"order": {
+						"tag": "jakob",
+						"do": "move",
+						"to": "cabin"
+					}
+				},
+				{
+					"say": [
+						"h_night",
+						"f_night"
+					]
+				}
+			]
+		},
+		{
+			"id": "night",
+			"when": {
+				"fired": "part2"
+			},
+			"delay": 20,
+			"do": [
+				{
+					"light": {
+						"to": "night",
+						"secs": 20
+					}
+				},
+				{
+					"build": {
+						"team": "works",
+						"kind": "regulator",
+						"at": "mesh_at",
+						"tag": "mesh",
+						"name": "Gear ground"
+					}
+				},
+				{
+					"spawn": {
+						"team": "works",
+						"kind": "clock_soldier",
+						"count": 4,
+						"at": "bank",
+						"tag": "broken",
+						"tags": [
+							"wave_1"
+						],
+						"order": "hold",
+						"fixed": true,
+						"if": {
+							"difficulty": "easy"
+						}
+					}
+				},
+				{
+					"spawn": {
+						"team": "works",
+						"kind": "springer",
+						"count": 1,
+						"at": "bank",
+						"tag": "broken",
+						"tags": [
+							"wave_2"
+						],
+						"order": "hold",
+						"fixed": true,
+						"if": {
+							"difficulty": "easy"
+						}
+					}
+				},
+				{
+					"spawn": {
+						"team": "works",
+						"kind": "winder",
+						"count": 2,
+						"at": "bank",
+						"tag": "broken",
+						"tags": [
+							"wave_2"
+						],
+						"order": "hold",
+						"fixed": true,
+						"if": {
+							"difficulty": "easy"
+						}
+					}
+				},
+				{
+					"spawn": {
+						"team": "works",
+						"kind": "clock_soldier",
+						"count": 6,
+						"at": "bank",
+						"tag": "broken",
+						"tags": [
+							"wave_1"
+						],
+						"order": "hold",
+						"fixed": true,
+						"if": {
+							"difficulty": "normal"
+						}
+					}
+				},
+				{
+					"spawn": {
+						"team": "works",
+						"kind": "springer",
+						"count": 2,
+						"at": "bank",
+						"tag": "broken",
+						"tags": [
+							"wave_2"
+						],
+						"order": "hold",
+						"fixed": true,
+						"if": {
+							"difficulty": "normal"
+						}
+					}
+				},
+				{
+					"spawn": {
+						"team": "works",
+						"kind": "winder",
+						"count": 2,
+						"at": "bank",
+						"tag": "broken",
+						"tags": [
+							"wave_2"
+						],
+						"order": "hold",
+						"fixed": true,
+						"if": {
+							"difficulty": "normal"
+						}
+					}
+				},
+				{
+					"spawn": {
+						"team": "works",
+						"kind": "clock_soldier",
+						"count": 8,
+						"at": "bank",
+						"tag": "broken",
+						"tags": [
+							"wave_1"
+						],
+						"order": "hold",
+						"fixed": true,
+						"if": {
+							"difficulty": "hard"
+						}
+					}
+				},
+				{
+					"spawn": {
+						"team": "works",
+						"kind": "springer",
+						"count": 2,
+						"at": "bank",
+						"tag": "broken",
+						"tags": [
+							"wave_2"
+						],
+						"order": "hold",
+						"fixed": true,
+						"if": {
+							"difficulty": "hard"
+						}
+					}
+				},
+				{
+					"spawn": {
+						"team": "works",
+						"kind": "winder",
+						"count": 2,
+						"at": "bank",
+						"tag": "broken",
+						"tags": [
+							"wave_2"
+						],
+						"order": "hold",
+						"fixed": true,
+						"if": {
+							"difficulty": "hard"
+						}
+					}
+				},
+				{
+					"spawn": {
+						"team": "works",
+						"kind": "clock_soldier",
+						"count": 2,
+						"at": "shift",
+						"tag": "broken",
+						"tags": [
+							"shift",
+							"wave_3"
+						],
+						"order": "hold",
+						"fixed": true,
+						"if": {
+							"difficulty": "easy"
+						}
+					}
+				},
+				{
+					"spawn": {
+						"team": "works",
+						"kind": "springer",
+						"count": 1,
+						"at": "shift",
+						"tag": "broken",
+						"tags": [
+							"shift",
+							"wave_3"
+						],
+						"order": "hold",
+						"fixed": true,
+						"if": {
+							"difficulty": "easy"
+						}
+					}
+				},
+				{
+					"spawn": {
+						"team": "works",
+						"kind": "clock_soldier",
+						"count": 4,
+						"at": "shift",
+						"tag": "broken",
+						"tags": [
+							"shift",
+							"wave_3"
+						],
+						"order": "hold",
+						"fixed": true,
+						"if": {
+							"difficulty": "normal"
+						}
+					}
+				},
+				{
+					"spawn": {
+						"team": "works",
+						"kind": "springer",
+						"count": 1,
+						"at": "shift",
+						"tag": "broken",
+						"tags": [
+							"shift",
+							"wave_3"
+						],
+						"order": "hold",
+						"fixed": true,
+						"if": {
+							"difficulty": "normal"
+						}
+					}
+				},
+				{
+					"spawn": {
+						"team": "works",
+						"kind": "clock_soldier",
+						"count": 5,
+						"at": "shift",
+						"tag": "broken",
+						"tags": [
+							"shift",
+							"wave_3"
+						],
+						"order": "hold",
+						"fixed": true,
+						"if": {
+							"difficulty": "hard"
+						}
+					}
+				},
+				{
+					"spawn": {
+						"team": "works",
+						"kind": "springer",
+						"count": 2,
+						"at": "shift",
+						"tag": "broken",
+						"tags": [
+							"shift",
+							"wave_3"
+						],
+						"order": "hold",
+						"fixed": true,
+						"if": {
+							"difficulty": "hard"
+						}
+					}
+				},
+				{
+					"spawn": {
+						"team": "works",
+						"kind": "clock_soldier",
+						"count": 2,
+						"at": "bank",
+						"tag": "broken",
+						"tags": [
+							"salvaged",
+							"wave_2"
+						],
+						"order": "hold",
+						"fixed": true,
+						"if": {
+							"version": [
+								"jakob_people",
+								"lost_people"
+							]
+						}
+					}
+				},
+				{
+					"spawn": {
+						"team": "works",
+						"kind": "winder",
+						"count": 1,
+						"at": "w_start",
+						"tag": "night_winder",
+						"name": "The night Winder"
+					}
+				},
+				{
+					"objective": {
+						"id": "follow",
+						"set": "active"
+					}
+				},
+				{
+					"objective": {
+						"id": "dawn",
+						"set": "active"
+					}
+				},
+				{
+					"clock": {
+						"name": "dawn",
+						"secs": 420
+					}
+				},
+				{
+					"say": [
+						"b_night",
+						"f_follow",
+						"b_tip2"
+					]
+				},
+				{
+					"ping": {
+						"tag": "night_winder"
+					}
+				}
+			]
+		},
+		{
+			"id": "leg1",
+			"when": {
+				"fired": "night"
+			},
+			"delay": 8,
+			"do": [
+				{
+					"order": {
+						"tag": "night_winder",
+						"do": "route",
+						"route": [
+							"w_a",
+							"w_b"
+						],
+						"name": "leg1"
+					}
+				}
+			]
+		},
+		{
+			"id": "leg2",
+			"when": {
+				"all": [
+					{
+						"route_done": "leg1"
+					},
+					{
+						"counter": {
+							"name": "turning",
+							"below": 1
+						}
+					}
+				]
+			},
+			"delay": 10,
+			"do": [
+				{
+					"order": {
+						"tag": "night_winder",
+						"do": "route",
+						"route": [
+							"w_c",
+							"w_d"
+						],
+						"name": "leg2"
+					}
+				}
+			]
+		},
+		{
+			"id": "leg3",
+			"when": {
+				"all": [
+					{
+						"route_done": "leg2"
+					},
+					{
+						"counter": {
+							"name": "turning",
+							"below": 1
+						}
+					}
+				]
+			},
+			"delay": 10,
+			"do": [
+				{
+					"order": {
+						"tag": "night_winder",
+						"do": "route",
+						"route": [
+							"w_e",
+							"bank"
+						],
+						"name": "leg3"
+					}
+				}
+			]
+		},
+		{
+			"id": "spotted",
+			"when": {
+				"all": [
+					{
+						"fired": "leg1"
+					},
+					{
+						"not": {
+							"route_done": "leg3"
+						}
+					},
+					{
+						"counter": {
+							"name": "turning",
+							"below": 1
+						}
+					},
+					{
+						"near": {
+							"tag": "shadow",
+							"to": "night_winder",
+							"within": 3
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 1,
+			"do": [
+				{
+					"counter": {
+						"name": "turning",
+						"set": 1
+					}
+				},
+				{
+					"counter": {
+						"name": "spotted",
+						"add": 1
+					}
+				},
+				{
+					"order": {
+						"tag": "night_winder",
+						"do": "stop"
+					}
+				},
+				{
+					"say": [
+						"n_spotted"
+					]
+				},
+				{
+					"clock": {
+						"name": "resume",
+						"secs": 12
+					}
+				}
+			]
+		},
+		{
+			"id": "resume_1",
+			"when": {
+				"all": [
+					{
+						"counter": {
+							"name": "turning",
+							"at_least": 1
+						}
+					},
+					{
+						"clock_out": "resume"
+					},
+					{
+						"not": {
+							"route_done": "leg1"
+						}
+					},
+					{
+						"not": {
+							"near": {
+								"tag": "shadow",
+								"to": "night_winder",
+								"within": 4
+							}
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 1,
+			"do": [
+				{
+					"counter": {
+						"name": "turning",
+						"set": 0
+					}
+				},
+				{
+					"say": [
+						"n_resume"
+					]
+				},
+				{
+					"order": {
+						"tag": "night_winder",
+						"do": "route",
+						"route": [
+							"w_a",
+							"w_b"
+						],
+						"name": "leg1"
+					}
+				}
+			]
+		},
+		{
+			"id": "resume_2",
+			"when": {
+				"all": [
+					{
+						"counter": {
+							"name": "turning",
+							"at_least": 1
+						}
+					},
+					{
+						"clock_out": "resume"
+					},
+					{
+						"all": [
+							{
+								"route_done": "leg1"
+							},
+							{
+								"not": {
+									"route_done": "leg2"
+								}
+							}
+						]
+					},
+					{
+						"not": {
+							"near": {
+								"tag": "shadow",
+								"to": "night_winder",
+								"within": 4
+							}
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 1,
+			"do": [
+				{
+					"counter": {
+						"name": "turning",
+						"set": 0
+					}
+				},
+				{
+					"say": [
+						"n_resume"
+					]
+				},
+				{
+					"order": {
+						"tag": "night_winder",
+						"do": "route",
+						"route": [
+							"w_c",
+							"w_d"
+						],
+						"name": "leg2"
+					}
+				}
+			]
+		},
+		{
+			"id": "resume_3",
+			"when": {
+				"all": [
+					{
+						"counter": {
+							"name": "turning",
+							"at_least": 1
+						}
+					},
+					{
+						"clock_out": "resume"
+					},
+					{
+						"all": [
+							{
+								"route_done": "leg2"
+							},
+							{
+								"not": {
+									"route_done": "leg3"
+								}
+							}
+						]
+					},
+					{
+						"not": {
+							"near": {
+								"tag": "shadow",
+								"to": "night_winder",
+								"within": 4
+							}
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 1,
+			"do": [
+				{
+					"counter": {
+						"name": "turning",
+						"set": 0
+					}
+				},
+				{
+					"say": [
+						"n_resume"
+					]
+				},
+				{
+					"order": {
+						"tag": "night_winder",
+						"do": "route",
+						"route": [
+							"w_e",
+							"bank"
+						],
+						"name": "leg3"
+					}
+				}
+			]
+		},
+		{
+			"id": "dark",
+			"when": {
+				"all": [
+					{
+						"fired": "leg1"
+					},
+					{
+						"not": {
+							"route_done": "leg3"
+						}
+					},
+					{
+						"not": {
+							"near": {
+								"tag": "shadow",
+								"to": "night_winder",
+								"within": 8
+							}
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 1,
+			"do": [
+				{
+					"counter": {
+						"name": "dark",
+						"add": 1
+					}
+				}
+			]
+		},
+		{
+			"id": "lit",
+			"when": {
+				"all": [
+					{
+						"fired": "leg1"
+					},
+					{
+						"near": {
+							"tag": "shadow",
+							"to": "night_winder",
+							"within": 8
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 1,
+			"do": [
+				{
+					"counter": {
+						"name": "dark",
+						"set": 0
+					}
+				}
+			]
+		},
+		{
+			"id": "lost_it",
+			"when": {
+				"all": [
+					{
+						"counter": {
+							"name": "dark",
+							"at_least": 10
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 20,
+			"do": [
+				{
+					"say": [
+						"b_lost"
+					]
+				},
+				{
+					"ping": {
+						"tag": "night_winder"
+					}
+				}
+			]
+		},
+		{
+			"id": "over_bridge",
+			"when": {
+				"route_done": "leg1"
+			},
+			"do": [
+				{
+					"say": [
+						"b_bridge"
+					]
+				}
+			]
+		},
+		{
+			"id": "at_bank",
+			"when": {
+				"route_done": "leg3"
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "follow",
+						"set": "done"
+					}
+				},
+				{
+					"objective": {
+						"id": "watch",
+						"set": "active"
+					}
+				},
+				{
+					"ping": {
+						"area": "bank"
+					}
+				}
+			]
+		},
+		{
+			"id": "at_bank_t",
+			"when": {
+				"all": [
+					{
+						"fired": "at_bank"
+					},
+					{
+						"version": [
+							"jakob_pattern",
+							"lost_pattern"
+						]
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"b_bank"
+					]
+				}
+			]
+		},
+		{
+			"id": "at_bank_s",
+			"when": {
+				"all": [
+					{
+						"fired": "at_bank"
+					},
+					{
+						"version": [
+							"jakob_people",
+							"lost_people"
+						]
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"b_bank_s"
+					]
+				}
+			]
+		},
+		{
+			"id": "reveal",
+			"when": {
+				"all": [
+					{
+						"fired": "at_bank"
+					},
+					{
+						"any": [
+							{
+								"stay": {
+									"tag": "ferrer",
+									"area": "bank_watch",
+									"secs": 3
+								}
+							},
+							{
+								"near": {
+									"team": "party",
+									"to": "mesh",
+									"within": 4
+								}
+							}
+						]
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "watch",
+						"set": "done"
+					}
+				},
+				{
+					"ping": {
+						"tag": "mesh"
+					}
+				},
+				{
+					"clock": {
+						"name": "dawn",
+						"stop": true
+					}
+				},
+				{
+					"objective": {
+						"id": "dawn",
+						"set": "hidden"
+					}
+				},
+				{
+					"reveal": {
+						"area": "bank",
+						"side": "visit",
+						"secs": 30
+					}
+				},
+				{
+					"say": [
+						"n_mesh",
+						"f_mesh"
+					]
+				}
+			]
+		},
+		{
+			"id": "reveal_pattern",
+			"when": {
+				"all": [
+					{
+						"fired": "reveal"
+					},
+					{
+						"version": [
+							"jakob_pattern",
+							"lost_pattern"
+						]
+					}
+				]
+			},
+			"delay": 1,
+			"do": [
+				{
+					"say": [
+						"f_pattern",
+						"b_pattern"
+					]
+				}
+			]
+		},
+		{
+			"id": "reveal_people",
+			"when": {
+				"all": [
+					{
+						"fired": "reveal"
+					},
+					{
+						"version": [
+							"jakob_people",
+							"lost_people"
+						]
+					}
+				]
+			},
+			"delay": 1,
+			"do": [
+				{
+					"say": [
+						"f_people",
+						"b_people"
+					]
+				}
+			]
+		},
+		{
+			"id": "dawn_out",
+			"when": {
+				"all": [
+					{
+						"clock_out": "dawn"
+					},
+					{
+						"not": {
+							"fired": "reveal"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_dawn"
+					]
+				},
+				{
+					"objective": {
+						"id": "follow",
+						"set": "failed"
+					}
+				},
+				{
+					"objective": {
+						"id": "m_take",
+						"set": "done"
+					}
+				}
+			]
+		},
+		{
+			"id": "riot_warn",
+			"when": {
+				"fired": "reveal"
+			},
+			"delay": 6,
+			"do": [
+				{
+					"objective": {
+						"id": "follow",
+						"set": "hidden"
+					}
+				},
+				{
+					"objective": {
+						"id": "watch",
+						"set": "hidden"
+					}
+				},
+				{
+					"clock": {
+						"name": "gather",
+						"secs": 35
+					}
+				},
+				{
+					"objective": {
+						"id": "gather",
+						"set": "active"
+					}
+				},
+				{
+					"say": [
+						"b_gather",
+						"f_gather"
+					]
+				},
+				{
+					"ping": {
+						"area": "gap"
+					}
+				},
+				{
+					"ping": {
+						"tag": "gap_men"
+					}
+				},
+				{
+					"reveal": {
+						"area": "gap",
+						"side": "visit",
+						"secs": 120
+					}
+				}
+			]
+		},
+		{
+			"id": "g_to_gap",
+			"modes": [
+				"solo",
+				"versus"
+			],
+			"when": {
+				"all": [
+					{
+						"fired": "riot_warn"
+					},
+					{
+						"count": {
+							"team": "party",
+							"area": "gap_post",
+							"at_least": 8
+						}
+					},
+					{
+						"not": {
+							"fired": "riot_over"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"h_pend"
+					]
+				},
+				{
+					"order": {
+						"tag": "g_pendulum",
+						"do": "attack",
+						"to": "inside_s"
+					}
+				},
+				{
+					"order": {
+						"tag": "g_line",
+						"do": "attack",
+						"to": "inside_s"
+					}
+				}
+			]
+		},
+		{
+			"id": "riot",
+			"when": {
+				"all": [
+					{
+						"fired": "riot_warn"
+					},
+					{
+						"clock_out": "gather"
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "gather",
+						"set": "hidden"
+					}
+				},
+				{
+					"counter": {
+						"name": "riot",
+						"count": {
+							"tag": "broken"
+						}
+					}
+				},
+				{
+					"convert": {
+						"tag": "broken",
+						"to": "machine",
+						"warn": 3,
+						"as": "rioters",
+						"sound": "campaign/off_beat"
+					}
+				},
+				{
+					"wind": {
+						"tag": "broken",
+						"share": 0.6
+					}
+				},
+				{
+					"cage": {
+						"tag": "pair",
+						"on": true
+					}
+				},
+				{
+					"spare": {
+						"tag": "pair",
+						"on": true
+					}
+				},
+				{
+					"objective": {
+						"id": "riot",
+						"set": "active"
+					}
+				},
+				{
+					"say": [
+						"n_riot",
+						"f_riot"
+					]
+				},
+				{
+					"ping": {
+						"area": "gap"
+					}
+				}
+			]
+		},
+		{
+			"id": "riot_march",
+			"when": {
+				"fired": "riot"
+			},
+			"delay": 5,
+			"do": [
+				{
+					"order": {
+						"tag": "wave_1",
+						"do": "route",
+						"route": [
+							"riot_a",
+							"riot_b",
+							"quay_s",
+							"gap",
+							"meadow"
+						],
+						"name": "riot"
+					}
+				},
+				{
+					"ping": {
+						"area": "riot_a"
+					}
+				},
+				{
+					"say": [
+						"b_wave"
+					]
+				}
+			]
+		},
+		{
+			"id": "riot_march2",
+			"when": {
+				"fired": "riot_march"
+			},
+			"delay": 20,
+			"do": [
+				{
+					"order": {
+						"tag": "wave_2",
+						"do": "route",
+						"route": [
+							"riot_a",
+							"riot_b",
+							"quay_s",
+							"gap",
+							"meadow"
+						],
+						"name": "riot2"
+					}
+				},
+				{
+					"ping": {
+						"area": "riot_a"
+					}
+				},
+				{
+					"say": [
+						"b_wave2"
+					]
+				}
+			]
+		},
+		{
+			"id": "riot_march3",
+			"when": {
+				"fired": "riot_march2"
+			},
+			"delay": 20,
+			"do": [
+				{
+					"order": {
+						"tag": "wave_3",
+						"do": "route",
+						"route": [
+							"quay_s",
+							"gap",
+							"meadow"
+						],
+						"name": "riot3"
+					}
+				},
+				{
+					"ping": {
+						"area": "shift"
+					}
+				},
+				{
+					"say": [
+						"b_wave3"
+					]
+				}
+			]
+		},
+		{
+			"id": "riot_key",
+			"when": {
+				"fired": "riot"
+			},
+			"delay": 3,
+			"do": [
+				{
+					"say": [
+						"h_key"
+					]
+				}
+			]
+		},
+		{
+			"id": "riot_push",
+			"when": {
+				"all": [
+					{
+						"fired": "riot_march3"
+					},
+					{
+						"not": {
+							"fired": "riot_over"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"delay": 25,
+			"every": 10,
+			"do": [
+				{
+					"order": {
+						"tag": "rioters",
+						"do": "move",
+						"to": "meadow"
+					}
+				}
+			]
+		},
+		{
+			"id": "m_sortie",
+			"when": {
+				"all": [
+					{
+						"fired": "riot"
+					},
+					{
+						"not": {
+							"playing": "machine"
+						}
+					}
+				]
+			},
+			"delay": 6,
+			"do": [
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "clock_soldier",
+						"count": 6,
+						"at": "meadow",
+						"tag": "sortie"
+					}
+				},
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "springer",
+						"count": 2,
+						"at": "meadow",
+						"tag": "sortie"
+					}
+				},
+				{
+					"order": {
+						"tag": "sortie",
+						"do": "attack",
+						"to": "gap"
+					}
+				},
+				{
+					"say": [
+						"b_sortie"
+					]
+				},
+				{
+					"ping": {
+						"area": "gap"
+					}
+				}
+			]
+		},
+		{
+			"id": "m_guard_out",
+			"when": {
+				"all": [
+					{
+						"fired": "riot"
+					},
+					{
+						"not": {
+							"playing": "machine"
+						}
+					}
+				]
+			},
+			"delay": 25,
+			"do": [
+				{
+					"order": {
+						"tag": "m_guard",
+						"do": "attack",
+						"to": "gap"
+					}
+				}
+			]
+		},
+		{
+			"id": "for_ferrer",
+			"when": {
+				"all": [
+					{
+						"fired": "m_sortie"
+					},
+					{
+						"not": {
+							"playing": "machine"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					},
+					{
+						"not": {
+							"fired": "riot_over"
+						}
+					}
+				]
+			},
+			"every": 8,
+			"do": [
+				{
+					"order": {
+						"tag": "sortie",
+						"do": "hunt",
+						"prey": "ferrer",
+						"within": 10
+					}
+				}
+			]
+		},
+		{
+			"id": "riot_late",
+			"when": {
+				"fired": "riot_march3"
+			},
+			"delay": 120,
+			"do": []
+		},
+		{
+			"id": "riot_over",
+			"when": {
+				"all": [
+					{
+						"fired": "riot_march3"
+					},
+					{
+						"any": [
+							{
+								"dead": "rioters"
+							},
+							{
+								"fired": "riot_late"
+							}
+						]
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"delay": 3,
+			"do": [
+				{
+					"light": {
+						"to": "dawn",
+						"secs": 30
+					}
+				},
+				{
+					"order": {
+						"tag": "rioters",
+						"do": "stop"
+					}
+				},
+				{
+					"order": {
+						"team": "machine",
+						"do": "move",
+						"to": "meadow"
+					}
+				},
+				{
+					"tally": {
+						"flag": "lost_to_machine",
+						"counter": "lost_to_machine",
+						"bands": [
+							[
+								0,
+								0
+							],
+							[
+								1,
+								1
+							],
+							[
+								2,
+								2
+							],
+							[
+								3,
+								3
+							],
+							[
+								4,
+								4
+							],
+							[
+								5,
+								5
+							],
+							[
+								6,
+								6
+							],
+							[
+								7,
+								7
+							],
+							[
+								8,
+								8
+							],
+							[
+								9,
+								9
+							],
+							[
+								10,
+								10
+							],
+							[
+								11,
+								11
+							],
+							[
+								12,
+								12
+							],
+							[
+								13,
+								13
+							],
+							[
+								14,
+								14
+							],
+							[
+								15,
+								15
+							],
+							[
+								16,
+								16
+							],
+							[
+								17,
+								17
+							],
+							[
+								18,
+								18
+							],
+							[
+								19,
+								19
+							],
+							[
+								20,
+								20
+							],
+							[
+								21,
+								21
+							],
+							[
+								22,
+								22
+							],
+							[
+								23,
+								23
+							],
+							[
+								24,
+								24
+							],
+							[
+								25,
+								25
+							],
+							[
+								26,
+								26
+							],
+							[
+								27,
+								27
+							],
+							[
+								28,
+								28
+							],
+							[
+								29,
+								29
+							],
+							[
+								30,
+								30
+							]
+						]
+					}
+				},
+				{
+					"say": [
+						"n_over"
+					]
+				}
+			]
+		},
+		{
+			"id": "riot_kept",
+			"when": {
+				"all": [
+					{
+						"fired": "riot_over"
+					},
+					{
+						"counter": {
+							"name": "lost_to_machine",
+							"at_most_half": "riot"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "riot",
+						"set": "done"
+					}
+				}
+			]
+		},
+		{
+			"id": "riot_lost",
+			"when": {
+				"all": [
+					{
+						"fired": "riot_over"
+					},
+					{
+						"not": {
+							"fired": "riot_kept"
+						}
+					}
+				]
+			},
+			"delay": 0.5,
+			"do": [
+				{
+					"objective": {
+						"id": "riot",
+						"set": "failed"
+					}
+				}
+			]
+		},
+		{
+			"id": "over_none",
+			"when": {
+				"all": [
+					{
+						"fired": "riot_over"
+					},
+					{
+						"counter": {
+							"name": "lost_to_machine",
+							"below": 1
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"f_none"
+					]
+				}
+			]
+		},
+		{
+			"id": "over_some",
+			"when": {
+				"all": [
+					{
+						"fired": "riot_over"
+					},
+					{
+						"counter": {
+							"name": "lost_to_machine",
+							"at_least": 1
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"f_some"
+					]
+				}
+			]
+		},
+		{
+			"id": "broken_choice",
+			"when": {
+				"fired": "riot_over"
+			},
+			"delay": 6,
+			"do": [
+				{
+					"say": [
+						"f_melt",
+						"h_keep"
+					]
+				},
+				{
+					"choice": {
+						"id": "broken",
+						"side": "visit",
+						"title": "THE BROKEN ONES",
+						"line": "h_keep",
+						"default": "kept",
+						"time": 120,
+						"options": [
+							{
+								"id": "melted",
+								"label": "MELT THEM",
+								"about": "Father Ferrer: into the furnace, every wheel. Nothing that took out its own stop-work goes on ticking.",
+								"do": [
+									{
+										"say": [
+											"f_melted",
+											"h_melted"
+										]
+									}
+								]
+							},
+							{
+								"id": "kept",
+								"label": "KEEP THEM",
+								"about": "Meister Hollweg: keep them for study. He must learn what went wrong, or it goes wrong again.",
+								"do": [
+									{
+										"say": [
+											"h_kept",
+											"f_kept"
+										]
+									}
+								]
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"id": "verdict",
+			"when": {
+				"all": [
+					{
+						"fired": "broken_choice"
+					},
+					{
+						"any": [
+							{
+								"flag": {
+									"broken": "melted"
+								}
+							},
+							{
+								"flag": {
+									"broken": "kept"
+								}
+							}
+						]
+					}
+				]
+			},
+			"delay": 1,
+			"do": [
+				{
+					"flag": {
+						"jakob": "alive"
+					}
+				}
+			]
+		},
+		{
+			"id": "jakob_lost",
+			"when": {
+				"all": [
+					{
+						"fired": "verdict"
+					},
+					{
+						"any": [
+							{
+								"version": [
+									"lost_pattern",
+									"lost_people"
+								]
+							},
+							{
+								"dead": "jakob"
+							}
+						]
+					}
+				]
+			},
+			"do": [
+				{
+					"flag": {
+						"jakob": "lost"
+					}
+				}
+			]
+		},
+		{
+			"id": "won",
+			"when": {
+				"fired": "verdict"
+			},
+			"delay": 6,
+			"do": [
+				{
+					"say": [
+						"f_won"
+					]
+				},
+				{
+					"light": {
+						"to": "day",
+						"secs": 10
+					}
+				}
+			]
+		},
+		{
+			"id": "the_end",
+			"when": {
+				"fired": "won"
+			},
+			"delay": 5,
+			"do": [
+				{
+					"win": "visit"
+				}
+			]
+		},
+		{
+			"id": "ferrer_hurt",
+			"when": {
+				"all": [
+					{
+						"hurt": "ferrer"
+					},
+					{
+						"playing": "visit"
+					}
+				]
+			},
+			"every": 60,
+			"times": 2,
+			"do": [
+				{
+					"say": [
+						"b_hurt"
+					]
+				}
+			]
+		},
+		{
+			"id": "hollweg_hurt",
+			"when": {
+				"all": [
+					{
+						"hurt": "hollweg"
+					},
+					{
+						"playing": "visit"
+					}
+				]
+			},
+			"every": 60,
+			"times": 2,
+			"do": [
+				{
+					"say": [
+						"f_hhurt"
+					]
+				},
+				{
+					"ping": {
+						"tag": "hollweg"
+					}
+				}
+			]
+		},
+		{
+			"id": "jakob_dies",
+			"when": {
+				"all": [
+					{
+						"time": 2
+					},
+					{
+						"version": [
+							"jakob_pattern",
+							"jakob_people"
+						]
+					},
+					{
+						"dead": "jakob"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"h_jakob"
+					]
+				}
+			]
+		},
+		{
+			"id": "m_income",
+			"when": {
+				"all": [
+					{
+						"time": 30
+					},
+					{
+						"playing": "machine"
+					},
+					{
+						"not": {
+							"dead": "seed_meadow"
+						}
+					}
+				]
+			},
+			"every": 30,
+			"do": [
+				{
+					"give": {
+						"team": "machine",
+						"gold": 150,
+						"tension": 15
+					}
+				}
+			]
+		},
+		{
+			"id": "m_night",
+			"when": {
+				"all": [
+					{
+						"fired": "night"
+					},
+					{
+						"playing": "machine"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"m_night"
+					]
+				}
+			]
+		},
+		{
+			"id": "m_riot",
+			"when": {
+				"all": [
+					{
+						"fired": "riot"
+					},
+					{
+						"playing": "machine"
+					}
+				]
+			},
+			"delay": 5,
+			"do": [
+				{
+					"say": [
+						"m_riot"
+					]
+				}
+			]
+		},
+		{
+			"id": "m_won",
+			"when": {
+				"all": [
+					{
+						"playing": "machine"
+					},
+					{
+						"counter": {
+							"name": "lost_to_machine",
+							"at_least": 6
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "m_take",
+						"set": "done"
+					}
+				},
+				{
+					"objective": {
+						"id": "riot",
+						"set": "failed"
+					}
+				},
+				{
+					"win": "machine"
+				}
+			]
+		},
+		{
+			"id": "g_wound",
+			"modes": [
+				"solo",
+				"versus"
+			],
+			"when": {
+				"all": [
+					{
+						"time": 2
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 5,
+			"do": [
+				{
+					"wind": {
+						"tag": "g_pendulum",
+						"share": 1.0
+					}
+				},
+				{
+					"wind": {
+						"tag": "g_line",
+						"share": 1.0
+					}
+				}
+			]
+		},
+		{
+			"id": "ladder_new",
+			"when": {
+				"time": 8
+			},
+			"do": [
+				{
+					"say": [
+						"new_heavy_works",
+						"new_pendulum"
+					]
+				}
+			]
+		}
+	],
+	"speakers": {
+		"king": {
+			"name": "The King",
+			"side": "visit",
+			"portrait": "res://campaign/hub/rome_king_face.png"
+		},
+		"ferrer": {
+			"name": "Father Ferrer",
+			"side": "visit"
+		},
+		"hollweg": {
+			"name": "Meister Hollweg",
+			"side": "visit",
+			"portrait": "res://campaign/hub/nuremberg_hollweg_face.png"
+		},
+		"jakob": {
+			"name": "Jakob",
+			"side": "visit"
+		},
+		"greta": {
+			"name": "Greta Lanz",
+			"side": "visit"
+		},
+		"brother": {
+			"name": "Brother Anselm",
+			"side": "visit"
+		},
+		"narrator": {
+			"name": "Bamberg",
+			"side": "visit"
+		},
+		"machine": {
+			"name": "The Machine",
+			"side": "machine"
+		},
+		"new": {
+			"name": "NEW IN YOUR ARMY",
+			"side": "visit"
+		}
+	},
+	"lines": {
+		"k_open1": {
+			"who": "king",
+			"text": "In the autumn of 2769 the Roman College asked me for leave to inspect Hollweg's guild."
+		},
+		"k_open2": {
+			"who": "king",
+			"text": "They had left Fürth to the soldiers and gone down the river. I sent Father Ferrer after them."
+		},
+		"f_open1": {
+			"who": "ferrer",
+			"text": "The guild had tied up in the bishop's harbour at Bamberg. Six barges, and a workshop on every deck."
+		},
+		"f_open_jp": {
+			"who": "ferrer",
+			"text": "Jakob met me on the quay. Hollweg had the Perpetual's drawings pinned up in his cabin."
+		},
+		"f_open_jn": {
+			"who": "ferrer",
+			"text": "Jakob met me on the quay. Half the hands on the barges were Nuremberg folk he had brought out."
+		},
+		"f_open_lp": {
+			"who": "ferrer",
+			"text": "Jakob was not there. Hollweg kept his drawings, and Jakob's old log, in a locked cabin."
+		},
+		"f_open_ln": {
+			"who": "ferrer",
+			"text": "Jakob was not there. Nuremberg's widows and children worked the barges in his place."
+		},
+		"k_open_m": {
+			"who": "king",
+			"text": "The machine had no voice. It waited up the valley, and its ground crept down the river."
+		},
+		"f_1": {
+			"who": "ferrer",
+			"text": "Six barges, Meister. I will go aboard every one.",
+			"to": "visit"
+		},
+		"h_1": {
+			"who": "hollweg",
+			"text": "Mind the planks, Father. There is nothing on them to hide.",
+			"to": "visit"
+		},
+		"b_tip1": {
+			"who": "brother",
+			"text": "Cross the upper bridge to the quay. Take the Father aboard each barge and keep him there a moment. Leave the musketeers on the quay.",
+			"to": "visit"
+		},
+		"f_people0": {
+			"who": "ferrer",
+			"text": "Nuremberg's people work these decks. They were saved at the gate. They have not forgotten it.",
+			"to": "visit"
+		},
+		"b_crowd": {
+			"who": "brother",
+			"text": "The bargemaster says too many boots. The barge lists. Only the Father and three more aboard.",
+			"to": "visit"
+		},
+		"h_heavy": {
+			"who": "hollweg",
+			"text": "That is our Pendulum, on the quay. It came down the river on its own barge.",
+			"to": "visit"
+		},
+		"f_ws1": {
+			"who": "ferrer",
+			"text": "The Light Works barge. Clean benches, wet feet. Nothing here.",
+			"to": "visit"
+		},
+		"f_ws3": {
+			"who": "ferrer",
+			"text": "A cog press, bolted to the deck. Every tooth stamped. Nothing here.",
+			"to": "visit"
+		},
+		"f_ws4": {
+			"who": "ferrer",
+			"text": "The Mainspring barge. Wound tight, the stop-work on it. Nothing here.",
+			"to": "visit"
+		},
+		"f_ws6": {
+			"who": "ferrer",
+			"text": "The Heavy Works barge. It sits low in the water. Nothing here.",
+			"to": "visit"
+		},
+		"f_wind": {
+			"who": "ferrer",
+			"text": "That Winder is winding another Winder. Who told it to?",
+			"to": "visit"
+		},
+		"h_wind": {
+			"who": "hollweg",
+			"text": "They help each other. On a barge there is no room for idle hands.",
+			"to": "visit"
+		},
+		"f_wind2": {
+			"who": "ferrer",
+			"text": "I will write that down, Meister.",
+			"to": "visit"
+		},
+		"f_print": {
+			"who": "ferrer",
+			"text": "Pamphlets in the press barge's hold. The Free Assembly's.",
+			"to": "visit"
+		},
+		"h_print": {
+			"who": "hollweg",
+			"text": "Boatmen bring all sorts down the river. I cannot search every crate.",
+			"to": "visit"
+		},
+		"f_type": {
+			"who": "ferrer",
+			"text": "I know this type. Father Tomasz sent a page of it from Lyon. The same broken letter E.",
+			"to": "visit"
+		},
+		"f_type_no": {
+			"who": "ferrer",
+			"text": "Good paper, a good press. Someone pays for this.",
+			"to": "visit"
+		},
+		"j_call": {
+			"who": "jakob",
+			"text": "Meister, the Escapement barge has slipped its mooring. Come quick.",
+			"to": "visit"
+		},
+		"n_call": {
+			"who": "narrator",
+			"text": "A boatman calls Meister Hollweg away. A barge has slipped its mooring.",
+			"to": "visit"
+		},
+		"j_word": {
+			"who": "jakob",
+			"text": "Father. A word, please. Not in front of the Meister.",
+			"to": "visit"
+		},
+		"j_bin": {
+			"who": "jakob",
+			"text": "I found these in the Escapement barge's bilge. Stop-works. Twelve of them.",
+			"to": "visit"
+		},
+		"f_bin": {
+			"who": "ferrer",
+			"text": "Taken out clean. Not broken. Taken out.",
+			"to": "visit"
+		},
+		"j_bin2": {
+			"who": "jakob",
+			"text": "Nobody here took them out, Father. I asked every man on the river.",
+			"to": "visit"
+		},
+		"g_word": {
+			"who": "greta",
+			"text": "Father? I scrub the bilges. I found something the Meister should have found.",
+			"to": "visit"
+		},
+		"g_bin": {
+			"who": "greta",
+			"text": "Twelve stop-works, wrapped in a rag under the boards. My husband made ones like these.",
+			"to": "visit"
+		},
+		"f_gbin": {
+			"who": "ferrer",
+			"text": "Taken out clean. Not broken. Taken out. Thank you, Frau Lanz.",
+			"to": "visit"
+		},
+		"g_bin2": {
+			"who": "greta",
+			"text": "I saw what they did in Nuremberg, Father. I will not see it twice.",
+			"to": "visit"
+		},
+		"f_log0": {
+			"who": "ferrer",
+			"text": "Jakob kept a log in Nuremberg. Hollweg keeps it in his cabin. I want to read it.",
+			"to": "visit"
+		},
+		"f_log": {
+			"who": "ferrer",
+			"text": "Two years old. Winders winding each other. Machines at work with no one at the bench.",
+			"to": "visit"
+		},
+		"f_log2": {
+			"who": "ferrer",
+			"text": "The same signs, Meister. Written down before Nuremberg fell.",
+			"to": "visit"
+		},
+		"h_log": {
+			"who": "hollweg",
+			"text": "That was the Perpetual. These have stop-works.",
+			"to": "visit"
+		},
+		"h_dusk": {
+			"who": "hollweg",
+			"text": "We tie up at dusk, Father. You have a little time left.",
+			"to": "visit"
+		},
+		"n_dusk": {
+			"who": "narrator",
+			"text": "The guild tied up for the night. Father Ferrer's report stayed unwritten."
+		},
+		"h_night": {
+			"who": "hollweg",
+			"text": "That is all of it, Father. The barges rest at night.",
+			"to": "visit"
+		},
+		"f_night": {
+			"who": "ferrer",
+			"text": "Then I will say Matins on the quay. Brothers, stay up with me.",
+			"to": "visit"
+		},
+		"b_night": {
+			"who": "brother",
+			"text": "Father, a Winder. It stepped off the Escapement barge. Nobody sent it.",
+			"to": "visit"
+		},
+		"f_follow": {
+			"who": "ferrer",
+			"text": "Follow it. Quietly.",
+			"to": "visit"
+		},
+		"b_tip2": {
+			"who": "brother",
+			"text": "It takes the bridges. Keep it within eight tiles. Closer than three and it will see us.",
+			"to": "visit"
+		},
+		"n_spotted": {
+			"who": "narrator",
+			"text": "The Winder stops on the cobbles. Its head turns. Back off, and wait.",
+			"to": "visit"
+		},
+		"n_resume": {
+			"who": "narrator",
+			"text": "The Winder sets out again.",
+			"to": "visit"
+		},
+		"b_lost": {
+			"who": "brother",
+			"text": "We have lost sight of it, Father. It went that way.",
+			"to": "visit"
+		},
+		"b_bridge": {
+			"who": "brother",
+			"text": "Over the bridge to the island. It knows the town better than we do.",
+			"to": "visit"
+		},
+		"b_bank": {
+			"who": "brother",
+			"text": "It stopped in the old timber yard, on the island's tip. There are others there.",
+			"to": "visit"
+		},
+		"b_bank_s": {
+			"who": "brother",
+			"text": "It stopped on the salvage quay, by the wrecks they pulled out of the river. There are others there.",
+			"to": "visit"
+		},
+		"n_mesh": {
+			"who": "narrator",
+			"text": "On the quay the guild's automata stand in a ring on gear ground nobody laid. They are meshing.",
+			"to": "visit"
+		},
+		"f_mesh": {
+			"who": "ferrer",
+			"text": "They are building, Brother. And there is nobody at the bench.",
+			"to": "visit"
+		},
+		"f_pattern": {
+			"who": "ferrer",
+			"text": "The Perpetual's pattern, wheel for wheel. The stop-work was bolted on after, and they have taken it off.",
+			"to": "visit"
+		},
+		"b_pattern": {
+			"who": "brother",
+			"text": "Then the flaw is in the drawings, Father.",
+			"to": "visit"
+		},
+		"f_people": {
+			"who": "ferrer",
+			"text": "Red brass in every one. Parts pulled out of the river from the wrecks, fitted to save time.",
+			"to": "visit"
+		},
+		"b_people": {
+			"who": "brother",
+			"text": "Then the flaw is in the machine, Father, whatever the drawings say.",
+			"to": "visit"
+		},
+		"n_dawn": {
+			"who": "narrator",
+			"text": "Dawn came. Whatever the Winder went to do, it was done, and nobody saw it."
+		},
+		"n_riot": {
+			"who": "narrator",
+			"text": "They turn red, one by one, off the beat. Then they walk for the south gate.",
+			"to": "visit"
+		},
+		"f_riot": {
+			"who": "ferrer",
+			"text": "They are going to the machine. Stop them at the gate!",
+			"to": "visit"
+		},
+		"h_key": {
+			"who": "hollweg",
+			"text": "These two on the barge still had their stop-works. I stopped them with my key. Not those.",
+			"to": "visit"
+		},
+		"h_pend": {
+			"who": "hollweg",
+			"text": "Your men are at the gate, Father. The Pendulum and the guild's line are coming down the quay to you.",
+			"to": "visit"
+		},
+		"b_gather": {
+			"who": "brother",
+			"text": "Father, the broken ones are gathering! They will go down the quay and out by the south gate.",
+			"to": "visit"
+		},
+		"f_gather": {
+			"who": "ferrer",
+			"text": "Then we wait for them at the gate. Every man there, now: the escort and the bishop's watch too.",
+			"to": "visit"
+		},
+		"b_wave": {
+			"who": "brother",
+			"text": "The first of them are on the quay. They walk as if they were called.",
+			"to": "visit"
+		},
+		"b_wave2": {
+			"who": "brother",
+			"text": "More of them: the Springers and the Winders.",
+			"to": "visit"
+		},
+		"b_wave3": {
+			"who": "brother",
+			"text": "The last ones, off the press barge. Hold the gate!",
+			"to": "visit"
+		},
+		"b_sortie": {
+			"who": "brother",
+			"text": "The machine is coming down the valley to meet them, at the south gate!",
+			"to": "visit"
+		},
+		"n_over": {
+			"who": "narrator",
+			"text": "The last of them is down or gone. Dawn over the river.",
+			"to": "visit"
+		},
+		"f_none": {
+			"who": "ferrer",
+			"text": "Not one got out of the gate. Thank God.",
+			"to": "visit"
+		},
+		"f_some": {
+			"who": "ferrer",
+			"text": "Some of them got out. It will use them.",
+			"to": "visit"
+		},
+		"f_melt": {
+			"who": "ferrer",
+			"text": "Melt them, Meister. Every wheel.",
+			"to": "visit"
+		},
+		"h_keep": {
+			"who": "hollweg",
+			"text": "No. Let me keep them. I must learn what went wrong.",
+			"to": "visit"
+		},
+		"f_melted": {
+			"who": "ferrer",
+			"text": "The bishop's foundry took them. I watched it done.",
+			"to": "visit"
+		},
+		"h_melted": {
+			"who": "hollweg",
+			"text": "You have burned the only witnesses, Father.",
+			"to": "visit"
+		},
+		"h_kept": {
+			"who": "hollweg",
+			"text": "I will find the fault. I will mend them, and show Rome they are mended.",
+			"to": "visit"
+		},
+		"f_kept": {
+			"who": "ferrer",
+			"text": "I wrote that down too.",
+			"to": "visit"
+		},
+		"f_won": {
+			"who": "ferrer",
+			"text": "I took a boat up the Main that morning, with my report.",
+			"to": "visit"
+		},
+		"b_hurt": {
+			"who": "brother",
+			"text": "The Father is hurt! Keep the muskets round him!",
+			"to": "visit"
+		},
+		"f_hhurt": {
+			"who": "ferrer",
+			"text": "Meister Hollweg is hurt. Get men to him.",
+			"to": "visit"
+		},
+		"h_jakob": {
+			"who": "hollweg",
+			"text": "Jakob. Not him too.",
+			"to": "visit"
+		},
+		"m_intro": {
+			"who": "machine",
+			"text": "Tick. Tock. A priest walks on the guild's barges. Kill him.",
+			"to": "machine"
+		},
+		"m_tip": {
+			"who": "machine",
+			"text": "Your seed in the valley pays cogs and Tension while it stands. At night, some of theirs will come to you through the south gate.",
+			"to": "machine"
+		},
+		"m_night": {
+			"who": "machine",
+			"text": "Night. On the quay, the guild's machines are meshing. Soon they are yours.",
+			"to": "machine"
+		},
+		"m_riot": {
+			"who": "machine",
+			"text": "They are walking to you. Bring them through the gate: 6 is enough.",
+			"to": "machine"
+		},
+		"f_end1": {
+			"who": "ferrer",
+			"text": "I wrote my report on the boat. I did not soften it."
+		},
+		"f_end_melted": {
+			"who": "ferrer",
+			"text": "The broken ones were melted in the bishop's foundry. Hollweg did not speak to me again until Rome."
+		},
+		"f_end_kept": {
+			"who": "ferrer",
+			"text": "The broken ones were kept in a barge's hold. Hollweg swore he would mend them."
+		},
+		"f_end_lost": {
+			"who": "ferrer",
+			"text": "And some of them got out of the gate. I counted them in my report."
+		},
+		"f_end_jakob": {
+			"who": "ferrer",
+			"text": "Jakob found the stop-works and told me. He did not tell his master. I put that in too."
+		},
+		"f_end_greta": {
+			"who": "ferrer",
+			"text": "A widow from Nuremberg found the stop-works and told me. I put her name in, and that she was not afraid."
+		},
+		"k_end1": {
+			"who": "king",
+			"text": "Ferrer's report was on my table before the snow. I read it twice."
+		},
+		"k_end_kept": {
+			"who": "king",
+			"text": "Hollweg brought his mended machines to Rome, and I let him. That mistake was mine."
+		},
+		"k_end_melted": {
+			"who": "king",
+			"text": "Hollweg came to Rome with nothing but his drawings, and his anger."
+		},
+		"new_heavy_works": {
+			"who": "new",
+			"to": "visit",
+			"text": "NEW: THE HEAVY WORKS. Beside a Mainspring it builds the great machines.",
+			"portrait": "res://assets/icons/heavy_works.png"
+		},
+		"new_pendulum": {
+			"who": "new",
+			"to": "visit",
+			"text": "NEW: THE PENDULUM. A slow giant whose swing cuts everything round it, flyers too.",
+			"portrait": "res://assets/icons/pendulum.png"
+		}
+	},
+	"stills": {
+		"arrival": {
+			"image": "res://campaign/stills/a04b_01.jpg",
+			"caption": "Bamberg, autumn 2769. Father Ferrer comes aboard the guild's barges."
+		},
+		"inspection": {
+			"image": "res://campaign/stills/a04b_02.jpg",
+			"caption": "Aboard: a Winder winding another."
+		},
+		"night": {
+			"image": "res://campaign/stills/a04b_03.jpg",
+			"caption": "The night, along the banks."
+		},
+		"riot": {
+			"image": "res://campaign/stills/a04b_04.jpg",
+			"caption": "The riot at the south gate."
+		},
+		"broken": {
+			"image": "res://campaign/stills/a04b_05.jpg",
+			"caption": "The broken ones on the quay."
+		},
+		"rome": {
+			"image": "res://campaign/stills/c01_01.jpg",
+			"caption": "Rome, the present. The King listens; the Jesuit tells it."
+		}
+	},
+	"next": {
+		"visit": [
+			{
+				"if": {
+					"flag": {
+						"broken": "melted"
+					}
+				},
+				"id": "a07b_porta_pia"
+			},
+			{
+				"id": "a07_council"
+			}
+		],
+		"machine": ""
+	},
+	"opening": {
+		"visit": [
+			{
+				"still": "rome",
+				"lines": [
+					"k_open1",
+					"k_open2"
+				]
+			},
+			{
+				"still": "arrival",
+				"lines": [
+					"f_open1",
+					{
+						"id": "f_open_jp",
+						"if": {
+							"all": [
+								{
+									"all": [
+										{
+											"not": {
+												"past": {
+													"a02_furth.jakob": "lost"
+												}
+											}
+										},
+										{
+											"not": {
+												"past": {
+													"c01_thirteenth.jakob": "lost"
+												}
+											}
+										}
+									]
+								},
+								{
+									"not": {
+										"past": {
+											"c01_thirteenth.gate": "people"
+										}
+									}
+								}
+							]
+						}
+					},
+					{
+						"id": "f_open_jn",
+						"if": {
+							"all": [
+								{
+									"all": [
+										{
+											"not": {
+												"past": {
+													"a02_furth.jakob": "lost"
+												}
+											}
+										},
+										{
+											"not": {
+												"past": {
+													"c01_thirteenth.jakob": "lost"
+												}
+											}
+										}
+									]
+								},
+								{
+									"past": {
+										"c01_thirteenth.gate": "people"
+									}
+								}
+							]
+						}
+					},
+					{
+						"id": "f_open_lp",
+						"if": {
+							"all": [
+								{
+									"not": {
+										"all": [
+											{
+												"not": {
+													"past": {
+														"a02_furth.jakob": "lost"
+													}
+												}
+											},
+											{
+												"not": {
+													"past": {
+														"c01_thirteenth.jakob": "lost"
+													}
+												}
+											}
+										]
+									}
+								},
+								{
+									"not": {
+										"past": {
+											"c01_thirteenth.gate": "people"
+										}
+									}
+								}
+							]
+						}
+					},
+					{
+						"id": "f_open_ln",
+						"if": {
+							"all": [
+								{
+									"not": {
+										"all": [
+											{
+												"not": {
+													"past": {
+														"a02_furth.jakob": "lost"
+													}
+												}
+											},
+											{
+												"not": {
+													"past": {
+														"c01_thirteenth.jakob": "lost"
+													}
+												}
+											}
+										]
+									}
+								},
+								{
+									"past": {
+										"c01_thirteenth.gate": "people"
+									}
+								}
+							]
+						}
+					}
+				]
+			}
+		],
+		"machine": [
+			{
+				"still": "rome",
+				"lines": [
+					"k_open_m"
+				]
+			}
+		]
+	},
+	"ending": {
+		"visit": [
+			{
+				"still": "broken",
+				"lines": [
+					"f_end1",
+					{
+						"id": "f_end_melted",
+						"if": {
+							"flag": {
+								"broken": "melted"
+							}
+						}
+					},
+					{
+						"id": "f_end_kept",
+						"if": {
+							"flag": {
+								"broken": "kept"
+							}
+						}
+					},
+					{
+						"id": "f_end_lost",
+						"if": {
+							"counter": {
+								"name": "lost_to_machine",
+								"at_least": 1
+							}
+						}
+					},
+					{
+						"id": "f_end_jakob",
+						"if": {
+							"all": [
+								{
+									"flag": {
+										"stopworks": "found"
+									}
+								},
+								{
+									"version": [
+										"jakob_pattern",
+										"jakob_people"
+									]
+								}
+							]
+						}
+					},
+					{
+						"id": "f_end_greta",
+						"if": {
+							"all": [
+								{
+									"flag": {
+										"stopworks": "found"
+									}
+								},
+								{
+									"version": "lost_people"
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"still": "rome",
+				"lines": [
+					"k_end1",
+					{
+						"id": "k_end_kept",
+						"if": {
+							"flag": {
+								"broken": "kept"
+							}
+						}
+					},
+					{
+						"id": "k_end_melted",
+						"if": {
+							"flag": {
+								"broken": "melted"
+							}
+						}
+					}
+				]
+			}
+		],
+		"machine": [
+			{
+				"still": "riot",
+				"lines": [
+					"k_open_m"
+				]
+			}
+		]
+	},
+	"briefing": {
+		"visit": {
+			"still": "arrival",
+			"text": [
+				"Bamberg, autumn 2769. Father Ferrer, of the Roman College, inspects the guild's six barges with two lay brothers and the bishop's musketeers.",
+				"Go aboard all six before dusk. A barge holds the Father and three more. Keep the Father alive, and Meister Hollweg.",
+				"The guild says the barges rest at night."
+			]
+		},
+		"machine": {
+			"still": "riot",
+			"text": [
+				"Bamberg, autumn 2769. You are the Machine, up the Regnitz valley. A priest has come to judge the guild.",
+				"Kill Father Ferrer, or take the guild's broken automata when they walk out of the south gate at night."
+			]
+		}
+	},
+	"debrief": {
+		"visit": {
+			"still": "broken",
+			"title": "The report",
+			"text": "Father Ferrer went up the river with his report. Of {riot} broken automata, {lost_to_machine} got out of the south gate.",
+			"text_if": [
+				{
+					"if": {
+						"flag": {
+							"broken": "melted"
+						}
+					},
+					"text": "The broken ones were melted."
+				},
+				{
+					"if": {
+						"flag": {
+							"broken": "kept"
+						}
+					},
+					"text": "The broken ones were kept for study."
+				},
+				{
+					"if": {
+						"flag": {
+							"jakob": "lost"
+						}
+					},
+					"text": "Jakob is not with the guild."
+				}
+			]
+		},
+		"machine": {
+			"still": "riot",
+			"title": "The machine's",
+			"text": "Father Ferrer's report was never written. The guild's broken ones are the Machine's."
+		}
+	}
+}

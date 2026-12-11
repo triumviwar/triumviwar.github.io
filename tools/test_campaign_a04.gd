@@ -169,10 +169,16 @@ func _night(g: Game, r: MissionRun) -> void:
 
 func _run() -> void:
 	await process_frame
+	for a in OS.get_cmdline_user_args():
+		if a.begins_with("only="):
+			await call("_" + a.substr(5))      # (one part alone: only=play, play_log, difficulty, hub...)
+			_finish()
+			return
 	_data()
 	await _flags()
 	await _play()
 	await _play_jakob_lost()
+	await _play_log()
 	await _night_rules()
 	await _defeats()
 	await _versus()
@@ -199,6 +205,8 @@ func _data() -> void:
 	check("the Clockmaker line: c01, a02, then a04", String(sl.get("id", "")) == "clockmaker" and (sl["missions"] as Array).slice(0, 3) == [C01, A02, MID])
 	check("a02 won by the guild leads to a04 (a machine win leads nowhere)", Campaign.next_of(A02, "guild") == MID and Campaign.next_of(A02, "machine") == "")
 	check("a04 won by the visit leads to Rome (a07; it opens only with a04, a05 and a06 all won)", Campaign.next_of(MID, "visit") == "a07_council" and Campaign.next_of(MID, "machine") == "")
+	check("THE STORY TREE: melted leads to the Porta Pia (a07b), kept to the Council", Campaign.next_of(MID, "visit", {"broken": "melted"}) == "a07b_porta_pia"
+		and Campaign.next_of(MID, "visit", {"broken": "kept"}) == "a07_council")
 	Campaign.save_progress({"reached": [], "done": {"p01_leaf": {}, C01: {"won_by": "guild"}}})
 	check("a04 is locked before a02", not Campaign.unlocked(MID))
 	Campaign.record(A02, "solo", "guild", "guild", {"furth": "strong"})
@@ -219,7 +227,7 @@ func _data() -> void:
 		check("still %s: its picture loads" % k, ResourceLoader.exists(String(m["stills"][k]["image"])))
 	check("the opening and the ending per side", (m["opening"] as Dictionary).has("visit") and (m["ending"] as Dictionary).has("visit") and (m["ending"] as Dictionary).has("machine"))
 	check("the narrator is Ferrer, framed by the King", (m["opening"]["visit"] as Array).all(func(pg): return (pg["lines"] as Array).all(
-		func(l): return String(m["lines"][l]["who"]) in ["king", "ferrer"])))
+		func(l): return String(m["lines"][l["id"] if l is Dictionary else l]["who"]) in ["king", "ferrer"])))      # (a version's line: {"id", "if"})
 	var guild: Dictionary = {}
 	for tm in m["teams"]:
 		if tm["id"] == "guild":
@@ -394,21 +402,26 @@ func _play() -> void:
 # ================================================================== Jakob lost, the people, the choice's default
 
 func _play_jakob_lost() -> void:
+	# (THE STORY TREE's versions, docs/campaign_a04b_build.md: Jakob lost with the people saved is the version THE PEOPLE
+	# WITHOUT JAKOB: Greta Lanz finds the stop-works; the log in the barn is the version THE DRAWINGS WITHOUT JAKOB, _play_log)
 	_progress({"furth": "thin", "jakob": "lost"}, {"gate": "people"})
 	var g := await _start()
 	var r: MissionRun = g.mission
 	var fe: Unit = r.tagged("ferrer")[0]
+	check("jakob lost, the people: the version", String(r.flags.get("version", "")) == "lost_people" and r.tagged("greta").size() == 1
+		and r.tagged("nurembergers").size() == 4)
 	for i in 6:
 		_put(g, [fe], _mid(r, "ws_%d" % (i + 1)))
 		_walk(g, g.clock + 10.75)
+		if i == 2:
+			_walk(g, g.clock + 4.5)
+			check("jakob lost, the people: Greta Lanz wants a word", r.obj["greta_bin"] == "active" and _said(r, "g_word"))
+			_put(g, r.tagged("greta"), fe.position + Vector2(20, 0))
+			_walk(g, g.clock + 0.5)
 	check("jakob lost: a journeyman calls Hollweg away (not Jakob)", _said(r, "n_call") and not _said(r, "j_call"))
-	check("jakob lost: read his old log in the barn (the objective)", r.obj["log"] == "active" and not r.fired.has("part2"))
-	_walk(g, g.clock + 8.0)
-	check("jakob lost: no Part 2 before the log", not r.fired.has("part2"))
+	check("jakob lost, the people: Greta found the stop-works; no log", r.obj["greta_bin"] == "done" and _said(r, "g_bin") and r.flags.get("stopworks", "") == "found"
+		and r.obj["log"] != "active")
 	check("jakob lost: no Jakob comes; the plain pamphlets (a01 not played)", not r.fired.has("jakob_comes") and _said(r, "f_type_no"))
-	_put(g, [fe], _mid(r, "barn"))
-	_walk(g, g.clock + 10.75)
-	check("jakob lost: the log read: the same signs two years before", r.obj["log"] == "done" and _said(r, "f_log2") and r.flags.get("stopworks", "") == "logged")
 	_walk(g, g.clock + 6.5)
 	check("jakob lost: Part 2", r.fired.has("part2"))
 	_walk(g, g.clock + 20.5)
@@ -439,8 +452,30 @@ func _play_jakob_lost() -> void:
 	var ids: Array = []
 	for pg in r.pages_now(r.data["ending"]["visit"]):
 		ids.append_array(pg["lines"])
-	check("the ending: kept, nothing lost, no Jakob's word; the King's mistake", ids.has("f_end_kept") and not ids.has("f_end_lost") and not ids.has("f_end_jakob")
-		and ids.has("k_end_kept"), str(ids))
+	check("the ending: kept, nothing lost, no Jakob's word (Greta's); the King's mistake", ids.has("f_end_kept") and not ids.has("f_end_lost") and not ids.has("f_end_jakob")
+		and ids.has("f_end_greta") and ids.has("k_end_kept"), str(ids))
+
+
+# ================================================================== the drawings without Jakob: the log in the barn
+
+func _play_log() -> void:
+	_progress({"furth": "strong", "jakob": "lost"})
+	var g := await _start()
+	var r: MissionRun = g.mission
+	var fe: Unit = r.tagged("ferrer")[0]
+	check("log: the version THE DRAWINGS WITHOUT JAKOB, no Greta, no Nuremberg folk", String(r.flags.get("version", "")) == "lost_pattern"
+		and r.tagged("greta").is_empty() and r.tagged("nurembergers").is_empty())
+	for i in 6:
+		_put(g, [fe], _mid(r, "ws_%d" % (i + 1)))
+		_walk(g, g.clock + 10.75)
+	check("log: read his old log in the barn (the objective)", r.obj["log"] == "active" and not r.fired.has("part2"))
+	_walk(g, g.clock + 8.0)
+	check("log: no Part 2 before the log", not r.fired.has("part2"))
+	_put(g, [fe], _mid(r, "barn"))
+	_walk(g, g.clock + 10.75)
+	check("log: the log read: the same signs two years before", r.obj["log"] == "done" and _said(r, "f_log2") and r.flags.get("stopworks", "") == "logged")
+	_walk(g, g.clock + 6.5)
+	check("log: Part 2", r.fired.has("part2"))
 
 
 # ================================================================== the night Winder's rules
