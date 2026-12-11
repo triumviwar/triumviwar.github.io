@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.476": ["Dietro le quinte: l'elenco grafico per i nuovi colori dello Sputatore e dello Sfidante velenoso."],
 	"0.38.475": ["Un edificio nascosto dietro uno più alto si vede come sagoma nel colore della sua parte, come le unità, e un clic lo seleziona."],
 	"0.38.474": ["La camminata dello Sfidante tiranno verso est e ovest non è più più piccola delle altre direzioni."],
 	"0.38.473": ["Voci per le nuove missioni dell'Atto 1 e le loro nuove versioni: 495 battute registrate."],

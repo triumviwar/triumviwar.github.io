@@ -109,6 +109,34 @@ written with each mission's build doc; this is the list so none is forgotten:
   leaving; the convoy's night camp; Rome's two bridges at night.
 - Ferrer's martyrdom at the bridge (confirmed 2026-12-10), and a later still of his grave / church in Brazil (Act 2).
 
+## The Spitter line's colours (owner 2026-12-11)
+The owner: "the Spitter and the Venom Challenger both need their colour scheme swapped: the body has to have a MAJORITY of
+the player colour and green has to be the details. Not the whole body player colour, just the majority." And: "it should
+be instinctively seen what is what in the blob of units; currently it can be hard to tell apart the Raptor and the
+Spitter, and the Tyrant from the Venom Challenger."
+THE COLOUR STUDY TO DO FIRST (before any drawing): today both lines are olive green bodies with pure-red (team key) spines
+and crests, so in a crowd only the size and pose tell them apart. Proposed reading at a glance, by LINE:
+- THE BITERS (Raptor, Tyrant Challenger, Tyrant Sire): keep olive/brown bodies, team colour only on the spines, crest and
+  stripes (as now). Dark, earthy, a thin line of team colour.
+- THE SPITTERS (Spitter, Venom Challenger, Venom Sire): the body mostly team colour (the back, the flanks, the neck frill;
+  about 60-70% of the visible body, the belly and limbs staying a lighter neutral), with BRIGHT VENOM GREEN as the
+  details: the glowing throat sac / mouth, the frill's spots, a few dorsal markings, the tail tip. So a Spitter reads as a
+  bright team-coloured animal with green highlights, a Raptor as a dark animal with a team-coloured crest.
+- Check it on a contact sheet first: every Brood unit at game size, in a crowd, for each of the 8 team colours (pure red
+  is the key, so test blue, purple, yellow, green and red teams: a GREEN team's Spitter must still show its venom green
+  details, so the details may need to be a yellow-green or a glow that differs from the green team colour). Also keep
+  them distinct from the Storm line (flyers) and the Brute. Pick the scheme with the owner before drawing.
+- How to draw it: the team key must stay PURE BRIGHT RED (255, 0, 0 family) in the drawings, so ask ChatGPT for the body
+  majority in PURE BRIGHT RED and the details in venom green; the game swaps the red for the team colour.
+WHAT TO REDRAW (one request per strip, references at most 3: the unit's current strip + its fixed sibling's posture):
+- SPITTER: every strip (idle, walk, attack/spit, death; five views S SE E NE N) in the new scheme.
+- VENOM CHALLENGER: every strip in the new scheme AND on two legs with its short arms up (the arms fault below). Do these
+  together: the two strips already drawn for the arms fix (venom_challenger_walk_e_arms_chatgpt.png and
+  venom_challenger_idle_all_arms_chatgpt.png) use the OLD colours, so they must be redrawn in the new scheme too
+  (use them only as posture references).
+- Later, for the same reading: the VENOM SIRE (dilophosaurus) in the same scheme (it is also on the arms list below).
+- The portraits/icons of the Spitter and the Venom Challenger to match (card picture, command icons).
+
 ## Arms drawn as legs (found 2026-12-10, owner: "What happened to Tyrant Challenger arms? It only has legs")
 The Tyrant Challenger was redrawn on two legs in 0.38.466 (every strip). The same fault (short arms drawn as front legs, the creature on all fours) is in:
 - VENOM CHALLENGER: started. art/redraws/venom_challenger_walk_e_arms_chatgpt.png (run, side) and venom_challenger_idle_all_arms_chatgpt.png (idle, five views S SE E NE N) are drawn, NOT imported. Still to draw, in the same ChatGPT chat style as the Tyrant Challenger's ("Draw Tyrant Run Cycle"): runs SE S NE N, bites in five views, deaths in five views. The new drawing leans toward the Tyrant Challenger's body: check that the Venom Challenger keeps its own slimmer look before importing.

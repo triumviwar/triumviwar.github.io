@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in zh: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.476": ["幕后：喷吐者和毒液挑战者新配色的美术清单。"],
 	"0.38.475": ["被更高建筑挡住的建筑会像单位一样以所属方颜色的剪影显示，点击即可选中。"],
 	"0.38.474": ["暴君挑战者朝东和朝西行走时不再比其他方向小。"],
 	"0.38.473": ["第一幕新任务及其新版本的配音：495 句录音。"],

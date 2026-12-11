@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.476", "items": [
+		"Behind the scenes: the art list for the Spitter and Venom Challenger's new colours.",
+	]},
 	{"v": "0.38.475", "items": [
 		"A building hidden behind a taller one shows through as a silhouette in its side's colour, like units do, and a click on it selects it.",
 	]},
