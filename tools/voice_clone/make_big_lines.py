@@ -203,6 +203,9 @@ def mission_lines(redo_emotion=False, angry_only=False, all_mode=False):
             elif os.path.exists(os.path.join(ROOT, "campaign", "voice", folder, lid + ".ogg")):
                 continue
             text = str(L.get("text", "")).replace("|", ",").replace("\n", " ").strip()
+            name = "%s__%s" % (folder, lid)
+            if text and any(x[0] == name for x in by_who[who]):
+                continue      # (a branch mission shares its slot's voice folder and some lines: record once)
             if text:
                 by_who[who].append(("%s__%s" % (folder, lid), text))
     return by_who

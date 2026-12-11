@@ -37,7 +37,7 @@ Sergeant and the Lyon watchman). lines_big.txt is empty until new lines are writ
 EMOTION RUN RECORDED 2026-11-22 (0.38.168): the 278 emotional takes replaced the calm ones (the calm takes are in git
 history before 0.38.168). If some still sound flat, the next step is a second, angry reference per main character.
 
-NEXT RUN (2026-12-11, 0.38.472): `run.bat --lines lines_big.txt` (506 lines), then send out\ back (import_voice.py):
+DONE 0.38.473 (out_4.rar, 495 files imported; the 11 shared a07/a07b lines listed twice were the same line): RUN of 2026-12-11, 0.38.472: `run.bat --lines lines_big.txt` (506 lines), then send out\ back (import_voice.py):
 every line written since the last run, mostly Act 1's seven branch missions (a01b-a07b) and the versions added to the
 old Act 1 missions (Ferrer 51, the King 70, Lindqvist 56, Tomasz 54, Hollweg 39, Valadares 39, Fairleigh 33...). The new
 minor speakers use existing voices by pitch (refs/README.txt, 2026-12-11); Mendonca (a03b, 9 lines) and Greta Lanz (a04,

@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.473", "items": [
+		"Voices for the new Act 1 missions and their new versions: 495 recorded lines.",
+	]},
 	{"v": "0.38.472", "items": [
 		"Voice recording list for the new Act 1 missions.",
 	]},

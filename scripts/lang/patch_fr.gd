@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.473": ["Voix des nouvelles missions de l'acte 1 et de leurs nouvelles versions : 495 répliques enregistrées."],
 	"0.38.472": ["Liste d'enregistrement des voix pour les nouvelles missions de l'acte 1."],
 	"0.38.471": ["Les polices chinoise, japonaise et coréenne contiennent les caractères des dernières notes de mise à jour."],
 	"0.38.470": ["Arbre de l'histoire de l'acte 1 : sept nouvelles missions, une pour l'autre chemin de chaque étape (Marseille, la Route des réfugiés, la Rivière des contrebandiers, les Péniches de Bamberg, la Longue Descente, les Chaires de Paris, la Porta Pia), et chaque mission de l'acte 1 change désormais selon vos choix précédents."],
