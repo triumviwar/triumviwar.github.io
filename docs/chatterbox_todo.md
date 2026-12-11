@@ -114,6 +114,7 @@ every line is in the doc named. Counts are lines per speaker; speakers marked * 
 | a01_presses (Lyon) | docs/campaign_a01_build.md | 61 | Tomasz* 19, Captain Delorme* 17, the King 7, Rouvière*, Mère Gautier*, Sergeant*, Cardinal Tomasz* 2 each |
 | a02_furth (the Fürth line) | docs/campaign_a02_build.md | 58 | Hollweg 20, Colonel von Rauch* 12, Jakob* 9, the King 8, the Commissary* 2 |
 | a03_plateau (the Lost Plateau) | docs/campaign_a03_build.md | 57 | Valadares* 37, the King 9, Benedito* 7, the guide from Nazaré* 2 |
+| a03b_smugglers (the Smugglers' River, a03's other branch) | docs/campaign_a03b_smugglers_build.md | 61 (+2 NEW cards) | Valadares* 37, the King 9, Mendonça* (river smuggler, NEW VOICE) 9, the guide from Nazaré* 3, the Mountain (narrator) 3; a03_plateau's versions add Valadares 1 (v_barra), the guide 1 (g_rounds) |
 | a04_visit (Ferrer's visit) | docs/campaign_a04_build.md | 79 | Ferrer* 35, Hollweg 13, Brother Anselm* 9, the King 6, Jakob* 4 |
 | a06_barricades (Paris) | docs/campaign_a06_build.md | 69 | Fairleigh 28, Tomasz* 10, the King 9, Ruggieri 8, Varenne 3, Will Hollins* 1 |
 | a05_specimens (the Specimens) | docs/campaign_a05_build.md | 58 | Lindqvist 39, the King 8, Benedito* 8, Pieter* 2 |

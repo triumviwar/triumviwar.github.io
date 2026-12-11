@@ -54,8 +54,16 @@ def notpast(flag, value):
 
 
 TOLD = past("teles", "told")
-GUIDE1 = notpast("saved", "few")               # (some or many, or not known: b01's canon "some")
-GUIDE2 = past("saved", "many")
+# THE VERSIONS (the story tree, docs/campaign_act1_tree.md "a03": b01 `saved`, each guide showing a path; the same three
+# as the slot's other branch, a03b_smugglers): no_guide (few: no path lit, two hired men from the Barra instead),
+# one_guide (some, or not known: b01's canon; the stair lit), two_guides (many: both ways lit, and the second guide
+# knows the patrols' rounds)
+VERSIONS = {"pick": [{"if": past("saved", "few"), "id": "no_guide"}, {"if": past("saved", "many"), "id": "two_guides"}],
+            "default": "one_guide",
+            "labels": {"no_guide": "No guide from Nazaré", "one_guide": "One guide from Nazaré", "two_guides": "Two guides from Nazaré"}}
+NOGUIDE = {"version": "no_guide"}
+GUIDE1 = {"version": ["one_guide", "two_guides"]}
+GUIDE2 = {"version": "two_guides"}
 TAKEN = past("eggs", "taken")
 EARLY = past("turtle", "early")
 RIVAL = notpast("rival", "driven")             # (standing, or not known)
@@ -91,6 +99,7 @@ M = {
     "difficulty": {"easy": {"clocks": 1.25, "spawns": 0.75}, "hard": {"clocks": 0.9, "spawns": 1.2}},
     "modes": ["solo", "versus"],
     "solo_sides": ["party", "nest"],
+    "versions": VERSIONS,
     "sides": [
         {"id": "party", "name": "The Crown's Party", "about": "Valadares, the Crown's mapmaker, with Benedito, the boundary commission's men and the guides from Nazaré."},
         {"id": "nest", "name": "The Nest", "about": "The creatures' home on the cloud mountain: the Mother in her hollow, her hunters asleep, the Sire away."},
@@ -139,6 +148,7 @@ M = {
         {"team": "party", "kind": "labourer", "as": "guide", "count": 1, "at": "camp", "tag": "guides", "if": GUIDE1, "fixed": True},
         {"team": "party", "kind": "labourer", "as": "guide", "count": 1, "at": "camp", "tag": "guides", "if": GUIDE2, "fixed": True},
         {"team": "party", "kind": "musketeer", "count": 6, "at": "camp", "tag": "teles_men", "if": TOLD},
+        {"team": "party", "kind": "musketeer", "count": 2, "at": "camp", "tag": "barra_men", "name": "Barra man", "if": NOGUIDE, "fixed": True},
         {"team": "party", "kind": "powder_wagon", "count": 1, "at": "cache", "tag": "cache"},
         # (campaign-fixes-1121: THE MIRROR HARDER: led by a person the Nest won in under five minutes; the Crown's party
         # brings a stronger escort, by the campaign's difficulty)
@@ -212,7 +222,11 @@ M = {
             {"say": ["g_stair"]}, {"reveal": {"area": "path_w", "side": "party", "secs": 900}}, {"ping": {"area": "stair_top"}}]},
         {"id": "guide_2", "when": {"all": [{"time": 2}, GUIDE2, PARTY]}, "delay": 8, "do": [
             {"say": ["g_split"]}, {"reveal": {"area": "path_e", "side": "party", "secs": 900}}, {"ping": {"area": "split_top"}}]},
-        {"id": "no_guides", "when": {"all": [{"time": 2}, past("saved", "few"), PARTY]}, "do": [{"say": ["v_noguide"]}]},
+        {"id": "no_guides", "when": {"all": [{"time": 2}, NOGUIDE, PARTY]}, "do": [{"say": ["v_noguide", "v_barra"]}]},
+        {"id": "guide_rounds", "when": {"all": [{"time": 2}, GUIDE2, PARTY]}, "delay": 16, "do": [
+            {"say": ["g_rounds"]}, {"reveal": {"area": "pw_a", "side": "party", "secs": 120}}, {"reveal": {"area": "pw_b", "side": "party", "secs": 120}},
+            {"reveal": {"area": "pe_a", "side": "party", "secs": 120}}, {"reveal": {"area": "pe_b", "side": "party", "secs": 120}},
+            {"ping": {"area": "pw_a"}}, {"ping": {"area": "pe_a"}}]},
         {"id": "teles_men", "when": {"all": [{"time": 3}, TOLD, PARTY]}, "delay": 14, "do": [{"say": ["v_teles"]}]},
         {"id": "pieter", "when": {"all": [{"time": 3}, PARTY]}, "delay": 22, "do": [
             {"say": ["v_drawings"]}]},
@@ -340,6 +354,7 @@ M = {
             {"order": {"tag": "guides", "do": "follow", "leader": "valadares", "within": 3}},
             {"order": {"tag": "men", "do": "follow", "leader": "valadares", "within": 2, "fight": 5}},
             {"order": {"tag": "teles_men", "do": "follow", "leader": "valadares", "within": 3, "fight": 5}},
+            {"order": {"tag": "barra_men", "do": "follow", "leader": "valadares", "within": 3, "fight": 5}},
             {"order": {"tag": "escort", "do": "follow", "leader": "valadares", "within": 3, "fight": 6}}]},
         {"id": "p_leg2", "when": {"all": [{"fired": "mark_cairn"}, NO_PARTY, {"not": {"fired": "part3"}}]}, "delay": 1, "do": [
             {"order": {"tag": "valadares", "do": "route", "route": ["source"], "name": "leg2"}}]},
@@ -352,6 +367,7 @@ M = {
             {"order": {"tag": "guides", "do": "follow", "leader": "valadares", "within": 2}},
             {"order": {"tag": "men", "do": "follow", "leader": "valadares", "within": 2, "fight": 5}},
             {"order": {"tag": "teles_men", "do": "follow", "leader": "valadares", "within": 3, "fight": 5}},
+            {"order": {"tag": "barra_men", "do": "follow", "leader": "valadares", "within": 3, "fight": 5}},
             {"order": {"tag": "escort", "do": "follow", "leader": "valadares", "within": 3, "fight": 6}},
             {"order": {"tag": "benedito", "do": "move", "to": "landing"}}]},
         {"id": "p_down_w", "when": {"all": [{"fired": "part3"}, NO_PARTY, {"flag": {"sire_way": "split"}}]}, "delay": 1, "do": [
@@ -359,6 +375,7 @@ M = {
             {"order": {"tag": "guides", "do": "follow", "leader": "valadares", "within": 2}},
             {"order": {"tag": "men", "do": "follow", "leader": "valadares", "within": 2, "fight": 5}},
             {"order": {"tag": "teles_men", "do": "follow", "leader": "valadares", "within": 3, "fight": 5}},
+            {"order": {"tag": "barra_men", "do": "follow", "leader": "valadares", "within": 3, "fight": 5}},
             {"order": {"tag": "escort", "do": "follow", "leader": "valadares", "within": 3, "fight": 6}},
             {"order": {"tag": "benedito", "do": "move", "to": "landing"}}]},
         # (campaign-fixes-1121: the scripted mapmaker's route ends when he is near a mark, and with a big escort round him
@@ -370,7 +387,7 @@ M = {
         # (the scripted men at the landing step into the canoe; the rest keep following)
         {"id": "p_board", "when": {"all": [{"fired": "part3"}, NO_PARTY, {"count": {"tag": "valadares", "area": "landing", "at_least": 1}}]}, "every": 2, "do": [
             {"order": {"tag": "men", "do": "move", "to": "landing"}}, {"order": {"tag": "teles_men", "do": "move", "to": "landing"}},
-            {"order": {"tag": "escort", "do": "move", "to": "landing"}},
+            {"order": {"tag": "escort", "do": "move", "to": "landing"}}, {"order": {"tag": "barra_men", "do": "move", "to": "landing"}},
             {"order": {"tag": "guides", "do": "move", "to": "landing"}}]},
     ],
     "speakers": {
@@ -396,6 +413,8 @@ M = {
         "g_stair": {"who": "guide", "to": "party", "text": "The stair by the falls. My grandfather went up there for feathers."},
         "g_split": {"who": "guide", "to": "party", "text": "And the crack in the rock. Narrow, but a man can climb it with his hands."},
         "v_noguide": {"who": "valadares", "to": "party", "text": "No one from Nazaré would come. We find the way ourselves."},
+        "v_barra": {"who": "valadares", "to": "party", "text": "Instead I hired two more guns at the Barra. They do not know the mountain, but they can shoot."},
+        "g_rounds": {"who": "guide", "to": "party", "text": "The hunters on the top walk rounds, Senhor. There, and there. Wait for them to pass."},
         "v_teles": {"who": "valadares", "to": "party", "text": "The lieutenant sent six of his men. He knew what came down from here, and he wanted to see it."},
         "v_drawings": {"who": "valadares", "to": "party", "text": "I carried the drawings of the creature from the pen, so I would know her."},
         "v_pieter": {"who": "valadares", "to": "party", "text": "The doctor's boy, Pieter, drew her for me. A good hand."},
@@ -504,7 +523,7 @@ M = {
         "nest": {"still": "nest", "title": "The mountain keeps its own",
                  "text": "The strangers did not come down. The nest sleeps again in the cloud."},
     },
-    "next": {"party": "a05_specimens", "nest": ""},
+    "next": {"party": [{"if": {"flag": {"map": "withheld"}}, "id": "a05b_long_way"}, {"id": "a05_specimens"}], "nest": ""},
 }
 
 

@@ -221,7 +221,9 @@ func _flags() -> void:
 	var r: MissionRun = g.mission
 	_step(g, 1.0)
 	_step(g, 2.5)
-	check("few saved: no guide, Valadares finds the way himself", r.tagged("guides").is_empty() and r.said_ids.has("v_noguide") and int(r.counters["party0"]) == 6)
+	# (the story tree's versions, a03b_smugglers' build: no guide = version no_guide, two hired men from the Barra instead)
+	check("few saved: no guide, Valadares finds the way himself, two Barra men", r.tagged("guides").is_empty() and r.said_ids.has("v_noguide")
+		and r.tagged("barra_men").size() == 2 and int(r.counters["party0"]) == 8 and r.flags.get("version", "") == "no_guide")
 	_progress({"saved": "many"})
 	g = await _start()
 	r = g.mission

@@ -43,6 +43,8 @@ const ROLES := {
 	"linnea_grown": {"kind": "brood_mother", "art": "b_linnea", "name": "Linnea", "hp": 1400, "scale": 0.5, "about": "Specimen One, grown."},
 	# (a03_plateau: a man of Nazaré who knows the paths up the cloud mountain)
 	"guide": {"kind": "labourer", "art": "b_villager", "name": "Guide", "hp": 90, "about": "A man of Nazaré who knows the mountain's paths."},
+	# (a03b_smugglers: the river smuggler Valadares hires; the river trader's art stands in)
+	"mendonca": {"kind": "labourer", "art": "b_benedito", "name": "Mendonça", "hp": 120, "about": "A river smuggler who knows the back of the cloud mountain."},
 	# Act 1's a01_presses (Lyon, spring 2768): the young priest, the garrison's captain, the Assembly's runners and its
 	# master printer, the silk-weavers of the Croix-Rousse (stand-ins until drawn)
 	"tomasz": {"kind": "missionary", "art": "a_tomasz", "name": "Father Tomasz", "hp": 360, "about": "A young priest of a Lyon parish, ordained this spring."},
