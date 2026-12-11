@@ -648,7 +648,7 @@
 			"as": "villager",
 			"count": 3,
 			"at": [
-				18,
+				27,
 				68
 			],
 			"tags": [
@@ -663,8 +663,8 @@
 			"as": "villager",
 			"count": 3,
 			"at": [
-				18,
-				105
+				27,
+				101
 			],
 			"tags": [
 				"folk",
@@ -678,8 +678,8 @@
 			"as": "villager",
 			"count": 3,
 			"at": [
-				72,
-				122
+				70,
+				124
 			],
 			"tags": [
 				"folk",
@@ -4279,6 +4279,12 @@
 				{
 					"objective": {
 						"id": "trail",
+						"set": "failed"
+					}
+				},
+				{
+					"objective": {
+						"id": "landing",
 						"set": "failed"
 					}
 				}

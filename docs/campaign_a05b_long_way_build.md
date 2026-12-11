@@ -117,7 +117,29 @@ The pilot plays a05's bot (Lindqvist to the eggs, three guns to each bed, the gu
 Lindqvist behind the carts and onto the quay) plus THE RUNNER: one porter (else a hired gun) goes ahead from the start
 to each village's square in turn and waits there until the village has answered, then rejoins.
 
-RESULTS_TABLE
+| run (NORMAL, the canon unless said) | result | time |
+| --- | --- | --- |
+| expedition, the pilot (asks every village) | WON, `cages` all (3 of 3), `villages` all | 9:56 |
+| expedition, nobody asks (`noask`) | WON, all (3 of 3), `villages` none | 10:03 |
+| expedition, FRESH (clutch burned) | WON, all (2 of 2), villages all | 9:34 |
+| expedition, THIN (few paddlers): Três Pontes refuses | WON, some (2 of 3, room for two), villages some | 9:57 |
+| expedition, THIN, nobody asks | WON, some (2 of 3), villages none | 10:04 |
+| expedition, MANY (Santa Luzia unasked) | WON, all (3 of 3), villages all | 10:08 |
+| expedition, HARD | WON, all | 9:56 |
+| expedition, HARD, nobody asks | WON, some (2 of 3; one cage broken, 5 of 12 men left, Lindqvist at 88 health) | 9:56 |
+| expedition, EASY | WON, all | 9:51 |
+| expedition, passive | LOST at dawn (nothing caged) | 10:02 |
+| creatures, the pilot | WON (2 of 3 freed on the top) | 4:12 |
+| creatures, passive | LOST: the cages got away (all 3) | 10:24 |
+| a05_specimens, FRESH (its versions still win) | WON, all (2 of 2) | 6:10 |
+| a05_specimens, THIN | WON, some (2 of 3) | 6:23 |
+
+Reading: the long way is about 10 minutes, four longer than the short way. On NORMAL the villages are a help, not a must;
+on HARD a player who asks nobody arrives with half his men and the doctor hurt, one who asks loses none. The first sims
+found three bugs, all fixed: the villagers stood on the trail and, pinned, blocked the carts at Bom Jardim (moved off
+it); a pool on the top road jammed the three carts (removed); and when every cage broke AFTER the first cart reached the
+river the match never ended (the trail objective was already done: `all_lost` now fails the landing too, in a05 as
+well). Speed: on this shared machine the sim runs slower than real time.
 
 ## Stills: the prompts for the owner (ChatGPT, one request each, at most 3 reference images; each stands alone)
 
@@ -186,4 +208,15 @@ headman of Santa Luzia, the headwoman of Bom Jardim, the ferryman of Três Ponte
 
 ## Tests run
 
-RESULTS_TESTS
+- `tools/test_campaign_a05b.gd`: every part, 0 failures (the data and translations, branch_of and the story tree, next,
+  the seats, the map and stills, THE NIGHT identical to a05's, B3; the versions in both missions; stock / fresh / thin /
+  many; the long way played through: asking, hiding (healed, counted), the shut doors, all six raids and their halving,
+  the landing, the win, the flags, the ending's lines, the progress read as a05's; Três Pontes' refusal, the thin
+  canoes, Santa Luzia's kin; asking too late; THE NIGHT rested; the defeats; the creatures; EASY and HARD).
+- `tools/test_campaign_a05.gd`: every part, 0 failures, including the new `_versions` (no other check changed). It
+  gained `-- only=<parts>` like a05b's: this cloud machine was shared with six other jobs and the memory killer stopped
+  long runs, so both tests were run part by part.
+- `tools/test_campaign.gd` 144 checks, 0 failures; `tools/test_story_tree.gd` ALL PASSED; `tools/test_campaign_watch.gd`
+  PASSED (a05b's pilot watched: the side moves, nothing recorded).
+- The sims above. Every headless run ends with "Aborted" after its last line (the engine's shutdown here).
+- Runs used their own user data folder (`XDG_DATA_HOME`), so they never touched another job's campaign file.

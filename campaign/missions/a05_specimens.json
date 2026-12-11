@@ -4287,6 +4287,12 @@
 						"id": "trail",
 						"set": "failed"
 					}
+				},
+				{
+					"objective": {
+						"id": "landing",
+						"set": "failed"
+					}
 				}
 			]
 		},

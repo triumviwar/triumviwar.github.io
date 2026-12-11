@@ -378,7 +378,10 @@ M = {
         # every cage broken before the river: the expedition has failed
         {"id": "all_lost", "when": {"all": [{"fired": "part2_go"}, {"cargo": {"tag": "carts", "below": 1}}, {"counter": {"name": "cages", "below": 1}},
                                              {"not": {"fired": "the_end"}}]}, "delay": 1, "do": [
-            {"say": ["l_lost"]}, {"objective": {"id": "trail", "set": "failed"}}]},
+            {"say": ["l_lost"]}, {"objective": {"id": "trail", "set": "failed"}},
+            # (act1-a05b: every cage broken AFTER the first cart reached the river: the trail was already done, so the
+            # landing fails too, or the match never ended)
+            {"objective": {"id": "landing", "set": "failed"}}]},
         # ================================================================ PART 3: THE LANDING
         {"id": "part3", "when": {"all": [{"fired": "part2_go"}, {"count": {"tag": "carts", "area": "landing_near", "at_least": 1}}]}, "do": [
             {"objective": {"id": "trail", "set": "done"}}, {"objective": {"id": "landing", "set": "active"}},

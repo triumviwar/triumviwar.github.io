@@ -238,10 +238,10 @@ M = {
         {"team": "convoy", "kind": "powder_wagon", "as": "cage_cart", "count": 1, "at": [68, 46], "tags": ["carts", "cart_e"], "fixed": True},
         # ---- Benedito with the canoes at the river
         {"team": "expedition", "kind": "labourer", "as": "benedito", "count": 1, "at": [100, 140], "tag": "benedito"},
-        # ---- the forest villages' people (spared, standing by their houses)
-        {"team": "villages", "kind": "labourer", "as": "villager", "count": 3, "at": [18, 68], "tags": ["folk", "folk1"], "fixed": True},
-        {"team": "villages", "kind": "labourer", "as": "villager", "count": 3, "at": [18, 105], "tags": ["folk", "folk2"], "fixed": True},
-        {"team": "villages", "kind": "labourer", "as": "villager", "count": 3, "at": [72, 122], "tags": ["folk", "folk3"], "fixed": True},
+        # ---- the forest villages' people (spared, standing by their houses, off the trail: pinned men block a cart)
+        {"team": "villages", "kind": "labourer", "as": "villager", "count": 3, "at": [27, 68], "tags": ["folk", "folk1"], "fixed": True},
+        {"team": "villages", "kind": "labourer", "as": "villager", "count": 3, "at": [27, 101], "tags": ["folk", "folk2"], "fixed": True},
+        {"team": "villages", "kind": "labourer", "as": "villager", "count": 3, "at": [70, 124], "tags": ["folk", "folk3"], "fixed": True},
         # ---- the nest (as a05)
         {"team": "creatures", "kind": "raptor", "count": 6, "at": "nest_core", "tag": "nest_guard"},
         {"team": "creatures", "kind": "raptor", "count": 4, "at": "nest_core", "tag": "nest_guard", "name": "Young", "if": TAKEN},
@@ -389,7 +389,7 @@ M = {
         {"id": "first_freed", "when": {"all": [{"counter": {"name": "freed", "at_least": 1}}, EXP]}, "do": [{"say": ["l_freed"]}]},
         {"id": "all_lost", "when": {"all": [{"fired": "part2_go"}, {"cargo": {"tag": "carts", "below": 1}}, {"counter": {"name": "cages", "below": 1}},
                                              {"not": {"fired": "the_end"}}]}, "delay": 1, "do": [
-            {"say": ["l_lost"]}, {"objective": {"id": "trail", "set": "failed"}}]},
+            {"say": ["l_lost"]}, {"objective": {"id": "trail", "set": "failed"}}, {"objective": {"id": "landing", "set": "failed"}}]},
         # ================================================================ PART 3: THE LANDING (as a05)
         {"id": "part3", "when": {"all": [{"fired": "part2_go"}, {"count": {"tag": "carts", "area": "landing_near", "at_least": 1}}]}, "do": [
             {"objective": {"id": "trail", "set": "done"}}, {"objective": {"id": "landing", "set": "active"}},
