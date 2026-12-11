@@ -17,6 +17,14 @@ extends Node2D
 ## are. And only the COVERED PART of the unit is drawn as a silhouette: each silhouette is a pooled Sprite2D whose
 ## shader keeps a pixel only where the coverer's own picture is opaque there (the mask_* uniforms). A coverer with no
 ## plain sprite (a rooted Brood creature: BroodRoot.body_rect) is a rect as before, and the whole unit shows.
+##
+## BUILDINGS BEHIND BUILDINGS (the owner, 2026-12-11: "When we have a structure behind a structure we need it
+## highlighted like the units get"; docs/building_silhouettes.md): the same look for a building (or a rooted Brood
+## creature) tucked behind a taller building or rooted creature drawn in front of it: a Farm or a Cottage behind a Town
+## Hall shows its covered part as a silhouette in its side's colour over the hall, and a click there picks it
+## (Game.entity_at asks building_at). Any building on show (yours, an ally's, an enemy's while you see it: an enemy's
+## building out of sight is hidden by the fog and never looked at); not plans (ghost sites), walls or gates (one-tile
+## pieces), nor a sliver: at least BCOVER of its picture covered. Looked for every BSCAN_EVERY scans (they don't walk).
 
 const SCAN := 0.1                # s between two looks for hidden units (the silhouettes themselves follow every frame)
 const BIG_R := 22.0              # a walking creature this big (radius) covers the units behind it
@@ -26,6 +34,11 @@ const COVER := 0.3               # share of the unit's opaque pixels the coverer
 const SAMPLES := Vector2i(6, 8)  # the grid over the unit's frame where both masks are looked up
 const FAR_ZOOM := 0.8           # (perf-late-game) the camera zoomed out farther than this: SCAN half as often
 const MAX_SIL := 64              # silhouettes drawn at most (the pool)
+const BCOVER := 0.15             # buildings: share of the building's opaque pixels the coverer must lie over
+const BFILL := 0.45              # buildings: the fill's opacity (as a unit's 0.42: lighter hid it on a red roof)
+const BSAMPLES := Vector2i(10, 10)   # buildings: the sample grid (bigger pictures)
+const BSCAN_EVERY := 2           # buildings are looked for every this many unit scans
+const MAX_BSIL := 24             # building silhouettes drawn at most
 const SHADER := """
 shader_type canvas_item;
 uniform sampler2D mask_tex : filter_nearest;
@@ -57,6 +70,7 @@ void fragment() {
 """
 
 static var on := true          # (off: no silhouettes; the tests' before/after pictures)
+static var on_buildings := true  # (off: no building silhouettes; the before pictures of docs/building_silhouettes.md)
 static var _masks := {}        # Texture2D -> BitMap of its alpha (null: none to read: counted as opaque)
 var game: Node = null
 var hidden_units: Array = []     # the units drawn as silhouettes now (the tests read it)
@@ -64,12 +78,22 @@ var cover_of := {}               # Unit -> the Sprite2D covering it (null: a rec
 var _t := 0.0
 var _shader: Shader
 var _pool: Array = []            # Sprite2D silhouettes (each with its own ShaderMaterial)
+var hidden_buildings: Array = []  # the buildings (and rooted Brood creatures) drawn as silhouettes now (the tests read it)
+var bcover_of := {}              # Entity -> the Sprite2D covering it
+var _bpool: Array = []           # their silhouettes
+var _bscan := 0                  # unit scans since the buildings were looked for
+var _bnode: Node2D               # building silhouettes (drawn first: under the units' ones)
+var _unode: Node2D               # unit silhouettes
 
 
 func _ready() -> void:
 	z_index = 2
 	_shader = Shader.new()
 	_shader.code = SHADER % str(RIM)
+	_bnode = Node2D.new()
+	add_child(_bnode)
+	_unode = Node2D.new()
+	add_child(_unode)
 
 
 func _process(delta: float) -> void:
@@ -116,6 +140,10 @@ func _coverers(vr: Rect2) -> Array:
 
 ## Looks again for the units hidden behind a bigger picture.
 func scan() -> void:
+	_bscan -= 1
+	if _bscan <= 0:
+		_bscan = BSCAN_EVERY
+		scan_buildings()
 	hidden_units.clear()
 	cover_of.clear()
 	if game == null or not on:
@@ -196,7 +224,7 @@ static func covered_share(s: Sprite2D, c: Sprite2D) -> float:
 
 ## covered_share with both sprites' parts read already (_prep) and their rects given: the same samples, the same
 ## sums and the same answer, without a call per sample.
-static func _share(ps: Array, r: Rect2, pc: Array, cr: Rect2) -> float:
+static func _share(ps: Array, r: Rect2, pc: Array, cr: Rect2, sm := SAMPLES) -> float:
 	if ps.is_empty():
 		return 0.0
 	var dst: Rect2 = ps[0]
@@ -216,9 +244,9 @@ static func _share(ps: Array, r: Rect2, pc: Array, cr: Rect2) -> float:
 	var cbs: Vector2i = pc[6] if c_ok else Vector2i.ZERO
 	var mine := 0
 	var hit := 0
-	for j in SAMPLES.y:
-		for i in SAMPLES.x:
-			var p := r.position + Vector2((float(i) + 0.5) / float(SAMPLES.x) * r.size.x, (float(j) + 0.5) / float(SAMPLES.y) * r.size.y)
+	for j in sm.y:
+		for i in sm.x:
+			var p := r.position + Vector2((float(i) + 0.5) / float(sm.x) * r.size.x, (float(j) + 0.5) / float(sm.y) * r.size.y)
 			# (_opq(ps, p))
 			var lp: Vector2 = inv * p
 			var u := (lp.x - dst.position.x) / dst.size.x
@@ -328,8 +356,147 @@ static func _mask(t: Texture2D) -> BitMap:
 	return bm
 
 
+## The y a building or a rooted Brood creature is drawn in order at (lower = in front), its sprite, its picture's rect.
+func _structure(e: Node2D) -> Array:
+	if e is Building:
+		var b := e as Building
+		var bs: Sprite2D = b.sprite
+		if bs == null or bs.texture == null or not bs.visible:
+			return []
+		# (a Farm, a Mill: their parts sort on their own, the body at its sprite; the rest at the building's base point)
+		var y: float = bs.global_position.y if b.y_sort_enabled else b.global_position.y
+		return [y, bs, _sprite_rect(bs)]
+	var u := e as Unit
+	var us: Sprite2D = u.sprite
+	if us == null or us.texture == null or not us.visible:
+		return []
+	return [BroodRoot.sort_y(u), us, _sprite_rect(us)]
+
+
+## Looks again for the buildings (and rooted Brood creatures) hidden behind another one drawn in front of them.
+func scan_buildings() -> void:
+	hidden_buildings.clear()
+	bcover_of.clear()
+	if game == null or not on or not on_buildings:
+		return
+	var vr: Rect2 = game.view_rect.grow(64.0)
+	var st: Array = []           # [entity, sort y, sprite, rect, may be hidden, covers]
+	for b in game.buildings:
+		if b.dead or not b.visible or b.ghost:
+			continue
+		var sb := _structure(b)
+		if sb.is_empty() or not vr.intersects(sb[2]) or (sb[2] as Rect2).size.x < 2.0:
+			continue
+		var small: bool = b.size.x <= 1 and b.size.y <= 1     # (a palisade piece, a gate: neither hidden nor a coverer)
+		if small:
+			continue
+		st.append([b, sb[0], sb[1], sb[2]])
+	for u in game.units:
+		if u.dead or not u.visible or not u._k_nb or not BroodRoot.has_fp(u):
+			continue
+		var su := _structure(u)
+		if su.is_empty() or not vr.intersects(su[2]) or (su[2] as Rect2).size.x < 2.0:
+			continue
+		st.append([u, su[0], su[1], su[2]])
+	if st.size() < 2:
+		return
+	var preps := {}
+	var best := {}               # entity -> [share, coverer sprite]
+	for a in st:                 # a: the one that may be hidden
+		var ar: Rect2 = a[3]
+		var ay: float = a[1]
+		for c in st:             # c: drawn in front of it?
+			if c == a or float(c[1]) <= ay + 0.5:
+				continue
+			var cr: Rect2 = c[3]
+			if not ar.intersects(cr):
+				continue
+			var asp: Sprite2D = a[2]
+			var csp: Sprite2D = c[2]
+			if not preps.has(asp):
+				preps[asp] = _prep(asp)
+			if not preps.has(csp):
+				preps[csp] = _prep(csp)
+			var share := _share(preps[asp], ar, preps[csp], cr, BSAMPLES)
+			if share < BCOVER:
+				continue
+			if not best.has(a[0]) or share > float(best[a[0]][0]):
+				best[a[0]] = [share, csp]
+	for e in best:
+		hidden_buildings.append(e)
+		bcover_of[e] = best[e][1]
+		if hidden_buildings.size() >= MAX_BSIL:
+			break
+
+
+## The hidden building whose silhouette is drawn at world point p (its own picture and its coverer's both opaque
+## there), or null: a click on the silhouette picks it (Game.entity_at).
+func building_at(p: Vector2) -> Building:
+	var best: Building = null
+	var by := -INF
+	for e in hidden_buildings:
+		if not (e is Building) or not is_instance_valid(e) or e.dead or not e.visible:
+			continue
+		var s: Sprite2D = (e as Building).sprite
+		var c = bcover_of.get(e)
+		if s == null or s.texture == null or c == null or not is_instance_valid(c):
+			continue
+		if opaque_at(s, p) and opaque_at(c, p):
+			var y: float = (e as Building).global_position.y
+			if y > by:               # (of two silhouettes there, the one drawn in front)
+				by = y
+				best = e
+	return best
+
+
+func _copy_sil(sil: Sprite2D, s: Sprite2D, col: Color, c) -> void:
+	sil.visible = true
+	sil.texture = s.texture
+	sil.centered = s.centered
+	sil.offset = s.offset
+	sil.flip_h = s.flip_h
+	sil.flip_v = s.flip_v
+	sil.region_enabled = s.region_enabled
+	sil.region_rect = s.region_rect
+	sil.hframes = maxi(1, s.hframes)
+	sil.vframes = maxi(1, s.vframes)
+	sil.frame = clampi(s.frame, 0, sil.hframes * sil.vframes - 1)
+	sil.global_transform = s.get_global_transform()
+	sil.self_modulate = col
+	var m: ShaderMaterial = sil.material
+	if c != null and is_instance_valid(c) and (c as Sprite2D).texture != null:
+		_set_mask(m, c)
+	else:
+		m.set_shader_parameter("use_mask", 0.0)
+
+
+## Each frame: the building silhouettes follow their pictures (a site rising, a mill turning) and their coverers'.
+func _follow_buildings() -> void:
+	var n := 0
+	for e in hidden_buildings:
+		if not is_instance_valid(e) or e.dead or not e.visible:
+			continue
+		var s: Sprite2D = e.sprite
+		if s == null or s.texture == null or not s.visible:
+			continue
+		while _bpool.size() <= n:
+			var sp := Sprite2D.new()
+			var m := ShaderMaterial.new()
+			m.shader = _shader
+			sp.material = m
+			(_bnode if _bnode != null else self).add_child(sp)
+			_bpool.append(sp)
+		var col: Color = e.cloth_colour()
+		col.a = BFILL
+		_copy_sil(_bpool[n], s, col, bcover_of.get(e))
+		n += 1
+	for i in range(n, _bpool.size()):
+		(_bpool[i] as Sprite2D).visible = false
+
+
 ## Each frame: the pooled silhouettes follow their units' sprites (frame, flip, place) and their coverers' pictures.
 func _follow() -> void:
+	_follow_buildings()
 	var n := 0
 	for u in hidden_units:
 		if not is_instance_valid(u) or u.dead:
@@ -370,7 +537,7 @@ func _sil(i: int) -> Sprite2D:
 		var m := ShaderMaterial.new()
 		m.shader = _shader
 		sp.material = m
-		add_child(sp)
+		(_unode if _unode != null else self).add_child(sp)
 		_pool.append(sp)
 	return _pool[i]
 

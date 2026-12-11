@@ -7297,6 +7297,12 @@ func entity_at(p: Vector2, _any := true) -> Entity:
 	for b in buildings:
 		if b.size.x == 1 and b.size.y == 1 and b.rect().has_point(p) and not hidden_ghost(b, who) and shown_to_commander(b):
 			return b
+	# a building tucked behind another, drawn as a silhouette over it (OccludedLook.building_at): a click on the
+	# silhouette picks it, not the building in front (the owner, 2026-12-11; docs/building_silhouettes.md)
+	if net_cmd_team < 0 and occluded_layer != null:
+		var hb := occluded_layer.building_at(p)
+		if hb != null and not hidden_ghost(hb, who) and shown_to_commander(hb):
+			return hb
 	# of the buildings under the click (footprint or picture), the one drawn in front (lowest on the map): they were
 	# asked in the order they were built, so a click on a Foundry's roof could pick an older Barracks behind it, or the
 	# other way round (playtest 2026-11-21)
