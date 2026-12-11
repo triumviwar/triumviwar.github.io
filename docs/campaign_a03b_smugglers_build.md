@@ -19,6 +19,7 @@ The slot's two branches also got their VERSIONS (by b01 `saved`, each guide show
 | the pilot (WATCH) | scripts/campaign/pilots/a03b_smugglers.gd (made from a03_plateau's) |
 | the sim | tools/sim_campaign_a03b.gd (drives that pilot) |
 | the test | tools/test_campaign_a03b.gd (also checks a03_plateau's versions) |
+| the map preview | assets/maps/campaign_smugglers_face.png (tools/make_map_previews.gd campaign:smugglers_face) |
 | a new role | scripts/campaign/rebels.gd "mendonca" (the river trader's art stands in) |
 | a03's versions | tools/campaign/make_a03_mission.py (rerun: campaign/missions/a03_plateau.json) |
 | an engine fix | scripts/campaign/campaign_menu.gd _end_panel: a side's "next" may be a list (the nest's win crashed the end panel with a list) |
@@ -111,7 +112,30 @@ tree's rule a03b is only played when teles is quiet.
 
 ## Balance (tools/sim_campaign_a03b.gd: the pilot, which WATCH also uses)
 
-SIM_RESULTS
+The pilot walks Valadares by waypoints (up the chimney or the ledge, the three marks in turn), the musketeers round him
+fighting anything awake within 6 tiles (the sleeping sentries are not foes to it, so it passes them), the guides at his
+heels, Mendonça waiting at the cove; it answers the map; in Part 3 it crosses the top to the way the Sire did not come.
+The nest's pilot does nothing while asleep, then sends every hunter and the Sire at the nearest of the party. The machine
+was badly overloaded while these ran (each run was retried after the system killed it for memory); the results are
+single runs, so the "party" band varies run to run.
+
+| side, run (b01's canon unless said) | result | time |
+| --- | --- | --- |
+| party, WATCH (tools/test_campaign_watch.gd full) | WON | 4:55 |
+| party, active, NORMAL, by the chimney | WON, `party` few (3 of 8); an earlier run some (5 of 8) | 4:51 |
+| party, active, EASY | WON, all (8) | 4:58 |
+| party, active, HARD | WON, all (8) | 4:54 |
+| party, active, by the ledge | WON, all (8) (the Sire came up the chimney; the party went down the ledge) | 4:52 |
+| party, active, few saved (NO GUIDE) | WON, all (9) | 4:54 |
+| party, active, many saved (TWO GUIDES) | WON, all (9) | 4:57 |
+| party, passive | LOST at dawn (13:00): checked by the test (not simmed: the machine was too slow) | 13:00 |
+| nest, active, NORMAL | LOST: the party got away, 11 of 14 (a03's nest on NORMAL loses the same way since campaign-fixes-1121) | 5:01 |
+| nest, active, HARD | LOST: the party got away, 17 of 20 | 5:04 |
+
+Reading: like a03 the bot knows the way; a person in the night mist explores, wakes a sentry now and then and must
+kill it within 20 s, so a party player probably takes 8-12 minutes, inside the 13:00 dawn. Part 3 is the fight: the
+Sire hunts the nearest of the party (on NORMAL it reached the cove first once and met the men coming down: 3 of 8).
+The nest's side, as in a03, is hard for a bot that just charges: the escort holds.
 
 ## Stills: the prompts for the owner (ChatGPT, one request each, at most 3 reference images; each prompt stands alone)
 
@@ -184,4 +208,12 @@ map's look (no new props: the boat, tents, crates, mist wisps).
 
 ## Tests run
 
-TEST_RESULTS
+All run headless with Godot 4.7 stable, one at a time (a private user:// folder):
+- tools/test_campaign_a03b.gd: 0 failures (162 checks: data, texts, branch_of and next, seats, map and stills, the
+  three versions of both branches, the sentries woken / silenced / crying out, the party played through both ways with
+  the flags read under a03_plateau's id, the defeats, the nest, the difficulty).
+- tools/test_campaign_a03.gd: 0 failures (its "few saved" check now expects the two Barra men: 8 people, was 6).
+- tools/test_campaign.gd: 0 failures. tools/test_story_tree.gd: ALL PASSED.
+- tools/test_roster_ladder.gd: 0 failures. tools/test_war_map.gd: 0 failures. tools/test_map_previews.gd: PASS (the
+  bundled assets/maps/campaign_smugglers_face.png made by tools/make_map_previews.gd).
+- tools/test_campaign_watch.gd full only=a03b_smugglers,a03_plateau: PASSED, both WATCHED runs won.
