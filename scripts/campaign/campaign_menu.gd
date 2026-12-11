@@ -1033,7 +1033,7 @@ static func talk_entry(tk: Dictionary, p: Dictionary) -> Dictionary:
 	var out: Dictionary = {}
 	for e in tk.get("entries", []):
 		var aft := String(e.get("after", ""))
-		if (aft == "" or (p["done"] as Dictionary).has(aft)) and flags_ok(e.get("flag", {}), p) and sides_ok(e, p) \
+		if (aft == "" or Campaign.is_done(aft, p)) and flags_ok(e.get("flag", {}), p) and sides_ok(e, p) \
 				and (not e.has("heir") or String(e["heir"]) == Campaign.heir()) and hub_flags_ok(e.get("hub_flag", {})):
 			out = e
 	return out

@@ -582,6 +582,10 @@ static func unlocked(id: String, p: Dictionary = {}) -> bool:
 	var sl := storyline_of(id)
 	if (p["done"] as Dictionary).has(id):
 		return true
+	# THE STORY TREE: "only_if": a condition decided before the match (cond_before: "past" flags...) that must hold for
+	# this branch to open at all (a07b_porta_pia: only when a04's broken ones were melted)
+	if mission(id).has("only_if") and not open_all and not cond_before(mission(id)["only_if"], "", difficulty()):
+		return false
 	# a CROSSING (a07: "needs": [missions]): open only once every one of them is finished, whichever led to it
 	var needs: Array = mission(id).get("needs", []) if not sl.is_empty() else []
 	if not needs.is_empty():
@@ -594,7 +598,7 @@ static func unlocked(id: String, p: Dictionary = {}) -> bool:
 			var fv: Variant = ((p["done"] as Dictionary).get(pr[0], {}) as Dictionary).get("flags", {}).get(pr[1], null) if pr.size() == 2 else null
 			if fv != null and str(fv) == str(nf.get("is", "")):
 				needs = needs + (nf.get("needs", []) as Array)
-		return needs.all(func(n) -> bool: return (p["done"] as Dictionary).has(need_id(n)) or not need_holds(n))
+		return needs.all(func(n) -> bool: return is_done(need_id(n), p) or not need_holds(n))
 	if not sl.is_empty() and storyline_open(sl, p) and String((sl["missions"] as Array)[0]) == id:
 		return true
 	return (p["reached"] as Array).has(id)
@@ -613,12 +617,20 @@ static func need_holds(n: Variant) -> bool:
 ## The mission after `id` when `side_id` won it ("" none: not written yet). "next" is {side: id} (the story's branch
 ## by who won) or one id for every outcome; without it, the next mission of the same storyline. ("" also when the
 ## story goes on in the storylines this mission opens: `opens`.)
-static func next_of(id: String, side_id: String) -> String:
+## THE STORY TREE: a "next" (or a side's) may also be a list [{"if": {"flag": {name: value}}, "id"}, ..., {"id"}]: the
+## first whose flags (this mission's choices, `flags`) hold, the last without "if" the default.
+static func next_of(id: String, side_id: String, flags: Dictionary = {}) -> String:
 	var m := mission(id)
 	if m.has("next"):
 		var n: Variant = m["next"]
 		if n is Dictionary:
-			return String((n as Dictionary).get(side_id, ""))
+			n = (n as Dictionary).get(side_id, "")
+		if n is Array:
+			for br in n:
+				var fl: Dictionary = (br as Dictionary).get("if", {}).get("flag", {})
+				if fl.keys().all(func(k) -> bool: return str(flags.get(k, "")) == str(fl[k])):
+					return String(br.get("id", ""))
+			return ""
 		return String(n)
 	var ids: Array = storyline_of(id).get("missions", [])
 	var i := ids.find(id)
@@ -630,7 +642,7 @@ static func next_of(id: String, side_id: String) -> String:
 static func record(id: String, mode: String, winner_side: String, my_side: String, flags: Dictionary = {}) -> String:
 	var p := progress()
 	var counts := winner_side != "" and (winner_side == my_side or mode == "versus")
-	var nxt := next_of(id, winner_side) if counts else ""
+	var nxt := next_of(id, winner_side, flags) if counts else ""
 	if counts:
 		var done: Dictionary = p["done"]
 		var e: Dictionary = done.get(id, {})
@@ -661,8 +673,28 @@ static func record(id: String, mode: String, winner_side: String, my_side: Strin
 ## A flag a finished mission left (its choices: MissionRun.flags), or null. Later missions read it with the "past"
 ## condition, e.g. {"past": {"p01_leaf.families": "save"}}.
 static func flag(mission_id: String, name: String) -> Variant:
-	var e: Dictionary = (progress()["done"] as Dictionary).get(mission_id, {})
+	var e: Dictionary = done_entry(mission_id)
 	return e.get("flags", {}).get(name, null)
+
+
+## THE STORY TREE (docs/campaign_act1_tree.md): a slot's other DISTINCT mission names the built one it stands for with
+## "branch_of" (a01b_marseille: "branch_of": "a01_presses"). The built one's done entry, else the done entry of a
+## mission that is its branch: later missions read "a01_presses.presses" and a crossing's "needs" holds whichever
+## branch was played.
+static func done_entry(mission_id: String, p: Dictionary = {}) -> Dictionary:
+	if p.is_empty():
+		p = progress()
+	var done: Dictionary = p["done"]
+	if done.has(mission_id):
+		return done[mission_id]
+	for k in done:
+		if String(mission(String(k)).get("branch_of", "")) == mission_id:
+			return done[k]
+	return {}
+
+
+static func is_done(mission_id: String, p: Dictionary = {}) -> bool:
+	return not done_entry(mission_id, p).is_empty()
 
 
 ## A mission's OPENING or ENDING (StillShow): its pages [{"still", "lines": [line ids]}] (the ending: for the side that

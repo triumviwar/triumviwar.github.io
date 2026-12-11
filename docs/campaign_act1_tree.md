@@ -124,8 +124,14 @@ one (kept as hidden marks, `grace_hollweg` and `grace_lindqvist`):
 
 ## What it needs
 
-- Engine: nothing new beyond `version_data` and the `if`/`needs_if` pieces already built; a choice may now open a
-  different mission id for the next slot (the hub's GO TO list and the war map show only the branch you're on).
+- Engine (BUILT 0.38.469, tools/test_story_tree.gd): a slot's other distinct mission carries `"branch_of": "<the built
+  mission>"` (Campaign.done_entry / is_done: its flags read under the built one's id, so "past": {"a01_presses.presses"}
+  holds whichever branch was played, and a crossing's "needs" counts it); a mission's `"next"` (or a side's) may be a
+  list `[{"if": {"flag": {name: value}}, "id"}, ..., {"id"}]` read against the choices just made; `"only_if"` (a
+  condition decided before the match) shuts a branch unless it holds (a07 / a07b by a04's broken ones).
+- The fixed ids of the seven new missions: a01b_marseille, a02b_refugee_road, a03b_smugglers, a04b_barges,
+  a05b_long_way, a06b_pulpits, a07b_porta_pia. The wiring (the "next" lists of p01, b01, c01, a01-a06 and their
+  branches, the storylines' lists, a07's only_if) is done when each is merged.
 - Per distinct mission: a map (or a reused one), a mission file, a pilot (CLAUDE.md rule), a sim, tests, stills.
 - Per version: a `version_data` block, lines, a pilot check that the version still wins.
 - New choices in a01, a02, a05 and a07 need their flags added to the built missions.

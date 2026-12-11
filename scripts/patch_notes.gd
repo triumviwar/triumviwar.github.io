@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.469", "items": [
+		"Behind the scenes: the campaign can now branch to a different mission depending on a choice.",
+	]},
 	{"v": "0.38.468", "items": [
 		"Campaign, Act 1: four new choices. The Printing Houses: burn the presses or seize them for the Church. The Fürth Line: hold the river or fall back to the barges. The Specimens: rest for the wounded or push on. The Council of Rome: send the last reserve and Father Ferrer to the Sant'Angelo bridge or Ponte Sisto, where Ferrer falls at dawn. Older choices now name the good each side protects.",
 	]},

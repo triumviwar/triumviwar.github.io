@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.469": ["Dietro le quinte: la campagna ora può diramarsi verso una missione diversa a seconda di una scelta."],
 	"0.38.468": ["Campagna, atto 1: quattro nuove scelte. Le Tipografie: bruciare i torchi o sequestrarli per la Chiesa. La Linea di Fürth: tenere il fiume o ripiegare sulle chiatte. Gli Esemplari: riposare per i feriti o proseguire. Il Concilio di Roma: mandare l'ultima riserva e padre Ferrer al ponte Sant'Angelo o a Ponte Sisto, dove Ferrer cade all'alba. Le scelte precedenti ora nominano il bene che ciascuna parte protegge."],
 	"0.38.467": ["Nuova grafica da revisionare (non ancora nel gioco): lo Sfidante Velenoso su due zampe, stendardi di guerra, un sigillo, un trofeo e altro."],
 	"0.38.466": ["Lo Sfidante Tiranno è stato ridisegnato in tutte le visuali: ora sta in piedi e corre su due zampe, con le braccine raccolte al petto, invece di correre a quattro zampe."],
