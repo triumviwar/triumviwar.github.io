@@ -142,11 +142,31 @@ at Lyon": in this branch there was none, so a06 says its "no word from inside th
 
 ## Balance (tools/sim_campaign_a01b.gd: the pilot, NORMAL unless said)
 
-SIM_RESULTS
+The pilot plays fair: it does not know which warehouses are depots. Its riders go round every warehouse and house lot
+(nearest first) stopping 4 s at each door, four Musketeers break a depot once found, the other Musketeers and the Watch
+keep the three piers and shoot the porters, Father Tomasz calms the refugees (SOME) and follows the money; in Part 2
+everyone goes for the paymaster. The headless sim runs slowly on a shared cloud machine (several jobs at once).
+
+| run | result | time | guns landed |
+| --- | --- | --- | --- |
+| active, NORMAL, `north`, SOME (4 depots of 12, 5 s search) | WON, paymaster taken, `port` calm | 6:18 | 0 |
+| active, NORMAL, `south`, MANY | WON, taken, calm | 4:30 | 0 |
+| active, NORMAL, `east`, FEW | WON, taken, calm | 3:11 | 0 |
+| active, EASY, SOME (random layout: `east`) | WON, taken, calm | 4:15 | 0 |
+| active, HARD, SOME (random: `south`) | WON, taken, calm | 6:25 | 0 |
+| active, NORMAL, `north`, SOME, the FIRST build (3 depots of 8, 3 s search, the door broken in) | won | 2:39 | 0 |
+| passive (nothing done), NORMAL, `north`, FEW | LOST: the Assembly is armed (2 guns a landing) | 6:18 | 14 |
+| a01_presses with its versions: active, NORMAL, `river`, SOME (default) | WON, `lyon` calm (the pilot calmed Fourvière first) | 7:43 | - |
+| WATCH (tools/test_campaign_watch.gd, 240 s): a01b_marseille and a01_presses | the computer plays crown, nothing recorded | - | - |
+
+Reading: the pilot is quicker than a person will be: it guards the piers from the first landing and its riders search
+every door (a person probably needs 12-20 minutes and lets some porters through). A player who does nothing loses at
+about 6:20 (every landing reaches a depot). The guns' pressure is real only while the piers are not held: that is the
+lesson (hold the piers, then hunt). Numbers to tune with real players (the period, the guns' top, the search seconds).
 
 ## No waiting
 
-The longest stretch with nothing new (MissionRun.longest_idle) in the pilot's runs: SIM_IDLE. A landing every 55 s, the
+The longest stretch with nothing new (MissionRun.longest_idle) in the pilot's runs: 11-21 s (OVER 45 s only for the passive run: 55 s, nothing done by the player). A landing every 55 s, the
 leads, the version's lines at 0:30, the stirring every 40 s (SOME), the Watch's hint every 2:30 from 6:00, Part 2 at once
 after the fourth depot, Part 3 told in lines over ~20 s, the choice.
 
@@ -300,4 +320,20 @@ mission's `lines` and `triggers` (the generator lists them in order). Every line
 
 ## Tests run
 
-TESTS_RUN
+- tools/test_campaign_a01b.gd: 122 checks, 0 failures (the data and translations, THE STORY TREE: branch_of, only_if,
+  next by THE PRESSES for both a01 missions; the seats, the map, the stills, the roster rung; THE VERSIONS by c01 `saved`
+  few / some / many / none; the layouts (random, each), the disguise (5 s), the depots' men; Part 1's landings, a porter
+  at a plain warehouse and at a depot, the pay, the three leads, a depot burned, the Watch's hints; SOME's stirring and
+  calming; Part 2's flight, the capture; Part 3, THE PRESSES, the win, the ending by the flags, the flags read under
+  a01_presses' id, the next mission by the choice (a06b_pulpits / a06_barricades); the paymaster sailing; the defeats;
+  versus; EASY and HARD).
+- tools/test_campaign_a01.gd: 154 checks, 0 failures (its old checks unchanged; added: the next list, and a `_versions`
+  section: few / some / many / none, the refugees on Fourvière, the Nuremberg men, the carter, the stirring, a stirred
+  refugee on a square = temper +1, the calming).
+- tools/test_campaign.gd: 144 checks, 0 failures. tools/test_story_tree.gd: all passed. tools/test_campaign_watch.gd
+  `only=a01b_marseille,a01_presses until=240`: passed (0 failed).
+- Every headless run ends with "Aborted" (exit 134) after its last line: the engine's shutdown on this machine. Runs were
+  one at a time with their own user data folder (XDG_DATA_HOME) because other jobs share the machine; two runs were
+  killed by the machine running out of memory (other jobs' Godots) and run again.
+- Not run: tools/test_campaign_save.gd (it covers Campaign.mission_ids(): a01b joins it when the merge lists it in the
+  storyline), the faction and AI tests (no unit, price or skirmish rule changed). Not played on two devices.
