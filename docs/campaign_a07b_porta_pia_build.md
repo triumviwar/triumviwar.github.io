@@ -87,7 +87,26 @@ Read (missing = canon): as a07 (c01 `gate` / `bells`, a03 `map`, b01 `clutch` / 
 
 ## Balance (tools/sim_campaign_a07b.gd and tools/sim_campaign_a07.gd)
 
-See the table at the end (filled from the sim runs).
+The bot is a07's (the pilot extends it): the guard's Musketeers over the three bridges' west feet, a gun at Ripetta and
+at Sisto, the King in the castle's yard; Father Tomasz with the four Horsemen calls Navona, Popolo and Campo de' Fiori,
+then the riders put out fires; two Missionaries to the far squares; gold buys Musketeers. Flags canon unless said
+(a04 `broken` melted). Godot 4.7 headless, this branch.
+
+| run | version | result | time | `rome` (of 6; a07 of 5) | `people` (of 18) | fires put out |
+| --- | --- | --- | --- | --- | --- | --- |
+| a07b NORMAL (WATCH) | spared_drawn | WON at dawn | 12:08 | some (3) | many (18) | 1 |
+| a07b EASY | spared_drawn | WON at dawn | 10:20 | all (6) | many (18) | 9 |
+| a07b HARD | spared_drawn | WON at dawn | 13:56 | some (3) | many (18) | 0 |
+| a07b NORMAL, `varenne` executed, `map` withheld, `cages` all, `lost_to_machine` 3 | executed_withheld | WON at dawn | 12:08 | few (2) | many (18) | 0 |
+| a07b passive (nothing done), NORMAL | spared_drawn | LOST: the machines walk into Saint Peter's Square | 9:46 | - | (17 ran by themselves) | 0 |
+| a07 NORMAL, `map` withheld (the Council with its new version) | spared_withheld | WON at dawn | 12:48 | all (5) | many (18) | 11 |
+
+Reading: the Porta Pia wins on every level for a player who guards the bridges and sends a priest round, and is lost
+by one who does nothing (later than a07: the batch walks the long way from the gate). The walls' houses burn first and
+far from the bridges, so the careful bot saves fewer quarters than in a07 (the riders are busy with the people while the
+gate's fires spread); the cell for Varenne costs one more quarter. The versions do not change who wins.
+NOTE: the box these ran on was shared with seven other jobs (several runs were killed for memory and re-run); the
+numbers are one run each.
 
 ## Stills: prompts for the owner (ChatGPT, one request each, at most 3 references; each stands alone)
 
@@ -147,3 +166,12 @@ Hollweg's and Ferrer's in theirs; Tomasz (young) as a07.
 8. The Porta Pia reuses Rome's map and adds the walls' houses as mission buildings rather than a new map.
 9. Engine: `Campaign.unlocked` lets an unlisted branch keep its slot's `needs` (one line); everything else in the
    engine was already there (versions, only_if, branch_of).
+
+## Tests run
+
+Godot 4.7 headless, one at a time, a private user:// dir: `test_campaign_a07b` 0 failures (both branches' versions,
+only_if both ways, the needs, branch_of flags, the night, THE BRIDGES, dawn and THE MARTYR, more than two sides),
+`test_story_tree` ALL PASSED, `test_campaign` 0 failures, `test_campaign_a07` 1 failure that is ON MAIN TOO ("the
+prologue line reaches Rome (Act 2 after it)": e01_brazil sits after a07 in the prologue line without needing it; not
+touched here). `test_campaign_watch` was not run (it plays every mission; the box was shared and short of memory): the
+pilot's WATCH win is the sim's NORMAL run above. `python3 tools/i18n_build.py` builds with every new text in pt and es.
