@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.475", "items": [
+		"A building hidden behind a taller one shows through as a silhouette in its side's colour, like units do, and a click on it selects it.",
+	]},
 	{"v": "0.38.474", "items": [
 		"The Tyrant Challenger's walk facing east and west is no longer smaller than its other views.",
 	]},

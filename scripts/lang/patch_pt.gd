@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.475": ["Um prédio escondido atrás de outro mais alto aparece como silhueta na cor do seu lado, como as unidades, e um clique nele o seleciona."],
 	"0.38.474": ["A caminhada do Desafiante Tirano virado para leste e oeste não é mais menor que as outras direções."],
 	"0.38.473": ["Vozes para as novas missões do Ato 1 e suas novas versões: 495 falas gravadas."],
 	"0.38.472": ["Lista de gravação de vozes para as novas missões do Ato 1."],

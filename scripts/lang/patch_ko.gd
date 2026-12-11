@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in ko: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.475": ["더 높은 건물 뒤에 가려진 건물은 유닛처럼 자기 편 색의 실루엣으로 보이며, 클릭하면 선택됩니다."],
 	"0.38.474": ["타이런트 챌린저가 동쪽과 서쪽을 향해 걸을 때 더 이상 다른 방향보다 작지 않습니다."],
 	"0.38.473": ["1막 새 임무와 새 버전의 음성: 495개 대사 녹음."],
 	"0.38.472": ["1막 새 임무를 위한 음성 녹음 목록."],
