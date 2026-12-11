@@ -14,6 +14,8 @@ extends SceneTree
 ##     and by Lindqvist killed, the loss when the cages get away;
 ##   - THE DIFFICULTY: the dawn and the canoes' clocks and the pack's numbers on EASY and HARD, the player's side never
 ##     scaled;
+##   - THE VERSIONS (the Act 1 story tree: b01's clutch x saved cut to three, shared with a05b_long_way): STOCK, FRESH
+##     (two Nazaré hunters), THIN (the canoes leave sooner);
 ##   - THE HUB and THE WAR MAP after it.
 ##   godot --headless --fixed-fps 30 --script res://tools/test_campaign_a05.gd
 ## Prints CHECK lines, then "campaign_a05: N failures"; exit code 1 on a failure. (Leaves user://campaign.json as it was.)
@@ -137,18 +139,21 @@ func _n(g: Game, t: int, kind: String) -> int:
 	return g.units.filter(func(u): return not u.dead and u.team == t and u.kind == kind).size()
 
 
+func _on(part: String) -> bool:
+	for a in OS.get_cmdline_user_args():
+		if a.begins_with("only="):
+			return (a.substr(5).split(",") as Array).has(part)
+	return true
+
+
+## `-- only=flags,versions,...` runs only those parts (the data checks always): a machine short of memory runs it in
+## pieces.
 func _run() -> void:
 	await process_frame
 	_data()
-	await _flags()
-	await _cart()
-	await _expedition_play()
-	await _long_way()
-	await _night_rested()
-	await _defeats()
-	await _creatures_play()
-	await _difficulty()
-	await _hub()
+	for part in ["flags", "versions", "cart", "expedition_play", "long_way", "night_rested", "defeats", "creatures_play", "difficulty", "hub"]:
+		if _on(part):
+			await call("_" + part)
 	_finish()
 
 
@@ -262,6 +267,40 @@ func _flags() -> void:
 	r = g.mission
 	_step(g, 0.5)
 	check("many saved: room for four cages", int(r.counters["room"]) == 4)
+
+
+# ================================================================== the versions (the Act 1 story tree)
+
+func _versions() -> void:
+	var m := Campaign.mission(MID)
+	for row in [[{}, "stock"], [{"clutch": "burned"}, "fresh"], [{"saved": "few"}, "thin"], [{"clutch": "burned", "saved": "few"}, "fresh"], [{"saved": "many"}, "stock"]]:
+		_progress(row[0])
+		check("version by b01 %s: %s" % [str(row[0]), row[1]], MissionAct2.version_of(m) == row[1], MissionAct2.version_of(m))
+	check("the versions' labels", (m["versions"]["labels"] as Dictionary).keys() == ["stock", "fresh", "thin"])
+	_progress({})
+	var g := await _start()
+	var r: MissionRun = g.mission
+	_step(g, 0.5)
+	_walk(g, 50.0)
+	check("versions, stock: the flag, no Nazaré hunters, no version lines", r.flags.get("version", "") == "stock" and r.tagged("nazare").is_empty()
+		and not r.said_ids.has("l_v_fresh") and not r.said_ids.has("b_v_thin"))
+	_progress({"clutch": "burned"})
+	g = await _start()
+	r = g.mission
+	_step(g, 0.5)
+	_walk(g, 50.0)
+	check("versions, fresh: two Nazaré hunters (not counted among the guns), Lindqvist says so", r.flags.get("version", "") == "fresh" and r.tagged("nazare").size() == 2
+		and r.tagged("nazare").all(func(u): return u.kind == "musketeer" and u.team == r.team_index("expedition")) and r.tagged("guns").size() == 6 and r.said_ids.has("l_v_fresh"))
+	_progress({"saved": "few"})
+	g = await _start()
+	r = g.mission
+	await _taking(g, r, "versions, thin: ", ["w", "m", "e"])
+	_walk(g, g.clock + 6.0)
+	_put(g, [r.tagged("cart_w")[0]], r.area_rect("landing_near"))
+	_step(g, g.clock + 0.5)
+	check("versions, thin: the canoes leave sooner (2:30)", r.fired.has("part3") and is_equal_approx(float(r.clocks["canoes"]) - float(r.fired["part3"]), 150.0))
+	_walk(g, maxf(g.clock, 46.0) + 1.0)
+	check("versions, thin: Benedito's warning", r.flags.get("version", "") == "thin" and r.said_ids.has("b_v_thin"))
 
 
 # ================================================================== the cage cart (the engine)

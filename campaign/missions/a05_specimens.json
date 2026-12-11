@@ -16,6 +16,32 @@
 	},
 	"expansion_spots": false,
 	"manual_end": true,
+	"versions": {
+		"pick": [
+			{
+				"if": {
+					"past": {
+						"b01_specimen.clutch": "burned"
+					}
+				},
+				"id": "fresh"
+			},
+			{
+				"if": {
+					"past": {
+						"b01_specimen.saved": "few"
+					}
+				},
+				"id": "thin"
+			}
+		],
+		"default": "stock",
+		"labels": {
+			"stock": "A BREEDING STOCK: the eggs Lindqvist saved at the station have hatched. Three beds of young, the young Sire among them.",
+			"fresh": "A FRESH START: the clutch burned at the station. Two beds of young, and two of Nazaré's hunters with the expedition.",
+			"thin": "FEW PADDLERS: few of Nazaré came home from the station. The canoes hold two cages and leave sooner."
+		}
+	},
 	"mend_allies": true,
 	"difficulty": {
 		"easy": {
@@ -543,6 +569,19 @@
 				}
 			},
 			"fixed": true
+		},
+		{
+			"team": "expedition",
+			"kind": "musketeer",
+			"as": "hired_gun",
+			"name": "Nazaré hunter",
+			"count": 2,
+			"at": "camp",
+			"tag": "nazare",
+			"fixed": true,
+			"if": {
+				"version": "fresh"
+			}
 		},
 		{
 			"team": "convoy",
@@ -1248,6 +1287,54 @@
 				{
 					"say": [
 						"tip_porters"
+					]
+				}
+			]
+		},
+		{
+			"id": "v_fresh",
+			"when": {
+				"all": [
+					{
+						"time": 3
+					},
+					{
+						"playing": "expedition"
+					},
+					{
+						"version": "fresh"
+					}
+				]
+			},
+			"delay": 42,
+			"do": [
+				{
+					"say": [
+						"l_v_fresh"
+					]
+				}
+			]
+		},
+		{
+			"id": "v_thin",
+			"when": {
+				"all": [
+					{
+						"time": 3
+					},
+					{
+						"playing": "expedition"
+					},
+					{
+						"version": "thin"
+					}
+				]
+			},
+			"delay": 42,
+			"do": [
+				{
+					"say": [
+						"b_v_thin"
 					]
 				}
 			]
@@ -4200,6 +4287,12 @@
 						"id": "trail",
 						"set": "failed"
 					}
+				},
+				{
+					"objective": {
+						"id": "landing",
+						"set": "failed"
+					}
 				}
 			]
 		},
@@ -4252,6 +4345,27 @@
 				{
 					"ping": {
 						"area": "crates"
+					}
+				}
+			]
+		},
+		{
+			"id": "canoes_thin",
+			"when": {
+				"all": [
+					{
+						"fired": "part3"
+					},
+					{
+						"version": "thin"
+					}
+				]
+			},
+			"do": [
+				{
+					"clock": {
+						"name": "canoes",
+						"secs": 150
 					}
 				}
 			]
@@ -4995,6 +5109,14 @@
 						"leader": "lindqvist",
 						"within": 2
 					}
+				},
+				{
+					"order": {
+						"tag": "nazare",
+						"do": "follow",
+						"leader": "lindqvist",
+						"within": 3
+					}
 				}
 			]
 		},
@@ -5173,6 +5295,15 @@
 						"do": "follow",
 						"leader": "lindqvist",
 						"within": 2
+					}
+				},
+				{
+					"order": {
+						"tag": "nazare",
+						"do": "follow",
+						"leader": "carts",
+						"within": 4,
+						"fight": 7
 					}
 				}
 			]
@@ -5604,6 +5735,16 @@
 			"who": "lindqvist",
 			"to": "expedition",
 			"text": "I am hurt. Keep them off me!"
+		},
+		"l_v_fresh": {
+			"who": "lindqvist",
+			"to": "expedition",
+			"text": "We were so few that Benedito sent two of Nazaré's hunters with us."
+		},
+		"b_v_thin": {
+			"who": "benedito",
+			"to": "expedition",
+			"text": "Few of Nazaré came home from the station, Doctor. My paddlers will not wait long."
 		},
 		"l_end_all": {
 			"who": "lindqvist",
