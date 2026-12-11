@@ -580,6 +580,8 @@ static func unlocked(id: String, p: Dictionary = {}) -> bool:
 	if p.is_empty():
 		p = progress()
 	var sl := storyline_of(id)
+	if sl.is_empty() and mission(id).has("branch_of"):
+		sl = storyline_of(String(mission(id)["branch_of"]))      # (a branch not listed yet keeps its slot's crossing needs)
 	if (p["done"] as Dictionary).has(id):
 		return true
 	# THE STORY TREE: "only_if": a condition decided before the match (cond_before: "past" flags...) that must hold for

@@ -7,7 +7,7 @@ var pilot = Pilot.new()      # (campaign-watch: the play is the game's own pilot
 ## saved. A balance check: a player who plays it wins on NORMAL; a player who does nothing loses (the creatures or the
 ## machines reach Saint Peter's Square).
 ##   godot --headless --fixed-fps 30 --script res://tools/sim_campaign_a07.gd -- [active] [diff=easy|normal|hard]
-##        [cages=few|some|all] [broken=kept|melted] [varenne=spared|executed] [lost=<n>] [until=<seconds>]
+##        [cages=few|some|all] [broken=kept|melted] [varenne=spared|executed] [map=drawn|withheld] [lost=<n>] [until=<seconds>]
 ## The flags are written into the progress file for the run (and the player's own progress put back after).
 ## The bot: the guard's muskets and guns split over the three bridges' west feet (Sant'Angelo the strongest), the King
 ## kept in the castle's yard; in Part 2 Father Tomasz, with the four riders round him, goes over Sant'Angelo to the
@@ -20,6 +20,7 @@ var active := false
 var diff := "normal"
 var cages := "some"
 var broken := "kept"
+var mapf := "drawn"
 var varenne := "spared"
 var lost := 0
 var _saved_progress := ""
@@ -39,6 +40,8 @@ func _initialize() -> void:
 			broken = a.substr(7)
 		elif a.begins_with("varenne="):
 			varenne = a.substr(8)
+		elif a.begins_with("map="):
+			mapf = a.substr(4)
 		elif a.begins_with("lost="):
 			lost = int(a.substr(5))
 	DirAccess.remove_absolute(ProjectSettings.globalize_path("user://running.txt"))
@@ -47,6 +50,7 @@ func _initialize() -> void:
 		_saved_progress = f.get_as_text()
 	Campaign.save_progress({"reached": ["a07_council"], "done": {
 		"a04_visit": {"won_by": "visit", "side": "visit", "flags": {"broken": broken, "lost_to_machine": lost}},
+		"a03_plateau": {"won_by": "party", "side": "party", "flags": {"map": mapf}},
 		"a05_specimens": {"won_by": "expedition", "side": "expedition", "flags": {"cages": cages, "eggs": "left"}},
 		"a06_barricades": {"won_by": "crown", "side": "crown", "flags": {"varenne": varenne, "paris": "stood"}}}, "difficulty": diff})
 	main = load("res://scenes/main.tscn").instantiate()
@@ -65,7 +69,7 @@ func _run() -> void:
 	var next := 0.0
 	var think := 3.0
 	var gt := r.team_index("guard")
-	print("SIM diff=%s cages=%s broken=%s varenne=%s lost=%d active=%s" % [diff, cages, broken, varenne, lost, active])
+	print("SIM diff=%s cages=%s broken=%s varenne=%s map=%s lost=%d active=%s version=%s" % [diff, cages, broken, varenne, mapf, lost, active, r.flags.get("version", "")])
 	while g.clock < until and not g.over:
 		await physics_frame
 		if SimSave.due(g):
