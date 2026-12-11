@@ -5023,7 +5023,7 @@ const T := {
 	"WATCHED, ONE BANK: the bells stayed quiet, so the Crown watches the guild. You cut the links, so the sorties come on one bank.": "VIGILADOS, UNA ORILLA: las campanas callaron, así que la Corona vigila al gremio. Cortaste los enlaces, así que las salidas vienen por una orilla.",
 	"WATCHED, TWO BANKS: the bells stayed quiet, so the Crown watches the guild. The links stand, so the sorties come on both banks.": "VIGILADOS, DOS ORILLAS: las campanas callaron, así que la Corona vigila al gremio. Los enlaces siguen en pie, así que las salidas vienen por las dos orillas.",
 	"Take two of my riders to the mill, Meister. The bells bought you that.": "Llévese a dos de mis jinetes al molino, maestro. Las campanas le compraron eso.",
-	"Two of the colonel's men will stand by your barn, Meister. To watch, and to keep you alive.": "Dos hombres del coronel se quedarán junto a su granero, maestro. Para vigilar, y para mantenerlo con vida.",
+	"Two of my guards will stand by your barn, Meister. To watch, and to keep you alive.": "Dos de mis guardias se quedarán junto a su granero, maestro. Para vigilar, y para mantenerlo con vida.",
 	"The north gate too! They are on the road while the mill burns!": "¡La puerta norte también! ¡Están en el camino mientras arde el molino!",
 	"The road is quiet tonight. Two more men to the meadow gate.": "El camino está tranquilo esta noche. Dos hombres más a la puerta de los prados.",
 	"Lieutenant Kessler": "Teniente Kessler",

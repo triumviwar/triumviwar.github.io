@@ -640,7 +640,8 @@ static func _end_panel(main: Node, game: Game, winner: int, rp_path: String, nxt
 			var nx: Variant = m.get("next", null)
 			if opened.is_empty() and nx is Dictionary and run.mode == "solo":
 				for sd in nx:
-					if String(nx[sd]) != "" and String(sd) != win_side:
+					var nv: Variant = nx[sd]      # (THE STORY TREE: a side's next may be a list by the flags)
+					if ((nv is Array and not (nv as Array).is_empty()) or (nv is String and String(nv) != "")) and String(sd) != win_side:
 						story = Loc.t("That is not how it went. To go on with the story, win it as %s.") % Loc.t(Campaign.side_name(m, String(sd)))
 						break
 	else:

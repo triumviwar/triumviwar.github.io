@@ -3576,7 +3576,7 @@
 				{
 					"spawn": {
 						"team": "army",
-						"kind": "musketeer",
+						"kind": "dismounted",
 						"count": 2,
 						"at": "camp",
 						"tag": "watchers",
@@ -4340,7 +4340,7 @@
 		"com_watch": {
 			"who": "commissary",
 			"to": "guild",
-			"text": "Two of the colonel's men will stand by your barn, Meister. To watch, and to keep you alive."
+			"text": "Two of my guards will stand by your barn, Meister. To watch, and to keep you alive."
 		},
 		"col_north": {
 			"who": "colonel",

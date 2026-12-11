@@ -694,7 +694,16 @@ static func done_entry(mission_id: String, p: Dictionary = {}) -> Dictionary:
 
 
 static func is_done(mission_id: String, p: Dictionary = {}) -> bool:
-	return not done_entry(mission_id, p).is_empty()
+	# (an entry is done even when it holds nothing yet: {"done": {id: {}}}; done_entry alone can't tell that from none)
+	if p.is_empty():
+		p = progress()
+	var done: Dictionary = p["done"]
+	if done.has(mission_id):
+		return true
+	for k in done:
+		if String(mission(String(k)).get("branch_of", "")) == mission_id:
+			return true
+	return false
 
 
 ## A mission's OPENING or ENDING (StillShow): its pages [{"still", "lines": [line ids]}] (the ending: for the side that

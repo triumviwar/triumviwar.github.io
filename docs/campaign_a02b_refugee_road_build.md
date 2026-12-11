@@ -23,9 +23,15 @@ EVERY LINE OF TEXT IS A PLACEHOLDER for the owner to rewrite (short and plain on
 | balance | `tools/sim_campaign_a02b.gd` (`-- active side=guild|machine bells=rung|quiet cut=yes|no saved=few|some|many jakob=alive|lost diff=easy|normal|hard trace`) |
 | a02's versions | `tools/campaign/make_a02_mission.py` (the `versions` block, `version_data`, four triggers `v_*`, four lines; its `next` by THE LINE) |
 
-No engine change: everything is built from keys the engine already had (`branch_of`, `next` as a list, `versions`,
-`version_data` areas, `stay`, `route` / `route_done`, `follow`, `exits` with `after`, `ground` from a cart, `pace`,
-`max_hp`, `hunt` with `prey`, counters with `add_counter` / `sub_counter` / `share_of`, `tally`, `choice`).
+Built from keys the engine already had (`branch_of`, `next` as a list, `versions`, `version_data` areas, `stay`,
+`route` / `route_done`, `follow`, `exits` with `after`, `ground` from a cart, `pace`, `max_hp`, `hunt` with `prey`,
+counters with `add_counter` / `sub_counter` / `share_of`, `tally`, `choice`). Two small ENGINE FIXES the story tree
+needed (0.38.469's pieces, found by a02's own test once a02's `next` became a list):
+- `Campaign.is_done` (scripts/campaign/campaign.gd): a done entry that holds nothing yet (`{"done": {id: {}}}`) counts as
+  done again (0.38.469 asked `done_entry(...).is_empty()`, so a02's hub test "the automaton's talk at Fürth" failed on
+  main too).
+- The end panel (scripts/campaign/campaign_menu.gd `_end_panel`): a mirror's win reads a side's `next` that is a list
+  (it called `String()` on the list: a SCRIPT ERROR when a02 was won as the Machine).
 
 ## The map: the Reichswald to Fürth (128 x 80, the snow biome, March: the snow melting)
 
@@ -99,7 +105,7 @@ the briefing shows the label. A flag that is missing reads as c01's default (qui
 | --- | --- | --- | --- |
 | trusted_one | bells rung, cut yes | Lieutenant Kessler, 6 Musketeers and 2 Horsemen march with the column; at Fürth 10 Musketeers and a Field Cannon, the line's far stretches dug at once, closed in 1:40; two copies, the second gate = the south gate | Part 3: von Rauch lends 2 Horsemen for the mill ("The bells bought you that"); the road is quiet, 2 more Musketeers to the meadow gate |
 | trusted_two | bells rung, cut no | the same Crown; a third copy on the north bank, the second gate = the WEST gate (version_data), hunters over the north ford, 2 more at the gap | 2 Horsemen for the mill; 40 s into Part 3 a party (3 Clock Soldiers and a Springer) out of the north gate at the road gate; the help post on the road (version_data `help_at`) |
-| watched_one | bells quiet, cut yes | the Commissary and 2 riders ride with the column to watch ("I will write that down too"); at Fürth 6 Musketeers, nothing dug, closed in 2:40, a third push at the gap; two copies | Part 2: the commissary posts 2 Musketeers by the barn "to watch, and to keep you alive"; 2 more Musketeers to the meadow gate in Part 3 |
+| watched_one | bells quiet, cut yes | the Commissary and 2 riders ride with the column to watch ("I will write that down too"); at Fürth 6 Musketeers, nothing dug, closed in 2:40, a third push at the gap; two copies | Part 2: the commissary posts 2 of his guards (officers on foot) by the barn "to watch, and to keep you alive"; 2 more Musketeers to the meadow gate in Part 3 |
 | watched_two | bells quiet, cut no (the default) | the commissary; the third copy, the west gate, the north ford; the longest dig | the watchers by the barn; the north gate's party in Part 3 |
 
 Also read: c01 `saved` (few: 2 camps = 12 people; some: 3 = 18; many: 4 = 24), c01 `jakob` (lost: no Jakob, no ticking
@@ -227,7 +233,8 @@ small towers is a working word.
    by getting four through the gap, so a person leading it has three ways to win.
 9. Part 3 sends Master Ulrich's journeymen (4 Clock Soldiers, a Netter) out of Fürth: the sims lost the gap with only
    what survived the road.
-10. a02's versions add only small things (two riders, two watchers, a north-gate party, two musketeers) on top of its
+10. a02's versions add only small things (two riders, two watchers (officers on foot, so a02's count of musketeers stays
+    as its tests read it), a north-gate party, two musketeers) on top of its
     older `if`s so its tests and balance stay as they were.
 11. The mission is short (see Balance): a moving defence that drags gets dull; the owner may want it longer.
 12. The machine's mirror gets two free Clock Soldiers every 40 s and one per standing copy (the guild burning copies

@@ -407,9 +407,9 @@ M = {
         {"id": "v_riders", "when": {"all": [{"fired": "part3"}, TRUSTED]}, "delay": 4, "do": [
             {"spawn": {"team": "army", "kind": "cuirassier", "count": 2, "at": "camp", "tag": "riders_help", "fixed": True, "order": {"do": "attack", "to": "help_at"}}},
             {"say": ["col_riders"]}]},
-        # watched: the commissary takes two musketeers off the line to watch the guild's barn (they guard Hollweg too)
+        # watched: the commissary posts two of his own guards (officers on foot) by the guild's barn (they guard Hollweg too)
         {"id": "v_watch", "when": {"all": [{"fired": "part2"}, WATCHED]}, "delay": 30, "do": [
-            {"spawn": {"team": "army", "kind": "musketeer", "count": 2, "at": "camp", "tag": "watchers", "fixed": True, "order": {"do": "move", "to": "barn"}}},
+            {"spawn": {"team": "army", "kind": "dismounted", "count": 2, "at": "camp", "tag": "watchers", "fixed": True, "order": {"do": "move", "to": "barn"}}},
             {"say": ["com_watch"]}]},
         # two banks: while the mill is seeded the north gate sends a party down the road as well
         {"id": "v_north", "when": {"all": [{"fired": "part3"}, TWO, NO_MACHINE]}, "delay": 40, "do": [
@@ -506,7 +506,7 @@ M = {
         "tip_heavy": {"who": "jakob", "to": "guild", "text": "The Heavy Works must stand by a Mainspring, Meister."},
         "h_people": {"who": "hollweg", "to": "guild", "text": "No drawings, so no Pendulum. But the families I brought out lend us their hands: four more Winders."},
         "col_riders": {"who": "colonel", "to": "guild", "text": "Take two of my riders to the mill, Meister. The bells bought you that."},
-        "com_watch": {"who": "commissary", "to": "guild", "text": "Two of the colonel's men will stand by your barn, Meister. To watch, and to keep you alive."},
+        "com_watch": {"who": "commissary", "to": "guild", "text": "Two of my guards will stand by your barn, Meister. To watch, and to keep you alive."},
         "col_north": {"who": "colonel", "to": "guild", "text": "The north gate too! They are on the road while the mill burns!"},
         "col_one": {"who": "colonel", "to": "guild", "text": "The road is quiet tonight. Two more men to the meadow gate."},
         "col_tide": {"who": "colonel", "to": "guild", "text": "The mill is sending a second wave. Burn it, Meister, before there is a third."},
