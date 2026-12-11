@@ -17,6 +17,102 @@
 			"spawns": 1.25
 		}
 	},
+	"versions": {
+		"pick": [
+			{
+				"if": {
+					"all": [
+						{
+							"not": {
+								"all": [
+									{
+										"not": {
+											"past": {
+												"a02_furth.jakob": "lost"
+											}
+										}
+									},
+									{
+										"not": {
+											"past": {
+												"c01_thirteenth.jakob": "lost"
+											}
+										}
+									}
+								]
+							}
+						},
+						{
+							"past": {
+								"c01_thirteenth.gate": "people"
+							}
+						}
+					]
+				},
+				"id": "lost_people"
+			},
+			{
+				"if": {
+					"not": {
+						"all": [
+							{
+								"not": {
+									"past": {
+										"a02_furth.jakob": "lost"
+									}
+								}
+							},
+							{
+								"not": {
+									"past": {
+										"c01_thirteenth.jakob": "lost"
+									}
+								}
+							}
+						]
+					}
+				},
+				"id": "lost_pattern"
+			},
+			{
+				"if": {
+					"past": {
+						"c01_thirteenth.gate": "people"
+					}
+				},
+				"id": "jakob_people"
+			}
+		],
+		"default": "jakob_pattern",
+		"labels": {
+			"jakob_pattern": "JAKOB AND THE DRAWINGS: Jakob is at the works, and the Perpetual's drawings hang in Hollweg's barn.",
+			"jakob_people": "JAKOB AND THE PEOPLE: Jakob is at the works, and Nuremberg's people with him. The drawings were left behind.",
+			"lost_pattern": "THE DRAWINGS WITHOUT JAKOB: Jakob is gone. Hollweg keeps the drawings, and Jakob's old log.",
+			"lost_people": "THE PEOPLE WITHOUT JAKOB: Jakob is gone. Nuremberg's people work the benches, and one of them finds what was hidden."
+		}
+	},
+	"version_data": {
+		"jakob_people": {
+			"areas": {
+				"mesh_at": [
+					54,
+					32,
+					2,
+					2
+				]
+			}
+		},
+		"lost_people": {
+			"areas": {
+				"mesh_at": [
+					54,
+					32,
+					2,
+					2
+				]
+			}
+		}
+	},
 	"modes": [
 		"solo",
 		"coop",
@@ -478,6 +574,35 @@
 							}
 						}
 					}
+				]
+			}
+		},
+		{
+			"team": "guild",
+			"kind": "labourer",
+			"as": "citizen",
+			"name": "Greta Lanz",
+			"count": 1,
+			"at": [
+				50,
+				25
+			],
+			"tag": "greta",
+			"if": {
+				"version": "lost_people"
+			}
+		},
+		{
+			"team": "guild",
+			"kind": "labourer",
+			"as": "citizen",
+			"count": 4,
+			"at": "barn",
+			"tag": "nurembergers",
+			"if": {
+				"version": [
+					"jakob_people",
+					"lost_people"
 				]
 			}
 		},
@@ -1177,6 +1302,14 @@
 			"text": "Jakob wants a word with the Father, away from his master."
 		},
 		{
+			"id": "greta_bin",
+			"side": "visit",
+			"primary": true,
+			"kind": "manual",
+			"hidden": true,
+			"text": "Greta Lanz, a clockmaker's widow from Nuremberg, wants a word with the Father."
+		},
+		{
 			"id": "log",
 			"side": "visit",
 			"primary": true,
@@ -1290,6 +1423,18 @@
 				{
 					"spare": {
 						"tag": "shops",
+						"on": true
+					}
+				},
+				{
+					"spare": {
+						"tag": "nurembergers",
+						"on": true
+					}
+				},
+				{
+					"spare": {
+						"tag": "greta",
 						"on": true
 					}
 				}
@@ -1850,6 +1995,124 @@
 			]
 		},
 		{
+			"id": "greta_comes",
+			"when": {
+				"all": [
+					{
+						"fired": "called_away"
+					},
+					{
+						"version": "lost_people"
+					},
+					{
+						"not": {
+							"dead": "greta"
+						}
+					}
+				]
+			},
+			"delay": 4,
+			"do": [
+				{
+					"objective": {
+						"id": "greta_bin",
+						"set": "active"
+					}
+				},
+				{
+					"say": [
+						"g_word"
+					]
+				},
+				{
+					"order": {
+						"tag": "greta",
+						"do": "follow",
+						"leader": "ferrer",
+						"within": 1
+					}
+				},
+				{
+					"ping": {
+						"tag": "greta"
+					}
+				}
+			]
+		},
+		{
+			"id": "greta_told",
+			"when": {
+				"all": [
+					{
+						"fired": "greta_comes"
+					},
+					{
+						"near": {
+							"tag": "greta",
+							"to": "ferrer",
+							"within": 2
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"g_bin",
+						"f_gbin",
+						"g_bin2"
+					]
+				},
+				{
+					"objective": {
+						"id": "greta_bin",
+						"set": "done"
+					}
+				},
+				{
+					"flag": {
+						"stopworks": "found"
+					}
+				},
+				{
+					"order": {
+						"tag": "greta",
+						"do": "move",
+						"to": "barn"
+					}
+				}
+			]
+		},
+		{
+			"id": "greta_gone",
+			"when": {
+				"all": [
+					{
+						"fired": "called_away"
+					},
+					{
+						"version": "lost_people"
+					},
+					{
+						"dead": "greta"
+					},
+					{
+						"not": {
+							"fired": "greta_told"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "greta_bin",
+						"set": "hidden"
+					}
+				}
+			]
+		},
+		{
 			"id": "jakob_comes",
 			"when": {
 				"all": [
@@ -2049,27 +2312,13 @@
 					{
 						"any": [
 							{
-								"not": {
-									"all": [
-										{
-											"not": {
-												"past": {
-													"a02_furth.jakob": "lost"
-												}
-											}
-										},
-										{
-											"not": {
-												"past": {
-													"c01_thirteenth.jakob": "lost"
-												}
-											}
-										}
-									]
-								}
+								"version": "lost_pattern"
 							},
 							{
 								"fired": "jakob_gone_p1"
+							},
+							{
+								"fired": "greta_gone"
 							}
 						]
 					},
@@ -2216,6 +2465,9 @@
 								"fired": "jakob_told"
 							},
 							{
+								"fired": "greta_told"
+							},
+							{
 								"fired": "log_read"
 							}
 						]
@@ -2256,6 +2508,12 @@
 				{
 					"objective": {
 						"id": "log",
+						"set": "hidden"
+					}
+				},
+				{
+					"objective": {
+						"id": "greta_bin",
 						"set": "hidden"
 					}
 				},
@@ -4404,6 +4662,10 @@
 			"name": "Jakob",
 			"side": "visit"
 		},
+		"greta": {
+			"name": "Greta Lanz",
+			"side": "visit"
+		},
 		"brother": {
 			"name": "Brother Anselm",
 			"side": "visit"
@@ -4551,6 +4813,46 @@
 			"who": "jakob",
 			"to": "visit",
 			"text": "Nobody here took them out, Father. I asked every man."
+		},
+		"g_word": {
+			"who": "greta",
+			"to": "visit",
+			"text": "Father? I sweep the Escapement. I found something the Meister should have found."
+		},
+		"g_bin": {
+			"who": "greta",
+			"to": "visit",
+			"text": "Twelve stop-works, wrapped in a rag under the floor. My husband made ones like these."
+		},
+		"f_gbin": {
+			"who": "ferrer",
+			"to": "visit",
+			"text": "Taken out clean. Not broken. Taken out. Thank you, Frau Lanz."
+		},
+		"g_bin2": {
+			"who": "greta",
+			"to": "visit",
+			"text": "I saw what they did in Nuremberg, Father. I will not see it twice."
+		},
+		"f_open_jp": {
+			"who": "ferrer",
+			"text": "Jakob showed me round. The Perpetual's drawings hung on the barn wall."
+		},
+		"f_open_jn": {
+			"who": "ferrer",
+			"text": "Jakob showed me round. Half the hands were Nuremberg folk he had brought out."
+		},
+		"f_open_lp": {
+			"who": "ferrer",
+			"text": "Jakob was not there. Hollweg kept his drawings, and Jakob's old log, under lock."
+		},
+		"f_open_ln": {
+			"who": "ferrer",
+			"text": "Jakob was not there. Nuremberg's widows and children worked the benches in his place."
+		},
+		"f_end_greta": {
+			"who": "ferrer",
+			"text": "A widow from Nuremberg found the stop-works and told me. I put her name in, and that she was not afraid."
 		},
 		"f_log0": {
 			"who": "ferrer",
@@ -4879,7 +5181,135 @@
 				"still": "arrival",
 				"lines": [
 					"f_open1",
-					"f_open2"
+					"f_open2",
+					{
+						"id": "f_open_jp",
+						"if": {
+							"all": [
+								{
+									"all": [
+										{
+											"not": {
+												"past": {
+													"a02_furth.jakob": "lost"
+												}
+											}
+										},
+										{
+											"not": {
+												"past": {
+													"c01_thirteenth.jakob": "lost"
+												}
+											}
+										}
+									]
+								},
+								{
+									"not": {
+										"past": {
+											"c01_thirteenth.gate": "people"
+										}
+									}
+								}
+							]
+						}
+					},
+					{
+						"id": "f_open_jn",
+						"if": {
+							"all": [
+								{
+									"all": [
+										{
+											"not": {
+												"past": {
+													"a02_furth.jakob": "lost"
+												}
+											}
+										},
+										{
+											"not": {
+												"past": {
+													"c01_thirteenth.jakob": "lost"
+												}
+											}
+										}
+									]
+								},
+								{
+									"past": {
+										"c01_thirteenth.gate": "people"
+									}
+								}
+							]
+						}
+					},
+					{
+						"id": "f_open_lp",
+						"if": {
+							"all": [
+								{
+									"not": {
+										"all": [
+											{
+												"not": {
+													"past": {
+														"a02_furth.jakob": "lost"
+													}
+												}
+											},
+											{
+												"not": {
+													"past": {
+														"c01_thirteenth.jakob": "lost"
+													}
+												}
+											}
+										]
+									}
+								},
+								{
+									"not": {
+										"past": {
+											"c01_thirteenth.gate": "people"
+										}
+									}
+								}
+							]
+						}
+					},
+					{
+						"id": "f_open_ln",
+						"if": {
+							"all": [
+								{
+									"not": {
+										"all": [
+											{
+												"not": {
+													"past": {
+														"a02_furth.jakob": "lost"
+													}
+												}
+											},
+											{
+												"not": {
+													"past": {
+														"c01_thirteenth.jakob": "lost"
+													}
+												}
+											}
+										]
+									}
+								},
+								{
+									"past": {
+										"c01_thirteenth.gate": "people"
+									}
+								}
+							]
+						}
+					}
 				]
 			}
 		],
@@ -4926,9 +5356,34 @@
 					{
 						"id": "f_end_jakob",
 						"if": {
-							"flag": {
-								"stopworks": "found"
-							}
+							"all": [
+								{
+									"flag": {
+										"stopworks": "found"
+									}
+								},
+								{
+									"version": [
+										"jakob_pattern",
+										"jakob_people"
+									]
+								}
+							]
+						}
+					},
+					{
+						"id": "f_end_greta",
+						"if": {
+							"all": [
+								{
+									"flag": {
+										"stopworks": "found"
+									}
+								},
+								{
+									"version": "lost_people"
+								}
+							]
 						}
 					}
 				]
@@ -5021,7 +5476,19 @@
 		}
 	},
 	"next": {
-		"visit": "a07_council",
+		"visit": [
+			{
+				"if": {
+					"flag": {
+						"broken": "melted"
+					}
+				},
+				"id": "a07b_porta_pia"
+			},
+			{
+				"id": "a07_council"
+			}
+		],
 		"machine": ""
 	}
 }

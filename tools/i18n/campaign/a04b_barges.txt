@@ -1,0 +1,364 @@
+# Act 1's mission a04b_barges, "The Barge Workshops" (campaign/missions/a04b_barges.json, written with its texts by
+# tools/campaign/make_a04b_mission.py: change the texts THERE and run it again; the plan: docs/campaign_act1_tree.md; what was
+# built: docs/campaign_a04b_build.md). EVERY LINE IS A PLACEHOLDER for the owner. Names as a04: stop-work = trava / tope;
+# Winder = Enrolador / Dador de cuerda; barge = barcaça / barcaza; quay = cais / muelle; the south gate = a porta sul / la puerta sur.
+
+> The Barge Workshops
+pt As Oficinas nas Barcaças
+es Los Talleres en las Barcazas
+
+> Bamberg, autumn 2769. The guild left Fürth and works on barges in the bishop's harbour. The Roman College sends Father Ferrer, and he comes aboard.
+pt Bamberg, outono de 2769. A guilda deixou Fürth e trabalha em barcaças no porto do bispo. O Colégio Romano envia o Padre Ferrer, e ele sobe a bordo.
+es Bamberg, otoño de 2769. El gremio dejó Fürth y trabaja en barcazas en el puerto del obispo. El Colegio Romano envía al Padre Ferrer, y él sube a bordo.
+
+> JAKOB AND THE DRAWINGS: Jakob came down the river with the guild, and so did the Perpetual's drawings.
+pt JAKOB E OS DESENHOS: Jakob desceu o rio com a guilda, e os desenhos do Perpétuo também.
+es JAKOB Y LOS DIBUJOS: Jakob bajó el río con el gremio, y los dibujos del Perpetuo también.
+
+> JAKOB AND THE PEOPLE: Jakob came down the river, and Nuremberg's people with him. The drawings were left behind.
+pt JAKOB E O POVO: Jakob desceu o rio, e o povo de Nuremberg com ele. Os desenhos ficaram para trás.
+es JAKOB Y LA GENTE: Jakob bajó el río, y la gente de Núremberg con él. Los dibujos se quedaron atrás.
+
+> THE PEOPLE WITHOUT JAKOB: Jakob is gone. Nuremberg's people work the barges, and one of them finds what was hidden.
+pt O POVO SEM JAKOB: Jakob já não está. O povo de Nuremberg trabalha nas barcaças, e um deles encontra o que estava escondido.
+es LA GENTE SIN JAKOB: Jakob ya no está. La gente de Núremberg trabaja en las barcazas, y uno de ellos encuentra lo escondido.
+
+> The Roman College's inspector, his lay brothers and the Prince-Bishop's musketeers, with Meister Hollweg's guild on its barges.
+pt O inspetor do Colégio Romano, os seus irmãos leigos e os mosqueteiros do Príncipe-Bispo, com a guilda do Mestre Hollweg nas suas barcaças.
+es El inspector del Colegio Romano, sus hermanos legos y los mosqueteros del Príncipe-Obispo, con el gremio del maestro Hollweg en sus barcazas.
+
+> Nuremberg's masters. Their gear ground has crept down the Regnitz valley to Bamberg's south gate.
+pt Os senhores de Nuremberg. O seu terreno de engrenagens desceu o vale do Regnitz até à porta sul de Bamberg.
+es Los amos de Núremberg. Su terreno de engranajes ha bajado por el valle del Regnitz hasta la puerta sur de Bamberg.
+
+> Inspect the six barges: {inspected} of 6. Take Father Ferrer aboard each and keep him there a few seconds. A barge holds him and three more.
+pt Inspecione as seis barcaças: {inspected} de 6. Leve o Padre Ferrer a bordo de cada uma e mantenha-o lá alguns segundos. Uma barcaça leva-o a ele e mais três.
+es Inspecciona las seis barcazas: {inspected} de 6. Lleva al Padre Ferrer a bordo de cada una y mantenlo allí unos segundos. Una barcaza lo lleva a él y a tres más.
+
+> The guild ties up at dusk: {clock:dusk}.
+pt A guilda amarra ao anoitecer: {clock:dusk}.
+es El gremio amarra al anochecer: {clock:dusk}.
+
+> Read Jakob's old log in Hollweg's cabin, on the quay's north end.
+pt Leia o velho registo de Jakob na cabine de Hollweg, no extremo norte do cais.
+es Lee el viejo registro de Jakob en la cabina de Hollweg, en el extremo norte del muelle.
+
+> Follow the night Winder along the banks. Keep it within 8 tiles, and never closer than 3, or it turns back.
+pt Siga o Enrolador da noite pelas margens. Mantenha-o a menos de 8 casas, e nunca a menos de 3, ou ele volta para trás.
+es Sigue al Dador de cuerda nocturno por las orillas. Mantenlo a menos de 8 casillas, y nunca a menos de 3, o se da la vuelta.
+
+> Watch from the quay: bring the Father near where the Winder stopped.
+pt Observe do cais: leve o Padre para perto de onde o Enrolador parou.
+es Observa desde el muelle: lleva al Padre cerca de donde se paró el Dador de cuerda.
+
+> Stop the broken automata before they go out of the south gate to the machine's ground. Lost to the machine: {lost_to_machine}.
+pt Detenha os autómatos quebrados antes que saiam pela porta sul para o terreno da máquina. Perdidos para a máquina: {lost_to_machine}.
+es Detén a los autómatas rotos antes de que salgan por la puerta sur al terreno de la máquina. Perdidos para la máquina: {lost_to_machine}.
+
+> The broken ones march in {clock:gather}: down the quay to the south gate. Hold the gate.
+pt Os quebrados marcham em {clock:gather}: pelo cais abaixo até à porta sul. Defenda a porta.
+es Los rotos marchan en {clock:gather}: muelle abajo hasta la puerta sur. Defiende la puerta.
+
+> Kill Father Ferrer, or bring 6 of the guild's broken automata out of the south gate to your ground: {lost_to_machine} of 6. They wake at night.
+pt Mate o Padre Ferrer, ou traga 6 dos autómatos quebrados da guilda pela porta sul até ao seu terreno: {lost_to_machine} de 6. Acordam de noite.
+es Mata al Padre Ferrer, o trae 6 de los autómatas rotos del gremio por la puerta sur hasta tu terreno: {lost_to_machine} de 6. Despiertan de noche.
+
+> Bamberg
+pt Bamberg
+es Bamberg
+
+> In the autumn of 2769 the Roman College asked me for leave to inspect Hollweg's guild.
+pt No outono de 2769 o Colégio Romano pediu-me licença para inspecionar a guilda de Hollweg.
+es En el otoño de 2769 el Colegio Romano me pidió permiso para inspeccionar el gremio de Hollweg.
+
+> They had left Fürth to the soldiers and gone down the river. I sent Father Ferrer after them.
+pt Tinham deixado Fürth aos soldados e descido o rio. Mandei o Padre Ferrer atrás deles.
+es Habían dejado Fürth a los soldados y bajado por el río. Mandé al Padre Ferrer tras ellos.
+
+> The guild had tied up in the bishop's harbour at Bamberg. Six barges, and a workshop on every deck.
+pt A guilda tinha amarrado no porto do bispo em Bamberg. Seis barcaças, e uma oficina em cada convés.
+es El gremio había amarrado en el puerto del obispo en Bamberg. Seis barcazas, y un taller en cada cubierta.
+
+> Jakob met me on the quay. Hollweg had the Perpetual's drawings pinned up in his cabin.
+pt Jakob recebeu-me no cais. Hollweg tinha os desenhos do Perpétuo pregados na sua cabine.
+es Jakob me recibió en el muelle. Hollweg tenía los dibujos del Perpetuo clavados en su cabina.
+
+> Jakob met me on the quay. Half the hands on the barges were Nuremberg folk he had brought out.
+pt Jakob recebeu-me no cais. Metade dos braços nas barcaças eram gente de Nuremberg que ele tinha tirado de lá.
+es Jakob me recibió en el muelle. La mitad de los brazos en las barcazas eran gente de Núremberg que él había sacado.
+
+> Jakob was not there. Hollweg kept his drawings, and Jakob's old log, in a locked cabin.
+pt Jakob não estava. Hollweg guardava os seus desenhos, e o velho registo de Jakob, numa cabine fechada.
+es Jakob no estaba. Hollweg guardaba sus dibujos, y el viejo registro de Jakob, en una cabina cerrada.
+
+> Jakob was not there. Nuremberg's widows and children worked the barges in his place.
+pt Jakob não estava. As viúvas e as crianças de Nuremberg trabalhavam nas barcaças no lugar dele.
+es Jakob no estaba. Las viudas y los niños de Núremberg trabajaban en las barcazas en su lugar.
+
+> The machine had no voice. It waited up the valley, and its ground crept down the river.
+pt A máquina não tinha voz. Esperava vale acima, e o seu terreno descia pelo rio.
+es La máquina no tenía voz. Esperaba valle arriba, y su terreno bajaba por el río.
+
+> Six barges, Meister. I will go aboard every one.
+pt Seis barcaças, Mestre. Subirei a bordo de cada uma.
+es Seis barcazas, maestro. Subiré a bordo de cada una.
+
+> Mind the planks, Father. There is nothing on them to hide.
+pt Cuidado com as pranchas, Padre. Não há nada nelas a esconder.
+es Cuidado con los tablones, Padre. No hay nada en ellas que esconder.
+
+> Cross the upper bridge to the quay. Take the Father aboard each barge and keep him there a moment. Leave the musketeers on the quay.
+pt Atravesse a ponte de cima até ao cais. Leve o Padre a bordo de cada barcaça e mantenha-o lá um momento. Deixe os mosqueteiros no cais.
+es Cruza el puente de arriba hasta el muelle. Lleva al Padre a bordo de cada barcaza y mantenlo allí un momento. Deja a los mosqueteros en el muelle.
+
+> Nuremberg's people work these decks. They were saved at the gate. They have not forgotten it.
+pt A gente de Nuremberg trabalha nestes conveses. Foram salvos na porta. Não o esqueceram.
+es La gente de Núremberg trabaja en estas cubiertas. Los salvaron en la puerta. No lo han olvidado.
+
+> The bargemaster says too many boots. The barge lists. Only the Father and three more aboard.
+pt O mestre da barcaça diz que há botas a mais. A barcaça adorna. Só o Padre e mais três a bordo.
+es El patrón de la barcaza dice que hay demasiadas botas. La barcaza escora. Solo el Padre y tres más a bordo.
+
+> That is our Pendulum, on the quay. It came down the river on its own barge.
+pt Aquele é o nosso Pêndulo, no cais. Desceu o rio na sua própria barcaça.
+es Ese es nuestro Péndulo, en el muelle. Bajó el río en su propia barcaza.
+
+> The Light Works barge. Clean benches, wet feet. Nothing here.
+pt A barcaça das Oficinas Leves. Bancadas limpas, pés molhados. Nada aqui.
+es La barcaza de los Talleres Ligeros. Bancos limpios, pies mojados. Nada aquí.
+
+> A cog press, bolted to the deck. Every tooth stamped. Nothing here.
+pt Uma prensa de rodas dentadas, aparafusada ao convés. Cada dente marcado. Nada aqui.
+es Una prensa de engranajes, atornillada a la cubierta. Cada diente marcado. Nada aquí.
+
+> The Mainspring barge. Wound tight, the stop-work on it. Nothing here.
+pt A barcaça da Mola Real. Bem enrolada, com a trava. Nada aqui.
+es La barcaza del Muelle Real. Bien tensado, con el tope puesto. Nada aquí.
+
+> The Heavy Works barge. It sits low in the water. Nothing here.
+pt A barcaça das Oficinas Pesadas. Vai baixa na água. Nada aqui.
+es La barcaza de los Talleres Pesados. Va hundida en el agua. Nada aquí.
+
+> They help each other. On a barge there is no room for idle hands.
+pt Ajudam-se uns aos outros. Numa barcaça não há lugar para mãos paradas.
+es Se ayudan unos a otros. En una barcaza no hay sitio para manos ociosas.
+
+> Pamphlets in the press barge's hold. The Free Assembly's.
+pt Panfletos no porão da barcaça da prensa. Da Assembleia Livre.
+es Panfletos en la bodega de la barcaza de la prensa. De la Asamblea Libre.
+
+> Boatmen bring all sorts down the river. I cannot search every crate.
+pt Os barqueiros trazem de tudo pelo rio abaixo. Não posso revistar todas as caixas.
+es Los barqueros traen de todo río abajo. No puedo registrar cada caja.
+
+> Meister, the Escapement barge has slipped its mooring. Come quick.
+pt Mestre, a barcaça do Escape soltou-se da amarração. Venha depressa.
+es Maestro, la barcaza del Escape se ha soltado del amarre. Venga rápido.
+
+> A boatman calls Meister Hollweg away. A barge has slipped its mooring.
+pt Um barqueiro chama o Mestre Hollweg. Uma barcaça soltou-se da amarração.
+es Un barquero llama al maestro Hollweg. Una barcaza se ha soltado del amarre.
+
+> I found these in the Escapement barge's bilge. Stop-works. Twelve of them.
+pt Encontrei isto no fundo da barcaça do Escape. Travas. Doze.
+es Encontré esto en la sentina de la barcaza del Escape. Topes. Doce.
+
+> Nobody here took them out, Father. I asked every man on the river.
+pt Ninguém aqui as tirou, Padre. Perguntei a todos os homens do rio.
+es Nadie aquí los quitó, Padre. Pregunté a cada hombre del río.
+
+> Father? I scrub the bilges. I found something the Meister should have found.
+pt Padre? Eu esfrego os porões. Encontrei uma coisa que o Mestre devia ter encontrado.
+es ¿Padre? Yo friego las sentinas. Encontré algo que el maestro debió encontrar.
+
+> Twelve stop-works, wrapped in a rag under the boards. My husband made ones like these.
+pt Doze travas, embrulhadas num trapo debaixo das tábuas. O meu marido fazia assim.
+es Doce topes, envueltos en un trapo bajo las tablas. Mi marido los hacía así.
+
+> Jakob kept a log in Nuremberg. Hollweg keeps it in his cabin. I want to read it.
+pt Jakob tinha um registo em Nuremberg. Hollweg guarda-o na sua cabine. Quero lê-lo.
+es Jakob llevaba un registro en Núremberg. Hollweg lo guarda en su cabina. Quiero leerlo.
+
+> We tie up at dusk, Father. You have a little time left.
+pt Amarramos ao anoitecer, Padre. Tem pouco tempo.
+es Amarramos al anochecer, Padre. Le queda poco tiempo.
+
+> The guild tied up for the night. Father Ferrer's report stayed unwritten.
+pt A guilda amarrou para a noite. O relatório do Padre Ferrer ficou por escrever.
+es El gremio amarró para la noche. El informe del Padre Ferrer quedó sin escribir.
+
+> That is all of it, Father. The barges rest at night.
+pt É tudo, Padre. As barcaças descansam à noite.
+es Eso es todo, Padre. Las barcazas descansan de noche.
+
+> Then I will say Matins on the quay. Brothers, stay up with me.
+pt Então rezo as Matinas no cais. Irmãos, fiquem acordados comigo.
+es Entonces rezaré Maitines en el muelle. Hermanos, quedaos despiertos conmigo.
+
+> Father, a Winder. It stepped off the Escapement barge. Nobody sent it.
+pt Padre, um Enrolador. Desceu da barcaça do Escape. Ninguém o mandou.
+es Padre, un Dador de cuerda. Ha bajado de la barcaza del Escape. Nadie lo mandó.
+
+> It takes the bridges. Keep it within eight tiles. Closer than three and it will see us.
+pt Vai pelas pontes. Mantenha-o a menos de oito casas. A menos de três e vê-nos.
+es Va por los puentes. Mantenlo a menos de ocho casillas. A menos de tres y nos verá.
+
+> The Winder stops on the cobbles. Its head turns. Back off, and wait.
+pt O Enrolador para no empedrado. A cabeça vira-se. Recuem, e esperem.
+es El Dador de cuerda se para en el empedrado. Gira la cabeza. Retroceded, y esperad.
+
+> Over the bridge to the island. It knows the town better than we do.
+pt Pela ponte até à ilha. Conhece a cidade melhor do que nós.
+es Por el puente hasta la isla. Conoce la ciudad mejor que nosotros.
+
+> It stopped on the old timber quay, inside the wall. There are others there.
+pt Parou no velho cais das madeiras, dentro da muralha. Há outros lá.
+es Se paró en el viejo muelle de la madera, dentro de la muralla. Hay otros allí.
+
+> It stopped on the salvage quay, by the wrecks they pulled out of the river. There are others there.
+pt Parou no cais dos salvados, junto aos destroços que tiraram do rio. Há outros lá.
+es Se paró en el muelle del salvamento, junto a los restos que sacaron del río. Hay otros allí.
+
+> On the quay the guild's automata stand in a ring on gear ground nobody laid. They are meshing.
+pt No cais os autómatos da guilda estão em roda sobre terreno de engrenagens que ninguém pôs. Estão a engrenar.
+es En el muelle los autómatas del gremio están en corro sobre terreno de engranajes que nadie puso. Están engranando.
+
+> Red brass in every one. Parts pulled out of the river from the wrecks, fitted to save time.
+pt Latão vermelho em cada um. Peças tiradas do rio dos destroços, montadas para poupar tempo.
+es Latón rojo en cada uno. Piezas sacadas del río de los restos, montadas para ahorrar tiempo.
+
+> They turn red, one by one, off the beat. Then they walk for the south gate.
+pt Ficam vermelhos, um a um, fora do compasso. Depois caminham para a porta sul.
+es Se vuelven rojos, uno a uno, fuera de compás. Luego caminan hacia la puerta sur.
+
+> They are going to the machine. Stop them at the gate!
+pt Vão para a máquina. Parem-nos na porta!
+es Van hacia la máquina. ¡Detenedlos en la puerta!
+
+> These two on the barge still had their stop-works. I stopped them with my key. Not those.
+pt Estes dois na barcaça ainda tinham as travas. Parei-os com a minha chave. Aqueles não.
+es Estos dos en la barcaza aún tenían sus topes. Los paré con mi llave. Esos no.
+
+> Your men are at the gate, Father. The Pendulum and the guild's line are coming down the quay to you.
+pt Os seus homens estão na porta, Padre. O Pêndulo e a linha da guilda descem o cais até si.
+es Sus hombres están en la puerta, Padre. El Péndulo y la línea del gremio bajan por el muelle hacia usted.
+
+> Father, the broken ones are gathering on the quay! They will go out by the south gate.
+pt Padre, os quebrados estão a juntar-se no cais! Vão sair pela porta sul.
+es ¡Padre, los rotos se están juntando en el muelle! Saldrán por la puerta sur.
+
+> Then we wait for them at the gate. Every man there, now: the escort and the bishop's watch too.
+pt Então esperamo-los na porta. Todos lá, já: a escolta e a guarda do bispo também.
+es Entonces los esperamos en la puerta. Todos allí, ya: la escolta y la guardia del obispo también.
+
+> The first of them are on the quay. They walk as if they were called.
+pt Os primeiros já estão no cais. Caminham como se fossem chamados.
+es Los primeros ya están en el muelle. Caminan como si los llamaran.
+
+> More of them: the Springers and the Winders.
+pt Mais: os Saltadores e os Enroladores.
+es Más: los Saltadores y los Dadores de cuerda.
+
+> The last ones, off the press barge. Hold the gate!
+pt Os últimos, da barcaça da prensa. Defendam a porta!
+es Los últimos, de la barcaza de la prensa. ¡Defended la puerta!
+
+> The machine is coming down the valley to meet them, at the south gate!
+pt A máquina desce o vale para os receber, na porta sul!
+es ¡La máquina baja por el valle a su encuentro, en la puerta sur!
+
+> The last of them is down or gone. Dawn over the river.
+pt O último caiu ou foi-se. Amanhece sobre o rio.
+es El último ha caído o se ha ido. Amanece sobre el río.
+
+> Not one got out of the gate. Thank God.
+pt Nem um saiu pela porta. Graças a Deus.
+es Ni uno salió por la puerta. Gracias a Dios.
+
+> Some of them got out. It will use them.
+pt Alguns saíram. Ela vai usá-los.
+es Algunos salieron. Los usará.
+
+> The bishop's foundry took them. I watched it done.
+pt A fundição do bispo levou-os. Vi-o ser feito.
+es La fundición del obispo se los llevó. Lo vi hacer.
+
+> I took a boat up the Main that morning, with my report.
+pt Nessa manhã apanhei um barco pelo Meno acima, com o meu relatório.
+es Esa mañana tomé un barco Meno arriba, con mi informe.
+
+> Tick. Tock. A priest walks on the guild's barges. Kill him.
+pt Tique. Taque. Um padre anda nas barcaças da guilda. Mata-o.
+es Tic. Tac. Un cura camina por las barcazas del gremio. Mátalo.
+
+> Your seed in the valley pays cogs and Tension while it stands. At night, some of theirs will come to you through the south gate.
+pt A tua semente no vale paga rodas e Tensão enquanto estiver de pé. De noite, alguns dos deles virão até ti pela porta sul.
+es Tu semilla en el valle paga engranajes y Tensión mientras siga en pie. De noche, algunos de los suyos vendrán a ti por la puerta sur.
+
+> Night. On the quay, the guild's machines are meshing. Soon they are yours.
+pt Noite. No cais, as máquinas da guilda estão a engrenar. Em breve são tuas.
+es Noche. En el muelle, las máquinas del gremio están engranando. Pronto serán tuyas.
+
+> They are walking to you. Bring them through the gate: 6 is enough.
+pt Estão a caminhar até ti. Trá-los pela porta: 6 chegam.
+es Caminan hacia ti. Tráelos por la puerta: 6 bastan.
+
+> I wrote my report on the boat. I did not soften it.
+pt Escrevi o meu relatório no barco. Não o suavizei.
+es Escribí mi informe en el barco. No lo suavicé.
+
+> The broken ones were melted in the bishop's foundry. Hollweg did not speak to me again until Rome.
+pt Os quebrados foram derretidos na fundição do bispo. Hollweg não voltou a falar comigo até Roma.
+es Los rotos se fundieron en la fundición del obispo. Hollweg no volvió a hablarme hasta Roma.
+
+> The broken ones were kept in a barge's hold. Hollweg swore he would mend them.
+pt Os quebrados foram guardados no porão de uma barcaça. Hollweg jurou que os ia consertar.
+es Los rotos se guardaron en la bodega de una barcaza. Hollweg juró que los repararía.
+
+> And some of them got out of the gate. I counted them in my report.
+pt E alguns saíram pela porta. Contei-os no meu relatório.
+es Y algunos salieron por la puerta. Los conté en mi informe.
+
+> Bamberg, autumn 2769. Father Ferrer comes aboard the guild's barges.
+pt Bamberg, outono de 2769. O Padre Ferrer sobe a bordo das barcaças da guilda.
+es Bamberg, otoño de 2769. El Padre Ferrer sube a bordo de las barcazas del gremio.
+
+> Aboard: a Winder winding another.
+pt A bordo: um Enrolador a dar corda a outro.
+es A bordo: un Dador de cuerda dándole cuerda a otro.
+
+> The night, along the banks.
+pt A noite, pelas margens.
+es La noche, por las orillas.
+
+> The riot at the south gate.
+pt O motim na porta sul.
+es El motín en la puerta sur.
+
+> The broken ones on the quay.
+pt Os quebrados no cais.
+es Los rotos en el muelle.
+
+> Bamberg, autumn 2769. Father Ferrer, of the Roman College, inspects the guild's six barges with two lay brothers and the bishop's musketeers.
+pt Bamberg, outono de 2769. O Padre Ferrer, do Colégio Romano, inspeciona as seis barcaças da guilda com dois irmãos leigos e os mosqueteiros do bispo.
+es Bamberg, otoño de 2769. El Padre Ferrer, del Colegio Romano, inspecciona las seis barcazas del gremio con dos hermanos legos y los mosqueteros del obispo.
+
+> Go aboard all six before dusk. A barge holds the Father and three more. Keep the Father alive, and Meister Hollweg.
+pt Suba a bordo das seis antes do anoitecer. Uma barcaça leva o Padre e mais três. Mantenha vivos o Padre e o Mestre Hollweg.
+es Sube a bordo de las seis antes del anochecer. Una barcaza lleva al Padre y a tres más. Mantén vivos al Padre y al maestro Hollweg.
+
+> The guild says the barges rest at night.
+pt A guilda diz que as barcaças descansam à noite.
+es El gremio dice que las barcazas descansan de noche.
+
+> Bamberg, autumn 2769. You are the Machine, up the Regnitz valley. A priest has come to judge the guild.
+pt Bamberg, outono de 2769. És a Máquina, vale do Regnitz acima. Um padre veio julgar a guilda.
+es Bamberg, otoño de 2769. Eres la Máquina, valle del Regnitz arriba. Un cura ha venido a juzgar al gremio.
+
+> Kill Father Ferrer, or take the guild's broken automata when they walk out of the south gate at night.
+pt Mata o Padre Ferrer, ou fica com os autómatos quebrados da guilda quando saírem pela porta sul de noite.
+es Mata al Padre Ferrer, o quédate con los autómatas rotos del gremio cuando salgan por la puerta sur de noche.
+
+> Father Ferrer went up the river with his report. Of {riot} broken automata, {lost_to_machine} got out of the south gate.
+pt O Padre Ferrer subiu o rio com o seu relatório. De {riot} autómatos quebrados, {lost_to_machine} saíram pela porta sul.
+es El Padre Ferrer subió el río con su informe. De {riot} autómatas rotos, {lost_to_machine} salieron por la puerta sur.

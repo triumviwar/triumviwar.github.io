@@ -63,6 +63,20 @@ MACHINE = {"playing": "machine"}
 NO_MACHINE = {"not": MACHINE}                             # the machine scripted (solo, co-op)
 LIVE = {"not": {"fired": "the_end"}}
 PARTY = {"team": "party"}
+# THE VERSIONS (the story tree, docs/campaign_act1_tree.md "a04"; the same four in a04b_barges): c01 `jakob` (and a02's)
+# alive / lost x c01 `gate` pattern / people, picked before the match (MissionAct2.version_of, the flag `version`).
+# Jakob alive: he finds the stop-works taken out. Jakob lost and the drawings saved: Ferrer reads his old log. Jakob lost
+# and the people saved: GRETA LANZ, a clockmaker's widow from Nuremberg who works at the guild's benches, finds them.
+# The people's versions: Nuremberg folk at the works, and the meshing by the salvage heap (version_data moves mesh_at).
+VER_PICK = [{"if": {"all": [NO_JAKOB, PEOPLE]}, "id": "lost_people"}, {"if": NO_JAKOB, "id": "lost_pattern"},
+            {"if": PEOPLE, "id": "jakob_people"}]
+BEFORE = {"jakob_pattern": {"all": [JAKOB, PATTERN]}, "jakob_people": {"all": [JAKOB, PEOPLE]},
+          "lost_pattern": {"all": [NO_JAKOB, PATTERN]}, "lost_people": {"all": [NO_JAKOB, PEOPLE]}}
+V_JAKOB = {"version": ["jakob_pattern", "jakob_people"]}
+V_LOST = {"version": ["lost_pattern", "lost_people"]}
+V_LOG = {"version": "lost_pattern"}
+V_GRETA = {"version": "lost_people"}
+V_PEOPLE = {"version": ["jakob_people", "lost_people"]}
 
 # ---------------------------------------------------------------- the works: six workshops (guild buildings) and their doors
 # (kind, top-left cell, the area Ferrer stands in, what it shows: "" nothing, "wind" a Winder winding another, "print")
@@ -156,6 +170,21 @@ M = {
     "expansion_spots": False,
     "manual_end": True,
     "difficulty": {"easy": {"clocks": 1.25, "spawns": 0.75}, "hard": {"clocks": 0.85, "spawns": 1.25}},
+    "versions": {
+        "pick": VER_PICK,
+        "default": "jakob_pattern",
+        "labels": {
+            "jakob_pattern": "JAKOB AND THE DRAWINGS: Jakob is at the works, and the Perpetual's drawings hang in Hollweg's barn.",
+            "jakob_people": "JAKOB AND THE PEOPLE: Jakob is at the works, and Nuremberg's people with him. The drawings were left behind.",
+            "lost_pattern": "THE DRAWINGS WITHOUT JAKOB: Jakob is gone. Hollweg keeps the drawings, and Jakob's old log.",
+            "lost_people": "THE PEOPLE WITHOUT JAKOB: Jakob is gone. Nuremberg's people work the benches, and one of them finds what was hidden.",
+        },
+    },
+    "version_data": {
+        # (the people's versions: the meshing at the bank's east end, by the heap of parts salvaged off the line)
+        "jakob_people": {"areas": {"mesh_at": [54, 32, 2, 2]}},
+        "lost_people": {"areas": {"mesh_at": [54, 32, 2, 2]}},
+    },
     "modes": ["solo", "coop", "versus"],
     "sides": [
         {"id": "visit", "name": "Father Ferrer's Visit", "about": "The Roman College's inspector, his lay brothers and a Franconian escort, with Meister Hollweg's guild."},
@@ -199,6 +228,8 @@ M = {
         # ---- the guild (its Clocktower, presses and Winders are the standard start: the Honest One)
         {"team": "guild", "kind": "missionary", "as": "hollweg", "count": 1, "at": [42, 8], "tag": "hollweg"},
         {"team": "guild", "kind": "labourer", "as": "jakob", "count": 1, "at": [50, 25], "tag": "jakob", "if": JAKOB},
+        {"team": "guild", "kind": "labourer", "as": "citizen", "name": "Greta Lanz", "count": 1, "at": [50, 25], "tag": "greta", "if": V_GRETA},
+        {"team": "guild", "kind": "labourer", "as": "citizen", "count": 4, "at": "barn", "tag": "nurembergers", "if": V_PEOPLE},
         {"team": "guild", "kind": "clock_soldier", "count": 4, "at": "barn", "tag": "g_guard"},
         {"team": "guild", "kind": "clock_soldier", "count": 2, "at": [44, 27], "tag": "g_line", "order": "hold"},
         {"team": "guild", "kind": "springer", "count": 2, "at": [44, 27], "tag": "g_line", "order": "hold"},
@@ -232,6 +263,8 @@ M = {
          "text": "The works shut at dusk: {clock:dusk}."},
         {"id": "jakob_bin", "side": "visit", "primary": True, "kind": "manual", "hidden": True,
          "text": "Jakob wants a word with the Father, away from his master."},
+        {"id": "greta_bin", "side": "visit", "primary": True, "kind": "manual", "hidden": True,
+         "text": "Greta Lanz, a clockmaker's widow from Nuremberg, wants a word with the Father."},
         {"id": "log", "side": "visit", "primary": True, "kind": "reach", "area": "barn", "tag": "ferrer", "secs": 6, "hidden": True,
          "text": "Read Jakob's old log in Hollweg's barn."},
         {"id": "ferrer", "side": "visit", "primary": True, "kind": "protect", "tag": "ferrer", "text": "Father Ferrer must live."},
@@ -258,7 +291,8 @@ M = {
         # ================================================================ THE START
         {"id": "setup", "when": {"time": 0.5}, "do": [
             {"spare": {"tag": "seed_n", "on": True}}, {"spare": {"tag": "seed_s", "on": True}},
-            {"spare": {"tag": "pair", "on": True}}, {"spare": {"tag": "shops", "on": True}}]},
+            {"spare": {"tag": "pair", "on": True}}, {"spare": {"tag": "shops", "on": True}},
+            {"spare": {"tag": "nurembergers", "on": True}}, {"spare": {"tag": "greta", "on": True}}]},
         {"id": "spare_meadow", "when": {"all": [{"time": 0.5}, NO_MACHINE]}, "do": [{"spare": {"tag": "seed_meadow", "on": True}}, {"spare": {"tag": "links", "on": True}}]},
         {"id": "intro", "when": {"all": [{"time": 1.5}, VISIT]}, "do": [
             {"say": ["f_1", "h_1", "b_tip1"]}, {"ping": {"area": "ws_1"}}, {"ping": {"area": "ws_6"}},
@@ -275,6 +309,15 @@ M = {
             {"order": {"tag": "hollweg", "do": "move", "to": "barn"}}]},
         {"id": "call_j", "when": {"all": [{"fired": "called_away"}, JAKOB, {"not": {"dead": "jakob"}}]}, "do": [{"say": ["j_call"]}]},
         {"id": "call_n", "when": {"all": [{"fired": "called_away"}, {"any": [NO_JAKOB, {"dead": "jakob"}]}]}, "do": [{"say": ["n_call"]}]},
+        # (the version THE PEOPLE WITHOUT JAKOB: Greta Lanz found them sweeping out the Escapement)
+        {"id": "greta_comes", "when": {"all": [{"fired": "called_away"}, V_GRETA, {"not": {"dead": "greta"}}]}, "delay": 4, "do": [
+            {"objective": {"id": "greta_bin", "set": "active"}}, {"say": ["g_word"]},
+            {"order": {"tag": "greta", "do": "follow", "leader": "ferrer", "within": 1}}, {"ping": {"tag": "greta"}}]},
+        {"id": "greta_told", "when": {"all": [{"fired": "greta_comes"}, {"near": {"tag": "greta", "to": "ferrer", "within": 2}}]}, "do": [
+            {"say": ["g_bin", "f_gbin", "g_bin2"]}, {"objective": {"id": "greta_bin", "set": "done"}}, {"flag": {"stopworks": "found"}},
+            {"order": {"tag": "greta", "do": "move", "to": "barn"}}]},
+        {"id": "greta_gone", "when": {"all": [{"fired": "called_away"}, V_GRETA, {"dead": "greta"}, {"not": {"fired": "greta_told"}}]}, "do": [
+            {"objective": {"id": "greta_bin", "set": "hidden"}}]},
         {"id": "jakob_comes", "when": {"all": [{"fired": "called_away"}, JAKOB, {"not": {"dead": "jakob"}}]}, "delay": 4, "do": [
             {"objective": {"id": "jakob_bin", "set": "active"}}, {"say": ["j_word"]},
             {"order": {"tag": "jakob", "do": "follow", "leader": "ferrer", "within": 1}}, {"ping": {"tag": "jakob"}}]},
@@ -287,7 +330,7 @@ M = {
             {"objective": {"id": "jakob_bin", "set": "hidden"}}]},
         # Jakob lost (c01 or a02): Ferrer reads his old log, two years old, in the barn
         {"id": "log_obj", "when": {"all": [{"counter": {"name": "inspected", "at_least": 6}},
-                                           {"any": [NO_JAKOB, {"fired": "jakob_gone_p1"}]}, LIVE]}, "do": [
+                                           {"any": [V_LOG, {"fired": "jakob_gone_p1"}, {"fired": "greta_gone"}]}, LIVE]}, "do": [
             {"objective": {"id": "log", "set": "active"}}, {"say": ["f_log0"]}, {"ping": {"area": "barn"}}]},
         {"id": "log_read", "when": {"done": "log"}, "do": [{"say": ["f_log", "f_log2", "h_log"]}, {"flag": {"stopworks": "logged"}}]},
         {"id": "inspected_all", "when": {"counter": {"name": "inspected", "at_least": 6}}, "do": [{"objective": {"id": "inspect", "set": "done"}}]},
@@ -296,10 +339,11 @@ M = {
             {"say": ["n_dusk"]}, {"objective": {"id": "inspect", "set": "failed"}}, {"objective": {"id": "m_take", "set": "done"}}]},
         {"id": "dusk_warn", "when": {"all": [{"clock_left": {"name": "dusk", "below": 90}}, {"not": {"fired": "part2"}}, VISIT]}, "do": [{"say": ["h_dusk"]}]},
         # ================================================================ PART 2: THE NIGHT SHIFT
-        {"id": "part2", "when": {"all": [{"fired": "inspected_all"}, {"any": [{"fired": "jakob_told"}, {"fired": "log_read"}]}, LIVE]}, "delay": 6, "do": [
+        {"id": "part2", "when": {"all": [{"fired": "inspected_all"}, {"any": [{"fired": "jakob_told"}, {"fired": "greta_told"}, {"fired": "log_read"}]}, LIVE]}, "delay": 6, "do": [
             {"clock": {"name": "dusk", "stop": True}},
             {"objective": {"id": "inspect", "set": "hidden"}}, {"objective": {"id": "dusk", "set": "hidden"}},
             {"objective": {"id": "jakob_bin", "set": "hidden"}}, {"objective": {"id": "log", "set": "hidden"}},
+            {"objective": {"id": "greta_bin", "set": "hidden"}},
             {"light": {"to": "dusk", "secs": 20}},
             {"order": {"tag": "hollweg", "do": "move", "to": "barn"}}, {"order": {"tag": "jakob", "do": "move", "to": "barn"}},
             {"say": ["h_night", "f_night"]}]},
@@ -441,6 +485,7 @@ M = {
         "ferrer": {"name": "Father Ferrer", "side": "visit"},
         "hollweg": {"name": "Meister Hollweg", "side": "visit", "portrait": "res://campaign/hub/nuremberg_hollweg_face.png"},
         "jakob": {"name": "Jakob", "side": "visit"},
+        "greta": {"name": "Greta Lanz", "side": "visit"},
         "brother": {"name": "Brother Anselm", "side": "visit"},
         "narrator": {"name": "Fürth", "side": "visit"},
         "machine": {"name": "The Machine", "side": "machine"},
@@ -475,6 +520,15 @@ M = {
         "j_bin": {"who": "jakob", "to": "visit", "text": "I found these in a bin behind the Escapement. Stop-works. Twelve of them."},
         "f_bin": {"who": "ferrer", "to": "visit", "text": "Taken out clean. Not broken. Taken out."},
         "j_bin2": {"who": "jakob", "to": "visit", "text": "Nobody here took them out, Father. I asked every man."},
+        "g_word": {"who": "greta", "to": "visit", "text": "Father? I sweep the Escapement. I found something the Meister should have found."},
+        "g_bin": {"who": "greta", "to": "visit", "text": "Twelve stop-works, wrapped in a rag under the floor. My husband made ones like these."},
+        "f_gbin": {"who": "ferrer", "to": "visit", "text": "Taken out clean. Not broken. Taken out. Thank you, Frau Lanz."},
+        "g_bin2": {"who": "greta", "to": "visit", "text": "I saw what they did in Nuremberg, Father. I will not see it twice."},
+        "f_open_jp": {"who": "ferrer", "text": "Jakob showed me round. The Perpetual's drawings hung on the barn wall."},
+        "f_open_jn": {"who": "ferrer", "text": "Jakob showed me round. Half the hands were Nuremberg folk he had brought out."},
+        "f_open_lp": {"who": "ferrer", "text": "Jakob was not there. Hollweg kept his drawings, and Jakob's old log, under lock."},
+        "f_open_ln": {"who": "ferrer", "text": "Jakob was not there. Nuremberg's widows and children worked the benches in his place."},
+        "f_end_greta": {"who": "ferrer", "text": "A widow from Nuremberg found the stop-works and told me. I put her name in, and that she was not afraid."},
         "f_log0": {"who": "ferrer", "to": "visit", "text": "Jakob kept a log in Nuremberg. Hollweg keeps it now. I want to read it."},
         "f_log": {"who": "ferrer", "to": "visit", "text": "Two years old. Winders winding each other. Machines at work with no one at the bench."},
         "f_log2": {"who": "ferrer", "to": "visit", "text": "The same signs, Meister. Written down before Nuremberg fell."},
@@ -550,7 +604,9 @@ M = {
     "opening": {
         "visit": [
             {"still": "rome", "lines": ["k_open1", "k_open2"]},
-            {"still": "arrival", "lines": ["f_open1", "f_open2"]},
+            {"still": "arrival", "lines": ["f_open1", "f_open2",
+                                          {"id": "f_open_jp", "if": BEFORE["jakob_pattern"]}, {"id": "f_open_jn", "if": BEFORE["jakob_people"]},
+                                          {"id": "f_open_lp", "if": BEFORE["lost_pattern"]}, {"id": "f_open_ln", "if": BEFORE["lost_people"]}]},
         ],
         "machine": [
             {"still": "rome", "lines": ["k_open_m"]},
@@ -562,7 +618,8 @@ M = {
                                          {"id": "f_end_melted", "if": {"flag": {"broken": "melted"}}},
                                          {"id": "f_end_kept", "if": {"flag": {"broken": "kept"}}},
                                          {"id": "f_end_lost", "if": {"counter": {"name": "lost_to_machine", "at_least": 1}}},
-                                         {"id": "f_end_jakob", "if": {"flag": {"stopworks": "found"}}}]},
+                                         {"id": "f_end_jakob", "if": {"all": [{"flag": {"stopworks": "found"}}, V_JAKOB]}},
+                                         {"id": "f_end_greta", "if": {"all": [{"flag": {"stopworks": "found"}}, V_GRETA]}}]},
             {"still": "rome", "lines": ["k_end1",
                                        {"id": "k_end_kept", "if": {"flag": {"broken": "kept"}}},
                                        {"id": "k_end_melted", "if": {"flag": {"broken": "melted"}}}]},
@@ -590,7 +647,8 @@ M = {
         "machine": {"still": "riot", "title": "The machine's",
                     "text": "Father Ferrer's report was never written. The guild's broken ones are the Machine's."},
     },
-    "next": {"visit": "a07_council", "machine": ""},
+    # THE STORY TREE: the broken ones melted lead to the Porta Pia (a07b), kept to the Council (a07); both a04 branches the same
+    "next": {"visit": [{"if": {"flag": {"broken": "melted"}}, "id": "a07b_porta_pia"}, {"id": "a07_council"}], "machine": ""},
 }
 
 # (the scripted guild answers the riot by standing: its Pendulum and line on HOLD at the yard's gate, on the Honest One's
