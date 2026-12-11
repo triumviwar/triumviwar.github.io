@@ -58,7 +58,7 @@ func _play_expedition(g: Game, r: MissionRun, et: int, ct: int) -> void:
 	if lq.is_empty():
 		return
 	var doc: Unit = lq[0]
-	var guns: Array = r.tagged("guns")
+	var guns: Array = r.tagged("guns") + r.tagged("nazare")      # (the FRESH version's two Nazaré hunters escort too)
 	var porters: Array = r.tagged("porters") + r.tagged("pieter")
 	if _beds.is_empty():
 		for w in ["w", "m", "e"]:

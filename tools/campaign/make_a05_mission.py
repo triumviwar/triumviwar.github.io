@@ -66,6 +66,22 @@ PIETER = past("b01_specimen", "pieter", "alive")
 TAKEN = past("b01_specimen", "eggs", "taken")
 DRAWN = notpast("a03_plateau", "map", "withheld")              # (drawn, or not known: a03's canon "drawn")
 WITHHELD = past("a03_plateau", "map", "withheld")
+# THE VERSIONS (the Act 1 story tree, docs/campaign_act1_tree.md: b01's `clutch` x `saved` cut to three; shared with the
+# slot's other branch, a05b_long_way): STOCK (the clutch saved, paddlers some or many: the canon), FRESH (the clutch
+# burned: two of Nazaré's hunters come along), THIN (the clutch saved but few paddlers: the canoes hold two and leave
+# sooner)
+VERSIONS = {
+    "pick": [{"if": BURNED, "id": "fresh"}, {"if": FEW, "id": "thin"}],
+    "default": "stock",
+    "labels": {
+        "stock": "A BREEDING STOCK: the eggs Lindqvist saved at the station have hatched. Three beds of young, the young Sire among them.",
+        "fresh": "A FRESH START: the clutch burned at the station. Two beds of young, and two of Nazaré's hunters with the expedition.",
+        "thin": "FEW PADDLERS: few of Nazaré came home from the station. The canoes hold two cages and leave sooner.",
+    },
+}
+FRESH_V = {"version": "fresh"}
+THIN_V = {"version": "thin"}
+CANOES_THIN = 150           # THIN: the few paddlers will not wait as long
 
 AWAKE_KINDS = ["brood_mother", "rootmaw", "mound_turtle", "dilophosaurus", "pterodactyl", "tyrannosaur", "grub",
                "brood_egg", "food_pile"]
@@ -135,6 +151,7 @@ M = {
     "mist": {"sight": 0.75, "weather": False},
     "expansion_spots": False,
     "manual_end": True,
+    "versions": VERSIONS,
     "mend_allies": True,
     "difficulty": {"easy": {"clocks": 1.25, "spawns": 0.75}, "hard": {"clocks": 0.9, "spawns": 1.2}},
     "modes": ["solo", "versus"],
@@ -191,6 +208,8 @@ M = {
         {"team": "expedition", "kind": "musketeer", "as": "hired_gun", "count": 8, "at": "camp", "tag": "guns", "fixed": True, "if": {"all": [CRE, {"difficulty": "hard"}]}},
         {"team": "expedition", "kind": "labourer", "as": "porter", "count": 4, "at": "camp", "tag": "porters", "if": SAVED_CLUTCH, "fixed": True},
         {"team": "expedition", "kind": "labourer", "as": "porter", "count": 2, "at": "camp", "tag": "porters", "if": BURNED, "fixed": True},
+        # (FRESH: so few men that Benedito sent two of Nazaré's hunters along)
+        {"team": "expedition", "kind": "musketeer", "as": "hired_gun", "name": "Nazaré hunter", "count": 2, "at": "camp", "tag": "nazare", "fixed": True, "if": FRESH_V},
         # ---- the convoy: a cage cart for each bed of young (the middle one, the young Sire's, only with a breeding stock)
         {"team": "convoy", "kind": "powder_wagon", "as": "cage_cart", "count": 1, "at": [60, 46], "tags": ["carts", "cart_w"], "fixed": True},
         {"team": "convoy", "kind": "powder_wagon", "as": "cage_cart", "count": 1, "at": [64, 47], "tags": ["carts", "cart_m"], "fixed": True, "if": SAVED_CLUTCH},
@@ -271,6 +290,9 @@ M = {
         {"id": "pieter_lost", "when": {"all": [{"time": 3}, EXP, {"not": PIETER}]}, "delay": 26, "do": [{"say": ["l_pieter"]}]},
         {"id": "taken_eggs", "when": {"all": [{"time": 3}, EXP, TAKEN]}, "delay": 34, "do": [{"say": ["l_taken"]}]},
         {"id": "porter_tip", "when": {"all": [{"time": 60}, EXP]}, "do": [{"say": ["tip_porters"]}]},
+        # the versions' own lines
+        {"id": "v_fresh", "when": {"all": [{"time": 3}, EXP, FRESH_V]}, "delay": 42, "do": [{"say": ["l_v_fresh"]}]},
+        {"id": "v_thin", "when": {"all": [{"time": 3}, EXP, THIN_V]}, "delay": 42, "do": [{"say": ["b_v_thin"]}]},
         # ---- the creatures' start (a person leads them: no creature speaks)
         {"id": "intro_c", "when": {"all": [{"time": 1}, CRE]}, "do": [
             {"ping": {"area": "camp"}}, {"sound": {"name": "campaign/linnea_call", "area": "hollow", "vol": -8}}]},
@@ -362,6 +384,7 @@ M = {
             {"objective": {"id": "trail", "set": "done"}}, {"objective": {"id": "landing", "set": "active"}},
             {"objective": {"id": "canoes", "set": "active"}}, {"clock": {"name": "canoes", "secs": CANOES}},
             {"ping": {"area": "quay"}}, {"ping": {"area": "crates"}}]},
+        {"id": "canoes_thin", "when": {"all": [{"fired": "part3"}, THIN_V]}, "do": [{"clock": {"name": "canoes", "secs": CANOES_THIN}}]},
         {"id": "landing_lines", "when": {"all": [{"fired": "part3"}, EXP]}, "do": [{"say": ["b_1", "l_crates", "b_crates"]}]},
         {"id": "room_line", "when": {"all": [{"fired": "part3"}, EXP, FEW]}, "delay": 12, "do": [{"say": ["b_room_few"]}]},
         {"id": "room_line_many", "when": {"all": [{"fired": "part3"}, EXP, MANY]}, "delay": 12, "do": [{"say": ["b_room_many"]}]},
@@ -411,7 +434,8 @@ M = {
             {"order": {"tag": "lindqvist", "do": "route", "route": ["hollow_w", "egg_bed"], "name": "x1"}},
             {"order": {"tag": "guns", "do": "follow", "leader": "lindqvist", "within": 3}},
             {"order": {"tag": "porters", "do": "follow", "leader": "lindqvist", "within": 3}},
-            {"order": {"tag": "pieter", "do": "follow", "leader": "lindqvist", "within": 2}}]},
+            {"order": {"tag": "pieter", "do": "follow", "leader": "lindqvist", "within": 2}},
+            {"order": {"tag": "nazare", "do": "follow", "leader": "lindqvist", "within": 3}}]},
         {"id": "x_w", "when": {"all": [{"fired": "eggs_taken"}, NO_EXP]}, "delay": 1, "do": [
             {"order": {"tag": "lindqvist", "do": "route", "route": ["hollow_w", "young_w"], "name": "x2"}}]},
         {"id": "x_m", "when": {"all": [{"fired": "load_w"}, NO_EXP, SAVED_CLUTCH, {"not": {"fired": "part2"}}]}, "delay": 1, "do": [
@@ -423,7 +447,8 @@ M = {
             {"order": {"tag": "lindqvist", "do": "follow", "leader": "carts", "within": 3}},
             {"order": {"tag": "guns", "do": "follow", "leader": "carts", "within": 4}},
             {"order": {"tag": "porters", "do": "follow", "leader": "carts", "within": 3}},
-            {"order": {"tag": "pieter", "do": "follow", "leader": "lindqvist", "within": 2}}]},
+            {"order": {"tag": "pieter", "do": "follow", "leader": "lindqvist", "within": 2}},
+            {"order": {"tag": "nazare", "do": "follow", "leader": "carts", "within": 4, "fight": 7}}]},
         # (the scripted escort fights what comes at the carts)
         # (campaign-fixes-1121: on NORMAL and HARD one escort order: a "hunt" after the "follow" in the same tick ended the
         # following, and the guns stood where their last quarry fell while the carts went on; EASY keeps the old way)
@@ -502,6 +527,9 @@ M = {
         "l_end": {"who": "lindqvist", "to": "expedition", "text": "We went down the river with the cages rattling."},
         "b_gone": {"who": "benedito", "to": "expedition", "text": "The canoes are going, Doctor! We cannot wait!"},
         "l_hurt": {"who": "lindqvist", "to": "expedition", "text": "I am hurt. Keep them off me!"},
+        # the versions
+        "l_v_fresh": {"who": "lindqvist", "to": "expedition", "text": "We were so few that Benedito sent two of Nazaré's hunters with us."},
+        "b_v_thin": {"who": "benedito", "to": "expedition", "text": "Few of Nazaré came home from the station, Doctor. My paddlers will not wait long."},
         # the ending: the expedition's
         "l_end_all": {"who": "lindqvist", "text": "Every cage came down to the river. The finest expedition of my life."},
         "l_end_some": {"who": "lindqvist", "text": "Not every cage came down, but enough."},

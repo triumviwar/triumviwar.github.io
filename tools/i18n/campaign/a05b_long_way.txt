@@ -1,0 +1,137 @@
+# Act 1's mission a05b_long_way, "The Long Way Down" (campaign/missions/a05b_long_way.json, written by
+# tools/campaign/make_a05b_mission.py; the story tree: docs/campaign_act1_tree.md; what was built:
+# docs/campaign_a05b_long_way_build.md). EVERY LINE IS A PLACEHOLDER for the owner. Texts shared with a05_specimens are in
+# a05_specimens.txt and not repeated here. Names: Santa Luzia, Bom Jardim, Três Pontes, the Igarapé Preto and the Rio das
+# Pedras keep their Portuguese names in every language.
+
+> The Long Way Down
+pt O Longo Caminho de Descida
+es El Largo Camino de Bajada
+
+> The cloud mountain, the dry season 2769. No map: Lindqvist must take the cage carts the long way round the mountain, through forest villages that may hide them.
+pt A montanha das nuvens, a estação seca de 2769. Sem mapa: Lindqvist tem de levar as carroças-jaula pelo caminho longo, à volta da montanha, por aldeias da floresta que talvez as escondam.
+es La montaña de las nubes, la estación seca de 2769. Sin mapa: Lindqvist debe llevar los carros-jaula por el camino largo, rodeando la montaña, por aldeas del bosque que quizá los escondan.
+
+> THE VILLAGES: send a man ahead to stand 5 seconds in each village's square (marked on the map). A village you ask hides the carts when they come: it mends them, and the pack loses the scent ({hidden} of 3 hid you).
+pt AS ALDEIAS: mande um homem à frente ficar 5 segundos na praça de cada aldeia (marcada no mapa). Uma aldeia a quem pediu esconde as carroças quando chegam: conserta-as, e a matilha perde o rasto ({hidden} de 3 esconderam-vos).
+es LAS ALDEAS: envía a un hombre por delante a quedarse 5 segundos en la plaza de cada aldea (marcada en el mapa). Una aldea a la que pidas esconde los carros cuando llegan: los repara, y la manada pierde el rastro ({hidden} de 3 os escondieron).
+
+> THE LONG WAY: guard the cage carts round the mountain to the river ({freed} broken). Porters mend a hurt cart.
+pt O CAMINHO LONGO: guarde as carroças-jaula à volta da montanha até o rio ({freed} partidas). Os carregadores consertam uma carroça danificada.
+es EL CAMINO LARGO: protege los carros-jaula rodeando la montaña hasta el río ({freed} rotos). Los porteadores reparan un carro dañado.
+
+> The headman of Santa Luzia
+pt O chefe de Santa Luzia
+es El jefe de Santa Luzia
+
+> The headwoman of Bom Jardim
+pt A chefe de Bom Jardim
+es La jefa de Bom Jardim
+
+> The ferryman of Três Pontes
+pt O barqueiro de Três Pontes
+es El barquero de Três Pontes
+
+> Valadares never gave us his map. We would have to go round the mountain.
+pt Valadares nunca nos deu o seu mapa. Teríamos de contornar a montanha.
+es Valadares nunca nos dio su mapa. Tendríamos que rodear la montaña.
+
+> No map, and no road. Benedito knows one old ramp in the far west. From there we go round the mountain.
+pt Sem mapa, e sem estrada. Benedito conhece uma velha rampa no extremo oeste. Dali contornamos a montanha.
+es Sin mapa, y sin camino. Benedito conoce una vieja rampa en el extremo oeste. Desde allí rodeamos la montaña.
+
+> Three villages lie on the way. Send a man ahead to each square to ask them to hide us, before the carts come.
+pt Há três aldeias no caminho. Mande um homem à frente a cada praça pedir que nos escondam, antes de chegarem as carroças.
+es Hay tres aldeas en el camino. Envía a un hombre por delante a cada plaza a pedir que nos escondan, antes de que lleguen los carros.
+
+> Bring your carts under our roofs, sir. We will cover them with thatch.
+pt Traga as suas carroças para debaixo dos nossos telhados, senhor. Vamos cobri-las com palha.
+es Traiga sus carros bajo nuestros techos, señor. Los cubriremos con paja.
+
+> Benedito's cousins live in Santa Luzia. We will hide your carts. No need to ask.
+pt Os primos de Benedito vivem em Santa Luzia. Vamos esconder as suas carroças. Não precisa de pedir.
+es Los primos de Benedito viven en Santa Luzia. Esconderemos sus carros. No hace falta pedirlo.
+
+> Come through the gardens. Our dogs will lead the beasts the other way.
+pt Passem pelas hortas. Os nossos cães levam as feras para o outro lado.
+es Pasad por los huertos. Nuestros perros llevarán a las fieras hacia el otro lado.
+
+> Cross at the ford and come to the chapel. We will hide you.
+pt Atravessem no vau e venham até a capela. Nós vos escondemos.
+es Cruzad por el vado y venid a la capilla. Os esconderemos.
+
+> Our men paddled for you at the station and never came home. Go round us.
+pt Os nossos homens remaram por vós na estação e nunca voltaram. Passem ao largo.
+es Nuestros hombres remaron por vosotros en la estación y nunca volvieron. Rodeadnos.
+
+> They covered the carts and mended the wheels. The pack has lost our smell.
+pt Cobriram as carroças e consertaram as rodas. A matilha perdeu o nosso cheiro.
+es Cubrieron los carros y repararon las ruedas. La manada ha perdido nuestro olor.
+
+> The doors are shut. Nobody asked them for us.
+pt As portas estão fechadas. Ninguém lhes pediu por nós.
+es Las puertas están cerradas. Nadie se lo pidió por nosotros.
+
+> The carts are rolling, west to the old ramp. Keep the guns round them.
+pt As carroças estão a andar, para oeste até a velha rampa. Mantenha os mosquetes à volta delas.
+es Los carros ruedan, hacia el oeste hasta la vieja rampa. Mantén los mosquetes a su alrededor.
+
+> Every village on the way took us in.
+pt Todas as aldeias do caminho nos acolheram.
+es Todas las aldeas del camino nos acogieron.
+
+> Some of the villages took us in.
+pt Algumas das aldeias acolheram-nos.
+es Algunas de las aldeas nos acogieron.
+
+> No village took us in. We went round them in the open.
+pt Nenhuma aldeia nos acolheu. Contornámo-las a descoberto.
+es Ninguna aldea nos acogió. Las rodeamos a cielo abierto.
+
+> His finest hour, he calls it. He brought the danger round the mountain in cages.
+pt A sua melhor hora, chama-lhe ele. Trouxe o perigo em jaulas à volta da montanha.
+es Su mejor hora, la llama él. Trajo el peligro en jaulas rodeando la montaña.
+
+> The villages that hid him did not know what was in the cages. They took in strangers at night, as Christians do.
+pt As aldeias que o esconderam não sabiam o que ia nas jaulas. Acolheram estranhos de noite, como fazem os cristãos.
+es Las aldeas que lo escondieron no sabían qué iba en las jaulas. Acogieron a extraños de noche, como hacen los cristianos.
+
+> Santa Luzia: the cage carts hidden under the thatch.
+pt Santa Luzia: as carroças-jaula escondidas debaixo da palha.
+es Santa Luzia: los carros-jaula escondidos bajo la paja.
+
+> The long way: the carts at the ford.
+pt O caminho longo: as carroças no vau.
+es El camino largo: los carros en el vado.
+
+> The cloud mountain, the dry season 2769. You are Dr. Lindqvist, with the Academy's hired guns, porters and cage carts. There is no map.
+pt A montanha das nuvens, a estação seca de 2769. É o Dr. Lindqvist, com os mosquetes contratados da Academia, carregadores e carroças-jaula. Não há mapa.
+es La montaña de las nubes, la estación seca de 2769. Eres el Dr. Lindqvist, con los mosquetes a sueldo de la Academia, porteadores y carros-jaula. No hay mapa.
+
+> By night, net the sleeping young and take the eggs. By day, take the cages the long way round the mountain to Benedito's canoes.
+pt De noite, apanhe na rede os jovens adormecidos e leve os ovos. De dia, leve as jaulas pelo caminho longo, à volta da montanha, até as canoas de Benedito.
+es De noche, atrapa con la red a los jóvenes dormidos y llévate los huevos. De día, lleva las jaulas por el camino largo, rodeando la montaña, hasta las canoas de Benedito.
+
+> Send a man ahead to ask each village to hide the carts. Lindqvist must live. Do not wake the nest.
+pt Mande um homem à frente pedir a cada aldeia que esconda as carroças. Lindqvist tem de viver. Não acorde o ninho.
+es Envía a un hombre por delante a pedir a cada aldea que esconda los carros. Lindqvist debe vivir. No despiertes al nido.
+
+> Round the mountain
+pt À volta da montanha
+es Rodeando la montaña
+
+> Lindqvist brought the cages round the mountain to Benedito's canoes.
+pt Lindqvist trouxe as jaulas à volta da montanha até as canoas de Benedito.
+es Lindqvist llevó las jaulas rodeando la montaña hasta las canoas de Benedito.
+
+> {hidden} of 3 villages hid the carts.
+pt {hidden} de 3 aldeias esconderam as carroças.
+es {hidden} de 3 aldeas escondieron los carros.
+
+> No village hid the carts.
+pt Nenhuma aldeia escondeu as carroças.
+es Ninguna aldea escondió los carros.
+
+> FEW PADDLERS: few of Nazaré came home from the station. The canoes hold two cages and leave sooner, and Três Pontes will not hide the carts.
+pt POUCOS REMADORES: poucos de Nazaré voltaram da estação. As canoas levam duas jaulas e partem mais cedo, e Três Pontes não esconde as carroças.
+es POCOS REMEROS: pocos de Nazaré volvieron de la estación. Las canoas llevan dos jaulas y parten antes, y Três Pontes no esconderá los carros.
