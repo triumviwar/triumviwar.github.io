@@ -128,6 +128,7 @@ every line is in the doc named. Counts are lines per speaker; speakers marked * 
 | d07_spring (the Council of Gears, Act 2) | this file, "d07_spring" below; docs/campaign_d07_build.md | 58 (+30 narrator, 2 NEW cards) | Hollweg 22, Matthias* 12, Ulrich* 8, the King 7, Varenne 3, Citizen Morel* 3, Master Ortlieb* 1, a rescued master* 1, Captain Arruda* 1 |
 | d11_siege (the Siege of Concórdia, Act 2) | this file, "d11_siege" below; docs/campaign_d11_build.md | 47 (+42 narrator, 4 NEW cards) | Father Ferrer 24, the King 9, Jakob* 5, General Ruggieri 4, Meister Hollweg 2, Captain Arruda* 2, Matthias* 1 |
 | e01_brazil (Brazil After the Fires, Act 3) | this file, "e01_brazil" below; docs/campaign_e01_build.md | 38 (+31 narrator, 1 NEW card) | General Ruggieri 23, the King 8, Captain Arruda* 3, Sergeant Hollins* 2, the Barra's sergeant* 1, Major Teixeira* 1 |
+| a02b_refugee_road (the Refugee Road, Act 1's a02 branch) | this file, "a02b_refugee_road" below; docs/campaign_a02b_refugee_road_build.md | 57 (+11 narrator, 2 NEW cards) | Meister Hollweg 19, Master Ulrich* 10, The King 8, Colonel von Rauch 8, Jakob 5, Frau Ebner* 3, Lieutenant Kessler* 2, The Commissary 2 |
 
 Narrator lines ("Nuremberg", "Paris", "The Machine", "The Free Assembly", "The Rio Negro", "Lyon", "Fürth", "The
 Mountain", "Rome", "The Creatures", "The Automata") can stay as text.
@@ -894,6 +895,73 @@ Speakers: General Ruggieri 23, the King 8, Captain Arruda* 3, Sergeant Hollins* 
 | k_end1 | the King | That was Brazil. We had held it for three hundred years, and we left it in a season. | slow, a king's grief |
 | k_end2 | the King | And by then it was already in the ships' holds, on its way to the rest of the world. | grim, foreboding |
 | k_end_f | the King | That is not how it went. Ruggieri brought them to the ships. But I have kept this page. | stern, correcting |
+
+### a02b_refugee_road (The Refugee Road: Act 1's a02 branch when c01's gate was PEOPLE)
+
+Line ids are the mission's (`campaign/voice/a02b/<id>.ogg`). The narrator's 11 lines ("The Refugee Road") and the machine's can
+stay as text. Frau Ebner (a Nuremberg baker's widow, forties, tired, plain) and Lieutenant Kessler (a young Franconian
+officer) are NEW voices to design; Master Ulrich is d02's foreman; the Commissary and Colonel von Rauch are a02's.
+Speakers: Meister Hollweg 19, Master Ulrich 10, The King 8, Colonel von Rauch 8, Jakob 5, Frau Ebner 3, Lieutenant Kessler 2, The Commissary 2.
+
+| id | speaker | text (placeholder) | feeling |
+| --- | --- | --- | --- |
+| k_open1 | The King | Nuremberg fell at Advent. Hollweg chose the people at the gate, and the drawings burned. | slow, plain; a choice he respects |
+| k_open2 | The King | The people wintered in the forest south of the city. In March the machine went looking for them. | quiet |
+| h_open1 | Meister Hollweg | Four thousand souls in charcoal huts and tents. We kept them alive on what the Crown sent and what the forest gave. | tired, proud of the little they did |
+| h_open2 | Meister Hollweg | Then the ticking came through the trees. Small towers, grown in the clearings. Copies of the thing I made. | dread; guilt under it |
+| k_open_m | The King | The Machine has no voice and kept no account. We know that March by what it did. | plain |
+| k_open_m2 | The King | It grew copies of itself in the forest, and sent them after the people who got away. | plain |
+| h_1 | Meister Hollweg | Wake the camps. Everyone to the road. We walk to Fürth today. | plain |
+| u_tip1 | Master Ulrich | Send one of ours into each camp, Meister, and keep him there a moment. They will follow him to the road. The camps are marked on the map. | plain |
+| u_tip2 | Master Ulrich | And keep the soldiers near your spring cart. Its brass plates wind them. Far from it they run down. | plain |
+| lt_1 | Lieutenant Kessler | Colonel von Rauch sends his compliments, Meister. My men walk with you to Fürth. He is digging a line there. | polite, eager |
+| h_lt | Meister Hollweg | Then we owe him for the bells twice over. Thank him for me. | plain |
+| com_1 | The Commissary | I ride with you, Meister. To see where your machines go. The Crown has read Father Ferrer's letter. | cold, correct |
+| h_com | Meister Hollweg | Watch the people, then. They are what we are carrying. | plain |
+| j_1 | Jakob | Meister. The ticking is in the trees east of us. Off the beat. I counted three towers. | quiet, precise |
+| j_1_two | Jakob | And north, over the Pegnitz. The links you could not cut are still ticking. | plain |
+| e_1 | Frau Ebner | We buried my husband by the charcoal pits. Do not let them take the rest of us, Meister. | DRAMATIC: grief held in, a plea |
+| u_first | Master Ulrich | Two of them at the camp under the walls! They have found the people! | alarm |
+| u_warn | Master Ulrich | The ticking is getting louder, Meister. Not long now. | plain |
+| h_2 | Meister Hollweg | On the road. Walk, all of you. Do not stop for anything. | urgent, firm |
+| u_tip3 | Master Ulrich | They walk on their own, Meister. Our soldiers must stay with them. The towers in the clearings send hunters while they stand. | plain |
+| j_tick | Jakob | Listen. Off the beat, to the east. They are coming. | low, listening |
+| j_tick_n | Jakob | And from the north this time, over the ford. | plain |
+| u_hunt | Master Ulrich | Hunters on the road! Get between them and the people! | shout |
+| u_hunt_n | Master Ulrich | Over the north ford! They are coming over the Pegnitz! | shout |
+| h_copy | Meister Hollweg | Burn the towers and they stop. But every man who goes to burn one leaves the people. | plain |
+| e_rest | Frau Ebner | Half a minute, Meister. Only half a minute, for the little ones. | DRAMATIC: begging, exhausted |
+| u_rest | Master Ulrich | Then we hold here. Everyone round the farm. | plain |
+| e_lost | Frau Ebner | They took the Kellers. The whole family. | DRAMATIC: numb shock |
+| h_steeple | Meister Hollweg | There. Fürth's steeple. Keep walking. | relief, still pushing |
+| lt_fight | Lieutenant Kessler | Form on the road! Fire as they come out of the trees! | plain |
+| com_watch | The Commissary | Your machines fight for the people. I will write that down too, Meister. | dry, almost grudging respect |
+| j_hurt | Jakob | Meister, you are hurt. Stay by the cart. | plain |
+| col_3 | Colonel von Rauch | Meister! Bring them through the gap. My men are digging. When the line is closed, nothing gets through. | plain |
+| col_3t | Colonel von Rauch | Half of it is dug already. Your bells bought that, Meister. | warm, soldierly |
+| col_3w | Colonel von Rauch | Nobody told me you were coming until this morning. We have only begun. | curt, annoyed at the Crown, not at him |
+| h_3 | Meister Hollweg | Hold the gap. The people first, then the soldiers, then us. | plain |
+| u_journeymen | Master Ulrich | Meister! We came out from the town. Four soldiers and a net. Where do you want us? | plain |
+| col_gap_lost | Colonel von Rauch | They are through the gap! Fall back, fall back to the church! | shout, panic held down |
+| u_last | Master Ulrich | Everything it has left, Meister! At the gap! | plain |
+| col_closed | Colonel von Rauch | The line is closed. Fürth is behind it. | plain |
+| col_ask | Colonel von Rauch | The people are in, Meister. I can hold this river all spring if your guild stays and builds for me. | plain |
+| h_ask | Meister Hollweg | The colonel wanted the guild inside his line. My journeymen had their families in that column. | plain |
+| col_held | Colonel von Rauch | Good. Fürth stands, then, and so do you. | plain |
+| h_held | Meister Hollweg | We stayed. We dug the rest of the line with his soldiers and built behind it. | plain |
+| h_fell | Meister Hollweg | We put the families on the barges that night, and went down the Regnitz to Bamberg. | plain |
+| col_fell | Colonel von Rauch | Go, then. My soldiers will hold Fürth without you, for as long as they can. | plain |
+| h_end1 | Meister Hollweg | We brought them in. Not all of them. The ones we brought had a roof by Easter. | plain |
+| h_end_many | Meister Hollweg | Nearly every family came through the gap. | plain |
+| h_end_some | Meister Hollweg | Most of the families came through. I still know the names of the others. | plain |
+| h_end_few | Meister Hollweg | Too few came through. I gave the people the drawings' place at the gate, and then I could not keep them. | DRAMATIC: guilt, low |
+| h_end_held | Meister Hollweg | The guild stayed in Fürth, inside the colonel's line. | plain |
+| h_end_fell | Meister Hollweg | The guild went down the river. Every family of ours lived. | plain |
+| h_end_jakob | Meister Hollweg | Jakob walked beside the cart all the way, counting the ticking. | plain |
+| k_end1 | The King | He chose the people over the drawings. I have never held that against him. | plain |
+| k_end2 | The King | But a man who has no drawings must build from memory. Memory leaves things out. | gentle but firm: the warning |
+| k_end_m1 | The King | That is not how it went. Most of the people reached Fürth. | plain |
+| k_end_m2 | The King | If the column had broken, there would have been no one left to build Fürth's line. | plain |
 
 ### campaign-units-earlier (2026-12-03: the band, the Great Winder, the Serpent's drawing, the Storm Challengers)
 

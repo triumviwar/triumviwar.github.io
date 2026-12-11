@@ -27,6 +27,72 @@
 		"guild",
 		"machine"
 	],
+	"versions": {
+		"pick": [
+			{
+				"if": {
+					"all": [
+						{
+							"past": {
+								"c01_thirteenth.bells": "rung"
+							}
+						},
+						{
+							"past": {
+								"c01_thirteenth.cut": "yes"
+							}
+						}
+					]
+				},
+				"id": "trusted_one"
+			},
+			{
+				"if": {
+					"past": {
+						"c01_thirteenth.bells": "rung"
+					}
+				},
+				"id": "trusted_two"
+			},
+			{
+				"if": {
+					"past": {
+						"c01_thirteenth.cut": "yes"
+					}
+				},
+				"id": "watched_one"
+			}
+		],
+		"default": "watched_two",
+		"labels": {
+			"trusted_one": "TRUSTED, ONE BANK: you rang the bells, so the Crown trusts the guild. You cut the links, so the sorties come on one bank.",
+			"trusted_two": "TRUSTED, TWO BANKS: you rang the bells, so the Crown trusts the guild. The links stand, so the sorties come on both banks.",
+			"watched_one": "WATCHED, ONE BANK: the bells stayed quiet, so the Crown watches the guild. You cut the links, so the sorties come on one bank.",
+			"watched_two": "WATCHED, TWO BANKS: the bells stayed quiet, so the Crown watches the guild. The links stand, so the sorties come on both banks."
+		}
+	},
+	"version_data": {
+		"trusted_two": {
+			"areas": {
+				"help_at": [
+					50,
+					15,
+					6,
+					8
+				]
+			}
+		},
+		"watched_two": {
+			"areas": {
+				"help_at": [
+					50,
+					15,
+					6,
+					8
+				]
+			}
+		}
+	},
 	"sides": [
 		{
 			"id": "guild",
@@ -255,6 +321,12 @@
 			1,
 			27,
 			58
+		],
+		"help_at": [
+			47,
+			44,
+			9,
+			7
 		],
 		"north_gate": [
 			102,
@@ -2598,6 +2670,14 @@
 						"to": "honest_ring",
 						"idle": true
 					}
+				},
+				{
+					"order": {
+						"tag": "mill_north",
+						"do": "attack",
+						"to": "honest_ring",
+						"idle": true
+					}
 				}
 			]
 		},
@@ -3439,6 +3519,179 @@
 			]
 		},
 		{
+			"id": "v_riders",
+			"when": {
+				"all": [
+					{
+						"fired": "part3"
+					},
+					{
+						"version": [
+							"trusted_one",
+							"trusted_two"
+						]
+					}
+				]
+			},
+			"delay": 4,
+			"do": [
+				{
+					"spawn": {
+						"team": "army",
+						"kind": "cuirassier",
+						"count": 2,
+						"at": "camp",
+						"tag": "riders_help",
+						"fixed": true,
+						"order": {
+							"do": "attack",
+							"to": "help_at"
+						}
+					}
+				},
+				{
+					"say": [
+						"col_riders"
+					]
+				}
+			]
+		},
+		{
+			"id": "v_watch",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"version": [
+							"watched_one",
+							"watched_two"
+						]
+					}
+				]
+			},
+			"delay": 30,
+			"do": [
+				{
+					"spawn": {
+						"team": "army",
+						"kind": "musketeer",
+						"count": 2,
+						"at": "camp",
+						"tag": "watchers",
+						"fixed": true,
+						"order": {
+							"do": "move",
+							"to": "barn"
+						}
+					}
+				},
+				{
+					"say": [
+						"com_watch"
+					]
+				}
+			]
+		},
+		{
+			"id": "v_north",
+			"when": {
+				"all": [
+					{
+						"fired": "part3"
+					},
+					{
+						"version": [
+							"trusted_two",
+							"watched_two"
+						]
+					},
+					{
+						"not": {
+							"playing": "machine"
+						}
+					}
+				]
+			},
+			"delay": 40,
+			"do": [
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "clock_soldier",
+						"count": 3,
+						"at": "north_gate",
+						"tag": "mill_north"
+					}
+				},
+				{
+					"spawn": {
+						"team": "machine",
+						"kind": "springer",
+						"count": 1,
+						"at": "north_gate",
+						"tag": "mill_north"
+					}
+				},
+				{
+					"order": {
+						"tag": "mill_north",
+						"do": "attack",
+						"to": "road_gate"
+					}
+				},
+				{
+					"say": [
+						"col_north"
+					]
+				},
+				{
+					"ping": {
+						"area": "road_gate"
+					}
+				}
+			]
+		},
+		{
+			"id": "v_one",
+			"when": {
+				"all": [
+					{
+						"fired": "part3"
+					},
+					{
+						"version": [
+							"trusted_one",
+							"watched_one"
+						]
+					}
+				]
+			},
+			"delay": 4,
+			"do": [
+				{
+					"spawn": {
+						"team": "army",
+						"kind": "musketeer",
+						"count": 2,
+						"at": "camp",
+						"tag": "reserve_more",
+						"fixed": true,
+						"order": {
+							"do": "move",
+							"to": "help_at"
+						}
+					}
+				},
+				{
+					"say": [
+						"col_one"
+					]
+				}
+			]
+		},
+		{
 			"id": "m_income",
 			"when": {
 				"all": [
@@ -4079,6 +4332,26 @@
 			"to": "guild",
 			"text": "No drawings, so no Pendulum. But the families I brought out lend us their hands: four more Winders."
 		},
+		"col_riders": {
+			"who": "colonel",
+			"to": "guild",
+			"text": "Take two of my riders to the mill, Meister. The bells bought you that."
+		},
+		"com_watch": {
+			"who": "commissary",
+			"to": "guild",
+			"text": "Two of the colonel's men will stand by your barn, Meister. To watch, and to keep you alive."
+		},
+		"col_north": {
+			"who": "colonel",
+			"to": "guild",
+			"text": "The north gate too! They are on the road while the mill burns!"
+		},
+		"col_one": {
+			"who": "colonel",
+			"to": "guild",
+			"text": "The road is quiet tonight. Two more men to the meadow gate."
+		},
 		"col_tide": {
 			"who": "colonel",
 			"to": "guild",
@@ -4457,7 +4730,19 @@
 		}
 	},
 	"next": {
-		"guild": "a04_visit",
+		"guild": [
+			{
+				"if": {
+					"flag": {
+						"line": "fell_back"
+					}
+				},
+				"id": "a04b_barges"
+			},
+			{
+				"id": "a04_visit"
+			}
+		],
 		"machine": ""
 	}
 }
