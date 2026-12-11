@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.474": ["La camminata dello Sfidante tiranno verso est e ovest non è più più piccola delle altre direzioni."],
 	"0.38.473": ["Voci per le nuove missioni dell'Atto 1 e le loro nuove versioni: 495 battute registrate."],
 	"0.38.472": ["Elenco di registrazione delle voci per le nuove missioni dell'Atto 1."],
 	"0.38.471": ["I caratteri cinesi, giapponesi e coreani includono i caratteri delle ultime note di aggiornamento."],

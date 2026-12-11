@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.474": ["La marche du Challenger tyran vers l'est et l'ouest n'est plus plus petite que ses autres vues."],
 	"0.38.473": ["Voix des nouvelles missions de l'acte 1 et de leurs nouvelles versions : 495 répliques enregistrées."],
 	"0.38.472": ["Liste d'enregistrement des voix pour les nouvelles missions de l'acte 1."],
 	"0.38.471": ["Les polices chinoise, japonaise et coréenne contiennent les caractères des dernières notes de mise à jour."],

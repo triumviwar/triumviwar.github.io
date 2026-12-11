@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in zh: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.474": ["暴君挑战者朝东和朝西行走时不再比其他方向小。"],
 	"0.38.473": ["第一幕新任务及其新版本的配音：495 句录音。"],
 	"0.38.472": ["为第一幕新任务准备的配音录制清单。"],
 	"0.38.471": ["中文、日文和韩文字体现已包含最新更新说明中的字符。"],

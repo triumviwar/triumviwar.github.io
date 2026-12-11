@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.474": ["Der Gang des Tyrannen-Herausforderers nach Osten und Westen ist nicht mehr kleiner als seine anderen Ansichten."],
 	"0.38.473": ["Stimmen für die neuen Missionen von Akt 1 und ihre neuen Versionen: 495 aufgenommene Zeilen."],
 	"0.38.472": ["Liste der Sprachaufnahmen für die neuen Missionen von Akt 1."],
 	"0.38.471": ["Die chinesische, japanische und koreanische Schrift enthält die Zeichen der neuesten Patchnotizen."],

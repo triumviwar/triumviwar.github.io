@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.474", "items": [
+		"The Tyrant Challenger's walk facing east and west is no longer smaller than its other views.",
+	]},
 	{"v": "0.38.473", "items": [
 		"Voices for the new Act 1 missions and their new versions: 495 recorded lines.",
 	]},

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.474": ["A caminhada do Desafiante Tirano virado para leste e oeste não é mais menor que as outras direções."],
 	"0.38.473": ["Vozes para as novas missões do Ato 1 e suas novas versões: 495 falas gravadas."],
 	"0.38.472": ["Lista de gravação de vozes para as novas missões do Ato 1."],
 	"0.38.471": ["As fontes de chinês, japonês e coreano incluem os caracteres das notas de versão mais recentes."],
