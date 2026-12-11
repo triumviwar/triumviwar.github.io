@@ -52,6 +52,17 @@ CROWN = {"playing": "crown"}
 ASSEMBLY = {"playing": "assembly"}
 NO_ASSEMBLY = {"not": {"playing": "assembly"}}      # the Assembly scripted (solo, co-op)
 LIVE = {"not": {"fired": "the_end"}}
+# THE VERSIONS (THE STORY TREE, docs/campaign_act1_tree.md; the same three as a01b_marseille): c01_thirteenth `saved`,
+# missing = c01's default "some". FEW: no refugees; SOME: Nuremberg's refugees camp on Fourvière and the Assembly stirs
+# them (two at a time carry its papers to the squares, the temper +1 each, until Father Tomasz calms them: 20 s among
+# them); MANY: a quarter that helps the Watch (four Nuremberg men with muskets, and a carter gives away a press at 2:30).
+FEW = {"version": "few"}
+SOME = {"version": "some"}
+MANY = {"version": "many"}
+VER_AT = 30           # the version's lines (after the intro's)
+STIR_FROM = 180       # (SOME) the Assembly starts stirring the refugees
+STIR_EVERY = 40
+CALM_SECS = 20
 
 SQUARES = ["terreaux", "jacobins", "cordeliers", "bellecour", "saint_jean"]
 CANDS = ["cand_%d" % i for i in range(1, 13)]
@@ -170,6 +181,14 @@ M = {
     "manual_end": True,
     "difficulty": {"easy": {"spawns": 0.65}, "hard": {"spawns": 1.3}},
     "modes": ["solo", "coop", "versus"],
+    "versions": {
+        "pick": [{"if": {"past": {"c01_thirteenth.saved": "few"}}, "id": "few"},
+                 {"if": {"past": {"c01_thirteenth.saved": "many"}}, "id": "many"}],
+        "default": "some",
+        "labels": {"few": "FEW: hardly any of Nuremberg's people came this far.",
+                   "some": "SOME: Nuremberg's refugees camp outside the town, and the Assembly stirs them.",
+                   "many": "MANY: a whole quarter of Nuremberg's people, and they help the Watch."},
+    },
     "factions": {"free_assembly": {"name": "The Free Assembly", "stand_in": "crown", "campaign_only": True}},
     "sides": [
         {"id": "crown", "name": "The Crown", "about": "Captain Delorme's garrison, the City Watch and a young priest, Father Tomasz."},
@@ -194,6 +213,7 @@ M = {
     "counters": {"temper": {"start": TEMPER_START, "of": TEMPER_TOP}, "closed": {"start": 0, "of": 4}, "home": {"start": 0},
                  "weavers": {"start": 0}},
     "exits": [{"area": sq, "tag": "runner", "counter": "temper"} for sq in SQUARES]
+             + [{"area": sq, "tag": "stirred", "counter": "temper"} for sq in SQUARES]
              + [{"area": "home_w", "team": "town", "counter": "home", "after": "spoken"},
                 {"area": "home_e", "team": "town", "counter": "home", "after": "spoken"}],
     "units": [
@@ -214,6 +234,10 @@ M = {
         {"team": "town", "kind": "labourer", "as": "citizen", "count": 2, "at": "cordeliers", "tag": "townsfolk", "order": "hold", "fixed": True},
         {"team": "town", "kind": "labourer", "as": "weaver", "count": 2, "at": "hall_square", "tag": "townsfolk", "order": "hold", "fixed": True},
         # ---- the Assembly: the master printer and his men in the hidden yard
+        # ---- THE VERSIONS: Nuremberg's refugees on Fourvière (c01 `saved`)
+        {"team": "town", "kind": "labourer", "as": "citizen", "count": 12, "at": "fourviere_square", "tag": "refugees", "order": "hold", "fixed": True, "if": SOME},
+        {"team": "town", "kind": "labourer", "as": "citizen", "count": 8, "at": "fourviere_square", "tag": "refugees", "order": "hold", "fixed": True, "if": MANY},
+        {"team": "watch", "kind": "musketeer", "count": 4, "at": "fourviere_square", "tag": "nurembergers", "fixed": True, "if": MANY},
         {"team": "assembly", "kind": "labourer", "as": "printer", "count": 1, "fixed": True, "at": "yard", "tag": "printer", "order": "hold"},
         {"team": "assembly", "kind": "musketeer", "as": "militia", "count": 4, "at": "yard", "tag": "yard_men", "order": "hold"},
         {"team": "assembly", "kind": "pikeman", "as": "pikeman", "count": 2, "at": "yard", "tag": "yard_men", "order": "hold"},
@@ -238,6 +262,8 @@ M = {
         {"id": "temper", "side": "crown", "primary": True, "kind": "manual",
          "text": "The city's temper: {temper} of 20. Every runner who reaches a square raises it; at 20 the city rises."},
         {"id": "tomasz", "side": "crown", "primary": True, "kind": "protect", "tag": "tomasz", "text": "Father Tomasz must live."},
+        {"id": "calm", "side": "crown", "primary": False, "kind": "reach", "area": "fourviere_square", "tag": "tomasz", "secs": CALM_SECS, "hidden": True,
+         "text": "Nuremberg's refugees on Fourvière: the Assembly pays them to carry its papers. Father Tomasz can calm them: 20 seconds among them."},
         # ---- the Crown: part 2
         {"id": "speech", "side": "crown", "primary": True, "kind": "reach", "area": "hall_square", "tag": "tomasz", "secs": 45, "hidden": True,
          "text": "Father Tomasz speaks to the weavers: he stays on the square by the Weavers' Hall for 45 seconds."},
@@ -262,7 +288,7 @@ M = {
             {"choice": {"id": "layout", "side": "assembly", "title": "WHERE THE PRESSES PRINT", "default": "random", "time": 30,
                         "options": [{"id": lid, "label": LAYOUT_LABEL[lid], "about": LAYOUT_ABOUT[lid],
                                      "do": place_presses(lid)} for lid in LAYOUT_IDS]}},
-            {"spare": {"tag": "townsfolk", "on": True}}]},
+            {"spare": {"tag": "townsfolk", "on": True}}, {"spare": {"tag": "refugees", "on": True}}]},
         {"id": "intro", "when": {"all": [{"time": 1.5}, CROWN]}, "do": [
             {"say": ["d_1", "t_1", "tip_1"]}, {"ping": {"area": "terreaux"}}, {"ping": {"area": "bellecour"}}]},
         {"id": "intro_saved", "when": {"all": [{"fired": "intro"}, SAVED]}, "delay": 16, "do": [{"say": ["t_saved"]}]},
@@ -270,6 +296,24 @@ M = {
         {"id": "tip_riders", "when": {"fired": "intro"}, "delay": 30, "do": [{"say": ["tip_2"]}]},
         {"id": "tip_powder", "when": {"all": [{"fired": "intro"}, CROWN]}, "delay": 120, "do": [{"say": ["tip_powder"]}]},
         {"id": "intro_a", "when": {"all": [{"time": 1.5}, ASSEMBLY]}, "do": [{"say": ["a_1", "a_tip"]}]},
+        # ---- THE VERSIONS (c01 `saved`)
+        {"id": "v_some", "when": {"all": [{"time": VER_AT}, SOME, CROWN]}, "do": [
+            {"say": ["n_camp", "b_camp"]}, {"objective": {"id": "calm", "set": "active"}}, {"ping": {"area": "fourviere_square"}}]},
+        {"id": "v_many", "when": {"all": [{"time": VER_AT}, MANY]}, "do": [
+            {"say": ["b_many", "d_many"]}, {"order": {"tag": "nurembergers", "do": "move", "to": "saint_jean"}}, {"ping": {"area": "fourviere_square"}}]},
+        {"id": "v_many_hold", "when": {"fired": "v_many"}, "delay": 30, "do": [{"order": {"tag": "nurembergers", "do": "hold"}}]},
+        {"id": "v_many_carter", "when": {"all": [{"time": 150}, MANY, {"fired": "layout"}, {"disguised": "presses"}, {"not": {"fired": "part2"}}]}, "do": [
+            {"say": ["b_carter"]}, {"unmask": {"tag": "presses", "first": True}}]},
+        {"id": "v_few", "when": {"all": [{"time": VER_AT}, FEW, CROWN]}, "do": [{"say": ["t_few"]}]},
+        {"id": "stir", "when": {"all": [{"time": STIR_FROM}, SOME, {"fired": "layout"}, {"not": {"done": "calm"}}, {"not": {"fired": "part2"}}, LIVE,
+                                        {"count": {"tag": "refugees", "area": "fourviere_square", "at_least": 2}}]},
+         "every": STIR_EVERY, "do": [
+            {"convert": {"area": "fourviere_square", "from": "town", "kind": "labourer", "count": 2, "to": "assembly", "warn": 3, "as": "stirred"}}]},
+        {"id": "stir_line", "when": {"fired": "stir"}, "do": [{"say": ["n_stir", "t_stir"]}]},
+        {"id": "stir_go", "when": {"all": [{"fired": "stir"}, LIVE]}, "delay": 3.5, "every": 3, "do": [
+            {"spare": {"tag": "stirred", "on": False}},
+            {"order": {"tag": "stirred", "do": "move", "to": "saint_jean", "idle": True}}]},
+        {"id": "calmed", "when": {"done": "calm"}, "do": [{"say": ["t_calm", "b_calm"]}]},
         # the city pays its garrison
         {"id": "pay", "when": {"all": [{"time": 60}, LIVE]}, "every": 60, "do": [{"give": {"team": "garrison", "gold": 40}}]},
         # ================================================================ PART 1: THE PAMPHLETS
@@ -285,7 +329,7 @@ M = {
         {"id": "sermon_line", "when": {"fired": "sermon"}, "do": [{"say": ["t_sermon"]}]},
         # the end of the hunt for the small presses
         {"id": "part2", "when": {"all": [{"counter": {"name": "closed", "at_least": 4}}, LIVE]}, "delay": 8, "do": [
-            {"objective": {"id": "presses", "set": "done"}},
+            {"objective": {"id": "presses", "set": "done"}}, {"objective": {"id": "calm", "set": "hidden"}},
             {"say": ["d_2", "t_2", "tip_3"]},
             {"spawn": {"team": "town", "kind": "labourer", "as": "weaver", "count": 16, "fixed": True, "at": "hall_square", "tag": "weavers", "order": "hold"}},
             {"spare": {"tag": "weavers", "on": True}},
@@ -384,6 +428,7 @@ M = {
         "watch": {"name": "Sergeant of the Watch", "side": "crown"},
         "weaver": {"name": "Mère Gautier", "side": "crown"},
         "printer": {"name": "Master Rouvière", "side": "assembly"},
+        "brandt": {"name": "Herr Brandt", "side": "crown"},
         "narrator": {"name": "Lyon", "side": "crown"},
         "assembly": {"name": "The Free Assembly", "side": "assembly"},
     },
@@ -444,6 +489,17 @@ M = {
         "d_won": {"who": "delorme", "to": "crown", "text": "The great press is broken. Lyon is quiet."},
         "t_won": {"who": "tomasz", "text": "The bells rang for Lauds. I had not slept, and I said Mass anyway."},
         "d_hurt": {"who": "delorme", "to": "crown", "text": "The Father is hurt! Men round the priest!"},
+        # the versions (c01 `saved`)
+        "n_camp": {"who": "narrator", "to": "crown", "text": "Nuremberg's refugees camp on Fourvière. They have no work and no bread."},
+        "b_camp": {"who": "brandt", "to": "crown", "text": "Father, men come to our camp with money and papers. Some of us will carry them."},
+        "n_stir": {"who": "narrator", "to": "crown", "text": "Two of the refugees take the Assembly's coin and carry its papers to the squares."},
+        "t_stir": {"who": "tomasz", "to": "crown", "text": "They are hungry, not wicked. Let me go to them."},
+        "t_calm": {"who": "tomasz", "text": "I gave them what bread we had, and the Captain's word of work on the quays."},
+        "b_calm": {"who": "brandt", "to": "crown", "text": "Nobody here will carry for them now, Father. I promise you."},
+        "b_many": {"who": "brandt", "to": "crown", "text": "We are from Nuremberg, Captain. We know what comes of hidden work. We will help."},
+        "d_many": {"who": "delorme", "to": "crown", "text": "Four men with muskets and a quarter that keeps its eyes open. I will take them."},
+        "b_carter": {"who": "brandt", "to": "crown", "text": "One of our carters saw bundles of papers come out of a house. I will show you which."},
+        "t_few": {"who": "tomasz", "to": "crown", "text": "Hardly any of Nuremberg's people came this far. Lyon was strange to all of them."},
         # the defeat
         "n_risen": {"who": "narrator", "text": "Lyon rises. The Assembly's flags are on the Terreaux."},
         # the Assembly (versus)
@@ -521,7 +577,9 @@ M = {
         "assembly": {"still": "hill", "title": "Lyon rises",
                      "text": "The Assembly's flags fly on the Terreaux. The garrison holds only the east bank."},
     },
-    "next": {"crown": "a06_barricades", "assembly": ""},
+    # THE STORY TREE (docs/campaign_act1_tree.md): THE PRESSES seized leads to the Paris pulpits (a06b), burned to the
+    # barricades (a06); a01b_marseille, the slot's other branch, has the same list
+    "next": {"crown": [{"if": {"flag": {"presses": "seized"}}, "id": "a06b_pulpits"}, {"id": "a06_barricades"}], "assembly": ""},
 }
 
 for o in M["objectives"]:

@@ -20,6 +20,32 @@
 		"coop",
 		"versus"
 	],
+	"versions": {
+		"pick": [
+			{
+				"if": {
+					"past": {
+						"c01_thirteenth.saved": "few"
+					}
+				},
+				"id": "few"
+			},
+			{
+				"if": {
+					"past": {
+						"c01_thirteenth.saved": "many"
+					}
+				},
+				"id": "many"
+			}
+		],
+		"default": "some",
+		"labels": {
+			"few": "FEW: hardly any of Nuremberg's people came this far.",
+			"some": "SOME: Nuremberg's refugees camp outside the town, and the Assembly stirs them.",
+			"many": "MANY: a whole quarter of Nuremberg's people, and they help the Watch."
+		}
+	},
 	"factions": {
 		"free_assembly": {
 			"name": "The Free Assembly",
@@ -716,6 +742,31 @@
 			"counter": "temper"
 		},
 		{
+			"area": "terreaux",
+			"tag": "stirred",
+			"counter": "temper"
+		},
+		{
+			"area": "jacobins",
+			"tag": "stirred",
+			"counter": "temper"
+		},
+		{
+			"area": "cordeliers",
+			"tag": "stirred",
+			"counter": "temper"
+		},
+		{
+			"area": "bellecour",
+			"tag": "stirred",
+			"counter": "temper"
+		},
+		{
+			"area": "saint_jean",
+			"tag": "stirred",
+			"counter": "temper"
+		},
+		{
 			"area": "home_w",
 			"team": "town",
 			"counter": "home",
@@ -837,6 +888,43 @@
 			"tag": "townsfolk",
 			"order": "hold",
 			"fixed": true
+		},
+		{
+			"team": "town",
+			"kind": "labourer",
+			"as": "citizen",
+			"count": 12,
+			"at": "fourviere_square",
+			"tag": "refugees",
+			"order": "hold",
+			"fixed": true,
+			"if": {
+				"version": "some"
+			}
+		},
+		{
+			"team": "town",
+			"kind": "labourer",
+			"as": "citizen",
+			"count": 8,
+			"at": "fourviere_square",
+			"tag": "refugees",
+			"order": "hold",
+			"fixed": true,
+			"if": {
+				"version": "many"
+			}
+		},
+		{
+			"team": "watch",
+			"kind": "musketeer",
+			"count": 4,
+			"at": "fourviere_square",
+			"tag": "nurembergers",
+			"fixed": true,
+			"if": {
+				"version": "many"
+			}
 		},
 		{
 			"team": "assembly",
@@ -1152,6 +1240,17 @@
 			"kind": "protect",
 			"tag": "tomasz",
 			"text": "Father Tomasz must live."
+		},
+		{
+			"id": "calm",
+			"side": "crown",
+			"primary": false,
+			"kind": "reach",
+			"area": "fourviere_square",
+			"tag": "tomasz",
+			"secs": 20,
+			"hidden": true,
+			"text": "Nuremberg's refugees on Fourvière: the Assembly pays them to carry its papers. Father Tomasz can calm them: 20 seconds among them."
 		},
 		{
 			"id": "speech",
@@ -1849,6 +1948,12 @@
 						"tag": "townsfolk",
 						"on": true
 					}
+				},
+				{
+					"spare": {
+						"tag": "refugees",
+						"on": true
+					}
 				}
 			]
 		},
@@ -1984,6 +2089,262 @@
 					"say": [
 						"a_1",
 						"a_tip"
+					]
+				}
+			]
+		},
+		{
+			"id": "v_some",
+			"when": {
+				"all": [
+					{
+						"time": 30
+					},
+					{
+						"version": "some"
+					},
+					{
+						"playing": "crown"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_camp",
+						"b_camp"
+					]
+				},
+				{
+					"objective": {
+						"id": "calm",
+						"set": "active"
+					}
+				},
+				{
+					"ping": {
+						"area": "fourviere_square"
+					}
+				}
+			]
+		},
+		{
+			"id": "v_many",
+			"when": {
+				"all": [
+					{
+						"time": 30
+					},
+					{
+						"version": "many"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"b_many",
+						"d_many"
+					]
+				},
+				{
+					"order": {
+						"tag": "nurembergers",
+						"do": "move",
+						"to": "saint_jean"
+					}
+				},
+				{
+					"ping": {
+						"area": "fourviere_square"
+					}
+				}
+			]
+		},
+		{
+			"id": "v_many_hold",
+			"when": {
+				"fired": "v_many"
+			},
+			"delay": 30,
+			"do": [
+				{
+					"order": {
+						"tag": "nurembergers",
+						"do": "hold"
+					}
+				}
+			]
+		},
+		{
+			"id": "v_many_carter",
+			"when": {
+				"all": [
+					{
+						"time": 150
+					},
+					{
+						"version": "many"
+					},
+					{
+						"fired": "layout"
+					},
+					{
+						"disguised": "presses"
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"b_carter"
+					]
+				},
+				{
+					"unmask": {
+						"tag": "presses",
+						"first": true
+					}
+				}
+			]
+		},
+		{
+			"id": "v_few",
+			"when": {
+				"all": [
+					{
+						"time": 30
+					},
+					{
+						"version": "few"
+					},
+					{
+						"playing": "crown"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"t_few"
+					]
+				}
+			]
+		},
+		{
+			"id": "stir",
+			"when": {
+				"all": [
+					{
+						"time": 180
+					},
+					{
+						"version": "some"
+					},
+					{
+						"fired": "layout"
+					},
+					{
+						"not": {
+							"done": "calm"
+						}
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					},
+					{
+						"count": {
+							"tag": "refugees",
+							"area": "fourviere_square",
+							"at_least": 2
+						}
+					}
+				]
+			},
+			"every": 40,
+			"do": [
+				{
+					"convert": {
+						"area": "fourviere_square",
+						"from": "town",
+						"kind": "labourer",
+						"count": 2,
+						"to": "assembly",
+						"warn": 3,
+						"as": "stirred"
+					}
+				}
+			]
+		},
+		{
+			"id": "stir_line",
+			"when": {
+				"fired": "stir"
+			},
+			"do": [
+				{
+					"say": [
+						"n_stir",
+						"t_stir"
+					]
+				}
+			]
+		},
+		{
+			"id": "stir_go",
+			"when": {
+				"all": [
+					{
+						"fired": "stir"
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"delay": 3.5,
+			"every": 3,
+			"do": [
+				{
+					"spare": {
+						"tag": "stirred",
+						"on": false
+					}
+				},
+				{
+					"order": {
+						"tag": "stirred",
+						"do": "move",
+						"to": "saint_jean",
+						"idle": true
+					}
+				}
+			]
+		},
+		{
+			"id": "calmed",
+			"when": {
+				"done": "calm"
+			},
+			"do": [
+				{
+					"say": [
+						"t_calm",
+						"b_calm"
 					]
 				}
 			]
@@ -2199,6 +2560,12 @@
 					"objective": {
 						"id": "presses",
 						"set": "done"
+					}
+				},
+				{
+					"objective": {
+						"id": "calm",
+						"set": "hidden"
 					}
 				},
 				{
@@ -5832,6 +6199,10 @@
 			"name": "Master Rouvière",
 			"side": "assembly"
 		},
+		"brandt": {
+			"name": "Herr Brandt",
+			"side": "crown"
+		},
 		"narrator": {
 			"name": "Lyon",
 			"side": "crown"
@@ -6085,6 +6456,55 @@
 			"who": "delorme",
 			"to": "crown",
 			"text": "The Father is hurt! Men round the priest!"
+		},
+		"n_camp": {
+			"who": "narrator",
+			"to": "crown",
+			"text": "Nuremberg's refugees camp on Fourvière. They have no work and no bread."
+		},
+		"b_camp": {
+			"who": "brandt",
+			"to": "crown",
+			"text": "Father, men come to our camp with money and papers. Some of us will carry them."
+		},
+		"n_stir": {
+			"who": "narrator",
+			"to": "crown",
+			"text": "Two of the refugees take the Assembly's coin and carry its papers to the squares."
+		},
+		"t_stir": {
+			"who": "tomasz",
+			"to": "crown",
+			"text": "They are hungry, not wicked. Let me go to them."
+		},
+		"t_calm": {
+			"who": "tomasz",
+			"text": "I gave them what bread we had, and the Captain's word of work on the quays."
+		},
+		"b_calm": {
+			"who": "brandt",
+			"to": "crown",
+			"text": "Nobody here will carry for them now, Father. I promise you."
+		},
+		"b_many": {
+			"who": "brandt",
+			"to": "crown",
+			"text": "We are from Nuremberg, Captain. We know what comes of hidden work. We will help."
+		},
+		"d_many": {
+			"who": "delorme",
+			"to": "crown",
+			"text": "Four men with muskets and a quarter that keeps its eyes open. I will take them."
+		},
+		"b_carter": {
+			"who": "brandt",
+			"to": "crown",
+			"text": "One of our carters saw bundles of papers come out of a house. I will show you which."
+		},
+		"t_few": {
+			"who": "tomasz",
+			"to": "crown",
+			"text": "Hardly any of Nuremberg's people came this far. Lyon was strange to all of them."
 		},
 		"n_risen": {
 			"who": "narrator",
@@ -6400,7 +6820,19 @@
 		}
 	},
 	"next": {
-		"crown": "a06_barricades",
+		"crown": [
+			{
+				"if": {
+					"flag": {
+						"presses": "seized"
+					}
+				},
+				"id": "a06b_pulpits"
+			},
+			{
+				"id": "a06_barricades"
+			}
+		],
 		"assembly": ""
 	}
 }

@@ -1,0 +1,10670 @@
+{
+	"id": "a01b_marseille",
+	"title": "The Marseille Docks",
+	"branch_of": "a01_presses",
+	"only_if": {
+		"past": {
+			"p01_leaf.families": "leave"
+		}
+	},
+	"summary": "Marseille, spring 2768. The raiders who burned the Virginia farms took ship, and Father Tomasz followed them. The Free Assembly's guns land on the quays; the garrison must find where they go before the Assembly is armed.",
+	"map": "campaign:marseille_docks",
+	"voice": "a01b",
+	"light": "day",
+	"expansion_spots": false,
+	"manual_end": true,
+	"difficulty": {
+		"easy": {
+			"spawns": 0.65
+		},
+		"hard": {
+			"spawns": 1.3
+		}
+	},
+	"modes": [
+		"solo",
+		"coop",
+		"versus"
+	],
+	"versions": {
+		"pick": [
+			{
+				"if": {
+					"past": {
+						"c01_thirteenth.saved": "few"
+					}
+				},
+				"id": "few"
+			},
+			{
+				"if": {
+					"past": {
+						"c01_thirteenth.saved": "many"
+					}
+				},
+				"id": "many"
+			}
+		],
+		"default": "some",
+		"labels": {
+			"few": "FEW: hardly any of Nuremberg's people came this far.",
+			"some": "SOME: Nuremberg's refugees camp outside the town, and the Assembly stirs them.",
+			"many": "MANY: a whole quarter of Nuremberg's people, and they help the Watch."
+		}
+	},
+	"factions": {
+		"free_assembly": {
+			"name": "The Free Assembly",
+			"stand_in": "crown",
+			"campaign_only": true
+		}
+	},
+	"sides": [
+		{
+			"id": "crown",
+			"name": "The Crown",
+			"about": "Captain Delorme's company, the Harbour Watch and a young priest, Father Tomasz."
+		},
+		{
+			"id": "assembly",
+			"name": "The Free Assembly",
+			"about": "Varenne's people in Marseille: the smugglers, the porters, the depots and the man who pays them. Green and black."
+		}
+	],
+	"teams": [
+		{
+			"id": "garrison",
+			"side": "crown",
+			"faction": "crown",
+			"colour": 4,
+			"start": "none",
+			"camera": "garrison_yard",
+			"gold": 300,
+			"powder": 300,
+			"roster": {
+				"allow": [
+					"town_hall",
+					"labourer",
+					"farm",
+					"cottage",
+					"wall",
+					"gate",
+					"barracks",
+					"powder_mill",
+					"musketeer",
+					"cannon",
+					"horse_breeder",
+					"cuirassier",
+					"horse",
+					"dismounted",
+					"messenger"
+				],
+				"new": [
+					"horse_breeder",
+					"cuirassier"
+				],
+				"deny": [
+					"town_hall",
+					"cottage",
+					"farm",
+					"foundry",
+					"horse_breeder",
+					"armoury",
+					"church",
+					"powder_mill",
+					"barracks",
+					"wall",
+					"gate",
+					"labourer",
+					"messenger",
+					"dragoon",
+					"pikeman"
+				]
+			},
+			"control": {
+				"solo": "p1",
+				"coop": "p1",
+				"versus": "p1"
+			}
+		},
+		{
+			"id": "watch",
+			"side": "crown",
+			"faction": "crown",
+			"colour": 7,
+			"start": "none",
+			"camera": "pier_2",
+			"control": {
+				"solo": "script",
+				"coop": "p2",
+				"versus": "script"
+			},
+			"roster": {
+				"allow": [
+					"town_hall",
+					"labourer",
+					"farm",
+					"cottage",
+					"wall",
+					"gate",
+					"barracks",
+					"powder_mill",
+					"musketeer",
+					"cannon",
+					"horse_breeder",
+					"cuirassier",
+					"horse",
+					"dismounted",
+					"messenger"
+				],
+				"new": [
+					"horse_breeder",
+					"cuirassier"
+				]
+			}
+		},
+		{
+			"id": "town",
+			"side": "crown",
+			"faction": "crown",
+			"colour": 3,
+			"start": "none",
+			"camera": "la_loge",
+			"control": {
+				"solo": "script",
+				"coop": "script",
+				"versus": "script"
+			}
+		},
+		{
+			"id": "assembly",
+			"side": "assembly",
+			"faction": "free_assembly",
+			"colour": 2,
+			"start": "none",
+			"camera": "piers_all",
+			"gold": 0,
+			"roster": {
+				"deny": [
+					"town_hall",
+					"cottage",
+					"farm",
+					"foundry",
+					"horse_breeder",
+					"armoury",
+					"church",
+					"powder_mill",
+					"barracks",
+					"wall",
+					"gate",
+					"musketeer",
+					"labourer",
+					"cuirassier",
+					"cannon",
+					"missionary"
+				]
+			},
+			"control": {
+				"solo": "script",
+				"coop": "script",
+				"versus": "p2"
+			}
+		}
+	],
+	"areas": {
+		"mole": [
+			4,
+			10,
+			14,
+			3
+		],
+		"berth": [
+			3,
+			8,
+			6,
+			7
+		],
+		"mole_root": [
+			14,
+			8,
+			8,
+			7
+		],
+		"pier_1": [
+			28,
+			43,
+			3,
+			6
+		],
+		"pier_1_tip": [
+			27,
+			46,
+			5,
+			3
+		],
+		"pier_2": [
+			42,
+			43,
+			3,
+			6
+		],
+		"pier_2_tip": [
+			41,
+			46,
+			5,
+			3
+		],
+		"pier_3": [
+			56,
+			43,
+			3,
+			6
+		],
+		"pier_3_tip": [
+			55,
+			46,
+			5,
+			3
+		],
+		"panier": [
+			26,
+			6,
+			36,
+			30
+		],
+		"stair_panier_s": [
+			39,
+			34,
+			6,
+			5
+		],
+		"stair_panier_e": [
+			61,
+			16,
+			3,
+			8
+		],
+		"stair_joliette": [
+			24,
+			12,
+			3,
+			8
+		],
+		"panier_top": [
+			27,
+			7,
+			34,
+			28
+		],
+		"belsunce": [
+			64,
+			4,
+			61,
+			36
+		],
+		"rive_neuve": [
+			36,
+			62,
+			54,
+			31
+		],
+		"noailles": [
+			92,
+			56,
+			33,
+			37
+		],
+		"joliette": [
+			18,
+			3,
+			8,
+			41
+		],
+		"quai_nord": [
+			18,
+			37,
+			74,
+			7
+		],
+		"quai_sud": [
+			18,
+			56,
+			74,
+			6
+		],
+		"quai_belges": [
+			86,
+			37,
+			7,
+			25
+		],
+		"canebiere": [
+			86,
+			48,
+			39,
+			4
+		],
+		"rue_belsunce": [
+			64,
+			20,
+			61,
+			2
+		],
+		"rue_noailles": [
+			92,
+			70,
+			33,
+			2
+		],
+		"rue_arsenal": [
+			36,
+			74,
+			56,
+			2
+		],
+		"rue_paradis": [
+			100,
+			52,
+			2,
+			41
+		],
+		"fort_nicolas": [
+			18,
+			62,
+			17,
+			22
+		],
+		"fort_jean": [
+			18,
+			37,
+			8,
+			7
+		],
+		"capitainerie": [
+			46,
+			37,
+			8,
+			6
+		],
+		"place_lenche": [
+			40,
+			14,
+			9,
+			7
+		],
+		"la_loge": [
+			98,
+			42,
+			10,
+			6
+		],
+		"chandler": [
+			104,
+			62,
+			8,
+			6
+		],
+		"faubourg": [
+			110,
+			4,
+			15,
+			12
+		],
+		"belsunce_sq": [
+			80,
+			26,
+			8,
+			6
+		],
+		"pont_port": [
+			70,
+			40,
+			5,
+			20
+		],
+		"cand_1": [
+			71,
+			31,
+			4,
+			4
+		],
+		"cand_2": [
+			94,
+			12,
+			4,
+			4
+		],
+		"cand_3": [
+			113,
+			31,
+			4,
+			4
+		],
+		"cand_4": [
+			41,
+			65,
+			4,
+			4
+		],
+		"cand_5": [
+			66,
+			76,
+			4,
+			4
+		],
+		"cand_6": [
+			53,
+			83,
+			4,
+			4
+		],
+		"cand_7": [
+			96,
+			77,
+			4,
+			4
+		],
+		"cand_8": [
+			112,
+			62,
+			4,
+			4
+		],
+		"cand_9": [
+			103,
+			7,
+			4,
+			4
+		],
+		"cand_10": [
+			35,
+			24,
+			4,
+			4
+		],
+		"cand_11": [
+			83,
+			88,
+			4,
+			4
+		],
+		"cand_12": [
+			112,
+			90,
+			4,
+			4
+		],
+		"home_1": [
+			78,
+			7,
+			4,
+			4
+		],
+		"home_2": [
+			103,
+			26,
+			4,
+			4
+		],
+		"home_3": [
+			78,
+			15,
+			4,
+			4
+		],
+		"home_4": [
+			31,
+			10,
+			4,
+			4
+		],
+		"home_5": [
+			53,
+			10,
+			4,
+			4
+		],
+		"home_6": [
+			41,
+			76,
+			4,
+			4
+		],
+		"home_7": [
+			75,
+			61,
+			4,
+			4
+		],
+		"home_8": [
+			79,
+			83,
+			4,
+			4
+		],
+		"home_9": [
+			101,
+			82,
+			4,
+			4
+		],
+		"home_10": [
+			96,
+			58,
+			4,
+			4
+		],
+		"home_11": [
+			122,
+			72,
+			4,
+			4
+		],
+		"home_12": [
+			122,
+			26,
+			4,
+			4
+		],
+		"garrison_yard": [
+			20,
+			68,
+			12,
+			12
+		],
+		"north_side": [
+			18,
+			3,
+			108,
+			41
+		],
+		"piers_all": [
+			24,
+			41,
+			40,
+			9
+		]
+	},
+	"counters": {
+		"guns": {
+			"start": 0,
+			"of": 14
+		},
+		"closed": {
+			"start": 0,
+			"of": 4
+		},
+		"leads": {
+			"start": 0,
+			"of": 3
+		},
+		"stirred": {
+			"start": 0
+		}
+	},
+	"exits": [
+		{
+			"area": "cand_1",
+			"tag": "porter",
+			"counter": "guns",
+			"after": "lay_north"
+		},
+		{
+			"area": "cand_1",
+			"tag": "stirred",
+			"counter": "guns",
+			"after": "lay_north"
+		},
+		{
+			"area": "cand_3",
+			"tag": "porter",
+			"counter": "guns",
+			"after": "lay_north"
+		},
+		{
+			"area": "cand_3",
+			"tag": "stirred",
+			"counter": "guns",
+			"after": "lay_north"
+		},
+		{
+			"area": "cand_5",
+			"tag": "porter",
+			"counter": "guns",
+			"after": "lay_north"
+		},
+		{
+			"area": "cand_5",
+			"tag": "stirred",
+			"counter": "guns",
+			"after": "lay_north"
+		},
+		{
+			"area": "cand_10",
+			"tag": "porter",
+			"counter": "guns",
+			"after": "lay_north"
+		},
+		{
+			"area": "cand_10",
+			"tag": "stirred",
+			"counter": "guns",
+			"after": "lay_north"
+		},
+		{
+			"area": "cand_2",
+			"tag": "porter",
+			"counter": "guns",
+			"after": "lay_south"
+		},
+		{
+			"area": "cand_2",
+			"tag": "stirred",
+			"counter": "guns",
+			"after": "lay_south"
+		},
+		{
+			"area": "cand_6",
+			"tag": "porter",
+			"counter": "guns",
+			"after": "lay_south"
+		},
+		{
+			"area": "cand_6",
+			"tag": "stirred",
+			"counter": "guns",
+			"after": "lay_south"
+		},
+		{
+			"area": "cand_7",
+			"tag": "porter",
+			"counter": "guns",
+			"after": "lay_south"
+		},
+		{
+			"area": "cand_7",
+			"tag": "stirred",
+			"counter": "guns",
+			"after": "lay_south"
+		},
+		{
+			"area": "cand_12",
+			"tag": "porter",
+			"counter": "guns",
+			"after": "lay_south"
+		},
+		{
+			"area": "cand_12",
+			"tag": "stirred",
+			"counter": "guns",
+			"after": "lay_south"
+		},
+		{
+			"area": "cand_3",
+			"tag": "porter",
+			"counter": "guns",
+			"after": "lay_east"
+		},
+		{
+			"area": "cand_3",
+			"tag": "stirred",
+			"counter": "guns",
+			"after": "lay_east"
+		},
+		{
+			"area": "cand_8",
+			"tag": "porter",
+			"counter": "guns",
+			"after": "lay_east"
+		},
+		{
+			"area": "cand_8",
+			"tag": "stirred",
+			"counter": "guns",
+			"after": "lay_east"
+		},
+		{
+			"area": "cand_9",
+			"tag": "porter",
+			"counter": "guns",
+			"after": "lay_east"
+		},
+		{
+			"area": "cand_9",
+			"tag": "stirred",
+			"counter": "guns",
+			"after": "lay_east"
+		},
+		{
+			"area": "cand_11",
+			"tag": "porter",
+			"counter": "guns",
+			"after": "lay_east"
+		},
+		{
+			"area": "cand_11",
+			"tag": "stirred",
+			"counter": "guns",
+			"after": "lay_east"
+		}
+	],
+	"units": [
+		{
+			"team": "garrison",
+			"kind": "dismounted",
+			"as": "delorme",
+			"count": 1,
+			"at": "garrison_yard",
+			"tag": "delorme"
+		},
+		{
+			"team": "garrison",
+			"kind": "missionary",
+			"as": "tomasz",
+			"count": 1,
+			"at": "garrison_yard",
+			"tag": "tomasz"
+		},
+		{
+			"team": "garrison",
+			"kind": "musketeer",
+			"count": 12,
+			"at": "garrison_yard",
+			"tag": "garrison_men"
+		},
+		{
+			"team": "garrison",
+			"kind": "cuirassier",
+			"count": 4,
+			"at": "garrison_yard",
+			"tag": "riders"
+		},
+		{
+			"team": "garrison",
+			"kind": "powder_wagon",
+			"count": 1,
+			"at": "garrison_yard",
+			"tag": "wagon"
+		},
+		{
+			"team": "watch",
+			"kind": "musketeer",
+			"count": 2,
+			"at": "pier_1",
+			"tag": "watch_men",
+			"order": "hold"
+		},
+		{
+			"team": "watch",
+			"kind": "musketeer",
+			"count": 2,
+			"at": "pier_2",
+			"tag": "watch_men",
+			"order": "hold"
+		},
+		{
+			"team": "watch",
+			"kind": "musketeer",
+			"count": 2,
+			"at": "pier_3",
+			"tag": "watch_men",
+			"order": "hold"
+		},
+		{
+			"team": "town",
+			"kind": "labourer",
+			"as": "citizen",
+			"count": 2,
+			"at": "capitainerie",
+			"tag": "townsfolk",
+			"order": "hold",
+			"fixed": true
+		},
+		{
+			"team": "town",
+			"kind": "labourer",
+			"as": "citizen",
+			"count": 2,
+			"at": "la_loge",
+			"tag": "townsfolk",
+			"order": "hold",
+			"fixed": true
+		},
+		{
+			"team": "town",
+			"kind": "labourer",
+			"as": "citizen",
+			"count": 2,
+			"at": "chandler",
+			"tag": "townsfolk",
+			"order": "hold",
+			"fixed": true
+		},
+		{
+			"team": "town",
+			"kind": "labourer",
+			"as": "citizen",
+			"count": 12,
+			"at": "faubourg",
+			"tag": "refugees",
+			"order": "hold",
+			"fixed": true,
+			"if": {
+				"version": "some"
+			}
+		},
+		{
+			"team": "town",
+			"kind": "labourer",
+			"as": "citizen",
+			"count": 8,
+			"at": "faubourg",
+			"tag": "refugees",
+			"order": "hold",
+			"fixed": true,
+			"if": {
+				"version": "many"
+			}
+		},
+		{
+			"team": "watch",
+			"kind": "musketeer",
+			"count": 4,
+			"at": "faubourg",
+			"tag": "nurembergers",
+			"fixed": true,
+			"if": {
+				"version": "many"
+			}
+		}
+	],
+	"buildings": [
+		{
+			"team": "garrison",
+			"kind": "barracks",
+			"at": [
+				20,
+				64
+			],
+			"tag": "barracks"
+		},
+		{
+			"team": "garrison",
+			"kind": "powder_mill",
+			"at": [
+				26,
+				64
+			],
+			"tag": "mill"
+		},
+		{
+			"team": "garrison",
+			"kind": "horse_breeder",
+			"at": [
+				20,
+				70
+			],
+			"tag": "breeder"
+		},
+		{
+			"team": "garrison",
+			"kind": "cottage",
+			"at": [
+				20,
+				76
+			],
+			"tag": "quarters"
+		},
+		{
+			"team": "garrison",
+			"kind": "cottage",
+			"at": [
+				24,
+				76
+			],
+			"tag": "quarters"
+		},
+		{
+			"team": "garrison",
+			"kind": "cottage",
+			"at": [
+				28,
+				76
+			],
+			"tag": "quarters"
+		},
+		{
+			"team": "garrison",
+			"kind": "cottage",
+			"at": [
+				32,
+				76
+			],
+			"tag": "quarters"
+		},
+		{
+			"team": "town",
+			"kind": "cottage",
+			"at": [
+				79,
+				8
+			],
+			"tag": "houses"
+		},
+		{
+			"team": "town",
+			"kind": "cottage",
+			"at": [
+				104,
+				27
+			],
+			"tag": "houses"
+		},
+		{
+			"team": "town",
+			"kind": "cottage",
+			"at": [
+				79,
+				16
+			],
+			"tag": "houses"
+		},
+		{
+			"team": "town",
+			"kind": "cottage",
+			"at": [
+				32,
+				11
+			],
+			"tag": "houses"
+		},
+		{
+			"team": "town",
+			"kind": "cottage",
+			"at": [
+				54,
+				11
+			],
+			"tag": "houses"
+		},
+		{
+			"team": "town",
+			"kind": "cottage",
+			"at": [
+				42,
+				77
+			],
+			"tag": "houses"
+		},
+		{
+			"team": "town",
+			"kind": "cottage",
+			"at": [
+				76,
+				62
+			],
+			"tag": "houses"
+		},
+		{
+			"team": "town",
+			"kind": "cottage",
+			"at": [
+				80,
+				84
+			],
+			"tag": "houses"
+		},
+		{
+			"team": "town",
+			"kind": "cottage",
+			"at": [
+				102,
+				83
+			],
+			"tag": "houses"
+		},
+		{
+			"team": "town",
+			"kind": "cottage",
+			"at": [
+				97,
+				59
+			],
+			"tag": "houses"
+		},
+		{
+			"team": "town",
+			"kind": "cottage",
+			"at": [
+				123,
+				73
+			],
+			"tag": "houses"
+		},
+		{
+			"team": "town",
+			"kind": "cottage",
+			"at": [
+				123,
+				27
+			],
+			"tag": "houses"
+		}
+	],
+	"objectives": [
+		{
+			"id": "depots",
+			"side": "crown",
+			"primary": true,
+			"kind": "manual",
+			"text": "Find the Assembly's depots and burn them: {closed} of 4. They look like any other warehouse until your men search it: 5 seconds at the door."
+		},
+		{
+			"id": "guns",
+			"side": "crown",
+			"primary": true,
+			"kind": "manual",
+			"text": "Guns landed: {guns} of 14. Every porter who reaches a depot brings more. At 14 the Assembly is armed."
+		},
+		{
+			"id": "leads",
+			"side": "crown",
+			"primary": false,
+			"kind": "manual",
+			"text": "Follow the money: Father Tomasz stands 15 seconds at the harbour office, the Loge and the chandler's. {leads} of 3."
+		},
+		{
+			"id": "tomasz",
+			"side": "crown",
+			"primary": true,
+			"kind": "protect",
+			"tag": "tomasz",
+			"text": "Father Tomasz must live."
+		},
+		{
+			"id": "calm",
+			"side": "crown",
+			"primary": false,
+			"kind": "reach",
+			"area": "faubourg",
+			"tag": "tomasz",
+			"secs": 20,
+			"hidden": true,
+			"text": "Nuremberg's refugees in the faubourg: the Assembly pays them to carry crates. Father Tomasz can calm them: 20 seconds among them."
+		},
+		{
+			"id": "paymaster",
+			"side": "crown",
+			"primary": false,
+			"kind": "capture",
+			"tag": "paymaster",
+			"hidden": true,
+			"text": "Take Aubanel, the paymaster, ALIVE before his ship sails: wear him down, then a man of yours beside him."
+		},
+		{
+			"id": "a_arm",
+			"side": "assembly",
+			"primary": true,
+			"kind": "manual",
+			"text": "Land the guns: walk your porters from the piers to your depots. {guns} of 14."
+		},
+		{
+			"id": "a_priest",
+			"side": "assembly",
+			"primary": false,
+			"kind": "manual",
+			"text": "Or silence the priest: Father Tomasz."
+		}
+	],
+	"triggers": [
+		{
+			"id": "layout",
+			"when": {
+				"time": 0.5
+			},
+			"do": [
+				{
+					"choice": {
+						"id": "layout",
+						"side": "assembly",
+						"title": "WHERE THE DEPOTS STAND",
+						"default": "random",
+						"time": 30,
+						"options": [
+							{
+								"id": "north",
+								"label": "THE NORTH OF THE HARBOUR",
+								"about": "Two in Belsunce, one in the Panier, north of the harbour; one by the arsenal on the south quay.",
+								"do": [
+									{
+										"build": {
+											"team": "assembly",
+											"kind": "cottage",
+											"at": [
+												72,
+												32
+											],
+											"tag": "depots",
+											"tags": [
+												"depot_1"
+											],
+											"name": "Warehouse",
+											"disguise": {
+												"as": "town",
+												"within": 2,
+												"by": "crown",
+												"secs": 5
+											}
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												95,
+												13
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "assembly",
+											"kind": "cottage",
+											"at": [
+												114,
+												32
+											],
+											"tag": "depots",
+											"tags": [
+												"depot_2"
+											],
+											"name": "Warehouse",
+											"disguise": {
+												"as": "town",
+												"within": 2,
+												"by": "crown",
+												"secs": 5
+											}
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												42,
+												66
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "assembly",
+											"kind": "cottage",
+											"at": [
+												67,
+												77
+											],
+											"tag": "depots",
+											"tags": [
+												"depot_3"
+											],
+											"name": "Warehouse",
+											"disguise": {
+												"as": "town",
+												"within": 2,
+												"by": "crown",
+												"secs": 5
+											}
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												54,
+												84
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												97,
+												78
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												113,
+												63
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												104,
+												8
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "assembly",
+											"kind": "cottage",
+											"at": [
+												36,
+												25
+											],
+											"tag": "depots",
+											"tags": [
+												"depot_4"
+											],
+											"name": "Warehouse",
+											"disguise": {
+												"as": "town",
+												"within": 2,
+												"by": "crown",
+												"secs": 5
+											}
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												84,
+												89
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												113,
+												91
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"say": [
+											"a_layout_north"
+										]
+									}
+								]
+							},
+							{
+								"id": "south",
+								"label": "ONE IN EACH QUARTER",
+								"about": "One in Belsunce; one by the arsenal; two in Noailles.",
+								"do": [
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												72,
+												32
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "assembly",
+											"kind": "cottage",
+											"at": [
+												95,
+												13
+											],
+											"tag": "depots",
+											"tags": [
+												"depot_1"
+											],
+											"name": "Warehouse",
+											"disguise": {
+												"as": "town",
+												"within": 2,
+												"by": "crown",
+												"secs": 5
+											}
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												114,
+												32
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												42,
+												66
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												67,
+												77
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "assembly",
+											"kind": "cottage",
+											"at": [
+												54,
+												84
+											],
+											"tag": "depots",
+											"tags": [
+												"depot_2"
+											],
+											"name": "Warehouse",
+											"disguise": {
+												"as": "town",
+												"within": 2,
+												"by": "crown",
+												"secs": 5
+											}
+										}
+									},
+									{
+										"build": {
+											"team": "assembly",
+											"kind": "cottage",
+											"at": [
+												97,
+												78
+											],
+											"tag": "depots",
+											"tags": [
+												"depot_3"
+											],
+											"name": "Warehouse",
+											"disguise": {
+												"as": "town",
+												"within": 2,
+												"by": "crown",
+												"secs": 5
+											}
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												113,
+												63
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												104,
+												8
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												36,
+												25
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												84,
+												89
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "assembly",
+											"kind": "cottage",
+											"at": [
+												113,
+												91
+											],
+											"tag": "depots",
+											"tags": [
+												"depot_4"
+											],
+											"name": "Warehouse",
+											"disguise": {
+												"as": "town",
+												"within": 2,
+												"by": "crown",
+												"secs": 5
+											}
+										}
+									},
+									{
+										"say": [
+											"a_layout_south"
+										]
+									}
+								]
+							},
+							{
+								"id": "east",
+								"label": "THE EAST OF THE TOWN",
+								"about": "Two in Belsunce's east; one in Noailles' east; one at the arsenal's south end.",
+								"do": [
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												72,
+												32
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												95,
+												13
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "assembly",
+											"kind": "cottage",
+											"at": [
+												114,
+												32
+											],
+											"tag": "depots",
+											"tags": [
+												"depot_1"
+											],
+											"name": "Warehouse",
+											"disguise": {
+												"as": "town",
+												"within": 2,
+												"by": "crown",
+												"secs": 5
+											}
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												42,
+												66
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												67,
+												77
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												54,
+												84
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												97,
+												78
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "assembly",
+											"kind": "cottage",
+											"at": [
+												113,
+												63
+											],
+											"tag": "depots",
+											"tags": [
+												"depot_2"
+											],
+											"name": "Warehouse",
+											"disguise": {
+												"as": "town",
+												"within": 2,
+												"by": "crown",
+												"secs": 5
+											}
+										}
+									},
+									{
+										"build": {
+											"team": "assembly",
+											"kind": "cottage",
+											"at": [
+												104,
+												8
+											],
+											"tag": "depots",
+											"tags": [
+												"depot_3"
+											],
+											"name": "Warehouse",
+											"disguise": {
+												"as": "town",
+												"within": 2,
+												"by": "crown",
+												"secs": 5
+											}
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												36,
+												25
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"build": {
+											"team": "assembly",
+											"kind": "cottage",
+											"at": [
+												84,
+												89
+											],
+											"tag": "depots",
+											"tags": [
+												"depot_4"
+											],
+											"name": "Warehouse",
+											"disguise": {
+												"as": "town",
+												"within": 2,
+												"by": "crown",
+												"secs": 5
+											}
+										}
+									},
+									{
+										"build": {
+											"team": "town",
+											"kind": "cottage",
+											"at": [
+												113,
+												91
+											],
+											"tag": "stores",
+											"name": "Warehouse"
+										}
+									},
+									{
+										"say": [
+											"a_layout_east"
+										]
+									}
+								]
+							}
+						]
+					}
+				},
+				{
+					"spare": {
+						"tag": "townsfolk",
+						"on": true
+					}
+				},
+				{
+					"spare": {
+						"tag": "refugees",
+						"on": true
+					}
+				}
+			]
+		},
+		{
+			"id": "lay_north",
+			"when": {
+				"flag": {
+					"layout": "north"
+				}
+			},
+			"do": []
+		},
+		{
+			"id": "lay_south",
+			"when": {
+				"flag": {
+					"layout": "south"
+				}
+			},
+			"do": []
+		},
+		{
+			"id": "lay_east",
+			"when": {
+				"flag": {
+					"layout": "east"
+				}
+			},
+			"do": []
+		},
+		{
+			"id": "intro",
+			"when": {
+				"all": [
+					{
+						"time": 1.5
+					},
+					{
+						"playing": "crown"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"d_1",
+						"t_1",
+						"tip_1"
+					]
+				},
+				{
+					"ping": {
+						"area": "pier_1"
+					}
+				},
+				{
+					"ping": {
+						"area": "pier_2"
+					}
+				},
+				{
+					"ping": {
+						"area": "pier_3"
+					}
+				}
+			]
+		},
+		{
+			"id": "tip_money",
+			"when": {
+				"fired": "intro"
+			},
+			"delay": 18,
+			"do": [
+				{
+					"say": [
+						"tip_2"
+					]
+				},
+				{
+					"ping": {
+						"area": "capitainerie"
+					}
+				},
+				{
+					"ping": {
+						"area": "la_loge"
+					}
+				},
+				{
+					"ping": {
+						"area": "chandler"
+					}
+				}
+			]
+		},
+		{
+			"id": "tip_powder",
+			"when": {
+				"all": [
+					{
+						"fired": "intro"
+					},
+					{
+						"playing": "crown"
+					}
+				]
+			},
+			"delay": 120,
+			"do": [
+				{
+					"say": [
+						"tip_powder"
+					]
+				}
+			]
+		},
+		{
+			"id": "intro_a",
+			"when": {
+				"all": [
+					{
+						"time": 1.5
+					},
+					{
+						"playing": "assembly"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"a_1",
+						"a_tip"
+					]
+				}
+			]
+		},
+		{
+			"id": "pay",
+			"when": {
+				"all": [
+					{
+						"time": 60
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 60,
+			"do": [
+				{
+					"give": {
+						"team": "garrison",
+						"gold": 40
+					}
+				}
+			]
+		},
+		{
+			"id": "v_some",
+			"when": {
+				"all": [
+					{
+						"time": 30
+					},
+					{
+						"version": "some"
+					},
+					{
+						"playing": "crown"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_camp",
+						"b_camp"
+					]
+				},
+				{
+					"objective": {
+						"id": "calm",
+						"set": "active"
+					}
+				},
+				{
+					"ping": {
+						"area": "faubourg"
+					}
+				}
+			]
+		},
+		{
+			"id": "v_many",
+			"when": {
+				"all": [
+					{
+						"time": 30
+					},
+					{
+						"version": "many"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"b_many",
+						"d_many"
+					]
+				},
+				{
+					"order": {
+						"tag": "nurembergers",
+						"do": "move",
+						"to": "pier_3"
+					}
+				},
+				{
+					"ping": {
+						"area": "faubourg"
+					}
+				}
+			]
+		},
+		{
+			"id": "v_many_hold",
+			"when": {
+				"fired": "v_many"
+			},
+			"delay": 30,
+			"do": [
+				{
+					"order": {
+						"tag": "nurembergers",
+						"do": "hold"
+					}
+				}
+			]
+		},
+		{
+			"id": "v_many_carter",
+			"when": {
+				"all": [
+					{
+						"time": 120
+					},
+					{
+						"version": "many"
+					},
+					{
+						"fired": "layout"
+					},
+					{
+						"disguised": "depots"
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"b_carter"
+					]
+				},
+				{
+					"unmask": {
+						"tag": "depots",
+						"first": true
+					}
+				}
+			]
+		},
+		{
+			"id": "v_few",
+			"when": {
+				"all": [
+					{
+						"time": 30
+					},
+					{
+						"version": "few"
+					},
+					{
+						"playing": "crown"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"t_few"
+					]
+				}
+			]
+		},
+		{
+			"id": "stir",
+			"when": {
+				"all": [
+					{
+						"time": 150
+					},
+					{
+						"version": "some"
+					},
+					{
+						"fired": "layout"
+					},
+					{
+						"not": {
+							"done": "calm"
+						}
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					},
+					{
+						"count": {
+							"tag": "refugees",
+							"area": "faubourg",
+							"at_least": 2
+						}
+					}
+				]
+			},
+			"every": 40,
+			"do": [
+				{
+					"convert": {
+						"area": "faubourg",
+						"from": "town",
+						"kind": "labourer",
+						"count": 2,
+						"to": "assembly",
+						"warn": 3,
+						"as": "stirred"
+					}
+				},
+				{
+					"counter": {
+						"name": "stirred",
+						"add": 2
+					}
+				}
+			]
+		},
+		{
+			"id": "stir_line",
+			"when": {
+				"fired": "stir"
+			},
+			"do": [
+				{
+					"say": [
+						"n_stir",
+						"t_stir"
+					]
+				}
+			]
+		},
+		{
+			"id": "stir_go",
+			"when": {
+				"all": [
+					{
+						"fired": "stir"
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"delay": 3.5,
+			"every": 3,
+			"do": [
+				{
+					"spare": {
+						"tag": "stirred",
+						"on": false
+					}
+				},
+				{
+					"order": {
+						"tag": "stirred",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							}
+						],
+						"idle": true
+					}
+				}
+			]
+		},
+		{
+			"id": "calmed",
+			"when": {
+				"done": "calm"
+			},
+			"do": [
+				{
+					"say": [
+						"t_calm",
+						"b_calm"
+					]
+				}
+			]
+		},
+		{
+			"id": "first_porter",
+			"when": {
+				"count": {
+					"tag": "porter",
+					"at_least": 1
+				}
+			},
+			"delay": 3,
+			"do": [
+				{
+					"say": [
+						"w_porter"
+					]
+				}
+			]
+		},
+		{
+			"id": "first_found",
+			"when": {
+				"unmasked": "depots"
+			},
+			"do": [
+				{
+					"say": [
+						"d_found",
+						"t_found"
+					]
+				}
+			]
+		},
+		{
+			"id": "first_closed",
+			"when": {
+				"counter": {
+					"name": "closed",
+					"at_least": 1
+				}
+			},
+			"do": [
+				{
+					"say": [
+						"d_closed"
+					]
+				}
+			]
+		},
+		{
+			"id": "guns_7",
+			"when": {
+				"counter": {
+					"name": "guns",
+					"at_least": 7
+				}
+			},
+			"do": [
+				{
+					"say": [
+						"n_guns7"
+					]
+				}
+			]
+		},
+		{
+			"id": "guns_11",
+			"when": {
+				"counter": {
+					"name": "guns",
+					"at_least": 11
+				}
+			},
+			"do": [
+				{
+					"say": [
+						"n_guns11",
+						"d_guns11"
+					]
+				}
+			]
+		},
+		{
+			"id": "leads_done",
+			"when": {
+				"counter": {
+					"name": "leads",
+					"at_least": 3
+				}
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "leads",
+						"set": "done"
+					}
+				}
+			]
+		},
+		{
+			"id": "part2",
+			"when": {
+				"all": [
+					{
+						"counter": {
+							"name": "closed",
+							"at_least": 4
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"delay": 6,
+			"do": [
+				{
+					"objective": {
+						"id": "depots",
+						"set": "done"
+					}
+				},
+				{
+					"objective": {
+						"id": "leads",
+						"set": "hidden"
+					}
+				},
+				{
+					"objective": {
+						"id": "calm",
+						"set": "hidden"
+					}
+				},
+				{
+					"say": [
+						"d_2",
+						"t_2",
+						"tip_3"
+					]
+				},
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "labourer",
+						"as": "printer",
+						"count": 1,
+						"fixed": true,
+						"at": "la_loge",
+						"tag": "paymaster"
+					}
+				},
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "musketeer",
+						"as": "militia",
+						"count": 2,
+						"at": "la_loge",
+						"tag": "guard"
+					}
+				},
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "musketeer",
+						"as": "militia",
+						"count": 3,
+						"at": "mole_root",
+						"tag": "mole_men",
+						"order": "hold"
+					}
+				},
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "pikeman",
+						"as": "pikeman",
+						"count": 1,
+						"at": "mole_root",
+						"tag": "mole_men",
+						"order": "hold"
+					}
+				},
+				{
+					"objective": {
+						"id": "paymaster",
+						"set": "active"
+					}
+				},
+				{
+					"reveal": {
+						"area": "la_loge",
+						"side": "crown",
+						"secs": 40
+					}
+				},
+				{
+					"reveal": {
+						"area": "berth",
+						"side": "crown",
+						"secs": 90
+					}
+				},
+				{
+					"ping": {
+						"area": "la_loge"
+					}
+				},
+				{
+					"ping": {
+						"area": "berth"
+					}
+				},
+				{
+					"light": {
+						"to": "dusk",
+						"secs": 60
+					}
+				}
+			]
+		},
+		{
+			"id": "objs_after_depots",
+			"when": {
+				"fired": "part2"
+			},
+			"delay": 10,
+			"do": [
+				{
+					"objective": {
+						"id": "depots",
+						"set": "hidden"
+					}
+				},
+				{
+					"objective": {
+						"id": "guns",
+						"set": "hidden"
+					}
+				}
+			]
+		},
+		{
+			"id": "flight",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"not": {
+							"playing": "assembly"
+						}
+					},
+					{
+						"not": {
+							"captured": "paymaster"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"delay": 2,
+			"do": [
+				{
+					"order": {
+						"tag": "paymaster",
+						"do": "move",
+						"to": "berth"
+					}
+				},
+				{
+					"order": {
+						"tag": "guard",
+						"do": "follow",
+						"leader": "paymaster",
+						"within": 2,
+						"fight": 3
+					}
+				},
+				{
+					"say": [
+						"n_flight"
+					]
+				}
+			]
+		},
+		{
+			"id": "escaped_easy",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"difficulty": "easy"
+					},
+					{
+						"not": {
+							"captured": "paymaster"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					},
+					{
+						"stay": {
+							"tag": "paymaster",
+							"area": "berth",
+							"secs": 45
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_escaped",
+						"d_escaped"
+					]
+				},
+				{
+					"flag": {
+						"paymaster": "fled"
+					}
+				},
+				{
+					"remove": {
+						"tag": "paymaster"
+					}
+				},
+				{
+					"objective": {
+						"id": "paymaster",
+						"set": "failed"
+					}
+				}
+			]
+		},
+		{
+			"id": "escaped_normal",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"difficulty": "normal"
+					},
+					{
+						"not": {
+							"captured": "paymaster"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					},
+					{
+						"stay": {
+							"tag": "paymaster",
+							"area": "berth",
+							"secs": 30
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_escaped",
+						"d_escaped"
+					]
+				},
+				{
+					"flag": {
+						"paymaster": "fled"
+					}
+				},
+				{
+					"remove": {
+						"tag": "paymaster"
+					}
+				},
+				{
+					"objective": {
+						"id": "paymaster",
+						"set": "failed"
+					}
+				}
+			]
+		},
+		{
+			"id": "escaped_hard",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"difficulty": "hard"
+					},
+					{
+						"not": {
+							"captured": "paymaster"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					},
+					{
+						"stay": {
+							"tag": "paymaster",
+							"area": "berth",
+							"secs": 20
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_escaped",
+						"d_escaped"
+					]
+				},
+				{
+					"flag": {
+						"paymaster": "fled"
+					}
+				},
+				{
+					"remove": {
+						"tag": "paymaster"
+					}
+				},
+				{
+					"objective": {
+						"id": "paymaster",
+						"set": "failed"
+					}
+				}
+			]
+		},
+		{
+			"id": "at_berth",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"count": {
+							"tag": "paymaster",
+							"area": "berth",
+							"at_least": 1
+						}
+					},
+					{
+						"not": {
+							"captured": "paymaster"
+						}
+					},
+					{
+						"playing": "crown"
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_berth"
+					]
+				}
+			]
+		},
+		{
+			"id": "taken",
+			"when": {
+				"captured": "paymaster"
+			},
+			"do": [
+				{
+					"say": [
+						"pm_taken",
+						"t_taken"
+					]
+				},
+				{
+					"flag": {
+						"paymaster": "taken"
+					}
+				}
+			]
+		},
+		{
+			"id": "part3",
+			"when": {
+				"all": [
+					{
+						"fired": "part2"
+					},
+					{
+						"any": [
+							{
+								"flag": {
+									"paymaster": "taken"
+								}
+							},
+							{
+								"flag": {
+									"paymaster": "fled"
+								}
+							}
+						]
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"delay": 4,
+			"do": [
+				{
+					"light": {
+						"to": "night",
+						"secs": 30
+					}
+				}
+			]
+		},
+		{
+			"id": "lyon_taken",
+			"when": {
+				"all": [
+					{
+						"fired": "part3"
+					},
+					{
+						"flag": {
+							"paymaster": "taken"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"t_ledger",
+						"d_lyon"
+					]
+				}
+			]
+		},
+		{
+			"id": "lyon_fled",
+			"when": {
+				"all": [
+					{
+						"fired": "part3"
+					},
+					{
+						"flag": {
+							"paymaster": "fled"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"t_porter",
+						"d_lyon"
+					]
+				}
+			]
+		},
+		{
+			"id": "won",
+			"when": {
+				"fired": "part3"
+			},
+			"delay": 8,
+			"do": [
+				{
+					"say": [
+						"n_lyon",
+						"t_lyon"
+					]
+				},
+				{
+					"tally": {
+						"flag": "port",
+						"counter": "guns",
+						"bands": [
+							[
+								0,
+								"calm"
+							],
+							[
+								5,
+								"sullen"
+							]
+						]
+					}
+				},
+				{
+					"flag": {
+						"lyon": "calm"
+					}
+				}
+			]
+		},
+		{
+			"id": "presses_ask",
+			"when": {
+				"fired": "won"
+			},
+			"delay": 6,
+			"do": [
+				{
+					"say": [
+						"d_ask"
+					]
+				},
+				{
+					"choice": {
+						"id": "presses",
+						"side": "crown",
+						"title": "THE PRESSES",
+						"line": "t_ask",
+						"default": "burned",
+						"time": 120,
+						"options": [
+							{
+								"id": "burned",
+								"label": "BURN THE PRESSES",
+								"about": "Captain Delorme: no word of the Assembly's is ever printed in Lyon again, by anyone.",
+								"do": [
+									{
+										"say": [
+											"d_burned",
+											"t_burned"
+										]
+									}
+								]
+							},
+							{
+								"id": "seized",
+								"label": "SEIZE THEM FOR THE CHURCH",
+								"about": "Father Tomasz: the same type prints catechisms for the weavers. The city hears the Church first.",
+								"do": [
+									{
+										"say": [
+											"t_seized",
+											"d_seized"
+										]
+									}
+								]
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"id": "presses_done",
+			"when": {
+				"all": [
+					{
+						"fired": "presses_ask"
+					},
+					{
+						"any": [
+							{
+								"flag": {
+									"presses": "burned"
+								}
+							},
+							{
+								"flag": {
+									"presses": "seized"
+								}
+							}
+						]
+					}
+				]
+			},
+			"delay": 1,
+			"do": [
+				{
+					"light": {
+						"to": "dawn",
+						"secs": 10
+					}
+				}
+			]
+		},
+		{
+			"id": "the_end",
+			"when": {
+				"fired": "presses_done"
+			},
+			"delay": 7,
+			"do": [
+				{
+					"win": "crown"
+				}
+			]
+		},
+		{
+			"id": "armed",
+			"when": {
+				"all": [
+					{
+						"counter": {
+							"name": "guns",
+							"at_least": 14
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"say": [
+						"n_armed"
+					]
+				},
+				{
+					"objective": {
+						"id": "a_arm",
+						"set": "done"
+					}
+				},
+				{
+					"flag": {
+						"port": "armed"
+					}
+				},
+				{
+					"objective": {
+						"id": "guns",
+						"set": "failed"
+					}
+				}
+			]
+		},
+		{
+			"id": "priest_down",
+			"when": {
+				"all": [
+					{
+						"dead": "tomasz"
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"objective": {
+						"id": "a_priest",
+						"set": "done"
+					}
+				}
+			]
+		},
+		{
+			"id": "tomasz_hurt",
+			"when": {
+				"all": [
+					{
+						"hurt": "tomasz"
+					},
+					{
+						"playing": "crown"
+					}
+				]
+			},
+			"every": 60,
+			"times": 2,
+			"do": [
+				{
+					"say": [
+						"d_hurt"
+					]
+				}
+			]
+		},
+		{
+			"id": "land_1_easy",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "easy"
+					},
+					{
+						"time": 35
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 210,
+			"do": [
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "labourer",
+						"as": "porter",
+						"count": 2,
+						"fixed": true,
+						"at": "pier_1_tip",
+						"tag": "porter_1",
+						"tags": [
+							"porter"
+						]
+					}
+				},
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "musketeer",
+						"as": "militia",
+						"count": 1,
+						"at": "pier_1_tip",
+						"tag": "smugglers"
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_1",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							}
+						],
+						"idle": true
+					}
+				},
+				{
+					"order": {
+						"tag": "smugglers",
+						"do": "follow",
+						"leader": "porter_1",
+						"within": 3,
+						"fight": 4
+					}
+				},
+				{
+					"ping": {
+						"area": "pier_1_tip"
+					}
+				}
+			]
+		},
+		{
+			"id": "land_2_easy",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "easy"
+					},
+					{
+						"time": 105
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 210,
+			"do": [
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "labourer",
+						"as": "porter",
+						"count": 2,
+						"fixed": true,
+						"at": "pier_2_tip",
+						"tag": "porter_2",
+						"tags": [
+							"porter"
+						]
+					}
+				},
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "musketeer",
+						"as": "militia",
+						"count": 1,
+						"at": "pier_2_tip",
+						"tag": "smugglers"
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_2",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							}
+						],
+						"idle": true
+					}
+				},
+				{
+					"order": {
+						"tag": "smugglers",
+						"do": "follow",
+						"leader": "porter_2",
+						"within": 3,
+						"fight": 4
+					}
+				},
+				{
+					"ping": {
+						"area": "pier_2_tip"
+					}
+				}
+			]
+		},
+		{
+			"id": "land_3_easy",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "easy"
+					},
+					{
+						"time": 175
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 210,
+			"do": [
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "labourer",
+						"as": "porter",
+						"count": 2,
+						"fixed": true,
+						"at": "pier_3_tip",
+						"tag": "porter_3",
+						"tags": [
+							"porter"
+						]
+					}
+				},
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "musketeer",
+						"as": "militia",
+						"count": 1,
+						"at": "pier_3_tip",
+						"tag": "smugglers"
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_3",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							}
+						],
+						"idle": true
+					}
+				},
+				{
+					"order": {
+						"tag": "smugglers",
+						"do": "follow",
+						"leader": "porter_3",
+						"within": 3,
+						"fight": 4
+					}
+				},
+				{
+					"ping": {
+						"area": "pier_3_tip"
+					}
+				}
+			]
+		},
+		{
+			"id": "land_1_normal",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "normal"
+					},
+					{
+						"time": 35
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 165,
+			"do": [
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "labourer",
+						"as": "porter",
+						"count": 2,
+						"fixed": true,
+						"at": "pier_1_tip",
+						"tag": "porter_1",
+						"tags": [
+							"porter"
+						]
+					}
+				},
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "musketeer",
+						"as": "militia",
+						"count": 1,
+						"at": "pier_1_tip",
+						"tag": "smugglers"
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_1",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							}
+						],
+						"idle": true
+					}
+				},
+				{
+					"order": {
+						"tag": "smugglers",
+						"do": "follow",
+						"leader": "porter_1",
+						"within": 3,
+						"fight": 4
+					}
+				},
+				{
+					"ping": {
+						"area": "pier_1_tip"
+					}
+				}
+			]
+		},
+		{
+			"id": "land_2_normal",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "normal"
+					},
+					{
+						"time": 90
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 165,
+			"do": [
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "labourer",
+						"as": "porter",
+						"count": 2,
+						"fixed": true,
+						"at": "pier_2_tip",
+						"tag": "porter_2",
+						"tags": [
+							"porter"
+						]
+					}
+				},
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "musketeer",
+						"as": "militia",
+						"count": 1,
+						"at": "pier_2_tip",
+						"tag": "smugglers"
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_2",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							}
+						],
+						"idle": true
+					}
+				},
+				{
+					"order": {
+						"tag": "smugglers",
+						"do": "follow",
+						"leader": "porter_2",
+						"within": 3,
+						"fight": 4
+					}
+				},
+				{
+					"ping": {
+						"area": "pier_2_tip"
+					}
+				}
+			]
+		},
+		{
+			"id": "land_3_normal",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "normal"
+					},
+					{
+						"time": 145
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 165,
+			"do": [
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "labourer",
+						"as": "porter",
+						"count": 2,
+						"fixed": true,
+						"at": "pier_3_tip",
+						"tag": "porter_3",
+						"tags": [
+							"porter"
+						]
+					}
+				},
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "musketeer",
+						"as": "militia",
+						"count": 1,
+						"at": "pier_3_tip",
+						"tag": "smugglers"
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_3",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							}
+						],
+						"idle": true
+					}
+				},
+				{
+					"order": {
+						"tag": "smugglers",
+						"do": "follow",
+						"leader": "porter_3",
+						"within": 3,
+						"fight": 4
+					}
+				},
+				{
+					"ping": {
+						"area": "pier_3_tip"
+					}
+				}
+			]
+		},
+		{
+			"id": "land_1_hard",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "hard"
+					},
+					{
+						"time": 35
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 126,
+			"do": [
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "labourer",
+						"as": "porter",
+						"count": 2,
+						"fixed": true,
+						"at": "pier_1_tip",
+						"tag": "porter_1",
+						"tags": [
+							"porter"
+						]
+					}
+				},
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "musketeer",
+						"as": "militia",
+						"count": 1,
+						"at": "pier_1_tip",
+						"tag": "smugglers"
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_1",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							}
+						],
+						"idle": true
+					}
+				},
+				{
+					"order": {
+						"tag": "smugglers",
+						"do": "follow",
+						"leader": "porter_1",
+						"within": 3,
+						"fight": 4
+					}
+				},
+				{
+					"ping": {
+						"area": "pier_1_tip"
+					}
+				}
+			]
+		},
+		{
+			"id": "land_2_hard",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "hard"
+					},
+					{
+						"time": 77
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 126,
+			"do": [
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "labourer",
+						"as": "porter",
+						"count": 2,
+						"fixed": true,
+						"at": "pier_2_tip",
+						"tag": "porter_2",
+						"tags": [
+							"porter"
+						]
+					}
+				},
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "musketeer",
+						"as": "militia",
+						"count": 1,
+						"at": "pier_2_tip",
+						"tag": "smugglers"
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_2",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							}
+						],
+						"idle": true
+					}
+				},
+				{
+					"order": {
+						"tag": "smugglers",
+						"do": "follow",
+						"leader": "porter_2",
+						"within": 3,
+						"fight": 4
+					}
+				},
+				{
+					"ping": {
+						"area": "pier_2_tip"
+					}
+				}
+			]
+		},
+		{
+			"id": "land_3_hard",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "hard"
+					},
+					{
+						"time": 119
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"every": 126,
+			"do": [
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "labourer",
+						"as": "porter",
+						"count": 2,
+						"fixed": true,
+						"at": "pier_3_tip",
+						"tag": "porter_3",
+						"tags": [
+							"porter"
+						]
+					}
+				},
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "musketeer",
+						"as": "militia",
+						"count": 1,
+						"at": "pier_3_tip",
+						"tag": "smugglers"
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_3",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							}
+						],
+						"idle": true
+					}
+				},
+				{
+					"order": {
+						"tag": "smugglers",
+						"do": "follow",
+						"leader": "porter_3",
+						"within": 3,
+						"fight": 4
+					}
+				},
+				{
+					"ping": {
+						"area": "pier_3_tip"
+					}
+				}
+			]
+		},
+		{
+			"id": "found_1",
+			"when": {
+				"unmasked": "depot_1"
+			},
+			"do": [
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "musketeer",
+						"as": "militia",
+						"count": 3,
+						"near": "depot_1",
+						"at": "la_loge",
+						"tag": "depot_men",
+						"order": "hold"
+					}
+				},
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "pikeman",
+						"as": "pikeman",
+						"count": 1,
+						"near": "depot_1",
+						"at": "la_loge",
+						"tag": "depot_men",
+						"order": "hold"
+					}
+				}
+			]
+		},
+		{
+			"id": "closed_1",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"dead": "depot_1"
+					}
+				]
+			},
+			"do": [
+				{
+					"counter": {
+						"name": "closed",
+						"add": 1
+					}
+				},
+				{
+					"counter": {
+						"name": "guns",
+						"add": -3,
+						"min": 0
+					}
+				},
+				{
+					"give": {
+						"team": "garrison",
+						"gold": 60
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_1",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							}
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_2",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							}
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_3",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							}
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "stirred",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"id": "found_2",
+			"when": {
+				"unmasked": "depot_2"
+			},
+			"do": [
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "musketeer",
+						"as": "militia",
+						"count": 3,
+						"near": "depot_2",
+						"at": "la_loge",
+						"tag": "depot_men",
+						"order": "hold"
+					}
+				},
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "pikeman",
+						"as": "pikeman",
+						"count": 1,
+						"near": "depot_2",
+						"at": "la_loge",
+						"tag": "depot_men",
+						"order": "hold"
+					}
+				}
+			]
+		},
+		{
+			"id": "closed_2",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"dead": "depot_2"
+					}
+				]
+			},
+			"do": [
+				{
+					"counter": {
+						"name": "closed",
+						"add": 1
+					}
+				},
+				{
+					"counter": {
+						"name": "guns",
+						"add": -3,
+						"min": 0
+					}
+				},
+				{
+					"give": {
+						"team": "garrison",
+						"gold": 60
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_1",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							}
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_2",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							}
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_3",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							}
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "stirred",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"id": "found_3",
+			"when": {
+				"unmasked": "depot_3"
+			},
+			"do": [
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "musketeer",
+						"as": "militia",
+						"count": 3,
+						"near": "depot_3",
+						"at": "la_loge",
+						"tag": "depot_men",
+						"order": "hold"
+					}
+				},
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "pikeman",
+						"as": "pikeman",
+						"count": 1,
+						"near": "depot_3",
+						"at": "la_loge",
+						"tag": "depot_men",
+						"order": "hold"
+					}
+				}
+			]
+		},
+		{
+			"id": "closed_3",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"dead": "depot_3"
+					}
+				]
+			},
+			"do": [
+				{
+					"counter": {
+						"name": "closed",
+						"add": 1
+					}
+				},
+				{
+					"counter": {
+						"name": "guns",
+						"add": -3,
+						"min": 0
+					}
+				},
+				{
+					"give": {
+						"team": "garrison",
+						"gold": 60
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_1",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							}
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_2",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							}
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_3",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							}
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "stirred",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"id": "found_4",
+			"when": {
+				"unmasked": "depot_4"
+			},
+			"do": [
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "musketeer",
+						"as": "militia",
+						"count": 3,
+						"near": "depot_4",
+						"at": "la_loge",
+						"tag": "depot_men",
+						"order": "hold"
+					}
+				},
+				{
+					"spawn": {
+						"team": "assembly",
+						"kind": "pikeman",
+						"as": "pikeman",
+						"count": 1,
+						"near": "depot_4",
+						"at": "la_loge",
+						"tag": "depot_men",
+						"order": "hold"
+					}
+				}
+			]
+		},
+		{
+			"id": "closed_4",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"dead": "depot_4"
+					}
+				]
+			},
+			"do": [
+				{
+					"counter": {
+						"name": "closed",
+						"add": 1
+					}
+				},
+				{
+					"counter": {
+						"name": "guns",
+						"add": -3,
+						"min": 0
+					}
+				},
+				{
+					"give": {
+						"team": "garrison",
+						"gold": 60
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_1",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							}
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_2",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							}
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "porter_3",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							}
+						]
+					}
+				},
+				{
+					"order": {
+						"tag": "stirred",
+						"do": "move",
+						"to": "la_loge",
+						"to_if": [
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_1"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_10"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "north"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_5"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_2"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_7"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_12"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "south"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_6"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_3"
+											}
+										}
+									]
+								},
+								"to": "cand_9"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_1"
+											}
+										}
+									]
+								},
+								"to": "cand_3"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_2"
+											}
+										}
+									]
+								},
+								"to": "cand_8"
+							},
+							{
+								"if": {
+									"all": [
+										{
+											"flag": {
+												"layout": "east"
+											}
+										},
+										{
+											"not": {
+												"dead": "depot_4"
+											}
+										}
+									]
+								},
+								"to": "cand_11"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"id": "hint_1_easy",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "easy"
+					},
+					{
+						"time": 330
+					},
+					{
+						"disguised": "depots"
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"unmask": {
+						"tag": "depots",
+						"first": true
+					}
+				},
+				{
+					"say": [
+						"w_hint"
+					]
+				}
+			]
+		},
+		{
+			"id": "hint_2_easy",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "easy"
+					},
+					{
+						"time": 480
+					},
+					{
+						"disguised": "depots"
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"unmask": {
+						"tag": "depots",
+						"first": true
+					}
+				},
+				{
+					"say": [
+						"w_hint"
+					]
+				}
+			]
+		},
+		{
+			"id": "hint_3_easy",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "easy"
+					},
+					{
+						"time": 630
+					},
+					{
+						"disguised": "depots"
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"unmask": {
+						"tag": "depots",
+						"first": true
+					}
+				},
+				{
+					"say": [
+						"w_hint"
+					]
+				}
+			]
+		},
+		{
+			"id": "hint_4_easy",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "easy"
+					},
+					{
+						"time": 780
+					},
+					{
+						"disguised": "depots"
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"unmask": {
+						"tag": "depots",
+						"first": true
+					}
+				},
+				{
+					"say": [
+						"w_hint"
+					]
+				}
+			]
+		},
+		{
+			"id": "hint_1_normal",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "normal"
+					},
+					{
+						"time": 360
+					},
+					{
+						"disguised": "depots"
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"unmask": {
+						"tag": "depots",
+						"first": true
+					}
+				},
+				{
+					"say": [
+						"w_hint"
+					]
+				}
+			]
+		},
+		{
+			"id": "hint_2_normal",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "normal"
+					},
+					{
+						"time": 510
+					},
+					{
+						"disguised": "depots"
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"unmask": {
+						"tag": "depots",
+						"first": true
+					}
+				},
+				{
+					"say": [
+						"w_hint"
+					]
+				}
+			]
+		},
+		{
+			"id": "hint_3_normal",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "normal"
+					},
+					{
+						"time": 660
+					},
+					{
+						"disguised": "depots"
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"unmask": {
+						"tag": "depots",
+						"first": true
+					}
+				},
+				{
+					"say": [
+						"w_hint"
+					]
+				}
+			]
+		},
+		{
+			"id": "hint_4_normal",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "normal"
+					},
+					{
+						"time": 810
+					},
+					{
+						"disguised": "depots"
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"unmask": {
+						"tag": "depots",
+						"first": true
+					}
+				},
+				{
+					"say": [
+						"w_hint"
+					]
+				}
+			]
+		},
+		{
+			"id": "hint_1_hard",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "hard"
+					},
+					{
+						"time": 420
+					},
+					{
+						"disguised": "depots"
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"unmask": {
+						"tag": "depots",
+						"first": true
+					}
+				},
+				{
+					"say": [
+						"w_hint"
+					]
+				}
+			]
+		},
+		{
+			"id": "hint_2_hard",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "hard"
+					},
+					{
+						"time": 570
+					},
+					{
+						"disguised": "depots"
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"unmask": {
+						"tag": "depots",
+						"first": true
+					}
+				},
+				{
+					"say": [
+						"w_hint"
+					]
+				}
+			]
+		},
+		{
+			"id": "hint_3_hard",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "hard"
+					},
+					{
+						"time": 720
+					},
+					{
+						"disguised": "depots"
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"unmask": {
+						"tag": "depots",
+						"first": true
+					}
+				},
+				{
+					"say": [
+						"w_hint"
+					]
+				}
+			]
+		},
+		{
+			"id": "hint_4_hard",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"difficulty": "hard"
+					},
+					{
+						"time": 870
+					},
+					{
+						"disguised": "depots"
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"unmask": {
+						"tag": "depots",
+						"first": true
+					}
+				},
+				{
+					"say": [
+						"w_hint"
+					]
+				}
+			]
+		},
+		{
+			"id": "lead_harbour",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"stay": {
+							"tag": "tomasz",
+							"area": "capitainerie",
+							"secs": 15
+						}
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"counter": {
+						"name": "leads",
+						"add": 1
+					}
+				},
+				{
+					"say": [
+						"h_lead",
+						"t_lead1"
+					]
+				},
+				{
+					"unmask": {
+						"tag": "depots",
+						"first": true
+					}
+				}
+			]
+		},
+		{
+			"id": "lead_loge",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"stay": {
+							"tag": "tomasz",
+							"area": "la_loge",
+							"secs": 15
+						}
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"counter": {
+						"name": "leads",
+						"add": 1
+					}
+				},
+				{
+					"say": [
+						"m_lead",
+						"t_lead2"
+					]
+				},
+				{
+					"unmask": {
+						"tag": "depots",
+						"first": true
+					}
+				}
+			]
+		},
+		{
+			"id": "lead_chandler",
+			"when": {
+				"all": [
+					{
+						"fired": "layout"
+					},
+					{
+						"stay": {
+							"tag": "tomasz",
+							"area": "chandler",
+							"secs": 15
+						}
+					},
+					{
+						"not": {
+							"fired": "part2"
+						}
+					},
+					{
+						"not": {
+							"fired": "the_end"
+						}
+					}
+				]
+			},
+			"do": [
+				{
+					"counter": {
+						"name": "leads",
+						"add": 1
+					}
+				},
+				{
+					"say": [
+						"c_lead",
+						"t_lead3"
+					]
+				},
+				{
+					"unmask": {
+						"tag": "depots",
+						"first": true
+					}
+				}
+			]
+		},
+		{
+			"id": "ladder_new",
+			"when": {
+				"time": 5
+			},
+			"do": [
+				{
+					"say": [
+						"new_horse_breeder",
+						"new_cuirassier"
+					]
+				}
+			]
+		}
+	],
+	"speakers": {
+		"king": {
+			"name": "The King",
+			"side": "crown",
+			"portrait": "res://campaign/hub/rome_king_face.png"
+		},
+		"cardinal": {
+			"name": "Cardinal Tomasz",
+			"side": "crown",
+			"portrait": "res://campaign/hub/rome_tomasz_face.png"
+		},
+		"tomasz": {
+			"name": "Father Tomasz",
+			"side": "crown"
+		},
+		"delorme": {
+			"name": "Captain Delorme",
+			"side": "crown"
+		},
+		"watch": {
+			"name": "Sergeant of the Watch",
+			"side": "crown"
+		},
+		"harbour": {
+			"name": "The Harbour Master",
+			"side": "crown"
+		},
+		"merchant": {
+			"name": "A Merchant of the Loge",
+			"side": "crown"
+		},
+		"chandler": {
+			"name": "The Chandler",
+			"side": "crown"
+		},
+		"brandt": {
+			"name": "Herr Brandt",
+			"side": "crown"
+		},
+		"paymaster": {
+			"name": "Aubanel",
+			"side": "assembly"
+		},
+		"narrator": {
+			"name": "Marseille",
+			"side": "crown"
+		},
+		"assembly": {
+			"name": "The Free Assembly",
+			"side": "assembly"
+		},
+		"new": {
+			"name": "NEW IN YOUR ARMY",
+			"side": "crown"
+		}
+	},
+	"lines": {
+		"k_open1": {
+			"who": "king",
+			"text": "The raiders who burned the Virginia farms did not stay to hang. They took ship."
+		},
+		"k_open2": {
+			"who": "king",
+			"text": "The Cardinal followed them home. He was a young priest then."
+		},
+		"c_open": {
+			"who": "cardinal",
+			"text": "We had left the families on the road to catch those men. I could not let them go now."
+		},
+		"t_open1": {
+			"who": "tomasz",
+			"text": "Their ship came in to Marseille. So did a great many crates, marked as wine."
+		},
+		"t_open2": {
+			"who": "tomasz",
+			"text": "Captain Delorme's company had come down from Lyon to watch the port. He let me come with him."
+		},
+		"k_open_a": {
+			"who": "king",
+			"text": "The Assembly left no account of that spring. Here is what it set out to do."
+		},
+		"d_1": {
+			"who": "delorme",
+			"to": "crown",
+			"text": "Lighters come in to the three piers, Father. Porters carry the crates to warehouses in the town."
+		},
+		"t_1": {
+			"who": "tomasz",
+			"text": "Then we stop the porters, and find where they are going."
+		},
+		"tip_1": {
+			"who": "delorme",
+			"to": "crown",
+			"text": "Stop the porters before they reach a depot. A depot looks like any warehouse until our men search it, a few seconds at its door."
+		},
+		"tip_2": {
+			"who": "tomasz",
+			"to": "crown",
+			"text": "Someone pays for all this, Captain. Let me ask at the harbour office, the Loge and the chandler's."
+		},
+		"tip_powder": {
+			"who": "delorme",
+			"to": "crown",
+			"text": "Ten shots a musket, Father, then the bayonet. The powder wagon fills them again: keep it near the men."
+		},
+		"w_porter": {
+			"who": "watch",
+			"to": "crown",
+			"text": "Porters on the pier, Captain! Crates on their backs, going into the town."
+		},
+		"w_hint": {
+			"who": "watch",
+			"to": "crown",
+			"text": "We followed a porter, Captain. He went into that warehouse there."
+		},
+		"d_found": {
+			"who": "delorme",
+			"to": "crown",
+			"text": "Muskets in the crates! This is one of theirs. Burn it."
+		},
+		"t_found": {
+			"who": "tomasz",
+			"text": "The porters are dock men paid by the day. Take them alive if you can."
+		},
+		"d_closed": {
+			"who": "delorme",
+			"to": "crown",
+			"text": "One depot burning. The powder in it went up like a church bell."
+		},
+		"n_guns7": {
+			"who": "narrator",
+			"to": "crown",
+			"text": "Half the guns are landed. Men on the quays wear green cockades now."
+		},
+		"n_guns11": {
+			"who": "narrator",
+			"to": "crown",
+			"text": "The Assembly's men are handing out muskets in the back streets."
+		},
+		"d_guns11": {
+			"who": "delorme",
+			"to": "crown",
+			"text": "Father, they are nearly armed. Stop the porters or we lose the port."
+		},
+		"h_lead": {
+			"who": "harbour",
+			"to": "crown",
+			"text": "The lighters' papers say wine for a merchant at the Loge. Wine does not weigh like that."
+		},
+		"t_lead1": {
+			"who": "tomasz",
+			"to": "crown",
+			"text": "The papers name a warehouse. I sent the Captain's men to it."
+		},
+		"m_lead": {
+			"who": "merchant",
+			"to": "crown",
+			"text": "Aubanel pays for those cargoes. In gold, Father, and the gold is not his."
+		},
+		"t_lead2": {
+			"who": "tomasz",
+			"to": "crown",
+			"text": "Aubanel rents a second warehouse. The merchant gave me the street."
+		},
+		"c_lead": {
+			"who": "chandler",
+			"to": "crown",
+			"text": "They bought rope, tar and empty casks. I deliver them to a warehouse every week."
+		},
+		"t_lead3": {
+			"who": "tomasz",
+			"to": "crown",
+			"text": "The chandler's boy showed me the last one. He was glad to."
+		},
+		"n_camp": {
+			"who": "narrator",
+			"to": "crown",
+			"text": "Nuremberg's refugees camp in the faubourg. They have no work and no bread."
+		},
+		"b_camp": {
+			"who": "brandt",
+			"to": "crown",
+			"text": "Father, men come to our camp with money. They want porters. Some of us will go."
+		},
+		"n_stir": {
+			"who": "narrator",
+			"to": "crown",
+			"text": "Two of the refugees take the Assembly's coin and go to carry crates."
+		},
+		"t_stir": {
+			"who": "tomasz",
+			"to": "crown",
+			"text": "They are hungry, not wicked. Let me go to them."
+		},
+		"t_calm": {
+			"who": "tomasz",
+			"text": "I gave them what bread we had, and the Captain's word of work on the quays."
+		},
+		"b_calm": {
+			"who": "brandt",
+			"to": "crown",
+			"text": "Nobody here will carry for them now, Father. I promise you."
+		},
+		"b_many": {
+			"who": "brandt",
+			"to": "crown",
+			"text": "We are from Nuremberg, Captain. We know what comes of hidden work. We will help."
+		},
+		"d_many": {
+			"who": "delorme",
+			"to": "crown",
+			"text": "Four men with muskets and a quarter that keeps its eyes open. I will take them."
+		},
+		"b_carter": {
+			"who": "brandt",
+			"to": "crown",
+			"text": "One of our carters saw crates go into a warehouse. I will show you which."
+		},
+		"t_few": {
+			"who": "tomasz",
+			"to": "crown",
+			"text": "Hardly any of Nuremberg's people came this far south. The port was strange to all of them."
+		},
+		"d_2": {
+			"who": "delorme",
+			"to": "crown",
+			"text": "Four depots burned. Their paymaster is running from the Loge."
+		},
+		"t_2": {
+			"who": "tomasz",
+			"text": "Aubanel. His ship waits at the end of the long mole."
+		},
+		"tip_3": {
+			"who": "delorme",
+			"to": "crown",
+			"text": "Take him alive. His ledger will tell us who else he pays."
+		},
+		"n_flight": {
+			"who": "narrator",
+			"to": "crown",
+			"text": "Aubanel runs along the north quay for the long mole."
+		},
+		"n_berth": {
+			"who": "narrator",
+			"to": "crown",
+			"text": "Aubanel is on the mole. The ship's boat is coming for him."
+		},
+		"n_escaped": {
+			"who": "narrator",
+			"to": "crown",
+			"text": "The boat takes Aubanel out to the ship. It sails."
+		},
+		"d_escaped": {
+			"who": "delorme",
+			"to": "crown",
+			"text": "Gone. Take the porters we caught. One of them will talk."
+		},
+		"pm_taken": {
+			"who": "paymaster",
+			"text": "My ledger is in my coat. Read it, then. You will not like the names."
+		},
+		"t_taken": {
+			"who": "tomasz",
+			"text": "He kept accounts like an honest man. Every crate, every name."
+		},
+		"t_ledger": {
+			"who": "tomasz",
+			"text": "The ledger paid a printing house in Lyon, on the hill above the Saône."
+		},
+		"t_porter": {
+			"who": "tomasz",
+			"text": "A porter told us where the money went. A printing house in Lyon."
+		},
+		"d_lyon": {
+			"who": "delorme",
+			"to": "crown",
+			"text": "My riders go to Lyon tonight. Pray we are in time, Father."
+		},
+		"n_lyon": {
+			"who": "narrator",
+			"to": "crown",
+			"text": "Lyon, three days later. The printing house was burning when the riders came."
+		},
+		"t_lyon": {
+			"who": "tomasz",
+			"text": "Its own men had set it alight. We pulled the presses and the type out of the fire."
+		},
+		"d_ask": {
+			"who": "delorme",
+			"to": "crown",
+			"text": "Half burnt already, Father. I say we finish it. Every letter."
+		},
+		"t_ask": {
+			"who": "tomasz",
+			"to": "crown",
+			"text": "The same letters could print the catechism, Captain. The weavers read what is put in their hands."
+		},
+		"d_burned": {
+			"who": "delorme",
+			"to": "crown",
+			"text": "Into the fire, then. Nobody prints Varenne's words from this type again."
+		},
+		"t_burned": {
+			"who": "tomasz",
+			"text": "We let it burn. The lead ran like water between the stones."
+		},
+		"t_seized": {
+			"who": "tomasz",
+			"text": "We carried the type to the cathedral's cellar. By Easter it printed the catechism."
+		},
+		"d_seized": {
+			"who": "delorme",
+			"to": "crown",
+			"text": "On your head, Father. I will set a guard on that cellar day and night."
+		},
+		"d_hurt": {
+			"who": "delorme",
+			"to": "crown",
+			"text": "The Father is hurt! Men round the priest!"
+		},
+		"n_armed": {
+			"who": "narrator",
+			"text": "The Assembly is armed. Its men march out of Marseille with the guns."
+		},
+		"a_1": {
+			"who": "assembly",
+			"to": "assembly",
+			"text": "Your guns land on the three piers. Walk the porters to your depots and the Assembly is armed."
+		},
+		"a_tip": {
+			"who": "assembly",
+			"to": "assembly",
+			"text": "The Crown cannot touch a depot it has not found. Keep its men away from your doors."
+		},
+		"a_layout_north": {
+			"who": "assembly",
+			"to": "assembly",
+			"text": "Your depots: two in Belsunce, one in the Panier, north of the harbour; one by the arsenal on the south quay."
+		},
+		"a_layout_south": {
+			"who": "assembly",
+			"to": "assembly",
+			"text": "Your depots: one in Belsunce; one by the arsenal; two in Noailles."
+		},
+		"a_layout_east": {
+			"who": "assembly",
+			"to": "assembly",
+			"text": "Your depots: two in Belsunce's east; one in Noailles' east; one at the arsenal's south end."
+		},
+		"t_end_taken": {
+			"who": "tomasz",
+			"text": "Aubanel went to Rome in chains. His ledger named Paris more than any other city."
+		},
+		"t_end_fled": {
+			"who": "tomasz",
+			"text": "Aubanel was never found. The porters said the ship sailed for Paris by the rivers."
+		},
+		"t_end_calm": {
+			"who": "tomasz",
+			"text": "Few of the guns were landed. The quays went back to wine and fish."
+		},
+		"t_end_sullen": {
+			"who": "tomasz",
+			"text": "Too many guns were landed. Some of them we found again, at Paris."
+		},
+		"t_end_burned": {
+			"who": "tomasz",
+			"text": "Nothing the Assembly wrote was printed in Lyon again. Neither was anything else, that year."
+		},
+		"t_end_seized": {
+			"who": "tomasz",
+			"text": "The catechisms went up the hill in Lyon before the pamphlets could come back."
+		},
+		"c_end": {
+			"who": "cardinal",
+			"text": "I chased those men across the sea because I had left the families behind. God used it anyway."
+		},
+		"k_end1": {
+			"who": "king",
+			"text": "He calls it penance. The Crown calls it a port kept."
+		},
+		"k_end2": {
+			"who": "king",
+			"text": "Paris was another matter."
+		},
+		"k_end_a1": {
+			"who": "king",
+			"text": "That is not how it went. The guns did not reach the Assembly."
+		},
+		"k_end_a2": {
+			"who": "king",
+			"text": "Had they reached it, Paris would have burned a year sooner."
+		},
+		"new_horse_breeder": {
+			"who": "new",
+			"to": "crown",
+			"text": "NEW: THE HORSE BREEDER. It raises the horses: a mounted man is the fastest thing in a city.",
+			"portrait": "res://assets/icons/horse_breeder.png"
+		},
+		"new_cuirassier": {
+			"who": "new",
+			"to": "crown",
+			"text": "NEW: THE HORSEMAN. Fast and hard-hitting: ride down the runners before they reach the squares.",
+			"portrait": "res://assets/icons/cuirassier.png"
+		}
+	},
+	"stills": {
+		"rome": {
+			"image": "res://campaign/stills/p01_01.jpg",
+			"caption": "Rome, the present. The King and the Cardinal."
+		},
+		"harbour": {
+			"image": "res://campaign/stills/a01b_01.jpg",
+			"caption": "Marseille, spring 2768. The Vieux-Port."
+		},
+		"crates": {
+			"image": "res://campaign/stills/a01b_02.jpg",
+			"caption": "Crates marked as wine, on the north quay."
+		},
+		"mole": {
+			"image": "res://campaign/stills/a01b_03.jpg",
+			"caption": "The long mole, and the ship that waits."
+		},
+		"lyon": {
+			"image": "res://campaign/stills/a01b_04.jpg",
+			"caption": "Lyon: the printing house on fire."
+		}
+	},
+	"opening": {
+		"crown": [
+			{
+				"still": "rome",
+				"lines": [
+					"k_open1",
+					"k_open2",
+					"c_open"
+				]
+			},
+			{
+				"still": "harbour",
+				"lines": [
+					"t_open1"
+				]
+			},
+			{
+				"still": "crates",
+				"lines": [
+					"t_open2"
+				]
+			}
+		],
+		"assembly": [
+			{
+				"still": "rome",
+				"lines": [
+					"k_open1",
+					"k_open_a"
+				]
+			},
+			{
+				"still": "crates",
+				"lines": [
+					"a_1"
+				]
+			}
+		]
+	},
+	"ending": {
+		"crown": [
+			{
+				"still": "mole",
+				"lines": [
+					{
+						"id": "t_end_taken",
+						"if": {
+							"flag": {
+								"paymaster": "taken"
+							}
+						}
+					},
+					{
+						"id": "t_end_fled",
+						"if": {
+							"flag": {
+								"paymaster": "fled"
+							}
+						}
+					},
+					{
+						"id": "t_end_calm",
+						"if": {
+							"flag": {
+								"port": "calm"
+							}
+						}
+					},
+					{
+						"id": "t_end_sullen",
+						"if": {
+							"flag": {
+								"port": "sullen"
+							}
+						}
+					}
+				]
+			},
+			{
+				"still": "lyon",
+				"lines": [
+					{
+						"id": "t_end_burned",
+						"if": {
+							"flag": {
+								"presses": "burned"
+							}
+						}
+					},
+					{
+						"id": "t_end_seized",
+						"if": {
+							"flag": {
+								"presses": "seized"
+							}
+						}
+					}
+				]
+			},
+			{
+				"still": "rome",
+				"lines": [
+					"c_end",
+					"k_end1",
+					"k_end2"
+				]
+			}
+		],
+		"assembly": [
+			{
+				"still": "crates",
+				"lines": [
+					"k_end_a1"
+				]
+			},
+			{
+				"still": "rome",
+				"lines": [
+					"k_end_a2"
+				]
+			}
+		]
+	},
+	"briefing": {
+		"crown": {
+			"still": "harbour",
+			"text": [
+				"Marseille, spring 2768. The Free Assembly's guns come in on lighters, marked as wine, and porters carry them to hidden depots.",
+				"Stop the porters, follow the money and burn the four depots before the Assembly is armed.",
+				"Father Tomasz must live."
+			]
+		},
+		"assembly": {
+			"still": "crates",
+			"text": [
+				"Marseille, spring 2768. You are the Free Assembly. Your guns land on the piers.",
+				"Walk your porters to your depots until the Assembly is armed, or silence the young priest."
+			]
+		}
+	},
+	"debrief": {
+		"crown": {
+			"still": "lyon",
+			"title": "The guns did not reach the Assembly",
+			"text": "The four depots are burned. The trail led to a printing house in Lyon.",
+			"text_if": [
+				{
+					"if": {
+						"flag": {
+							"paymaster": "taken"
+						}
+					},
+					"text": "Aubanel is taken, and his ledger with him."
+				},
+				{
+					"if": {
+						"flag": {
+							"paymaster": "fled"
+						}
+					},
+					"text": "Aubanel got away by sea."
+				},
+				{
+					"if": {
+						"flag": {
+							"port": "calm"
+						}
+					},
+					"text": "Few guns were landed: {guns} of 14."
+				},
+				{
+					"if": {
+						"flag": {
+							"port": "sullen"
+						}
+					},
+					"text": "Too many guns were landed: {guns} of 14."
+				},
+				{
+					"if": {
+						"flag": {
+							"presses": "burned"
+						}
+					},
+					"text": "The presses were burned."
+				},
+				{
+					"if": {
+						"flag": {
+							"presses": "seized"
+						}
+					},
+					"text": "The presses print catechisms in Lyon's cathedral cellar."
+				}
+			]
+		},
+		"assembly": {
+			"still": "crates",
+			"title": "The Assembly is armed",
+			"text": "The guns are landed and gone north. The garrison holds only the fort."
+		}
+	},
+	"next": {
+		"crown": [
+			{
+				"if": {
+					"flag": {
+						"presses": "seized"
+					}
+				},
+				"id": "a06b_pulpits"
+			},
+			{
+				"id": "a06_barricades"
+			}
+		],
+		"assembly": ""
+	}
+}

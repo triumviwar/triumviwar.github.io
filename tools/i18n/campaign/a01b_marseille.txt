@@ -1,0 +1,402 @@
+# Act 1's mission a01b_marseille, "The Marseille Docks" (campaign/missions/a01b_marseille.json, written by
+# tools/campaign/make_a01b_mission.py; the slot a01's other branch: docs/campaign_act1_tree.md; what was built:
+# docs/campaign_a01b_marseille_build.md). EVERY LINE IS A PLACEHOLDER for the owner. The words shared with a01_presses
+# (the versions' labels, Herr Brandt, the presses' choice, Delorme's and Tomasz's shared lines) are in a01_presses.txt.
+# Names: depot = depósito / depósito; porter = carregador / porteador; the Loge (the exchange) = a Loge / la Loge;
+# the long mole = o molhe comprido / el espigón largo; the Harbour Watch = a Guarda do Porto / la Guardia del Puerto.
+
+> The Marseille Docks
+pt As Docas de Marselha
+es Los Muelles de Marsella
+
+> Marseille, spring 2768. The raiders who burned the Virginia farms took ship, and Father Tomasz followed them. The Free Assembly's guns land on the quays; the garrison must find where they go before the Assembly is armed.
+pt Marselha, primavera de 2768. Os saqueadores que queimaram as fazendas da Virgínia embarcaram, e o padre Tomasz seguiu-os. As armas da Assembleia Livre chegam aos cais; a guarnição tem de descobrir para onde vão antes que a Assembleia esteja armada.
+es Marsella, primavera de 2768. Los saqueadores que quemaron las granjas de Virginia se embarcaron, y el padre Tomasz los siguió. Las armas de la Asamblea Libre llegan a los muelles; la guarnición debe descubrir adónde van antes de que la Asamblea esté armada.
+
+> Captain Delorme's company, the Harbour Watch and a young priest, Father Tomasz.
+pt A companhia do capitão Delorme, a Guarda do Porto e um jovem padre, o padre Tomasz.
+es La compañía del capitán Delorme, la Guardia del Puerto y un joven sacerdote, el padre Tomasz.
+
+> Varenne's people in Marseille: the smugglers, the porters, the depots and the man who pays them. Green and black.
+pt A gente de Varenne em Marselha: os contrabandistas, os carregadores, os depósitos e o homem que lhes paga. Verde e preto.
+es La gente de Varenne en Marsella: los contrabandistas, los porteadores, los depósitos y el hombre que les paga. Verde y negro.
+
+> Find the Assembly's depots and burn them: {closed} of 4. They look like any other warehouse until your men search it: 5 seconds at the door.
+pt Encontre os depósitos da Assembleia e queime-os: {closed} de 4. Parecem um armazém qualquer até os seus homens o revistarem: 5 segundos à porta.
+es Encuentra los depósitos de la Asamblea y quémalos: {closed} de 4. Parecen un almacén cualquiera hasta que tus hombres lo registran: 5 segundos en la puerta.
+
+> Guns landed: {guns} of 14. Every porter who reaches a depot brings more. At 14 the Assembly is armed.
+pt Armas desembarcadas: {guns} de 14. Cada carregador que chega a um depósito traz mais. Em 14 a Assembleia está armada.
+es Armas desembarcadas: {guns} de 14. Cada porteador que llega a un depósito trae más. A 14 la Asamblea está armada.
+
+> Follow the money: Father Tomasz stands 15 seconds at the harbour office, the Loge and the chandler's. {leads} of 3.
+pt Siga o dinheiro: o padre Tomasz fica 15 segundos na capitania do porto, na Loge e no fornecedor de navios. {leads} de 3.
+es Sigue el dinero: el padre Tomasz se queda 15 segundos en la capitanía del puerto, la Loge y el proveedor de barcos. {leads} de 3.
+
+> Nuremberg's refugees in the faubourg: the Assembly pays them to carry crates. Father Tomasz can calm them: 20 seconds among them.
+pt Os refugiados de Nuremberg no subúrbio: a Assembleia paga-lhes para carregar caixotes. O padre Tomasz pode acalmá-los: 20 segundos entre eles.
+es Los refugiados de Núremberg en el arrabal: la Asamblea les paga por cargar cajas. El padre Tomasz puede calmarlos: 20 segundos entre ellos.
+
+> Take Aubanel, the paymaster, ALIVE before his ship sails: wear him down, then a man of yours beside him.
+pt Apanhe Aubanel, o pagador, VIVO antes que o navio parta: desgaste-o, depois um homem seu ao lado dele.
+es Atrapa a Aubanel, el pagador, VIVO antes de que zarpe su barco: desgástalo, y luego un hombre tuyo a su lado.
+
+> Land the guns: walk your porters from the piers to your depots. {guns} of 14.
+pt Desembarque as armas: leve os seus carregadores dos cais aos seus depósitos. {guns} de 14.
+es Desembarca las armas: lleva a tus porteadores de los embarcaderos a tus depósitos. {guns} de 14.
+
+> The Harbour Master
+pt O Capitão do Porto
+es El Capitán del Puerto
+
+> A Merchant of the Loge
+pt Um Mercador da Loge
+es Un Mercader de la Loge
+
+> The Chandler
+pt O Fornecedor de Navios
+es El Proveedor de Barcos
+
+> Aubanel
+pt Aubanel
+es Aubanel
+
+> Marseille
+pt Marselha
+es Marsella
+
+> The raiders who burned the Virginia farms did not stay to hang. They took ship.
+pt Os saqueadores que queimaram as fazendas da Virgínia não ficaram para ser enforcados. Embarcaram.
+es Los saqueadores que quemaron las granjas de Virginia no se quedaron a que los ahorcaran. Se embarcaron.
+
+> The Cardinal followed them home. He was a young priest then.
+pt O Cardeal seguiu-os até casa. Era um jovem padre nessa altura.
+es El Cardenal los siguió hasta su casa. Era un joven sacerdote entonces.
+
+> We had left the families on the road to catch those men. I could not let them go now.
+pt Tínhamos deixado as famílias na estrada para apanhar aqueles homens. Eu não podia deixá-los ir agora.
+es Habíamos dejado a las familias en el camino para atrapar a esos hombres. No podía dejarlos ir ahora.
+
+> Their ship came in to Marseille. So did a great many crates, marked as wine.
+pt O navio deles entrou em Marselha. E também muitos caixotes, marcados como vinho.
+es Su barco entró en Marsella. Y también muchas cajas, marcadas como vino.
+
+> Captain Delorme's company had come down from Lyon to watch the port. He let me come with him.
+pt A companhia do capitão Delorme tinha descido de Lyon para vigiar o porto. Ele deixou-me ir com ele.
+es La compañía del capitán Delorme había bajado de Lyon para vigilar el puerto. Me dejó ir con él.
+
+> Lighters come in to the three piers, Father. Porters carry the crates to warehouses in the town.
+pt As barcaças chegam aos três cais, padre. Os carregadores levam os caixotes para armazéns na cidade.
+es Las gabarras llegan a los tres embarcaderos, padre. Los porteadores llevan las cajas a almacenes de la ciudad.
+
+> Then we stop the porters, and find where they are going.
+pt Então paramos os carregadores, e descobrimos para onde vão.
+es Entonces paramos a los porteadores, y averiguamos adónde van.
+
+> Stop the porters before they reach a depot. A depot looks like any warehouse until our men search it, a few seconds at its door.
+pt Pare os carregadores antes que cheguem a um depósito. Um depósito parece um armazém qualquer até os nossos homens o revistarem, uns segundos à porta.
+es Para a los porteadores antes de que lleguen a un depósito. Un depósito parece un almacén cualquiera hasta que nuestros hombres lo registran, unos segundos en su puerta.
+
+> Someone pays for all this, Captain. Let me ask at the harbour office, the Loge and the chandler's.
+pt Alguém paga tudo isto, capitão. Deixe-me perguntar na capitania do porto, na Loge e no fornecedor de navios.
+es Alguien paga todo esto, capitán. Déjeme preguntar en la capitanía del puerto, la Loge y el proveedor de barcos.
+
+> Porters on the pier, Captain! Crates on their backs, going into the town.
+pt Carregadores no cais, capitão! Caixotes às costas, a entrar na cidade.
+es ¡Porteadores en el embarcadero, capitán! Cajas a la espalda, entrando en la ciudad.
+
+> We followed a porter, Captain. He went into that warehouse there.
+pt Seguimos um carregador, capitão. Ele entrou naquele armazém ali.
+es Seguimos a un porteador, capitán. Entró en aquel almacén de ahí.
+
+> Muskets in the crates! This is one of theirs. Burn it.
+pt Mosquetes nos caixotes! Este é um dos deles. Queimem-no.
+es ¡Mosquetes en las cajas! Este es uno de los suyos. Quemadlo.
+
+> The porters are dock men paid by the day. Take them alive if you can.
+pt Os carregadores são homens das docas pagos ao dia. Apanhem-nos vivos, se puderem.
+es Los porteadores son hombres del muelle pagados por día. Atrapadlos vivos si podéis.
+
+> One depot burning. The powder in it went up like a church bell.
+pt Um depósito a arder. A pólvora lá dentro rebentou como um sino de igreja.
+es Un depósito ardiendo. La pólvora de dentro estalló como una campana de iglesia.
+
+> Half the guns are landed. Men on the quays wear green cockades now.
+pt Metade das armas foi desembarcada. Os homens nos cais usam agora laços verdes.
+es La mitad de las armas está desembarcada. Los hombres de los muelles llevan ahora escarapelas verdes.
+
+> The Assembly's men are handing out muskets in the back streets.
+pt Os homens da Assembleia distribuem mosquetes nas ruelas.
+es Los hombres de la Asamblea reparten mosquetes en las callejuelas.
+
+> Father, they are nearly armed. Stop the porters or we lose the port.
+pt Padre, eles estão quase armados. Pare os carregadores ou perdemos o porto.
+es Padre, están casi armados. Pare a los porteadores o perdemos el puerto.
+
+> The lighters' papers say wine for a merchant at the Loge. Wine does not weigh like that.
+pt Os papéis das barcaças dizem vinho para um mercador da Loge. O vinho não pesa assim.
+es Los papeles de las gabarras dicen vino para un mercader de la Loge. El vino no pesa así.
+
+> The papers name a warehouse. I sent the Captain's men to it.
+pt Os papéis nomeiam um armazém. Mandei para lá os homens do capitão.
+es Los papeles nombran un almacén. Mandé allí a los hombres del capitán.
+
+> Aubanel pays for those cargoes. In gold, Father, and the gold is not his.
+pt Aubanel paga essas cargas. Em ouro, padre, e o ouro não é dele.
+es Aubanel paga esos cargamentos. En oro, padre, y el oro no es suyo.
+
+> Aubanel rents a second warehouse. The merchant gave me the street.
+pt Aubanel aluga um segundo armazém. O mercador deu-me a rua.
+es Aubanel alquila un segundo almacén. El mercader me dio la calle.
+
+> They bought rope, tar and empty casks. I deliver them to a warehouse every week.
+pt Compraram corda, alcatrão e barris vazios. Entrego-os num armazém todas as semanas.
+es Compraron cuerda, brea y barriles vacíos. Los entrego en un almacén cada semana.
+
+> The chandler's boy showed me the last one. He was glad to.
+pt O rapaz do fornecedor mostrou-me o último. Fê-lo de boa vontade.
+es El chico del proveedor me enseñó el último. Lo hizo de buena gana.
+
+> Nuremberg's refugees camp in the faubourg. They have no work and no bread.
+pt Os refugiados de Nuremberg acampam no subúrbio. Não têm trabalho nem pão.
+es Los refugiados de Núremberg acampan en el arrabal. No tienen trabajo ni pan.
+
+> Father, men come to our camp with money. They want porters. Some of us will go.
+pt Padre, vêm homens ao nosso acampamento com dinheiro. Querem carregadores. Alguns de nós vão.
+es Padre, vienen hombres a nuestro campamento con dinero. Quieren porteadores. Algunos de nosotros irán.
+
+> Two of the refugees take the Assembly's coin and go to carry crates.
+pt Dois dos refugiados aceitam a moeda da Assembleia e vão carregar caixotes.
+es Dos de los refugiados aceptan la moneda de la Asamblea y van a cargar cajas.
+
+> One of our carters saw crates go into a warehouse. I will show you which.
+pt Um dos nossos carroceiros viu caixotes entrarem num armazém. Eu mostro-lhe qual.
+es Uno de nuestros carreteros vio entrar cajas en un almacén. Le enseñaré cuál.
+
+> Hardly any of Nuremberg's people came this far south. The port was strange to all of them.
+pt Quase ninguém da gente de Nuremberg chegou tão a sul. O porto era estranho para todos eles.
+es Casi nadie de la gente de Núremberg llegó tan al sur. El puerto les era extraño a todos.
+
+> Four depots burned. Their paymaster is running from the Loge.
+pt Quatro depósitos queimados. O pagador deles está a fugir da Loge.
+es Cuatro depósitos quemados. Su pagador está huyendo de la Loge.
+
+> Aubanel. His ship waits at the end of the long mole.
+pt Aubanel. O navio dele espera no fim do molhe comprido.
+es Aubanel. Su barco espera al final del espigón largo.
+
+> Take him alive. His ledger will tell us who else he pays.
+pt Apanhem-no vivo. O livro de contas dele vai dizer-nos a quem mais paga.
+es Atrapadlo vivo. Su libro de cuentas nos dirá a quién más paga.
+
+> Aubanel runs along the north quay for the long mole.
+pt Aubanel corre pelo cais norte em direção ao molhe comprido.
+es Aubanel corre por el muelle norte hacia el espigón largo.
+
+> Aubanel is on the mole. The ship's boat is coming for him.
+pt Aubanel está no molhe. O bote do navio vem buscá-lo.
+es Aubanel está en el espigón. El bote del barco viene a por él.
+
+> The boat takes Aubanel out to the ship. It sails.
+pt O bote leva Aubanel até ao navio. Ele zarpa.
+es El bote lleva a Aubanel hasta el barco. Zarpa.
+
+> Gone. Take the porters we caught. One of them will talk.
+pt Fugiu. Tragam os carregadores que apanhámos. Um deles vai falar.
+es Se ha ido. Traed a los porteadores que atrapamos. Uno de ellos hablará.
+
+> My ledger is in my coat. Read it, then. You will not like the names.
+pt O meu livro de contas está no casaco. Leia-o, então. Não vai gostar dos nomes.
+es Mi libro de cuentas está en mi abrigo. Léalo, pues. No le gustarán los nombres.
+
+> He kept accounts like an honest man. Every crate, every name.
+pt Ele fazia as contas como um homem honesto. Cada caixote, cada nome.
+es Llevaba las cuentas como un hombre honrado. Cada caja, cada nombre.
+
+> The ledger paid a printing house in Lyon, on the hill above the Saône.
+pt O livro de contas pagava uma casa de impressão em Lyon, na colina sobre o Saône.
+es El libro de cuentas pagaba una imprenta en Lyon, en la colina sobre el Saona.
+
+> A porter told us where the money went. A printing house in Lyon.
+pt Um carregador disse-nos para onde ia o dinheiro. Uma casa de impressão em Lyon.
+es Un porteador nos dijo adónde iba el dinero. Una imprenta en Lyon.
+
+> My riders go to Lyon tonight. Pray we are in time, Father.
+pt Os meus cavaleiros vão para Lyon esta noite. Reze para chegarmos a tempo, padre.
+es Mis jinetes van a Lyon esta noche. Rece para que lleguemos a tiempo, padre.
+
+> Lyon, three days later. The printing house was burning when the riders came.
+pt Lyon, três dias depois. A casa de impressão estava a arder quando os cavaleiros chegaram.
+es Lyon, tres días después. La imprenta estaba ardiendo cuando llegaron los jinetes.
+
+> Its own men had set it alight. We pulled the presses and the type out of the fire.
+pt Os seus próprios homens tinham-lhe pegado fogo. Tirámos as prensas e os tipos do fogo.
+es Sus propios hombres le habían prendido fuego. Sacamos las prensas y los tipos del fuego.
+
+> Half burnt already, Father. I say we finish it. Every letter.
+pt Já meio queimado, padre. Eu digo que acabemos com isto. Cada letra.
+es Ya medio quemado, padre. Yo digo que lo terminemos. Cada letra.
+
+> We let it burn. The lead ran like water between the stones.
+pt Deixámo-lo arder. O chumbo correu como água entre as pedras.
+es Lo dejamos arder. El plomo corrió como agua entre las piedras.
+
+> We carried the type to the cathedral's cellar. By Easter it printed the catechism.
+pt Levámos os tipos para a cave da catedral. Pela Páscoa imprimiam o catecismo.
+es Llevamos los tipos al sótano de la catedral. Para Pascua imprimían el catecismo.
+
+> The Assembly is armed. Its men march out of Marseille with the guns.
+pt A Assembleia está armada. Os seus homens saem de Marselha com as armas.
+es La Asamblea está armada. Sus hombres salen de Marsella con las armas.
+
+> Your guns land on the three piers. Walk the porters to your depots and the Assembly is armed.
+pt As suas armas chegam aos três cais. Leve os carregadores aos seus depósitos e a Assembleia fica armada.
+es Tus armas llegan a los tres embarcaderos. Lleva a los porteadores a tus depósitos y la Asamblea quedará armada.
+
+> The Crown cannot touch a depot it has not found. Keep its men away from your doors.
+pt A Coroa não pode tocar num depósito que não encontrou. Mantenha os homens dela longe das suas portas.
+es La Corona no puede tocar un depósito que no ha encontrado. Mantén a sus hombres lejos de tus puertas.
+
+> Your depots: two in Belsunce, one in the Panier, north of the harbour; one by the arsenal on the south quay.
+pt Os seus depósitos: dois em Belsunce, um no Panier, a norte do porto; um junto ao arsenal no cais sul.
+es Tus depósitos: dos en Belsunce, uno en el Panier, al norte del puerto; uno junto al arsenal en el muelle sur.
+
+> Your depots: one in Belsunce; one by the arsenal; two in Noailles.
+pt Os seus depósitos: um em Belsunce; um junto ao arsenal; dois em Noailles.
+es Tus depósitos: uno en Belsunce; uno junto al arsenal; dos en Noailles.
+
+> Your depots: two in Belsunce's east; one in Noailles' east; one at the arsenal's south end.
+pt Os seus depósitos: dois no leste de Belsunce; um no leste de Noailles; um na ponta sul do arsenal.
+es Tus depósitos: dos en el este de Belsunce; uno en el este de Noailles; uno en el extremo sur del arsenal.
+
+> Aubanel went to Rome in chains. His ledger named Paris more than any other city.
+pt Aubanel foi para Roma acorrentado. O livro de contas dele nomeava Paris mais do que qualquer outra cidade.
+es Aubanel fue a Roma encadenado. Su libro de cuentas nombraba París más que ninguna otra ciudad.
+
+> Aubanel was never found. The porters said the ship sailed for Paris by the rivers.
+pt Aubanel nunca foi encontrado. Os carregadores disseram que o navio seguiu para Paris pelos rios.
+es Aubanel nunca fue encontrado. Los porteadores dijeron que el barco fue a París por los ríos.
+
+> Few of the guns were landed. The quays went back to wine and fish.
+pt Poucas armas foram desembarcadas. Os cais voltaram ao vinho e ao peixe.
+es Pocas armas fueron desembarcadas. Los muelles volvieron al vino y al pescado.
+
+> Too many guns were landed. Some of them we found again, at Paris.
+pt Foram desembarcadas armas demais. Algumas encontrámo-las de novo, em Paris.
+es Se desembarcaron demasiadas armas. Algunas las volvimos a encontrar, en París.
+
+> The catechisms went up the hill in Lyon before the pamphlets could come back.
+pt Os catecismos subiram a colina em Lyon antes que os panfletos pudessem voltar.
+es Los catecismos subieron la colina en Lyon antes de que los panfletos pudieran volver.
+
+> I chased those men across the sea because I had left the families behind. God used it anyway.
+pt Persegui aqueles homens pelo mar porque tinha deixado as famílias para trás. Deus usou isso mesmo assim.
+es Perseguí a esos hombres por el mar porque había dejado atrás a las familias. Dios lo usó de todos modos.
+
+> He calls it penance. The Crown calls it a port kept.
+pt Ele chama-lhe penitência. A Coroa chama-lhe um porto guardado.
+es Él lo llama penitencia. La Corona lo llama un puerto conservado.
+
+> That is not how it went. The guns did not reach the Assembly.
+pt Não foi assim que aconteceu. As armas não chegaram à Assembleia.
+es No fue así como ocurrió. Las armas no llegaron a la Asamblea.
+
+> Had they reached it, Paris would have burned a year sooner.
+pt Se tivessem chegado, Paris teria ardido um ano mais cedo.
+es Si hubieran llegado, París habría ardido un año antes.
+
+> Marseille, spring 2768. The Vieux-Port.
+pt Marselha, primavera de 2768. O Vieux-Port.
+es Marsella, primavera de 2768. El Vieux-Port.
+
+> Crates marked as wine, on the north quay.
+pt Caixotes marcados como vinho, no cais norte.
+es Cajas marcadas como vino, en el muelle norte.
+
+> The long mole, and the ship that waits.
+pt O molhe comprido, e o navio que espera.
+es El espigón largo, y el barco que espera.
+
+> Lyon: the printing house on fire.
+pt Lyon: a casa de impressão em chamas.
+es Lyon: la imprenta en llamas.
+
+> Marseille, spring 2768. The Free Assembly's guns come in on lighters, marked as wine, and porters carry them to hidden depots.
+pt Marselha, primavera de 2768. As armas da Assembleia Livre chegam em barcaças, marcadas como vinho, e os carregadores levam-nas para depósitos escondidos.
+es Marsella, primavera de 2768. Las armas de la Asamblea Libre llegan en gabarras, marcadas como vino, y los porteadores las llevan a depósitos escondidos.
+
+> Stop the porters, follow the money and burn the four depots before the Assembly is armed.
+pt Pare os carregadores, siga o dinheiro e queime os quatro depósitos antes que a Assembleia esteja armada.
+es Para a los porteadores, sigue el dinero y quema los cuatro depósitos antes de que la Asamblea esté armada.
+
+> Marseille, spring 2768. You are the Free Assembly. Your guns land on the piers.
+pt Marselha, primavera de 2768. Você é a Assembleia Livre. As suas armas chegam aos cais.
+es Marsella, primavera de 2768. Eres la Asamblea Libre. Tus armas llegan a los embarcaderos.
+
+> Walk your porters to your depots until the Assembly is armed, or silence the young priest.
+pt Leve os seus carregadores aos seus depósitos até a Assembleia estar armada, ou cale o jovem padre.
+es Lleva a tus porteadores a tus depósitos hasta que la Asamblea esté armada, o haz callar al joven sacerdote.
+
+> The guns did not reach the Assembly
+pt As armas não chegaram à Assembleia
+es Las armas no llegaron a la Asamblea
+
+> The four depots are burned. The trail led to a printing house in Lyon.
+pt Os quatro depósitos estão queimados. O rasto levou a uma casa de impressão em Lyon.
+es Los cuatro depósitos están quemados. El rastro llevó a una imprenta en Lyon.
+
+> Aubanel is taken, and his ledger with him.
+pt Aubanel foi apanhado, e o livro de contas com ele.
+es Aubanel ha sido atrapado, y su libro de cuentas con él.
+
+> Aubanel got away by sea.
+pt Aubanel fugiu por mar.
+es Aubanel escapó por mar.
+
+> Few guns were landed: {guns} of 14.
+pt Poucas armas foram desembarcadas: {guns} de 14.
+es Pocas armas fueron desembarcadas: {guns} de 14.
+
+> Too many guns were landed: {guns} of 14.
+pt Foram desembarcadas armas demais: {guns} de 14.
+es Se desembarcaron demasiadas armas: {guns} de 14.
+
+> The presses print catechisms in Lyon's cathedral cellar.
+pt As prensas imprimem catecismos na cave da catedral de Lyon.
+es Las prensas imprimen catecismos en el sótano de la catedral de Lyon.
+
+> The Assembly is armed
+pt A Assembleia está armada
+es La Asamblea está armada
+
+> The guns are landed and gone north. The garrison holds only the fort.
+pt As armas foram desembarcadas e seguiram para norte. A guarnição só tem o forte.
+es Las armas han desembarcado y se han ido al norte. La guarnición solo conserva el fuerte.
+
+> WHERE THE DEPOTS STAND
+pt ONDE FICAM OS DEPÓSITOS
+es DÓNDE ESTÁN LOS DEPÓSITOS
+
+> THE NORTH OF THE HARBOUR
+pt O NORTE DO PORTO
+es EL NORTE DEL PUERTO
+
+> Two in Belsunce, one in the Panier, north of the harbour; one by the arsenal on the south quay.
+pt Dois em Belsunce, um no Panier, a norte do porto; um junto ao arsenal no cais sul.
+es Dos en Belsunce, uno en el Panier, al norte del puerto; uno junto al arsenal en el muelle sur.
+
+> ONE IN EACH QUARTER
+pt UM EM CADA BAIRRO
+es UNO EN CADA BARRIO
+
+> One in Belsunce; one by the arsenal; two in Noailles.
+pt Um em Belsunce; um junto ao arsenal; dois em Noailles.
+es Uno en Belsunce; uno junto al arsenal; dos en Noailles.
+
+> THE EAST OF THE TOWN
+pt O LESTE DA CIDADE
+es EL ESTE DE LA CIUDAD
+
+> Two in Belsunce's east; one in Noailles' east; one at the arsenal's south end.
+pt Dois no leste de Belsunce; um no leste de Noailles; um na ponta sul do arsenal.
+es Dos en el este de Belsunce; uno en el este de Noailles; uno en el extremo sur del arsenal.

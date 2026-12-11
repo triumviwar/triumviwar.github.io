@@ -50,10 +50,12 @@ func _finish() -> void:
 
 
 ## The progress as if p01 was won by the Crown with `families` ("" : p01 not in the progress at all), at a difficulty.
-func _progress(families: String, diff := "normal") -> void:
+func _progress(families: String, diff := "normal", saved := "") -> void:
 	var p := {"reached": [MID], "done": {}, "difficulty": diff}
 	if families != "":
 		p["done"][P01] = {"won_by": "crown", "side": "crown", "flags": {"families": families}}
+	if saved != "":
+		p["done"]["c01_thirteenth"] = {"won_by": "", "side": "guild", "flags": {"saved": saved}}      # (THE VERSIONS: c01 `saved`)
 	Campaign.save_progress(p)
 
 
@@ -147,6 +149,7 @@ func _run() -> void:
 	await _defeats()
 	await _versus()
 	await _difficulty()
+	await _versions()
 	_hub()
 	_finish()
 
@@ -167,6 +170,8 @@ func _data() -> void:
 		and (sl["missions"] as Array).slice(0, 2) == [P01, MID])
 	check("p01 won by the Crown leads to a01 (the rebels' win nowhere)", Campaign.next_of(P01, "crown") == MID and Campaign.next_of(P01, "rebels") == "")
 	check("a01 won by the Crown leads to a06 (the Assembly's win nowhere)", Campaign.next_of(MID, "crown") == "a06_barricades" and Campaign.next_of(MID, "assembly") == "")
+	check("THE STORY TREE: THE PRESSES seized leads to a06b_pulpits, burned to a06", Campaign.next_of(MID, "crown", {"presses": "seized"}) == "a06b_pulpits"
+		and Campaign.next_of(MID, "crown", {"presses": "burned"}) == "a06_barricades")
 	Campaign.save_progress({"reached": [], "done": {}})
 	check("a01 is locked before p01", not Campaign.unlocked(MID))
 	Campaign.record(P01, "solo", "crown", "crown", {"families": "save"})
@@ -509,6 +514,41 @@ func _difficulty() -> void:
 		_step(g, float(d[2]) + 1.0)
 		check("%s: the second hint at %d s" % [d[0], d[2]], r.unmasked.has("press_3"))
 	Campaign.set_difficulty("normal")
+
+
+# ================================================================== THE VERSIONS (c01 `saved`: docs/campaign_a01b_marseille_build.md)
+
+func _versions() -> void:
+	for sv in [["", "some", 12, 0], ["few", "few", 0, 0], ["some", "some", 12, 0], ["many", "many", 8, 4]]:
+		_progress("save", "normal", sv[0])
+		var g: Game = await _start_layout("old_town")
+		var r: MissionRun = g.mission
+		var P := "versions: c01 saved %s: " % (sv[0] if sv[0] != "" else "(none)")
+		check(P + "the version " + sv[1], String(r.flags.get("version", "")) == sv[1], str(r.flags.get("version", "")))
+		var camp := r.area_rect("fourviere_square").grow(Defs.TILE * 3)
+		check(P + "%d refugees on Fourvière, spared" % sv[2], r.tagged("refugees").size() == sv[2] and r.tagged("refugees").all(func(u): return u.spared and camp.has_point(u.position)))
+		check(P + "%d Nuremberg men with the Watch" % sv[3], r.tagged("nurembergers").size() == sv[3])
+		_walk(g, 31.0)
+		check(P + "its lines", r.said_ids.has("n_camp") == (sv[1] == "some") and r.said_ids.has("b_many") == (sv[1] == "many") and r.said_ids.has("t_few") == (sv[1] == "few"))
+		check(P + "the calm objective only when the refugees are stirred", (r.obj.get("calm", "") == "active") == (sv[1] == "some"))
+		_step(g, 151.0)
+		check(P + "the carter gives away a press at 2:30 only with many", r.said_ids.has("b_carter") == (sv[1] == "many") and r.unmasked.has("presses") == (sv[1] == "many"))
+		if sv[1] == "some" and sv[0] != "":
+			_step(g, 181.0)
+			check(P + "two refugees stirred at 3:00", r.fired.has("stir") and r.said_ids.has("n_stir"))
+			_step(g, 185.0)
+			_step(g, 185.5)
+			var st: Array = r.tagged("stirred")
+			check(P + "...the Assembly's now, no longer spared", st.size() == 2 and st.all(func(u): return u.team == r.team_index("assembly") and not u.spared))
+			var t0 := int(r.counters["temper"])
+			_put(g, st.slice(0, 1), r.area_rect("saint_jean").get_center())
+			_step(g, 186.0)
+			check(P + "a stirred refugee on a square: the temper +1", int(r.counters["temper"]) == t0 + 1, str([t0, r.counters["temper"]]))
+			_put(g, r.tagged("tomasz"), r.area_rect("fourviere_square").get_center())
+			_walk(g, 207.0)
+			check(P + "Father Tomasz calms them: 20 s among them", r.obj["calm"] == "done" and r.said_ids.has("b_calm"))
+			_step(g, 300.0)
+			check(P + "...nobody stirred after", r.tagged("stirred", false).size() == 2)
 
 
 # ================================================================== the hub

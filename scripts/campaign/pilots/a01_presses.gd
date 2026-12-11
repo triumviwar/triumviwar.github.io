@@ -93,8 +93,10 @@ func _play(g: Game, r: MissionRun, gt: int, at: int) -> void:
 					u.cmd_attack(near_press)
 				continue
 			_fight(g, [u], at, 260.0, r.area_rect(squares[i % squares.size()]).get_center())
-		if not tom.is_empty() and tom[0].position.distance_to(r.area_rect("bellecour").get_center()) > 90.0 and _idle(tom[0]):
-			g.group_move(tom, r.area_rect("bellecour").get_center(), false)
+		# (THE VERSIONS: with Nuremberg's refugees stirred on Fourvière (SOME), he calms them first: 20 s among them)
+		var preach := "fourviere_square" if r.obj.get("calm", "") == "active" else "bellecour"
+		if not tom.is_empty() and tom[0].position.distance_to(r.area_rect(preach).get_center()) > 60.0 and _idle(tom[0]):
+			g.group_move(tom, r.area_rect(preach).get_center(), false)
 		var tgt: Building = found[0] if not found.is_empty() else null
 		for u in riders:
 			var foe := _nearest_foe(g, u, at, 180.0)

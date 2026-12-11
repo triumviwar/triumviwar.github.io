@@ -1023,6 +1023,10 @@ Lines to record once each mission's text is written (the owner rewrites the dial
   lines about him; later remembered in Acts 2 and 3.
 - Both-goods rewording of the old choices (p01, c01, a03, a04, a06): the arguments for each side re-recorded.
 
+- BUILT: A01b The Marseille Docks (job act1-a01b_marseille): its voice table is in docs/campaign_a01b_marseille_build.md
+  ("The voice lines"); NEW VOICES: the Harbour Master, a Merchant of the Loge, the Chandler, Aubanel (the paymaster),
+  Herr Brandt (a Nuremberg refugee elder; he also speaks in a01_presses' versions).
+
 ## 4. Act 2 (planned, not built)
 
 docs/campaign_act2_plan.md "VOICES" lists Act 2's speakers and the new voices to design (Tomasz grown, Commissary

@@ -96,6 +96,7 @@ padlocked when locked, a gold ring when done, the same as the wax seals).
 Oil-painting stills in the campaign's style (the existing ones in campaign/stills/ are the reference). Prompts get
 written with each mission's build doc; this is the list so none is forgotten:
 - A01b The Marseille Docks: the port at night, crates of muskets landed under a tarp; Tomasz on the quay.
+  BUILT (act1-a01b_marseille): four stand-ins a01b_01..04, the prompts in docs/campaign_a01b_marseille_build.md "Stills".
 - A02b The Refugee Road: Nuremberg's people on the snowy Regnitz road, the guild's carts, the machine's copies in the trees.
 - A03b The Smugglers' River: Valadares in a smugglers' canoe under the plateau's back face, by night.
 - A04b The Barge Workshops: the guild's barges moored at Bamberg, workshops on the decks; Ferrer stepping aboard.
