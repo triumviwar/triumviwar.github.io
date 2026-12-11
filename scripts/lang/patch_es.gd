@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.472": ["Lista de grabación de voces para las nuevas misiones del Acto 1."],
 	"0.38.471": ["Las fuentes de chino, japonés y coreano incluyen los caracteres de las notas de versión más recientes."],
 	"0.38.470": ["Árbol de la historia del Acto 1: siete misiones nuevas, una para el otro camino de cada etapa (Marsella, el Camino de los Refugiados, el Río de los Contrabandistas, las Barcazas de Bamberg, el Camino Largo, los Púlpitos de París, la Porta Pia), y cada misión del Acto 1 ahora cambia con tus elecciones anteriores."],
 	"0.38.469": ["Entre bastidores: la campaña ahora puede seguir a una misión distinta según una elección."],

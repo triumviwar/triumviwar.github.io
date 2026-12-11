@@ -75,6 +75,19 @@ VOICES = {
     "jakob_old": ("refs/jakob_ref.wav", -2.0, 0.45),         # Jakob in his sixties (d11)
     "matthias": ("refs/jakob_ref.wav", 1.0, 0.55),           # Jakob's son, about twenty (d07, d11)
     "hollins": ("refs/volunteer_ref.wav", -1.5, 0.5),        # Sergeant Hollins, Will grown (d09)
+    # Act 1's branch missions (2026-12-11, 0.38.471): minor parts from existing voices by pitch
+    "harbour": ("refs/commissary_ref.wav", 0.8, 0.45),       # the Marseille harbour clerk (a01b)
+    "merchant": ("refs/printer_ref.wav", -0.5, 0.5),         # a merchant of the Loge (a01b)
+    "chandler": ("refs/printer_ref.wav", 1.0, 0.5),          # the ship's chandler (a01b)
+    "paymaster": ("refs/morel_ref.wav", -0.8, 0.45),         # Aubanel, the Assembly's paymaster (a01b)
+    "lieutenant": ("refs/colonel_ref.wav", 1.5, 0.6),        # von Rauch's lieutenant (a02b)
+    "ebner": ("refs/weaver_ref.wav", 1.0, 0.6),              # Frau Ebner, a Nuremberg widow on the road (a02b)
+    "mendonca": ("refs/benedito_ref.wav", -1.0, 0.5),        # Mendonça the river smuggler (a03b); design his own later
+    "greta": ("refs/assembly_ref.wav", -1.0, 0.5),           # Greta Lanz, a clockmaker's widow (a04, a04b); design later
+    "luzia": ("refs/guide_ref.wav", 1.0, 0.45),              # the headman of Santa Luzia (a05b)
+    "jardim": ("refs/tiago_ref.wav", -2.0, 0.45),            # a villager of Bom Jardim (a05b)
+    "pontes": ("refs/guide_ref.wav", -1.0, 0.5),             # the headman of Três Pontes (a05b)
+    "ross": ("refs/sergeant_ref.wav", -0.5, 0.6),            # Sergeant Angus Ross, the piper (d11)
 }
 # A second reference, the same voice shouting (docs/chatterbox_todo.md: Chatterbox copies the reference's delivery):
 # used for that voice's shout and angry lines (not urgent: a quiet plea would come out shouted). Owner 2026-11-28: Tomasz and Valadares sounded too calm.
@@ -92,9 +105,10 @@ ORDER = ["ferrer", "lindqvist", "king", "hollweg", "valadares", "fairleigh", "ru
          "tomasz", "cardinal_dean", "printer", "weaver", "commissary", "guide", "teles", "joaquim", "volunteer", "assembly",
          "ulrich", "meneses", "ramos", "arruda", "inacio", "tiago", "fonseca", "morel", "rider", "officer", "officer_old",
          "brandt", "anselmo", "ortlieb", "master", "townsman", "barra_sergeant", "tomasz_grown", "pieter_grown",
-         "jakob_old", "matthias", "hollins"]
+         "jakob_old", "matthias", "hollins", "harbour", "merchant", "chandler", "paymaster", "lieutenant", "ebner",
+         "mendonca", "greta", "luzia", "jardim", "pontes", "ross"]
 # The same "who" key is two people in a few missions: (voice folder, who) -> the voice, or None (not designed yet).
-SAME_KEY = {("a07", "cardinal"): "cardinal_dean",    # the Cardinal Dean, not old Cardinal Tomasz
+SAME_KEY = {("a07", "cardinal"): "cardinal_dean", ("e01", "teixeira"): "officer_old",    # the Cardinal Dean, not old Cardinal Tomasz
             ("d01", "tomasz"): "tomasz_grown", ("d05", "tomasz"): "tomasz_grown", ("d09", "tomasz"): "tomasz_grown",
             ("d03", "pieter"): "pieter_grown", ("d06", "pieter"): "pieter_grown",
             ("d11", "jakob"): "jakob_old",

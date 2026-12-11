@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.472": ["Liste der Sprachaufnahmen für die neuen Missionen von Akt 1."],
 	"0.38.471": ["Die chinesische, japanische und koreanische Schrift enthält die Zeichen der neuesten Patchnotizen."],
 	"0.38.470": ["Handlungsbaum von Akt 1: sieben neue Missionen, eine für den anderen Weg jeder Station (Marseille, die Flüchtlingsstraße, der Schmugglerfluss, die Bamberger Lastkähne, der lange Abstieg, die Pariser Kanzeln, die Porta Pia), und jede Mission von Akt 1 ändert sich jetzt mit deinen früheren Entscheidungen."],
 	"0.38.469": ["Hinter den Kulissen: Die Kampagne kann jetzt je nach Entscheidung zu einer anderen Mission abzweigen."],

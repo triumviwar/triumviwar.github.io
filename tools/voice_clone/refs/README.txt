@@ -70,3 +70,8 @@ officer             (redone) Captain Sobral, a tired Portuguese-Brazilian dragoo
 fonseca, morel      (redone 2026-11-28 in the paid account) Judge Fonseca; Citizen Morel.
 u_dragoon u_officer u_mortar u_wagon u_messenger u_band: the Crown units' voices (lines_units*.txt). The balloon
                     observer's voice is not made yet: its lines are commented out until refs/u_balloon_ref.wav exists.
+Act 1's branch missions (2026-12-11), made from others by pitch: harbour clerk = commissary +0.8, merchant = printer
+-0.5, chandler = printer +1.0, Aubanel the paymaster = morel -0.8, von Rauch's lieutenant = colonel +1.5, Frau Ebner =
+weaver +1.0, Mendonca = benedito -1.0, Greta Lanz = assembly -1.0, Santa Luzia's headman = guide +1.0, Bom Jardim's
+villager = tiago -2.0, Tres Pontes' headman = guide -1.0, Sergeant Ross the piper = sergeant -0.5. Mendonca and Greta
+should get voices of their own when there are credits (then drop their pitch lines and record them again).
