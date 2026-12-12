@@ -572,8 +572,14 @@ const PLAN_TINT := Color(0.86, 0.94, 1.0, 0.55)
 const SITE_ALPHA := 0.85
 
 
+## Match switch `planghost:off` (command line, for comparing): plans keep their rules (no collider, untouchable, unseen by
+## the enemy) but are drawn as before 0.38.410, the construction picture at PLAN_OFF_ALPHA (docs/plan_ghosts.md).
+static var plan_off: bool = OS.get_cmdline_user_args().has("planghost:off")
+const PLAN_OFF_ALPHA := 0.55
+
+
 func plan_look() -> bool:
-	return ghost and not built and not dead
+	return ghost and not built and not dead and not plan_off
 
 
 ## A ghost can't be hurt, shot at or targeted.
@@ -1559,6 +1565,8 @@ func _update_sprite() -> void:
 		sprite.modulate = PLAN_TINT
 	elif not seeded and not dead:
 		sprite.modulate = Color(1, 1, 1, 0.3)
+	elif ghost and not built and not dead:
+		sprite.modulate = Color(1, 1, 1, PLAN_OFF_ALPHA)      # (`planghost:off`: the old look of a plan)
 	elif unfold_t >= 0.0 and not dead:
 		# the crate unfolding on the ghost of the site; the scaffold fades in at the end
 		var fade_from := 5.0 * float(Defs.CRATE["unfold"]) + float(Defs.CRATE["hold"])
