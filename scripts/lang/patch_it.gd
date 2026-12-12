@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.482": ["Slot di campagna: fino a sei campagne affiancate, ognuna con progressi, salvataggi e scelta Ironman propri (decisa all'inizio e poi bloccata). Icone dipinte per le cinque nuove ricerche dell'Ingranaggio; la camminata sud-est della Larva ridisegnata."],
 	"0.38.481": ["I lavoratori dei giocatori computer ora reagiscono insieme contro una larva, un lavoratore o un Raptor isolato, fuggono dai branchi e un soldato viene ad aiutarli."],
 	"0.38.480": ["Lo Sputatore ora è sette decimi della sua dimensione precedente invece della metà."],
 	"0.38.479": ["Dimensioni della Covata: il Raptor è più grande di un quinto, lo Sputatore grande la metà e lo Sfidante velenoso più piccolo di un quinto, così gli sputatori stanno ai morditori come il Sire velenoso al Sire tiranno."],

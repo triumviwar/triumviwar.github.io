@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.482": ["Kampagnenplätze: bis zu sechs Kampagnen nebeneinander, jede mit eigenem Fortschritt, Spielständen und Ironman-Wahl (beim Start festgelegt, danach gesperrt). Gemalte Symbole für die fünf neuen Uhrwerk-Forschungen; der Südost-Gang der Larve neu gezeichnet."],
 	"0.38.481": ["Arbeiter der Computerspieler wehren sich jetzt gemeinsam gegen eine einzelne Larve, einen Arbeiter oder Raptor, fliehen vor Rudeln, und ein Soldat kommt zu Hilfe."],
 	"0.38.480": ["Der Speier ist jetzt sieben Zehntel seiner alten Größe statt der Hälfte."],
 	"0.38.479": ["Brut-Größen: der Raptor ist ein Fünftel größer, der Speier halb so groß und der Gift-Herausforderer ein Fünftel kleiner, sodass Speier zu Beißern stehen wie der Gift-Vater zum Tyrannen-Vater."],

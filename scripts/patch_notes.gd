@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.482", "items": [
+		"Campaign slots: up to six campaigns side by side, each with its own progress, saves and Ironman choice (set when it begins, locked after). Painted icons for the five new Clockwork researches; the Grub's south-east walk redrawn.",
+	]},
 	{"v": "0.38.481", "items": [
 		"Computer players' workers now fight back together against a lone grub, worker or Raptor, run from packs, and a soldier comes to help.",
 	]},

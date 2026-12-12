@@ -529,6 +529,7 @@
   computer, 1.85x as wide as tall): the HUD at 1.3 (Settings.hud_scale_for), card buttons 54, minimap 0.8, the
   objectives folded to one line, the dialogue box 3 lines a page ("1/2", tap or NEXT). Driver
   tools/playtest/pt_comforts.gd, pictures docs/shots/player_comforts/. 12 Claude's choices in the doc.
+- CAMPAIGN SLOTS (owner 2026-12-12 "you can't turn the Ironman off... multiple campaigns up"; 0.38.482, docs/campaign_slots.md, tools/test_campaign_slots.gd): six campaigns in user://campaigns/<n>/ (campaign.json + missions/), the current one in current.txt; Campaign.PROGRESS / MissionSave.dir() follow it; Campaign.use_slot / new_campaign / delete_slot / slot_summary / migrate_legacy (the old single campaign copied into slot 1 once); PLAY > CAMPAIGN opens the CAMPAIGNS page (Main.show_campaign_slots); IRONMAN is picked when a campaign begins and never changes (the hub shows it locked).
 - IRONMAN CAMPAIGN (owner 2026-11-21 20:59 "Campaign in Ironman mode you can't save load scam"; 0.38.119,
   docs/player_comforts.md "IRONMAN", tools/test_campaign_ironman.gd): a hub switch (asked, then stays on; Campaign.ironman /
   set_ironman clears every SAVE/CHECKPOINT): only "where you left it" is written, no SAVE/LOAD SAVE, checkpoints write the

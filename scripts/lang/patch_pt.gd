@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.482": ["Espaços de campanha: até seis campanhas lado a lado, cada uma com seu progresso, saves e escolha de Ironman (definida no início e travada depois). Ícones pintados para as cinco novas pesquisas do Mecanismo; a caminhada sudeste da Larva redesenhada."],
 	"0.38.481": ["Os trabalhadores dos jogadores do computador agora revidam juntos contra uma larva, um trabalhador ou um Raptor sozinho, fogem de bandos, e um soldado vem ajudar."],
 	"0.38.480": ["O Cuspidor agora tem sete décimos do tamanho antigo, em vez da metade."],
 	"0.38.479": ["Tamanhos da Ninhada: o Raptor está um quinto maior, o Cuspidor com metade do tamanho e o Desafiante Venenoso um quinto menor, para que os cuspidores fiquem para os mordedores como o Senhor Venenoso para o Senhor Tirano."],

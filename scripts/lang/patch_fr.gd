@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.482": ["Emplacements de campagne : jusqu'à six campagnes en parallèle, chacune avec sa progression, ses sauvegardes et son choix Ironman (fixé au départ, verrouillé ensuite). Icônes peintes pour les cinq nouvelles recherches du Mécanisme ; la marche sud-est de la Larve redessinée."],
 	"0.38.481": ["Les ouvriers des joueurs ordinateur ripostent désormais ensemble contre une larve, un ouvrier ou un Raptor isolé, fuient les meutes, et un soldat vient les aider."],
 	"0.38.480": ["Le Cracheur fait maintenant sept dixièmes de sa taille d'avant au lieu de la moitié."],
 	"0.38.479": ["Tailles de la Couvée : le Raptor est plus grand d'un cinquième, le Cracheur moitié plus petit et le Challenger venimeux plus petit d'un cinquième, pour que les cracheurs soient aux mordeurs ce que le Sire venimeux est au Sire tyran."],
