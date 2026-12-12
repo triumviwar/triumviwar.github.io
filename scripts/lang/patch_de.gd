@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.490": ["Die Brutmutter beißt jetzt vom Rand ihres Bildes aus, etwa dort, wo ihre Kiefer sind, und Gegner treffen sie an diesem Rand, statt in ihre Zeichnung zu laufen. Ihre Laufgröße bleibt gleich, sie passt also weiterhin überall durch."],
 	"0.38.489": ["Der Sumpf einer feindlichen Brut ist nicht mehr durch den Nebel des Krieges zu sehen. Du siehst ihn nur dort, wo deine Einheiten ihn sehen, und wenn sie weg sind, bleibt er auf Karte und Minikarte so, wie du ihn zuletzt gesehen hast."],
 	"0.38.488": ["Die Larve, die nach Südosten läuft, ist passend zu den anderen Richtungen neu gezeichnet und läuft auf allen vier Beinen."],
 	"0.38.487": ["Der Giftherausforderer ist in allen Animationen aufrecht im Stil der Speier-Linie neu gezeichnet, mit größerer Halskrause. Die Karte der Brutmutter zeigt jetzt ihre eigenen Befehle; drücke BAUEN (B) für die Eier, die sie legt. Die Larve, die an der Nordost- und Nordwestseite eines Wurzelmauls erntet, wird nicht mehr zu klein gezeichnet."],

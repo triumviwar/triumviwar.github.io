@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.490": ["La Mère de Couvée mord maintenant depuis le bord de son dessin, à peu près là où sont ses mâchoires, et les ennemis la frappent à ce bord au lieu d'entrer dans son dessin. Sa taille pour marcher ne change pas, elle passe donc toujours partout."],
 	"0.38.489": ["Le marais d'une Couvée ennemie ne se voit plus à travers le brouillard de guerre. Vous ne le voyez que là où vos unités le voient, et quand elles partent il reste tel que vous l'avez vu en dernier, sur la carte et la minicarte."],
 	"0.38.488": ["La larve qui marche vers le sud-est est redessinée pour correspondre aux autres directions, avec ses quatre pattes qui avancent."],
 	"0.38.487": ["Le Challenger Venimeux est redessiné debout dans le style de la lignée des Cracheurs, avec une collerette plus grande, dans toutes les animations. La carte de la Mère de Couvée montre maintenant ses propres ordres ; appuyez sur CONSTRUIRE (B) pour les œufs qu'elle pond. La larve qui récolte du côté nord-est et nord-ouest d'une Racine-Gueule n'est plus dessinée trop petite."],

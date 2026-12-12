@@ -1,4 +1,5 @@
 # Patch notes in Italian: <version>#<item> ;; text (items in the order of scripts/patch_notes.gd)
+0.38.490#0 ;; La Madre della Covata ora morde dal bordo del suo disegno, più o meno dove ha le fauci, e i nemici la colpiscono su quel bordo invece di entrare nel disegno. La sua dimensione quando cammina non cambia, quindi passa ancora ovunque.
 0.38.489#0 ;; La palude di una Covata nemica non si vede più attraverso la nebbia di guerra. La vedi solo dove la vedono le tue unità, e quando se ne vanno resta come l'hai vista l'ultima volta, sulla mappa e sulla minimappa.
 0.38.488#0 ;; La larva che cammina verso sud-est è ridisegnata come nelle altre direzioni, con tutte e quattro le zampe che si muovono.
 0.38.487#0 ;; Lo Sfidante Velenoso è ridisegnato in piedi nello stile della linea degli Sputatori, con un collare più grande, in tutte le animazioni. La scheda della Madre della Covata ora mostra i suoi comandi; premi COSTRUISCI (B) per le uova che depone. La larva che raccoglie sul lato nord-est e nord-ovest di una Radicefauce non è più disegnata troppo piccola.

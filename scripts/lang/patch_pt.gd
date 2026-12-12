@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.490": ["A Mãe da Ninhada agora morde a partir da borda do desenho dela, mais ou menos onde ficam as mandíbulas, e os inimigos a atacam nessa borda em vez de entrar no desenho. O tamanho dela para andar não mudou, então ela ainda cabe em todo lugar."],
 	"0.38.489": ["O pântano de uma Ninhada inimiga não aparece mais através da névoa de guerra. Você só o vê onde suas unidades veem, e quando elas saem ele fica como você viu por último, no mapa e no minimapa."],
 	"0.38.488": ["A larva andando para sudeste foi redesenhada para combinar com as outras direções, com as quatro patas andando."],
 	"0.38.487": ["O Desafiante Venenoso foi redesenhado em pé no visual da linha do Cuspidor, com um capuz maior, em todas as animações. O cartão da Mãe da Ninhada agora mostra os comandos dela; aperte CONSTRUIR (B) para os ovos que ela bota. A larva colhendo no lado nordeste e noroeste de um Bocarraiz não aparece mais pequena demais."],

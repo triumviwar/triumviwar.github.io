@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.490", "items": [
+		"The Brood Mother now bites from the edge of her picture, about where her jaws are, and enemies hit her at that edge instead of walking into her drawing. Her walking size is unchanged, so she still fits everywhere.",
+	]},
 	{"v": "0.38.489", "items": [
 		"An enemy Brood's swamp no longer shows through the fog of war. You only see it where your units see it, and after they leave it stays as you last saw it, on the map and the minimap.",
 	]},
