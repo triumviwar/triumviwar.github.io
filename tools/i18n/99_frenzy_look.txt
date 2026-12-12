@@ -1,0 +1,9 @@
+# frenzy-look (owner 2026-12-11): the FRENZY's red eye and bite (scripts/frenzy_look.gd), the card's status lines
+
+> FRENZY: %d s (+%d%% speed, +%d%% damage)
+pt FRENESI: %d s (+%d%% de velocidade, +%d%% de dano)
+es FRENESÍ: %d s (+%d%% de velocidad, +%d%% de daño)
+
+> EATING: it bites down on its meal; the frenzy starts when the jaws close
+pt COMENDO: morde a presa; o frenesi começa quando as mandíbulas se fecham
+es COMIENDO: muerde a su presa; el frenesí empieza cuando se cierran las mandíbulas

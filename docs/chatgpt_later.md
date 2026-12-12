@@ -150,3 +150,31 @@ The Tyrant Challenger was redrawn on two legs in 0.38.466 (every strip). The sam
 - VENOM CHALLENGER: started. art/redraws/venom_challenger_walk_e_arms_chatgpt.png (run, side) and venom_challenger_idle_all_arms_chatgpt.png (idle, five views S SE E NE N) are drawn, NOT imported. Still to draw, in the same ChatGPT chat style as the Tyrant Challenger's ("Draw Tyrant Run Cycle"): runs SE S NE N, bites in five views, deaths in five views. The new drawing leans toward the Tyrant Challenger's body: check that the Venom Challenger keeps its own slimmer look before importing.
 - TYRANT SIRE (tyrannosaur) and VENOM SIRE (dilophosaurus): both concepts are two-legged (art/redraws/dilophosaurus_concept_chatgpt.png); their walks, idles and attacks run on all fours. Their root / rooted / lay / nest strips crouch on the ground and may be fine.
 Import like the Tyrant Challenger: tools/import_sa_strip.py with SA_BY=width at one scale for every strip of the unit (docs/art_style_inconsistency.md).
+
+## Tyrant Challenger EATING strip (frenzy-look, owner 2026-12-11: "also an animation of the Tyrant Challenger eating")
+Today FRENZY's bite plays the attack strip (`attack_<dir>`, 6 frames of 88 x 64) for 0.65 s and code pulls the prey in
+and shrinks it (scripts/frenzy_look.gd). A real EATING strip would replace that bite: one request a view (S, SE, E, NE,
+N; the game mirrors SE/E/NE for the west), each standing alone.
+
+References to attach (at most 3), for the south-east request:
+1. `art/redraws/tyrant_challenger_attack_se_arms_chatgpt.png` (its bite, the same view: the design and the arms)
+2. `art/redraws/tyrant_challenger_idle_se_arms_chatgpt.png` (standing, the same view)
+3. `assets/units/raptor/idle_se.png` (the prey it eats)
+(for the other views use the same two Tyrant Challenger files of that view, `..._attack_<dir>_arms_chatgpt.png` and
+`..._idle_<dir>_arms_chatgpt.png`, plus the Raptor; for N the Raptor's `idle_n.png`).
+
+Prompt (south-east):
+```
+Pixel-art sprite strip, 6 frames side by side, each frame 88 x 64 pixels, on a flat navy background RGB (0, 22, 48), no
+ground shadow, no text. The creature is the TYRANT CHALLENGER from the first two pictures: the same body, olive scales,
+the same red crest and back spines, standing on its TWO hind legs, its short arms held up in front of its chest (never
+on all fours), seen from the south-east (facing down and to the right), feet at the same spot in every frame. It EATS a
+small creature like the one in the third picture, lying in front of it: frame 1 it looks down at the prey, frame 2 it
+lowers its head and opens its jaws wide, frame 3 the jaws close on the prey, frame 4 it lifts its head with the prey's
+tail hanging from its mouth, frame 5 it throws its head back and gulps (the prey gone, the throat bulging), frame 6 it
+stands again, mouth shut, a little blood on the jaw. Keep the crest and spines exactly the red of the first picture
+(pure red is the team colour). Same scale, outline and lighting as the references.
+```
+Import with tools/import_sa_strip.py (SA_BY=width, the unit's scale), as `eat_<dir>.png`, add "eat_*" to the unit's frames
+in scripts/art_data.gd, and have Unit._anim_name return "eat" instead of "attack" while FrenzyLook.biting (and BITE
+follows the strip: 6 frames at 9 a second).

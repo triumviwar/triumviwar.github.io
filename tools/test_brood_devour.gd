@@ -153,7 +153,8 @@ func _run() -> void:
 	var bodies0 := g.corpses.size()
 	var rhp := rap.hp
 	g.brood_spell([fc], "frenzy")
-	check(rap.dead and not g.units.has(rap) and g.corpses.size() == bodies0, "[frenzy] the Raptor is eaten whole: gone, no body")
+	await wait(FrenzyLook.CRUNCH + 0.15)      # (frenzy-look: it bites first, the jaws close CRUNCH s later)
+	check((not is_instance_valid(rap) or rap.dead) and not g.units.has(rap) and g.corpses.size() == bodies0, "[frenzy] the Raptor is eaten whole: gone, no body")
 	var f1 := BroodSpells.frenzy_of(rhp, fc.max_hp)
 	check(BroodSpells.frenzied(fc) and absf(BroodSpells.frenzy_speed(fc) - float(f1[0])) < 0.001 and BroodSpells.frenzy_dmg(fc) > 1.05,
 			"[frenzy] frenzied: speed x%.2f, damage x%.2f for %.1f s" % [f1[0], f1[1], f1[2]])
@@ -162,7 +163,7 @@ func _run() -> void:
 	check(float(f2[0]) > float(f1[0]) and float(f2[1]) > float(f1[1]) and float(f2[2]) > float(f1[2]), "[frenzy] a Spitter (more health) gives more: x%.2f / x%.2f / %.1f s" % f2)
 	check(float(f3[0]) <= 1.0 + float(Defs.BROOD_SPELLS["frenzy"]["speed_max"]) + 0.001 and float(f3[2]) <= float(Defs.BROOD_SPELLS["frenzy"]["t_max"]) + 0.001, "[frenzy] capped: a Brute gives x%.2f / x%.2f / %.1f s" % f3)
 	await wait(0.2)
-	check(fc.sprite == null or fc.sprite.self_modulate != Color.WHITE, "[frenzy] it shows: a red tint")
+	check(FrenzyLook.openness(fc) > 0.9, "[frenzy] it shows: the red eye over it, wide open")
 	# the bite: the same blow, frenzied and not
 	var dummy := spawn("musketeer", 1, fp + Vector2(0, 30))
 	dummy.hold_fire = true
@@ -181,7 +182,7 @@ func _run() -> void:
 	check(sp_fz > 0.0, "[frenzy] speed now %.0f" % sp_fz)
 	await wait(float(f1[2]) + 0.5)
 	check(not BroodSpells.frenzied(fc) and not fc.nb.has("fz_t"), "[frenzy] it wears off after %.1f s" % f1[2])
-	check(fc.sprite == null or fc.sprite.self_modulate == Color.WHITE, "[frenzy] the tint goes with it")
+	check(FrenzyLook.openness(fc) == 0.0, "[frenzy] the eye goes with it")
 	check(fc.speed < sp_fz, "[frenzy] and it walks slower again: %.0f v %.0f" % [fc.speed, sp_fz])
 	check(BroodSpells.problem(g, fc, "frenzy") != "", "[limits] FRENZY is on its cooldown (%s)" % BroodSpells.problem(g, fc, "frenzy"))
 	g.consume_unit(dummy)
@@ -221,9 +222,10 @@ func _run() -> void:
 	await wait(0.4)
 	ai.set_meta("bsp_t", 0.0)
 	BroodSpells.ai_tick(ai, 1.0)
+	await wait(FrenzyLook.BITE + 0.1)      # (frenzy-look: the bite)
 	var c: Dictionary = BroodSpells.counts.get(0, {})
 	check(int(c.get("devour", 0)) >= 1, "[ai] the computer's hurt Challenger DEVOURs the body beside it")
-	check(int(c.get("frenzy", 0)) >= 1 and BroodSpells.frenzied(fight) and hurt_r.dead and not whole.dead, "[ai] the computer FRENZYs in a fight, eating the hurt Raptor (not the whole one)")
+	check(int(c.get("frenzy", 0)) >= 1 and BroodSpells.frenzied(fight) and (not is_instance_valid(hurt_r) or hurt_r.dead) and not whole.dead, "[ai] the computer FRENZYs in a fight, eating the hurt Raptor (not the whole one)")
 	# a full-health creature by a body: no DEVOUR
 	BroodSpells.counts.clear()
 	var full := spawn("tyrant_challenger", 0, ap + Vector2(-200, 150))

@@ -4260,6 +4260,8 @@ func _draw_panel(font: Font) -> void:
 				info = "OUT OF CHARGE: shut down. A field (tower, pylon, deployed Tesla Cart) or a Winder brings it back."
 			elif (e as Unit).d["faction"] == "clockwork" and not (e as Unit).is_worker() and (e as Unit).wind < 0.99 and not (e as Unit)._in_field:
 				info = "It runs down away from the gear field and shuts down when empty."      # (the charge itself: first on the line, below)
+			if uu._k_fac == "brood" and (uu.nb.has("fzb") or uu.nb.has("fz_t")) and FrenzyLook.card_line(uu) != "":
+				info = FrenzyLook.card_line(uu)      # (FRENZY's bite / its seconds left: frenzy-look)
 			if uu.net_t > 0.0:
 				info = "CAUGHT IN A NET: %d s (it cannot move or use abilities, but it can still attack)" % int(ceil(uu.net_t))      # (a Netter's: scripts/netter.gd)
 			elif uu.stun_left() > 0.0:

@@ -954,3 +954,5 @@ Painted by ChatGPT, put together in code:
 - PAINTED 2026-12-10 (ChatGPT, art/redraws/icons_*_chatgpt.png, cut to 64 x 64): the five Clockwork rework research
   icons, the five Swift Dart icons, the six Brood spell icons and DEVOUR / FRENZY now have files in assets/icons/, so the
   code-drawn stand-ins above no longer show.
+
+- FRENZY (frenzy-look, 2026-12-11): the red reptile eye over a frenzied Tyrant Challenger, the bite's white fangs and the crunch bits are drawn in code (scripts/frenzy_look.gd, draw_eye / _draw_bite); the eating itself reuses the attack strip until a real EATING strip is drawn (prompt in docs/chatgpt_later.md).

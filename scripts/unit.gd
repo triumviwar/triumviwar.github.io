@@ -4057,7 +4057,7 @@ func _tick_unit(delta: float) -> void:
 		if visible and game.view_rect.has_point(position):
 			queue_redraw()       # (the shimmer and the bar)
 		return
-	if fear_t > 0.0 or gale_t > 0.0 or (_k_fac == "brood" and (nb.has("swl") or nb.has("eat"))):
+	if fear_t > 0.0 or gale_t > 0.0 or (_k_fac == "brood" and (nb.has("swl") or nb.has("eat") or nb.has("fzb"))):
 		# (brood-casters: a frightened unit falls back, a gale carries a flyer, a called Raptor withers: BroodSpells)
 		if BroodSpells.unit_tick(self, delta):
 			if not dead:
@@ -7334,6 +7334,8 @@ func _anim_name() -> String:
 		return "mount"
 	if work == "reins" and REINS_POSE.has(kind):
 		return _anim_or(String(REINS_POSE[kind][0]), "idle")      # (reaching for the bridle: a held frame, in _animate)
+	if _k_fac == "brood" and nb.has("fzb") and FrenzyLook.biting(self):
+		return "attack"       # (FRENZY's bite: frenzy-look)
 	var moving := velocity.length() > 10.0
 	if _k_nb:
 		return BroodNew.anim(self, moving)
@@ -7683,8 +7685,8 @@ func refresh_pose() -> void:
 
 
 func _animate(delta: float) -> void:
-	if _k_fac == "brood" and nb.has("fz_t"):
-		BroodSpells.frenzy_look(self)       # (brood-devour: the FRENZY's red pulse)
+	if _k_fac == "brood" and (nb.has("fz_t") or nb.has("fzb") or nb.has("fzv")):
+		BroodSpells.frenzy_look(self)       # (the FRENZY's bite, the prey being eaten, its ending: scripts/frenzy_look.gd)
 	if _k_serp and not dead:
 		BrassSerpent.animate(self)       # (its body follows the head here too: an online guest and a replay)
 	if ride_n != _ride_seen:
