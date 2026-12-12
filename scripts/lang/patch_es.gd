@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.483": ["El Prólogo es más fácil al empezar: un segundo Cuartel, más Peones, y los rebeldes golpean los edificios como antes. Marcadores pintados en el mapa de latón del Relojero y en el mapa del Naturalista; el golpe sureste del Péndulo muestra dos brazos."],
 	"0.38.482": ["Ranuras de campaña: hasta seis campañas a la vez, cada una con su progreso, partidas guardadas y elección de Ironman (fijada al empezar y bloqueada después). Iconos pintados para las cinco nuevas investigaciones del Mecanismo; el paso sureste de la Larva redibujado."],
 	"0.38.481": ["Los trabajadores de los jugadores del ordenador ahora se defienden juntos contra una larva, un trabajador o un Raptor solo, huyen de las manadas, y un soldado viene a ayudar."],
 	"0.38.480": ["El Escupidor tiene ahora siete décimos de su tamaño anterior en lugar de la mitad."],

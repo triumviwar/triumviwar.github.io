@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.483": ["Der Prolog ist am Anfang leichter: eine zweite Kaserne, mehr Arbeiter, und die Rebellen treffen Gebäude wieder so hart wie früher. Gemalte Missionsmarken auf der Messingkarte des Uhrmachers und der Karte des Naturforschers; der Südost-Hieb des Pendels zeigt zwei Arme."],
 	"0.38.482": ["Kampagnenplätze: bis zu sechs Kampagnen nebeneinander, jede mit eigenem Fortschritt, Spielständen und Ironman-Wahl (beim Start festgelegt, danach gesperrt). Gemalte Symbole für die fünf neuen Uhrwerk-Forschungen; der Südost-Gang der Larve neu gezeichnet."],
 	"0.38.481": ["Arbeiter der Computerspieler wehren sich jetzt gemeinsam gegen eine einzelne Larve, einen Arbeiter oder Raptor, fliehen vor Rudeln, und ein Soldat kommt zu Hilfe."],
 	"0.38.480": ["Der Speier ist jetzt sieben Zehntel seiner alten Größe statt der Hälfte."],

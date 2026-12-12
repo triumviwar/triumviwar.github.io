@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.483", "items": [
+		"The Prologue is easier at the start: a second Barracks, more Labourers, and the rebels hit buildings as hard as before. Painted mission pins on the Clockmaker's brass map and the Naturalist's chart; the Pendulum's south-east swing shows two arms.",
+	]},
 	{"v": "0.38.482", "items": [
 		"Campaign slots: up to six campaigns side by side, each with its own progress, saves and Ironman choice (set when it begins, locked after). Painted icons for the five new Clockwork researches; the Grub's south-east walk redrawn.",
 	]},

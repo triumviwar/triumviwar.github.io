@@ -9,13 +9,13 @@ Each is a redraw of one strip (the "diagonally down" view = south-east, `_se`; t
 Write each request to stand alone, with the strip itself and at most two other references (the unit's south or east
 strip of the same animation to keep the design).
 
-1. **Grub walk, south-east** (`assets/units/grub/walk_se.png`, 6 frames of 42 x 29): the legs hardly move, so it
+1. DONE 2026-12-12 (ChatGPT, art/redraws/grub_walk_se_chatgpt.png). **Grub walk, south-east** (`assets/units/grub/walk_se.png`, 6 frames of 42 x 29): the legs hardly move, so it
    slides rather than walks; and the head is too wide in this view (wider than in walk_s / walk_e). Redraw with a
    clear leg cycle (the legs on each side stepping in turn) and the head as narrow as in the other views.
 2. **Tyrant Challenger walk, south-east** (`assets/units/tyrant_challenger/walk_se.png`, 6 frames of 88 x 64): the
    legs are hallucinated (extra or merged toes and shins that change from frame to frame). Redraw with two clean
    legs in a run cycle, the same body, crest and colours as the strip.
-3. **Pendulum attack, south-east** (`assets/units/pendulum/attack_r_se.png` and `attack_l_se.png`, 6 frames of
+3. DONE 2026-12-12 BY HAND (ChatGPT kept inventing a simpler machine; the spare resting arm was erased from frames 2-5 in code; attack_l_se is the same strip, as before). **Pendulum attack, south-east** (`assets/units/pendulum/attack_r_se.png` and `attack_l_se.png`, 6 frames of
    130 x 91): during the swing (frames 2 to 5) it shows THREE arms: the swinging arm is added while both resting
    arms stay drawn. It has only two arms: the arm that swings must leave its resting place. The high swing
    (`attack_hi_r_se` / `attack_hi_l_se`) is drawn right and can be the reference for how the swinging arm leaves.
@@ -55,7 +55,7 @@ After it comes back: put it in art/campaign/warmap_skins/, then fit it like the 
 (tools/campaign/fit_warmap_paintings.py; check the places land on the right coasts with `--check`), and in code give
 the Brood's view pencil cross-hatched regions and pinned specimen labels for armies (WWMap / WarMap skins).
 
-## Painted mission pins for the Clockmaker's and the Naturalist's maps (owner 2026-12-10)
+## Painted mission pins for the Clockmaker's and the Naturalist's maps (owner 2026-12-10): DONE 2026-12-12 (art/campaign/warmap_brass_pins_chatgpt.png, warmap_chart_pins_chatgpt.png; campaign/warmap_art/pin_brass_* / pin_chart_*, drawn by WarMap when present)
 
 Why: on the King's map every mission is a painted wax seal (campaign/warmap_art/seal_<line>.png), but the Clockmaker's
 brass map and the Naturalist's map still draw their pins in code (WarMap._draw_gear_pin, _draw_tag_pin). Two requests,
