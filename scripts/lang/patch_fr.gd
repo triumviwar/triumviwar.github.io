@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.480": ["Le Cracheur fait maintenant sept dixièmes de sa taille d'avant au lieu de la moitié."],
 	"0.38.479": ["Tailles de la Couvée : le Raptor est plus grand d'un cinquième, le Cracheur moitié plus petit et le Challenger venimeux plus petit d'un cinquième, pour que les cracheurs soient aux mordeurs ce que le Sire venimeux est au Sire tyran."],
 	"0.38.478": ["La frénésie se voit : un œil rouge flotte au-dessus du Challenger tyran en frénésie et se ferme quand elle se termine ; manger est désormais une courte morsure visible."],
 	"0.38.477": ["En coulisses : la liste d'art ajoute des silhouettes distinctes pour les mordeurs et les cracheurs de la Couvée."],

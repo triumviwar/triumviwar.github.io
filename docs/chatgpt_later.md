@@ -143,6 +143,19 @@ Venom Sire's idle as a reference in every Spitter-line request). Sizes were chan
 art_scale Raptor x1.2, Spitter x0.5, Venom Challenger x0.8, like the Venom Sire against the Tyrant Sire), so when the new
 strips are drawn, import them at the size that matches those scales (or reset the art_scale to 1 and import at the new
 size).
+OWNER 2026-12-12, LATER (supersedes the "Raptor and Tyrant Challenger need no changes" line above): seen SIDE-ON
+(docs: the side-view size sheet), the Tyrant Challenger redrawn in 0.38.466 now stands UPRIGHT, which is the shape the
+SPITTER line should own. So the SHAPES by line are:
+- THE BITERS (Raptor, Tyrant Challenger, Tyrant Sire): HUNCHED and HORIZONTAL: body level, head low and pushed forward,
+  tail straight out behind, like the Raptor and the Tyrant Sire. The TYRANT CHALLENGER must be REDRAWN hunched in every
+  strip (idle, walk, attack, death; five views) keeping its two legs and short arms. The Raptor stays as it is.
+- THE SPITTERS (Spitter, Venom Challenger, Venom Sire): UPRIGHT: the body tilted up, the neck held high, the BIG HOOD/frill
+  open behind the head (the Venom Sire's hood is the model), the team colour as most of the body with venom-green details.
+  ALL THREE must be redrawn in every strip (the Venom Sire too, for its upright stance and colours).
+- EVERY ONE OF THESE CREATURES HAS ARMS. Say it in EVERY prompt: it stands and runs on its TWO HIND LEGS only; its two
+  short ARMS are held up and bent in front of the chest and NEVER touch the ground; exactly two legs on the ground in
+  every frame; no four-legged lizard pose. (The arms-drawn-as-legs fault below is the same lesson.)
+- Sizes in code now (0.38.480): Raptor x1.2, Spitter x0.7, Venom Challenger x0.8; import the new strips to match.
 WHAT TO REDRAW (one request per strip, references at most 3: the unit's current strip + its fixed sibling's posture):
 - SPITTER: every strip (idle, walk, attack/spit, death; five views S SE E NE N) in the new scheme.
 - VENOM CHALLENGER: every strip in the new scheme AND on two legs with its short arms up (the arms fault below). Do these

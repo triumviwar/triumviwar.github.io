@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.480": ["O Cuspidor agora tem sete décimos do tamanho antigo, em vez da metade."],
 	"0.38.479": ["Tamanhos da Ninhada: o Raptor está um quinto maior, o Cuspidor com metade do tamanho e o Desafiante Venenoso um quinto menor, para que os cuspidores fiquem para os mordedores como o Senhor Venenoso para o Senhor Tirano."],
 	"0.38.478": ["O frenesi aparece: um olho vermelho flutua sobre o Desafiante Tirano em frenesi e se fecha quando o frenesi acaba; comer agora é uma mordida curta e visível."],
 	"0.38.477": ["Bastidores: a lista de arte acrescenta formas de corpo distintas para os mordedores e cuspidores da Ninhada."],

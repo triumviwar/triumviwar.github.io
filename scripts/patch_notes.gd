@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.480", "items": [
+		"The Spitter is now seven tenths of its old size instead of half.",
+	]},
 	{"v": "0.38.479", "items": [
 		"Brood sizes: the Raptor is a fifth bigger, the Spitter half its size and the Venom Challenger a fifth smaller, so the spitters stand to the biters as the Venom Sire stands to the Tyrant Sire.",
 	]},

@@ -1118,7 +1118,7 @@ const UNITS := {
 	"spitter": {
 		"tags": ["light"],
 		"name": "Spitters", "hp": 70, "armor": 0, "speed": 68, "cost": 90, "time": 13.0, "supply": 1, "spawn": 2,
-		"sight": 8, "range": 165, "damage": 8, "cooldown": 2.0, "aim": 0.35, "radius": 7, "art_scale": 0.5, "from": "",
+		"sight": 8, "range": 165, "damage": 8, "cooldown": 2.0, "aim": 0.35, "radius": 9, "art_scale": 0.7, "from": "",
 		"acid": 3.0, "cost2": 5, "faction": "brood",
 		"about": "Spit acid at ground units (never at flyers) that burns and strips armour. Two hatch from each egg (three with the Venom Sire's BIGGER CLUTCH).",
 	},
