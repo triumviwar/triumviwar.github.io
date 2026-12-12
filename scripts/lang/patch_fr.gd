@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.497": ["Le Géniteur tyran et le Géniteur venimeux sont désormais touchés au bord de leur image, comme la Mère de la couvée : les attaquants s'arrêtent et frappent leur corps au lieu d'entrer dans le dessin. Le Géniteur tyran mord aussi depuis le bord de son corps et atteint plus vite ses ennemis. La portée du crachat du Géniteur venimeux ne change pas."],
 	"0.38.496": ["Neuf autres tableaux de la campagne sont des huiles achevées : la route des réfugiés dans la forêt (la tour d'horloge tordue qui se copie, la colonne en marche, la ligne de terrassement et les péniches la nuit) et Valadares avec les contrebandiers sur le chemin secret du plateau (le fleuve de nuit, l'escalade de la cheminée, la sentinelle endormie, la carte à la lanterne et la barque à l'aube)."],
 	"0.38.495": ["Neuf autres tableaux de la campagne sont des huiles achevées : le jeune Père Tomasz sur les quais de Marseille, les caisses de mousquets, la fuite sur le môle et l'imprimerie en flammes à Lyon, ses catéchismes, son sermon place Royale et la reddition à Paris, et le camp d'hiver des réfugiés dans la forêt."],
 	"0.38.494": ["Dix tableaux de la campagne sont désormais des huiles achevées au lieu d'esquisses : les péniches de la guilde et la nuit sur le fleuve, le long chemin par les villages de la forêt, le fourneau de Fürth, la Porta Pia et le Père Ferrer sur le pont. Greta Lanz a son propre portrait."],

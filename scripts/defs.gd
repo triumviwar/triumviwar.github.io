@@ -1395,6 +1395,9 @@ const UNITS := {
 		"tags": ["armored"],
 		"name": "Tyrant Sire", "hp": 1000, "armor": 2, "speed": 64, "cost": 150, "time": 30.0, "supply": 4,
 		"sight": 9, "range": 40, "damage": 42, "cooldown": 1.9, "aim": 0.35, "radius": 30, "from": "brood_mother",
+		# HIT BODY (owner 2026-12-12, like the Brood Mother's; docs/brood_mother_reach.md): his upright picture runs ~210 px
+		# nose to tail (side view) and ~68 px across (front view) round radius 30: hit at that edge, bites from it.
+		"hit_body": [95, 40],
 		"building_bonus": 1.45, "faction": "brood", "new_brood": true, "father": true,
 		"about": "A FATHER, open from the start: rooted on his nest beside the Brood Mother, he breathes on the eggs of his line (Raptors; Brutes from her stage 3) to fertilise them; an egg no father reaches in time hatches as a grub. Only one at a time. A terrible biter, but away from her no Raptors or Brutes are fathered.",
 	},
@@ -1404,6 +1407,9 @@ const UNITS := {
 		# vs_air 1.5 (owner 2026-12-03): 30 a glob on a flyer, so a Swift (90) falls in 3 and the acid slows it under his pace
 		"name": "Venom Sire", "hp": 650, "armor": 1, "speed": 78, "cost": 200, "cost2": 25, "time": 35.0, "supply": 4,
 		"sight": 9, "range": 140, "damage": 20, "cooldown": 1.6, "aim": 0.4, "radius": 22, "from": "brood_mother",
+		# HIT BODY (owner 2026-12-12): ~85 px nose to tail, ~62 across round radius 22. A shooter: his range is NOT
+		# lengthened by it (Unit._range adds the hit body only for melee biters), he is just hit at his picture's edge.
+		"hit_body": [44, 28],
 		"acid": 4.0, "anti_air": true, "vs_air": 1.5, "building_bonus": 1.5, "faction": "brood", "new_brood": true, "father": true,
 		"about": "A FATHER, open from the start: rooted on his nest beside the Brood Mother, he fertilises the eggs of his line (Spitters from the start, Mist Toads from her stage 3). Uprooted he walks and SPITS venom from afar (on flyers too), a strong Spitter of his own. Only one at a time.",
 	},

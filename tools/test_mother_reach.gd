@@ -124,5 +124,15 @@ func _run() -> void:
 	await wait(10.0)
 	var fd: float = w.position.distance_to(q.position)
 	check(q.hp < qhp and fd > q.hit_axes().x * 0.85, "[walk] an attacking Pikeman strikes from her edge (feet %.0f px apart, half-length %.0f)" % [fd, q.hit_axes().x])
+	# ---- [sires]  the Tyrant Sire bites from his hit body; the Venom Sire (a shooter) keeps his range
+	var ts: Unit = g._add_unit("tyrannosaur", 0, q.position + Vector2(0, 300.0))
+	var vs: Unit = g._add_unit("dilophosaurus", 0, q.position + Vector2(0, -300.0))
+	await wait(0.2)
+	check(ts.has_hit_body() and vs.has_hit_body(), "[sires] both walking Sires have a hit body")
+	ts.facing = Vector2.RIGHT
+	ts.target = null
+	check(ts.hit_reach(Vector2.RIGHT) > ts.radius + 40.0, "[sires] the Tyrant Sire's body reaches %.0f ahead (radius %.0f)" % [ts.hit_reach(Vector2.RIGHT), ts.radius])
+	vs.target = null
+	check(is_equal_approx(vs._range(), float(Defs.UNITS["dilophosaurus"]["range"])), "[sires] the Venom Sire's range unchanged (%.0f)" % vs._range())
 	print("DONE: %d failed" % fails)
 	quit(1 if fails > 0 else 0)

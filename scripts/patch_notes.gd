@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.497", "items": [
+		"The Tyrant Sire and the Venom Sire are now hit at the edge of their pictures, like the Brood Mother: attackers stop and strike at their bodies instead of walking into the drawing. The Tyrant Sire also bites from the edge of his body, so he reaches what he fights sooner. The Venom Sire's spitting range is unchanged.",
+	]},
 	{"v": "0.38.496", "items": [
 		"Nine more campaign paintings are finished oil paintings: the refugee road in the forest (the crooked clock tower that copies itself, the column on the march, the earthwork line and the barges at night) and Valadares and the smugglers on the hidden way up the plateau (the river by night, the chimney climb, the sleeping sentry, the map by lantern and the boat at dawn).",
 	]},

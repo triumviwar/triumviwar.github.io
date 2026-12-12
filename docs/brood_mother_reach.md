@@ -64,3 +64,20 @@ her feet beyond his sight fires only if his side sees her.
 `tools/test_mother_reach.gd` (rooted = footprint; axes per stage; radius 40 and ground body unchanged; she bites a
 Pikeman at her picture's edge without a step; a Pikeman on HOLD at the edge hits her; a Musketeer on HOLD beyond musket
 range of her walking body fires on her; a Pikeman sent to ATTACK strikes from ~200 px, not inside her picture).
+
+## The Sires (owner 2026-12-12: "do it for the ones worth it")
+
+Measured again on the new upright pictures (0.38.491 / 0.38.493; walk strips, the painted pixels round the feet):
+
+| unit | side view, nose to tail | front view, across | radius | hit_body |
+|---|---|---|---|---|
+| Tyrant Sire | -128..+83 (about 210) | -35..+32 (about 68) | 30 | [95, 40] |
+| Venom Sire | -55..+33 (about 88) | -31..+31 (about 62) | 22 | [44, 28] |
+
+Both are hit at their picture's edge. The Tyrant Sire (melee, range 40) also bites from it, like the Mother. The Venom Sire
+is a shooter (range 140): `Unit._range` adds the hit body only when the unit's range is 60 or less, so his range is
+unchanged. Rooted, both use their footprint as before (`has_hit_body` false while rooted).
+
+Left as they are: the Pterodactyl and the Storm Challenger (flyers: melee can't reach them and shooters already aim at
+them, so a hit body would change almost nothing) and the Field Cannon with its team (a bigger target and longer reach for
+the longest gun in the game would be a balance change, not a fix).

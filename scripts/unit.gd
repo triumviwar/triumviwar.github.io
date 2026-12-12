@@ -1214,7 +1214,7 @@ var _k_still := false            # (its egg or a food pile: stands where it is, 
 var _k_shell := false            # (a Mound Turtle: rooted, its own side climbs over it: Game.separation)
 var _k_root := false             # (a Brood creature that roots: its ground footprint is capped, ground_r)
 ## Its HIT BODY (Defs "hit_body", docs/brood_mother_reach.md): [half-length along its heading, half-width across], art px;
-## ZERO for a unit whose picture fits its radius. Only the Brood Mother has one.
+## ZERO for a unit whose picture fits its radius. The Brood Mother, the Tyrant Sire and the Venom Sire have one.
 var _hb := Vector2.ZERO
 ## The Brood's own state (scripts/brood_new.gd: the Mother's eggs, a Rootmaw's food and ground, an egg's kind and
 ## incubation, the father's breath); saved and streamed as it is.
@@ -4548,8 +4548,9 @@ func _range() -> float:
 		return Defs.CANISTER["range"]
 	if mode == "pistol":
 		return float(Defs.PISTOL["range"])
-	if _hb.x > 0.0:
-		# (she bites from her hit body's edge toward what she fights, not from her small walking body: has_hit_body)
+	if _hb.x > 0.0 and float(d["range"]) <= 60.0:
+		# (a melee biter bites from its hit body's edge toward what it fights, not from its small walking body:
+		# has_hit_body; a shooter with a hit body, the Venom Sire, keeps its own range)
 		var dir := Vector2.ZERO
 		if is_instance_valid(target):
 			dir = target.center() - global_position
