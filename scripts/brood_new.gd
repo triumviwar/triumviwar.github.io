@@ -742,9 +742,11 @@ static func progress(g: Game, u: Unit) -> Dictionary:
 ## HER BODY AND HER PICTURE (the owner, 2026-10-30 07:43): her picture grows with her stage (x1.0 / x1.15 / x1.3:
 ## drawn_r 40 / 46 / 52); her body does not. Her radius (how units keep apart from her, her path's margin) stays at most
 ## BODY_R at every stage, and the ground she walks with is smaller still (GROUND_R, below), so she goes up and down every
-## ramp at every stage. Her bigger picture keeps its own size where it is seen and felt: others reach her from her
-## drawn edge (Unit.rect), she reaches from it (Unit._range), a click anywhere on her picture picks her
-## (BroodRoot.body_hit), and her ring, shadow, bars and eggs go by drawn_r.
+## ramp at every stage. Her bigger picture keeps its own size where it is seen and felt: walking, others reach her at the
+## edge of her HIT BODY (Defs "hit_body": an ellipse the size of her picture, long along her heading, x her stage's scale;
+## Unit.has_hit_body / edge_distance) and she bites from it (Unit._range; docs/brood_mother_reach.md), rooted her
+## footprint; a click anywhere on her picture picks her (BroodRoot.body_hit), and her ring, shadow, bars and eggs go by
+## drawn_r.
 const BODY_R := 40.0
 ## The body the big rooting creatures (her, the Sires, the Mound Turtle) WALK THE GROUND with (Unit.ground_r): at most
 ## this. Its footprint (0.6 of it each side, 29 px across) fits any lane of the narrowest ramp (2 tiles: each lane's

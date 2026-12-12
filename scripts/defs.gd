@@ -1373,6 +1373,11 @@ const UNITS := {
 		"tags": ["armored"],
 		"name": "Brood Mother", "hp": 2400, "armor": 1, "speed": 24, "cost": 0, "time": 0.0, "supply": 0,
 		"sight": 10, "range": 50, "damage": 40, "cooldown": 2.4, "aim": 0.5, "radius": 40, "from": "",
+		# HER HIT BODY (docs/brood_mother_reach.md, the owner 2026-12-12 "1+2"): her picture is ~300 px across but she walks
+		# with radius 40 (so she fits every ramp). "hit_body" = the half-length along her heading and the half-width across it
+		# (px at her stage-1 size; x her stage's scale): she bites from its edge and is hit at its edge (Unit.edge_distance,
+		# Unit._range). Measured from her walking pictures (the painted pixels' spread, all views).
+		"hit_body": [150, 72],
 		"building_bonus": 1.7, "faction": "brood", "new_brood": true,
 		"about": "The heart of the Brood: if she dies, you lose. Only she lays eggs, walking or rooted: every unit hatches from them. Grubs bring her the food. ROOT her for armour and less damage, swamp around her and faster healing; rooted she cannot attack. GROW her (rooted) for more eggs and faster laying; Sires near her and Mound Turtles on new ground make her lay faster too.",
 	},

@@ -1213,6 +1213,9 @@ var _k_nb := false               # one of the Brood's own kinds (BroodNew.KINDS:
 var _k_still := false            # (its egg or a food pile: stands where it is, BroodNew.still_tick)
 var _k_shell := false            # (a Mound Turtle: rooted, its own side climbs over it: Game.separation)
 var _k_root := false             # (a Brood creature that roots: its ground footprint is capped, ground_r)
+## Its HIT BODY (Defs "hit_body", docs/brood_mother_reach.md): [half-length along its heading, half-width across], art px;
+## ZERO for a unit whose picture fits its radius. Only the Brood Mother has one.
+var _hb := Vector2.ZERO
 ## The Brood's own state (scripts/brood_new.gd: the Mother's eggs, a Rootmaw's food and ground, an egg's kind and
 ## incubation, the father's breath); saved and streamed as it is.
 var nb := {}
@@ -1300,6 +1303,8 @@ func _kind_flags() -> void:
 	_k_still = kind == BroodNew.EGG or kind == BroodNew.PILE
 	_k_shell = kind == BroodNew.TURTLE
 	_k_root = BroodNew.ROOTERS.has(kind)
+	var bd: Array = (Defs.UNITS[kind] as Dictionary).get("hit_body", []) if Defs.UNITS.has(kind) else []
+	_hb = Vector2(float(bd[0]), float(bd[1])) if bd.size() == 2 else Vector2.ZERO
 	nb_mass = 1000.0 if _k_still else BroodNew.packed_mass(kind)
 	_k_cw = CwUnits.hooked(kind)
 	_k_serp = kind == Defs.SERPENT_KIND
@@ -2036,6 +2041,8 @@ func setup(g: Game, k: String, t: int, pos: Vector2) -> void:
 
 
 func _ready() -> void:
+	if _hb.x > 0.0 and game != null and not game.hit_bodies.has(self):
+		game.hit_bodies.append(self)        # (Game.find_target looks for big bodies by their edge: has_hit_body)
 	_sep_n = tserial % 3       # (by the side's own count: mirrored sides shove on the same ticks, start-spots-fix)
 	_anim_dt = 0.033 if serial % 2 == 1 else 0.0       # (half the units step their pictures on the other tick: a crowd's frames don't all change on one)
 	sprite = Sprite2D.new()
@@ -2102,6 +2109,61 @@ func _ready() -> void:
 		_wkey.name = "WindKey"
 		_wkey.set("unit", self)
 		sprite.add_child(_wkey)
+
+
+## THE HIT BODY (docs/brood_mother_reach.md; the owner, 2026-12-12: "the broodmother... its too big but the collider is
+## too small"): a unit whose picture is far bigger than the radius it walks with (Defs "hit_body": the Brood Mother) is
+## reached at the edge of an ellipse the size of its picture, long along its heading: attackers' ranges count to that
+## edge (edge_distance) and it bites from that edge (_range). Its walking radius (paths, shoving, ramps) is unchanged.
+## Rooted, the Mother's footprint is her body, as before. Centred on its feet, so two mirrored starts are measured alike.
+func has_hit_body() -> bool:
+	return _hb.x > 0.0 and not (_k_nb and nb.has("fpx"))
+
+
+## The hit body's half-axes in px: [along its heading, across it], at its drawn size (the Mother's stage, a campaign
+## role drawn smaller).
+func hit_axes() -> Vector2:
+	if _hb.x <= 0.0:
+		return Vector2.ZERO
+	var k := float(d.get("art_scale", 1.0))
+	if kind == BroodNew.QUEEN:
+		k = BroodNew.drawn_r(self) / float(d["radius"])      # (her stage's scale x her role's)
+	return _hb * k
+
+
+func _hb_dir() -> Vector2:
+	return facing.normalized() if facing.length_squared() > 0.0001 else Vector2.DOWN
+
+
+## How far the hit body reaches from its feet toward `dir` (its radius for a unit without one).
+func hit_reach(dir: Vector2) -> float:
+	if not has_hit_body():
+		return radius
+	var ax := hit_axes()
+	if dir.length_squared() < 0.0001:
+		return ax.x
+	var f := _hb_dir()
+	var n := dir.normalized()
+	var a := n.dot(f) / ax.x
+	var c := n.dot(Vector2(-f.y, f.x)) / ax.y
+	return maxf(radius, 1.0 / sqrt(a * a + c * c))
+
+
+## Distance from a point to this unit's edge: its hit body's ellipse if it has one, else its box (Entity.edge_distance,
+## written out: the same sums).
+func edge_distance(p: Vector2) -> float:
+	if _hb.x > 0.0 and not (_k_nb and nb.has("fpx")):
+		var ax := hit_axes()
+		var q := p - global_position
+		var f := _hb_dir()
+		var a := q.dot(f) / ax.x
+		var c := q.dot(Vector2(-f.y, f.x)) / ax.y
+		var t := sqrt(a * a + c * c)
+		if t <= 1.0:
+			return 0.0
+		return q.length() * (1.0 - 1.0 / t)
+	var r := rect()
+	return p.clamp(r.position, r.end).distance_to(p)
 
 
 func rect() -> Rect2:
@@ -4486,8 +4548,12 @@ func _range() -> float:
 		return Defs.CANISTER["range"]
 	if mode == "pistol":
 		return float(Defs.PISTOL["range"])
-	if kind == BroodNew.QUEEN:
-		return float(d["range"]) + BroodNew.drawn_r(self) - radius     # (she reaches from her drawn edge: BroodNew.BODY_R)
+	if _hb.x > 0.0:
+		# (she bites from her hit body's edge toward what she fights, not from her small walking body: has_hit_body)
+		var dir := Vector2.ZERO
+		if is_instance_valid(target):
+			dir = target.center() - global_position
+		return float(d["range"]) + hit_reach(dir) - radius
 	return float(d["range"])
 
 
@@ -9265,6 +9331,14 @@ func _musket_target(r: float) -> Entity:
 	var bd := INF
 	for o in game.units_near(position, r + 60.0):
 		if o.dead or o.off_field or not game.hostile(o.team, team) or o.untouchable() or o.kind == "horse":
+			continue
+		var dd: float = o.edge_distance(position) - radius
+		if dd <= r and dd < bd and game.target_seen(team, o, position):
+			bd = dd
+			best = o
+	for o in game.hit_bodies:
+		# (a big hit body: its feet may be farther than r + 60 while its edge is in reach: has_hit_body)
+		if not is_instance_valid(o) or o.dead or o.off_field or not game.hostile(o.team, team) or o.untouchable():
 			continue
 		var dd: float = o.edge_distance(position) - radius
 		if dd <= r and dd < bd and game.target_seen(team, o, position):
