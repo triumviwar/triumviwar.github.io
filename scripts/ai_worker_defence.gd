@@ -34,7 +34,8 @@ const MIN_OK := 1.5             # ... but with every hand near counted, this muc
 const MIN_HANDS := 2            # the worker hit and one more at least
 const MAX_HANDS := 5
 const HANDS_R := 7.0            # (tiles) hands come from within this of the attacker
-const GROUP_R := 300.0          # (px) enemies this near the attacker are one group (AI.CLUSTER_R)
+const GROUP_R := 450.0          # (px) enemies this near the attacker are one group (was AI.CLUSTER_R 300: a pack chasing
+                                # fleeing workers strings out further, more so with the Raptor at x1.2 since 0.38.479)
 const SMALL_V := 120.0          # a group worth at most this (about two workers and a Raptor pair) is the hands' business
 const LIGHT_HP := 60.0          # a soldier this frail (and unarmoured, melee) is still the hands' business
 const LEASH := 8.0              # (tiles) a hand goes back this far from where it was pulled
@@ -49,7 +50,7 @@ var _next := 0.0
 var _killed := {}               # prey already counted
 var _sent := {}                 # enemy Unit -> our soldier sent at it
 ## counters for the study (tools/qa_match.gd writes them into result.json "worker_def")
-var n := {"fights": 0, "hands": 0, "kills": 0, "soldiers": 0, "too_strong": 0, "hands_lost": 0}
+var n := {"fights": 0, "hands": 0, "kills": 0, "soldiers": 0, "too_strong": 0, "hands_lost": 0, "broke_off": 0}
 var said: Array = []
 
 
@@ -212,6 +213,12 @@ func _answer(o: Unit, victim: Unit, mine: Array) -> void:
 		_soldier(o)
 	if gv > SMALL_V or not grp.all(func(f: Unit) -> bool: return _light(f)):
 		n["too_strong"] += 1
+		for w in men.keys():            # (hands already sent at one of this group: it turned out a pack, so they break off)
+			if grp.has(men[w]["prey"]):
+				var e: Dictionary = men[w]
+				men.erase(w)
+				n["broke_off"] = int(n.get("broke_off", 0)) + 1
+				_resume(w, e)
 		return                          # (the worker safety's business: run, the defence comes)
 	var strength := _power(grp, 0.0)
 	var have: Array = []

@@ -101,3 +101,10 @@ Soldier, a rider or a shooter gets the soldier instead, and the workers keep to 
    are never taken.
 6. Only workers and light biters are fought by hands (60 health or less, no armour, melee). A Clock Soldier is not,
    after the first games showed the hands losing to it.
+
+## Change at the merge (0.38.481)
+After the Raptor got 20% bigger (0.38.479) a pack chasing workers strung out further, so its first Raptor looked like a
+lone raider and two workers were sent at it. Now: a group is counted within 450 pixels of the attacker (was 300), and
+workers already sent at one member of a group that turns out to be too strong break off and go back to work. Workers
+may still go at the last one or two Raptors once the soldiers have cut a pack down; that is the rule working. The test's
+pack check now asks that the whole pack is seen as too strong, not that no worker is ever sent.
