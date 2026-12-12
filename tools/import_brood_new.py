@@ -770,8 +770,19 @@ def grub_harvest():
     # width of the grub's own north-east walk
     s_ref = ia.cutout(px, rows[0][0])
     main_scale = size_of("idle_s")[0] / s_ref.shape[0]
+    # The NE sheet's grub has its head stretched out to the flank, so matching widths drew it far too small (owner
+    # 2026-12-12: "too small compared to the sprite"); its first frame is now scaled until its body covers as many
+    # pixels as the grub's own north-east walk (median), which came to x1.25 the old width-based scale.
+    walk = np.array(Image.open(f"{ia.OUT}/units/grub/walk_ne.png").convert("RGBA"))
+    walk_area = float(np.median([(walk[:, k * cw:(k + 1) * cw, 3] > 0).sum() for k in range(walk.shape[1] // cw)]))
     ne_ref = ia.cutout(pxn, rows_ne[0][0])
-    ne_scale = size_of("walk_ne")[1] / ne_ref.shape[1]
+    s0 = size_of("walk_ne")[1] / ne_ref.shape[1]
+    ne_scale = s0
+    best = None
+    for f in np.arange(1.0, 1.7, 0.01):
+        a = float((_grub_frames(pxn, [rows_ne[0][0]], s0 * f)[0][..., 3] > 0).sum())
+        if best is None or abs(a - walk_area) < best:
+            best, ne_scale = abs(a - walk_area), s0 * f
     sets = {"s": (px, rows[0]), "se": (px, rows[1]), "e": (px, rows[2]), "n": (px, rows[4]), "ne": (pxn, rows_ne[0])}
     counts = {}
     for d, (p, row) in sets.items():
