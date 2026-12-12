@@ -1,5 +1,6 @@
 class_name MissionSave
-## A campaign mission's own saves (player-comforts, docs/player_comforts.md). Three files a mission, in user://missions/:
+## A campaign mission's own saves (player-comforts, docs/player_comforts.md). Three files a mission, in the campaign
+## slot's own folder (campaign-slots, docs/campaign_slots.md: user://campaigns/<slot>/missions/; was user://missions/):
 ##   <id>.json             where you left it: written every 15 s, when you leave (QUIT TO CAMPAIGN, the phone putting the
 ##                         game away) and kept until the mission ends; the mission's card offers CONTINUE.
 ##   <id>_save.json        the match menu's SAVE (your own save); its LOAD, and LOAD SAVE on the card.
@@ -8,12 +9,14 @@ class_name MissionSave
 ## A skirmish's autosave (user://autosave.json, CONTINUE on the main menu) is apart: a mission never writes over it.
 ## Saves are the match's own (SaveGame.capture with the mission's state) and only for this version of the game.
 
-const DIR := "user://missions/"
+## The folder of the campaign slot in use (Campaign.slot): every slot keeps its own mission saves.
+static func dir() -> String:
+	return Campaign.missions_dir()
 const KINDS := ["auto", "save", "checkpoint"]
 
 
 static func path(mid: String, kind := "auto") -> String:
-	return DIR + mid + ("" if kind == "auto" else "_" + kind) + ".json"
+	return dir() + mid + ("" if kind == "auto" else "_" + kind) + ".json"
 
 
 ## The save of this kind for this mission, checked ({} when there is none, or it is from another version).
@@ -54,12 +57,13 @@ static func clear(mid: String, kind := "auto") -> void:
 ## Every mission's own SAVE and CHECKPOINT gone (IRONMAN turned on: only where you left each one stays).
 static func clear_kept() -> void:
 	SaveGame.wait()
-	var d := DirAccess.open(DIR)
+	var dp := dir()
+	var d := DirAccess.open(dp)
 	if d == null:
 		return
 	for f in d.get_files():
 		if f.ends_with("_save.json") or f.ends_with("_checkpoint.json"):
-			DirAccess.remove_absolute(DIR + f)
+			DirAccess.remove_absolute(dp + f)
 	_has_cache.clear()
 
 
@@ -101,14 +105,15 @@ static func clock_text(d: Dictionary) -> String:
 static func newest_auto() -> String:
 	var best := ""
 	var bt := 0
-	var da := DirAccess.open(DIR)
+	var dp := dir()
+	var da := DirAccess.open(dp)
 	if da == null:
 		return ""
 	for f in da.get_files():
 		if not f.ends_with(".json") or f.ends_with("_save.json") or f.ends_with("_checkpoint.json"):
 			continue
 		var mid := f.trim_suffix(".json")
-		var t := FileAccess.get_modified_time(DIR + f)
+		var t := FileAccess.get_modified_time(dp + f)
 		if t > bt and has(mid):
 			bt = t
 			best = mid

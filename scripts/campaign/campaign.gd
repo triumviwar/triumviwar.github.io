@@ -2,10 +2,25 @@ class_name Campaign
 extends RefCounted
 ## The campaign's data (docs/campaign_engine.md): the chapter list (campaign/campaign.json), the missions
 ## (campaign/missions/<id>.json), their maps (campaign/maps/<name>.json, the map editor's format, map id
-## "campaign:<name>") and the player's progress (user://campaign.json). The running mission is MissionRun.
+## "campaign:<name>") and the player's progress (the campaign slot's own file, user://campaigns/<slot>/campaign.json:
+## CAMPAIGN SLOTS, docs/campaign_slots.md). The running mission is MissionRun.
 
 const DIR := "res://campaign"
-const PROGRESS := "user://campaign.json"
+## CAMPAIGN SLOTS (campaign-slots, the owner 2026-12-12: "you can't turn the Ironman off when you select it on, maybe we
+## need a saving system for the campaign so we can have multiple campaigns up"): SLOTS campaigns side by side, each in
+## its own folder user://campaigns/<n>/ with its progress (campaign.json: what was reached and won, the flags and
+## choices, the difficulty, IRONMAN, the hub) and its missions' saves (missions/). The slot in use is kept in
+## CURRENT_FILE; PROGRESS is always the file of the slot in use (tests and tools read and write it as before).
+## The single campaign of older versions (user://campaign.json + user://missions/) is copied into slot 1 the first
+## time (MIGRATED marks it done; the old files are left where they were).
+const SLOTS := 6
+const SLOT_ROOT := "user://campaigns/"
+const CURRENT_FILE := "user://campaigns/current.txt"
+const MIGRATED := "user://campaigns/migrated.txt"
+const LEGACY := "user://campaign.json"
+const LEGACY_MISSIONS := "user://missions/"
+static var slot := _boot_slot()
+static var PROGRESS := slot_file(slot)
 const MODES := ["solo", "coop", "versus"]
 const MODE_LABEL := {"solo": "SOLO", "coop": "CO-OP", "versus": "VERSUS"}
 ## A team's "control" per mode: "p1" (the first player: you in solo, the host online), "p2" (the friend online),
@@ -445,6 +460,8 @@ static func ironman() -> bool:
 	return bool(progress().get("ironman", false))
 
 
+## (Turns IRONMAN on for the slot in use; there is no way back. The player picks it when a campaign begins:
+## new_campaign. Kept for the tests and tools that play an IRONMAN run on the slot in use.)
 static func set_ironman() -> void:
 	var p := progress()
 	p["ironman"] = true
@@ -553,6 +570,143 @@ static func make_cfg(id: String, mode: String, host_seat := "p1", online := fals
 	return {"map": String(m.get("map", "random")), "slots": slots, "campaign": camp}
 
 
+# ------------------------------------------------------------------ campaign slots
+
+static func slot_dir(n: int) -> String:
+	return SLOT_ROOT + str(n) + "/"
+
+
+static func slot_file(n: int) -> String:
+	return slot_dir(n) + "campaign.json"
+
+
+## The mission saves' folder of the slot in use (MissionSave).
+static func missions_dir() -> String:
+	return slot_dir(slot) + "missions/"
+
+
+## (At the class's first use: the old single campaign copied into slot 1 once, then the slot last used.)
+static func _boot_slot() -> int:
+	migrate_legacy()
+	var n := 1
+	if FileAccess.file_exists(CURRENT_FILE):
+		n = int(FileAccess.get_file_as_string(CURRENT_FILE).strip_edges())
+	return clampi(n, 1, SLOTS)
+
+
+## The single campaign of older versions into slot 1, once (nothing lost: an IRONMAN campaign stays IRONMAN; the old
+## files stay where they were, so an older version of the game still finds them). True when something was copied.
+static func migrate_legacy() -> bool:
+	if FileAccess.file_exists(MIGRATED):
+		return false
+	DirAccess.make_dir_recursive_absolute(SLOT_ROOT)
+	var copied := false
+	if FileAccess.file_exists(LEGACY) and not FileAccess.file_exists(slot_file(1)):
+		var txt := FileAccess.get_file_as_string(LEGACY)
+		var d: Variant = JSON.parse_string(txt)
+		if d is Dictionary:
+			var p: Dictionary = d
+			if not p.has("slot_made"):
+				p["slot_made"] = int(FileAccess.get_modified_time(LEGACY))
+			_write_json(slot_file(1), p)
+			copied = true
+	var da := DirAccess.open(LEGACY_MISSIONS)
+	if da != null:
+		DirAccess.make_dir_recursive_absolute(slot_dir(1) + "missions/")
+		for f in da.get_files():
+			if f.ends_with(".json") and not FileAccess.file_exists(slot_dir(1) + "missions/" + f):
+				DirAccess.copy_absolute(LEGACY_MISSIONS + f, slot_dir(1) + "missions/" + f)
+				copied = true
+	var m := FileAccess.open(MIGRATED, FileAccess.WRITE)
+	if m:
+		m.store_string("from user://campaign.json at %s\n" % Time.get_datetime_string_from_system(true))
+	return copied
+
+
+## Use slot n from now on (its progress, its mission saves); remembered for the next start.
+static func use_slot(n: int) -> void:
+	slot = clampi(n, 1, SLOTS)
+	PROGRESS = slot_file(slot)
+	DirAccess.make_dir_recursive_absolute(SLOT_ROOT)
+	var f := FileAccess.open(CURRENT_FILE, FileAccess.WRITE)
+	if f:
+		f.store_string(str(slot))
+	MissionSave._has_cache.clear()
+
+
+static func slot_used(n: int) -> bool:
+	return FileAccess.file_exists(slot_file(n))
+
+
+## A NEW CAMPAIGN in slot n (empty, or wiped first): IRONMAN chosen now and kept for the slot's whole life. The slot
+## becomes the one in use.
+static func new_campaign(n: int, iron: bool, diff := "normal") -> void:
+	delete_slot(n)
+	DirAccess.make_dir_recursive_absolute(slot_dir(n) + "missions/")
+	_write_json(slot_file(n), {"reached": [], "done": {}, "difficulty": diff if DIFFICULTIES.has(diff) else "normal",
+		"ironman": iron, "slot_made": int(Time.get_unix_time_from_system())})
+	use_slot(n)
+
+
+## Slot n wiped: its progress and every mission save. The slot in use stays the slot in use (empty now).
+static func delete_slot(n: int) -> void:
+	SaveGame.wait()
+	var md := slot_dir(n) + "missions/"
+	var da := DirAccess.open(md)
+	if da != null:
+		for f in da.get_files():
+			DirAccess.remove_absolute(md + f)
+		DirAccess.remove_absolute(md)
+	if FileAccess.file_exists(slot_file(n)):
+		DirAccess.remove_absolute(slot_file(n))
+	DirAccess.remove_absolute(slot_dir(n))
+	MissionSave._has_cache.clear()
+
+
+## What the slot list shows of slot n: {"used", "won" (missions won), "last" (the last mission won's id, "" none),
+## "line" (its storyline's title, else the first open one's), "ironman", "difficulty", "played" (unix time of the last
+## change: the progress file or a mission save, 0 none)}.
+static func slot_summary(n: int) -> Dictionary:
+	var out := {"used": slot_used(n), "won": 0, "last": "", "line": "", "ironman": false, "difficulty": "normal", "played": 0}
+	if not out["used"]:
+		return out
+	var d: Variant = JSON.parse_string(FileAccess.get_file_as_string(slot_file(n)))
+	var p: Dictionary = d if d is Dictionary else {}
+	var done: Dictionary = p.get("done", {}) if p.get("done") is Dictionary else {}
+	out["won"] = done.size()
+	out["ironman"] = bool(p.get("ironman", false))
+	out["difficulty"] = String(p.get("difficulty", "normal"))
+	var best := -1
+	for k in done:
+		var e: Variant = done[k]
+		var sq := int((e as Dictionary).get("seq", 0)) if e is Dictionary else 0
+		if sq > best:
+			best = sq
+			out["last"] = String(k)
+	var sl: Dictionary = storyline_of(String(out["last"])) if out["last"] != "" else {}
+	if sl.is_empty():
+		for s in storylines():
+			if bool(s.get("start", false)):
+				sl = s
+				break
+	out["line"] = String(sl.get("title", ""))
+	var t := int(FileAccess.get_modified_time(slot_file(n)))
+	var md := slot_dir(n) + "missions/"
+	var da := DirAccess.open(md)
+	if da != null:
+		for f in da.get_files():
+			t = maxi(t, int(FileAccess.get_modified_time(md + f)))
+	out["played"] = t
+	return out
+
+
+static func _write_json(path: String, p: Dictionary) -> void:
+	DirAccess.make_dir_recursive_absolute(path.get_base_dir())
+	var f := FileAccess.open(path, FileAccess.WRITE)
+	if f:
+		f.store_string(JSON.stringify(p, "\t"))
+
+
 # ------------------------------------------------------------------ progress
 
 static func progress() -> Dictionary:
@@ -569,9 +723,7 @@ static func progress() -> Dictionary:
 
 
 static func save_progress(p: Dictionary) -> void:
-	var f := FileAccess.open(PROGRESS, FileAccess.WRITE)
-	if f:
-		f.store_string(JSON.stringify(p, "\t"))
+	_write_json(PROGRESS, p)
 
 
 ## Open to play: the first mission of an open storyline, any mission a finished one led to, any mission already

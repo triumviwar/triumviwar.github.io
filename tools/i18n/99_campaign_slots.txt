@@ -1,0 +1,51 @@
+# campaign-slots (2026-12-12): several campaigns side by side, each with its own progress, IRONMAN and saves (the owner:
+# "you can't turn the Ironman off when you select it on, maybe we need a saving system for the campaign so we can have
+# multiple campaigns up")
+
+> CAMPAIGNS
+pt CAMPANHAS
+es CAMPAÑAS
+
+> Each campaign keeps its own story, choices, IRONMAN and saves. Pick one to go on, or start a new one in an empty slot.
+pt Cada campanha guarda a sua própria história, escolhas, MODO DE FERRO e jogos salvos. Escolha uma para continuar, ou comece uma nova num espaço vazio.
+es Cada campaña guarda su propia historia, decisiones, MODO DE HIERRO y partidas guardadas. Elige una para seguir, o empieza una nueva en un hueco vacío.
+
+> WITH A FRIEND: the room plays the missions of the campaign you pick here.
+pt COM UM AMIGO: a sala joga as missões da campanha que você escolher aqui.
+es CON UN AMIGO: la sala juega las misiones de la campaña que elijas aquí.
+
+> CAMPAIGN %d
+pt CAMPANHA %d
+es CAMPAÑA %d
+
+> (last played)
+pt (a última jogada)
+es (la última jugada)
+
+> Missions won: %d
+pt Missões vencidas: %d
+es Misiones ganadas: %d
+
+> Last: %s
+pt Última: %s
+es Última: %s
+
+> Played %s
+pt Jogada em %s
+es Jugada el %s
+
+> NEW CAMPAIGN
+pt NOVA CAMPANHA
+es NUEVA CAMPAÑA
+
+> Empty slot.
+pt Espaço vazio.
+es Hueco vacío.
+
+> Delete CAMPAIGN %d? Its story, choices and mission saves are gone for good.
+pt Apagar a CAMPANHA %d? A sua história, escolhas e jogos salvos das missões se perdem para sempre.
+es ¿Borrar la CAMPAÑA %d? Su historia, decisiones y partidas guardadas de las misiones se pierden para siempre.
+
+> Chosen when this campaign began; it can't be changed. To play the other way, start another campaign.
+pt Escolhido quando esta campanha começou; não pode ser mudado. Para jogar do outro jeito, comece outra campanha.
+es Se eligió al empezar esta campaña; no se puede cambiar. Para jugar de la otra manera, empieza otra campaña.

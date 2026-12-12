@@ -892,7 +892,7 @@ static func show(main: Node) -> void:
 	scene.resized.connect(place)
 	place.call_deferred()
 	_hub_difficulty(main, list)
-	var back: Button = main._button("BACK", func() -> void: main.show_menu())
+	var back: Button = main._button("BACK", func() -> void: slots(main))      # (back to the CAMPAIGNS page: campaign-slots)
 	main._set_back(back)
 	back.custom_minimum_size = Vector2(0, 56)
 	list.add_child(back)
@@ -935,23 +935,170 @@ static func _hub_difficulty(main: Node, list: VBoxContainer) -> void:
 	_hub_ironman(main, list)
 
 
-## IRONMAN on the hub: one save that goes on where you left it, nothing to load back; asked first, and it stays on.
+## IRONMAN on the hub (campaign-slots): chosen when the campaign began and kept for its whole life, so the hub shows it
+## as a locked line, never a button (the owner 2026-12-12: "you can't turn the Ironman off when you select it on"); the
+## way to play without it is another campaign: the CAMPAIGNS page.
 static func _hub_ironman(main: Node, list: VBoxContainer) -> void:
-	if Campaign.ironman():
-		var on := UiStyle.text(Loc.t("IRONMAN: ON"), 15, UiStyle.TRIM, HORIZONTAL_ALIGNMENT_LEFT, true)
-		on.name = "HubIronman"
-		list.add_child(on)
+	var iron := Campaign.ironman()
+	var on := UiStyle.text(Loc.t("IRONMAN: ON") + "  🔒" if iron else Loc.t("IRONMAN: OFF"), 15,
+		UiStyle.TRIM if iron else UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT, true)
+	on.name = "HubIronman"
+	on.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+	list.add_child(on)
+	if iron:
 		list.add_child(_wrap(Loc.t("One save that goes on where you left it. No loading back, no checkpoints, choices stick."), 13, UiStyle.MUTED))
-		return
-	var b: Button = main._button("IRONMAN: OFF", func() -> void:
-		main.ask("Play this campaign in IRONMAN? Only where you left each mission is kept: no SAVE, no LOAD SAVE, no checkpoints, a finished mission is not played again. It can't be turned off.", "IRONMAN",
-			func() -> void:
-				Campaign.set_ironman()
-				show(main)))
-	b.name = "HubIronman"
-	b.custom_minimum_size = Vector2(0, 44 if Settings.pc() else 56)
-	b.add_theme_font_size_override("font_size", 13)
-	list.add_child(b)
+	list.add_child(_wrap(Loc.t("Chosen when this campaign began; it can't be changed. To play the other way, start another campaign."), 13, UiStyle.MUTED))
+	var cb: Button = main._button("CAMPAIGNS", func() -> void: slots(main))
+	cb.name = "HubCampaigns"
+	cb.custom_minimum_size = Vector2(0, 44 if Settings.pc() else 56)
+	cb.add_theme_font_size_override("font_size", 13)
+	list.add_child(cb)
+
+
+# ------------------------------------------------------------------ CAMPAIGN SLOTS (campaign-slots, docs/campaign_slots.md)
+
+static var _new_in := 0          # the empty slot whose NEW CAMPAIGN is asking IRONMAN ON / OFF (0 none)
+
+
+## The CAMPAIGNS page (main menu PLAY > CAMPAIGN opens on it): Campaign.SLOTS campaigns side by side, each with its own
+## progress, choices, IRONMAN and mission saves. A used slot: CONTINUE (its hub) and DELETE (asked first); an empty one:
+## NEW CAMPAIGN, which asks NORMAL or IRONMAN (IRONMAN stays for the campaign's whole life).
+static func slots(main: Node) -> void:
+	map_open = false
+	var box := _frame(main, false)
+	var top := HBoxContainer.new()
+	box.add_child(top)
+	var t := UiStyle.heading(Loc.t("CAMPAIGNS"), 36, UiStyle.TRIM)
+	t.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
+	t.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	top.add_child(t)
+	box.add_child(_wrap(Loc.t("Each campaign keeps its own story, choices, IRONMAN and saves. Pick one to go on, or start a new one in an empty slot."), 15, UiStyle.MUTED))
+	if friend:
+		box.add_child(_wrap(Loc.t("WITH A FRIEND: the room plays the missions of the campaign you pick here."), 15, UiStyle.TRIM))
+	var sc := ScrollContainer.new()
+	sc.name = "SlotList"
+	sc.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	sc.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	box.add_child(sc)
+	var grid := GridContainer.new()
+	grid.columns = 2 if Settings.pc() else 1
+	grid.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	grid.add_theme_constant_override("h_separation", 12)
+	grid.add_theme_constant_override("v_separation", 12)
+	sc.add_child(grid)
+	for n in range(1, Campaign.SLOTS + 1):
+		_slot_card(main, grid, n)
+	var back: Button = main._button("BACK", func() -> void:
+		_new_in = 0
+		main.show_menu())
+	back.name = "SlotsBack"
+	back.custom_minimum_size = Vector2(220, 52)
+	back.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+	main._set_back(back)
+	box.add_child(back)
+
+
+## A date for the slot list, in the player's own time ("2026-12-12 14:05").
+static func slot_date(t: int) -> String:
+	if t <= 0:
+		return ""
+	var d := Time.get_datetime_dict_from_unix_time(t + int(Time.get_time_zone_from_system().get("bias", 0)) * 60)
+	return "%04d-%02d-%02d %02d:%02d" % [d["year"], d["month"], d["day"], d["hour"], d["minute"]]
+
+
+static func _slot_card(main: Node, grid: GridContainer, n: int) -> void:
+	var sm := Campaign.slot_summary(n)
+	var pan := PanelContainer.new()
+	pan.name = "Slot_%d" % n
+	pan.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	var cur := bool(sm["used"]) and n == Campaign.slot
+	pan.add_theme_stylebox_override("panel", UiStyle.box(Color(0.1, 0.08, 0.06, 0.92), UiStyle.TRIM if cur else UiStyle.TRIM_DIM, 3 if cur else 2, 10, 12.0))
+	grid.add_child(pan)
+	var v := VBoxContainer.new()
+	v.add_theme_constant_override("separation", 6)
+	pan.add_child(v)
+	var head := HBoxContainer.new()
+	head.add_theme_constant_override("separation", 10)
+	v.add_child(head)
+	var name_l := UiStyle.text(Loc.t("CAMPAIGN %d") % n, 20, UiStyle.TRIM if sm["used"] else UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT, true)
+	name_l.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+	head.add_child(name_l)
+	if sm["ironman"]:
+		var il := UiStyle.text("🔒 " + Loc.t("IRONMAN"), 15, UiStyle.BAD, HORIZONTAL_ALIGNMENT_LEFT, true)
+		il.name = "SlotIronman"
+		il.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+		head.add_child(il)
+	if cur:
+		var ll := UiStyle.text(Loc.t("(last played)"), 13, UiStyle.MUTED, HORIZONTAL_ALIGNMENT_LEFT)
+		ll.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+		head.add_child(ll)
+	var btns := HBoxContainer.new()
+	btns.add_theme_constant_override("separation", 8)
+	var bh := 48 if Settings.pc() else 58
+	if sm["used"]:
+		var info := Loc.t("Missions won: %d") % int(sm["won"])
+		if String(sm["last"]) != "":
+			info += "  ·  " + Loc.t("Last: %s") % Loc.t(String(Campaign.mission(String(sm["last"])).get("title", sm["last"])))
+		var l1 := _wrap(info, 15)
+		l1.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+		v.add_child(l1)
+		var info2 := Loc.t(String(sm["line"])) + "  ·  " + Loc.t(String(Campaign.DIFF_LABEL.get(sm["difficulty"], "NORMAL")))
+		if int(sm["played"]) > 0:
+			info2 += "  ·  " + Loc.t("Played %s") % slot_date(int(sm["played"]))
+		var l2 := _wrap(info2, 13, UiStyle.MUTED)
+		l2.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+		v.add_child(l2)
+		var go: Button = main._button("CONTINUE", func() -> void:
+			_new_in = 0
+			Campaign.use_slot(n)
+			line = ""
+			show(main))
+		go.name = "SlotContinue_%d" % n
+		go.custom_minimum_size = Vector2(160, bh)
+		UiStyle.primary(go)
+		btns.add_child(go)
+		var del: Button = main._button("DELETE", func() -> void:
+			main.ask(Loc.t("Delete CAMPAIGN %d? Its story, choices and mission saves are gone for good.") % n, "DELETE",
+				func() -> void:
+					Campaign.delete_slot(n)
+					slots(main)))
+		del.name = "SlotDelete_%d" % n
+		del.custom_minimum_size = Vector2(130, bh)
+		UiStyle.danger(del)
+		btns.add_child(del)
+	elif _new_in == n:
+		v.add_child(_wrap(Loc.t("Play this campaign in IRONMAN? Only where you left each mission is kept: no SAVE, no LOAD SAVE, no checkpoints, a finished mission is not played again. It can't be turned off."), 13, UiStyle.MUTED))
+		var nb: Button = main._button("NORMAL", func() -> void: _start_new(main, n, false))
+		nb.name = "SlotNormal_%d" % n
+		nb.custom_minimum_size = Vector2(130, bh)
+		UiStyle.primary(nb)
+		btns.add_child(nb)
+		var ib: Button = main._button("IRONMAN", func() -> void: _start_new(main, n, true))
+		ib.name = "SlotIron_%d" % n
+		ib.custom_minimum_size = Vector2(130, bh)
+		btns.add_child(ib)
+		var cb: Button = main._button("CANCEL", func() -> void:
+			_new_in = 0
+			slots(main))
+		cb.name = "SlotCancel_%d" % n
+		cb.custom_minimum_size = Vector2(120, bh)
+		btns.add_child(cb)
+	else:
+		v.add_child(_wrap(Loc.t("Empty slot."), 15, UiStyle.MUTED))
+		var nw: Button = main._button("NEW CAMPAIGN", func() -> void:
+			_new_in = n
+			slots(main))
+		nw.name = "SlotNew_%d" % n
+		nw.custom_minimum_size = Vector2(200, bh)
+		btns.add_child(nw)
+	v.add_child(btns)
+
+
+static func _start_new(main: Node, n: int, iron: bool) -> void:
+	_new_in = 0
+	Campaign.new_campaign(n, iron)
+	line = ""
+	show(main)
 
 
 ## A hub as the story has left it (clockwork-prologue-build): "after": {mission id: {"title", "about", "still",

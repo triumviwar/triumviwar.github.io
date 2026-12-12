@@ -655,7 +655,7 @@ func _menu_button(id: String, save: Dictionary, pc: bool) -> Button:
 		"camp_host":
 			b = _button("HOST WITH A FRIEND", func() -> void:
 				CampaignMenu.friend = true
-				show_campaign())
+				show_campaign_slots())
 		"camp_join":
 			b = _button("JOIN A FRIEND", func() -> void: show_online())
 		"ww_online":
@@ -665,7 +665,7 @@ func _menu_button(id: String, save: Dictionary, pc: bool) -> Button:
 		"campaign":
 			b = _button("PLAY ALONE", func() -> void:
 				CampaignMenu.friend = false
-				show_campaign())
+				show_campaign_slots())
 		"skirmish":
 			b = _button("SKIRMISH", func() -> void: show_skirmish())
 			b.set_meta("fs", 24 if pc else 26)
@@ -1089,6 +1089,12 @@ func _on_web_back(_args: Array) -> void:
 ## CAMPAIGN: the storyline's hub, its war table, briefings (scripts/campaign/campaign_menu.gd).
 func show_campaign() -> void:
 	CampaignMenu.show(self)
+
+
+## PLAY > CAMPAIGN (alone or with a friend) opens on the CAMPAIGNS page: the campaign slots (campaign-slots,
+## docs/campaign_slots.md); CONTINUE on a slot goes to its hub (show_campaign).
+func show_campaign_slots() -> void:
+	CampaignMenu.slots(self)
 
 
 ## TUTORIAL: the lessons (scripts/campaign/tutorial_menu.gd; docs/tutorial.md).

@@ -153,7 +153,9 @@ func _draw_entry() -> void:
 	# tournaments are hosted from their own pages: two links here so a player looking for them finds them)
 	var also := HBoxContainer.new()
 	also.add_theme_constant_override("separation", 10)
-	var camp: Button = main._button("CAMPAIGN WITH A FRIEND ›", func() -> void: main.show_campaign())
+	var camp: Button = main._button("CAMPAIGN WITH A FRIEND ›", func() -> void:
+		CampaignMenu.friend = true      # (the campaign slots first: the room plays the missions of the slot picked)
+		main.show_campaign_slots())
 	camp.tooltip_text = Loc.t("Co-op or versus: pick a mission, then CO-OP or VERSUS on its card.")
 	var tour: Button = main._button("ONLINE TOURNAMENT ›", func() -> void: TournamentPage.show_home(main))
 	for b: Button in [camp, tour]:
