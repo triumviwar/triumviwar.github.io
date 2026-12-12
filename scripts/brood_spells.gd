@@ -262,6 +262,8 @@ static func tick_acid(g: Game, z: Dictionary, delta: float) -> void:
 ## A frightened unit falls back, a gale carries a flyer, a called Raptor withers. True: its tick is used up.
 static func unit_tick(u: Unit, delta: float) -> bool:
 	var g := u.game
+	if u.nb.has("fzb") and FrenzyLook.bite_tick(u, delta):
+		return true              # (FRENZY: it bites its prey where it stands, frenzy-look)
 	if u.nb.has("eat"):
 		if g.clock < float(u.nb["eat"]):
 			u.velocity = Vector2.ZERO
@@ -676,24 +678,31 @@ static func frenzy(g: Game, u: Unit, prey: Unit = null) -> void:
 		prey = frenzy_prey(g, u)
 	if prey == null:
 		return
+	# (frenzy-look: it bites first: it turns to the prey, the bite strip plays, the prey is pulled in; the jaws close
+	# FrenzyLook.CRUNCH s later and frenzy_eat eats it and starts the frenzy)
+	FrenzyLook.start_bite(g, u, prey)
+	_spent(g, u, "frenzy")
+
+
+## The jaws close (FrenzyLook.bite_tick): the prey is gone and the frenzy starts.
+static func frenzy_eat(g: Game, u: Unit, prey: Unit) -> void:
 	var hp := prey.hp
 	var f := frenzy_of(hp, u.max_hp)
 	var on := frenzied(u)
 	u.nb["fz_s"] = maxf(float(f[0]), float(u.nb.get("fz_s", 1.0)) if on else 1.0)
 	u.nb["fz_d"] = maxf(float(f[1]), float(u.nb.get("fz_d", 1.0)) if on else 1.0)
 	u.nb["fz_t"] = maxf(g.clock + float(f[2]), float(u.nb.get("fz_t", 0.0)))
+	u.nb["fz0"] = g.clock         # (the burst, and the over-head ring's full length)
 	u.facing = (prey.position - u.position).normalized() if prey.position.distance_to(u.position) > 1.0 else u.facing
 	var at := prey.position
 	g.consume_unit(prey)            # (eaten whole: no body, no loss to the enemy's count)
 	_note(u.team, "prey", 1.0)
 	_note(u.team, "prey_hp", hp)
+	FrenzyLook.crunch_fx(g, u, at)
 	if (u.visible or u.team == g.human) and g.view_rect.has_point(at):
-		g.spawn_effect("acid_splash", at, 0.9).modulate = Color(0.9, 0.2, 0.15, 0.85)
 		g.float_text(u.position + Vector2(0, -44), "FRENZY!", Color(1.0, 0.35, 0.25))
-	Sfx.play_any(["combat/brute_attack", "bite", "roar"], at, -1.0)
 	if g.mlog:
 		g.mlog.add("%s's Tyrant Challenger ate a %s: FRENZY +%d%% speed, +%d%% damage for %d s" % [g.mlog.who(u.team), String(prey.d["name"]), int(round((float(f[0]) - 1.0) * 100.0)), int(round((float(f[1]) - 1.0) * 100.0)), int(f[2])])
-	_spent(g, u, "frenzy")
 
 
 static func frenzied(u: Unit) -> bool:
@@ -709,15 +718,6 @@ static func frenzy_dmg(u: Unit) -> float:
 	return float(u.nb["fz_d"]) if frenzied(u) else 1.0
 
 
-## The look (Unit._animate): a red pulse while the frenzy lasts, white again after.
+## The look (Unit._animate): the red eye, the glow, the bite and the prey being eaten (scripts/frenzy_look.gd).
 static func frenzy_look(u: Unit) -> void:
-	if u.sprite == null:
-		return
-	if frenzied(u) and not u.dead:
-		var k := 0.5 + 0.5 * sin(u.game.clock * 9.0)
-		u.sprite.self_modulate = Color(1.35, 0.75, 0.65).lerp(Color(1.6, 0.55, 0.45), k)
-	else:
-		u.sprite.self_modulate = Color.WHITE
-		u.nb.erase("fz_t")
-		u.nb.erase("fz_s")
-		u.nb.erase("fz_d")
+	FrenzyLook.look(u)
