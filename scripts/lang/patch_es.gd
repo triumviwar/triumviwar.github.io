@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.494": ["Diez pinturas de la campaña son ahora óleos terminados en lugar de bocetos: las barcazas del gremio y la noche en el río, el largo camino por las aldeas del bosque, el horno de Fürth, la Porta Pia y el Padre Ferrer en el puente. Greta Lanz tiene su propio retrato."],
 	"0.38.493": ["El Señor Tirano se ha redibujado encorvado sobre dos patas, con escamas verde oliva y una gran cresta roja, en sus pasos, mordiscos, muerte y al enraizarse en su nido."],
 	"0.38.492": ["Nuevos retratos de tarjeta para el Escupidor, el Retador Venenoso y el Señor Venenoso con su nuevo aspecto: cabezas y capuchas rojas en el color de tu equipo con gargantas verde veneno."],
 	"0.38.491": ["El Señor Venenoso se ha redibujado erguido, el más grande de la línea del Escupidor, con una capucha enorme, cuerpo rojo en el color de tu equipo y detalles verde veneno, al caminar, escupir, morir y enraizar."],

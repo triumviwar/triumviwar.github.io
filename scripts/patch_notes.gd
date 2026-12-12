@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.494", "items": [
+		"Ten campaign paintings are now finished oil paintings instead of sketches: the guild's barges and the night on the river, the long way down past the forest villages, the furnace at Fürth, the Porta Pia, and Father Ferrer on the bridge. Greta Lanz has her own portrait.",
+	]},
 	{"v": "0.38.493", "items": [
 		"The Tyrant Sire is redrawn hunched on two legs, with olive scales and a big red crest, in its walks, bites, death and rooting on its nest.",
 	]},

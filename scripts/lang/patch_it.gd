@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.494": ["Dieci dipinti della campagna sono ora oli finiti invece di bozzetti: le chiatte della gilda e la notte sul fiume, la lunga strada tra i villaggi della foresta, la fornace di Fürth, Porta Pia e Padre Ferrer sul ponte. Greta Lanz ha il suo ritratto."],
 	"0.38.493": ["Il Sire Tiranno è ridisegnato curvo su due zampe, con squame verde oliva e una grande cresta rossa, nelle camminate, nei morsi, nella morte e nel radicarsi sul nido."],
 	"0.38.492": ["Nuovi ritratti di scheda per lo Sputatore, lo Sfidante Velenoso e il Sire Velenoso nel nuovo aspetto: teste e collari rossi nel colore della tua squadra con gola verde veleno."],
 	"0.38.491": ["Il Sire Velenoso è ridisegnato in piedi, il più grande della linea degli Sputatori, con un enorme collare, corpo rosso nel colore della tua squadra e dettagli verde veleno, mentre cammina, sputa, muore e mette radici."],

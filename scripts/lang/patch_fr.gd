@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.494": ["Dix tableaux de la campagne sont désormais des huiles achevées au lieu d'esquisses : les péniches de la guilde et la nuit sur le fleuve, le long chemin par les villages de la forêt, le fourneau de Fürth, la Porta Pia et le Père Ferrer sur le pont. Greta Lanz a son propre portrait."],
 	"0.38.493": ["Le Géniteur tyran est redessiné voûté sur deux pattes, écailles olive et grande crête rouge, dans ses marches, morsures, mort et enracinement sur son nid."],
 	"0.38.492": ["Nouveaux portraits de carte pour le Cracheur, le Challenger Venimeux et le Sire Venimeux dans leur nouveau look : têtes et collerettes rouges à la couleur de votre équipe, gorges vert venin."],
 	"0.38.491": ["Le Sire Venimeux est redessiné debout, le plus grand de la lignée des Cracheurs, avec une immense collerette, un corps rouge à la couleur de votre équipe et des détails vert venin, pour la marche, le crachat, la mort et l'enracinement."],

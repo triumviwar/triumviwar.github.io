@@ -12,7 +12,7 @@ strip of the same animation to keep the design).
 1. DONE 2026-12-12 (ChatGPT, art/redraws/grub_walk_se_chatgpt.png). **Grub walk, south-east** (`assets/units/grub/walk_se.png`, 6 frames of 42 x 29): the legs hardly move, so it
    slides rather than walks; and the head is too wide in this view (wider than in walk_s / walk_e). Redraw with a
    clear leg cycle (the legs on each side stepping in turn) and the head as narrow as in the other views.
-2. **Tyrant Challenger walk, south-east** (`assets/units/tyrant_challenger/walk_se.png`, 6 frames of 88 x 64): the
+2. DONE 0.38.484 (the whole Tyrant Challenger redrawn hunched, all 20 strips). **Tyrant Challenger walk, south-east** (`assets/units/tyrant_challenger/walk_se.png`, 6 frames of 88 x 64): the
    legs are hallucinated (extra or merged toes and shins that change from frame to frame). Redraw with two clean
    legs in a run cycle, the same body, crest and colours as the strip.
 3. DONE 2026-12-12 BY HAND (ChatGPT kept inventing a simpler machine; the spare resting arm was erased from frames 2-5 in code; attack_l_se is the same strip, as before). **Pendulum attack, south-east** (`assets/units/pendulum/attack_r_se.png` and `attack_l_se.png`, 6 frames of
@@ -100,14 +100,14 @@ written with each mission's build doc; this is the list so none is forgotten:
 - A02b The Refugee Road: BUILT with stand-ins (campaign/stills/a02b_01..05.jpg); the five prompts are in
   docs/campaign_a02b_refugee_road_build.md "Stills" (the camps, a copy, the road, the line, the barges).
 - A03b The Smugglers' River: Valadares in a smugglers' canoe under the plateau's back face, by night. BUILT with stand-ins (campaign/stills/a03b_01..05.jpg); the five prompts are in docs/campaign_a03b_smugglers_build.md "Stills".
-- A04b The Barge Workshops: the guild's barges moored at Bamberg, workshops on the decks; Ferrer stepping aboard.
-- A05b The Long Way Down: the cage carts on a forest track round the mountain, a village watching.
+- A04b The Barge Workshops: PAINTED 2026-12-12 (ChatGPT, all five a04b_01..05 from docs/campaign_a04b_build.md, art/campaign/stills/a04b_0N.png; and Greta Lanz's portrait, campaign/portraits/greta.png).
+- A05b The Long Way Down: PAINTED 2026-12-12 (a05b_01 THE VILLAGE, a05b_02 THE FORD, from docs/campaign_a05b_long_way_build.md).
 - A06b The Paris Pulpits: BUILT (act1-a06b_pulpits); three stills a06b_01 THE CATECHISMS, a06b_02 THE PULPIT, a06b_03 THE
   WALKOUT, prompts in docs/campaign_a06b_pulpits_build.md "Stills" (stand-ins in campaign/stills/ now).
-- A07b The Porta Pia: Clockwork machines pouring through the Porta Pia, fire on the walls.
+- A07b The Porta Pia: PAINTED 2026-12-12 (a07b_01 THE FURNACE AT FÜRTH, a07b_02 THE PORTA PIA, a07b_03 FATHER FERRER ON THE BRIDGE, from docs/campaign_a07b_porta_pia_build.md).
 - The four new choices' stills: Lyon's presses burning OR stacked with catechisms; the Fürth river line OR the barges
   leaving; the convoy's night camp; Rome's two bridges at night.
-- Ferrer's martyrdom at the bridge (confirmed 2026-12-10), and a later still of his grave / church in Brazil (Act 2).
+- Ferrer's martyrdom at the bridge (confirmed 2026-12-10; PAINTED 2026-12-12 as a07b_03), and a later still of his grave / church in Brazil (Act 2).
 
 ## The Spitter line's colours (owner 2026-12-11)
 The owner: "the Spitter and the Venom Challenger both need their colour scheme swapped: the body has to have a MAJORITY of

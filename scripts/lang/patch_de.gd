@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.494": ["Zehn Kampagnenbilder sind jetzt fertige Ölgemälde statt Skizzen: die Lastkähne der Gilde und die Nacht am Fluss, der lange Weg durch die Walddörfer, der Ofen in Fürth, die Porta Pia und Pater Ferrer auf der Brücke. Greta Lanz hat ihr eigenes Porträt."],
 	"0.38.493": ["Der Tyrannenvater ist neu gezeichnet: gebückt auf zwei Beinen, mit olivgrünen Schuppen und großem rotem Kamm, beim Gehen, Beißen, Sterben und Verwurzeln auf seinem Nest."],
 	"0.38.492": ["Neue Kartenporträts für den Speier, den Giftherausforderer und den Giftvater im neuen Aussehen: rote Köpfe und Halskrausen in deiner Teamfarbe mit giftgrüner Kehle."],
 	"0.38.491": ["Der Giftvater ist aufrecht neu gezeichnet, der größte der Speier-Linie, mit riesiger Halskrause, rotem Körper in deiner Teamfarbe und giftgrünen Details, beim Laufen, Spucken, Sterben und Verwurzeln."],
