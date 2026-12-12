@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.477": ["Hinter den Kulissen: die Grafikliste ergänzt unterschiedliche Körperformen für die Beißer und Speier der Brut."],
 	"0.38.476": ["Hinter den Kulissen: die Grafikliste für die neuen Farben von Speier und Gift-Herausforderer."],
 	"0.38.475": ["Ein Gebäude hinter einem höheren scheint wie Einheiten als Silhouette in der Farbe seiner Seite durch, und ein Klick darauf wählt es aus."],
 	"0.38.474": ["Der Gang des Tyrannen-Herausforderers nach Osten und Westen ist nicht mehr kleiner als seine anderen Ansichten."],

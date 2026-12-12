@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.477": ["Bastidores: a lista de arte acrescenta formas de corpo distintas para os mordedores e cuspidores da Ninhada."],
 	"0.38.476": ["Bastidores: a lista de arte para as novas cores do Cuspidor e do Desafiante Venenoso."],
 	"0.38.475": ["Um prédio escondido atrás de outro mais alto aparece como silhueta na cor do seu lado, como as unidades, e um clique nele o seleciona."],
 	"0.38.474": ["A caminhada do Desafiante Tirano virado para leste e oeste não é mais menor que as outras direções."],

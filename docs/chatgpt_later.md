@@ -126,6 +126,14 @@ and crests, so in a crowd only the size and pose tell them apart. Proposed readi
   is the key, so test blue, purple, yellow, green and red teams: a GREEN team's Spitter must still show its venom green
   details, so the details may need to be a yellow-green or a glow that differs from the green team colour). Also keep
   them distinct from the Storm line (flyers) and the Brute. Pick the scheme with the owner before drawing.
+- SHAPES TOO (owner 2026-12-12: "maybe we also need to make the silhouettes more distinct"): colour alone fails for
+  colour-blind players, in fog and at a glance, so each line also needs its own outline, readable as a black shape at
+  game size. Proposed: THE BITERS low and long, head forward, sickle claws, a straight tail, a crest of spikes (a dart
+  shape); THE SPITTERS upright, a longer neck held high, an open neck FRILL (a fan behind the head) and a puffed throat
+  sac, a shorter body (a "Y" or umbrella shape). The Challengers keep their young form's shape but bigger and heavier
+  (the Venom Challenger with a larger frill and two crests, the Tyrant Challenger stockier, a bigger head), so the line
+  reads before the size. Test it with a black-silhouette contact sheet of every Brood unit at game size (and at the
+  zoomed-out view) before drawing; the owner picks.
 - How to draw it: the team key must stay PURE BRIGHT RED (255, 0, 0 family) in the drawings, so ask ChatGPT for the body
   majority in PURE BRIGHT RED and the details in venom green; the game swaps the red for the team colour.
 WHAT TO REDRAW (one request per strip, references at most 3: the unit's current strip + its fixed sibling's posture):

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.477": ["Entre bastidores: la lista de arte añade formas de cuerpo distintas para los mordedores y escupidores de la Prole."],
 	"0.38.476": ["Entre bastidores: la lista de arte para los nuevos colores del Escupidor y del Retador Venenoso."],
 	"0.38.475": ["Un edificio oculto tras otro más alto se ve como silueta en el color de su bando, como las unidades, y un clic en él lo selecciona."],
 	"0.38.474": ["La caminata del Retador Tirano mirando al este y al oeste ya no es más pequeña que sus otras vistas."],
