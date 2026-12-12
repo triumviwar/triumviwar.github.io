@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.486": ["Le Cracheur est redessiné debout, avec une grande collerette comme celle du Sire Venimeux, un corps rouge à la couleur de votre équipe et un vert venin vif sur la gorge, la collerette et la queue, dans toutes les animations et vues."],
 	"0.38.485": ["Le Challenger Tyran a désormais sa propre animation de repas quand la FRÉNÉSIE lui fait dévorer une créature : il baisse la tête, mord, soulève la proie et l'avale."],
 	"0.38.484": ["Le Challenger Tyran est redessiné voûté et bas comme les autres mordeurs, dans toutes les vues et animations, et ne ressemble plus à un cracheur."],
 	"0.38.483": ["Le Prologue est plus facile au départ : une deuxième caserne, plus d'ouvriers, et les rebelles frappent les bâtiments comme avant. Marqueurs de mission peints sur la carte de laiton de l'Horloger et la carte du Naturaliste ; le coup sud-est du Pendule montre deux bras."],

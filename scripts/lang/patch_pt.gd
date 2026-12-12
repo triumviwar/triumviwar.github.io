@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.486": ["O Cuspidor foi redesenhado em pé, com um capuz grande como o do Senhor Venenoso, corpo vermelho na cor da sua equipe e verde venenoso vivo na garganta, no capuz e na cauda, em todas as animações e direções."],
 	"0.38.485": ["O Desafiante Tirano agora tem sua própria animação de comer quando o FRENESI o faz devorar uma criatura: abaixa a cabeça, morde, levanta a presa e a engole."],
 	"0.38.484": ["O Desafiante Tirano foi redesenhado curvado e baixo como os outros mordedores, em todas as direções e animações, para não parecer mais um cuspidor."],
 	"0.38.483": ["O Prólogo está mais fácil no começo: um segundo Quartel, mais Trabalhadores, e os rebeldes atingem prédios como antes. Marcadores pintados no mapa de latão do Relojoeiro e no mapa do Naturalista; o golpe sudeste do Pêndulo mostra dois braços."],

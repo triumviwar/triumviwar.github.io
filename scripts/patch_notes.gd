@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.486", "items": [
+		"The Spitter is redrawn standing upright, with a big hood like the Venom Sire's, a red body in your team colour and bright venom green on its throat, hood and tail, in every animation and view.",
+	]},
 	{"v": "0.38.485", "items": [
 		"The Tyrant Challenger now has its own eating animation when FRENZY makes it devour a creature: it lowers its head, bites, lifts the prey and gulps it down.",
 	]},

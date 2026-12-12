@@ -1,6 +1,6 @@
 # Triumviwar
 
-**Play in your browser (version 0.38.485): https://triumviwar.github.io/**
+**Play in your browser (version 0.38.486): https://triumviwar.github.io/**
 
 Windows: [Triumviwar_windows.zip](https://triumviwar.github.io/Triumviwar_windows.zip) (unzip and run Triumviwar.exe; if Windows warns you, click More info, then Run anyway). Android: [Triumviwar.apk](https://triumviwar.github.io/Triumviwar.apk) (install over the old one to update). Both are rebuilt on every update.
 

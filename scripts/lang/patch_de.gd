@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.486": ["Der Speier ist neu gezeichnet, aufrecht stehend, mit einer großen Halskrause wie der Giftvater, einem roten Körper in deiner Teamfarbe und leuchtendem Giftgrün an Kehle, Krause und Schwanz, in allen Animationen und Ansichten."],
 	"0.38.485": ["Der Tyrannen-Herausforderer hat jetzt eine eigene Fressanimation, wenn RASEREI ihn ein Wesen verschlingen lässt: Er senkt den Kopf, beißt zu, hebt die Beute hoch und schlingt sie hinunter."],
 	"0.38.484": ["Der Tyrannen-Herausforderer ist jetzt geduckt und niedrig wie die anderen Beißer gezeichnet, in allen Ansichten und Animationen, und sieht nicht mehr wie ein Spucker aus."],
 	"0.38.483": ["Der Prolog ist am Anfang leichter: eine zweite Kaserne, mehr Arbeiter, und die Rebellen treffen Gebäude wieder so hart wie früher. Gemalte Missionsmarken auf der Messingkarte des Uhrmachers und der Karte des Naturforschers; der Südost-Hieb des Pendels zeigt zwei Arme."],

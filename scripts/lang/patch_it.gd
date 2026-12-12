@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.486": ["Lo Sputatore è ridisegnato in piedi, con un grande collare come quello del Sire Velenoso, corpo rosso nel colore della tua squadra e verde veleno brillante su gola, collare e coda, in tutte le animazioni e visuali."],
 	"0.38.485": ["Lo Sfidante Tiranno ha ora una sua animazione del pasto quando la FRENESIA gli fa divorare una creatura: abbassa la testa, morde, solleva la preda e la inghiotte."],
 	"0.38.484": ["Lo Sfidante Tiranno è ridisegnato curvo e basso come gli altri morsicatori, in ogni vista e animazione, e non sembra più uno sputatore."],
 	"0.38.483": ["Il Prologo è più facile all'inizio: una seconda caserma, più lavoratori, e i ribelli colpiscono gli edifici come prima. Segnalini dipinti sulla mappa d'ottone dell'Orologiaio e sulla carta del Naturalista; il fendente sud-est del Pendolo mostra due braccia."],
