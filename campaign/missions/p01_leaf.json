@@ -306,11 +306,26 @@
 		{
 			"team": "governor",
 			"kind": "labourer",
-			"count": 4,
+			"count": 6,
 			"at": [
 				14,
 				47
 			]
+		},
+		{
+			"team": "governor",
+			"kind": "labourer",
+			"count": 2,
+			"at": [
+				14,
+				47
+			],
+			"if": {
+				"difficulty": [
+					"easy",
+					"normal"
+				]
+			}
 		},
 		{
 			"team": "governor",
@@ -441,6 +456,15 @@
 				16,
 				44
 			]
+		},
+		{
+			"team": "governor",
+			"kind": "barracks",
+			"at": [
+				3,
+				45
+			],
+			"tag": "barracks2"
 		},
 		{
 			"team": "governor",
@@ -3197,5 +3221,6 @@
 	"heroes": [
 		"fairleigh",
 		"tomasz"
-	]
+	],
+	"building_hit": 1.0
 }
