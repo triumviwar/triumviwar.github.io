@@ -97,9 +97,9 @@ Oil-painting stills in the campaign's style (the existing ones in campaign/still
 written with each mission's build doc; this is the list so none is forgotten:
 - A01b The Marseille Docks: the port at night, crates of muskets landed under a tarp; Tomasz on the quay.
   BUILT (act1-a01b_marseille): four stand-ins a01b_01..04, the prompts in docs/campaign_a01b_marseille_build.md "Stills". PAINTED 2026-12-12 (ChatGPT, all four).
-- A02b The Refugee Road: a02b_01 PAINTED 2026-12-12; 02..05 still stand-ins (campaign/stills/a02b_01..05.jpg); the five prompts are in
+- A02b The Refugee Road: all five PAINTED 2026-12-12 (campaign/stills/a02b_01..05.jpg); the five prompts are in
   docs/campaign_a02b_refugee_road_build.md "Stills" (the camps, a copy, the road, the line, the barges).
-- A03b The Smugglers' River: Valadares in a smugglers' canoe under the plateau's back face, by night. BUILT with stand-ins (campaign/stills/a03b_01..05.jpg); the five prompts are in docs/campaign_a03b_smugglers_build.md "Stills".
+- A03b The Smugglers' River: all five PAINTED 2026-12-12 (campaign/stills/a03b_01..05.jpg); the five prompts are in docs/campaign_a03b_smugglers_build.md "Stills".
 - A04b The Barge Workshops: PAINTED 2026-12-12 (ChatGPT, all five a04b_01..05 from docs/campaign_a04b_build.md, art/campaign/stills/a04b_0N.png; and Greta Lanz's portrait, campaign/portraits/greta.png).
 - A05b The Long Way Down: PAINTED 2026-12-12 (a05b_01 THE VILLAGE, a05b_02 THE FORD, from docs/campaign_a05b_long_way_build.md).
 - A06b The Paris Pulpits: BUILT (act1-a06b_pulpits); three stills a06b_01 THE CATECHISMS, a06b_02 THE PULPIT, a06b_03 THE

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.496": ["Otras nueve pinturas de la campaña son óleos terminados: el camino de los refugiados en el bosque (la torre de reloj torcida que se copia, la columna en marcha, la línea de terraplén y las barcazas de noche) y Valadares con los contrabandistas en el camino secreto a la meseta (el río de noche, la escalada por la grieta, el centinela dormido, el mapa a la luz del farol y el bote al amanecer)."],
 	"0.38.495": ["Otras nueve pinturas de la campaña son óleos terminados: el joven Padre Tomasz en el puerto de Marsella, las cajas de mosquetes, la huida por el espigón y la imprenta en llamas en Lyon, sus catecismos, su sermón en la Place Royale y la retirada en París, y el campamento de invierno de los refugiados en el bosque."],
 	"0.38.494": ["Diez pinturas de la campaña son ahora óleos terminados en lugar de bocetos: las barcazas del gremio y la noche en el río, el largo camino por las aldeas del bosque, el horno de Fürth, la Porta Pia y el Padre Ferrer en el puente. Greta Lanz tiene su propio retrato."],
 	"0.38.493": ["El Señor Tirano se ha redibujado encorvado sobre dos patas, con escamas verde oliva y una gran cresta roja, en sus pasos, mordiscos, muerte y al enraizarse en su nido."],

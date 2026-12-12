@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.496", "items": [
+		"Nine more campaign paintings are finished oil paintings: the refugee road in the forest (the crooked clock tower that copies itself, the column on the march, the earthwork line and the barges at night) and Valadares and the smugglers on the hidden way up the plateau (the river by night, the chimney climb, the sleeping sentry, the map by lantern and the boat at dawn).",
+	]},
 	{"v": "0.38.495", "items": [
 		"Nine more campaign paintings are finished oil paintings: young Father Tomasz at the Marseille docks, the crates of muskets, the flight along the mole and the burning press house in Lyon, his catechisms, his sermon in the Place Royale and the walkout in Paris, and the refugees' winter camp in the forest.",
 	]},

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.496": ["Altri nove dipinti della campagna sono oli finiti: la strada dei profughi nella foresta (la torre dell'orologio storta che si copia, la colonna in marcia, la linea di terrapieno e le chiatte di notte) e Valadares con i contrabbandieri sul sentiero segreto verso l'altopiano (il fiume di notte, la scalata nel camino, la sentinella addormentata, la mappa alla lanterna e la barca all'alba)."],
 	"0.38.495": ["Altri nove dipinti della campagna sono oli finiti: il giovane Padre Tomasz al porto di Marsiglia, le casse di moschetti, la fuga sul molo e la stamperia in fiamme a Lione, i suoi catechismi, la sua predica in Place Royale e la resa a Parigi, e l'accampamento invernale dei profughi nella foresta."],
 	"0.38.494": ["Dieci dipinti della campagna sono ora oli finiti invece di bozzetti: le chiatte della gilda e la notte sul fiume, la lunga strada tra i villaggi della foresta, la fornace di Fürth, Porta Pia e Padre Ferrer sul ponte. Greta Lanz ha il suo ritratto."],
 	"0.38.493": ["Il Sire Tiranno è ridisegnato curvo su due zampe, con squame verde oliva e una grande cresta rossa, nelle camminate, nei morsi, nella morte e nel radicarsi sul nido."],

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.496": ["Neun weitere Kampagnenbilder sind fertige Ölgemälde: die Flüchtlingsstraße im Wald (der schiefe Uhrturm, der sich selbst kopiert, die Kolonne auf dem Marsch, die Erdwalllinie und die Kähne bei Nacht) und Valadares mit den Schmugglern auf dem geheimen Weg aufs Plateau (der Fluss bei Nacht, der Kamin, der schlafende Wächter, die Karte im Laternenschein und das Boot im Morgengrauen)."],
 	"0.38.495": ["Neun weitere Kampagnenbilder sind fertige Ölgemälde: der junge Pater Tomasz im Hafen von Marseille, die Musketenkisten, die Flucht über die Mole und die brennende Druckerei in Lyon, seine Katechismen, seine Predigt auf der Place Royale und der Auszug in Paris sowie das Winterlager der Flüchtlinge im Wald."],
 	"0.38.494": ["Zehn Kampagnenbilder sind jetzt fertige Ölgemälde statt Skizzen: die Lastkähne der Gilde und die Nacht am Fluss, der lange Weg durch die Walddörfer, der Ofen in Fürth, die Porta Pia und Pater Ferrer auf der Brücke. Greta Lanz hat ihr eigenes Porträt."],
 	"0.38.493": ["Der Tyrannenvater ist neu gezeichnet: gebückt auf zwei Beinen, mit olivgrünen Schuppen und großem rotem Kamm, beim Gehen, Beißen, Sterben und Verwurzeln auf seinem Nest."],
