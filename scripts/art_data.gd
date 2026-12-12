@@ -1260,6 +1260,11 @@ const BASE_UNITS := {
 		"walk_se": 6,
 	}},
 	"tyrant_challenger": {"cell": Vector2i(88, 64), "anchor": Vector2(44, 60), "frames": {
+		"eat_e": 6,
+		"eat_n": 6,
+		"eat_ne": 6,
+		"eat_s": 6,
+		"eat_se": 6,
 		"attack_e": 6,
 		"attack_n": 6,
 		"attack_ne": 6,

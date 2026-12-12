@@ -7335,7 +7335,7 @@ func _anim_name() -> String:
 	if work == "reins" and REINS_POSE.has(kind):
 		return _anim_or(String(REINS_POSE[kind][0]), "idle")      # (reaching for the bridle: a held frame, in _animate)
 	if _k_fac == "brood" and nb.has("fzb") and FrenzyLook.biting(self):
-		return "attack"       # (FRENZY's bite: frenzy-look)
+		return "eat" if ArtData.UNITS[art]["frames"].has("eat_s") else "attack"       # (FRENZY's bite: its eating strip, frenzy-look)
 	var moving := velocity.length() > 10.0
 	if _k_nb:
 		return BroodNew.anim(self, moving)
@@ -7793,7 +7793,7 @@ func _animate(delta: float) -> void:
 			# draw, aim, fire, lower: over the aim and the shot (Defs.PISTOL)
 			fps = float(n) / (float(Defs.PISTOL["aim"]) + 0.35)
 			loop = false
-		"aim", "fire", "aimup", "fireup", "thrust", "brace", "attack", "melee", "attack_up", "bomb", "attack_r", "attack_l", "attack_hi_r", "attack_hi_l":
+		"aim", "fire", "aimup", "fireup", "thrust", "brace", "attack", "melee", "attack_up", "bomb", "attack_r", "attack_l", "attack_hi_r", "attack_hi_l", "eat":
 			fps = 9.0
 			loop = false
 		"harvest":
@@ -8201,7 +8201,7 @@ static func own_west(art_frames: Dictionary, a: String, dr: String) -> String:
 const _FPS_POSES := {"idle": 1, "idle_carry": 1, "guard": 1, "death": 1, "death_cocoon": 1, "gdeath": 1, "death_keg": 1,
 	"gidle": 1, "gattack": 1, "land": 1, "idle_keg": 1, "wrap": 1, "idle_cocoon": 1, "graze": 1, "pistol": 1, "aim": 1,
 	"fire": 1, "aimup": 1, "fireup": 1, "thrust": 1, "brace": 1, "attack": 1, "melee": 1, "attack_up": 1, "bomb": 1,
-	"attack_r": 1, "attack_l": 1, "attack_hi_r": 1, "attack_hi_l": 1, "harvest": 1, "rooted": 1, "breath": 1, "morph": 1, "leap": 1, "charge": 1, "crank": 1,
+	"attack_r": 1, "attack_l": 1, "attack_hi_r": 1, "attack_hi_l": 1, "eat": 1, "harvest": 1, "rooted": 1, "breath": 1, "morph": 1, "leap": 1, "charge": 1, "crank": 1,
 	"repair": 1, "wind": 1, "vent": 1, "sweep": 1, "block": 1, "mine": 1, "build": 1, "reload": 1, "deploy": 1,
 	"spinup": 1, "windup": 1, "braced_hit": 1, "deployed": 1, "cast": 1, "fog": 1, "tongue": 1, "bandage": 1, "mount": 1,
 	"jump": 1}

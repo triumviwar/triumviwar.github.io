@@ -67,7 +67,7 @@ func _run() -> void:
 	check(FrenzyLook.biting(tc) and not rap.dead and not BroodSpells.frenzied(tc), "[bite] FRENZY starts a bite: the Raptor still there, no frenzy yet")
 	check(BroodSpells.problem(g, tc, "frenzy") != "", "[bite] the cooldown starts with the bite")
 	await wait(0.2)
-	check(tc._anim_name() == "attack" and tc.velocity.length() < 1.0, "[bite] it stands still and plays its bite strip (%s)" % tc._anim_name())
+	check(tc._anim_name() in ["attack", "eat"] and tc.velocity.length() < 1.0, "[bite] it stands still and plays its bite strip (%s)" % tc._anim_name())
 	check(rap.nb.has("eat") and rap.position.distance_to(tc.position) < 24.0, "[bite] the prey is held and pulled in (%.0f px)" % rap.position.distance_to(tc.position))
 	check(rap.scale.x < 0.99, "[bite] and shrinks (%.2f)" % rap.scale.x)
 	check(FrenzyLook.card_line(tc).begins_with("EATING"), "[card] the card says EATING: %s" % FrenzyLook.card_line(tc))

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.485": ["O Desafiante Tirano agora tem sua própria animação de comer quando o FRENESI o faz devorar uma criatura: abaixa a cabeça, morde, levanta a presa e a engole."],
 	"0.38.484": ["O Desafiante Tirano foi redesenhado curvado e baixo como os outros mordedores, em todas as direções e animações, para não parecer mais um cuspidor."],
 	"0.38.483": ["O Prólogo está mais fácil no começo: um segundo Quartel, mais Trabalhadores, e os rebeldes atingem prédios como antes. Marcadores pintados no mapa de latão do Relojoeiro e no mapa do Naturalista; o golpe sudeste do Pêndulo mostra dois braços."],
 	"0.38.482": ["Espaços de campanha: até seis campanhas lado a lado, cada uma com seu progresso, saves e escolha de Ironman (definida no início e travada depois). Ícones pintados para as cinco novas pesquisas do Mecanismo; a caminhada sudeste da Larva redesenhada."],

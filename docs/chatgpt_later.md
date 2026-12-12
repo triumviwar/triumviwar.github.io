@@ -172,7 +172,7 @@ The Tyrant Challenger was redrawn on two legs in 0.38.466 (every strip). The sam
 - TYRANT SIRE (tyrannosaur) and VENOM SIRE (dilophosaurus): both concepts are two-legged (art/redraws/dilophosaurus_concept_chatgpt.png); their walks, idles and attacks run on all fours. Their root / rooted / lay / nest strips crouch on the ground and may be fine.
 Import like the Tyrant Challenger: tools/import_sa_strip.py with SA_BY=width at one scale for every strip of the unit (docs/art_style_inconsistency.md).
 
-## Tyrant Challenger EATING strip (frenzy-look, owner 2026-12-11: "also an animation of the Tyrant Challenger eating")
+## DONE 2026-12-12 (eat_<dir>.png, hunched, played by FRENZY's bite): Tyrant Challenger EATING strip (frenzy-look, owner 2026-12-11: "also an animation of the Tyrant Challenger eating")
 Today FRENZY's bite plays the attack strip (`attack_<dir>`, 6 frames of 88 x 64) for 0.65 s and code pulls the prey in
 and shrinks it (scripts/frenzy_look.gd). A real EATING strip would replace that bite: one request a view (S, SE, E, NE,
 N; the game mirrors SE/E/NE for the west), each standing alone.

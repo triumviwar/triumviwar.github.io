@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.485", "items": [
+		"The Tyrant Challenger now has its own eating animation when FRENZY makes it devour a creature: it lowers its head, bites, lifts the prey and gulps it down.",
+	]},
 	{"v": "0.38.484", "items": [
 		"The Tyrant Challenger is redrawn hunched and low like the other biters, in every view and animation, so it no longer looks like a spitter.",
 	]},

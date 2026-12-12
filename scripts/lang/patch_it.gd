@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.485": ["Lo Sfidante Tiranno ha ora una sua animazione del pasto quando la FRENESIA gli fa divorare una creatura: abbassa la testa, morde, solleva la preda e la inghiotte."],
 	"0.38.484": ["Lo Sfidante Tiranno è ridisegnato curvo e basso come gli altri morsicatori, in ogni vista e animazione, e non sembra più uno sputatore."],
 	"0.38.483": ["Il Prologo è più facile all'inizio: una seconda caserma, più lavoratori, e i ribelli colpiscono gli edifici come prima. Segnalini dipinti sulla mappa d'ottone dell'Orologiaio e sulla carta del Naturalista; il fendente sud-est del Pendolo mostra due braccia."],
 	"0.38.482": ["Slot di campagna: fino a sei campagne affiancate, ognuna con progressi, salvataggi e scelta Ironman propri (decisa all'inizio e poi bloccata). Icone dipinte per le cinque nuove ricerche dell'Ingranaggio; la camminata sud-est della Larva ridisegnata."],

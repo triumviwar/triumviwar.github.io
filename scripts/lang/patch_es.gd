@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.485": ["El Retador Tirano tiene ahora su propia animación de comer cuando el FRENESÍ le hace devorar a una criatura: baja la cabeza, muerde, levanta la presa y la engulle."],
 	"0.38.484": ["El Retador Tirano se ha redibujado encorvado y bajo como los demás mordedores, en todas las vistas y animaciones, para que ya no parezca un escupidor."],
 	"0.38.483": ["El Prólogo es más fácil al empezar: un segundo Cuartel, más Peones, y los rebeldes golpean los edificios como antes. Marcadores pintados en el mapa de latón del Relojero y en el mapa del Naturalista; el golpe sureste del Péndulo muestra dos brazos."],
 	"0.38.482": ["Ranuras de campaña: hasta seis campañas a la vez, cada una con su progreso, partidas guardadas y elección de Ironman (fijada al empezar y bloqueada después). Iconos pintados para las cinco nuevas investigaciones del Mecanismo; el paso sureste de la Larva redibujado."],
