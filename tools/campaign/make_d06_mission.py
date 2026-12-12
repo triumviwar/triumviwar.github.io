@@ -412,7 +412,7 @@ line("s_3", "narrator", "The Queen.", "A Rainha.", "La Reina.")
 line("l_show", "lindqvist", "Every animal on the island turned toward the big pen. I had no lure for that.",
      "Todos os animais da ilha se viraram para o curral grande. Eu não tinha engodo para aquilo.",
      "Todos los animales de la isla se volvieron hacia el corral grande. Yo no tenía señuelo para aquello.")
-line("n_fall", "narrator", "Every bred creature on the island turns to the Queen. Lay BRUTES on her card and break the palisade, then the big house.",
+line("n_fall", "narrator", "Every bred creature on the island turns to the Queen. Press BUILD on her card, lay BRUTES and break the palisade, then the big house.",
      "Todas as criaturas criadas na ilha se viram para a Rainha. Ponha BRUTAMONTES no painel dela e rompa a paliçada, depois a casa-grande.",
      "Todas las criaturas criadas en la isla se vuelven hacia la Reina. Pon BRUTOS en su panel y rompe la empalizada, luego la casa grande.", BR)
 line("l_run", "lindqvist", "Pieter! The canoes. Leave everything.", "Pieter! As canoas. Deixa tudo.", "¡Pieter! Las canoas. Déjalo todo.")

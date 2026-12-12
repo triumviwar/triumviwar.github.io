@@ -5232,7 +5232,7 @@
 		},
 		"n_fall": {
 			"who": "narrator",
-			"text": "Every bred creature on the island turns to the Queen. Lay BRUTES on her card and break the palisade, then the big house.",
+			"text": "Every bred creature on the island turns to the Queen. Press BUILD on her card, lay BRUTES and break the palisade, then the big house.",
 			"to": "brood"
 		},
 		"l_run": {

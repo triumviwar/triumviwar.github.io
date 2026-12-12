@@ -561,8 +561,11 @@ ja 巣群に建物はない。生き物だけだ。聞け、小さき者よ。
 > This is your Brood Mother, the heart of the swarm. If she dies, you lose.
 ja これがお前の巣母、群れの心臓だ。それが死ねば、お前の負けだ。
 
-> Only she lays eggs. Pick a GRUB on her card: she lays its egg at once.
-ja 卵を産めるのはそれだけだ。カードで幼虫を選べ：すぐにその卵を産む。
+> Only she lays eggs. Press BUILD (B) on her card, then pick GRUB: she lays its egg at once.
+ja 卵を産めるのはそれだけだ。カードで「建設」(B)を押し、幼虫を選べ：すぐにその卵を産む。
+
+> Only she lays eggs. Tap BUILD on her card, then pick GRUB: she lays its egg at once.
+ja 卵を産めるのはそれだけだ。カードで「建設」をタップし、幼虫を選べ：すぐにその卵を産む。
 
 > Grubs carry food from the Rootmaw to her. Food is your money: watch it on the top bar.
 ja 幼虫は根顎獣から巣母へ食料を運ぶ。食料がお前の金だ：上のバーで確かめろ。
@@ -606,8 +609,8 @@ ja 戦士には父が要る。幼虫が暴君父獣、ラプターの父にな�
 > Root him beside the Mother, inside the father range she shows.
 ja 巣母が示す父の範囲の内側、そのそばに根付かせろ。
 
-> Now select the Mother and lay a RAPTOR egg. The Sire breathes on it in his nest, and it hatches.
-ja 次は巣母を選んでラプターの卵を産め。父獣が巣でそれに息を吹きかけ、孵化する。
+> Now select the Mother, press BUILD and lay a RAPTOR egg. The Sire breathes on it in his nest, and it hatches.
+ja 次は巣母を選び、「建設」を押してラプターの卵を産め。父獣が巣でそれに息を吹きかけ、孵化する。
 
 > Rooted creatures are your buildings: they never fight. UPROOT gets one up to walk and bite.
 ja 根付いた生き物は建物だ：決して戦わない。根を抜くと立ち上がり、歩いて噛みつく。

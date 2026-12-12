@@ -460,7 +460,7 @@ line("n_church_down", "narrator", "The church of São Rafael falls with the peop
      "La iglesia de San Rafael cae con el pueblo en su atrio.")
 line("n_all_lost", "narrator", "Nobody of São Rafael is left alive.", "Não resta ninguém vivo de São Rafael.", "No queda nadie vivo de San Rafael.")
 # ---- the swarm's (the solo pick) lines: no creature speaks; the flood's narrator and the village's voices
-line("f_1", "flood", "Your Mother is rooted on the mud bank. Lay eggs on her card: Raptors by the Tyrant Sire, flyers by the Storm Sire.",
+line("f_1", "flood", "Your Mother is rooted on the mud bank. Press BUILD on her card to lay eggs: Raptors by the Tyrant Sire, flyers by the Storm Sire.",
      "A sua Mãe está enraizada no banco de lama. Ponha ovos no painel dela: Raptores pelo Sire Tirano, voadores pelo Sire da Tempestade.",
      "Tu Madre está enraizada en el banco de barro. Pon huevos en su panel: Raptores por el Señor Tirano, voladores por el Señor de la Tormenta.", SW)
 line("f_2", "flood", "The flood is your road: your creatures cross it at full pace, the men wade it slowly. The granary feeds whoever stands round it.",

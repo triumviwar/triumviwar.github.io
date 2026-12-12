@@ -223,7 +223,13 @@ func _mother_keys(g: Game, q: Unit, tech0: Dictionary) -> void:
 			g.set_selection([q])
 			var r := _rec(g)
 			var what := "the Mother alone %s%s" % ["rooted" if m == "deployed" else "uprooted", " (all research)" if all_r else ""]
-			check(r.has("GRUB") and r["GRUB"][0] == "S", "%s: GRUB is S (%s)" % [what, r.get("GRUB", ["-"])[0]])
+			# (queen-card, the owner 2026-12-12: "B>units": her eggs are on BUILD's page, her main card keeps her commands)
+			check(r.has("BUILD") and r["BUILD"][0] == "B" and not r.has("GRUB"), "%s: BUILD is B, no eggs on her main card (%s)" % [what, r.get("BUILD", ["-"])[0]])
+			g.hud.page = "build"
+			var rl := _rec(g)
+			g.hud.page = ""
+			check(rl.has("GRUB") and rl["GRUB"][0] == "S", "%s: on BUILD's page GRUB is S (%s)" % [what, rl.get("GRUB", ["-"])[0]])
+			check(rl.has("RAPTORS") and rl["RAPTORS"][0] == "R" and rl.has("BACK"), "%s: on BUILD's page Raptors keep R, with BACK (%s)" % [what, rl.get("RAPTORS", ["-"])[0]])
 			if m == "packed":
 				check(r.has("STOP") and r["STOP"][0] == "G", "%s: STOP is G (%s)" % [what, r.get("STOP", ["-"])[0]])
 			else:
@@ -246,13 +252,14 @@ func _mother_keys(g: Game, q: Unit, tech0: Dictionary) -> void:
 ## wheel and the bar scroll it; on a phone a finger's drag scrolls (no button fires) and a tap acts.
 func _scroll_checks(g: Game, q: Unit) -> void:
 	var hud = g.hud
+	q.nb["hvet"] = 5          # (VETERANCY on her card: with the eggs on BUILD's page, a 4th row to scroll)
 	g.set_selection([q])
 	hud._refresh_card()
 	var keys := {}
 	for it in hud._card_items:
 		keys[String(it[1]).trim_prefix("> ").trim_prefix("~ ")] = String(it[6])
 	check(hud._card_rows > 3, "the stage 2 Mother's card is long (%d rows: %s)" % [hud._card_rows, ", ".join(keys.keys())])
-	check(keys.get("RAPTORS", "") == "R" and keys.get("RALLY", "") not in ["", "R"], "Raptors keep R, RALLY has its own key (%s)" % keys.get("RALLY", ""))
+	check(keys.get("BUILD", "") == "B" and keys.get("RALLY", "") not in ["", "B"], "BUILD is B, RALLY has its own key (%s)" % keys.get("RALLY", ""))
 	var wk_shown: bool = hud._card_buttons.any(func(bt) -> bool: return String(bt["item"][1]).ends_with("WORKERS"))
 	check(not wk_shown, "WORKERS (a rare one, last) is below the first 3 rows")
 	check(hud.hotkey(OS.find_keycode_from_string(keys["WORKERS"])) and g.controls.mode == "nb_rally_worker", "its key (%s) works while it is scrolled out of view" % keys["WORKERS"])
@@ -281,19 +288,21 @@ func _scroll_checks(g: Game, q: Unit) -> void:
 	hud._release(p + Vector2(0, -hud._btn() - 4))
 	hud._refresh_card()
 	check(hud._card_scroll == 1 and g.controls.mode == "" and q.nb.get("eggs", 0) == 6, "phone: a finger's drag scrolls a row and presses nothing")
-	hud._card_scroll = 9
+	# (queen-card: her card is shorter now; a tap on BUILD in the top row opens her lay page)
+	hud._card_scroll = 0
 	hud._refresh_card()
 	var rb := {}
 	for bt in hud._card_buttons:
-		if String(bt["item"][1]).ends_with("RALLY"):
+		if String(bt["item"][1]).ends_with("BUILD"):
 			rb = bt
-	check(not rb.is_empty(), "scrolled to the bottom: RALLY shown")
+	check(not rb.is_empty(), "phone: BUILD shown in the top rows")
 	if not rb.is_empty():
 		hud._press((rb["rect"] as Rect2).get_center())
-		check(g.controls.mode == "", "phone: a press alone does nothing yet (it might be a drag)")
+		check(hud.page == "", "phone: a press alone does nothing yet (it might be a drag)")
 		hud._release((rb["rect"] as Rect2).get_center())
-		check(g.controls.mode == "nb_rally", "phone: the tap's release presses RALLY")
-		g.controls.cancel_mode()
+		check(hud.page == "build", "phone: the tap's release presses BUILD (page %s)" % hud.page)
+		hud.page = ""
+	q.nb["hvet"] = 0
 	Settings.load_all()       # (main loads the shared settings file at start: read it first, or its device wins over ours)
 	Settings.device = "pc"
 

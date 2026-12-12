@@ -497,7 +497,7 @@ line("v_hurt", "valadares", "I am hit. Keep the line, keep the line.", "Fui atin
      "Me han dado. Mantened la línea, mantened la línea.", BA)
 line("n_hall_lost", "narrator", "The bluff is broken. The Barra is lost.", "O alto está quebrado. A Barra está perdida.", "El alto está roto. La Barra está perdida.")
 # ---- the swarm's (the solo pick) lines: narration only, no creature speaks
-line("n_s1", "narrator", "Your forward Mother is rooted across the rapids from Nazaré, your Sires by her. Lay eggs on her card; the grubs make Rootmaws on her swamp for food.",
+line("n_s1", "narrator", "Your forward Mother is rooted across the rapids from Nazaré, your Sires by her. Press BUILD on her card to lay eggs; the grubs make Rootmaws on her swamp for food.",
      "A sua Mãe avançada está enraizada do outro lado dos rápidos, em frente de Nazaré, com os seus Sires. Ponha ovos no painel dela; as larvas fazem Bocarraízes no pântano dela para comida.",
      "Tu Madre de avanzada está enraizada al otro lado de los rápidos, frente a Nazaré, con tus Señores. Pon huevos en su panel; las larvas hacen Bocarraíces en su pantano para comida.", SW)
 line("n_s2", "narrator", "Your second Mother waits on the far bank's middle. Walk her south and root her opposite the Barra.",

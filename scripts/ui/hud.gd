@@ -1277,6 +1277,12 @@ func _build_card() -> Array:
 		var has_lab := units.any(func(u: Unit) -> bool: return u.is_worker() or u.kind == "work_car")
 		if BroodNew.on(game, game.human):
 			if page in ["build", "advanced"]:
+				var lq := _lay_mother(units)
+				if page == "build" and lq != null:
+					# HER LAY PAGE (queen-card, the owner 2026-12-12: "the queen, the command card should be B>units"): BUILD (B)
+					# on her card opens the creatures she lays; with grubs selected too, hers comes first (she is the one laying)
+					_nb_lay_page(list, lq)
+					return list
 				if page == "build" and units.any(func(u: Unit) -> bool: return u.kind == "grub" and u.team == game.human):
 					# THE GRUB'S BUILD MENU (the owner, 21:28: B / BUILD as every worker's): the structure-units it turns into
 					_nb_build_page(list)
@@ -1966,18 +1972,13 @@ func _nb_buttons(list: Array, units: Array) -> void:
 		_tip_for[ml] = ["Rootmaws on this swamp", Loc.t("The Brood Mother's swamp holds %d Rootmaws, each rooted Mound Turtle's %d (their circles may not overlap). Gold marks on your swamp show where the missing ones fit best (Settings: SHOW ROOTMAW SPOTS).") % [int(Defs.NB["maws_queen"]), int(Defs.NB["maws_turtle"])]]
 		list.append([BroodNew.MAW, ml, func() -> void: pass, false, Loc.t("Rootmaws rooted on this swamp, of the most it holds."), ""])
 	if q != null:
-		for k in BroodNew.hatch_list():
-			if _mission_hides(k):
-				continue
-			var kk: String = k
-			var why := BroodNew.lay_problem(game, q, kk)
-			list.append([kk, Defs.train_name(kk).to_upper(), func() -> void:
-				var w := ""
-				for u in game.selected_units():
-					if u.kind == BroodNew.QUEEN and u.team == game.human:
-						w = u.cmd_lay(kk)
-				if w != "":
-					toast(w), why == "", why, _price_chip(game.unit_price(game.human, kk), false)])
+		# BUILD (B): her eggs live on their own page (_nb_lay_page; queen-card); her main card keeps her own commands.
+		# (one BUILD on a card: with grubs selected the grub's BUILD is already there, and it opens her page too)
+		_tip_for["BUILD"] = ["Lay eggs", "The creatures she lays: grubs, and the warriors of every father rooted near her. Pick one and she lays its egg."]
+		if not list.any(func(it: Array) -> bool: return String(it[1]) == "BUILD"):
+			list.append(["build", "BUILD", func() -> void:
+				page = "build"
+				build_page = 0, true, "", ""])
 		# GROW (her next stage) and what raises her laying (the levers: her stage, fathers near her, expansions)
 		var st := BroodNew.stage(q)
 		var stages: Array = Defs.NB["stages"]
@@ -2184,6 +2185,34 @@ func _nb_research_buttons(list: Array, units: Array) -> void:
 ## (assets/icons/brood/lure_<sire>.png, tools/import_round14.py; _draw_card). The button keeps his kind as its id (its
 ## key); his own portrait stays on his card and in the army bar.
 const LURE_ICON := {"tyrannosaur": "lure_tyrant", "dilophosaurus": "lure_venom", "pterodactyl": "lure_storm"}
+
+
+## The Brood Mother of the human's among these units (null: none).
+func _lay_mother(units: Array) -> Unit:
+	for u in units:
+		if is_instance_valid(u) and not u.dead and u.kind == BroodNew.QUEEN and u.team == game.human:
+			return u
+	return null
+
+
+## THE BROOD MOTHER'S LAY PAGE (BUILD / B on her card; queen-card): an egg for each creature she can lay
+## (BroodNew.hatch_list: the warriors need their father near her), then BACK to her main card.
+func _nb_lay_page(list: Array, q: Unit) -> void:
+	for k in BroodNew.hatch_list():
+		if _mission_hides(k):
+			continue
+		var kk: String = k
+		var why := BroodNew.lay_problem(game, q, kk)
+		list.append([kk, Defs.train_name(kk).to_upper(), func() -> void:
+			var w := ""
+			for u in game.selected_units():
+				if u.kind == BroodNew.QUEEN and u.team == game.human:
+					w = u.cmd_lay(kk)
+			if w != "":
+				toast(w), why == "", why, _price_chip(game.unit_price(game.human, kk), false)])
+	list.append(["back", "BACK", func() -> void:
+		page = ""
+		build_page = 0, true, "", ""])
 
 
 ## THE BROOD'S GRUB BUILD MENU (B / BUILD; the owner, 19:19 and 21:28): the structure-units a grub turns into (the
@@ -2673,7 +2702,7 @@ func _mother_only() -> bool:
 		if e is Building or e.kind != BroodNew.QUEEN:
 			return false
 		any = true
-	return any and page == ""
+	return any and page in ["", "build"]      # (her lay page too: GRUB keeps S there)
 
 
 ## The kind of selection the letters are kept for: the faction, the page, the mode and the kinds selected (a site apart
