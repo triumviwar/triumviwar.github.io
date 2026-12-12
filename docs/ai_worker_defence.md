@@ -25,7 +25,7 @@ A new part, scripts/ai_worker_defence.gd, run by every computer (the Crown, the 
 second. It does what a good player does:
 
 - When an enemy is attacking one of our workers at work, and the enemy group there is small (worth about two workers or
-  less, no shooters, no flyers), the worker being bitten hits back. The nearest other workers join it until they are
+  less, and only workers or light biters such as a Raptor), the worker being bitten hits back. The nearest other workers join it until they are
   clearly stronger: three times as strong if enough are near, at least one and a half times. Two to five workers go.
   Everyone else keeps working.
 - If the workers near it cannot win, nobody is sent to die. The old worker safety still runs them out of reach of a
@@ -66,15 +66,38 @@ tools/test_ai_units.gd. (There is no tools/test_ai_strays.gd; test_ai_units is t
 
 ## Games
 
-MATCHES_PLACEHOLDER
+Eight Hard computer-against-computer games to 12:00, OPTIMAL plans, one of each pairing and the three mirrors
+(Greenhold, Hollowfen, Cinder Steps, Kestrel Rise, Dune Sea, Glimmerdeep, Redrock Canyon, Frostmere; seeds 1201 to
+1208), each played with the switch on and off. Games split apart quickly, so one game against its twin says little;
+the totals say more.
+
+- Workers killed by enemy workers or small raiders (grubs, Labourers, Winders, Raptors, riders, Clock Soldiers):
+  99 with the switch off, 62 with it on.
+- All workers lost, both sides together: 292 off, 209 on.
+- Deaths where a worker killed a worker went from 10 to 13. That number also counts our hands killing the intruder,
+  so it was expected to go up a little.
+- In real games the hands are pulled seldom: 0 to 4 times a game. Most of the help is the soldier sent at a lone
+  raider, 2 to 60 times a game (the most in the Brood mirror, where Raptors raid grubs all game).
+- Outcomes: no game was won outright before 12:00 except one with the switch off (Glimmerdeep, the Clockwork beat the
+  Brood). Income and army at 12:00 move both ways from game to game, as twins always do. Nothing points to the
+  change making a side worse.
+- Frostmere (the Brood mirror) prints about 700 script errors in both arms, the same count with the switch on and off,
+  so they come from something else on main. Worth a look in another job.
+
+A first version also let the hands go at a lone Clock Soldier. In those games they lost six workers for one kill, so
+now the hands only take on workers and light biters (60 health or less, no armour, melee, like a Raptor). A Clock
+Soldier, a rider or a shooter gets the soldier instead, and the workers keep to the old worker safety.
 
 ## Choices for the owner to check
 
 1. Easy is left out. If you want Easy to defend its workers too, it is one line (on_for's difficulty check).
 2. The hands fight only when clearly stronger: three times on paper, or one and a half with every worker near counted.
-   A single Raptor gets two or three workers and a soldier. A pack gets none: they run.
+   A single Raptor gets two or three workers and a soldier. A pack gets none: they run. Against a light soldier the
+   hands want the full three times; the one and a half is only for enemy workers.
 3. A "small" group is worth 120 or less. Bigger groups are left to the worker safety and the defence, as before.
 4. Workers on their way to work far from home (an expansion's Rootmaw, a new hall's site) also defend themselves. The
    computer's scout on its trip does not: it runs, as before.
 5. The soldier sent may come off a post at home for up to 30 seconds. Soldiers on a wave, a raid or another part's job
    are never taken.
+6. Only workers and light biters are fought by hands (60 health or less, no armour, melee). A Clock Soldier is not,
+   after the first games showed the hands losing to it.
