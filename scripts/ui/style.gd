@@ -297,6 +297,16 @@ static func draw_back_button(ci: CanvasItem, r: Rect2, hover := false, alpha := 
 	cached_box(bg, Color(1, 0.62, 0.5) if hover else BACK_RED.lightened(0.25), 2, 7, 2).draw(ci.get_canvas_item(), r)
 
 
+## A button that destroys something (DELETE a campaign: campaign-slots): a dark fill, a red rim and red words, apart from
+## the red BACK's filled red so a way out is never mistaken for a way to lose something.
+static func danger(b: Button) -> void:
+	b.add_theme_stylebox_override("normal", box(Color(0.14, 0.06, 0.05), BAD, 2))
+	b.add_theme_stylebox_override("hover", box(Color(0.3, 0.09, 0.07), Color(1, 0.62, 0.5), 3))
+	b.add_theme_stylebox_override("pressed", box(Color(0.4, 0.1, 0.08), Color(1, 0.62, 0.5), 3))
+	b.add_theme_color_override("font_color", BAD)
+	b.add_theme_color_override("font_hover_color", Color(1, 0.8, 0.72))
+
+
 ## Mark a toggle/choice button as the chosen one.
 static func chosen(b: Button, col := TRIM) -> void:
 	var sb := box(Color(0.3, 0.24, 0.13), col, 3)
