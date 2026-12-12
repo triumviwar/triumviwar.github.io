@@ -128,6 +128,9 @@ var mapgen: MapGen
 var astar := AStarGrid2D.new()
 var astar_siege := AStarGrid2D.new()     # walls and gates counted as open: the way to break in
 var units: Array = []
+## Units with a hit body bigger than their radius (Unit.has_hit_body: the Brood Mother), for find_target; spawn order,
+## dead ones skipped.
+var hit_bodies: Array = []
 var ai_src := ""                       # (ai-strays) the computer part giving orders right now (Unit.note_src), "" outside the computers
 var buildings: Array = []
 var crates: Array = []                   # Clockwork crates dropped on the way to their sites (Crate)
@@ -6961,6 +6964,28 @@ func find_target(u: Unit, r: float) -> Entity:
 			elif dd < bd:
 				bd = dd
 				best = o
+	if not careful and not hit_bodies.is_empty():
+		# a big body (the Brood Mother) counts by its edge, not its feet: a man beside her picture may be farther from
+		# her feet than he looks round him (Unit.has_hit_body, docs/brood_mother_reach.md). In reach when its EDGE is
+		# within r; weighed against the others by its edge plus its walking radius (what a plain unit's feet-to-feet
+		# distance amounts to).
+		for o in hit_bodies:
+			if not is_instance_valid(o) or o.dead or o.off_field or o.team < 0 or o.team >= foe.size() or foe[o.team] == 0:
+				continue
+			if not o.has_hit_body() or not u.can_hit(o) or (held and o.is_air()):
+				continue
+			var ed: float = o.edge_distance(u.position)
+			var de: float = ed + o.radius
+			if ed > r or de >= bd:
+				continue
+			if not o.is_air() and on_high(o.position) and not on_high(u.position) and not is_visible_to(u.team, o.position):
+				continue
+			if o.position.distance_to(u.position) > u.sight * T + 8.0 + o.hit_axes().x and not side_sees(u.team, o.position):
+				continue
+			if min_r > 0.0 and o.edge_distance(u.position) - u.radius < min_r:
+				continue
+			bd = de
+			best = o
 	if held:
 		return best              # (no crates or buildings: they'd be shot)
 	# a Clockwork crate on the ground: smash it (counted like a worker)
