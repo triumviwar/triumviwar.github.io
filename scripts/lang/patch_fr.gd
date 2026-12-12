@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.491": ["Le Sire Venimeux est redessiné debout, le plus grand de la lignée des Cracheurs, avec une immense collerette, un corps rouge à la couleur de votre équipe et des détails vert venin, pour la marche, le crachat, la mort et l'enracinement."],
 	"0.38.490": ["La Mère de Couvée mord maintenant depuis le bord de son dessin, à peu près là où sont ses mâchoires, et les ennemis la frappent à ce bord au lieu d'entrer dans son dessin. Sa taille pour marcher ne change pas, elle passe donc toujours partout."],
 	"0.38.489": ["Le marais d'une Couvée ennemie ne se voit plus à travers le brouillard de guerre. Vous ne le voyez que là où vos unités le voient, et quand elles partent il reste tel que vous l'avez vu en dernier, sur la carte et la minicarte."],
 	"0.38.488": ["La larve qui marche vers le sud-est est redessinée pour correspondre aux autres directions, avec ses quatre pattes qui avancent."],

@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.491", "items": [
+		"The Venom Sire is redrawn standing upright, the biggest of the Spitter line, with a huge hood, a red body in your team colour and venom green details, in its walks, spits, death and rooting.",
+	]},
 	{"v": "0.38.490", "items": [
 		"The Brood Mother now bites from the edge of her picture, about where her jaws are, and enemies hit her at that edge instead of walking into her drawing. Her walking size is unchanged, so she still fits everywhere.",
 	]},

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.491": ["Il Sire Velenoso è ridisegnato in piedi, il più grande della linea degli Sputatori, con un enorme collare, corpo rosso nel colore della tua squadra e dettagli verde veleno, mentre cammina, sputa, muore e mette radici."],
 	"0.38.490": ["La Madre della Covata ora morde dal bordo del suo disegno, più o meno dove ha le fauci, e i nemici la colpiscono su quel bordo invece di entrare nel disegno. La sua dimensione quando cammina non cambia, quindi passa ancora ovunque."],
 	"0.38.489": ["La palude di una Covata nemica non si vede più attraverso la nebbia di guerra. La vedi solo dove la vedono le tue unità, e quando se ne vanno resta come l'hai vista l'ultima volta, sulla mappa e sulla minimappa."],
 	"0.38.488": ["La larva che cammina verso sud-est è ridisegnata come nelle altre direzioni, con tutte e quattro le zampe che si muovono."],
