@@ -136,6 +136,13 @@ and crests, so in a crowd only the size and pose tell them apart. Proposed readi
   zoomed-out view) before drawing; the owner picks.
 - How to draw it: the team key must stay PURE BRIGHT RED (255, 0, 0 family) in the drawings, so ask ChatGPT for the body
   majority in PURE BRIGHT RED and the details in venom green; the game swaps the red for the team colour.
+OWNER 2026-12-12 (supersedes the proposals above where they differ): the RAPTOR and TYRANT CHALLENGER are fine, NO
+ChatGPT changes for them. Only the SPITTER and the VENOM CHALLENGER change, and the VENOM SIRE (dilophosaurus) is the model:
+its big HOOD/frill is the line's mark, so the Spitter and the Venom Challenger get BIGGER HOODS like the Sire's (attach the
+Venom Sire's idle as a reference in every Spitter-line request). Sizes were changed in code the same day (0.38.479:
+art_scale Raptor x1.2, Spitter x0.5, Venom Challenger x0.8, like the Venom Sire against the Tyrant Sire), so when the new
+strips are drawn, import them at the size that matches those scales (or reset the art_scale to 1 and import at the new
+size).
 WHAT TO REDRAW (one request per strip, references at most 3: the unit's current strip + its fixed sibling's posture):
 - SPITTER: every strip (idle, walk, attack/spit, death; five views S SE E NE N) in the new scheme.
 - VENOM CHALLENGER: every strip in the new scheme AND on two legs with its short arms up (the arms fault below). Do these

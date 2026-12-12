@@ -1112,13 +1112,13 @@ const UNITS := {
 	"raptor": {
 		"tags": ["light"],
 		"name": "Raptors", "hp": 38, "armor": 0, "speed": 92, "cost": 50, "time": 11.0, "supply": 1, "spawn": 2,
-		"sight": 7, "range": 22, "damage": 6, "cooldown": 0.9, "aim": 0.1, "radius": 7, "from": "",
+		"sight": 7, "range": 22, "damage": 6, "cooldown": 0.9, "aim": 0.1, "radius": 8, "art_scale": 1.2, "from": "",
 		"faction": "brood", "about": "Fast, flimsy claws. Two hatch from each egg (three with the Tyrant Sire's BIGGER CLUTCH); PACK HUNT makes them faster.",
 	},
 	"spitter": {
 		"tags": ["light"],
 		"name": "Spitters", "hp": 70, "armor": 0, "speed": 68, "cost": 90, "time": 13.0, "supply": 1, "spawn": 2,
-		"sight": 8, "range": 165, "damage": 8, "cooldown": 2.0, "aim": 0.35, "radius": 12, "from": "",
+		"sight": 8, "range": 165, "damage": 8, "cooldown": 2.0, "aim": 0.35, "radius": 7, "art_scale": 0.5, "from": "",
 		"acid": 3.0, "cost2": 5, "faction": "brood",
 		"about": "Spit acid at ground units (never at flyers) that burns and strips armour. Two hatch from each egg (three with the Venom Sire's BIGGER CLUTCH).",
 	},
@@ -1422,7 +1422,7 @@ const UNITS := {
 	"venom_challenger": {
 		"tags": ["armored"],
 		"name": "Venom Challenger", "hp": 220, "armor": 1, "speed": 58, "cost": 150, "cost2": 20, "time": 22.0, "supply": 2,
-		"sight": 9, "range": 165, "damage": 18, "cooldown": 2.0, "aim": 0.4, "radius": 13, "from": "brood_mother",
+		"sight": 9, "range": 165, "damage": 18, "cooldown": 2.0, "aim": 0.4, "radius": 11, "art_scale": 0.8, "from": "brood_mother",
 		"acid": 4.0, "splash": 24, "anti_air": true, "venom": true, "plain_attack": true, "faction": "brood", "mature": true,
 		"about": "A Spitter grown into a young Venom Sire: a heavier venom glob than a Spitter's, as far, that strips armour and splashes a little round its target; it reaches flyers too. Tougher and slower than a Spitter. Never laid: a Spitter MATURES into it (the Brood Mother at stage 2).",
 	},

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.479": ["Brut-Größen: der Raptor ist ein Fünftel größer, der Speier halb so groß und der Gift-Herausforderer ein Fünftel kleiner, sodass Speier zu Beißern stehen wie der Gift-Vater zum Tyrannen-Vater."],
 	"0.38.478": ["Raserei sichtbar: über einem rasenden Tyrannen-Herausforderer schwebt ein rotes Auge, das sich zum Ende schließt; Fressen ist jetzt ein kurzer sichtbarer Biss."],
 	"0.38.477": ["Hinter den Kulissen: die Grafikliste ergänzt unterschiedliche Körperformen für die Beißer und Speier der Brut."],
 	"0.38.476": ["Hinter den Kulissen: die Grafikliste für die neuen Farben von Speier und Gift-Herausforderer."],

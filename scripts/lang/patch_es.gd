@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.479": ["Tamaños de la Prole: el Raptor es un quinto más grande, el Escupidor la mitad y el Retador Venenoso un quinto más pequeño, para que los escupidores sean a los mordedores lo que el Señor Venenoso al Señor Tirano."],
 	"0.38.478": ["El frenesí se ve: un ojo rojo flota sobre el Retador Tirano en frenesí y se cierra cuando termina; comer es ahora un mordisco corto y visible."],
 	"0.38.477": ["Entre bastidores: la lista de arte añade formas de cuerpo distintas para los mordedores y escupidores de la Prole."],
 	"0.38.476": ["Entre bastidores: la lista de arte para los nuevos colores del Escupidor y del Retador Venenoso."],
