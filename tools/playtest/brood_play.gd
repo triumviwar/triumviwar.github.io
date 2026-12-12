@@ -214,6 +214,10 @@ func box_select(world_pts: Array) -> void:
 ## a card button by its label (clicked or tapped at its place on the card)
 func card(label: String) -> bool:
 	await pt.frames(2)
+	if label.to_upper() != "BUILD" and pt.card_find(hud, label).is_empty() and not pt.card_find(hud, "BUILD").is_empty() \
+			and g.selection.any(func(e) -> bool: return is_instance_valid(e) and e is Unit and e.kind == BroodNew.QUEEN):
+		await pt.card_click(hud, "BUILD")          # (queen-card: her eggs are on BUILD's page)
+		await pt.frames(2)
 	var b: Dictionary = await pt.card_click(hud, label)
 	if b.is_empty():
 		return false

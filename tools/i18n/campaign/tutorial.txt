@@ -749,9 +749,13 @@ es La Nidada no tiene edificios, solo criaturas. Escúchame, pequeño.
 pt Esta é sua Mãe da Ninhada, o coração do enxame. Se ela morrer, você perde.
 es Esta es tu Madre de la Camada, el corazón del enjambre. Si muere, pierdes.
 
-> Only she lays eggs. Pick a GRUB on her card: she lays its egg at once.
-pt Só ela põe ovos. Escolha LARVA no cartão dela: ela põe o ovo na hora.
-es Solo ella pone huevos. Elige LARVA en su tarjeta: pone el huevo al instante.
+> Only she lays eggs. Press BUILD (B) on her card, then pick GRUB: she lays its egg at once.
+pt Só ela põe ovos. Aperte CONSTRUIR (B) no cartão dela e escolha LARVA: ela põe o ovo na hora.
+es Solo ella pone huevos. Pulsa CONSTRUIR (B) en su tarjeta y elige LARVA: pone el huevo al instante.
+
+> Only she lays eggs. Tap BUILD on her card, then pick GRUB: she lays its egg at once.
+pt Só ela põe ovos. Toque em CONSTRUIR no cartão dela e escolha LARVA: ela põe o ovo na hora.
+es Solo ella pone huevos. Toca CONSTRUIR en su tarjeta y elige LARVA: pone el huevo al instante.
 
 > Grubs carry food from the Rootmaw to her. Food is your money: watch it on the top bar.
 pt Larvas levam comida da Bocarraiz até ela. Comida é seu dinheiro: veja na barra de cima.
@@ -809,9 +813,9 @@ es Tus guerreros necesitan un padre. Una larva se convierte en el Señor Tirano,
 pt Enraíze-o ao lado da Mãe, dentro do alcance do pai que ela mostra.
 es Arráigalo junto a la Madre, dentro del alcance del padre que ella muestra.
 
-> Now select the Mother and lay a RAPTOR egg. The Sire breathes on it in his nest, and it hatches.
-pt Agora selecione a Mãe e ponha um ovo de RAPTOR. O Sire sopra nele no ninho, e ele choca.
-es Ahora selecciona a la Madre y pon un huevo de RAPTOR. El Señor lo alienta en su nido, y eclosiona.
+> Now select the Mother, press BUILD and lay a RAPTOR egg. The Sire breathes on it in his nest, and it hatches.
+pt Agora selecione a Mãe, aperte CONSTRUIR e ponha um ovo de RAPTOR. O Sire sopra nele no ninho, e ele choca.
+es Ahora selecciona a la Madre, pulsa CONSTRUIR y pon un huevo de RAPTOR. El Señor lo alienta en su nido, y eclosiona.
 
 > Rooted creatures are your buildings: they never fight. UPROOT gets one up to walk and bite.
 pt Criaturas enraizadas são seus prédios: nunca lutam. DESENRAIZAR as levanta para andar e morder.

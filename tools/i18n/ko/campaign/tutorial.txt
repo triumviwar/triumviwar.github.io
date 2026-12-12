@@ -561,8 +561,11 @@ ko 브루드에게는 건물이 없다. 생물뿐이다. 들어라, 어린것아
 > This is your Brood Mother, the heart of the swarm. If she dies, you lose.
 ko 이것이 너의 둥지어미, 무리의 심장이다. 그것이 죽으면 너는 진다.
 
-> Only she lays eggs. Pick a GRUB on her card: she lays its egg at once.
-ko 알을 낳는 것은 둥지어미뿐이다. 카드에서 유충을 골라라. 곧바로 그 알을 낳는다.
+> Only she lays eggs. Press BUILD (B) on her card, then pick GRUB: she lays its egg at once.
+ko 알을 낳는 것은 둥지어미뿐이다. 카드에서 건설(B)을 누르고 유충을 골라라. 곧바로 그 알을 낳는다.
+
+> Only she lays eggs. Tap BUILD on her card, then pick GRUB: she lays its egg at once.
+ko 알을 낳는 것은 둥지어미뿐이다. 카드에서 건설을 탭하고 유충을 골라라. 곧바로 그 알을 낳는다.
 
 > Grubs carry food from the Rootmaw to her. Food is your money: watch it on the top bar.
 ko 유충은 뿌리아귀에서 둥지어미에게 먹이를 나른다. 먹이가 너의 돈이다. 위쪽 막대에서 지켜봐라.
@@ -606,8 +609,8 @@ ko 너의 전사들에게는 아비가 필요하다. 유충 하나가 랩터의 
 > Root him beside the Mother, inside the father range she shows.
 ko 그것을 둥지어미 옆, 둥지어미가 보여 주는 아비 범위 안에 뿌리내려라.
 
-> Now select the Mother and lay a RAPTOR egg. The Sire breathes on it in his nest, and it hatches.
-ko 이제 둥지어미를 선택하고 랩터 알을 낳아라. 아비가 둥지에서 숨을 불어넣으면 알이 부화한다.
+> Now select the Mother, press BUILD and lay a RAPTOR egg. The Sire breathes on it in his nest, and it hatches.
+ko 이제 둥지어미를 선택하고 건설을 눌러 랩터 알을 낳아라. 아비가 둥지에서 숨을 불어넣으면 알이 부화한다.
 
 > Rooted creatures are your buildings: they never fight. UPROOT gets one up to walk and bite.
 ko 뿌리내린 생물은 너의 건물이다. 싸우지 않는다. 뿌리 뽑기를 하면 일어나 걷고 물어뜯는다.

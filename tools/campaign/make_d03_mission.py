@@ -195,7 +195,7 @@ objectives = [
     {"id": "boat_clock", "side": "stock", "primary": False, "kind": "countdown", "clock": "boat",
      "text": T("The commission's canoes land in {clock:boat}.", "As canoas da comissão desembarcam em {clock:boat}.", "Las canoas de la comisión desembarcan en {clock:boat}.")},
     {"id": "storm", "side": "stock", "primary": False, "kind": "manual", "hidden": True,
-     "text": T("The Storm Sire has hatched. Root him beside the young Mother (within a few steps of her), then pick HATCHLINGS on her card: a clutch of little flyers to watch the commission from above.",
+     "text": T("The Storm Sire has hatched. Root him beside the young Mother (within a few steps of her), then press BUILD on her card and pick HATCHLINGS: a clutch of little flyers to watch the commission from above.",
                "O Sire da Tempestade chocou. Enraíze-o ao lado da jovem Mãe (a poucos passos dela), depois escolha FILHOTES no painel dela: uma ninhada de pequenos voadores para vigiar a comissão do alto.",
                "El Señor de la Tormenta ha eclosionado. Enraízalo junto a la joven Madre (a pocos pasos de ella), luego elige CRÍAS en su panel: una nidada de pequeños voladores para vigilar a la comisión desde arriba.")},
     # ---- part 2

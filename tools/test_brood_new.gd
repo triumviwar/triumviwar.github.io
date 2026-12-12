@@ -728,6 +728,29 @@ func _grub_sacrifice(q: Unit, p: Dictionary) -> void:
 	var q_labs := card_labels()
 	g.set_selection([])
 	check(q_labs.has("VETERANCY 50 · EGGS +50%"), "    her card shows it: %s" % str(q_labs.filter(func(l) -> bool: return String(l).begins_with("VET") or String(l).begins_with("LAY"))))
+	# HER CARD = HER COMMANDS, BUILD (B) > THE EGGS (queen-card, the owner 2026-12-12: "the queen, the command card should be B>units")
+	g.set_selection([q])
+	var qk := ""
+	for it in g.hud._with_keys(g.hud._build_card()):
+		if String(it[1]) == "BUILD":
+			qk = String(it[it.size() - 1])
+	var main_ok := q_labs.has("BUILD") and not q_labs.has("GRUB") and not q_labs.has("RAPTORS")
+	g.hud.page = "build"
+	var lay_labs := card_labels()
+	var gk := ""
+	for it in g.hud._with_keys(g.hud._build_card()):
+		if String(it[1]) == "GRUB":
+			gk = String(it[it.size() - 1])
+	g.hud.page = ""
+	var back_labs := card_labels()
+	g.set_selection([])
+	check(main_ok and (qk == "B" or (Settings.pc() and Settings.grid_keys)) and lay_labs.has("GRUB") and lay_labs.has("RAPTORS") and lay_labs.has("BACK")
+		and not lay_labs.has("GROW") and not lay_labs.has("STOP GROWING") and back_labs.has("BUILD") and (gk == "S" or (Settings.pc() and Settings.grid_keys)),
+		"    her main card has BUILD (%s) and no eggs; BUILD's page lays them (GRUB %s) with BACK: %s" % [qk, gk, str(lay_labs)])
+	g.set_selection([q])
+	g.hud._build_card()
+	check(g.hud.page == "", "    a new pick of her starts on her main card")
+	g.set_selection([])
 	var sv := BroodNew.unit_save(q)
 	check(int(sv.get("hvet", -1)) == 50, "    saved with her (nb hvet %d)" % int(sv.get("hvet", -1)))
 	q.nb["hvet"] = 0

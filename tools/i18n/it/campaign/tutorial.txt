@@ -561,8 +561,11 @@ it La Covata non ha edifici, solo creature. Ascoltami, piccolo.
 > This is your Brood Mother, the heart of the swarm. If she dies, you lose.
 it Questa è la tua Madre della Covata, il cuore dello sciame. Se muore, perdi.
 
-> Only she lays eggs. Pick a GRUB on her card: she lays its egg at once.
-it Solo lei depone uova. Scegli una LARVA sulla sua scheda: ne depone subito l'uovo.
+> Only she lays eggs. Press BUILD (B) on her card, then pick GRUB: she lays its egg at once.
+it Solo lei depone uova. Premi COSTRUISCI (B) sulla sua scheda, poi scegli LARVA: ne depone subito l'uovo.
+
+> Only she lays eggs. Tap BUILD on her card, then pick GRUB: she lays its egg at once.
+it Solo lei depone uova. Tocca COSTRUISCI sulla sua scheda, poi scegli LARVA: ne depone subito l'uovo.
 
 > Grubs carry food from the Rootmaw to her. Food is your money: watch it on the top bar.
 it Le larve portano il cibo dalla Fauceradice alla Madre. Il cibo è il tuo denaro: controllalo sulla barra in alto.
@@ -606,8 +609,8 @@ it I tuoi guerrieri hanno bisogno di un padre. Una larva diventa il Sire Tiranno
 > Root him beside the Mother, inside the father range she shows.
 it Radicalo accanto alla Madre, dentro il raggio paterno che lei mostra.
 
-> Now select the Mother and lay a RAPTOR egg. The Sire breathes on it in his nest, and it hatches.
-it Ora seleziona la Madre e deponi un uovo di RAPTOR. Il Sire ci soffia sopra nel suo nido, e si schiude.
+> Now select the Mother, press BUILD and lay a RAPTOR egg. The Sire breathes on it in his nest, and it hatches.
+it Ora seleziona la Madre, premi COSTRUISCI e deponi un uovo di RAPTOR. Il Sire ci soffia sopra nel suo nido, e si schiude.
 
 > Rooted creatures are your buildings: they never fight. UPROOT gets one up to walk and bite.
 it Le creature radicate sono i tuoi edifici: non combattono mai. SRADICA ne fa alzare una per camminare e mordere.

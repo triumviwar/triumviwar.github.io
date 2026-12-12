@@ -480,7 +480,7 @@ func card_labels() -> Array:
 
 
 ## Press a command card button by its label (case-insensitive) or icon id.
-func press_card(what: String) -> bool:
+func press_card(what: String, _paged := false) -> bool:
 	var w := what.to_lower()
 	var cs := card()
 	var hit: Dictionary = {}
@@ -496,6 +496,10 @@ func press_card(what: String) -> bool:
 		step("card %s (shown '%s')" % [what, hit["label"]])
 		await press_at((hit["rect"] as Rect2).get_center())
 		return true
+	if not _paged and w != "build" and cs.any(func(c) -> bool: return String(c["label"]).to_lower() == "build"):
+		# (queen-card: the Brood Mother's eggs are on BUILD's page, B on her card)
+		await press_card("BUILD", true)
+		return await press_card(what, true)
 	find("no card button '%s' (card: %s)" % [what, str(card_labels())])
 	return false
 
