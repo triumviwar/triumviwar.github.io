@@ -643,6 +643,8 @@ func _physics_process(delta: float) -> void:
 		_tick_ai(delta)
 		if AIUnits.on_for(self) and game != null and not game.over:
 			um().tick()             # (ai-strays: THE UNIT MANAGER, every unit one job with an end: scripts/ai_units.gd)
+		if AIWorkerDef.on_for(self) and game != null:
+			wdef().tick()           # (ai-worker-defence: the hands hit back at a lone biter, scripts/ai_worker_defence.gd)
 		if AIScoutMid.on_for(self):
 			smid().tick(delta)      # (ai-scouting: looks through the game, the reckoning, a look before a push: scripts/ai_scout_mid.gd)
 	if game and game.mlog:
@@ -685,6 +687,17 @@ func _smid_wave_ok(ready: Array) -> bool:
 	for u in ready:
 		v += _unit_value(u)
 	return smid().go_ok("wave", v, _enemy_base(), 0.0, ready, true)
+
+
+## WORKER DEFENCE (ai-worker-defence, docs/ai_worker_defence.md): made on first use. Switch `workerdef:off`.
+const AIWorkerDef := preload("res://scripts/ai_worker_defence.gd")
+var wdf = null
+
+
+func wdef():
+	if wdf == null:
+		wdf = AIWorkerDef.new(self)
+	return wdf
 
 
 func um() -> AIUnits:
@@ -2199,7 +2212,7 @@ func _worker_safety() -> void:
 		if spot != Vector2.INF:
 			var intr: Array = game.ai_units_near(team, spot, 260.0).filter(func(o: Unit) -> bool: return game.hostile(o.team, team) and not o.dead and not o.off_field and not o.is_air() and game.is_visible_to(team, o.position))
 			if not intr.is_empty():
-				var hands: Array = labs.filter(func(w: Unit) -> bool: return (_fighters.has(w) or w.order == "gather") and w.position.distance_to(spot) < 260.0 and not w.keg)
+				var hands: Array = labs.filter(func(w: Unit) -> bool: return (_fighters.has(w) or w.order == "gather") and w.position.distance_to(spot) < 260.0 and not w.keg and not (wdf != null and wdf.has(w)))
 				hands.sort_custom(func(a: Unit, b: Unit) -> bool: return (not _fighters.has(a) and _fighters.has(b)) if _fighters.has(a) != _fighters.has(b) else a.position.distance_to(spot) < b.position.distance_to(spot))
 				for w in hands.slice(0, 2):
 					stand[w] = true
@@ -2230,7 +2243,7 @@ func _raid_workers(c: Dictionary, labs: Array, army: Array, stand: Dictionary) -
 	var centre: Vector2 = c["c"]
 	var near: Array = labs.filter(func(w: Unit) -> bool: return foes.any(func(o: Unit) -> bool: return o.position.distance_to(w.position) < FLEE_R))
 	# (a labourer mending the ramp wall behind it stays while _repair_wall finds him safe there)
-	near = near.filter(func(w: Unit) -> bool: return not (_repairers.has(w) and w.order == "repair") and not _escort_stays(w) and not _held_worker(w))
+	near = near.filter(func(w: Unit) -> bool: return not (_repairers.has(w) and w.order == "repair") and not _escort_stays(w) and not _held_worker(w) and not (wdf != null and wdf.has(w)))
 	if near.is_empty():
 		return
 	if r5.worker_raid(c, labs, stand):
