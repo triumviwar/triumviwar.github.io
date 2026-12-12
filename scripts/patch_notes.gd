@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.493", "items": [
+		"The Tyrant Sire is redrawn hunched on two legs, with olive scales and a big red crest, in its walks, bites, death and rooting on its nest.",
+	]},
 	{"v": "0.38.492", "items": [
 		"New card portraits for the Spitter, the Venom Challenger and the Venom Sire in their new look: red heads and hoods in your team colour with venom green throats.",
 	]},

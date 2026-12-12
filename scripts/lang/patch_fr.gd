@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.493": ["Le Tyran Géniteur est redessiné voûté sur deux pattes, écailles olive et grande crête rouge, dans ses marches, morsures, mort et enracinement sur son nid."],
 	"0.38.492": ["Nouveaux portraits de carte pour le Cracheur, le Challenger Venimeux et le Sire Venimeux dans leur nouveau look : têtes et collerettes rouges à la couleur de votre équipe, gorges vert venin."],
 	"0.38.491": ["Le Sire Venimeux est redessiné debout, le plus grand de la lignée des Cracheurs, avec une immense collerette, un corps rouge à la couleur de votre équipe et des détails vert venin, pour la marche, le crachat, la mort et l'enracinement."],
 	"0.38.490": ["La Mère de Couvée mord maintenant depuis le bord de son dessin, à peu près là où sont ses mâchoires, et les ennemis la frappent à ce bord au lieu d'entrer dans son dessin. Sa taille pour marcher ne change pas, elle passe donc toujours partout."],

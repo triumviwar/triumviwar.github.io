@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.493": ["O Tirano Pai foi redesenhado curvado sobre duas pernas, com escamas verde-oliva e uma grande crista vermelha, em suas caminhadas, mordidas, morte e ao se enraizar no ninho."],
 	"0.38.492": ["Novos retratos de cartão para o Cuspidor, o Desafiante Venenoso e o Senhor Venenoso no visual novo: cabeças e capuzes vermelhos na cor da sua equipe com gargantas verde veneno."],
 	"0.38.491": ["O Senhor Venenoso foi redesenhado em pé, o maior da linha do Cuspidor, com um capuz enorme, corpo vermelho na cor da sua equipe e detalhes verde veneno, ao andar, cuspir, morrer e enraizar."],
 	"0.38.490": ["A Mãe da Ninhada agora morde a partir da borda do desenho dela, mais ou menos onde ficam as mandíbulas, e os inimigos a atacam nessa borda em vez de entrar no desenho. O tamanho dela para andar não mudou, então ela ainda cabe em todo lugar."],
