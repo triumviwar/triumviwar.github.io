@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.498", "items": [
+		"Behind the scenes: a new check that building plans stay see-through, can be walked through and turn solid when the builder starts, so this keeps working in future updates.",
+	]},
 	{"v": "0.38.497", "items": [
 		"The Tyrant Sire and the Venom Sire are now hit at the edge of their pictures, like the Brood Mother: attackers stop and strike at their bodies instead of walking into the drawing. The Tyrant Sire also bites from the edge of his body, so he reaches what he fights sooner. The Venom Sire's spitting range is unchanged.",
 	]},

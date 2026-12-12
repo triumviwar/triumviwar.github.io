@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.498": ["En coulisses : une nouvelle vérification que les plans de construction restent transparents, traversables et deviennent solides quand le bâtisseur commence, pour que cela continue de marcher dans les prochaines mises à jour."],
 	"0.38.497": ["Le Géniteur tyran et le Géniteur venimeux sont désormais touchés au bord de leur image, comme la Mère de la couvée : les attaquants s'arrêtent et frappent leur corps au lieu d'entrer dans le dessin. Le Géniteur tyran mord aussi depuis le bord de son corps et atteint plus vite ses ennemis. La portée du crachat du Géniteur venimeux ne change pas."],
 	"0.38.496": ["Neuf autres tableaux de la campagne sont des huiles achevées : la route des réfugiés dans la forêt (la tour d'horloge tordue qui se copie, la colonne en marche, la ligne de terrassement et les péniches la nuit) et Valadares avec les contrebandiers sur le chemin secret du plateau (le fleuve de nuit, l'escalade de la cheminée, la sentinelle endormie, la carte à la lanterne et la barque à l'aube)."],
 	"0.38.495": ["Neuf autres tableaux de la campagne sont des huiles achevées : le jeune Père Tomasz sur les quais de Marseille, les caisses de mousquets, la fuite sur le môle et l'imprimerie en flammes à Lyon, ses catéchismes, son sermon place Royale et la reddition à Paris, et le camp d'hiver des réfugiés dans la forêt."],

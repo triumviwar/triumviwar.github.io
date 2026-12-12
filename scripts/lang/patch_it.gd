@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.498": ["Dietro le quinte: un nuovo controllo che i progetti di costruzione restino trasparenti, attraversabili e diventino solidi quando il costruttore inizia, perché continui a funzionare nei prossimi aggiornamenti."],
 	"0.38.497": ["Il Sire Tiranno e il Sire del Veleno ora vengono colpiti al bordo della loro immagine, come la Madre della Covata: gli attaccanti si fermano e colpiscono il corpo invece di entrare nel disegno. Il Sire Tiranno morde anche dal bordo del corpo e raggiunge prima i nemici. La gittata dello sputo del Sire del Veleno non cambia."],
 	"0.38.496": ["Altri nove dipinti della campagna sono oli finiti: la strada dei profughi nella foresta (la torre dell'orologio storta che si copia, la colonna in marcia, la linea di terrapieno e le chiatte di notte) e Valadares con i contrabbandieri sul sentiero segreto verso l'altopiano (il fiume di notte, la scalata nel camino, la sentinella addormentata, la mappa alla lanterna e la barca all'alba)."],
 	"0.38.495": ["Altri nove dipinti della campagna sono oli finiti: il giovane Padre Tomasz al porto di Marsiglia, le casse di moschetti, la fuga sul molo e la stamperia in fiamme a Lione, i suoi catechismi, la sua predica in Place Royale e la resa a Parigi, e l'accampamento invernale dei profughi nella foresta."],

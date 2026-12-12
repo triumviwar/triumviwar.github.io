@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.498": ["Entre bastidores: una nueva comprobación de que los planos de construcción siguen siendo transparentes, se pueden atravesar y se vuelven sólidos cuando empieza el constructor, para que siga funcionando en futuras actualizaciones."],
 	"0.38.497": ["El Señor Tirano y el Señor del Veneno ahora reciben golpes en el borde de su dibujo, como la Madre de la Prole: los atacantes se detienen y golpean su cuerpo en lugar de meterse en el dibujo. El Señor Tirano también muerde desde el borde de su cuerpo, así que alcanza antes a sus enemigos. El alcance del escupitajo del Señor del Veneno no cambia."],
 	"0.38.496": ["Otras nueve pinturas de la campaña son óleos terminados: el camino de los refugiados en el bosque (la torre de reloj torcida que se copia, la columna en marcha, la línea de terraplén y las barcazas de noche) y Valadares con los contrabandistas en el camino secreto a la meseta (el río de noche, la escalada por la grieta, el centinela dormido, el mapa a la luz del farol y el bote al amanecer)."],
 	"0.38.495": ["Otras nueve pinturas de la campaña son óleos terminados: el joven Padre Tomasz en el puerto de Marsella, las cajas de mosquetes, la huida por el espigón y la imprenta en llamas en Lyon, sus catecismos, su sermón en la Place Royale y la retirada en París, y el campamento de invierno de los refugiados en el bosque."],

@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.498": ["Nos bastidores: uma nova verificação de que as plantas de construção continuam transparentes, podem ser atravessadas e ficam sólidas quando o construtor começa, para que isso continue funcionando nas próximas atualizações."],
 	"0.38.497": ["O Sire Tirano e o Sire do Veneno agora são atingidos na borda do desenho, como a Mãe da Ninhada: os atacantes param e golpeiam o corpo em vez de entrar no desenho. O Sire Tirano também morde a partir da borda do corpo, então alcança os inimigos mais cedo. O alcance do cuspe do Sire do Veneno não mudou."],
 	"0.38.496": ["Mais nove pinturas da campanha são óleos acabados: a estrada dos refugiados na floresta (a torre de relógio torta que se copia, a coluna em marcha, a linha de trincheiras e as barcaças à noite) e Valadares com os contrabandistas no caminho secreto do planalto (o rio à noite, a escalada na fenda, a sentinela adormecida, o mapa à luz da lanterna e o barco ao amanhecer)."],
 	"0.38.495": ["Mais nove pinturas da campanha são óleos acabados: o jovem Padre Tomasz no porto de Marselha, os caixotes de mosquetes, a fuga pelo molhe e a gráfica em chamas em Lyon, seus catecismos, seu sermão na Place Royale e a debandada em Paris, e o acampamento de inverno dos refugiados na floresta."],
