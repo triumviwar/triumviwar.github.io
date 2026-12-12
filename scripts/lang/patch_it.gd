@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.478": ["La frenesia si vede: un occhio rosso fluttua sopra lo Sfidante tiranno in frenesia e si chiude quando finisce; mangiare è ora un breve morso visibile."],
 	"0.38.477": ["Dietro le quinte: l'elenco grafico aggiunge sagome diverse per i morditori e gli sputatori della Covata."],
 	"0.38.476": ["Dietro le quinte: l'elenco grafico per i nuovi colori dello Sputatore e dello Sfidante velenoso."],
 	"0.38.475": ["Un edificio nascosto dietro uno più alto si vede come sagoma nel colore della sua parte, come le unità, e un clic lo seleziona."],

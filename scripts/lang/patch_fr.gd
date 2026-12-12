@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.478": ["La frénésie se voit : un œil rouge flotte au-dessus du Challenger tyran en frénésie et se ferme quand elle se termine ; manger est désormais une courte morsure visible."],
 	"0.38.477": ["En coulisses : la liste d'art ajoute des silhouettes distinctes pour les mordeurs et les cracheurs de la Couvée."],
 	"0.38.476": ["En coulisses : la liste d'art pour les nouvelles couleurs du Cracheur et du Challenger venimeux."],
 	"0.38.475": ["Un bâtiment caché derrière un plus haut apparaît en silhouette à la couleur de son camp, comme les unités, et un clic dessus le sélectionne."],

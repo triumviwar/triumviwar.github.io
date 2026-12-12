@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.478": ["Raserei sichtbar: über einem rasenden Tyrannen-Herausforderer schwebt ein rotes Auge, das sich zum Ende schließt; Fressen ist jetzt ein kurzer sichtbarer Biss."],
 	"0.38.477": ["Hinter den Kulissen: die Grafikliste ergänzt unterschiedliche Körperformen für die Beißer und Speier der Brut."],
 	"0.38.476": ["Hinter den Kulissen: die Grafikliste für die neuen Farben von Speier und Gift-Herausforderer."],
 	"0.38.475": ["Ein Gebäude hinter einem höheren scheint wie Einheiten als Silhouette in der Farbe seiner Seite durch, und ein Klick darauf wählt es aus."],

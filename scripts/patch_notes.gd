@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.478", "items": [
+		"Frenzy shows: a red eye floats over a frenzied Tyrant Challenger and closes as the frenzy ends; eating is now a short visible bite.",
+	]},
 	{"v": "0.38.477", "items": [
 		"Behind the scenes: the art list adds distinct body shapes for the Brood's biters and spitters.",
 	]},
