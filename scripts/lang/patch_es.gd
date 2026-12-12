@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in es: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.489": ["El pantano de una Cría enemiga ya no se ve a través de la niebla de guerra. Solo lo ves donde lo ven tus unidades, y cuando se van queda como lo viste por última vez, en el mapa y en el minimapa."],
 	"0.38.488": ["La larva que camina hacia el sureste se ha redibujado para que coincida con las otras direcciones, con las cuatro patas en marcha."],
 	"0.38.487": ["El Retador Venenoso se ha redibujado erguido con el aspecto de la línea del Escupidor, con una capucha más grande, en todas las animaciones. La tarjeta de la Madre de la Cría ahora muestra sus órdenes; pulsa CONSTRUIR (B) para los huevos que pone. La larva que cosecha en el lado noreste y noroeste de un Bocarraíz ya no se ve demasiado pequeña."],
 	"0.38.486": ["El Escupidor se ha redibujado erguido, con una gran capucha como la del Señor Venenoso, cuerpo rojo en el color de tu equipo y verde veneno brillante en la garganta, la capucha y la cola, en todas las animaciones y vistas."],

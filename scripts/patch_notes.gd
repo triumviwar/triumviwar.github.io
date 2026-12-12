@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.489", "items": [
+		"An enemy Brood's swamp no longer shows through the fog of war. You only see it where your units see it, and after they leave it stays as you last saw it, on the map and the minimap.",
+	]},
 	{"v": "0.38.488", "items": [
 		"The grub walking south-east is redrawn to match its other directions, with all four legs stepping.",
 	]},
