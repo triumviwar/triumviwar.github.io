@@ -11,7 +11,8 @@ extends RefCounted
 ## What a good player does, every LOOK s for one computer (the Crown's, the Clockwork's, the Brood's; Normal and Hard):
 ##  - an enemy unit AT one of our workers (its target is that worker) while that worker is at work (on our ground, or at its
 ##    farm, site, press or Rootmaw; not our scout on its trip), with a SMALL group round it (worth at most SMALL_V, workers
-##    counted, no shooter, no flyer): the worker it is at hits back and the nearest hands join until they are
+##    counted; only workers and light biters such as a Raptor, no shooter, flyer, rider or armoured soldier): the worker it is
+##    at hits back and the nearest hands join until they are
 ##    RATIO times as strong (Lanchester: health x damage a second; MIN_OK will do when every hand near is in), MIN_HANDS at
 ##    least, MAX_HANDS at most; the rest work on;
 ##  - if the hands that are near can't win it (a Raptor pack, riders), nobody is sent to die: the shared computer's worker
@@ -35,6 +36,7 @@ const MAX_HANDS := 5
 const HANDS_R := 7.0            # (tiles) hands come from within this of the attacker
 const GROUP_R := 300.0          # (px) enemies this near the attacker are one group (AI.CLUSTER_R)
 const SMALL_V := 120.0          # a group worth at most this (about two workers and a Raptor pair) is the hands' business
+const LIGHT_HP := 60.0          # a soldier this frail (and unarmoured, melee) is still the hands' business
 const LEASH := 8.0              # (tiles) a hand goes back this far from where it was pulled
 const FIGHT_T := 25.0           # (s) a hand's fight at most
 const SOLDIER_T := 30.0         # (s) the soldier's job at most
@@ -149,6 +151,15 @@ func _resume(w: Unit, e: Dictionary) -> void:
 	ai._resume(w, {"site": e.get("site"), "build": e.get("build")})
 
 
+## Something hands can fight: a worker, or a light biter on foot (a Raptor: LIGHT_HP health or less, no armour, melee).
+## A Clock Soldier (75, a shield), a rider or a shooter is left to the soldiers and the worker safety: in the first games
+## the hands at Clock Soldiers lost six for one kill.
+static func _light(f: Unit) -> bool:
+	if f.is_air() or float(f.d.get("range", 0)) > 60.0:
+		return false
+	return f.is_worker() or (float(f.max_hp) <= LIGHT_HP and float(f.d.get("armor", 0)) <= 0.0)
+
+
 ## Can it hurt? (a soldier with an attack, or a worker that can hit: Unit.has_attack leaves workers out)
 static func _bites(u: Unit) -> bool:
 	return u.has_attack() or (u.is_worker() and float(u.d.get("damage", 0)) > 0.0)
@@ -199,7 +210,7 @@ func _answer(o: Unit, victim: Unit, mine: Array) -> void:
 	armor /= grp.size()
 	if armed:
 		_soldier(o)
-	if gv > SMALL_V or grp.any(func(f: Unit) -> bool: return f.is_air() or float(f.d.get("range", 0)) > 60.0):
+	if gv > SMALL_V or not grp.all(func(f: Unit) -> bool: return _light(f)):
 		n["too_strong"] += 1
 		return                          # (the worker safety's business: run, the defence comes)
 	var strength := _power(grp, 0.0)
@@ -221,7 +232,8 @@ func _answer(o: Unit, victim: Unit, mine: Array) -> void:
 		if have.size() + pick.size() >= MAX_HANDS:
 			break
 		pick.append(w)
-	if pick.is_empty() or have.size() + pick.size() < MIN_HANDS or _power(have + pick, armor) < MIN_OK * strength:
+	var need := MIN_OK if not armed else RATIO        # (a soldier, even a light one: only a clear win)
+	if pick.is_empty() or have.size() + pick.size() < MIN_HANDS or _power(have + pick, armor) < need * strength:
 		if not pick.is_empty():
 			n["too_strong"] += 1
 		return                          # (the hands near can't win it: nobody is sent to die)

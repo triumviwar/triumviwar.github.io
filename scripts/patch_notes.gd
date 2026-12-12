@@ -46,6 +46,7 @@ const NOTES := [
 		"New Crown mission The Marseille Docks: if the families were left on the road in the prologue, Father Tomasz follows the raiders to Marseille to stop the Free Assembly's guns landing, and both a01 missions now change with how many of Nuremberg's people were saved.",
 		"New Act 1 mission, The Barge Workshops: if the guild fell back to the barges, Father Ferrer inspects its workshops moored at Bamberg, and both this and Father Ferrer's Visit now change with who survived Nuremberg and what was saved there.",
 		"New campaign mission, The Long Way Down: if Valadares kept his map back, Lindqvist's cage carts go round the mountain through forest villages that hide them if you ask first; it and The Specimens now come in three versions by what happened at the station.",
+		"Computer workers defend themselves: a lone grub, worker or Raptor biting the computer's workers is met by two or three of them (the rest keep working) and a nearby soldier, instead of killing them one by one; against a pack they still run.",
 	]},
 	{"v": "0.38.462", "items": [
 		"Campaign WATCH: the computer now finishes the prologue, the Brood's first mission, Between Two Fires and the Siege of Concórdia; its musketeers and guns shoot bombing owls first.",
