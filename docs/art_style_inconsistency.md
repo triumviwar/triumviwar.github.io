@@ -941,7 +941,7 @@ Painted by ChatGPT, put together in code:
   the body was (the torn-body puff); a flyer jumps straight down onto the body. An "eat" strip (head down, tearing) per
   creature would read far better. A FRENZY is shown only as a pulsing red tint of the Tyrant Challenger's sprite
   (self_modulate) and a red splash where the eaten one stood.
-## The Clockwork rework's five research icons (code, clockwork-rework; docs/clockwork_rework.md)
+## The Clockwork rework's five research icons: PAINTED (ChatGPT, 2026-12-12, art/ui/cw_research_icons5_chatgpt.png cut into assets/icons/clockwork/research_<name>.png); the notes below are history
 - Placeholder command icons drawn in code (CwArt._ability_glyph, names in CwRework.NEW_ICONS): `research_tempered_springs`
   (a clock-hand sword over a coiled spring, speed lines), `research_master_keys` (a big winding key, turn marks round its
   shaft), `research_tight_winding` (a ratchet wheel and pawl, a bolt flying off), `research_long_arms` (a long pendulum rod
