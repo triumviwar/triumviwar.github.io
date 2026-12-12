@@ -146,6 +146,7 @@ size).
 OWNER 2026-12-12, LATER (supersedes the "Raptor and Tyrant Challenger need no changes" line above): seen SIDE-ON
 (docs: the side-view size sheet), the Tyrant Challenger redrawn in 0.38.466 now stands UPRIGHT, which is the shape the
 SPITTER line should own. So the SHAPES by line are:
+- DONE 2026-12-12: the Tyrant Challenger redrawn HUNCHED in all 20 strips (art/redraws/tyrant_challenger_<anim>_<dir>_hunched_chatgpt.png; idles from ..._idle_all_hunched_chatgpt.png). Weak: the NE run and the S death read close to a side view.
 - THE BITERS (Raptor, Tyrant Challenger, Tyrant Sire): HUNCHED and HORIZONTAL: body level, head low and pushed forward,
   tail straight out behind, like the Raptor and the Tyrant Sire. The TYRANT CHALLENGER must be REDRAWN hunched in every
   strip (idle, walk, attack, death; five views) keeping its two legs and short arms. The Raptor stays as it is.

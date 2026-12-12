@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.484", "items": [
+		"The Tyrant Challenger is redrawn hunched and low like the other biters, in every view and animation, so it no longer looks like a spitter.",
+	]},
 	{"v": "0.38.483", "items": [
 		"The Prologue is easier at the start: a second Barracks, more Labourers, and the rebels hit buildings as hard as before. Painted mission pins on the Clockmaker's brass map and the Naturalist's chart; the Pendulum's south-east swing shows two arms.",
 	]},
