@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.495", "items": [
+		"Nine more campaign paintings are finished oil paintings: young Father Tomasz at the Marseille docks, the crates of muskets, the flight along the mole and the burning press house in Lyon, his catechisms, his sermon in the Place Royale and the walkout in Paris, and the refugees' winter camp in the forest.",
+	]},
 	{"v": "0.38.494", "items": [
 		"Ten campaign paintings are now finished oil paintings instead of sketches: the guild's barges and the night on the river, the long way down past the forest villages, the furnace at Fürth, the Porta Pia, and Father Ferrer on the bridge. Greta Lanz has her own portrait.",
 	]},

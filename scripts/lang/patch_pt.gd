@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.495": ["Mais nove pinturas da campanha são óleos acabados: o jovem Padre Tomasz no porto de Marselha, os caixotes de mosquetes, a fuga pelo molhe e a gráfica em chamas em Lyon, seus catecismos, seu sermão na Place Royale e a debandada em Paris, e o acampamento de inverno dos refugiados na floresta."],
 	"0.38.494": ["Dez pinturas da campanha agora são óleos acabados em vez de esboços: as barcaças da guilda e a noite no rio, o longo caminho pelas aldeias da floresta, a fornalha de Fürth, a Porta Pia e o Padre Ferrer na ponte. Greta Lanz ganhou seu próprio retrato."],
 	"0.38.493": ["O Sire Tirano foi redesenhado curvado sobre duas pernas, com escamas verde-oliva e uma grande crista vermelha, em suas caminhadas, mordidas, morte e ao se enraizar no ninho."],
 	"0.38.492": ["Novos retratos de cartão para o Cuspidor, o Desafiante Venenoso e o Senhor Venenoso no visual novo: cabeças e capuzes vermelhos na cor da sua equipe com gargantas verde veneno."],

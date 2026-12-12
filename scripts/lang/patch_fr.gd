@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.495": ["Neuf autres tableaux de la campagne sont des huiles achevées : le jeune Père Tomasz sur les quais de Marseille, les caisses de mousquets, la fuite sur le môle et l'imprimerie en flammes à Lyon, ses catéchismes, son sermon place Royale et la reddition à Paris, et le camp d'hiver des réfugiés dans la forêt."],
 	"0.38.494": ["Dix tableaux de la campagne sont désormais des huiles achevées au lieu d'esquisses : les péniches de la guilde et la nuit sur le fleuve, le long chemin par les villages de la forêt, le fourneau de Fürth, la Porta Pia et le Père Ferrer sur le pont. Greta Lanz a son propre portrait."],
 	"0.38.493": ["Le Géniteur tyran est redessiné voûté sur deux pattes, écailles olive et grande crête rouge, dans ses marches, morsures, mort et enracinement sur son nid."],
 	"0.38.492": ["Nouveaux portraits de carte pour le Cracheur, le Challenger Venimeux et le Sire Venimeux dans leur nouveau look : têtes et collerettes rouges à la couleur de votre équipe, gorges vert venin."],
