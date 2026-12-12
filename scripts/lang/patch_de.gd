@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in de: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.488": ["Die Larve, die nach Südosten läuft, ist passend zu den anderen Richtungen neu gezeichnet und läuft auf allen vier Beinen."],
 	"0.38.487": ["Der Giftherausforderer ist in allen Animationen aufrecht im Stil der Speier-Linie neu gezeichnet, mit größerer Halskrause. Die Karte der Brutmutter zeigt jetzt ihre eigenen Befehle; drücke BAUEN (B) für die Eier, die sie legt. Die Larve, die an der Nordost- und Nordwestseite eines Wurzelmauls erntet, wird nicht mehr zu klein gezeichnet."],
 	"0.38.486": ["Der Speier ist neu gezeichnet, aufrecht stehend, mit einer großen Halskrause wie der Giftvater, einem roten Körper in deiner Teamfarbe und leuchtendem Giftgrün an Kehle, Krause und Schwanz, in allen Animationen und Ansichten."],
 	"0.38.485": ["Der Tyrannen-Herausforderer hat jetzt eine eigene Fressanimation, wenn RASEREI ihn ein Wesen verschlingen lässt: Er senkt den Kopf, beißt zu, hebt die Beute hoch und schlingt sie hinunter."],

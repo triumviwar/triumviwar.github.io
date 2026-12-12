@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in pt: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.488": ["A larva andando para sudeste foi redesenhada para combinar com as outras direções, com as quatro patas andando."],
 	"0.38.487": ["O Desafiante Venenoso foi redesenhado em pé no visual da linha do Cuspidor, com um capuz maior, em todas as animações. O cartão da Mãe da Ninhada agora mostra os comandos dela; aperte CONSTRUIR (B) para os ovos que ela bota. A larva colhendo no lado nordeste e noroeste de um Bocarraiz não aparece mais pequena demais."],
 	"0.38.486": ["O Cuspidor foi redesenhado em pé, com um capuz grande como o do Senhor Venenoso, corpo vermelho na cor da sua equipe e verde venenoso vivo na garganta, no capuz e na cauda, em todas as animações e direções."],
 	"0.38.485": ["O Desafiante Tirano agora tem sua própria animação de comer quando o FRENESI o faz devorar uma criatura: abaixa a cabeça, morde, levanta a presa e a engole."],

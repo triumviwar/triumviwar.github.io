@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in fr: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.488": ["La larve qui marche vers le sud-est est redessinée pour correspondre aux autres directions, avec ses quatre pattes qui avancent."],
 	"0.38.487": ["Le Challenger Venimeux est redessiné debout dans le style de la lignée des Cracheurs, avec une collerette plus grande, dans toutes les animations. La carte de la Mère de Couvée montre maintenant ses propres ordres ; appuyez sur CONSTRUIRE (B) pour les œufs qu'elle pond. La larve qui récolte du côté nord-est et nord-ouest d'une Racine-Gueule n'est plus dessinée trop petite."],
 	"0.38.486": ["Le Cracheur est redessiné debout, avec une grande collerette comme celle du Sire Venimeux, un corps rouge à la couleur de votre équipe et un vert venin vif sur la gorge, la collerette et la queue, dans toutes les animations et vues."],
 	"0.38.485": ["Le Challenger Tyran a désormais sa propre animation de repas quand la FRÉNÉSIE lui fait dévorer une créature : il baisse la tête, mord, soulève la proie et l'avale."],

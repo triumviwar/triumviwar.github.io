@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.488", "items": [
+		"The grub walking south-east is redrawn to match its other directions, with all four legs stepping.",
+	]},
 	{"v": "0.38.487", "items": [
 		"The Venom Challenger is redrawn standing upright in the Spitter line's look, with a bigger hood, in every animation. The Brood Mother's card now shows her own commands; press BUILD (B) for the eggs she lays. The grub harvesting at a Rootmaw's north-east and north-west side is no longer drawn too small.",
 	]},
