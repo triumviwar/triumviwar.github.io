@@ -6110,7 +6110,10 @@ func _update_swamp() -> void:
 					g[i] = 1
 					swamp_dirty = true
 		swamp[t] = g
+		if old != g:
+			_swamp_mem_note(t, old, g)     # (swamp-fog: an enemy's swamp changed: remembered where your side sees it)
 	swamp_drop.clear()
+	_swamp_mem_settle()
 	_swamp_any = _all_swamp()
 	swamp_layer.queue_redraw()
 	swamp_layer_b.queue_redraw()
@@ -6129,7 +6132,10 @@ func _swamp_minimap() -> void:
 		var g: PackedByteArray = swamp[t]
 		var col := team_colour(t).lerp(Color(0.32, 0.22, 0.38), 0.6)
 		col.a = 0.85
-		var known: PackedByteArray = _EMPTY if allied(t, fog_team()) else _known_ground()
+		var mem := _swamp_mem_used(t)
+		if mem:
+			g = _swamp_mem[t]           # (swamp-fog: an enemy's swamp as your side last saw it)
+		var known: PackedByteArray = _EMPTY if mem or allied(t, fog_team()) else _known_ground()
 		var hide := known.size() == W * H
 		var i := g.find(1)              # (the swamp's cells only, found by the native find)
 		while i >= 0:
@@ -6219,8 +6225,14 @@ func _draw_swamp(team: int) -> void:
 	# not on cliffs or ramps: the swamp hid the hillsides and slopes (the ground there
 	# still counts as swamp; it just isn't painted over); another side's only where your
 	# side has looked (_known_ground: it would give its base away under the grey fog)
-	var known: PackedByteArray = _EMPTY if allied(team, fog_team()) else _known_ground()
+	# (swamp-fog, the owner 2026-12-12: on your own screen an enemy's swamp is the one your side last SAW, as enemy
+	# buildings are (FogMemory): ground never seen shows none, ground seen and left shows it as it was then)
+	var mem := _swamp_mem_used(team)
+	if mem:
+		g = _swamp_mem[team]
+	var known: PackedByteArray = _EMPTY if mem or allied(team, fog_team()) else _known_ground()
 	var hide := known.size() == W * H
+	var hv := _human_vis if mem and _human_vis.size() == W * H else _EMPTY
 	var sh := PackedByteArray()
 	sh.resize(W * H)
 	# (only the swamp's own cells are visited, found by the native find: a side without swamp,
@@ -6244,7 +6256,7 @@ func _draw_swamp(team: int) -> void:
 			or (y > 0 and sh[i - W] == 0) or (y < H - 1 and sh[i + W] == 0)
 		var a := 0.55 if edge else 1.0
 		var col := Color(1, 1, 1)
-		if not lg.is_empty():
+		if not lg.is_empty() and (not mem or (hv.size() == W * H and hv[i] == 1)):    # (remembered swamp: no live fading)
 			var fade := BroodNew.linger_fade(Vector2(x + 0.5, y + 0.5), lg, live)
 			if fade < 1.0:
 				a *= 0.45 + 0.4 * fade
@@ -9984,6 +9996,8 @@ func _swamp_view() -> void:
 	if key != _swamp_key:
 		_swamp_key = key
 		_swamp_seen = true
+		_swamp_mem.clear()           # (whose eyes changed: what they remember is worked out again)
+	_swamp_mem_settle()
 	if _swamp_seen and swamp_layer:
 		_swamp_seen = false
 		swamp_layer.queue_redraw()
@@ -9992,6 +10006,110 @@ func _swamp_view() -> void:
 
 
 ## Every Brood swamp cell, whoever's (a lone Brood player's own grid, shared).
+## REMEMBERED ENEMY SWAMP (swamp-fog; the owner, 2026-12-12: "in the fog of war without scouting I can see the enemy
+## swamp in the mini map and in the actual game as well"). Before, another side's swamp was drawn LIVE on every tile
+## your side had ever explored, so a swamp that grew (or a Mother who rooted) on ground looked at long ago showed under
+## the fog. Now, on your own screen (not watching computers, not full vision, not the editor), an enemy Brood's swamp
+## is drawn from a memory: a tile takes the live swamp only while your side sees it, and keeps it once your eyes leave
+## (like the buildings' last-seen pictures, FogMemory); ground never seen shows none. Your side's swamp is always live.
+## Kept cheaply: only the tiles where the memory and the live swamp differ are looked at (_swamp_pend), at each fog
+## update and each swamp step. Not saved: after a load, whose eyes change or a new game, the memory starts from what
+## your side sees then. Drawing only: the computers and the rules read Game.swamp, untouched.
+var _swamp_mem: Array = []        # per team: the swamp as your side last saw it (enemy Brood sides only; else empty)
+var _swamp_pend: Array = []       # per team: {cell: true} where the live swamp may differ from the memory
+
+
+## Is team t's swamp drawn from the memory on this screen?
+func _swamp_mem_used(t: int) -> bool:
+	if edit_mode or demo or sees_all() or allied(t, fog_team()) or faction_of(t) != "brood":
+		return false
+	_swamp_mem_ready()
+	return t < _swamp_mem.size() and (_swamp_mem[t] as PackedByteArray).size() == W * H
+
+
+func _swamp_mem_ready() -> void:
+	if _swamp_mem.size() == n_players() and _swamp_mem.size() <= swamp.size():
+		return
+	_swamp_mem.clear()
+	_swamp_pend.clear()
+	var hv := _human_vis if _human_vis.size() == W * H else _EMPTY
+	for t in n_players():
+		var m := PackedByteArray()
+		var pend := {}
+		if t < swamp.size() and faction_of(t) == "brood" and not allied(t, fog_team()):
+			m.resize(W * H)
+			var g: PackedByteArray = swamp[t]
+			var i := g.find(1)
+			while i >= 0:
+				if hv.size() == W * H and hv[i] == 1:
+					m[i] = 1
+				else:
+					pend[i] = true
+				i = g.find(1, i + 1)
+		_swamp_mem.append(m)
+		_swamp_pend.append(pend)
+
+
+## Team t's swamp went from old to g: every tile that changed and doesn't match the memory waits to be seen.
+func _swamp_mem_note(t: int, old: PackedByteArray, g: PackedByteArray) -> void:
+	if _swamp_mem.is_empty() or t >= _swamp_mem.size():
+		return
+	var m: PackedByteArray = _swamp_mem[t]
+	if m.size() != W * H:
+		return
+	var pend: Dictionary = _swamp_pend[t]
+	var i := g.find(1)
+	while i >= 0:
+		if m[i] != 1:
+			pend[i] = true
+		i = g.find(1, i + 1)
+	i = old.find(1)
+	while i >= 0:
+		if g[i] == 0 and m[i] == 1:
+			pend[i] = true
+		i = old.find(1, i + 1)
+
+
+## The waiting tiles your side sees now take the live swamp (and the picture is redrawn when any did).
+func _swamp_mem_settle() -> void:
+	if _swamp_mem.is_empty() or _human_vis.size() != W * H:
+		return
+	var hv := _human_vis
+	var changed := false
+	for t in mini(_swamp_mem.size(), swamp.size()):
+		var pend: Dictionary = _swamp_pend[t]
+		if pend.is_empty():
+			continue
+		var m: PackedByteArray = _swamp_mem[t]
+		_swamp_mem[t] = _EMPTY
+		var g: PackedByteArray = swamp[t]
+		for i in pend.keys():
+			var live := g[i]
+			if m[i] == live:
+				pend.erase(i)
+			elif hv[i] == 1:
+				m[i] = live
+				pend.erase(i)
+				changed = true
+		_swamp_mem[t] = m
+	if changed:
+		_swamp_seen = true
+
+
+## Does your screen show team t's swamp on cell i (for drawing done elsewhere: a mission's third or fourth Brood team)?
+func swamp_cell_shown(t: int, i: int) -> bool:
+	if t >= swamp.size():
+		return false
+	if _swamp_mem_used(t):
+		return (_swamp_mem[t] as PackedByteArray)[i] == 1
+	if (swamp[t] as PackedByteArray)[i] != 1:
+		return false
+	if allied(t, fog_team()):
+		return true
+	var kg := _known_ground()
+	return kg.size() != W * H or kg[i] == 1
+
+
 func _all_swamp() -> PackedByteArray:
 	var any := PackedByteArray()
 	for t in n_players():
