@@ -164,7 +164,7 @@ WHAT TO REDRAW (one request per strip, references at most 3: the unit's current 
   venom_challenger_idle_all_arms_chatgpt.png) use the OLD colours, so they must be redrawn in the new scheme too
   (use them only as posture references).
 - VENOM SIRE: DONE 0.38.491 (walks, attacks five views, death SE, root/rooted/uproot SE; art/redraws/dilophosaurus_<anim>_<dir>_upright_chatgpt.png; idle = walk frame 3; glow_rooted_se overlay kept). Was: the VENOM SIRE (dilophosaurus) in the same scheme (it is also on the arms list below).
-- The portraits/icons of the Spitter and the Venom Challenger to match (card picture, command icons).
+- The portraits/icons of the Spitter and the Venom Challenger to match: DONE 0.38.492 (Spitter, Venom Challenger, Venom Sire card icons from art/ui/spitter_line_icons_chatgpt.png, pasted inside the old frames).
 
 ## Arms drawn as legs (found 2026-12-10, owner: "What happened to Tyrant Challenger arms? It only has legs")
 The Tyrant Challenger was redrawn on two legs in 0.38.466 (every strip). The same fault (short arms drawn as front legs, the creature on all fours) is in:

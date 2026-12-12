@@ -4,6 +4,9 @@ extends RefCounted
 ## the running version first). Add an entry for every pushed version (see CLAUDE.md).
 
 const NOTES := [
+	{"v": "0.38.492", "items": [
+		"New card portraits for the Spitter, the Venom Challenger and the Venom Sire in their new look: red heads and hoods in your team colour with venom green throats.",
+	]},
 	{"v": "0.38.491", "items": [
 		"The Venom Sire is redrawn standing upright, the biggest of the Spitter line, with a huge hood, a red body in your team colour and venom green details, in its walks, spits, death and rooting.",
 	]},
