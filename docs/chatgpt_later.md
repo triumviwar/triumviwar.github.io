@@ -159,7 +159,7 @@ SPITTER line should own. So the SHAPES by line are:
 - Sizes in code now (0.38.480): Raptor x1.2, Spitter x0.7, Venom Challenger x0.8; import the new strips to match.
 WHAT TO REDRAW (one request per strip, references at most 3: the unit's current strip + its fixed sibling's posture):
 - SPITTER: DONE 0.38.486 (every strip, upright, big hood, red body with venom green; raw sheets art/redraws/spitter_<anim>_<dir>_upright_chatgpt.png, concept art/redraws/spitter_line_concept_chatgpt.png; idle = walk frame 3).
-- VENOM CHALLENGER: every strip in the new scheme AND on two legs with its short arms up (the arms fault below). Do these
+- VENOM CHALLENGER: DONE 0.38.487 (every strip upright, raw sheets art/redraws/venom_challenger_<anim>_<dir>_upright_chatgpt.png). Was: every strip in the new scheme AND on two legs with its short arms up (the arms fault below). Do these
   together: the two strips already drawn for the arms fix (venom_challenger_walk_e_arms_chatgpt.png and
   venom_challenger_idle_all_arms_chatgpt.png) use the OLD colours, so they must be redrawn in the new scheme too
   (use them only as posture references).

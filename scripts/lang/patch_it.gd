@@ -4,6 +4,7 @@ extends RefCounted
 ## Patch notes in it: version -> items in the order of scripts/patch_notes.gd ('' = show the English).
 
 const N := {
+	"0.38.487": ["Lo Sfidante Velenoso è ridisegnato in piedi nello stile della linea degli Sputatori, con un collare più grande, in tutte le animazioni. La scheda della Madre della Covata ora mostra i suoi comandi; premi COSTRUISCI (B) per le uova che depone. La larva che raccoglie sul lato nord-est e nord-ovest di una Radicefauce non è più disegnata troppo piccola."],
 	"0.38.486": ["Lo Sputatore è ridisegnato in piedi, con un grande collare come quello del Sire Velenoso, corpo rosso nel colore della tua squadra e verde veleno brillante su gola, collare e coda, in tutte le animazioni e visuali."],
 	"0.38.485": ["Lo Sfidante Tiranno ha ora una sua animazione del pasto quando la FRENESIA gli fa divorare una creatura: abbassa la testa, morde, solleva la preda e la inghiotte."],
 	"0.38.484": ["Lo Sfidante Tiranno è ridisegnato curvo e basso come gli altri morsicatori, in ogni vista e animazione, e non sembra più uno sputatore."],
