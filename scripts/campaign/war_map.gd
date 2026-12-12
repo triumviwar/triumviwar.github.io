@@ -1384,14 +1384,20 @@ func _draw_pin(pn: Dictionary) -> void:
 		return
 	var col: Color = s["locked"] if state == "locked" else s["lines"].get(String(pn["line"]), s["locked"])
 	var broken := String(ps.get("seal", "")) == "broken"
+	var seal_kind := "seal"
 	match String(s.get("style", "parchment")):
 		"brass":
-			_draw_gear_pin(c, r, col, state, broken, ps, String(pn["line"]), ink)
-			return
+			seal_kind = "pin_brass"
+			if not _art("pin_brass_%s%s" % [String(pn["line"]), "_broken" if broken else ""]):
+				_draw_gear_pin(c, r, col, state, broken, ps, String(pn["line"]), ink)
+				return
 		"chart":
-			_draw_tag_pin(c, r, col, state, broken, ps, String(pn["line"]), ink)
-			return
-	var tex := _art("seal_%s%s" % [String(pn["line"]), "_broken" if broken else ""])
+			seal_kind = "pin_chart"
+			if not _art("pin_chart_%s%s" % [String(pn["line"]), "_broken" if broken else ""]):
+				_draw_tag_pin(c, r, col, state, broken, ps, String(pn["line"]), ink)
+				return
+	# the painted seal, cog token or specimen tag (campaign/warmap_art, tools/campaign/import_warmap_art.py)
+	var tex := _art("%s_%s%s" % [seal_kind, String(pn["line"]), "_broken" if broken else ""])
 	if tex:
 		# the painted seal (campaign/warmap_art, tools/campaign/import_warmap_art.py); greyed when locked
 		var mod := Color(0.62, 0.58, 0.55) if state == "locked" else Color.WHITE

@@ -5,7 +5,7 @@ tall (median bounding-box height) as the reference strip's chosen frames, their 
 Usage (repo root):
   python3 tools/import_sa_strip.py <sheet> <unit> <anim> <dir> <frames> <ref_strip> <ref_frames> [ref_pick,...] [sheet_pick,...]
 e.g. python3 tools/import_sa_strip.py rebel_pikeman_walk_s_chatgpt rebel_pikeman walk s 3 walk_s 3 0,1
-SA_K=<factor> scales the figures by hand; SA_BY=width matches widths; SA_GAP=<px> cuts the frames at gaps wider than px.
+SA_K=<factor> scales the figures by hand; SA_SCALE=<scale> sets the scale outright; SA_BY=width matches widths; SA_GAP=<px> cuts the frames at gaps wider than px.
 """
 import os
 import sys
@@ -84,6 +84,8 @@ def main():
     hp = hs if spick is None else [hs[i] for i in spick]
     scale = want_h / float(np.median([b[k[1]] - b[k[0]] + 1 for b in hp]))
     scale *= float(os.environ.get("SA_K", "1"))  # a hand factor when a tall weapon makes the box wrong
+    if os.environ.get("SA_SCALE"):  # one absolute scale for every strip of a unit (a redrawn set kept the same size)
+        scale = float(os.environ["SA_SCALE"])
     ground = float(np.median([b[3] for b in hs]))
     cells = []
     for f in figs:

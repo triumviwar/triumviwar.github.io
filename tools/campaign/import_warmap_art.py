@@ -55,6 +55,20 @@ def main():
             name = "seal_%s%s.png" % (line, "_broken" if row else "")
             square(cell, 128).save(os.path.join(out, name))
             print("wrote", name)
+    # the brass map's cog tokens and the Naturalist's specimen tags (ChatGPT, 2026-12-12): 4 x 2 on magenta, crown,
+    # clockmaker, naturalist, all; whole on top, broken below. Each is the largest blob of its cell, as the seals.
+    for sheet_name, prefix in [("warmap_brass_pins_chatgpt.png", "pin_brass"), ("warmap_chart_pins_chatgpt.png", "pin_chart")]:
+        path = os.path.join(ROOT, "art/campaign", sheet_name)
+        if not os.path.exists(path):
+            continue
+        pins = key(Image.open(path))
+        w, h = pins.size
+        for row in range(2):
+            for i, line in enumerate(["crown", "clockmaker", "naturalist", "all"]):
+                cell = pins.crop((i * w // 4, row * h // 2, (i + 1) * w // 4, (row + 1) * h // 2))
+                name = "%s_%s%s.png" % (prefix, line, "_broken" if row else "")
+                square(cell, 128).save(os.path.join(out, name))
+                print("wrote", name)
     # the Naturalist's seal is the green REPTILE EYE of the game's emblem (owner 2026-11-20: "an eye like the
     # triumviwar", not a leaf): its own sheet, whole left, cracked right
     eye = key(Image.open(os.path.join(ROOT, "art/campaign/warmap_seal_eye_chatgpt.png")))
